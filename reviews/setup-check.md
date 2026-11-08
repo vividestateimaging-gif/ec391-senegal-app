@@ -95,4 +95,4 @@ Other inputs named in section 3 are present and non-empty: `research/profile-bri
 - `queue/run_queue.sh` flags checked against Claude Code 2.1.303. `-p`, `--model`, `--permission-mode acceptEdits`, `--allowedTools` and the model id `claude-opus-5-5` are all valid. The script now also passes `--effort max` and `--permission-prompts none`, uses the current tool names (`Agent`, not `Task`, and no `TodoWrite`), allows `vercel` for the deploy, and puts `.venv/bin` first on the PATH.
 - Headless tests on Nov 8 (Haiku, the queue's own flags): the class-folder Read rule works with no permission denial, both hooks log in `-p` runs, and the `number-verifier` write guard blocked `touch charts/guard-test.json`.
 - The tests found one bug in the prompt-log hook, now fixed: finished subagents' results were logged as human prompts (`reviews/ai-checks/S4.md`).
-- `python3 queue/queue_status.py` prints READY. gh is logged in. Vercel CLI 65.12.1 is installed and needs `vercel login` before T4.4.
+- `python3 queue/queue_status.py` prints READY. gh is logged in. Vercel CLI 65.12.1 is installed and logged in as `ckhullar-6969` (Cayden signed in through the browser on Nov 8).
