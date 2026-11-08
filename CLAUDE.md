@@ -52,6 +52,7 @@ Use `notes/`, `study/` and `materials/` there for the "From class" callouts. Her
 
 ## Working style
 - Python 3 with pandas, statsmodels, requests. Pin packages in `requirements.txt`.
+- Run Python with `.venv/bin/python`. The Mac's system `python3` (3.9.6) has no pandas.
 - Re-runnable: every analysis script can be run again from clean data and gives the same charts.
 - Plain-English takeaways. Short sentences. No em dashes or semicolons in site text.
 - Never enter passwords or sign in anywhere. If a download needs a login or key, stop and tell Cayden the exact link.

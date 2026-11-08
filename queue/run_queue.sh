@@ -15,6 +15,7 @@
 #   LIMIT_SLEEP           seconds to wait after a usage-limit hit (default 1800)
 #   EC391_PERMISSION_MODE permission mode passed to claude (default acceptEdits)
 #   EC391_MODEL           orchestrator model (default claude-opus-5-5)
+#   EC391_EFFORT          orchestrator effort level (default max, per WORKFLOW.md section 1)
 
 set -u
 cd "$(dirname "$0")/.." || exit 1
@@ -23,16 +24,25 @@ MAX_ROUNDS=${MAX_ROUNDS:-80}
 LIMIT_SLEEP=${LIMIT_SLEEP:-1800}
 MODE=${EC391_PERMISSION_MODE:-acceptEdits}
 MODEL=${EC391_MODEL:-claude-opus-5-5}
+EFFORT=${EC391_EFFORT:-max}
 LOG=queue/run-log.md
 
-# Tools the orchestrator and its agents may use without asking.
-# Setup task S6 checks these names against `claude --help` and the current docs.
-TOOLS="Read Write Edit Glob Grep WebFetch WebSearch Task Agent TodoWrite \
-Bash(python3:*) Bash(.venv/bin/python:*) Bash(.venv/bin/pip:*) Bash(pip:*) \
-Bash(npm:*) Bash(npx:*) Bash(node:*) Bash(git:*) Bash(gh:*) Bash(curl:*) \
-Bash(ls:*) Bash(cat:*) Bash(head:*) Bash(tail:*) Bash(wc:*) Bash(grep:*) \
-Bash(find:*) Bash(mkdir:*) Bash(cp:*) Bash(mv:*) Bash(unzip:*) Bash(pdftotext:*) \
-Bash(pdftoppm:*) Bash(sort:*) Bash(uniq:*) Bash(cut:*) Bash(sed:*) Bash(awk:*) Bash(date:*)"
+# Tools the orchestrator and its agents may use without asking (checked against
+# Claude Code 2.1.303 in setup task S6). The subagent tool is Agent ("Task" is its
+# old name). TodoWrite was replaced by TaskCreate/TaskUpdate/TaskList/TaskGet, which
+# need no approval. Glob and Grep are off by default on macOS, where Claude
+# searches with find and grep instead. An array keeps the * in each rule from
+# being expanded by the shell.
+TOOLS=(Read Write Edit Glob Grep WebFetch WebSearch Agent
+  "Bash(python3:*)" "Bash(.venv/bin/python:*)" "Bash(.venv/bin/python3:*)" "Bash(.venv/bin/pip:*)" "Bash(pip:*)"
+  "Bash(npm:*)" "Bash(npx:*)" "Bash(node:*)" "Bash(vercel:*)" "Bash(git:*)" "Bash(gh:*)" "Bash(curl:*)"
+  "Bash(ls:*)" "Bash(cat:*)" "Bash(head:*)" "Bash(tail:*)" "Bash(wc:*)" "Bash(grep:*)"
+  "Bash(find:*)" "Bash(mkdir:*)" "Bash(cp:*)" "Bash(mv:*)" "Bash(unzip:*)" "Bash(pdftotext:*)"
+  "Bash(pdftoppm:*)" "Bash(sort:*)" "Bash(uniq:*)" "Bash(cut:*)" "Bash(sed:*)" "Bash(awk:*)" "Bash(date:*)"
+  "Bash(shasum:*)")
+
+# The venv's python3 has pandas. Putting it first means agents get it either way.
+[ -d .venv/bin ] && export PATH="$PWD/.venv/bin:$PATH"
 
 PY=python3
 [ -x .venv/bin/python ] && PY=.venv/bin/python
@@ -61,8 +71,10 @@ while [ "$round" -lt "$MAX_ROUNDS" ]; do
 
   out=$(claude -p "Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop." \
         --model "$MODEL" \
+        --effort "$EFFORT" \
         --permission-mode "$MODE" \
-        --allowedTools $TOOLS 2>&1)
+        --permission-prompts none \
+        --allowedTools "${TOOLS[@]}" 2>&1)
   code=$?
   echo "$out" | tail -25
   echo "$out" | tail -15 | sed 's/^/    /' >> "$LOG"

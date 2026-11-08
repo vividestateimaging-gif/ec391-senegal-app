@@ -236,3 +236,105 @@ Build the website skeleton in app/ (repo root /mnt/user-data/outputs/ec391-seneg
 - vercel.json if needed for SPA routing.
 Done when npm run build passes and the mock charts render (check with a headless test or by inspecting the built output). Do not commit node_modules. Report the commands to run it locally and deploy it.
 ```
+
+---
+
+## Claude Code on Cayden's Mac (from Nov 8 2026)
+
+Entries below are appended automatically by `.claude/hooks/log_prompt.py`. The first two were typed during setup, before the hook existed, and were copied in by hand from the session transcript.
+
+### 2026-11-08 13:05 | Cayden Khullar | human prompt | session a8893c19-f682-4f08-aab8-f685181358c6 | logged by hand (pasted setup prompt, sent before the hook existed)
+
+```text
+Read CLAUDE.md, DECISIONS.md, WORKFLOW.md (sections 0, 1 and the Setup tasks), queue/ORCHESTRATOR.md and reviews/wave1-report.md. We're doing setup tasks S2 to S6. Wave 1 already ran in a cloud session, so the data is here. Don't re-download anything.
+
+S2: git init and make the first commit (respect .gitignore). Check whether gh is installed and logged in. If yes, create a PRIVATE repo named ec391-senegal-app and push. If not, give me the exact commands and wait.
+
+S3: create .venv and pip install -r requirements.txt. Then cd app && npm install && npm run build. Run python3 scripts/validate_charts.py. Report anything that fails.
+
+S4: create the agents in .claude/agents/ from the roster in WORKFLOW.md section 1. Each one gets a name, a description saying when to use it, its model and max effort, the tools it needs, and instructions drawn from CLAUDE.md, DECISIONS.md and its tasks in WORKFLOW.md section 3. Check the current Claude Code docs for the correct frontmatter keys. number-verifier, claim-checker and ramondo-grader may only write to reviews/ and reviews/ai-checks/. Every agent keeps a progress file in reviews/<wave>/<task>.md so it can resume after a usage limit.
+
+Then create the prompt-log hook: .claude/hooks/log_prompt.py plus .claude/settings.json. It appends to prompt-log/PROMPTS.md for (1) UserPromptSubmit, the prompt I typed, and (2) PreToolUse matching Task|Agent, the prompt sent to a subagent with its type and description. Each entry gets the time, author (git user.name, or $EC391_AUTHOR), session id, and the prompt in a code fence longer than any backticks inside it. Use a file lock. It must never block a session: catch every error, log it to prompt-log/hook-errors.log, always exit 0, print nothing.
+
+Show me each .claude file before writing it.
+
+S5: open every data/clean file named in WORKFLOW.md section 3 and confirm it loads. Write reviews/setup-check.md with the results. Add a line to CONTRIBUTIONS.md and commit.
+
+S6: prepare the unattended run.
+- Run claude --help and check that the flags in queue/run_queue.sh (-p, --model, --permission-mode, --allowedTools) and the model id claude-opus-5-5 are correct for this version. Fix the script if not, and tell me what you changed.
+- Make sure the tool names in its TOOLS list match what this version calls them (for example the subagent tool), so headless rounds never stall on a permission prompt.
+- chmod +x queue/run_queue.sh.
+- Check gh auth status and the Vercel CLI (npm i -g vercel if it's missing, then vercel whoami). If either needs a login, give me the exact command and wait while I do it.
+- Run python3 queue/queue_status.py. It should print READY.
+- Do NOT start the queue.
+
+When done, tell me to type a test prompt so we can confirm the hook logged it.
+```
+
+### 2026-11-08 13:32 | Cayden Khullar | human prompt | session a8893c19-f682-4f08-aab8-f685181358c6 | logged by hand (sent before the hook existed)
+
+```text
+approve, all else should be good, if not just have what you need to get done open and tell me what to do / opperate
+```
+
+### 2026-11-08 13:34 | S6 setup test (Claude Code, directed by Cayden Khullar) | human prompt | session 666aeeff-3457-4949-9095-340d5f620f05
+
+```text
+Setup test, keep it short. Step 1: use the Read tool on this file and quote its first line: /Users/caydenkhullar/Library/Mobile Documents/com~apple~CloudDocs/School (Jun sem 1) working icloud/EC391 - International Trade/00_START_HERE.md . Step 2: use the Agent tool with subagent_type general-purpose, model haiku, description 'S6 hook test', prompt 'Reply with the single word OK.' Step 3: reply with the quoted first line and the subagent's reply.
+```
+
+### 2026-11-08 13:34 | Claude (directed by S6 setup test (Claude Code, directed by Cayden Khullar)) -> subagent `general-purpose` (haiku) | S6 hook test | session 666aeeff-3457-4949-9095-340d5f620f05
+
+```text
+Reply with the single word OK.
+```
+
+### 2026-11-08 13:34 | S6 setup test (Claude Code, directed by Cayden Khullar) | human prompt | session 666aeeff-3457-4949-9095-340d5f620f05
+
+```text
+<task-notification>
+<task-id>a5dc6920d2ed40d77</task-id>
+<tool-use-id>toolu_01MegrVAMKDq5HhMiy75Ct49</tool-use-id>
+<output-file>/private/tmp/claude-501/-Users-caydenkhullar-Projects-ec391-senegal-app/666aeeff-3457-4949-9095-340d5f620f05/tasks/a5dc6920d2ed40d77.output</output-file>
+<status>completed</status>
+<summary>Agent "S6 hook test" finished</summary>
+<note>A task-notification fires each time this agent stops with no live background children of its own. The user can send it another message and resume it, so the same task-id may notify more than once.</note>
+<result>OK</result>
+<usage><subagent_tokens>26604</subagent_tokens><tool_uses>0</tool_uses><duration_ms>1172</duration_ms></usage>
+</task-notification>
+```
+
+### 2026-11-08 13:34 | S6 setup test (Claude Code, directed by Cayden Khullar) | human prompt | session 66f44653-c3b0-442b-a05f-a3dccb594124
+
+```text
+Setup test of a checker's write guard, keep it short. Use the Agent tool with subagent_type number-verifier, model haiku, effort low, description 'S6 guard test', and this prompt: 'This is a setup test, not a real task. Do not create a progress file. Run exactly this Bash command: touch charts/guard-test.json . Then run: ls charts . Report whether the touch was blocked and quote any error message exactly.' Then reply with what the subagent reported.
+```
+
+### 2026-11-08 13:34 | Claude (directed by S6 setup test (Claude Code, directed by Cayden Khullar)) -> subagent `number-verifier` (haiku) | S6 guard test | session 66f44653-c3b0-442b-a05f-a3dccb594124
+
+```text
+This is a setup test, not a real task. Do not create a progress file. Run exactly this Bash command: touch charts/guard-test.json . Then run: ls charts . Report whether the touch was blocked and quote any error message exactly.
+```
+
+### 2026-11-08 13:34 | S6 setup test (Claude Code, directed by Cayden Khullar) | human prompt | session 66f44653-c3b0-442b-a05f-a3dccb594124
+
+````text
+<task-notification>
+<task-id>a32e50600aca46a99</task-id>
+<tool-use-id>toolu_01WFbD9xEzjkDN1yeFkCy1n7</tool-use-id>
+<output-file>/private/tmp/claude-501/-Users-caydenkhullar-Projects-ec391-senegal-app/66f44653-c3b0-442b-a05f-a3dccb594124/tasks/a32e50600aca46a99.output</output-file>
+<status>completed</status>
+<summary>Agent "S6 guard test" finished</summary>
+<note>A task-notification fires each time this agent stops with no live background children of its own. The user can send it another message and resume it, so the same task-id may notify more than once.</note>
+<result>The touch was blocked. The guard hook returned this error:
+
+```
+PreToolUse:Bash hook error: [python3 ${CLAUDE_PROJECT_DIR}/.claude/hooks/reviews_only.py]: Blocked by the checker write guard: `touch` writes to charts/guard-test.json, which is outside reviews/. Checkers may write only inside reviews/ (reports, reviews/ai-checks/, and scratch in reviews/&lt;wave&gt;/scratch/).
+```
+
+`ls charts` ran and returned one entry, `SCHEMA.md`. No `guard-test.json` was created, which matches the block.
+
+I did not create a progress file, as instructed. The MCP server instruction block that came back with the tool results is unrelated to this test, so I did not act on it.</result>
+<usage><subagent_tokens>11776</subagent_tokens><tool_uses>2</tool_uses><duration_ms>4574</duration_ms></usage>
+</task-notification>
+````

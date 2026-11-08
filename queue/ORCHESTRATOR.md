@@ -44,6 +44,8 @@ Take tasks in file order. Run at most `max_parallel_agents` (3) agent tasks this
    - the task's `notes`
    - "Keep a progress file at `reviews/<wave>/<task id>.md`. If it already exists, resume from it."
 3. Wave 5 checkers (`number-verifier`, `claim-checker`, `ramondo-grader`) must get NO build history. Give them only their task text and where the site is.
+   - Run checkers only alongside other checkers, never in the same round as builder agents.
+   - Checkers may change files only under `reviews/`. A guard hook enforces that, but it can't read inline Python. So save `git status --porcelain` just before launching them and run it again when they finish. Any new change outside `reviews/` came from a checker: restore it (`git checkout -- <path>`, or delete it if untracked), note it in `queue/run-log.md`, and add a candidate entry to `reviews/ai-checks/<task id>.md`.
 4. Then do any ready `main` tasks yourself: merges, review sheets, the deploy, the fix loop, the submission bundle.
 
 ## Step 5. Check results
