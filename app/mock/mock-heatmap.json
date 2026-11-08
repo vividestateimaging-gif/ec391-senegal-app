@@ -1,0 +1,197 @@
+{
+  "id": "mock-heatmap",
+  "section": "4",
+  "type": "heatmap",
+  "title": "MOCK: heatmap with a year slider (invented numbers)",
+  "subtitle": "Tests the heatmap, the color scale centered on 1 and the year slider. Not real data.",
+  "x_label": "Country",
+  "y_label": "Product group (invented groups A to F)",
+  "units": "mock index, 1 = neutral (invented)",
+  "year_slider": true,
+  "mock": true,
+  "data": {
+    "x": [
+      "Senegal",
+      "Côte d'Ivoire",
+      "Ghana",
+      "Mali"
+    ],
+    "y": [
+      "Group A",
+      "Group B",
+      "Group C",
+      "Group D",
+      "Group E",
+      "Group F"
+    ],
+    "zmid": 1,
+    "z": [
+      [
+        2.0,
+        0.0,
+        2.0,
+        0.0
+      ],
+      [
+        0.0,
+        2.0,
+        0.0,
+        2.0
+      ],
+      [
+        2.0,
+        0.0,
+        2.0,
+        0.0
+      ],
+      [
+        0.0,
+        2.0,
+        0.0,
+        2.0
+      ],
+      [
+        2.0,
+        0.0,
+        2.0,
+        0.0
+      ],
+      [
+        0.0,
+        2.0,
+        0.0,
+        2.0
+      ]
+    ],
+    "frames": {
+      "2000": [
+        [
+          2.0,
+          0.5,
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          2.0,
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5,
+          2.0,
+          0.5
+        ],
+        [
+          0.5,
+          0.5,
+          0.5,
+          2.0
+        ],
+        [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "2005": [
+        [
+          3.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "2010": [
+        [
+          2.0,
+          0.0,
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.0,
+          0.0,
+          2.0
+        ],
+        [
+          2.0,
+          0.0,
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.0,
+          0.0,
+          2.0
+        ],
+        [
+          2.0,
+          0.0,
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.0,
+          0.0,
+          2.0
+        ]
+      ]
+    }
+  },
+  "sources": [
+    {
+      "name": "MOCK SOURCE: invented test values, not a real dataset",
+      "url": "https://example.org/mock-data-not-real",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "MOCK chart for testing the website only. Every value is invented and follows an obvious pattern. Never cite it.",
+  "takeaway": "MOCK takeaway. This sentence only tests where the takeaway sits under the chart. It says nothing about Senegal.",
+  "rubric_rows": [
+    "G5",
+    "X4"
+  ],
+  "script": "app/mock/make_mocks.py"
+}

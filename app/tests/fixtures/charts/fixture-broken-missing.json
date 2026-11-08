@@ -1,0 +1,41 @@
+{
+  "id": "fixture-broken-missing",
+  "mock": true,
+  "section": "9",
+  "type": "line",
+  "title": "TEST FIXTURE: broken file with missing fields",
+  "x_label": "Year",
+  "units": "invented test units",
+  "data": {
+    "series": [
+      {
+        "name": "Invented",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "TEST FIXTURE SOURCE",
+      "url": "https://example.org/test-fixture-not-real"
+    }
+  ],
+  "note": "Broken on purpose: no takeaway, no y_label, a source without a date.",
+  "rubric_rows": [
+    "G5"
+  ],
+  "script": "app/tests/make_fixtures.py"
+}

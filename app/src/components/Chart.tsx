@@ -1,0 +1,250 @@
+// Renders any chart file that follows charts/SCHEMA.md: line, bar,
+// stacked_bar, scatter, heatmap (with an optional year slider), radar, table
+// and treemap. Every chart shows its title, axis labels with units, the
+// takeaway right under the chart, the units, the footnote, and each source
+// with its link and retrieval date. A file that breaks the schema shows a
+// visible error box instead of a chart.
+
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react'
+import { useLocation } from 'react-router'
+import { loadJson } from '../lib/data'
+import { buildFigure, sortedFrameKeys } from '../lib/figure'
+import { formatDate, ordinal } from '../lib/format'
+import { useAsync, useMediaQuery } from '../lib/hooks'
+import { assignStyles, focusName, regionName, seriesKey, type StyleInput } from '../lib/peers'
+import { useSiteData } from '../lib/useSiteData'
+import { SERIES_TYPES, type ChartIndexEntry, type ChartSpec, type Rank } from '../lib/types'
+import { isObj, validateChart } from '../lib/validate'
+import { ChartError } from './ChartError'
+import { ChartLegend } from './ChartLegend'
+import { DataTable, TableView } from './DataTable'
+import { usePeerSelection } from '../lib/peerSelection'
+import { PeerSwitcher } from './PeerSwitcher'
+import { PlotlyFigure, type PlotState } from './PlotlyFigure'
+import { YearSlider } from './YearSlider'
+
+/** Loads one chart file listed in the site index and renders it. */
+export function ChartLoader({ entry }: { entry: ChartIndexEntry }) {
+  const state = useAsync(() => loadJson(entry.file), [entry.file])
+  if (state.status === 'loading') {
+    return (
+      <figure className="chart chart-loading" id={`chart-${entry.id}`} data-state="loading" aria-busy="true">
+        <p className="chart-loading-text">Loading chart…</p>
+      </figure>
+    )
+  }
+  if (state.status === 'error') {
+    return <ChartError id={entry.id} sourcePath={entry.source} errors={[state.error]} />
+  }
+  return <Chart raw={state.value} entry={entry} />
+}
+
+/** Renders a chart by id (used by the [[chart:id]] marker in page text). */
+export function ChartById({ id }: { id: string }) {
+  const { index } = useSiteData()
+  const entry = index?.charts.find((c) => c.id === id)
+  if (!entry) {
+    return (
+      <ChartError
+        id={id}
+        errors={[`No chart with the id '${id}' is in the site index. Check the id in the page text and that charts/${id}.json exists.`]}
+      />
+    )
+  }
+  return <ChartLoader entry={entry} />
+}
+
+/** Validates a parsed chart file, then draws it or shows the error box. */
+export function Chart({ raw, entry }: { raw: unknown; entry?: ChartIndexEntry }) {
+  const result = useMemo(() => validateChart(raw, entry?.id), [raw, entry?.id])
+  if (!result.ok) {
+    const id = entry?.id ?? (isObj(raw) && typeof raw.id === 'string' ? raw.id : 'unknown')
+    return <ChartError id={id} sourcePath={entry?.source} errors={result.errors} />
+  }
+  return <ValidChart chart={result.chart} warnings={result.warnings} entry={entry} />
+}
+
+function seriesOf(chart: ChartSpec): StyleInput[] | null {
+  if (chart.type === 'radar') return chart.data.series
+  if (SERIES_TYPES.includes(chart.type)) return (chart.data as { series: StyleInput[] }).series
+  return null
+}
+
+function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: string[]; entry?: ChartIndexEntry }) {
+  const { peers } = useSiteData()
+  const narrow = useMediaQuery('(max-width: 640px)')
+  const titleId = useId()
+  const figRef = useRef<HTMLElement>(null)
+  const location = useLocation()
+  const isMock = chart.mock === true || entry?.mock === true
+
+  const seriesList = useMemo(() => seriesOf(chart), [chart])
+  const selection = usePeerSelection(seriesList, chart.peer_switcher === true, peers)
+  const isVisible = selection?.isVisible
+  const dynamic = selection?.dynamic
+
+  const frameKeys = useMemo(
+    () => (chart.type === 'heatmap' && chart.year_slider === true && chart.data.frames ? sortedFrameKeys(chart) : []),
+    [chart],
+  )
+  const [frameIdx, setFrameIdx] = useState(() => Math.max(0, frameKeys.length - 1))
+  const frameKey = frameKeys.length ? frameKeys[Math.min(frameIdx, frameKeys.length - 1)] : null
+
+  const styled = useMemo(() => {
+    if (!seriesList) return undefined
+    const visibleIdx = seriesList.map((_, i) => i).filter((i) => !isVisible || isVisible(seriesList[i]))
+    const styles = assignStyles(
+      visibleIdx.map((i) => seriesList[i]),
+      peers,
+      dynamic,
+    )
+    return visibleIdx.map((index, k) => ({ index, style: styles[k] }))
+  }, [seriesList, isVisible, dynamic, peers])
+
+  const figure = useMemo(
+    () => (chart.type === 'table' ? null : buildFigure(chart, { narrow, series: styled, frameKey })),
+    [chart, narrow, styled, frameKey],
+  )
+
+  const [plotState, setPlotState] = useState<PlotState>('loading')
+  const state = chart.type === 'table' ? 'ready' : plotState
+
+  const colorOf = useCallback(
+    (key: string) => {
+      if (!styled || !seriesList) return undefined
+      return styled.find((s) => seriesKey(seriesList[s.index]) === key)?.style.color
+    },
+    [styled, seriesList],
+  )
+
+  useEffect(() => {
+    if (warnings.length) console.warn(`Chart ${chart.id}: ${warnings.join(' | ')}`)
+  }, [warnings, chart.id])
+
+  useEffect(() => {
+    if (styled?.some((s) => s.style.overflow)) {
+      console.warn(`Chart ${chart.id}: more than 8 colored series. Extra series are gray. Use fewer series or split the chart.`)
+    }
+  }, [styled, chart.id])
+
+  useEffect(() => {
+    if (location.hash === `#chart-${chart.id}`) figRef.current?.scrollIntoView({ block: 'start' })
+  }, [location.hash, chart.id])
+
+  return (
+    <figure
+      ref={figRef}
+      className={`chart chart-type-${chart.type}${isMock ? ' is-mock' : ''}`}
+      id={`chart-${chart.id}`}
+      data-state={state}
+      aria-labelledby={titleId}
+    >
+      {isMock && (
+        <p className="mock-badge">
+          <span className="mock-badge-icon" aria-hidden="true">
+            !
+          </span>
+          <strong>MOCK CHART.</strong> Invented numbers for testing the website. Not real data.
+        </p>
+      )}
+      <header className="chart-head">
+        <h3 className="chart-title" id={titleId}>
+          {chart.title}
+        </h3>
+        {chart.subtitle && <p className="chart-subtitle">{chart.subtitle}</p>}
+      </header>
+
+      {selection && (
+        <PeerSwitcher selection={selection} focusName={focusName(peers)} colorOf={colorOf} defaultOpen={!narrow} />
+      )}
+      {frameKeys.length > 1 && <YearSlider years={frameKeys} index={frameIdx} onChange={setFrameIdx} />}
+
+      {chart.type === 'table' ? (
+        <DataTable
+          columns={chart.data.columns}
+          rows={chart.data.rows}
+          caption={`${chart.title}. Values in ${chart.units}.`}
+        />
+      ) : (
+        figure && (
+          <>
+            {figure.htmlLegend.length > 0 && <ChartLegend items={figure.htmlLegend} />}
+            <PlotlyFigure
+            data={figure.data}
+            layout={figure.layout}
+            config={figure.config}
+            height={figure.height}
+            ariaLabel={figure.ariaLabel}
+            onState={setPlotState}
+            />
+          </>
+        )
+      )}
+
+      <p className="chart-takeaway">
+        <span className="chart-label">Takeaway.</span> {chart.takeaway}
+      </p>
+      {chart.rank && <RankLine rank={chart.rank} region={regionName(peers)} />}
+
+      <div className="chart-foot">
+        <p className="chart-units">
+          <span className="chart-label">Units:</span> {chart.units}
+        </p>
+        <p className="chart-note">
+          <span className="chart-label">Note:</span> {chart.note}
+        </p>
+        <p className="chart-sources">
+          <span className="chart-label">{chart.sources.length > 1 ? 'Sources:' : 'Source:'}</span>{' '}
+          {chart.sources.map((s, i) => (
+            <span key={i} className="chart-source">
+              {i > 0 ? ' ' : ''}
+              <a href={s.url} target="_blank" rel="noopener noreferrer">
+                {s.name}
+              </a>
+              , retrieved {formatDate(s.retrieved)}.
+            </span>
+          ))}
+        </p>
+        {figure && (
+          <TableView
+            chartId={chart.id}
+            columns={figure.table.columns}
+            rows={figure.table.rows}
+            caption={figure.table.caption}
+          />
+        )}
+        <p className="chart-meta">
+          Chart file <code>{entry?.source ?? `charts/${chart.id}.json`}</code>, made by <ScriptRef path={chart.script} />.
+          Rubric {chart.rubric_rows.length > 1 ? 'rows' : 'row'} {chart.rubric_rows.join(', ')}.
+        </p>
+      </div>
+    </figure>
+  )
+}
+
+function RankLine({ rank, region }: { rank: Rank; region: string }) {
+  const parts: string[] = []
+  if (typeof rank.global === 'number') {
+    parts.push(`${ordinal(rank.global)}${rank.global_n ? ` of ${rank.global_n}` : ''} worldwide`)
+  }
+  if (typeof rank.regional === 'number') {
+    parts.push(`${ordinal(rank.regional)}${rank.regional_n ? ` of ${rank.regional_n}` : ''} in ${region}`)
+  }
+  if (!parts.length) return null
+  const label = `Rank${rank.index ? ` on ${rank.index}` : ''}${rank.year ? ` (${rank.year})` : ''}:`
+  return (
+    <p className="chart-rank">
+      <span className="chart-label">{label}</span> {parts.join(', ')}.
+    </p>
+  )
+}
+
+function ScriptRef({ path }: { path: string }) {
+  const repo = (import.meta.env.VITE_REPO_URL ?? '').replace(/\/+$/, '')
+  if (!repo) return <code>{path}</code>
+  return (
+    <a href={`${repo}/blob/main/${path}`} target="_blank" rel="noopener noreferrer">
+      <code>{path}</code>
+    </a>
+  )
+}

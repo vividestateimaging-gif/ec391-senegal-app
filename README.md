@@ -1,0 +1,20 @@
+# EC391 Senegal Country App (Group 1)
+
+Live site: _(added in Phase 3)_
+
+A data-driven portrait of Senegal's trade and foreign direct investment, built for EC391 International Trade (Prof. Natalia Ramondo, Boston University, Fall 2026).
+
+| File | What it is |
+|---|---|
+| `BUILD-MAP.md` | The full plan: phases, agents, extras, calendar |
+| `WORKFLOW.md` | Every task, owner, dependency and date (v2) |
+| `DECISIONS.md` | Approved decisions (Gate 1 and later) |
+| `approvals/` | What's waiting on Ramondo, the group and Cayden, with the messages to send |
+| `KICKOFF-PROMPTS.md` | Copy-paste prompts for each wave |
+| `RUBRIC-CHECKLIST.md` | Every requirement in her guidelines and its status |
+| `SOURCES.md` | Approved data sources |
+| `TEAM.md` | Review areas, approval rounds, message drafts |
+| `CONTRIBUTIONS.md` | Who did what |
+| `CLAUDE.md` | Rules every AI session follows |
+| `AI-CHECKS.md` | Where we caught AI output being wrong |
+| `prompt-log/` | Automatic prompt log (submitted with the link) |

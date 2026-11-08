@@ -1,0 +1,2 @@
+file,url,retrieved,sha256,bytes,data_source,last_updated,rows,check
+data/raw/pwt/pwt110.xlsx,https://dataverse.nl/api/access/datafile/554105,2026-11-07,7b337e94f39dfe304bc459e433f8ce0624496c812707ae0c924888f5142b3ab3,5839841,"Penn World Table 11.0 (Feenstra, Inklaar and Timmer), published 2025-10-07, DOI 10.34894/FABVLR, CC BY 4.0","Fri, 10 Oct 2025 11:48:43 GMT",,content-type application/vnd.openxmlformats-officedocument.spreadsheetml.sheet

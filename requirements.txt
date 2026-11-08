@@ -1,0 +1,11 @@
+pandas
+pyarrow
+statsmodels
+requests
+openpyxl
+xlrd
+defusedxml
+py7zr
+pycountry
+pypdf
+pdfplumber

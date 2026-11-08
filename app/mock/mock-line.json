@@ -1,0 +1,338 @@
+{
+  "id": "mock-line",
+  "section": "3",
+  "type": "line",
+  "title": "MOCK: line chart test with invented numbers",
+  "subtitle": "Tests lines, end labels, a missing value and the peer switcher. Not real data.",
+  "x_label": "Year",
+  "y_label": "Mock index, points (invented)",
+  "units": "mock index points (invented, no real meaning)",
+  "peer_switcher": true,
+  "mock": true,
+  "data": {
+    "series": [
+      {
+        "name": "Senegal",
+        "iso3": "SEN",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "y": [
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50,
+          55
+        ]
+      },
+      {
+        "name": "Côte d'Ivoire",
+        "iso3": "CIV",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "y": [
+          55,
+          50,
+          45,
+          40,
+          35,
+          30,
+          25,
+          20,
+          15,
+          10
+        ]
+      },
+      {
+        "name": "Ghana",
+        "iso3": "GHA",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "y": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      },
+      {
+        "name": "Mali",
+        "iso3": "MLI",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "y": [
+          20,
+          40,
+          20,
+          40,
+          null,
+          40,
+          20,
+          40,
+          20,
+          40
+        ]
+      },
+      {
+        "name": "Sub-Saharan Africa",
+        "iso3": "SSF",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "y": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18
+        ]
+      },
+      {
+        "name": "Benin",
+        "iso3": "BEN",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "y": [
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50
+        ]
+      },
+      {
+        "name": "Togo",
+        "iso3": "TGO",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "y": [
+          5,
+          10,
+          5,
+          10,
+          5,
+          10,
+          5,
+          10,
+          5,
+          10
+        ]
+      },
+      {
+        "name": "Nigeria",
+        "iso3": "NGA",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "y": [
+          60,
+          55,
+          50,
+          45,
+          40,
+          35,
+          30,
+          25,
+          20,
+          15
+        ]
+      },
+      {
+        "name": "Burkina Faso",
+        "iso3": "BFA",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "y": [
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25
+        ]
+      },
+      {
+        "name": "Niger",
+        "iso3": "NER",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "y": [
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45
+        ]
+      },
+      {
+        "name": "The Gambia",
+        "iso3": "GMB",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "y": [
+          35,
+          40,
+          35,
+          40,
+          35,
+          40,
+          35,
+          40,
+          35,
+          40
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "MOCK SOURCE: invented test values, not a real dataset",
+      "url": "https://example.org/mock-data-not-real",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "MOCK chart for testing the website only. Every value is invented and follows an obvious pattern. Never cite it.",
+  "takeaway": "MOCK takeaway. This sentence only tests where the takeaway sits under the chart. It says nothing about Senegal.",
+  "rubric_rows": [
+    "G5",
+    "X4"
+  ],
+  "script": "app/mock/make_mocks.py"
+}

@@ -1,0 +1,128 @@
+{
+  "id": "mock-radar",
+  "section": "2",
+  "type": "radar",
+  "title": "MOCK: radar chart test (invented numbers)",
+  "subtitle": "Tests the radar chart, the rank line and the peer switcher. Not real data.",
+  "units": "mock score from 0 to 100 (invented)",
+  "peer_switcher": true,
+  "rank": {
+    "global": 1,
+    "global_n": 3,
+    "regional": 2,
+    "regional_n": 2,
+    "year": 2000,
+    "index": "the MOCK index"
+  },
+  "mock": true,
+  "data": {
+    "axes": [
+      "Mock dimension 1",
+      "Mock dimension 2",
+      "Mock dimension 3",
+      "Mock dimension 4",
+      "Mock dimension 5",
+      "Mock dimension 6"
+    ],
+    "series": [
+      {
+        "name": "Senegal",
+        "iso3": "SEN",
+        "values": [
+          10,
+          20,
+          30,
+          40,
+          50,
+          60
+        ]
+      },
+      {
+        "name": "Côte d'Ivoire",
+        "iso3": "CIV",
+        "values": [
+          60,
+          50,
+          40,
+          30,
+          20,
+          10
+        ]
+      },
+      {
+        "name": "Ghana",
+        "iso3": "GHA",
+        "values": [
+          50,
+          50,
+          50,
+          50,
+          50,
+          50
+        ]
+      },
+      {
+        "name": "Mali",
+        "iso3": "MLI",
+        "values": [
+          20,
+          80,
+          20,
+          80,
+          20,
+          80
+        ]
+      },
+      {
+        "name": "Sub-Saharan Africa",
+        "iso3": "SSF",
+        "values": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40
+        ]
+      },
+      {
+        "name": "Togo",
+        "iso3": "TGO",
+        "values": [
+          90,
+          90,
+          90,
+          90,
+          90,
+          90
+        ]
+      },
+      {
+        "name": "Benin",
+        "iso3": "BEN",
+        "values": [
+          70,
+          70,
+          70,
+          70,
+          70,
+          70
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "MOCK SOURCE: invented test values, not a real dataset",
+      "url": "https://example.org/mock-data-not-real",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "MOCK chart for testing the website only. Every value is invented and follows an obvious pattern. Never cite it.",
+  "takeaway": "MOCK takeaway. This sentence only tests where the takeaway sits under the chart. It says nothing about Senegal.",
+  "rubric_rows": [
+    "G5",
+    "X4"
+  ],
+  "script": "app/mock/make_mocks.py"
+}

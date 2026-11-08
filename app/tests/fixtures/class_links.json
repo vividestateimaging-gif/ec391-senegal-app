@@ -1,0 +1,5 @@
+[
+  {"section": "3", "concept": "TEST concept for section 3", "lecture_date": "2026-10-01", "reading": "TEST reading", "one_line": "TEST line about how section 3 applies this idea.", "source_file": "notes/test-secret-path.md"},
+  {"section": "gravity", "concept": "TEST concept for gravity", "lecture_date": null, "reading": null, "one_line": "TEST line for the gravity part.", "source_file": "notes/test-secret-path-2.md"},
+  {"section": "4", "concept": "TEST concept for section 4", "lecture_date": "2026-10-08", "reading": null, "one_line": "TEST line for section 4.", "source_file": "notes/test-3.md"}
+]

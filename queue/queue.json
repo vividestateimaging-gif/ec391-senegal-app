@@ -1,0 +1,635 @@
+{
+  "project": "EC391 Senegal Country App",
+  "created": "2026-11-08",
+  "max_parallel_agents": 3,
+  "max_attempts": 2,
+  "tasks": [
+    {
+      "id": "T2.5",
+      "title": "Comparative advantage and Heckscher-Ohlin",
+      "wave": "2A",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "fable",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.5",
+      "done_when": "Rows 4.1-4.4 answered in analysis/s4/takeaways.md, charts/s4-* pass the validator",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T2.4",
+      "title": "Gravity regression",
+      "wave": "2A",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "fable",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.4",
+      "done_when": "Row 3.7 answered, every coefficient has a plain-English line, charts/gravity-* pass",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T2.3",
+      "title": "Openness and trade patterns",
+      "wave": "2A",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "fable",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.3",
+      "done_when": "Rows 3.1-3.6 answered, charts/s3-* pass",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T2.6",
+      "title": "Global value chains",
+      "wave": "2B",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "fable",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.6",
+      "done_when": "Rows 5.1-5.4 answered, charts/s5-* pass",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T2.2",
+      "title": "Macro, business climate, governance",
+      "wave": "2B",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "opus",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.2",
+      "done_when": "Rows 2.1-2.7 answered, charts/s2-* pass",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T2.1",
+      "title": "Country profile",
+      "wave": "2B",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "opus",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.1",
+      "done_when": "Rows 1.1-1.3 answered, charts/s1-* pass",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T2.7",
+      "title": "FDI",
+      "wave": "2C",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "opus",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.7",
+      "done_when": "Rows 6.1-6.7 answered (limits stated), charts/s6-* pass",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T2.8",
+      "title": "Trade policy",
+      "wave": "2C",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "opus",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.8",
+      "done_when": "Rows 7.1-7.7 answered, charts/s7-* pass",
+      "status": "todo",
+      "attempts": 0,
+      "notes": "Investment treaties are DONE: data/clean/policy_bits.csv (29 BITs, 21 in force, plus 15 treaties with investment provisions) from the UNCTAD IIA Navigator, saved Nov 8 via Cayden's browser. Use it directly, don't run clean_unctad_iia.py"
+    },
+    {
+      "id": "D-ANSD",
+      "title": "Download ANSD monthly foreign trade bulletins (BMSCE) 2023-2026",
+      "wave": "2C",
+      "kind": "agent",
+      "agent": "data-puller",
+      "model": "opus",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "queue/queue.json notes (follow-up pull)",
+      "done_when": "data/raw/ansd/ holds the BMSCE PDFs from Jan 2023 to the latest month, data/clean/ansd_bmsce_monthly.csv has monthly total exports, imports and hydrocarbon (crude oil, gas) exports in FCFA, manifest part written. If ansd.sn can't be reached from the Mac, mark needs_human with the list of bulletin pages",
+      "status": "todo",
+      "attempts": 0,
+      "notes": "ANSD (ansd.sn) is an approved national source and loads from Cayden's Mac. Its home page lists 'BMSCE' monthly bulletins (Bulletin Mensuel des Statistiques du Commerce Exterieur) up to September 2026. Find each bulletin page on ansd.sn, download its PDF, extract the monthly totals and the hydrocarbon lines. Never sign in. Feeds the case study (month-by-month oil ramp-up chart)."
+    },
+    {
+      "id": "T2.9",
+      "title": "Case study (Option A)",
+      "wave": "2C",
+      "kind": "agent",
+      "agent": "case-study-lead",
+      "model": "fable",
+      "depends_on": [
+        "D-ANSD"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.9",
+      "done_when": "Rows 9.1-9.2 answered with limits, charts/s9-* pass",
+      "status": "todo",
+      "attempts": 0,
+      "notes": "Build Option A unless reviews/group-feedback-1.md or DECISIONS.md says otherwise. Use data/clean/ansd_bmsce_monthly.csv for a month-by-month oil ramp-up chart if D-ANSD produced it"
+    },
+    {
+      "id": "T2.10",
+      "title": "Merge Wave 2 and write wave2-report",
+      "wave": "2",
+      "kind": "main",
+      "agent": "main",
+      "model": "opus",
+      "depends_on": [
+        "T2.1",
+        "T2.2",
+        "T2.3",
+        "T2.4",
+        "T2.5",
+        "T2.6",
+        "T2.7",
+        "T2.8",
+        "T2.9"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.10",
+      "done_when": "Validator passes, RUBRIC-CHECKLIST statuses updated, reviews/wave2-report.md written",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "G2-REVIEW",
+      "title": "Gate 2 review sheet for Cayden (does not block)",
+      "wave": "2",
+      "kind": "main",
+      "agent": "main",
+      "model": "opus",
+      "depends_on": [
+        "T2.10"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md GATE 2",
+      "done_when": "reviews/gate2-review.md lists every takeaway and AI-CHECKS candidate with space for Cayden's notes; queue/NEEDS-YOU.md tells him to read it",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T3.1",
+      "title": "Profile and governance pages",
+      "wave": "3",
+      "kind": "agent",
+      "agent": "research-writer",
+      "model": "opus",
+      "depends_on": [
+        "T2.10"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 3 T3.1",
+      "done_when": "content/s1.md and content/s2.md written, every claim cited",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T3.2",
+      "title": "Trade policy page",
+      "wave": "3",
+      "kind": "agent",
+      "agent": "research-writer",
+      "model": "opus",
+      "depends_on": [
+        "T2.10"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 3 T3.2",
+      "done_when": "content/s7.md written, every claim cited",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T3.3",
+      "title": "Case study page",
+      "wave": "3",
+      "kind": "agent",
+      "agent": "case-study-lead",
+      "model": "fable",
+      "depends_on": [
+        "T2.10"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 3 T3.3",
+      "done_when": "content/s9.md written, every claim cited",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T3.4",
+      "title": "Text for sections 3 to 6 and gravity",
+      "wave": "3",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "fable",
+      "depends_on": [
+        "T2.10"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 3 T3.4",
+      "done_when": "content/s3.md to s6.md and content/gravity.md written",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T3.5",
+      "title": "Home page",
+      "wave": "3",
+      "kind": "agent",
+      "agent": "research-writer",
+      "model": "opus",
+      "depends_on": [
+        "T3.1",
+        "T3.2",
+        "T3.3",
+        "T3.4"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 3 T3.5",
+      "done_when": "content/home.md written with 5 headline findings",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T4.1",
+      "title": "Wire charts, text and From-class boxes",
+      "wave": "4",
+      "kind": "agent",
+      "agent": "app-builder",
+      "model": "opus",
+      "depends_on": [
+        "T3.5"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 4 T4.1",
+      "done_when": "npm run build passes, every page renders",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T4.2",
+      "title": "Peer switcher and year slider",
+      "wave": "4",
+      "kind": "agent",
+      "agent": "app-builder",
+      "model": "opus",
+      "depends_on": [
+        "T4.1"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 4 T4.2",
+      "done_when": "Controls work on the right charts, render test passes",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T4.3",
+      "title": "Methods and Prompt Log pages",
+      "wave": "4",
+      "kind": "agent",
+      "agent": "app-builder",
+      "model": "opus",
+      "depends_on": [
+        "T4.1"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 4 T4.3",
+      "done_when": "Both pages render with real content",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T4.4",
+      "title": "Deploy to Vercel",
+      "wave": "4",
+      "kind": "main",
+      "agent": "app-builder",
+      "model": "opus",
+      "depends_on": [
+        "T4.2",
+        "T4.3"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 4 T4.4",
+      "done_when": "Live URL in README.md",
+      "status": "todo",
+      "attempts": 0,
+      "notes": "If the Vercel CLI is not logged in, mark needs_human and let Wave 5 check the local build (npm run build + npm run preview)"
+    },
+    {
+      "id": "T5.1",
+      "title": "Number verifier",
+      "wave": "5",
+      "kind": "agent",
+      "agent": "number-verifier",
+      "model": "opus",
+      "depends_on": [
+        "T4.2",
+        "T4.3"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.1",
+      "done_when": "reviews/verify-report.md written",
+      "status": "todo",
+      "attempts": 0,
+      "notes": "Start in a fresh context. Use the live URL if README.md has one, else the local build"
+    },
+    {
+      "id": "T5.2",
+      "title": "Claim checker",
+      "wave": "5",
+      "kind": "agent",
+      "agent": "claim-checker",
+      "model": "fable",
+      "depends_on": [
+        "T4.2",
+        "T4.3"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.2",
+      "done_when": "reviews/claims-report.md written",
+      "status": "todo",
+      "attempts": 0,
+      "notes": "Fresh context"
+    },
+    {
+      "id": "T5.3",
+      "title": "Ramondo grader",
+      "wave": "5",
+      "kind": "agent",
+      "agent": "ramondo-grader",
+      "model": "fable",
+      "depends_on": [
+        "T4.2",
+        "T4.3"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.3",
+      "done_when": "reviews/grade-report.md written",
+      "status": "todo",
+      "attempts": 0,
+      "notes": "Fresh context"
+    },
+    {
+      "id": "T5.4",
+      "title": "Fix loop",
+      "wave": "5",
+      "kind": "main",
+      "agent": "main",
+      "model": "opus",
+      "depends_on": [
+        "T5.1",
+        "T5.2",
+        "T5.3"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.4",
+      "done_when": "Zero number mismatches, zero failed claims, grader 90+ on the 80% it can see. Max 3 fix rounds, then needs_human with reviews/gate3-questions.md",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "G3-REVIEW",
+      "title": "Gate 3 review sheet for Cayden (does not block)",
+      "wave": "5",
+      "kind": "main",
+      "agent": "main",
+      "model": "opus",
+      "depends_on": [
+        "T5.4"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md GATE 3",
+      "done_when": "reviews/gate3-review.md with the live link, what changed, and reviews/gate3-questions.md; NEEDS-YOU.md updated",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "P2-BUILD",
+      "title": "Build Packet 2 for the group",
+      "wave": "6",
+      "kind": "agent",
+      "agent": "packet-builder",
+      "model": "opus",
+      "depends_on": [
+        "T5.4"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md Phase 6 P2",
+      "done_when": "approvals/Packet-2 message + one-page PDF, reply-by date Tue Nov 24",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "P2-SEND",
+      "title": "Send Packet 2 to the group",
+      "wave": "6",
+      "kind": "human",
+      "agent": "cayden",
+      "model": "",
+      "depends_on": [
+        "P2-BUILD"
+      ],
+      "not_before": null,
+      "workflow_ref": "approvals/",
+      "done_when": "Cayden sends it and drops replies in inbox/",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T6.1",
+      "title": "Office hours prep sheet",
+      "wave": "6",
+      "kind": "main",
+      "agent": "main",
+      "model": "opus",
+      "depends_on": [
+        "T5.4"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md T6.1",
+      "done_when": "reviews/office-hours.md written",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T6.0",
+      "title": "Class links refresh",
+      "wave": "6",
+      "kind": "agent",
+      "agent": "class-linker",
+      "model": "opus",
+      "depends_on": [],
+      "not_before": "2026-11-24",
+      "workflow_ref": "WORKFLOW.md T6.0",
+      "done_when": "config/class_links.json refreshed from the newest notes",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T6.3",
+      "title": "Full recheck after group and Ramondo feedback",
+      "wave": "6",
+      "kind": "main",
+      "agent": "main",
+      "model": "opus",
+      "depends_on": [
+        "T5.4",
+        "T6.0"
+      ],
+      "not_before": "2026-11-30",
+      "workflow_ref": "WORKFLOW.md T6.3",
+      "done_when": "All inbox feedback applied, checkers re-run clean",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T6.4",
+      "title": "Slides (only if presentations are confirmed in DECISIONS.md)",
+      "wave": "6",
+      "kind": "agent",
+      "agent": "slide-builder",
+      "model": "opus",
+      "depends_on": [
+        "T6.3"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md T6.4",
+      "done_when": "Slides built, or task marked skipped because presentations are not confirmed",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "P3-BUILD",
+      "title": "Build Packet 3 (final sign-off)",
+      "wave": "6",
+      "kind": "agent",
+      "agent": "packet-builder",
+      "model": "opus",
+      "depends_on": [
+        "T6.3"
+      ],
+      "not_before": "2026-12-04",
+      "workflow_ref": "WORKFLOW.md Phase 6 P3",
+      "done_when": "approvals/Packet-3 message + PDF, reply-by Mon Dec 7",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "P3-SEND",
+      "title": "Send Packet 3 to the group",
+      "wave": "6",
+      "kind": "human",
+      "agent": "cayden",
+      "model": "",
+      "depends_on": [
+        "P3-BUILD"
+      ],
+      "not_before": null,
+      "workflow_ref": "approvals/",
+      "done_when": "Cayden sends it and drops replies in inbox/",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T6.5",
+      "title": "Freeze: final checks, tag v1.0",
+      "wave": "6",
+      "kind": "main",
+      "agent": "main",
+      "model": "opus",
+      "depends_on": [
+        "P3-BUILD"
+      ],
+      "not_before": "2026-12-07",
+      "workflow_ref": "WORKFLOW.md T6.5",
+      "done_when": "Checkers clean, tag v1.0",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T7",
+      "title": "Build the submission bundle",
+      "wave": "7",
+      "kind": "main",
+      "agent": "main",
+      "model": "opus",
+      "depends_on": [
+        "T6.5"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md T7",
+      "done_when": "submission/ ready, every RUBRIC-CHECKLIST row verified",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T7-UPLOAD",
+      "title": "Upload to Blackboard",
+      "wave": "7",
+      "kind": "human",
+      "agent": "cayden",
+      "model": "",
+      "depends_on": [
+        "T7"
+      ],
+      "not_before": null,
+      "workflow_ref": "submission/",
+      "done_when": "Cayden uploads and confirms",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+iso3,wb_fiscal_year,fiscal_year_start,gni_data_year,income_group_code,income_group
+SEN,FY89,1989,1987,LM,Lower middle income
+SEN,FY90,1990,1988,LM,Lower middle income
+SEN,FY91,1991,1989,LM,Lower middle income
+SEN,FY92,1992,1990,LM,Lower middle income
+SEN,FY93,1993,1991,LM,Lower middle income
+SEN,FY94,1994,1992,LM,Lower middle income
+SEN,FY95,1995,1993,LM,Lower middle income
+SEN,FY96,1996,1994,L,Low income
+SEN,FY97,1997,1995,L,Low income
+SEN,FY98,1998,1996,L,Low income
+SEN,FY99,1999,1997,L,Low income
+SEN,FY00,2000,1998,L,Low income
+SEN,FY01,2001,1999,L,Low income
+SEN,FY02,2002,2000,L,Low income
+SEN,FY03,2003,2001,L,Low income
+SEN,FY04,2004,2002,L,Low income
+SEN,FY05,2005,2003,L,Low income
+SEN,FY06,2006,2004,L,Low income
+SEN,FY07,2007,2005,L,Low income
+SEN,FY08,2008,2006,L,Low income
+SEN,FY09,2009,2007,L,Low income
+SEN,FY10,2010,2008,L,Low income
+SEN,FY11,2011,2009,LM,Lower middle income
+SEN,FY12,2012,2010,LM,Lower middle income
+SEN,FY13,2013,2011,LM,Lower middle income
+SEN,FY14,2014,2012,LM,Lower middle income
+SEN,FY15,2015,2013,LM,Lower middle income
+SEN,FY16,2016,2014,LM,Lower middle income
+SEN,FY17,2017,2015,L,Low income
+SEN,FY18,2018,2016,L,Low income
+SEN,FY19,2019,2017,L,Low income
+SEN,FY20,2020,2018,LM,Lower middle income
+SEN,FY21,2021,2019,LM,Lower middle income
+SEN,FY22,2022,2020,LM,Lower middle income
+SEN,FY23,2023,2021,LM,Lower middle income
+SEN,FY24,2024,2022,LM,Lower middle income
+SEN,FY25,2025,2023,LM,Lower middle income

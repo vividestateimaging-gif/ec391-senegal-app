@@ -1,0 +1,78 @@
+{
+  "id": "fixture-stacked-bar",
+  "mock": true,
+  "section": "3",
+  "type": "stacked_bar",
+  "title": "TEST FIXTURE: stacked bars over years",
+  "units": "invented test units",
+  "data": {
+    "series": [
+      {
+        "name": "Invented part one",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Invented part two",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "name": "Invented part three",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          3,
+          2,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "TEST FIXTURE SOURCE: invented values",
+      "url": "https://example.org/test-fixture-not-real",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Test fixture for the render test. Every value is invented.",
+  "takeaway": "Test takeaway for this fixture. It says nothing about Senegal.",
+  "rubric_rows": [
+    "G5"
+  ],
+  "script": "app/tests/make_fixtures.py",
+  "x_label": "Year",
+  "y_label": "Invented total (test units)"
+}

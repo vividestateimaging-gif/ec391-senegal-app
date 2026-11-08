@@ -1,0 +1,308 @@
+{
+ "data/raw/bceao/bceao_bdp_peg_senegal_2019.pdf": {
+  "accept_header": "",
+  "bytes": 2106153,
+  "note": "Annual BOP and IIP report for 2019 (French, amounts in CFA francs).",
+  "retrieved": "2026-11-07",
+  "sha256": "bea1f8c7d231fc379d3e3526f2d3d1a0688c09e8b7cf560a06fc3107a377725e",
+  "source": "BCEAO, Balance des paiements et position exterieure globale du Senegal",
+  "url": "https://www.bceao.int/sites/default/files/2020-12/Balance%20des%20paiements%20et%20position%20ext%C3%A9rieure%20globale%20du%20S%C3%A9n%C3%A9gal%20-%202019.pdf"
+ },
+ "data/raw/bceao/bceao_bdp_peg_senegal_2020.pdf": {
+  "accept_header": "",
+  "bytes": 2124313,
+  "note": "Annual BOP and IIP report for 2020 (French, amounts in CFA francs).",
+  "retrieved": "2026-11-07",
+  "sha256": "252df85d5fd6ca2432a8691e3678f98d2dc7021d4693f15cfc1e21dca3d19d0e",
+  "source": "BCEAO, Balance des paiements et position exterieure globale du Senegal",
+  "url": "https://www.bceao.int/sites/default/files/2022-05/Balance%20des%20paiements%20et%20position%20ext%C3%A9rieure%20globale%20du%20S%C3%A9n%C3%A9gal%202020.pdf"
+ },
+ "data/raw/bceao/bceao_bdp_peg_senegal_2021.pdf": {
+  "accept_header": "",
+  "bytes": 2682421,
+  "note": "Annual BOP and IIP report for 2021 (French, amounts in CFA francs).",
+  "retrieved": "2026-11-07",
+  "sha256": "2ebbb5abe5d55143eea98b5d3e32bcaaca638f020a59859a93c38e8a2f451459",
+  "source": "BCEAO, Balance des paiements et position exterieure globale du Senegal",
+  "url": "https://www.bceao.int/sites/default/files/2023-01/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202021%20-%20S%C3%A9n%C3%A9gal.pdf"
+ },
+ "data/raw/bceao/bceao_bdp_peg_senegal_2022.pdf": {
+  "accept_header": "",
+  "bytes": 2068116,
+  "note": "Annual BOP and IIP report for 2022 (French, amounts in CFA francs).",
+  "retrieved": "2026-11-07",
+  "sha256": "0d0ec0b12d942f1651cd0ae7f17971dbe4323fd6a418dd30a6d7983807242d3f",
+  "source": "BCEAO, Balance des paiements et position exterieure globale du Senegal",
+  "url": "https://www.bceao.int/sites/default/files/2024-05/BDP%20SENEGAL-2022.pdf"
+ },
+ "data/raw/bceao/bceao_bdp_peg_senegal_2024.pdf": {
+  "accept_header": "",
+  "bytes": 6055592,
+  "note": "Annual BOP and IIP report for 2024 (French, amounts in CFA francs).",
+  "retrieved": "2026-11-07",
+  "sha256": "ee8e7794d2ad85f337d6c1536edcda973f3f7f322cb3b131e332fdb38a133395",
+  "source": "BCEAO, Balance des paiements et position exterieure globale du Senegal",
+  "url": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf"
+ },
+ "data/raw/imf/imf_bop_di_flows.csv": {
+  "accept_header": "application/vnd.sdmx.data+csv;version=2.0.0",
+  "bytes": 869709,
+  "note": "Direct investment financial flows (assets, liabilities, net) by instrument, USD, SEN and peers.",
+  "retrieved": "2026-11-07",
+  "sha256": "9692cbd5f4afcf6217079b311d19fac82efea6f78bb72284ab5d9844180e2471",
+  "source": "IMF BOP, api.imf.org SDMX 3.0",
+  "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/BOP/21.0.0/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.A_NFA_T+L_NIL_T+NNAFANIL_T.D_F+D_F5+D_F5A+D_F5B+D_FL.USD.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE"
+ },
+ "data/raw/imf/imf_dip_SEN_all_indicators.csv": {
+  "accept_header": "application/vnd.sdmx.data+csv;version=2.0.0",
+  "bytes": 3333500,
+  "note": "Senegal inward and outward direct investment positions by counterpart economy. DV_TYPE O = reported by Senegal, SCC = derived from partner reports.",
+  "retrieved": "2026-11-07",
+  "sha256": "813782685487646ff77e7462a8f7057ab3fd10401215ba965bc364d59efda6c5",
+  "source": "IMF DIP (formerly CDIS), api.imf.org SDMX 3.0",
+  "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE"
+ },
+ "data/raw/imf/imf_dip_codelist_country.json": {
+  "accept_header": "",
+  "bytes": 124765,
+  "note": "Counterpart economy codes and names (ISO3 plus IMF group codes).",
+  "retrieved": "2026-11-07",
+  "sha256": "071ac9d083a87e36c1dcc3b50c899df278958661005cb991902d16b489b8653d",
+  "source": "IMF DIP codelist",
+  "url": "https://api.imf.org/external/sdmx/3.0/structure/codelist/IMF.STA/CL_DIP_COUNTRY/+"
+ },
+ "data/raw/imf/imf_dip_peers_totals.csv": {
+  "accept_header": "application/vnd.sdmx.data+csv;version=2.0.0",
+  "bytes": 9910760,
+  "note": "WAEMU/ECOWAS peers: total inward and outward DI positions by counterpart, official and derived.",
+  "retrieved": "2026-11-07",
+  "sha256": "dcb8d8c7f55a16ef1ba393f54ed7b5472a51235da6d388742cd5b77879b9ca0e",
+  "source": "IMF DIP (formerly CDIS), api.imf.org SDMX 3.0",
+  "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.*.INWD_D_NETLA_FALL_ALL+OTWD_D_NETAL_FALL_ALL.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE"
+ },
+ "data/raw/imf/imf_iip_di_positions.csv": {
+  "accept_header": "application/vnd.sdmx.data+csv;version=2.0.0",
+  "bytes": 161245,
+  "note": "Direct investment positions (assets, liabilities) by instrument, USD, SEN and peers.",
+  "retrieved": "2026-11-07",
+  "sha256": "bcc9cb34c3f4e850a819985c624fb33cd7f24a3e906f2d9e1e85144a72dbabf8",
+  "source": "IMF IIP, api.imf.org SDMX 3.0",
+  "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/IIP/13.0.0/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.A_P+L_P.D_F+D_F5+D_FL.USD.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE"
+ },
+ "data/raw/oecd_fdi/oecd_fdi_by_counterpart_SEN.csv": {
+  "accept_header": "",
+  "bytes": 4075831,
+  "note": "OECD reporters' FDI positions and flows with Senegal as counterpart, USD, directional inward and outward.",
+  "retrieved": "2026-11-07",
+  "sha256": "4237f00f687ff181fa31bc62949e8a180dc697ba90e43c0b09fad00ae7931c15",
+  "source": "OECD FDI statistics (BMD4), sdmx.oecd.org",
+  "url": "https://sdmx.oecd.org/public/rest/data/OECD.DAF.INV,DSD_FDI@DF_FDI_CTRY_IND_SUMM,1.0/.LE_FA_F+LE_FA_F5+LE_FA_FL+T_FA_F+T_FA_F5A+T_FA_F5B+T_FA_FL.USD_EXC......SEN...A.?dimensionAtObservation=AllDimensions&format=csvfilewithlabels"
+ },
+ "data/raw/unctad_bilateral/webdiaeia2014d3_SEN.xls": {
+  "accept_header": "",
+  "bytes": 117248,
+  "note": "Senegal FDI flows and stocks by partner, 2001-2012, mostly from partner reports.",
+  "retrieved": "2026-11-07",
+  "sha256": "b216cb4834bfae42cca74363dc723d3eb4c767757d4014e6bbde2ea7e10f6623",
+  "source": "UNCTAD Bilateral FDI Statistics (2014 release)",
+  "url": "https://unctad.org/system/files/non-official-document/webdiaeia2014d3_SEN.xls"
+ },
+ "data/raw/unctad_wir/wir2026_ch01_en.pdf": {
+  "accept_header": "",
+  "bytes": 3466807,
+  "note": "Chapter I, International investment trends (Africa section, no Senegal mention).",
+  "retrieved": "2026-11-07",
+  "sha256": "a162ebcf8331a0800eb28234b1519c2894c344e855c1b32174453bc800bd519e",
+  "source": "UNCTAD World Investment Report 2026",
+  "url": "https://unctad.org/system/files/official-document/wir2026_ch01_en.pdf"
+ },
+ "data/raw/unctad_wir/wir2026_ch02_en.pdf": {
+  "accept_header": "",
+  "bytes": 1853647,
+  "note": "Chapter II, Investment policy trends (mentions Senegal digital investment platform).",
+  "retrieved": "2026-11-07",
+  "sha256": "bee7393e7ee3bc93ed2b3ce4006241bf139fe9370edf5c829e1ecdf4286c7cee",
+  "source": "UNCTAD World Investment Report 2026",
+  "url": "https://unctad.org/system/files/official-document/wir2026_ch02_en.pdf"
+ },
+ "data/raw/unctad_wir/wir26_tab01.xlsx": {
+  "accept_header": "",
+  "bytes": 127497,
+  "note": "Annex table 01: FDI inflows by region and economy 1990-2025.",
+  "retrieved": "2026-11-07",
+  "sha256": "fcdb7d117478f033c76214703d1689e3c9cc4d3677c8a5dde80b912de4bcb0ab",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab01.xlsx"
+ },
+ "data/raw/unctad_wir/wir26_tab02.xlsx": {
+  "accept_header": "",
+  "bytes": 110963,
+  "note": "Annex table 02: FDI outflows by region and economy 1990-2025.",
+  "retrieved": "2026-11-07",
+  "sha256": "0cb406c1c3dfc2cd47bb92f5bf8cf452ea717c098b6e1a95a513171e656ec477",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab02.xlsx"
+ },
+ "data/raw/unctad_wir/wir26_tab03.xlsx": {
+  "accept_header": "",
+  "bytes": 124160,
+  "note": "Annex table 03: FDI inward stock by region and economy 1990-2025.",
+  "retrieved": "2026-11-07",
+  "sha256": "56b1c7fcbb0ad8633c4593d8bf7d29e1fbcff71ac4b277d667c4dbafa689d819",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab03.xlsx"
+ },
+ "data/raw/unctad_wir/wir26_tab04.xlsx": {
+  "accept_header": "",
+  "bytes": 108539,
+  "note": "Annex table 04: FDI outward stock by region and economy 1990-2025.",
+  "retrieved": "2026-11-07",
+  "sha256": "ae0fdbb33e1103df4da14ff837a04a464bdfe5ff562612af21dc444a96f909af",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab04.xlsx"
+ },
+ "data/raw/unctad_wir/wir26_tab05.xlsx": {
+  "accept_header": "",
+  "bytes": 90586,
+  "note": "Annex table 05: Value of net cross-border M&A sales by region/economy of seller 1990-2025.",
+  "retrieved": "2026-11-07",
+  "sha256": "e5ef02533ce0993fd31e29f29cbd6f3439d98797fd90737bd382d19e2a62d915",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab05.xlsx"
+ },
+ "data/raw/unctad_wir/wir26_tab06.xlsx": {
+  "accept_header": "",
+  "bytes": 83642,
+  "note": "Annex table 06: Value of net cross-border M&A purchases by region/economy of purchaser 1990-2025.",
+  "retrieved": "2026-11-07",
+  "sha256": "aa88abfded2aa2a95ba98d13e904fc7c6695bfced99c5fa670b6a722ff1dc965",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab06.xlsx"
+ },
+ "data/raw/unctad_wir/wir26_tab07.xlsx": {
+  "accept_header": "",
+  "bytes": 58378,
+  "note": "Annex table 07: Number of net cross-border M&A sales by region/economy of seller 1990-2025.",
+  "retrieved": "2026-11-07",
+  "sha256": "2a50bbc37f59f54c142abfe12c2c858d8742f9983b3288afca94368630b91c57",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab07.xlsx"
+ },
+ "data/raw/unctad_wir/wir26_tab08.xlsx": {
+  "accept_header": "",
+  "bytes": 56710,
+  "note": "Annex table 08: Number of net cross-border M&A purchases by region/economy of purchaser 1990-2025.",
+  "retrieved": "2026-11-07",
+  "sha256": "bbd301e72c16cf9380811052dd776edd7c40edc9ba484cdac4d534880e8bee24",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab08.xlsx"
+ },
+ "data/raw/unctad_wir/wir26_tab09.xlsx": {
+  "accept_header": "",
+  "bytes": 39004,
+  "note": "Annex table 09: Value of net cross-border M&A sales by sector/industry 1990-2025 (world only).",
+  "retrieved": "2026-11-07",
+  "sha256": "48c04504b3a5c16cbf0b05b518c9e01702ee5f147d8cecb43bf7c3551dfdfc27",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab09.xlsx"
+ },
+ "data/raw/unctad_wir/wir26_tab10.xlsx": {
+  "accept_header": "",
+  "bytes": 39169,
+  "note": "Annex table 10: Value of net cross-border M&A purchases by sector/industry 1990-2025 (world only).",
+  "retrieved": "2026-11-07",
+  "sha256": "243c9c6f697673ee46e4dac20e0ae7cac6195b93f78cb4301e875c9dd42fcca9",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab10.xlsx"
+ },
+ "data/raw/unctad_wir/wir26_tab11.xlsx": {
+  "accept_header": "",
+  "bytes": 26075,
+  "note": "Annex table 11: Number of net cross-border M&A sales by sector/industry 1990-2025 (world only).",
+  "retrieved": "2026-11-07",
+  "sha256": "f78d70c0cea91e9767c843b218531ff3b871158336aef7618aaecbe7b531f175",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab11.xlsx"
+ },
+ "data/raw/unctad_wir/wir26_tab12.xlsx": {
+  "accept_header": "",
+  "bytes": 26198,
+  "note": "Annex table 12: Number of net cross-border M&A purchases by sector/industry 1990-2025 (world only).",
+  "retrieved": "2026-11-07",
+  "sha256": "8fe1385640baa4190606a217755346e74919dc7849319f575a488eaa80058630",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab12.xlsx"
+ },
+ "data/raw/unctad_wir/wir26_tab13.xlsx": {
+  "accept_header": "",
+  "bytes": 62088,
+  "note": "Annex table 13: Value of announced greenfield FDI projects by source 2003-2025.",
+  "retrieved": "2026-11-07",
+  "sha256": "49e5ff4c660b18be51046f6d82ed7d5a30a3bb85b42d21f0484510a127ced21e",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab13.xlsx"
+ },
+ "data/raw/unctad_wir/wir26_tab14.xlsx": {
+  "accept_header": "",
+  "bytes": 72077,
+  "note": "Annex table 14: Value of announced greenfield FDI projects by destination 2003-2025.",
+  "retrieved": "2026-11-07",
+  "sha256": "69ca42e04c2acc20d11d8ef08f7a125d6a337e099c9577bba87b377c58b6646e",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab14.xlsx"
+ },
+ "data/raw/unctad_wir/wir26_tab15.xlsx": {
+  "accept_header": "",
+  "bytes": 29160,
+  "note": "Annex table 15: Value of announced greenfield FDI projects by sector/industry 2003-2025 (world only).",
+  "retrieved": "2026-11-07",
+  "sha256": "797c29db252c83d1551ba91b84a341a0a1508219912e1283b4f0acdca1581429",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab15.xlsx"
+ },
+ "data/raw/unctad_wir/wir26_tab16.xlsx": {
+  "accept_header": "",
+  "bytes": 42444,
+  "note": "Annex table 16: Number of announced greenfield FDI projects by source 2003-2025.",
+  "retrieved": "2026-11-07",
+  "sha256": "00475b7ddd3a844c5665ce6e0754630706e26f0f14081be6dc3714224bb1ec97",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab16.xlsx"
+ },
+ "data/raw/unctad_wir/wir26_tab17.xlsx": {
+  "accept_header": "",
+  "bytes": 45704,
+  "note": "Annex table 17: Number of announced greenfield FDI projects by destination 2003-2025.",
+  "retrieved": "2026-11-07",
+  "sha256": "67c35951506ee7cb6fdeec285e3c4577a9fae56ac57fb973bb65f6f1c3167282",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab17.xlsx"
+ },
+ "data/raw/unctad_wir/wir26_tab18.xlsx": {
+  "accept_header": "",
+  "bytes": 23058,
+  "note": "Annex table 18: Number of announced greenfield FDI projects by sector/industry 2003-2025 (world only).",
+  "retrieved": "2026-11-07",
+  "sha256": "0661c0d1d04d8ef3c6b4c60881d0a1fc0d34338dc68529f9405873086a9c3b27",
+  "source": "UNCTAD World Investment Report 2026 annex tables",
+  "url": "https://unctad.org/system/files/non-official-document/wir26_tab18.xlsx"
+ },
+ "data/raw/unctadstat/US_FdiFlowsStock.csv": {
+  "accept_header": "",
+  "bytes": 3442235,
+  "note": "Extracted unchanged from US_FdiFlowsStock.csv.7z. All economies, 1990-2025.",
+  "retrieved": "2026-11-07",
+  "sha256": "990dd29ac59389d678b992a8763316cc9b5f934dfe6cd1cf97da64ddc60e617d",
+  "source": "UNCTADstat bulk download",
+  "url": "https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock"
+ },
+ "data/raw/unctadstat/US_FdiFlowsStock.csv.7z": {
+  "accept_header": "",
+  "bytes": 656158,
+  "note": "FDI inward/outward flows and stocks, all economies, 1990-2025. 7z archive (git-ignored).",
+  "retrieved": "2026-11-07",
+  "sha256": "306004458e84c64f25723632e89db2d5d95dd658deaf674932df3e701646ba48",
+  "source": "UNCTADstat bulk download",
+  "url": "https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock"
+ }
+}

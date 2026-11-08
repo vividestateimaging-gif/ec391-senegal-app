@@ -1,0 +1,130 @@
+{
+ "SEN~SI.POV.DDAY~YR1991": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/SEN~SI.POV.DDAY~YR1991/metadata?format=json",
+  "footnote": "Based on data from EP. Estimated from grouped consumption data."
+ },
+ "SEN~SI.POV.DDAY~YR1994": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/SEN~SI.POV.DDAY~YR1994/metadata?format=json",
+  "footnote": "Based on data from ESAM. Estimated from grouped consumption data."
+ },
+ "SEN~SI.POV.DDAY~YR2001": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/SEN~SI.POV.DDAY~YR2001/metadata?format=json",
+  "footnote": "Based on data from ESAM-II. Estimated from unit-record consumption data."
+ },
+ "SEN~SI.POV.DDAY~YR2005": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/SEN~SI.POV.DDAY~YR2005/metadata?format=json",
+  "footnote": "Based on data from ESPS-I. Estimated from unit-record consumption data."
+ },
+ "SEN~SI.POV.DDAY~YR2011": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/SEN~SI.POV.DDAY~YR2011/metadata?format=json",
+  "footnote": "Based on data from ESPS-II. Estimated from unit-record consumption data."
+ },
+ "SEN~SI.POV.DDAY~YR2018": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/SEN~SI.POV.DDAY~YR2018/metadata?format=json",
+  "footnote": "Based on data from EHCVM. Estimated from unit-record consumption data."
+ },
+ "SEN~SI.POV.DDAY~YR2021": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/SEN~SI.POV.DDAY~YR2021/metadata?format=json",
+  "footnote": "Based on data from EHCVM. Estimated from unit-record consumption data."
+ },
+ "CIV~SI.POV.DDAY~YR1985": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/CIV~SI.POV.DDAY~YR1985/metadata?format=json",
+  "footnote": "Based on data from EPAM. Estimated from unit-record consumption data."
+ },
+ "CIV~SI.POV.DDAY~YR1986": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/CIV~SI.POV.DDAY~YR1986/metadata?format=json",
+  "footnote": "Based on data from EPAM. Estimated from unit-record consumption data."
+ },
+ "CIV~SI.POV.DDAY~YR1987": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/CIV~SI.POV.DDAY~YR1987/metadata?format=json",
+  "footnote": "Based on data from EPAM. Estimated from unit-record consumption data."
+ },
+ "CIV~SI.POV.DDAY~YR1988": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/CIV~SI.POV.DDAY~YR1988/metadata?format=json",
+  "footnote": "Based on data from EPAM. Estimated from unit-record consumption data."
+ },
+ "CIV~SI.POV.DDAY~YR1992": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/CIV~SI.POV.DDAY~YR1992/metadata?format=json",
+  "footnote": "Based on data from EP. Estimated from unit-record consumption data."
+ },
+ "CIV~SI.POV.DDAY~YR1995": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/CIV~SI.POV.DDAY~YR1995/metadata?format=json",
+  "footnote": "Based on data from ENV. Estimated from unit-record consumption data."
+ },
+ "CIV~SI.POV.DDAY~YR1998": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/CIV~SI.POV.DDAY~YR1998/metadata?format=json",
+  "footnote": "Based on data from ENV. Estimated from unit-record consumption data."
+ },
+ "CIV~SI.POV.DDAY~YR2002": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/CIV~SI.POV.DDAY~YR2002/metadata?format=json",
+  "footnote": "Based on data from ENV. Estimated from unit-record consumption data."
+ },
+ "CIV~SI.POV.DDAY~YR2008": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/CIV~SI.POV.DDAY~YR2008/metadata?format=json",
+  "footnote": "Based on data from ENV. Estimated from unit-record consumption data."
+ },
+ "CIV~SI.POV.DDAY~YR2015": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/CIV~SI.POV.DDAY~YR2015/metadata?format=json",
+  "footnote": "Based on data from ENV. Estimated from unit-record consumption data."
+ },
+ "CIV~SI.POV.DDAY~YR2018": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/CIV~SI.POV.DDAY~YR2018/metadata?format=json",
+  "footnote": "Based on data from EHCVM. Estimated from unit-record consumption data."
+ },
+ "CIV~SI.POV.DDAY~YR2021": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/CIV~SI.POV.DDAY~YR2021/metadata?format=json",
+  "footnote": "Based on data from EHCVM. Estimated from unit-record consumption data."
+ },
+ "GHA~SI.POV.DDAY~YR1987": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/GHA~SI.POV.DDAY~YR1987/metadata?format=json",
+  "footnote": "Based on data from GLSS-I. Estimated from grouped consumption data."
+ },
+ "GHA~SI.POV.DDAY~YR1988": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/GHA~SI.POV.DDAY~YR1988/metadata?format=json",
+  "footnote": "Based on data from GLSS-II. Estimated from grouped consumption data."
+ },
+ "GHA~SI.POV.DDAY~YR1991": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/GHA~SI.POV.DDAY~YR1991/metadata?format=json",
+  "footnote": "Based on data from GLSS-III. Estimated from unit-record consumption data."
+ },
+ "GHA~SI.POV.DDAY~YR1998": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/GHA~SI.POV.DDAY~YR1998/metadata?format=json",
+  "footnote": "Based on data from GLSS-IV. Estimated from unit-record consumption data."
+ },
+ "GHA~SI.POV.DDAY~YR2005": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/GHA~SI.POV.DDAY~YR2005/metadata?format=json",
+  "footnote": "Based on data from GLSS-V. Estimated from unit-record consumption data."
+ },
+ "GHA~SI.POV.DDAY~YR2012": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/GHA~SI.POV.DDAY~YR2012/metadata?format=json",
+  "footnote": "Based on data from GLSS-VI. Estimated from unit-record consumption data."
+ },
+ "GHA~SI.POV.DDAY~YR2016": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/GHA~SI.POV.DDAY~YR2016/metadata?format=json",
+  "footnote": "Based on data from GLSS-VII. Estimated from unit-record consumption data."
+ },
+ "MLI~SI.POV.DDAY~YR1994": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/MLI~SI.POV.DDAY~YR1994/metadata?format=json",
+  "footnote": "Based on data from EMCES. Estimated from unit-record consumption data."
+ },
+ "MLI~SI.POV.DDAY~YR2001": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/MLI~SI.POV.DDAY~YR2001/metadata?format=json",
+  "footnote": "Based on data from EMEP. Estimated from unit-record consumption data."
+ },
+ "MLI~SI.POV.DDAY~YR2006": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/MLI~SI.POV.DDAY~YR2006/metadata?format=json",
+  "footnote": "Based on data from ELIM. Estimated from unit-record consumption data."
+ },
+ "MLI~SI.POV.DDAY~YR2009": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/MLI~SI.POV.DDAY~YR2009/metadata?format=json",
+  "footnote": "Based on data from ELIM. Estimated from unit-record consumption data."
+ },
+ "MLI~SI.POV.DDAY~YR2018": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/MLI~SI.POV.DDAY~YR2018/metadata?format=json",
+  "footnote": "Based on data from EHCVM. Estimated from unit-record consumption data."
+ },
+ "MLI~SI.POV.DDAY~YR2021": {
+  "url": "https://api.worldbank.org/v2/sources/2/footnote/MLI~SI.POV.DDAY~YR2021/metadata?format=json",
+  "footnote": "Based on data from EHCVM. Estimated from unit-record consumption data."
+ }
+}

@@ -1,0 +1,694 @@
+source_file,year,reporter_iso3,flow,partner,partner_iso3,classification,cmd_code,cmd_desc,aggr_level,value_usd,fob_value_usd,cif_value_usd,net_weight_kg,is_reported,is_aggregate
+T1.2_comtrade_preview_SEN_2022_TOTAL.json,2022,SEN,export,World,W00,H6,TOTAL,All Commodities,0,5710291923.345,5710291923.345,,0.0,False,True
+T1.2_comtrade_preview_SEN_2022_TOTAL.json,2022,SEN,import,World,W00,H6,TOTAL,All Commodities,0,12064632482.711,,12064632482.711,0.0,False,True
+T1.2_comtrade_preview_SEN_2023_HS2709-2711_X.json,2023,SEN,export,World,W00,H6,2709,Petroleum oils and oils obtained from bituminous minerals; crude,4,26320322.943,26320322.943,,63690165.0,False,True
+T1.2_comtrade_preview_SEN_2023_HS2709-2711_X.json,2023,SEN,export,World,W00,H6,2710,"Petroleum oils and oils from bituminous minerals, not crude; preparations n.e.c, containing by weight 70% or more of petroleum oils or oils from bituminous minerals; these being the basic constituents of the preparations; waste oils",4,1101878345.497,1101878345.497,,1173943746.0,False,True
+T1.2_comtrade_preview_SEN_2023_HS2709-2711_X.json,2023,SEN,export,World,W00,H6,2711,Petroleum gases and other gaseous hydrocarbons,4,6946298.061,6946298.061,,10084321.0,False,True
+T1.2_comtrade_preview_SEN_2023_TOTAL.json,2023,SEN,export,World,W00,H6,TOTAL,All Commodities,0,5316892833.899,5316892833.899,,0.0,False,True
+T1.2_comtrade_preview_SEN_2023_TOTAL.json,2023,SEN,import,World,W00,H6,TOTAL,All Commodities,0,11879388061.947,,11879388061.947,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,01,Animals; live,2,218567.505,218567.505,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,02,Meat and edible meat offal,2,413281.184,413281.184,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,03,"Fish and crustaceans, molluscs and other aquatic invertebrates",2,435768140.009,435768140.009,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,04,"Dairy produce; birds' eggs; natural honey; edible products of animal origin, not elsewhere specified or included",2,15162784.123,15162784.123,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,05,Animal originated products; not elsewhere specified or included,2,765218.89,765218.89,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,06,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",2,630343.046,630343.046,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,07,Vegetables and certain roots and tubers; edible,2,103893628.966,103893628.966,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,08,"Fruit and nuts, edible; peel of citrus fruit or melons",2,127141592.367,127141592.367,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,09,"Coffee, tea, mate and spices",2,4491000.901,4491000.901,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,10,Cereals,2,44175914.494,44175914.494,,,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",2,1364238.63,1364238.63,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",2,129057162.711,129057162.711,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,13,"Lac; gums, resins and other vegetable saps and extracts",2,1393387.172,1393387.172,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,2,13050.42,13050.42,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,15,"Animal, vegetable or microbial fats and oils and their cleavage products; prepared edible fats; animal or vegetable waxes",2,25615228.427,25615228.427,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,16,"Meat, fish, crustaceans, molluscs or other aquatic invertebrates, or insects; preparations thereof",2,109448995.441,109448995.441,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,17,Sugars and sugar confectionery,2,3401663.625,3401663.625,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,18,Cocoa and cocoa preparations,2,8232633.373,8232633.373,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",2,43053444.988,43053444.988,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,20,"Preparations of vegetables, fruit, nuts or other parts of plants",2,7896326.76,7896326.76,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,21,Miscellaneous edible preparations,2,184867149.539,184867149.539,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,22,"Beverages, spirits and vinegar",2,46784813.743,46784813.743,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,23,"Food industries, residues and wastes thereof; prepared animal fodder",2,22203827.993,22203827.993,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,24,"Tobacco and manufactured tobacco substitutes; products, whether or not containing nicotine, intended for inhalation without combustion; other nicotine containing products intended for the intake of nicotine into the human body",2,55620532.533,55620532.533,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",2,333149229.132,333149229.132,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,26,"Ores, slag and ash",2,291915988.996,291915988.996,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",2,2064250904.588,2064250904.588,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_HS2709-2711_X.json,2024,SEN,export,World,W00,H6,2709,Petroleum oils and oils obtained from bituminous minerals; crude,4,763878308.793,763878308.793,,1427872720.0,False,True
+T1.2_comtrade_preview_SEN_2024_HS2709-2711_X.json,2024,SEN,export,World,W00,H6,2710,"Petroleum oils and oils from bituminous minerals, not crude; preparations n.e.c, containing by weight 70% or more of petroleum oils or oils from bituminous minerals; these being the basic constituents of the preparations; waste oils",4,1278828289.861,1278828289.861,,1381013213.0,False,True
+T1.2_comtrade_preview_SEN_2024_HS2709-2711_X.json,2024,SEN,export,World,W00,H6,2711,Petroleum gases and other gaseous hydrocarbons,4,10959574.113,10959574.113,,15912200.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",2,439901734.249,439901734.249,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,29,Organic chemicals,2,7034274.368,7034274.368,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,30,Pharmaceutical products,2,2557816.866,2557816.866,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,31,Fertilizers,2,47356943.109,47356943.109,,,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",2,4247656.161,4247656.161,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",2,71331646.323,71331646.323,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",2,18407932.567,18407932.567,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,35,Albuminoidal substances; modified starches; glues; enzymes,2,2367476.375,2367476.375,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,36,Explosives; pyrotechnic products; matches; pyrophoric alloys; certain combustible preparations,2,34368.065,34368.065,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,38,Chemical products n.e.c.,2,17040029.112,17040029.112,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,39,Plastics and articles thereof,2,27036157.367,27036157.367,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,40,Rubber and articles thereof,2,8206386.095,8206386.095,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,41,Raw hides and skins (other than furskins) and leather,2,41765.304,41765.304,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",2,221476.937,221476.937,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,44,Wood and articles of wood; wood charcoal,2,3084809.454,3084809.454,,,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",2,3381504.466,3381504.466,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,2,85625.514,85625.514,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",2,15664662.538,15664662.538,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",2,2232120.723,2232120.723,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,52,Cotton,2,10924963.513,10924963.513,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,2,10725.719,10725.719,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,54,Man-made filaments; strip and the like of man-made textile materials,2,353723.725,353723.725,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,55,Man-made staple fibres,2,38164091.994,38164091.994,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",2,692015.314,692015.314,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,57,Carpets and other textile floor coverings,2,52747.777,52747.777,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",2,22846.524,22846.524,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",2,106837.402,106837.402,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,60,Fabrics; knitted or crocheted,2,732.588,732.588,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,61,Apparel and clothing accessories; knitted or crocheted,2,987874.722,987874.722,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,62,Apparel and clothing accessories; not knitted or crocheted,2,1508993.626,1508993.626,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",2,4343079.902,4343079.902,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,64,Footwear; gaiters and the like; parts of such articles,2,6706659.55,6706659.55,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,65,Headgear and parts thereof,2,54837.846,54837.846,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",2,328.99,328.99,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",2,69579814.521,69579814.521,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",2,652145.773,652145.773,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,69,Ceramic products,2,44965605.102,44965605.102,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,70,Glass and glassware,2,3319077.071,3319077.071,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",2,930794481.114,930794481.114,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,72,Iron and steel,2,145277520.092,145277520.092,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,73,Iron or steel articles,2,41044618.999,41044618.999,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,74,Copper and articles thereof,2,18762079.477,18762079.477,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,75,Nickel and articles thereof,2,16569.746,16569.746,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,76,Aluminium and articles thereof,2,19650561.027,19650561.027,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,78,Lead and articles thereof,2,15480033.924,15480033.924,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,79,Zinc and articles thereof,2,601810.853,601810.853,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,81,"Metals; n.e.c., cermets and articles thereof",2,2333417.064,2333417.064,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",2,2286237.009,2286237.009,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,83,Metal; miscellaneous products of base metal,2,1484850.261,1484850.261,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,84,"Machinery and mechanical appliances, boilers, nuclear reactors; parts thereof",2,69141665.787,69141665.787,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",2,43572680.57,43572680.57,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",2,5536744.939,5536744.939,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",2,41529930.785,41529930.785,,,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,88,"Aircraft, spacecraft, and parts thereof",2,6826890.696,6826890.696,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,89,"Ships, boats and floating structures",2,8309972.316,8309972.316,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",2,14034742.431,14034742.431,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,91,Clocks and watches and parts thereof,2,62741.218,62741.218,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,92,Musical instruments; parts and accessories of such articles,2,89010.903,89010.903,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,93,Arms and ammunition; parts and accessories thereof,2,1824384.942,1824384.942,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",2,19695609.602,19695609.602,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,95,"Toys, games and sports requisites; parts and accessories thereof",2,87102.659,87102.659,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,96,Miscellaneous manufactured articles,2,7701873.443,7701873.443,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,export,World,W00,H6,97,Works of art; collectors' pieces and antiques,2,726613.64,726613.64,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL.json,2024,SEN,export,World,W00,H6,TOTAL,All Commodities,0,6310482680.303,6310482680.303,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Albania,ALB,H6,TOTAL,All Commodities,0,937809.179,937809.179,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Algeria,DZA,H6,TOTAL,All Commodities,0,1126247.675,1126247.675,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,American Samoa,ASM,H6,TOTAL,All Commodities,0,77320.794,77320.794,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Angola,AGO,H6,TOTAL,All Commodities,0,8331352.32,8331352.32,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Antigua and Barbuda,ATG,H6,TOTAL,All Commodities,0,89897.278,89897.278,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Argentina,ARG,H6,TOTAL,All Commodities,0,2126.073,2126.073,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Australia,AUS,H6,TOTAL,All Commodities,0,145395023.91,145395023.91,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Austria,AUT,H6,TOTAL,All Commodities,0,883929.008,883929.008,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Bahamas,BHS,H6,TOTAL,All Commodities,0,1189.232,1189.232,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Bangladesh,BGD,H6,TOTAL,All Commodities,0,9910448.764,9910448.764,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Armenia,ARM,H6,TOTAL,All Commodities,0,1750.699,1750.699,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Belgium,BEL,H6,TOTAL,All Commodities,0,13739496.282,13739496.282,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Bolivia (Plurinational State of),BOL,H6,TOTAL,All Commodities,0,2257.784,2257.784,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Botswana,BWA,H6,TOTAL,All Commodities,0,5014.931,5014.931,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Brazil,BRA,H6,TOTAL,All Commodities,0,3927673.425,3927673.425,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Brunei Darussalam,BRN,H6,TOTAL,All Commodities,0,1146500.133,1146500.133,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Bulgaria,BGR,H6,TOTAL,All Commodities,0,1901835.865,1901835.865,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Myanmar,MMR,H6,TOTAL,All Commodities,0,14650.251,14650.251,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Burundi,BDI,H6,TOTAL,All Commodities,0,640081.668,640081.668,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Belarus,BLR,H6,TOTAL,All Commodities,0,184450.024,184450.024,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Cambodia,KHM,H6,TOTAL,All Commodities,0,30000.84,30000.84,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Cameroon,CMR,H6,TOTAL,All Commodities,0,25750349.179,25750349.179,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Canada,CAN,H6,TOTAL,All Commodities,0,2418580.31,2418580.31,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Cabo Verde,CPV,H6,TOTAL,All Commodities,0,9230876.089,9230876.089,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Central African Rep.,CAF,H6,TOTAL,All Commodities,0,380401.876,380401.876,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Chad,TCD,H6,TOTAL,All Commodities,0,4946874.068,4946874.068,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Chile,CHL,H6,TOTAL,All Commodities,0,325103.286,325103.286,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,China,CHN,H6,TOTAL,All Commodities,0,716866825.019,716866825.019,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Colombia,COL,H6,TOTAL,All Commodities,0,1702727.458,1702727.458,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Comoros,COM,H6,TOTAL,All Commodities,0,34371.834,34371.834,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Congo,COG,H6,TOTAL,All Commodities,0,20165407.361,20165407.361,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Dem. Rep. of the Congo,COD,H6,TOTAL,All Commodities,0,2937286.506,2937286.506,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Cook Isds,COK,H6,TOTAL,All Commodities,0,1808.906,1808.906,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Croatia,HRV,H6,TOTAL,All Commodities,0,50305.955,50305.955,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Cuba,CUB,H6,TOTAL,All Commodities,0,6396.123,6396.123,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Cyprus,CYP,H6,TOTAL,All Commodities,0,684222.364,684222.364,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Czechia,CZE,H6,TOTAL,All Commodities,0,61804.725,61804.725,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Benin,BEN,H6,TOTAL,All Commodities,0,25940872.592,25940872.592,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Denmark,DNK,H6,TOTAL,All Commodities,0,1706789.544,1706789.544,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Ecuador,ECU,H6,TOTAL,All Commodities,0,55473.275,55473.275,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Equatorial Guinea,GNQ,H6,TOTAL,All Commodities,0,1849347.621,1849347.621,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Ethiopia,ETH,H6,TOTAL,All Commodities,0,1086.959,1086.959,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Estonia,EST,H6,TOTAL,All Commodities,0,21788.835,21788.835,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Finland,FIN,H6,TOTAL,All Commodities,0,23590.216,23590.216,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,France,FRA,H6,TOTAL,All Commodities,0,83332383.566,83332383.566,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Djibouti,DJI,H6,TOTAL,All Commodities,0,246.662,246.662,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Gabon,GAB,H6,TOTAL,All Commodities,0,10543544.158,10543544.158,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Georgia,GEO,H6,TOTAL,All Commodities,0,598288.45,598288.45,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Gambia,GMB,H6,TOTAL,All Commodities,0,170861991.839,170861991.839,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Germany,DEU,H6,TOTAL,All Commodities,0,28468371.688,28468371.688,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Ghana,GHA,H6,TOTAL,All Commodities,0,18693037.661,18693037.661,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Gibraltar,GIB,H6,TOTAL,All Commodities,0,13419931.555,13419931.555,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Greece,GRC,H6,TOTAL,All Commodities,0,15281173.114,15281173.114,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Guinea,GIN,H6,TOTAL,All Commodities,0,188509844.23,188509844.23,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Guyana,GUY,H6,TOTAL,All Commodities,0,447553.392,447553.392,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Haiti,HTI,H6,TOTAL,All Commodities,0,4301119.33,4301119.33,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,"China, Hong Kong SAR",HKG,H6,TOTAL,All Commodities,0,2899316.164,2899316.164,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Iceland,ISL,H6,TOTAL,All Commodities,0,1986642.851,1986642.851,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Indonesia,IDN,H6,TOTAL,All Commodities,0,329650.307,329650.307,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Iran,IRN,H6,TOTAL,All Commodities,0,649262.965,649262.965,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Iraq,IRQ,H6,TOTAL,All Commodities,0,27538.452,27538.452,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Ireland,IRL,H6,TOTAL,All Commodities,0,9517.752,9517.752,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Israel,ISR,H6,TOTAL,All Commodities,0,1032371.012,1032371.012,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Italy,ITA,H6,TOTAL,All Commodities,0,193118444.573,193118444.573,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Côte d'Ivoire,CIV,H6,TOTAL,All Commodities,0,171702217.908,171702217.908,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Japan,JPN,H6,TOTAL,All Commodities,0,19407216.367,19407216.367,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Jordan,JOR,H6,TOTAL,All Commodities,0,115233.154,115233.154,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Kenya,KEN,H6,TOTAL,All Commodities,0,116624.01,116624.01,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Dem. People's Rep. of Korea,PRK,H6,TOTAL,All Commodities,0,148.976,148.976,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Rep. of Korea,KOR,H6,TOTAL,All Commodities,0,23200007.101,23200007.101,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Kuwait,KWT,H6,TOTAL,All Commodities,0,307860.019,307860.019,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Lebanon,LBN,H6,TOTAL,All Commodities,0,536959.677,536959.677,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Liberia,LBR,H6,TOTAL,All Commodities,0,3089603.488,3089603.488,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Libya,LBY,H6,TOTAL,All Commodities,0,6498.44,6498.44,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Luxembourg,LUX,H6,TOTAL,All Commodities,0,6414.595,6414.595,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,"China, Macao SAR",MAC,H6,TOTAL,All Commodities,0,32759.835,32759.835,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Madagascar,MDG,H6,TOTAL,All Commodities,0,540292.987,540292.987,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Malaysia,MYS,H6,TOTAL,All Commodities,0,5366152.199,5366152.199,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Mali,MLI,H6,TOTAL,All Commodities,0,1310706937.068,1310706937.068,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Malta,MLT,H6,TOTAL,All Commodities,0,1650214.576,1650214.576,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Mauritania,MRT,H6,TOTAL,All Commodities,0,75855648.363,75855648.363,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Mauritius,MUS,H6,TOTAL,All Commodities,0,103942.165,103942.165,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Mexico,MEX,H6,TOTAL,All Commodities,0,21566152.481,21566152.481,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,"Other Asia, nes",S19,H6,TOTAL,All Commodities,0,2760603.003,2760603.003,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Montenegro,MNE,H6,TOTAL,All Commodities,0,4239.355,4239.355,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Morocco,MAR,H6,TOTAL,All Commodities,0,39790708.725,39790708.725,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Mozambique,MOZ,H6,TOTAL,All Commodities,0,27512.734,27512.734,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Oman,OMN,H6,TOTAL,All Commodities,0,488916.1,488916.1,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Namibia,NAM,H6,TOTAL,All Commodities,0,5193484.732,5193484.732,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Netherlands,NLD,H6,TOTAL,All Commodities,0,130093782.612,130093782.612,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Curaçao,CUW,H6,TOTAL,All Commodities,0,822.208,822.208,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,New Zealand,NZL,H6,TOTAL,All Commodities,0,1810535.448,1810535.448,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Nicaragua,NIC,H6,TOTAL,All Commodities,0,133785.137,133785.137,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Niger,NER,H6,TOTAL,All Commodities,0,11035127.435,11035127.435,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Nigeria,NGA,H6,TOTAL,All Commodities,0,10218906.932,10218906.932,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Norway,NOR,H6,TOTAL,All Commodities,0,82960684.837,82960684.837,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Pakistan,PAK,H6,TOTAL,All Commodities,0,13893551.885,13893551.885,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Panama,PAN,H6,TOTAL,All Commodities,0,27654.594,27654.594,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Philippines,PHL,H6,TOTAL,All Commodities,0,3546979.415,3546979.415,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Poland,POL,H6,TOTAL,All Commodities,0,153026.468,153026.468,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Portugal,PRT,H6,TOTAL,All Commodities,0,15122546.024,15122546.024,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Guinea-Bissau,GNB,H6,TOTAL,All Commodities,0,94535767.306,94535767.306,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Timor-Leste,TLS,H6,TOTAL,All Commodities,0,5952.675,5952.675,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Qatar,QAT,H6,TOTAL,All Commodities,0,292916.91,292916.91,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Romania,ROU,H6,TOTAL,All Commodities,0,423601.566,423601.566,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Rwanda,RWA,H6,TOTAL,All Commodities,0,57491.874,57491.874,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Saint Helena,SHN,H6,TOTAL,All Commodities,0,12333.125,12333.125,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Saudi Arabia,SAU,H6,TOTAL,All Commodities,0,580957.988,580957.988,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Sierra Leone,SLE,H6,TOTAL,All Commodities,0,5423176.397,5423176.397,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,India,IND,H6,TOTAL,All Commodities,0,581366311.348,581366311.348,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Singapore,SGP,H6,TOTAL,All Commodities,0,10151337.25,10151337.25,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Slovakia,SVK,H6,TOTAL,All Commodities,0,99312.043,99312.043,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Viet Nam,VNM,H6,TOTAL,All Commodities,0,27805489.506,27805489.506,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Somalia,SOM,H6,TOTAL,All Commodities,0,17253.167,17253.167,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,South Africa,ZAF,H6,TOTAL,All Commodities,0,522670.145,522670.145,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Spain,ESP,H6,TOTAL,All Commodities,0,249771885.899,249771885.899,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Sudan,SDN,H6,TOTAL,All Commodities,0,364880.51,364880.51,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Suriname,SUR,H6,TOTAL,All Commodities,0,68434.669,68434.669,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Sweden,SWE,H6,TOTAL,All Commodities,0,13948.748,13948.748,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Switzerland,CHE,H6,TOTAL,All Commodities,0,760180760.916,760180760.916,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Thailand,THA,H6,TOTAL,All Commodities,0,558766.599,558766.599,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Togo,TGO,H6,TOTAL,All Commodities,0,30177421.859,30177421.859,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Tonga,TON,H6,TOTAL,All Commodities,0,45566.439,45566.439,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,United Arab Emirates,ARE,H6,TOTAL,All Commodities,0,69005958.047,69005958.047,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Tunisia,TUN,H6,TOTAL,All Commodities,0,3814855.064,3814855.064,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Türkiye,TUR,H6,TOTAL,All Commodities,0,16662164.466,16662164.466,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Uganda,UGA,H6,TOTAL,All Commodities,0,1303359.273,1303359.273,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Ukraine,UKR,H6,TOTAL,All Commodities,0,1002582.293,1002582.293,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Egypt,EGY,H6,TOTAL,All Commodities,0,16440412.718,16440412.718,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,United Kingdom,GBR,H6,TOTAL,All Commodities,0,93560980.937,93560980.937,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,United Rep. of Tanzania,TZA,H6,TOTAL,All Commodities,0,898111.541,898111.541,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Bunkers,X1,H6,TOTAL,All Commodities,0,356879608.642,356879608.642,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,USA,USA,H6,TOTAL,All Commodities,0,219213540.222,219213540.222,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Burkina Faso,BFA,H6,TOTAL,All Commodities,0,61036616.369,61036616.369,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Venezuela,VEN,H6,TOTAL,All Commodities,0,111000.255,111000.255,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,Zambia,ZMB,H6,TOTAL,All Commodities,0,451225.092,451225.092,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json,2024,SEN,export,"Areas, nes",_X,H6,TOTAL,All Commodities,0,18030701.432,18030701.432,,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,01,Animals; live,2,6419729.528,,6419729.528,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,02,Meat and edible meat offal,2,33514479.392,,33514479.392,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,03,"Fish and crustaceans, molluscs and other aquatic invertebrates",2,52205440.063,,52205440.063,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,04,"Dairy produce; birds' eggs; natural honey; edible products of animal origin, not elsewhere specified or included",2,101248527.173,,101248527.173,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,05,Animal originated products; not elsewhere specified or included,2,158515.74,,158515.74,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,06,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",2,2052189.6,,2052189.6,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,07,Vegetables and certain roots and tubers; edible,2,98607677.997,,98607677.997,,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,08,"Fruit and nuts, edible; peel of citrus fruit or melons",2,53129618.874,,53129618.874,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,09,"Coffee, tea, mate and spices",2,17695122.0,,17695122.0,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,10,Cereals,2,929742327.257,,929742327.257,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",2,18976265.912,,18976265.912,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",2,27976775.506,,27976775.506,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,13,"Lac; gums, resins and other vegetable saps and extracts",2,1919886.456,,1919886.456,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,2,68537.402,,68537.402,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,15,"Animal, vegetable or microbial fats and oils and their cleavage products; prepared edible fats; animal or vegetable waxes",2,170501851.941,,170501851.941,,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,16,"Meat, fish, crustaceans, molluscs or other aquatic invertebrates, or insects; preparations thereof",2,4888299.492,,4888299.492,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,17,Sugars and sugar confectionery,2,117977512.27,,117977512.27,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,18,Cocoa and cocoa preparations,2,11841849.889,,11841849.889,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",2,254683485.507,,254683485.507,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,20,"Preparations of vegetables, fruit, nuts or other parts of plants",2,45373862.025,,45373862.025,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,21,Miscellaneous edible preparations,2,89328314.206,,89328314.206,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,22,"Beverages, spirits and vinegar",2,34851753.298,,34851753.298,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,23,"Food industries, residues and wastes thereof; prepared animal fodder",2,101446144.191,,101446144.191,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,24,"Tobacco and manufactured tobacco substitutes; products, whether or not containing nicotine, intended for inhalation without combustion; other nicotine containing products intended for the intake of nicotine into the human body",2,21317067.894,,21317067.894,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",2,105017706.209,,105017706.209,,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,26,"Ores, slag and ash",2,8151339.497,,8151339.497,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",2,3590505194.446,,3590505194.446,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",2,77208120.489,,77208120.489,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,29,Organic chemicals,2,84088853.651,,84088853.651,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,30,Pharmaceutical products,2,353469734.432,,353469734.432,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,31,Fertilizers,2,85136053.397,,85136053.397,,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",2,30247966.066,,30247966.066,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",2,65320654.26,,65320654.26,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",2,26082365.641,,26082365.641,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,35,Albuminoidal substances; modified starches; glues; enzymes,2,18984901.469,,18984901.469,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,36,Explosives; pyrotechnic products; matches; pyrophoric alloys; certain combustible preparations,2,4598977.362,,4598977.362,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,37,Photographic or cinematographic goods,2,1772406.908,,1772406.908,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,38,Chemical products n.e.c.,2,100260755.028,,100260755.028,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,39,Plastics and articles thereof,2,300893146.905,,300893146.905,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,40,Rubber and articles thereof,2,72937460.146,,72937460.146,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,41,Raw hides and skins (other than furskins) and leather,2,105437.683,,105437.683,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",2,11915327.725,,11915327.725,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,43,Furskins and artificial fur; manufactures thereof,2,18197.644,,18197.644,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,44,Wood and articles of wood; wood charcoal,2,59078689.217,,59078689.217,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,45,Cork and articles of cork,2,89481.604,,89481.604,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",2,176888.817,,176888.817,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,2,8771893.873,,8771893.873,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",2,135013401.55,,135013401.55,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",2,7358429.459,,7358429.459,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,50,Silk,2,1005115.252,,1005115.252,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",2,362559.054,,362559.054,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,52,Cotton,2,10427952.046,,10427952.046,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,2,1478158.214,,1478158.214,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,54,Man-made filaments; strip and the like of man-made textile materials,2,10465850.325,,10465850.325,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,55,Man-made staple fibres,2,50731522.446,,50731522.446,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",2,16995388.664,,16995388.664,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,57,Carpets and other textile floor coverings,2,3776390.195,,3776390.195,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",2,5673617.454,,5673617.454,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",2,4926958.82,,4926958.82,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,60,Fabrics; knitted or crocheted,2,173022.118,,173022.118,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,61,Apparel and clothing accessories; knitted or crocheted,2,12341619.69,,12341619.69,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,62,Apparel and clothing accessories; not knitted or crocheted,2,16623047.802,,16623047.802,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",2,63601470.524,,63601470.524,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,64,Footwear; gaiters and the like; parts of such articles,2,21523283.433,,21523283.433,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,65,Headgear and parts thereof,2,4734156.519,,4734156.519,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",2,332022.15,,332022.15,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",2,570864.487,,570864.487,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",2,14943704.81,,14943704.81,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,69,Ceramic products,2,81126981.185,,81126981.185,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,70,Glass and glassware,2,31592308.379,,31592308.379,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",2,4174174.534,,4174174.534,,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,72,Iron and steel,2,233287563.913,,233287563.913,,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,73,Iron or steel articles,2,304852414.618,,304852414.618,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,74,Copper and articles thereof,2,50978823.635,,50978823.635,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,75,Nickel and articles thereof,2,907423.421,,907423.421,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,76,Aluminium and articles thereof,2,76807224.414,,76807224.414,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,78,Lead and articles thereof,2,874422.141,,874422.141,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,79,Zinc and articles thereof,2,2468176.292,,2468176.292,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,80,Tin; articles thereof,2,15365.937,,15365.937,,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,81,"Metals; n.e.c., cermets and articles thereof",2,657067.663,,657067.663,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",2,18140545.672,,18140545.672,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,83,Metal; miscellaneous products of base metal,2,24560676.082,,24560676.082,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,84,"Machinery and mechanical appliances, boilers, nuclear reactors; parts thereof",2,919813151.565,,919813151.565,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",2,694015634.554,,694015634.554,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",2,59138437.545,,59138437.545,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",2,686889673.946,,686889673.946,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,88,"Aircraft, spacecraft, and parts thereof",2,2459546.798,,2459546.798,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,89,"Ships, boats and floating structures",2,329285008.423,,329285008.423,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",2,111549744.279,,111549744.279,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,91,Clocks and watches and parts thereof,2,791761.378,,791761.378,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,92,Musical instruments; parts and accessories of such articles,2,292938.878,,292938.878,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,93,Arms and ammunition; parts and accessories thereof,2,49338133.887,,49338133.887,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",2,93246917.246,,93246917.246,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,95,"Toys, games and sports requisites; parts and accessories thereof",2,9309927.737,,9309927.737,,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,96,Miscellaneous manufactured articles,2,18482129.073,,18482129.073,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_AG2.json,2024,SEN,import,World,W00,H6,97,Works of art; collectors' pieces and antiques,2,177770.483,,177770.483,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL.json,2024,SEN,import,World,W00,H6,TOTAL,All Commodities,0,11389049264.776,,11389049264.776,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Afghanistan,AFG,H6,TOTAL,All Commodities,0,797843.498,,797843.498,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Albania,ALB,H6,TOTAL,All Commodities,0,13458735.301,,13458735.301,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Algeria,DZA,H6,TOTAL,All Commodities,0,13794297.406,,13794297.406,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,American Samoa,ASM,H6,TOTAL,All Commodities,0,5352047.952,,5352047.952,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Andorra,AND,H6,TOTAL,All Commodities,0,18873.454,,18873.454,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Angola,AGO,H6,TOTAL,All Commodities,0,49568.735,,49568.735,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Antigua and Barbuda,ATG,H6,TOTAL,All Commodities,0,1558801.673,,1558801.673,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Azerbaijan,AZE,H6,TOTAL,All Commodities,0,2015838.66,,2015838.66,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Argentina,ARG,H6,TOTAL,All Commodities,0,214152538.504,,214152538.504,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Australia,AUS,H6,TOTAL,All Commodities,0,34632563.13,,34632563.13,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Austria,AUT,H6,TOTAL,All Commodities,0,6603277.96,,6603277.96,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Bahamas,BHS,H6,TOTAL,All Commodities,0,35407.81,,35407.81,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Bahrain,BHR,H6,TOTAL,All Commodities,0,9824051.145,,9824051.145,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Bangladesh,BGD,H6,TOTAL,All Commodities,0,613195.916,,613195.916,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Armenia,ARM,H6,TOTAL,All Commodities,0,212547.803,,212547.803,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Belgium,BEL,H6,TOTAL,All Commodities,0,636776229.798,,636776229.798,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Bolivia (Plurinational State of),BOL,H6,TOTAL,All Commodities,0,122960.488,,122960.488,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Bosnia Herzegovina,BIH,H6,TOTAL,All Commodities,0,46627.467,,46627.467,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Brazil,BRA,H6,TOTAL,All Commodities,0,216781942.814,,216781942.814,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Belize,BLZ,H6,TOTAL,All Commodities,0,5343733.059,,5343733.059,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Brunei Darussalam,BRN,H6,TOTAL,All Commodities,0,270313.879,,270313.879,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Bulgaria,BGR,H6,TOTAL,All Commodities,0,104284551.545,,104284551.545,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Myanmar,MMR,H6,TOTAL,All Commodities,0,15652848.547,,15652848.547,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Burundi,BDI,H6,TOTAL,All Commodities,0,41395.726,,41395.726,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Belarus,BLR,H6,TOTAL,All Commodities,0,509060.66,,509060.66,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Cambodia,KHM,H6,TOTAL,All Commodities,0,106384.694,,106384.694,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Cameroon,CMR,H6,TOTAL,All Commodities,0,21634015.311,,21634015.311,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Canada,CAN,H6,TOTAL,All Commodities,0,40537867.242,,40537867.242,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Cabo Verde,CPV,H6,TOTAL,All Commodities,0,57773.891,,57773.891,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Central African Rep.,CAF,H6,TOTAL,All Commodities,0,488.435,,488.435,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Sri Lanka,LKA,H6,TOTAL,All Commodities,0,1888156.145,,1888156.145,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Chad,TCD,H6,TOTAL,All Commodities,0,5288.444,,5288.444,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Chile,CHL,H6,TOTAL,All Commodities,0,1660626.833,,1660626.833,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,China,CHN,H6,TOTAL,All Commodities,0,1345348764.49,,1345348764.49,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Colombia,COL,H6,TOTAL,All Commodities,0,14239483.822,,14239483.822,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Congo,COG,H6,TOTAL,All Commodities,0,271412.819,,271412.819,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Dem. Rep. of the Congo,COD,H6,TOTAL,All Commodities,0,488744.499,,488744.499,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Costa Rica,CRI,H6,TOTAL,All Commodities,0,1514828.745,,1514828.745,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Croatia,HRV,H6,TOTAL,All Commodities,0,239037699.8,,239037699.8,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Cyprus,CYP,H6,TOTAL,All Commodities,0,303436.071,,303436.071,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Czechia,CZE,H6,TOTAL,All Commodities,0,16794203.696,,16794203.696,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Benin,BEN,H6,TOTAL,All Commodities,0,2670823.23,,2670823.23,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Denmark,DNK,H6,TOTAL,All Commodities,0,27543942.482,,27543942.482,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Dominican Rep.,DOM,H6,TOTAL,All Commodities,0,520819.829,,520819.829,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Ecuador,ECU,H6,TOTAL,All Commodities,0,202182.596,,202182.596,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Equatorial Guinea,GNQ,H6,TOTAL,All Commodities,0,3358039.47,,3358039.47,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Ethiopia,ETH,H6,TOTAL,All Commodities,0,35861.955,,35861.955,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Estonia,EST,H6,TOTAL,All Commodities,0,12820665.57,,12820665.57,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Falkland Isds (Malvinas),FLK,H6,TOTAL,All Commodities,0,557037.587,,557037.587,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Finland,FIN,H6,TOTAL,All Commodities,0,18222460.014,,18222460.014,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,France,FRA,H6,TOTAL,All Commodities,0,1126483269.478,,1126483269.478,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,French Polynesia,PYF,H6,TOTAL,All Commodities,0,16011.294,,16011.294,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Djibouti,DJI,H6,TOTAL,All Commodities,0,10249.291,,10249.291,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Gabon,GAB,H6,TOTAL,All Commodities,0,6739923.042,,6739923.042,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Georgia,GEO,H6,TOTAL,All Commodities,0,1769721.223,,1769721.223,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Gambia,GMB,H6,TOTAL,All Commodities,0,1508789.475,,1508789.475,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Germany,DEU,H6,TOTAL,All Commodities,0,177831367.49,,177831367.49,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Ghana,GHA,H6,TOTAL,All Commodities,0,54048631.22,,54048631.22,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Gibraltar,GIB,H6,TOTAL,All Commodities,0,28013.587,,28013.587,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Greece,GRC,H6,TOTAL,All Commodities,0,35281599.97,,35281599.97,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Greenland,GRL,H6,TOTAL,All Commodities,0,13745.924,,13745.924,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Guatemala,GTM,H6,TOTAL,All Commodities,0,8509.305,,8509.305,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Guinea,GIN,H6,TOTAL,All Commodities,0,2584864.241,,2584864.241,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Holy See (Vatican City State),VAT,H6,TOTAL,All Commodities,0,8338.766,,8338.766,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Honduras,HND,H6,TOTAL,All Commodities,0,91194.4,,91194.4,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,"China, Hong Kong SAR",HKG,H6,TOTAL,All Commodities,0,20934743.497,,20934743.497,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Hungary,HUN,H6,TOTAL,All Commodities,0,1859730.585,,1859730.585,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Iceland,ISL,H6,TOTAL,All Commodities,0,13603694.67,,13603694.67,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Indonesia,IDN,H6,TOTAL,All Commodities,0,59367903.273,,59367903.273,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Iran,IRN,H6,TOTAL,All Commodities,0,25553310.751,,25553310.751,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Iraq,IRQ,H6,TOTAL,All Commodities,0,2340374.034,,2340374.034,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Ireland,IRL,H6,TOTAL,All Commodities,0,35538643.649,,35538643.649,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Israel,ISR,H6,TOTAL,All Commodities,0,10070777.396,,10070777.396,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Italy,ITA,H6,TOTAL,All Commodities,0,177052561.975,,177052561.975,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Côte d'Ivoire,CIV,H6,TOTAL,All Commodities,0,102561348.801,,102561348.801,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Jamaica,JAM,H6,TOTAL,All Commodities,0,48384.16,,48384.16,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Japan,JPN,H6,TOTAL,All Commodities,0,128606376.123,,128606376.123,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Kazakhstan,KAZ,H6,TOTAL,All Commodities,0,32100545.436,,32100545.436,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Jordan,JOR,H6,TOTAL,All Commodities,0,2264998.312,,2264998.312,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Kenya,KEN,H6,TOTAL,All Commodities,0,773266.818,,773266.818,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Dem. People's Rep. of Korea,PRK,H6,TOTAL,All Commodities,0,1582110.762,,1582110.762,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Rep. of Korea,KOR,H6,TOTAL,All Commodities,0,130501019.858,,130501019.858,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Kuwait,KWT,H6,TOTAL,All Commodities,0,18665427.753,,18665427.753,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Lebanon,LBN,H6,TOTAL,All Commodities,0,9945107.69,,9945107.69,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Latvia,LVA,H6,TOTAL,All Commodities,0,4359443.683,,4359443.683,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Libya,LBY,H6,TOTAL,All Commodities,0,7077.569,,7077.569,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Lithuania,LTU,H6,TOTAL,All Commodities,0,34196862.112,,34196862.112,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Luxembourg,LUX,H6,TOTAL,All Commodities,0,1996560.359,,1996560.359,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,"China, Macao SAR",MAC,H6,TOTAL,All Commodities,0,566236.588,,566236.588,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Madagascar,MDG,H6,TOTAL,All Commodities,0,30540.432,,30540.432,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Malawi,MWI,H6,TOTAL,All Commodities,0,391227.69,,391227.69,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Malaysia,MYS,H6,TOTAL,All Commodities,0,124619230.156,,124619230.156,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Mali,MLI,H6,TOTAL,All Commodities,0,6761588.547,,6761588.547,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Malta,MLT,H6,TOTAL,All Commodities,0,3961359.761,,3961359.761,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Mauritania,MRT,H6,TOTAL,All Commodities,0,26397503.172,,26397503.172,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Mauritius,MUS,H6,TOTAL,All Commodities,0,20875783.914,,20875783.914,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Mexico,MEX,H6,TOTAL,All Commodities,0,5829673.176,,5829673.176,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,"Other Asia, nes",S19,H6,TOTAL,All Commodities,0,5845317.647,,5845317.647,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Mongolia,MNG,H6,TOTAL,All Commodities,0,31406.559,,31406.559,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Montenegro,MNE,H6,TOTAL,All Commodities,0,1589872.944,,1589872.944,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Morocco,MAR,H6,TOTAL,All Commodities,0,234291960.243,,234291960.243,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Mozambique,MOZ,H6,TOTAL,All Commodities,0,24588561.482,,24588561.482,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Oman,OMN,H6,TOTAL,All Commodities,0,5687178.85,,5687178.85,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Namibia,NAM,H6,TOTAL,All Commodities,0,73928.2,,73928.2,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Naoero,NRU,H6,TOTAL,All Commodities,0,9545071.49,,9545071.49,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Netherlands,NLD,H6,TOTAL,All Commodities,0,282923558.807,,282923558.807,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,New Caledonia,NCL,H6,TOTAL,All Commodities,0,22109.723,,22109.723,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,New Zealand,NZL,H6,TOTAL,All Commodities,0,2920943.91,,2920943.91,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Nicaragua,NIC,H6,TOTAL,All Commodities,0,377715500.309,,377715500.309,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Niger,NER,H6,TOTAL,All Commodities,0,543164.02,,543164.02,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Nigeria,NGA,H6,TOTAL,All Commodities,0,516997273.46,,516997273.46,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Norway,NOR,H6,TOTAL,All Commodities,0,57347295.231,,57347295.231,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Pakistan,PAK,H6,TOTAL,All Commodities,0,102068172.867,,102068172.867,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Panama,PAN,H6,TOTAL,All Commodities,0,1138214.59,,1138214.59,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Papua New Guinea,PNG,H6,TOTAL,All Commodities,0,281971.892,,281971.892,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Paraguay,PRY,H6,TOTAL,All Commodities,0,1001795.834,,1001795.834,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Peru,PER,H6,TOTAL,All Commodities,0,35495.845,,35495.845,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Philippines,PHL,H6,TOTAL,All Commodities,0,642099.038,,642099.038,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Poland,POL,H6,TOTAL,All Commodities,0,148893310.065,,148893310.065,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Portugal,PRT,H6,TOTAL,All Commodities,0,41430399.057,,41430399.057,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Guinea-Bissau,GNB,H6,TOTAL,All Commodities,0,82127.102,,82127.102,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Timor-Leste,TLS,H6,TOTAL,All Commodities,0,731204.192,,731204.192,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Qatar,QAT,H6,TOTAL,All Commodities,0,13148714.816,,13148714.816,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Romania,ROU,H6,TOTAL,All Commodities,0,6905050.09,,6905050.09,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Russian Federation,RUS,H6,TOTAL,All Commodities,0,951953888.07,,951953888.07,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Saint Helena,SHN,H6,TOTAL,All Commodities,0,26693.364,,26693.364,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Saint Vincent and the Grenadines,VCT,H6,TOTAL,All Commodities,0,17175.993,,17175.993,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Saudi Arabia,SAU,H6,TOTAL,All Commodities,0,89950064.539,,89950064.539,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Serbia,SRB,H6,TOTAL,All Commodities,0,149489.673,,149489.673,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Seychelles,SYC,H6,TOTAL,All Commodities,0,13864.843,,13864.843,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Sierra Leone,SLE,H6,TOTAL,All Commodities,0,4846232.905,,4846232.905,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,India,IND,H6,TOTAL,All Commodities,0,522138496.916,,522138496.916,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Singapore,SGP,H6,TOTAL,All Commodities,0,11110994.635,,11110994.635,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Slovakia,SVK,H6,TOTAL,All Commodities,0,6203420.064,,6203420.064,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Viet Nam,VNM,H6,TOTAL,All Commodities,0,4814303.196,,4814303.196,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Slovenia,SVN,H6,TOTAL,All Commodities,0,1677664.068,,1677664.068,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Somalia,SOM,H6,TOTAL,All Commodities,0,1688413.035,,1688413.035,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,South Africa,ZAF,H6,TOTAL,All Commodities,0,174263013.802,,174263013.802,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Zimbabwe,ZWE,H6,TOTAL,All Commodities,0,15999.666,,15999.666,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Spain,ESP,H6,TOTAL,All Commodities,0,304701111.365,,304701111.365,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Sudan,SDN,H6,TOTAL,All Commodities,0,163947.005,,163947.005,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Suriname,SUR,H6,TOTAL,All Commodities,0,57730.516,,57730.516,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Eswatini,SWZ,H6,TOTAL,All Commodities,0,12395037.493,,12395037.493,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Sweden,SWE,H6,TOTAL,All Commodities,0,40284229.807,,40284229.807,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Switzerland,CHE,H6,TOTAL,All Commodities,0,62976790.777,,62976790.777,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Syria,SYR,H6,TOTAL,All Commodities,0,135284.217,,135284.217,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Thailand,THA,H6,TOTAL,All Commodities,0,217486669.097,,217486669.097,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Togo,TGO,H6,TOTAL,All Commodities,0,10004988.595,,10004988.595,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Trinidad and Tobago,TTO,H6,TOTAL,All Commodities,0,3205845.001,,3205845.001,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,United Arab Emirates,ARE,H6,TOTAL,All Commodities,0,645491293.046,,645491293.046,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Tunisia,TUN,H6,TOTAL,All Commodities,0,34527150.37,,34527150.37,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Türkiye,TUR,H6,TOTAL,All Commodities,0,374244755.777,,374244755.777,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Uganda,UGA,H6,TOTAL,All Commodities,0,432310.747,,432310.747,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Ukraine,UKR,H6,TOTAL,All Commodities,0,19744956.585,,19744956.585,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Egypt,EGY,H6,TOTAL,All Commodities,0,97871958.818,,97871958.818,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,United Kingdom,GBR,H6,TOTAL,All Commodities,0,88401452.367,,88401452.367,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,United Rep. of Tanzania,TZA,H6,TOTAL,All Commodities,0,830036.771,,830036.771,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,USA,USA,H6,TOTAL,All Commodities,0,310017925.572,,310017925.572,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Burkina Faso,BFA,H6,TOTAL,All Commodities,0,750270.845,,750270.845,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Uruguay,URY,H6,TOTAL,All Commodities,0,6326369.86,,6326369.86,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Venezuela,VEN,H6,TOTAL,All Commodities,0,5252027.316,,5252027.316,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Yemen,YEM,H6,TOTAL,All Commodities,0,21433.927,,21433.927,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,Zambia,ZMB,H6,TOTAL,All Commodities,0,46371.655,,46371.655,0.0,False,True
+T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json,2024,SEN,import,"Areas, nes",_X,H6,TOTAL,All Commodities,0,105770002.207,,105770002.207,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,01,Animals; live,2,738750.607,738750.607,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,02,Meat and edible meat offal,2,823495.702,823495.702,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,03,"Fish and crustaceans, molluscs and other aquatic invertebrates",2,534934356.322,534934356.322,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,04,"Dairy produce; birds' eggs; natural honey; edible products of animal origin, not elsewhere specified or included",2,18586810.433,18586810.433,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,05,Animal originated products; not elsewhere specified or included,2,956557.937,956557.937,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,06,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",2,371086.358,371086.358,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,07,Vegetables and certain roots and tubers; edible,2,109462025.858,109462025.858,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,08,"Fruit and nuts, edible; peel of citrus fruit or melons",2,204626597.934,204626597.934,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,09,"Coffee, tea, mate and spices",2,6345886.979,6345886.979,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,10,Cereals,2,38978434.369,38978434.369,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",2,1994468.737,1994468.737,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",2,18467321.422,18467321.422,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,13,"Lac; gums, resins and other vegetable saps and extracts",2,7336582.956,7336582.956,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,2,26539.032,26539.032,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,15,"Animal, vegetable or microbial fats and oils and their cleavage products; prepared edible fats; animal or vegetable waxes",2,51151009.44,51151009.44,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,16,"Meat, fish, crustaceans, molluscs or other aquatic invertebrates, or insects; preparations thereof",2,65142674.617,65142674.617,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,17,Sugars and sugar confectionery,2,4717127.035,4717127.035,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,18,Cocoa and cocoa preparations,2,30864267.503,30864267.503,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",2,49678562.756,49678562.756,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,20,"Preparations of vegetables, fruit, nuts or other parts of plants",2,14500004.63,14500004.63,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,21,Miscellaneous edible preparations,2,202820155.514,202820155.514,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,22,"Beverages, spirits and vinegar",2,57710416.409,57710416.409,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,23,"Food industries, residues and wastes thereof; prepared animal fodder",2,14121361.974,14121361.974,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,24,"Tobacco and manufactured tobacco substitutes; products, whether or not containing nicotine, intended for inhalation without combustion; other nicotine containing products intended for the intake of nicotine into the human body",2,82103853.038,82103853.038,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",2,327717217.114,327717217.114,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,26,"Ores, slag and ash",2,271018090.656,271018090.656,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",2,4311733732.554,4311733732.554,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_HS2709-2711_X.json,2025,SEN,export,World,W00,H6,2709,Petroleum oils and oils obtained from bituminous minerals; crude,4,2630573497.743,2630573497.743,,5119887914.0,False,True
+T1.2_comtrade_preview_SEN_2025_HS2709-2711_X.json,2025,SEN,export,World,W00,H6,2710,"Petroleum oils and oils from bituminous minerals, not crude; preparations n.e.c, containing by weight 70% or more of petroleum oils or oils from bituminous minerals; these being the basic constituents of the preparations; waste oils",4,1460398484.501,1460398484.501,,1756375412.0,False,True
+T1.2_comtrade_preview_SEN_2025_HS2709-2711_X.json,2025,SEN,export,World,W00,H6,2711,Petroleum gases and other gaseous hydrocarbons,4,208576747.916,208576747.916,,605231505.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",2,462748449.825,462748449.825,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,29,Organic chemicals,2,10041864.593,10041864.593,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,30,Pharmaceutical products,2,3528976.709,3528976.709,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,31,Fertilizers,2,105442481.293,105442481.293,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",2,3646678.662,3646678.662,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",2,100971717.659,100971717.659,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",2,15441714.793,15441714.793,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,35,Albuminoidal substances; modified starches; glues; enzymes,2,3658579.504,3658579.504,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,36,Explosives; pyrotechnic products; matches; pyrophoric alloys; certain combustible preparations,2,98548.896,98548.896,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,37,Photographic or cinematographic goods,2,37.875,37.875,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,38,Chemical products n.e.c.,2,18178661.161,18178661.161,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,39,Plastics and articles thereof,2,31832393.257,31832393.257,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,40,Rubber and articles thereof,2,26567118.806,26567118.806,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,41,Raw hides and skins (other than furskins) and leather,2,285393.375,285393.375,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",2,176324.092,176324.092,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,44,Wood and articles of wood; wood charcoal,2,9594782.05,9594782.05,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,45,Cork and articles of cork,2,671.418,671.418,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",2,2678569.911,2678569.911,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,2,37293.172,37293.172,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",2,26535264.71,26535264.71,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",2,116673967.22,116673967.22,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,50,Silk,2,12.912,12.912,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,52,Cotton,2,11018799.925,11018799.925,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,2,3283.975,3283.975,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,54,Man-made filaments; strip and the like of man-made textile materials,2,1938652.58,1938652.58,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,55,Man-made staple fibres,2,39900224.431,39900224.431,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",2,663019.763,663019.763,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,57,Carpets and other textile floor coverings,2,52391.661,52391.661,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",2,22290.073,22290.073,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",2,16201.062,16201.062,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,60,Fabrics; knitted or crocheted,2,8.608,8.608,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,61,Apparel and clothing accessories; knitted or crocheted,2,788722.786,788722.786,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,62,Apparel and clothing accessories; not knitted or crocheted,2,7955458.49,7955458.49,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",2,8229010.743,8229010.743,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,64,Footwear; gaiters and the like; parts of such articles,2,5161347.817,5161347.817,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,65,Headgear and parts thereof,2,90763.783,90763.783,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",2,1539.199,1539.199,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",2,73016830.639,73016830.639,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",2,230184.764,230184.764,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,69,Ceramic products,2,39469222.7,39469222.7,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,70,Glass and glassware,2,3492657.024,3492657.024,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",2,1684916083.265,1684916083.265,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,72,Iron and steel,2,162290333.407,162290333.407,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,73,Iron or steel articles,2,68378961.567,68378961.567,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,74,Copper and articles thereof,2,25516063.362,25516063.362,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,75,Nickel and articles thereof,2,399836.612,399836.612,,,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,76,Aluminium and articles thereof,2,17389016.816,17389016.816,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,78,Lead and articles thereof,2,15282068.087,15282068.087,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,79,Zinc and articles thereof,2,856461.897,856461.897,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,81,"Metals; n.e.c., cermets and articles thereof",2,3419532.001,3419532.001,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",2,1535315.592,1535315.592,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,83,Metal; miscellaneous products of base metal,2,1244307.651,1244307.651,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,84,"Machinery and mechanical appliances, boilers, nuclear reactors; parts thereof",2,73378673.429,73378673.429,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",2,50181278.624,50181278.624,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",2,3952170.296,3952170.296,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",2,41033255.006,41033255.006,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,88,"Aircraft, spacecraft, and parts thereof",2,13006180.358,13006180.358,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,89,"Ships, boats and floating structures",2,216932630.219,216932630.219,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",2,10648995.503,10648995.503,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,91,Clocks and watches and parts thereof,2,42854.852,42854.852,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,92,Musical instruments; parts and accessories of such articles,2,49074.683,49074.683,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,93,Arms and ammunition; parts and accessories thereof,2,1557922.806,1557922.806,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",2,7287696.125,7287696.125,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,95,"Toys, games and sports requisites; parts and accessories thereof",2,222561.936,222561.936,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,96,Miscellaneous manufactured articles,2,14177687.606,14177687.606,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,export,World,W00,H6,97,Works of art; collectors' pieces and antiques,2,3176370.164,3176370.164,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_TOTAL.json,2025,SEN,export,World,W00,H6,TOTAL,All Commodities,0,9973992831.67,9973992831.67,,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,01,Animals; live,2,6423344.779,,6423344.779,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,02,Meat and edible meat offal,2,33775215.526,,33775215.526,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,03,"Fish and crustaceans, molluscs and other aquatic invertebrates",2,69653847.897,,69653847.897,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,04,"Dairy produce; birds' eggs; natural honey; edible products of animal origin, not elsewhere specified or included",2,112385937.04,,112385937.04,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,05,Animal originated products; not elsewhere specified or included,2,90116.321,,90116.321,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,06,"Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",2,819952.587,,819952.587,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,07,Vegetables and certain roots and tubers; edible,2,123847252.825,,123847252.825,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,08,"Fruit and nuts, edible; peel of citrus fruit or melons",2,60169987.846,,60169987.846,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,09,"Coffee, tea, mate and spices",2,27280225.65,,27280225.65,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,10,Cereals,2,1022237373.626,,1022237373.626,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,11,"Products of the milling industry; malt, starches, inulin, wheat gluten",2,18369346.759,,18369346.759,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder",2,31483454.923,,31483454.923,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,13,"Lac; gums, resins and other vegetable saps and extracts",2,1759288.992,,1759288.992,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,2,21651.252,,21651.252,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,15,"Animal, vegetable or microbial fats and oils and their cleavage products; prepared edible fats; animal or vegetable waxes",2,191256967.136,,191256967.136,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,16,"Meat, fish, crustaceans, molluscs or other aquatic invertebrates, or insects; preparations thereof",2,5269219.289,,5269219.289,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,17,Sugars and sugar confectionery,2,139890454.953,,139890454.953,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,18,Cocoa and cocoa preparations,2,14064552.432,,14064552.432,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",2,272750009.917,,272750009.917,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,20,"Preparations of vegetables, fruit, nuts or other parts of plants",2,42605263.555,,42605263.555,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,21,Miscellaneous edible preparations,2,98904003.595,,98904003.595,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,22,"Beverages, spirits and vinegar",2,28950615.128,,28950615.128,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,23,"Food industries, residues and wastes thereof; prepared animal fodder",2,89312590.067,,89312590.067,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,24,"Tobacco and manufactured tobacco substitutes; products, whether or not containing nicotine, intended for inhalation without combustion; other nicotine containing products intended for the intake of nicotine into the human body",2,39741737.187,,39741737.187,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",2,195379913.834,,195379913.834,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,26,"Ores, slag and ash",2,4940098.883,,4940098.883,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",2,3355968736.356,,3355968736.356,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,28,"Inorganic chemicals; organic and inorganic compounds of precious metals; of rare earth metals, of radio-active elements and of isotopes",2,84788267.196,,84788267.196,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,29,Organic chemicals,2,85673990.59,,85673990.59,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,30,Pharmaceutical products,2,371952684.149,,371952684.149,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,31,Fertilizers,2,101653519.959,,101653519.959,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes, pigments and other colouring matter; paints, varnishes; putty, other mastics; inks",2,36774498.038,,36774498.038,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,33,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",2,72820625.725,,72820625.725,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,34,"Soap, organic surface-active agents; washing, lubricating, polishing or scouring preparations; artificial or prepared waxes, candles and similar articles, modelling pastes, dental waxes and dental preparations with a basis of plaster",2,27136619.417,,27136619.417,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,35,Albuminoidal substances; modified starches; glues; enzymes,2,19157724.818,,19157724.818,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,36,Explosives; pyrotechnic products; matches; pyrophoric alloys; certain combustible preparations,2,6587433.13,,6587433.13,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,37,Photographic or cinematographic goods,2,2595295.808,,2595295.808,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,38,Chemical products n.e.c.,2,103606358.837,,103606358.837,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,39,Plastics and articles thereof,2,331704007.891,,331704007.891,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,40,Rubber and articles thereof,2,83004870.777,,83004870.777,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,41,Raw hides and skins (other than furskins) and leather,2,216807.124,,216807.124,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,42,"Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)",2,15424132.483,,15424132.483,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,43,Furskins and artificial fur; manufactures thereof,2,9296.156,,9296.156,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,44,Wood and articles of wood; wood charcoal,2,63680145.346,,63680145.346,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,45,Cork and articles of cork,2,80841.475,,80841.475,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,46,"Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork",2,152753.694,,152753.694,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,47,Pulp of wood or other fibrous cellulosic material; recovered (waste and scrap) paper or paperboard,2,11948802.876,,11948802.876,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,48,"Paper and paperboard; articles of paper pulp, of paper or paperboard",2,153113314.559,,153113314.559,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",2,11930917.721,,11930917.721,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,50,Silk,2,1464134.499,,1464134.499,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",2,635657.535,,635657.535,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,52,Cotton,2,14952654.145,,14952654.145,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,53,Vegetable textile fibres; paper yarn and woven fabrics of paper yarn,2,1400014.36,,1400014.36,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,54,Man-made filaments; strip and the like of man-made textile materials,2,14143347.934,,14143347.934,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,55,Man-made staple fibres,2,56485885.874,,56485885.874,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,56,"Wadding, felt and nonwovens, special yarns; twine, cordage, ropes and cables and articles thereof",2,19717182.439,,19717182.439,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,57,Carpets and other textile floor coverings,2,4101851.102,,4101851.102,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,58,"Fabrics; special woven fabrics, tufted textile fabrics, lace, tapestries, trimmings, embroidery",2,9798943.025,,9798943.025,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,59,"Textile fabrics; impregnated, coated, covered or laminated; textile articles of a kind suitable for industrial use",2,4485375.325,,4485375.325,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,60,Fabrics; knitted or crocheted,2,431627.833,,431627.833,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,61,Apparel and clothing accessories; knitted or crocheted,2,19475634.211,,19475634.211,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,62,Apparel and clothing accessories; not knitted or crocheted,2,20966214.139,,20966214.139,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,63,"Textiles, made up articles; sets; worn clothing and worn textile articles; rags",2,83889520.057,,83889520.057,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,64,Footwear; gaiters and the like; parts of such articles,2,25691683.762,,25691683.762,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,65,Headgear and parts thereof,2,2972308.579,,2972308.579,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,66,"Umbrellas, sun umbrellas, walking-sticks, seat sticks, whips, riding crops; and parts thereof",2,303535.026,,303535.026,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,67,"Feathers and down, prepared; and articles made of feather or of down; artificial flowers; articles of human hair",2,917932.91,,917932.91,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,68,"Stone, plaster, cement, asbestos, mica or similar materials; articles thereof",2,22470585.319,,22470585.319,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,69,Ceramic products,2,88149038.911,,88149038.911,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,70,Glass and glassware,2,31616872.989,,31616872.989,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",2,3531167.468,,3531167.468,,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,72,Iron and steel,2,407803636.697,,407803636.697,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,73,Iron or steel articles,2,227922115.296,,227922115.296,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,74,Copper and articles thereof,2,54218852.085,,54218852.085,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,75,Nickel and articles thereof,2,49123.385,,49123.385,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,76,Aluminium and articles thereof,2,80969048.362,,80969048.362,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,78,Lead and articles thereof,2,151666.874,,151666.874,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,79,Zinc and articles thereof,2,1882629.71,,1882629.71,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,80,Tin; articles thereof,2,19148.66,,19148.66,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,81,"Metals; n.e.c., cermets and articles thereof",2,1137081.443,,1137081.443,,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",2,17293952.644,,17293952.644,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,83,Metal; miscellaneous products of base metal,2,23126524.485,,23126524.485,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,84,"Machinery and mechanical appliances, boilers, nuclear reactors; parts thereof",2,840820392.175,,840820392.175,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,85,"Electrical machinery and equipment and parts thereof; sound recorders and reproducers; television image and sound recorders and reproducers, parts and accessories of such articles",2,800114047.313,,800114047.313,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,86,"Railway, tramway locomotives, rolling-stock and parts thereof; railway or tramway track fixtures and fittings and parts thereof; mechanical (including electro-mechanical) traffic signalling equipment of all kinds",2,74673843.094,,74673843.094,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,87,"Vehicles; other than railway or tramway rolling stock, and parts and accessories thereof",2,589434424.416,,589434424.416,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,88,"Aircraft, spacecraft, and parts thereof",2,16885191.879,,16885191.879,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,89,"Ships, boats and floating structures",2,577012904.448,,577012904.448,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,90,"Optical, photographic, cinematographic, measuring, checking, medical or surgical instruments and apparatus; parts and accessories",2,115505110.464,,115505110.464,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,91,Clocks and watches and parts thereof,2,1341519.352,,1341519.352,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,92,Musical instruments; parts and accessories of such articles,2,580905.389,,580905.389,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,93,Arms and ammunition; parts and accessories thereof,2,11492960.931,,11492960.931,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,94,"Furniture; bedding, mattresses, mattress supports, cushions and similar stuffed furnishings; lamps and lighting fittings, n.e.c.; illuminated signs, illuminated name-plates and the like; prefabricated buildings",2,107851623.635,,107851623.635,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,95,"Toys, games and sports requisites; parts and accessories thereof",2,12258057.345,,12258057.345,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,96,Miscellaneous manufactured articles,2,22864731.502,,22864731.502,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_AG2.json,2025,SEN,import,World,W00,H6,97,Works of art; collectors' pieces and antiques,2,659160.357,,659160.357,0.0,False,True
+T1.2_comtrade_preview_SEN_2025_TOTAL.json,2025,SEN,import,World,W00,H6,TOTAL,All Commodities,0,11985033885.507,,11985033885.507,0.0,False,True

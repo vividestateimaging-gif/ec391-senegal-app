@@ -1,0 +1,53 @@
+# Sources
+
+Her rule: use only sources approved in class or pre-cleared with her. When in doubt, ask.
+Agents may only pull from the **Approved** list. Anything else goes under **Needs clearance** and waits.
+
+## Approved (from her guidelines, Oct 15)
+
+| Source | Where | Use for |
+|---|---|---|
+| World Bank WDI | data.worldbank.org, API: api.worldbank.org/v2 | GDP, poverty, Gini, openness, FDI % GDP, LPI, resource rents |
+| World Bank Governance Indicators (WGI) | info.worldbank.org/governance/wgi (also WDI API source 3) | Six governance dimensions |
+| World Bank B-READY / Doing Business (legacy) | worldbank.org | Business climate rank and score |
+| World Bank Logistics Performance Index | via WDI | Logistics |
+| Transparency International CPI | transparency.org, files on transparencycdn.org | Corruption rank and trend (2012 onward only) |
+| UNDP Human Development Index | named in her section 1 | HDI, education |
+| IMF WEO and BOP (incl. CDIS for FDI by source) | imf.org/en/data | Current account, FDI by partner, real exchange rate |
+| OECD Statistics, OECD TiVA, OECD FDI Statistics | stats.oecd.org / sdmx.oecd.org | Value-added trade, GVC |
+| UNCTADstat | unctadstat.unctad.org | FDI flows and stocks, trade |
+| UNCTAD Investment Policy Hub (IIA Navigator) | investmentpolicy.unctad.org | Bilateral investment treaties (blocks automated access, save by hand) |
+| WTO RTA database, WTO documents (Trade Policy Reviews) | rtais.wto.org, docs.wto.org | Agreements, 2017 Trade Policy Review |
+| UNCTAD World Investment Report | unctad.org | Greenfield and M&A |
+| UNCTAD TRAINS / WITS NTMs | wits.worldbank.org | Non-tariff measures |
+| WTO Data Portal, tariff database, IDB | data.wto.org | Tariffs, MFN, peaks |
+| DESTA (Design of Trade Agreements) | designoftradeagreements.org | PTAs and their scope |
+| UN Comtrade / WITS | comtrade.un.org, wits.worldbank.org | Bilateral trade at HS6 |
+| CEPII BACI | cepii.fr | Clean bilateral trade at HS6 for RCA and gravity |
+| Observatory of Economic Complexity | oec.world | Cross-check RCA and ECI only. Never copy its charts |
+| Penn World Tables | rug.nl/ggdc, file hosted on dataverse.nl | Long-run real GDP, capital stock (K/L). Cite Feenstra, Inklaar and Timmer (2015) |
+| WIOD, Eora MRIO, UNCTAD-Eora GVC | wiod.org, worldmrio.com | GVC participation |
+| World Bank GVC indicators | worldbank.org | GVC |
+| fDi Markets | fdimarkets.com | Greenfield (paywalled, likely skip) |
+| Local / national sources | ANSD (Senegal statistics office), BCEAO (central bank of WAEMU) | Recent GDP, trade, FDI not yet in WB/IMF |
+
+## Needs clearance (asked Ramondo Nov 8, use the fallback until she replies)
+
+| Source | Why we want it | Fallback until cleared |
+|---|---|---|
+| CEPII Gravity dataset | Distance, common language, colonial ties for the gravity regression | Distances computed from World Bank capital coordinates. Language and colony dummies coded from WDI country metadata and her lecture |
+| ECOWAS Commission (ecowas.int) | Exact dates of the AES exit, Guinea-Bissau suspension, Guinea reintegration | BCEAO chronology for the 29 Jan 2025 exit. Leave the suspensions out |
+| African Union and AfCFTA Secretariat (au.int, au-afcfta.org) | Senegal's AfCFTA ratification date and trading status | WTO RTA database (in force 30 May 2019, Senegal is a party) |
+| USTR and Federal Register (ustr.gov, govinfo.gov) | AGOA extension to 2028 and 2026 eligibility | WTO preference database (Senegal is an AGOA beneficiary, no end date) |
+| Senegal's Journal officiel via FAOLEX (faolex.fao.org) | SEZ law terms (2017) | 2017 WTO Trade Policy Review description of the SEZ law |
+| Poverty line choice | Her guideline says $2.15, the World Bank moved to $3.00 in 2025 | Show both, clearly labeled |
+
+## Not used (dropped at Gate 1)
+- WCO HS 2002 table (use WITS section names instead)
+- Natural Earth (was only a coordinate check)
+- Any news source (news only helped find official documents)
+
+## Never
+- Charts or tables copied from any site (rebuild from raw data)
+- Wikipedia as a cited source
+- Any number an AI states without a raw file behind it

@@ -1,0 +1,29 @@
+{
+  "id": "fixture-broken-type",
+  "mock": true,
+  "section": "9",
+  "type": "pie",
+  "title": "TEST FIXTURE: unknown chart type",
+  "units": "invented test units",
+  "data": {
+    "labels": [
+      "a"
+    ],
+    "values": [
+      1
+    ]
+  },
+  "sources": [
+    {
+      "name": "TEST FIXTURE SOURCE: invented values",
+      "url": "https://example.org/test-fixture-not-real",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Broken on purpose: pie is not an allowed type.",
+  "takeaway": "Should never be shown.",
+  "rubric_rows": [
+    "G5"
+  ],
+  "script": "app/tests/make_fixtures.py"
+}

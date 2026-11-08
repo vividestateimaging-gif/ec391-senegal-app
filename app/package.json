@@ -1,0 +1,39 @@
+{
+  "name": "ec391-senegal-app",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Website for the EC391 Senegal Country App (Vite + React + TypeScript + Plotly).",
+  "type": "module",
+  "scripts": {
+    "data": "node scripts/prepare-data.mjs",
+    "data:mock": "node scripts/prepare-data.mjs --mock",
+    "predev": "npm run data",
+    "dev": "vite",
+    "dev:mock": "npm run data:mock && vite",
+    "prebuild": "npm run data",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b",
+    "lint": "oxlint",
+    "mocks": "python3 mock/make_mocks.py",
+    "test:render": "node scripts/test-render.mjs"
+  },
+  "dependencies": {
+    "plotly.js-dist-min": "^4.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "react-router": "^7.18.5",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "oxlint": "^1.90.0",
+    "playwright-core": "^1.65.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.3.6"
+  }
+}

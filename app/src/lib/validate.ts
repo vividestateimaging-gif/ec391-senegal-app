@@ -1,0 +1,274 @@
+// Checks a chart file against charts/SCHEMA.md before the app draws it.
+// The build already runs scripts/validate_charts.py on charts/. This check
+// repeats the same rules in the browser (plus data-shape checks the Python
+// script does not do), so a bad file shows a visible error box instead of a
+// broken or misleading chart.
+
+import {
+  AXES_NOT_NEEDED,
+  CHART_TYPES,
+  SECTIONS,
+  SERIES_TYPES,
+  type ChartSpec,
+  type ChartType,
+} from './types'
+
+export type ValidationResult =
+  | { ok: true; chart: ChartSpec; warnings: string[] }
+  | { ok: false; errors: string[] }
+
+const REQUIRED = [
+  'id',
+  'section',
+  'title',
+  'type',
+  'units',
+  'data',
+  'sources',
+  'note',
+  'takeaway',
+  'rubric_rows',
+  'script',
+] as const
+
+type Obj = Record<string, unknown>
+
+export function isObj(v: unknown): v is Obj {
+  return typeof v === 'object' && v !== null && !Array.isArray(v)
+}
+
+function isEmpty(v: unknown): boolean {
+  return (
+    v === undefined ||
+    v === null ||
+    v === '' ||
+    (Array.isArray(v) && v.length === 0) ||
+    (isObj(v) && Object.keys(v).length === 0)
+  )
+}
+
+const isNumOrNull = (v: unknown) => v === null || (typeof v === 'number' && Number.isFinite(v))
+const isText = (v: unknown) => typeof v === 'string' && v.trim() !== ''
+
+export function isIsoDate(s: string): boolean {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s)
+  if (!m) return false
+  const [y, mo, d] = [Number(m[1]), Number(m[2]), Number(m[3])]
+  const date = new Date(Date.UTC(y, mo - 1, d))
+  return date.getUTCFullYear() === y && date.getUTCMonth() === mo - 1 && date.getUTCDate() === d
+}
+
+export function validateChart(raw: unknown, expectedId?: string): ValidationResult {
+  const errors: string[] = []
+  const warnings: string[] = []
+
+  if (!isObj(raw)) return { ok: false, errors: ['The file is not a JSON object.'] }
+  const c = raw
+
+  for (const k of REQUIRED) {
+    if (isEmpty(c[k])) errors.push(`missing or empty '${k}'`)
+  }
+  for (const k of ['id', 'title', 'units', 'note', 'takeaway', 'script', 'subtitle', 'x_label', 'y_label']) {
+    if (c[k] !== undefined && c[k] !== null && typeof c[k] !== 'string') errors.push(`'${k}' must be text`)
+  }
+  if (expectedId && typeof c.id === 'string' && c.id !== expectedId) {
+    errors.push(`id '${c.id}' does not match the file name '${expectedId}'`)
+  }
+
+  const type = c.type
+  const knownType = typeof type === 'string' && (CHART_TYPES as readonly string[]).includes(type)
+  if (!isEmpty(type) && !knownType) errors.push(`unknown type '${String(type)}'`)
+
+  if (!isEmpty(c.section) && !(SECTIONS as readonly string[]).includes(String(c.section))) {
+    errors.push(`unknown section '${String(c.section)}'`)
+  }
+
+  if (knownType && !AXES_NOT_NEEDED.includes(type as ChartType)) {
+    for (const k of ['x_label', 'y_label']) {
+      if (isEmpty(c[k])) errors.push(`missing '${k}' (axes must be labeled with units)`)
+    }
+  }
+
+  if (!isEmpty(c.sources)) {
+    if (!Array.isArray(c.sources)) {
+      errors.push(`'sources' must be a list`)
+    } else {
+      c.sources.forEach((s, i) => {
+        if (!isObj(s)) {
+          errors.push(`sources[${i}] must be an object`)
+          return
+        }
+        for (const k of ['name', 'url', 'retrieved']) {
+          if (isEmpty(s[k])) errors.push(`sources[${i}] missing '${k}'`)
+        }
+        if (typeof s.url === 'string' && s.url && !/^https?:\/\//i.test(s.url)) {
+          errors.push(`sources[${i}] url must start with http:// or https://`)
+        }
+        if (typeof s.retrieved === 'string' && s.retrieved && !isIsoDate(s.retrieved)) {
+          errors.push(`sources[${i}] retrieved must be a date written YYYY-MM-DD`)
+        }
+      })
+    }
+  }
+
+  if (!isEmpty(c.rubric_rows)) {
+    if (!Array.isArray(c.rubric_rows) || !c.rubric_rows.every((r) => typeof r === 'string')) {
+      errors.push(`'rubric_rows' must be a list of rubric ids such as "3.1"`)
+    }
+  }
+
+  if (c.rank !== undefined && c.rank !== null && !isObj(c.rank)) errors.push(`'rank' must be an object`)
+
+  if (knownType && isObj(c.data)) {
+    checkData(type as ChartType, c.data, c, errors, warnings)
+  } else if (!isEmpty(c.data) && !isObj(c.data)) {
+    errors.push(`'data' must be an object`)
+  }
+
+  if (errors.length) return { ok: false, errors }
+  return { ok: true, chart: c as unknown as ChartSpec, warnings }
+}
+
+function checkMatrix(z: unknown, nRows: number, nCols: number, label: string, errors: string[]) {
+  if (!Array.isArray(z)) {
+    errors.push(`${label} must be a list of rows`)
+    return
+  }
+  if (z.length !== nRows) errors.push(`${label} has ${z.length} rows but data.y has ${nRows} labels`)
+  z.forEach((row, i) => {
+    if (!Array.isArray(row)) {
+      errors.push(`${label}[${i}] must be a list`)
+      return
+    }
+    if (row.length !== nCols) errors.push(`${label}[${i}] has ${row.length} values but data.x has ${nCols} labels`)
+    if (!row.every(isNumOrNull)) errors.push(`${label}[${i}] must hold only numbers or null`)
+  })
+}
+
+function checkData(type: ChartType, d: Obj, c: Obj, errors: string[], warnings: string[]) {
+  if (SERIES_TYPES.includes(type)) {
+    if (!Array.isArray(d.series) || d.series.length === 0) {
+      errors.push(`data.series must be a non-empty list`)
+      return
+    }
+    d.series.forEach((s, i) => {
+      const where = `data.series[${i}]`
+      if (!isObj(s)) {
+        errors.push(`${where} must be an object`)
+        return
+      }
+      if (!isText(s.name)) errors.push(`${where} needs a 'name'`)
+      if (s.iso3 !== undefined && s.iso3 !== null && typeof s.iso3 !== 'string') errors.push(`${where}.iso3 must be text`)
+      if (!Array.isArray(s.x) || s.x.length === 0) errors.push(`${where}.x must be a non-empty list`)
+      if (!Array.isArray(s.y) || s.y.length === 0) errors.push(`${where}.y must be a non-empty list`)
+      if (Array.isArray(s.x) && Array.isArray(s.y)) {
+        if (s.x.length !== s.y.length) errors.push(`${where} has ${s.x.length} x values but ${s.y.length} y values`)
+        if (!s.y.every(isNumOrNull)) errors.push(`${where}.y must hold only numbers or null`)
+        if (!s.x.every((v) => v === null || typeof v === 'string' || typeof v === 'number')) {
+          errors.push(`${where}.x must hold only numbers or text`)
+        }
+        if (type !== 'scatter' && s.x.some((v) => v === null)) errors.push(`${where}.x must not contain null`)
+      }
+      for (const k of ['size', 'label']) {
+        if (s[k] === undefined) continue
+        if (type !== 'scatter') {
+          warnings.push(`${where}.${k} is only used by scatter charts`)
+          continue
+        }
+        if (!Array.isArray(s[k]) || (Array.isArray(s.x) && (s[k] as unknown[]).length !== s.x.length)) {
+          errors.push(`${where}.${k} must be a list as long as x`)
+        }
+      }
+    })
+    if (c.year_slider === true) warnings.push(`year_slider is only used by heatmaps with frames`)
+    return
+  }
+
+  if (type === 'heatmap') {
+    const okX = Array.isArray(d.x) && d.x.length > 0
+    const okY = Array.isArray(d.y) && d.y.length > 0
+    if (!okX) errors.push(`data.x must be a non-empty list of column labels`)
+    if (!okY) errors.push(`data.y must be a non-empty list of row labels`)
+    if (!okX || !okY) return
+    const nCols = (d.x as unknown[]).length
+    const nRows = (d.y as unknown[]).length
+    checkMatrix(d.z, nRows, nCols, 'data.z', errors)
+    if (d.frames !== undefined) {
+      if (!isObj(d.frames) || Object.keys(d.frames).length === 0) {
+        errors.push(`data.frames must be an object such as {"2013": [[...]], "2023": [[...]]}`)
+      } else {
+        for (const [k, m] of Object.entries(d.frames)) checkMatrix(m, nRows, nCols, `data.frames["${k}"]`, errors)
+      }
+    }
+    if (d.zmid !== undefined && (typeof d.zmid !== 'number' || !Number.isFinite(d.zmid))) {
+      errors.push(`data.zmid must be a number`)
+    }
+    if (c.year_slider === true && d.frames === undefined) warnings.push(`year_slider is true but data.frames is missing`)
+    return
+  }
+
+  if (type === 'radar') {
+    if (!Array.isArray(d.axes) || d.axes.length < 3 || !d.axes.every(isText)) {
+      errors.push(`data.axes must be a list of at least 3 axis names`)
+      return
+    }
+    const n = d.axes.length
+    if (!Array.isArray(d.series) || d.series.length === 0) {
+      errors.push(`data.series must be a non-empty list`)
+      return
+    }
+    d.series.forEach((s, i) => {
+      const where = `data.series[${i}]`
+      if (!isObj(s)) {
+        errors.push(`${where} must be an object`)
+        return
+      }
+      if (!isText(s.name)) errors.push(`${where} needs a 'name'`)
+      if (!Array.isArray(s.values) || s.values.length !== n) {
+        errors.push(`${where}.values must have one value per axis (${n})`)
+      } else if (!s.values.every(isNumOrNull)) {
+        errors.push(`${where}.values must hold only numbers or null`)
+      }
+    })
+    return
+  }
+
+  if (type === 'table') {
+    if (!Array.isArray(d.columns) || d.columns.length === 0 || !d.columns.every((v) => typeof v === 'string')) {
+      errors.push(`data.columns must be a non-empty list of column names`)
+      return
+    }
+    const n = d.columns.length
+    if (!Array.isArray(d.rows) || d.rows.length === 0) {
+      errors.push(`data.rows must be a non-empty list of rows`)
+      return
+    }
+    d.rows.forEach((r, i) => {
+      if (!Array.isArray(r) || r.length !== n) {
+        errors.push(`data.rows[${i}] must have ${n} cells, one per column`)
+      } else if (!r.every((v) => v === null || typeof v === 'string' || (typeof v === 'number' && Number.isFinite(v)))) {
+        errors.push(`data.rows[${i}] must hold only text, numbers or null`)
+      }
+    })
+    return
+  }
+
+  if (type === 'treemap') {
+    const { labels, parents, values } = d
+    if (!Array.isArray(labels) || labels.length === 0 || !labels.every((v) => typeof v === 'string')) {
+      errors.push(`data.labels must be a non-empty list of names`)
+      return
+    }
+    if (!Array.isArray(parents) || parents.length !== labels.length || !parents.every((v) => typeof v === 'string')) {
+      errors.push(`data.parents must be a list of names as long as data.labels ("" for the top level)`)
+    }
+    if (
+      !Array.isArray(values) ||
+      values.length !== labels.length ||
+      !values.every((v) => typeof v === 'number' && Number.isFinite(v) && v >= 0)
+    ) {
+      errors.push(`data.values must be a list of numbers (zero or more) as long as data.labels`)
+    }
+    if (new Set(labels).size !== labels.length) errors.push(`data.labels must be unique`)
+  }
+}

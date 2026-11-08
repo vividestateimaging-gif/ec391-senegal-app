@@ -1,0 +1,609 @@
+
+
+
+
+
+<!doctype html>
+<html lang="en">
+  <head>
+
+    
+
+
+<!-- Required meta tags -->
+<meta charset="utf-8" />
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<!-- old 4.6:
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css" integrity="sha384-B0vP5xmATw1+K9KRQjQERJvTumQW0nPEzvF6L/Z6nronJ3oUOFUFpCjEUQouq2+l" crossorigin="anonymous">
+-->
+
+
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+
+
+
+<style>
+
+#mainnav {
+	/*	 background-color:rgba(200,200,200,1) !important;
+	background-color: #f1f9fc !important;
+	background-color: rgba(241,249,252,0.7) !important;
+	*/
+	box-shadow: 3px 2px 5px #eee;
+	transition:0.3s;
+	background-color: rgba(241,249,252,1) !important;
+}
+.navbar-nav .dropdown-menu {background-color:inherit; border:none}
+.navbar-collapse {margin-left:1.25rem;}
+@media only screen and (min-width: 992px) {
+	/* Remove old tranlucent navbar #mainnav { background-color: rgba(241,249,252,0.7) !important; } */
+	#mainnav { background-color: rgba(241,249,252) !important; }
+	.navbar-nav .dropdown-menu {background-color:#fff; border:1px solid rgba(0,0,0,.15);}
+}
+
+
+.navbar-toggler {
+	margin-left: 0.5rem;
+}
+
+.accordion-button:not(.collapsed)::after {
+	background-image: url('/img/accordion-open.svg');
+}
+
+.accordion-button::after{
+	background-image: url('/img/accordion-close.svg');
+}
+
+.form-check-input:checked[type=checkbox]{
+	background-image:url('/img/bs-checkbox.svg');
+}
+.form-check-input:checked[type=radio]{
+	background-image:url('/img/bs-circle.svg');
+}
+.dropdown:hover>.dropdown-menu {
+  opacity:1;
+  display: block;
+  margin-top:-1px;
+}
+
+pre {
+	font-size:80%;
+	background-color: #eee;
+	padding:10px;
+	border: 1px solid #ddd;
+}
+p.citation {
+	background: #fafafa;
+	margin-left:10px;
+	margin-right:60px;
+	font-size:smaller;
+	color:#222;
+}
+li > p.citation { margin-left:0px; margin-bottom:6px; margin-top:10px;}
+p.citation > b {
+	font-weight:normal;
+	color: midnightblue;
+}
+p.citation > a > b{
+    font-weight:normal;
+    color: midnightblue;
+    text-decoration:underline;
+    text-decoration-color: lightblue;
+}
+.doi {
+	font-size: smaller;
+	color: #777;
+	text-decoration-color: #ddd;
+}
+
+body {
+	padding-top:50px;
+	padding-bottom:100px
+}
+/*.text-info {
+color: #6b8fb6 !important;
+}
+a { 
+font-weight:120%;
+}
+*/
+
+.fileNotAvailable {
+	color: #AAb;
+	text-decoration: line-through underline;
+/*	pointer-events:none;
+*/	cursor:pointer;
+}
+
+
+.alert {
+	max-width: 600px;
+	margin:auto;
+}
+
+.navbar-toggler .navbar-toggler-icon {
+	background-image: url(/img/navbar-toggler-icon.svg);
+}
+
+.btn-close {
+	background: transparent url(/img/svg-x.svg) center/1em auto no-repeat;
+}
+.callout {
+  padding: 20px;
+  margin: 20px 0;
+  border: 1px solid #eee;
+  border-left-width: 5px;
+  border-radius: 3px;
+}
+.callout h4 {
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+.callout p:last-child {
+  margin-bottom: 0;
+}
+.callout code {
+  border-radius: 3px;
+}
+.callout + .bs-callout {
+  margin-top: -5px;
+}
+.callout-default {
+  border-left-color: #777;
+}
+.callout-default h4 {
+  color: #777;
+}
+.callout-primary {
+  border-left-color: #428bca;
+}
+.callout-primary h4 {
+  color: #428bca;
+}
+.callout-success {
+  border-left-color: #5cb85c;
+}
+.callout-success h4 {
+  color: #5cb85c;
+}
+.callout-danger {
+  border-left-color: #d9534f;
+}
+.callout-danger h4 {
+  color: #d9534f;
+}
+.callout-warning {
+  border-left-color: #f0ad4e;
+}
+.callout-warning h4 {
+  color: #f0ad4e;
+}
+.callout-info {
+  border-left-color: #5bc0de;
+}
+.callout-info h4 {
+  color: #5bc0de;
+}
+.callout-bdc {
+  border-left-color: #29527a;
+}
+.callout-bdc h4 {
+  color: #29527a;
+}
+
+
+</style>
+
+
+
+
+
+<!-- year_end=2023-->
+
+<!-- Glyph icons -->
+
+
+
+
+
+
+
+<script>
+/* When the user scrolls down, hide the navbar. When the user scrolls up, show the navbar */
+var prevScrollpos = window.pageYOffset;
+// Set the nav menu backround color on page load:
+window.onload = function(){
+	if (document.getElementById("mainnav")) document.getElementById("mainnav").style.backgroundColor="rgba(241,249,252," + (screen.width<900?1:0.7) + ")";
+}
+window.onscroll = function() {
+	if (document.location.pathname.indexOf("/heatmap")>=0) return;
+	 if (document.location.pathname.indexOf("/sce/")>=0) return;
+  var currentScrollPos = window.pageYOffset;
+  if (prevScrollpos<0) {prevScrollpos = currentScrollPos; return; }
+  if (prevScrollpos==0 && currentScrollPos==0) {
+  	// Do nothing when the page is first loaded
+	if (document.getElementById("mainnav")) document.getElementById("mainnav").style.backgroundColor="rgba(241,249,252," + (screen.width<900?1:0.7) + ")";
+  	return;
+  }
+  // Handle special case that we've scrolled up and hit the top of the page
+  if (prevScrollpos>=0 && currentScrollPos==0) {
+    // Do nothing when scrolled to the top
+    if (document.getElementById("mainnav")) document.getElementById("mainnav").style.backgroundColor="rgba(241,249,252," + (screen.width<900?1:0.7) + ")";  }
+
+  if (prevScrollpos > currentScrollPos) { // Scroll upward
+	 if (document.getElementById("mainnav")) document.getElementById("mainnav").style.backgroundColor="rgba(241,249,252,1)";
+    if (document.getElementById("mainnav")) document.getElementById("mainnav").style.top = "0";
+    if (document.getElementById("topbgimg")) document.getElementById("topbgimg").style.opacity = "0.7";
+  } else { // Scrolled downward:
+    if (document.getElementById("mainnav")) document.getElementById("mainnav").style.top = "-60px";
+    if (document.getElementById("topbgimg")) document.getElementById("topbgimg").style.opacity = "0.3";
+  }
+
+  if (prevScrollpos>=0 && currentScrollPos==0) {
+    if (document.getElementById("mainnav")) document.getElementById("mainnav").style.backgroundColor="rgba(241,249,252," + (screen.width<900?1:0.7) + ")";
+  }
+  prevScrollpos = currentScrollPos;
+}</script>
+
+
+
+
+
+
+
+
+
+    <title>UNCTAD-Eora GVC Database</title>
+<style>
+p {
+  text-align:justify;
+}
+
+</style>
+
+
+  </head>
+
+
+  <body>
+
+
+<nav id="mainnav" class="navbar fixed-top navbar-expand-lg navbar-light ">
+
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mr-auto">
+
+      <li class="nav-item">
+        <a class="nav-link" href="/">Home</a>
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          Download Data
+        </a>
+        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+          <a class="dropdown-item" href="/countrywise/">National IO Tables</a>
+          <a class="dropdown-item" href="/eora26/">Eora26</a>
+          <a class="dropdown-item" href="/eora/">Full Eora</a>
+          <a class="dropdown-item" href="/metadata.jsp">Metadata</a>
+          <a class="dropdown-item" href="/quality">Qualtity Reports</a>
+        </div>
+      </li>
+
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown3" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          Applications
+        </a>
+        <div class="dropdown-menu" aria-labelledby="navbarDropdown3">
+	  <a class="dropdown-item" href="/sce/">Supply Chain Explorer</a>
+          <a class="dropdown-item" href="/multipliers/">Sector/product-level footprints</a> 
+          <a class="dropdown-item" href="/footprints/carbon/">National carbon footprints</a>
+          <a class="dropdown-item" href="/footprints/">Environmental footprints</a>
+	  <a class="dropdown-item" href="/heatmap/">Heatmap visualization</a>
+	  <a class="dropdown-item" href="/cities/">City footprints</a>
+          <a class="dropdown-item" href="/unctadgvc/">Global value chains</a>
+        </div>
+      </li>
+
+      <!--
+      <li class="nav-item">
+        <a class="nav-link" href="/efdata.jsp">Footprint Data</a>
+      </li>
+    -->
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown2" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          Help
+        </a>
+        <div class="dropdown-menu" aria-labelledby="navbarDropdown2">
+          <a class="dropdown-item" href="/documentation/faq.jsp">FAQ</a>
+          <a class="dropdown-item" href="/documentation/">Documentation</a>
+	  <a class="dropdown-item" href="/documentation/indicators.jsp">ESG Indicators</a>
+        </div>
+      </li>
+      <li class="nav-item dropdown">
+	<a class="nav-link dropdown-toggle" href="#" id="navbarDropdownLic" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+	    Licensing</a>
+	<div class="dropdown-menu" aria-labelledby="navbarDropdownLic">
+		<a class="dropdown-item" href="/store/">License Store</a>
+		<a class="dropdown-item" href="/licensing.jsp">About licensing</a>
+	</div>
+      </li>
+
+	
+
+    </ul>
+
+    
+      <a class="nav-link" href="/login.jsp">Login</a>
+    
+  </div>
+</nav>
+
+
+
+
+
+
+
+ 
+
+
+    <div class="container">
+
+
+      <div style="margin-top:50px; max-width:1100px;">
+      
+<h3>UNCTAD-Eora Global Value Chain Database</h3> 
+<br/>
+
+<p>The UNCTAD-Eora Global Value Chain (GVC) database offers <b>global coverage</b> (189 countries and a “Rest of World” region) and a 
+<b>timeseries from 1990 to 2018</b> of the 
+<b>key GVC indicators</b>:
+ <b>foreign value added (FVA)</b>, <b>domestic value added (DVA)</b> and <b>indirect value added (DVX)</b>. 
+Results from 1990 to 2017 are generated from EORA Multi-Region Input-Output tables (MRIOs). Results for 2016-2017 are provisional "beta" results and will be revsied in early 2018. Results for 2018 are nowcasted based on the IMF World Economic Outlook.</p>
+
+<p>To use these data, please refer to the methodological background paper:</p>
+
+<p class="citation">
+Casella, B. , R. Bolwijn, D. Moran and K. Kanemoto. <a href="https://unctad.org/en/PublicationChapters/diaeia2019d3a5_en.pdf">Improving the analysis of global value chains: the UNCTAD-Eora Database</a>. 2019. <a href="https://unctad.org/en/pages/PublicationWebflyer.aspx?publicationid=2598"><i>Transnational Corporations</i> 26(3)</a>. New York and Geneva: United Nations</p>
+
+<p>The data provided at this page are provided under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License <img alt="Creative Commons License" style="border-width:0" src="/img/cc-by-sa-40-80x15.png" /></a>. No Eora license is needed to use the data provided at this page.
+Please note we generally cannot provide support for these files. These results are provdided "as is". Documentation is provided in the papers linked at this page.</p>
+
+<p>
+<b>Terminology:</b></br>
+<var>FVA</var>: Foreign Value Added which is embodied in this country's exports. This corresponds to the Backward GVC participation component of the GVC participation index.<br/>
+<var>DVA</var>: Domestic Value Added which is embodied in this country's exports<br/>
+<var>DVX</var>:  Domestic Value Added of this country which is embodied in the exports of other countries. This corresponds to the Forward GVC participation component of the participation index.<br/>
+<var>VA_exp</var>: Total value added embodied in this country's  exports. Equal to DVA+FVA.<br/>
+<var>GVC</vr>: The GVC participation index for this country. Equal to <var>FVA</var> + <var>DVX</var><br/>
+</p>
+
+<br/><br/>
+
+
+
+
+
+<div class="card">
+<h4 class="card-header">Data Downloads</h4>
+<div class="card-body">
+<br/>
+
+
+<p>Units: Values are in current year '000 USD (thousand US dollars) unless otherwise specified.</p>
+
+  <h5>1. Foreign value added embodied in exports, sector-level detail, 1990 - 2022</h5>
+  <p>Sector-by-sector matrix reporting, for each exporting sector in each country, the value added contributed by all other sectors and countries in the world.
+    Rows show the country-sector originating the VA and columns show the country-sector exporting that VA.
+    The algorithm to compute these results using the Eora data files is full described in the papers under "Other Useful Material" below. Please note this only provides Foreign Value added per sector; no other indicators (e.g. DVX) are available  with sector-level resolution.
+
+    <br/>
+    For users who wish to skip this step and download pre-computed results, the pre-computed sector-level data can be unlocked via purchasing a license at the online <a href="/store/">store</a>.    
+    Downloads are provided as .csv files.<br/>
+For the Full Eora model, the sector label metadata is defined here: <a href="https://worldmrio.com/ComputationsM/Phase199/Loop082/TreeStructure/indices.zip">indices.zip</a>.<br/>
+For the Eora26 model, the sector label metadata is defined here: <a href="https://worldmrio.com/ComputationsM/Phase199/Loop082/simplified/indices.zip">indices.zip</a>.
+    </p>
+
+
+  
+
+  <br/>
+<br/>
+<br/>
+
+
+  
+<h5>2. Main GVC indicators by country, 1990 - 2018</h5>
+
+<p>Table reporting for each country the main GVC indicators for all available years:  foreign value added (FVA), domestic value added (DVA) and indirect value added (DVX). </p>
+
+  <div class="alert alert-primary d-inline-block" role="alert">
+    <a href="Database_GVC_2018update_rev0323.csv" class="alert-link"><i class="fa fa-file-excel-o"></i> Database_GVC_2018update_rev0323.csv</a> 
+  </div>
+<br/>
+<br/>
+<br/>
+
+
+
+
+
+<h5>3. Country by country breakdown, 1990 - 2018</h5>
+<p>Country-by-country matrix reporting, for each exporting country, the value added contributed by all other countries in the world. Rows show the country originating the VA and columns show the country exporting that VA. Available for all years from 1990 to 2018. Downloadable as a binary .mat file (readable in MATLAB, Octave, Python, and R) or as a ZIP package with one CSV file per year.</p>
+<div class="alert alert-primary d-inline-block" role="alert">
+  <a href="/ComputationsM/Phase199/Loop082/unctadgvc_results/timeseries.F_country_to_country.mat" class="alert-link"><i class="fa fa-file-archive-o"></i> timeseries.F_country_to_country.mat</a>
+</div>
+<div class="alert alert-primary d-inline-block" role="alert">
+  <a href="/ComputationsM/Phase199/Loop082/unctadgvc_results/timeseries.F_country_to_country.zip" class="alert-link"><i class="fa fa-file-archive-o"></i> timeseries.F_country_to_country.zip</a>
+</div>
+
+
+<br/>
+<br/>
+<br/>
+
+
+
+<h5>4. For each country/sector of exports, VA contribution by each other country in the world, 1990 - 2017</h5>
+<p>Country by country/sector matrix reporting, for each country/sector of exports, the value added contributed by all other countries in the world. Rows show the country originating the VA and columns show the country/sector exporting that VA. Available for all years from 1990 to 2017. Downloadable as a ZIP package with one CSV file per year.</p>
+<div class="alert alert-primary d-inline-block" role="alert">
+  <a href="/ComputationsM/Phase199/Loop082/unctadgvc_results/timeseries.F_country_to_sector.zip" class="alert-link"><i class="fa fa-file-archive-o"></i> timeseries.F_country_to_sector.zip</a>
+</div>
+<!--
+<div class="alert alert-primary d-inline-block" role="alert">
+  <a href="/ComputationsM/Phase199/Loop082/unctadgvc_results/timeseries.Eora26.F_country_to_sector.zip" class="alert-link"><i class="fa fa-file-archive-o"></i> timeseries.Eora26.F_country_to_sector.zip</a>
+</div>
+-->
+<br/>
+<br/>
+<br/>
+
+
+
+
+
+
+<h5>5. For each country of exports, VA contribution by  each other country/sector in the world, 1990 - 2017</h5>
+<p>Country/sector by country matrix reporting, for each country of exports, the value contributed by all other country/sector in the world. Rows show the country/sector originating the VA and columns show the country exporting that VA. Available for all years from 1990 to 2017. Downloadable as a ZIP package with one CSV file per year.</p>
+<div class="alert alert-primary d-inline-block" role="alert">
+  <a href="/ComputationsM/Phase199/Loop082/unctadgvc_results/timeseries.F_sector_to_country.zip" class="alert-link"><i class="fa fa-file-archive-o"></i> timeseries.F_sector_to_country.zip</a>
+</div>
+<!--
+<div class="alert alert-primary d-inline-block" role="alert">
+  <a href="/ComputationsM/Phase199/Loop082/unctadgvc_results/timeseries.Eora26.F_sector_to_country.zip" class="alert-link"><i class="fa fa-file-archive-o"></i> timeseries.Eora26.F_sector_to_country.zip</a>
+</div>
+-->
+<br/>
+<br/>
+<br/>
+
+
+
+
+
+<h5>6. Foreign value added by industry, 2017</h5>
+<p>Table reporting for each country/industry tuplet the share of foreign value added in export. Year 2017.</p>
+<div class="alert alert-primary d-inline-block" role="alert">
+<a href="/ComputationsM/Phase199/Loop082/unctadgvc_results/share_of_FVA_by_sector.csv" class="alert-link"><i class="fa fa-file-excel-o"></i> share_of_FVA_by_sector.csv</a>
+</div>
+<br/>
+
+
+
+
+<!--
+<h3>Intercomparison and Quality checks</h3>
+<p><a href="/ComputationsM/Phase199/Loop082/unctadgvc_results/charts.html">Diagnostic quality check charts <i class="fa fa-angle-double-right"></i></a></p>
+
+<p><a href="/clients/UNCTAD/Results_2018Update/comparison/images/">Comparison with the results from the OECD Trade in Value Added Database <i class="fa fa-angle-double-right"></i></a>.</p>
+-->
+
+</div></div><!-- end card -->
+
+
+
+<br/><br/>
+
+
+<div class="card">
+<h4 class="card-header">Other useful material</h4>
+
+  <div class="card-body">
+
+<h5>Where are more papers I can read to learn about how GVC is calculated?</h5>
+
+<p>In addition to the main paper linked above there are other papers which describe GVC analysis. For an introduction to the calculation of trade in value added based on the Eora Input-Ouput database, see the IMF Working Paper <a href="https://www.imf.org/en/Publications/WP/Issues/2017/07/31/Calculating-Trade-in-Value-Added-45114" class="text-info">"Calculating Trade in Value Added"</a> (Aslam <i>et al.,</i> 2017). Another recommended introductory paper is <a href="http://dx.doi.org/10.1787/5k3v1trgnbr4-en" class="text-info">"Mapping Global Value Chains"</a> (De Backer &amp; Miroudot, 2013). This latter paper includes the formula for calculating a GVC Participation Index.</p>
+<p>Another site with a good introduction to GVC analysis and many resources is the <a href="https://globalvaluechains.org/" class="text-info">Global Value Chain Initiative</a> at Duke University. </p> 
+
+
+<!--
+<h5>X + Y should equal Z, but it does not!</h4>
+<p>This may be due to rounding error. Due to limited decimal precision in our computations and the CSV file format itself, it is typical to see rounding error of approximately &lt;1% relative to the absolute value. </p>
+-->
+
+<h5>Why do some countries have 0 values?</h5>
+<p>
+Due to insufficient data quality, the following countries should be excluded from this GVC analysis: Belarus, Benin, Burkina Faso, Congo, Eritrea, Ethiopia, Guinea, Guyana, Libya, Moldova, Serbia, Sudan, Yemen, Zimbabwe, Former USSR.</p>
+
+<h5>Diagnostic graphs</h5>
+<p>A number of diagnostic and quality check graphs are available here: <a href="/ComputationsM/Phase199/Loop082/unctadgvc_results/charts.html">Diagnostic quality check charts</a></p>
+
+
+
+</div></div><!-- end card -->
+
+
+
+
+      </div><!-- end UNCTAD/Eora -->
+
+
+</div><!-- end container -->
+
+
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+<!--
+Does not work in China:
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+-->
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+
+<!-- Google Analytis cookies used to be here but were removed around Jan 18 2022-->
+
+<script>
+//https://www.robertmullaney.com/2018/10/25/continue-using-data-loading-text-buttons-bootstrap-4-jquery/
+// Loading button plugin (removed from BS4)
+(function($) {
+  $.fn.button = function(action) {
+    if (action === 'loading' && this.data('loading-text')) {
+      this.data('original-text', this.html()).html(this.data('loading-text')).prop('disabled', true);
+    }
+    if (action === 'reset' && this.data('original-text')) {
+      this.html(this.data('original-text')).prop('disabled', false);
+    }
+  };
+}(jQuery));
+</script>
+
+ 
+ 
+
+<!-- Automatically href to any <a class="doi">10.1234</a> items on this page. This just avoids the error-prone preocess of having DOIs specified twice in a citation-->
+<script>
+$(document).ready(function(){
+  $('.doi').each(function(idx, el){
+    if (undefined === $(el).attr('href')) $(el).attr('href', "https://dx.doi.org/"+ el.innerText.trim());
+  });
+});
+
+</script>
+
+
+<br/><br/>
+<div class="footer" style="font-size:smaller; color:#ccc; max-width:1000px; margin:auto">
+  <a class="text-info" href="http://kgm.associates">&copy; 2026 KGM &amp; Associates Pty. Ltd. </a>
+</div>
+<br/><br/>
+
+<div style="background-image: url(https://worldmrio.com/img/bg4800.png);position: absolute;z-index: -100;width: 99%;height: 477px;background-repeat: no-repeat;background-size: cover;left: 0px;"></div>
+
+
+
+  </body>
+</html>

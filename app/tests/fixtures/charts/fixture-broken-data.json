@@ -1,0 +1,51 @@
+{
+  "id": "fixture-broken-data",
+  "mock": true,
+  "section": "9",
+  "type": "heatmap",
+  "title": "TEST FIXTURE: broken heatmap data",
+  "x_label": "Invented column",
+  "y_label": "Invented row",
+  "units": "invented test units",
+  "year_slider": true,
+  "data": {
+    "x": [
+      "a",
+      "b"
+    ],
+    "y": [
+      "r1",
+      "r2"
+    ],
+    "z": [
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "frames": {
+      "2001": [
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  "sources": [
+    {
+      "name": "TEST FIXTURE SOURCE",
+      "url": "javascript:alert(1)",
+      "retrieved": "2026-13-45"
+    }
+  ],
+  "note": "Broken on purpose: ragged matrix, bad frame, unsafe link, impossible date.",
+  "takeaway": "Should never be shown.",
+  "rubric_rows": [
+    "G5"
+  ],
+  "script": "app/tests/make_fixtures.py"
+}

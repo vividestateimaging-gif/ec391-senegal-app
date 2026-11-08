@@ -1,0 +1,306 @@
+[
+  {
+    "section": "1",
+    "concept": "Why the world is not flat: geography and borders shape trade",
+    "lecture_date": "2026-09-03",
+    "reading": null,
+    "one_line": "Distance, borders and policy still shape trade, so the world is not flat. We start with Senegal's location and neighbors, which the gravity results build on.",
+    "source_file": "notes/2026-09-03.md"
+  },
+  {
+    "section": "1",
+    "concept": "What GDP leaves out: health and other welfare",
+    "lecture_date": "2026-09-08",
+    "reading": null,
+    "one_line": "National accounts leave out welfare items such as health. We add the Human Development Index, life expectancy and literacy to show what GDP alone misses for Senegal.",
+    "source_file": "notes/2026-09-08.md"
+  },
+  {
+    "section": "1",
+    "concept": "Skilled labor is measured by education (Heckscher-Ohlin)",
+    "lecture_date": "2026-09-29",
+    "reading": null,
+    "one_line": "In Heckscher-Ohlin, a country's skilled labor is measured by its education. Our literacy and schooling figures feed the factor endowment check in section 4.",
+    "source_file": "notes/2026-09-29.md"
+  },
+  {
+    "section": "2",
+    "concept": "GDP measurement and the informal sector",
+    "lecture_date": "2026-09-08",
+    "reading": null,
+    "one_line": "GDP can miss informal and subsistence production, which is large in many Sub-Saharan African economies. We read Senegal's GDP series with that gap in mind.",
+    "source_file": "notes/2026-09-08.md"
+  },
+  {
+    "section": "2",
+    "concept": "Institutions as a source of comparative advantage (first-class preview)",
+    "lecture_date": "2026-09-03",
+    "reading": null,
+    "one_line": "Institutions such as contract enforcement and rule of law are a source of comparative advantage, previewed in the first class. Our governance ranks show where Senegal stands.",
+    "source_file": "notes/2026-09-03.md"
+  },
+  {
+    "section": "2",
+    "concept": "Barriers to trade beyond distance",
+    "lecture_date": "2026-09-03",
+    "reading": null,
+    "one_line": "Trade barriers include borders, customs and regulation, not only distance. The Logistics Performance Index ranks how well Senegal's customs and logistics keep those costs down.",
+    "source_file": "notes/2026-09-03.md"
+  },
+  {
+    "section": "2",
+    "concept": "Ricardian model: productivity sets wages",
+    "lecture_date": "2026-09-22",
+    "reading": null,
+    "one_line": "In the Ricardian model, trade does not equalize wages, and more productive countries stay richer. Our GDP per capita series shows where Senegal sits.",
+    "source_file": "notes/2026-09-22.md"
+  },
+  {
+    "section": "3",
+    "concept": "Openness ratio: (exports + imports) / GDP",
+    "lecture_date": "2026-09-08",
+    "reading": null,
+    "one_line": "Openness is a ratio, (exports + imports) / GDP, and small economies look more open than large ones. We plot Senegal's ratio over time against its peers.",
+    "source_file": "notes/2026-09-08.md"
+  },
+  {
+    "section": "3",
+    "concept": "Goods vs services in the trade balance",
+    "lecture_date": "2026-09-08",
+    "reading": null,
+    "one_line": "Goods trade is recorded at customs and measured well, while services are measured less well. We chart Senegal's goods and services balances separately and flag the services caveat.",
+    "source_file": "notes/2026-09-08.md"
+  },
+  {
+    "section": "3",
+    "concept": "Current account: net exports, factor income and transfers",
+    "lecture_date": "2026-09-08",
+    "reading": null,
+    "one_line": "The current account is net exports plus net factor income plus transfers such as migrant remittances. We read Senegal's trade balance next to its factor income and transfers.",
+    "source_file": "notes/2026-09-08.md"
+  },
+  {
+    "section": "3",
+    "concept": "Comparative advantage shifts over time: East Asia's move up",
+    "lecture_date": "2026-09-24",
+    "reading": null,
+    "one_line": "RCA charts showed East Asian economies moving from apparel into machinery and electronics over time. We track whether Senegal's exports moved toward manufacturing, services or commodities.",
+    "source_file": "notes/2026-09-24.md"
+  },
+  {
+    "section": "gravity",
+    "concept": "Gravity equation: size and distance",
+    "lecture_date": "2026-10-27",
+    "reading": null,
+    "one_line": "Trade between two countries rises with both GDPs and falls with the distance between them. We test whether Senegal's exports to each partner follow that rule.",
+    "source_file": "materials/Class Material- Lecture notes and readings/7. Geography as Source of Comparative Advantage- Gravity/lecture notes gravity/51 CAS_EC_391_gravity.pdf"
+  },
+  {
+    "section": "gravity",
+    "concept": "Gravity: language, colonial ties, trade agreements, common currency",
+    "lecture_date": "2026-10-27",
+    "reading": null,
+    "one_line": "The gravity equation adds shared language, colonial ties, trade agreements and common currency. We test French-speaking partners, former colonizer France, ECOWAS and WAEMU, which shares the CFA franc.",
+    "source_file": "materials/Class Material- Lecture notes and readings/7. Geography as Source of Comparative Advantage- Gravity/lecture notes gravity/51 CAS_EC_391_gravity.pdf"
+  },
+  {
+    "section": "gravity",
+    "concept": "Suez Canal closure as a natural experiment",
+    "lecture_date": "2026-10-27",
+    "reading": "Feyrer (2009), The 1967-75 Suez Canal closure: Lessons for trade and the trade-income link, VOX-EU",
+    "one_line": "When the Suez Canal closed, longer sea routes cut trade until it reopened. That shows distance is a real trade cost, which is why it sits in our regression.",
+    "source_file": "materials/Class Material- Lecture notes and readings/7. Geography as Source of Comparative Advantage- Gravity/lecture notes gravity/51 CAS_EC_391_gravity.pdf"
+  },
+  {
+    "section": "4",
+    "concept": "Revealed comparative advantage (RCA) index",
+    "lecture_date": "2026-09-24",
+    "reading": null,
+    "one_line": "RCA is a product's share of a country's exports over its share of world exports. Above 1 signals comparative advantage. We compute it for Senegal and three peers.",
+    "source_file": "notes/2026-09-24.md"
+  },
+  {
+    "section": "4",
+    "concept": "Ricardian model: comparative, not absolute, advantage",
+    "lecture_date": "2026-09-22",
+    "reading": null,
+    "one_line": "A country can be better at everything yet still gain by exporting what it is relatively best at. We read Senegal's RCA as relative strength, not absolute efficiency.",
+    "source_file": "notes/2026-09-22.md"
+  },
+  {
+    "section": "4",
+    "concept": "Direct test of comparative advantage: Japan's opening",
+    "lecture_date": "2026-09-24",
+    "reading": "Bernhofen and Brown (2004), A Direct Test of the Theory of Comparative Advantage: The Case of Japan, Journal of Political Economy 112(1)",
+    "one_line": "Bernhofen and Brown tested comparative advantage directly using Japan's sudden opening to trade. Senegal has no such experiment, so our RCA is descriptive, as class warned.",
+    "source_file": "notes/2026-09-24.md"
+  },
+  {
+    "section": "4",
+    "concept": "Heckscher-Ohlin theorem",
+    "lecture_date": "2026-10-01",
+    "reading": null,
+    "one_line": "Countries export goods that use their relatively abundant factor intensively. We check whether Senegal's top RCA products match its endowments of labor, capital, land and resources.",
+    "source_file": "notes/2026-10-01.md"
+  },
+  {
+    "section": "4",
+    "concept": "Measuring factor abundance",
+    "lecture_date": "2026-09-29",
+    "reading": null,
+    "one_line": "Factor abundance is a ratio, like land or capital per worker, and natural resources count as factors. We compare Senegal's capital per worker and resource rents with peers.",
+    "source_file": "notes/2026-09-29.md"
+  },
+  {
+    "section": "4",
+    "concept": "Testing Heckscher-Ohlin: Leontief's paradox and regression tests",
+    "lecture_date": "2026-10-15",
+    "reading": null,
+    "one_line": "Leontief found US exports less capital-intensive than imports, and later tests regress exports on skill and capital interactions. We treat our H-O check as suggestive, not a formal test.",
+    "source_file": "notes/2026-10-15.md"
+  },
+  {
+    "section": "4",
+    "concept": "Cut-flower case: comparative advantage can emerge",
+    "lecture_date": "2026-09-24",
+    "reading": "Optional Economist articles on the cut-flower trade (2012 to 2016)",
+    "one_line": "The cut-flower case showed comparative advantage can appear within decades, built on climate, low wages, air links to markets and policy. We look for products where Senegal's RCA rose.",
+    "source_file": "notes/2026-09-24.md"
+  },
+  {
+    "section": "5",
+    "concept": "Production in stages: upstream vs downstream",
+    "lecture_date": "2026-10-15",
+    "reading": null,
+    "one_line": "Production runs in stages: upstream sectors make inputs, downstream sectors make final goods. We place Senegal by whether its exports feed others' production or finish goods.",
+    "source_file": "notes/2026-10-15.md"
+  },
+  {
+    "section": "5",
+    "concept": "Gross vs value-added exports",
+    "lecture_date": "2026-10-15",
+    "reading": null,
+    "one_line": "Gross exports count imported parts again each time they cross a border. We split Senegal's exports into domestic and foreign value added to see how much is its own.",
+    "source_file": "notes/2026-10-15.md"
+  },
+  {
+    "section": "5",
+    "concept": "Supply chains transmit shocks: the Tohoku earthquake",
+    "lecture_date": "2026-10-20",
+    "reading": "Boehm, Flaaen and Pandalai-Nayar (2015), The role of global supply chains in the transmission of shocks: Firm-level evidence from the 2011 Tohoku earthquake, VOX-EU",
+    "one_line": "After the Tohoku earthquake, US affiliates of Japanese firms cut output almost one-for-one with lost Japanese inputs. Senegal's backward participation shows its exposure to such foreign supply shocks.",
+    "source_file": "materials/Class Material- Lecture notes and readings/6. Global Value Chains, Offshoring, and Multinational Firms/Lecture Notes/CAS EC 391 outsourcing 2026.pdf"
+  },
+  {
+    "section": "5",
+    "concept": "Communication technology and production fragmentation",
+    "lecture_date": "2026-10-22",
+    "reading": "Fort (2017), Technology and Production Fragmentation: Domestic versus Foreign Sourcing, Review of Economic Studies 84(2), sections 1, 2 and 4.1",
+    "one_line": "Fort finds communication technology helps plants split production, but it boosts offshoring to high-skill countries, not low-skill ones. We ask whether skills limit Senegal's role in value chains.",
+    "source_file": "materials/Class Material/6. Global Value Chains, Offshoring, and Multinational Firms/Readings/TeresaFort2017.pdf"
+  },
+  {
+    "section": "6",
+    "concept": "FDI vs portfolio investment: the 10% threshold",
+    "lecture_date": "2026-09-10",
+    "reading": null,
+    "one_line": "FDI means owning 10% or more of a foreign firm, a lasting stake. Smaller, easily sold stakes are portfolio investment. Our FDI data use the same line.",
+    "source_file": "notes/2026-09-10.md"
+  },
+  {
+    "section": "6",
+    "concept": "Forms of FDI: greenfield, M&A, joint ventures",
+    "lecture_date": "2026-09-10",
+    "reading": null,
+    "one_line": "FDI can be a new plant (greenfield), a purchase of an existing firm (M&A) or a joint venture. We split Senegal's FDI into greenfield and M&A where data allow.",
+    "source_file": "notes/2026-09-10.md"
+  },
+  {
+    "section": "6",
+    "concept": "Horizontal vs vertical multinationals",
+    "lecture_date": "2026-10-22",
+    "reading": null,
+    "one_line": "Horizontal multinationals, like Nestle, produce abroad to sell there. Vertical ones, like Intel, move one production stage abroad. We read Senegal's FDI by sector against these two motives.",
+    "source_file": "materials/Class Material- Lecture notes and readings/6. Global Value Chains, Offshoring, and Multinational Firms/Lecture Notes/CAS EC 391 outsourcing 2026.pdf"
+  },
+  {
+    "section": "6",
+    "concept": "Costa Rica and Intel: what attracts FDI",
+    "lecture_date": "2026-10-29",
+    "reading": null,
+    "one_line": "Costa Rica won an Intel plant by offering clean government, educated workers and closeness to the US, and the skills stayed after Intel left. We ask what Senegal offers investors.",
+    "source_file": "notes/2026-10-29.md"
+  },
+  {
+    "section": "6",
+    "concept": "Dark matter: FDI is recorded at cost",
+    "lecture_date": "2026-09-10",
+    "reading": "Hausmann and Sturzenegger (2005), The U.S. and Global Imbalances: Can Dark Matter Prevent a Big Bang?",
+    "one_line": "Dark matter showed FDI is booked at cost, missing know-how such as brands and technology. We treat Senegal's recorded FDI stocks as a partial measure of what foreign firms bring.",
+    "source_file": "notes/2026-09-10.md"
+  },
+  {
+    "section": "7",
+    "concept": "Infant-industry protection",
+    "lecture_date": "2026-10-29",
+    "reading": null,
+    "one_line": "Infant-industry protection shields a young industry until it learns enough to compete, but nobody knows the learning curve in advance. We read Senegal's tariff peaks with that caveat.",
+    "source_file": "notes/2026-10-29.md"
+  },
+  {
+    "section": "7",
+    "concept": "Napoleonic blockade: evidence on temporary protection",
+    "lecture_date": "2026-10-29",
+    "reading": "Juhasz (2015), Temporary protection and technology adoption: Evidence from the Napoleonic blockade, VOX-EU",
+    "one_line": "Juhasz shows the Napoleonic blockade's accidental protection built a lasting French cotton industry. Planned policies differ from accidents, so we cite it as possibility, not proof, for Senegal.",
+    "source_file": "notes/2026-10-29.md"
+  },
+  {
+    "section": "7",
+    "concept": "Investment promotion instead of protection (Costa Rica)",
+    "lecture_date": "2026-10-29",
+    "reading": null,
+    "one_line": "Costa Rica gained high-tech know-how through an investment promotion agency, not tariffs. We ask whether Senegal's special economic zones play a similar role in attracting FDI.",
+    "source_file": "notes/2026-10-29.md"
+  },
+  {
+    "section": "7",
+    "concept": "Tariffs are one tool of industrial policy",
+    "lecture_date": "2026-09-03",
+    "reading": null,
+    "one_line": "Class framed tariffs as just one tool of industrial policy. We also cover Senegal's non-tariff measures, trade agreements and investment treaties.",
+    "source_file": "notes/2026-09-03.md"
+  },
+  {
+    "section": "9",
+    "concept": "Oil exporters' current account and the oil price",
+    "lecture_date": "2026-09-08",
+    "reading": null,
+    "one_line": "Class showed an oil exporter's current account moves with the oil price. The case study checks whether Senegal's balance starts to follow oil prices as production begins.",
+    "source_file": "notes/2026-09-08.md"
+  },
+  {
+    "section": "9",
+    "concept": "Endowment growth tilts production toward the good that uses it",
+    "lecture_date": "2026-10-01",
+    "reading": null,
+    "one_line": "A bigger endowment of one factor skews production toward goods that use it. The case study tracks whether oil tilts Senegal's exports and how non-oil exports fare.",
+    "source_file": "notes/2026-10-01.md"
+  },
+  {
+    "section": "9",
+    "concept": "Intertemporal trade: borrowing during an oil boom (Norway)",
+    "lecture_date": "2026-10-08",
+    "reading": null,
+    "one_line": "Norway borrowed abroad during its oil boom, running current account deficits while it invested. We check whether Senegal's deficits before first oil fit that story.",
+    "source_file": "materials/Class Material- Lecture notes and readings/5. Intertemporal Trade/CAS_EC_391_intertemporal_trade.pdf"
+  },
+  {
+    "section": "9",
+    "concept": "GDP vs GNI: who owns the profits (Ireland)",
+    "lecture_date": "2026-09-08",
+    "reading": null,
+    "one_line": "Ireland looks richer by GDP than by GNI because foreign firms own much of its profits. The case study checks whether oil raises Senegal's GNI as much as its GDP.",
+    "source_file": "notes/2026-09-08.md"
+  }
+]

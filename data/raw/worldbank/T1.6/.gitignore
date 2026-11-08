@@ -1,0 +1,11 @@
+# T1.6: World Bank PDFs over 5 MB stay out of git, like BACI (CLAUDE.md rule on large raw files).
+# Their URLs and SHA-256 checksums are in data/manifest/T1.6.csv, so anyone can re-download them.
+# The files are still present in the project folder. Delete this file to commit them instead.
+wb_hipc_completion_point_2004.pdf
+wb_ieg_cae_2006.pdf
+wb_ieg_senegal_1960_87.pdf
+wb_mpo_ssa_2024_04.pdf
+wb_mpo_ssa_2024_10.pdf
+wb_mpo_ssa_2025_04.pdf
+wb_mpo_ssa_2025_10.pdf
+wb_mpo_ssa_2026_04.pdf

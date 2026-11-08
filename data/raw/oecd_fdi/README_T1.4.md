@@ -1,0 +1,5 @@
+# OECD FDI statistics with Senegal as counterpart (T1.4)
+
+- `oecd_fdi_by_counterpart_SEN.csv`: OECD dataflow OECD.DAF.INV DSD_FDI@DF_FDI_CTRY_IND_SUMM 1.0 ("FDI by counterpart area and by economic activity, BMD4"), from https://sdmx.oecd.org/public/rest/data/, keyless, CSV with labels. Filter: counterpart area SEN, USD (exchange-rate converted), positions (total, equity, debt) and financial flows (total, equity, reinvested earnings, debt), directional inward and outward, all OECD reporters, 2005-2024. Downloaded 2026-11-07 by `scripts/t14_fdi/pull_fdi.py`. Exact URL in `data/manifest/T1.4.csv`.
+- Values are in USD millions (UNIT_MULT 6). With Senegal as counterpart only the "all activities" total exists, so this file gives no sector split.
+- "Directional principle: outward" rows are what each OECD country says it has invested in Senegal. "Inward" rows are what Senegal has invested in that OECD country. Several reporters (for example Australia and the United Kingdom) mark their Senegal figures confidential.

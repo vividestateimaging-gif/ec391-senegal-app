@@ -1,0 +1,27 @@
+# Large bulk downloads stay local. Their URL and checksum are in data/MANIFEST.csv.
+data/raw/baci/*.zip
+data/raw/eora/
+*.zip
+!data/raw/wto_tariff_profiles/*.zip
+*.7z
+data/raw/wits_gvc/*.zip
+data/raw/unctadstat/*.7z
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# App
+app/node_modules/
+app/dist/
+.vercel/
+
+# Secrets (API keys go in .env, never committed)
+.env
+*.key
+
+# Mac
+.DS_Store
+
+prompt-log/hook-errors.log
