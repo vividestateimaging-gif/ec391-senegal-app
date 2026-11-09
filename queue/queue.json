@@ -177,9 +177,9 @@
       "not_before": null,
       "workflow_ref": "WORKFLOW.md section 3, T2.10",
       "done_when": "Validator passes, RUBRIC-CHECKLIST statuses updated, reviews/wave2-report.md written",
-      "status": "todo",
-      "attempts": 0,
-      "notes": "Merge items from batch C: (1) data/MANIFEST.csv line 424 is a stale header-only T1.5 row for data/clean/policy_bits.csv, and line 585 is the real one, so remove or mark the stale row after checking it. (2) Compare s7-bits-fdi-sources with s6-stock-by-source (both read Senegal's official 2022 IMF DIP data). Merge items from T2.9 (details in reviews/ai-checks/T2.9.md): (3) charts/s4-fuel-share.json says pre-2024 refined exports were 'largely re-exports of imported crude'. Change to 'made from imported crude' in analysis/s4 and re-run. (4) The s9-export-mix note ends 'so they are not re-exports of Sangomar crude'. Drop that clause in analysis/s9/oil_arrival.py and re-run analysis/s9/run_all.py. ANSD shows the refinery still imports crude, not that it never runs Sangomar crude. (5) s9 says crude and gas were 13.6% of 2024 exports (BACI) and s3-fuel-export-share says crude 13.5% (BACI). Both are right (gas is the 0.1 point), so make 'crude and gas' vs 'crude only' explicit in one of the two notes. (6) s9 says 'gas in GTA in 2016 (IMF Country Report 19/28)', but the IMF quote (p.5) says 'gas discoveries in 2016 and 2017 in the waters near the Senegal-Mauritania border' and never names GTA. Reword event disc_2016 in analysis/s9/timeline_facts.py and the matching line in analysis/s9/write_text.py to follow the source, then re-run."
+      "status": "done",
+      "attempts": 1,
+      "notes": "Done Mon Nov 9, 06:48 (attempt 1, orchestrator main session). Validator 142/142. RUBRIC-CHECKLIST.md: 47 of 55 rows draft with chart ids, 8 todo with the reason (4.5 no data, G4, G6, X3 to X7). reviews/wave2-report.md written, listing all 82 candidate AI-CHECKS (57 Wave 2, 25 Wave 1). Merge items: (1) MANIFEST line 424 marked SUPERSEDED and kept as history (also data/manifest/T1.5.csv, CRLF kept), because analysis/s7 checks the real row and its limits line names the stale one. (2) s6 and s7 FDI by source agree on every shared economy, s7's 51% recomputes to 51.5% of 12,074 million, no change. (3) s4-fuel-share now 'made from imported crude'. (4) 'not re-exports of Sangomar' dropped from the s9-export-mix note and from a second copy in the s9-monthly-tonnes takeaway. (5) s9-export-mix note defines crude and gas as HS 2709 plus 2711 and gives crude alone, 13.5% (2024) and 26.4% (2025), identical to s3. The HS 2711 series was mislabeled 'Natural gas': 2019-2024 it is at least 98.7% butane (HS 271113), now 'Petroleum gas (HS 2711)' with a guard in oil_arrival.py. (6) Not reworded as queued: IMF CR 19/28 PDF p.8 para 8 does name GTA in 2016, so disc_2016 now quotes p.8 (checked by script) and says 'Grand Tortue Ahmeyim (GTA)'. Gate 2 to confirm. Also s9-growth-split now credits 6.1% (2024) to the World Bank's Macro Poverty Outlook, since WDI in s2 shows 6.5%. 5 charts changed (text and one series name), no takeaways changed, one row of s9_case_timeline.csv changed. s9 check_numbers all pass, s9 two runs identical (18 files), s4 two runs identical (16), s4 verify_outputs pass. Cross-section check of 8 shared quantities in the report. 4 AI-CHECK candidates in reviews/ai-checks/T2.10.md."
     },
     {
       "id": "G2-REVIEW",
@@ -196,7 +196,7 @@
       "done_when": "reviews/gate2-review.md lists every takeaway and AI-CHECKS candidate with space for Cayden's notes; queue/NEEDS-YOU.md tells him to read it",
       "status": "todo",
       "attempts": 0,
-      "notes": "Include T2.9's items: 'Decisions and open issues' in reviews/wave2/T2.9.md, 'Source choices and disagreements' in analysis/s9/takeaways.md (every s9 ratio is on the IMF's, World Bank's or BCEAO's own GDP basis, a G1.3 footnote item), the World Bank 'already at capacity' quote next to ANSD's +13.1% crude tonnes, and the 6 candidates in reviews/ai-checks/T2.9.md."
+      "notes": "Include T2.9's items: 'Decisions and open issues' in reviews/wave2/T2.9.md, 'Source choices and disagreements' in analysis/s9/takeaways.md (every s9 ratio is on the IMF's, World Bank's or BCEAO's own GDP basis, a G1.3 footnote item), the World Bank 'already at capacity' quote next to ANSD's +13.1% crude tonnes, and the 6 candidates in reviews/ai-checks/T2.9.md. From T2.10: start from reviews/wave2-report.md (its 'Your call at Gate 2' column and the full list of 82 candidates). Add the 4 candidates in reviews/ai-checks/T2.10.md, and ask Cayden to confirm that the 2016 GTA event was re-anchored to IMF CR 19/28 p.8 instead of reworded as queued. Every candidate needs a line for 'Our take' (G6 in RUBRIC-CHECKLIST.md stays todo until AI-CHECKS.md has entries)."
     },
     {
       "id": "T3.1",
@@ -213,7 +213,7 @@
       "done_when": "content/s1.md and content/s2.md written, every claim cited",
       "status": "todo",
       "attempts": 0,
-      "notes": ""
+      "notes": "From T2.10 (reviews/wave2-report.md): Gate 2 items still open on these pages, so write them so they are easy to change: how strictly to read G1.10 in the s1 facts table ('elected in 2024' and how presidents are elected), which 'top quarter' counting rule s2 uses, and whether internal ids in chart notes (G1.2, T1.3) become plain words on the page. The two poverty charts carry pending_clearance G1.6, so the page shows both lines as DECISIONS.md says."
     },
     {
       "id": "T3.2",
@@ -230,7 +230,7 @@
       "done_when": "content/s7.md written, every claim cited",
       "status": "todo",
       "attempts": 0,
-      "notes": ""
+      "notes": "From T2.10: 11 facts on 5 charts (s7-agreements, s7-bloc-members, s7-integration-stages, s7-restrictions, s7-sez-regime) carry pending_clearance G1.9, each with its approved fallback. Mark them '(pending clearance)' in the text. When Ramondo answers, set G19_STATUS in analysis/s7/common.py and re-run analysis/s7/run_all.py. The Woodside v. Senegal investor name stays off unless Cayden saves UNCTAD's case page (optional, in queue/NEEDS-YOU.md). The NTM inventory is from 2012, so say so."
     },
     {
       "id": "T3.3",
@@ -247,7 +247,7 @@
       "done_when": "content/s9.md written, every claim cited",
       "status": "todo",
       "attempts": 0,
-      "notes": "From T2.9: build content/s9.md from analysis/s9/takeaways.md (the framing paragraph, the five-point 9.2 argument, the 10 limits and the X2 verdict) and follow its Hand-offs section: place charts with [[chart:<id>]] in the order of its chart list. Never state the first LNG cargo date, operator names, barrels per day or the price Senegal receives (no approved source). For the 2016 gas find, follow IMF CR 19/28 p.5 ('gas discoveries in 2016 and 2017 in the waters near the Senegal-Mauritania border'), which does not name GTA, unless T2.10 has already reworded it. From-class box: the four lecture links listed in takeaways.md plus research/case-study-options.md 3.4. Dutch disease and the CFA peg were not covered in a lecture, so don't say they were."
+      "notes": "From T2.9: build content/s9.md from analysis/s9/takeaways.md (the framing paragraph, the five-point 9.2 argument, the 10 limits and the X2 verdict) and follow its Hand-offs section: place charts with [[chart:<id>]] in the order of its chart list. Never state the first LNG cargo date, operator names, barrels per day or the price Senegal receives (no approved source). For the 2016 gas find, use the s9_case_timeline.csv row disc_2016: T2.10 found that IMF CR 19/28 PDF p.8 para 8 names the Grand Tortue Ahmeyim (GTA) field in 2016, so naming GTA is sourced (cite p.8, not p.5). From T2.10: the 9.1 framing in analysis/s9/write_text.py types six facts (the 1999 peg and its 655.957 rate, the 2014 and 2016 finds, the 2022 expected start, the 74.4% pre-audit debt). All are right and already in data/clean/s9_case_timeline.csv (peg_1999, disc_2014, disc_2016, imf_2019_start_2022, debt_revision_2023). Make write_text.py read them from there, re-run analysis/s9/run_all.py and check_numbers.py, and confirm takeaways.md is unchanged. The s9-export-mix HS 2711 line is now 'Petroleum gas' (butane before 2025), so on the page 'crude oil and gas' means HS 2709 plus 2711. From-class box: the four lecture links listed in takeaways.md plus research/case-study-options.md 3.4. Dutch disease and the CFA peg were not covered in a lecture, so don't say they were."
     },
     {
       "id": "T3.4",
@@ -264,7 +264,7 @@
       "done_when": "content/s3.md to s6.md and content/gravity.md written",
       "status": "todo",
       "attempts": 0,
-      "notes": ""
+      "notes": "From T2.10: content/s3.md and content/s4.md already exist as drafts written by analysis/s3/write_text.py and analysis/s4/write_text.py, and re-running those scripts (or their run_all.py) overwrites them. Either make those scripts the source of the page text or stop them writing to content/, so a later re-run can't undo the page. s5, s6 and gravity have no content file yet. Gate 2 items that touch these pages, open until Cayden answers: OLS or PPML as the gravity headline, the HS 67 wigs in the s4 top five, the FDI rank rule and motive grouping (s6), Mali's BACI caveat (s3)."
     },
     {
       "id": "T3.5",

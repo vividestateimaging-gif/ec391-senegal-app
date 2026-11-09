@@ -17,7 +17,7 @@ SCRIPT = "analysis/s9/oil_arrival.py"
 BACI_YEARS = list(range(2019, 2025))
 CT_YEAR = 2025
 G_CRUDE, G_GAS, G_REF, G_OTHF, G_FISH, G_GOLD, G_REST = (
-    "Crude oil (HS 2709)", "Natural gas (HS 2711)", "Refined petroleum products (HS 2710)",
+    "Crude oil (HS 2709)", "Petroleum gas (HS 2711)", "Refined petroleum products (HS 2710)",
     "Other fuels (rest of HS 27)", "Fish (HS 03)", "Gold and precious metals (HS 71)", "Everything else")
 ORDER = [G_CRUDE, G_GAS, G_REF, G_OTHF, G_FISH, G_GOLD, G_REST]
 
@@ -40,7 +40,7 @@ def group_of(hs2: str, hs4: str) -> str:
 
 def baci_exports() -> pd.DataFrame:
     d = pd.read_parquet(c.CLEAN / "trade_sen_hs6.parquet",
-                        columns=["year", "flow", "partner_iso3", "partner_name", "hs2", "hs4", "value_kusd"])
+                        columns=["year", "flow", "partner_iso3", "partner_name", "hs2", "hs4", "hs6", "value_kusd"])
     d = d[(d["flow"] == "export") & (d["year"] >= BACI_YEARS[0])].copy()
     d["group"] = [group_of(a, b) for a, b in zip(d["hs2"], d["hs4"])]
     return d
@@ -94,6 +94,7 @@ def main() -> None:
     for y in BACI_YEARS:
         t = float(totals[y])
         baci_shares[y] = {"total_bn": t,
+                          "crude_pct": share(float(mix.loc[y, G_CRUDE]), t),
                           "crude_gas_pct": share(float(mix.loc[y, G_CRUDE] + mix.loc[y, G_GAS]), t),
                           "fuel_pct": share(float(mix.loc[y, [G_CRUDE, G_GAS, G_REF, G_OTHF]].sum()), t),
                           "fish_pct": share(float(mix.loc[y, G_FISH]), t),
@@ -105,12 +106,23 @@ def main() -> None:
     for y, m in ((2023, ct23), (2024, ct24), (CT_YEAR, ct25)):
         t = m["total"]
         ct_shares[y] = {"total_bn": t, "crude_bn": m[G_CRUDE], "gas_bn": m[G_GAS], "refined_bn": m[G_REF],
+                        "crude_pct": share(m[G_CRUDE], t),
                         "crude_gas_pct": share(m[G_CRUDE] + m[G_GAS], t),
                         "fuel3_pct": share(m[G_CRUDE] + m[G_GAS] + m[G_REF], t),
                         "nonoil_bn": t - m[G_CRUDE] - m[G_GAS] - m[G_REF]}
         if G_FISH in m:
             ct_shares[y].update({"fish_bn": m[G_FISH], "gold_bn": m[G_GOLD], "fish_pct": share(m[G_FISH], t),
                                  "gold_pct": share(m[G_GOLD], t), "fuel_pct": share(m[G_CRUDE] + m[G_GAS] + m[G_REF] + m[G_OTHF], t)})
+
+    # HS 2711 before LNG: its largest 6-digit line in BACI, named from BACI's own product list (raw file in the manifest)
+    g27 = d[d["hs4"] == "2711"].assign(hs6=lambda x: x["hs6"].astype(str).str.zfill(6))
+    by6 = g27.groupby(["year", "hs6"])["value_kusd"].sum().unstack("hs6").fillna(0.0)
+    gas6 = str(by6.sum().idxmax())
+    assert gas6 not in ("271111", "271121"), "the HS 2711 line is natural gas, rewrite the gas sentence in the note"
+    pc = pd.read_csv(c.ROOT / "data" / "raw" / "baci" / "product_codes_HS02_V202601.csv", dtype=str, keep_default_na=False)
+    gas6_info = {"code": gas6, "description": str(pc.set_index("code").loc[gas6, "description"]),
+                 "min_share_pct": float((by6[gas6] / by6.sum(axis=1) * 100).min()),
+                 "years": [int(by6.index.min()), int(by6.index.max())]}
 
     f = c.fmt
     pre, oil, full = c.PRE_OIL_YEAR, c.OIL_YEAR, CT_YEAR
@@ -120,9 +132,13 @@ def main() -> None:
             f"so it is labeled as Senegal's own report. The two sources differ for the same year: for {oil}, BACI gives total "
             f"exports of {f(baci_shares[oil]['total_bn'], 2)} billion and crude of {f(baci_shares[oil]['crude_bn'], 2)} billion, "
             f"while Senegal's report gives {f(ct_shares[oil]['total_bn'], 2)} and {f(ct_shares[oil]['crude_bn'], 2)} billion "
-            f"(chart s3-structure-2025-comtrade compares them chapter by chapter). Gold and precious metals is all of HS chapter 71. "
+            f"(chart s3-structure-2025-comtrade compares them chapter by chapter). Crude oil and gas in the takeaway means HS 2709 "
+            f"plus HS 2711. Crude alone was {f(baci_shares[oil]['crude_pct'])}% of exports in {oil} on BACI and "
+            f"{f(ct_shares[full]['crude_pct'])}% in {full} on Senegal's report, the shares in s3-fuel-export-share. From "
+            f"{gas6_info['years'][0]} to {gas6_info['years'][1]} the HS 2711 line is not natural gas: HS {gas6} ('{gas6_info['description']}' "
+            f"in BACI's product list) was at least {f(gas6_info['min_share_pct'])}% of it every year. Gold and precious metals is all of HS chapter 71. "
             f"Fish is HS chapter 03 only. Refined petroleum products come from the Dakar refinery, which still imports crude "
-            f"(see s9-monthly-tonnes), so they are not re-exports of Sangomar crude. Non-oil exports in the takeaway are total "
+            f"(see s9-monthly-tonnes). Non-oil exports in the takeaway are total "
             f"exports minus HS 2709, 2710 and 2711 on Senegal's own report.")
     takeaway = (f"Crude oil and gas were {f(baci_shares[pre]['crude_gas_pct'])}% of Senegal's exports in {pre} and "
                 f"{f(baci_shares[oil]['crude_gas_pct'])}% in {oil} on BACI, and {f(ct_shares[full]['crude_gas_pct'])}% in "
@@ -219,7 +235,7 @@ def main() -> None:
     })
 
     c.write_facts("oil_arrival", {
-        "baci_years": BACI_YEARS, "ct_year": CT_YEAR, "baci": baci_shares, "comtrade": ct_shares,
+        "baci_years": BACI_YEARS, "ct_year": CT_YEAR, "baci": baci_shares, "comtrade": ct_shares, "gas_hs6": gas6_info,
         "crude_dest": {"top": [(str(i), float(v), float(s)) for i, v, s in zip(cr["iso3"], cr["m_usd"], cr["share"])][:8],
                        **crude_shares, "china_volume_pct_bceao": float(china_vol["value"])},
         "fish_dest": {"top": fish_top, "ssa_pct": fish_ssa_pct, "europe_pct": fish_eu_pct, "total_m_usd": fish_total},

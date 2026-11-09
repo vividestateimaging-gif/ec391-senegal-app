@@ -11,6 +11,7 @@
  "baci": {
   "2019": {
    "total_bn": 4.8815,
+   "crude_pct": 0.6879,
    "crude_gas_pct": 0.8051,
    "fuel_pct": 18.4772,
    "fish_pct": 11.408,
@@ -23,6 +24,7 @@
   },
   "2020": {
    "total_bn": 4.4465,
+   "crude_pct": 0.1564,
    "crude_gas_pct": 0.2975,
    "fuel_pct": 16.1411,
    "fish_pct": 10.6561,
@@ -35,6 +37,7 @@
   },
   "2021": {
    "total_bn": 5.6318,
+   "crude_pct": 0.3109,
    "crude_gas_pct": 0.5324,
    "fuel_pct": 13.8898,
    "fish_pct": 8.9498,
@@ -47,6 +50,7 @@
   },
   "2022": {
    "total_bn": 7.001,
+   "crude_pct": 0.3807,
    "crude_gas_pct": 0.5677,
    "fuel_pct": 17.9904,
    "fish_pct": 7.0354,
@@ -59,6 +63,7 @@
   },
   "2023": {
    "total_bn": 5.9853,
+   "crude_pct": 0.2931,
    "crude_gas_pct": 0.4085,
    "fuel_pct": 18.709,
    "fish_pct": 8.588,
@@ -71,6 +76,7 @@
   },
   "2024": {
    "total_bn": 6.8276,
+   "crude_pct": 13.4543,
    "crude_gas_pct": 13.6183,
    "fuel_pct": 31.036,
    "fish_pct": 6.1807,
@@ -88,6 +94,7 @@
    "crude_bn": 0.0263,
    "gas_bn": 0.0069,
    "refined_bn": 1.1019,
+   "crude_pct": 0.495,
    "crude_gas_pct": 0.6257,
    "fuel3_pct": 21.3498,
    "nonoil_bn": 4.1817
@@ -97,6 +104,7 @@
    "crude_bn": 0.7639,
    "gas_bn": 0.011,
    "refined_bn": 1.2788,
+   "crude_pct": 12.1049,
    "crude_gas_pct": 12.2786,
    "fuel3_pct": 32.5437,
    "nonoil_bn": 4.2568,
@@ -111,6 +119,7 @@
    "crude_bn": 2.6306,
    "gas_bn": 0.2086,
    "refined_bn": 1.4604,
+   "crude_pct": 26.3743,
    "crude_gas_pct": 28.4655,
    "fuel3_pct": 43.1076,
    "nonoil_bn": 5.6744,
@@ -120,6 +129,15 @@
    "gold_pct": 16.8931,
    "fuel_pct": 43.2298
   }
+ },
+ "gas_hs6": {
+  "code": "271113",
+  "description": "Petroleum gases and other gaseous hydrocarbons: liquefied, butanes",
+  "min_share_pct": 98.7166,
+  "years": [
+   2019,
+   2024
+  ]
  },
  "crude_dest": {
   "top": [

@@ -31,7 +31,7 @@
     ]
    },
    {
-    "name": "Natural gas (HS 2711)",
+    "name": "Petroleum gas (HS 2711)",
     "iso3": "SEN",
     "x": [
      "2019",
@@ -191,7 +191,7 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "Stacked bars are Senegal's goods exports by product group in billion current US dollars. 2019 to 2024 come from CEPII BACI (HS 2002, partner-reconciled, FOB). The 2025 bar is Senegal's own customs report to UN Comtrade (HS 2022, FOB, keyless public preview), which BACI will only reconcile in 2027, so it is labeled as Senegal's own report. The two sources differ for the same year: for 2024, BACI gives total exports of 6.83 billion and crude of 0.92 billion, while Senegal's report gives 6.31 and 0.76 billion (chart s3-structure-2025-comtrade compares them chapter by chapter). Gold and precious metals is all of HS chapter 71. Fish is HS chapter 03 only. Refined petroleum products come from the Dakar refinery, which still imports crude (see s9-monthly-tonnes), so they are not re-exports of Sangomar crude. Non-oil exports in the takeaway are total exports minus HS 2709, 2710 and 2711 on Senegal's own report.",
+ "note": "Stacked bars are Senegal's goods exports by product group in billion current US dollars. 2019 to 2024 come from CEPII BACI (HS 2002, partner-reconciled, FOB). The 2025 bar is Senegal's own customs report to UN Comtrade (HS 2022, FOB, keyless public preview), which BACI will only reconcile in 2027, so it is labeled as Senegal's own report. The two sources differ for the same year: for 2024, BACI gives total exports of 6.83 billion and crude of 0.92 billion, while Senegal's report gives 6.31 and 0.76 billion (chart s3-structure-2025-comtrade compares them chapter by chapter). Crude oil and gas in the takeaway means HS 2709 plus HS 2711. Crude alone was 13.5% of exports in 2024 on BACI and 26.4% in 2025 on Senegal's report, the shares in s3-fuel-export-share. From 2019 to 2024 the HS 2711 line is not natural gas: HS 271113 ('Petroleum gases and other gaseous hydrocarbons: liquefied, butanes' in BACI's product list) was at least 98.7% of it every year. Gold and precious metals is all of HS chapter 71. Fish is HS chapter 03 only. Refined petroleum products come from the Dakar refinery, which still imports crude (see s9-monthly-tonnes). Non-oil exports in the takeaway are total exports minus HS 2709, 2710 and 2711 on Senegal's own report.",
  "takeaway": "Crude oil and gas were 0.4% of Senegal's exports in 2023 and 13.6% in 2024 on BACI, and 28.5% in 2025 on Senegal's own report, when total exports reached 10.0 billion US dollars. Non-oil exports did not shrink: on Senegal's report they were 4.2 billion in 2023, 4.3 billion in 2024 and 5.7 billion in 2025.",
  "rubric_rows": [
   "9.1",

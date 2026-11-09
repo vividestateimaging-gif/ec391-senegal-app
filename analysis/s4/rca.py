@@ -627,7 +627,7 @@ def main() -> None:
             "data": {"series": ser_f},
             "sources": srcs_rca,
             "note": (
-                f"Before {LATEST} Senegal's fuel exports were refined products from the Dakar refinery (HS 2710), largely re-exports of imported crude, plus small amounts of crude. "
+                f"Before {LATEST} Senegal's fuel exports were refined products from the Dakar refinery (HS 2710), made from imported crude, plus small amounts of crude. "
                 f"In {LATEST} crude oil (HS 2709) reached {crude[LATEST]['crude_2709_musd']:.0f} million US$ from {crude[LATEST_COMPLETE]['crude_2709_musd']:.0f} million in {LATEST_COMPLETE}. "
                 f"WDI resource rents stop in 2021, so this share is the trade-based resource indicator for later years (T1.1). {NOTE_2024}"
             ),

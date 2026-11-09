@@ -29,9 +29,12 @@ FACTS = [
      "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 5,
      "In 2014, substantial oil discoveries off the coast of Senegal south of Dakar were reported in the SNE field",
      "IMF Country Report 19/28, Selected Issues (Jan 2019)"),
-    ("disc_2016", "2016", "Gas found in the Greater Tortue Ahmeyim (GTA) field, on the border with Mauritania", "", "",
-     "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 5,
-     "This was followed by gas discoveries in 2016 and 2017 in the waters near the Senegal-Mauritania border",
+    # The page 5 summary ("gas discoveries in 2016 and 2017 in the waters near the Senegal-Mauritania border") does not
+    # name the field. Paragraph 8 on page 8 does, so the event quotes that (T2.10 merge).
+    ("disc_2016", "2016", "Gas found in the Grand Tortue Ahmeyim (GTA) field, an area shared with Mauritania", "", "",
+     "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 8,
+     "large gas reserves were found in the Greater Tortue deposit, notably in the Grand Tortue/Ahmeyim (GTA) and Terranga "
+     "fields in 2016. The GTA area is shared between Senegal and Mauritania",
      "IMF Country Report 19/28, Selected Issues (Jan 2019)"),
     ("disc_size", "2014-2017", "Discoveries of about 1 billion barrels of oil and 40 Tcf of gas, most of the gas shared with Mauritania", "", "",
      "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 5,

@@ -258,3 +258,30 @@
   - Queue notes added: T2.10 merge items 3 to 6 (refinery wording in s4 and s9, 13.5 vs 13.6, the GTA wording), T3.3 hand-offs, the extra s9 chart fields for T4.1, and T2.9's Gate 2 items for G2-REVIEW.
   - New fix tasks: none. Permission denials: one in the orchestrator session (a shell redirect to /tmp for a hash file, done another way). The agent's report mentions none. Prompt-log hook: the T2.9 prompt was logged at 05:25, no hook errors.
   - Next round: T2.10 Wave 2 merge (main), then G2-REVIEW.
+    - All 142 chart files pass the validator, including the 14 new section 9 charts. The section's own number check passes.
+    - Rebuilding section 9 a second time gave identical files.
+    - I recomputed about a dozen headline figures myself from the clean data. They all match, including the debt and current account ranks, the inflation gap with the euro area, the 2025 oil share of exports (28.5%) and crude volumes up 13.1%.
+    
+    **Problems I found, none blocking:**
+    - One chart note says refined fuel exports "are not re-exports of Sangomar crude". The data show the refinery still imports crude, but they can't show it never uses Senegal's own crude. The clause should go.
+    - The text says gas was found in the GTA field in 2016, but the IMF quote it cites doesn't name the field.
+    - Section 9 gives 13.6% for 2024 (crude and gas) and section 3 gives 13.5% (crude only). Both are right but read like a clash.
+    - The agent's progress file gave a finish time of 07:10, which was a guess. I corrected it.
+    
+    The first three are queued as wording fixes for the merge. I logged the "Sangomar crude" clause and the guessed time as 2 more AI-check candidates. With the agent's 4, that makes 53 waiting for your notes at Gate 2.
+    
+    **Blocked:** One of my commands was denied because it wrote a temporary file outside the project and nobody could approve it. I needed it to compare the before and after rebuilds, and did that another way.
+    
+    **Next:** Nothing waits on you. The next round runs the Wave 2 merge (T2.10), then the Gate 2 review sheet. New Gate 2 items from this round are in `queue/NEEDS-YOU.md`. The main ones are the debt and current account ratios using each source's own GDP figure instead of the World Bank's, and whether to keep the World Bank's "already at capacity" oil quote.
+- 06:02 usage limit, sleeping 30 min
+- 06:32 round 3 started
+- 06:52 round 3 (orchestrator): inbox empty, no task was `running`. Only T2.10 was ready, a main task, so the orchestrator did it (attempt 1). No agents launched.
+  - T2.10 done: validator 142/142. `RUBRIC-CHECKLIST.md` now has 47 of 55 rows `draft` with chart ids, and 8 `todo` with the reason (4.5 no data, G4, G6, X3 to X7). `reviews/wave2-report.md` written, listing all 82 candidate AI-CHECKS (57 Wave 2, 25 Wave 1).
+  - Merge items: (1) the stale `policy_bits.csv` manifest row (line 424) marked SUPERSEDED and kept, in `data/MANIFEST.csv` and `data/manifest/T1.5.csv`, CRLF kept. (2) s6 and s7 FDI by source agree, s7's 51% recomputes to 51.5%. (3) s4-fuel-share now "made from imported crude". (4) "not re-exports of Sangomar" dropped from s9-export-mix and from a second copy in the s9-monthly-tonnes takeaway. (5) s9-export-mix note defines crude and gas and gives crude alone (13.5% in 2024, 26.4% in 2025, identical to s3). (6) The 2016 GTA event was re-anchored, not reworded: IMF CR 19/28 PDF p.8 para 8 names GTA in 2016, so `disc_2016` now quotes p.8 (the script checks it). Flagged for Gate 2.
+  - Orchestrator findings: the s9 HS 2711 series was labeled "Natural gas" but is at least 98.7% butane (HS 271113) in 2019-2024, now "Petroleum gas (HS 2711)" with a guard. The s9-growth-split note credited 6.1% (2024) to "the World Bank", now named as the Macro Poverty Outlook (WDI in s2 shows 6.5%). Cross-section check of 8 shared quantities (crude 2024, fuel share, 2025 oil share, current account 2023, growth 2024-2025, FDI by source, FDI ranks, refinery wording) all agree or are now labeled. The 9.1 framing in `analysis/s9/write_text.py` types six facts that are right and already in `s9_case_timeline.csv`, handed to T3.3.
+  - Checks after the changes: 5 charts changed (text and one series name), no takeaways changed, one row of `s9_case_timeline.csv` changed. s9 `check_numbers.py` all pass, s9 `verify_rerun.py` 18 files identical (run again after the last edit), s4 `check_determinism.py` 16 identical, s4 `verify_outputs.py` pass, validator 142/142 after the checklist edit. The manifest row for `s9_case_timeline.csv` did not duplicate.
+  - Queue notes added: G2-REVIEW (start from the wave2 report, add T2.10's 4 candidates, confirm the GTA change), T3.1 and T3.2 (open Gate 2 items, G1.9 switch), T3.3 (GTA from p.8, read the typed facts from the clean file), T3.4 (`content/s3.md` and `content/s4.md` are script-written drafts that a re-run overwrites).
+  - New fix tasks: none. 4 AI-CHECK candidates in `reviews/ai-checks/T2.10.md`, two of them on the previous round's own checks.
+  - Permission denials: three, all in the orchestrator session, all done another way. An inline Python heredoc (brace and quote pattern), a shell `for` loop over the ai-checks files, and a compound command with `$?`. Each was redone with a script file, the Grep tool or separate commands.
+  - Prompt-log hook: this round's prompt was logged at 06:32. No subagents ran. No hook errors.
+  - Next round: G2-REVIEW (main) plus T3.1, T3.2 and T3.3 in parallel (3 agents). T3.4 after them.

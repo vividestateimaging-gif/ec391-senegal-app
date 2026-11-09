@@ -1,19 +1,18 @@
-# Queue status (2026-11-09 06:00)
+# Queue status (2026-11-09 06:50)
 
-Done: 10 of 37
+Done: 11 of 37
 
 ## Ready to run
-- T2.10: Merge Wave 2 and write wave2-report
+- G2-REVIEW: Gate 2 review sheet for Cayden (does not block)
+- T3.1: Profile and governance pages
+- T3.2: Trade policy page
+- T3.3: Case study page
+- T3.4: Text for sections 3 to 6 and gravity
 
 ## Waiting for a date
 - T6.0: Class links refresh (not before 2026-11-24)
 
 ## Waiting on other tasks
-- G2-REVIEW: Gate 2 review sheet for Cayden (does not block) (needs T2.10)
-- T3.1: Profile and governance pages (needs T2.10)
-- T3.2: Trade policy page (needs T2.10)
-- T3.3: Case study page (needs T2.10)
-- T3.4: Text for sections 3 to 6 and gravity (needs T2.10)
 - T3.5: Home page (needs T3.1, T3.2, T3.3, T3.4)
 - T4.1: Wire charts, text and From-class boxes (needs T3.5)
 - T4.2: Peer switcher and year slider (needs T4.1)

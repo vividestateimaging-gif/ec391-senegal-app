@@ -2180,3 +2180,9 @@ No other agent runs this round. Still, write only your own files: `analysis/s9/`
 ## Finish
 Set `Status: done` in the progress file. Return your final report as your last message: files written, each rubric row (9.1, 9.2, X2) with the chart ids that answer it, the limits stated, open issues, candidate AI-CHECKS, data requests for data-puller, items for Gate 2, and anything only Cayden can do. If you run short of time, leave the progress file exact enough that a person could finish from it.
 ```
+
+### 2026-11-09 06:32 | Cayden Khullar | human prompt | session f4d98c1f-00d5-4c8b-9f5e-8117a124c380
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```

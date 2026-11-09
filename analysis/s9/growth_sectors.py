@@ -42,7 +42,7 @@ def main() -> None:
     wb_all, _ = c.mpo_values("real_gdp_growth_pct")
     wb_g24 = wb_all.get(c.OIL_YEAR)
     disagree_24 = (f" Sources differ on {c.OIL_YEAR}: the IMF gives {f(tot[c.OIL_YEAR])}%, BCEAO {f(bceao_g24)}%"
-                   + (f" and the World Bank {f(wb_g24)}%" if wb_g24 is not None else "") + ".")
+                   + (f" and the World Bank's Macro Poverty Outlook {f(wb_g24)}%" if wb_g24 is not None else "") + ".")
 
     note = (f"Real GDP growth (IMF World Economic Outlook, October 2026) and real non-oil GDP growth (IMF Africa Regional Economic "
             f"Outlook, October 2026) for Senegal, percent a year. The dotted World Bank line is the April 2026 Macro Poverty Outlook "

@@ -185,7 +185,7 @@ def main() -> None:
               f"gives a barrels-per-tonne factor, so BCEAO's barrel figures are not converted here.")
     take_t = (f"Senegal shipped {f(y25['crude_mt'], 1)} million tonnes of crude in 2025, its first full year, and "
               f"{f(j26['crude_mt'], 1)} million in the first nine months of 2026, {f(ch['crude_mt'], 0)}% more than in the same months of 2025. "
-              f"The refinery still imported about {f(years[2025]['imports_crude_mt'], 1)} million tonnes of crude in 2025, so refined exports are not re-exports of Sangomar oil.")
+              f"The refinery still imported about {f(years[2025]['imports_crude_mt'], 1)} million tonnes of crude in 2025.")
     c.write_chart({
         "id": "s9-monthly-tonnes",
         "title": f"Volumes, not just values: crude and LNG exports and crude imports by month, {c.short_month(periods[0])} to {c.short_month(periods[-1])} (ANSD)",
