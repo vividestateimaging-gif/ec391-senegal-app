@@ -1,0 +1,198 @@
+{
+ "id": "s2-bready-pillars",
+ "title": "B-READY 2025: the three pillars of the business environment",
+ "type": "bar",
+ "x_label": "B-READY pillar",
+ "y_label": "Pillar score, 0 to 100 (100 = best)",
+ "units": "B-READY score, 0 to 100",
+ "data": {
+  "series": [
+   {
+    "name": "Senegal",
+    "iso3": "SEN",
+    "x": [
+     "Regulatory Framework",
+     "Public Services",
+     "Operational Efficiency"
+    ],
+    "y": [
+     67.4228,
+     44.0008,
+     56.7358
+    ]
+   },
+   {
+    "name": "Côte d'Ivoire",
+    "iso3": "CIV",
+    "x": [
+     "Regulatory Framework",
+     "Public Services",
+     "Operational Efficiency"
+    ],
+    "y": [
+     68.46,
+     46.9429,
+     47.8974
+    ]
+   },
+   {
+    "name": "Ghana",
+    "iso3": "GHA",
+    "x": [
+     "Regulatory Framework",
+     "Public Services",
+     "Operational Efficiency"
+    ],
+    "y": [
+     68.8771,
+     49.9935,
+     51.7255
+    ]
+   },
+   {
+    "name": "Mali",
+    "iso3": "MLI",
+    "x": [
+     "Regulatory Framework",
+     "Public Services",
+     "Operational Efficiency"
+    ],
+    "y": [
+     65.9917,
+     35.4009,
+     47.5135
+    ]
+   },
+   {
+    "name": "Benin",
+    "iso3": "BEN",
+    "x": [
+     "Regulatory Framework",
+     "Public Services",
+     "Operational Efficiency"
+    ],
+    "y": [
+     68.5539,
+     57.8739,
+     54.2162
+    ]
+   },
+   {
+    "name": "Burkina Faso",
+    "iso3": "BFA",
+    "x": [
+     "Regulatory Framework",
+     "Public Services",
+     "Operational Efficiency"
+    ],
+    "y": [
+     63.2324,
+     40.8619,
+     49.9751
+    ]
+   },
+   {
+    "name": "Togo",
+    "iso3": "TGO",
+    "x": [
+     "Regulatory Framework",
+     "Public Services",
+     "Operational Efficiency"
+    ],
+    "y": [
+     66.2578,
+     60.9151,
+     57.3841
+    ]
+   },
+   {
+    "name": "Cabo Verde",
+    "iso3": "CPV",
+    "x": [
+     "Regulatory Framework",
+     "Public Services",
+     "Operational Efficiency"
+    ],
+    "y": [
+     63.7102,
+     34.5439,
+     56.5516
+    ]
+   },
+   {
+    "name": "The Gambia",
+    "iso3": "GMB",
+    "x": [
+     "Regulatory Framework",
+     "Public Services",
+     "Operational Efficiency"
+    ],
+    "y": [
+     53.974,
+     27.2193,
+     45.7906
+    ]
+   },
+   {
+    "name": "Sierra Leone",
+    "iso3": "SLE",
+    "x": [
+     "Regulatory Framework",
+     "Public Services",
+     "Operational Efficiency"
+    ],
+    "y": [
+     56.9639,
+     30.0029,
+     45.6132
+    ]
+   },
+   {
+    "name": "Sub-Saharan Africa, average of the 27 economies covered",
+    "iso3": "SSF",
+    "x": [
+     "Regulatory Framework",
+     "Public Services",
+     "Operational Efficiency"
+    ],
+    "y": [
+     60.353,
+     38.9235,
+     51.7282
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.P1.RF (Pillar 1: Regulatory Framework)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.P1.RF?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.P2.PS (Pillar 2: Public Services)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.P2.PS?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.P3.OE (Pillar 3: Operational Efficiency)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.P3.OE?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "B-READY 2025 scores 100 economies on three pillars: the rules firms must follow (Regulatory Framework), the services and institutions the government provides to support them (Public Services), and how easily firms comply and use those services in practice (Operational Efficiency). The World Bank publishes no overall B-READY score or rank, so we rank each pillar on its own and do not average them. B-READY covers 27 of the 48 Sub-Saharan economies, so the Sub-Saharan average is the unweighted mean of those 27, our calculation. Use the country menu to add other WAEMU or ECOWAS members that B-READY covers.",
+ "takeaway": "Senegal scores 67.4 on Regulatory Framework, 44.0 on Public Services and 56.7 on Operational Efficiency, above the Sub-Saharan average on all three. In Sub-Saharan Africa it ranks 5 of 27 on Regulatory Framework but 10 of 27 on Public Services, the pillar where it falls furthest below the average of all 100 economies.",
+ "rubric_rows": [
+  "2.3",
+  "2.7",
+  "G2"
+ ],
+ "script": "analysis/s2/business.py",
+ "peer_switcher": true,
+ "section": "2"
+}

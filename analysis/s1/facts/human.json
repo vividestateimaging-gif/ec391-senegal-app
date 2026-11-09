@@ -1,4 +1,42 @@
 {
+ "enrollment_gap_edges": {
+  "SE.PRM.ENRR": {
+   "after": 83.256873,
+   "after_year": 2019,
+   "before": 84.897079,
+   "before_year": 2015,
+   "gap": [
+    2016,
+    2018
+   ]
+  },
+  "SE.SEC.ENRR": {
+   "after": 44.462455,
+   "after_year": 2019,
+   "before": 50.538052,
+   "before_year": 2015,
+   "gap": [
+    2016,
+    2018
+   ]
+  }
+ },
+ "enrollment_gaps": {
+  "SE.PRM.ENRR": [
+   2016,
+   2017,
+   2018
+  ],
+  "SE.SEC.ENRR": [
+   2003,
+   2007,
+   2009,
+   2016,
+   2017,
+   2018
+  ]
+ },
+ "enrollment_gaps_sentence": "Senegal has no primary data for 2016 to 2018 and no secondary data for 2003, 2007, 2009 and 2016 to 2018.",
  "enrollment_years_used": {
   "CIV": [
    2024,

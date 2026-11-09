@@ -1,0 +1,351 @@
+{
+ "latest_edition_sen": 2018,
+ "latest_edition": 2023,
+ "editions": [
+  2007,
+  2010,
+  2012,
+  2014,
+  2016,
+  2018,
+  2023
+ ],
+ "sen_editions": [
+  2007,
+  2010,
+  2012,
+  2014,
+  2016,
+  2018
+ ],
+ "sen_by_edition": {
+  "2007": {
+   "score": 2.3665,
+   "global": 101,
+   "global_n": 150,
+   "regional": 16,
+   "regional_n": 39,
+   "official_rank": 101,
+   "rank_lb": null,
+   "rank_ub": null,
+   "score_lb": null,
+   "score_ub": null
+  },
+  "2010": {
+   "score": 2.8631,
+   "global": 58,
+   "global_n": 155,
+   "regional": 2,
+   "regional_n": 36,
+   "official_rank": 58,
+   "rank_lb": 39,
+   "rank_ub": 112,
+   "score_lb": 2.4972,
+   "score_ub": 3.2291
+  },
+  "2012": {
+   "score": 2.4919,
+   "global": 110,
+   "global_n": 155,
+   "regional": 17,
+   "regional_n": 38,
+   "official_rank": 110,
+   "rank_lb": 84,
+   "rank_ub": 139,
+   "score_lb": 2.2547,
+   "score_ub": 2.7291
+  },
+  "2014": {
+   "score": 2.6222,
+   "global": 101,
+   "global_n": 160,
+   "regional": 11,
+   "regional_n": 42,
+   "official_rank": 101,
+   "rank_lb": 58,
+   "rank_ub": 146,
+   "score_lb": 2.2414,
+   "score_ub": 3.003
+  },
+  "2016": {
+   "score": 2.3277,
+   "global": 132,
+   "global_n": 160,
+   "regional": 26,
+   "regional_n": 40,
+   "official_rank": 132,
+   "rank_lb": 98,
+   "rank_ub": 153,
+   "score_lb": 2.0594,
+   "score_ub": 2.596
+  },
+  "2018": {
+   "score": 2.2524,
+   "global": 141,
+   "global_n": 160,
+   "regional": 28,
+   "regional_n": 39,
+   "official_rank": 141,
+   "rank_lb": 115,
+   "rank_ub": 159,
+   "score_lb": 2.0056,
+   "score_ub": 2.4992
+  }
+ },
+ "peak_year": 2010,
+ "low_year": 2018,
+ "components": {
+  "OVRL": {
+   "label": "Overall LPI",
+   "sen": 2.2524,
+   "ssa_avg": 2.449,
+   "ssa_n": 39,
+   "global": 141,
+   "global_n": 160,
+   "regional": 28,
+   "regional_n": 39,
+   "peers": {
+    "CIV": {
+     "score": 3.0823,
+     "global": 50,
+     "regional": 2
+    },
+    "GHA": {
+     "score": 2.5653,
+     "global": 106,
+     "regional": 13
+    },
+    "MLI": {
+     "score": 2.5903,
+     "global": 96,
+     "regional": 10
+    }
+   }
+  },
+  "CUST": {
+   "label": "Customs",
+   "sen": 2.1692,
+   "ssa_avg": 2.2655,
+   "ssa_n": 39,
+   "global": 130,
+   "global_n": 160,
+   "regional": 23,
+   "regional_n": 39,
+   "peers": {
+    "CIV": {
+     "score": 2.7792,
+     "global": 51,
+     "regional": 2
+    },
+    "GHA": {
+     "score": 2.4522,
+     "global": 92,
+     "regional": 11
+    },
+    "MLI": {
+     "score": 2.1538,
+     "global": 133,
+     "regional": 24
+    }
+   }
+  },
+  "INFR": {
+   "label": "Infrastructure",
+   "sen": 2.2243,
+   "ssa_avg": 2.203,
+   "ssa_n": 39,
+   "global": 118,
+   "global_n": 160,
+   "regional": 18,
+   "regional_n": 39,
+   "peers": {
+    "CIV": {
+     "score": 2.8868,
+     "global": 56,
+     "regional": 2
+    },
+    "GHA": {
+     "score": 2.4429,
+     "global": 90,
+     "regional": 9
+    },
+    "MLI": {
+     "score": 2.3025,
+     "global": 109,
+     "regional": 14
+    }
+   }
+  },
+  "ITRN": {
+   "label": "International shipments",
+   "sen": 2.3634,
+   "ssa_avg": 2.5215,
+   "ssa_n": 39,
+   "global": 128,
+   "global_n": 160,
+   "regional": 25,
+   "regional_n": 39,
+   "peers": {
+    "CIV": {
+     "score": 3.2073,
+     "global": 45,
+     "regional": 3
+    },
+    "GHA": {
+     "score": 2.5338,
+     "global": 109,
+     "regional": 18
+    },
+    "MLI": {
+     "score": 2.7025,
+     "global": 88,
+     "regional": 12
+    }
+   }
+  },
+  "LOGS": {
+   "label": "Logistics competence",
+   "sen": 2.1066,
+   "ssa_avg": 2.3897,
+   "ssa_n": 39,
+   "global": 149,
+   "global_n": 160,
+   "regional": 32,
+   "regional_n": 39,
+   "peers": {
+    "CIV": {
+     "score": 3.2271,
+     "global": 37,
+     "regional": 1
+    },
+    "GHA": {
+     "score": 2.5066,
+     "global": 95,
+     "regional": 10
+    },
+    "MLI": {
+     "score": 2.4505,
+     "global": 107,
+     "regional": 17
+    }
+   }
+  },
+  "TRAC": {
+   "label": "Tracking and tracing",
+   "sen": 2.1066,
+   "ssa_avg": 2.5041,
+   "ssa_n": 39,
+   "global": 150,
+   "global_n": 160,
+   "regional": 33,
+   "regional_n": 39,
+   "peers": {
+    "CIV": {
+     "score": 3.1362,
+     "global": 49,
+     "regional": 2
+    },
+    "GHA": {
+     "score": 2.5709,
+     "global": 106,
+     "regional": 16
+    },
+    "MLI": {
+     "score": 3.077,
+     "global": 54,
+     "regional": 3
+    }
+   }
+  },
+  "TIME": {
+   "label": "Timeliness",
+   "sen": 2.5184,
+   "ssa_avg": 2.7721,
+   "ssa_n": 39,
+   "global": 145,
+   "global_n": 160,
+   "regional": 31,
+   "regional_n": 39,
+   "peers": {
+    "CIV": {
+     "score": 3.2271,
+     "global": 71,
+     "regional": 5
+    },
+    "GHA": {
+     "score": 2.8709,
+     "global": 115,
+     "regional": 16
+    },
+    "MLI": {
+     "score": 2.827,
+     "global": 119,
+     "regional": 18
+    }
+   }
+  }
+ },
+ "weakest_two": [
+  "TRAC",
+  "LOGS"
+ ],
+ "best_component": "INFR",
+ "components_below_ssa_avg": [
+  "CUST",
+  "ITRN",
+  "LOGS",
+  "TRAC",
+  "TIME"
+ ],
+ "components_bottom_quarter_ssa": [
+  "TRAC",
+  "LOGS",
+  "TIME"
+ ],
+ "ssa_avg_by_edition": {
+  "2007": 2.3478,
+  "2010": 2.4214,
+  "2012": 2.4597,
+  "2014": 2.4612,
+  "2016": 2.47,
+  "2018": 2.449,
+  "2023": 2.5346
+ },
+ "ssa_n_by_edition": {
+  "2007": 39,
+  "2010": 36,
+  "2012": 38,
+  "2014": 42,
+  "2016": 40,
+  "2018": 39,
+  "2023": 26
+ },
+ "latest_coverage": {
+  "n": 139,
+  "n_ssa": 26,
+  "peers_in": [
+   "GHA",
+   "MLI"
+  ],
+  "peers_out": [
+   "CIV"
+  ]
+ },
+ "rank_mismatches_latest_sen_edition": 4,
+ "rank_mismatch_economies_latest_sen_edition": [
+  "COM",
+  "PER",
+  "TCD",
+  "ZWE"
+ ],
+ "overall_rank_mismatches_sen_editions": {
+  "2007": 0,
+  "2010": 0,
+  "2012": 0,
+  "2014": 0,
+  "2016": 0,
+  "2018": 0
+ },
+ "rank_mismatches_latest_edition_overall": 8,
+ "latest_edition_one_decimal": true
+}

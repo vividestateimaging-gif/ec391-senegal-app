@@ -1,0 +1,173 @@
+{
+ "blocs": [
+  "WAEMU",
+  "ECOWAS"
+ ],
+ "capital": "Dakar",
+ "capital_region_territory_pct": "0.3",
+ "claims_used": [
+  "C01",
+  "C02",
+  "C03",
+  "C04",
+  "C05",
+  "C09",
+  "C11",
+  "C15",
+  "C16",
+  "C17",
+  "C18",
+  "C21",
+  "C23",
+  "C24",
+  "C27",
+  "C48",
+  "C49"
+ ],
+ "coast_km": "700",
+ "constitution": "January 2001",
+ "eez_km2": "180,000",
+ "gatt_since": "27 September 1963",
+ "income_group": "Lower middle income",
+ "multiparty_year": "1976",
+ "no_coup_source_year": "2020",
+ "peg_date": "1999-01-01",
+ "peg_rate": "655.957",
+ "population_rank": {
+  "check_gap_vs_t16": 0.0,
+  "global": 68,
+  "global_n": 217,
+  "regional": 22,
+  "regional_n": 48,
+  "year": 2025
+ },
+ "president": "Bassirou Diomaye Faye",
+ "president_elected_year": "2024",
+ "raw_files_used": [
+  "data/raw/wdi/T1.6/country_SEN.json",
+  "data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf",
+  "data/raw/worldbank/T1.6/wb_senegal_country_overview.html",
+  "data/raw/wto/T1.6/wto_tpr_s119_ch1_senegal_2003.doc",
+  "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "data/raw/bceao/T1.6/bceao_histoire_du_franc_cfa.html",
+  "data/raw/wto/T1.6/wto_senegal_member_page.htm"
+ ],
+ "referendum_year": "2016",
+ "region": "Sub-Saharan Africa",
+ "rows": {
+  "Area": "196,710 km2 in total, of which 192,530 km2 is land (2024).",
+  "Borders": "Land borders with Mauritania, Mali, Guinea, Guinea-Bissau and The Gambia. The Gambia forms an enclave along the Gambia River. Senegal also shares a sea border with Cabo Verde.",
+  "Capital": "Dakar",
+  "Coast": "700 km of Atlantic coastline and an exclusive economic zone of 180,000 km2.",
+  "Currency": "CFA franc, fixed at 655.957 francs per euro since 1 January 1999. Monetary and exchange rate policy is set by the regional central bank, the BCEAO, which is based in Dakar.",
+  "Income group": "Lower middle income (current World Bank classification), in the World Bank's Sub-Saharan Africa region.",
+  "Location": "On the Atlantic Ocean at the westernmost point of Africa and of the Sahel. Its position puts it close to European and North American markets and makes it a gateway for landlocked countries in West Africa. The climate is tropical and dry.",
+  "Official language": "French, used by the state and the school system. Wolof is the language most people speak day to day.",
+  "Political system": "A republic under the constitution of January 2001. Executive power lies with the President and a government led by a Prime Minister. The President is elected by direct universal vote with an absolute majority of votes cast, for five years and at most two terms in a row (the 2016 referendum cut the term from seven to five years). The World Bank noted in 2020 that Senegal has never had a military coup and has had multi-party democracy since 1976.",
+  "Population": "18.9 million (2025), 5.7 times the 3.3 million of 1960. By population it ranks 22 of 48 in Sub-Saharan Africa and 68 of 217 worldwide (2025, 1 = largest).",
+  "Population density": "96 people per km2 of land (2024).",
+  "President": "Bassirou Diomaye Faye, elected in 2024.",
+  "Regional blocs": "WAEMU, a customs union and monetary union of 8 countries, and ECOWAS.",
+  "WTO membership": "Member since 1 January 1995, and of the GATT since 27 September 1963.",
+  "Where people live": "55.8% live in towns and cities (2025), up from 22.6% in 1960. Nearly a quarter of the population lives in the Dakar region, which covers only 0.3% of the territory."
+ },
+ "table_rows": [
+  [
+   "Capital",
+   "Dakar",
+   "World Bank country metadata [C24]"
+  ],
+  [
+   "Location",
+   "On the Atlantic Ocean at the westernmost point of Africa and of the Sahel. Its position puts it close to European and North American markets and makes it a gateway for landlocked countries in West Africa. The climate is tropical and dry.",
+   "World Bank Country Partnership Framework (2020) [C01, C09], World Bank country overview [C02]"
+  ],
+  [
+   "Borders",
+   "Land borders with Mauritania, Mali, Guinea, Guinea-Bissau and The Gambia. The Gambia forms an enclave along the Gambia River. Senegal also shares a sea border with Cabo Verde.",
+   "World Bank country overview [C02], WTO Trade Policy Review (2003) [C03], World Bank Country Partnership Framework (2020) [C04]"
+  ],
+  [
+   "Coast",
+   "700 km of Atlantic coastline and an exclusive economic zone of 180,000 km2.",
+   "WTO Trade Policy Review (2003) [C05]"
+  ],
+  [
+   "Area",
+   "196,710 km2 in total, of which 192,530 km2 is land (2024).",
+   "World Bank WDI (AG.SRF.TOTL.K2, AG.LND.TOTL.K2)"
+  ],
+  [
+   "Population",
+   "18.9 million (2025), 5.7 times the 3.3 million of 1960. By population it ranks 22 of 48 in Sub-Saharan Africa and 68 of 217 worldwide (2025, 1 = largest).",
+   "World Bank WDI (SP.POP.TOTL)"
+  ],
+  [
+   "Population density",
+   "96 people per km2 of land (2024).",
+   "World Bank WDI (SP.POP.TOTL, AG.LND.TOTL.K2), computed"
+  ],
+  [
+   "Where people live",
+   "55.8% live in towns and cities (2025), up from 22.6% in 1960. Nearly a quarter of the population lives in the Dakar region, which covers only 0.3% of the territory.",
+   "World Bank WDI (SP.URB.TOTL.IN.ZS), World Bank country overview [C11]"
+  ],
+  [
+   "Official language",
+   "French, used by the state and the school system. Wolof is the language most people speak day to day.",
+   "World Bank Country Partnership Framework (2020) [C15]"
+  ],
+  [
+   "Political system",
+   "A republic under the constitution of January 2001. Executive power lies with the President and a government led by a Prime Minister. The President is elected by direct universal vote with an absolute majority of votes cast, for five years and at most two terms in a row (the 2016 referendum cut the term from seven to five years). The World Bank noted in 2020 that Senegal has never had a military coup and has had multi-party democracy since 1976.",
+   "WTO Trade Policy Review (2017) [C16, C17], World Bank Country Partnership Framework (2020) [C18, C21]"
+  ],
+  [
+   "President",
+   "Bassirou Diomaye Faye, elected in 2024.",
+   "World Bank country overview [C27]"
+  ],
+  [
+   "Currency",
+   "CFA franc, fixed at 655.957 francs per euro since 1 January 1999. Monetary and exchange rate policy is set by the regional central bank, the BCEAO, which is based in Dakar.",
+   "BCEAO history of the CFA franc [C49, C23], WTO Trade Policy Review (2017) [C23]"
+  ],
+  [
+   "Regional blocs",
+   "WAEMU, a customs union and monetary union of 8 countries, and ECOWAS.",
+   "WTO Trade Policy Review (2017) [C23], BCEAO history of the CFA franc [C23]"
+  ],
+  [
+   "Income group",
+   "Lower middle income (current World Bank classification), in the World Bank's Sub-Saharan Africa region.",
+   "World Bank country metadata [C24]"
+  ],
+  [
+   "WTO membership",
+   "Member since 1 January 1995, and of the GATT since 27 September 1963.",
+   "WTO member page [C48]"
+  ]
+ ],
+ "waemu_members": 8,
+ "wb_page_population": "18,032,473",
+ "wdi": {
+  "area_year": 2024,
+  "density_per_km2_land": 96.099226,
+  "density_year": 2024,
+  "land_km2": 192530.0,
+  "pop": 18931966.0,
+  "pop_density_year": 18501984.0,
+  "pop_first": 3340907.0,
+  "pop_first_year": 1960,
+  "pop_multiple": 5.666714,
+  "pop_year": 2025,
+  "surface_km2": 196710.0,
+  "urban_first_pct": 22.614382,
+  "urban_first_year": 1960,
+  "urban_pct": 55.767249,
+  "urban_year": 2025
+ },
+ "wto_area_km2": "196,712",
+ "wto_area_year": "2017",
+ "wto_since": "1 January 1995"
+}

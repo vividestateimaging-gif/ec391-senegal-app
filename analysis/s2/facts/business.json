@@ -1,0 +1,617 @@
+{
+ "bready": {
+  "year": 2025,
+  "n": 100,
+  "n_ssa": 27,
+  "n_ssa_region": 48,
+  "stats": {
+   "IC.BRE.P1.RF": {
+    "label": "Regulatory Framework",
+    "sen": 67.4228,
+    "ssa_avg": 60.353,
+    "ssa_n": 27,
+    "all_avg": 66.292,
+    "all_n": 100,
+    "global": 48,
+    "global_n": 100,
+    "regional": 5,
+    "regional_n": 27,
+    "peers": {
+     "CIV": {
+      "score": 68.46,
+      "global": 44,
+      "regional": 4
+     },
+     "GHA": {
+      "score": 68.8771,
+      "global": 42,
+      "regional": 2
+     },
+     "MLI": {
+      "score": 65.9917,
+      "global": 57,
+      "regional": 7
+     }
+    }
+   },
+   "IC.BRE.P2.PS": {
+    "label": "Public Services",
+    "sen": 44.0008,
+    "ssa_avg": 38.9235,
+    "ssa_n": 27,
+    "all_avg": 53.8248,
+    "all_n": 100,
+    "global": 70,
+    "global_n": 100,
+    "regional": 10,
+    "regional_n": 27,
+    "peers": {
+     "CIV": {
+      "score": 46.9429,
+      "global": 64,
+      "regional": 7
+     },
+     "GHA": {
+      "score": 49.9935,
+      "global": 60,
+      "regional": 6
+     },
+     "MLI": {
+      "score": 35.4009,
+      "global": 83,
+      "regional": 17
+     }
+    }
+   },
+   "IC.BRE.P3.OE": {
+    "label": "Operational Efficiency",
+    "sen": 56.7358,
+    "ssa_avg": 51.7282,
+    "ssa_n": 27,
+    "all_avg": 59.8769,
+    "all_n": 100,
+    "global": 61,
+    "global_n": 100,
+    "regional": 7,
+    "regional_n": 27,
+    "peers": {
+     "CIV": {
+      "score": 47.8974,
+      "global": 88,
+      "regional": 17
+     },
+     "GHA": {
+      "score": 51.7255,
+      "global": 78,
+      "regional": 13
+     },
+     "MLI": {
+      "score": 47.5135,
+      "global": 89,
+      "regional": 18
+     }
+    }
+   },
+   "IC.BRE.BE.OS": {
+    "label": "Business Entry",
+    "sen": 58.5578,
+    "ssa_avg": 60.8567,
+    "ssa_n": 27,
+    "all_avg": 71.8296,
+    "all_n": 100,
+    "global": 77,
+    "global_n": 100,
+    "regional": 14,
+    "regional_n": 27,
+    "peers": {
+     "CIV": {
+      "score": 69.6946,
+      "global": 61,
+      "regional": 11
+     },
+     "GHA": {
+      "score": 69.2068,
+      "global": 63,
+      "regional": 12
+     },
+     "MLI": {
+      "score": 41.4872,
+      "global": 96,
+      "regional": 23
+     }
+    }
+   },
+   "IC.BRE.BL.OS": {
+    "label": "Business Location",
+    "sen": 49.1302,
+    "ssa_avg": 48.6629,
+    "ssa_n": 27,
+    "all_avg": 59.5555,
+    "all_n": 100,
+    "global": 74,
+    "global_n": 100,
+    "regional": 11,
+    "regional_n": 27,
+    "peers": {
+     "CIV": {
+      "score": 45.2244,
+      "global": 88,
+      "regional": 18
+     },
+     "GHA": {
+      "score": 58.7347,
+      "global": 56,
+      "regional": 4
+     },
+     "MLI": {
+      "score": 48.557,
+      "global": 77,
+      "regional": 13
+     }
+    }
+   },
+   "IC.BRE.US.OS": {
+    "label": "Utility Services",
+    "sen": 64.2538,
+    "ssa_avg": 56.558,
+    "ssa_n": 27,
+    "all_avg": 70.5231,
+    "all_n": 100,
+    "global": 67,
+    "global_n": 100,
+    "regional": 8,
+    "regional_n": 27,
+    "peers": {
+     "CIV": {
+      "score": 65.7415,
+      "global": 63,
+      "regional": 6
+     },
+     "GHA": {
+      "score": 65.2172,
+      "global": 64,
+      "regional": 7
+     },
+     "MLI": {
+      "score": 62.3839,
+      "global": 78,
+      "regional": 14
+     }
+    }
+   },
+   "IC.BRE.LB.OS": {
+    "label": "Labor",
+    "sen": 70.8898,
+    "ssa_avg": 61.5231,
+    "ssa_n": 27,
+    "all_avg": 65.2446,
+    "all_n": 100,
+    "global": 22,
+    "global_n": 100,
+    "regional": 4,
+    "regional_n": 27,
+    "peers": {
+     "CIV": {
+      "score": 70.7741,
+      "global": 23,
+      "regional": 5
+     },
+     "GHA": {
+      "score": 71.4664,
+      "global": 19,
+      "regional": 2
+     },
+     "MLI": {
+      "score": 57.0173,
+      "global": 85,
+      "regional": 18
+     }
+    }
+   },
+   "IC.BRE.FS.OS": {
+    "label": "Financial Services",
+    "sen": 65.8178,
+    "ssa_avg": 58.5124,
+    "ssa_n": 27,
+    "all_avg": 68.9619,
+    "all_n": 100,
+    "global": 69,
+    "global_n": 100,
+    "regional": 9,
+    "regional_n": 27,
+    "peers": {
+     "CIV": {
+      "score": 56.2092,
+      "global": 88,
+      "regional": 18
+     },
+     "GHA": {
+      "score": 72.0197,
+      "global": 49,
+      "regional": 2
+     },
+     "MLI": {
+      "score": 60.0815,
+      "global": 79,
+      "regional": 13
+     }
+    }
+   },
+   "IC.BRE.IT.OS": {
+    "label": "International Trade",
+    "sen": 55.3066,
+    "ssa_avg": 47.17,
+    "ssa_n": 27,
+    "all_avg": 59.0014,
+    "all_n": 100,
+    "global": 59,
+    "global_n": 100,
+    "regional": 7,
+    "regional_n": 27,
+    "peers": {
+     "CIV": {
+      "score": 40.9639,
+      "global": 90,
+      "regional": 21
+     },
+     "GHA": {
+      "score": 53.4759,
+      "global": 70,
+      "regional": 10
+     },
+     "MLI": {
+      "score": 54.0491,
+      "global": 68,
+      "regional": 9
+     }
+    }
+   },
+   "IC.BRE.TX.OS": {
+    "label": "Taxation",
+    "sen": 54.1667,
+    "ssa_avg": 48.2572,
+    "ssa_n": 27,
+    "all_avg": 53.9653,
+    "all_n": 100,
+    "global": 54,
+    "global_n": 100,
+    "regional": 9,
+    "regional_n": 27,
+    "peers": {
+     "CIV": {
+      "score": 51.9921,
+      "global": 58,
+      "regional": 11
+     },
+     "GHA": {
+      "score": 50.3991,
+      "global": 67,
+      "regional": 15
+     },
+     "MLI": {
+      "score": 54.0837,
+      "global": 55,
+      "regional": 10
+     }
+    }
+   },
+   "IC.BRE.DR.OS": {
+    "label": "Dispute Resolution",
+    "sen": 45.6328,
+    "ssa_avg": 43.278,
+    "ssa_n": 27,
+    "all_avg": 52.6355,
+    "all_n": 100,
+    "global": 66,
+    "global_n": 100,
+    "regional": 8,
+    "regional_n": 27,
+    "peers": {
+     "CIV": {
+      "score": 50.3522,
+      "global": 58,
+      "regional": 5
+     },
+     "GHA": {
+      "score": 47.8916,
+      "global": 62,
+      "regional": 6
+     },
+     "MLI": {
+      "score": 37.2892,
+      "global": 87,
+      "regional": 21
+     }
+    }
+   },
+   "IC.BRE.MC.OS": {
+    "label": "Market Competition",
+    "sen": 43.8982,
+    "ssa_avg": 38.7049,
+    "ssa_n": 27,
+    "all_avg": 50.0302,
+    "all_n": 100,
+    "global": 64,
+    "global_n": 100,
+    "regional": 7,
+    "regional_n": 27,
+    "peers": {
+     "CIV": {
+      "score": 43.1906,
+      "global": 65,
+      "regional": 8
+     },
+     "GHA": {
+      "score": 34.3394,
+      "global": 87,
+      "regional": 19
+     },
+     "MLI": {
+      "score": 39.102,
+      "global": 78,
+      "regional": 15
+     }
+    }
+   },
+   "IC.BRE.BI.OS": {
+    "label": "Business Insolvency",
+    "sen": 52.8776,
+    "ssa_avg": 39.8262,
+    "ssa_n": 27,
+    "all_avg": 48.2319,
+    "all_n": 100,
+    "global": 42,
+    "global_n": 100,
+    "regional": 6,
+    "regional_n": 27,
+    "peers": {
+     "CIV": {
+      "score": 50.1918,
+      "global": 49,
+      "regional": 7
+     },
+     "GHA": {
+      "score": 45.9028,
+      "global": 56,
+      "regional": 8
+     },
+     "MLI": {
+      "score": 42.3027,
+      "global": 61,
+      "regional": 11
+     }
+    }
+   },
+   "IC.BRE.IT.P1": {
+    "label": "International Trade, pillar 1: regulations",
+    "sen": 50.2478,
+    "ssa_avg": 50.3415,
+    "ssa_n": 27,
+    "all_avg": 63.4299,
+    "all_n": 100,
+    "global": 79,
+    "global_n": 100,
+    "regional": 14,
+    "regional_n": 27,
+    "peers": {
+     "CIV": {
+      "score": 48.7446,
+      "global": 85,
+      "regional": 17
+     },
+     "GHA": {
+      "score": 56.2013,
+      "global": 67,
+      "regional": 7
+     },
+     "MLI": {
+      "score": 67.7839,
+      "global": 42,
+      "regional": 1
+     }
+    }
+   },
+   "IC.BRE.IT.P2": {
+    "label": "International Trade, pillar 2: public services",
+    "sen": 56.6627,
+    "ssa_avg": 42.6613,
+    "ssa_n": 27,
+    "all_avg": 53.9611,
+    "all_n": 100,
+    "global": 45,
+    "global_n": 100,
+    "regional": 5,
+    "regional_n": 27,
+    "peers": {
+     "CIV": {
+      "score": 50.3968,
+      "global": 57,
+      "regional": 10
+     },
+     "GHA": {
+      "score": 64.6825,
+      "global": 34,
+      "regional": 4
+     },
+     "MLI": {
+      "score": 37.9881,
+      "global": 83,
+      "regional": 18
+     }
+    }
+   },
+   "IC.BRE.IT.P3": {
+    "label": "International Trade, pillar 3: efficiency of importing and exporting",
+    "sen": 59.0093,
+    "ssa_avg": 48.5072,
+    "ssa_n": 27,
+    "all_avg": 59.6131,
+    "all_n": 100,
+    "global": 55,
+    "global_n": 100,
+    "regional": 9,
+    "regional_n": 27,
+    "peers": {
+     "CIV": {
+      "score": 23.7503,
+      "global": 96,
+      "regional": 25
+     },
+     "GHA": {
+      "score": 39.5438,
+      "global": 85,
+      "regional": 22
+     },
+     "MLI": {
+      "score": 56.3752,
+      "global": 59,
+      "regional": 10
+     }
+    }
+   }
+  },
+  "pillar_best": "IC.BRE.P1.RF",
+  "pillar_worst": "IC.BRE.P2.PS",
+  "pillars_above_ssa_avg": [
+   "IC.BRE.P1.RF",
+   "IC.BRE.P2.PS",
+   "IC.BRE.P3.OE"
+  ],
+  "pillar_gap_to_all_avg": {
+   "IC.BRE.P1.RF": 1.1308,
+   "IC.BRE.P2.PS": -9.824,
+   "IC.BRE.P3.OE": -3.1411
+  },
+  "pillar_most_below_all_avg": "IC.BRE.P2.PS",
+  "topic_best": "IC.BRE.LB.OS",
+  "topic_worst": "IC.BRE.BE.OS",
+  "topics_above_ssa_avg": [
+   "IC.BRE.BL.OS",
+   "IC.BRE.US.OS",
+   "IC.BRE.LB.OS",
+   "IC.BRE.FS.OS",
+   "IC.BRE.IT.OS",
+   "IC.BRE.TX.OS",
+   "IC.BRE.DR.OS",
+   "IC.BRE.MC.OS",
+   "IC.BRE.BI.OS"
+  ],
+  "topics_top_quarter_ssa": [
+   "IC.BRE.LB.OS",
+   "IC.BRE.IT.OS",
+   "IC.BRE.MC.OS",
+   "IC.BRE.BI.OS"
+  ],
+  "trade_pillar_best": "IC.BRE.IT.P2",
+  "trade_pillar_worst": "IC.BRE.IT.P1",
+  "trade_topic": "IC.BRE.IT.OS"
+ },
+ "doing_business": {
+  "data_year": 2019,
+  "edition": 2020,
+  "ease": {
+   "n": 190,
+   "n_ssa": 48,
+   "unranked_scored": [
+    "LIE"
+   ],
+   "rerank_mismatches": 0,
+   "ssa_avg_score": 51.8461,
+   "ssa_avg_n": 48,
+   "ssa_best": "MUS",
+   "by_iso": {
+    "SEN": {
+     "rank": 123,
+     "ssa_rank": 16,
+     "score": 59.275,
+     "naive_rank_with_unranked": 124
+    },
+    "CIV": {
+     "rank": 110,
+     "ssa_rank": 11,
+     "score": 60.688,
+     "naive_rank_with_unranked": 111
+    },
+    "GHA": {
+     "rank": 118,
+     "ssa_rank": 13,
+     "score": 59.9602,
+     "naive_rank_with_unranked": 119
+    },
+    "MLI": {
+     "rank": 148,
+     "ssa_rank": 23,
+     "score": 52.9447,
+     "naive_rank_with_unranked": 149
+    },
+    "MUS": {
+     "rank": 13,
+     "ssa_rank": 1,
+     "score": 81.4681,
+     "naive_rank_with_unranked": 13
+    }
+   }
+  },
+  "trading_across_borders": {
+   "n": 190,
+   "n_ssa": 48,
+   "unranked_scored": [
+    "LIE"
+   ],
+   "rerank_mismatches": 0,
+   "ssa_avg_score": 53.5522,
+   "ssa_avg_n": 48,
+   "ssa_best": "SWZ",
+   "by_iso": {
+    "SEN": {
+     "rank": 142,
+     "ssa_rank": 22,
+     "score": 60.8517,
+     "naive_rank_with_unranked": 143
+    },
+    "CIV": {
+     "rank": 163,
+     "ssa_rank": 30,
+     "score": 52.4434,
+     "naive_rank_with_unranked": 164
+    },
+    "GHA": {
+     "rank": 158,
+     "ssa_rank": 28,
+     "score": 54.8393,
+     "naive_rank_with_unranked": 159
+    },
+    "MLI": {
+     "rank": 95,
+     "ssa_rank": 7,
+     "score": 73.2998,
+     "naive_rank_with_unranked": 96
+    },
+    "SWZ": {
+     "rank": 35,
+     "ssa_rank": 1,
+     "score": 92.9167,
+     "naive_rank_with_unranked": 36
+    },
+    "MUS": {
+     "rank": 73,
+     "ssa_rank": 4,
+     "score": 81.0027,
+     "naive_rank_with_unranked": 74
+    }
+   }
+  },
+  "sen_score_by_data_year": {
+   "2015": 49.5587,
+   "2016": 50.2748,
+   "2017": 54.017,
+   "2018": 54.3798,
+   "2019": 59.275
+  },
+  "statement": {
+   "url": "https://www.worldbank.org/en/news/statement/2021/09/16/world-bank-group-to-discontinue-doing-business-report",
+   "quote": "after data irregularities on Doing Business 2018 and 2020 were reported internally in June 2020",
+   "date": "2021-09-16"
+  }
+ }
+}

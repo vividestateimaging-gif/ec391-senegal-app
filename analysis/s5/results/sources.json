@@ -82,7 +82,9 @@
       "cover": 84.1
     },
     "wb_vs_tiva_exports_pct_last": 94.6,
-    "wb_vs_tiva_exports_pct_overlap": 94.8
+    "wb_vs_tiva_exports_pct_overlap": 94.8,
+    "participation_gap_points": 7.3,
+    "participation_gap_eora_minus_tiva": 7.3
   },
   "eora": {
     "year": 2015,
@@ -279,7 +281,9 @@
       "baci_goods": 3099.3,
       "baci_hs71": 356.1,
       "hs71_share_of_goods": 11.5,
-      "eora_below_gold_alone": false
+      "eora_below_gold_alone": false,
+      "top_hs2_chapter": "03",
+      "hs71_is_top_chapter": false
     },
     "CIV": {
       "eora_exports": 6246.6,
@@ -288,7 +292,9 @@
       "baci_goods": 14388.6,
       "baci_hs71": 785.2,
       "hs71_share_of_goods": 5.5,
-      "eora_below_gold_alone": false
+      "eora_below_gold_alone": false,
+      "top_hs2_chapter": "18",
+      "hs71_is_top_chapter": false
     },
     "GHA": {
       "eora_exports": 4484.2,
@@ -297,7 +303,9 @@
       "baci_goods": 15261.4,
       "baci_hs71": 7113.2,
       "hs71_share_of_goods": 46.6,
-      "eora_below_gold_alone": true
+      "eora_below_gold_alone": true,
+      "top_hs2_chapter": "71",
+      "hs71_is_top_chapter": true
     },
     "MLI": {
       "eora_exports": 551.7,
@@ -306,7 +314,9 @@
       "baci_goods": 3600.1,
       "baci_hs71": 3086.6,
       "hs71_share_of_goods": 85.7,
-      "eora_below_gold_alone": true
+      "eora_below_gold_alone": true,
+      "top_hs2_chapter": "71",
+      "hs71_is_top_chapter": true
     }
   },
   "names": {

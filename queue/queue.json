@@ -60,9 +60,9 @@
       "not_before": null,
       "workflow_ref": "WORKFLOW.md section 3, T2.6",
       "done_when": "Rows 5.1-5.4 answered, charts/s5-* pass",
-      "status": "running",
-      "attempts": 1,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Nov 9, 00:46 (attempt 2, resumed from reviews/wave2/T2.6.md, round 2 work in checkpoint 4de9c63). Rows 5.1-5.4 answered with ranks of 80 and of 8. The cut-off run had stopped before write_text.py, not on a failed check. New independent recompute check_numbers.py (36 of 36 pass). Fixed typed words in computed sentences ('participation is similar', 'both export mostly raw gold'). 6 s5 charts changed text only, 10 byte-identical. Two runs identical. Validator 94/94. 3 AI-CHECK candidates in reviews/ai-checks/T2.6.md."
     },
     {
       "id": "T2.2",
@@ -75,9 +75,9 @@
       "not_before": null,
       "workflow_ref": "WORKFLOW.md section 3, T2.2",
       "done_when": "Rows 2.1-2.7 answered, charts/s2-* pass",
-      "status": "running",
-      "attempts": 1,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Nov 9, 00:46 (attempt 2, resumed from reviews/wave2/T2.2.md, round 2 work in checkpoint 4de9c63). Rows 2.1-2.7 answered with global and SSA ranks. Round 2's WGI and CPI charts checked, unchanged. Added B-READY pillars and topics, DB2020 (123 of 190, 16 of 48, discontinuation note), LPI 2018 (141 of 160, 28 of 39), the index rank summary s2-index-ranks, write_text.py and run_all.py. 21 s2 charts, two runs identical. Poverty charts keep pending_clearance G1.6. Validator 94/94. 3 AI-CHECK candidates in reviews/ai-checks/T2.2.md."
     },
     {
       "id": "T2.1",
@@ -90,9 +90,9 @@
       "not_before": null,
       "workflow_ref": "WORKFLOW.md section 3, T2.1",
       "done_when": "Rows 1.1-1.3 answered, charts/s1-* pass",
-      "status": "running",
-      "attempts": 1,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Nov 9, 00:46 (attempt 2, resumed from reviews/wave2/T2.1.md, round 2 work in checkpoint 4de9c63). Rows 1.1-1.3 answered with ranks. Fixed 3 gaps in round 2's human.py (scorecard footnote misstated its own N, an unchecked HDI claim, a typed enrollment footnote). Added the facts table s1-facts-table (17 brief claims, World Bank, WTO and BCEAO only, phrases checked against quotes), write_text.py and run_all.py. 11 s1 charts, two runs identical. Validator 94/94. 4 AI-CHECK candidates in reviews/ai-checks/T2.1.md. G1.10 reading flagged for Gate 2."
     },
     {
       "id": "T2.7",

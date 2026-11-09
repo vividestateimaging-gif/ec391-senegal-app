@@ -1,11 +1,8 @@
-# Queue status (2026-11-08 20:07)
+# Queue status (2026-11-09 00:47)
 
-Done: 3 of 37
+Done: 6 of 37
 
 ## Ready to run
-- T2.6: Global value chains
-- T2.2: Macro, business climate, governance
-- T2.1: Country profile
 - T2.7: FDI
 - T2.8: Trade policy
 - D-ANSD: Download ANSD monthly foreign trade bulletins (BMSCE) 2023-2026

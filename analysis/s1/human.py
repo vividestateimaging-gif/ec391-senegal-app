@@ -147,6 +147,8 @@ def chart_hdi(hdi: pd.DataFrame, row: dict, extra: dict) -> None:
     series.append(series_from_wide(w, UNDP_SSA, "Sub-Saharan Africa (UNDP)", UNDP_SSA_CHART_CODE))
     r = row["rank"]
     y = row["year"]
+    if row["gap"] >= 0:
+        raise ValueError("Senegal's HDI is no longer below the Sub-Saharan aggregate, rewrite the s1-hdi-trend takeaway")
     takeaway = (
         f"Senegal's HDI was {fmt(row['sen'], 3)} in {y}, below the Sub-Saharan average of {fmt(row['ssa'], 3)}. "
         f"It ranks {rank_text(r, 'global')} worldwide and {rank_text(r, 'regional')} in Sub-Saharan Africa "
@@ -280,6 +282,56 @@ def chart_literacy(so: pd.DataFrame, row: dict, extra: dict) -> None:
     })
 
 
+def year_runs(years: list[int]) -> str:
+    """[2016, 2017, 2018, 2021] -> '2016 to 2018 and 2021'."""
+    runs, start, prev = [], None, None
+    for y in sorted(years):
+        if start is None:
+            start = prev = y
+        elif y == prev + 1:
+            prev = y
+        else:
+            runs.append((start, prev))
+            start = prev = y
+    if start is not None:
+        runs.append((start, prev))
+    parts = [f"{a} to {b}" if a != b else f"{a}" for a, b in runs]
+    return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
+
+
+def missing_years(so: pd.DataFrame, code: str, iso: str = FOCUS) -> list[int]:
+    """Years inside an economy's own first-to-last span with no value."""
+    have = wide(so, code).loc[iso].dropna()
+    lo, hi = int(have.index.min()), int(have.index.max())
+    return [y for y in range(lo, hi + 1) if y not in set(int(x) for x in have.index)]
+
+
+def last_gap_edges(so: pd.DataFrame, code: str, iso: str = FOCUS) -> dict | None:
+    """Values just before and just after an economy's latest run of missing years."""
+    gaps = missing_years(so, code, iso)
+    if not gaps:
+        return None
+    end = start = gaps[-1]
+    while start - 1 in gaps:
+        start -= 1
+    s = wide(so, code).loc[iso].dropna()
+    s.index = [int(x) for x in s.index]
+    return {"gap": [start, end], "before_year": start - 1, "before": float(s[start - 1]),
+            "after_year": end + 1, "after": float(s[end + 1])}
+
+
+def gaps_sentence(gaps: dict[str, list[int]]) -> str:
+    """Senegal's missing years for primary and secondary enrollment, as one sentence."""
+    names = dict(LEVELS)
+    prim, sec = gaps["SE.PRM.ENRR"], gaps["SE.SEC.ENRR"]
+    if not prim and not sec:
+        return "Senegal's primary and secondary series have no missing years."
+    if prim == sec:
+        return f"Senegal has no primary or secondary data for {year_runs(prim)}."
+    bits = [f"no {names[c].lower()} data for {year_runs(g)}" for c, g in gaps.items() if g]
+    return "Senegal has " + " and ".join(bits) + "."
+
+
 def chart_enrollment(so: pd.DataFrame, rows: dict) -> None:
     agg = regional_aggregate()["code"]
     names = country_names()
@@ -323,13 +375,14 @@ def chart_enrollment(so: pd.DataFrame, rows: dict) -> None:
                 off.append(f"{names[iso]} {lab.lower()}: no value")
             elif yu != rows[code]["year"]:
                 off.append(f"{names[iso]} {lab.lower()}: {yu}")
+    gaps = {code: missing_years(so, code) for code in ("SE.PRM.ENRR", "SE.SEC.ENRR")}
     note = (
         f"Gross enrollment ratio: pupils at a level, of any age, as a % of the official age group (WDI SE.PRM.ENRR, "
         f"SE.SEC.ENRR, SE.TER.ENRR). It can pass 100 when older or repeating pupils enroll. Each level uses the "
         f"latest year in which both Senegal and the Sub-Saharan aggregate ({agg}) have data. Peers use their latest "
         f"value in the {WINDOW} years up to that year"
         + (", with these exceptions: " + ", ".join(off) if off else "") + ". "
-        f"Senegal has no primary or secondary data for 2016 to 2018."
+        + gaps_sentence(gaps)
     )
     write_chart({
         "id": "s1-enrollment",
@@ -346,9 +399,11 @@ def chart_enrollment(so: pd.DataFrame, rows: dict) -> None:
         "script": SCRIPT,
     })
     rows["_enrollment_years_used"] = years_used
+    rows["_enrollment_gaps"] = gaps
+    rows["_enrollment_gaps_sentence"] = gaps_sentence(gaps)
 
 
-def chart_table(table_rows: list[dict], extra: dict) -> None:
+def chart_table(table_rows: list[dict], extra: dict, undp_le: dict) -> None:
     out = []
     for row in table_rows:
         nd = row["nd"]
@@ -377,15 +432,27 @@ def chart_table(table_rows: list[dict], extra: dict) -> None:
         f"({rank_text(mys['rank'], 'regional')} in Sub-Saharan Africa). Health is the strength, with life "
         f"expectancy {rank_text(le['rank'], 'regional')} in the region."
     )
+    # N differs by row. Describe it from the rows instead of assuming one N per source.
+    undp_n = sorted({r["rank"]["global_n"] for r in table_rows if r["source"].startswith("UNDP")})
+    undp_n_text = (f"{undp_n[0]} economies" if len(undp_n) == 1
+                   else f"{undp_n[0]} to {undp_n[-1]} economies, depending on the indicator")
+    wdi_rows = [r for r in table_rows if r["source"] == "World Bank WDI"]
+    wdi_hi = max(wdi_rows, key=lambda r: r["rank"]["global_n"])
+    wdi_lo = min(wdi_rows, key=lambda r: r["rank"]["global_n"])
+    short = lambda r: r["label"].split(",")[0].lower()  # noqa: E731
     note = (
         "Ranks: 1 = highest value, World Bank economies only, Sub-Saharan Africa = the "
-        f"{len(ssa_isos())} World Bank Sub-Saharan economies in regions.csv. UNDP rows rank the "
-        f"{hdi['rank']['global_n']} economies in the HDR 2025 file. WDI rows compare each economy's latest value in "
-        f"the {WINDOW} years up to the year shown, so their N is smaller. The year shown is the latest year in which "
+        f"{len(ssa_isos())} World Bank Sub-Saharan economies in regions.csv. UNDP rows rank every economy in the "
+        f"HDR 2025 file with a value that year ({undp_n_text}). WDI rows rank every economy with a value in the "
+        f"{WINDOW} years up to the year shown, so N depends on how many economies report: "
+        f"{wdi_hi['rank']['global_n']} for {short(wdi_hi)} but only {wdi_lo['rank']['global_n']} for "
+        f"{short(wdi_lo)}. The year shown is the latest year in which "
         "both Senegal and the regional aggregate have data. Gap = Senegal minus the Sub-Saharan aggregate. "
         f"Income vs HDI: Senegal's GNI per person rank minus its HDI rank is {extra['gni_minus_hdi']} "
         "(a negative number means a worse HDI rank than income rank). UNDP and WDI estimate life expectancy "
-        "separately, so both are shown."
+        f"separately. The table shows WDI's figure. UNDP's {undp_le['year']} figure, used inside the HDI, is "
+        f"{fmt(undp_le['sen'], 1)} years ({rank_text(undp_le['rank'], 'global')} worldwide, "
+        f"{rank_text(undp_le['rank'], 'regional')} in Sub-Saharan Africa)."
     )
     columns = ["Indicator", "Year", "Senegal", "Sub-Saharan Africa", "Senegal minus Sub-Saharan Africa",
                "Senegal's global rank (of N)", "Senegal's Sub-Saharan rank (of N)", "Source"]
@@ -491,11 +558,14 @@ def main() -> None:
                   undp["HDR.gnipc"]]
     table_extra = {"gni_rank": int(gni_rank[FOCUS]), "gni_rank_n": int(len(g)),
                    "gni_minus_hdi": gni_minus_hdi, "peers_gni_minus_hdi": peers_gap}
-    chart_table(table_rows, table_extra)
+    chart_table(table_rows, table_extra, undp["HDR.le"])
 
     write_facts("human", {"undp": undp, "wdi": wdi, "hdi_extra": hdi_extra, "life_extra": le_extra,
                           "table_extra": table_extra, "literacy_extra": lit_extra,
-                          "enrollment_years_used": enroll_rows.get("_enrollment_years_used")})
+                          "enrollment_years_used": enroll_rows.get("_enrollment_years_used"),
+                          "enrollment_gaps": enroll_rows.get("_enrollment_gaps"),
+                          "enrollment_gaps_sentence": enroll_rows.get("_enrollment_gaps_sentence"),
+                          "enrollment_gap_edges": {c: last_gap_edges(so, c) for c in ("SE.PRM.ENRR", "SE.SEC.ENRR")}})
 
     print("human.py: wrote 5 charts and facts/human.json")
     for code, r in {**undp, **wdi}.items():

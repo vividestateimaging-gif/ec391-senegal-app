@@ -324,7 +324,8 @@ def global_and_ssa_rank(values: pd.Series, code: str, ssa: set[str], higher_is_b
 
 
 def rank_text(rk: dict) -> str:
-    return f"{rk['global']} of {rk['global_n']} worldwide and {rk['regional']} of {rk['regional_n']} in Sub-Saharan Africa"
+    """G1.2 wording: 'of N economies' worldwide and 'of M Sub-Saharan economies' regionally (M = 8 in TiVA)."""
+    return f"{rk['global']} of {rk['global_n']} economies worldwide and {rk['regional']} of {rk['regional_n']} Sub-Saharan economies"
 
 
 # ----------------------------------------------------------------------------

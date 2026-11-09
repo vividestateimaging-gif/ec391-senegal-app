@@ -191,3 +191,14 @@
     You've hit your session limit · resets 12:20am (America/New_York)
 - 20:28 usage limit, sleeping 234 min
 - 00:22 round 2 started
+- 00:50 round 2 (orchestrator): inbox empty. Committed the 20:03 round's uncommitted work first as checkpoint 4de9c63 (validator 86/86), as round 1 did.
+  - Recovered T2.6, T2.2 and T2.1 from `running` and re-ran them in parallel as resume passes (section-analyst, T2.6 on Fable, T2.2 and T2.1 on Opus, max effort, attempt 2 of 2). Each prompt listed what was on disk beyond its progress file, because all three had written charts they never logged.
+  - T2.6 done: the cut-off run had stopped before `write_text.py`, not on a failed check. Re-running produced `takeaways.md` with byte-identical charts. New independent recompute `check_numbers.py` (36 of 36 pass). Two computed sentences carried typed words that the data don't support ("participation is similar", "both export mostly raw gold"), now derived. 6 s5 charts changed text only.
+  - T2.2 done: round 2's WGI and CPI charts checked and left unchanged. Added B-READY pillars and topics, DB2020 (123 of 190), LPI 2018 (141 of 160), the index rank summary `s2-index-ranks`, `write_text.py` and `run_all.py`. 21 s2 charts.
+  - T2.1 done: fixed 3 gaps in round 2's `human.py` (a footnote that misstated its own N, an unchecked HDI claim, a typed enrollment footnote). Added the facts table `s1-facts-table`, `write_text.py` and `run_all.py`. 11 s1 charts.
+  - Validator 94/94 after the agents finished. Every change sat inside the agents' own files (git status checked against the pre-launch snapshot). Each agent ran its section twice and got identical files.
+  - Orchestrator spot check, recomputed straight from `data/clean/`: income per person 2025 vs 1960 +37.47% (low 1994, back above 1960 in 2010), CPI 2025 score 46 (65 of 182, 6 of 48, SSA mean 32.1), TiVA 2022 foreign content 27.0% (USD 1,780M of 6,593M, 42 of 80, 1 of 8, participation 45.5%). All match the takeaways.
+  - Orchestrator flags for Gate 2, listed in `queue/NEEDS-YOU.md`: section 2's "top quarter" rule counts 7 of 27 as top quarter ((rank-1)/(N-1)), so its "9 of 12" would be 7 of 12 under rank/N. The facts table adds "elected in 2024" and election rules, past G1.10's "president and nothing more". Minor: T2.6's progress file gives its finish as "about 01:05", but it finished about 00:38.
+  - New fix tasks: none. 10 new AI-CHECK candidates (4 in T2.1, 3 in T2.2, 3 in T2.6) and the agents' data requests (gvc manifest rows, poverty survey names, optional land area, census, BEC table) wait for the Gate 2 sheet.
+  - Permission denials: none reported by the agents or hit by the orchestrator. Prompt-log hook: all three subagent prompts logged at 00:27, no hook errors.
+  - Next round: batch C, T2.7 FDI, T2.8 trade policy and D-ANSD.

@@ -143,6 +143,7 @@ def main() -> None:
     wb_cov_t_l = float(wt_l["gross_exports"]) / wdi_l * 100.0
     wb_vs_tiva_l = float(wt_l["gross_exports"]) / float(t_l["gross_exports"]) * 100.0
     wb_vs_tiva_ov = float(wt_ov["gross_exports"]) / float(t_ov["gross_exports"]) * 100.0
+    part_gap = float(e_ov["participation"]) - float(t_ov["participation"])  # Eora minus TiVA in the overlap year, in points
 
     cols = ["Source (method)", "Input-output table", "Year", "Backward or pure backward, % of exports", "Forward or pure forward, % of exports",
             "Total participation or GVC-related trade, % of exports", "Forwardness (-1 to 1)", "Verdict", "Source exports as % of WDI exports"]
@@ -175,7 +176,7 @@ def main() -> None:
             f"Per G1.2 the OECD-based readings are the main ones and Senegal is never called upstream from Eora alone."
         ),
         "takeaway": (
-            f"Total participation is similar across sources (about {r1(t_ov['participation'])}% in TiVA and {r1(e_ov['participation'])}% in Eora for {overlap}), but the split flips: "
+            f"Total participation differs by {r1(abs(part_gap))} points across sources ({r1(t_ov['participation'])}% in TiVA, {r1(e_ov['participation'])}% in Eora, {overlap}), but the split flips: "
             f"the OECD-based readings put backward above forward ({r1(t_ov['backward_share'])}% vs {r1(t_ov['forward_share'])}%, forwardness {r2(wt_ov['forwardness'])}), so Senegal leans downstream, "
             f"while the Eora-based readings put forward above backward ({r1(e_ov['backward_share'])}% vs {r1(e_ov['forward_share'])}%, forwardness {r2(we_ov['forwardness'])}), which would say upstream. "
             f"Eora covers only {r1(cover(EORA, FOCUS, overlap))}% of Senegal's WDI exports against {r1(cover(TIVA, FOCUS, overlap))}% for TiVA, so we trust the OECD reading (G1.2)."
@@ -209,6 +210,7 @@ def main() -> None:
     bb = baci[(baci["year"] == overlap) & (~baci["is_world_total"]) & baci["exporter_iso3"].isin(four)]
     goods = bb.groupby("exporter_iso3")["export_value_kusd"].sum() / 1000.0
     gold = bb[bb["hs2"] == "71"].groupby("exporter_iso3")["export_value_kusd"].sum() / 1000.0
+    by_chapter = bb.groupby(["exporter_iso3", "hs2"])["export_value_kusd"].sum()
     gap_rows, gap_res = [], {}
     for c in four:
         e_x = float(cy_row(eora, c, overlap)["gross_exports"])
@@ -217,12 +219,22 @@ def main() -> None:
         g_gold = float(gold.get(c, 0.0))
         gold_share = g_gold / g_tot * 100.0 if g_tot else None
         below_gold = bool(e_x < g_gold)
+        top_chapter = str(by_chapter.loc[c].idxmax()) if c in by_chapter.index.get_level_values(0) else None
         gap_rows.append([names[c], c, overlap, r0_(e_x), r0_(w_x), r1(e_x / w_x * 100.0), r0_(g_tot), r0_(g_gold), r1(gold_share), "yes" if below_gold else "no"])
         gap_res[c] = {"eora_exports": r1(e_x), "wdi_exports": r1(w_x), "eora_pct_wdi": r1(e_x / w_x * 100.0), "baci_goods": r1(g_tot), "baci_hs71": r1(g_gold),
-                      "hs71_share_of_goods": r1(gold_share), "eora_below_gold_alone": below_gold}
+                      "hs71_share_of_goods": r1(gold_share), "eora_below_gold_alone": below_gold,
+                      "top_hs2_chapter": top_chapter, "hs71_is_top_chapter": top_chapter == "71"}
     gha_r, mli_r = gap_res["GHA"], gap_res["MLI"]
-    gold_txt = (f"HS 71 gold was {r1(gha_r['hs71_share_of_goods'])}% of Ghana's and {r1(mli_r['hs71_share_of_goods'])}% of Mali's goods exports in {overlap} in BACI "
-                f"(s5-eora-gap-check)")
+    gold_txt = (f"HS 71 gold was {r1(gha_r['hs71_share_of_goods'])}% of Ghana's and {r1(mli_r['hs71_share_of_goods'])}% of Mali's goods exports in {overlap} in BACI, "
+                f"see s5-eora-gap-check")
+
+    def gold_weight(name: str, r: dict) -> str:
+        """How big gold is in a country's exports, from the BACI shares. 'Most' only above half, never assumed."""
+        if r["hs71_share_of_goods"] is not None and r["hs71_share_of_goods"] > 50.0:
+            return f"most of {name}'s goods exports"
+        if r["hs71_is_top_chapter"]:
+            return f"{name}'s largest export chapter"
+        return f"a large part of {name}'s exports"
 
     write_chart({
         "id": "s5-eora-peers",
@@ -239,7 +251,7 @@ def main() -> None:
             f"{EORA_WARNING} Participation = (FVA + DVX) / gross exports, where Eora's gross exports equal DVA + FVA by definition. "
             f"Rank on participation in {ey1} among the {e_n} Eora economies with data (1 = highest): Senegal {e_ranks[FOCUS]['global']}, {names['CIV']} {e_ranks['CIV']['global']}, "
             f"Ghana {e_ranks['GHA']['global']}, Mali {e_ranks['MLI']['global']}. Among {e_n_ssa} Sub-Saharan economies: Senegal {e_ranks[FOCUS]['regional']}, {names['CIV']} {e_ranks['CIV']['regional']}, "
-            f"Ghana {e_ranks['GHA']['regional']}, Mali {e_ranks['MLI']['regional']}. Eora excludes Benin, Burkina Faso and Guinea for data quality (blank here)."
+            f"Ghana {e_ranks['GHA']['regional']}, Mali {e_ranks['MLI']['regional']}. Eora's own exclusion list drops Benin, Burkina Faso and Guinea for data quality, so they could not be added as peers here."
         ),
         "takeaway": (
             f"In Eora's data {names[e_order[0]]} shows the highest participation of the four in {ey1} ({r1(e_last.loc[e_order[0], 'participation'])}%), then "
@@ -271,8 +283,10 @@ def main() -> None:
         ),
         "takeaway": (
             f"Ghana and Mali, which TiVA does not cover, look upstream in Eora: Ghana {r1(gha['forward_share'])}% forward vs {r1(gha['backward_share'])}% backward, "
-            f"Mali {r1(mli['forward_share'])}% vs {r1(mli['backward_share'])}%. Both export mostly raw gold that other countries refine and re-export ({gold_txt}), "
-            f"and both show little foreign content in their own exports. Eora also puts Senegal at {r1(e_last.loc[FOCUS, 'forward_share'])}% forward vs {r1(e_last.loc[FOCUS, 'backward_share'])}% backward, "
+            f"Mali {r1(mli['forward_share'])}% vs {r1(mli['backward_share'])}%. Raw gold is {gold_weight('Ghana', gha_r)} and {gold_weight('Mali', mli_r)} ({gold_txt}), "
+            f"which fits a forward position: other countries refine and re-export it. Both show little foreign content in their own exports "
+            f"(backward rank {e_ranks_b['GHA']['global']} and {e_ranks_b['MLI']['global']} of {e_n}, 1 = highest). "
+            f"Eora also puts Senegal at {r1(e_last.loc[FOCUS, 'forward_share'])}% forward vs {r1(e_last.loc[FOCUS, 'backward_share'])}% backward, "
             f"the reading TiVA contradicts."
         ),
         "rubric_rows": ["5.2"],
@@ -373,6 +387,7 @@ def main() -> None:
             "wb_eora_overlap": {"pure_backward": r1(we_ov["pure_backward_share"]), "pure_forward": r1(we_ov["pure_forward_share"]), "gvc_share": r1(we_ov["gvc_share"]), "forwardness": r2(we_ov["forwardness"]), "cover": r1(wb_cov_e_ov)},
             "wb_oecd_last": {"year": wy1, "pure_backward": r1(wt_l["pure_backward_share"]), "pure_forward": r1(wt_l["pure_forward_share"]), "gvc_share": r1(wt_l["gvc_share"]), "two_sided": r1(wt_l["two_sided_share"]), "forwardness": r2(wt_l["forwardness"]), "cover": r1(wb_cov_t_l)},
             "wb_vs_tiva_exports_pct_last": r1(wb_vs_tiva_l), "wb_vs_tiva_exports_pct_overlap": r1(wb_vs_tiva_ov),
+            "participation_gap_points": r1(abs(part_gap)), "participation_gap_eora_minus_tiva": r1(part_gap),
         },
         "eora": {
             "year": ey1, "first_year": ey0, "n_econ": e_n, "n_ssa": e_n_ssa,
