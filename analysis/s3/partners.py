@@ -89,6 +89,34 @@ def main() -> dict:
     top_x_total_share = float(sum(r["share_latest"] for r in top_x))
     top_m_total_share = float(sum(r["share_latest"] for r in top_m))
 
+    # ---- which partner accounts for the largest piece of the BACI-minus-Comtrade import gap (computed, not assumed;
+    # round 2 fix: the first version simply asserted China)
+    pname = dict(zip(p["partner_iso3"], p["partner_name"]))
+    ct_m_name = dict(zip(bp_m["partner_iso3"], bp_m["partner"]))
+    baci_m_ct_year = p[p["year"] == ct_year].groupby("partner_iso3")["imports_kusd"].sum() * 1e3  # USD, the report's year
+    gap_usd = {iso: float(baci_m_ct_year[iso]) - float(v) for iso, v in ct_m_val.items() if iso in baci_m_ct_year.index}
+    import_gap = None
+    if gap_usd:
+        total_gap_usd = float(baci_m_ct_year.sum()) - float(sum(ct_m_val.values()))
+        order = sorted(gap_usd, key=gap_usd.get, reverse=True)
+        g1 = order[0]
+        import_gap = {"year": ct_year, "largest_partner_iso3": g1, "largest_partner_name": pname.get(g1, ct_m_name.get(g1, g1)),
+                      "largest_partner_gap_bn": gap_usd[g1] / BN, "total_gap_bn": total_gap_usd / BN,
+                      "largest_partner_share_of_gap_pct": gap_usd[g1] / total_gap_usd * 100 if total_gap_usd else None,
+                      "second_partner_iso3": order[1] if len(order) > 1 else None,
+                      "second_partner_gap_bn": gap_usd[order[1]] / BN if len(order) > 1 else None,
+                      "n_partners_compared": len(gap_usd)}
+    # ---- does Senegal's own report rank its import sources the way BACI does? (checked, not assumed)
+    ct_rankable = {k: v for k, v in ct_m_share.items() if k in pname}  # drops 'Areas, nes' style codes BACI does not carry
+    ct_top5 = sorted(ct_rankable, key=ct_rankable.get, reverse=True)[:5]
+    baci_top5 = [r["iso3"] for r in top_m[:5]]
+    ranking_cmp = {"comtrade_top5_import_sources": ct_top5,
+                   "comtrade_top5_import_names": [pname.get(i, ct_m_name.get(i, i)) for i in ct_top5],
+                   "baci_top5_import_sources": baci_top5,
+                   "same_top1": bool(ct_top5 and baci_top5 and ct_top5[0] == baci_top5[0]),
+                   "same_top5_set": set(ct_top5) == set(baci_top5),
+                   "same_top5_order": ct_top5 == baci_top5}
+
     # ---- partner shares over time for the top destinations
     track = [r["iso3"] for r in top_x[:TRACK_N]]
     years = sorted(p["year"].unique().tolist())
@@ -242,6 +270,8 @@ def main() -> dict:
         "top_exports": top_x, "top_imports": top_m,
         "top10_export_share": top_x_total_share, "top10_import_share": top_m_total_share,
         "bunkers_share_comtrade_exports": bunkers_share,
+        "import_gap_vs_comtrade": import_gap,
+        "comtrade_vs_baci_import_ranking": ranking_cmp,
         "top_destination_years": {i: int(n) for i, n in top_dest_years.items()},
         "tracked_partner_change_points": changes,
         "partner_top_products": partner_products,
@@ -302,8 +332,12 @@ def main() -> dict:
     china_txt = ""
     if china and china["share_comtrade"] is not None:
         china_txt = (f" China is {c.fmt(china['share_latest'])}% of imports in BACI but {c.fmt(china['share_comtrade'])}% in Senegal's own "
-                     f"report ({c.fmt(china['value_bn'], 2)} vs {c.fmt(china['value_comtrade_bn'], 2)} billion USD), the single largest "
-                     "piece of the BACI vs official gap.")
+                     f"report ({c.fmt(china['value_bn'], 2)} vs {c.fmt(china['value_comtrade_bn'], 2)} billion USD).")
+    if import_gap:
+        china_txt += (f" The largest single piece of the gap between BACI and Senegal's own {ct_year} import report is "
+                      f"{import_gap['largest_partner_name']}: {c.fmt(import_gap['largest_partner_gap_bn'], 2)} of the "
+                      f"{c.fmt(import_gap['total_gap_bn'], 2)} billion USD total, or "
+                      f"{c.fmt(import_gap['largest_partner_share_of_gap_pct'], 0)}%.")
     c.write_chart({
         "id": "s3-import-partners",
         "title": f"Where Senegal's imports come from: top {TOP_N} sources in {latest}, share of goods imports",

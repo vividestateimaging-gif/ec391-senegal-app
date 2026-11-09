@@ -15,9 +15,9 @@
       "not_before": null,
       "workflow_ref": "WORKFLOW.md section 3, T2.5",
       "done_when": "Rows 4.1-4.4 answered in analysis/s4/takeaways.md, charts/s4-* pass the validator",
-      "status": "running",
-      "attempts": 1,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Nov 8, 20:02 (attempt 2, resumed from reviews/wave2/T2.5.md per inbox/processed/resume-batch-a.md, round 1 work in fbb0707). Verification pass: rows 4.1-4.4 answered, 4.5 no data. One wording fix in write_text.py (row 4.1 now names its rank year), new read-only checker verify_outputs.py, charts byte-identical. Validator 46/46. 5 AI-CHECK candidates in reviews/ai-checks/T2.5.md."
     },
     {
       "id": "T2.4",
@@ -30,9 +30,9 @@
       "not_before": null,
       "workflow_ref": "WORKFLOW.md section 3, T2.4",
       "done_when": "Row 3.7 answered, every coefficient has a plain-English line, charts/gravity-* pass",
-      "status": "running",
-      "attempts": 1,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Nov 8, 20:02 (attempt 2, resumed from reviews/wave2/T2.4.md per inbox/processed/resume-batch-a.md, round 1 work in fbb0707). Row 3.7 and X1 answered, every coefficient has a plain-English line. Takeaways checked number by number against the final results, 3 small wording slips fixed. gravity.py now records the largest dropped partners. Charts byte-identical. Found that T1.2's 17 partners without coordinates wrongly included HKG, ISR and MAC (true gap 14 partners, 0.15% of trade), which G1.8's wording repeats. Flagged for Gate 2. Validator 46/46. 7 AI-CHECK candidates."
     },
     {
       "id": "T2.3",
@@ -45,9 +45,9 @@
       "not_before": null,
       "workflow_ref": "WORKFLOW.md section 3, T2.3",
       "done_when": "Rows 3.1-3.6 answered, charts/s3-* pass",
-      "status": "running",
-      "attempts": 1,
-      "notes": ""
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Nov 8, 20:02 (attempt 2, resumed from reviews/wave2/T2.3.md per inbox/processed/resume-batch-a.md, round 1 work in fbb0707). Rows 3.1-3.6 answered with ranks. Round 1's text was stale, so run_all.py was re-run end to end. 7 gaps fixed (unverified or false claims now computed, Mali 2003 cotton caveat, ECOWAS exit date sourced to BCEAO with a G1.9 pending note). 4 s3 charts changed. Validator 46/46. 11 AI-CHECK candidates."
     },
     {
       "id": "T2.6",

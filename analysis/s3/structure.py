@@ -113,15 +113,54 @@ def main() -> dict:
     top_ex_share_latest = float(sum(r[4 + len(snap) - 1] for r in top_ex))
     top_im_share_latest = float(sum(r[4 + len(snap) - 1] for r in top_im))
 
+    # ---- the single largest HS4 heading in each snapshot year, over ALL headings that year
+    # (round 2 fix: the text had taken the max 2003 share among the latest year's top 10, which is not the same thing)
+    def leading_heading(df: pd.DataFrame, year: int) -> list:
+        by4 = df[df["year"] == year].groupby(["hs4", "hs2"], as_index=False)["value_kusd"].sum()
+        by4["share"] = by4["value_kusd"] / by4["value_kusd"].sum() * 100
+        r = by4.nlargest(1, "value_kusd").iloc[0]
+        chap = pg.loc[pg["hs2"] == r["hs2"]]
+        sub = chap["sub_group"].iloc[0] if not chap.empty else "Unclassified"
+        return [str(r["hs4"]), hs4_label(str(r["hs4"]), sub), round(float(r["share"]), 2)]
+
+    leading_ex = {str(y): leading_heading(ex, y) for y in snap}
+    leading_im = {str(y): leading_heading(im, y) for y in snap}
+
     # ---- commodity vs manufactures for SEN and peers (world HS2 file, exports only)
     w = pd.read_parquet(c.CLEAN / "trade_world_hs2.parquet")
     isos = c.peer_isos()
     w = w[(w["exporter_iso3"].isin(isos)) & (~w["is_world_total"]) & (w["year"] >= c.START_YEAR)]
-    w = w.merge(pg[["hs2", "commodity_or_manufacture", "broad_group"]], on="hs2", how="left")
+    w = w.merge(pg[["hs2", "hs2_name", "sub_group", "commodity_or_manufacture", "broad_group"]], on="hs2", how="left")
     w["commodity_or_manufacture"] = w["commodity_or_manufacture"].fillna("Manufactures")
+    w["sub_group"] = w["sub_group"].fillna("Unclassified chapter")
+    w["hs2_name"] = w["hs2_name"].fillna("Unclassified chapter").astype(str).str.split(";").str[0].str.strip()
     wm = w.groupby(["exporter_iso3", "year", "commodity_or_manufacture"], as_index=False)["export_value_kusd"].sum()
     wm["share"] = wm["export_value_kusd"] / wm.groupby(["exporter_iso3", "year"])["export_value_kusd"].transform("sum") * 100
     manuf = wm[wm["commodity_or_manufacture"] == "Manufactures"]
+
+    # Which single chapter drives each economy's 'manufactures' share in the first snapshot year? The whole-chapter rule
+    # counts HS 52 (cotton, raw fibre included) as a manufacture, so a cotton exporter with little else recorded looks
+    # manufacturing-heavy. Flag any economy where one 'manufactures' chapter is at least ARTEFACT_SHARE percent of its
+    # exports that year, and record its gold (HS 71) share by snapshot year so the note can say how much gold BACI carries.
+    ARTEFACT_SHARE = 50.0
+    manuf_top_chapter_first = {}
+    for iso in isos:
+        wi = w[(w["exporter_iso3"] == iso) & (w["year"] == snap[0])]
+        tot_i = float(wi["export_value_kusd"].sum())
+        wim = wi[wi["commodity_or_manufacture"] == "Manufactures"]
+        if tot_i <= 0 or wim.empty:
+            continue
+        g = wim.groupby(["hs2", "hs2_name", "sub_group"])["export_value_kusd"].sum().sort_values(ascending=False)
+        hs2_top, hs2_name_top, sub_top = g.index[0]
+        gold = {}
+        for y in snap:
+            wy = w[(w["exporter_iso3"] == iso) & (w["year"] == y)]
+            tot_y = float(wy["export_value_kusd"].sum())
+            gold[str(y)] = float(wy.loc[wy["hs2"] == "71", "export_value_kusd"].sum()) / tot_y * 100 if tot_y > 0 else None
+        manuf_top_chapter_first[iso] = {"year": int(snap[0]), "hs2": str(hs2_top), "hs2_name": str(hs2_name_top),
+                                        "sub_group": str(sub_top), "share_of_exports": float(g.iloc[0]) / tot_i * 100,
+                                        "total_exports_bn": tot_i * 1e3 / BN, "gold_hs71_share_by_year": gold}
+    artefact_isos = [iso for iso, d in manuf_top_chapter_first.items() if d["share_of_exports"] >= ARTEFACT_SHARE]
     # consistency: SEN share from the world file equals SEN share from the HS6 file
     sen_world = manuf[(manuf["exporter_iso3"] == c.FOCUS)].set_index("year")["share"]
     sen_hs6 = ex_cm[ex_cm["commodity_or_manufacture"] == "Manufactures"].set_index("year")["share"]
@@ -222,7 +261,10 @@ def main() -> dict:
                                      ex_sub[ex_sub["year"] == latest].nlargest(8, "share").iterrows()},
         "top_exports": top_ex, "top_imports": top_im,
         "top10_export_share_latest": top_ex_share_latest, "top10_import_share_latest": top_im_share_latest,
+        "leading_export_heading": leading_ex, "leading_import_heading": leading_im,
         "manufactures_share_exports": manuf_facts,
+        "manufactures_top_chapter_first_year": manuf_top_chapter_first,
+        "manufactures_artefact_isos": artefact_isos,
         "manuf_consistency_max_gap_points": consistency,
         "comtrade_export_shares_broad": {str(y): {r["broad_group"]: float(r["share"]) for _, r in ct_bg[ct_bg["year"] == y].iterrows()} for y in ct_years},
         "comtrade_export_total_bn": {str(y): float(ct_total[y]) / BN for y in ct_years},
@@ -306,7 +348,11 @@ def main() -> dict:
         "sources": [src_baci, src_wits],
         "note": base_note + ("Product rows are HS 2002 four-digit headings. Labels are HS4 names where a clean lookup exists "
                              "(the fuel headings now, data/clean/hs_names.csv once added), otherwise the sub-group from "
-                             "config/product_groups.csv."),
+                             "config/product_groups.csv. The earlier-year columns show these same headings' shares then. "
+                             f"The single largest heading of all in {first_y} was HS {leading_ex[first_y][0]} "
+                             f"({leading_ex[first_y][1]}) at {c.fmt(leading_ex[first_y][2])}% of exports"
+                             + (f", and in {snap[1]} HS {leading_ex[str(snap[1])][0]} ({leading_ex[str(snap[1])][1]}) at "
+                                f"{c.fmt(leading_ex[str(snap[1])][2])}%" if len(snap) > 2 else "") + "."),
         "takeaway": (f"The top {TOP_N} HS4 headings made up {c.fmt(top_ex_share_latest)}% of goods exports in {latest}. "
                      f"The largest, HS {top_ex[0][0]} ({top_ex[0][1]}), was {c.fmt(top_ex[0][-1])}% of exports in {latest} against "
                      f"{c.fmt(top_ex[0][4])}% in {snap[0]}. HS {top_ex[1][0]} ({top_ex[1][1]}) was second at {c.fmt(top_ex[1][-1])}% "
@@ -382,11 +428,25 @@ def main() -> dict:
                  "'Manufactured goods (SITC 5 to 8 less 667 and 68)' approximated at the HS2 chapter level "
                  "(config/product_groups.csv, commodity_or_manufacture). The rest are primary commodities: food, fish, "
                  "agricultural raw materials, fuels, ores, gold. Whole chapters are assigned, so cement (a manufacture in SITC) "
-                 "counts as a commodity and raw cotton as a manufacture. Exports only, BACI."),
+                 "counts as a commodity and raw cotton as a manufacture. Exports only, BACI."
+                 + "".join(
+                     f" {cnames.get(i, i)}'s {first_y} value is an artefact of this rule: HS {d['hs2']} ({d['hs2_name'].lower()}, "
+                     f"sub-group '{d['sub_group']}') was {c.fmt(d['share_of_exports'])}% of its {c.fmt(d['total_exports_bn'], 2)} billion "
+                     f"USD of recorded BACI exports that year and is counted as a manufacture, while HS 71 (gold) was "
+                     f"{c.fmt(d['gold_hs71_share_by_year'][first_y])}% of its recorded exports in {first_y} against "
+                     f"{c.fmt(d['gold_hs71_share_by_year'][last_y])}% in {last_y}, so its early BACI exports are small and cotton-heavy."
+                     for i, d in manuf_top_chapter_first.items() if i in artefact_isos)),
         "takeaway": (f"Senegal's manufactures share of goods exports went from {c.fmt(mf[c.FOCUS].get(first_y))}% in {first_y} to "
                      f"{c.fmt(mf[c.FOCUS].get(last_y))}% in {last_y}. " + " ".join(
                          f"{cnames.get(i, i)}: {c.fmt(mf[i].get(first_y))}% to {c.fmt(mf[i].get(last_y))}%." for i in isos[1:])
-                     + " Senegal remains more manufacturing-heavy than its peers but is drifting toward commodities."),
+                     + "".join(f" {cnames.get(i, i)}'s {first_y} figure is HS {manuf_top_chapter_first[i]['hs2']} "
+                               f"({manuf_top_chapter_first[i]['hs2_name'].lower()}) counted as a manufacture, see the note."
+                               for i in artefact_isos)
+                     + (" Senegal remains more manufacturing-heavy than its peers"
+                        if all(mf[c.FOCUS].get(last_y, 0) > mf[i].get(last_y, 0) for i in isos[1:]) else
+                        " Senegal is not the most manufacturing-heavy of the four")
+                     + (" but is drifting toward commodities." if mf[c.FOCUS].get(last_y, 0) < mf[c.FOCUS].get(first_y, 0)
+                        else " and its manufactures share has risen.")),
         "rubric_rows": ["3.6"],
         "script": SCRIPT,
     })

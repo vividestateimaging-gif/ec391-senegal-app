@@ -342,6 +342,40 @@
  ],
  "top10_export_share_latest": 67.04,
  "top10_import_share_latest": 40.31,
+ "leading_export_heading": {
+  "2003": [
+   "2809",
+   "Inorganic and organic chemicals",
+   11.01
+  ],
+  "2013": [
+   "7108",
+   "Precious stones and metals (mostly gold)",
+   15.2
+  ],
+  "2024": [
+   "2710",
+   "Petroleum oils and oils obtained from bituminous minerals, other than crude",
+   17.22
+  ]
+ },
+ "leading_import_heading": {
+  "2003": [
+   "2709",
+   "Petroleum oils and oils obtained from bituminous minerals, crude",
+   10.26
+  ],
+  "2013": [
+   "2710",
+   "Petroleum oils and oils obtained from bituminous minerals, other than crude",
+   14.79
+  ],
+  "2024": [
+   "2710",
+   "Petroleum oils and oils obtained from bituminous minerals, other than crude",
+   18.41
+  ]
+ },
  "manufactures_share_exports": {
   "SEN": {
    "2003": 40.6354,
@@ -364,6 +398,63 @@
    "2024": 19.3182
   }
  },
+ "manufactures_top_chapter_first_year": {
+  "SEN": {
+   "year": 2003,
+   "hs2": "28",
+   "hs2_name": "Inorganic chemicals",
+   "sub_group": "Inorganic and organic chemicals",
+   "share_of_exports": 11.1854,
+   "total_exports_bn": 1.1228,
+   "gold_hs71_share_by_year": {
+    "2003": 0.1074,
+    "2013": 16.2054,
+    "2024": 12.0976
+   }
+  },
+  "CIV": {
+   "year": 2003,
+   "hs2": "44",
+   "hs2_name": "Wood and articles of wood",
+   "sub_group": "Wood, pulp, paper and printing",
+   "share_of_exports": 5.8925,
+   "total_exports_bn": 6.3844,
+   "gold_hs71_share_by_year": {
+    "2003": 0.3399,
+    "2013": 3.7757,
+    "2024": 22.6182
+   }
+  },
+  "GHA": {
+   "year": 2003,
+   "hs2": "44",
+   "hs2_name": "Wood and articles of wood",
+   "sub_group": "Wood, pulp, paper and printing",
+   "share_of_exports": 11.8956,
+   "total_exports_bn": 1.8304,
+   "gold_hs71_share_by_year": {
+    "2003": 7.7121,
+    "2013": 44.0607,
+    "2024": 37.0899
+   }
+  },
+  "MLI": {
+   "year": 2003,
+   "hs2": "52",
+   "hs2_name": "Cotton",
+   "sub_group": "Textiles and clothing",
+   "share_of_exports": 84.0824,
+   "total_exports_bn": 0.1991,
+   "gold_hs71_share_by_year": {
+    "2003": 0.7117,
+    "2013": 81.0355,
+    "2024": 55.798
+   }
+  }
+ },
+ "manufactures_artefact_isos": [
+  "MLI"
+ ],
  "manuf_consistency_max_gap_points": 0.0,
  "comtrade_export_shares_broad": {
   "2024": {

@@ -189,6 +189,43 @@
  "top10_export_share": 73.2616,
  "top10_import_share": 59.9124,
  "bunkers_share_comtrade_exports": 5.6553,
+ "import_gap_vs_comtrade": {
+  "year": 2024,
+  "largest_partner_iso3": "CHN",
+  "largest_partner_name": "China",
+  "largest_partner_gap_bn": 1.1646,
+  "total_gap_bn": 2.7766,
+  "largest_partner_share_of_gap_pct": 41.9445,
+  "second_partner_iso3": "IND",
+  "second_partner_gap_bn": 0.1675,
+  "n_partners_compared": 162
+ },
+ "comtrade_vs_baci_import_ranking": {
+  "comtrade_top5_import_sources": [
+   "CHN",
+   "FRA",
+   "RUS",
+   "ARE",
+   "BEL"
+  ],
+  "comtrade_top5_import_names": [
+   "China",
+   "France",
+   "Russian Federation",
+   "United Arab Emirates",
+   "Belgium"
+  ],
+  "baci_top5_import_sources": [
+   "CHN",
+   "FRA",
+   "RUS",
+   "IND",
+   "BEL"
+  ],
+  "same_top1": true,
+  "same_top5_set": false,
+  "same_top5_order": false
+ },
  "top_destination_years": {
   "MLI": 20,
   "FRA": 1,

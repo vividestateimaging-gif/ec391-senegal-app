@@ -48,6 +48,20 @@ def main() -> None:
     print("\nHS names in trade_sen_fuels_hs27.csv:")
     print(f[["hs_code", "hs_name"]].drop_duplicates().to_string())
 
+    # Round 2: why does Mali's manufactures share read 95% in 2003 (s3-commodity-shift)?
+    # Whole HS2 chapters are classed as commodity or manufacture, so raw cotton (HS 52) counts as a manufacture.
+    w = pd.read_parquet(c.CLEAN / "trade_world_hs2.parquet")
+    w["hs2"] = w["hs2"].astype(str).str.zfill(2)
+    w = w.merge(c.product_groups()[["hs2", "sub_group", "commodity_or_manufacture"]], on="hs2", how="left")
+    for iso in ["MLI", "SEN"]:
+        for yr in [c.START_YEAR, 2013, latest]:
+            x = w[(w["exporter_iso3"] == iso) & (w["year"] == yr)]
+            tot = x["export_value_kusd"].sum()
+            top = (x.groupby(["hs2", "sub_group", "commodity_or_manufacture"])["export_value_kusd"].sum()
+                   .sort_values(ascending=False).head(4) / tot * 100)
+            print(f"\n{iso} {yr} top HS2 chapters, % of exports (total {tot / 1e6:.2f} bn USD):")
+            print(top.round(1).to_string())
+
     # Mali's top export partner in BACI (peer check)
     bl = pd.read_parquet(c.CLEAN / "trade_bilateral_totals.parquet")
     m = bl[(bl["exporter_iso3"] == "MLI") & (bl["year"].isin([latest - 1, latest]))]

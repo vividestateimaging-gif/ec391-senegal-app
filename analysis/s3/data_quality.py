@@ -88,8 +88,9 @@ def main() -> dict:
                  f"(median {c.fmt(facts['imports_gap_bop_median'])}%), and exports ranged from {c.fmt(facts['exports_gap_bop_min'])}% to "
                  f"{c.fmt(facts['exports_gap_bop_max'])}% (median {c.fmt(facts['exports_gap_bop_median'])}%). BACI removes shipping and "
                  "insurance from import values, so valuation alone would make BACI smaller than Senegal's CIF customs figure, not larger. "
-                 "The gap comes from partners reporting more shipped to Senegal than Senegal's customs record, with China the largest "
-                 "piece in 2024 (T1.2). Goods landing in Dakar for inland neighbours, under-recorded imports and timing differences are "
+                 "The gap comes from partners reporting more shipped to Senegal than Senegal's customs record (the partner-by-partner "
+                 "breakdown, computed in partners.py, is in chart s3-import-partners). Goods landing in Dakar for inland neighbours, "
+                 "under-recorded imports and timing differences are "
                  "possible reasons, not findings. Peers show the same pattern on imports: median BACI vs BoP gaps "
                  + ", ".join(f"{cnames.get(i, i)} {c.fmt(v['imports_vs_bop_median'])}%" for i, v in peers_med.items()) + "."),
         "takeaway": (f"Senegal's trade has three official-looking sizes. In {latest_baci} BACI puts imports at "

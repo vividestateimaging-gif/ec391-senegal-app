@@ -1,11 +1,8 @@
-# Queue status (2026-11-08 17:57)
+# Queue status (2026-11-08 20:02)
 
-Done: 0 of 37
+Done: 3 of 37
 
 ## Ready to run
-- T2.5: Comparative advantage and Heckscher-Ohlin
-- T2.4: Gravity regression
-- T2.3: Openness and trade patterns
 - T2.6: Global value chains
 - T2.2: Macro, business climate, governance
 - T2.1: Country profile

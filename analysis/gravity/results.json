@@ -77,6 +77,33 @@
    "WLF",
    "YEM"
   ],
+  "dropped_partners_largest": [
+   {
+    "iso3": "S19",
+    "name": "Other Asia, nes",
+    "share_pct": 0.113
+   },
+   {
+    "iso3": "GIB",
+    "name": "Gibraltar",
+    "share_pct": 0.046
+   },
+   {
+    "iso3": "PRK",
+    "name": "Dem. People's Rep. of Korea",
+    "share_pct": 0.024
+   },
+   {
+    "iso3": "ASM",
+    "name": "American Samoa",
+    "share_pct": 0.0015
+   },
+   {
+    "iso3": "NIU",
+    "name": "Niue",
+    "share_pct": 0.0011
+   }
+  ],
   "dropped_export_share_pct": 0.1884,
   "partner_years": 4362,
   "partners": 201,

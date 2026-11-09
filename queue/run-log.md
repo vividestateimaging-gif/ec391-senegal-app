@@ -163,3 +163,12 @@
 
 ## Run started 2026-11-08 19:30
 - 19:30 round 1 started
+- 20:05 round 1 (orchestrator): processed `inbox/resume-batch-a.md` (Cayden). Committed the 13:39 round's uncommitted work first as checkpoint fbb0707, then moved the note to `inbox/processed/`.
+  - Recovered T2.5, T2.4 and T2.3 from `running` and re-ran them in parallel as resume passes (section-analyst, Fable, max effort, attempt 2 of 2).
+  - T2.5 done: verification pass, one wording fix (row 4.1 rank year), charts byte-identical.
+  - T2.4 done: takeaways checked against the final results, 3 small wording fixes, `gravity.py` now records the dropped partners, charts byte-identical. Found that T1.2's "17 partners without coordinates" should be 14 (HKG, ISR and MAC have coordinates).
+  - T2.3 done: the 13:39 round's text was stale, so `run_all.py` was re-run end to end. 7 gaps fixed, 4 s3 charts changed.
+  - Validator 46/46 after the agents finished. Every change sat inside the agents' own files. Orchestrator spot check: Mali's "0.0% of GDP" goods balance (2024) is real (WDI net goods -12 million USD), not a missing value.
+  - New fix tasks: none. Agent-raised issues (23 AI-CHECK candidates, the G1.8 "17 partners" wording, the HS 67 niche, OLS vs PPML headline) wait for the Gate 2 sheet. Listed in `queue/NEEDS-YOU.md`.
+  - Permission denials, worked around with nothing lost: agents hit denials for some `&&` chains and pipes, shell loops, `echo`, and absolute `.venv/bin/python` paths. The orchestrator's `xargs`/`du` size check and a shell `for` loop were denied too.
+  - Prompt-log hook: all three subagent prompts logged, no hook errors.

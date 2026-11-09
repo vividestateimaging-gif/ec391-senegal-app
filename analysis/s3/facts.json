@@ -1,0 +1,1605 @@
+{
+ "openness": {
+  "rank_year": 2024,
+  "min_economies_for_rank": 160,
+  "latest_year": 2025,
+  "start_year": 2003,
+  "sen_openness_latest": 71.0687,
+  "sen_openness_start": 50.8212,
+  "sen_openness_rank_year": 68.2364,
+  "sen_openness_peak_year": 2022,
+  "sen_openness_peak": 79.3974,
+  "sen_openness_low_year": 2003,
+  "sen_openness_low": 50.8212,
+  "sen_openness_mean": 63.0953,
+  "ssf_openness_mean": 57.8405,
+  "ssf_first_year": 2011,
+  "compared_years": [
+   2011,
+   2024
+  ],
+  "ssf_openness_latest": null,
+  "ssf_openness_rank_year": 55.6768,
+  "years_sen_above_ssf": 9,
+  "years_compared": 14,
+  "sen_exports_gdp_latest": 32.4879,
+  "sen_imports_gdp_latest": 38.5808,
+  "sen_exports_gdp_rank_year": 25.4821,
+  "sen_imports_gdp_rank_year": 42.7542,
+  "sen_rank": {
+   "global": 107,
+   "global_n": 172,
+   "regional": 18,
+   "regional_n": 42
+  },
+  "peer_ranks": {
+   "SEN": {
+    "global": 107,
+    "global_n": 172,
+    "regional": 18,
+    "regional_n": 42
+   },
+   "CIV": {
+    "global": 130,
+    "global_n": 172,
+    "regional": 23,
+    "regional_n": 42
+   },
+   "GHA": {
+    "global": 106,
+    "global_n": 172,
+    "regional": 17,
+    "regional_n": 42
+   },
+   "MLI": {
+    "global": 133,
+    "global_n": 172,
+    "regional": 25,
+    "regional_n": 42
+   }
+  },
+  "peers_latest": {
+   "SEN": {
+    "year": 2025,
+    "value": 71.0687,
+    "value_rank_year": 68.2364
+   },
+   "CIV": {
+    "year": 2025,
+    "value": 54.5579,
+    "value_rank_year": 51.265
+   },
+   "GHA": {
+    "year": 2024,
+    "value": 68.9669,
+    "value_rank_year": 68.9669
+   },
+   "MLI": {
+    "year": 2025,
+    "value": 48.7722,
+    "value_rank_year": 49.7665
+   },
+   "SSF": {
+    "year": 2024,
+    "value": 55.6768,
+    "value_rank_year": 55.6768
+   }
+  },
+  "world_median_rank_year": 79.9473,
+  "ssa_median_rank_year": 59.015,
+  "current_account": {
+   "gs_balance_gdp_same_year": -25.786,
+   "sen_latest_year": 2023,
+   "sen_latest": -19.7803,
+   "sen_mean": -8.5892,
+   "sen_worst_year": 2022,
+   "sen_worst": -19.9486,
+   "years_in_deficit": 21,
+   "years": 21,
+   "peers_latest": {
+    "SEN": {
+     "year": 2023,
+     "value": -19.7803
+    },
+    "CIV": {
+     "year": 2024,
+     "value": -4.4681
+    },
+    "GHA": {
+     "year": 2025,
+     "value": 8.2242
+    },
+    "MLI": {
+     "year": 2024,
+     "value": -4.3297
+    }
+   }
+  }
+ },
+ "balances": {
+  "first_year": 2003,
+  "latest_year": 2023,
+  "goods": {
+   "exports_latest_bn": 5.5204,
+   "imports_latest_bn": 10.841,
+   "balance_latest_bn": -5.3206,
+   "balance_latest_gdp": -17.3329,
+   "balance_first_bn": -0.8076,
+   "balance_first_gdp": -9.2098,
+   "balance_widest_year": 2023,
+   "balance_widest_bn": -5.3206,
+   "balance_widest_gdp": -17.3329,
+   "years_in_deficit": 21,
+   "years": 21,
+   "exports_growth_x": 4.3932,
+   "imports_growth_x": 5.252,
+   "peers_balance_gdp_latest": {
+    "SEN": {
+     "year": 2023,
+     "value": -17.3329
+    },
+    "CIV": {
+     "year": 2024,
+     "value": 6.2623
+    },
+    "GHA": {
+     "year": 2025,
+     "value": 12.0794
+    },
+    "MLI": {
+     "year": 2024,
+     "value": -0.0448
+    }
+   }
+  },
+  "services": {
+   "exports_latest_bn": 1.4804,
+   "imports_latest_bn": 4.0752,
+   "balance_latest_bn": -2.5948,
+   "balance_latest_gdp": -8.4531,
+   "balance_first_bn": -0.0251,
+   "years_in_surplus": 0,
+   "years": 21,
+   "last_surplus_year": null,
+   "mean_balance_gdp": -2.1654,
+   "peers_balance_gdp_latest": {
+    "SEN": {
+     "year": 2023,
+     "value": -8.4531
+    },
+    "CIV": {
+     "year": 2024,
+     "value": -6.2202
+    },
+    "GHA": {
+     "year": 2025,
+     "value": -4.0095
+    },
+    "MLI": {
+     "year": 2024,
+     "value": -4.7888
+    }
+   }
+  },
+  "services_share": {
+   "sen_exports_latest": 21.1464,
+   "sen_exports_first": 31.1294,
+   "sen_exports_peak_year": 2007,
+   "sen_exports_peak": 41.4902,
+   "sen_imports_latest": 27.3208,
+   "peers_exports_latest": {
+    "SEN": {
+     "year": 2023,
+     "value": 21.1464
+    },
+    "CIV": {
+     "year": 2024,
+     "value": 5.5204
+    },
+    "GHA": {
+     "year": 2025,
+     "value": 24.3534
+    },
+    "MLI": {
+     "year": 2024,
+     "value": 8.6146
+    }
+   }
+  },
+  "goods_and_services_balance_latest_bn": -7.9154,
+  "consistency_max_rel_gap": 0.0001
+ },
+ "structure": {
+  "latest_year": 2024,
+  "snap_years": [
+   2003,
+   2013,
+   2024
+  ],
+  "unmatched_hs2": [],
+  "export_total_latest_bn": 6.8276,
+  "import_total_latest_bn": 14.1657,
+  "export_shares_broad": {
+   "2003": {
+    "Agriculture and food": 20.08,
+    "Chemicals": 21.36,
+    "Fish": 25.77,
+    "Fuels and mining": 12.95,
+    "Manufacturing": 19.79,
+    "Other": 0.05
+   },
+   "2013": {
+    "Agriculture and food": 24.16,
+    "Chemicals": 7.74,
+    "Fish": 15.24,
+    "Fuels and mining": 31.98,
+    "Manufacturing": 20.85,
+    "Other": 0.04
+   },
+   "2024": {
+    "Agriculture and food": 17.92,
+    "Chemicals": 9.37,
+    "Fish": 6.18,
+    "Fuels and mining": 53.59,
+    "Manufacturing": 12.91,
+    "Other": 0.03
+   }
+  },
+  "import_shares_broad": {
+   "2003": {
+    "Agriculture and food": 26.75,
+    "Chemicals": 8.95,
+    "Fish": 0.19,
+    "Fuels and mining": 19.95,
+    "Manufacturing": 44.15,
+    "Other": 0.02
+   },
+   "2013": {
+    "Agriculture and food": 22.29,
+    "Chemicals": 7.98,
+    "Fish": 0.3,
+    "Fuels and mining": 26.54,
+    "Manufacturing": 42.88,
+    "Other": 0.02
+   },
+   "2024": {
+    "Agriculture and food": 19.11,
+    "Chemicals": 6.27,
+    "Fish": 0.73,
+    "Fuels and mining": 27.73,
+    "Manufacturing": 46.16,
+    "Other": 0.0
+   }
+  },
+  "export_shares_detail": {
+   "2003": {
+    "Agriculture and food": 20.08,
+    "Chemicals": 21.36,
+    "Fish": 25.77,
+    "Fuels (HS 27)": 8.15,
+    "Manufacturing": 19.79,
+    "Mining excluding fuels (gold, phosphates, cement, ores)": 4.8,
+    "Other": 0.05
+   },
+   "2013": {
+    "Agriculture and food": 24.16,
+    "Chemicals": 7.74,
+    "Fish": 15.24,
+    "Fuels (HS 27)": 6.72,
+    "Manufacturing": 20.85,
+    "Mining excluding fuels (gold, phosphates, cement, ores)": 25.26,
+    "Other": 0.04
+   },
+   "2024": {
+    "Agriculture and food": 17.92,
+    "Chemicals": 9.37,
+    "Fish": 6.18,
+    "Fuels (HS 27)": 31.04,
+    "Manufacturing": 12.91,
+    "Mining excluding fuels (gold, phosphates, cement, ores)": 22.55,
+    "Other": 0.03
+   }
+  },
+  "import_shares_detail": {
+   "2003": {
+    "Agriculture and food": 26.75,
+    "Chemicals": 8.95,
+    "Fish": 0.19,
+    "Fuels (HS 27)": 17.32,
+    "Manufacturing": 44.15,
+    "Mining excluding fuels (gold, phosphates, cement, ores)": 2.63,
+    "Other": 0.02
+   },
+   "2013": {
+    "Agriculture and food": 22.29,
+    "Chemicals": 7.98,
+    "Fish": 0.3,
+    "Fuels (HS 27)": 25.86,
+    "Manufacturing": 42.88,
+    "Mining excluding fuels (gold, phosphates, cement, ores)": 0.67,
+    "Other": 0.02
+   },
+   "2024": {
+    "Agriculture and food": 19.11,
+    "Chemicals": 6.27,
+    "Fish": 0.73,
+    "Fuels (HS 27)": 26.84,
+    "Manufacturing": 46.16,
+    "Mining excluding fuels (gold, phosphates, cement, ores)": 0.89,
+    "Other": 0.0
+   }
+  },
+  "export_shares_cm": {
+   "2003": {
+    "Manufactures": 40.64,
+    "Primary commodities": 59.36
+   },
+   "2013": {
+    "Manufactures": 26.77,
+    "Primary commodities": 73.23
+   },
+   "2024": {
+    "Manufactures": 20.42,
+    "Primary commodities": 79.58
+   }
+  },
+  "import_shares_cm": {
+   "2003": {
+    "Manufactures": 51.99,
+    "Primary commodities": 48.01
+   },
+   "2013": {
+    "Manufactures": 49.96,
+    "Primary commodities": 50.04
+   },
+   "2024": {
+    "Manufactures": 51.11,
+    "Primary commodities": 48.89
+   }
+  },
+  "export_shares_sub_latest": {
+   "Mineral fuels and oils": 31.036,
+   "Precious stones and metals (mostly gold)": 12.0976,
+   "Vegetable products": 9.6742,
+   "Processed food, beverages and tobacco": 7.4464,
+   "Inorganic and organic chemicals": 6.9904,
+   "Salt, stone, sulphur, lime and cement": 6.2098,
+   "Fish, crustaceans and molluscs": 6.1807,
+   "Base metals and articles": 4.9738
+  },
+  "top_exports": [
+   [
+    "2710",
+    "Petroleum oils and oils obtained from bituminous minerals, other than crude",
+    "Fuels and mining",
+    1175.7,
+    5.98,
+    6.41,
+    17.22
+   ],
+   [
+    "2709",
+    "Petroleum oils and oils obtained from bituminous minerals, crude",
+    "Fuels and mining",
+    918.6,
+    1.83,
+    0.0,
+    13.45
+   ],
+   [
+    "7108",
+    "Precious stones and metals (mostly gold)",
+    "Fuels and mining",
+    822.7,
+    0.06,
+    15.2,
+    12.05
+   ],
+   [
+    "2809",
+    "Inorganic and organic chemicals",
+    "Chemicals",
+    452.6,
+    11.01,
+    3.53,
+    6.63
+   ],
+   [
+    "1202",
+    "Vegetable products",
+    "Agriculture and food",
+    310.9,
+    0.01,
+    0.95,
+    4.55
+   ],
+   [
+    "0303",
+    "Fish, crustaceans and molluscs",
+    "Fish",
+    235.6,
+    4.14,
+    8.78,
+    3.45
+   ],
+   [
+    "2523",
+    "Salt, stone, sulphur, lime and cement",
+    "Fuels and mining",
+    176.0,
+    1.12,
+    5.81,
+    2.58
+   ],
+   [
+    "2510",
+    "Salt, stone, sulphur, lime and cement",
+    "Fuels and mining",
+    168.5,
+    1.28,
+    1.49,
+    2.47
+   ],
+   [
+    "2614",
+    "Ores, slag and ash",
+    "Fuels and mining",
+    167.7,
+    0.0,
+    0.0,
+    2.46
+   ],
+   [
+    "2104",
+    "Processed food, beverages and tobacco",
+    "Agriculture and food",
+    148.7,
+    1.32,
+    3.94,
+    2.18
+   ]
+  ],
+  "top_imports": [
+   [
+    "2710",
+    "Petroleum oils and oils obtained from bituminous minerals, other than crude",
+    "Fuels and mining",
+    2607.6,
+    5.09,
+    14.79,
+    18.41
+   ],
+   [
+    "2709",
+    "Petroleum oils and oils obtained from bituminous minerals, crude",
+    "Fuels and mining",
+    760.0,
+    10.26,
+    8.88,
+    5.36
+   ],
+   [
+    "1006",
+    "Vegetable products",
+    "Agriculture and food",
+    545.9,
+    7.79,
+    5.83,
+    3.85
+   ],
+   [
+    "8703",
+    "Transport equipment",
+    "Manufacturing",
+    315.9,
+    2.9,
+    2.07,
+    2.23
+   ],
+   [
+    "1001",
+    "Vegetable products",
+    "Agriculture and food",
+    282.0,
+    1.96,
+    2.41,
+    1.99
+   ],
+   [
+    "3004",
+    "Pharmaceutical products",
+    "Chemicals",
+    268.5,
+    2.64,
+    2.13,
+    1.9
+   ],
+   [
+    "8905",
+    "Transport equipment",
+    "Manufacturing",
+    261.2,
+    0.0,
+    2.13,
+    1.84
+   ],
+   [
+    "1901",
+    "Processed food, beverages and tobacco",
+    "Agriculture and food",
+    242.4,
+    1.08,
+    1.52,
+    1.71
+   ],
+   [
+    "1701",
+    "Processed food, beverages and tobacco",
+    "Agriculture and food",
+    228.7,
+    0.57,
+    1.2,
+    1.61
+   ],
+   [
+    "8704",
+    "Transport equipment",
+    "Manufacturing",
+    199.4,
+    1.52,
+    1.24,
+    1.41
+   ]
+  ],
+  "top10_export_share_latest": 67.04,
+  "top10_import_share_latest": 40.31,
+  "leading_export_heading": {
+   "2003": [
+    "2809",
+    "Inorganic and organic chemicals",
+    11.01
+   ],
+   "2013": [
+    "7108",
+    "Precious stones and metals (mostly gold)",
+    15.2
+   ],
+   "2024": [
+    "2710",
+    "Petroleum oils and oils obtained from bituminous minerals, other than crude",
+    17.22
+   ]
+  },
+  "leading_import_heading": {
+   "2003": [
+    "2709",
+    "Petroleum oils and oils obtained from bituminous minerals, crude",
+    10.26
+   ],
+   "2013": [
+    "2710",
+    "Petroleum oils and oils obtained from bituminous minerals, other than crude",
+    14.79
+   ],
+   "2024": [
+    "2710",
+    "Petroleum oils and oils obtained from bituminous minerals, other than crude",
+    18.41
+   ]
+  },
+  "manufactures_share_exports": {
+   "SEN": {
+    "2003": 40.6354,
+    "2013": 26.7721,
+    "2024": 20.421
+   },
+   "CIV": {
+    "2003": 26.0563,
+    "2013": 34.3772,
+    "2024": 18.6985
+   },
+   "GHA": {
+    "2003": 14.8643,
+    "2013": 11.6755,
+    "2024": 6.0658
+   },
+   "MLI": {
+    "2003": 95.3349,
+    "2013": 16.3652,
+    "2024": 19.3182
+   }
+  },
+  "manufactures_top_chapter_first_year": {
+   "SEN": {
+    "year": 2003,
+    "hs2": "28",
+    "hs2_name": "Inorganic chemicals",
+    "sub_group": "Inorganic and organic chemicals",
+    "share_of_exports": 11.1854,
+    "total_exports_bn": 1.1228,
+    "gold_hs71_share_by_year": {
+     "2003": 0.1074,
+     "2013": 16.2054,
+     "2024": 12.0976
+    }
+   },
+   "CIV": {
+    "year": 2003,
+    "hs2": "44",
+    "hs2_name": "Wood and articles of wood",
+    "sub_group": "Wood, pulp, paper and printing",
+    "share_of_exports": 5.8925,
+    "total_exports_bn": 6.3844,
+    "gold_hs71_share_by_year": {
+     "2003": 0.3399,
+     "2013": 3.7757,
+     "2024": 22.6182
+    }
+   },
+   "GHA": {
+    "year": 2003,
+    "hs2": "44",
+    "hs2_name": "Wood and articles of wood",
+    "sub_group": "Wood, pulp, paper and printing",
+    "share_of_exports": 11.8956,
+    "total_exports_bn": 1.8304,
+    "gold_hs71_share_by_year": {
+     "2003": 7.7121,
+     "2013": 44.0607,
+     "2024": 37.0899
+    }
+   },
+   "MLI": {
+    "year": 2003,
+    "hs2": "52",
+    "hs2_name": "Cotton",
+    "sub_group": "Textiles and clothing",
+    "share_of_exports": 84.0824,
+    "total_exports_bn": 0.1991,
+    "gold_hs71_share_by_year": {
+     "2003": 0.7117,
+     "2013": 81.0355,
+     "2024": 55.798
+    }
+   }
+  },
+  "manufactures_artefact_isos": [
+   "MLI"
+  ],
+  "manuf_consistency_max_gap_points": 0.0,
+  "comtrade_export_shares_broad": {
+   "2024": {
+    "Agriculture and food": 14.83,
+    "Chemicals": 9.6709,
+    "Fish": 6.9055,
+    "Fuels and mining": 57.3666,
+    "Manufacturing": 11.2155,
+    "Other": 0.0115
+   },
+   "2025": {
+    "Agriculture and food": 9.8408,
+    "Chemicals": 7.2564,
+    "Fish": 5.3633,
+    "Fuels and mining": 66.1258,
+    "Manufacturing": 11.3818,
+    "Other": 0.0318
+   }
+  },
+  "comtrade_export_total_bn": {
+   "2024": 6.3105,
+   "2025": 9.974
+  },
+  "comtrade_top_chapters": {
+   "2024": [
+    {
+     "hs2": "27",
+     "name": "Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",
+     "value_bn": 2.0643,
+     "share": 32.7115
+    },
+    {
+     "hs2": "71",
+     "name": "Natural or cultured pearls, precious or semi-precious stones, precious metals, metals clad with precious metal and articles thereof; imitation jewelry; coin",
+     "value_bn": 0.9308,
+     "share": 14.75
+    },
+    {
+     "hs2": "28",
+     "name": "Inorganic chemicals; organic or inorganic compounds of precious metals, of rare earth metals, of radioactive elements or of isotopes",
+     "value_bn": 0.4399,
+     "share": 6.971
+    },
+    {
+     "hs2": "03",
+     "name": "Fish and crustaceans, molluscs and other aquatic invertebrates",
+     "value_bn": 0.4358,
+     "share": 6.9055
+    },
+    {
+     "hs2": "25",
+     "name": "Salt; sulfur; earths and stone; plastering materials, lime and cement",
+     "value_bn": 0.3331,
+     "share": 5.2793
+    }
+   ],
+   "2025": [
+    {
+     "hs2": "27",
+     "name": "Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",
+     "value_bn": 4.3117,
+     "share": 43.2298
+    },
+    {
+     "hs2": "71",
+     "name": "Natural or cultured pearls, precious or semi-precious stones, precious metals, metals clad with precious metal and articles thereof; imitation jewelry; coin",
+     "value_bn": 1.6849,
+     "share": 16.8931
+    },
+    {
+     "hs2": "03",
+     "name": "Fish and crustaceans, molluscs and other aquatic invertebrates",
+     "value_bn": 0.5349,
+     "share": 5.3633
+    },
+    {
+     "hs2": "28",
+     "name": "Inorganic chemicals; organic or inorganic compounds of precious metals, of rare earth metals, of radioactive elements or of isotopes",
+     "value_bn": 0.4627,
+     "share": 4.6396
+    },
+    {
+     "hs2": "25",
+     "name": "Salt; sulfur; earths and stone; plastering materials, lime and cement",
+     "value_bn": 0.3277,
+     "share": 3.2857
+    }
+   ]
+  },
+  "baci_vs_comtrade_overlap": {
+   "year": 2024,
+   "comtrade_minus_baci_points": {
+    "Agriculture and food": -3.0867,
+    "Fish": 0.7248,
+    "Fuels and mining": 3.7776,
+    "Chemicals": 0.2967,
+    "Manufacturing": -1.6947,
+    "Other": -0.0177
+   },
+   "max_group": "Fuels and mining",
+   "max_abs_points": 3.7776
+  },
+  "chemicals_subgroups_first_year": "inorganic and organic chemicals",
+  "fuels": {
+   "baci_latest_year": 2024,
+   "baci_hs27_share_latest": 31.036,
+   "baci_hs27_share_prev": 18.709,
+   "baci_hs27_share_start": 8.15,
+   "baci_crude_share_latest": 13.454,
+   "baci_crude_usd_bn_latest": 0.9186,
+   "baci_crude_usd_bn_prev": 0.0175,
+   "baci_refined_share_latest": 17.219,
+   "baci_refined_share_of_fuels_prev": 96.9302,
+   "comtrade_latest_year": 2025,
+   "comtrade_hs27_share_latest": 43.23,
+   "comtrade_hs27_share_prev": 32.711,
+   "comtrade_crude_share_latest": 26.374,
+   "comtrade_crude_usd_bn_latest": 2.6306,
+   "comtrade_crude_usd_bn_prev": 0.7639,
+   "comtrade_gas_usd_bn_latest": 0.2086,
+   "comtrade_refined_usd_bn_latest": 1.4604,
+   "comtrade_crude_tonnes_latest": 5119887.914
+  }
+ },
+ "partners": {
+  "latest_year": 2024,
+  "compare_year": 2013,
+  "comtrade_year": 2024,
+  "top_exports": [
+   {
+    "iso3": "MLI",
+    "name": "Mali",
+    "value_bn": 1.3106,
+    "share_latest": 19.195,
+    "share_compare": 15.0443,
+    "share_comtrade": 20.7703,
+    "value_comtrade_bn": 1.3107
+   },
+   {
+    "iso3": "CHN",
+    "name": "China",
+    "value_bn": 1.0273,
+    "share_latest": 15.046,
+    "share_compare": 1.3995,
+    "share_comtrade": 11.3599,
+    "value_comtrade_bn": 0.7169
+   },
+   {
+    "iso3": "IND",
+    "name": "India",
+    "value_bn": 0.6735,
+    "share_latest": 9.8647,
+    "share_compare": 4.8433,
+    "share_comtrade": 9.2127,
+    "value_comtrade_bn": 0.5814
+   },
+   {
+    "iso3": "CHE",
+    "name": "Switzerland",
+    "value_bn": 0.6014,
+    "share_latest": 8.8081,
+    "share_compare": 11.504,
+    "share_comtrade": 12.0463,
+    "value_comtrade_bn": 0.7602
+   },
+   {
+    "iso3": "ESP",
+    "name": "Spain",
+    "value_bn": 0.2942,
+    "share_latest": 4.3086,
+    "share_compare": 3.0083,
+    "share_comtrade": 3.958,
+    "value_comtrade_bn": 0.2498
+   },
+   {
+    "iso3": "USA",
+    "name": "USA",
+    "value_bn": 0.283,
+    "share_latest": 4.1447,
+    "share_compare": 1.1402,
+    "share_comtrade": 3.4738,
+    "value_comtrade_bn": 0.2192
+   },
+   {
+    "iso3": "GMB",
+    "name": "Gambia",
+    "value_bn": 0.2652,
+    "share_latest": 3.884,
+    "share_compare": 3.6303,
+    "share_comtrade": 2.7076,
+    "value_comtrade_bn": 0.1709
+   },
+   {
+    "iso3": "AUS",
+    "name": "Australia",
+    "value_bn": 0.2014,
+    "share_latest": 2.9497,
+    "share_compare": 0.0139,
+    "share_comtrade": 2.304,
+    "value_comtrade_bn": 0.1454
+   },
+   {
+    "iso3": "GIN",
+    "name": "Guinea",
+    "value_bn": 0.1885,
+    "share_latest": 2.761,
+    "share_compare": 4.0986,
+    "share_comtrade": 2.9872,
+    "value_comtrade_bn": 0.1885
+   },
+   {
+    "iso3": "CIV",
+    "name": "Côte d'Ivoire",
+    "value_bn": 0.157,
+    "share_latest": 2.2999,
+    "share_compare": 3.5616,
+    "share_comtrade": 2.7209,
+    "value_comtrade_bn": 0.1717
+   }
+  ],
+  "top_imports": [
+   {
+    "iso3": "CHN",
+    "name": "China",
+    "value_bn": 2.51,
+    "share_latest": 17.7188,
+    "share_compare": 9.2333,
+    "share_comtrade": 11.8127,
+    "value_comtrade_bn": 1.3453
+   },
+   {
+    "iso3": "FRA",
+    "name": "France",
+    "value_bn": 1.2929,
+    "share_latest": 9.1272,
+    "share_compare": 13.1711,
+    "share_comtrade": 9.8909,
+    "value_comtrade_bn": 1.1265
+   },
+   {
+    "iso3": "RUS",
+    "name": "Russian Federation",
+    "value_bn": 0.952,
+    "share_latest": 6.7201,
+    "share_compare": 0.8694,
+    "share_comtrade": 8.3585,
+    "value_comtrade_bn": 0.952
+   },
+   {
+    "iso3": "IND",
+    "name": "India",
+    "value_bn": 0.6896,
+    "share_latest": 4.8684,
+    "share_compare": 6.1285,
+    "share_comtrade": 4.5846,
+    "value_comtrade_bn": 0.5221
+   },
+   {
+    "iso3": "BEL",
+    "name": "Belgium",
+    "value_bn": 0.646,
+    "share_latest": 4.5601,
+    "share_compare": 3.2652,
+    "share_comtrade": 5.5911,
+    "value_comtrade_bn": 0.6368
+   },
+   {
+    "iso3": "ARE",
+    "name": "United Arab Emirates",
+    "value_bn": 0.6452,
+    "share_latest": 4.5548,
+    "share_compare": 1.312,
+    "share_comtrade": 5.6676,
+    "value_comtrade_bn": 0.6455
+   },
+   {
+    "iso3": "NGA",
+    "name": "Nigeria",
+    "value_bn": 0.468,
+    "share_latest": 3.3036,
+    "share_compare": 8.9776,
+    "share_comtrade": 4.5394,
+    "value_comtrade_bn": 0.517
+   },
+   {
+    "iso3": "ESP",
+    "name": "Spain",
+    "value_bn": 0.4506,
+    "share_latest": 3.1806,
+    "share_compare": 4.3421,
+    "share_comtrade": 2.6754,
+    "value_comtrade_bn": 0.3047
+   },
+   {
+    "iso3": "TUR",
+    "name": "Türkiye",
+    "value_bn": 0.4494,
+    "share_latest": 3.1726,
+    "share_compare": 2.5759,
+    "share_comtrade": 3.286,
+    "value_comtrade_bn": 0.3742
+   },
+   {
+    "iso3": "NIC",
+    "name": "Nicaragua",
+    "value_bn": 0.3833,
+    "share_latest": 2.7061,
+    "share_compare": 0.0007,
+    "share_comtrade": 3.3165,
+    "value_comtrade_bn": 0.3777
+   }
+  ],
+  "top10_export_share": 73.2616,
+  "top10_import_share": 59.9124,
+  "bunkers_share_comtrade_exports": 5.6553,
+  "import_gap_vs_comtrade": {
+   "year": 2024,
+   "largest_partner_iso3": "CHN",
+   "largest_partner_name": "China",
+   "largest_partner_gap_bn": 1.1646,
+   "total_gap_bn": 2.7766,
+   "largest_partner_share_of_gap_pct": 41.9445,
+   "second_partner_iso3": "IND",
+   "second_partner_gap_bn": 0.1675,
+   "n_partners_compared": 162
+  },
+  "comtrade_vs_baci_import_ranking": {
+   "comtrade_top5_import_sources": [
+    "CHN",
+    "FRA",
+    "RUS",
+    "ARE",
+    "BEL"
+   ],
+   "comtrade_top5_import_names": [
+    "China",
+    "France",
+    "Russian Federation",
+    "United Arab Emirates",
+    "Belgium"
+   ],
+   "baci_top5_import_sources": [
+    "CHN",
+    "FRA",
+    "RUS",
+    "IND",
+    "BEL"
+   ],
+   "same_top1": true,
+   "same_top5_set": false,
+   "same_top5_order": false
+  },
+  "top_destination_years": {
+   "MLI": 20,
+   "FRA": 1,
+   "IND": 1
+  },
+  "tracked_partner_change_points": {
+   "MLI": 8.9298,
+   "CHN": 13.5375,
+   "IND": -3.0001,
+   "CHE": 7.9849,
+   "ESP": -0.8408,
+   "USA": 3.1908
+  },
+  "partner_top_products": {
+   "MLI": [
+    {
+     "sub_group": "Mineral fuels and oils",
+     "share_of_trade_with_partner": 60.5201
+    },
+    {
+     "sub_group": "Salt, stone, sulphur, lime and cement",
+     "share_of_trade_with_partner": 12.1985
+    }
+   ],
+   "CHN": [
+    {
+     "sub_group": "Mineral fuels and oils",
+     "share_of_trade_with_partner": 56.7743
+    },
+    {
+     "sub_group": "Vegetable products",
+     "share_of_trade_with_partner": 29.9943
+    }
+   ],
+   "IND": [
+    {
+     "sub_group": "Inorganic and organic chemicals",
+     "share_of_trade_with_partner": 67.2197
+    },
+    {
+     "sub_group": "Vegetable products",
+     "share_of_trade_with_partner": 12.1939
+    }
+   ],
+   "CHE": [
+    {
+     "sub_group": "Precious stones and metals (mostly gold)",
+     "share_of_trade_with_partner": 92.5208
+    },
+    {
+     "sub_group": "Vegetable products",
+     "share_of_trade_with_partner": 2.6612
+    }
+   ],
+   "ESP": [
+    {
+     "sub_group": "Mineral fuels and oils",
+     "share_of_trade_with_partner": 35.0751
+    },
+    {
+     "sub_group": "Fish, crustaceans and molluscs",
+     "share_of_trade_with_partner": 23.1694
+    }
+   ],
+   "USA": [
+    {
+     "sub_group": "Mineral fuels and oils",
+     "share_of_trade_with_partner": 27.321
+    },
+    {
+     "sub_group": "Processed food, beverages and tobacco",
+     "share_of_trade_with_partner": 21.3026
+    }
+   ]
+  },
+  "import_source_top_products": {
+   "CHN": [
+    {
+     "sub_group": "Machinery and electrical equipment",
+     "share_of_trade_with_partner": 22.5965
+    },
+    {
+     "sub_group": "Textiles and clothing",
+     "share_of_trade_with_partner": 14.4981
+    }
+   ],
+   "FRA": [
+    {
+     "sub_group": "Machinery and electrical equipment",
+     "share_of_trade_with_partner": 17.8703
+    },
+    {
+     "sub_group": "Mineral fuels and oils",
+     "share_of_trade_with_partner": 13.5492
+    }
+   ],
+   "RUS": [
+    {
+     "sub_group": "Mineral fuels and oils",
+     "share_of_trade_with_partner": 85.764
+    },
+    {
+     "sub_group": "Vegetable products",
+     "share_of_trade_with_partner": 8.5768
+    }
+   ],
+   "IND": [
+    {
+     "sub_group": "Vegetable products",
+     "share_of_trade_with_partner": 26.0081
+    },
+    {
+     "sub_group": "Machinery and electrical equipment",
+     "share_of_trade_with_partner": 16.4915
+    }
+   ],
+   "BEL": [
+    {
+     "sub_group": "Mineral fuels and oils",
+     "share_of_trade_with_partner": 68.7477
+    },
+    {
+     "sub_group": "Transport equipment",
+     "share_of_trade_with_partner": 9.0879
+    }
+   ],
+   "ARE": [
+    {
+     "sub_group": "Mineral fuels and oils",
+     "share_of_trade_with_partner": 64.7781
+    },
+    {
+     "sub_group": "Machinery and electrical equipment",
+     "share_of_trade_with_partner": 12.6667
+    }
+   ],
+   "NGA": [
+    {
+     "sub_group": "Mineral fuels and oils",
+     "share_of_trade_with_partner": 94.0749
+    },
+    {
+     "sub_group": "Processed food, beverages and tobacco",
+     "share_of_trade_with_partner": 2.1631
+    }
+   ],
+   "ESP": [
+    {
+     "sub_group": "Mineral fuels and oils",
+     "share_of_trade_with_partner": 40.1964
+    },
+    {
+     "sub_group": "Machinery and electrical equipment",
+     "share_of_trade_with_partner": 14.2396
+    }
+   ],
+   "TUR": [
+    {
+     "sub_group": "Machinery and electrical equipment",
+     "share_of_trade_with_partner": 26.7315
+    },
+    {
+     "sub_group": "Base metals and articles",
+     "share_of_trade_with_partner": 18.4465
+    }
+   ],
+   "NIC": [
+    {
+     "sub_group": "Mineral fuels and oils",
+     "share_of_trade_with_partner": 98.0091
+    },
+    {
+     "sub_group": "Processed food, beverages and tobacco",
+     "share_of_trade_with_partner": 1.9836
+    }
+   ]
+  },
+  "partner_codes": {
+   "NGA": 566,
+   "NIC": 558
+  },
+  "completeness_latest_year": {
+   "SEN": {
+    "exports_latest_bn": 6.8276,
+    "exports_prev_bn": 5.9853,
+    "exports_ratio_latest_to_prev": 1.1407,
+    "imports_ratio_latest_to_prev": 0.9676
+   },
+   "CIV": {
+    "exports_latest_bn": 25.9203,
+    "exports_prev_bn": 22.7323,
+    "exports_ratio_latest_to_prev": 1.1402,
+    "imports_ratio_latest_to_prev": 0.9353
+   },
+   "GHA": {
+    "exports_latest_bn": 16.0301,
+    "exports_prev_bn": 27.4903,
+    "exports_ratio_latest_to_prev": 0.5831,
+    "imports_ratio_latest_to_prev": 1.0384
+   },
+   "MLI": {
+    "exports_latest_bn": 1.2642,
+    "exports_prev_bn": 8.8444,
+    "exports_ratio_latest_to_prev": 0.1429,
+    "imports_ratio_latest_to_prev": 0.8061
+   }
+  },
+  "incomplete_peers_latest_year": [
+   "MLI"
+  ],
+  "bloc_export_shares": {
+   "2003": {
+    "WAEMU (customs and monetary union)": 25.5623,
+    "Other ECOWAS members (membership as of the data years)": 8.1411,
+    "Other Sub-Saharan Africa": 5.8534,
+    "Rest of the world": 60.4432
+   },
+   "2013": {
+    "WAEMU (customs and monetary union)": 26.4144,
+    "Other ECOWAS members (membership as of the data years)": 10.5351,
+    "Other Sub-Saharan Africa": 10.4703,
+    "Rest of the world": 52.5802
+   },
+   "2024": {
+    "WAEMU (customs and monetary union)": 25.9333,
+    "Other ECOWAS members (membership as of the data years)": 7.3976,
+    "Other Sub-Saharan Africa": 2.4497,
+    "Rest of the world": 64.2193
+   }
+  },
+  "bloc_import_shares": {
+   "2003": {
+    "WAEMU (customs and monetary union)": 3.6652,
+    "Other ECOWAS members (membership as of the data years)": 11.0883,
+    "Other Sub-Saharan Africa": 2.3358,
+    "Rest of the world": 82.9107
+   },
+   "2013": {
+    "WAEMU (customs and monetary union)": 2.4479,
+    "Other ECOWAS members (membership as of the data years)": 9.5758,
+    "Other Sub-Saharan Africa": 4.0647,
+    "Rest of the world": 83.9116
+   },
+   "2024": {
+    "WAEMU (customs and monetary union)": 1.7064,
+    "Other ECOWAS members (membership as of the data years)": 3.7893,
+    "Other Sub-Saharan Africa": 2.7682,
+    "Rest of the world": 91.736
+   }
+  },
+  "concentration": {
+   "SEN": {
+    "exports": {
+     "hhi": 0.087,
+     "top1_iso3": "MLI",
+     "top1_name": "Mali",
+     "top1_share": 19.195,
+     "top2_share": 34.241,
+     "n_partners": 165,
+     "effective_partners": 11.4895
+    },
+    "imports": {
+     "hhi": 0.06,
+     "top1_iso3": "CHN",
+     "top1_name": "China",
+     "top1_share": 17.7188,
+     "top2_share": 26.846,
+     "n_partners": 166,
+     "effective_partners": 16.6569
+    },
+    "exports_compare": {
+     "hhi": 0.0557,
+     "top1_iso3": "MLI",
+     "top1_name": "Mali",
+     "top1_share": 15.0443,
+     "top2_share": 26.5483,
+     "n_partners": 168,
+     "effective_partners": 17.9438
+    },
+    "exports_prev_year": {
+     "hhi": 0.0925,
+     "top1_iso3": "MLI",
+     "top1_name": "Mali",
+     "top1_share": 23.4916,
+     "top2_share": 34.8989,
+     "n_partners": 159,
+     "effective_partners": 10.8082
+    },
+    "rank_exports": {
+     "global": 62,
+     "global_n": 212,
+     "regional": 8,
+     "regional_n": 48
+    },
+    "rank_imports": {
+     "global": 19,
+     "global_n": 212,
+     "regional": 1,
+     "regional_n": 48
+    },
+    "rank_exports_compare": {
+     "global": 21,
+     "global_n": 212,
+     "regional": 5,
+     "regional_n": 48
+    },
+    "rank_exports_prev_year": {
+     "global": 78,
+     "global_n": 212,
+     "regional": 13,
+     "regional_n": 48
+    },
+    "rank_imports_prev_year": {
+     "global": 18,
+     "global_n": 212,
+     "regional": 2,
+     "regional_n": 48
+    }
+   },
+   "CIV": {
+    "exports": {
+     "hhi": 0.0763,
+     "top1_iso3": "CHE",
+     "top1_name": "Switzerland",
+     "top1_share": 21.224,
+     "top2_share": 32.0168,
+     "n_partners": 152,
+     "effective_partners": 13.111
+    },
+    "imports": {
+     "hhi": 0.0623,
+     "top1_iso3": "CHN",
+     "top1_name": "China",
+     "top1_share": 16.6577,
+     "top2_share": 29.5197,
+     "n_partners": 195,
+     "effective_partners": 16.0508
+    },
+    "exports_compare": {
+     "hhi": 0.0511,
+     "top1_iso3": "GHA",
+     "top1_name": "Ghana",
+     "top1_share": 11.6731,
+     "top2_share": 19.7211,
+     "n_partners": 167,
+     "effective_partners": 19.5525
+    },
+    "exports_prev_year": {
+     "hhi": 0.0588,
+     "top1_iso3": "CHE",
+     "top1_name": "Switzerland",
+     "top1_share": 17.0487,
+     "top2_share": 26.0524,
+     "n_partners": 166,
+     "effective_partners": 17.0029
+    },
+    "rank_exports": {
+     "global": 48,
+     "global_n": 212,
+     "regional": 7,
+     "regional_n": 48
+    },
+    "rank_imports": {
+     "global": 24,
+     "global_n": 212,
+     "regional": 3,
+     "regional_n": 48
+    },
+    "rank_exports_compare": {
+     "global": 16,
+     "global_n": 212,
+     "regional": 3,
+     "regional_n": 48
+    },
+    "rank_exports_prev_year": {
+     "global": 27,
+     "global_n": 212,
+     "regional": 5,
+     "regional_n": 48
+    },
+    "rank_imports_prev_year": {
+     "global": 15,
+     "global_n": 212,
+     "regional": 1,
+     "regional_n": 48
+    }
+   },
+   "GHA": {
+    "exports": {
+     "hhi": 0.1134,
+     "top1_iso3": "CHE",
+     "top1_name": "Switzerland",
+     "top1_share": 26.6788,
+     "top2_share": 39.1302,
+     "n_partners": 125,
+     "effective_partners": 8.8149
+    },
+    "imports": {
+     "hhi": 0.247,
+     "top1_iso3": "CHN",
+     "top1_name": "China",
+     "top1_share": 48.2605,
+     "top2_share": 54.5659,
+     "n_partners": 113,
+     "effective_partners": 4.049
+    },
+    "exports_compare": {
+     "hhi": 0.0849,
+     "top1_iso3": "ZAF",
+     "top1_name": "South Africa",
+     "top1_share": 16.9279,
+     "top2_share": 32.627,
+     "n_partners": 167,
+     "effective_partners": 11.7744
+    },
+    "exports_prev_year": {
+     "hhi": 0.1124,
+     "top1_iso3": "CHE",
+     "top1_name": "Switzerland",
+     "top1_share": 23.6258,
+     "top2_share": 41.5478,
+     "n_partners": 177,
+     "effective_partners": 8.8971
+    },
+    "rank_exports": {
+     "global": 95,
+     "global_n": 212,
+     "regional": 17,
+     "regional_n": 48
+    },
+    "rank_imports": {
+     "global": 181,
+     "global_n": 212,
+     "regional": 41,
+     "regional_n": 48
+    },
+    "rank_exports_compare": {
+     "global": 74,
+     "global_n": 212,
+     "regional": 16,
+     "regional_n": 48
+    },
+    "rank_exports_prev_year": {
+     "global": 99,
+     "global_n": 212,
+     "regional": 18,
+     "regional_n": 48
+    },
+    "rank_imports_prev_year": {
+     "global": 70,
+     "global_n": 212,
+     "regional": 15,
+     "regional_n": 48
+    }
+   },
+   "MLI": {
+    "exports": {
+     "hhi": 0.1549,
+     "top1_iso3": "UGA",
+     "top1_name": "Uganda",
+     "top1_share": 28.5571,
+     "top2_share": 45.7332,
+     "n_partners": 107,
+     "effective_partners": 6.4565
+    },
+    "imports": {
+     "hhi": 0.1536,
+     "top1_iso3": "CIV",
+     "top1_name": "Cote d'Ivoire",
+     "top1_share": 27.1897,
+     "top2_share": 48.5377,
+     "n_partners": 88,
+     "effective_partners": 6.5113
+    },
+    "exports_compare": {
+     "hhi": 0.5294,
+     "top1_iso3": "ARE",
+     "top1_name": "United Arab Emirates",
+     "top1_share": 71.9447,
+     "top2_share": 80.3857,
+     "n_partners": 132,
+     "effective_partners": 1.8891
+    },
+    "exports_prev_year": {
+     "hhi": 0.3052,
+     "top1_iso3": "ARE",
+     "top1_name": "United Arab Emirates",
+     "top1_share": 49.6304,
+     "top2_share": 70.2766,
+     "n_partners": 146,
+     "effective_partners": 3.2764
+    },
+    "rank_exports": {
+     "global": 131,
+     "global_n": 212,
+     "regional": 27,
+     "regional_n": 48
+    },
+    "rank_imports": {
+     "global": 130,
+     "global_n": 212,
+     "regional": 29,
+     "regional_n": 48
+    },
+    "rank_exports_compare": {
+     "global": 201,
+     "global_n": 212,
+     "regional": 45,
+     "regional_n": 48
+    },
+    "rank_exports_prev_year": {
+     "global": 180,
+     "global_n": 212,
+     "regional": 38,
+     "regional_n": 48
+    },
+    "rank_imports_prev_year": {
+     "global": 98,
+     "global_n": 212,
+     "regional": 24,
+     "regional_n": 48
+    }
+   }
+  },
+  "sen_export_hhi_max_year": 2022,
+  "sen_export_hhi_max": 0.1054,
+  "sen_export_hhi_min_year": 2015,
+  "sen_export_hhi_min": 0.0547,
+  "median_export_hhi_ranked": 0.1266,
+  "median_import_hhi_ranked": 0.1285,
+  "median_export_hhi_ssa": 0.1476,
+  "hhi_consistency_gap": 0.0
+ },
+ "data_quality": {
+  "bop_years": [
+   2003,
+   2023
+  ],
+  "imports_gap_bop_min": 30.78,
+  "imports_gap_bop_max": 56.08,
+  "imports_gap_bop_median": 39.78,
+  "imports_gap_bop_years_within_10": 0,
+  "exports_gap_bop_min": -16.86,
+  "exports_gap_bop_max": 26.77,
+  "exports_gap_bop_median": 6.16,
+  "exports_gap_bop_years_within_10": 11,
+  "n_bop_years": 21,
+  "imports_gap_wto_median": 23.35,
+  "imports_gap_wto_latest": 24.38,
+  "imports_gap_comtrade": {
+   "2022": 17.16,
+   "2023": 23.24,
+   "2024": 24.38
+  },
+  "exports_gap_comtrade": {
+   "2022": 22.6,
+   "2023": 12.57,
+   "2024": 8.2
+  },
+  "latest_baci_year": 2024,
+  "baci_imports_latest_bn": 14.1657,
+  "wto_imports_latest_bn": 11.389,
+  "baci_exports_latest_bn": 6.8276,
+  "wto_exports_latest_bn": 6.31,
+  "comtrade_latest_year": 2025,
+  "comtrade_exports_latest_bn": 9.974,
+  "comtrade_imports_latest_bn": 11.985,
+  "wto_exports_comtrade_year_bn": 10.243,
+  "wto_imports_comtrade_year_bn": 11.947,
+  "peers_median_gaps": {
+   "CIV": {
+    "imports_vs_bop_median": 22.225,
+    "exports_vs_bop_median": 14.22
+   },
+   "GHA": {
+    "imports_vs_bop_median": 11.175,
+    "exports_vs_bop_median": 32.385
+   },
+   "MLI": {
+    "imports_vs_bop_median": 34.235,
+    "exports_vs_bop_median": 8.67
+   }
+  }
+ }
+}

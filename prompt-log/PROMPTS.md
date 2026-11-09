@@ -1018,3 +1018,243 @@ Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, the
 ```text
 Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
 ```
+
+### 2026-11-08 19:35 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | T2.5 resume RCA and H-O | session c8a6ef5f-aa76-423d-b95a-798fbe32ace8
+
+```text
+Queue task T2.5: Comparative advantage and Heckscher-Ohlin (section 4) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator restarted you on 2026-11-08 at 19:30. This is attempt 2 of 2. Round 1 (13:39) did the work, then hit the session limit before the round could validate or commit. That work is now committed exactly as it was (commit fbb0707).
+
+Keep a progress file at `reviews/wave2/T2.5.md`. If it already exists, resume from it.
+
+## What this round is (read first)
+Cayden's instruction for this round (`inbox/processed/resume-batch-a.md`): "Do NOT redo these from scratch. For each of T2.5, T2.4 and T2.3: check what already exists against its done_when and its task text in WORKFLOW.md, finish only what's missing, re-run its scripts if needed, and run the validator."
+
+Your progress file already says `Status: done`: all 9 plan steps ticked, 14 `s4-*` charts, `analysis/s4/takeaways.md` and `content/s4.md` rendered by `write_text.py` from `analysis/s4/results/*.json`, the determinism check passed, and 3 candidate AI-CHECKS written. Every output is timestamped 14:16:26, after the last script edit (14:15:17), so the outputs look current. The orchestrator ran the validator just before launching you: 46/46 chart files pass. So this is a verification pass, not a rebuild:
+1. Read the progress file and confirm every file it lists exists.
+2. Check `analysis/s4/takeaways.md` against the done_when and each of rows 4.1 to 4.4 (4.5 marked "no data"): one or two plain sentences per row, the chart id that shows it, and a global and Sub-Saharan Africa rank "of N" wherever an index is involved.
+3. Go through every bullet of the task text below and confirm an existing chart or takeaway meets it (the formula shown on the chart, all six heatmap year frames with `zmid` 1, RCA with and without HS 27, the 2024 denominator effect explained, capital per worker, rents and human capital with her abundance measures, the H-O verdict).
+4. Fix only real gaps. Re-run `.venv/bin/python analysis/s4/run_all.py` only if an output is missing or a fix needs it, and then `.venv/bin/python analysis/s4/check_determinism.py`.
+5. Run `python3 scripts/validate_charts.py` and confirm every `s4-*` file passes.
+6. Add a dated line to the progress file log saying what you checked and what you changed, if anything. Keep `Status: done`.
+If everything already meets the bar, change nothing and say so. Don't regenerate files for their own sake.
+
+## Your task (copied from WORKFLOW.md section 3, T2.5)
+
+**T2.5 Comparative advantage and Heckscher-Ohlin** | `section-analyst` (Fable) | S5 | `trade_world_hs2.parquet`, `trade_world_hs4.parquet`, `trade_world_hs2_world_totals.csv`, `config/product_groups.csv`, `macro_pwt.csv`, `macro_resources.csv`, `macro_social.csv` | `charts/s4-*`, `analysis/s4/`
+- Balassa RCA = (Senegal's exports of k / Senegal's total exports) / (world exports of k / world total exports). Show the formula on the chart.
+- RCA by HS2 and by broad group for SEN, CIV, GHA, MLI.
+- Heatmap with year frames (2003, 2008, 2013, 2018, 2023, 2024), color centered at 1 (`zmid`).
+- Top 5 RCA industries (her Problem Set 1 Q1 method).
+- Compute with and without fuels (HS 27), and explain the denominator effect of 2024 oil.
+- Endowments: capital per worker (PWT 11.0), resource rents % GDP (to 2021), human capital, using her abundance measures (factor per worker, or world share of factor vs world share of GDP).
+- H-O verdict in plain English.
+- Done when rows 4.1 to 4.4 are answered (4.5 optional, marked "no data").
+
+Queue done_when: "Rows 4.1-4.4 answered in analysis/s4/takeaways.md, charts/s4-* pass the validator".
+
+## Rules for every analyst (WORKFLOW.md section 3, Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rows of RUBRIC-CHECKLIST.md
+| 4.1 | RCA by sector, compared with 2-3 regional peers |
+| 4.2 | Has comparative advantage shifted over the past decade? Which direction? |
+| 4.3 | Labor-abundant, capital-abundant or resource-rich? Evidence (K/L ratio, resource rents % GDP) |
+| 4.4 | Does RCA match the Heckscher-Ohlin prediction? |
+| 4.5 | What exporters look like (optional, if data exists) |
+
+Guiding principles that apply to every chart: G1 (our own figures from raw data, no copied charts), G2 (rankings, for example "ranks 4th in its region"), G5 (axes, units, footnotes and source on every figure). Section 4 is in her 35% "depth of trade and FDI analysis" bucket, the largest part of the grade.
+
+## DECISIONS.md items that apply
+- G1.5: "Trade totals: WDI for openness and the trade balance. BACI for product mix, partners, RCA and gravity. Senegal series start in 2003."
+- G1.9, the part that applies to you: "Dropped: the WCO HS table (use WITS section names)." So do not use the `hs_section` or `hs_section_name` columns of `config/product_groups.csv`. Use `broad_group`, `sub_group`, `wits_sector` and `hs2_name` (`hs2_name` keeps official HS wording with semicolons, so shorten labels for the site). G1.9 also added dataverse.nl (Penn World Tables) as an approved host, so PWT is cleared.
+- Also settled in Wave 1: "BACI V202601 runs through 2024 and already shows first oil." "Every rank says 'of N' and uses 1 as best."
+
+## Wave 1 source reports (you read these in round 1, re-read only what a check needs)
+- `reviews/wave1/T1.2.md` (BACI trade): the world HS2 and HS4 files and world totals, section 5 (fuels, HS 27), section 7 (product grouping and its judgment calls, for example chapter 71 gold sits in "Fuels and mining"), section 9 (gaps: 2002 is incomplete so start in 2003, and 2024 is the least complete year, so note it wherever 2024 is compared with earlier years). Its candidate AI-CHECKS are in `reviews/ai-checks/T1.2.md`.
+- `reviews/wave1/T1.1.md` (macro), "Flags for the Wave 2 analysts": resource rents stop in 2021, before oil and gas start, so use fuel export shares from trade data for 2022 on. PWT is in 2021 US$: use `cn_per_emp` to compare capital per worker across countries in one year and `rnna_per_emp` for change over time within one country. Its "Ranks" flag lists the N for each index.
+- `reviews/wave1/T1.9.md`, "Useful finds for other agents", the T2.5 bullet: her RCA formula (Ricardo deck, RCA above 1 means comparative advantage), the Problem Set 1 Q1 method (rank a country's top five industries), and her two abundance measures.
+- `reviews/setup-check.md`: row counts and year ranges of every input file.
+
+## Task notes from the queue
+"Resume from progress file reviews/wave2/T2.5.md. Round 1 (Nov 8, 13:39) was cut off by the session limit before it could validate or commit. Its work was committed as is in fbb0707. Cayden (inbox/processed/resume-batch-a.md): do NOT redo it from scratch. Check what already exists against done_when and the WORKFLOW.md task text, finish only what's missing, re-run its scripts if needed, and run the validator."
+
+## Unattended session
+Nobody can answer a permission prompt during this run, so any command outside the allowlist is simply denied. Round 1 hit two denials: inline Python with `#` comment lines inside a quoted argument, and a command writing to /tmp. Put any helper code in a script inside `analysis/s4/` and run it with `.venv/bin/python`. Keep Bash commands simple (ls, cat, head, tail, wc, grep, find, sort, git status or diff, python3, .venv/bin/python). `xargs` and `du` are denied.
+
+## Running alongside you
+Two other section-analysts are resuming at the same time: T2.4 gravity (`analysis/gravity/`, `charts/gravity-*`) and T2.3 openness and trade patterns (`analysis/s3/`, `charts/s3-*`, `content/s3.md`). Write only your own files: `analysis/s4/`, `charts/s4-*`, `content/s4.md`, `reviews/wave2/T2.5.md` and `reviews/ai-checks/T2.5.md`. Do not edit anything in `data/` or `config/`, and do not touch `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `SOURCES.md`, `queue/`, or another section's files. Do not commit. `python3 scripts/validate_charts.py` checks every file in `charts/`. If it fails only on another section's file, that agent is mid-write. Make sure every `s4-*` file passes and say so in your report.
+
+## Finish
+Keep `Status: done` in the progress file. Return your final report as your last message: what you checked, what you changed (or "nothing"), files written, each rubric row with the chart id that answers it, open issues, candidate AI-CHECKS, data requests for data-puller, and anything only Cayden can do.
+```
+
+### 2026-11-08 19:36 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | T2.4 resume gravity regression | session c8a6ef5f-aa76-423d-b95a-798fbe32ace8
+
+```text
+Queue task T2.4: Gravity regression (section id "gravity", shown on the section 3 page) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator restarted you on 2026-11-08 at 19:30. This is attempt 2 of 2. Round 1 (13:39) did the work, then hit the session limit before the round could validate or commit. That work is now committed exactly as it was (commit fbb0707).
+
+Keep a progress file at `reviews/wave2/T2.4.md`. If it already exists, resume from it.
+
+## What this round is (read first)
+Cayden's instruction for this round (`inbox/processed/resume-batch-a.md`): "Do NOT redo these from scratch. For each of T2.5, T2.4 and T2.3: check what already exists against its done_when and its task text in WORKFLOW.md, finish only what's missing, re-run its scripts if needed, and run the validator."
+
+Your progress file already says `Status: done`: `gravity.py`, six `gravity-*` charts (all with `pending_clearance: ["G1.8"]`), `analysis/gravity/takeaways.md`, `results.md` and `results.json`, `gravity_panel.csv`, `dummies.json`, and 5 candidate AI-CHECKS. The orchestrator ran the validator just before launching you: 46/46 chart files pass. So this is a verification pass, not a rebuild:
+1. Read the progress file and confirm every file it lists exists.
+2. `takeaways.md` is written by hand and says its numbers are copied from `results.md`. It was saved at 14:13:12, about ten seconds before the last run of `gravity.py` wrote `results.md`, `results.json` and the charts (14:13:22). Check every number in `takeaways.md` against the final `results.md` and `results.json` (and the chart files where a number comes from a chart), and fix any that differ. A mismatch is a candidate AI-CHECK.
+3. Check the done_when: row 3.7 and X1 answered, and every coefficient (GDP, distance, border, France, ECOWAS, WAEMU and the CFA franc, French language waiting on CEPII, year effects) has its plain-English line.
+4. Go through every bullet of the task text below and confirm an existing chart or takeaway meets it (her PS1 Q2 template, pooled 2003-2024 with year effects, no importer fixed effects, PPML keeping zeros, the predicted vs observed scatter, the log-log distance scatter with bubbles sized by GDP, the comparison with her two benchmarks and Feyrer's, the G1.8 fallback, the ECOWAS fix with Guinea added).
+5. Fix only real gaps. Re-run `.venv/bin/python analysis/gravity/gravity.py` (about 20 seconds) only if an output is missing or a fix needs it.
+6. Run `python3 scripts/validate_charts.py` and confirm every `gravity-*` file passes.
+7. Add a dated line to the progress file log saying what you checked and what you changed, if anything. Keep `Status: done`.
+`content/gravity.md` belongs to Wave 3 task T3.4, so leave it unwritten. If everything already meets the bar, change nothing and say so. Don't regenerate files for their own sake.
+
+## Your task (copied from WORKFLOW.md section 3, T2.4)
+
+**T2.4 Gravity regression** | `section-analyst` (Fable) | S5 | `trade_sen_partner_year.csv`, `trade_bilateral_totals.parquet`, `macro_gdp.csv`, `regions.csv` (capital coordinates), `trade_partner_capitals.csv`, `policy_agreements_dyads_sen.csv`, `config/peers.json` | `charts/gravity-*`, `analysis/gravity/`
+- Follow her Problem Set 1 Q2 template: OLS of log Senegal exports on log partner GDP, log distance, and border, French-language and colony (France) dummies, plus same RTA (WAEMU, ECOWAS) and common currency (WAEMU).
+- Pool 2003-2024 with year effects.
+- Do NOT use importer fixed effects, because with one exporter they would absorb distance.
+- PPML as a robustness check, since it keeps zero-trade partners.
+- Predicted vs observed scatter (her method), plus exports vs distance on log scales with bubbles sized by GDP.
+- Compare the distance elasticity with her benchmarks (-1.12 in 2000, -1.46 in 2024) and Feyrer's Suez estimate (-0.46).
+- Distances: fallback per G1.8 now, swap to CEPII if cleared.
+- Fix ECOWAS membership: AES exits apply from 2025, outside the BACI years. Add Guinea to ECOWAS.
+- Done when row 3.7 is answered and every coefficient has a plain-English line.
+
+Queue done_when: "Row 3.7 answered, every coefficient has a plain-English line, charts/gravity-* pass".
+
+## Rules for every analyst (WORKFLOW.md section 3, Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rows of RUBRIC-CHECKLIST.md
+| 3.7 | Does trade follow gravity? (our regression) |
+| X1 | Gravity regression (OLS + PPML) with plain-English results | (one of "Our extras")
+
+Guiding principles that apply to every chart: G1 (our own figures from raw data, no copied charts), G2 (rankings), G5 (axes, units, footnotes and source on every figure). Gravity is on the critical path and in her 35% "depth of trade and FDI analysis" bucket.
+
+## DECISIONS.md items that apply
+- G1.8: "Gravity distances: CEPII Gravity dataset, pending Ramondo. Fallback now: great-circle distance between capitals from World Bank coordinates, dropping the 17 partners without coordinates (under 1% of trade)." What agents do: "Build on the fallback. Swap in CEPII if cleared. Flag CIV's point (labeled Yamoussoukro, sits at Abidjan)." Every chart that rests on the fallback carries `"pending_clearance": ["G1.8"]`. Ramondo has not replied yet, so the fallback still stands.
+- G1.5: "BACI for product mix, partners, RCA and gravity. Senegal series start in 2003."
+- G1.9: Official texts (ECOWAS Commission, African Union and AfCFTA Secretariat, USTR, Senegal's Journal officiel) are for dates and legal status only and are pending Ramondo. Natural Earth was dropped (it was only a coordinate check, never data). A membership fact that rests only on ecowas.int carries `"pending_clearance": ["G1.9"]` and uses its approved fallback (BCEAO chronology for the 29 Jan 2025 exits, WTO RTA database for membership).
+- Also settled in Wave 1: "Peer set and bloc dates in `config/peers.json` are verified (T1.5). Burkina Faso, Mali and Niger left ECOWAS on 29 Jan 2025 (BCEAO) and stay in WAEMU." In `config/peers.json`, `blocs` is current membership and `ecowas_exit` marks the 2025 exits. Apply the ECOWAS fix inside your analysis code, not by editing `data/clean/` or `config/`.
+
+## Known data gap: border, language and colony dummies
+No file in `data/clean/` has contiguity, common-language or colonial-tie variables. Those are what Ramondo's pending CEPII clearance covers (G1.8). The fallback in `SOURCES.md` ("Needs clearance" table) is: "Language and colony dummies coded from WDI country metadata and her lecture." Senegal's land neighbours are in `research/profile-brief.md` (facts table and "Borders" paragraph), cited to approved World Bank and WTO documents. Never hand-code a dummy from memory. Each dummy must come from a cited approved source, through a file or a documented mapping in `analysis/gravity/` that names that source. If a dummy has no approved basis, leave it out of the main specification, say in `takeaways.md` which coefficient waits on CEPII, and list CEPII Gravity as a data-puller request for when Ramondo clears it. Her benchmark elasticities come from her gravity deck (slide 8) and the Feyrer reading (slide 27), as `reviews/wave1/T1.9.md` records. Cite them as class references wherever they appear.
+
+## Wave 1 source reports (you read these in round 1, re-read only what a check needs)
+- `reviews/wave1/T1.2.md` (BACI trade): section 8 (partner capitals: 17 partners without World Bank coordinates, 0.88% of trade, and Mali's point about 115 km from Bamako) and section 9 (gaps: start in 2003, 2024 least complete, and "BACI lists only positive flows", so build the zero-trade partners for PPML from the partner list). Candidate AI-CHECKS: `reviews/ai-checks/T1.2.md`.
+- `reviews/wave1/T1.1.md` (macro): `macro_gdp.csv` and `regions.csv`, including the flag on capital coordinates (official capitals vs main commercial cities, your call to document).
+- `reviews/wave1/T1.5.md` (policy): `policy_agreements_dyads_sen.csv` (DESTA dyads with AES exit flags) and its note "use with care. Fix the AES exit and add Guinea to ECOWAS". Candidate AI-CHECKS: `reviews/ai-checks/T1.5.md`.
+- `reviews/wave1/T1.9.md`, "Useful finds for other agents", the T2.4 bullet: Problem Set 1 Q2 is her exact template, her benchmarks, and why importer fixed effects are out.
+- `reviews/setup-check.md`: row counts and year ranges of every input file.
+
+## Task notes from the queue
+"Resume from progress file reviews/wave2/T2.4.md. Round 1 (Nov 8, 13:39) was cut off by the session limit before it could validate or commit. Its work was committed as is in fbb0707. Cayden (inbox/processed/resume-batch-a.md): do NOT redo it from scratch. Check what already exists against done_when and the WORKFLOW.md task text, finish only what's missing, re-run its scripts if needed, and run the validator."
+
+## Unattended session
+Nobody can answer a permission prompt during this run, so any command outside the allowlist is simply denied. Round 1 hit two denials: inline Python with `#` comment lines inside a quoted argument, and a command writing to /tmp. Put any helper code in a script inside `analysis/gravity/` and run it with `.venv/bin/python`. Keep Bash commands simple (ls, cat, head, tail, wc, grep, find, sort, git status or diff, python3, .venv/bin/python). `xargs` and `du` are denied.
+
+## Running alongside you
+Two other section-analysts are resuming at the same time: T2.5 comparative advantage (`analysis/s4/`, `charts/s4-*`, `content/s4.md`) and T2.3 openness and trade patterns (`analysis/s3/`, `charts/s3-*`, `content/s3.md`). Write only your own files: `analysis/gravity/`, `charts/gravity-*`, `reviews/wave2/T2.4.md` and `reviews/ai-checks/T2.4.md`. Do not edit anything in `data/` or `config/`, and do not touch `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `SOURCES.md`, `queue/`, or another section's files. Do not commit. `python3 scripts/validate_charts.py` checks every file in `charts/`. If it fails only on another section's file, that agent is mid-write. Make sure every `gravity-*` file passes and say so in your report.
+
+## Finish
+Keep `Status: done` in the progress file. Return your final report as your last message: what you checked, what you changed (or "nothing"), files written, row 3.7 and X1 with the chart ids that answer them, each coefficient with its plain-English line, open issues, candidate AI-CHECKS, data requests for data-puller, and anything only Cayden can do.
+```
+
+### 2026-11-08 19:36 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | T2.3 resume openness and trade | session c8a6ef5f-aa76-423d-b95a-798fbe32ace8
+
+```text
+Queue task T2.3: Openness and trade patterns (section 3) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator restarted you on 2026-11-08 at 19:30. This is attempt 2 of 2. Round 1 (13:39) did most of the work, then hit the session limit before it could finish, validate or commit. That work is now committed exactly as it was (commit fbb0707).
+
+Keep a progress file at `reviews/wave2/T2.3.md`. If it already exists, resume from it.
+
+## What this round is (read first)
+Cayden's instruction for this round (`inbox/processed/resume-batch-a.md`): "Do NOT redo these from scratch. For each of T2.5, T2.4 and T2.3: check what already exists against its done_when and its task text in WORKFLOW.md, finish only what's missing, re-run its scripts if needed, and run the validator."
+
+Your progress file says `Status: in progress`. Plan steps 1 to 9 are ticked, but its log only records step 1. Left: step 10 (validator), step 11 (candidate AI-CHECKS) and step 12 (final report). Three things the orchestrator found on disk:
+- `analysis/s3/takeaways.md` and `content/s3.md` were rendered at 14:14:40. After that, `structure.py` (14:15:38) and `write_text.py` (14:17:18) were edited, and `structure.py` was re-run (`analysis/s3/facts/structure.json` and the structure charts at 14:17:22). The text was not re-rendered after those edits, so it is probably stale.
+- `run_all.py` writes `analysis/s3/facts.json`, and that file does not exist, so `run_all.py` has never completed.
+- `reviews/ai-checks/T2.3.md` already exists (written 14:16) with candidate entries.
+The orchestrator ran the validator just before launching you: 46/46 chart files pass, including all 26 `s3-*` files. So:
+1. Read the progress file and confirm every file it lists exists.
+2. Run `.venv/bin/python analysis/s3/run_all.py` once, so the charts, `facts.json`, `takeaways.md` and `content/s3.md` all come from the current code. Then run `.venv/bin/python analysis/s3/checks.py` (sanity checks, prints only).
+3. Check `analysis/s3/takeaways.md` against the done_when and each of rows 3.1 to 3.6: one or two plain sentences per row, the chart id that shows it, and a global and Sub-Saharan Africa rank "of N" wherever an index is involved (openness, partner HHI).
+4. Go through every bullet of the task text below and confirm an existing chart or takeaway meets it.
+5. Fix only real gaps, re-running the script a fix touches and then `run_all.py`.
+6. Step 10: run `python3 scripts/validate_charts.py` and confirm every `s3-*` file passes.
+7. Step 11: read `reviews/ai-checks/T2.3.md` and add only entries that are missing.
+8. Step 12: tick the remaining steps, add dated log lines, set `Status: done`, and write the final report into the progress file.
+Don't rebuild finished scripts or change working analysis for its own sake.
+
+## Your task (copied from WORKFLOW.md section 3, T2.3)
+
+**T2.3 Openness and trade patterns** | `section-analyst` (Fable) | S5 | `macro_trade.csv`, `trade_sen_hs6.parquet`, `trade_sen_partner_year.csv`, `trade_peers_totals.csv`, `config/product_groups.csv`, `trade_sen_baci_vs_wdi.csv`, `trade_sen_comtrade_preview.csv`, `trade_sen_fuels_hs27.csv` | `charts/s3-*`, `analysis/s3/`
+- Openness (X+M)/GDP vs peers and Sub-Saharan Africa from WDI (G1.5).
+- Goods and services balances charted separately (WDI BoP, Senegal to 2023, noted).
+- Export and import structure by broad group (BACI).
+- Top partners and partner concentration (HHI) vs peers.
+- 2003-2024 composition shift toward or away from commodities, manufacturing and services.
+- 2025 fuels point from Comtrade, marked as Senegal's own report.
+- BACI vs WDI import gap explained as a data-quality note.
+- Done when rows 3.1 to 3.6 are answered.
+
+Queue done_when: "Rows 3.1-3.6 answered, charts/s3-* pass".
+
+## Rules for every analyst (WORKFLOW.md section 3, Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rows of RUBRIC-CHECKLIST.md
+| 3.1 | Openness (X+M)/GDP over time vs regional peers |
+| 3.2 | Trade balance, goods and services charted separately |
+| 3.3 | Export and import structure by product |
+| 3.4 | Major trading partners |
+| 3.5 | Geographic concentration: depends on one or two partners? |
+| 3.6 | 20-year evolution: toward/away from manufacturing, services, commodities? |
+
+Row 3.7 (gravity) belongs to T2.4, which is resuming at the same time. Guiding principles that apply to every chart: G1 (our own figures from raw data, no copied charts), G2 (rankings, for example openness rank of N globally and in Sub-Saharan Africa), G5 (axes, units, footnotes and source on every figure). Section 3 is in her 35% "depth of trade and FDI analysis" bucket.
+
+## DECISIONS.md items that apply
+- G1.5: "Trade totals: WDI for openness and the trade balance. BACI for product mix, partners, RCA and gravity. Senegal series start in 2003." What agents do: "Footnote the BACI vs WDI import gap (31-56%, mostly partner over-reporting) as a data-quality point." Compute the gap yourself from `trade_sen_baci_vs_wdi.csv` rather than copying that range.
+- G1.3: "GDP basis = World Bank WDI for every '% of GDP'."
+- G1.9, the part that applies to you: "Dropped: the WCO HS table (use WITS section names)." So do not use the `hs_section` or `hs_section_name` columns of `config/product_groups.csv`. Use `broad_group`, `sub_group` and `wits_sector`.
+- Also settled in Wave 1: "BACI V202601 runs through 2024 and already shows first oil. Comtrade (Senegal's own report, keyless preview) has 2025 totals. No API key is needed for now." And "Peer set and bloc dates in `config/peers.json` are verified (T1.5)", which matters for the export-destinations-by-bloc chart.
+
+## Wave 1 source reports (you read these in round 1, re-read only what a check needs)
+- `reviews/wave1/T1.2.md` (BACI trade): section 4 (BACI vs WDI for Senegal and why imports differ), section 5 (fuels, HS 27), section 6 (Comtrade, no key), section 7 (product grouping: use `broad_group` and `sub_group` for labels, `hs2_name` has semicolons), section 9 (gaps: 2002 is incomplete so start in 2003, 2024 is the least complete year, and Comtrade 2024-2025 is in HS 2022 codes while BACI is HS 2002, so HS2 totals compare but some HS6 codes do not). Candidate AI-CHECKS: `reviews/ai-checks/T1.2.md`.
+- `reviews/wave1/T1.1.md` (macro): `macro_trade.csv`, and the flag that Senegal's BoP goods and services series end in 2023 while the national-accounts trade series reach 2025. Its "Ranks" flag explains how to count N.
+- `reviews/wave1/T1.9.md`: the section 3 class links (openness ratio, goods vs services measurement, current account parts, East Asia's RCA shift), useful for framing.
+- `reviews/setup-check.md`: row counts and year ranges of every input file.
+
+## Task notes from the queue
+"Resume from progress file reviews/wave2/T2.3.md. Round 1 (Nov 8, 13:39) was cut off by the session limit before it could validate or commit. Its work was committed as is in fbb0707. Cayden (inbox/processed/resume-batch-a.md): do NOT redo it from scratch. Check what already exists against done_when and the WORKFLOW.md task text, finish only what's missing, re-run its scripts if needed, and run the validator."
+
+## Unattended session
+Nobody can answer a permission prompt during this run, so any command outside the allowlist is simply denied. Round 1 hit two denials: inline Python with `#` comment lines inside a quoted argument, and a command writing to /tmp. Put any helper code in a script inside `analysis/s3/` and run it with `.venv/bin/python`. Keep Bash commands simple (ls, cat, head, tail, wc, grep, find, sort, git status or diff, python3, .venv/bin/python). `xargs` and `du` are denied.
+
+## Running alongside you
+Two other section-analysts are resuming at the same time: T2.5 comparative advantage (`analysis/s4/`, `charts/s4-*`, `content/s4.md`) and T2.4 gravity (`analysis/gravity/`, `charts/gravity-*`). Write only your own files: `analysis/s3/`, `charts/s3-*`, `content/s3.md`, `reviews/wave2/T2.3.md` and `reviews/ai-checks/T2.3.md`. Do not edit anything in `data/` or `config/`, and do not touch `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `SOURCES.md`, `queue/`, or another section's files. Do not commit. `python3 scripts/validate_charts.py` checks every file in `charts/`. If it fails only on another section's file, that agent is mid-write. Make sure every `s3-*` file passes and say so in your report.
+
+## Finish
+Set `Status: done` in the progress file. Return your final report as your last message: what you checked, what you changed, files written, each rubric row with the chart id that answers it, open issues, candidate AI-CHECKS, data requests for data-puller, and anything only Cayden can do.
+```

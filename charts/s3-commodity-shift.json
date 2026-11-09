@@ -230,8 +230,8 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "Manufactures = HS chapters 28 to 96 except 71 and the non-ferrous metal chapters 74 to 81, following UNCTAD's 'Manufactured goods (SITC 5 to 8 less 667 and 68)' approximated at the HS2 chapter level (config/product_groups.csv, commodity_or_manufacture). The rest are primary commodities: food, fish, agricultural raw materials, fuels, ores, gold. Whole chapters are assigned, so cement (a manufacture in SITC) counts as a commodity and raw cotton as a manufacture. Exports only, BACI.",
- "takeaway": "Senegal's manufactures share of goods exports went from 40.6% in 2003 to 20.4% in 2024. Cote d'Ivoire: 26.1% to 18.7%. Ghana: 14.9% to 6.1%. Mali: 95.3% to 19.3%. Senegal remains more manufacturing-heavy than its peers but is drifting toward commodities.",
+ "note": "Manufactures = HS chapters 28 to 96 except 71 and the non-ferrous metal chapters 74 to 81, following UNCTAD's 'Manufactured goods (SITC 5 to 8 less 667 and 68)' approximated at the HS2 chapter level (config/product_groups.csv, commodity_or_manufacture). The rest are primary commodities: food, fish, agricultural raw materials, fuels, ores, gold. Whole chapters are assigned, so cement (a manufacture in SITC) counts as a commodity and raw cotton as a manufacture. Exports only, BACI. Mali's 2003 value is an artefact of this rule: HS 52 (cotton, sub-group 'Textiles and clothing') was 84.1% of its 0.20 billion USD of recorded BACI exports that year and is counted as a manufacture, while HS 71 (gold) was 0.7% of its recorded exports in 2003 against 55.8% in 2024, so its early BACI exports are small and cotton-heavy.",
+ "takeaway": "Senegal's manufactures share of goods exports went from 40.6% in 2003 to 20.4% in 2024. Cote d'Ivoire: 26.1% to 18.7%. Ghana: 14.9% to 6.1%. Mali: 95.3% to 19.3%. Mali's 2003 figure is HS 52 (cotton) counted as a manufacture, see the note. Senegal remains more manufacturing-heavy than its peers but is drifting toward commodities.",
  "rubric_rows": [
   "3.6"
  ],
