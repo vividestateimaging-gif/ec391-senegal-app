@@ -1,0 +1,138 @@
+{
+ "periods": [
+  "2023-01",
+  "2026-09"
+ ],
+ "first_oil": {
+  "date": "2024-06-11",
+  "quote": "First Oil de Sangomar (11 juin)",
+  "month": "2024-06"
+ },
+ "first_gas": {
+  "date": "2024-12-31",
+  "quote": "Grand Tortue Ahmeyim (GTA, 31 décembre)",
+  "month": "2024-12"
+ },
+ "lng_first_month": "2025-05",
+ "lng_first_value_bn": 9.004,
+ "lng_first_kt": 35.721,
+ "crude_first_printed_month": "2023-06",
+ "crude_missing_months": [
+  "2023-01",
+  "2023-02",
+  "2023-03",
+  "2023-04",
+  "2023-05"
+ ],
+ "crude_pre_first_oil_bn": {
+  "2023_from_first_print": 10.701,
+  "2024_jan_may": 8.382
+ },
+ "crude_2024_jun_jul_aug_bn": [
+  2.23,
+  0.199,
+  0.528
+ ],
+ "crude_2024_jun_kt": 4.662,
+ "first_large_crude_month": "2024-09",
+ "first_large_crude_bn": 117.459,
+ "first_large_crude_kt": 333.141,
+ "first_large_crude_share_pct": 27.7873,
+ "large_share_rule_pct": 10.0,
+ "jul_2024_other_products_bn": 163.522,
+ "jul_2024_other_products_kt": 298.125,
+ "unit_value_fcfa_per_kg": {
+  "other_products_2024_06": 555.8623,
+  "other_products_2024_07": 548.5015,
+  "other_products_2024_08": 552.865,
+  "crude_first_large": 352.5804
+ },
+ "years": {
+  "2023": {
+   "months": 12,
+   "crude_bn": 10.701,
+   "crude_mt": 0.0427,
+   "lng_bn": 0.0,
+   "lng_kt": 0.0,
+   "other_products_bn": 676.439,
+   "exports_bn": 3223.9303,
+   "hs27_bn": 692.401,
+   "hs27_pct": 21.4769,
+   "crude_lng_pct": 0.3319,
+   "crude_unit_fcfa_per_kg": 250.433,
+   "imports_crude_mt": 1.3182
+  },
+  "2024": {
+   "months": 12,
+   "crude_bn": 464.556,
+   "crude_mt": 1.4279,
+   "lng_bn": 0.0,
+   "lng_kt": 0.0,
+   "other_products_bn": 791.942,
+   "exports_bn": 3909.0579,
+   "hs27_bn": 1256.542,
+   "hs27_pct": 32.1444,
+   "crude_lng_pct": 11.8841,
+   "crude_unit_fcfa_per_kg": 325.3325,
+   "imports_crude_mt": 1.1753
+  },
+  "2025": {
+   "months": 12,
+   "crude_bn": 1527.996,
+   "crude_mt": 5.1199,
+   "lng_bn": 115.868,
+   "lng_kt": 593.346,
+   "other_products_bn": 860.646,
+   "exports_bn": 5805.6261,
+   "hs27_bn": 2504.516,
+   "hs27_pct": 43.1395,
+   "crude_lng_pct": 28.315,
+   "crude_unit_fcfa_per_kg": 298.4433,
+   "imports_crude_mt": 1.4209
+  },
+  "2026": {
+   "months": 9,
+   "crude_bn": 1543.32,
+   "crude_mt": 4.2875,
+   "lng_bn": 219.372,
+   "lng_kt": 960.887,
+   "other_products_bn": 557.678,
+   "exports_bn": 5103.4517,
+   "hs27_bn": 2320.387,
+   "hs27_pct": 45.467,
+   "crude_lng_pct": 34.5392,
+   "crude_unit_fcfa_per_kg": 359.9547,
+   "imports_crude_mt": 1.0169
+  }
+ },
+ "jan_sep": {
+  "2025": {
+   "crude_bn": 1160.635,
+   "crude_mt": 3.79,
+   "lng_bn": 66.101,
+   "exports_bn": 4097.6195
+  },
+  "2026": {
+   "crude_bn": 1543.32,
+   "crude_mt": 4.2875,
+   "lng_bn": 219.372,
+   "exports_bn": 5103.4517
+  }
+ },
+ "jan_sep_change_pct": {
+  "crude_bn": 32.972,
+  "crude_mt": 13.1288,
+  "crude_unit_value": 17.5404
+ },
+ "crude_2025_month_min_max_bn": [
+  36.253,
+  303.079
+ ],
+ "crude_2025_month_min_max_period": [
+  "2025-01",
+  "2025-02"
+ ],
+ "two_version_months_exports_value": [
+  "2025-12"
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "id": "s9-current-account",
+ "title": "The current account swing: Senegal, 2010-2025, three sources and the World Bank's forecast to 2028",
+ "subtitle": "Percent of GDP. IMF WEO (main), BCEAO and World Bank MPO (dotted), IMF trade balance (dashed), peers via the switcher",
+ "type": "line",
+ "x_label": "Year",
+ "y_label": "Balance, percent of GDP",
+ "units": "percent of GDP",
+ "peer_switcher": true,
+ "events": [
+  {
+   "id": "first_oil",
+   "x": 2024,
+   "date": "2024-06-11",
+   "label": "First oil (June 2024)",
+   "description": "Sangomar first oil on 11 June 2024 (BCEAO).",
+   "priority": "core",
+   "sources": [
+    "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024"
+   ]
+  }
+ ],
+ "preliminary_x": [
+  2025,
+  2026,
+  2027,
+  2028
+ ],
+ "rank": {
+  "global": 96,
+  "global_n": 192,
+  "regional": 15,
+  "regional_n": 47,
+  "year": 2025,
+  "index": "Current account balance, % of GDP, IMF WEO (1 = largest surplus)"
+ },
+ "data": {
+  "series": [
+   {
+    "name": "Current account (IMF WEO)",
+    "iso3": "SEN",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     -3.5,
+     -6.5,
+     -8.8,
+     -8.3,
+     -7.0,
+     -5.7,
+     -4.2,
+     -7.3,
+     -8.8,
+     -7.9,
+     -11.9,
+     -12.1,
+     -19.9,
+     -19.8,
+     -11.5,
+     -1.2
+    ]
+   },
+   {
+    "name": "Trade balance, goods and services (IMF Africa REO)",
+    "iso3": "SEN",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     -11.9165,
+     -14.0972,
+     -16.345,
+     -15.8132,
+     -14.2654,
+     -12.1282,
+     -10.3232,
+     -12.8693,
+     -13.9147,
+     -12.3074,
+     -12.3097,
+     -10.8937,
+     -17.3692,
+     -17.3329,
+     -12.2156,
+     -1.1381
+    ],
+    "dash": "dash"
+   },
+   {
+    "name": "Current account (BCEAO balance of payments)",
+    "iso3": "SEN",
+    "x": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "y": [
+     -8.1,
+     -10.9,
+     -12.1,
+     -19.9,
+     -19.8,
+     -11.3
+    ],
+    "dash": "dot"
+   },
+   {
+    "name": "Current account (World Bank MPO April 2026, with forecast)",
+    "iso3": "SEN",
+    "x": [
+     2023,
+     2024,
+     2025,
+     2026,
+     2027,
+     2028
+    ],
+    "y": [
+     -19.8,
+     -12.5,
+     -5.5,
+     -6.2,
+     -5.1,
+     -5.1
+    ],
+    "dash": "dot",
+    "forecast": true
+   },
+   {
+    "name": "Côte d'Ivoire current account (IMF WEO)",
+    "iso3": "CIV",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     1.4,
+     7.5,
+     -0.9,
+     -1.0,
+     1.0,
+     -0.4,
+     -0.9,
+     -2.0,
+     -3.9,
+     -2.2,
+     -3.1,
+     -3.9,
+     -7.6,
+     -8.0,
+     -4.5,
+     -0.6
+    ]
+   },
+   {
+    "name": "Ghana current account (IMF WEO)",
+    "iso3": "GHA",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     -6.1,
+     -6.6,
+     -8.8,
+     -9.1,
+     -6.8,
+     -5.7,
+     -5.1,
+     -3.3,
+     -3.0,
+     -2.2,
+     -2.5,
+     -2.8,
+     -2.3,
+     -0.8,
+     1.8,
+     8.1
+    ]
+   },
+   {
+    "name": "Mali current account (IMF WEO)",
+    "iso3": "MLI",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     -9.2,
+     -4.2,
+     -1.8,
+     -2.4,
+     -4.0,
+     -4.5,
+     -6.1,
+     -6.1,
+     -4.1,
+     -6.3,
+     -1.8,
+     -6.4,
+     -6.5,
+     -6.5,
+     -4.3,
+     0.1
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "IMF DataMapper, World Economic Outlook (October 2026), BCA_NGDPD: current account balance, % of GDP, all economies",
+   "url": "https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), BT_GDP: trade balance, % of GDP",
+   "url": "https://www.imf.org/external/datamapper/api/v1/BT_GDP/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), BX_GDP: exports of goods and services, % of GDP",
+   "url": "https://www.imf.org/external/datamapper/api/v1/BX_GDP/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), TTT: terms of trade, 2010 = 100",
+   "url": "https://www.imf.org/external/datamapper/api/v1/TTT/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), BFD_GDP: net FDI, % of GDP",
+   "url": "https://www.imf.org/external/datamapper/api/v1/BFD_GDP/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Tableau 1 (current account, % of GDP)",
+   "url": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028)",
+   "url": "https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Current account balance in percent of GDP. The main line is the IMF World Economic Outlook (October 2026). Two other approved sources disagree for the oil years: BCEAO's balance of payments report gives -11.3% for 2024 and the World Bank's April 2026 outlook -12.5% for 2024 and -5.5% for 2025, against the IMF's -11.5% and -1.2%. The gap for 2025 is large, so the size of the 2025 swing is uncertain even if its direction is not. The dashed line is the IMF Africa REO trade balance in goods and services. Exports of goods and services were 22.8% of GDP in 2023 and 32.4% in 2025, and the terms of trade index (2010 = 100) went from 93 in 2022 to 121 in 2025. Net FDI fell from 15.4% of GDP in 2023 to 3.3% in 2025 on the IMF series as the platforms moved from building to producing (chart s6-inflows-gdp shows the WDI-basis FDI series, where 2025 is preliminary). Senegal's 2025 current account ranks 96 of 192 worldwide and 15 of 47 in Sub-Saharan Africa (1 = largest surplus), from 183 of 192 worldwide and 46 of 47 in Sub-Saharan Africa in 2023. All ratios are each source's own, on its GDP basis (G1.3 footnote), because WDI's current account series for Senegal stops in 2023 (chart s3-current-account).",
+ "takeaway": "The external side moved first and fastest: the current account deficit went from 19.8% of GDP in 2023, when the platforms were being built with imported equipment and foreign money, to 11.5% in 2024 and 1.2% in 2025 on the IMF's numbers (the World Bank puts the 2025 deficit at 5.5%). Senegal's rank moved from 183 of 192 worldwide and 46 of 47 in Sub-Saharan Africa to 96 of 192 worldwide and 15 of 47 in Sub-Saharan Africa (1 = largest surplus). This is the Norway pattern from class: borrow while you build, then export.",
+ "rubric_rows": [
+  "9.1",
+  "9.2"
+ ],
+ "script": "analysis/s9/external_fiscal.py",
+ "section": "9"
+}

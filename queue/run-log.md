@@ -231,3 +231,30 @@
   - Permission denials: one. D-ANSD's grep with an escape code (looking for CR characters in `MANIFEST.csv`) was denied, and a Python helper did the same check. Prompt-log hook: all three subagent prompts logged at 01:24 to 01:25, no hook errors.
   - Commit size: about 136 MB of new files, almost all of it the 39 ANSD PDFs under 5 MB. The 6 over 5 MB are git-ignored, with SHA-256 in the manifest.
   - Next round: T2.9 case study (case-study-lead, Fable), alone, since T2.10 waits on it.
+    - **Investment ranks:** they leave out countries under 1 million people and 24 financial centres named by UNCTAD. The UK stays in. Approve the rule or change it.
+    - **Why firms invest:** the split of 2024 investment into "after resources" and "after the local market" is our own grouping of the central bank's sector names. Approve or change it.
+    - **Late-2025 trade totals:** ANSD published three of them in two versions. The agent used the June 2026 re-posting, which matches ANSD's own year-to-date total and UN Comtrade. The oil and gas numbers are the same in both. Confirm the choice.
+    - **AI-check entries:** 14 new candidates need your "Our take", which makes 47 in total.
+    
+    **Optional, using your browser:**
+    - Save UNCTAD's page on the 2025 Woodside v. Senegal case so the trade policy page can name the investor.
+    - Check whether UNCTAD has a newer Senegal non-tariff measure list. The one we use is from 2012.
+    
+    **Other notes:**
+    - I added hand-off notes for the case study, the Wave 2 merge and the site build. One of them: the 2025 investment point should be drawn lighter, and the site can't do that yet.
+    - One command by the bulletin agent was blocked by the permission settings, and it did the same check another way. The prompt log recorded all three agent prompts with no errors.
+    - This commit added about 136 MB to the repo, almost all of it 39 bulletin PDFs. Each is under the 5 MB limit for committed files. The six larger ones are kept out of git, with checksums in the data list.
+    
+    I created no new fix tasks. The next round runs the case study (T2.9) on its own, since the Wave 2 merge waits on it.
+- 02:18 round 3 started
+    You've hit your session limit · resets 5:20am (America/New_York)
+- 02:25 usage limit, sleeping 177 min
+- 05:23 round 3 started
+- 06:02 round 3 (orchestrator): inbox empty. T2.9 was still `running` from the 02:18 try, which the session limit cut off at 02:25 after it had written only a plan (`reviews/wave2/T2.9.md`) and `analysis/s9/explore_inputs.py`. Reset it to resume from the progress file and ran it alone as attempt 2 of 2 (case-study-lead, Fable, max effort). Launched 05:25, finished 05:56 (31 minutes).
+  - T2.9 done: rows 9.1, 9.2 and X2 answered in `analysis/s9/takeaways.md` with 10 stated limits and global and SSA ranks with direction. 14 s9 charts. Verdict: no Dutch disease visible after 19 months, the live risk is fiscal (IMF debt 127.7% of GDP in 2025, 181 of 190, 45 of 46 in SSA). New clean file `s9_case_timeline.csv` (20 dated facts, each quote checked against its raw file), one manifest row. No downloads.
+  - Validator 142/142. `analysis/s9/check_numbers.py` all pass. The orchestrator re-ran `analysis/s9/run_all.py`: one combined hash over the 14 charts, takeaways, 7 facts files, the clean file and both manifests was identical before and after, and the manifest row did not duplicate. Every change sat inside T2.9's allowed paths (git status checked against the pre-launch snapshot).
+  - Orchestrator spot check, recomputed from `data/clean/`: IMF debt 127.7% in 2025 (181 of 190, 45 of 46) and 120.6% in 2023 (179 of 190, 43 of 46). Current account -19.8%, -11.5% and -1.2% (2023-2025), rank 183 of 192 to 96 of 192. Inflation 1.4% in 2025 (46 of 193, 11 of 47). Growth 6.7% (22 of 193, 8 of 47). REER +8.2% and NEER +13.3% (2022-2025). Non-oil growth 3.0% and 2.2% against a 6.2% mean in 2015-2019. WDI inflation gap with the euro area -1.45 and -1.01 points (2024, 2025). Comtrade 2025 crude and gas 28.5% of 9.97 bn USD. ANSD crude tonnes Jan-Sep 2026 +13.1% on Jan-Sep 2025, 2025 crude months 36.3 to 303.1 bn FCFA. All match the agent.
+  - Orchestrator findings: the s9-export-mix note ends "so they are not re-exports of Sangomar crude", which goes past what the crude import data show. The 2016 gas find is called GTA while the cited IMF quote does not name it. s9's 13.6% (crude and gas, 2024) sits next to s3's 13.5% (crude only). The progress file gave a guessed finish time (07:10), now corrected. Two AI-CHECK candidates added to `reviews/ai-checks/T2.9.md` (6 in the file, 53 in total).
+  - Queue notes added: T2.10 merge items 3 to 6 (refinery wording in s4 and s9, 13.5 vs 13.6, the GTA wording), T3.3 hand-offs, the extra s9 chart fields for T4.1, and T2.9's Gate 2 items for G2-REVIEW.
+  - New fix tasks: none. Permission denials: one in the orchestrator session (a shell redirect to /tmp for a hash file, done another way). The agent's report mentions none. Prompt-log hook: the T2.9 prompt was logged at 05:25, no hook errors.
+  - Next round: T2.10 Wave 2 merge (main), then G2-REVIEW.

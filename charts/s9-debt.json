@@ -1,0 +1,293 @@
+{
+ "id": "s9-debt",
+ "title": "Oil arrived into a debt crisis: general government gross debt, 2010-2025, with the World Bank's line to 2028",
+ "subtitle": "Percent of GDP, IMF WEO for Senegal and peers, World Bank MPO April 2026 for Senegal (dotted)",
+ "type": "line",
+ "x_label": "Year",
+ "y_label": "Gross government debt, percent of GDP",
+ "units": "percent of GDP",
+ "peer_switcher": true,
+ "events": [
+  {
+   "id": "first_oil",
+   "x": 2024,
+   "date": "2024-06-11",
+   "label": "First oil (June 2024)",
+   "description": "Sangomar first oil on 11 June 2024 (BCEAO).",
+   "priority": "core",
+   "sources": [
+    "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024"
+   ]
+  }
+ ],
+ "preliminary_x": [
+  2025,
+  2026,
+  2027,
+  2028
+ ],
+ "rank": {
+  "global": 181,
+  "global_n": 190,
+  "regional": 45,
+  "regional_n": 46,
+  "year": 2025,
+  "index": "General government gross debt, % of GDP, IMF WEO (1 = lowest)"
+ },
+ "data": {
+  "series": [
+   {
+    "name": "Senegal (IMF WEO, general government)",
+    "iso3": "SEN",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     34.6,
+     32.9,
+     34.5,
+     36.9,
+     42.4,
+     44.5,
+     47.5,
+     61.1,
+     61.5,
+     79.5,
+     90.5,
+     98.9,
+     106.9,
+     120.6,
+     136.1,
+     127.7
+    ]
+   },
+   {
+    "name": "Senegal (World Bank MPO April 2026, with forecast)",
+    "iso3": "SEN",
+    "x": [
+     2023,
+     2024,
+     2025,
+     2026,
+     2027,
+     2028
+    ],
+    "y": [
+     111.0,
+     122.7,
+     118.9,
+     118.7,
+     119.3,
+     118.2
+    ],
+    "dash": "dot",
+    "forecast": true
+   },
+   {
+    "name": "Côte d'Ivoire",
+    "iso3": "CIV",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     45.6,
+     50.0,
+     24.7,
+     24.6,
+     26.7,
+     29.2,
+     31.1,
+     32.6,
+     35.3,
+     37.2,
+     46.3,
+     50.2,
+     56.0,
+     56.7,
+     59.5,
+     57.1
+    ]
+   },
+   {
+    "name": "Ghana",
+    "iso3": "GHA",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     32.9,
+     31.2,
+     35.5,
+     42.9,
+     50.1,
+     53.9,
+     55.9,
+     57.0,
+     62.0,
+     62.9,
+     79.1,
+     86.9,
+     92.7,
+     79.1,
+     70.1,
+     48.8
+    ]
+   },
+   {
+    "name": "Mali",
+    "iso3": "MLI",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     21.8,
+     20.1,
+     21.3,
+     22.2,
+     22.6,
+     25.8,
+     30.1,
+     30.1,
+     31.4,
+     34.3,
+     39.8,
+     43.2,
+     42.9,
+     44.2,
+     44.0,
+     40.3
+    ]
+   },
+   {
+    "name": "Sub-Saharan Africa (IMF aggregate)",
+    "iso3": "SSF",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     22.7,
+     24.5,
+     24.3,
+     26.0,
+     28.8,
+     32.9,
+     37.5,
+     39.7,
+     42.1,
+     44.4,
+     51.4,
+     51.4,
+     51.9,
+     56.6,
+     57.4,
+     56.8
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "IMF DataMapper, World Economic Outlook (October 2026), GGXWDG_NGDP: general government gross debt, % of GDP, all economies",
+   "url": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028)",
+   "url": "https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF Press Release 25/282 (26 Aug 2025): debt revision after the audit",
+   "url": "https://www.imf.org/en/news/articles/2025/08/26/pr25282-senegal-imf-staff-concludes-visit",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "General government gross debt in percent of GDP from the IMF World Economic Outlook (October 2026) for Senegal, Côte d'Ivoire, Ghana and Mali and the IMF's Sub-Saharan Africa aggregate. The dotted line is the World Bank's April 2026 Macro Poverty Outlook debt series for Senegal (2023 actual, 2024 actual, 2025 estimate, 2026 forecast, 2027 forecast, 2028 forecast). The sources cover different perimeters: the IMF WEO gives 120.6% for 2023, 136.1% for 2024 and 127.7% for 2025, the World Bank 111.0%, 122.7% and 118.9%, and the IMF's August 2025 statement puts central government debt at 111.0% at end-2023 (revised from 74.4%) and 118.8% at end-2024 after an audit (quote: 'revise the stock of central government debt from 74.4 percent to 111.0 percent of GDP at end-2023'). Whichever perimeter is used, the ratio rose by about 48 points of GDP between 2019 and 2025 on the IMF series. Senegal's 2025 ratio ranks 181 of 190 worldwide and 45 of 46 in Sub-Saharan Africa (1 = lowest debt), against 179 of 190 worldwide and 43 of 46 in Sub-Saharan Africa in 2023. All ratios are the IMF's or the World Bank's own, on their GDP basis, because no approved file gives the debt stock in a currency to put over WDI GDP (G1.3 footnote).",
+ "takeaway": "Oil arrived into a debt crisis. Government debt was 128% of GDP in 2025 on the IMF's series, up from 80% in 2019, and ranks 181 of 190 worldwide and 45 of 46 in Sub-Saharan Africa (1 = lowest). The 2025 audit raised the end-2023 central government figure from 74.4% to 111.0% of GDP, so the first oil money met a government that had already borrowed against it.",
+ "rubric_rows": [
+  "9.1",
+  "9.2"
+ ],
+ "script": "analysis/s9/external_fiscal.py",
+ "section": "9"
+}

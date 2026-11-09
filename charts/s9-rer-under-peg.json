@@ -1,0 +1,231 @@
+{
+ "id": "s9-rer-under-peg",
+ "title": "The peg twist: Senegal's effective and bilateral real exchange rates, 2010-2025",
+ "subtitle": "IMF real and nominal effective rates, our bilateral real rate against the euro area, and a France-only check, 2010 = 100",
+ "type": "line",
+ "x_label": "Year",
+ "y_label": "Index, 2010 = 100 (up = Senegal more expensive)",
+ "units": "index, 2010 = 100",
+ "events": [
+  {
+   "id": "first_oil",
+   "x": 2024,
+   "date": "2024-06-11",
+   "label": "First oil (June 2024)",
+   "description": "Sangomar first oil on 11 June 2024 (BCEAO).",
+   "priority": "core",
+   "sources": [
+    "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024"
+   ]
+  }
+ ],
+ "rank": {
+  "global": null,
+  "global_n": 0,
+  "regional": 25,
+  "regional_n": 42,
+  "year": 2025,
+  "index": "Real effective exchange rate change 2022-2025, IMF Africa REO (1 = smallest real appreciation, Sub-Saharan Africa only)"
+ },
+ "data": {
+  "series": [
+   {
+    "name": "Real effective exchange rate (IMF)",
+    "iso3": "SEN",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     100.0,
+     100.7929,
+     95.8333,
+     97.0978,
+     95.842,
+     88.0438,
+     90.058,
+     90.3967,
+     92.2388,
+     90.5766,
+     93.7147,
+     93.8903,
+     93.4143,
+     95.6235,
+     98.3296,
+     101.0905
+    ]
+   },
+   {
+    "name": "Nominal effective exchange rate (IMF)",
+    "iso3": "SEN",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     100.0,
+     102.1024,
+     99.4673,
+     103.1715,
+     105.4035,
+     99.2037,
+     102.6169,
+     104.5823,
+     109.4024,
+     108.2406,
+     111.7459,
+     113.2072,
+     111.0105,
+     118.0463,
+     121.2239,
+     125.7763
+    ],
+    "dash": "dot"
+   },
+   {
+    "name": "Bilateral real rate vs euro area (ours, from WDI CPIs)",
+    "iso3": "SEN",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     100.0,
+     100.1102,
+     98.9596,
+     98.4612,
+     97.1952,
+     97.4286,
+     98.0983,
+     98.0388,
+     96.8409,
+     97.1411,
+     99.3938,
+     99.0578,
+     100.1072,
+     100.1007,
+     98.6793,
+     97.7095
+    ]
+   },
+   {
+    "name": "Bilateral real rate vs France (check, WDI CPI indexes)",
+    "iso3": "SEN",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     100.0,
+     101.2684,
+     100.7351,
+     100.5828,
+     98.9837,
+     99.0775,
+     99.7232,
+     100.0084,
+     98.6423,
+     99.2797,
+     101.3206,
+     101.8583,
+     106.1891,
+     107.2618,
+     106.0073,
+     106.5483
+    ],
+    "dash": "dot"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), EREER: real effective exchange rate, 2010 = 100",
+   "url": "https://www.imf.org/external/datamapper/api/v1/EREER/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), ENEER: nominal effective exchange rate, 2010 = 100",
+   "url": "https://www.imf.org/external/datamapper/api/v1/ENEER/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, FP.CPI.TOTL.ZG (inflation, consumer prices, annual %, Senegal and the euro area)",
+   "url": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2025&per_page=2000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, FP.CPI.TOTL (consumer price index, 2010 = 100, Senegal and France)",
+   "url": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL?format=json&date=2000:2025&per_page=2000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Every line is an index number with 2010 = 100, and a rise means Senegal became more expensive relative to its trading partners (a real appreciation). The IMF real and nominal effective exchange rates come from the IMF's Africa Regional Economic Outlook database (annual, trade-weighted, weights not published in the file). Our bilateral real rate against the euro area is the ratio of Senegal's consumer price level to the euro area's, both built by cumulating World Bank WDI inflation rates from 2010, because the CFA franc has been fixed at 655.957 per euro since 1999 so the nominal term drops out. Between 2022 and 2025 the real effective rate rose 8.2% and the nominal effective rate 13.3%, while the bilateral real rate against the euro area moved -2.4%. Since 2023, the last year before oil, the real effective rate is +5.7% and the bilateral rate -2.4%. Senegal's 2022-2025 real appreciation ranks 25 of 42 among Sub-Saharan economies in the IMF Africa file (1 = smallest real appreciation). No global rank is possible because the IMF publishes this series for Africa only and WDI has no REER for Senegal. The euro area is Senegal's main supplier but not its only partner, so the bilateral line misses the naira, the cedi, the dollar and the yuan. As a check, the dotted line is the same bilateral rate against France alone, from WDI's published CPI indexes: 106.5 in 2025, +0.3% since 2022, so about flat against France and above its 2010 level. France's inflation ran below the euro area average in 2022 and 2023, which is why the two bilateral lines differ.",
+ "takeaway": "A real appreciation did happen: the IMF real effective rate rose 8.2% from 2022 to 2025. But the nominal effective rate rose more (13.3%), and against the euro area, where the peg shuts the nominal channel, Senegal got slightly cheaper (-2.4%). The appreciation came through the euro and partner currencies, not through Senegalese prices.",
+ "rubric_rows": [
+  "X2",
+  "9.2"
+ ],
+ "script": "analysis/s9/peg.py",
+ "section": "9"
+}

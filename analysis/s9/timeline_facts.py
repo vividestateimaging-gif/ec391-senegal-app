@@ -1,0 +1,197 @@
+"""Build data/clean/s9_case_timeline.csv: dated facts for the case study, each backed by a quote that this script
+checks against the saved raw file (IMF country reports and press releases, BCEAO reports, World Bank MPO).
+
+The pattern follows T1.6's timeline events: a fact is written only if its quote is found in the raw file, so no
+date or number reaches the site unverified. Raw files are listed in data/MANIFEST.csv. The script also appends one
+manifest row for the clean file (idempotent, CRLF kept) and writes the same row to data/manifest/T2.9.csv.
+Run: .venv/bin/python -I analysis/s9/timeline_facts.py
+"""
+from __future__ import annotations
+
+import csv
+import pathlib
+import re
+import sys
+
+from pypdf import PdfReader
+
+HERE = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import common as c  # noqa: E402
+
+OUT = c.CLEAN / "s9_case_timeline.csv"
+RETRIEVED = "2026-11-09"   # fixed, so a re-run writes the same manifest row
+
+# (event_id, date, event, value, unit, source_file, pdf_page or "", quote, source_name)
+# source_file paths are relative to the project root. pdf_page is the PDF page index (1-based), not the printed page.
+FACTS = [
+    ("disc_2014", "2014", "Oil found in the SNE field off Dakar, the field now called Sangomar", "", "",
+     "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 5,
+     "In 2014, substantial oil discoveries off the coast of Senegal south of Dakar were reported in the SNE field",
+     "IMF Country Report 19/28, Selected Issues (Jan 2019)"),
+    ("disc_2016", "2016", "Gas found in the Greater Tortue Ahmeyim (GTA) field, on the border with Mauritania", "", "",
+     "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 5,
+     "This was followed by gas discoveries in 2016 and 2017 in the waters near the Senegal-Mauritania border",
+     "IMF Country Report 19/28, Selected Issues (Jan 2019)"),
+    ("disc_size", "2014-2017", "Discoveries of about 1 billion barrels of oil and 40 Tcf of gas, most of the gas shared with Mauritania", "", "",
+     "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 5,
+     "about 1 billion barrels of oil and 40 Trillion cubic feet (Tcf) of gas (most of it shared with Mauritania) were discovered",
+     "IMF Country Report 19/28, Selected Issues (Jan 2019)"),
+    ("imf_2019_start_2022", "2019-01", "IMF expected production to start in 2022", "", "",
+     "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 5,
+     "production is expected to start in 2022",
+     "IMF Country Report 19/28, Selected Issues (Jan 2019)"),
+    ("imf_2019_revenue_projection", "2019-01", "IMF projected hydrocarbon revenue of 0.5% to 1.6% of GDP a year in the first production years", "0.5 to 1.6", "percent of GDP",
+     "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 12,
+     "of which hydrocarbon - - - 0.5% 0.9% 1.6%",
+     "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 3"),
+    ("law_2019_local_content", "2019", "Local content law for the hydrocarbon sector (Loi n°2019-04)", "", "",
+     "data/raw/bceao/t18_BCEAO_BdP_PEG_Senegal_2024.pdf", 25,
+     "Depuis l'adoption de la Loi n°2019-04 sur le contenu local dans le secteur des hydrocarbures",
+     "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Box 3 (printed p.8)"),
+    ("local_spending_864", "2024", "Sangomar and GTA generated about 864 billion FCFA of local spending (BCEAO Box 3)", "864", "billion FCFA",
+     "data/raw/bceao/t18_BCEAO_BdP_PEG_Senegal_2024.pdf", 25,
+     "les projets Sangomar et GTA ont généré près de 864 milliards de francs CFA",
+     "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Box 3 (printed p.8)"),
+    ("law_2022_revenue", "2022", "Hydrocarbon revenue law: a fiscal rule excluding resource revenue, a stabilization fund and an intergenerational fund", "", "",
+     "data/raw/imf/country-reports/CR23-250_2023-07_senegal_program-request.pdf", 54,
+     "In 2022, the law on the management of hydrocarbons created a new fiscal framework",
+     "IMF Country Report 23/250 (July 2023), Annex IV"),
+    ("law_2022_ten_percent", "2022", "At least 10% of oil and gas revenue goes to the intergenerational fund each year", "10", "percent of oil and gas revenue",
+     "data/raw/imf/country-reports/CR23-250_2023-07_senegal_program-request.pdf", 54,
+     "at least 10 percent of oil and gas revenues allocated to the intergenerational fund each year",
+     "IMF Country Report 23/250 (July 2023), Annex IV"),
+    ("imf_program_2023", "2023-06-26", "IMF Executive Board approves the EFF/ECF and RSF arrangements", "", "",
+     "data/raw/imf/press/pr24226_2024-06-18_2nd-reviews-mission-senegal.html", "",
+     "The EFF/ECF and RSF arrangements were approved by the IMF Executive Board on June 26, 2023",
+     "IMF Press Release 24/226 (June 2024)"),
+    ("audit_2025", "2025-02-12", "Court of Auditors report on 2019-2023 public finances published", "", "",
+     "data/raw/imf/press/pr25282_2025-08-26_staff-visit-senegal.html", "",
+     "Court of Auditors' report published on February 12, 2025",
+     "IMF Press Release 25/282 (Aug 2025)"),
+    ("debt_revision_2023", "2025-08", "Central government debt revised from 74.4% to 111.0% of GDP at end-2023", "111.0", "percent of GDP",
+     "data/raw/imf/press/pr25282_2025-08-26_staff-visit-senegal.html", "",
+     "revise the stock of central government debt from 74.4 percent to 111.0 percent of GDP at end-2023",
+     "IMF Press Release 25/282 (Aug 2025)"),
+    ("debt_revision_2024", "2025-08", "Revised central government debt reached 118.8% of GDP at end-2024", "118.8", "percent of GDP",
+     "data/raw/imf/press/pr25282_2025-08-26_staff-visit-senegal.html", "",
+     "At end-2024, the revised debt statistics show central government debt reached 118.8 percent of GDP",
+     "IMF Press Release 25/282 (Aug 2025)"),
+    ("growth_q1_2025", "2025-Q1", "Growth of 12.1% year on year in Q1 2025 after the start of production at Sangomar and GTA", "12.1", "percent",
+     "data/raw/imf/press/pr25282_2025-08-26_staff-visit-senegal.html", "",
+     "Overall growth accelerated to 12.1 percent year-on-year in the first quarter of 2025, driven by strong hydrocarbon sector expansion",
+     "IMF Press Release 25/282 (Aug 2025)"),
+    ("growth_2025_first_full_year", "2025", "The economy grew 6.7% in 2025 as oil production entered its first full year", "6.7", "percent",
+     "data/raw/imf/press/pr26282_2026-09-01_sla-ecf-senegal.html", "",
+     "grew by 6.7 percent in 2025 as oil production entered its first full year",
+     "IMF Press Release 26/282 (Sep 2026)"),
+    ("nonoil_q1_2026", "2026-Q1", "Non-hydrocarbon growth rebounded to 4.7% year on year in Q1 2026", "4.7", "percent",
+     "data/raw/imf/press/pr26282_2026-09-01_sla-ecf-senegal.html", "",
+     "In the first quarter of 2026, non-hydrocarbon GDP growth rebounded to 4.7 percent year-on-year",
+     "IMF Press Release 26/282 (Sep 2026)"),
+    ("inflation_2025_target", "2025", "Inflation stayed within the target range at 1.4% in 2025", "1.4", "percent",
+     "data/raw/imf/press/pr26282_2026-09-01_sla-ecf-senegal.html", "",
+     "Inflation remained within the target range at 1.4 percent (2025)",
+     "IMF Press Release 26/282 (Sep 2026)"),
+    ("peg_1999", "1999-01-01", "CFA franc pegged to the euro at 655.957 FCFA per euro", "655.957", "FCFA per euro",
+     "data/raw/bceao/t18_bceao_histoire-du-franc-cfa.html", "",
+     "Arrimage du FCFA à l'euro 1er janvier 1999 655,957 FCFA = 1 euro",
+     "BCEAO, Histoire du franc CFA (web page)"),
+    ("wb_capacity_2026", "2026-04", "World Bank: hydrocarbon production is already at capacity and eases from its 2025 peak", "", "",
+     "data/raw/worldbank/docs/WB_MPO_Senegal_April2026.pdf", 2,
+     "as hydrocarbon production, already at capacity, eases from its 2025 peak",
+     "World Bank Macro Poverty Outlook, Senegal, April 2026"),
+    ("wb_growth_2026", "2026-04", "World Bank forecasts growth of 2.2% in 2026", "2.2", "percent",
+     "data/raw/worldbank/docs/WB_MPO_Senegal_April2026.pdf", 2,
+     "Real GDP growth is forecasted to slow to 2.2 percent in 2026",
+     "World Bank Macro Poverty Outlook, Senegal, April 2026"),
+]
+
+
+def norm(s: str) -> str:
+    s = s.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
+    s = s.replace(" ", " ")
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def text_of(path: pathlib.Path, page) -> str:
+    if path.suffix.lower() == ".pdf":
+        r = PdfReader(str(path))
+        if page:
+            return r.pages[int(page) - 1].extract_text() or ""
+        return "\n".join((p.extract_text() or "") for p in r.pages)
+    raw = path.read_text(encoding="utf-8", errors="replace")
+    raw = re.sub(r"<script.*?</script>", " ", raw, flags=re.S)
+    raw = re.sub(r"<style.*?</style>", " ", raw, flags=re.S)
+    return re.sub(r"<[^>]+>", " ", raw)
+
+
+def manifest_row(path_rel: str) -> dict:
+    m = c.manifest()
+    hit = m[m["file"] == path_rel]
+    if hit.empty:
+        raise KeyError(f"{path_rel} is not in data/MANIFEST.csv")
+    return hit.iloc[0].to_dict()
+
+
+def build() -> list[dict]:
+    rows = []
+    for (eid, date, event, value, unit, src_file, page, quote, src_name) in FACTS:
+        path = c.ROOT / src_file
+        if not path.exists():
+            raise FileNotFoundError(src_file)
+        txt = norm(text_of(path, page))
+        if norm(quote) not in txt:
+            raise ValueError(f"quote for {eid} not found in {src_file} (page {page}): {quote!r}")
+        mrow = manifest_row(src_file)
+        rows.append({"event_id": eid, "date": date, "event": event, "value": value, "unit": unit,
+                     "source_name": src_name, "source_file": src_file, "pdf_page": page, "quote": quote,
+                     "check": "quote present in raw file", "source_url": mrow["url"], "retrieved": mrow["retrieved"]})
+    rows.sort(key=lambda r: (r["date"], r["event_id"]))
+    return rows
+
+
+def write_clean(rows: list[dict]) -> None:
+    cols = ["event_id", "date", "event", "value", "unit", "source_name", "source_file", "pdf_page", "quote", "check",
+            "source_url", "retrieved"]
+    with open(OUT, "w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=cols)
+        w.writeheader()
+        for r in rows:
+            w.writerow(r)
+
+
+def append_manifest(n_rows: int) -> None:
+    """Append one row for the clean file to data/MANIFEST.csv (CRLF kept, only if absent) and to data/manifest/T2.9.csv."""
+    rel = "data/clean/s9_case_timeline.csv"
+    fields = [rel,
+              "derived by analysis/s9/timeline_facts.py from IMF, BCEAO and World Bank raw files already listed in this manifest",
+              "(local)", RETRIEVED, str(n_rows),
+              "T2.9. Dated facts for the case study timeline (discoveries, laws, IMF program, first oil, audit, debt revision, "
+              "World Bank outlook), each with a quote that the script checks against the saved raw file before writing.",
+              "T2.9"]
+    line = ",".join('"' + f.replace('"', '""') + '"' if ("," in f or '"' in f) else f for f in fields)
+    mpath = c.ROOT / "data" / "MANIFEST.csv"
+    raw = mpath.read_bytes()
+    eol = b"\r\n" if b"\r\n" in raw else b"\n"
+    text = raw.decode("utf-8")
+    if not any(l.startswith(rel + ",") for l in text.splitlines()):
+        if not raw.endswith(eol):
+            raw += eol
+        raw += line.encode("utf-8") + eol
+        mpath.write_bytes(raw)
+    tpath = c.ROOT / "data" / "manifest" / "T2.9.csv"
+    header = "file,source,url,retrieved,rows,notes,task"
+    existing = tpath.read_text(encoding="utf-8") if tpath.exists() else ""
+    if not existing.startswith(header):
+        existing = header + "\n"
+    if not any(l.startswith(rel + ",") for l in existing.splitlines()):
+        existing = existing.rstrip("\n") + "\n" + line + "\n"
+        tpath.write_text(existing, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    rows = build()
+    write_clean(rows)
+    append_manifest(len(rows))
+    print(f"wrote {OUT.relative_to(c.ROOT)} with {len(rows)} verified facts")

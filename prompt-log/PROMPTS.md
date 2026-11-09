@@ -1966,3 +1966,217 @@ Two section-analysts start at the same time: T2.7 FDI (`analysis/s6/`, `charts/s
 ## Finish
 Set `Status: done` in the progress file, or `Status: needs_human` with the reason and the exact links if the site refused you. Return your final report as your last message: files produced, coverage (months and series), gaps, the three hand checks, the cross-check against BCEAO and Comtrade, anything not approved, anything Cayden must do by hand, and candidate AI-CHECKS. If you run short of time, leave the progress file exact enough that a person could finish from it.
 ```
+
+### 2026-11-09 02:18 | Cayden Khullar | human prompt | session a8624d4c-7205-47b4-ae8d-a1ce3cbf2946
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-09 02:23 | Claude (directed by Cayden Khullar) -> subagent `case-study-lead` (fable) | T2.9 case study analysis | session a8624d4c-7205-47b4-ae8d-a1ce3cbf2946
+
+```text
+Queue task T2.9: Case study, Option A (section 9) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator started you on 2026-11-09 at 02:22. This is attempt 1 of 2. Nothing has been built for section 9 yet: there are no `charts/s9-*` files, no `analysis/s9/takeaways.md` and no progress file. `analysis/s9/` holds only Wave 1's two pull scripts (`t18_pull_wdi.py`, `t18_pull_imf_datamapper.py`).
+
+Keep a progress file at `reviews/wave2/T2.9.md`. If it already exists, resume from it.
+
+## Your task (copied from WORKFLOW.md section 3, T2.9)
+
+**T2.9 Case study** | `case-study-lead` (Fable) | S5, D-ANSD, Packet 1 (proceeds on Option A unless the group objects by Wed Nov 11) | `research/case-study-options.md` (chart plan in section 3.6), `t18_*` files, `trade_sen_fuels_hs27.csv`, `trade_sen_comtrade_preview.csv`, `policy_national_bceao.csv`, `policy_case_facts.csv`, `macro_prices.csv`, `data/raw/imf/datamapper/` | `charts/s9-*`, `analysis/s9/`
+- Oil arrival (exports by product 2019-2025, destinations, and a month-by-month ramp-up from ANSD if D-ANSD got it).
+- Real exchange rate vs inflation gap with the euro area (the peg twist).
+- Non-oil vs headline growth.
+- Debt and fiscal context.
+- Current account swing.
+- What to watch.
+- Frame: "early evidence and the risks to watch" (G1.1).
+- Done when rows 9.1 and 9.2 are answered with stated limits.
+
+Queue done_when: "Rows 9.1-9.2 answered with limits, charts/s9-* pass".
+
+D-ANSD finished, so the monthly ramp-up chart is in scope. No group objection has arrived (there is no `reviews/group-feedback-1.md`), so build Option A. The group can still object until Wed Nov 11. If they do, a fix task will follow.
+
+## Rules for every analyst (WORKFLOW.md section 3, Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rows of RUBRIC-CHECKLIST.md
+| 9.1 | One policy, shock or episode distinctive to Senegal |
+| 9.2 | Argued with our own data, limits stated |
+
+Also yours, from "Our extras":
+| X2 | Dutch disease with the CFA peg twist |
+
+Section 9 carries most of her 20% "appropriateness of case study and country generalities" criterion. G1 (our own figures from raw data, no copied charts), G2 (rankings "of N") and G5 (axes, units, footnotes and source on every figure) apply to every chart. Wherever the case study compares Senegal with other economies on an index or ratio the data cover widely (for example inflation, the REER change, debt or the current account), give a global and a Sub-Saharan Africa rank and state the direction (what 1 means). If a rank would mean nothing for a measure, say why in the progress file. Takeaways are site text: plain English, short sentences, no em dashes or semicolons.
+
+## DECISIONS.md items that apply
+- G1.1: "Case study = Option A: oil and gas under the CFA peg, framed as 'Senegal's oil arrived into a peg and a debt crisis: early evidence and the risks to watch.' Fallback B (EU fisheries) only if Ramondo rejects A." What agents do: "Build section 9 from `research/case-study-options.md`. State the limits (about 18 months of production)." Ramondo has been asked whether the "early evidence" framing is fine (email question 3). No reply yet. G1.1 itself is approved and not marked pending, so it needs no `pending_clearance` tag.
+- G1.3: "GDP basis = World Bank WDI for every '% of GDP', including FDI (recompute UNCTAD USD flows over WDI GDP)." What agents do: "Footnote where UNCTAD's published % differs." Careful: the IMF DataMapper files hold ratios only. `BCA_NGDPD` is the current account in % of GDP (WEO), not a USD level, and `GGXWDG_NGDP` is debt in % of GDP. Where an approved clean file gives a level you can put over WDI GDP, do that and footnote the IMF's own %. Where only an IMF ratio exists, use it, label it as the IMF's ratio on its own GDP basis, footnote it, and list it for Gate 2.
+- G1.4: "2025 FDI shown, labeled preliminary (inflow $36.6M, unexplained)." What agents do: "Chart the 2025 point in a lighter style, with a note." If the case study shows FDI, lean on `charts/s6-inflows-gdp` (WDI basis, 2025 marked with `preliminary_x`) rather than the brief's IMF figures.
+- G1.5: "Trade totals: WDI for openness and the trade balance. BACI for product mix, partners, RCA and gravity. Senegal series start in 2003." Footnote the BACI vs WDI import gap as a data-quality point. For the oil years: BACI to 2024, Senegal's own Comtrade report for 2025 (labeled as Senegal's own report), ANSD for months.
+- G1.9: official texts (ECOWAS, African Union and AfCFTA Secretariat, USTR and the Federal Register, Senegal's Journal officiel via FAOLEX) are for dates and legal status only, pending Ramondo. For the 2019 local content law and the 2022 hydrocarbon revenue law, cite the approved BCEAO and IMF files the brief already uses. If anything rests on one of the G1.9 sources, tag it `"pending_clearance": ["G1.9"]`.
+- Also settled in Wave 1: "BACI V202601 runs through 2024 and already shows first oil. Comtrade (Senegal's own report, keyless preview) has 2025 totals. No API key is needed for now." "Every rank says 'of N' and uses 1 as best." "ANSD's monthly foreign trade bulletins (BMSCE) run through September 2026."
+- CLAUDE.md: "Any date or fact about oil and gas start-up, bloc membership changes, or agreements must be verified from an approved source before use." First oil 11 Jun 2024 and GTA's first well 31 Dec 2024 are in the BCEAO 2024 balance of payments report (printed p.6 and Box 3 p.8), and in `data/clean/policy_case_facts.csv` with quotes. The first LNG cargo date, operator names and shares, barrels per day and the price Senegal receives are not verified, so don't state them. "ANSD first records LNG exports in May 2025" is a data fact you can state.
+
+## Wave 1 source reports (read what your steps need)
+- `reviews/wave1/T1.8.md`: your own scoping report. Read "Key facts verified", "Coverage", "Gaps and honest limits" and the AI-CHECK candidates (`reviews/ai-checks/T1.8.md`). With it, `research/case-study-options.md`: 3.2 (verified facts with page references), 3.3 (what we can measure), 3.4 (Dutch disease in plain English, for the From-class box), 3.5 (early numbers: leads to recompute, not numbers to copy), 3.6 (the chart plan), 3.7 (limits to state) and 6 (hand-offs, the T2.9 starting kit).
+- `reviews/wave2/D-ANSD.md`: read the "Final report" at the bottom first. It describes `ansd_bmsce_monthly.csv` (columns, units, revisions, version_note), the cross-checks against BCEAO and Comtrade, and "What the series shows (for T2.9)".
+- `reviews/wave1/T1.5.md`: `policy_case_facts.csv` (34 dated facts, each with a verified quote) and `policy_national_bceao.csv` (BCEAO 2024 BOP report tables 1, 2, 3, 4, 7 for 2019-2024, and WAEMU inflation by country to Sep 2026). Its T2.9 hand-off is on line 100.
+- `reviews/wave1/T1.2.md`: `trade_sen_fuels_hs27.csv` (BACI 2002-2024 and Comtrade 2023-2025 fuel exports) and `trade_sen_comtrade_preview.csv` (every preview record). BACI 2024 crude destinations are on line 129.
+- `reviews/wave1/T1.1.md`: `macro_prices.csv` (CPI inflation, official exchange rate, and WDI's REER, which has no Senegal values).
+- `reviews/wave1/T1.9.md`: section 9 class links (oil exporters' current account, Sep 8; endowment growth tilts production, Oct 1; Norway's oil-boom borrowing, Oct 8; GDP vs GNI and Ireland, Sep 8). Dutch disease appears only in her guidelines' list of case examples, never in a lecture, and there is no class link yet for the CFA peg or real exchange rates. Don't write that a lecture covered either.
+- `reviews/setup-check.md`: row counts and year ranges of every input file.
+
+## Task notes from the queue (verbatim)
+Build Option A unless reviews/group-feedback-1.md or DECISIONS.md says otherwise. D-ANSD is done: use data/clean/ansd_bmsce_monthly.csv for the month-by-month oil ramp-up chart, and read the final report at the bottom of reviews/wave2/D-ANSD.md first. Its hand-offs: crude is not printed separately for Jan-May 2023. LNG starts in May 2025. The first large crude month is Sep 2024 while BCEAO dates first oil to 11 Jun 2024, so explain the gap rather than hide it. The Jul 2024 spike is refined products. Senegal still imports crude for its refinery, so don't call refined exports 're-exports of imported crude' without evidence. Three late-2025 totals have two published versions (version_note column), pending Cayden at Gate 2, while the oil lines agree in both. t18_case_study_quick_metrics.csv labels crude_2709_tonnes as thousand tonnes but the values are tonnes. Leads not downloaded: ANSD quarterly GDP (https://www.ansd.sn/node/13548, https://www.ansd.sn/node/13518), list as a data request if needed. FDI % of GDP: the site uses WDI GDP (G1.3, charts/s6-inflows-gdp), while research/case-study-options.md quotes IMF figures, so cite the s6 chart or footnote the IMF number.
+
+## Things to watch (from the orchestrator's read of the inputs)
+1. Two lines of the Wave 1 brief are superseded. Section 3.6 says for `s9-export-mix` "Refined products are re-exports of imported crude, say so", and 3.5 says "refined re-exports". D-ANSD treats that as unproven, so don't say it. Section 3.3 says to use the IMF's 2025 FDI share. G1.3 and G1.4 replace that with WDI GDP and a preliminary 2025 point.
+2. Other sections already publish overlapping numbers from different sources. Don't contradict them silently:
+   - `s3-fuel-export-share`: BACI, crude 0.92 bn USD and 13.5% of exports in 2024. Senegal's own Comtrade report, fuels 43.2% and crude 26.4% in 2025.
+   - `s3-fuel-exports-comtrade`: Senegal's report, crude 0.76 bn USD in 2024 and 2.63 bn in 2025, gas 0.21 bn.
+   - `s3-structure-2025-comtrade`, `s4-fuel-share` (fuels 31% in 2024, BACI) and `s4-rca-fuels-effect` (the RCA denominator effect).
+   - `s3-current-account`: WDI, ends in 2023.
+   - `s6-inflows-gdp` (15.6% in 2023, 10.3% in 2024, WDI basis) and `s6-inflows-by-instrument` (intercompany debt, the oil and gas loans).
+   - ANSD in FCFA gives crude plus LNG at 11.9% of 2024 exports against 12.3% in Senegal's Comtrade report.
+   Name the source of every number. When your number differs from another section's for the same concept, use that section's source or footnote why. Where another section owns a story (RCA in s4, FDI in s6), cite its chart id rather than rebuilding it.
+3. The chart plan wants a first-oil marker at June 2024. The schema has no marker field. `charts/s1-income-timeline.json` carries an `events` list (id, x, date, label, description, priority, y), and the `s6-*` charts use `preliminary_x` for points to draw lighter. The app ignores both today, so put the key information in the note or takeaway too, and list every extra field you add in your report so T4.1 can wire it.
+4. Currencies: ANSD values are FCFA (`value_std` in billion FCFA), BACI and Comtrade are USD. Don't mix them in one chart without converting. If you convert, use WDI `PA.NUS.FCRF` from `macro_prices.csv` and say so (D-ANSD's cross-checks did the same).
+5. `data/clean/t18_imf_datamapper_checks.csv` already holds the IMF series you need (EREER, ENEER, NGDPXO_RPCH, BCA_NGDPD, BCA_GDP, GGXWDG_NGDP, GGRXG_GDP, PCPIPCH, TTT, BFD_GDP), with all economies for the WEO series, so you can rank. The IMF WEO has no Senegal projections past 2025. The World Bank MPO (April 2026) PDF in `data/raw/worldbank/docs/` runs to 2028. Any number you take from a PDF goes into a clean file built by a script, with the page, never typed into a chart.
+6. Sources disagree on the 2024-25 current account (IMF, World Bank and BCEAO). Pick one per chart and footnote the others.
+7. "What to watch": the World Bank MPO says oil output is "already at capacity" and "eases from its 2025 peak", while ANSD's Jan-Sep 2026 crude value already tops all of 2025. Check ANSD tonnes before repeating either claim, since value also moves with prices.
+8. Don't rewrite Wave 1 clean files. Handle the t18 tonnes label in your own code and log it as an AI-CHECK candidate. Don't re-run the two `t18_pull_*.py` scripts: they hit the network and would overwrite raw files.
+
+## How to build it (patterns from the finished sections)
+- The section must rebuild from clean data with one command: add `analysis/s9/run_all.py` (see `analysis/s6/run_all.py` or `analysis/s2/run_all.py`). Render `takeaways.md` from computed facts with a `write_text.py` so no number is typed (see `analysis/s6/write_text.py`). Check with `shasum charts/s9-*.json analysis/s9/takeaways.md` before and after a second run. The files must be identical.
+- Add an independent check that re-derives the headline numbers a second way (see `analysis/s6/check_numbers.py` or `analysis/s5/check_numbers.py`).
+- Copy each chart's source URL and retrieved date from `data/MANIFEST.csv` (Wave 1 case study rows are also in `data/manifest/T1.8.csv`, ANSD rows in `data/manifest/D-ANSD.csv`).
+- If you must pull new data from an approved site, save it in `data/raw/<source>/`, build a clean file with a script, append rows to `data/MANIFEST.csv` (append only, keep its CRLF line endings) and write the same rows to `data/manifest/T2.9.csv`. Follow D-ANSD's pattern for raw files over 5 MB (git-ignored in their folder, SHA-256 in the manifest). Never sign in anywhere. Use the web only to check facts on approved sites (`SOURCES.md`).
+
+## Unattended session
+Nobody can answer a permission prompt during this run, so any Bash command outside the allowlist is denied automatically. Earlier rounds lost time to denials of some `&&` chains and pipes, shell `for` loops and `$variables` (denied again this round), `echo`, `xargs`, `du`, writes to /tmp, grep with escape codes, inline Python with `#` comment lines inside a quoted argument, and the absolute path to the venv Python. So run one simple command per Bash call from the project folder (no `cd`). Run scripts as `.venv/bin/python analysis/s9/<name>.py`, with that relative path. Put helper and check code in a script inside `analysis/s9/` rather than inline. Allowed commands include ls, cat, head, tail, wc, grep, find, sort, uniq, cut, sed, awk, mkdir, cp, mv, date, shasum, pdftotext, pdftoppm, curl, git status, git diff, python3 and .venv/bin/python. Use the Read, Write and Edit tools for files.
+
+## Running alongside you
+No other agent runs this round. Still, write only your own files: `analysis/s9/`, `charts/s9-*`, `reviews/wave2/T2.9.md` and `reviews/ai-checks/T2.9.md`, plus, only if you pull new data, new files under `data/raw/<source>/`, a new clean file in `data/clean/`, appended rows in `data/MANIFEST.csv` and `data/manifest/T2.9.csv`. Page text in `content/` is Wave 3 (T3.3 writes `content/s9.md`), so don't write it now. Don't edit another section's files, existing clean files, `config/`, `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `SOURCES.md` or `queue/`. Don't commit. `python3 scripts/validate_charts.py` checks every file in `charts/` (128 of 128 pass before you start). Make sure every `s9-*` file passes and say so in your report.
+
+## Finish
+Set `Status: done` in the progress file. Return your final report as your last message: files written, each rubric row (9.1, 9.2, X2) with the chart ids that answer it, the limits stated, open issues, candidate AI-CHECKS, data requests for data-puller, items for Gate 2, and anything only Cayden can do. If you run short of time, leave the progress file exact enough that a person could finish from it.
+```
+
+### 2026-11-09 05:23 | Cayden Khullar | human prompt | session 96671985-15f9-488b-a118-2bf74818c98c
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-09 05:25 | Claude (directed by Cayden Khullar) -> subagent `case-study-lead` (fable) | T2.9 case study (resume) | session 96671985-15f9-488b-a118-2bf74818c98c
+
+```text
+Queue task T2.9: Case study, Option A (section 9) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator started you on 2026-11-09 at 05:25. This is attempt 2 of 2.
+
+Keep a progress file at `reviews/wave2/T2.9.md`. If it already exists, resume from it.
+
+## Resume, don't start over
+Attempt 1 started at 02:22 and was cut off by the session limit about 3 minutes in. It left two files:
+- `reviews/wave2/T2.9.md`: status, goal, an 11-step plan with no step ticked, the list of files it meant to write, and one progress line.
+- `analysis/s9/explore_inputs.py`: a read-only script that prints the shape of every input file. It is not part of the build. Run it (`.venv/bin/python analysis/s9/explore_inputs.py`) if it saves you time, or keep it as a helper.
+There are still no `charts/s9-*` files and no `analysis/s9/takeaways.md`. Read the progress file first and carry on from its plan. Change the plan only if you find a reason, and log the reason in the file.
+
+This is the last attempt before the task goes to Cayden. If you are cut off again, the queue marks the task needs_human. So:
+- Update the progress file after every step: what's done, what's next, and the exact command to resume.
+- Get a complete first version working early (every planned chart passing the validator, plus `takeaways.md` answering 9.1, 9.2 and X2 with limits) before you polish or add extras.
+
+## Your task (copied from WORKFLOW.md section 3, T2.9)
+
+**T2.9 Case study** | `case-study-lead` (Fable) | S5, D-ANSD, Packet 1 (proceeds on Option A unless the group objects by Wed Nov 11) | `research/case-study-options.md` (chart plan in section 3.6), `t18_*` files, `trade_sen_fuels_hs27.csv`, `trade_sen_comtrade_preview.csv`, `policy_national_bceao.csv`, `policy_case_facts.csv`, `macro_prices.csv`, `data/raw/imf/datamapper/` | `charts/s9-*`, `analysis/s9/`
+- Oil arrival (exports by product 2019-2025, destinations, and a month-by-month ramp-up from ANSD if D-ANSD got it).
+- Real exchange rate vs inflation gap with the euro area (the peg twist).
+- Non-oil vs headline growth.
+- Debt and fiscal context.
+- Current account swing.
+- What to watch.
+- Frame: "early evidence and the risks to watch" (G1.1).
+- Done when rows 9.1 and 9.2 are answered with stated limits.
+
+Queue done_when: "Rows 9.1-9.2 answered with limits, charts/s9-* pass".
+
+D-ANSD finished, so the monthly ramp-up chart is in scope. No group objection has arrived (there is no `reviews/group-feedback-1.md`), so build Option A. The group can still object until Wed Nov 11. If they do, a fix task will follow.
+
+## Rules for every analyst (WORKFLOW.md section 3, Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rows of RUBRIC-CHECKLIST.md
+| 9.1 | One policy, shock or episode distinctive to Senegal |
+| 9.2 | Argued with our own data, limits stated |
+
+Also yours, from "Our extras":
+| X2 | Dutch disease with the CFA peg twist |
+
+Section 9 carries most of her 20% "appropriateness of case study and country generalities" criterion. G1 (our own figures from raw data, no copied charts), G2 (rankings "of N") and G5 (axes, units, footnotes and source on every figure) apply to every chart. Wherever the case study compares Senegal with other economies on an index or ratio the data cover widely (for example inflation, the REER change, debt or the current account), give a global and a Sub-Saharan Africa rank and state the direction (what 1 means). If a rank would mean nothing for a measure, say why in the progress file. Takeaways are site text: plain English, short sentences, no em dashes or semicolons.
+
+## DECISIONS.md items that apply
+- G1.1: "Case study = Option A: oil and gas under the CFA peg, framed as 'Senegal's oil arrived into a peg and a debt crisis: early evidence and the risks to watch.' Fallback B (EU fisheries) only if Ramondo rejects A." What agents do: "Build section 9 from `research/case-study-options.md`. State the limits (about 18 months of production)." Ramondo has been asked whether the "early evidence" framing is fine (email question 3). No reply yet. G1.1 itself is approved and not marked pending, so it needs no `pending_clearance` tag.
+- G1.3: "GDP basis = World Bank WDI for every '% of GDP', including FDI (recompute UNCTAD USD flows over WDI GDP)." What agents do: "Footnote where UNCTAD's published % differs." Careful: the IMF DataMapper files hold ratios only. `BCA_NGDPD` is the current account in % of GDP (WEO), not a USD level, and `GGXWDG_NGDP` is debt in % of GDP. Where an approved clean file gives a level you can put over WDI GDP, do that and footnote the IMF's own %. Where only an IMF ratio exists, use it, label it as the IMF's ratio on its own GDP basis, footnote it, and list it for Gate 2.
+- G1.4: "2025 FDI shown, labeled preliminary (inflow $36.6M, unexplained)." What agents do: "Chart the 2025 point in a lighter style, with a note." If the case study shows FDI, lean on `charts/s6-inflows-gdp` (WDI basis, 2025 marked with `preliminary_x`) rather than the brief's IMF figures.
+- G1.5: "Trade totals: WDI for openness and the trade balance. BACI for product mix, partners, RCA and gravity. Senegal series start in 2003." Footnote the BACI vs WDI import gap as a data-quality point. For the oil years: BACI to 2024, Senegal's own Comtrade report for 2025 (labeled as Senegal's own report), ANSD for months.
+- G1.9: official texts (ECOWAS, African Union and AfCFTA Secretariat, USTR and the Federal Register, Senegal's Journal officiel via FAOLEX) are for dates and legal status only, pending Ramondo. For the 2019 local content law and the 2022 hydrocarbon revenue law, cite the approved BCEAO and IMF files the brief already uses. If anything rests on one of the G1.9 sources, tag it `"pending_clearance": ["G1.9"]`.
+- Also settled in Wave 1: "BACI V202601 runs through 2024 and already shows first oil. Comtrade (Senegal's own report, keyless preview) has 2025 totals. No API key is needed for now." "Every rank says 'of N' and uses 1 as best." "ANSD's monthly foreign trade bulletins (BMSCE) run through September 2026."
+- CLAUDE.md: "Any date or fact about oil and gas start-up, bloc membership changes, or agreements must be verified from an approved source before use." First oil 11 Jun 2024 and GTA's first well 31 Dec 2024 are in the BCEAO 2024 balance of payments report (printed p.6 and Box 3 p.8), and in `data/clean/policy_case_facts.csv` with quotes. The first LNG cargo date, operator names and shares, barrels per day and the price Senegal receives are not verified, so don't state them. "ANSD first records LNG exports in May 2025" is a data fact you can state.
+
+## Wave 1 source reports (read what your steps need)
+- `reviews/wave1/T1.8.md`: your own scoping report. Read "Key facts verified", "Coverage", "Gaps and honest limits" and the AI-CHECK candidates (`reviews/ai-checks/T1.8.md`). With it, `research/case-study-options.md`: 3.2 (verified facts with page references), 3.3 (what we can measure), 3.4 (Dutch disease in plain English, for the From-class box), 3.5 (early numbers: leads to recompute, not numbers to copy), 3.6 (the chart plan), 3.7 (limits to state) and 6 (hand-offs, the T2.9 starting kit).
+- `reviews/wave2/D-ANSD.md`: read the "Final report" at the bottom first. It describes `ansd_bmsce_monthly.csv` (columns, units, revisions, version_note), the cross-checks against BCEAO and Comtrade, and "What the series shows (for T2.9)".
+- `reviews/wave1/T1.5.md`: `policy_case_facts.csv` (34 dated facts, each with a verified quote) and `policy_national_bceao.csv` (BCEAO 2024 BOP report tables 1, 2, 3, 4, 7 for 2019-2024, and WAEMU inflation by country to Sep 2026). Its T2.9 hand-off is on line 100.
+- `reviews/wave1/T1.2.md`: `trade_sen_fuels_hs27.csv` (BACI 2002-2024 and Comtrade 2023-2025 fuel exports) and `trade_sen_comtrade_preview.csv` (every preview record). BACI 2024 crude destinations are on line 129.
+- `reviews/wave1/T1.1.md`: `macro_prices.csv` (CPI inflation, official exchange rate, and WDI's REER, which has no Senegal values).
+- `reviews/wave1/T1.9.md`: section 9 class links (oil exporters' current account, Sep 8; endowment growth tilts production, Oct 1; Norway's oil-boom borrowing, Oct 8; GDP vs GNI and Ireland, Sep 8). Dutch disease appears only in her guidelines' list of case examples, never in a lecture, and there is no class link yet for the CFA peg or real exchange rates. Don't write that a lecture covered either.
+- `reviews/setup-check.md`: row counts and year ranges of every input file.
+
+## Task notes from the queue (verbatim)
+Build Option A unless reviews/group-feedback-1.md or DECISIONS.md says otherwise. D-ANSD is done: use data/clean/ansd_bmsce_monthly.csv for the month-by-month oil ramp-up chart, and read the final report at the bottom of reviews/wave2/D-ANSD.md first. Its hand-offs: crude is not printed separately for Jan-May 2023. LNG starts in May 2025. The first large crude month is Sep 2024 while BCEAO dates first oil to 11 Jun 2024, so explain the gap rather than hide it. The Jul 2024 spike is refined products. Senegal still imports crude for its refinery, so don't call refined exports 're-exports of imported crude' without evidence. Three late-2025 totals have two published versions (version_note column), pending Cayden at Gate 2, while the oil lines agree in both. t18_case_study_quick_metrics.csv labels crude_2709_tonnes as thousand tonnes but the values are tonnes. Leads not downloaded: ANSD quarterly GDP (https://www.ansd.sn/node/13548, https://www.ansd.sn/node/13518), list as a data request if needed. FDI % of GDP: the site uses WDI GDP (G1.3, charts/s6-inflows-gdp), while research/case-study-options.md quotes IMF figures, so cite the s6 chart or footnote the IMF number.
+
+## Things to watch (from the orchestrator's read of the inputs)
+1. Two lines of the Wave 1 brief are superseded. Section 3.6 says for `s9-export-mix` "Refined products are re-exports of imported crude, say so", and 3.5 says "refined re-exports". D-ANSD treats that as unproven, so don't say it. Section 3.3 says to use the IMF's 2025 FDI share. G1.3 and G1.4 replace that with WDI GDP and a preliminary 2025 point.
+2. Other sections already publish overlapping numbers from different sources. Don't contradict them silently:
+   - `s3-fuel-export-share`: BACI, crude 0.92 bn USD and 13.5% of exports in 2024. Senegal's own Comtrade report, fuels 43.2% and crude 26.4% in 2025.
+   - `s3-fuel-exports-comtrade`: Senegal's report, crude 0.76 bn USD in 2024 and 2.63 bn in 2025, gas 0.21 bn.
+   - `s3-structure-2025-comtrade`, `s4-fuel-share` (fuels 31% in 2024, BACI) and `s4-rca-fuels-effect` (the RCA denominator effect).
+   - `s3-current-account`: WDI, ends in 2023.
+   - `s6-inflows-gdp` (15.6% in 2023, 10.3% in 2024, WDI basis) and `s6-inflows-by-instrument` (intercompany debt, the oil and gas loans).
+   - ANSD in FCFA gives crude plus LNG at 11.9% of 2024 exports against 12.3% in Senegal's Comtrade report.
+   Name the source of every number. When your number differs from another section's for the same concept, use that section's source or footnote why. Where another section owns a story (RCA in s4, FDI in s6), cite its chart id rather than rebuilding it.
+3. The chart plan wants a first-oil marker at June 2024. The schema has no marker field. `charts/s1-income-timeline.json` carries an `events` list (id, x, date, label, description, priority, y), and the `s6-*` charts use `preliminary_x` for points to draw lighter. The app ignores both today, so put the key information in the note or takeaway too, and list every extra field you add in your report so T4.1 can wire it.
+4. Currencies: ANSD values are FCFA (`value_std` in billion FCFA), BACI and Comtrade are USD. Don't mix them in one chart without converting. If you convert, use WDI `PA.NUS.FCRF` from `macro_prices.csv` and say so (D-ANSD's cross-checks did the same).
+5. `data/clean/t18_imf_datamapper_checks.csv` already holds the IMF series you need (EREER, ENEER, NGDPXO_RPCH, BCA_NGDPD, BCA_GDP, GGXWDG_NGDP, GGRXG_GDP, PCPIPCH, TTT, BFD_GDP), with all economies for the WEO series, so you can rank. The IMF WEO has no Senegal projections past 2025. The World Bank MPO (April 2026) PDF in `data/raw/worldbank/docs/` runs to 2028. Any number you take from a PDF goes into a clean file built by a script, with the page, never typed into a chart.
+6. Sources disagree on the 2024-25 current account (IMF, World Bank and BCEAO). Pick one per chart and footnote the others.
+7. "What to watch": the World Bank MPO says oil output is "already at capacity" and "eases from its 2025 peak", while ANSD's Jan-Sep 2026 crude value already tops all of 2025. Check ANSD tonnes before repeating either claim, since value also moves with prices.
+8. Don't rewrite Wave 1 clean files. Handle the t18 tonnes label in your own code and log it as an AI-CHECK candidate. Don't re-run the two `t18_pull_*.py` scripts: they hit the network and would overwrite raw files.
+
+## How to build it (patterns from the finished sections)
+- The section must rebuild from clean data with one command: add `analysis/s9/run_all.py` (see `analysis/s6/run_all.py` or `analysis/s2/run_all.py`). Render `takeaways.md` from computed facts with a `write_text.py` so no number is typed (see `analysis/s6/write_text.py`). Check with `shasum charts/s9-*.json analysis/s9/takeaways.md` before and after a second run. The files must be identical.
+- Add an independent check that re-derives the headline numbers a second way (see `analysis/s6/check_numbers.py` or `analysis/s5/check_numbers.py`).
+- Copy each chart's source URL and retrieved date from `data/MANIFEST.csv` (Wave 1 case study rows are also in `data/manifest/T1.8.csv`, ANSD rows in `data/manifest/D-ANSD.csv`).
+- If you must pull new data from an approved site, save it in `data/raw/<source>/`, build a clean file with a script, append rows to `data/MANIFEST.csv` (append only, keep its CRLF line endings) and write the same rows to `data/manifest/T2.9.csv`. Follow D-ANSD's pattern for raw files over 5 MB (git-ignored in their folder, SHA-256 in the manifest). Never sign in anywhere. Use the web only to check facts on approved sites (`SOURCES.md`).
+
+## Unattended session
+Nobody can answer a permission prompt during this run, so any Bash command outside the allowlist is denied automatically. Earlier rounds lost time to denials of some `&&` chains and pipes, shell `for` loops and `$variables`, `echo`, `xargs`, `du`, writes to /tmp, grep with escape codes, inline Python with `#` comment lines inside a quoted argument, and the absolute path to the venv Python. So run one simple command per Bash call from the project folder (no `cd`). Run scripts as `.venv/bin/python analysis/s9/<name>.py`, with that relative path. Put helper and check code in a script inside `analysis/s9/` rather than inline. Allowed commands include ls, cat, head, tail, wc, grep, find, sort, uniq, cut, sed, awk, mkdir, cp, mv, date, shasum, pdftotext, pdftoppm, curl, git status, git diff, python3 and .venv/bin/python. Use the Read, Write and Edit tools for files.
+
+## Running alongside you
+No other agent runs this round. Still, write only your own files: `analysis/s9/`, `charts/s9-*`, `reviews/wave2/T2.9.md` and `reviews/ai-checks/T2.9.md`, plus, only if you pull new data, new files under `data/raw/<source>/`, a new clean file in `data/clean/`, appended rows in `data/MANIFEST.csv` and `data/manifest/T2.9.csv`. Page text in `content/` is Wave 3 (T3.3 writes `content/s9.md`), so don't write it now. Don't edit another section's files, existing clean files, `config/`, `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `SOURCES.md` or `queue/`. Don't commit. `python3 scripts/validate_charts.py` checks every file in `charts/` (128 of 128 pass before you start). Make sure every `s9-*` file passes and say so in your report.
+
+## Finish
+Set `Status: done` in the progress file. Return your final report as your last message: files written, each rubric row (9.1, 9.2, X2) with the chart ids that answer it, the limits stated, open issues, candidate AI-CHECKS, data requests for data-puller, items for Gate 2, and anything only Cayden can do. If you run short of time, leave the progress file exact enough that a person could finish from it.
+```

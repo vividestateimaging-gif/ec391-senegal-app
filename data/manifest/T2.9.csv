@@ -1,0 +1,2 @@
+file,source,url,retrieved,rows,notes,task
+data/clean/s9_case_timeline.csv,"derived by analysis/s9/timeline_facts.py from IMF, BCEAO and World Bank raw files already listed in this manifest",(local),2026-11-09,20,"T2.9. Dated facts for the case study timeline (discoveries, laws, IMF program, first oil, audit, debt revision, World Bank outlook), each with a quote that the script checks against the saved raw file before writing.",T2.9

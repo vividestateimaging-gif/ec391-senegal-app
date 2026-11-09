@@ -152,9 +152,9 @@
       "not_before": null,
       "workflow_ref": "WORKFLOW.md section 3, T2.9",
       "done_when": "Rows 9.1-9.2 answered with limits, charts/s9-* pass",
-      "status": "todo",
-      "attempts": 0,
-      "notes": "Build Option A unless reviews/group-feedback-1.md or DECISIONS.md says otherwise. D-ANSD is done: use data/clean/ansd_bmsce_monthly.csv for the month-by-month oil ramp-up chart, and read the final report at the bottom of reviews/wave2/D-ANSD.md first. Its hand-offs: crude is not printed separately for Jan-May 2023. LNG starts in May 2025. The first large crude month is Sep 2024 while BCEAO dates first oil to 11 Jun 2024, so explain the gap rather than hide it. The Jul 2024 spike is refined products. Senegal still imports crude for its refinery, so don't call refined exports 're-exports of imported crude' without evidence. Three late-2025 totals have two published versions (version_note column), pending Cayden at Gate 2, while the oil lines agree in both. t18_case_study_quick_metrics.csv labels crude_2709_tonnes as thousand tonnes but the values are tonnes. Leads not downloaded: ANSD quarterly GDP (https://www.ansd.sn/node/13548, https://www.ansd.sn/node/13518), list as a data request if needed. FDI % of GDP: the site uses WDI GDP (G1.3, charts/s6-inflows-gdp), while research/case-study-options.md quotes IMF figures, so cite the s6 chart or footnote the IMF number."
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Nov 9, 05:56 (attempt 2, resumed from reviews/wave2/T2.9.md after attempt 1 was cut off by the session limit at 02:25 with only a plan written). Rows 9.1, 9.2 and X2 answered in analysis/s9/takeaways.md with 10 stated limits and global and SSA ranks, direction stated (debt 127.7% of GDP in 2025, 181 of 190 and 45 of 46, 1 = lowest). Verdict: no Dutch disease visible after 19 months, the live risk is fiscal. 14 s9 charts, validator 142/142, check_numbers.py all pass, two runs byte-identical (the agent's verify_rerun.py and an orchestrator rerun). New clean file s9_case_timeline.csv (20 dated facts, each quote checked against its saved raw file), one manifest row (CRLF kept, idempotent on rerun). Orchestrator recompute matched: debt and current account ranks, REER +8.2% and NEER +13.3% (2022-2025), euro area inflation gap -1.45 and -1.01 points (2024, 2025), non-oil growth 3.0% and 2.2% vs 6.2% (2015-2019 mean), Comtrade 2025 crude and gas 28.5% of 9.97 bn USD, ANSD crude tonnes Jan-Sep 2026 +13.1% on Jan-Sep 2025. Extra chart fields for T4.1 (events, preliminary_x, series forecast and dash, rank.global null). 4 agent AI-CHECK candidates plus 2 from the orchestrator in reviews/ai-checks/T2.9.md. Four wording items passed to T2.10."
     },
     {
       "id": "T2.10",
@@ -179,7 +179,7 @@
       "done_when": "Validator passes, RUBRIC-CHECKLIST statuses updated, reviews/wave2-report.md written",
       "status": "todo",
       "attempts": 0,
-      "notes": "Merge items from batch C: (1) data/MANIFEST.csv line 424 is a stale header-only T1.5 row for data/clean/policy_bits.csv, and line 585 is the real one, so remove or mark the stale row after checking it. (2) Compare s7-bits-fdi-sources with s6-stock-by-source (both read Senegal's official 2022 IMF DIP data)."
+      "notes": "Merge items from batch C: (1) data/MANIFEST.csv line 424 is a stale header-only T1.5 row for data/clean/policy_bits.csv, and line 585 is the real one, so remove or mark the stale row after checking it. (2) Compare s7-bits-fdi-sources with s6-stock-by-source (both read Senegal's official 2022 IMF DIP data). Merge items from T2.9 (details in reviews/ai-checks/T2.9.md): (3) charts/s4-fuel-share.json says pre-2024 refined exports were 'largely re-exports of imported crude'. Change to 'made from imported crude' in analysis/s4 and re-run. (4) The s9-export-mix note ends 'so they are not re-exports of Sangomar crude'. Drop that clause in analysis/s9/oil_arrival.py and re-run analysis/s9/run_all.py. ANSD shows the refinery still imports crude, not that it never runs Sangomar crude. (5) s9 says crude and gas were 13.6% of 2024 exports (BACI) and s3-fuel-export-share says crude 13.5% (BACI). Both are right (gas is the 0.1 point), so make 'crude and gas' vs 'crude only' explicit in one of the two notes. (6) s9 says 'gas in GTA in 2016 (IMF Country Report 19/28)', but the IMF quote (p.5) says 'gas discoveries in 2016 and 2017 in the waters near the Senegal-Mauritania border' and never names GTA. Reword event disc_2016 in analysis/s9/timeline_facts.py and the matching line in analysis/s9/write_text.py to follow the source, then re-run."
     },
     {
       "id": "G2-REVIEW",
@@ -196,7 +196,7 @@
       "done_when": "reviews/gate2-review.md lists every takeaway and AI-CHECKS candidate with space for Cayden's notes; queue/NEEDS-YOU.md tells him to read it",
       "status": "todo",
       "attempts": 0,
-      "notes": ""
+      "notes": "Include T2.9's items: 'Decisions and open issues' in reviews/wave2/T2.9.md, 'Source choices and disagreements' in analysis/s9/takeaways.md (every s9 ratio is on the IMF's, World Bank's or BCEAO's own GDP basis, a G1.3 footnote item), the World Bank 'already at capacity' quote next to ANSD's +13.1% crude tonnes, and the 6 candidates in reviews/ai-checks/T2.9.md."
     },
     {
       "id": "T3.1",
@@ -247,7 +247,7 @@
       "done_when": "content/s9.md written, every claim cited",
       "status": "todo",
       "attempts": 0,
-      "notes": ""
+      "notes": "From T2.9: build content/s9.md from analysis/s9/takeaways.md (the framing paragraph, the five-point 9.2 argument, the 10 limits and the X2 verdict) and follow its Hand-offs section: place charts with [[chart:<id>]] in the order of its chart list. Never state the first LNG cargo date, operator names, barrels per day or the price Senegal receives (no approved source). For the 2016 gas find, follow IMF CR 19/28 p.5 ('gas discoveries in 2016 and 2017 in the waters near the Senegal-Mauritania border'), which does not name GTA, unless T2.10 has already reworded it. From-class box: the four lecture links listed in takeaways.md plus research/case-study-options.md 3.4. Dutch disease and the CFA peg were not covered in a lecture, so don't say they were."
     },
     {
       "id": "T3.4",
@@ -301,7 +301,7 @@
       "done_when": "npm run build passes, every page renders",
       "status": "todo",
       "attempts": 0,
-      "notes": "G1.4: five s6 charts (s6-inflows-gdp, s6-inflows-usd, s6-inward-stock-gdp, s6-outflows-gdp, s6-outward-stock-gdp) mark preliminary points with a preliminary_x field. Draw those points in a lighter style. The app ignores per-series styles today."
+      "notes": "G1.4: five s6 charts (s6-inflows-gdp, s6-inflows-usd, s6-inward-stock-gdp, s6-outflows-gdp, s6-outward-stock-gdp) mark preliminary points with a preliminary_x field. Draw those points in a lighter style. The app ignores per-series styles today. Section 9 adds more fields the app ignores today: events (first oil, first GTA well, first LNG month) on 9 charts, preliminary_x on 4 (World Bank estimates and forecasts), series[].forecast and series[].dash, rank.global null with rank.global_n 0 on s9-rer-under-peg (SSA rank only), and string x values on s9-export-mix ('2025 (Senegal's report)') and s9-monthly-* ('YYYY-MM'). Chart ids are listed under 'Fields added to the chart files' in analysis/s9/takeaways.md. s1-income-timeline also carries events."
     },
     {
       "id": "T4.2",
