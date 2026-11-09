@@ -1,0 +1,106 @@
+{
+ "id": "s1-enrollment",
+ "title": "Gross school enrollment by level, latest year",
+ "type": "bar",
+ "x_label": "Level of education (year compared)",
+ "y_label": "Gross enrollment ratio, %",
+ "units": "percent of the official age group",
+ "data": {
+  "series": [
+   {
+    "name": "Senegal",
+    "iso3": "SEN",
+    "x": [
+     "Primary (2024)",
+     "Secondary (2023)",
+     "Tertiary (2021)"
+    ],
+    "y": [
+     85.3,
+     44.1,
+     14.7
+    ]
+   },
+   {
+    "name": "Côte d'Ivoire",
+    "iso3": "CIV",
+    "x": [
+     "Primary (2024)",
+     "Secondary (2023)",
+     "Tertiary (2021)"
+    ],
+    "y": [
+     93.3,
+     64.0,
+     10.8
+    ]
+   },
+   {
+    "name": "Ghana",
+    "iso3": "GHA",
+    "x": [
+     "Primary (2024)",
+     "Secondary (2023)",
+     "Tertiary (2021)"
+    ],
+    "y": [
+     101.0,
+     77.8,
+     19.2
+    ]
+   },
+   {
+    "name": "Mali",
+    "iso3": "MLI",
+    "x": [
+     "Primary (2024)",
+     "Secondary (2023)",
+     "Tertiary (2021)"
+    ],
+    "y": [
+     72.8,
+     38.9,
+     null
+    ]
+   },
+   {
+    "name": "Sub-Saharan Africa",
+    "iso3": "SSF",
+    "x": [
+     "Primary (2024)",
+     "Secondary (2023)",
+     "Tertiary (2021)"
+    ],
+    "y": [
+     97.1,
+     45.7,
+     9.3
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank WDI, SE.PRM.ENRR (School enrollment, primary, % gross)",
+   "url": "https://api.worldbank.org/v2/en/indicator/SE.PRM.ENRR?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, SE.SEC.ENRR (School enrollment, secondary, % gross)",
+   "url": "https://api.worldbank.org/v2/en/indicator/SE.SEC.ENRR?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, SE.TER.ENRR (School enrollment, tertiary, % gross)",
+   "url": "https://api.worldbank.org/v2/en/indicator/SE.TER.ENRR?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Gross enrollment ratio: pupils at a level, of any age, as a % of the official age group (WDI SE.PRM.ENRR, SE.SEC.ENRR, SE.TER.ENRR). It can pass 100 when older or repeating pupils enroll. Each level uses the latest year in which both Senegal and the Sub-Saharan aggregate (SSF) have data. Peers use their latest value in the 5 years up to that year, with these exceptions: Ghana secondary: 2022, Mali primary: 2023, Mali tertiary: no value. Senegal has no primary or secondary data for 2016 to 2018.",
+ "takeaway": "Senegal enrolls fewer children than the regional average in primary school (85% against 97%) and about the same share in secondary (44% against 46%), but a larger share of the age group in tertiary education (15% against 9%).",
+ "rubric_rows": [
+  "1.3"
+ ],
+ "script": "analysis/s1/human.py",
+ "section": "1"
+}

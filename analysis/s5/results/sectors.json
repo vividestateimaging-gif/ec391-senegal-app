@@ -1,0 +1,946 @@
+{
+  "tiva": {
+    "year": 2022,
+    "first_year": 1995,
+    "top_n": 10,
+    "top": [
+      {
+        "code": "C10T12",
+        "label": "Food, beverages and tobacco",
+        "share": 19.1,
+        "share_first": 12.8,
+        "fva_share": 25.3,
+        "exports": 1259.7,
+        "dva": 941.0
+      },
+      {
+        "code": "C20",
+        "label": "Chemicals",
+        "share": 13.6,
+        "share_first": 8.2,
+        "fva_share": 25.9,
+        "exports": 895.3,
+        "dva": 663.4
+      },
+      {
+        "code": "G",
+        "label": "Wholesale and retail trade",
+        "share": 9.4,
+        "share_first": 10.2,
+        "fva_share": 16.6,
+        "exports": 616.5,
+        "dva": 514.3
+      },
+      {
+        "code": "C19",
+        "label": "Coke and refined petroleum",
+        "share": 9.3,
+        "share_first": 9.2,
+        "fva_share": 68.2,
+        "exports": 616.3,
+        "dva": 196.0
+      },
+      {
+        "code": "M",
+        "label": "Professional, scientific and technical services",
+        "share": 7.6,
+        "share_first": 7.9,
+        "fva_share": 23.7,
+        "exports": 498.9,
+        "dva": 380.8
+      },
+      {
+        "code": "B07",
+        "label": "Mining of metal ores",
+        "share": 6.0,
+        "share_first": 3.8,
+        "fva_share": 14.2,
+        "exports": 392.6,
+        "dva": 336.7
+      },
+      {
+        "code": "A01",
+        "label": "Crop and animal production",
+        "share": 4.9,
+        "share_first": 5.1,
+        "fva_share": 8.2,
+        "exports": 322.2,
+        "dva": 295.8
+      },
+      {
+        "code": "C13T15",
+        "label": "Textiles, apparel and leather",
+        "share": 2.9,
+        "share_first": 3.2,
+        "fva_share": 16.1,
+        "exports": 192.0,
+        "dva": 161.1
+      },
+      {
+        "code": "C241_2431",
+        "label": "Basic iron and steel",
+        "share": 2.8,
+        "share_first": 1.0,
+        "fva_share": 17.3,
+        "exports": 184.5,
+        "dva": 152.5
+      },
+      {
+        "code": "J61",
+        "label": "Telecommunications",
+        "share": 2.8,
+        "share_first": 8.8,
+        "fva_share": 25.6,
+        "exports": 181.3,
+        "dva": 134.9
+      }
+    ],
+    "top_coverage": 78.2,
+    "fva_total": 27.0,
+    "min_share": 1.0,
+    "highest_fva_big": {
+      "code": "C19",
+      "label": "Coke and refined petroleum",
+      "fva_share": 68.2,
+      "share": 9.3
+    },
+    "lowest_fva_big": {
+      "code": "A01",
+      "label": "Crop and animal production",
+      "fva_share": 8.2,
+      "share": 4.9
+    },
+    "n_big": 19,
+    "steel_check": {
+      "tiva_share_all": 2.8,
+      "tiva_share_goods_industries": 4.1,
+      "tiva_usd": 184.5,
+      "baci_hs72_73_usd": 204.0,
+      "baci_goods_usd": 7001.0,
+      "baci_share": 2.91
+    }
+  },
+  "wb": {
+    "year": 2022,
+    "min_share": 1.0,
+    "n_big": 19,
+    "n_up": 10,
+    "n_down": 9,
+    "by_forwardness": [
+      {
+        "sector_num": 6,
+        "label": "Mining of metal ores",
+        "share": 5.9,
+        "gvc_usd": 253.4,
+        "gvc_share": 68.4,
+        "pure_backward": 4.3,
+        "pure_forward": 56.4,
+        "two_sided": 7.6,
+        "forwardness": 0.76,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 1,
+        "label": "Agriculture and hunting",
+        "share": 4.1,
+        "gvc_usd": 62.4,
+        "gvc_share": 24.3,
+        "pure_backward": 5.5,
+        "pure_forward": 17.5,
+        "two_sided": 1.3,
+        "forwardness": 0.5,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 7,
+        "label": "Other mining and quarrying",
+        "share": 1.8,
+        "gvc_usd": 36.3,
+        "gvc_share": 31.8,
+        "pure_backward": 7.6,
+        "pure_forward": 21.8,
+        "two_sided": 2.4,
+        "forwardness": 0.45,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 19,
+        "label": "Manufacture of basic precious and other non-ferrous metals",
+        "share": 1.3,
+        "gvc_usd": 45.6,
+        "gvc_share": 54.3,
+        "pure_backward": 11.3,
+        "pure_forward": 34.5,
+        "two_sided": 8.5,
+        "forwardness": 0.43,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 18,
+        "label": "Manufacture of basic iron and steel",
+        "share": 2.8,
+        "gvc_usd": 51.7,
+        "gvc_share": 29.9,
+        "pure_backward": 10.9,
+        "pure_forward": 16.5,
+        "two_sided": 2.6,
+        "forwardness": 0.19,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 44,
+        "label": "Administrative and support service activities",
+        "share": 1.2,
+        "gvc_usd": 21.4,
+        "gvc_share": 27.7,
+        "pure_backward": 11.1,
+        "pure_forward": 14.4,
+        "two_sided": 2.2,
+        "forwardness": 0.12,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 35,
+        "label": "Warehousing and support activities for transportation",
+        "share": 1.6,
+        "gvc_usd": 48.4,
+        "gvc_share": 48.4,
+        "pure_backward": 18.3,
+        "pure_forward": 22.3,
+        "two_sided": 7.9,
+        "forwardness": 0.08,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 27,
+        "label": "Manufacture of furniture",
+        "share": 1.3,
+        "gvc_usd": 24.3,
+        "gvc_share": 29.7,
+        "pure_backward": 12.8,
+        "pure_forward": 14.3,
+        "two_sided": 2.6,
+        "forwardness": 0.05,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 31,
+        "label": "Wholesale and retail trade",
+        "share": 9.8,
+        "gvc_usd": 139.7,
+        "gvc_share": 22.8,
+        "pure_backward": 10.4,
+        "pure_forward": 11.0,
+        "two_sided": 1.5,
+        "forwardness": 0.03,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 43,
+        "label": "Professional, scientific and technical activities",
+        "share": 8.4,
+        "gvc_usd": 202.9,
+        "gvc_share": 38.6,
+        "pure_backward": 16.6,
+        "pure_forward": 17.3,
+        "two_sided": 4.7,
+        "forwardness": 0.02,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 14,
+        "label": "Manufacture of chemicals and chemical products",
+        "share": 14.9,
+        "gvc_usd": 365.8,
+        "gvc_share": 39.4,
+        "pure_backward": 17.3,
+        "pure_forward": 17.1,
+        "two_sided": 4.9,
+        "forwardness": 0.0,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 41,
+        "label": "Financial and insurance activities",
+        "share": 1.1,
+        "gvc_usd": 20.6,
+        "gvc_share": 30.0,
+        "pure_backward": 14.1,
+        "pure_forward": 13.2,
+        "two_sided": 2.7,
+        "forwardness": -0.03,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 32,
+        "label": "Land transport and transport via pipelines",
+        "share": 2.1,
+        "gvc_usd": 58.2,
+        "gvc_share": 43.9,
+        "pure_backward": 22.6,
+        "pure_forward": 15.2,
+        "two_sided": 6.1,
+        "forwardness": -0.17,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 39,
+        "label": "Telecommunications",
+        "share": 1.8,
+        "gvc_usd": 54.0,
+        "gvc_share": 47.0,
+        "pure_backward": 32.0,
+        "pure_forward": 9.3,
+        "two_sided": 5.6,
+        "forwardness": -0.48,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 10,
+        "label": "Manufacture of textiles, wearing apparel, leather and related products",
+        "share": 2.8,
+        "gvc_usd": 30.9,
+        "gvc_share": 17.9,
+        "pure_backward": 13.3,
+        "pure_forward": 3.9,
+        "two_sided": 0.6,
+        "forwardness": -0.52,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 9,
+        "label": "Manufacture of food products, beverages and tobacco products",
+        "share": 17.1,
+        "gvc_usd": 265.9,
+        "gvc_share": 24.9,
+        "pure_backward": 18.8,
+        "pure_forward": 4.9,
+        "two_sided": 1.2,
+        "forwardness": -0.56,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 13,
+        "label": "Manufacture of coke and refined petroleum products",
+        "share": 11.0,
+        "gvc_usd": 430.3,
+        "gvc_share": 62.7,
+        "pure_backward": 50.8,
+        "pure_forward": 5.0,
+        "two_sided": 6.8,
+        "forwardness": -0.73,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 17,
+        "label": "Manufacture of other non-metallic mineral products",
+        "share": 2.2,
+        "gvc_usd": 55.2,
+        "gvc_share": 40.7,
+        "pure_backward": 36.7,
+        "pure_forward": 2.5,
+        "two_sided": 1.5,
+        "forwardness": -0.84,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 37,
+        "label": "Accommodation and food service activities",
+        "share": 2.1,
+        "gvc_usd": 24.5,
+        "gvc_share": 19.0,
+        "pure_backward": 18.8,
+        "pure_forward": 0.2,
+        "two_sided": 0.1,
+        "forwardness": -0.97,
+        "leans": "downstream"
+      }
+    ],
+    "by_gvc_value": [
+      {
+        "sector_num": 13,
+        "label": "Manufacture of coke and refined petroleum products",
+        "share": 11.0,
+        "gvc_usd": 430.3,
+        "gvc_share": 62.7,
+        "pure_backward": 50.8,
+        "pure_forward": 5.0,
+        "two_sided": 6.8,
+        "forwardness": -0.73,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 14,
+        "label": "Manufacture of chemicals and chemical products",
+        "share": 14.9,
+        "gvc_usd": 365.8,
+        "gvc_share": 39.4,
+        "pure_backward": 17.3,
+        "pure_forward": 17.1,
+        "two_sided": 4.9,
+        "forwardness": 0.0,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 9,
+        "label": "Manufacture of food products, beverages and tobacco products",
+        "share": 17.1,
+        "gvc_usd": 265.9,
+        "gvc_share": 24.9,
+        "pure_backward": 18.8,
+        "pure_forward": 4.9,
+        "two_sided": 1.2,
+        "forwardness": -0.56,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 6,
+        "label": "Mining of metal ores",
+        "share": 5.9,
+        "gvc_usd": 253.4,
+        "gvc_share": 68.4,
+        "pure_backward": 4.3,
+        "pure_forward": 56.4,
+        "two_sided": 7.6,
+        "forwardness": 0.76,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 43,
+        "label": "Professional, scientific and technical activities",
+        "share": 8.4,
+        "gvc_usd": 202.9,
+        "gvc_share": 38.6,
+        "pure_backward": 16.6,
+        "pure_forward": 17.3,
+        "two_sided": 4.7,
+        "forwardness": 0.02,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 31,
+        "label": "Wholesale and retail trade",
+        "share": 9.8,
+        "gvc_usd": 139.7,
+        "gvc_share": 22.8,
+        "pure_backward": 10.4,
+        "pure_forward": 11.0,
+        "two_sided": 1.5,
+        "forwardness": 0.03,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 1,
+        "label": "Agriculture and hunting",
+        "share": 4.1,
+        "gvc_usd": 62.4,
+        "gvc_share": 24.3,
+        "pure_backward": 5.5,
+        "pure_forward": 17.5,
+        "two_sided": 1.3,
+        "forwardness": 0.5,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 32,
+        "label": "Land transport and transport via pipelines",
+        "share": 2.1,
+        "gvc_usd": 58.2,
+        "gvc_share": 43.9,
+        "pure_backward": 22.6,
+        "pure_forward": 15.2,
+        "two_sided": 6.1,
+        "forwardness": -0.17,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 17,
+        "label": "Manufacture of other non-metallic mineral products",
+        "share": 2.2,
+        "gvc_usd": 55.2,
+        "gvc_share": 40.7,
+        "pure_backward": 36.7,
+        "pure_forward": 2.5,
+        "two_sided": 1.5,
+        "forwardness": -0.84,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 39,
+        "label": "Telecommunications",
+        "share": 1.8,
+        "gvc_usd": 54.0,
+        "gvc_share": 47.0,
+        "pure_backward": 32.0,
+        "pure_forward": 9.3,
+        "two_sided": 5.6,
+        "forwardness": -0.48,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 18,
+        "label": "Manufacture of basic iron and steel",
+        "share": 2.8,
+        "gvc_usd": 51.7,
+        "gvc_share": 29.9,
+        "pure_backward": 10.9,
+        "pure_forward": 16.5,
+        "two_sided": 2.6,
+        "forwardness": 0.19,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 35,
+        "label": "Warehousing and support activities for transportation",
+        "share": 1.6,
+        "gvc_usd": 48.4,
+        "gvc_share": 48.4,
+        "pure_backward": 18.3,
+        "pure_forward": 22.3,
+        "two_sided": 7.9,
+        "forwardness": 0.08,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 19,
+        "label": "Manufacture of basic precious and other non-ferrous metals",
+        "share": 1.3,
+        "gvc_usd": 45.6,
+        "gvc_share": 54.3,
+        "pure_backward": 11.3,
+        "pure_forward": 34.5,
+        "two_sided": 8.5,
+        "forwardness": 0.43,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 7,
+        "label": "Other mining and quarrying",
+        "share": 1.8,
+        "gvc_usd": 36.3,
+        "gvc_share": 31.8,
+        "pure_backward": 7.6,
+        "pure_forward": 21.8,
+        "two_sided": 2.4,
+        "forwardness": 0.45,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 10,
+        "label": "Manufacture of textiles, wearing apparel, leather and related products",
+        "share": 2.8,
+        "gvc_usd": 30.9,
+        "gvc_share": 17.9,
+        "pure_backward": 13.3,
+        "pure_forward": 3.9,
+        "two_sided": 0.6,
+        "forwardness": -0.52,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 37,
+        "label": "Accommodation and food service activities",
+        "share": 2.1,
+        "gvc_usd": 24.5,
+        "gvc_share": 19.0,
+        "pure_backward": 18.8,
+        "pure_forward": 0.2,
+        "two_sided": 0.1,
+        "forwardness": -0.97,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 27,
+        "label": "Manufacture of furniture",
+        "share": 1.3,
+        "gvc_usd": 24.3,
+        "gvc_share": 29.7,
+        "pure_backward": 12.8,
+        "pure_forward": 14.3,
+        "two_sided": 2.6,
+        "forwardness": 0.05,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 44,
+        "label": "Administrative and support service activities",
+        "share": 1.2,
+        "gvc_usd": 21.4,
+        "gvc_share": 27.7,
+        "pure_backward": 11.1,
+        "pure_forward": 14.4,
+        "two_sided": 2.2,
+        "forwardness": 0.12,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 41,
+        "label": "Financial and insurance activities",
+        "share": 1.1,
+        "gvc_usd": 20.6,
+        "gvc_share": 30.0,
+        "pure_backward": 14.1,
+        "pure_forward": 13.2,
+        "two_sided": 2.7,
+        "forwardness": -0.03,
+        "leans": "downstream"
+      }
+    ],
+    "by_gvc_share": [
+      {
+        "sector_num": 6,
+        "label": "Mining of metal ores",
+        "share": 5.9,
+        "gvc_usd": 253.4,
+        "gvc_share": 68.4,
+        "pure_backward": 4.3,
+        "pure_forward": 56.4,
+        "two_sided": 7.6,
+        "forwardness": 0.76,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 13,
+        "label": "Manufacture of coke and refined petroleum products",
+        "share": 11.0,
+        "gvc_usd": 430.3,
+        "gvc_share": 62.7,
+        "pure_backward": 50.8,
+        "pure_forward": 5.0,
+        "two_sided": 6.8,
+        "forwardness": -0.73,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 19,
+        "label": "Manufacture of basic precious and other non-ferrous metals",
+        "share": 1.3,
+        "gvc_usd": 45.6,
+        "gvc_share": 54.3,
+        "pure_backward": 11.3,
+        "pure_forward": 34.5,
+        "two_sided": 8.5,
+        "forwardness": 0.43,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 35,
+        "label": "Warehousing and support activities for transportation",
+        "share": 1.6,
+        "gvc_usd": 48.4,
+        "gvc_share": 48.4,
+        "pure_backward": 18.3,
+        "pure_forward": 22.3,
+        "two_sided": 7.9,
+        "forwardness": 0.08,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 39,
+        "label": "Telecommunications",
+        "share": 1.8,
+        "gvc_usd": 54.0,
+        "gvc_share": 47.0,
+        "pure_backward": 32.0,
+        "pure_forward": 9.3,
+        "two_sided": 5.6,
+        "forwardness": -0.48,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 32,
+        "label": "Land transport and transport via pipelines",
+        "share": 2.1,
+        "gvc_usd": 58.2,
+        "gvc_share": 43.9,
+        "pure_backward": 22.6,
+        "pure_forward": 15.2,
+        "two_sided": 6.1,
+        "forwardness": -0.17,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 17,
+        "label": "Manufacture of other non-metallic mineral products",
+        "share": 2.2,
+        "gvc_usd": 55.2,
+        "gvc_share": 40.7,
+        "pure_backward": 36.7,
+        "pure_forward": 2.5,
+        "two_sided": 1.5,
+        "forwardness": -0.84,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 14,
+        "label": "Manufacture of chemicals and chemical products",
+        "share": 14.9,
+        "gvc_usd": 365.8,
+        "gvc_share": 39.4,
+        "pure_backward": 17.3,
+        "pure_forward": 17.1,
+        "two_sided": 4.9,
+        "forwardness": 0.0,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 43,
+        "label": "Professional, scientific and technical activities",
+        "share": 8.4,
+        "gvc_usd": 202.9,
+        "gvc_share": 38.6,
+        "pure_backward": 16.6,
+        "pure_forward": 17.3,
+        "two_sided": 4.7,
+        "forwardness": 0.02,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 7,
+        "label": "Other mining and quarrying",
+        "share": 1.8,
+        "gvc_usd": 36.3,
+        "gvc_share": 31.8,
+        "pure_backward": 7.6,
+        "pure_forward": 21.8,
+        "two_sided": 2.4,
+        "forwardness": 0.45,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 41,
+        "label": "Financial and insurance activities",
+        "share": 1.1,
+        "gvc_usd": 20.6,
+        "gvc_share": 30.0,
+        "pure_backward": 14.1,
+        "pure_forward": 13.2,
+        "two_sided": 2.7,
+        "forwardness": -0.03,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 18,
+        "label": "Manufacture of basic iron and steel",
+        "share": 2.8,
+        "gvc_usd": 51.7,
+        "gvc_share": 29.9,
+        "pure_backward": 10.9,
+        "pure_forward": 16.5,
+        "two_sided": 2.6,
+        "forwardness": 0.19,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 27,
+        "label": "Manufacture of furniture",
+        "share": 1.3,
+        "gvc_usd": 24.3,
+        "gvc_share": 29.7,
+        "pure_backward": 12.8,
+        "pure_forward": 14.3,
+        "two_sided": 2.6,
+        "forwardness": 0.05,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 44,
+        "label": "Administrative and support service activities",
+        "share": 1.2,
+        "gvc_usd": 21.4,
+        "gvc_share": 27.7,
+        "pure_backward": 11.1,
+        "pure_forward": 14.4,
+        "two_sided": 2.2,
+        "forwardness": 0.12,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 9,
+        "label": "Manufacture of food products, beverages and tobacco products",
+        "share": 17.1,
+        "gvc_usd": 265.9,
+        "gvc_share": 24.9,
+        "pure_backward": 18.8,
+        "pure_forward": 4.9,
+        "two_sided": 1.2,
+        "forwardness": -0.56,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 1,
+        "label": "Agriculture and hunting",
+        "share": 4.1,
+        "gvc_usd": 62.4,
+        "gvc_share": 24.3,
+        "pure_backward": 5.5,
+        "pure_forward": 17.5,
+        "two_sided": 1.3,
+        "forwardness": 0.5,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 31,
+        "label": "Wholesale and retail trade",
+        "share": 9.8,
+        "gvc_usd": 139.7,
+        "gvc_share": 22.8,
+        "pure_backward": 10.4,
+        "pure_forward": 11.0,
+        "two_sided": 1.5,
+        "forwardness": 0.03,
+        "leans": "upstream"
+      },
+      {
+        "sector_num": 37,
+        "label": "Accommodation and food service activities",
+        "share": 2.1,
+        "gvc_usd": 24.5,
+        "gvc_share": 19.0,
+        "pure_backward": 18.8,
+        "pure_forward": 0.2,
+        "two_sided": 0.1,
+        "forwardness": -0.97,
+        "leans": "downstream"
+      },
+      {
+        "sector_num": 10,
+        "label": "Manufacture of textiles, wearing apparel, leather and related products",
+        "share": 2.8,
+        "gvc_usd": 30.9,
+        "gvc_share": 17.9,
+        "pure_backward": 13.3,
+        "pure_forward": 3.9,
+        "two_sided": 0.6,
+        "forwardness": -0.52,
+        "leans": "downstream"
+      }
+    ],
+    "top3_value_share_of_gvc": 45.8,
+    "pattern_holds": true,
+    "ores": {
+      "sector_num": 6,
+      "label": "Mining of metal ores",
+      "share": 5.9,
+      "gvc_usd": 253.4,
+      "gvc_share": 68.4,
+      "pure_backward": 4.3,
+      "pure_forward": 56.4,
+      "two_sided": 7.6,
+      "forwardness": 0.76,
+      "leans": "upstream"
+    },
+    "refining": {
+      "sector_num": 13,
+      "label": "Manufacture of coke and refined petroleum products",
+      "share": 11.0,
+      "gvc_usd": 430.3,
+      "gvc_share": 62.7,
+      "pure_backward": 50.8,
+      "pure_forward": 5.0,
+      "two_sided": 6.8,
+      "forwardness": -0.73,
+      "leans": "downstream"
+    },
+    "food": {
+      "sector_num": 9,
+      "label": "Manufacture of food products, beverages and tobacco products",
+      "share": 17.1,
+      "gvc_usd": 265.9,
+      "gvc_share": 24.9,
+      "pure_backward": 18.8,
+      "pure_forward": 4.9,
+      "two_sided": 1.2,
+      "forwardness": -0.56,
+      "leans": "downstream"
+    },
+    "chemicals": {
+      "sector_num": 14,
+      "label": "Manufacture of chemicals and chemical products",
+      "share": 14.9,
+      "gvc_usd": 365.8,
+      "gvc_share": 39.4,
+      "pure_backward": 17.3,
+      "pure_forward": 17.1,
+      "two_sided": 4.9,
+      "forwardness": 0.0,
+      "leans": "downstream"
+    },
+    "country": {
+      "gvc_share": 37.2,
+      "pure_backward": 19.6,
+      "pure_forward": 13.9,
+      "two_sided": 3.6,
+      "forwardness": -0.15,
+      "gross_exports": 6240.0,
+      "gvc_usd": 2320.8
+    },
+    "forwardness_rank": {
+      "global": 47,
+      "global_n": 80,
+      "regional": 8,
+      "regional_n": 8
+    },
+    "gvc_share_rank": {
+      "global": 54,
+      "global_n": 80,
+      "regional": 4,
+      "regional_n": 8
+    }
+  },
+  "forward_foreign": {
+    "year": 2022,
+    "top": [
+      {
+        "code": "C242_2432",
+        "label": "Precious and non-ferrous metals",
+        "share": 2.12,
+        "usd": 139.8
+      },
+      {
+        "code": "C10T12",
+        "label": "Food, beverages and tobacco",
+        "share": 1.65,
+        "usd": 109.0
+      },
+      {
+        "code": "C20",
+        "label": "Chemicals",
+        "share": 1.58,
+        "usd": 104.4
+      },
+      {
+        "code": "C19",
+        "label": "Coke and refined petroleum",
+        "share": 0.87,
+        "usd": 57.5
+      },
+      {
+        "code": "C13T15",
+        "label": "Textiles, apparel and leather",
+        "share": 0.82,
+        "usd": 54.2
+      },
+      {
+        "code": "C26",
+        "label": "Manufacture of computer, electronic and optical products",
+        "share": 0.77,
+        "usd": 50.6
+      },
+      {
+        "code": "G",
+        "label": "Wholesale and retail trade",
+        "share": 0.75,
+        "usd": 49.3
+      },
+      {
+        "code": "C241_2431",
+        "label": "Basic iron and steel",
+        "share": 0.72,
+        "usd": 47.4
+      }
+    ],
+    "total_share": 18.53,
+    "top_coverage": 50.1
+  }
+}

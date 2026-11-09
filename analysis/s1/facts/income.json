@@ -1,0 +1,411 @@
+{
+ "event_text_checks": {
+  "E04_data": [
+   35.0,
+   17.0
+  ],
+  "E04_matches": true,
+  "E04_text": [
+   35.0,
+   2005,
+   17.0,
+   2006
+  ],
+  "E11_growth_2020_data": 1.3,
+  "E11_growth_2020_text": 1.3,
+  "E11_matches": true
+ },
+ "events": [
+  {
+   "id": "E01",
+   "label": "Independence",
+   "priority": "core",
+   "year": 1960
+  },
+  {
+   "id": "E02",
+   "label": "First structural adjustment loan",
+   "priority": "core",
+   "year": 1980
+  },
+  {
+   "id": "E03",
+   "label": "CFA franc devalued 50% and WAEMU treaty signed",
+   "priority": "core",
+   "year": 1994
+  },
+  {
+   "id": "E09",
+   "label": "Joins the WTO",
+   "priority": "optional",
+   "year": 1995
+  },
+  {
+   "id": "E10",
+   "label": "CFA franc pegged to the euro",
+   "priority": "optional",
+   "year": 1999
+  },
+  {
+   "id": "E04",
+   "label": "HIPC debt relief completed",
+   "priority": "core",
+   "year": 2004
+  },
+  {
+   "id": "E05",
+   "label": "Plan Senegal Emergent and big oil find",
+   "priority": "core",
+   "year": 2014
+  },
+  {
+   "id": "E11",
+   "label": "COVID-19 shock",
+   "priority": "optional",
+   "year": 2020
+  },
+  {
+   "id": "E06",
+   "label": "Political transition",
+   "priority": "core",
+   "year": 2024
+  },
+  {
+   "id": "E07",
+   "label": "First oil from Sangomar",
+   "priority": "core",
+   "year": 2024
+  },
+  {
+   "id": "E08",
+   "label": "Audit reveals hidden debt",
+   "priority": "core",
+   "year": 2025
+  },
+  {
+   "id": "E12",
+   "label": "First LNG exports",
+   "priority": "optional",
+   "year": 2025
+  }
+ ],
+ "peers": {
+  "check_max_gap_vs_t16": 0.0,
+  "sen_to_ssf_first": 99.405401,
+  "sen_to_ssf_last": 97.972696,
+  "sen_to_ssf_max": 100.87138,
+  "sen_to_ssf_max_year": 1961,
+  "sen_to_ssf_min": 62.922274,
+  "sen_to_ssf_min_year": 1974,
+  "stats": {
+   "BEN": {
+    "cagr": 1.170791,
+    "change_pct": 113.100458,
+    "first": 655.913008,
+    "first_year": 1960,
+    "last": 1397.753621,
+    "last_year": 2025,
+    "name": "Benin"
+   },
+   "BFA": {
+    "cagr": 1.816818,
+    "change_pct": 222.306293,
+    "first": 244.167258,
+    "first_year": 1960,
+    "last": 786.966437,
+    "last_year": 2025,
+    "name": "Burkina Faso"
+   },
+   "CIV": {
+    "cagr": 0.788237,
+    "change_pct": 66.586639,
+    "first": 1495.167468,
+    "first_year": 1960,
+    "last": 2490.749228,
+    "last_year": 2025,
+    "name": "Côte d'Ivoire"
+   },
+   "CPV": {
+    "cagr": 4.750284,
+    "change_pct": 707.205922,
+    "first": 581.755066,
+    "first_year": 1980,
+    "last": 4695.961343,
+    "last_year": 2025,
+    "name": "Cabo Verde"
+   },
+   "GHA": {
+    "cagr": 1.113252,
+    "change_pct": 105.364411,
+    "first": 1100.763052,
+    "first_year": 1960,
+    "last": 2260.575559,
+    "last_year": 2025,
+    "name": "Ghana"
+   },
+   "GIN": {
+    "cagr": 1.618832,
+    "change_pct": 141.869446,
+    "first": 454.021893,
+    "first_year": 1970,
+    "last": 1098.140235,
+    "last_year": 2025,
+    "name": "Guinea"
+   },
+   "GMB": {
+    "cagr": 0.634883,
+    "change_pct": 45.26605,
+    "first": 541.080189,
+    "first_year": 1966,
+    "last": 786.005816,
+    "last_year": 2025,
+    "name": "The Gambia"
+   },
+   "GNB": {
+    "cagr": 0.782688,
+    "change_pct": 53.541745,
+    "first": 530.038208,
+    "first_year": 1970,
+    "last": 813.829914,
+    "last_year": 2025,
+    "name": "Guinea-Bissau"
+   },
+   "LBR": {
+    "cagr": -1.940172,
+    "change_pct": -72.015126,
+    "first": 2444.314695,
+    "first_year": 1960,
+    "last": 684.038393,
+    "last_year": 2025,
+    "name": "Liberia"
+   },
+   "MLI": {
+    "cagr": 1.03489,
+    "change_pct": 81.693567,
+    "first": 513.940886,
+    "first_year": 1967,
+    "last": 933.797528,
+    "last_year": 2025,
+    "name": "Mali"
+   },
+   "NER": {
+    "cagr": -0.300817,
+    "change_pct": -17.784455,
+    "first": 742.408911,
+    "first_year": 1960,
+    "last": 610.375535,
+    "last_year": 2025,
+    "name": "Niger"
+   },
+   "NGA": {
+    "cagr": 0.752479,
+    "change_pct": 62.788297,
+    "first": 1454.980919,
+    "first_year": 1960,
+    "last": 2368.538663,
+    "last_year": 2025,
+    "name": "Nigeria"
+   },
+   "SEN": {
+    "cagr": 0.49077,
+    "change_pct": 37.467905,
+    "first": 1151.002139,
+    "first_year": 1960,
+    "last": 1582.258523,
+    "last_year": 2025,
+    "name": "Senegal"
+   },
+   "SLE": {
+    "cagr": 0.426408,
+    "change_pct": 31.860721,
+    "first": 884.05711,
+    "first_year": 1960,
+    "last": 1165.724083,
+    "last_year": 2025,
+    "name": "Sierra Leone"
+   },
+   "SSF": {
+    "cagr": 0.513217,
+    "change_pct": 39.478168,
+    "first": 1157.886918,
+    "first_year": 1960,
+    "last": 1614.999465,
+    "last_year": 2025,
+    "name": "Sub-Saharan Africa"
+   },
+   "TGO": {
+    "cagr": 1.381462,
+    "change_pct": 143.952747,
+    "first": 449.342607,
+    "first_year": 1960,
+    "last": 1096.183631,
+    "last_year": 2025,
+    "name": "Togo"
+   }
+  },
+  "tracks_region": true,
+  "west_africa_grew_more_than_sen": [
+   "BEN",
+   "BFA",
+   "CIV",
+   "GHA",
+   "NGA",
+   "TGO"
+  ],
+  "west_africa_with_first_year": [
+   "BEN",
+   "BFA",
+   "CIV",
+   "GHA",
+   "LBR",
+   "NER",
+   "NGA",
+   "SEN",
+   "SLE",
+   "TGO"
+  ]
+ },
+ "phases": [
+  {
+   "base_year": 1960,
+   "cagr_gdp": 2.08357,
+   "cagr_pc": -0.749394,
+   "cagr_pop": 2.854355,
+   "end": 1979,
+   "mean_growth_simple": 2.188145,
+   "name": "Independence and the groundnut economy",
+   "opening_break": "Independence",
+   "opening_events": [
+    "E01"
+   ],
+   "other_events": [],
+   "pc_base": 1151.002139,
+   "pc_change_pct": -13.317747,
+   "pc_end": 997.714581,
+   "phase": 1,
+   "start": 1960,
+   "years": 19
+  },
+  {
+   "base_year": 1979,
+   "cagr_gdp": 2.522792,
+   "cagr_pc": -0.271106,
+   "cagr_pop": 2.801494,
+   "end": 1993,
+   "mean_growth_simple": 2.576002,
+   "name": "Crisis and structural adjustment",
+   "opening_break": "First structural adjustment loan",
+   "opening_events": [
+    "E02"
+   ],
+   "other_events": [],
+   "pc_base": 997.714581,
+   "pc_change_pct": -3.729325,
+   "pc_end": 960.506562,
+   "phase": 2,
+   "start": 1980,
+   "years": 14
+  },
+  {
+   "base_year": 1993,
+   "cagr_gdp": 3.397327,
+   "cagr_pc": 0.892866,
+   "cagr_pop": 2.482297,
+   "end": 2013,
+   "mean_growth_simple": 3.41181,
+   "name": "Devaluation, recovery and debt relief",
+   "opening_break": "CFA franc devalued 50% and WAEMU treaty signed",
+   "opening_events": [
+    "E03"
+   ],
+   "other_events": [
+    "E04",
+    "E09",
+    "E10"
+   ],
+   "pc_base": 960.506562,
+   "pc_change_pct": 19.456334,
+   "pc_end": 1147.385922,
+   "phase": 3,
+   "start": 1994,
+   "years": 20
+  },
+  {
+   "base_year": 2013,
+   "cagr_gdp": 5.3031,
+   "cagr_pc": 2.431511,
+   "cagr_pop": 2.803424,
+   "end": 2023,
+   "mean_growth_simple": 5.317148,
+   "name": "Plan Senegal Emergent",
+   "opening_break": "Plan Senegal Emergent and big oil find",
+   "opening_events": [
+    "E05"
+   ],
+   "other_events": [
+    "E11"
+   ],
+   "pc_base": 1147.385922,
+   "pc_change_pct": 27.155685,
+   "pc_end": 1458.966423,
+   "phase": 4,
+   "start": 2014,
+   "years": 10
+  },
+  {
+   "base_year": 2023,
+   "cagr_gdp": 6.572185,
+   "cagr_pc": 4.13964,
+   "cagr_pop": 2.335849,
+   "end": 2025,
+   "mean_growth_simple": 6.572242,
+   "name": "Oil, gas and a debt reckoning",
+   "opening_break": "Political transition, first oil from Sangomar, audit reveals hidden debt",
+   "opening_events": [
+    "E06",
+    "E07",
+    "E08"
+   ],
+   "other_events": [
+    "E12"
+   ],
+   "pc_base": 1458.966423,
+   "pc_change_pct": 8.450647,
+   "pc_end": 1582.258523,
+   "phase": 5,
+   "start": 2024,
+   "years": 2
+  }
+ ],
+ "timeline": {
+  "above_for_good_from": 2014,
+  "back_above_first_year": 2010,
+  "cagr_gdp": 3.2086,
+  "cagr_pc": 0.49077,
+  "cagr_pop": 2.704557,
+  "check_gdp_multiple_from_growth_rates": 7.789914,
+  "check_gdp_multiple_gap_pct": -0.0,
+  "dips_below_after_first_return": [
+   2011,
+   2013
+  ],
+  "first_year": 1960,
+  "first_year_below_first": 1962,
+  "gdp_multiple": 7.789914,
+  "growth_2020": 1.342074,
+  "last_year": 2025,
+  "low_year": 1994,
+  "pc_back_above_vs_first_pct": 0.219997,
+  "pc_back_above_year": 1153.534311,
+  "pc_change_pct": 37.467905,
+  "pc_change_since_low_pct": 69.281261,
+  "pc_first": 1151.002139,
+  "pc_last": 1582.258523,
+  "pc_low": 934.692068,
+  "pc_low_vs_first_pct": -18.793194,
+  "pop_first": 3340907.0,
+  "pop_last": 18931966.0,
+  "pop_multiple": 5.666714,
+  "years_below_first_level": 50
+ }
+}

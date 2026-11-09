@@ -1,0 +1,240 @@
+{
+ "id": "s2-wgi-radar",
+ "title": "Worldwide Governance Indicators, six dimensions, 2025",
+ "type": "radar",
+ "units": "governance score, 0 (worst) to 100 (best)",
+ "data": {
+  "axes": [
+   "Voice and Accountability",
+   "Political Stability",
+   "Government Effectiveness",
+   "Regulatory Quality",
+   "Rule of Law",
+   "Control of Corruption"
+  ],
+  "series": [
+   {
+    "name": "Senegal",
+    "iso3": "SEN",
+    "values": [
+     60.6714,
+     62.6917,
+     57.4731,
+     50.9674,
+     55.4562,
+     51.0706
+    ]
+   },
+   {
+    "name": "Côte d'Ivoire",
+    "iso3": "CIV",
+    "values": [
+     47.7631,
+     53.0716,
+     47.1405,
+     52.621,
+     50.0373,
+     42.5204
+    ]
+   },
+   {
+    "name": "Ghana",
+    "iso3": "GHA",
+    "values": [
+     64.3342,
+     67.1453,
+     55.0962,
+     52.3244,
+     58.6117,
+     45.795
+    ]
+   },
+   {
+    "name": "Mali",
+    "iso3": "MLI",
+    "values": [
+     34.7411,
+     21.8204,
+     24.3325,
+     41.5822,
+     39.0834,
+     29.0958
+    ]
+   },
+   {
+    "name": "Benin",
+    "iso3": "BEN",
+    "values": [
+     51.4714,
+     58.6236,
+     48.9197,
+     50.3956,
+     51.1166,
+     43.7809
+    ]
+   },
+   {
+    "name": "Burkina Faso",
+    "iso3": "BFA",
+    "values": [
+     35.6327,
+     34.0915,
+     36.1518,
+     44.628,
+     43.4762,
+     43.5076
+    ]
+   },
+   {
+    "name": "Guinea-Bissau",
+    "iso3": "GNB",
+    "values": [
+     37.9891,
+     56.3073,
+     22.2487,
+     34.2733,
+     37.7308,
+     19.8056
+    ]
+   },
+   {
+    "name": "Niger",
+    "iso3": "NER",
+    "values": [
+     36.7535,
+     34.6344,
+     34.6491,
+     42.3124,
+     40.0595,
+     33.175
+    ]
+   },
+   {
+    "name": "Togo",
+    "iso3": "TGO",
+    "values": [
+     38.7206,
+     50.7076,
+     35.2197,
+     47.3086,
+     48.292,
+     33.8187
+    ]
+   },
+   {
+    "name": "Cabo Verde",
+    "iso3": "CPV",
+    "values": [
+     73.8835,
+     80.6565,
+     62.8309,
+     55.6353,
+     66.1251,
+     66.3359
+    ]
+   },
+   {
+    "name": "The Gambia",
+    "iso3": "GMB",
+    "values": [
+     53.8982,
+     66.2269,
+     43.4965,
+     44.4021,
+     52.1175,
+     37.7401
+    ]
+   },
+   {
+    "name": "Guinea",
+    "iso3": "GIN",
+    "values": [
+     36.1347,
+     52.7835,
+     33.9471,
+     39.1202,
+     38.7267,
+     26.5568
+    ]
+   },
+   {
+    "name": "Liberia",
+    "iso3": "LBR",
+    "values": [
+     58.0366,
+     63.2106,
+     28.3631,
+     40.6,
+     44.636,
+     28.5906
+    ]
+   },
+   {
+    "name": "Nigeria",
+    "iso3": "NGA",
+    "values": [
+     45.5953,
+     35.1427,
+     33.6477,
+     44.3834,
+     42.9537,
+     26.5008
+    ]
+   },
+   {
+    "name": "Sierra Leone",
+    "iso3": "SLE",
+    "values": [
+     49.1622,
+     58.7858,
+     33.2977,
+     36.499,
+     44.7449,
+     32.2286
+    ]
+   },
+   {
+    "name": "Sub-Saharan Africa, average of 48 economies",
+    "iso3": "SSF",
+    "values": [
+     44.4063,
+     54.207,
+     38.1158,
+     43.2336,
+     45.4909,
+     34.0524
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank Worldwide Governance Indicators, 2026 update (data to 2025), estimate and 0-100 score",
+   "url": "https://www.worldbank.org/content/dam/sites/govindicators/doc/wgidataset_with_sourcedata-2026.xlsx",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "The 0 to 100 governance score is a linear rescaling of the WGI estimate between fixed best and worst benchmarks. It is not a percentile. The World Bank no longer publishes percentile ranks, so our ranks come from the estimate. The Sub-Saharan average is the unweighted mean of the 48 Sub-Saharan economies with a score, our calculation, because WGI has no regional aggregate. WGI publishes margins of error, so economies with close scores are not clearly different. Use the country menu to add other WAEMU or ECOWAS members.",
+ "takeaway": "Senegal scores above the Sub-Saharan average on 6 of 6 dimensions in 2025, and above all three peers on Government Effectiveness and Control of Corruption. Its strongest regional rank is Government Effectiveness (6 of 48) and its weakest is Political Stability (16 of 48).",
+ "rubric_rows": [
+  "2.4",
+  "2.7",
+  "G2"
+ ],
+ "script": "analysis/s2/governance.py",
+ "peer_switcher": true,
+ "rank": {
+  "global": 119,
+  "global_n": 215,
+  "regional": 10,
+  "regional_n": 48,
+  "year": 2025,
+  "index": "WGI Rule of Law"
+ },
+ "section": "2"
+}

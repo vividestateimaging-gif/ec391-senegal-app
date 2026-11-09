@@ -1258,3 +1258,219 @@ Two other section-analysts are resuming at the same time: T2.5 comparative advan
 ## Finish
 Set `Status: done` in the progress file. Return your final report as your last message: what you checked, what you changed, files written, each rubric row with the chart id that answers it, open issues, candidate AI-CHECKS, data requests for data-puller, and anything only Cayden can do.
 ```
+
+### 2026-11-08 20:03 | Cayden Khullar | human prompt | session 4239453d-aebb-4e8f-a61b-e82aa5770b94
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 20:09 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | T2.6 global value chains | session 4239453d-aebb-4e8f-a61b-e82aa5770b94
+
+```text
+Queue task T2.6: Global value chains (section 5) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator started you in round 2 of the unattended run on 2026-11-08 at 20:07. This is Wave 2 batch B, attempt 1 of 2.
+
+Keep a progress file at `reviews/wave2/T2.6.md`. If it already exists, resume from it.
+
+## Your task (copied from WORKFLOW.md section 3, T2.6)
+
+**T2.6 Global value chains** | `section-analyst` (Fable) | S5 | `gvc_country_year.csv`, `gvc_sector.csv`, `gvc_wb_country_year.csv`, `gvc_wb_sector.csv`, `gvc_export_crosscheck.csv`, `reviews/wave1/T1.3.md` | `charts/s5-*`, `analysis/s5/`
+- TiVA 2025 as main for SEN and CIV (G1.2): backward vs forward participation 1995-2022.
+- Participation vs the 8 TiVA Sub-Saharan economies ("of 8").
+- Top sectors by export share and foreign content.
+- World Bank sector "forwardness" (mining upstream, refining and food downstream).
+- Eora for GHA and MLI with a warning.
+- The "sources disagree" box.
+- State that no GVC data reaches the oil years.
+- Done when rows 5.1 to 5.4 are answered.
+
+Queue done_when: "Rows 5.1-5.4 answered, charts/s5-* pass".
+
+## Rules for every analyst (WORKFLOW.md section 3, Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rows of RUBRIC-CHECKLIST.md
+| 5.1 | Value-added vs gross exports: size of foreign content |
+| 5.2 | GVC participation: backward + forward |
+| 5.3 | Upstream or downstream? |
+| 5.4 | Most GVC-integrated sectors |
+
+Section 5 is in her 35% "depth of trade and FDI analysis" bucket, which names GVC explicitly. Guiding principles that apply to every chart: G1 (our own figures from raw data, no copied charts), G2 (rankings: in TiVA that means "of 80 economies" globally and "of 8 Sub-Saharan economies" regionally, per G1.2), G5 (axes, units, footnotes and source on every figure). Takeaways are site text: plain English, short sentences, no em dashes or semicolons.
+
+## DECISIONS.md items that apply
+- G1.2: "Value chains: OECD TiVA 2025 is the main source for SEN and CIV (1995-2022). UNCTAD-Eora for GHA, MLI and the 1990s, always with a warning. Add a 'the sources disagree' box." What agents do: "Never call Senegal 'upstream' from Eora alone. Regional ranks in TiVA are 'of 8 Sub-Saharan economies'."
+- CLAUDE.md: "Any date or fact about oil and gas start-up, bloc membership changes, or agreements must be verified from an approved source before use." If you date the oil start when you say no GVC data reaches the oil years, take it from `data/clean/t16_timeline_events.csv` (each event carries its approved source and backing quote), not from memory.
+- G1.5, only if you take up T1.3's optional BACI check of Ghana and Mali (is gold the missing export?): "BACI for product mix, partners, RCA and gravity. Senegal series start in 2003."
+
+## Wave 1 source reports to read
+- `reviews/wave1/T1.3.md` (GVC data, all of it is about your inputs):
+  - "Which years each source covers": TiVA has SEN and CIV but not GHA or MLI. It lists the 8 TiVA Sub-Saharan economies. UNCTAD-Eora 2016-2017 are provisional and 2018 is a nowcast. Eora's exclusion list (BEN, BFA, GIN are set blank).
+  - "Plain-English definitions": backward = FVA / gross exports, forward = DVX / gross exports, TiVA's `dvx` is derived, TiVA's industry split of the forward measure is by the foreign exporting industry (so it can't say which Senegalese industry is upstream), and World Bank forwardness runs from -1 to 1. Don't mix the FVA/DVX family and the World Bank family in one chart without saying so.
+  - "What the data shows at a glance": preliminary pointers only. Recompute everything.
+  - "Gaps and caveats": no GVC source reaches the oil years. Eora export totals cover a small share of WDI exports for GHA and MLI. The Eora sector file is one year (2015) in fractions, not percents. The re-export sector is foreign by construction. There is no ready SSF aggregate. Compare countries within one source only. Two surprises to check: basic iron and steel at 2.8% of Senegal's TiVA exports in 2022, and the World Bank's TiVA-table export total about 5% below TiVA's own.
+  - Candidate AI-CHECKS: `reviews/ai-checks/T1.3.md`, plus its watch item: any output that calls Senegal "upstream" from Eora alone belongs in AI-CHECKS.
+- `reviews/wave1/T1.9.md`: the section 5 class links (upstream vs downstream and gross vs value added, Oct 15; the Tohoku reading, Oct 20; the Fort reading, Oct 22). Its note for T2.6: her deck calls intermediate imports as a share of total imports "easy to calculate, broadly available", which could reach past 2022. That is optional. If it needs data not in `data/clean/`, list it as a data request instead of downloading.
+- `reviews/setup-check.md`: row counts and year ranges of every input file.
+
+## Task notes from the queue
+None.
+
+## Unattended session
+Nobody can answer a permission prompt during this run, so any Bash command outside the allowlist is denied automatically. Earlier rounds lost time to denials of some `&&` chains and pipes, shell `for` loops and `$variables`, `echo`, `xargs`, `du`, writes to /tmp, inline Python with `#` comment lines inside a quoted argument, and the absolute path to the venv Python. So run one simple command per Bash call from the project folder (no `cd`). Run scripts as `.venv/bin/python analysis/s5/<name>.py`, with that relative path. Put helper and check code in a script inside `analysis/s5/` rather than inline. Allowed commands include ls, cat, head, tail, wc, grep, find, sort, uniq, cut, sed, awk, mkdir, cp, mv, date, git status, git diff, python3 and .venv/bin/python. Use the Read, Write and Edit tools for files.
+
+## Running alongside you
+Two other section-analysts run at the same time: T2.2 macro and governance (`analysis/s2/`, `charts/s2-*`) and T2.1 country profile (`analysis/s1/`, `charts/s1-*`). Write only your own files: `analysis/s5/`, `charts/s5-*`, `reviews/wave2/T2.6.md` and `reviews/ai-checks/T2.6.md`. Page text in `content/` is Wave 3 (T3.4 writes `content/s5.md`), so don't write it now. Do not edit anything in `data/` or `config/`, and do not touch `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `SOURCES.md`, `queue/`, or another section's files. Do not commit. `python3 scripts/validate_charts.py` checks every file in `charts/`. If it fails only on another section's file, that agent is mid-write. Make sure every `s5-*` file passes and say so in your report.
+
+## Finish
+Set `Status: done` in the progress file. Return your final report as your last message: files written, each rubric row with the chart id that answers it, open issues, candidate AI-CHECKS, data requests for data-puller, and anything only Cayden can do.
+```
+
+### 2026-11-08 20:09 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | T2.2 macro and governance | session 4239453d-aebb-4e8f-a61b-e82aa5770b94
+
+```text
+Queue task T2.2: Macro, business climate, governance (section 2) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator started you in round 2 of the unattended run on 2026-11-08 at 20:07. This is Wave 2 batch B, attempt 1 of 2.
+
+Keep a progress file at `reviews/wave2/T2.2.md`. If it already exists, resume from it.
+
+## Your task (copied from WORKFLOW.md section 3, T2.2)
+
+**T2.2 Macro, business climate, governance** | `section-analyst` (Opus) | S5 | `macro_gdp.csv`, `macro_poverty.csv`, `gov_wgi.csv`, `gov_cpi.csv`, `gov_lpi.csv`, `gov_bready.csv`, `gov_doing_business.csv`, `regions.csv` | `charts/s2-*`, `analysis/s2/`
+- 20-year GDP series (current USD and PPP, per capita, real growth).
+- Poverty at both lines in separate charts with the survey-change caveat (G1.6).
+- Gini.
+- WGI radar vs peers, with ranks computed from the estimate.
+- CPI rank and trend from 2012.
+- LPI 2018 (rank 141 of 160, not in 2023).
+- B-READY 2025 pillar scores vs peers, plus the DB2020 rank with its discontinuation note (G1.7).
+- Every index: global and regional rank plus one line on what it means for trade and investment.
+- Done when rows 2.1 to 2.7 are answered.
+
+Queue done_when: "Rows 2.1-2.7 answered, charts/s2-* pass".
+
+## Rules for every analyst (WORKFLOW.md section 3, Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rows of RUBRIC-CHECKLIST.md
+| 2.1 | GDP (current USD and PPP), GDP per capita, real growth: 20-year series |
+| 2.2 | Population below $2.15/day, Gini |
+| 2.3 | B-READY / Doing Business rank and score vs region |
+| 2.4 | WGI six dimensions, radar or table |
+| 2.5 | Corruption Perceptions Index rank and trend |
+| 2.6 | Logistics Performance Index |
+| 2.7 | Global AND regional rank on each index, plus what it implies for trade and investment |
+
+Section 2 counts toward her 20% "case study and country generalities" bucket. Her guiding principle G2 uses this section's kind of index as its example: "ranks 4th in its region on Rule of Law (WGI)". G1 (our own figures from raw data, no copied charts) and G5 (axes, units, footnotes and source on every figure) apply to every chart. Takeaways are site text: plain English, short sentences, no em dashes or semicolons.
+
+## DECISIONS.md items that apply
+- G1.3: "GDP basis = World Bank WDI for every '% of GDP'."
+- G1.6: "Poverty: show both lines, $3.00 (current World Bank) as main and $2.15 (her guideline, from the April 2025 WDI archive), clearly labeled, never in one chart. Pending Ramondo on which she prefers." What agents do: "Caveat the 2011 to 2018 survey change (ESPS-II to EHCVM)." G1.6 still waits on Ramondo, so put `"pending_clearance": ["G1.6"]` on both poverty charts. That makes them easy to find for the small T2.2 re-run that WORKFLOW.md section 2 expects if her answer differs.
+- G1.7: "Business climate: B-READY 2025 is the main measure, with Doing Business 2020 (rank 123 of 190) as old context plus the note that the World Bank discontinued it in 2021 after data irregularities." What agents do: "B-READY has no overall rank, so show pillar scores vs peers." Compute the DB rank from `gov_doing_business.csv` rather than typing it. For the discontinuation note, cite the World Bank statement of 2021-09-16 listed under "Web pages checked" in T1.1's report.
+- G1.9, the part that applies to you: transparencycdn.org (TI CPI) is an approved host.
+- Also settled in Wave 1: "WGI ranks are computed from the estimate (the percentile was retired). Every rank says 'of N' and uses 1 as best." And "Senegal's latest LPI is 2018 (rank 141 of 160). It is not in LPI 2023." Compute both from the clean files rather than typing them.
+
+## Wave 1 source reports to read
+- `reviews/wave1/T1.1.md` (macro and governance data, all of it is about your inputs):
+  - "Files produced" and "Coverage for SEN, CIV, GHA, MLI": poverty and Gini exist only in survey years, LPI has gaps by country, SSF has no Gini, and the governance indices have no SSF aggregate. So compute regional averages and ranks from the 48 Sub-Saharan economies in `regions.csv`.
+  - "Changes in the sources the plan did not expect": the WGI percentile is gone, the $3.00 line replaced $2.15 (the archived $2.15 values are `SI.POV.DDAY_ARCHIVE_202504`), B-READY 2025 has no aggregate score, Doing Business was discontinued, and Senegal and CIV are missing from LPI 2023.
+  - "Flags for the Wave 2 analysts": the poverty survey break (evidence in `data/raw/wdi/footnotes_SI.POV.DDAY_focus4.json`, and CIV and MLI switch to EHCVM in 2018 too), the N for each index's ranks, non-WB entities that count in the WGI and LPI global N but have no WB region, leading with the CPI score because TI warns ranks move with the number of countries, and reading `regions.csv` with `keep_default_na=False`.
+  - Year-by-year coverage: `reviews/wave1/T1.1-coverage.csv`. Candidate AI-CHECKS: `reviews/ai-checks/T1.1.md`.
+- `reviews/wave1/T1.9.md`: the section 2 class links (informal sector and GDP, Sep 8; institutions preview, Sep 3; barriers beyond distance, for the LPI, Sep 3; Ricardian productivity and wages, Sep 22). The institutions lecture hasn't been taught yet, so the governance link is only a preview.
+- `reviews/setup-check.md`: row counts and year ranges of every input file.
+
+## Task notes from the queue
+None.
+
+## Unattended session
+Nobody can answer a permission prompt during this run, so any Bash command outside the allowlist is denied automatically. Earlier rounds lost time to denials of some `&&` chains and pipes, shell `for` loops and `$variables`, `echo`, `xargs`, `du`, writes to /tmp, inline Python with `#` comment lines inside a quoted argument, and the absolute path to the venv Python. So run one simple command per Bash call from the project folder (no `cd`). Run scripts as `.venv/bin/python analysis/s2/<name>.py`, with that relative path. Put helper and check code in a script inside `analysis/s2/` rather than inline. Allowed commands include ls, cat, head, tail, wc, grep, find, sort, uniq, cut, sed, awk, mkdir, cp, mv, date, git status, git diff, python3 and .venv/bin/python. Use the Read, Write and Edit tools for files.
+
+## Running alongside you
+Two other section-analysts run at the same time: T2.6 value chains (`analysis/s5/`, `charts/s5-*`) and T2.1 country profile (`analysis/s1/`, `charts/s1-*`). T2.1 covers population, HDI, life expectancy, literacy, education and the 1960-2025 income chart, so leave those to it. Write only your own files: `analysis/s2/`, `charts/s2-*`, `reviews/wave2/T2.2.md` and `reviews/ai-checks/T2.2.md`. Page text in `content/` is Wave 3 (T3.1 writes `content/s2.md`), so don't write it now. Do not edit anything in `data/` or `config/`, and do not touch `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `SOURCES.md`, `queue/`, or another section's files. Do not commit. `python3 scripts/validate_charts.py` checks every file in `charts/`. If it fails only on another section's file, that agent is mid-write. Make sure every `s2-*` file passes and say so in your report.
+
+## Finish
+Set `Status: done` in the progress file. Return your final report as your last message: files written, each rubric row with the chart id that answers it, open issues, candidate AI-CHECKS, data requests for data-puller, and anything only Cayden can do.
+```
+
+### 2026-11-08 20:09 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | T2.1 country profile | session 4239453d-aebb-4e8f-a61b-e82aa5770b94
+
+```text
+Queue task T2.1: Country profile (section 1) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator started you in round 2 of the unattended run on 2026-11-08 at 20:07. This is Wave 2 batch B, attempt 1 of 2.
+
+Keep a progress file at `reviews/wave2/T2.1.md`. If it already exists, resume from it.
+
+## Your task (copied from WORKFLOW.md section 3, T2.1)
+
+**T2.1 Country profile** | `section-analyst` (Opus) | S5 | `t16_sen_longrun_wdi.csv`, `t16_timeline_events.csv`, `macro_hdi.csv`, `macro_social.csv`, `regions.csv`, `research/profile-brief.md` | `charts/s1-*`, `analysis/s1/`
+- Annotated 1960-2025 real income per person chart with the 12 timeline events (the "only 37% above 1960" story).
+- HDI, life expectancy, literacy and enrollment vs the Sub-Saharan average.
+- A facts table (area, population, languages, political system, capital) from the brief's approved citations only (G1.10).
+- Done when rows 1.1 to 1.3 are answered.
+
+Queue done_when: "Rows 1.1-1.3 answered, charts/s1-* pass".
+
+## Rules for every analyst (WORKFLOW.md section 3, Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rows of RUBRIC-CHECKLIST.md
+| 1.1 | Geography, population, official language(s), political system, capital |
+| 1.2 | Historical trajectory: development phases, structural breaks |
+| 1.3 | HDI, life expectancy, literacy, access to education vs regional average |
+
+Section 1 counts toward her 20% "case study and country generalities" bucket. G1 (our own figures from raw data, no copied charts), G2 (rankings, for example the HDI rank of N globally and in Sub-Saharan Africa) and G5 (axes, units, footnotes and source on every figure) apply. Takeaways are site text: plain English, short sentences, no em dashes or semicolons.
+
+## DECISIONS.md items that apply
+- G1.10: "Election details left off (vote shares, seats, party names exist only in news)." What agents do: "Profile says who is president (World Bank source) and nothing more."
+- G1.9: official texts (ECOWAS, African Union and AfCFTA Secretariat, USTR and the Federal Register, Senegal's Journal officiel via FAOLEX) are "for dates and legal status only, pending Ramondo". If a fact or timeline event you use rests on one of them, mark it `"pending_clearance": ["G1.9"]` and use the approved fallback where one exists. The brief mostly cites the World Bank, WDI, WTO, BCEAO, UNCTAD and IMF, so this may not come up.
+- CLAUDE.md: "Any date or fact about oil and gas start-up, bloc membership changes, or agreements must be verified from an approved source before use." Every event in `t16_timeline_events.csv` carries its sources and backing quotes. Use those, not memory.
+- "Never type a number": the "37% above 1960" figure, the low point and the year income got back above its 1960 level must all come from your script on `t16_sen_longrun_wdi.csv`. The same goes for area and population in the facts table.
+
+## Wave 1 source reports to read
+- `reviews/wave1/T1.6.md` (the profile brief and its data):
+  - "What I made": the six `t16_*` clean files, and `scripts/t16_profile_data.py`, which checks every quote behind the brief.
+  - "Main findings for Gate 1": the five development phases and the long stagnation (row 1.2).
+  - "Gaps and limits": the ANSD census is not in the brief, so use WDI population. Growth and debt figures differ by source. The N1 to N12 facts exist only in non-approved sources (election details, the Prime Minister, which languages are "national languages", the census count and more), so leave all of them off.
+  - "Notes for other tasks", for T2.1: use `t16_sen_longrun_wdi.csv` for 1960-2025, use `t16_timeline_events.csv` for the markers, and keep the 8 core events if the chart gets crowded.
+  - Candidate AI-CHECKS and watch items: `reviews/ai-checks/T1.6.md`.
+- `research/profile-brief.md`: the facts, claim ids and source codes for the facts table (row 1.1) and the phases (row 1.2). Use only claims backed by an approved source.
+- `reviews/wave1/T1.1.md`, for row 1.3: `macro_hdi.csv` (UNDP, 1990-2023, with UNDP aggregates) and `macro_social.csv` (life expectancy, adult literacy, enrollment, population). Its coverage table shows Senegal's literacy exists only in survey years and its primary and secondary enrollment are missing for 2016-2018. Its "Ranks" flag gives the HDI's N, and SSF has all the social series. Read `regions.csv` with `keep_default_na=False`. Optional: T1.1's `macro_longrun.csv` has 8 WDI series from 1960 for the peers, SSF and WLD, if a comparison line helps the income chart. If you use it, check that its Senegal values agree with `t16_sen_longrun_wdi.csv`.
+- `reviews/wave1/T1.9.md`: the section 1 class links (the world is not flat, Sep 3; what GDP leaves out, such as health, Sep 8; skills measured by education, Sep 29).
+- `reviews/setup-check.md`: row counts and year ranges of every input file.
+
+## Task notes from the queue
+None.
+
+## Unattended session
+Nobody can answer a permission prompt during this run, so any Bash command outside the allowlist is denied automatically. Earlier rounds lost time to denials of some `&&` chains and pipes, shell `for` loops and `$variables`, `echo`, `xargs`, `du`, writes to /tmp, inline Python with `#` comment lines inside a quoted argument, and the absolute path to the venv Python. So run one simple command per Bash call from the project folder (no `cd`). Run scripts as `.venv/bin/python analysis/s1/<name>.py`, with that relative path. Put helper and check code in a script inside `analysis/s1/` rather than inline. Allowed commands include ls, cat, head, tail, wc, grep, find, sort, uniq, cut, sed, awk, mkdir, cp, mv, date, git status, git diff, python3 and .venv/bin/python. Use the Read, Write and Edit tools for files.
+
+## Running alongside you
+Two other section-analysts run at the same time: T2.6 value chains (`analysis/s5/`, `charts/s5-*`) and T2.2 macro and governance (`analysis/s2/`, `charts/s2-*`). T2.2 covers the 20-year GDP series, growth, poverty, Gini and the governance indices, so leave those to it. The 1960-2025 income chart is yours. Write only your own files: `analysis/s1/`, `charts/s1-*`, `reviews/wave2/T2.1.md` and `reviews/ai-checks/T2.1.md`. Page text in `content/` is Wave 3 (T3.1 writes `content/s1.md`), so don't write it now. Do not edit anything in `data/` or `config/`, and do not touch `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `SOURCES.md`, `queue/`, or another section's files. Do not commit. `python3 scripts/validate_charts.py` checks every file in `charts/`. If it fails only on another section's file, that agent is mid-write. Make sure every `s1-*` file passes and say so in your report.
+
+## Finish
+Set `Status: done` in the progress file. Return your final report as your last message: files written, each rubric row with the chart id that answers it, open issues, candidate AI-CHECKS, data requests for data-puller, and anything only Cayden can do.
+```
+
+### 2026-11-09 00:23 | Cayden Khullar | human prompt | session 6c96aa03-1ea4-440b-be99-c12133d4e7b0
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```

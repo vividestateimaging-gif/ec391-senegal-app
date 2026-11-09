@@ -1,0 +1,186 @@
+{
+ "id": "s1-literacy",
+ "title": "Adult literacy rate, 2000-2024",
+ "type": "scatter",
+ "x_label": "Year",
+ "y_label": "Adult literacy rate, % of people 15 and older",
+ "units": "percent of people aged 15 and older",
+ "rank": {
+  "global": 101,
+  "global_n": 108,
+  "regional": 29,
+  "regional_n": 35,
+  "year": 2023,
+  "index": "Adult literacy rate"
+ },
+ "data": {
+  "series": [
+   {
+    "name": "Senegal",
+    "iso3": "SEN",
+    "x": [
+     2002,
+     2006,
+     2009,
+     2011,
+     2013,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2023
+    ],
+    "y": [
+     39.3,
+     41.9,
+     48.0,
+     51.8,
+     43.5,
+     43.6,
+     46.1,
+     51.9,
+     46.6,
+     46.8,
+     50.4
+    ]
+   },
+   {
+    "name": "Côte d'Ivoire",
+    "iso3": "CIV",
+    "x": [
+     2000,
+     2014,
+     2016,
+     2019,
+     2021
+    ],
+    "y": [
+     48.7,
+     43.9,
+     50.0,
+     57.0,
+     50.0
+    ]
+   },
+   {
+    "name": "Ghana",
+    "iso3": "GHA",
+    "x": [
+     2000,
+     2010,
+     2015,
+     2017,
+     2021
+    ],
+    "y": [
+     57.9,
+     71.5,
+     60.2,
+     64.5,
+     76.5
+    ]
+   },
+   {
+    "name": "Mali",
+    "iso3": "MLI",
+    "x": [
+     2003,
+     2006,
+     2010,
+     2011,
+     2015,
+     2018,
+     2024
+    ],
+    "y": [
+     24.0,
+     26.2,
+     31.1,
+     30.6,
+     33.1,
+     35.5,
+     35.6
+    ]
+   },
+   {
+    "name": "Sub-Saharan Africa",
+    "iso3": "SSF",
+    "x": [
+     2000,
+     2001,
+     2002,
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "y": [
+     56.6,
+     57.3,
+     58.0,
+     58.6,
+     59.3,
+     58.9,
+     58.0,
+     57.8,
+     58.2,
+     58.7,
+     59.3,
+     61.0,
+     62.2,
+     63.1,
+     63.7,
+     64.3,
+     64.9,
+     65.2,
+     67.1,
+     67.7,
+     67.9,
+     67.8,
+     68.2,
+     68.4,
+     68.7
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank WDI, SE.ADT.LITR.ZS (Literacy rate, adult total, % of people ages 15 and above)",
+   "url": "https://api.worldbank.org/v2/en/indicator/SE.ADT.LITR.ZS?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions, aggregates, capital, income group)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Adult literacy rate, % of people aged 15 and older (WDI SE.ADT.LITR.ZS). Points are survey or census years only. Senegal has 11 values from 2002 to 2023, and they jump between surveys (from 51.8% in 2011 to 43.5% in 2013), so read the trend loosely. Sub-Saharan Africa is the World Bank aggregate (SSF). Ranks compare each economy's latest value from 2019 to 2023 (108 economies worldwide, 35 in Sub-Saharan Africa), 1 = highest literacy. Only 16 of the 108 are high-income economies, because most rich economies report no literacy rate, so the global rank compares mostly developing economies.",
+ "takeaway": "Only 50% of Senegalese adults could read and write in 2023, against 68% across Sub-Saharan Africa, a gap of 18 points. Senegal ranks 101 of 108 worldwide and 29 of 35 in Sub-Saharan Africa.",
+ "rubric_rows": [
+  "1.3",
+  "G2"
+ ],
+ "script": "analysis/s1/human.py",
+ "section": "1"
+}

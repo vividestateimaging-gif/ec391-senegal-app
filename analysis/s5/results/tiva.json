@@ -1,0 +1,242 @@
+{
+  "years": {
+    "first": 1995,
+    "last": 2022,
+    "n_years": 28
+  },
+  "n_econ": 80,
+  "n_ssa": 8,
+  "ssa8": [
+    "AGO",
+    "CIV",
+    "CMR",
+    "COD",
+    "NGA",
+    "SEN",
+    "STP",
+    "ZAF"
+  ],
+  "ssa8_names": [
+    "Angola",
+    "Côte d'Ivoire",
+    "Cameroon",
+    "Democratic Republic of the Congo",
+    "Nigeria",
+    "Senegal",
+    "Sao Tome and Principe",
+    "South Africa"
+  ],
+  "names": {
+    "AGO": "Angola",
+    "CIV": "Côte d'Ivoire",
+    "CMR": "Cameroon",
+    "COD": "Democratic Republic of the Congo",
+    "NGA": "Nigeria",
+    "SEN": "Senegal",
+    "STP": "Sao Tome and Principe",
+    "ZAF": "South Africa",
+    "GHA": "Ghana",
+    "MLI": "Mali"
+  },
+  "sen": {
+    "1995": {
+      "gross_exports": 1027.2,
+      "dva": 786.8,
+      "fva": 240.4,
+      "dvx": 129.3,
+      "backward": 23.4,
+      "forward": 12.6,
+      "participation": 36.0,
+      "dva_share": 76.6
+    },
+    "2022": {
+      "gross_exports": 6593.4,
+      "dva": 4813.1,
+      "fva": 1780.2,
+      "dvx": 1221.7,
+      "backward": 27.0,
+      "forward": 18.5,
+      "participation": 45.5,
+      "dva_share": 73.0
+    }
+  },
+  "civ": {
+    "1995": {
+      "gross_exports": 3379.3,
+      "dva": 2865.5,
+      "fva": 513.8,
+      "dvx": 541.5,
+      "backward": 15.2,
+      "forward": 16.0,
+      "participation": 31.2,
+      "dva_share": 84.8
+    },
+    "2022": {
+      "gross_exports": 15795.9,
+      "dva": 13234.5,
+      "fva": 2561.3,
+      "dvx": 3523.4,
+      "backward": 16.2,
+      "forward": 22.3,
+      "participation": 38.5,
+      "dva_share": 83.8
+    }
+  },
+  "sen_back_above_forward_years": 28,
+  "civ_back_above_forward_years": 14,
+  "sen_participation_peak": {
+    "year": 2022,
+    "value": 45.5
+  },
+  "sen_participation_trough": {
+    "year": 2016,
+    "value": 33.5
+  },
+  "gross_exports_growth_factor": 6.4,
+  "ranks_last": {
+    "SEN": {
+      "backward_share": {
+        "global": 42,
+        "global_n": 80,
+        "regional": 1,
+        "regional_n": 8
+      },
+      "forward_share": {
+        "global": 51,
+        "global_n": 80,
+        "regional": 7,
+        "regional_n": 8
+      },
+      "participation": {
+        "global": 54,
+        "global_n": 80,
+        "regional": 4,
+        "regional_n": 8
+      }
+    },
+    "CIV": {
+      "backward_share": {
+        "global": 60,
+        "global_n": 80,
+        "regional": 4,
+        "regional_n": 8
+      },
+      "forward_share": {
+        "global": 39,
+        "global_n": 80,
+        "regional": 6,
+        "regional_n": 8
+      },
+      "participation": {
+        "global": 67,
+        "global_n": 80,
+        "regional": 7,
+        "regional_n": 8
+      }
+    }
+  },
+  "ranks_first_sen": {
+    "backward_share": {
+      "global": 27,
+      "global_n": 80,
+      "regional": 2,
+      "regional_n": 8
+    },
+    "forward_share": {
+      "global": 53,
+      "global_n": 80,
+      "regional": 8,
+      "regional_n": 8
+    },
+    "participation": {
+      "global": 35,
+      "global_n": 80,
+      "regional": 4,
+      "regional_n": 8
+    }
+  },
+  "median_all_last": {
+    "backward_share": 27.4,
+    "forward_share": 21.6,
+    "participation": 50.1
+  },
+  "median_ssa_last": {
+    "backward_share": 13.4,
+    "forward_share": 30.7,
+    "participation": 44.9
+  },
+  "ssa_order_by_participation": [
+    "COD",
+    "NGA",
+    "ZAF",
+    "SEN",
+    "CMR",
+    "AGO",
+    "CIV",
+    "STP"
+  ],
+  "ssa_order_by_forward": [
+    "NGA",
+    "COD",
+    "AGO",
+    "CMR",
+    "ZAF",
+    "CIV",
+    "SEN",
+    "STP"
+  ],
+  "ssa_last": {
+    "AGO": {
+      "backward_share": 4.5,
+      "forward_share": 39.2,
+      "participation": 43.7
+    },
+    "CIV": {
+      "backward_share": 16.2,
+      "forward_share": 22.3,
+      "participation": 38.5
+    },
+    "CMR": {
+      "backward_share": 7.8,
+      "forward_share": 36.6,
+      "participation": 44.3
+    },
+    "COD": {
+      "backward_share": 19.2,
+      "forward_share": 42.1,
+      "participation": 61.3
+    },
+    "NGA": {
+      "backward_share": 9.3,
+      "forward_share": 47.8,
+      "participation": 57.0
+    },
+    "SEN": {
+      "backward_share": 27.0,
+      "forward_share": 18.5,
+      "participation": 45.5
+    },
+    "STP": {
+      "backward_share": 10.5,
+      "forward_share": 13.4,
+      "participation": 23.9
+    },
+    "ZAF": {
+      "backward_share": 25.5,
+      "forward_share": 24.8,
+      "participation": 50.3
+    }
+  },
+  "oil": {
+    "tiva_last": 2022,
+    "eora_last": 2015,
+    "first_oil": "June 2024",
+    "event_label": "First oil from Sangomar (June 2024)",
+    "event_id": "E07"
+  },
+  "oil_sentence": "No GVC source reaches the oil and gas years: TiVA ends in 2022, Eora's table estimates end in 2015, and first oil from Sangomar came in June 2024. Nothing here shows the effect of oil on Senegal's value-chain position.",
+  "checks": {
+    "max_share_recompute_gap_points": 0.0035,
+    "max_identity_gap_usd_m": 11.219
+  }
+}

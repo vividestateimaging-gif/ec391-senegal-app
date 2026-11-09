@@ -172,3 +172,22 @@
   - New fix tasks: none. Agent-raised issues (23 AI-CHECK candidates, the G1.8 "17 partners" wording, the HS 67 niche, OLS vs PPML headline) wait for the Gate 2 sheet. Listed in `queue/NEEDS-YOU.md`.
   - Permission denials, worked around with nothing lost: agents hit denials for some `&&` chains and pipes, shell loops, `echo`, and absolute `.venv/bin/python` paths. The orchestrator's `xargs`/`du` size check and a shell `for` loop were denied too.
   - Prompt-log hook: all three subagent prompts logged, no hook errors.
+    - **T2.3 (openness and trade):** the most work. The page text had been rendered before the last script edits, so the agent re-ran the whole section. It fixed 7 gaps, including one false claim: the text said Senegal's own import data "gives the same ranking" of sources as the main trade dataset, and it doesn't. Four charts changed.
+    
+    Every change stayed inside each agent's own files. I checked the done_when conditions myself rather than relying on the agents' reports. I also checked a suspicious "Mali 0.0% of GDP" goods balance: it's real (−$12M in World Bank data), not a filled-in missing value.
+    
+    **What needs you:** nothing is blocking. `queue/NEEDS-YOU.md` has the details:
+    - When Ramondo and the group reply, paste their messages into `inbox/`. Packet 1 replies are due Wed Nov 11.
+    - For Gate 2 on Fri Nov 13:
+      - 23 AI-check candidates need your "Our take".
+      - Choose the gravity headline: OLS (her template, the agents' pick) or PPML.
+      - Decide whether to keep wigs and hair articles, a 1.2% niche, in the top-five list.
+      - Correct the "17 partners" wording in G1.8.
+    
+    **Blocked commands:** two of my checks were denied because they weren't on this session's allowlist: a file-size check using `xargs`/`du` and a shell `for` loop. I got the same information with other tools, so nothing was lost. The agents hit similar denials (some `&&` chains, pipes, `echo`) and worked around them. The prompt-log hook recorded all three agent prompts with no errors.
+    
+    No new fix tasks were created. Both commits are pushed to GitHub (`32ab4d8`). The next round starts batch B: T2.6 value chains, T2.2 macro and governance, and T2.1 country profile.
+- 20:03 round 2 started
+    You've hit your session limit · resets 12:20am (America/New_York)
+- 20:28 usage limit, sleeping 234 min
+- 00:22 round 2 started

@@ -1,0 +1,174 @@
+{
+ "id": "s2-cpi-ranks",
+ "title": "Senegal's Corruption Perceptions Index score and ranks, 2012-2025",
+ "type": "table",
+ "units": "CPI score 0 to 100, ranks with 1 = least corrupt",
+ "data": {
+  "columns": [
+   "Year",
+   "Senegal score",
+   "90% confidence interval",
+   "Sub-Saharan average score",
+   "Global rank (of N)",
+   "Sub-Saharan Africa rank (of N)",
+   "Number of sources"
+  ],
+  "rows": [
+   [
+    "2012",
+    "36",
+    "33 to 39",
+    "33",
+    "94 of 176",
+    "16 of 47",
+    "9"
+   ],
+   [
+    "2013",
+    "41",
+    "39 to 43",
+    "32",
+    "77 of 177",
+    "11 of 48",
+    "9"
+   ],
+   [
+    "2014",
+    "43",
+    "39 to 47",
+    "33",
+    "69 of 175",
+    "10 of 47",
+    "8"
+   ],
+   [
+    "2015",
+    "44",
+    "40 to 48",
+    "32",
+    "61 of 168",
+    "8 of 46",
+    "8"
+   ],
+   [
+    "2016",
+    "45",
+    "40 to 49",
+    "31",
+    "64 of 176",
+    "7 of 45",
+    "8"
+   ],
+   [
+    "2017",
+    "45",
+    "41 to 49",
+    "32",
+    "66 of 180",
+    "8 of 48",
+    "9"
+   ],
+   [
+    "2018",
+    "45",
+    "41 to 49",
+    "32",
+    "67 of 180",
+    "8 of 48",
+    "9"
+   ],
+   [
+    "2019",
+    "45",
+    "42 to 48",
+    "32",
+    "66 of 180",
+    "8 of 48",
+    "9"
+   ],
+   [
+    "2020",
+    "45",
+    "43 to 47",
+    "32",
+    "67 of 180",
+    "8 of 48",
+    "9"
+   ],
+   [
+    "2021",
+    "43",
+    "41 to 45",
+    "33",
+    "73 of 180",
+    "9 of 48",
+    "9"
+   ],
+   [
+    "2022",
+    "43",
+    "41 to 45",
+    "32",
+    "72 of 180",
+    "8 of 48",
+    "9"
+   ],
+   [
+    "2023",
+    "43",
+    "41 to 45",
+    "33",
+    "70 of 180",
+    "8 of 48",
+    "9"
+   ],
+   [
+    "2024",
+    "45",
+    "43 to 47",
+    "33",
+    "69 of 180",
+    "7 of 48",
+    "9"
+   ],
+   [
+    "2025",
+    "46",
+    "44 to 48",
+    "32",
+    "65 of 182",
+    "6 of 48",
+    "9"
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "Transparency International, Corruption Perceptions Index 2025, results and trends 2012-2025 (CC BY-ND 4.0)",
+   "url": "https://images.transparencycdn.org/images/CPI2025_Results.xlsx",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Ranks are computed from the score, ties share the better rank, and equal TI's published ranks. N = countries scored that year. Sub-Saharan Africa = World Bank Sub-Saharan economies scored that year. Overlapping confidence intervals mean two scores are not clearly different. The Sub-Saharan average is an unweighted mean, our calculation.",
+ "takeaway": "Senegal's global rank went from 94 of 176 in 2012 to 65 of 182 in 2025, and its Sub-Saharan rank from 16 of 47 to 6 of 48. Its best regional rank was 6 of 48 in 2025.",
+ "rubric_rows": [
+  "2.5",
+  "2.7",
+  "G2"
+ ],
+ "script": "analysis/s2/governance.py",
+ "rank": {
+  "global": 65,
+  "global_n": 182,
+  "regional": 6,
+  "regional_n": 48,
+  "year": 2025,
+  "index": "CPI"
+ },
+ "section": "2"
+}

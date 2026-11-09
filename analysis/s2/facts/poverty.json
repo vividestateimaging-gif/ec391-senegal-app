@@ -1,0 +1,188 @@
+{
+ "recent_from": 2015,
+ "breaks": {
+  "SEN": {
+   "last_pre": 2011,
+   "last_pre_survey": "ESPS-II",
+   "first_post": 2018,
+   "gap_year": 2017,
+   "surveys": {
+    "2001": "ESAM-II",
+    "2005": "ESPS-I",
+    "2011": "ESPS-II",
+    "2018": "EHCVM",
+    "2021": "EHCVM"
+   }
+  },
+  "CIV": {
+   "last_pre": 2015,
+   "last_pre_survey": "ENV",
+   "first_post": 2018,
+   "gap_year": 2017,
+   "surveys": {
+    "2002": "ENV",
+    "2008": "ENV",
+    "2015": "ENV",
+    "2018": "EHCVM",
+    "2021": "EHCVM"
+   }
+  },
+  "GHA": null,
+  "MLI": {
+   "last_pre": 2009,
+   "last_pre_survey": "ELIM",
+   "first_post": 2018,
+   "gap_year": 2017,
+   "surveys": {
+    "2001": "EMEP",
+    "2006": "ELIM",
+    "2009": "ELIM",
+    "2018": "EHCVM",
+    "2021": "EHCVM"
+   }
+  }
+ },
+ "lines": {
+  "SI.POV.DDAY": "$3.00 a day (2021 PPP)",
+  "SI.POV.DDAY_ARCHIVE_202504": "$2.15 a day (2017 PPP)"
+ },
+ "archive_span": "the line WDI used Sep 2022 to May 2025",
+ "s2-poverty-300": {
+  "sen_last_year": 2021,
+  "sen_last": 17.9,
+  "ssf_same_year": 46.2,
+  "ssf_last_year": 2024,
+  "pre": {
+   "year": 2011,
+   "value": 53.3
+  },
+  "post": {
+   "year": 2018,
+   "value": 19.1
+  },
+  "same_survey": {
+   "from_year": 2018,
+   "from": 19.1,
+   "to_year": 2021,
+   "to": 17.9
+  },
+  "rank": {
+   "global": 114,
+   "global_n": 151,
+   "regional": 11,
+   "regional_n": 44,
+   "value": 17.9
+  },
+  "peers_last": {
+   "CIV": {
+    "year": 2021,
+    "value": 20.8
+   },
+   "GHA": {
+    "year": 2016,
+    "value": 39.0
+   },
+   "MLI": {
+    "year": 2021,
+    "value": 36.1
+   }
+  },
+  "sen_all": {
+   "2001": 63.9,
+   "2005": 53.6,
+   "2011": 53.3,
+   "2018": 19.1,
+   "2021": 17.9
+  }
+ },
+ "s2-poverty-215": {
+  "sen_last_year": 2021,
+  "sen_last": 9.9,
+  "ssf_same_year": null,
+  "ssf_last_year": 2019,
+  "pre": {
+   "year": 2011,
+   "value": 41.0
+  },
+  "post": {
+   "year": 2018,
+   "value": 9.2
+  },
+  "same_survey": {
+   "from_year": 2018,
+   "from": 9.2,
+   "to_year": 2021,
+   "to": 9.9
+  },
+  "rank": {
+   "global": 102,
+   "global_n": 140,
+   "regional": 7,
+   "regional_n": 40,
+   "value": 9.9
+  },
+  "peers_last": {
+   "CIV": {
+    "year": 2021,
+    "value": 9.7
+   },
+   "GHA": {
+    "year": 2016,
+    "value": 25.2
+   },
+   "MLI": {
+    "year": 2021,
+    "value": 20.8
+   }
+  },
+  "sen_all": {
+   "2001": 52.4,
+   "2005": 41.1,
+   "2011": 41.0,
+   "2018": 9.2,
+   "2021": 9.9
+  }
+ },
+ "gini": {
+  "sen_last_year": 2021,
+  "sen_last": 36.2,
+  "rank": {
+   "global": 90,
+   "global_n": 151,
+   "regional": 14,
+   "regional_n": 44,
+   "value": 36.2
+  },
+  "ssa_median_recent": 38.35,
+  "ssa_n_recent": 44,
+  "pre": {
+   "year": 2011,
+   "value": 40.3
+  },
+  "post": {
+   "year": 2018,
+   "value": 38.3
+  },
+  "sen_all": {
+   "2001": 41.2,
+   "2005": 39.2,
+   "2011": 40.3,
+   "2018": 38.3,
+   "2021": 36.2
+  },
+  "peers_last": {
+   "CIV": {
+    "year": 2021,
+    "value": 35.3
+   },
+   "GHA": {
+    "year": 2016,
+    "value": 43.5
+   },
+   "MLI": {
+    "year": 2021,
+    "value": 35.7
+   }
+  }
+ }
+}

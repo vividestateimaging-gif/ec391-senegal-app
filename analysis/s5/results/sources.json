@@ -1,0 +1,318 @@
+{
+  "years": {
+    "tiva": [
+      1995,
+      2022
+    ],
+    "eora_real": [
+      1990,
+      2015
+    ],
+    "wb_tiva": [
+      1995,
+      2022
+    ],
+    "wb_eora": [
+      1990,
+      2015
+    ],
+    "overlap": 2015
+  },
+  "forwardness": {
+    "sen_oecd_last": -0.15,
+    "sen_eora_last": 0.46,
+    "sen_oecd_overlap": -0.12,
+    "sen_eora_overlap": 0.46,
+    "sen_oecd_negative_years": 28,
+    "sen_oecd_n_years": 28,
+    "sen_eora_positive_years": 26,
+    "sen_eora_n_years": 26,
+    "civ_oecd_last": 0.22,
+    "sen_rank_oecd_last": {
+      "global": 47,
+      "global_n": 80,
+      "regional": 8,
+      "regional_n": 8
+    },
+    "civ_rank_oecd_last": {
+      "global": 18,
+      "global_n": 80,
+      "regional": 5,
+      "regional_n": 8
+    },
+    "sen_oecd_min": -0.33,
+    "sen_oecd_max": -0.1,
+    "sen_eora_min": 0.19,
+    "sen_eora_max": 0.5
+  },
+  "disagree": {
+    "tiva_overlap": {
+      "backward": 20.0,
+      "forward": 16.5,
+      "participation": 36.5,
+      "cover": 80.2
+    },
+    "eora_overlap": {
+      "backward": 11.8,
+      "forward": 32.0,
+      "participation": 43.8,
+      "cover": 50.4
+    },
+    "wb_oecd_overlap": {
+      "pure_backward": 15.4,
+      "pure_forward": 11.9,
+      "gvc_share": 29.8,
+      "forwardness": -0.12,
+      "cover": 76.0
+    },
+    "wb_eora_overlap": {
+      "pure_backward": 7.6,
+      "pure_forward": 22.8,
+      "gvc_share": 32.8,
+      "forwardness": 0.46,
+      "cover": 65.1
+    },
+    "wb_oecd_last": {
+      "year": 2022,
+      "pure_backward": 19.6,
+      "pure_forward": 13.9,
+      "gvc_share": 37.2,
+      "two_sided": 3.6,
+      "forwardness": -0.15,
+      "cover": 84.1
+    },
+    "wb_vs_tiva_exports_pct_last": 94.6,
+    "wb_vs_tiva_exports_pct_overlap": 94.8
+  },
+  "eora": {
+    "year": 2015,
+    "first_year": 1990,
+    "n_econ": 174,
+    "n_ssa": 37,
+    "last": {
+      "SEN": {
+        "backward": 11.8,
+        "forward": 32.0,
+        "participation": 43.8
+      },
+      "CIV": {
+        "backward": 7.4,
+        "forward": 34.6,
+        "participation": 42.1
+      },
+      "GHA": {
+        "backward": 8.6,
+        "forward": 43.0,
+        "participation": 51.6
+      },
+      "MLI": {
+        "backward": 11.5,
+        "forward": 23.6,
+        "participation": 35.2
+      }
+    },
+    "first": {
+      "SEN": {
+        "backward": 7.7,
+        "forward": 25.8,
+        "participation": 33.5
+      },
+      "CIV": {
+        "backward": 10.3,
+        "forward": 26.6,
+        "participation": 36.9
+      },
+      "GHA": {
+        "backward": 6.7,
+        "forward": 35.3,
+        "participation": 41.9
+      },
+      "MLI": {
+        "backward": 11.4,
+        "forward": 21.7,
+        "participation": 33.1
+      }
+    },
+    "ranks_participation": {
+      "SEN": {
+        "global": 109,
+        "global_n": 174,
+        "regional": 25,
+        "regional_n": 37
+      },
+      "CIV": {
+        "global": 122,
+        "global_n": 174,
+        "regional": 30,
+        "regional_n": 37
+      },
+      "GHA": {
+        "global": 76,
+        "global_n": 174,
+        "regional": 14,
+        "regional_n": 37
+      },
+      "MLI": {
+        "global": 155,
+        "global_n": 174,
+        "regional": 36,
+        "regional_n": 37
+      }
+    },
+    "ranks_backward": {
+      "SEN": {
+        "global": 133,
+        "global_n": 174,
+        "regional": 27,
+        "regional_n": 37
+      },
+      "CIV": {
+        "global": 160,
+        "global_n": 174,
+        "regional": 33,
+        "regional_n": 37
+      },
+      "GHA": {
+        "global": 155,
+        "global_n": 174,
+        "regional": 31,
+        "regional_n": 37
+      },
+      "MLI": {
+        "global": 137,
+        "global_n": 174,
+        "regional": 28,
+        "regional_n": 37
+      }
+    },
+    "ranks_forward": {
+      "SEN": {
+        "global": 46,
+        "global_n": 174,
+        "regional": 15,
+        "regional_n": 37
+      },
+      "CIV": {
+        "global": 34,
+        "global_n": 174,
+        "regional": 11,
+        "regional_n": 37
+      },
+      "GHA": {
+        "global": 10,
+        "global_n": 174,
+        "regional": 3,
+        "regional_n": 37
+      },
+      "MLI": {
+        "global": 111,
+        "global_n": 174,
+        "regional": 27,
+        "regional_n": 37
+      }
+    },
+    "order_by_participation": [
+      "GHA",
+      "SEN",
+      "CIV",
+      "MLI"
+    ],
+    "all_four_forward_above_backward": true,
+    "sen_nowcast": {
+      "year": 2018,
+      "status": "nowcast based on IMF WEO (source page)",
+      "backward": 11.1,
+      "forward": 31.3,
+      "participation": 42.3
+    }
+  },
+  "coverage": {
+    "SEN_tiva": {
+      "min": 78.2,
+      "max": 90.1,
+      "mean": 81.7,
+      "last_year": 2022,
+      "last": 88.9
+    },
+    "CIV_tiva": {
+      "min": 73.6,
+      "max": 91.8,
+      "mean": 83.1,
+      "last_year": 2022,
+      "last": 91.8
+    },
+    "SEN_eora": {
+      "min": 43.5,
+      "max": 68.3,
+      "mean": 57.3,
+      "last_year": 2015,
+      "last": 50.4
+    },
+    "CIV_eora": {
+      "min": 36.9,
+      "max": 52.5,
+      "mean": 43.7,
+      "last_year": 2015,
+      "last": 49.8
+    },
+    "GHA_eora": {
+      "min": 26.8,
+      "max": 48.1,
+      "mean": 38.5,
+      "last_year": 2015,
+      "last": 26.8
+    },
+    "MLI_eora": {
+      "min": 15.6,
+      "max": 27.6,
+      "mean": 19.9,
+      "last_year": 2015,
+      "last": 17.5
+    }
+  },
+  "gold_check": {
+    "year": 2015,
+    "SEN": {
+      "eora_exports": 2031.2,
+      "wdi_exports": 4030.8,
+      "eora_pct_wdi": 50.4,
+      "baci_goods": 3099.3,
+      "baci_hs71": 356.1,
+      "hs71_share_of_goods": 11.5,
+      "eora_below_gold_alone": false
+    },
+    "CIV": {
+      "eora_exports": 6246.6,
+      "wdi_exports": 12532.9,
+      "eora_pct_wdi": 49.8,
+      "baci_goods": 14388.6,
+      "baci_hs71": 785.2,
+      "hs71_share_of_goods": 5.5,
+      "eora_below_gold_alone": false
+    },
+    "GHA": {
+      "eora_exports": 4484.2,
+      "wdi_exports": 16725.3,
+      "eora_pct_wdi": 26.8,
+      "baci_goods": 15261.4,
+      "baci_hs71": 7113.2,
+      "hs71_share_of_goods": 46.6,
+      "eora_below_gold_alone": true
+    },
+    "MLI": {
+      "eora_exports": 551.7,
+      "wdi_exports": 3151.5,
+      "eora_pct_wdi": 17.5,
+      "baci_goods": 3600.1,
+      "baci_hs71": 3086.6,
+      "hs71_share_of_goods": 85.7,
+      "eora_below_gold_alone": true
+    }
+  },
+  "names": {
+    "SEN": "Senegal",
+    "CIV": "Côte d'Ivoire",
+    "GHA": "Ghana",
+    "MLI": "Mali"
+  }
+}

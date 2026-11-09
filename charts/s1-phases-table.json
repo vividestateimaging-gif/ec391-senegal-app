@@ -1,0 +1,89 @@
+{
+ "id": "s1-phases-table",
+ "title": "Five development phases, 1960-2025",
+ "type": "table",
+ "units": "percent a year, constant 2015 US dollars and percent",
+ "data": {
+  "columns": [
+   "Phase",
+   "Years",
+   "The break that opens it",
+   "Real GDP growth, % a year",
+   "Population growth, % a year",
+   "Real GDP per person growth, % a year",
+   "Real GDP per person at the end (constant 2015 US$)",
+   "Change in real GDP per person over the phase, %"
+  ],
+  "rows": [
+   [
+    "1. Independence and the groundnut economy",
+    "1960 to 1979",
+    "Independence",
+    2.1,
+    2.9,
+    -0.7,
+    998.0,
+    -13.3
+   ],
+   [
+    "2. Crisis and structural adjustment",
+    "1980 to 1993",
+    "First structural adjustment loan",
+    2.5,
+    2.8,
+    -0.3,
+    961.0,
+    -3.7
+   ],
+   [
+    "3. Devaluation, recovery and debt relief",
+    "1994 to 2013",
+    "CFA franc devalued 50% and WAEMU treaty signed",
+    3.4,
+    2.5,
+    0.9,
+    1147.0,
+    19.5
+   ],
+   [
+    "4. Plan Senegal Emergent",
+    "2014 to 2023",
+    "Plan Senegal Emergent and big oil find",
+    5.3,
+    2.8,
+    2.4,
+    1459.0,
+    27.2
+   ],
+   [
+    "5. Oil, gas and a debt reckoning",
+    "2024 to 2025",
+    "Political transition, first oil from Sangomar, audit reveals hidden debt",
+    6.6,
+    2.3,
+    4.1,
+    1582.0,
+    8.5
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$), Senegal",
+   "url": "https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.PCAP.KD?format=json&per_page=200&date=1960:2026",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, SP.POP.TOTL (Population, total), Senegal",
+   "url": "https://api.worldbank.org/v2/country/SEN/indicator/SP.POP.TOTL?format=json&per_page=200&date=1960:2026",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Growth rates are compound yearly rates between the last year of the previous phase and the last year of the phase (phase 1 starts from 1960), so the three growth columns fit together: (1 + GDP growth) = (1 + population growth) x (1 + per-person growth). Real GDP is WDI real GDP per person (NY.GDP.PCAP.KD, constant 2015 US$) times population (SP.POP.TOTL). Phase years and names follow research/profile-brief.md, section 6, and each phase opens on the dated events in s1-timeline-events. Phase 5 covers only 2 years of data.",
+ "takeaway": "From 1960 to 1993 population grew faster than the economy, so income per person fell. It has risen in every phase since the 1994 devaluation, fastest in the oil years (4.1% a year, 2024 to 2025) after 2.4% a year under the Plan Senegal Emergent.",
+ "rubric_rows": [
+  "1.2"
+ ],
+ "script": "analysis/s1/income.py",
+ "section": "1"
+}

@@ -1,0 +1,443 @@
+{
+ "enrollment_years_used": {
+  "CIV": [
+   2024,
+   2023,
+   2021
+  ],
+  "GHA": [
+   2024,
+   2022,
+   2021
+  ],
+  "MLI": [
+   2023,
+   2023,
+   null
+  ],
+  "SEN": [
+   2024,
+   2023,
+   2021
+  ],
+  "SSF": [
+   2024,
+   2023,
+   2021
+  ]
+ },
+ "hdi_extra": {
+  "first_year": 1990,
+  "gap_first": -0.028,
+  "official_rank": 169,
+  "official_rank_n": 193,
+  "rank_mismatches_all_economies": 0,
+  "ranks_over_time": {
+   "1990": {
+    "global": 127,
+    "global_n": 141,
+    "regional": 20,
+    "regional_n": 31
+   },
+   "2000": {
+    "global": 156,
+    "global_n": 171,
+    "regional": 27,
+    "regional_n": 40
+   },
+   "2010": {
+    "global": 170,
+    "global_n": 191,
+    "regional": 29,
+    "regional_n": 47
+   },
+   "2023": {
+    "global": 169,
+    "global_n": 193,
+    "regional": 27,
+    "regional_n": 48
+   }
+  },
+  "sen_change": 0.153,
+  "sen_first": 0.377,
+  "ssa_change": 0.163,
+  "ssa_first": 0.405,
+  "ssa_median_48": 0.5575
+ },
+ "life_extra": {
+  "first_year": 2000,
+  "gap_first": 5.97122,
+  "sen_first": 57.615,
+  "ssa_first": 51.64378,
+  "undp_value": 68.683,
+  "undp_year": 2023
+ },
+ "literacy_extra": {
+  "drop_from": 51.810001,
+  "drop_from_year": 2011,
+  "drop_to": 43.529999,
+  "drop_to_year": 2013,
+  "hic_ranked": 16,
+  "hic_total": 86
+ },
+ "table_extra": {
+  "gni_minus_hdi": -12,
+  "gni_rank": 157,
+  "gni_rank_n": 193,
+  "peers_gni_minus_hdi": {
+   "CIV": -21,
+   "GHA": -8,
+   "MLI": -10,
+   "SEN": -12
+  }
+ },
+ "undp": {
+  "HDR.eys": {
+   "code": "HDR.eys",
+   "gap": -1.2029,
+   "label": "Expected years of schooling",
+   "nd": 1,
+   "peers": {
+    "CIV": 11.41113,
+    "GHA": 11.41846,
+    "MLI": 7.011332,
+    "SEN": 9.14271
+   },
+   "rank": {
+    "global": 177,
+    "global_n": 195,
+    "regional": 34,
+    "regional_n": 48
+   },
+   "sen": 9.14271,
+   "source": "UNDP HDR 2025",
+   "ssa": 10.34561,
+   "ssa_name": "UNDP aggregate",
+   "year": 2023
+  },
+  "HDR.gnipc": {
+   "code": "HDR.gnipc",
+   "gap": -149.524191,
+   "label": "GNI per person, 2021 PPP dollars",
+   "nd": 0,
+   "peers": {
+    "CIV": 6735.416265,
+    "GHA": 6846.352204,
+    "MLI": 2341.588118,
+    "SEN": 4202.030729
+   },
+   "rank": {
+    "global": 157,
+    "global_n": 193,
+    "regional": 19,
+    "regional_n": 48
+   },
+   "sen": 4202.030729,
+   "source": "UNDP HDR 2025",
+   "ssa": 4351.55492,
+   "ssa_name": "UNDP aggregate",
+   "year": 2023
+  },
+  "HDR.hdi": {
+   "code": "HDR.hdi",
+   "gap": -0.038,
+   "label": "Human Development Index (0 to 1)",
+   "nd": 3,
+   "peers": {
+    "CIV": 0.582,
+    "GHA": 0.628,
+    "MLI": 0.419,
+    "SEN": 0.53
+   },
+   "rank": {
+    "global": 169,
+    "global_n": 193,
+    "regional": 27,
+    "regional_n": 48
+   },
+   "sen": 0.53,
+   "source": "UNDP HDR 2025",
+   "ssa": 0.568,
+   "ssa_name": "UNDP aggregate",
+   "year": 2023
+  },
+  "HDR.le": {
+   "code": "HDR.le",
+   "gap": 6.176723,
+   "label": "Life expectancy at birth, years (UNDP)",
+   "nd": 1,
+   "peers": {
+    "CIV": 61.944,
+    "GHA": 65.498,
+    "MLI": 60.439,
+    "SEN": 68.683
+   },
+   "rank": {
+    "global": 138,
+    "global_n": 195,
+    "regional": 6,
+    "regional_n": 48
+   },
+   "sen": 68.683,
+   "source": "UNDP HDR 2025",
+   "ssa": 62.506277,
+   "ssa_name": "UNDP aggregate",
+   "year": 2023
+  },
+  "HDR.mys": {
+   "code": "HDR.mys",
+   "gap": -3.22886,
+   "label": "Mean years of schooling",
+   "nd": 1,
+   "peers": {
+    "CIV": 4.87,
+    "GHA": 7.10721,
+    "MLI": 1.63,
+    "SEN": 2.934554
+   },
+   "rank": {
+    "global": 185,
+    "global_n": 193,
+    "regional": 41,
+    "regional_n": 48
+   },
+   "sen": 2.934554,
+   "source": "UNDP HDR 2025",
+   "ssa": 6.163414,
+   "ssa_name": "UNDP aggregate",
+   "year": 2023
+  }
+ },
+ "wdi": {
+  "SE.ADT.LITR.ZS": {
+   "code": "SE.ADT.LITR.ZS",
+   "gap": -18.080002,
+   "label": "Adult literacy rate, % of people 15 and older",
+   "nd": 1,
+   "peers": {
+    "CIV": {
+     "value": 50.0,
+     "year": 2021
+    },
+    "GHA": {
+     "value": 76.489998,
+     "year": 2021
+    },
+    "MLI": null,
+    "SEN": {
+     "value": 50.360001,
+     "year": 2023
+    }
+   },
+   "rank": {
+    "global": 101,
+    "global_n": 108,
+    "regional": 29,
+    "regional_n": 35
+   },
+   "rank_window": [
+    2019,
+    2023
+   ],
+   "rank_years_used": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "sen": 50.360001,
+   "sen_latest": 50.360001,
+   "sen_latest_year": 2023,
+   "source": "World Bank WDI",
+   "ssa": 68.440002,
+   "ssa_name": "World Bank aggregate",
+   "year": 2023
+  },
+  "SE.PRM.ENRR": {
+   "code": "SE.PRM.ENRR",
+   "gap": -11.773664,
+   "label": "Gross enrollment, primary school, %",
+   "nd": 1,
+   "peers": {
+    "CIV": {
+     "value": 93.296437,
+     "year": 2024
+    },
+    "GHA": {
+     "value": 100.967018,
+     "year": 2024
+    },
+    "MLI": {
+     "value": 72.797234,
+     "year": 2023
+    },
+    "SEN": {
+     "value": 85.327967,
+     "year": 2024
+    }
+   },
+   "rank": {
+    "global": 173,
+    "global_n": 191,
+    "regional": 34,
+    "regional_n": 41
+   },
+   "rank_window": [
+    2020,
+    2024
+   ],
+   "rank_years_used": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "sen": 85.327967,
+   "sen_latest": 85.327967,
+   "sen_latest_year": 2024,
+   "source": "World Bank WDI",
+   "ssa": 97.101631,
+   "ssa_name": "World Bank aggregate",
+   "year": 2024
+  },
+  "SE.SEC.ENRR": {
+   "code": "SE.SEC.ENRR",
+   "gap": -1.640563,
+   "label": "Gross enrollment, secondary school, %",
+   "nd": 1,
+   "peers": {
+    "CIV": {
+     "value": 63.960756,
+     "year": 2023
+    },
+    "GHA": {
+     "value": 77.81687,
+     "year": 2022
+    },
+    "MLI": {
+     "value": 38.938947,
+     "year": 2023
+    },
+    "SEN": {
+     "value": 44.067368,
+     "year": 2023
+    }
+   },
+   "rank": {
+    "global": 160,
+    "global_n": 175,
+    "regional": 21,
+    "regional_n": 34
+   },
+   "rank_window": [
+    2019,
+    2023
+   ],
+   "rank_years_used": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "sen": 44.067368,
+   "sen_latest": 44.067368,
+   "sen_latest_year": 2023,
+   "source": "World Bank WDI",
+   "ssa": 45.707932,
+   "ssa_name": "World Bank aggregate",
+   "year": 2023
+  },
+  "SE.TER.ENRR": {
+   "code": "SE.TER.ENRR",
+   "gap": 5.411196,
+   "label": "Gross enrollment, tertiary education, %",
+   "nd": 1,
+   "peers": {
+    "CIV": {
+     "value": 10.772583,
+     "year": 2021
+    },
+    "GHA": {
+     "value": 19.200519,
+     "year": 2021
+    },
+    "MLI": null,
+    "SEN": {
+     "value": 14.682356,
+     "year": 2021
+    }
+   },
+   "rank": {
+    "global": 129,
+    "global_n": 153,
+    "regional": 11,
+    "regional_n": 27
+   },
+   "rank_window": [
+    2017,
+    2021
+   ],
+   "rank_years_used": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "sen": 14.682356,
+   "sen_latest": 15.33024,
+   "sen_latest_year": 2024,
+   "source": "World Bank WDI",
+   "ssa": 9.27116,
+   "ssa_name": "World Bank aggregate",
+   "year": 2021
+  },
+  "SP.DYN.LE00.IN": {
+   "code": "SP.DYN.LE00.IN",
+   "gap": 6.120318,
+   "label": "Life expectancy at birth, years",
+   "nd": 1,
+   "peers": {
+    "CIV": {
+     "value": 62.11,
+     "year": 2024
+    },
+    "GHA": {
+     "value": 65.695,
+     "year": 2024
+    },
+    "MLI": {
+     "value": 60.675,
+     "year": 2024
+    },
+    "SEN": {
+     "value": 68.924,
+     "year": 2024
+    }
+   },
+   "rank": {
+    "global": 161,
+    "global_n": 217,
+    "regional": 6,
+    "regional_n": 48
+   },
+   "rank_window": [
+    2020,
+    2024
+   ],
+   "rank_years_used": [
+    2024
+   ],
+   "sen": 68.924,
+   "sen_latest": 68.924,
+   "sen_latest_year": 2024,
+   "source": "World Bank WDI",
+   "ssa": 62.803682,
+   "ssa_name": "World Bank aggregate",
+   "year": 2024
+  }
+ }
+}
