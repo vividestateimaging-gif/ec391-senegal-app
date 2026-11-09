@@ -1,0 +1,1002 @@
+{
+  "years": {
+    "start": 2003,
+    "latest": 2024,
+    "latest_complete": 2023
+  },
+  "n_chapters": 96,
+  "n_groups": 6,
+  "group_ranges": {
+    "Agriculture and food": "HS 01-02, 04-24",
+    "Chemicals": "HS 28-38",
+    "Fish": "HS 03",
+    "Fuels and mining": "HS 25-27, 71",
+    "Manufacturing": "HS 39-70, 72-76, 78-96",
+    "Other": "HS 97"
+  },
+  "fuel": {
+    "sen_share_pct": {
+      "2003": 8.2,
+      "2004": 10.1,
+      "2005": 9.5,
+      "2006": 13.7,
+      "2007": 13.1,
+      "2008": 22.7,
+      "2009": 9.9,
+      "2010": 18.2,
+      "2011": 13.9,
+      "2012": 12.7,
+      "2013": 6.7,
+      "2014": 8.9,
+      "2015": 13.8,
+      "2016": 15.7,
+      "2017": 15.5,
+      "2018": 18.1,
+      "2019": 18.5,
+      "2020": 16.1,
+      "2021": 13.9,
+      "2022": 18.0,
+      "2023": 18.7,
+      "2024": 31.0
+    },
+    "world_share_pct": {
+      "2003": 10.1,
+      "2004": 10.9,
+      "2005": 13.5,
+      "2006": 14.8,
+      "2007": 14.1,
+      "2008": 17.7,
+      "2009": 14.7,
+      "2010": 15.8,
+      "2011": 17.8,
+      "2012": 18.5,
+      "2013": 17.8,
+      "2014": 16.6,
+      "2015": 11.6,
+      "2016": 10.0,
+      "2017": 11.6,
+      "2018": 13.5,
+      "2019": 12.6,
+      "2020": 9.2,
+      "2021": 12.1,
+      "2022": 17.0,
+      "2023": 14.4,
+      "2024": 13.1
+    },
+    "denominator_factor": {
+      "2003": 1.02,
+      "2004": 1.01,
+      "2005": 1.05,
+      "2006": 1.01,
+      "2007": 1.01,
+      "2008": 0.94,
+      "2009": 1.06,
+      "2010": 0.97,
+      "2011": 1.05,
+      "2012": 1.07,
+      "2013": 1.13,
+      "2014": 1.09,
+      "2015": 0.98,
+      "2016": 0.94,
+      "2017": 0.96,
+      "2018": 0.95,
+      "2019": 0.93,
+      "2020": 0.92,
+      "2021": 0.98,
+      "2022": 0.99,
+      "2023": 0.95,
+      "2024": 0.79
+    },
+    "nonfuel_rca_cut_pct_latest": 20.6,
+    "nonfuel_rca_cut_pct_latest_complete": 5.1,
+    "extra_cut_from_oil_pct": 16.4,
+    "split": {
+      "2023": {
+        "crude_2709_share_pct": 0.3,
+        "refined_2710_share_pct": 18.1,
+        "crude_2709_musd": 17.5,
+        "refined_2710_musd": 1085.4
+      },
+      "2024": {
+        "crude_2709_share_pct": 13.5,
+        "refined_2710_share_pct": 17.2,
+        "crude_2709_musd": 918.6,
+        "refined_2710_musd": 1175.7
+      }
+    },
+    "comtrade_latest": {
+      "year": 2025,
+      "share_pct": 43.2,
+      "source": "UN Comtrade public preview, Senegal as reporter (H6)"
+    },
+    "peer_share_pct_latest_complete": {
+      "SEN": 18.7,
+      "CIV": 15.7,
+      "GHA": 20.1,
+      "MLI": 0.9
+    }
+  },
+  "totals_musd": {
+    "2003": 1122.8,
+    "2004": 1264.1,
+    "2005": 1492.2,
+    "2006": 1360.1,
+    "2007": 1794.3,
+    "2008": 2220.3,
+    "2009": 2117.8,
+    "2010": 2296.3,
+    "2011": 3086.8,
+    "2012": 3374.9,
+    "2013": 2821.2,
+    "2014": 2976.2,
+    "2015": 3099.3,
+    "2016": 3488.2,
+    "2017": 4165.2,
+    "2018": 4849.9,
+    "2019": 4881.5,
+    "2020": 4446.5,
+    "2021": 5631.8,
+    "2022": 7001.0,
+    "2023": 5985.3,
+    "2024": 6827.6
+  },
+  "nonfuel_totals_musd": {
+    "2003": 1031.3,
+    "2004": 1136.8,
+    "2005": 1350.1,
+    "2006": 1174.2,
+    "2007": 1558.6,
+    "2008": 1716.4,
+    "2009": 1909.0,
+    "2010": 1878.7,
+    "2011": 2658.2,
+    "2012": 2947.7,
+    "2013": 2631.5,
+    "2014": 2712.3,
+    "2015": 2671.2,
+    "2016": 2941.8,
+    "2017": 3520.0,
+    "2018": 3972.9,
+    "2019": 3979.5,
+    "2020": 3728.8,
+    "2021": 4849.6,
+    "2022": 5741.5,
+    "2023": 4865.5,
+    "2024": 4708.6
+  },
+  "top_by_country": {
+    "SEN": {
+      "hs2": "67",
+      "label": "HS 67 Feathers, artificial flowers, hair articles",
+      "rca": 31.53,
+      "share_pct": 1.2
+    },
+    "CIV": {
+      "hs2": "18",
+      "label": "HS 18 Cocoa",
+      "rca": 109.27,
+      "share_pct": 29.4
+    },
+    "GHA": {
+      "hs2": "18",
+      "label": "HS 18 Cocoa",
+      "rca": 28.31,
+      "share_pct": 7.6
+    },
+    "MLI": {
+      "hs2": "71",
+      "label": "HS 71 Gold, precious stones",
+      "rca": 20.88,
+      "share_pct": 86.9
+    }
+  },
+  "no_peer_in_machinery": true,
+  "sen_biggest_advantages": [
+    {
+      "hs2": "27",
+      "label": "HS 27 Mineral fuels and oils",
+      "rca": 1.3,
+      "share_pct": 18.7
+    },
+    {
+      "hs2": "71",
+      "label": "HS 71 Gold, precious stones",
+      "rca": 4.31,
+      "share_pct": 17.9
+    },
+    {
+      "hs2": "03",
+      "label": "HS 03 Fish and seafood",
+      "rca": 14.92,
+      "share_pct": 8.6
+    },
+    {
+      "hs2": "28",
+      "label": "HS 28 Inorganic chemicals (phosphoric acid)",
+      "rca": 9.81,
+      "share_pct": 8.4
+    }
+  ],
+  "heatmap_rows": [
+    "67",
+    "25",
+    "03",
+    "16",
+    "28",
+    "21",
+    "08",
+    "12",
+    "07",
+    "71",
+    "26",
+    "72",
+    "33",
+    "27",
+    "74",
+    "52",
+    "15",
+    "89",
+    "18",
+    "40",
+    "01"
+  ],
+  "broad_group_rca": {
+    "2013": {
+      "SEN": {
+        "Agriculture and food": 3.09,
+        "Chemicals": 0.88,
+        "Fish": 26.65,
+        "Fuels and mining": 1.34,
+        "Manufacturing": 0.35,
+        "Other": 0.31
+      },
+      "CIV": {
+        "Agriculture and food": 5.36,
+        "Chemicals": 0.2,
+        "Fish": 0.41,
+        "Fuels and mining": 0.97,
+        "Manufacturing": 0.56,
+        "Other": 0.41
+      },
+      "GHA": {
+        "Agriculture and food": 2.56,
+        "Chemicals": 0.11,
+        "Fish": 0.51,
+        "Fuels and mining": 2.81,
+        "Manufacturing": 0.2,
+        "Other": 0.0637
+      },
+      "MLI": {
+        "Agriculture and food": 0.24,
+        "Chemicals": 0.31,
+        "Fish": 0.00802,
+        "Fuels and mining": 3.43,
+        "Manufacturing": 0.23,
+        "Other": 0.56
+      },
+      "SSF": {
+        "Agriculture and food": 1.18,
+        "Chemicals": 0.29,
+        "Fish": 1.42,
+        "Fuels and mining": 2.81,
+        "Manufacturing": 0.35,
+        "Other": 0.23
+      }
+    },
+    "2023": {
+      "SEN": {
+        "Agriculture and food": 2.17,
+        "Chemicals": 1.11,
+        "Fish": 14.92,
+        "Fuels and mining": 2.32,
+        "Manufacturing": 0.23,
+        "Other": 0.31
+      },
+      "CIV": {
+        "Agriculture and food": 4.84,
+        "Chemicals": 0.2,
+        "Fish": 0.11,
+        "Fuels and mining": 1.75,
+        "Manufacturing": 0.33,
+        "Other": 0.21
+      },
+      "GHA": {
+        "Agriculture and food": 1.54,
+        "Chemicals": 0.085,
+        "Fish": 0.56,
+        "Fuels and mining": 3.89,
+        "Manufacturing": 0.0973,
+        "Other": 0.51
+      },
+      "MLI": {
+        "Agriculture and food": 0.42,
+        "Chemicals": 0.0827,
+        "Fish": 0.00901,
+        "Fuels and mining": 4.31,
+        "Manufacturing": 0.12,
+        "Other": 0.2
+      },
+      "SSF": {
+        "Agriculture and food": 1.31,
+        "Chemicals": 0.33,
+        "Fish": 1.3,
+        "Fuels and mining": 3.05,
+        "Manufacturing": 0.37,
+        "Other": 0.24
+      }
+    },
+    "2024": {
+      "SEN": {
+        "Agriculture and food": 2.04,
+        "Chemicals": 0.91,
+        "Fish": 10.98,
+        "Fuels and mining": 2.83,
+        "Manufacturing": 0.21,
+        "Other": 0.24
+      },
+      "CIV": {
+        "Agriculture and food": 5.15,
+        "Chemicals": 0.2,
+        "Fish": 0.067,
+        "Fuels and mining": 1.89,
+        "Manufacturing": 0.28,
+        "Other": 0.14
+      },
+      "GHA": {
+        "Agriculture and food": 2.71,
+        "Chemicals": 0.0537,
+        "Fish": 0.26,
+        "Fuels and mining": 3.59,
+        "Manufacturing": 0.12,
+        "Other": 2.13
+      },
+      "MLI": {
+        "Agriculture and food": 1.2,
+        "Chemicals": 0.22,
+        "Fish": 0.034,
+        "Fuels and mining": 3.66,
+        "Manufacturing": 0.29,
+        "Other": 1.22
+      },
+      "SSF": {
+        "Agriculture and food": 1.57,
+        "Chemicals": 0.27,
+        "Fish": 1.27,
+        "Fuels and mining": 3.15,
+        "Manufacturing": 0.37,
+        "Other": 0.32
+      }
+    }
+  },
+  "trend_direction": {
+    "rising": [
+      "Fuels and mining",
+      "Chemicals"
+    ],
+    "falling": [
+      "Agriculture and food",
+      "Fish",
+      "Manufacturing"
+    ],
+    "from": 2013,
+    "to": 2023
+  },
+  "rca_above_1": {
+    "2013": {
+      "chapters": 30,
+      "export_share_pct": 83.0
+    },
+    "2023": {
+      "chapters": 27,
+      "export_share_pct": 91.3
+    },
+    "2024": {
+      "chapters": 23,
+      "export_share_pct": 89.4
+    }
+  },
+  "shift_table": [
+    {
+      "chapter": "HS 67 Feathers, artificial flowers, hair articles",
+      "rca_from": 35.66,
+      "rca_to": 31.53,
+      "rca_latest": 31.35,
+      "share_to_pct": 1.2,
+      "direction": "Stable"
+    },
+    {
+      "chapter": "HS 25 Salt, stone, cement, phosphates",
+      "rca_from": 28.39,
+      "rca_to": 17.02,
+      "rca_latest": 21.53,
+      "share_to_pct": 6.0,
+      "direction": "Falling"
+    },
+    {
+      "chapter": "HS 03 Fish and seafood",
+      "rca_from": 26.65,
+      "rca_to": 14.92,
+      "rca_latest": 10.98,
+      "share_to_pct": 8.6,
+      "direction": "Falling"
+    },
+    {
+      "chapter": "HS 16 Prepared meat and fish",
+      "rca_from": 2.72,
+      "rca_to": 9.88,
+      "rca_latest": 6.91,
+      "share_to_pct": 2.7,
+      "direction": "Rising"
+    },
+    {
+      "chapter": "HS 28 Inorganic chemicals (phosphoric acid)",
+      "rca_from": 5.06,
+      "rca_to": 9.81,
+      "rca_latest": 8.46,
+      "share_to_pct": 8.4,
+      "direction": "Rising"
+    },
+    {
+      "chapter": "HS 21 Misc. edible preparations",
+      "rca_from": 11.92,
+      "rca_to": 5.95,
+      "rca_latest": 5.33,
+      "share_to_pct": 2.8,
+      "direction": "Falling"
+    },
+    {
+      "chapter": "HS 08 Fruit and nuts",
+      "rca_from": 4.18,
+      "rca_to": 5.51,
+      "rca_latest": 3.34,
+      "share_to_pct": 3.7,
+      "direction": "Rising"
+    },
+    {
+      "chapter": "HS 12 Oil seeds (groundnuts)",
+      "rca_from": 2.79,
+      "rca_to": 4.48,
+      "rca_latest": 8.07,
+      "share_to_pct": 3.0,
+      "direction": "Rising"
+    },
+    {
+      "chapter": "HS 07 Vegetables",
+      "rca_from": 6.86,
+      "rca_to": 4.46,
+      "rca_latest": 3.72,
+      "share_to_pct": 1.8,
+      "direction": "Falling"
+    },
+    {
+      "chapter": "HS 71 Gold, precious stones",
+      "rca_from": 3.75,
+      "rca_to": 4.31,
+      "rca_latest": 3.08,
+      "share_to_pct": 17.9,
+      "direction": "Stable"
+    },
+    {
+      "chapter": "HS 55 Man-made staple fibres",
+      "rca_from": 5.06,
+      "rca_to": 4.26,
+      "rca_latest": 3.39,
+      "share_to_pct": 0.7,
+      "direction": "Stable"
+    },
+    {
+      "chapter": "HS 24 Tobacco",
+      "rca_from": 18.61,
+      "rca_to": 3.89,
+      "rca_latest": 3.6,
+      "share_to_pct": 0.9,
+      "direction": "Falling"
+    },
+    {
+      "chapter": "HS 26 Ores, slag and ash",
+      "rca_from": 0.0528,
+      "rca_to": 3.08,
+      "rca_latest": 2.63,
+      "share_to_pct": 4.8,
+      "direction": "New advantage"
+    },
+    {
+      "chapter": "HS 69 Ceramics",
+      "rca_from": 0.0391,
+      "rca_to": 2.34,
+      "rca_latest": 2.82,
+      "share_to_pct": 0.6,
+      "direction": "New advantage"
+    },
+    {
+      "chapter": "HS 31 Fertilisers",
+      "rca_from": 1.05,
+      "rca_to": 2.09,
+      "rca_latest": 2.1,
+      "share_to_pct": 1.0,
+      "direction": "Rising"
+    },
+    {
+      "chapter": "HS 19 Cereal and flour preparations",
+      "rca_from": 4.69,
+      "rca_to": 1.64,
+      "rca_latest": 1.37,
+      "share_to_pct": 0.8,
+      "direction": "Falling"
+    },
+    {
+      "chapter": "HS 72 Iron and steel",
+      "rca_from": 2.21,
+      "rca_to": 1.58,
+      "rca_latest": 1.22,
+      "share_to_pct": 3.4,
+      "direction": "Falling"
+    },
+    {
+      "chapter": "HS 33 Perfumery, cosmetics",
+      "rca_from": 2.46,
+      "rca_to": 1.33,
+      "rca_latest": 1.05,
+      "share_to_pct": 1.0,
+      "direction": "Falling"
+    },
+    {
+      "chapter": "HS 27 Mineral fuels and oils",
+      "rca_from": 0.38,
+      "rca_to": 1.3,
+      "rca_latest": 2.36,
+      "share_to_pct": 18.7,
+      "direction": "New advantage"
+    },
+    {
+      "chapter": "HS 23 Food residues, animal feed",
+      "rca_from": 1.09,
+      "rca_to": 1.19,
+      "rca_latest": 1.02,
+      "share_to_pct": 0.6,
+      "direction": "Stable"
+    },
+    {
+      "chapter": "HS 74 Copper",
+      "rca_from": 1.28,
+      "rca_to": 1.19,
+      "rca_latest": 0.87,
+      "share_to_pct": 1.1,
+      "direction": "Stable"
+    },
+    {
+      "chapter": "HS 52 Cotton",
+      "rca_from": 2.78,
+      "rca_to": 1.16,
+      "rca_latest": 0.7,
+      "share_to_pct": 0.3,
+      "direction": "Falling"
+    },
+    {
+      "chapter": "HS 04 Dairy, eggs, honey",
+      "rca_from": 2.72,
+      "rca_to": 1.03,
+      "rca_latest": 0.46,
+      "share_to_pct": 0.5,
+      "direction": "Falling"
+    },
+    {
+      "chapter": "HS 15 Animal and vegetable oils",
+      "rca_from": 3.4,
+      "rca_to": 0.88,
+      "rca_latest": 0.81,
+      "share_to_pct": 0.6,
+      "direction": "Advantage lost"
+    },
+    {
+      "chapter": "HS 41 Raw hides and leather",
+      "rca_from": 6.65,
+      "rca_to": 0.82,
+      "rca_latest": 0.22,
+      "share_to_pct": 0.1,
+      "direction": "Advantage lost"
+    },
+    {
+      "chapter": "HS 10 Cereals",
+      "rca_from": 1.91,
+      "rca_to": 0.64,
+      "rca_latest": 1.04,
+      "share_to_pct": 0.5,
+      "direction": "Advantage lost"
+    },
+    {
+      "chapter": "HS 89 Ships and boats",
+      "rca_from": 2.12,
+      "rca_to": 0.52,
+      "rca_latest": 0.13,
+      "share_to_pct": 0.3,
+      "direction": "Advantage lost"
+    }
+  ],
+  "top5_latest": [
+    {
+      "rank": 1,
+      "hs2": "67",
+      "label": "HS 67 Feathers, artificial flowers, hair articles",
+      "rca_latest": 31.35,
+      "rca_latest_complete": 31.53,
+      "rca_decade_ago": 40.4,
+      "share_pct": 1.2,
+      "global": 2,
+      "global_n": 212,
+      "regional": 1,
+      "regional_n": 48
+    },
+    {
+      "rank": 2,
+      "hs2": "25",
+      "label": "HS 25 Salt, stone, cement, phosphates",
+      "rca_latest": 21.53,
+      "rca_latest_complete": 17.02,
+      "rca_decade_ago": 29.29,
+      "share_pct": 6.2,
+      "global": 9,
+      "global_n": 212,
+      "regional": 3,
+      "regional_n": 48
+    },
+    {
+      "rank": 3,
+      "hs2": "03",
+      "label": "HS 03 Fish and seafood",
+      "rca_latest": 10.98,
+      "rca_latest_complete": 14.92,
+      "rca_decade_ago": 24.37,
+      "share_pct": 6.2,
+      "global": 26,
+      "global_n": 212,
+      "regional": 5,
+      "regional_n": 48
+    },
+    {
+      "rank": 4,
+      "hs2": "28",
+      "label": "HS 28 Inorganic chemicals (phosphoric acid)",
+      "rca_latest": 8.46,
+      "rca_latest_complete": 9.81,
+      "rca_decade_ago": 8.55,
+      "share_pct": 6.7,
+      "global": 8,
+      "global_n": 212,
+      "regional": 3,
+      "regional_n": 48
+    },
+    {
+      "rank": 5,
+      "hs2": "12",
+      "label": "HS 12 Oil seeds (groundnuts)",
+      "rca_latest": 8.07,
+      "rca_latest_complete": 4.48,
+      "rca_decade_ago": 1.17,
+      "share_pct": 4.8,
+      "global": 15,
+      "global_n": 212,
+      "regional": 9,
+      "regional_n": 48
+    }
+  ],
+  "top5_latest_share_pct": 25.1,
+  "top5_latest_complete": [
+    {
+      "hs2": "67",
+      "label": "HS 67 Feathers, artificial flowers, hair articles",
+      "rca": 31.53,
+      "share_pct": 1.2
+    },
+    {
+      "hs2": "25",
+      "label": "HS 25 Salt, stone, cement, phosphates",
+      "rca": 17.02,
+      "share_pct": 6.0
+    },
+    {
+      "hs2": "03",
+      "label": "HS 03 Fish and seafood",
+      "rca": 14.92,
+      "share_pct": 8.6
+    },
+    {
+      "hs2": "16",
+      "label": "HS 16 Prepared meat and fish",
+      "rca": 9.88,
+      "share_pct": 2.7
+    },
+    {
+      "hs2": "28",
+      "label": "HS 28 Inorganic chemicals (phosphoric acid)",
+      "rca": 9.81,
+      "share_pct": 8.4
+    }
+  ],
+  "top5_primary_count": 4,
+  "top5_niche": [
+    {
+      "rank": 1,
+      "hs2": "67",
+      "label": "HS 67 Feathers, artificial flowers, hair articles",
+      "rca_latest": 31.35,
+      "rca_latest_complete": 31.53,
+      "rca_decade_ago": 40.4,
+      "share_pct": 1.2,
+      "global": 2,
+      "global_n": 212,
+      "regional": 1,
+      "regional_n": 48
+    }
+  ],
+  "top5_peers": {
+    "SEN": [
+      {
+        "rank": 1,
+        "hs2": "67",
+        "label": "HS 67 Feathers, artificial flowers, hair articles",
+        "rca": 31.53,
+        "share_pct": 1.2
+      },
+      {
+        "rank": 2,
+        "hs2": "25",
+        "label": "HS 25 Salt, stone, cement, phosphates",
+        "rca": 17.02,
+        "share_pct": 6.0
+      },
+      {
+        "rank": 3,
+        "hs2": "03",
+        "label": "HS 03 Fish and seafood",
+        "rca": 14.92,
+        "share_pct": 8.6
+      },
+      {
+        "rank": 4,
+        "hs2": "16",
+        "label": "HS 16 Prepared meat and fish",
+        "rca": 9.88,
+        "share_pct": 2.7
+      },
+      {
+        "rank": 5,
+        "hs2": "28",
+        "label": "HS 28 Inorganic chemicals (phosphoric acid)",
+        "rca": 9.81,
+        "share_pct": 8.4
+      }
+    ],
+    "CIV": [
+      {
+        "rank": 1,
+        "hs2": "18",
+        "label": "HS 18 Cocoa",
+        "rca": 109.27,
+        "share_pct": 29.4
+      },
+      {
+        "rank": 2,
+        "hs2": "08",
+        "label": "HS 08 Fruit and nuts",
+        "rca": 12.45,
+        "share_pct": 8.3
+      },
+      {
+        "rank": 3,
+        "hs2": "40",
+        "label": "HS 40 Rubber",
+        "rca": 11.03,
+        "share_pct": 10.6
+      },
+      {
+        "rank": 4,
+        "hs2": "89",
+        "label": "HS 89 Ships and boats",
+        "rca": 7.2,
+        "share_pct": 4.3
+      },
+      {
+        "rank": 5,
+        "hs2": "71",
+        "label": "HS 71 Gold, precious stones",
+        "rca": 4.53,
+        "share_pct": 18.9
+      }
+    ],
+    "GHA": [
+      {
+        "rank": 1,
+        "hs2": "18",
+        "label": "HS 18 Cocoa",
+        "rca": 28.31,
+        "share_pct": 7.6
+      },
+      {
+        "rank": 2,
+        "hs2": "71",
+        "label": "HS 71 Gold, precious stones",
+        "rca": 13.71,
+        "share_pct": 57.0
+      },
+      {
+        "rank": 3,
+        "hs2": "78",
+        "label": "HS 78 Lead",
+        "rca": 5.32,
+        "share_pct": 0.2
+      },
+      {
+        "rank": 4,
+        "hs2": "08",
+        "label": "HS 08 Fruit and nuts",
+        "rca": 4.2,
+        "share_pct": 2.8
+      },
+      {
+        "rank": 5,
+        "hs2": "69",
+        "label": "HS 69 Ceramics",
+        "rca": 2.47,
+        "share_pct": 0.6
+      }
+    ],
+    "MLI": [
+      {
+        "rank": 1,
+        "hs2": "71",
+        "label": "HS 71 Gold, precious stones",
+        "rca": 20.88,
+        "share_pct": 86.9
+      },
+      {
+        "rank": 2,
+        "hs2": "52",
+        "label": "HS 52 Cotton",
+        "rca": 19.44,
+        "share_pct": 4.3
+      },
+      {
+        "rank": 3,
+        "hs2": "01",
+        "label": "HS 01 Live animals",
+        "rca": 14.01,
+        "share_pct": 1.8
+      },
+      {
+        "rank": 4,
+        "hs2": "13",
+        "label": "HS 13 Gums and resins",
+        "rca": 7.07,
+        "share_pct": 0.3
+      },
+      {
+        "rank": 5,
+        "hs2": "78",
+        "label": "HS 78 Lead",
+        "rca": 1.57,
+        "share_pct": 0.1
+      }
+    ]
+  },
+  "chapter_detail": [
+    {
+      "hs2": "67",
+      "label": "HS 67 Feathers, artificial flowers, hair articles",
+      "lead_hs4": "6704",
+      "lead_name": "wigs and other articles of human hair",
+      "lead_share_of_chapter_pct": 99.2,
+      "chapter_share_pct": 1.2
+    },
+    {
+      "hs2": "25",
+      "label": "HS 25 Salt, stone, cement, phosphates",
+      "lead_hs4": "2523",
+      "lead_name": "cement",
+      "lead_share_of_chapter_pct": 46.6,
+      "chapter_share_pct": 6.0
+    },
+    {
+      "hs2": "03",
+      "label": "HS 03 Fish and seafood",
+      "lead_hs4": "0303",
+      "lead_name": "frozen fish",
+      "lead_share_of_chapter_pct": 55.9,
+      "chapter_share_pct": 8.6
+    },
+    {
+      "hs2": "16",
+      "label": "HS 16 Prepared meat and fish",
+      "lead_hs4": "1604",
+      "lead_name": "prepared or preserved fish",
+      "lead_share_of_chapter_pct": 63.6,
+      "chapter_share_pct": 2.7
+    },
+    {
+      "hs2": "28",
+      "label": "HS 28 Inorganic chemicals (phosphoric acid)",
+      "lead_hs4": "2809",
+      "lead_name": "phosphoric acid",
+      "lead_share_of_chapter_pct": 98.7,
+      "chapter_share_pct": 8.4
+    },
+    {
+      "hs2": "27",
+      "label": "HS 27 Mineral fuels and oils",
+      "lead_hs4": "2710",
+      "lead_name": "refined petroleum products",
+      "lead_share_of_chapter_pct": 96.9,
+      "chapter_share_pct": 18.7
+    },
+    {
+      "hs2": "71",
+      "label": "HS 71 Gold, precious stones",
+      "lead_hs4": "7108",
+      "lead_name": "gold, unwrought or semi-manufactured",
+      "lead_share_of_chapter_pct": 99.7,
+      "chapter_share_pct": 17.9
+    },
+    {
+      "hs2": "12",
+      "label": "HS 12 Oil seeds (groundnuts)",
+      "lead_hs4": "1202",
+      "lead_name": "groundnuts (peanuts)",
+      "lead_share_of_chapter_pct": 92.9,
+      "chapter_share_pct": 3.0
+    },
+    {
+      "hs2": "26",
+      "label": "HS 26 Ores, slag and ash",
+      "lead_hs4": "2614",
+      "lead_name": "titanium ores (ilmenite)",
+      "lead_share_of_chapter_pct": 60.8,
+      "chapter_share_pct": 4.8
+    }
+  ],
+  "peers_latest_complete": {
+    "SEN": {
+      "name": "Senegal",
+      "chapters_above_1": 27,
+      "manufacturing_rca": 0.23,
+      "fish_rca": 14.92,
+      "fuels_mining_rca": 2.32,
+      "agri_rca": 2.17,
+      "chem_rca": 1.11
+    },
+    "CIV": {
+      "name": "Côte d'Ivoire",
+      "chapters_above_1": 17,
+      "manufacturing_rca": 0.33,
+      "fish_rca": 0.11,
+      "fuels_mining_rca": 1.75,
+      "agri_rca": 4.84,
+      "chem_rca": 0.2
+    },
+    "GHA": {
+      "name": "Ghana",
+      "chapters_above_1": 11,
+      "manufacturing_rca": 0.0973,
+      "fish_rca": 0.56,
+      "fuels_mining_rca": 3.89,
+      "agri_rca": 1.54,
+      "chem_rca": 0.085
+    },
+    "MLI": {
+      "name": "Mali",
+      "chapters_above_1": 9,
+      "manufacturing_rca": 0.12,
+      "fish_rca": 0.00901,
+      "fuels_mining_rca": 4.31,
+      "agri_rca": 0.42,
+      "chem_rca": 0.0827
+    }
+  },
+  "sen_labour_intensive_rca": {
+    "61": 0.0581,
+    "62": 0.0594,
+    "64": 0.19
+  },
+  "sen_labour_intensive_share_pct": 0.3,
+  "ssa_in_baci": 48,
+  "n_economies_latest": 212
+}

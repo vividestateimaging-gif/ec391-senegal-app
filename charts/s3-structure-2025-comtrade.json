@@ -1,0 +1,102 @@
+{
+ "id": "s3-structure-2025-comtrade",
+ "title": "Export shares by broad group: BACI 2024 vs Senegal's own Comtrade report, 2024 and 2025",
+ "type": "bar",
+ "x_label": "Broad product group",
+ "y_label": "Share of goods exports, %",
+ "units": "percent of goods exports",
+ "data": {
+  "series": [
+   {
+    "name": "BACI 2024 (partner-reconciled)",
+    "iso3": "SEN",
+    "x": [
+     "Agriculture and food",
+     "Fish",
+     "Fuels and mining",
+     "Chemicals",
+     "Manufacturing",
+     "Other"
+    ],
+    "y": [
+     17.92,
+     6.18,
+     53.59,
+     9.37,
+     12.91,
+     0.03
+    ]
+   },
+   {
+    "name": "Comtrade 2024 (Senegal's own report)",
+    "iso3": "SEN",
+    "x": [
+     "Agriculture and food",
+     "Fish",
+     "Fuels and mining",
+     "Chemicals",
+     "Manufacturing",
+     "Other"
+    ],
+    "y": [
+     14.83,
+     6.9055,
+     57.3666,
+     9.6709,
+     11.2155,
+     0.0115
+    ]
+   },
+   {
+    "name": "Comtrade 2025 (Senegal's own report)",
+    "iso3": "SEN",
+    "x": [
+     "Agriculture and food",
+     "Fish",
+     "Fuels and mining",
+     "Chemicals",
+     "Manufacturing",
+     "Other"
+    ],
+    "y": [
+     9.8408,
+     5.3633,
+     66.1258,
+     7.2564,
+     11.3818,
+     0.0318
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB",
+   "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UN Comtrade public preview, Senegal as reporter (HS2 chapters 2024)",
+   "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UN Comtrade public preview, Senegal as reporter (HS2 chapters 2025)",
+   "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WITS product metadata, HS sector groups (basis of config/product_groups.csv)",
+   "url": "https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSector.xlsx",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "The Comtrade series is Senegal's own customs report (HS 2022 chapters, exports FOB, keyless public preview). The BACI series is CEPII's reconciliation of both partners' reports (HS 2002). HS2 chapter totals compare across the two classifications, some HS6 codes do not. Senegal's report includes bunker fuel sold to foreign ships and planes, which BACI cannot include. Total exports reported for 2025: 10.0 billion USD.",
+ "takeaway": "In Senegal's own 2025 report, Fuels and mining reached 66.1% of goods exports, up from 57.4% in 2024 on the same source. Chemicals were 7.3% and Fish 5.4%. For 2024, the year both sources cover, the largest gap between them is 3.8 points of share, in Fuels and mining.",
+ "rubric_rows": [
+  "3.3",
+  "3.6"
+ ],
+ "script": "analysis/s3/structure.py",
+ "section": "3"
+}

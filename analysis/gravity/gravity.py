@@ -1,0 +1,777 @@
+#!/usr/bin/env python3
+"""T2.4 Gravity regression: do Senegal's exports follow gravity?
+
+Builds a partner-by-year panel of Senegal's goods exports (CEPII BACI HS02 V202601,
+2003 to 2024, mirror-reconciled FOB values in current US dollars), partner GDP
+(World Bank WDI, current US$), the great-circle distance between Dakar and each
+partner's capital (World Bank coordinates, the fallback under DECISIONS.md G1.8) and
+dummies for a shared land border, France as the former colonial power, ECOWAS
+membership and WAEMU membership (which is also the CFA franc common currency).
+
+Follows Ramondo's Problem Set 1 Q2 template: OLS of log exports on log partner GDP,
+log distance and the dummies, pooled 2003 to 2024 with year effects. Importer fixed
+effects are NOT used because, with Senegal as the only exporter, they would absorb
+distance and every other partner-level variable. PPML (Poisson pseudo maximum
+likelihood) is the robustness check because it keeps partner-years with zero exports.
+
+Inputs (data/clean/ and config/ only, plus the documented mapping in this folder):
+  data/clean/trade_sen_partner_year.csv, trade_bilateral_totals.parquet, macro_gdp.csv,
+  regions.csv, trade_partner_capitals.csv, policy_agreements_dyads_sen.csv,
+  config/peers.json, analysis/gravity/dummies.json, data/MANIFEST.csv (retrieved dates).
+Outputs:
+  charts/gravity-*.json, analysis/gravity/results.json, analysis/gravity/results.md,
+  analysis/gravity/gravity_panel.csv.
+Run from the repo root:  .venv/bin/python analysis/gravity/gravity.py
+"""
+from __future__ import annotations
+
+import json
+import math
+import pathlib
+import sys
+
+import numpy as np
+import pandas as pd
+import statsmodels.api as sm
+import statsmodels.formula.api as smf
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+CLEAN = ROOT / "data" / "clean"
+CONFIG = ROOT / "config"
+CHARTS = ROOT / "charts"
+HERE = pathlib.Path(__file__).resolve().parent
+SCRIPT = "analysis/gravity/gravity.py"
+
+Y0, Y1 = 2003, 2024          # BACI years for Senegal (DECISIONS.md G1.5)
+LATEST = Y1                  # cross-section shown in the scatters
+WINDOW = list(range(Y1 - 4, Y1 + 1))  # five-year window for the partner residual chart
+EARTH_RADIUS_KM = 6371.0088  # IUGG mean Earth radius
+FOCUS = "SEN"
+PENDING = ["G1.8"]           # distances rest on the World Bank capital fallback
+RUBRIC = ["3.7", "X1"]
+N_RESID_PARTNERS = 20
+
+# --------------------------------------------------------------------------- sources
+MANIFEST = pd.read_csv(ROOT / "data" / "MANIFEST.csv", dtype=str)
+
+
+def retrieved_date(url: str) -> str:
+    hits = MANIFEST.loc[MANIFEST["url"] == url, "retrieved"].dropna()
+    if hits.empty:
+        sys.exit(f"URL not in data/MANIFEST.csv, cannot cite it: {url}")
+    return sorted(hits)[-1]
+
+
+def source(name: str, url: str) -> dict:
+    return {"name": name, "url": url, "retrieved": retrieved_date(url)}
+
+
+D = json.loads((HERE / "dummies.json").read_text(encoding="utf-8"))
+PEERS_CFG = json.loads((CONFIG / "peers.json").read_text(encoding="utf-8"))
+
+SRC_BACI = source("CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$",
+                  "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip")
+SRC_GDP = source("World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$)",
+                 "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2")
+SRC_CAP = source("World Bank API country list (capital city, latitude, longitude), used for great-circle distances",
+                 "https://api.worldbank.org/v2/country?format=json&per_page=400")
+SRC_DUMMY = [source(s["name"], s["url"]) for block in ("border", "colony_france", "blocs") for s in D[block]["sources"]]
+SOURCES_ALL = [SRC_BACI, SRC_GDP, SRC_CAP] + SRC_DUMMY
+SOURCES_CORE = [SRC_BACI, SRC_GDP, SRC_CAP]
+
+BENCH = D["class_benchmarks"]
+BENCH_EST = {e["year"]: e for e in BENCH["ramondo_slide8"]["estimates"]}
+B_2000 = BENCH_EST[2000]["distance_elasticity"]
+B_2024 = BENCH_EST[2024]["distance_elasticity"]
+B_FEYRER = BENCH["feyrer_slide27"]["distance_elasticity"]
+BENCH_TEXT = ("Class benchmarks: Ramondo's gravity deck (EC391, Oct 27 2026), slide 8, OLS on a world sample "
+              f"with CEPII and UN Comtrade data, distance elasticity {B_2000:.2f} in 2000 and {B_2024:.2f} in 2024. "
+              f"Slide 27, Feyrer's Suez Canal study, sea-distance elasticity {B_FEYRER:.2f}.")
+
+# --------------------------------------------------------------------------- data
+caps = pd.read_csv(CLEAN / "trade_partner_capitals.csv", keep_default_na=False, dtype=str)
+caps = caps[(caps["latitude"] != "") & (caps["longitude"] != "")].copy()
+caps["lat"] = caps["latitude"].astype(float)
+caps["lon"] = caps["longitude"].astype(float)
+# BACI keeps historical codes (Belgium-Luxembourg to 1998, Fed. Rep. of Germany to 1990, Sudan to 2011) that share an
+# ISO3 and a capital with the current country. Keep one row per ISO3 so the join cannot duplicate a partner's rows.
+# (The first run of this script did duplicate Belgium, Germany and Sudan. Logged in reviews/ai-checks/T2.4.md.)
+caps = caps.sort_values(["iso3", "is_sen_partner", "last_year"], ascending=[True, False, False])
+COORDS = caps.drop_duplicates("iso3").set_index("iso3")[["lat", "lon", "capital", "baci_name", "coord_check"]]
+
+regions = pd.read_csv(CLEAN / "regions.csv", keep_default_na=False, dtype=str)
+regions = regions[regions["is_aggregate"] == "0"]
+SSA = set(regions.loc[regions["region_code"] == "SSF", "iso3"])
+REGION_OF = regions.set_index("iso3")["region_code"].to_dict()
+
+gdp = pd.read_csv(CLEAN / "macro_gdp.csv")
+gdp = gdp[(gdp["indicator_code"] == "NY.GDP.MKTP.CD") & gdp["year"].between(Y0, Y1)].dropna(subset=["value"])
+GDP = gdp.rename(columns={"value": "gdp_usd"})[["iso3", "year", "gdp_usd"]]
+
+bil = pd.read_parquet(CLEAN / "trade_bilateral_totals.parquet",
+                      columns=["year", "exporter_iso3", "importer_iso3", "importer_name", "value_kusd"])
+bil = bil[bil["year"].between(Y0, Y1)].copy()
+# Every country that appears as an importer in BACI in a given year is a potential partner that year.
+UNIVERSE = (bil[["year", "importer_iso3", "importer_name"]]
+            .drop_duplicates(["year", "importer_iso3"])
+            .rename(columns={"importer_iso3": "partner_iso3", "importer_name": "partner_name"}))
+
+sx = pd.read_csv(CLEAN / "trade_sen_partner_year.csv")
+sx = sx[sx["year"].between(Y0, Y1) & (sx["exports_kusd"] > 0)][["year", "partner_iso3", "exports_kusd"]]
+# Cross-check: the two BACI-derived files must agree on Senegal's exports.
+chk = sx.merge(bil[bil["exporter_iso3"] == FOCUS], left_on=["year", "partner_iso3"],
+               right_on=["year", "importer_iso3"], how="outer", indicator=True)
+assert (chk["_merge"] == "both").all(), "trade_sen_partner_year.csv and trade_bilateral_totals.parquet disagree"
+assert (chk["exports_kusd"] - chk["value_kusd"]).abs().max() < 1e-6
+
+# Main product each partner buys, to label outliers: the HS2 chapter with the largest export share, named by the
+# site's product sub-group (config/product_groups.csv). Same BACI source, Senegal's exports at HS6.
+hs6 = pd.read_parquet(CLEAN / "trade_sen_hs6.parquet", columns=["year", "flow", "partner_iso3", "hs2", "value_kusd"])
+hs6 = hs6[(hs6["flow"] == "export") & hs6["year"].between(Y0, Y1)]
+HS2_BY_PARTNER_YEAR = hs6.groupby(["year", "partner_iso3", "hs2"], as_index=False)["value_kusd"].sum()
+SUBGROUP = pd.read_csv(CONFIG / "product_groups.csv", dtype=str).set_index("hs2")["sub_group"].to_dict()
+_tot = HS2_BY_PARTNER_YEAR.groupby(["year", "partner_iso3"])["value_kusd"].sum().reset_index()
+_chk = sx.merge(_tot, on=["year", "partner_iso3"], how="left")
+assert ((_chk["exports_kusd"] - _chk["value_kusd"]).abs() < 1e-3).all(), "HS6 file does not add up to partner totals"
+
+
+def main_product(partner: str, years) -> tuple[str, float]:
+    """(label, share in percent) of the partner's largest HS2 chapter in Senegal's exports over the years given."""
+    s = HS2_BY_PARTNER_YEAR[(HS2_BY_PARTNER_YEAR["partner_iso3"] == partner) & HS2_BY_PARTNER_YEAR["year"].isin(years)]
+    tot = s["value_kusd"].sum()
+    if tot <= 0:
+        return "", float("nan")
+    top = s.groupby("hs2")["value_kusd"].sum().sort_values(ascending=False)
+    return f"HS {top.index[0]}, {SUBGROUP.get(top.index[0], '')}", float(100 * top.iloc[0] / tot)
+
+
+# --------------------------------------------------------------------------- bloc membership (ECOWAS fix)
+WAEMU_ALL = set(PEERS_CFG["bloc_facts"]["WAEMU"]["members"])
+ECOWAS_NOW = set(PEERS_CFG["bloc_facts"]["ECOWAS"]["members"])
+ECOWAS_EXITS = {iso: c["ecowas_exit"] for iso, c in PEERS_CFG["countries"].items() if c.get("ecowas_exit")}
+for iso, date in ECOWAS_EXITS.items():
+    assert int(date[:4]) > Y1, f"{iso} left ECOWAS inside the sample years, the dummy must vary by year"
+ECOWAS_ALL = ECOWAS_NOW | set(ECOWAS_EXITS)  # membership during 2003 to 2024
+WAEMU = WAEMU_ALL - {FOCUS}
+ECOWAS = ECOWAS_ALL - {FOCUS}
+BORDER = set(D["border"]["partners"])
+COLONY = set(D["colony_france"]["partners"])
+
+dy = pd.read_csv(CLEAN / "policy_agreements_dyads_sen.csv", dtype=str)
+desta_waemu = set(dy.loc[dy["base_treaty"] == "688", "partner_iso3"])
+desta_ecowas = set(dy.loc[dy["base_treaty"] == "367", "partner_iso3"])
+BLOC_CHECK = {
+    "waemu_used": sorted(WAEMU),
+    "ecowas_used": sorted(ECOWAS),
+    "waemu_in_desta_not_used": sorted(desta_waemu - WAEMU),
+    "waemu_used_not_in_desta": sorted(WAEMU - desta_waemu),
+    "ecowas_in_desta_not_used": sorted(desta_ecowas - ECOWAS),
+    "ecowas_used_not_in_desta": sorted(ECOWAS - desta_ecowas),
+    "ecowas_exits_after_sample": ECOWAS_EXITS,
+}
+
+
+# --------------------------------------------------------------------------- panel
+def haversine_km(lat1, lon1, lat2, lon2):
+    lat1, lon1, lat2, lon2 = map(np.radians, (lat1, lon1, lat2, lon2))
+    dlat = lat2 - lat1
+    dlon = lon2 - lon1
+    a = np.sin(dlat / 2) ** 2 + np.cos(lat1) * np.cos(lat2) * np.sin(dlon / 2) ** 2
+    return 2 * EARTH_RADIUS_KM * np.arcsin(np.sqrt(a))
+
+
+def build_panel(exporter: str) -> tuple[pd.DataFrame, dict]:
+    """Partner x year grid for one exporter, exports filled with zero where BACI has no flow."""
+    uni = UNIVERSE[UNIVERSE["partner_iso3"] != exporter]
+    x = (bil[bil["exporter_iso3"] == exporter][["year", "importer_iso3", "value_kusd"]]
+         .rename(columns={"importer_iso3": "partner_iso3", "value_kusd": "exports_kusd"}))
+    p = uni.merge(x, on=["year", "partner_iso3"], how="left")
+    p["exports_kusd"] = p["exports_kusd"].fillna(0.0)
+    p = p.merge(GDP, left_on=["partner_iso3", "year"], right_on=["iso3", "year"], how="left").drop(columns="iso3")
+    p = p.join(COORDS[["lat", "lon"]], on="partner_iso3")
+    total_x = p["exports_kusd"].sum()
+    drop_gdp = p["gdp_usd"].isna()
+    drop_xy = p["lat"].isna()
+    meta = {
+        "exporter": exporter,
+        "grid_partner_years": int(len(p)),
+        "dropped_no_gdp_partner_years": int(drop_gdp.sum()),
+        "dropped_no_gdp_export_share_pct": float(100 * p.loc[drop_gdp, "exports_kusd"].sum() / total_x),
+        "dropped_no_coords_partner_years": int(drop_xy.sum()),
+        "dropped_no_coords_export_share_pct": float(100 * p.loc[drop_xy, "exports_kusd"].sum() / total_x),
+        "dropped_partners_no_coords": sorted(p.loc[drop_xy, "partner_iso3"].unique()),
+        "dropped_partners_no_gdp": sorted(p.loc[drop_gdp, "partner_iso3"].unique()),
+    }
+    p = p.dropna(subset=["gdp_usd", "lat", "lon"]).copy()
+    assert not p.duplicated(["year", "partner_iso3"]).any(), f"duplicate partner-years in the {exporter} panel"
+    meta["dropped_export_share_pct"] = float(100 * (1 - p["exports_kusd"].sum() / total_x))
+    olat, olon = COORDS.loc[exporter, ["lat", "lon"]]
+    p["dist_km"] = haversine_km(olat, olon, p["lat"].values, p["lon"].values)
+    p["ln_gdp"] = np.log(p["gdp_usd"])
+    p["ln_dist"] = np.log(p["dist_km"])
+    p["x_musd"] = p["exports_kusd"] / 1000.0           # US$ million, for PPML and charts
+    p["positive"] = (p["exports_kusd"] > 0).astype(int)
+    meta.update({
+        "partner_years": int(len(p)),
+        "partners": int(p["partner_iso3"].nunique()),
+        "years": f"{int(p['year'].min())}-{int(p['year'].max())}",
+        "zero_partner_years": int((p["positive"] == 0).sum()),
+        "zero_share_pct": float(100 * (p["positive"] == 0).mean()),
+    })
+    return p, meta
+
+
+panel, META = build_panel(FOCUS)
+panel["border"] = panel["partner_iso3"].isin(BORDER).astype(int)
+panel["colony_fra"] = panel["partner_iso3"].isin(COLONY).astype(int)
+panel["ecowas"] = panel["partner_iso3"].isin(ECOWAS).astype(int)
+panel["waemu"] = panel["partner_iso3"].isin(WAEMU).astype(int)
+panel["ssa"] = panel["partner_iso3"].isin(SSA).astype(int)
+panel["region_code"] = panel["partner_iso3"].map(REGION_OF).fillna("")
+for name, members in (("border", BORDER), ("colony_fra", COLONY), ("ecowas", ECOWAS), ("waemu", WAEMU)):
+    missing = sorted(members - set(panel["partner_iso3"]))
+    assert not missing, f"{name} partners missing from the panel: {missing}"
+assert (panel.loc[panel["waemu"] == 1, "ecowas"] == 1).all(), "every WAEMU partner must also be ECOWAS"
+
+pos = panel[panel["positive"] == 1].copy()
+pos["ln_x"] = np.log(pos["exports_kusd"] * 1000.0)   # log of exports in US dollars
+
+# --------------------------------------------------------------------------- models
+F_CORE = "ln_gdp + ln_dist"
+F_FULL = "ln_gdp + ln_dist + border + colony_fra + ecowas + waemu"
+VARS = [
+    ("ln_gdp", "log partner GDP (current US$)"),
+    ("ln_dist", "log distance, Dakar to partner capital (km)"),
+    ("border", f"Shares a land border with Senegal ({len(BORDER)} partners)"),
+    ("colony_fra", f"France, former colonial power ({len(COLONY)} partner)"),
+    ("ecowas", f"ECOWAS member ({len(ECOWAS)} partners in {Y0}-{Y1}, the 15 members minus Senegal)"),
+    ("waemu", f"WAEMU member, also CFA franc common currency ({len(WAEMU)} partners)"),
+]
+
+
+def groups_of(df: pd.DataFrame) -> np.ndarray:
+    return pd.factorize(df["partner_iso3"])[0]
+
+
+def fit_ols(df, rhs, year_fe=True, cov="cluster"):
+    f = f"ln_x ~ {rhs}" + (" + C(year)" if year_fe else "")
+    model = smf.ols(f, df)
+    if cov == "cluster":
+        return model.fit(cov_type="cluster", cov_kwds={"groups": groups_of(df)})
+    return model.fit(cov_type="HC1")
+
+
+def fit_ppml(df, rhs, cov="cluster"):
+    f = f"x_musd ~ {rhs} + C(year)"
+    model = smf.glm(f, df, family=sm.families.Poisson())
+    if cov == "cluster":
+        return model.fit(cov_type="cluster", cov_kwds={"groups": groups_of(df)})
+    return model.fit(cov_type="HC1")
+
+
+def stars(p: float) -> str:
+    return "***" if p < 0.01 else "**" if p < 0.05 else "*" if p < 0.1 else ""
+
+
+def coef_table(res, res_hc1) -> dict:
+    out = {}
+    for k, _ in VARS:
+        if k not in res.params.index:
+            continue
+        b, se, p, se_type = float(res.params[k]), float(res.bse[k]), float(res.pvalues[k]), "clustered by partner"
+        if k == "colony_fra":  # one partner = one cluster, the clustered SE is degenerate
+            se, p, se_type = float(res_hc1.bse[k]), float(res_hc1.pvalues[k]), "HC1 robust (single-partner dummy)"
+        out[k] = {"coef": b, "se": se, "p": p, "ci_low": b - 1.96 * se, "ci_high": b + 1.96 * se, "se_type": se_type}
+    return out
+
+
+ols_core = fit_ols(pos, F_CORE)
+ols_core_hc1 = fit_ols(pos, F_CORE, cov="HC1")
+ols_full = fit_ols(pos, F_FULL)
+ols_full_hc1 = fit_ols(pos, F_FULL, cov="HC1")
+ppml_full = fit_ppml(panel, F_FULL)
+ppml_full_hc1 = fit_ppml(panel, F_FULL, cov="HC1")
+ppml_core = fit_ppml(panel, F_CORE)
+ppml_core_hc1 = fit_ppml(panel, F_CORE, cov="HC1")
+assert len(ols_full.fittedvalues) == len(pos) and len(ppml_full.fittedvalues) == len(panel)
+
+pos["pred_core"] = ols_core.fittedvalues
+pos["pred_full"] = ols_full.fittedvalues
+pos["resid_core"] = pos["ln_x"] - pos["pred_core"]
+pos["resid_full"] = pos["ln_x"] - pos["pred_full"]
+panel["ppml_fit_musd"] = ppml_full.fittedvalues
+
+
+def ppml_r2(res, y) -> float:
+    return float(np.corrcoef(res.fittedvalues, y)[0, 1] ** 2)
+
+
+MODELS = {
+    "ols_core": {"label": "OLS, size and distance only", "estimator": "OLS on log exports, positive flows", "rhs": F_CORE,
+                 "coef": coef_table(ols_core, ols_core_hc1), "nobs": int(ols_core.nobs), "r2": float(ols_core.rsquared),
+                 "partners": int(pos["partner_iso3"].nunique())},
+    "ols_full": {"label": "OLS, full (her template)", "estimator": "OLS on log exports, positive flows", "rhs": F_FULL,
+                 "coef": coef_table(ols_full, ols_full_hc1), "nobs": int(ols_full.nobs), "r2": float(ols_full.rsquared),
+                 "partners": int(pos["partner_iso3"].nunique())},
+    "ppml_core": {"label": "PPML, size and distance only", "estimator": "Poisson pseudo-ML on exports in levels, zeros kept", "rhs": F_CORE,
+                  "coef": coef_table(ppml_core, ppml_core_hc1), "nobs": int(ppml_core.nobs), "r2": ppml_r2(ppml_core, panel["x_musd"]),
+                  "partners": int(panel["partner_iso3"].nunique())},
+    "ppml_full": {"label": "PPML, full (keeps zeros)", "estimator": "Poisson pseudo-ML on exports in levels, zeros kept", "rhs": F_FULL,
+                  "coef": coef_table(ppml_full, ppml_full_hc1), "nobs": int(ppml_full.nobs), "r2": ppml_r2(ppml_full, panel["x_musd"]),
+                  "partners": int(panel["partner_iso3"].nunique())},
+}
+
+# Year-by-year cross sections (HC1 SEs, no clustering needed within a year)
+YEARLY = []
+for y in range(Y0, Y1 + 1):
+    d = pos[pos["year"] == y]
+    rc = fit_ols(d, F_CORE, year_fe=False, cov="HC1")
+    rf = fit_ols(d, F_FULL, year_fe=False, cov="HC1")
+    YEARLY.append({
+        "year": y, "n": int(rc.nobs),
+        "core_dist": float(rc.params["ln_dist"]), "core_dist_se": float(rc.bse["ln_dist"]),
+        "core_gdp": float(rc.params["ln_gdp"]), "core_r2": float(rc.rsquared),
+        "full_dist": float(rf.params["ln_dist"]), "full_dist_se": float(rf.bse["ln_dist"]),
+        "full_gdp": float(rf.params["ln_gdp"]), "full_r2": float(rf.rsquared),
+    })
+YEARLY_DF = pd.DataFrame(YEARLY)
+
+# Peers: the same core specification (comparable to the class slide) with each peer as exporter
+PEER_LIST = [FOCUS] + list(PEERS_CFG["default_peers"])
+PEERS = []
+for e in PEER_LIST:
+    pe, me = build_panel(e)
+    pe = pe[pe["positive"] == 1].copy()
+    pe["ln_x"] = np.log(pe["exports_kusd"] * 1000.0)
+    r = fit_ols(pe, F_CORE)
+    PEERS.append({
+        "iso3": e, "name": "Senegal" if e == FOCUS else PEERS_CFG["countries"][e]["name"],
+        "dist": float(r.params["ln_dist"]), "dist_se": float(r.bse["ln_dist"]),
+        "gdp": float(r.params["ln_gdp"]), "gdp_se": float(r.bse["ln_gdp"]),
+        "n": int(r.nobs), "r2": float(r.rsquared), "partners": int(pe["partner_iso3"].nunique()),
+        "capital_point": str(COORDS.loc[e, "capital"]), "coord_check": str(COORDS.loc[e, "coord_check"]),
+    })
+
+
+# --------------------------------------------------------------------------- plain English
+def pct10(b: float) -> float:
+    """Percent change in exports for a 10 percent higher regressor (log-log elasticity)."""
+    return (1.1 ** b - 1) * 100
+
+
+def pct_double(b: float) -> float:
+    return (2 ** b - 1) * 100
+
+
+def ratio(b: float) -> float:
+    return math.exp(b)
+
+
+def sig_phrase(p: float) -> str:
+    if p < 0.01:
+        return "statistically clear (p below 0.01)"
+    if p < 0.05:
+        return "statistically clear (p below 0.05)"
+    if p < 0.1:
+        return f"borderline (p = {p:.2f})"
+    return f"not distinguishable from zero (p = {p:.2f})"
+
+
+def times_phrase(b: float) -> str:
+    r = ratio(b)
+    if r >= 1:
+        return f"about {r:.1f} times"
+    return f"about {(1 - r) * 100:.0f}% less than"
+
+
+def plain(var: str, c: dict, coefs: dict) -> str:
+    b, p = c["coef"], c["p"]
+    if var == "ln_gdp":
+        size = "almost one for one" if 0.8 <= b <= 1.2 else ("less than one for one" if b < 0.8 else "more than one for one")
+        return (f"A partner with 10% more GDP buys about {pct10(b):.1f}% more from Senegal (elasticity {b:.2f}). "
+                f"Exports scale {size} with partner size. Effect is {sig_phrase(p)}.")
+    if var == "ln_dist":
+        return (f"A partner 10% farther from Dakar buys about {abs(pct10(b)):.1f}% less (elasticity {b:.2f}). "
+                f"Doubling the distance cuts exports by about {abs(pct_double(b)):.0f}%. Effect is {sig_phrase(p)}.")
+    if var == "border":
+        return (f"A land neighbour buys {times_phrase(b)} what its GDP, distance and bloc membership predict "
+                f"(exp({b:.2f}) = {ratio(b):.2f}). Effect is {sig_phrase(p)}, with only five neighbours behind it.")
+    if var == "colony_fra":
+        return (f"France buys {times_phrase(b)} what its size and distance predict (exp({b:.2f}) = {ratio(b):.2f}). "
+                f"One partner carries this estimate, so it is really a France effect. Effect is {sig_phrase(p)}.")
+    if var == "ecowas":
+        return (f"An ECOWAS partner buys {times_phrase(b)} what its size and distance predict "
+                f"(exp({b:.2f}) = {ratio(b):.2f}). Effect is {sig_phrase(p)}.")
+    if var == "waemu":
+        both = coefs["ecowas"]["coef"] + b
+        return (f"A WAEMU partner, which also uses the CFA franc, buys {times_phrase(b)} more on top of the ECOWAS effect "
+                f"(exp({b:.2f}) = {ratio(b):.2f}). ECOWAS plus WAEMU together: {ratio(both):.1f} times. "
+                f"The extra WAEMU effect is {sig_phrase(p)}. Common currency and WAEMU membership are the same "
+                f"partners, so this one number carries both.")
+    return ""
+
+
+for m in MODELS.values():
+    for var, c in m["coef"].items():
+        c["plain_english"] = plain(var, c, m["coef"])
+
+
+def benchmark_phrase(b: float) -> str:
+    lo, hi = min(B_2000, B_2024), max(B_2000, B_2024)
+    if b < lo:
+        where = "steeper than both of Ramondo's world-sample estimates"
+    elif b > hi:
+        where = "flatter than both of Ramondo's world-sample estimates"
+    else:
+        where = "between Ramondo's two world-sample estimates"
+    return (f"{where} ({B_2000:.2f} for 2000 and {B_2024:.2f} for 2024, class slide 8) and about "
+            f"{b / B_FEYRER:.1f} times Feyrer's Suez sea-distance estimate of {B_FEYRER:.2f} (slide 27)")
+
+
+# --------------------------------------------------------------------------- helpers for charts
+def rnd(x, nd=3):
+    if x is None:
+        return None
+    x = float(x)
+    return round(x, nd) if np.isfinite(x) else None
+
+
+def fmt_coef(c: dict) -> str:
+    return f"{c['coef']:.2f} ({c['se']:.2f}){stars(c['p'])}"
+
+
+def write_chart(cid: str, **fields) -> None:
+    chart = {"id": cid, "section": "gravity"}
+    chart.update(fields)
+    chart.setdefault("rubric_rows", RUBRIC)
+    chart["script"] = SCRIPT
+    chart["pending_clearance"] = PENDING
+    for key in ("note", "takeaway", "title", "subtitle"):
+        if key in chart:
+            assert ";" not in chart[key] and "—" not in chart[key], f"{cid}: no semicolons or em dashes in {key}"
+    (CHARTS / f"{cid}.json").write_text(json.dumps(chart, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print("wrote", f"charts/{cid}.json")
+
+
+CHARTS.mkdir(exist_ok=True)
+full = MODELS["ols_full"]["coef"]
+core = MODELS["ols_core"]["coef"]
+pp = MODELS["ppml_full"]["coef"]
+ppc = MODELS["ppml_core"]["coef"]
+n_pos, n_all = MODELS["ols_full"]["nobs"], MODELS["ppml_full"]["nobs"]
+
+DATA_NOTE = (
+    f"Sample: Senegal's goods exports to every country that appears as an importer in BACI, {Y0} to {Y1} "
+    f"({META['partners']} partners, {META['partner_years']} partner-years, of which {META['zero_partner_years']} or "
+    f"{META['zero_share_pct']:.0f}% record zero exports). OLS uses the {n_pos} positive flows, PPML uses all {n_all}. "
+    f"Partners without World Bank coordinates or WDI GDP are dropped ({META['dropped_export_share_pct']:.2f}% of Senegal's "
+    f"exports). Distance is the great-circle distance between Dakar and the partner capital from World Bank coordinates, "
+    f"the fallback under decision G1.8 while the CEPII Gravity dataset waits for clearance. Known coordinate issues: "
+    f"Mali's World Bank point sits 115 km from Bamako, and Cote d'Ivoire's point is labelled Yamoussoukro but sits at Abidjan. "
+    f"BACI values are mirror-reconciled from both partners' customs reports. For Senegal's exports they run close to WDI "
+    f"(median gap plus 6%), unlike imports, which are 31% to 56% above WDI and are not used here. 2003 is the first complete "
+    f"BACI year for Senegal. 2024 is the least complete BACI year and the first year of crude oil exports."
+)
+DUMMY_NOTE = (
+    "Dummies: land border (Mauritania, Mali, Guinea, Guinea-Bissau, The Gambia, from the World Bank country overview and "
+    "WTO TPR 2003), France as former colonial power (World Bank CPF FY20-24 and IEG 2006), ECOWAS and WAEMU membership "
+    "from the WTO RTA database and BCEAO via config/peers.json, cross-checked with DESTA v2.3. ECOWAS membership is as it "
+    "stood in 2003 to 2024: Burkina Faso, Mali and Niger left only on 29 Jan 2025, Guinea is a member although DESTA omits "
+    "it, and Mauritania withdrew in 2000. Every WAEMU partner uses the CFA franc and no other partner does, so WAEMU "
+    "membership and common currency are one dummy. A French-language dummy is not coded because no approved file carries "
+    "official languages. It waits for CEPII Gravity (G1.8). Senegal's own GDP is absorbed by the year effects."
+)
+SE_NOTE = ("Standard errors in parentheses are clustered by partner (each partner appears up to 22 times). France is a "
+           "single partner, so its row uses heteroskedasticity-robust (HC1) standard errors instead. "
+           "*** p below 0.01, ** p below 0.05, * p below 0.1.")
+
+# ---- Chart 1: coefficient table
+rows = []
+for var, label in VARS:
+    rows.append([label,
+                 fmt_coef(core[var]) if var in core else "",
+                 fmt_coef(full[var]),
+                 fmt_coef(pp[var]),
+                 full[var]["plain_english"]])
+rows += [
+    ["Year effects", "yes", "yes", "yes", f"One dummy per year, {Y0} to {Y1}. They absorb Senegal's own GDP and world shocks."],
+    ["Observations (partner-years)", str(MODELS["ols_core"]["nobs"]), str(MODELS["ols_full"]["nobs"]), str(MODELS["ppml_full"]["nobs"]),
+     f"OLS drops the {META['zero_partner_years']} partner-years with zero exports because log(0) is undefined. PPML keeps them."],
+    ["Partners", str(MODELS["ols_core"]["partners"]), str(MODELS["ols_full"]["partners"]), str(MODELS["ppml_full"]["partners"]), ""],
+    ["R squared (PPML: squared correlation of fitted and actual exports)", f"{MODELS['ols_core']['r2']:.2f}", f"{MODELS['ols_full']['r2']:.2f}",
+     f"{MODELS['ppml_full']['r2']:.2f}", f"Ramondo's world-sample OLS fits were {BENCH_EST[2000]['r2']:.2f} (2000) and {BENCH_EST[2024]['r2']:.2f} (2024), slide 8."],
+]
+dist_b = full["ln_dist"]["coef"]
+takeaway_table = (
+    f"Senegal's exports follow gravity: a partner with 10% more GDP buys {pct10(full['ln_gdp']['coef']):.1f}% more and a partner "
+    f"10% farther away buys {abs(pct10(dist_b)):.1f}% less (distance elasticity {dist_b:.2f} in the full OLS, "
+    f"{pp['ln_dist']['coef']:.2f} in PPML, which keeps the zero flows and weights big flows more). "
+    f"The OLS distance effect is {benchmark_phrase(dist_b)}, and sharing a border or WAEMU membership raises exports "
+    f"several times over in both estimators ({ratio(full['border']['coef']):.0f} and {ratio(full['waemu']['coef']):.0f} times in OLS, "
+    f"{ratio(pp['border']['coef']):.0f} and {ratio(pp['waemu']['coef']):.0f} times in PPML)."
+)
+write_chart(
+    "gravity-coefficients",
+    title=f"Gravity regression for Senegal's exports, {Y0}-{Y1}",
+    subtitle="Dependent variable: Senegal's goods exports to each partner. Her Problem Set 1 Q2 template, pooled with year effects",
+    type="table",
+    units="elasticities for log variables, log points for dummies",
+    data={"columns": ["Variable", "OLS, size and distance", "OLS, full (her template)", "PPML, full (keeps zeros)", "In plain English (full OLS)"],
+          "rows": rows},
+    sources=SOURCES_ALL,
+    note=f"log(exports) = a + b1 log(GDP partner) + b2 log(distance) + c1 border + c2 France + c3 ECOWAS + c4 WAEMU + year effects. "
+         f"No importer fixed effects: with one exporter they would absorb distance and every partner-level variable. {SE_NOTE} "
+         f"{DATA_NOTE} {DUMMY_NOTE} {BENCH_TEXT}",
+    takeaway=takeaway_table,
+)
+
+# ---- Chart 2: predicted vs observed (her method), latest year, pooled OLS full
+d = pos[pos["year"] == LATEST].sort_values("x_musd", ascending=False)
+pred_musd = np.exp(d["pred_full"]) / 1e6
+obs_musd = d["x_musd"]
+fit_r2_latest = float(np.corrcoef(d["pred_full"], d["ln_x"])[0, 1] ** 2)
+lo, hi = float(min(pred_musd.min(), obs_musd.min())), float(max(pred_musd.max(), obs_musd.max()))
+top3 = d.assign(ratio=np.exp(d["resid_full"])).nlargest(3, "x_musd")
+
+
+def market_phrase(r) -> str:
+    prod, share = main_product(r.partner_iso3, [LATEST])
+    return f"{r.partner_name} at {r.ratio:.1f} times its prediction ({share:.0f}% of it {prod})"
+
+
+far_above = int((d["resid_full"] > math.log(10)).sum())
+far_below = int((d["resid_full"] < -math.log(10)).sum())
+write_chart(
+    "gravity-predicted-vs-observed",
+    title=f"Predicted vs observed exports by partner, {LATEST}",
+    subtitle="Prediction from the pooled full OLS. Points on the 45-degree line are exactly as gravity predicts",
+    type="scatter",
+    x_label="Predicted exports from the gravity model, US$ million (log scale)",
+    y_label=f"Observed exports to partner, US$ million (log scale), {LATEST}",
+    x_scale="log", y_scale="log",
+    units="US$ million, current prices",
+    data={"series": [
+        {"name": f"Partners, {LATEST}", "iso3": FOCUS, "mode": "markers",
+         "x": [rnd(v, 4) for v in pred_musd], "y": [rnd(v, 4) for v in obs_musd],
+         "label": d["partner_iso3"].tolist(), "point_name": d["partner_name"].tolist(),
+         "point_region": d["region_code"].tolist()},
+        {"name": "45-degree line (observed = predicted)", "mode": "lines", "x": [rnd(lo, 4), rnd(hi, 4)], "y": [rnd(lo, 4), rnd(hi, 4)]},
+    ]},
+    sources=SOURCES_ALL,
+    note=f"Her Problem Set 1 method plots predicted against observed trade. Our prediction uses partner GDP, distance, the four "
+         f"dummies and the {LATEST} year effect from the pooled OLS (positive flows, {Y0}-{Y1}). The problem set swaps GDPs for "
+         f"exporter and importer dummies at this step, which is not possible with one exporter. Squared correlation between "
+         f"predicted and observed log exports in {LATEST}: {fit_r2_latest:.2f}. {DATA_NOTE}",
+    takeaway=(f"The gravity model explains {fit_r2_latest:.0%} of the variation in Senegal's log exports across {len(d)} partners in "
+              f"{LATEST}, with {far_above} partners more than ten times above their prediction and {far_below} more than ten times below. "
+              f"The three largest markets show how single commodities pull a few partners off the line: "
+              + ", ".join(market_phrase(r) for r in top3.itertuples()) + "."),
+)
+
+# ---- Chart 3: exports vs distance, bubbles sized by GDP, latest year
+biv = smf.ols("ln_x ~ ln_dist", d).fit(cov_type="HC1")
+gmax = d["gdp_usd"].max()
+size = 6 + 34 * np.sqrt(d["gdp_usd"] / gmax)
+series = []
+for flag, name in ((1, "Sub-Saharan Africa partners"), (0, "Other partners")):
+    s = d[d["ssa"] == flag]
+    series.append({"name": name, "iso3": FOCUS, "mode": "markers",
+                   "x": [rnd(v, 1) for v in s["dist_km"]], "y": [rnd(v, 4) for v in s["x_musd"]],
+                   "size": [rnd(v, 1) for v in size.loc[s.index]], "label": s["partner_iso3"].tolist(),
+                   "point_name": s["partner_name"].tolist(), "gdp_usd_bn": [rnd(v / 1e9, 2) for v in s["gdp_usd"]]})
+xs = np.array([d["dist_km"].min(), d["dist_km"].max()])
+ys = np.exp(biv.params["Intercept"] + biv.params["ln_dist"] * np.log(xs)) / 1e6
+series.append({"name": f"Fitted line, exports on distance only (slope {biv.params['ln_dist']:.2f})", "mode": "lines",
+               "x": [rnd(v, 1) for v in xs], "y": [rnd(v, 4) for v in ys]})
+near = d.nsmallest(5, "dist_km")
+ecow_x_share = float(100 * d.loc[d["ecowas"] == 1, "x_musd"].sum() / d["x_musd"].sum())
+ecow_gdp_share = float(100 * d.loc[d["ecowas"] == 1, "gdp_usd"].sum() / d["gdp_usd"].sum())
+write_chart(
+    "gravity-distance-scatter",
+    title=f"Senegal's exports fall with distance, {LATEST}",
+    subtitle="Each bubble is a partner. Bubble area scales with partner GDP",
+    type="scatter",
+    x_label="Great-circle distance from Dakar to partner capital, km (log scale)",
+    y_label=f"Senegal's exports to partner, US$ million (log scale), {LATEST}",
+    x_scale="log", y_scale="log",
+    units="US$ million, current prices, and km",
+    data={"series": series},
+    sources=SOURCES_CORE,
+    note=f"Bubble size is proportional to the square root of partner GDP (current US$), so bubble area scales with GDP. The fitted line "
+         f"is a simple regression of log exports on log distance for {LATEST} alone, without GDP or dummies, slope {biv.params['ln_dist']:.2f} "
+         f"(HC1 standard error {biv.bse['ln_dist']:.2f}). The full model's distance elasticity, which holds GDP and the dummies fixed, "
+         f"is {dist_b:.2f}. Sub-Saharan Africa follows the World Bank region list. {DATA_NOTE}",
+    takeaway=(f"Distance alone explains {biv.rsquared:.0%} of the spread in Senegal's {LATEST} exports across {len(d)} partners, and "
+              f"the five nearest partners ({', '.join(near['partner_name'])}) are all West African. ECOWAS partners hold "
+              f"{ecow_gdp_share:.1f}% of the GDP of Senegal's export markets but take {ecow_x_share:.0f}% of its exports, "
+              f"which is gravity at work."),
+)
+
+# ---- Chart 4: distance elasticity by year vs class benchmarks
+yd = YEARLY_DF
+write_chart(
+    "gravity-distance-elasticity-by-year",
+    title="Distance elasticity of Senegal's exports, year by year, against the class benchmarks",
+    subtitle="Cross-section OLS for each year. More negative means distance bites harder",
+    type="line",
+    x_label="Year",
+    y_label="Coefficient on log distance (elasticity, unitless)",
+    units="elasticity",
+    data={"series": [
+        {"name": "Senegal, size and distance only (comparable to class slide 8)", "iso3": FOCUS,
+         "x": yd["year"].tolist(), "y": [rnd(v) for v in yd["core_dist"]]},
+        {"name": "95% band, lower", "iso3": FOCUS, "x": yd["year"].tolist(), "y": [rnd(v) for v in yd["core_dist"] - 1.96 * yd["core_dist_se"]], "dash": "dot"},
+        {"name": "95% band, upper", "iso3": FOCUS, "x": yd["year"].tolist(), "y": [rnd(v) for v in yd["core_dist"] + 1.96 * yd["core_dist_se"]], "dash": "dot"},
+        {"name": "Senegal, full model (border, France, ECOWAS, WAEMU added)", "iso3": FOCUS,
+         "x": yd["year"].tolist(), "y": [rnd(v) for v in yd["full_dist"]]},
+        {"name": "Ramondo, world sample (class slide 8)", "x": [2000, 2024], "y": [B_2000, B_2024], "mode": "markers+lines", "dash": "dash"},
+        {"name": "Feyrer, Suez sea-distance estimate (class slide 27)", "x": [2000, Y1], "y": [B_FEYRER, B_FEYRER], "dash": "dash"},
+    ]},
+    sources=SOURCES_ALL,
+    note=f"Each point is a separate OLS on that year's positive export flows, with HC1 standard errors. The core line uses log GDP and "
+         f"log distance only, the same regressors as the class slide (which also has exporter GDP, absorbed here because Senegal is the "
+         f"only exporter). Pooled {Y0}-{Y1} estimates with year effects: core {core['ln_dist']['coef']:.2f}, full {dist_b:.2f}, "
+         f"PPML full {pp['ln_dist']['coef']:.2f}. {BENCH_TEXT} The class estimates are not our data and are shown only for comparison. "
+         f"{DATA_NOTE}",
+    takeaway=(f"With size and distance only, Senegal's distance elasticity ranges from {yd['core_dist'].min():.2f} to "
+              f"{yd['core_dist'].max():.2f} across years (pooled {core['ln_dist']['coef']:.2f}), which is "
+              f"{benchmark_phrase(core['ln_dist']['coef'])}. Adding the border and bloc dummies moves the yearly average from "
+              f"{yd['core_dist'].mean():.2f} to {yd['full_dist'].mean():.2f}, because part of what looks like distance is really "
+              f"the West African neighbourhood."),
+)
+
+# ---- Chart 5: which partners buy more or less than gravity predicts (five-year window)
+w = pos[pos["year"].isin(WINDOW)]
+agg = (w.groupby(["partner_iso3", "partner_name"])
+       .agg(x_musd=("x_musd", "sum"), resid_core=("resid_core", "mean"), resid_full=("resid_full", "mean"), years=("year", "count"))
+       .reset_index())
+agg = agg[agg["years"] >= 3].nlargest(N_RESID_PARTNERS, "x_musd").sort_values("resid_core", ascending=False)
+agg["ratio_core"] = np.exp(agg["resid_core"])
+agg["ratio_full"] = np.exp(agg["resid_full"])
+agg["main_product"], agg["main_product_share_pct"] = zip(*[main_product(p_, WINDOW) for p_ in agg["partner_iso3"]])
+over = agg.nlargest(3, "ratio_core")
+neighbours = agg[agg["partner_iso3"].isin(BORDER | WAEMU | ECOWAS)].nlargest(3, "ratio_core")
+write_chart(
+    "gravity-partner-residuals",
+    title=f"Who buys more than gravity predicts? Senegal's {N_RESID_PARTNERS} largest markets, {WINDOW[0]}-{WINDOW[-1]}",
+    subtitle="Ratio of observed to predicted exports, averaged over five years. 1 = exactly as predicted",
+    type="bar",
+    x_label="Partner (ISO3 code), ranked by the size-and-distance ratio",
+    y_label="Observed / predicted exports (ratio, log scale)",
+    y_scale="log",
+    units="ratio",
+    data={"series": [
+        {"name": "Size and distance only", "iso3": FOCUS, "x": agg["partner_iso3"].tolist(), "y": [rnd(v) for v in agg["ratio_core"]],
+         "point_name": agg["partner_name"].tolist(), "exports_musd_window": [rnd(v, 1) for v in agg["x_musd"]],
+         "main_product": agg["main_product"].tolist(), "main_product_share_pct": [rnd(v, 1) for v in agg["main_product_share_pct"]]},
+        {"name": "Full model (border, France, ECOWAS, WAEMU added)", "iso3": FOCUS, "x": agg["partner_iso3"].tolist(), "y": [rnd(v) for v in agg["ratio_full"]],
+         "point_name": agg["partner_name"].tolist()},
+    ]},
+    sources=SOURCES_ALL,
+    note=f"Ratio = exp(mean of log observed minus log predicted) over {WINDOW[0]}-{WINDOW[-1]}, from the pooled OLS models. Partners "
+         f"ranked by total exports over the window, top {N_RESID_PARTNERS} shown, each with at least three years of positive exports. "
+         f"The size-and-distance model has no dummies, so neighbours and bloc partners show up as large positive gaps. The full model "
+         f"gives the border, France, ECOWAS and WAEMU dummies credit for part of those gaps. {DATA_NOTE}",
+    takeaway=(f"Relative to size and distance alone, the biggest gaps are "
+              + ", ".join(f"{r.partner_name} ({r.ratio_core:.0f} times, {r.main_product_share_pct:.0f}% of it {r.main_product})"
+                          for r in over.itertuples())
+              + ", single commodities sold to a few distant buyers that no gravity variable captures. For the West African markets "
+              "the border and bloc dummies close most of the gap: "
+              + ", ".join(f"{r.partner_name} from {r.ratio_core:.1f} to {r.ratio_full:.1f} times" for r in neighbours.itertuples()) + "."),
+)
+
+# ---- Chart 6: distance elasticity, Senegal vs peers (core specification)
+peer_series = []
+for pr in PEERS:
+    lo_, hi_ = pr["dist"] - 1.96 * pr["dist_se"], pr["dist"] + 1.96 * pr["dist_se"]
+    peer_series.append({"name": pr["name"], "iso3": pr["iso3"], "x": [pr["name"]], "y": [rnd(pr["dist"])],
+                        "label": [f"{pr['dist']:.2f} (95% CI {lo_:.2f} to {hi_:.2f}), GDP elasticity {pr['gdp']:.2f}, N = {pr['n']}"],
+                        "ci_low": [rnd(lo_)], "ci_high": [rnd(hi_)]})
+peer_series.append({"name": "Class benchmark, world sample 2024 (slide 8)", "x": ["World, 2024 (class)"], "y": [B_2024],
+                    "label": [f"{B_2024:.2f}, Ramondo's slide 8"]})
+sen_pr = next(p for p in PEERS if p["iso3"] == FOCUS)
+others = [p for p in PEERS if p["iso3"] != FOCUS]
+steeper = [p["name"] for p in others if p["dist"] < sen_pr["dist"]]
+if all(p["dist"] < B_2024 for p in PEERS):
+    bench_sentence = f"All four are steeper than the class world-sample estimate of {B_2024:.2f} for 2024"
+elif all(p["dist"] > B_2024 for p in PEERS):
+    bench_sentence = f"All four are flatter than the class world-sample estimate of {B_2024:.2f} for 2024"
+else:
+    bench_sentence = f"They straddle the class world-sample estimate of {B_2024:.2f} for 2024"
+write_chart(
+    "gravity-peer-distance-elasticity",
+    title=f"How hard does distance bite? Senegal vs peers, {Y0}-{Y1}",
+    subtitle="Coefficient on log distance from the same size-and-distance OLS run with each country as the exporter",
+    type="bar",
+    x_label="Exporter",
+    y_label="Distance elasticity of exports (coefficient on log distance, unitless)",
+    units="elasticity",
+    peer_switcher=False,
+    data={"series": peer_series},
+    sources=SOURCES_CORE,
+    note=f"Same specification for every exporter: log exports on log partner GDP and log distance from the exporter's capital, pooled "
+         f"{Y0}-{Y1} with year effects, positive flows, standard errors clustered by partner. Partner universe is every BACI importer "
+         f"with World Bank coordinates and WDI GDP. The 95% confidence intervals are in each bar's label. Coordinate caveats: "
+         f"Cote d'Ivoire's World Bank point is labelled Yamoussoukro but sits at Abidjan, and Mali's point sits 115 km from Bamako "
+         f"(G1.8 fallback). {BENCH_TEXT} " + " ".join(
+             f"{p['name']}: {p['dist']:.2f} (SE {p['dist_se']:.2f}), GDP elasticity {p['gdp']:.2f}, R squared {p['r2']:.2f}, N {p['n']}." for p in PEERS),
+    takeaway=(f"Senegal's distance elasticity of {sen_pr['dist']:.2f} compares with "
+              + ", ".join(f"{p['name']} {p['dist']:.2f}" for p in others)
+              + (f". Distance bites harder for {', '.join(steeper)} than for Senegal" if steeper else ". Distance bites hardest for Senegal among the four")
+              + f". {bench_sentence}, so for these West African exporters distance matters more than in the world average."),
+)
+
+# --------------------------------------------------------------------------- results files
+RESULTS = {
+    "task": "T2.4 gravity", "script": SCRIPT, "years": [Y0, Y1], "latest_cross_section": LATEST,
+    "sample": META, "bloc_check": BLOC_CHECK,
+    "models": MODELS, "yearly": YEARLY, "peers": PEERS,
+    "latest_year_fit": {"year": LATEST, "r2_pred_vs_obs_full_ols": fit_r2_latest, "n_partners": int(len(d)),
+                        "bivariate_distance_slope": float(biv.params["ln_dist"]), "bivariate_r2": float(biv.rsquared)},
+    "benchmarks": {"ramondo_2000": B_2000, "ramondo_2024": B_2024, "feyrer": B_FEYRER, "source": BENCH["source"]},
+    "benchmark_phrase_full_ols": benchmark_phrase(dist_b),
+    "benchmark_phrase_core_ols": benchmark_phrase(core["ln_dist"]["coef"]),
+    "charts": sorted(p.name for p in CHARTS.glob("gravity-*.json")),
+}
+
+
+def clean(o):
+    if isinstance(o, dict):
+        return {k: clean(v) for k, v in o.items()}
+    if isinstance(o, (list, tuple)):
+        return [clean(v) for v in o]
+    if isinstance(o, (np.floating, float)):
+        return rnd(o, 4)
+    if isinstance(o, (np.integer,)):
+        return int(o)
+    return o
+
+
+(HERE / "results.json").write_text(json.dumps(clean(RESULTS), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+panel_out = panel.drop(columns=["lat", "lon"]).merge(
+    pos[["year", "partner_iso3", "ln_x", "pred_core", "pred_full", "resid_core", "resid_full"]],
+    on=["year", "partner_iso3"], how="left")
+panel_out.sort_values(["year", "partner_iso3"]).to_csv(HERE / "gravity_panel.csv", index=False, float_format="%.6g")
+
+# Auto-generated summary the takeaways quote from
+lines = [f"# Gravity results (auto-generated by {SCRIPT}, do not edit)", ""]
+lines += [f"Sample: {META['partners']} partners, {META['partner_years']} partner-years {META['years']}, "
+          f"{META['zero_partner_years']} zeros ({META['zero_share_pct']:.1f}%). Dropped {META['dropped_export_share_pct']:.3f}% of exports "
+          f"(no coords: {META['dropped_partners_no_coords']}, no GDP: {META['dropped_partners_no_gdp']}).", ""]
+lines += ["Bloc check vs DESTA: " + json.dumps(BLOC_CHECK), ""]
+for key, m in MODELS.items():
+    lines += [f"## {m['label']} ({key}): N = {m['nobs']}, partners = {m['partners']}, R2 = {m['r2']:.3f}", ""]
+    for var, label in VARS:
+        if var in m["coef"]:
+            c = m["coef"][var]
+            lines.append(f"- {label}: {c['coef']:.3f} (SE {c['se']:.3f}, p = {c['p']:.3f}, {c['se_type']}). {c['plain_english']}")
+    lines.append("")
+lines += ["## Year by year (core = GDP + distance, full = + dummies), HC1", ""]
+lines.append(YEARLY_DF.round(3).to_string(index=False))
+lines += ["", "## Peers, core specification", ""]
+lines.append(pd.DataFrame(PEERS).round(3).to_string(index=False))
+lines += ["", f"## Latest year {LATEST}: pred-vs-obs R2 {fit_r2_latest:.3f}, bivariate distance slope {biv.params['ln_dist']:.3f} (R2 {biv.rsquared:.3f})",
+          "", f"Benchmark phrase (full OLS): {benchmark_phrase(dist_b)}", f"Benchmark phrase (core OLS): {benchmark_phrase(core['ln_dist']['coef'])}", ""]
+lines += ["## Partner residual ratios (window)", "", agg.round(3).to_string(index=False), ""]
+(HERE / "results.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+print("\n".join(lines))

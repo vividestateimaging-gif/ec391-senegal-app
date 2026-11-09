@@ -1,0 +1,490 @@
+{
+ "latest_year": 2024,
+ "snap_years": [
+  2003,
+  2013,
+  2024
+ ],
+ "unmatched_hs2": [],
+ "export_total_latest_bn": 6.8276,
+ "import_total_latest_bn": 14.1657,
+ "export_shares_broad": {
+  "2003": {
+   "Agriculture and food": 20.08,
+   "Chemicals": 21.36,
+   "Fish": 25.77,
+   "Fuels and mining": 12.95,
+   "Manufacturing": 19.79,
+   "Other": 0.05
+  },
+  "2013": {
+   "Agriculture and food": 24.16,
+   "Chemicals": 7.74,
+   "Fish": 15.24,
+   "Fuels and mining": 31.98,
+   "Manufacturing": 20.85,
+   "Other": 0.04
+  },
+  "2024": {
+   "Agriculture and food": 17.92,
+   "Chemicals": 9.37,
+   "Fish": 6.18,
+   "Fuels and mining": 53.59,
+   "Manufacturing": 12.91,
+   "Other": 0.03
+  }
+ },
+ "import_shares_broad": {
+  "2003": {
+   "Agriculture and food": 26.75,
+   "Chemicals": 8.95,
+   "Fish": 0.19,
+   "Fuels and mining": 19.95,
+   "Manufacturing": 44.15,
+   "Other": 0.02
+  },
+  "2013": {
+   "Agriculture and food": 22.29,
+   "Chemicals": 7.98,
+   "Fish": 0.3,
+   "Fuels and mining": 26.54,
+   "Manufacturing": 42.88,
+   "Other": 0.02
+  },
+  "2024": {
+   "Agriculture and food": 19.11,
+   "Chemicals": 6.27,
+   "Fish": 0.73,
+   "Fuels and mining": 27.73,
+   "Manufacturing": 46.16,
+   "Other": 0.0
+  }
+ },
+ "export_shares_detail": {
+  "2003": {
+   "Agriculture and food": 20.08,
+   "Chemicals": 21.36,
+   "Fish": 25.77,
+   "Fuels (HS 27)": 8.15,
+   "Manufacturing": 19.79,
+   "Mining excluding fuels (gold, phosphates, cement, ores)": 4.8,
+   "Other": 0.05
+  },
+  "2013": {
+   "Agriculture and food": 24.16,
+   "Chemicals": 7.74,
+   "Fish": 15.24,
+   "Fuels (HS 27)": 6.72,
+   "Manufacturing": 20.85,
+   "Mining excluding fuels (gold, phosphates, cement, ores)": 25.26,
+   "Other": 0.04
+  },
+  "2024": {
+   "Agriculture and food": 17.92,
+   "Chemicals": 9.37,
+   "Fish": 6.18,
+   "Fuels (HS 27)": 31.04,
+   "Manufacturing": 12.91,
+   "Mining excluding fuels (gold, phosphates, cement, ores)": 22.55,
+   "Other": 0.03
+  }
+ },
+ "import_shares_detail": {
+  "2003": {
+   "Agriculture and food": 26.75,
+   "Chemicals": 8.95,
+   "Fish": 0.19,
+   "Fuels (HS 27)": 17.32,
+   "Manufacturing": 44.15,
+   "Mining excluding fuels (gold, phosphates, cement, ores)": 2.63,
+   "Other": 0.02
+  },
+  "2013": {
+   "Agriculture and food": 22.29,
+   "Chemicals": 7.98,
+   "Fish": 0.3,
+   "Fuels (HS 27)": 25.86,
+   "Manufacturing": 42.88,
+   "Mining excluding fuels (gold, phosphates, cement, ores)": 0.67,
+   "Other": 0.02
+  },
+  "2024": {
+   "Agriculture and food": 19.11,
+   "Chemicals": 6.27,
+   "Fish": 0.73,
+   "Fuels (HS 27)": 26.84,
+   "Manufacturing": 46.16,
+   "Mining excluding fuels (gold, phosphates, cement, ores)": 0.89,
+   "Other": 0.0
+  }
+ },
+ "export_shares_cm": {
+  "2003": {
+   "Manufactures": 40.64,
+   "Primary commodities": 59.36
+  },
+  "2013": {
+   "Manufactures": 26.77,
+   "Primary commodities": 73.23
+  },
+  "2024": {
+   "Manufactures": 20.42,
+   "Primary commodities": 79.58
+  }
+ },
+ "import_shares_cm": {
+  "2003": {
+   "Manufactures": 51.99,
+   "Primary commodities": 48.01
+  },
+  "2013": {
+   "Manufactures": 49.96,
+   "Primary commodities": 50.04
+  },
+  "2024": {
+   "Manufactures": 51.11,
+   "Primary commodities": 48.89
+  }
+ },
+ "export_shares_sub_latest": {
+  "Mineral fuels and oils": 31.036,
+  "Precious stones and metals (mostly gold)": 12.0976,
+  "Vegetable products": 9.6742,
+  "Processed food, beverages and tobacco": 7.4464,
+  "Inorganic and organic chemicals": 6.9904,
+  "Salt, stone, sulphur, lime and cement": 6.2098,
+  "Fish, crustaceans and molluscs": 6.1807,
+  "Base metals and articles": 4.9738
+ },
+ "top_exports": [
+  [
+   "2710",
+   "Petroleum oils and oils obtained from bituminous minerals, other than crude",
+   "Fuels and mining",
+   1175.7,
+   5.98,
+   6.41,
+   17.22
+  ],
+  [
+   "2709",
+   "Petroleum oils and oils obtained from bituminous minerals, crude",
+   "Fuels and mining",
+   918.6,
+   1.83,
+   0.0,
+   13.45
+  ],
+  [
+   "7108",
+   "Precious stones and metals (mostly gold)",
+   "Fuels and mining",
+   822.7,
+   0.06,
+   15.2,
+   12.05
+  ],
+  [
+   "2809",
+   "Inorganic and organic chemicals",
+   "Chemicals",
+   452.6,
+   11.01,
+   3.53,
+   6.63
+  ],
+  [
+   "1202",
+   "Vegetable products",
+   "Agriculture and food",
+   310.9,
+   0.01,
+   0.95,
+   4.55
+  ],
+  [
+   "0303",
+   "Fish, crustaceans and molluscs",
+   "Fish",
+   235.6,
+   4.14,
+   8.78,
+   3.45
+  ],
+  [
+   "2523",
+   "Salt, stone, sulphur, lime and cement",
+   "Fuels and mining",
+   176.0,
+   1.12,
+   5.81,
+   2.58
+  ],
+  [
+   "2510",
+   "Salt, stone, sulphur, lime and cement",
+   "Fuels and mining",
+   168.5,
+   1.28,
+   1.49,
+   2.47
+  ],
+  [
+   "2614",
+   "Ores, slag and ash",
+   "Fuels and mining",
+   167.7,
+   0.0,
+   0.0,
+   2.46
+  ],
+  [
+   "2104",
+   "Processed food, beverages and tobacco",
+   "Agriculture and food",
+   148.7,
+   1.32,
+   3.94,
+   2.18
+  ]
+ ],
+ "top_imports": [
+  [
+   "2710",
+   "Petroleum oils and oils obtained from bituminous minerals, other than crude",
+   "Fuels and mining",
+   2607.6,
+   5.09,
+   14.79,
+   18.41
+  ],
+  [
+   "2709",
+   "Petroleum oils and oils obtained from bituminous minerals, crude",
+   "Fuels and mining",
+   760.0,
+   10.26,
+   8.88,
+   5.36
+  ],
+  [
+   "1006",
+   "Vegetable products",
+   "Agriculture and food",
+   545.9,
+   7.79,
+   5.83,
+   3.85
+  ],
+  [
+   "8703",
+   "Transport equipment",
+   "Manufacturing",
+   315.9,
+   2.9,
+   2.07,
+   2.23
+  ],
+  [
+   "1001",
+   "Vegetable products",
+   "Agriculture and food",
+   282.0,
+   1.96,
+   2.41,
+   1.99
+  ],
+  [
+   "3004",
+   "Pharmaceutical products",
+   "Chemicals",
+   268.5,
+   2.64,
+   2.13,
+   1.9
+  ],
+  [
+   "8905",
+   "Transport equipment",
+   "Manufacturing",
+   261.2,
+   0.0,
+   2.13,
+   1.84
+  ],
+  [
+   "1901",
+   "Processed food, beverages and tobacco",
+   "Agriculture and food",
+   242.4,
+   1.08,
+   1.52,
+   1.71
+  ],
+  [
+   "1701",
+   "Processed food, beverages and tobacco",
+   "Agriculture and food",
+   228.7,
+   0.57,
+   1.2,
+   1.61
+  ],
+  [
+   "8704",
+   "Transport equipment",
+   "Manufacturing",
+   199.4,
+   1.52,
+   1.24,
+   1.41
+  ]
+ ],
+ "top10_export_share_latest": 67.04,
+ "top10_import_share_latest": 40.31,
+ "manufactures_share_exports": {
+  "SEN": {
+   "2003": 40.6354,
+   "2013": 26.7721,
+   "2024": 20.421
+  },
+  "CIV": {
+   "2003": 26.0563,
+   "2013": 34.3772,
+   "2024": 18.6985
+  },
+  "GHA": {
+   "2003": 14.8643,
+   "2013": 11.6755,
+   "2024": 6.0658
+  },
+  "MLI": {
+   "2003": 95.3349,
+   "2013": 16.3652,
+   "2024": 19.3182
+  }
+ },
+ "manuf_consistency_max_gap_points": 0.0,
+ "comtrade_export_shares_broad": {
+  "2024": {
+   "Agriculture and food": 14.83,
+   "Chemicals": 9.6709,
+   "Fish": 6.9055,
+   "Fuels and mining": 57.3666,
+   "Manufacturing": 11.2155,
+   "Other": 0.0115
+  },
+  "2025": {
+   "Agriculture and food": 9.8408,
+   "Chemicals": 7.2564,
+   "Fish": 5.3633,
+   "Fuels and mining": 66.1258,
+   "Manufacturing": 11.3818,
+   "Other": 0.0318
+  }
+ },
+ "comtrade_export_total_bn": {
+  "2024": 6.3105,
+  "2025": 9.974
+ },
+ "comtrade_top_chapters": {
+  "2024": [
+   {
+    "hs2": "27",
+    "name": "Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",
+    "value_bn": 2.0643,
+    "share": 32.7115
+   },
+   {
+    "hs2": "71",
+    "name": "Natural or cultured pearls, precious or semi-precious stones, precious metals, metals clad with precious metal and articles thereof; imitation jewelry; coin",
+    "value_bn": 0.9308,
+    "share": 14.75
+   },
+   {
+    "hs2": "28",
+    "name": "Inorganic chemicals; organic or inorganic compounds of precious metals, of rare earth metals, of radioactive elements or of isotopes",
+    "value_bn": 0.4399,
+    "share": 6.971
+   },
+   {
+    "hs2": "03",
+    "name": "Fish and crustaceans, molluscs and other aquatic invertebrates",
+    "value_bn": 0.4358,
+    "share": 6.9055
+   },
+   {
+    "hs2": "25",
+    "name": "Salt; sulfur; earths and stone; plastering materials, lime and cement",
+    "value_bn": 0.3331,
+    "share": 5.2793
+   }
+  ],
+  "2025": [
+   {
+    "hs2": "27",
+    "name": "Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",
+    "value_bn": 4.3117,
+    "share": 43.2298
+   },
+   {
+    "hs2": "71",
+    "name": "Natural or cultured pearls, precious or semi-precious stones, precious metals, metals clad with precious metal and articles thereof; imitation jewelry; coin",
+    "value_bn": 1.6849,
+    "share": 16.8931
+   },
+   {
+    "hs2": "03",
+    "name": "Fish and crustaceans, molluscs and other aquatic invertebrates",
+    "value_bn": 0.5349,
+    "share": 5.3633
+   },
+   {
+    "hs2": "28",
+    "name": "Inorganic chemicals; organic or inorganic compounds of precious metals, of rare earth metals, of radioactive elements or of isotopes",
+    "value_bn": 0.4627,
+    "share": 4.6396
+   },
+   {
+    "hs2": "25",
+    "name": "Salt; sulfur; earths and stone; plastering materials, lime and cement",
+    "value_bn": 0.3277,
+    "share": 3.2857
+   }
+  ]
+ },
+ "baci_vs_comtrade_overlap": {
+  "year": 2024,
+  "comtrade_minus_baci_points": {
+   "Agriculture and food": -3.0867,
+   "Fish": 0.7248,
+   "Fuels and mining": 3.7776,
+   "Chemicals": 0.2967,
+   "Manufacturing": -1.6947,
+   "Other": -0.0177
+  },
+  "max_group": "Fuels and mining",
+  "max_abs_points": 3.7776
+ },
+ "chemicals_subgroups_first_year": "inorganic and organic chemicals",
+ "fuels": {
+  "baci_latest_year": 2024,
+  "baci_hs27_share_latest": 31.036,
+  "baci_hs27_share_prev": 18.709,
+  "baci_hs27_share_start": 8.15,
+  "baci_crude_share_latest": 13.454,
+  "baci_crude_usd_bn_latest": 0.9186,
+  "baci_crude_usd_bn_prev": 0.0175,
+  "baci_refined_share_latest": 17.219,
+  "baci_refined_share_of_fuels_prev": 96.9302,
+  "comtrade_latest_year": 2025,
+  "comtrade_hs27_share_latest": 43.23,
+  "comtrade_hs27_share_prev": 32.711,
+  "comtrade_crude_share_latest": 26.374,
+  "comtrade_crude_usd_bn_latest": 2.6306,
+  "comtrade_crude_usd_bn_prev": 0.7639,
+  "comtrade_gas_usd_bn_latest": 0.2086,
+  "comtrade_refined_usd_bn_latest": 1.4604,
+  "comtrade_crude_tonnes_latest": 5119887.914
+ }
+}

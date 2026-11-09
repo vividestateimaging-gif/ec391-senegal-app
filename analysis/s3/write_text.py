@@ -1,0 +1,450 @@
+"""Render analysis/s3/takeaways.md and content/s3.md from the computed facts.
+
+No number is typed here. Every figure comes from analysis/s3/facts/*.json, which the
+analysis scripts write from data/clean/. Plain English, short sentences, no em dashes,
+no semicolons (checked at the end).
+Run: .venv/bin/python analysis/s3/write_text.py  (after the analysis scripts)
+"""
+from __future__ import annotations
+
+import json
+import pathlib
+
+import common as c
+
+f = c.fmt
+
+
+def load_facts() -> dict:
+    out = {}
+    for name in ["openness", "balances", "structure", "partners", "data_quality"]:
+        with open(c.FACTS_DIR / f"{name}.json", encoding="utf-8") as fh:
+            out[name] = json.load(fh)
+    return out
+
+
+def s(x) -> str:
+    """Year keys are strings in the JSON facts and ints in memory."""
+    return str(x)
+
+
+def peer_names() -> dict:
+    n = c.country_names()
+    return {iso: n.get(iso, iso) for iso in c.peer_isos()}
+
+
+def takeaways(F: dict) -> str:
+    o, b, st, p, dq = F["openness"], F["balances"], F["structure"], F["partners"], F["data_quality"]
+    names = peer_names()
+    isos = c.peer_isos()
+    r = o["sen_rank"]
+    ca = o["current_account"]
+    g, sv, ss = b["goods"], b["services"], b["services_share"]
+    snap = [s(y) for y in st["snap_years"]]
+    y0, y1 = snap[0], snap[-1]
+    exd, imd = st["export_shares_detail"], st["import_shares_detail"]
+    cm = st["export_shares_cm"]
+    fu = st["fuels"]
+    conc = p["concentration"]["SEN"]
+    rx, rm = conc["rank_exports"], conc["rank_imports"]
+    tx, tm = p["top_exports"], p["top_imports"]
+    blx = p["bloc_export_shares"][s(p["latest_year"])]
+    bl_keys = list(blx.keys())
+    manuf = st["manufactures_share_exports"]
+    ov = st["baci_vs_comtrade_overlap"]
+
+    above = "above" if o["sen_openness_mean"] > o["ssf_openness_mean"] else "below"
+    world_pos = "below" if o["sen_openness_rank_year"] < o["world_median_rank_year"] else "above"
+    ssa_pos = "above" if o["sen_openness_rank_year"] > o["ssa_median_rank_year"] else "below"
+    risers = sorted(p["tracked_partner_change_points"], key=p["tracked_partner_change_points"].get, reverse=True)[:2]
+    riser_txt = " and ".join(f"{next(t['name'] for t in tx if t['iso3'] == i)} ({p['partner_top_products'][i][0]['sub_group'].lower()})"
+                             for i in risers)
+    depends = (f"No. Its top destination ({conc['exports']['top1_name']}) took {f(conc['exports']['top1_share'])}% of exports and the top two "
+               f"{f(conc['exports']['top2_share'])}% in {p['latest_year']}, so no single partner dominates")
+    if conc["exports"]["top2_share"] >= 50:
+        depends = (f"Yes. Its top two destinations took {f(conc['exports']['top2_share'])}% of exports in {p['latest_year']}")
+
+    lines = [
+        "# Section 3 takeaways: openness and trade patterns",
+        "",
+        "Rendered by `analysis/s3/write_text.py` from `analysis/s3/facts/*.json`. Every number below was computed by the scripts in "
+        "`analysis/s3/` from `data/clean/` and `config/`. Sources: World Bank WDI for levels (openness, balances, current account, "
+        "G1.5 and G1.3), CEPII BACI HS02 V202601 for product and partner structure (Senegal from 2003), UN Comtrade public preview "
+        "for Senegal's own 2024 and 2025 reports. Ranks use 1 = most open or most diversified and always say 'of N'. "
+        "No chart in this section rests on a source pending clearance.",
+        "",
+        "| Row | Answer | Charts |",
+        "|---|---|---|",
+        f"| 3.1 Openness vs peers | Senegal's (X+M)/GDP was {f(o['sen_openness_latest'])}% in {o['latest_year']}, up from {f(o['sen_openness_start'])}% in "
+        f"{o['start_year']} and peaking at {f(o['sen_openness_peak'])}% in {o['sen_openness_peak_year']}. Over {o['compared_years'][0]} to "
+        f"{o['compared_years'][1]} it averaged {f(o['sen_openness_mean'])}%, {above} the Sub-Saharan Africa aggregate ({f(o['ssf_openness_mean'])}%). "
+        f"In {o['rank_year']} Senegal ranks {r['global']} of {r['global_n']} economies worldwide and {r['regional']} of {r['regional_n']} in "
+        f"Sub-Saharan Africa (1 = most open), {world_pos} the world median of {f(o['world_median_rank_year'])}% and {ssa_pos} the regional median "
+        f"of {f(o['ssa_median_rank_year'])}%. Peers in {o['rank_year']}: " + ", ".join(
+            f"{names[i]} {f(o['peers_latest'][i]['value_rank_year'])}% (rank {o['peer_ranks'][i]['global']} of {o['peer_ranks'][i]['global_n']})"
+            for i in isos[1:]) + f". Openness is import-heavy: imports {f(o['sen_imports_gdp_latest'])}% of GDP vs exports "
+        f"{f(o['sen_exports_gdp_latest'])}% in {o['latest_year']}. | s3-openness, s3-openness-rank, s3-exports-imports-gdp |",
+        f"| 3.2 Trade balance, goods and services separately | Goods: a deficit in all {g['years']} years from {b['first_year']} to {b['latest_year']}, "
+        f"reaching {f(abs(g['balance_latest_bn']))} billion USD or {f(abs(g['balance_latest_gdp']))}% of GDP in {b['latest_year']} "
+        f"(exports {f(g['exports_latest_bn'])} bn, imports {f(g['imports_latest_bn'])} bn). Services: a far smaller flow, exports "
+        f"{f(sv['exports_latest_bn'])} bn vs imports {f(sv['imports_latest_bn'])} bn, a deficit of {f(abs(sv['balance_latest_bn']))} bn "
+        f"({f(abs(sv['balance_latest_gdp']))}% of GDP), with no surplus year since {b['first_year']}. Peers' goods balances: " + ", ".join(
+            f"{names[i]} {f(g['peers_balance_gdp_latest'][i]['value'])}% of GDP ({g['peers_balance_gdp_latest'][i]['year']})" for i in isos[1:])
+        + f". The current account deficit averaged {f(abs(ca['sen_mean']))}% of GDP and was {f(abs(ca['sen_latest']))}% in {ca['sen_latest_year']}, "
+        f"smaller than the goods and services gap of {f(abs(ca['gs_balance_gdp_same_year']))}% because remittances and other transfers offset part of it. "
+        f"Senegal's BoP series end in {b['latest_year']}. | s3-goods-balance, s3-services-balance, s3-goods-balance-peers, s3-services-balance-peers, s3-current-account |",
+        f"| 3.3 Export and import structure | Exports {y1} (BACI, {f(st['export_total_latest_bn'])} bn USD): fuels (HS 27) {f(exd[y1]['Fuels (HS 27)'])}%, "
+        f"other mining including gold {f(exd[y1]['Mining excluding fuels (gold, phosphates, cement, ores)'])}%, agriculture and food "
+        f"{f(exd[y1]['Agriculture and food'])}%, manufacturing {f(exd[y1]['Manufacturing'])}%, chemicals {f(exd[y1]['Chemicals'])}%, fish "
+        f"{f(exd[y1]['Fish'])}%. The top 10 HS4 headings are {f(st['top10_export_share_latest'])}% of exports, led by HS {st['top_exports'][0][0]} "
+        f"({st['top_exports'][0][1]}, {f(st['top_exports'][0][-1])}%), HS {st['top_exports'][1][0]} ({st['top_exports'][1][1]}, "
+        f"{f(st['top_exports'][1][-1])}%) and HS {st['top_exports'][2][0]} ({st['top_exports'][2][1]}, {f(st['top_exports'][2][-1])}%). "
+        f"Imports {y1} ({f(st['import_total_latest_bn'])} bn USD in BACI, above Senegal's customs figure): manufacturing {f(imd[y1]['Manufacturing'])}%, "
+        f"fuels {f(imd[y1]['Fuels (HS 27)'])}%, agriculture and food {f(imd[y1]['Agriculture and food'])}%, chemicals {f(imd[y1]['Chemicals'])}%. "
+        f"The top 10 import headings are only {f(st['top10_import_share_latest'])}% of imports. | s3-export-structure, s3-top-exports, s3-import-structure, s3-top-imports, s3-structure-2025-comtrade |",
+        f"| 3.4 Major trading partners | Exports {p['latest_year']}: " + ", ".join(f"{t['name']} {f(t['share_latest'])}%" for t in tx[:5])
+        + f" (top 10 = {f(p['top10_export_share'])}%). Imports {p['latest_year']}: " + ", ".join(f"{t['name']} {f(t['share_latest'])}%" for t in tm[:5])
+        + f" (top 10 = {f(p['top10_import_share'])}%). {f(blx[bl_keys[0]])}% of exports go to WAEMU partners and {f(blx[bl_keys[0]] + blx[bl_keys[1]])}% to "
+        f"ECOWAS as it stood in the data years, but only {f(p['bloc_import_shares'][s(p['latest_year'])][bl_keys[0]] + p['bloc_import_shares'][s(p['latest_year'])][bl_keys[1]])}% "
+        f"of imports come from ECOWAS. Senegal's own {p['comtrade_year']} report agrees on the ranking but puts China at {f(next(t['share_comtrade'] for t in tm if t['iso3'] == 'CHN'))}% "
+        f"of imports against {f(next(t['share_latest'] for t in tm if t['iso3'] == 'CHN'))}% in BACI. | s3-export-partners, s3-import-partners, s3-partner-shares, s3-export-destinations-blocs |",
+        f"| 3.5 Geographic concentration | {depends}. Export HHI {f(conc['exports']['hhi'], 3)} (about {f(conc['exports']['effective_partners'])} equal-sized partners), "
+        f"rank {rx['global']} of {rx['global_n']} worldwide and {rx['regional']} of {rx['regional_n']} in Sub-Saharan Africa (1 = most diversified), "
+        f"vs a median of {f(p['median_export_hhi_ranked'], 3)} among ranked economies. Import HHI {f(conc['imports']['hhi'], 3)}, rank {rm['global']} of "
+        f"{rm['global_n']} worldwide and {rm['regional']} of {rm['regional_n']} in Sub-Saharan Africa. Concentration rose from "
+        f"{f(conc['exports_compare']['hhi'], 3)} in {p['compare_year']} (rank {conc['rank_exports_compare']['global']} of {conc['rank_exports_compare']['global_n']}) "
+        f"as exports to {riser_txt} grew. Peers: " + ", ".join(
+            f"{names[i]} {f(p['concentration'][i]['exports']['hhi'], 3)}" for i in isos[1:]) + ". | s3-partner-hhi-exports, s3-partner-hhi-imports, s3-concentration-table |",
+        f"| 3.6 Twenty-year evolution | Toward commodities, away from manufacturing, not toward services. Primary commodities went from "
+        f"{f(cm[y0]['Primary commodities'])}% of goods exports in {y0} to {f(cm[y1]['Primary commodities'])}% in {y1}, and fuels plus other mining from "
+        f"{f(exd[y0]['Fuels (HS 27)'] + exd[y0]['Mining excluding fuels (gold, phosphates, cement, ores)'])}% to "
+        f"{f(exd[y1]['Fuels (HS 27)'] + exd[y1]['Mining excluding fuels (gold, phosphates, cement, ores)'])}%. Manufactures fell from {f(manuf['SEN'][y0])}% to "
+        f"{f(manuf['SEN'][y1])}% (peers {y1}: " + ", ".join(f"{names[i]} {f(manuf[i][y1])}%" for i in isos[1:]) + f"). Services fell from "
+        f"{f(ss['sen_exports_first'])}% of total exports in {b['first_year']} to {f(ss['sen_exports_latest'])}% in {b['latest_year']}. First oil: crude (HS 2709) "
+        f"was {f(fu['baci_crude_share_latest'])}% of exports in BACI {fu['baci_latest_year']} and {f(fu['comtrade_crude_share_latest'])}% in Senegal's own "
+        f"{fu['comtrade_latest_year']} report, with all fuels at {f(fu['comtrade_hs27_share_latest'])}%. The import mix barely moved. | s3-composition-shift-table, "
+        f"s3-commodity-shift, s3-services-share, s3-fuel-export-share, s3-fuel-exports-comtrade, s3-structure-2025-comtrade |",
+        "| 3.7 Gravity | Answered by the gravity section (T2.4, `analysis/gravity/`, charts `gravity-*`). | gravity-* |",
+        "",
+        "## Data-quality notes (for the Methods page and the AI checks)",
+        "",
+        f"- BACI vs WDI (G1.5), computed from `trade_sen_baci_vs_wdi.csv`: over {dq['bop_years'][0]} to {dq['bop_years'][1]} BACI's Senegal imports were "
+        f"{f(dq['imports_gap_bop_min'])}% to {f(dq['imports_gap_bop_max'])}% above the WDI balance-of-payments figure (median {f(dq['imports_gap_bop_median'])}%, "
+        f"within 10% in {dq['imports_gap_bop_years_within_10']} of {dq['n_bop_years']} years). Exports ranged {f(dq['exports_gap_bop_min'])}% to "
+        f"{f(dq['exports_gap_bop_max'])}% (median {f(dq['exports_gap_bop_median'])}%, within 10% in {dq['exports_gap_bop_years_within_10']} years). "
+        f"Against Senegal's own customs totals, BACI imports are {f(dq['imports_gap_wto_latest'])}% higher in {dq['latest_baci_year']}. So WDI is used for "
+        f"levels and BACI only for shares (chart s3-baci-vs-wdi).",
+        f"- In {ov['year']}, the year BACI and Senegal's Comtrade report both cover, the largest difference in broad-group export shares is "
+        f"{f(ov['max_abs_points'])} points ({ov['max_group']}).",
+        f"- Senegal's {p['comtrade_year']} report books {f(p['bunkers_share_comtrade_exports'])}% of exports as bunkers (fuel sold to foreign ships and planes), "
+        f"which no partner records as an import, so BACI cannot include it.",
+    ]
+    if "NIC" in p["import_source_top_products"]:
+        nic = p["import_source_top_products"]["NIC"][0]
+        nic_rec = next(t for t in tm if t["iso3"] == "NIC")
+        codes = p.get("partner_codes", {})
+        code_txt = (f" Nicaragua's country code is {codes['NIC']} and Nigeria's is {codes['NGA']}, so a partner-coding slip in Senegal's customs "
+                    "data is one possible explanation, not a confirmed one.") if {"NIC", "NGA"} <= set(codes) else ""
+        lines.append(
+            f"- Nicaragua appears as an import source at {f(nic_rec['share_latest'])}% in BACI and {f(nic_rec['share_comtrade'])}% in Senegal's own "
+            f"report, almost entirely {nic['sub_group'].lower()} ({f(nic['share_of_trade_with_partner'], 0)}% of the flow). Nicaragua is not an oil producer, "
+            f"so this flow is suspect.{code_txt} It is left in the charts as reported and flagged here.")
+    if p["incomplete_peers_latest_year"]:
+        for iso in p["incomplete_peers_latest_year"]:
+            cp = p["completeness_latest_year"][iso]
+            lines.append(
+                f"- {names[iso]}'s {p['latest_year']} BACI exports ({f(cp['exports_latest_bn'], 2)} bn USD) are only "
+                f"{f(cp['exports_ratio_latest_to_prev'] * 100, 0)}% of its {p['latest_year'] - 1} value ({f(cp['exports_prev_bn'], 2)} bn), so its "
+                f"{p['latest_year']} partner concentration is not reliable. Senegal's own {p['latest_year']} total is close to its customs report, so Senegal's figures stand.")
+    lines += [
+        f"- Consistency checks passed: WDI net goods and services equals goods net plus services net (max relative gap "
+        f"{f(b['consistency_max_rel_gap'] * 100, 3)}%), the manufactures share from the HS6 file equals the world HS2 file (max gap "
+        f"{f(st['manuf_consistency_max_gap_points'], 4)} points), and the export HHI from the partner file equals the bilateral totals file "
+        f"(gap {p['hhi_consistency_gap']:.1e}).",
+        "- Product tables label HS4 headings with the sub-group from config/product_groups.csv except the fuel headings, because no clean file "
+        "carries HS4 names yet (request to data-puller: `data/clean/hs_names.csv` with hs4 and hs4_name from the BACI product codes file).",
+        "",
+        "## Ranks in this section (1 = best as defined, always of N)",
+        "",
+        f"- Openness (X+M)/GDP, {o['rank_year']}, 1 = most open: Senegal {r['global']} of {r['global_n']} worldwide, {r['regional']} of {r['regional_n']} in Sub-Saharan Africa.",
+        f"- Export partner HHI, {p['latest_year']}, 1 = most diversified: Senegal {rx['global']} of {rx['global_n']} worldwide, {rx['regional']} of {rx['regional_n']} in Sub-Saharan Africa "
+        f"({p['latest_year'] - 1}: {conc['rank_exports_prev_year']['global']} of {conc['rank_exports_prev_year']['global_n']} and "
+        f"{conc['rank_exports_prev_year']['regional']} of {conc['rank_exports_prev_year']['regional_n']}).",
+        f"- Import partner HHI, {p['latest_year']}, 1 = most diversified: Senegal {rm['global']} of {rm['global_n']} worldwide, {rm['regional']} of {rm['regional_n']} in Sub-Saharan Africa.",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def content(F: dict) -> str:
+    o, b, st, p, dq = F["openness"], F["balances"], F["structure"], F["partners"], F["data_quality"]
+    names = peer_names()
+    isos = c.peer_isos()
+    r = o["sen_rank"]
+    ca = o["current_account"]
+    g, sv, ss = b["goods"], b["services"], b["services_share"]
+    snap = [s(y) for y in st["snap_years"]]
+    y0, ym, y1 = snap[0], snap[1], snap[-1]
+    exd, imd = st["export_shares_detail"], st["import_shares_detail"]
+    cm = st["export_shares_cm"]
+    fu = st["fuels"]
+    conc = p["concentration"]["SEN"]
+    rx, rm = conc["rank_exports"], conc["rank_imports"]
+    tx, tm = p["top_exports"], p["top_imports"]
+    L = s(p["latest_year"])
+    blx, blm = p["bloc_export_shares"][L], p["bloc_import_shares"][L]
+    bl_keys = list(blx.keys())
+    manuf = st["manufactures_share_exports"]
+    ov = st["baci_vs_comtrade_overlap"]
+    ctl = s(fu["comtrade_latest_year"])
+    ct_sh = st["comtrade_export_shares_broad"][ctl]
+    china_m = next(t for t in tm if t["iso3"] == "CHN")
+    above = "above" if o["sen_openness_mean"] > o["ssf_openness_mean"] else "below"
+    world_pos = "less open than the typical economy worldwide" if o["sen_openness_rank_year"] < o["world_median_rank_year"] else "more open than the typical economy worldwide"
+    ssa_pos = "more open than the typical Sub-Saharan economy" if o["sen_openness_rank_year"] > o["ssa_median_rank_year"] else "less open than the typical Sub-Saharan economy"
+    risers = sorted(p["tracked_partner_change_points"], key=p["tracked_partner_change_points"].get, reverse=True)[:2]
+    riser_names = [next(t["name"] for t in tx if t["iso3"] == i) for i in risers]
+    riser_txt_c = " and ".join(f"{next(t['name'] for t in tx if t['iso3'] == i)} ({p['partner_top_products'][i][0]['sub_group'].lower()})"
+                               for i in risers)
+    mining_label = "Mining excluding fuels (gold, phosphates, cement, ores)"
+
+    T = []
+    T += [
+        "# 3. Openness and trade patterns",
+        "",
+        "Draft written before Gate 2 by the section-analyst (T2.3). Every number is computed by `analysis/s3/` from `data/clean/`. "
+        "Chart ids in parentheses point to the figure that shows each claim.",
+        "",
+        "This section asks how open Senegal is, whether it runs trade deficits in goods and in services, what it sells and buys, "
+        "with whom, how concentrated that trade is, and which way the mix has moved over twenty years. Levels (openness, balances) come "
+        "from the World Bank's WDI. Product and partner shares come from CEPII's BACI database, which reconciles both partners' customs "
+        "reports and runs from 2003 for Senegal through 2024. Senegal's own 2025 customs report to UN Comtrade adds the newest year "
+        "(s3-baci-vs-wdi).",
+        "",
+        "## 3.1 How open is Senegal?",
+        "",
+        f"Openness is exports plus imports of goods and services over GDP. Senegal's ratio rose from {f(o['sen_openness_start'])}% in "
+        f"{o['start_year']} to {f(o['sen_openness_latest'])}% in {o['latest_year']}, with a peak of {f(o['sen_openness_peak'])}% in "
+        f"{o['sen_openness_peak_year']} (s3-openness). Over {o['compared_years'][0]} to {o['compared_years'][1]} it averaged "
+        f"{f(o['sen_openness_mean'])}%, {above} the Sub-Saharan Africa aggregate's {f(o['ssf_openness_mean'])}% (s3-openness).",
+        "",
+        f"In {o['rank_year']}, the latest year with broad coverage, Senegal ranks {r['global']} of {r['global_n']} economies worldwide and "
+        f"{r['regional']} of {r['regional_n']} in Sub-Saharan Africa, where 1 is the most open (s3-openness-rank). That makes it {ssa_pos} "
+        f"(median {f(o['ssa_median_rank_year'])}%) but {world_pos} (median {f(o['world_median_rank_year'])}%). Among the peers, "
+        + ", ".join(f"{names[i]} is {f(o['peers_latest'][i]['value_rank_year'])}% (rank {o['peer_ranks'][i]['global']} of {o['peer_ranks'][i]['global_n']})"
+                    for i in isos[1:]) + " (s3-openness-rank). Small economies tend to look more open than large ones, so the ratio says more about "
+        "size and structure than about policy.",
+        "",
+        f"Senegal's openness is import-heavy. In {o['latest_year']} imports were {f(o['sen_imports_gdp_latest'])}% of GDP and exports "
+        f"{f(o['sen_exports_gdp_latest'])}% (s3-exports-imports-gdp).",
+        "",
+        "[[chart:s3-openness]]",
+        "",
+        "[[chart:s3-openness-rank]]",
+        "",
+        "[[chart:s3-exports-imports-gdp]]",
+        "",
+        "## 3.2 Trade balance: goods and services, charted separately",
+        "",
+        f"Senegal has run a goods deficit in every one of the {g['years']} years from {b['first_year']} to {b['latest_year']} (s3-goods-balance). "
+        f"In {b['latest_year']} goods exports were {f(g['exports_latest_bn'])} billion dollars and goods imports {f(g['imports_latest_bn'])} billion, "
+        f"a gap of {f(abs(g['balance_latest_bn']))} billion or {f(abs(g['balance_latest_gdp']))}% of GDP, the widest of the period "
+        f"(s3-goods-balance). Exports grew {f(g['exports_growth_x'])} times since {b['first_year']} while imports grew {f(g['imports_growth_x'])} times.",
+        "",
+        f"Services are a much smaller flow. Exports were {f(sv['exports_latest_bn'])} billion and imports {f(sv['imports_latest_bn'])} billion in "
+        f"{b['latest_year']}, a deficit of {f(abs(sv['balance_latest_bn']))} billion or {f(abs(sv['balance_latest_gdp']))}% of GDP (s3-services-balance). "
+        f"The services balance has not shown a surplus in any year since {b['first_year']}, and it averaged {f(abs(sv['mean_balance_gdp']))}% of GDP "
+        "in deficit (s3-services-balance-peers). Services are measured less well than goods, which are recorded at customs, so the small services "
+        "numbers carry more uncertainty.",
+        "",
+        "Against the peers, Senegal stands out. " + " ".join(
+            f"{names[i]} had a goods balance of {f(g['peers_balance_gdp_latest'][i]['value'])}% of GDP in {g['peers_balance_gdp_latest'][i]['year']}."
+            for i in isos[1:]) + f" Senegal's was {f(g['balance_latest_gdp'])}% in {b['latest_year']} (s3-goods-balance-peers). Services deficits are "
+        "common to all four, " + ", ".join(f"{names[i]} {f(sv['peers_balance_gdp_latest'][i]['value'])}%" for i in isos[1:])
+        + f" against Senegal's {f(sv['balance_latest_gdp'])}% (s3-services-balance-peers).",
+        "",
+        f"The current account adds net income and transfers, including remittances, to the trade balance. Senegal's current account was in deficit in "
+        f"{ca['years_in_deficit']} of {ca['years']} years, averaging {f(abs(ca['sen_mean']))}% of GDP, and reached {f(abs(ca['sen_latest']))}% in "
+        f"{ca['sen_latest_year']} (s3-current-account). That is smaller than the goods and services gap of {f(abs(ca['gs_balance_gdp_same_year']))}% in "
+        "the same year, so transfers offset part of the trade deficit (s3-current-account). Senegal's balance-of-payments series end in "
+        f"{b['latest_year']}.",
+        "",
+        "[[chart:s3-goods-balance]]",
+        "",
+        "[[chart:s3-services-balance]]",
+        "",
+        "[[chart:s3-goods-balance-peers]]",
+        "",
+        "[[chart:s3-services-balance-peers]]",
+        "",
+        "[[chart:s3-current-account]]",
+        "",
+        "## 3.3 What Senegal exports and imports",
+        "",
+        f"Senegal's goods exports were {f(st['export_total_latest_bn'])} billion dollars in {y1} in BACI (s3-export-structure). Fuels (HS 27) were "
+        f"{f(exd[y1]['Fuels (HS 27)'])}% of them, other mining products led by gold {f(exd[y1][mining_label])}%, agriculture and food "
+        f"{f(exd[y1]['Agriculture and food'])}%, manufacturing {f(exd[y1]['Manufacturing'])}%, chemicals {f(exd[y1]['Chemicals'])}% and fish "
+        f"{f(exd[y1]['Fish'])}% (s3-export-structure, s3-composition-shift-table).",
+        "",
+        f"The top ten HS4 headings make up {f(st['top10_export_share_latest'])}% of exports (s3-top-exports). The largest are HS {st['top_exports'][0][0]} "
+        f"({st['top_exports'][0][1]}) at {f(st['top_exports'][0][-1])}%, HS {st['top_exports'][1][0]} ({st['top_exports'][1][1]}) at "
+        f"{f(st['top_exports'][1][-1])}% and HS {st['top_exports'][2][0]} ({st['top_exports'][2][1]}) at {f(st['top_exports'][2][-1])}% (s3-top-exports). "
+        f"In {y0} the leading heading had been HS {max(st['top_exports'], key=lambda row: row[4])[0]} ({max(st['top_exports'], key=lambda row: row[4])[1]}) "
+        f"at {f(max(st['top_exports'], key=lambda row: row[4])[4])}% (s3-top-exports).",
+        "",
+        f"Imports are a different picture. BACI puts them at {f(st['import_total_latest_bn'])} billion dollars in {y1}, above Senegal's own customs "
+        f"figure, so shares matter more than the level (s3-import-structure, s3-baci-vs-wdi). Manufacturing was {f(imd[y1]['Manufacturing'])}% of imports, "
+        f"fuels {f(imd[y1]['Fuels (HS 27)'])}%, agriculture and food {f(imd[y1]['Agriculture and food'])}% and chemicals {f(imd[y1]['Chemicals'])}% "
+        f"(s3-import-structure). The top ten import headings are only {f(st['top10_import_share_latest'])}% of imports, led by HS {st['top_imports'][0][0]} "
+        f"({st['top_imports'][0][1]}) at {f(st['top_imports'][0][-1])}% and HS {st['top_imports'][2][0]} ({st['top_imports'][2][1]}) at "
+        f"{f(st['top_imports'][2][-1])}% (s3-top-imports). Imports are spread across many products, exports across few.",
+        "",
+        "[[chart:s3-export-structure]]",
+        "",
+        "[[chart:s3-top-exports]]",
+        "",
+        "[[chart:s3-import-structure]]",
+        "",
+        "[[chart:s3-top-imports]]",
+        "",
+        "## 3.4 Who Senegal trades with",
+        "",
+        f"The top ten destinations took {f(p['top10_export_share'])}% of goods exports in {L} (s3-export-partners). "
+        + ", ".join(f"{t['name']} {f(t['share_latest'])}%" for t in tx[:5]) + f" lead the list (s3-export-partners). "
+        f"{riser_names[0]} and {riser_names[1]} rose most since {o['start_year']} (s3-partner-shares). The main products differ by destination: "
+        + ", ".join(f"{next(t['name'] for t in tx if t['iso3'] == i)} buys mainly {p['partner_top_products'][i][0]['sub_group'].lower()} "
+                    f"({f(p['partner_top_products'][i][0]['share_of_trade_with_partner'], 0)}% of exports to it)" for i in list(p["partner_top_products"])[:4])
+        + " (s3-partner-shares).",
+        "",
+        f"Regional markets matter for exports but not for imports. {f(blx[bl_keys[0]])}% of exports went to the other WAEMU members and "
+        f"{f(blx[bl_keys[0]] + blx[bl_keys[1]])}% to ECOWAS as it stood in the data years, against {f(blm[bl_keys[0]] + blm[bl_keys[1]])}% of imports "
+        "(s3-export-destinations-blocs). Burkina Faso, Mali and Niger left ECOWAS in January 2025, after the last BACI year, so they still count as "
+        "members here (config/peers.json, verified from the BCEAO chronology and the ECOWAS statement of 29 January 2025).",
+        "",
+        f"On the import side the top ten sources supplied {f(p['top10_import_share'])}% of imports in {L}: " + ", ".join(
+            f"{t['name']} {f(t['share_latest'])}%" for t in tm[:5]) + " (s3-import-partners). Senegal's own report to UN Comtrade for "
+        f"{p['comtrade_year']} gives the same ranking but a smaller China share, {f(china_m['share_comtrade'])}% against {f(china_m['share_latest'])}% in BACI, "
+        f"or {f(china_m['value_comtrade_bn'], 2)} versus {f(china_m['value_bn'], 2)} billion dollars (s3-import-partners). China is the largest single "
+        "piece of the gap between partner reports and Senegal's customs data (s3-baci-vs-wdi).",
+        "",
+        "[[chart:s3-export-partners]]",
+        "",
+        "[[chart:s3-import-partners]]",
+        "",
+        "[[chart:s3-partner-shares]]",
+        "",
+        "[[chart:s3-export-destinations-blocs]]",
+        "",
+        "## 3.5 Does Senegal depend on one or two partners?",
+        "",
+        f"No, but concentration is rising. The top destination, {conc['exports']['top1_name']}, took {f(conc['exports']['top1_share'])}% of exports in {L} "
+        f"and the top two {f(conc['exports']['top2_share'])}% (s3-concentration-table). The Herfindahl index of export destinations was "
+        f"{f(conc['exports']['hhi'], 3)}, the equivalent of about {f(conc['exports']['effective_partners'])} equal-sized partners (s3-partner-hhi-exports). "
+        f"That ranks {rx['global']} of {rx['global_n']} economies worldwide and {rx['regional']} of {rx['regional_n']} in Sub-Saharan Africa, where 1 is the most "
+        f"diversified, against a median of {f(p['median_export_hhi_ranked'], 3)} (s3-partner-hhi-exports). In {p['compare_year']} the index was "
+        f"{f(conc['exports_compare']['hhi'], 3)} and the rank {conc['rank_exports_compare']['global']} of {conc['rank_exports_compare']['global_n']}, so the "
+        f"growth of exports to {riser_txt_c} has made exports more concentrated (s3-partner-hhi-exports, s3-partner-shares).",
+        "",
+        f"Imports are more spread out. The import HHI was {f(conc['imports']['hhi'], 3)}, about {f(conc['imports']['effective_partners'])} equal-sized suppliers, "
+        f"ranking {rm['global']} of {rm['global_n']} worldwide and {rm['regional']} of {rm['regional_n']} in Sub-Saharan Africa (s3-partner-hhi-imports). "
+        "Among the peers, " + ", ".join(f"{names[i]}'s export HHI was {f(p['concentration'][i]['exports']['hhi'], 3)} with "
+                                        f"{p['concentration'][i]['exports']['top1_name']} at {f(p['concentration'][i]['exports']['top1_share'])}%"
+                                        for i in isos[1:]) + " (s3-concentration-table)."
+        + (" " + " ".join(f"{names[i]}'s {L} BACI data is incomplete, so its {L} figures are not reliable (s3-concentration-table)."
+                          for i in p["incomplete_peers_latest_year"])
+           if p["incomplete_peers_latest_year"] else ""),
+        "",
+        "[[chart:s3-partner-hhi-exports]]",
+        "",
+        "[[chart:s3-partner-hhi-imports]]",
+        "",
+        "[[chart:s3-concentration-table]]",
+        "",
+        "## 3.6 Twenty years: toward commodities, manufacturing or services?",
+        "",
+        f"Toward commodities. Primary commodities were {f(cm[y0]['Primary commodities'])}% of goods exports in {y0}, {f(cm[ym]['Primary commodities'])}% in "
+        f"{ym} and {f(cm[y1]['Primary commodities'])}% in {y1} (s3-composition-shift-table). Fuels plus other mining went from "
+        f"{f(exd[y0]['Fuels (HS 27)'] + exd[y0][mining_label])}% to {f(exd[y1]['Fuels (HS 27)'] + exd[y1][mining_label])}% of exports, while chemicals "
+        f"plus manufacturing fell from {f(exd[y0]['Chemicals'] + exd[y0]['Manufacturing'])}% to {f(exd[y1]['Chemicals'] + exd[y1]['Manufacturing'])}% and "
+        f"fish from {f(exd[y0]['Fish'])}% to {f(exd[y1]['Fish'])}% (s3-composition-shift-table). The import mix barely moved: manufacturing was "
+        f"{f(imd[y0]['Manufacturing'])}% of imports in {y0} and {f(imd[y1]['Manufacturing'])}% in {y1} (s3-composition-shift-table).",
+        "",
+        f"The manufactures share of exports fell from {f(manuf['SEN'][y0])}% to {f(manuf['SEN'][y1])}% (s3-commodity-shift). Senegal still exports more "
+        "manufactures than its peers, " + ", ".join(f"{names[i]} {f(manuf[i][y1])}%" for i in isos[1:]) + f" in {y1}, but the direction is the same "
+        "(s3-commodity-shift). In class, East Asia's RCA charts showed the opposite move, from apparel into machinery and electronics "
+        "(class, Sep 24, config/class_links.json).",
+        "",
+        f"Not toward services either. Services were {f(ss['sen_exports_first'])}% of total exports in {b['first_year']}, peaked at {f(ss['sen_exports_peak'])}% in "
+        f"{ss['sen_exports_peak_year']} and were {f(ss['sen_exports_latest'])}% in {b['latest_year']} (s3-services-share).",
+        "",
+        f"Oil is the newest force. Fuels were {f(fu['baci_hs27_share_start'])}% of goods exports in {o['start_year']} and "
+        f"{f(fu['baci_hs27_share_prev'])}% in {fu['baci_latest_year'] - 1}, when refined products were {f(fu['baci_refined_share_of_fuels_prev'])}% of "
+        f"fuel exports (s3-fuel-export-share). In {fu['baci_latest_year']} crude oil exports of "
+        f"{f(fu['baci_crude_usd_bn_latest'], 2)} billion dollars appeared in BACI and fuels reached {f(fu['baci_hs27_share_latest'])}% of exports "
+        f"(s3-fuel-export-share). Senegal's own {fu['comtrade_latest_year']} report, the only source for that year, puts crude at "
+        f"{f(fu['comtrade_crude_usd_bn_latest'], 2)} billion dollars and all fuels at {f(fu['comtrade_hs27_share_latest'])}% of exports, with gas exports of "
+        f"{f(fu['comtrade_gas_usd_bn_latest'], 2)} billion appearing for the first time (s3-fuel-exports-comtrade). On the same report, fuels and mining together "
+        f"were {f(ct_sh['Fuels and mining'])}% of goods exports in {ctl} (s3-structure-2025-comtrade). This is the backdrop for the case study in section 9.",
+        "",
+        "[[chart:s3-composition-shift-table]]",
+        "",
+        "[[chart:s3-commodity-shift]]",
+        "",
+        "[[chart:s3-services-share]]",
+        "",
+        "[[chart:s3-fuel-export-share]]",
+        "",
+        "[[chart:s3-fuel-exports-comtrade]]",
+        "",
+        "[[chart:s3-structure-2025-comtrade]]",
+        "",
+        "## A note on the data",
+        "",
+        f"Senegal's trade has three official-looking sizes. Over {dq['bop_years'][0]} to {dq['bop_years'][1]}, BACI's import figure for Senegal was "
+        f"{f(dq['imports_gap_bop_min'])}% to {f(dq['imports_gap_bop_max'])}% above the World Bank's balance-of-payments figure, with a median gap of "
+        f"{f(dq['imports_gap_bop_median'])}% (s3-baci-vs-wdi). Exports differ less, with a median gap of {f(dq['exports_gap_bop_median'])}% (s3-baci-vs-wdi). "
+        "BACI strips shipping costs out of import values, so valuation alone would make its figure smaller than Senegal's customs figure, not larger. "
+        "The gap comes from partners reporting more shipped to Senegal than Senegal records receiving, with China the largest piece (s3-import-partners). "
+        "Goods landing in Dakar for inland neighbours, under-recorded imports and timing differences are possible reasons, not findings. That is why this "
+        "section uses WDI for levels and BACI for shares.",
+        "",
+        f"Two more cautions. {y1} is the least complete BACI year, so its shares can move when CEPII revises. And in {ov['year']}, the one year both BACI and "
+        f"Senegal's Comtrade report cover, the largest difference in broad-group export shares is {f(ov['max_abs_points'])} points, in {ov['max_group']} "
+        "(s3-structure-2025-comtrade).",
+        "",
+        "[[chart:s3-baci-vs-wdi]]",
+        "",
+        "Row 3.7, whether Senegal's trade follows gravity, is answered on the gravity page.",
+        "",
+    ]
+    return "\n".join(T)
+
+
+def check_style(text: str, path: pathlib.Path) -> None:
+    bad = []
+    if "—" in text or "–" in text:
+        bad.append("em or en dash")
+    if ";" in text:
+        bad.append("semicolon")
+    if bad:
+        raise ValueError(f"{path}: site text contains {', '.join(bad)}")
+
+
+def main(facts: dict | None = None) -> None:
+    F = facts if facts is not None else load_facts()
+    # facts passed in memory may have int year keys, normalise through JSON
+    F = json.loads(json.dumps(c._clean(F)))
+    tk = takeaways(F)
+    ct = content(F)
+    tk_path = c.OUT / "takeaways.md"
+    ct_path = c.ROOT / "content" / "s3.md"
+    check_style(tk, tk_path)
+    check_style(ct, ct_path)
+    tk_path.write_text(tk, encoding="utf-8")
+    ct_path.parent.mkdir(exist_ok=True)
+    ct_path.write_text(ct, encoding="utf-8")
+    print("wrote", tk_path, "and", ct_path)
+
+
+if __name__ == "__main__":
+    main()

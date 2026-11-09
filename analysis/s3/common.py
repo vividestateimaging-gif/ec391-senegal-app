@@ -1,0 +1,260 @@
+"""Shared helpers for section 3 (openness and trade patterns).
+
+Every number on the site comes from data/clean/ or config/ through these
+scripts. Sources (URL and retrieved date) are read from data/MANIFEST.csv,
+never typed.
+"""
+from __future__ import annotations
+
+import json
+import pathlib
+
+import pandas as pd
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+CLEAN = ROOT / "data" / "clean"
+CONFIG = ROOT / "config"
+CHARTS = ROOT / "charts"
+OUT = ROOT / "analysis" / "s3"
+FACTS_DIR = OUT / "facts"
+
+SECTION = "3"
+FOCUS = "SEN"
+START_YEAR = 2003  # BACI 2002 is incomplete for Senegal (T1.2, G1.5)
+
+# ----------------------------------------------------------------------------
+# Peers and regions
+# ----------------------------------------------------------------------------
+
+def peers() -> dict:
+    with open(CONFIG / "peers.json", encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def peer_isos() -> list[str]:
+    p = peers()
+    return [p["focus"]] + list(p["default_peers"])
+
+
+def regions() -> pd.DataFrame:
+    """World Bank economies. Namibia's ISO2 is 'NA', so keep_default_na=False."""
+    return pd.read_csv(CLEAN / "regions.csv", keep_default_na=False)
+
+
+def economies() -> pd.DataFrame:
+    r = regions()
+    return r[r["is_aggregate"].astype(int) == 0].copy()
+
+
+def ssa_isos() -> set[str]:
+    e = economies()
+    return set(e.loc[e["region_code"] == "SSF", "iso3"])
+
+
+def country_names() -> dict[str, str]:
+    r = regions()
+    names = dict(zip(r["iso3"], r["country"]))
+    return names
+
+
+# ----------------------------------------------------------------------------
+# Manifest sources
+# ----------------------------------------------------------------------------
+
+def manifest() -> pd.DataFrame:
+    return pd.read_csv(ROOT / "data" / "MANIFEST.csv", dtype=str, keep_default_na=False)
+
+
+def _row_by_file_contains(fragment: str) -> pd.Series:
+    m = manifest()
+    hit = m[m["file"].str.contains(fragment, regex=False)]
+    if hit.empty:
+        raise KeyError(f"no manifest row whose file contains {fragment!r}")
+    return hit.iloc[0]
+
+
+def wdi_source(code: str, label: str | None = None) -> dict:
+    """Source entry for a WDI indicator pulled by T1.1 (data/raw/wdi/<code>/)."""
+    row = _row_by_file_contains(f"data/raw/wdi/{code}/")
+    name = f"World Bank WDI, {code}" + (f" ({label})" if label else "")
+    return {"name": name, "url": row["url"], "retrieved": row["retrieved"]}
+
+
+def baci_source() -> dict:
+    row = _row_by_file_contains("data/raw/baci/BACI_HS02_V202601.zip")
+    return {
+        "name": "CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB",
+        "url": row["url"],
+        "retrieved": row["retrieved"],
+    }
+
+
+def comtrade_source(fragment: str, label: str) -> dict:
+    """Source entry for one saved Comtrade keyless preview file (T1.2)."""
+    row = _row_by_file_contains(fragment)
+    return {"name": f"UN Comtrade public preview, Senegal as reporter ({label})",
+            "url": row["url"], "retrieved": row["retrieved"]}
+
+
+def wits_groups_source() -> dict:
+    row = _row_by_file_contains("T1.2_wits_ProductMetadataforSector.xlsx")
+    return {"name": "WITS product metadata, HS sector groups (basis of config/product_groups.csv)",
+            "url": row["url"], "retrieved": row["retrieved"]}
+
+
+def unctad_groups_source() -> dict:
+    row = _row_by_file_contains("DimSitcRev3Products_DsibSpecialGroupings_Hierarchy.pdf")
+    return {"name": "UNCTADstat product groups, SITC Rev. 3 (basis of the commodity vs manufacture split, HS2 approximation)",
+            "url": row["url"], "retrieved": row["retrieved"]}
+
+
+def regions_source() -> dict:
+    row = _row_by_file_contains("data/raw/wdi/country_metadata.json")
+    return {"name": "World Bank API country metadata (regions, aggregates)",
+            "url": row["url"], "retrieved": row["retrieved"]}
+
+
+# ----------------------------------------------------------------------------
+# Data loaders
+# ----------------------------------------------------------------------------
+
+def macro_trade() -> pd.DataFrame:
+    return pd.read_csv(CLEAN / "macro_trade.csv")
+
+
+def wdi_series(df: pd.DataFrame, code: str) -> pd.DataFrame:
+    """Return iso3, year, value for one indicator, dropping missing values."""
+    s = df[df["indicator_code"] == code][["iso3", "country", "year", "value"]].dropna(subset=["value"])
+    return s.sort_values(["iso3", "year"]).reset_index(drop=True)
+
+
+def gdp_usd() -> pd.DataFrame:
+    """WDI GDP in current USD (G1.3: every % of GDP uses WDI GDP)."""
+    g = pd.read_csv(CLEAN / "macro_gdp.csv")
+    g = g[g["indicator_code"] == "NY.GDP.MKTP.CD"][["iso3", "year", "value"]].dropna()
+    return g.rename(columns={"value": "gdp_usd"})
+
+
+def product_groups() -> pd.DataFrame:
+    """HS2 chapter grouping. hs_section columns are not used (G1.9)."""
+    pg = pd.read_csv(CONFIG / "product_groups.csv", dtype={"hs2": str})
+    pg["hs2"] = pg["hs2"].str.zfill(2)
+    return pg[["hs2", "hs2_name", "wits_sector", "commodity_or_manufacture", "broad_group", "sub_group"]]
+
+
+def sen_hs6() -> pd.DataFrame:
+    return pd.read_parquet(CLEAN / "trade_sen_hs6.parquet")
+
+
+def hs_names() -> pd.DataFrame | None:
+    """Optional HS4/HS6 name lookup (requested from data-puller). Returns None if absent."""
+    p = CLEAN / "hs_names.csv"
+    if not p.exists():
+        return None
+    return pd.read_csv(p, dtype=str)
+
+
+# ----------------------------------------------------------------------------
+# Ranks
+# ----------------------------------------------------------------------------
+
+def rank_of(values: pd.Series, iso3: str, ascending: bool) -> dict:
+    """Rank one economy within a Series indexed by iso3 (values for one year).
+
+    ascending=False means the highest value gets rank 1.
+    Returns the global rank of N and the Sub-Saharan Africa rank of N
+    (SSA membership from regions.csv). Aggregates must already be dropped.
+    """
+    v = values.dropna()
+    ranks = v.rank(ascending=ascending, method="min").astype(int)
+    ssa = ssa_isos()
+    v_ssa = v[v.index.isin(ssa)]
+    ranks_ssa = v_ssa.rank(ascending=ascending, method="min").astype(int)
+    out = {"global": int(ranks.get(iso3)) if iso3 in ranks.index else None,
+           "global_n": int(len(v)),
+           "regional": int(ranks_ssa.get(iso3)) if iso3 in ranks_ssa.index else None,
+           "regional_n": int(len(v_ssa))}
+    return out
+
+
+# ----------------------------------------------------------------------------
+# Chart and facts writers
+# ----------------------------------------------------------------------------
+
+REQUIRED = ["id", "section", "title", "type", "units", "data", "sources",
+            "note", "takeaway", "rubric_rows", "script"]
+
+
+def _clean(obj):
+    """Make numpy / pandas scalars JSON-safe and round floats."""
+    import math
+
+    import numpy as np
+
+    if isinstance(obj, dict):
+        return {k: _clean(v) for k, v in obj.items()}
+    if isinstance(obj, (list, tuple)):
+        return [_clean(v) for v in obj]
+    if isinstance(obj, (np.integer,)):
+        return int(obj)
+    if isinstance(obj, (np.floating, float)):
+        f = float(obj)
+        if math.isnan(f) or math.isinf(f):
+            return None
+        return round(f, 4)
+    if isinstance(obj, (np.bool_,)):
+        return bool(obj)
+    if isinstance(obj, pd.Timestamp):
+        return str(obj.date())
+    return obj
+
+
+def write_chart(chart: dict) -> pathlib.Path:
+    chart = dict(chart)
+    chart.setdefault("section", SECTION)
+    missing = [k for k in REQUIRED if chart.get(k) in (None, "", [], {})]
+    if missing:
+        raise ValueError(f"chart {chart.get('id')} missing {missing}")
+    if chart["type"] not in {"table", "radar", "treemap"}:
+        for k in ("x_label", "y_label"):
+            if not chart.get(k):
+                raise ValueError(f"chart {chart['id']} missing {k}")
+    for s in chart["sources"]:
+        for k in ("name", "url", "retrieved"):
+            if not s.get(k):
+                raise ValueError(f"chart {chart['id']} source missing {k}: {s}")
+    # Every country series carries its iso3
+    if chart["type"] in {"line", "bar", "stacked_bar", "scatter"}:
+        for s in chart["data"]["series"]:
+            if "iso3" not in s:
+                raise ValueError(f"chart {chart['id']} series {s.get('name')} lacks iso3")
+    path = CHARTS / f"{chart['id']}.json"
+    CHARTS.mkdir(exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(_clean(chart), fh, indent=1, ensure_ascii=False)
+        fh.write("\n")
+    return path
+
+
+def write_facts(name: str, facts: dict) -> pathlib.Path:
+    FACTS_DIR.mkdir(parents=True, exist_ok=True)
+    path = FACTS_DIR / f"{name}.json"
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(_clean(facts), fh, indent=1, ensure_ascii=False)
+        fh.write("\n")
+    return path
+
+
+def fmt(x, nd=1) -> str:
+    """Plain-English number: 1 decimal by default, thousands separators."""
+    if x is None:
+        return "n/a"
+    try:
+        xf = float(x)
+    except (TypeError, ValueError):
+        return str(x)
+    if round(xf, nd) == 0:
+        xf = 0.0  # avoid printing "-0.0"
+    if nd == 0:
+        return f"{xf:,.0f}"
+    return f"{xf:,.{nd}f}"

@@ -1,0 +1,656 @@
+{
+ "task": "T2.4 gravity",
+ "script": "analysis/gravity/gravity.py",
+ "years": [
+  2003,
+  2024
+ ],
+ "latest_cross_section": 2024,
+ "sample": {
+  "exporter": "SEN",
+  "grid_partner_years": 4923,
+  "dropped_no_gdp_partner_years": 511,
+  "dropped_no_gdp_export_share_pct": 0.1879,
+  "dropped_no_coords_partner_years": 472,
+  "dropped_no_coords_export_share_pct": 0.1627,
+  "dropped_partners_no_coords": [
+   "AIA",
+   "ANT",
+   "ATF",
+   "BES",
+   "BLM",
+   "CCK",
+   "COK",
+   "CUW",
+   "CXR",
+   "FLK",
+   "GIB",
+   "IOT",
+   "MSR",
+   "MYT",
+   "NFK",
+   "NIU",
+   "PCN",
+   "PSE",
+   "S19",
+   "SCG",
+   "SHN",
+   "SPM",
+   "SXM",
+   "TKL",
+   "WLF"
+  ],
+  "dropped_partners_no_gdp": [
+   "AIA",
+   "ANT",
+   "ASM",
+   "ATF",
+   "BES",
+   "BLM",
+   "CCK",
+   "COK",
+   "CUB",
+   "CXR",
+   "CYM",
+   "ERI",
+   "FLK",
+   "GIB",
+   "GRL",
+   "GUM",
+   "IOT",
+   "MNP",
+   "MSR",
+   "MYT",
+   "NFK",
+   "NIU",
+   "PCN",
+   "PRK",
+   "S19",
+   "SCG",
+   "SHN",
+   "SMR",
+   "SPM",
+   "SSD",
+   "SYR",
+   "TKL",
+   "VGB",
+   "WLF",
+   "YEM"
+  ],
+  "dropped_export_share_pct": 0.1884,
+  "partner_years": 4362,
+  "partners": 201,
+  "years": "2003-2024",
+  "zero_partner_years": 907,
+  "zero_share_pct": 20.7932
+ },
+ "bloc_check": {
+  "waemu_used": [
+   "BEN",
+   "BFA",
+   "CIV",
+   "GNB",
+   "MLI",
+   "NER",
+   "TGO"
+  ],
+  "ecowas_used": [
+   "BEN",
+   "BFA",
+   "CIV",
+   "CPV",
+   "GHA",
+   "GIN",
+   "GMB",
+   "GNB",
+   "LBR",
+   "MLI",
+   "NER",
+   "NGA",
+   "SLE",
+   "TGO"
+  ],
+  "waemu_in_desta_not_used": [],
+  "waemu_used_not_in_desta": [],
+  "ecowas_in_desta_not_used": [
+   "MRT"
+  ],
+  "ecowas_used_not_in_desta": [
+   "GIN"
+  ],
+  "ecowas_exits_after_sample": {
+   "BFA": "2025-01-29",
+   "MLI": "2025-01-29",
+   "NER": "2025-01-29"
+  }
+ },
+ "models": {
+  "ols_core": {
+   "label": "OLS, size and distance only",
+   "estimator": "OLS on log exports, positive flows",
+   "rhs": "ln_gdp + ln_dist",
+   "coef": {
+    "ln_gdp": {
+     "coef": 0.7716,
+     "se": 0.0733,
+     "p": 0.0,
+     "ci_low": 0.628,
+     "ci_high": 0.9152,
+     "se_type": "clustered by partner",
+     "plain_english": "A partner with 10% more GDP buys about 7.6% more from Senegal (elasticity 0.77). Exports scale less than one for one with partner size. Effect is statistically clear (p below 0.01)."
+    },
+    "ln_dist": {
+     "coef": -2.3743,
+     "se": 0.2091,
+     "p": 0.0,
+     "ci_low": -2.7841,
+     "ci_high": -1.9646,
+     "se_type": "clustered by partner",
+     "plain_english": "A partner 10% farther from Dakar buys about 20.3% less (elasticity -2.37). Doubling the distance cuts exports by about 81%. Effect is statistically clear (p below 0.01)."
+    }
+   },
+   "nobs": 3455,
+   "r2": 0.3902,
+   "partners": 193
+  },
+  "ols_full": {
+   "label": "OLS, full (her template)",
+   "estimator": "OLS on log exports, positive flows",
+   "rhs": "ln_gdp + ln_dist + border + colony_fra + ecowas + waemu",
+   "coef": {
+    "ln_gdp": {
+     "coef": 0.8222,
+     "se": 0.0703,
+     "p": 0.0,
+     "ci_low": 0.6845,
+     "ci_high": 0.9599,
+     "se_type": "clustered by partner",
+     "plain_english": "A partner with 10% more GDP buys about 8.2% more from Senegal (elasticity 0.82). Exports scale almost one for one with partner size. Effect is statistically clear (p below 0.01)."
+    },
+    "ln_dist": {
+     "coef": -1.1659,
+     "se": 0.3449,
+     "p": 0.0007,
+     "ci_low": -1.842,
+     "ci_high": -0.4899,
+     "se_type": "clustered by partner",
+     "plain_english": "A partner 10% farther from Dakar buys about 10.5% less (elasticity -1.17). Doubling the distance cuts exports by about 55%. Effect is statistically clear (p below 0.01)."
+    },
+    "border": {
+     "coef": 2.2479,
+     "se": 0.727,
+     "p": 0.002,
+     "ci_low": 0.823,
+     "ci_high": 3.6728,
+     "se_type": "clustered by partner",
+     "plain_english": "A land neighbour buys about 9.5 times what its GDP, distance and bloc membership predict (exp(2.25) = 9.47). Effect is statistically clear (p below 0.01), with only five neighbours behind it."
+    },
+    "colony_fra": {
+     "coef": 2.3028,
+     "se": 0.1361,
+     "p": 0.0,
+     "ci_low": 2.0362,
+     "ci_high": 2.5695,
+     "se_type": "HC1 robust (single-partner dummy)",
+     "plain_english": "France buys about 10.0 times what its size and distance predict (exp(2.30) = 10.00). One partner carries this estimate, so it is really a France effect. Effect is statistically clear (p below 0.01)."
+    },
+    "ecowas": {
+     "coef": 2.6183,
+     "se": 0.7023,
+     "p": 0.0002,
+     "ci_low": 1.2418,
+     "ci_high": 3.9947,
+     "se_type": "clustered by partner",
+     "plain_english": "An ECOWAS partner buys about 13.7 times what its size and distance predict (exp(2.62) = 13.71). Effect is statistically clear (p below 0.01)."
+    },
+    "waemu": {
+     "coef": 1.5967,
+     "se": 0.3929,
+     "p": 0.0,
+     "ci_low": 0.8266,
+     "ci_high": 2.3667,
+     "se_type": "clustered by partner",
+     "plain_english": "A WAEMU partner, which also uses the CFA franc, buys about 4.9 times more on top of the ECOWAS effect (exp(1.60) = 4.94). ECOWAS plus WAEMU together: 67.7 times. The extra WAEMU effect is statistically clear (p below 0.01). Common currency and WAEMU membership are the same partners, so this one number carries both."
+    }
+   },
+   "nobs": 3455,
+   "r2": 0.4494,
+   "partners": 193
+  },
+  "ppml_core": {
+   "label": "PPML, size and distance only",
+   "estimator": "Poisson pseudo-ML on exports in levels, zeros kept",
+   "rhs": "ln_gdp + ln_dist",
+   "coef": {
+    "ln_gdp": {
+     "coef": 0.5937,
+     "se": 0.0653,
+     "p": 0.0,
+     "ci_low": 0.4656,
+     "ci_high": 0.7217,
+     "se_type": "clustered by partner",
+     "plain_english": "A partner with 10% more GDP buys about 5.8% more from Senegal (elasticity 0.59). Exports scale less than one for one with partner size. Effect is statistically clear (p below 0.01)."
+    },
+    "ln_dist": {
+     "coef": -1.6138,
+     "se": 0.1753,
+     "p": 0.0,
+     "ci_low": -1.9573,
+     "ci_high": -1.2702,
+     "se_type": "clustered by partner",
+     "plain_english": "A partner 10% farther from Dakar buys about 14.3% less (elasticity -1.61). Doubling the distance cuts exports by about 67%. Effect is statistically clear (p below 0.01)."
+    }
+   },
+   "nobs": 4362,
+   "r2": 0.1365,
+   "partners": 201
+  },
+  "ppml_full": {
+   "label": "PPML, full (keeps zeros)",
+   "estimator": "Poisson pseudo-ML on exports in levels, zeros kept",
+   "rhs": "ln_gdp + ln_dist + border + colony_fra + ecowas + waemu",
+   "coef": {
+    "ln_gdp": {
+     "coef": 0.7161,
+     "se": 0.0757,
+     "p": 0.0,
+     "ci_low": 0.5677,
+     "ci_high": 0.8644,
+     "se_type": "clustered by partner",
+     "plain_english": "A partner with 10% more GDP buys about 7.1% more from Senegal (elasticity 0.72). Exports scale less than one for one with partner size. Effect is statistically clear (p below 0.01)."
+    },
+    "ln_dist": {
+     "coef": -0.6114,
+     "se": 0.3239,
+     "p": 0.0591,
+     "ci_low": -1.2463,
+     "ci_high": 0.0235,
+     "se_type": "clustered by partner",
+     "plain_english": "A partner 10% farther from Dakar buys about 5.7% less (elasticity -0.61). Doubling the distance cuts exports by about 35%. Effect is borderline (p = 0.06)."
+    },
+    "border": {
+     "coef": 2.4781,
+     "se": 0.4335,
+     "p": 0.0,
+     "ci_low": 1.6283,
+     "ci_high": 3.3278,
+     "se_type": "clustered by partner",
+     "plain_english": "A land neighbour buys about 11.9 times what its GDP, distance and bloc membership predict (exp(2.48) = 11.92). Effect is statistically clear (p below 0.01), with only five neighbours behind it."
+    },
+    "colony_fra": {
+     "coef": 0.4119,
+     "se": 0.1425,
+     "p": 0.0039,
+     "ci_low": 0.1325,
+     "ci_high": 0.6912,
+     "se_type": "HC1 robust (single-partner dummy)",
+     "plain_english": "France buys about 1.5 times what its size and distance predict (exp(0.41) = 1.51). One partner carries this estimate, so it is really a France effect. Effect is statistically clear (p below 0.01)."
+    },
+    "ecowas": {
+     "coef": 0.7167,
+     "se": 0.4799,
+     "p": 0.1354,
+     "ci_low": -0.224,
+     "ci_high": 1.6574,
+     "se_type": "clustered by partner",
+     "plain_english": "An ECOWAS partner buys about 2.0 times what its size and distance predict (exp(0.72) = 2.05). Effect is not distinguishable from zero (p = 0.14)."
+    },
+    "waemu": {
+     "coef": 1.6084,
+     "se": 0.317,
+     "p": 0.0,
+     "ci_low": 0.987,
+     "ci_high": 2.2298,
+     "se_type": "clustered by partner",
+     "plain_english": "A WAEMU partner, which also uses the CFA franc, buys about 5.0 times more on top of the ECOWAS effect (exp(1.61) = 4.99). ECOWAS plus WAEMU together: 10.2 times. The extra WAEMU effect is statistically clear (p below 0.01). Common currency and WAEMU membership are the same partners, so this one number carries both."
+    }
+   },
+   "nobs": 4362,
+   "r2": 0.6084,
+   "partners": 201
+  }
+ },
+ "yearly": [
+  {
+   "year": 2003,
+   "n": 115,
+   "core_dist": -2.5492,
+   "core_dist_se": 0.335,
+   "core_gdp": 0.6782,
+   "core_r2": 0.3217,
+   "full_dist": -1.4271,
+   "full_dist_se": 0.5325,
+   "full_gdp": 0.7361,
+   "full_r2": 0.397
+  },
+  {
+   "year": 2004,
+   "n": 147,
+   "core_dist": -2.2045,
+   "core_dist_se": 0.272,
+   "core_gdp": 0.5513,
+   "core_r2": 0.3703,
+   "full_dist": -1.0636,
+   "full_dist_se": 0.4948,
+   "full_gdp": 0.6032,
+   "full_r2": 0.4508
+  },
+  {
+   "year": 2005,
+   "n": 146,
+   "core_dist": -2.4246,
+   "core_dist_se": 0.2989,
+   "core_gdp": 0.6438,
+   "core_r2": 0.3321,
+   "full_dist": -1.1772,
+   "full_dist_se": 0.5637,
+   "full_gdp": 0.6961,
+   "full_r2": 0.3992
+  },
+  {
+   "year": 2006,
+   "n": 153,
+   "core_dist": -2.2047,
+   "core_dist_se": 0.2675,
+   "core_gdp": 0.6277,
+   "core_r2": 0.3301,
+   "full_dist": -0.8495,
+   "full_dist_se": 0.4596,
+   "full_gdp": 0.7105,
+   "full_r2": 0.4108
+  },
+  {
+   "year": 2007,
+   "n": 157,
+   "core_dist": -2.0907,
+   "core_dist_se": 0.2402,
+   "core_gdp": 0.5758,
+   "core_r2": 0.3378,
+   "full_dist": -0.7944,
+   "full_dist_se": 0.4067,
+   "full_gdp": 0.6591,
+   "full_r2": 0.4195
+  },
+  {
+   "year": 2008,
+   "n": 160,
+   "core_dist": -1.8618,
+   "core_dist_se": 0.2729,
+   "core_gdp": 0.6608,
+   "core_r2": 0.333,
+   "full_dist": -0.1677,
+   "full_dist_se": 0.4118,
+   "full_gdp": 0.7544,
+   "full_r2": 0.454
+  },
+  {
+   "year": 2009,
+   "n": 159,
+   "core_dist": -2.1238,
+   "core_dist_se": 0.26,
+   "core_gdp": 0.6456,
+   "core_r2": 0.3602,
+   "full_dist": -0.7501,
+   "full_dist_se": 0.4232,
+   "full_gdp": 0.7141,
+   "full_r2": 0.4416
+  },
+  {
+   "year": 2010,
+   "n": 158,
+   "core_dist": -2.2646,
+   "core_dist_se": 0.2688,
+   "core_gdp": 0.7208,
+   "core_r2": 0.3775,
+   "full_dist": -0.8636,
+   "full_dist_se": 0.4535,
+   "full_gdp": 0.7858,
+   "full_r2": 0.459
+  },
+  {
+   "year": 2011,
+   "n": 162,
+   "core_dist": -2.1929,
+   "core_dist_se": 0.2472,
+   "core_gdp": 0.6814,
+   "core_r2": 0.3855,
+   "full_dist": -0.9003,
+   "full_dist_se": 0.4203,
+   "full_gdp": 0.7521,
+   "full_r2": 0.451
+  },
+  {
+   "year": 2012,
+   "n": 160,
+   "core_dist": -2.2734,
+   "core_dist_se": 0.2585,
+   "core_gdp": 0.7534,
+   "core_r2": 0.4145,
+   "full_dist": -0.9458,
+   "full_dist_se": 0.4102,
+   "full_gdp": 0.8172,
+   "full_r2": 0.4895
+  },
+  {
+   "year": 2013,
+   "n": 162,
+   "core_dist": -2.3333,
+   "core_dist_se": 0.24,
+   "core_gdp": 0.6799,
+   "core_r2": 0.3775,
+   "full_dist": -1.3493,
+   "full_dist_se": 0.4037,
+   "full_gdp": 0.7352,
+   "full_r2": 0.4249
+  },
+  {
+   "year": 2014,
+   "n": 165,
+   "core_dist": -2.3313,
+   "core_dist_se": 0.228,
+   "core_gdp": 0.755,
+   "core_r2": 0.4683,
+   "full_dist": -1.4073,
+   "full_dist_se": 0.4015,
+   "full_gdp": 0.8011,
+   "full_r2": 0.5156
+  },
+  {
+   "year": 2015,
+   "n": 162,
+   "core_dist": -2.8507,
+   "core_dist_se": 0.2825,
+   "core_gdp": 0.9132,
+   "core_r2": 0.4424,
+   "full_dist": -1.9779,
+   "full_dist_se": 0.4885,
+   "full_gdp": 0.9367,
+   "full_r2": 0.4773
+  },
+  {
+   "year": 2016,
+   "n": 162,
+   "core_dist": -2.5642,
+   "core_dist_se": 0.263,
+   "core_gdp": 0.8491,
+   "core_r2": 0.3928,
+   "full_dist": -1.6169,
+   "full_dist_se": 0.4409,
+   "full_gdp": 0.8798,
+   "full_r2": 0.4325
+  },
+  {
+   "year": 2017,
+   "n": 164,
+   "core_dist": -2.6366,
+   "core_dist_se": 0.2696,
+   "core_gdp": 0.9251,
+   "core_r2": 0.464,
+   "full_dist": -1.6427,
+   "full_dist_se": 0.4665,
+   "full_gdp": 0.9621,
+   "full_r2": 0.5047
+  },
+  {
+   "year": 2018,
+   "n": 167,
+   "core_dist": -2.4192,
+   "core_dist_se": 0.3279,
+   "core_gdp": 0.8874,
+   "core_r2": 0.4019,
+   "full_dist": -1.0767,
+   "full_dist_se": 0.5651,
+   "full_gdp": 0.9395,
+   "full_r2": 0.4604
+  },
+  {
+   "year": 2019,
+   "n": 163,
+   "core_dist": -2.6609,
+   "core_dist_se": 0.2405,
+   "core_gdp": 0.9635,
+   "core_r2": 0.443,
+   "full_dist": -1.8141,
+   "full_dist_se": 0.4242,
+   "full_gdp": 0.9757,
+   "full_r2": 0.4811
+  },
+  {
+   "year": 2020,
+   "n": 164,
+   "core_dist": -2.5154,
+   "core_dist_se": 0.2871,
+   "core_gdp": 1.0242,
+   "core_r2": 0.4481,
+   "full_dist": -1.2131,
+   "full_dist_se": 0.4851,
+   "full_gdp": 1.0645,
+   "full_r2": 0.5041
+  },
+  {
+   "year": 2021,
+   "n": 159,
+   "core_dist": -2.7861,
+   "core_dist_se": 0.3033,
+   "core_gdp": 1.0178,
+   "core_r2": 0.434,
+   "full_dist": -1.8493,
+   "full_dist_se": 0.5314,
+   "full_gdp": 1.0393,
+   "full_r2": 0.4688
+  },
+  {
+   "year": 2022,
+   "n": 157,
+   "core_dist": -2.3399,
+   "core_dist_se": 0.3168,
+   "core_gdp": 0.7529,
+   "core_r2": 0.3346,
+   "full_dist": -1.1504,
+   "full_dist_se": 0.5467,
+   "full_gdp": 0.7799,
+   "full_r2": 0.3913
+  },
+  {
+   "year": 2023,
+   "n": 156,
+   "core_dist": -2.5378,
+   "core_dist_se": 0.3639,
+   "core_gdp": 0.851,
+   "core_r2": 0.368,
+   "full_dist": -1.4971,
+   "full_dist_se": 0.6329,
+   "full_gdp": 0.8763,
+   "full_r2": 0.4097
+  },
+  {
+   "year": 2024,
+   "n": 157,
+   "core_dist": -2.7444,
+   "core_dist_se": 0.3072,
+   "core_gdp": 1.0939,
+   "core_r2": 0.4154,
+   "full_dist": -1.4256,
+   "full_dist_se": 0.5329,
+   "full_gdp": 1.1275,
+   "full_r2": 0.4659
+  }
+ ],
+ "peers": [
+  {
+   "iso3": "SEN",
+   "name": "Senegal",
+   "dist": -2.3743,
+   "dist_se": 0.2091,
+   "gdp": 0.7716,
+   "gdp_se": 0.0733,
+   "n": 3455,
+   "r2": 0.3902,
+   "partners": 193,
+   "capital_point": "Dakar",
+   "coord_check": "ok (within 50 km)"
+  },
+  {
+   "iso3": "CIV",
+   "name": "Côte d'Ivoire",
+   "dist": -2.6465,
+   "dist_se": 0.2394,
+   "gdp": 1.0731,
+   "gdp_se": 0.0782,
+   "n": 3466,
+   "r2": 0.5046,
+   "partners": 192,
+   "capital_point": "Yamoussoukro",
+   "coord_check": "label differs: World Bank names Yamoussoukro but its point is 2 km from Abidjan and 215 km from Yamoussoukro"
+  },
+  {
+   "iso3": "GHA",
+   "name": "Ghana",
+   "dist": -2.3207,
+   "dist_se": 0.1895,
+   "gdp": 1.3207,
+   "gdp_se": 0.0599,
+   "n": 3347,
+   "r2": 0.5594,
+   "partners": 193,
+   "capital_point": "Accra",
+   "coord_check": "ok (within 50 km)"
+  },
+  {
+   "iso3": "MLI",
+   "name": "Mali",
+   "dist": -1.5623,
+   "dist_se": 0.315,
+   "gdp": 0.9298,
+   "gdp_se": 0.082,
+   "n": 2861,
+   "r2": 0.3291,
+   "partners": 189,
+   "capital_point": "Bamako",
+   "coord_check": "check: World Bank point is 115 km from the nearest Natural Earth capital (Bamako)"
+  }
+ ],
+ "latest_year_fit": {
+  "year": 2024,
+  "r2_pred_vs_obs_full_ols": 0.4549,
+  "n_partners": 157,
+  "bivariate_distance_slope": -1.8118,
+  "bivariate_r2": 0.109
+ },
+ "benchmarks": {
+  "ramondo_2000": -1.12,
+  "ramondo_2024": -1.46,
+  "feyrer": -0.46,
+  "source": "EC391 gravity lecture deck (Ramondo, Oct 27 2026), file 51 CAS_EC_391_gravity.pdf in the class folder, slides 8 and 27. Recorded in reviews/wave1/T1.9.md and re-read from the deck text by T2.4 on 2026-11-08."
+ },
+ "benchmark_phrase_full_ols": "between Ramondo's two world-sample estimates (-1.12 for 2000 and -1.46 for 2024, class slide 8) and about 2.5 times Feyrer's Suez sea-distance estimate of -0.46 (slide 27)",
+ "benchmark_phrase_core_ols": "steeper than both of Ramondo's world-sample estimates (-1.12 for 2000 and -1.46 for 2024, class slide 8) and about 5.2 times Feyrer's Suez sea-distance estimate of -0.46 (slide 27)",
+ "charts": [
+  "gravity-coefficients.json",
+  "gravity-distance-elasticity-by-year.json",
+  "gravity-distance-scatter.json",
+  "gravity-partner-residuals.json",
+  "gravity-peer-distance-elasticity.json",
+  "gravity-predicted-vs-observed.json"
+ ]
+}

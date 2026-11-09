@@ -79,10 +79,29 @@ while [ "$round" -lt "$MAX_ROUNDS" ]; do
   echo "$out" | tail -25
   echo "$out" | tail -15 | sed 's/^/    /' >> "$LOG"
 
-  if echo "$out" | grep -qiE "usage limit|rate limit|limit reached|resets at|429"; then
-    echo "Usage limit hit. Sleeping $((LIMIT_SLEEP / 60)) minutes, then resuming."
-    echo "- $(date '+%H:%M') usage limit, sleeping" >> "$LOG"
-    sleep "$LIMIT_SLEEP"
+  # Any kind of usage cap ("session limit", "usage limit", "weekly limit", "rate limit").
+  # A capped round doesn't count toward MAX_ROUNDS, and we wait until the reset
+  # time Claude reports (plus 3 minutes), or LIMIT_SLEEP if no time is given.
+  if echo "$out" | grep -qiE "hit your .*limit|session limit|usage limit|weekly limit|rate limit|limit reached|resets [0-9]|resets at|429"; then
+    round=$((round - 1))
+    wait_s=$($PY - "$out" "$LIMIT_SLEEP" <<'PYEOF'
+import re, sys, datetime
+text, default = sys.argv[1], int(sys.argv[2])
+m = re.search(r"resets\s+(?:at\s+)?(\d{1,2})(?::(\d{2}))?\s*([ap]m)", text, re.I)
+if not m:
+    print(default); sys.exit()
+h, mi, ap = int(m.group(1)), int(m.group(2) or 0), m.group(3).lower()
+h = h % 12 + (12 if ap == "pm" else 0)
+now = datetime.datetime.now()
+reset = now.replace(hour=h, minute=mi, second=0, microsecond=0)
+if reset <= now:
+    reset += datetime.timedelta(days=1)
+print(int((reset - now).total_seconds()) + 180)
+PYEOF
+)
+    echo "Usage limit hit. Sleeping $((wait_s / 60)) minutes (until it resets), then resuming."
+    echo "- $(date '+%H:%M') usage limit, sleeping $((wait_s / 60)) min" >> "$LOG"
+    sleep "$wait_s"
     continue
   fi
   if [ "$code" -ne 0 ]; then

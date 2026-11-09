@@ -1,0 +1,161 @@
+{
+  "years": {
+    "pwt": 2023,
+    "rents": 2021,
+    "trade": 2024
+  },
+  "capital_per_worker": {
+    "SEN": 39760.0,
+    "CIV": 40246.0,
+    "GHA": 46135.0,
+    "MLI": 13542.0,
+    "SSA_median": 35283.0,
+    "World_median": 213172.0
+  },
+  "capital_per_worker_rank": {
+    "global": 147,
+    "global_n": 175,
+    "regional": 21,
+    "regional_n": 45
+  },
+  "human_capital": {
+    "SEN": 1.72,
+    "CIV": 1.74,
+    "GHA": 2.66,
+    "MLI": 1.48,
+    "SSA_median": 1.91,
+    "World_median": 2.86
+  },
+  "human_capital_rank": {
+    "global": 135,
+    "global_n": 145,
+    "regional": 27,
+    "regional_n": 37
+  },
+  "medians_n": {
+    "n_kl": 175,
+    "n_kl_ssa": 45,
+    "n_hc": 145,
+    "n_hc_ssa": 37
+  },
+  "kl_ratio_to_ssa_median": 1.13,
+  "kl_ratio_to_world_median": 0.19,
+  "kl_vs_peers": {
+    "CIV": 0.99,
+    "GHA": 0.86,
+    "MLI": 2.94
+  },
+  "capital_per_worker_growth_pct": {
+    "SEN": 69.1,
+    "CIV": 101.3,
+    "GHA": 42.4,
+    "MLI": 165.6
+  },
+  "abundance_ratios": {
+    "SEN": {
+      "Labour (persons engaged)": 4.54,
+      "Physical capital (capital stock)": 0.84,
+      "Human capital (hc x persons engaged)": 2.9
+    },
+    "CIV": {
+      "Labour (persons engaged)": 2.85,
+      "Physical capital (capital stock)": 0.54,
+      "Human capital (hc x persons engaged)": 1.85
+    },
+    "GHA": {
+      "Labour (persons engaged)": 2.74,
+      "Physical capital (capital stock)": 0.59,
+      "Human capital (hc x persons engaged)": 2.71
+    },
+    "MLI": {
+      "Labour (persons engaged)": 5.41,
+      "Physical capital (capital stock)": 0.34,
+      "Human capital (hc x persons engaged)": 2.98
+    },
+    "SSF": {
+      "Labour (persons engaged)": 4.04,
+      "Physical capital (capital stock)": 0.95,
+      "Human capital (hc x persons engaged)": 2.96
+    }
+  },
+  "abundance_n": {
+    "labour_capital": 175,
+    "human_capital": 144
+  },
+  "ho_flags": {
+    "labour_abundant": true,
+    "capital_scarce": true,
+    "human_capital_scarce": false
+  },
+  "rents_pct_gdp": {
+    "SEN": 4.4,
+    "CIV": 4.7,
+    "GHA": 13.3,
+    "MLI": 18.4,
+    "SSF": 10.0,
+    "WLD": 3.1
+  },
+  "rents_rank": {
+    "global": 73,
+    "global_n": 197,
+    "regional": 33,
+    "regional_n": 46
+  },
+  "rents_ssa_median": 7.4,
+  "rents_components_sen": {
+    "oil": 0.0,
+    "gas": 0.0026,
+    "mineral": 2.8957,
+    "forest": 1.5033,
+    "coal": 0.0,
+    "total": 4.4016
+  },
+  "rents_sen_avg_2003_2021": 3.1,
+  "fuel_share_pct": {
+    "SEN": 31.0,
+    "CIV": 12.3,
+    "GHA": 26.5,
+    "MLI": 10.1,
+    "SSA_median": 4.2,
+    "World_median": 5.1
+  },
+  "fuel_share_rank": {
+    "global": 40,
+    "global_n": 212,
+    "regional": 10,
+    "regional_n": 48
+  },
+  "literacy": {
+    "SEN": {
+      "value": 50.4,
+      "year": 2023
+    },
+    "CIV": {
+      "value": 50.0,
+      "year": 2021
+    },
+    "GHA": {
+      "value": 76.5,
+      "year": 2021
+    },
+    "MLI": {
+      "value": 35.6,
+      "year": 2024
+    },
+    "SSF": {
+      "value": 68.7,
+      "year": 2024
+    },
+    "WLD": {
+      "value": 87.7,
+      "year": 2024
+    }
+  },
+  "literacy_rank": {
+    "global": 110,
+    "global_n": 119,
+    "regional": 31,
+    "regional_n": 39,
+    "window_from": 2016
+  }
+}

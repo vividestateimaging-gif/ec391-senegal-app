@@ -1,0 +1,96 @@
+{
+  "_about": "Documented mapping for the gravity dummies and the class benchmarks used by analysis/gravity/gravity.py. Every partner list below is coded from an approved source named next to it (the 'where' field says where in the source). The script looks up each source's retrieved date in data/MANIFEST.csv by URL and stops if the URL is not there. Nothing in this file is coded from memory. See the 'french_language' block for the one dummy that has no approved basis yet.",
+
+  "border": {
+    "description": "1 if the partner shares a land border with Senegal. Senegal's land neighbours are Mauritania, Mali, Guinea, Guinea-Bissau and The Gambia (an enclave inside Senegal).",
+    "partners": ["MRT", "MLI", "GIN", "GNB", "GMB"],
+    "sources": [
+      {
+        "code": "WB-OV",
+        "name": "World Bank, Senegal country overview",
+        "url": "https://www.worldbank.org/en/country/senegal/overview",
+        "where": "Opening paragraph on location and borders. Quoted in research/profile-brief.md, facts table row 'Land neighbours' [WB-OV, C02].",
+        "raw_file": "data/raw/worldbank/T1.6/wb_senegal_country_overview.html"
+      },
+      {
+        "code": "WTO-TPR03",
+        "name": "WTO Trade Policy Review WT/TPR/S/119, Senegal (2003), Chapter I",
+        "url": "https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc",
+        "where": "Chapter I paras 1 to 6: Mauritania to the north, Mali to the east, Guinea and Guinea-Bissau to the south, The Gambia enclave. Quoted in research/profile-brief.md, 'Borders' paragraph [WTO-TPR03, C03].",
+        "raw_file": "data/raw/wto/T1.6/wto_tpr_s119_ch1_senegal_2003.doc"
+      }
+    ],
+    "note": "Cabo Verde shares only a sea border with Senegal (World Bank CPF FY20-24) and is coded 0."
+  },
+
+  "colony_france": {
+    "description": "1 if the partner was Senegal's colonial power. Senegal gained independence from France in 1960, so this is a single-partner dummy for France.",
+    "partners": ["FRA"],
+    "sources": [
+      {
+        "code": "WB-CPF20",
+        "name": "World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",
+        "url": "https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf",
+        "where": "PDF page 9: 'Senegal has had three peaceful political transitions and four presidents since gaining its independence from France in 1960'.",
+        "raw_file": "data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf"
+      },
+      {
+        "code": "WB-CAE06",
+        "name": "World Bank IEG, Senegal Country Assistance Evaluation (2006)",
+        "url": "https://documents.worldbank.org/curated/en/254461468166495238/pdf/36286.pdf",
+        "where": "PDF page 15: 'When Senegal gained independence from France in 1960, conditions looked reasonably favorable for economic development'.",
+        "raw_file": "data/raw/worldbank/T1.6/wb_ieg_cae_2006.pdf"
+      }
+    ],
+    "note": "In the CEPII Gravity dataset this corresponds to the pair variable 'col45' or 'col_dep_ever' for the SEN-FRA pair. France is one partner, so the dummy acts like a France fixed effect and its clustered standard error is not meaningful. The script reports the heteroskedasticity-robust (HC1) standard error for this row and says so in the table."
+  },
+
+  "french_language": {
+    "description": "1 if the partner shares French as an official language. NOT CODED in this version.",
+    "partners": null,
+    "status": "not coded, waits on CEPII Gravity (comlang_off), decision G1.8 pending Ramondo",
+    "why": "No file in data/clean/ carries official languages. World Bank country metadata (the source of regions.csv) has region, income group, lending type and capital coordinates only. SOURCES.md names 'WDI country metadata and her lecture' as the fallback, but neither lists partner languages, and the rules forbid hand-coding a dummy from memory. The coefficient on common language therefore waits for the CEPII Gravity dataset. The class link one-liner that promises a French-language test should be read as pending."
+  },
+
+  "blocs": {
+    "description": "WAEMU and ECOWAS membership for 2003 to 2024 is built in the script from config/peers.json (bloc_facts members plus the ecowas_exit flags, which restore Burkina Faso, Mali and Niger for years before their 29 Jan 2025 exit) and cross-checked against data/clean/policy_agreements_dyads_sen.csv (DESTA v2.3, treaties 688 and 688+1 for WAEMU, 367 for ECOWAS). Guinea is added to ECOWAS (DESTA omits it, the WTO RTA database lists it). Mauritania is not an ECOWAS member in the sample years (it withdrew in 2000, recorded in DESTA's withdrawal file but not flagged in the clean dyads file).",
+    "common_currency": "Every WAEMU partner uses the CFA franc issued by the BCEAO and no other partner does, so 'common currency' and 'same WAEMU membership' are the same column for Senegal. The script uses one WAEMU dummy and labels it as both.",
+    "sources": [
+      {
+        "code": "WTO-RTA",
+        "name": "WTO RTA database, full RTA list export (RTA 36 ECOWAS, RTA 97 WAEMU)",
+        "url": "https://rtais.wto.org/UI/ExportAllRTAList.aspx",
+        "where": "Sheet AllRTAs, parties of RTA 36 and RTA 97. Verified by T1.5 in config/peers.json and data/clean/policy_blocs.csv."
+      },
+      {
+        "code": "BCEAO-UMOA",
+        "name": "BCEAO, Presentation de l'UMOA (WAEMU members and the CFA franc)",
+        "url": "https://www.bceao.int/fr/content/presentation-de-lumoa",
+        "where": "List of the eight member states of the monetary union. Used in config/peers.json bloc_facts.WAEMU."
+      },
+      {
+        "code": "DESTA",
+        "name": "DESTA v2.3 dyadic list of treaties (Sept 2025)",
+        "url": "https://www.designoftradeagreements.org/media/filer_public/6a/45/6a454835-eef1-44c4-8af2-5557a9552167/desta_list_of_treaties_02_03_dyads.csv",
+        "where": "Senegal pairs for treaties 688, 688+1 and 367, via data/clean/policy_agreements_dyads_sen.csv."
+      }
+    ]
+  },
+
+  "class_benchmarks": {
+    "description": "Reference estimates from class, used only as comparison lines. They are not our data.",
+    "source": "EC391 gravity lecture deck (Ramondo, Oct 27 2026), file 51 CAS_EC_391_gravity.pdf in the class folder, slides 8 and 27. Recorded in reviews/wave1/T1.9.md and re-read from the deck text by T2.4 on 2026-11-08.",
+    "ramondo_slide8": {
+      "note": "OLS of log bilateral trade on log distance, log exporter GDP and log importer GDP. Slide source line: 'CEPII trade data and UN COMTRADE'.",
+      "estimates": [
+        {"year": 2000, "distance_elasticity": -1.12, "se": 0.03, "gdp_exporter": 1.11, "gdp_importer": 0.98, "r2": 0.77, "obs": 1560},
+        {"year": 2024, "distance_elasticity": -1.46, "se": 0.02, "gdp_exporter": 1.35, "gdp_importer": 1.00, "r2": 0.63, "obs": 23790}
+      ]
+    },
+    "feyrer_slide27": {
+      "note": "Feyrer, Suez Canal closure 1967-1975 as a natural experiment. First stage: log trade on log sea distance with country-pair and year effects. Slide 26 states it as: a 10% fall in ocean distance raises trade by about 5%.",
+      "distance_elasticity": -0.46,
+      "reading": "Feyrer (2009), The 1967-75 Suez Canal closure: Lessons for trade and the trade-income link, VOX-EU (optional reading listed in config/class_links.json)"
+    }
+  }
+}

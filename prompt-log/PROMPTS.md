@@ -338,3 +338,683 @@ I did not create a progress file, as instructed. The MCP server instruction bloc
 <usage><subagent_tokens>11776</subagent_tokens><tool_uses>2</tool_uses><duration_ms>4574</duration_ms></usage>
 </task-notification>
 ````
+
+### 2026-11-08 13:37 | Cayden Khullar | human prompt | session a8893c19-f682-4f08-aab8-f685181358c6
+
+```text
+test prompt here
+```
+
+### 2026-11-08 13:39 | Cayden Khullar | human prompt | session 6199e154-407e-40a3-8692-5d15779dbe00
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 13:49 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | T2.5 RCA and Heckscher-Ohlin | session 6199e154-407e-40a3-8692-5d15779dbe00
+
+```text
+Queue task T2.5: Comparative advantage and Heckscher-Ohlin (section 4) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator started you in round 1 of the unattended run on 2026-11-08.
+
+Keep a progress file at `reviews/wave2/T2.5.md`. If it already exists, resume from it.
+
+## Your task (copied from WORKFLOW.md section 3, T2.5)
+
+**T2.5 Comparative advantage and Heckscher-Ohlin** | `section-analyst` (Fable) | S5 | `trade_world_hs2.parquet`, `trade_world_hs4.parquet`, `trade_world_hs2_world_totals.csv`, `config/product_groups.csv`, `macro_pwt.csv`, `macro_resources.csv`, `macro_social.csv` | `charts/s4-*`, `analysis/s4/`
+- Balassa RCA = (Senegal's exports of k / Senegal's total exports) / (world exports of k / world total exports). Show the formula on the chart.
+- RCA by HS2 and by broad group for SEN, CIV, GHA, MLI.
+- Heatmap with year frames (2003, 2008, 2013, 2018, 2023, 2024), color centered at 1 (`zmid`).
+- Top 5 RCA industries (her Problem Set 1 Q1 method).
+- Compute with and without fuels (HS 27), and explain the denominator effect of 2024 oil.
+- Endowments: capital per worker (PWT 11.0), resource rents % GDP (to 2021), human capital, using her abundance measures (factor per worker, or world share of factor vs world share of GDP).
+- H-O verdict in plain English.
+- Done when rows 4.1 to 4.4 are answered (4.5 optional, marked "no data").
+
+Queue done_when: "Rows 4.1-4.4 answered in analysis/s4/takeaways.md, charts/s4-* pass the validator".
+
+## Rules for every analyst (WORKFLOW.md section 3, Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rows of RUBRIC-CHECKLIST.md
+| 4.1 | RCA by sector, compared with 2-3 regional peers |
+| 4.2 | Has comparative advantage shifted over the past decade? Which direction? |
+| 4.3 | Labor-abundant, capital-abundant or resource-rich? Evidence (K/L ratio, resource rents % GDP) |
+| 4.4 | Does RCA match the Heckscher-Ohlin prediction? |
+| 4.5 | What exporters look like (optional, if data exists) |
+
+Guiding principles that apply to every chart: G1 (our own figures from raw data, no copied charts), G2 (rankings, for example "ranks 4th in its region"), G5 (axes, units, footnotes and source on every figure). Section 4 is in her 35% "depth of trade and FDI analysis" bucket, the largest part of the grade.
+
+## DECISIONS.md items that apply
+- G1.5: "Trade totals: WDI for openness and the trade balance. BACI for product mix, partners, RCA and gravity. Senegal series start in 2003."
+- G1.9, the part that applies to you: "Dropped: the WCO HS table (use WITS section names)." So do not use the `hs_section` or `hs_section_name` columns of `config/product_groups.csv`. Use `broad_group`, `sub_group`, `wits_sector` and `hs2_name` (`hs2_name` keeps official HS wording with semicolons, so shorten labels for the site). G1.9 also added dataverse.nl (Penn World Tables) as an approved host, so PWT is cleared.
+- Also settled in Wave 1: "BACI V202601 runs through 2024 and already shows first oil." "Every rank says 'of N' and uses 1 as best."
+
+## Wave 1 source reports to read
+- `reviews/wave1/T1.2.md` (BACI trade): the world HS2 and HS4 files and world totals, section 5 (fuels, HS 27), section 7 (product grouping and its judgment calls, for example chapter 71 gold sits in "Fuels and mining"), section 9 (gaps: 2002 is incomplete so start in 2003, and 2024 is the least complete year, so note it wherever 2024 is compared with earlier years). Its candidate AI-CHECKS are in `reviews/ai-checks/T1.2.md`.
+- `reviews/wave1/T1.1.md` (macro), "Flags for the Wave 2 analysts": resource rents stop in 2021, before oil and gas start, so use fuel export shares from trade data for 2022 on. PWT is in 2021 US$: use `cn_per_emp` to compare capital per worker across countries in one year and `rnna_per_emp` for change over time within one country. Its "Ranks" flag lists the N for each index.
+- `reviews/wave1/T1.9.md`, "Useful finds for other agents", the T2.5 bullet: her RCA formula (Ricardo deck, RCA above 1 means comparative advantage), the Problem Set 1 Q1 method (rank a country's top five industries), and her two abundance measures.
+- `reviews/setup-check.md`: row counts and year ranges of every input file.
+
+## Task notes from the queue
+None.
+
+## Running alongside you
+Two other section-analysts run at the same time: T2.4 gravity (`analysis/gravity/`, `charts/gravity-*`) and T2.3 openness and trade patterns (`analysis/s3/`, `charts/s3-*`). Write only your own files: `analysis/s4/`, `charts/s4-*`, `reviews/wave2/T2.5.md` and `reviews/ai-checks/T2.5.md`. Do not edit anything in `data/` or `config/`, and do not touch `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `queue/`, or another section's files. Do not commit. `python3 scripts/validate_charts.py` checks every file in `charts/`. If it fails only on another section's file, that agent is mid-write. Make sure every `s4-*` file passes and say so in your report.
+
+## Finish
+Set `Status: done` in the progress file. Return your final report as your last message: files written, each rubric row with the chart id that answers it, open issues, candidate AI-CHECKS, data requests for data-puller, and anything only Cayden can do.
+```
+
+### 2026-11-08 13:50 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | T2.4 gravity regression | session 6199e154-407e-40a3-8692-5d15779dbe00
+
+```text
+Queue task T2.4: Gravity regression (section id "gravity", shown on the section 3 page) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator started you in round 1 of the unattended run on 2026-11-08.
+
+Keep a progress file at `reviews/wave2/T2.4.md`. If it already exists, resume from it.
+
+## Your task (copied from WORKFLOW.md section 3, T2.4)
+
+**T2.4 Gravity regression** | `section-analyst` (Fable) | S5 | `trade_sen_partner_year.csv`, `trade_bilateral_totals.parquet`, `macro_gdp.csv`, `regions.csv` (capital coordinates), `trade_partner_capitals.csv`, `policy_agreements_dyads_sen.csv`, `config/peers.json` | `charts/gravity-*`, `analysis/gravity/`
+- Follow her Problem Set 1 Q2 template: OLS of log Senegal exports on log partner GDP, log distance, and border, French-language and colony (France) dummies, plus same RTA (WAEMU, ECOWAS) and common currency (WAEMU).
+- Pool 2003-2024 with year effects.
+- Do NOT use importer fixed effects, because with one exporter they would absorb distance.
+- PPML as a robustness check, since it keeps zero-trade partners.
+- Predicted vs observed scatter (her method), plus exports vs distance on log scales with bubbles sized by GDP.
+- Compare the distance elasticity with her benchmarks (-1.12 in 2000, -1.46 in 2024) and Feyrer's Suez estimate (-0.46).
+- Distances: fallback per G1.8 now, swap to CEPII if cleared.
+- Fix ECOWAS membership: AES exits apply from 2025, outside the BACI years. Add Guinea to ECOWAS.
+- Done when row 3.7 is answered and every coefficient has a plain-English line.
+
+Queue done_when: "Row 3.7 answered, every coefficient has a plain-English line, charts/gravity-* pass".
+
+## Rules for every analyst (WORKFLOW.md section 3, Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rows of RUBRIC-CHECKLIST.md
+| 3.7 | Does trade follow gravity? (our regression) |
+| X1 | Gravity regression (OLS + PPML) with plain-English results | (one of "Our extras")
+
+Guiding principles that apply to every chart: G1 (our own figures from raw data, no copied charts), G2 (rankings), G5 (axes, units, footnotes and source on every figure). Gravity is on the critical path and in her 35% "depth of trade and FDI analysis" bucket.
+
+## DECISIONS.md items that apply
+- G1.8: "Gravity distances: CEPII Gravity dataset, pending Ramondo. Fallback now: great-circle distance between capitals from World Bank coordinates, dropping the 17 partners without coordinates (under 1% of trade)." What agents do: "Build on the fallback. Swap in CEPII if cleared. Flag CIV's point (labeled Yamoussoukro, sits at Abidjan)." Every chart that rests on the fallback carries `"pending_clearance": ["G1.8"]`.
+- G1.5: "BACI for product mix, partners, RCA and gravity. Senegal series start in 2003."
+- G1.9: Official texts (ECOWAS Commission, African Union and AfCFTA Secretariat, USTR, Senegal's Journal officiel) are for dates and legal status only and are pending Ramondo. Natural Earth was dropped (it was only a coordinate check, never data). A membership fact that rests only on ecowas.int carries `"pending_clearance": ["G1.9"]` and uses its approved fallback (BCEAO chronology for the 29 Jan 2025 exits, WTO RTA database for membership).
+- Also settled in Wave 1: "Peer set and bloc dates in `config/peers.json` are verified (T1.5). Burkina Faso, Mali and Niger left ECOWAS on 29 Jan 2025 (BCEAO) and stay in WAEMU." In `config/peers.json`, `blocs` is current membership and `ecowas_exit` marks the 2025 exits. Apply the ECOWAS fix inside your analysis code, not by editing `data/clean/` or `config/`.
+
+## Known data gap: border, language and colony dummies
+No file in `data/clean/` has contiguity, common-language or colonial-tie variables. Those are what Ramondo's pending CEPII clearance covers (G1.8). The fallback in `SOURCES.md` ("Needs clearance" table) is: "Language and colony dummies coded from WDI country metadata and her lecture." Senegal's land neighbours are in `research/profile-brief.md` (facts table and "Borders" paragraph), cited to approved World Bank and WTO documents. Never hand-code a dummy from memory. Each dummy must come from a cited approved source, through a file or a documented mapping in `analysis/gravity/` that names that source. If a dummy has no approved basis, leave it out of the main specification, say in `takeaways.md` which coefficient waits on CEPII, and list CEPII Gravity as a data-puller request for when Ramondo clears it. Her benchmark elasticities come from her gravity deck (slide 8) and the Feyrer reading (slide 27), as `reviews/wave1/T1.9.md` records. Cite them as class references wherever they appear.
+
+## Wave 1 source reports to read
+- `reviews/wave1/T1.2.md` (BACI trade): section 8 (partner capitals: 17 partners without World Bank coordinates, 0.88% of trade, and Mali's point about 115 km from Bamako) and section 9 (gaps: start in 2003, 2024 least complete, and "BACI lists only positive flows", so build the zero-trade partners for PPML from the partner list). Candidate AI-CHECKS: `reviews/ai-checks/T1.2.md`.
+- `reviews/wave1/T1.1.md` (macro): `macro_gdp.csv` and `regions.csv`, including the flag on capital coordinates (official capitals vs main commercial cities, your call to document).
+- `reviews/wave1/T1.5.md` (policy): `policy_agreements_dyads_sen.csv` (DESTA dyads with AES exit flags) and its note "use with care. Fix the AES exit and add Guinea to ECOWAS". Candidate AI-CHECKS: `reviews/ai-checks/T1.5.md`.
+- `reviews/wave1/T1.9.md`, "Useful finds for other agents", the T2.4 bullet: Problem Set 1 Q2 is her exact template, her benchmarks, and why importer fixed effects are out.
+- `reviews/setup-check.md`: row counts and year ranges of every input file.
+
+## Task notes from the queue
+None.
+
+## Running alongside you
+Two other section-analysts run at the same time: T2.5 comparative advantage (`analysis/s4/`, `charts/s4-*`) and T2.3 openness and trade patterns (`analysis/s3/`, `charts/s3-*`). Write only your own files: `analysis/gravity/`, `charts/gravity-*`, `reviews/wave2/T2.4.md` and `reviews/ai-checks/T2.4.md`. Do not edit anything in `data/` or `config/`, and do not touch `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `SOURCES.md`, `queue/`, or another section's files. Do not commit. `python3 scripts/validate_charts.py` checks every file in `charts/`. If it fails only on another section's file, that agent is mid-write. Make sure every `gravity-*` file passes and say so in your report.
+
+## Finish
+Set `Status: done` in the progress file. Return your final report as your last message: files written, row 3.7 and X1 with the chart ids that answer them, each coefficient with its plain-English line, open issues, candidate AI-CHECKS, data requests for data-puller, and anything only Cayden can do.
+```
+
+### 2026-11-08 13:50 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | T2.3 openness and trade patterns | session 6199e154-407e-40a3-8692-5d15779dbe00
+
+```text
+Queue task T2.3: Openness and trade patterns (section 3) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator started you in round 1 of the unattended run on 2026-11-08.
+
+Keep a progress file at `reviews/wave2/T2.3.md`. If it already exists, resume from it.
+
+## Your task (copied from WORKFLOW.md section 3, T2.3)
+
+**T2.3 Openness and trade patterns** | `section-analyst` (Fable) | S5 | `macro_trade.csv`, `trade_sen_hs6.parquet`, `trade_sen_partner_year.csv`, `trade_peers_totals.csv`, `config/product_groups.csv`, `trade_sen_baci_vs_wdi.csv`, `trade_sen_comtrade_preview.csv`, `trade_sen_fuels_hs27.csv` | `charts/s3-*`, `analysis/s3/`
+- Openness (X+M)/GDP vs peers and Sub-Saharan Africa from WDI (G1.5).
+- Goods and services balances charted separately (WDI BoP, Senegal to 2023, noted).
+- Export and import structure by broad group (BACI).
+- Top partners and partner concentration (HHI) vs peers.
+- 2003-2024 composition shift toward or away from commodities, manufacturing and services.
+- 2025 fuels point from Comtrade, marked as Senegal's own report.
+- BACI vs WDI import gap explained as a data-quality note.
+- Done when rows 3.1 to 3.6 are answered.
+
+Queue done_when: "Rows 3.1-3.6 answered, charts/s3-* pass".
+
+## Rules for every analyst (WORKFLOW.md section 3, Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rows of RUBRIC-CHECKLIST.md
+| 3.1 | Openness (X+M)/GDP over time vs regional peers |
+| 3.2 | Trade balance, goods and services charted separately |
+| 3.3 | Export and import structure by product |
+| 3.4 | Major trading partners |
+| 3.5 | Geographic concentration: depends on one or two partners? |
+| 3.6 | 20-year evolution: toward/away from manufacturing, services, commodities? |
+
+Row 3.7 (gravity) belongs to T2.4, which runs at the same time. Guiding principles that apply to every chart: G1 (our own figures from raw data, no copied charts), G2 (rankings, for example openness rank of N globally and in Sub-Saharan Africa), G5 (axes, units, footnotes and source on every figure). Section 3 is in her 35% "depth of trade and FDI analysis" bucket.
+
+## DECISIONS.md items that apply
+- G1.5: "Trade totals: WDI for openness and the trade balance. BACI for product mix, partners, RCA and gravity. Senegal series start in 2003." What agents do: "Footnote the BACI vs WDI import gap (31-56%, mostly partner over-reporting) as a data-quality point." Compute the gap yourself from `trade_sen_baci_vs_wdi.csv` rather than copying that range.
+- G1.3: "GDP basis = World Bank WDI for every '% of GDP'."
+- G1.9, the part that applies to you: "Dropped: the WCO HS table (use WITS section names)." So do not use the `hs_section` or `hs_section_name` columns of `config/product_groups.csv`. Use `broad_group`, `sub_group` and `wits_sector`.
+- Also settled in Wave 1: "BACI V202601 runs through 2024 and already shows first oil. Comtrade (Senegal's own report, keyless preview) has 2025 totals. No API key is needed for now."
+
+## Wave 1 source reports to read
+- `reviews/wave1/T1.2.md` (BACI trade): section 4 (BACI vs WDI for Senegal and why imports differ), section 5 (fuels, HS 27), section 6 (Comtrade, no key), section 7 (product grouping: use `broad_group` and `sub_group` for labels, `hs2_name` has semicolons), section 9 (gaps: 2002 is incomplete so start in 2003, 2024 is the least complete year, and Comtrade 2024-2025 is in HS 2022 codes while BACI is HS 2002, so HS2 totals compare but some HS6 codes do not). Candidate AI-CHECKS: `reviews/ai-checks/T1.2.md`.
+- `reviews/wave1/T1.1.md` (macro): `macro_trade.csv`, and the flag that Senegal's BoP goods and services series end in 2023 while the national-accounts trade series reach 2025. Its "Ranks" flag explains how to count N.
+- `reviews/wave1/T1.9.md`: the section 3 class links (openness ratio, goods vs services measurement, current account parts, East Asia's RCA shift), useful for framing.
+- `reviews/setup-check.md`: row counts and year ranges of every input file.
+
+## Task notes from the queue
+None.
+
+## Running alongside you
+Two other section-analysts run at the same time: T2.5 comparative advantage (`analysis/s4/`, `charts/s4-*`) and T2.4 gravity (`analysis/gravity/`, `charts/gravity-*`). Write only your own files: `analysis/s3/`, `charts/s3-*`, `reviews/wave2/T2.3.md` and `reviews/ai-checks/T2.3.md`. Do not edit anything in `data/` or `config/`, and do not touch `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `queue/`, or another section's files. Do not commit. `python3 scripts/validate_charts.py` checks every file in `charts/`. If it fails only on another section's file, that agent is mid-write. Make sure every `s3-*` file passes and say so in your report.
+
+## Finish
+Set `Status: done` in the progress file. Return your final report as your last message: files written, each rubric row with the chart id that answers it, open issues, candidate AI-CHECKS, data requests for data-puller, and anything only Cayden can do.
+```
+
+### 2026-11-08 14:19 | Cayden Khullar | human prompt | session 0c2ff47b-a3f3-4cf1-9580-b6ce2ec89865
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:21 | Cayden Khullar | human prompt | session a0f5d6c4-e7f1-4a05-8e3c-61064adcaa51
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:23 | Cayden Khullar | human prompt | session e18aa892-146c-4611-9298-171ba692f3af
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:25 | Cayden Khullar | human prompt | session 8894463f-4365-43cc-bf16-629913f04b98
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:27 | Cayden Khullar | human prompt | session a4053921-5aa5-494d-96eb-da61eb76e5a5
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:29 | Cayden Khullar | human prompt | session 55f22da8-6764-4506-96fb-8dd117356ab2
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:31 | Cayden Khullar | human prompt | session a0616d5c-1620-4e40-a186-765f396e03c9
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:33 | Cayden Khullar | human prompt | session 0855d656-759a-423e-ade9-6c4dac2183be
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:35 | Cayden Khullar | human prompt | session 9bc45f73-b0b5-4bbb-85e8-6d9b254cf45c
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:37 | Cayden Khullar | human prompt | session 0a5ec12b-3b5a-4d92-bd78-b77f7a5879c5
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:39 | Cayden Khullar | human prompt | session 65a5d5c1-a995-44aa-bed7-5e566c7f58ce
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:41 | Cayden Khullar | human prompt | session 3c84dad1-1376-431f-bf00-2823ffcbdd68
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:44 | Cayden Khullar | human prompt | session fed5fd0a-efe1-4d73-8db3-b8f20f1b0ed9
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:46 | Cayden Khullar | human prompt | session 94991fa2-2d1d-477f-80de-93bce12661f7
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:48 | Cayden Khullar | human prompt | session dffdf6a0-c775-47ca-b22d-5f88d264a111
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:50 | Cayden Khullar | human prompt | session 7475b54d-c31d-48f6-8029-86d7ca6130d1
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:52 | Cayden Khullar | human prompt | session 5e1eb639-9a2b-48dd-aa6b-559cedd2ed34
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:54 | Cayden Khullar | human prompt | session 2a8d4a5a-26ae-49ee-9e80-0a2cc6d7ace2
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:56 | Cayden Khullar | human prompt | session 44a4822b-d184-4d60-b710-124e2ce1dd09
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 14:58 | Cayden Khullar | human prompt | session df086d2d-0306-40bd-aca4-f3023c392cf1
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:00 | Cayden Khullar | human prompt | session 9c6e5ddd-7cdc-48a0-b029-a8e280d6194c
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:02 | Cayden Khullar | human prompt | session 8049fccf-b08b-4d8d-9a08-39ff58c056e5
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:04 | Cayden Khullar | human prompt | session 192f8dfb-8029-4bf0-839f-d097a6193274
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:06 | Cayden Khullar | human prompt | session 71dda48b-a0fb-4a0e-bcdc-2e407e67d211
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:08 | Cayden Khullar | human prompt | session 60536ba8-3b2b-4729-8dda-a164d09a5c0b
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:10 | Cayden Khullar | human prompt | session 885fa57c-d1f3-481d-b3ac-faf300ac8a0a
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:12 | Cayden Khullar | human prompt | session fb21e6f5-f0a9-4fa7-bb94-622b0a73b6ba
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:14 | Cayden Khullar | human prompt | session 32830c18-0287-44cc-bee6-24eac5a68d89
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:16 | Cayden Khullar | human prompt | session 052553e5-0672-49d0-bb0d-bc122fc325c4
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:18 | Cayden Khullar | human prompt | session 6589cd67-4460-45ba-a495-550f44ebed21
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:20 | Cayden Khullar | human prompt | session 89653de0-fd98-433e-9af4-caf2668f358a
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:23 | Cayden Khullar | human prompt | session a63ea631-2acc-4075-a5cf-b3888481ce2d
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:25 | Cayden Khullar | human prompt | session bbfc763b-26fb-4fcc-b928-023a9cbe8077
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:27 | Cayden Khullar | human prompt | session 9fdc66ca-78e2-44ba-b1ba-de0c8f6942a0
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:29 | Cayden Khullar | human prompt | session a9df1c18-b000-469a-b895-5a32ddb219c8
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:31 | Cayden Khullar | human prompt | session f4e7a192-49a0-4bc3-8517-571cb187e29c
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:33 | Cayden Khullar | human prompt | session 5dfcf1d7-e94c-4153-b73c-1293006460ad
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:35 | Cayden Khullar | human prompt | session 46ee60d5-7357-47a5-9aa1-5f2235f0ee58
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:37 | Cayden Khullar | human prompt | session e425f81b-ff43-46bc-959b-c89561e0c7c8
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:39 | Cayden Khullar | human prompt | session 627dbbef-8a82-411a-bea4-7f9c21d9e169
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:41 | Cayden Khullar | human prompt | session 01c8ed20-8fe7-4e1b-a2ef-2a639a75667c
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:43 | Cayden Khullar | human prompt | session b7fcdda9-5e1a-470e-8b35-78f210266e31
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:45 | Cayden Khullar | human prompt | session 1b78c0fc-653c-4274-a93d-07908b438673
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:47 | Cayden Khullar | human prompt | session b69ef341-311d-4823-b023-e480c479903c
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:49 | Cayden Khullar | human prompt | session 601442fa-b4ea-4b17-b9f5-076c3900eeea
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:51 | Cayden Khullar | human prompt | session 55f09e32-3efb-4469-97ef-269fcd7d661d
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:53 | Cayden Khullar | human prompt | session a94c1c0c-c9bb-4ad9-ad62-0c7fdc127ce0
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:55 | Cayden Khullar | human prompt | session 302b7ff6-30dc-4613-953e-47b971b68e04
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:57 | Cayden Khullar | human prompt | session b449a28d-e7d6-49a0-aff3-84947fd3d97d
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 15:59 | Cayden Khullar | human prompt | session 1d38c62e-e14e-4e8f-8072-c8db45b4bc9f
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:02 | Cayden Khullar | human prompt | session 4a13facc-0d5e-4f63-a9ad-db93d751a16b
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:04 | Cayden Khullar | human prompt | session 39b043ea-a9f5-4ca3-b929-9a81c0c50076
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:06 | Cayden Khullar | human prompt | session 13387305-f0c2-4e87-921b-b44bef8bb559
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:08 | Cayden Khullar | human prompt | session e9781862-409a-4ebf-afdb-8afa404e2917
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:10 | Cayden Khullar | human prompt | session a8c0024c-2254-4104-8522-4f58b6fa92b1
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:12 | Cayden Khullar | human prompt | session 3cf98117-9ae3-41f7-b4ff-8d69596b2f1f
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:14 | Cayden Khullar | human prompt | session 4d450693-a992-4acf-a483-e6bf08c9c8fd
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:16 | Cayden Khullar | human prompt | session 0807a534-7d6c-4f56-acc5-37851263f65f
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:18 | Cayden Khullar | human prompt | session de6eef9d-d59d-412a-8c0b-0c5a71173243
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:20 | Cayden Khullar | human prompt | session 14a62d61-30fb-4fc7-8678-79618f10df06
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:22 | Cayden Khullar | human prompt | session fa47c7e5-5db6-4b66-ae34-e913b1aebcc9
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:24 | Cayden Khullar | human prompt | session 642bf0f7-7872-4ce5-8a2d-eb038b53c573
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:26 | Cayden Khullar | human prompt | session 14d75291-19a8-4e17-9388-31d75c6e7454
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:28 | Cayden Khullar | human prompt | session cfbde334-c605-489b-a168-cc179fa1e336
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:30 | Cayden Khullar | human prompt | session 9b355946-42a8-427c-8745-3659da552628
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:32 | Cayden Khullar | human prompt | session ede26597-2a47-437e-8256-536f3c86f2aa
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:34 | Cayden Khullar | human prompt | session c176a4cb-3c7c-4dd9-808a-900fbe7778fd
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:36 | Cayden Khullar | human prompt | session a8345750-8519-4c8d-9da4-90ac62d47da9
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:38 | Cayden Khullar | human prompt | session a4e305ed-5284-4007-b7c4-b4706cc10845
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:41 | Cayden Khullar | human prompt | session 2da0029e-5683-46cc-9e99-679689d562e7
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:43 | Cayden Khullar | human prompt | session a6943aab-4fb5-47aa-8ff0-9683e29d682d
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:45 | Cayden Khullar | human prompt | session 1e5b2cc7-159c-4f4d-89be-05320dc5d313
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:47 | Cayden Khullar | human prompt | session 86c4f311-bf8e-45ae-943c-e114cee6b793
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:49 | Cayden Khullar | human prompt | session 27a39055-cedc-4cde-81d6-0c68cfd180cb
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:51 | Cayden Khullar | human prompt | session 8bd273f2-9243-4f98-8705-7236903087f7
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:53 | Cayden Khullar | human prompt | session bb93dfa5-1a3d-411d-8042-8b360783c784
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:55 | Cayden Khullar | human prompt | session ae88e495-32eb-4a9e-959b-d858e8fcda30
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:57 | Cayden Khullar | human prompt | session 7af75e9f-1e7a-44a8-8641-46b2db61cc2d
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 16:59 | Cayden Khullar | human prompt | session 75bc5846-0d6a-42bf-a0e7-a5b99fd9c06d
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-08 19:30 | Cayden Khullar | human prompt | session c8a6ef5f-aa76-423d-b95a-798fbe32ace8
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```

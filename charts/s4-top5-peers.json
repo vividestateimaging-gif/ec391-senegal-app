@@ -1,0 +1,176 @@
+{
+  "id": "s4-top5-peers",
+  "section": "4",
+  "title": "Top five industries by RCA, Senegal and peers, 2023",
+  "type": "table",
+  "units": "RCA index and % of each country's goods exports",
+  "data": {
+    "columns": [
+      "Country",
+      "Rank",
+      "HS chapter",
+      "RCA 2023",
+      "Share of exports 2023 (%)"
+    ],
+    "rows": [
+      [
+        "Senegal",
+        1,
+        "HS 67 Feathers, artificial flowers, hair articles",
+        31.53,
+        1.2
+      ],
+      [
+        "Senegal",
+        2,
+        "HS 25 Salt, stone, cement, phosphates",
+        17.02,
+        6.0
+      ],
+      [
+        "Senegal",
+        3,
+        "HS 03 Fish and seafood",
+        14.92,
+        8.6
+      ],
+      [
+        "Senegal",
+        4,
+        "HS 16 Prepared meat and fish",
+        9.88,
+        2.7
+      ],
+      [
+        "Senegal",
+        5,
+        "HS 28 Inorganic chemicals (phosphoric acid)",
+        9.81,
+        8.4
+      ],
+      [
+        "Côte d'Ivoire",
+        1,
+        "HS 18 Cocoa",
+        109.27,
+        29.4
+      ],
+      [
+        "Côte d'Ivoire",
+        2,
+        "HS 08 Fruit and nuts",
+        12.45,
+        8.3
+      ],
+      [
+        "Côte d'Ivoire",
+        3,
+        "HS 40 Rubber",
+        11.03,
+        10.6
+      ],
+      [
+        "Côte d'Ivoire",
+        4,
+        "HS 89 Ships and boats",
+        7.2,
+        4.3
+      ],
+      [
+        "Côte d'Ivoire",
+        5,
+        "HS 71 Gold, precious stones",
+        4.53,
+        18.9
+      ],
+      [
+        "Ghana",
+        1,
+        "HS 18 Cocoa",
+        28.31,
+        7.6
+      ],
+      [
+        "Ghana",
+        2,
+        "HS 71 Gold, precious stones",
+        13.71,
+        57.0
+      ],
+      [
+        "Ghana",
+        3,
+        "HS 78 Lead",
+        5.32,
+        0.2
+      ],
+      [
+        "Ghana",
+        4,
+        "HS 08 Fruit and nuts",
+        4.2,
+        2.8
+      ],
+      [
+        "Ghana",
+        5,
+        "HS 69 Ceramics",
+        2.47,
+        0.6
+      ],
+      [
+        "Mali",
+        1,
+        "HS 71 Gold, precious stones",
+        20.88,
+        86.9
+      ],
+      [
+        "Mali",
+        2,
+        "HS 52 Cotton",
+        19.44,
+        4.3
+      ],
+      [
+        "Mali",
+        3,
+        "HS 01 Live animals",
+        14.01,
+        1.8
+      ],
+      [
+        "Mali",
+        4,
+        "HS 13 Gums and resins",
+        7.07,
+        0.3
+      ],
+      [
+        "Mali",
+        5,
+        "HS 78 Lead",
+        1.57,
+        0.1
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year",
+      "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "CEPII BACI documentation page",
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. Same Problem Set 1 method applied to each country in 2023, the latest complete BACI year. A very high RCA on a small share means a niche product, so read the two columns together.",
+  "takeaway": "Senegal's top five in 2023 span 5 broad groups (Agriculture and food, Chemicals, Fish, Fuels and mining, Manufacturing), a wider base than its peers: Côte d'Ivoire tops out in HS 18 Cocoa (RCA 109), Ghana tops out in HS 18 Cocoa (RCA 28), Mali tops out in HS 71 Gold, precious stones (RCA 21).",
+  "rubric_rows": [
+    "4.1"
+  ],
+  "script": "analysis/s4/rca.py"
+}

@@ -1,0 +1,93 @@
+{
+ "first_year": 2003,
+ "latest_year": 2023,
+ "goods": {
+  "exports_latest_bn": 5.5204,
+  "imports_latest_bn": 10.841,
+  "balance_latest_bn": -5.3206,
+  "balance_latest_gdp": -17.3329,
+  "balance_first_bn": -0.8076,
+  "balance_first_gdp": -9.2098,
+  "balance_widest_year": 2023,
+  "balance_widest_bn": -5.3206,
+  "balance_widest_gdp": -17.3329,
+  "years_in_deficit": 21,
+  "years": 21,
+  "exports_growth_x": 4.3932,
+  "imports_growth_x": 5.252,
+  "peers_balance_gdp_latest": {
+   "SEN": {
+    "year": 2023,
+    "value": -17.3329
+   },
+   "CIV": {
+    "year": 2024,
+    "value": 6.2623
+   },
+   "GHA": {
+    "year": 2025,
+    "value": 12.0794
+   },
+   "MLI": {
+    "year": 2024,
+    "value": -0.0448
+   }
+  }
+ },
+ "services": {
+  "exports_latest_bn": 1.4804,
+  "imports_latest_bn": 4.0752,
+  "balance_latest_bn": -2.5948,
+  "balance_latest_gdp": -8.4531,
+  "balance_first_bn": -0.0251,
+  "years_in_surplus": 0,
+  "years": 21,
+  "last_surplus_year": null,
+  "mean_balance_gdp": -2.1654,
+  "peers_balance_gdp_latest": {
+   "SEN": {
+    "year": 2023,
+    "value": -8.4531
+   },
+   "CIV": {
+    "year": 2024,
+    "value": -6.2202
+   },
+   "GHA": {
+    "year": 2025,
+    "value": -4.0095
+   },
+   "MLI": {
+    "year": 2024,
+    "value": -4.7888
+   }
+  }
+ },
+ "services_share": {
+  "sen_exports_latest": 21.1464,
+  "sen_exports_first": 31.1294,
+  "sen_exports_peak_year": 2007,
+  "sen_exports_peak": 41.4902,
+  "sen_imports_latest": 27.3208,
+  "peers_exports_latest": {
+   "SEN": {
+    "year": 2023,
+    "value": 21.1464
+   },
+   "CIV": {
+    "year": 2024,
+    "value": 5.5204
+   },
+   "GHA": {
+    "year": 2025,
+    "value": 24.3534
+   },
+   "MLI": {
+    "year": 2024,
+    "value": 8.6146
+   }
+  }
+ },
+ "goods_and_services_balance_latest_bn": -7.9154,
+ "consistency_max_rel_gap": 0.0001
+}
