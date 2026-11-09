@@ -1,0 +1,86 @@
+{
+ "year": 2024,
+ "unit": "XOF billions",
+ "total": 1963.1,
+ "total_prev": 2862.6,
+ "fall_pct": 31.4225,
+ "debt_inflow": 1694.6,
+ "named_sum": 1566.5,
+ "named_share": 79.7973,
+ "rest": 396.6,
+ "rest_share": 20.2027,
+ "gross_inflow_bn": 2012.2608,
+ "named_share_of_gross": 77.8478,
+ "rate": 606.3453,
+ "total_usd_m": 3237.5942,
+ "sectors": [
+  {
+   "sector": "Hydrocarbons",
+   "value": 406.3,
+   "share": 20.6969,
+   "usd_m": 670.0802,
+   "motive": "resource"
+  },
+  {
+   "sector": "Telecommunications services",
+   "value": 354.8,
+   "share": 18.0735,
+   "usd_m": 585.1451,
+   "motive": "market"
+  },
+  {
+   "sector": "Mining",
+   "value": 298.1,
+   "share": 15.1852,
+   "usd_m": 491.6341,
+   "motive": "resource"
+  },
+  {
+   "sector": "Industry",
+   "value": 222.1,
+   "share": 11.3137,
+   "usd_m": 366.2929,
+   "motive": "unclear"
+  },
+  {
+   "sector": "Construction",
+   "value": 159.5,
+   "share": 8.1249,
+   "usd_m": 263.0514,
+   "motive": "market"
+  },
+  {
+   "sector": "Energy",
+   "value": 125.7,
+   "share": 6.4031,
+   "usd_m": 207.3076,
+   "motive": "market"
+  }
+ ],
+ "by_motive": {
+  "resource": {
+   "sectors": [
+    "Hydrocarbons",
+    "Mining"
+   ],
+   "value": 704.4,
+   "share": 35.882
+  },
+  "market": {
+   "sectors": [
+    "Telecommunications services",
+    "Construction",
+    "Energy"
+   ],
+   "value": 640.0,
+   "share": 32.6015
+  },
+  "unclear": {
+   "sectors": [
+    "Industry"
+   ],
+   "value": 222.1,
+   "share": 11.3137
+  }
+ }
+}

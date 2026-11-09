@@ -1,0 +1,109 @@
+{
+ "id": "s6-stock-by-source",
+ "title": "Who holds FDI in Senegal: Senegal's report (end-2022) and partners' reports (end-2024)",
+ "subtitle": "Inward direct investment position by immediate investor economy, million US dollars",
+ "type": "bar",
+ "x_label": "Investor economy (immediate investor)",
+ "y_label": "Inward FDI position, million current US dollars",
+ "units": "million current US dollars",
+ "data": {
+  "series": [
+   {
+    "name": "Senegal's own report, end-2022",
+    "iso3": "SEN",
+    "x": [
+     "United Kingdom",
+     "Australia",
+     "France",
+     "Netherlands",
+     "Mauritius",
+     "China",
+     "Indonesia",
+     "United States",
+     "Morocco",
+     "Spain",
+     "Portugal",
+     "Nigeria",
+     "Algeria",
+     "Not specified, incl. confidential"
+    ],
+    "y": [
+     2405.0103,
+     2075.4038,
+     1818.2336,
+     1171.0418,
+     540.6,
+     182.9893,
+     144.1536,
+     142.072,
+     117.1691,
+     33.5527,
+     null,
+     75.7108,
+     null,
+     2095.982
+    ]
+   },
+   {
+    "name": "Partners' reports (derived), end-2024",
+    "iso3": "SEN",
+    "x": [
+     "United Kingdom",
+     "Australia",
+     "France",
+     "Netherlands",
+     "Mauritius",
+     "China",
+     "Indonesia",
+     "United States",
+     "Morocco",
+     "Spain",
+     "Portugal",
+     "Nigeria",
+     "Algeria",
+     "Not specified, incl. confidential"
+    ],
+    "y": [
+     null,
+     0.6217,
+     3119.3332,
+     23.8947,
+     1102.981,
+     239.3237,
+     null,
+     52.0,
+     285.6578,
+     147.5238,
+     137.353,
+     134.1677,
+     133.3494,
+     null
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)",
+   "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "OECD FDI statistics (BMD4), OECD reporters' positions in Senegal",
+   "url": "https://sdmx.oecd.org/public/rest/data/OECD.DAF.INV,DSD_FDI@DF_FDI_CTRY_IND_SUMM,1.0/.LE_FA_F+LE_FA_F5+LE_FA_FL+T_FA_F+T_FA_F5A+T_FA_F5B+T_FA_FL.USD_EXC......SEN...A.?dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UNCTAD World Investment Report 2019: regional investment hubs (PDF p.44-45)",
+   "url": "https://unctad.org/system/files/official-document/wir2019_en.pdf",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Official data are what Senegal's central bank reports about foreign money invested in Senegal. Derived (mirror) data flip the view: the IMF adds up what every other country says its own companies have invested in Senegal. Senegal's own reports stop at 2022 and skip 2013 and 2015, so the latest view is the derived one. It misses investors whose home countries keep the figure confidential (Austria, Belgium, Switzerland, Estonia, the United Kingdom, Hong Kong (China), Japan and Sweden in 2024). Both views record the immediate investor, the company that holds the shares, not the ultimate owner. UNCTAD names the Netherlands and Mauritius as regional investment hubs (UNCTAD World Investment Report 2019, PDF p.44-45), so money recorded under them may come from firms based elsewhere. The chart shows the top 8 economies of each view. A missing bar means that view has no figure for the economy (not listed, or confidential).",
+ "takeaway": "In Senegal's own report for 2022, the United Kingdom (19.9%), Australia (17.2%), France (15.1%) and the Netherlands (9.7%) held the most FDI, and 17.4% was not attributed to any economy. Partners' reports for 2024 put France (55.2%) and Mauritius (19.5%) first, but the United Kingdom keeps its figure confidential and Australia reports only 0.6 million US dollars.",
+ "rubric_rows": [
+  "6.2"
+ ],
+ "script": "analysis/s6/sources.py",
+ "section": "6"
+}

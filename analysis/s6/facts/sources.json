@@ -1,0 +1,598 @@
+{
+ "official_year": 2022,
+ "derived_year": 2024,
+ "official_years": [
+  2011,
+  2012,
+  2014,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022
+ ],
+ "official_total": 12074.4129,
+ "official_not_specified": 2095.982,
+ "official_not_specified_share": 17.3589,
+ "official_top": [
+  {
+   "iso3": "GBR",
+   "name": "United Kingdom",
+   "value": 2405.0103,
+   "share": 19.9182
+  },
+  {
+   "iso3": "AUS",
+   "name": "Australia",
+   "value": 2075.4038,
+   "share": 17.1884
+  },
+  {
+   "iso3": "FRA",
+   "name": "France",
+   "value": 1818.2336,
+   "share": 15.0586
+  },
+  {
+   "iso3": "NLD",
+   "name": "Netherlands",
+   "value": 1171.0418,
+   "share": 9.6985
+  },
+  {
+   "iso3": "MUS",
+   "name": "Mauritius",
+   "value": 540.6,
+   "share": 4.4772
+  },
+  {
+   "iso3": "CHN",
+   "name": "China",
+   "value": 182.9893,
+   "share": 1.5155
+  },
+  {
+   "iso3": "IDN",
+   "name": "Indonesia",
+   "value": 144.1536,
+   "share": 1.1939
+  },
+  {
+   "iso3": "USA",
+   "name": "United States",
+   "value": 142.072,
+   "share": 1.1766
+  }
+ ],
+ "derived_total": 5649.1643,
+ "derived_top": [
+  {
+   "iso3": "FRA",
+   "name": "France",
+   "value": 3119.3332,
+   "share": 55.2176
+  },
+  {
+   "iso3": "MUS",
+   "name": "Mauritius",
+   "value": 1102.981,
+   "share": 19.5247
+  },
+  {
+   "iso3": "MAR",
+   "name": "Morocco",
+   "value": 285.6578,
+   "share": 5.0566
+  },
+  {
+   "iso3": "CHN",
+   "name": "China",
+   "value": 239.3237,
+   "share": 4.2364
+  },
+  {
+   "iso3": "ESP",
+   "name": "Spain",
+   "value": 147.5238,
+   "share": 2.6114
+  },
+  {
+   "iso3": "PRT",
+   "name": "Portugal",
+   "value": 137.353,
+   "share": 2.4314
+  },
+  {
+   "iso3": "NGA",
+   "name": "Nigeria",
+   "value": 134.1677,
+   "share": 2.375
+  },
+  {
+   "iso3": "DZA",
+   "name": "Algeria",
+   "value": 133.3494,
+   "share": 2.3605
+  }
+ ],
+ "derived_confidential": [
+  "AUT",
+  "BEL",
+  "CHE",
+  "EST",
+  "GBR",
+  "HKG",
+  "JPN",
+  "SWE"
+ ],
+ "derived_confidential_names": [
+  "Austria",
+  "Belgium",
+  "Switzerland",
+  "Estonia",
+  "United Kingdom",
+  "Hong Kong (China)",
+  "Japan",
+  "Sweden"
+ ],
+ "derived_same_year_total": 4540.2167,
+ "derived_same_year_confidential": [
+  "AUS",
+  "BEL",
+  "CHE",
+  "EST",
+  "GBR",
+  "HKG",
+  "ISR",
+  "JPN",
+  "SWE",
+  "SWZ"
+ ],
+ "france": {
+  "first_year": 2011,
+  "first": 546.4788,
+  "first_share": 44.5221,
+  "last": 1818.2336,
+  "last_share": 15.0586
+ },
+ "rise": {
+  "from_year": 2019,
+  "to_year": 2022,
+  "build_start": 2019,
+  "by_iso": {
+   "GBR": {
+    "from": 769.1068,
+    "to": 2405.0103
+   },
+   "AUS": {
+    "from": 60.0493,
+    "to": 2075.4038
+   },
+   "FRA": {
+    "from": 1609.2013,
+    "to": 1818.2336
+   },
+   "NLD": {
+    "from": null,
+    "to": 1171.0418
+   },
+   "MUS": {
+    "from": null,
+    "to": 540.6
+   }
+  },
+  "grew": [
+   "GBR",
+   "AUS"
+  ],
+  "new_listed": [
+   "NLD",
+   "MUS"
+  ],
+  "total_from": 5642.4358,
+  "total_to": 12074.4129
+ },
+ "big3_official": [
+  "GBR",
+  "AUS",
+  "FRA"
+ ],
+ "big3_status_derived_last": {
+  "GBR": "confidential",
+  "AUS": "value",
+  "FRA": "value"
+ },
+ "big3_status_derived_same_year": {
+  "GBR": "confidential",
+  "AUS": "confidential",
+  "FRA": "value"
+ },
+ "australia_derived_last": 0.6217,
+ "hubs_in_official": [
+  "NLD",
+  "LUX",
+  "HKG",
+  "SGP",
+  "MUS"
+ ],
+ "hub_share_official": 15.5708,
+ "unctad_vs_dip": {
+  "2011": {
+   "unctad": 1960.356,
+   "dip_official": 1227.4328
+  },
+  "2012": {
+   "unctad": 2282.589,
+   "dip_official": 1158.1435
+  },
+  "2014": {
+   "unctad": 3378.558,
+   "dip_official": 2426.339
+  },
+  "2016": {
+   "unctad": 3771.92,
+   "dip_official": 3030.9538
+  },
+  "2017": {
+   "unctad": 4916.041,
+   "dip_official": 4014.6804
+  },
+  "2018": {
+   "unctad": 5515.49,
+   "dip_official": 4571.5961
+  },
+  "2019": {
+   "unctad": 6480.568,
+   "dip_official": 5642.4358
+  },
+  "2020": {
+   "unctad": 9066.102,
+   "dip_official": 8057.4231
+  },
+  "2021": {
+   "unctad": 10845.975,
+   "dip_official": 9711.7987
+  },
+  "2022": {
+   "unctad": 13184.347,
+   "dip_official": 12074.4129
+  }
+ },
+ "stock_pct": {
+  "2003": 3.9524,
+  "2004": 4.3781,
+  "2005": 3.2539,
+  "2006": 4.0785,
+  "2007": 5.9922,
+  "2008": 6.9453,
+  "2009": 9.5578,
+  "2010": 10.541,
+  "2011": 11.0044,
+  "2012": 12.9246,
+  "2013": 14.3202,
+  "2014": 17.0658,
+  "2015": 19.3031,
+  "2016": 19.8102,
+  "2017": 23.4487,
+  "2018": 23.8593,
+  "2019": 27.69,
+  "2020": 36.9585,
+  "2021": 39.4101,
+  "2022": 47.4542,
+  "2023": 60.4419,
+  "2024": 64.13,
+  "2025": 67.4784
+ },
+ "stock_usd": {
+  "2003": 346.574,
+  "2004": 441.177,
+  "2005": 358.223,
+  "2006": 477.103,
+  "2007": 838.568,
+  "2008": 1170.552,
+  "2009": 1543.194,
+  "2010": 1699.347,
+  "2011": 1960.356,
+  "2012": 2282.589,
+  "2013": 2709.19,
+  "2014": 3378.558,
+  "2015": 3431.089,
+  "2016": 3771.92,
+  "2017": 4916.041,
+  "2018": 5515.49,
+  "2019": 6480.568,
+  "2020": 9066.102,
+  "2021": 10845.975,
+  "2022": 13184.347,
+  "2023": 18553.451,
+  "2024": 20630.606,
+  "2025": 24971.404
+ },
+ "ssa_stock_pct": {
+  "2003": 28.1472,
+  "2004": 27.8047,
+  "2005": 24.947,
+  "2006": 23.7394,
+  "2007": 25.1536,
+  "2008": 19.8682,
+  "2009": 28.0428,
+  "2010": 30.2106,
+  "2011": 28.1766,
+  "2012": 29.9798,
+  "2013": 29.998,
+  "2014": 30.0508,
+  "2015": 34.9858,
+  "2016": 37.0072,
+  "2017": 36.3902,
+  "2018": 33.7414,
+  "2019": 31.219,
+  "2020": 34.6109,
+  "2021": 33.7111,
+  "2022": 31.9455,
+  "2023": 33.0086,
+  "2024": 37.9364,
+  "2025": 37.6667
+ },
+ "peers_stock_pct_last": {
+  "CIV": 19.6763,
+  "GHA": 58.8417,
+  "MLI": 30.3644
+ },
+ "unctad_pub_differs_years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "unctad_pub_last": 56.1919,
+ "rank_last": {
+  "rule": {
+   "global": 35,
+   "global_n": 144,
+   "regional": 10,
+   "regional_n": 41,
+   "value": 64.13
+  },
+  "all": {
+   "global": 66,
+   "global_n": 191,
+   "regional": 13,
+   "regional_n": 46,
+   "value": 64.13
+  },
+  "above_rule": [
+   "LBN",
+   "MOZ",
+   "COG",
+   "LBR",
+   "GNQ",
+   "MNG",
+   "KHM",
+   "BHR",
+   "TKM",
+   "LAO",
+   "GAB",
+   "JAM"
+  ],
+  "n_above_rule": 34,
+  "above_rule_ssa": [
+   "MOZ",
+   "COG",
+   "LBR",
+   "GNQ",
+   "GAB",
+   "NAM",
+   "MRT",
+   "ZMB",
+   "GMB"
+  ],
+  "dropped_above": [
+   "CYM",
+   "LUX",
+   "HKG",
+   "SGP",
+   "PLW",
+   "NLD",
+   "CYP",
+   "BHS",
+   "NCL",
+   "IRL",
+   "SYC",
+   "GRD"
+  ],
+  "n_dropped_above": 31
+ },
+ "rank_prelim": {
+  "rule": {
+   "global": 33,
+   "global_n": 142,
+   "regional": 9,
+   "regional_n": 41,
+   "value": 67.4784
+  },
+  "all": {
+   "global": 59,
+   "global_n": 182,
+   "regional": 11,
+   "regional_n": 46,
+   "value": 67.4784
+  },
+  "above_rule": [
+   "MOZ",
+   "COG",
+   "LBR",
+   "GNQ",
+   "MNG",
+   "KHM",
+   "CAN",
+   "BHR",
+   "LAO",
+   "NAM",
+   "GAB",
+   "EST"
+  ],
+  "n_above_rule": 32,
+  "above_rule_ssa": [
+   "MOZ",
+   "COG",
+   "LBR",
+   "GNQ",
+   "NAM",
+   "GAB",
+   "GMB",
+   "MRT"
+  ],
+  "dropped_above": [
+   "LUX",
+   "HKG",
+   "SGP",
+   "PLW",
+   "CYP",
+   "NLD",
+   "GRD",
+   "SYC",
+   "IRL",
+   "GUY",
+   "VCT",
+   "KNA"
+  ],
+  "n_dropped_above": 26
+ },
+ "mirror": {
+  "GBR": {
+   "official": 2405.0103,
+   "derived": null,
+   "derived_text": "confidential"
+  },
+  "AUS": {
+   "official": 2075.4038,
+   "derived": null,
+   "derived_text": "confidential"
+  },
+  "FRA": {
+   "official": 1818.2336,
+   "derived": 2141.4855,
+   "derived_text": "2,141.5"
+  },
+  "NLD": {
+   "official": 1171.0418,
+   "derived": 18.1322,
+   "derived_text": "18.1"
+  },
+  "MUS": {
+   "official": 540.6,
+   "derived": 1011.0,
+   "derived_text": "1,011.0"
+  },
+  "CHN": {
+   "official": 182.9893,
+   "derived": 176.8089,
+   "derived_text": "176.8"
+  },
+  "IDN": {
+   "official": 144.1536,
+   "derived": null,
+   "derived_text": "not reported"
+  },
+  "USA": {
+   "official": 142.072,
+   "derived": 37.0,
+   "derived_text": "37.0"
+  },
+  "CIV": {
+   "official": 107.9958,
+   "derived": 184.5326,
+   "derived_text": "184.5"
+  },
+  "NGA": {
+   "official": 75.7108,
+   "derived": 175.0636,
+   "derived_text": "175.1"
+  },
+  "ESP": {
+   "official": 33.5527,
+   "derived": 171.7226,
+   "derived_text": "171.7"
+  },
+  "CAN": {
+   "official": null,
+   "derived": 162.4642,
+   "derived_text": "162.5"
+  },
+  "MAR": {
+   "official": 117.1691,
+   "derived": 154.3549,
+   "derived_text": "154.4"
+  }
+ },
+ "mirror_year": 2022,
+ "derived_flags_big3": {
+  "GBR": {
+   "confidential_years": [
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2016,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "value_years": [
+    2017
+   ]
+  },
+  "AUS": {
+   "confidential_years": [
+    2009,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "value_years": [
+    2024
+   ]
+  },
+  "FRA": {
+   "confidential_years": [],
+   "value_years": [
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  }
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "id": "s7-market-access",
+ "title": "Duties Senegal's exports face in its top 5 markets for each product group",
+ "type": "table",
+ "units": "US$ million and percent",
+ "data": {
+  "columns": [
+   "Market",
+   "Products",
+   "Year",
+   "Senegal's exports to it (US$ million)",
+   "Market's MFN duty, trade-weighted (%)",
+   "Preference margin (points)",
+   "Duty after preferences (%)",
+   "Export value entering duty-free (%)"
+  ],
+  "rows": [
+   [
+    "China",
+    "Agricultural",
+    "2024",
+    "302",
+    "14.9",
+    "14.8",
+    "0.1",
+    "99.6"
+   ],
+   [
+    "India",
+    "Agricultural",
+    "2024",
+    "129",
+    "5.8",
+    "5.1",
+    "0.7",
+    "80.5"
+   ],
+   [
+    "European Union",
+    "Agricultural",
+    "2024",
+    "108",
+    "8.9",
+    "8.9",
+    "0.0",
+    "100.0"
+   ],
+   [
+    "Viet Nam",
+    "Agricultural",
+    "2023",
+    "81",
+    "5.0",
+    "0.0",
+    "5.0",
+    "0.6"
+   ],
+   [
+    "Mali",
+    "Agricultural",
+    "2023",
+    "77",
+    "26.8",
+    "26.8",
+    "0.0",
+    "100.0"
+   ],
+   [
+    "Mali",
+    "Non-agricultural",
+    "2023",
+    "1,315",
+    "12.4",
+    "12.4",
+    "0.0",
+    "100.0"
+   ],
+   [
+    "China",
+    "Non-agricultural",
+    "2024",
+    "786",
+    "0.3",
+    "0.3",
+    "0.0",
+    "100.0"
+   ],
+   [
+    "European Union",
+    "Non-agricultural",
+    "2024",
+    "648",
+    "3.7",
+    "3.7",
+    "0.0",
+    "100.0"
+   ],
+   [
+    "India",
+    "Non-agricultural",
+    "2024",
+    "610",
+    "4.5",
+    "4.4",
+    "0.1",
+    "97.5"
+   ],
+   [
+    "Switzerland",
+    "Non-agricultural",
+    "2024",
+    "556",
+    "0.0",
+    "0.0",
+    "0.0",
+    "100.0"
+   ],
+   [
+    "All 10 market and product pairs",
+    "Weighted by Senegal's exports",
+    "",
+    "4,612",
+    "6.6",
+    "6.5",
+    "0.1",
+    "97.4"
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Senegal",
+   "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SN_e.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary trade tables",
+   "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TradeSummary_E.zip",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "WTO World Tariff Profiles 2026, part B (exports to major markets, as reported by each importing market, latest year available). MFN duty = the market's normal duty on these goods, weighted by Senegal's exports. Preference margin = how much lower the best duty Senegal can use is, for example under ECOWAS, the EU's Everything But Arms scheme or other schemes for least developed countries. Duty after preferences = MFN duty minus the margin, our calculation. The last row weights the 10 market and product pairs by export value, our calculation. The WTO's own figure for the duty faced in the top 5 markets, all products, is 0.1%.",
+ "takeaway": "Preferences do most of the work for Senegal's exporters. In its top markets the normal MFN duty would average about 6.6%, but after preferences Senegal pays about 0.1%, and 97% of the value enters duty-free. Mali, the top non-agricultural market, takes everything duty-free under regional free trade.",
+ "rubric_rows": [
+  "7.2",
+  "7.1"
+ ],
+ "script": "analysis/s7/tariffs.py",
+ "section": "7"
+}

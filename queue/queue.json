@@ -105,9 +105,9 @@
       "not_before": null,
       "workflow_ref": "WORKFLOW.md section 3, T2.7",
       "done_when": "Rows 6.1-6.7 answered (limits stated), charts/s6-* pass",
-      "status": "todo",
-      "attempts": 0,
-      "notes": ""
+      "status": "done",
+      "attempts": 1,
+      "notes": "Done Nov 9, 02:14 (attempt 1). Rows 6.1-6.7 answered (6.3 and 6.6 partly, limits stated) with global and SSA ranks, 1 = highest relative to GDP. Ranks leave out economies under 1 million people and 24 financial centres named in UNCTAD WIR 2019 and 2026 (checked by script against the PDF pages, UK kept in), with all-economy ranks shown alongside. Every % of GDP uses WDI GDP (G1.3). 2025 is a labeled preliminary series with a preliminary_x field (the app can't draw it lighter yet, see T4.1). 17 s6 charts, check_numbers.py 0 failures, two runs identical. Validator 128/128. Orchestrator recompute matched (15.60% in 2023, 10.32% in 2024, 20 of 192 and 4 of 45 for all economies in 2024). 5 AI-CHECK candidates in reviews/ai-checks/T2.7.md. Gate 2: the rank rule and the motive classification."
     },
     {
       "id": "T2.8",
@@ -120,9 +120,9 @@
       "not_before": null,
       "workflow_ref": "WORKFLOW.md section 3, T2.8",
       "done_when": "Rows 7.1-7.7 answered, charts/s7-* pass",
-      "status": "todo",
-      "attempts": 0,
-      "notes": "Investment treaties are DONE: data/clean/policy_bits.csv (29 BITs, 21 in force, plus 15 treaties with investment provisions) from the UNCTAD IIA Navigator, saved Nov 8 via Cayden's browser. Use it directly, don't run clean_unctad_iia.py"
+      "status": "done",
+      "attempts": 1,
+      "notes": "Done Nov 9, 02:14 (attempt 1). Rows 7.1-7.7 answered. Tariff rank uses 1 = lowest, ties share the best rank, and N counts the EU once. BITs computed from data/clean/policy_bits.csv (cites MANIFEST line 585, not the stale T1.5 row 424). 17 s7 charts, check_numbers.py 51 of 51, two runs identical. Validator 128/128. Orchestrator recompute matched (29 BITs, 21 in force, 28 partners, 15 TIPs, tariff 95 of 132 and 10 of 36). 11 facts carry pending_clearance G1.9. When Ramondo answers G1.9, set G19_STATUS in analysis/s7/common.py to 'cleared' or 'rejected' and re-run analysis/s7/run_all.py (both settings tested). 5 AI-CHECK candidates in reviews/ai-checks/T2.8.md."
     },
     {
       "id": "D-ANSD",
@@ -135,9 +135,9 @@
       "not_before": null,
       "workflow_ref": "queue/queue.json notes (follow-up pull)",
       "done_when": "data/raw/ansd/ holds the BMSCE PDFs from Jan 2023 to the latest month, data/clean/ansd_bmsce_monthly.csv has monthly total exports, imports and hydrocarbon (crude oil, gas) exports in FCFA, manifest part written. If ansd.sn can't be reached from the Mac, mark needs_human with the list of bulletin pages",
-      "status": "todo",
-      "attempts": 0,
-      "notes": "ANSD (ansd.sn) is an approved national source and loads from Cayden's Mac. Its home page lists 'BMSCE' monthly bulletins (Bulletin Mensuel des Statistiques du Commerce Exterieur) up to September 2026. Find each bulletin page on ansd.sn, download its PDF, extract the monthly totals and the hydrocarbon lines. Never sign in. Feeds the case study (month-by-month oil ramp-up chart)."
+      "status": "done",
+      "attempts": 1,
+      "notes": "Done Nov 9, 02:14 (attempt 1). All 45 BMSCE bulletins Jan 2023 to Sep 2026 saved in data/raw/ansd/ with no month missing and no sign-in (6 over 5 MB are git-ignored, SHA-256 in the manifest). data/clean/ansd_bmsce_monthly.csv: 806 rows, Jan 2022 to Sep 2026, total exports and imports plus crude, LNG and other petroleum exports and crude imports, in FCFA and tonnes, with bulletin, page and table per value. Also ansd_bmsce_vintages.csv and ansd_bmsce_annual_crosscheck.csv. 57 manifest rows in data/manifest/D-ANSD.csv and data/MANIFEST.csv. Annual sums match BCEAO 2023 exactly and Comtrade 2025 crude within 0.2%. Three hand checks match the PDFs, and the orchestrator re-read Sep 2024 crude from the raw PDF. Gate 2: two published versions of three late-2025 totals (version_note column). 4 AI-CHECK candidates in reviews/ai-checks/D-ANSD.md."
     },
     {
       "id": "T2.9",
@@ -154,7 +154,7 @@
       "done_when": "Rows 9.1-9.2 answered with limits, charts/s9-* pass",
       "status": "todo",
       "attempts": 0,
-      "notes": "Build Option A unless reviews/group-feedback-1.md or DECISIONS.md says otherwise. Use data/clean/ansd_bmsce_monthly.csv for a month-by-month oil ramp-up chart if D-ANSD produced it"
+      "notes": "Build Option A unless reviews/group-feedback-1.md or DECISIONS.md says otherwise. D-ANSD is done: use data/clean/ansd_bmsce_monthly.csv for the month-by-month oil ramp-up chart, and read the final report at the bottom of reviews/wave2/D-ANSD.md first. Its hand-offs: crude is not printed separately for Jan-May 2023. LNG starts in May 2025. The first large crude month is Sep 2024 while BCEAO dates first oil to 11 Jun 2024, so explain the gap rather than hide it. The Jul 2024 spike is refined products. Senegal still imports crude for its refinery, so don't call refined exports 're-exports of imported crude' without evidence. Three late-2025 totals have two published versions (version_note column), pending Cayden at Gate 2, while the oil lines agree in both. t18_case_study_quick_metrics.csv labels crude_2709_tonnes as thousand tonnes but the values are tonnes. Leads not downloaded: ANSD quarterly GDP (https://www.ansd.sn/node/13548, https://www.ansd.sn/node/13518), list as a data request if needed. FDI % of GDP: the site uses WDI GDP (G1.3, charts/s6-inflows-gdp), while research/case-study-options.md quotes IMF figures, so cite the s6 chart or footnote the IMF number."
     },
     {
       "id": "T2.10",
@@ -179,7 +179,7 @@
       "done_when": "Validator passes, RUBRIC-CHECKLIST statuses updated, reviews/wave2-report.md written",
       "status": "todo",
       "attempts": 0,
-      "notes": ""
+      "notes": "Merge items from batch C: (1) data/MANIFEST.csv line 424 is a stale header-only T1.5 row for data/clean/policy_bits.csv, and line 585 is the real one, so remove or mark the stale row after checking it. (2) Compare s7-bits-fdi-sources with s6-stock-by-source (both read Senegal's official 2022 IMF DIP data)."
     },
     {
       "id": "G2-REVIEW",
@@ -301,7 +301,7 @@
       "done_when": "npm run build passes, every page renders",
       "status": "todo",
       "attempts": 0,
-      "notes": ""
+      "notes": "G1.4: five s6 charts (s6-inflows-gdp, s6-inflows-usd, s6-inward-stock-gdp, s6-outflows-gdp, s6-outward-stock-gdp) mark preliminary points with a preliminary_x field. Draw those points in a lighter style. The app ignores per-series styles today."
     },
     {
       "id": "T4.2",

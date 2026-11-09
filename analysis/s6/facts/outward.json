@@ -1,0 +1,447 @@
+{
+ "stock_pct": {
+  "2003": 0.8611,
+  "2004": 0.7792,
+  "2005": 0.5294,
+  "2006": 0.6939,
+  "2007": 0.9405,
+  "2008": 1.1472,
+  "2009": 1.7361,
+  "2010": 1.6283,
+  "2011": 1.6749,
+  "2012": 2.0483,
+  "2013": 2.1816,
+  "2014": 1.9621,
+  "2015": 2.1328,
+  "2016": 3.0474,
+  "2017": 3.5662,
+  "2018": 3.3093,
+  "2019": 3.5117,
+  "2020": 4.0951,
+  "2021": 3.5488,
+  "2022": 3.5664,
+  "2023": 3.5796,
+  "2024": 3.4532,
+  "2025": 3.3668
+ },
+ "stock_usd": {
+  "2003": 75.51,
+  "2004": 78.517,
+  "2005": 58.287,
+  "2006": 81.175,
+  "2007": 131.62,
+  "2008": 193.355,
+  "2009": 280.316,
+  "2010": 262.507,
+  "2011": 298.37,
+  "2012": 361.749,
+  "2013": 412.725,
+  "2014": 388.44,
+  "2015": 379.095,
+  "2016": 580.231,
+  "2017": 747.651,
+  "2018": 765.0,
+  "2019": 821.877,
+  "2020": 1004.543,
+  "2021": 976.661,
+  "2022": 990.851,
+  "2023": 1098.805,
+  "2024": 1110.91,
+  "2025": 1245.937
+ },
+ "flow_pct": {
+  "2003": 0.0303,
+  "2004": 0.1296,
+  "2005": -0.0701,
+  "2006": 0.0846,
+  "2007": 0.1765,
+  "2008": 0.7492,
+  "2009": 0.4777,
+  "2010": 0.0138,
+  "2011": 0.2664,
+  "2012": 0.317,
+  "2013": 0.1762,
+  "2014": 0.1387,
+  "2015": 0.1765,
+  "2016": 1.1757,
+  "2017": 0.3931,
+  "2018": 0.2284,
+  "2019": 0.3036,
+  "2020": 0.4043,
+  "2021": 0.1878,
+  "2022": 0.2523,
+  "2023": 0.2304,
+  "2024": 0.2519,
+  "2025": 0.0017
+ },
+ "flow_usd": {
+  "2003": 2.658,
+  "2004": 13.063,
+  "2005": -7.722,
+  "2006": 9.891,
+  "2007": 24.704,
+  "2008": 126.265,
+  "2009": 77.122,
+  "2010": 2.227,
+  "2011": 47.458,
+  "2012": 55.993,
+  "2013": 33.329,
+  "2014": 27.46,
+  "2015": 31.364,
+  "2016": 223.863,
+  "2017": 82.415,
+  "2018": 52.808,
+  "2019": 71.064,
+  "2020": 99.186,
+  "2021": 51.676,
+  "2022": 70.105,
+  "2023": 70.738,
+  "2024": 81.05,
+  "2025": 0.638
+ },
+ "flow_avg_final": 0.3604,
+ "stock_ssa_last": 12.5278,
+ "flow_ssa_avg_final": 0.3202,
+ "stock_rank_last": {
+  "rule": {
+   "global": 86,
+   "global_n": 129,
+   "regional": 12,
+   "regional_n": 32,
+   "value": 3.4532
+  },
+  "all": {
+   "global": 116,
+   "global_n": 168,
+   "regional": 14,
+   "regional_n": 35,
+   "value": 3.4532
+  },
+  "above_rule": [
+   "CAN",
+   "LBR",
+   "BEL",
+   "SWE",
+   "GBR",
+   "ARE",
+   "LBN",
+   "DNK",
+   "AUT",
+   "JPN",
+   "FRA",
+   "FIN"
+  ],
+  "n_above_rule": 85,
+  "above_rule_ssa": [
+   "LBR",
+   "ZAF",
+   "TGO",
+   "NAM",
+   "NGA",
+   "MDG",
+   "COD",
+   "AGO",
+   "SWZ",
+   "BWA",
+   "ZMB"
+  ],
+  "dropped_above": [
+   "CYM",
+   "LUX",
+   "HKG",
+   "NLD",
+   "SGP",
+   "IRL",
+   "CHE",
+   "CYP",
+   "BHS",
+   "BRB",
+   "MLT",
+   "CUW"
+  ],
+  "n_dropped_above": 30
+ },
+ "flow_rank_last": {
+  "rule": {
+   "global": 81,
+   "global_n": 131,
+   "regional": 17,
+   "regional_n": 35,
+   "value": 0.2519
+  },
+  "all": {
+   "global": 101,
+   "global_n": 172,
+   "regional": 20,
+   "regional_n": 39,
+   "value": 0.2519
+  },
+  "above_rule": [
+   "ARE",
+   "KWT",
+   "DNK",
+   "JPN",
+   "BEL",
+   "CAN",
+   "ESP",
+   "NOR",
+   "SWE",
+   "FIN",
+   "AUT",
+   "HRV"
+  ],
+  "n_above_rule": 80,
+  "above_rule_ssa": [
+   "LBR",
+   "SWZ",
+   "ZMB",
+   "TGO",
+   "BWA",
+   "MDG",
+   "COG",
+   "MWI",
+   "GAB",
+   "KEN",
+   "NAM",
+   "ZWE"
+  ],
+  "dropped_above": [
+   "CYM",
+   "LUX",
+   "HKG",
+   "SGP",
+   "IRL",
+   "BHS",
+   "SLB",
+   "NLD",
+   "ABW",
+   "SYC",
+   "KNA",
+   "MAC"
+  ],
+  "n_dropped_above": 20
+ },
+ "flow_rank_avg": {
+  "rule": {
+   "global": 71,
+   "global_n": 124,
+   "regional": 11,
+   "regional_n": 31,
+   "value": 0.3604
+  },
+  "all": {
+   "global": 91,
+   "global_n": 161,
+   "regional": 12,
+   "regional_n": 35,
+   "value": 0.3604
+  },
+  "above_rule": [
+   "BEL",
+   "ARE",
+   "KWT",
+   "SWE",
+   "CAN",
+   "DNK",
+   "JPN",
+   "AZE",
+   "CHL",
+   "ESP",
+   "FIN",
+   "AUT"
+  ],
+  "n_above_rule": 70,
+  "above_rule_ssa": [
+   "LBR",
+   "TGO",
+   "MDG",
+   "KEN",
+   "MOZ",
+   "ZAF",
+   "COD",
+   "GAB",
+   "ZMB",
+   "COG"
+  ],
+  "dropped_above": [
+   "CYM",
+   "CYP",
+   "LUX",
+   "HKG",
+   "MLT",
+   "SGP",
+   "IRL",
+   "NLD",
+   "NRU",
+   "MAC",
+   "CHE",
+   "BHS"
+  ],
+  "n_dropped_above": 20
+ },
+ "stock_peers_last": {
+  "CIV": 2.3969,
+  "GHA": 2.1183,
+  "MLI": 1.5404
+ },
+ "inflow_vs_outflow_last": {
+  "inflow_pct": 10.316,
+  "outflow_pct": 0.2519
+ },
+ "instock_vs_outstock_last": {
+  "in": 64.13,
+  "out": 3.4532
+ },
+ "stock_pub_differs": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "flow_pub_differs": [],
+ "official_year": 2022,
+ "official_total": 925.5207,
+ "official_not_specified": 186.4472,
+ "official_ssa_group": 739.0735,
+ "official_ssa_share": 79.8549,
+ "official_bloc_share": 61.2489,
+ "official_top": [
+  {
+   "iso3": "BFA",
+   "name": "Burkina Faso",
+   "value": 231.3796,
+   "share": 24.9999
+  },
+  {
+   "iso3": "SYC",
+   "name": "Seychelles",
+   "value": 153.3377,
+   "share": 16.5677
+  },
+  {
+   "iso3": "CPV",
+   "name": "Cabo Verde",
+   "value": 109.8338,
+   "share": 11.8672
+  },
+  {
+   "iso3": "CIV",
+   "name": "Côte d'Ivoire",
+   "value": 85.6617,
+   "share": 9.2555
+  },
+  {
+   "iso3": "MLI",
+   "name": "Mali",
+   "value": 70.7238,
+   "share": 7.6415
+  },
+  {
+   "iso3": "GIN",
+   "name": "Guinea",
+   "value": 38.1414,
+   "share": 4.1211
+  },
+  {
+   "iso3": "GHA",
+   "name": "Ghana",
+   "value": 31.1307,
+   "share": 3.3636
+  },
+  {
+   "iso3": "MRT",
+   "name": "Mauritania",
+   "value": 18.194,
+   "share": 1.9658
+  }
+ ],
+ "derived_year": 2024,
+ "derived_total": 1157.8798,
+ "derived_ssa_group": 787.9425,
+ "derived_ssa_share": 68.0505,
+ "derived_bloc_share": 61.7826,
+ "derived_top": [
+  {
+   "iso3": "FRA",
+   "name": "France",
+   "value": 350.1842,
+   "share": 30.2436
+  },
+  {
+   "iso3": "MLI",
+   "name": "Mali",
+   "value": 313.9988,
+   "share": 27.1184
+  },
+  {
+   "iso3": "GIN",
+   "name": "Guinea",
+   "value": 207.38,
+   "share": 17.9103
+  },
+  {
+   "iso3": "NER",
+   "name": "Niger",
+   "value": 113.3913,
+   "share": 9.793
+  },
+  {
+   "iso3": "BFA",
+   "name": "Burkina Faso",
+   "value": 74.8133,
+   "share": 6.4612
+  },
+  {
+   "iso3": "PRT",
+   "name": "Portugal",
+   "value": 46.283,
+   "share": 3.9972
+  },
+  {
+   "iso3": "ZMB",
+   "name": "Zambia",
+   "value": 45.5248,
+   "share": 3.9317
+  },
+  {
+   "iso3": "MUS",
+   "name": "Mauritius",
+   "value": 17.0,
+   "share": 1.4682
+  }
+ ],
+ "derived_confidential": [
+  "ARG",
+  "AUS",
+  "BEL",
+  "CHE",
+  "CZE",
+  "HKG",
+  "HUN",
+  "LTU",
+  "ROU",
+  "SGP",
+  "SWE",
+  "UGA",
+  "USA"
+ ],
+ "unctad_vs_dip_outward": {
+  "year": 2022,
+  "unctad": 990.851,
+  "dip": 925.5207
+ },
+ "abroad_window": [
+  2016,
+  2025
+ ],
+ "abroad": {
+  "gf_n": 12.0,
+  "gf_v": 75.0,
+  "ma_n": 4.0,
+  "ma_v": 43.3158
+ },
+ "sectors": "no data"
+}

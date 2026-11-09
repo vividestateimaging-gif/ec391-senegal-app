@@ -1,17 +1,14 @@
-# Queue status (2026-11-09 00:47)
+# Queue status (2026-11-09 02:17)
 
-Done: 6 of 37
+Done: 9 of 37
 
 ## Ready to run
-- T2.7: FDI
-- T2.8: Trade policy
-- D-ANSD: Download ANSD monthly foreign trade bulletins (BMSCE) 2023-2026
+- T2.9: Case study (Option A)
 
 ## Waiting for a date
 - T6.0: Class links refresh (not before 2026-11-24)
 
 ## Waiting on other tasks
-- T2.9: Case study (Option A) (needs D-ANSD)
 - T2.10: Merge Wave 2 and write wave2-report (needs T2.1, T2.2, T2.3, T2.4, T2.5, T2.6, T2.7, T2.8, T2.9)
 - G2-REVIEW: Gate 2 review sheet for Cayden (does not block) (needs T2.10)
 - T3.1: Profile and governance pages (needs T2.10)

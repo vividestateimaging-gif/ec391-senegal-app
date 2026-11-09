@@ -1,0 +1,63 @@
+{
+ "sez": {
+  "zones_decade": "1970",
+  "efe_year": "1995",
+  "efe_expired": "December 2016",
+  "zesi_year": "2007",
+  "law": "2017-06",
+  "law_month": "January 2017",
+  "law_date_official": "6 January 2017",
+  "sectors": "agribusiness, information technology, tourism, medical services and manufacturing",
+  "incentive_years": "25",
+  "cit": "15",
+  "diass": {
+   "month": "May 2017",
+   "invest": "100",
+   "jobs": "150",
+   "export": "60"
+  },
+  "domestic_tax": "3",
+  "code_2025": "2025",
+  "apix_days": {
+   "code_days": "10",
+   "efe_days": "21"
+  },
+  "fdi_sector_year": 2024,
+  "fdi_resource_share": 35.882,
+  "fdi_industry_share": 11.3137,
+  "fdi_non_target": [
+   "Hydrocarbons",
+   "Mining",
+   "Construction",
+   "Energy"
+  ],
+  "fdi_non_target_share": 50.4101,
+  "fdi_named_share": 79.7973,
+  "fdi_shares": {
+   "Hydrocarbons": 20.6969,
+   "Telecommunications services": 18.0735,
+   "Mining": 15.1852,
+   "Industry": 11.3137,
+   "Construction": 8.1249,
+   "Energy": 6.4031
+  },
+  "fdi_total_xof_bn": 1963.1
+ },
+ "restrictions": {
+  "n_rows": 14,
+  "groundnut_since": "January 2017",
+  "groundnut_seed": "Q4 2024",
+  "scrap_since": "May 2013",
+  "poultry_since": "2005",
+  "isds_year": "2025",
+  "phosphate": {
+   "code": "2016",
+   "raw": "5",
+   "acid": "1.5",
+   "ref_year": "2024"
+  },
+  "mali_nonag_musd": 1315.0,
+  "mali_year": 2023,
+  "ustr_month": "April 2026"
+ }
+}

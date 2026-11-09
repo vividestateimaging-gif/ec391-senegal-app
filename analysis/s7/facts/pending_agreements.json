@@ -1,0 +1,166 @@
+{
+ "g19_status": "pending",
+ "script": "analysis/s7/agreements.py",
+ "items": [
+  {
+   "key": "afcfta_senegal_stage",
+   "chart": "s7-agreements",
+   "text": "Senegal ratified on 12 March 2019 but has not yet put its tariff schedule into national law, so it does not yet trade under AfCFTA preferences (AU, AfCFTA Secretariat)",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "pending"
+  },
+  {
+   "key": "agoa_designation_extension",
+   "chart": "s7-agreements",
+   "text": "USTR designated Senegal for 2026, and AGOA was extended to 31 December 2028 by Public Law 119-103",
+   "source": "Federal Register notice on the AGOA extension",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-18/pdf/2026-19191.pdf",
+   "status": "pending"
+  },
+  {
+   "key": "senegal_ecowas_chair",
+   "chart": "s7-integration-stages",
+   "text": "Senegal's president has chaired ECOWAS since 19 July 2026",
+   "source": "ECOWAS, key decisions of the summit of 19 July 2026",
+   "url": "https://www.ecowas.int/key-decisions-of-the-69th-ecowas-summit-of-heads-of-state-and-government-held-on-19-july-2026-in-freetown-sierra-leone/",
+   "status": "pending"
+  },
+  {
+   "key": "afcfta_senegal_stage",
+   "chart": "s7-integration-stages",
+   "text": "Ratified, tariff schedule adopted but not yet in national law, so not yet trading under it",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "pending"
+  },
+  {
+   "key": "afcfta_stage_SEN",
+   "chart": "s7-bloc-members",
+   "text": "Ratified, schedule not yet in national law",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "pending"
+  },
+  {
+   "key": "afcfta_stage_BEN",
+   "chart": "s7-bloc-members",
+   "text": "Signed, not ratified",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "pending"
+  },
+  {
+   "key": "afcfta_stage_BFA",
+   "chart": "s7-bloc-members",
+   "text": "Ratified, schedule not yet in national law",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "pending"
+  },
+  {
+   "key": "afcfta_stage_CPV",
+   "chart": "s7-bloc-members",
+   "text": "Ratified, schedule not yet in national law",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "pending"
+  },
+  {
+   "key": "afcfta_stage_CIV",
+   "chart": "s7-bloc-members",
+   "text": "Ratified, schedule not yet in national law",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "pending"
+  },
+  {
+   "key": "afcfta_stage_GHA",
+   "chart": "s7-bloc-members",
+   "text": "Trading under it",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "pending"
+  },
+  {
+   "key": "afcfta_stage_GIN",
+   "chart": "s7-bloc-members",
+   "text": "Ratified, schedule not yet in national law",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "pending"
+  },
+  {
+   "key": "ecowas_suspension_GNB",
+   "chart": "s7-bloc-members",
+   "text": "suspended from decision-making bodies since 27 November 2025",
+   "source": "ECOWAS communique on Guinea-Bissau",
+   "url": "https://www.ecowas.int/wp-content/uploads/2025/11/Final-Communique-on-Guinea-Bissau_ENG_251127_220518.pdf",
+   "status": "pending"
+  },
+  {
+   "key": "afcfta_stage_GNB",
+   "chart": "s7-bloc-members",
+   "text": "Ratified, schedule not yet in national law",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "pending"
+  },
+  {
+   "key": "afcfta_stage_LBR",
+   "chart": "s7-bloc-members",
+   "text": "Ratified, schedule not yet in national law",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "pending"
+  },
+  {
+   "key": "afcfta_stage_MLI",
+   "chart": "s7-bloc-members",
+   "text": "Ratified, schedule not yet in national law",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "pending"
+  },
+  {
+   "key": "afcfta_stage_NER",
+   "chart": "s7-bloc-members",
+   "text": "Ratified, schedule not yet in national law",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "pending"
+  },
+  {
+   "key": "afcfta_stage_NGA",
+   "chart": "s7-bloc-members",
+   "text": "Trading under it",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "pending"
+  },
+  {
+   "key": "afcfta_stage_SLE",
+   "chart": "s7-bloc-members",
+   "text": "Ratified, schedule in national law, not yet trading",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "pending"
+  },
+  {
+   "key": "afcfta_stage_GMB",
+   "chart": "s7-bloc-members",
+   "text": "Ratified, schedule in national law, not yet trading",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "pending"
+  },
+  {
+   "key": "afcfta_stage_TGO",
+   "chart": "s7-bloc-members",
+   "text": "Ratified, schedule not yet in national law",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "pending"
+  }
+ ]
+}

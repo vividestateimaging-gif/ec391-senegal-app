@@ -1,0 +1,9 @@
+# D-ANSD: these BMSCE bulletins are over 5 MB, so they stay out of git.
+# URL and SHA-256 of each are in data/manifest/D-ANSD.csv and data/MANIFEST.csv.
+# Re-download with: .venv/bin/python -I scripts/D-ANSD/download_bmsce.py data/raw/ansd scripts/D-ANSD/download_log.csv
+bmsce_2026_02.pdf
+bmsce_2026_03.pdf
+bmsce_2026_04.pdf
+bmsce_2026_05.pdf
+bmsce_2026_06.pdf
+bmsce_2026_07.pdf

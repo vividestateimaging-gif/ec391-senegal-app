@@ -1,0 +1,229 @@
+{
+ "id": "s6-rank-exclusions",
+ "title": "The rank rule: who is left out of the FDI ranks, and why",
+ "subtitle": "Financial centres and investment hubs named by UNCTAD, and economies under the population cut",
+ "type": "table",
+ "units": "list of economies",
+ "data": {
+  "columns": [
+   "Economy",
+   "ISO3",
+   "In our ranks?",
+   "Reason",
+   "Source"
+  ],
+  "rows": [
+   [
+    "Anguilla",
+    "AIA",
+    "left out",
+    "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals",
+    "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"
+   ],
+   [
+    "Antigua and Barbuda",
+    "ATG",
+    "left out",
+    "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals",
+    "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"
+   ],
+   [
+    "Aruba",
+    "ABW",
+    "left out",
+    "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals",
+    "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"
+   ],
+   [
+    "The Bahamas",
+    "BHS",
+    "left out",
+    "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals",
+    "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"
+   ],
+   [
+    "Barbados",
+    "BRB",
+    "left out",
+    "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals",
+    "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"
+   ],
+   [
+    "British Virgin Islands",
+    "VGB",
+    "left out",
+    "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals",
+    "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"
+   ],
+   [
+    "Cayman Islands",
+    "CYM",
+    "left out",
+    "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals",
+    "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"
+   ],
+   [
+    "Curacao",
+    "CUW",
+    "left out",
+    "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals",
+    "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"
+   ],
+   [
+    "Dominica",
+    "DMA",
+    "left out",
+    "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals",
+    "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"
+   ],
+   [
+    "Grenada",
+    "GRD",
+    "left out",
+    "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals",
+    "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"
+   ],
+   [
+    "Montserrat",
+    "MSR",
+    "left out",
+    "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals",
+    "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"
+   ],
+   [
+    "St. Kitts and Nevis",
+    "KNA",
+    "left out",
+    "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals",
+    "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"
+   ],
+   [
+    "St. Lucia",
+    "LCA",
+    "left out",
+    "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals",
+    "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"
+   ],
+   [
+    "St. Vincent and the Grenadines",
+    "VCT",
+    "left out",
+    "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals",
+    "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"
+   ],
+   [
+    "Sint Maarten",
+    "SXM",
+    "left out",
+    "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals",
+    "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"
+   ],
+   [
+    "Turks and Caicos Islands",
+    "TCA",
+    "left out",
+    "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals",
+    "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"
+   ],
+   [
+    "Netherlands",
+    "NLD",
+    "left out",
+    "UNCTAD names it as a regional investment hub, a gateway for other countries' investment",
+    "UNCTAD World Investment Report 2019, chapter I, PDF p.44"
+   ],
+   [
+    "Luxembourg",
+    "LUX",
+    "left out",
+    "UNCTAD names it as a regional investment hub, a gateway for other countries' investment",
+    "UNCTAD World Investment Report 2019, chapter I, PDF p.44"
+   ],
+   [
+    "Hong Kong (China)",
+    "HKG",
+    "left out",
+    "UNCTAD names it as a regional investment hub, a gateway for other countries' investment",
+    "UNCTAD World Investment Report 2019, chapter I, PDF p.44"
+   ],
+   [
+    "Singapore",
+    "SGP",
+    "left out",
+    "UNCTAD names it as a regional investment hub, a gateway for other countries' investment",
+    "UNCTAD World Investment Report 2019, chapter I, PDF p.44"
+   ],
+   [
+    "Mauritius",
+    "MUS",
+    "left out",
+    "UNCTAD says it plays the regional hub role in Africa, on a smaller scale",
+    "UNCTAD World Investment Report 2019, chapter I, PDF p.45"
+   ],
+   [
+    "Cyprus",
+    "CYP",
+    "left out",
+    "UNCTAD names it as an important conduit for FDI from third countries",
+    "UNCTAD World Investment Report 2019, chapter II, PDF p.73"
+   ],
+   [
+    "Switzerland",
+    "CHE",
+    "left out",
+    "UNCTAD names it when it strips conduit flows through major European financial centres",
+    "UNCTAD World Investment Report 2026, chapter I, PDF p.5"
+   ],
+   [
+    "Ireland",
+    "IRL",
+    "left out",
+    "UNCTAD names it when it strips conduit flows through major European financial centres",
+    "UNCTAD World Investment Report 2026, chapter I, PDF p.5"
+   ],
+   [
+    "United Kingdom",
+    "GBR",
+    "kept in",
+    "UNCTAD calls it both a large market and an investment hub. Kept in the ranks, listed for Gate 2",
+    "UNCTAD World Investment Report 2026, chapter I, PDF p.18"
+   ],
+   [
+    "Every economy with fewer than 1 million people",
+    "",
+    "left out",
+    "World Bank WDI population in the rank year. In 2024, 41 economies with inflow and GDP data fall under the cut",
+    "World Bank WDI, SP.POP.TOTL"
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "UNCTAD World Investment Report 2019: annex table 1 note a, regional investment hubs, conduits",
+   "url": "https://unctad.org/system/files/official-document/wir2019_en.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UNCTAD World Investment Report 2026, chapter I: conduit flows through major European financial centres, the United Kingdom as a hub",
+   "url": "https://unctad.org/system/files/official-document/wir2026_ch01_en.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule)",
+   "url": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "FDI into financial centres and tiny economies is mostly money passing through holding companies, or one project that swamps a small GDP, so ranking Senegal against them says little. We use only centres that UNCTAD itself names in the World Investment Report files we downloaded, and each name was checked on the cited page. 15 of the 24 named centres also fall under the population cut. Other places sometimes called financial centres stay in the ranks unless an approved source names them. Every rank in this section is also shown for all economies, so the effect of the rule is visible.",
+ "takeaway": "The rule matters for Senegal's world rank: in 2024 it moves Senegal on FDI inflows from 20 of 192 to 8 of 144 worldwide, because 12 economies above it, such as the Cayman Islands, Guyana, Hong Kong (China) and Luxembourg, are small or named financial centres. In Sub-Saharan Africa its place does not change (4 of 45 for all economies, 4 of 40 under the rule).",
+ "rubric_rows": [
+  "6.1"
+ ],
+ "script": "analysis/s6/ranks.py",
+ "section": "6"
+}

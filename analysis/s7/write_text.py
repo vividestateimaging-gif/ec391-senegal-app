@@ -1,0 +1,245 @@
+"""Write analysis/s7/takeaways.md (rubric rows 7.1 to 7.7) from the section 7 facts and charts.
+
+Every number comes from analysis/s7/facts/*.json or charts/s7-*.json, which the other scripts in this folder compute
+from data/clean/, config/ and research/policy-brief.md (read by regex). Chart takeaways are quoted as they are, so
+the text and the charts cannot disagree. Class links are read from config/class_links.json.
+Run after brief_facts.py, tariffs.py, agreements.py, ntm.py, investment.py and zones_restrictions.py (run_all.py).
+Run: .venv/bin/python analysis/s7/write_text.py
+"""
+from __future__ import annotations
+
+import glob
+import json
+import pathlib
+
+import common as c
+
+OUT = c.OUT / "takeaways.md"
+NAMES = c.names()
+PEERS = c.peer_isos()
+T, A, N = c.read_facts("tariffs"), c.read_facts("agreements"), c.read_facts("ntm")
+I, Z, B = c.read_facts("investment"), c.read_facts("zones"), c.read_facts("brief")
+BF, BS = B["facts"], B["sources"]
+pct, fmt = c.pct, c.fmt
+
+
+def chart(cid: str) -> dict:
+    with open(c.CHARTS / f"{cid}.json", encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def tk(cid: str) -> str:
+    return chart(cid)["takeaway"]
+
+
+def ranks(d: dict) -> str:
+    return (f"{d['global']} of {d['global_n']} worldwide and {d['regional']} of {d['regional_n']} in Sub-Saharan "
+            f"Africa")
+
+
+PEND = c.PENDING_TAG if c.G19_STATUS == "pending" else ""
+G19_STATE = {"pending": "marked as pending clearance in the text and flagged in the chart files",
+             "cleared": "shown as normal facts because the professor cleared them",
+             "rejected": "left out, and only the approved fallbacks are shown"}[c.G19_STATUS]
+G19_LIST = {"pending": "Items now in the charts, marked as pending:",
+            "cleared": "Items shown as cleared facts:",
+            "rejected": "Items dropped from the charts:"}[c.G19_STATUS]
+
+# ---------------------------------------------------------------- 7.1
+ra, rtw, rpk = T["ranks"]["applied_all"], T["ranks"]["applied_tw"], T["ranks"]["peaks"]
+ab, bd = T["above_binding"], T["bound"]
+row71 = (f"**Senegal has been a WTO member since {c.iso_date(T['wto']['member_since'])} (GATT since "
+         f"{c.iso_date(T['wto']['gatt_since'])}) and is on the WTO's list of least developed countries. Its average MFN "
+         f"applied tariff is {pct(ra['value'])} ({T['applied_year']}), the ECOWAS common external tariff, which ranks "
+         f"{ranks(ra)} (1 = lowest, a rank shared with the {ra['global_tie'] - 1} other economies on the same rate).** "
+         f"Peaks: {pct(T['peaks']['all'])} of tariff subheadings are above {T['peak_line']}%, "
+         f"the WTO's international peak line ({ranks(rpk)}, 1 = fewest), and the top rate is {pct(bd['applied_max'], 0)}. "
+         f"Senegal binds every line at no more than {pct(bd['max'], 0)}, so the common tariff's top band breaks its WTO "
+         f"ceiling on {pct(ab['ag'])} of agricultural and {pct(ab['nonag'])} of non-agricultural subheadings "
+         f"({BF['bound_range']['values']['lines']} tariff lines in the WTO's last review). Weighted by what it imports, "
+         f"the tariff is {pct(rtw['value'])} ({ranks(rtw)}). Detail: {tk('s7-tariff-peers')} {tk('s7-bound-applied')}")
+charts71 = "s7-tariff-ranks, s7-tariff-peers, s7-bound-applied, s7-cet-bands"
+
+# ---------------------------------------------------------------- 7.2
+ma = T["market_access"]
+dep = A["depth"]
+sp = A["scope_phrase"]
+row72 = (f"**{tk('s7-agreements')}** Dates and scope: WAEMU signed {c.iso_date(A['waemu']['treaty_signed'])}, in force "
+         f"{c.iso_date(A['waemu']['treaty_in_force'])} and a customs union since {A['waemu']['cu_date']} "
+         f"({sp['688']}). ECOWAS revised treaty signed {c.iso_date(A['ecowas']['revised_signed'])}, in "
+         f"force {c.iso_date(A['ecowas']['in_force_wto'])} ({sp['367']}). AfCFTA in force "
+         f"{c.iso_date(A['afcfta']['in_force'])} ({sp['988']}). The preferences matter: in Senegal's top "
+         f"markets the normal MFN duty would average {pct(ma['mfn_weighted'])}, but after preferences it pays "
+         f"{pct(ma['after_pref'])} and {pct(ma['duty_free_value'], 0)} of export value enters duty-free (s7-market-access).")
+charts72 = "s7-agreements, s7-market-access"
+
+# ---------------------------------------------------------------- 7.3
+w, e, af = A["waemu"], A["ecowas"], A["afcfta"]
+row73 = (f"**{tk('s7-integration-stages')}** WAEMU has {w['n']} members, a customs union since {w['cu_date']} and the CFA "
+         f"franc fixed to the euro since {w['peg_date']}. ECOWAS has {e['n']} members since "
+         f"{c.names_list([NAMES[i] for i in e['exits']])} left on {c.iso_date(e['exit_date'])} (BCEAO), and its common "
+         f"external tariff has applied since {e['cet_start']}. Neither bloc is a full common market yet. "
+         f"{tk('s7-bloc-members')}")
+charts73 = "s7-integration-stages, s7-bloc-members, s7-cet-bands"
+
+# ---------------------------------------------------------------- 7.4
+ny, cov = N["years"], N["coverage"]
+sh = N["sen_share"]
+fz = N["wto_2017"]["freezes"]
+row74 = (f"**In Senegal's latest UNCTAD inventory ({ny['SEN']}, {N['age_sen']} years old when pulled), "
+         f"{pct(sh['A'], 0)} of {fmt(N['sen_total'], 0)} non-tariff measure records were food-safety (SPS) rules, "
+         f"{pct(sh['B'], 0)} product standards (TBT) and {pct(sh['E'])} licences, quotas or bans. They covered "
+         f"{pct(cov['SEN']['imp_cov'], 0)} of import value and {pct(cov['SEN']['imp_freq'], 0)} of imported products.** "
+         f"Peers: Côte d'Ivoire {pct(cov['CIV']['imp_cov'], 0)} ({ny['CIV']}), Ghana {pct(cov['GHA']['imp_cov'], 0)} "
+         f"({ny['GHA']}), no data for {c.names_list([NAMES[i] for i in N['missing']])}. No NTM rank is given because "
+         f"only these few inventories are on file. The WTO's last review ({BS['W2']['year']}) adds that Senegal has no "
+         f"import licensing regime but freezes onion imports from {fz['on_from']} to {fz['on_to']} and potato imports "
+         f"from {fz['po_from']} to {fz['po_to']}, and has banned poultry imports since {N['wto_2017']['poultry_since']}. "
+         f"Detail: {tk('s7-ntm-sectors')}")
+charts74 = "s7-ntm-chapters, s7-ntm-coverage, s7-ntm-sectors, s7-restrictions"
+
+# ---------------------------------------------------------------- 7.5
+fd = I["fdi"]
+row75 = (f"**Senegal has {I['n_in_force']} bilateral investment treaties in force out of {I['n_bits']} signed "
+         f"({I['n_partners']} partners), plus {I['n_tips']} other treaties with investment provisions "
+         f"({I['tip_status'].get('In force', 0)} in force), per the UNCTAD IIA Navigator.** In force with: "
+         f"{I['in_force_list']}. Signed but not in force: {I['signed_only_list']}. "
+         f"{tk('s7-bits-fdi-sources')} The WTO's {I['wto_2017']['asof']} count ({I['wto_2017']['signed']} signed, "
+         f"{I['wto_2017']['in_force']} in force) is now history, because UNCTAD dates all {I['in_force_by_2016_now']} "
+         f"current entries into force before {I['wto_2017']['asof']}.")
+charts75 = "s7-bits-table, s7-bits-timeline, s7-bits-fdi-sources, s7-investment-provisions"
+
+# ---------------------------------------------------------------- 7.6
+sz = Z["sez"]
+row76 = (f"**{tk('s7-sez-regime')}** The Diass zone (created {sz['diass']['month']}) asks firms to invest at least CFAF "
+         f"{sz['diass']['invest']} million, create {sz['diass']['jobs']} jobs and export {sz['diass']['export']}% of "
+         f"turnover. The WTO calls the zone regimes Senegal's main export-promotion tools, and the {sz['code_2025']} "
+         f"Investment Code adds targeted incentives for projects outside Dakar (UNCTAD). No approved source names "
+         f"today's zones or measures their FDI, so the role in FDI is answered only indirectly.")
+charts76 = "s7-sez-regime, s7-bits-fdi-sources"
+
+# ---------------------------------------------------------------- 7.7
+row77 = f"**{tk('s7-restrictions')}**"
+charts77 = "s7-restrictions, s7-bound-applied"
+
+rows = [("7.1 WTO membership, average MFN applied tariff, peak tariffs", row71, charts71),
+        ("7.2 PTAs: partner, year in force, scope", row72, charts72),
+        ("7.3 Regional bloc and stage of integration", row73, charts73),
+        ("7.4 Non-tariff measures (TRAINS): SPS, TBT, licensing", row74, charts74),
+        ("7.5 BITs in force: how many, which partners", row75, charts75),
+        ("7.6 SEZs and export processing zones, role in FDI", row76, charts76),
+        ("7.7 Recent restrictions or controversies", row77, charts77)]
+
+# ---------------------------------------------------------------- ranks
+rank_lines = []
+for key, d in T["ranks"].items():
+    tie = ("No other economy has exactly this value." if d["global_tie"] == 1 else
+           f"{d['global_tie']} economies share this exact value worldwide, {d['regional_tie']} in the region.")
+    rank_lines.append(f"- {d['label']}, {d['sen_year'] or 'WTO schedule'}: Senegal {pct(d['value'])}. "
+                      f"{d['global']} of {d['global_n']} worldwide, {d['regional']} of {d['regional_n']} in Sub-Saharan "
+                      f"Africa (1 = {d['meaning']}). {tie}")
+
+# ---------------------------------------------------------------- data quality
+dc = {x["desta_number"]: ", ".join(f"{k} {v}" for k, v in x["years"].items()) for x in A["date_checks"]}
+TPR_YEAR = BS["W2"]["year"]
+dq = [
+    f"- Tariff rank ties: every ECOWAS member on the common tariff has the same simple averages, so "
+    f"{ra['global_tie']} economies share {pct(ra['value'])} ({c.names_list(sorted(NAMES.get(i, i) for i in ra['tied_isos']))}). "
+    f"We give the best rank of the tie group and its size. Counted from the other end (1 = highest) the same "
+    f"position is {ra['global_n'] - ra['global_last'] + 1} of {ra['global_n']}, which is how Wave 1's sanity check "
+    f"stated it.",
+    f"- N for tariff ranks: {ra['global_n']} economies in the WTO tariff profiles with an applied average, the "
+    f"European Union counted once. {ra['n_no_binding']} of them have no WTO bound schedule in the file. Sub-Saharan "
+    f"Africa N = {ra['regional_n']} of {ra['n_ssa_region']} World Bank Sub-Saharan economies "
+    f"({c.names_list(ra['missing_ssa'])} have no applied average in the file).",
+    f"- {c.names_list([NAMES[i] for i in T['off_cet']])} is the only West African profile off the common tariff "
+    f"({c.names_list([pct(v) for v in T['off_cet_values'].values()])}).",
+    "- The WTO trade summary reports 'duty-free imports, all products' as 0 for ECOWAS members while the "
+    "non-agricultural value is positive. The clean file flags it and we do not use it.",
+    "- Bound and applied duty bands use different nomenclatures, as the WTO warns. Our applied-above-bound shares rest "
+    f"on the fact that Senegal has {T['n_cet_bands']} applied rates that map one to one onto the WTO duty ranges "
+    "(checked in tariffs.py).",
+    f"- In-force years differ by source: ECOWAS revised treaty ({dc.get('367')}), WAEMU ({dc.get('688')}, DESTA and "
+    f"UNCTAD count the treaty, the WTO the customs union). We use the WTO date and show both for WAEMU.",
+    "- Scope uses DESTA's depth flags (substantive provisions only). The T1.7 brief, reading DESTA's detailed coding, "
+    "lists services and investment language for WAEMU and ECOWAS too. Both readings are correct for what they measure. "
+    "AfCFTA's depth score is T1.5's derivation, not an official DESTA value.",
+    "- DESTA and the WTO RTA list still show Burkina Faso, Mali and Niger in ECOWAS, and DESTA leaves Guinea out. "
+    "Membership after the exits comes from the BCEAO chronology and config/peers.json.",
+    f"- NTM inventories are old (Senegal {ny['SEN']}) and counts are product-measure records, so totals are not "
+    f"comparable across countries. WITS has no NTM data for {c.names_list([NAMES[i] for i in N['missing']])}.",
+    f"- BITs: the WTO's {I['wto_2017']['asof']} count ({I['wto_2017']['signed']} signed, {I['wto_2017']['in_force']} "
+    f"in force) is lower than UNCTAD's current list for the same date. UNCTAD has updated its records since.",
+    f"- data/MANIFEST.csv has {I['manifest']['stale_rows']} stale row for data/clean/policy_bits.csv (task "
+    f"{I['manifest']['stale_task']}, header only, 0 rows) besides the real one (task {I['manifest']['real_task']}, "
+    f"retrieved {I['manifest']['real_retrieved']}). Our charts cite the real one. investment.py checks it exists.",
+    f"- FDI by source is by immediate investor and {pct(fd['unspecified_share'], 0)} of Senegal's {fd['year']} stock "
+    f"has no source economy, so the BIT coverage share is a lower bound on what we can see.",
+    f"- Source discrepancies carried from Wave 1: AfCFTA entry into force is {c.iso_date(A['afcfta']['in_force'])} in "
+    f"the WTO database and the AU status list but {A['afcfta']['au_page_date']} on one AU web page (we use the WTO "
+    f"date). The WAEMU Treaty is dated {c.iso_date(A['waemu']['treaty_signed'])} by the BCEAO and the WTO database but "
+    f"{BF['waemu_date_w3']['values']['date']} by the {TPR_YEAR} WTO review (we use the first).",
+    f"- The {TPR_YEAR} WTO review is the newest WTO review of Senegal, so facts drawn from it are labelled with its "
+    f"year on the charts.",
+]
+
+# ---------------------------------------------------------------- pending clearance (G1.9)
+items = []
+for p in sorted(glob.glob(str(c.FACTS_DIR / "pending_*.json"))):
+    items += json.loads(pathlib.Path(p).read_text(encoding="utf-8"))["items"]
+GROUPED = {"afcfta_stage_": "AfCFTA stage of each West African country (one column, marked in its header)",
+           "ecowas_suspension_": None}
+groups: dict[tuple, dict] = {}
+for it in items:
+    key = it["key"]
+    gname = next((g for g in GROUPED if key.startswith(g)), key)
+    gk = (it["chart"], gname)
+    if gk not in groups:
+        groups[gk] = {**it, "n": 0}
+    groups[gk]["n"] += 1
+pend_lines = []
+for (ch, g), it in groups.items():
+    text = GROUPED.get(g) or it["text"]
+    if g in GROUPED and GROUPED[g]:
+        text = f"{text}, {it['n']} cells"
+    pend_lines.append(f"- {ch}: {text} (source: {it['source']}, {it['url']})")
+pend_head = (f"G19_STATUS in analysis/s7/common.py is '{c.G19_STATUS}'. Official texts (ECOWAS, African Union and "
+             "AfCFTA Secretariat, USTR and the Federal Register, Senegal's Journal officiel via FAOLEX) await the "
+             "professor's clearance (DECISIONS.md G1.9). Set G19_STATUS to 'cleared' or 'rejected' and run "
+             "`.venv/bin/python analysis/s7/run_all.py`: 'cleared' removes the flags, 'rejected' drops these items "
+             f"and keeps only the approved fallbacks (WTO, BCEAO, UNCTAD). {G19_LIST}")
+
+# ---------------------------------------------------------------- class links
+links = json.loads((c.CONFIG / "class_links.json").read_text(encoding="utf-8"))
+links = links if isinstance(links, list) else links.get("links", links)
+cl = [f"- {x['concept']} ({x['lecture_date']}): {x['one_line']}" for x in links if str(x.get("section")) == c.SECTION]
+
+lines = [
+    "# Section 7 takeaways: trade policy",
+    "",
+    "Rendered by `analysis/s7/write_text.py` from `analysis/s7/facts/*.json` and `charts/s7-*.json`. Every number "
+    "below was computed by the scripts in `analysis/s7/` from `data/clean/` and `config/`, or read by regex from "
+    "`research/policy-brief.md` (approved WTO, UNCTAD and BCEAO sources, with paragraph citations). Sources: WTO, ITC and "
+    "UNCTAD tariff profiles, DESTA, the WTO RTA and preference databases, UNCTAD TRAINS via WITS, the UNCTAD IIA "
+    f"Navigator, the BCEAO, the {BS['W2']['year']} WTO Trade Policy Review and UNCTAD World Investment Reports. Ranks use 1 = best as "
+    f"stated and always say 'of N'. Facts from official texts (G1.9) are {G19_STATE}. Rebuild everything with "
+    "`.venv/bin/python analysis/s7/run_all.py`.",
+    "",
+    "| Row | Answer | Charts |",
+    "|---|---|---|",
+]
+for label, ans, ch in rows:
+    if "|" in ans:
+        raise ValueError(f"pipe in answer {label}")
+    lines.append(f"| {label} | {ans} | {ch} |")
+lines += ["", "## Ranks in this section (1 = best as stated, always of N)", ""] + rank_lines
+lines += ["", "## Data-quality notes (for the Methods page and the AI checks)", ""] + dq
+lines += ["", "## Pending clearance (G1.9)", "", pend_head, ""] + (pend_lines or ["- none"])
+lines += ["", "## Class links (for the From class boxes, from config/class_links.json)", ""] + cl
+text = "\n".join(lines) + "\n"
+for ln in lines:
+    if ln.startswith("- s7-") or ln.startswith("- ") and "(source:" in ln:
+        continue  # pending list quotes source names and URLs as they are
+    c.check_text(ln, "takeaways.md")
+OUT.write_text(text, encoding="utf-8")
+print("wrote", OUT.relative_to(c.ROOT), len(text), "characters,", len(pend_lines), "pending items")

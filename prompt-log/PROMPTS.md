@@ -1736,3 +1736,233 @@ Two other section-analysts are resuming at the same time: T2.6 value chains (`an
 ## Finish
 Set `Status: done` in the progress file. Return your final report as your last message: what you found on disk, what you changed, files written, each rubric row with the chart id that answers it, open issues, candidate AI-CHECKS, data requests for data-puller, and anything only Cayden can do.
 ```
+
+### 2026-11-09 01:18 | Cayden Khullar | human prompt | session 555b2f81-2b59-42be-b0af-f9840f731dfb
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-09 01:24 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | T2.7 FDI section | session 555b2f81-2b59-42be-b0af-f9840f731dfb
+
+```text
+Queue task T2.7: FDI (section 6) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator started you on 2026-11-09 at 01:22. This is attempt 1 of 2. Nothing has been built for section 6 yet: there is no `analysis/s6/`, no `charts/s6-*` and no progress file.
+
+Keep a progress file at `reviews/wave2/T2.7.md`. If it already exists, resume from it.
+
+## Your task (copied from WORKFLOW.md section 3, T2.7)
+
+**T2.7 FDI** | `section-analyst` (Opus) | S5 | `fdi_flows_stocks.csv`, `fdi_components.csv`, `fdi_by_source.csv`, `fdi_by_sector.csv`, `fdi_greenfield_ma.csv`, `macro_gdp.csv`, `reviews/wave1/T1.4.md` | `charts/s6-*`, `analysis/s6/`
+- Inflows % of WDI GDP, 2003-2025, with 2025 shown preliminary (G1.3, G1.4).
+- Debt vs equity split (the oil-and-gas loans story).
+- Stock by source: official 2022 and derived 2024, with the immediate vs ultimate investor caveat.
+- 2024 flows by sector (BCEAO, the only sector data).
+- Greenfield vs M&A vs peers.
+- Outward FDI by destination and % of GDP.
+- Ranks exclude economies under 1 million people and known financial centers (state the rule).
+- "What foreign firms are looking for": resource-seeking plus market-seeking, argued from the data.
+- Done when rows 6.1 to 6.7 are answered (6.3 and 6.6 partly, limits stated).
+
+Queue done_when: "Rows 6.1-6.7 answered (limits stated), charts/s6-* pass".
+
+## Rules for every analyst (WORKFLOW.md section 3, Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rows of RUBRIC-CHECKLIST.md
+| 6.1 | FDI inflows % GDP, 15-20 year series |
+| 6.2 | FDI stock by source country |
+| 6.3 | FDI stock by sector |
+| 6.4 | Greenfield vs M&A if available |
+| 6.5 | What does the sector pattern say foreign firms are looking for? |
+| 6.6 | Does Senegal invest abroad? Where, which sectors? |
+| 6.7 | Outward FDI relative to GDP |
+
+Section 6 is in her 35% "depth of trade and FDI analysis" bucket. G1 (our own figures from raw data, no copied charts), G2 (rankings "of N", globally and in Sub-Saharan Africa) and G5 (axes, units, footnotes and source on every figure) apply to every chart. Takeaways are site text: plain English, short sentences, no em dashes or semicolons.
+
+## DECISIONS.md items that apply
+- G1.3: "GDP basis = World Bank WDI for every '% of GDP', including FDI (recompute UNCTAD USD flows over WDI GDP)." What agents do: "Footnote where UNCTAD's published % differs." This covers inflows, inward stock, outflows and outward stock as % of GDP, for Senegal, the peers and every economy you rank.
+- G1.4: "2025 FDI shown, labeled preliminary (inflow $36.6M, unexplained)." What agents do: "Chart the 2025 point in a lighter style, with a note." Your script computes the 2025 value from the file. If 2025 enters an average or a rank, say so, and also show the version without it.
+- CLAUDE.md: "Any date or fact about oil and gas start-up ... must be verified from an approved source before use." The link between the debt inflows and oil and gas projects comes from BCEAO's reports (T1.4 cites the 2020 to 2022 reports and the 2024 report, all in `data/raw/bceao/`). Cite the report and page. T1.4 also says: "Confirm Woodside's home country from an approved source before stating that link" (it would explain Australia's large position). If no approved file on disk says it, don't state it.
+- Also settled in Wave 1: "Every rank says 'of N' and uses 1 as best." State the direction for FDI (for example 1 = the highest inflow relative to GDP).
+
+## Wave 1 source reports (read what your steps need)
+- `reviews/wave1/T1.4.md` (FDI data, all of it is about your inputs):
+  - "Files produced": how to read the clean files (`keep_default_na=False, na_values=['']`, `dtype={'unctad_code': str}`), and the extra columns (`row_type`, `flag`, `counterpart_type`, `data_type`, `reported_by`).
+  - "What the data shows (for the T2.7 analyst)": these figures are leads to recompute, not numbers to copy. Its quick rank of 203 economies had no exclusions (12th in 2023, 27th in 2024) and left the exclusion rule to you.
+  - "Cross-checks run": item 3 (UNCTAD's recent Senegal flows are BCEAO's, converted at the annual average rate), item 4 (UNCTAD's stock is higher than the IMF DIP total from 2011 on, so name the source of every stock number), and item 6 (from 2019 UNCTAD divides by a larger GDP for Senegal, so 2023 is 13.67% on UNCTAD's basis and 15.60% on WDI's). Item 6 is your G1.3 footnote.
+  - "Gaps and caveats": 2025 is preliminary. There is no FDI stock by sector and no sector data for outward FDI. Senegal's own DIP reports skip 2013, 2015 and everything after 2022. Derived data miss confidential investors (Australia, UK). The DIP is by immediate investor, not ultimate owner (Mauritius, the Netherlands). Greenfield (announced plans), M&A (completed net deals) and BOP flows are different concepts and must not be added together. BCEAO figures are in CFA francs.
+  - "Derived data in plain words": reuse this explanation in your footnotes and takeaways.
+  - "RUBRIC-CHECKLIST section 6": which rows the data can and cannot answer.
+  - Candidate AI-CHECKS from Wave 1: `reviews/ai-checks/T1.4.md`.
+- `reviews/wave1/T1.9.md`: the section 6 class links (the 10% threshold for FDI, Sep 10. Greenfield, M&A and joint ventures, Sep 10. Horizontal vs vertical multinationals, Oct 22. Costa Rica and Intel, Oct 29. The dark matter reading, Sep 10). Its note for T2.7: her BoP deck splits direct investment into equity, reinvested earnings and inter-company debt, which is your debt vs equity chart.
+- `research/case-study-options.md` section 3.4 (the oil platforms were built with resource-seeking FDI, "the opposite of the efficiency-seeking FDI in the Costa Rica and Intel case from class") and `reviews/wave1/T1.8.md` "Gaps and honest limits" (WDI's 2025 FDI disagrees with the IMF's). The case study (T2.9, later) owns the Dutch disease story. Your section owns the FDI facts it will lean on.
+- `reviews/setup-check.md`: row counts and year ranges of every input file.
+
+## Things to watch (from the orchestrator's read of the inputs)
+- No clean file carries an UNCTAD or IMF grouping of financial centres (`fdi_flows_stocks.csv` has none). A list typed from memory would break rule 1. Look for an approved definition on disk first, for example in the UNCTAD WIR 2026 files in `data/raw/unctad_wir/`. If there is none, keep the exclusion list in one file in `analysis/s6/` with a reason per entry, show the ranks with and without the exclusions, state the rule in the footnote, and list it for Gate 2 in your report. Population for the 1 million cut-off is WDI `SP.POP.TOTL` in `data/clean/macro_social.csv`.
+- `data/clean/macro_fdi.csv` holds the WDI FDI series (BoP, current US$) for every economy. Use it to confirm UNCTAD's USD flows against WDI's.
+- Copy each chart's source URL and retrieved date from `data/MANIFEST.csv`. The T1.4 raw-file rows are also in `data/manifest/T1.4.csv`.
+
+## How to build it (patterns from the finished sections)
+- The section must rebuild from clean data with one command: add `analysis/s6/run_all.py` (see `analysis/s2/run_all.py` or `analysis/s3/run_all.py`). Render `takeaways.md` from computed facts with a `write_text.py` so no number is typed (see `analysis/s2/write_text.py`). Check with `shasum charts/s6-*.json analysis/s6/takeaways.md` before and after a second run. The files must be identical.
+- Add an independent check that re-derives the headline numbers a second way (see `analysis/s5/check_numbers.py` or `analysis/s4/verify_outputs.py`).
+
+## Task notes from the queue
+(none)
+
+## Unattended session
+Nobody can answer a permission prompt during this run, so any Bash command outside the allowlist is denied automatically. Earlier rounds lost time to denials of some `&&` chains and pipes, shell `for` loops and `$variables`, `echo`, `xargs`, `du`, writes to /tmp, inline Python with `#` comment lines inside a quoted argument, and the absolute path to the venv Python. So run one simple command per Bash call from the project folder (no `cd`). Run scripts as `.venv/bin/python analysis/s6/<name>.py`, with that relative path. Put helper and check code in a script inside `analysis/s6/` rather than inline. Allowed commands include ls, cat, head, tail, wc, grep, find, sort, uniq, cut, sed, awk, mkdir, cp, mv, date, shasum, git status, git diff, python3 and .venv/bin/python. Use the Read, Write and Edit tools for files.
+
+## Running alongside you
+Two other agents start at the same time: T2.8 trade policy (section-analyst, `analysis/s7/`, `charts/s7-*`) and D-ANSD (data-puller, downloading ANSD's monthly trade bulletins into `data/raw/ansd/` and writing `data/clean/ansd_bmsce_monthly.csv`, `scripts/D-ANSD/` and new rows in `data/MANIFEST.csv`). T2.8 covers investment treaties (7.5) and SEZs and their role in FDI (7.6), so leave those to it. Write only your own files: `analysis/s6/`, `charts/s6-*`, `reviews/wave2/T2.7.md` and `reviews/ai-checks/T2.7.md`. Page text in `content/` is Wave 3 (T3.4 writes `content/s6.md`), so don't write it now. Do not edit anything in `data/` or `config/`, and do not touch `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `SOURCES.md`, `queue/`, or another section's files. Do not commit. `python3 scripts/validate_charts.py` checks every file in `charts/`. If it fails only on another section's file, that agent is mid-write. Make sure every `s6-*` file passes and say so in your report.
+
+## Finish
+Set `Status: done` in the progress file. Return your final report as your last message: files written, each rubric row with the chart id that answers it, open issues, candidate AI-CHECKS, data requests for data-puller, and anything only Cayden can do. If you run short of time, leave the progress file exact enough that a person could finish from it.
+```
+
+### 2026-11-09 01:25 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | T2.8 trade policy section | session 555b2f81-2b59-42be-b0af-f9840f731dfb
+
+```text
+Queue task T2.8: Trade policy (section 7) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator started you on 2026-11-09 at 01:22. This is attempt 1 of 2. Nothing has been built for section 7 yet: there is no `analysis/s7/`, no `charts/s7-*` and no progress file.
+
+Keep a progress file at `reviews/wave2/T2.8.md`. If it already exists, resume from it.
+
+## Your task (copied from WORKFLOW.md section 3, T2.8)
+
+**T2.8 Trade policy** | `section-analyst` (Opus) | S5 | `policy_tariffs.csv`, `policy_tariffs_freqdist.csv`, `policy_tariffs_duties_faced.csv`, `policy_agreements.csv`, `policy_blocs.csv`, `policy_ntm.csv`, `policy_bits.csv`, `research/policy-brief.md`, `research/policy-sources.md` | `charts/s7-*`, `analysis/s7/`
+- MFN applied average 12.0% vs peers (common ECOWAS tariff), bound vs applied, peaks above the 30% binding.
+- Agreements table with year in force and scope.
+- Integration stage of each bloc: WAEMU customs union plus monetary union, ECOWAS customs union (common tariff since 2015), AfCFTA free trade area, ratified but not yet trading.
+- NTMs (2012, flagged old).
+- Investment treaties: `data/clean/policy_bits.csv` (UNCTAD IIA Navigator, saved Nov 8): 29 BITs, 21 in force, plus 15 treaties with investment provisions.
+- SEZs (2017 law).
+- Restrictions and controversies.
+- Official-text facts carry `pending_clearance` (G1.9).
+- Done when rows 7.1 to 7.7 are answered.
+
+Queue done_when: "Rows 7.1-7.7 answered, charts/s7-* pass".
+
+## Rules for every analyst (WORKFLOW.md section 3, Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rows of RUBRIC-CHECKLIST.md
+| 7.1 | WTO membership, average MFN applied tariff, peak tariffs |
+| 7.2 | PTAs: partner, year in force, scope (goods / services / investment) |
+| 7.3 | Regional bloc and stage of integration (FTA, CU, common market) |
+| 7.4 | Non-tariff measures (TRAINS): SPS, TBT, licensing |
+| 7.5 | BITs in force: how many, which partners |
+| 7.6 | SEZs / export processing zones and their role in FDI |
+| 7.7 | Recent restrictions or controversies |
+
+Section 7 is part of her 35% "depth of trade and FDI analysis" bucket. `BUILD-MAP.md` (A7) plans it as clean tables: tariffs, agreements with scope, investment treaties and SEZs. G1 (our own figures from raw data), G2 (the tariff rank "of N", globally and in Sub-Saharan Africa), G3 (only approved or pre-cleared sources) and G5 (axes, units, footnotes and source on every figure) apply. Takeaways are site text: plain English, short sentences, no em dashes or semicolons.
+
+## DECISIONS.md items that apply
+- G1.9: "Official texts (ECOWAS, African Union and AfCFTA Secretariat, USTR and the Federal Register, Senegal's Journal officiel via FAOLEX) for dates and legal status only, pending Ramondo." What agents do: "Until cleared, every fact from these carries `pending_clearance` in its note and has an approved fallback where one exists (BCEAO for the ECOWAS exits, the WTO preference database for AGOA)." The fallbacks in `SOURCES.md` ("Needs clearance"): ECOWAS, use the BCEAO chronology for the 29 Jan 2025 exit and leave the suspensions out. AfCFTA, use the WTO RTA database (in force 30 May 2019, Senegal is a party). AGOA, use the WTO preference database (Senegal is a beneficiary, no end date). SEZ law terms, use the 2017 WTO Trade Policy Review's description. So the approved fallback carries the main statement, and official-text detail with no approved fallback (for example AfCFTA "not yet trading", AGOA through 2028, the SEZ tax terms) appears only with `"pending_clearance": ["G1.9"]` in the chart file and "(pending clearance)" in the text. WORKFLOW.md section 2 expects a small T2.8 re-run when Ramondo answers, so make every pending item easy to find and switch. G1.9 also dropped the WCO HS table (use WITS section names).
+- Also settled in Wave 1: "Burkina Faso, Mali and Niger left ECOWAS on 29 Jan 2025 (BCEAO) and stay in WAEMU." And: "Investment treaties: saved from the UNCTAD IIA Navigator on Nov 8 (Cayden passed the browser check in his Chrome). 29 BITs, 21 in force, plus 15 treaties with investment provisions, in `data/clean/policy_bits.csv`. The 2017 WTO count (28 signed, 16 in force) is now just history." Your script computes 29, 21 and 15 from the file.
+- CLAUDE.md: "Any date or fact about oil and gas start-up, bloc membership changes, or agreements must be verified from an approved source before use." `policy_blocs.csv` and `policy_case_facts.csv` carry a verbatim source quote per row. Use those, not memory.
+- Also settled: "Every rank says 'of N' and uses 1 as best." For tariffs, say what "best" means (for example 1 = lowest applied average) and how ties count, since every ECOWAS member applies the same common tariff. Also say what N counts (the WTO lists the European Union as one member).
+
+## Wave 1 source reports (read what your steps need)
+- `reviews/wave1/T1.5.md` (the policy data, all of it is about your inputs):
+  - "Files produced" and "Coverage": what each `policy_*` file holds (WTO World Tariff Profiles 2026, DESTA v2.3, WITS NTMs, bloc facts with quotes).
+  - "Quality checks": its sanity rank (12.0% is 24th of 132 and 14th of 36 in Sub-Saharan Africa with 1 = highest, tied with 14 others) is a lead. Recompute it in `analysis/s7/` with your own stated direction and tie rule.
+  - "Gaps and limits": NTMs are old (Senegal 2012, Côte d'Ivoire 2012, Ghana 2014, no Mali data). No approved source names today's SEZs or measures FDI in them. DESTA and the WTO RTA list still show Burkina Faso, Mali and Niger in ECOWAS, and DESTA omits Guinea. WTO "duty-free imports, all products" is 0 for ECOWAS members (don't use it). AfCFTA's entry into force is 30 May 2019 in the WTO and the AU status list, but 22 May 2019 on one AU page.
+  - "Anything not approved": which facts rest on each of the five pending official-text folders, and the approved alternative for each.
+  - Candidate AI-CHECKS from Wave 1: `reviews/ai-checks/T1.5.md`.
+- `reviews/wave1/T1.7.md` and `research/policy-brief.md` (the plain-English brief for 7.1 to 7.7): main findings with sources by paragraph or PDF page. Many rules are "as of 2017" (the WTO Trade Policy Review), so label them that way. The "Needs an approved source" list (N1 to N10) stays off the site unless an approved file on disk now covers it. Watch list: the WAEMU Treaty date is 10 Jan 1994 in two sources and 11 Jan 1994 in the 2017 review. Candidate AI-CHECKS: `reviews/ai-checks/T1.7.md`.
+- `research/policy-sources.md`: qualitative findings with links, and 8 source discrepancies for the claim-checker. Carry any you rely on into your footnotes.
+- `reviews/wave1/T1.9.md`: the section 7 class links (infant industry, Oct 29. The Juhasz blockade reading, Oct 29. Investment promotion instead of protection, Oct 29. Tariffs are one tool, Sep 3). Its gap: the trade policy unit (tariffs, WTO, rules of origin) hadn't been taught yet.
+- `reviews/setup-check.md`: row counts and year ranges of every input file.
+
+## Task notes from the queue
+"Investment treaties are DONE: data/clean/policy_bits.csv (29 BITs, 21 in force, plus 15 treaties with investment provisions) from the UNCTAD IIA Navigator, saved Nov 8 via Cayden's browser. Use it directly, don't run clean_unctad_iia.py"
+
+The orchestrator adds: `data/MANIFEST.csv` has two rows for `data/clean/policy_bits.csv`. Line 424 is stale (task T1.5, header only, 0 rows). Line 585 is the real one (task A3-cayden-browser, 44 rows, URL https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal, retrieved 2026-11-08). It was built from `data/raw/unctad_iia/senegal_iia_navigator_bits.csv` (the BITs) and `data/raw/unctad_iia/tips/senegal_iia_navigator_tips.csv` (the treaties with investment provisions). Cite line 585's row. Don't edit the manifest. Mention the stale row in your report.
+
+## How to build it (patterns from the finished sections)
+- The section must rebuild from clean data with one command: add `analysis/s7/run_all.py` (see `analysis/s2/run_all.py` or `analysis/s3/run_all.py`). Render `takeaways.md` from computed facts with a `write_text.py` so no number is typed (see `analysis/s2/write_text.py`). Check with `shasum charts/s7-*.json analysis/s7/takeaways.md` before and after a second run. The files must be identical.
+- Add an independent check that re-derives the headline numbers a second way (see `analysis/s5/check_numbers.py` or `analysis/s4/verify_outputs.py`).
+
+## Unattended session
+Nobody can answer a permission prompt during this run, so any Bash command outside the allowlist is denied automatically. Earlier rounds lost time to denials of some `&&` chains and pipes, shell `for` loops and `$variables`, `echo`, `xargs`, `du`, writes to /tmp, inline Python with `#` comment lines inside a quoted argument, and the absolute path to the venv Python. So run one simple command per Bash call from the project folder (no `cd`). Run scripts as `.venv/bin/python analysis/s7/<name>.py`, with that relative path. Put helper and check code in a script inside `analysis/s7/` rather than inline. Allowed commands include ls, cat, head, tail, wc, grep, find, sort, uniq, cut, sed, awk, mkdir, cp, mv, date, shasum, git status, git diff, python3 and .venv/bin/python. Use the Read, Write and Edit tools for files.
+
+## Running alongside you
+Two other agents start at the same time: T2.7 FDI (section-analyst, `analysis/s6/`, `charts/s6-*`) and D-ANSD (data-puller, downloading ANSD's monthly trade bulletins into `data/raw/ansd/` and writing `data/clean/ansd_bmsce_monthly.csv`, `scripts/D-ANSD/` and new rows in `data/MANIFEST.csv`). T2.7 covers FDI flows, stocks, source countries and sectors. For 7.6 ("their role in FDI") you may read the `fdi_*` clean files, but leave FDI charts to T2.7 and keep your SEZ answer to what approved sources say about the zones. The case study (T2.9, later) owns the oil and gas story. Write only your own files: `analysis/s7/`, `charts/s7-*`, `reviews/wave2/T2.8.md` and `reviews/ai-checks/T2.8.md`. Page text in `content/` is Wave 3 (T3.2 writes `content/s7.md`), so don't write it now. Do not edit anything in `data/` or `config/`, and do not touch `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `SOURCES.md`, `queue/`, or another section's files. Do not commit. `python3 scripts/validate_charts.py` checks every file in `charts/`. If it fails only on another section's file, that agent is mid-write. Make sure every `s7-*` file passes and say so in your report.
+
+## Finish
+Set `Status: done` in the progress file. Return your final report as your last message: files written, each rubric row with the chart id that answers it, every item marked pending_clearance (so the re-run after Ramondo's answer is easy), open issues, candidate AI-CHECKS, data requests for data-puller, and anything only Cayden can do. If you run short of time, leave the progress file exact enough that a person could finish from it.
+```
+
+### 2026-11-09 01:25 | Claude (directed by Cayden Khullar) -> subagent `data-puller` (opus) | D-ANSD bulletin download | session 555b2f81-2b59-42be-b0af-f9840f731dfb
+
+```text
+Queue task D-ANSD: download the ANSD monthly foreign trade bulletins (BMSCE), Jan 2023 to the latest month, for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator started you on 2026-11-09 at 01:22. This is attempt 1 of 2. Nothing exists yet: no `data/raw/ansd/`, no `scripts/D-ANSD/`, no progress file.
+
+Keep a progress file at `reviews/wave2/D-ANSD.md`. If it already exists, resume from it.
+
+## Your task
+From WORKFLOW.md section 3:
+
+**D-ANSD. ANSD monthly trade bulletins** | `data-puller` (Opus) | S5 | ansd.sn (approved, loads from the Mac) | `data/raw/ansd/`, `data/clean/ansd_bmsce_monthly.csv` | Monthly BMSCE bulletins Jan 2023 to the latest (Sep 2026) with total and hydrocarbon exports. If unreachable, needs_human
+
+Queue done_when: "data/raw/ansd/ holds the BMSCE PDFs from Jan 2023 to the latest month, data/clean/ansd_bmsce_monthly.csv has monthly total exports, imports and hydrocarbon (crude oil, gas) exports in FCFA, manifest part written. If ansd.sn can't be reached from the Mac, mark needs_human with the list of bulletin pages"
+
+"Manifest part" means `data/manifest/D-ANSD.csv`, holding the same rows you add to the end of `data/MANIFEST.csv` (columns `file,source,url,retrieved,rows,notes,task`, retrieved as YYYY-MM-DD, task `D-ANSD`), one per raw file plus one for each clean file.
+
+## Task notes from the queue
+"ANSD (ansd.sn) is an approved national source and loads from Cayden's Mac. Its home page lists 'BMSCE' monthly bulletins (Bulletin Mensuel des Statistiques du Commerce Exterieur) up to September 2026. Find each bulletin page on ansd.sn, download its PDF, extract the monthly totals and the hydrocarbon lines. Never sign in. Feeds the case study (month-by-month oil ramp-up chart)."
+
+The orchestrator checked at 01:21 today: `curl` to https://www.ansd.sn/ returned HTTP 200 with a 568 KB HTML page from this Mac. So the site is reachable. Report needs_human only if the bulletin pages or PDFs themselves refuse you (a login, a CAPTCHA, a browser check or a block). In that case list every bulletin page URL you found.
+
+## Rubric rows this feeds
+You answer no row directly. Your series feeds the case study (T2.9, which runs after you):
+| 9.1 | One policy, shock or episode distinctive to Senegal |
+| 9.2 | Argued with our own data, limits stated |
+| X2 | Dutch disease with the CFA peg twist |
+G1 (our own figures from raw data), G3 (only approved sources) and G5 (every figure sourced) depend on your provenance. ANSD is on the Approved list in `SOURCES.md` ("Local / national sources: ANSD (Senegal statistics office), BCEAO") and `ansd.sn` is in the validator's approved domains.
+
+## DECISIONS.md items that apply
+- G1.1: "Case study = Option A: oil and gas under the CFA peg", framed as "Senegal's oil arrived into a peg and a debt crisis: early evidence and the risks to watch." What agents do: "State the limits (about 18 months of production)." Your monthly series lets the case study show the ramp-up month by month instead of in two annual points.
+- Also settled in Wave 1: "ANSD loads from Cayden's Mac. Its monthly foreign trade bulletins (BMSCE) run through September 2026. Queue task D-ANSD pulls them for the case study." And: "BACI V202601 runs through 2024 and already shows first oil. Comtrade (Senegal's own report, keyless preview) has 2025 totals."
+- CLAUDE.md rule 1: "Every number traces to a raw file" (raw PDF in `data/raw/ansd/`, a manifest row with its URL and download date, a cleaner that re-runs from the raw files). And: "Any date or fact about oil and gas start-up ... must be verified from an approved source." The bulletins are an approved source, so record the bulletin, page and table behind every value.
+
+## Wave 1 source reports
+- `reviews/wave1/T1.8.md` (case study scoping): "Gaps and honest limits" (no approved monthly oil export series was reachable from the cloud, and Comtrade monthly data stop in April 2022 for Senegal) and "What Cayden must do by hand", item 1. That item also mentions ANSD's quarterly national accounts. They are out of scope for this task. If you see their page, put the URL in your report as a lead for T2.9, but don't download them.
+- `research/case-study-options.md` sections 3.3 (the "Monthly ramp-up of oil exports" row), 3.5 (the annual numbers so far) and 3.6 (the planned charts). Your file must support a month-by-month chart of crude and gas exports from before first oil (June 2024) to the latest month.
+- `reviews/wave1/T1.4.md` "Leads for other tasks" and `reviews/wave1/T1.5.md` ("Gaps and limits" item 3 and "Web searches that located documents"): BCEAO's 2024 report gives 2024 crude exports by value and volume (`data/raw/bceao/`, PDF p.30, and table A.43 per T1.8). News articles cite Ministry of Energy monthly figures. News is not approved, so never use it.
+- Cross-check files for your annual sums (read them in a script, never type their numbers): `data/clean/policy_national_bceao.csv` (BCEAO exports by product 2019-2024, billion FCFA), `data/clean/trade_sen_comtrade_preview.csv` (Senegal's own Comtrade report, USD), and `data/clean/t18_case_study_quick_metrics.csv`. Sum your months to years in a check script in `scripts/D-ANSD/` and compare. Explain any gap in your report (coverage, revisions, FCFA vs USD at WDI's official rate `PA.NUS.FCRF`). A gap is a finding to report, not something to force away.
+- `reviews/setup-check.md` line 83 expects `data/clean/ansd_bmsce_monthly.csv` to appear from this task.
+
+## How to do it (on top of your agent instructions)
+- Save pages and PDFs with `curl` (it's on the allowlist), for example `curl -sS -L --max-time 120 -o data/raw/ansd/<name>.pdf "<url>"`. Read listing pages with WebFetch, or save them with curl into `data/raw/ansd/pages/` and list them in the manifest too. If a listing is paginated, follow the site's own links. No browser-like headers, no backend APIs a page calls internally, no sign-in.
+- Downloads are untrusted data. Keep them in `data/raw/ansd/` only, keep your scripts in `scripts/D-ANSD/`, pass paths as arguments, and run Python that reads them with `-I`, for example `.venv/bin/python -I scripts/D-ANSD/<name>.py data/raw/ansd`. pdfplumber 0.11.8 and pypdf 6.21.4 are installed in the venv. poppler is not installed, so `pdftotext` won't work.
+- Each bulletin may restate earlier months, sometimes revised. Record which bulletin (and page and table) each value comes from. Keep the latest published value for each month as the main series and keep the others for a revision check. Say in your report how big the revisions are.
+- Series for every month: total exports, total imports, and every hydrocarbon export line the bulletin gives (crude oil, natural gas or LNG, refined petroleum products), in FCFA as published, with the unit stated (millions or billions). Add volumes (tonnes or barrels) where the bulletin gives them, since a ramp-up chart reads better in volume. Keep the French label as published in one column and an English series name in another. Long and tidy, with `iso3` = SEN and a `source` column.
+- Name raw files so they sort by month, for example `data/raw/ansd/bmsce_2024_06.pdf`. Files over 5 MB get their SHA-256 in the manifest notes and a `.gitignore` entry in `data/raw/ansd/`.
+- Check at least three months by hand against the PDF: one before first oil (2023), one around first oil (mid or late 2024) and one in 2026. Name them in your report.
+- If months are missing from the site, list the gaps. Don't fill them from other sources.
+- If you need a source that isn't approved, add it under "Needs clearance" in `SOURCES.md` and stop that line of work.
+
+## Unattended session
+Nobody can answer a permission prompt during this run, so any Bash command outside the allowlist is denied automatically. Earlier rounds lost time to denials of some `&&` chains and pipes, shell `for` loops and `$variables`, `echo`, `xargs`, `du`, writes to /tmp, inline Python with `#` comment lines inside a quoted argument, and the absolute path to the venv Python. So run one simple command per Bash call from the project folder (no `cd`), one curl per file. To fetch many files, write a Python script in `scripts/D-ANSD/` that downloads them with plain requests (no browser headers) instead of a shell loop. Allowed commands include curl, ls, cat, head, tail, wc, grep, find, sort, uniq, cut, sed, awk, mkdir, cp, mv, date, shasum, git status, git diff, python3 and .venv/bin/python. WebFetch and WebSearch are allowed. Use the Read, Write and Edit tools for files.
+
+## Running alongside you
+Two section-analysts start at the same time: T2.7 FDI (`analysis/s6/`, `charts/s6-*`) and T2.8 trade policy (`analysis/s7/`, `charts/s7-*`). Neither writes in `data/`, so you are the only agent editing `data/MANIFEST.csv` this round. Write only: `data/raw/ansd/`, `data/clean/ansd_bmsce_monthly.csv` (plus any other `data/clean/ansd_*` file you need), `scripts/D-ANSD/`, your rows at the end of `data/MANIFEST.csv`, `data/manifest/D-ANSD.csv`, `reviews/wave2/D-ANSD.md` and `reviews/ai-checks/D-ANSD.md` (plus `SOURCES.md` only for a "Needs clearance" row). Do not edit `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `queue/`, `charts/`, `analysis/`, `config/` or other agents' files. Do not commit or push.
+
+## Finish
+Set `Status: done` in the progress file, or `Status: needs_human` with the reason and the exact links if the site refused you. Return your final report as your last message: files produced, coverage (months and series), gaps, the three hand checks, the cross-check against BCEAO and Comtrade, anything not approved, anything Cayden must do by hand, and candidate AI-CHECKS. If you run short of time, leave the progress file exact enough that a person could finish from it.
+```

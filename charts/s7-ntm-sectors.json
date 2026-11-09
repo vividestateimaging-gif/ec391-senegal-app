@@ -1,0 +1,102 @@
+{
+ "id": "s7-ntm-sectors",
+ "title": "Where Senegal's non-tariff measures bite: imports by sector, 2012",
+ "type": "bar",
+ "x_label": "Product sector (WITS grouping)",
+ "y_label": "Share of sector imports covered by at least one NTM, %",
+ "units": "percent",
+ "data": {
+  "series": [
+   {
+    "name": "Share of import value covered (2012)",
+    "iso3": "SEN",
+    "x": [
+     "Animal",
+     "Fuels",
+     "Vegetable",
+     "Textiles and Clothing",
+     "Transportation",
+     "Food Products",
+     "Hides and Skins",
+     "Footwear",
+     "Chemicals",
+     "Minerals",
+     "Machinery and electrical",
+     "Wood",
+     "Stone and Glass",
+     "Miscellaneous",
+     "Metals"
+    ],
+    "y": [
+     100.0,
+     100.0,
+     99.94,
+     90.84,
+     64.17,
+     23.45,
+     7.82,
+     6.52,
+     3.28,
+     2.86,
+     2.28,
+     1.7,
+     1.19,
+     0.64,
+     0.01
+    ]
+   },
+   {
+    "name": "Share of products covered (2012)",
+    "iso3": "SEN",
+    "x": [
+     "Animal",
+     "Fuels",
+     "Vegetable",
+     "Textiles and Clothing",
+     "Transportation",
+     "Food Products",
+     "Hides and Skins",
+     "Footwear",
+     "Chemicals",
+     "Minerals",
+     "Machinery and electrical",
+     "Wood",
+     "Stone and Glass",
+     "Miscellaneous",
+     "Metals"
+    ],
+    "y": [
+     100.0,
+     100.0,
+     96.98,
+     98.8,
+     16.38,
+     36.67,
+     40.82,
+     24.49,
+     2.17,
+     1.52,
+     2.93,
+     3.79,
+     1.19,
+     0.87,
+     0.21
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "UNCTAD TRAINS non-tariff measures via World Bank WITS, country page for Senegal",
+   "url": "https://wits.worldbank.org/tariff/non-tariff-measures/en/country/SEN",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Sectors as grouped on the WITS country NTM page. Coverage ratio = share of the sector's import value in products facing at least one NTM. Frequency ratio = share of the sector's products facing at least one. These are the latest inventories WITS shows: Senegal (2012), Côte d'Ivoire (2012) and Ghana (2014). Senegal's was 14 years old when we pulled it in 2026, so it shows the kind of rules Senegal uses, not today's list. WITS has no NTM data for Mali.",
+ "takeaway": "Non-tariff measures cover essentially all of Senegal's imports of animal, fuel and vegetable products (at least 99.5% of value) and 91% of textiles and clothing, while chemicals (3.3%), machinery and electrical goods (2.3%) and metals (0.0%) are barely touched.",
+ "rubric_rows": [
+  "7.4"
+ ],
+ "script": "analysis/s7/ntm.py",
+ "section": "7"
+}

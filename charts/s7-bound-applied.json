@@ -1,0 +1,113 @@
+{
+ "id": "s7-bound-applied",
+ "title": "Bound versus applied tariffs, Senegal and peers",
+ "type": "table",
+ "units": "percent (shares of HS six-digit subheadings, or duty rates)",
+ "data": {
+  "columns": [
+   "Economy",
+   "ISO3",
+   "Subheadings with a WTO binding (%)",
+   "Bound duty, simple average (%)",
+   "Highest bound duty (%)",
+   "MFN applied duty, simple average 2025 (%)",
+   "Highest applied duty (%)",
+   "Applied subheadings above 15% (%)",
+   "What the binding means"
+  ],
+  "rows": [
+   [
+    "Senegal",
+    "SEN",
+    100.0,
+    30.0,
+    30.0,
+    12.0,
+    35.0,
+    38.6,
+    "Every subheading has a WTO ceiling, at most 30%. The common tariff's 35% band breaks it on 10.8% of agricultural and 0.5% of non-agricultural subheadings."
+   ],
+   [
+    "Côte d'Ivoire",
+    "CIV",
+    33.6,
+    11.2,
+    64.0,
+    12.0,
+    35.0,
+    38.6,
+    "66.4% of subheadings have no WTO ceiling at all."
+   ],
+   [
+    "Ghana",
+    "GHA",
+    14.9,
+    91.9,
+    99.0,
+    12.0,
+    35.0,
+    38.6,
+    "85.1% of subheadings have no WTO ceiling at all."
+   ],
+   [
+    "Mali",
+    "MLI",
+    40.0,
+    29.1,
+    75.0,
+    12.0,
+    35.0,
+    38.6,
+    "60.0% of subheadings have no WTO ceiling at all."
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables (all WTO members)",
+   "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Senegal",
+   "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SN_e.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Côte d'Ivoire",
+   "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/CI_e.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Ghana",
+   "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/GH_e.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Mali",
+   "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/ML_e.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "short": "WTO Trade Policy Review (2017), Senegal annex",
+   "year": "2017",
+   "name": "WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, Annex 7: Senegal",
+   "url": "https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "short": "WTO Trade Policy Review (2017), WAEMU report",
+   "year": "2017",
+   "name": "WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members",
+   "url": "https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Bound duty = the ceiling a country promised in the WTO. Applied = what it charges today. Bound averages cover bound subheadings only, so they compare poorly across countries with different binding coverage. Applied rates above 15% are what the WTO calls international peaks (WTO Trade Policy Review (2017), WAEMU report, Table 3.7 notes). The 35% subheadings sit in the WTO's 25 to 50% applied range (2025), which in Senegal holds only the common tariff's top rate (see s7-cet-bands). Shares are pro rata shares of HS six-digit subheadings, and the WTO warns that bound and applied schedules use different nomenclatures. The WTO's last review counted 115 tariff lines applied above the binding (WTO Trade Policy Review (2017), Senegal annex, para 3.19).",
+ "takeaway": "Senegal is the only one of the four with every tariff line bound, at no more than 30%. The common tariff's 35% top band therefore puts 10.8% of its agricultural and 0.5% of its non-agricultural subheadings above its own WTO ceiling.",
+ "rubric_rows": [
+  "7.1"
+ ],
+ "script": "analysis/s7/tariffs.py",
+ "section": "7"
+}

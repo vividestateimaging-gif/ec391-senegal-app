@@ -1,0 +1,397 @@
+{
+ "wto": {
+  "member_since": "1995-01-01",
+  "gatt_since": "1963-09-27",
+  "quote": "Senegal has been a WTO member since 1 January 1995 and a member of GATT since 27 September 1963",
+  "profile_year": 1995,
+  "ldc_quote": "Senegal is one of the 37 LDCs that are WTO members. | [W6]",
+  "source": {
+   "name": "WTO, Senegal and the WTO (member page)",
+   "url": "https://www.wto.org/english/thewto_e/countries_e/senegal_e.htm",
+   "retrieved": "2026-11-07"
+  }
+ },
+ "applied_year": 2025,
+ "peak_line": 15,
+ "n_cet_bands": 5,
+ "ranks": {
+  "applied_all": {
+   "value": 12.0,
+   "global": 95,
+   "global_n": 132,
+   "global_tie": 15,
+   "global_last": 109,
+   "regional": 10,
+   "regional_n": 36,
+   "regional_tie": 14,
+   "regional_last": 23,
+   "median_all": 7.7,
+   "median_ssa": 12.0,
+   "n_ssa_region": 48,
+   "label": "MFN applied tariff, simple average, all products",
+   "meaning": "lowest average tariff",
+   "lower_is_better": true,
+   "scope": "all",
+   "measure": "mfn_applied_simple_avg",
+   "sen_year": 2025,
+   "years": {
+    "2024": 12,
+    "2025": 120
+   },
+   "peers": {
+    "SEN": 12.0,
+    "CIV": 12.0,
+    "GHA": 12.0,
+    "MLI": 12.0
+   },
+   "tied_isos": [
+    "BEN",
+    "BFA",
+    "BRA",
+    "CIV",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "LBR",
+    "MLI",
+    "NER",
+    "NGA",
+    "SEN",
+    "SLE",
+    "TGO"
+   ],
+   "tied_names": [
+    "Benin",
+    "Brazil",
+    "Burkina Faso",
+    "Côte d'Ivoire",
+    "Ghana",
+    "Guinea",
+    "Guinea-Bissau",
+    "Liberia",
+    "Mali",
+    "Niger",
+    "Nigeria",
+    "Senegal",
+    "Sierra Leone",
+    "The Gambia",
+    "Togo"
+   ],
+   "n_eun": 1,
+   "no_binding_isos": [
+    "AZE",
+    "BHS",
+    "BIH",
+    "BLR",
+    "BTN",
+    "COK",
+    "FSM",
+    "KIR",
+    "LBY",
+    "NRU",
+    "PLW",
+    "SOM",
+    "SRB",
+    "SSD"
+   ],
+   "n_no_binding": 14,
+   "missing_ssa": [
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "ERI",
+    "ETH",
+    "GNQ",
+    "MRT",
+    "MWI",
+    "SDN",
+    "STP",
+    "ZWE"
+   ]
+  },
+  "applied_ag": {
+   "value": 15.7,
+   "global": 84,
+   "global_n": 132,
+   "global_tie": 14,
+   "global_last": 97,
+   "regional": 12,
+   "regional_n": 36,
+   "regional_tie": 13,
+   "regional_last": 24,
+   "median_all": 12.3,
+   "median_ssa": 15.7,
+   "n_ssa_region": 48,
+   "label": "MFN applied tariff, simple average, agricultural products",
+   "meaning": "lowest average tariff",
+   "lower_is_better": true,
+   "scope": "ag",
+   "measure": "mfn_applied_simple_avg",
+   "sen_year": 2025,
+   "years": {
+    "2024": 12,
+    "2025": 120
+   },
+   "peers": {
+    "SEN": 15.7,
+    "CIV": 15.7,
+    "GHA": 15.7,
+    "MLI": 15.7
+   }
+  },
+  "applied_nonag": {
+   "value": 11.5,
+   "global": 97,
+   "global_n": 132,
+   "global_tie": 13,
+   "global_last": 109,
+   "regional": 11,
+   "regional_n": 36,
+   "regional_tie": 13,
+   "regional_last": 23,
+   "median_all": 7.0,
+   "median_ssa": 11.5,
+   "n_ssa_region": 48,
+   "label": "MFN applied tariff, simple average, non-agricultural products",
+   "meaning": "lowest average tariff",
+   "lower_is_better": true,
+   "scope": "nonag",
+   "measure": "mfn_applied_simple_avg",
+   "sen_year": 2025,
+   "years": {
+    "2024": 12,
+    "2025": 120
+   },
+   "peers": {
+    "SEN": 11.5,
+    "CIV": 11.5,
+    "GHA": 11.5,
+    "MLI": 11.5
+   }
+  },
+  "applied_tw": {
+   "value": 9.2,
+   "global": 77,
+   "global_n": 111,
+   "global_tie": 1,
+   "global_last": 77,
+   "regional": 11,
+   "regional_n": 30,
+   "regional_tie": 1,
+   "regional_last": 11,
+   "median_all": 6.6,
+   "median_ssa": 10.2,
+   "n_ssa_region": 48,
+   "label": "MFN applied tariff, trade-weighted average, all products",
+   "meaning": "lowest average tariff",
+   "lower_is_better": true,
+   "scope": "all",
+   "measure": "mfn_applied_trade_weighted_avg",
+   "sen_year": 2024,
+   "years": {
+    "2023": 10,
+    "2024": 101
+   },
+   "peers": {
+    "SEN": 9.2,
+    "CIV": 8.3,
+    "GHA": 10.0,
+    "MLI": 10.4
+   }
+  },
+  "peaks": {
+   "value": 38.6,
+   "global": 106,
+   "global_n": 132,
+   "global_tie": 14,
+   "global_last": 119,
+   "regional": 13,
+   "regional_n": 36,
+   "regional_tie": 14,
+   "regional_last": 26,
+   "median_all": 10.8,
+   "median_ssa": 38.6,
+   "n_ssa_region": 48,
+   "label": "Share of subheadings with an applied duty above 15% (international peaks)",
+   "meaning": "fewest peaks",
+   "lower_is_better": true,
+   "scope": "all",
+   "measure": "mfn_applied_share_above_15pct",
+   "sen_year": 2025,
+   "years": {
+    "2024": 12,
+    "2025": 120
+   },
+   "peers": {
+    "SEN": 38.6,
+    "CIV": 38.6,
+    "GHA": 38.6,
+    "MLI": 38.6
+   }
+  },
+  "binding": {
+   "value": 100.0,
+   "global": 1,
+   "global_n": 138,
+   "global_tie": 68,
+   "global_last": 68,
+   "regional": 1,
+   "regional_n": 41,
+   "regional_tie": 11,
+   "regional_last": 11,
+   "median_all": 99.9,
+   "median_ssa": 38.9,
+   "n_ssa_region": 48,
+   "label": "Share of subheadings with a WTO binding",
+   "meaning": "most subheadings bound",
+   "lower_is_better": false,
+   "scope": "all",
+   "measure": "binding_coverage",
+   "sen_year": null,
+   "years": {},
+   "peers": {
+    "SEN": 100.0,
+    "CIV": 33.6,
+    "GHA": 14.9,
+    "MLI": 40.0
+   }
+  }
+ },
+ "ecowas_tied": [
+  "BEN",
+  "BFA",
+  "CIV",
+  "GHA",
+  "GIN",
+  "GMB",
+  "GNB",
+  "LBR",
+  "MLI",
+  "NER",
+  "NGA",
+  "SEN",
+  "SLE",
+  "TGO"
+ ],
+ "non_ssa_tied": [
+  "BRA"
+ ],
+ "off_cet": [
+  "CPV"
+ ],
+ "off_cet_values": {
+  "CPV": 11.9
+ },
+ "off_cet_years": {
+  "CPV": 2024
+ },
+ "peers": {
+  "SEN": {
+   "all": 12.0,
+   "ag": 15.7,
+   "nonag": 11.5,
+   "tw": 9.2
+  },
+  "CIV": {
+   "all": 12.0,
+   "ag": 15.7,
+   "nonag": 11.5,
+   "tw": 8.3
+  },
+  "GHA": {
+   "all": 12.0,
+   "ag": 15.7,
+   "nonag": 11.5,
+   "tw": 10.0
+  },
+  "MLI": {
+   "all": 12.0,
+   "ag": 15.7,
+   "nonag": 11.5,
+   "tw": 10.4
+  }
+ },
+ "tw_years": {
+  "SEN": 2024,
+  "CIV": 2024,
+  "GHA": 2023,
+  "MLI": 2023
+ },
+ "ssa_median": {
+  "all": 12.0,
+  "ag": 15.7,
+  "nonag": 11.5,
+  "tw": 10.2
+ },
+ "ssa_median_n": {
+  "all": 36,
+  "ag": 36,
+  "nonag": 36,
+  "tw": 30
+ },
+ "bound": {
+  "coverage": 100.0,
+  "max": 30.0,
+  "avg": 30.0,
+  "applied_max": 35.0,
+  "gap_avg": 18.0
+ },
+ "above_binding": {
+  "ag": 10.8,
+  "nonag": 0.5,
+  "imports_ag": 10.3,
+  "imports_nonag": 0.3,
+  "year": 2025,
+  "imports_year": 2024,
+  "lines_2017": 115
+ },
+ "peaks": {
+  "all": 38.6,
+  "ag": 54.5,
+  "nonag": 36.1,
+  "national_nonag": 0.5,
+  "duty_free_lines": 1.7
+ },
+ "cet": {
+  "bands": [
+   {
+    "rate": 0,
+    "goods": "essential social goods"
+   },
+   {
+    "rate": 5,
+    "goods": "raw materials and capital goods"
+   },
+   {
+    "rate": 10,
+    "goods": "intermediate goods"
+   },
+   {
+    "rate": 20,
+    "goods": "final consumer goods"
+   },
+   {
+    "rate": 35,
+    "goods": "goods specifically for economic development"
+   }
+  ],
+  "start": "1 January 2015",
+  "mode_ag": "20% (final consumer goods)"
+ },
+ "market_access": {
+  "mfn_weighted": 6.5833,
+  "after_pref": 0.1272,
+  "duty_free_value": 97.352,
+  "total_musd": 4612.0,
+  "faced_top5_wto": 0.1,
+  "top_nonag": "Mali",
+  "top_nonag_musd": 1315.0,
+  "top_nonag_year": 2023,
+  "top_ag": "China",
+  "top_ag_musd": 302.0,
+  "top_ag_mfn": 14.9,
+  "top_ag_df": 99.6
+ }
+}

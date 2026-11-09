@@ -202,3 +202,32 @@
   - New fix tasks: none. 10 new AI-CHECK candidates (4 in T2.1, 3 in T2.2, 3 in T2.6) and the agents' data requests (gvc manifest rows, poverty survey names, optional land area, census, BEC table) wait for the Gate 2 sheet.
   - Permission denials: none reported by the agents or hit by the orchestrator. Prompt-log hook: all three subagent prompts logged at 00:27, no hook errors.
   - Next round: batch C, T2.7 FDI, T2.8 trade policy and D-ANSD.
+    - **What the agents finished:** every question for sections 1, 2 and 5 now has a written answer in that section's `takeaways.md`, with world and Sub-Saharan Africa ranks. Each section rebuilds with one command and gave identical files on a second run. Every change stayed inside each agent's own files.
+    - **My own check:** I recomputed three headline numbers straight from the cleaned data, and all match the agents' text:
+      - income per person is 37% above its 1960 level
+      - Senegal's corruption index score is 46, ranked 65 of 182 worldwide and 6 of 48 in the region
+      - foreign content is 27.0% of exports, ranked 42 of 80 and 1 of 8
+    
+    **Mistakes the agents caught and fixed:** a "the sources are similar" sentence compared two different years, "both export mostly raw gold" overstated Ghana's gold share, and a footnote stated the wrong number of countries in its own rankings. They wrote up 10 new AI-check candidates, which brings the total waiting for your "Our take" to 33.
+    
+    **For you to decide at Gate 2 (Fri Nov 13), nothing blocks now** (all listed in `queue/NEEDS-YOU.md`):
+    - **Election details:** the country facts table says the president was "elected in 2024" and explains how presidents are elected. That goes slightly past your rule of "who is president and nothing more".
+    - **"Top quarter" claim:** the macro and governance page says Senegal is in the region's top quarter on 9 of 12 indexes. That counts a rank of 7 of 27 as top quarter. A simpler rule would make it 7 of 12.
+    - **Plain words:** chart notes cite internal ids like "G1.2". You need to choose whether the site text should say these in plain words instead.
+    - **Data requests:** the agents asked for some data. Only one matters for the rule that every number traces to a logged file: adding the six value-chain clean files to `data/MANIFEST.csv`. The rest are optional.
+    
+    I created no new fix tasks, and nothing is waiting on you. The next round runs batch C: foreign investment (T2.7), trade policy (T2.8) and the download of Senegal's monthly trade bulletins (D-ANSD).
+- 00:48 usage limit, sleeping 30 min
+- 01:18 round 2 started
+- 02:18 round 2 (orchestrator): inbox empty, no task was `running`. Ran Wave 2 batch C in parallel, attempt 1 of 2, all at max effort: T2.7 FDI and T2.8 trade policy (section-analyst, Opus) and D-ANSD (data-puller, Opus). Launched 01:24 to 01:25, all finished by 02:14.
+  - Pre-check: curl to https://www.ansd.sn/ returned HTTP 200 from the Mac at 01:21, so D-ANSD went ahead.
+  - T2.7 done: rows 6.1-6.7 answered (6.3 and 6.6 partly, limits stated), 17 s6 charts. Every % of GDP uses WDI GDP, and 2025 is a labeled preliminary series. Rank rule: drop economies under 1 million people and 24 financial centres named in UNCTAD WIR 2019 and 2026 (UK kept), with all-economy ranks alongside. `check_numbers.py` 0 failures, two runs identical.
+  - T2.8 done: rows 7.1-7.7 answered, 17 s7 charts. Tariff rank uses 1 = lowest with shared ties. 11 facts carry `pending_clearance` G1.9, switchable with `G19_STATUS` in `analysis/s7/common.py` (both settings tested). `check_numbers.py` 51 of 51, two runs identical.
+  - D-ANSD done: all 45 BMSCE bulletins (Jan 2023 to Sep 2026), no gaps, no sign-in. `ansd_bmsce_monthly.csv` (806 rows, Jan 2022 to Sep 2026) holds totals, crude, LNG and other petroleum, plus a vintages file and an annual cross-check. 57 manifest rows, insert-only in `data/MANIFEST.csv`. Annual sums match BCEAO 2023 exactly and Comtrade 2025 crude within 0.2%.
+  - Validator 128/128. Every change sat inside the agents' own files (git status checked against the pre-launch snapshot). No edits to `SOURCES.md`.
+  - Orchestrator spot check, recomputed from `data/clean/`: FDI inflows 15.60% of WDI GDP in 2023 and 10.32% in 2024, 2003-2014 mean 1.58%, 2024 rank 20 of 192 and 4 of 45 in SSA (all economies). BITs 29, 21 in force, 28 partners, plus 15 TIPs. Applied tariff 12.0% (2025), 95 of 132 and 10 of 36 with 1 = lowest, 15 tied. ANSD crude 464.6 bn FCFA (2024) and 1,528.0 bn (2025). Sep 2024 crude (117,459 million FCFA) re-read from page 13 of the raw Sep 2025 bulletin. All match the agents.
+  - Queue notes added for later tasks. T2.9 gets D-ANSD's hand-offs: crude not split out for Jan-May 2023, LNG from May 2025, first big crude month Sep 2024 against first oil on 11 Jun 2024, two versions of three late-2025 totals, the t18 tonnes label slip, and WDI-basis FDI. T2.10 gets the stale `policy_bits.csv` manifest row (line 424) and the s7 vs s6 FDI-by-source comparison. T4.1 gets G1.4's lighter style for `preliminary_x` points, which the app ignores today.
+  - New fix tasks: none. 14 new AI-CHECK candidates (5 T2.7, 5 T2.8, 4 D-ANSD), 47 in total waiting for Gate 2. New Gate 2 items in `queue/NEEDS-YOU.md`: the FDI rank rule, the FDI motive grouping and the late-2025 ANSD version choice.
+  - Permission denials: one. D-ANSD's grep with an escape code (looking for CR characters in `MANIFEST.csv`) was denied, and a Python helper did the same check. Prompt-log hook: all three subagent prompts logged at 01:24 to 01:25, no hook errors.
+  - Commit size: about 136 MB of new files, almost all of it the 39 ANSD PDFs under 5 MB. The 6 over 5 MB are git-ignored, with SHA-256 in the manifest.
+  - Next round: T2.9 case study (case-study-lead, Fable), alone, since T2.10 waits on it.

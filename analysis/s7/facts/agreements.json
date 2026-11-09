@@ -1,0 +1,134 @@
+{
+ "n_desta_entries": 31,
+ "n_base": 18,
+ "in_force_ptas": [
+  "West African Economic and Monetary Union",
+  "Economic Community of West African States (ECOWAS)",
+  "African Continental Free Trade Area (AfCFTA)"
+ ],
+ "depth": {
+  "688": 3.0,
+  "367": 2.0,
+  "988": 5.0
+ },
+ "scope": {
+  "688": "Goods only. Also standards and competition",
+  "367": "Goods only. Also standards",
+  "988": "Goods, services and investment. Also standards and intellectual property"
+ },
+ "scope_phrase": {
+  "688": "goods only, plus standards and competition",
+  "367": "goods only, plus standards",
+  "988": "goods, services and investment, plus standards and intellectual property"
+ },
+ "waemu": {
+  "members": [
+   "BEN",
+   "BFA",
+   "CIV",
+   "GNB",
+   "MLI",
+   "NER",
+   "SEN",
+   "TGO"
+  ],
+  "n": 8,
+  "cu_date": "1 January 2000",
+  "origin_pct": "40",
+  "treaty_signed": "1994-01-10",
+  "treaty_in_force": "1994-08-01",
+  "peg_date": "1 January 1999",
+  "peg_rate": "655.957"
+ },
+ "ecowas": {
+  "members": [
+   "BEN",
+   "CIV",
+   "CPV",
+   "GHA",
+   "GIN",
+   "GMB",
+   "GNB",
+   "LBR",
+   "NGA",
+   "SEN",
+   "SLE",
+   "TGO"
+  ],
+  "n": 12,
+  "exit_date": "2025-01-29",
+  "exits": [
+   "BFA",
+   "MLI",
+   "NER"
+  ],
+  "cet_start": "1 January 2015",
+  "revised_signed": "1993-07-24",
+  "in_force_wto": "1995-08-23",
+  "free_movement_signed": "1979-05-29",
+  "free_movement_in_force": "1980-04-08",
+  "eco_first_target": "2020"
+ },
+ "afcfta": {
+  "n_signatories_desta": 54,
+  "in_force": "2019-05-30",
+  "au_page_date": "22 May 2019",
+  "notified_wto": "18 June 2025",
+  "trading_west_africa": [
+   "GHA",
+   "NGA"
+  ],
+  "stage_counts": {
+   "Ratified, schedule not yet in national law": 10,
+   "Signed, not ratified": 1,
+   "Trading under it": 2,
+   "Ratified, schedule in national law, not yet trading": 2
+  }
+ },
+ "on_cet": [
+  "SEN",
+  "BEN",
+  "BFA",
+  "CIV",
+  "GHA",
+  "GIN",
+  "GNB",
+  "LBR",
+  "MLI",
+  "NER",
+  "NGA",
+  "SLE",
+  "GMB",
+  "TGO"
+ ],
+ "n_west": 15,
+ "agoa": {
+  "end": "31 December 2028",
+  "public_law": "119-103",
+  "since": "18 May 2000"
+ },
+ "epa_civ_gha": {
+  "civ": "3 September 2016",
+  "gha": "15 December 2016"
+ },
+ "date_checks": [
+  {
+   "agreement": "Economic Community Of West African States (ECOWAS)",
+   "desta_number": "367",
+   "years": {
+    "DESTA": 1993,
+    "WTO": 1995,
+    "UNCTAD": 1995
+   }
+  },
+  {
+   "agreement": "West African Economic and Monetary Union",
+   "desta_number": "688",
+   "years": {
+    "DESTA": 1994,
+    "WTO": 2000,
+    "UNCTAD": 1994
+   }
+  }
+ ]
+}
