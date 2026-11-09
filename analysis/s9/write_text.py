@@ -1,12 +1,17 @@
 """Write analysis/s9/takeaways.md (rubric rows 9.1, 9.2 and X2, plus ranks, limits and hand-offs) from the section 9
 facts and charts. Every number comes from analysis/s9/facts/*.json or charts/s9-*.json, which the other scripts compute
 from data/clean/. Chart takeaways are quoted as they are, so the text and the charts cannot disagree.
+The dated facts in the 9.1 and X2 framing (the 1999 euro peg and its 655.957 rate, the 2014 oil and 2016 gas finds, the
+2022 start the IMF expected, the 74.4% pre-audit debt figure) are read from data/clean/s9_case_timeline.csv by event id,
+where timeline_facts.py has already checked each quote against the saved raw file. A missing row or value stops the build.
 Run after the build scripts (run_all.py does this). Run: .venv/bin/python analysis/s9/write_text.py
 """
 from __future__ import annotations
 
 import json
+import math
 import pathlib
+import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -42,7 +47,69 @@ def class_links() -> list[dict]:
 fo = mo["first_oil"]
 fg = mo["first_gas"]
 tlrows = {r[0] + "|" + r[2]: r for r in tl["rows"]}
-timeline_csv = c.load("s9_case_timeline.csv").set_index("event_id")
+timeline_csv = c.load("s9_case_timeline.csv", dtype=str).set_index("event_id")
+
+
+def tl_field(event_id: str, field: str) -> str:
+    """One field of one verified row of data/clean/s9_case_timeline.csv. A missing row or an empty field stops the build."""
+    if event_id not in timeline_csv.index:
+        raise KeyError(f"s9_case_timeline.csv has no event {event_id!r}")
+    v = timeline_csv.loc[event_id, field]
+    if v is None or (isinstance(v, float) and math.isnan(v)) or not str(v).strip():
+        raise ValueError(f"s9_case_timeline.csv event {event_id!r} has an empty {field!r}")
+    return str(v).strip()
+
+
+def tl_year(event_id: str) -> str:
+    """The year of the event's date column ('2014' stays '2014', '1999-01-01' gives '1999')."""
+    d = tl_field(event_id, "date")
+    if not re.fullmatch(r"\d{4}(-\d{2}(-\d{2})?)?", d):
+        raise ValueError(f"event {event_id!r} date {d!r} is not a year, a month or a day")
+    return d[:4]
+
+
+def tl_full_date(event_id: str) -> str:
+    """The event's date column as '1 January 1999'. The column must hold a full date."""
+    d = tl_field(event_id, "date")
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d):
+        raise ValueError(f"event {event_id!r} date {d!r} is not a full date")
+    return c.date_label(d)
+
+
+def tl_year_in_quote(event_id: str) -> str:
+    """The one four-digit year named in the event's checked quote, for events whose date column records when the source
+    spoke (imf_2019_start_2022 is dated 2019-01 and its quote names the year production was expected)."""
+    years = re.findall(r"\b(?:19|20)\d\d\b", tl_field(event_id, "quote"))
+    if len(years) != 1:
+        raise ValueError(f"event {event_id!r} quote names {len(years)} years, expected exactly one: {years}")
+    return years[0]
+
+
+def tl_revision(event_id: str) -> tuple[str, str]:
+    """'from X percent to Y percent' in the event's checked quote. Y must equal the row's value column."""
+    q = tl_field(event_id, "quote")
+    m = re.search(r"from (\d+(?:\.\d+)?) percent to (\d+(?:\.\d+)?) percent", q)
+    if not m:
+        raise ValueError(f"event {event_id!r} quote has no 'from X percent to Y percent': {q!r}")
+    before, after = m.group(1), m.group(2)
+    if float(after) != float(tl_field(event_id, "value")):
+        raise ValueError(f"event {event_id!r}: the quote's revised figure {after} differs from the value column")
+    return before, after
+
+
+# Dated facts in the 9.1 and X2 framing. Each comes from a timeline row whose quote timeline_facts.py found in the raw
+# file (BCEAO for the peg, IMF Country Report 19/28 for the finds and the expected start, IMF press release 25/282 for
+# the debt revision), so none of them is typed here.
+PEG_YEAR = tl_year("peg_1999")
+PEG_DATE = tl_full_date("peg_1999")
+PEG_RATE = tl_field("peg_1999", "value")
+OIL_FOUND_YEAR = tl_year("disc_2014")
+GAS_FOUND_YEAR = tl_year("disc_2016")
+EXPECTED_START_YEAR = tl_year_in_quote("imf_2019_start_2022")
+DEBT_PRE_AUDIT, DEBT_POST_AUDIT = tl_revision("debt_revision_2023")
+if float(DEBT_POST_AUDIT) != float(ex["debt_revision"]["end_2023"]):
+    raise ValueError(f"debt revision: the timeline quote says {DEBT_POST_AUDIT}%, external facts say {ex['debt_revision']['end_2023']}%")
+
 n_annual = c.months_between(fo["month"], f"{L}-12")
 n_monthly = c.months_between(fo["month"], mo["periods"][1])
 ct, ba = oil["comtrade"], oil["baci"]
@@ -60,9 +127,9 @@ Written by `analysis/s9/write_text.py` from `analysis/s9/facts/*.json` and `char
 
 row91 = f"""## 9.1 One policy, shock or episode distinctive to Senegal
 
-**The episode: Senegal became an oil and gas exporter in {OIL}, inside a currency union whose franc has been fixed to the euro since 1999, and the first oil money arrived during a hidden-debt crisis.** Oil was found in the SNE field in 2014 and gas in GTA in 2016 (IMF Country Report 19/28). The IMF expected production in 2022. It came on {c.date_label(fo['date'])} at Sangomar, and GTA's first well opened on {c.date_label(fg['date'])} (BCEAO). Crude oil and gas went from {f(ba[PRE]['crude_gas_pct'])}% of goods exports in {PRE} (BACI) to {f(ba[OIL]['crude_gas_pct'])}% in {OIL} (BACI) and {f(ct[L]['crude_gas_pct'])}% in {L} on Senegal's own Comtrade report, when total exports reached {f(ct[L]['total_bn'])} billion US dollars. The first crude went to China ({f(oil['crude_dest']['china_pct'])}% by value in {OIL}, BACI) and Europe ({f(oil['crude_dest']['europe_pct'])}%). Month by month, crude exports were near zero until {c.month_label(mo['first_large_crude_month'])} and then ran at {f(mo['crude_2025_month_min_max_bn'][0], 0)} to {f(mo['crude_2025_month_min_max_bn'][1], 0)} billion FCFA a month in {L} (ANSD). ANSD first records LNG exports in {c.month_label(mo['lng_first_month'])}.
+**The episode: Senegal became an oil and gas exporter in {OIL}, inside a currency union whose franc has been fixed to the euro since {PEG_YEAR}, and the first oil money arrived during a hidden-debt crisis.** Oil was found in the SNE field in {OIL_FOUND_YEAR} and gas in GTA in {GAS_FOUND_YEAR} (IMF Country Report 19/28). The IMF expected production in {EXPECTED_START_YEAR}. It came on {c.date_label(fo['date'])} at Sangomar, and GTA's first well opened on {c.date_label(fg['date'])} (BCEAO). Crude oil and gas went from {f(ba[PRE]['crude_gas_pct'])}% of goods exports in {PRE} (BACI) to {f(ba[OIL]['crude_gas_pct'])}% in {OIL} (BACI) and {f(ct[L]['crude_gas_pct'])}% in {L} on Senegal's own Comtrade report, when total exports reached {f(ct[L]['total_bn'])} billion US dollars. The first crude went to China ({f(oil['crude_dest']['china_pct'])}% by value in {OIL}, BACI) and Europe ({f(oil['crude_dest']['europe_pct'])}%). Month by month, crude exports were near zero until {c.month_label(mo['first_large_crude_month'])} and then ran at {f(mo['crude_2025_month_min_max_bn'][0], 0)} to {f(mo['crude_2025_month_min_max_bn'][1], 0)} billion FCFA a month in {L} (ANSD). ANSD first records LNG exports in {c.month_label(mo['lng_first_month'])}.
 
-What makes it distinctive is the combination. A new oil exporter usually sees its currency strengthen. Senegal's cannot, because the CFA franc is pegged at 655.957 per euro (BCEAO). And the windfall met a government whose debt the 2025 audit put at {ex['debt_revision']['end_2023']}% of GDP at end-2023 instead of 74.4% (IMF press release 25/282), {f(ex['debt'][L], 0)}% in {L} on the IMF WEO series, which ranks {rt(ex['rank_debt'])} (1 = lowest). The policy response was written before production: a local content law in 2019 and a 2022 revenue law with a stabilization fund and an intergenerational fund that takes at least {timeline_csv.loc['law_2022_ten_percent', 'value']}% of oil and gas revenue each year (IMF Country Report 23/250).
+What makes it distinctive is the combination. A new oil exporter usually sees its currency strengthen. Senegal's cannot, because the CFA franc is pegged at {PEG_RATE} per euro (BCEAO). And the windfall met a government whose debt the 2025 audit put at {DEBT_POST_AUDIT}% of GDP at end-2023 instead of {DEBT_PRE_AUDIT}% (IMF press release 25/282), {f(ex['debt'][L], 0)}% in {L} on the IMF WEO series, which ranks {rt(ex['rank_debt'])} (1 = lowest). The policy response was written before production: a local content law in 2019 and a 2022 revenue law with a stabilization fund and an intergenerational fund that takes at least {timeline_csv.loc['law_2022_ten_percent', 'value']}% of oil and gas revenue each year (IMF Country Report 23/250).
 
 Charts: s9-timeline, s9-export-mix, s9-oil-destinations, s9-monthly-ramp, s9-debt. Detail: {tk('s9-timeline')} {tk('s9-export-mix')}
 """
@@ -95,7 +162,7 @@ rowx2 = f"""## X2 Dutch disease with the CFA peg twist
 
 **The peg shuts the nominal channel, so Dutch disease would have to show up in domestic prices (a real appreciation against the euro area) and in resources moving into oil and non-traded sectors. We tested both. Neither shows yet. The real appreciation that did happen came through the euro and partner currencies, and the live risk is fiscal, not industrial.**
 
-The twist in one line: the CFA franc has been 655.957 per euro since 1 January 1999 (BCEAO), so against the euro area the real exchange rate can only rise if Senegal's prices rise faster than the euro area's. That is the test.
+The twist in one line: the CFA franc has been {PEG_RATE} per euro since {PEG_DATE} (BCEAO), so against the euro area the real exchange rate can only rise if Senegal's prices rise faster than the euro area's. That is the test.
 
 - Price channel. Senegal's inflation gap with the euro area was {c.signed(peg['gap'][OIL])} points in {OIL} and {c.signed(peg['gap'][L])} in {L} (WDI). Our bilateral real rate against the euro area (CPI ratio, 2010 = 100) was {f(peg['bilateral'][PRE])} in {PRE} and {f(peg['bilateral'][L])} in {L}, a move of {c.signed(chg['bilateral_oil_pct'])}% since the last pre-oil year. Senegal's {L} inflation of {f(peg['weo_infl'][L])}% ranks {rt(peg['rank_infl'])} (1 = lowest, IMF WEO). Inside the CFA franc zone the reading is mixed: {f(w['ranks'][y25]['sen'])}% in {y25} against a WAEMU average of {f(w['ranks'][y25]['waemu'])}% (rank {w['ranks'][y25]['rank']} of {w['ranks'][y25]['n']}, 1 = lowest), then {f(w['ranks'][latest]['sen'])}% against {f(w['ranks'][latest]['waemu'])}% in {c.month_label(latest)} (rank {w['ranks'][latest]['rank']} of {w['ranks'][latest]['n']}). One low-inflation year above a near-zero zone average is a point to watch, not a trend.
 - Effective rates. {tk('s9-rer-under-peg')} Senegal's {peg['reer_from']}-{L} real appreciation ranks {c.of(peg['rank_reer_change']['regional'], peg['rank_reer_change']['regional_n'])} among Sub-Saharan economies in the IMF Africa file (1 = smallest rise).

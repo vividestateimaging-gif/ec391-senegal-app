@@ -194,8 +194,8 @@
       "not_before": null,
       "workflow_ref": "WORKFLOW.md GATE 2",
       "done_when": "reviews/gate2-review.md lists every takeaway and AI-CHECKS candidate with space for Cayden's notes; queue/NEEDS-YOU.md tells him to read it",
-      "status": "todo",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "notes": "Include T2.9's items: 'Decisions and open issues' in reviews/wave2/T2.9.md, 'Source choices and disagreements' in analysis/s9/takeaways.md (every s9 ratio is on the IMF's, World Bank's or BCEAO's own GDP basis, a G1.3 footnote item), the World Bank 'already at capacity' quote next to ANSD's +13.1% crude tonnes, and the 6 candidates in reviews/ai-checks/T2.9.md. From T2.10: start from reviews/wave2-report.md (its 'Your call at Gate 2' column and the full list of 82 candidates). Add the 4 candidates in reviews/ai-checks/T2.10.md, and ask Cayden to confirm that the 2016 GTA event was re-anchored to IMF CR 19/28 p.8 instead of reworded as queued. Every candidate needs a line for 'Our take' (G6 in RUBRIC-CHECKLIST.md stays todo until AI-CHECKS.md has entries)."
     },
     {
@@ -211,8 +211,8 @@
       "not_before": null,
       "workflow_ref": "WORKFLOW.md section 3, Wave 3 T3.1",
       "done_when": "content/s1.md and content/s2.md written, every claim cited",
-      "status": "todo",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "notes": "From T2.10 (reviews/wave2-report.md): Gate 2 items still open on these pages, so write them so they are easy to change: how strictly to read G1.10 in the s1 facts table ('elected in 2024' and how presidents are elected), which 'top quarter' counting rule s2 uses, and whether internal ids in chart notes (G1.2, T1.3) become plain words on the page. The two poverty charts carry pending_clearance G1.6, so the page shows both lines as DECISIONS.md says."
     },
     {
@@ -228,8 +228,8 @@
       "not_before": null,
       "workflow_ref": "WORKFLOW.md section 3, Wave 3 T3.2",
       "done_when": "content/s7.md written, every claim cited",
-      "status": "todo",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "notes": "From T2.10: 11 facts on 5 charts (s7-agreements, s7-bloc-members, s7-integration-stages, s7-restrictions, s7-sez-regime) carry pending_clearance G1.9, each with its approved fallback. Mark them '(pending clearance)' in the text. When Ramondo answers, set G19_STATUS in analysis/s7/common.py and re-run analysis/s7/run_all.py. The Woodside v. Senegal investor name stays off unless Cayden saves UNCTAD's case page (optional, in queue/NEEDS-YOU.md). The NTM inventory is from 2012, so say so."
     },
     {
@@ -245,8 +245,8 @@
       "not_before": null,
       "workflow_ref": "WORKFLOW.md section 3, Wave 3 T3.3",
       "done_when": "content/s9.md written, every claim cited",
-      "status": "todo",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "notes": "From T2.9: build content/s9.md from analysis/s9/takeaways.md (the framing paragraph, the five-point 9.2 argument, the 10 limits and the X2 verdict) and follow its Hand-offs section: place charts with [[chart:<id>]] in the order of its chart list. Never state the first LNG cargo date, operator names, barrels per day or the price Senegal receives (no approved source). For the 2016 gas find, use the s9_case_timeline.csv row disc_2016: T2.10 found that IMF CR 19/28 PDF p.8 para 8 names the Grand Tortue Ahmeyim (GTA) field in 2016, so naming GTA is sourced (cite p.8, not p.5). From T2.10: the 9.1 framing in analysis/s9/write_text.py types six facts (the 1999 peg and its 655.957 rate, the 2014 and 2016 finds, the 2022 expected start, the 74.4% pre-audit debt). All are right and already in data/clean/s9_case_timeline.csv (peg_1999, disc_2014, disc_2016, imf_2019_start_2022, debt_revision_2023). Make write_text.py read them from there, re-run analysis/s9/run_all.py and check_numbers.py, and confirm takeaways.md is unchanged. The s9-export-mix HS 2711 line is now 'Petroleum gas' (butane before 2025), so on the page 'crude oil and gas' means HS 2709 plus 2711. From-class box: the four lecture links listed in takeaways.md plus research/case-study-options.md 3.4. Dutch disease and the CFA peg were not covered in a lecture, so don't say they were."
     },
     {
@@ -264,7 +264,7 @@
       "done_when": "content/s3.md to s6.md and content/gravity.md written",
       "status": "todo",
       "attempts": 0,
-      "notes": "From T2.10: content/s3.md and content/s4.md already exist as drafts written by analysis/s3/write_text.py and analysis/s4/write_text.py, and re-running those scripts (or their run_all.py) overwrites them. Either make those scripts the source of the page text or stop them writing to content/, so a later re-run can't undo the page. s5, s6 and gravity have no content file yet. Gate 2 items that touch these pages, open until Cayden answers: OLS or PPML as the gravity headline, the HS 67 wigs in the s4 top five, the FDI rank rule and motive grouping (s6), Mali's BACI caveat (s3)."
+      "notes": "From T2.10: content/s3.md and content/s4.md already exist as drafts written by analysis/s3/write_text.py and analysis/s4/write_text.py, and re-running those scripts (or their run_all.py) overwrites them. Either make those scripts the source of the page text or stop them writing to content/, so a later re-run can't undo the page. s5, s6 and gravity have no content file yet. Gate 2 items that touch these pages, open until Cayden answers: OLS or PPML as the gravity headline, the HS 67 wigs in the s4 top five, the FDI rank rule and motive grouping (s6), Mali's BACI caveat (s3). From round 4: check every page with python3 scripts/check_content.py s3 s4 s5 s6 gravity (no errors allowed, read every warning). On the current drafts it flags content/s4.md line 39: 'Non-fuel exports were 4,866 million US$ in 2023' cites s4-rca-fuels-effect, but no chart file or takeaway holds 4,866, so a reader can't find it in the cited chart. Put the number in that chart or cite where it is. The drafts also show internal ids (T2.3, G1.9, T1.5, G1.5, T1.2), so say them in plain words on the page, as T3.1 to T3.3 were asked to. scripts/find_internal_ids.py lists the 25 s3, s4, s5 and gravity charts whose notes show ids (Gate 2 decision D11 in reviews/gate2-review.md)."
     },
     {
       "id": "T3.5",
@@ -301,7 +301,7 @@
       "done_when": "npm run build passes, every page renders",
       "status": "todo",
       "attempts": 0,
-      "notes": "G1.4: five s6 charts (s6-inflows-gdp, s6-inflows-usd, s6-inward-stock-gdp, s6-outflows-gdp, s6-outward-stock-gdp) mark preliminary points with a preliminary_x field. Draw those points in a lighter style. The app ignores per-series styles today. Section 9 adds more fields the app ignores today: events (first oil, first GTA well, first LNG month) on 9 charts, preliminary_x on 4 (World Bank estimates and forecasts), series[].forecast and series[].dash, rank.global null with rank.global_n 0 on s9-rer-under-peg (SSA rank only), and string x values on s9-export-mix ('2025 (Senegal's report)') and s9-monthly-* ('YYYY-MM'). Chart ids are listed under 'Fields added to the chart files' in analysis/s9/takeaways.md. s1-income-timeline also carries events."
+      "notes": "G1.4: five s6 charts (s6-inflows-gdp, s6-inflows-usd, s6-inward-stock-gdp, s6-outflows-gdp, s6-outward-stock-gdp) mark preliminary points with a preliminary_x field. Draw those points in a lighter style. The app ignores per-series styles today. Section 9 adds more fields the app ignores today: events (first oil, first GTA well, first LNG month) on 9 charts, preliminary_x on 4 (World Bank estimates and forecasts), series[].forecast and series[].dash, rank.global null with rank.global_n 0 on s9-rer-under-peg (SSA rank only), and string x values on s9-export-mix ('2025 (Senegal's report)') and s9-monthly-* ('YYYY-MM'). Chart ids are listed under 'Fields added to the chart files' in analysis/s9/takeaways.md. s1-income-timeline also carries events. From round 4: config/class_links.json line 103 (the gravity entry) says 'We test French-speaking partners', but the regression has no language dummy until CEPII is cleared (G1.8, AI-CHECK candidate T2.4-5). The From-class box on the section 3 page would show it. Fix that line before wiring the box (a one-line edit to the class-linker's file, noted in the run log), for example 'We test former colonizer France, ECOWAS and WAEMU, which shares the CFA franc, with French-speaking partners to follow once the CEPII dataset is cleared'."
     },
     {
       "id": "T4.2",

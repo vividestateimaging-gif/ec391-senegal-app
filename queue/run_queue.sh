@@ -52,6 +52,12 @@ echo "## Run started $(date '+%Y-%m-%d %H:%M')" >> "$LOG"
 
 round=0
 while [ "$round" -lt "$MAX_ROUNDS" ]; do
+  # Graceful pause: `touch queue/PAUSE` stops the loop before the next round starts.
+  if [ -f queue/PAUSE ]; then
+    echo "Paused (queue/PAUSE exists). Delete it and run this script again to resume."
+    echo "- $(date '+%H:%M') paused by queue/PAUSE" >> "$LOG"
+    exit 0
+  fi
   state=$($PY queue/queue_status.py)
   case "$state" in
     SETUP_NEEDED)
