@@ -2,14 +2,15 @@
 facts and charts. Every number comes from analysis/s9/facts/*.json or charts/s9-*.json, which the other scripts compute
 from data/clean/. Chart takeaways are quoted as they are, so the text and the charts cannot disagree.
 The dated facts in the 9.1 and X2 framing (the 1999 euro peg and its 655.957 rate, the 2014 oil and 2016 gas finds, the
-2022 start the IMF expected, the 74.4% pre-audit debt figure) are read from data/clean/s9_case_timeline.csv by event id,
-where timeline_facts.py has already checked each quote against the saved raw file. A missing row or value stops the build.
+2022 start the IMF expected, the end-2023 debt figures before and after the revision reported in IMF press release 25/282,
+and the months of the Court of Auditors' report and of that press release) are read from data/clean/s9_case_timeline.csv
+by event id, where timeline_facts.py has already checked each quote against the saved raw file. A missing row or value
+stops the build.
 Run after the build scripts (run_all.py does this). Run: .venv/bin/python analysis/s9/write_text.py
 """
 from __future__ import annotations
 
 import json
-import math
 import pathlib
 import re
 import sys
@@ -47,17 +48,9 @@ def class_links() -> list[dict]:
 fo = mo["first_oil"]
 fg = mo["first_gas"]
 tlrows = {r[0] + "|" + r[2]: r for r in tl["rows"]}
-timeline_csv = c.load("s9_case_timeline.csv", dtype=str).set_index("event_id")
-
-
-def tl_field(event_id: str, field: str) -> str:
-    """One field of one verified row of data/clean/s9_case_timeline.csv. A missing row or an empty field stops the build."""
-    if event_id not in timeline_csv.index:
-        raise KeyError(f"s9_case_timeline.csv has no event {event_id!r}")
-    v = timeline_csv.loc[event_id, field]
-    if v is None or (isinstance(v, float) and math.isnan(v)) or not str(v).strip():
-        raise ValueError(f"s9_case_timeline.csv event {event_id!r} has an empty {field!r}")
-    return str(v).strip()
+timeline_csv = c.timeline_rows()
+tl_field = c.timeline_field       # one field of one verified timeline row, loud failure if missing (shared with external_fiscal.py)
+tl_revision = c.timeline_revision  # "from X percent to Y percent" in a checked quote, Y checked against the value column
 
 
 def tl_year(event_id: str) -> str:
@@ -85,30 +78,23 @@ def tl_year_in_quote(event_id: str) -> str:
     return years[0]
 
 
-def tl_revision(event_id: str) -> tuple[str, str]:
-    """'from X percent to Y percent' in the event's checked quote. Y must equal the row's value column."""
-    q = tl_field(event_id, "quote")
-    m = re.search(r"from (\d+(?:\.\d+)?) percent to (\d+(?:\.\d+)?) percent", q)
-    if not m:
-        raise ValueError(f"event {event_id!r} quote has no 'from X percent to Y percent': {q!r}")
-    before, after = m.group(1), m.group(2)
-    if float(after) != float(tl_field(event_id, "value")):
-        raise ValueError(f"event {event_id!r}: the quote's revised figure {after} differs from the value column")
-    return before, after
-
-
 # Dated facts in the 9.1 and X2 framing. Each comes from a timeline row whose quote timeline_facts.py found in the raw
 # file (BCEAO for the peg, IMF Country Report 19/28 for the finds and the expected start, IMF press release 25/282 for
-# the debt revision), so none of them is typed here.
+# the Court of Auditors' report date and the debt revision), so none of them is typed here.
 PEG_YEAR = tl_year("peg_1999")
 PEG_DATE = tl_full_date("peg_1999")
 PEG_RATE = tl_field("peg_1999", "value")
 OIL_FOUND_YEAR = tl_year("disc_2014")
 GAS_FOUND_YEAR = tl_year("disc_2016")
 EXPECTED_START_YEAR = tl_year_in_quote("imf_2019_start_2022")
-DEBT_PRE_AUDIT, DEBT_POST_AUDIT = tl_revision("debt_revision_2023")
-if float(DEBT_POST_AUDIT) != float(ex["debt_revision"]["end_2023"]):
-    raise ValueError(f"debt revision: the timeline quote says {DEBT_POST_AUDIT}%, external facts say {ex['debt_revision']['end_2023']}%")
+# The IMF press release keeps two events apart: the Court of Auditors' report (published February 2025) and the later
+# reconciliation by an outside audit firm that led the authorities to revise end-2023 central government debt. The text
+# below must never credit the revised figure to "the audit" (T3.1 candidate 5).
+DEBT_BEFORE_REVISION, DEBT_AFTER_REVISION = tl_revision("debt_revision_2023")
+AUDIT_REPORT_MONTH = c.timeline_month("audit_2025")
+REVISION_MONTH = c.timeline_month("debt_revision_2023")
+if float(DEBT_AFTER_REVISION) != float(ex["debt_revision"]["end_2023"]):
+    raise ValueError(f"debt revision: the timeline quote says {DEBT_AFTER_REVISION}%, external facts say {ex['debt_revision']['end_2023']}%")
 
 n_annual = c.months_between(fo["month"], f"{L}-12")
 n_monthly = c.months_between(fo["month"], mo["periods"][1])
@@ -129,7 +115,7 @@ row91 = f"""## 9.1 One policy, shock or episode distinctive to Senegal
 
 **The episode: Senegal became an oil and gas exporter in {OIL}, inside a currency union whose franc has been fixed to the euro since {PEG_YEAR}, and the first oil money arrived during a hidden-debt crisis.** Oil was found in the SNE field in {OIL_FOUND_YEAR} and gas in GTA in {GAS_FOUND_YEAR} (IMF Country Report 19/28). The IMF expected production in {EXPECTED_START_YEAR}. It came on {c.date_label(fo['date'])} at Sangomar, and GTA's first well opened on {c.date_label(fg['date'])} (BCEAO). Crude oil and gas went from {f(ba[PRE]['crude_gas_pct'])}% of goods exports in {PRE} (BACI) to {f(ba[OIL]['crude_gas_pct'])}% in {OIL} (BACI) and {f(ct[L]['crude_gas_pct'])}% in {L} on Senegal's own Comtrade report, when total exports reached {f(ct[L]['total_bn'])} billion US dollars. The first crude went to China ({f(oil['crude_dest']['china_pct'])}% by value in {OIL}, BACI) and Europe ({f(oil['crude_dest']['europe_pct'])}%). Month by month, crude exports were near zero until {c.month_label(mo['first_large_crude_month'])} and then ran at {f(mo['crude_2025_month_min_max_bn'][0], 0)} to {f(mo['crude_2025_month_min_max_bn'][1], 0)} billion FCFA a month in {L} (ANSD). ANSD first records LNG exports in {c.month_label(mo['lng_first_month'])}.
 
-What makes it distinctive is the combination. A new oil exporter usually sees its currency strengthen. Senegal's cannot, because the CFA franc is pegged at {PEG_RATE} per euro (BCEAO). And the windfall met a government whose debt the 2025 audit put at {DEBT_POST_AUDIT}% of GDP at end-2023 instead of {DEBT_PRE_AUDIT}% (IMF press release 25/282), {f(ex['debt'][L], 0)}% in {L} on the IMF WEO series, which ranks {rt(ex['rank_debt'])} (1 = lowest). The policy response was written before production: a local content law in 2019 and a 2022 revenue law with a stabilization fund and an intergenerational fund that takes at least {timeline_csv.loc['law_2022_ten_percent', 'value']}% of oil and gas revenue each year (IMF Country Report 23/250).
+What makes it distinctive is the combination. A new oil exporter usually sees its currency strengthen. Senegal's cannot, because the CFA franc is pegged at {PEG_RATE} per euro (BCEAO). And the windfall met a government that had borrowed far more than it reported. After the Court of Auditors' report of {AUDIT_REPORT_MONTH}, a reconciliation by an outside audit firm led the authorities to revise end-2023 central government debt from {DEBT_BEFORE_REVISION}% to {DEBT_AFTER_REVISION}% of GDP (IMF press release 25/282, {REVISION_MONTH}). On the IMF WEO series, general government debt was {f(ex['debt'][L], 0)}% of GDP in {L}, which ranks {rt(ex['rank_debt'])} (1 = lowest). The policy response was written before production: a local content law in 2019 and a 2022 revenue law with a stabilization fund and an intergenerational fund that takes at least {timeline_csv.loc['law_2022_ten_percent', 'value']}% of oil and gas revenue each year (IMF Country Report 23/250).
 
 Charts: s9-timeline, s9-export-mix, s9-oil-destinations, s9-monthly-ramp, s9-debt. Detail: {tk('s9-timeline')} {tk('s9-export-mix')}
 """
@@ -196,7 +182,7 @@ N counts World Bank economies (regions.csv, aggregates excluded) with a value in
 disagree = f"""## Source choices and disagreements (for Gate 2)
 
 - Current account: IMF WEO is the main line (s9-current-account). World Bank MPO April 2026 and BCEAO are drawn dotted and footnoted. WDI's series for Senegal stops in 2023 (chart s3-current-account), so it is not used here.
-- Debt: IMF WEO general government gross debt is the main line (s9-debt). World Bank MPO (central government perimeter) is dotted. The IMF press release's audited central government figures ({ex['debt_revision']['end_2023']}% end-2023, {ex['debt_revision']['end_2024']}% end-{OIL}) are quoted in the note.
+- Debt: IMF WEO general government gross debt is the main line (s9-debt). World Bank MPO (central government perimeter) is dotted. The revised central government figures in the IMF's {REVISION_MONTH} press release ({ex['debt_revision']['end_2023']}% end-2023, {ex['debt_revision']['end_2024']}% end-{OIL}), which the authorities adopted after a reconciliation by an outside audit firm, are quoted in the note. The Court of Auditors' report of {AUDIT_REPORT_MONTH} is an earlier, separate step (s9-timeline), so no text in this section credits the revised figures to "the audit".
 - Growth: IMF WEO and Africa REO for actuals, World Bank MPO for 2026-2028 forecasts (dotted, `preliminary_x`).
 - FDI: not rebuilt here. The page cites s6-inflows-gdp (WDI basis, 2025 preliminary) and s6-inflows-by-instrument. The IMF net FDI ratios ({f(ex['net_fdi'][PRE])}% of GDP in {PRE}, {f(ex['net_fdi'][L])}% in {L}) appear only in the current account note.
 - Trade: BACI to {OIL}, Senegal's own Comtrade report for {L} (labeled), ANSD for months (CFA francs, never mixed with US dollar series).

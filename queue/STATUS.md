@@ -1,12 +1,8 @@
-# Queue status (2026-11-09 06:54)
+# Queue status (2026-11-09 12:48)
 
-Done: 11 of 37
+Done: 15 of 37
 
 ## Ready to run
-- G2-REVIEW: Gate 2 review sheet for Cayden (does not block)
-- T3.1: Profile and governance pages
-- T3.2: Trade policy page
-- T3.3: Case study page
 - T3.4: Text for sections 3 to 6 and gravity
 
 ## Waiting for a date

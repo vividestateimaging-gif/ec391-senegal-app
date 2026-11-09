@@ -1,14 +1,14 @@
 # Gate 2 review sheet (for Fri Nov 13, about 1 hour)
 
-Built Mon Nov 9 2026, 07:30 by `scripts/build_gate2_review.py` for queue task G2-REVIEW. Background: `reviews/wave2-report.md`.
+Built Mon Nov 9, 12:47 by `scripts/build_gate2_review.py` for queue task G2-REVIEW. Background: `reviews/wave2-report.md`.
 
-Wave 2 answered every rubric question from 1.1 to 9.2 with our own charts (142 chart files, all passing the validator). Gate 2 is where you read those answers as a reader would and decide the open calls. Nothing waits on you before then. The queue keeps writing pages in the meantime and has written each open call so it is easy to change.
+Wave 2 answered every rubric question from 1.1 to 9.2 with our own charts (142 chart files, all passing the validator). Gate 2 is where you read those answers as a reader would and decide the open calls. Nothing waits on you before then. The queue keeps writing pages in the meantime and has written each open call so it is easy to change. Pages drafted so far: `content/s1.md`, `s2.md`, `s7.md` and `s9.md` (Wave 3), plus the section 3 and 4 drafts. Each writer's progress file in `reviews/wave3/` lists every sentence that depends on a call below, with the wording to swap in.
 
 ## How to use this sheet
 
-1. **Part 1, the decisions (about 20 minutes).** 17 calls, each with our recommendation. Write your answer after "Your call:".
+1. **Part 1, the decisions (about 20 minutes).** 18 calls, each with our recommendation. Write your answer after "Your call:".
 2. **Part 2, every takeaway (about 20 minutes).** One headline answer per rubric row, copied word for word from the section's takeaways file. For each: do you understand it, do you believe it, and does it answer her question? Write a note only where the answer is no. The full detail is in the file named under each section.
-3. **Part 3, every AI-check candidate (about 20 minutes).** 83 candidates, each a time an AI output was wrong and how we caught it. For each: keep it for `AI-CHECKS.md` (yes or no) and write "Our take" in your own words (one or two sentences on why it happened and what it teaches about using AI for data work). The rubric row G6 "analyze AI output critically" stays open until `AI-CHECKS.md` has entries, and only your words can go in "Our take".
+3. **Part 3, every AI-check candidate (about 20 minutes).** 94 candidates, each a time an AI output was wrong and how we caught it. For each: keep it for `AI-CHECKS.md` (yes or no) and write "Our take" in your own words (one or two sentences on why it happened and what it teaches about using AI for data work). The rubric row G6 "analyze AI output critically" stays open until `AI-CHECKS.md` has entries, and only your words can go in "Our take".
 4. **Hand it back.** Save your filled-in copy as `inbox/gate2-notes.md` (or paste only your answers there) and restart the queue. The next round turns each kept candidate into an `AI-CHECKS.md` entry with your words as "Our take", and each flag into a fix task. Re-running the script overwrites this file, so write in the copy.
 
 ## Part 1. Decisions only you can make (about 20 minutes)
@@ -61,13 +61,14 @@ We recommend: approve, with the grouping stated on the page.
 
 **Your call:**
 
-**D9. How strictly to read G1.10 (section 1).** G1.10 says the profile names the president "and nothing more" about elections. The facts table (s1-facts-table) and the section 1 takeaway also say how the president is elected (direct vote, five-year term, two terms at most, the 2016 referendum). The takeaway then says it gives no other election details, which contradicts itself. The page writer (T3.1) was asked to follow G1.10 strictly in the page text and keep the fuller wording ready.
+**D9. How strictly to read G1.10 (section 1).** G1.10 says the profile names the president "and nothing more" about elections. The facts table (s1-facts-table) and the section 1 takeaway also say how the president is elected (direct vote, five-year term, two terms at most, the 2016 referendum). The facts table adds "elected in 2024", and both section 1 timelines (s1-timeline-events, s1-income-timeline) give the 24 March 2024 election. Each of them then says it gives no other election details, which contradicts itself (candidate T3.1-1). The page text (`content/s1.md`) follows G1.10 strictly. The looser wording is ready to paste in `reviews/wave3/T3.1.md`.
 
-We recommend: keep G1.10 strict and ask the section 1 analyst to cut the election rules from the facts table. Or loosen G1.10 to allow the rules for electing a president, which the facts table takes from World Bank, WTO or BCEAO documents, not from news.
+We recommend: keep G1.10 strict and ask the section 1 analyst to cut the election rules and the election date from those three charts, so they match the page. Or loosen G1.10 to allow the rules for electing a president and the 2024 election date, which come from World Bank, WTO or BCEAO documents, not from news. Either way, the "no other election details" lines go.
 
 **Your call:**
 
 **D10. The "top quarter" count (section 2).** Section 2 says Senegal is in the top quarter of Sub-Saharan Africa on 9 of 12 index measures. It counts a rank as top quarter when (rank minus 1) / (N minus 1) is 0.25 or less, so 7 of 27 counts. Counting rank / N of 0.25 or less, as most readers would, gives 7 of 12 (an orchestrator recount in round 2, not yet in a chart).
+The page (`content/s2.md`, section 2.7) leads with the ranks themselves and states the current rule in plain words. The swap wording for either choice is in `reviews/wave3/T3.1.md`.
 
 We recommend: use rank / N, say the rule on the page, and have the section 2 analyst recompute the count.
 
@@ -109,7 +110,13 @@ We recommend: yes to both, as one short data-puller fix task.
 
 **Your call:**
 
-**D17. Anything else.** Write any other flag here (a takeaway you don't believe, a page you want changed). Each becomes a fix task.
+**D17. Four small things the page writers found (sections 1, 2 and 7).** (a) Section 2 says Senegal's best regional WGI rank is Government Effectiveness (6 of 48), but Control of Corruption ties at 6 of 48. The script keeps the first of two tied items without saying so (candidate T3.1-2, `analysis/s2/governance.py` line 62). The page already names both. (b) The section 1 and 2 pages mention three lectures that `config/class_links.json` files under other sections: Fort (Oct 22, filed under section 5) on the section 1 page, and Costa Rica and Intel (Oct 29, filed under section 6) on the section 2 page. The sentences to delete, if you want them gone, are under "Checked, left as is" in `reviews/wave3/T3.1.md`. (c) The s7-bloc-members chart shows Guinea-Bissau's suspension from ECOWAS decision-making, marked pending clearance as G1.9 allows. The section 7 page leaves it out, because `SOURCES.md` says to leave the suspensions out until the ECOWAS texts are cleared. The sentence to add if Ramondo clears them is ready in `reviews/wave3/T3.2.md`. (d) "Only Ghana and Nigeria trade under the AfCFTA so far" (the s7-bloc-members takeaway and row 7.3 of the section 7 takeaways) is true only of the 15 West African countries in that chart. The page now says so (candidate T3.2-1).
+
+We recommend: (a) yes, as one small fix to the section 2 script (name every tied dimension, and check the other "best" and "worst" picks), together with the D11 fixes. (b) keep them, since each answers that page's question. (c) keep the page as it is until Ramondo answers. (d) yes, add "of these 15" in the section 7 script with the D11 fixes, so no other page can lift the sentence without its scope.
+
+**Your call:**
+
+**D18. Anything else.** Write any other flag here (a takeaway you don't believe, a page you want changed). Each becomes a fix task.
 
 **Your call:**
 
@@ -476,11 +483,14 @@ Charts: s9-rer-under-peg, s9-inflation-gap, s9-waemu-inflation, s9-growth-split,
 Your note:
 
 ## Part 3. Every AI-check candidate
-Copied word for word from `reviews/ai-checks/`. Each one is a time an AI output (an agent's, the orchestrator's, or a Wave 1 brief's) turned out wrong. Ids such as T2.3-1 mean the first candidate in `reviews/ai-checks/T2.3.md`. Two "not an error, but worth recording" notes (in T1.8 and T2.9) are not candidates and are left out.
+Copied word for word from `reviews/ai-checks/`. Each one is a time an AI output (an agent's, the orchestrator's, or a Wave 1 brief's) turned out wrong. Ids such as T2.3-1 mean the first candidate in `reviews/ai-checks/T2.3.md`. The "not an error, but worth recording" notes (in T3.3, T2.9 and T1.8) are not candidates and are left out.
 
 | File | Candidates |
 |---|---|
-| `reviews/ai-checks/G2-REVIEW.md` | 1 |
+| `reviews/ai-checks/T3.1.md` | 5 |
+| `reviews/ai-checks/T3.2.md` | 4 |
+| `reviews/ai-checks/T3.3.md` | 1 |
+| `reviews/ai-checks/G2-REVIEW.md` | 2 |
 | `reviews/ai-checks/T2.1.md` | 4 |
 | `reviews/ai-checks/T2.2.md` | 3 |
 | `reviews/ai-checks/T2.3.md` | 11 |
@@ -503,7 +513,118 @@ Copied word for word from `reviews/ai-checks/`. Each one is a time an AI output 
 | `reviews/ai-checks/T1.8.md` | 2 |
 | `reviews/ai-checks/T1.9.md` | 1 |
 | `reviews/ai-checks/T1.10.md` | 1 |
-| **Total** | **83** |
+| **Total** | **94** |
+
+### `reviews/ai-checks/T3.1.md`
+
+**T3.1-1. Section 1 text says "by decision G1.10, no other election details" right after giving election details** (2026-11-09)
+
+- *Section:* 1
+- *What the AI said or produced:* Three places in section 1 claim to follow G1.10 while breaking it. 1. `analysis/s1/takeaways.md`, row 1.1: "The President is elected by direct universal vote with an absolute majority of votes cast, for five years and at most two terms in a row (the 2016 referendum cut the term from seven to five years)." The same cell ends: "By decision G1.10 the profile names the president and gives no other election details." 2. `charts/s1-facts-table.json`: the Political system row has the same election sentence, the President row says "Bassirou Diomaye Faye, elected in 2024.", and the note ends "By decision G1.10 the table names the president and gives no other election details." 3. `charts/s1-timeline-events.json`, row "24 Mar 2024": "Bassirou Diomaye Faye wins the presidential election on 24 March 2024 and becomes Senegal's fifth president." Its note says "The March 2024 entry names the president only, by decision G1.10." The same text is event E06 in `charts/s1-income-timeline.json`.
+- *What was actually true:* `DECISIONS.md` G1.10 says "Election details left off" and "Profile says who is president (World Bank source) and nothing more." How the president is elected, the term, the term limit, the 2016 referendum, the election year and the election date are all election details. Gate 2 may still decide that some of them are fine (they come from the WTO's 2017 review and the World Bank, not from news). But under any reading, the sentences that say "no other election details" describe the text wrongly.
+- *How we caught it:* The queue's task note for T3.1 flagged the takeaway. While drafting `content/s1.md` I checked the chart notes against the chart rows and found the same pattern in the facts table and the timeline.
+- *Fix:* `content/s1.md` follows the strict reading. It describes the political system (a republic under the January 2001 constitution, a President and a government led by a Prime Minister) and names the president from the World Bank country overview, with no election method or date. A ready alternative for a looser reading is in `reviews/wave3/T3.1.md`. The chart files and the takeaway are unchanged, because they belong to the section-analyst. After Gate 2, either drop the election sentences from `analysis/s1/profile.py` and the E06 text, or keep them and delete the "no other election details" claims.
+- *Status on Nov 9 (orchestrator):* Still open. See decision D9.
+- **Keep for AI-CHECKS.md (yes or no):**
+- **Our take:**
+
+**T3.1-2. "Its strongest regional rank is Government Effectiveness (6 of 48)" hides a tie with Control of Corruption** (2026-11-09)
+
+- *Section:* 2
+- *What the AI said or produced:* The `charts/s2-wgi-radar.json` takeaway says "Its strongest regional rank is Government Effectiveness (6 of 48) and its weakest is Political Stability (16 of 48)." Row 2.4 of `analysis/s2/takeaways.md` says the same ("Its best regional rank is Government Effectiveness (6 of 48)"). My first draft of `content/s2.md` copied it.
+- *What was actually true:* Control of Corruption is also 6 of 48 in Sub-Saharan Africa in 2025 (`charts/s2-wgi-ranks.json`, `charts/s2-index-ranks.json`). Senegal's best regional rank is a tie between the two. The cause is in `analysis/s2/governance.py`, line 62: `best = min(DIMS, key=lambda d: reg_rank[d] / reg_n[d])`. Python's `min` returns the first of the tied items, and Government Effectiveness comes before Control of Corruption in the list, so the tie was dropped without a word.
+- *How we caught it:* Re-reading my draft of section 2.4 against the rank table it cites, then reading the line in `governance.py` that picks the "strongest" dimension.
+- *Fix:* `content/s2.md` now says "Its best regional ranks are Government Effectiveness and Control of Corruption (both 6 of 48)". For the section-analyst: make `governance.py` name every tied dimension, and check the other "best" and "worst" picks that use `min` or `max` the same way.
+- *Status on Nov 9 (orchestrator):* Still open. See decision D17.
+- **Keep for AI-CHECKS.md (yes or no):**
+- **Our take:**
+
+**T3.1-3. My first draft said Senegal was above the regional average "on every measure" of B-READY** (2026-11-09)
+
+- *Section:* 2
+- *What the AI said or produced:* The first sentence of section 2.3 in my first draft of `content/s2.md`: "Above the regional average on every measure, with public services the weak spot."
+- *What was actually true:* `charts/s2-bready-topics.json` shows Senegal below the 27-economy Sub-Saharan average on the Business Entry topic (58.6 against 60.9) and on the regulations pillar of the International Trade topic (50.2 against 50.3). Only the three main pillars are all above the average, which is what the takeaway says ("above the Sub-Saharan average on all three").
+- *How we caught it:* Re-reading the draft line by line against the table, after the checker had passed it. The checker only tests that numbers exist somewhere, so it cannot catch a word like "every".
+- *Fix:* The sentence now reads "Good by regional standards, with public services the weak spot", and "above the Sub-Saharan average" is said only of the three pillars. A near miss of the same kind: my plan for section 2.5 called the CPI and the WGI's Control of Corruption "two independent measures" that agree. No source we hold shows they are independent, so the page says only that the WGI measure "gives the same regional rank, 6 of 48".
+- **Keep for AI-CHECKS.md (yes or no):**
+- **Our take:**
+
+**T3.1-4. The profile brief cites claim C39 for words that none of its checked quotes contain** (2026-11-09)
+
+- *Section:* 1
+- *What the AI said or produced:* `research/profile-brief.md`, section 6, phase 2: "In the mid-1980s the fixed exchange rate became a problem. The CFA zone's terms of trade (export prices compared with import prices) kept getting worse and the French franc rose sharply against the dollar, so the fixed rate no longer fit [WB-CAE06, C39]. ... So the adjustment had to come from cutting spending, and that did not restore competitiveness [WB-CAE06, C39]."
+- *What was actually true:* `data/clean/t16_brief_evidence.csv` holds three quotes for C39 (lines 77 to 79), all from the World Bank IEG Senegal Country Assistance Evaluation (2006): "the fixed parity with the French franc had become incompatible with the sustained deterioration of the CFA zone's terms of trade", "the sharp appreciation of the French franc against the", and "As Senegal could not independently undertake a devaluation of the nominal exchange rate, the burden of adjustment fell heavily on expenditure reduction". None of them says "did not restore competitiveness" or "mid-1980s". The second stops before naming the currency, so "against the dollar" is not checked either. A search of the evidence file for "competitiv" finds only two World Bank project names (claim C78). The 2006 report is an OCR scan and may still say these things, but the quote check that the brief relies on does not cover them.
+- *How we caught it:* Before using the claim on the page, I read the quotes behind it in the evidence file.
+- *Fix:* `content/s1.md` uses only the quoted parts: the parity "no longer fit the CFA zone's steadily worsening terms of trade", "the French franc appreciated sharply", and Senegal "could not devalue on its own, so the burden of adjustment fell heavily on spending cuts". The only words it adds follow from the fixed parity itself: the French franc's rise took the CFA franc with it. The brief is unchanged (it is T1.6's file). A person could read paragraph 1.6 of the 2006 evaluation and either add quotes for the extra words or drop them from the brief.
+- **Keep for AI-CHECKS.md (yes or no):**
+- **Our take:**
+
+**T3.1-5. Two different 2025 debt figures are each credited to "the audit"** (2026-11-09)
+
+- *Section:* 1 and 9
+- *What the AI said or produced:* The `charts/s9-debt.json` takeaway says "The 2025 audit raised the end-2023 central government figure from 74.4% to 111.0% of GDP". The `charts/s1-timeline-events.json` row for 12 Feb 2025 says "The Court of Auditors publishes its audit of 2019 to 2023 public finances. It puts end-2023 debt at 99.7% of GDP".
+- *What was actually true:* These are two separate exercises, both about central government debt at end-2023. The Court of Auditors' report of 12 February 2025 gave 99.7% (World Bank Program Information Document P510613 and the April 2025 Macro Poverty Outlook, as cited in s1-timeline-events, quotes on lines 141 and 142 of `data/clean/t16_brief_evidence.csv`). The 111.0% came from a later reconciliation. IMF Press Release 25/282 (26 August 2025), saved as `data/raw/imf/press/pr25282_2025-08-26_staff-visit-senegal.html`, says on line 121: "Forvis Mazars, an international audit firm, conducted a comprehensive reconciliation exercise that led the authorities to revise the stock of central government debt from 74.4 percent to 111.0 percent of GDP at end-2023." The same release dates the Court of Auditors' report to 12 February 2025 (line 116). The two also start from different earlier figures: the World Bank document says 99.7% was 20 points above the official figure, while the IMF says 111.0% was revised from 74.4%. Section 9 of `research/profile-brief.md` already warns about this. Read side by side, the two pages give two numbers for "the audit" of end-2023 debt.
+- *How we caught it:* Writing phase 5 of `content/s1.md`, which cites s9-debt for what came after the audit. On the resume pass (2026-11-09) I checked the wording against the saved press release, which the orchestrator pointed to.
+- *Fix:* `content/s1.md` names "the Court of Auditors' audit", cites its 99.7% and 12.3% to s1-timeline-events, and adds that "later revisions put the debt higher still (s9-debt)". For the section 9 owner: say which exercise produced the 111.0%, for example "After a reconciliation by the audit firm Forvis Mazars, the authorities raised the end-2023 central government figure from 74.4% to 111.0% of GDP (IMF Press Release 25/282)", and keep it apart from the Court of Auditors' 99.7%. Done the same day: T3.3 rewrote the s9-debt takeaway to say that "After the Court of Auditors' report of February 2025, a reconciliation by an outside audit firm led the authorities to revise the end-2023 central government figure from 74.4% to 111.0% of GDP (IMF press release, August 2025)". Two corrections to our own work, made on 2026-11-09. First, the first version of this entry called the 111.0% "the IMF's August 2025 revision" and suggested that wording for section 9. The press release says the authorities made the revision after the Forvis Mazars exercise and the IMF reported it, so the entry repeated the kind of misattribution it was flagging. Second, the s1 sentence with 99.7% and 12.3% first cited only s9-debt, which holds neither number. `scripts/check_content.py` passed it because it only tests that a number appears in some chart. The orchestrator's `scripts/check_cited_numbers.py`, which looks for each number in the charts its own sentence cites, caught it.
+- *Status on Nov 9 (orchestrator):* Fixed in the 12:24 restart of round 4. T3.3 reworded the s9-debt note and takeaway, `analysis/s9/takeaways.md` and `content/s9.md`: the Court of Auditors' report (99.7%) and the audit firm's reconciliation (111.0%) are now two separate steps, and `analysis/s9/check_numbers.py` fails if "the 2025 audit" comes back. The section 1 page now cites s1-timeline-events for 99.7%.
+- **Keep for AI-CHECKS.md (yes or no):**
+- **Our take:**
+
+### `reviews/ai-checks/T3.2.md`
+
+**T3.2-1. Page draft said only Ghana and Nigeria trade under the AfCFTA, dropping "of the 15 West African countries"** (2026-11-09)
+
+- *Section:* 7
+- *What the AI said or produced:* The attempt 1 draft of `content/s7.md` (7.3) said "The Secretariat's tracker (s7-bloc-members) shows only Ghana and Nigeria trading under the AfCFTA so far (pending clearance)." Read alone, that says only two countries in all of Africa trade under the AfCFTA.
+- *What was actually true:* The AfCFTA column in `charts/s7-bloc-members.json` covers only the 15 West African countries in that table. Of those 15, Ghana and Nigeria are marked "Trading under it". The chart says nothing about the rest of Africa. The chart takeaway and the 7.3 row of `analysis/s7/takeaways.md` carry the same sentence right after "14 of these 15 countries", so it is correct where it sits but loses its scope when lifted out.
+- *How we caught it:* Line-by-line read of the page against the chart rows. `scripts/check_content.py` passed it because the sentence had no number to test.
+- *Fix:* The page now says "only Ghana and Nigeria, of the 15 West African countries in the bloc table, trade under the AfCFTA so far (pending clearance)". Suggested for the section-analyst: add "of these 15" to the takeaway sentence so the home page (T3.5) can't lift it without its scope.
+- *Status on Nov 9 (orchestrator):* Fixed on the page. The chart and the takeaway still lack the scope. See decision D17 (d).
+- **Keep for AI-CHECKS.md (yes or no):**
+- **Our take:**
+
+**T3.2-2. Page draft tied the unnamed 2025 investor-state case to oil and gas** (2026-11-09)
+
+- *Section:* 7
+- *What the AI said or produced:* The attempt 1 draft's "What this means" paragraph for 7.7 said "The extractive rules and the 2025 case concern the sector that draws the largest share of foreign investment: hydrocarbons took 20.7% of net FDI in 2024".
+- *What was actually true:* The only approved source for the case, UNCTAD's World Investment Report 2026 (PDF p.111), counts Senegal among 7 least developed countries facing new investor-state cases in 2025. It does not name the investor or the sector. `charts/s7-restrictions.json` says "The investor is not named in an approved source we hold." The link to oil and gas exists only in news reports listed under "Needs an approved source" in `research/policy-brief.md` (N5, and UNCTAD's case page X2, not saved). The brief's own news-based line ("at the moment oil and gas investment is Senegal's biggest FDI story") is the likely way this got into the draft, even though the draft kept the investor's name off.
+- *How we caught it:* Asked of each sentence in the 7.7 paragraph which approved source supports it. Nothing in the charts or approved sources links the case to a sector.
+- *Fix:* The page now says "No approved source we hold names the investor or says what the case is about" and, in "What this means", "Investors will also watch the 2025 arbitration case, though no approved source we hold says which sector it concerns". The extractive-sector point now rests only on the petroleum code, mining stake and phosphate royalties (s7-restrictions) and the 2024 FDI split (s6-flows-by-sector).
+- **Keep for AI-CHECKS.md (yes or no):**
+- **Our take:**
+
+**T3.2-3. Page draft said "no new treaty since 2015" when the chart said "no new BIT"** (2026-11-09)
+
+- *Section:* 7
+- *What the AI said or produced:* The attempt 1 draft (7.5, "What this means for investors") said "The network is also old: no new treaty has been signed since 2015 (s7-bits-table)."
+- *What was actually true:* `charts/s7-bits-table.json` says Senegal "has not signed a new BIT since 2015". Other investment treaties came later: the ECOWAS Common Investment Code (signed 22 December 2019) and the AfCFTA Investment Protocol (signed 19 February 2023), both in `charts/s7-investment-provisions.json`, which the same section places a few lines further down.
+- *How we caught it:* Compared the sentence with the takeaway of the chart it cites, then with the other treaty table in the same section.
+- *Fix:* Now "Senegal has signed no new BIT since 2015", here and in the timeline paragraph.
+- **Keep for AI-CHECKS.md (yes or no):**
+- **Our take:**
+
+**T3.2-4. Small wording slips in the page draft that said more than the charts** (2026-11-09)
+
+- *Section:* 7
+- *What the AI said or produced:* In the attempt 1 draft of `content/s7.md`: (a) "the BCEAO saw groundnut sales shift toward crude oil" (7.7). (b) "The exception is Viet Nam" for preferences (7.2). (c) Imports face tariffs "not higher than in its neighbours" (7.1). (d) "The three formed the Alliance of Sahel States" (7.3). (e) "now that oil exports have begun", with no citation (7.3).
+- *What was actually true:* (a) `s7-restrictions` says "crude groundnut oil". A reader would take "crude oil" as petroleum. (b) `s7-market-access` shows India's farm imports from Senegal still pay 0.7% after preferences, so Viet Nam (no preference, 5.0%) is the main exception, not the only one. (c) `s7-bloc-members` puts Cabo Verde at 11.9%, below Senegal's 12.0%. (d) The chart only marks the three as AES members. The founding claim appears only in the brief's glossary, with no source. (e) `CLAUDE.md` requires an approved source for any oil start-up fact. `s9-export-mix` supports it (crude oil and gas were 13.6% of exports in 2024).
+- *How we caught it:* Line-by-line read against the chart rows, plus the `CLAUDE.md` rule on oil facts.
+- *Fix:* (a) "crude groundnut oil". (b) "The main exception is Viet Nam". (c) Names Cabo Verde at 11.9%. (d) "are members of". (e) "now that Senegal exports oil (s9-export-mix)".
+- **Keep for AI-CHECKS.md (yes or no):**
+- **Our take:**
+
+### `reviews/ai-checks/T3.3.md`
+
+**T3.3-1. Two section 3 charts round the same 2024 crude share two ways (13.4% and 13.5%), and section 9 cites one of them** (2026-11-09)
+
+- *Section:* 3, and the cross-reference in 9 (`content/s9.md`, "Crude alone was 13.5% in 2024 on BACI")
+- *What the AI said or produced:* `charts/s3-top-exports.json` says HS 2709 "was second at 13.4%" of 2024 exports (its data value is 13.45), and `content/s3.md` section 3.3 prints 13.4%. `charts/s3-fuel-export-share.json` gives 13.5% for the same share (data value 13.454). Section 9 (the s9-export-mix note and `content/s9.md`) says 13.5%, citing s3-fuel-export-share.
+- *What was actually true:* Both figures come from the same BACI 2024 numbers (crude 0.9186 billion US dollars of 6.83 billion, 13.45%). The gap is rounding only: one script formats a value already cut to two decimals (13.45 to 13.4), the other formats the fuller value (13.454 to 13.5). Neither is wrong, but a reader moving between the section 3 and section 9 pages sees two figures for one share.
+- *How we caught it:* While writing `content/s9.md`, matching the "crude alone" sentence against the product paragraph of `content/s3.md`.
+- *Fix:* Not made here, because section 3's scripts, charts and page belong to other tasks. Suggest the section 3 scripts round from the unrounded share in both charts (or print 13.5% in both), then re-run `analysis/s3` and update `content/s3.md`. Section 9 keeps 13.5%, which is what its own build computes and what s3-fuel-export-share shows.
+- *Status on Nov 9 (orchestrator):* Queued for T3.4, which writes the section 3 page.
+- **Keep for AI-CHECKS.md (yes or no):**
+- **Our take:**
 
 ### `reviews/ai-checks/G2-REVIEW.md`
 
@@ -514,6 +635,16 @@ Copied word for word from `reviews/ai-checks/`. Each one is a time an AI output 
 - *What was actually true:* Four of the 13 (s7-bloc-members, s7-integration-stages, s7-restrictions, s7-sez-regime) hold the id only in their `pending_clearance` field, which is meant to hold ids and is not shown as text. Only one s7 chart (s7-agreements) cites an id in its note. Across all sections, 34 chart files show internal ids to readers: 33 in notes and 3 section 5 charts in the takeaway line (gravity 6, section 1: 4, 2: 2, 3: 3, 4: 8, 5: 8, 7: 1, 9: 2). Checked with `scripts/find_internal_ids.py`, which skips `pending_clearance`.
 - *How we caught it:* Before writing the count into the Gate 2 decision (D11), the orchestrator re-counted with a script that reads only the text fields readers see, across every section.
 - *Fix:* Gate 2 decision D11 now gives the right scope and points to the script. The writers' instruction (use plain words in page text, leave chart notes for Gate 2) did not depend on the count, so the running agents were not interrupted.
+- **Keep for AI-CHECKS.md (yes or no):**
+- **Our take:**
+
+**G2-REVIEW-2. The orchestrator sent two instructions to running agents that the prompt log did not record** (2026-11-09)
+
+- *Section:* process (`prompt-log/PROMPTS.md`, which is submitted with the site)
+- *What the AI said or produced:* During the 12:24 restart of round 4, the orchestrator found a wrong citation on the section 1 page and an uncited list on the section 7 page while T3.1 and T3.2 were still running. It sent each agent a correction with the SendMessage tool (about 12:34 and 12:36), assuming the hook logs every prompt sent to a subagent, as CLAUDE.md says.
+- *What was actually true:* The hook in `.claude/settings.json` fires only on the Task and Agent tools, and `.claude/hooks/log_prompt.py` reads only a `prompt` field, so neither message reached the log. Both changed what the agents wrote (T3.1 fixed the citation from the message). The prompt log would have been missing two instructions that shaped the site.
+- *How we caught it:* Before writing the run log, the orchestrator checked that every prompt of the round was in `prompt-log/PROMPTS.md`. The three Agent prompts were there, the two messages were not.
+- *Fix:* Both messages were appended to `prompt-log/PROMPTS.md` word for word with `scripts/log_sent_message.py`, which uses the hook's own format and lock and marks each entry "sent with SendMessage, added by hand". Extending the hook to SendMessage is Cayden's call, listed in `queue/NEEDS-YOU.md`.
 - **Keep for AI-CHECKS.md (yes or no):**
 - **Our take:**
 

@@ -39,6 +39,12 @@ def main() -> None:
     wb_years = sorted(wb_debt)
     sen_debt = {y: float(debt.loc[c.FOCUS, y]) for y in YEARS}
     rev23, rev24 = tl.loc["debt_revision_2023"], tl.loc["debt_revision_2024"]
+    # IMF press release 25/282 keeps two events apart: the Court of Auditors' report (February 2025) and the later
+    # reconciliation by an outside audit firm that led the authorities to revise end-2023 central government debt. Both
+    # figures come from the checked quote, the months from the rows' date columns, so nothing here is typed.
+    rev_before, rev_after = c.timeline_revision("debt_revision_2023")
+    audit_report_month = c.timeline_month("audit_2025")
+    revision_month = c.timeline_month("debt_revision_2023")
     series = [{"name": names[c.FOCUS] + " (IMF WEO, general government)", "iso3": c.FOCUS, "x": YEARS, "y": series_for(debt, c.FOCUS, YEARS)}]
     series.append({"name": "Senegal (World Bank MPO April 2026, with forecast)", "iso3": c.FOCUS, "x": wb_years,
                    "y": [wb_debt[y] for y in wb_years], "dash": "dot", "forecast": True})
@@ -50,14 +56,17 @@ def main() -> None:
             f"April 2026 Macro Poverty Outlook debt series for Senegal ({', '.join(f'{y} {wb_flag[y]}' for y in wb_years)}). The sources cover "
             f"different perimeters: the IMF WEO gives {f(sen_debt[c.PRE_OIL_YEAR])}% for {c.PRE_OIL_YEAR}, {f(sen_debt[c.OIL_YEAR])}% for "
             f"{c.OIL_YEAR} and {f(sen_debt[L])}% for {L}, the World Bank {f(wb_debt[2023])}%, {f(wb_debt[2024])}% and {f(wb_debt[2025])}%, "
-            f"and the IMF's August 2025 statement puts central government debt at {rev23['value']}% at end-2023 (revised from 74.4%) and "
-            f"{rev24['value']}% at end-2024 after an audit (quote: '{rev23['quote']}'). Whichever perimeter is used, the ratio rose by about "
+            f"and the IMF's {revision_month} statement puts central government debt at {rev_after}% at end-2023 (revised from {rev_before}% "
+            f"after a reconciliation by an outside audit firm, which followed the Court of Auditors' report of {audit_report_month}) and "
+            f"{rev24['value']}% at end-2024 (quote: '{rev23['quote']}'). Whichever perimeter is used, the ratio rose by about "
             f"{f(sen_debt[L] - sen_debt[2019], 0)} points of GDP between 2019 and {L} on the IMF series. Senegal's {L} ratio ranks "
             f"{c.rank_text(rk_d)} (1 = lowest debt), against {c.rank_text(rk_d_pre)} in {c.PRE_OIL_YEAR}. All ratios are the IMF's or the "
             f"World Bank's own, on their GDP basis, because no approved file gives the debt stock in a currency to put over WDI GDP (G1.3 footnote).")
     take = (f"Oil arrived into a debt crisis. Government debt was {f(sen_debt[L], 0)}% of GDP in {L} on the IMF's series, up from "
-            f"{f(sen_debt[2019], 0)}% in 2019, and ranks {c.rank_text(rk_d)} (1 = lowest). The 2025 audit raised the end-2023 central "
-            f"government figure from 74.4% to {rev23['value']}% of GDP, so the first oil money met a government that had already borrowed against it.")
+            f"{f(sen_debt[2019], 0)}% in 2019, and ranks {c.rank_text(rk_d)} (1 = lowest). After the Court of Auditors' report of "
+            f"{audit_report_month}, a reconciliation by an outside audit firm led the authorities to revise the end-2023 central government "
+            f"figure from {rev_before}% to {rev_after}% of GDP (IMF press release, {revision_month}), so the first oil money met a government "
+            f"that had already borrowed against it.")
     c.write_chart({
         "id": "s9-debt",
         "title": f"Oil arrived into a debt crisis: general government gross debt, {YEARS[0]}-{L}, with the World Bank's line to {wb_years[-1]}",
@@ -70,7 +79,7 @@ def main() -> None:
         "rank": c.rank_block(rk_d, L, "General government gross debt, % of GDP, IMF WEO (1 = lowest)"),
         "data": {"series": series},
         "sources": [c.src_imf("GGXWDG_NGDP", "general government gross debt, % of GDP, all economies"), c.src_mpo(),
-                    c.src_press("pr25282_2025-08-26_staff-visit-senegal.html", "IMF Press Release 25/282 (26 Aug 2025): debt revision after the audit"),
+                    c.src_press("pr25282_2025-08-26_staff-visit-senegal.html", "IMF Press Release 25/282 (26 Aug 2025): central government debt revised after an outside audit firm's reconciliation"),
                     c.src_regions()],
         "note": note, "takeaway": take, "rubric_rows": ["9.1", "9.2"], "script": SCRIPT,
     })

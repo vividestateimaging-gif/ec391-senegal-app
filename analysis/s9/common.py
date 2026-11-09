@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 import math
 import pathlib
+import re
 
 import numpy as np
 import pandas as pd
@@ -173,6 +174,50 @@ def mpo_values(variable: str, edition: str = "2026-04") -> tuple[dict[int, float
 
 def ansd() -> pd.DataFrame:
     return load("ansd_bmsce_monthly.csv")
+
+
+# ----------------------------------------------------------------------------
+# Verified timeline facts (data/clean/s9_case_timeline.csv, quotes checked by timeline_facts.py)
+# ----------------------------------------------------------------------------
+
+
+def timeline_rows() -> pd.DataFrame:
+    """The timeline clean file as strings, indexed by event_id. Every row's quote was found in its raw file."""
+    return load("s9_case_timeline.csv", dtype=str).set_index("event_id")
+
+
+def timeline_field(event_id: str, field: str) -> str:
+    """One field of one verified timeline row. A missing row or an empty field stops the build, so nothing is typed
+    as a fallback."""
+    tl = timeline_rows()
+    if event_id not in tl.index:
+        raise KeyError(f"s9_case_timeline.csv has no event {event_id!r}")
+    v = tl.loc[event_id, field]
+    if v is None or (isinstance(v, float) and math.isnan(v)) or not str(v).strip():
+        raise ValueError(f"s9_case_timeline.csv event {event_id!r} has an empty {field!r}")
+    return str(v).strip()
+
+
+def timeline_month(event_id: str) -> str:
+    """The event's date column as 'February 2025'. The column must hold at least a year and a month."""
+    d = timeline_field(event_id, "date")
+    if not re.fullmatch(r"\d{4}-\d{2}(-\d{2})?", d):
+        raise ValueError(f"event {event_id!r} date {d!r} has no month")
+    return month_label(d[:7])
+
+
+def timeline_revision(event_id: str) -> tuple[str, str]:
+    """'from X percent to Y percent' in the event's checked quote, as the strings X and Y. Y must equal the row's
+    value column. Used for debt_revision_2023 (IMF press release 25/282: an outside audit firm's reconciliation led
+    the authorities to revise end-2023 central government debt), so neither figure is typed in any script."""
+    q = timeline_field(event_id, "quote")
+    m = re.search(r"from (\d+(?:\.\d+)?) percent to (\d+(?:\.\d+)?) percent", q)
+    if not m:
+        raise ValueError(f"event {event_id!r} quote has no 'from X percent to Y percent': {q!r}")
+    before, after = m.group(1), m.group(2)
+    if float(after) != float(timeline_field(event_id, "value")):
+        raise ValueError(f"event {event_id!r}: the quote's revised figure {after} differs from the value column")
+    return before, after
 
 
 # ----------------------------------------------------------------------------

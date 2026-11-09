@@ -2429,3 +2429,299 @@ Set `Status: done` in the progress file. Return your final report as your last m
 ```text
 Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
 ```
+
+### 2026-11-09 12:29 | Claude (directed by Cayden Khullar) -> subagent `research-writer` (opus) | T3.1 resume: profile and governance pages | session a790e185-c1a1-40ea-8fd0-fd2a4f819209
+
+```text
+Queue task T3.1: Profile and governance pages (sections 1 and 2) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator restarted you on 2026-11-09 at about 12:30. This is attempt 2 of 2, a RESUME pass. Attempt 1 started at 06:58 and was cut off by the session limit at 07:17.
+
+Keep a progress file at `reviews/wave3/T3.1.md`. If it already exists, resume from it. It does exist: read it first and continue from where it stops. Do not start over and do not rewrite pages that already pass.
+
+## Where attempt 1 stopped (checked by the orchestrator at 12:25)
+- `reviews/wave3/T3.1.md`: steps 1 to 6 ticked. Step 7 (candidate AI-CHECKS) and step 8 (final report, Status: done) are not ticked. Status still says "in progress".
+- `content/s1.md` (written about 07:15) and `content/s2.md` (about 07:13): `python3 scripts/check_content.py s1 s2` gives "no errors, 0 warnings" for both, today.
+- `reviews/ai-checks/T3.1.md` exists (written 07:16) with 5 candidates: the G1.10 self-contradiction, the hidden WGI tie at 6 of 48, the "every measure" B-READY draft slip, the profile brief's claim C39 words, and the two debt figures credited to "the audit". It looks complete, but you wrote it seconds before the cut-off, so confirm it is whole.
+- The orchestrator committed all of this as checkpoint 04d6402, so `git diff` shows anything changed since.
+
+## What is left
+1. Read both pages once, end to end, to confirm neither was cut off or left half-edited (the session ended a few minutes after you wrote them). Re-run `python3 scripts/check_content.py s1 s2`.
+2. Confirm `reviews/ai-checks/T3.1.md` is whole, then tick step 7.
+3. Write the final report into the progress file, set `Status: done`, tick step 8, and return the report as your last message (see Finish below).
+Fix only real errors you find. Log any fix in the progress file.
+
+## New since attempt 1 (for your information, no action needed on your pages)
+- Your 5th candidate (two debt figures credited to "the audit") is confirmed by the IMF press release 25/282 raw file: the Court of Auditors' report was published on 12 February 2025, and separately "Forvis Mazars, an international audit firm, conducted a comprehensive reconciliation exercise that led the authorities to revise the stock of central government debt from 74.4 percent to 111.0 percent of GDP at end-2023." T3.3 (the section 9 owner, running alongside you) is fixing the section 9 wording this round. Your s1 sentence ("the Court of Auditors' audit ... put end-2023 debt at 99.7% ... later revisions put the debt higher still (s9-debt)") stays right after that fix. Don't edit it for this.
+- The orchestrator's own candidate in `reviews/ai-checks/G2-REVIEW.md`: round 4's prompt said 13 chart files in sections 1, 2, 7 and 9 cite internal ids in their notes. The true count over every section is 34 files (`scripts/find_internal_ids.py`). Your instruction (plain words in page text, chart notes left for Gate 2) did not depend on the count.
+
+## Your task (copied from WORKFLOW.md section 3, Wave 3)
+
+| T3.1 | Profile and governance pages | `research-writer` (Opus) | Gate 2 | `content/s1.md`, `content/s2.md` |
+
+"Writers place charts with `[[chart:<id>]]`, cite every claim (source or chart id), and use plain English with no em dashes or semicolons."
+
+Queue done_when: "content/s1.md and content/s2.md written, every claim cited".
+
+WORKFLOW.md lists Gate 2 (Fri Nov 13) as this task's dependency, but the queue runs Wave 3 now because the gates don't block. Cayden reviews the Wave 2 takeaways at Gate 2, so a few calls on your pages are still open (below). Write those sentences so they are easy to swap afterwards.
+
+## Your rows of RUBRIC-CHECKLIST.md
+| 1.1 | Geography, population, official language(s), political system, capital |
+| 1.2 | Historical trajectory: development phases, structural breaks |
+| 1.3 | HDI, life expectancy, literacy, access to education vs regional average |
+| 2.1 | GDP (current USD and PPP), GDP per capita, real growth: 20-year series |
+| 2.2 | Population below $2.15/day, Gini |
+| 2.3 | B-READY / Doing Business rank and score vs region |
+| 2.4 | WGI six dimensions, radar or table |
+| 2.5 | Corruption Perceptions Index rank and trend |
+| 2.6 | Logistics Performance Index |
+| 2.7 | Global AND regional rank on each index, plus what it implies for trade and investment |
+
+The "Where" column of each row in `RUBRIC-CHECKLIST.md` names the charts that answer it. Section 1 counts toward her 20% "appropriateness of case study and country generalities" criterion. Section 2's ranks are her guiding principle G2 ("Rankings, e.g. 'ranks 4th in its region on Rule of Law (WGI)'"). CLAUDE.md rule 5: answer her questions, not just show data. So open each row with the answer, then the evidence and ranks.
+
+## DECISIONS.md items that apply
+- G1.10: "Election details left off (vote shares, seats, party names exist only in news)." What agents do: "Profile says who is president (World Bank source) and nothing more."
+- G1.6: "Poverty: show both lines, $3.00 (current World Bank) as main and $2.15 (her guideline, from the April 2025 WDI archive), clearly labeled, never in one chart. Pending Ramondo on which she prefers." What agents do: "Caveat the 2011 to 2018 survey change (ESPS-II to EHCVM)." `s2-poverty-215` and `s2-poverty-300` carry `pending_clearance` G1.6, so the text says the line choice is still pending (CLAUDE.md: a "(pending clearance)" note in text).
+- G1.7: "Business climate: B-READY 2025 is the main measure, with Doing Business 2020 (rank 123 of 190) as old context plus the note that the World Bank discontinued it in 2021 after data irregularities." What agents do: "B-READY has no overall rank, so show pillar scores vs peers."
+- G1.3: "GDP basis = World Bank WDI for every '% of GDP'."
+- G1.11: class dates are accepted as inferred. This only matters if you mention a lecture date.
+- Also settled in Wave 1: "WGI ranks are computed from the estimate (the percentile was retired). Every rank says 'of N' and uses 1 as best." "Senegal's latest LPI is 2018 (rank 141 of 160). It is not in LPI 2023."
+- CLAUDE.md country facts: rankings use Sub-Saharan Africa (World Bank grouping), and WAEMU or ECOWAS where it helps. Peers are Côte d'Ivoire, Ghana and Mali plus the Sub-Saharan aggregate. The CFA franc is pegged to the euro. "Any date or fact about oil and gas start-up, bloc membership changes, or agreements must be verified from an approved source before use."
+
+## Wave 1 and Wave 2 reports to read (attempt 1 read these, see step 3 of your progress file. Re-open only what you need.)
+- `research/profile-brief.md` (T1.6): "How to use this brief", sections 1 to 8, "9. Cautions and source conflicts" and "11. Sources". Profile facts come only from its approved citations. Section 10 ("Needs an approved source") stays off the site. `reviews/wave1/T1.6.md`: "Gaps and limits", "Anything not on the approved list" and "Notes for other tasks". Its candidates in `reviews/ai-checks/T1.6.md` show two drafting slips to avoid.
+- `reviews/wave1/T1.1.md` (macro and governance data): "In short", "Changes in the sources the plan did not expect" and "Flags for the Wave 2 analysts".
+- `reviews/wave1/T1.9.md`: "The mapping" rows for sections 1 and 2, which the app's From-class box shows.
+- `reviews/wave2/T2.1.md` and `reviews/wave2/T2.2.md`: the final report at the bottom of each. `reviews/ai-checks/T2.1.md` and `reviews/ai-checks/T2.2.md` list what earlier drafts got wrong. Don't bring those errors back.
+- Your main inputs: `analysis/s1/takeaways.md` and `analysis/s2/takeaways.md`, and the chart files `charts/s1-*.json` (11) and `charts/s2-*.json` (21).
+
+## Task notes from the queue (verbatim)
+"Resume from progress file reviews/wave3/T3.1.md (attempt 1 cut off by the session limit at 07:17, after both pages passed the checker and the 5 AI-CHECK candidates were written, before steps 7 and 8 were ticked and the final report). From T2.10 (reviews/wave2-report.md): Gate 2 items still open on these pages, so write them so they are easy to change: how strictly to read G1.10 in the s1 facts table ('elected in 2024' and how presidents are elected), which 'top quarter' counting rule s2 uses, and whether internal ids in chart notes (G1.2, T1.3) become plain words on the page. The two poverty charts carry pending_clearance G1.6, so the page shows both lines as DECISIONS.md says."
+
+## Things to watch (from attempt 1's prompt, still in force)
+1. G1.10: describe the political system and name the president, but leave out how and when presidents are elected. Keep the fuller wording in the progress file as a ready alternative. You can't edit `s1-facts-table`.
+2. "Top quarter": lead with the ranks themselves ("of N", direction stated). If you keep the summary, say the counting rule in plain words in the same place. Don't compute the other count yourself.
+3. Internal ids: plain words in page text. Keep the "(pending clearance)" marker that CLAUDE.md requires. Leave chart notes alone (Gate 2 call).
+4. Ranks: every index gets its global and Sub-Saharan rank "of N" with direction, plus one line on what it means for trade and investment (row 2.7).
+5. Sources that disagree: use the takeaways' choice and name the source.
+6. Numbers: every number comes from a chart file or a takeaway, in the form written there. Never compute, re-round or type one.
+
+## How the site shows your page
+- The app loads `content/<name>.md` and renders it as GitHub-flavored Markdown. Tables work. Raw HTML is not rendered. Headings shift down one level, and the page header already shows the title and a lead from `app/src/lib/pages.ts`.
+- A line holding only `[[chart:<id>]]` places that chart there. Any chart of the section you don't place is shown after your text. Every s1 chart once in `content/s1.md`, every s2 chart once in `content/s2.md`.
+- The From-class box comes from `config/class_links.json`. Mention a lecture in the text only where that file lists it.
+- Cite with the chart id in parentheses after the claim, or with a named approved source and its URL for a fact that no chart carries.
+
+## Check your pages
+Run `python3 scripts/check_content.py s1 s2`. It must show no errors. Read every warning, fix the real ones, and list each warning you leave in the progress file with the reason. The checker only tests that a number appears somewhere, so your own line-by-line read is what catches wrong words.
+
+## Unattended session
+Nobody can answer a permission prompt during this run, so any Bash command outside the allowlist is denied automatically. Earlier rounds lost time to denials of some `&&` chains and pipes, shell `for` loops and `$variables`, `echo`, `xargs`, `du`, writes to /tmp, grep with escape codes, inline Python with `#` comment lines inside a quoted argument, and the absolute path to the venv Python. So run one simple command per Bash call from the project folder (no `cd`). Run Python as `python3 <relative path>` or `.venv/bin/python <relative path>`. Allowed commands include ls, cat, head, tail, wc, grep, find, sort, uniq, cut, sed, awk, mkdir, cp, mv, date, shasum, git status, git diff, python3 and .venv/bin/python. Use the Read, Write and Edit tools for files. WebFetch only to check a citation on an approved site (`SOURCES.md`).
+
+## Running alongside you
+Two other resume passes start at the same time: T3.2 (research-writer, `content/s7.md`) and T3.3 (case-study-lead, `content/s9.md`, which re-runs `analysis/s9/` and will change the s9-debt wording). The orchestrator is working on `reviews/gate2-review.md`, `scripts/build_gate2_review.py` and `queue/`. Write only `content/s1.md`, `content/s2.md`, `reviews/wave3/T3.1.md` and `reviews/ai-checks/T3.1.md`. Don't edit chart files, takeaways, `analysis/`, `data/`, `config/`, `scripts/`, other `content/` files, `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `SOURCES.md`, `queue/` or another agent's files. Don't commit. If you find a wrong number or claim in a chart or takeaway, don't fix it there: write it up as an AI-CHECK candidate and list it in your report as a fix for the section-analyst.
+
+## Finish
+Set `Status: done` in the progress file. Return your final report as your last message: files written, each rubric row with the chart ids that answer it, the checker's final output (errors and the warnings you left), claims you couldn't source, number requests for the section-analyst, every sentence that depends on an open Gate 2 item with its alternative wording (a pointer to the progress file section is enough), candidate AI-CHECKS, and anything only Cayden can do. If you run short of time, leave the progress file exact enough that a person could finish from it.
+```
+
+### 2026-11-09 12:30 | Claude (directed by Cayden Khullar) -> subagent `research-writer` (opus) | T3.2 resume: trade policy page | session a790e185-c1a1-40ea-8fd0-fd2a4f819209
+
+```text
+Queue task T3.2: Trade policy page (section 7) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator restarted you on 2026-11-09 at about 12:30. This is attempt 2 of 2, a RESUME pass. Attempt 1 started at 06:58 and was cut off by the session limit at 07:17.
+
+Keep a progress file at `reviews/wave3/T3.2.md`. If it already exists, resume from it. It does exist: read it first and continue from where it stops. Do not start over.
+
+## Where attempt 1 stopped (checked by the orchestrator at 12:25)
+- `reviews/wave3/T3.2.md`: steps 1 and 2 ticked, with the step 1 notes. Steps 3 to 6 are not ticked. The "Pending clearance sentences" table is empty ("filled in with the exact page wording at step 3"). Status says "in progress".
+- BUT `content/s7.md` exists: 166 lines, written at 07:16, one minute before the cut-off, and never logged in the progress file. It has the `#` title, an intro, all seven `##` rows (7.1 to 7.7), "A note on the data", and all 17 s7 charts placed once each, matching the placement plan in your step 1 notes. Treat it as your step 3 draft. Because it was written just before the cut-off, read it end to end first and confirm nothing is cut off or half-edited.
+- `python3 scripts/check_content.py s7` today: "no errors, 1 warnings", namely `line 129: paragraph cites nothing: - 1970s: Senegal was among the early African countries with export zon...`. Cite it (chart id, or a named approved source with URL and the page or paragraph you checked) or cut it. If its only source is in a brief's "Needs an approved source" list, cut it.
+- The page has 8 "(pending clearance)" markers. The takeaways' "Pending clearance (G1.9)" list in `analysis/s7/takeaways.md` has 11 items. One marker may cover two facts in one sentence, but every one of the 11 facts must be either marked on the page or deliberately left off, and each needs its row in your progress-file table (chart, page wording, fallback wording, wording if cleared, wording if rejected).
+- No `reviews/ai-checks/T3.2.md` yet.
+- The orchestrator committed the draft as checkpoint 04d6402, so `git diff content/s7.md` shows anything you change.
+
+## What is left (your plan steps 3 to 6)
+3. Confirm the draft is whole and log it as step 3 in the progress file.
+4. Run `python3 scripts/check_content.py s7`. Fix the line 129 warning and any real error. List warnings you leave, with reasons.
+5. Self-review, line by line against the chart files and takeaways: numbers in source form, no em dashes or semicolons, no internal ids in prose, no Woodside name, NTM year (2012) stated, tariff rank explained (1 = lowest applied average, ties share the best rank, the EU counts once), BIT count right (29 signed, 21 in force, 15 treaties with investment provisions). Fill the pending-clearance table with the exact page wording.
+6. Write AI-CHECK candidates (if any) to `reviews/ai-checks/T3.2.md`, set `Status: done`, and return the final report.
+
+## New since attempt 1
+- The orchestrator's candidate in `reviews/ai-checks/G2-REVIEW.md`: attempt 1's prompt said "Five s7 charts cite internal ids such as G1.9 or T1.5 in their notes". Wrong: only `s7-agreements` cites an id in its note. The other four (s7-bloc-members, s7-integration-stages, s7-restrictions, s7-sez-regime) hold G1.9 only in their `pending_clearance` field, which readers don't see. The instruction is unchanged: plain words in page text, keep the "(pending clearance)" marker, leave chart notes alone.
+
+## Your task (copied from WORKFLOW.md section 3, Wave 3)
+
+| T3.2 | Trade policy page | `research-writer` (Opus) | Gate 2 | `content/s7.md` |
+
+"Writers place charts with `[[chart:<id>]]`, cite every claim (source or chart id), and use plain English with no em dashes or semicolons."
+
+Queue done_when: "content/s7.md written, every claim cited".
+
+WORKFLOW.md lists Gate 2 (Fri Nov 13) as this task's dependency, but the queue runs Wave 3 now because the gates don't block. Section 7 has no open Gate 2 call of its own, but 11 of its facts wait on Ramondo (G1.9, below), so write those sentences so they are easy to switch.
+
+## Your rows of RUBRIC-CHECKLIST.md
+| 7.1 | WTO membership, average MFN applied tariff, peak tariffs |
+| 7.2 | PTAs: partner, year in force, scope (goods / services / investment) |
+| 7.3 | Regional bloc and stage of integration (FTA, CU, common market) |
+| 7.4 | Non-tariff measures (TRAINS): SPS, TBT, licensing |
+| 7.5 | BITs in force: how many, which partners |
+| 7.6 | SEZs / export processing zones and their role in FDI |
+| 7.7 | Recent restrictions or controversies |
+
+The "Where" column of each row in `RUBRIC-CHECKLIST.md` names the charts that answer it. Section 7 is part of her 35% "depth of trade and FDI analysis" criterion. Her guiding principles G2 (rankings "of N") and G3 (only approved or pre-cleared sources) apply. CLAUDE.md rule 5: answer her questions, not just show data. So open each row with the answer, then the evidence.
+
+## DECISIONS.md items that apply
+- G1.9: "Official texts (ECOWAS, African Union and AfCFTA Secretariat, USTR and the Federal Register, Senegal's Journal officiel via FAOLEX) for dates and legal status only, pending Ramondo." What agents do: "Until cleared, every fact from these carries `pending_clearance` in its note and has an approved fallback where one exists (BCEAO for the ECOWAS exits, the WTO preference database for AGOA)." The fallbacks in `SOURCES.md` ("Needs clearance"): ECOWAS, the BCEAO chronology for the 29 Jan 2025 exit, with the suspensions left out. AfCFTA, the WTO RTA database (in force 30 May 2019, Senegal is a party). AGOA, the WTO preference database (Senegal is a beneficiary, no end date). SEZ law terms, the 2017 WTO Trade Policy Review's description. So the approved fallback carries the main statement, and official-text detail with no approved fallback appears only with "(pending clearance)" in the text. G1.9 also dropped the WCO HS table (use WITS section names).
+- Also settled in Wave 1: "Burkina Faso, Mali and Niger left ECOWAS on 29 Jan 2025 (BCEAO) and stay in WAEMU." And: "Investment treaties: saved from the UNCTAD IIA Navigator on Nov 8 (Cayden passed the browser check in his Chrome). 29 BITs, 21 in force, plus 15 treaties with investment provisions, in `data/clean/policy_bits.csv`. The 2017 WTO count (28 signed, 16 in force) is now just history." And: "Every rank says 'of N' and uses 1 as best."
+- CLAUDE.md: "Any date or fact about oil and gas start-up, bloc membership changes, or agreements must be verified from an approved source before use." Senegal is in WAEMU (customs union plus monetary union) and ECOWAS.
+
+## Wave 1 and Wave 2 reports to read (attempt 1 read these, see your step 1 notes. Re-open only what you need.)
+- `research/policy-brief.md` (T1.7): the plain-English brief for 7.1 to 7.7, with sources by paragraph or PDF page, plus "Source notes and discrepancies" and the "Glossary". Many rules are "as of 2017" (the WTO Trade Policy Review), so label them that way. The "Needs an approved source" list stays off the site. Watch list: the WAEMU Treaty date is 10 Jan 1994 in two sources and 11 Jan 1994 in the 2017 review.
+- `research/policy-sources.md`: qualitative findings with links and 8 source discrepancies.
+- `reviews/wave1/T1.7.md`: "Gaps", "Anything not approved" and "Notes for other tasks". Its candidates (`reviews/ai-checks/T1.7.md`) include a near miss where the agent's own background knowledge about the AfCFTA was out of date.
+- `reviews/wave1/T1.5.md` (the policy data): "Gaps and limits" and "Anything not approved".
+- `reviews/wave1/T1.9.md`: the section 7 class links (infant industry, Oct 29. The Juhasz blockade reading, Oct 29. Investment promotion instead of protection, Oct 29. Tariffs are one tool, Sep 3). The trade policy unit (tariffs, the WTO, rules of origin) had not been taught yet, so don't write that a lecture covered it.
+- `reviews/wave2/T2.8.md`: the final report at the bottom. `reviews/ai-checks/T2.8.md` lists what earlier drafts got wrong. Don't bring those errors back.
+- Your main inputs: `analysis/s7/takeaways.md` (ranks list, data-quality notes, "Pending clearance (G1.9)" list, class links) and the chart files `charts/s7-*.json` (17).
+
+## Task notes from the queue (verbatim)
+"Resume from progress file reviews/wave3/T3.2.md (attempt 1 cut off by the session limit at 07:17. The file logs only steps 1 and 2, but content/s7.md, 166 lines with all 17 charts placed, was written at 07:16 and never checked. The checker shows 0 errors and 1 warning, line 129). From T2.10: 11 facts on 5 charts (s7-agreements, s7-bloc-members, s7-integration-stages, s7-restrictions, s7-sez-regime) carry pending_clearance G1.9, each with its approved fallback. Mark them '(pending clearance)' in the text. When Ramondo answers, set G19_STATUS in analysis/s7/common.py and re-run analysis/s7/run_all.py. The Woodside v. Senegal investor name stays off unless Cayden saves UNCTAD's case page (optional, in queue/NEEDS-YOU.md). The NTM inventory is from 2012, so say so."
+
+(You don't run `analysis/s7/run_all.py` or touch `G19_STATUS`. That happens when Ramondo answers.)
+
+## Things to watch (from attempt 1's prompt, still in force)
+1. Pending facts: keep each "(pending clearance)" sentence short and self-contained, and list every one in the progress file with the chart it rests on, its fallback wording, and the wording to use if cleared or rejected. Use the takeaways' list as the checklist, so all 11 are covered.
+2. Tariff rank: say what 1 means, how ties count and what N counts. A low rank here is not a grade by itself, so explain it in plain words.
+3. Investment treaties: 29 signed, 21 in force, plus 15 with investment provisions (UNCTAD IIA Navigator). The 2017 WTO count is history only. The real manifest row for `policy_bits.csv` is the Nov 8 one (the older T1.5 row is marked SUPERSEDED).
+4. Woodside v. Senegal: keep the investor's name off. Mention the case only as the s7 takeaway and charts word it.
+5. NTMs: Senegal's inventory is from 2012. Say so wherever you use it.
+6. Background knowledge about the AfCFTA, AGOA, the EU EPA or ECOWAS may be out of date. Use only the takeaways, charts and briefs, with their sources.
+7. SEZs and FDI (7.6): no approved source measures FDI in Senegal's zones. Say that plainly.
+8. Numbers: every number comes from a chart file or a takeaway, in the form written there. Never compute, re-round or type one. If you need a number that doesn't exist, list it as a request for the section-analyst.
+
+## How the site shows your page
+- The app loads `content/s7.md` and renders it as GitHub-flavored Markdown. Tables work. Raw HTML is not rendered. Headings shift down one level, and the page header already shows the title and a lead from `app/src/lib/pages.ts`.
+- A line holding only `[[chart:<id>]]` places that chart there. Every s7 chart once, next to the text that cites it.
+- The From-class box comes from `config/class_links.json`. Mention a lecture in the text only where that file lists it.
+- Cite with the chart id in parentheses after the claim, or with a named approved source and its URL for a fact that no chart carries.
+
+## Check your page
+Run `python3 scripts/check_content.py s7`. It must show no errors. Read every warning, fix the real ones, and list each warning you leave in the progress file with the reason. The checker only tests that a number appears somewhere, so your own line-by-line read is what catches wrong words.
+
+## Unattended session
+Nobody can answer a permission prompt during this run, so any Bash command outside the allowlist is denied automatically. Earlier rounds lost time to denials of some `&&` chains and pipes, shell `for` loops and `$variables`, `echo`, `xargs`, `du`, writes to /tmp, grep with escape codes, inline Python with `#` comment lines inside a quoted argument, and the absolute path to the venv Python. So run one simple command per Bash call from the project folder (no `cd`). Run Python as `python3 <relative path>` or `.venv/bin/python <relative path>`. Allowed commands include ls, cat, head, tail, wc, grep, find, sort, uniq, cut, sed, awk, mkdir, cp, mv, date, shasum, git status, git diff, python3 and .venv/bin/python. Use the Read, Write and Edit tools for files. WebFetch only to check a citation on an approved site (`SOURCES.md`). WebFetch of WTO PDFs returned binary in attempt 1, so use the saved copies in `data/raw/`.
+
+## Running alongside you
+Two other resume passes start at the same time: T3.1 (research-writer, `content/s1.md` and `content/s2.md`) and T3.3 (case-study-lead, `content/s9.md`, which re-runs `analysis/s9/`). The orchestrator is working on `reviews/gate2-review.md`, `scripts/build_gate2_review.py` and `queue/`. Write only `content/s7.md`, `reviews/wave3/T3.2.md` and `reviews/ai-checks/T3.2.md`. Don't edit chart files, takeaways, `analysis/`, `data/`, `config/`, `scripts/`, other `content/` files, `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `SOURCES.md`, `queue/` or another agent's files. Don't commit. If you find a wrong number or claim in a chart or takeaway, don't fix it there: write it up as an AI-CHECK candidate and list it in your report as a fix for the section-analyst.
+
+## Finish
+Set `Status: done` in the progress file. Return your final report as your last message: files written, each rubric row with the chart ids that answer it, the checker's final output (errors and the warnings you left), every "(pending clearance)" sentence with its switch wording (a pointer to the progress-file table is enough), claims you couldn't source, number requests for the section-analyst, candidate AI-CHECKS, and anything only Cayden can do. If you run short of time, leave the progress file exact enough that a person could finish from it.
+```
+
+### 2026-11-09 12:31 | Claude (directed by Cayden Khullar) -> subagent `case-study-lead` (fable) | T3.3 resume: case study page | session a790e185-c1a1-40ea-8fd0-fd2a4f819209
+
+```text
+Queue task T3.3: Case study page (section 9) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator restarted you on 2026-11-09 at about 12:30. This is attempt 2 of 2, a RESUME pass. Attempt 1 started at 06:58, set `Status: done` at about 07:15, and then the orchestrator itself was cut off by the session limit at 07:17 before it could check your work.
+
+Keep a progress file at `reviews/wave3/T3.3.md`. If it already exists, resume from it. It does exist and says done: read it first. Do not start over. This pass has two jobs: verify attempt 1's output, and make one wording fix found since.
+
+## Where attempt 1 stopped (checked by the orchestrator at 12:25)
+- `reviews/wave3/T3.3.md`: all 9 steps ticked, final report written, Gate 2 sentences (a) to (e) listed.
+- `content/s9.md`: `python3 scripts/check_content.py s9` gives "no errors, 0 warnings" today.
+- `analysis/s9/write_text.py` reads the six facts from `data/clean/s9_case_timeline.csv`. The orchestrator committed everything as checkpoint 04d6402 and confirmed that, against the previous commit 3a53f7d, the only changed build file is `analysis/s9/write_text.py`: no chart, takeaway, clean file or manifest moved, as you reported.
+- `reviews/ai-checks/T3.3.md`: one candidate (13.4% vs 13.5% in section 3) and two notes. The section 3 item is routed to T3.4.
+
+## Job 1: verify (short)
+Re-run `python3 scripts/check_content.py s9` and `python3 scripts/validate_charts.py`, and `shasum` the files in your baseline list to confirm they still match it before you start job 2. Read `content/s9.md` once against `analysis/s9/takeaways.md` for anything the session cut-off could have left half-done. Log the result as a new step in the progress file (don't erase attempt 1's log, add to it).
+
+## Job 2: the "2025 audit" wording (new, from T3.1's candidate 5 in `reviews/ai-checks/T3.1.md`)
+Section 9 says "the 2025 audit put [debt] at 111.0% of GDP at end-2023 instead of 74.4%" and "The 2025 audit raised the end-2023 central government figure from 74.4% to 111.0% of GDP". Section 1 says, citing `s1-timeline-events` (World Bank sources), that the Court of Auditors' audit published on 12 February 2025 "put end-2023 debt at 99.7% of GDP", and that "later revisions put the debt higher still (s9-debt)". A reader of both pages sees two numbers for "the audit".
+What the source says. The orchestrator read the raw file `data/raw/imf/press/pr25282_2025-08-26_staff-visit-senegal.html` (IMF Press Release 25/282, 26 Aug 2025). Its "Visit purpose and scope" says the staff visit was "to discuss corrective measures following the Court of Auditors' report published on February 12, 2025". Its "Key findings" say: "Forvis Mazars, an international audit firm, conducted a comprehensive reconciliation exercise that led the authorities to revise the stock of central government debt from 74.4 percent to 111.0 percent of GDP at end-2023. At end-2024, the revised debt statistics show central government debt reached 118.8 percent of GDP. The Court of Auditors' report confirmed significant data misreporting for the 2019-2023 period." Your timeline already keeps the two events apart (`audit_2025`, 2025-02-12, and `debt_revision_2023`, 2025-08).
+The fix. Make every section 9 text that gives 111.0% say what the IMF says: the authorities revised the figure after a reconciliation by an outside audit firm, which followed the Court of Auditors' February 2025 report (IMF press release 25/282). Plain words are enough. You don't need to name the firm. Mentioning the Court of Auditors' 99.7% is optional, and if you do, cite `s1-timeline-events`. The places the orchestrator found (check for others with a search for "audit" in `analysis/s9/`, `charts/s9-*.json` and `content/s9.md`):
+- `analysis/s9/write_text.py`, the 9.1 framing ("whose debt the 2025 audit put at ..."), which writes `analysis/s9/takeaways.md` line 11, and the "Source choices and disagreements" debt line ("The IMF press release's audited central government figures ..."), takeaways.md line 74.
+- `analysis/s9/external_fiscal.py`, the s9-debt note ("... at end-2024 after an audit ...") and takeaway ("The 2025 audit raised the end-2023 central government figure from 74.4% to ..."). Both also TYPE "74.4%" in an f-string. Read it from the `debt_revision_2023` row of `data/clean/s9_case_timeline.csv` instead, the same way your `tl_revision` helper in `write_text.py` does (a shared helper in `analysis/s9/common.py` is fine), so no typed number is left.
+- `content/s9.md` lines 13 and 71 (and any other place). Update the page after the build, so its wording follows the new takeaways.
+Change words only. Every number must stay the same. Then run `.venv/bin/python analysis/s9/run_all.py`, `.venv/bin/python analysis/s9/check_numbers.py` and `.venv/bin/python analysis/s9/verify_rerun.py`, re-hash your baseline list, and record in the progress file exactly which files changed and why (expected: `charts/s9-debt.json`, `analysis/s9/takeaways.md`, and nothing in `data/`). If `check_numbers.py` checks the old wording, update the check, not the numbers. Then `python3 scripts/check_content.py s9` and `python3 scripts/validate_charts.py` (142/142). Add an entry about this to `reviews/ai-checks/T3.3.md` only if you find something beyond T3.1's candidate (don't duplicate it).
+
+## Your task (copied from WORKFLOW.md section 3, Wave 3)
+
+| T3.3 | Case study page | `case-study-lead` (Fable) | Gate 2 | `content/s9.md` |
+
+"Writers place charts with `[[chart:<id>]]`, cite every claim (source or chart id), and use plain English with no em dashes or semicolons."
+
+Queue done_when: "content/s9.md written, every claim cited".
+
+WORKFLOW.md lists Gate 2 (Fri Nov 13) as this task's dependency, but the queue runs Wave 3 now because the gates don't block. Several Gate 2 calls on section 9 are still open, so keep those sentences easy to swap. No group objection to Option A has arrived (there is no `reviews/group-feedback-1.md`), and the group's deadline is Wed Nov 11.
+
+## Your rows of RUBRIC-CHECKLIST.md
+| 9.1 | One policy, shock or episode distinctive to Senegal |
+| 9.2 | Argued with our own data, limits stated |
+
+Also yours, from "Our extras":
+| X2 | Dutch disease with the CFA peg twist |
+
+Section 9 carries most of her 20% "appropriateness of case study and country generalities" criterion. G1 (our own figures), G2 (rankings "of N" with direction) and G5 (every figure sourced) apply. CLAUDE.md rule 5: answer her questions, not just show data.
+
+## DECISIONS.md items that apply
+- G1.1: "Case study = Option A: oil and gas under the CFA peg, framed as 'Senegal's oil arrived into a peg and a debt crisis: early evidence and the risks to watch.' Fallback B (EU fisheries) only if Ramondo rejects A." What agents do: "State the limits (about 18 months of production). The group can object in Packet 1 by Wed Nov 11."
+- G1.3: "GDP basis = World Bank WDI for every '% of GDP'." Section 9's debt and current account ratios use the IMF's, the World Bank's or BCEAO's own GDP basis, footnoted. That exception is open at Gate 2.
+- G1.4: "2025 FDI shown, labeled preliminary." If the page mentions FDI, cite `s6-inflows-gdp` (WDI basis).
+- G1.5: BACI to 2024 for product mix, Senegal's own Comtrade report for 2025 (labeled as Senegal's own report), ANSD for months.
+- G1.9: official texts are for dates and legal status only, pending Ramondo. Anything resting on them carries "(pending clearance)" in the text.
+- CLAUDE.md: "Any date or fact about oil and gas start-up, bloc membership changes, or agreements must be verified from an approved source before use." First oil 11 Jun 2024 and GTA's first well 31 Dec 2024 are in the BCEAO 2024 balance of payments report, and in `data/clean/s9_case_timeline.csv` with checked quotes.
+
+## Wave 1 and Wave 2 reports to read (attempt 1 read these, see step 2 of your progress file. Re-open only what you need.)
+- `research/case-study-options.md`: 3.1, 3.4 and 3.7. Superseded lines: 3.6's "Refined products are re-exports of imported crude" and 3.5's "refined re-exports" (unproven, don't say them), and 3.3's IMF FDI share.
+- `reviews/wave1/T1.8.md`: "Key facts verified", "Gaps and honest limits", and the candidates in `reviews/ai-checks/T1.8.md`.
+- `reviews/wave1/T1.9.md`: the section 9 class links. Dutch disease appears only in her guidelines' list of case examples, never in a lecture, and no lecture covered the CFA peg or real exchange rates.
+- `reviews/wave2/T2.9.md`, `reviews/ai-checks/T2.9.md`, `reviews/ai-checks/T2.10.md`, and `reviews/wave2-report.md` "What the merge changed", items 4 to 7.
+- Your main input: `analysis/s9/takeaways.md` and `charts/s9-*.json`.
+
+## Task notes from the queue (verbatim)
+"Resume from progress file reviews/wave3/T3.3.md (attempt 1 set Status: done at 07:15, but the orchestrator was cut off at 07:17 before checking it, so this pass verifies. New from T3.1: s9 credits 111.0% to 'the 2025 audit', while s1 credits 99.7% to the Court of Auditors' audit. IMF PR 25/282 says an outside audit firm's reconciliation led the authorities to revise the end-2023 figure to 111.0%, so the s9 wording must tell the two apart). From T2.9: build content/s9.md from analysis/s9/takeaways.md (the framing paragraph, the five-point 9.2 argument, the 10 limits and the X2 verdict) and follow its Hand-offs section: place charts with [[chart:<id>]] in the order of its chart list. Never state the first LNG cargo date, operator names, barrels per day or the price Senegal receives (no approved source). For the 2016 gas find, use the s9_case_timeline.csv row disc_2016: T2.10 found that IMF CR 19/28 PDF p.8 para 8 names the Grand Tortue Ahmeyim (GTA) field in 2016, so naming GTA is sourced (cite p.8, not p.5). From T2.10: the 9.1 framing in analysis/s9/write_text.py types six facts (the 1999 peg and its 655.957 rate, the 2014 and 2016 finds, the 2022 expected start, the 74.4% pre-audit debt). All are right and already in data/clean/s9_case_timeline.csv (peg_1999, disc_2014, disc_2016, imf_2019_start_2022, debt_revision_2023). Make write_text.py read them from there, re-run analysis/s9/run_all.py and check_numbers.py, and confirm takeaways.md is unchanged. The s9-export-mix HS 2711 line is now 'Petroleum gas' (butane before 2025), so on the page 'crude oil and gas' means HS 2709 plus 2711. From-class box: the four lecture links listed in takeaways.md plus research/case-study-options.md 3.4. Dutch disease and the CFA peg were not covered in a lecture, so don't say they were."
+
+(The "confirm takeaways.md is unchanged" part was attempt 1's refactor, which you proved. This pass changes takeaways.md on purpose, for job 2's wording only.)
+
+## Things to watch (from attempt 1's prompt, still in force)
+1. Open Gate 2 calls on this page, each with alternative wording in the progress file: (a) the GDP basis exception, (b) the "already at capacity" quote next to ANSD's +13.1% tonnes, (c) "about 18 months" against the computed 19 and 28, (d) the 2016 GTA find quoting IMF CR 19/28 page 8, (e) the two posted versions of late-2025 ANSD totals. If job 2 changes any of those sentences, update the alternatives too.
+2. Never state the first LNG cargo date, operator names or shares, barrels per day, or the price Senegal receives.
+3. "Crude oil and gas" means HS 2709 plus 2711 (petroleum gas, mostly butane before 2025). Don't say refined exports are, or are not, re-exports of Sangomar or imported crude.
+4. Name the source of each growth number (WDI 6.5% for 2024, the World Bank Macro Poverty Outlook 6.1%).
+5. Internal ids: plain words in page text. Leave chart notes that cite G1.3 alone (Gate 2 call), except for job 2's wording.
+6. Numbers: every number on the page comes from a chart file or the takeaways, in the form written there. Never type a new one.
+
+## How the site shows your page
+- The app loads `content/s9.md` and renders it as GitHub-flavored Markdown. Tables work. Raw HTML is not rendered. Headings shift down one level, and the page header already shows "Case study" and a lead from `app/src/lib/pages.ts`.
+- A line holding only `[[chart:<id>]]` places that chart there. All 14 s9 charts once each, in the order of the takeaways' chart list.
+- Cite with the chart id in parentheses after the claim, or with a named approved source (and page) and its URL for a fact that no chart carries.
+
+## Check your page
+Run `python3 scripts/check_content.py s9`. It must show no errors. Read every warning, fix the real ones, and list each warning you leave in the progress file with the reason.
+
+## Unattended session
+Nobody can answer a permission prompt during this run, so any Bash command outside the allowlist is denied automatically. Earlier rounds lost time to denials of some `&&` chains and pipes, shell `for` loops and `$variables`, `echo`, `xargs`, `du`, writes to /tmp, grep with escape codes, inline Python with `#` comment lines inside a quoted argument, and the absolute path to the venv Python. So run one simple command per Bash call from the project folder (no `cd`). Run scripts as `.venv/bin/python analysis/s9/<name>.py`, with that relative path. Put helper and check code in a script inside `analysis/s9/` rather than inline. Allowed commands include ls, cat, head, tail, wc, grep, find, sort, uniq, cut, sed, awk, mkdir, cp, mv, date, shasum, pdftotext, pdftoppm, curl, git status, git diff, python3 and .venv/bin/python. Use the Read, Write and Edit tools for files. Use the web only to check facts on approved sites (`SOURCES.md`).
+
+## Running alongside you
+Two research-writer resume passes start at the same time: T3.1 (`content/s1.md`, `content/s2.md`) and T3.2 (`content/s7.md`). Neither touches `analysis/`, `charts/` or `data/`. The orchestrator is working on `reviews/gate2-review.md`, `scripts/build_gate2_review.py` and `queue/`. Write only `content/s9.md`, the `analysis/s9/` scripts job 2 needs, the files `analysis/s9/run_all.py` rewrites, `reviews/wave3/T3.3.md` and `reviews/ai-checks/T3.3.md`. Don't edit `config/`, other sections' files, other `content/` files, existing clean files by hand, `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `SOURCES.md` or `queue/`. Don't commit. `python3 scripts/validate_charts.py` must still pass 142/142 at the end.
+
+## Finish
+Keep `Status: done` in the progress file once both jobs are finished. Return your final report as your last message: the verify result, job 2's changes (each file, old and new wording, and the hash comparison showing nothing else moved and every number is unchanged), `check_numbers.py` and `verify_rerun.py` output, the checker's final output, any change to the Gate 2 sentences (a) to (e), candidate AI-CHECKS, and anything only Cayden can do. If you run short of time, leave the progress file exact enough that a person could finish from it.
+```
+
+### 2026-11-09 12:34 | Claude (directed by Cayden Khullar) -> subagent `research-writer` (opus) | message to the running T3.1 resume agent: s1 line 42 citation | session a790e185-c1a1-40ea-8fd0-fd2a4f819209 | sent with SendMessage, added by hand at 2026-11-09 12:44 because the hook does not fire on SendMessage
+
+```text
+Orchestrator finding for T3.1: content/s1.md line 42 cites the 99.7% and 12.3% audit figures to s9-debt, which does not hold them.
+
+The sentence is: "The audit put end-2023 debt at 99.7% of GDP and the 2023 deficit at 12.3% of GDP, far above what had been reported, and later revisions put the debt higher still (s9-debt)." Its only citation is s9-debt, which shows the IMF's 111.0% revision, not 99.7% or 12.3%. Both numbers are in s1-timeline-events (and event E08 of s1-income-timeline). A claim checker reading this sentence would match 99.7% against s9-debt and fail it, which is the same two-audits confusion as your candidate 5. Suggested fix: cite s1-timeline-events right after the audit clause, for example "... the 2023 deficit at 12.3% of GDP, far above what had been reported (s1-timeline-events), and later revisions put the debt higher still (s9-debt)." Log the fix in your progress file. This is your own page, so no AI-CHECK candidate is needed unless you think it teaches something new.
+
+New read-only tool you can use: `python3 scripts/check_cited_numbers.py s1 s2`. It checks that each number appears in a chart the same sentence cites (or the paragraph cites, if the sentence cites none), or in that chart's section takeaways. Right now it reports only these two numbers for s1 and nothing for s2 (485 numbers checked). Leave everything else as your resume plan says.
+```
+
+### 2026-11-09 12:36 | Claude (directed by Cayden Khullar) -> subagent `research-writer` (opus) | message to the running T3.2 resume agent: uncited zone-history list in s7 | session a790e185-c1a1-40ea-8fd0-fd2a4f819209 | sent with SendMessage, added by hand at 2026-11-09 12:44 because the hook does not fire on SendMessage
+
+```text
+Orchestrator finding for T3.2: the line 129 warning covers the whole zone-history list in section 7.6, lines 129 to 134 of content/s7.md, not just the 1970s item.
+
+The checker reports a block by its first line. None of the six list items (1970s, 1995, 2007, January 2017, May 2017, 2025) cites a chart, and two cite only "(UNCTAD)". Their numbers (15% against 30%, December 2016, Law 2017-06, up to 25 years, CFAF 100 million, 150 direct jobs, 60% of turnover) all appear as rows of charts/s7-sez-regime.json, which is placed right after the section. So citing s7-sez-regime on the list (each item, or the lead-in sentence plus the items whose facts it holds) fixes it without new sourcing. For the two "(UNCTAD)" items, check what source the s7-sez-regime row names and cite that chart, or name the UNCTAD document with its URL (the policy brief cites it as [U2 PDF p.164] for the 1970s item).
+
+New read-only tool: `python3 scripts/check_cited_numbers.py s7` checks that each number appears in a chart the same sentence (or its paragraph) cites. On the current s7 draft it reports only this list plus two false positives you can ignore: "3.26" on line 95 and "2.8" on line 166 are WTO paragraph numbers inside link labels. Everything else on the page passes (304 numbers checked). Carry on with your resume plan.
+```

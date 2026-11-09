@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import pathlib
+import re
 import sys
 
 import pandas as pd
@@ -186,6 +187,19 @@ def main() -> int:
     tk = (HERE / "takeaways.md").read_text(encoding="utf-8")
     check("takeaways.md has no em dash, en dash or semicolon", not any(ch_ in tk for ch_ in ("—", "–", ";")))
     check("takeaways.md answers 9.1, 9.2 and X2", all(h in tk for h in ("## 9.1", "## 9.2", "## X2")))
+
+    # 8b. The end-2023 debt revision (IMF press release 25/282): both figures must be the ones in the checked quote, and the
+    # text must credit the revision to the outside audit firm's reconciliation that followed the Court of Auditors' report,
+    # never to "the 2025 audit" (T3.1 candidate 5, fixed in T3.3). Section 1 gives the Court's own 99.7% figure.
+    rev = tl.set_index("event_id").loc["debt_revision_2023"]
+    m = re.search(r"from (\d+(?:\.\d+)?) percent to (\d+(?:\.\d+)?) percent", str(rev["quote"]))
+    dt, dn = chart("s9-debt")["takeaway"], chart("s9-debt")["note"]
+    check("s9-debt takeaway and note carry both revision figures from the checked quote",
+          m is not None and all(f"{v}%" in dt and f"{v}%" in dn for v in m.groups()), f"{m.groups() if m else None}")
+    check("s9-debt and takeaways.md credit the revision to the audit firm's reconciliation after the Court of Auditors' report",
+          all(s in dt and s in dn and s in tk for s in ("audit firm", "Court of Auditors")))
+    check("no s9 text says 'the 2025 audit' or 'after an audit'",
+          not any(s in dt + dn + tk for s in ("the 2025 audit", "after an audit", "audited")))
 
     # 9. Manifest: the new clean file row exists and CRLF endings survived the append
     raw = (ROOT / "data" / "MANIFEST.csv").read_bytes()

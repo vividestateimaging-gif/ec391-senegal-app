@@ -40,6 +40,7 @@ ROW_TABLE = re.compile(r"^\|\s*([0-9X][0-9.]*)\s+([^|]+?)\s*\|(.*)\|\s*([^|]*)\|
 ROW_HEADING = re.compile(r"^##\s+([0-9X][0-9.]*)\s+(.+?)\s*$")
 BOLD = re.compile(r"\*\*(.+?)\*\*")
 CANDIDATE = re.compile(r"^###\s+\[(\d{4}-\d{2}-\d{2})\]\s+(.+?)\s*$")
+NOT_AN_ERROR = re.compile(r"^#{2,3} .*not an error", re.I | re.M)
 FIELD = re.compile(r"^- \*\*(.+?):\*\*\s*(.*)$")
 SHOW_FIELDS = ["Section", "What the AI said or produced", "What was actually true", "How we caught it", "Fix"]
 
@@ -58,6 +59,14 @@ STATUS_NOTES = {
               "and candidate T2.10-3).",
     "T2.4-5": "Still open. The gravity entry in `config/class_links.json` still says \"We test French-speaking "
               "partners\", and the From-class box on the section 3 page would show it. Added to T4.1's queue notes.",
+    "T3.1-1": "Still open. See decision D9.",
+    "T3.1-2": "Still open. See decision D17.",
+    "T3.1-5": "Fixed in the 12:24 restart of round 4. T3.3 reworded the s9-debt note and takeaway, "
+              "`analysis/s9/takeaways.md` and `content/s9.md`: the Court of Auditors' report (99.7%) and the audit "
+              "firm's reconciliation (111.0%) are now two separate steps, and `analysis/s9/check_numbers.py` fails if "
+              "\"the 2025 audit\" comes back. The section 1 page now cites s1-timeline-events for 99.7%.",
+    "T3.2-1": "Fixed on the page. The chart and the takeaway still lack the scope. See decision D17 (d).",
+    "T3.3-1": "Queued for T3.4, which writes the section 3 page.",
 }
 
 DECISIONS = """\
@@ -96,11 +105,12 @@ We recommend: approve, because tax-haven flows swamp small-country FDI ratios an
 We recommend: approve, with the grouping stated on the page.
 **Your call:**
 
-**D9. How strictly to read G1.10 (section 1).** G1.10 says the profile names the president "and nothing more" about elections. The facts table (s1-facts-table) and the section 1 takeaway also say how the president is elected (direct vote, five-year term, two terms at most, the 2016 referendum). The takeaway then says it gives no other election details, which contradicts itself. The page writer (T3.1) was asked to follow G1.10 strictly in the page text and keep the fuller wording ready.
-We recommend: keep G1.10 strict and ask the section 1 analyst to cut the election rules from the facts table. Or loosen G1.10 to allow the rules for electing a president, which the facts table takes from World Bank, WTO or BCEAO documents, not from news.
+**D9. How strictly to read G1.10 (section 1).** G1.10 says the profile names the president "and nothing more" about elections. The facts table (s1-facts-table) and the section 1 takeaway also say how the president is elected (direct vote, five-year term, two terms at most, the 2016 referendum). The facts table adds "elected in 2024", and both section 1 timelines (s1-timeline-events, s1-income-timeline) give the 24 March 2024 election. Each of them then says it gives no other election details, which contradicts itself (candidate T3.1-1). The page text (`content/s1.md`) follows G1.10 strictly. The looser wording is ready to paste in `reviews/wave3/T3.1.md`.
+We recommend: keep G1.10 strict and ask the section 1 analyst to cut the election rules and the election date from those three charts, so they match the page. Or loosen G1.10 to allow the rules for electing a president and the 2024 election date, which come from World Bank, WTO or BCEAO documents, not from news. Either way, the "no other election details" lines go.
 **Your call:**
 
 **D10. The "top quarter" count (section 2).** Section 2 says Senegal is in the top quarter of Sub-Saharan Africa on 9 of 12 index measures. It counts a rank as top quarter when (rank minus 1) / (N minus 1) is 0.25 or less, so 7 of 27 counts. Counting rank / N of 0.25 or less, as most readers would, gives 7 of 12 (an orchestrator recount in round 2, not yet in a chart).
+The page (`content/s2.md`, section 2.7) leads with the ranks themselves and states the current rule in plain words. The swap wording for either choice is in `reviews/wave3/T3.1.md`.
 We recommend: use rank / N, say the rule on the page, and have the section 2 analyst recompute the count.
 **Your call:**
 
@@ -128,7 +138,11 @@ We recommend: keep Mali with the caveat.
 We recommend: yes to both, as one short data-puller fix task.
 **Your call:**
 
-**D17. Anything else.** Write any other flag here (a takeaway you don't believe, a page you want changed). Each becomes a fix task.
+**D17. Four small things the page writers found (sections 1, 2 and 7).** (a) Section 2 says Senegal's best regional WGI rank is Government Effectiveness (6 of 48), but Control of Corruption ties at 6 of 48. The script keeps the first of two tied items without saying so (candidate T3.1-2, `analysis/s2/governance.py` line 62). The page already names both. (b) The section 1 and 2 pages mention three lectures that `config/class_links.json` files under other sections: Fort (Oct 22, filed under section 5) on the section 1 page, and Costa Rica and Intel (Oct 29, filed under section 6) on the section 2 page. The sentences to delete, if you want them gone, are under "Checked, left as is" in `reviews/wave3/T3.1.md`. (c) The s7-bloc-members chart shows Guinea-Bissau's suspension from ECOWAS decision-making, marked pending clearance as G1.9 allows. The section 7 page leaves it out, because `SOURCES.md` says to leave the suspensions out until the ECOWAS texts are cleared. The sentence to add if Ramondo clears them is ready in `reviews/wave3/T3.2.md`. (d) "Only Ghana and Nigeria trade under the AfCFTA so far" (the s7-bloc-members takeaway and row 7.3 of the section 7 takeaways) is true only of the 15 West African countries in that chart. The page now says so (candidate T3.2-1).
+We recommend: (a) yes, as one small fix to the section 2 script (name every tied dimension, and check the other "best" and "worst" picks), together with the D11 fixes. (b) keep them, since each answers that page's question. (c) keep the page as it is until Ramondo answers. (d) yes, add "of these 15" in the section 7 script with the D11 fixes, so no other page can lift the sentence without its scope.
+**Your call:**
+
+**D18. Anything else.** Write any other flag here (a takeaway you don't believe, a page you want changed). Each becomes a fix task.
 **Your call:**
 
 ### Waiting on Ramondo (nothing for you to decide)
@@ -142,7 +156,7 @@ HEADER = """\
 
 Built {built} by `scripts/build_gate2_review.py` for queue task G2-REVIEW. Background: `reviews/wave2-report.md`.
 
-Wave 2 answered every rubric question from 1.1 to 9.2 with our own charts (142 chart files, all passing the validator). Gate 2 is where you read those answers as a reader would and decide the open calls. Nothing waits on you before then. The queue keeps writing pages in the meantime and has written each open call so it is easy to change.
+Wave 2 answered every rubric question from 1.1 to 9.2 with our own charts (142 chart files, all passing the validator). Gate 2 is where you read those answers as a reader would and decide the open calls. Nothing waits on you before then. The queue keeps writing pages in the meantime and has written each open call so it is easy to change. Pages drafted so far: `content/s1.md`, `s2.md`, `s7.md` and `s9.md` (Wave 3), plus the section 3 and 4 drafts. Each writer's progress file in `reviews/wave3/` lists every sentence that depends on a call below, with the wording to swap in.
 
 ## How to use this sheet
 
@@ -156,6 +170,13 @@ Wave 2 answered every rubric question from 1.1 to 9.2 with our own charts (142 c
 
 def read(rel):
     return (ROOT / rel).read_text(encoding="utf-8")
+
+
+def join_names(names):
+    """'A', 'A and B', 'A, B and C'."""
+    if len(names) < 2:
+        return "".join(names)
+    return ", ".join(names[:-1]) + " and " + names[-1]
 
 
 def headline_from_cell(cell):
@@ -286,10 +307,11 @@ def build(built):
             parts.append("\nYour note:\n")
 
     parts.append("\n## Part 3. Every AI-check candidate\n")
+    notes = [p.stem for p in files if NOT_AN_ERROR.search(p.read_text(encoding="utf-8"))]
     parts.append("Copied word for word from `reviews/ai-checks/`. Each one is a time an AI output (an agent's, the "
                  "orchestrator's, or a Wave 1 brief's) turned out wrong. Ids such as T2.3-1 mean the first candidate "
-                 "in `reviews/ai-checks/T2.3.md`. Two \"not an error, but worth recording\" notes (in T1.8 and T2.9) "
-                 "are not candidates and are left out.\n")
+                 "in `reviews/ai-checks/T2.3.md`. The \"not an error, but worth recording\" notes (in %s) are not "
+                 "candidates and are left out.\n" % join_names(notes))
     parts.append("\n| File | Candidates |\n|---|---|\n")
     for p in files:
         n = len(candidates(p))
