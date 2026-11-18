@@ -9,6 +9,8 @@ const DASH: Record<string, string | undefined> = {
   dash: '5 3',
   dot: '1.5 2.5',
   dashdot: '5 2 1.5 2',
+  longdash: '8 3',
+  longdashdot: '8 2 1.5 2',
 }
 
 function MarkerShape({ symbol, color }: { symbol: string; color: string }) {

@@ -1,6 +1,8 @@
 import { useId } from 'react'
+import type { TableModel } from '../lib/figure'
 import { formatCell } from '../lib/format'
 import type { Cell } from '../lib/types'
+import { ChartRefText } from './ChartRef'
 
 interface Props {
   columns: string[]
@@ -8,10 +10,12 @@ interface Props {
   caption: string
   /** Show the caption on screen (true for table charts) or only to screen readers. */
   showCaption?: boolean
+  /** Turn chart ids cited in text cells, such as "(s9-debt)", into links (table charts). */
+  linkChartRefs?: boolean
 }
 
 /** Accessible table. The first column is the row header. Scrolls sideways on phones. */
-export function DataTable({ columns, rows, caption, showCaption = false }: Props) {
+export function DataTable({ columns, rows, caption, showCaption = false, linkChartRefs = false }: Props) {
   const id = useId()
   // A column is numeric when every filled cell holds a number. Its header is
   // right-aligned so it sits over its numbers.
@@ -19,16 +23,23 @@ export function DataTable({ columns, rows, caption, showCaption = false }: Props
     (_, j) =>
       j > 0 && rows.some((r) => typeof r[j] === 'number') && rows.every((r) => r[j] === null || typeof r[j] === 'number'),
   )
+  // Long text columns get a minimum width, so they wrap into readable lines
+  // instead of a narrow column of single words.
+  const wide = columns.map((_, j) => rows.some((r) => typeof r[j] === 'string' && (r[j] as string).length > 60))
+  const show = (v: Cell, j: number) => {
+    const text = formatCell(v, columns[j])
+    return linkChartRefs && typeof v === 'string' ? <ChartRefText text={text} /> : text
+  }
   return (
     <div className="table-scroll" role="region" aria-labelledby={id} tabIndex={0}>
-      <table className="data-table">
+      <table className={`data-table${columns.length >= 7 ? ' is-dense' : ''}`}>
         <caption id={id} className={showCaption ? 'table-caption' : 'sr-only'}>
           {caption}
         </caption>
         <thead>
           <tr>
             {columns.map((c, i) => (
-              <th key={i} scope="col" className={numeric[i] ? 'num' : undefined}>
+              <th key={i} scope="col" className={numeric[i] ? 'num' : wide[i] ? 'wide' : undefined}>
                 {c}
               </th>
             ))}
@@ -39,12 +50,12 @@ export function DataTable({ columns, rows, caption, showCaption = false }: Props
             <tr key={i}>
               {r.map((v, j) =>
                 j === 0 ? (
-                  <th key={j} scope="row">
-                    {formatCell(v, columns[j])}
+                  <th key={j} scope="row" className={wide[j] ? 'wide' : undefined}>
+                    {show(v, j)}
                   </th>
                 ) : (
-                  <td key={j} className={typeof v === 'number' ? 'num' : undefined}>
-                    {formatCell(v, columns[j])}
+                  <td key={j} className={typeof v === 'number' ? 'num' : wide[j] ? 'wide' : undefined}>
+                    {show(v, j)}
                   </td>
                 ),
               )}
@@ -65,8 +76,23 @@ function toCsv(columns: string[], rows: Cell[][]): string {
   return [columns, ...rows].map((r) => r.map(esc).join(',')).join('\r\n') + '\r\n'
 }
 
-/** The "show the numbers" twin of every drawn chart, with a CSV download. */
-export function TableView({ chartId, columns, rows, caption }: { chartId: string; columns: string[]; rows: Cell[][]; caption: string }) {
+/**
+ * The "show the numbers" twin of every drawn chart, with a CSV download.
+ * "extra" adds a second table, for example the events marked on the chart.
+ */
+export function TableView({
+  chartId,
+  columns,
+  rows,
+  caption,
+  extra = null,
+}: {
+  chartId: string
+  columns: string[]
+  rows: Cell[][]
+  caption: string
+  extra?: TableModel | null
+}) {
   const download = () => {
     const blob = new Blob([toCsv(columns, rows)], { type: 'text/csv;charset=utf-8' })
     const url = URL.createObjectURL(blob)
@@ -85,6 +111,7 @@ export function TableView({ chartId, columns, rows, caption }: { chartId: string
       <button type="button" className="btn btn-quiet" onClick={download}>
         Download these numbers (CSV)
       </button>
+      {extra && <DataTable columns={extra.columns} rows={extra.rows} caption={extra.caption} showCaption />}
     </details>
   )
 }

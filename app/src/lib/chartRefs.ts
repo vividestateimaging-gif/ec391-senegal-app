@@ -1,0 +1,97 @@
+// Page text and chart notes cite charts by id, for example "(s9-debt)". Ids
+// of charts that exist in the site become links to the chart, on the same
+// page or on the page that shows it. The text itself is never changed.
+// The link components are in components/ChartRef.tsx.
+
+import { useMemo } from 'react'
+import { pageForSection } from './pages'
+import type { SiteIndex } from './types'
+import { useSiteData } from './useSiteData'
+
+const ID = '(?:s[1-9]|gravity|home)-[a-z0-9]+(?:-[a-z0-9]+)*'
+/** A chart id not glued to a longer word, path or file name on either side. */
+const REF = new RegExp(`(^|[^A-Za-z0-9_/.-])(${ID})(?![A-Za-z0-9_-])`, 'g')
+
+export type RefPart = { text: string } | { id: string; href: string }
+
+/** "/case-study#chart-s9-debt" for a chart in the site index, or null. */
+export function chartHref(id: string, index: SiteIndex | null): string | null {
+  const entry = index?.charts.find((c) => c.id === id)
+  if (!entry) return null
+  const page = pageForSection(entry.section)
+  return page ? `${page.path}#chart-${id}` : null
+}
+
+/** Splits text into plain pieces and links for the chart ids that resolve. */
+export function splitChartRefs(text: string, resolve: (id: string) => string | null): RefPart[] {
+  const parts: RefPart[] = []
+  let last = 0
+  for (const m of text.matchAll(REF)) {
+    const href = resolve(m[2])
+    if (!href) continue
+    const start = (m.index ?? 0) + m[1].length
+    if (start > last) parts.push({ text: text.slice(last, start) })
+    parts.push({ id: m[2], href })
+    last = start + m[2].length
+  }
+  if (last < text.length) parts.push({ text: text.slice(last) })
+  return parts
+}
+
+/** Resolver for the current site index: every chart id mapped once to its link. */
+export function useChartHref(): (id: string) => string | null {
+  const { index } = useSiteData()
+  return useMemo(() => {
+    const links = new Map<string, string>()
+    for (const c of index?.charts ?? []) {
+      const href = chartHref(c.id, index)
+      if (href) links.set(c.id, href)
+    }
+    return (id: string) => links.get(id) ?? null
+  }, [index])
+}
+
+/* ---------- Markdown (remark) plugin ---------- */
+
+interface MdNode {
+  type: string
+  value?: string
+  url?: string
+  children?: MdNode[]
+  data?: Record<string, unknown>
+}
+
+const SKIP = new Set(['link', 'linkReference', 'heading', 'inlineCode', 'code', 'definition'])
+
+/** remark plugin: chart ids in text become links (not inside links, headings or code). */
+export function remarkChartRefs(resolve: (id: string) => string | null) {
+  return function chartRefsPlugin() {
+    return (tree: MdNode) => {
+      const walk = (node: MdNode) => {
+        if (!node.children || SKIP.has(node.type)) return
+        const out: MdNode[] = []
+        for (const child of node.children) {
+          if (child.type === 'text' && typeof child.value === 'string') {
+            for (const p of splitChartRefs(child.value, resolve)) {
+              if ('id' in p) {
+                out.push({
+                  type: 'link',
+                  url: p.href,
+                  children: [{ type: 'text', value: p.id }],
+                  data: { hProperties: { className: ['chart-ref'] } },
+                })
+              } else {
+                out.push({ type: 'text', value: p.text })
+              }
+            }
+          } else {
+            walk(child)
+            out.push(child)
+          }
+        }
+        node.children = out
+      }
+      walk(tree)
+    }
+  }
+}

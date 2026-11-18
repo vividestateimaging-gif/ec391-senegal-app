@@ -42,25 +42,30 @@ It refuses to build if a file in `../charts/` is a mock or test chart (`"mock": 
 | `/fdi` | 6 FDI | `6` | `content/s6.md` |
 | `/trade-policy` | 7 Trade policy | `7` | `content/s7.md` |
 | `/case-study` | Case study | `9` | `content/s9.md` |
-| `/methods` | Methods | none | `content/methods.md`, plus a data table built from `data/MANIFEST.csv` |
-| `/prompt-log` | Prompt Log | none | renders `PROMPTS.md`, `OTHER-TOOLS.md` and `AI-CHECKS.md` |
+| `/methods` | Methods | none | written in `src/pages/MethodsPage.tsx` and `src/pages/methods/` (formulas in MathML, rank rules, choices, sources, code, AI use), plus the data dictionary built from `data/MANIFEST.csv`. Optional extra text from `content/methods.md` |
+| `/prompt-log` | Prompt Log | none | `PROMPTS.md` as browsable entries (filter, search, hide repeats, download), then `OTHER-TOOLS.md` and `AI-CHECKS.md` (intro, entries, folded template, a plain "No entries yet" when empty) |
 | `/charts` | All charts (linked from the footer) | every chart | none |
 
 Within a section, charts appear in file-name order. To set the order, number the names (`s3-01-openness.json`, `s3-02-balance.json`) or place charts in the page text (below).
 
 Page names, routes and the one-line page intros live in `src/lib/pages.ts`.
 
+The approval badges in the Methods data dictionary mirror `scripts/validate_charts.py` and `SOURCES.md` (the lists at the top of `src/pages/methods/manifest.ts`). Update all three together when Professor Ramondo answers on a pending source.
+
 ## The Chart component
 
 `src/components/Chart.tsx` draws any file that follows `charts/SCHEMA.md`: line, bar, stacked_bar, scatter, heatmap (with the year slider when `year_slider` is true and `data.frames` exists), radar, table and treemap. Every chart shows:
 
 - the title (and subtitle if given)
-- axis labels from `x_label` and `y_label`, plus a "Units:" line
+- axis labels from `x_label` and `y_label`, plus a "Units:" line. A long y-axis title wraps onto two lines.
+- a key under the plot when the chart has preliminary points or numbered events (see below)
 - the takeaway right under the chart
-- the rank line when `rank` is given ("Rank on LPI (2023): 34th of 139 worldwide, 5th of 41 in Sub-Saharan Africa"). Ranks assume 1 is best.
-- the footnote ("Note:") and every source as "Source: name, retrieved date" with the name linked to its URL
-- a "Show the numbers as a table" view with a CSV download
-- the chart file, the script that made it and its rubric rows
+- the rank line when `rank` is given ("Rank in 2023 on LPI: 34th of 139 worldwide and 5th of 41 in Sub-Saharan Africa."). Ranks assume 1 is best. With `"global": null` the line adds "No worldwide rank is available for this measure."
+- the footnote ("Note:"). Chart ids in it, such as `s3-fuel-export-share`, link to that chart.
+- a "Pending clearance:" line in plain words when `pending_clearance` is set (never the decision id)
+- every source as "Source: name, retrieved date" with the name linked to its URL
+- a "Show the numbers as a table" view with a CSV download, plus an events table when the chart has events
+- the chart file, the script that made it, and "Answers question 2.7" for the numbered rubric rows. Checklist ids such as G2 or X2 are internal and not shown (Gate 2, D11).
 
 If a required field is missing or the data has the wrong shape, a red error box lists every problem instead of drawing a chart. The browser check (`src/lib/validate.ts`) repeats the rules of `validate_charts.py` and adds data-shape checks.
 
@@ -75,20 +80,35 @@ Other behavior worth knowing:
 
 ### Optional fields the app understands
 
-These are not in `charts/SCHEMA.md` yet. The validator ignores extra fields, so they are safe to use.
+The validator ignores extra fields, so they are safe to use. The browser check (`src/lib/validate.ts`) shows the error box when one of these lists has the wrong type, and skips (with a console warning) a single event or guide line it cannot use. Test fixtures for each one are in `tests/fixtures/charts/fixture-*.json` (written by `tests/make_fixtures.py`).
 
 | Field | Where | What it does |
 |---|---|---|
 | `data.zmid` | heatmap | Centers a red to gray to blue scale on this value. Use `1` for RCA. |
 | `x_scale`, `y_scale` | top level, value `"log"` | Log axis with clean 1, 2, 5 ticks (useful for the gravity scatter). |
 | `mock` | top level, `true` | Marks a test chart. Shows the MOCK badge. Never allowed in `charts/`. |
+| `series[].dash` | line, scatter, radar | `"dot"`, `"dash"`, `"dashdot"`, `"longdash"`, `"longdashdot"` or `"solid"`. Wins over the default style. In `bar` and `stacked_bar` a series with a dash is drawn as a line over the bars (s9-inflation-gap). |
+| `series[].mode` | line, scatter | `"lines"`, `"markers"` or `"lines+markers"` (gravity charts). |
+| `series[].forecast` | line, bar | `true` for an outlook series (World Bank MPO in s9). Dotted unless it sets its own dash. |
+| `series[].preliminary` | line, bar | `true` for a series that continues an earlier series with the same `iso3` (s6 "Senegal, 2025 preliminary"). It keeps that series' color and is dotted. |
+| `preliminary_x` | top level, list of x values | Points at these x values are drawn lighter: a dotted, paler segment and an open marker on lines, a paler hatched bar on bars, "(preliminary)" or "(estimate or forecast)" in the tooltip, a key line under the chart and a sentence in the table caption (G1.4). If the chart has series with `"forecast": true`, only those series are marked (s9: the World Bank's estimate and forecast years). Otherwise every series is (s6: 2025 is preliminary for every economy). |
+| `events` | line, bar, stacked_bar, scatter | List of `{x, label, date, description, priority, y, same_year_index}`. With a numeric `y` the event is a numbered diamond on the line (open when `priority` is `"optional"`), stacked by `same_year_index`, with a numbered key under the chart (s1-income-timeline). Without `y` it is a dotted vertical line with a label running up beside it (s9). Lines closer than 16 px get numbers instead. Every event is also listed with its description in the table view. |
+| `reference_lines` | line, bar, scatter | List of `{axis: "y" or "x", value, label}`: a dashed guide line with its label (s1-income-timeline "1960 level"). |
+| `rank.global: null` | `rank` | Only a regional rank exists (set `global_n` to 0). |
+| `pending_clearance` | top level, list of DECISIONS.md ids | Shown as a plain sentence: G1.6, G1.8 and G1.9 have their own wording (`src/lib/pending.ts`), any other id gets a general sentence. The id itself is never shown. |
+
+String x values work too. Months written `"YYYY-MM"` (s9-monthly-*) get a date axis with "Jan 2024" ticks and "June 2024" in tooltips. Other text categories stay in file order, and long ones such as `"2025 (Senegal's report)"` wrap onto two lines. Series with few points over many years (survey years, index editions) get a dot at every observation. Names at the ends of lines are used only when there are 2 to 6 lines, the names fit (28 characters or fewer) and the ends do not crowd each other. Otherwise the legend names the lines.
 
 ## Page text (content/*.md)
 
 - Plain Markdown with tables. Raw HTML is not rendered.
-- The page title is already on the page, so a `# Heading` in the file shows as a section heading under it.
+- On a section page, a `# Title` on the first line of the page's first text file becomes the page title (the h1), without its section number: `# 9. Senegal's oil arrived...` titles the case study page "Senegal's oil arrived...". Without one, the title from `src/lib/pages.ts` is used. In a later block (gravity on page 3) a `#` heading shows as a section heading, as before.
+- Every `## ` heading of the first text file becomes a section of the page (an h2 with an anchor id) and an entry in the "On this page" list at the top. Write the question number first (`## 2.1 How big is the economy?`), since chart footers say "Answers question 2.1".
+- The From class box sits after the text's opening paragraphs, right before its first heading.
 - To place a chart inside the text, put `[[chart:s3-openness]]` on its own line. Charts of that section that are not placed this way appear after the text. A wrong id shows an error box.
+- A chart id written in the text, such as `(s9-debt)`, becomes a link to that chart, on the same page or on the page that shows it. Ids inside links, headings and code stay plain.
 - Link to another page with `/methods`, to a chart with `#chart-s3-openness`, and to outside sites with full `https://` links (they open in a new tab). Avoid reference-style links.
+- Direct links to a section (`/case-study#limits`) or a chart (`/case-study#chart-s9-debt`) scroll there once the text and charts have loaded.
 
 ## From class boxes
 
@@ -102,7 +122,7 @@ Each section block shows its entries from `config/class_links.json` (`section`, 
 2. In Vercel: Add New, Project, import the repo.
 3. Set **Root Directory** to `app`. Leave "Include files outside the root directory in the Build Step" switched on (the default for new projects). The build needs `../charts`, `../config`, `../scripts` and the rest.
 4. Leave the other settings alone. `app/vercel.json` sets the framework (Vite), `npm ci`, `npm run build`, the `dist` output and the routing rewrite.
-5. Optional: add the environment variable `VITE_REPO_URL` (for example `https://github.com/<owner>/ec391-senegal-app`) to add code links on charts and the Methods page.
+5. Optional: add the environment variable `VITE_REPO_URL` (for example `https://github.com/<owner>/ec391-senegal-app`) to add code links on charts. The Methods and Prompt Log pages already link to the `origin` repository (`src/pages/repo.ts`), and `VITE_REPO_URL` overrides that address too.
 6. Deploy. Every push to the main branch redeploys.
 
 The build runs `python3` for the validator. Vercel's build image includes Python. If a build log ever says python3 is missing, report it before changing anything.
@@ -113,7 +133,11 @@ The build runs `python3` for the validator. Vercel's build image includes Python
 
 ## Testing
 
-`npm run test:render` builds the site with the 3 mock charts and the test fixtures in `tests/fixtures/charts/` (bar, horizontal bar, stacked bar, scatter, table, treemap and three broken files), serves it, and checks every page in headless Chrome at desktop and phone sizes. It also tests page text with a placed chart, From class boxes (present, missing, malformed), a missing `peers.json` and a missing index. Screenshots go to `test-output/` (git-ignored). At the end it rebuilds the normal `public/data`. Set `CHROME_PATH` if Chrome is not found. On a Mac with Chrome installed it is found automatically.
+`npm run test:render` builds the site with the 3 mock charts and the test fixtures in `tests/fixtures/charts/` (bar, horizontal bar, stacked bar, scatter, table, treemap, three broken files, and one fixture per optional field above), serves it, and checks every page in headless Chrome at desktop and phone sizes. It also tests page text with a placed chart, From class boxes (present, missing, malformed), a missing `peers.json` and a missing index. Screenshots go to `test-output/` (git-ignored). At the end it rebuilds the normal `public/data`. Set `CHROME_PATH` if Chrome is not found. On a Mac with Chrome installed it is found automatically.
+
+The real pages listed in `REAL_PAGES` in `scripts/test-render.mjs` (now sections 1, 2, 7 and the case study) are checked against the repo itself: the page title is the text's title, "On this page" lists every `## ` section, the From class box holds all of the section's class links, every `[[chart:id]]` and every chart file of the section is drawn without an error box, chart ids in the text link to their charts, the app prints no internal ids, and every optional field of every chart on the page is drawn. Add a page to the list once its text is final.
+
+To look at the built site by eye, run `npm run build`, then `node scripts/shoot-charts.mjs /case-study s9-debt s9-monthly-ramp` (add `--phone` for the phone size, `--top` for the first screen, `--all` for every chart). It prints the page's chart states, error boxes, sideways overflow and console errors, and saves images to `test-output/shots/`.
 
 ## Files
 
@@ -122,14 +146,19 @@ app/
   index.html, vite.config.ts, vercel.json, package.json, tsconfig*.json
   scripts/prepare-data.mjs   validate, copy data, write the index (runs before dev and build)
   scripts/test-render.mjs    headless render test
+  scripts/shoot-charts.mjs   screenshots of chosen charts in the built site (for review, not a test)
   mock/                      the 3 MOCK charts and the script that writes them (see mock/README.md)
   tests/                     test fixtures and the script that writes them
   public/favicon.svg
   src/
     main.tsx, App.tsx, styles.css
     components/              Chart, PlotlyFigure, PeerSwitcher, YearSlider, ChartLegend,
-                             DataTable, ChartError, FromClass, Markdown, Layout, PageParts
+                             DataTable, ChartError, ChartRef, FromClass, Markdown, Layout, PageParts
     pages/                   Home, Section (1 to 7 and case study), Methods, PromptLog, AllCharts, NotFound
+      methods/               formulas (MathML), data dictionary, chart id links
+      promptlog/             prompt log and record file parsing and views
     lib/                     schema types, validation, figure building, colors, peers,
-                             class links, data loading, page list
+                             class links, data loading, page list, page text and outline
+                             (pageText, pageOutline, useAnchorScroll), chart id links
+                             (chartRefs), pending clearance wording (pending)
 ```

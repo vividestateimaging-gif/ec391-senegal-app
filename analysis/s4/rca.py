@@ -303,6 +303,12 @@ def main() -> None:
     }
     above = [g for g in GROUP_ORDER if sen_g.get(g, 0) >= 1 and g != "Other"]
     below = [g for g in GROUP_ORDER if sen_g.get(g, 0) < 1 and g != "Other"]
+    # Apparel and footwear (HS 61, 62, 64), the labour-intensive chapters of the Heckscher-Ohlin check (row 4.4).
+    # Printed in the note so the page can cite this chart for them (T3.4). Rounded once, from unrounded values.
+    lab_ch = ("61", "62", "64")
+    lab_sen = pick(rca_all, FOCUS, LATEST_COMPLETE)
+    lab_rca_txt = ", ".join(f"{float(lab_sen['rca'].get(k, 0.0)):.2f}" for k in lab_ch[:-1]) + f" and {float(lab_sen['rca'].get(lab_ch[-1], 0.0)):.2f}"
+    lab_share_txt = f"{100 * float(sum(lab_sen['share'].get(k, 0.0) for k in lab_ch)):.1f}"
     write_chart(
         {
             "id": "s4-rca-broad-groups",
@@ -318,7 +324,9 @@ def main() -> None:
             "sources": srcs_grp,
             "note": (
                 f"{RCA_FORMULA} Groups from config/product_groups.csv: {groups_txt}. Gold (HS 71) is counted as a primary commodity after UNCTAD. {LATEST_COMPLETE} is the latest complete BACI year. "
-                f"The Sub-Saharan Africa bar treats all {n_ssa_baci} Sub-Saharan exporters in BACI as one economy."
+                f"The Sub-Saharan Africa bar treats all {n_ssa_baci} Sub-Saharan exporters in BACI as one economy. "
+                f"Inside manufacturing, Senegal's RCA in the labour-intensive apparel and footwear chapters (HS 61, 62 and 64) "
+                f"was {lab_rca_txt} in {LATEST_COMPLETE}, together {lab_share_txt}% of its exports."
             ),
             "takeaway": (
                 f"In {LATEST_COMPLETE} Senegal has a revealed comparative advantage in {', '.join(above)} "

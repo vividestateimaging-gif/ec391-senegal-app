@@ -1,23 +1,21 @@
-# Needs you (updated Mon Nov 9, 12:48)
+# Needs you (updated Wed Nov 18, 13:18)
 
-Nothing is blocked on you. The pages for sections 1, 2, 7 and 9 are written and checked. Next round writes the pages for sections 3 to 6 and gravity.
+Nothing is blocked on you. Your Gate 2 answers are applied. The pages for sections 3 to 6 and gravity are written, and the site now shows sections 1, 2, 7, 9, Methods and the Prompt Log. Next round writes the home page and fixes the chart text Gate 2 flagged.
 
-## Ready to read now
-- **Your Gate 2 sheet: `reviews/gate2-review.md`** (for Fri Nov 13, about 1 hour). It has 18 decisions, each with our recommendation, all 45 takeaways and all 94 AI-check candidates. Every item has a line for your answer. Every Gate 2 item from earlier rounds is in its Part 1.
-- To hand it back, save a filled-in copy as `inbox/gate2-notes.md` (or paste only your answers there) and restart the queue. Don't write in the sheet itself, because the queue rebuilds it.
-- The rubric row "analyze AI output critically" stays open until your "Our take" goes in. Only your words can go there.
+## When you have time
+- **Write "Our take" on the AI-check candidates.** This is the only thing holding rubric row G6 ("analyze AI output critically"). Only your words can go in `AI-CHECKS.md`. Use Part 3 of `reviews/gate2-review.md` (94 candidates), plus 9 new ones from today in `reviews/ai-checks/T3.4.md` (5), `T4.1a.md` (3) and `T4.3.md` (1). Paste your takes into `inbox/ai-checks-our-take.md` with the candidate id on each.
+- **Repository access for Ramondo.** The Methods page and every chart link to https://github.com/vividestateimaging-gif/ec391-senegal-app, which is private. Before you submit, either make it public or give her access, or those links won't open for her.
+- **Did the Ramondo email go out?** `SOURCES.md` says she was asked on Nov 8, but the `WORKFLOW.md` status board still says "Ready to send". If it was never sent, it is in `approvals/`. The site only says those sources "wait for Professor Ramondo's answer", which is true either way.
 
-## New this round
-- **New decision D17 in the sheet.** Four small things the page writers found: a tied regional rank in section 2, three lecture mentions filed under other sections, Guinea-Bissau's ECOWAS suspension (on a chart but left out of the page text), and an AfCFTA sentence that needs "of these 15" in its chart.
-- **Your D9 and D10 answers are easy to apply.** The section 1 page follows G1.10 strictly, and the looser wording is ready to paste. The same goes for the "top quarter" rule on the section 2 page.
-- **Fixed this round.** Section 9 called the 111.0% debt figure "the 2025 audit", while section 1 gives 99.7% for the Court of Auditors' audit. Section 9 now explains they are two steps: the audit report, then an outside audit firm's reconciliation. No number changed.
-- **Optional, the prompt log.** The hook that writes `prompt-log/PROMPTS.md` doesn't record a message sent to an agent that is already running (the SendMessage tool). I sent two this round and added both to the log by hand, marked as such. To log them automatically, the hook's matcher in `.claude/settings.json` needs `SendMessage`, and `.claude/hooks/log_prompt.py` needs to read the `message` field. Drop a note in `inbox/` if you want that. Otherwise the queue keeps adding them by hand with `scripts/log_sent_message.py`.
+## Small choices (reply in `inbox/` only if you want a change)
+- **Fable or Opus for two fix tasks.** You moved T3.4 to Opus to save Fable for the review window. The queue's rules still gave Fable to F-20261118-4 (section 9 chart text) and F-20261118-5 (sections 3, 4, 5 and gravity chart text), since those sections are Fable's. Both are small wording fixes. Say "use Opus for F-4 and F-5" if you want that.
+- **Your name on the queue's prompts.** 92 of the 101 "human" prompts in the log are the queue's own start command, not something you typed. The Prompt Log page says so openly. Setting `EC391_AUTHOR` in `queue/run_queue.sh` would label them as the queue's.
+- **Prompt log gap (from Nov 9).** Messages sent to an agent that is already running still aren't logged automatically. None were sent this round.
 
 ## When replies arrive
-- Ramondo's answer to the A1 email: paste it into `inbox/ramondo-reply.md`. Section 7's 11 pending facts switch with one setting, and the page edits are written out in `reviews/wave3/T3.2.md`.
-- Packet 1 replies from the group (due Wed Nov 11): paste them into `inbox/group-packet1.md`.
+- Ramondo's answer: paste it into `inbox/ramondo-reply.md`.
+- Group replies: paste them into `inbox/group-packet1.md`.
 
 ## Optional, needs your browser (nothing blocks)
 - Save UNCTAD's Woodside v. Senegal case page as HTML into `data/raw/unctad_iia/`, then drop a note in `inbox/`. Section 7 could then name the investor and the sector: https://investmentpolicy.unctad.org/investment-dispute-settlement/cases/1427/woodside-v-senegal
 - Check https://trainsonline.unctad.org for a Senegal non-tariff measure list newer than 2012. Download it only if no sign-in is needed.
-- ANSD's quarterly GDP (https://www.ansd.sn/node/13548 and https://www.ansd.sn/node/13518) would show growth outside oil by quarter. Say if you want a data task for it.

@@ -55,6 +55,34 @@ export function formatDate(iso: string): string {
   return `${month} ${Number(m[3])}, ${m[1]}`
 }
 
+/**
+ * Dates as written in chart files: "2024-06-11" becomes "June 11, 2024",
+ * "2025-05" becomes "May 2025". Anything else ("18 Dec 1980", "1960") is kept.
+ */
+export function formatDateText(s: string): string {
+  const day = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s)
+  if (day) return formatDate(s)
+  const month = /^(\d{4})-(\d{2})$/.exec(s)
+  if (month) {
+    const name = MONTHS[Number(month[2]) - 1]
+    return name ? `${name} ${month[1]}` : s
+  }
+  return s
+}
+
+/** "2025", "2024 and 2025", "2025 to 2028" (a run of years), or "2019, 2021 and 2025". */
+export function listValues(values: (string | number)[]): string {
+  const uniq = [...new Set(values.map(String))]
+  const years = uniq.every((v) => isYearLike(v))
+  if (years) uniq.sort((a, b) => Number(a) - Number(b))
+  if (years && uniq.length >= 3) {
+    const nums = uniq.map(Number)
+    if (nums.every((n, i) => i === 0 || n === nums[i - 1] + 1)) return `${uniq[0]} to ${uniq[uniq.length - 1]}`
+  }
+  if (uniq.length <= 1) return uniq.join('')
+  return `${uniq.slice(0, -1).join(', ')} and ${uniq[uniq.length - 1]}`
+}
+
 export function ordinal(n: number): string {
   const mod100 = n % 100
   if (mod100 >= 11 && mod100 <= 13) return `${n}th`

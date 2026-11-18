@@ -1,220 +1,426 @@
+// The Methods page: how the numbers are built, every formula in plain words
+// and math, how ranks are counted, the choices that change what readers see,
+// the sources and a data dictionary built from data/MANIFEST.csv, the code
+// and how we used AI. Every statement comes from the repository's own files
+// (analysis/, DECISIONS.md, SOURCES.md, CLAUDE.md, WORKFLOW.md).
+// Site text rule: plain English, no em dashes, no semicolons, no internal ids.
+
 import { Link } from 'react-router'
 import { Markdown } from '../components/Markdown'
-import { PageHeader, Placeholder, PrevNext } from '../components/PageParts'
-import { parseCsv } from '../lib/csv'
+import { PageHeader, PrevNext } from '../components/PageParts'
 import { loadText } from '../lib/data'
-import { formatDate } from '../lib/format'
 import { useAsync, usePageTitle } from '../lib/hooks'
 import { METHODS_PATH, PROMPT_LOG_PATH } from '../lib/pages'
 import { useSiteData } from '../lib/useSiteData'
+import { ChartIdLink } from './methods/ChartIdLink'
+import { DataDictionary } from './methods/DataDictionary'
+import { Formulas, SectionLink } from './methods/Formulas'
+import { Formula, Frac, O, T, V } from './methods/math'
+import { REPO_URL, repoFile, repoFolder, shortRepo } from './repo'
+import { useHashScroll } from './useHashScroll'
+import './docPages.css'
 
-interface ManifestRow {
-  file: string
-  source: string
-  url: string
-  retrieved: string
-  rows: string
-  notes: string
-}
+const ON_THIS_PAGE = [
+  { id: 'how-built', label: 'How the numbers are built' },
+  { id: 'formulas', label: 'Formulas' },
+  { id: 'ranks', label: 'Ranks' },
+  { id: 'choices', label: 'Choices we made' },
+  { id: 'sources', label: 'Data sources' },
+  { id: 'data-dictionary', label: 'Data dictionary' },
+  { id: 'code', label: 'Code' },
+  { id: 'ai', label: 'How we used AI' },
+]
 
-const CODE_GROUP = 'Made by our code (no download link)'
-const isWebLink = (url: string) => /^https?:\/\//i.test(url)
-
-/** Group key: the site's main domain (api.worldbank.org and data.worldbank.org become worldbank.org). */
-function groupOf(url: string): string {
-  if (!isWebLink(url)) return CODE_GROUP
-  try {
-    const parts = new URL(url).hostname.replace(/^www\./, '').split('.')
-    return parts.length > 2 ? parts.slice(-2).join('.') : parts.join('.')
-  } catch {
-    return CODE_GROUP
-  }
-}
-
-/** Short link text: host plus the last part of the path. */
-function shortUrl(url: string): string {
-  try {
-    const u = new URL(url)
-    const last = decodeURIComponent(u.pathname.split('/').filter(Boolean).pop() ?? '')
-    const text = last ? `${u.hostname.replace(/^www\./, '')}/…/${last}` : u.hostname.replace(/^www\./, '')
-    return text.length > 60 ? `${text.slice(0, 57)}…` : text
-  } catch {
-    return url
-  }
-}
-
-function listNames(names: string[], max = 3): string {
-  if (names.length <= max) return names.join(', ')
-  return `${names.slice(0, max).join(', ')} and ${names.length - max} more`
-}
-
-function toRows(csv: string[][]): ManifestRow[] {
-  const [header, ...rows] = csv
-  if (!header) return []
-  const col = (name: string) => header.findIndex((h) => h.trim().toLowerCase() === name)
-  const idx = {
-    file: col('file'),
-    source: col('source'),
-    url: col('url'),
-    retrieved: col('retrieved'),
-    rows: col('rows'),
-    notes: col('notes'),
-  }
-  const at = (r: string[], i: number) => (i >= 0 ? (r[i] ?? '').trim() : '')
-  return rows.map((r) => ({
-    file: at(r, idx.file),
-    source: at(r, idx.source) || 'Source not given',
-    url: at(r, idx.url),
-    retrieved: at(r, idx.retrieved),
-    rows: at(r, idx.rows),
-    notes: at(r, idx.notes),
-  }))
-}
-
-/**
- * Data dictionary built from data/MANIFEST.csv (file, source, url, retrieved,
- * rows, notes), grouped by website so a long list stays readable. Rows whose
- * "url" is not a web link (files our scripts made) form their own last group.
- */
-function ManifestTable({ path }: { path: string | null }) {
-  const state = useAsync(async () => (path ? toRows(parseCsv((await loadText(path)) ?? '')) : null), [path])
-  if (!path) return <Placeholder>The data file list (data/MANIFEST.csv) is not in the site yet.</Placeholder>
-  if (state.status === 'loading') return <p className="loading-text">Loading the data file list…</p>
-  if (state.status === 'error' || !state.value) return <Placeholder>The data file list could not be read.</Placeholder>
-  const rows = state.value
-  if (rows.length === 0) return <Placeholder>No raw data files are logged in data/MANIFEST.csv yet.</Placeholder>
-
-  const groups = new Map<string, ManifestRow[]>()
-  for (const r of rows) {
-    const key = groupOf(r.url)
-    groups.set(key, [...(groups.get(key) ?? []), r])
-  }
-  const sorted = [...groups.entries()].sort((a, b) =>
-    a[0] === CODE_GROUP ? 1 : b[0] === CODE_GROUP ? -1 : a[0].localeCompare(b[0]),
-  )
-  const sites = sorted.filter(([k]) => k !== CODE_GROUP).length
-
+function HowBuilt() {
   return (
-    <div className="manifest">
-      <p className="manifest-summary">
-        {rows.length} {rows.length === 1 ? 'file' : 'files'} from {sites} {sites === 1 ? 'website' : 'websites'}. Open a
-        website to see its files, links and download dates.
-      </p>
-      {sorted.map(([group, list]) => {
-        const dates = [...new Set(list.map((r) => r.retrieved).filter(Boolean))].sort()
-        const when = dates.length
-          ? dates.length === 1
-            ? formatDate(dates[0])
-            : `${formatDate(dates[0])} to ${formatDate(dates[dates.length - 1])}`
-          : 'date not given'
-        const sources = [...new Set(list.map((r) => r.source))]
-        return (
-          <details key={group} className="manifest-group">
-            <summary>
-              <span className="manifest-source">{group}</span>
-              <span className="manifest-meta">
-                {list.length} {list.length === 1 ? 'file' : 'files'}, {group === CODE_GROUP ? 'made' : 'downloaded'} {when}
-              </span>
-              <span className="manifest-names">{listNames(sources)}</span>
-            </summary>
-            <div className="table-scroll" role="region" aria-label={`Files from ${group}`} tabIndex={0}>
-              <table className="data-table manifest-table">
-                <thead>
-                  <tr>
-                    <th scope="col">File</th>
-                    <th scope="col">Source</th>
-                    <th scope="col">{group === CODE_GROUP ? 'Made by' : 'Link'}</th>
-                    <th scope="col">Date</th>
-                    <th scope="col" className="num">
-                      Rows
-                    </th>
-                    <th scope="col">Notes</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {list.map((r, i) => (
-                    <tr key={i}>
-                      <th scope="row">
-                        <code>{r.file}</code>
-                      </th>
-                      <td>{r.source}</td>
-                      <td className="manifest-link">
-                        {isWebLink(r.url) ? (
-                          <a href={r.url} target="_blank" rel="noopener noreferrer" title={r.url}>
-                            {shortUrl(r.url)}
-                          </a>
-                        ) : (
-                          <code>{r.url || 'not given'}</code>
-                        )}
-                      </td>
-                      <td className="nowrap">{formatDate(r.retrieved)}</td>
-                      <td className="num">{r.rows}</td>
-                      <td>{r.notes}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </details>
-        )
-      })}
-    </div>
+    <section className="methods-section" id="how-built" aria-labelledby="how-built-heading">
+      <h2 id="how-built-heading">How the numbers are built</h2>
+      <div className="prose">
+        <p>Every number on this site comes from one chain of files, and none is typed in from memory.</p>
+        <ol className="steps">
+          <li>
+            <strong>Download.</strong> Each raw file is saved unchanged in a <code>data/raw</code> folder and logged
+            in <code>data/MANIFEST.csv</code> with its source, web address, download date and row count. The{' '}
+            <a href="#data-dictionary">data dictionary</a> below is built from that file.
+          </li>
+          <li>
+            <strong>Clean.</strong> Scripts turn the raw files into tidy tables in <code>data/clean</code>, with one
+            row per country and year, or per country, partner, product and year.
+          </li>
+          <li>
+            <strong>Analyze.</strong> For each section, Python scripts in <code>analysis/</code> compute every number
+            from the clean tables and write one chart file per chart in <code>charts/</code>. A chart file holds the
+            numbers, axis labels with units, the sources with their links and download dates, a footnote and a
+            takeaway. A few dated facts, such as the year an agreement came into force, are quoted from saved source
+            documents with the page cited.
+          </li>
+          <li>
+            <strong>Check.</strong> Before every build, a validator (<code>scripts/validate_charts.py</code>) stops
+            the site from building if a chart file misses a required field or cites a website outside our approved
+            list. Sections 5, 6, 7 and the case study also have a check script that works out the headline numbers a
+            second way and fails if any of them differs.
+          </li>
+          <li>
+            <strong>Publish.</strong> This website draws every chart from those chart files and never changes their
+            numbers.
+          </li>
+        </ol>
+        <p>
+          Page text cites its evidence. A chart id in parentheses after a claim, such as (
+          <ChartIdLink id="s3-openness" />
+          ), names the chart that shows the number. Under each chart you will find its sources with links and
+          download dates, the chart file and the script that made it, so any figure can be traced back to a raw file.
+          Every analysis script can be run again from the clean data and gives the same chart files.
+        </p>
+      </div>
+    </section>
+  )
+}
+
+function Ranks() {
+  return (
+    <section className="methods-section" id="ranks" aria-labelledby="ranks-heading">
+      <h2 id="ranks-heading">How ranks are counted</h2>
+      <div className="prose">
+        <p>
+          The course asks where Senegal stands in the world and in its region, so most measures come with two ranks.
+          They all follow the same rules.
+        </p>
+        <ul>
+          <li>
+            <strong>1 is the best,</strong> in the direction each chart states: 1 = most open, 1 = most diversified,
+            1 = lowest tariff, and so on. Where a measure has no better or worse direction, such as foreign content in
+            exports, 1 is simply the highest, and the chart says so.
+          </li>
+          <li>
+            <strong>Every rank says “of N”.</strong> N is the number of economies with a value that year. World Bank
+            aggregates, such as Sub-Saharan Africa or the world, are never ranked.
+          </li>
+          <li>
+            <strong>Two ranks:</strong> one among all economies and one among the World Bank&apos;s Sub-Saharan
+            Africa group. The regional N counts only the Sub-Saharan economies with a value.
+          </li>
+          <li>
+            <strong>Ties share the better rank.</strong> Two economies tied for 3rd are both 3rd, and the next one is
+            5th. The <SectionLink k="s7">trade policy page</SectionLink> also gives the size of each tie, because
+            every country on the ECOWAS common external tariff has the same average tariff.
+          </li>
+          <li>
+            <strong>We compute the ranks ourselves</strong> from the published values. The one exception is the old
+            Doing Business rank, which is the World Bank&apos;s own. Governance ranks come from the WGI estimate,
+            because the World Bank no longer publishes percentile ranks.
+          </li>
+          <li>
+            <strong>Value chains:</strong> OECD TiVA covers only eight Sub-Saharan economies, so regional ranks there
+            are out of 8.
+          </li>
+          <li>
+            <strong>Tariffs:</strong> the European Union counts once, as it does in the WTO&apos;s tariff profiles.
+          </li>
+        </ul>
+        <p>
+          In math, an economy&apos;s rank is 1 plus the number of economies with a strictly better value, which is why
+          tied economies share the better rank.
+        </p>
+      </div>
+      <Formula
+        label="rank"
+        lines={[
+          <>
+            <V b="rank" s="c" />
+            <O o="=" />
+            <T t="1" />
+            <O o="+" />
+            <T t="number of economies ahead of c" />
+          </>,
+        ]}
+      />
+      <h3 id="top-quarter">Top quarter</h3>
+      <div className="prose">
+        <p>Senegal is in the top quarter of a ranking when its rank divided by N is 0.25 or less.</p>
+      </div>
+      <Formula
+        label="top-quarter"
+        lines={[
+          <>
+            <Frac n={<V b="rank" s="c" />} d={<T t="N" />} />
+            <O o="≤" />
+            <T t="0.25" />
+          </>,
+        ]}
+      />
+      <h3 id="fdi-rank-rule">The FDI rank rule</h3>
+      <div className="prose">
+        <p>
+          FDI ranks leave out economies with fewer than 1 million people and the 24 financial centres and investment
+          hubs that UNCTAD names in its World Investment Report. One project can swing a tiny economy&apos;s ratio,
+          and FDI in a hub is mostly money passing through holding companies. The United Kingdom, which UNCTAD calls
+          both a large market and a hub, stays in. Every FDI rank is also shown for all economies with no exclusions,
+          and the excluded economies are listed with their sources (<ChartIdLink id="s6-rank-exclusions" />).
+        </p>
+      </div>
+    </section>
+  )
+}
+
+function Choices() {
+  return (
+    <section className="methods-section" id="choices" aria-labelledby="choices-heading">
+      <h2 id="choices-heading">Choices that change what you see</h2>
+      <div className="prose">
+        <p>Some data questions have more than one reasonable answer. These are the choices we made.</p>
+        <ul>
+          <li>
+            <strong>One GDP for every share of GDP.</strong> Every “% of GDP” uses the World Bank&apos;s GDP,
+            including FDI, where we divide UNCTAD&apos;s dollar figures by World Bank GDP. The one exception is the
+            case study&apos;s debt and current account ratios, which keep the GDP of the IMF, World Bank or BCEAO
+            source they come from, with a footnote on each chart.
+          </li>
+          <li>
+            <strong>Trade totals from the World Bank, trade detail from BACI.</strong> Openness and the trade balance
+            use World Bank figures. Products, partners, RCA and the gravity regression use CEPII BACI, which starts in
+            2003 for Senegal. BACI&apos;s imports for Senegal run well above the World Bank&apos;s (
+            <ChartIdLink id="s3-baci-vs-wdi" />
+            ), so we use BACI for shares and the World Bank for totals.
+          </li>
+          <li>
+            <strong>2025 FDI is preliminary.</strong> The 2025 FDI value is drawn apart and marked preliminary until
+            the central bank confirms it (<ChartIdLink id="s6-inflows-gdp" />).
+          </li>
+          <li>
+            <strong>Value chains: OECD TiVA first.</strong> TiVA 2025 is the main source for Senegal and Côte
+            d&apos;Ivoire. UNCTAD-Eora fills in Ghana and Mali, always with a warning, because its export totals for
+            West Africa are far below the World Bank&apos;s. The two sources disagree on whether Senegal sits upstream
+            or downstream, so we show both and never call Senegal upstream from Eora alone (
+            <ChartIdLink id="s5-sources-disagree" />
+            ).
+          </li>
+          <li>
+            <strong>Two poverty lines.</strong> Poverty is shown at the World Bank&apos;s current line of $3.00 a day
+            and at the $2.15 line in the course guidelines, in separate charts, until the professor says which she
+            prefers. The fall from 2011 to 2018 spans a change of household survey, so it is not a clean trend (
+            <ChartIdLink id="s2-poverty-215" />, <ChartIdLink id="s2-poverty-300" />
+            ).
+          </li>
+          <li>
+            <strong>Business climate.</strong> The World Bank&apos;s B-READY 2025 is the main measure. It has no
+            overall rank, so we show its pillar scores. Doing Business 2020 appears only as old context, because the
+            World Bank stopped it in 2021 after data irregularities (<ChartIdLink id="s2-doing-business" />).
+          </li>
+          <li>
+            <strong>Logistics.</strong> Senegal is not in the 2023 Logistics Performance Index, so its latest LPI is
+            from 2018 (<ChartIdLink id="s2-lpi-trend" />).
+          </li>
+          <li>
+            <strong>Election details left out.</strong> Vote shares, seats and party names appear only in news
+            reports, which we do not use as sources, so the country profile leaves them out and names the president
+            from a World Bank source.
+          </li>
+          <li>
+            <strong>Mali stays a comparison country,</strong> with a caveat on its 2003 and 2024 BACI trade figures
+            where charts use them.
+          </li>
+          <li>
+            <strong>Gravity distances.</strong> Distances come from World Bank capital coordinates until the professor
+            clears the CEPII Gravity dataset. The few partners without coordinates are left out (
+            <ChartIdLink id="gravity-coefficients" />
+            ).
+          </li>
+        </ul>
+        <p>
+          The <a href="#top-quarter">top quarter rule</a> and the <a href="#fdi-rank-rule">FDI rank rule</a> are under
+          How ranks are counted.
+        </p>
+      </div>
+    </section>
+  )
+}
+
+/** manifestPath is undefined while the site index is still loading. */
+function Sources({ manifestPath }: { manifestPath: string | null | undefined }) {
+  return (
+    <section className="methods-section" id="sources" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Data sources</h2>
+      <div className="prose">
+        <p>
+          We use only sources that Professor Ramondo approved in class or that we clear with her first. The approved
+          sources we use are the World Bank (World Development Indicators, Worldwide Governance Indicators, B-READY and
+          the old Doing Business, the Logistics Performance Index and WITS), the IMF, the OECD (including TiVA), UNCTAD
+          (UNCTADstat, the World Investment Report, the investment treaty navigator and TRAINS), the WTO, UN Comtrade,
+          CEPII BACI, DESTA, the Penn World Table, UNDP, Transparency International, UNCTAD-Eora, and two national
+          sources: ANSD, Senegal&apos;s statistics agency, and BCEAO, the central bank of the West African Economic
+          and Monetary Union. The full list is in{' '}
+          <a href={repoFile('SOURCES.md')} target="_blank" rel="noopener noreferrer">
+            SOURCES.md
+          </a>
+          .
+        </p>
+        <h3 id="pending">Waiting for the professor</h3>
+        <p>
+          Three questions wait for Professor Ramondo&apos;s answer. Until she replies, the site uses an approved
+          fallback and marks the facts and charts that depend on them as pending clearance.
+        </p>
+        <ul>
+          <li>
+            <strong>Which poverty line she prefers,</strong> the $2.15 line in the course guidelines or the World
+            Bank&apos;s current $3.00 line. Until then both are shown.
+          </li>
+          <li>
+            <strong>The CEPII Gravity dataset</strong> for distances and a shared-language dummy. Until then distances
+            come from World Bank capital coordinates, and the language dummy is not estimated.
+          </li>
+          <li>
+            <strong>Official texts, used only for dates and legal status:</strong> the ECOWAS Commission, the African
+            Union and AfCFTA Secretariat, the US Trade Representative and the Federal Register, and Senegal&apos;s
+            Journal officiel through FAOLEX. Until then their facts carry a pending clearance note, with an approved
+            fallback where one exists, such as the BCEAO for the date three countries left ECOWAS and the WTO for
+            AGOA.
+          </li>
+        </ul>
+        <h3 id="not-used">Not used</h3>
+        <p>
+          Two early downloads were dropped: the World Customs Organization&apos;s HS table (we use the WITS section
+          names instead) and Natural Earth (it was only a check on capital coordinates). We never cite news reports or
+          Wikipedia, and we never use a number an AI states without a raw file behind it.
+        </p>
+        <h3 id="data-dictionary">Data dictionary</h3>
+        <p>
+          This list is built from <code>data/MANIFEST.csv</code> every time the site is built, so it always matches
+          the repository. Raw downloads are grouped by who published them, with their download dates and each
+          source&apos;s approval status. The last group lists the tidy tables our scripts made from the downloads,
+          which the analysis code reads. The notes are copied from the manifest as written, so some of them name the
+          internal build step that made a file.
+        </p>
+      </div>
+      {manifestPath === undefined ? (
+        <p className="loading-text">Loading the data file list…</p>
+      ) : (
+        <DataDictionary path={manifestPath} />
+      )}
+    </section>
+  )
+}
+
+function Code() {
+  return (
+    <section className="methods-section" id="code" aria-labelledby="code-heading">
+      <h2 id="code-heading">Code</h2>
+      <div className="prose">
+        <p>
+          The code, the chart files, the clean data and the manifest of raw files are in our project repository:{' '}
+          <a href={REPO_URL} target="_blank" rel="noopener noreferrer">
+            {shortRepo()}
+          </a>
+          .
+        </p>
+        <ul>
+          <li>
+            The analysis scripts are in{' '}
+            <a href={repoFolder('analysis')} target="_blank" rel="noopener noreferrer">
+              <code>analysis/</code>
+            </a>
+            , one folder per section, and each section has a <code>takeaways.md</code> that answers the course
+            questions in plain words.
+          </li>
+          <li>
+            To rebuild a section&apos;s charts, run its scripts from the repository root, for example{' '}
+            <code>.venv/bin/python analysis/s3/run_all.py</code>, or{' '}
+            <code>.venv/bin/python analysis/gravity/gravity.py</code> for the gravity regression. Then{' '}
+            <code>python3 scripts/validate_charts.py</code> checks every chart file, and <code>npm run build</code> in
+            the <code>app</code> folder builds this site.
+          </li>
+          <li>
+            The largest raw downloads, such as the CEPII BACI trade archive, are too big to keep in the repository.
+            The manifest still lists their web addresses, so they can be downloaded again.
+          </li>
+        </ul>
+      </div>
+    </section>
+  )
+}
+
+function HowWeUsedAI() {
+  return (
+    <section className="methods-section" id="ai" aria-labelledby="ai-heading">
+      <h2 id="ai-heading">How we used AI</h2>
+      <div className="prose">
+        <p>
+          AI agents did the production work on this project under Cayden&apos;s direction. They downloaded and cleaned
+          the data, wrote the analysis code, drafted the page text and built this website. Cayden approved the key
+          decisions at review gates, and the group reviews the site in three rounds. The first data pull ran in a
+          Claude.ai session and everything since in Claude Code, on Anthropic&apos;s Claude models: Opus 5.5 for most
+          tasks and Fable 5.1 for the deepest analysis.
+        </p>
+        <ul>
+          <li>
+            <strong>Every prompt is logged.</strong> A hook appends every prompt typed into Claude Code, and every
+            prompt Claude sends to a helper agent, to <code>prompt-log/PROMPTS.md</code> with the time and the author.
+            A work queue script starts each round of agents with the same one-line prompt, so that line appears many
+            times. Prompts used in other AI tools are pasted into <code>prompt-log/OTHER-TOOLS.md</code> by hand.
+          </li>
+          <li>
+            <strong>Written rules for every agent.</strong> Every number must trace to a raw file, only approved
+            sources may be used, every chart must pass the validator, and agents never sign in anywhere.
+          </li>
+          <li>
+            <strong>Checks on AI output.</strong> The validator and the check scripts test the work as it is built,
+            and independent checker agents test it again before we submit. AI mistakes we catch are written up, and
+            after Cayden&apos;s review they go into{' '}
+            <code>AI-CHECKS.md</code> with our own take on each one.
+          </li>
+        </ul>
+        <p>
+          Both files are on the <Link to={PROMPT_LOG_PATH}>Prompt Log</Link> page, which also explains{' '}
+          <Link to={`${PROMPT_LOG_PATH}#how-we-check`}>how we check AI output</Link>. You can read our{' '}
+          <Link to={`${PROMPT_LOG_PATH}#ai-checks`}>AI checks</Link> there and download every file.
+        </p>
+      </div>
+    </section>
   )
 }
 
 export function MethodsPage() {
   usePageTitle('Methods')
   const { index } = useSiteData()
+  // Optional extra text from content/methods.md, shown above the sections when the file exists.
   const hasText = !!index?.content.includes('methods')
   const text = useAsync(() => (hasText ? loadText('content/methods.md') : Promise.resolve(null)), [hasText])
-  const repo = import.meta.env.VITE_REPO_URL
+  useHashScroll(!!index)
 
   return (
-    <article className="page">
+    <article className="page page-methods">
       <PageHeader
         kicker="Methods"
         title="Methods and data"
-        lead="How we built the charts: the formulas, every data source with its link and download date, and how we used AI."
+        lead="How we built every chart on this site: where the data come from, how each measure is computed, how ranks are counted, and how we used AI."
       />
+      {text.status === 'ready' && text.value && <Markdown text={text.value} />}
+      <nav className="toc" aria-label="On this page">
+        <ul>
+          {ON_THIS_PAGE.map((s) => (
+            <li key={s.id}>
+              <a href={`#${s.id}`}>{s.label}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
 
-      {text.status === 'ready' && text.value ? (
-        <Markdown text={text.value} />
-      ) : (
-        index &&
-        !hasText && <Placeholder>The formulas behind every measure on this site will be written up here.</Placeholder>
-      )}
-
-      <section aria-labelledby="sources-heading">
-        <h2 id="sources-heading">Data sources</h2>
-        <p>Every raw data file we downloaded, with where it came from and when.</p>
-        {index && <ManifestTable path={index.docs.manifest} />}
+      <HowBuilt />
+      <section className="methods-section" id="formulas" aria-labelledby="formulas-heading">
+        <h2 id="formulas-heading">Formulas</h2>
+        <div className="prose">
+          <p>
+            Each measure in plain words, then in math. Under each formula: what the symbols mean, the page that shows
+            the measure and the script that computes it.
+          </p>
+        </div>
+        <Formulas />
       </section>
-
-      <section aria-labelledby="code-heading">
-        <h2 id="code-heading">Code</h2>
-        <p>
-          Every chart is drawn from one chart file in <code>charts/</code>, and each chart names the script that made it.{' '}
-          {repo ? (
-            <>
-              The code, the chart files and the list of raw data files are{' '}
-              <a href={repo} target="_blank" rel="noopener noreferrer">
-                on GitHub
-              </a>
-              .
-            </>
-          ) : (
-            <>The code, the chart files and the list of raw data files are in the project repository.</>
-          )}
-        </p>
-      </section>
-
-      <section aria-labelledby="ai-heading">
-        <h2 id="ai-heading">How we used AI</h2>
-        <p>
-          The prompts we gave AI tools and our record of the AI mistakes we caught are on the{' '}
-          <Link to={PROMPT_LOG_PATH}>Prompt Log</Link> page.
-        </p>
-      </section>
+      <Ranks />
+      <Choices />
+      <Sources manifestPath={index ? index.docs.manifest : undefined} />
+      <Code />
+      <HowWeUsedAI />
 
       <PrevNext path={METHODS_PATH} />
     </article>

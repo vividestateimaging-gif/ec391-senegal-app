@@ -5,7 +5,11 @@ Run from app/:  python3 tests/make_fixtures.py
 
 The three mock charts in app/mock/ cover line, heatmap and radar. These
 fixtures cover the other chart types (bar, horizontal bar, stacked bar,
-scatter, table, treemap) and three broken files that must show the error box.
+scatter, table, treemap), three broken files that must show the error box,
+and the optional fields the app draws (T4.1a): forecast series with
+preliminary_x, preliminary continuation series, events with and without a y,
+reference lines, "YYYY-MM" months, long string x labels, a rank with no
+worldwide rank, pending_clearance and checklist ids in rubric_rows.
 All values are invented. They are never copied into charts/ and never appear
 in a production build.
 """
@@ -101,6 +105,98 @@ def all_fixtures():
             {"labels": ["Test total", "Part A", "Part B", "Part A1", "Part A2"],
              "parents": ["", "Test total", "Test total", "Part A", "Part A"],
              "values": [100, 60, 40, 25, 35]},
+        ),
+        # Optional fields the app draws (T4.1a). All on the case study page.
+        fixture(
+            "fixture-forecast", "9", "line", "forecast series, estimate years, one event line",
+            {"series": [
+                {"name": "Senegal", "iso3": "SEN", "x": list(range(2015, 2026)),
+                 "y": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]},
+                {"name": "Senegal outlook (test)", "iso3": "SEN", "x": [2023, 2024, 2025, 2026, 2027, 2028],
+                 "y": [10, 11, 13, 14, 15, 16], "dash": "dot", "forecast": True},
+                {"name": "Côte d'Ivoire", "iso3": "CIV", "x": list(range(2015, 2026)),
+                 "y": [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]},
+            ]},
+            x_label="Year", y_label="Invented level (test units)",
+            preliminary_x=[2025, 2026, 2027, 2028],
+            events=[{"id": "t1", "x": 2021, "date": "2021-06-11", "label": "Test line event",
+                     "description": "Invented event drawn as a dotted vertical line.", "priority": "core",
+                     "sources": ["TEST FIXTURE SOURCE"]}],
+            rank={"global": None, "global_n": 0, "regional": 3, "regional_n": 9, "year": 2025,
+                  "index": "Test index (1 = best, region only)"},
+            pending_clearance=["G1.8"],
+            rubric_rows=["9.2", "X2"],
+        ),
+        fixture(
+            "fixture-preliminary", "9", "line", "a preliminary point that keeps its country color",
+            {"series": [
+                {"name": "Senegal", "iso3": "SEN", "x": list(range(2018, 2025)), "y": [1, 2, 3, 4, 5, 6, 7]},
+                {"name": "Senegal, 2025 preliminary", "iso3": "SEN", "x": [2024, 2025], "y": [7, 2],
+                 "preliminary": True, "dash": "dot"},
+                {"name": "Côte d'Ivoire", "iso3": "CIV", "x": list(range(2018, 2026)), "y": [4, 4, 4, 4, 4, 4, 4, 5]},
+            ]},
+            x_label="Year", y_label="Invented share (test units)",
+            preliminary_x=[2025],
+            pending_clearance=["T9.9"],
+        ),
+        fixture(
+            "fixture-prelim-bar", "9", "stacked_bar", "a lighter hatched preliminary bar",
+            {"series": [
+                {"name": "Senegal, final data", "iso3": "SEN", "x": [2021, 2022, 2023, 2024], "y": [3, 4, 5, 6]},
+                {"name": "Senegal, 2025 preliminary", "iso3": "SEN", "x": [2025], "y": [1], "preliminary": True},
+            ]},
+            x_label="Year", y_label="Invented flow (test units)",
+            preliminary_x=[2025],
+        ),
+        fixture(
+            "fixture-monthly", "9", "stacked_bar", "months written YYYY-MM, a dashed line over bars, three events",
+            {"series": [
+                {"name": "Test part one", "iso3": "SEN",
+                 "x": [f"{y}-{m:02d}" for y in (2024, 2025) for m in range(1, 13)][:18],
+                 "y": [None, None] + [float(v % 5 + 1) for v in range(16)]},
+                {"name": "Test part two", "iso3": "SEN",
+                 "x": [f"{y}-{m:02d}" for y in (2024, 2025) for m in range(1, 13)][:18],
+                 "y": [2.0] * 18},
+                {"name": "Test line over the bars", "iso3": "SEN", "dash": "dot",
+                 "x": [f"{y}-{m:02d}" for y in (2024, 2025) for m in range(1, 13)][:18],
+                 "y": [4.0] * 18},
+            ]},
+            x_label="Month", y_label="Invented value (test units)",
+            events=[
+                {"id": "m1", "x": "2024-03", "date": "2024-03-05", "label": "Test month event one",
+                 "description": "Invented.", "priority": "core", "sources": []},
+                {"id": "m2", "x": "2024-09", "date": "2024-09", "label": "Test month event two",
+                 "description": "Invented.", "priority": "core", "sources": []},
+                {"id": "m3", "x": "2025-02", "date": "2025-02", "label": "Test month event three",
+                 "description": "Invented.", "priority": "core", "sources": []},
+            ],
+        ),
+        fixture(
+            "fixture-points", "9", "line", "numbered events on the line and a reference line",
+            {"series": [{"name": "Senegal", "iso3": "SEN", "x": list(range(2000, 2011)),
+                         "y": [10, 9, 8, 9, 10, 11, 12, 13, 14, 15, 16]}]},
+            x_label="Year", y_label="Invented income (test units)",
+            events=[
+                {"id": "p1", "x": 2000, "date": "2000", "label": "Test first point", "description": "Invented.",
+                 "priority": "core", "y": 10, "same_year_index": 0, "sources": []},
+                {"id": "p2", "x": 2002, "date": "3 Mar 2002", "label": "Test low point", "description": "Invented.",
+                 "priority": "core", "y": 8, "same_year_index": 0, "sources": []},
+                {"id": "p3", "x": 2010, "date": "2010", "label": "Test same year A", "description": "Invented.",
+                 "priority": "core", "y": 16, "same_year_index": 0, "sources": []},
+                {"id": "p4", "x": 2010, "date": "2010", "label": "Test same year B", "description": "Invented.",
+                 "priority": "optional", "y": 16, "same_year_index": 1, "sources": []},
+            ],
+            reference_lines=[{"axis": "y", "value": 10, "label": "Test 2000 level"}],
+        ),
+        fixture(
+            "fixture-mixed-x", "9", "stacked_bar", "year labels plus one long text label",
+            {"series": [
+                {"name": "Test product one", "iso3": "SEN",
+                 "x": ["2021", "2022", "2023", "2024", "2025 (test country's own report)"], "y": [1, 2, 3, 4, 5]},
+                {"name": "Test product two", "iso3": "SEN",
+                 "x": ["2021", "2022", "2023", "2024", "2025 (test country's own report)"], "y": [2, 2, 2, 2, 2]},
+            ]},
+            x_label="Year (2025 = the test report)", y_label="Invented exports (test units)",
         ),
         # Broken files. Each one must show the visible error box.
         {

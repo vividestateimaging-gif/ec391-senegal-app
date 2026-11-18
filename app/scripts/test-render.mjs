@@ -21,6 +21,7 @@ import { chromium } from 'playwright-core'
 import { build, preview } from 'vite'
 
 const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+const ROOT = path.resolve(APP, '..')
 const OUT_DIR = 'dist-test'
 const SHOTS = path.join(APP, 'test-output')
 const PORT = Number(process.env.TEST_PORT || 4179)
@@ -363,7 +364,11 @@ async function intercepted(browser) {
       const kids = [...block.querySelectorAll(':scope > .prose, :scope > figure, :scope > .chart-list')]
       return kids.map((k) => (k.matches('figure') ? `chart:${k.id}` : k.className))
     })
-    check('page text: "# heading" becomes an h2', (await page.locator('#trade .prose h2').first().textContent()) === 'Test heading from a content file')
+    check(
+      'page text: the "# heading" becomes the page title (one h1, not repeated in the text)',
+      (await page.locator('h1').textContent()) === 'Test heading from a content file' &&
+        (await page.locator('#trade .prose', { hasText: 'Test heading from a content file' }).count()) === 0,
+    )
     check('page text: [[chart:id]] places the chart between paragraphs', JSON.stringify(order.slice(0, 3)) === JSON.stringify(['prose', 'chart:chart-mock-line', 'prose']), order.join(' > '))
     check('page text: charts not placed in the text follow it', order[order.length - 1] === 'chart-list', order.join(' > '))
     check('page text: Markdown tables render', (await page.locator('#trade .prose table.data-table').count()) === 1)
@@ -526,6 +531,247 @@ async function mobile(browser) {
   await context.close()
 }
 
+// ---------- Optional chart fields (T4.1a) ----------
+
+/** Plot details the field checks need: traces, shapes, annotations, keys and notes. */
+async function inspectFields(page, id) {
+  return page.evaluate((cid) => {
+    const fig = document.getElementById(`chart-${cid}`)
+    if (!fig) return null
+    const plot = fig.querySelector('.js-plotly-plot')
+    const txt = (s) => fig.querySelector(s)?.textContent?.replace(/\s+/g, ' ').trim() ?? null
+    const tables = [...fig.querySelectorAll('.table-view .table-scroll')]
+    return {
+      state: fig.dataset.state,
+      traces: plot
+        ? plot.data.map((t) => ({
+            name: t.name ?? null,
+            type: t.type,
+            mode: t.mode ?? null,
+            showlegend: t.showlegend !== false,
+            hoverinfo: t.hoverinfo ?? null,
+            dash: t.line?.dash ?? null,
+            lineColor: t.line?.color ?? null,
+            markerColor: t.marker?.color ?? null,
+            symbol: t.marker?.symbol ?? null,
+            pattern: t.marker?.pattern ?? null,
+            x: t.x ?? null,
+            y: t.y ?? null,
+            customdata: t.customdata ?? null,
+          }))
+        : [],
+      shapes: (plot?.layout?.shapes ?? []).map((s) => ({ xref: s.xref, yref: s.yref, x0: s.x0, y0: s.y0, dash: s.line?.dash ?? null })),
+      annotations: (plot?.layout?.annotations ?? []).map((a) => ({ text: a.text, textangle: a.textangle ?? 0 })),
+      xtype: plot?._fullLayout?.xaxis?.type ?? null,
+      xticktext: plot?.layout?.xaxis?.ticktext ?? null,
+      prelimNote: txt('.chart-key-prelim'),
+      keyItems: [...fig.querySelectorAll('.chart-events li')].map((li) => ({
+        text: li.textContent.replace(/\s+/g, ' ').trim(),
+        optional: li.classList.contains('is-optional'),
+      })),
+      rank: txt('.chart-rank'),
+      pending: txt('.chart-pending'),
+      meta: txt('.chart-meta'),
+      eventsTableRows: tables[1] ? tables[1].querySelectorAll('tbody tr').length : 0,
+    }
+  }, id)
+}
+
+const byName = (info, name) => info.traces.filter((t) => t.name === name)
+const INTERNAL_ID = /\b(G\d+(\.\d+)?|X\d+|T\d+\.\d+[a-z]?|D\d{1,2})\b/
+
+async function fieldFixtures(browser) {
+  const { context, page, errors } = await openPage(browser)
+  const ids = ['fixture-forecast', 'fixture-preliminary', 'fixture-prelim-bar', 'fixture-monthly', 'fixture-points', 'fixture-mixed-x']
+  await page.goto(`${BASE}/case-study`)
+  await waitCharts(page, ids)
+
+  // Forecast series with preliminary_x: only the forecast series is marked.
+  const f = await inspectFields(page, 'fixture-forecast')
+  check('fields: forecast fixture renders', f?.state === 'ready', f?.state)
+  const outlook = byName(f, 'Senegal outlook (test)')
+  const main = outlook.find((t) => t.showlegend)
+  check('fields: forecast series is dotted', main?.dash === 'dot', main?.dash)
+  check('fields: estimate and forecast years leave the solid part of the forecast line', JSON.stringify(main?.y) === JSON.stringify([10, 11, null, null, null, null]), JSON.stringify(main?.y))
+  const segment = f.traces.find((t) => t.hoverinfo === 'skip' && String(t.name).includes('(estimate or forecast)'))
+  check('fields: lighter dotted segment for the forecast years', !!segment && /^rgba\(.*0\.55\)$/.test(segment.lineColor) && segment.dash === 'dot', JSON.stringify(segment))
+  const open = outlook.find((t) => !t.showlegend && t.mode?.startsWith('markers'))
+  check('fields: open markers with "estimate or forecast" in the tooltip', !!open && String(open.symbol).endsWith('-open') && JSON.stringify(open.x) === '[2025,2026,2027,2028]' && open.customdata.every((c) => c.endsWith('(estimate or forecast)')), JSON.stringify(open))
+  check('fields: series that are not forecasts keep their 2025 point', byName(f, 'Senegal').length === 1 && byName(f, 'Senegal')[0].y.at(-1) === 12 && byName(f, "Côte d'Ivoire").length === 1)
+  check('fields: key line explains the lighter marks', f.prelimNote === 'Lighter dotted lines with open markers are estimates and forecasts (2025 to 2028).', f.prelimNote)
+  check('fields: one event without a y is a dotted vertical line with a rotated label', f.shapes.some((s) => s.xref === 'x' && s.x0 === 2021 && s.dash === 'dot') && f.annotations.some((a) => a.text === 'Test line event' && a.textangle === -90) && f.keyItems.length === 0, JSON.stringify([f.shapes, f.annotations]))
+  check('fields: events table in the table view', f.eventsTableRows === 1, f.eventsTableRows)
+  check('fields: rank with no worldwide rank says so', f.rank?.includes('3rd of 9 in Sub-Saharan Africa') && f.rank.includes('No worldwide rank is available') && !f.rank.includes('worldwide and'), f.rank)
+  check('fields: pending clearance in plain words, no id', f.pending?.includes('CEPII') && !INTERNAL_ID.test(f.pending), f.pending)
+  check('fields: question numbers only, no checklist ids', f.meta?.includes('Answers question 9.2.') && !INTERNAL_ID.test(f.meta), f.meta)
+
+  // preliminary_x without forecast series: every series is marked, and the
+  // "preliminary" continuation series keeps Senegal's color.
+  const p = await inspectFields(page, 'fixture-preliminary')
+  const contin = byName(p, 'Senegal, 2025 preliminary').find((t) => t.showlegend)
+  check('fields: preliminary series keeps the color of the series it continues', contin?.lineColor === COLORS.SEN && contin?.dash === 'dot', JSON.stringify(contin))
+  const civOpen = byName(p, "Côte d'Ivoire").find((t) => !t.showlegend && t.mode?.startsWith('markers'))
+  check('fields: every series is marked when there is no forecast series', JSON.stringify(civOpen?.x) === '[2025]' && civOpen.customdata[0].endsWith('(preliminary)'), JSON.stringify(civOpen))
+  check('fields: key line for preliminary values', p.prelimNote === 'Lighter dotted lines with open markers are preliminary values (2025).', p.prelimNote)
+  check('fields: an unknown pending id gets the general sentence, never the id', p.pending?.includes("waiting for our professor's approval") && !p.pending.includes('T9.9'), p.pending)
+
+  const b = await inspectFields(page, 'fixture-prelim-bar')
+  const bar = byName(b, 'Senegal, 2025 preliminary')[0]
+  check('fields: preliminary bar is lighter and hatched in Senegal blue', Array.isArray(bar?.markerColor) && /^rgba/.test(bar.markerColor[0]) && JSON.stringify(bar.pattern?.shape) === '["/"]' && bar.pattern?.fgcolor === COLORS.SEN, JSON.stringify(bar))
+  check('fields: key line for hatched bars', b.prelimNote === 'Lighter, hatched bars are preliminary (2025).', b.prelimNote)
+
+  const m = await inspectFields(page, 'fixture-monthly')
+  check('fields: "YYYY-MM" months get a date axis', m.xtype === 'date', m.xtype)
+  check('fields: a dashed series in a bar chart is a line over the bars', byName(m, 'Test line over the bars').some((t) => t.type === 'scatter' && t.dash === 'dot') && m.traces.filter((t) => t.type === 'bar').length === 2, JSON.stringify(m.traces.map((t) => [t.name, t.type])))
+  check('fields: three month events, each a line with a rotated label', m.shapes.length === 3 && m.annotations.filter((a) => a.textangle === -90).length === 3, JSON.stringify([m.shapes, m.annotations]))
+
+  const pt = await inspectFields(page, 'fixture-points')
+  const evTrace = pt.traces.find((t) => t.name === 'Events')
+  check('fields: events with a y are markers on the line', evTrace?.x?.length === 4 && !evTrace.showlegend, JSON.stringify(evTrace))
+  check('fields: events are numbered in date order on the chart', ['<b>1</b>', '<b>2</b>', '<b>3</b>', '<b>4</b>'].every((t) => pt.annotations.some((a) => a.text === t)))
+  check('fields: event key lists every event with its date', pt.keyItems.length === 4 && pt.keyItems[0].text.startsWith('1') && pt.keyItems[1].text.includes('3 Mar 2002') && pt.keyItems[3].optional, JSON.stringify(pt.keyItems))
+  check('fields: reference line with its label', pt.shapes.some((s) => s.yref === 'y' && s.y0 === 10) && pt.annotations.some((a) => a.text === 'Test 2000 level'), JSON.stringify(pt.shapes))
+
+  const x = await inspectFields(page, 'fixture-mixed-x')
+  check('fields: a long text x label wraps onto two lines', Array.isArray(x.xticktext) && String(x.xticktext.at(-1)).includes('<br>') && x.xticktext[0] === '2021', JSON.stringify(x.xticktext))
+
+  await page.locator('#chart-fixture-points').scrollIntoViewIfNeeded()
+  await page.locator('#chart-fixture-points').screenshot({ path: path.join(SHOTS, 'desktop-fixture-points.png') })
+  await page.locator('#chart-fixture-forecast').screenshot({ path: path.join(SHOTS, 'desktop-fixture-forecast.png') })
+  check('fields: no console errors', errors.length === 0, errors.join(' || '))
+  await context.close()
+}
+
+// ---------- The real pages wired in T4.1a (T4.1 adds the others to this list) ----------
+
+const REAL_PAGES = [
+  { path: '/profile', content: 's1', section: '1' },
+  { path: '/macro', content: 's2', section: '2' },
+  { path: '/trade-policy', content: 's7', section: '7' },
+  { path: '/case-study', content: 's9', section: '9' },
+]
+
+/** What a page should show, read from the repo: title, "## " headings, placed charts, class links, chart files. */
+function expected(p) {
+  const text = fs.readFileSync(path.join(ROOT, 'content', `${p.content}.md`), 'utf8')
+  const lines = text.split(/\r?\n/)
+  const first = lines.find((l) => l.trim() !== '') ?? ''
+  const title = /^#\s+/.test(first) ? first.replace(/^#\s+/, '').trim().replace(/^\d+\.?\s+(?=\S)/, '') : null
+  const headings = lines.filter((l) => /^##\s+/.test(l)).length
+  const placed = [...text.matchAll(/^[ \t]*\[\[chart:([A-Za-z0-9._-]+)\]\][ \t]*$/gm)].map((m) => m[1])
+  const links = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'class_links.json'), 'utf8'))
+  const classLinks = links.filter((l) => String(l.section) === p.section).length
+  const charts = fs
+    .readdirSync(path.join(ROOT, 'charts'))
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'charts', f), 'utf8')))
+    .filter((c) => String(c.section) === p.section)
+  return { title, headings, placed, classLinks, charts }
+}
+
+async function waitAllCharts(page) {
+  await page.waitForSelector('figure.chart', { timeout: 30000 })
+  await page.waitForFunction(
+    () => [...document.querySelectorAll('figure.chart')].every((f) => f.dataset.state === 'ready' || f.dataset.state === 'error'),
+    null,
+    { timeout: 90000 },
+  )
+}
+
+async function realPages(browser) {
+  for (const p of REAL_PAGES) {
+    const { context, page, errors } = await openPage(browser)
+    const want = expected(p)
+    await page.goto(`${BASE}${p.path}`)
+    await waitAllCharts(page)
+    const got = await page.evaluate(() => {
+      const block = document.querySelector('.page-block')
+      const box = block?.querySelector(':scope > .from-class')
+      const firstH2 = block?.querySelector(':scope > .prose h2')
+      const firstProse = block?.querySelector(':scope > .prose')
+      const follows = (a, b) => !!(a && b && a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING)
+      const sameRefs = [...document.querySelectorAll('.prose a.chart-ref')].filter((a) => a.getAttribute('href').startsWith(location.pathname + '#'))
+      return {
+        h1: document.querySelector('h1')?.textContent ?? null,
+        h1Count: document.querySelectorAll('h1').length,
+        toc: document.querySelectorAll('.page-toc li').length,
+        tocTargetsExist: [...document.querySelectorAll('.page-toc a')].every((a) => !!document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)))),
+        boxes: document.querySelectorAll('.from-class').length,
+        boxItems: box ? box.querySelectorAll('li').length : 0,
+        boxAfterIntro: follows(firstProse, box) && follows(box, firstH2),
+        figures: Object.fromEntries([...document.querySelectorAll('figure.chart')].map((f) => [f.id.replace(/^chart-/, ''), f.dataset.state])),
+        errorBoxes: [...document.querySelectorAll('.chart-error')].map((e) => e.closest('figure')?.id ?? '?').filter((id) => !id.startsWith('chart-fixture-')),
+        appText: [...document.querySelectorAll('.chart-pending, .chart-meta, .chart-rank, .chart-key')].map((e) => e.textContent).join(' | '),
+        refs: document.querySelectorAll('.prose a.chart-ref').length,
+        sameRefsResolve: sameRefs.every((a) => !!document.getElementById(a.getAttribute('href').split('#')[1])),
+        sameRefs: sameRefs.length,
+      }
+    })
+    const label = `${p.path}`
+    check(`${label}: the page title is the page text's title`, want.title === null || (got.h1 === want.title && got.h1Count === 1), `${got.h1} vs ${want.title}`)
+    check(`${label}: "On this page" lists every section and each link has a target`, got.toc === want.headings && got.tocTargetsExist, `${got.toc} of ${want.headings}`)
+    check(`${label}: From class box with all ${want.classLinks} class links, after the opening text`, got.boxes === 1 && got.boxItems === want.classLinks && got.boxAfterIntro, `${got.boxes} boxes, ${got.boxItems} links, after intro: ${got.boxAfterIntro}`)
+    const notDrawn = want.placed.filter((id) => got.figures[id] !== 'ready')
+    check(`${label}: every chart placed in the text is drawn (${want.placed.length})`, want.placed.length > 0 && notDrawn.length === 0, notDrawn.join(', '))
+    const missing = want.charts.map((c) => c.id).filter((id) => !(id in got.figures))
+    check(`${label}: every chart of the section is on the page (${want.charts.length})`, missing.length === 0, missing.join(', '))
+    check(`${label}: no error boxes on real charts`, got.errorBoxes.length === 0, got.errorBoxes.join(', '))
+    check(`${label}: the app prints no internal ids`, !INTERNAL_ID.test(got.appText), (got.appText.match(INTERNAL_ID) ?? []).join(', '))
+    check(`${label}: chart ids in the text link to their charts`, got.refs > 0 && got.sameRefsResolve, `${got.refs} links, ${got.sameRefs} on this page`)
+
+    // Every optional field of every real chart on the page is drawn.
+    const problems = []
+    for (const c of want.charts) {
+      const info = await inspectFields(page, c.id)
+      if (!info || info.state !== 'ready') {
+        problems.push(`${c.id} not ready`)
+        continue
+      }
+      const events = Array.isArray(c.events) ? c.events : []
+      if (events.length && info.eventsTableRows !== events.length) problems.push(`${c.id}: ${info.eventsTableRows} of ${events.length} events listed`)
+      if (events.length && events.every((e) => typeof e.y !== 'number') && info.shapes.filter((s) => s.yref === 'paper').length < events.length) problems.push(`${c.id}: event lines missing`)
+      if (Array.isArray(c.preliminary_x) && c.preliminary_x.length && !info.prelimNote) problems.push(`${c.id}: no key line for preliminary_x`)
+      if (c.rank && c.rank.global === null && !info.rank?.includes('No worldwide rank')) problems.push(`${c.id}: rank without worldwide rank not explained`)
+      if (Array.isArray(c.pending_clearance) && c.pending_clearance.length && (!info.pending || INTERNAL_ID.test(info.pending))) problems.push(`${c.id}: pending clearance missing or shows an id`)
+      const xs = (c.data?.series ?? []).flatMap((s) => s.x ?? [])
+      if (xs.length && xs.every((v) => typeof v === 'string' && /^\d{4}-\d{2}$/.test(v)) && info.xtype !== 'date') problems.push(`${c.id}: months not on a date axis`)
+      if (Array.isArray(c.reference_lines) && c.reference_lines.length && !info.shapes.some((s) => s.yref === 'y' || s.xref === 'x')) problems.push(`${c.id}: reference line missing`)
+      for (const s of c.data?.series ?? []) {
+        if (s.dash && c.type === 'line' && !byName(info, s.name).some((t) => t.dash === s.dash)) problems.push(`${c.id}: ${s.name} not ${s.dash}`)
+      }
+    }
+    check(`${label}: events, preliminary marks, ranks, pending notes, months, guide lines and dashes all drawn`, problems.length === 0, problems.join(' | '))
+    await page.screenshot({ path: path.join(SHOTS, `desktop-real${p.path.replace(/\//g, '-')}-top.png`) })
+    check(`${label}: no console errors`, errors.length === 0, errors.join(' || '))
+    await context.close()
+  }
+
+  // A direct link to a section near the bottom lands on it once the charts above have loaded.
+  {
+    const { context, page, errors } = await openPage(browser)
+    await page.goto(`${BASE}/case-study#limits`)
+    await waitAllCharts(page)
+    await page.waitForTimeout(1500)
+    const top = await page.evaluate(() => document.getElementById('limits')?.getBoundingClientRect().top ?? null)
+    check('direct link to a section (/case-study#limits) scrolls to its heading', top !== null && top >= 0 && top < 200, top)
+    check('direct link to a section: no console errors', errors.length === 0, errors.join(' || '))
+    await context.close()
+  }
+}
+
+async function realPagesPhone(browser) {
+  for (const p of REAL_PAGES) {
+    const { context, page, errors } = await openPage(browser, { mobile: true })
+    await page.goto(`${BASE}${p.path}`)
+    await waitAllCharts(page)
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
+    check(`phone ${p.path}: no sideways scrolling`, overflow <= 1, overflow)
+    await page.screenshot({ path: path.join(SHOTS, `phone-real${p.path.replace(/\//g, '-')}-top.png`) })
+    check(`phone ${p.path}: no console errors`, errors.length === 0, errors.join(' || '))
+    await context.close()
+  }
+}
+
 async function main() {
   const chrome = findChrome()
   if (!chrome) {
@@ -546,8 +792,11 @@ async function main() {
     })
     browser = await chromium.launch({ executablePath: chrome, headless: true, args: ['--no-sandbox'] })
     await desktop(browser)
+    await fieldFixtures(browser)
+    await realPages(browser)
     await intercepted(browser)
     await mobile(browser)
+    await realPagesPhone(browser)
   } catch (e) {
     check('test run finished without crashing', false, e?.stack ?? String(e))
   } finally {

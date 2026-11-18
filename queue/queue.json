@@ -262,9 +262,9 @@
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 3 T3.4",
    "done_when": "content/s3.md to s6.md and content/gravity.md written",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "NOV 18 RESTART: reassigned from Fable to Opus to save Fable for the review window, attempts reset. Resume from reviews/3/T3.4.md and the drafts already in content/s3.md and content/gravity.md, don't start over. Write only in content/ and analysis/; other agents are working in app/ at the same time. From T2.10: content/s3.md and content/s4.md already exist as drafts written by analysis/s3/write_text.py and analysis/s4/write_text.py, and re-running those scripts (or their run_all.py) overwrites them. Either make those scripts the source of the page text or stop them writing to content/, so a later re-run can't undo the page. s5, s6 and gravity have no content file yet. Gate 2 items that touch these pages, open until Cayden answers: OLS or PPML as the gravity headline, the HS 67 wigs in the s4 top five, the FDI rank rule and motive grouping (s6), Mali's BACI caveat (s3). From round 4: check every page with python3 scripts/check_content.py s3 s4 s5 s6 gravity (no errors allowed, read every warning). From its 12:24 restart: also run python3 scripts/check_cited_numbers.py s3 s4 s5 s6 gravity, which checks each number against the charts its own sentence cites (WTO-style paragraph numbers inside link labels are known false positives). It found a wrong citation on the section 1 page and an uncited list on the section 7 page this round. On the current drafts it flags content/s4.md line 39: 'Non-fuel exports were 4,866 million US$ in 2023' cites s4-rca-fuels-effect, but no chart file or takeaway holds 4,866, so a reader can't find it in the cited chart. Put the number in that chart or cite where it is. The drafts also show internal ids (T2.3, G1.9, T1.5, G1.5, T1.2), so say them in plain words on the page, as T3.1 to T3.3 were asked to. scripts/find_internal_ids.py lists the 25 s3, s4, s5 and gravity charts whose notes show ids (Gate 2 decision D11 in reviews/gate2-review.md). From round 4's 12:24 restart (candidate T3.3-1 in reviews/ai-checks/T3.3.md): the 2024 crude share prints as 13.4% in s3-top-exports and content/s3.md section 3.3, but 13.5% in s3-fuel-export-share, because one script rounds a value already cut to two decimals (13.45) and the other rounds the full value (13.454). Section 9 says 13.5%. Round from the full value in both charts, re-run analysis/s3/run_all.py, and make the page say 13.5%."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Done Wed Nov 18, 12:51 (attempt 1 after the Nov 18 reset, resumed from reviews/wave3/T3.4.md). content/s3.md, s4.md, s5.md, s6.md and gravity.md written, one heading per rubric row with the answer first. Orchestrator check: check_content.py 0 errors and 0 warnings on all five, check_cited_numbers.py 0 misses (s3 332, s4 318, s5 204, s6 305, gravity 149 numbers), validator 142/142. Gate 2 applied on the pages: OLS headline (D12), wigs explained (D13), FDI rank rule and motive grouping stated (D7, D8), 14 partners and 0.15% (D14), no internal ids (D11). Outside content/: analysis/s4/rca.py adds the apparel and footwear RCAs to the s4-rca-broad-groups note (the only chart that changed, two runs identical), analysis/s4/write_text.py now computes a phrase that was typed wrong. 5 AI-CHECK candidates in reviews/ai-checks/T3.4.md (the s4 draft said phosphates and groundnuts lost RCA in 2024 when both rose, a schooling argument that pointed the wrong way, six wrong sentences that both checkers passed). Leftovers routed: the s6-rank-exclusions UK row (F-20261118-7), Sangomar partner names on the s9 page (F-20261118-4). EARLIER NOTES: NOV 18 RESTART:reassigned from Fable to Opus to save Fable for the review window, attempts reset. Resume from reviews/wave3/T3.4.md and the drafts already in content/s3.md and content/gravity.md, don't start over. Write only in content/ and analysis/; other agents are working in app/ at the same time. From T2.10: content/s3.md and content/s4.md already exist as drafts written by analysis/s3/write_text.py and analysis/s4/write_text.py, and re-running those scripts (or their run_all.py) overwrites them. Either make those scripts the source of the page text or stop them writing to content/, so a later re-run can't undo the page. s5, s6 and gravity have no content file yet. GATE 2 ANSWERED Nov 18 (DECISIONS.md, Gate 2, every recommendation approved): D12 the gravity page leads with OLS (her Problem Set 1 template), PPML as the robustness check. D13 keep wigs (HS 67) in the s4 top five and say on the page why a small product can have a high RCA. D7 the FDI rank rule is approved, state it on the s6 page with the all-economy ranks alongside. D8 the motive grouping is approved, state on the s6 page that it is our grouping of BCEAO's sector names. D15 keep Mali as a peer with the caveat. D14 the partners without capital coordinates are 14 (0.15% of trade), not 17. D11 plain words, not ids, on the pages. The ids inside the 25 s3, s4, s5 and gravity chart notes are fixed by F-20261118-5 after this task, so leave those notes alone. From round 4: check every page with python3 scripts/check_content.py s3 s4 s5 s6 gravity (no errors allowed, read every warning). From its 12:24 restart: also run python3 scripts/check_cited_numbers.py s3 s4 s5 s6 gravity, which checks each number against the charts its own sentence cites (WTO-style paragraph numbers inside link labels are known false positives). It found a wrong citation on the section 1 page and an uncited list on the section 7 page this round. On the current drafts it flags content/s4.md line 39: 'Non-fuel exports were 4,866 million US$ in 2023' cites s4-rca-fuels-effect, but no chart file or takeaway holds 4,866, so a reader can't find it in the cited chart. Put the number in that chart or cite where it is. The drafts also show internal ids (T2.3, G1.9, T1.5, G1.5, T1.2), so say them in plain words on the page, as T3.1 to T3.3 were asked to. scripts/find_internal_ids.py lists the 25 s3, s4, s5 and gravity charts whose notes show ids (Gate 2 decision D11 in reviews/gate2-review.md). From round 4's 12:24 restart (candidate T3.3-1 in reviews/ai-checks/T3.3.md): the 2024 crude share prints as 13.4% in s3-top-exports and content/s3.md section 3.3, but 13.5% in s3-fuel-export-share, because one script rounds a value already cut to two decimals (13.45) and the other rounds the full value (13.454). Section 9 says 13.5%. Round from the full value in both charts, re-run analysis/s3/run_all.py, and make the page say 13.5%."
   },
   {
    "id": "T3.5",
@@ -297,9 +297,9 @@
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 4 T4.1 (first half, split Nov 18 so the site work can start before T3.4 ends)",
    "done_when": "npm run build passes, sections 1, 2, 7 and 9 render with their charts, text and From-class boxes, and the chart component handles every extra field listed in the notes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "NOV 18 SPLIT of T4.1. Do the shared framework now: the page template, chart component, From-class box, navigation, and support for every chart field listed below, then wire the four finished pages (content/s1.md, s2.md, s7.md, s9.md). Leave sections 3 to 6, gravity and home to T4.1. Work only in app/ (and the one-line content/s9.md process-note fix below). T3.4 is writing in content/ at the same time and T4.3 is adding the Methods and Prompt Log pages in app/ at the same time: keep their routes, and re-read any file before editing it. From the original T4.1 notes: G1.4: five s6 charts (s6-inflows-gdp, s6-inflows-usd, s6-inward-stock-gdp, s6-outflows-gdp, s6-outward-stock-gdp) mark preliminary points with a preliminary_x field. Draw those points in a lighter style. The app ignores per-series styles today. Section 9 adds more fields the app ignores today: events (first oil, first GTA well, first LNG month) on 9 charts, preliminary_x on 4 (World Bank estimates and forecasts), series[].forecast and series[].dash, rank.global null with rank.global_n 0 on s9-rer-under-peg (SSA rank only), and string x values on s9-export-mix ('2025 (Senegal's report)') and s9-monthly-* ('YYYY-MM'). Chart ids are listed under 'Fields added to the chart files' in analysis/s9/takeaways.md. s1-income-timeline also carries events. From round 4: config/class_links.json line 103 (the gravity entry) says 'We test French-speaking partners', but the regression has no language dummy until CEPII is cleared (G1.8, AI-CHECK candidate T2.4-5). The From-class box on the section 3 page would show it. Fix that line before wiring the box (a one-line edit to the class-linker's file, noted in the run log), for example 'We test former colonizer France, ECOWAS and WAEMU, which shares the CFA franc, with French-speaking partners to follow once the CEPII dataset is cleared'. From round 4's 12:24 restart: content/s9.md line 3 is a process note ('Draft written before Gate 2 by the case-study-lead ...') that names a gate, an agent and folders readers can't use, and content/s3.md line 3 has one too unless T3.4 rewrites it. Before wiring the pages, drop those lines or keep only the reader-facing part ('the chart id in parentheses after a claim points to the figure that shows it'), and note the edit in the run log. How the numbers are built belongs on the Methods page (T4.3)."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Done Wed Nov 18, 13:16 (attempt 1). Sections 1, 2, 7 and 9 render with text, every placed chart (11, 21, 17, 14) and From-class boxes. The chart component handles preliminary_x, series preliminary, events, forecast, dash, mode, reference_lines, rank.global null and string x values, each with a test fixture. pending_clearance shows as a plain sentence. The app no longer prints 'Rubric rows 2.7, G2'. Fixed 4 scaffold bugs (console errors with real charts, cut-off series names and y titles, squeezed tables). Render test 257/257. Orchestrator rerun: npm run build passes, validator 142/142, check_content s1 s2 s7 s9 clean. Edits outside app/: the config/class_links.json gravity line (French-speaking partners deferred until CEPII) and content/s9.md line 3 (process note cut to the reader-facing sentence), both checked by diff. Component guide for T4.1 in reviews/wave4/T4.1a.md. 3 AI-CHECK candidates in reviews/ai-checks/T4.1a.md. EARLIER NOTES: NOV 18 SPLIT of T4.1.Do the shared framework now: the page template, chart component, From-class box, navigation, and support for every chart field listed below, then wire the four finished pages (content/s1.md, s2.md, s7.md, s9.md). Leave sections 3 to 6, gravity and home to T4.1. Work only in app/ (and the one-line content/s9.md process-note fix below). T3.4 is writing in content/ at the same time and T4.3 is adding the Methods and Prompt Log pages in app/ at the same time: keep their routes, and re-read any file before editing it. From the original T4.1 notes: G1.4: five s6 charts (s6-inflows-gdp, s6-inflows-usd, s6-inward-stock-gdp, s6-outflows-gdp, s6-outward-stock-gdp) mark preliminary points with a preliminary_x field. Draw those points in a lighter style. The app ignores per-series styles today. Section 9 adds more fields the app ignores today: events (first oil, first GTA well, first LNG month) on 9 charts, preliminary_x on 4 (World Bank estimates and forecasts), series[].forecast and series[].dash, rank.global null with rank.global_n 0 on s9-rer-under-peg (SSA rank only), and string x values on s9-export-mix ('2025 (Senegal's report)') and s9-monthly-* ('YYYY-MM'). Chart ids are listed under 'Fields added to the chart files' in analysis/s9/takeaways.md. s1-income-timeline also carries events. From round 4: config/class_links.json line 103 (the gravity entry) says 'We test French-speaking partners', but the regression has no language dummy until CEPII is cleared (G1.8, AI-CHECK candidate T2.4-5). The From-class box on the section 3 page would show it. Fix that line before wiring the box (a one-line edit to the class-linker's file, noted in the run log), for example 'We test former colonizer France, ECOWAS and WAEMU, which shares the CFA franc, with French-speaking partners to follow once the CEPII dataset is cleared'. From round 4's 12:24 restart: content/s9.md line 3 is a process note ('Draft written before Gate 2 by the case-study-lead ...') that names a gate, an agent and folders readers can't use, and content/s3.md line 3 has one too unless T3.4 rewrites it. Before wiring the pages, drop those lines or keep only the reader-facing part ('the chart id in parentheses after a claim points to the figure that shows it'), and note the edit in the run log. How the numbers are built belongs on the Methods page (T4.3)."
   },
   {
    "id": "T4.1",
@@ -317,7 +317,7 @@
    "done_when": "npm run build passes, every page renders",
    "status": "todo",
    "attempts": 0,
-   "notes": "NOV 18: the framework and sections 1, 2, 7, 9 were wired in T4.1a. Read reviews/4/T4.1a.md first and reuse its components. This task wires content/s3.md to s6.md, gravity.md and home.md, their From-class boxes, and applies the class_links.json gravity fix and the content/s3.md process-line fix below. Original notes: G1.4: five s6 charts (s6-inflows-gdp, s6-inflows-usd, s6-inward-stock-gdp, s6-outflows-gdp, s6-outward-stock-gdp) mark preliminary points with a preliminary_x field. Draw those points in a lighter style. The app ignores per-series styles today. Section 9 adds more fields the app ignores today: events (first oil, first GTA well, first LNG month) on 9 charts, preliminary_x on 4 (World Bank estimates and forecasts), series[].forecast and series[].dash, rank.global null with rank.global_n 0 on s9-rer-under-peg (SSA rank only), and string x values on s9-export-mix ('2025 (Senegal's report)') and s9-monthly-* ('YYYY-MM'). Chart ids are listed under 'Fields added to the chart files' in analysis/s9/takeaways.md. s1-income-timeline also carries events. From round 4: config/class_links.json line 103 (the gravity entry) says 'We test French-speaking partners', but the regression has no language dummy until CEPII is cleared (G1.8, AI-CHECK candidate T2.4-5). The From-class box on the section 3 page would show it. Fix that line before wiring the box (a one-line edit to the class-linker's file, noted in the run log), for example 'We test former colonizer France, ECOWAS and WAEMU, which shares the CFA franc, with French-speaking partners to follow once the CEPII dataset is cleared'. From round 4's 12:24 restart: content/s9.md line 3 is a process note ('Draft written before Gate 2 by the case-study-lead ...') that names a gate, an agent and folders readers can't use, and content/s3.md line 3 has one too unless T3.4 rewrites it. Before wiring the pages, drop those lines or keep only the reader-facing part ('the chart id in parentheses after a claim points to the figure that shows it'), and note the edit in the run log. How the numbers are built belongs on the Methods page (T4.3)."
+   "notes": "NOV 18: the framework and sections 1, 2, 7, 9 were wired in T4.1a. Read reviews/wave4/T4.1a.md first and reuse its components. This task wires content/s3.md to s6.md, gravity.md and home.md, their From-class boxes, and applies the class_links.json gravity fix and the content/s3.md process-line fix below. Original notes: G1.4: five s6 charts (s6-inflows-gdp, s6-inflows-usd, s6-inward-stock-gdp, s6-outflows-gdp, s6-outward-stock-gdp) mark preliminary points with a preliminary_x field. Draw those points in a lighter style. The app ignores per-series styles today. Section 9 adds more fields the app ignores today: events (first oil, first GTA well, first LNG month) on 9 charts, preliminary_x on 4 (World Bank estimates and forecasts), series[].forecast and series[].dash, rank.global null with rank.global_n 0 on s9-rer-under-peg (SSA rank only), and string x values on s9-export-mix ('2025 (Senegal's report)') and s9-monthly-* ('YYYY-MM'). Chart ids are listed under 'Fields added to the chart files' in analysis/s9/takeaways.md. s1-income-timeline also carries events. From round 4: config/class_links.json line 103 (the gravity entry) says 'We test French-speaking partners', but the regression has no language dummy until CEPII is cleared (G1.8, AI-CHECK candidate T2.4-5). The From-class box on the section 3 page would show it. Fix that line before wiring the box (a one-line edit to the class-linker's file, noted in the run log), for example 'We test former colonizer France, ECOWAS and WAEMU, which shares the CFA franc, with French-speaking partners to follow once the CEPII dataset is cleared'. From round 4's 12:24 restart: content/s9.md line 3 is a process note ('Draft written before Gate 2 by the case-study-lead ...') that names a gate, an agent and folders readers can't use, and content/s3.md line 3 has one too unless T3.4 rewrites it. Before wiring the pages, drop those lines or keep only the reader-facing part ('the chart id in parentheses after a claim points to the figure that shows it'), and note the edit in the run log. How the numbers are built belongs on the Methods page (T4.3). UPDATE Nov 18 after T4.1a: the class_links.json gravity line and both process lines (content/s3.md by T3.4, content/s9.md by T4.1a) are already fixed. Check each new page with node scripts/shoot-charts.mjs /trade --all and add it to REAL_PAGES in app/scripts/test-render.mjs. On /trade the heading 'Does trade follow gravity?' is followed by '3.7 Does Senegal's trade follow gravity?', so drop one. Class citations in page text read '(class, Sep 3, config/class_links.json)', a file path readers can't use: render them without the path. T4.3 wrote its own chart-link component for the Methods page, merge it with ChartRefLink if that is simple."
   },
   {
    "id": "T4.2",
@@ -334,7 +334,7 @@
    "done_when": "Controls work on the right charts, render test passes",
    "status": "todo",
    "attempts": 0,
-   "notes": ""
+   "notes": "From T4.1a (Nov 18): read reviews/wave4/T4.1a.md first. A chart's second and third Senegal series get switcher colors (magenta, green). Add a rule for several series of one country."
   },
   {
    "id": "T4.3",
@@ -347,9 +347,9 @@
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 4 T4.3",
    "done_when": "Both pages render with real content",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "NOV 18: runs now, alongside T3.4 and T4.1a. Put the pages in their own files under app/src/pages/ and only add route and nav lines to shared files. Re-read any shared file before editing it, since T4.1a is editing app/ at the same time."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Done Wed Nov 18, 13:15 (attempt 1). Methods page: how numbers are built, formulas with their scripts (openness, RCA, HHI, GVC participation and forwardness, gravity OLS and PPML, FDI % of WDI GDP), how ranks are counted (the rank / N rule, the FDI rule), Gate 1 and 2 choices in plain words, approved and pending sources, a data dictionary built from data/MANIFEST.csv at each build (642 files), and the repo link. Prompt Log page: PROMPTS.md parsed (143 entries) with filter, search and download. OTHER-TOOLS.md and AI-CHECKS.md show 'No entries yet' and invent none. Files only under app/src/pages/ plus app/README.md. Render test 255/255, own headless check 80/80, orchestrator build passes. Until the fix tasks run: Methods states the rank / N rule before section 2 uses it (F-20261118-2), and the gvc_* files are missing from the dictionary (F-20261118-6). When Ramondo answers a pending source, update app/src/pages/methods/manifest.ts too. 1 AI-CHECK candidate in reviews/ai-checks/T4.3.md. EARLIER NOTES: NOV 18: runs now, alongside T3.4 and T4.1a. Put the pages in their own files under app/src/pages/ and only add route and nav lines to shared files. Re-read any shared file before editing it, since T4.1a is editing app/ at the same time."
   },
   {
    "id": "T4.4",
@@ -648,6 +648,113 @@
    "status": "todo",
    "attempts": 0,
    "notes": ""
+  },
+  {
+   "id": "F-20261118-1",
+   "title": "Section 1 chart text: strict G1.10 and plain words (Gate 2 D9, D11)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "opus",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "DECISIONS.md, Gate 2",
+   "done_when": "s1-facts-table, s1-timeline-events and s1-income-timeline carry no rules for electing the president, no 2024 election date and no 'no other election details' line, analysis/s1/takeaways.md matches, scripts/find_internal_ids.py lists no s1 chart, two runs of analysis/s1/run_all.py byte-identical, check_content.py s1 and check_cited_numbers.py s1 pass, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "From Gate 2 (DECISIONS.md, Gate 2, D9 and D11, approved Nov 18). G1.10 stays strict: the profile names the president (World Bank source) and nothing more about elections. Cut the election rules (direct vote, five-year term, two-term limit, 2016 referendum), 'elected in 2024' and the 24 March 2024 election event from those three charts and from analysis/s1/takeaways.md, and drop the self-contradicting 'no other election details' lines (candidate T3.1-1). content/s1.md is already strict, so change it only if it cites something you remove. Replace the ids G1.10, T1.5 and T1.6 in the notes of s1-facts-table, s1-income-peers, s1-income-timeline and s1-timeline-events with plain words. Edit the section's analysis scripts, never the chart JSON by hand, then re-run the section's run_all.py twice and confirm byte-identical output. Keep every structured \"pending_clearance\" field. Only reader-facing text (note, takeaway, titles, table cells) changes: say 'pending the professor's approval of <source>' or name the source and rule in plain words instead of an id. Do not touch app/ (the app-builder is wiring pages). Log candidate AI-CHECKS in reviews/ai-checks/<task id>.md. Keep a progress file at reviews/fix/<task id>.md."
+  },
+  {
+   "id": "F-20261118-2",
+   "title": "Section 2: top-quarter rule, tied WGI ranks, plain words (Gate 2 D10, D17a, D11)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "opus",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "DECISIONS.md, Gate 2",
+   "done_when": "The top-quarter count is recomputed by code in analysis/s2 with rank / N <= 0.25 and the rule is stated in the chart or takeaway that holds it, content/s2.md section 2.7 uses the rank / N swap wording from reviews/wave3/T3.1.md with the new count, analysis/s2/governance.py names every tied best or worst WGI dimension, find_internal_ids.py lists no s2 chart, two runs of analysis/s2/run_all.py byte-identical, check_content.py s2 and check_cited_numbers.py s2 pass, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "From Gate 2 (DECISIONS.md, Gate 2, D10, D17a and D11, approved Nov 18). D10: 'top quarter' now means rank / N of 0.25 or less (the round 2 orchestrator recount was 7 of 12, confirm it by code). Put the count and the rule in s2-index-ranks or its takeaway so the page can cite it, then apply the ready swap wording in reviews/wave3/T3.1.md to content/s2.md (you may edit content/s2.md for this). D17a: governance.py line 62 keeps the first of two tied items, so Government Effectiveness shows as the best SSA rank when Control of Corruption ties at 6 of 48 (candidate T3.1-2). Name every tied dimension, and check every other 'best' and 'worst' pick in analysis/s2 for the same bug. D11: replace 'G1.6' in the notes of s2-poverty-215 and s2-poverty-300 with plain words. Edit the section's analysis scripts, never the chart JSON by hand, then re-run the section's run_all.py twice and confirm byte-identical output. Keep every structured \"pending_clearance\" field. Only reader-facing text (note, takeaway, titles, table cells) changes: say 'pending the professor's approval of <source>' or name the source and rule in plain words instead of an id. Do not touch app/ (the app-builder is wiring pages). Log candidate AI-CHECKS in reviews/ai-checks/<task id>.md. Keep a progress file at reviews/fix/<task id>.md."
+  },
+  {
+   "id": "F-20261118-3",
+   "title": "Section 7: AfCFTA scope and plain words (Gate 2 D17d, D11)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "opus",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "DECISIONS.md, Gate 2",
+   "done_when": "The s7-bloc-members takeaway and row 7.3 of analysis/s7/takeaways.md say the 'only Ghana and Nigeria trade under the AfCFTA' finding holds 'of these 15' West African countries, set by code, find_internal_ids.py lists no s7 chart, analysis/s7/check_numbers.py passes, two runs of analysis/s7/run_all.py byte-identical, check_content.py s7 and check_cited_numbers.py s7 pass, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "From Gate 2 (DECISIONS.md, Gate 2, D17d and D11, approved Nov 18). Candidate T3.2-1: the sentence is true only of the 15 countries in s7-bloc-members, so put the scope in the script that writes it, so no other page can lift it without its scope. Replace 'T1.5' in the s7-agreements note with plain words. Keep G19_STATUS in analysis/s7/common.py as it is (Ramondo has not answered G1.9). content/s7.md already states the scope, so change it only if a quoted sentence changes. Edit the section's analysis scripts, never the chart JSON by hand, then re-run the section's run_all.py twice and confirm byte-identical output. Keep every structured \"pending_clearance\" field. Only reader-facing text (note, takeaway, titles, table cells) changes: say 'pending the professor's approval of <source>' or name the source and rule in plain words instead of an id. Do not touch app/ (the app-builder is wiring pages). Log candidate AI-CHECKS in reviews/ai-checks/<task id>.md. Keep a progress file at reviews/fix/<task id>.md."
+  },
+  {
+   "id": "F-20261118-4",
+   "title": "Section 9: plain words in chart notes (Gate 2 D11)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "case-study-lead",
+   "model": "fable",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "DECISIONS.md, Gate 2",
+   "done_when": "find_internal_ids.py lists no s9 chart, the D2 GDP-basis footnotes still say which GDP each ratio uses, analysis/s9/check_numbers.py passes, two runs of analysis/s9/run_all.py byte-identical, check_content.py s9 and check_cited_numbers.py s9 pass, validator passes, content/s9.md has no 'X2' heading, and its operator-names sentence agrees with BCEAO's 2024 report",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "From Gate 2 (DECISIONS.md, Gate 2, D11, approved Nov 18). s9-current-account and s9-debt say 'G1.3' in their notes. Say it in plain words, for example that other pages divide by World Bank GDP but no approved file gives these levels in a currency to do that, so this chart uses the IMF's, World Bank's or BCEAO's own ratio. Gate 2 approved that exception (D2), so keep the footnote's meaning. content/s9.md line 3 is already fixed (T4.1a), leave it. Added after round 1 of Nov 18, two page fixes: (1) the heading '## X2 The verdict so far' shows an internal id in the heading and in the page's contents list, so drop 'X2' (candidate T4.1a-3). (2) content/s9.md says no approved source gives the operators' names, but BCEAO's 2024 balance of payments report names the Sangomar partners on PDF page 25 (candidate T3.4-5). Check the saved raw file, then either give the names with that citation (put them in s9_case_timeline.csv or a chart by code, with the quote checked) or reword the sentence so it is true.Edit the section's analysis scripts, never the chart JSON by hand, then re-run the section's run_all.py twice and confirm byte-identical output. Keep every structured \"pending_clearance\" field. Only reader-facing text (note, takeaway, titles, table cells) changes: say 'pending the professor's approval of <source>' or name the source and rule in plain words instead of an id. Do not touch app/ (the app-builder is wiring pages). Log candidate AI-CHECKS in reviews/ai-checks/<task id>.md. Keep a progress file at reviews/fix/<task id>.md."
+  },
+  {
+   "id": "F-20261118-5",
+   "title": "Sections 3, 4, 5 and gravity: plain words in chart notes (Gate 2 D11)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "fable",
+   "depends_on": [
+    "T3.4"
+   ],
+   "not_before": null,
+   "workflow_ref": "DECISIONS.md, Gate 2",
+   "done_when": "find_internal_ids.py lists no s3, s4, s5 or gravity chart, every changed section's run_all.py gives byte-identical output twice, analysis/s4/verify_outputs.py and analysis/s5/check_numbers.py pass, check_content.py and check_cited_numbers.py pass on s3 s4 s5 gravity, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "From Gate 2 (DECISIONS.md, Gate 2, D11, approved Nov 18). 25 charts show ids: gravity 6 (G1.8), s3 3 (G1.3), s4 8 (T1.1, T1.2), s5 8 (G1.2, G1.5, T1.3, including the takeaway lines of s5-export-coverage, s5-forwardness-country and s5-sources-disagree). Run python3 scripts/find_internal_ids.py for the list. Where a gravity note gives the partners without coordinates, it is 14 partners and 0.15% of trade (D14), not 17. Depends on T3.4 (a deviation from the no-dependency rule for fix tasks, logged in queue/run-log.md) because T3.4 is editing analysis/s3 and analysis/s4 and writing these pages. If a page in content/ quotes a sentence you change, update the page to match. Edit the section's analysis scripts, never the chart JSON by hand, then re-run the section's run_all.py twice and confirm byte-identical output. Keep every structured \"pending_clearance\" field. Only reader-facing text (note, takeaway, titles, table cells) changes: say 'pending the professor's approval of <source>' or name the source and rule in plain words instead of an id. Do not touch app/ (the app-builder is wiring pages). Log candidate AI-CHECKS in reviews/ai-checks/<task id>.md. Keep a progress file at reviews/fix/<task id>.md."
+  },
+  {
+   "id": "F-20261118-6",
+   "title": "Data fixes: GVC manifest rows and the t18 tonnes label (Gate 2 D16)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "data-puller",
+   "model": "opus",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "DECISIONS.md, Gate 2",
+   "done_when": "Each of the six data/clean/gvc_* files has its own row in data/MANIFEST.csv naming the raw rows and the cleaner script it came from, data/clean/t18_case_study_quick_metrics.csv labels crude exports in tonnes, no other manifest row changes, the manifest keeps its line endings, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "From Gate 2 (DECISIONS.md, Gate 2, D16, approved Nov 18). (a) Candidate S4-2 in reviews/ai-checks/S4.md: the gvc_* clean files have no manifest rows. Their raw files are listed. Add one row per clean file (file, source, url, retrieved, rows, notes) pointing at the raw rows and the cleaner, and the same rows in a part file data/manifest/F-20261118-6.csv, as D-ANSD did. Count rows from the files. (b) Candidates D-ANSD-1 and T2.9-3: t18_case_study_quick_metrics.csv says 'thousand tonnes' for values in tonnes. Check against the raw file first, fix the label, and check that no chart or script reads that label (none is known to). No downloads are needed. Keep a progress file at reviews/fix/F-20261118-6.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261118-6.md."
+  },
+  {
+   "id": "F-20261118-7",
+   "title": "Section 6: plain words in the rank exclusions table (Gate 2 D11)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "opus",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "DECISIONS.md, Gate 2",
+   "done_when": "No s6 chart text mentions 'Gate 2' or any other internal step, two runs of analysis/s6/run_all.py byte-identical, analysis/s6/check_numbers.py passes, check_content.py s6 and check_cited_numbers.py s6 pass, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "From T3.4 (Nov 18): the UK row of s6-rank-exclusions ends 'Kept in the ranks, listed for Gate 2'. Gate 2 approved the rank rule with the UK kept in (D7), so say why in plain words instead, using the reason the table already gives (UNCTAD calls it both a large market and an investment hub). Search every s6 chart for other process words (Gate, T2.x, G1.x, orchestrator, agent). Edit analysis/s6, never the chart JSON by hand. If content/s6.md quotes a changed sentence, update it. Do not touch app/. Keep a progress file at reviews/fix/F-20261118-7.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261118-7.md."
   }
  ]
 }

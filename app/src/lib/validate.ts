@@ -7,6 +7,7 @@
 import {
   AXES_NOT_NEEDED,
   CHART_TYPES,
+  DASHES,
   SECTIONS,
   SERIES_TYPES,
   type ChartSpec,
@@ -117,7 +118,17 @@ export function validateChart(raw: unknown, expectedId?: string): ValidationResu
     }
   }
 
-  if (c.rank !== undefined && c.rank !== null && !isObj(c.rank)) errors.push(`'rank' must be an object`)
+  if (c.rank !== undefined && c.rank !== null) {
+    if (!isObj(c.rank)) {
+      errors.push(`'rank' must be an object`)
+    } else {
+      for (const k of ['global', 'global_n', 'regional', 'regional_n']) {
+        if (c.rank[k] !== undefined && !isNumOrNull(c.rank[k])) errors.push(`rank.${k} must be a number or null`)
+      }
+    }
+  }
+
+  checkExtras(c, errors, warnings)
 
   if (knownType && isObj(c.data)) {
     checkData(type as ChartType, c.data, c, errors, warnings)
@@ -127,6 +138,52 @@ export function validateChart(raw: unknown, expectedId?: string): ValidationResu
 
   if (errors.length) return { ok: false, errors }
   return { ok: true, chart: c as unknown as ChartSpec, warnings }
+}
+
+/**
+ * Optional fields the app draws (events, preliminary_x, reference_lines,
+ * pending_clearance, log scales). A list of the wrong type is an error, so a
+ * preliminary point can never pass as final by accident. A single unusable
+ * event or guide line is only a warning and is left off the chart.
+ */
+function checkExtras(c: Obj, errors: string[], warnings: string[]) {
+  if (c.events !== undefined) {
+    if (!Array.isArray(c.events)) {
+      errors.push(`'events' must be a list`)
+    } else {
+      c.events.forEach((e, i) => {
+        if (!isObj(e) || !(typeof e.x === 'number' || isText(e.x)) || !isText(e.label)) {
+          warnings.push(`events[${i}] needs an x and a label, so it is not drawn`)
+        } else if (e.y !== undefined && e.y !== null && !(typeof e.y === 'number' && Number.isFinite(e.y))) {
+          warnings.push(`events[${i}].y must be a number, so the event is drawn as a vertical line`)
+        }
+      })
+    }
+  }
+  if (c.preliminary_x !== undefined) {
+    if (!Array.isArray(c.preliminary_x) || !c.preliminary_x.every((v) => typeof v === 'number' || typeof v === 'string')) {
+      errors.push(`'preliminary_x' must be a list of x values, such as [2025]`)
+    }
+  }
+  if (c.reference_lines !== undefined) {
+    if (!Array.isArray(c.reference_lines)) {
+      errors.push(`'reference_lines' must be a list`)
+    } else {
+      c.reference_lines.forEach((r, i) => {
+        if (!isObj(r) || (r.axis !== 'x' && r.axis !== 'y') || !(typeof r.value === 'number' || isText(r.value))) {
+          warnings.push(`reference_lines[${i}] needs an axis ("x" or "y") and a value, so it is not drawn`)
+        }
+      })
+    }
+  }
+  if (c.pending_clearance !== undefined) {
+    if (!Array.isArray(c.pending_clearance) || !c.pending_clearance.every((v) => typeof v === 'string')) {
+      errors.push(`'pending_clearance' must be a list of decision ids, such as ["G1.8"]`)
+    }
+  }
+  for (const k of ['x_scale', 'y_scale']) {
+    if (c[k] !== undefined && c[k] !== 'log' && c[k] !== 'linear') warnings.push(`${k} '${String(c[k])}' is not "log", so the axis is linear`)
+  }
 }
 
 function checkMatrix(z: unknown, nRows: number, nCols: number, label: string, errors: string[]) {
@@ -168,6 +225,15 @@ function checkData(type: ChartType, d: Obj, c: Obj, errors: string[], warnings: 
           errors.push(`${where}.x must hold only numbers or text`)
         }
         if (type !== 'scatter' && s.x.some((v) => v === null)) errors.push(`${where}.x must not contain null`)
+      }
+      if (s.dash !== undefined && !(DASHES as readonly string[]).includes(String(s.dash))) {
+        warnings.push(`${where}.dash '${String(s.dash)}' is not a known line style, so the line is solid`)
+      }
+      for (const k of ['forecast', 'preliminary']) {
+        if (s[k] !== undefined && typeof s[k] !== 'boolean') warnings.push(`${where}.${k} must be true or false`)
+      }
+      if (s.mode !== undefined && !/^(lines|markers)(\+(lines|markers))?$/.test(String(s.mode))) {
+        warnings.push(`${where}.mode '${String(s.mode)}' is not lines, markers or lines+markers, so it is ignored`)
       }
       for (const k of ['size', 'label']) {
         if (s[k] === undefined) continue

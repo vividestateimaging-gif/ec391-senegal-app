@@ -8,15 +8,17 @@
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react'
 import { useLocation } from 'react-router'
 import { loadJson } from '../lib/data'
-import { buildFigure, sortedFrameKeys } from '../lib/figure'
-import { formatDate, ordinal } from '../lib/format'
+import { buildFigure, sortedFrameKeys, type EventKeyItem } from '../lib/figure'
+import { formatDate, listValues, ordinal } from '../lib/format'
 import { useAsync, useMediaQuery } from '../lib/hooks'
+import { pendingNotes } from '../lib/pending'
 import { assignStyles, focusName, regionName, seriesKey, type StyleInput } from '../lib/peers'
 import { useSiteData } from '../lib/useSiteData'
 import { SERIES_TYPES, type ChartIndexEntry, type ChartSpec, type Rank } from '../lib/types'
 import { isObj, validateChart } from '../lib/validate'
 import { ChartError } from './ChartError'
 import { ChartLegend } from './ChartLegend'
+import { ChartRefText } from './ChartRef'
 import { DataTable, TableView } from './DataTable'
 import { usePeerSelection } from '../lib/peerSelection'
 import { PeerSwitcher } from './PeerSwitcher'
@@ -127,9 +129,26 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
     }
   }, [styled, chart.id])
 
+  // A link to #chart-<id> scrolls here, again once the chart is drawn, since
+  // charts above it may change height while they load.
   useEffect(() => {
     if (location.hash === `#chart-${chart.id}`) figRef.current?.scrollIntoView({ block: 'start' })
-  }, [location.hash, chart.id])
+  }, [location.hash, chart.id, state])
+
+  const pending = useMemo(() => pendingNotes(chart.pending_clearance), [chart.pending_clearance])
+  // Only the question numbers of the page ("2.7") are shown, in order.
+  // Checklist ids such as G2 or X2 are internal (Gate 2, D11).
+  const questions = useMemo(
+    () =>
+      chart.rubric_rows
+        .filter((r) => /^\d+\.\d+$/.test(r))
+        .sort((a, b) => {
+          const [a1, a2] = a.split('.').map(Number)
+          const [b1, b2] = b.split('.').map(Number)
+          return a1 - b1 || a2 - b2
+        }),
+    [chart.rubric_rows],
+  )
 
   return (
     <figure
@@ -164,19 +183,23 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
           columns={chart.data.columns}
           rows={chart.data.rows}
           caption={`${chart.title}. Values in ${chart.units}.`}
+          linkChartRefs
         />
       ) : (
         figure && (
           <>
             {figure.htmlLegend.length > 0 && <ChartLegend items={figure.htmlLegend} />}
             <PlotlyFigure
-            data={figure.data}
-            layout={figure.layout}
-            config={figure.config}
-            height={figure.height}
-            ariaLabel={figure.ariaLabel}
-            onState={setPlotState}
+              data={figure.data}
+              layout={figure.layout}
+              config={figure.config}
+              height={figure.height}
+              ariaLabel={figure.ariaLabel}
+              onState={setPlotState}
             />
+            {(figure.prelimNote || figure.eventKey.length > 0) && (
+              <ChartKey prelimNote={figure.prelimNote} events={figure.eventKey} />
+            )}
           </>
         )
       )}
@@ -191,8 +214,13 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
           <span className="chart-label">Units:</span> {chart.units}
         </p>
         <p className="chart-note">
-          <span className="chart-label">Note:</span> {chart.note}
+          <span className="chart-label">Note:</span> <ChartRefText text={chart.note} />
         </p>
+        {pending.length > 0 && (
+          <p className="chart-pending">
+            <span className="chart-label">Pending clearance:</span> {pending.join(' ')}
+          </p>
+        )}
         <p className="chart-sources">
           <span className="chart-label">{chart.sources.length > 1 ? 'Sources:' : 'Source:'}</span>{' '}
           {chart.sources.map((s, i) => (
@@ -211,19 +239,49 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
             columns={figure.table.columns}
             rows={figure.table.rows}
             caption={figure.table.caption}
+            extra={figure.eventsTable}
           />
         )}
         <p className="chart-meta">
           Chart file <code>{entry?.source ?? `charts/${chart.id}.json`}</code>, made by <ScriptRef path={chart.script} />.
-          Rubric {chart.rubric_rows.length > 1 ? 'rows' : 'row'} {chart.rubric_rows.join(', ')}.
+          {questions.length > 0 && ` Answers ${questions.length > 1 ? 'questions' : 'question'} ${listValues(questions)}.`}
         </p>
       </div>
     </figure>
   )
 }
 
+/**
+ * The key under a chart: what the lighter preliminary marks mean, and the
+ * numbered events with their dates.
+ */
+function ChartKey({ prelimNote, events }: { prelimNote: string | null; events: EventKeyItem[] }) {
+  return (
+    <div className="chart-key">
+      {prelimNote && <p className="chart-key-prelim">{prelimNote}</p>}
+      {events.length > 0 && (
+        <>
+          <p className="chart-key-title">Events marked on the chart</p>
+          <ol className="chart-events">
+            {events.map((e) => (
+              <li key={e.n} className={e.optional ? 'is-optional' : undefined}>
+                <span className="event-badge">{e.n}</span>
+                <span>
+                  {e.label}
+                  {e.date && <span className="event-date"> ({e.date})</span>}
+                </span>
+              </li>
+            ))}
+          </ol>
+        </>
+      )}
+    </div>
+  )
+}
+
 function RankLine({ rank, region }: { rank: Rank; region: string }) {
   const parts: string[] = []
+  const worldwide = typeof rank.global === 'number'
   if (typeof rank.global === 'number') {
     parts.push(`${ordinal(rank.global)}${rank.global_n ? ` of ${rank.global_n}` : ''} worldwide`)
   }
@@ -231,10 +289,13 @@ function RankLine({ rank, region }: { rank: Rank; region: string }) {
     parts.push(`${ordinal(rank.regional)}${rank.regional_n ? ` of ${rank.regional_n}` : ''} in ${region}`)
   }
   if (!parts.length) return null
-  const label = `Rank${rank.index ? ` on ${rank.index}` : ''}${rank.year ? ` (${rank.year})` : ''}:`
+  // "in 2025", but "for 2005-2025" when the rank covers a period.
+  const year = rank.year ? `${/[-\s]/.test(String(rank.year)) ? ' for' : ' in'} ${rank.year}` : ''
+  const label = `Rank${year}${rank.index ? ` on ${rank.index}` : ''}:`
   return (
     <p className="chart-rank">
-      <span className="chart-label">{label}</span> {parts.join(', ')}.
+      <span className="chart-label">{label}</span> {parts.join(' and ')}.
+      {!worldwide && ' No worldwide rank is available for this measure.'}
     </p>
   )
 }

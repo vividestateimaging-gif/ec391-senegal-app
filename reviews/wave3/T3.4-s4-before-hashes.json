@@ -1,0 +1,19 @@
+{
+ "charts/s4-abundance-ratios.json": "c4400a39e840152c9cb47096098cd673862a7cc7db982bc19d3d0418e49384cf",
+ "charts/s4-capital-per-worker-trend.json": "99cbe3ec8aa794366974adbf53982009240fe9dc27e18734f0504fc5d12eca6b",
+ "charts/s4-capital-per-worker.json": "aa7bd68c69535c7e1cfd5fff463101e927980d0dc03a0931da8a6f4072634424",
+ "charts/s4-chapter-detail.json": "aa08f47f7714dbc7d1d36020857c5808837218395ea3d8ee280e7392a1998cb3",
+ "charts/s4-endowments-table.json": "1926e1c2811e13674aa527f20d7acf628c72d3cc1fa9ad9f849a78927103e8cf",
+ "charts/s4-fuel-share.json": "411c5db6ca837a989c5e356bc6d4d29c7a0a1ddcbe6c0e48f3071472e13aa0bb",
+ "charts/s4-rca-broad-groups.json": "2ea1a8f12577a89bae69a4cdc9ce0a319e503a7959ce2740ec2d858ba558954f",
+ "charts/s4-rca-fuels-effect.json": "8f518fb32f99715e126f8280da4843abc222e1691333050b234fd32c1dd6d31e",
+ "charts/s4-rca-heatmap.json": "370b99bc395e5b96d015bde6eac435487bc732ba422055a023df255a8611cddc",
+ "charts/s4-rca-senegal-trend.json": "72347c22f5e6e0f7123116d5307a4d3f3dafc4d5e076769aaffc44e1795af6d8",
+ "charts/s4-rca-shift-table.json": "508440f5e49b249836d6185dd5ae622b1ff1cea9de8dbd069de13c7acebd7465",
+ "charts/s4-resource-rents.json": "f90d7ddcc9ad524e10d75f28acbb6f931ac3d7eb6be004b6bbff26ae61b9ebdb",
+ "charts/s4-top5-peers.json": "6a35aa0891c54a0144a574f0037cb18287935d14e19b9f34295697fb68135c64",
+ "charts/s4-top5-rca.json": "7fd8bc2f03915ef3de2d0f990d09c0eba5a0e0feb5492befe765c84e2524de5d",
+ "analysis/s4/takeaways.md": "d81e07bf0f7865ed6abe2353e2d9ec98d33a5d9591b761ba1a1e830289a61721",
+ "analysis/s4/page_draft.md": "e0321cb2af94a1841870aa71ad2db353794c59f976d5e2d1f29cec5cc90a39f5",
+ "content/s4.md": "a762abd90c13007aaba36530a93564f9cae128210b7e57b494b72f66765d6f8b"
+}

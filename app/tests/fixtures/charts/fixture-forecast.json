@@ -1,0 +1,140 @@
+{
+  "id": "fixture-forecast",
+  "mock": true,
+  "section": "9",
+  "type": "line",
+  "title": "TEST FIXTURE: forecast series, estimate years, one event line",
+  "units": "invented test units",
+  "data": {
+    "series": [
+      {
+        "name": "Senegal",
+        "iso3": "SEN",
+        "x": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "y": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "name": "Senegal outlook (test)",
+        "iso3": "SEN",
+        "x": [
+          2023,
+          2024,
+          2025,
+          2026,
+          2027,
+          2028
+        ],
+        "y": [
+          10,
+          11,
+          13,
+          14,
+          15,
+          16
+        ],
+        "dash": "dot",
+        "forecast": true
+      },
+      {
+        "name": "Côte d'Ivoire",
+        "iso3": "CIV",
+        "x": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "y": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "TEST FIXTURE SOURCE: invented values",
+      "url": "https://example.org/test-fixture-not-real",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Test fixture for the render test. Every value is invented.",
+  "takeaway": "Test takeaway for this fixture. It says nothing about Senegal.",
+  "rubric_rows": [
+    "9.2",
+    "X2"
+  ],
+  "script": "app/tests/make_fixtures.py",
+  "x_label": "Year",
+  "y_label": "Invented level (test units)",
+  "preliminary_x": [
+    2025,
+    2026,
+    2027,
+    2028
+  ],
+  "events": [
+    {
+      "id": "t1",
+      "x": 2021,
+      "date": "2021-06-11",
+      "label": "Test line event",
+      "description": "Invented event drawn as a dotted vertical line.",
+      "priority": "core",
+      "sources": [
+        "TEST FIXTURE SOURCE"
+      ]
+    }
+  ],
+  "rank": {
+    "global": null,
+    "global_n": 0,
+    "regional": 3,
+    "regional_n": 9,
+    "year": 2025,
+    "index": "Test index (1 = best, region only)"
+  },
+  "pending_clearance": [
+    "G1.8"
+  ]
+}

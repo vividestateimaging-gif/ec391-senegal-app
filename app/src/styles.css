@@ -335,6 +335,48 @@ code {
   font-size: 28px;
 }
 
+/* "On this page": the h2 sections of a long page. */
+.page-toc {
+  max-width: 70ch;
+  margin: 0 0 28px;
+  padding: 12px 16px 8px;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.page-toc-title {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.page-toc ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  columns: 2 17em;
+  column-gap: 28px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.page-toc li {
+  margin: 0 0 6px;
+  break-inside: avoid;
+}
+.page-toc a {
+  text-decoration: none;
+}
+.page-toc a:hover {
+  text-decoration: underline;
+}
+
+/* A chart id cited in text, such as (s9-debt), links to its chart. */
+.chart-ref {
+  white-space: nowrap;
+}
+
 .loading-text {
   color: var(--ink-3);
 }
@@ -572,6 +614,64 @@ code {
   font-size: 13px;
   color: var(--ink-3);
 }
+.chart-foot p.chart-pending {
+  margin: 8px 0;
+  padding: 6px 10px;
+  border-left: 3px solid var(--warn-rule);
+  border-radius: 0 6px 6px 0;
+  background: var(--warn-bg);
+  color: var(--warn-ink);
+}
+
+/* Key under a chart: preliminary marks and numbered events. */
+.chart-key {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+.chart-key p {
+  margin: 0 0 6px;
+}
+.chart-key-title {
+  font-weight: 600;
+  color: var(--ink);
+}
+.chart-events {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 4px 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.chart-events li {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.chart-events li.is-optional {
+  color: var(--ink-3);
+}
+.event-badge {
+  display: inline-grid;
+  flex: 0 0 auto;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 4px;
+  border: 1px solid #3d3c38;
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+.event-date {
+  color: var(--ink-3);
+}
 
 .chart-error {
   padding: 14px 16px;
@@ -665,6 +765,38 @@ code {
 }
 .data-table .nowrap {
   white-space: nowrap;
+}
+/* Columns of long text wrap into readable lines instead of single words. */
+.data-table th.wide,
+.data-table td.wide {
+  min-width: 13em;
+}
+/*
+  Table charts: long, descriptive column names wrap, and no column is squeezed
+  to one word per line by a neighbor with long text. Wide tables scroll sideways.
+*/
+.chart-type-table .data-table th,
+.chart-type-table .data-table td {
+  min-width: 5.5em;
+}
+.chart-type-table .data-table th.wide,
+.chart-type-table .data-table td.wide {
+  min-width: 13em;
+}
+.chart-type-table .data-table thead th {
+  white-space: normal;
+}
+/* Seven or more columns: a little smaller, so more fits before the table scrolls. */
+.data-table.is-dense {
+  font-size: 13px;
+}
+.data-table.is-dense th,
+.data-table.is-dense td {
+  padding: 6px 8px;
+}
+.chart-type-table .data-table.is-dense th.wide,
+.chart-type-table .data-table.is-dense td.wide {
+  min-width: 12em;
 }
 .table-caption {
   caption-side: top;

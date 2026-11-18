@@ -1,8 +1,9 @@
 import { useMemo, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { chartsFor, loadText } from '../lib/data'
-import { splitEmbeds } from '../lib/embeds'
+import { splitEmbeds, type Part } from '../lib/embeds'
 import { useAsync } from '../lib/hooks'
+import { parsePageText, splitIntro, type PageHeading } from '../lib/pageText'
 import { READING_ORDER, type PageBlock } from '../lib/pages'
 import { useSiteData } from '../lib/useSiteData'
 import { ChartById, ChartLoader } from './Chart'
@@ -23,19 +24,55 @@ export function Placeholder({ children }: { children: ReactNode }) {
   return <p className="placeholder">{children}</p>
 }
 
+/** The "On this page" list: the page's h2 sections. Shown when there are at least two. */
+export function PageToc({ items }: { items: PageHeading[] }) {
+  if (items.length < 2) return null
+  return (
+    <nav className="page-toc" aria-labelledby="page-toc-title">
+      <p className="page-toc-title" id="page-toc-title">
+        On this page
+      </p>
+      <ol>
+        {items.map((h) => (
+          <li key={h.id}>
+            <a href={`#${h.id}`}>{h.text}</a>
+          </li>
+        ))}
+      </ol>
+    </nav>
+  )
+}
+
+function renderParts(parts: Part[], offset: number, keyPrefix: string) {
+  return parts.map((p, i) =>
+    p.kind === 'md' ? (
+      <Markdown key={`${keyPrefix}-md-${i}`} text={p.text} headingOffset={offset} pageText />
+    ) : (
+      <ChartById key={`${keyPrefix}-chart-${i}-${p.id}`} id={p.id} />
+    ),
+  )
+}
+
 /**
  * One block of a page: its text from content/<name>.md (if the file exists)
  * and every chart whose "section" belongs to the block. Charts placed in the
  * text with [[chart:id]] appear there. The others follow the text.
+ *
+ * With titleFromText (the first block of a section page), the text's leading
+ * "# " heading is the page title, so it is left out here and the "## "
+ * headings become the page's h2 sections. The From class box sits after the
+ * text's opening paragraphs, right before its first heading.
  */
 export function PageBlockView({
   block,
   emptyText,
   withClassLinks = true,
+  titleFromText = false,
 }: {
   block: PageBlock
   emptyText?: string
   withClassLinks?: boolean
+  titleFromText?: boolean
 }) {
   const { index } = useSiteData()
   const charts = useMemo(() => chartsFor(index, block.sections), [index, block.sections])
@@ -44,11 +81,21 @@ export function PageBlockView({
     () => (hasText ? loadText(`content/${block.content}.md`) : Promise.resolve(null)),
     [hasText, block.content],
   )
-  const parts = useMemo(() => (text.status === 'ready' && text.value ? splitEmbeds(text.value) : []), [text])
-  const placed = new Set(parts.flatMap((p) => (p.kind === 'chart' ? [p.id] : [])))
+  const body = text.status === 'ready' && text.value ? (titleFromText ? parsePageText(text.value).body : text.value) : null
+  const { introParts, restParts } = useMemo(() => {
+    if (!body) return { introParts: [] as Part[], restParts: [] as Part[] }
+    const { intro, rest } = splitIntro(body)
+    return {
+      introParts: intro.trim() ? splitEmbeds(intro) : [],
+      restParts: rest.trim() ? splitEmbeds(rest) : [],
+    }
+  }, [body])
+  const placed = new Set([...introParts, ...restParts].flatMap((p) => (p.kind === 'chart' ? [p.id] : [])))
   const rest = charts.filter((c) => !placed.has(c.id))
   const headingId = `${block.id}-heading`
   const empty = !hasText && charts.length === 0
+  const textLoading = hasText && text.status === 'loading'
+  const offset = titleFromText ? 0 : 1
 
   return (
     <section
@@ -62,11 +109,10 @@ export function PageBlockView({
           {block.heading}
         </h2>
       )}
-      {withClassLinks && <FromClass sections={block.sections} />}
-      {hasText && text.status === 'loading' && <p className="loading-text">Loading text…</p>}
-      {parts.map((p, i) =>
-        p.kind === 'md' ? <Markdown key={`md-${i}`} text={p.text} /> : <ChartById key={`chart-${i}-${p.id}`} id={p.id} />,
-      )}
+      {renderParts(introParts, offset, 'intro')}
+      {withClassLinks && !textLoading && <FromClass sections={block.sections} />}
+      {textLoading && <p className="loading-text">Loading text…</p>}
+      {renderParts(restParts, offset, 'rest')}
       {rest.length > 0 && (
         <div className="chart-list">
           {rest.map((e) => (

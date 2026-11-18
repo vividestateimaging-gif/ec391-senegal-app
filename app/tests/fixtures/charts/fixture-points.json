@@ -1,0 +1,110 @@
+{
+  "id": "fixture-points",
+  "mock": true,
+  "section": "9",
+  "type": "line",
+  "title": "TEST FIXTURE: numbered events on the line and a reference line",
+  "units": "invented test units",
+  "data": {
+    "series": [
+      {
+        "name": "Senegal",
+        "iso3": "SEN",
+        "x": [
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "y": [
+          10,
+          9,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "TEST FIXTURE SOURCE: invented values",
+      "url": "https://example.org/test-fixture-not-real",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Test fixture for the render test. Every value is invented.",
+  "takeaway": "Test takeaway for this fixture. It says nothing about Senegal.",
+  "rubric_rows": [
+    "G5"
+  ],
+  "script": "app/tests/make_fixtures.py",
+  "x_label": "Year",
+  "y_label": "Invented income (test units)",
+  "events": [
+    {
+      "id": "p1",
+      "x": 2000,
+      "date": "2000",
+      "label": "Test first point",
+      "description": "Invented.",
+      "priority": "core",
+      "y": 10,
+      "same_year_index": 0,
+      "sources": []
+    },
+    {
+      "id": "p2",
+      "x": 2002,
+      "date": "3 Mar 2002",
+      "label": "Test low point",
+      "description": "Invented.",
+      "priority": "core",
+      "y": 8,
+      "same_year_index": 0,
+      "sources": []
+    },
+    {
+      "id": "p3",
+      "x": 2010,
+      "date": "2010",
+      "label": "Test same year A",
+      "description": "Invented.",
+      "priority": "core",
+      "y": 16,
+      "same_year_index": 0,
+      "sources": []
+    },
+    {
+      "id": "p4",
+      "x": 2010,
+      "date": "2010",
+      "label": "Test same year B",
+      "description": "Invented.",
+      "priority": "optional",
+      "y": 16,
+      "same_year_index": 1,
+      "sources": []
+    }
+  ],
+  "reference_lines": [
+    {
+      "axis": "y",
+      "value": 10,
+      "label": "Test 2000 level"
+    }
+  ]
+}

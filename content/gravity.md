@@ -1,4 +1,4 @@
-The gravity equation says trade between two countries rises with both their GDPs and falls with the distance between them (class, Oct 27, config/class_links.json). We test it on Senegal's goods exports to every partner in BACI from 2003 to 2024, using the Problem Set 1 template: ordinary least squares (OLS) of log exports on log partner GDP, log distance and dummies for a shared land border, France as the former colonial power, ECOWAS membership and WAEMU membership, with year effects (gravity-coefficients). A Poisson (PPML) estimate that keeps the zero-trade partners is the robustness check. Distances are great-circle distances from Dakar to each partner's capital, built from World Bank coordinates while the CEPII Gravity dataset waits for clearance (pending clearance) (gravity-coefficients). The chart id in parentheses after a claim points to the figure that shows it.
+The gravity equation says trade between two countries rises with both their GDPs and falls with the distance between them (class, Oct 27, config/class_links.json). We test it on Senegal's goods exports to every partner in BACI from 2003 to 2024, using Professor Ramondo's Problem Set 1 template: ordinary least squares (OLS) of log exports on log partner GDP, log distance and dummies for a shared land border, France as the former colonial power, ECOWAS membership and WAEMU membership, with year effects (gravity-coefficients). A Poisson (PPML) estimate that keeps the zero-trade partners is the robustness check. Distances are great-circle distances from Dakar to each partner's capital, built from World Bank coordinates. That is our fallback while the CEPII Gravity dataset, which her class estimates use, waits for her clearance (pending clearance) (gravity-coefficients, gravity-distance-elasticity-by-year). The chart id in parentheses after a claim points to the figure that shows it.
 
 ## 3.7 Does Senegal's trade follow gravity?
 
@@ -12,9 +12,11 @@ The fit is visible partner by partner. In 2024 the model explains 45% of the var
 
 [[chart:gravity-distance-scatter]]
 
-## What each coefficient means
+## X1 Our regression in plain English: OLS first, PPML as the check
 
-The headline estimates are the OLS ones, her Problem Set 1 template. The PPML estimates are in brackets (gravity-coefficients).
+**The headline is OLS, her Problem Set 1 template. Size and distance work as gravity predicts, and on top of them a land border multiplies exports about 9.5 times and WAEMU membership about 4.9 times. PPML, the robustness check, keeps every sign and the border and WAEMU effects but gives a flatter distance effect of -0.61** (gravity-coefficients).
+
+Each coefficient in one line, with the PPML estimate in brackets (gravity-coefficients).
 
 1. **Log partner GDP, 0.82 (PPML 0.72).** A partner with 10% more GDP buys about 8.2% more from Senegal. Exports scale almost one for one with partner size. Statistically clear (gravity-coefficients).
 2. **Log distance, -1.17 (PPML -0.61).** A partner 10% farther from Dakar buys about 10.5% less. Doubling the distance cuts exports by about 55% (PPML about 35%). Clear in OLS, borderline in PPML (p = 0.06) (gravity-coefficients).
@@ -25,7 +27,7 @@ The headline estimates are the OLS ones, her Problem Set 1 template. The PPML es
 7. **French language: not estimated.** No approved file lists official languages, so this coefficient waits on the CEPII Gravity dataset (pending clearance) (gravity-coefficients).
 8. **Year effects**, one per year, absorb Senegal's own GDP and world shocks, which is why exporter GDP does not appear (gravity-coefficients).
 
-## Robustness: the PPML check
+### Robustness: the PPML check
 
 PPML (Poisson pseudo-maximum likelihood) estimates exports in levels, so it keeps the 907 partner-years with zero exports, 20.8% of the 4,362 in the sample, which OLS in logs must drop, and it weights large flows more (gravity-coefficients). On the same regressors and the same 2003 to 2024 sample, with 201 partners, it gives GDP 0.72, distance -0.61, border 2.48, France 0.41, ECOWAS 0.72 and WAEMU 1.61, with a squared correlation of fitted and actual exports of 0.61 (gravity-coefficients). It agrees with OLS on the signs and on the size of the border and WAEMU effects, but it attributes more of the near-market pattern to the border and WAEMU dummies and less to distance itself, so its distance coefficient is flatter and only borderline. The France and ECOWAS effects also shrink under PPML, because they are large in log points for many small flows but small in dollars (gravity-coefficients).
 

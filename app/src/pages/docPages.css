@@ -1,0 +1,479 @@
+/*
+  Methods and Prompt Log pages. Uses the colors and fonts defined in
+  styles.css. Every text and background pair here is one of the pairs already
+  checked for WCAG AA contrast there.
+*/
+
+/* ---------- Shared ---------- */
+
+.page-methods .toc,
+.page-docs .toc {
+  margin-bottom: 4px;
+}
+
+.methods-section {
+  margin-top: 8px;
+}
+.methods-section > h3,
+.formulas > h3 {
+  font-size: 21px;
+  margin: 32px 0 8px;
+}
+
+/* Disclosure arrow for the folded groups and entries on both pages. */
+.manifest-group > summary,
+.log-entry > summary,
+.record-template > summary {
+  list-style: none;
+}
+.manifest-group > summary::-webkit-details-marker,
+.log-entry > summary::-webkit-details-marker,
+.record-template > summary::-webkit-details-marker {
+  display: none;
+}
+.manifest-group > summary::before,
+.log-entry > summary::before,
+.record-template > summary::before {
+  content: '';
+  flex: 0 0 auto;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 5px 0 5px 8px;
+  border-color: transparent transparent transparent var(--ink-3);
+  transition: transform 0.15s ease;
+}
+.manifest-group[open] > summary::before,
+.log-entry[open] > summary::before,
+.record-template[open] > summary::before {
+  transform: rotate(90deg);
+}
+/* The arrow gets its own column, so long publisher names wrap beside it on phones.
+   ".page-methods" outranks the ".manifest-group summary" rule in styles.css. */
+.page-methods .manifest-group > summary {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  column-gap: 10px;
+}
+.page-methods .manifest-group > summary::before {
+  margin-top: 8px;
+}
+.manifest-sum {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 12px;
+  min-width: 0;
+}
+
+/* ---------- Methods: steps and formulas ---------- */
+
+.steps li + li {
+  margin-top: 8px;
+}
+
+.formula {
+  max-width: 100%;
+  margin: 12px 0 10px;
+  padding: 10px 16px;
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+}
+.formula math {
+  font-size: 1.15em;
+  margin: 4px 0;
+}
+.formula-key,
+.formula-notes {
+  max-width: 70ch;
+  font-size: 15px;
+  color: var(--ink-2);
+}
+.formula-notes {
+  padding-left: 1.4em;
+}
+.formula-notes li + li {
+  margin-top: 6px;
+}
+.formula-key math,
+.formula-notes math,
+.prose math {
+  font-size: 1.05em;
+}
+.formula-script {
+  max-width: 70ch;
+  font-size: 14px;
+  color: var(--ink-3);
+}
+.formula-script code {
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Methods: data dictionary ---------- */
+
+.status-badge {
+  display: inline-block;
+  padding: 1px 9px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+.status-approved {
+  border-color: #b9dcc4;
+  background: var(--accent-wash);
+  color: var(--accent);
+}
+.status-pending {
+  border-color: var(--warn-rule);
+  background: var(--warn-bg);
+  color: var(--warn-ink);
+}
+.status-dropped {
+  border-color: var(--rule);
+  background: var(--tint);
+  color: var(--ink-3);
+}
+.status-unlisted {
+  border-color: var(--error-rule);
+  background: var(--error-bg);
+  color: var(--error-ink);
+}
+
+.manifest-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin: 12px 0 10px;
+}
+.manifest-tools label {
+  font-size: 14px;
+  font-weight: 600;
+}
+.manifest-tools input,
+.log-search input {
+  min-height: 38px;
+  padding: 6px 10px;
+  font: inherit;
+  font-size: 15px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--control);
+  border-radius: 8px;
+}
+.manifest-tools input {
+  flex: 1 1 240px;
+  max-width: 420px;
+}
+.manifest-hits {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-3);
+}
+.manifest-hits:empty {
+  display: none;
+}
+.manifest-group.manifest-code {
+  border-left: 3px solid var(--control);
+}
+
+/* ---------- Prompt Log ---------- */
+
+.doc-built {
+  display: block;
+  margin-top: 2px;
+}
+
+.log-stats {
+  max-width: 70ch;
+  color: var(--ink-2);
+}
+
+.log-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 18px;
+  margin: 14px 0 6px;
+  padding: 12px 14px;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: var(--surface-2);
+}
+.log-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.log-filter legend {
+  margin-bottom: 6px;
+  padding: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+.log-filter label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 5px 12px 5px 10px;
+  border: 1px solid var(--control);
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 14px;
+  cursor: pointer;
+}
+.log-filter label.is-on {
+  border-color: var(--ink-2);
+  background: #f2f1ec;
+  font-weight: 600;
+}
+.log-filter input,
+.log-repeats input {
+  margin: 0;
+  accent-color: var(--accent);
+}
+.log-search {
+  display: flex;
+  flex: 1 1 220px;
+  flex-direction: column;
+  gap: 4px;
+}
+.log-search label {
+  font-size: 13px;
+  font-weight: 600;
+}
+.log-repeats {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.log-count {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-3);
+}
+
+.log-part-title {
+  margin: 32px 0 6px;
+  font-size: 21px;
+}
+.log-part-intro {
+  color: var(--ink-2);
+}
+.log-day-title {
+  margin: 20px 0 8px;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.log-day-count {
+  margin-left: 6px;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.log-list {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.log-entry {
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.log-entry > summary {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 10px;
+  row-gap: 2px;
+  padding: 9px 12px;
+  cursor: pointer;
+}
+.log-entry > summary::before {
+  grid-row: 1 / span 2;
+  margin-top: 8px;
+}
+.log-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 10px;
+  min-width: 0;
+}
+.log-time {
+  font-size: 14px;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+.log-kind {
+  padding: 0 8px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.log-kind-human {
+  border-color: var(--class-rule);
+  background: var(--class-bg);
+  color: var(--class-ink);
+}
+.log-kind-agent {
+  border-color: #b9dcc4;
+  background: var(--accent-wash);
+  color: var(--accent);
+}
+.log-title {
+  min-width: 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.log-preview {
+  grid-column: 2;
+  display: -webkit-box;
+  overflow: hidden;
+  font-size: 14px;
+  color: var(--ink-2);
+  overflow-wrap: anywhere;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.log-entry[open] .log-preview {
+  display: none;
+}
+.log-entry-body {
+  padding: 0 12px 12px;
+  border-top: 1px solid var(--rule);
+}
+.log-head {
+  margin: 10px 0 8px;
+  font-size: 13px;
+  color: var(--ink-3);
+}
+.log-pre {
+  max-height: 70vh;
+  margin: 0;
+  padding: 12px 14px;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: var(--tint);
+  font-family: var(--mono);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.log-pre code {
+  padding: 0;
+  background: none;
+  font-size: inherit;
+}
+
+/* ---------- AI checks and other tools ---------- */
+
+.record-heading {
+  margin: 24px 0 8px;
+  font-size: 21px;
+}
+.record-empty {
+  max-width: 70ch;
+  padding: 12px 16px;
+  border: 1px dashed var(--control);
+  border-radius: 8px;
+  background: var(--surface-2);
+  color: var(--ink-2);
+}
+.record-empty p {
+  margin: 4px 0;
+}
+.record-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.record-entry {
+  padding: 14px 18px;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: var(--surface);
+}
+.record-entry .prose > :first-child {
+  margin-top: 0;
+}
+.record-template {
+  max-width: 70ch;
+  margin-top: 14px;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.record-template > summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 8px 14px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--accent);
+  cursor: pointer;
+}
+.record-template > .prose {
+  padding: 0 14px 10px;
+}
+
+/* ---------- Phones ---------- */
+
+@media (max-width: 640px) {
+  .formula {
+    padding: 8px 12px;
+  }
+  .formula math {
+    font-size: 1.05em;
+  }
+  .log-controls {
+    padding: 10px 12px;
+  }
+  .log-filter label {
+    font-size: 13px;
+  }
+  .log-entry > summary {
+    padding: 8px 10px;
+  }
+}
+
+/* ---------- Print: leave out the search and filter controls ---------- */
+
+@media print {
+  .log-controls,
+  .manifest-tools {
+    display: none !important;
+  }
+}

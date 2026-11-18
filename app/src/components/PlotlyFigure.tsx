@@ -66,6 +66,9 @@ export function PlotlyFigure({ data, layout, config, height, ariaLabel, onState 
   }, [state, onState])
 
   // Redraw at the new width when the container changes size (sidebar, rotation).
+  // Skip charts that are no longer on screen (a page being left, a closed
+  // section): Plotly rejects those with "Resize must be passed a displayed
+  // plot div element", which showed up as console errors on real pages.
   useEffect(() => {
     const el = ref.current
     if (!el || typeof ResizeObserver === 'undefined') return
@@ -73,7 +76,9 @@ export function PlotlyFigure({ data, layout, config, height, ariaLabel, onState 
     const ro = new ResizeObserver(() => {
       cancelAnimationFrame(frame)
       frame = requestAnimationFrame(() => {
-        if (plotlyLoaded && el.classList.contains('js-plotly-plot')) void plotlyLoaded.Plots.resize(el)
+        const shown = el.isConnected && el.getClientRects().length > 0
+        if (!plotlyLoaded || !shown || !el.classList.contains('js-plotly-plot')) return
+        Promise.resolve(plotlyLoaded.Plots.resize(el) as unknown).catch(() => undefined)
       })
     })
     ro.observe(el)

@@ -8,6 +8,7 @@ import {
   SERIES_COLORS,
   SERIES_SYMBOLS,
 } from './colors'
+import { DASHES, type Dash } from './types'
 import { isObj } from './validate'
 
 export interface PeerCountry {
@@ -102,7 +103,7 @@ export function dynamicSlotPool(peers: PeersConfig | null): number[] {
 export interface SeriesStyle {
   color: string
   symbol: string
-  dash: 'solid' | 'dash' | 'dot' | 'dashdot'
+  dash: Dash
   aggregate: boolean
   overflow: boolean
 }
@@ -110,6 +111,12 @@ export interface SeriesStyle {
 export interface StyleInput {
   name: string
   iso3?: string
+  /** Optional line style from the chart file ("dot", "dash", ...). */
+  dash?: unknown
+  /** Forecast series are dotted unless they set their own dash. */
+  forecast?: unknown
+  /** A preliminary series continues the earlier series with the same iso3 and keeps its color. */
+  preliminary?: unknown
 }
 
 /** Stable key for a series: its ISO3 code when present, otherwise its name. */
@@ -119,26 +126,59 @@ export function seriesKey(s: StyleInput): string {
 
 const looksLikeIso3 = (code: string | undefined) => !!code && /^[A-Za-z]{3}$/.test(code)
 
+export function asDash(v: unknown): Dash | null {
+  return typeof v === 'string' && (DASHES as readonly string[]).includes(v) ? (v as Dash) : null
+}
+
+/**
+ * For each series flagged "preliminary": true, the index of the earlier
+ * series with the same key that it continues (or -1).
+ */
+function continuationOf(series: StyleInput[]): number[] {
+  return series.map((s, i) => {
+    if (s.preliminary !== true) return -1
+    const key = seriesKey(s)
+    return series.findIndex((t, j) => j !== i && t.preliminary !== true && seriesKey(t) === key)
+  })
+}
+
 /**
  * Assign a style to each series. Rules:
  * focus and default peers keep fixed colors, aggregates are gray and dashed,
  * countries picked in the switcher keep the slot they were given, other
  * countries take the switcher pool first, and non-country series (for example
- * "Exports" and "Imports") take colors in palette order.
+ * "Exports" and "Imports") take colors in palette order. A series flagged
+ * "preliminary" keeps the color of the series it continues. A "dash" in the
+ * chart file wins over the default line style, and forecasts are dotted.
  */
 export function assignStyles(
   series: StyleInput[],
   peers: PeersConfig | null,
   dynamic: ReadonlyMap<string, number> = new Map(),
 ): SeriesStyle[] {
+  const base = assignBaseStyles(series, peers, dynamic)
+  return series.map((s, i) => {
+    const own = asDash(s.dash)
+    const dash: Dash = own ?? (s.forecast === true || s.preliminary === true ? 'dot' : base[i].dash)
+    return { ...base[i], dash }
+  })
+}
+
+function assignBaseStyles(
+  series: StyleInput[],
+  peers: PeersConfig | null,
+  dynamic: ReadonlyMap<string, number>,
+): SeriesStyle[] {
   const fixed = fixedSlots(peers)
   const pool = dynamicSlotPool(peers)
   const slots: (number | null)[] = series.map(() => null)
   const used = new Set<number>()
   const styles: (SeriesStyle | null)[] = series.map(() => null)
+  const continues = continuationOf(series)
   let aggIndex = 0
 
   series.forEach((s, i) => {
+    if (continues[i] >= 0) return
     const key = seriesKey(s)
     if (isAggregate(s.iso3, peers)) {
       styles[i] = {
@@ -159,7 +199,7 @@ export function assignStyles(
 
   const take = (order: number[]) => order.find((n) => !used.has(n))
   series.forEach((s, i) => {
-    if (styles[i] || slots[i] !== null) return
+    if (continues[i] >= 0 || styles[i] || slots[i] !== null) return
     const isCountry = looksLikeIso3(s.iso3)
     const order = isCountry
       ? [...pool, ...Array.from({ length: SLOT_COUNT }, (_, n) => n)]
@@ -171,7 +211,7 @@ export function assignStyles(
     }
   })
 
-  return series.map((_, i) => {
+  const styleAt = (i: number): SeriesStyle => {
     const existing = styles[i]
     if (existing) return existing
     const slot = slots[i]
@@ -179,5 +219,6 @@ export function assignStyles(
       return { color: OVERFLOW_COLOR, symbol: 'circle', dash: 'solid', aggregate: false, overflow: true }
     }
     return { color: SERIES_COLORS[slot], symbol: SERIES_SYMBOLS[slot], dash: 'solid', aggregate: false, overflow: false }
-  })
+  }
+  return series.map((_, i) => (continues[i] >= 0 ? { ...styleAt(continues[i]), overflow: false } : styleAt(i)))
 }

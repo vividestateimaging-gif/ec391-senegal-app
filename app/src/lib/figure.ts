@@ -1,6 +1,20 @@
 // Turns a validated chart file into a Plotly figure and a matching table view.
 // Chart look: thin marks, hairline grid on the value axis only, legend above
 // the plot, values first in tooltips, no zoom or drag (so phones can scroll).
+//
+// Optional chart fields drawn here (app/README.md lists them all):
+//   series[].dash          line style. In bar charts a dashed series is a line over the bars.
+//   series[].mode          "lines", "markers" or "lines+markers".
+//   series[].forecast      outlook series, dotted.
+//   series[].preliminary   continues the series with the same iso3 (same color, dotted).
+//   preliminary_x          x values drawn lighter: dotted segment and open marker on lines,
+//                          lighter hatched bars. With forecast series in the chart, only
+//                          those series are marked (s9), otherwise every series (s6).
+//   events                 numbered markers on the line (events with a y) or dotted
+//                          vertical lines (events without one), with a key and a table.
+//   reference_lines        labeled guide lines.
+//   x_scale, y_scale       "log" axes. data.zmid centers a heatmap scale.
+//   String x values        "YYYY-MM" months get a date axis. Long category labels wrap.
 
 import {
   DIVERGING_SCALE,
@@ -10,15 +24,17 @@ import {
   SERIES_COLORS,
   withAlpha,
 } from './colors'
-import { escapePlotly, formatNumber, isYearLike } from './format'
-import type { SeriesStyle } from './peers'
+import { escapePlotly, formatDateText, formatNumber, isYearLike, listValues } from './format'
+import { asDash, type SeriesStyle } from './peers'
 import type {
   Cell,
+  ChartEvent,
   ChartSpec,
   HeatmapChart,
   Num,
   RadarChart,
   RadarSeries,
+  ReferenceLine,
   SeriesChart,
   TableChart,
   TreemapChart,
@@ -41,18 +57,32 @@ export interface LegendItem {
   symbol: string | null
 }
 
+/** One numbered event in the key under a chart. */
+export interface EventKeyItem {
+  n: number
+  label: string
+  date: string | null
+  optional: boolean
+}
+
 export interface FigureModel {
   data: PlotObj[]
   layout: PlotObj
   config: PlotObj
   height: number
   table: TableModel
+  /** The events marked on the chart, as a second table in the table view (or null). */
+  eventsTable: TableModel | null
   ariaLabel: string
   /**
    * On phones the legend is drawn as HTML above the chart (it wraps like
    * text). On wider screens this is empty and Plotly draws the legend.
    */
   htmlLegend: LegendItem[]
+  /** Numbered events, listed as a key under the chart (empty when no event is numbered). */
+  eventKey: EventKeyItem[]
+  /** One plain sentence that explains the lighter preliminary marks, or null. */
+  prelimNote: string | null
 }
 
 export interface FigureOptions {
@@ -65,12 +95,6 @@ export interface FigureOptions {
 
 export type PlotChart = Exclude<ChartSpec, TableChart>
 
-/** Optional app extension fields that charts/SCHEMA.md does not list. */
-interface Extensions {
-  x_scale?: unknown
-  y_scale?: unknown
-}
-
 const TYPE_LABEL: Record<ChartSpec['type'], string> = {
   line: 'Line chart',
   bar: 'Bar chart',
@@ -81,6 +105,14 @@ const TYPE_LABEL: Record<ChartSpec['type'], string> = {
   table: 'Table',
   treemap: 'Treemap',
 }
+
+/** Dark neutral for event markers and badges (not a series color). */
+const EVENT_INK = '#3d3c38'
+/** Guide lines (events without a y, reference lines). */
+const GUIDE = '#8a8983'
+/** How strong a preliminary line or bar is compared with the final one. */
+const PRELIM_LINE_ALPHA = 0.55
+const PRELIM_BAR_ALPHA = 0.4
 
 export function buildFigure(chart: PlotChart, opts: FigureOptions): FigureModel {
   switch (chart.type) {
@@ -99,10 +131,12 @@ export function buildFigure(chart: PlotChart, opts: FigureOptions): FigureModel 
   }
 }
 
-type Partial3 = Pick<FigureModel, 'data' | 'layout' | 'height' | 'table'>
+type Part = Pick<FigureModel, 'data' | 'layout' | 'height' | 'table'> &
+  Partial<Pick<FigureModel, 'eventKey' | 'eventsTable' | 'prelimNote'>>
 
 function legendItems(data: PlotObj[]): LegendItem[] {
   return data
+    .filter((t) => t.showlegend !== false)
     .filter((t) => t.type === 'scatter' || t.type === 'bar' || t.type === 'scatterpolar')
     .map((t) => {
       const line = (t.line ?? {}) as PlotObj
@@ -121,7 +155,7 @@ function legendItems(data: PlotObj[]): LegendItem[] {
     })
 }
 
-function withCommon(chart: PlotChart, opts: FigureOptions, part: Partial3): FigureModel {
+function withCommon(chart: PlotChart, opts: FigureOptions, part: Part): FigureModel {
   const items = legendItems(part.data)
   const htmlLegend = opts.narrow && items.length >= 2 ? items : []
   if (htmlLegend.length) part.layout.showlegend = false
@@ -136,7 +170,13 @@ function withCommon(chart: PlotChart, opts: FigureOptions, part: Partial3): Figu
     toImageButtonOptions: { filename: chart.id, format: 'png', scale: 2 },
   }
   return {
-    ...part,
+    data: part.data,
+    layout: part.layout,
+    height: part.height,
+    table: part.table,
+    eventsTable: part.eventsTable ?? null,
+    eventKey: part.eventKey ?? [],
+    prelimNote: part.prelimNote ?? null,
     config,
     htmlLegend,
     ariaLabel: `${TYPE_LABEL[chart.type]}: ${chart.title}. Takeaway: ${chart.takeaway} The data table below the chart lists every value.`,
@@ -198,7 +238,7 @@ function logTicks(values: unknown[]): PlotObj {
   return { tickmode: 'array', tickvals: vals, ticktext: vals.map(label) }
 }
 
-/** Break a long label into short lines for Plotly (radar axis names). */
+/** Break a long label into short lines for Plotly (radar axis names, long category ticks). */
 function wrapLabel(text: string, maxChars: number): string {
   const words = escapePlotly(text).split(/\s+/)
   const lines: string[] = []
@@ -263,6 +303,25 @@ function axis(title: string | undefined, o: AxisOpts): PlotObj {
   return ax
 }
 
+/**
+ * A long title on the vertical axis would be cut off by the plot height
+ * ("Index, 2010 = 100 (up = Senegal more expens..."), so it breaks onto two
+ * lines at the space nearest its middle.
+ */
+function wrapAxisTitle(ax: PlotObj, max: number) {
+  const title = ax.title as PlotObj | undefined
+  const text = String(title?.text ?? '')
+  if (!title || text.length <= max || text.includes('<br>')) return
+  const mid = text.length / 2
+  let best = -1
+  for (let i = 0; i < text.length; i++) {
+    if (text[i] === ' ' && (best < 0 || Math.abs(i - mid) < Math.abs(best - mid))) best = i
+  }
+  if (best > 0) title.text = `${text.slice(0, best)}<br>${text.slice(best + 1)}`
+}
+
+const yTitleMax = (narrow: boolean) => (narrow ? 30 : 42)
+
 function yearStep([min, max]: [number, number], narrow: boolean): number {
   const span = Math.max(1, max - min)
   const target = narrow ? 5 : 9
@@ -277,6 +336,39 @@ function yearRange(values: unknown[]): [number, number] | null {
   return [Math.min(...nums), Math.max(...nums)]
 }
 
+const MONTH_RE = /^\d{4}-(0[1-9]|1[0-2])$/
+
+/** If every x value is a month written "YYYY-MM", return the months in order. */
+function monthList(values: unknown[]): string[] | null {
+  const xs = values.filter((v) => v !== null)
+  if (!xs.length || !xs.every((v) => typeof v === 'string' && MONTH_RE.test(v))) return null
+  return [...new Set(xs as string[])].sort()
+}
+
+const monthIndex = (m: string) => Number(m.slice(0, 4)) * 12 + Number(m.slice(5, 7)) - 1
+
+/** A date axis for "YYYY-MM" values: "Jan 2024" ticks and "June 2024" in tooltips. */
+function monthAxis(title: string | undefined, months: string[], narrow: boolean): PlotObj {
+  const ax = axis(title, { narrow })
+  const n = monthIndex(months[months.length - 1]) - monthIndex(months[0]) + 1
+  ax.type = 'date'
+  ax.tickformat = '%b %Y'
+  ax.hoverformat = '%B %Y'
+  ax.tick0 = `${months[0].slice(0, 4)}-01-01`
+  ax.dtick = narrow ? (n <= 18 ? 'M6' : 'M12') : n <= 18 ? 'M3' : n <= 72 ? 'M6' : 'M12'
+  return ax
+}
+
+/** Long category names on a vertical axis wrap onto two or three short lines. */
+function wrapCategoryTicks(ax: PlotObj, cats: (string | number)[], narrow: boolean) {
+  const max = narrow ? 11 : 16
+  if (!cats.some((c) => String(c).length > max)) return
+  ax.tickmode = 'array'
+  ax.tickvals = cats
+  ax.ticktext = cats.map((c) => wrapLabel(String(c), max))
+  ax.tickangle = 0
+}
+
 function finite(values: Num[]): number[] {
   return values.filter((v): v is number => typeof v === 'number' && Number.isFinite(v))
 }
@@ -286,16 +378,72 @@ function lastValidIndex(ys: Num[]): number {
   return -1
 }
 
-/** Union of x values across series, keeping first-seen order (years sorted). */
+/** Union of x values across series, keeping first-seen order (years and months sorted). */
 function unionX(series: XYSeries[]): (string | number)[] {
   const seen = new Map<string, string | number>()
   for (const s of series) for (const x of s.x) if (x !== null && !seen.has(String(x))) seen.set(String(x), x)
   const xs = [...seen.values()]
   if (xs.every(isYearLike)) xs.sort((a, b) => Number(a) - Number(b))
+  else if (xs.every((x) => typeof x === 'string' && MONTH_RE.test(x))) xs.sort()
   return xs
 }
 
-function seriesTable(chart: SeriesChart, shown: XYSeries[]): TableModel {
+/* ---------- Preliminary values (preliminary_x, series[].forecast) ---------- */
+
+interface Prelim {
+  xs: Set<string>
+  /** true: only series with "forecast": true are marked (s9). false: every series (s6). */
+  forecastOnly: boolean
+  /** Word used in tooltips. */
+  word: string
+}
+
+function prelimOf(chart: SeriesChart): Prelim | null {
+  const px = chart.preliminary_x
+  if (!Array.isArray(px) || px.length === 0) return null
+  const forecastOnly = chart.data.series.some((s) => s.forecast === true)
+  return { xs: new Set(px.map(String)), forecastOnly, word: forecastOnly ? 'estimate or forecast' : 'preliminary' }
+}
+
+/** For each point of a series: is it preliminary? */
+function prelimFlags(s: XYSeries, p: Prelim | null): boolean[] {
+  if (!p || (p.forecastOnly && s.forecast !== true)) return s.x.map(() => false)
+  return s.x.map((x) => x !== null && p.xs.has(String(x)))
+}
+
+/** x values of the shown series that are drawn as preliminary. */
+function markedX(series: XYSeries[], p: Prelim | null): (string | number)[] {
+  if (!p) return []
+  const out: (string | number)[] = []
+  for (const s of series) {
+    prelimFlags(s, p).forEach((on, i) => {
+      const x = s.x[i]
+      if (on && x !== null && typeof s.y[i] === 'number') out.push(x)
+    })
+  }
+  return out
+}
+
+function prelimSentence(p: Prelim, marked: (string | number)[], bars: boolean): string | null {
+  if (!marked.length) return null
+  const list = listValues(marked)
+  if (bars) return `Lighter, hatched bars are ${p.forecastOnly ? 'estimates or forecasts' : 'preliminary'} (${list}).`
+  return p.forecastOnly
+    ? `Lighter dotted lines with open markers are estimates and forecasts (${list}).`
+    : `Lighter dotted lines with open markers are preliminary values (${list}).`
+}
+
+function prelimCaption(p: Prelim | null, marked: (string | number)[]): string {
+  if (!p || !marked.length) return ''
+  const list = listValues(marked)
+  return p.forecastOnly
+    ? ` In the forecast series, values for ${list} are estimates or forecasts.`
+    : ` Values for ${list} are preliminary.`
+}
+
+/* ---------- Table view ---------- */
+
+function seriesTable(chart: SeriesChart, shown: XYSeries[], extraCaption = ''): TableModel {
   const xs = unionX(shown)
   const columns = [chart.x_label ?? 'x', ...shown.map((s) => s.name)]
   const rows: Cell[][] = xs.map((x) => [
@@ -305,7 +453,7 @@ function seriesTable(chart: SeriesChart, shown: XYSeries[]): TableModel {
       return i >= 0 ? s.y[i] : null
     }),
   ])
-  return { columns, rows, caption: `Data behind the chart. Values in ${chart.units}.` }
+  return { columns, rows, caption: `Data behind the chart. Values in ${chart.units}.${extraCaption}` }
 }
 
 function pickSeries<T>(all: T[], opts: FigureOptions): { s: T; style: SeriesStyle }[] {
@@ -323,61 +471,440 @@ function endLabelsFit(ends: number[], range: [number, number]): boolean {
 
 function isHorizontalBar(series: XYSeries[], narrow: boolean): boolean {
   const xs = unionX(series)
-  if (!xs.length || xs.some((x) => typeof x !== 'string' || isYearLike(x))) return false
+  if (!xs.length || xs.some((x) => typeof x !== 'string' || isYearLike(x) || MONTH_RE.test(x))) return false
   const longest = Math.max(...xs.map((x) => String(x).length))
   return longest > 14 || (narrow && xs.length > 6)
 }
 
-function buildSeries(chart: SeriesChart, opts: FigureOptions): Partial3 {
+/** "lines", "markers" or both, from series[].mode (default: both). */
+function modeOf(s: XYSeries, fallback: { lines: boolean; markers: boolean }): { lines: boolean; markers: boolean } {
+  if (typeof s.mode !== 'string' || !/^(lines|markers)(\+(lines|markers))?$/.test(s.mode)) return fallback
+  return { lines: s.mode.includes('lines'), markers: s.mode.includes('markers') }
+}
+
+const openSymbol = (symbol: string) => (symbol.endsWith('-open') ? symbol : `${symbol}-open`)
+
+/** Few observations spread over many years: survey years, index editions. */
+function isSparse(s: XYSeries): boolean {
+  const xs = s.x.filter((x, i) => x !== null && typeof s.y[i] === 'number')
+  if (!xs.length || !xs.every(isYearLike)) return false
+  const nums = xs.map(Number)
+  const span = Math.max(...nums) - Math.min(...nums) + 1
+  return xs.length <= 8 || xs.length < 0.6 * span
+}
+
+interface LineCtx {
+  prelim: Prelim | null
+  endLabels: boolean
+  /** Show a marker at every point (lines drawn over bars), not only at the end. */
+  everyPoint: boolean
+  group: string
+}
+
+/**
+ * One series drawn as a line. Preliminary points split off into a lighter
+ * dotted segment (no tooltip) and open markers (with the tooltip), so a
+ * point's tooltip appears once and says "preliminary".
+ */
+function lineTraces(s: XYSeries, style: SeriesStyle, ctx: LineCtx): PlotObj[] {
+  const name = escapePlotly(s.name)
+  const pre = prelimFlags(s, ctx.prelim)
+  const anyPre = pre.some((p, i) => p && typeof s.y[i] === 'number')
+  const last = lastValidIndex(s.y)
+  const lastIsPre = last >= 0 && pre[last]
+  const mode = modeOf(s, { lines: true, markers: true })
+  const values = s.y.map(formatNumber)
+  const endMarker = (i: number) => i === last && !lastIsPre
+  // Survey years and index editions (few points over many years) get a dot
+  // at every observation, so the reader sees where the data actually are.
+  const dots = ctx.everyPoint || !mode.lines || isSparse(s)
+  const markerSize = dots ? s.y.map((_, i) => (endMarker(i) ? 9 : 6)) : s.y.map((_, i) => (endMarker(i) ? 9 : 0))
+  const markerLine = dots ? 1.5 : s.y.map((_, i) => (endMarker(i) ? 2 : 0))
+  const labelHere = ctx.endLabels && !lastIsPre
+
+  const main: PlotObj = {
+    type: 'scatter',
+    mode: `${mode.lines ? 'lines+markers' : 'markers'}${labelHere ? '+text' : ''}`,
+    name: s.name,
+    legendgroup: ctx.group,
+    x: s.x,
+    y: anyPre ? s.y.map((v, i) => (pre[i] ? null : v)) : s.y,
+    connectgaps: false,
+    line: { color: style.color, width: 2, dash: style.dash, shape: 'linear' },
+    marker: {
+      color: style.color,
+      symbol: style.symbol,
+      size: markerSize,
+      line: { color: INK.surface, width: markerLine },
+    },
+    text: labelHere ? s.y.map((_, i) => (i === last ? name : '')) : undefined,
+    textposition: 'middle right',
+    textfont: { size: 12, color: INK.secondary, family: FONT_STACK },
+    cliponaxis: false,
+    customdata: values,
+    hovertemplate: `<b>%{customdata}</b>  ${name}<extra></extra>`,
+  }
+  if (!anyPre || !ctx.prelim) return [main]
+
+  // The lighter segment: each run of preliminary points plus its neighbors,
+  // with a gap (null) between runs.
+  const segX: (string | number | null)[] = []
+  const segY: Num[] = []
+  const valid = (i: number) => i >= 0 && i < s.y.length && typeof s.y[i] === 'number'
+  for (let i = 0; i < s.x.length; i++) {
+    if (!pre[i]) continue
+    let b = i
+    while (b + 1 < s.x.length && pre[b + 1]) b++
+    if (segX.length) {
+      segX.push(null)
+      segY.push(null)
+    }
+    if (valid(i - 1)) {
+      segX.push(s.x[i - 1])
+      segY.push(s.y[i - 1])
+    }
+    for (let j = i; j <= b; j++) {
+      segX.push(s.x[j])
+      segY.push(s.y[j])
+    }
+    if (valid(b + 1)) {
+      segX.push(s.x[b + 1])
+      segY.push(s.y[b + 1])
+    }
+    i = b
+  }
+  const segment: PlotObj = {
+    type: 'scatter',
+    mode: 'lines',
+    name: `${s.name} (${ctx.prelim.word})`,
+    legendgroup: ctx.group,
+    showlegend: false,
+    hoverinfo: 'skip',
+    x: segX,
+    y: segY,
+    connectgaps: false,
+    line: { color: withAlpha(style.color, PRELIM_LINE_ALPHA), width: 2, dash: style.dash === 'solid' ? 'dot' : style.dash },
+  }
+
+  const idx = s.x.map((_, i) => i).filter((i) => pre[i] && typeof s.y[i] === 'number')
+  const word = ctx.prelim.word
+  const markers: PlotObj = {
+    type: 'scatter',
+    mode: `markers${ctx.endLabels && lastIsPre ? '+text' : ''}`,
+    name: s.name,
+    legendgroup: ctx.group,
+    showlegend: false,
+    x: idx.map((i) => s.x[i]),
+    y: idx.map((i) => s.y[i]),
+    marker: {
+      color: style.color,
+      symbol: openSymbol(style.symbol),
+      size: idx.map((i) => (i === last ? 10 : 8)),
+      line: { color: style.color, width: 2 },
+    },
+    text: ctx.endLabels && lastIsPre ? idx.map((i) => (i === last ? name : '')) : undefined,
+    textposition: 'middle right',
+    textfont: { size: 12, color: INK.secondary, family: FONT_STACK },
+    cliponaxis: false,
+    customdata: idx.map((i) => `${values[i]} (${word})`),
+    hovertemplate: `<b>%{customdata}</b>  ${name}<extra></extra>`,
+  }
+  return [main, segment, markers]
+}
+
+/* ---------- Events and reference lines ---------- */
+
+/** Where an x value sits along the axis, from 0 (left) to 1 (right), or null. */
+type XFraction = (x: unknown) => number | null
+
+function xFractionFor(allX: unknown[], months: string[] | null): XFraction {
+  if (months) {
+    const lo = monthIndex(months[0])
+    const span = Math.max(1, monthIndex(months[months.length - 1]) - lo)
+    return (x) => (typeof x === 'string' && MONTH_RE.test(x) ? (monthIndex(x) - lo) / span : null)
+  }
+  const nums = allX.filter((v) => v !== null).map(Number)
+  if (nums.length && nums.every(Number.isFinite)) {
+    const lo = Math.min(...nums)
+    const span = Math.max(1e-9, Math.max(...nums) - lo)
+    return (x) => (x !== null && Number.isFinite(Number(x)) ? (Number(x) - lo) / span : null)
+  }
+  const cats = [...new Set(allX.filter((v) => v !== null).map(String))]
+  return (x) => {
+    const i = cats.indexOf(String(x))
+    return i < 0 ? null : cats.length > 1 ? i / (cats.length - 1) : 0.5
+  }
+}
+
+function validEvents(chart: SeriesChart): ChartEvent[] {
+  if (!Array.isArray(chart.events)) return []
+  return chart.events.filter(
+    (e): e is ChartEvent =>
+      typeof e === 'object' &&
+      e !== null &&
+      (typeof e.x === 'number' || (typeof e.x === 'string' && e.x.trim() !== '')) &&
+      typeof e.label === 'string' &&
+      e.label.trim() !== '',
+  )
+}
+
+interface Overlay {
+  traces: PlotObj[]
+  shapes: PlotObj[]
+  annotations: PlotObj[]
+  eventKey: EventKeyItem[]
+  eventsTable: TableModel | null
+  /** Top margin needed for labels above the plot area, in pixels. */
+  topMargin: number
+}
+
+interface OverlayCtx {
+  narrow: boolean
+  height: number
+  frac: XFraction
+  /** Value range of the drawn data, to tell how close a point sits to the top. */
+  yRange: [number, number]
+}
+
+/** Wrap a long text for a Plotly tooltip. */
+function tooltipText(text: string, width = 56): string {
+  return wrapLabel(text, width)
+}
+
+function overlays(chart: SeriesChart, ctx: OverlayCtx): Overlay {
+  const out: Overlay = { traces: [], shapes: [], annotations: [], eventKey: [], eventsTable: null, topMargin: 0 }
+  const plotW = ctx.narrow ? 290 : 680
+  const plotH = Math.max(120, ctx.height - 80)
+
+  for (const r of referenceLines(chart)) {
+    const label = r.label ? escapePlotly(r.label) : ''
+    if (r.axis === 'y') {
+      out.shapes.push({
+        type: 'line', xref: 'paper', x0: 0, x1: 1, yref: 'y', y0: r.value, y1: r.value,
+        line: { color: GUIDE, width: 1, dash: 'dash' }, layer: 'below',
+      })
+      if (label) {
+        out.annotations.push({
+          xref: 'paper', x: 1, xanchor: 'right', yref: 'y', y: r.value, yanchor: 'bottom',
+          text: label, showarrow: false, font: { size: 11, color: INK.secondary, family: FONT_STACK },
+          bgcolor: 'rgba(255,255,255,0.75)', borderpad: 1,
+        })
+      }
+    } else {
+      out.shapes.push({
+        type: 'line', xref: 'x', x0: r.value, x1: r.value, yref: 'paper', y0: 0, y1: 1,
+        line: { color: GUIDE, width: 1, dash: 'dash' }, layer: 'above',
+      })
+      if (label) out.annotations.push(verticalLabel(r.value, label))
+    }
+  }
+
+  const events = validEvents(chart)
+    .map((e, i) => ({ e, i, f: ctx.frac(e.x) }))
+    .sort((a, b) => (a.f ?? 2) - (b.f ?? 2) || (a.e.same_year_index ?? 0) - (b.e.same_year_index ?? 0) || a.i - b.i)
+    .map((v) => ({ e: v.e, f: v.f }))
+  if (!events.length) return out
+
+  const isPoint = (e: ChartEvent) => typeof e.y === 'number' && Number.isFinite(e.y)
+  const points = events.filter((v) => isPoint(v.e))
+  const lines = events.filter((v) => !isPoint(v.e))
+  // Lines get a direct (rotated) label unless two of them sit within 16 px,
+  // or the chart also has point events. Then every event gets a number.
+  const crowded = lines.some((v, k) => k > 0 && v.f !== null && lines[k - 1].f !== null && (v.f - (lines[k - 1].f as number)) * plotW < 16)
+  const numberLines = crowded || points.length > 0
+  let n = 0
+  const numbered = new Map<ChartEvent, number>()
+  for (const v of events) if (isPoint(v.e) || numberLines) numbered.set(v.e, ++n)
+
+  // Point events: one marker trace and a number above each marker. Labels that
+  // would touch share no row: each extra row sits 17 px higher, with a leader line.
+  if (points.length) {
+    const rowsEnd: number[] = []
+    const [y0, y1] = ctx.yRange
+    const ySpan = y1 - y0 || 1
+    points.forEach(({ e, f }) => {
+      const num = numbered.get(e) as number
+      const px = (f ?? 0) * plotW
+      const w = 12 + 7 * String(num).length
+      let row = 0
+      while (row < rowsEnd.length && rowsEnd[row] > px - w / 2 - 2) row++
+      rowsEnd[row] = px + w / 2
+      const lift = 18 + row * 17
+      const yFrac = ((e.y as number) - y0) / ySpan
+      out.topMargin = Math.max(out.topMargin, Math.ceil(lift + 12 - (1 - yFrac) * plotH))
+      out.annotations.push({
+        x: e.x, y: e.y, xref: 'x', yref: 'y',
+        text: `<b>${num}</b>`,
+        showarrow: true, arrowhead: 0, arrowwidth: 1, arrowcolor: GUIDE, ax: 0, ay: -lift, standoff: 6,
+        font: { size: 11, color: INK.primary, family: FONT_STACK },
+        bgcolor: 'rgba(255,255,255,0.95)', bordercolor: EVENT_INK, borderwidth: 1, borderpad: 2,
+      })
+    })
+    const optional = (e: ChartEvent) => e.priority === 'optional'
+    out.traces.push({
+      type: 'scatter',
+      mode: 'markers',
+      name: 'Events',
+      showlegend: false,
+      x: points.map((v) => v.e.x),
+      y: points.map((v) => v.e.y),
+      marker: {
+        symbol: points.map((v) => (optional(v.e) ? 'diamond-open' : 'diamond')),
+        size: points.map((v) => (optional(v.e) ? 9 : 10)),
+        color: EVENT_INK,
+        line: { color: points.map((v) => (optional(v.e) ? EVENT_INK : INK.surface)), width: 1.5 },
+      },
+      customdata: points.map((v) => [
+        numbered.get(v.e),
+        escapePlotly(v.e.label),
+        escapePlotly(formatDateText(v.e.date ?? String(v.e.x))),
+        v.e.description ? tooltipText(v.e.description) : '',
+      ]),
+      hovertemplate: '<b>%{customdata[0]}. %{customdata[1]}</b> (%{customdata[2]})<br>%{customdata[3]}<extra></extra>',
+    })
+  }
+
+  // Events without a y: a dotted vertical line, labeled directly or numbered.
+  const badgeRows: number[] = []
+  lines.forEach(({ e, f }) => {
+    out.shapes.push({
+      type: 'line', xref: 'x', x0: e.x, x1: e.x, yref: 'paper', y0: 0, y1: 1,
+      line: { color: GUIDE, width: 1.25, dash: 'dot' }, layer: 'above',
+    })
+    const num = numbered.get(e)
+    if (num === undefined) {
+      out.annotations.push(verticalLabel(e.x, escapePlotly(e.label)))
+      return
+    }
+    const px = (f ?? 0) * plotW
+    let row = 0
+    while (row < badgeRows.length && badgeRows[row] > px - 12) row++
+    badgeRows[row] = px + 12
+    out.annotations.push({
+      x: e.x, xref: 'x', y: 1, yref: 'paper', yanchor: 'top', yshift: -row * 20,
+      text: `<b>${num}</b>`, showarrow: false,
+      font: { size: 11, color: INK.primary, family: FONT_STACK },
+      bgcolor: 'rgba(255,255,255,0.95)', bordercolor: EVENT_INK, borderwidth: 1, borderpad: 2,
+    })
+  })
+
+  out.eventKey = events
+    .filter((v) => numbered.has(v.e))
+    .map((v) => ({
+      n: numbered.get(v.e) as number,
+      label: v.e.label,
+      date: v.e.date ? formatDateText(v.e.date) : String(v.e.x),
+      optional: v.e.priority === 'optional',
+    }))
+  out.eventsTable = {
+    columns: ['Date', 'Event', 'What happened'],
+    rows: events.map((v) => [
+      v.e.date ? formatDateText(v.e.date) : String(v.e.x),
+      numbered.has(v.e) ? `${numbered.get(v.e)}. ${v.e.label}` : v.e.label,
+      v.e.description ?? null,
+    ]),
+    caption: 'Events marked on the chart.',
+  }
+  return out
+}
+
+/** A label that runs up along a vertical guide line, just left of it. */
+function verticalLabel(x: string | number, text: string): PlotObj {
+  return {
+    x, xref: 'x', y: 1, yref: 'paper', xanchor: 'right', yanchor: 'top', xshift: -2,
+    textangle: -90, text, showarrow: false,
+    font: { size: 11, color: INK.secondary, family: FONT_STACK },
+    bgcolor: 'rgba(255,255,255,0.8)', borderpad: 1,
+  }
+}
+
+function referenceLines(chart: SeriesChart): ReferenceLine[] {
+  if (!Array.isArray(chart.reference_lines)) return []
+  return chart.reference_lines.filter(
+    (r): r is ReferenceLine =>
+      typeof r === 'object' &&
+      r !== null &&
+      (r.axis === 'x' || r.axis === 'y') &&
+      (typeof r.value === 'number' || (typeof r.value === 'string' && r.value.trim() !== '')),
+  )
+}
+
+function applyOverlay(layout: PlotObj, data: PlotObj[], ov: Overlay) {
+  if (ov.shapes.length) layout.shapes = ov.shapes
+  if (ov.annotations.length) layout.annotations = ov.annotations
+  data.push(...ov.traces)
+  const margin = layout.margin as PlotObj
+  if (ov.topMargin > Number(margin.t ?? 0)) layout.margin = { ...margin, t: ov.topMargin }
+}
+
+/** Value range used to place event labels: the drawn values plus event points and reference lines. */
+function valueRange(values: number[], chart: SeriesChart): [number, number] {
+  const extra = [
+    ...validEvents(chart).flatMap((e) => (typeof e.y === 'number' ? [e.y] : [])),
+    ...referenceLines(chart).flatMap((r) => (r.axis === 'y' && typeof r.value === 'number' ? [r.value] : [])),
+  ]
+  const all = [...values, ...extra]
+  return all.length ? [Math.min(...all), Math.max(...all)] : [0, 1]
+}
+
+/* ---------- Line, bar and stacked bar ---------- */
+
+function buildSeries(chart: SeriesChart, opts: FigureOptions): Part {
   const { narrow } = opts
   const picked = pickSeries(chart.data.series, opts)
   const shown = picked.map((p) => p.s)
   const layout = baseLayout(narrow)
   const allX = shown.flatMap((s) => s.x)
-  const years = yearRange(allX)
+  const months = monthList(allX)
+  const years = months ? null : yearRange(allX)
   const allY = finite(shown.flatMap((s) => s.y))
-  const ext = chart as SeriesChart & Extensions
+  const prelim = prelimOf(chart)
+  const marked = markedX(shown, prelim)
+  const isLog = chart.y_scale === 'log'
   layout.showlegend = shown.length >= 2
+
+  // Bars always get a category axis unless x holds years or months (as before).
+  // Lines get one only when some x value is text.
+  const xAxis = (bars: boolean): PlotObj => {
+    if (months) return monthAxis(chart.x_label, months, narrow)
+    const category = !years && (bars || allX.some((x) => typeof x === 'string'))
+    const ax = axis(chart.x_label, { narrow, years, category })
+    if (category) wrapCategoryTicks(ax, unionX(shown), narrow)
+    return ax
+  }
 
   if (chart.type === 'line') {
     const yMin = allY.length ? Math.min(...allY) : 0
     const yMax = allY.length ? Math.max(...allY) : 1
     const ends = shown.map((s) => s.y[lastValidIndex(s.y)]).filter((v): v is number => typeof v === 'number')
-    const endLabels = !narrow && shown.length >= 2 && shown.length <= 6 && endLabelsFit(ends, [yMin, yMax])
     const longestName = Math.max(0, ...shown.map((s) => s.name.length))
+    // Names at the line ends, unless they would collide or be cut off (long
+    // names such as "Nominal effective exchange rate (IMF)" stay in the legend).
+    const endLabels =
+      !narrow && shown.length >= 2 && shown.length <= 6 && longestName <= 28 && endLabelsFit(ends, [yMin, yMax])
 
     layout.hovermode = 'x unified'
-    layout.xaxis = axis(chart.x_label, { narrow, years, category: !years && allX.some((x) => typeof x === 'string') })
-    layout.yaxis = axis(chart.y_label, { narrow, grid: true, numeric: true, log: ext.y_scale === 'log' })
-    if (ext.y_scale === 'log') Object.assign(layout.yaxis as PlotObj, logTicks(allY))
-    if (endLabels) layout.margin = { l: 8, r: Math.min(170, 18 + longestName * 7.2), t: 8, b: 8, pad: 0 }
+    layout.xaxis = xAxis(false)
+    layout.yaxis = axis(chart.y_label, { narrow, grid: true, numeric: true, log: isLog })
+    wrapAxisTitle(layout.yaxis as PlotObj, yTitleMax(narrow))
+    if (isLog) Object.assign(layout.yaxis as PlotObj, logTicks(allY))
+    if (endLabels) layout.margin = { l: 8, r: Math.min(210, 18 + longestName * 7), t: 8, b: 8, pad: 0 }
 
-    const data = picked.map(({ s, style }) => {
-      const last = lastValidIndex(s.y)
-      const name = escapePlotly(s.name)
-      return {
-        type: 'scatter',
-        mode: endLabels ? 'lines+markers+text' : 'lines+markers',
-        name: s.name,
-        x: s.x,
-        y: s.y,
-        connectgaps: false,
-        line: { color: style.color, width: 2, dash: style.dash, shape: 'linear' },
-        marker: {
-          color: style.color,
-          symbol: style.symbol,
-          size: s.y.map((_, i) => (i === last ? 9 : 0)),
-          line: { color: INK.surface, width: s.y.map((_, i) => (i === last ? 2 : 0)) },
-        },
-        text: endLabels ? s.y.map((_, i) => (i === last ? name : '')) : undefined,
-        textposition: 'middle right',
-        textfont: { size: 12, color: INK.secondary, family: FONT_STACK },
-        cliponaxis: false,
-        customdata: s.y.map(formatNumber),
-        hovertemplate: `<b>%{customdata}</b>  ${name}<extra></extra>`,
-      }
-    })
-    return { data, layout, height: narrow ? 330 : 400, table: seriesTable(chart, shown) }
+    const data = picked.flatMap(({ s, style }, k) =>
+      lineTraces(s, style, { prelim, endLabels, everyPoint: false, group: `series-${k}` }),
+    )
+    const height = narrow ? 330 : 400
+    const ov = overlays(chart, { narrow, height, frac: xFractionFor(allX, months), yRange: valueRange(allY, chart) })
+    applyOverlay(layout, data, ov)
+    return {
+      data,
+      layout,
+      height,
+      table: seriesTable(chart, shown, prelimCaption(prelim, marked)),
+      eventKey: ov.eventKey,
+      eventsTable: ov.eventsTable,
+      prelimNote: prelim ? prelimSentence(prelim, marked, false) : null,
+    }
   }
 
   // bar and stacked_bar
@@ -388,59 +915,94 @@ function buildSeries(chart: SeriesChart, opts: FigureOptions): Partial3 {
   layout.bargroupgap = 0.08
   layout.barcornerradius = 3
   layout.hovermode = horizontal ? 'y unified' : 'x unified'
-  const categoryAxis = axis(chart.x_label, {
-    narrow,
-    years,
-    category: !years,
-    reversed: horizontal,
-  })
-  const valueAxis = axis(chart.y_label, { narrow, grid: true, numeric: true, log: ext.y_scale === 'log' })
+  const categoryAxis = horizontal
+    ? axis(chart.x_label, { narrow, years, category: !years, reversed: true })
+    : xAxis(true)
+  const valueAxis = axis(chart.y_label, { narrow, grid: true, numeric: true, log: isLog })
   layout.xaxis = horizontal ? valueAxis : categoryAxis
   layout.yaxis = horizontal ? categoryAxis : valueAxis
+  wrapAxisTitle(layout.yaxis as PlotObj, yTitleMax(narrow))
 
-  const data = picked.map(({ s, style }) => {
+  const word = prelim ? (prelim.forecastOnly ? 'estimate or forecast' : 'preliminary') : ''
+  // A series with its own dash is a line drawn over the bars (vertical bars only).
+  const asLine = (s: XYSeries) => !horizontal && !!asDash(s.dash) && asDash(s.dash) !== 'solid'
+  const data: PlotObj[] = picked.flatMap(({ s, style }, k): PlotObj[] => {
+    if (asLine(s)) return lineTraces(s, style, { prelim, endLabels: false, everyPoint: true, group: `series-${k}` })
     const name = escapePlotly(s.name)
-    return {
-      type: 'bar',
-      orientation: horizontal ? 'h' : 'v',
-      name: s.name,
-      x: horizontal ? s.y : s.x,
-      y: horizontal ? s.x : s.y,
-      marker: { color: style.color, line: { color: INK.surface, width: stacked ? 1.5 : 0 } },
-      customdata: s.y.map(formatNumber),
-      hovertemplate: `<b>%{customdata}</b>  ${name}<extra></extra>`,
-    }
+    const pre = prelimFlags(s, prelim)
+    const anyPre = pre.some(Boolean)
+    return [
+      {
+        type: 'bar',
+        orientation: horizontal ? 'h' : 'v',
+        name: s.name,
+        legendgroup: `series-${k}`,
+        x: horizontal ? s.y : s.x,
+        y: horizontal ? s.x : s.y,
+        marker: {
+          color: anyPre ? pre.map((p) => (p ? withAlpha(style.color, PRELIM_BAR_ALPHA) : style.color)) : style.color,
+          line: { color: INK.surface, width: stacked ? 1.5 : 0 },
+          pattern: anyPre
+            ? { shape: pre.map((p) => (p ? '/' : '')), fgcolor: style.color, fillmode: 'overlay', size: 6, solidity: 0.3 }
+            : undefined,
+        },
+        customdata: s.y.map((v, i) => `${formatNumber(v)}${pre[i] ? ` (${word})` : ''}`),
+        hovertemplate: `<b>%{customdata}</b>  ${name}<extra></extra>`,
+      },
+    ]
   })
   const nCats = unionX(shown).length
+  const nBars = picked.filter(({ s }) => !asLine(s)).length
   const height = horizontal
-    ? Math.min(900, Math.max(narrow ? 300 : 320, nCats * (stacked ? 30 : 22 + 12 * shown.length) + 120))
+    ? Math.min(900, Math.max(narrow ? 300 : 320, nCats * (stacked ? 30 : 22 + 12 * nBars) + 120))
     : narrow
       ? 330
       : 400
-  return { data, layout, height, table: seriesTable(chart, shown) }
+  const ov = horizontal
+    ? null
+    : overlays(chart, { narrow, height, frac: xFractionFor(allX, months), yRange: valueRange(allY, chart) })
+  if (ov) applyOverlay(layout, data, ov)
+  const linesOnly = picked.filter(({ s }) => asLine(s)).map(({ s }) => s)
+  const barsOnly = picked.filter(({ s }) => !asLine(s)).map(({ s }) => s)
+  const notes = prelim
+    ? [prelimSentence(prelim, markedX(barsOnly, prelim), true), prelimSentence(prelim, markedX(linesOnly, prelim), false)]
+    : []
+  return {
+    data,
+    layout,
+    height,
+    table: seriesTable(chart, shown, prelimCaption(prelim, marked)),
+    eventKey: ov?.eventKey ?? [],
+    eventsTable: ov?.eventsTable ?? null,
+    prelimNote: notes.filter(Boolean).join(' ') || null,
+  }
 }
 
-function buildScatter(chart: SeriesChart, opts: FigureOptions): Partial3 {
+/* ---------- Scatter ---------- */
+
+function buildScatter(chart: SeriesChart, opts: FigureOptions): Part {
   const { narrow } = opts
   const picked = pickSeries(chart.data.series, opts)
   const shown = picked.map((p) => p.s)
-  const ext = chart as SeriesChart & Extensions
   const layout = baseLayout(narrow)
   layout.showlegend = shown.length >= 2
   layout.hovermode = 'closest'
   const allX = shown.flatMap((s) => s.x)
   const years = yearRange(allX)
+  const xLog = chart.x_scale === 'log'
+  const yLog = chart.y_scale === 'log'
   layout.xaxis = axis(chart.x_label, {
     narrow,
     grid: true,
     years,
     numeric: !years,
     category: !years && allX.some((x) => typeof x === 'string'),
-    log: ext.x_scale === 'log',
+    log: xLog,
   })
-  layout.yaxis = axis(chart.y_label, { narrow, grid: true, numeric: true, log: ext.y_scale === 'log' })
-  if (ext.x_scale === 'log') Object.assign(layout.xaxis as PlotObj, logTicks(allX))
-  if (ext.y_scale === 'log') Object.assign(layout.yaxis as PlotObj, logTicks(shown.flatMap((s) => s.y)))
+  layout.yaxis = axis(chart.y_label, { narrow, grid: true, numeric: true, log: yLog })
+  wrapAxisTitle(layout.yaxis as PlotObj, yTitleMax(narrow))
+  if (xLog) Object.assign(layout.xaxis as PlotObj, logTicks(allX))
+  if (yLog) Object.assign(layout.yaxis as PlotObj, logTicks(shown.flatMap((s) => s.y)))
 
   const allSizes = finite(shown.flatMap((s) => s.size ?? []))
   const maxSize = allSizes.length ? Math.max(...allSizes) : 0
@@ -448,13 +1010,15 @@ function buildScatter(chart: SeriesChart, opts: FigureOptions): Partial3 {
   const totalPoints = shown.reduce((n, s) => n + s.x.length, 0)
   const showLabels = totalPoints <= 15
 
-  const data = picked.map(({ s, style }) => {
+  const data: PlotObj[] = picked.map(({ s, style }) => {
     const name = escapePlotly(s.name)
     const labels = s.label ?? s.x.map(() => null)
     const sized = Array.isArray(s.size) && maxSize > 0
+    const mode = modeOf(s, { lines: false, markers: true })
+    const parts = [mode.markers || !mode.lines ? 'markers' : '', mode.lines ? 'lines' : '', showLabels && s.label ? 'text' : '']
     return {
       type: 'scatter',
-      mode: showLabels && s.label ? 'markers+text' : 'markers',
+      mode: parts.filter(Boolean).join('+'),
       name: s.name,
       x: s.x,
       y: s.y,
@@ -462,10 +1026,11 @@ function buildScatter(chart: SeriesChart, opts: FigureOptions): Partial3 {
       textposition: 'top center',
       textfont: { size: 11, color: INK.secondary, family: FONT_STACK },
       cliponaxis: false,
+      line: mode.lines ? { color: style.color, width: 2, dash: style.dash } : undefined,
       marker: {
         color: withAlpha(style.color, 0.85),
         symbol: style.symbol,
-        size: sized ? s.size!.map((v) => (typeof v === 'number' ? v : 0)) : 10,
+        size: sized ? s.size!.map((v) => (typeof v === 'number' ? v : 0)) : mode.lines ? 7 : 10,
         sizemode: 'area',
         sizeref: sized ? (2 * maxSize) / (maxPx * maxPx) : undefined,
         sizemin: 5,
@@ -495,20 +1060,32 @@ function buildScatter(chart: SeriesChart, opts: FigureOptions): Partial3 {
       return row
     }),
   )
+  const height = narrow ? 360 : 440
+  const ov = overlays(chart, {
+    narrow,
+    height,
+    frac: xFractionFor(allX, null),
+    yRange: valueRange(finite(shown.flatMap((s) => s.y)), chart),
+  })
+  applyOverlay(layout, data, ov)
   return {
     data,
     layout,
-    height: narrow ? 360 : 440,
+    height,
     table: { columns, rows, caption: `Data behind the chart. Values in ${chart.units}.` },
+    eventKey: ov.eventKey,
+    eventsTable: ov.eventsTable,
   }
 }
+
+/* ---------- Heatmap, radar, treemap ---------- */
 
 export function sortedFrameKeys(chart: HeatmapChart): string[] {
   const keys = Object.keys(chart.data.frames ?? {})
   return keys.sort((a, b) => (isYearLike(a) && isYearLike(b) ? Number(a) - Number(b) : a.localeCompare(b)))
 }
 
-function buildHeatmap(chart: HeatmapChart, opts: FigureOptions): Partial3 {
+function buildHeatmap(chart: HeatmapChart, opts: FigureOptions): Part {
   const { narrow } = opts
   const d = chart.data
   const frames = d.frames ?? {}
@@ -580,7 +1157,7 @@ function buildHeatmap(chart: HeatmapChart, opts: FigureOptions): Partial3 {
   return { data, layout, height, table: { columns, rows, caption: `Data behind the chart. Values in ${chart.units}.${when}` } }
 }
 
-function buildRadar(chart: RadarChart, opts: FigureOptions): Partial3 {
+function buildRadar(chart: RadarChart, opts: FigureOptions): Part {
   const { narrow } = opts
   const axes = chart.data.axes
   const picked = pickSeries<RadarSeries>(chart.data.series, opts)
@@ -654,7 +1231,7 @@ function branchValues(labels: string[], parents: string[], values: number[]): 't
   return 'total'
 }
 
-function buildTreemap(chart: TreemapChart, opts: FigureOptions): Partial3 {
+function buildTreemap(chart: TreemapChart, opts: FigureOptions): Part {
   const { narrow } = opts
   const { labels, parents, values } = chart.data
   const layout = baseLayout(narrow)

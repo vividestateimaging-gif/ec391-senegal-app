@@ -30,14 +30,22 @@ export interface Source {
   retrieved: string
 }
 
+/**
+ * A rank. "global" is null (with global_n 0) when only a regional rank exists,
+ * for example s9-rer-under-peg, where the IMF series covers Africa only.
+ */
 export interface Rank {
-  global?: number
-  global_n?: number
-  regional?: number
-  regional_n?: number
+  global?: number | null
+  global_n?: number | null
+  regional?: number | null
+  regional_n?: number | null
   year?: number | string
   index?: string
 }
+
+/** Line styles a series may ask for with "dash" (Plotly names). */
+export const DASHES = ['solid', 'dot', 'dash', 'dashdot', 'longdash', 'longdashdot'] as const
+export type Dash = (typeof DASHES)[number]
 
 export interface XYSeries {
   name: string
@@ -46,6 +54,48 @@ export interface XYSeries {
   y: Num[]
   size?: Num[]
   label?: (string | null)[]
+  /**
+   * Optional line style ("dot", "dash", ...). In bar and stacked_bar charts a
+   * series with a dash is drawn as a line over the bars (s9-inflation-gap).
+   */
+  dash?: string
+  /** Optional: the series is an outlook or forecast (s9 World Bank lines). Drawn dotted. */
+  forecast?: boolean
+  /**
+   * Optional: the series continues an earlier series with the same iso3 and
+   * holds preliminary values (s6 "Senegal, 2025 preliminary"). It keeps that
+   * series' color.
+   */
+  preliminary?: boolean
+  /** Optional Plotly-style mode: "lines", "markers" or "lines+markers" (gravity charts). */
+  mode?: string
+}
+
+/**
+ * A dated event marked on a chart (s1-income-timeline, s9 charts). With a
+ * numeric "y" it is drawn as a numbered marker on the line, without one as a
+ * dotted vertical line.
+ */
+export interface ChartEvent {
+  id?: string
+  x: string | number
+  date?: string
+  label: string
+  description?: string
+  /** "core" or "optional". Optional events are drawn smaller. */
+  priority?: string
+  y?: number | null
+  /** Order of events that share a year (0 first). */
+  same_year_index?: number
+  phase?: string
+  sources?: string[]
+}
+
+/** A labeled guide line, e.g. {"axis": "y", "value": 1151, "label": "1960 level"}. */
+export interface ReferenceLine {
+  axis: 'x' | 'y'
+  value: number | string
+  label?: string
 }
 
 export interface SeriesData {
@@ -101,6 +151,22 @@ interface ChartBase {
   rank?: Rank
   /** Set to true only in test files under app/mock and app/tests. */
   mock?: boolean
+  /** Optional "log" axes (gravity charts). */
+  x_scale?: string
+  y_scale?: string
+  /** Optional dated events (see ChartEvent). */
+  events?: ChartEvent[]
+  /**
+   * Optional x values whose points are preliminary, estimates or forecasts.
+   * They are drawn lighter (G1.4). When the chart has series with
+   * "forecast": true, the marks apply to those series only, otherwise to every
+   * series.
+   */
+  preliminary_x?: (string | number)[]
+  /** Optional labeled guide lines. */
+  reference_lines?: ReferenceLine[]
+  /** DECISIONS.md ids of sources still waiting for Ramondo. Shown as plain words, never as ids. */
+  pending_clearance?: string[]
 }
 
 export type SeriesChart = ChartBase & { type: 'line' | 'bar' | 'stacked_bar' | 'scatter'; data: SeriesData }

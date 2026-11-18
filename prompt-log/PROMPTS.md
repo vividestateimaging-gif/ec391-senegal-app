@@ -2911,3 +2911,123 @@ Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, the
 ```text
 Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
 ```
+
+### 2026-11-18 12:32 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | T3.4 pages for sections 3-6 and gravity | session 08c32181-3b36-4d68-8829-79c5f6b5836c
+
+```text
+You are running queue task T3.4 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). This is attempt 1 after a Nov 18 reset (an earlier, cut-off attempt left partial work, now committed).
+
+Keep a progress file at `reviews/wave3/T3.4.md`. It already exists: resume from it, don't start over. Steps 1 to 3 of its plan are done (write_text.py scripts no longer write to content/, section 3 double rounding fixed, section 4 non-fuel totals added to the s4-rca-fuels-effect note). Step 4 (the five pages) is where you pick up. Existing drafts: content/s3.md, content/gravity.md, plus analysis/s3/page_draft.md and analysis/s4/page_draft.md as reference.
+
+Read first: CLAUDE.md, DECISIONS.md (including the new Gate 2 section at the bottom), charts/SCHEMA.md, RUBRIC-CHECKLIST.md, the takeaways files analysis/s3, s4, s5, s6 and gravity, and content/s1.md and content/s9.md for tone.
+
+## Task text (WORKFLOW.md section 3, Wave 3)
+T3.4 | Text for sections 3 to 6 and gravity | section-analyst | Depends on Gate 2 | Writes `content/s3.md` to `content/s6.md`, `content/gravity.md`.
+Writers place charts with `[[chart:<id>]]`, cite every claim (source or chart id), and use plain English with no em dashes or semicolons.
+Done when: content/s3.md to s6.md and content/gravity.md are written.
+
+## Your rubric rows (RUBRIC-CHECKLIST.md)
+- 3.1 Openness (X+M)/GDP over time vs regional peers. 3.2 Trade balance, goods and services charted separately. 3.3 Export and import structure by product. 3.4 Major trading partners. 3.5 Geographic concentration: depends on one or two partners? 3.6 20-year evolution: toward/away from manufacturing, services, commodities? 3.7 Does trade follow gravity? (our regression)
+- 4.1 RCA by sector, compared with 2-3 regional peers. 4.2 Has comparative advantage shifted over the past decade? Which direction? 4.3 Labor-abundant, capital-abundant or resource-rich? Evidence (K/L ratio, resource rents % GDP). 4.4 Does RCA match the Heckscher-Ohlin prediction? 4.5 What exporters look like (optional, no data, say so).
+- 5.1 Value-added vs gross exports: size of foreign content. 5.2 GVC participation: backward + forward. 5.3 Upstream or downstream? 5.4 Most GVC-integrated sectors.
+- 6.1 FDI inflows % GDP, 15-20 year series. 6.2 FDI stock by source country. 6.3 FDI stock by sector (partly, limits stated). 6.4 Greenfield vs M&A. 6.5 What does the sector pattern say foreign firms are looking for? 6.6 Does Senegal invest abroad? Where, which sectors? (partly). 6.7 Outward FDI relative to GDP.
+- X1 Gravity regression (OLS + PPML) with plain-English results.
+- G2 rankings with "of N" and direction, G5 labels and sources. The "Where" column of each row lists the chart ids that answer it.
+One `##` heading per rubric row, answer first, with global and regional ranks wherever an index is involved.
+
+## DECISIONS.md items that apply
+- G1.2 value chains: OECD TiVA 2025 is main for SEN and CIV, Eora for GHA, MLI and the 1990s always with a warning, a "sources disagree" box, never call Senegal "upstream" from Eora alone, TiVA regional ranks are "of 8 Sub-Saharan economies".
+- G1.3 every "% of GDP" uses WDI GDP, footnote where UNCTAD's differs. G1.4 2025 FDI shown, labeled preliminary.
+- G1.5 WDI for openness and the trade balance, BACI for product mix, partners, RCA and gravity, Senegal series from 2003, BACI vs WDI import gap as a data-quality point.
+- G1.8 gravity distances use the World Bank capital-coordinate fallback, pending Ramondo on CEPII (say "pending" in plain words). G1.9 official-text facts carry "(pending clearance)".
+- Gate 2 (approved Nov 18): D7 FDI rank rule approved, state it on the s6 page with all-economy ranks alongside. D8 motive grouping approved, state on the s6 page that it is our grouping of BCEAO's sector names. D11 plain words, never internal ids, on the pages. D12 gravity page leads with OLS (her Problem Set 1 template), PPML as robustness. D13 keep wigs (HS 67) in the s4 top five and say why a small product can have a high RCA. D14 14 partners without capital coordinates (0.15% of trade), not 17. D15 keep Mali as a peer with the caveat.
+
+## Wave 1 source reports for your data
+reviews/wave1/T1.1.md (macro, WDI), T1.2.md (BACI trade, gravity inputs), T1.3.md (GVC), T1.4.md (FDI).
+
+## Task notes (from queue/queue.json, verbatim)
+NOV 18 RESTART: reassigned from Fable to Opus to save Fable for the review window, attempts reset. Resume from reviews/wave3/T3.4.md and the drafts already in content/s3.md and content/gravity.md, don't start over. Write only in content/ and analysis/; other agents are working in app/ at the same time. From T2.10: content/s3.md and content/s4.md already exist as drafts written by analysis/s3/write_text.py and analysis/s4/write_text.py, and re-running those scripts (or their run_all.py) overwrites them. Either make those scripts the source of the page text or stop them writing to content/, so a later re-run can't undo the page. s5, s6 and gravity have no content file yet. GATE 2 ANSWERED Nov 18 (DECISIONS.md, Gate 2, every recommendation approved): D12 the gravity page leads with OLS (her Problem Set 1 template), PPML as the robustness check. D13 keep wigs (HS 67) in the s4 top five and say on the page why a small product can have a high RCA. D7 the FDI rank rule is approved, state it on the s6 page with the all-economy ranks alongside. D8 the motive grouping is approved, state on the s6 page that it is our grouping of BCEAO's sector names. D15 keep Mali as a peer with the caveat. D14 the partners without capital coordinates are 14 (0.15% of trade), not 17. D11 plain words, not ids, on the pages. The ids inside the 25 s3, s4, s5 and gravity chart notes are fixed by F-20261118-5 after this task, so leave those notes alone. From round 4: check every page with python3 scripts/check_content.py s3 s4 s5 s6 gravity (no errors allowed, read every warning). From its 12:24 restart: also run python3 scripts/check_cited_numbers.py s3 s4 s5 s6 gravity, which checks each number against the charts its own sentence cites (WTO-style paragraph numbers inside link labels are known false positives). It found a wrong citation on the section 1 page and an uncited list on the section 7 page this round. On the current drafts it flags content/s4.md line 39: 'Non-fuel exports were 4,866 million US$ in 2023' cites s4-rca-fuels-effect, but no chart file or takeaway holds 4,866, so a reader can't find it in the cited chart. Put the number in that chart or cite where it is. The drafts also show internal ids (T2.3, G1.9, T1.5, G1.5, T1.2), so say them in plain words on the page, as T3.1 to T3.3 were asked to. scripts/find_internal_ids.py lists the 25 s3, s4, s5 and gravity charts whose notes show ids (Gate 2 decision D11 in reviews/gate2-review.md). From round 4's 12:24 restart (candidate T3.3-1 in reviews/ai-checks/T3.3.md): the 2024 crude share prints as 13.4% in s3-top-exports and content/s3.md section 3.3, but 13.5% in s3-fuel-export-share, because one script rounds a value already cut to two decimals (13.45) and the other rounds the full value (13.454). Section 9 says 13.5%. Round from the full value in both charts, re-run analysis/s3/run_all.py, and make the page say 13.5%.
+
+## Also
+- content/s3.md line 3 holds a process note for readers ("Draft written ..."). Drop it, or keep only the reader-facing part ("the chart id in parentheses after a claim points to the figure that shows it"). How numbers are built belongs on the Methods page.
+- Never type a number into a page that no cited chart or takeaway holds. Run Python with `.venv/bin/python` (system python3 is fine for the two checkers and the validator).
+- Do not edit app/, config/ or any other section's files. Do not commit (the orchestrator commits).
+- Candidate AI-CHECKS go to reviews/ai-checks/T3.4.md.
+- Work page by page and tick each in the progress file as it passes both checkers, so a cut-off loses little.
+- Finish with: python3 scripts/check_content.py s3 s4 s5 s6 gravity, python3 scripts/check_cited_numbers.py s3 s4 s5 s6 gravity, python3 scripts/validate_charts.py. Then set Status: done in the progress file and report back: pages written, checker results (every leftover warning explained), files changed outside content/, any chart that changed, and AI-CHECK candidates.
+```
+
+### 2026-11-18 12:33 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | T4.1a site framework and pages 1,2,7,9 | session 08c32181-3b36-4d68-8829-79c5f6b5836c
+
+```text
+You are running queue task T4.1a for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1.
+
+Keep a progress file at `reviews/wave4/T4.1a.md`. If it already exists, resume from it. The follow-on task T4.1 will read it to reuse your components, so list every component, the chart fields it supports, and how a page is wired.
+
+Read first: CLAUDE.md, DECISIONS.md (including the Gate 2 section at the bottom), charts/SCHEMA.md, reviews/wave1/T1.10.md (how the app scaffold works: app/src, scripts/prepare-data.mjs, the render test), reviews/wave1/T1.9.md (class links), config/class_links.json, analysis/s9/takeaways.md (section "Fields added to the chart files").
+
+## Task text
+WORKFLOW.md section 3, Wave 4 T4.1 (first half, split Nov 18 so site work can start before T3.4 ends): "Wire real charts, text and 'From class' boxes into every page" | app-builder (Opus) | writes app/.
+This half: the shared framework (page template, chart component, From-class box, navigation, support for every chart field below), then wire the four finished pages: content/s1.md, s2.md, s7.md, s9.md. Leave sections 3 to 6, gravity and home to T4.1.
+Done when: npm run build passes, sections 1, 2, 7 and 9 render with their charts, text and From-class boxes, and the chart component handles every extra field listed in the notes.
+
+## Your rubric rows (RUBRIC-CHECKLIST.md)
+- G5 Label axes, units, footnotes, source on every figure/table (validate_charts.py checks the files, this task checks how the app shows them).
+- X3 "From class" callout in every section (this half: sections 1, 2, 7, 9).
+- The page rows 1.1-1.3, 2.1-2.7, 7.1-7.7, 9.1-9.2: each page's text answers them, the site must show that text and every chart it places with `[[chart:<id>]]`.
+
+## DECISIONS.md items that apply
+- G1.4: 2025 FDI points shown in a lighter style with a note (preliminary_x).
+- G1.6, G1.8, G1.9: charts and facts pending Ramondo carry "pending_clearance" or "(pending clearance)". Show that to readers in plain words, never as an id.
+- Gate 2 D11: no internal ids (G1.x, T1.x) shown to readers. If the app prints any internal id itself (for example a pending_clearance code), show plain words instead. Chart notes that still hold ids are being fixed by separate tasks in analysis/, don't edit chart files.
+- No em dashes or semicolons in site text.
+
+## Task notes (from queue/queue.json, verbatim)
+NOV 18 SPLIT of T4.1. Do the shared framework now: the page template, chart component, From-class box, navigation, and support for every chart field listed below, then wire the four finished pages (content/s1.md, s2.md, s7.md, s9.md). Leave sections 3 to 6, gravity and home to T4.1. Work only in app/ (and the one-line content/s9.md process-note fix below). T3.4 is writing in content/ at the same time and T4.3 is adding the Methods and Prompt Log pages in app/ at the same time: keep their routes, and re-read any file before editing it. From the original T4.1 notes: G1.4: five s6 charts (s6-inflows-gdp, s6-inflows-usd, s6-inward-stock-gdp, s6-outflows-gdp, s6-outward-stock-gdp) mark preliminary points with a preliminary_x field. Draw those points in a lighter style. The app ignores per-series styles today. Section 9 adds more fields the app ignores today: events (first oil, first GTA well, first LNG month) on 9 charts, preliminary_x on 4 (World Bank estimates and forecasts), series[].forecast and series[].dash, rank.global null with rank.global_n 0 on s9-rer-under-peg (SSA rank only), and string x values on s9-export-mix ('2025 (Senegal's report)') and s9-monthly-* ('YYYY-MM'). Chart ids are listed under 'Fields added to the chart files' in analysis/s9/takeaways.md. s1-income-timeline also carries events. From round 4: config/class_links.json line 103 (the gravity entry) says 'We test French-speaking partners', but the regression has no language dummy until CEPII is cleared (G1.8, AI-CHECK candidate T2.4-5). The From-class box on the section 3 page would show it. Fix that line before wiring the box (a one-line edit to the class-linker's file, noted in the run log), for example 'We test former colonizer France, ECOWAS and WAEMU, which shares the CFA franc, with French-speaking partners to follow once the CEPII dataset is cleared'. From round 4's 12:24 restart: content/s9.md line 3 is a process note ('Draft written before Gate 2 by the case-study-lead ...') that names a gate, an agent and folders readers can't use, and content/s3.md line 3 has one too unless T3.4 rewrites it. Before wiring the pages, drop those lines or keep only the reader-facing part ('the chart id in parentheses after a claim points to the figure that shows it'), and note the edit in the run log. How the numbers are built belongs on the Methods page (T4.3).
+
+## Clarifications from the orchestrator
+- Allowed edits outside app/: the one config/class_links.json gravity line, and content/s9.md line 3. Leave content/s3.md to T3.4 (it is rewriting that page now). Record both edits, with before and after text, in your progress file so the orchestrator can copy them to the run log.
+- Re-read app/src/App.tsx, Layout.tsx and any nav or route file right before you edit it, since T4.3 adds its routes in parallel. Keep your edits to shared files small.
+- Use the existing render test (npm run test:render) and add checks for the new fields if you can. Check a few pages in the built site, not only that the build passes.
+- Don't edit charts/, analysis/, data/ or other content/ files. Do not commit (the orchestrator commits). Never sign in anywhere.
+- Candidate AI-CHECKS (a time AI output was wrong and how you caught it) go to reviews/ai-checks/T4.1a.md.
+- Finish with: python3 scripts/validate_charts.py and cd app && npm run build. Set Status: done in the progress file and report back: what renders, which chart fields are supported and how, the two edits outside app/, test results, and any problem left for T4.1.
+```
+
+### 2026-11-18 12:33 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | T4.3 Methods and Prompt Log pages | session 08c32181-3b36-4d68-8829-79c5f6b5836c
+
+```text
+You are running queue task T4.3 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1.
+
+Keep a progress file at `reviews/wave4/T4.3.md`. If it already exists, resume from it.
+
+Read first: CLAUDE.md, DECISIONS.md (including the Gate 2 section at the bottom), BUILD-MAP.md, SOURCES.md, charts/SCHEMA.md, reviews/wave1/T1.10.md (how the app scaffold works: the Methods page already builds a data file list from data/MANIFEST.csv, and the Prompt Log page renders PROMPTS.md, OTHER-TOOLS.md and AI-CHECKS.md), and app/src/pages/.
+
+## Task text
+WORKFLOW.md section 3, Wave 4 T4.3: "Methods page (formulas, data dictionary from the manifest, repo link, how AI was used) and Prompt Log page" | app-builder | writes app/.
+Done when: both pages render with real content.
+
+## Your rubric rows (RUBRIC-CHECKLIST.md)
+- X5 Methods page with formulas and data dictionary.
+- G4 Submit the Markdown file (prompt log) alongside the website link: the Prompt Log page shows prompt-log/PROMPTS.md and offers it as a download.
+- G6 Analyze AI output critically, keep prompts in Markdown: the Prompt Log page shows AI-CHECKS.md. It has no entries yet (they wait for Cayden's own "Our take"), so the page must handle an empty file gracefully and must not invent entries. You may describe how we check AI output (validator, check_numbers scripts, independent checkers, the candidates in reviews/ai-checks/) in plain words, from the repo's own files.
+- G1 and G3: Methods explains that every figure is built from raw data by our code, from approved sources only.
+
+## Content for the Methods page (every statement must come from repo files, never from memory)
+- Formulas actually used in analysis/: openness (X+M)/GDP, Balassa RCA (see analysis/s4), partner HHI (analysis/s3), the gravity OLS and PPML specifications (analysis/gravity), GVC backward and forward participation (analysis/s5), FDI % of WDI GDP and the rank rule (analysis/s6), the tariff rank rule (analysis/s7), how ranks are counted (1 = best, "of N", global and Sub-Saharan Africa). Read each formula from the code or takeaways, not from memory.
+- Data dictionary from data/MANIFEST.csv (and data/clean/ file names), grouped by source, with the retrieval date.
+- Sources: the approved list in SOURCES.md, plus the items still waiting for the professor (G1.6 poverty line, G1.8 CEPII distances, G1.9 official texts) in plain words, and the Gate 1 and Gate 2 choices that change what readers see (for example WDI GDP for every "% of GDP" with the section 9 exception, 2025 FDI preliminary, BACI vs WDI, G1.10 election details left off, the "top quarter" rule rank / N of 0.25 or less, the FDI rank rule). Plain words only, no internal ids like G1.3 or T2.4 shown to readers (Gate 2 D11).
+- Repo link: the git remote is https://github.com/vividestateimaging-gif/ec391-senegal-app (it may be private, say "repository" and link it, don't claim it is public).
+- How AI was used: AI agents did the production work under Cayden's direction with group review, every prompt logged automatically, AI mistakes logged in AI-CHECKS.md, independent checker agents. Base this on CLAUDE.md, WORKFLOW.md and README files, and keep it factual.
+- How the numbers are built (this belongs here, not on the section pages): chart id in parentheses after a claim points to the figure that shows it, every chart file is made by a script in analysis/ from data/clean/, which comes from data/raw/ listed in the manifest.
+
+## Task notes (from queue/queue.json, verbatim)
+NOV 18: runs now, alongside T3.4 and T4.1a. Put the pages in their own files under app/src/pages/ and only add route and nav lines to shared files. Re-read any shared file before editing it, since T4.1a is editing app/ at the same time.
+
+## Also
+- T4.1a (another app-builder) is rebuilding the shared framework (page template, chart component, From-class box, navigation) right now. Keep your work in your own page files and small helpers of your own. Re-read App.tsx, Layout.tsx, lib/pages.ts or any nav file right before each edit and keep those edits to a few lines.
+- Plain English, short sentences, no em dashes or semicolons in site text.
+- Don't edit charts/, analysis/, data/, content/, config/ or prompt-log/. Do not commit (the orchestrator commits). Never sign in anywhere.
+- Candidate AI-CHECKS go to reviews/ai-checks/T4.3.md.
+- Finish with: python3 scripts/validate_charts.py and cd app && npm run build, and look at both pages in the built site (npm run preview or the render test). Set Status: done in the progress file and report back: what each page shows, where each fact came from, test results, and anything left for T4.1 or the checkers.
+```
