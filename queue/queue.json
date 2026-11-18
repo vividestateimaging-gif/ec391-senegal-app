@@ -282,8 +282,8 @@
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 3 T3.5",
    "done_when": "content/home.md written with 5 headline findings",
-   "status": "todo",
-   "attempts": 0,
+   "status": "running",
+   "attempts": 1,
    "notes": "From round 4's 12:24 restart (T3.1 to T3.3): when the home page lifts a headline from a section page, keep its scope and its source. Three traps found this round: (1) 'Only Ghana and Nigeria trade under the AfCFTA so far' is true only of the 15 West African countries in s7-bloc-members (candidate T3.2-1). (2) End-2023 debt is 99.7% of GDP in the Court of Auditors' report (s1-timeline-events) and 111.0% after an outside audit firm's reconciliation (s9-debt). They are two separate steps, so never call 111.0% 'the audit' (candidate T3.1-5). (3) No approved source names the investor or the sector of the 2025 investor-state case. Check the page with python3 scripts/check_content.py home and python3 scripts/check_cited_numbers.py home."
   },
   {
@@ -332,8 +332,8 @@
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 4 T4.2",
    "done_when": "Controls work on the right charts, render test passes",
-   "status": "todo",
-   "attempts": 0,
+   "status": "running",
+   "attempts": 1,
    "notes": "From T4.1a (Nov 18): read reviews/wave4/T4.1a.md first. A chart's second and third Senegal series get switcher colors (magenta, green). Add a rule for several series of one country."
   },
   {
@@ -660,8 +660,8 @@
    "not_before": null,
    "workflow_ref": "DECISIONS.md, Gate 2",
    "done_when": "s1-facts-table, s1-timeline-events and s1-income-timeline carry no rules for electing the president, no 2024 election date and no 'no other election details' line, analysis/s1/takeaways.md matches, scripts/find_internal_ids.py lists no s1 chart, two runs of analysis/s1/run_all.py byte-identical, check_content.py s1 and check_cited_numbers.py s1 pass, validator passes",
-   "status": "todo",
-   "attempts": 0,
+   "status": "running",
+   "attempts": 1,
    "notes": "From Gate 2 (DECISIONS.md, Gate 2, D9 and D11, approved Nov 18). G1.10 stays strict: the profile names the president (World Bank source) and nothing more about elections. Cut the election rules (direct vote, five-year term, two-term limit, 2016 referendum), 'elected in 2024' and the 24 March 2024 election event from those three charts and from analysis/s1/takeaways.md, and drop the self-contradicting 'no other election details' lines (candidate T3.1-1). content/s1.md is already strict, so change it only if it cites something you remove. Replace the ids G1.10, T1.5 and T1.6 in the notes of s1-facts-table, s1-income-peers, s1-income-timeline and s1-timeline-events with plain words. Edit the section's analysis scripts, never the chart JSON by hand, then re-run the section's run_all.py twice and confirm byte-identical output. Keep every structured \"pending_clearance\" field. Only reader-facing text (note, takeaway, titles, table cells) changes: say 'pending the professor's approval of <source>' or name the source and rule in plain words instead of an id. Do not touch app/ (the app-builder is wiring pages). Log candidate AI-CHECKS in reviews/ai-checks/<task id>.md. Keep a progress file at reviews/fix/<task id>.md."
   },
   {

@@ -357,3 +357,22 @@
   - Permission denials (no approval surface): 5 in the orchestrator, none affected the work. (1) A heredoc Python queue edit was denied, so it was rerun from a script file. (2) and (3) Two attempts to wait for the agents, a shell loop and a Python wait script, were both denied, so I relied on completion notifications. (4) The venv Python by absolute path was denied, so the queue edits were made with the file editor. Also one compound `cd` plus `git` command, redone as separate commands.
   - Prompt-log hook: all three Agent prompts logged at 12:33. No SendMessage this round, and no hook errors.
   - Next round: T3.5 home page, T4.2 peer switcher, F-20261118-1 (file order).
+    **Blocked commands.** Five of my commands were denied because nobody could approve them in this session. None changed the result:
+    - One queue edit, run another way.
+    - Two attempts to wait for the agents, so I relied on their completion messages instead.
+    - One script run, done with the file editor instead.
+    - One combined command, rerun as separate commands.
+    
+    T4.3 also left a local preview server running on port 4181 that it wasn't allowed to stop. It ends on its own at its one-hour limit.
+    
+    **Needs you** (all in `queue/NEEDS-YOU.md`, nothing is blocked):
+    - **"Our take" notes:** write them for the AI-check candidates (94 in the Gate 2 sheet plus 9 new today). Rubric row G6 stays open until you do.
+    - **Repo access:** the repo is private but the site links to it. Make it public or give Ramondo access before you submit.
+    - **Ramondo email:** confirm it was sent. The project files disagree.
+    - **Models for two fix tasks:** the queue rules gave Fable to F-20261118-4 and -5. Say "use Opus for F-4 and F-5" if you want to keep saving Fable, as you did for T3.4.
+    
+    Next round runs T3.5 (home page), T4.2 (peer switcher) and F-20261118-1.
+- 13:18 round 2 started
+    You've hit your session limit · resets 3pm (America/New_York)
+- 13:19 usage limit, sleeping 103 min
+- 15:02 round 2 started
