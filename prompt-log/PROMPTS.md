@@ -2725,3 +2725,189 @@ The checker reports a block by its first line. None of the six list items (1970s
 
 New read-only tool: `python3 scripts/check_cited_numbers.py s7` checks that each number appears in a chart the same sentence (or its paragraph) cites. On the current s7 draft it reports only this list plus two false positives you can ignore: "3.26" on line 95 and "2.8" on line 166 are WTO paragraph numbers inside link labels. Everything else on the page passes (304 numbers checked). Carry on with your resume plan.
 ```
+
+### 2026-11-09 13:19 | Cayden Khullar | human prompt | session 8f99a69d-8b90-4cc9-90da-8bf532018599
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-09 13:25 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | T3.4 pages for sections 3-6 and gravity | session 8f99a69d-8b90-4cc9-90da-8bf532018599
+
+```text
+Queue task T3.4: Text for sections 3 to 6 and gravity, for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator started you on 2026-11-09 at about 13:35 (round 5). This is attempt 1 of 2. You are the only agent running this round.
+
+Keep a progress file at `reviews/wave3/T3.4.md`. If it already exists, resume from it. (It does not exist yet.)
+
+## Your task (copied from WORKFLOW.md section 3, Wave 3)
+
+| T3.4 | Text for sections 3 to 6 and gravity | `section-analyst` (same model as the section) | Gate 2 | `content/s3.md` to `content/s6.md`, `content/gravity.md` |
+
+"Writers place charts with `[[chart:<id>]]`, cite every claim (source or chart id), and use plain English with no em dashes or semicolons."
+
+Queue done_when: "content/s3.md to s6.md and content/gravity.md written".
+
+WORKFLOW.md lists Gate 2 (Fri Nov 13) as this task's dependency, but the queue runs Wave 3 now because the gates don't block. Cayden reviews the Wave 2 takeaways at Gate 2, so a few calls on your pages are still open (below). Write those sentences so they are easy to swap afterwards.
+
+Five pages. What exists now:
+- `content/s3.md` (for the 26 s3 charts) and `content/s4.md` (for the 14 s4 charts): drafts written by `analysis/s3/write_text.py` and `analysis/s4/write_text.py` on Nov 8 and 9. Re-running either script, or its `run_all.py`, overwrites the page.
+- `content/s5.md` (16 s5 charts), `content/s6.md` (17 s6 charts) and `content/gravity.md` (6 gravity charts): not written yet. `analysis/s5/write_text.py` and `analysis/s6/write_text.py` write only their takeaways. `analysis/gravity/` has no text script.
+
+## Rules for every analyst (WORKFLOW.md, Wave 2, still in force for any code you touch)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md` (yours: `reviews/ai-checks/T3.4.md`).
+- The validator must pass.
+
+## Your rows of RUBRIC-CHECKLIST.md
+Section 3, `content/s3.md`:
+| 3.1 | Openness (X+M)/GDP over time vs regional peers |
+| 3.2 | Trade balance, goods and services charted separately |
+| 3.3 | Export and import structure by product |
+| 3.4 | Major trading partners |
+| 3.5 | Geographic concentration: depends on one or two partners? |
+| 3.6 | 20-year evolution: toward/away from manufacturing, services, commodities? |
+Gravity, `content/gravity.md` (shown on the section 3 page):
+| 3.7 | Does trade follow gravity? (our regression) |
+| X1 | Gravity regression (OLS + PPML) with plain-English results |
+Section 4, `content/s4.md`:
+| 4.1 | RCA by sector, compared with 2-3 regional peers |
+| 4.2 | Has comparative advantage shifted over the past decade? Which direction? |
+| 4.3 | Labor-abundant, capital-abundant or resource-rich? Evidence (K/L ratio, resource rents % GDP) |
+| 4.4 | Does RCA match the Heckscher-Ohlin prediction? |
+| 4.5 | What exporters look like (optional, if data exists) | Status todo: no exporter-level file exists. One plain line saying so is enough.
+Section 5, `content/s5.md`:
+| 5.1 | Value-added vs gross exports: size of foreign content |
+| 5.2 | GVC participation: backward + forward |
+| 5.3 | Upstream or downstream? |
+| 5.4 | Most GVC-integrated sectors |
+Section 6, `content/s6.md`:
+| 6.1 | FDI inflows % GDP, 15-20 year series |
+| 6.2 | FDI stock by source country |
+| 6.3 | FDI stock by sector | Partly answered: no approved source gives the stock by sector, so BCEAO's 2024 flows by sector stand in, with the limit stated.
+| 6.4 | Greenfield vs M&A if available |
+| 6.5 | What does the sector pattern say foreign firms are looking for? |
+| 6.6 | Does Senegal invest abroad? Where, which sectors? | Partly answered: where, yes. Which sectors: no approved source splits outward FDI by sector, stated.
+| 6.7 | Outward FDI relative to GDP |
+Guiding principles that apply: G2 "Rankings, e.g. 'ranks 4th in its region on Rule of Law (WGI)'" and G5 "Label axes, units, footnotes, source on every figure/table".
+
+The "Where" column of each row in `RUBRIC-CHECKLIST.md` names the charts that answer it. These pages carry most of her 35% "depth of trade and FDI analysis (RCA, GVC, ...)" criterion, so they matter most for the grade. CLAUDE.md rule 5: answer her questions, not just show data. Open each row with the answer in one or two plain sentences, then the evidence, the ranks and the charts.
+
+## DECISIONS.md items that apply
+- G1.5 (sections 3, 4 and gravity): "Trade totals: WDI for openness and the trade balance. BACI for product mix, partners, RCA and gravity. Senegal series start in 2003." What agents do: "Footnote the BACI vs WDI import gap (31-56%, mostly partner over-reporting) as a data-quality point."
+- G1.3 (sections 3 and 6): "GDP basis = World Bank WDI for every '% of GDP', including FDI (recompute UNCTAD USD flows over WDI GDP)." What agents do: "Footnote where UNCTAD's published % differs."
+- G1.4 (section 6): "2025 FDI shown, labeled preliminary (inflow $36.6M, unexplained)." What agents do: "Chart the 2025 point in a lighter style, with a note." The app draws that style at T4.1 (the s6 charts carry `preliminary_x`). The page calls 2025 preliminary every time it uses it.
+- G1.2 (section 5): "Value chains: OECD TiVA 2025 is the main source for SEN and CIV (1995-2022). UNCTAD-Eora for GHA, MLI and the 1990s, always with a warning. Add a 'the sources disagree' box." What agents do: "Never call Senegal 'upstream' from Eora alone. Regional ranks in TiVA are 'of 8 Sub-Saharan economies'."
+- G1.8 (gravity), pending Ramondo: "Gravity distances: CEPII Gravity dataset, pending Ramondo. Fallback now: great-circle distance between capitals from World Bank coordinates, dropping the 17 partners without coordinates (under 1% of trade)." What agents do: "Build on the fallback. Swap in CEPII if cleared. Flag CIV's point (labeled Yamoussoukro, sits at Abidjan)." All 6 gravity charts carry `pending_clearance` G1.8, so the gravity text needs a "(pending clearance)" note where it rests on the distances (CLAUDE.md). The "17 partners" in G1.8 is wrong: T2.4 found 14 partners and 0.15% of trade (`analysis/gravity/takeaways.md`, Gate 2 item D14). Use the takeaway's figures, never 17.
+- G1.9 (one sentence in section 3): the 29 Jan 2025 ECOWAS exits of Burkina Faso, Mali and Niger rest on the BCEAO chronology, an approved fallback. The ECOWAS statement itself is an official text pending clearance. The BCEAO source carries the sentence.
+- G1.1: the case study (section 9, `content/s9.md`) argues "Senegal's oil arrived into a peg and a debt crisis". Where sections 3 and 4 touch the 2024 and 2025 oil years, give the facts and point to the case study page instead of repeating its argument.
+- G1.11: class dates are accepted as inferred. This only matters if you mention a lecture date.
+- Also settled in Wave 1: "BACI V202601 runs through 2024 and already shows first oil. Comtrade (Senegal's own report, keyless preview) has 2025 totals." "Peer set and bloc dates in `config/peers.json` are verified (T1.5). Burkina Faso, Mali and Niger left ECOWAS on 29 Jan 2025 (BCEAO) and stay in WAEMU." "Every rank says 'of N' and uses 1 as best."
+- CLAUDE.md country facts: rankings use Sub-Saharan Africa (World Bank grouping), and WAEMU or ECOWAS where it helps. Peers are Côte d'Ivoire, Ghana and Mali plus the Sub-Saharan aggregate. The CFA franc is pegged to the euro. "Any date or fact about oil and gas start-up, bloc membership changes, or agreements must be verified from an approved source before use."
+
+## Wave 1 source reports (reviews/wave1/)
+- `T1.2.md` (BACI trade, for sections 3, 4 and gravity): "1. In short", "4. Sanity check: BACI vs WDI", "5. Fuels (HS 27)", "6. Comtrade (no key)", "7. Product grouping", "8. Partner capitals", "9. Gaps, caveats, and anything not approved". Its 17-partner count is the wrong one (see G1.8).
+- `T1.1.md` (WDI, Penn World Table and resource rents, for sections 3 and 4): "In short", "Changes in the sources the plan did not expect", "Flags for the Wave 2 analysts".
+- `T1.3.md` (value chains, for section 5): "Bottom line", "Plain-English definitions (for the analysts and the Methods page)", "What the data shows at a glance", "Gaps and caveats".
+- `T1.4.md` (FDI, for section 6): "Summary", "Gaps and caveats", "Derived data in plain words", "RUBRIC-CHECKLIST section 6: what the data can and cannot answer".
+- `T1.9.md`: "The mapping" rows for sections 3 to 6 and gravity, which the app's From-class box shows.
+
+## Wave 2 reports and your main inputs
+- `reviews/wave2/T2.3.md` (s3), `T2.4.md` (gravity), `T2.5.md` (s4), `T2.6.md` (s5) and `T2.7.md` (s6): the final report in each, with decisions and open issues. `reviews/ai-checks/T2.3.md` to `T2.7.md` list what earlier drafts got wrong. Don't bring those errors back.
+- `reviews/wave2-report.md`: "What the merge changed" (items 3 and 5 touch sections 3 and 4) and "Same number in two sections" (crude alone 13.5% of 2024 exports, fuels 31.0% of 2024 exports, the two 2024 FDI ranks 8 of 144 and 20 of 192).
+- `analysis/s3/takeaways.md`, `analysis/gravity/takeaways.md` (with `analysis/gravity/results.md`), `analysis/s4/takeaways.md`, `analysis/s5/takeaways.md` and `analysis/s6/takeaways.md`: each has the row answers, a ranks list and data-quality notes.
+- The chart files: `charts/s3-*.json` (26), `charts/gravity-*.json` (6), `charts/s4-*.json` (14), `charts/s5-*.json` (16), `charts/s6-*.json` (17).
+- The four finished pages, for tone and shape: `content/s1.md`, `content/s2.md`, `content/s7.md` and `content/s9.md`. Sections 3 and 4 must agree with section 9's numbers (crude alone 13.5% of 2024 exports in BACI, 26.4% of 2025 exports in Senegal's own report, crude and gas 28.5%).
+
+## Task notes from the queue (verbatim)
+"From T2.10: content/s3.md and content/s4.md already exist as drafts written by analysis/s3/write_text.py and analysis/s4/write_text.py, and re-running those scripts (or their run_all.py) overwrites them. Either make those scripts the source of the page text or stop them writing to content/, so a later re-run can't undo the page. s5, s6 and gravity have no content file yet. Gate 2 items that touch these pages, open until Cayden answers: OLS or PPML as the gravity headline, the HS 67 wigs in the s4 top five, the FDI rank rule and motive grouping (s6), Mali's BACI caveat (s3). From round 4: check every page with python3 scripts/check_content.py s3 s4 s5 s6 gravity (no errors allowed, read every warning). From its 12:24 restart: also run python3 scripts/check_cited_numbers.py s3 s4 s5 s6 gravity, which checks each number against the charts its own sentence cites (WTO-style paragraph numbers inside link labels are known false positives). It found a wrong citation on the section 1 page and an uncited list on the section 7 page this round. On the current drafts it flags content/s4.md line 39: 'Non-fuel exports were 4,866 million US$ in 2023' cites s4-rca-fuels-effect, but no chart file or takeaway holds 4,866, so a reader can't find it in the cited chart. Put the number in that chart or cite where it is. The drafts also show internal ids (T2.3, G1.9, T1.5, G1.5, T1.2), so say them in plain words on the page, as T3.1 to T3.3 were asked to. scripts/find_internal_ids.py lists the 25 s3, s4, s5 and gravity charts whose notes show ids (Gate 2 decision D11 in reviews/gate2-review.md). From round 4's 12:24 restart (candidate T3.3-1 in reviews/ai-checks/T3.3.md): the 2024 crude share prints as 13.4% in s3-top-exports and content/s3.md section 3.3, but 13.5% in s3-fuel-export-share, because one script rounds a value already cut to two decimals (13.45) and the other rounds the full value (13.454). Section 9 says 13.5%. Round from the full value in both charts, re-run analysis/s3/run_all.py, and make the page say 13.5%."
+
+## Gate 2 items open on your pages (`reviews/gate2-review.md`, Part 1)
+Write each so it is easy to swap, and keep the alternative wording in the progress file.
+- D7 (s6): the FDI rank rule. Ranks leave out economies under 1 million people and 24 financial centres named by UNCTAD (the UK stays in), with the all-economy rank alongside. Show both and say the rule in plain words.
+- D8 (s6): the "resource-seeking" vs "market-seeking" split of 2024 inflows is our own grouping of BCEAO's sector names. Say so on the page.
+- D11 (all pages): internal ids. Plain words in page text. Leave the chart notes alone, since D11 decides them.
+- D12 (gravity): OLS, her Problem Set 1 template, as the headline with PPML as the robustness check (the recommendation). Keep a PPML-first version ready in the progress file.
+- D13 (s4): wigs and hair articles (HS 67) are in the top five RCA list but are a 1.2% niche of exports. Keep them (her method) and say in plain words why a small product can have a high RCA.
+- D14 (gravity): 14 partners and 0.15% of trade, not 17.
+- D15 (s3): Mali's BACI figures look unreliable in 2003 and 2024. Keep Mali as a peer, with the caveat wherever a Mali trade number appears.
+
+## What to do, in order
+1. **Stop the page scripts overwriting content/.** Change `analysis/s3/write_text.py` and `analysis/s4/write_text.py` so they no longer write to `content/` (they keep writing `takeaways.md`, and may write a reference draft inside their own `analysis/` folder). Do this first, because steps 2 and 3 re-run those sections. The pages then become plain hand-edited Markdown like s1, s2, s7 and s9, which T4.1 and later fix tasks edit directly. The notes allow the other choice (the script as the page source). If you take it, say why in the progress file, and know that every later page edit would then have to go through the script.
+2. **Section 3 rounding.** Make s3-top-exports round the 2024 crude share from the full value, so it reads 13.5% like s3-fuel-export-share. Re-run `analysis/s3/run_all.py`, run it a second time, and confirm the two runs give identical files. Run `git diff --stat` and confirm only the files you meant to change changed.
+3. **Section 4's 4,866 and 4,709.** Non-fuel exports in 2023 and 2024 (million US$) are on the s4 draft citing s4-rca-fuels-effect, which doesn't hold them. Put them in that chart by code (computed, not typed) or cite the chart that holds them. If you change code, re-run `analysis/s4/run_all.py` twice and check as in step 2.
+4. **Write the pages one at a time**, in this order: s3, gravity, s4, s5, s6. Use one `##` heading per rubric row, with the answer first. Place every chart of the page once, next to the text that cites it. After each page passes both checkers (below), tick it in the progress file, so a resume pass knows which pages are finished.
+5. **Run the checks** on all five pages and `python3 scripts/validate_charts.py`.
+6. **Write candidate AI-CHECKS** to `reviews/ai-checks/T3.4.md` in the format of the other files in that folder: every wrong number, wrong claim or self-contradiction you find in a chart, takeaway or draft, whoever wrote it.
+7. **Finish** (below).
+
+## How the site shows your pages
+- The app (`app/src/components/PageParts.tsx`, `app/src/components/Markdown.tsx`, `app/src/lib/embeds.ts`) loads `content/<name>.md` and renders it as GitHub-flavored Markdown. Tables work. Raw HTML is not rendered. Headings shift down one level (a `#` line becomes an h2), and the page header already shows the title and a one-line lead from `app/src/lib/pages.ts`.
+- The section 3 page has two blocks: first `content/s3.md` with the s3 charts, then a block the app heads "Does trade follow gravity?" with `content/gravity.md` and the 6 gravity charts. So `content/gravity.md` should not repeat that heading as its own `#` title: start with a short intro, then `##` subheadings. On the s3 page, point to the gravity part in plain words (for example "the last part of this page tests ..."), not "Row 3.7 is answered on the gravity page".
+- A line holding only `[[chart:<id>]]` places that chart there. Any chart of the block you don't place is shown after your text. So place every chart once, in its own page: 26 in s3, 6 in gravity, 14 in s4, 16 in s5, 17 in s6.
+- Titles: the finished pages use "# 1. Country profile" and so on. Use "# 3. Openness and trade patterns", "# 4. Specialization and comparative advantage", "# 5. Position in global value chains" and "# 6. Foreign direct investment" (the titles in `app/src/lib/pages.ts`).
+- The From-class box comes from `config/class_links.json`, which has entries for sections 3, 4, 5, 6 and gravity. You don't write that box and you don't edit that file. You may mention a lecture in the text the way `content/s3.md` does ("(class, Sep 8, config/class_links.json)"), only where that file lists it. Its gravity entry says "We test French-speaking partners", but the regression has no language dummy until CEPII is cleared (coefficient 7 in `analysis/gravity/takeaways.md`). Don't repeat that claim. T4.1 fixes the config line.
+- Cite with the chart id in parentheses after the claim, for example "(s3-openness-rank)", or with a named approved source and its URL for a fact that no chart carries. A data file path is not a citation readers can follow (`content/s4.md` line 61 cites a `data/clean/` file). Cite the chart that shows the number.
+- Readers only: no process notes (like "Draft written before Gate 2 by the section-analyst (T2.3)" on line 3 of `content/s3.md`), no agent or task names, no internal ids, no rubric row numbers in the text (numbered headings such as "## 3.1 How open is Senegal?" are fine). How the numbers are built belongs on the Methods page (T4.3). A short reader-facing line such as "the chart id in parentheses after a claim points to the figure that shows it" is fine.
+
+## Things to watch (from the orchestrator's read of the inputs)
+1. **Numbers.** Every number on a page comes from a chart file or a takeaway, in the form written there. Never compute, re-round or type one on the page. If a page needs a number no chart holds, add it to the right chart by code (these are your sections), re-run, and cite that chart.
+2. **Ranks.** Every ranked measure gets its global and Sub-Saharan rank "of N", with what rank 1 means, as the takeaways give them. Some ranks are not grades: openness (small economies look more open), backward participation (a high rank means more foreign content, not a better position), FDI relative to GDP. Say so in plain words where a reader could misread one.
+3. **Years.** BACI runs to 2024 and Senegal's own Comtrade report gives 2025. TiVA ends in 2022, so no value-chain data reaches the oil years. FDI 2025 is preliminary. Say which year each claim is about.
+4. **Oil wording, as fixed in the Wave 2 merge.** Refined exports before 2024 were "made from imported crude", not re-exports. HS 2711 is "Petroleum gas (HS 2711)", at least 98.7% butane in 2019 to 2024, not natural gas.
+5. **Section 5.** Never call Senegal "upstream" from Eora alone. Keep the "sources disagree" box (s5-sources-disagree). Ghana and Mali come from Eora, always with the warning.
+6. **Section 6.** The stock by source is by immediate investor, which can differ from the ultimate owner. Say so. The debt vs equity split carries the oil-and-gas loans story. State the limits of 6.3 and 6.6 plainly.
+7. **Background knowledge.** What you remember about Senegal's trade, oil, FDI or the AfCFTA may be out of date. Use only what the takeaways, charts and briefs say, with their sources.
+
+## Check your pages
+Run `python3 scripts/check_content.py s3 s4 s5 s6 gravity` and `python3 scripts/check_cited_numbers.py s3 s4 s5 s6 gravity` (both written by the orchestrator, standard library only, read them if a message is unclear). check_content must show no errors. Read every warning, fix the real ones, and list each warning you leave in the progress file with the reason. check_cited_numbers requires each number to appear in a chart its own sentence or paragraph cites. Fix every miss except true false positives (for example a section number or a lecture date inside a class citation), and list each one you leave with the reason. Both checkers only test that numbers appear somewhere, so your own line-by-line read against the chart is what catches wrong words and wrong scope.
+
+State of the drafts when the orchestrator ran both checkers this round:
+- check_content: s3 has no errors and 5 warnings (internal ids T2.3, G1.9 and T1.5, the line 3 process note, the line 115 "Row 3.7" line). s4 has no errors and 5 warnings (4,866 in no chart, ids G1.5 and T1.2, two uncited paragraphs on lines 73 and 77).
+- check_cited_numbers: s3, 225 numbers and 4 misses (the line 3 note, 73.2 on line 87 not in s3-composition-shift-table, "section 9" on line 93, line 115). s4, 223 numbers and 14 misses (2.8 on line 31 not in s4-rca-senegal-trend, 4,866 and 4,709 on line 39, 0.01 on line 57, 17.2 and the 2025 Comtrade 43% on line 61, the "Sep 29" lecture date on line 67, and the uncited notes block on lines 77 to 81).
+
+## Changing code and charts
+You are the section-analyst for these sections, so you may change their code and charts, within limits.
+- Do: steps 1 to 3 above, and any real error that would put a wrong number or claim on a page. Fix it in the script, re-run that section's `run_all.py` twice, check the two runs are identical and the validator passes, and log it as an AI-CHECK candidate.
+- Don't: change anything that is a Gate 2 call (D7, D8, the D11 chart notes, D12, D13, D14, D15), change a rank rule, or restyle charts. Don't touch sections 1, 2, 7 or 9, `config/`, `data/`, `scripts/`, `app/`, `AI-CHECKS.md`, `DECISIONS.md`, `RUBRIC-CHECKLIST.md`, `SOURCES.md` or `queue/`. Don't commit.
+- After every re-run, run `git diff --stat` and confirm only the files you meant to change changed. List every changed chart file in your report.
+
+## Unattended session
+Nobody can answer a permission prompt during this run, so any Bash command outside the allowlist is denied automatically. Earlier rounds lost time to denials of some `&&` chains and pipes, shell `for` loops and `$variables` (denied again in the orchestrator session this round), `echo`, `xargs`, `du`, writes to /tmp, grep with escape codes, inline Python with `#` comment lines inside a quoted argument, and the absolute path to the venv Python. So run one simple command per Bash call from the project folder (no `cd`). Run Python as `python3 <relative path>` or `.venv/bin/python <relative path>`. Allowed commands include ls, cat, head, tail, wc, grep, find, sort, uniq, cut, sed, awk, mkdir, cp, mv, date, shasum, git status, git diff, python3 and .venv/bin/python. Use the Read, Write and Edit tools for files. WebFetch only to check a citation on an approved site (`SOURCES.md`).
+
+## Finish
+Set `Status: done` in the progress file. Return your final report as your last message: files written or changed (pages, scripts, charts, takeaways), each rubric row with the chart ids that answer it, both checkers' final output with every leftover and its reason, the validator result, the two-run identity checks, every sentence that depends on an open Gate 2 item with its alternative wording (a pointer to the progress file section is enough), claims you couldn't source, candidate AI-CHECKS, and anything only Cayden can do. If you run short of time, leave the progress file exact enough that a person could finish from it.
+```
+
+### 2026-11-09 13:29 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | message to the running T3.4 agent: section 3 double rounding (gold 12.1%) | session 8f99a69d-8b90-4cc9-90da-8bf532018599 | sent with SendMessage, added by hand at 2026-11-09 13:29 because the hook does not fire on SendMessage
+
+```text
+From the orchestrator (round 5), about your step 2 (section 3 rounding): the 13.4% is not the only number hit by double rounding, so fix the cause, not the one crude number.
+
+analysis/s3/structure.py stores shares rounded to 2 decimals (lines 77, 108 and 124), and the text then prints them to 1 decimal. Any share whose second decimal is a 5 can come out wrong. My recompute from data/clean/trade_world_hs4.parquet (SEN, 2024, world-total rows excluded):
+- HS 2709 crude: 13.4543%. One rounding gives 13.5. The chart text says 13.4.
+- HS 7108 gold: 12.0498%. One rounding gives 12.0. The s3-top-exports takeaway, analysis/s3/takeaways.md (rows 3.3 and 3.6 lines) and content/s3.md line 45 say 12.1%, because the stored 12.05 prints as 12.1.
+- HS 0303 frozen fish: 3.4501%. One rounding gives 3.5. The stored value is 3.45.
+
+So format every number shown in text from the unrounded value, rounded once. Check whether other 2-decimal stores in analysis/s3 (structure.py, and partners.py or openness.py if they do the same) feed 1-decimal text too. Then re-run analysis/s3/run_all.py twice, and list every number in the s3 charts, takeaways and page that changes (git diff). Gold becomes 12.0%. Log it as an AI-CHECK candidate (it extends candidate T3.3-1).
+
+For your information, these section 4 numbers match one rounding step in my recompute from data/clean/trade_world_hs2.parquet and trade_world_hs4.parquet: fuels 31.0% of 2024 exports (31.04), refined HS 2710 17.2% (17.219), and non-fuel exports 4,865.5 and 4,708.6 million US$ in 2023 and 2024, so 4,866 and 4,709 are right.
+
+Carry on with your plan.
+```
+
+### 2026-11-09 13:40 | Cayden Khullar | human prompt | session 0fd8456c-783d-4a19-9fd6-427e246209e4
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-18 12:29 | Cayden Khullar | human prompt | session 08c32181-3b36-4d68-8829-79c5f6b5836c
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```

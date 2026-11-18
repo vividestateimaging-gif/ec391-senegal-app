@@ -593,7 +593,9 @@ def main() -> None:
                 f"{RCA_FORMULA} Removing fuels drops HS 27 from Senegal's total and from the world total. For every non-fuel chapter the two bars differ by the same factor, "
                 f"(1 - Senegal's fuel share) / (1 - world fuel share) = {f24:.2f} in {LATEST} and {f23:.2f} in {LATEST_COMPLETE}. "
                 f"Fuels were {100 * fuel_sen.loc[LATEST, 'share']:.1f}% of Senegal's {LATEST} exports (crude oil HS 2709 {crude[LATEST]['crude_2709_share_pct']}%, refined products HS 2710 {crude[LATEST]['refined_2710_share_pct']}%) "
-                f"against {100 * fuel_sen.loc[LATEST, 'w_share']:.1f}% for the world. {NOTE_2024}"
+                f"against {100 * fuel_sen.loc[LATEST, 'w_share']:.1f}% for the world. "
+                f"Senegal's non-fuel exports (every chapter except HS 27) were {nonfuel_tot.loc[LATEST_COMPLETE] / 1000:,.0f} million US$ in {LATEST_COMPLETE} "
+                f"and {nonfuel_tot.loc[LATEST] / 1000:,.0f} million in {LATEST}. {NOTE_2024}"
             ),
             "takeaway": (
                 f"First oil cut every non-fuel RCA by about {100 * (1 - f24):.0f}% in {LATEST} purely through the denominator, against {100 * (1 - f23):.0f}% in {LATEST_COMPLETE}. "

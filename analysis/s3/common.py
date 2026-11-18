@@ -185,23 +185,27 @@ REQUIRED = ["id", "section", "title", "type", "units", "data", "sources",
             "note", "takeaway", "rubric_rows", "script"]
 
 
-def _clean(obj):
-    """Make numpy / pandas scalars JSON-safe and round floats."""
+def _clean(obj, nd=4):
+    """Make numpy / pandas scalars JSON-safe and round floats to nd decimals (nd=None keeps full precision).
+
+    Charts keep nd=4. Facts keep full precision (nd=None), so every number printed in text is rounded
+    exactly once, by fmt(), from the unrounded value (T3.4 fix for the double rounding found in round 5).
+    """
     import math
 
     import numpy as np
 
     if isinstance(obj, dict):
-        return {k: _clean(v) for k, v in obj.items()}
+        return {k: _clean(v, nd) for k, v in obj.items()}
     if isinstance(obj, (list, tuple)):
-        return [_clean(v) for v in obj]
+        return [_clean(v, nd) for v in obj]
     if isinstance(obj, (np.integer,)):
         return int(obj)
     if isinstance(obj, (np.floating, float)):
         f = float(obj)
         if math.isnan(f) or math.isinf(f):
             return None
-        return round(f, 4)
+        return round(f, nd) if nd is not None else f
     if isinstance(obj, (np.bool_,)):
         return bool(obj)
     if isinstance(obj, pd.Timestamp):
@@ -240,7 +244,7 @@ def write_facts(name: str, facts: dict) -> pathlib.Path:
     FACTS_DIR.mkdir(parents=True, exist_ok=True)
     path = FACTS_DIR / f"{name}.json"
     with open(path, "w", encoding="utf-8") as fh:
-        json.dump(_clean(facts), fh, indent=1, ensure_ascii=False)
+        json.dump(_clean(facts, nd=None), fh, indent=1, ensure_ascii=False)
         fh.write("\n")
     return path
 

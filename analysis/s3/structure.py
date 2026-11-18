@@ -74,7 +74,9 @@ def main() -> dict:
     im_bg = shares_by(im, "broad_group")
 
     def snap_shares(g: pd.DataFrame, key: str) -> dict:
-        return {str(y): {r[key]: round(float(r["share"]), 2) for _, r in g[g["year"] == y].iterrows()} for y in snap}
+        # Full precision. Shares used to be stored rounded to 2 decimals and then printed to 1, which
+        # turned 13.4543 into 13.4 and 12.0498 into 12.1 (T3.4, round 5). Text rounds once, in fmt().
+        return {str(y): {r[key]: float(r["share"]) for _, r in g[g["year"] == y].iterrows()} for y in snap}
 
     # fuels split out of 'Fuels and mining' for the composition table
     h["group_detail"] = h["broad_group"]
@@ -104,9 +106,14 @@ def main() -> dict:
             chap = pg.loc[pg["hs2"] == r["hs2"]]
             sub = chap["sub_group"].iloc[0] if not chap.empty else "Unclassified"
             broad = chap["broad_group"].iloc[0] if not chap.empty else "Other"
-            rows.append([r["hs4"], hs4_label(r["hs4"], sub), broad, round(float(r["value_kusd"]) / 1e3, 1),
-                         *[round(float(hist[y]), 2) for y in snap]])
+            # full precision here, rounded once for the table display (display_rows) and once in text (fmt)
+            rows.append([r["hs4"], hs4_label(r["hs4"], sub), broad, float(r["value_kusd"]) / 1e3,
+                         *[float(hist[y]) for y in snap]])
         return rows
+
+    def display_rows(rows: list[list]) -> list[list]:
+        """Table copy of the top-product rows: million USD to 1 decimal, shares to 2 decimals."""
+        return [row[:3] + [round(row[3], 1)] + [round(v, 2) for v in row[4:]] for row in rows]
 
     top_ex = top_products(ex)
     top_im = top_products(im)
@@ -121,7 +128,7 @@ def main() -> dict:
         r = by4.nlargest(1, "value_kusd").iloc[0]
         chap = pg.loc[pg["hs2"] == r["hs2"]]
         sub = chap["sub_group"].iloc[0] if not chap.empty else "Unclassified"
-        return [str(r["hs4"]), hs4_label(str(r["hs4"]), sub), round(float(r["share"]), 2)]
+        return [str(r["hs4"]), hs4_label(str(r["hs4"]), sub), float(r["share"])]
 
     leading_ex = {str(y): leading_heading(ex, y) for y in snap}
     leading_im = {str(y): leading_heading(im, y) for y in snap}
@@ -344,7 +351,7 @@ def main() -> dict:
         "title": f"Senegal's top {TOP_N} export products (HS4), {latest}, with their shares in {', '.join(map(str, snap))}",
         "type": "table",
         "units": "million current USD and percent of goods exports",
-        "data": {"columns": cols, "rows": top_ex},
+        "data": {"columns": cols, "rows": display_rows(top_ex)},
         "sources": [src_baci, src_wits],
         "note": base_note + ("Product rows are HS 2002 four-digit headings. Labels are HS4 names where a clean lookup exists "
                              "(the fuel headings now, data/clean/hs_names.csv once added), otherwise the sub-group from "
@@ -367,7 +374,7 @@ def main() -> dict:
         "title": f"Senegal's top {TOP_N} import products (HS4), {latest}, with their shares in {', '.join(map(str, snap))}",
         "type": "table",
         "units": "million current USD and percent of goods imports",
-        "data": {"columns": cols_m, "rows": top_im},
+        "data": {"columns": cols_m, "rows": display_rows(top_im)},
         "sources": [src_baci, src_wits],
         "note": base_note + ("BACI import levels are partner-based and above Senegal's customs figures. Labels are HS4 names "
                              "where a clean lookup exists (the fuel headings now, data/clean/hs_names.csv once added), otherwise "

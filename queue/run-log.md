@@ -318,3 +318,28 @@
   - Permission denials: one, in the orchestrator session. A compound hash and rebuild command with pipes and `$?` was denied and nothing ran. Redone as single commands (stage, rebuild, `git diff`), nothing lost. The agents' reports mention none.
   - Prompt-log hook: the three Agent prompts were logged at 12:29 to 12:31. No hook errors (there is no `prompt-log/hook-errors.log`). The two SendMessage prompts were added by hand, as above.
   - Next round: T3.4 (text for sections 3 to 6 and gravity), then T3.5 home page.
+    **What happened:** the 06:51 try at this round was cut off by the session limit at 07:17, with four tasks still running and nothing saved. I committed that work first, as earlier rounds did, then re-ran the three page tasks from their progress files (their second and last allowed attempt) and finished the Gate 2 sheet myself.
+    
+    **Results**
+    - **Sections 1 and 2 (T3.1):** both pages were complete. Three small fixes on this pass, including a citation I caught: the 99.7% debt figure pointed to a section 9 chart that doesn't contain it.
+    - **Section 7, trade policy (T3.2):** the numbers in the leftover draft were right, but some wording went further than the sources. For example, it said only Ghana and Nigeria trade under the African free trade area, when that's true only of the 15 West African countries in our table. It also tied an unnamed 2025 investor dispute to oil. Both are fixed. 10 of the 11 facts waiting on Ramondo are marked "(pending clearance)". The 11th, Guinea-Bissau's suspension from ECOWAS, is left off the page because SOURCES.md says to leave suspensions out.
+    - **Section 9, case study (T3.3):** it had finished before the cut-off and checked out. It also fixed a clash between pages: section 9 called the 111.0% debt figure "the 2025 audit", while section 1 gives 99.7% for the Court of Auditors' audit. The IMF release shows these were two separate steps, and both pages now say so. No numbers changed, and rebuilding section 9 gave identical files.
+    - **Gate 2 sheet:** `reviews/gate2-review.md` has 18 decisions, all 45 takeaways and all 94 AI-check candidates, each with a line for your answer. One new decision, D17, collects four small things the page writers found.
+    
+    **Checks:** all 142 charts pass. All four pages have no errors or warnings. I added a stricter check, `scripts/check_cited_numbers.py`, which confirms each number appears in the chart its own sentence cites. It passes on all four pages except for three paragraph numbers inside WTO links, which aren't data. Each agent changed only the files it was allowed to.
+    
+    **Two things to know**
+    - **Prompt log gap:** I sent two corrections to agents while they were running, and the prompt-log hook doesn't record that kind of message. I added both to `prompt-log/PROMPTS.md` by hand, clearly marked, and logged the gap as an AI-check candidate. Making the hook catch them would mean a change to `.claude/settings.json` and `log_prompt.py`, which is your call. It's an optional item in NEEDS-YOU.
+    - **Blocked command:** one of my commands was denied because nobody could approve it in this session. It was a check that rebuilding section 9 gives identical files. I redid it with simpler commands and nothing was lost.
+    
+    **For you:** nothing is blocked. Read `reviews/gate2-review.md` before Gate 2 on Fri Nov 13, and save your answers as `inbox/gate2-notes.md`. The next round writes the pages for sections 3 to 6 and gravity (T3.4).
+- 12:49 usage limit, sleeping 30 min
+- 13:19 round 4 started
+    Background tasks still running 10m after the last turn (subagent "T3.4 pages for sections 3-6 and gravity"); stopping them. Set CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=0 to wait indefinitely.
+    All my independent checks match so far: section 4's non-fuel exports and fuel share, section 5's ranks, and section 6's inflows (15.60% of GDP in 2023, 10.32% in 2024, 2025 preliminary). I'll wait for T3.4 to finish, then check its five pages, update the queue and log the round.
+- 13:40 round 5 started
+    You've hit your session limit · resets 3:30pm (America/New_York)
+- 13:42 usage limit, sleeping 110 min
+
+## Run started 2026-11-18 12:29
+- 12:29 round 1 started

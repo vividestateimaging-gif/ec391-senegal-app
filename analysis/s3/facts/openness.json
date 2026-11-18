@@ -3,28 +3,28 @@
  "min_economies_for_rank": 160,
  "latest_year": 2025,
  "start_year": 2003,
- "sen_openness_latest": 71.0687,
- "sen_openness_start": 50.8212,
- "sen_openness_rank_year": 68.2364,
+ "sen_openness_latest": 71.0687063150657,
+ "sen_openness_start": 50.8212198933376,
+ "sen_openness_rank_year": 68.2363510312865,
  "sen_openness_peak_year": 2022,
- "sen_openness_peak": 79.3974,
+ "sen_openness_peak": 79.3974220189679,
  "sen_openness_low_year": 2003,
- "sen_openness_low": 50.8212,
- "sen_openness_mean": 63.0953,
- "ssf_openness_mean": 57.8405,
+ "sen_openness_low": 50.8212198933376,
+ "sen_openness_mean": 63.095254496758535,
+ "ssf_openness_mean": 57.840466637733435,
  "ssf_first_year": 2011,
  "compared_years": [
   2011,
   2024
  ],
  "ssf_openness_latest": null,
- "ssf_openness_rank_year": 55.6768,
+ "ssf_openness_rank_year": 55.6767656030774,
  "years_sen_above_ssf": 9,
  "years_compared": 14,
- "sen_exports_gdp_latest": 32.4879,
- "sen_imports_gdp_latest": 38.5808,
- "sen_exports_gdp_rank_year": 25.4821,
- "sen_imports_gdp_rank_year": 42.7542,
+ "sen_exports_gdp_latest": 32.4878683497667,
+ "sen_imports_gdp_latest": 38.580837965299,
+ "sen_exports_gdp_rank_year": 25.4821491435337,
+ "sen_imports_gdp_rank_year": 42.7542018877528,
  "sen_rank": {
   "global": 107,
   "global_n": 172,
@@ -60,57 +60,57 @@
  "peers_latest": {
   "SEN": {
    "year": 2025,
-   "value": 71.0687,
-   "value_rank_year": 68.2364
+   "value": 71.0687063150657,
+   "value_rank_year": 68.2363510312865
   },
   "CIV": {
    "year": 2025,
-   "value": 54.5579,
-   "value_rank_year": 51.265
+   "value": 54.5579069336573,
+   "value_rank_year": 51.2649845400983
   },
   "GHA": {
    "year": 2024,
-   "value": 68.9669,
-   "value_rank_year": 68.9669
+   "value": 68.9668717609486,
+   "value_rank_year": 68.9668717609486
   },
   "MLI": {
    "year": 2025,
-   "value": 48.7722,
-   "value_rank_year": 49.7665
+   "value": 48.7722026619492,
+   "value_rank_year": 49.7664846904175
   },
   "SSF": {
    "year": 2024,
-   "value": 55.6768,
-   "value_rank_year": 55.6768
+   "value": 55.6767656030774,
+   "value_rank_year": 55.6767656030774
   }
  },
- "world_median_rank_year": 79.9473,
- "ssa_median_rank_year": 59.015,
+ "world_median_rank_year": 79.9472779170342,
+ "ssa_median_rank_year": 59.0149600908357,
  "current_account": {
-  "gs_balance_gdp_same_year": -25.786,
+  "gs_balance_gdp_same_year": -25.78604852474048,
   "sen_latest_year": 2023,
-  "sen_latest": -19.7803,
-  "sen_mean": -8.5892,
+  "sen_latest": -19.7803402658787,
+  "sen_mean": -8.589198990896756,
   "sen_worst_year": 2022,
-  "sen_worst": -19.9486,
+  "sen_worst": -19.9485520410487,
   "years_in_deficit": 21,
   "years": 21,
   "peers_latest": {
    "SEN": {
     "year": 2023,
-    "value": -19.7803
+    "value": -19.7803402658787
    },
    "CIV": {
     "year": 2024,
-    "value": -4.4681
+    "value": -4.46811097764034
    },
    "GHA": {
     "year": 2025,
-    "value": 8.2242
+    "value": 8.22421088927033
    },
    "MLI": {
     "year": 2024,
-    "value": -4.3297
+    "value": -4.32974251221218
    }
   }
  }

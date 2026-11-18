@@ -6,198 +6,198 @@
   {
    "iso3": "MLI",
    "name": "Mali",
-   "value_bn": 1.3106,
-   "share_latest": 19.195,
-   "share_compare": 15.0443,
-   "share_comtrade": 20.7703,
-   "value_comtrade_bn": 1.3107
+   "value_bn": 1.310564145,
+   "share_latest": 19.194977532373734,
+   "share_compare": 15.04434608222093,
+   "share_comtrade": 20.770311931284617,
+   "value_comtrade_bn": 1.310706937068
   },
   {
    "iso3": "CHN",
    "name": "China",
-   "value_bn": 1.0273,
-   "share_latest": 15.046,
-   "share_compare": 1.3995,
-   "share_comtrade": 11.3599,
-   "value_comtrade_bn": 0.7169
+   "value_bn": 1.0272881139999999,
+   "share_latest": 15.04601842094847,
+   "share_compare": 1.399462231716817,
+   "share_comtrade": 11.359936495141769,
+   "value_comtrade_bn": 0.716866825019
   },
   {
    "iso3": "IND",
    "name": "India",
-   "value_bn": 0.6735,
-   "share_latest": 9.8647,
-   "share_compare": 4.8433,
-   "share_comtrade": 9.2127,
-   "value_comtrade_bn": 0.5814
+   "value_bn": 0.6735268890000001,
+   "share_latest": 9.864708683758915,
+   "share_compare": 4.843258833621142,
+   "share_comtrade": 9.212707502754164,
+   "value_comtrade_bn": 0.5813663113480001
   },
   {
    "iso3": "CHE",
    "name": "Switzerland",
-   "value_bn": 0.6014,
-   "share_latest": 8.8081,
-   "share_compare": 11.504,
-   "share_comtrade": 12.0463,
-   "value_comtrade_bn": 0.7602
+   "value_bn": 0.601384222,
+   "share_latest": 8.808082132915407,
+   "share_compare": 11.503963415274118,
+   "share_comtrade": 12.046317206275276,
+   "value_comtrade_bn": 0.760180760916
   },
   {
    "iso3": "ESP",
    "name": "Spain",
-   "value_bn": 0.2942,
-   "share_latest": 4.3086,
-   "share_compare": 3.0083,
-   "share_comtrade": 3.958,
-   "value_comtrade_bn": 0.2498
+   "value_bn": 0.294177245,
+   "share_latest": 4.308622076877132,
+   "share_compare": 3.0083424053385923,
+   "share_comtrade": 3.9580472453990776,
+   "value_comtrade_bn": 0.24977188589899998
   },
   {
    "iso3": "USA",
    "name": "USA",
-   "value_bn": 0.283,
-   "share_latest": 4.1447,
-   "share_compare": 1.1402,
-   "share_comtrade": 3.4738,
-   "value_comtrade_bn": 0.2192
+   "value_bn": 0.282982133,
+   "share_latest": 4.144654579267614,
+   "share_compare": 1.1401615265149458,
+   "share_comtrade": 3.473799887072642,
+   "value_comtrade_bn": 0.21921354022200001
   },
   {
    "iso3": "GMB",
    "name": "Gambia",
-   "value_bn": 0.2652,
-   "share_latest": 3.884,
-   "share_compare": 3.6303,
-   "share_comtrade": 2.7076,
-   "value_comtrade_bn": 0.1709
+   "value_bn": 0.265187181,
+   "share_latest": 3.884023533368163,
+   "share_compare": 3.6303369463683928,
+   "share_comtrade": 2.7075899023127854,
+   "value_comtrade_bn": 0.170861991839
   },
   {
    "iso3": "AUS",
    "name": "Australia",
-   "value_bn": 0.2014,
-   "share_latest": 2.9497,
-   "share_compare": 0.0139,
-   "share_comtrade": 2.304,
-   "value_comtrade_bn": 0.1454
+   "value_bn": 0.201392311,
+   "share_latest": 2.9496617159763843,
+   "share_compare": 0.013919143114315803,
+   "share_comtrade": 2.3040238168134537,
+   "value_comtrade_bn": 0.14539502391
   },
   {
    "iso3": "GIN",
    "name": "Guinea",
-   "value_bn": 0.1885,
-   "share_latest": 2.761,
-   "share_compare": 4.0986,
-   "share_comtrade": 2.9872,
-   "value_comtrade_bn": 0.1885
+   "value_bn": 0.188509842,
+   "share_latest": 2.760980601847094,
+   "share_compare": 4.098618900019192,
+   "share_comtrade": 2.987249213415768,
+   "value_comtrade_bn": 0.18850984423
   },
   {
    "iso3": "CIV",
    "name": "Côte d'Ivoire",
-   "value_bn": 0.157,
-   "share_latest": 2.2999,
-   "share_compare": 3.5616,
-   "share_comtrade": 2.7209,
-   "value_comtrade_bn": 0.1717
+   "value_bn": 0.157027998,
+   "share_latest": 2.2998865832420794,
+   "share_compare": 3.5615559901945675,
+   "share_comtrade": 2.720904669368925,
+   "value_comtrade_bn": 0.171702217908
   }
  ],
  "top_imports": [
   {
    "iso3": "CHN",
    "name": "China",
-   "value_bn": 2.51,
-   "share_latest": 17.7188,
-   "share_compare": 9.2333,
-   "share_comtrade": 11.8127,
-   "value_comtrade_bn": 1.3453
+   "value_bn": 2.509987659,
+   "share_latest": 17.718807166465105,
+   "share_compare": 9.233252335914697,
+   "share_comtrade": 11.812652076682895,
+   "value_comtrade_bn": 1.34534876449
   },
   {
    "iso3": "FRA",
    "name": "France",
-   "value_bn": 1.2929,
-   "share_latest": 9.1272,
-   "share_compare": 13.1711,
-   "share_comtrade": 9.8909,
-   "value_comtrade_bn": 1.1265
+   "value_bn": 1.2929281000000001,
+   "share_latest": 9.127193754064633,
+   "share_compare": 13.17109739949176,
+   "share_comtrade": 9.890933328052082,
+   "value_comtrade_bn": 1.1264832694779998
   },
   {
    "iso3": "RUS",
    "name": "Russian Federation",
-   "value_bn": 0.952,
-   "share_latest": 6.7201,
-   "share_compare": 0.8694,
-   "share_comtrade": 8.3585,
-   "value_comtrade_bn": 0.952
+   "value_bn": 0.951953479,
+   "share_latest": 6.720144645080339,
+   "share_compare": 0.8694414282424873,
+   "share_comtrade": 8.358501802377823,
+   "value_comtrade_bn": 0.95195388807
   },
   {
    "iso3": "IND",
    "name": "India",
-   "value_bn": 0.6896,
-   "share_latest": 4.8684,
-   "share_compare": 6.1285,
-   "share_comtrade": 4.5846,
-   "value_comtrade_bn": 0.5221
+   "value_bn": 0.689641318,
+   "share_latest": 4.868399047243618,
+   "share_compare": 6.1285380151511974,
+   "share_comtrade": 4.584566145752548,
+   "value_comtrade_bn": 0.522138496916
   },
   {
    "iso3": "BEL",
    "name": "Belgium",
-   "value_bn": 0.646,
-   "share_latest": 4.5601,
-   "share_compare": 3.2652,
-   "share_comtrade": 5.5911,
-   "value_comtrade_bn": 0.6368
+   "value_bn": 0.6459686659999999,
+   "share_latest": 4.56009980263919,
+   "share_compare": 3.265154745364614,
+   "share_comtrade": 5.591127187125432,
+   "value_comtrade_bn": 0.636776229798
   },
   {
    "iso3": "ARE",
    "name": "United Arab Emirates",
-   "value_bn": 0.6452,
-   "share_latest": 4.5548,
-   "share_compare": 1.312,
-   "share_comtrade": 5.6676,
-   "value_comtrade_bn": 0.6455
+   "value_bn": 0.645219849,
+   "share_latest": 4.554813663490897,
+   "share_compare": 1.312003578754989,
+   "share_comtrade": 5.66764861613491,
+   "value_comtrade_bn": 0.6454912930460001
   },
   {
    "iso3": "NGA",
    "name": "Nigeria",
-   "value_bn": 0.468,
-   "share_latest": 3.3036,
-   "share_compare": 8.9776,
-   "share_comtrade": 4.5394,
-   "value_comtrade_bn": 0.517
+   "value_bn": 0.467978958,
+   "share_latest": 3.3036134201826655,
+   "share_compare": 8.977646336981323,
+   "share_comtrade": 4.539424331572318,
+   "value_comtrade_bn": 0.51699727346
   },
   {
    "iso3": "ESP",
    "name": "Spain",
-   "value_bn": 0.4506,
-   "share_latest": 3.1806,
-   "share_compare": 4.3421,
-   "share_comtrade": 2.6754,
-   "value_comtrade_bn": 0.3047
+   "value_bn": 0.45055794,
+   "share_latest": 3.180632871860568,
+   "share_compare": 4.342052932395072,
+   "share_comtrade": 2.6753867182520517,
+   "value_comtrade_bn": 0.304701111365
   },
   {
    "iso3": "TUR",
    "name": "Türkiye",
-   "value_bn": 0.4494,
-   "share_latest": 3.1726,
-   "share_compare": 2.5759,
-   "share_comtrade": 3.286,
-   "value_comtrade_bn": 0.3742
+   "value_bn": 0.449417533,
+   "share_latest": 3.172582373424118,
+   "share_compare": 2.57589806610436,
+   "share_comtrade": 3.286005241319506,
+   "value_comtrade_bn": 0.374244755777
   },
   {
    "iso3": "NIC",
    "name": "Nicaragua",
-   "value_bn": 0.3833,
-   "share_latest": 2.7061,
-   "share_compare": 0.0007,
-   "share_comtrade": 3.3165,
-   "value_comtrade_bn": 0.3777
+   "value_bn": 0.383337485,
+   "share_latest": 2.706102140398097,
+   "share_compare": 0.0007079899923060823,
+   "share_comtrade": 3.3164796422226113,
+   "value_comtrade_bn": 0.37771550030900003
   }
  ],
- "top10_export_share": 73.2616,
- "top10_import_share": 59.9124,
- "bunkers_share_comtrade_exports": 5.6553,
+ "top10_export_share": 73.261615860575,
+ "top10_import_share": 59.91238888484923,
+ "bunkers_share_comtrade_exports": 5.655345664066287,
  "import_gap_vs_comtrade": {
   "year": 2024,
   "largest_partner_iso3": "CHN",
   "largest_partner_name": "China",
-  "largest_partner_gap_bn": 1.1646,
-  "total_gap_bn": 2.7766,
-  "largest_partner_share_of_gap_pct": 41.9445,
+  "largest_partner_gap_bn": 1.16463889451,
+  "total_gap_bn": 2.776620215223999,
+  "largest_partner_share_of_gap_pct": 41.94447941149362,
   "second_partner_iso3": "IND",
-  "second_partner_gap_bn": 0.1675,
+  "second_partner_gap_bn": 0.167502821084,
   "n_partners_compared": 162
  },
  "comtrade_vs_baci_import_ranking": {
@@ -232,72 +232,72 @@
   "IND": 1
  },
  "tracked_partner_change_points": {
-  "MLI": 8.9298,
-  "CHN": 13.5375,
-  "IND": -3.0001,
-  "CHE": 7.9849,
-  "ESP": -0.8408,
-  "USA": 3.1908
+  "MLI": 8.929774160449929,
+  "CHN": 13.537453847480663,
+  "IND": -3.000126784327268,
+  "CHE": 7.984894717793946,
+  "ESP": -0.8407831311678384,
+  "USA": 3.1907608520606616
  },
  "partner_top_products": {
   "MLI": [
    {
     "sub_group": "Mineral fuels and oils",
-    "share_of_trade_with_partner": 60.5201
+    "share_of_trade_with_partner": 60.52013379322231
    },
    {
     "sub_group": "Salt, stone, sulphur, lime and cement",
-    "share_of_trade_with_partner": 12.1985
+    "share_of_trade_with_partner": 12.198532716611137
    }
   ],
   "CHN": [
    {
     "sub_group": "Mineral fuels and oils",
-    "share_of_trade_with_partner": 56.7743
+    "share_of_trade_with_partner": 56.77425972826937
    },
    {
     "sub_group": "Vegetable products",
-    "share_of_trade_with_partner": 29.9943
+    "share_of_trade_with_partner": 29.99433010085426
    }
   ],
   "IND": [
    {
     "sub_group": "Inorganic and organic chemicals",
-    "share_of_trade_with_partner": 67.2197
+    "share_of_trade_with_partner": 67.21973827536378
    },
    {
     "sub_group": "Vegetable products",
-    "share_of_trade_with_partner": 12.1939
+    "share_of_trade_with_partner": 12.19387426713412
    }
   ],
   "CHE": [
    {
     "sub_group": "Precious stones and metals (mostly gold)",
-    "share_of_trade_with_partner": 92.5208
+    "share_of_trade_with_partner": 92.52078332710232
    },
    {
     "sub_group": "Vegetable products",
-    "share_of_trade_with_partner": 2.6612
+    "share_of_trade_with_partner": 2.6612357648451903
    }
   ],
   "ESP": [
    {
     "sub_group": "Mineral fuels and oils",
-    "share_of_trade_with_partner": 35.0751
+    "share_of_trade_with_partner": 35.07505177703326
    },
    {
     "sub_group": "Fish, crustaceans and molluscs",
-    "share_of_trade_with_partner": 23.1694
+    "share_of_trade_with_partner": 23.169422570396286
    }
   ],
   "USA": [
    {
     "sub_group": "Mineral fuels and oils",
-    "share_of_trade_with_partner": 27.321
+    "share_of_trade_with_partner": 27.321027013390985
    },
    {
     "sub_group": "Processed food, beverages and tobacco",
-    "share_of_trade_with_partner": 21.3026
+    "share_of_trade_with_partner": 21.30258414583369
    }
   ]
  },
@@ -305,101 +305,101 @@
   "CHN": [
    {
     "sub_group": "Machinery and electrical equipment",
-    "share_of_trade_with_partner": 22.5965
+    "share_of_trade_with_partner": 22.596527953685847
    },
    {
     "sub_group": "Textiles and clothing",
-    "share_of_trade_with_partner": 14.4981
+    "share_of_trade_with_partner": 14.498053354771493
    }
   ],
   "FRA": [
    {
     "sub_group": "Machinery and electrical equipment",
-    "share_of_trade_with_partner": 17.8703
+    "share_of_trade_with_partner": 17.870333934269045
    },
    {
     "sub_group": "Mineral fuels and oils",
-    "share_of_trade_with_partner": 13.5492
+    "share_of_trade_with_partner": 13.549244308326195
    }
   ],
   "RUS": [
    {
     "sub_group": "Mineral fuels and oils",
-    "share_of_trade_with_partner": 85.764
+    "share_of_trade_with_partner": 85.763955278323
    },
    {
     "sub_group": "Vegetable products",
-    "share_of_trade_with_partner": 8.5768
+    "share_of_trade_with_partner": 8.576768277139726
    }
   ],
   "IND": [
    {
     "sub_group": "Vegetable products",
-    "share_of_trade_with_partner": 26.0081
+    "share_of_trade_with_partner": 26.008143990003802
    },
    {
     "sub_group": "Machinery and electrical equipment",
-    "share_of_trade_with_partner": 16.4915
+    "share_of_trade_with_partner": 16.49152683163337
    }
   ],
   "BEL": [
    {
     "sub_group": "Mineral fuels and oils",
-    "share_of_trade_with_partner": 68.7477
+    "share_of_trade_with_partner": 68.74773829973975
    },
    {
     "sub_group": "Transport equipment",
-    "share_of_trade_with_partner": 9.0879
+    "share_of_trade_with_partner": 9.087927339187686
    }
   ],
   "ARE": [
    {
     "sub_group": "Mineral fuels and oils",
-    "share_of_trade_with_partner": 64.7781
+    "share_of_trade_with_partner": 64.77808713538195
    },
    {
     "sub_group": "Machinery and electrical equipment",
-    "share_of_trade_with_partner": 12.6667
+    "share_of_trade_with_partner": 12.666684096384639
    }
   ],
   "NGA": [
    {
     "sub_group": "Mineral fuels and oils",
-    "share_of_trade_with_partner": 94.0749
+    "share_of_trade_with_partner": 94.07491693248309
    },
    {
     "sub_group": "Processed food, beverages and tobacco",
-    "share_of_trade_with_partner": 2.1631
+    "share_of_trade_with_partner": 2.1631171288688575
    }
   ],
   "ESP": [
    {
     "sub_group": "Mineral fuels and oils",
-    "share_of_trade_with_partner": 40.1964
+    "share_of_trade_with_partner": 40.196410477196345
    },
    {
     "sub_group": "Machinery and electrical equipment",
-    "share_of_trade_with_partner": 14.2396
+    "share_of_trade_with_partner": 14.239554628645543
    }
   ],
   "TUR": [
    {
     "sub_group": "Machinery and electrical equipment",
-    "share_of_trade_with_partner": 26.7315
+    "share_of_trade_with_partner": 26.731546541598767
    },
    {
     "sub_group": "Base metals and articles",
-    "share_of_trade_with_partner": 18.4465
+    "share_of_trade_with_partner": 18.446468798537058
    }
   ],
   "NIC": [
    {
     "sub_group": "Mineral fuels and oils",
-    "share_of_trade_with_partner": 98.0091
+    "share_of_trade_with_partner": 98.00911904036728
    },
    {
     "sub_group": "Processed food, beverages and tobacco",
-    "share_of_trade_with_partner": 1.9836
+    "share_of_trade_with_partner": 1.9835816473831152
    }
   ]
  },
@@ -409,28 +409,28 @@
  },
  "completeness_latest_year": {
   "SEN": {
-   "exports_latest_bn": 6.8276,
-   "exports_prev_bn": 5.9853,
-   "exports_ratio_latest_to_prev": 1.1407,
-   "imports_ratio_latest_to_prev": 0.9676
+   "exports_latest_bn": 6.827640943,
+   "exports_prev_bn": 5.98530343,
+   "exports_ratio_latest_to_prev": 1.1407343040919147,
+   "imports_ratio_latest_to_prev": 0.9675809692955443
   },
   "CIV": {
-   "exports_latest_bn": 25.9203,
-   "exports_prev_bn": 22.7323,
-   "exports_ratio_latest_to_prev": 1.1402,
-   "imports_ratio_latest_to_prev": 0.9353
+   "exports_latest_bn": 25.920344507,
+   "exports_prev_bn": 22.732304654,
+   "exports_ratio_latest_to_prev": 1.1402427031277285,
+   "imports_ratio_latest_to_prev": 0.9353108263089217
   },
   "GHA": {
-   "exports_latest_bn": 16.0301,
-   "exports_prev_bn": 27.4903,
-   "exports_ratio_latest_to_prev": 0.5831,
-   "imports_ratio_latest_to_prev": 1.0384
+   "exports_latest_bn": 16.030069671,
+   "exports_prev_bn": 27.490326547,
+   "exports_ratio_latest_to_prev": 0.5831167426692263,
+   "imports_ratio_latest_to_prev": 1.0383764460261964
   },
   "MLI": {
-   "exports_latest_bn": 1.2642,
-   "exports_prev_bn": 8.8444,
-   "exports_ratio_latest_to_prev": 0.1429,
-   "imports_ratio_latest_to_prev": 0.8061
+   "exports_latest_bn": 1.264182534,
+   "exports_prev_bn": 8.844367141000001,
+   "exports_ratio_latest_to_prev": 0.142936460443801,
+   "imports_ratio_latest_to_prev": 0.8060915884214267
   }
  },
  "incomplete_peers_latest_year": [
@@ -438,81 +438,81 @@
  ],
  "bloc_export_shares": {
   "2003": {
-   "WAEMU (customs and monetary union)": 25.5623,
-   "Other ECOWAS members (membership as of the data years)": 8.1411,
-   "Other Sub-Saharan Africa": 5.8534,
-   "Rest of the world": 60.4432
+   "WAEMU (customs and monetary union)": 25.562320717267536,
+   "Other ECOWAS members (membership as of the data years)": 8.141059604514071,
+   "Other Sub-Saharan Africa": 5.853433460955192,
+   "Rest of the world": 60.44318621726319
   },
   "2013": {
-   "WAEMU (customs and monetary union)": 26.4144,
-   "Other ECOWAS members (membership as of the data years)": 10.5351,
-   "Other Sub-Saharan Africa": 10.4703,
-   "Rest of the world": 52.5802
+   "WAEMU (customs and monetary union)": 26.414431548156504,
+   "Other ECOWAS members (membership as of the data years)": 10.535100532784945,
+   "Other Sub-Saharan Africa": 10.470294692221511,
+   "Rest of the world": 52.58017322683704
   },
   "2024": {
-   "WAEMU (customs and monetary union)": 25.9333,
-   "Other ECOWAS members (membership as of the data years)": 7.3976,
-   "Other Sub-Saharan Africa": 2.4497,
-   "Rest of the world": 64.2193
+   "WAEMU (customs and monetary union)": 25.933336313113152,
+   "Other ECOWAS members (membership as of the data years)": 7.397634735286342,
+   "Other Sub-Saharan Africa": 2.449693186802369,
+   "Rest of the world": 64.21933576479815
   }
  },
  "bloc_import_shares": {
   "2003": {
-   "WAEMU (customs and monetary union)": 3.6652,
-   "Other ECOWAS members (membership as of the data years)": 11.0883,
-   "Other Sub-Saharan Africa": 2.3358,
-   "Rest of the world": 82.9107
+   "WAEMU (customs and monetary union)": 3.665229048125208,
+   "Other ECOWAS members (membership as of the data years)": 11.088273038295737,
+   "Other Sub-Saharan Africa": 2.3357661632052307,
+   "Rest of the world": 82.91073175037383
   },
   "2013": {
-   "WAEMU (customs and monetary union)": 2.4479,
-   "Other ECOWAS members (membership as of the data years)": 9.5758,
-   "Other Sub-Saharan Africa": 4.0647,
-   "Rest of the world": 83.9116
+   "WAEMU (customs and monetary union)": 2.4479081653602734,
+   "Other ECOWAS members (membership as of the data years)": 9.575769760260982,
+   "Other Sub-Saharan Africa": 4.06472724026205,
+   "Rest of the world": 83.9115948341167
   },
   "2024": {
-   "WAEMU (customs and monetary union)": 1.7064,
-   "Other ECOWAS members (membership as of the data years)": 3.7893,
-   "Other Sub-Saharan Africa": 2.7682,
-   "Rest of the world": 91.736
+   "WAEMU (customs and monetary union)": 1.706427496005646,
+   "Other ECOWAS members (membership as of the data years)": 3.789330209616044,
+   "Other Sub-Saharan Africa": 2.768234537405005,
+   "Rest of the world": 91.73600775697331
   }
  },
  "concentration": {
   "SEN": {
    "exports": {
-    "hhi": 0.087,
+    "hhi": 0.08703583754420276,
     "top1_iso3": "MLI",
     "top1_name": "Mali",
-    "top1_share": 19.195,
-    "top2_share": 34.241,
+    "top1_share": 19.194977532373734,
+    "top2_share": 34.240995953322205,
     "n_partners": 165,
-    "effective_partners": 11.4895
+    "effective_partners": 11.489520043879988
    },
    "imports": {
-    "hhi": 0.06,
+    "hhi": 0.060035248805991814,
     "top1_iso3": "CHN",
     "top1_name": "China",
-    "top1_share": 17.7188,
-    "top2_share": 26.846,
+    "top1_share": 17.718807166465105,
+    "top2_share": 26.846000920529733,
     "n_partners": 166,
-    "effective_partners": 16.6569
+    "effective_partners": 16.656881080506075
    },
    "exports_compare": {
-    "hhi": 0.0557,
+    "hhi": 0.05572970724914399,
     "top1_iso3": "MLI",
     "top1_name": "Mali",
-    "top1_share": 15.0443,
-    "top2_share": 26.5483,
+    "top1_share": 15.04434608222093,
+    "top2_share": 26.548309497495048,
     "n_partners": 168,
-    "effective_partners": 17.9438
+    "effective_partners": 17.9437511761801
    },
    "exports_prev_year": {
-    "hhi": 0.0925,
+    "hhi": 0.09252219205475098,
     "top1_iso3": "MLI",
     "top1_name": "Mali",
-    "top1_share": 23.4916,
-    "top2_share": 34.8989,
+    "top1_share": 23.491561462908155,
+    "top2_share": 34.898873138667255,
     "n_partners": 159,
-    "effective_partners": 10.8082
+    "effective_partners": 10.80821776691412
    },
    "rank_exports": {
     "global": 62,
@@ -547,40 +547,40 @@
   },
   "CIV": {
    "exports": {
-    "hhi": 0.0763,
+    "hhi": 0.07627207244732245,
     "top1_iso3": "CHE",
     "top1_name": "Switzerland",
-    "top1_share": 21.224,
-    "top2_share": 32.0168,
+    "top1_share": 21.22398984903276,
+    "top2_share": 32.01682960563592,
     "n_partners": 152,
-    "effective_partners": 13.111
+    "effective_partners": 13.110958807244332
    },
    "imports": {
-    "hhi": 0.0623,
+    "hhi": 0.062302318204381216,
     "top1_iso3": "CHN",
     "top1_name": "China",
-    "top1_share": 16.6577,
-    "top2_share": 29.5197,
+    "top1_share": 16.657682571779507,
+    "top2_share": 29.51971501426386,
     "n_partners": 195,
-    "effective_partners": 16.0508
+    "effective_partners": 16.050767111418306
    },
    "exports_compare": {
-    "hhi": 0.0511,
+    "hhi": 0.051144400629768404,
     "top1_iso3": "GHA",
     "top1_name": "Ghana",
-    "top1_share": 11.6731,
-    "top2_share": 19.7211,
+    "top1_share": 11.673065991986105,
+    "top2_share": 19.72110927908616,
     "n_partners": 167,
-    "effective_partners": 19.5525
+    "effective_partners": 19.55248253350248
    },
    "exports_prev_year": {
-    "hhi": 0.0588,
+    "hhi": 0.05881356369061685,
     "top1_iso3": "CHE",
     "top1_name": "Switzerland",
-    "top1_share": 17.0487,
-    "top2_share": 26.0524,
+    "top1_share": 17.04874183233353,
+    "top2_share": 26.052443045883173,
     "n_partners": 166,
-    "effective_partners": 17.0029
+    "effective_partners": 17.002880581431942
    },
    "rank_exports": {
     "global": 48,
@@ -615,40 +615,40 @@
   },
   "GHA": {
    "exports": {
-    "hhi": 0.1134,
+    "hhi": 0.11344442115079502,
     "top1_iso3": "CHE",
     "top1_name": "Switzerland",
-    "top1_share": 26.6788,
-    "top2_share": 39.1302,
+    "top1_share": 26.678787471129016,
+    "top2_share": 39.1301664106161,
     "n_partners": 125,
-    "effective_partners": 8.8149
+    "effective_partners": 8.814889175297202
    },
    "imports": {
-    "hhi": 0.247,
+    "hhi": 0.24697188111830493,
     "top1_iso3": "CHN",
     "top1_name": "China",
-    "top1_share": 48.2605,
-    "top2_share": 54.5659,
+    "top1_share": 48.26053152360079,
+    "top2_share": 54.565872163934934,
     "n_partners": 113,
-    "effective_partners": 4.049
+    "effective_partners": 4.049043945699139
    },
    "exports_compare": {
-    "hhi": 0.0849,
+    "hhi": 0.08493000745706011,
     "top1_iso3": "ZAF",
     "top1_name": "South Africa",
-    "top1_share": 16.9279,
-    "top2_share": 32.627,
+    "top1_share": 16.927911020840533,
+    "top2_share": 32.626977497947465,
     "n_partners": 167,
-    "effective_partners": 11.7744
+    "effective_partners": 11.77440141525469
    },
    "exports_prev_year": {
-    "hhi": 0.1124,
+    "hhi": 0.11239566293095336,
     "top1_iso3": "CHE",
     "top1_name": "Switzerland",
-    "top1_share": 23.6258,
-    "top2_share": 41.5478,
+    "top1_share": 23.625757885763544,
+    "top2_share": 41.547768021134814,
     "n_partners": 177,
-    "effective_partners": 8.8971
+    "effective_partners": 8.897140458296132
    },
    "rank_exports": {
     "global": 95,
@@ -683,40 +683,40 @@
   },
   "MLI": {
    "exports": {
-    "hhi": 0.1549,
+    "hhi": 0.15488273468192285,
     "top1_iso3": "UGA",
     "top1_name": "Uganda",
-    "top1_share": 28.5571,
-    "top2_share": 45.7332,
+    "top1_share": 28.557104950478614,
+    "top2_share": 45.73322154441345,
     "n_partners": 107,
-    "effective_partners": 6.4565
+    "effective_partners": 6.456497569297601
    },
    "imports": {
-    "hhi": 0.1536,
+    "hhi": 0.153577994934329,
     "top1_iso3": "CIV",
     "top1_name": "Cote d'Ivoire",
-    "top1_share": 27.1897,
-    "top2_share": 48.5377,
+    "top1_share": 27.189683143507455,
+    "top2_share": 48.53768052019846,
     "n_partners": 88,
-    "effective_partners": 6.5113
+    "effective_partners": 6.511349496570826
    },
    "exports_compare": {
-    "hhi": 0.5294,
+    "hhi": 0.5293625555089009,
     "top1_iso3": "ARE",
     "top1_name": "United Arab Emirates",
-    "top1_share": 71.9447,
-    "top2_share": 80.3857,
+    "top1_share": 71.9447207694084,
+    "top2_share": 80.38568981925087,
     "n_partners": 132,
-    "effective_partners": 1.8891
+    "effective_partners": 1.889064478764754
    },
    "exports_prev_year": {
-    "hhi": 0.3052,
+    "hhi": 0.3052141316159203,
     "top1_iso3": "ARE",
     "top1_name": "United Arab Emirates",
-    "top1_share": 49.6304,
-    "top2_share": 70.2766,
+    "top1_share": 49.63040062698818,
+    "top2_share": 70.27659817723526,
     "n_partners": 146,
-    "effective_partners": 3.2764
+    "effective_partners": 3.2763882678223895
    },
    "rank_exports": {
     "global": 131,
@@ -751,11 +751,11 @@
   }
  },
  "sen_export_hhi_max_year": 2022,
- "sen_export_hhi_max": 0.1054,
+ "sen_export_hhi_max": 0.1053832325157658,
  "sen_export_hhi_min_year": 2015,
- "sen_export_hhi_min": 0.0547,
- "median_export_hhi_ranked": 0.1266,
- "median_import_hhi_ranked": 0.1285,
- "median_export_hhi_ssa": 0.1476,
- "hhi_consistency_gap": 0.0
+ "sen_export_hhi_min": 0.05467555092757385,
+ "median_export_hhi_ranked": 0.12658908170319855,
+ "median_import_hhi_ranked": 0.12848916278885186,
+ "median_export_hhi_ssa": 0.14760525666388674,
+ "hhi_consistency_gap": 1.3877787807814457e-17
 }

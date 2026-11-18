@@ -1,22 +1,23 @@
-# Queue status (2026-11-09 12:48)
+# Queue status (2026-11-18 17:21)
 
-Done: 15 of 37
+Done: 15 of 38
 
 ## Ready to run
 - T3.4: Text for sections 3 to 6 and gravity
+- T4.1a: Wire the site framework and the finished pages (sections 1, 2, 7, 9)
+- T4.3: Methods and Prompt Log pages
 
 ## Waiting for a date
 - T6.0: Class links refresh (not before 2026-11-24)
 
 ## Waiting on other tasks
 - T3.5: Home page (needs T3.1, T3.2, T3.3, T3.4)
-- T4.1: Wire charts, text and From-class boxes (needs T3.5)
-- T4.2: Peer switcher and year slider (needs T4.1)
-- T4.3: Methods and Prompt Log pages (needs T4.1)
-- T4.4: Deploy to Vercel (needs T4.2, T4.3)
-- T5.1: Number verifier (needs T4.2, T4.3)
-- T5.2: Claim checker (needs T4.2, T4.3)
-- T5.3: Ramondo grader (needs T4.2, T4.3)
+- T4.1: Wire the remaining pages (sections 3 to 6, gravity, home) (needs T3.5, T4.1a)
+- T4.2: Peer switcher and year slider (needs T4.1a)
+- T4.4: Deploy to Vercel (needs T4.1, T4.2, T4.3)
+- T5.1: Number verifier (needs T4.1, T4.2, T4.3)
+- T5.2: Claim checker (needs T4.1, T4.2, T4.3)
+- T5.3: Ramondo grader (needs T4.1, T4.2, T4.3)
 - T5.4: Fix loop (needs T5.1, T5.2, T5.3)
 - G3-REVIEW: Gate 3 review sheet for Cayden (does not block) (needs T5.4)
 - P2-BUILD: Build Packet 2 for the group (needs T5.4)

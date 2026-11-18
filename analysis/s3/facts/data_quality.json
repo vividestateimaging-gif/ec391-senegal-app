@@ -25,13 +25,13 @@
   "2024": 8.2
  },
  "latest_baci_year": 2024,
- "baci_imports_latest_bn": 14.1657,
+ "baci_imports_latest_bn": 14.16566948,
  "wto_imports_latest_bn": 11.389,
- "baci_exports_latest_bn": 6.8276,
+ "baci_exports_latest_bn": 6.827640943,
  "wto_exports_latest_bn": 6.31,
  "comtrade_latest_year": 2025,
- "comtrade_exports_latest_bn": 9.974,
- "comtrade_imports_latest_bn": 11.985,
+ "comtrade_exports_latest_bn": 9.97399283167,
+ "comtrade_imports_latest_bn": 11.985033885507,
  "wto_exports_comtrade_year_bn": 10.243,
  "wto_imports_comtrade_year_bn": 11.947,
  "peers_median_gaps": {

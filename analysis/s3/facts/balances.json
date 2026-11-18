@@ -2,92 +2,92 @@
  "first_year": 2003,
  "latest_year": 2023,
  "goods": {
-  "exports_latest_bn": 5.5204,
-  "imports_latest_bn": 10.841,
-  "balance_latest_bn": -5.3206,
-  "balance_latest_gdp": -17.3329,
-  "balance_first_bn": -0.8076,
-  "balance_first_gdp": -9.2098,
+  "exports_latest_bn": 5.52041470403749,
+  "imports_latest_bn": 10.8409832092473,
+  "balance_latest_bn": -5.32056850520984,
+  "balance_latest_gdp": -17.332913350270097,
+  "balance_first_bn": -0.807580566530564,
+  "balance_first_gdp": -9.209786862447693,
   "balance_widest_year": 2023,
-  "balance_widest_bn": -5.3206,
-  "balance_widest_gdp": -17.3329,
+  "balance_widest_bn": -5.32056850520984,
+  "balance_widest_gdp": -17.332913350270097,
   "years_in_deficit": 21,
   "years": 21,
-  "exports_growth_x": 4.3932,
-  "imports_growth_x": 5.252,
+  "exports_growth_x": 4.393196278403525,
+  "imports_growth_x": 5.251998749685316,
   "peers_balance_gdp_latest": {
    "SEN": {
     "year": 2023,
-    "value": -17.3329
+    "value": -17.332913350270097
    },
    "CIV": {
     "year": 2024,
-    "value": 6.2623
+    "value": 6.26226857187887
    },
    "GHA": {
     "year": 2025,
-    "value": 12.0794
+    "value": 12.079408625096514
    },
    "MLI": {
     "year": 2024,
-    "value": -0.0448
+    "value": -0.044784553312551365
    }
   }
  },
  "services": {
-  "exports_latest_bn": 1.4804,
-  "imports_latest_bn": 4.0752,
-  "balance_latest_bn": -2.5948,
-  "balance_latest_gdp": -8.4531,
-  "balance_first_bn": -0.0251,
+  "exports_latest_bn": 1.4804271854181499,
+  "imports_latest_bn": 4.0752295634539095,
+  "balance_latest_bn": -2.59480237803576,
+  "balance_latest_gdp": -8.453135174470384,
+  "balance_first_bn": -0.025132030842409014,
   "years_in_surplus": 0,
   "years": 21,
   "last_surplus_year": null,
-  "mean_balance_gdp": -2.1654,
+  "mean_balance_gdp": -2.165400497741911,
   "peers_balance_gdp_latest": {
    "SEN": {
     "year": 2023,
-    "value": -8.4531
+    "value": -8.453135174470384
    },
    "CIV": {
     "year": 2024,
-    "value": -6.2202
+    "value": -6.220169519636808
    },
    "GHA": {
     "year": 2025,
-    "value": -4.0095
+    "value": -4.009523566107666
    },
    "MLI": {
     "year": 2024,
-    "value": -4.7888
+    "value": -4.788773398889683
    }
   }
  },
  "services_share": {
-  "sen_exports_latest": 21.1464,
-  "sen_exports_first": 31.1294,
+  "sen_exports_latest": 21.146416513818206,
+  "sen_exports_first": 31.129380449664307,
   "sen_exports_peak_year": 2007,
-  "sen_exports_peak": 41.4902,
-  "sen_imports_latest": 27.3208,
+  "sen_exports_peak": 41.49024220247428,
+  "sen_imports_latest": 27.320806062194013,
   "peers_exports_latest": {
    "SEN": {
     "year": 2023,
-    "value": 21.1464
+    "value": 21.146416513818206
    },
    "CIV": {
     "year": 2024,
-    "value": 5.5204
+    "value": 5.5203590208883515
    },
    "GHA": {
     "year": 2025,
-    "value": 24.3534
+    "value": 24.3534492789162
    },
    "MLI": {
     "year": 2024,
-    "value": 8.6146
+    "value": 8.61456197228788
    }
   }
  },
- "goods_and_services_balance_latest_bn": -7.9154,
- "consistency_max_rel_gap": 0.0001
+ "goods_and_services_balance_latest_bn": -7.9153708832456,
+ "consistency_max_rel_gap": 5.787272062598514e-05
 }

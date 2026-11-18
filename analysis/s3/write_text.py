@@ -1,8 +1,11 @@
-"""Render analysis/s3/takeaways.md and content/s3.md from the computed facts.
+"""Render analysis/s3/takeaways.md and a reference page draft analysis/s3/page_draft.md from the computed facts.
 
 No number is typed here. Every figure comes from analysis/s3/facts/*.json, which the
 analysis scripts write from data/clean/. Plain English, short sentences, no em dashes,
 no semicolons (checked at the end).
+The site page, content/s3.md, is hand-edited Markdown since T3.4 (Wave 3). This script no longer
+writes to content/, so a re-run cannot undo page edits. page_draft.md is kept only as a reference
+that shows the facts in sentence form.
 Run: .venv/bin/python analysis/s3/write_text.py  (after the analysis scripts)
 """
 from __future__ import annotations
@@ -324,7 +327,8 @@ def content(F: dict) -> str:
     T += [
         "# 3. Openness and trade patterns",
         "",
-        "Draft written before Gate 2 by the section-analyst (T2.3). Every number is computed by `analysis/s3/` from `data/clean/`. "
+        "Reference draft rendered by `analysis/s3/write_text.py` from the computed facts. Not shown on the site: the page is "
+        "`content/s3.md`, hand-edited. Every number is computed by `analysis/s3/` from `data/clean/`. "
         "Chart ids in parentheses point to the figure that shows each claim.",
         "",
         "This section asks how open Senegal is, whether it runs trade deficits in goods and in services, what it sells and buys, "
@@ -558,16 +562,16 @@ def check_style(text: str, path: pathlib.Path) -> None:
 
 def main(facts: dict | None = None) -> None:
     F = facts if facts is not None else load_facts()
-    # facts passed in memory may have int year keys, normalise through JSON
-    F = json.loads(json.dumps(c._clean(F)))
+    # facts passed in memory may have int year keys, normalise through JSON at full precision
+    # (nd=None), so text rounds each number once, in fmt(), from the unrounded value
+    F = json.loads(json.dumps(c._clean(F, nd=None)))
     tk = takeaways(F)
     ct = content(F)
     tk_path = c.OUT / "takeaways.md"
-    ct_path = c.ROOT / "content" / "s3.md"
+    ct_path = c.OUT / "page_draft.md"  # reference only, never content/s3.md (T3.4)
     check_style(tk, tk_path)
     check_style(ct, ct_path)
     tk_path.write_text(tk, encoding="utf-8")
-    ct_path.parent.mkdir(exist_ok=True)
     ct_path.write_text(ct, encoding="utf-8")
     print("wrote", tk_path, "and", ct_path)
 

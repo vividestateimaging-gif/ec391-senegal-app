@@ -1,5 +1,6 @@
 """Rebuild every section 4 output from clean data, in order:
-rca.py (RCA charts) -> endowments.py (endowment charts) -> write_text.py (takeaways and page text).
+rca.py (RCA charts) -> endowments.py (endowment charts) -> write_text.py (takeaways and a reference
+page draft in analysis/s4/page_draft.md). The site page content/s4.md is hand-edited and not touched.
 
 Run: .venv/bin/python analysis/s4/run_all.py
 """

@@ -1,0 +1,635 @@
+{
+  "project": "EC391 Senegal Country App",
+  "created": "2026-11-08",
+  "max_parallel_agents": 3,
+  "max_attempts": 2,
+  "tasks": [
+    {
+      "id": "T2.5",
+      "title": "Comparative advantage and Heckscher-Ohlin",
+      "wave": "2A",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "fable",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.5",
+      "done_when": "Rows 4.1-4.4 answered in analysis/s4/takeaways.md, charts/s4-* pass the validator",
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Nov 8, 20:02 (attempt 2, resumed from reviews/wave2/T2.5.md per inbox/processed/resume-batch-a.md, round 1 work in fbb0707). Verification pass: rows 4.1-4.4 answered, 4.5 no data. One wording fix in write_text.py (row 4.1 now names its rank year), new read-only checker verify_outputs.py, charts byte-identical. Validator 46/46. 5 AI-CHECK candidates in reviews/ai-checks/T2.5.md."
+    },
+    {
+      "id": "T2.4",
+      "title": "Gravity regression",
+      "wave": "2A",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "fable",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.4",
+      "done_when": "Row 3.7 answered, every coefficient has a plain-English line, charts/gravity-* pass",
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Nov 8, 20:02 (attempt 2, resumed from reviews/wave2/T2.4.md per inbox/processed/resume-batch-a.md, round 1 work in fbb0707). Row 3.7 and X1 answered, every coefficient has a plain-English line. Takeaways checked number by number against the final results, 3 small wording slips fixed. gravity.py now records the largest dropped partners. Charts byte-identical. Found that T1.2's 17 partners without coordinates wrongly included HKG, ISR and MAC (true gap 14 partners, 0.15% of trade), which G1.8's wording repeats. Flagged for Gate 2. Validator 46/46. 7 AI-CHECK candidates."
+    },
+    {
+      "id": "T2.3",
+      "title": "Openness and trade patterns",
+      "wave": "2A",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "fable",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.3",
+      "done_when": "Rows 3.1-3.6 answered, charts/s3-* pass",
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Nov 8, 20:02 (attempt 2, resumed from reviews/wave2/T2.3.md per inbox/processed/resume-batch-a.md, round 1 work in fbb0707). Rows 3.1-3.6 answered with ranks. Round 1's text was stale, so run_all.py was re-run end to end. 7 gaps fixed (unverified or false claims now computed, Mali 2003 cotton caveat, ECOWAS exit date sourced to BCEAO with a G1.9 pending note). 4 s3 charts changed. Validator 46/46. 11 AI-CHECK candidates."
+    },
+    {
+      "id": "T2.6",
+      "title": "Global value chains",
+      "wave": "2B",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "fable",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.6",
+      "done_when": "Rows 5.1-5.4 answered, charts/s5-* pass",
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Nov 9, 00:46 (attempt 2, resumed from reviews/wave2/T2.6.md, round 2 work in checkpoint 4de9c63). Rows 5.1-5.4 answered with ranks of 80 and of 8. The cut-off run had stopped before write_text.py, not on a failed check. New independent recompute check_numbers.py (36 of 36 pass). Fixed typed words in computed sentences ('participation is similar', 'both export mostly raw gold'). 6 s5 charts changed text only, 10 byte-identical. Two runs identical. Validator 94/94. 3 AI-CHECK candidates in reviews/ai-checks/T2.6.md."
+    },
+    {
+      "id": "T2.2",
+      "title": "Macro, business climate, governance",
+      "wave": "2B",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "opus",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.2",
+      "done_when": "Rows 2.1-2.7 answered, charts/s2-* pass",
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Nov 9, 00:46 (attempt 2, resumed from reviews/wave2/T2.2.md, round 2 work in checkpoint 4de9c63). Rows 2.1-2.7 answered with global and SSA ranks. Round 2's WGI and CPI charts checked, unchanged. Added B-READY pillars and topics, DB2020 (123 of 190, 16 of 48, discontinuation note), LPI 2018 (141 of 160, 28 of 39), the index rank summary s2-index-ranks, write_text.py and run_all.py. 21 s2 charts, two runs identical. Poverty charts keep pending_clearance G1.6. Validator 94/94. 3 AI-CHECK candidates in reviews/ai-checks/T2.2.md."
+    },
+    {
+      "id": "T2.1",
+      "title": "Country profile",
+      "wave": "2B",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "opus",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.1",
+      "done_when": "Rows 1.1-1.3 answered, charts/s1-* pass",
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Nov 9, 00:46 (attempt 2, resumed from reviews/wave2/T2.1.md, round 2 work in checkpoint 4de9c63). Rows 1.1-1.3 answered with ranks. Fixed 3 gaps in round 2's human.py (scorecard footnote misstated its own N, an unchecked HDI claim, a typed enrollment footnote). Added the facts table s1-facts-table (17 brief claims, World Bank, WTO and BCEAO only, phrases checked against quotes), write_text.py and run_all.py. 11 s1 charts, two runs identical. Validator 94/94. 4 AI-CHECK candidates in reviews/ai-checks/T2.1.md. G1.10 reading flagged for Gate 2."
+    },
+    {
+      "id": "T2.7",
+      "title": "FDI",
+      "wave": "2C",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "opus",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.7",
+      "done_when": "Rows 6.1-6.7 answered (limits stated), charts/s6-* pass",
+      "status": "done",
+      "attempts": 1,
+      "notes": "Done Nov 9, 02:14 (attempt 1). Rows 6.1-6.7 answered (6.3 and 6.6 partly, limits stated) with global and SSA ranks, 1 = highest relative to GDP. Ranks leave out economies under 1 million people and 24 financial centres named in UNCTAD WIR 2019 and 2026 (checked by script against the PDF pages, UK kept in), with all-economy ranks shown alongside. Every % of GDP uses WDI GDP (G1.3). 2025 is a labeled preliminary series with a preliminary_x field (the app can't draw it lighter yet, see T4.1). 17 s6 charts, check_numbers.py 0 failures, two runs identical. Validator 128/128. Orchestrator recompute matched (15.60% in 2023, 10.32% in 2024, 20 of 192 and 4 of 45 for all economies in 2024). 5 AI-CHECK candidates in reviews/ai-checks/T2.7.md. Gate 2: the rank rule and the motive classification."
+    },
+    {
+      "id": "T2.8",
+      "title": "Trade policy",
+      "wave": "2C",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "opus",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.8",
+      "done_when": "Rows 7.1-7.7 answered, charts/s7-* pass",
+      "status": "done",
+      "attempts": 1,
+      "notes": "Done Nov 9, 02:14 (attempt 1). Rows 7.1-7.7 answered. Tariff rank uses 1 = lowest, ties share the best rank, and N counts the EU once. BITs computed from data/clean/policy_bits.csv (cites MANIFEST line 585, not the stale T1.5 row 424). 17 s7 charts, check_numbers.py 51 of 51, two runs identical. Validator 128/128. Orchestrator recompute matched (29 BITs, 21 in force, 28 partners, 15 TIPs, tariff 95 of 132 and 10 of 36). 11 facts carry pending_clearance G1.9. When Ramondo answers G1.9, set G19_STATUS in analysis/s7/common.py to 'cleared' or 'rejected' and re-run analysis/s7/run_all.py (both settings tested). 5 AI-CHECK candidates in reviews/ai-checks/T2.8.md."
+    },
+    {
+      "id": "D-ANSD",
+      "title": "Download ANSD monthly foreign trade bulletins (BMSCE) 2023-2026",
+      "wave": "2C",
+      "kind": "agent",
+      "agent": "data-puller",
+      "model": "opus",
+      "depends_on": [],
+      "not_before": null,
+      "workflow_ref": "queue/queue.json notes (follow-up pull)",
+      "done_when": "data/raw/ansd/ holds the BMSCE PDFs from Jan 2023 to the latest month, data/clean/ansd_bmsce_monthly.csv has monthly total exports, imports and hydrocarbon (crude oil, gas) exports in FCFA, manifest part written. If ansd.sn can't be reached from the Mac, mark needs_human with the list of bulletin pages",
+      "status": "done",
+      "attempts": 1,
+      "notes": "Done Nov 9, 02:14 (attempt 1). All 45 BMSCE bulletins Jan 2023 to Sep 2026 saved in data/raw/ansd/ with no month missing and no sign-in (6 over 5 MB are git-ignored, SHA-256 in the manifest). data/clean/ansd_bmsce_monthly.csv: 806 rows, Jan 2022 to Sep 2026, total exports and imports plus crude, LNG and other petroleum exports and crude imports, in FCFA and tonnes, with bulletin, page and table per value. Also ansd_bmsce_vintages.csv and ansd_bmsce_annual_crosscheck.csv. 57 manifest rows in data/manifest/D-ANSD.csv and data/MANIFEST.csv. Annual sums match BCEAO 2023 exactly and Comtrade 2025 crude within 0.2%. Three hand checks match the PDFs, and the orchestrator re-read Sep 2024 crude from the raw PDF. Gate 2: two published versions of three late-2025 totals (version_note column). 4 AI-CHECK candidates in reviews/ai-checks/D-ANSD.md."
+    },
+    {
+      "id": "T2.9",
+      "title": "Case study (Option A)",
+      "wave": "2C",
+      "kind": "agent",
+      "agent": "case-study-lead",
+      "model": "fable",
+      "depends_on": [
+        "D-ANSD"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.9",
+      "done_when": "Rows 9.1-9.2 answered with limits, charts/s9-* pass",
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Nov 9, 05:56 (attempt 2, resumed from reviews/wave2/T2.9.md after attempt 1 was cut off by the session limit at 02:25 with only a plan written). Rows 9.1, 9.2 and X2 answered in analysis/s9/takeaways.md with 10 stated limits and global and SSA ranks, direction stated (debt 127.7% of GDP in 2025, 181 of 190 and 45 of 46, 1 = lowest). Verdict: no Dutch disease visible after 19 months, the live risk is fiscal. 14 s9 charts, validator 142/142, check_numbers.py all pass, two runs byte-identical (the agent's verify_rerun.py and an orchestrator rerun). New clean file s9_case_timeline.csv (20 dated facts, each quote checked against its saved raw file), one manifest row (CRLF kept, idempotent on rerun). Orchestrator recompute matched: debt and current account ranks, REER +8.2% and NEER +13.3% (2022-2025), euro area inflation gap -1.45 and -1.01 points (2024, 2025), non-oil growth 3.0% and 2.2% vs 6.2% (2015-2019 mean), Comtrade 2025 crude and gas 28.5% of 9.97 bn USD, ANSD crude tonnes Jan-Sep 2026 +13.1% on Jan-Sep 2025. Extra chart fields for T4.1 (events, preliminary_x, series forecast and dash, rank.global null). 4 agent AI-CHECK candidates plus 2 from the orchestrator in reviews/ai-checks/T2.9.md. Four wording items passed to T2.10."
+    },
+    {
+      "id": "T2.10",
+      "title": "Merge Wave 2 and write wave2-report",
+      "wave": "2",
+      "kind": "main",
+      "agent": "main",
+      "model": "opus",
+      "depends_on": [
+        "T2.1",
+        "T2.2",
+        "T2.3",
+        "T2.4",
+        "T2.5",
+        "T2.6",
+        "T2.7",
+        "T2.8",
+        "T2.9"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, T2.10",
+      "done_when": "Validator passes, RUBRIC-CHECKLIST statuses updated, reviews/wave2-report.md written",
+      "status": "done",
+      "attempts": 1,
+      "notes": "Done Mon Nov 9, 06:48 (attempt 1, orchestrator main session). Validator 142/142. RUBRIC-CHECKLIST.md: 47 of 55 rows draft with chart ids, 8 todo with the reason (4.5 no data, G4, G6, X3 to X7). reviews/wave2-report.md written, listing all 82 candidate AI-CHECKS (57 Wave 2, 25 Wave 1). Merge items: (1) MANIFEST line 424 marked SUPERSEDED and kept as history (also data/manifest/T1.5.csv, CRLF kept), because analysis/s7 checks the real row and its limits line names the stale one. (2) s6 and s7 FDI by source agree on every shared economy, s7's 51% recomputes to 51.5% of 12,074 million, no change. (3) s4-fuel-share now 'made from imported crude'. (4) 'not re-exports of Sangomar' dropped from the s9-export-mix note and from a second copy in the s9-monthly-tonnes takeaway. (5) s9-export-mix note defines crude and gas as HS 2709 plus 2711 and gives crude alone, 13.5% (2024) and 26.4% (2025), identical to s3. The HS 2711 series was mislabeled 'Natural gas': 2019-2024 it is at least 98.7% butane (HS 271113), now 'Petroleum gas (HS 2711)' with a guard in oil_arrival.py. (6) Not reworded as queued: IMF CR 19/28 PDF p.8 para 8 does name GTA in 2016, so disc_2016 now quotes p.8 (checked by script) and says 'Grand Tortue Ahmeyim (GTA)'. Gate 2 to confirm. Also s9-growth-split now credits 6.1% (2024) to the World Bank's Macro Poverty Outlook, since WDI in s2 shows 6.5%. 5 charts changed (text and one series name), no takeaways changed, one row of s9_case_timeline.csv changed. s9 check_numbers all pass, s9 two runs identical (18 files), s4 two runs identical (16), s4 verify_outputs pass. Cross-section check of 8 shared quantities in the report. 4 AI-CHECK candidates in reviews/ai-checks/T2.10.md."
+    },
+    {
+      "id": "G2-REVIEW",
+      "title": "Gate 2 review sheet for Cayden (does not block)",
+      "wave": "2",
+      "kind": "main",
+      "agent": "main",
+      "model": "opus",
+      "depends_on": [
+        "T2.10"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md GATE 2",
+      "done_when": "reviews/gate2-review.md lists every takeaway and AI-CHECKS candidate with space for Cayden's notes; queue/NEEDS-YOU.md tells him to read it",
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Mon Nov 9, 12:47 (attempt 2, the orchestrator resumed its own task after the 07:17 cut-off). reviews/gate2-review.md rebuilt by scripts/build_gate2_review.py: 18 decisions with 'Your call' (new D17 holds the page writers' four small items, D9 and D10 now point to the page wording and its ready alternatives), 45 takeaway rows with 'Your note' (every draft rubric row from 1.1 to 9.2 plus X1 and X2), and 94 AI-CHECK candidates with 'Keep' and 'Our take' (82 from Waves 1 and 2, 2 from the orchestrator, 10 from Wave 3). Counts checked against the files. Status notes added for T3.1-1, T3.1-2, T3.1-5, T3.2-1 and T3.3-1. The list of files with 'not an error' notes is now computed. queue/NEEDS-YOU.md tells Cayden to read the sheet and how to hand it back."
+    },
+    {
+      "id": "T3.1",
+      "title": "Profile and governance pages",
+      "wave": "3",
+      "kind": "agent",
+      "agent": "research-writer",
+      "model": "opus",
+      "depends_on": [
+        "T2.10"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 3 T3.1",
+      "done_when": "content/s1.md and content/s2.md written, every claim cited",
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Mon Nov 9, 12:40 (attempt 2, resumed from reviews/wave3/T3.1.md after attempt 1 was cut off at 07:17 with both pages written). content/s1.md (11 s1 charts) and content/s2.md (21 s2 charts), each chart placed once, rows 1.1-1.3 and 2.1-2.7 answered first, with global and SSA ranks 'of N'. check_content.py: 0 errors, 0 warnings on both. check_cited_numbers.py: 277 and 485 numbers, every one in a chart its sentence cites. Resume fixes: s1 phase 5 cited 99.7% and 12.3% to s9-debt (found by the orchestrator's new check, now s1-timeline-events), the CPI country count now 'ranged from 168 to 182', and the Dakar to Bamako corridor no longer implies a working railway. G1.10 strict on the page, with the looser wording ready in the progress file, as for the top-quarter rule and G1.6. 5 AI-CHECK candidates (two corrected on this pass). Gate 2: D9, D10, D17 (a) and (b)."
+    },
+    {
+      "id": "T3.2",
+      "title": "Trade policy page",
+      "wave": "3",
+      "kind": "agent",
+      "agent": "research-writer",
+      "model": "opus",
+      "depends_on": [
+        "T2.10"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 3 T3.2",
+      "done_when": "content/s7.md written, every claim cited",
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Mon Nov 9, 12:45 (attempt 2, resumed from reviews/wave3/T3.2.md after attempt 1 was cut off at 07:17 with an unchecked draft). content/s7.md answers rows 7.1-7.7 with all 17 s7 charts placed once. check_content.py: 0 errors, 0 warnings. check_cited_numbers.py: 338 numbers, the only 3 misses are WTO paragraph numbers inside link labels (known false positives). The resume pass rewrote wording that said more than the sources (AfCFTA trade without its 15-country scope, the 2025 investor-state case tied to oil and gas, 'no new treaty' for 'no new BIT', five smaller slips) and cited the zone-history list to s7-sez-regime. 10 of the 11 G1.9 facts carry '(pending clearance)'. Guinea-Bissau's suspension is left off the text because SOURCES.md says to leave suspensions out. The switch table is in reviews/wave3/T3.2.md. 4 AI-CHECK candidates. Gate 2: D17 (c) and (d)."
+    },
+    {
+      "id": "T3.3",
+      "title": "Case study page",
+      "wave": "3",
+      "kind": "agent",
+      "agent": "case-study-lead",
+      "model": "fable",
+      "depends_on": [
+        "T2.10"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 3 T3.3",
+      "done_when": "content/s9.md written, every claim cited",
+      "status": "done",
+      "attempts": 2,
+      "notes": "Done Mon Nov 9, 12:41 (attempt 2: attempt 1 finished at 07:15 but was never checked, so this pass verified it, and all 17 baseline hashes matched). New on this pass: section 9 credited 111.0% to 'the 2025 audit' while section 1 credits 99.7% to the Court of Auditors (T3.1's candidate 5). IMF PR 25/282 says an outside audit firm's reconciliation, after the Court of Auditors' February 2025 report, led to 111.0%, so external_fiscal.py, write_text.py and content/s9.md now give two steps. external_fiscal.py no longer types 74.4% (read from s9_case_timeline.csv through new common.py helpers). check_numbers.py 47 of 47 (3 new wording checks). Only s9-debt.json and takeaways.md changed, wording only. Orchestrator rebuild byte-identical. content/s9.md: 0 errors, 0 warnings, 479 numbers all in cited charts. Its line 3 process note is queued for removal at T4.1."
+    },
+    {
+      "id": "T3.4",
+      "title": "Text for sections 3 to 6 and gravity",
+      "wave": "3",
+      "kind": "agent",
+      "agent": "section-analyst",
+      "model": "fable",
+      "depends_on": [
+        "T2.10"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 3 T3.4",
+      "done_when": "content/s3.md to s6.md and content/gravity.md written",
+      "status": "running",
+      "attempts": 1,
+      "notes": "From T2.10: content/s3.md and content/s4.md already exist as drafts written by analysis/s3/write_text.py and analysis/s4/write_text.py, and re-running those scripts (or their run_all.py) overwrites them. Either make those scripts the source of the page text or stop them writing to content/, so a later re-run can't undo the page. s5, s6 and gravity have no content file yet. Gate 2 items that touch these pages, open until Cayden answers: OLS or PPML as the gravity headline, the HS 67 wigs in the s4 top five, the FDI rank rule and motive grouping (s6), Mali's BACI caveat (s3). From round 4: check every page with python3 scripts/check_content.py s3 s4 s5 s6 gravity (no errors allowed, read every warning). From its 12:24 restart: also run python3 scripts/check_cited_numbers.py s3 s4 s5 s6 gravity, which checks each number against the charts its own sentence cites (WTO-style paragraph numbers inside link labels are known false positives). It found a wrong citation on the section 1 page and an uncited list on the section 7 page this round. On the current drafts it flags content/s4.md line 39: 'Non-fuel exports were 4,866 million US$ in 2023' cites s4-rca-fuels-effect, but no chart file or takeaway holds 4,866, so a reader can't find it in the cited chart. Put the number in that chart or cite where it is. The drafts also show internal ids (T2.3, G1.9, T1.5, G1.5, T1.2), so say them in plain words on the page, as T3.1 to T3.3 were asked to. scripts/find_internal_ids.py lists the 25 s3, s4, s5 and gravity charts whose notes show ids (Gate 2 decision D11 in reviews/gate2-review.md). From round 4's 12:24 restart (candidate T3.3-1 in reviews/ai-checks/T3.3.md): the 2024 crude share prints as 13.4% in s3-top-exports and content/s3.md section 3.3, but 13.5% in s3-fuel-export-share, because one script rounds a value already cut to two decimals (13.45) and the other rounds the full value (13.454). Section 9 says 13.5%. Round from the full value in both charts, re-run analysis/s3/run_all.py, and make the page say 13.5%."
+    },
+    {
+      "id": "T3.5",
+      "title": "Home page",
+      "wave": "3",
+      "kind": "agent",
+      "agent": "research-writer",
+      "model": "opus",
+      "depends_on": [
+        "T3.1",
+        "T3.2",
+        "T3.3",
+        "T3.4"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 3 T3.5",
+      "done_when": "content/home.md written with 5 headline findings",
+      "status": "todo",
+      "attempts": 0,
+      "notes": "From round 4's 12:24 restart (T3.1 to T3.3): when the home page lifts a headline from a section page, keep its scope and its source. Three traps found this round: (1) 'Only Ghana and Nigeria trade under the AfCFTA so far' is true only of the 15 West African countries in s7-bloc-members (candidate T3.2-1). (2) End-2023 debt is 99.7% of GDP in the Court of Auditors' report (s1-timeline-events) and 111.0% after an outside audit firm's reconciliation (s9-debt). They are two separate steps, so never call 111.0% 'the audit' (candidate T3.1-5). (3) No approved source names the investor or the sector of the 2025 investor-state case. Check the page with python3 scripts/check_content.py home and python3 scripts/check_cited_numbers.py home."
+    },
+    {
+      "id": "T4.1",
+      "title": "Wire charts, text and From-class boxes",
+      "wave": "4",
+      "kind": "agent",
+      "agent": "app-builder",
+      "model": "opus",
+      "depends_on": [
+        "T3.5"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 4 T4.1",
+      "done_when": "npm run build passes, every page renders",
+      "status": "todo",
+      "attempts": 0,
+      "notes": "G1.4: five s6 charts (s6-inflows-gdp, s6-inflows-usd, s6-inward-stock-gdp, s6-outflows-gdp, s6-outward-stock-gdp) mark preliminary points with a preliminary_x field. Draw those points in a lighter style. The app ignores per-series styles today. Section 9 adds more fields the app ignores today: events (first oil, first GTA well, first LNG month) on 9 charts, preliminary_x on 4 (World Bank estimates and forecasts), series[].forecast and series[].dash, rank.global null with rank.global_n 0 on s9-rer-under-peg (SSA rank only), and string x values on s9-export-mix ('2025 (Senegal's report)') and s9-monthly-* ('YYYY-MM'). Chart ids are listed under 'Fields added to the chart files' in analysis/s9/takeaways.md. s1-income-timeline also carries events. From round 4: config/class_links.json line 103 (the gravity entry) says 'We test French-speaking partners', but the regression has no language dummy until CEPII is cleared (G1.8, AI-CHECK candidate T2.4-5). The From-class box on the section 3 page would show it. Fix that line before wiring the box (a one-line edit to the class-linker's file, noted in the run log), for example 'We test former colonizer France, ECOWAS and WAEMU, which shares the CFA franc, with French-speaking partners to follow once the CEPII dataset is cleared'. From round 4's 12:24 restart: content/s9.md line 3 is a process note ('Draft written before Gate 2 by the case-study-lead ...') that names a gate, an agent and folders readers can't use, and content/s3.md line 3 has one too unless T3.4 rewrites it. Before wiring the pages, drop those lines or keep only the reader-facing part ('the chart id in parentheses after a claim points to the figure that shows it'), and note the edit in the run log. How the numbers are built belongs on the Methods page (T4.3)."
+    },
+    {
+      "id": "T4.2",
+      "title": "Peer switcher and year slider",
+      "wave": "4",
+      "kind": "agent",
+      "agent": "app-builder",
+      "model": "opus",
+      "depends_on": [
+        "T4.1"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 4 T4.2",
+      "done_when": "Controls work on the right charts, render test passes",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T4.3",
+      "title": "Methods and Prompt Log pages",
+      "wave": "4",
+      "kind": "agent",
+      "agent": "app-builder",
+      "model": "opus",
+      "depends_on": [
+        "T4.1"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 4 T4.3",
+      "done_when": "Both pages render with real content",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T4.4",
+      "title": "Deploy to Vercel",
+      "wave": "4",
+      "kind": "main",
+      "agent": "app-builder",
+      "model": "opus",
+      "depends_on": [
+        "T4.2",
+        "T4.3"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 4 T4.4",
+      "done_when": "Live URL in README.md",
+      "status": "todo",
+      "attempts": 0,
+      "notes": "If the Vercel CLI is not logged in, mark needs_human and let Wave 5 check the local build (npm run build + npm run preview)"
+    },
+    {
+      "id": "T5.1",
+      "title": "Number verifier",
+      "wave": "5",
+      "kind": "agent",
+      "agent": "number-verifier",
+      "model": "opus",
+      "depends_on": [
+        "T4.2",
+        "T4.3"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.1",
+      "done_when": "reviews/verify-report.md written",
+      "status": "todo",
+      "attempts": 0,
+      "notes": "Start in a fresh context. Use the live URL if README.md has one, else the local build"
+    },
+    {
+      "id": "T5.2",
+      "title": "Claim checker",
+      "wave": "5",
+      "kind": "agent",
+      "agent": "claim-checker",
+      "model": "fable",
+      "depends_on": [
+        "T4.2",
+        "T4.3"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.2",
+      "done_when": "reviews/claims-report.md written",
+      "status": "todo",
+      "attempts": 0,
+      "notes": "Fresh context"
+    },
+    {
+      "id": "T5.3",
+      "title": "Ramondo grader",
+      "wave": "5",
+      "kind": "agent",
+      "agent": "ramondo-grader",
+      "model": "fable",
+      "depends_on": [
+        "T4.2",
+        "T4.3"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.3",
+      "done_when": "reviews/grade-report.md written",
+      "status": "todo",
+      "attempts": 0,
+      "notes": "Fresh context"
+    },
+    {
+      "id": "T5.4",
+      "title": "Fix loop",
+      "wave": "5",
+      "kind": "main",
+      "agent": "main",
+      "model": "opus",
+      "depends_on": [
+        "T5.1",
+        "T5.2",
+        "T5.3"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.4",
+      "done_when": "Zero number mismatches, zero failed claims, grader 90+ on the 80% it can see. Max 3 fix rounds, then needs_human with reviews/gate3-questions.md",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "G3-REVIEW",
+      "title": "Gate 3 review sheet for Cayden (does not block)",
+      "wave": "5",
+      "kind": "main",
+      "agent": "main",
+      "model": "opus",
+      "depends_on": [
+        "T5.4"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md GATE 3",
+      "done_when": "reviews/gate3-review.md with the live link, what changed, and reviews/gate3-questions.md; NEEDS-YOU.md updated",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "P2-BUILD",
+      "title": "Build Packet 2 for the group",
+      "wave": "6",
+      "kind": "agent",
+      "agent": "packet-builder",
+      "model": "opus",
+      "depends_on": [
+        "T5.4"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md Phase 6 P2",
+      "done_when": "approvals/Packet-2 message + one-page PDF, reply-by date Tue Nov 24",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "P2-SEND",
+      "title": "Send Packet 2 to the group",
+      "wave": "6",
+      "kind": "human",
+      "agent": "cayden",
+      "model": "",
+      "depends_on": [
+        "P2-BUILD"
+      ],
+      "not_before": null,
+      "workflow_ref": "approvals/",
+      "done_when": "Cayden sends it and drops replies in inbox/",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T6.1",
+      "title": "Office hours prep sheet",
+      "wave": "6",
+      "kind": "main",
+      "agent": "main",
+      "model": "opus",
+      "depends_on": [
+        "T5.4"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md T6.1",
+      "done_when": "reviews/office-hours.md written",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T6.0",
+      "title": "Class links refresh",
+      "wave": "6",
+      "kind": "agent",
+      "agent": "class-linker",
+      "model": "opus",
+      "depends_on": [],
+      "not_before": "2026-11-24",
+      "workflow_ref": "WORKFLOW.md T6.0",
+      "done_when": "config/class_links.json refreshed from the newest notes",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T6.3",
+      "title": "Full recheck after group and Ramondo feedback",
+      "wave": "6",
+      "kind": "main",
+      "agent": "main",
+      "model": "opus",
+      "depends_on": [
+        "T5.4",
+        "T6.0"
+      ],
+      "not_before": "2026-11-30",
+      "workflow_ref": "WORKFLOW.md T6.3",
+      "done_when": "All inbox feedback applied, checkers re-run clean",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T6.4",
+      "title": "Slides (only if presentations are confirmed in DECISIONS.md)",
+      "wave": "6",
+      "kind": "agent",
+      "agent": "slide-builder",
+      "model": "opus",
+      "depends_on": [
+        "T6.3"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md T6.4",
+      "done_when": "Slides built, or task marked skipped because presentations are not confirmed",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "P3-BUILD",
+      "title": "Build Packet 3 (final sign-off)",
+      "wave": "6",
+      "kind": "agent",
+      "agent": "packet-builder",
+      "model": "opus",
+      "depends_on": [
+        "T6.3"
+      ],
+      "not_before": "2026-12-04",
+      "workflow_ref": "WORKFLOW.md Phase 6 P3",
+      "done_when": "approvals/Packet-3 message + PDF, reply-by Mon Dec 7",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "P3-SEND",
+      "title": "Send Packet 3 to the group",
+      "wave": "6",
+      "kind": "human",
+      "agent": "cayden",
+      "model": "",
+      "depends_on": [
+        "P3-BUILD"
+      ],
+      "not_before": null,
+      "workflow_ref": "approvals/",
+      "done_when": "Cayden sends it and drops replies in inbox/",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T6.5",
+      "title": "Freeze: final checks, tag v1.0",
+      "wave": "6",
+      "kind": "main",
+      "agent": "main",
+      "model": "opus",
+      "depends_on": [
+        "P3-BUILD"
+      ],
+      "not_before": "2026-12-07",
+      "workflow_ref": "WORKFLOW.md T6.5",
+      "done_when": "Checkers clean, tag v1.0",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T7",
+      "title": "Build the submission bundle",
+      "wave": "7",
+      "kind": "main",
+      "agent": "main",
+      "model": "opus",
+      "depends_on": [
+        "T6.5"
+      ],
+      "not_before": null,
+      "workflow_ref": "WORKFLOW.md T7",
+      "done_when": "submission/ ready, every RUBRIC-CHECKLIST row verified",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    },
+    {
+      "id": "T7-UPLOAD",
+      "title": "Upload to Blackboard",
+      "wave": "7",
+      "kind": "human",
+      "agent": "cayden",
+      "model": "",
+      "depends_on": [
+        "T7"
+      ],
+      "not_before": null,
+      "workflow_ref": "submission/",
+      "done_when": "Cayden uploads and confirms",
+      "status": "todo",
+      "attempts": 0,
+      "notes": ""
+    }
+  ]
+}

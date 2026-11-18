@@ -1,7 +1,9 @@
-"""Section 4, part 3: render analysis/s4/takeaways.md and content/s4.md.
+"""Section 4, part 3: render analysis/s4/takeaways.md and a reference page draft analysis/s4/page_draft.md.
 
 Every number in both files comes from analysis/s4/results/rca.json and
 results/endowments.json, written by rca.py and endowments.py. Nothing is typed.
+The site page, content/s4.md, is hand-edited Markdown since T3.4 (Wave 3). This script no longer
+writes to content/, so a re-run cannot undo page edits. page_draft.md is a reference only.
 
 Run: .venv/bin/python analysis/s4/write_text.py   (after rca.py and endowments.py)
 """
@@ -11,8 +13,6 @@ import json
 import pathlib
 
 from common import FOCUS, OUT, ROOT, country_names, load_peers, load_product_groups, num_word
-
-CONTENT = ROOT / "content"
 
 
 def load(name: str) -> dict:
@@ -158,6 +158,8 @@ Written by `analysis/s4/write_text.py` from the numbers in `analysis/s4/results/
     # ------------------------------------------------------------------ content/s4.md
     page = f"""# Specialization and comparative advantage
 
+Reference draft rendered by `analysis/s4/write_text.py` from the computed results. Not shown on the site: the page is `content/s4.md`, hand-edited.
+
 Which goods is Senegal relatively good at selling abroad, has that changed over the past decade, and does the pattern fit what its endowments predict? We answer with Balassa's revealed comparative advantage (RCA) index, computed from CEPII BACI trade data for {y0} to {yl}, and with factor endowments from the Penn World Table and the World Bank. RCA = (Senegal's exports of a product / Senegal's total exports) divided by (world exports of that product / world total exports). A value above 1 means Senegal's export basket leans toward that product more than the world's does (s4-rca-heatmap). As the Sep 24 lecture warned, RCA is descriptive. It says what a country sells, not why.
 
 ## What Senegal is relatively good at
@@ -240,11 +242,10 @@ No firm-level data on exporters (how many there are, how large, how long they su
 """
 
     check_style(tk, "takeaways.md")
-    check_style(page, "content/s4.md")
+    check_style(page, "page_draft.md")
     (OUT / "takeaways.md").write_text(tk, encoding="utf-8")
-    CONTENT.mkdir(exist_ok=True)
-    (CONTENT / "s4.md").write_text(page, encoding="utf-8")
-    print("wrote", OUT / "takeaways.md", "and", CONTENT / "s4.md")
+    (OUT / "page_draft.md").write_text(page, encoding="utf-8")  # reference only, never content/s4.md (T3.4)
+    print("wrote", OUT / "takeaways.md", "and", OUT / "page_draft.md")
 
 
 if __name__ == "__main__":
