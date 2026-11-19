@@ -1,0 +1,77 @@
+{
+  "id": "fixture-slider",
+  "mock": true,
+  "section": "4",
+  "type": "heatmap",
+  "title": "TEST FIXTURE: year slider that opens on the year the takeaway names",
+  "units": "invented test units",
+  "data": {
+    "x": [
+      "Test country one",
+      "Test country two"
+    ],
+    "y": [
+      "Test row A",
+      "Test row B"
+    ],
+    "z": [
+      [
+        1.5,
+        0.5
+      ],
+      [
+        0.25,
+        3
+      ]
+    ],
+    "frames": {
+      "2001": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "2005": [
+        [
+          2,
+          0.5
+        ],
+        [
+          0.5,
+          2
+        ]
+      ],
+      "2009": [
+        [
+          1.5,
+          0.5
+        ],
+        [
+          0.25,
+          3
+        ]
+      ]
+    },
+    "zmid": 1
+  },
+  "sources": [
+    {
+      "name": "TEST FIXTURE SOURCE: invented values",
+      "url": "https://example.org/test-fixture-not-real",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Test fixture for the render test. Every value is invented.",
+  "takeaway": "Test takeaway: in 2005 the invented row A leads. It says nothing real.",
+  "rubric_rows": [
+    "G5"
+  ],
+  "script": "app/tests/make_fixtures.py",
+  "x_label": "Invented country",
+  "y_label": "Invented row",
+  "year_slider": true
+}

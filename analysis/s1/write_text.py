@@ -64,8 +64,7 @@ def row_11(P: dict) -> tuple[str, str]:
         f"Sub-Saharan Africa and {rank_text(pr, 'global')} worldwide ({pr['year']}, 1 = largest). "
         f"{rows['Where people live']} Languages: {rows['Official language']} Political system: "
         f"{rows['Political system']} Currency: {rows['Currency']} Blocs: {rows['Regional blocs']} Income group: "
-        f"{rows['Income group']} WTO: {rows['WTO membership']} By decision G1.10 the profile names the president "
-        f"and gives no other election details."
+        f"{rows['Income group']} WTO: {rows['WTO membership']}"
     )
     return answer, detail
 
@@ -127,7 +126,8 @@ def row_12(I: dict) -> tuple[str, str]:
         f"{y1}, as the region gained {f(ssa['change_pct'], 0)}%. Peers did better: " + ", ".join(peer_bits) + ". "
         f"Of the {len(others)} other West African economies with data from {y0}, "
         f"{len(pe['west_africa_grew_more_than_sen'])} gained more than Senegal. The chart marks {len(ev)} dated "
-        f"events ({n_core} core, {len(ev) - n_core} optional), each backed by a quote that T1.6's script checked."
+        f"events ({n_core} core, {len(ev) - n_core} optional), each backed by a quote that a script checked "
+        f"against the saved source file."
     )
     return answer, detail
 
@@ -247,7 +247,7 @@ def quality_block(I: dict, H: dict, P: dict) -> list[str]:
         f" Across the latest gap the series go {and_join(edges)}. The data cannot show whether enrollment "
         f"changed or the series was revised, so compare levels across the gap with care." if edges else "")
     return [
-        f"- Two downloads of WDI real GDP per person (T1.1's macro_longrun.csv and T1.6's t16_sen_longrun_wdi.csv) "
+        f"- Two separate downloads of WDI real GDP per person (macro_longrun.csv and t16_sen_longrun_wdi.csv) "
         f"agree exactly for Senegal (largest gap {f(pe['check_max_gap_vs_t16'], 1)}). Compounding WDI's yearly real "
         f"GDP growth rates gives the same {t['first_year']} to {t['last_year']} multiple "
         f"({f(t['check_gdp_multiple_from_growth_rates'], 2)} against {f(t['gdp_multiple'], 2)}).",

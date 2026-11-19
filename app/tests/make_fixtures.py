@@ -9,7 +9,11 @@ scatter, table, treemap), three broken files that must show the error box,
 and the optional fields the app draws (T4.1a): forecast series with
 preliminary_x, preliminary continuation series, events with and without a y,
 reference lines, "YYYY-MM" months, long string x labels, a rank with no
-worldwide rank, pending_clearance and checklist ids in rubric_rows.
+worldwide rank, pending_clearance and checklist ids in rubric_rows. The T4.2
+fixtures cover the peer switcher and the color rules (several series of one
+country, measure groups, band edges, references, a fixed set, one peer, region
+and world, a country named in the takeaway, preliminary points under the
+switcher) and a year slider whose takeaway names a middle year.
 All values are invented. They are never copied into charts/ and never appear
 in a production build.
 """
@@ -197,6 +201,111 @@ def all_fixtures():
                  "x": ["2021", "2022", "2023", "2024", "2025 (test country's own report)"], "y": [2, 2, 2, 2, 2]},
             ]},
             x_label="Year (2025 = the test report)", y_label="Invented exports (test units)",
+        ),
+        # Peer switcher, colors and year slider (T4.2). On the FDI page (section 6)
+        # except the slider fixture, which sits with the mock heatmap (section 4).
+        fixture(
+            "fixture-variants", "6", "line", "two sources per country and a median, with the switcher",
+            {"series": [
+                {"name": "Senegal: test source A", "iso3": "SEN", "x": years, "y": [5, 6, 7, 8, 9]},
+                {"name": "Côte d'Ivoire: test source A", "iso3": "CIV", "x": years, "y": [4, 5, 6, 7, 8]},
+                {"name": "Senegal: test source B", "iso3": "SEN", "x": years, "y": [3, 4, 5, 6, 7]},
+                {"name": "Côte d'Ivoire: test source B", "iso3": "CIV", "x": years, "y": [2, 3, 4, 5, 6]},
+                {"name": "Ghana: test source B", "iso3": "GHA", "x": years, "y": [1, 2, 3, 4, 5]},
+                {"name": "Benin: test source B", "iso3": "BEN", "x": years, "y": [6, 6, 6, 6, 6]},
+                {"name": "Median of test economies", "x": years, "y": [4, 4, 5, 5, 6]},
+            ]},
+            x_label="Year", y_label="Invented share (test units)",
+            peer_switcher=True,
+        ),
+        fixture(
+            "fixture-measures", "6", "line", "one country, measures grouped by name",
+            {"series": [
+                {"name": "Imports: test source A", "iso3": "SEN", "x": years, "y": [10, 11, 12, 13, 14]},
+                {"name": "Imports: test source B", "iso3": "SEN", "x": years, "y": [9, 10, 11, 12, 13]},
+                {"name": "Exports: test source A", "iso3": "SEN", "x": years, "y": [5, 6, 7, 8, 9]},
+                {"name": "Exports: test source B", "iso3": "SEN", "x": years, "y": [4, 5, 6, 7, 8]},
+                {"name": "Test total (first source)", "iso3": "SEN", "x": years, "y": [2, 2, 3, 3, 4]},
+                {"name": "Test total (second source)", "iso3": "SEN", "x": years, "y": [1, 2, 2, 3, 3],
+                 "style": "dashed"},
+            ]},
+            x_label="Year", y_label="Invented value (test units)",
+        ),
+        fixture(
+            "fixture-band", "6", "line", "an estimate with its band, a second estimate, two benchmarks",
+            {"series": [
+                {"name": "Test estimate", "iso3": "SEN", "x": years, "y": [-2, -2.1, -2.2, -2.1, -2]},
+                {"name": "95% band, lower", "iso3": "SEN", "x": years, "y": [-2.5, -2.6, -2.7, -2.6, -2.5], "dash": "dot"},
+                {"name": "95% band, upper", "iso3": "SEN", "x": years, "y": [-1.5, -1.6, -1.7, -1.6, -1.5], "dash": "dot"},
+                {"name": "Test second estimate", "iso3": "SEN", "x": years, "y": [-1, -1.1, -1.2, -1.1, -1]},
+                {"name": "Class benchmark (test)", "x": years, "y": [-1.3] * 5, "dash": "dash"},
+                {"name": "Second benchmark (test)", "x": years, "y": [-0.5] * 5, "dash": "dash"},
+            ]},
+            x_label="Year", y_label="Invented elasticity (test units)",
+        ),
+        fixture(
+            "fixture-fixed-set", "6", "bar", "a fixed set of economies, two outside the peer list",
+            {"series": [
+                {"name": "Senegal", "iso3": "SEN", "x": ["Measure one", "Measure two"], "y": [3, 4]},
+                {"name": "Côte d'Ivoire", "iso3": "CIV", "x": ["Measure one", "Measure two"], "y": [2, 5]},
+                {"name": "Nigeria", "iso3": "NGA", "x": ["Measure one", "Measure two"], "y": [4, 1]},
+                {"name": "South Africa", "iso3": "ZAF", "x": ["Measure one", "Measure two"], "y": [5, 2]},
+                {"name": "Median of the test set", "x": ["Measure one", "Measure two"], "y": [3.5, 3]},
+            ]},
+            x_label="Invented measure", y_label="Invented value (test units)",
+            peer_switcher=True,
+        ),
+        fixture(
+            "fixture-one-peer", "6", "line", "Senegal and one peer, so no switcher",
+            {"series": [
+                {"name": "Senegal", "iso3": "SEN", "x": years, "y": [1, 2, 3, 4, 5]},
+                {"name": "Côte d'Ivoire", "iso3": "CIV", "x": years, "y": [2, 3, 4, 5, 6]},
+            ]},
+            x_label="Year", y_label="Invented value (test units)",
+            peer_switcher=True,
+        ),
+        fixture(
+            "fixture-world", "6", "line", "region and world aggregates, a country named in the takeaway",
+            {"series": [
+                {"name": "Senegal", "iso3": "SEN", "x": years, "y": [5, 6, 7, 8, 9]},
+                {"name": "Côte d'Ivoire", "iso3": "CIV", "x": years, "y": [4, 5, 6, 7, 8]},
+                {"name": "Ghana", "iso3": "GHA", "x": years, "y": [3, 4, 5, 6, 7]},
+                {"name": "Mali", "iso3": "MLI", "x": years, "y": [2, 3, 4, 5, 6]},
+                {"name": "Sub-Saharan Africa (test aggregate)", "iso3": "SSF", "x": years, "y": [4, 4, 4, 4, 4]},
+                {"name": "World (test aggregate)", "iso3": "WLD", "x": years, "y": [6, 6, 6, 6, 6]},
+                {"name": "Benin", "iso3": "BEN", "x": years, "y": [1, 1, 2, 2, 3]},
+                {"name": "Niger", "iso3": "NER", "x": years, "y": [1, 2, 2, 3, 3]},
+                {"name": "Nigeria", "iso3": "NGA", "x": years, "y": [7, 7, 8, 8, 9]},
+            ]},
+            x_label="Year", y_label="Invented value (test units)",
+            peer_switcher=True,
+            takeaway="Test takeaway: Senegal stays above Niger in every test year. It says nothing real.",
+        ),
+        fixture(
+            "fixture-switcher-prelim", "6", "line", "2025 preliminary for every country, with the switcher",
+            {"series": [
+                {"name": "Senegal", "iso3": "SEN", "x": [2021, 2022, 2023, 2024], "y": [2, 3, 4, 5]},
+                {"name": "Senegal, 2025 preliminary", "iso3": "SEN", "x": [2024, 2025], "y": [5, 1],
+                 "preliminary": True, "dash": "dot"},
+                {"name": "Côte d'Ivoire", "iso3": "CIV", "x": [2021, 2022, 2023, 2024, 2025], "y": [3, 3, 3, 3, 4]},
+                {"name": "Benin", "iso3": "BEN", "x": [2021, 2022, 2023, 2024, 2025], "y": [1, 1, 2, 2, 6]},
+                {"name": "Sub-Saharan Africa (test aggregate)", "iso3": "SSF", "x": [2021, 2022, 2023, 2024, 2025],
+                 "y": [2, 2, 2, 3, 3]},
+            ]},
+            x_label="Year", y_label="Invented flow (test units)",
+            preliminary_x=[2025],
+            peer_switcher=True,
+        ),
+        fixture(
+            "fixture-slider", "4", "heatmap", "year slider that opens on the year the takeaway names",
+            {"x": ["Test country one", "Test country two"],
+             "y": ["Test row A", "Test row B"],
+             "z": [[1.5, 0.5], [0.25, 3]],
+             "frames": {"2001": [[1, 1], [1, 1]], "2005": [[2, 0.5], [0.5, 2]], "2009": [[1.5, 0.5], [0.25, 3]]},
+             "zmid": 1},
+            x_label="Invented country", y_label="Invented row",
+            year_slider=True,
+            takeaway="Test takeaway: in 2005 the invented row A leads. It says nothing real.",
         ),
         # Broken files. Each one must show the visible error box.
         {

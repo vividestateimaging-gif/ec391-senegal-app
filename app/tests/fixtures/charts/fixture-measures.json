@@ -1,0 +1,136 @@
+{
+  "id": "fixture-measures",
+  "mock": true,
+  "section": "6",
+  "type": "line",
+  "title": "TEST FIXTURE: one country, measures grouped by name",
+  "units": "invented test units",
+  "data": {
+    "series": [
+      {
+        "name": "Imports: test source A",
+        "iso3": "SEN",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "name": "Imports: test source B",
+        "iso3": "SEN",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "name": "Exports: test source A",
+        "iso3": "SEN",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "name": "Exports: test source B",
+        "iso3": "SEN",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "name": "Test total (first source)",
+        "iso3": "SEN",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          2,
+          2,
+          3,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "Test total (second source)",
+        "iso3": "SEN",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          1,
+          2,
+          2,
+          3,
+          3
+        ],
+        "style": "dashed"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "TEST FIXTURE SOURCE: invented values",
+      "url": "https://example.org/test-fixture-not-real",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Test fixture for the render test. Every value is invented.",
+  "takeaway": "Test takeaway for this fixture. It says nothing about Senegal.",
+  "rubric_rows": [
+    "G5"
+  ],
+  "script": "app/tests/make_fixtures.py",
+  "x_label": "Year",
+  "y_label": "Invented value (test units)"
+}

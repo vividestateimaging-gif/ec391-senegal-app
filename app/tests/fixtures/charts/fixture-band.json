@@ -1,0 +1,137 @@
+{
+  "id": "fixture-band",
+  "mock": true,
+  "section": "6",
+  "type": "line",
+  "title": "TEST FIXTURE: an estimate with its band, a second estimate, two benchmarks",
+  "units": "invented test units",
+  "data": {
+    "series": [
+      {
+        "name": "Test estimate",
+        "iso3": "SEN",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          -2,
+          -2.1,
+          -2.2,
+          -2.1,
+          -2
+        ]
+      },
+      {
+        "name": "95% band, lower",
+        "iso3": "SEN",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          -2.5,
+          -2.6,
+          -2.7,
+          -2.6,
+          -2.5
+        ],
+        "dash": "dot"
+      },
+      {
+        "name": "95% band, upper",
+        "iso3": "SEN",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          -1.5,
+          -1.6,
+          -1.7,
+          -1.6,
+          -1.5
+        ],
+        "dash": "dot"
+      },
+      {
+        "name": "Test second estimate",
+        "iso3": "SEN",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          -1,
+          -1.1,
+          -1.2,
+          -1.1,
+          -1
+        ]
+      },
+      {
+        "name": "Class benchmark (test)",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          -1.3,
+          -1.3,
+          -1.3,
+          -1.3,
+          -1.3
+        ],
+        "dash": "dash"
+      },
+      {
+        "name": "Second benchmark (test)",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          -0.5,
+          -0.5,
+          -0.5,
+          -0.5,
+          -0.5
+        ],
+        "dash": "dash"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "TEST FIXTURE SOURCE: invented values",
+      "url": "https://example.org/test-fixture-not-real",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Test fixture for the render test. Every value is invented.",
+  "takeaway": "Test takeaway for this fixture. It says nothing about Senegal.",
+  "rubric_rows": [
+    "G5"
+  ],
+  "script": "app/tests/make_fixtures.py",
+  "x_label": "Year",
+  "y_label": "Invented elasticity (test units)"
+}

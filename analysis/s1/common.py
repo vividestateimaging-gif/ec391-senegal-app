@@ -202,16 +202,53 @@ def rank_text(r: dict, scope: str) -> str:
 
 
 # ----------------------------------------------------------------------------
-# Text rules for site text (no em dashes, no semicolons)
+# Text rules for site text (no em dashes, no semicolons, no internal ids, no election details)
 # ----------------------------------------------------------------------------
 
 BANNED = {"—": "em dash", ";": "semicolon", "–": "en dash"}
+
+# Gate 2, D11: readers can't decode internal ids such as G1.10 or T1.6, so site text says it in plain
+# words. Same pattern as scripts/find_internal_ids.py. Only the pending_clearance field may hold ids.
+INTERNAL_ID = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+|D-ANSD)\b")
+
+# G1.10, kept strict at Gate 2 (D9): section 1 names the president (World Bank country overview) and says
+# nothing more about elections. No rules for electing the president (vote, term, term limit, referendum),
+# no election dates, no Prime Minister's name, no vote shares, seats or parties. Plain "president" and
+# "Prime Minister" (the office) are allowed. Every chart text and takeaways.md pass through this check.
+ELECTION_DETAIL = re.compile(
+    r"\b(?:(?:re-?)?elect(?:ed|ion|ions|oral)?|vot(?:e|es|ed|ing|ers?)|ballots?|referend(?:um|ums|a)|"
+    r"suffrage|terms? (?:in a row|of office)|consecutive terms?|term limits?|first round|run-?offs?|"
+    r"seats|PASTEF|Sonko)\b",
+    re.IGNORECASE,
+)
 
 
 def check_site_text(text: str, where: str) -> None:
     for ch, label in BANNED.items():
         if ch in text:
             raise ValueError(f"{where}: site text contains a {label}: {text!r}")
+    ids = sorted(set(INTERNAL_ID.findall(text)))
+    if ids:
+        raise ValueError(f"{where}: site text cites internal ids {ids}, say it in plain words (Gate 2, D11)")
+    hits = sorted({m.group(0) for m in ELECTION_DETAIL.finditer(text)})
+    if hits:
+        raise ValueError(f"{where}: site text gives election details {hits}. G1.10 is strict (Gate 2, D9): "
+                         f"name the president and nothing more")
+
+
+def _walk_ids(obj, where: str) -> None:
+    """D11 over every string of a chart file, as scripts/find_internal_ids.py reads it."""
+    if isinstance(obj, str):
+        ids = sorted(set(INTERNAL_ID.findall(obj)))
+        if ids:
+            raise ValueError(f"{where}: chart text cites internal ids {ids}, say it in plain words (Gate 2, D11)")
+    elif isinstance(obj, dict):
+        for k, v in obj.items():
+            if k != "pending_clearance":
+                _walk_ids(v, f"{where}.{k}")
+    elif isinstance(obj, (list, tuple)):
+        for i, v in enumerate(obj):
+            _walk_ids(v, f"{where}[{i}]")
 
 
 def _walk_text(obj, where: str) -> None:
@@ -294,6 +331,7 @@ def write_chart(chart: dict) -> pathlib.Path:
         _walk_text(chart["data"], f"{chart['id']}.data")
     if "events" in chart:
         _walk_text(chart["events"], f"{chart['id']}.events")
+    _walk_ids(chart, chart["id"])
     path = CHARTS / f"{chart['id']}.json"
     CHARTS.mkdir(exist_ok=True)
     with open(path, "w", encoding="utf-8") as fh:

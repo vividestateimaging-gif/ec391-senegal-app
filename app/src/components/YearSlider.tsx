@@ -1,4 +1,8 @@
-// Year slider for heatmaps with "year_slider": true and data.frames.
+// Year slider for heatmaps with "year_slider": true and data.frames. It sits
+// between the chart title and the plot, so it never covers the axis labels,
+// the takeaway or the notes. The chart opens on the year its takeaway
+// describes (lib/figure.ts startFrame). When the reader moves to another
+// year, a line says which year the takeaway describes, with a button back.
 
 import { useEffect, useId, useState, type Dispatch, type SetStateAction } from 'react'
 
@@ -6,9 +10,11 @@ interface Props {
   years: string[]
   index: number
   onChange: Dispatch<SetStateAction<number>>
+  /** Index of the year the takeaway describes, or null when the takeaway names none. */
+  anchor?: number | null
 }
 
-export function YearSlider({ years, index, onChange }: Props) {
+export function YearSlider({ years, index, onChange, anchor = null }: Props) {
   const id = useId()
   const [playing, setPlaying] = useState(false)
   const last = years.length - 1
@@ -31,6 +37,7 @@ export function YearSlider({ years, index, onChange }: Props) {
   }
 
   const ticks = years.length <= 12 ? years : [years[0], years[last]]
+  const back = anchor !== null && anchor >= 0 && anchor <= last && index !== anchor && !active ? anchor : null
 
   return (
     <div className="year-slider">
@@ -65,6 +72,14 @@ export function YearSlider({ years, index, onChange }: Props) {
           {years[index]}
         </output>
       </div>
+      {back !== null && (
+        <p className="year-slider-anchor">
+          The takeaway describes {years[back]}.{' '}
+          <button type="button" className="btn btn-quiet btn-small" onClick={() => onChange(back)}>
+            Show {years[back]}
+          </button>
+        </p>
+      )}
     </div>
   )
 }

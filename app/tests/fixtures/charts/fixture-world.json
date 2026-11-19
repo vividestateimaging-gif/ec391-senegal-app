@@ -1,0 +1,190 @@
+{
+  "id": "fixture-world",
+  "mock": true,
+  "section": "6",
+  "type": "line",
+  "title": "TEST FIXTURE: region and world aggregates, a country named in the takeaway",
+  "units": "invented test units",
+  "data": {
+    "series": [
+      {
+        "name": "Senegal",
+        "iso3": "SEN",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "name": "Côte d'Ivoire",
+        "iso3": "CIV",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "name": "Ghana",
+        "iso3": "GHA",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "Mali",
+        "iso3": "MLI",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Sub-Saharan Africa (test aggregate)",
+        "iso3": "SSF",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      {
+        "name": "World (test aggregate)",
+        "iso3": "WLD",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "Benin",
+        "iso3": "BEN",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          1,
+          1,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "Niger",
+        "iso3": "NER",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          1,
+          2,
+          2,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "Nigeria",
+        "iso3": "NGA",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          7,
+          7,
+          8,
+          8,
+          9
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "TEST FIXTURE SOURCE: invented values",
+      "url": "https://example.org/test-fixture-not-real",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Test fixture for the render test. Every value is invented.",
+  "takeaway": "Test takeaway: Senegal stays above Niger in every test year. It says nothing real.",
+  "rubric_rows": [
+    "G5"
+  ],
+  "script": "app/tests/make_fixtures.py",
+  "x_label": "Year",
+  "y_label": "Invented value (test units)",
+  "peer_switcher": true
+}

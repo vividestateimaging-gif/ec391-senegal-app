@@ -1,8 +1,8 @@
 """Section 1, row 1.2: Senegal's long view, 1960-2025.
 
 Builds:
-  charts/s1-income-timeline.json        real GDP per person 1960-2025 with the 12 dated events
-  charts/s1-timeline-events.json        the 12 events as a table, with income in each event year
+  charts/s1-income-timeline.json        real GDP per person 1960-2025 with the dated events
+  charts/s1-timeline-events.json        the dated events as a table, with income in each event year
   charts/s1-phases-table.json           five development phases: GDP, population and per-person growth
   charts/s1-growth-decomposition.json   real GDP, population and GDP per person, 1960 = 100
   charts/s1-income-peers.json           real GDP per person vs West African peers and Sub-Saharan Africa
@@ -34,12 +34,15 @@ PHASES = [
     ("Crisis and structural adjustment", ["E02"]),
     ("Devaluation, recovery and debt relief", ["E03"]),
     ("Plan Senegal Emergent", ["E05"]),
-    ("Oil, gas and a debt reckoning", ["E06", "E07", "E08"]),
+    ("Oil, gas and a debt reckoning", ["E07", "E08"]),
 ]
 
-# G1.10: the profile says who is president and nothing more. For this event
-# only the first sentence of the description (the president) is shown.
-FIRST_SENTENCE_ONLY = {"E06"}
+# Events of t16_timeline_events.csv that the site leaves off. G1.10 is strict
+# (Gate 2, D9): the profile names the president and says nothing more about
+# elections, so E06 (the March 2024 presidential election) is not shown. The
+# president's name is in s1-facts-table, from the World Bank country overview.
+# Phase 5 opens on first oil and the audit, and still starts in 2024.
+LEFT_OFF = {"E06"}
 
 # Short readable names for the source codes used in t16_timeline_events.csv.
 SOURCE_SHORT = {
@@ -83,6 +86,7 @@ def load_events() -> pd.DataFrame:
     ev = pd.read_csv(CLEAN / "t16_timeline_events.csv", dtype={"date": str})
     if not ev["evidence_checked_by_script"].astype(str).eq("True").all():
         raise ValueError("an event in t16_timeline_events.csv failed T1.6's quote check")
+    ev = ev[~ev["event_id"].isin(LEFT_OFF)].copy()
     ev["year"] = ev["year"].astype(int)
     ev["sort_key"] = ev["date"].str.pad(10, side="right", fillchar="0")
     return ev.sort_values(["sort_key", "event_id"]).reset_index(drop=True)
@@ -109,10 +113,7 @@ def strip_year_tag(label: str) -> str:
 
 
 def event_description(row: pd.Series) -> str:
-    text = str(row["description"]).strip()
-    if row["event_id"] in FIRST_SENTENCE_ONLY:
-        text = text.split(". ")[0].rstrip(".") + "."
-    return text
+    return str(row["description"]).strip()
 
 
 def event_sources(row: pd.Series) -> list[dict]:
@@ -301,8 +302,9 @@ def chart_timeline(lr: pd.DataFrame, ev: pd.DataFrame, tf: dict, phases: list[di
         f"{tf['low_year']}, {fmt(abs(tf['pc_low_vs_first_pct']), 0)}% below {tf['first_year']}. Income first passed "
         f"the {tf['first_year']} level again in {tf['back_above_first_year']}, fell back below it in {dips_text}, and "
         f"has stayed above it since {tf['above_for_good_from']}. Event markers: {len(events)} dated events "
-        f"({n_core} core, {n_opt} optional) from t16_timeline_events.csv, each backed by a quote that T1.6's script "
-        f"checked against the saved source file. The table s1-timeline-events lists them with their sources. "
+        f"({n_core} core, {n_opt} optional) from t16_timeline_events.csv, each backed by a quote that the profile "
+        f"data script (scripts/t16_profile_data.py) checked against the saved source file. The table "
+        f"s1-timeline-events lists them with their sources. "
         f"The {tf['last_year']} value comes from the WDI release of {wdi_date} and may be revised."
     )
     sources = [wdi_t16_source("NY.GDP.PCAP.KD")] + ev_sources
@@ -365,12 +367,12 @@ def chart_events_table(lr: pd.DataFrame, ev: pd.DataFrame, tf: dict, phases: lis
         f"{gap_years} years before first oil, so the recovery did not come from oil."
     )
     note = (
-        f"{len(rows)} dated events from t16_timeline_events.csv (T1.6). Each one is backed by quotes that T1.6's "
-        f"script checked against the saved source file. Real GDP per person is WDI NY.GDP.PCAP.KD in constant "
-        f"2015 US dollars for the event's year. 'vs {tf['first_year']}' = income that year divided by the "
-        f"{tf['first_year']} level, minus one. Phases follow research/profile-brief.md, section 6. The March 2024 "
-        f"entry names the president only, by decision G1.10. Full source titles, links and download dates are "
-        f"listed under the chart."
+        f"{len(rows)} dated events from t16_timeline_events.csv, the timeline file of our profile research "
+        f"(research/profile-brief.md). Each one is backed by quotes that the profile data script "
+        f"(scripts/t16_profile_data.py) checked against the saved source file. Real GDP per person is WDI "
+        f"NY.GDP.PCAP.KD in constant 2015 US dollars for the event's year. 'vs {tf['first_year']}' = income that "
+        f"year divided by the {tf['first_year']} level, minus one. Phases follow research/profile-brief.md, "
+        f"section 6. Full source titles, links and download dates are listed under the chart."
     )
     columns = ["Date", "Event", "What happened", "Phase",
                "Real GDP per person that year (constant 2015 US$)",
@@ -563,7 +565,8 @@ def peer_facts_and_chart(lr: pd.DataFrame) -> dict:
         f"Bank aggregate ({agg}). Default view: {default_names} and the aggregate. The switcher "
         f"adds the other WAEMU and ECOWAS members. Series start later where WDI has no earlier data: "
         + ", ".join(late) + f". Of the {len(full) - 1} other West African economies with data back to {y0}, "
-        f"{len(beat_sen)} gained more than Senegal by {y1}. Senegal's values match T1.6's separate download exactly."
+        f"{len(beat_sen)} gained more than Senegal by {y1}. Senegal's values match a second, separate WDI "
+        f"download (t16_sen_longrun_wdi.csv) exactly."
     )
     write_chart({
         "id": "s1-income-peers",
@@ -616,7 +619,8 @@ def main() -> None:
 
     write_facts("income", {"timeline": tf, "phases": phases, "peers": peers_f, "event_text_checks": checks,
                            "events": [{"id": r["event_id"], "year": int(r["year"]), "priority": r["priority"],
-                                       "label": strip_year_tag(r["label"])} for _, r in ev.iterrows()]})
+                                       "label": strip_year_tag(r["label"])} for _, r in ev.iterrows()],
+                           "events_left_off": sorted(LEFT_OFF)})
     print("income.py: wrote 5 charts and facts/income.json")
     print(f"  per person {tf['first_year']} {tf['pc_first']:.1f} -> {tf['last_year']} {tf['pc_last']:.1f} "
           f"({tf['pc_change_pct']:.2f}%), low {tf['low_year']} {tf['pc_low']:.1f}, back above "

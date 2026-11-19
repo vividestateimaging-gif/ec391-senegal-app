@@ -3180,3 +3180,148 @@ Finish with a short report: charts changed, text removed, check results, and any
 ```text
 Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
 ```
+
+### 2026-11-18 15:03 | Claude (directed by Cayden Khullar) -> subagent `research-writer` (opus) | T3.5 home page | session 08b7c742-8e3b-4402-a0e6-ff25fd8d32a0
+
+```text
+You are running queue task **T3.5: Home page** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read `CLAUDE.md` and `DECISIONS.md` first and follow them.
+
+**This is attempt 2. Resume from progress file.** Attempt 1 was cut off by the usage limit right after it wrote the plan in `reviews/wave3/T3.5.md` (no steps ticked, no page written). Read that file and continue from it, do not start a new one.
+
+Keep a progress file at `reviews/wave3/T3.5.md`. If it already exists, resume from it.
+
+## Task text (WORKFLOW.md section 3, Wave 3, T3.5)
+| T3.5 | Home page: Senegal at a glance + 5 headline findings | `research-writer` (Opus) | depends on T3.1-T3.4 (all done) | writes `content/home.md` |
+
+"Writers place charts with `[[chart:<id>]]`, cite every claim (source or chart id), and use plain English with no em dashes or semicolons."
+
+**Done when:** `content/home.md` is written with a "Senegal at a glance" block and 5 headline findings.
+
+## Inputs
+- Finished section pages: `content/s1.md`, `s2.md`, `s3.md`, `s4.md`, `s5.md`, `s6.md`, `s7.md`, `s9.md`, `gravity.md`. Match their format (look at how they cite chart ids and place charts).
+- `analysis/<section>/takeaways.md` for every section, the chart files in `charts/`, and `research/` briefs.
+- Wave 1 source context: `reviews/wave1-report.md` (and `reviews/wave1/T1.*.md` if you need a source detail).
+- Progress files of the section writers: `reviews/wave3/T3.1.md` to `T3.4.md`.
+
+## Rubric rows this page summarizes (RUBRIC-CHECKLIST.md)
+Guiding principles: G1 own figures from raw data, G2 rankings ("ranks Nth in its region on X", always "of N", 1 = best), G3 approved sources only, G5 every figure labeled and sourced. The 5 headlines should come from the highest-weight parts of her rubric: depth of trade and FDI analysis (35%: sections 3 to 6, RCA, GVC, gravity) and the case study plus country generalities (20%: sections 1, 2, 9). Pick findings that answer her questions (sections 1.1 to 9.2), not just show data, and give a global and regional rank wherever an index is involved.
+
+## DECISIONS.md items that apply
+All of Gate 1 and Gate 2 apply, especially: G1.1 (case study framing "Senegal's oil arrived into a peg and a debt crisis: early evidence and the risks to watch", with stated limits), G1.2 (never call Senegal "upstream" from Eora alone, TiVA regional ranks are "of 8 Sub-Saharan economies"), G1.3 (WDI GDP for every % of GDP, except D2 for section 9 debt and current account ratios, footnoted), G1.4 (2025 FDI is preliminary), G1.5 (WDI for openness and balance, BACI for mix, partners, RCA, gravity), G1.6 (poverty: both lines, never one chart, pending Ramondo), G1.7 (B-READY main, no overall rank), G1.8 (gravity distances on the fallback, pending clearance), G1.9 (official texts pending clearance, fallbacks), **G1.10 (election details left off: the president's name from the World Bank source and nothing more. Do not mention election dates, terms or vote rules)**, D5 (verdict: no Dutch disease visible yet, the live risk is fiscal), D7 (FDI rank rule), D10 ("top quarter" = rank / N of 0.25 or less), D11 (no internal ids like G1.x, T1.x, D9 in reader-facing text), D12 (gravity headline is OLS).
+
+Anything resting on a pending clearance gets a "(pending clearance)" note in text, in plain words (for example "pending the professor's approval of the CEPII distances"), never an id.
+
+## Notes from the queue (read carefully)
+"From round 4's 12:24 restart (T3.1 to T3.3): when the home page lifts a headline from a section page, keep its scope and its source. Three traps found this round: (1) 'Only Ghana and Nigeria trade under the AfCFTA so far' is true only of the 15 West African countries in s7-bloc-members (candidate T3.2-1). (2) End-2023 debt is 99.7% of GDP in the Court of Auditors' report (s1-timeline-events) and 111.0% after an outside audit firm's reconciliation (s9-debt). They are two separate steps, so never call 111.0% 'the audit' (candidate T3.1-5). (3) No approved source names the investor or the sector of the 2025 investor-state case. Check the page with python3 scripts/check_content.py home and python3 scripts/check_cited_numbers.py home."
+
+Also: section 2's "top quarter" count is about to be recomputed with the rank / N <= 0.25 rule (fix task F-20261118-2, not yet run). Do not quote a "top quarter" count on the home page. And the s7 AfCFTA sentence and several chart notes are being reworded by fix tasks later, so quote the scoped versions, never an id.
+
+Run those checks with `.venv/bin/python` (system python3 has no pandas). Both must pass with 0 errors. If `check_content.py` or `check_cited_numbers.py` does not accept `home` as a section, read the script, and if a small change is needed to support the home page, make it and say so in your progress file (do not weaken any existing check).
+
+## Running in parallel with you this round
+- F-20261118-1 (section-analyst) is editing `analysis/s1/` and the s1 chart files to remove election rules, the 2024 election date and internal ids. Do not cite any election detail from s1 charts. Do not edit `analysis/`, `charts/` or other `content/*.md` files.
+- T4.2 (app-builder) is working in `app/`. Do not touch `app/`. T4.1 will wire `content/home.md` into the site later.
+
+## Rules
+- Every number on the page must already be in a chart file or a takeaways file computed from `data/clean/`. Never type a number you "know". Copy figures exactly as computed (same rounding as the chart).
+- Short sentences, plain English, no em dashes, no semicolons.
+- Log candidate AI-CHECKS (anything you found wrong in an AI output, including the section pages) in `reviews/ai-checks/T3.5.md`, using the template in `AI-CHECKS.md`. Do not write to `AI-CHECKS.md` itself.
+- Finish with a short report: what is on the page, the 5 headlines with their chart ids, check results, and any candidates logged. Set Status: done in the progress file.
+```
+
+### 2026-11-18 15:04 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | T4.2 peer switcher and slider | session 08b7c742-8e3b-4402-a0e6-ff25fd8d32a0
+
+```text
+You are running queue task **T4.2: Peer switcher and year slider** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read `CLAUDE.md` and `DECISIONS.md` first and follow them.
+
+**This is attempt 2. Resume from progress file.** Attempt 1 was cut off by the usage limit right after it wrote the plan in `reviews/wave4/T4.2.md` (no steps ticked, no app changes made). Read that file and continue from it, do not start a new one.
+
+Keep a progress file at `reviews/wave4/T4.2.md`. If it already exists, resume from it.
+
+## Task text (WORKFLOW.md section 3, Wave 4, T4.2)
+| T4.2 | Peer switcher and year slider on the right charts | `app-builder` | writes `app/` |
+
+**Done when:** the controls work on the right charts, and the render test passes.
+
+## Context
+- The site is Vite + React + TypeScript + Plotly in `app/`. T4.1a built the framework and wired sections 1, 2, 7 and 9. **Read `reviews/wave4/T4.1a.md` first** (component guide) and reuse its chart component. `reviews/wave4/T4.3.md` describes the Methods and Prompt Log pages.
+- Charts are JSON files in `charts/` (schema `charts/SCHEMA.md`). Every country series carries `iso3`.
+- Peers and blocs: `config/peers.json`. Default peers: Côte d'Ivoire (CIV), Ghana (GHA), Mali (MLI), plus the Sub-Saharan Africa aggregate (SSF). Wave 1 report for the peer set: `reviews/wave1/T1.5.md`.
+- "The right charts": a peer switcher only where a chart has several country series to toggle, and a year slider only where a chart has a time dimension that benefits from one (for example the RCA heatmap year frames, 2003, 2008, 2013, 2018, 2023, 2024, or cross-section charts with several years). Decide chart by chart from the JSON, and list your choice per chart in the progress file. Do not add controls where they would hide required context.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- X4 (our extra): Peer switcher + year slider.
+- G5: label axes, units, footnotes, source on every figure and table. The controls must never hide axis labels, units, source, notes or the takeaway.
+- G2: rankings stay visible.
+
+## DECISIONS.md items that apply
+- G1.4: 2025 FDI points (preliminary_x) keep their lighter style when a control changes the view.
+- G1.6: the two poverty lines ($3.00 and $2.15) are never shown in one chart. The switcher must not merge them.
+- G1.2: TiVA vs Eora series are labeled by source. Keep the labels.
+- D11: no internal ids (G1.x, T1.x) in anything the reader sees.
+
+## Notes from the queue
+"From T4.1a (Nov 18): read reviews/wave4/T4.1a.md first. A chart's second and third Senegal series get switcher colors (magenta, green). Add a rule for several series of one country."
+So: country colors must stay consistent per iso3 across charts, and when one chart has several series for the same country (for example Senegal exports and Senegal imports, or two sources), give them a same-country treatment (same hue family with dash or shade differences, or a neutral palette for non-country series) instead of borrowing the peer colors.
+
+## Running in parallel with you this round
+- T3.5 (research-writer) is writing `content/home.md`. Do not edit `content/`.
+- F-20261118-1 (section-analyst) is editing `analysis/s1/` and `charts/s1-*.json` (text only). Do not edit `charts/` or `analysis/`. Re-read any chart file before relying on it.
+- T4.1 runs later and wires sections 3 to 6, gravity and home. Make your controls generic (driven by the chart JSON) so they work on those pages when T4.1 wires them, and note in the progress file how T4.1 should turn them on.
+
+## Checks before you finish
+- `cd app && npm run build` passes.
+- The render test passes (`app/scripts/test-render.mjs`, see T4.1a's notes for how to run it). Add tests for the switcher and slider. Use `node scripts/shoot-charts.mjs` as T4.1a describes to look at the result.
+- `.venv/bin/python scripts/validate_charts.py` still passes (you should not have changed charts).
+- Stop any preview or dev server you start before you finish. (An earlier task left a `vite preview` on port 4181. Pick a different port, do not rely on it.)
+- Log candidate AI-CHECKS (anything you found wrong in an AI output) in `reviews/ai-checks/T4.2.md`. Do not write to `AI-CHECKS.md`.
+- Finish with a short report: which charts got which control, test results, and any files you changed outside `app/` (there should be none). Set Status: done in the progress file.
+```
+
+### 2026-11-18 15:04 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261118-1 s1 election fix | session 08b7c742-8e3b-4402-a0e6-ff25fd8d32a0
+
+```text
+You are running queue fix task **F-20261118-1: Section 1 chart text: strict G1.10 and plain words (Gate 2 D9, D11)** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read `CLAUDE.md`, `DECISIONS.md` and `charts/SCHEMA.md` first.
+
+**This is attempt 2. Resume from progress file if one exists.** Attempt 1 was cut off by the usage limit before it wrote any file (no `reviews/fix/` folder exists yet, and no s1 file changed). Start the progress file now.
+
+Keep a progress file at `reviews/fix/F-20261118-1.md`. If it already exists, resume from it.
+
+## Task text (workflow_ref: DECISIONS.md, Gate 2)
+- **G1.10:** Election details left off (vote shares, seats, party names exist only in news). Profile says who is president (World Bank source) and nothing more.
+- **D9:** G1.10 stays strict. Cut the election rules and the 2024 election date from s1-facts-table, s1-timeline-events and s1-income-timeline, and drop their "no other election details" lines.
+- **D11:** No internal ids (G1.x, T1.x) in chart text. Plain words instead.
+
+## Rules for every analyst (WORKFLOW.md Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Rubric rows (RUBRIC-CHECKLIST.md, section 1)
+- 1.1 Geography, population, official language(s), political system, capital. Where: s1-facts-table, `analysis/s1/takeaways.md`. Election details left off (G1.10).
+- 1.2 Historical trajectory: development phases, structural breaks. Where: s1-income-timeline, s1-timeline-events, s1-phases-table, s1-growth-decomposition, s1-income-peers.
+"Political system" is still required: say what the system is (for example a presidential republic, from the approved source) and name the president, without vote rules, terms, dates of elections or referendums.
+
+## Wave 1 source reports
+`reviews/wave1/T1.5.md` (peers and bloc dates) and `reviews/wave1/T1.6.md` (profile data). Also `reviews/wave1-report.md`.
+
+## Notes from the queue
+"From Gate 2 (DECISIONS.md, Gate 2, D9 and D11, approved Nov 18). G1.10 stays strict: the profile names the president (World Bank source) and nothing more about elections. Cut the election rules (direct vote, five-year term, two-term limit, 2016 referendum), 'elected in 2024' and the 24 March 2024 election event from those three charts and from analysis/s1/takeaways.md, and drop the self-contradicting 'no other election details' lines (candidate T3.1-1). content/s1.md is already strict, so change it only if it cites something you remove. Replace the ids G1.10, T1.5 and T1.6 in the notes of s1-facts-table, s1-income-peers, s1-income-timeline and s1-timeline-events with plain words. Edit the section's analysis scripts, never the chart JSON by hand, then re-run the section's run_all.py twice and confirm byte-identical output. Keep every structured "pending_clearance" field. Only reader-facing text (note, takeaway, titles, table cells) changes: say 'pending the professor's approval of <source>' or name the source and rule in plain words instead of an id. Do not touch app/ (the app-builder is wiring pages). Log candidate AI-CHECKS in reviews/ai-checks/<task id>.md. Keep a progress file at reviews/fix/<task id>.md."
+
+## Done when
+s1-facts-table, s1-timeline-events and s1-income-timeline carry no rules for electing the president, no 2024 election date and no 'no other election details' line, `analysis/s1/takeaways.md` matches, `scripts/find_internal_ids.py` lists no s1 chart, two runs of `analysis/s1/run_all.py` are byte-identical, `scripts/check_content.py s1` and `scripts/check_cited_numbers.py s1` pass, and `scripts/validate_charts.py` passes.
+
+Run all Python with `.venv/bin/python` (system python3 has no pandas). Record before and after hashes of every s1 chart in the progress file, and list exactly which charts changed and why. If a removed timeline event changes any number elsewhere (for example a count of events quoted in content/s1.md), fix the citing text.
+
+## Running in parallel with you this round
+- T3.5 (research-writer) is writing `content/home.md`. Do not edit it.
+- T4.2 (app-builder) is working in `app/`. Do not touch `app/`.
+- Touch only `analysis/s1/`, `charts/s1-*.json` (through the scripts), `content/s1.md` (only if needed), `reviews/fix/F-20261118-1.md` and `reviews/ai-checks/F-20261118-1.md`.
+
+Finish with a short report: charts changed, text removed, check results, and any candidates logged. Set Status: done in the progress file.
+```

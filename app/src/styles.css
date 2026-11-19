@@ -976,6 +976,21 @@ code {
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
+/* Shown when the reader moves away from the year the takeaway describes. */
+.year-slider-anchor {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  margin: 8px 0 0;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.btn.btn-small {
+  min-height: 32px;
+  padding: 3px 10px;
+  font-size: 13px;
+}
 
 /* ---------- From class ---------- */
 

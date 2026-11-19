@@ -18,8 +18,12 @@ Rules applied here:
   - Text facts come only from the brief's approved citations. Each one is checked against its quote and
     the script stops if a phrase is missing, so the table cannot drift away from its sources.
   - Every number is computed from WDI or read out of a quote by a pattern. None is typed.
-  - G1.10: the table names the president and says nothing more about elections (no Prime Minister's
-    name, no vote shares, seats or parties). A check below enforces it.
+  - G1.10, kept strict at Gate 2 (D9): the table names the president and says nothing more about
+    elections. The political system row says what the system is (a republic, its constitution, who holds
+    executive power) but gives no rules for electing the president (vote, term, term limit, the 2016
+    referendum) and no election date, and there is no Prime Minister's name, vote share, seat or party.
+    check_site_text in common.py enforces it on every row, the note and the takeaway.
+  - Gate 2, D11: reader-facing text says things in plain words, never with internal ids (G1.x, T1.x).
   - No source here is an official text under G1.9, so nothing is pending clearance. A check enforces it.
 Run: .venv/bin/python analysis/s1/profile.py
 """
@@ -30,7 +34,7 @@ import re
 
 import pandas as pd
 
-from common import (CLEAN, FOCUS, fmt, manifest_row, peers, rank_of, regions,
+from common import (CLEAN, FOCUS, check_site_text, fmt, manifest_row, peers, rank_of, regions,
                     regions_source, wdi_source, wdi_t16_source, write_chart, write_facts)
 
 SCRIPT = "analysis/s1/profile.py"
@@ -47,9 +51,6 @@ APPROVED_CODES = {
     "WTO-MEM": "WTO member page",
     "BCEAO-CFA": "BCEAO history of the CFA franc",
 }
-
-# G1.10: none of these may appear anywhere in the table.
-G110_BANNED = ["Sonko", "Prime Minister Ousmane", "PASTEF", "vote share", "seats", "first round"]
 
 
 # ----------------------------------------------------------------------------
@@ -276,38 +277,32 @@ def build() -> dict:
         "French, used by the state and the school system. Wolof is the language most people speak day to day.",
         cites)
 
-    # Political system
+    # Political system: what the system is, in the approved sources' words. G1.10 is strict (Gate 2, D9),
+    # so C17's quotes on how the president is elected (vote, term, term limit) and C18's 2016 referendum
+    # are not used.
     m, cites = cl.grab("C16", r"Constitution of the Republic of Senegal was adopted in (\w+) (\d{4})")
     const_month, const_year = m.group(1), m.group(2)
     cites += cl.need("C17", "Executive power is vested in the President of the Republic",
-                     "Government, led by a Prime Minister", "direct universal suffrage",
-                     "absolute majority of votes cast", "five years", "two consecutive terms")
-    m, c18 = cl.grab("C18", r"the (\d{4}) constitutional referendum")
-    referendum_year = m.group(1)
-    c18 += cl.need("C18", "seven to five years")
+                     "Government, led by a Prime Minister")
     m, c21 = cl.grab("C21", r"never experienced a military coup.*multi-party democracy in (\d{4})")
     multiparty_year = m.group(1)
     c21_year = cl.source_year[c21[0][0]]
     if not c21_year:
         raise ValueError("the source of claim C21 has no year in its name, rewrite the political system row")
-    facts.update({"constitution": f"{const_month} {const_year}", "referendum_year": referendum_year,
+    facts.update({"constitution": f"{const_month} {const_year}",
                   "multiparty_year": multiparty_year, "no_coup_source_year": c21_year})
     add("Political system",
         f"A republic under the constitution of {const_month} {const_year}. Executive power lies with the "
-        f"President and a government led by a Prime Minister. The President is elected by direct universal vote "
-        f"with an absolute majority of votes cast, for five years and at most two terms in a row (the "
-        f"{referendum_year} referendum cut the term from seven to five years). The World Bank noted in "
-        f"{c21_year} that Senegal has never had a military coup and has had multi-party democracy since "
-        f"{multiparty_year}.",
-        cites + c18 + c21)
+        f"President and a government led by a Prime Minister. The World Bank noted in {c21_year} that Senegal "
+        f"has never had a military coup and has had multi-party democracy since {multiparty_year}.",
+        cites + c21)
 
-    # President (G1.10: the name and nothing more about the election)
-    m, cites = cl.grab("C27", r"President (Bassirou Diomaye)(?: \w+)? (Faye) was elected on \w+ \d{1,2}, (\d{4})",
-                       code="WB-OV")
+    # President: the name and nothing more (G1.10, strict since Gate 2, D9). The World Bank quote also
+    # gives the election date, which this pattern does not read.
+    m, cites = cl.grab("C27", r"President (Bassirou Diomaye)(?: \w+)? (Faye)\b", code="WB-OV")
     president = f"{m.group(1)} {m.group(2)}"
-    president_year = m.group(3)
-    facts.update({"president": president, "president_elected_year": president_year})
-    add("President", f"{president}, elected in {president_year}.", cites)
+    facts.update({"president": president})
+    add("President", president, cites)
 
     # Currency and monetary policy
     m, cites = cl.grab("C49", r"(\d+),(\d+) FCFA = 1 euro")
@@ -352,11 +347,16 @@ def build() -> dict:
     facts["wto_area_km2"] = m.group(1)
     facts["wto_area_year"] = cl.source_year["WTO-TPR17"]
 
-    # G1.10 guard
-    flat = " ".join(" ".join(r) for r in rows)
-    hit = [b for b in G110_BANNED if b.lower() in flat.lower()]
-    if hit:
-        raise ValueError(f"G1.10: the facts table mentions {hit}")
+    # The note says bloc membership in config/peers.json was checked against BCEAO and the WTO's
+    # regional trade agreements database. Check that peers.json still says so.
+    verified = str(p["countries"][FOCUS].get("verified", ""))
+    if not ("BCEAO" in verified and "WTO RTA" in verified):
+        raise ValueError(f"config/peers.json no longer cites BCEAO and the WTO RTA database for Senegal's "
+                         f"blocs ({verified!r}), rewrite the s1-facts-table note")
+
+    # G1.10 guard (strict since Gate 2, D9): no election details in any row. write_chart checks it again.
+    for r in rows:
+        check_site_text(" ".join(r), f"s1-facts-table row {r[0]!r}")
     facts["rows"] = {r[0]: r[1] for r in rows}
     facts["table_rows"] = rows
     facts["claims_used"] = sorted({cid for r in rows for cid in re.findall(r"C\d{2}", r[2])})
@@ -376,18 +376,18 @@ def chart(facts: dict) -> None:
     )
     note = (
         "Text facts come only from approved sources cited in research/profile-brief.md (claim ids in brackets). "
-        "analysis/s1/profile.py checks each one against its quote in t16_brief_evidence.csv, which T1.6's script "
-        "matched to the saved source file. Numbers are computed from WDI or read out of those quotes. Capital, "
-        "region and income group come from the World Bank country metadata in regions.csv, and bloc membership "
-        "matches config/peers.json (verified by T1.5). Population "
+        "analysis/s1/profile.py checks each one against its quote in t16_brief_evidence.csv, and the profile "
+        "data script (scripts/t16_profile_data.py) matched every quote to the saved source file. Numbers are "
+        "computed from WDI or read out of those quotes. Capital, region and income group come from the World "
+        "Bank country metadata in regions.csv, and bloc membership matches config/peers.json, where it was "
+        "checked against BCEAO and the WTO's regional trade agreements database. Population "
         f"ranks: 1 = largest, among the {pr['global_n']} World Bank economies with a {pr['year']} value "
         f"(aggregates dropped), and the {pr['regional_n']} Sub-Saharan economies. Density = {w['density_year']} "
         f"population divided by {w['density_year']} land area. Sources differ. The World Bank country page gives "
         f"{facts['wb_page_population']} people without a year, against WDI's {fmt(w['pop'], 0)} for "
         f"{w['pop_year']}. The WTO's {facts['wto_area_year']} review gives an area of {facts['wto_area_km2']} km2, "
         f"against WDI's {fmt(w['surface_km2'], 0)}. Senegal's latest census (ANSD) is not in our clean data, so "
-        "WDI's estimate is used. By decision G1.10 the table names the president and gives no other election "
-        "details."
+        "WDI's estimate is used."
     )
     sources = [wdi_t16_source("SP.POP.TOTL"), wdi_t16_source("AG.SRF.TOTL.K2"),
                wdi_t16_source("AG.LND.TOTL.K2"), wdi_t16_source("SP.URB.TOTL.IN.ZS"),

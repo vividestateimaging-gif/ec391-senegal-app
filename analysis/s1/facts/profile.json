@@ -16,7 +16,6 @@
   "C15",
   "C16",
   "C17",
-  "C18",
   "C21",
   "C23",
   "C24",
@@ -42,7 +41,6 @@
   "year": 2025
  },
  "president": "Bassirou Diomaye Faye",
- "president_elected_year": "2024",
  "raw_files_used": [
   "data/raw/wdi/T1.6/country_SEN.json",
   "data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf",
@@ -52,7 +50,6 @@
   "data/raw/bceao/T1.6/bceao_histoire_du_franc_cfa.html",
   "data/raw/wto/T1.6/wto_senegal_member_page.htm"
  ],
- "referendum_year": "2016",
  "region": "Sub-Saharan Africa",
  "rows": {
   "Area": "196,710 km2 in total, of which 192,530 km2 is land (2024).",
@@ -63,10 +60,10 @@
   "Income group": "Lower middle income (current World Bank classification), in the World Bank's Sub-Saharan Africa region.",
   "Location": "On the Atlantic Ocean at the westernmost point of Africa and of the Sahel. Its position puts it close to European and North American markets and makes it a gateway for landlocked countries in West Africa. The climate is tropical and dry.",
   "Official language": "French, used by the state and the school system. Wolof is the language most people speak day to day.",
-  "Political system": "A republic under the constitution of January 2001. Executive power lies with the President and a government led by a Prime Minister. The President is elected by direct universal vote with an absolute majority of votes cast, for five years and at most two terms in a row (the 2016 referendum cut the term from seven to five years). The World Bank noted in 2020 that Senegal has never had a military coup and has had multi-party democracy since 1976.",
+  "Political system": "A republic under the constitution of January 2001. Executive power lies with the President and a government led by a Prime Minister. The World Bank noted in 2020 that Senegal has never had a military coup and has had multi-party democracy since 1976.",
   "Population": "18.9 million (2025), 5.7 times the 3.3 million of 1960. By population it ranks 22 of 48 in Sub-Saharan Africa and 68 of 217 worldwide (2025, 1 = largest).",
   "Population density": "96 people per km2 of land (2024).",
-  "President": "Bassirou Diomaye Faye, elected in 2024.",
+  "President": "Bassirou Diomaye Faye",
   "Regional blocs": "WAEMU, a customs union and monetary union of 8 countries, and ECOWAS.",
   "WTO membership": "Member since 1 January 1995, and of the GATT since 27 September 1963.",
   "Where people live": "55.8% live in towns and cities (2025), up from 22.6% in 1960. Nearly a quarter of the population lives in the Dakar region, which covers only 0.3% of the territory."
@@ -119,12 +116,12 @@
   ],
   [
    "Political system",
-   "A republic under the constitution of January 2001. Executive power lies with the President and a government led by a Prime Minister. The President is elected by direct universal vote with an absolute majority of votes cast, for five years and at most two terms in a row (the 2016 referendum cut the term from seven to five years). The World Bank noted in 2020 that Senegal has never had a military coup and has had multi-party democracy since 1976.",
-   "WTO Trade Policy Review (2017) [C16, C17], World Bank Country Partnership Framework (2020) [C18, C21]"
+   "A republic under the constitution of January 2001. Executive power lies with the President and a government led by a Prime Minister. The World Bank noted in 2020 that Senegal has never had a military coup and has had multi-party democracy since 1976.",
+   "WTO Trade Policy Review (2017) [C16, C17], World Bank Country Partnership Framework (2020) [C21]"
   ],
   [
    "President",
-   "Bassirou Diomaye Faye, elected in 2024.",
+   "Bassirou Diomaye Faye",
    "World Bank country overview [C27]"
   ],
   [

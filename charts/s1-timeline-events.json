@@ -1,6 +1,6 @@
 {
  "id": "s1-timeline-events",
- "title": "12 dates that shaped Senegal's economy, 1960-2025",
+ "title": "11 dates that shaped Senegal's economy, 1960-2025",
  "type": "table",
  "units": "constant 2015 US dollars per person and percent",
  "data": {
@@ -85,15 +85,6 @@
     1362.0,
     18.3,
     "World Bank Macro Poverty Outlook, World Bank WDI"
-   ],
-   [
-    "24 Mar 2024",
-    "Political transition",
-    "Bassirou Diomaye Faye wins the presidential election on 24 March 2024 and becomes Senegal's fifth president.",
-    "5. Oil, gas and a debt reckoning",
-    1518.0,
-    31.9,
-    "World Bank country overview, World Bank program information document"
    ],
    [
     "11 Jun 2024",
@@ -206,16 +197,6 @@
    "retrieved": "2026-11-07"
   },
   {
-   "name": "World Bank, Senegal country overview page",
-   "url": "https://www.worldbank.org/en/country/senegal/overview",
-   "retrieved": "2026-11-07"
-  },
-  {
-   "name": "World Bank, Program Information Document P510613 (23 Apr 2025)",
-   "url": "https://documents1.worldbank.org/curated/en/099042325235030909/pdf/P510613-fcae79c4-b620-4afd-9748-dd77bfd9581b.pdf",
-   "retrieved": "2026-11-07"
-  },
-  {
    "name": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (posted Sep 2026)",
    "url": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
    "retrieved": "2026-11-07"
@@ -228,6 +209,11 @@
   {
    "name": "World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume",
    "url": "https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank, Program Information Document P510613 (23 Apr 2025)",
+   "url": "https://documents1.worldbank.org/curated/en/099042325235030909/pdf/P510613-fcae79c4-b620-4afd-9748-dd77bfd9581b.pdf",
    "retrieved": "2026-11-07"
   },
   {
@@ -246,7 +232,7 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "12 dated events from t16_timeline_events.csv (T1.6). Each one is backed by quotes that T1.6's script checked against the saved source file. Real GDP per person is WDI NY.GDP.PCAP.KD in constant 2015 US dollars for the event's year. 'vs 1960' = income that year divided by the 1960 level, minus one. Phases follow research/profile-brief.md, section 6. The March 2024 entry names the president only, by decision G1.10. Full source titles, links and download dates are listed under the chart.",
+ "note": "11 dated events from t16_timeline_events.csv, the timeline file of our profile research (research/profile-brief.md). Each one is backed by quotes that the profile data script (scripts/t16_profile_data.py) checked against the saved source file. Real GDP per person is WDI NY.GDP.PCAP.KD in constant 2015 US dollars for the event's year. 'vs 1960' = income that year divided by the 1960 level, minus one. Phases follow research/profile-brief.md, section 6. Full source titles, links and download dates are listed under the chart.",
  "takeaway": "Income per person bottomed out in 1994, the year of the CFA franc devaluation, at 935 dollars, 19% below 1960. It climbed back above the 1960 level for good in 2014, 10 years before first oil, so the recovery did not come from oil.",
  "rubric_rows": [
   "1.2"

@@ -1,0 +1,153 @@
+{
+  "id": "fixture-variants",
+  "mock": true,
+  "section": "6",
+  "type": "line",
+  "title": "TEST FIXTURE: two sources per country and a median, with the switcher",
+  "units": "invented test units",
+  "data": {
+    "series": [
+      {
+        "name": "Senegal: test source A",
+        "iso3": "SEN",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "name": "Côte d'Ivoire: test source A",
+        "iso3": "CIV",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "name": "Senegal: test source B",
+        "iso3": "SEN",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "Côte d'Ivoire: test source B",
+        "iso3": "CIV",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Ghana: test source B",
+        "iso3": "GHA",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "Benin: test source B",
+        "iso3": "BEN",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "Median of test economies",
+        "x": [
+          2001,
+          2002,
+          2003,
+          2004,
+          2005
+        ],
+        "y": [
+          4,
+          4,
+          5,
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "TEST FIXTURE SOURCE: invented values",
+      "url": "https://example.org/test-fixture-not-real",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Test fixture for the render test. Every value is invented.",
+  "takeaway": "Test takeaway for this fixture. It says nothing about Senegal.",
+  "rubric_rows": [
+    "G5"
+  ],
+  "script": "app/tests/make_fixtures.py",
+  "x_label": "Year",
+  "y_label": "Invented share (test units)",
+  "peer_switcher": true
+}

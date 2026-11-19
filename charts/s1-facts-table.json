@@ -57,12 +57,12 @@
    ],
    [
     "Political system",
-    "A republic under the constitution of January 2001. Executive power lies with the President and a government led by a Prime Minister. The President is elected by direct universal vote with an absolute majority of votes cast, for five years and at most two terms in a row (the 2016 referendum cut the term from seven to five years). The World Bank noted in 2020 that Senegal has never had a military coup and has had multi-party democracy since 1976.",
-    "WTO Trade Policy Review (2017) [C16, C17], World Bank Country Partnership Framework (2020) [C18, C21]"
+    "A republic under the constitution of January 2001. Executive power lies with the President and a government led by a Prime Minister. The World Bank noted in 2020 that Senegal has never had a military coup and has had multi-party democracy since 1976.",
+    "WTO Trade Policy Review (2017) [C16, C17], World Bank Country Partnership Framework (2020) [C21]"
    ],
    [
     "President",
-    "Bassirou Diomaye Faye, elected in 2024.",
+    "Bassirou Diomaye Faye",
     "World Bank country overview [C27]"
    ],
    [
@@ -154,7 +154,7 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "Text facts come only from approved sources cited in research/profile-brief.md (claim ids in brackets). analysis/s1/profile.py checks each one against its quote in t16_brief_evidence.csv, which T1.6's script matched to the saved source file. Numbers are computed from WDI or read out of those quotes. Capital, region and income group come from the World Bank country metadata in regions.csv, and bloc membership matches config/peers.json (verified by T1.5). Population ranks: 1 = largest, among the 217 World Bank economies with a 2025 value (aggregates dropped), and the 48 Sub-Saharan economies. Density = 2024 population divided by 2024 land area. Sources differ. The World Bank country page gives 18,032,473 people without a year, against WDI's 18,931,966 for 2025. The WTO's 2017 review gives an area of 196,712 km2, against WDI's 196,710. Senegal's latest census (ANSD) is not in our clean data, so WDI's estimate is used. By decision G1.10 the table names the president and gives no other election details.",
+ "note": "Text facts come only from approved sources cited in research/profile-brief.md (claim ids in brackets). analysis/s1/profile.py checks each one against its quote in t16_brief_evidence.csv, and the profile data script (scripts/t16_profile_data.py) matched every quote to the saved source file. Numbers are computed from WDI or read out of those quotes. Capital, region and income group come from the World Bank country metadata in regions.csv, and bloc membership matches config/peers.json, where it was checked against BCEAO and the WTO's regional trade agreements database. Population ranks: 1 = largest, among the 217 World Bank economies with a 2025 value (aggregates dropped), and the 48 Sub-Saharan economies. Density = 2024 population divided by 2024 land area. Sources differ. The World Bank country page gives 18,032,473 people without a year, against WDI's 18,931,966 for 2025. The WTO's 2017 review gives an area of 196,712 km2, against WDI's 196,710. Senegal's latest census (ANSD) is not in our clean data, so WDI's estimate is used.",
  "takeaway": "Senegal is a republic of 18.9 million people (2025) on the Atlantic at Africa's westernmost point, with Dakar as its capital and French as its official language. Its population is 5.7 times its 1960 size, and more than half of its people now live in towns and cities.",
  "rubric_rows": [
   "1.1"

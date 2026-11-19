@@ -229,6 +229,12 @@ function checkData(type: ChartType, d: Obj, c: Obj, errors: string[], warnings: 
       if (s.dash !== undefined && !(DASHES as readonly string[]).includes(String(s.dash))) {
         warnings.push(`${where}.dash '${String(s.dash)}' is not a known line style, so the line is solid`)
       }
+      if (
+        s.style !== undefined &&
+        !(typeof s.style === 'string' && (/^(dashed|dotted|solid|dash-dot)$/i.test(s.style.trim()) || (DASHES as readonly string[]).includes(s.style.trim())))
+      ) {
+        warnings.push(`${where}.style '${String(s.style)}' is not "dashed", "dotted" or "solid", so it is ignored`)
+      }
       for (const k of ['forecast', 'preliminary']) {
         if (s[k] !== undefined && typeof s[k] !== 'boolean') warnings.push(`${where}.${k} must be true or false`)
       }

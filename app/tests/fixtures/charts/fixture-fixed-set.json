@@ -1,0 +1,87 @@
+{
+  "id": "fixture-fixed-set",
+  "mock": true,
+  "section": "6",
+  "type": "bar",
+  "title": "TEST FIXTURE: a fixed set of economies, two outside the peer list",
+  "units": "invented test units",
+  "data": {
+    "series": [
+      {
+        "name": "Senegal",
+        "iso3": "SEN",
+        "x": [
+          "Measure one",
+          "Measure two"
+        ],
+        "y": [
+          3,
+          4
+        ]
+      },
+      {
+        "name": "Côte d'Ivoire",
+        "iso3": "CIV",
+        "x": [
+          "Measure one",
+          "Measure two"
+        ],
+        "y": [
+          2,
+          5
+        ]
+      },
+      {
+        "name": "Nigeria",
+        "iso3": "NGA",
+        "x": [
+          "Measure one",
+          "Measure two"
+        ],
+        "y": [
+          4,
+          1
+        ]
+      },
+      {
+        "name": "South Africa",
+        "iso3": "ZAF",
+        "x": [
+          "Measure one",
+          "Measure two"
+        ],
+        "y": [
+          5,
+          2
+        ]
+      },
+      {
+        "name": "Median of the test set",
+        "x": [
+          "Measure one",
+          "Measure two"
+        ],
+        "y": [
+          3.5,
+          3
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "TEST FIXTURE SOURCE: invented values",
+      "url": "https://example.org/test-fixture-not-real",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Test fixture for the render test. Every value is invented.",
+  "takeaway": "Test takeaway for this fixture. It says nothing about Senegal.",
+  "rubric_rows": [
+    "G5"
+  ],
+  "script": "app/tests/make_fixtures.py",
+  "x_label": "Invented measure",
+  "y_label": "Invented value (test units)",
+  "peer_switcher": true
+}

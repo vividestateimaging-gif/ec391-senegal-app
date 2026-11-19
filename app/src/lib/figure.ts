@@ -3,7 +3,8 @@
 // the plot, values first in tooltips, no zoom or drag (so phones can scroll).
 //
 // Optional chart fields drawn here (app/README.md lists them all):
-//   series[].dash          line style. In bar charts a dashed series is a line over the bars.
+//   series[].dash          line style ("style": "dashed" also works). In bar charts a dashed
+//                          series is a line over the bars.
 //   series[].mode          "lines", "markers" or "lines+markers".
 //   series[].forecast      outlook series, dotted.
 //   series[].preliminary   continues the series with the same iso3 (same color, dotted).
@@ -25,7 +26,7 @@ import {
   withAlpha,
 } from './colors'
 import { escapePlotly, formatDateText, formatNumber, isYearLike, listValues } from './format'
-import { asDash, type SeriesStyle } from './peers'
+import { ownDash, type SeriesStyle } from './peers'
 import type {
   Cell,
   ChartEvent,
@@ -925,7 +926,7 @@ function buildSeries(chart: SeriesChart, opts: FigureOptions): Part {
 
   const word = prelim ? (prelim.forecastOnly ? 'estimate or forecast' : 'preliminary') : ''
   // A series with its own dash is a line drawn over the bars (vertical bars only).
-  const asLine = (s: XYSeries) => !horizontal && !!asDash(s.dash) && asDash(s.dash) !== 'solid'
+  const asLine = (s: XYSeries) => !horizontal && !!ownDash(s) && ownDash(s) !== 'solid'
   const data: PlotObj[] = picked.flatMap(({ s, style }, k): PlotObj[] => {
     if (asLine(s)) return lineTraces(s, style, { prelim, endLabels: false, everyPoint: true, group: `series-${k}` })
     const name = escapePlotly(s.name)
@@ -1085,6 +1086,27 @@ export function sortedFrameKeys(chart: HeatmapChart): string[] {
   return keys.sort((a, b) => (isYearLike(a) && isYearLike(b) ? Number(a) - Number(b) : a.localeCompare(b)))
 }
 
+/**
+ * Where the year slider starts, so the chart opens on the year its takeaway
+ * describes: a frame the takeaway names (the one equal to data.z when it names
+ * several, else the latest it names), else the frame equal to data.z, else the
+ * last frame. "fromTakeaway" is true when the takeaway chose it.
+ */
+export function startFrame(chart: HeatmapChart, keys: string[]): { index: number; fromTakeaway: boolean } {
+  if (!keys.length) return { index: 0, fromTakeaway: false }
+  const frames = chart.data.frames ?? {}
+  const zText = JSON.stringify(chart.data.z)
+  const zIndex = keys.findIndex((k) => JSON.stringify(frames[k]) === zText)
+  const named = keys
+    .map((k, i) => ({ k, i }))
+    .filter(({ k }) => new RegExp(`(^|[^0-9A-Za-z])${k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^0-9A-Za-z])`).test(chart.takeaway))
+  if (named.length) {
+    const pick = named.find((v) => v.i === zIndex) ?? named[named.length - 1]
+    return { index: pick.i, fromTakeaway: true }
+  }
+  return { index: zIndex >= 0 ? zIndex : keys.length - 1, fromTakeaway: false }
+}
+
 function buildHeatmap(chart: HeatmapChart, opts: FigureOptions): Part {
   const { narrow } = opts
   const d = chart.data
@@ -1103,10 +1125,47 @@ function buildHeatmap(chart: HeatmapChart, opts: FigureOptions): Part {
   }
   const text = z.map((row) => row.map(formatNumber))
   const cells = d.x.length * d.y.length
+  // With the year slider, the year shown is part of the figure itself (color
+  // bar title and tooltips), so a saved image or a tooltip always says it.
+  const shownYear = opts.frameKey && frames[opts.frameKey] ? opts.frameKey : null
+  const rawScaleTitle = shownYear ? `${chart.units}, ${shownYear}` : chart.units
   const layout = baseLayout(narrow)
   layout.hovermode = 'closest'
   layout.xaxis = { ...axis(chart.x_label, { narrow, category: true }), showline: false, ticks: '' }
   layout.yaxis = { ...axis(chart.y_label, { narrow, category: true, reversed: true }), showline: false, ticks: '' }
+
+  // Phones: long row names ("HS 28 Inorganic chemicals (phosphoric acid)")
+  // wrap onto short lines, so the cells keep room for their numbers.
+  const rowNames = d.y.map(String)
+  const wrapAt = 22
+  let rowHeight = narrow ? 34 : 40
+  let labelChars = Math.max(0, ...rowNames.map((r) => r.length))
+  // Width of one character of the row names, in pixels (12px desktop, 10px phone).
+  let charWidth = narrow ? 5.6 : 6.4
+  if (narrow && labelChars > wrapAt) {
+    const wrapped = rowNames.map((r) => wrapLabel(r, wrapAt))
+    const lines = Math.max(...wrapped.map((w) => w.split('<br>').length))
+    Object.assign(layout.yaxis as PlotObj, {
+      tickmode: 'array',
+      tickvals: rowNames,
+      ticktext: wrapped,
+      tickfont: { size: 10, color: INK.muted },
+    })
+    rowHeight = Math.max(rowHeight, 12 * lines + 8)
+    labelChars = Math.max(...wrapped.flatMap((w) => w.split('<br>').map((l) => l.length)))
+    charWidth = 5.0
+  }
+  // Numbers go in the cells in a size that fits the longest one in any year,
+  // so a long value such as 0.0000345 is never cut to a different-looking
+  // number at the edge. Below 8px they are left out (the tooltips and the
+  // table view always have them).
+  const plotWidth = (narrow ? 344 : 720) - labelChars * charWidth - 42
+  const cellWidth = plotWidth / Math.max(1, d.x.length)
+  const longest = Math.max(1, ...every.map((v) => formatNumber(v).length))
+  const cellFont = Math.min(narrow ? 10 : 12, Math.floor((cellWidth - 4) / (longest * 0.56)))
+  const cellText = cells <= 150 && cellFont >= 8
+  // On phones the color bar lies flat above the cells, so its title wraps to their width.
+  const scaleTitle = narrow ? wrapLabel(rawScaleTitle, Math.max(20, Math.floor(plotWidth / 6.2))) : escapePlotly(rawScaleTitle)
 
   const colorbar: PlotObj = narrow
     ? {
@@ -1118,14 +1177,14 @@ function buildHeatmap(chart: HeatmapChart, opts: FigureOptions): Part {
         len: 1,
         thickness: 10,
         outlinewidth: 0,
-        title: { text: escapePlotly(chart.units), side: 'top', font: { size: 11, color: INK.secondary } },
+        title: { text: scaleTitle, side: 'top', font: { size: 11, color: INK.secondary } },
         tickfont: { size: 11, color: INK.muted },
       }
     : {
         thickness: 12,
         outlinewidth: 0,
         len: 1,
-        title: { text: escapePlotly(chart.units), side: 'right', font: { size: 12, color: INK.secondary } },
+        title: { text: scaleTitle, side: 'right', font: { size: 12, color: INK.secondary } },
         tickfont: { size: 11, color: INK.muted },
       }
 
@@ -1142,15 +1201,15 @@ function buildHeatmap(chart: HeatmapChart, opts: FigureOptions): Part {
       ygap: 2,
       hoverongaps: false,
       text,
-      texttemplate: cells <= 150 ? '%{text}' : undefined,
-      textfont: { size: narrow ? 10 : 12, family: FONT_STACK },
+      texttemplate: cellText ? '%{text}' : undefined,
+      textfont: { size: cellFont, family: FONT_STACK },
       colorbar,
       hovertemplate:
         `${escapePlotly(chart.y_label ?? '')}: %{y}<br>${escapePlotly(chart.x_label ?? '')}: %{x}` +
-        `<br><b>%{text}</b> ${escapePlotly(chart.units)}<extra></extra>`,
+        `<br><b>%{text}</b> ${escapePlotly(chart.units)}${shownYear ? ` in ${escapePlotly(shownYear)}` : ''}<extra></extra>`,
     },
   ]
-  const height = Math.min(760, Math.max(narrow ? 300 : 320, d.y.length * (narrow ? 34 : 40) + 150))
+  const height = Math.min(narrow ? 1100 : 760, Math.max(narrow ? 300 : 320, d.y.length * rowHeight + 150))
   const columns = [chart.y_label ?? '', ...d.x.map(String)]
   const rows: Cell[][] = d.y.map((y, i) => [String(y), ...(z[i] ?? [])])
   const when = opts.frameKey ? ` Showing ${opts.frameKey}.` : ''

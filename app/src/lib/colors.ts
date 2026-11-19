@@ -34,6 +34,31 @@ export const SERIES_SYMBOLS = [
 export const AGGREGATE_COLOR = '#6b6a65'
 export const AGGREGATE_DASHES = ['dash', 'dot', 'dashdot'] as const
 
+/**
+ * Line styles for several series of one country or one measure group, in
+ * order: the first is solid, the next dashed, then dotted (lib/peers.ts).
+ */
+export const VARIANT_DASHES = ['solid', 'dash', 'dot', 'dashdot', 'longdash', 'longdashdot'] as const
+
+/**
+ * How much black is mixed into a color when two series would otherwise look
+ * the same (same color and same line style, or two bars of one color). These
+ * are darker versions of the palette colors, not new colors, so the palette
+ * check above still holds, and darker means more contrast on white.
+ */
+export const SHADE_STEPS = [0, 0.3, 0.5] as const
+
+/** Mix a #rrggbb color with black. t = 0 keeps it, t = 1 is black. */
+export function darken(hex: string, t: number): string {
+  const m = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex)
+  if (!m || t <= 0) return hex
+  const ch = (v: string) =>
+    Math.round(parseInt(v, 16) * (1 - Math.min(1, t)))
+      .toString(16)
+      .padStart(2, '0')
+  return `#${ch(m[1])}${ch(m[2])}${ch(m[3])}`
+}
+
 /** Series beyond the eighth color fold into this gray (see console warning). */
 export const OVERFLOW_COLOR = '#858480'
 

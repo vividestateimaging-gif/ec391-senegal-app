@@ -59,6 +59,8 @@ export interface XYSeries {
    * series with a dash is drawn as a line over the bars (s9-inflation-gap).
    */
   dash?: string
+  /** Older spelling of "dash" in some files: "dashed", "dotted" or "solid" (s3-fuel-export-share). */
+  style?: string
   /** Optional: the series is an outlook or forecast (s9 World Bank lines). Drawn dotted. */
   forecast?: boolean
   /**

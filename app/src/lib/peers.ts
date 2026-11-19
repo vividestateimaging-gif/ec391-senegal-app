@@ -1,5 +1,30 @@
-// Reads config/peers.json and decides each series' color, so a country keeps
-// the same color on every chart and when the peer switcher changes.
+// Reads config/peers.json and decides each series' color and line style, so a
+// country keeps the same color on every chart and when the peer switcher
+// changes. The rules, in plain words (app/README.md has the same list):
+//
+// 1. On a chart that compares economies (two or more iso3 codes, regional and
+//    world aggregates included), the color names the economy. Senegal is blue,
+//    the default peers keep fixed colors, other countries take the switcher
+//    colors. Senegal's blue is never given to another country.
+// 2. Aggregates (the regional aggregate, WLD, SSA, SSF and the blocs listed in
+//    peers.json, such as WAEMU) are gray with a dash pattern. On such a chart,
+//    series without an iso3 (medians, class benchmarks, fitted lines,
+//    "not specified") are gray references too.
+// 3. Several series of one economy keep its color and differ by line style.
+//    Names written "Economy: variant" give the same variant the same style in
+//    every economy (TiVA solid and Eora dashed for every country).
+// 4. On a chart about one economy (every series has the same iso3, or none
+//    has one), the series are measures or parts of a whole, so the color names
+//    the measure, in the palette's checked order, starting with the economy's
+//    own color. Line series named "Group: variant" or "Group (qualifier)"
+//    share the group's color and differ by line style (imports in one color,
+//    exports in another). The lower and upper edges of a band take the color
+//    of the line before them.
+// 5. A "dash" (or the older "style": "dashed") in the chart file wins. Forecast
+//    and preliminary series are dotted. A series flagged "preliminary"
+//    continues the earlier series with the same iso3 and keeps its color.
+// 6. Two series that would still look the same (same color and line style, or
+//    two bars of one color) get a darker shade of that color.
 
 import {
   AGGREGATE_COLOR,
@@ -7,6 +32,9 @@ import {
   OVERFLOW_COLOR,
   SERIES_COLORS,
   SERIES_SYMBOLS,
+  SHADE_STEPS,
+  VARIANT_DASHES,
+  darken,
 } from './colors'
 import { DASHES, type Dash } from './types'
 import { isObj } from './validate'
@@ -21,6 +49,8 @@ export interface PeersConfig {
   focus: string
   defaultPeers: string[]
   aggregate: { code: string; name: string } | null
+  /** Bloc codes from "bloc_facts" (WAEMU, ECOWAS, AES). A series with one of them as its iso3 is a group, drawn gray. */
+  blocs: string[]
   countries: Record<string, PeerCountry>
 }
 
@@ -29,6 +59,9 @@ export const FALLBACK_FOCUS = 'SEN'
 
 /** Codes always treated as aggregates (drawn gray and dashed), besides the one in peers.json. */
 const KNOWN_AGGREGATES = ['WLD', 'SSF', 'SSA']
+
+/** Short names for the switcher, so "World" is never listed as the region. */
+const AGGREGATE_NAMES: Record<string, string> = { WLD: 'World', SSF: 'Sub-Saharan Africa', SSA: 'Sub-Saharan Africa' }
 
 const SLOT_COUNT = SERIES_COLORS.length
 
@@ -62,7 +95,8 @@ export function parsePeers(raw: unknown): PeersConfig | null {
       name: typeof raw.regional_aggregate.name === 'string' ? raw.regional_aggregate.name : raw.regional_aggregate.code,
     }
   }
-  return { focus, defaultPeers, aggregate, countries }
+  const blocs = isObj(raw.bloc_facts) ? Object.keys(raw.bloc_facts).map((b) => b.toUpperCase()) : []
+  return { focus, defaultPeers, aggregate, blocs, countries }
 }
 
 export function focusCode(peers: PeersConfig | null): string {
@@ -81,7 +115,14 @@ export function regionName(peers: PeersConfig | null): string {
 export function isAggregate(code: string | undefined, peers: PeersConfig | null): boolean {
   if (!code) return false
   const c = code.toUpperCase()
-  return c === peers?.aggregate?.code || KNOWN_AGGREGATES.includes(c)
+  return c === peers?.aggregate?.code || KNOWN_AGGREGATES.includes(c) || (peers?.blocs ?? []).includes(c)
+}
+
+/** The name the switcher shows for an aggregate: "Sub-Saharan Africa", "World", "WAEMU", else the series name. */
+export function aggregateName(code: string, peers: PeersConfig | null, fallback: string): string {
+  const c = code.toUpperCase()
+  if (peers?.aggregate && c === peers.aggregate.code) return peers.aggregate.name
+  return AGGREGATE_NAMES[c] ?? ((peers?.blocs ?? []).includes(c) ? c : fallback)
 }
 
 /** Color slots that belong to one country everywhere: focus first, then the default peers. */
@@ -104,6 +145,7 @@ export interface SeriesStyle {
   color: string
   symbol: string
   dash: Dash
+  /** Gray series: aggregates and references. */
   aggregate: boolean
   overflow: boolean
 }
@@ -113,10 +155,21 @@ export interface StyleInput {
   iso3?: string
   /** Optional line style from the chart file ("dot", "dash", ...). */
   dash?: unknown
+  /** Older spelling some chart files use instead of "dash": "dashed", "dotted" or "solid". */
+  style?: unknown
   /** Forecast series are dotted unless they set their own dash. */
   forecast?: unknown
   /** A preliminary series continues the earlier series with the same iso3 and keeps its color. */
   preliminary?: unknown
+}
+
+export interface StyleOptions {
+  /** Which series are drawn now (peer switcher). Hidden series get a style but take no color. */
+  visible?: readonly boolean[]
+  /** Color slots the peer switcher handed out, by iso3. */
+  dynamic?: ReadonlyMap<string, number>
+  /** "bar" for bar and stacked bar charts: bars have no line style, so look-alikes differ by shade. */
+  marks?: 'line' | 'bar'
 }
 
 /** Stable key for a series: its ISO3 code when present, otherwise its name. */
@@ -124,10 +177,24 @@ export function seriesKey(s: StyleInput): string {
   return s.iso3 ? s.iso3.toUpperCase() : `name:${s.name}`
 }
 
-const looksLikeIso3 = (code: string | undefined) => !!code && /^[A-Za-z]{3}$/.test(code)
-
 export function asDash(v: unknown): Dash | null {
   return typeof v === 'string' && (DASHES as readonly string[]).includes(v) ? (v as Dash) : null
+}
+
+const STYLE_WORDS: Record<string, Dash> = { dashed: 'dash', dotted: 'dot', solid: 'solid', 'dash-dot': 'dashdot' }
+
+/** The line style the chart file asks for: "dash" first, then the older "style" word. */
+export function ownDash(s: { dash?: unknown; style?: unknown }): Dash | null {
+  const d = asDash(s.dash)
+  if (d) return d
+  if (typeof s.style !== 'string') return null
+  const w = s.style.trim().toLowerCase()
+  return STYLE_WORDS[w] ?? asDash(w)
+}
+
+/** "95% band, lower", "upper bound": one edge of a band around the line before it. */
+export function isBandEdge(name: string): boolean {
+  return /\b(lower|upper)\b/i.test(name) && /\b(band|bound|bounds|interval|ci|confidence)\b/i.test(name)
 }
 
 /**
@@ -142,83 +209,170 @@ function continuationOf(series: StyleInput[]): number[] {
   })
 }
 
-/**
- * Assign a style to each series. Rules:
- * focus and default peers keep fixed colors, aggregates are gray and dashed,
- * countries picked in the switcher keep the slot they were given, other
- * countries take the switcher pool first, and non-country series (for example
- * "Exports" and "Imports") take colors in palette order. A series flagged
- * "preliminary" keeps the color of the series it continues. A "dash" in the
- * chart file wins over the default line style, and forecasts are dotted.
- */
-export function assignStyles(
-  series: StyleInput[],
-  peers: PeersConfig | null,
-  dynamic: ReadonlyMap<string, number> = new Map(),
-): SeriesStyle[] {
-  const base = assignBaseStyles(series, peers, dynamic)
-  return series.map((s, i) => {
-    const own = asDash(s.dash)
-    const dash: Dash = own ?? (s.forecast === true || s.preliminary === true ? 'dot' : base[i].dash)
-    return { ...base[i], dash }
-  })
+const econOf = (s: StyleInput): string | null => (s.iso3 && s.iso3.trim() ? s.iso3.trim().toUpperCase() : null)
+
+/** The "variant" part of "Economy: variant", lower case, or null. */
+function variantLabel(name: string): string | null {
+  const k = name.indexOf(': ')
+  return k > 0 ? name.slice(k + 2).trim().toLowerCase() : null
 }
 
-function assignBaseStyles(
-  series: StyleInput[],
-  peers: PeersConfig | null,
-  dynamic: ReadonlyMap<string, number>,
-): SeriesStyle[] {
-  const fixed = fixedSlots(peers)
-  const pool = dynamicSlotPool(peers)
-  const slots: (number | null)[] = series.map(() => null)
-  const used = new Set<number>()
-  const styles: (SeriesStyle | null)[] = series.map(() => null)
+/** The measure a line series belongs to: "Imports" in "Imports: BACI", "Overall fiscal balance" in "Overall fiscal balance (IMF WEO)". */
+function measureGroup(name: string): string {
+  const colon = name.indexOf(': ')
+  if (colon > 0) return name.slice(0, colon).trim().toLowerCase()
+  const paren = name.indexOf(' (')
+  if (paren > 0) return name.slice(0, paren).trim().toLowerCase()
+  return name.trim().toLowerCase()
+}
+
+type Kind = 'country' | 'gray' | 'measure'
+
+/** Assign a color, marker and line style to every series (see the rules at the top of this file). */
+export function assignStyles(series: StyleInput[], peers: PeersConfig | null, opts: StyleOptions = {}): SeriesStyle[] {
+  const n = series.length
+  const dynamic = opts.dynamic ?? new Map<string, number>()
+  const bars = opts.marks === 'bar'
   const continues = continuationOf(series)
-  let aggIndex = 0
+  const roots = series.map((_, i) => i).filter((i) => continues[i] < 0)
+  const shown = (i: number) => opts.visible?.[i] ?? true
 
-  series.forEach((s, i) => {
-    if (continues[i] >= 0) return
-    const key = seriesKey(s)
-    if (isAggregate(s.iso3, peers)) {
-      styles[i] = {
-        color: AGGREGATE_COLOR,
-        symbol: 'circle-open',
-        dash: AGGREGATE_DASHES[aggIndex++ % AGGREGATE_DASHES.length],
-        aggregate: true,
-        overflow: false,
-      }
-      return
-    }
-    const slot = fixed.get(key) ?? dynamic.get(key)
-    if (slot !== undefined && !used.has(slot)) {
-      slots[i] = slot
-      used.add(slot)
-    }
-  })
+  const economies = [...new Set(roots.map((i) => econOf(series[i])).filter((e): e is string => e !== null))]
+  const comparing = economies.length >= 2
+  const anyEconomy = economies.length > 0
 
-  const take = (order: number[]) => order.find((n) => !used.has(n))
-  series.forEach((s, i) => {
-    if (continues[i] >= 0 || styles[i] || slots[i] !== null) return
-    const isCountry = looksLikeIso3(s.iso3)
-    const order = isCountry
-      ? [...pool, ...Array.from({ length: SLOT_COUNT }, (_, n) => n)]
-      : Array.from({ length: SLOT_COUNT }, (_, n) => n)
-    const slot = take(order)
-    if (slot !== undefined) {
-      slots[i] = slot
-      used.add(slot)
+  // 1. Groups: series in one group share a color.
+  const group: string[] = new Array(n).fill('')
+  const kind: Kind[] = new Array(n).fill('measure')
+  const band = series.map((s) => isBandEdge(s.name))
+  let lastLine = -1
+  for (const i of roots) {
+    const s = series[i]
+    if (band[i] && lastLine >= 0) {
+      group[i] = group[lastLine]
+      kind[i] = kind[lastLine]
+      continue
     }
-  })
-
-  const styleAt = (i: number): SeriesStyle => {
-    const existing = styles[i]
-    if (existing) return existing
-    const slot = slots[i]
-    if (slot === null) {
-      return { color: OVERFLOW_COLOR, symbol: 'circle', dash: 'solid', aggregate: false, overflow: true }
+    lastLine = i
+    const econ = econOf(s)
+    if (econ === null && anyEconomy) {
+      group[i] = 'ref'
+      kind[i] = 'gray'
+    } else if (comparing && econ !== null) {
+      group[i] = `econ:${econ}`
+      kind[i] = isAggregate(econ, peers) ? 'gray' : 'country'
+    } else {
+      // One economy (or none): each bar series is its own measure, line series group by name.
+      group[i] = bars && !ownDash(s) ? `self:${i}` : `measure:${measureGroup(s.name)}`
+      kind[i] = 'measure'
     }
-    return { color: SERIES_COLORS[slot], symbol: SERIES_SYMBOLS[slot], dash: 'solid', aggregate: false, overflow: false }
   }
-  return series.map((_, i) => (continues[i] >= 0 ? { ...styleAt(continues[i]), overflow: false } : styleAt(i)))
+  const groupShown = (g: string) => series.some((_, i) => shown(i) && (group[i] === g || (continues[i] >= 0 && group[continues[i]] === g)))
+
+  // 2. Variant number of each series inside its group (0 first). Labels after
+  //    "Economy: " line variants up across economies.
+  const useLabels = comparing && roots.some((i) => group[i].startsWith('econ:') && variantLabel(series[i].name) !== null)
+  const labels: string[] = []
+  const counts = new Map<string, number>()
+  const variant: number[] = new Array(n).fill(0)
+  const labeled: boolean[] = new Array(n).fill(false)
+  for (const i of roots) {
+    if (band[i]) continue
+    const count = counts.get(group[i]) ?? 0
+    counts.set(group[i], count + 1)
+    const label = useLabels && group[i].startsWith('econ:') ? variantLabel(series[i].name) : null
+    if (label !== null) {
+      if (!labels.includes(label)) labels.push(label)
+      variant[i] = labels.indexOf(label)
+      labeled[i] = true
+    } else {
+      variant[i] = count
+    }
+  }
+
+  // 3. Color slots per group.
+  const fixed = fixedSlots(peers)
+  const focus = focusCode(peers)
+  const pool = dynamicSlotPool(peers)
+  const slotOf = new Map<string, number>()
+  const used = new Set<number>()
+  const take = (g: string, order: number[]) => {
+    const slot = order.find((s) => !used.has(s))
+    if (slot === undefined) return
+    slotOf.set(g, slot)
+    used.add(slot)
+  }
+  // a) Countries with a fixed or switcher slot keep it, drawn or not, so no
+  //    one else takes a hidden peer's color.
+  for (const i of roots) {
+    if (kind[i] !== 'country' || slotOf.has(group[i])) continue
+    const econ = group[i].slice('econ:'.length)
+    const slot = fixed.get(econ) ?? dynamic.get(econ)
+    if (slot !== undefined && !used.has(slot)) {
+      slotOf.set(group[i], slot)
+      used.add(slot)
+    }
+  }
+  // b) Other drawn countries: switcher colors first, then the colors of
+  //    default peers that are not on this chart. Never Senegal's blue.
+  const focusSlot = fixed.get(focus) ?? 0
+  const spare = [...pool, ...[...fixed.values()].filter((s) => s !== focusSlot)]
+  for (const i of roots) {
+    if (kind[i] !== 'country' || slotOf.has(group[i]) || !groupShown(group[i])) continue
+    take(group[i], spare)
+  }
+  // c) Measures: palette order from the economy's own color.
+  const only = economies.length === 1 ? economies[0] : null
+  const start = only !== null ? (fixed.get(only) ?? 0) : 0
+  const measureOrder = [start, ...Array.from({ length: SLOT_COUNT }, (_, s) => s).filter((s) => s !== start)]
+  if (only !== null && only !== focus) measureOrder.push(...measureOrder.splice(measureOrder.indexOf(focusSlot), 1))
+  for (const i of roots) {
+    if (kind[i] !== 'measure' || slotOf.has(group[i])) continue
+    take(group[i], measureOrder)
+  }
+
+  // 4. Base style and line style per series.
+  const styles: SeriesStyle[] = new Array(n)
+  let grayDash = 0
+  for (const i of roots) {
+    const s = series[i]
+    const own = ownDash(s)
+    const soft: Dash | null = own ?? (s.forecast === true || s.preliminary === true ? 'dot' : null)
+    if (kind[i] === 'gray') {
+      let dash: Dash
+      if (soft) dash = soft
+      else if (band[i]) dash = 'dot'
+      else if (labeled[i]) dash = VARIANT_DASHES[variant[i] % VARIANT_DASHES.length]
+      else dash = AGGREGATE_DASHES[grayDash++ % AGGREGATE_DASHES.length]
+      styles[i] = { color: AGGREGATE_COLOR, symbol: 'circle-open', dash, aggregate: true, overflow: false }
+      continue
+    }
+    const slot = slotOf.get(group[i])
+    const dash: Dash = soft ?? (band[i] ? 'dot' : VARIANT_DASHES[variant[i] % VARIANT_DASHES.length])
+    styles[i] =
+      slot === undefined
+        ? { color: OVERFLOW_COLOR, symbol: 'circle', dash, aggregate: false, overflow: true }
+        : { color: SERIES_COLORS[slot], symbol: SERIES_SYMBOLS[slot], dash, aggregate: false, overflow: false }
+  }
+
+  // 5. Look-alikes get a darker shade: same color and line style (lines), or
+  //    same color (bars). Band edges are meant to match, so they are skipped.
+  //    This does not depend on what the switcher shows, so a line never
+  //    changes shade when another country is added or removed.
+  const taken = new Map<string, number>()
+  for (const i of roots) {
+    if (band[i] || styles[i].overflow) continue
+    const asBar = bars && !ownDash(series[i])
+    const look = asBar ? `bar|${styles[i].color}` : `line|${styles[i].color}|${styles[i].dash}`
+    const k = taken.get(look) ?? 0
+    taken.set(look, k + 1)
+    if (k > 0) styles[i] = { ...styles[i], color: darken(styles[i].color, SHADE_STEPS[Math.min(k, SHADE_STEPS.length - 1)]) }
+  }
+
+  // 6. Continuations keep the color of the series they continue, dotted unless they set a dash.
+  return series.map((s, i) => {
+    if (continues[i] < 0) return styles[i]
+    const base = styles[continues[i]]
+    return { ...base, dash: ownDash(s) ?? 'dot', overflow: false }
+  })
 }

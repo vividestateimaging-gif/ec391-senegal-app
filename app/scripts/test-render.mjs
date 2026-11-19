@@ -9,6 +9,12 @@
 //    linked sources and takeaway, that broken files show the error box, that
 //    the peer switcher, year slider, page text, From class boxes, routing and
 //    the phone menu work, and that the browser console has no errors.
+//    The control checks (T4.2) run on test fixtures and on every real chart
+//    file with "peer_switcher" or "year_slider", on whichever page shows it:
+//    which charts get a picker (worked out here from the file and peers.json),
+//    the default view, every chip, "Senegal only", "Default view", country
+//    colors, preliminary marks, every slider year, and that the labels, units,
+//    note, sources, takeaway and rank stay on screen.
 // 3. Saves screenshots in test-output/ and restores the normal public/data.
 //
 // Needs Chrome or Chromium. Set CHROME_PATH if it is not found.
@@ -34,6 +40,19 @@ const results = []
 function check(name, ok, detail = '') {
   results.push({ name, ok: !!ok })
   console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}${!ok && detail ? `\n        got: ${detail}` : ''}`)
+}
+
+/**
+ * Screenshots are for review by eye, not checks. On a busy machine a long
+ * page can take minutes to capture, so a capture that fails leaves a note
+ * instead of stopping the run before the remaining checks.
+ */
+async function shot(target, opts) {
+  try {
+    await target.screenshot(opts)
+  } catch (e) {
+    console.log(`NOTE  screenshot ${path.basename(opts.path)} not saved: ${String(e?.message ?? e).split('\n')[0]}`)
+  }
 }
 
 function findChrome() {
@@ -64,6 +83,10 @@ async function openPage(browser, { mobile = false } = {}) {
       ? { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true }
       : { viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 },
   )
+  // Generous limits for clicks and screenshots: on a busy machine (other
+  // agents building at the same time) a long page can take more than
+  // Playwright's 30 seconds. A limit is not a check, so this weakens nothing.
+  context.setDefaultTimeout(90000)
   const page = await context.newPage()
   const errors = []
   page.on('console', (m) => {
@@ -81,7 +104,7 @@ async function waitCharts(page, ids) {
         return f && (f.dataset.state === 'ready' || f.dataset.state === 'error')
       }),
     ids,
-    { timeout: 30000 },
+    { timeout: 90000 },
   )
 }
 
@@ -132,6 +155,7 @@ async function inspect(page, id) {
       tableText: txt('.table-scroll tbody'),
       switcher: !!q('.peer-switcher'),
       switcherOpen: q('.peer-switcher')?.open ?? null,
+      switcherSummary: txt('.peer-switcher summary'),
       slider: !!q('.year-slider input[type=range]'),
       sliderValue: txt('.year-slider-value'),
       rank: txt('.chart-rank'),
@@ -146,8 +170,24 @@ async function inspect(page, id) {
 const names = (info) => info.traces.map((t) => t.name)
 const colorOf = (info, name) => info.traces.find((t) => t.name === name)?.color
 
+/** The country picker starts folded. Open it (once) before clicking inside. */
+async function openSwitcher(page, chartId) {
+  const det = page.locator(`#chart-${chartId} details.peer-switcher`)
+  if (!(await det.evaluate((d) => d.open))) {
+    await det.locator('summary').click()
+    await page.waitForTimeout(120)
+  }
+}
+
 async function clickChip(page, chartId, iso3) {
+  await openSwitcher(page, chartId)
   await page.locator(`#chart-${chartId} label.chip`, { has: page.locator(`input[data-iso3="${iso3}"]`) }).click()
+  await page.waitForTimeout(250)
+}
+
+async function clickSwitcherButton(page, chartId, text) {
+  await openSwitcher(page, chartId)
+  await page.locator(`#chart-${chartId} .peer-actions button`, { hasText: text }).click()
   await page.waitForTimeout(250)
 }
 
@@ -179,11 +219,15 @@ async function desktop(browser) {
   check('line: default peers shown', JSON.stringify(names(line)) === JSON.stringify(['Senegal', "Côte d'Ivoire", 'Ghana', 'Mali', 'Sub-Saharan Africa']), names(line).join(', '))
   check('line: fixed country colors', colorOf(line, 'Senegal') === COLORS.SEN && colorOf(line, "Côte d'Ivoire") === COLORS.CIV && colorOf(line, 'Ghana') === COLORS.GHA && colorOf(line, 'Mali') === COLORS.MLI && colorOf(line, 'Sub-Saharan Africa') === COLORS.AGG, JSON.stringify(line.traces.map((t) => t.color)))
   check('line: direct end labels on desktop', line.traces.every((t) => t.mode === 'lines+markers+text') && line.svgText.includes('Senegal'), line.traces.map((t) => t.mode).join(','))
-  check('line: peer switcher shown and open on desktop', line.switcher && line.switcherOpen === true)
+  check(
+    'line: peer switcher shown, folded, and its summary names the default view',
+    line.switcher && line.switcherOpen === false && line.switcherSummary?.includes("Compare Senegal with: Côte d'Ivoire, Ghana, Mali and Sub-Saharan Africa") && line.switcherSummary.includes('Add or remove countries'),
+    `${line.switcherOpen} ${line.switcherSummary}`,
+  )
   check('line: Plotly draws the legend on desktop', line.plotLegend && line.htmlLegend.length === 0)
   check('line: table view has one row per year', line.tableViewRows === 10, line.tableViewRows)
   check('line: year ticks have no thousands comma', line.svgText.includes('2002') && !line.svgText.includes('2,00'), line.svgText.slice(0, 200))
-  await page.screenshot({ path: path.join(SHOTS, 'desktop-trade.png'), fullPage: true })
+  await shot(page,{ path: path.join(SHOTS, 'desktop-trade.png'), fullPage: true })
 
   await clickChip(page, 'mock-line', 'BEN')
   line = await inspect(page, 'mock-line')
@@ -200,12 +244,10 @@ async function desktop(browser) {
   line = await inspect(page, 'mock-line')
   check('switcher: removing a peer removes its line', !names(line).includes("Côte d'Ivoire"), names(line).join(', '))
   check('switcher: survivors keep their colors', colorOf(line, 'Benin') === beninColor && colorOf(line, 'Senegal') === COLORS.SEN && colorOf(line, 'Ghana') === COLORS.GHA)
-  await page.locator('#chart-mock-line button', { hasText: 'Default peers' }).click()
-  await page.waitForTimeout(250)
+  await clickSwitcherButton(page, 'mock-line', 'Default view')
   line = await inspect(page, 'mock-line')
-  check('switcher: "Default peers" restores the default view', names(line).length === 5 && names(line).includes("Côte d'Ivoire"), names(line).join(', '))
-  await page.locator('#chart-mock-line button', { hasText: 'Senegal only' }).click()
-  await page.waitForTimeout(250)
+  check('switcher: "Default view" restores the default view', names(line).length === 5 && names(line).includes("Côte d'Ivoire"), names(line).join(', '))
+  await clickSwitcherButton(page, 'mock-line', 'Senegal only')
   line = await inspect(page, 'mock-line')
   check('switcher: "Senegal only" leaves one line', JSON.stringify(names(line)) === JSON.stringify(['Senegal']), names(line).join(', '))
 
@@ -231,7 +273,7 @@ async function desktop(browser) {
   check('radar: polar chart drawn', radar.hasPolar && radar.traces.every((t) => t.type === 'scatterpolar'))
   check('radar: default peers shown', names(radar).length === 5 && !names(radar).includes('Togo'), names(radar).join(', '))
   check('radar: rank line', radar.rank?.includes('1st of 3 worldwide') && radar.rank.includes('2nd of 2 in Sub-Saharan Africa'), radar.rank)
-  await page.screenshot({ path: path.join(SHOTS, 'desktop-macro.png'), fullPage: true })
+  await shot(page,{ path: path.join(SHOTS, 'desktop-macro.png'), fullPage: true })
 
   // Section 4: heatmap with year slider.
   await page.goto(`${BASE}/comparative-advantage`)
@@ -242,7 +284,7 @@ async function desktop(browser) {
   const z2010 = heat.z
   const range2010 = JSON.stringify(heat.zrange)
   check('heatmap: color range centered on zmid', range2010 === JSON.stringify([-1, 3]), range2010)
-  await page.screenshot({ path: path.join(SHOTS, 'desktop-heatmap.png'), fullPage: true })
+  await shot(page,{ path: path.join(SHOTS, 'desktop-heatmap.png'), fullPage: true })
   await page.locator('#chart-mock-heatmap input[type=range]').focus()
   await page.keyboard.press('Home')
   await page.waitForTimeout(300)
@@ -290,14 +332,14 @@ async function desktop(browser) {
   check('error box: bad data, unsafe link, bad date', b2.errorRole === 'alert' && !b2.hasPlot && b2.error.includes('data.z[1] has 1 values') && b2.error.includes('data.frames["2001"] has 1 rows') && b2.error.includes('must start with http') && b2.error.includes('YYYY-MM-DD'), b2.error)
   const b3 = await inspect(page, 'fixture-broken-type')
   check('error box: unknown chart type', b3.errorRole === 'alert' && b3.error.includes("unknown type 'pie'"), b3.error)
-  await page.screenshot({ path: path.join(SHOTS, 'desktop-case-study-errors.png'), fullPage: true })
+  await shot(page,{ path: path.join(SHOTS, 'desktop-case-study-errors.png'), fullPage: true })
 
   // Other pages.
   await page.goto(`${BASE}/`)
   await page.waitForSelector('.card-grid')
   check('home: title and 8 section cards', (await page.locator('h1').textContent()).includes('Senegal') && (await page.locator('.card-grid .card').count()) === 8)
   check('home: mock preview banner in the test build', (await page.locator('.mock-banner').count()) === 1)
-  await page.screenshot({ path: path.join(SHOTS, 'desktop-home.png'), fullPage: true })
+  await shot(page,{ path: path.join(SHOTS, 'desktop-home.png'), fullPage: true })
 
   await page.goto(`${BASE}/methods`)
   await page.waitForSelector('#sources-heading')
@@ -309,7 +351,7 @@ async function desktop(browser) {
   check('prompt log: PROMPTS.md rendered', (await page.locator('#prompts .doc-body h3').first().textContent()).includes('Prompt Log'))
   check('prompt log: AI-CHECKS.md rendered', (await page.locator('#ai-checks .doc-body h3').first().textContent()).includes('AI Checks'))
   check('prompt log: download link for the Markdown file', (await page.locator('#prompts a[download]').getAttribute('href')).endsWith('/data/docs/PROMPTS.md'))
-  await page.screenshot({ path: path.join(SHOTS, 'desktop-prompt-log.png') })
+  await shot(page,{ path: path.join(SHOTS, 'desktop-prompt-log.png') })
 
   await page.goto(`${BASE}/charts`)
   await page.waitForSelector('.all-charts-group')
@@ -376,7 +418,7 @@ async function intercepted(browser) {
     check('page text: outside links open in a new tab', (await page.locator('#trade .prose a', { hasText: 'outside link' }).getAttribute('target')) === '_blank')
     const missing = await inspect(page, 'does-not-exist')
     check('page text: an unknown chart id shows the error box', missing?.errorRole === 'alert' && missing.error.includes("No chart with the id 'does-not-exist'"), missing?.error)
-    await page.screenshot({ path: path.join(SHOTS, 'desktop-trade-with-text.png'), fullPage: true })
+    await shot(page,{ path: path.join(SHOTS, 'desktop-trade-with-text.png'), fullPage: true })
     check('page text: no console errors', errors.length === 0, errors.join(' || '))
     await context.close()
   }
@@ -467,7 +509,7 @@ async function intercepted(browser) {
       'methods: an unsafe URL stays plain text',
       (await page.locator('a[href^="javascript"]').count()) === 0 && (await groups.nth(1).textContent()).includes('javascript:alert(1)'),
     )
-    await page.screenshot({ path: path.join(SHOTS, 'desktop-methods-manifest.png'), fullPage: true })
+    await shot(page,{ path: path.join(SHOTS, 'desktop-methods-manifest.png'), fullPage: true })
     check('methods: no console errors', errors.length === 0, errors.join(' || '))
     await context.close()
   }
@@ -499,14 +541,14 @@ async function mobile(browser) {
     !line.plotLegend && JSON.stringify(line.htmlLegend) === JSON.stringify(['Senegal', "Côte d'Ivoire", 'Ghana', 'Mali', 'Sub-Saharan Africa']),
     JSON.stringify(line.htmlLegend),
   )
-  await page.screenshot({ path: path.join(SHOTS, 'phone-trade.png'), fullPage: true })
+  await shot(page,{ path: path.join(SHOTS, 'phone-trade.png'), fullPage: true })
 
   const nav = page.locator('#site-nav')
   check('phone: menu is hidden until opened', !(await nav.isVisible()))
   await page.locator('.menu-toggle').click()
   check('phone: menu opens', await nav.isVisible())
   check('phone: menu button reports its state', (await page.locator('.menu-toggle').getAttribute('aria-expanded')) === 'true')
-  await page.screenshot({ path: path.join(SHOTS, 'phone-menu-open.png') })
+  await shot(page,{ path: path.join(SHOTS, 'phone-menu-open.png') })
   await nav.locator('a', { hasText: 'Comparative advantage' }).click()
   await page.waitForURL(`${BASE}/comparative-advantage`)
   await waitCharts(page, ['mock-heatmap'])
@@ -516,17 +558,19 @@ async function mobile(browser) {
   check('phone: heatmap color bar sits flat above the chart', heat.traces[0]?.colorbarOrientation === 'h')
   const overflow4 = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
   check('phone: no sideways scrolling on page 4', overflow4 <= 1, overflow4)
-  await page.screenshot({ path: path.join(SHOTS, 'phone-heatmap.png'), fullPage: true })
+  // The chart itself, not the whole page: with every real chart on page 4 a
+  // full-page phone image is huge and slow to capture.
+  await shot(page.locator('#chart-mock-heatmap'), { path: path.join(SHOTS, 'phone-heatmap.png') })
 
   await page.goto(`${BASE}/macro`)
   await waitCharts(page, ['mock-radar'])
   const overflow2 = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
   check('phone: no sideways scrolling on page 2 (radar)', overflow2 <= 1, overflow2)
-  await page.screenshot({ path: path.join(SHOTS, 'phone-radar.png'), fullPage: true })
+  await shot(page.locator('#chart-mock-radar'), { path: path.join(SHOTS, 'phone-radar.png') })
 
   await page.goto(`${BASE}/`)
   await page.waitForSelector('.card-grid')
-  await page.screenshot({ path: path.join(SHOTS, 'phone-home.png'), fullPage: true })
+  await shot(page,{ path: path.join(SHOTS, 'phone-home.png'), fullPage: true })
   check('phone: no console errors', errors.length === 0, errors.join(' || '))
   await context.close()
 }
@@ -548,6 +592,7 @@ async function inspectFields(page, id) {
             name: t.name ?? null,
             type: t.type,
             mode: t.mode ?? null,
+            orientation: t.orientation ?? null,
             showlegend: t.showlegend !== false,
             hoverinfo: t.hoverinfo ?? null,
             dash: t.line?.dash ?? null,
@@ -636,10 +681,427 @@ async function fieldFixtures(browser) {
   check('fields: a long text x label wraps onto two lines', Array.isArray(x.xticktext) && String(x.xticktext.at(-1)).includes('<br>') && x.xticktext[0] === '2021', JSON.stringify(x.xticktext))
 
   await page.locator('#chart-fixture-points').scrollIntoViewIfNeeded()
-  await page.locator('#chart-fixture-points').screenshot({ path: path.join(SHOTS, 'desktop-fixture-points.png') })
-  await page.locator('#chart-fixture-forecast').screenshot({ path: path.join(SHOTS, 'desktop-fixture-forecast.png') })
+  await shot(page.locator('#chart-fixture-points'), { path: path.join(SHOTS, 'desktop-fixture-points.png') })
+  await shot(page.locator('#chart-fixture-forecast'), { path: path.join(SHOTS, 'desktop-fixture-forecast.png') })
   check('fields: no console errors', errors.length === 0, errors.join(' || '))
   await context.close()
+}
+
+// ---------- Peer switcher, colors and year slider (T4.2) ----------
+
+/** Same as darken() in src/lib/colors.ts: mix a #rrggbb color with black. */
+function darkenHex(hex, t) {
+  const m = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex)
+  const ch = (v) => Math.round(parseInt(v, 16) * (1 - t)).toString(16).padStart(2, '0')
+  return `#${ch(m[1])}${ch(m[2])}${ch(m[3])}`
+}
+/** A color and its darker shades (lib/colors.ts SHADE_STEPS). */
+const family = (hex) => [hex, darkenHex(hex, 0.3), darkenHex(hex, 0.5)]
+const POOL1 = '#e87ba4'
+
+/** Series drawn right now: one legend entry per series (split-off preliminary marks and events left out). */
+const drawnNames = (info) => info.traces.filter((t) => t.showlegend && t.name !== 'Events').map((t) => t.name)
+const traceOf = (info, name) => info.traces.find((t) => t.showlegend && t.name === name)
+const colorOfTrace = (t) => t?.lineColor ?? (typeof t?.markerColor === 'string' ? t.markerColor : null)
+const sameSet = (a, b) => JSON.stringify([...a].sort()) === JSON.stringify([...b].sort())
+
+async function sliderState(page, id) {
+  return page.evaluate((cid) => {
+    const fig = document.getElementById(`chart-${cid}`)
+    const plot = fig?.querySelector('.js-plotly-plot')
+    const t = plot?.data?.[0]
+    return {
+      value: fig?.querySelector('.year-slider-value')?.textContent ?? null,
+      z: t ? JSON.stringify(t.z) : null,
+      zrange: t ? [t.zmin, t.zmax] : null,
+      scaleTitle: t?.colorbar?.title?.text ?? null,
+      caption: fig?.querySelector('.table-view caption')?.textContent ?? '',
+      anchor: fig?.querySelector('.year-slider-anchor')?.textContent?.replace(/\s+/g, ' ').trim() ?? null,
+      ticktext: plot?.layout?.yaxis?.ticktext ?? null,
+      texttemplate: t?.texttemplate ?? null,
+      cellFont: t?.textfont?.size ?? null,
+    }
+  }, id)
+}
+
+async function controlFixtures(browser) {
+  const { context, page, errors } = await openPage(browser)
+  const ids = ['fixture-variants', 'fixture-measures', 'fixture-band', 'fixture-fixed-set', 'fixture-one-peer', 'fixture-world', 'fixture-switcher-prelim']
+  await page.goto(`${BASE}/fdi`)
+  await waitCharts(page, ids)
+
+  // Several series of one country: same color, the same variant gets the same line style in every country.
+  let v = await inspectFields(page, 'fixture-variants')
+  const A = (c) => `${c}: test source A`
+  const B = (c) => `${c}: test source B`
+  check(
+    'colors: default view draws Senegal, the default peers and the median, not Benin',
+    sameSet(drawnNames(v), [A('Senegal'), A("Côte d'Ivoire"), B('Senegal'), B("Côte d'Ivoire"), B('Ghana'), 'Median of test economies']),
+    drawnNames(v).join(' | '),
+  )
+  check(
+    "colors: both of Senegal's series are Senegal blue, both of Côte d'Ivoire's orange",
+    [A('Senegal'), B('Senegal')].every((n) => traceOf(v, n)?.lineColor === COLORS.SEN) &&
+      [A("Côte d'Ivoire"), B("Côte d'Ivoire")].every((n) => traceOf(v, n)?.lineColor === COLORS.CIV) &&
+      traceOf(v, B('Ghana'))?.lineColor === COLORS.GHA,
+    JSON.stringify(v.traces.map((t) => [t.name, t.lineColor])),
+  )
+  check(
+    'colors: source A is solid and source B dashed in every country',
+    [A('Senegal'), A("Côte d'Ivoire")].every((n) => traceOf(v, n)?.dash === 'solid') &&
+      [B('Senegal'), B("Côte d'Ivoire"), B('Ghana')].every((n) => traceOf(v, n)?.dash === 'dash'),
+    JSON.stringify(v.traces.map((t) => [t.name, t.dash])),
+  )
+  check('colors: a median without an iso3 is a gray reference', traceOf(v, 'Median of test economies')?.lineColor === COLORS.AGG)
+  let info = await inspect(page, 'fixture-variants')
+  check('switcher: folded summary names the peers and offers more', info.switcherOpen === false && info.switcherSummary?.includes("Côte d'Ivoire and Ghana") && info.switcherSummary.includes('Add or remove countries'), info.switcherSummary)
+  await openSwitcher(page, 'fixture-variants')
+  const chips = await page.locator('#chart-fixture-variants input[data-iso3]').evaluateAll((els) => els.map((e) => e.dataset.iso3))
+  check('switcher: one chip per country, not per series', sameSet(chips, ['CIV', 'GHA', 'BEN']), chips.join(','))
+  await clickChip(page, 'fixture-variants', 'CIV')
+  v = await inspectFields(page, 'fixture-variants')
+  check("switcher: one chip hides both of a country's series", !drawnNames(v).some((n) => n.startsWith("Côte d'Ivoire")), drawnNames(v).join(' | '))
+  check('switcher: the other lines keep their colors and styles', traceOf(v, B('Senegal'))?.lineColor === COLORS.SEN && traceOf(v, B('Senegal'))?.dash === 'dash' && traceOf(v, B('Ghana'))?.lineColor === COLORS.GHA)
+  await clickChip(page, 'fixture-variants', 'BEN')
+  v = await inspectFields(page, 'fixture-variants')
+  const ben = traceOf(v, B('Benin'))
+  check('switcher: an added country takes a switcher color (never Senegal blue) and its variant style', ben?.lineColor === POOL1 && ben.dash === 'dash', JSON.stringify(ben))
+  await clickSwitcherButton(page, 'fixture-variants', 'Senegal only')
+  v = await inspectFields(page, 'fixture-variants')
+  check('switcher: "Senegal only" keeps all of Senegal\'s series and the median', sameSet(drawnNames(v), [A('Senegal'), B('Senegal'), 'Median of test economies']), drawnNames(v).join(' | '))
+  await clickSwitcherButton(page, 'fixture-variants', 'Default view')
+  v = await inspectFields(page, 'fixture-variants')
+  check('switcher: "Default view" brings the default lines back', drawnNames(v).length === 6 && !drawnNames(v).includes(B('Benin')), drawnNames(v).join(' | '))
+
+  // One country only: the color names the measure group, the line style the variant.
+  const m = await inspectFields(page, 'fixture-measures')
+  const mc = (n) => [traceOf(m, n)?.lineColor, traceOf(m, n)?.dash]
+  check(
+    'colors: one-country chart groups "Imports: ..." and "Exports: ..." by color, sources by line style',
+    JSON.stringify([mc('Imports: test source A'), mc('Imports: test source B'), mc('Exports: test source A'), mc('Exports: test source B')]) ===
+      JSON.stringify([[COLORS.SEN, 'solid'], [COLORS.SEN, 'dash'], [COLORS.CIV, 'solid'], [COLORS.CIV, 'dash']]),
+    JSON.stringify(m.traces.map((t) => [t.name, t.lineColor, t.dash])),
+  )
+  check(
+    'colors: "Name (qualifier)" series share a color, and "style": "dashed" draws a dashed line',
+    JSON.stringify([mc('Test total (first source)'), mc('Test total (second source)')]) === JSON.stringify([[COLORS.GHA, 'solid'], [COLORS.GHA, 'dash']]),
+    JSON.stringify([mc('Test total (first source)'), mc('Test total (second source)')]),
+  )
+  check('switcher: none on a chart without the flag', !(await inspect(page, 'fixture-measures')).switcher)
+
+  // Band edges take the color of the line they bound. Look-alike references get a darker gray.
+  const b = await inspectFields(page, 'fixture-band')
+  const bc = (n) => [traceOf(b, n)?.lineColor, traceOf(b, n)?.dash]
+  check(
+    'colors: both band edges match the estimate they bound, the second estimate has its own color',
+    JSON.stringify([bc('Test estimate'), bc('95% band, lower'), bc('95% band, upper'), bc('Test second estimate')]) ===
+      JSON.stringify([[COLORS.SEN, 'solid'], [COLORS.SEN, 'dot'], [COLORS.SEN, 'dot'], [COLORS.CIV, 'solid']]),
+    JSON.stringify(b.traces.map((t) => [t.name, t.lineColor, t.dash])),
+  )
+  check(
+    'colors: two dashed gray benchmarks are told apart by shade',
+    bc('Class benchmark (test)')[0] === COLORS.AGG && bc('Second benchmark (test)')[0] === darkenHex(COLORS.AGG, 0.3) && bc('Second benchmark (test)')[1] === 'dash',
+    JSON.stringify([bc('Class benchmark (test)'), bc('Second benchmark (test)')]),
+  )
+
+  // A fixed set with countries outside peers.json keeps every economy and gets no switcher.
+  const f = await inspectFields(page, 'fixture-fixed-set')
+  info = await inspect(page, 'fixture-fixed-set')
+  check('switcher: none on a fixed set with countries outside the peer list, and every economy is drawn', !info.switcher && drawnNames(f).length === 5, `${info.switcher} ${drawnNames(f).join(' | ')}`)
+  check(
+    "colors: no other country takes Senegal's blue, and the median bar is gray",
+    colorOfTrace(traceOf(f, 'Senegal')) === COLORS.SEN && ['Nigeria', 'South Africa', "Côte d'Ivoire"].every((n) => colorOfTrace(traceOf(f, n)) !== COLORS.SEN) && colorOfTrace(traceOf(f, 'Median of the test set')) === COLORS.AGG,
+    JSON.stringify(f.traces.map((t) => [t.name, colorOfTrace(t)])),
+  )
+  info = await inspect(page, 'fixture-one-peer')
+  check('switcher: none when only one country can be chosen', !info.switcher && info.traces.length === 2, `${info.switcher} ${info.traces.length}`)
+
+  // Region and world aggregates, and a country named in the takeaway.
+  let w = await inspectFields(page, 'fixture-world')
+  check(
+    'switcher: a country named in the takeaway starts on the chart (Niger), a similar name does not (Nigeria)',
+    drawnNames(w).includes('Niger') && !drawnNames(w).includes('Nigeria') && !drawnNames(w).includes('Benin'),
+    drawnNames(w).join(' | '),
+  )
+  check('switcher: the named country gets a switcher color', traceOf(w, 'Niger')?.lineColor === POOL1, traceOf(w, 'Niger')?.lineColor)
+  check(
+    'colors: region dashed gray, world dotted gray',
+    traceOf(w, 'Sub-Saharan Africa (test aggregate)')?.lineColor === COLORS.AGG && traceOf(w, 'Sub-Saharan Africa (test aggregate)')?.dash === 'dash' && traceOf(w, 'World (test aggregate)')?.lineColor === COLORS.AGG && traceOf(w, 'World (test aggregate)')?.dash === 'dot',
+  )
+  await openSwitcher(page, 'fixture-world')
+  const groups = await page.locator('#chart-fixture-world .peer-group').evaluateAll((els) =>
+    els.map((g) => ({ label: g.querySelector('.peer-group-label')?.textContent, chips: [...g.querySelectorAll('label.chip')].map((c) => c.textContent.trim()) })),
+  )
+  const region = groups.find((g) => g.label === 'Region and world')
+  check('switcher: World is named World, under "Region and world", next to Sub-Saharan Africa', JSON.stringify(region?.chips) === JSON.stringify(['Sub-Saharan Africa', 'World']), JSON.stringify(groups))
+  info = await inspect(page, 'fixture-world')
+  check('switcher: summary lists Niger and World and no aggregate twice', info.switcherSummary?.includes('Niger') && info.switcherSummary.includes('World') && (info.switcherSummary.match(/Sub-Saharan Africa/g) ?? []).length === 1, info.switcherSummary)
+  check('switcher: no internal ids in the picker', !INTERNAL_ID.test((await page.locator('#chart-fixture-world .peer-switcher').textContent()) ?? ''))
+
+  // G1.4: preliminary points stay lighter for every country the switcher adds.
+  await clickChip(page, 'fixture-switcher-prelim', 'BEN')
+  let p = await inspectFields(page, 'fixture-switcher-prelim')
+  const benOpen = p.traces.find((t) => t.name === 'Benin' && !t.showlegend && String(t.mode).startsWith('markers'))
+  check('switcher: an added country\'s 2025 point is drawn as preliminary (open marker, "(preliminary)" tooltip)', JSON.stringify(benOpen?.x) === '[2025]' && String(benOpen.symbol).endsWith('-open') && benOpen.customdata[0].endsWith('(preliminary)'), JSON.stringify(benOpen))
+  const senPre = traceOf(p, 'Senegal, 2025 preliminary')
+  check('switcher: Senegal\'s preliminary series stays Senegal blue and dotted', senPre?.lineColor === COLORS.SEN && senPre.dash === 'dot', JSON.stringify(senPre))
+  check('switcher: the key line for preliminary values stays', p.prelimNote === 'Lighter dotted lines with open markers are preliminary values (2025).', p.prelimNote)
+  await clickSwitcherButton(page, 'fixture-switcher-prelim', 'Senegal only')
+  p = await inspectFields(page, 'fixture-switcher-prelim')
+  check('switcher: "Senegal only" keeps the preliminary series and its key line', sameSet(drawnNames(p), ['Senegal', 'Senegal, 2025 preliminary']) && !!p.prelimNote, `${drawnNames(p).join(' | ')} / ${p.prelimNote}`)
+  await page.locator('#chart-fixture-variants').scrollIntoViewIfNeeded()
+  await shot(page.locator('#chart-fixture-variants'), { path: path.join(SHOTS, 'desktop-fixture-variants.png') })
+
+  // Year slider: opens on the year the takeaway names, and offers the way back.
+  await page.goto(`${BASE}/comparative-advantage`)
+  await waitCharts(page, ['fixture-slider', 'mock-heatmap'])
+  let s = await sliderState(page, 'fixture-slider')
+  check('slider: opens on the year the takeaway names (2005), not the last year', s.value === '2005' && s.caption.includes('Showing 2005'), `${s.value} / ${s.caption}`)
+  check('slider: the year is in the figure itself (color bar title)', String(s.scaleTitle).endsWith(', 2005'), s.scaleTitle)
+  check('slider: no "takeaway describes" line on the takeaway\'s own year', s.anchor === null, s.anchor)
+  await page.locator('#chart-fixture-slider input[type=range]').focus()
+  await page.keyboard.press('End')
+  await page.waitForTimeout(300)
+  s = await sliderState(page, 'fixture-slider')
+  check('slider: on another year, a line says which year the takeaway describes', s.value === '2009' && s.anchor?.startsWith('The takeaway describes 2005.') && s.anchor.includes('Show 2005'), `${s.value} / ${s.anchor}`)
+  await page.locator('#chart-fixture-slider .year-slider-anchor button').click()
+  await page.waitForTimeout(300)
+  s = await sliderState(page, 'fixture-slider')
+  check('slider: "Show 2005" goes back', s.value === '2005' && s.anchor === null, `${s.value} / ${s.anchor}`)
+  check('switcher and slider: no console errors', errors.length === 0, errors.join(' || '))
+  await context.close()
+}
+
+/** The page each section's charts are on (src/lib/pages.ts). */
+const SECTION_PATH = {
+  1: '/profile',
+  2: '/macro',
+  3: '/trade',
+  gravity: '/trade',
+  4: '/comparative-advantage',
+  5: '/value-chains',
+  6: '/fdi',
+  7: '/trade-policy',
+  9: '/case-study',
+  home: '/',
+}
+
+const plainWords = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[‘’`]/g, "'").toLowerCase()
+const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+
+/**
+ * The switcher a real chart should get, worked out here from the chart file and
+ * config/peers.json (not from the app code): null when it should have none.
+ */
+function expectedSwitcher(c, peers) {
+  const focus = peers.focus
+  const aggs = new Set(['WLD', 'SSF', 'SSA', peers.regional_aggregate?.code, ...Object.keys(peers.bloc_facts ?? {})].filter(Boolean).map((x) => x.toUpperCase()))
+  const keys = [...new Set(c.data.series.filter((s) => s.iso3).map((s) => s.iso3.toUpperCase()))]
+  if (!keys.includes(focus)) return null
+  const others = keys.filter((k) => k !== focus)
+  const outside = others.filter((k) => !aggs.has(k) && !peers.countries[k] && /^[A-Z]{3}$/.test(k))
+  const options = others.filter((k) => aggs.has(k) || peers.countries[k])
+  if (outside.length || options.length < 2) return null
+  const base = options.filter((k) => aggs.has(k) || peers.default_peers.includes(k))
+  let text = plainWords([c.title, c.subtitle ?? '', c.takeaway].join(' '))
+  const named = []
+  const candidates = options.filter((k) => !base.includes(k)).map((k) => [k, plainWords(peers.countries[k].name)]).sort((a, b) => b[1].length - a[1].length)
+  for (const [k, n] of candidates) {
+    const re = new RegExp(`(^|[^a-z])${escapeRe(n)}(?![a-z])`, 'g')
+    if (re.test(text)) {
+      named.push(k)
+      text = text.replace(re, (all, lead) => lead + ' '.repeat(all.length - lead.length))
+    }
+  }
+  return { options, defaults: new Set([...base, ...named]), aggs }
+}
+
+/** Which year the slider should open on: a frame the takeaway names (z's frame first), else z's frame, else the last. */
+function expectedStart(c) {
+  const keys = Object.keys(c.data.frames).sort((a, b) => Number(a) - Number(b))
+  const zFrame = keys.find((k) => JSON.stringify(c.data.frames[k]) === JSON.stringify(c.data.z))
+  const named = keys.filter((k) => new RegExp(`(^|[^0-9A-Za-z])${escapeRe(k)}($|[^0-9A-Za-z])`).test(c.takeaway))
+  if (named.length) return { keys, start: named.includes(zFrame) ? zFrame : named[named.length - 1], fromTakeaway: true }
+  return { keys, start: zFrame ?? keys[keys.length - 1], fromTakeaway: false }
+}
+
+/** Everything a reader needs still shows: axis titles, units, note, sources, takeaway and rank. */
+async function contextShows(page, c) {
+  const i = await inspect(page, c.id)
+  const axes = c.type === 'radar' || ((i.xTitle ?? '').trim() !== '' && (i.yTitle ?? '').trim() !== '')
+  return axes && i.units?.startsWith('Units:') && i.note?.startsWith('Note:') && /^Sources?:/.test(i.sources ?? '') && i.takeaway?.startsWith('Takeaway.') && (!c.rank || !!i.rank)
+}
+
+/** Every flagged real chart on every page that shows it, read from charts/ (so T4.1's pages are covered too). */
+async function realControls(browser) {
+  const peers = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'peers.json'), 'utf8'))
+  const focus = peers.focus
+  const charts = fs
+    .readdirSync(path.join(ROOT, 'charts'))
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'charts', f), 'utf8')))
+    .filter((c) => (c.peer_switcher === true && Array.isArray(c.data?.series)) || (c.type === 'heatmap' && c.year_slider === true && c.data?.frames))
+  const byPage = new Map()
+  for (const c of charts) {
+    const p = SECTION_PATH[String(c.section)]
+    if (!p) continue
+    if (!byPage.has(p)) byPage.set(p, [])
+    byPage.get(p).push(c)
+  }
+
+  for (const [pagePath, list] of byPage) {
+    const { context, page, errors } = await openPage(browser)
+    await page.goto(`${BASE}${pagePath}`)
+    await waitAllCharts(page)
+    const problems = []
+    let switchers = 0
+    let without = 0
+    let sliders = 0
+    for (const c of list) {
+      const onPage = await page.locator(`#chart-${c.id}`).count()
+      if (!onPage) {
+        problems.push(`${c.id}: not on ${pagePath}`)
+        continue
+      }
+      await page.locator(`#chart-${c.id}`).scrollIntoViewIfNeeded()
+
+      if (c.type === 'heatmap') {
+        sliders++
+        const { keys, start, fromTakeaway } = expectedStart(c)
+        let st = await sliderState(page, c.id)
+        if (st.value !== start) problems.push(`${c.id}: slider opens on ${st.value}, expected ${start}`)
+        const range0 = JSON.stringify(st.zrange)
+        await page.locator(`#chart-${c.id} input[type=range]`).focus()
+        await page.keyboard.press('Home')
+        for (let k = 0; k < keys.length; k++) {
+          if (k > 0) await page.keyboard.press('ArrowRight')
+          await page.waitForTimeout(150)
+          st = await sliderState(page, c.id)
+          const y = keys[k]
+          if (st.value !== y) problems.push(`${c.id}: step ${k} shows ${st.value}, expected ${y}`)
+          if (st.z !== JSON.stringify(c.data.frames[y])) problems.push(`${c.id}: cells for ${y} are not the ${y} frame`)
+          if (JSON.stringify(st.zrange) !== range0) problems.push(`${c.id}: color range changed in ${y}`)
+          if (!st.caption.includes(`Showing ${y}`)) problems.push(`${c.id}: table caption does not say ${y}`)
+          if (!String(st.scaleTitle).includes(y)) problems.push(`${c.id}: color bar title does not say ${y}`)
+          if (fromTakeaway && y !== start && !st.anchor?.startsWith(`The takeaway describes ${start}.`)) problems.push(`${c.id}: no "takeaway describes ${start}" line on ${y}`)
+        }
+        if (!(await contextShows(page, c))) problems.push(`${c.id}: axis titles, units, note, sources, takeaway or rank missing after the slider moved`)
+        continue
+      }
+
+      const exp = expectedSwitcher(c, peers)
+      const info = await inspect(page, c.id)
+      if (!exp) {
+        without++
+        if (info.switcher) problems.push(`${c.id}: has a switcher, expected none`)
+        const f = await inspectFields(page, c.id)
+        const want = c.data.series.map((s) => s.name)
+        if (!sameSet(drawnNames(f), want)) problems.push(`${c.id}: without a switcher every series must be drawn (${drawnNames(f).length} of ${want.length})`)
+        continue
+      }
+      switchers++
+      if (!info.switcher) {
+        problems.push(`${c.id}: no switcher, expected one`)
+        continue
+      }
+      const keyOf = (s) => (s.iso3 ? s.iso3.toUpperCase() : null)
+      const optionSet = new Set(exp.options)
+      const expectDrawn = (selected) =>
+        c.data.series.filter((s) => !keyOf(s) || keyOf(s) === focus || !optionSet.has(keyOf(s)) || selected.has(keyOf(s))).map((s) => s.name)
+      let f = await inspectFields(page, c.id)
+      if (!sameSet(drawnNames(f), expectDrawn(exp.defaults))) problems.push(`${c.id}: default view ${drawnNames(f).join('|')} is not ${expectDrawn(exp.defaults).join('|')}`)
+      if (info.switcherOpen !== false) problems.push(`${c.id}: switcher does not start folded`)
+
+      // Colors in the default view: Senegal's series are Senegal blue (or its shades), nobody else is, peers keep theirs.
+      const fixed = { [focus]: COLORS.SEN, CIV: COLORS.CIV, GHA: COLORS.GHA, MLI: COLORS.MLI }
+      for (const s of c.data.series) {
+        const t = traceOf(f, s.name)
+        if (!t) continue
+        const col = colorOfTrace(t)
+        const k = keyOf(s)
+        if (k && fixed[k] && !family(fixed[k]).includes(col)) problems.push(`${c.id}: ${s.name} is ${col}, not its country's color`)
+        if (k !== focus && col === COLORS.SEN) problems.push(`${c.id}: ${s.name} takes Senegal blue`)
+        if (k && exp.aggs.has(k) && !family(COLORS.AGG).includes(col)) problems.push(`${c.id}: aggregate ${s.name} is not gray`)
+        // The drawn values are this chart's own (the switcher never brings in another file, G1.6).
+        const values = t.orientation === 'h' ? t.x : t.y
+        if (Array.isArray(values) && !values.every((yv, i) => yv === null || yv === s.y[i])) problems.push(`${c.id}: ${s.name} draws values that are not in its file`)
+      }
+
+      await openSwitcher(page, c.id)
+      const chips = await page.locator(`#chart-${c.id} input[data-iso3]`).count()
+      if (chips !== exp.options.length) problems.push(`${c.id}: ${chips} chips, expected ${exp.options.length}`)
+      const pickerText = (await page.locator(`#chart-${c.id} .peer-switcher`).textContent()) ?? ''
+      if (INTERNAL_ID.test(pickerText)) problems.push(`${c.id}: picker shows an internal id`)
+      const extra = exp.options.find((k) => !exp.defaults.has(k))
+      if (extra) {
+        await clickChip(page, c.id, extra)
+        f = await inspectFields(page, c.id)
+        const sel = new Set([...exp.defaults, extra])
+        if (!sameSet(drawnNames(f), expectDrawn(sel))) problems.push(`${c.id}: adding ${extra} did not draw it`)
+        const added = c.data.series.filter((s) => keyOf(s) === extra)
+        for (const s of added) {
+          const t = traceOf(f, s.name)
+          if (colorOfTrace(t) === COLORS.SEN) problems.push(`${c.id}: added ${s.name} takes Senegal blue`)
+          const pre = (c.preliminary_x ?? []).map(String)
+          // Radar series have "values", not x and y, and no preliminary points.
+          const preIdx = Array.isArray(s.x) ? s.x.map((x, i) => i).filter((i) => pre.includes(String(s.x[i])) && typeof s.y[i] === 'number') : []
+          if (pre.length && !c.data.series.some((q) => q.forecast === true) && preIdx.length) {
+            const open = f.traces.find((q) => q.name === s.name && !q.showlegend && String(q.mode).startsWith('markers'))
+            if (!open || !open.customdata.every((cd) => /\((preliminary|estimate or forecast)\)$/.test(cd))) problems.push(`${c.id}: added ${s.name} lost the lighter preliminary style`)
+          }
+        }
+        await clickChip(page, c.id, extra)
+      }
+      await clickSwitcherButton(page, c.id, 'Senegal only')
+      f = await inspectFields(page, c.id)
+      if (!sameSet(drawnNames(f), expectDrawn(new Set()))) problems.push(`${c.id}: "Senegal only" draws ${drawnNames(f).join('|')}`)
+      if (!(await contextShows(page, c))) problems.push(`${c.id}: axis titles, units, note, sources, takeaway or rank missing after "Senegal only"`)
+      if (Array.isArray(c.preliminary_x) && c.preliminary_x.length && !f.prelimNote) problems.push(`${c.id}: preliminary key line missing after "Senegal only"`)
+      await clickSwitcherButton(page, c.id, 'Default view')
+      f = await inspectFields(page, c.id)
+      if (!sameSet(drawnNames(f), expectDrawn(exp.defaults))) problems.push(`${c.id}: "Default view" did not restore the default lines`)
+    }
+    check(
+      `controls ${pagePath}: ${switchers} switchers, ${without} flagged charts without one, ${sliders} sliders work and keep every label`,
+      problems.length === 0,
+      problems.join(' || '),
+    )
+    check(`controls ${pagePath}: no console errors`, errors.length === 0, errors.join(' || '))
+    await context.close()
+  }
+}
+
+/** Phone: the folded picker opens without sideways scrolling, and the heatmap fits its numbers. */
+async function realControlsPhone(browser) {
+  {
+    const { context, page, errors } = await openPage(browser, { mobile: true })
+    await page.goto(`${BASE}/macro`)
+    await waitAllCharts(page)
+    const first = await page.locator('details.peer-switcher').first()
+    const id = await first.evaluate((d) => d.closest('figure').id.replace(/^chart-/, ''))
+    await openSwitcher(page, id)
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
+    check('phone /macro: an open country picker causes no sideways scrolling', overflow <= 1, overflow)
+    await shot(page.locator(`#chart-${id}`), { path: path.join(SHOTS, 'phone-switcher-open.png') })
+    check('phone /macro controls: no console errors', errors.length === 0, errors.join(' || '))
+    await context.close()
+  }
+  {
+    const { context, page, errors } = await openPage(browser, { mobile: true })
+    await page.goto(`${BASE}/comparative-advantage`)
+    await waitAllCharts(page)
+    const st = await sliderState(page, 's4-rca-heatmap')
+    check(
+      'phone heatmap: long row names wrap, the color bar title wraps instead of being cut, cell numbers are sized to fit (8px or more)',
+      Array.isArray(st.ticktext) && st.ticktext.some((t) => t.includes('<br>')) && String(st.scaleTitle).includes('<br>') && (st.texttemplate === null || st.cellFont >= 8),
+      JSON.stringify({ tick: st.ticktext?.[0], title: st.scaleTitle, font: st.cellFont, tt: st.texttemplate }),
+    )
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
+    check('phone /comparative-advantage: no sideways scrolling', overflow <= 1, overflow)
+    await shot(page.locator('#chart-s4-rca-heatmap'), { path: path.join(SHOTS, 'phone-rca-heatmap.png') })
+    check('phone /comparative-advantage: no console errors', errors.length === 0, errors.join(' || '))
+    await context.close()
+  }
 }
 
 // ---------- The real pages wired in T4.1a (T4.1 adds the others to this list) ----------
@@ -670,11 +1132,11 @@ function expected(p) {
 }
 
 async function waitAllCharts(page) {
-  await page.waitForSelector('figure.chart', { timeout: 30000 })
+  await page.waitForSelector('figure.chart', { timeout: 90000 })
   await page.waitForFunction(
     () => [...document.querySelectorAll('figure.chart')].every((f) => f.dataset.state === 'ready' || f.dataset.state === 'error'),
     null,
-    { timeout: 90000 },
+    { timeout: 180000 },
   )
 }
 
@@ -741,7 +1203,7 @@ async function realPages(browser) {
       }
     }
     check(`${label}: events, preliminary marks, ranks, pending notes, months, guide lines and dashes all drawn`, problems.length === 0, problems.join(' | '))
-    await page.screenshot({ path: path.join(SHOTS, `desktop-real${p.path.replace(/\//g, '-')}-top.png`) })
+    await shot(page,{ path: path.join(SHOTS, `desktop-real${p.path.replace(/\//g, '-')}-top.png`) })
     check(`${label}: no console errors`, errors.length === 0, errors.join(' || '))
     await context.close()
   }
@@ -766,7 +1228,7 @@ async function realPagesPhone(browser) {
     await waitAllCharts(page)
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
     check(`phone ${p.path}: no sideways scrolling`, overflow <= 1, overflow)
-    await page.screenshot({ path: path.join(SHOTS, `phone-real${p.path.replace(/\//g, '-')}-top.png`) })
+    await shot(page,{ path: path.join(SHOTS, `phone-real${p.path.replace(/\//g, '-')}-top.png`) })
     check(`phone ${p.path}: no console errors`, errors.length === 0, errors.join(' || '))
     await context.close()
   }
@@ -793,10 +1255,13 @@ async function main() {
     browser = await chromium.launch({ executablePath: chrome, headless: true, args: ['--no-sandbox'] })
     await desktop(browser)
     await fieldFixtures(browser)
+    await controlFixtures(browser)
     await realPages(browser)
+    await realControls(browser)
     await intercepted(browser)
     await mobile(browser)
     await realPagesPhone(browser)
+    await realControlsPhone(browser)
   } catch (e) {
     check('test run finished without crashing', false, e?.stack ?? String(e))
   } finally {

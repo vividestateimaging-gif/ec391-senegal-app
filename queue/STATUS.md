@@ -1,11 +1,9 @@
-# Queue status (2026-11-18 20:00)
+# Queue status (2026-11-18 21:25)
 
-Done: 18 of 45
+Done: 21 of 45
 
 ## Ready to run
-- T3.5: Home page
-- T4.2: Peer switcher and year slider
-- F-20261118-1: Section 1 chart text: strict G1.10 and plain words (Gate 2 D9, D11)
+- T4.1: Wire the remaining pages (sections 3 to 6, gravity, home)
 - F-20261118-2: Section 2: top-quarter rule, tied WGI ranks, plain words (Gate 2 D10, D17a, D11)
 - F-20261118-3: Section 7: AfCFTA scope and plain words (Gate 2 D17d, D11)
 - F-20261118-4: Section 9: plain words in chart notes (Gate 2 D11)
@@ -17,7 +15,6 @@ Done: 18 of 45
 - T6.0: Class links refresh (not before 2026-11-24)
 
 ## Waiting on other tasks
-- T4.1: Wire the remaining pages (sections 3 to 6, gravity, home) (needs T3.5, T4.1a)
 - T4.4: Deploy to Vercel (needs T4.1, T4.2, T4.3)
 - T5.1: Number verifier (needs T4.1, T4.2, T4.3)
 - T5.2: Claim checker (needs T4.1, T4.2, T4.3)

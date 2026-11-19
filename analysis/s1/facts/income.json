@@ -65,12 +65,6 @@
    "year": 2020
   },
   {
-   "id": "E06",
-   "label": "Political transition",
-   "priority": "core",
-   "year": 2024
-  },
-  {
    "id": "E07",
    "label": "First oil from Sangomar",
    "priority": "core",
@@ -88,6 +82,9 @@
    "priority": "optional",
    "year": 2025
   }
+ ],
+ "events_left_off": [
+  "E06"
  ],
  "peers": {
   "check_max_gap_vs_t16": 0.0,
@@ -360,9 +357,8 @@
    "end": 2025,
    "mean_growth_simple": 6.572242,
    "name": "Oil, gas and a debt reckoning",
-   "opening_break": "Political transition, first oil from Sangomar, audit reveals hidden debt",
+   "opening_break": "First oil from Sangomar, audit reveals hidden debt",
    "opening_events": [
-    "E06",
     "E07",
     "E08"
    ],

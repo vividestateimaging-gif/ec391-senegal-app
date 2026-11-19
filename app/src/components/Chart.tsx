@@ -8,7 +8,7 @@
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react'
 import { useLocation } from 'react-router'
 import { loadJson } from '../lib/data'
-import { buildFigure, sortedFrameKeys, type EventKeyItem } from '../lib/figure'
+import { buildFigure, sortedFrameKeys, startFrame, type EventKeyItem } from '../lib/figure'
 import { formatDate, listValues, ordinal } from '../lib/format'
 import { useAsync, useMediaQuery } from '../lib/hooks'
 import { pendingNotes } from '../lib/pending'
@@ -81,7 +81,9 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
   const isMock = chart.mock === true || entry?.mock === true
 
   const seriesList = useMemo(() => seriesOf(chart), [chart])
-  const selection = usePeerSelection(seriesList, chart.peer_switcher === true, peers)
+  // The chart's own words: countries they name start selected in the switcher.
+  const ownWords = [chart.title, chart.subtitle ?? '', chart.takeaway].join(' ')
+  const { selection, skip } = usePeerSelection(seriesList, chart.peer_switcher === true, peers, ownWords)
   const isVisible = selection?.isVisible
   const dynamic = selection?.dynamic
 
@@ -89,19 +91,23 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
     () => (chart.type === 'heatmap' && chart.year_slider === true && chart.data.frames ? sortedFrameKeys(chart) : []),
     [chart],
   )
-  const [frameIdx, setFrameIdx] = useState(() => Math.max(0, frameKeys.length - 1))
+  // The slider opens on the year the takeaway describes (else the main matrix, else the last year).
+  const start = useMemo(
+    () => (chart.type === 'heatmap' && frameKeys.length ? startFrame(chart, frameKeys) : { index: 0, fromTakeaway: false }),
+    [chart, frameKeys],
+  )
+  const [frameIdx, setFrameIdx] = useState(start.index)
   const frameKey = frameKeys.length ? frameKeys[Math.min(frameIdx, frameKeys.length - 1)] : null
 
+  // Styles are worked out over every series (drawn or not), so a line keeps
+  // its color and style while the switcher adds or removes other countries.
   const styled = useMemo(() => {
     if (!seriesList) return undefined
-    const visibleIdx = seriesList.map((_, i) => i).filter((i) => !isVisible || isVisible(seriesList[i]))
-    const styles = assignStyles(
-      visibleIdx.map((i) => seriesList[i]),
-      peers,
-      dynamic,
-    )
-    return visibleIdx.map((index, k) => ({ index, style: styles[k] }))
-  }, [seriesList, isVisible, dynamic, peers])
+    const visible = seriesList.map((s) => !isVisible || isVisible(s))
+    const marks = chart.type === 'bar' || chart.type === 'stacked_bar' ? 'bar' : 'line'
+    const styles = assignStyles(seriesList, peers, { visible, dynamic, marks })
+    return seriesList.map((_, index) => index).filter((i) => visible[i]).map((index) => ({ index, style: styles[index] }))
+  }, [seriesList, isVisible, dynamic, peers, chart.type])
 
   const figure = useMemo(
     () => (chart.type === 'table' ? null : buildFigure(chart, { narrow, series: styled, frameKey })),
@@ -122,6 +128,11 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
   useEffect(() => {
     if (warnings.length) console.warn(`Chart ${chart.id}: ${warnings.join(' | ')}`)
   }, [warnings, chart.id])
+
+  // For chart authors: a file asked for the switcher but the chart draws better without one.
+  useEffect(() => {
+    if (skip) console.info(`Chart ${chart.id}: peer_switcher is true but no country picker is shown, because ${skip}.`)
+  }, [skip, chart.id])
 
   useEffect(() => {
     if (styled?.some((s) => s.style.overflow)) {
@@ -174,9 +185,14 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
       </header>
 
       {selection && (
-        <PeerSwitcher selection={selection} focusName={focusName(peers)} colorOf={colorOf} defaultOpen={!narrow} />
+        // Folded on every screen: a page such as /macro has a dozen comparison
+        // charts, and open pickers would push each plot down by about 300px.
+        // The summary line still names the countries shown and offers the change.
+        <PeerSwitcher selection={selection} focusName={focusName(peers)} colorOf={colorOf} defaultOpen={false} />
       )}
-      {frameKeys.length > 1 && <YearSlider years={frameKeys} index={frameIdx} onChange={setFrameIdx} />}
+      {frameKeys.length > 1 && (
+        <YearSlider years={frameKeys} index={frameIdx} onChange={setFrameIdx} anchor={start.fromTakeaway ? start.index : null} />
+      )}
 
       {chart.type === 'table' ? (
         <DataTable
