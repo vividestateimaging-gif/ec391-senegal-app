@@ -5,8 +5,16 @@
 export interface PageBlock {
   /** Anchor id on the page. */
   id: string
-  /** Optional subheading for a second block on the same page. */
+  /** Optional subheading for a second block on the same page (the fallback when headingFromText finds none). */
   heading?: string
+  /**
+   * Use the text's first "## " heading as the block's heading, shown at the
+   * top of the block instead of where it stands, so the block is not titled
+   * twice. The From class box takes the heading's old place.
+   */
+  headingFromText?: boolean
+  /** Sub-headings ("### ...") in the text that show as a box with the paragraph under them. */
+  boxes?: string[]
   /** Chart "section" values shown in this block (charts/SCHEMA.md). */
   sections: string[]
   /** Page text file name in content/ without ".md". */
@@ -66,7 +74,15 @@ export const SECTION_PAGES: PageDef[] = [
     lead: 'How open Senegal is to trade, what it buys and sells, who it trades with, and whether its trade follows the gravity model.',
     blocks: [
       { id: 'trade', sections: ['3'], content: 's3' },
-      { id: 'gravity', heading: 'Does trade follow gravity?', sections: ['gravity'], content: 'gravity' },
+      // content/gravity.md starts with its method paragraph, then "## 3.7 Does
+      // Senegal's trade follow gravity?", which becomes this block's heading.
+      {
+        id: 'gravity',
+        heading: 'Does trade follow gravity?',
+        headingFromText: true,
+        sections: ['gravity'],
+        content: 'gravity',
+      },
     ],
   },
   {
@@ -87,7 +103,8 @@ export const SECTION_PAGES: PageDef[] = [
     kicker: 'Section 5',
     title: 'Position in global value chains',
     lead: "How much foreign value sits inside Senegal's exports, how much of Senegal's value travels inside other countries' exports, and where it sits in the chain.",
-    blocks: [{ id: 'value-chains', sections: ['5'], content: 's5' }],
+    // "The sources disagree" box (DECISIONS.md G1.2): TiVA and Eora split Senegal's position.
+    blocks: [{ id: 'value-chains', sections: ['5'], content: 's5', boxes: ['The sources disagree'] }],
   },
   {
     key: 's6',

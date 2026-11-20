@@ -387,3 +387,30 @@
   - Permission denials (no approval surface): 1 in the orchestrator, my rerun of analysis/s1/run_all.py for the byte-identical check, so that rests on the agent's two runs and recorded hashes. T3.5's agent had every Python run denied. T4.2's agent could not list processes to confirm no headless Chrome was left.
   - Prompt-log hook: all three Agent prompts logged at 15:03 to 15:04. No SendMessage, no hook errors.
   - Next round: T4.1 (wire remaining pages), F-20261118-2, F-20261118-3 (file order).
+      - It credits the 111.0% debt figure to the outside audit firm's reconciliation, not to "the audit".
+    - **T4.2 (country picker and year slider):** the picker is on 40 charts and the year slider is on the RCA heatmap. Each country now keeps one color, with line style telling its own series apart, and regional and world averages are gray. The agent also fixed some chart bugs:
+      - One chart hid Nigeria from a ranking its own text quotes.
+      - The World line was labeled as a second "Sub-Saharan Africa".
+      - A line the note says is dashed was drawn solid.
+    
+      The site builds, the chart check passes 142 of 142, and the agent reports its render test passes 311 of 311.
+    
+    I created no new fix tasks. The other problems the agents found went into the notes of fix tasks already in the queue (F-20261118-2, -4 and -5) and T4.1. Next round runs T4.1 (wiring the remaining pages), F-20261118-2 and F-20261118-3. The prompt log recorded all three agent prompts with no hook errors.
+    
+    Decisions for you, all in `queue/NEEDS-YOU.md`:
+    - **Folded picker:** the country picker now starts folded on desktop as well as phones. Say so if you want it open by default.
+    - **Section 1 wording:** check that "multi-party democracy since 1976" isn't more than you want on the profile.
+    - **"Our take":** there are now 21 new AI-check candidates on top of the 94 in the Gate 2 sheet.
+    - **Blocked commands:** commands that need approval get denied during queue rounds. Allowing `.venv/bin/python` scripts in `.claude/settings.json` would let agents run their own checks.
+- 21:30 usage limit, sleeping 30 min
+- 05:23 round 2 started
+- Nov 19 18:45 round (orchestrator): tasks run T4.1, F-20261118-2, F-20261118-3. T4.1 and F-3 done, F-2 back to todo.
+  - Inbox: empty. Recovery: no task was `running`.
+  - Launched 09:06 on Opus at max effort, in parallel (the gap from 05:23 was the session being cut off before launch). Prompt-log hook recorded all three Agent prompts at 09:06, no hook errors, no SendMessage.
+  - F-20261118-2 failed at once: "Your computer went to sleep mid-response" (API error). No progress file, no file changes. Set back to todo with a start-fresh note, attempts 1 of 2.
+  - F-20261118-3 done (about 2 h 30 min): s7-bloc-members takeaway and row 7.3 now scope the AfCFTA sentence "of these 15 West African countries" by code. s7-agreements note "T1.5's application" became "our own calculation". Two charts changed one line each, 15 byte-identical, pending_clearance G1.9 fields and markers kept, G19_STATUS untouched. Also cleaned process words in the Methods-page notes of analysis/s7/takeaways.md. Orchestrator: validator 142/142, find_internal_ids no s7 chart, check_content s7 clean, check_cited_numbers s7 338 numbers with the 3 known WTO paragraph false positives, check_numbers 0 failures, chart diffs read. 1 candidate.
+  - T4.1 done (about 9 h 35 min): /trade, /comparative-advantage, /value-chains, /fdi and home wired, From class box on every section page. App-only display fixes (class citation path, leading X-ids in headings, RCA color bar 0 to 5, table scroll shadow, an anchor-scroll bug from T4.1a), ChartIdLink merged into ChartRef. Render test 419/419 (agent). Orchestrator: npm run build passes, validator 142/142, all changes inside app/ plus review files. 3 candidates.
+  - Routed leftovers (no new fix tasks): F-20261118-5 (g) chemicals forwardness 0.0 labeled downstream vs "in the middle" on content/s5.md, and the pages.ts box name. F-20261118-4: catch "Wave N" and "Gate N", read takeaways files in find_internal_ids.py, fix "Gate 2" six times in analysis/s9/takeaways.md. F-20261118-7: "Gate 1" in analysis/s6/takeaways.md.
+  - Queue change (deviation, flagged in NEEDS-YOU): T5.1, T5.2 and T5.3 now also depend on F-20261118-2, -4, -5, -6 and -7. In file order next round would have run the three checkers on chart text those fixes are about to change, spending one of T5.4's three fix rounds. Cayden can undo it.
+  - Permission denials (no approval surface): my rerun of analysis/s7/run_all.py (so byte-identity rests on the agent's two runs and hashes in reviews/fix/F-20261118-3.md), a status command that included pmset, and one inline-Python queue edit (redone with the Edit tool). F-3's agent had a /tmp scan script and a shell loop denied, covered by greps. T4.1's agent had a port environment variable refused and added a --port flag instead.
+  - Next round: T4.4 (Vercel deploy, main) and F-20261118-2, F-20261118-4, F-20261118-5 (file order).

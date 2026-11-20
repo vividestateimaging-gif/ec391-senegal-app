@@ -146,8 +146,8 @@ dq = [
     f"- Tariff rank ties: every ECOWAS member on the common tariff has the same simple averages, so "
     f"{ra['global_tie']} economies share {pct(ra['value'])} ({c.names_list(sorted(NAMES.get(i, i) for i in ra['tied_isos']))}). "
     f"We give the best rank of the tie group and its size. Counted from the other end (1 = highest) the same "
-    f"position is {ra['global_n'] - ra['global_last'] + 1} of {ra['global_n']}, which is how Wave 1's sanity check "
-    f"stated it.",
+    f"position is {ra['global_n'] - ra['global_last'] + 1} of {ra['global_n']}, which is how the sanity check in our "
+    f"first data pull stated it.",
     f"- N for tariff ranks: {ra['global_n']} economies in the WTO tariff profiles with an applied average, the "
     f"European Union counted once. {ra['n_no_binding']} of them have no WTO bound schedule in the file. Sub-Saharan "
     f"Africa N = {ra['regional_n']} of {ra['n_ssa_region']} World Bank Sub-Saharan economies "
@@ -161,9 +161,10 @@ dq = [
     "(checked in tariffs.py).",
     f"- In-force years differ by source: ECOWAS revised treaty ({dc.get('367')}), WAEMU ({dc.get('688')}, DESTA and "
     f"UNCTAD count the treaty, the WTO the customs union). We use the WTO date and show both for WAEMU.",
-    "- Scope uses DESTA's depth flags (substantive provisions only). The T1.7 brief, reading DESTA's detailed coding, "
-    "lists services and investment language for WAEMU and ECOWAS too. Both readings are correct for what they measure. "
-    "AfCFTA's depth score is T1.5's derivation, not an official DESTA value.",
+    "- Scope uses DESTA's depth flags (substantive provisions only). Our policy research brief, reading DESTA's "
+    "detailed coding, lists services and investment language for WAEMU and ECOWAS too. Both readings are correct for "
+    "what they measure. AfCFTA's depth score is our own calculation with DESTA's published rule, not an official DESTA "
+    "value.",
     "- DESTA and the WTO RTA list still show Burkina Faso, Mali and Niger in ECOWAS, and DESTA leaves Guinea out. "
     "Membership after the exits comes from the BCEAO chronology and config/peers.json.",
     f"- NTM inventories are old (Senegal {ny['SEN']}) and counts are product-measure records, so totals are not "
@@ -175,7 +176,8 @@ dq = [
     f"retrieved {I['manifest']['real_retrieved']}). Our charts cite the real one. investment.py checks it exists.",
     f"- FDI by source is by immediate investor and {pct(fd['unspecified_share'], 0)} of Senegal's {fd['year']} stock "
     f"has no source economy, so the BIT coverage share is a lower bound on what we can see.",
-    f"- Source discrepancies carried from Wave 1: AfCFTA entry into force is {c.iso_date(A['afcfta']['in_force'])} in "
+    f"- Source discrepancies found when the data were first pulled: AfCFTA entry into force is "
+    f"{c.iso_date(A['afcfta']['in_force'])} in "
     f"the WTO database and the AU status list but {A['afcfta']['au_page_date']} on one AU web page (we use the WTO "
     f"date). The WAEMU Treaty is dated {c.iso_date(A['waemu']['treaty_signed'])} by the BCEAO and the WTO database but "
     f"{BF['waemu_date_w3']['values']['date']} by the {TPR_YEAR} WTO review (we use the first).",

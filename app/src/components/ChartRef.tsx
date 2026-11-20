@@ -15,6 +15,16 @@ export function ChartRefLink({ id, href }: { id: string; href: string }) {
   )
 }
 
+/**
+ * One chart id as a link to its chart (the Methods page). Ids not in the site
+ * index stay plain code, so a missing chart never makes a dead link.
+ */
+export function ChartIdLink({ id }: { id: string }) {
+  const resolve = useChartHref()
+  const href = resolve(id)
+  return href ? <ChartRefLink id={id} href={href} /> : <code>{id}</code>
+}
+
 /** Plain text with the chart ids it cites turned into links. */
 export function ChartRefText({ text }: { text: string }) {
   const resolve = useChartHref()

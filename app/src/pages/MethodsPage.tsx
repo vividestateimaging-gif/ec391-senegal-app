@@ -6,13 +6,13 @@
 // Site text rule: plain English, no em dashes, no semicolons, no internal ids.
 
 import { Link } from 'react-router'
+import { ChartIdLink } from '../components/ChartRef'
 import { Markdown } from '../components/Markdown'
 import { PageHeader, PrevNext } from '../components/PageParts'
 import { loadText } from '../lib/data'
 import { useAsync, usePageTitle } from '../lib/hooks'
 import { METHODS_PATH, PROMPT_LOG_PATH } from '../lib/pages'
 import { useSiteData } from '../lib/useSiteData'
-import { ChartIdLink } from './methods/ChartIdLink'
 import { DataDictionary } from './methods/DataDictionary'
 import { Formulas, SectionLink } from './methods/Formulas'
 import { Formula, Frac, O, T, V } from './methods/math'

@@ -281,6 +281,34 @@ def check_text(s: str, where: str) -> None:
         raise ValueError(f"{where}: semicolon in {s!r}")
 
 
+# Gate 2, D11: readers can't decode internal ids (decision and task numbers) or build-process words, so chart text
+# must not carry them. Same id pattern as scripts/find_internal_ids.py, plus fix-task ids and process words.
+# The structured pending_clearance field is meant to hold ids, so it is skipped.
+INTERNAL_ID = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+[a-z]?|D-ANSD|F-\d{8}-\d+|[Gg]ate \d|[Ww]ave \d|[Oo]rchestrator"
+                         r"|DECISIONS\.md)\b")
+
+
+def _chart_strings(obj, path: str = ""):
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k != "pending_clearance":
+                yield from _chart_strings(v, f"{path}.{k}")
+    elif isinstance(obj, (list, tuple)):
+        for i, v in enumerate(obj):
+            yield from _chart_strings(v, f"{path}[{i}]")
+    elif isinstance(obj, str):
+        yield path, obj
+
+
+def check_internal_ids(chart: dict) -> None:
+    """Stop the build if any chart string outside pending_clearance names an internal id or a process word."""
+    for where, s in _chart_strings(chart):
+        hit = INTERNAL_ID.search(s)
+        if hit:
+            raise ValueError(f"chart {chart.get('id')}{where}: internal id or process word {hit.group(0)!r} in "
+                             f"{s!r}. Say it in plain words.")
+
+
 def fmt(x, nd: int = 1) -> str:
     """Plain-English number: 1 decimal by default, thousands separators, no '-0.0'."""
     if x is None:
@@ -389,6 +417,7 @@ def write_chart(chart: dict) -> pathlib.Path:
         chart["pending_clearance"] = pend
     else:
         chart.pop("pending_clearance", None)
+    check_internal_ids(chart)
     _written[cid] = chart["script"]
     path = CHARTS / f"{cid}.json"
     with open(path, "w", encoding="utf-8") as fh:

@@ -335,6 +335,28 @@ code {
   font-size: 28px;
 }
 
+/* A sub-heading and its paragraph shown as a box (`boxes` in lib/pages.ts),
+   such as "The sources disagree" on page 5. */
+.text-box {
+  max-width: 70ch;
+  margin: 24px 0 28px;
+  padding: 14px 18px;
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  background: var(--surface);
+}
+.text-box-title {
+  margin: 0 0 6px;
+  font-family: var(--sans);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.text-box .prose > :last-child {
+  margin-bottom: 0;
+}
+
 /* "On this page": the h2 sections of a long page. */
 .page-toc {
   max-width: 70ch;
@@ -722,13 +744,21 @@ code {
   margin-top: 4px;
 }
 
+/* Wide tables scroll sideways on phones. A soft shadow at an edge shows that
+   there is more to see that way, and fades once that edge is reached (the
+   white covers scroll with the table, the shadows stay with the box). */
 .table-scroll {
   max-width: 100%;
   margin: 8px 0;
   overflow-x: auto;
   border: 1px solid var(--rule);
   border-radius: 8px;
-  background: var(--surface);
+  background:
+    linear-gradient(to right, var(--surface) 30%, rgb(255 255 255 / 0)) left center / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--surface) 30%, rgb(255 255 255 / 0)) right center / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 0.18), rgb(0 0 0 / 0)) left center / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 0.18), rgb(0 0 0 / 0)) right center / 14px 100% no-repeat scroll,
+    var(--surface);
 }
 .data-table {
   width: 100%;

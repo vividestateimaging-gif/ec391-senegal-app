@@ -26,6 +26,31 @@ export function plainHeading(md: string): string {
     .trim()
 }
 
+/**
+ * Checklist and decision ids (X1, G2, G1.8, T1.5, D11) are internal (Gate 2,
+ * D11). A heading that starts with one, such as "X1 Our regression in plain
+ * English", shows without it. Question numbers such as "3.7" or "1." start
+ * with a digit, so they stay.
+ */
+const ID_PREFIX = /^(?:[GX]\d{1,2}(?:\.\d+)?|T\d+\.\d+[a-z]?|D\d{1,2})\s+(?=\S)/
+
+export function withoutInternalId(heading: string): string {
+  return heading.replace(ID_PREFIX, '')
+}
+
+/**
+ * Page text cites lectures as "(class, Sep 8, config/class_links.json)". The
+ * file path means nothing to a reader (the From class box on the page holds
+ * the lecture), so it reads "(class, Sep 8)". The text file is not changed.
+ */
+export function withoutClassFile(text: string): string {
+  if (!text.includes('config/class_links.json')) return text
+  return text
+    .replace(/\s*\(\s*config\/class_links\.json\s*\)/g, '')
+    .replace(/\(\s*config\/class_links\.json\s*,\s*/g, '(')
+    .replace(/,\s*config\/class_links\.json(?=\s*[,)])/g, '')
+}
+
 /** Anchor id for a heading. Kept short and stable: lowercase words joined by "-". */
 export function slugify(text: string): string {
   const slug = text
@@ -60,11 +85,68 @@ export function parsePageText(raw: string): ParsedPageText {
     if (fence) continue
     const m = H2.exec(line)
     if (m) {
-      const text = plainHeading(m[1])
+      const text = withoutInternalId(plainHeading(m[1]))
       headings.push({ id: slugify(text), text })
     }
   }
   return { title, body: lines.join('\n'), headings }
+}
+
+interface MdNode {
+  type: string
+  value?: string
+  children?: MdNode[]
+}
+
+/**
+ * remark plugin for page text: a heading drops a leading internal id and a
+ * class citation drops the file path (see above). Code stays as written.
+ */
+export function remarkReaderText() {
+  return (tree: MdNode) => {
+    const walk = (node: MdNode) => {
+      if (node.type === 'code' || node.type === 'inlineCode') return
+      const first = node.children?.[0]
+      if (node.type === 'heading' && first?.type === 'text' && typeof first.value === 'string') {
+        first.value = withoutInternalId(first.value)
+      }
+      if (node.type === 'text' && typeof node.value === 'string') node.value = withoutClassFile(node.value)
+      node.children?.forEach(walk)
+    }
+    walk(tree)
+  }
+}
+
+export interface LiftedHeading {
+  /** The first "## " heading (plain text, no internal id), or null when the text has none. */
+  heading: string | null
+  /** The text before that heading line. */
+  before: string
+  /** The text after it. */
+  after: string
+}
+
+/**
+ * A later block on a page can take its heading from its own text (gravity on
+ * page 3): the first "## " heading moves to the top of the block, so the
+ * block is not titled twice, and the From class box takes its place.
+ */
+export function liftFirstHeading(raw: string): LiftedHeading {
+  const lines = raw.replace(/\r\n?/g, '\n').split('\n')
+  let fence = false
+  for (let i = 0; i < lines.length; i++) {
+    if (/^\s*(```|~~~)/.test(lines[i])) fence = !fence
+    if (fence) continue
+    const m = H2.exec(lines[i])
+    if (m) {
+      return {
+        heading: withoutInternalId(plainHeading(m[1])),
+        before: lines.slice(0, i).join('\n'),
+        after: lines.slice(i + 1).join('\n'),
+      }
+    }
+  }
+  return { heading: null, before: '', after: raw }
 }
 
 /**

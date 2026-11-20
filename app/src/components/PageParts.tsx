@@ -1,9 +1,9 @@
-import { useMemo, type ReactNode } from 'react'
+import { createElement, useMemo, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { chartsFor, loadText } from '../lib/data'
-import { splitEmbeds, type Part } from '../lib/embeds'
+import { splitBoxes, splitEmbeds, type Part } from '../lib/embeds'
 import { useAsync } from '../lib/hooks'
-import { parsePageText, splitIntro, type PageHeading } from '../lib/pageText'
+import { liftFirstHeading, parsePageText, slugify, splitIntro, type PageHeading } from '../lib/pageText'
 import { READING_ORDER, type PageBlock } from '../lib/pages'
 import { useSiteData } from '../lib/useSiteData'
 import { ChartById, ChartLoader } from './Chart'
@@ -43,14 +43,26 @@ export function PageToc({ items }: { items: PageHeading[] }) {
   )
 }
 
-function renderParts(parts: Part[], offset: number, keyPrefix: string) {
-  return parts.map((p, i) =>
-    p.kind === 'md' ? (
-      <Markdown key={`${keyPrefix}-md-${i}`} text={p.text} headingOffset={offset} pageText />
-    ) : (
-      <ChartById key={`${keyPrefix}-chart-${i}-${p.id}`} id={p.id} />
-    ),
+/** A sub-heading and its paragraph as a box (a block's `boxes` in lib/pages.ts). */
+function TextBox({ title, depth, text, offset }: { title: string; depth: number; text: string; offset: number }) {
+  const id = slugify(title)
+  const tag = `h${Math.min(6, Math.max(2, depth + offset))}`
+  return (
+    <aside className="text-box" id={id} aria-labelledby={`${id}-title`}>
+      {createElement(tag, { className: 'text-box-title', id: `${id}-title` }, title)}
+      <Markdown text={text} headingOffset={offset} pageText />
+    </aside>
   )
+}
+
+function renderParts(parts: Part[], offset: number, keyPrefix: string) {
+  return parts.map((p, i) => {
+    if (p.kind === 'md') return <Markdown key={`${keyPrefix}-md-${i}`} text={p.text} headingOffset={offset} pageText />
+    if (p.kind === 'box') {
+      return <TextBox key={`${keyPrefix}-box-${i}`} title={p.title} depth={p.depth} text={p.text} offset={offset} />
+    }
+    return <ChartById key={`${keyPrefix}-chart-${i}-${p.id}`} id={p.id} />
+  })
 }
 
 /**
@@ -62,6 +74,11 @@ function renderParts(parts: Part[], offset: number, keyPrefix: string) {
  * "# " heading is the page title, so it is left out here and the "## "
  * headings become the page's h2 sections. The From class box sits after the
  * text's opening paragraphs, right before its first heading.
+ *
+ * A later block with headingFromText (gravity on page 3) shows its text's
+ * first "## " heading as the block heading, and the From class box takes
+ * that heading's place in the text. Sub-headings listed in `boxes` show as a
+ * box with the paragraph under them.
  */
 export function PageBlockView({
   block,
@@ -82,35 +99,36 @@ export function PageBlockView({
     [hasText, block.content],
   )
   const body = text.status === 'ready' && text.value ? (titleFromText ? parsePageText(text.value).body : text.value) : null
-  const { introParts, restParts } = useMemo(() => {
-    if (!body) return { introParts: [] as Part[], restParts: [] as Part[] }
-    const { intro, rest } = splitIntro(body)
-    return {
-      introParts: intro.trim() ? splitEmbeds(intro) : [],
-      restParts: rest.trim() ? splitEmbeds(rest) : [],
-    }
-  }, [body])
+  const { introParts, restParts, liftedHeading } = useMemo(() => {
+    if (!body) return { introParts: [] as Part[], restParts: [] as Part[], liftedHeading: null }
+    const lifted = block.headingFromText ? liftFirstHeading(body) : null
+    const { intro, rest } = lifted?.heading ? { intro: lifted.before, rest: lifted.after } : splitIntro(body)
+    const parts = (md: string) => (md.trim() ? splitBoxes(splitEmbeds(md), block.boxes) : [])
+    return { introParts: parts(intro), restParts: parts(rest), liftedHeading: lifted?.heading ?? null }
+  }, [body, block.headingFromText, block.boxes])
   const placed = new Set([...introParts, ...restParts].flatMap((p) => (p.kind === 'chart' ? [p.id] : [])))
   const rest = charts.filter((c) => !placed.has(c.id))
   const headingId = `${block.id}-heading`
   const empty = !hasText && charts.length === 0
   const textLoading = hasText && text.status === 'loading'
   const offset = titleFromText ? 0 : 1
+  // Wait for the text before showing a heading it may replace, so the heading does not flicker.
+  const heading = block.headingFromText && textLoading ? null : (liftedHeading ?? block.heading ?? null)
 
   return (
     <section
-      className={`page-block${block.heading ? ' has-heading' : ''}`}
+      className={`page-block${heading ? ' has-heading' : ''}`}
       id={block.id}
-      aria-labelledby={block.heading ? headingId : undefined}
+      aria-labelledby={heading ? headingId : undefined}
       data-content={hasText ? block.content : undefined}
     >
-      {block.heading && (
+      {heading && (
         <h2 className="block-heading" id={headingId}>
-          {block.heading}
+          {heading}
         </h2>
       )}
       {renderParts(introParts, offset, 'intro')}
-      {withClassLinks && !textLoading && <FromClass sections={block.sections} />}
+      {withClassLinks && !textLoading && <FromClass sections={block.sections} level={heading ? 3 : 2} />}
       {textLoading && <p className="loading-text">Loading text…</p>}
       {renderParts(restParts, offset, 'rest')}
       {rest.length > 0 && (

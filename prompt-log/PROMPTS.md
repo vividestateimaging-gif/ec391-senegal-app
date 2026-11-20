@@ -3325,3 +3325,161 @@ Run all Python with `.venv/bin/python` (system python3 has no pandas). Record be
 
 Finish with a short report: charts changed, text removed, check results, and any candidates logged. Set Status: done in the progress file.
 ```
+
+### 2026-11-19 05:23 | Cayden Khullar | human prompt | session 97c200e6-e3e9-4724-9828-fff9bd05ba9d
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-19 09:06 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261118-3 section 7 fixes | session 97c200e6-e3e9-4724-9828-fff9bd05ba9d
+
+```text
+You are running queue fix task **F-20261118-3: Section 7: AfCFTA scope and plain words (Gate 2 D17d, D11)** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read `CLAUDE.md`, `DECISIONS.md` and `charts/SCHEMA.md` first.
+
+This is attempt 1. Keep a progress file at `reviews/fix/F-20261118-3.md`. If it already exists, resume from it.
+
+## Task text (workflow_ref: DECISIONS.md, Gate 2)
+- **D17 (d):** "of these 15" added to the AfCFTA sentence in the section 7 script.
+- **D11:** No internal ids (G1.x, T1.x) in chart text. Plain words instead.
+- **G1.9** (still pending Ramondo): official texts for dates and legal status only. Every fact from these keeps `pending_clearance` and its approved fallback. Keep `G19_STATUS` in `analysis/s7/common.py` exactly as it is.
+
+## Rules for every analyst (WORKFLOW.md Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Rubric rows (RUBRIC-CHECKLIST.md, section 7)
+- 7.2 PTAs: partner, year in force, scope (goods / services / investment). Where: s7-agreements (pending G1.9), s7-market-access.
+- 7.3 Regional bloc and stage of integration (FTA, CU, common market). Where: s7-integration-stages and s7-bloc-members (pending G1.9), s7-cet-bands.
+
+## Wave 1 source reports
+`reviews/wave1/T1.5.md` (peers, bloc membership and dates) and `reviews/wave1-report.md`.
+
+## Notes from the queue (verbatim)
+"From Gate 2 (DECISIONS.md, Gate 2, D17d and D11, approved Nov 18). Candidate T3.2-1: the sentence is true only of the 15 countries in s7-bloc-members, so put the scope in the script that writes it, so no other page can lift it without its scope. Replace 'T1.5' in the s7-agreements note with plain words. Keep G19_STATUS in analysis/s7/common.py as it is (Ramondo has not answered G1.9). content/s7.md already states the scope, so change it only if a quoted sentence changes. Edit the section's analysis scripts, never the chart JSON by hand, then re-run the section's run_all.py twice and confirm byte-identical output. Keep every structured "pending_clearance" field. Only reader-facing text (note, takeaway, titles, table cells) changes: say 'pending the professor's approval of <source>' or name the source and rule in plain words instead of an id. Do not touch app/ (the app-builder is wiring pages). Log candidate AI-CHECKS in reviews/ai-checks/<task id>.md. Keep a progress file at reviews/fix/<task id>.md."
+Also search every s7 chart's reader-facing text for other process words (Gate, G1.x, T1.x, T2.x, orchestrator, agent) and replace them the same way. The 11 pending-clearance facts must still say they are pending in plain words.
+
+## Done when
+The s7-bloc-members takeaway and row 7.3 of `analysis/s7/takeaways.md` say the "only Ghana and Nigeria trade under the AfCFTA" finding holds "of these 15" West African countries, set by code, `scripts/find_internal_ids.py` lists no s7 chart, `analysis/s7/check_numbers.py` passes, two runs of `analysis/s7/run_all.py` are byte-identical, `scripts/check_content.py s7` and `scripts/check_cited_numbers.py s7` pass, and `scripts/validate_charts.py` passes.
+
+Run all Python with `.venv/bin/python` (system python3 has no pandas). Record before and after hashes of every s7 chart in the progress file, and list exactly which charts changed and why. If Bash denies a Python run, record which command was denied in the progress file and in your report, finish the edits anyway, and the orchestrator will run the checks.
+
+## Running in parallel with you this round
+- T4.1 (app-builder) is working in `app/`. Do not touch `app/`.
+- F-20261118-2 (section-analyst) is editing `analysis/s2/`, `charts/s2-*.json`, `content/s2.md` and maybe `content/home.md`. Do not touch them.
+- Touch only `analysis/s7/`, `charts/s7-*.json` (through the scripts), `content/s7.md` (only if a quoted sentence changes), `reviews/fix/F-20261118-3.md` and `reviews/ai-checks/F-20261118-3.md`.
+- Use plain English, short sentences, no em dashes, no semicolons in any reader-facing text.
+
+Finish with a short report: charts changed, text changed, check results, and any candidates logged. Set Status: done in the progress file.
+```
+
+### 2026-11-19 09:06 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261118-2 section 2 fixes | session 97c200e6-e3e9-4724-9828-fff9bd05ba9d
+
+```text
+You are running queue fix task **F-20261118-2: Section 2: top-quarter rule, tied WGI ranks, plain words (Gate 2 D10, D17a, D11)** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read `CLAUDE.md`, `DECISIONS.md` and `charts/SCHEMA.md` first.
+
+This is attempt 1. Keep a progress file at `reviews/fix/F-20261118-2.md`. If it already exists, resume from it.
+
+## Task text (workflow_ref: DECISIONS.md, Gate 2)
+- **D10:** "Top quarter" means rank / N of 0.25 or less, stated on the page. Section 2 recomputes the count and the page uses the swap wording.
+- **D17 (a):** Name every tied WGI dimension in section 2.
+- **D11:** No internal ids (G1.x, T1.x) in chart text. Plain words instead.
+- **G1.6** (still pending Ramondo): poverty shows both lines, $3.00 main and $2.15, never in one chart. Keep `pending_clearance` on those charts.
+
+## Rules for every analyst (WORKFLOW.md Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Rubric rows (RUBRIC-CHECKLIST.md, section 2)
+- 2.3 B-READY / Doing Business rank and score vs region (s2-bready-pillars, s2-bready-topics, s2-doing-business, s2-index-ranks)
+- 2.4 WGI six dimensions, radar or table (s2-wgi-radar, s2-wgi-ranks, s2-wgi-rule-of-law, s2-index-ranks)
+- 2.5 CPI rank and trend (s2-cpi-trend, s2-cpi-ranks, s2-index-ranks)
+- 2.6 LPI (s2-lpi-trend, s2-lpi-ranks, s2-lpi-components)
+- 2.7 Global AND regional rank on each index, plus what it implies for trade and investment (s2-index-ranks plus each index chart, `analysis/s2/takeaways.md`). Gate 2 settled the "top quarter" rule (D10).
+- 2.2 poverty (s2-poverty-215, s2-poverty-300, pending G1.6) for the D11 note fix.
+
+## Wave 1 source reports
+`reviews/wave1/T1.6.md` and `reviews/wave1/T1.7.md` (check which cover WGI, CPI, B-READY, LPI and poverty), plus `reviews/wave1-report.md`.
+
+## Notes from the queue (verbatim)
+"From Gate 2 (DECISIONS.md, Gate 2, D10, D17a and D11, approved Nov 18). D10: 'top quarter' now means rank / N of 0.25 or less (the round 2 orchestrator recount was 7 of 12, confirm it by code). Put the count and the rule in s2-index-ranks or its takeaway so the page can cite it, then apply the ready swap wording in reviews/wave3/T3.1.md to content/s2.md (you may edit content/s2.md for this). D17a: governance.py line 62 keeps the first of two tied items, so Government Effectiveness shows as the best SSA rank when Control of Corruption ties at 6 of 48 (candidate T3.1-2). Name every tied dimension, and check every other 'best' and 'worst' pick in analysis/s2 for the same bug. D11: replace 'G1.6' in the notes of s2-poverty-215 and s2-poverty-300 with plain words. Edit the section's analysis scripts, never the chart JSON by hand, then re-run the section's run_all.py twice and confirm byte-identical output. Keep every structured "pending_clearance" field. Only reader-facing text (note, takeaway, titles, table cells) changes: say 'pending the professor's approval of <source>' or name the source and rule in plain words instead of an id. Do not touch app/ (the app-builder is wiring pages). Log candidate AI-CHECKS in reviews/ai-checks/<task id>.md. Keep a progress file at reviews/fix/<task id>.md. Added Nov 18 round 2: content/home.md (T3.5) copies the s2 index table (scores and both ranks for the six WGI dimensions, CPI, B-READY pillars, LPI). If any s2 rank or tied pick changes, update that table in content/home.md to match and rerun check_content.py home and check_cited_numbers.py home."
+Also: content/home.md (T3.5) was told not to quote a top-quarter count until this task ran. If home.md has a natural place that already speaks of "top quarter", keep it consistent with your new count, but do not add new claims to the home page.
+
+## Done when
+The top-quarter count is recomputed by code in `analysis/s2` with rank / N <= 0.25 and the rule is stated in the chart or takeaway that holds it, `content/s2.md` section 2.7 uses the rank / N swap wording from `reviews/wave3/T3.1.md` with the new count, `analysis/s2/governance.py` names every tied best or worst WGI dimension, `scripts/find_internal_ids.py` lists no s2 chart, two runs of `analysis/s2/run_all.py` are byte-identical, `scripts/check_content.py s2` and `scripts/check_cited_numbers.py s2` pass, and `scripts/validate_charts.py` passes.
+
+Run all Python with `.venv/bin/python` (system python3 has no pandas). Record before and after hashes of every s2 chart in the progress file, and list exactly which charts changed and why. If Bash denies a Python run, record which command was denied in the progress file and in your report, finish the edits anyway, and the orchestrator will run the checks.
+
+## Running in parallel with you this round
+- T4.1 (app-builder) is wiring pages in `app/`, including the home page. Do not touch `app/`.
+- F-20261118-3 (section-analyst) is editing `analysis/s7/` and `charts/s7-*.json`. Do not touch them. If you change `scripts/find_internal_ids.py` or any shared script, say so (you should not need to).
+- Touch only `analysis/s2/`, `charts/s2-*.json` (through the scripts), `content/s2.md`, `content/home.md` (only the copied s2 table or a top-quarter count, if needed), `reviews/fix/F-20261118-2.md` and `reviews/ai-checks/F-20261118-2.md`.
+- Use plain English, short sentences, no em dashes, no semicolons in any reader-facing text.
+
+Finish with a short report: the new top-quarter count and which indexes are in it, the tied dimensions now named, charts changed, page edits, check results, and any candidates logged. Set Status: done in the progress file.
+```
+
+### 2026-11-19 09:06 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | T4.1 wire remaining pages | session 97c200e6-e3e9-4724-9828-fff9bd05ba9d
+
+```text
+You are running queue task **T4.1: Wire the remaining pages (sections 3 to 6, gravity, home)** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read `CLAUDE.md` and `DECISIONS.md` first and follow them.
+
+This is attempt 1. Keep a progress file at `reviews/wave4/T4.1.md`. If it already exists, resume from it.
+
+## Task text (WORKFLOW.md section 3, Wave 4, T4.1)
+| T4.1 | Wire real charts, text and "From class" boxes into every page | `app-builder` (Opus) | writes `app/` |
+T4.1a (done Nov 18) already built the framework and wired sections 1, 2, 7 and 9. This task wires the rest: `content/s3.md`, `content/s4.md`, `content/s5.md`, `content/s6.md`, `content/gravity.md` and `content/home.md`, with their charts and From-class boxes.
+
+**Done when:** `npm run build` passes and every page renders.
+
+## Context
+- Vite + React + TypeScript + Plotly in `app/`. **Read `reviews/wave4/T4.1a.md` first** (component guide) and reuse its page template, chart component and From-class box. Also read `reviews/wave4/T4.2.md` (country picker and year slider, driven by each chart's `peer_switcher` and `year_slider` flags, so nothing extra is needed to turn them on) and `reviews/wave4/T4.3.md` (Methods and Prompt Log pages).
+- Charts are JSON files in `charts/` (schema `charts/SCHEMA.md`). Pages place them with `[[chart:<id>]]`.
+- From-class links: `config/class_links.json` (section -> lecture/reading).
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- X3: "From class" callout in every section. After this task every section page should have its box.
+- G5: label axes, units, footnotes, source on every figure and table. The page must show them for every chart.
+- G2: rankings ("of N", global and Sub-Saharan Africa) stay visible.
+- Sections 3.1-3.7, 4.1-4.5, 5.1-5.4, 6.1-6.7 and X1 (gravity) are answered in the content files you are wiring. Show them as written, do not rewrite the analysis.
+
+## DECISIONS.md items that apply
+- G1.4: the five s6 FDI charts with `preliminary_x` (s6-inflows-gdp, s6-inflows-usd, s6-inward-stock-gdp, s6-outflows-gdp, s6-outward-stock-gdp) draw 2025 lighter. T4.1a's chart component already handles `preliminary_x`. Confirm it does on these charts.
+- G1.2: TiVA and Eora series keep their source labels, and the s5 "the sources disagree" box shows.
+- G1.8: gravity charts carry `pending_clearance`. Show it as the plain sentence T4.1a uses.
+- D11: no internal ids (G1.x, T1.x, X1, X2) in anything the reader sees.
+- D12: the gravity page leads with OLS, PPML as the robustness check (already in content/gravity.md).
+
+## Wave 1 source reports
+None needed for wiring. `reviews/wave2-report.md` lists the charts per section if you need it.
+
+## Notes from the queue (verbatim, earlier items already resolved are marked)
+"NOV 18: the framework and sections 1, 2, 7, 9 were wired in T4.1a. Read reviews/wave4/T4.1a.md first and reuse its components. This task wires content/s3.md to s6.md, gravity.md and home.md, their From-class boxes, and applies the class_links.json gravity fix and the content/s3.md process-line fix below. [...] UPDATE Nov 18 after T4.1a: the class_links.json gravity line and both process lines (content/s3.md by T3.4, content/s9.md by T4.1a) are already fixed. Check each new page with node scripts/shoot-charts.mjs /trade --all and add it to REAL_PAGES in app/scripts/test-render.mjs. On /trade the heading 'Does trade follow gravity?' is followed by '3.7 Does Senegal's trade follow gravity?', so drop one. Class citations in page text read '(class, Sep 3, config/class_links.json)', a file path readers can't use: render them without the path. T4.3 wrote its own chart-link component for the Methods page, merge it with ChartRefLink if that is simple. Added Nov 18 round 2: content/home.md uses '#' headings for its two blocks, so keep title-from-text off for home (T3.5). T4.2's controls follow each chart's peer_switcher and year_slider flags, so nothing extra is needed to turn them on (reviews/wave4/T4.2.md)."
+The preliminary_x, events, forecast, dash, rank.global null and string-x fields from the original notes are already handled by T4.1a's component. Check they work on the new pages (s6 preliminary points in particular).
+
+## Running in parallel with you this round
+- F-20261118-2 (section-analyst) is editing `analysis/s2/`, `charts/s2-*.json`, `content/s2.md`, and may update the index table in `content/home.md` if an s2 rank changes. Re-read `content/home.md` just before your final build and render test, and do not edit it unless a rendering fix truly needs it (note any edit in the progress file).
+- F-20261118-3 (section-analyst) is editing `analysis/s7/` and `charts/s7-*.json`.
+- Do not edit `charts/`, `analysis/` or `content/` (except as above). If a content or chart problem blocks you, record it in the progress file and as a candidate, and work around it in the app only if that is a display fix.
+- Known chart-text items queued for F-20261118-5 (do not fix them yourself): s4-rca-heatmap stored view 2024 vs text 2023, s3-fuel-export-share 'style' vs 'dash', peer_switcher on four s5 charts, '(G1.2)' in two s5 charts, 'X1' heading in content/gravity.md. If the app can hide an id-looking heading prefix generically without hiding real rubric numbers like '3.7', you may do that, but say so.
+
+## Checks before you finish
+- `cd app && npm run build` passes.
+- The render test passes (`app/scripts/test-render.mjs`), with every new page added to REAL_PAGES. Look at each new page with `node scripts/shoot-charts.mjs <route> --all` as T4.1a describes.
+- `.venv/bin/python scripts/validate_charts.py` still passes. If Bash denies a Python run, say so in the report and the orchestrator will run it.
+- Stop any preview or dev server you start before you finish. Do not rely on port 4181.
+- Log candidate AI-CHECKS (anything you found wrong in an AI output) in `reviews/ai-checks/T4.1.md` using the template in `AI-CHECKS.md`. Do not write to `AI-CHECKS.md`.
+- Finish with a short report: pages wired with chart counts, From-class boxes, test results, and any files changed outside `app/` (there should be none, or say exactly which). Set Status: done in the progress file.
+```

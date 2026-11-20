@@ -36,7 +36,7 @@ It refuses to build if a file in `../charts/` is a mock or test chart (`"mock": 
 | `/` | Home | `home` | `content/home.md` |
 | `/profile` | 1 Country profile | `1` | `content/s1.md` |
 | `/macro` | 2 Macro and governance | `2` | `content/s2.md` |
-| `/trade` | 3 Openness and trade | `3`, then `gravity` under "Does trade follow gravity?" | `content/s3.md`, `content/gravity.md` |
+| `/trade` | 3 Openness and trade | `3`, then `gravity` under the gravity text's own first heading ("3.7 Does Senegal's trade follow gravity?") | `content/s3.md`, `content/gravity.md` |
 | `/comparative-advantage` | 4 Comparative advantage | `4` | `content/s4.md` |
 | `/value-chains` | 5 Value chains | `5` | `content/s5.md` |
 | `/fdi` | 6 FDI | `6` | `content/s6.md` |
@@ -77,7 +77,7 @@ Other behavior worth knowing:
 - **Peer switcher.** Charts with `"peer_switcher": true` get a "Compare Senegal with" picker listing only countries from `config/peers.json` that exist in the chart's data (each series needs its `iso3`). One chip shows or hides every series of that country. The picker is left off (with a note in the browser console for chart authors) when Senegal is not on the chart, when there are fewer than two countries or groups to choose from, or when the chart shows a fixed set with countries outside `peers.json` (s5-ssa-participation shows all 8 Sub-Saharan economies in TiVA and ranks Senegal "of 8", so every economy stays). The default view is Senegal, the default peers, the region and world series, and any listed country the title, subtitle or takeaway names, so the chart shows what its takeaway talks about. Up to 4 extra countries at a time, so a chart never needs more than 8 colors. Preliminary points stay lighter for every country added (G1.4 in DECISIONS.md). "Default view" and "Senegal only" buttons. The picker starts folded on every screen (one summary line naming the countries shown), because a page such as /macro has a dozen comparison charts. It sits between the title and the plot, so it never covers the axis labels, takeaway, rank, units, note or sources. Works for line, bar, stacked_bar, scatter and radar.
 - **Year slider.** Heatmaps with `"year_slider": true` and `data.frames` get a slider with Play. One color scale covers all years, so colors mean the same thing in every year. The slider opens on the year the takeaway names (the frame equal to `data.z` if it names several), else on the frame equal to `data.z`, else on the last year. On any other year a line says "The takeaway describes 2023." with a button back. The year shown is also in the color bar title and the tooltips, so a saved image keeps it, and the table view says "Showing 2023."
 - **Long bar labels.** Bar charts with long category names turn horizontal.
-- **Phones.** No zoom or drag (so the page scrolls), legends wrap above the chart, the switcher starts folded. Heatmap row names wrap onto short lines, the cell numbers are sized so the longest one fits (left out below 8px rather than cut), and the color bar title wraps.
+- **Phones.** No zoom or drag (so the page scrolls), legends wrap above the chart, the switcher starts folded. Wide tables scroll sideways inside their own box, with a soft shadow on the edge that has more to see. Heatmap row names wrap onto short lines, the cell numbers are sized so the longest one fits (left out below 8px rather than cut), and the color bar title wraps.
 - Plotly (about 4.8 MB) loads only when a page has a chart.
 
 ### Optional fields the app understands
@@ -86,7 +86,7 @@ The validator ignores extra fields, so they are safe to use. The browser check (
 
 | Field | Where | What it does |
 |---|---|---|
-| `data.zmid` | heatmap | Centers a red to gray to blue scale on this value. Use `1` for RCA. |
+| `data.zmid` | heatmap | Puts the neutral gray of a red to gray to blue scale at this value. Use `1` for RCA. The scale runs from the lowest to the highest value in any year (and always includes `zmid`), so an index that cannot go below 0 gets no negative ticks, and each side of `zmid` gets the full red or blue ramp. |
 | `x_scale`, `y_scale` | top level, value `"log"` | Log axis with clean 1, 2, 5 ticks (useful for the gravity scatter). |
 | `mock` | top level, `true` | Marks a test chart. Shows the MOCK badge. Never allowed in `charts/`. |
 | `series[].dash` | line, scatter, radar | `"dot"`, `"dash"`, `"dashdot"`, `"longdash"`, `"longdashdot"` or `"solid"`. Wins over the default style. In `bar` and `stacked_bar` a series with a dash is drawn as a line over the bars (s9-inflation-gap). |
@@ -107,7 +107,11 @@ String x values work too. Months written `"YYYY-MM"` (s9-monthly-*) get a date a
 - Plain Markdown with tables. Raw HTML is not rendered.
 - On a section page, a `# Title` on the first line of the page's first text file becomes the page title (the h1), without its section number: `# 9. Senegal's oil arrived...` titles the case study page "Senegal's oil arrived...". Without one, the title from `src/lib/pages.ts` is used. In a later block (gravity on page 3) a `#` heading shows as a section heading, as before.
 - Every `## ` heading of the first text file becomes a section of the page (an h2 with an anchor id) and an entry in the "On this page" list at the top. Write the question number first (`## 2.1 How big is the economy?`), since chart footers say "Answers question 2.1".
-- The From class box sits after the text's opening paragraphs, right before its first heading.
+- A later block with `headingFromText` in `src/lib/pages.ts` (gravity on page 3) takes its text's first `## ` heading as its own heading: shown once, at the top of the block, and listed in "On this page". The block's other `## ` headings are sub-sections (h3). The block's `heading` is only the fallback for a text with no `## ` heading.
+- The From class box sits after the text's opening paragraphs, right before its first heading. Under a lifted heading it sits where that heading stood.
+- A block's `boxes` in `src/lib/pages.ts` lists sub-headings (`### `) that show as a box together with the one paragraph right under them. Page 5 uses it for "The sources disagree" (TiVA against Eora, DECISIONS.md G1.2). Text after that paragraph carries on as normal.
+- Checklist and decision ids are internal (Gate 2, D11). A page text heading that starts with one (`## X1 Our regression...`) shows without it ("Our regression..."), in the heading and in "On this page". Question numbers such as `3.7` stay.
+- Class citations written `(class, Sep 8, config/class_links.json)` show as "(class, Sep 8)": the file path means nothing to a reader, and the From class box on the page lists the lecture. Writers can leave the path out.
 - To place a chart inside the text, put `[[chart:s3-openness]]` on its own line. Charts of that section that are not placed this way appear after the text. A wrong id shows an error box.
 - A chart id written in the text, such as `(s9-debt)`, becomes a link to that chart, on the same page or on the page that shows it. Ids inside links, headings and code stay plain.
 - Link to another page with `/methods`, to a chart with `#chart-s3-openness`, and to outside sites with full `https://` links (they open in a new tab). Avoid reference-style links.
@@ -115,7 +119,7 @@ String x values work too. Months written `"YYYY-MM"` (s9-monthly-*) get a date a
 
 ## From class boxes
 
-Each section block shows its entries from `config/class_links.json` (`section`, `concept`, `lecture_date`, `reading`, `one_line`). The first three show, the rest sit behind "Show more". `source_file` is never shown. If the file is missing or unreadable, the boxes are left out and nothing breaks.
+Each section block shows its entries from `config/class_links.json` (`section`, `concept`, `lecture_date`, `reading`, `one_line`). The first three show, the rest sit behind "Show more". `source_file` is never shown. If the file is missing or unreadable, the boxes are left out and nothing breaks. The box title is an h2 in a page's first block and an h3 under a block heading. Home has no box, since it is not a section.
 
 ## Deploy on Vercel
 
@@ -138,11 +142,11 @@ The build runs `python3` for the validator. Vercel's build image includes Python
 
 `npm run test:render` builds the site with the 3 mock charts and the test fixtures in `tests/fixtures/charts/` (bar, horizontal bar, stacked bar, scatter, table, treemap, three broken files, and one fixture per optional field above), serves it, and checks every page in headless Chrome at desktop and phone sizes. It also tests page text with a placed chart, From class boxes (present, missing, malformed), a missing `peers.json` and a missing index. Screenshots go to `test-output/` (git-ignored). At the end it rebuilds the normal `public/data`. Set `CHROME_PATH` if Chrome is not found. On a Mac with Chrome installed it is found automatically.
 
-The real pages listed in `REAL_PAGES` in `scripts/test-render.mjs` (now sections 1, 2, 7 and the case study) are checked against the repo itself: the page title is the text's title, "On this page" lists every `## ` section, the From class box holds all of the section's class links, every `[[chart:id]]` and every chart file of the section is drawn without an error box, chart ids in the text link to their charts, the app prints no internal ids, and every optional field of every chart on the page is drawn. Add a page to the list once its text is final.
+The real pages listed in `REAL_PAGES` in `scripts/test-render.mjs` (every section page, block by block, plus a separate check of home) are checked against the repo itself: the page title is the text's title, "On this page" lists every `## ` section in order (and the gravity heading on page 3), each block's From class box holds all of its class links after the opening text, a lifted block heading shows once, the "sources disagree" box shows, no heading shows an internal id, class citations show no file path, every `[[chart:id]]` and every chart file of the section is drawn without an error box, every chart id in the text links to the page that shows that chart, the app prints no internal ids, every chart shows its axis titles (unless a table, radar or treemap), units, note, linked and dated sources, takeaway and rank line (G5, G2), and every optional field of every chart on the page is drawn. Home is checked for its site title, its sections and sub-sections, tables, placed charts, links and labels. Every page is also opened at phone size. Add a page to the list when a new one gets text.
 
 The control checks run on test fixtures (`fixture-variants`, `-measures`, `-band`, `-fixed-set`, `-one-peer`, `-world`, `-switcher-prelim`, `-slider`) and on every real chart file with `"peer_switcher"` or `"year_slider"`, on whichever page shows it, so sections 3 to 6 are covered before they are added to `REAL_PAGES`. The test works out from each chart file and `config/peers.json` (not from the app code) whether the chart should get a picker and what its default view is, then clicks a chip, "Senegal only" and "Default view", steps through every slider year, and checks country colors, preliminary marks, that the drawn values are the file's own, and that the axis titles, units, note, sources, takeaway and rank stay on screen.
 
-To look at the built site by eye, run `npm run build`, then `node scripts/shoot-charts.mjs /case-study s9-debt s9-monthly-ramp` (add `--phone` for the phone size, `--top` for the first screen, `--all` for every chart). It prints the page's chart states, error boxes, sideways overflow and console errors, and saves images to `test-output/shots/`.
+To look at the built site by eye, run `npm run build`, then `node scripts/shoot-charts.mjs /case-study s9-debt s9-monthly-ramp` (add `--phone` for the phone size, `--top` for the first screen, `--all` for every chart, `--at=#the-sources-disagree` for one screen starting at an element, `--outline` to print the headings and "On this page", `--port=4191` to serve on another port). It prints the page's chart states, error boxes, sideways overflow and console errors, and saves images to `test-output/shots/`.
 
 ## Files
 
@@ -160,7 +164,7 @@ app/
     components/              Chart, PlotlyFigure, PeerSwitcher, YearSlider, ChartLegend,
                              DataTable, ChartError, ChartRef, FromClass, Markdown, Layout, PageParts
     pages/                   Home, Section (1 to 7 and case study), Methods, PromptLog, AllCharts, NotFound
-      methods/               formulas (MathML), data dictionary, chart id links
+      methods/               formulas (MathML), data dictionary
       promptlog/             prompt log and record file parsing and views
     lib/                     schema types, validation, figure building, colors, peers,
                              class links, data loading, page list, page text and outline

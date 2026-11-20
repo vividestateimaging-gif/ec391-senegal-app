@@ -3,7 +3,7 @@
 // (a gray placeholder shows in mock preview builds). The first three links
 // show right away and the rest sit behind a "Show more" toggle.
 
-import { useId } from 'react'
+import { createElement, useId } from 'react'
 import type { ClassLink } from '../lib/classLinks'
 import { formatDate } from '../lib/format'
 import { useSiteData } from '../lib/useSiteData'
@@ -25,7 +25,8 @@ function Item({ link }: { link: ClassLink }) {
   )
 }
 
-export function FromClass({ sections }: { sections: string[] }) {
+/** `level` is the heading level of the box title: 2 in a page's first block, 3 under a block heading (gravity on page 3). */
+export function FromClass({ sections, level = 2 }: { sections: string[]; level?: 2 | 3 }) {
   const { classLinks, index } = useSiteData()
   const headingId = useId()
   const entries = (classLinks ?? []).filter((l) => sections.includes(l.section))
@@ -48,9 +49,7 @@ export function FromClass({ sections }: { sections: string[] }) {
   const more = entries.slice(SHOW_FIRST)
   return (
     <aside className="from-class" aria-labelledby={headingId}>
-      <h2 className="from-class-title" id={headingId}>
-        From class
-      </h2>
+      {createElement(`h${level}`, { className: 'from-class-title', id: headingId }, 'From class')}
       <ul>
         {first.map((e, i) => (
           <Item key={i} link={e} />

@@ -87,6 +87,9 @@ async function openPage(browser, { mobile = false } = {}) {
   // agents building at the same time) a long page can take more than
   // Playwright's 30 seconds. A limit is not a check, so this weakens nothing.
   context.setDefaultTimeout(90000)
+  // A page load waits for the 4.6 MB chart library. Under the same load, two
+  // T4.1 runs stopped on a 90 second navigation limit before any check failed.
+  context.setDefaultNavigationTimeout(180000)
   const page = await context.newPage()
   const errors = []
   page.on('console', (m) => {
@@ -96,16 +99,33 @@ async function openPage(browser, { mobile = false } = {}) {
   return { context, page, errors }
 }
 
+/** When a wait for charts runs out, say which charts were not drawn yet (and in what state). */
+async function chartsNotDone(page) {
+  return page
+    .evaluate(() =>
+      [...document.querySelectorAll('figure.chart')]
+        .filter((f) => f.dataset.state !== 'ready' && f.dataset.state !== 'error')
+        .map((f) => `${f.id.replace(/^chart-/, '')}:${f.dataset.state}`),
+    )
+    .catch((e) => [`(could not read the page: ${String(e).split('\n')[0]})`])
+}
+
 async function waitCharts(page, ids) {
-  await page.waitForFunction(
-    (list) =>
-      list.every((id) => {
-        const f = document.getElementById(`chart-${id}`)
-        return f && (f.dataset.state === 'ready' || f.dataset.state === 'error')
-      }),
-    ids,
-    { timeout: 90000 },
-  )
+  try {
+    await page.waitForFunction(
+      (list) =>
+        list.every((id) => {
+          const f = document.getElementById(`chart-${id}`)
+          return f && (f.dataset.state === 'ready' || f.dataset.state === 'error')
+        }),
+      ids,
+      // The same limit as waitAllCharts: these pages also draw every real chart of their section.
+      { timeout: 180000 },
+    )
+  } catch (e) {
+    const missing = await page.evaluate((list) => list.filter((id) => !document.getElementById(`chart-${id}`)), ids).catch(() => [])
+    throw new Error(`${String(e).split('\n')[0]} on ${page.url()}. Not drawn yet: ${(await chartsNotDone(page)).join(', ') || 'none'}. Not on the page: ${missing.join(', ') || 'none'}`)
+  }
 }
 
 async function inspect(page, id) {
@@ -150,6 +170,13 @@ async function inspect(page, id) {
       hasPolar: !!full?.polar,
       z: plot && plot.data[0]?.type === 'heatmap' ? JSON.stringify(plot.data[0].z) : null,
       zrange: plot && plot.data[0]?.type === 'heatmap' ? [plot.data[0].zmin, plot.data[0].zmax] : null,
+      // The value at the diverging scale's neutral gray (#f0efec), or null.
+      zneutral: (() => {
+        const t = plot?.data?.[0]
+        if (t?.type !== 'heatmap' || !Array.isArray(t.colorscale)) return null
+        const stop = t.colorscale.find((s) => String(s[1]).toLowerCase() === '#f0efec')
+        return stop ? t.zmin + stop[0] * (t.zmax - t.zmin) : null
+      })(),
       tableViewRows: fig.querySelectorAll('.table-view tbody tr').length,
       tableRows: fig.querySelectorAll('.table-scroll tbody tr').length,
       tableText: txt('.table-scroll tbody'),
@@ -283,7 +310,11 @@ async function desktop(browser) {
   check('heatmap: year slider starts at the last year', heat.slider && heat.sliderValue === '2010', heat.sliderValue)
   const z2010 = heat.z
   const range2010 = JSON.stringify(heat.zrange)
-  check('heatmap: color range centered on zmid', range2010 === JSON.stringify([-1, 3]), range2010)
+  check(
+    'heatmap: neutral gray at zmid (1), range from the data (0 to 3), so no impossible negative ticks',
+    range2010 === JSON.stringify([0, 3]) && Math.abs(heat.zneutral - 1) < 1e-9,
+    `${range2010} neutral at ${heat.zneutral}`,
+  )
   await shot(page,{ path: path.join(SHOTS, 'desktop-heatmap.png'), fullPage: true })
   await page.locator('#chart-mock-heatmap input[type=range]').focus()
   await page.keyboard.press('Home')
@@ -1104,40 +1135,124 @@ async function realControlsPhone(browser) {
   }
 }
 
-// ---------- The real pages wired in T4.1a (T4.1 adds the others to this list) ----------
+// ---------- The real pages (T4.1a wired sections 1, 2, 7 and 9, T4.1 the rest and home) ----------
 
+/**
+ * Every section page with real text, block by block (src/lib/pages.ts).
+ * `lift`: a later block whose text's first "## " heading becomes the block
+ * heading (gravity on /trade). `boxes`: sub-headings shown as a box.
+ */
 const REAL_PAGES = [
-  { path: '/profile', content: 's1', section: '1' },
-  { path: '/macro', content: 's2', section: '2' },
-  { path: '/trade-policy', content: 's7', section: '7' },
-  { path: '/case-study', content: 's9', section: '9' },
+  { path: '/profile', blocks: [{ id: 'profile', content: 's1', section: '1' }] },
+  { path: '/macro', blocks: [{ id: 'macro', content: 's2', section: '2' }] },
+  {
+    path: '/trade',
+    blocks: [
+      { id: 'trade', content: 's3', section: '3' },
+      { id: 'gravity', content: 'gravity', section: 'gravity', lift: true },
+    ],
+  },
+  { path: '/comparative-advantage', blocks: [{ id: 'comparative-advantage', content: 's4', section: '4' }] },
+  { path: '/value-chains', blocks: [{ id: 'value-chains', content: 's5', section: '5', boxes: ['The sources disagree'] }] },
+  { path: '/fdi', blocks: [{ id: 'fdi', content: 's6', section: '6' }] },
+  { path: '/trade-policy', blocks: [{ id: 'trade-policy', content: 's7', section: '7' }] },
+  { path: '/case-study', blocks: [{ id: 'case-study', content: 's9', section: '9' }] },
 ]
 
-/** What a page should show, read from the repo: title, "## " headings, placed charts, class links, chart files. */
-function expected(p) {
-  const text = fs.readFileSync(path.join(ROOT, 'content', `${p.content}.md`), 'utf8')
-  const lines = text.split(/\r?\n/)
-  const first = lines.find((l) => l.trim() !== '') ?? ''
-  const title = /^#\s+/.test(first) ? first.replace(/^#\s+/, '').trim().replace(/^\d+\.?\s+(?=\S)/, '') : null
-  const headings = lines.filter((l) => /^##\s+/.test(l)).length
-  const placed = [...text.matchAll(/^[ \t]*\[\[chart:([A-Za-z0-9._-]+)\]\][ \t]*$/gm)].map((m) => m[1])
-  const links = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'class_links.json'), 'utf8'))
-  const classLinks = links.filter((l) => String(l.section) === p.section).length
-  const charts = fs
+/** Home: its title is the site title (not from the text), no "On this page", no From class box (not a section). */
+const HOME = { path: '/', content: 'home' }
+
+const readText = (name) => fs.readFileSync(path.join(ROOT, 'content', `${name}.md`), 'utf8')
+const readCharts = () =>
+  fs
     .readdirSync(path.join(ROOT, 'charts'))
     .filter((f) => f.endsWith('.json'))
     .map((f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'charts', f), 'utf8')))
-    .filter((c) => String(c.section) === p.section)
-  return { title, headings, placed, classLinks, charts }
+const placedIn = (text) => [...text.matchAll(/^[ \t]*\[\[chart:([A-Za-z0-9._-]+)\]\][ \t]*$/gm)].map((m) => m[1])
+/** A heading as the reader sees it: Markdown marks gone, and a leading checklist id ("X1 ") dropped (Gate 2, D11). */
+const ID_PREFIX = /^(?:[GX]\d{1,2}(?:\.\d+)?|T\d+\.\d+[a-z]?|D\d{1,2})\s+(?=\S)/
+const readerHeading = (md) =>
+  md
+    .replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/[*_`]+/g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(ID_PREFIX, '')
+const headingsOf = (text, hashes) =>
+  text
+    .split(/\r?\n/)
+    .filter((l) => new RegExp(`^${hashes}\\s+`).test(l))
+    .map((l) => readerHeading(l.replace(/^#+\s+/, '').replace(/\s+#+\s*$/, '')))
+
+/** What a page should show, read from the repo: title, "On this page", placed charts, class links and chart files per block. */
+function expected(p) {
+  const links = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'class_links.json'), 'utf8'))
+  const all = readCharts()
+  const blocks = p.blocks.map((b) => {
+    const text = readText(b.content)
+    const h2 = headingsOf(text, '##')
+    return {
+      ...b,
+      text,
+      h2,
+      lifted: b.lift ? (h2[0] ?? null) : null,
+      placed: placedIn(text),
+      classLinks: links.filter((l) => String(l.section) === b.section).length,
+      charts: all.filter((c) => String(c.section) === b.section),
+    }
+  })
+  const first = blocks[0].text.split(/\r?\n/).find((l) => l.trim() !== '') ?? ''
+  const title = /^#\s+/.test(first) ? first.replace(/^#\s+/, '').trim().replace(/^\d+\.?\s+(?=\S)/, '') : null
+  // The first block's "## " headings, then each later block's heading.
+  const toc = [...blocks[0].h2, ...blocks.slice(1).map((b) => b.lifted).filter(Boolean)]
+  const placed = blocks.flatMap((b) => b.placed)
+  const charts = blocks.flatMap((b) => b.charts)
+  const byId = new Map(all.map((c) => [c.id, c]))
+  // Every chart drawn on the page: the blocks' own and any placed from another section.
+  const shown = [...new Map([...charts, ...placed.map((id) => byId.get(id)).filter(Boolean)].map((c) => [c.id, c])).values()]
+  return { title, toc, blocks, placed, charts, shown, byId, citesClass: blocks.some((b) => b.text.includes('(class, ')) }
+}
+
+/** G5 and G2: every chart shows its axis titles (if it has axes), units, note, linked and dated sources, takeaway, and rank line. */
+async function labelProblems(page, charts) {
+  const problems = []
+  for (const c of charts) {
+    const i = await inspect(page, c.id)
+    if (!i || i.state !== 'ready') {
+      problems.push(`${c.id} not ready`)
+      continue
+    }
+    const axes = ['table', 'radar', 'treemap'].includes(c.type) || ((i.xTitle ?? '').trim() !== '' && (i.yTitle ?? '').trim() !== '')
+    if (!axes) problems.push(`${c.id}: axis title missing`)
+    if (!i.units?.startsWith('Units:')) problems.push(`${c.id}: no units line`)
+    if (!i.note?.startsWith('Note:')) problems.push(`${c.id}: no note`)
+    const dated = /^Sources?:/.test(i.sources ?? '') && (i.sources.match(/retrieved /g) ?? []).length === c.sources.length
+    if (!dated || i.sourceLinks.length !== c.sources.length || !i.sourceLinks.every((h) => /^https?:\/\//.test(h))) problems.push(`${c.id}: sources not all linked and dated`)
+    if (!i.takeaway?.startsWith('Takeaway.')) problems.push(`${c.id}: no takeaway`)
+    if (c.rank && !i.rank) problems.push(`${c.id}: rank not shown`)
+  }
+  return problems
+}
+
+/** Chart id links in the text that do not point to the page that shows the chart. */
+function wrongRefs(refs, byId) {
+  return refs.filter(([id, href]) => {
+    const c = byId.get(id)
+    return !c || href !== `${SECTION_PATH[String(c.section)]}#chart-${id}`
+  })
 }
 
 async function waitAllCharts(page) {
-  await page.waitForSelector('figure.chart', { timeout: 90000 })
-  await page.waitForFunction(
-    () => [...document.querySelectorAll('figure.chart')].every((f) => f.dataset.state === 'ready' || f.dataset.state === 'error'),
-    null,
-    { timeout: 180000 },
-  )
+  try {
+    await page.waitForSelector('figure.chart', { timeout: 90000 })
+    await page.waitForFunction(
+      () => [...document.querySelectorAll('figure.chart')].every((f) => f.dataset.state === 'ready' || f.dataset.state === 'error'),
+      null,
+      { timeout: 180000 },
+    )
+  } catch (e) {
+    throw new Error(`${String(e).split('\n')[0]} on ${page.url()}. Not drawn yet: ${(await chartsNotDone(page)).join(', ') || 'none'}`)
+  }
 }
 
 async function realPages(browser) {
@@ -1146,44 +1261,95 @@ async function realPages(browser) {
     const want = expected(p)
     await page.goto(`${BASE}${p.path}`)
     await waitAllCharts(page)
-    const got = await page.evaluate(() => {
-      const block = document.querySelector('.page-block')
-      const box = block?.querySelector(':scope > .from-class')
-      const firstH2 = block?.querySelector(':scope > .prose h2')
-      const firstProse = block?.querySelector(':scope > .prose')
+    const got = await page.evaluate((blockIds) => {
       const follows = (a, b) => !!(a && b && a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING)
+      const txt = (e) => e?.textContent?.replace(/\s+/g, ' ').trim() ?? null
       const sameRefs = [...document.querySelectorAll('.prose a.chart-ref')].filter((a) => a.getAttribute('href').startsWith(location.pathname + '#'))
       return {
-        h1: document.querySelector('h1')?.textContent ?? null,
+        h1: txt(document.querySelector('h1')),
         h1Count: document.querySelectorAll('h1').length,
-        toc: document.querySelectorAll('.page-toc li').length,
+        toc: [...document.querySelectorAll('.page-toc a')].map(txt),
         tocTargetsExist: [...document.querySelectorAll('.page-toc a')].every((a) => !!document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)))),
         boxes: document.querySelectorAll('.from-class').length,
-        boxItems: box ? box.querySelectorAll('li').length : 0,
-        boxAfterIntro: follows(firstProse, box) && follows(box, firstH2),
+        blocks: blockIds.map((id) => {
+          const block = document.getElementById(id)
+          const box = block?.querySelector(':scope > .from-class')
+          const firstProse = block?.querySelector(':scope > .prose')
+          const firstH2 = block?.querySelector(':scope > .prose h2')
+          return {
+            heading: txt(block?.querySelector(':scope > .block-heading')),
+            boxItems: box ? box.querySelectorAll('li').length : 0,
+            boxTitleTag: box?.querySelector('.from-class-title')?.tagName ?? null,
+            // After the opening text, before the first question (or, under a lifted heading, before the answer).
+            boxAfterIntro: follows(firstProse, box) && (firstH2 ? follows(box, firstH2) : !!box?.nextElementSibling?.matches('.prose')),
+          }
+        }),
+        headings: [...document.querySelectorAll('.prose h2, .prose h3, .prose h4, .block-heading, .text-box-title')].map(txt),
+        proseText: [...document.querySelectorAll('.prose')].map((e) => e.textContent).join(' '),
+        textBoxes: [...document.querySelectorAll('.text-box')].map((b) => ({ title: txt(b.querySelector('.text-box-title')), body: txt(b.querySelector('.prose')) })),
         figures: Object.fromEntries([...document.querySelectorAll('figure.chart')].map((f) => [f.id.replace(/^chart-/, ''), f.dataset.state])),
         errorBoxes: [...document.querySelectorAll('.chart-error')].map((e) => e.closest('figure')?.id ?? '?').filter((id) => !id.startsWith('chart-fixture-')),
         appText: [...document.querySelectorAll('.chart-pending, .chart-meta, .chart-rank, .chart-key')].map((e) => e.textContent).join(' | '),
-        refs: document.querySelectorAll('.prose a.chart-ref').length,
+        refs: [...document.querySelectorAll('.prose a.chart-ref')].map((a) => [a.textContent, a.getAttribute('href')]),
         sameRefsResolve: sameRefs.every((a) => !!document.getElementById(a.getAttribute('href').split('#')[1])),
         sameRefs: sameRefs.length,
       }
-    })
+    }, p.blocks.map((b) => b.id))
     const label = `${p.path}`
     check(`${label}: the page title is the page text's title`, want.title === null || (got.h1 === want.title && got.h1Count === 1), `${got.h1} vs ${want.title}`)
-    check(`${label}: "On this page" lists every section and each link has a target`, got.toc === want.headings && got.tocTargetsExist, `${got.toc} of ${want.headings}`)
-    check(`${label}: From class box with all ${want.classLinks} class links, after the opening text`, got.boxes === 1 && got.boxItems === want.classLinks && got.boxAfterIntro, `${got.boxes} boxes, ${got.boxItems} links, after intro: ${got.boxAfterIntro}`)
+    check(
+      `${label}: "On this page" lists every section in order (${want.toc.length}) and each link has a target`,
+      JSON.stringify(got.toc) === JSON.stringify(want.toc) && got.tocTargetsExist,
+      `${got.toc.join(' | ')} vs ${want.toc.join(' | ')}`,
+    )
+    const withLinks = want.blocks.filter((b) => b.classLinks > 0)
+    check(`${label}: one From class box per block with class links (${withLinks.length})`, got.boxes === withLinks.length, got.boxes)
+    want.blocks.forEach((b, i) => {
+      if (!b.classLinks) return
+      const g = got.blocks[i]
+      check(
+        `${label} #${b.id}: From class box with all ${b.classLinks} class links, after the opening text, titled at the right level`,
+        g.boxItems === b.classLinks && g.boxAfterIntro && g.boxTitleTag === (i === 0 ? 'H2' : 'H3'),
+        `${g.boxItems} links, after intro: ${g.boxAfterIntro}, title ${g.boxTitleTag}`,
+      )
+    })
+    for (const [i, b] of want.blocks.entries()) {
+      if (!b.lift) continue
+      const times = got.headings.filter((h) => h === b.lifted).length
+      check(
+        `${label} #${b.id}: the text's first heading "${b.lifted}" is the block heading, shown once`,
+        b.lifted !== null && got.blocks[i].heading === b.lifted && times === 1,
+        `block heading "${got.blocks[i].heading}", shown ${times} times`,
+      )
+    }
+    for (const b of want.blocks) {
+      for (const t of b.boxes ?? []) {
+        const box = got.textBoxes.find((x) => x.title === t)
+        check(`${label}: "${t}" shows as a box with its paragraph`, !!box && (box.body ?? '').length > 40, JSON.stringify(got.textBoxes))
+      }
+    }
+    const idHeadings = [...got.headings, ...got.toc].filter((h) => INTERNAL_ID.test(h ?? ''))
+    check(`${label}: no heading or "On this page" entry shows an internal id`, idHeadings.length === 0, idHeadings.join(' | '))
+    check(
+      `${label}: class citations read "(class, date)" without the file path`,
+      !got.proseText.includes('config/class_links.json') && (!want.citesClass || got.proseText.includes('(class, ')),
+      got.proseText.match(/.{40}config\/class_links\.json.{5}/)?.[0] ?? 'no "(class, " citation shown',
+    )
     const notDrawn = want.placed.filter((id) => got.figures[id] !== 'ready')
     check(`${label}: every chart placed in the text is drawn (${want.placed.length})`, want.placed.length > 0 && notDrawn.length === 0, notDrawn.join(', '))
     const missing = want.charts.map((c) => c.id).filter((id) => !(id in got.figures))
     check(`${label}: every chart of the section is on the page (${want.charts.length})`, missing.length === 0, missing.join(', '))
     check(`${label}: no error boxes on real charts`, got.errorBoxes.length === 0, got.errorBoxes.join(', '))
     check(`${label}: the app prints no internal ids`, !INTERNAL_ID.test(got.appText), (got.appText.match(INTERNAL_ID) ?? []).join(', '))
-    check(`${label}: chart ids in the text link to their charts`, got.refs > 0 && got.sameRefsResolve, `${got.refs} links, ${got.sameRefs} on this page`)
+    check(`${label}: chart ids in the text link to their charts`, got.refs.length > 0 && got.sameRefsResolve, `${got.refs.length} links, ${got.sameRefs} on this page`)
+    const wrong = wrongRefs(got.refs, want.byId)
+    check(`${label}: every chart id link points to the page that shows the chart`, wrong.length === 0, wrong.map((r) => r.join(' -> ')).join(', '))
+    const unlabeled = await labelProblems(page, want.shown)
+    check(`${label}: every chart shows axis titles, units, note, linked and dated sources, takeaway and rank (${want.shown.length})`, unlabeled.length === 0, unlabeled.join(' | '))
 
     // Every optional field of every real chart on the page is drawn.
     const problems = []
-    for (const c of want.charts) {
+    for (const c of want.shown) {
       const info = await inspectFields(page, c.id)
       if (!info || info.state !== 'ready') {
         problems.push(`${c.id} not ready`)
@@ -1219,16 +1385,80 @@ async function realPages(browser) {
     check('direct link to a section: no console errors', errors.length === 0, errors.join(' || '))
     await context.close()
   }
+  // The gravity part of page 3 sits below 26 section 3 charts. Its "On this page" link lands on its heading.
+  {
+    const { context, page, errors } = await openPage(browser)
+    await page.goto(`${BASE}/trade#gravity`)
+    await waitAllCharts(page)
+    await page.waitForTimeout(1500)
+    const top = await page.evaluate(() => document.getElementById('gravity-heading')?.getBoundingClientRect().top ?? null)
+    check('direct link to the gravity part (/trade#gravity) scrolls to its heading', top !== null && top >= 0 && top < 200, top)
+    check('direct link to the gravity part: no console errors', errors.length === 0, errors.join(' || '))
+    await context.close()
+  }
 }
 
+/** Home: content/home.md with its five placed charts, read without title-from-text. */
+async function realHome(browser) {
+  const { context, page, errors } = await openPage(browser)
+  const text = readText(HOME.content)
+  const byId = new Map(readCharts().map((c) => [c.id, c]))
+  const blockTitles = headingsOf(text, '#')
+  const subheads = headingsOf(text, '##')
+  const tables = (text.match(/^\|(\s*:?-+:?\s*\|)+\s*$/gm) ?? []).length
+  const placed = placedIn(text)
+  await page.goto(`${BASE}${HOME.path}`)
+  await waitAllCharts(page)
+  const got = await page.evaluate(() => {
+    const txt = (e) => e?.textContent?.replace(/\s+/g, ' ').trim() ?? null
+    const block = document.querySelector('.page-block')
+    return {
+      h1: txt(document.querySelector('h1')),
+      h1Count: document.querySelectorAll('h1').length,
+      h2: [...(block?.querySelectorAll('.prose h2') ?? [])].map(txt),
+      h3: [...(block?.querySelectorAll('.prose h3') ?? [])].map(txt),
+      tables: block?.querySelectorAll('.prose table').length ?? 0,
+      boxes: document.querySelectorAll('.from-class').length,
+      toc: document.querySelectorAll('.page-toc').length,
+      cards: document.querySelectorAll('.card-grid .card').length,
+      proseText: [...document.querySelectorAll('.prose')].map((e) => e.textContent).join(' '),
+      figures: Object.fromEntries([...document.querySelectorAll('figure.chart')].map((f) => [f.id.replace(/^chart-/, ''), f.dataset.state])),
+      errorBoxes: [...document.querySelectorAll('.chart-error')].map((e) => e.closest('figure')?.id ?? '?'),
+      refs: [...document.querySelectorAll('.prose a.chart-ref')].map((a) => [a.textContent, a.getAttribute('href')]),
+    }
+  })
+  check('home: the site title is the one h1 (the text\'s "# " headings are not the page title)', got.h1Count === 1 && !blockTitles.includes(got.h1), got.h1)
+  check(`home: the text's "# " headings are its sections (${blockTitles.join(', ')})`, JSON.stringify(got.h2) === JSON.stringify(blockTitles), got.h2.join(' | '))
+  check(`home: the text's "## " headings sit under them (${subheads.length})`, JSON.stringify(got.h3) === JSON.stringify(subheads), got.h3.join(' | '))
+  check(`home: the text's tables render (${tables})`, got.tables === tables, got.tables)
+  check('home: no From class box and no "On this page" list (not a section page)', got.boxes === 0 && got.toc === 0, `${got.boxes} boxes, ${got.toc} lists`)
+  check('home: the section cards follow the text', got.cards === SECTION_CARDS, got.cards)
+  const notDrawn = placed.filter((id) => got.figures[id] !== 'ready')
+  check(`home: every chart placed in the text is drawn (${placed.length})`, placed.length > 0 && notDrawn.length === 0, notDrawn.join(', '))
+  check('home: no error boxes', got.errorBoxes.length === 0, got.errorBoxes.join(', '))
+  const wrong = wrongRefs(got.refs, byId)
+  check(`home: every chart id link (${got.refs.length}) points to the page that shows the chart`, got.refs.length > 0 && wrong.length === 0, wrong.map((r) => r.join(' -> ')).join(', '))
+  const idHeadings = [...got.h2, ...got.h3].filter((h) => INTERNAL_ID.test(h ?? ''))
+  check('home: no heading shows an internal id', idHeadings.length === 0, idHeadings.join(' | '))
+  check('home: no file paths in the text', !got.proseText.includes('config/'), got.proseText.match(/.{30}config\/.{20}/)?.[0])
+  const unlabeled = await labelProblems(page, placed.map((id) => byId.get(id)).filter(Boolean))
+  check(`home: every chart shows axis titles, units, note, linked and dated sources, takeaway and rank (${placed.length})`, unlabeled.length === 0, unlabeled.join(' | '))
+  await shot(page, { path: path.join(SHOTS, 'desktop-real-home-top.png') })
+  check('home: no console errors', errors.length === 0, errors.join(' || '))
+  await context.close()
+}
+
+/** Section cards on home: one per page in lib/pages.ts SECTION_PAGES (sections 1 to 7 and the case study). */
+const SECTION_CARDS = 8
+
 async function realPagesPhone(browser) {
-  for (const p of REAL_PAGES) {
+  for (const p of [...REAL_PAGES, HOME]) {
     const { context, page, errors } = await openPage(browser, { mobile: true })
     await page.goto(`${BASE}${p.path}`)
     await waitAllCharts(page)
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
     check(`phone ${p.path}: no sideways scrolling`, overflow <= 1, overflow)
-    await shot(page,{ path: path.join(SHOTS, `phone-real${p.path.replace(/\//g, '-')}-top.png`) })
+    await shot(page, { path: path.join(SHOTS, `phone-real${p.path === '/' ? '-home' : p.path.replace(/\//g, '-')}-top.png`) })
     check(`phone ${p.path}: no console errors`, errors.length === 0, errors.join(' || '))
     await context.close()
   }
@@ -1257,6 +1487,7 @@ async function main() {
     await fieldFixtures(browser)
     await controlFixtures(browser)
     await realPages(browser)
+    await realHome(browser)
     await realControls(browser)
     await intercepted(browser)
     await mobile(browser)

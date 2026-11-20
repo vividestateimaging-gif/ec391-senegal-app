@@ -14,7 +14,7 @@
 //   events                 numbered markers on the line (events with a y) or dotted
 //                          vertical lines (events without one), with a key and a table.
 //   reference_lines        labeled guide lines.
-//   x_scale, y_scale       "log" axes. data.zmid centers a heatmap scale.
+//   x_scale, y_scale       "log" axes. data.zmid puts a heatmap's neutral gray at this value.
 //   String x values        "YYYY-MM" months get a date axis. Long category labels wrap.
 
 import {
@@ -1107,6 +1107,16 @@ export function startFrame(chart: HeatmapChart, keys: string[]): { index: number
   return { index: zIndex >= 0 ? zIndex : keys.length - 1, fromTakeaway: false }
 }
 
+/**
+ * A diverging ramp (neutral at 0.5) with its neutral stop moved to position m
+ * (0 to 1) of the color range. A side with no room left is dropped.
+ */
+export function centeredScale(scale: [number, string][], m: number): [number, string][] {
+  if (m <= 0) return scale.filter(([p]) => p >= 0.5).map(([p, c]) => [(p - 0.5) * 2, c])
+  if (m >= 1) return scale.filter(([p]) => p <= 0.5).map(([p, c]) => [p * 2, c])
+  return scale.map(([p, c]) => [p <= 0.5 ? p * 2 * m : m + (p - 0.5) * 2 * (1 - m), c])
+}
+
 function buildHeatmap(chart: HeatmapChart, opts: FigureOptions): Part {
   const { narrow } = opts
   const d = chart.data
@@ -1117,11 +1127,19 @@ function buildHeatmap(chart: HeatmapChart, opts: FigureOptions): Part {
   let zmin = every.length ? Math.min(...every) : 0
   let zmax = every.length ? Math.max(...every) : 1
   const diverging = typeof d.zmid === 'number'
+  let colorscale = diverging ? DIVERGING_SCALE : SEQUENTIAL_SCALE
   if (diverging) {
+    // The neutral gray sits at zmid. The range keeps the data's own ends (and
+    // zmid), so an index that cannot go below 0, such as RCA, shows no
+    // negative ticks, and each side of zmid gets the full red or blue ramp.
     const mid = d.zmid as number
-    const dev = Math.max(Math.abs(zmax - mid), Math.abs(mid - zmin)) || 1
-    zmin = mid - dev
-    zmax = mid + dev
+    zmin = Math.min(zmin, mid)
+    zmax = Math.max(zmax, mid)
+    if (zmax === zmin) {
+      zmin = mid - 1
+      zmax = mid + 1
+    }
+    colorscale = centeredScale(DIVERGING_SCALE, (mid - zmin) / (zmax - zmin))
   }
   const text = z.map((row) => row.map(formatNumber))
   const cells = d.x.length * d.y.length
@@ -1196,7 +1214,7 @@ function buildHeatmap(chart: HeatmapChart, opts: FigureOptions): Part {
       z,
       zmin,
       zmax,
-      colorscale: diverging ? DIVERGING_SCALE : SEQUENTIAL_SCALE,
+      colorscale,
       xgap: 2,
       ygap: 2,
       hoverongaps: false,

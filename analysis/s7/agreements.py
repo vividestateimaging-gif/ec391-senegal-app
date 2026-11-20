@@ -265,6 +265,9 @@ n_base = len(base)
 in_force_ptas = ["West African Economic and Monetary Union", "Economic Community of West African States (ECOWAS)",
                  "African Continental Free Trade Area (AfCFTA)"]
 depth = {no: float(base.set_index("desta_number").loc[no, "depth_index"]) for no in ("688", "367", "988")}
+# The note calls AfCFTA's depth our own calculation. Stop if the clean file ever carries an official DESTA value.
+_afc_depth_src = str(base.set_index("desta_number").loc["988", "depth_index_source"])
+assert _afc_depth_src.startswith("DERIVED"), f"AfCFTA depth is no longer marked as derived: {_afc_depth_src}"
 sources = [SRC_DESTA, SRC_RTA, SRC_CHRONO, SRC_UMOA, SRC_UNCTAD, BS["W3"], BS["W5"], BS["W6"]]
 sources += [s for s in (SRC_AFCFTA_SEC, SRC_AU, SRC_AGOA_LAW, SRC_USTR) if c.G19_STATUS != "rejected"]
 c.write_chart({
@@ -282,13 +285,13 @@ c.write_chart({
              "when the text has a substantive provision on it. So 'goods only' for WAEMU and ECOWAS means no "
              "substantive services or investment chapter, although DESTA's detailed coding finds some services and "
              f"investment language. Depth adds {N_DEPTH} such flags (full free trade, services, investment, standards, "
-             "public procurement, competition, intellectual property). AfCFTA's depth is T1.5's application of DESTA's "
-             "published rule to DESTA's coding, not an official value. The WTO notification of AfCFTA covers goods "
-             "only. DESTA and the WTO list still show Burkina Faso, Mali and Niger in ECOWAS, so membership after "
-             f"{c.iso_date(exit_date)} comes from the BCEAO chronology. Partner counts for WAEMU and ECOWAS are current "
-             f"members, others are the largest member list DESTA records. The African Economic Community treaty is a "
-             f"framework treaty, so it is listed but not counted among the agreements in force. Status as of "
-             f"{c.iso_date(STATUS_ASOF)}."),
+             "public procurement, competition, intellectual property). AfCFTA's depth is our own calculation, applying "
+             "DESTA's published rule to DESTA's coding, so it is not an official DESTA value. The WTO notification of "
+             "AfCFTA covers goods only. DESTA and the WTO list still show Burkina Faso, Mali and Niger in ECOWAS, so "
+             f"membership after {c.iso_date(exit_date)} comes from the BCEAO chronology. Partner counts for WAEMU and "
+             f"ECOWAS are current members, others are the largest member list DESTA records. The African Economic "
+             f"Community treaty is a framework treaty, so it is listed but not counted among the agreements in force. "
+             f"Status as of {c.iso_date(STATUS_ASOF)}."),
     "takeaway": (f"Senegal trades under {len(in_force_ptas)} agreements in force: WAEMU and ECOWAS, both customs "
                  f"unions covering goods, and the AfCFTA, the only one whose text also covers services and investment "
                  f"(DESTA depth {c.fmt(depth['988'], 0)} of {N_DEPTH}, against {c.fmt(depth['688'], 0)} for WAEMU and "
@@ -405,6 +408,16 @@ if c.G19_STATUS != "rejected":
     cols.append(c.pending_header("AfCFTA stage (AU and AfCFTA Secretariat)"))
 on_cet = [i for i in west if i in appl.index and round(float(appl.loc[i, "value"]), 6) == round(TAR["ranks"]["applied_all"]["value"], 6)]
 trading = [i for i in west if STAGE[bloc_row(i, "AfCFTA")["status"]] == "Trading under it"]
+# Gate 2, D17 (d): the AfCFTA finding holds only for the countries in this table, so the sentence carries its own
+# scope ("of these 15 West African countries") and no other page can lift it without it. The count is the number of
+# table rows, and every row must carry an AfCFTA stage for the claim to cover the whole table.
+n_table = len(mem_rows)
+assert sum(afc_counts.values()) == n_table == len(west), (afc_counts, n_table, len(west))
+assert trading, "no West African country trades under the AfCFTA any more: rewrite the sentence"
+afc_sentence = (f"Only {c.names_list([NAMES[i] for i in trading])}, of these {n_table} West African countries, "
+                f"{'trades' if len(trading) == 1 else 'trade'} under the AfCFTA so far")
+afc_sentence = {"pending": afc_sentence + c.PENDING_TAG + ".", "cleared": afc_sentence + ".",
+                "rejected": ""}[c.G19_STATUS]
 off_cet_txt = c.names_list([f"{NAMES[i]} ({c.pct(TAR['off_cet_values'][i])}, {TAR['off_cet_years'][i]})"
                             for i in TAR["off_cet"]])
 mem_sources = [SRC_UMOA, SRC_RTA, SRC_CHRONO, SRC_WTO_TAR]
@@ -425,11 +438,7 @@ c.write_chart({
              f"Status checked on {c.iso_date(STATUS_ASOF)}, as recorded in the clean files."),
     "takeaway": (f"{len(on_cet)} of these {len(west)} countries apply the same {c.pct(TAR['ranks']['applied_all']['value'])} "
                  f"average tariff, including {exit_names}, which left ECOWAS but stay in WAEMU. The exception is "
-                 f"{off_cet_txt}. "
-                 + (f"Only {c.names_list([NAMES[i] for i in trading])} trade under the AfCFTA so far (pending clearance)."
-                    if c.G19_STATUS == "pending" else
-                    (f"Only {c.names_list([NAMES[i] for i in trading])} trade under the AfCFTA so far."
-                     if c.G19_STATUS == "cleared" else ""))).strip(),
+                 f"{off_cet_txt}. {afc_sentence}").strip(),
     "rubric_rows": ["7.3"],
     "script": SCRIPT,
 })

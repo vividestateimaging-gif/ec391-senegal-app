@@ -3,13 +3,15 @@
 // the pages safe. Headings shift down a level so each page keeps one h1, and
 // each heading gets an anchor id (the "On this page" list links to them).
 // Chart ids cited in the text, such as "(s9-debt)", link to their chart.
+// In page text a heading drops a leading checklist id ("X1 ") and a class
+// citation drops its file path (lib/pageText.ts, remarkReaderText).
 
 import { useMemo, type ComponentPropsWithoutRef } from 'react'
 import ReactMarkdown, { type Components, type ExtraProps } from 'react-markdown'
 import { Link } from 'react-router'
 import remarkGfm from 'remark-gfm'
 import { remarkChartRefs, useChartHref } from '../lib/chartRefs'
-import { slugify } from '../lib/pageText'
+import { remarkReaderText, slugify } from '../lib/pageText'
 
 type HeadingProps = ComponentPropsWithoutRef<'h2'> & ExtraProps
 type HeadingTag = 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
@@ -45,7 +47,10 @@ interface Props {
 
 export function Markdown({ text, headingOffset = 1, className, pageText = false }: Props) {
   const resolve = useChartHref()
-  const plugins = useMemo(() => (pageText ? [remarkGfm, remarkChartRefs(resolve)] : [remarkGfm]), [pageText, resolve])
+  const plugins = useMemo(
+    () => (pageText ? [remarkGfm, remarkReaderText, remarkChartRefs(resolve)] : [remarkGfm]),
+    [pageText, resolve],
+  )
   const components = useMemo<Components>(
     () => ({
       h1: makeHeading(1, headingOffset, pageText),

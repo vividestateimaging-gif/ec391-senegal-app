@@ -6,6 +6,10 @@
 //   node scripts/shoot-charts.mjs --phone /profile s1-income-timeline
 //   node scripts/shoot-charts.mjs /macro --top          (first screen of the page)
 //   node scripts/shoot-charts.mjs /trade-policy --all   (every chart on the page)
+//   node scripts/shoot-charts.mjs /trade --at=#gravity-heading --outline
+//        (--at: one screen starting at that element, repeatable.
+//         --outline: print the page's headings in order with their ids)
+//   --port=4191 serves on another port (default 4181, or SHOT_PORT).
 //
 // It serves dist/ with `vite preview`, opens the page in headless Chrome,
 // waits until every chart on the page is drawn or shows its error box, and
@@ -20,13 +24,16 @@ import { preview } from 'vite'
 
 const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const OUT = path.join(APP, 'test-output', 'shots')
-const PORT = Number(process.env.SHOT_PORT || 4181)
-const BASE = `http://127.0.0.1:${PORT}`
 
 const args = process.argv.slice(2)
+const flag = (name) => args.filter((a) => a.startsWith(`--${name}=`)).map((a) => a.slice(name.length + 3))
+const PORT = Number(flag('port')[0] || process.env.SHOT_PORT || 4181)
+const BASE = `http://127.0.0.1:${PORT}`
 const phone = args.includes('--phone')
 const top = args.includes('--top')
 const all = args.includes('--all')
+const outline = args.includes('--outline')
+const at = flag('at')
 const pagePath = args.find((a) => a.startsWith('/'))
 const ids = args.filter((a) => !a.startsWith('/') && !a.startsWith('--'))
 if (!pagePath) {
@@ -80,15 +87,40 @@ try {
     figures: [...document.querySelectorAll('figure.chart')].map((f) => `${f.id.replace(/^chart-/, '')}:${f.dataset.state}`),
     errorBoxes: [...document.querySelectorAll('.chart-error')].map((e) => e.closest('figure')?.id),
     overflow: document.documentElement.scrollWidth - window.innerWidth,
+    scroll: `${Math.round(window.scrollY)} of ${document.documentElement.scrollHeight}px`,
+    hashTop: location.hash.length > 1 ? (document.getElementById(decodeURIComponent(location.hash.slice(1)))?.getBoundingClientRect().top ?? 'no such id') : null,
   }))
   console.log(`h1: ${summary.h1}`)
   console.log(`charts (${summary.figures.length}): ${summary.figures.join(' ')}`)
   console.log(`error boxes: ${summary.errorBoxes.length ? summary.errorBoxes.join(', ') : 'none'}`)
   console.log(`sideways overflow: ${summary.overflow}px`)
+  console.log(`scrolled to ${summary.scroll}${summary.hashTop !== null ? `, #anchor top at ${summary.hashTop}px` : ''}`)
   const tag = phone ? 'phone' : 'desktop'
   const slug = pagePath.replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '') || 'home'
+  if (outline) {
+    const heads = await page.evaluate(() =>
+      [...document.querySelectorAll('main h1, main h2, main h3, main h4, main h5, main h6')].map(
+        (h) => `${h.tagName.toLowerCase()}${h.id ? `#${h.id}` : ''}${h.className ? `.${String(h.className).split(' ')[0]}` : ''}: ${h.textContent.replace(/\s+/g, ' ').trim()}`,
+      ),
+    )
+    const toc = await page.evaluate(() => [...document.querySelectorAll('.page-toc a')].map((a) => `${a.textContent} -> ${a.getAttribute('href')}`))
+    console.log(`outline (${heads.length}):\n  ${heads.join('\n  ')}`)
+    console.log(`on this page (${toc.length}):\n  ${toc.join('\n  ')}`)
+  }
   if (top) {
     const file = path.join(OUT, `${slug}-top-${tag}.png`)
+    await page.screenshot({ path: file })
+    console.log(`saved ${path.relative(APP, file)}`)
+  }
+  for (const sel of at) {
+    const el = page.locator(sel).first()
+    if (!(await el.count())) {
+      console.log(`nothing matches ${sel}`)
+      continue
+    }
+    await el.evaluate((n) => window.scrollTo(0, n.getBoundingClientRect().top + window.scrollY - 8))
+    await page.waitForTimeout(200)
+    const file = path.join(OUT, `${slug}-at-${sel.replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '')}-${tag}.png`)
     await page.screenshot({ path: file })
     console.log(`saved ${path.relative(APP, file)}`)
   }
