@@ -1,6 +1,8 @@
 # EC391 Senegal Country App (Group 1)
 
-Live site: _(added in Phase 3)_
+Live site: https://ec391-senegal-app.vercel.app
+
+Deployed with the Vercel CLI from the repo root (`vercel deploy --prod`), which builds `app/` using `vercel.json`. `.vercelignore` uploads only what the build reads.
 
 A data-driven portrait of Senegal's trade and foreign direct investment, built for EC391 International Trade (Prof. Natalia Ramondo, Boston University, Fall 2026).
 

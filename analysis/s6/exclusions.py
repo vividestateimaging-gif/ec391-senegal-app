@@ -11,8 +11,11 @@ the economy. The file and URL are in data/MANIFEST.csv. analysis/s6/verify_exclu
 pages and checks that each name is there. The ISO3 codes are matched to names in data/clean/regions.csv
 by the same script.
 
-Kept in, for Gate 2: the United Kingdom. UNCTAD calls it "a large market and an investment hub"
-(WIR 2026 ch. I, PDF p.18). We keep it because dropping a large market would also drop real investment.
+Kept in: the United Kingdom. UNCTAD says it "saw strong inflows and active M&A and greenfield investment,
+with pronounced financial centre effects, reflecting its dual role as a large market and an investment hub"
+(WIR 2026 ch. I, PDF p.18, re-read Nov 21 2026 with grep_pdf.py). We keep it because it is a large market, not
+only a hub, so dropping it would also drop real investment. The rule with the UK kept in was approved at Gate 2
+(DECISIONS.md, D7). Ids like that belong in code comments only: the table says the reason in plain words (D11).
 The list covers only the economies UNCTAD names in the files on disk. Other places often described as
 financial centres stay in the ranks unless an approved source on disk names them.
 """
@@ -62,9 +65,10 @@ FINANCIAL_CENTRES: list[tuple[str, str, tuple]] = [
     ("IRL", "Ireland", _EUROPE),
 ]
 
-KEPT_FOR_REVIEW: list[tuple[str, str, tuple]] = [
+KEPT_IN: list[tuple[str, str, tuple]] = [
     ("GBR", "United Kingdom",
-     ("UNCTAD calls it both a large market and an investment hub. Kept in the ranks, listed for Gate 2",
+     ("UNCTAD calls it both a large market and an investment hub. Kept in the ranks because it is a large market, "
+      "not only a hub",
       WIR2026_CH1, 18, "World Investment Report 2026, chapter I")),
 ]
 
@@ -76,7 +80,7 @@ def financial_centre_isos() -> set[str]:
 def entries() -> list[dict]:
     """One dict per named economy, for the exclusions table and the verifier."""
     out = []
-    for status, rows in (("left out", FINANCIAL_CENTRES), ("kept in", KEPT_FOR_REVIEW)):
+    for status, rows in (("left out", FINANCIAL_CENTRES), ("kept in", KEPT_IN)):
         for iso, name, (reason, file, page, doc) in rows:
             out.append({"iso3": iso, "name_in_source": name, "status": status, "reason": reason,
                         "file": file, "pdf_page": page, "document": doc})

@@ -197,8 +197,9 @@ lines = [
     "was computed by the scripts in `analysis/s6/` from `data/clean/` and `config/`. Sources: UNCTADstat and the UNCTAD World "
     "Investment Report (flows, stocks, greenfield, M&A), the IMF (balance of payments, investment position, direct investment "
     "positions by economy, Regional Economic Outlook), the OECD, BCEAO's balance of payments reports for Senegal, and World "
-    f"Bank WDI (GDP, population, exchange rate). Every share of GDP divides by WDI GDP (Gate 1, G1.3). {PR} values are "
-    "preliminary and shown apart (G1.4). Ranks use 1 = the highest value relative to GDP and always say 'of N'. 'Our rule' "
+    "Bank WDI (GDP, population, exchange rate). Every share of GDP divides by WDI GDP, even where UNCTAD publishes its "
+    f"own % of GDP. {PR} values are preliminary and shown apart. Ranks use 1 = the highest value relative to GDP and "
+    "always say 'of N'. 'Our rule' "
     f"leaves out economies under {c.pop_min_text()} people and the financial centres UNCTAD names (s6-rank-exclusions). "
     "Sub-Saharan Africa means the World Bank's Sub-Saharan economies. No chart rests on a source pending clearance. Rebuild "
     "everything with `.venv/bin/python analysis/s6/run_all.py`.",

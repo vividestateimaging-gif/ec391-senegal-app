@@ -25,3 +25,4 @@ app/dist/
 .DS_Store
 
 prompt-log/hook-errors.log
+.vercel

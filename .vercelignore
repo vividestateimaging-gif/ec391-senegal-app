@@ -1,0 +1,22 @@
+# Vercel CLI upload from the repo root (T4.4). Upload only what the site build
+# reads: the app, the chart validator and its inputs, and the files
+# app/scripts/prepare-data.mjs copies. Raw downloads, .venv and build output stay local.
+/*
+!/app
+!/analysis
+!/charts
+!/config
+!/content
+!/scripts
+!/prompt-log
+!/AI-CHECKS.md
+!/RUBRIC-CHECKLIST.md
+!/vercel.json
+!/data
+/data/*
+!/data/MANIFEST.csv
+/app/node_modules
+/app/dist
+/app/public/data
+/app/test-output
+**/__pycache__

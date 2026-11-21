@@ -11,6 +11,7 @@ from __future__ import annotations
 import json
 import math
 import pathlib
+import re
 
 import numpy as np
 import pandas as pd
@@ -316,7 +317,8 @@ def ssa_ratio(measure: str) -> pd.Series:
     g = gdp_usd()
     out = {}
     for y in sorted(set(usd.columns) & set(g.columns)):
-        both = [i for i in ssa_isos() if i in usd.index and i in g.index
+        # sorted: a set's order changes with each process's string hashing, and so would the float sum's last bits
+        both = [i for i in sorted(ssa_isos()) if i in usd.index and i in g.index
                 and pd.notna(usd.at[i, y]) and pd.notna(g.at[i, y])]
         if both:
             out[int(y)] = float(usd.loc[both, y].sum() * 1e6 / g.loc[both, y].sum() * 100)
@@ -435,12 +437,43 @@ REQUIRED = ["id", "section", "title", "type", "units", "data", "sources",
 TEXT_FIELDS = ["title", "subtitle", "note", "takeaway", "x_label", "y_label", "units"]
 
 
+# Internal ids and process words (G1.3, T2.7, D7, Gate 2, Wave 1 ...) never reach reader-facing text. Plain words
+# instead (DECISIONS.md, Gate 2 D11). The pending_clearance field is meant to hold ids, so the chart walk skips it.
+INTERNAL_ID = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+[a-z]?|D\d{1,2}|D-ANSD|F-\d{8}-\d+|[Gg]ate \d|[Ww]ave \d"
+                         r"|[Oo]rchestrator|DECISIONS\.md)\b")
+
+
 def check_text(s: str, where: str) -> None:
-    """Site text rules: no em or en dashes, no semicolons."""
+    """Site text rules: no em or en dashes, no semicolons, no internal ids or process words."""
     if "—" in s or "–" in s:
         raise ValueError(f"{where}: em or en dash in {s!r}")
     if ";" in s:
         raise ValueError(f"{where}: semicolon in {s!r}")
+    hit = INTERNAL_ID.search(s)
+    if hit:
+        raise ValueError(f"{where}: internal id or process word {hit.group(0)!r} in {s!r}. Say it in plain words.")
+
+
+def _chart_strings(obj, path: str = ""):
+    """Every string in a chart with its path, except the pending_clearance field."""
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k != "pending_clearance":
+                yield from _chart_strings(v, f"{path}.{k}")
+    elif isinstance(obj, (list, tuple)):
+        for i, v in enumerate(obj):
+            yield from _chart_strings(v, f"{path}[{i}]")
+    elif isinstance(obj, str):
+        yield path, obj
+
+
+def check_internal_ids(chart: dict) -> None:
+    """Stop the build if any chart string outside pending_clearance names an internal id or a process word."""
+    for where, s in _chart_strings(chart):
+        hit = INTERNAL_ID.search(s)
+        if hit:
+            raise ValueError(f"chart {chart.get('id')}{where}: internal id or process word {hit.group(0)!r} in "
+                             f"{s!r}. Say it in plain words.")
 
 
 def _clean(obj):
@@ -487,6 +520,7 @@ def write_chart(chart: dict) -> pathlib.Path:
         for k in ("name", "url", "retrieved"):
             if not s.get(k):
                 raise ValueError(f"chart {chart['id']} source missing {k}: {s}")
+    check_internal_ids(chart)
     if chart["type"] in {"line", "bar", "stacked_bar", "scatter"}:
         for s in chart["data"]["series"]:
             if s.get("country", True) and not s.get("iso3"):

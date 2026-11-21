@@ -50,7 +50,9 @@ def main() -> None:
         tab[iso] = {"gf_n": float(gn.loc[iso, WIN].sum()), "gf_v": float(gv.loc[iso, WIN].sum()),
                     "ma_n": float(mn.loc[iso, WIN].sum()), "ma_v": float(mv.loc[iso, WIN].sum()),
                     "gf_pct_gdp": float(ratio.get(iso)) if iso in ratio.index else None}
-    ssa = [i for i in c.ssa_isos() if i in gv.index]
+    # sorted: a set's order changes with each process's string hashing, and the SSF value total sits on a 4-decimal
+    # tie, so an unsorted sum flipped its stored value between runs (analysis/s6/explore_sum_order.py)
+    ssa = [i for i in sorted(c.ssa_isos()) if i in gv.index]
     tab[c.SSA_CODE] = {"gf_n": float(gn.loc[[i for i in ssa if i in gn.index], WIN].sum().sum()),
                        "gf_v": float(gv.loc[ssa, WIN].sum().sum()),
                        "ma_n": float(mn.loc[[i for i in ssa if i in mn.index], WIN].sum().sum()),

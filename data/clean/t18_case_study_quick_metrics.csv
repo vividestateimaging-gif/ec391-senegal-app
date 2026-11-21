@@ -6,7 +6,7 @@ refined_2710_usd_m,2019,802.514,USD million,data/raw/comtrade/t18_sen_reporter_X
 crude_plus_gas_share_pct,2019,0.49,% of total exports,data/raw/comtrade/t18_sen_reporter_X_world_2019.json,HS 2709 + 2711
 fuel_share_pct,2019,19.695,% of total exports,data/raw/comtrade/t18_sen_reporter_X_world_2019.json,HS 2709 + 2710 + 2711
 fishmeal_230120_usd_m,2019,4.685,USD million,data/raw/comtrade/t18_sen_reporter_X_world_2019.json,
-crude_2709_tonnes,2019,67582.17,thousand tonnes,data/raw/comtrade/t18_sen_reporter_X_world_2019.json,
+crude_2709_tonnes,2019,67582.17,tonnes,data/raw/comtrade/t18_sen_reporter_X_world_2019.json,
 fish_03_usd_m,2019,496.406,USD million,data/raw/comtrade/t18_sen_reporter_X_world_fishchapters_2019.json,
 fish_related_share_pct,2019,13.644,% of total exports,data/raw/comtrade/t18_sen_reporter_X_world_fishchapters_2019.json,HS 03 + 1604 + 2301
 exports_total_usd_m,2021,5202.222,USD million,data/raw/comtrade/t18_sen_reporter_X_world_2021.json,
@@ -16,7 +16,7 @@ refined_2710_usd_m,2021,773.367,USD million,data/raw/comtrade/t18_sen_reporter_X
 crude_plus_gas_share_pct,2021,0.503,% of total exports,data/raw/comtrade/t18_sen_reporter_X_world_2021.json,HS 2709 + 2711
 fuel_share_pct,2021,15.369,% of total exports,data/raw/comtrade/t18_sen_reporter_X_world_2021.json,HS 2709 + 2710 + 2711
 fishmeal_230120_usd_m,2021,5.726,USD million,data/raw/comtrade/t18_sen_reporter_X_world_2021.json,
-crude_2709_tonnes,2021,73045.241,thousand tonnes,data/raw/comtrade/t18_sen_reporter_X_world_2021.json,
+crude_2709_tonnes,2021,73045.241,tonnes,data/raw/comtrade/t18_sen_reporter_X_world_2021.json,
 exports_total_usd_m,2022,5710.292,USD million,data/raw/comtrade/t18_sen_reporter_X_world_2022.json,
 crude_2709_usd_m,2022,2.476,USD million,data/raw/comtrade/t18_sen_reporter_X_world_2022.json,
 gas_2711_usd_m,2022,12.751,USD million,data/raw/comtrade/t18_sen_reporter_X_world_2022.json,
@@ -24,7 +24,7 @@ refined_2710_usd_m,2022,1017.016,USD million,data/raw/comtrade/t18_sen_reporter_
 crude_plus_gas_share_pct,2022,0.267,% of total exports,data/raw/comtrade/t18_sen_reporter_X_world_2022.json,HS 2709 + 2711
 fuel_share_pct,2022,18.077,% of total exports,data/raw/comtrade/t18_sen_reporter_X_world_2022.json,HS 2709 + 2710 + 2711
 fishmeal_230120_usd_m,2022,7.874,USD million,data/raw/comtrade/t18_sen_reporter_X_world_2022.json,
-crude_2709_tonnes,2022,6927.89,thousand tonnes,data/raw/comtrade/t18_sen_reporter_X_world_2022.json,
+crude_2709_tonnes,2022,6927.89,tonnes,data/raw/comtrade/t18_sen_reporter_X_world_2022.json,
 fish_03_usd_m,2022,603.644,USD million,data/raw/comtrade/t18_sen_reporter_X_world_fishchapters_2022.json,
 fish_related_share_pct,2022,12.019,% of total exports,data/raw/comtrade/t18_sen_reporter_X_world_fishchapters_2022.json,HS 03 + 1604 + 2301
 exports_total_usd_m,2023,5316.893,USD million,data/raw/comtrade/t18_sen_reporter_X_world_2023.json,
@@ -34,7 +34,7 @@ refined_2710_usd_m,2023,1101.878,USD million,data/raw/comtrade/t18_sen_reporter_
 crude_plus_gas_share_pct,2023,0.626,% of total exports,data/raw/comtrade/t18_sen_reporter_X_world_2023.json,HS 2709 + 2711
 fuel_share_pct,2023,21.35,% of total exports,data/raw/comtrade/t18_sen_reporter_X_world_2023.json,HS 2709 + 2710 + 2711
 fishmeal_230120_usd_m,2023,16.183,USD million,data/raw/comtrade/t18_sen_reporter_X_world_2023.json,
-crude_2709_tonnes,2023,63690.165,thousand tonnes,data/raw/comtrade/t18_sen_reporter_X_world_2023.json,
+crude_2709_tonnes,2023,63690.165,tonnes,data/raw/comtrade/t18_sen_reporter_X_world_2023.json,
 fish_03_usd_m,2023,491.242,USD million,data/raw/comtrade/t18_sen_reporter_X_world_fishchapters_2023.json,
 fish_related_share_pct,2023,11.014,% of total exports,data/raw/comtrade/t18_sen_reporter_X_world_fishchapters_2023.json,HS 03 + 1604 + 2301
 exports_total_usd_m,2024,6310.483,USD million,data/raw/comtrade/t18_sen_reporter_X_world_2024.json,
@@ -44,7 +44,7 @@ refined_2710_usd_m,2024,1278.828,USD million,data/raw/comtrade/t18_sen_reporter_
 crude_plus_gas_share_pct,2024,12.279,% of total exports,data/raw/comtrade/t18_sen_reporter_X_world_2024.json,HS 2709 + 2711
 fuel_share_pct,2024,32.544,% of total exports,data/raw/comtrade/t18_sen_reporter_X_world_2024.json,HS 2709 + 2710 + 2711
 fishmeal_230120_usd_m,2024,19.355,USD million,data/raw/comtrade/t18_sen_reporter_X_world_2024.json,
-crude_2709_tonnes,2024,1427872.72,thousand tonnes,data/raw/comtrade/t18_sen_reporter_X_world_2024.json,
+crude_2709_tonnes,2024,1427872.72,tonnes,data/raw/comtrade/t18_sen_reporter_X_world_2024.json,
 fish_03_usd_m,2024,435.768,USD million,data/raw/comtrade/t18_sen_reporter_X_world_fishchapters_2024.json,
 fish_related_share_pct,2024,8.943,% of total exports,data/raw/comtrade/t18_sen_reporter_X_world_fishchapters_2024.json,HS 03 + 1604 + 2301
 exports_total_usd_m,2025,9973.993,USD million,data/raw/comtrade/t18_sen_reporter_X_world_2025.json,
@@ -54,7 +54,7 @@ refined_2710_usd_m,2025,1460.398,USD million,data/raw/comtrade/t18_sen_reporter_
 crude_plus_gas_share_pct,2025,28.466,% of total exports,data/raw/comtrade/t18_sen_reporter_X_world_2025.json,HS 2709 + 2711
 fuel_share_pct,2025,43.108,% of total exports,data/raw/comtrade/t18_sen_reporter_X_world_2025.json,HS 2709 + 2710 + 2711
 fishmeal_230120_usd_m,2025,9.718,USD million,data/raw/comtrade/t18_sen_reporter_X_world_2025.json,
-crude_2709_tonnes,2025,5119887.914,thousand tonnes,data/raw/comtrade/t18_sen_reporter_X_world_2025.json,
+crude_2709_tonnes,2025,5119887.914,tonnes,data/raw/comtrade/t18_sen_reporter_X_world_2025.json,
 fish_03_usd_m,2025,534.934,USD million,data/raw/comtrade/t18_sen_reporter_X_world_fishchapters_2025.json,
 fish_related_share_pct,2025,6.109,% of total exports,data/raw/comtrade/t18_sen_reporter_X_world_fishchapters_2025.json,HS 03 + 1604 + 2301
 imf_EREER,2019,90.577,index 2010=100,data/raw/imf/datamapper/imf_datamapper_EREER.json,
