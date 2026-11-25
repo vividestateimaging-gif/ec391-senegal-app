@@ -456,3 +456,33 @@
   - Orchestrator checks: validator 142/142, find_internal_ids no s6 hit, diffs of every changed chart, script and data file read.
   - Permission denials (no approval surface): a progress-file read loop (redone with Read), my rerun of analysis/s6/run_all.py (byte-identity rests on the agent's three runs), and one npm build form (redone as 'npm --prefix app run build', which passed). F-6's agent had a full-path Python call denied and used the short form.
   - No new fix tasks. Next round: nothing is ready until Cayden says retry for F-20261118-2, -4 and -5 (NEEDS-YOU). T6.0 opens Nov 24.
+    
+    The site is live at https://ec391-senegal-app.vercel.app and opens without a login. This round's three tasks are done and committed (9b40ae0, pushed), but the queue has nothing left to run until you restart three cut-off fix tasks.
+    
+    **Done this round:**
+    - **T4.4 deploy:** the app built locally and all 142 charts passed the validator before I deployed. The home page, the FDI page and the chart data all load on the live site, and the URL is now in `README.md`.
+      - The live site does not update when you push. Vercel couldn't connect to the GitHub repo because it's private under another account, so each fix round has to redeploy from the command line.
+      - The live site still shows some internal ids (like "G1.3") in chart notes until the three fixes below run.
+    - **F-20261118-6 (data fixes):** each of the six value chain data files now has its own row in the data manifest. Nothing else in the manifest changed. The crude oil export rows were labeled "thousand tonnes" but are really tonnes, so the label is fixed. No values changed. The agent stopped once on an API timeout, and I resumed it in the same round.
+    - **F-20261118-7 (section 6):** the UK row of the rank exclusions table said "listed for Gate 2". It now gives UNCTAD's own reason in plain words, and nothing else in that table changed. The agent also found that one stored section 6 total changed its last decimal from run to run, and fixed it. No chart was affected.
+    
+    **Needs you:**
+    - **Retry three fix tasks:** F-20261118-2 (section 2), F-20261118-4 (section 9) and F-20261118-5 (sections 3, 4, 5 and gravity) each used both allowed tries. None failed on the work. Every try was cut off by the usage limit or the Mac sleeping. The three checkers wait on these, so drop a note in `inbox/` saying "retry F-20261118-2, F-20261118-4 and F-20261118-5".
+    - **Blocked commands:** nobody can approve prompts in a queue round, so a few commands were denied. The one that matters was my own rerun of the section 6 build, so the "same output on every run" check rests on the agent's three runs. The rest were done another way.
+    
+    Everything else is in `queue/NEEDS-YOU.md`, including the 28 newer AI-check candidates that need your "Our take" for rubric row G6.
+- 09:47 usage limit, sleeping 30 min
+- 14:47 stopped: WAITING
+
+## Run started 2026-11-24 21:30
+- 21:30 round 1 started
+- Tue Nov 24 22:50 round 1 finished (orchestrator):
+  - Inbox: `retry-fixes.md` (Cayden: retry F-20261118-2, -4 and -5, reset attempts to 0, Opus for F-4 and F-5, max_attempts 4). Applied in queue.json and moved to inbox/processed/. My first try at the edit (one inline Python script) was denied for its shell form, so I redid it with the Edit tool.
+  - Nothing was running, so nothing to recover. Four agent tasks were ready: T6.0 (not_before Nov 24 reached), F-2, F-4 and F-5. Under the 3-agent cap in file order I launched T6.0 (class-linker), F-20261118-2 (section-analyst) and F-20261118-4 (case-study-lead), all Opus at max effort, in one message. F-20261118-5 waits for next round. No main task was ready.
+  - T6.0 done (attempt 1). class_links.json 38 to 43 links: s2 institutions and Nunn (Nov 10), s7 tariffs (Nov 17), WTO bindings and MFN, and non-tariff barriers (Nov 19, could be Nov 24). The gravity line was cut to the 30-word cap. No Gate 1 date changed. The new dates are inferred from her messages, because no November class was recorded and the PDF readers were denied. 1 candidate.
+  - F-20261118-2 done (attempt 1 of the retry). Top quarter by rank / N <= 0.25 is 7 of 12 (was 9 of 12), the rule stated in s2-index-ranks, content/s2.md 2.7 uses the swap wording. Both tied WGI dimensions named, 19 other picks checked (one more hidden tie, never shown on the site). Poverty notes in plain words, pending_clearance kept. 4 charts changed. 3 candidates.
+  - F-20261118-4 done (attempt 1 of the retry). s9 ids in plain words in charts, takeaways and page. The D2 footnote's stated reason was corrected (BCEAO gives FCFA amounts through 2024, nothing gives 2025). Operator names added from BCEAO 2024 Box 3 p.25 and IMF CR 19/28 Table 1 p.8, quotes checked by code. s9_case_timeline.csv 20 to 23 rows, MANIFEST row updated by script (data/manifest/T2.9.csv left at 20 as T2.9's record). check_content.py and find_internal_ids.py now catch X-ids, Wave N and Gate N, and find_internal_ids reads takeaways files. 4 charts changed, no number. 3 candidates.
+  - Orchestrator checks: validator 142/142, `npm --prefix app run build` passes, find_internal_ids lists no s2 or s9 chart or takeaways line, check_content s2 s9 home clean, check_cited_numbers s2 483, s9 498 and home 374 numbers with 0 misses, the new timeline quote read in the clean file, every changed path inside its agent's write list.
+  - New fix task F-20261124-1 (section-analyst, opus): the widened find_internal_ids flags 4 lines in analysis/s7/takeaways.md (G1.9 three times, T1.5). Added to T5.1 to T5.3 depends_on. F-20261118-5's done_when widened to the takeaways lines it now flags (gravity 10, s3 3, s4 1, s5 8).
+  - Redeploy failed: `vercel deploy --prod --yes` printed nothing for 20 minutes and was stopped at the background limit. The live chart still says 9 of 12. Not retried (likely a prompt nobody can answer). Listed first in NEEDS-YOU. A `ps` check was denied.
+  - Next round: F-20261118-5 and F-20261124-1.

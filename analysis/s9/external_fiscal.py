@@ -60,8 +60,9 @@ def main() -> None:
             f"after a reconciliation by an outside audit firm, which followed the Court of Auditors' report of {audit_report_month}) and "
             f"{rev24['value']}% at end-2024 (quote: '{rev23['quote']}'). Whichever perimeter is used, the ratio rose by about "
             f"{f(sen_debt[L] - sen_debt[2019], 0)} points of GDP between 2019 and {L} on the IMF series. Senegal's {L} ratio ranks "
-            f"{c.rank_text(rk_d)} (1 = lowest debt), against {c.rank_text(rk_d_pre)} in {c.PRE_OIL_YEAR}. All ratios are the IMF's or the "
-            f"World Bank's own, on their GDP basis, because no approved file gives the debt stock in a currency to put over WDI GDP (G1.3 footnote).")
+            f"{c.rank_text(rk_d)} (1 = lowest debt), against {c.rank_text(rk_d_pre)} in {c.PRE_OIL_YEAR}. Other pages on this site divide "
+            f"by World Bank WDI GDP. This chart is an exception: each ratio is the IMF's or the World Bank's own, on its own GDP, because the "
+            f"approved files give these debt series only as shares of GDP, not as amounts in a currency.")
     take = (f"Oil arrived into a debt crisis. Government debt was {f(sen_debt[L], 0)}% of GDP in {L} on the IMF's series, up from "
             f"{f(sen_debt[2019], 0)}% in 2019, and ranks {c.rank_text(rk_d)} (1 = lowest). After the Court of Auditors' report of "
             f"{audit_report_month}, a reconciliation by an outside audit firm led the authorities to revise the end-2023 central government "
@@ -148,6 +149,15 @@ def main() -> None:
     bca["year"] = bca["year"].astype(int)
     bceao_ca = {int(y): float(v) for y, v in zip(bca["year"], bca["value"])}
     bceao_years = sorted(bceao_ca)
+    # The GDP-basis footnote (Gate 2 kept these ratios on each source's own GDP) states why no ratio here is on WDI GDP:
+    # WDI's own current account series ends early, and BCEAO's amounts in CFA francs (Tableau 1) end with its last report
+    # year. Both years are read from the clean files, and BCEAO's amounts must cover the same years as its ratios.
+    wdi_ca = c.wdi_case("BN.CAB.XOKA.GD.ZS")
+    wdi_ca_last = int(wdi_ca.loc[c.FOCUS].dropna().index.max())
+    bca_amt = bc[(bc["table"] == "T1_current_account") & (bc["item"] == "current_account")].copy()
+    bceao_amount_years = sorted(int(y) for y in bca_amt["year"])
+    if bceao_amount_years != bceao_years or set(bca_amt["unit"]) != {"billion FCFA"}:
+        raise ValueError(f"BCEAO current account amounts {bceao_amount_years} do not match its ratio years {bceao_years}")
     wb_ca, wb_cflag = c.mpo_values("current_account_pct_gdp")
     wb_cyears = sorted(wb_ca)
     series_ca = [
@@ -167,8 +177,10 @@ def main() -> None:
               f"went from {f(sen_ttt[2022], 0)} in 2022 to {f(sen_ttt[L], 0)} in {L}. Net FDI fell from {f(sen_bfd[c.PRE_OIL_YEAR])}% of GDP "
               f"in {c.PRE_OIL_YEAR} to {f(sen_bfd[L])}% in {L} on the IMF series as the platforms moved from building to producing (chart "
               f"s6-inflows-gdp shows the WDI-basis FDI series, where 2025 is preliminary). Senegal's {L} current account ranks {c.rank_text(rk_ca)} "
-              f"(1 = largest surplus), from {c.rank_text(rk_ca_pre)} in {c.PRE_OIL_YEAR}. All ratios are each source's own, on its GDP basis "
-              f"(G1.3 footnote), because WDI's current account series for Senegal stops in 2023 (chart s3-current-account).")
+              f"(1 = largest surplus), from {c.rank_text(rk_ca_pre)} in {c.PRE_OIL_YEAR}. Other pages on this site divide by World Bank "
+              f"WDI GDP. This chart is an exception, with each source's own ratio on its own GDP: WDI's current account series for Senegal "
+              f"stops in {wdi_ca_last} (chart s3-current-account), the IMF and World Bank series here come only as shares of GDP, and "
+              f"BCEAO's amounts in CFA francs stop in {bceao_amount_years[-1]}, so no approved file gives a {L} amount to divide by WDI GDP.")
     take_c = (f"The external side moved first and fastest: the current account deficit went from {f(-sen_ca[c.PRE_OIL_YEAR])}% of GDP in "
               f"{c.PRE_OIL_YEAR}, when the platforms were being built with imported equipment and foreign money, to {f(-sen_ca[c.OIL_YEAR])}% in "
               f"{c.OIL_YEAR} and {f(-sen_ca[L])}% in {L} on the IMF's numbers (the World Bank puts the {L} deficit at {f(-wb_ca[L])}%). Senegal's rank moved from "
@@ -204,6 +216,7 @@ def main() -> None:
         "ca": sen_ca, "ca_bceao": bceao_ca, "ca_wb": {int(y): wb_ca[y] for y in wb_cyears}, "ca_wb_flags": {int(y): wb_cflag[y] for y in wb_cyears},
         "trade_balance": sen_bt, "exports_gdp": sen_bx, "terms_of_trade": sen_ttt, "net_fdi": sen_bfd,
         "rank_ca": rk_ca, "rank_ca_pre": rk_ca_pre,
+        "wdi_ca_last_year": wdi_ca_last, "bceao_amount_last_year": bceao_amount_years[-1],
     })
     print("s9-debt, s9-fiscal-balance, s9-current-account written")
 

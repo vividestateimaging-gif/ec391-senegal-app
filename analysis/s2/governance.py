@@ -59,8 +59,9 @@ reg_rank = {d: int(ranks[d].loc[F, "regional"]) for d in DIMS}
 reg_n = {d: int(ranks[d].loc[F, "regional_n"]) for d in DIMS}
 glob_rank = {d: int(ranks[d].loc[F, "global"]) for d in DIMS}
 glob_n = {d: int(ranks[d].loc[F, "global_n"]) for d in DIMS}
-best = min(DIMS, key=lambda d: reg_rank[d] / reg_n[d])
-worst = max(DIMS, key=lambda d: reg_rank[d] / reg_n[d])
+# Every dimension tied for the best (or worst) regional rank / N, not just the first one in DIMS.
+best = c.ties_min(DIMS, key=lambda d: c.share(reg_rank[d], reg_n[d]))
+worst = c.ties_max(DIMS, key=lambda d: c.share(reg_rank[d], reg_n[d]))
 facts["wgi"] = {
     "year": Y, "start": Y0, "dim_names": DIM_NAME, "sen_score": sen_score, "sen_est": sen_est,
     "ssa_avg": {d: ssa_avg[d][0] for d in DIMS}, "ssa_avg_n": {d: ssa_avg[d][1] for d in DIMS},
@@ -80,6 +81,11 @@ def names_list(ds: list[str]) -> str:
     return n[0] if len(n) == 1 else ", ".join(n[:-1]) + " and " + n[-1]
 
 
+def dims_ranked(ds: list[str]) -> str:
+    """'Political Stability (16 of 48)' or, for a tie, 'Government Effectiveness and Control of Corruption (both 6 of 48)'."""
+    return c.tied_ranks([DIM_NAME[d] for d in ds], [(reg_rank[d], reg_n[d]) for d in ds])
+
+
 radar_series = [{"name": NAMES[i], "iso3": i, "values": [float(SC[d].loc[i, Y]) for d in DIMS]} for i in SWITCH]
 radar_series.append({"name": f"{NAMES[SSF]}, average of {ssa_avg[DIMS[0]][1]} economies",
                      "iso3": SSF, "values": [ssa_avg[d][0] for d in DIMS]})
@@ -97,8 +103,8 @@ c.write_chart({
              "because WGI has no regional aggregate. WGI publishes margins of error, so economies with close scores are not clearly different. "
              "Use the country menu to add other WAEMU or ECOWAS members."),
     "takeaway": (f"Senegal scores above the Sub-Saharan average on {len(above_avg)} of {len(DIMS)} dimensions in {Y}{peer_clause}. "
-                 f"Its strongest regional rank is {DIM_NAME[best]} ({reg_rank[best]} of {reg_n[best]}) and its weakest is "
-                 f"{DIM_NAME[worst]} ({reg_rank[worst]} of {reg_n[worst]})."),
+                 f"Its strongest regional {'rank is' if len(best) == 1 else 'ranks are'} {dims_ranked(best)} and its weakest "
+                 f"{'is' if len(worst) == 1 else 'are'} {dims_ranked(worst)}."),
     "rubric_rows": ["2.4", "2.7", "G2"],
     "script": SCRIPT,
     "peer_switcher": True,
@@ -146,13 +152,16 @@ for i in SWITCH:
 ssa_series = [c.ssa_mean(SC[TREND_DIM][yr]) for yr in YRS]
 trend.append({"name": f"{NAMES[SSF]}, unweighted average", "iso3": SSF, "x": YRS, "y": [v for v, _ in ssa_series]})
 rl_by_year = {yr: c.rank_of(EST[TREND_DIM][yr], F) for yr in YRS}
-best_year = min(YRS, key=lambda yr: (rl_by_year[yr]["regional"] / rl_by_year[yr]["regional_n"], -yr))
-worst_year = max(YRS, key=lambda yr: (rl_by_year[yr]["regional"] / rl_by_year[yr]["regional_n"], yr))
+# Every year tied for the best (or worst) regional rank / N. The regional N moves from 47 to 48, so compare rank / N.
+best_years = c.ties_min(YRS, key=lambda yr: c.share(rl_by_year[yr]["regional"], rl_by_year[yr]["regional_n"]))
+worst_years = c.ties_max(YRS, key=lambda yr: c.share(rl_by_year[yr]["regional"], rl_by_year[yr]["regional_n"]))
+best_years_txt = c.tied_ranks([str(yr) for yr in best_years],
+                              [(rl_by_year[yr]["regional"], rl_by_year[yr]["regional_n"]) for yr in best_years])
 facts["rule_of_law"] = {"years": YRS, "sen_score": {yr: float(SC[TREND_DIM].loc[F, yr]) for yr in YRS},
                         "ssa_avg": {yr: v for yr, (v, _) in zip(YRS, ssa_series)},
                         "regional_rank": {yr: rl_by_year[yr]["regional"] for yr in YRS},
                         "regional_n": {yr: rl_by_year[yr]["regional_n"] for yr in YRS},
-                        "best_year": best_year, "worst_year": worst_year}
+                        "best_years": best_years, "worst_years": worst_years}
 c.write_chart({
     "id": "s2-wgi-rule-of-law",
     "title": f"WGI {DIM_NAME[TREND_DIM]} score, {YRS[0]}-{YRS[-1]}",
@@ -169,7 +178,7 @@ c.write_chart({
     "takeaway": (f"Senegal's {DIM_NAME[TREND_DIM]} score was {f(facts['rule_of_law']['sen_score'][Y])} in {Y}, against a Sub-Saharan average of "
                  f"{f(facts['rule_of_law']['ssa_avg'][Y])}. Its regional rank went from {rl_by_year[YRS[0]]['regional']} of "
                  f"{rl_by_year[YRS[0]]['regional_n']} in {YRS[0]} to {rl_by_year[Y]['regional']} of {rl_by_year[Y]['regional_n']} in {Y}, "
-                 f"with its best year in {best_year} ({rl_by_year[best_year]['regional']} of {rl_by_year[best_year]['regional_n']})."),
+                 f"with its best {'year' if len(best_years) == 1 else 'years'} in {best_years_txt}."),
     "rubric_rows": ["2.4", "2.7"],
     "script": SCRIPT,
     "peer_switcher": True,
@@ -242,7 +251,10 @@ c.write_chart({
 
 rows = [[str(yr), f(sen[yr], 0), f"{f(LO.loc[F, yr], 0)} to {f(HI.loc[F, yr], 0)}", f(ssa_cpi[yr][0], 0),
          c.of(g[yr], gn[yr]), c.of(r[yr], rn[yr]), f(NSRC.loc[F, yr], 0)] for yr in CY]
-best_r = min(CY, key=lambda yr: (r[yr], -yr))
+best_r = c.ties_min(CY, key=lambda yr: r[yr])          # every year with the best (lowest) regional rank
+best_pairs = {(r[yr], rn[yr]) for yr in best_r}
+best_r_txt = (f"{r[best_r[0]]} of {rn[best_r[0]]} in {c.and_list(best_r)}" if len(best_pairs) == 1 else
+              c.and_list([f"{r[yr]} of {rn[yr]} in {yr}" for yr in best_r]))
 c.write_chart({
     "id": "s2-cpi-ranks",
     "title": f"Senegal's Corruption Perceptions Index score and ranks, {C0}-{C1}",
@@ -256,12 +268,12 @@ c.write_chart({
              f"Sub-Saharan Africa = World Bank Sub-Saharan economies scored that year. Overlapping confidence intervals mean two scores are "
              "not clearly different. The Sub-Saharan average is an unweighted mean, our calculation."),
     "takeaway": (f"Senegal's global rank went from {g[C0]} of {gn[C0]} in {C0} to {g[C1]} of {gn[C1]} in {C1}, and its Sub-Saharan rank from "
-                 f"{r[C0]} of {rn[C0]} to {r[C1]} of {rn[C1]}. Its best regional rank was {r[best_r]} of {rn[best_r]} in {best_r}."),
+                 f"{r[C0]} of {rn[C0]} to {r[C1]} of {rn[C1]}. Its best regional rank was {best_r_txt}."),
     "rubric_rows": ["2.5", "2.7", "G2"],
     "script": SCRIPT,
     "rank": {"global": g[C1], "global_n": gn[C1], "regional": r[C1], "regional_n": rn[C1], "year": C1, "index": "CPI"},
 })
-facts["cpi"]["best_regional_year"] = best_r
+facts["cpi"]["best_regional_years"] = best_r
 
 c.write_facts("governance", facts)
 print("WGI", Y, "regional", reg_rank, "of", reg_n, "global", glob_rank, "of", glob_n, "score mismatches", score_rank_mismatch)

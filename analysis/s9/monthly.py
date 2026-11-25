@@ -105,6 +105,14 @@ def main() -> None:
     facts["crude_2025_month_min_max_period"] = [str(c25.idxmin()), str(c25.idxmax())]
     vn = a[(a["version_note"].notna()) & (a["version_note"] != "") & (a["series"] == "exports_total") & (a["measure"] == "value")]
     facts["two_version_months_exports_value"] = sorted(set(vn["period"]))
+    # Which posting the charts use for those months (Gate 2 settled it: the most recent posting). The clean file keeps the
+    # most recently posted value as the main value and says so in its version note, so the month is read, never typed.
+    if not all("main value = most recently posted" in str(v) for v in vn["version_note"]):
+        raise ValueError("ANSD two-version months: the version note no longer says the main value is the most recent posting")
+    facts["two_version_main_posted_month"] = {str(p): str(m) for p, m in zip(vn["period"], vn["posted_month"])}
+    two_version_posted = sorted(set(facts["two_version_main_posted_month"].values()))
+    if len(two_version_posted) != 1:
+        raise ValueError(f"ANSD two-version months come from more than one posting: {two_version_posted}")
 
     # ---- chart 1: values -------------------------------------------------------------------------------------------
     events = [
@@ -134,7 +142,8 @@ def main() -> None:
             f"{f(facts['unit_value_fcfa_per_kg']['other_products_2024_08'], 0)}), not crude in {c.short_month(first_large)} "
             f"({f(facts['unit_value_fcfa_per_kg']['crude_first_large'], 0)}). LNG has its own line from January 2025 and is first positive in "
             f"{c.month_label(lng_first)}. Before May 2025 the other products line includes nothing for LNG. Total exports for "
-            f"{c.names_list([c.month_label(p) for p in facts['two_version_months_exports_value']])} exist in two posted versions (the oil lines agree in both). "
+            f"{c.names_list([c.month_label(p) for p in facts['two_version_months_exports_value']])} exist in two posted versions. The chart uses "
+            f"the one ANSD posted in {c.month_label(two_version_posted[0])}, the most recent, and the oil lines agree in both. "
             f"ANSD gives tonnes, not barrels. Values are in CFA francs and are not mixed with the US dollar charts.")
     take = (f"Crude exports were near zero until {c.month_label(first_large)}, three months after BCEAO's first-oil date, then became "
             f"lumpy cargo-sized months of {f(facts['crude_2025_month_min_max_bn'][0], 0)} to {f(facts['crude_2025_month_min_max_bn'][1], 0)} billion FCFA in 2025. "

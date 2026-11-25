@@ -129,7 +129,7 @@
    "global_n": 100,
    "regional": 7,
    "regional_n": 27,
-   "regional_standing": "in the top quarter",
+   "regional_standing": "in the upper half",
    "global_standing": "in the lower half"
   },
   {
@@ -141,7 +141,7 @@
    "global_n": 100,
    "regional": 7,
    "regional_n": 27,
-   "regional_standing": "in the top quarter",
+   "regional_standing": "in the upper half",
    "global_standing": "in the lower half"
   },
   {
@@ -170,7 +170,7 @@
   }
  ],
  "n_current": 12,
- "n_top_quarter_region": 9,
+ "n_top_quarter_region": 7,
  "top_quarter_keys": [
   "VA",
   "GE",
@@ -178,11 +178,12 @@
   "RL",
   "CC",
   "CPI",
-  "IC.BRE.P1.RF",
-  "IC.BRE.P3.OE",
-  "IC.BRE.IT.OS"
+  "IC.BRE.P1.RF"
  ],
- "worst_key": "LPI",
+ "top_quarter_cut": "0.25",
+ "worst_keys": [
+  "LPI"
+ ],
  "governance_n": 7,
  "governance_top_quarter_region": 6,
  "governance_global_top_half": 4

@@ -186,7 +186,59 @@ def main() -> int:
     check("every chart script exists", not bad_script, ", ".join(bad_script))
     tk = (HERE / "takeaways.md").read_text(encoding="utf-8")
     check("takeaways.md has no em dash, en dash or semicolon", not any(ch_ in tk for ch_ in ("—", "–", ";")))
-    check("takeaways.md answers 9.1, 9.2 and X2", all(h in tk for h in ("## 9.1", "## 9.2", "## X2")))
+    # Row X2 is answered under the rubric row's own title, not its id (Gate 2, D11). The title is read from the checklist.
+    rub = (ROOT / "RUBRIC-CHECKLIST.md").read_text(encoding="utf-8")
+    mx2 = re.search(r"^\| X2 \| ([^|]+?) \|", rub, flags=re.M)
+    x2_title = mx2.group(1).strip() if mx2 else None
+    check("takeaways.md answers 9.1, 9.2 and X2 (X2 under its title, not its id)",
+          bool(x2_title) and all(h in tk for h in ("## 9.1", "## 9.2", f"## {x2_title}")) and "## X2" not in tk, str(x2_title))
+
+    # 8a. No internal id in s9 reader-facing text (F-20261118-4). Own pattern, independent of common.py's guard.
+    page = (ROOT / "content" / "s9.md").read_text(encoding="utf-8")
+    ids = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+[a-z]?|D-ANSD|D\d{1,2}|X\d+|F-\d{8}-\d+|Wave \d+|Gate \d+)\b")
+
+    def strings(obj):
+        if isinstance(obj, dict):
+            for k, v in obj.items():
+                if k not in ("pending_clearance", "rubric_rows", "url", "script"):
+                    yield from strings(v)
+        elif isinstance(obj, list):
+            for v in obj:
+                yield from strings(v)
+        elif isinstance(obj, str):
+            yield obj
+
+    id_hits = sorted({f"{p.stem}: {m}" for p in files for s in strings(json.loads(p.read_text(encoding="utf-8")))
+                      for m in ids.findall(s)})
+    id_hits += sorted({f"takeaways.md: {m}" for m in ids.findall(tk)}) + sorted({f"content/s9.md: {m}" for m in ids.findall(page)})
+    check("no internal id (G1.x, T1.x, D-numbers, X-ids, Wave N, Gate N ...) in s9 charts, takeaways.md or content/s9.md",
+          not id_hits, ", ".join(id_hits))
+
+    # 8a2. Owners and partners (F-20261118-4). BCEAO's 2024 report names the Sangomar partners, so no s9 text may say that no
+    # approved source names them, and the page must name the same firms as the checked quote.
+    tlq = tl.set_index("event_id")
+    partners_quote = str(tlq.loc["partners_2024_sangomar", "quote"]) if "partners_2024_sangomar" in tlq.index else ""
+    firms = re.search(r"les partenaires (.+?) totalisent", partners_quote)
+    firm_names = [x.strip() for x in re.split(r",| et ", firms.group(1))] if firms else []
+    tl_note = chart("s9-timeline")["note"]
+    check("page names the Sangomar partners exactly as BCEAO's checked quote does",
+          len(firm_names) == 3 and all(n in page for n in firm_names), ", ".join(firm_names))
+    check("no s9 text says no approved source gives the operators' names",
+          not any(s in page + tl_note + tk for s in ("operators' names", "operator names")))
+    owners_ok = all(e in tlq.index and str(tlq.loc[e, "check"]) == "quote present in raw file"
+                    for e in ("owners_2019_sangomar", "owners_2019_gta", "partners_2024_sangomar"))
+    check("owner and partner rows are in the timeline file with checked quotes", owners_ok)
+
+    # 8a3. ANSD December totals (Gate 2, D6): the chart note and the page name the posting the clean file keeps as main value.
+    two = a[(a["series"] == "exports_total") & (a["measure"] == "value") & (a["version_note"].fillna("") != "")]
+    posted = sorted(set(two["posted_month"].astype(str)))
+    months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+    posted_label = f"{months[int(posted[0][5:7]) - 1]} {posted[0][:4]}" if len(posted) == 1 else None
+    ramp_note = chart("s9-monthly-ramp")["note"]
+    check("the posting used for ANSD's two-version month is named in s9-monthly-ramp, takeaways.md and content/s9.md",
+          bool(posted_label) and all(f"posted in {posted_label}" in t for t in (ramp_note, tk, page)), str(posted_label))
+    check("content/s9.md no longer calls the GDP basis or the ANSD version open",
+          not any(s in page for s in ("listed for the group's review", "still under review", "## X2")))
 
     # 8b. The end-2023 debt revision (IMF press release 25/282): both figures must be the ones in the checked quote, and the
     # text must credit the revision to the outside audit firm's reconciliation that followed the Court of Auditors' report,

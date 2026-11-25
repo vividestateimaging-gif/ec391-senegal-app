@@ -10,6 +10,7 @@ import json
 import math
 import pathlib
 import re
+from fractions import Fraction
 
 import numpy as np
 import pandas as pd
@@ -227,16 +228,84 @@ def of(rank: int | None, n: int) -> str:
     return "not ranked" if rank is None else f"{rank} of {n}"
 
 
+# Place in a ranking. "Top quarter" means rank / N of 0.25 or less (DECISIONS.md, Gate 2, D10).
+# The same rank / N split gives the other three places, so every rank falls in exactly one.
+QUARTER_CUTS = ("0.25", "0.5", "0.75")
+PLACES = ("in the top quarter", "in the upper half", "in the lower half", "in the bottom quarter")
+
+
+def share(rank: int, n: int) -> Fraction:
+    """rank / N as an exact fraction (1 = best), so 12 of 48 is exactly 0.25 and equal shares compare equal."""
+    return Fraction(int(rank), int(n))
+
+
 def standing(rank: int, n: int) -> str:
-    """Plain-English position from a rank of N (1 = best)."""
-    share = (rank - 1) / max(n - 1, 1)
-    if share <= 0.25:
-        return "in the top quarter"
-    if share < 0.5:
-        return "in the upper half"
-    if share <= 0.75:
-        return "in the lower half"
-    return "in the bottom quarter"
+    """Plain-English place from a rank of N (1 = best), by rank / N.
+
+    Top quarter when rank / N is 0.25 or less, upper half up to 0.5, lower half up to 0.75 and
+    bottom quarter above 0.75. So 12 of 48 is in the top quarter and 13 of 48 is not.
+    """
+    s = share(rank, n)
+    for cut, place in zip(QUARTER_CUTS, PLACES):
+        if s <= Fraction(cut):
+            return place
+    return PLACES[-1]
+
+
+def quarter_rule() -> str:
+    """The counting rule in plain words for chart notes, built from QUARTER_CUTS."""
+    a, b, d = QUARTER_CUTS
+    return (f"Place in the region splits each regional ranking into quarters by rank / N, the rank divided by the number "
+            f"of economies ranked: top quarter at {a} or less, upper half above {a} up to {b}, lower half above {b} up to "
+            f"{d}, and bottom quarter above {d}.")
+
+
+# ----------------------------------------------------------------------------
+# Best and worst picks that keep ties
+# ----------------------------------------------------------------------------
+
+
+def ties_min(items, key) -> list:
+    """Every item that shares the smallest key, in input order.
+
+    Python's min() keeps only the first of tied items. That once hid a tie between two WGI dimensions
+    at the same regional rank, so every rank-based best or worst pick in section 2 uses this or
+    ties_max, and the text names every tied item.
+    """
+    items = list(items)
+    keys = [key(i) for i in items]
+    low = min(keys)
+    return [i for i, k in zip(items, keys) if k == low]
+
+
+def ties_max(items, key) -> list:
+    """Every item that shares the largest key, in input order (see ties_min)."""
+    items = list(items)
+    keys = [key(i) for i in items]
+    high = max(keys)
+    return [i for i, k in zip(items, keys) if k == high]
+
+
+def only(picks: list, what: str):
+    """The single item of a pick on a continuous score. Stops the build if it is tied, so a tie is never hidden."""
+    if len(picks) != 1:
+        raise ValueError(f"{what} is tied between {picks}: name every tied item before publishing")
+    return picks[0]
+
+
+def and_list(items) -> str:
+    """'A', 'A and B', 'A, B and C'."""
+    items = [str(i) for i in items]
+    return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
+
+
+def tied_ranks(labels: list[str], ranks: list[tuple[int, int]]) -> str:
+    """'A (4 of 27)', 'A and B (both 6 of 48)', 'A, B and C (all 8 of 48)', or each label with its own rank."""
+    if len(set(ranks)) == 1:
+        r, n = ranks[0]
+        word = "" if len(labels) == 1 else "both " if len(labels) == 2 else "all "
+        return f"{and_list(labels)} ({word}{r} of {n})"
+    return and_list([f"{lab} ({r} of {n})" for lab, (r, n) in zip(labels, ranks)])
 
 
 # ----------------------------------------------------------------------------
@@ -246,14 +315,20 @@ def standing(rank: int, n: int) -> str:
 REQUIRED = ["id", "section", "title", "type", "units", "data", "sources",
             "note", "takeaway", "rubric_rows", "script"]
 TEXT_FIELDS = ["title", "subtitle", "note", "takeaway", "x_label", "y_label", "units"]
+# Internal ids readers can't decode (DECISIONS.md, Gate 2, D11): the pattern of scripts/find_internal_ids.py,
+# plus "Gate N" and "Wave N". The structured pending_clearance field is never checked, it is meant to hold ids.
+INTERNAL_ID = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+|D-ANSD)\b|\b(?:Gate|Wave) \d+\b")
 
 
 def check_text(s: str, where: str) -> None:
-    """Site text rules: no em dashes, no semicolons."""
+    """Site text rules: no em dashes, no semicolons, no internal ids."""
     if "—" in s or "–" in s:
         raise ValueError(f"{where}: em or en dash in {s!r}")
     if ";" in s:
         raise ValueError(f"{where}: semicolon in {s!r}")
+    hit = INTERNAL_ID.search(s)
+    if hit:
+        raise ValueError(f"{where}: internal id {hit.group(0)!r} in reader-facing text, say it in plain words: {s!r}")
 
 
 def _clean(obj):
@@ -290,6 +365,8 @@ def write_chart(chart: dict) -> pathlib.Path:
         if chart.get(k):
             check_text(chart[k], f"{chart['id']}.{k}")
     if chart["type"] == "table":
+        for col in chart["data"]["columns"]:
+            check_text(col, f"{chart['id']} table column")
         for row in chart["data"]["rows"]:
             for cell in row:
                 if isinstance(cell, str):

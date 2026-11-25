@@ -279,7 +279,10 @@ g_all = cagr(REAL, START, END)
 g_pc = cagr(REAL_PC, START, END)
 mid = START + WINDOW // 2
 g_first, g_second = cagr(REAL, START, mid), cagr(REAL, mid, END)
-sen_growth = W[GROWTH].loc[F, YEARS[1:]]
+sen_growth = W[GROWTH].loc[F, YEARS[1:]].dropna()
+# Slowest and fastest years are picks on a continuous rate: c.only stops the build if one is ever tied.
+min_year = c.only(c.ties_min(list(sen_growth.index), lambda y: sen_growth[y]), "Senegal's slowest growth year")
+max_year = c.only(c.ties_max(list(sen_growth.index), lambda y: sen_growth[y]), "Senegal's fastest growth year")
 pop_growth = ((1 + g_all[F] / 100) / (1 + g_pc[F] / 100) - 1) * 100
 growth_rank = c.rank_of(g_all, F)
 growth_pc_rank = c.rank_of(g_pc, F)
@@ -287,8 +290,8 @@ facts["growth"] = {
     "cagr": g_all[F], "cagr_ssf": g_all[SSF], "cagr_pc": g_pc[F], "cagr_pc_ssf": g_pc[SSF],
     "implied_pop_growth": pop_growth, "first_half": {"from": START, "to": mid, "cagr": g_first[F]},
     "second_half": {"from": mid, "to": END, "cagr": g_second[F]},
-    "min_year": int(sen_growth.idxmin()), "min": float(sen_growth.min()),
-    "max_year": int(sen_growth.idxmax()), "max": float(sen_growth.max()),
+    "min_year": int(min_year), "min": float(sen_growth[min_year]),
+    "max_year": int(max_year), "max": float(sen_growth[max_year]),
     "end_growth": val(GROWTH, F, END), "rank_cagr": growth_rank, "rank_cagr_pc": growth_pc_rank,
     "peers_cagr": {p: g_all[p] for p in PEERS}, "peers_cagr_pc": {p: g_pc[p] for p in PEERS},
     "years_faster_than_ssf": [y for y in YEARS[1:] if val(GROWTH, F, y) > val(GROWTH, SSF, y)],

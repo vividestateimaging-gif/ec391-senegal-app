@@ -2,8 +2,10 @@
 checks against the saved raw file (IMF country reports and press releases, BCEAO reports, World Bank MPO).
 
 The pattern follows T1.6's timeline events: a fact is written only if its quote is found in the raw file, so no
-date or number reaches the site unverified. Raw files are listed in data/MANIFEST.csv. The script also appends one
-manifest row for the clean file (idempotent, CRLF kept) and writes the same row to data/manifest/T2.9.csv.
+date or number reaches the site unverified. Raw files are listed in data/MANIFEST.csv. The script also keeps one
+manifest row for the clean file current (appended if absent, its row count and notes updated in place, CRLF kept) and
+appends the same row to data/manifest/T2.9.csv if absent. For the owner and partner rows, every number and firm name in
+the event text must also be in the quote.
 Run: .venv/bin/python -I analysis/s9/timeline_facts.py
 """
 from __future__ import annotations
@@ -40,6 +42,22 @@ FACTS = [
      "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 5,
      "about 1 billion barrels of oil and 40 Trillion cubic feet (Tcf) of gas (most of it shared with Mauritania) were discovered",
      "IMF Country Report 19/28, Selected Issues (Jan 2019)"),
+    # Owners and partners (F-20261118-4). Table 1 on PDF page 8 lists each block's operator and partners with their shares
+    # in January 2019 (source: Senegalese authorities). The quotes are the table rows as pypdf reads them, bullets kept.
+    # No approved file gives the shares at first oil, so the page dates these to 2019.
+    ("owners_2019_sangomar", "2019-01", "IMF lists Cairn Energy as Sangomar's operator with 40%, next to Woodside (35%), FAR (15%) and Petrosen (10%)", "", "",
+     "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 8,
+     "Sangomar Block Cairn Energy PLC (40%) ● Woodside (35%)● FAR (15%)● Petrosen (10%)",
+     "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 1"),
+    ("owners_2019_gta", "2019-01", "IMF lists Kosmos as operator of the block that holds GTA with 30%, next to BP (60%) and Petrosen (10%)", "", "",
+     "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 8,
+     "Saint Louis off-shore profond Block (Greater Tortue deposit) Kosmos (30%) ● BP (60%)● Petrosen (10%)",
+     "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 1"),
+    # BCEAO calls all three firms "partenaires" (partners) in Box 3. It names no GTA partner on that page.
+    ("partners_2024_sangomar", "2024", "BCEAO names Woodside, MODEC and Subsea7 as the partners at Sangomar, with more than 775 billion FCFA of local spending", "775", "billion FCFA",
+     "data/raw/bceao/t18_BCEAO_BdP_PEG_Senegal_2024.pdf", 25,
+     "A Sangomar, les partenaires Woodside, MODEC et Subsea7 totalisent plus de 775 milliards de francs CFA",
+     "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Box 3 (printed p.8)"),
     ("imf_2019_start_2022", "2019-01", "IMF expected production to start in 2022", "", "",
      "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 5,
      "production is expected to start in 2022",
@@ -111,6 +129,28 @@ FACTS = [
 ]
 
 
+# Rows whose event text restates firm names and shares (F-20261118-4). For these, every number and every listed name in
+# the event text must also appear in the checked quote, so the text in the table cannot drift from the source.
+EVENT_NAMES = {
+    "owners_2019_sangomar": ["Cairn Energy", "Woodside", "FAR", "Petrosen"],
+    "owners_2019_gta": ["Kosmos", "BP", "Petrosen"],
+    "partners_2024_sangomar": ["Woodside", "MODEC", "Subsea7"],
+}
+EVENT_NUMBER = re.compile(r"(?<![\w.])\d+(?:\.\d+)?")
+
+
+def check_event_against_quote(eid: str, event: str, quote: str) -> None:
+    """For the EVENT_NAMES rows: each number and each listed name in the event text is also in the quote."""
+    if eid not in EVENT_NAMES:
+        return
+    for num in EVENT_NUMBER.findall(event):
+        if not re.search(r"(?<![\d.,])" + re.escape(num) + r"(?![\d]|[.,]\d)", quote):
+            raise ValueError(f"event {eid!r}: number {num} is not in its quote {quote!r}")
+    for name in EVENT_NAMES[eid]:
+        if name not in event or name not in quote:
+            raise ValueError(f"event {eid!r}: name {name!r} missing from the event text or the quote")
+
+
 def norm(s: str) -> str:
     s = s.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
     s = s.replace(" ", " ")
@@ -146,6 +186,7 @@ def build() -> list[dict]:
         txt = norm(text_of(path, page))
         if norm(quote) not in txt:
             raise ValueError(f"quote for {eid} not found in {src_file} (page {page}): {quote!r}")
+        check_event_against_quote(eid, event, quote)
         mrow = manifest_row(src_file)
         rows.append({"event_id": eid, "date": date, "event": event, "value": value, "unit": unit,
                      "source_name": src_name, "source_file": src_file, "pdf_page": page, "quote": quote,
@@ -165,24 +206,33 @@ def write_clean(rows: list[dict]) -> None:
 
 
 def append_manifest(n_rows: int) -> None:
-    """Append one row for the clean file to data/MANIFEST.csv (CRLF kept, only if absent) and to data/manifest/T2.9.csv."""
+    """Keep one row for the clean file in data/MANIFEST.csv: append it if absent, or rewrite that one line in place if
+    its row count or notes changed (CRLF kept, every other line byte-identical). Append to data/manifest/T2.9.csv only
+    if absent (that file is T2.9's own record and is not rewritten here)."""
     rel = "data/clean/s9_case_timeline.csv"
     fields = [rel,
               "derived by analysis/s9/timeline_facts.py from IMF, BCEAO and World Bank raw files already listed in this manifest",
               "(local)", RETRIEVED, str(n_rows),
-              "T2.9. Dated facts for the case study timeline (discoveries, laws, IMF program, first oil, audit, debt revision, "
-              "World Bank outlook), each with a quote that the script checks against the saved raw file before writing.",
+              "T2.9. Dated facts for the case study timeline (discoveries, owners and partners, laws, IMF program, first oil, audit, "
+              "debt revision, World Bank outlook), each with a quote that the script checks against the saved raw file before writing.",
               "T2.9"]
     line = ",".join('"' + f.replace('"', '""') + '"' if ("," in f or '"' in f) else f for f in fields)
     mpath = c.ROOT / "data" / "MANIFEST.csv"
     raw = mpath.read_bytes()
     eol = b"\r\n" if b"\r\n" in raw else b"\n"
     text = raw.decode("utf-8")
-    if not any(l.startswith(rel + ",") for l in text.splitlines()):
+    lines = text.split(eol.decode("ascii"))
+    hits = [i for i, l in enumerate(lines) if l.startswith(rel + ",")]
+    if len(hits) > 1:
+        raise ValueError(f"data/MANIFEST.csv has {len(hits)} rows for {rel}, expected one")
+    if not hits:
         if not raw.endswith(eol):
             raw += eol
         raw += line.encode("utf-8") + eol
         mpath.write_bytes(raw)
+    elif lines[hits[0]] != line:
+        lines[hits[0]] = line
+        mpath.write_bytes(eol.decode("ascii").join(lines).encode("utf-8"))
     tpath = c.ROOT / "data" / "manifest" / "T2.9.csv"
     header = "file,source,url,retrieved,rows,notes,task"
     existing = tpath.read_text(encoding="utf-8") if tpath.exists() else ""

@@ -285,11 +285,13 @@
    }
   }
  },
- "weakest_two": [
+ "weakest_components": [
   "TRAC",
   "LOGS"
  ],
- "best_component": "INFR",
+ "best_components": [
+  "INFR"
+ ],
  "components_below_ssa_avg": [
   "CUST",
   "ITRN",

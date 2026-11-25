@@ -30,6 +30,11 @@ OIL_YEAR = 2024            # year of first oil (verified from policy_case_facts.
 PRE_OIL_YEAR = 2023        # last full year before oil
 FIRST_FULL_OIL_YEAR = 2025
 
+# Facts the case study does not state because no approved source gives them. A search of every saved raw file
+# (F-20261118-4) found the owners' shares only for January 2019 (IMF Country Report 19/28, Table 1) and no first LNG
+# cargo date. Barrels per day and export values per barrel are in BCEAO and IMF files, so they are not listed here.
+NOT_STATED = ["the owners' shares at first oil", "the first LNG cargo date"]
+
 # ----------------------------------------------------------------------------
 # Loaders
 # ----------------------------------------------------------------------------
@@ -358,13 +363,38 @@ def rank_block(r: dict, year: int, index: str) -> dict:
 REQUIRED = ["id", "section", "title", "type", "units", "data", "sources", "note", "takeaway", "rubric_rows", "script"]
 TEXT_FIELDS = ["title", "subtitle", "note", "takeaway", "x_label", "y_label", "units"]
 
+# Reader-facing text carries no internal ids (Gate 2, D11). Decision ids (G1.3), task ids (T1.9, T4.1a), fix-task ids,
+# Gate 2's D-numbers, the rubric's extra rows (X1, X2), "Wave N", "Gate N" and the data-pull id D-ANSD. The structured
+# pending_clearance and rubric_rows fields are meant to hold ids, so the chart walk skips them, and source URLs and the
+# script path too (F-20261118-4, same design as the s6 and s7 guards).
+INTERNAL_ID = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+[a-z]?|D-ANSD|D\d{1,2}|X\d+|F-\d{8}-\d+|Wave \d+|Gate \d+)\b")
+ID_WALK_SKIP = {"pending_clearance", "rubric_rows", "url", "script"}
+
 
 def check_text(s: str, where: str) -> None:
-    """Site text rules: no em or en dashes, no semicolons."""
+    """Site text rules: no em or en dashes, no semicolons, no internal ids."""
     if "—" in s or "–" in s:
         raise ValueError(f"{where}: em or en dash in {s!r}")
     if ";" in s:
         raise ValueError(f"{where}: semicolon in {s!r}")
+    m = INTERNAL_ID.search(s)
+    if m:
+        raise ValueError(f"{where}: internal id {m.group(0)!r} in {s!r} (say it in plain words)")
+
+
+def check_internal_ids(obj, where: str) -> None:
+    """Every string in a chart, except the fields in ID_WALK_SKIP, is free of internal ids."""
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k not in ID_WALK_SKIP:
+                check_internal_ids(v, f"{where}.{k}")
+    elif isinstance(obj, (list, tuple)):
+        for i, v in enumerate(obj):
+            check_internal_ids(v, f"{where}[{i}]")
+    elif isinstance(obj, str):
+        m = INTERNAL_ID.search(obj)
+        if m:
+            raise ValueError(f"{where}: internal id {m.group(0)!r} in {obj!r} (say it in plain words)")
 
 
 def _clean(obj):
@@ -421,6 +451,7 @@ def write_chart(chart: dict) -> pathlib.Path:
         for k in ("label", "description"):
             if ev.get(k):
                 check_text(ev[k], f"{chart['id']} event {ev.get('id')}")
+    check_internal_ids(chart, chart["id"])
     path = CHARTS / f"{chart['id']}.json"
     CHARTS.mkdir(exist_ok=True)
     with open(path, "w", encoding="utf-8") as fh:

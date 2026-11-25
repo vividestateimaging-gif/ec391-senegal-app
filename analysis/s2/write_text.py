@@ -58,7 +58,7 @@ row22 = (f"**At $2.15 a day (2017 PPP), {f(p215['sen_last'])}% of Senegal's popu
          f"({brk['last_pre_survey']} to {brk['surveys'][str(brk['first_post'])]}), so it is not a clean trend. On the same survey "
          f"the $2.15 rate went from {f(p215['same_survey']['from'])}% in {p215['same_survey']['from_year']} to "
          f"{f(p215['same_survey']['to'])}% in {p215['same_survey']['to_year']}. Both lines are shown, in separate charts, "
-         f"until the professor says which she prefers (pending clearance, G1.6). "
+         f"until the professor says which she prefers (pending clearance). "
          f"Detail: {tk('s2-poverty-215')} {tk('s2-poverty-300')} {tk('s2-gini')}")
 charts22 = "s2-poverty-215, s2-poverty-300, s2-gini"
 
@@ -89,11 +89,18 @@ D = ["VA", "PV", "GE", "RQ", "RL", "CC"]
 reg_list = ", ".join(f"{w['dim_names'][d]} {w['regional_rank'][d]}" for d in D)
 glob_list = ", ".join(f"{w['dim_names'][d]} {w['global_rank'][d]} of {w['global_n'][d]}" for d in D)
 n_above_w = len(w["above_ssa_avg"])
+
+
+def dims_ranked(ds: list[str]) -> str:
+    """Every tied WGI dimension with its regional rank (governance.py keeps all of them)."""
+    return c.tied_ranks([w["dim_names"][d] for d in ds], [(w["regional_rank"][d], w["regional_n"][d]) for d in ds])
+
+
 row24 = (f"**Senegal ranks {w['regional_rank']['RL']} of {w['regional_n']['RL']} in Sub-Saharan Africa on Rule of Law "
          f"({w['global_rank']['RL']} of {w['global_n']['RL']} worldwide) and scores above the Sub-Saharan average on "
-         f"{'all six' if n_above_w == len(D) else f'{n_above_w} of {len(D)}'} WGI dimensions in {w['year']}. Its best regional rank "
-         f"is {w['dim_names'][w['best']]} ({w['regional_rank'][w['best']]} of {w['regional_n'][w['best']]}) and its weakest "
-         f"is {w['dim_names'][w['worst']]} ({w['regional_rank'][w['worst']]} of {w['regional_n'][w['worst']]}).** "
+         f"{'all six' if n_above_w == len(D) else f'{n_above_w} of {len(D)}'} WGI dimensions in {w['year']}. Its best regional "
+         f"{'rank is' if len(w['best']) == 1 else 'ranks are'} {dims_ranked(w['best'])} and its weakest "
+         f"{'is' if len(w['worst']) == 1 else 'are'} {dims_ranked(w['worst'])}.** "
          f"Sub-Saharan ranks, all of {w['regional_n']['RL']}: {reg_list}. Global ranks: {glob_list}. Ranks come from the "
          f"WGI estimate, because the World Bank no longer publishes percentile ranks. Detail: {tk('s2-wgi-radar')} "
          f"{tk('s2-wgi-rule-of-law')}")
@@ -127,10 +134,10 @@ charts26 = "s2-lpi-components, s2-lpi-ranks, s2-lpi-trend"
 # ---------------------------------------------------------------- 2.7
 items = {i["key"]: i for i in summ["items"]}
 glob_mid = [i for i in summ["items"] if i["key"] not in ("DB", "TAB")
-            and i["global_standing"] in ("in the upper half", "in the lower half")]
+            and i["global_standing"] in c.PLACES[1:3]]          # the middle two quarters, by rank / N
 gov_strong = summ["governance_top_quarter_region"] * 2 > summ["governance_n"]
 implies = ("governance is strong by regional standards, which helps Senegal compete for investment within West Africa, "
-           "but weak logistics raise the cost of every export and import." if gov_strong and summ["worst_key"] == "LPI" else
+           "but weak logistics raise the cost of every export and import." if gov_strong and summ["worst_keys"] == ["LPI"] else
            "each index has its own line in s2-index-ranks.")
 row27 = (f"**{tk('s2-index-ranks')}** Worldwide Senegal sits nearer the middle: {len(glob_mid)} of {summ['n_current']} current "
          f"measures are in the middle two quarters, and the LPI is {items['LPI']['global_standing']} "
@@ -192,7 +199,8 @@ lines = [
     "computed by the scripts in `analysis/s2/` from `data/clean/` and `config/`. Sources: World Bank WDI (GDP, poverty, Gini, "
     "B-READY), the WDI archive (the $2.15 line), WGI, Transparency International CPI, the World Bank LPI and the legacy "
     "Doing Business database. Ranks use 1 = best as stated and always say 'of N'. Sub-Saharan Africa means the World Bank's "
-    "Sub-Saharan economies. The two poverty charts carry pending clearance G1.6. Rebuild everything with "
+    "Sub-Saharan economies. The two poverty charts are marked pending clearance until the professor says which poverty line "
+    "she prefers. Rebuild everything with "
     "`.venv/bin/python analysis/s2/run_all.py`.",
     "",
     "| Row | Answer | Charts |",

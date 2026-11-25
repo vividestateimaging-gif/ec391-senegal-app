@@ -184,7 +184,8 @@ def poverty_chart(code: str, chart_id: str, main: bool) -> None:
         "note": (f"{lead} Points are household survey years, so the gaps between them are long. " + caveat() +
                  f" {NAMES[SSF]} is the World Bank regional estimate, which fills the years between surveys. "
                  f"Ranks (1 = least poor) use each economy's latest survey from {RECENT_FROM} on, World Bank aggregates excluded. "
-                 f"The {LINE[POV215 if main else POV300]} line has its own chart. Which line leads is pending the professor's guidance (G1.6)."),
+                 f"The {LINE[POV215 if main else POV300]} line has its own chart. Which line leads is pending the professor's "
+                 f"guidance on which poverty line she prefers."),
         "takeaway": (f"At {LINE[code]}, {f(v_last)}% of Senegal's population was poor in {y_last} "
                      f"(rank {c.of(rk['global'], rk['global_n'])} worldwide and {c.of(rk['regional'], rk['regional_n'])} in Sub-Saharan Africa, "
                      f"1 = least poor), {compare}. The fall from {f(v_pre)}% in {b['last_pre']} to {f(v_post)}% in "

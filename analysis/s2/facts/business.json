@@ -470,8 +470,12 @@
     }
    }
   },
-  "pillar_best": "IC.BRE.P1.RF",
-  "pillar_worst": "IC.BRE.P2.PS",
+  "pillar_best": [
+   "IC.BRE.P1.RF"
+  ],
+  "pillar_worst": [
+   "IC.BRE.P2.PS"
+  ],
   "pillars_above_ssa_avg": [
    "IC.BRE.P1.RF",
    "IC.BRE.P2.PS",
@@ -483,8 +487,12 @@
    "IC.BRE.P3.OE": -3.1411
   },
   "pillar_most_below_all_avg": "IC.BRE.P2.PS",
-  "topic_best": "IC.BRE.LB.OS",
-  "topic_worst": "IC.BRE.BE.OS",
+  "topic_best": [
+   "IC.BRE.LB.OS"
+  ],
+  "topic_worst": [
+   "IC.BRE.BE.OS"
+  ],
   "topics_above_ssa_avg": [
    "IC.BRE.BL.OS",
    "IC.BRE.US.OS",
@@ -498,12 +506,14 @@
   ],
   "topics_top_quarter_ssa": [
    "IC.BRE.LB.OS",
-   "IC.BRE.IT.OS",
-   "IC.BRE.MC.OS",
    "IC.BRE.BI.OS"
   ],
-  "trade_pillar_best": "IC.BRE.IT.P2",
-  "trade_pillar_worst": "IC.BRE.IT.P1",
+  "trade_pillar_best": [
+   "IC.BRE.IT.P2"
+  ],
+  "trade_pillar_worst": [
+   "IC.BRE.IT.P1"
+  ],
   "trade_topic": "IC.BRE.IT.OS"
  },
  "doing_business": {
@@ -518,7 +528,9 @@
    "rerank_mismatches": 0,
    "ssa_avg_score": 51.8461,
    "ssa_avg_n": 48,
-   "ssa_best": "MUS",
+   "ssa_best": [
+    "MUS"
+   ],
    "by_iso": {
     "SEN": {
      "rank": 123,
@@ -561,7 +573,9 @@
    "rerank_mismatches": 0,
    "ssa_avg_score": 53.5522,
    "ssa_avg_n": 48,
-   "ssa_best": "SWZ",
+   "ssa_best": [
+    "SWZ"
+   ],
    "by_iso": {
     "SEN": {
      "rank": 142,

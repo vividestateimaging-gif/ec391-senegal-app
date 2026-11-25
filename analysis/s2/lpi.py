@@ -81,8 +81,9 @@ for y in SEN_EDS:
                     "rank_ub": None if pd.isna(RUB.loc[F].get(y, np.nan)) else int(RUB.loc[F, y]),
                     "score_lb": None if pd.isna(SLB.loc[F].get(y, np.nan)) else float(SLB.loc[F, y]),
                     "score_ub": None if pd.isna(SUB.loc[F].get(y, np.nan)) else float(SUB.loc[F, y])}
-peak_y = max(SEN_EDS, key=lambda y: (sen_by_ed[y]["score"], -y))
-low_y = min(SEN_EDS, key=lambda y: (sen_by_ed[y]["score"], y))
+# Peak and low editions are picks on a continuous score: c.only stops the build if one is ever tied.
+peak_y = c.only(c.ties_max(SEN_EDS, lambda y: sen_by_ed[y]["score"]), "Senegal's peak LPI edition")
+low_y = c.only(c.ties_min(SEN_EDS, lambda y: sen_by_ed[y]["score"]), "Senegal's lowest LPI edition")
 
 comp = {}
 for k in KEYS:
@@ -93,10 +94,13 @@ for k in KEYS:
                "regional": int(r.loc[F, "regional"]), "regional_n": int(r.loc[F, "regional_n"]),
                "peers": {p: ({"score": float(SC[k].loc[p, LY]), "global": int(r.loc[p, "global"]),
                               "regional": int(r.loc[p, "regional"])} if p in r.index else None) for p in PEERS}}
-worst2 = sorted(COMP, key=lambda k: (comp[k]["global"], -COMP.index(k)), reverse=True)[:2]
-best_c = min(COMP, key=lambda k: (comp[k]["global"], COMP.index(k)))
+# Weakest components: the two worst global ranks, plus any component tied with the second (weakest first,
+# list order on ties). Best component: every component tied for the best global rank.
+by_rank = sorted(COMP, key=lambda k: (-comp[k]["global"], COMP.index(k)))
+weakest = [k for k in by_rank if comp[k]["global"] >= comp[by_rank[1]]["global"]]
+best_cs = c.ties_min(COMP, lambda k: comp[k]["global"])
 below_avg = [k for k in COMP if comp[k]["sen"] < comp[k]["ssa_avg"]]
-bottom_q = sorted([k for k in COMP if c.standing(comp[k]["regional"], comp[k]["regional_n"]) == "in the bottom quarter"],
+bottom_q = sorted([k for k in COMP if c.standing(comp[k]["regional"], comp[k]["regional_n"]) == c.PLACES[-1]],
                   key=lambda k: (-comp[k]["regional"], COMP.index(k)))
 ssa_by_ed = {y: c.ssa_mean(SC["OVRL"][y]) for y in EDS}
 latest_cov = {"n": int(SC["OVRL"][LATEST].notna().sum()),
@@ -105,7 +109,7 @@ latest_cov = {"n": int(SC["OVRL"][LATEST].notna().sum()),
               "peers_out": [p for p in PEERS if pd.isna(SC["OVRL"].loc[p].get(LATEST, np.nan))]}
 facts.update({"latest_edition_sen": LY, "latest_edition": LATEST, "editions": EDS, "sen_editions": SEN_EDS,
               "sen_by_edition": sen_by_ed, "peak_year": peak_y, "low_year": low_y, "components": comp,
-              "weakest_two": worst2, "best_component": best_c, "components_below_ssa_avg": below_avg,
+              "weakest_components": weakest, "best_components": best_cs, "components_below_ssa_avg": below_avg,
               "components_bottom_quarter_ssa": bottom_q,
               "ssa_avg_by_edition": {y: v for y, (v, _) in ssa_by_ed.items()},
               "ssa_n_by_edition": {y: n for y, (_, n) in ssa_by_ed.items()},
@@ -154,8 +158,8 @@ c.write_chart({
              f"our calculation.{rank_range} Use the country menu to add other WAEMU or ECOWAS members."),
     "takeaway": (f"In {LY} Senegal's LPI score was {f(o['sen'], 2)} out of 5, {side} the Sub-Saharan average of {f(o['ssa_avg'], 2)}, "
                  f"ranking {o['global']} of {o['global_n']} worldwide and {o['regional']} of {o['regional_n']} in Sub-Saharan Africa. "
-                 f"Its weakest components were {SHORT[worst2[0]].lower()} ({comp[worst2[0]]['global']} of {o['global_n']}) and "
-                 f"{SHORT[worst2[1]].lower()} ({comp[worst2[1]]['global']} of {o['global_n']})."),
+                 "Its weakest components were "
+                 + c.and_list([f"{SHORT[k].lower()} ({comp[k]['global']} of {o['global_n']})" for k in weakest]) + "."),
     "rubric_rows": ["2.6", "2.7", "G2"],
     "script": SCRIPT,
     "peer_switcher": True,
@@ -191,8 +195,9 @@ c.write_chart({
                  + (f" and in the bottom quarter of the region on {len(bottom_q)}: "
                     + names_list([f"{SHORT[k].lower()} ({comp[k]['regional']} of {comp[k]['regional_n']})" for k in bottom_q])
                     if bottom_q else "")
-                 + f". Its best component was {SHORT[best_c].lower()} ({comp[best_c]['regional']} of {comp[best_c]['regional_n']} "
-                   f"in the region, {comp[best_c]['global']} of {comp[best_c]['global_n']} worldwide)."),
+                 + f". Its best {'component was' if len(best_cs) == 1 else 'components were'} "
+                 + c.and_list([f"{SHORT[k].lower()} ({comp[k]['regional']} of {comp[k]['regional_n']} in the region, "
+                               f"{comp[k]['global']} of {comp[k]['global_n']} worldwide)" for k in best_cs]) + "."),
     "rubric_rows": ["2.6", "2.7", "G2"],
     "script": SCRIPT,
     "rank": {"global": o["global"], "global_n": o["global_n"], "regional": o["regional"], "regional_n": o["regional_n"],
@@ -244,6 +249,6 @@ for k in KEYS:
     s = comp[k]
     print(f"  {SHORT[k]:25s} SEN {s['sen']:.2f} SSA {s['ssa_avg']:.2f} global {s['global']}/{s['global_n']} "
           f"SSA {s['regional']}/{s['regional_n']} peers {[(p, v['regional'] if v else None) for p, v in s['peers'].items()]}")
-print("weakest", worst2, "best", best_c, "below SSA avg", below_avg)
+print("weakest", weakest, "best", best_cs, "below SSA avg", below_avg)
 print("mismatches", {f"{k}-{y}": v for (k, y), v in mismatch.items() if v})
 print("latest coverage", latest_cov, "one decimal", latest_one_decimal)

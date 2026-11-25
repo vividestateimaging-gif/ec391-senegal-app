@@ -96,6 +96,26 @@ REVISION_MONTH = c.timeline_month("debt_revision_2023")
 if float(DEBT_AFTER_REVISION) != float(ex["debt_revision"]["end_2023"]):
     raise ValueError(f"debt revision: the timeline quote says {DEBT_AFTER_REVISION}%, external facts say {ex['debt_revision']['end_2023']}%")
 
+def rubric_title(row_id: str) -> str:
+    """The title of one row of RUBRIC-CHECKLIST.md ('| X2 | Dutch disease with the CFA peg twist | ...')."""
+    text = (c.ROOT / "RUBRIC-CHECKLIST.md").read_text(encoding="utf-8")
+    m = re.search(r"^\| " + re.escape(row_id) + r" \| ([^|]+?) \|", text, flags=re.M)
+    if not m:
+        raise ValueError(f"RUBRIC-CHECKLIST.md has no row {row_id}")
+    return m.group(1).strip()
+
+
+# The Dutch disease row is answered under the rubric row's own title, so readers never see the checklist id.
+DUTCH_DISEASE_HEADING = rubric_title("X2")
+NOT_STATED = c.NOT_STATED
+OWNERS_MONTH = c.timeline_month("owners_2019_sangomar")
+
+# ANSD's two posted versions of December total exports. Gate 2 settled the choice (the most recent posting, which the
+# charts already use), so the text names that posting month, read from monthly.json.
+if mo["two_version_months_exports_value"] != [f"{L}-12"]:
+    raise ValueError(f"the limits text says December {L}, but the two-version months are {mo['two_version_months_exports_value']}")
+POSTED_MONTH = c.month_label(mo["two_version_main_posted_month"][f"{L}-12"])
+
 n_annual = c.months_between(fo["month"], f"{L}-12")
 n_monthly = c.months_between(fo["month"], mo["periods"][1])
 ct, ba = oil["comtrade"], oil["baci"]
@@ -108,7 +128,7 @@ head = f"""# Section 9 takeaways: Senegal's oil arrived into a peg and a debt cr
 
 Written by `analysis/s9/write_text.py` from `analysis/s9/facts/*.json` and `charts/s9-*.json`. Every number is computed from `data/clean/` by the scripts in `analysis/s9/` (one command: `.venv/bin/python analysis/s9/run_all.py`). Chart takeaways are quoted as they are. Site text rules: short sentences, no em dashes, no semicolons.
 
-**Framing (DECISIONS.md G1.1, Option A).** BCEAO dates Sangomar's first oil to {c.date_label(fo['date'])} and the first GTA gas well to {c.date_label(fg['date'])} (`data/clean/policy_case_facts.csv`, quotes "{fo['quote']}" and "{fg['quote']}"). The annual data therefore hold {n_annual} months of production (to the end of {L}) and ANSD's monthly bulletins {n_monthly} months (to {c.month_label(mo['periods'][1])}). Dutch disease develops over years, so this section cannot diagnose it. It reports early evidence and names the risks to watch, and it says so on the page.
+**Framing (our chosen case study: oil and gas under the CFA peg).** BCEAO dates Sangomar's first oil to {c.date_label(fo['date'])} and the first GTA gas well to {c.date_label(fg['date'])} (`data/clean/policy_case_facts.csv`, quotes "{fo['quote']}" and "{fg['quote']}"). The annual data therefore hold {n_annual} months of production (to the end of {L}) and ANSD's monthly bulletins {n_monthly} months (to {c.month_label(mo['periods'][1])}). Dutch disease develops over years, so this section cannot diagnose it. It reports early evidence and names the risks to watch, and it says so on the page.
 """
 
 row91 = f"""## 9.1 One policy, shock or episode distinctive to Senegal
@@ -135,16 +155,16 @@ row92 = f"""## 9.2 Argued with our own data, limits stated
 1. Time. {n_annual} months of production in the annual data and {n_monthly} months in the monthly data. Dutch disease is a multi-year process. Nothing here confirms or rules it out.
 2. Attribution. The non-oil slowdown of {OIL}-{L} ({f(gr['nonoil'][OIL])}% and {f(gr['nonoil'][L])}% against {f(gr['nonoil_pre_avg'])}% a year in {gr['pre_window'][0]}-{gr['pre_window'][1]}) overlaps with the hidden-debt crisis, arrears and fiscal consolidation. We cannot separate the two.
 3. Sources disagree. For the {L} current account the IMF gives {c.signed(ex['ca'][L])}% of GDP and the World Bank {c.signed(ex['ca_wb'][L])}%. For {OIL} the IMF gives {c.signed(ex['ca'][OIL])}%, the World Bank {c.signed(ex['ca_wb'][OIL])}% and BCEAO {c.signed(ex['ca_bceao'][OIL])}%. Debt perimeters differ too (IMF WEO general government {f(ex['debt'][L])}% in {L}, World Bank {f(ex['debt_wb'][L])}%, IMF press release central government {ex['debt_revision']['end_2024']}% at end-{OIL}). Each chart uses one source and footnotes the others.
-4. GDP basis. Every ratio in this section is the IMF's, the World Bank's or BCEAO's own, on its own GDP, because no approved file gives these aggregates in a currency to put over WDI GDP (G1.3 footnote, listed for Gate 2). FDI relative to GDP on the WDI basis is in chart s6-inflows-gdp, where 2025 is preliminary.
+4. GDP basis. Every ratio in this section is the IMF's, the World Bank's or BCEAO's own, on its own GDP. Every other ratio on this site uses World Bank WDI GDP. No approved file gives a {L} debt or current account amount to put over WDI GDP: the IMF's series and the World Bank's outlook come only as shares of GDP, WDI's own current account series stops in {ex['wdi_ca_last_year']}, and BCEAO's amounts in CFA francs stop in {ex['bceao_amount_last_year']}. We reviewed this exception and kept it, and both charts footnote it. FDI relative to GDP on the WDI basis is in chart s6-inflows-gdp, where 2025 is preliminary.
 5. 2025 trade data are Senegal's own customs report to UN Comtrade, not yet reconciled with partners in BACI (2027). For {OIL}, the year both cover, BACI gives {f(ba[OIL]['total_bn'], 2)} billion of exports and Senegal's report {f(ct[OIL]['total_bn'], 2)} billion.
-6. ANSD's crude line is not printed before {c.month_label(mo['crude_first_printed_month'])}, small crude values appear before first oil ({f(mo['crude_pre_first_oil_bn']['2023_from_first_print'])} billion FCFA in {c.short_month(mo['crude_first_printed_month'])} to Dec 2023 and {f(mo['crude_pre_first_oil_bn']['2024_jan_may'])} billion in Jan to May {OIL}) that ANSD does not explain, and the first large crude month is {c.month_label(mo['first_large_crude_month'])}, three months after BCEAO's first-oil date. December {L} total exports exist in two posted versions (the oil lines agree in both, pending Cayden at Gate 2). ANSD gives tonnes only, and no approved source gives a barrels-per-tonne factor.
+6. ANSD's crude line is not printed before {c.month_label(mo['crude_first_printed_month'])}, small crude values appear before first oil ({f(mo['crude_pre_first_oil_bn']['2023_from_first_print'])} billion FCFA in {c.short_month(mo['crude_first_printed_month'])} to Dec 2023 and {f(mo['crude_pre_first_oil_bn']['2024_jan_may'])} billion in Jan to May {OIL}) that ANSD does not explain, and the first large crude month is {c.month_label(mo['first_large_crude_month'])}, three months after BCEAO's first-oil date. December {L} total exports exist in two posted versions. We use the one ANSD posted in {POSTED_MONTH}, the most recent, and the oil lines agree in both. ANSD gives tonnes only, and no approved source gives a barrels-per-tonne factor.
 7. Actual government oil and gas revenue for {OIL} and {L} is not in a published approved source. WDI resource rents stop in 2021. We use revenue excluding grants and the IMF's 2019 projection ({ex['revenue_projection_2019']}% of GDP a year) instead.
 8. The IMF publishes no Senegal projections past {L}. The World Bank's April 2026 outlook (to 2028) is used for forecasts and drawn dotted.
 9. Our bilateral real exchange rate uses euro area prices only. The IMF effective rates weight all partners, but their weights are not in the file. No global REER rank is possible (the IMF series covers Africa only and WDI has no REER for Senegal).
 10. The World Bank says production is already at capacity and eases from its 2025 peak, yet ANSD tonnes for January to September 2026 are {c.signed(mo['jan_sep_change_pct']['crude_mt'])}% on the same months of {L}. We report both and do not pick a side.
 """
 
-rowx2 = f"""## X2 Dutch disease with the CFA peg twist
+rowx2 = f"""## {DUTCH_DISEASE_HEADING}
 
 **The peg shuts the nominal channel, so Dutch disease would have to show up in domestic prices (a real appreciation against the euro area) and in resources moving into oil and non-traded sectors. We tested both. Neither shows yet. The real appreciation that did happen came through the euro and partner currencies, and the live risk is fiscal, not industrial.**
 
@@ -157,7 +177,7 @@ The twist in one line: the CFA franc has been {PEG_RATE} per euro since {PEG_DAT
 - Growth. {tk('s9-growth-split')}
 - Verdict for the page. No Dutch disease is visible after {n_annual} months. The classic nominal channel is shut by the peg, the price channel has not opened, the real appreciation was imported, and the sector and export mix show no movement out of other tradables. The risk that has already materialized is fiscal. {tk('s9-debt')} What to watch next. {tk('s9-what-to-watch')}
 
-In class terms (T1.9, `config/class_links.json`): an oil exporter's current account moves with the oil price (Sep 8), a bigger endowment tilts production toward the good that uses it (Oct 1), Norway borrowed during its boom and ran deficits while it built (Oct 8), and Ireland's GDP exceeds its GNI because foreign firms own the profits (Sep 8). Dutch disease and the CFA peg were not covered in a lecture, so the page must not say they were. The From-class box should use the four lecture concepts above and the plain-English explanation in `research/case-study-options.md` section 3.4.
+In class terms (`config/class_links.json`): an oil exporter's current account moves with the oil price (Sep 8), a bigger endowment tilts production toward the good that uses it (Oct 1), Norway borrowed during its boom and ran deficits while it built (Oct 8), and Ireland's GDP exceeds its GNI because foreign firms own the profits (Sep 8). Dutch disease and the CFA peg were not covered in a lecture, so the page must not say they were. The From-class box should use the four lecture concepts above and the plain-English explanation in `research/case-study-options.md` section 3.4.
 """
 
 ranks = f"""## Ranks used in this section (always of N, 1 = best, direction stated)
@@ -179,20 +199,20 @@ ranks = f"""## Ranks used in this section (always of N, 1 = best, direction stat
 N counts World Bank economies (regions.csv, aggregates excluded) with a value in the IMF file. IMF codes that are not World Bank economies (for example Kosovo and West Bank and Gaza under IMF codes) drop out, which is why N is below the file's economy count. No rank is given for export shares, monthly trade values or sector shares, because a rank on those would compare a brand-new producer with long-standing ones and mean nothing for the question asked here.
 """
 
-disagree = f"""## Source choices and disagreements (for Gate 2)
+disagree = f"""## Source choices and disagreements
 
-- Current account: IMF WEO is the main line (s9-current-account). World Bank MPO April 2026 and BCEAO are drawn dotted and footnoted. WDI's series for Senegal stops in 2023 (chart s3-current-account), so it is not used here.
+- Current account: IMF WEO is the main line (s9-current-account). World Bank MPO April 2026 and BCEAO are drawn dotted and footnoted. WDI's series for Senegal stops in {ex['wdi_ca_last_year']} (chart s3-current-account), so it is not used here.
 - Debt: IMF WEO general government gross debt is the main line (s9-debt). World Bank MPO (central government perimeter) is dotted. The revised central government figures in the IMF's {REVISION_MONTH} press release ({ex['debt_revision']['end_2023']}% end-2023, {ex['debt_revision']['end_2024']}% end-{OIL}), which the authorities adopted after a reconciliation by an outside audit firm, are quoted in the note. The Court of Auditors' report of {AUDIT_REPORT_MONTH} is an earlier, separate step (s9-timeline), so no text in this section credits the revised figures to "the audit".
 - Growth: IMF WEO and Africa REO for actuals, World Bank MPO for 2026-2028 forecasts (dotted, `preliminary_x`).
 - FDI: not rebuilt here. The page cites s6-inflows-gdp (WDI basis, 2025 preliminary) and s6-inflows-by-instrument. The IMF net FDI ratios ({f(ex['net_fdi'][PRE])}% of GDP in {PRE}, {f(ex['net_fdi'][L])}% in {L}) appear only in the current account note.
 - Trade: BACI to {OIL}, Senegal's own Comtrade report for {L} (labeled), ANSD for months (CFA francs, never mixed with US dollar series).
-- All IMF, World Bank and BCEAO ratios are on their own GDP basis (G1.3). Listed for Gate 2 as a footnote item.
-- ANSD December {L} total exports have two posted versions (D-ANSD). The oil lines agree in both. Pending Cayden at Gate 2.
+- All IMF, World Bank and BCEAO ratios are on their own GDP basis, an exception to the World Bank WDI GDP used for every other ratio on the site. We reviewed the exception and kept it, and the debt and current account charts footnote it (limit 4 gives the reason).
+- ANSD December {L} total exports have two posted versions, found when the monthly bulletins were pulled. We use the one posted in {POSTED_MONTH}, the most recent. The oil lines agree in both.
 """
 
 charts_list = "## Charts in this section (" + str(len(CHART_IDS)) + ")\n\n" + "\n".join(f"- `{cid}`: {title(cid)}" for cid in CHART_IDS) + "\n"
 
-fields = """## Fields added to the chart files for the app (T4.1 to wire, the app ignores them today)
+fields = """## Fields added to the chart files for the app
 
 - `events`: list of `{id, x, date, label, description, priority, sources}` on s9-monthly-ramp, s9-monthly-tonnes, s9-rer-under-peg, s9-inflation-gap, s9-growth-split, s9-sector-shares, s9-debt, s9-fiscal-balance, s9-current-account (first oil, first GTA well, first LNG month). The same information is in each note, so nothing is lost if the app does not draw them.
 - `preliminary_x`: years to draw lighter (World Bank estimates and forecasts) on s9-growth-split, s9-debt, s9-fiscal-balance, s9-current-account.
@@ -203,8 +223,8 @@ fields = """## Fields added to the chart files for the app (T4.1 to wire, the ap
 
 handoffs = f"""## Hand-offs
 
-- T3.3 (`content/s9.md`): place every chart with `[[chart:<id>]]` on its own line, in the order of the chart list above. Use the framing sentence and the limits list as written. Do not state the first LNG cargo date, operator names, barrels per day or the price Senegal receives (not in any approved source).
-- Gate 2 (Cayden): G1.3 footnote list above, the ANSD December {L} two-version choice, and whether to keep the World Bank "at capacity" quote next to ANSD's {c.signed(mo['jan_sep_change_pct']['crude_mt'])}% tonnes.
+- Page text (`content/s9.md`): place every chart with `[[chart:<id>]]` on its own line, in the order of the chart list above. Use the framing sentence and the limits list as written. The owners and partners come from s9-timeline (the IMF's table of {OWNERS_MONTH} and BCEAO's {OIL} report). Do not state {c.names_list(NOT_STATED)} (in no approved source).
+- Settled at our second review: the GDP basis exception above, the {POSTED_MONTH} posting of ANSD's December {L} totals, and keeping the World Bank "at capacity" quote next to ANSD's {c.signed(mo['jan_sep_change_pct']['crude_mt'])}% tonnes.
 - data-puller: ANSD quarterly GDP (https://www.ansd.sn/node/13548 and https://www.ansd.sn/node/13518) would add quarterly non-oil GDP. Not needed for this version.
 """
 

@@ -61,7 +61,7 @@ add("LPI", f"Logistics Performance Index (not in the {lp['latest_edition']} edit
 for code in ["IC.BRE.P1.RF", "IC.BRE.P2.PS", "IC.BRE.P3.OE", br["trade_topic"]]:
     s = br["stats"][code]
     kind = "topic" if code == br["trade_topic"] else "pillar"
-    means = MEANS[code] + (PS_EXTRA if code == br["pillar_worst"] == "IC.BRE.P2.PS" else "")
+    means = MEANS[code] + (PS_EXTRA if code == "IC.BRE.P2.PS" and br["pillar_worst"] == [code] else "")
     add(code, f"B-READY {s['label']} ({kind})", str(br["year"]), f"{f(s['sen'])} of 100",
         s["global"], s["global_n"], s["regional"], s["regional_n"], means)
 e, t = db["ease"], db["trading_across_borders"]
@@ -72,18 +72,37 @@ add("TAB", f"Doing Business {db['edition']}, trading across borders (discontinue
     f"{f(t['by_iso'][c.FOCUS]['score'])} of 100", t["by_iso"][c.FOCUS]["rank"], t["n"],
     t["by_iso"][c.FOCUS]["ssa_rank"], t["n_ssa"], MEANS["TAB"])
 
+# Counting rule (DECISIONS.md, Gate 2, D10): a rank is in the top quarter when rank / N is 0.25 or less.
+# c.standing() applies it, and the takeaway and note state it, so the page can cite the count and the rule.
+TOP, HALF = c.PLACES[0], c.PLACES[:2]
 current = [i for i in items if i["key"] not in ("DB", "TAB")]       # discontinued measures left out of the counts
-top_q = [i for i in current if i["regional_standing"] == "in the top quarter"]
-order = ["in the top quarter", "in the upper half", "in the lower half", "in the bottom quarter"]
-worst = max(current, key=lambda i: (order.index(i["regional_standing"]), i["regional"] / i["regional_n"]))
+top_q = [i for i in current if i["regional_standing"] == TOP]
+# Weakest regional place: the lowest quarter, then the largest rank / N. Every tied measure is kept.
+worst = c.ties_max(current, key=lambda i: (c.PLACES.index(i["regional_standing"]), c.share(i["regional"], i["regional_n"])))
 gov_items = [i for i in current if i["key"] in DIMS + ["CPI"]]
-gov_top = [i for i in gov_items if i["regional_standing"] == "in the top quarter"]
-glob_half = [i for i in gov_items if i["global"] <= (i["global_n"] + 1) / 2]
+gov_top = [i for i in gov_items if i["regional_standing"] == TOP]
+glob_half = [i for i in gov_items if i["global_standing"] in HALF]   # rank / N of 0.5 or less worldwide
 summary = {"items": items, "n_current": len(current), "n_top_quarter_region": len(top_q),
-           "top_quarter_keys": [i["key"] for i in top_q], "worst_key": worst["key"],
+           "top_quarter_keys": [i["key"] for i in top_q], "top_quarter_cut": c.QUARTER_CUTS[0],
+           "worst_keys": [i["key"] for i in worst],
            "governance_n": len(gov_items), "governance_top_quarter_region": len(gov_top),
            "governance_global_top_half": len(glob_half)}
 c.write_facts("summary", summary)
+
+
+def weakest_txt(ws: list[dict]) -> str:
+    """'Logistics Performance Index (28 of 39, 2018)', or every tied measure."""
+    return c.and_list([f"{i['name'].split(' (')[0]} ({i['regional']} of {i['regional_n']}, {i['year']})" for i in ws])
+
+
+count_txt = (f"Senegal is in the top quarter of Sub-Saharan Africa (rank / N of {c.QUARTER_CUTS[0]} or less) on {len(top_q)} of "
+             f"{len(current)} current index measures, including {len(gov_top)} of {len(gov_items)} governance measures")
+if [i["key"] for i in worst] == ["LPI"]:
+    takeaway = (f"{count_txt}, but {worst[0]['regional_standing']} on the {weakest_txt(worst)}. "
+                f"For trade and investment, institutions are a regional strength and moving goods is the weak link.")
+else:
+    takeaway = (f"{count_txt}, and its weakest regional {'place is' if len(worst) == 1 else 'places are'} "
+                f"{weakest_txt(worst)}.")
 
 srcs = [c.wgi_source(), c.cpi_source(), c.lpi_score_source("LP.LPI.OVRL.XQ", "Overall LPI score")]
 srcs += [c.bready_source(code, br["stats"][code]["label"]) for code in ["IC.BRE.P1.RF", "IC.BRE.P2.PS", "IC.BRE.P3.OE",
@@ -103,23 +122,16 @@ c.write_chart({
     "sources": srcs,
     "note": ("Ranks: 1 = best, ties share the better rank, N = economies the index covers that year. Sub-Saharan Africa = World Bank "
              "Sub-Saharan economies the index covers. WGI and CPI cover all of them, the LPI and B-READY only some, so their N "
-             "is smaller. Place in the region splits each regional ranking into quarters. All ranks are our calculation from the "
+             f"is smaller. {c.quarter_rule()} All ranks are our calculation from the "
              "scores, except Doing Business, which uses the official global rank. B-READY has no overall rank, so its three pillars "
              "and its International Trade topic are shown. Doing Business is old context and is left out of the counts in the takeaway. "
              "Detail: s2-wgi-ranks, s2-cpi-ranks, s2-lpi-ranks, s2-bready-topics, s2-doing-business."),
-    "takeaway": (f"Senegal is in the top quarter of Sub-Saharan Africa on {len(top_q)} of {len(current)} current index measures, "
-                 f"including {len(gov_top)} of {len(gov_items)} governance measures, but {worst['regional_standing']} on the "
-                 f"{worst['name'].split(' (')[0]} ({worst['regional']} of {worst['regional_n']}, {worst['year']}). "
-                 f"For trade and investment, institutions are a regional strength and moving goods is the weak link."
-                 if worst["key"] == "LPI" else
-                 f"Senegal is in the top quarter of Sub-Saharan Africa on {len(top_q)} of {len(current)} current index measures, "
-                 f"including {len(gov_top)} of {len(gov_items)} governance measures, and its weakest regional place is "
-                 f"{worst['name'].split(' (')[0]} ({worst['regional']} of {worst['regional_n']}, {worst['year']})."),
+    "takeaway": takeaway,
     "rubric_rows": ["2.7", "G2", "2.3", "2.4", "2.5", "2.6"],
     "script": SCRIPT,
 })
 for i in items:
     print(f"{i['name'][:70]:70s} {i['year']} {i['value']:12s} {i['global']}/{i['global_n']} {i['regional']}/{i['regional_n']} "
           f"{i['regional_standing']} | global {i['global_standing']}")
-print("top quarter", len(top_q), "of", len(current), "worst", worst["key"], "gov top quarter", len(gov_top), "of", len(gov_items),
-      "gov global top half", len(glob_half))
+print("top quarter (rank / N <=", c.QUARTER_CUTS[0] + ")", len(top_q), "of", len(current), [i["key"] for i in top_q],
+      "worst", [i["key"] for i in worst], "gov top quarter", len(gov_top), "of", len(gov_items), "gov global top half", len(glob_half))

@@ -11,7 +11,10 @@ Errors (exit code 1):
 Warnings (read each one, they are not always wrong):
   - a chart of the page's own section that the text never places (the app adds it after the text)
   - a number that appears in no chart file and no takeaways.md (it may be typed)
-  - an internal id such as G1.6 or T1.3 (readers can't decode them)
+  - an internal id (readers can't decode them): decision ids (G1.6), task ids (T1.3, T4.1a), D-ANSD, Gate 2's
+    decision numbers (D11), fix-task ids (F-20261118-4), the checklist's extra rows (X1, X2), "Wave N" or "Gate N".
+    Case-sensitive. Headings are checked like body lines, and a hit in a heading says so, because the page's
+    "On this page" list repeats every heading
   - a paragraph of 80+ characters that cites nothing (no chart id, link or named source)
 
 The number check is a plain text search over charts/*.json and analysis/*/takeaways.md,
@@ -36,7 +39,8 @@ PAGE_SECTIONS = {
 
 EMBED_LINE = re.compile(r"^[ \t]*\[\[chart:([A-Za-z0-9._-]+)\]\][ \t]*$")
 CHART_ID = re.compile(r"\b(?:s[1-79]|gravity|home)-[a-z0-9-]+\b")
-INTERNAL_ID = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+|D-ANSD)\b")
+INTERNAL_ID = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+[a-z]?|D-ANSD|D\d{1,2}|F-\d{8}-\d+|X\d+|Wave \d+|Gate \d+)\b")
+HEADING = re.compile(r"^\s{0,3}#{1,6}\s")
 NUMBER = re.compile(r"(?<![\w.])\d[\d,]*(?:\.\d+)?")
 URL = re.compile(r"https?://\S+")
 LINK_TARGET = re.compile(r"\]\([^)]*\)")
@@ -99,7 +103,11 @@ def check_page(name, charts, corpus):
         if "–" in text:
             warnings.append("line %d: en dash (use 'to' or a hyphen)" % i)
         for hit in sorted(set(INTERNAL_ID.findall(text))):
-            warnings.append("line %d: internal id %s (say it in plain words)" % (i, hit))
+            if HEADING.match(line):
+                warnings.append("line %d: internal id %s in a heading, also shown in the page's contents list "
+                                "(say it in plain words)" % (i, hit))
+            else:
+                warnings.append("line %d: internal id %s (say it in plain words)" % (i, hit))
         for token in NUMBER.findall(CHART_ID.sub("", text)):
             if not number_found(token, corpus):
                 warnings.append("line %d: %s is in no chart file or takeaways.md" % (i, token))

@@ -118,8 +118,13 @@
    "GE",
    "CC"
   ],
-  "best": "GE",
-  "worst": "PV",
+  "best": [
+   "GE",
+   "CC"
+  ],
+  "worst": [
+   "PV"
+  ],
   "peer_regional_rank": {
    "CIV": {
     "VA": 18,
@@ -270,8 +275,14 @@
    "2024": 48,
    "2025": 48
   },
-  "best_year": 2005,
-  "worst_year": 2010
+  "best_years": [
+   2005
+  ],
+  "worst_years": [
+   2006,
+   2009,
+   2010
+  ]
  },
  "cpi": {
   "years": [
@@ -456,6 +467,8 @@
     "regional": 27
    }
   },
-  "best_regional_year": 2025
+  "best_regional_years": [
+   2025
+  ]
  }
 }

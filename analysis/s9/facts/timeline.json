@@ -1,5 +1,5 @@
 {
- "n_rows": 16,
+ "n_rows": 19,
  "rows": [
   [
    "1994-01-12",
@@ -44,6 +44,20 @@
    "production is expected to start in 2022"
   ],
   [
+   "2019-01",
+   "January 2019",
+   "IMF lists Cairn Energy as Sangomar's operator with 40%, next to Woodside (35%), FAR (15%) and Petrosen (10%)",
+   "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 1",
+   "Sangomar Block Cairn Energy PLC (40%) ● Woodside (35%)● FAR (15%)● Petrosen (10%)"
+  ],
+  [
+   "2019-01",
+   "January 2019",
+   "IMF lists Kosmos as operator of the block that holds GTA with 30%, next to BP (60%) and Petrosen (10%)",
+   "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 1",
+   "Saint Louis off-shore profond Block (Greater Tortue deposit) Kosmos (30%) ● BP (60%)● Petrosen (10%)"
+  ],
+  [
    "2022",
    "2022",
    "Hydrocarbon revenue law: a fiscal rule excluding resource revenue, a stabilization fund and an intergenerational fund",
@@ -63,6 +77,13 @@
    "IMF expects oil production to be delayed (to the second half of 2024)",
    "IMF Country Report 23/435 (Dec 2023)",
    "Oil production is expected to be delayed in the Sangomar field"
+  ],
+  [
+   "2024",
+   "2024",
+   "BCEAO names Woodside, MODEC and Subsea7 as the partners at Sangomar, with more than 775 billion FCFA of local spending",
+   "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Box 3 (printed p.8)",
+   "A Sangomar, les partenaires Woodside, MODEC et Subsea7 totalisent plus de 775 milliards de francs CFA"
   ],
   [
    "2024-06-11",

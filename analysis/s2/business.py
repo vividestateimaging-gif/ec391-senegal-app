@@ -88,23 +88,23 @@ N_SSA = S[PILLARS[0]]["regional_n"]
 N_SSA_ALL = len(SSA)
 
 
-def order_key(code: str, worst: bool = False):
-    """Rank share in the region, then list order, so ties resolve the same way on every run."""
-    share = S[code]["regional"] / S[code]["regional_n"]
-    return (share, ALL.index(code)) if not worst else (share, -ALL.index(code))
+def ssa_share(code: str):
+    """Regional rank / N, the key for every best and worst pick below."""
+    return c.share(S[code]["regional"], S[code]["regional_n"])
 
 
-p_best = min(PILLARS, key=order_key)
-p_worst = max(PILLARS, key=lambda k: order_key(k, worst=True))
+# Each best or worst pick keeps every tied measure (lists, in list order), so the text names ties.
+p_best = c.ties_min(PILLARS, ssa_share)
+p_worst = c.ties_max(PILLARS, ssa_share)
 p_above = [p for p in PILLARS if S[p]["sen"] > S[p]["ssa_avg"]]
 p_gap = {p: S[p]["sen"] - S[p]["all_avg"] for p in PILLARS}     # gap to the average of all economies covered
-p_most_below = min(PILLARS, key=lambda p: (p_gap[p], PILLARS.index(p)))
-t_best = min(TOPICS, key=order_key)
-t_worst = max(TOPICS, key=lambda k: order_key(k, worst=True))
+p_most_below = c.only(c.ties_min(PILLARS, lambda p: p_gap[p]), "the B-READY pillar furthest below the all-economy average")
+t_best = c.ties_min(TOPICS, ssa_share)
+t_worst = c.ties_max(TOPICS, ssa_share)
 t_above = [t for t in TOPICS if S[t]["sen"] > S[t]["ssa_avg"]]
-t_top_quarter = [t for t in TOPICS if c.standing(S[t]["regional"], S[t]["regional_n"]) == "in the top quarter"]
-tr_best = min(TRADE, key=order_key)
-tr_worst = max(TRADE, key=lambda k: order_key(k, worst=True))
+t_top_quarter = [t for t in TOPICS if c.standing(S[t]["regional"], S[t]["regional_n"]) == c.PLACES[0]]   # rank / N <= 0.25
+tr_best = c.ties_min(TRADE, ssa_share)
+tr_worst = c.ties_max(TRADE, ssa_share)
 facts["bready"] = {
     "year": BY, "n": N_ALL, "n_ssa": N_SSA, "n_ssa_region": N_SSA_ALL, "stats": S,
     "pillar_best": p_best, "pillar_worst": p_worst, "pillars_above_ssa_avg": p_above,
@@ -127,11 +127,25 @@ def names_list(items: list[str]) -> str:
     return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
 
 
+def ranked_on(codes: list[str]) -> str:
+    """'5 of 27 on Regulatory Framework', or for a tie '7 of 27 on A and B' (each with its own rank if they differ)."""
+    pairs = {(S[k]["regional"], S[k]["regional_n"]) for k in codes}
+    if len(pairs) == 1:
+        rr, nn = next(iter(pairs))
+        return f"{rr} of {nn} on {c.and_list([short(k) for k in codes])}"
+    return c.and_list([f"{S[k]['regional']} of {S[k]['regional_n']} on {short(k)}" for k in codes])
+
+
+def topics_ranked(codes: list[str]) -> str:
+    """'Labor (4 of 27)', or for a tie 'A and B (both 7 of 27)'."""
+    return c.tied_ranks([short(k) for k in codes], [(S[k]["regional"], S[k]["regional_n"]) for k in codes])
+
+
 above_clause = ("above the Sub-Saharan average on all three" if len(p_above) == len(PILLARS) else
                 "below the Sub-Saharan average on all three" if not p_above else
                 f"above the Sub-Saharan average on {names_list([short(p) for p in p_above])} only")
 gap_clause = (f", the pillar where it falls furthest below the average of all {N_ALL} economies"
-              if p_worst == p_most_below and p_gap[p_most_below] < 0 else "")
+              if p_worst == [p_most_below] and p_gap[p_most_below] < 0 else "")
 c.write_chart({
     "id": "s2-bready-pillars",
     "title": f"B-READY {BY}: the three pillars of the business environment",
@@ -149,8 +163,7 @@ c.write_chart({
              "our calculation. Use the country menu to add other WAEMU or ECOWAS members that B-READY covers."),
     "takeaway": (f"Senegal scores {f(S[PILLARS[0]]['sen'])} on {short(PILLARS[0])}, {f(S[PILLARS[1]]['sen'])} on {short(PILLARS[1])} "
                  f"and {f(S[PILLARS[2]]['sen'])} on {short(PILLARS[2])}, {above_clause}. In Sub-Saharan Africa it ranks "
-                 f"{S[p_best]['regional']} of {N_SSA} on {short(p_best)} but {S[p_worst]['regional']} of {N_SSA} on "
-                 f"{short(p_worst)}{gap_clause}."),
+                 f"{ranked_on(p_best)} but {ranked_on(p_worst)}{gap_clause}."),
     "rubric_rows": ["2.3", "2.7", "G2"],
     "script": SCRIPT,
     "peer_switcher": True,
@@ -178,8 +191,8 @@ c.write_chart({
              f"score or rank. The ten topics follow a firm from entry to insolvency. International Trade is the topic closest to this "
              f"course, so its three pillars are shown too. Averages are unweighted means, our calculation. B-READY is new, so there "
              f"is no trend yet."),
-    "takeaway": (f"Of the ten topics, Senegal ranks best in Sub-Saharan Africa on {short(t_best)} ({S[t_best]['regional']} of {N_SSA}) "
-                 f"and worst on {short(t_worst)} ({S[t_worst]['regional']} of {N_SSA}). On International Trade it ranks "
+    "takeaway": (f"Of the ten topics, Senegal ranks best in Sub-Saharan Africa on {topics_ranked(t_best)} "
+                 f"and worst on {topics_ranked(t_worst)}. On International Trade it ranks "
                  f"{S[TRADE_TOPIC]['global']} of {N_ALL} worldwide and {S[TRADE_TOPIC]['regional']} of {N_SSA} in the region."),
     "rubric_rows": ["2.3", "2.7", "G2"],
     "script": SCRIPT,
@@ -214,18 +227,18 @@ def official(rank_w: pd.DataFrame, score_w: pd.DataFrame, extra: tuple = ()) -> 
     mismatch = int((rerank.reindex(r.index) != r).sum())
     naive = s.rank(ascending=False, method="min")           # wrongly keeps scored-but-unranked economies
     rs = r[r.index.isin(SSA)].rank(method="min")
-    best = rs.sort_values(kind="mergesort").index[0]
+    best = sorted(rs[rs == rs.min()].index)         # every Sub-Saharan economy tied for the best official rank
     out = {"n": int(len(r)), "n_ssa": int(len(rs)), "unranked_scored": unranked, "rerank_mismatches": mismatch,
            "ssa_avg_score": float(s[s.index.isin(SSA)].mean()), "ssa_avg_n": int(s.index.isin(SSA).sum()),
            "ssa_best": best, "by_iso": {}}
-    for i in dict.fromkeys([F] + PEERS + [best] + list(extra)):
+    for i in dict.fromkeys([F] + PEERS + best + list(extra)):
         out["by_iso"][i] = {"rank": int(r[i]), "ssa_rank": int(rs[i]), "score": float(s[i]),
                             "naive_rank_with_unranked": int(naive[i])}
     return out
 
 
 ease = official(RANK, SCORE)
-tab = official(TAB_RANK, TAB_SCORE, extra=(ease["ssa_best"],))
+tab = official(TAB_RANK, TAB_SCORE, extra=tuple(ease["ssa_best"]))
 sen_scores = {int(y): float(v) for y, v in SCORE.loc[F].dropna().items()}
 facts["doing_business"] = {
     "data_year": DY, "edition": EDITION, "ease": ease, "trading_across_borders": tab,
@@ -234,9 +247,10 @@ facts["doing_business"] = {
 }
 
 rows = []
-for i in [F] + PEERS + [ease["ssa_best"]]:
+best_word = "best" if len(ease["ssa_best"]) == 1 else "tied best"
+for i in [F] + PEERS + ease["ssa_best"]:
     e, t = ease["by_iso"][i], tab["by_iso"][i]
-    label = NAMES[i] if i != ease["ssa_best"] else f"{NAMES[i]} (best in Sub-Saharan Africa)"
+    label = NAMES[i] if i not in ease["ssa_best"] else f"{NAMES[i]} ({best_word} in Sub-Saharan Africa)"
     rows.append([label, f(e["score"]), c.of(e["rank"], ease["n"]), c.of(e["ssa_rank"], ease["n_ssa"]),
                  f(t["score"]), c.of(t["rank"], tab["n"]), c.of(t["ssa_rank"], tab["n_ssa"])])
 rows.append([f"Sub-Saharan average ({ease['ssa_avg_n']} economies)", f(ease["ssa_avg_score"]), "not ranked", "not ranked",
@@ -285,6 +299,7 @@ for code in ALL:
           + " ".join(f"{p} {s['peers'][p]['score']:.1f} ({s['peers'][p]['regional']})" for p in PEERS))
 print("pillar best/worst", p_best, p_worst, "above", p_above)
 print("topic best/worst", t_best, t_worst, "above", len(t_above), "top quarter", t_top_quarter)
+print("trade pillar best/worst", tr_best, tr_worst, "DB Sub-Saharan best: ease", ease["ssa_best"], "trading", tab["ssa_best"])
 print("DB", EDITION, "ease", {k: v for k, v in ease.items() if k != "by_iso"}, ease["by_iso"])
 print("DB TAB", {k: v for k, v in tab.items() if k != "by_iso"}, tab["by_iso"])
 print("SEN DB score by data year", sen_scores)
