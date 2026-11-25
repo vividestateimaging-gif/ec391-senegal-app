@@ -576,6 +576,20 @@
   "comtrade_crude_usd_bn_prev": 0.763878308793,
   "comtrade_gas_usd_bn_latest": 0.208576747916,
   "comtrade_refined_usd_bn_latest": 1.4603984845009998,
-  "comtrade_crude_tonnes_latest": 5119887.914
+  "comtrade_crude_tonnes_latest": 5119887.914,
+  "comtrade_gas_usd_bn_prev": 0.010959574113,
+  "comtrade_gas_usd_mn_by_year": {
+   "2023": 6.946298060999999,
+   "2024": 10.959574113,
+   "2025": 208.57674791600002
+  },
+  "comtrade_gas_first_year_in_report": 2023,
+  "baci_gas_top_hs6_latest": "271113",
+  "baci_gas_top_hs6_share_latest": 99.97553193256998,
+  "ansd_lng_first_period": "2025-05",
+  "ansd_lng_first_month_label": "May 2025",
+  "ansd_lng_first_value_bn_fcfa": 9.004,
+  "ansd_lng_first_tonnes": 35721.0,
+  "ansd_lng_first_bulletin_file": "data/raw/ansd/bmsce_2026_05.pdf"
  }
 }

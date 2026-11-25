@@ -38,6 +38,7 @@ from common import (
     peer_codes,
     r1,
     rca_round,
+    rents_last_year,
     save_results,
     series,
     short_label,
@@ -653,7 +654,7 @@ def main() -> None:
             "note": (
                 f"Before {LATEST} Senegal's fuel exports were refined products from the Dakar refinery (HS 2710), made from imported crude, plus small amounts of crude. "
                 f"In {LATEST} crude oil (HS 2709) reached {crude[LATEST]['crude_2709_musd']:.0f} million US$ from {crude[LATEST_COMPLETE]['crude_2709_musd']:.0f} million in {LATEST_COMPLETE}. "
-                f"WDI resource rents stop in 2021, so this share is the trade-based resource indicator for later years. {NOTE_2024}"
+                f"WDI resource rents stop in {rents_last_year()}, so this share is the trade-based resource indicator for later years. {NOTE_2024}"
             ),
             "takeaway": (
                 f"Fuels went from {fuel_sen.loc[LATEST_COMPLETE, 'share'] * 100:.0f}% of Senegal's exports in {LATEST_COMPLETE} to {fuel_sen.loc[LATEST, 'share'] * 100:.0f}% in {LATEST}, "

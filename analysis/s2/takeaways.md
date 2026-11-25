@@ -46,9 +46,12 @@ Rendered by `analysis/s2/write_text.py` from `analysis/s2/facts/*.json` and `cha
 - GDP level ranks use 2024, because many economies have no 2025 figure yet (10 economies lack 2025 GDP per person at PPP, 9 of them richer than Senegal).
 - Governance indices have no World Bank Sub-Saharan aggregate, so every regional average for WGI, CPI, LPI and B-READY is an unweighted mean of the Sub-Saharan economies covered, our calculation.
 
-## Class links (for the From class boxes)
+## Class links (for the From class boxes, from config/class_links.json)
 
-- 2.1: informal sector and GDP (Sep 8). Recorded GDP misses much informal activity.
-- 2.4 and 2.7: institutions preview (Sep 3). The full institutions lecture has not been taught yet. Rule of Law links to the Nunn regression in Problem Set 1.
-- 2.6: barriers beyond distance (Sep 3). Logistics quality is a trade cost that distance does not capture.
-- 2.1 and 2.7: Ricardian productivity and wages (Sep 22). Income per person tracks productivity.
+- Measuring institutions: governance indicators and Doing Business (2026-11-10): Class measured institutional quality with the World Bank's governance indicators and Doing Business. We rank Senegal on all six indicators and keep Doing Business, now discontinued, as old context.
+- Contract enforcement as a source of comparative advantage (Nunn) (2026-11-10): Nunn found countries whose courts enforce contracts well export relatively more of goods that need custom-made inputs. We report Senegal's Rule of Law rank, the indicator that covers contract enforcement. Reading: Nunn (2007), Relationship-specificity, incomplete contracts, and the pattern of trade, Quarterly Journal of Economics, through Section IV.B.
+- GDP measurement and the informal sector (2026-09-08): GDP can miss informal and subsistence production, which is large in many Sub-Saharan African economies. We read Senegal's GDP series with that gap in mind.
+- Ricardian model: productivity sets wages (2026-09-22): In the Ricardian model, trade does not equalize wages, and more productive countries stay richer. Our GDP per capita series shows where Senegal sits.
+- Barriers to trade beyond distance (2026-09-03): Trade barriers include borders, customs and regulation, not only distance. The Logistics Performance Index ranks how well Senegal's customs and logistics keep those costs down.
+- Institutions as a source of comparative advantage (first-class preview) (2026-09-03): Institutions such as contract enforcement and rule of law are a source of comparative advantage, previewed in the first class. Our governance ranks show where Senegal stands.
+- Problem Set 1 also uses Nunn (2007): it asks for RCA and a test of his argument with contract intensity and institutional quality, so Rule of Law links to it.

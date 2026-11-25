@@ -20,7 +20,7 @@ Senegal's openness is import-heavy. In 2025 imports were 38.6% of GDP and export
 
 ## 3.2 Trade balance: goods and services, charted separately
 
-Senegal has run a goods deficit in every one of the 21 years from 2003 to 2023 (s3-goods-balance). In 2023 goods exports were 5.5 billion dollars and goods imports 10.8 billion, a gap of 5.3 billion or 17.3% of GDP, the widest of the period (s3-goods-balance). Exports grew 4.4 times since 2003 while imports grew 5.3 times (s3-goods-balance).
+Senegal has run a goods deficit in every one of the 21 years from 2003 to 2023 (s3-goods-balance). In 2023 goods exports were 5.5 billion dollars and goods imports 10.8 billion, a gap of 5.3 billion or 17.3% of GDP (s3-goods-balance). In dollars that is the widest gap of the period, but as a share of GDP the deficit was wider in 2008, at 20.2% (s3-goods-balance, s3-goods-balance-peers). Exports grew 4.4 times since 2003 while imports grew 5.3 times (s3-goods-balance).
 
 Services are a much smaller flow. Exports were 1.5 billion and imports 4.1 billion in 2023, a deficit of 2.6 billion or 8.5% of GDP (s3-services-balance). The services balance has not shown a surplus in any year since 2003, and it averaged 2.2% of GDP in deficit (s3-services-balance-peers). Services are measured less well than goods, which are recorded at customs, so the small services numbers carry more uncertainty (class, Sep 8, config/class_links.json).
 
@@ -72,9 +72,9 @@ On the import side the top ten sources supplied 59.9% of imports in 2024: China 
 
 ## 3.5 Does Senegal depend on one or two partners?
 
-No, but concentration is rising. The top destination, Mali, took 19.2% of exports in 2024 and the top two 34.2% (s3-concentration-table). The Herfindahl index of export destinations was 0.087, the equivalent of about 11.5 equal-sized partners (s3-partner-hhi-exports). That ranks 62 of 212 economies worldwide and 8 of 48 in Sub-Saharan Africa, where 1 is the most diversified, against a median of 0.127 (s3-partner-hhi-exports). In 2013 the index was 0.056 and the rank 21 of 212, so the growth of exports to China (mineral fuels and oils) and Mali (mineral fuels and oils) has made exports more concentrated (s3-partner-hhi-exports, s3-partner-shares).
+No, but concentration is rising. The top destination, Mali, took 19.2% of exports in 2024 and the top two 34.2% (s3-concentration-table). The Herfindahl index of export destinations was 0.087, the equivalent of about 11.5 equal-sized partners (s3-partner-hhi-exports). That ranks 62 of 208 economies worldwide and 8 of 48 in Sub-Saharan Africa, where 1 is the most diversified, against a median of 0.126 (s3-partner-hhi-exports). In 2013 the index was 0.056 and the rank 21 of 208, so the growth of exports to China (mineral fuels and oils) and Mali (mineral fuels and oils) has made exports more concentrated (s3-partner-hhi-exports, s3-partner-shares).
 
-Imports are more spread out than exports. The import HHI was 0.060, about 16.7 equal-sized suppliers, ranking 19 of 212 worldwide and 1 of 48 in Sub-Saharan Africa (s3-partner-hhi-imports). Among the peers, Cote d'Ivoire's export HHI was 0.076 with Switzerland at 21.2%, Ghana's export HHI was 0.113 with Switzerland at 26.7%, Mali's export HHI was 0.155 with Uganda at 28.6% (s3-concentration-table). Mali's 2024 BACI data is incomplete, so its 2024 figures are not reliable (s3-concentration-table).
+Imports are more spread out than exports. The import HHI was 0.060, about 16.7 equal-sized suppliers, ranking 19 of 208 worldwide and 1 of 48 in Sub-Saharan Africa (s3-partner-hhi-imports). Among the peers, Cote d'Ivoire's export HHI was 0.076 with Switzerland at 21.2%, Ghana's export HHI was 0.113 with Switzerland at 26.7%, Mali's export HHI was 0.155 with Uganda at 28.6% (s3-concentration-table). Mali's 2024 BACI data is incomplete, so its 2024 figures are not reliable (s3-concentration-table).
 
 [[chart:s3-partner-hhi-exports]]
 
@@ -90,7 +90,7 @@ The manufactures share of exports fell from 40.6% to 20.4% (s3-commodity-shift).
 
 Not toward services either. Services were 31.1% of total exports in 2003, peaked at 41.5% in 2007 and were 21.1% in 2023 (s3-services-share).
 
-Oil is the newest force. Fuels were 8.2% of goods exports in 2003 and 18.7% in 2023, when refined products were 96.9% of fuel exports (s3-fuel-export-share). In 2024 crude oil exports of 0.92 billion dollars appeared in BACI and fuels reached 31.0% of exports (s3-fuel-export-share). Senegal's own 2025 report, the only source for that year, puts crude at 2.63 billion dollars and all fuels at 43.2% of exports, with gas exports of 0.21 billion appearing for the first time (s3-fuel-exports-comtrade). On the same report, fuels and mining together were 66.1% of goods exports in 2025 (s3-structure-2025-comtrade). This is the backdrop for the case study in section 9.
+Oil is the newest force. Fuels were 8.2% of goods exports in 2003 and 18.7% in 2023, when refined products were 96.9% of fuel exports (s3-fuel-export-share). In 2024 crude oil exports of 0.92 billion dollars appeared in BACI and fuels reached 31.0% of exports (s3-fuel-export-share). Senegal's own 2025 report, the only source for that year, puts crude at 2.63 billion dollars and all fuels at 43.2% of exports, with refined products staying near 1.46 billion (s3-fuel-exports-comtrade). Petroleum gas exports (HS 2711) rose from 0.01 billion in 2024 to 0.21 billion in 2025 (s3-fuel-exports-comtrade). The heading itself is not new: Senegal's report already had 6.9 million dollars of it in 2023 and 11.0 million in 2024 (s3-fuel-exports-comtrade). What is new in 2025 is LNG: ANSD's monthly trade bulletin first records LNG exports in May 2025 (s3-fuel-exports-comtrade, s9-timeline). On the same report, fuels and mining together were 66.1% of goods exports in 2025 (s3-structure-2025-comtrade). This is the backdrop for the case study in section 9.
 
 [[chart:s3-composition-shift-table]]
 

@@ -9,6 +9,8 @@ Run: .venv/bin/python analysis/s3/structure.py
 """
 from __future__ import annotations
 
+import calendar
+
 import pandas as pd
 
 import common as c
@@ -254,6 +256,30 @@ def main() -> dict:
         "comtrade_crude_tonnes_latest": last(fc, "2709", "quantity_tonnes")[1],
     }
 
+    # ---- what is new in the Comtrade year is LNG, not the petroleum gas heading (verify-report item 3).
+    # Senegal's own report already had small HS 2711 exports in the earlier years, and in BACI the heading was
+    # one six-digit line. The first LNG month comes from ANSD's monthly trade bulletin (series exports_lng).
+    gas_ct = fc[fc["hs_code"] == "2711"].sort_values("year")
+    gas_baci = (ex[(ex["year"] == latest) & (ex["hs4"] == "2711")].groupby("hs6")["value_kusd"].sum()
+                .sort_values(ascending=False))
+    an = pd.read_csv(c.CLEAN / "ansd_bmsce_monthly.csv", dtype={"period": str})
+    lng = an[(an["series"] == "exports_lng") & (an["flow"] == "export")].sort_values("period")
+    lng_first_period = str(lng.loc[lng["value"] > 0, "period"].min())
+    lng_first = lng[lng["period"] == lng_first_period].set_index("measure")
+    lng_y, lng_m = (int(x) for x in lng_first_period.split("-"))
+    fuel_facts.update({
+        "comtrade_gas_usd_bn_prev": float(gas_ct.loc[gas_ct["year"] == latest, "value_usd"].iloc[0]) / BN,
+        "comtrade_gas_usd_mn_by_year": {str(int(r["year"])): float(r["value_usd"]) / MN for _, r in gas_ct.iterrows()},
+        "comtrade_gas_first_year_in_report": int(gas_ct["year"].min()),
+        "baci_gas_top_hs6_latest": str(gas_baci.index[0]),
+        "baci_gas_top_hs6_share_latest": float(gas_baci.iloc[0] / gas_baci.sum() * 100),
+        "ansd_lng_first_period": lng_first_period,
+        "ansd_lng_first_month_label": f"{calendar.month_name[lng_m]} {lng_y}",
+        "ansd_lng_first_value_bn_fcfa": float(lng_first.loc["value", "value_std"]),
+        "ansd_lng_first_tonnes": float(lng_first.loc["net_weight", "value_std"]),
+        "ansd_lng_first_bulletin_file": str(lng_first["bulletin_file"].iloc[0]),
+    })
+
     # ---- facts
     facts = {
         "latest_year": latest, "snap_years": snap, "unmatched_hs2": unmatched,
@@ -421,6 +447,22 @@ def main() -> dict:
 
     # --- manufactures share vs peers
     mf = manuf_facts
+    # The note is generated from config/product_groups.csv, the same rule the values use, so the two cannot drift apart
+    # (verify-report item 4: the old hand-written rule left out HS 97 and counted HS 47 as a manufacture).
+    cm_col = pg.set_index("hs2")["commodity_or_manufacture"]
+    manuf_ch = sorted(cm_col[cm_col == "Manufactures"].index)
+    prim_ch = sorted(cm_col[cm_col != "Manufactures"].index)
+    unctad_manuf = " and ".join(sorted(set(pg.loc[pg["hs2"].isin(manuf_ch), "unctad_group_hs2_approx"])))
+    prim_inside = [h_ for h_ in prim_ch if int(h_) > int(manuf_ch[0])]  # primary chapters numbered above the first manufactures chapter
+    by_group = pg[pg["hs2"].isin(prim_inside)].groupby("unctad_group_hs2_approx")["hs2"].apply(list)
+    inside_parts = [f"HS {c.hs2_ranges(chs)} as {grp}" for grp, chs in sorted(by_group.items(), key=lambda kv: min(int(x) for x in kv[1]))]
+    inside_txt = (", ".join(inside_parts[:-1]) + ", and " + inside_parts[-1]) if len(inside_parts) > 1 else "".join(inside_parts)
+    examples = []
+    if cm_col.get("25") != "Manufactures":
+        examples.append("cement (chapter 25, a manufacture in SITC) counts as a commodity")
+    if cm_col.get("52") == "Manufactures":
+        examples.append("raw cotton (chapter 52, an agricultural raw material in SITC) as a manufacture")
+    example_txt = (" Whole chapters are assigned, so " + " and ".join(examples) + ".") if examples else ""
     c.write_chart({
         "id": "s3-commodity-shift",
         "title": f"Manufactures as a share of goods exports, Senegal vs peers, {c.START_YEAR} to {latest}",
@@ -430,12 +472,11 @@ def main() -> dict:
         "units": "percent of goods exports",
         "peer_switcher": True,
         "data": {"series": manuf_series},
-        "sources": [src_baci, src_unctad],
-        "note": ("Manufactures = HS chapters 28 to 96 except 71 and the non-ferrous metal chapters 74 to 81, following UNCTAD's "
-                 "'Manufactured goods (SITC 5 to 8 less 667 and 68)' approximated at the HS2 chapter level "
-                 "(config/product_groups.csv, commodity_or_manufacture). The rest are primary commodities: food, fish, "
-                 "agricultural raw materials, fuels, ores, gold. Whole chapters are assigned, so cement (a manufacture in SITC) "
-                 "counts as a commodity and raw cotton as a manufacture. Exports only, BACI."
+        "sources": [src_baci, src_unctad, src_wits],
+        "note": (f"Manufactures = HS chapters {c.hs2_ranges(manuf_ch)}, the chapters that config/product_groups.csv (column "
+                 f"commodity_or_manufacture) maps to UNCTAD's '{unctad_manuf}' at the HS2 chapter level. Primary commodities = the other "
+                 f"chapters, HS {c.hs2_ranges(prim_ch)}: food, fish, agricultural raw materials, fuels, ores and gold. The primary chapters "
+                 f"numbered above HS {manuf_ch[0]} follow UNCTAD's groups: {inside_txt}.{example_txt} Exports only, BACI."
                  + "".join(
                      f" {cnames.get(i, i)}'s {first_y} value is an artefact of this rule: HS {d['hs2']} ({d['hs2_name'].lower()}, "
                      f"sub-group '{d['sub_group']}') was {c.fmt(d['share_of_exports'])}% of its {c.fmt(d['total_exports_bn'], 2)} billion "
@@ -533,14 +574,23 @@ def main() -> dict:
         "units": "billion current USD",
         "data": {"series": series},
         "sources": [src_ct_fuel, c.comtrade_source("T1.2_comtrade_preview_SEN_2024_HS2709-2711_X.json", "HS 2709, 2710, 2711 exports 2024"),
-                    c.comtrade_source("T1.2_comtrade_preview_SEN_2023_HS2709-2711_X.json", "HS 2709, 2710, 2711 exports 2023")],
+                    c.comtrade_source("T1.2_comtrade_preview_SEN_2023_HS2709-2711_X.json", "HS 2709, 2710, 2711 exports 2023"),
+                    src_baci, c.ansd_bulletin_source(ff["ansd_lng_first_bulletin_file"])],
         "note": ("Senegal as reporter, UN Comtrade keyless public preview, HS 2022, exports FOB. This is the only source with 2025 "
                  f"so far and it is Senegal's own customs report, not the partner-reconciled BACI figure. {cyears[-1]} crude "
-                 f"shipments: {c.fmt(ff['comtrade_crude_tonnes_latest'] / 1e6, 2)} million tonnes."),
+                 f"shipments: {c.fmt(ff['comtrade_crude_tonnes_latest'] / 1e6, 2)} million tonnes. Petroleum gas (HS 2711) is not a new "
+                 f"heading in {cyears[-1]}: Senegal's report shows "
+                 + " and ".join((f"{c.fmt(v)} million dollars in {y}" if k == 0 else f"{c.fmt(v)} million in {y}") for k, (y, v) in
+                                enumerate((y, v) for y, v in ff["comtrade_gas_usd_mn_by_year"].items() if int(y) < cyears[-1]))
+                 + f", and in BACI {ff['baci_latest_year']} one six-digit line, HS {ff['baci_gas_top_hs6_latest']}, was "
+                 f"{c.fmt(ff['baci_gas_top_hs6_share_latest'], 2)}% of the heading. What is new in {cyears[-1]} is LNG: ANSD's monthly trade bulletin "
+                 f"first records LNG exports in {ff['ansd_lng_first_month_label']} ({c.fmt(ff['ansd_lng_first_value_bn_fcfa'])} billion FCFA, "
+                 f"{c.fmt(ff['ansd_lng_first_tonnes'] / 1e3, 0)} thousand tonnes)."),
         "takeaway": (f"Crude oil exports went from {c.fmt(ff['comtrade_crude_usd_bn_prev'], 2)} billion USD in {cyears[-2]} to "
-                     f"{c.fmt(ff['comtrade_crude_usd_bn_latest'], 2)} billion in {cyears[-1]}, and gas exports appeared at "
-                     f"{c.fmt(ff['comtrade_gas_usd_bn_latest'], 2)} billion. Refined products stayed near "
-                     f"{c.fmt(ff['comtrade_refined_usd_bn_latest'], 2)} billion."),
+                     f"{c.fmt(ff['comtrade_crude_usd_bn_latest'], 2)} billion in {cyears[-1]}. Petroleum gas (HS 2711) rose from "
+                     f"{c.fmt(ff['comtrade_gas_usd_bn_prev'], 2)} billion in {cyears[-2]} to {c.fmt(ff['comtrade_gas_usd_bn_latest'], 2)} billion in "
+                     f"{cyears[-1]}, the year ANSD's monthly bulletin first records LNG exports ({ff['ansd_lng_first_month_label']}). "
+                     f"Refined products stayed near {c.fmt(ff['comtrade_refined_usd_bn_latest'], 2)} billion."),
         "rubric_rows": ["3.6"],
         "script": SCRIPT,
     })

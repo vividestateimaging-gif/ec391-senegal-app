@@ -220,7 +220,7 @@
  },
  "rank": {
   "global": 19,
-  "global_n": 212,
+  "global_n": 208,
   "regional": 1,
   "regional_n": 48,
   "year": 2024,
@@ -238,8 +238,8 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. 2024 is the least complete BACI year. HHI = sum over partners of (partner share of imports) squared, BACI import values (partner-based). Median HHI of ranked economies in 2024: 0.128. In 2023 Senegal ranked 18 of 212 worldwide and 2 of 48 in Sub-Saharan Africa. Mali's 2024 BACI exports are only 14% of its 2023 value, so its 2024 concentration figures are unreliable (partner reports for 2024 are still missing).",
- "takeaway": "Senegal's import HHI was 0.060 in 2024, about 16.7 equal-sized suppliers. The top source (China) was 17.7% of imports. Senegal's import concentration ranks 19 of 212 economies worldwide and 1 of 48 in Sub-Saharan Africa (1 = most diversified).",
+ "note": "CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. 2024 is the least complete BACI year. HHI = sum over partners of (partner share of imports) squared, BACI import values (partner-based). Ranks cover every World Bank economy that imported in BACI that year: 208 economies in 2024, after dropping 18 BACI importer codes that are not World Bank economies (territories without a World Bank region and areas not elsewhere specified). Median HHI of ranked economies in 2024: 0.125. In 2023 Senegal ranked 18 of 208 worldwide and 2 of 48 in Sub-Saharan Africa. Mali's 2024 BACI exports are only 14% of its 2023 value, so its 2024 concentration figures are unreliable (partner reports for 2024 are still missing).",
+ "takeaway": "Senegal's import HHI was 0.060 in 2024, about 16.7 equal-sized suppliers. The top source (China) was 17.7% of imports. Senegal's import concentration ranks 19 of 208 economies worldwide and 1 of 48 in Sub-Saharan Africa (1 = most diversified).",
  "rubric_rows": [
   "3.5",
   "G2"

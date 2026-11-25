@@ -69,9 +69,12 @@ def main() -> dict:
             "balance_latest_gdp": float(sen.loc[latest, "gn_gdp"]),
             "balance_first_bn": float(sen.loc[first, "gn"] / BN),
             "balance_first_gdp": float(sen.loc[first, "gn_gdp"]),
+            # widest deficit measured in dollars, and separately as a share of GDP (they can differ, verify-report item 2)
             "balance_widest_year": int(sen["gn"].idxmin()),
             "balance_widest_bn": float(sen["gn"].min() / BN),
             "balance_widest_gdp": float(sen.loc[sen["gn"].idxmin(), "gn_gdp"]),
+            "balance_widest_gdp_year": int(sen["gn_gdp"].idxmin()),
+            "balance_widest_gdp_pct": float(sen["gn_gdp"].min()),
             "years_in_deficit": int((sen["gn"] < 0).sum()), "years": int(len(sen)),
             "exports_growth_x": float(sen.loc[latest, "gx"] / sen.loc[first, "gx"]),
             "imports_growth_x": float(sen.loc[latest, "gm"] / sen.loc[first, "gm"]),
@@ -126,7 +129,10 @@ def main() -> dict:
         "sources": [s_gx, s_gm, s_gn],
         "note": ("Balance-of-payments basis, both flows FOB (WDI BX.GSR.MRCH.CD, BM.GSR.MRCH.CD, BN.GSR.MRCH.CD). "
                  f"Senegal's BoP series end in {latest}. Goods trade is recorded at customs and measured well (class, Sep 8). "
-                 "These official levels are lower than CEPII BACI's partner-reported import values, see the data-quality chart."),
+                 "These official levels are lower than CEPII BACI's partner-reported import values, see the data-quality chart. "
+                 f"The deficit was widest in dollars in {g['balance_widest_year']} ({c.fmt(abs(g['balance_widest_bn']))} billion) and "
+                 f"widest as a share of GDP in {g['balance_widest_gdp_year']} ({c.fmt(abs(g['balance_widest_gdp_pct']))}% of GDP, "
+                 "shown in s3-goods-balance-peers)."),
         "takeaway": (f"Senegal has run a goods deficit in every one of the {g['years']} years shown. In {latest} goods exports were "
                      f"{c.fmt(g['exports_latest_bn'])} billion dollars against imports of {c.fmt(g['imports_latest_bn'])} billion, "
                      f"a gap of {c.fmt(abs(g['balance_latest_bn']))} billion or {c.fmt(abs(g['balance_latest_gdp']))}% of GDP. "
@@ -187,7 +193,9 @@ def main() -> dict:
     peers_goods_txt = " ".join(f"{names.get(i, i)}: {c.fmt(pg[i]['value'])}% in {pg[i]['year']} ({sign_word(pg[i]['value'])})."
                                for i in isos[1:] if i in pg)
     goods_peers_takeaway = (f"Senegal's goods balance was {c.fmt(pg[c.FOCUS]['value'])}% of GDP in {pg[c.FOCUS]['year']}"
-                            + (", the largest deficit of the four economies. " if sen_is_lowest else ". ") + peers_goods_txt)
+                            + (", the largest deficit of the four economies. " if sen_is_lowest else ". ") + peers_goods_txt
+                            + f" As a share of GDP Senegal's deficit was widest in {g['balance_widest_gdp_year']}, at "
+                            f"{c.fmt(g['balance_widest_gdp_pct'])}%.")
     c.write_chart({
         "id": "s3-goods-balance-peers",
         "title": f"Goods trade balance, % of GDP, Senegal vs peers, {c.START_YEAR} onward",

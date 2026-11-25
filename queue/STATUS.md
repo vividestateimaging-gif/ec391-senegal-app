@@ -1,11 +1,10 @@
-# Queue status (2026-11-25 07:59)
+# Queue status (2026-11-25 12:29)
 
-Done: 31 of 55
+Done: 34 of 55
 
 ## Ready to run
-- F-20261124-2: Typed numbers in gravity and s4 chart notes, stale s2 lecture line (rule 1)
-- F-20261125-1: Section 3 world group and wording (T5.1 M1)
-- F-20261125-3: Section 9 world ranks (T5.1 M3), fiscal GDP footnote, IMF revenue claim
+- F-20261125-2: Section 4 world group (T5.1 M2) and s5 page repeat
+- F-20261125-4: Section 7 and section 1 claim fixes, SEZ number (T5.2, T5.3)
 - F-20261125-5: Wide tables clipped, Methods semicolons (T5.3)
 - F-20261125-7: Pull FDI stock by sector for Senegal (rubric 6.3, 6.6)
 
@@ -25,8 +24,6 @@ Done: 31 of 55
 - T6.5: Freeze: final checks, tag v1.0 (needs P3-BUILD)
 - T7: Build the submission bundle (needs T6.5)
 - T7-UPLOAD: Upload to Blackboard (needs T7)
-- F-20261125-2: Section 4 world group (T5.1 M2) and s5 page repeat (needs F-20261124-2)
-- F-20261125-4: Section 7 and section 1 claim fixes, SEZ number (T5.2, T5.3) (needs F-20261124-2)
 - F-20261125-6: Home page numbers after the rank fixes, shorter index cells (needs F-20261125-2, F-20261125-3)
 - F-20261125-8: Section 6 FDI by sector chart and fixes (rubric 6.3, 6.6) (needs F-20261125-7, F-20261124-2)
 

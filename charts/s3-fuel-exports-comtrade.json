@@ -66,10 +66,20 @@
    "name": "UN Comtrade public preview, Senegal as reporter (HS 2709, 2710, 2711 exports 2023)",
    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2023&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true",
    "retrieved": "2026-11-07"
+  },
+  {
+   "name": "CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB",
+   "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), May 2026",
+   "url": "https://www.ansd.sn/sites/default/files/2026-07/BMSCE_MAI_2026.pdf",
+   "retrieved": "2026-11-09"
   }
  ],
- "note": "Senegal as reporter, UN Comtrade keyless public preview, HS 2022, exports FOB. This is the only source with 2025 so far and it is Senegal's own customs report, not the partner-reconciled BACI figure. 2025 crude shipments: 5.12 million tonnes.",
- "takeaway": "Crude oil exports went from 0.76 billion USD in 2024 to 2.63 billion in 2025, and gas exports appeared at 0.21 billion. Refined products stayed near 1.46 billion.",
+ "note": "Senegal as reporter, UN Comtrade keyless public preview, HS 2022, exports FOB. This is the only source with 2025 so far and it is Senegal's own customs report, not the partner-reconciled BACI figure. 2025 crude shipments: 5.12 million tonnes. Petroleum gas (HS 2711) is not a new heading in 2025: Senegal's report shows 6.9 million dollars in 2023 and 11.0 million in 2024, and in BACI 2024 one six-digit line, HS 271113, was 99.98% of the heading. What is new in 2025 is LNG: ANSD's monthly trade bulletin first records LNG exports in May 2025 (9.0 billion FCFA, 36 thousand tonnes).",
+ "takeaway": "Crude oil exports went from 0.76 billion USD in 2024 to 2.63 billion in 2025. Petroleum gas (HS 2711) rose from 0.01 billion in 2024 to 0.21 billion in 2025, the year ANSD's monthly bulletin first records LNG exports (May 2025). Refined products stayed near 1.46 billion.",
  "rubric_rows": [
   "3.6"
  ],

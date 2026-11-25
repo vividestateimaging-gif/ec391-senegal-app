@@ -42,8 +42,14 @@ def regions() -> pd.DataFrame:
 
 
 def economies() -> pd.DataFrame:
+    """World Bank economies: not an aggregate and assigned to a World Bank region.
+
+    regions.csv also lists codes that turn up in index or trade files but are not World Bank
+    economies (no region, for example Taiwan, Anguilla, Cook Islands). They are dropped here, so
+    every world rank in this section is "of N World Bank economies" (verify-report M1, fix round 1).
+    """
     r = regions()
-    return r[r["is_aggregate"].astype(int) == 0].copy()
+    return r[(r["is_aggregate"].astype(int) == 0) & (r["region"] != "")].copy()
 
 
 def ssa_isos() -> set[str]:
@@ -114,6 +120,12 @@ def regions_source() -> dict:
             "url": row["url"], "retrieved": row["retrieved"]}
 
 
+def ansd_bulletin_source(bulletin_file: str) -> dict:
+    """Source entry for one saved ANSD monthly trade bulletin (BMSCE), by its data/raw path."""
+    row = _row_by_file_contains(bulletin_file)
+    return {"name": row["source"], "url": row["url"], "retrieved": row["retrieved"]}
+
+
 # ----------------------------------------------------------------------------
 # Data loaders
 # ----------------------------------------------------------------------------
@@ -139,7 +151,26 @@ def product_groups() -> pd.DataFrame:
     """HS2 chapter grouping. hs_section columns are not used (G1.9)."""
     pg = pd.read_csv(CONFIG / "product_groups.csv", dtype={"hs2": str})
     pg["hs2"] = pg["hs2"].str.zfill(2)
-    return pg[["hs2", "hs2_name", "wits_sector", "commodity_or_manufacture", "broad_group", "sub_group"]]
+    return pg[["hs2", "hs2_name", "wits_sector", "unctad_group_hs2_approx", "commodity_or_manufacture",
+               "broad_group", "sub_group"]]
+
+
+def hs2_ranges(codes) -> str:
+    """Compress HS2 chapter codes into plain ranges: ['28', '29', '30', '47'] -> '28 to 30 and 47'."""
+    nums = sorted({int(x) for x in codes})
+    if not nums:
+        return ""
+    runs, start, prev = [], nums[0], nums[0]
+    for n in nums[1:] + [None]:
+        if n is not None and n == prev + 1:
+            prev = n
+            continue
+        runs.append(f"{start:02d}" if start == prev else f"{start:02d} to {prev:02d}")
+        if n is not None:
+            start = prev = n
+    if len(runs) == 1:
+        return runs[0]
+    return ", ".join(runs[:-1]) + " and " + runs[-1]
 
 
 def sen_hs6() -> pd.DataFrame:

@@ -35,6 +35,7 @@ from common import (
     r0,
     r1,
     r2,
+    rents_last_year,
     save_results,
     series,
     src_baci,
@@ -47,7 +48,7 @@ from common import (
 
 SCRIPT = "analysis/s4/endowments.py"
 PWT_YEAR = 2023  # latest PWT 11.0 year
-RENTS_YEAR = 2021  # WDI rents end in 2021
+RENTS_YEAR = rents_last_year()  # last year of WDI rents, computed from macro_resources.csv (was typed)
 TRADE_YEAR = 2024
 INDEX_BASE = START_YEAR
 

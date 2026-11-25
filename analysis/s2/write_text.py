@@ -2,6 +2,7 @@
 
 Every number comes from analysis/s2/facts/*.json or charts/s2-*.json, which the other scripts in this folder
 compute from data/clean/. Chart takeaways are quoted as they are, so the text and the charts cannot disagree.
+Class links are read from config/class_links.json, as in sections 6 and 7, so lecture dates are never typed.
 Run after macro.py, poverty.py, governance.py, business.py, lpi.py and summary.py (run_all.py does this).
 Run: .venv/bin/python analysis/s2/write_text.py
 """
@@ -210,12 +211,20 @@ for label, ans, ch in rows:
     lines.append(f"| {label} | {ans} | {ch} |")
 lines += ["", "## Ranks in this section (1 = best as stated, always of N)", ""] + rank_lines
 lines += ["", "## Data-quality notes (for the Methods page and the AI checks)", ""] + dq
-lines += ["", "## Class links (for the From class boxes)", "",
-          "- 2.1: informal sector and GDP (Sep 8). Recorded GDP misses much informal activity.",
-          "- 2.4 and 2.7: institutions preview (Sep 3). The full institutions lecture has not been taught yet. Rule of Law links to "
-          "the Nunn regression in Problem Set 1.",
-          "- 2.6: barriers beyond distance (Sep 3). Logistics quality is a trade cost that distance does not capture.",
-          "- 2.1 and 2.7: Ricardian productivity and wages (Sep 22). Income per person tracks productivity."]
+# ---------------------------------------------------------------- class links
+# From config/class_links.json, so the dates are not typed and a lecture taught after this text was first written
+# (the institutions lecture) shows up on the next build. The old hand-typed lines said that lecture had not been taught.
+links = json.loads((c.CONFIG / "class_links.json").read_text(encoding="utf-8"))
+class_lines = [f"- {x['concept']} ({x['lecture_date']}): {x['one_line']}"
+               + (f" Reading: {x['reading']}." if x.get("reading") else "")
+               for x in links if str(x.get("section")) == c.SECTION]
+if not class_lines:
+    raise ValueError("config/class_links.json has no section 2 links")
+# Problem Set 1 (class folder, materials/Practice Problems) asks students to compute RCA and test Nunn (2007) with contract
+# intensity and institutional quality. The page cites it next to Rule of Law, so the link is kept here.
+class_lines.append("- Problem Set 1 also uses Nunn (2007): it asks for RCA and a test of his argument with contract intensity "
+                   "and institutional quality, so Rule of Law links to it.")
+lines += ["", "## Class links (for the From class boxes, from config/class_links.json)", ""] + class_lines
 text = "\n".join(lines) + "\n"
 for ln in lines:
     c.check_text(ln, "takeaways.md")

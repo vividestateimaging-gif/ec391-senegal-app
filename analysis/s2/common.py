@@ -315,9 +315,15 @@ def tied_ranks(labels: list[str], ranks: list[tuple[int, int]]) -> str:
 REQUIRED = ["id", "section", "title", "type", "units", "data", "sources",
             "note", "takeaway", "rubric_rows", "script"]
 TEXT_FIELDS = ["title", "subtitle", "note", "takeaway", "x_label", "y_label", "units"]
-# Internal ids readers can't decode (DECISIONS.md, Gate 2, D11): the pattern of scripts/find_internal_ids.py,
-# plus "Gate N" and "Wave N". The structured pending_clearance field is never checked, it is meant to hold ids.
-INTERNAL_ID = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+|D-ANSD)\b|\b(?:Gate|Wave) \d+\b")
+# Internal ids and process words readers can't decode (DECISIONS.md, Gate 2, D11), the same set as analysis/s7/common.py:
+# every id of scripts/find_internal_ids.py (G1.x, T1.x and T4.1a, D-ANSD, Gate 2's D-numbers, fix-task ids, the
+# checklist's extra rows X1 and X2, "Wave N", "Gate N"), plus lowercase "wave N" and "gate N" and the process words
+# "orchestrator" and "DECISIONS.md". The structured pending_clearance field is meant to hold ids, so it is never checked,
+# and checklist ids (X1, X2) are allowed inside rubric_rows, as in the finder. analysis/s2/test_internal_ids.py checks
+# that this pattern still catches everything the finder's pattern catches.
+INTERNAL_ID = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+[a-z]?|D-ANSD|D\d{1,2}|X\d+|F-\d{8}-\d+|[Gg]ate \d+|[Ww]ave \d+"
+                         r"|[Oo]rchestrator|DECISIONS\.md)\b")
+CHECKLIST_ROW = re.compile(r"X\d+")
 
 
 def check_text(s: str, where: str) -> None:
@@ -329,6 +335,33 @@ def check_text(s: str, where: str) -> None:
     hit = INTERNAL_ID.search(s)
     if hit:
         raise ValueError(f"{where}: internal id {hit.group(0)!r} in reader-facing text, say it in plain words: {s!r}")
+
+
+def _chart_strings(obj, path: str = ""):
+    """Every string in a chart with its path, except the pending_clearance field."""
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k != "pending_clearance":
+                yield from _chart_strings(v, f"{path}.{k}")
+    elif isinstance(obj, (list, tuple)):
+        for i, v in enumerate(obj):
+            yield from _chart_strings(v, f"{path}[{i}]")
+    elif isinstance(obj, str):
+        yield path, obj
+
+
+def check_internal_ids(chart: dict) -> None:
+    """Stop the build if any chart string outside pending_clearance names an internal id or a process word.
+
+    scripts/find_internal_ids.py reads every string of a chart file (series names, sources, rank labels too), so this
+    walk does the same. check_text() covers only the text fields and table cells.
+    """
+    for where, s in _chart_strings(chart):
+        for hit in INTERNAL_ID.finditer(s):
+            if where.startswith(".rubric_rows") and CHECKLIST_ROW.fullmatch(hit.group(0)):
+                continue
+            raise ValueError(f"chart {chart.get('id')}{where}: internal id or process word {hit.group(0)!r} in "
+                             f"{s!r}. Say it in plain words.")
 
 
 def _clean(obj):
@@ -381,6 +414,7 @@ def write_chart(chart: dict) -> pathlib.Path:
         for s in chart["data"]["series"]:
             if not s.get("iso3"):
                 raise ValueError(f"chart {chart['id']} series {s.get('name')} lacks iso3")
+    check_internal_ids(chart)
     path = CHARTS / f"{chart['id']}.json"
     CHARTS.mkdir(exist_ok=True)
     with open(path, "w", encoding="utf-8") as fh:

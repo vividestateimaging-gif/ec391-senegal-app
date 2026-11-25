@@ -21,7 +21,7 @@
  ],
  "rank": {
   "global": 46,
-  "global_n": 193,
+  "global_n": 194,
   "regional": 11,
   "regional_n": 47,
   "year": 2025,
@@ -170,8 +170,8 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "Bars and lines are the consumer price inflation rate of each CFA franc country minus the euro area's, in percentage points, from World Bank WDI (FP.CPI.TOTL.ZG). With the nominal rate fixed to the euro, a positive gap is the only way the real exchange rate against the euro area can rise, so this is the Dutch disease price channel. Senegal's gap was 0.0 points in 2023, -1.5 in 2024 and -1.0 in 2025 (Senegal 1.5% against the euro area's 2.5%). Senegal's 2025 inflation of 1.4% in the IMF World Economic Outlook ranks 46 of 193 worldwide and 11 of 47 in Sub-Saharan Africa (1 = lowest inflation), after 16 of 193 worldwide and 2 of 47 in Sub-Saharan Africa in 2024. Food weighs heavily in Senegal's CPI, so single-year swings can come from harvests and import prices rather than oil money, and the 2022-2023 spike was imported inflation shared with the euro area.",
- "takeaway": "The price channel has not opened. Senegal's inflation ran 1.5 points below the euro area's in 2024 and 1.0 points below in 2025, which ranks it 46 of 193 worldwide and 11 of 47 in Sub-Saharan Africa on 2025 inflation (1 = lowest). Oil money has not yet shown up as faster domestic price rises.",
+ "note": "Bars and lines are the consumer price inflation rate of each CFA franc country minus the euro area's, in percentage points, from World Bank WDI (FP.CPI.TOTL.ZG). With the nominal rate fixed to the euro, a positive gap is the only way the real exchange rate against the euro area can rise, so this is the Dutch disease price channel. Senegal's gap was 0.0 points in 2023, -1.5 in 2024 and -1.0 in 2025 (Senegal 1.5% against the euro area's 2.5%). Senegal's 2025 inflation of 1.4% in the IMF World Economic Outlook ranks 46 of 194 worldwide and 11 of 47 in Sub-Saharan Africa (1 = lowest inflation), after 16 of 194 worldwide and 2 of 47 in Sub-Saharan Africa in 2024. Food weighs heavily in Senegal's CPI, so single-year swings can come from harvests and import prices rather than oil money, and the 2022-2023 spike was imported inflation shared with the euro area.",
+ "takeaway": "The price channel has not opened. Senegal's inflation ran 1.5 points below the euro area's in 2024 and 1.0 points below in 2025, which ranks it 46 of 194 worldwide and 11 of 47 in Sub-Saharan Africa on 2025 inflation (1 = lowest). Oil money has not yet shown up as faster domestic price rises.",
  "rubric_rows": [
   "X2",
   "9.2"

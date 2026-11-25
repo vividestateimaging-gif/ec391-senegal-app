@@ -14,6 +14,8 @@
   "sen_openness_mean": 63.095254496758535,
   "ssf_openness_mean": 57.840466637733435,
   "ssf_first_year": 2011,
+  "ssf_last_year": 2024,
+  "ssf_years_with_values": 14,
   "compared_years": [
    2011,
    2024
@@ -129,6 +131,8 @@
    "balance_widest_year": 2023,
    "balance_widest_bn": -5.32056850520984,
    "balance_widest_gdp": -17.332913350270097,
+   "balance_widest_gdp_year": 2008,
+   "balance_widest_gdp_pct": -20.177387232909076,
    "years_in_deficit": 21,
    "years": 21,
    "exports_growth_x": 4.393196278403525,
@@ -787,7 +791,21 @@
    "comtrade_crude_usd_bn_prev": 0.763878308793,
    "comtrade_gas_usd_bn_latest": 0.208576747916,
    "comtrade_refined_usd_bn_latest": 1.4603984845009998,
-   "comtrade_crude_tonnes_latest": 5119887.914
+   "comtrade_crude_tonnes_latest": 5119887.914,
+   "comtrade_gas_usd_bn_prev": 0.010959574113,
+   "comtrade_gas_usd_mn_by_year": {
+    "2023": 6.946298060999999,
+    "2024": 10.959574113,
+    "2025": 208.57674791600002
+   },
+   "comtrade_gas_first_year_in_report": 2023,
+   "baci_gas_top_hs6_latest": "271113",
+   "baci_gas_top_hs6_share_latest": 99.97553193256998,
+   "ansd_lng_first_period": "2025-05",
+   "ansd_lng_first_month_label": "May 2025",
+   "ansd_lng_first_value_bn_fcfa": 9.004,
+   "ansd_lng_first_tonnes": 35721.0,
+   "ansd_lng_first_bulletin_file": "data/raw/ansd/bmsce_2026_05.pdf"
   }
  },
  "partners": {
@@ -1308,31 +1326,31 @@
     },
     "rank_exports": {
      "global": 62,
-     "global_n": 212,
+     "global_n": 208,
      "regional": 8,
      "regional_n": 48
     },
     "rank_imports": {
      "global": 19,
-     "global_n": 212,
+     "global_n": 208,
      "regional": 1,
      "regional_n": 48
     },
     "rank_exports_compare": {
      "global": 21,
-     "global_n": 212,
+     "global_n": 208,
      "regional": 5,
      "regional_n": 48
     },
     "rank_exports_prev_year": {
      "global": 78,
-     "global_n": 212,
+     "global_n": 208,
      "regional": 13,
      "regional_n": 48
     },
     "rank_imports_prev_year": {
      "global": 18,
-     "global_n": 212,
+     "global_n": 208,
      "regional": 2,
      "regional_n": 48
     }
@@ -1376,31 +1394,31 @@
     },
     "rank_exports": {
      "global": 48,
-     "global_n": 212,
+     "global_n": 208,
      "regional": 7,
      "regional_n": 48
     },
     "rank_imports": {
      "global": 24,
-     "global_n": 212,
+     "global_n": 208,
      "regional": 3,
      "regional_n": 48
     },
     "rank_exports_compare": {
      "global": 16,
-     "global_n": 212,
+     "global_n": 208,
      "regional": 3,
      "regional_n": 48
     },
     "rank_exports_prev_year": {
      "global": 27,
-     "global_n": 212,
+     "global_n": 208,
      "regional": 5,
      "regional_n": 48
     },
     "rank_imports_prev_year": {
      "global": 15,
-     "global_n": 212,
+     "global_n": 208,
      "regional": 1,
      "regional_n": 48
     }
@@ -1444,31 +1462,31 @@
     },
     "rank_exports": {
      "global": 95,
-     "global_n": 212,
+     "global_n": 208,
      "regional": 17,
      "regional_n": 48
     },
     "rank_imports": {
-     "global": 181,
-     "global_n": 212,
+     "global": 180,
+     "global_n": 208,
      "regional": 41,
      "regional_n": 48
     },
     "rank_exports_compare": {
      "global": 74,
-     "global_n": 212,
+     "global_n": 208,
      "regional": 16,
      "regional_n": 48
     },
     "rank_exports_prev_year": {
      "global": 99,
-     "global_n": 212,
+     "global_n": 208,
      "regional": 18,
      "regional_n": 48
     },
     "rank_imports_prev_year": {
      "global": 70,
-     "global_n": 212,
+     "global_n": 208,
      "regional": 15,
      "regional_n": 48
     }
@@ -1512,31 +1530,31 @@
     },
     "rank_exports": {
      "global": 131,
-     "global_n": 212,
+     "global_n": 208,
      "regional": 27,
      "regional_n": 48
     },
     "rank_imports": {
      "global": 130,
-     "global_n": 212,
+     "global_n": 208,
      "regional": 29,
      "regional_n": 48
     },
     "rank_exports_compare": {
-     "global": 201,
-     "global_n": 212,
+     "global": 197,
+     "global_n": 208,
      "regional": 45,
      "regional_n": 48
     },
     "rank_exports_prev_year": {
-     "global": 180,
-     "global_n": 212,
+     "global": 176,
+     "global_n": 208,
      "regional": 38,
      "regional_n": 48
     },
     "rank_imports_prev_year": {
      "global": 98,
-     "global_n": 212,
+     "global_n": 208,
      "regional": 24,
      "regional_n": 48
     }
@@ -1546,9 +1564,15 @@
   "sen_export_hhi_max": 0.1053832325157658,
   "sen_export_hhi_min_year": 2015,
   "sen_export_hhi_min": 0.05467555092757385,
-  "median_export_hhi_ranked": 0.12658908170319855,
-  "median_import_hhi_ranked": 0.12848916278885186,
+  "median_export_hhi_ranked": 0.125604940221645,
+  "median_import_hhi_ranked": 0.12516299688097812,
   "median_export_hhi_ssa": 0.14760525666388674,
+  "ranked_economies_latest": {
+   "exports": 208,
+   "imports": 208,
+   "baci_codes_dropped_exports": 18,
+   "baci_codes_dropped_imports": 18
+  },
   "hhi_consistency_gap": 1.3877787807814457e-17
  },
  "data_quality": {

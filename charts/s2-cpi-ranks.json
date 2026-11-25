@@ -154,7 +154,7 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "Ranks are computed from the score, ties share the better rank, and equal TI's published ranks. N = countries scored that year. Sub-Saharan Africa = World Bank Sub-Saharan economies scored that year. Overlapping confidence intervals mean two scores are not clearly different. The Sub-Saharan average is an unweighted mean, our calculation.",
+ "note": "Ranks are computed from the score, 1 = least corrupt, ties share the better rank, and equal TI's published ranks. N = countries scored that year. Sub-Saharan Africa = World Bank Sub-Saharan economies scored that year. Overlapping confidence intervals mean two scores are not clearly different. The Sub-Saharan average is an unweighted mean, our calculation.",
  "takeaway": "Senegal's global rank went from 94 of 176 in 2012 to 65 of 182 in 2025, and its Sub-Saharan rank from 16 of 47 to 6 of 48. Its best regional rank was 6 of 48 in 2025.",
  "rubric_rows": [
   "2.5",

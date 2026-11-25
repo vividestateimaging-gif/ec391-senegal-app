@@ -227,14 +227,14 @@
  },
  "rank_infl": {
   "global": 46,
-  "global_n": 193,
+  "global_n": 194,
   "regional": 11,
   "regional_n": 47,
   "value": 1.4
  },
  "rank_infl_prev": {
   "global": 16,
-  "global_n": 193,
+  "global_n": 194,
   "regional": 2,
   "regional_n": 47,
   "value": 0.8

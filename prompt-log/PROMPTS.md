@@ -4303,3 +4303,435 @@ Notes: Fresh context. You were cut off by the usage limit. Keep a progress file 
 
 Rules: write only under `reviews/`. Compound shell commands are denied in this environment, so use one simple command per call. Never sign in anywhere.
 ```
+
+### 2026-11-25 08:01 | Cayden Khullar | human prompt | session 1843a4af-953f-4f17-b4d1-d908e8382280
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-25 08:02 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261124-2 typed numbers fix | session 1843a4af-953f-4f17-b4d1-d908e8382280
+
+```text
+You are the section-analyst for task F-20261124-2 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1. This is part of the T5.4 fix loop, fix round 1 of 3.
+
+**Keep a progress file at `reviews/fix/F-20261124-2.md`. If it already exists, resume from it.** Update it after every step so a cut-off run can resume.
+
+## Task
+Title: Typed numbers in gravity and s4 chart notes, stale s2 lecture line (rule 1)
+Workflow ref: CLAUDE.md rule 1 ("Every number traces to a raw file. No number goes on the site unless it was computed by code in analysis/ from a file in data/clean/ ... A number you 'know' is not allowed."), plus reviews/verify-report.md section 3 items 7 and 8.
+
+Done when: No gravity or s4 chart note types a number that code could compute (the gravity 'median gap plus 6%', '31% to 56%' and '115 km', the s4-fuel-share '2021'): each is computed from data/clean or read from a file by code, analysis/s2/takeaways.md no longer says the institutions lecture is not taught yet, the s1, s2 and s6 build guards match the full scripts/find_internal_ids.py pattern, every changed section gives byte-identical output twice, analysis/s4/verify_outputs.py passes, check_content.py and check_cited_numbers.py pass on the changed sections, find_internal_ids.py still clean, validator passes, the gravity notes name the WDI series behind the BACI gap (verify-report section 3 item 7), the six s2 rank charts (s2-cpi-ranks, s2-doing-business, s2-lpi-components, s2-lpi-trend, s2-wgi-radar, s2-wgi-rule-of-law) say that 1 is best (item 8).
+
+## Task notes (from queue/queue.json, copied in full)
+Added Nov 24 by the orchestrator from F-20261118-5 (candidate 5 in reviews/ai-checks/F-20261118-5.md) and F-20261124-1 (its 'left for others'). The typed values match what the code computes, but rule 1 says no typed numbers. It sits after T5.1 to T5.3 in file order and does not block them, so the checkers run first. Run it in the T5.4 fix loop and fold in anything the checkers find in the same notes. Widen the s1, s2 and s6 build guards the way analysis/s7/common.py now does (F-20261124-1). Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261124-2.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261124-2.md. Nov 25 fix round 1: T5.1 found two more points in these files, gravity item 7 and s2 item 8 of reviews/verify-report.md section 3. Both are in done_when now. F-20261125-2, -4 and -8 wait for this task.
+
+## The two checker points (reviews/verify-report.md section 3, quoted)
+7. **Gravity notes:** "BACI ... close to WDI (median gap plus 6%) ... imports 31% to 56% above WDI" is reproduced only with WDI's balance-of-payments goods series (BX/BM.GSR.MRCH.CD). WDI's merchandise series (TX/TM.VAL.MRCH.CD.WT) gives +8.2% and 12.9% to 38.9%. Name the series.
+8. **Six s2 charts show a rank without saying what 1 means** in the rank label, note or takeaway: s2-cpi-ranks, s2-doing-business, s2-lpi-components, s2-lpi-trend, s2-wgi-radar, s2-wgi-rule-of-law. The page text says 1 = best, but the chart alone does not.
+
+Read first: reviews/fix/F-20261118-5.md, reviews/ai-checks/F-20261118-5.md (candidate 5), reviews/fix/F-20261124-1.md and analysis/s7/common.py (the guard pattern to copy), scripts/find_internal_ids.py (the full pattern).
+
+## Other agents running right now
+- F-20261125-1 is editing analysis/s3/, charts/s3-*, content/s3.md. Do not touch those.
+- F-20261125-3 is editing analysis/s9/, charts/s9-*, content/s9.md. Do not touch those.
+- Do not edit content/home.md (F-20261125-6 does that later). Do not change s4 world groups (that is F-20261125-2, which runs after you): only the typed '2021' in s4-fuel-share is yours in section 4.
+- If a fix seems to need a shared module outside your sections, stop and note it in the progress file instead.
+
+## Rules for every analyst (WORKFLOW.md)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your RUBRIC-CHECKLIST.md rows (answers must still hold)
+2.3 B-READY / Doing Business rank and score vs region. 2.4 WGI six dimensions. 2.5 CPI rank and trend. 2.6 LPI (Senegal's latest is 2018). 2.7 Global AND regional rank on each index, plus what it implies for trade and investment. 3.7 Does trade follow gravity? (our regression, pending G1.8, distances use the fallback). 4.2 Has comparative advantage shifted (s4-fuel-share). Sections 1 and 6 only through their build guards.
+
+## DECISIONS.md items that apply
+- G1.5: WDI for openness and trade balance, BACI for product mix, partners, RCA and gravity. Footnote the BACI vs WDI import gap (31-56%, mostly partner over-reporting) as a data-quality point. Now name which WDI series gives that gap (item 7).
+- G1.8: gravity distances use the fallback (great-circle between capitals from World Bank coordinates, dropping 14 partners, 0.15% of trade), pending Ramondo. Keep pending_clearance.
+- G1.11 and T6.0: the institutions lecture has now been taught (config/class_links.json was refreshed in T6.0). Read config/class_links.json for its date, do not guess.
+- D10: "top quarter" means rank / N of 0.25 or less. D11: no internal ids in chart text. D12: gravity headline is OLS, PPML is the robustness check. D17(a): name every tied WGI dimension.
+
+## Wave 1 source reports
+reviews/wave1/T1.1.md (macro and governance data: WDI, WGI, CPI, LPI, B-READY), reviews/wave1/T1.2.md (trade flows: BACI, WDI trade, gravity inputs).
+
+## How to run
+- Python: `.venv/bin/python`. Validator: `.venv/bin/python scripts/validate_charts.py`. Checks: `.venv/bin/python scripts/find_internal_ids.py`, `.venv/bin/python scripts/check_content.py <section>`, `.venv/bin/python scripts/check_cited_numbers.py <section>`, `.venv/bin/python analysis/s4/verify_outputs.py`.
+- Byte-identical check: run each changed section's build twice and compare `shasum -a 256` of its outputs.
+- Nobody can approve permission prompts during this run, so prefer plain single commands (`.venv/bin/python path/to/script.py`, `shasum -a 256 files`) over inline Python heredocs, pipes, `&&` chains or for-loops, which may be denied. If a command is denied, find a simpler form and note it.
+- Plain English, short sentences, no em dashes or semicolons in site text.
+- Rule 4 of CLAUDE.md: any AI mistake you find goes in reviews/ai-checks/F-20261124-2.md as a candidate.
+
+## Files you may write
+analysis/gravity/, analysis/s1/, analysis/s2/, analysis/s4/, analysis/s6/ (scripts, and takeaways.md via scripts), charts/gravity-*, charts/s1-*, charts/s2-*, charts/s4-*, charts/s6-* (through scripts only), content/gravity.md, content/s2.md, content/s4.md (only where a quoted sentence changed), reviews/fix/F-20261124-2.md, reviews/ai-checks/F-20261124-2.md. Nothing else.
+
+## Final report
+End with: what changed (before and after hashes of changed charts and takeaways), check results with counts, anything left over, and AI-CHECK candidates. Set Status: done in the progress file only if every done_when item is met.
+```
+
+### 2026-11-25 08:03 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261125-1 s3 world group fix | session 1843a4af-953f-4f17-b4d1-d908e8382280
+
+```text
+You are the section-analyst for task F-20261125-1 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1. This is part of the T5.4 fix loop, fix round 1 of 3.
+
+**Keep a progress file at `reviews/fix/F-20261125-1.md`. If it already exists, resume from it.** Update it after every step so a cut-off run can resume.
+
+## Task
+Title: Section 3 world group and wording (T5.1 M1)
+Workflow ref: reviews/verify-report.md M1 and section 3 items 2, 3, 4, 10.
+
+Done when: The s3 partner-concentration world group is built only from rows of regions.csv that have a World Bank region (N = 208, medians 0.126 and 0.125, Ghana import rank 180 of 208, Senegal's ranks unchanged), the s3 page says the 2023 goods deficit is the widest in dollars (2008 was wider as a share of GDP), says LNG (not petroleum gas) is what is new in 2025, the s3-commodity-shift note matches config/product_groups.csv, the s3-openness note handles the lone 1960 value, every changed section gives byte-identical output twice, check_content.py and check_cited_numbers.py pass on every changed section, scripts/find_internal_ids.py still clean, validator passes.
+
+## Task notes (from queue/queue.json, copied in full)
+Added Nov 25 by the orchestrator from T5.1 (fix round 1). Read reviews/verify-report.md M1, section 3 items 2, 3, 4 and the s3-openness point in item 10. Fix the world group in code (keep only regions.csv rows with a World Bank region), never by typing numbers. Update content/s3.md and analysis/s3/takeaways.md through their scripts where scripts write them. Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-1.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-1.md.
+
+## The checker findings (reviews/verify-report.md, quoted)
+**M1. Section 3 partner concentration ranks: N is 212, the stated rule gives 208.** The s3-partner-hhi-exports note says ranks cover "every World Bank economy that exported in BACI that year (aggregates and non-WB codes dropped)". N = 212 and the medians are reproduced only with Anguilla, Cook Islands, Montserrat and Niue kept. Senegal's own rank positions do not change (`c_s3_baci.py`).
+| Number | Shown | Under the stated rule |
+|---|---|---|
+| Export HHI world rank 2024 / 2013 / 2023 | 62, 21, 78 of 212 | 62, 21, 78 of 208 |
+| Import HHI world rank 2024 | 19 of 212 | 19 of 208 |
+| Median HHI of ranked economies 2024, exports / imports | 0.127 / 0.128 | 0.126 / 0.125 |
+| s3-concentration-table peer ranks (CIV, GHA, MLI) | of 212; Ghana imports 181 | of 208; Ghana imports 180 |
+Where it appears: s3-concentration-table, s3-partner-hhi-exports, s3-partner-hhi-imports; content/s3.md lines 79, 81, 83; analysis/s3/takeaways.md lines 11, 28, 29.
+Common fix: build the world group from regions.csv rows that have a World Bank region (region != ''), not just is_aggregate == 0.
+
+Section 3 items:
+2. s3 page line 25: "a gap of 5.3 billion or 17.3% of GDP, the widest of the period". It is the widest in dollars. As a share of GDP, 2008 (-20.2%), 2007 (-17.7%) and 2022 (-17.4%) were wider, and s3-goods-balance-peers shows it.
+3. s3 page line 101: HS 2711 exports of 0.21 billion "appearing for the first time" in 2025. Senegal's report has 6.9 million (2023) and 11.0 million (2024), and the cited chart shows them. What is new in 2025 is LNG.
+4. s3-commodity-shift note defines manufactures as HS 28-96 except 71 and 74-81, but the values follow config/product_groups.csv (HS 97 counted as manufactures, HS 47 as a commodity). Ghana 2024 would be 5.8% by the note's rule, against 6.1% shown. (Fix: make the note describe what config/product_groups.csv actually does, ideally generated from that file.)
+10 (s3 part). The s3-openness note says the Sub-Saharan series "starts in 2011", which is true apart from a lone 1960 value.
+
+Verify each finding yourself from data/clean before changing anything. If the checker is wrong on a point, say so with evidence in the progress file and log it as an AI-CHECK candidate. Any number in new text must come from code, not be typed.
+
+## Other agents running right now
+- F-20261124-2 is editing analysis/gravity, s1, s2, s4, s6 and their charts and content pages. Do not touch those.
+- F-20261125-3 is editing analysis/s9/, charts/s9-*, content/s9.md. Do not touch those.
+- Do not edit content/home.md (F-20261125-6 does that later). If a fix seems to need a shared module outside analysis/s3/, stop and note it in the progress file instead.
+
+## Rules for every analyst (WORKFLOW.md)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your RUBRIC-CHECKLIST.md rows (answers must still hold)
+3.1 Openness (X+M)/GDP over time vs regional peers. 3.2 Trade balance, goods and services charted separately. 3.3 Export and import structure by product. 3.4 Major trading partners. 3.5 Geographic concentration: depends on one or two partners? 3.6 20-year evolution: toward/away from manufacturing, services, commodities?
+
+## DECISIONS.md items that apply
+- G1.3: WDI GDP for every "% of GDP".
+- G1.5: WDI for openness and the trade balance. BACI for product mix, partners, RCA and gravity. Senegal series start in 2003. Footnote the BACI vs WDI import gap as a data-quality point.
+- D11: no internal ids (G1.x, T1.x) in chart text.
+- Also settled in Wave 1: BACI V202601 runs through 2024. Comtrade (Senegal's own report) has 2025 totals. WDI-based ranks say "of N", 1 = best.
+
+## Wave 1 source reports
+reviews/wave1/T1.2.md (trade flow data: BACI, WDI trade, Comtrade), reviews/wave1/T1.1.md (macro: WDI GDP).
+
+## How to run
+- Python: `.venv/bin/python`. Validator: `.venv/bin/python scripts/validate_charts.py`. Checks: `.venv/bin/python scripts/find_internal_ids.py`, `.venv/bin/python scripts/check_content.py s3`, `.venv/bin/python scripts/check_cited_numbers.py s3`.
+- Byte-identical check: run the s3 build twice and compare `shasum -a 256` of its outputs.
+- Nobody can approve permission prompts during this run, so prefer plain single commands (`.venv/bin/python path/to/script.py`, `shasum -a 256 files`) over inline Python heredocs, pipes, `&&` chains or for-loops, which may be denied. If a command is denied, find a simpler form and note it.
+- Plain English, short sentences, no em dashes or semicolons in site text.
+- Rule 4 of CLAUDE.md: any AI mistake you find goes in reviews/ai-checks/F-20261125-1.md as a candidate (the M1 world-group bug itself is one).
+
+## Files you may write
+analysis/s3/ (scripts, and takeaways.md via scripts), charts/s3-* (through scripts only), content/s3.md, reviews/fix/F-20261125-1.md, reviews/ai-checks/F-20261125-1.md. Nothing else.
+
+## Final report
+End with: what changed (before and after hashes of changed charts and takeaways), check results with counts, anything left over, and AI-CHECK candidates. Set Status: done in the progress file only if every done_when item is met.
+```
+
+### 2026-11-25 08:03 | Claude (directed by Cayden Khullar) -> subagent `case-study-lead` (fable) | F-20261125-3 s9 ranks and claims fix | session 1843a4af-953f-4f17-b4d1-d908e8382280
+
+```text
+You are the case-study-lead for task F-20261125-3 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1. This is part of the T5.4 fix loop, fix round 1 of 3.
+
+**Keep a progress file at `reviews/fix/F-20261125-3.md`. If it already exists, resume from it.** Update it after every step so a cut-off run can resume.
+
+## Task
+Title: Section 9 world ranks (T5.1 M3), fiscal GDP footnote, IMF revenue claim
+Workflow ref: reviews/verify-report.md M3 and section 3 item 1, reviews/claims-report.md failed claim 3.
+
+Done when: s9 world ranks map IMF codes UVK to XKX and WBG to PSE and leave out non-World Bank economies such as Taiwan (current account 95 of 193 in 2025 and 184 of 193 in 2023, debt 182 of 191 and 180 of 191, growth 21 of 194, inflation N 194), s9-fiscal-balance carries a GDP-basis footnote like s9-debt, the IMF hydrocarbon revenue sentence gives the first three years (0.5 to 1.6%), the 25-year average (about 1.5%) and the 2030 peak (about 3%) from IMF CR 19/28 para 35 in content/s9.md, analysis/s9/takeaways.md, s9-fiscal-balance and s9-what-to-watch, with 'small by design' softened, the s9 verdict heading reads as early evidence (G1.1), every changed section gives byte-identical output twice, check_content.py and check_cited_numbers.py pass on every changed section, scripts/find_internal_ids.py still clean, validator passes.
+
+## Task notes (from queue/queue.json, copied in full)
+Added Nov 25 by the orchestrator from T5.1 and T5.2 (fix round 1). Read reviews/verify-report.md M3 and section 3 item 1, and reviews/claims-report.md failed claim 3 and the G1.1 minor point. D2 covers only debt and current account, so add the footnote rather than widening D2. Fix the rank group in code. The home page numbers are updated in F-20261125-6, so do not edit content/home.md. Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-3.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-3.md.
+
+## The checker findings (quoted)
+**verify-report M3. Section 9 world ranks use the wrong set of economies.** The s9 page says "N counts World Bank economies with a value in the IMF file, aggregates excluded" (content/s9.md line 114). The ranks were computed by matching IMF codes to regions.csv as they are. Two World Bank economies drop out because the IMF codes differ (Kosovo is UVK in the IMF file and XKX in the World Bank list, West Bank and Gaza is WBG and PSE). Taiwan (TWN), which is in regions.csv but is not a World Bank economy, is ranked. Every Sub-Saharan Africa rank is right.
+| Measure (IMF WEO, Oct 2026) | Shown | Under the stated rule |
+|---|---|---|
+| Current account 2025 (1 = largest surplus) | 96 of 192 | 95 of 193 |
+| Current account 2023 | 183 of 192 | 184 of 193 |
+| Government debt 2025 (1 = lowest) | 181 of 190 | 182 of 191 |
+| Government debt 2023 | 179 of 190 | 180 of 191 |
+| Real GDP growth 2025 (1 = fastest) | 22 of 193 | 21 of 194 |
+| Inflation 2025 (1 = lowest) | 46 of 193 | 46 of 194 |
+| Inflation 2024 | 16 of 193 | 16 of 194 |
+Where it appears: rank fields, notes and takeaways of s9-current-account, s9-debt, s9-growth-split and s9-inflation-gap; s9-what-to-watch (debt row); content/s9.md lines 13, 47, 61, 71, 75 and the rank table, lines 118 to 125; analysis/s9/takeaways.md lines 11, 20 to 23, 44, 48, 49, 57 to 64. (content/home.md lines 112 and 114 too, but those belong to F-20261125-6, not you.)
+Raw files: data/raw/imf/datamapper/imf_datamapper_BCA_NGDPD.json, _GGXWDG_NGDP.json, _NGDP_RPCH.json, _PCPIPCH.json, data/clean/regions.csv.
+Common fix: build the world group from regions.csv rows that have a World Bank region (region != ''), not just is_aggregate == 0, and map IMF codes UVK to XKX and WBG to PSE.
+
+**verify-report section 3 item 1. G1.3, s9-fiscal-balance.** Revenue (IMF Africa REO), the overall balance (IMF WEO) and the World Bank MPO balance are on each source's own GDP, with no GDP-basis footnote. D2 approves the section 9 exception only for debt and current account ratios. Either extend D2 or add the s9-debt footnote. (s9-what-to-watch also divides BCEAO's primary income by BCEAO's GDP and says so in its note. Primary income is part of the current account, so D2 arguably covers it.) Decision taken: add the footnote, do not widen D2.
+
+**claims-report failed claim 3.** Claim: "The IMF expected hydrocarbon revenue of only 0.5 to 1.6% of GDP a year" (s9, s9-fiscal-balance, s9-what-to-watch, s9 takeaways). Why it fails: IMF CR 19/28 Table 3 gives "of which hydrocarbon - - - 0.5% 0.9% 1.6%" for the first production years, and paragraph 35 (page 22) says "Oil and gas-related revenues will reach around 3 percent of GDP at peak production in 2030 and would average about 1.5 percent of GDP per year over a 25-year period." The site presents the first-year figures as the IMF's expectation "a year", which understates the planned take by about half at peak. The chart note is careful ("in the first production years") but the takeaway, the what-to-watch table and the page text drop that qualifier, and the page uses the small range to argue that "the spending effect that drives Dutch disease is small by design".
+
+**claims-report minor point (G1.1).** content/s9.md heading "The verdict so far: Dutch disease with the CFA peg twist" (and the same heading in analysis/s9/takeaways.md) could be skimmed as a diagnosis. The body says "No Dutch disease is visible after 19 months". Suggest "The verdict so far: no Dutch disease yet, with the CFA peg twist".
+
+Verify each finding yourself from the raw and clean files before changing anything. The IMF CR 19/28 numbers (1.5%, 3%, 2030) must come from the saved raw copy of the report in data/raw (find it via data/MANIFEST.csv), quoted with paragraph and page. If they are cited numbers rather than computed ones, follow how the section already handles cited source figures so check_cited_numbers.py passes. If the checker is wrong on a point, say so with evidence and log an AI-CHECK candidate.
+
+## Other agents running right now
+- F-20261124-2 is editing analysis/gravity, s1, s2, s4, s6 and their charts and pages. F-20261125-1 is editing analysis/s3/, charts/s3-*, content/s3.md. Do not touch those.
+- Do not edit content/home.md. If a fix seems to need a shared module outside analysis/s9/, stop and note it in the progress file instead.
+
+## Your RUBRIC-CHECKLIST.md rows (answers must still hold)
+9.1 One policy, shock or episode distinctive to Senegal. 9.2 Argued with our own data, limits stated (13 s9 charts, 10 limits in analysis/s9/takeaways.md).
+
+## DECISIONS.md items that apply
+- G1.1: case study = oil and gas under the CFA peg, framed as "Senegal's oil arrived into a peg and a debt crisis: early evidence and the risks to watch." State the limits (19 months of production in the annual data, 28 months in ANSD's monthly data to September 2026).
+- G1.3: WDI GDP for every "% of GDP". D2: section 9 debt and current account ratios keep the IMF, World Bank or BCEAO GDP, an exception to G1.3, footnoted on every chart. This task adds a footnote to s9-fiscal-balance without widening D2.
+- D1 (GTA named, IMF CR 19/28 p.8 para 8), D3 (keep both World Bank capacity quote and ANSD tonnes), D4 (19 and 28 months), D5 (verdict: no Dutch disease visible yet, the live risk is fiscal; keep it), D11 (no internal ids in chart text).
+- Rank rule for the site: always "of N", 1 = best, global and Sub-Saharan Africa (regions.csv read with keep_default_na=False).
+
+## Wave 1 source reports
+reviews/wave1/T1.8.md (case study scoping), reviews/wave1/T1.1.md (macro data).
+
+## How to run
+- Python: `.venv/bin/python`. Validator: `.venv/bin/python scripts/validate_charts.py`. Checks: `.venv/bin/python scripts/find_internal_ids.py`, `.venv/bin/python scripts/check_content.py s9`, `.venv/bin/python scripts/check_cited_numbers.py s9`.
+- Byte-identical check: run the s9 build twice and compare `shasum -a 256` of its outputs.
+- Nobody can approve permission prompts during this run, so prefer plain single commands (`.venv/bin/python path/to/script.py`, `shasum -a 256 files`) over inline Python heredocs, pipes, `&&` chains or for-loops, which may be denied. If a command is denied, find a simpler form and note it.
+- Plain English, short sentences, no em dashes or semicolons in site text.
+- Rule 4 of CLAUDE.md: any AI mistake you find goes in reviews/ai-checks/F-20261125-3.md as a candidate (the M3 rank-group bug and the dropped IMF qualifier are both candidates).
+
+## Files you may write
+analysis/s9/ (scripts, and takeaways.md via scripts), charts/s9-* (through scripts only), content/s9.md, reviews/fix/F-20261125-3.md, reviews/ai-checks/F-20261125-3.md. Nothing else.
+
+## Final report
+End with: what changed (before and after hashes of changed charts and takeaways), check results with counts, anything left over, and AI-CHECK candidates. Set Status: done in the progress file only if every done_when item is met.
+```
+
+### 2026-11-25 12:03 | Cayden Khullar | human prompt | session fbbef749-7994-4a8c-aea4-422d0dcaa2f3
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-25 12:03 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261124-2 typed numbers fix | session fbbef749-7994-4a8c-aea4-422d0dcaa2f3
+
+```text
+You are the section-analyst for task F-20261124-2 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 2. This is part of the T5.4 fix loop, fix round 1 of 3.
+
+**Keep a progress file at `reviews/fix/F-20261124-2.md`. It already exists, so resume from it.** Attempt 1 was cut off by the usage limit after step 2 (before hashes recorded). Do not start over. Re-check `git status` and `git diff` on your files to see whether attempt 1 left any partial edits (an untracked helper analysis/gravity/scan_typed_numbers.py exists from attempt 1), then continue from step 3. Update the progress file after every step so a cut-off run can resume.
+
+## Task
+Title: Typed numbers in gravity and s4 chart notes, stale s2 lecture line (rule 1)
+Workflow ref: CLAUDE.md rule 1 ("Every number traces to a raw file. No number goes on the site unless it was computed by code in analysis/ from a file in data/clean/ ... A number you 'know' is not allowed."), plus reviews/verify-report.md section 3 items 7 and 8.
+
+Done when: No gravity or s4 chart note types a number that code could compute (the gravity 'median gap plus 6%', '31% to 56%' and '115 km', the s4-fuel-share '2021'): each is computed from data/clean or read from a file by code, analysis/s2/takeaways.md no longer says the institutions lecture is not taught yet, the s1, s2 and s6 build guards match the full scripts/find_internal_ids.py pattern, every changed section gives byte-identical output twice, analysis/s4/verify_outputs.py passes, check_content.py and check_cited_numbers.py pass on the changed sections, find_internal_ids.py still clean, validator passes, the gravity notes name the WDI series behind the BACI gap (verify-report section 3 item 7), the six s2 rank charts (s2-cpi-ranks, s2-doing-business, s2-lpi-components, s2-lpi-trend, s2-wgi-radar, s2-wgi-rule-of-law) say that 1 is best (item 8).
+
+## Task notes (from queue/queue.json, copied in full)
+Added Nov 24 by the orchestrator from F-20261118-5 (candidate 5 in reviews/ai-checks/F-20261118-5.md) and F-20261124-1 (its 'left for others'). The typed values match what the code computes, but rule 1 says no typed numbers. It sits after T5.1 to T5.3 in file order and does not block them, so the checkers run first. Run it in the T5.4 fix loop and fold in anything the checkers find in the same notes. Widen the s1, s2 and s6 build guards the way analysis/s7/common.py now does (F-20261124-1). Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261124-2.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261124-2.md. Nov 25 fix round 1: T5.1 found two more points in these files, gravity item 7 and s2 item 8 of reviews/verify-report.md section 3. Both are in done_when now. F-20261125-2, -4 and -8 wait for this task. Nov 25 round 5: was running when round 4 hit the usage limit. Reset to todo, resume from progress file, relaunched.
+
+## The two checker points (reviews/verify-report.md section 3, quoted)
+7. **Gravity notes:** "BACI ... close to WDI (median gap plus 6%) ... imports 31% to 56% above WDI" is reproduced only with WDI's balance-of-payments goods series (BX/BM.GSR.MRCH.CD). WDI's merchandise series (TX/TM.VAL.MRCH.CD.WT) gives +8.2% and 12.9% to 38.9%. Name the series.
+8. **Six s2 charts show a rank without saying what 1 means** in the rank label, note or takeaway: s2-cpi-ranks, s2-doing-business, s2-lpi-components, s2-lpi-trend, s2-wgi-radar, s2-wgi-rule-of-law. The page text says 1 = best, but the chart alone does not.
+
+Read first: reviews/fix/F-20261118-5.md, reviews/ai-checks/F-20261118-5.md (candidate 5), reviews/fix/F-20261124-1.md and analysis/s7/common.py (the guard pattern to copy), scripts/find_internal_ids.py (the full pattern).
+
+## Other agents running right now
+- F-20261125-1 is editing analysis/s3/, charts/s3-*, content/s3.md. Do not touch those.
+- F-20261125-3 is editing analysis/s9/, charts/s9-*, content/s9.md. Do not touch those.
+- Do not edit content/home.md (F-20261125-6 does that later). Do not change s4 world groups (that is F-20261125-2, which runs after you): only the typed '2021' in s4-fuel-share is yours in section 4.
+- If a fix seems to need a shared module outside your sections, stop and note it in the progress file instead.
+
+## Rules for every analyst (WORKFLOW.md)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your RUBRIC-CHECKLIST.md rows (answers must still hold)
+2.3 B-READY / Doing Business rank and score vs region. 2.4 WGI six dimensions. 2.5 CPI rank and trend. 2.6 LPI (Senegal's latest is 2018). 2.7 Global AND regional rank on each index, plus what it implies for trade and investment. 3.7 Does trade follow gravity? (our regression, pending G1.8, distances use the fallback). 4.2 Has comparative advantage shifted (s4-fuel-share). Sections 1 and 6 only through their build guards.
+
+## DECISIONS.md items that apply
+- G1.5: WDI for openness and trade balance, BACI for product mix, partners, RCA and gravity. Footnote the BACI vs WDI import gap (31-56%, mostly partner over-reporting) as a data-quality point. Now name which WDI series gives that gap (item 7).
+- G1.8: gravity distances use the fallback (great-circle between capitals from World Bank coordinates, dropping 14 partners, 0.15% of trade), pending Ramondo. Keep pending_clearance.
+- G1.11 and T6.0: the institutions lecture has now been taught (config/class_links.json was refreshed in T6.0). Read config/class_links.json for its date, do not guess.
+- D10: "top quarter" means rank / N of 0.25 or less. D11: no internal ids in chart text. D12: gravity headline is OLS, PPML is the robustness check. D17(a): name every tied WGI dimension.
+
+## Wave 1 source reports
+reviews/wave1/T1.1.md (macro and governance data: WDI, WGI, CPI, LPI, B-READY), reviews/wave1/T1.2.md (trade flows: BACI, WDI trade, gravity inputs).
+
+## How to run
+- Python: `.venv/bin/python`. Validator: `.venv/bin/python scripts/validate_charts.py`. Checks: `.venv/bin/python scripts/find_internal_ids.py`, `.venv/bin/python scripts/check_content.py <section>`, `.venv/bin/python scripts/check_cited_numbers.py <section>`, `.venv/bin/python analysis/s4/verify_outputs.py`.
+- Byte-identical check: run each changed section's build twice and compare `shasum -a 256` of its outputs.
+- Nobody can approve permission prompts during this run, so prefer plain single commands (`.venv/bin/python path/to/script.py`, `shasum -a 256 files`) over inline Python heredocs, pipes, `&&` chains or for-loops, which may be denied. If a command is denied, find a simpler form and note it.
+- Plain English, short sentences, no em dashes or semicolons in site text.
+- Rule 4 of CLAUDE.md: any AI mistake you find goes in reviews/ai-checks/F-20261124-2.md as a candidate.
+
+## Files you may write
+analysis/gravity/, analysis/s1/, analysis/s2/, analysis/s4/, analysis/s6/ (scripts, and takeaways.md via scripts), charts/gravity-*, charts/s1-*, charts/s2-*, charts/s4-*, charts/s6-* (through scripts only), content/gravity.md, content/s2.md, content/s4.md (only where a quoted sentence changed), reviews/fix/F-20261124-2.md, reviews/ai-checks/F-20261124-2.md. Nothing else.
+
+## Final report
+End with: what changed (before and after hashes of changed charts and takeaways), check results with counts, anything left over, and AI-CHECK candidates. Set Status: done in the progress file only if every done_when item is met.
+```
+
+### 2026-11-25 12:04 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261125-1 s3 world group fix | session fbbef749-7994-4a8c-aea4-422d0dcaa2f3
+
+```text
+You are the section-analyst for task F-20261125-1 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 2. This is part of the T5.4 fix loop, fix round 1 of 3.
+
+**Keep a progress file at `reviews/fix/F-20261125-1.md`. It already exists, so resume from it.** Attempt 1 was cut off by the usage limit after reading (step 1). Do not start over. Re-check `git status` and `git diff` on your files to see whether attempt 1 left any partial edits (an untracked helper analysis/s3/verify_fix_round1.py exists from attempt 1), then continue. Update the progress file after every step so a cut-off run can resume.
+
+## Task
+Title: Section 3 world group and wording (T5.1 M1)
+Workflow ref: reviews/verify-report.md M1 and section 3 items 2, 3, 4, 10.
+
+Done when: The s3 partner-concentration world group is built only from rows of regions.csv that have a World Bank region (N = 208, medians 0.126 and 0.125, Ghana import rank 180 of 208, Senegal's ranks unchanged), the s3 page says the 2023 goods deficit is the widest in dollars (2008 was wider as a share of GDP), says LNG (not petroleum gas) is what is new in 2025, the s3-commodity-shift note matches config/product_groups.csv, the s3-openness note handles the lone 1960 value, every changed section gives byte-identical output twice, check_content.py and check_cited_numbers.py pass on every changed section, scripts/find_internal_ids.py still clean, validator passes.
+
+## Task notes (from queue/queue.json, copied in full)
+Added Nov 25 by the orchestrator from T5.1 (fix round 1). Read reviews/verify-report.md M1, section 3 items 2, 3, 4 and the s3-openness point in item 10. Fix the world group in code (keep only regions.csv rows with a World Bank region), never by typing numbers. Update content/s3.md and analysis/s3/takeaways.md through their scripts where scripts write them. Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-1.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-1.md. Nov 25 round 5: was running when round 4 hit the usage limit. Reset to todo, resume from progress file, relaunched.
+
+## The checker findings (reviews/verify-report.md, quoted)
+**M1. Section 3 partner concentration ranks: N is 212, the stated rule gives 208.** The s3-partner-hhi-exports note says ranks cover "every World Bank economy that exported in BACI that year (aggregates and non-WB codes dropped)". N = 212 and the medians are reproduced only with Anguilla, Cook Islands, Montserrat and Niue kept. Senegal's own rank positions do not change (`c_s3_baci.py`).
+| Number | Shown | Under the stated rule |
+|---|---|---|
+| Export HHI world rank 2024 / 2013 / 2023 | 62, 21, 78 of 212 | 62, 21, 78 of 208 |
+| Import HHI world rank 2024 | 19 of 212 | 19 of 208 |
+| Median HHI of ranked economies 2024, exports / imports | 0.127 / 0.128 | 0.126 / 0.125 |
+| s3-concentration-table peer ranks (CIV, GHA, MLI) | of 212; Ghana imports 181 | of 208; Ghana imports 180 |
+Where it appears: s3-concentration-table, s3-partner-hhi-exports, s3-partner-hhi-imports; content/s3.md lines 79, 81, 83; analysis/s3/takeaways.md lines 11, 28, 29.
+Common fix: build the world group from regions.csv rows that have a World Bank region (region != ''), not just is_aggregate == 0.
+
+Section 3 items:
+2. s3 page line 25: "a gap of 5.3 billion or 17.3% of GDP, the widest of the period". It is the widest in dollars. As a share of GDP, 2008 (-20.2%), 2007 (-17.7%) and 2022 (-17.4%) were wider, and s3-goods-balance-peers shows it.
+3. s3 page line 101: HS 2711 exports of 0.21 billion "appearing for the first time" in 2025. Senegal's report has 6.9 million (2023) and 11.0 million (2024), and the cited chart shows them. What is new in 2025 is LNG.
+4. s3-commodity-shift note defines manufactures as HS 28-96 except 71 and 74-81, but the values follow config/product_groups.csv (HS 97 counted as manufactures, HS 47 as a commodity). Ghana 2024 would be 5.8% by the note's rule, against 6.1% shown. (Fix: make the note describe what config/product_groups.csv actually does, ideally generated from that file.)
+10 (s3 part). The s3-openness note says the Sub-Saharan series "starts in 2011", which is true apart from a lone 1960 value.
+
+Verify each finding yourself from data/clean before changing anything. If the checker is wrong on a point, say so with evidence in the progress file and log it as an AI-CHECK candidate. Any number in new text must come from code, not be typed.
+
+## Other agents running right now
+- F-20261124-2 is editing analysis/gravity, s1, s2, s4, s6 and their charts and content pages. Do not touch those.
+- F-20261125-3 is editing analysis/s9/, charts/s9-*, content/s9.md. Do not touch those.
+- Do not edit content/home.md (F-20261125-6 does that later). If a fix seems to need a shared module outside analysis/s3/, stop and note it in the progress file instead.
+
+## Rules for every analyst (WORKFLOW.md)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your RUBRIC-CHECKLIST.md rows (answers must still hold)
+3.1 Openness (X+M)/GDP over time vs regional peers. 3.2 Trade balance, goods and services charted separately. 3.3 Export and import structure by product. 3.4 Major trading partners. 3.5 Geographic concentration: depends on one or two partners? 3.6 20-year evolution: toward/away from manufacturing, services, commodities?
+
+## DECISIONS.md items that apply
+- G1.3: WDI GDP for every "% of GDP".
+- G1.5: WDI for openness and the trade balance. BACI for product mix, partners, RCA and gravity. Senegal series start in 2003. Footnote the BACI vs WDI import gap as a data-quality point.
+- D11: no internal ids (G1.x, T1.x) in chart text.
+- Also settled in Wave 1: BACI V202601 runs through 2024. Comtrade (Senegal's own report) has 2025 totals. WDI-based ranks say "of N", 1 = best.
+
+## Wave 1 source reports
+reviews/wave1/T1.2.md (trade flow data: BACI, WDI trade, Comtrade), reviews/wave1/T1.1.md (macro: WDI GDP).
+
+## How to run
+- Python: `.venv/bin/python`. Validator: `.venv/bin/python scripts/validate_charts.py`. Checks: `.venv/bin/python scripts/find_internal_ids.py`, `.venv/bin/python scripts/check_content.py s3`, `.venv/bin/python scripts/check_cited_numbers.py s3`.
+- Byte-identical check: run the s3 build twice and compare `shasum -a 256` of its outputs.
+- Nobody can approve permission prompts during this run, so prefer plain single commands (`.venv/bin/python path/to/script.py`, `shasum -a 256 files`) over inline Python heredocs, pipes, `&&` chains or for-loops, which may be denied. If a command is denied, find a simpler form and note it.
+- Plain English, short sentences, no em dashes or semicolons in site text.
+- Rule 4 of CLAUDE.md: any AI mistake you find goes in reviews/ai-checks/F-20261125-1.md as a candidate (the M1 world-group bug itself is one).
+
+## Files you may write
+analysis/s3/ (scripts, and takeaways.md via scripts), charts/s3-* (through scripts only), content/s3.md, reviews/fix/F-20261125-1.md, reviews/ai-checks/F-20261125-1.md. Nothing else.
+
+## Final report
+End with: what changed (before and after hashes of changed charts and takeaways), check results with counts, anything left over, and AI-CHECK candidates. Set Status: done in the progress file only if every done_when item is met.
+```
+
+### 2026-11-25 12:04 | Claude (directed by Cayden Khullar) -> subagent `case-study-lead` (fable) | F-20261125-3 s9 ranks and claims fix | session fbbef749-7994-4a8c-aea4-422d0dcaa2f3
+
+```text
+You are the case-study-lead for task F-20261125-3 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 2. This is part of the T5.4 fix loop, fix round 1 of 3.
+
+**Keep a progress file at `reviews/fix/F-20261125-3.md`. It already exists, so resume from it.** Attempt 1 was cut off by the usage limit after step 6 (M3 verified, IMF CR 19/28 verified, before hashes and baseline checks recorded). Do not start over. Re-check `git status` and `git diff` on your files to see whether attempt 1 left any partial edits (analysis/s9/explore_pdf_text.py is modified and analysis/s9/explore_rank_group.py is untracked from attempt 1), then continue from step 7. Update the progress file after every step so a cut-off run can resume.
+
+Note from the orchestrator on your step 5 finding: your progress file says IMF CR 19/28 Table 3 gives 0.5% (2022), 0.9% (2023) and 1.6% (2024-2040 average), so "first three years" in done_when is the checker's misreading. Follow the source, as you planned: 0.5% in 2022, 0.9% in 2023, 1.6% a year on average over 2024 to 2040, about 1.5% over 25 years, around 3% at the 2030 peak. That meets the intent of the done_when item. Log the misreading as an AI-CHECK candidate and say so plainly in your final report.
+
+## Task
+Title: Section 9 world ranks (T5.1 M3), fiscal GDP footnote, IMF revenue claim
+Workflow ref: reviews/verify-report.md M3 and section 3 item 1, reviews/claims-report.md failed claim 3.
+
+Done when: s9 world ranks map IMF codes UVK to XKX and WBG to PSE and leave out non-World Bank economies such as Taiwan (current account 95 of 193 in 2025 and 184 of 193 in 2023, debt 182 of 191 and 180 of 191, growth 21 of 194, inflation N 194), s9-fiscal-balance carries a GDP-basis footnote like s9-debt, the IMF hydrocarbon revenue sentence gives the first three years (0.5 to 1.6%), the 25-year average (about 1.5%) and the 2030 peak (about 3%) from IMF CR 19/28 para 35 in content/s9.md, analysis/s9/takeaways.md, s9-fiscal-balance and s9-what-to-watch, with 'small by design' softened, the s9 verdict heading reads as early evidence (G1.1), every changed section gives byte-identical output twice, check_content.py and check_cited_numbers.py pass on every changed section, scripts/find_internal_ids.py still clean, validator passes.
+
+## Task notes (from queue/queue.json, copied in full)
+Added Nov 25 by the orchestrator from T5.1 and T5.2 (fix round 1). Read reviews/verify-report.md M3 and section 3 item 1, and reviews/claims-report.md failed claim 3 and the G1.1 minor point. D2 covers only debt and current account, so add the footnote rather than widening D2. Fix the rank group in code. The home page numbers are updated in F-20261125-6, so do not edit content/home.md. Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-3.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-3.md. Nov 25 round 5: was running when round 4 hit the usage limit. Reset to todo, resume from progress file, relaunched.
+
+## The checker findings (quoted)
+**verify-report M3. Section 9 world ranks use the wrong set of economies.** The s9 page says "N counts World Bank economies with a value in the IMF file, aggregates excluded" (content/s9.md line 114). The ranks were computed by matching IMF codes to regions.csv as they are. Two World Bank economies drop out because the IMF codes differ (Kosovo is UVK in the IMF file and XKX in the World Bank list, West Bank and Gaza is WBG and PSE). Taiwan (TWN), which is in regions.csv but is not a World Bank economy, is ranked. Every Sub-Saharan Africa rank is right.
+| Measure (IMF WEO, Oct 2026) | Shown | Under the stated rule |
+|---|---|---|
+| Current account 2025 (1 = largest surplus) | 96 of 192 | 95 of 193 |
+| Current account 2023 | 183 of 192 | 184 of 193 |
+| Government debt 2025 (1 = lowest) | 181 of 190 | 182 of 191 |
+| Government debt 2023 | 179 of 190 | 180 of 191 |
+| Real GDP growth 2025 (1 = fastest) | 22 of 193 | 21 of 194 |
+| Inflation 2025 (1 = lowest) | 46 of 193 | 46 of 194 |
+| Inflation 2024 | 16 of 193 | 16 of 194 |
+Where it appears: rank fields, notes and takeaways of s9-current-account, s9-debt, s9-growth-split and s9-inflation-gap; s9-what-to-watch (debt row); content/s9.md lines 13, 47, 61, 71, 75 and the rank table, lines 118 to 125; analysis/s9/takeaways.md lines 11, 20 to 23, 44, 48, 49, 57 to 64. (content/home.md lines 112 and 114 too, but those belong to F-20261125-6, not you.)
+Raw files: data/raw/imf/datamapper/imf_datamapper_BCA_NGDPD.json, _GGXWDG_NGDP.json, _NGDP_RPCH.json, _PCPIPCH.json, data/clean/regions.csv.
+Common fix: build the world group from regions.csv rows that have a World Bank region (region != ''), not just is_aggregate == 0, and map IMF codes UVK to XKX and WBG to PSE.
+
+**verify-report section 3 item 1. G1.3, s9-fiscal-balance.** Revenue (IMF Africa REO), the overall balance (IMF WEO) and the World Bank MPO balance are on each source's own GDP, with no GDP-basis footnote. D2 approves the section 9 exception only for debt and current account ratios. Either extend D2 or add the s9-debt footnote. (s9-what-to-watch also divides BCEAO's primary income by BCEAO's GDP and says so in its note. Primary income is part of the current account, so D2 arguably covers it.) Decision taken: add the footnote, do not widen D2.
+
+**claims-report failed claim 3.** Claim: "The IMF expected hydrocarbon revenue of only 0.5 to 1.6% of GDP a year" (s9, s9-fiscal-balance, s9-what-to-watch, s9 takeaways). Why it fails: IMF CR 19/28 Table 3 gives "of which hydrocarbon - - - 0.5% 0.9% 1.6%" for the first production years, and paragraph 35 (page 22) says "Oil and gas-related revenues will reach around 3 percent of GDP at peak production in 2030 and would average about 1.5 percent of GDP per year over a 25-year period." The site presents the first-year figures as the IMF's expectation "a year", which understates the planned take by about half at peak. The chart note is careful ("in the first production years") but the takeaway, the what-to-watch table and the page text drop that qualifier, and the page uses the small range to argue that "the spending effect that drives Dutch disease is small by design".
+
+**claims-report minor point (G1.1).** content/s9.md heading "The verdict so far: Dutch disease with the CFA peg twist" (and the same heading in analysis/s9/takeaways.md) could be skimmed as a diagnosis. The body says "No Dutch disease is visible after 19 months". Suggest "The verdict so far: no Dutch disease yet, with the CFA peg twist". (Your progress file notes check_numbers.py X2 needs the takeaways heading to start with the rubric row title "Dutch disease with the CFA peg twist". Find a wording that satisfies both, or update the check in analysis/s9/ to match, and say which.)
+
+Verify each finding yourself from the raw and clean files before changing anything. The IMF CR 19/28 numbers (1.5%, 3%, 2030) must come from the saved raw copy of the report in data/raw (find it via data/MANIFEST.csv), quoted with paragraph and page. If they are cited numbers rather than computed ones, follow how the section already handles cited source figures so check_cited_numbers.py passes. If the checker is wrong on a point, say so with evidence and log an AI-CHECK candidate.
+
+## Other agents running right now
+- F-20261124-2 is editing analysis/gravity, s1, s2, s4, s6 and their charts and pages. F-20261125-1 is editing analysis/s3/, charts/s3-*, content/s3.md. Do not touch those.
+- Do not edit content/home.md. If a fix seems to need a shared module outside analysis/s9/, stop and note it in the progress file instead.
+
+## Your RUBRIC-CHECKLIST.md rows (answers must still hold)
+9.1 One policy, shock or episode distinctive to Senegal. 9.2 Argued with our own data, limits stated (13 s9 charts, 10 limits in analysis/s9/takeaways.md).
+
+## DECISIONS.md items that apply
+- G1.1: case study = oil and gas under the CFA peg, framed as "Senegal's oil arrived into a peg and a debt crisis: early evidence and the risks to watch." State the limits (19 months of production in the annual data, 28 months in ANSD's monthly data to September 2026).
+- G1.3: WDI GDP for every "% of GDP". D2: section 9 debt and current account ratios keep the IMF, World Bank or BCEAO GDP, an exception to G1.3, footnoted on every chart. This task adds a footnote to s9-fiscal-balance without widening D2.
+- D1 (GTA named, IMF CR 19/28 p.8 para 8), D3 (keep both World Bank capacity quote and ANSD tonnes), D4 (19 and 28 months), D5 (verdict: no Dutch disease visible yet, the live risk is fiscal; keep it), D11 (no internal ids in chart text).
+- Rank rule for the site: always "of N", 1 = best, global and Sub-Saharan Africa (regions.csv read with keep_default_na=False).
+
+## Wave 1 source reports
+reviews/wave1/T1.8.md (case study scoping), reviews/wave1/T1.1.md (macro data).
+
+## How to run
+- Python: `.venv/bin/python`. Validator: `.venv/bin/python scripts/validate_charts.py`. Checks: `.venv/bin/python scripts/find_internal_ids.py`, `.venv/bin/python scripts/check_content.py s9`, `.venv/bin/python scripts/check_cited_numbers.py s9`.
+- Byte-identical check: run the s9 build twice and compare `shasum -a 256` of its outputs.
+- Nobody can approve permission prompts during this run, so prefer plain single commands (`.venv/bin/python path/to/script.py`, `shasum -a 256 files`) over inline Python heredocs, pipes, `&&` chains or for-loops, which may be denied. If a command is denied, find a simpler form and note it.
+- Plain English, short sentences, no em dashes or semicolons in site text.
+- Rule 4 of CLAUDE.md: any AI mistake you find goes in reviews/ai-checks/F-20261125-3.md as a candidate (the M3 rank-group bug, the dropped IMF qualifier and the checker's "first three years" misreading are all candidates).
+
+## Files you may write
+analysis/s9/ (scripts, and takeaways.md via scripts), charts/s9-* (through scripts only), content/s9.md, data/clean/s9_case_timeline.csv and its one data/MANIFEST.csv row only through timeline_facts.py as it already does, reviews/fix/F-20261125-3.md, reviews/ai-checks/F-20261125-3.md. Nothing else.
+
+## Final report
+End with: what changed (before and after hashes of changed charts and takeaways), check results with counts, anything left over, and AI-CHECK candidates. Set Status: done in the progress file only if every done_when item is met.
+```

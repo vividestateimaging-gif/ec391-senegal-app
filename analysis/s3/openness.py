@@ -85,6 +85,8 @@ def main() -> dict:
         "sen_openness_mean": float(sen.loc[common_years].mean()),
         "ssf_openness_mean": float(ssf.loc[common_years].mean()),
         "ssf_first_year": int(ssf.index.min()),
+        "ssf_last_year": int(ssf.index.max()),
+        "ssf_years_with_values": int(ssf.notna().sum()),
         "compared_years": [int(min(common_years)), int(max(common_years))],
         "ssf_openness_latest": float(ssf.loc[latest]) if latest in ssf.index else None,
         "ssf_openness_rank_year": float(ssf.loc[rank_year]) if rank_year in ssf.index else None,
@@ -151,7 +153,8 @@ def main() -> dict:
                  "(WDI NE.TRD.GNFS.ZS). Sub-Saharan Africa and World are World Bank aggregates. Ranks are computed "
                  f"across all World Bank economies with data in {rank_year} (aggregates dropped, 1 = most open), the latest "
                  f"year in which at least {MIN_ECONOMIES_FOR_RANK} economies report. Later years have thinner coverage. "
-                 f"The aggregate's series starts in {facts['ssf_first_year']}, so the averages in the takeaway cover "
+                 f"Within this window ({c.START_YEAR} to {latest}) the Sub-Saharan Africa aggregate has values only from "
+                 f"{facts['ssf_first_year']} to {facts['ssf_last_year']}, so the averages in the takeaway cover "
                  f"{facts['compared_years'][0]} to {facts['compared_years'][1]} ({facts['years_compared']} years). Small economies "
                  "tend to look more open than large ones (class, Sep 8)."),
         "takeaway": (f"Senegal's openness was {c.fmt(facts['sen_openness_latest'])}% of GDP in {latest}, up from "

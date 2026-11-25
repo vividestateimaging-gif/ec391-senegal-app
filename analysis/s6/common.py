@@ -438,9 +438,13 @@ TEXT_FIELDS = ["title", "subtitle", "note", "takeaway", "x_label", "y_label", "u
 
 
 # Internal ids and process words (G1.3, T2.7, D7, Gate 2, Wave 1 ...) never reach reader-facing text. Plain words
-# instead (DECISIONS.md, Gate 2 D11). The pending_clearance field is meant to hold ids, so the chart walk skips it.
-INTERNAL_ID = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+[a-z]?|D\d{1,2}|D-ANSD|F-\d{8}-\d+|[Gg]ate \d|[Ww]ave \d"
+# instead (DECISIONS.md, Gate 2 D11). The same set as analysis/s7/common.py: every id of scripts/find_internal_ids.py,
+# including the checklist's extra rows (X1, X2) and two-digit Gate or Wave numbers, plus lowercase gate/wave and the
+# process words. The pending_clearance field is meant to hold ids, so the chart walk skips it, and checklist ids are
+# allowed inside rubric_rows, as in the finder. test_plain_words.py checks the pattern against the finder's.
+INTERNAL_ID = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+[a-z]?|D\d{1,2}|D-ANSD|X\d+|F-\d{8}-\d+|[Gg]ate \d+|[Ww]ave \d+"
                          r"|[Oo]rchestrator|DECISIONS\.md)\b")
+CHECKLIST_ROW = re.compile(r"X\d+")
 
 
 def check_text(s: str, where: str) -> None:
@@ -470,8 +474,9 @@ def _chart_strings(obj, path: str = ""):
 def check_internal_ids(chart: dict) -> None:
     """Stop the build if any chart string outside pending_clearance names an internal id or a process word."""
     for where, s in _chart_strings(chart):
-        hit = INTERNAL_ID.search(s)
-        if hit:
+        for hit in INTERNAL_ID.finditer(s):
+            if where.startswith(".rubric_rows") and CHECKLIST_ROW.fullmatch(hit.group(0)):
+                continue
             raise ValueError(f"chart {chart.get('id')}{where}: internal id or process word {hit.group(0)!r} in "
                              f"{s!r}. Say it in plain words.")
 

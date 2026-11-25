@@ -95,3 +95,11 @@ partner_iso3         partner_name   x_musd  resid_core  resid_full  years  ratio
          MRT           Mauritania  464.732       0.268       1.603      5       1.308       4.968                 HS 72, Base metals and articles                  20.273
          GMB               Gambia  957.350      -0.009      -0.125      5       0.991       0.882    HS 25, Salt, stone, sulphur, lime and cement                  20.625
 
+## Data checks quoted in the chart notes
+
+- BACI vs WDI balance-of-payments goods (BX.GSR.MRCH.CD, BM.GSR.MRCH.CD), Senegal, 2003-2023: export gap median 6.2%, import gap 30.8% to 56.1%. These are the figures in the notes.
+- BACI vs WDI merchandise (WTO-based), Senegal, 2003-2024: export gap median 8.2%, import gap 12.9% to 38.9%. Not in the notes, recorded to show the gap depends on the series.
+- Crude oil (HS 2709) exports: 918.6 million US$ in 2024, at most 33.6 million a year in 2003-2023 (peak 2019), with exports in 19 of those 21 years.
+- World Bank capital point vs the Natural Earth capital: Mali 115.3 km, Cote d'Ivoire 1.7 km.
+- Most years any partner appears in the panel: 22. Gravity lecture date (config/class_links.json): 2026-10-27. ECOWAS exit (config/peers.json): Burkina Faso, Mali and Niger, 2025-01-29.
+

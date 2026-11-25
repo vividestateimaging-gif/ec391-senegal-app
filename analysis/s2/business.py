@@ -275,7 +275,8 @@ c.write_chart({
                 stmt["source"], src_reg],
     "note": (f"Doing Business {EDITION} was the last edition. The World Bank discontinued the report on {stmt_day}, "
              f"\"{stmt['quote']}\" (World Bank statement). It is shown only as old context, and B-READY {BY} is the current measure. "
-             f"Global ranks are the official ranks of the {ease['n']} economies ranked. {unranked_clause}"
+             f"Global ranks are the official ranks of the {ease['n']} economies ranked, 1 = most business-friendly rules. "
+             f"{unranked_clause}"
              f"Sub-Saharan ranks order the official ranks of the {ease['n_ssa']} Sub-Saharan economies, our calculation. "
              f"Re-ranking the scores of the ranked economies gives the official ranks ({ease['rerank_mismatches']} differences "
              f"for the overall rank, {tab['rerank_mismatches']} for trading across borders). The Sub-Saharan average is an "

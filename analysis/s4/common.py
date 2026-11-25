@@ -47,6 +47,23 @@ NOTE_2024 = (
     "WDI's WTO-based total), so treat 2024 values as provisional."
 )
 
+RENTS_CODE = "NY.GDP.TOTL.RT.ZS"  # WDI total natural resources rents, % of GDP
+
+
+def rents_last_year() -> int:
+    """Last year of WDI total natural resource rents for Senegal in data/clean/macro_resources.csv.
+
+    The s4-fuel-share note says the rents series stops in this year, and endowments.py ranks rents in it. Both used to
+    type it (CLAUDE.md rule 1). Stops the build if Senegal's series ends before the series as a whole, because the
+    notes would then name the wrong year for "the series stops".
+    """
+    d = pd.read_csv(CLEAN / "macro_resources.csv", usecols=["iso3", "year", "indicator_code", "value"])
+    d = d[(d["indicator_code"] == RENTS_CODE) & d["value"].notna()]
+    last = int(d.loc[d["iso3"] == FOCUS, "year"].max())
+    if last != int(d["year"].max()):
+        raise ValueError(f"Senegal's rents end in {last} but the series runs to {int(d['year'].max())}: reword the notes")
+    return last
+
 
 # ----------------------------------------------------------------------------
 # Loaders

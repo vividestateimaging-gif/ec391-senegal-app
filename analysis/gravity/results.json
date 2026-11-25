@@ -668,10 +668,61 @@
   "ramondo_2000": -1.12,
   "ramondo_2024": -1.46,
   "feyrer": -0.46,
-  "source": "EC391 gravity lecture deck (Ramondo, Oct 27 2026), file 51 CAS_EC_391_gravity.pdf in the class folder, slides 8 and 27. Recorded in reviews/wave1/T1.9.md and re-read from the deck text by T2.4 on 2026-11-08."
+  "source": "EC391 gravity lecture deck (Ramondo, Oct 27 2026), file 51 CAS_EC_391_gravity.pdf in the class folder, slides 8 and 27. Recorded in reviews/wave1/T1.9.md and re-read from the deck text by T2.4 on 2026-11-08.",
+  "lecture_date": "2026-10-27"
  },
  "benchmark_phrase_full_ols": "between Ramondo's two world-sample estimates (-1.12 for 2000 and -1.46 for 2024, class slide 8) and about 2.5 times Feyrer's Suez sea-distance estimate of -0.46 (slide 27)",
  "benchmark_phrase_core_ols": "steeper than both of Ramondo's world-sample estimates (-1.12 for 2000 and -1.46 for 2024, class slide 8) and about 5.2 times Feyrer's Suez sea-distance estimate of -0.46 (slide 27)",
+ "data_checks": {
+  "baci_vs_wdi_gap_pct": {
+   "bop_goods": {
+    "years": [
+     2003,
+     2023
+    ],
+    "exports_median_pct": 6.16,
+    "imports_min_pct": 30.78,
+    "imports_max_pct": 56.08,
+    "series": {
+     "exports": "BX.GSR.MRCH.CD",
+     "imports": "BM.GSR.MRCH.CD"
+    }
+   },
+   "merchandise": {
+    "years": [
+     2003,
+     2024
+    ],
+    "exports_median_pct": 8.24,
+    "imports_min_pct": 12.86,
+    "imports_max_pct": 38.89
+   }
+  },
+  "crude_hs2709_musd": {
+   "latest_year": 2024,
+   "latest": 918.6114,
+   "earlier_years": [
+    2003,
+    2023
+   ],
+   "earlier_max": 33.5815,
+   "earlier_max_year": 2019,
+   "earlier_years_with_exports": 19
+  },
+  "wb_point_vs_natural_earth_capital_km": {
+   "MLI": 115.3133,
+   "CIV": 1.6941
+  },
+  "max_years_per_partner": 22,
+  "ecowas_exit": {
+   "date": "2025-01-29",
+   "countries": [
+    "Burkina Faso",
+    "Mali",
+    "Niger"
+   ]
+  }
+ },
  "charts": [
   "gravity-coefficients.json",
   "gravity-distance-elasticity-by-year.json",

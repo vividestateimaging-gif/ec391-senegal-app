@@ -54,9 +54,46 @@ def aggregate_isos() -> set[str]:
     return set(r.loc[r["is_aggregate"].astype(int) == 1, "iso3"])
 
 
+# IMF DataMapper codes that differ from the World Bank's for the same economy. Every Series ranked here is re-keyed with
+# this map first, so Kosovo and West Bank and Gaza count as the World Bank economies they are (fix round 1, number-verifier
+# finding M3: without the map both dropped out of N, and Taiwan, which has no World Bank region, was counted).
+IMF_TO_WB = {"UVK": "XKX", "WBG": "PSE"}
+
+
+def _has_region(r: pd.DataFrame) -> pd.Series:
+    return r["region"].astype(str).str.strip() != ""
+
+
 def economy_isos() -> set[str]:
+    """World Bank economies: regions.csv rows that are not aggregates and have a World Bank region. Rows without a region
+    (Taiwan, Reunion and other territories that appear only in some index files) are not World Bank economies and are
+    left out of every world rank, as the rank notes say."""
     r = regions()
-    return set(r.loc[r["is_aggregate"].astype(int) == 0, "iso3"])
+    keep = (r["is_aggregate"].astype(int) == 0) & _has_region(r)
+    return set(r.loc[keep, "iso3"])
+
+
+def non_wb_isos() -> set[str]:
+    """regions.csv rows that are not aggregates but have no World Bank region (not World Bank economies)."""
+    r = regions()
+    keep = (r["is_aggregate"].astype(int) == 0) & ~_has_region(r)
+    return set(r.loc[keep, "iso3"])
+
+
+def to_wb_codes(values: pd.Series) -> pd.Series:
+    """Re-key a Series indexed by IMF codes to World Bank codes (IMF_TO_WB). Stops if two codes would collide."""
+    v = values.rename(index=IMF_TO_WB)
+    if v.index.has_duplicates:
+        dup = sorted(set(v.index[v.index.duplicated()]))
+        raise ValueError(f"duplicate codes after mapping IMF codes to World Bank codes: {dup}")
+    return v
+
+
+def imf_non_wb_names() -> list[str]:
+    """Names of the regions.csv rows without a World Bank region that carry a value in the IMF file. They are left out of
+    the world ranks, and the rank notes name them."""
+    codes = set(imf().dropna(subset=["value"])["iso3"].replace(IMF_TO_WB)) & non_wb_isos()
+    return [nm(x) for x in sorted(codes)]
 
 
 def ssa_isos() -> set[str]:
@@ -328,8 +365,9 @@ def src_country_report(file: str, name: str) -> dict:
 
 
 def rank_of(values: pd.Series, iso3: str, higher_is_better: bool) -> dict:
-    """Global and Sub-Saharan Africa ranks for a Series indexed by iso3. Aggregates are never ranked."""
-    v = values.dropna().astype(float)
+    """Global and Sub-Saharan Africa ranks for a Series indexed by iso3 (IMF or World Bank codes). IMF codes are mapped to
+    World Bank codes first (IMF_TO_WB). Aggregates and territories without a World Bank region are never ranked."""
+    v = to_wb_codes(values.dropna().astype(float))
     v = v[v.index.isin(economy_isos())]
     g = v.rank(ascending=not higher_is_better, method="min").astype(int)
     ssa = v[v.index.isin(ssa_isos())]

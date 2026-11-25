@@ -109,16 +109,29 @@ def main() -> int:
     fra_series = series("s9-rer-under-peg", "Bilateral real rate vs France (check, WDI CPI indexes)")
     check("France line in chart = facts", close(fra_series["y"][-1], fra_based, 0.01))
 
-    # 5. Ranks re-derived with independent code (count of strictly better values plus one = rank method min)
+    # 5. Ranks re-derived with independent code (count of strictly better values plus one = rank method min). The world
+    # group is the one the rank notes state: World Bank economies = regions.csv rows with a World Bank region, aggregates
+    # excluded, with the IMF's own codes for Kosovo (UVK) and West Bank and Gaza (WBG) mapped to the World Bank's (XKX, PSE).
+    # Before fix round 1 both this check and common.py used every is_aggregate == 0 row as it was, which lost those two
+    # economies and counted Taiwan (number-verifier finding M3).
     imf = rd("t18_imf_datamapper_checks.csv")
-    reg = rd("regions.csv")
     reg = pd.read_csv(CLEAN / "regions.csv", keep_default_na=False)
-    econ = set(reg.loc[reg["is_aggregate"].astype(str) == "0", "iso3"])
-    ssa = set(reg.loc[(reg["is_aggregate"].astype(str) == "0") & (reg["region_code"] == "SSF"), "iso3"])
+    code_map = {"UVK": "XKX", "WBG": "PSE"}
+    not_agg = reg["is_aggregate"].astype(str) == "0"
+    has_region = reg["region"].astype(str).str.strip() != ""
+    econ = set(reg.loc[not_agg & has_region, "iso3"])
+    no_region = set(reg.loc[not_agg & ~has_region, "iso3"])
+    ssa = set(reg.loc[not_agg & (reg["region_code"] == "SSF"), "iso3"])
+
+    def ranked_values(ind: str, year: int) -> pd.Series:
+        d = imf[(imf["indicator"] == ind) & (imf["year"] == year)].dropna(subset=["value"]).copy()
+        d["iso3"] = d["iso3"].replace(code_map)
+        if d["iso3"].duplicated().any():
+            raise ValueError(f"{ind} {year}: duplicate codes after the IMF to World Bank code map")
+        return d[d["iso3"].isin(econ)].set_index("iso3")["value"].astype(float)
 
     def rank(ind: str, year: int, higher_better: bool) -> tuple[int, int, int, int]:
-        d = imf[(imf["indicator"] == ind) & (imf["year"] == year)].dropna(subset=["value"])
-        v = d[d["iso3"].isin(econ)].set_index("iso3")["value"].astype(float)
+        v = ranked_values(ind, year)
         sen = v["SEN"]
         better = (v > sen) if higher_better else (v < sen)
         vs = v[v.index.isin(ssa)]
@@ -126,14 +139,52 @@ def main() -> int:
         return int(better.sum()) + 1, len(v), int(better_s.sum()) + 1, len(vs)
 
     for label, ind, year, hb, got in (("debt 2025 (1 = lowest)", "GGXWDG_NGDP", 2025, False, ex["rank_debt"]),
+                                      ("debt 2023 (1 = lowest)", "GGXWDG_NGDP", 2023, False, ex["rank_debt_pre"]),
                                       ("current account 2025 (1 = highest)", "BCA_NGDPD", 2025, True, ex["rank_ca"]),
+                                      ("current account 2023 (1 = highest)", "BCA_NGDPD", 2023, True, ex["rank_ca_pre"]),
                                       ("growth 2025 (1 = fastest)", "NGDP_RPCH", 2025, True, gr["rank_growth"]),
-                                      ("inflation 2025 (1 = lowest)", "PCPIPCH", 2025, False, peg["rank_infl"])):
+                                      ("inflation 2025 (1 = lowest)", "PCPIPCH", 2025, False, peg["rank_infl"]),
+                                      ("inflation 2024 (1 = lowest)", "PCPIPCH", 2024, False, peg["rank_infl_prev"])):
         g, gn, r, rn = rank(ind, year, hb)
         check(f"rank {label} = {g} of {gn} global, {r} of {rn} SSA",
               (g, gn, r, rn) == (got["global"], got["global_n"], got["regional"], got["regional_n"]),
               f"facts {got['global']} of {got['global_n']}, {got['regional']} of {got['regional_n']}")
     check("debt rank in chart = facts", chart("s9-debt")["rank"]["global"] == ex["rank_debt"]["global"])
+    grp = set(ranked_values("GGXWDG_NGDP", 2025).index)
+    check("world rank group counts Kosovo (XKX) and West Bank and Gaza (PSE) and leaves out every regions.csv row without a World Bank region",
+          {"XKX", "PSE"} <= grp and not (grp & no_region), f"left out: {sorted(no_region & set(imf['iso3'].replace(code_map)))}")
+    raw_debt = json.loads((ROOT / "data" / "raw" / "imf" / "datamapper" / "imf_datamapper_GGXWDG_NGDP.json").read_text(encoding="utf-8"))
+    raw_codes = set(raw_debt["values"]["GGXWDG_NGDP"]) if "values" in raw_debt else set()
+    check("the raw IMF debt file carries the IMF codes UVK and WBG (so the map is needed) and no XKX or PSE",
+          {"UVK", "WBG"} <= raw_codes and not ({"XKX", "PSE"} & raw_codes), f"{len(raw_codes)} codes")
+    for cid in ("s9-current-account", "s9-debt", "s9-growth-split", "s9-inflation-gap"):
+        rk = chart(cid)["rank"]
+        check(f"{cid} rank text in note and takeaway matches its rank field",
+              f"{rk['global']} of {rk['global_n']} worldwide" in chart(cid)["note"] and f"{rk['global']} of {rk['global_n']} worldwide" in chart(cid)["takeaway"])
+
+    # 5b. GDP-basis footnote (number-verifier section 3 item 1): the fiscal chart carries the same footnote as debt and the
+    # current account, and the IMF 2019 revenue plan is quoted with its qualifiers from the checked paragraph 35 quote.
+    fn = chart("s9-fiscal-balance")["note"]
+    check("s9-fiscal-balance carries the GDP-basis footnote (same wording as s9-debt)",
+          "Other pages on this site divide by World Bank WDI GDP. This chart is an exception" in fn and "on its own GDP" in fn)
+    tlq = rd("s9_case_timeline.csv").set_index("event_id")   # section 7 below reloads the same file for its own checks
+    p35 = str(tlq.loc["imf_2019_revenue_peak_2030", "quote"])
+    mp = re.search(r"around (\d+(?:\.\d+)?) percent of GDP at peak production in (\d{4})", p35)
+    ma = re.search(r"average about (\d+(?:\.\d+)?) percent of GDP per year over a (\d+)-year period", p35)
+    ft = chart("s9-fiscal-balance")["takeaway"]
+    watch_rows = " ".join(cell for row in chart("s9-what-to-watch")["data"]["rows"] for cell in row if isinstance(cell, str))
+    tk_text = (HERE / "takeaways.md").read_text(encoding="utf-8")
+    page_text = (ROOT / "content" / "s9.md").read_text(encoding="utf-8")
+    check("IMF 2019 revenue plan: peak, peak year, 25-year average and horizon from the checked paragraph 35 quote are in the fiscal note, takeaway, watch table, takeaways.md and the page",
+          mp is not None and ma is not None and all(all(x in t for x in (f"{mp.group(1)}%", mp.group(2), f"{ma.group(1)}%", ma.group(2)))
+                                                    for t in (fn, ft, watch_rows, tk_text, page_text)),
+          f"{mp.groups() if mp else None} {ma.groups() if ma else None}")
+    row_q = str(tlq.loc["imf_2019_revenue_projection", "quote"])
+    first_cells = re.findall(r"(\d+(?:\.\d+)?)%", row_q)
+    check("IMF 2019 revenue plan: the Table 3 cells (0.5, 0.9, 1.6) are in the fiscal note and the page",
+          len(first_cells) == 3 and all(f"{v}%" in fn and f"{v}%" in page_text for v in first_cells), ", ".join(first_cells))
+    check("no s9 text presents the Table 3 range as a yearly figure or calls the spending effect small by design",
+          not any(s in fn + ft + watch_rows + tk_text + page_text for s in ("0.5 to 1.6% of GDP a year", "small by design")))
 
     # 6. World Bank MPO and BCEAO values straight from their clean files
     mpo = rd("t16_sen_mpo_vintages.csv")

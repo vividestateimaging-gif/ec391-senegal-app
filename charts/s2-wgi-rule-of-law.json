@@ -821,7 +821,7 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "Rule of Law measures confidence in the rules of society: contract enforcement, property rights, the police and the courts. Score = linear rescaling of the WGI estimate, not a percentile. Regional ranks come from the estimate. The Sub-Saharan line is the unweighted mean of the Sub-Saharan economies with a score each year, our calculation. WGI publishes margins of error, so small year-to-year moves are usually not significant.",
+ "note": "Rule of Law measures confidence in the rules of society: contract enforcement, property rights, the police and the courts. Score = linear rescaling of the WGI estimate, not a percentile. Regional ranks come from the estimate, with 1 = best. The Sub-Saharan line is the unweighted mean of the Sub-Saharan economies with a score each year, our calculation. WGI publishes margins of error, so small year-to-year moves are usually not significant.",
  "takeaway": "Senegal's Rule of Law score was 55.5 in 2025, against a Sub-Saharan average of 45.5. Its regional rank went from 7 of 47 in 2005 to 10 of 48 in 2025, with its best year in 2005 (7 of 47).",
  "rubric_rows": [
   "2.4",

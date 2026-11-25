@@ -68,7 +68,7 @@ def main() -> None:
          "World Bank WDI (s9-sector-shares)"],
         ["Government revenue and the oil take",
          f"Revenue excluding grants {f(ex['revenue'][L])}% of GDP in {L}, {f(ex['revenue'][pre])}% in {pre}. Actual oil and gas revenue for {oily} and {L} not yet published by an approved source. "
-         f"IMF 2019 plan: {ex['revenue_projection_2019']}% of GDP a year",
+         f"IMF 2019 plan: {ex['revenue_plan_2019']['summary']}",
          "A revenue jump spent on non-traded goods and wages, rather than saved in the two funds or used to cut debt",
          "IMF Africa REO and country reports (s9-fiscal-balance)"],
         ["Public debt",

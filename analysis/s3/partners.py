@@ -231,18 +231,20 @@ def main() -> dict:
     hhi_from_bilateral = float(cx[(cx["iso3"] == c.FOCUS) & (cx["year"] == latest)]["hhi"].iloc[0])
     consistency = abs(hhi_from_partner_file - hhi_from_bilateral)
 
-    def rank_table(conc: pd.DataFrame, year: int) -> tuple[dict, pd.Series]:
-        v = conc[conc["year"] == year].set_index("iso3")["hhi"]
-        # rank only World Bank economies (drop non-WB BACI codes such as 'Other Asia, nes'), lowest HHI = 1
+    def rank_table(conc: pd.DataFrame, year: int) -> tuple[dict, pd.Series, int]:
+        v_all = conc[conc["year"] == year].set_index("iso3")["hhi"]
+        # rank only World Bank economies (common.economies: not an aggregate and assigned to a World Bank region).
+        # BACI codes for territories without a World Bank region and 'not elsewhere specified' areas are dropped.
+        # Lowest HHI = 1. Also returns how many BACI codes the rule dropped that year.
         econ = set(c.economies()["iso3"])
-        v = v[v.index.isin(econ)]
-        return {iso: c.rank_of(v, iso, ascending=True) for iso in isos if iso in v.index}, v
+        v = v_all[v_all.index.isin(econ)]
+        return {iso: c.rank_of(v, iso, ascending=True) for iso in isos if iso in v.index}, v, int(len(v_all) - len(v))
 
-    rx, vx = rank_table(cx, latest)
-    rm, vm = rank_table(cm, latest)
-    rx_prev, _ = rank_table(cx, compare_year)
-    rx_prev1, _ = rank_table(cx, latest - 1)
-    rm_prev1, _ = rank_table(cm, latest - 1)
+    rx, vx, dropped_x = rank_table(cx, latest)
+    rm, vm, dropped_m = rank_table(cm, latest)
+    rx_prev, _, _ = rank_table(cx, compare_year)
+    rx_prev1, _, _ = rank_table(cx, latest - 1)
+    rm_prev1, _, _ = rank_table(cm, latest - 1)
 
     def series_hhi(conc: pd.DataFrame) -> list[dict]:
         out = []
@@ -286,6 +288,8 @@ def main() -> dict:
         "sen_export_hhi_min_year": int(sen_x_hist.idxmin()), "sen_export_hhi_min": float(sen_x_hist.min()),
         "median_export_hhi_ranked": float(vx.median()), "median_import_hhi_ranked": float(vm.median()),
         "median_export_hhi_ssa": float(vx[vx.index.isin(ssa)].median()),
+        "ranked_economies_latest": {"exports": int(len(vx)), "imports": int(len(vm)),
+                                    "baci_codes_dropped_exports": dropped_x, "baci_codes_dropped_imports": dropped_m},
         "hhi_consistency_gap": consistency,
     }
 
@@ -424,8 +428,11 @@ def main() -> dict:
                  "year": latest, "index": "Export partner HHI, 1 = most diversified"},
         "sources": [src_baci, src_reg],
         "note": base_note + ("HHI = sum over partners of (partner share of exports) squared. 1 / HHI is the 'effective number' of "
-                             "equally sized partners. Ranks cover every World Bank economy that exported in BACI that year "
-                             "(aggregates and non-WB codes dropped), with Sub-Saharan Africa from the World Bank region list. "
+                             "equally sized partners. Ranks cover every World Bank economy that exported in BACI that year: "
+                             f"{facts['ranked_economies_latest']['exports']} economies in {latest}, after dropping "
+                             f"{facts['ranked_economies_latest']['baci_codes_dropped_exports']} BACI exporter codes that are not World Bank "
+                             "economies (territories without a World Bank region and areas not elsewhere specified). Sub-Saharan Africa "
+                             "membership follows the World Bank region list. "
                              f"Median HHI of ranked economies in {latest}: {c.fmt(facts['median_export_hhi_ranked'], 3)}. In {latest - 1} "
                              f"Senegal ranked {sen_c['rank_exports_prev_year']['global']} of {sen_c['rank_exports_prev_year']['global_n']} "
                              f"worldwide and {sen_c['rank_exports_prev_year']['regional']} of {sen_c['rank_exports_prev_year']['regional_n']} "
@@ -452,6 +459,10 @@ def main() -> dict:
                  "year": latest, "index": "Import partner HHI, 1 = most diversified"},
         "sources": [src_baci, src_reg],
         "note": base_note + ("HHI = sum over partners of (partner share of imports) squared, BACI import values (partner-based). "
+                             "Ranks cover every World Bank economy that imported in BACI that year: "
+                             f"{facts['ranked_economies_latest']['imports']} economies in {latest}, after dropping "
+                             f"{facts['ranked_economies_latest']['baci_codes_dropped_imports']} BACI importer codes that are not World Bank "
+                             "economies (territories without a World Bank region and areas not elsewhere specified). "
                              f"Median HHI of ranked economies in {latest}: {c.fmt(facts['median_import_hhi_ranked'], 3)}. In {latest - 1} "
                              f"Senegal ranked {sen_c['rank_imports_prev_year']['global']} of {sen_c['rank_imports_prev_year']['global_n']} "
                              f"worldwide and {sen_c['rank_imports_prev_year']['regional']} of {sen_c['rank_imports_prev_year']['regional_n']} "
@@ -493,7 +504,9 @@ def main() -> dict:
                  "rows": rows},
         "sources": [src_baci, src_reg],
         "note": base_note + ("HHI = sum of squared partner shares. Ranks: 1 = lowest HHI among World Bank economies with BACI flows "
-                             f"that year. Senegal's export HHI peaked at {c.fmt(facts['sen_export_hhi_max'], 3)} in "
+                             f"that year ({facts['ranked_economies_latest']['exports']} exporters and "
+                             f"{facts['ranked_economies_latest']['imports']} importers in {latest}, after dropping BACI codes that are not "
+                             f"World Bank economies). Senegal's export HHI peaked at {c.fmt(facts['sen_export_hhi_max'], 3)} in "
                              f"{facts['sen_export_hhi_max_year']} and was lowest at {c.fmt(facts['sen_export_hhi_min'], 3)} in "
                              f"{facts['sen_export_hhi_min_year']}. In {latest - 1} Senegal's export HHI was "
                              f"{c.fmt(sen_c['exports_prev_year']['hhi'], 3)}, rank {sen_c['rank_exports_prev_year']['global']} of "

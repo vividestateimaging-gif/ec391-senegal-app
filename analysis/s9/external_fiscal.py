@@ -6,6 +6,7 @@ Run: .venv/bin/python analysis/s9/external_fiscal.py
 from __future__ import annotations
 
 import pathlib
+import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -15,10 +16,60 @@ SCRIPT = "analysis/s9/external_fiscal.py"
 YEARS = list(range(c.START_YEAR, c.LAST_YEAR + 1))
 L = c.LAST_YEAR
 IMF_SSA = "SSA"     # IMF WEO aggregate code for Sub-Saharan Africa
+# Shared GDP-basis footnote. Other pages divide by World Bank WDI GDP. The debt and current account charts keep each
+# source's own ratio (an exception our second review kept), and the fiscal chart carries the same footnote because its
+# IMF and World Bank series also come only as shares of GDP (fix round 1, number-verifier section 3 item 1).
+GDP_BASIS = "Other pages on this site divide by World Bank WDI GDP. This chart is an exception"
 
 
 def series_for(piv, iso: str, years: list[int]) -> list:
     return [None if (y not in piv.columns or iso not in piv.index or piv.loc[iso, y] != piv.loc[iso, y]) else float(piv.loc[iso, y]) for y in years]
+
+
+def revenue_plan() -> dict:
+    """The IMF's January 2019 hydrocarbon revenue plan, every figure and year read from a quote that timeline_facts.py
+    found in the saved Country Report 19/28. Table 3 (PDF p.12) gives the first production years the IMF then expected
+    and a 2024-40 average, paragraph 35 (PDF p.22) the 25-year average and the 2030 peak. Nothing here is typed, and the
+    value columns of the timeline rows must agree with the quotes (fix round 1, claims-report failed claim 3)."""
+    row_q = c.timeline_field("imf_2019_revenue_projection", "quote")      # "of which hydrocarbon - - - 0.5% 0.9% 1.6%"
+    head_q = c.timeline_field("imf_2019_revenue_table_years", "quote")    # "2019 2020 2021 2022 2023 2024-40 (avg)"
+    para_q = c.timeline_field("imf_2019_revenue_peak_2030", "quote")
+    if para_q != c.timeline_field("imf_2019_revenue_25yr_avg", "quote"):
+        raise ValueError("the peak and 25-year average rows must quote the same sentence of paragraph 35")
+    cells = re.findall(r"\d+(?:\.\d+)?%|(?<= )-(?= |$)", row_q.split("hydrocarbon", 1)[1])
+    m = re.fullmatch(r"((?:\d{4} )+)(\d{4})-(\d{2}) \(avg\)", head_q)
+    if not m:
+        raise ValueError(f"Table 3 header quote has an unexpected form: {head_q!r}")
+    years = m.group(1).split()
+    avg_from, avg_to = m.group(2), m.group(2)[:2] + m.group(3)
+    cols = years + [f"{avg_from}-{avg_to}"]
+    if len(cells) != len(cols):
+        raise ValueError(f"Table 3 hydrocarbon row has {len(cells)} cells for {len(cols)} columns: {cells} vs {cols}")
+    vals = {col: cell.rstrip("%") for col, cell in zip(cols, cells) if cell != "-"}
+    first = {col: v for col, v in vals.items() if "-" not in col}
+    avg_cols = [col for col in vals if "-" in col]
+    if not first or len(avg_cols) != 1:
+        raise ValueError(f"Table 3 hydrocarbon row: expected first-year cells and one average cell, got {vals}")
+    lo, hi = c.timeline_field("imf_2019_revenue_projection", "value").split(" to ")
+    nums = [float(v) for v in vals.values()]
+    if (float(lo), float(hi)) != (min(nums), max(nums)):
+        raise ValueError(f"Table 3 row value column '{lo} to {hi}' does not span its cells {vals}")
+    pk = re.search(r"around (\d+(?:\.\d+)?) percent of GDP at peak production in (\d{4})", para_q)
+    av = re.search(r"average about (\d+(?:\.\d+)?) percent of GDP per year over a (\d+)-year period", para_q)
+    if not pk or not av:
+        raise ValueError(f"paragraph 35 quote has an unexpected form: {para_q!r}")
+    if float(pk.group(1)) != float(c.timeline_field("imf_2019_revenue_peak_2030", "value")):
+        raise ValueError("peak row: the value column differs from the quote")
+    if float(av.group(1)) != float(c.timeline_field("imf_2019_revenue_25yr_avg", "value")):
+        raise ValueError("25-year average row: the value column differs from the quote")
+    items = list(first.items())
+    first_text = c.names_list([f"{v}% of GDP in {y}" if i == 0 else f"{v}% in {y}" for i, (y, v) in enumerate(items)])
+    return {"first_years": first, "first_years_text": first_text, "avg_from": avg_from, "avg_to": avg_to, "avg": vals[avg_cols[0]],
+            "range": f"{lo} to {hi}", "peak_pct": pk.group(1), "peak_year": pk.group(2), "avg25_pct": av.group(1),
+            "avg25_years": av.group(2), "quote_para35": para_q,
+            # one phrase for the limits and the watch table, so every text names the same figures
+            "summary": (f"{first_text}, {vals[avg_cols[0]]}% a year on average over {avg_from} to {avg_to}, about {av.group(1)}% over "
+                        f"{av.group(2)} years and around {pk.group(1)}% at the {pk.group(2)} peak")}
 
 
 def main() -> None:
@@ -60,9 +111,9 @@ def main() -> None:
             f"after a reconciliation by an outside audit firm, which followed the Court of Auditors' report of {audit_report_month}) and "
             f"{rev24['value']}% at end-2024 (quote: '{rev23['quote']}'). Whichever perimeter is used, the ratio rose by about "
             f"{f(sen_debt[L] - sen_debt[2019], 0)} points of GDP between 2019 and {L} on the IMF series. Senegal's {L} ratio ranks "
-            f"{c.rank_text(rk_d)} (1 = lowest debt), against {c.rank_text(rk_d_pre)} in {c.PRE_OIL_YEAR}. Other pages on this site divide "
-            f"by World Bank WDI GDP. This chart is an exception: each ratio is the IMF's or the World Bank's own, on its own GDP, because the "
-            f"approved files give these debt series only as shares of GDP, not as amounts in a currency.")
+            f"{c.rank_text(rk_d)} (1 = lowest debt), against {c.rank_text(rk_d_pre)} in {c.PRE_OIL_YEAR}. {GDP_BASIS}: each ratio is the "
+            f"IMF's or the World Bank's own, on its own GDP, because the approved files give these debt series only as shares of GDP, not "
+            f"as amounts in a currency.")
     take = (f"Oil arrived into a debt crisis. Government debt was {f(sen_debt[L], 0)}% of GDP in {L} on the IMF's series, up from "
             f"{f(sen_debt[2019], 0)}% in 2019, and ranks {c.rank_text(rk_d)} (1 = lowest). After the Court of Auditors' report of "
             f"{audit_report_month}, a reconciliation by an outside audit firm led the authorities to revise the end-2023 central government "
@@ -92,21 +143,28 @@ def main() -> None:
     sen_bal = {y: float(bal.loc[c.FOCUS, y]) for y in YEARS}
     wb_bal, wb_bflag = c.mpo_values("fiscal_balance_pct_gdp")
     wb_byears = sorted(wb_bal)
-    proj = tl.loc["imf_2019_revenue_projection"]
+    plan = revenue_plan()
     ten = tl.loc["law_2022_ten_percent"]
     d24, d25 = c.case_fact("fiscal_deficit_2024_imf"), c.case_fact("fiscal_deficit_2025_imf")
     note_f = (f"Government revenue excluding grants (IMF Africa Regional Economic Outlook) and the general government overall balance "
               f"(IMF World Economic Outlook), percent of GDP, Senegal. The dotted line is the World Bank's April 2026 fiscal balance "
               f"({', '.join(f'{y} {wb_bflag[y]}' for y in wb_byears)}). Revenue was {f(sen_rev[c.PRE_OIL_YEAR])}% of GDP in {c.PRE_OIL_YEAR}, "
-              f"{f(sen_rev[c.OIL_YEAR])}% in {c.OIL_YEAR} and {f(sen_rev[L])}% in {L}, so no oil windfall is visible yet. The IMF's 2019 plan "
-              f"projected hydrocarbon revenue of {proj['value']}% of GDP a year in the first production years (Country Report 19/28, Table 3), "
-              f"and the 2022 hydrocarbon revenue law sends at least {ten['value']}% of oil and gas revenue to an intergenerational fund each year "
-              f"(Country Report 23/250). Actual oil and gas revenue for {c.OIL_YEAR} and {L} is not yet in a published approved source. The overall "
-              f"deficit was {f(-sen_bal[c.OIL_YEAR])}% of GDP in {c.OIL_YEAR} and {f(-sen_bal[L])}% in {L} on the WEO, matching the IMF staff "
-              f"figures of {d24['value']}% and {d25['value']}% (quote: '{d24['quote']}').")
-    take_f = (f"Revenue has barely moved: {f(sen_rev[c.PRE_OIL_YEAR])}% of GDP in {c.PRE_OIL_YEAR} and {f(sen_rev[L])}% in {L}. The IMF "
-              f"expected the oil take to be small ({proj['value']}% of GDP a year) and part of it is parked by law, so the spending effect "
-              f"that drives Dutch disease is small by design. The deficit fell from {f(-sen_bal[c.OIL_YEAR])}% of GDP in {c.OIL_YEAR} to "
+              f"{f(sen_rev[c.OIL_YEAR])}% in {c.OIL_YEAR} and {f(sen_rev[L])}% in {L}, so no oil windfall is visible yet. The IMF's January 2019 "
+              f"plan projected hydrocarbon revenue of {plan['first_years_text']}, the first production years it then expected, and "
+              f"{plan['avg']}% of GDP a year on average over {plan['avg_from']} to {plan['avg_to']} (Country Report 19/28, Table 3). The same "
+              f"report expects oil and gas revenue to reach around {plan['peak_pct']}% of GDP at peak production in {plan['peak_year']} and "
+              f"to average about {plan['avg25_pct']}% of GDP a year over a {plan['avg25_years']}-year period (paragraph 35, quote: "
+              f"'{plan['quote_para35']}'). The 2022 hydrocarbon revenue law sends at least {ten['value']}% of oil and gas revenue to an "
+              f"intergenerational fund each year (Country Report 23/250). Actual oil and gas revenue for {c.OIL_YEAR} and {L} is not yet in "
+              f"a published approved source. The overall deficit was {f(-sen_bal[c.OIL_YEAR])}% of GDP in {c.OIL_YEAR} and {f(-sen_bal[L])}% "
+              f"in {L} on the WEO, matching the IMF staff figures of {d24['value']}% and {d25['value']}% (quote: '{d24['quote']}'). "
+              f"{GDP_BASIS}: each ratio is the IMF's or the World Bank's own, on its own GDP, because the approved IMF and World Bank files "
+              f"give these revenue and balance series only as shares of GDP, not as amounts in a currency.")
+    take_f = (f"Revenue has barely moved: {f(sen_rev[c.PRE_OIL_YEAR])}% of GDP in {c.PRE_OIL_YEAR} and {f(sen_rev[L])}% in {L}. The IMF's "
+              f"2019 plan expected the oil take to start small ({plan['first_years_text']}), to average about {plan['avg25_pct']}% of GDP a "
+              f"year over {plan['avg25_years']} years and to reach around {plan['peak_pct']}% at the {plan['peak_year']} peak. Part of it is "
+              f"parked by law. So the spending effect that drives Dutch disease was planned to be moderate and to build toward "
+              f"{plan['peak_year']}, not to be absent. The deficit fell from {f(-sen_bal[c.OIL_YEAR])}% of GDP in {c.OIL_YEAR} to "
               f"{f(-sen_bal[L])}% in {L} through consolidation, not oil.")
     c.write_chart({
         "id": "s9-fiscal-balance",
@@ -124,7 +182,7 @@ def main() -> None:
         ]},
         "sources": [c.src_imf("GGRXG_GDP", "government revenue excluding grants, % of GDP"),
                     c.src_imf("GGXCNL_NGDP", "general government net lending or borrowing, % of GDP"), c.src_mpo(),
-                    c.src_country_report("CR19-28_2019-01_senegal_selected-issues.pdf", "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 3: projected hydrocarbon revenue"),
+                    c.src_country_report("CR19-28_2019-01_senegal_selected-issues.pdf", "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 3 and paragraph 35: projected hydrocarbon revenue, the 25-year average and the 2030 peak"),
                     c.src_country_report("CR23-250_2023-07_senegal_program-request.pdf", "IMF Country Report 23/250 (July 2023), Annex IV: the 2022 hydrocarbon revenue law"),
                     c.src_from_rows(c.case_facts()[c.case_facts()["fact_id"].isin(["fiscal_deficit_2024_imf", "fiscal_deficit_2025_imf"])],
                                     "IMF Press Release 26/216 (22 June 2026): overall fiscal deficit 2024 and 2025")],
@@ -177,8 +235,8 @@ def main() -> None:
               f"went from {f(sen_ttt[2022], 0)} in 2022 to {f(sen_ttt[L], 0)} in {L}. Net FDI fell from {f(sen_bfd[c.PRE_OIL_YEAR])}% of GDP "
               f"in {c.PRE_OIL_YEAR} to {f(sen_bfd[L])}% in {L} on the IMF series as the platforms moved from building to producing (chart "
               f"s6-inflows-gdp shows the WDI-basis FDI series, where 2025 is preliminary). Senegal's {L} current account ranks {c.rank_text(rk_ca)} "
-              f"(1 = largest surplus), from {c.rank_text(rk_ca_pre)} in {c.PRE_OIL_YEAR}. Other pages on this site divide by World Bank "
-              f"WDI GDP. This chart is an exception, with each source's own ratio on its own GDP: WDI's current account series for Senegal "
+              f"(1 = largest surplus), from {c.rank_text(rk_ca_pre)} in {c.PRE_OIL_YEAR}. {GDP_BASIS}, with each source's own ratio on "
+              f"its own GDP: WDI's current account series for Senegal "
               f"stops in {wdi_ca_last} (chart s3-current-account), the IMF and World Bank series here come only as shares of GDP, and "
               f"BCEAO's amounts in CFA francs stop in {bceao_amount_years[-1]}, so no approved file gives a {L} amount to divide by WDI GDP.")
     take_c = (f"The external side moved first and fastest: the current account deficit went from {f(-sen_ca[c.PRE_OIL_YEAR])}% of GDP in "
@@ -211,7 +269,7 @@ def main() -> None:
         "debt_revision": {"end_2023": float(rev23["value"]), "end_2024": float(rev24["value"]), "quote_2023": str(rev23["quote"])},
         "rank_debt": rk_d, "rank_debt_pre": rk_d_pre,
         "revenue": sen_rev, "balance": sen_bal, "balance_wb": {int(y): wb_bal[y] for y in wb_byears},
-        "revenue_projection_2019": str(proj["value"]), "ten_percent_rule": str(ten["value"]),
+        "revenue_plan_2019": plan, "ten_percent_rule": str(ten["value"]),
         "imf_deficit_2024": float(d24["value"]), "imf_deficit_2025": float(d25["value"]),
         "ca": sen_ca, "ca_bceao": bceao_ca, "ca_wb": {int(y): wb_ca[y] for y in wb_cyears}, "ca_wb_flags": {int(y): wb_cflag[y] for y in wb_cyears},
         "trade_balance": sen_bt, "exports_gdp": sen_bx, "terms_of_trade": sen_ttt, "net_fdi": sen_bfd,

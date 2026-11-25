@@ -98,7 +98,8 @@ c.write_chart({
     "data": {"axes": [DIM_NAME[d] for d in DIMS], "series": radar_series},
     "sources": [src_wgi, src_reg],
     "note": ("The 0 to 100 governance score is a linear rescaling of the WGI estimate between fixed best and worst benchmarks. "
-             "It is not a percentile. The World Bank no longer publishes percentile ranks, so our ranks come from the estimate. "
+             "It is not a percentile. The World Bank no longer publishes percentile ranks, so our ranks come from the estimate, "
+             "with 1 = best. "
              f"The Sub-Saharan average is the unweighted mean of the {ssa_avg[DIMS[0]][1]} Sub-Saharan economies with a score, our calculation, "
              "because WGI has no regional aggregate. WGI publishes margins of error, so economies with close scores are not clearly different. "
              "Use the country menu to add other WAEMU or ECOWAS members."),
@@ -172,7 +173,7 @@ c.write_chart({
     "data": {"series": trend},
     "sources": [src_wgi, src_reg],
     "note": (f"{DIM_NAME[TREND_DIM]} measures confidence in the rules of society: contract enforcement, property rights, the police and the courts. "
-             "Score = linear rescaling of the WGI estimate, not a percentile. Regional ranks come from the estimate. "
+             "Score = linear rescaling of the WGI estimate, not a percentile. Regional ranks come from the estimate, with 1 = best. "
              "The Sub-Saharan line is the unweighted mean of the Sub-Saharan economies with a score each year, our calculation. "
              "WGI publishes margins of error, so small year-to-year moves are usually not significant."),
     "takeaway": (f"Senegal's {DIM_NAME[TREND_DIM]} score was {f(facts['rule_of_law']['sen_score'][Y])} in {Y}, against a Sub-Saharan average of "
@@ -264,7 +265,8 @@ c.write_chart({
                          "Global rank (of N)", "Sub-Saharan Africa rank (of N)", "Number of sources"],
              "rows": rows},
     "sources": [src_cpi, src_reg],
-    "note": ("Ranks are computed from the score, ties share the better rank, and equal TI's published ranks. N = countries scored that year. "
+    "note": ("Ranks are computed from the score, 1 = least corrupt, ties share the better rank, and equal TI's published ranks. "
+             "N = countries scored that year. "
              f"Sub-Saharan Africa = World Bank Sub-Saharan economies scored that year. Overlapping confidence intervals mean two scores are "
              "not clearly different. The Sub-Saharan average is an unweighted mean, our calculation."),
     "takeaway": (f"Senegal's global rank went from {g[C0]} of {gn[C0]} in {C0} to {g[C1]} of {gn[C1]} in {C1}, and its Sub-Saharan rank from "

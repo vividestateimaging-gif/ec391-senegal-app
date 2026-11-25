@@ -155,7 +155,8 @@ c.write_chart({
     "note": (f"The LPI rates how well a country moves goods across its borders, from 1 (low) to 5 (high), based on a survey of "
              f"logistics professionals. {comp_defs}. {LY} is Senegal's latest edition, because Senegal is not covered by LPI "
              f"{LATEST}. The Sub-Saharan average is the unweighted mean of the {o['ssa_n']} Sub-Saharan economies scored in {LY}, "
-             f"our calculation.{rank_range} Use the country menu to add other WAEMU or ECOWAS members."),
+             f"our calculation. Ranks use 1 = best logistics.{rank_range} Use the country menu to add other WAEMU or ECOWAS "
+             f"members."),
     "takeaway": (f"In {LY} Senegal's LPI score was {f(o['sen'], 2)} out of 5, {side} the Sub-Saharan average of {f(o['ssa_avg'], 2)}, "
                  f"ranking {o['global']} of {o['global_n']} worldwide and {o['regional']} of {o['regional_n']} in Sub-Saharan Africa. "
                  "Its weakest components were "
@@ -221,7 +222,7 @@ c.write_chart({
     "units": "LPI score, 1 to 5",
     "data": {"series": trend},
     "sources": [src[0], src_reg],
-    "note": (f"The LPI is published in survey editions, not every year. Senegal's global rank by edition: {path}. Its Sub-Saharan "
+    "note": (f"The LPI is published in survey editions, not every year. Senegal's global rank by edition (1 = best): {path}. Its Sub-Saharan "
              f"rank: {ssa_path}. Senegal{', ' + peers_out if peers_out else ''} and other economies are not covered by LPI {LATEST} "
              f"({latest_cov['n']} economies, {latest_cov['n_ssa']} of them Sub-Saharan), so their lines stop in {LY}. The "
              f"Sub-Saharan line is the unweighted mean of the Sub-Saharan economies scored in each edition, and that group changes "

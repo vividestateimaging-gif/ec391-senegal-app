@@ -13,6 +13,8 @@
  "sen_openness_mean": 63.095254496758535,
  "ssf_openness_mean": 57.840466637733435,
  "ssf_first_year": 2011,
+ "ssf_last_year": 2024,
+ "ssf_years_with_values": 14,
  "compared_years": [
   2011,
   2024

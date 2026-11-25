@@ -62,10 +62,27 @@ FACTS = [
      "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 5,
      "production is expected to start in 2022",
      "IMF Country Report 19/28, Selected Issues (Jan 2019)"),
-    ("imf_2019_revenue_projection", "2019-01", "IMF projected hydrocarbon revenue of 0.5% to 1.6% of GDP a year in the first production years", "0.5 to 1.6", "percent of GDP",
+    # The IMF's 2019 revenue plan (fix round 1, claims-report failed claim 3). Table 3 on PDF page 12 (printed p.11) has
+    # the columns "2019 2020 2021 2022 2023 2024-40 (avg)", so its hydrocarbon row reads 0.5% for 2022 and 0.9% for 2023
+    # (the first production years the IMF then expected) and 1.6% as the 2024-2040 average, not three production years.
+    # Paragraph 35 on PDF page 22 (printed p.21) gives the 25-year average and the 2030 peak. external_fiscal.py parses
+    # every figure and year from these quotes, so no revenue figure is typed in any script.
+    ("imf_2019_revenue_projection", "2019-01", "IMF Table 3 projected hydrocarbon revenue of 0.5% of GDP in 2022, 0.9% in 2023 and 1.6% a year on average over 2024-2040", "0.5 to 1.6", "percent of GDP",
      "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 12,
      "of which hydrocarbon - - - 0.5% 0.9% 1.6%",
      "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 3"),
+    ("imf_2019_revenue_table_years", "2019-01", "Column years of IMF Table 3 (the fiscal projection): 2019 to 2023 and a 2024-40 average", "", "",
+     "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 12,
+     "2019 2020 2021 2022 2023 2024-40 (avg)",
+     "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 3"),
+    ("imf_2019_revenue_peak_2030", "2019-01", "IMF expected oil and gas revenue of around 3% of GDP at peak production in 2030", "3", "percent of GDP",
+     "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 22,
+     "Oil and gas-related revenues will reach around 3 percent of GDP at peak production in 2030 and would average about 1.5 percent of GDP per year over a 25-year period",
+     "IMF Country Report 19/28, Selected Issues (Jan 2019), paragraph 35 (printed p.21)"),
+    ("imf_2019_revenue_25yr_avg", "2019-01", "IMF expected oil and gas revenue to average about 1.5% of GDP a year over a 25-year period", "1.5", "percent of GDP",
+     "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", 22,
+     "Oil and gas-related revenues will reach around 3 percent of GDP at peak production in 2030 and would average about 1.5 percent of GDP per year over a 25-year period",
+     "IMF Country Report 19/28, Selected Issues (Jan 2019), paragraph 35 (printed p.21)"),
     ("law_2019_local_content", "2019", "Local content law for the hydrocarbon sector (Loi n°2019-04)", "", "",
      "data/raw/bceao/t18_BCEAO_BdP_PEG_Senegal_2024.pdf", 25,
      "Depuis l'adoption de la Loi n°2019-04 sur le contenu local dans le secteur des hydrocarbures",

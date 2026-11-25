@@ -220,7 +220,9 @@ def takeaways(F: dict) -> str:
         f"{'rose' if d['services_up'] else 'fell'} from "
         f"{f(ss['sen_exports_first'])}% of total exports in {b['first_year']} to {f(ss['sen_exports_latest'])}% in {b['latest_year']}. First oil: crude (HS 2709) "
         f"was {f(fu['baci_crude_share_latest'])}% of exports in BACI {fu['baci_latest_year']} and {f(fu['comtrade_crude_share_latest'])}% in Senegal's own "
-        f"{fu['comtrade_latest_year']} report, with all fuels at {f(fu['comtrade_hs27_share_latest'])}%. "
+        f"{fu['comtrade_latest_year']} report, with all fuels at {f(fu['comtrade_hs27_share_latest'])}%. Petroleum gas (HS 2711) rose from "
+        f"{f(fu['comtrade_gas_usd_bn_prev'], 2)} billion in {fu['comtrade_latest_year'] - 1} to {f(fu['comtrade_gas_usd_bn_latest'], 2)} billion in "
+        f"{fu['comtrade_latest_year']}, the year ANSD's monthly bulletin first records LNG exports ({fu['ansd_lng_first_month_label']}). "
         f"{'The import mix barely moved' if import_mix_stable else 'The import mix shifted too'}: manufacturing was {f(imd[y0]['Manufacturing'])}% of imports "
         f"in {y0} and {f(imd[y1]['Manufacturing'])}% in {y1}. | s3-composition-shift-table, "
         f"s3-commodity-shift, s3-services-share, s3-fuel-export-share, s3-fuel-exports-comtrade, s3-structure-2025-comtrade |",
@@ -312,6 +314,18 @@ def content(F: dict) -> str:
     heavy = "import-heavy" if o["sen_imports_gdp_latest"] > o["sen_exports_gdp_latest"] else "export-heavy"
     widest = all(g["peers_balance_gdp_latest"][i]["value"] > g["balance_latest_gdp"] for i in isos[1:])
     all_svc_deficit = all(sv["peers_balance_gdp_latest"][i]["value"] < 0 for i in isos)
+    # "widest" is said separately for dollars and for the share of GDP, because the two years can differ (verify-report item 2)
+    usd_widest_latest = g["balance_widest_year"] == b["latest_year"]
+    gdp_widest_latest = g["balance_widest_gdp_year"] == b["latest_year"]
+    if usd_widest_latest and gdp_widest_latest:
+        widest_txt = "That is the widest gap of the period, in dollars and as a share of GDP (s3-goods-balance, s3-goods-balance-peers)."
+    elif usd_widest_latest:
+        widest_txt = (f"In dollars that is the widest gap of the period, but as a share of GDP the deficit was wider in "
+                      f"{g['balance_widest_gdp_year']}, at {f(abs(g['balance_widest_gdp_pct']))}% (s3-goods-balance, s3-goods-balance-peers).")
+    else:
+        widest_txt = (f"The gap was widest in {g['balance_widest_year']} in dollars ({f(abs(g['balance_widest_bn']))} billion) and in "
+                      f"{g['balance_widest_gdp_year']} as a share of GDP ({f(abs(g['balance_widest_gdp_pct']))}%) (s3-goods-balance, "
+                      "s3-goods-balance-peers).")
     ecowas_x, ecowas_m = blx[bl_keys[0]] + blx[bl_keys[1]], blm[bl_keys[0]] + blm[bl_keys[1]]
     depends_yes = conc["exports"]["top2_share"] >= 50
     rising = conc["exports"]["hhi"] > conc["exports_compare"]["hhi"]
@@ -365,9 +379,9 @@ def content(F: dict) -> str:
         "",
         f"Senegal has run a goods deficit in every one of the {g['years']} years from {b['first_year']} to {b['latest_year']} (s3-goods-balance). "
         f"In {b['latest_year']} goods exports were {f(g['exports_latest_bn'])} billion dollars and goods imports {f(g['imports_latest_bn'])} billion, "
-        f"a gap of {f(abs(g['balance_latest_bn']))} billion or {f(abs(g['balance_latest_gdp']))}% of GDP"
-        + (", the widest of the period" if g["balance_widest_year"] == b["latest_year"] else f", below the {g['balance_widest_year']} peak")
-        + f" (s3-goods-balance). Exports grew {f(g['exports_growth_x'])} times since {b['first_year']} while imports grew "
+        f"a gap of {f(abs(g['balance_latest_bn']))} billion or {f(abs(g['balance_latest_gdp']))}% of GDP (s3-goods-balance). "
+        + widest_txt
+        + f" Exports grew {f(g['exports_growth_x'])} times since {b['first_year']} while imports grew "
         f"{f(g['imports_growth_x'])} times (s3-goods-balance).",
         "",
         f"Services are a much smaller flow. Exports were {f(sv['exports_latest_bn'])} billion and imports {f(sv['imports_latest_bn'])} billion in "
@@ -512,8 +526,14 @@ def content(F: dict) -> str:
         f"fuel exports (s3-fuel-export-share). In {fu['baci_latest_year']} crude oil exports of "
         f"{f(fu['baci_crude_usd_bn_latest'], 2)} billion dollars appeared in BACI and fuels reached {f(fu['baci_hs27_share_latest'])}% of exports "
         f"(s3-fuel-export-share). Senegal's own {fu['comtrade_latest_year']} report, the only source for that year, puts crude at "
-        f"{f(fu['comtrade_crude_usd_bn_latest'], 2)} billion dollars and all fuels at {f(fu['comtrade_hs27_share_latest'])}% of exports, with gas exports of "
-        f"{f(fu['comtrade_gas_usd_bn_latest'], 2)} billion appearing for the first time (s3-fuel-exports-comtrade). On the same report, fuels and mining together "
+        f"{f(fu['comtrade_crude_usd_bn_latest'], 2)} billion dollars and all fuels at {f(fu['comtrade_hs27_share_latest'])}% of exports, with refined "
+        f"products staying near {f(fu['comtrade_refined_usd_bn_latest'], 2)} billion (s3-fuel-exports-comtrade). Petroleum gas exports (HS 2711) rose from "
+        f"{f(fu['comtrade_gas_usd_bn_prev'], 2)} billion in {fu['comtrade_latest_year'] - 1} to {f(fu['comtrade_gas_usd_bn_latest'], 2)} billion in "
+        f"{fu['comtrade_latest_year']} (s3-fuel-exports-comtrade). The heading itself is not new: Senegal's report already had "
+        + " and ".join((f"{f(v)} million dollars of it in {y}" if k == 0 else f"{f(v)} million in {y}") for k, (y, v) in
+                       enumerate((y, v) for y, v in fu["comtrade_gas_usd_mn_by_year"].items() if int(y) < fu["comtrade_latest_year"]))
+        + f" (s3-fuel-exports-comtrade). What is new in {fu['comtrade_latest_year']} is LNG: ANSD's monthly trade bulletin first records LNG exports in "
+        f"{fu['ansd_lng_first_month_label']} (s3-fuel-exports-comtrade, s9-timeline). On the same report, fuels and mining together "
         f"were {f(ct_sh['Fuels and mining'])}% of goods exports in {ctl} (s3-structure-2025-comtrade). This is the backdrop for the case study in section 9.",
         "",
         "[[chart:s3-composition-shift-table]]",

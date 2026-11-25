@@ -64,15 +64,15 @@
  "nonoil_pre_avg": 6.1871,
  "total_pre_avg": 6.2,
  "rank_growth": {
-  "global": 22,
-  "global_n": 193,
+  "global": 21,
+  "global_n": 194,
   "regional": 8,
   "regional_n": 47,
   "value": 6.7
  },
  "rank_growth_prev": {
   "global": 20,
-  "global_n": 193,
+  "global_n": 194,
   "regional": 6,
   "regional_n": 47,
   "value": 6.5

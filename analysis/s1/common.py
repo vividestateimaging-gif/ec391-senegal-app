@@ -208,8 +208,14 @@ def rank_text(r: dict, scope: str) -> str:
 BANNED = {"—": "em dash", ";": "semicolon", "–": "en dash"}
 
 # Gate 2, D11: readers can't decode internal ids such as G1.10 or T1.6, so site text says it in plain
-# words. Same pattern as scripts/find_internal_ids.py. Only the pending_clearance field may hold ids.
-INTERNAL_ID = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+|D-ANSD)\b")
+# words. The same set as analysis/s7/common.py: every id of scripts/find_internal_ids.py (G1.x, T1.x and T4.1a,
+# D-ANSD, Gate 2's D-numbers, fix-task ids, the checklist's extra rows X1 and X2, "Wave N", "Gate N"), plus lowercase
+# "wave N" and "gate N" and the process words "orchestrator" and "DECISIONS.md". Only the pending_clearance field may
+# hold ids, and checklist ids (X1, X2) are allowed inside rubric_rows, as in the finder.
+# analysis/s1/test_internal_ids.py checks that this pattern still catches everything the finder's pattern catches.
+INTERNAL_ID = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+[a-z]?|D-ANSD|D\d{1,2}|X\d+|F-\d{8}-\d+|[Gg]ate \d+|[Ww]ave \d+"
+                         r"|[Oo]rchestrator|DECISIONS\.md)\b")
+CHECKLIST_ROW = re.compile(r"X\d+")
 
 # G1.10, kept strict at Gate 2 (D9): section 1 names the president (World Bank country overview) and says
 # nothing more about elections. No rules for electing the president (vote, term, term limit, referendum),
@@ -236,19 +242,22 @@ def check_site_text(text: str, where: str) -> None:
                          f"name the president and nothing more")
 
 
-def _walk_ids(obj, where: str) -> None:
-    """D11 over every string of a chart file, as scripts/find_internal_ids.py reads it."""
+def _walk_ids(obj, where: str, rubric: bool = False) -> None:
+    """D11 over every string of a chart file, as scripts/find_internal_ids.py reads it.
+
+    pending_clearance is skipped, and inside rubric_rows the checklist ids (X1, X2) are allowed.
+    """
     if isinstance(obj, str):
-        ids = sorted(set(INTERNAL_ID.findall(obj)))
+        ids = sorted({m for m in INTERNAL_ID.findall(obj) if not (rubric and CHECKLIST_ROW.fullmatch(m))})
         if ids:
             raise ValueError(f"{where}: chart text cites internal ids {ids}, say it in plain words (Gate 2, D11)")
     elif isinstance(obj, dict):
         for k, v in obj.items():
             if k != "pending_clearance":
-                _walk_ids(v, f"{where}.{k}")
+                _walk_ids(v, f"{where}.{k}", rubric or k == "rubric_rows")
     elif isinstance(obj, (list, tuple)):
         for i, v in enumerate(obj):
-            _walk_ids(v, f"{where}[{i}]")
+            _walk_ids(v, f"{where}[{i}]", rubric)
 
 
 def _walk_text(obj, where: str) -> None:

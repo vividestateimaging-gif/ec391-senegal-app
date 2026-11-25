@@ -61,6 +61,17 @@ if which in ("all", "more"):
     show(RAW / "bceao/t18_BCEAO_BdP_PEG_Senegal_2024.pdf", list(range(14, 30)), [r"2019-04", r"loi n", r"864", r"65,0"])
     show(RAW / "imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", [11, 12, 13], [r"ydrocarbon revenue", r"Table 3"])
     show_html(RAW / "bceao/t18_bceao_histoire-du-franc-cfa.html", [r"655,957", r"1er janvier 1999", r"12 janvier 1994"])
+if which in ("all", "cr19rev"):
+    # Fix round 1 (claims-report failed claim 3): the IMF's 2019 revenue plan beyond the first production years.
+    # Table 3 (PDF p.12) gives the first-year ratios, paragraph 35 (PDF p.22) the 25-year average and the 2030 peak.
+    show(RAW / "imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", [11, 12],
+         [r"of which hydrocarbon", r"Fiscal Accounts", r"Table 3"])
+    show(RAW / "imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", list(range(20, 25)),
+         [r"peak production", r"25-year", r"1\.5 percent", r"3 percent of GDP"])
+    for p, txt in pdf_pages(RAW / "imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf", [12, 22]).items():
+        print("-" * 100)
+        print(f"FULL TEXT of pdf page {p}:")
+        print(txt)
 if which in ("all", "press"):
     show_html(RAW / "imf/press/pr25282_2025-08-26_staff-visit-senegal.html", [r"111\.0", r"118\.8", r"Court of Auditors", r"February"])
     show_html(RAW / "imf/press/pr26282_2026-09-01_sla-ecf-senegal.html", [r"6\.7 percent", r"2\.2 percent", r"first full year", r"36-month", r"staff-level"])

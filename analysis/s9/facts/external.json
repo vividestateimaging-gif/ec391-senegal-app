@@ -49,15 +49,15 @@
   "quote_2023": "revise the stock of central government debt from 74.4 percent to 111.0 percent of GDP at end-2023"
  },
  "rank_debt": {
-  "global": 181,
-  "global_n": 190,
+  "global": 182,
+  "global_n": 191,
   "regional": 45,
   "regional_n": 46,
   "value": 127.7
  },
  "rank_debt_pre": {
-  "global": 179,
-  "global_n": 190,
+  "global": 180,
+  "global_n": 191,
   "regional": 43,
   "regional_n": 46,
   "value": 120.6
@@ -106,7 +106,23 @@
   "2027": -4.9,
   "2028": -4.0
  },
- "revenue_projection_2019": "0.5 to 1.6",
+ "revenue_plan_2019": {
+  "first_years": {
+   "2022": "0.5",
+   "2023": "0.9"
+  },
+  "first_years_text": "0.5% of GDP in 2022 and 0.9% in 2023",
+  "avg_from": "2024",
+  "avg_to": "2040",
+  "avg": "1.6",
+  "range": "0.5 to 1.6",
+  "peak_pct": "3",
+  "peak_year": "2030",
+  "avg25_pct": "1.5",
+  "avg25_years": "25",
+  "quote_para35": "Oil and gas-related revenues will reach around 3 percent of GDP at peak production in 2030 and would average about 1.5 percent of GDP per year over a 25-year period",
+  "summary": "0.5% of GDP in 2022 and 0.9% in 2023, 1.6% a year on average over 2024 to 2040, about 1.5% over 25 years and around 3% at the 2030 peak"
+ },
  "ten_percent_rule": "10",
  "imf_deficit_2024": 13.4,
  "imf_deficit_2025": 6.4,
@@ -225,15 +241,15 @@
   "2025": 3.3109
  },
  "rank_ca": {
-  "global": 96,
-  "global_n": 192,
+  "global": 95,
+  "global_n": 193,
   "regional": 15,
   "regional_n": 47,
   "value": -1.2
  },
  "rank_ca_pre": {
-  "global": 183,
-  "global_n": 192,
+  "global": 184,
+  "global_n": 193,
   "regional": 46,
   "regional_n": 47,
   "value": -19.8
