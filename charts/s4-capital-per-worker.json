@@ -201,7 +201,7 @@
       "retrieved": "2026-11-07"
     }
   ],
-  "note": "Her first abundance measure: a factor per worker. Capital per worker = PWT capital stock at current PPPs (cn) divided by persons engaged (emp), the ratio T1.1 saved as PWT.cn_per_emp, which is the PWT variable meant for comparing levels across countries in one year. Medians are over the 175 World Bank economies with 2023 data (45 in Sub-Saharan Africa). Rank 1 = highest capital per worker.",
+  "note": "Her first abundance measure: a factor per worker. Capital per worker = PWT capital stock at current PPPs (cn) divided by persons engaged (emp), the ratio saved in our clean data as PWT.cn_per_emp, which is the PWT variable meant for comparing levels across countries in one year. Medians are over the 175 World Bank economies with 2023 data (45 in Sub-Saharan Africa). Rank 1 = highest capital per worker.",
   "takeaway": "Senegal's 39,760 US$ of capital per worker is 0.19 times the world median and 1.13 times the Sub-Saharan median. It ranks 147 of 175 economies worldwide and 21 of 45 in Sub-Saharan Africa, close to Côte d'Ivoire and below Ghana, well above Mali.",
   "rubric_rows": [
     "4.3"

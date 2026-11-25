@@ -241,7 +241,8 @@ def main() -> dict:
                     c.wdi_source("NY.GDP.MKTP.CD", "GDP, current US$")],
         "note": ("Current account = net exports of goods and services + net primary income + net secondary income "
                  "(transfers, including migrant remittances) (class, Sep 8). WDI BN.CAB.XOKA.GD.ZS. The goods and services "
-                 "balance quoted in the takeaway is WDI BN.GSR.GNFS.CD over WDI GDP (G1.3). Senegal's series "
+                 "balance quoted in the takeaway is WDI BN.GSR.GNFS.CD over WDI GDP, the World Bank GDP used for every "
+                 "share of GDP on this site. Senegal's series "
                  f"ends in {cac['sen_latest_year']}. No Sub-Saharan Africa aggregate exists for this series."),
         "takeaway": (f"Senegal ran a current account deficit in {cac['years_in_deficit']} of {cac['years']} years since "
                      f"{c.START_YEAR}, averaging {c.fmt(cac['sen_mean'])}% of GDP, with the widest gap of "

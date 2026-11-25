@@ -28,6 +28,15 @@ from common import (  # noqa: E402
 SCRIPT = "analysis/s5/sectors.py"
 TOP_N = 10
 MIN_SHARE = 1.0  # percent of exports: sectors below this are too small to call integrated or upstream
+MIDDLE = "in the middle"
+
+
+def lean(f: float) -> str:
+    """Which way a sector leans, read at the two decimals the charts show: above 0 upstream, below 0 downstream,
+    and an index that rounds to 0.00 sits in the middle. Labels and counts use this one rule, so no sector is
+    called downstream on a third decimal the reader never sees."""
+    v = r2(f)
+    return "upstream" if v > 0 else ("downstream" if v < 0 else MIDDLE)
 
 # Short labels for TiVA industry codes (names only, shortened from the official ISIC wording).
 SHORT_TIVA = {
@@ -134,7 +143,7 @@ def main() -> None:
         "note": (
             f"TiVA's 50 base industries, exporting industry of Senegal, partner World. Share of exports = the industry's gross exports over Senegal's total gross exports. "
             f"Foreign content = the industry's foreign value added over its own gross exports (EXGR_FVA share). The top {TOP_N} industries cover {r1(top_cov)}% of exports. "
-            f"Cross-check of one surprise (T1.3): TiVA puts basic iron and steel at {r1(steel_row['sector_share_of_exports'])}% of Senegal's exports, while CEPII BACI shows HS 72-73 iron and steel "
+            f"Cross-check of one surprise we found when reviewing the TiVA data: TiVA puts basic iron and steel at {r1(steel_row['sector_share_of_exports'])}% of Senegal's exports, while CEPII BACI shows HS 72-73 iron and steel "
             f"at {r1(steel_share_baci)}% of goods exports in {y1}, {steel_verdict}. {FAMILY_WARNING}"
         ),
         "takeaway": tbl_take,
@@ -182,8 +191,10 @@ def main() -> None:
     wbig = w1[w1["sector_share_of_exports"] >= MIN_SHARE].copy()
     n_big = len(wbig)
     wbig_fw = wbig.sort_values("forwardness", ascending=False)
-    n_up = int((wbig["forwardness"] > 0).sum())
-    n_down = int((wbig["forwardness"] < 0).sum())
+    wbig_lean = wbig["forwardness"].map(lambda v: lean(float(v)))
+    n_up = int((wbig_lean == "upstream").sum())
+    n_down = int((wbig_lean == "downstream").sum())
+    n_mid = int((wbig_lean == MIDDLE).sum())
     top_up, top_down = wbig_fw.iloc[0], wbig_fw.iloc[-1]
 
     def find(sub: str) -> pd.Series | None:
@@ -200,7 +211,9 @@ def main() -> None:
             f"Refined petroleum ({r2(refin['forwardness'])}) and food processing ({r2(food['forwardness'])}) sit downstream, because they process imported crude and farm inputs."
         )
     if chem is not None:
-        pattern_txt += f" Chemicals sit near the middle at {r2(chem['forwardness'])}."
+        chem_where = {"upstream": "lean upstream", "downstream": "lean downstream", MIDDLE: "sit in the middle"}[lean(float(chem["forwardness"]))]
+        pattern_txt += f" Chemicals {chem_where} at {r2(chem['forwardness'])}."
+    mid_count_txt = f", and {n_mid} {'sits' if n_mid == 1 else 'sit'} in the middle (0.0 when rounded)" if n_mid else ""
 
     write_chart({
         "id": "s5-forwardness-sectors",
@@ -217,11 +230,12 @@ def main() -> None:
         "note": (
             f"{DEF_FORWARDNESS} Computed by the World Bank from the OECD inter-country input-output tables (the same tables behind TiVA), traced in Senegal's exporting sector. "
             f"Only the {n_big} sectors with at least {r0_(MIN_SHARE)}% of Senegal's exports are shown, ordered from most upstream to most downstream. "
+            "A sector leans upstream when its index is above 0 and downstream when it is below 0, read at two decimals. An index that rounds to 0.00 sits in the middle. "
             f"Country-wide forwardness is {r2(wc1['forwardness'])} in {wy1}. {FAMILY_WARNING}"
         ),
         "takeaway": (
             f"Of Senegal's {n_big} export sectors with at least {r0_(MIN_SHARE)}% of exports in {wy1}, {n_up} lean upstream (forwardness above 0), led by {lc(top_up['label'])} ({r2(top_up['forwardness'])}), "
-            f"and {n_down} lean downstream, led by {lc(top_down['label'])} ({r2(top_down['forwardness'])}).{pattern_txt}"
+            f"{'' if n_mid else 'and '}{n_down} lean downstream, led by {lc(top_down['label'])} ({r2(top_down['forwardness'])}){mid_count_txt}.{pattern_txt}"
         ),
         "rubric_rows": ["5.3", "5.4"],
         "script": SCRIPT,
@@ -232,9 +246,6 @@ def main() -> None:
     wbig_sh = wbig.sort_values("gvc_share", ascending=False)
     wcols = [f"Sector (World Bank, OECD tables, {wy1})", "Share of Senegal's exports, %", "GVC-related trade, USD million",
              "GVC-related trade, % of sector exports", "Pure backward, %", "Pure forward, %", "Two-sided, %", "Forwardness (-1 to 1)", "Leans"]
-
-    def lean(f: float) -> str:
-        return "upstream" if f > 0 else ("downstream" if f < 0 else "neutral")
 
     wrows = [[r["label"], r1(r["sector_share_of_exports"]), r0_(r["gvc"]), r1(r["gvc_share"]), r1(r["pure_backward_share"]),
               r1(r["pure_forward_share"]), r1(r["two_sided_share"]), r2(r["forwardness"]), lean(float(r["forwardness"]))]
@@ -255,7 +266,8 @@ def main() -> None:
         "note": (
             "GVC-related trade = exports that cross at least two borders (Borin and Mancini method, WDR 2020). Pure backward = made with imported inputs and sold to the final buyer. "
             "Pure forward = purely domestic value added that the buyer processes and exports again. Two-sided = made with imported inputs and re-exported by the buyer. "
-            f"{DEF_FORWARDNESS} Sectors with at least {r0_(MIN_SHARE)}% of Senegal's exports, ordered by GVC-related trade in USD. "
+            f"{DEF_FORWARDNESS} 'Leans' reads the index at two decimals: above 0 upstream, below 0 downstream, and 0.00 in the middle. "
+            f"Sectors with at least {r0_(MIN_SHARE)}% of Senegal's exports, ordered by GVC-related trade in USD. "
             f"The World Bank's export total for Senegal on these tables runs below TiVA's own (see s5-sources-disagree). {FAMILY_WARNING}"
         ),
         "takeaway": (
@@ -330,7 +342,7 @@ def main() -> None:
                             "tiva_usd": r1(steel_row["gross_exports"]), "baci_hs72_73_usd": r1(baci_steel), "baci_goods_usd": r1(baci_goods), "baci_share": r2(steel_share_baci)},
         },
         "wb": {
-            "year": wy1, "min_share": MIN_SHARE, "n_big": n_big, "n_up": n_up, "n_down": n_down,
+            "year": wy1, "min_share": MIN_SHARE, "n_big": n_big, "n_up": n_up, "n_down": n_down, "n_mid": n_mid,
             "by_forwardness": [wb_rec(r) for _, r in wbig_fw.iterrows()],
             "by_gvc_value": [wb_rec(r) for _, r in wbig_val.iterrows()],
             "by_gvc_share": [wb_rec(r) for _, r in wbig_sh.iterrows()],

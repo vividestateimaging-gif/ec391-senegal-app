@@ -37,7 +37,7 @@
         17.1,
         4.9,
         0.0,
-        "downstream"
+        "in the middle"
       ],
       [
         "Manufacture of food products, beverages and tobacco products",
@@ -251,7 +251,7 @@
       "retrieved": "2026-11-07"
     }
   ],
-  "note": "GVC-related trade = exports that cross at least two borders (Borin and Mancini method, WDR 2020). Pure backward = made with imported inputs and sold to the final buyer. Pure forward = purely domestic value added that the buyer processes and exports again. Two-sided = made with imported inputs and re-exported by the buyer. World Bank forwardness = (pure forward minus pure backward) / GVC-related trade, from -1 to 1. Above 0 leans upstream (the country sells inputs that others process and re-export), below 0 leans downstream (the country assembles or processes imported inputs). The world value is 0 by construction. Sectors with at least 1.0% of Senegal's exports, ordered by GVC-related trade in USD. The World Bank's export total for Senegal on these tables runs below TiVA's own (see s5-sources-disagree). The FVA/DVX family (TiVA, UNCTAD-Eora) and the World Bank's Borin-Mancini family (pure backward, pure forward, two-sided) use different formulas, so values are compared only within one family.",
+  "note": "GVC-related trade = exports that cross at least two borders (Borin and Mancini method, WDR 2020). Pure backward = made with imported inputs and sold to the final buyer. Pure forward = purely domestic value added that the buyer processes and exports again. Two-sided = made with imported inputs and re-exported by the buyer. World Bank forwardness = (pure forward minus pure backward) / GVC-related trade, from -1 to 1. Above 0 leans upstream (the country sells inputs that others process and re-export), below 0 leans downstream (the country assembles or processes imported inputs). The world value is 0 by construction. 'Leans' reads the index at two decimals: above 0 upstream, below 0 downstream, and 0.00 in the middle. Sectors with at least 1.0% of Senegal's exports, ordered by GVC-related trade in USD. The World Bank's export total for Senegal on these tables runs below TiVA's own (see s5-sources-disagree). The FVA/DVX family (TiVA, UNCTAD-Eora) and the World Bank's Borin-Mancini family (pure backward, pure forward, two-sided) use different formulas, so values are compared only within one family.",
   "takeaway": "By value, Senegal's most GVC-integrated sectors in 2022 are manufacture of coke and refined petroleum products (USD 430 million of GVC-related trade, 62.7% of its exports), manufacture of chemicals and chemical products (USD 366 million, 39.4%) and manufacture of food products, beverages and tobacco products (USD 266 million, 24.9%), together 45.8% of Senegal's GVC-related trade. As a share of the sector's own exports the most integrated are mining of metal ores (68.4%) and manufacture of coke and refined petroleum products (62.7%). Economy-wide, 37.2% of exports are GVC-related.",
   "rubric_rows": [
     "5.4",

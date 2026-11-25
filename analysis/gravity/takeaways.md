@@ -1,8 +1,8 @@
-# Gravity: takeaways (T2.4, section id `gravity`, shown on the section 3 page)
+# Gravity: takeaways (section id `gravity`, shown on the section 3 page)
 
-Rubric rows: **3.7** (Does trade follow gravity? our regression) and **X1** (gravity regression, OLS plus PPML, with plain-English results).
+Rubric rows: **3.7** (Does trade follow gravity? our regression) and the checklist's extra gravity row (gravity regression, OLS plus PPML, with plain-English results).
 Charts: `gravity-coefficients`, `gravity-predicted-vs-observed`, `gravity-distance-scatter`, `gravity-distance-elasticity-by-year`, `gravity-partner-residuals`, `gravity-peer-distance-elasticity`.
-Every number below is computed by `analysis/gravity/gravity.py` and copied from `analysis/gravity/results.md` (auto-generated) or from the takeaway of the chart cited in brackets, which the same script writes. Checked number by number against the final run on 2026-11-08 (T2.4 round 2). Every chart carries `pending_clearance: ["G1.8"]` because distances use the World Bank capital fallback until Ramondo clears the CEPII Gravity dataset.
+Every number below is computed by `analysis/gravity/gravity.py` and copied from `analysis/gravity/results.md` (auto-generated) or from the takeaway of the chart cited in brackets, which the same script writes. Checked number by number against the final run on 2026-11-08 (second review round). Re-run on 2026-11-24 after a wording-only change to the chart notes: every number is identical. Every chart carries `pending_clearance: ["G1.8"]` because distances use the World Bank capital fallback until Ramondo clears the CEPII Gravity dataset.
 
 ## 3.7 Does Senegal's trade follow gravity?
 
@@ -12,7 +12,7 @@ The fit is visible partner by partner. In 2024 the model explains 45% of the var
 
 The exceptions are single commodities sold to a few distant buyers. Over 2020 to 2024, Senegal sold 403 times what size and distance predict to Australia (98% gold, HS 71), 185 times to India (76% inorganic chemicals, HS 28), 93 times to the United Arab Emirates (96% gold) and 68 times to Switzerland (95% gold). Those gaps survive every dummy. The West African gaps do not: Mali falls from 86 times to 1.5 times, Côte d'Ivoire from 17.6 to 1.5 and Burkina Faso from 14.3 to 1.3 once the border and bloc dummies are in [gravity-partner-residuals].
 
-## X1 Gravity regression (OLS plus PPML) with plain-English results
+## Gravity regression (OLS plus PPML) with plain-English results
 
 Two estimators, same regressors, same 2003 to 2024 sample [gravity-coefficients]:
 
@@ -30,7 +30,7 @@ PPML weights large flows more and keeps the 20.8% of partner-years with zero exp
 4. **France, former colonial power, 2.30 (PPML 0.41).** France buys about 10 times (PPML 1.5 times) what its size and distance predict. One partner carries this estimate, so it is really a France effect, and its standard error is HC1 rather than clustered.
 5. **ECOWAS member, 2.62 (PPML 0.72).** An ECOWAS partner buys about 13.7 times what its size and distance predict in OLS. In PPML the effect is 2.0 times and not distinguishable from zero (p = 0.14), because the dollar-weighted estimator gives the near-market premium to the border and WAEMU dummies instead.
 6. **WAEMU member, also the CFA franc, 1.60 (PPML 1.61).** A WAEMU partner buys about 4.9 times (PPML 5.0 times) more on top of the ECOWAS effect. Clear in both. For Senegal every WAEMU partner uses the CFA franc and no other partner does, so one dummy carries both "same customs and monetary union" and "common currency". ECOWAS plus WAEMU together: 68 times in OLS, 10 times in PPML.
-7. **French language: not estimated.** No approved file lists official languages, so this coefficient waits on the CEPII Gravity dataset (G1.8). See "No data" below.
+7. **French language: not estimated.** No approved file lists official languages, so this coefficient waits on the CEPII Gravity dataset, pending the professor's approval. See "No data" below.
 8. **Year effects** (one per year) absorb Senegal's own GDP and world shocks, which is why exporter GDP does not appear.
 
 ### How this compares with class
@@ -46,9 +46,9 @@ No index is involved in this section, so there is no global or Sub-Saharan Afric
 
 ## Data notes and limits (also in every chart footnote)
 
-- **Trade data.** BACI HS02 V202601, Senegal's goods exports by partner, FOB, mirror-reconciled. For exports BACI runs close to WDI (median gap plus 6%). BACI imports are 31% to 56% above WDI and are not used here (G1.5). 2003 is the first complete BACI year for Senegal. 2024 is the least complete BACI year and the first year of crude oil exports, which is why China sits 64 times above its 2024 prediction (57% of it fuels, HS 27).
-- **Sample.** Every country that appears as a BACI importer in a year is a potential partner that year. 201 partners, 4,362 partner-years, 907 zeros (20.8%). Partners without World Bank coordinates or WDI GDP are dropped. They carry 0.19% of Senegal's exports (largest: Other Asia nes 0.11%, Gibraltar 0.05%, from the sample line of `results.md`). Hong Kong, Israel and Macao stay in the sample: the World Bank list leaves their capital name blank but gives coordinates for all three, so T1.2's count of 17 partners without coordinates (0.88% of trade), which included them, overstated the gap. The true gap is 14 partners and 0.15% of Senegal's 2002-2024 trade (see `reviews/ai-checks/T2.4.md` and `analysis/gravity/check_capitals.py`).
-- **Distances (G1.8 fallback).** Great-circle distance between Dakar and the partner capital from World Bank coordinates. Mali's World Bank point sits 115 km from Bamako and Côte d'Ivoire's point is labelled Yamoussoukro but sits at Abidjan. Swap to CEPII distances if Ramondo clears them.
+- **Trade data.** BACI HS02 V202601, Senegal's goods exports by partner, FOB, mirror-reconciled. For exports BACI runs close to WDI (median gap plus 6%). BACI imports are 31% to 56% above WDI and are not used here. 2003 is the first complete BACI year for Senegal. 2024 is the least complete BACI year and the first year of crude oil exports, which is why China sits 64 times above its 2024 prediction (57% of it fuels, HS 27).
+- **Sample.** Every country that appears as a BACI importer in a year is a potential partner that year. 201 partners, 4,362 partner-years, 907 zeros (20.8%). Partners without World Bank coordinates or WDI GDP are dropped. They carry 0.19% of Senegal's exports (largest: Other Asia nes 0.11%, Gibraltar 0.05%, from the sample line of `results.md`). Hong Kong, Israel and Macao stay in the sample: the World Bank list leaves their capital name blank but gives coordinates for all three, so the first data pull's count of 17 partners without coordinates (0.88% of trade), which included them, overstated the gap. The true gap is 14 partners and 0.15% of Senegal's 2002-2024 trade (see `reviews/ai-checks/T2.4.md` and `analysis/gravity/check_capitals.py`).
+- **Distances (a fallback, pending the professor's approval of the CEPII Gravity dataset).** Great-circle distance between Dakar and the partner capital from World Bank coordinates. Mali's World Bank point sits 115 km from Bamako and Côte d'Ivoire's point is labelled Yamoussoukro but sits at Abidjan. Swap to CEPII distances if Ramondo clears them.
 - **Dummies.** Border from the World Bank country overview and WTO TPR 2003 (via `research/profile-brief.md`). France from the World Bank CPF FY20-24 (p. 9) and IEG 2006 (p. 15), both say "independence from France in 1960". ECOWAS and WAEMU from the WTO RTA database and BCEAO via `config/peers.json`, cross-checked with DESTA v2.3. The mapping is in `analysis/gravity/dummies.json`.
 - **ECOWAS fix.** Membership is as it stood in 2003 to 2024: Burkina Faso, Mali and Niger left only on 29 Jan 2025 (outside the sample), Guinea is a member although DESTA omits it, and Mauritania is out because it withdrew in 2000 (in DESTA's withdrawal file, not flagged in the clean dyads file). 14 ECOWAS partners, 7 WAEMU partners.
 - **Standard errors.** Clustered by partner (each partner appears up to 22 times). France is one partner, so its row uses HC1. Only five neighbours carry the border coefficient.
@@ -56,9 +56,9 @@ No index is involved in this section, so there is no global or Sub-Saharan Afric
 
 ## No data
 
-- **French-language dummy:** no data. No approved file carries official languages, and the rules forbid coding it from memory. It waits on CEPII Gravity `comlang_off` (G1.8).
+- **French-language dummy:** no data. No approved file carries official languages, and the rules forbid coding it from memory. It waits on CEPII Gravity `comlang_off`, pending the professor's approval.
 - **Common currency separate from WAEMU:** not identifiable. The two columns are identical for Senegal, so one coefficient carries both.
 
-## Requests for data-puller (when Ramondo clears G1.8)
+## Requests for data-puller (when Ramondo approves the CEPII Gravity dataset)
 
 - CEPII Gravity dataset: for all SEN pairs (and CIV, GHA, MLI as exporters) 2003 to 2024, variables `dist`, `distcap`, `distw`, `contig`, `comlang_off`, `comlang_ethno`, `col45`, `col_dep_ever`, `comcol`, `comcur`, `rta`. Then re-run `gravity.py` with CEPII distances and add the language dummy.

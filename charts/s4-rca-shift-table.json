@@ -244,7 +244,7 @@
       "retrieved": "2026-11-07"
     }
   ],
-  "note": "Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. Lists every chapter with RCA above 1 in 2013, 2023 or 2024 that reached at least 0.5% of Senegal's exports in one of those years (7 niche chapters left out). Direction: Rising if RCA grew by a quarter or more, Falling if it lost a fifth or more, otherwise Stable. New advantage and Advantage lost mark crossings of the 1 line. 2024 is the newest and least complete BACI year (world exports 7.1% below WDI's WTO-based total, T1.2), so treat 2024 values as provisional.",
+  "note": "Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. Lists every chapter with RCA above 1 in 2013, 2023 or 2024 that reached at least 0.5% of Senegal's exports in one of those years (7 niche chapters left out). Direction: Rising if RCA grew by a quarter or more, Falling if it lost a fifth or more, otherwise Stable. New advantage and Advantage lost mark crossings of the 1 line. 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.",
   "takeaway": "Senegal had 30 chapters above 1 in 2013 and 27 in 2023, covering 91% of its exports. New advantages: HS 26 Ores, slag and ash, HS 69 Ceramics, HS 27 Mineral fuels and oils. Lost: HS 15 Animal and vegetable oils, HS 41 Raw hides and leather, HS 10 Cereals, HS 89 Ships and boats.",
   "rubric_rows": [
     "4.2"

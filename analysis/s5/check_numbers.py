@@ -119,8 +119,12 @@ def main() -> int:
     check("ores upstream, refining and food downstream", fwd("metal ores") > 0 and fwd("refined petroleum") < 0 and fwd("food products") < 0,
           f"ores {fwd('metal ores'):.2f}, refining {fwd('refined petroleum'):.2f}, food {fwd('food products'):.2f}")
     big = w1[w1["sector_share_of_exports"] >= 1.0]
-    check("WB big sectors count and up/down split", len(big) == S["wb"]["n_big"] and int((big["forwardness"] > 0).sum()) == S["wb"]["n_up"] and int((big["forwardness"] < 0).sum()) == S["wb"]["n_down"],
-          f"{len(big)}, up {(big['forwardness'] > 0).sum()}, down {(big['forwardness'] < 0).sum()}")
+    # Same rule as the charts: read the index at two decimals, so one that rounds to 0.00 is in the middle, not up or down.
+    f2 = big["forwardness"].astype(float).round(2)
+    n_up, n_down, n_mid = int((f2 > 0).sum()), int((f2 < 0).sum()), int((f2 == 0).sum())
+    check("WB big sectors count and up/down/middle split", len(big) == S["wb"]["n_big"] and n_up == S["wb"]["n_up"] and n_down == S["wb"]["n_down"]
+          and n_mid == S["wb"].get("n_mid", 0) and n_up + n_down + n_mid == len(big),
+          f"{len(big)}, up {n_up}, down {n_down}, middle {n_mid}")
     bv = big.sort_values("gvc", ascending=False).head(3)
     check("WB top-3 by GVC value match", [int(x["sector_num"]) for x in S["wb"]["by_gvc_value"][:3]] == bv["sector_num"].astype(int).tolist())
 

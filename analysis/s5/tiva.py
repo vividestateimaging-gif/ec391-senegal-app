@@ -117,7 +117,7 @@ def main() -> None:
         "x_label": "Year",
         "y_label": "Percent of gross exports",
         "units": "percent of gross exports",
-        "peer_switcher": True,
+        "peer_switcher": False,  # Senegal and Cote d'Ivoire are the only default peers TiVA covers, so there is no choice to offer
         "data": {"series": [
             ser(FOCUS, "backward_share", "backward"),
             ser(FOCUS, "forward_share", "forward"),
@@ -183,7 +183,7 @@ def main() -> None:
         "x_label": "Year",
         "y_label": "Foreign value added, % of gross exports",
         "units": "percent of gross exports",
-        "peer_switcher": True,
+        "peer_switcher": False,  # one TiVA peer (Cote d'Ivoire) plus two medians, so there is no choice to offer
         "data": {"series": [
             ser(FOCUS, "backward_share", "foreign content"),
             ser("CIV", "backward_share", "foreign content"),
@@ -228,12 +228,12 @@ def main() -> None:
         "x_label": "Measure",
         "y_label": "Percent of gross exports",
         "units": "percent of gross exports",
-        "peer_switcher": True,
+        "peer_switcher": False,  # all 8 Sub-Saharan TiVA economies must stay on screen for the 'of 8' ranks
         "data": {"series": c4_series},
         "sources": srcs + [src_regions()],
         "note": (
             f"{DEF_BACKWARD} {DEF_FORWARD} {DEF_PARTICIPATION} Countries are ordered by total participation. "
-            f"TiVA 2025 covers {n_econ} economies, of which {n_ssa} are in Sub-Saharan Africa (World Bank region list), so regional ranks are 'of {n_ssa}' (G1.2). "
+            f"TiVA 2025 covers {n_econ} economies, of which {n_ssa} are in Sub-Saharan Africa (World Bank region list), so regional ranks are 'of {n_ssa}'. "
             f"Ghana and Mali are not in TiVA. {fwd_txt}"
         ),
         "takeaway": c4_take,
@@ -275,7 +275,7 @@ def main() -> None:
                  "regional_n": sen_part_rk["regional_n"], "year": y1, "index": "GVC participation (OECD TiVA)"},
         "sources": srcs + [src_regions()],
         "note": (
-            f"Rank 1 = highest value among the {n_econ} TiVA economies, or among the {n_ssa} Sub-Saharan economies in TiVA (G1.2). "
+            f"Rank 1 = highest value among the {n_econ} TiVA economies, or among the {n_ssa} Sub-Saharan economies in TiVA. "
             "A high rank on backward participation means more foreign content, which is not better or worse in itself. "
             f"{DEF_BACKWARD} {DEF_FORWARD} {DEF_PARTICIPATION}"
         ),

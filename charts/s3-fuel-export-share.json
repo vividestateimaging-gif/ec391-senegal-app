@@ -122,7 +122,7 @@
      32.711,
      43.23
     ],
-    "style": "dashed"
+    "dash": "dash"
    },
    {
     "name": "Crude oil (HS 2709), Comtrade, Senegal's own report",
@@ -137,7 +137,7 @@
      12.105,
      26.374
     ],
-    "style": "dashed"
+    "dash": "dash"
    }
   ]
  },

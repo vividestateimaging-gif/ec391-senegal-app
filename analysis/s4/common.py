@@ -31,9 +31,20 @@ RCA_FORMULA = (
     "revealed comparative advantage."
 )
 
+def baci_world_gap_pct(year: int) -> float:
+    """How far BACI's world exports in `year` fall below WDI's WTO-based world merchandise exports
+    (TX.VAL.MRCH.CD.WT, WLD), in percent. Computed from data/clean so the 2024 caveat traces to files
+    (it used to be typed in from the BACI data-pull report)."""
+    baci = pd.read_csv(CLEAN / "trade_world_hs2_world_totals.csv", dtype={"hs2": str})
+    baci_usd = 1000 * float(baci.loc[baci["year"] == year, "export_value_kusd"].sum())
+    wdi = pd.read_csv(CLEAN / "macro_trade.csv", usecols=["iso3", "year", "indicator_code", "value"])
+    row = wdi[(wdi["iso3"] == "WLD") & (wdi["year"] == year) & (wdi["indicator_code"] == "TX.VAL.MRCH.CD.WT")]
+    return 100 * (1 - baci_usd / float(row["value"].iloc[0]))
+
+
 NOTE_2024 = (
-    "2024 is the newest and least complete BACI year (world exports 7.1% below "
-    "WDI's WTO-based total, T1.2), so treat 2024 values as provisional."
+    f"2024 is the newest and least complete BACI year (world exports {baci_world_gap_pct(2024):.1f}% below "
+    "WDI's WTO-based total), so treat 2024 values as provisional."
 )
 
 

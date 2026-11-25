@@ -98,7 +98,7 @@ def main() -> None:
     if wb["pattern_holds"]:
         sector_txt = (
             f" By sector, {lc(ores['label'])} is upstream ({ores['forwardness']}) while {lc(refin['label'])} ({refin['forwardness']}) and {lc(food['label'])} ({food['forwardness']}) are downstream"
-            + (f", with {lc(chem['label'])} near the middle ({chem['forwardness']})." if chem else ".")
+            + (f", with {lc(chem['label'])} {'in the middle' if chem['leans'] == 'in the middle' else 'leaning ' + chem['leans']} ({chem['forwardness']})." if chem else ".")
         )
     f0, f1, f2 = ff["top"][:3]
     a53 = (
@@ -106,7 +106,7 @@ def main() -> None:
         f"({pct(sen1['backward'])} vs {pct(sen1['forward'])} in {y1}), and the World Bank forwardness index on the OECD tables is negative in {fw['sen_oecd_negative_years']} of {fw['sen_oecd_n_years']} years "
         f"({fw['sen_oecd_last']} in {R['years']['wb_tiva'][1]}), ranking {rank_text(fr)} (1 = most upstream). Eora-based sources say the opposite "
         f"(forward {pct(dis['eora_overlap']['forward'])} vs backward {pct(dis['eora_overlap']['backward'])}, forwardness {dis['wb_eora_overlap']['forwardness']} in {ov}), so the verdict depends on the source, "
-        f"and per G1.2 we never call Senegal upstream from Eora alone.** "
+        f"and we never call Senegal upstream from Eora alone.** "
         f"Detail: in the overlap year {ov} the OECD-based readings give backward {pct(dis['tiva_overlap']['backward'])} vs forward {pct(dis['tiva_overlap']['forward'])} and forwardness {dis['wb_oecd_overlap']['forwardness']}, "
         f"while Eora covers only {pct(dis['eora_overlap']['cover'])} of Senegal's WDI exports against {pct(dis['tiva_overlap']['cover'])} for TiVA.{sector_txt} "
         f"Senegal's forward value added travels mostly inside foreign exports of {lc(f0['label'])} ({pct(f0['share'])} of Senegal's gross exports), {lc(f1['label'])} ({pct(f1['share'])}) and {lc(f2['label'])} ({pct(f2['share'])}). "
@@ -123,6 +123,12 @@ def main() -> None:
         steel_verdict, steel_end = "runs above", "so the industry is real but the sources differ on its size"
     else:
         steel_verdict, steel_end = "runs below", "so the industry is real but the sources differ on its size"
+    # Same lean rule as sectors.py: an index that rounds to 0.00 sits in the middle.
+    mid_names = [lc(r["label"]) for r in wb["by_forwardness"] if r["leans"] == "in the middle"]
+    n_mid = wb.get("n_mid", 0)
+    assert n_mid == len(mid_names), "n_mid and the sector labels disagree"
+    split_txt = (f"{wb['n_up']} lean upstream, {wb['n_down']} downstream and {n_mid} ({', '.join(mid_names)}) "
+                 f"{'sits' if n_mid == 1 else 'sit'} in the middle at 0.0" if n_mid else f"{wb['n_up']} lean upstream and {wb['n_down']} downstream")
     a54 = (
         f"**By value, {lc(v0['label'])} ({usd(v0['gvc_usd'])} of GVC-related trade, {pct(v0['gvc_share'])} of its exports), {lc(v1['label'])} ({usd(v1['gvc_usd'])}, {pct(v1['gvc_share'])}) "
         f"and {lc(v2['label'])} ({usd(v2['gvc_usd'])}, {pct(v2['gvc_share'])}) are Senegal's most GVC-integrated sectors in {wb['year']}, together {pct(wb['top3_value_share_of_gvc'])} of its GVC-related trade. "
@@ -130,8 +136,8 @@ def main() -> None:
         f"Detail: in TiVA the biggest export industries in {st['year']} are {lc(top[0]['label'])} ({pct(top[0]['share'])} of exports, {pct(top[0]['fva_share'])} foreign content), "
         f"{lc(top[1]['label'])} ({pct(top[1]['share'])}, {pct(top[1]['fva_share'])}), {lc(top[2]['label'])} ({pct(top[2]['share'])}, {pct(top[2]['fva_share'])}), "
         f"{lc(top[3]['label'])} ({pct(top[3]['share'])}, {pct(top[3]['fva_share'])}) and {lc(top[4]['label'])} ({pct(top[4]['share'])}, {pct(top[4]['fva_share'])}). "
-        f"The top {st['top_n']} industries are {pct(st['top_coverage'])} of exports. Of the {wb['n_big']} sectors with at least {int(wb['min_share'])}% of exports, {wb['n_up']} lean upstream and {wb['n_down']} downstream. "
-        f"Cross-check of T1.3's surprise: TiVA's basic iron and steel ({pct(sc['tiva_share_all'])} of exports, {usd(sc['tiva_usd'])}) {steel_verdict} BACI's HS 72-73 "
+        f"The top {st['top_n']} industries are {pct(st['top_coverage'])} of exports. Of the {wb['n_big']} sectors with at least {int(wb['min_share'])}% of exports, {split_txt}. "
+        f"Cross-check of a surprise in the TiVA data: TiVA's basic iron and steel ({pct(sc['tiva_share_all'])} of exports, {usd(sc['tiva_usd'])}) {steel_verdict} BACI's HS 72-73 "
         f"({pct(sc['baci_share'])} of goods exports, {usd(sc['baci_hs72_73_usd'])}), {steel_end}."
     )
     c54 = "s5-wb-sectors-table, s5-sectors-table, s5-sectors-foreign-content, s5-forwardness-sectors"
@@ -140,7 +146,7 @@ def main() -> None:
     header = (
         "# Section 5 takeaways: position in global value chains\n\n"
         f"Rendered by `analysis/s5/write_text.py` from `analysis/s5/results/*.json`. Every number below was computed by the scripts in `analysis/s5/` from `data/clean/` and `config/`. "
-        f"Main source (G1.2): OECD TiVA 2025 for Senegal and {civ} ({y0} to {y1}, {n_econ} economies, {n_ssa} in Sub-Saharan Africa). "
+        f"Main source: OECD TiVA 2025 for Senegal and {civ} ({y0} to {y1}, {n_econ} economies, {n_ssa} in Sub-Saharan Africa). "
         f"UNCTAD-Eora only for Ghana and Mali ({ey0} to {ey1} table estimates) with a warning. World Bank GVC database (Borin-Mancini, OECD tables) for sector forwardness. "
         "Ranks say 'of N' with 1 = highest (or most upstream for forwardness). No chart in this section rests on a source pending clearance. "
         f"{oil}\n\n"
@@ -177,22 +183,22 @@ def main() -> None:
         f"- World Bank forwardness, {R['years']['wb_tiva'][1]} (OECD tables, 1 = most upstream): {rank_text(fr)}.\n"
         f"- World Bank GVC-related trade share, {wb['year']} (OECD tables): {rank_text(wb['gvc_share_rank'])}.\n"
         f"- GVC participation, {ey1} (UNCTAD-Eora, with warning): {rank_text(e_rk['SEN'])}.\n"
-        f"- TiVA's regional set is the {n_ssa} Sub-Saharan economies it covers ({', '.join(T['ssa8_names'])}), per G1.2.\n\n"
+        f"- TiVA's regional set is the {n_ssa} Sub-Saharan economies it covers ({', '.join(T['ssa8_names'])}), so regional ranks are 'of {n_ssa}'.\n\n"
     )
     caveats = (
         "## Caveats carried on the charts\n"
-        f"- The sources disagree (G1.2 box, s5-sources-disagree): OECD-based tables say downstream, Eora-based tables say upstream. Total participation differs by {dis['participation_gap_points']} points ({dis['tiva_overlap']['participation']}% vs {dis['eora_overlap']['participation']}% in {ov}) but the split flips. We follow the OECD reading and never call Senegal upstream from Eora alone.\n"
+        f"- The sources disagree (the box on the page, s5-sources-disagree): OECD-based tables say downstream, Eora-based tables say upstream. Total participation differs by {dis['participation_gap_points']} points ({dis['tiva_overlap']['participation']}% vs {dis['eora_overlap']['participation']}% in {ov}) but the split flips. We follow the OECD reading and never call Senegal upstream from Eora alone.\n"
         f"- Eora warning: its export base is {cov['SEN_eora']['min']} to {cov['SEN_eora']['max']}% of WDI exports for Senegal, {cov['GHA_eora']['min']} to {cov['GHA_eora']['max']}% for Ghana and {cov['MLI_eora']['min']} to {cov['MLI_eora']['max']}% for Mali ({ey0} to {ey1}), against {cov['SEN_tiva']['min']} to {cov['SEN_tiva']['max']}% for Senegal in TiVA. Eora's 2016 to 2017 values are provisional and 2018 is a nowcast, so they are not charted.\n"
         f"- {oil}\n"
         "- TiVA's forward measure by industry is split by the foreign exporting industry, not Senegal's own, so sector upstreamness comes from the World Bank file only. The FVA/DVX family and the World Bank's Borin-Mancini family are never mixed in one chart without saying so.\n"
-        f"- The World Bank's OECD-table export total for Senegal is {pct(dis['wb_vs_tiva_exports_pct_last'])} of TiVA's own in {y1}. BACI is used only for product-mix cross-checks (G1.5).\n"
+        f"- The World Bank's OECD-table export total for Senegal is {pct(dis['wb_vs_tiva_exports_pct_last'])} of TiVA's own in {y1}. BACI is used only for product-mix cross-checks, with trade totals from WDI.\n"
         "- Ranks on backward participation are neutral: a high rank means more foreign content, not a better position.\n\n"
     )
     requests = (
         "## Data requests and open items\n"
-        "- `data/MANIFEST.csv` has no rows for the six `gvc_*` clean files (setup-check note 1). Only data-puller or Cayden edits `data/`, so this task did not add them. Chart sources point at the raw-file rows instead.\n"
-        "- Optional (T1.9): intermediate imports as a share of total imports (her 'easy to calculate' offshoring measure) needs a BEC-to-HS6 correspondence, which is not in `data/clean/`. Request for data-puller: UN BEC Rev.4 correspondence from unstats.un.org.\n"
-        "- Optional: an OECD TiVA country note for Senegal would be an official cross-check of the TiVA numbers (T1.3 could not reach the page by script).\n"
+        "- The six `gvc_*` clean files now have rows in `data/MANIFEST.csv`. Chart sources point at the raw-file rows, where the numbers start.\n"
+        "- Optional: intermediate imports as a share of total imports (her 'easy to calculate' offshoring measure) needs a BEC-to-HS6 correspondence, which is not in `data/clean/`. Request for data-puller: UN BEC Rev.4 correspondence from unstats.un.org.\n"
+        "- Optional: an OECD TiVA country note for Senegal would be an official cross-check of the TiVA numbers (our data pull could not reach the page by script).\n"
     )
 
     text = header + table + support + ranks + caveats + requests

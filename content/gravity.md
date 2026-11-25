@@ -12,7 +12,7 @@ The fit is visible partner by partner. In 2024 the model explains 45% of the var
 
 [[chart:gravity-distance-scatter]]
 
-## X1 Our regression in plain English: OLS first, PPML as the check
+## Our regression in plain English: OLS first, PPML as the check
 
 **The headline is OLS, her Problem Set 1 template. Size and distance work as gravity predicts, and on top of them a land border multiplies exports about 9.5 times and WAEMU membership about 4.9 times. PPML, the robustness check, keeps every sign and the border and WAEMU effects but gives a flatter distance effect of -0.61** (gravity-coefficients).
 

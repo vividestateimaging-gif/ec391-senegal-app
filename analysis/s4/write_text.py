@@ -62,6 +62,8 @@ def main() -> None:
     rising = [r["chapter"] for r in shift if r["direction"] == "Rising"]
     falling = [r["chapter"] for r in shift if r["direction"] == "Falling"]
     lab_rca = R["sen_labour_intensive_rca"]
+    chem = R["chemicals_split"]
+    assert chem["year"] == yc, "the chemicals split must be for the year row 4.1 describes"
 
     kl = E["capital_per_worker"]
     klr = E["capital_per_worker_rank"]
@@ -127,7 +129,7 @@ Written by `analysis/s4/write_text.py` from the numbers in `analysis/s4/results/
 
 | Row | Answer | Charts |
 |---|---|---|
-| 4.1 RCA by sector vs peers | In {yc} Senegal has a revealed comparative advantage in fish (RCA {sen_bg['Fish']:.1f}), fuels and mining ({sen_bg['Fuels and mining']:.1f}), agriculture and food ({sen_bg['Agriculture and food']:.1f}) and chemicals ({sen_bg['Chemicals']:.2f}, almost all phosphoric acid), and none in manufacturing ({sen_bg['Manufacturing']:.2f}), a wider base than {civ} and {gha} (cocoa) or {mli} (gold). Its largest top-five chapter in {yl}, {biggest['label']}, ranks {rk(biggest, 'global')} economies worldwide and {rk(biggest, 'regional')} in Sub-Saharan Africa on {yl} RCA. | s4-rca-heatmap, s4-rca-broad-groups, s4-top5-rca, s4-top5-peers, s4-chapter-detail |
+| 4.1 RCA by sector vs peers | In {yc} Senegal has a revealed comparative advantage in fish (RCA {sen_bg['Fish']:.1f}), fuels and mining ({sen_bg['Fuels and mining']:.1f}), agriculture and food ({sen_bg['Agriculture and food']:.1f}) and chemicals ({sen_bg['Chemicals']:.2f}, where phosphoric acid is {chem['phosphoric_acid_share_of_chemicals_pct']:.0f}% of chemical exports), and none in manufacturing ({sen_bg['Manufacturing']:.2f}), a wider base than {civ} and {gha} (cocoa) or {mli} (gold). Its largest top-five chapter in {yl}, {biggest['label']}, ranks {rk(biggest, 'global')} economies worldwide and {rk(biggest, 'regional')} in Sub-Saharan Africa on {yl} RCA. | s4-rca-heatmap, s4-rca-broad-groups, s4-top5-rca, s4-top5-peers, s4-chapter-detail |
 | 4.2 Shift over the decade | Yes, {direction_word}: between {yd} and {yc} fuels and mining rose from RCA {sen_bg_old['Fuels and mining']:.1f} to {sen_bg['Fuels and mining']:.1f} and chemicals from {sen_bg_old['Chemicals']:.2f} to {sen_bg['Chemicals']:.2f}, while fish fell from {sen_bg_old['Fish']:.1f} to {sen_bg['Fish']:.1f} and agriculture and food from {sen_bg_old['Agriculture and food']:.1f} to {sen_bg['Agriculture and food']:.1f}. First oil in {yl} took fuels to {fuel['sen_share_pct'][str(yl)]:.0f}% of exports and mechanically cut every non-fuel RCA by {fuel['nonfuel_rca_cut_pct_latest']:.0f}% through the denominator (against {fuel['nonfuel_rca_cut_pct_latest_complete']:.0f}% in {yc}). | s4-rca-senegal-trend, s4-rca-shift-table, s4-rca-fuels-effect, s4-fuel-share |
 | 4.3 Labour-, capital- or resource-abundant | Labour-abundant and capital-scarce: capital per worker is {kl['SEN']:,.0f} US$ ({ypwt}), {E['kl_ratio_to_world_median']:.2f} times the world median, and {rank_pair(klr)}, while Senegal's share of the world's workers is {ab[lab_key]:.1f} times its share of world GDP against {ab[cap_key]:.2f} for capital. Only mildly resource-rich before oil: rents were {rents['SEN']:.1f}% of GDP in {yrent} ({rank_pair(rr)}, 1 = highest), but fuels reached {fs['SEN']:.0f}% of goods exports in {yl} ({rank_pair(fsr)}). | s4-capital-per-worker, s4-capital-per-worker-trend, s4-abundance-ratios, s4-resource-rents, s4-fuel-share, s4-endowments-table |
 | 4.4 Does RCA match Heckscher-Ohlin | Partly: with natural resources counted as factors the fit is good, since Senegal exports what uses its coast, phosphate rock, limestone, farmland and now oil intensively. The capital-versus-labour prediction fails, because a labour-abundant country should export labour-intensive manufactures, yet Senegal's RCA in apparel and footwear (HS 61, 62, 64) is {fmt_list([f"{v:.2f}" for v in lab_rca.values()])} and manufacturing as a whole is {sen_bg['Manufacturing']:.2f} (human capital ranks {rk(hcr, 'global')} worldwide). | s4-abundance-ratios, s4-endowments-table, s4-rca-broad-groups, s4-chapter-detail |
@@ -148,7 +150,7 @@ Written by `analysis/s4/write_text.py` from the numbers in `analysis/s4/results/
 - Adult literacy (latest year from {litr['window_from']}): {rk(litr, 'global')} worldwide, {rk(litr, 'regional')} in Sub-Saharan Africa.
 
 ## Caveats carried on the charts
-- G1.5: BACI is used for shares and RCA, WDI for trade levels. BACI's Senegal imports run far above WDI, exports are closer (T1.2).
+- BACI is used for shares and RCA, WDI for trade levels. BACI's Senegal imports run far above WDI, exports are closer (s3-baci-vs-wdi).
 - {yl} is the least complete BACI year, so {yc} is the reference year for cross-country comparisons and {yl} is shown for the oil effect.
 - Chapter 71 (gold) is counted in fuels and mining as a primary commodity after UNCTAD, chemicals count as manufactures in UNCTAD but are shown as their own group here.
 - PWT values are in 2021 US$ at PPP. WDI rents end in {yrent}, before oil and gas production.

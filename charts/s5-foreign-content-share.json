@@ -6,7 +6,7 @@
   "x_label": "Year",
   "y_label": "Foreign value added, % of gross exports",
   "units": "percent of gross exports",
-  "peer_switcher": true,
+  "peer_switcher": false,
   "data": {
     "series": [
       {

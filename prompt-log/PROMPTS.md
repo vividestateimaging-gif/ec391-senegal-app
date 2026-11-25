@@ -3986,3 +3986,131 @@ Other agents running now: a class-linker writing config/class_links.json, and a 
 
 Log candidate AI-CHECKS in reviews/ai-checks/F-20261118-4.md. When done, reply with a short summary: charts changed, the operator-names outcome, the new checks added to the scripts and what they now flag in other sections, every check and its result.
 ```
+
+### 2026-11-24 22:27 | Cayden Khullar | human prompt | session 488e8edb-85d4-40f3-8ee3-68e8fda31a3a
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-24 22:28 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261118-5 s3 s4 s5 gravity fix | session 488e8edb-85d4-40f3-8ee3-68e8fda31a3a
+
+```text
+You are the section-analyst for task F-20261118-5 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). This is attempt 1 of a retry. Earlier attempts were cut off by the usage limit while reading files, not by a failure in the work.
+
+**Keep a progress file at `reviews/fix/F-20261118-5.md`. It already exists (it holds your plan from Nov 19, step 1 in progress, no hashes yet, no other file changed). Resume from it, do not start over. Update it after every step so a cut-off run can resume.**
+
+## Task
+Title: Sections 3, 4, 5 and gravity: plain words in chart notes (Gate 2 D11)
+Workflow ref: DECISIONS.md, Gate 2.
+
+Done when: find_internal_ids.py lists no s3, s4, s5 or gravity chart and no line of analysis/s3, s4, s5 or gravity takeaways.md, every changed section's run_all.py gives byte-identical output twice, analysis/s4/verify_outputs.py and analysis/s5/check_numbers.py pass, check_content.py and check_cited_numbers.py pass on s3 s4 s5 gravity, validator passes.
+
+## Task notes (from queue/queue.json, copied in full)
+- ADDED NOV 24 after F-20261118-4: scripts/find_internal_ids.py now also reads takeaways files and catches X-ids, 'Wave N' and 'Gate N'. Besides the 25 charts it flags takeaways lines in gravity (10, including the X1 heading on lines 3 and 15), s3 (3), s4 (1) and s5 (8). Fix those by code too (done_when widened). The list is in reviews/fix/F-20261118-4.md. Do not edit scripts/check_content.py or find_internal_ids.py.
+- From Gate 2 (DECISIONS.md, Gate 2, D11, approved Nov 18). 25 charts show ids: gravity 6 (G1.8), s3 3 (G1.3), s4 8 (T1.1, T1.2), s5 8 (G1.2, G1.5, T1.3, including the takeaway lines of s5-export-coverage, s5-forwardness-country and s5-sources-disagree). Run `.venv/bin/python scripts/find_internal_ids.py` for the list. Where a gravity note gives the partners without coordinates, it is 14 partners and 0.15% of trade (D14), not 17.
+- If a page in content/ quotes a sentence you change, update the page to match.
+- Edit the section's analysis scripts, never the chart JSON by hand, then re-run the section's run_all.py twice and confirm byte-identical output. Keep every structured "pending_clearance" field. Only reader-facing text (note, takeaway, titles, table cells) changes: say 'pending the professor's approval of <source>' or name the source and rule in plain words instead of an id.
+- Do not touch app/.
+- Log candidate AI-CHECKS in reviews/ai-checks/F-20261118-5.md.
+- Added Nov 18 round 2 from T3.5 and T4.2:
+  (a) s4-rca-heatmap stores 2024 as its main view but its takeaway, row order and content/s4.md describe 2023 (fuels 1.3 in 2023 vs 2.36 in 2024, gold 4.3 vs 3.08). Make the stored main view 2023, or rewrite the text for 2024, by code. The app's slider already opens on 2023. Its note also says 'T1.2'.
+  (b) s3-fuel-export-share writes 'style': 'dashed' but the schema field is 'dash': 'dash'. Fix in analysis/s3.
+  (c) s5-foreign-content-share, s5-forwardness-country, s5-participation-sen-civ and s5-ssa-participation set peer_switcher but have no real choice (one peer, or all 8 TiVA economies must stay). Set it false.
+  (d) '(G1.2)' in the s5-export-coverage takeaway and the s5-ssa-participation note.
+  (e) analysis/s4/takeaways.md calls chemicals 'almost all phosphoric acid', but by the 2024 shares it is about 70% (6.7 of 9.4 points), candidate T3.5. Reword by code and fix any page that quotes it.
+  (f) content/gravity.md has an 'X1' heading. Drop the id.
+- Added Nov 19 from T4.1: (g) chemicals forwardness is 0.0 in s5-wb-sectors-table and s5-forwardness-sectors but labeled 'downstream', while content/s5.md calls it 'in the middle' and also counts it among the downstream sectors. Make the label rule and the page agree, by code. If you rename the 'The sources disagree' heading in content/s5.md, the boxes entry in app/src/lib/pages.ts must change too, so tell the orchestrator instead of editing app/.
+- content/home.md copies headlines from these pages (one headline cites s3-export-structure, one gravity-distance-scatter, one s5-participation-sen-civ). Edit it only if a sentence it quotes changes, and re-read it just before editing. If you touch it, run check_content.py home and check_cited_numbers.py home.
+- Another agent (F-20261124-1) is editing analysis/s7/ and possibly content/s7.md at the same time. Do not touch those.
+
+## Rules for every analyst (WORKFLOW.md)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your RUBRIC-CHECKLIST.md rows (answers must still hold after your edits)
+3.1 Openness (X+M)/GDP over time vs regional peers. 3.2 Trade balance, goods and services charted separately. 3.3 Export and import structure by product. 3.4 Major trading partners. 3.5 Geographic concentration. 3.6 20-year evolution toward/away from manufacturing, services, commodities. 3.7 / X1 Does trade follow gravity? (our regression, OLS + PPML, plain-English results, pending G1.8). 4.1 RCA by sector vs 2-3 peers. 4.2 Has comparative advantage shifted? 4.3 Labor-abundant, capital-abundant or resource-rich? 4.4 Does RCA match Heckscher-Ohlin? 4.5 optional, no data. 5.1 Value-added vs gross exports. 5.2 GVC participation. 5.3 Upstream or downstream? 5.4 Most GVC-integrated sectors.
+
+## DECISIONS.md items that apply (read the file for full text)
+- D11: no internal ids (G1.x, T1.x) in chart text. Plain words instead.
+- D14: G1.8 corrected to 14 partners (0.15% of trade).
+- D12: gravity headline is OLS, PPML as robustness. D13: keep wigs (HS 67) in the s4 top five. D15: keep Mali as a peer with the caveat. Keep these as they are.
+- G1.2 (TiVA main source, Eora with warning), G1.3 (WDI GDP for every % of GDP), G1.5 (WDI for totals, BACI for mix, Senegal from 2003), G1.8 (CEPII distances pending, capital-coordinates fallback). When you put these in plain words, say the rule, for example "the World Bank's GDP is used for every share of GDP" or "pending the professor's approval of the CEPII distance dataset". Keep every structured pending_clearance field.
+
+## Wave 1 source reports
+reviews/wave1/T1.1.md (WDI/macro), T1.2.md (BACI trade, capital coordinates), T1.3.md (TiVA/Eora GVC), T1.9.md. Read them only where needed to name a source in plain words.
+
+## How to run
+- Python: `.venv/bin/python` (system python3 has no pandas). Validator: `.venv/bin/python scripts/validate_charts.py`.
+- Checks: `.venv/bin/python scripts/find_internal_ids.py`, `.venv/bin/python scripts/check_content.py s3 s4 s5 gravity`, `.venv/bin/python scripts/check_cited_numbers.py s3 s4 s5 gravity` (WTO paragraph numbers inside link labels are known false positives), `analysis/s4/verify_outputs.py`, `analysis/s5/check_numbers.py`.
+- Nobody can approve permission prompts during this run, so prefer plain commands (`.venv/bin/python path/to/script.py`, `shasum -a 256 files`) over inline Python heredocs or complex shell, which may be denied. If a command is denied, find a simpler form and note it in the progress file.
+- Site text: plain English, short sentences, no em dashes or semicolons.
+- Rule 4 of CLAUDE.md: any AI mistake you find (yours or an earlier agent's) goes in reviews/ai-checks/F-20261118-5.md as a candidate.
+
+## Files you may write
+analysis/s3/, analysis/s4/, analysis/s5/, analysis/gravity/ (scripts and takeaways.md), charts/s3-*, s4-*, s5-*, gravity-* (through scripts only), content/s3.md, s4.md, s5.md, gravity.md, home.md (only a quoted sentence that changed), reviews/fix/F-20261118-5.md, reviews/ai-checks/F-20261118-5.md. Nothing else.
+
+## Final report
+End with: which charts changed and why, check results (with counts), which content pages changed, anything left over, and your AI-CHECK candidates. Set Status: done in the progress file only if every done_when item is met.
+```
+
+### 2026-11-24 22:28 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261124-1 s7 takeaways fix | session 488e8edb-85d4-40f3-8ee3-68e8fda31a3a
+
+```text
+You are the section-analyst for task F-20261124-1 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1.
+
+**Keep a progress file at `reviews/fix/F-20261124-1.md`. If it already exists, resume from it.** Update it after every step so a cut-off run can resume.
+
+## Task
+Title: Section 7 takeaways: plain words (Gate 2 D11)
+Workflow ref: DECISIONS.md, Gate 2.
+
+Done when: scripts/find_internal_ids.py lists no line of analysis/s7/takeaways.md and no s7 chart, every structured pending_clearance field and every '(pending clearance)' marker kept, G19_STATUS untouched, analysis/s7/check_numbers.py passes, two runs of analysis/s7/run_all.py byte-identical, check_content.py s7 and check_cited_numbers.py s7 pass, validator passes.
+
+## Task notes (from queue/queue.json, copied in full)
+Added Nov 24 by the orchestrator after F-20261118-4 widened scripts/find_internal_ids.py to read takeaways files. It now flags analysis/s7/takeaways.md line 3 (G1.9), line 36 (T1.5), line 41 (G1.9) and line 43 (G1.9). These lines feed the Methods page. Say them in plain words by editing analysis/s7/write_text.py (or whichever script writes them), never the takeaways file by hand: for G1.9, say 'pending the professor's approval of official texts (ECOWAS, African Union, AfCFTA Secretariat, USTR, Federal Register, FAOLEX) as sources' or similar, and for T1.5 name what it was (our own policy data pull and its derivation). analysis/s7/common.py already stops the build on ids in chart text (F-20261118-3), so extend that guard to the takeaways lines. Keep G19_STATUS in analysis/s7/common.py as it is (Ramondo has not answered G1.9). Do not edit scripts/ or app/. content/s7.md changes only if it quotes a changed sentence. Keep a progress file at reviews/fix/F-20261124-1.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261124-1.md.
+
+Precedent: F-20261118-3 did the same for the s7 chart text. Read reviews/fix/F-20261118-3.md first.
+
+Another agent (F-20261118-5) is editing analysis/s3, s4, s5, gravity and content/s3.md, s4.md, s5.md, gravity.md, home.md at the same time. Do not touch those.
+
+## Rules for every analyst (WORKFLOW.md)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your RUBRIC-CHECKLIST.md rows (answers must still hold)
+7.1 WTO membership, average MFN applied tariff, peak tariffs. 7.2 PTAs: partner, year in force, scope (pending G1.9). 7.3 Regional bloc and stage of integration (pending G1.9). 7.4 Non-tariff measures (TRAINS). 7.5 BITs in force. 7.6 SEZs and their role in FDI (pending G1.9). 7.7 Recent restrictions or controversies (pending G1.9).
+
+## DECISIONS.md items that apply
+- D11: no internal ids (G1.x, T1.x) in text. Plain words instead.
+- G1.9: official texts (ECOWAS, African Union and AfCFTA Secretariat, USTR and the Federal Register, Senegal's Journal officiel via FAOLEX) for dates and legal status only, pending Ramondo. Facts from them keep pending_clearance and the '(pending clearance)' marker.
+- D17c and D17d: Guinea-Bissau's suspension stays off. "of these 15" stays in the AfCFTA sentence.
+- "Also settled in Wave 1": investment treaties saved from the UNCTAD IIA Navigator on Nov 8, in data/clean/policy_bits.csv.
+
+## Wave 1 source report
+reviews/wave1/T1.5.md (policy data pull: tariffs, agreements, BITs, blocs). Use it to name T1.5 in plain words.
+
+## How to run
+- Python: `.venv/bin/python`. Validator: `.venv/bin/python scripts/validate_charts.py`. Checks: `.venv/bin/python scripts/find_internal_ids.py`, `.venv/bin/python scripts/check_content.py s7`, `.venv/bin/python scripts/check_cited_numbers.py s7` (3 WTO paragraph numbers inside link labels are known false positives), `.venv/bin/python analysis/s7/check_numbers.py`.
+- Nobody can approve permission prompts during this run, so prefer plain commands (`.venv/bin/python path/to/script.py`, `shasum -a 256 files`) over inline Python heredocs or complex shell, which may be denied. If a command is denied, find a simpler form and note it.
+- Plain English, short sentences, no em dashes or semicolons.
+- Rule 4 of CLAUDE.md: any AI mistake you find goes in reviews/ai-checks/F-20261124-1.md as a candidate.
+
+## Files you may write
+analysis/s7/ (scripts and takeaways.md, via scripts), charts/s7-* (through scripts only), content/s7.md (only a quoted sentence that changed), reviews/fix/F-20261124-1.md, reviews/ai-checks/F-20261124-1.md. Nothing else.
+
+## Final report
+End with: what changed (before and after hashes of the s7 charts and takeaways), check results with counts, anything left over, and AI-CHECK candidates. Set Status: done in the progress file only if every done_when item is met.
+```

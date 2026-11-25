@@ -198,7 +198,8 @@ def main() -> dict:
         "peer_switcher": True,
         "data": {"series": peer_series("gn_gdp")},
         "sources": [s_gn, s_gdp],
-        "note": ("Net trade in goods (BoP, WDI BN.GSR.MRCH.CD) divided by GDP in current US dollars (WDI NY.GDP.MKTP.CD, G1.3). "
+        "note": ("Net trade in goods (BoP, WDI BN.GSR.MRCH.CD) divided by GDP in current US dollars (WDI NY.GDP.MKTP.CD, the World "
+                 "Bank GDP used for every share of GDP on this site). "
                  f"Senegal's series ends in {latest}. Cote d'Ivoire's BoP series starts in 2005."),
         "takeaway": goods_peers_takeaway,
         "rubric_rows": ["3.2"],
@@ -217,7 +218,8 @@ def main() -> dict:
         "data": {"series": peer_series("sn_gdp")},
         "sources": [s_sx, s_sm, s_gdp],
         "note": ("Services exports minus services imports (BoP, WDI BX.GSR.NFSV.CD and BM.GSR.NFSV.CD) divided by GDP in current "
-                 f"US dollars (WDI NY.GDP.MKTP.CD, G1.3). Senegal's series ends in {latest}. Services are measured less well than "
+                 "US dollars (WDI NY.GDP.MKTP.CD, the World Bank GDP used for every share of GDP on this site). "
+                 f"Senegal's series ends in {latest}. Services are measured less well than "
                  "goods (class, Sep 8)."),
         "takeaway": (f"Senegal's services balance was {c.fmt(ps[c.FOCUS]['value'])}% of GDP in {ps[c.FOCUS]['year']}, "
                      f"averaging {c.fmt(s['mean_balance_gdp'])}% since {c.START_YEAR}. " + " ".join(

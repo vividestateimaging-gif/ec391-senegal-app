@@ -953,6 +953,12 @@
       "chapter_share_pct": 4.8
     }
   ],
+  "chemicals_split": {
+    "year": 2023,
+    "chemicals_share_of_exports_pct": 11.4,
+    "phosphoric_acid_share_of_exports_pct": 8.3,
+    "phosphoric_acid_share_of_chemicals_pct": 73.0
+  },
   "peers_latest_complete": {
     "SEN": {
       "name": "Senegal",

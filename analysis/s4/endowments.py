@@ -125,7 +125,7 @@ def main() -> None:
             "sources": [src_pwt(), src_regions()],
             "note": (
                 "Her first abundance measure: a factor per worker. Capital per worker = PWT capital stock at current PPPs (cn) divided by persons engaged (emp), "
-                "the ratio T1.1 saved as PWT.cn_per_emp, which is the PWT variable meant for comparing levels across countries in one year. "
+                "the ratio saved in our clean data as PWT.cn_per_emp, which is the PWT variable meant for comparing levels across countries in one year. "
                 f"Medians are over the {medians['n_kl']} World Bank economies with {PWT_YEAR} data ({medians['n_kl_ssa']} in Sub-Saharan Africa). Rank 1 = highest capital per worker."
             ),
             "takeaway": (

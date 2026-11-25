@@ -1,6 +1,6 @@
 # Section 7 takeaways: trade policy
 
-Rendered by `analysis/s7/write_text.py` from `analysis/s7/facts/*.json` and `charts/s7-*.json`. Every number below was computed by the scripts in `analysis/s7/` from `data/clean/` and `config/`, or read by regex from `research/policy-brief.md` (approved WTO, UNCTAD and BCEAO sources, with paragraph citations). Sources: WTO, ITC and UNCTAD tariff profiles, DESTA, the WTO RTA and preference databases, UNCTAD TRAINS via WITS, the UNCTAD IIA Navigator, the BCEAO, the 2017 WTO Trade Policy Review and UNCTAD World Investment Reports. Ranks use 1 = best as stated and always say 'of N'. Facts from official texts (G1.9) are marked as pending clearance in the text and flagged in the chart files. Rebuild everything with `.venv/bin/python analysis/s7/run_all.py`.
+Rendered by `analysis/s7/write_text.py` from `analysis/s7/facts/*.json` and `charts/s7-*.json`. Every number below was computed by the scripts in `analysis/s7/` from `data/clean/` and `config/`, or read by regex from `research/policy-brief.md` (approved WTO, UNCTAD and BCEAO sources, with paragraph citations). Sources: WTO, ITC and UNCTAD tariff profiles, DESTA, the WTO RTA and preference databases, UNCTAD TRAINS via WITS, the UNCTAD IIA Navigator, the BCEAO, the 2017 WTO Trade Policy Review and UNCTAD World Investment Reports. Ranks use 1 = best as stated and always say 'of N'. Facts from official texts (ECOWAS, the African Union and AfCFTA Secretariat, USTR and the Federal Register, and Senegal's Journal officiel via FAOLEX) are pending the professor's approval of those texts as sources, so they are marked as pending clearance in the text and flagged in the chart files. Rebuild everything with `.venv/bin/python analysis/s7/run_all.py`.
 
 | Row | Answer | Charts |
 |---|---|---|
@@ -33,14 +33,14 @@ Rendered by `analysis/s7/write_text.py` from `analysis/s7/facts/*.json` and `cha
 - DESTA and the WTO RTA list still show Burkina Faso, Mali and Niger in ECOWAS, and DESTA leaves Guinea out. Membership after the exits comes from the BCEAO chronology and config/peers.json.
 - NTM inventories are old (Senegal 2012) and counts are product-measure records, so totals are not comparable across countries. WITS has no NTM data for Mali.
 - BITs: the WTO's 2017 count (28 signed, 16 in force) is lower than UNCTAD's current list for the same date. UNCTAD has updated its records since.
-- data/MANIFEST.csv has 1 stale row for data/clean/policy_bits.csv (task T1.5, header only, 0 rows) besides the real one (task A3-cayden-browser, retrieved 2026-11-08). Our charts cite the real one. investment.py checks it exists.
+- data/MANIFEST.csv has 1 stale row for data/clean/policy_bits.csv (from the cleaning step of our first policy data pull, header only, 0 rows) besides the real one (built from the UNCTAD IIA Navigator tables copied by hand in a browser, retrieved 2026-11-08). Our charts cite the real one. investment.py checks it exists.
 - FDI by source is by immediate investor and 17% of Senegal's 2022 stock has no source economy, so the BIT coverage share is a lower bound on what we can see.
 - Source discrepancies found when the data were first pulled: AfCFTA entry into force is 30 May 2019 in the WTO database and the AU status list but 22 May 2019 on one AU web page (we use the WTO date). The WAEMU Treaty is dated 10 January 1994 by the BCEAO and the WTO database but 11 January 1994 by the 2017 WTO review (we use the first).
 - The 2017 WTO review is the newest WTO review of Senegal, so facts drawn from it are labelled with its year on the charts.
 
-## Pending clearance (G1.9)
+## Pending clearance (official texts awaiting the professor's approval)
 
-G19_STATUS in analysis/s7/common.py is 'pending'. Official texts (ECOWAS, African Union and AfCFTA Secretariat, USTR and the Federal Register, Senegal's Journal officiel via FAOLEX) await the professor's clearance (DECISIONS.md G1.9). Set G19_STATUS to 'cleared' or 'rejected' and run `.venv/bin/python analysis/s7/run_all.py`: 'cleared' removes the flags, 'rejected' drops these items and keeps only the approved fallbacks (WTO, BCEAO, UNCTAD). Items now in the charts, marked as pending:
+Official texts (ECOWAS, the African Union and AfCFTA Secretariat, USTR and the Federal Register, and Senegal's Journal officiel via FAOLEX) await the professor's approval as sources for dates and legal status only. The switch is `G19_STATUS` in `analysis/s7/common.py`, now 'pending'. Set it to 'cleared' or 'rejected' and run `.venv/bin/python analysis/s7/run_all.py`: 'cleared' removes the flags, 'rejected' drops these items and keeps only the approved fallbacks (WTO, BCEAO, UNCTAD). Items now in the charts, marked as pending:
 
 - s7-agreements: Senegal ratified on 12 March 2019 but has not yet put its tariff schedule into national law, so it does not yet trade under AfCFTA preferences (AU, AfCFTA Secretariat) (source: AfCFTA Secretariat, status of tariff offers (September 2026), https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/)
 - s7-agreements: USTR designated Senegal for 2026, and AGOA was extended to 31 December 2028 by Public Law 119-103 (source: Federal Register notice on the AGOA extension, https://www.govinfo.gov/content/pkg/FR-2026-09-18/pdf/2026-19191.pdf)
@@ -56,7 +56,10 @@ G19_STATUS in analysis/s7/common.py is 'pending'. Official texts (ECOWAS, Africa
 
 ## Class links (for the From class boxes, from config/class_links.json)
 
+- Tariffs in a small country (2026-11-17): A small country cannot push world prices down, so its buyers pay the whole tariff and the country loses overall. We read Senegal's tariffs as a cost to its buyers.
+- WTO rules: tariff bindings and most-favored-nation treatment (2026-11-19): WTO members promise tariff ceilings, called bindings, and charge every member the same normal rate, called most-favored nation. We compare Senegal's applied and bound tariffs.
 - Infant-industry protection (2026-10-29): Infant-industry protection shields a young industry until it learns enough to compete, but nobody knows the learning curve in advance. We read Senegal's tariff peaks with that caveat.
 - Napoleonic blockade: evidence on temporary protection (2026-10-29): Juhasz shows the Napoleonic blockade's accidental protection built a lasting French cotton industry. Planned policies differ from accidents, so we cite it as possibility, not proof, for Senegal.
+- Non-tariff barriers: quotas, licences and standards (2026-11-19): Trade policy is more than tariffs. Quotas, import licences, product standards and local content rules also restrict trade. We chart Senegal's non-tariff measures by type and sector.
 - Investment promotion instead of protection (Costa Rica) (2026-10-29): Costa Rica gained high-tech know-how through an investment promotion agency, not tariffs. We ask whether Senegal's special economic zones play a similar role in attracting FDI.
 - Tariffs are one tool of industrial policy (2026-09-03): Class framed tariffs as just one tool of industrial policy. We also cover Senegal's non-tariff measures, trade agreements and investment treaties.

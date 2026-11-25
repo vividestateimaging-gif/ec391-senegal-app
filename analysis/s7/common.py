@@ -282,10 +282,16 @@ def check_text(s: str, where: str) -> None:
 
 
 # Gate 2, D11: readers can't decode internal ids (decision and task numbers) or build-process words, so chart text
-# must not carry them. Same id pattern as scripts/find_internal_ids.py, plus fix-task ids and process words.
-# The structured pending_clearance field is meant to hold ids, so it is skipped.
-INTERNAL_ID = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+[a-z]?|D-ANSD|F-\d{8}-\d+|[Gg]ate \d|[Ww]ave \d|[Oo]rchestrator"
-                         r"|DECISIONS\.md)\b")
+# and every line of takeaways.md (whose notes feed the Methods page) must not carry them. The ids are those of
+# scripts/find_internal_ids.py (G1.x, T1.x and T4.1a, D-ANSD, Gate 2's D-numbers, fix-task ids, the checklist's extra
+# rows X1 and X2, "Wave N", "Gate N"), plus lowercase "wave N" and "gate N" and the process words "orchestrator" and
+# "DECISIONS.md". The structured pending_clearance field is meant to hold ids, so it is skipped, and checklist ids
+# (X1, X2) are allowed inside rubric_rows, as in the finder.
+INTERNAL_ID = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+[a-z]?|D-ANSD|D\d{1,2}|X\d+|F-\d{8}-\d+|[Gg]ate \d+|[Ww]ave \d+"
+                         r"|[Oo]rchestrator|DECISIONS\.md)\b")
+CHECKLIST_ROW = re.compile(r"X\d+")
+URL = re.compile(r"https?://\S+")
+LINK_TARGET = re.compile(r"\]\([^)]*\)")
 
 
 def _chart_strings(obj, path: str = ""):
@@ -303,10 +309,23 @@ def _chart_strings(obj, path: str = ""):
 def check_internal_ids(chart: dict) -> None:
     """Stop the build if any chart string outside pending_clearance names an internal id or a process word."""
     for where, s in _chart_strings(chart):
-        hit = INTERNAL_ID.search(s)
-        if hit:
+        for hit in INTERNAL_ID.finditer(s):
+            if where.startswith(".rubric_rows") and CHECKLIST_ROW.fullmatch(hit.group(0)):
+                continue
             raise ValueError(f"chart {chart.get('id')}{where}: internal id or process word {hit.group(0)!r} in "
                              f"{s!r}. Say it in plain words.")
+
+
+def check_internal_ids_line(line: str, where: str) -> None:
+    """Stop the build if a line of takeaways.md names an internal id or a process word.
+
+    URLs and markdown link targets are addresses, not prose, so they are left out first, as in
+    scripts/find_internal_ids.py. Inline code is still checked, which is stricter than the finder.
+    """
+    prose = URL.sub("", LINK_TARGET.sub("]", line))
+    hit = INTERNAL_ID.search(prose)
+    if hit:
+        raise ValueError(f"{where}: internal id or process word {hit.group(0)!r} in {line!r}. Say it in plain words.")
 
 
 def fmt(x, nd: int = 1) -> str:

@@ -160,8 +160,9 @@ def takeaways(F: dict) -> str:
         "# Section 3 takeaways: openness and trade patterns",
         "",
         "Rendered by `analysis/s3/write_text.py` from `analysis/s3/facts/*.json`. Every number below was computed by the scripts in "
-        "`analysis/s3/` from `data/clean/` and `config/`. Sources: World Bank WDI for levels (openness, balances, current account, "
-        "G1.5 and G1.3), CEPII BACI HS02 V202601 for product and partner structure (Senegal from 2003), UN Comtrade public preview "
+        "`analysis/s3/` from `data/clean/` and `config/`. Sources: World Bank WDI for levels (openness, balances and the current "
+        "account, with WDI GDP behind every share of GDP), CEPII BACI HS02 V202601 for product and partner structure (Senegal from "
+        "2003), UN Comtrade public preview "
         "for Senegal's own 2024 and 2025 reports. Ranks use 1 = most open or most diversified and always say 'of N'. "
         "No chart in this section rests on a source pending clearance.",
         "",
@@ -223,11 +224,11 @@ def takeaways(F: dict) -> str:
         f"{'The import mix barely moved' if import_mix_stable else 'The import mix shifted too'}: manufacturing was {f(imd[y0]['Manufacturing'])}% of imports "
         f"in {y0} and {f(imd[y1]['Manufacturing'])}% in {y1}. | s3-composition-shift-table, "
         f"s3-commodity-shift, s3-services-share, s3-fuel-export-share, s3-fuel-exports-comtrade, s3-structure-2025-comtrade |",
-        "| 3.7 Gravity | Answered by the gravity section (T2.4, `analysis/gravity/`, charts `gravity-*`). | gravity-* |",
+        "| 3.7 Gravity | Answered by the gravity section (`analysis/gravity/`, charts `gravity-*`). | gravity-* |",
         "",
         "## Data-quality notes (for the Methods page and the AI checks)",
         "",
-        f"- BACI vs WDI (G1.5), computed from `trade_sen_baci_vs_wdi.csv`: over {dq['bop_years'][0]} to {dq['bop_years'][1]} BACI's Senegal imports were "
+        f"- BACI vs WDI, computed from `trade_sen_baci_vs_wdi.csv`: over {dq['bop_years'][0]} to {dq['bop_years'][1]} BACI's Senegal imports were "
         f"{f(dq['imports_gap_bop_min'])}% to {f(dq['imports_gap_bop_max'])}% above the WDI balance-of-payments figure (median {f(dq['imports_gap_bop_median'])}%, "
         f"within 10% in {dq['imports_gap_bop_years_within_10']} of {dq['n_bop_years']} years). Exports ranged {f(dq['exports_gap_bop_min'])}% to "
         f"{f(dq['exports_gap_bop_max'])}% (median {f(dq['exports_gap_bop_median'])}%, within 10% in {dq['exports_gap_bop_years_within_10']} years). "

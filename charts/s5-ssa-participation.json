@@ -6,7 +6,7 @@
   "x_label": "Measure",
   "y_label": "Percent of gross exports",
   "units": "percent of gross exports",
-  "peer_switcher": true,
+  "peer_switcher": false,
   "data": {
     "series": [
       {
@@ -153,7 +153,7 @@
       "retrieved": "2026-11-07"
     }
   ],
-  "note": "Backward participation = foreign value added in a country's own exports, as a percent of its gross exports (imported inputs that are re-exported inside its products). Forward participation = the country's domestic value added that other countries use as inputs and export again, as a percent of its gross exports. GVC participation = backward plus forward participation. Countries are ordered by total participation. TiVA 2025 covers 80 economies, of which 8 are in Sub-Saharan Africa (World Bank region list), so regional ranks are 'of 8' (G1.2). Ghana and Mali are not in TiVA. The highest forward shares in the group are Nigeria (47.8%) and Democratic Republic of the Congo (42.1%): raw-material exporters score high on forward participation because their output is an input to other countries' exports.",
+  "note": "Backward participation = foreign value added in a country's own exports, as a percent of its gross exports (imported inputs that are re-exported inside its products). Forward participation = the country's domestic value added that other countries use as inputs and export again, as a percent of its gross exports. GVC participation = backward plus forward participation. Countries are ordered by total participation. TiVA 2025 covers 80 economies, of which 8 are in Sub-Saharan Africa (World Bank region list), so regional ranks are 'of 8'. Ghana and Mali are not in TiVA. The highest forward shares in the group are Nigeria (47.8%) and Democratic Republic of the Congo (42.1%): raw-material exporters score high on forward participation because their output is an input to other countries' exports.",
   "takeaway": "Among the 8 Sub-Saharan economies in TiVA, Senegal ranks 4 of 8 on total participation (45.5%) in 2022, 1 of 8 on backward and 7 of 8 on forward (1 = highest). The regional leader on participation is Democratic Republic of the Congo (61.3%), and the median of all 80 TiVA economies is 50.1%.",
   "rubric_rows": [
     "5.2",

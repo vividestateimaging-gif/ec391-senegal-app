@@ -499,8 +499,8 @@ def main() -> dict:
         "data": {"series": [
             {"name": "All fuels (HS 27), BACI", "iso3": c.FOCUS, "x": b27x, "y": b27y},
             {"name": "Crude oil (HS 2709), BACI", "iso3": c.FOCUS, "x": b09x, "y": b09y},
-            {"name": "All fuels (HS 27), Comtrade, Senegal's own report", "iso3": c.FOCUS, "x": c27x, "y": c27y, "style": "dashed"},
-            {"name": "Crude oil (HS 2709), Comtrade, Senegal's own report", "iso3": c.FOCUS, "x": c09x, "y": c09y, "style": "dashed"},
+            {"name": "All fuels (HS 27), Comtrade, Senegal's own report", "iso3": c.FOCUS, "x": c27x, "y": c27y, "dash": "dash"},
+            {"name": "Crude oil (HS 2709), Comtrade, Senegal's own report", "iso3": c.FOCUS, "x": c09x, "y": c09y, "dash": "dash"},
         ]},
         "sources": [src_baci, src_ct_fuel, src_ct_total],
         "note": ("BACI (solid) is CEPII's reconciliation of partner reports, FOB, HS 2002. The Comtrade lines (dashed) are Senegal's "

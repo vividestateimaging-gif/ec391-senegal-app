@@ -125,7 +125,8 @@
     "min_share": 1.0,
     "n_big": 19,
     "n_up": 10,
-    "n_down": 9,
+    "n_down": 8,
+    "n_mid": 1,
     "by_forwardness": [
       {
         "sector_num": 6,
@@ -257,7 +258,7 @@
         "pure_forward": 17.1,
         "two_sided": 4.9,
         "forwardness": 0.0,
-        "leans": "downstream"
+        "leans": "in the middle"
       },
       {
         "sector_num": 41,
@@ -379,7 +380,7 @@
         "pure_forward": 17.1,
         "two_sided": 4.9,
         "forwardness": 0.0,
-        "leans": "downstream"
+        "leans": "in the middle"
       },
       {
         "sector_num": 9,
@@ -681,7 +682,7 @@
         "pure_forward": 17.1,
         "two_sided": 4.9,
         "forwardness": 0.0,
-        "leans": "downstream"
+        "leans": "in the middle"
       },
       {
         "sector_num": 43,
@@ -864,7 +865,7 @@
       "pure_forward": 17.1,
       "two_sided": 4.9,
       "forwardness": 0.0,
-      "leans": "downstream"
+      "leans": "in the middle"
     },
     "country": {
       "gvc_share": 37.2,

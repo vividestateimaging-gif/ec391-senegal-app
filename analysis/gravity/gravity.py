@@ -471,7 +471,7 @@ DATA_NOTE = (
     f"{META['zero_share_pct']:.0f}% record zero exports). OLS uses the {n_pos} positive flows, PPML uses all {n_all}. "
     f"Partners without World Bank coordinates or WDI GDP are dropped ({META['dropped_export_share_pct']:.2f}% of Senegal's "
     f"exports). Distance is the great-circle distance between Dakar and the partner capital from World Bank coordinates, "
-    f"the fallback under decision G1.8 while the CEPII Gravity dataset waits for clearance. Known coordinate issues: "
+    f"a fallback used pending the professor's approval of the CEPII Gravity dataset. Known coordinate issues: "
     f"Mali's World Bank point sits 115 km from Bamako, and Cote d'Ivoire's point is labelled Yamoussoukro but sits at Abidjan. "
     f"BACI values are mirror-reconciled from both partners' customs reports. For Senegal's exports they run close to WDI "
     f"(median gap plus 6%), unlike imports, which are 31% to 56% above WDI and are not used here. 2003 is the first complete "
@@ -484,7 +484,8 @@ DUMMY_NOTE = (
     "stood in 2003 to 2024: Burkina Faso, Mali and Niger left only on 29 Jan 2025, Guinea is a member although DESTA omits "
     "it, and Mauritania withdrew in 2000. Every WAEMU partner uses the CFA franc and no other partner does, so WAEMU "
     "membership and common currency are one dummy. A French-language dummy is not coded because no approved file carries "
-    "official languages. It waits for CEPII Gravity (G1.8). Senegal's own GDP is absorbed by the year effects."
+    "official languages. It waits for the CEPII Gravity dataset, pending the professor's approval. Senegal's own GDP is "
+    "absorbed by the year effects."
 )
 SE_NOTE = ("Standard errors in parentheses are clustered by partner (each partner appears up to 22 times). France is a "
            "single partner, so its row uses heteroskedasticity-robust (HC1) standard errors instead. "
@@ -717,8 +718,8 @@ write_chart(
     note=f"Same specification for every exporter: log exports on log partner GDP and log distance from the exporter's capital, pooled "
          f"{Y0}-{Y1} with year effects, positive flows, standard errors clustered by partner. Partner universe is every BACI importer "
          f"with World Bank coordinates and WDI GDP. The 95% confidence intervals are in each bar's label. Coordinate caveats: "
-         f"Cote d'Ivoire's World Bank point is labelled Yamoussoukro but sits at Abidjan, and Mali's point sits 115 km from Bamako "
-         f"(G1.8 fallback). {BENCH_TEXT} " + " ".join(
+         f"Cote d'Ivoire's World Bank point is labelled Yamoussoukro but sits at Abidjan, and Mali's point sits 115 km from Bamako. "
+         f"These coordinates are a fallback pending the professor's approval of the CEPII Gravity dataset. {BENCH_TEXT} " + " ".join(
              f"{p['name']}: {p['dist']:.2f} (SE {p['dist_se']:.2f}), GDP elasticity {p['gdp']:.2f}, R squared {p['r2']:.2f}, N {p['n']}." for p in PEERS),
     takeaway=(f"Senegal's distance elasticity of {sen_pr['dist']:.2f} compares with "
               + ", ".join(f"{p['name']} {p['dist']:.2f}" for p in others)

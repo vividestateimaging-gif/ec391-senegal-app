@@ -486,3 +486,19 @@
   - New fix task F-20261124-1 (section-analyst, opus): the widened find_internal_ids flags 4 lines in analysis/s7/takeaways.md (G1.9 three times, T1.5). Added to T5.1 to T5.3 depends_on. F-20261118-5's done_when widened to the takeaways lines it now flags (gravity 10, s3 3, s4 1, s5 8).
   - Redeploy failed: `vercel deploy --prod --yes` printed nothing for 20 minutes and was stopped at the background limit. The live chart still says 9 of 12. Not retried (likely a prompt nobody can answer). Listed first in NEEDS-YOU. A `ps` check was denied.
   - Next round: F-20261118-5 and F-20261124-1.
+      - The reason given for decision D2 was partly wrong. BCEAO does give the debt and current account in money terms, but only through 2024. The decision still stands, and the notes now give the true reason.
+      - The internal-code checker now also catches "Wave N", "Gate N" and X1/X2, and it reads the takeaways files.
+    - **T6.0 (class links):** 5 links added, for institutions (Nov 10), tariffs (Nov 17), and WTO rules and non-tariff barriers (Nov 19). No November class was recorded and the agent couldn't open the PDF slides, so these dates are inferred from the professor's messages. Nov 19 might be Nov 24.
+    
+    **My checks:** all 142 charts pass, the app builds, and the content and cited-number checks are clean on sections 2 and 9 and home. Every changed file is one its agent was allowed to edit.
+    
+    **New fix task:** the wider checker flags 4 lines in the section 7 takeaways that still show internal codes. I added F-20261124-1 for those and made the three checkers wait for it. I also widened F-20261118-5 to cover the takeaways lines it now flags in sections 3, 4, 5 and gravity.
+    
+    **Needs you (top of `queue/NEEDS-YOU.md`):**
+    - **Redeploy:** `vercel deploy --prod` printed nothing for 20 minutes and was stopped. It probably stalled on a question nobody could answer, so I didn't retry it. Run it yourself from the repo folder, or the next round tries again.
+    - **Confirm the three new class dates.**
+    - **Blocked commands:** a few commands were blocked because nobody can approve prompts mid-round. My first queue edit was blocked and redone another way. The PDF readers were blocked, which is why the dates are inferred. A check on whether the deploy was still running was also blocked. Running `brew install poppler` once would let the next class-links refresh read the slides.
+    - **AI-check candidates:** there are 7 new ones, now 35 outside the review sheet. Rubric row G6 still waits on your "Our take".
+    
+    **Next round:** F-20261118-5 and F-20261124-1.
+- 22:27 round 2 started

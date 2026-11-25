@@ -38,12 +38,36 @@ def ranks(d: dict) -> str:
 
 
 PEND = c.PENDING_TAG if c.G19_STATUS == "pending" else ""
-G19_STATE = {"pending": "marked as pending clearance in the text and flagged in the chart files",
+# Gate 2, D11: these lines feed the Methods page, so the official texts are named in plain words, never by their
+# decision id. Same list as common.py's G1.9 note and the app's Methods page.
+OFFICIAL_TEXTS = ("ECOWAS, the African Union and AfCFTA Secretariat, USTR and the Federal Register, and Senegal's "
+                  "Journal officiel via FAOLEX")
+G19_STATE = {"pending": "pending the professor's approval of those texts as sources, so they are marked as pending "
+                        "clearance in the text and flagged in the chart files",
              "cleared": "shown as normal facts because the professor cleared them",
              "rejected": "left out, and only the approved fallbacks are shown"}[c.G19_STATUS]
+G19_HEAD = {"pending": "Pending clearance (official texts awaiting the professor's approval)",
+            "cleared": "Cleared (official texts the professor approved)",
+            "rejected": "Not cleared (official texts the professor did not approve)"}[c.G19_STATUS]
+G19_ANSWER = {"pending": "await the professor's approval as sources",
+              "cleared": "were approved by the professor as sources",
+              "rejected": "were not approved by the professor as sources"}[c.G19_STATUS]
 G19_LIST = {"pending": "Items now in the charts, marked as pending:",
             "cleared": "Items shown as cleared facts:",
             "rejected": "Items dropped from the charts:"}[c.G19_STATUS]
+
+# The manifest's task column holds build-task labels that readers can't decode (Gate 2, D11), so the data-quality
+# note says what each one was (reviews/wave1/T1.5.md, and the raw rows' notes in data/MANIFEST.csv). A label not
+# listed here stops the build instead of printing it.
+MANIFEST_TASKS = {"T1.5": "from the cleaning step of our first policy data pull",
+                  "A3-cayden-browser": "built from the UNCTAD IIA Navigator tables copied by hand in a browser"}
+
+
+def manifest_task(task) -> str:
+    if task not in MANIFEST_TASKS:
+        raise ValueError(f"no plain-words name for manifest task {task!r}. Add one to MANIFEST_TASKS in write_text.py")
+    return MANIFEST_TASKS[task]
+
 
 # ---------------------------------------------------------------- 7.1
 ra, rtw, rpk = T["ranks"]["applied_all"], T["ranks"]["applied_tw"], T["ranks"]["peaks"]
@@ -171,9 +195,10 @@ dq = [
     f"comparable across countries. WITS has no NTM data for {c.names_list([NAMES[i] for i in N['missing']])}.",
     f"- BITs: the WTO's {I['wto_2017']['asof']} count ({I['wto_2017']['signed']} signed, {I['wto_2017']['in_force']} "
     f"in force) is lower than UNCTAD's current list for the same date. UNCTAD has updated its records since.",
-    f"- data/MANIFEST.csv has {I['manifest']['stale_rows']} stale row for data/clean/policy_bits.csv (task "
-    f"{I['manifest']['stale_task']}, header only, 0 rows) besides the real one (task {I['manifest']['real_task']}, "
-    f"retrieved {I['manifest']['real_retrieved']}). Our charts cite the real one. investment.py checks it exists.",
+    f"- data/MANIFEST.csv has {I['manifest']['stale_rows']} stale row for data/clean/policy_bits.csv "
+    f"({manifest_task(I['manifest']['stale_task'])}, header only, 0 rows) besides the real one "
+    f"({manifest_task(I['manifest']['real_task'])}, retrieved {I['manifest']['real_retrieved']}). Our charts cite "
+    f"the real one. investment.py checks it exists.",
     f"- FDI by source is by immediate investor and {pct(fd['unspecified_share'], 0)} of Senegal's {fd['year']} stock "
     f"has no source economy, so the BIT coverage share is a lower bound on what we can see.",
     f"- Source discrepancies found when the data were first pulled: AfCFTA entry into force is "
@@ -185,7 +210,7 @@ dq = [
     f"year on the charts.",
 ]
 
-# ---------------------------------------------------------------- pending clearance (G1.9)
+# ---------------------------------------------------------------- pending clearance (official texts)
 items = []
 for p in sorted(glob.glob(str(c.FACTS_DIR / "pending_*.json"))):
     items += json.loads(pathlib.Path(p).read_text(encoding="utf-8"))["items"]
@@ -205,11 +230,10 @@ for (ch, g), it in groups.items():
     if g in GROUPED and GROUPED[g]:
         text = f"{text}, {it['n']} cells"
     pend_lines.append(f"- {ch}: {text} (source: {it['source']}, {it['url']})")
-pend_head = (f"G19_STATUS in analysis/s7/common.py is '{c.G19_STATUS}'. Official texts (ECOWAS, African Union and "
-             "AfCFTA Secretariat, USTR and the Federal Register, Senegal's Journal officiel via FAOLEX) await the "
-             "professor's clearance (DECISIONS.md G1.9). Set G19_STATUS to 'cleared' or 'rejected' and run "
-             "`.venv/bin/python analysis/s7/run_all.py`: 'cleared' removes the flags, 'rejected' drops these items "
-             f"and keeps only the approved fallbacks (WTO, BCEAO, UNCTAD). {G19_LIST}")
+pend_head = (f"Official texts ({OFFICIAL_TEXTS}) {G19_ANSWER} for dates and legal status only. The switch is "
+             f"`G19_STATUS` in `analysis/s7/common.py`, now '{c.G19_STATUS}'. Set it to 'cleared' or 'rejected' and "
+             "run `.venv/bin/python analysis/s7/run_all.py`: 'cleared' removes the flags, 'rejected' drops these "
+             f"items and keeps only the approved fallbacks (WTO, BCEAO, UNCTAD). {G19_LIST}")
 
 # ---------------------------------------------------------------- class links
 links = json.loads((c.CONFIG / "class_links.json").read_text(encoding="utf-8"))
@@ -224,8 +248,8 @@ lines = [
     "`research/policy-brief.md` (approved WTO, UNCTAD and BCEAO sources, with paragraph citations). Sources: WTO, ITC and "
     "UNCTAD tariff profiles, DESTA, the WTO RTA and preference databases, UNCTAD TRAINS via WITS, the UNCTAD IIA "
     f"Navigator, the BCEAO, the {BS['W2']['year']} WTO Trade Policy Review and UNCTAD World Investment Reports. Ranks use 1 = best as "
-    f"stated and always say 'of N'. Facts from official texts (G1.9) are {G19_STATE}. Rebuild everything with "
-    "`.venv/bin/python analysis/s7/run_all.py`.",
+    f"stated and always say 'of N'. Facts from official texts ({OFFICIAL_TEXTS}) are {G19_STATE}. "
+    "Rebuild everything with `.venv/bin/python analysis/s7/run_all.py`.",
     "",
     "| Row | Answer | Charts |",
     "|---|---|---|",
@@ -236,12 +260,14 @@ for label, ans, ch in rows:
     lines.append(f"| {label} | {ans} | {ch} |")
 lines += ["", "## Ranks in this section (1 = best as stated, always of N)", ""] + rank_lines
 lines += ["", "## Data-quality notes (for the Methods page and the AI checks)", ""] + dq
-lines += ["", "## Pending clearance (G1.9)", "", pend_head, ""] + (pend_lines or ["- none"])
+lines += ["", f"## {G19_HEAD}", "", pend_head, ""] + (pend_lines or ["- none"])
 lines += ["", "## Class links (for the From class boxes, from config/class_links.json)", ""] + cl
 text = "\n".join(lines) + "\n"
 for ln in lines:
     if ln.startswith("- s7-") or ln.startswith("- ") and "(source:" in ln:
         continue  # pending list quotes source names and URLs as they are
     c.check_text(ln, "takeaways.md")
+for i, ln in enumerate(text.splitlines(), 1):  # every line as written, the pending list and class links too (D11)
+    c.check_internal_ids_line(ln, f"takeaways.md line {i}")
 OUT.write_text(text, encoding="utf-8")
 print("wrote", OUT.relative_to(c.ROOT), len(text), "characters,", len(pend_lines), "pending items")

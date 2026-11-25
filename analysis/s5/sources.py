@@ -99,7 +99,7 @@ def main() -> None:
         "x_label": "Year",
         "y_label": "Forwardness index, -1 (downstream) to 1 (upstream)",
         "units": "index from -1 to 1",
-        "peer_switcher": True,
+        "peer_switcher": False,  # Cote d'Ivoire is the only default peer on the OECD tables, so there is no choice to offer
         "data": {"series": [
             fw_series(wbt, FOCUS, f"OECD tables ({ty0}-{wy1})"),
             fw_series(wbe, FOCUS, f"Eora tables ({ey0}-{wey1})"),
@@ -111,14 +111,14 @@ def main() -> None:
         "sources": [src_wb_gvc(), src_wb_guide()],
         "note": (
             f"{DEF_FORWARDNESS} The World Bank applies the same formula to two sets of input-output tables: the OECD inter-country tables behind TiVA, and the Eora26 tables. "
-            f"For Senegal the sign flips with the table, so the upstream-or-downstream verdict depends on the data source, not the formula. Per G1.2 the OECD-based result is our main reading. "
+            f"For Senegal the sign flips with the table, so the upstream-or-downstream verdict depends on the data source, not the formula. The OECD-based result is our main reading, because OECD TiVA is the main value chain source on this site. "
             f"Rank among the {fw_rank['global_n']} economies on the OECD tables in {wy1}: Senegal {fw_rank['global']} of {fw_rank['global_n']} worldwide and {fw_rank['regional']} of {fw_rank['regional_n']} in Sub-Saharan Africa (1 = most upstream). "
             f"{EORA_WARNING}"
         ),
         "takeaway": (
             f"On the OECD tables Senegal's forwardness is negative in {sen_t_neg} of {len(sen_t)} years ({r2(fw_t1)} in {wy1}), so it leans downstream, processing imported inputs. "
             f"On the Eora tables it is positive in {sen_e_pos} of {len(sen_e)} years ({r2(fw_e1)} in {wey1}), which would say upstream. In the overlap year {overlap} the two readings are {r2(fw_t_ov)} and {r2(fw_e_ov)}. "
-            f"We follow the OECD reading (G1.2): downstream-leaning, ranked {rank_text(fw_rank)} on forwardness in {wy1} (1 = most upstream). {names['CIV']} is at {r2(civ_t1)} on the OECD tables."
+            f"We follow the OECD reading, our main source: downstream-leaning, ranked {rank_text(fw_rank)} on forwardness in {wy1} (1 = most upstream). {names['CIV']} is at {r2(civ_t1)} on the OECD tables."
         ),
         "rubric_rows": ["5.3", "G2"],
         "script": SCRIPT,
@@ -173,13 +173,13 @@ def main() -> None:
             f"{overlap} is the last year covered by all four readings (Eora's table estimates stop there). Backward/forward (TiVA, Eora) and pure backward/pure forward (World Bank) are different formulas, "
             f"so compare rows within one method. {FAMILY_WARNING} {DEF_FORWARDNESS} 'Source exports as % of WDI' = the source's gross exports over WDI exports of goods and services: "
             f"a low value means the source misses much of the country's trade. The World Bank's OECD-table export total for Senegal is {r1(wb_vs_tiva_l)}% of TiVA's own in {wy1} ({r1(wb_vs_tiva_ov)}% in {overlap}), a second small gap to keep in mind. "
-            f"Per G1.2 the OECD-based readings are the main ones and Senegal is never called upstream from Eora alone."
+            "The OECD-based readings are the main ones on this site, and Senegal is never called upstream from Eora alone."
         ),
         "takeaway": (
             f"Total participation differs by {r1(abs(part_gap))} points across sources ({r1(t_ov['participation'])}% in TiVA, {r1(e_ov['participation'])}% in Eora, {overlap}), but the split flips: "
             f"the OECD-based readings put backward above forward ({r1(t_ov['backward_share'])}% vs {r1(t_ov['forward_share'])}%, forwardness {r2(wt_ov['forwardness'])}), so Senegal leans downstream, "
             f"while the Eora-based readings put forward above backward ({r1(e_ov['backward_share'])}% vs {r1(e_ov['forward_share'])}%, forwardness {r2(we_ov['forwardness'])}), which would say upstream. "
-            f"Eora covers only {r1(cover(EORA, FOCUS, overlap))}% of Senegal's WDI exports against {r1(cover(TIVA, FOCUS, overlap))}% for TiVA, so we trust the OECD reading (G1.2)."
+            f"Eora covers only {r1(cover(EORA, FOCUS, overlap))}% of Senegal's WDI exports against {r1(cover(TIVA, FOCUS, overlap))}% for TiVA, so we trust the OECD reading."
         ),
         "rubric_rows": ["5.3", "G6"],
         "script": SCRIPT,
@@ -277,7 +277,7 @@ def main() -> None:
         "sources": [src_eora_main(), src_eora_page()],
         "note": (
             f"{EORA_WARNING} {'Eora shows every one of the four with forward above backward, including Senegal' if all_fwd_above else 'Eora shows Senegal with forward above backward'}, "
-            f"while OECD TiVA shows Senegal with backward above forward (s5-sources-disagree). Per G1.2 we do not call Senegal upstream from Eora alone. Ranks on backward in {ey1} among {e_n} Eora economies (1 = highest): "
+            f"while OECD TiVA shows Senegal with backward above forward (s5-sources-disagree). We never call Senegal upstream from Eora alone. Ranks on backward in {ey1} among {e_n} Eora economies (1 = highest): "
             f"Senegal {e_ranks_b[FOCUS]['global']}, Ghana {e_ranks_b['GHA']['global']}, Mali {e_ranks_b['MLI']['global']}. On forward: Senegal {e_ranks_f[FOCUS]['global']}, "
             f"Ghana {e_ranks_f['GHA']['global']}, Mali {e_ranks_f['MLI']['global']}."
         ),
@@ -332,7 +332,7 @@ def main() -> None:
         ),
         "takeaway": (
             f"TiVA's export base for Senegal is {st['last']}% of WDI exports in {st['last_year']} (average {st['mean']}%), while Eora's is only {se['last']}% in {se['last_year']} (average {se['mean']}%). "
-            f"For Ghana Eora covers {sg['mean']}% on average and for Mali {sm['mean']}%, so the Ghana and Mali GVC shares rest on a small slice of their real exports. This is why TiVA is our main source (G1.2)."
+            f"For Ghana Eora covers {sg['mean']}% on average and for Mali {sm['mean']}%, so the Ghana and Mali GVC shares rest on a small slice of their real exports. This is why TiVA is our main source."
         ),
         "rubric_rows": ["5.2", "G6"],
         "script": SCRIPT,
@@ -357,8 +357,8 @@ def main() -> None:
                  "rows": gap_rows},
         "sources": [src_eora_main(), src_wdi_exports(), src_baci()],
         "note": (
-            "T1.3 asked whether gold explains Eora's low export totals for Ghana and Mali. BACI records exports by product, so HS 71 (gold, precious stones and metals) can be compared with Eora's total. "
-            f"BACI is used here for product mix only (G1.5), and its totals are partner-reported, so they also differ from WDI. {EORA_WARNING}"
+            "Our review of the value chain data asked whether gold explains Eora's low export totals for Ghana and Mali. BACI records exports by product, so HS 71 (gold, precious stones and metals) can be compared with Eora's total. "
+            f"BACI is used here for product mix only (trade totals on this site come from WDI), and its totals are partner-reported, so they also differ from WDI. {EORA_WARNING}"
         ),
         "takeaway": (
             f"{gap_lead}: in {overlap} Mali's Eora export total (USD {r0_(mli_r['eora_exports']):,.0f} million) is "

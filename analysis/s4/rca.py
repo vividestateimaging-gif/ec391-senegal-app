@@ -59,6 +59,7 @@ LATEST_COMPLETE = 2023  # 2024 is the least complete BACI year (T1.2 section 9)
 LATEST = 2024
 DECADE_AGO = LATEST - 10
 DECADE_AGO_COMPLETE = LATEST_COMPLETE - 10
+PHOSPHORIC_ACID_HS4 = "2809"  # HS 2002 heading for phosphoric acid (named in common.HS4_NAMES)
 
 
 # ----------------------------------------------------------------------------
@@ -265,11 +266,13 @@ def main() -> None:
             "y_label": "HS 2002 chapter (RCA capped at 5 for colour)",
             "units": "RCA index (1 = same export share as the world)",
             "year_slider": True,
-            "data": {"x": [names[c] for c in default], "y": row_labels, "z": frames[str(LATEST)], "frames": frames, "zmid": 1},
+            # The main view is the latest complete year, the year the rows, note and takeaway describe (the app's slider opens on it too).
+            "data": {"x": [names[c] for c in default], "y": row_labels, "z": frames[str(LATEST_COMPLETE)], "frames": frames, "zmid": 1},
             "sources": srcs_rca,
             "note": (
                 f"{RCA_FORMULA} Chapters shown: every chapter where {', '.join(names[c] for c in default)} has RCA of 1 or more "
                 f"and at least 1% of its exports in {LATEST_COMPLETE}, plus Senegal's ten largest export chapters in {LATEST_COMPLETE} and {LATEST}. "
+                f"The chart opens on {LATEST_COMPLETE}, the latest complete BACI year. "
                 f"Rows are sorted by Senegal's {LATEST_COMPLETE} RCA. Cells showing {HEATMAP_CAP:.0f} mean {HEATMAP_CAP:.0f} or more, exact values are in the top-5 table. "
                 f"Exports are CEPII BACI mirror-reconciled values. {NOTE_2024}"
             ),
@@ -546,6 +549,17 @@ def main() -> None:
         )
         res_d.append({"hs2": k, "label": short_label(k, pg), "lead_hs4": code, "lead_name": HS4_NAMES.get(code, ""), "lead_share_of_chapter_pct": r1(100 * float(lead["export_value_kusd"]) / ch_total), "chapter_share_pct": r1(100 * ch_total / sen_total_h4)})
     results["chapter_detail"] = res_d
+    # How much of the whole chemicals group is phosphoric acid (takeaway 4.1). HS 28 is almost all phosphoric acid,
+    # but the group also holds fertilisers, cosmetics and other chapters, so the group share is smaller.
+    chem_hs2 = {k for k, g in grp.items() if g == "Chemicals"}
+    chem_kusd = float(h4[h4["hs2"].isin(chem_hs2)]["export_value_kusd"].sum())
+    acid_kusd = float(h4[h4["hs4"] == PHOSPHORIC_ACID_HS4]["export_value_kusd"].sum())
+    results["chemicals_split"] = {
+        "year": LATEST_COMPLETE,
+        "chemicals_share_of_exports_pct": r1(100 * chem_kusd / sen_total_h4),
+        "phosphoric_acid_share_of_exports_pct": r1(100 * acid_kusd / sen_total_h4),
+        "phosphoric_acid_share_of_chemicals_pct": r1(100 * acid_kusd / chem_kusd),
+    }
     write_chart(
         {
             "id": "s4-chapter-detail",
@@ -639,7 +653,7 @@ def main() -> None:
             "note": (
                 f"Before {LATEST} Senegal's fuel exports were refined products from the Dakar refinery (HS 2710), made from imported crude, plus small amounts of crude. "
                 f"In {LATEST} crude oil (HS 2709) reached {crude[LATEST]['crude_2709_musd']:.0f} million US$ from {crude[LATEST_COMPLETE]['crude_2709_musd']:.0f} million in {LATEST_COMPLETE}. "
-                f"WDI resource rents stop in 2021, so this share is the trade-based resource indicator for later years (T1.1). {NOTE_2024}"
+                f"WDI resource rents stop in 2021, so this share is the trade-based resource indicator for later years. {NOTE_2024}"
             ),
             "takeaway": (
                 f"Fuels went from {fuel_sen.loc[LATEST_COMPLETE, 'share'] * 100:.0f}% of Senegal's exports in {LATEST_COMPLETE} to {fuel_sen.loc[LATEST, 'share'] * 100:.0f}% in {LATEST}, "
