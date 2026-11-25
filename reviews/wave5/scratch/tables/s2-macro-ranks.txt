@@ -1,0 +1,8 @@
+COLS: ["Measure", "Year", "Senegal", "Sub-Saharan Africa (World Bank aggregate)", "Global rank (of N)", "Sub-Saharan Africa rank (of N)", "Rank 1 means"]
+["GDP, billions of current US$", "2024", "32.2", "1,989.9", "109 of 200", "14 of 46", "largest"]
+["GDP, PPP, billions of current international $", "2024", "94.3", "7,127.9", "102 of 195", "14 of 46", "largest"]
+["GDP per capita, current US$", "2024", "1,739", "1,543", "168 of 200", "20 of 46", "richest"]
+["GDP per capita, PPP, current international $", "2024", "5,097", "5,526", "160 of 195", "20 of 46", "richest"]
+["Real GDP growth, average % a year", "2005-2025", "4.4", "3.5", "45 of 183", "17 of 46", "fastest"]
+["Real GDP per capita growth, average % a year", "2005-2025", "1.7", "0.8", "89 of 183", "21 of 46", "fastest"]
+["Real GDP growth, %", "2025", "6.7", "4.1", "20 of 186", "7 of 46", "fastest"]

@@ -1,0 +1,297 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ Cote dIvoire Non-Tariff Measure (NTM) Summary | WITS | Data 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ WITS 
+ 
+ 
+ 
+ 
+ Toggle navigation 
+ 
+ 
+ 
+ Toggle navigation 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Login 
+ Register 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Trade Stats By Country By Indicator By Product (HS 6-digit) Visualization Data Download Metadata Data Availability Help Tariffs GPTAD UNCTAD TRAINS Non-Tariff Measures Summary By Country Visualization Data Download Metadata Data Availability About NTM GVC About GVC Visualization GVC Indicator Metadata GVC Data Download API API overview API documentation Analytical database Tools Compare Countries Simulation Tool TRIST Bulk Download Home About WITS Reference Methodology Glossary Reference Data Concordances Links Training Training overview Video Tutorials eLearning Support Links Did you know FAQ WITS manual Help eLearning Wits AI 
+ 
+ 
+ 
+ 
+ 
+ 
+ Summary | Prevalence | Measures 
+  Cote dIvoire Non-Tariff Measure (NTM) Summary 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Share 
+ 
+ 
+ Facebook 
+ Twitter 
+ Linkedin 
+ Google 
+ Plus 
+ 
+ Reddit 
+ Stumble 
+ Upon 
+ 
+ Delicious 
+ Email 
+ whatsapp 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Change selection (country) 
+ 
+ 
+ 
+ 
+ Imports 
+ Looking for specific products? 
+ 
+ 
+ 
+ Coverage ratio 
+ 
+ 
+ 
+ 
+ 
+ Cote dIvoire 
+ All 75 countries 
+ 
+ 
+ 
+ 
+ Frequency ratio 
+ 
+ 
+ 
+ 
+ 
+ Cote dIvoire 
+ All 75 countries 
+ 
+ 
+ 
+ 
+ 
+ Exports 
+ Looking for specific products? 
+ 
+ 
+ 
+ Coverage ratio 
+ 
+ 
+ 
+ 
+ 
+ Cote dIvoire 
+ All 75 countries 
+ 
+ 
+ 
+ 
+ Frequency ratio 
+ 
+ 
+ 
+ 
+ 
+ Cote dIvoire 
+ All 75 countries 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Importations of Cote dIvoire have a coverage ratio of 21.87% and a frequency ratio of 18.71% for non-tariff measures. Exports of Cote dIvoire have a coverage ratio of 38.39% and a frequency ratio of 3.38% for non-tariff measures. 
+ 
+ 
+ 
+ 
+ 
+ Cote dIvoire Top ten most imposed non-tariff measures 
+ 
+ NTM Frequency and Coverage ratio, total imports, NTM Affected Product count NTM affected Trade (sorted by coverage ratio) 
+ 
+ Legend 
+ 
+ Max 
+ Min 
+ 
+ 
+ Print view | Download Data 
+ 
+ 
+ 
+ 
+ Measure NTM Coverage Ratio NTM Frequency Ratio NTM affected product - Count NTM affected Trade Export technical measures, n.e.s. (P690) 29.98% 0.21% 6 5,315,984.74 Export taxes and charges (P500) 29.31% 0.31% 9 5,197,189.70 Pre-shipment inspection (C100) 16.45% 12.59% 547 2,375,914 Special Authorization requirement for SPS reasons (A140) 8.14% 1.63% 71 1,176,223.31 Export Registration requirements (P140) 5.75% 0.21% 6 1,019,194.75 Certification required by the exporting country (P620) 2.40% 2.59% 75 424,747.82 Packaging requirements (A330) 1.59% 1.77% 77 230,403.06 Registration requirement for importers for TBT reasons (B150) 0.80% 3.22% 140 116,203.08 Labelling requirements (B310) 0.55% 0.60% 26 80,102.65 Prohibition for political reasons (embargo) (E322) 0.47% 0.05% 2 67,477.90 
+ 
+ 
+ 
+ Cote dIvoire Non-Tariff Measure by Sector 
+ 
+ NTM Frequency and Coverage ratio, total imports, NTM Affected Product count NTM affected Trade (sorted by coverage ratio) 
+ 
+ Legend 
+ 
+ Max 
+ Min 
+ 
+ 
+ Print view | Download Data 
+ 
+ 
+ 
+ Sector NTM Coverage ratio NTM Frequency ratio NTM affected product - count NTM affected trade NTM affected duty free imports Vegetable 99.51% 86.04% 228 1,237,551.42 Animal 99.22% 88.14% 156 947,202.47 Food Products 57.83% 80.45% 144 376,343.64 Chemicals 24.88% 35.45% 223 360,590.13 0.37 All Import Products 21.87% 18.71% 813 3,158,945.74 0.06 Stone and Glass 18.18% 5.17% 9 28,768.04 Plastic or Rubber 9.27% 9.80% 20 75,541.10 0.44 Minerals 8.54% 4.76% 3 27,548.86 Textiles and Clothing 5.81% 1.46% 9 22,503.40 Transportation 4.75% 1.77% 2 67,477.90 Miscellaneous 2.24% 3.20% 11 8,179.46 Mach and Elec 0.31% 0.92% 7 7,156.81 Fuels 0.00% 3.23% 1 82.52 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ About 
+ . 
+ Contact 
+ . 
+ Usage Conditions 
+ . 
+ Legal 
+ . 
+ Data Providers 
+ 
+ 
+ Partners 
+ ITC 
+ . 
+ UNCTAD 
+ . 
+ UNSTATS 
+ . 
+ World Trade Organization 
+ . 
+ World Bank 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

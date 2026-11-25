@@ -1,0 +1,6 @@
+COLS: ["Rank", "HS chapter", "RCA 2024", "RCA 2023", "RCA 2014", "Share of exports 2024 (%)", "World rank 2024", "Sub-Saharan Africa rank 2024"]
+[1, "HS 67 Feathers, artificial flowers, hair articles", 31.35, 31.53, 40.4, 1.2, "2 of 212", "1 of 48"]
+[2, "HS 25 Salt, stone, cement, phosphates", 21.53, 17.02, 29.29, 6.2, "9 of 212", "3 of 48"]
+[3, "HS 03 Fish and seafood", 10.98, 14.92, 24.37, 6.2, "26 of 212", "5 of 48"]
+[4, "HS 28 Inorganic chemicals (phosphoric acid)", 8.46, 9.81, 8.55, 6.7, "8 of 212", "3 of 48"]
+[5, "HS 12 Oil seeds (groundnuts)", 8.07, 4.48, 1.17, 4.8, "15 of 212", "9 of 48"]

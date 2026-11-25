@@ -1,0 +1,7 @@
+COLS: ["Source (method)", "Input-output table", "Year", "Backward or pure backward, % of exports", "Forward or pure forward, % of exports", "Total participation or GVC-related trade, % of exports", "Forwardness (-1 to 1)", "Verdict", "Source exports as % of WDI exports"]
+["OECD TiVA 2025 (FVA and DVX shares)", "OECD ICIO", 2015, 20.0, 16.5, 36.5, "-", "backward above forward: leans downstream", 80.2]
+["UNCTAD-Eora (FVA and DVX shares)", "Eora26", 2015, 11.8, 32.0, 43.8, "-", "forward above backward: leans upstream", 50.4]
+["World Bank GVC (Borin-Mancini)", "OECD ICIO", 2015, 15.4, 11.9, 29.8, -0.12, "forwardness below 0: leans downstream", 76.0]
+["World Bank GVC (Borin-Mancini)", "Eora26", 2015, 7.6, 22.8, 32.8, 0.46, "forwardness above 0: leans upstream", 65.1]
+["OECD TiVA 2025 (FVA and DVX shares)", "OECD ICIO", 2022, 27.0, 18.5, 45.5, "-", "backward above forward: leans downstream", 88.9]
+["World Bank GVC (Borin-Mancini)", "OECD ICIO", 2022, 19.6, 13.9, 37.2, -0.15, "forwardness below 0: leans downstream", 84.1]

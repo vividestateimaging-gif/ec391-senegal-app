@@ -1,0 +1,172 @@
+{
+ "id": "s9-waemu-inflation",
+ "title": "Inflation across the CFA franc zone: WAEMU countries, 2023-2025 averages and September 2026",
+ "subtitle": "BCEAO monthly statistical bulletin, consumer prices, percent",
+ "type": "bar",
+ "x_label": "Period",
+ "y_label": "Consumer price inflation, percent",
+ "units": "percent",
+ "data": {
+  "series": [
+   {
+    "name": "Benin",
+    "iso3": "BEN",
+    "x": [
+     "2023 average",
+     "2024 average",
+     "2025 average",
+     "September 2026 (year on year)"
+    ],
+    "y": [
+     2.7,
+     1.2,
+     1.1,
+     1.9
+    ]
+   },
+   {
+    "name": "Burkina Faso",
+    "iso3": "BFA",
+    "x": [
+     "2023 average",
+     "2024 average",
+     "2025 average",
+     "September 2026 (year on year)"
+    ],
+    "y": [
+     0.7,
+     4.2,
+     -0.5,
+     3.6
+    ]
+   },
+   {
+    "name": "Côte d'Ivoire",
+    "iso3": "CIV",
+    "x": [
+     "2023 average",
+     "2024 average",
+     "2025 average",
+     "September 2026 (year on year)"
+    ],
+    "y": [
+     4.4,
+     3.5,
+     0.1,
+     1.6
+    ]
+   },
+   {
+    "name": "Guinea-Bissau",
+    "iso3": "GNB",
+    "x": [
+     "2023 average",
+     "2024 average",
+     "2025 average",
+     "September 2026 (year on year)"
+    ],
+    "y": [
+     7.2,
+     3.7,
+     0.9,
+     -0.7
+    ]
+   },
+   {
+    "name": "Mali",
+    "iso3": "MLI",
+    "x": [
+     "2023 average",
+     "2024 average",
+     "2025 average",
+     "September 2026 (year on year)"
+    ],
+    "y": [
+     2.1,
+     3.2,
+     2.3,
+     3.4
+    ]
+   },
+   {
+    "name": "Niger",
+    "iso3": "NER",
+    "x": [
+     "2023 average",
+     "2024 average",
+     "2025 average",
+     "September 2026 (year on year)"
+    ],
+    "y": [
+     3.7,
+     9.1,
+     -4.7,
+     1.3
+    ]
+   },
+   {
+    "name": "Senegal",
+    "iso3": "SEN",
+    "x": [
+     "2023 average",
+     "2024 average",
+     "2025 average",
+     "September 2026 (year on year)"
+    ],
+    "y": [
+     5.9,
+     0.8,
+     1.4,
+     1.0
+    ]
+   },
+   {
+    "name": "Togo",
+    "iso3": "TGO",
+    "x": [
+     "2023 average",
+     "2024 average",
+     "2025 average",
+     "September 2026 (year on year)"
+    ],
+    "y": [
+     5.3,
+     2.9,
+     0.4,
+     2.4
+    ]
+   },
+   {
+    "name": "WAEMU (8 countries)",
+    "iso3": "WAEMU",
+    "x": [
+     "2023 average",
+     "2024 average",
+     "2025 average",
+     "September 2026 (year on year)"
+    ],
+    "y": [
+     3.7,
+     3.5,
+     0.0,
+     1.9
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "BCEAO, Bulletin mensuel des statistiques, September 2026, Tableau 2.3.2.1 (inflation by WAEMU member)",
+   "url": "https://www.bceao.int/sites/default/files/2026-11/Bulletin%20mensuel%20des%20statistiques%20-%20Septembre%202026.pdf",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Consumer price inflation in the eight WAEMU countries, which all use the CFA franc, from BCEAO's monthly statistical bulletin of September 2026: annual averages for 2023, 2024 and 2025 and the year-on-year rate for September 2026. Within a monetary union the nominal rate between members is fixed, so a country whose prices rise faster than its neighbours' loses competitiveness against them, and a spending effect from oil money would show up here first. In 2025 Senegal's inflation (1.4%) was above the WAEMU average of 0.0% and ranked 7 of 8 WAEMU countries (1 = lowest). In September 2026 (1.0%) it was below the average of 1.9% and ranked 2 of 8. Several WAEMU countries had falling prices in 2025, which pulls the zone average down. The bulletin's table gives only these periods, so this is a spot check, not a monthly series.",
+ "takeaway": "Inside the CFA franc zone the picture is mixed. Senegal's 2025 inflation of 1.4% was above the WAEMU average of 0.0% and ranked 7 of 8 (1 = lowest), while in September 2026 it was 1.0% against 1.9% and ranked 2 of 8. One year above the zone average at a very low level is a point to watch, not yet a trend.",
+ "rubric_rows": [
+  "X2",
+  "9.2"
+ ],
+ "script": "analysis/s9/peg.py",
+ "section": "9"
+}

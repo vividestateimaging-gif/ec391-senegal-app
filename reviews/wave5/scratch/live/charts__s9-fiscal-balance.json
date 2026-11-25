@@ -1,0 +1,174 @@
+{
+ "id": "s9-fiscal-balance",
+ "title": "No windfall in the budget yet: revenue and the overall balance, Senegal, 2010-2025, World Bank line to 2028",
+ "subtitle": "Percent of GDP, IMF Africa REO and WEO, World Bank MPO April 2026 (dotted)",
+ "type": "line",
+ "x_label": "Year",
+ "y_label": "Percent of GDP",
+ "units": "percent of GDP",
+ "events": [
+  {
+   "id": "first_oil",
+   "x": 2024,
+   "date": "2024-06-11",
+   "label": "First oil (June 2024)",
+   "description": "Sangomar first oil on 11 June 2024 (BCEAO).",
+   "priority": "core",
+   "sources": [
+    "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024"
+   ]
+  }
+ ],
+ "preliminary_x": [
+  2025,
+  2026,
+  2027,
+  2028
+ ],
+ "data": {
+  "series": [
+   {
+    "name": "Revenue excluding grants (IMF Africa REO)",
+    "iso3": "SEN",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     15.732,
+     16.5403,
+     16.5024,
+     15.7471,
+     16.6104,
+     17.0756,
+     18.5254,
+     17.3253,
+     16.8924,
+     18.7017,
+     17.6728,
+     19.0984,
+     19.1203,
+     19.7168,
+     19.8763,
+     20.3146
+    ]
+   },
+   {
+    "name": "Overall fiscal balance (IMF WEO)",
+    "iso3": "SEN",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     -3.9,
+     -4.9,
+     -4.2,
+     -4.3,
+     -3.9,
+     -3.7,
+     -3.3,
+     -3.0,
+     -3.7,
+     -13.9,
+     -9.6,
+     -13.7,
+     -16.1,
+     -14.8,
+     -13.7,
+     -6.4
+    ]
+   },
+   {
+    "name": "Overall fiscal balance (World Bank MPO April 2026, with forecast)",
+    "iso3": "SEN",
+    "x": [
+     2023,
+     2024,
+     2025,
+     2026,
+     2027,
+     2028
+    ],
+    "y": [
+     -14.8,
+     -13.4,
+     -8.1,
+     -6.7,
+     -4.9,
+     -4.0
+    ],
+    "dash": "dot",
+    "forecast": true
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), GGRXG_GDP: government revenue excluding grants, % of GDP",
+   "url": "https://www.imf.org/external/datamapper/api/v1/GGRXG_GDP/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF DataMapper, World Economic Outlook (October 2026), GGXCNL_NGDP: general government net lending or borrowing, % of GDP",
+   "url": "https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028)",
+   "url": "https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 3: projected hydrocarbon revenue",
+   "url": "https://www.imf.org/-/media/files/publications/cr/2019/cr1928-senegal-si.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF Country Report 23/250 (July 2023), Annex IV: the 2022 hydrocarbon revenue law",
+   "url": "https://www.imf.org/-/media/files/publications/cr/2023/english/1senea2023002.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF Press Release 26/216 (22 June 2026): overall fiscal deficit 2024 and 2025",
+   "url": "https://www.imf.org/en/news/articles/2026/06/22/pr26216-senegal-imf-staff-concludes-visit",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Government revenue excluding grants (IMF Africa Regional Economic Outlook) and the general government overall balance (IMF World Economic Outlook), percent of GDP, Senegal. The dotted line is the World Bank's April 2026 fiscal balance (2023 actual, 2024 actual, 2025 estimate, 2026 forecast, 2027 forecast, 2028 forecast). Revenue was 19.7% of GDP in 2023, 19.9% in 2024 and 20.3% in 2025, so no oil windfall is visible yet. The IMF's 2019 plan projected hydrocarbon revenue of 0.5 to 1.6% of GDP a year in the first production years (Country Report 19/28, Table 3), and the 2022 hydrocarbon revenue law sends at least 10% of oil and gas revenue to an intergenerational fund each year (Country Report 23/250). Actual oil and gas revenue for 2024 and 2025 is not yet in a published approved source. The overall deficit was 13.7% of GDP in 2024 and 6.4% in 2025 on the WEO, matching the IMF staff figures of 13.4% and 6.4% (quote: 'from 13.4 percent of GDP in 2024 to 6.4 percent of GDP in 2025').",
+ "takeaway": "Revenue has barely moved: 19.7% of GDP in 2023 and 20.3% in 2025. The IMF expected the oil take to be small (0.5 to 1.6% of GDP a year) and part of it is parked by law, so the spending effect that drives Dutch disease is small by design. The deficit fell from 13.7% of GDP in 2024 to 6.4% in 2025 through consolidation, not oil.",
+ "rubric_rows": [
+  "9.2",
+  "X2"
+ ],
+ "script": "analysis/s9/external_fiscal.py",
+ "section": "9"
+}

@@ -386,14 +386,23 @@
     "F-20261118-5",
     "F-20261118-6",
     "F-20261118-7",
-    "F-20261124-1"
+    "F-20261124-1",
+    "F-20261124-2",
+    "F-20261125-1",
+    "F-20261125-2",
+    "F-20261125-3",
+    "F-20261125-4",
+    "F-20261125-5",
+    "F-20261125-6",
+    "F-20261125-7",
+    "F-20261125-8"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.1",
    "done_when": "reviews/verify-report.md written",
    "status": "todo",
    "attempts": 0,
-   "notes": "Start in a fresh context. Use the live URL if README.md has one, else the local build"
+   "notes": "Nov 25: round 1 report written to reviews/verify-report.md (done_when met). T5.4 fix round 1 set it back to todo. It re-runs after the round 1 fix tasks. Attempts reset to 0 for the re-check, since the 3 earlier attempts were usage-limit restarts of the first check. Re-check fresh: new progress file reviews/wave5/T5.1-r2.md, overwrite reviews/verify-report.md. Use the live URL in README.md only if Cayden has redeployed, else the local build. EARLIER: Start in a fresh context. Use the live URL if README.md has one, else the local build. Round 3 (Nov 24 23:01) was cut off by the usage limit: resume from progress file reviews/wave5/T5.1.md. Nov 25 round 3 (07:02) was cut off again: reset to todo, resume from progress file, relaunched Nov 25."
   },
   {
    "id": "T5.2",
@@ -411,14 +420,23 @@
     "F-20261118-5",
     "F-20261118-6",
     "F-20261118-7",
-    "F-20261124-1"
+    "F-20261124-1",
+    "F-20261124-2",
+    "F-20261125-1",
+    "F-20261125-2",
+    "F-20261125-3",
+    "F-20261125-4",
+    "F-20261125-5",
+    "F-20261125-6",
+    "F-20261125-7",
+    "F-20261125-8"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.2",
    "done_when": "reviews/claims-report.md written",
    "status": "todo",
    "attempts": 0,
-   "notes": "Fresh context"
+   "notes": "Nov 25: round 1 report written to reviews/claims-report.md (done_when met). T5.4 fix round 1 set it back to todo. It re-runs after the round 1 fix tasks. Attempts reset to 0 for the re-check, since the 3 earlier attempts were usage-limit restarts of the first check. Re-check fresh: new progress file reviews/wave5/T5.2-r2.md, overwrite reviews/claims-report.md. Use the live URL in README.md only if Cayden has redeployed, else the local build. EARLIER: Fresh context. Round 3 (Nov 24 23:01) was cut off by the usage limit: resume from progress file reviews/wave5/T5.2.md. Nov 25 round 3 (07:02) was cut off again: reset to todo, resume from progress file, relaunched Nov 25."
   },
   {
    "id": "T5.3",
@@ -436,14 +454,23 @@
     "F-20261118-5",
     "F-20261118-6",
     "F-20261118-7",
-    "F-20261124-1"
+    "F-20261124-1",
+    "F-20261124-2",
+    "F-20261125-1",
+    "F-20261125-2",
+    "F-20261125-3",
+    "F-20261125-4",
+    "F-20261125-5",
+    "F-20261125-6",
+    "F-20261125-7",
+    "F-20261125-8"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.3",
    "done_when": "reviews/grade-report.md written",
    "status": "todo",
    "attempts": 0,
-   "notes": "Fresh context"
+   "notes": "Nov 25: round 1 report written to reviews/grade-report.md (done_when met). T5.4 fix round 1 set it back to todo. It re-runs after the round 1 fix tasks. Attempts reset to 0 for the re-check, since the 3 earlier attempts were usage-limit restarts of the first check. Re-check fresh: new progress file reviews/wave5/T5.3-r2.md, overwrite reviews/grade-report.md. Use the live URL in README.md only if Cayden has redeployed, else the local build. EARLIER: Fresh context. Round 3 (Nov 24 23:01) was cut off by the usage limit: resume from progress file reviews/wave5/T5.3.md. Nov 25 round 3 (07:02) was cut off again: reset to todo, resume from progress file, relaunched Nov 25."
   },
   {
    "id": "T5.4",
@@ -462,7 +489,7 @@
    "done_when": "Zero number mismatches, zero failed claims, grader 90+ on the 80% it can see. Max 3 fix rounds, then needs_human with reviews/gate3-questions.md",
    "status": "todo",
    "attempts": 0,
-   "notes": ""
+   "notes": "Fix rounds: 1. Round 1 started Nov 25 from T5.1 (185 mismatches, 3 ranking bugs M1 to M3), T5.2 (3 wrong claims, 1 against D17(c)) and T5.3 (88 of 100 on the visible 80%). Fix tasks: F-20261124-2 (widened) and F-20261125-1 to -8. T5.1 to T5.3 re-run after them."
   },
   {
    "id": "G3-REVIEW",
@@ -799,10 +826,140 @@
    "depends_on": [],
    "not_before": null,
    "workflow_ref": "CLAUDE.md rule 1",
-   "done_when": "No gravity or s4 chart note types a number that code could compute (the gravity 'median gap plus 6%', '31% to 56%' and '115 km', the s4-fuel-share '2021'): each is computed from data/clean or read from a file by code, analysis/s2/takeaways.md no longer says the institutions lecture is not taught yet, the s1, s2 and s6 build guards match the full scripts/find_internal_ids.py pattern, every changed section gives byte-identical output twice, analysis/s4/verify_outputs.py passes, check_content.py and check_cited_numbers.py pass on the changed sections, find_internal_ids.py still clean, validator passes",
+   "done_when": "No gravity or s4 chart note types a number that code could compute (the gravity 'median gap plus 6%', '31% to 56%' and '115 km', the s4-fuel-share '2021'): each is computed from data/clean or read from a file by code, analysis/s2/takeaways.md no longer says the institutions lecture is not taught yet, the s1, s2 and s6 build guards match the full scripts/find_internal_ids.py pattern, every changed section gives byte-identical output twice, analysis/s4/verify_outputs.py passes, check_content.py and check_cited_numbers.py pass on the changed sections, find_internal_ids.py still clean, validator passes, the gravity notes name the WDI series behind the BACI gap (verify-report section 3 item 7), the six s2 rank charts (s2-cpi-ranks, s2-doing-business, s2-lpi-components, s2-lpi-trend, s2-wgi-radar, s2-wgi-rule-of-law) say that 1 is best (item 8)",
    "status": "todo",
    "attempts": 0,
-   "notes": "Added Nov 24 by the orchestrator from F-20261118-5 (candidate 5 in reviews/ai-checks/F-20261118-5.md) and F-20261124-1 (its 'left for others'). The typed values match what the code computes, but rule 1 says no typed numbers. It sits after T5.1 to T5.3 in file order and does not block them, so the checkers run first. Run it in the T5.4 fix loop and fold in anything the checkers find in the same notes. Widen the s1, s2 and s6 build guards the way analysis/s7/common.py now does (F-20261124-1). Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261124-2.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261124-2.md."
+   "notes": "Added Nov 24 by the orchestrator from F-20261118-5 (candidate 5 in reviews/ai-checks/F-20261118-5.md) and F-20261124-1 (its 'left for others'). The typed values match what the code computes, but rule 1 says no typed numbers. It sits after T5.1 to T5.3 in file order and does not block them, so the checkers run first. Run it in the T5.4 fix loop and fold in anything the checkers find in the same notes. Widen the s1, s2 and s6 build guards the way analysis/s7/common.py now does (F-20261124-1). Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261124-2.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261124-2.md. Nov 25 fix round 1: T5.1 found two more points in these files, gravity item 7 and s2 item 8 of reviews/verify-report.md section 3. Both are in done_when now. F-20261125-2, -4 and -8 wait for this task."
+  },
+  {
+   "id": "F-20261125-1",
+   "title": "Section 3 world group and wording (T5.1 M1)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "fable",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "reviews/verify-report.md M1 and section 3 items 2, 3, 4, 10",
+   "done_when": "The s3 partner-concentration world group is built only from rows of regions.csv that have a World Bank region (N = 208, medians 0.126 and 0.125, Ghana import rank 180 of 208, Senegal's ranks unchanged), the s3 page says the 2023 goods deficit is the widest in dollars (2008 was wider as a share of GDP), says LNG (not petroleum gas) is what is new in 2025, the s3-commodity-shift note matches config/product_groups.csv, the s3-openness note handles the lone 1960 value, every changed section gives byte-identical output twice, check_content.py and check_cited_numbers.py pass on every changed section, scripts/find_internal_ids.py still clean, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 25 by the orchestrator from T5.1 (fix round 1). Read reviews/verify-report.md M1, section 3 items 2, 3, 4 and the s3-openness point in item 10. Fix the world group in code (keep only regions.csv rows with a World Bank region), never by typing numbers. Update content/s3.md and analysis/s3/takeaways.md through their scripts where scripts write them. Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-1.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-1.md."
+  },
+  {
+   "id": "F-20261125-2",
+   "title": "Section 4 world group (T5.1 M2) and s5 page repeat",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "fable",
+   "depends_on": [
+    "F-20261124-2"
+   ],
+   "not_before": null,
+   "workflow_ref": "reviews/verify-report.md M2 and section 3 item 10",
+   "done_when": "The s4 world groups (BACI and Penn World Table) keep only World Bank economies from regions.csv: RCA ranks of 208 (HS 25 rank 8, HS 03 rank 25), fuel share 40 of 208, capital per worker 145 of 173 with world median 199,425 and Senegal at 0.20 of it, human capital 134 of 144, the 48 abundance ratios recomputed, content/s4.md, analysis/s4/takeaways.md and content/s5.md carry the new values, s4-fuel-share draws 0.0% fuel shares as zeros not gaps, analysis/s4/verify_outputs.py passes, every changed section gives byte-identical output twice, check_content.py and check_cited_numbers.py pass on every changed section, scripts/find_internal_ids.py still clean, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 25 by the orchestrator from T5.1 (fix round 1). It waits for F-20261124-2 because both edit section 4 files. Read reviews/verify-report.md M2 and the s4-fuel-share point in item 10. Fix the world groups in code, never by typing numbers. The home page numbers are updated in F-20261125-6, so do not edit content/home.md. Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-2.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-2.md."
+  },
+  {
+   "id": "F-20261125-3",
+   "title": "Section 9 world ranks (T5.1 M3), fiscal GDP footnote, IMF revenue claim",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "case-study-lead",
+   "model": "fable",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "reviews/verify-report.md M3 and section 3 item 1, reviews/claims-report.md failed claim 3",
+   "done_when": "s9 world ranks map IMF codes UVK to XKX and WBG to PSE and leave out non-World Bank economies such as Taiwan (current account 95 of 193 in 2025 and 184 of 193 in 2023, debt 182 of 191 and 180 of 191, growth 21 of 194, inflation N 194), s9-fiscal-balance carries a GDP-basis footnote like s9-debt, the IMF hydrocarbon revenue sentence gives the first three years (0.5 to 1.6%), the 25-year average (about 1.5%) and the 2030 peak (about 3%) from IMF CR 19/28 para 35 in content/s9.md, analysis/s9/takeaways.md, s9-fiscal-balance and s9-what-to-watch, with 'small by design' softened, the s9 verdict heading reads as early evidence (G1.1), every changed section gives byte-identical output twice, check_content.py and check_cited_numbers.py pass on every changed section, scripts/find_internal_ids.py still clean, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 25 by the orchestrator from T5.1 and T5.2 (fix round 1). Read reviews/verify-report.md M3 and section 3 item 1, and reviews/claims-report.md failed claim 3 and the G1.1 minor point. D2 covers only debt and current account, so add the footnote rather than widening D2. Fix the rank group in code. The home page numbers are updated in F-20261125-6, so do not edit content/home.md. Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-3.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-3.md."
+  },
+  {
+   "id": "F-20261125-4",
+   "title": "Section 7 and section 1 claim fixes, SEZ number (T5.2, T5.3)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "opus",
+   "depends_on": [
+    "F-20261124-2"
+   ],
+   "not_before": null,
+   "workflow_ref": "reviews/claims-report.md failed claims 1, 2, 4, reviews/verify-report.md section 3 item 6, reviews/grade-report.md fix 5",
+   "done_when": "The WAEMU rule of origin says 30% from WTO TPR 2017 para 3.35 (or both rules with dates) in content/s7.md, s7-integration-stages and data/clean/policy_case_facts.csv, s7-bloc-members shows Guinea-Bissau as a member with no suspension (D17(c)), the s7-investment-provisions count includes the US-WAEMU TIFA or says why not, s7-sez-regime and content/s7.md give the SEZ numbers from WTO TPR 2017 paras 3.42 to 3.45 for row 7.6, the HIPC completion point reads Apr 2004 (IMF Press Release 04/78, saved to data/raw with a manifest row) in s1-timeline-events and s1-income-timeline, analysis/s7/check_numbers.py passes, G19_STATUS untouched, every pending_clearance field kept, every changed section gives byte-identical output twice, check_content.py and check_cited_numbers.py pass on every changed section, scripts/find_internal_ids.py still clean, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 25 by the orchestrator from T5.1, T5.2 and T5.3 (fix round 1). It waits for F-20261124-2 because both edit section 1 build files. Read the four references in workflow_ref. Every new fact comes from a saved file in data/raw with a manifest row (rule 1). Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-4.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-4.md."
+  },
+  {
+   "id": "F-20261125-5",
+   "title": "Wide tables clipped, Methods semicolons (T5.3)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "app-builder",
+   "model": "opus",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "reviews/grade-report.md fix 4 and reviews/ai-checks/T5.3.md",
+   "done_when": "No table on home, case study or Methods is cut off at 1440px or on a phone without a visible scroll cue or wrapped cells (re-run reviews/wave5/scratch/table_overflow.mjs or an equivalent check and record the result), the Methods page text has no semicolons or em dashes, npm run build passes in app/, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 25 by the orchestrator from T5.3 (fix round 1). Fix the table styles in app/src. Shortening the home table cells is F-20261125-6. Do not deploy (Cayden deploys). Keep a progress file at reviews/fix/F-20261125-5.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-5.md."
+  },
+  {
+   "id": "F-20261125-6",
+   "title": "Home page numbers after the rank fixes, shorter index cells",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "research-writer",
+   "model": "opus",
+   "depends_on": [
+    "F-20261125-2",
+    "F-20261125-3"
+   ],
+   "not_before": null,
+   "workflow_ref": "reviews/verify-report.md M2 and M3, reviews/grade-report.md fix 4",
+   "done_when": "content/home.md matches the rebuilt s4 and s9 charts (capital per worker, human capital, debt and inflation ranks and every other changed number), the 'What it means' cells of the home index table are short enough not to clip, check_content.py home and check_cited_numbers.py home pass, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 25 by the orchestrator from T5.1 and T5.3 (fix round 1). Every number comes from the rebuilt charts. No em dashes or semicolons. Keep a progress file at reviews/fix/F-20261125-6.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-6.md."
+  },
+  {
+   "id": "F-20261125-7",
+   "title": "Pull FDI stock by sector for Senegal (rubric 6.3, 6.6)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "data-puller",
+   "model": "opus",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "reviews/grade-report.md fix 1",
+   "done_when": "Senegal's inward FDI stock (and outward, if published) by sector for as many years as BCEAO's annual balance of payments reports (2019 to 2023) or OECD FDI statistics by industry give, saved untouched in data/raw with manifest rows and a tidy data/clean/fdi_sector_stock.csv, or a note in the progress file saying exactly which reports were checked and that none publish it",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 25 by the orchestrator from T5.3 (fix round 1, worth about 2 points). Approved sources only: BCEAO and OECD FDI Statistics are on the Approved list. Never sign in. If a download needs a login, stop and mark it in the progress file. Keep a progress file at reviews/fix/F-20261125-7.md."
+  },
+  {
+   "id": "F-20261125-8",
+   "title": "Section 6 FDI by sector chart and fixes (rubric 6.3, 6.6)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "opus",
+   "depends_on": [
+    "F-20261125-7",
+    "F-20261124-2"
+   ],
+   "not_before": null,
+   "workflow_ref": "reviews/grade-report.md fix 1, reviews/verify-report.md section 3 items 5, 9, 10",
+   "done_when": "If F-20261125-7 found data, a new s6 chart of FDI stock by sector built from data/clean/fdi_sector_stock.csv answers row 6.3 (and 6.6 if outward data exists) in analysis/s6/takeaways.md and content/s6.md, the s6-outward-destinations takeaway says only France is new, peers' and the regional 2025 FDI points are styled preliminary like Senegal's (G1.4), IMF zeros show as zeros in s6-stock-source-trend and s6-stock-by-source, every changed section gives byte-identical output twice, check_content.py and check_cited_numbers.py pass on every changed section, scripts/find_internal_ids.py still clean, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 25 by the orchestrator from T5.1 and T5.3 (fix round 1). If F-20261125-7 found no sector data, do the other fixes and say so on the page. Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-8.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-8.md."
   }
  ]
 }

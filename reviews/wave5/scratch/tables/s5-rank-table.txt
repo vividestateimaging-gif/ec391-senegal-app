@@ -1,0 +1,4 @@
+COLS: ["Measure", "Senegal, %", "Senegal global rank (of 80)", "Senegal Sub-Saharan rank (of 8)", "Côte d'Ivoire, %", "Côte d'Ivoire global rank (of 80)", "Côte d'Ivoire Sub-Saharan rank (of 8)", "Median of 80 TiVA economies, %", "Median of 8 Sub-Saharan economies, %"]
+["Backward (foreign value added in own exports)", 27.0, "42 of 80", "1 of 8", 16.2, "60 of 80", "4 of 8", 27.4, 13.4]
+["Forward (own value added in others' exports)", 18.5, "51 of 80", "7 of 8", 22.3, "39 of 80", "6 of 8", 21.6, 30.7]
+["Total GVC participation", 45.5, "54 of 80", "4 of 8", 38.5, "67 of 80", "7 of 8", 50.1, 44.9]

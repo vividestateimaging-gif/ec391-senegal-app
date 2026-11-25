@@ -1,0 +1,5 @@
+--- repo/content/s4.md
++++ live/content/s4.md
+@@ -90 +90 @@
+-- **2024 is provisional.** It is the newest and least complete BACI year, with world exports 7.0% below the WTO-based total in WDI. So cross-country comparisons use 2023, and 2024 is shown for the oil effect (s4-top5-rca).
++- **2024 is provisional.** It is the newest and least complete BACI year, with world exports 7.1% below the WTO-based total in WDI. So cross-country comparisons use 2023, and 2024 is shown for the oil effect (s4-top5-rca).

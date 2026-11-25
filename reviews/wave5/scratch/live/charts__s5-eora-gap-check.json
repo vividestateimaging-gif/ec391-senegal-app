@@ -1,0 +1,95 @@
+{
+  "id": "s5-eora-gap-check",
+  "section": "5",
+  "title": "Is gold the export Eora misses? Eora export totals vs WDI and BACI gold exports, 2015",
+  "type": "table",
+  "units": "USD million (current) and percent",
+  "data": {
+    "columns": [
+      "Economy",
+      "ISO3",
+      "Year",
+      "Eora gross exports, USD million",
+      "WDI exports of goods and services, USD million",
+      "Eora as % of WDI",
+      "BACI goods exports, USD million",
+      "BACI HS 71 (gold, precious stones), USD million",
+      "HS 71 as % of BACI goods exports",
+      "Eora total below gold exports alone?"
+    ],
+    "rows": [
+      [
+        "Senegal",
+        "SEN",
+        2015,
+        2031.0,
+        4031.0,
+        50.4,
+        3099.0,
+        356.0,
+        11.5,
+        "no"
+      ],
+      [
+        "Côte d'Ivoire",
+        "CIV",
+        2015,
+        6247.0,
+        12533.0,
+        49.8,
+        14389.0,
+        785.0,
+        5.5,
+        "no"
+      ],
+      [
+        "Ghana",
+        "GHA",
+        2015,
+        4484.0,
+        16725.0,
+        26.8,
+        15261.0,
+        7113.0,
+        46.6,
+        "yes"
+      ],
+      [
+        "Mali",
+        "MLI",
+        2015,
+        552.0,
+        3152.0,
+        17.5,
+        3600.0,
+        3087.0,
+        85.7,
+        "yes"
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "UNCTAD-Eora GVC database (2018 update): DVA, FVA, DVX and GVC participation by country, 1990-2018",
+      "url": "https://worldmrio.com/unctadgvc/Database_GVC_2018update_rev0323.csv",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "World Bank WDI, NE.EXP.GNFS.CD (exports of goods and services, current US$), used to test each source's export totals",
+      "url": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;NGA;CMR;COD;AGO;STP;ZAF/indicator/NE.EXP.GNFS.CD?format=json&date=1990:2024&per_page=1000",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), goods exports by exporter, HS chapter and year",
+      "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "T1.3 asked whether gold explains Eora's low export totals for Ghana and Mali. BACI records exports by product, so HS 71 (gold, precious stones and metals) can be compared with Eora's total. BACI is used here for product mix only (G1.5), and its totals are partner-reported, so they also differ from WDI. Warning: UNCTAD-Eora's export totals for West Africa are far below WDI exports of goods and services, so its shares rest on incomplete trade data. Ghana and Mali appear in no other GVC source. Only 1990-2015 are Eora table estimates (2016-2017 are provisional, 2018 is a nowcast), so those later years are not charted.",
+  "takeaway": "Yes for both Ghana and Mali: in 2015 Mali's Eora export total (USD 552 million) is below its BACI gold exports alone (USD 3,087 million, 85.7% of goods exports), and Ghana's (USD 4,484 million) is below its gold exports (USD 7,113 million, 46.6%). Eora's input-output tables miss much of the gold trade, so Ghana's and Mali's GVC shares describe only part of their exports.",
+  "rubric_rows": [
+    "5.2",
+    "G6"
+  ],
+  "script": "analysis/s5/sources.py"
+}

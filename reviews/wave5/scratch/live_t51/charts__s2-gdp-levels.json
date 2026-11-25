@@ -1,0 +1,137 @@
+{
+ "id": "s2-gdp-levels",
+ "title": "Senegal's GDP in current US dollars and at purchasing power parity, 2005-2025",
+ "type": "line",
+ "x_label": "Year",
+ "y_label": "GDP, billions (current US$ or current international $)",
+ "units": "billions of current US dollars (market exchange rates) or current international dollars (PPP)",
+ "data": {
+  "series": [
+   {
+    "name": "GDP, current US$",
+    "iso3": "SEN",
+    "x": [
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     11.009,
+     11.6979,
+     13.9942,
+     16.854,
+     16.1459,
+     16.1213,
+     17.8143,
+     17.6609,
+     18.9187,
+     19.7973,
+     17.7748,
+     19.0403,
+     20.9651,
+     23.1167,
+     23.404,
+     24.5305,
+     27.5208,
+     27.7833,
+     30.6963,
+     32.17,
+     37.0065
+    ]
+   },
+   {
+    "name": "GDP, PPP (current international $)",
+    "iso3": "SEN",
+    "x": [
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     26.4056,
+     27.8544,
+     29.4178,
+     31.095,
+     32.1478,
+     33.6418,
+     34.794,
+     36.7937,
+     37.9622,
+     40.3873,
+     43.6965,
+     46.6239,
+     49.9767,
+     53.7944,
+     59.6547,
+     63.0086,
+     71.8743,
+     79.9507,
+     86.4389,
+     94.3091,
+     103.4295
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$)",
+   "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, NY.GDP.MKTP.PP.CD (GDP, PPP, current international $)",
+   "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.PP.CD?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, PA.NUS.FCRF (official exchange rate, CFA francs per US$, used for the note only)",
+   "url": "https://api.worldbank.org/v2/en/indicator/PA.NUS.FCRF?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Current US$ converts GDP at market exchange rates. PPP converts it at purchasing power parity, which prices the same goods the same way in every country, in current international dollars. The PPP figure divided by the dollar figure is about 1 over Senegal's price level relative to the United States. The CFA franc is pegged to the euro, so the dollar series also moves with the euro-dollar rate. In 2009, 2010, 2012 and 2015, dollar GDP fell while real GDP grew, and in each of those years the CFA franc lost value against the dollar (WDI official exchange rate). Both are current-price series, so their growth includes inflation. GDP also misses much informal and subsistence activity.",
+ "takeaway": "Senegal's GDP reached 37.0 billion US dollars in 2025, 3.4 times its 2005 level in current dollars. At purchasing power parity it was 103.4 billion international dollars, 2.8 times the dollar figure, because prices in Senegal are lower than in the United States.",
+ "rubric_rows": [
+  "2.1"
+ ],
+ "script": "analysis/s2/macro.py",
+ "peer_switcher": false,
+ "section": "2"
+}

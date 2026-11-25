@@ -1,0 +1,154 @@
+{
+ "id": "s2-lpi-ranks",
+ "title": "Senegal's Logistics Performance Index ranks, 2018",
+ "type": "table",
+ "units": "LPI score 1 to 5, ranks with 1 = best logistics",
+ "data": {
+  "columns": [
+   "Measure",
+   "Senegal score",
+   "Sub-Saharan average score",
+   "Global rank (of N)",
+   "Sub-Saharan Africa rank (of N)",
+   "Côte d'Ivoire, Sub-Saharan rank (of N)",
+   "Ghana, Sub-Saharan rank (of N)",
+   "Mali, Sub-Saharan rank (of N)"
+  ],
+  "rows": [
+   [
+    "Overall LPI",
+    "2.25",
+    "2.45",
+    "141 of 160",
+    "28 of 39",
+    "2 of 39",
+    "13 of 39",
+    "10 of 39"
+   ],
+   [
+    "Customs",
+    "2.17",
+    "2.27",
+    "130 of 160",
+    "23 of 39",
+    "2 of 39",
+    "11 of 39",
+    "24 of 39"
+   ],
+   [
+    "Infrastructure",
+    "2.22",
+    "2.20",
+    "118 of 160",
+    "18 of 39",
+    "2 of 39",
+    "9 of 39",
+    "14 of 39"
+   ],
+   [
+    "International shipments",
+    "2.36",
+    "2.52",
+    "128 of 160",
+    "25 of 39",
+    "3 of 39",
+    "18 of 39",
+    "12 of 39"
+   ],
+   [
+    "Logistics competence",
+    "2.11",
+    "2.39",
+    "149 of 160",
+    "32 of 39",
+    "1 of 39",
+    "10 of 39",
+    "17 of 39"
+   ],
+   [
+    "Tracking and tracing",
+    "2.11",
+    "2.50",
+    "150 of 160",
+    "33 of 39",
+    "2 of 39",
+    "16 of 39",
+    "3 of 39"
+   ],
+   [
+    "Timeliness",
+    "2.52",
+    "2.77",
+    "145 of 160",
+    "31 of 39",
+    "5 of 39",
+    "16 of 39",
+    "18 of 39"
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.OVRL.XQ (Overall LPI score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.OVRL.XQ?source=66&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.CUST.XQ (Customs score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.CUST.XQ?source=66&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.INFR.XQ (Infrastructure score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.INFR.XQ?source=66&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.ITRN.XQ (International shipments score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.ITRN.XQ?source=66&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.LOGS.XQ (Logistics competence score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.LOGS.XQ?source=66&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.TRAC.XQ (Tracking and tracing score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.TRAC.XQ?source=66&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.TIME.XQ (Timeliness score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.TIME.XQ?source=66&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.OVRL.RK (overall rank, used to check our ranks)",
+   "url": "https://api.worldbank.org/v2/en/indicator/LP.LPI.OVRL.RK?downloadformat=csv&source=66",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Ranks are computed from the score, 1 = best, ties share the better rank. N = economies scored in 2018, World Bank aggregates excluded. Our ranks equal the official LPI ranks in 2018 except for 4 economies with exactly tied component scores, which the official ranks split and ours do not. Senegal is not among them, so its ranks are the official ones. Sub-Saharan Africa = World Bank Sub-Saharan economies scored that year. The average is an unweighted mean, our calculation. Senegal is not covered by LPI 2023, so 2018 is its latest edition.",
+ "takeaway": "In 2018 Senegal was below the Sub-Saharan average on 5 of 6 LPI components and in the bottom quarter of the region on 3: tracking and tracing (33 of 39), logistics competence (32 of 39) and timeliness (31 of 39). Its best component was infrastructure (18 of 39 in the region, 118 of 160 worldwide).",
+ "rubric_rows": [
+  "2.6",
+  "2.7",
+  "G2"
+ ],
+ "script": "analysis/s2/lpi.py",
+ "rank": {
+  "global": 141,
+  "global_n": 160,
+  "regional": 28,
+  "regional_n": 39,
+  "year": 2018,
+  "index": "Logistics Performance Index"
+ },
+ "section": "2"
+}

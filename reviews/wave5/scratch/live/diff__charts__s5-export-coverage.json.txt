@@ -1,0 +1,5 @@
+--- repo/charts/s5-export-coverage.json
++++ live/charts/s5-export-coverage.json
+@@ -400 +400 @@
+-  "takeaway": "TiVA's export base for Senegal is 88.9% of WDI exports in 2022 (average 81.7%), while Eora's is only 50.4% in 2015 (average 57.3%). For Ghana Eora covers 38.5% on average and for Mali 19.9%, so the Ghana and Mali GVC shares rest on a small slice of their real exports. This is why TiVA is our main source.",
++  "takeaway": "TiVA's export base for Senegal is 88.9% of WDI exports in 2022 (average 81.7%), while Eora's is only 50.4% in 2015 (average 57.3%). For Ghana Eora covers 38.5% on average and for Mali 19.9%, so the Ghana and Mali GVC shares rest on a small slice of their real exports. This is why TiVA is our main source (G1.2).",

@@ -1,0 +1,5 @@
+--- repo/content/gravity.md
++++ live/content/gravity.md
+@@ -15 +15 @@
+-## Our regression in plain English: OLS first, PPML as the check
++## X1 Our regression in plain English: OLS first, PPML as the check

@@ -1,0 +1,79 @@
+{
+  "id": "s5-forward-foreign-industries",
+  "section": "5",
+  "title": "Where Senegal's forward participation goes: foreign exporting industries that carry Senegalese value added, 2022 (OECD TiVA)",
+  "type": "table",
+  "units": "percent of Senegal's gross exports and USD million (current)",
+  "data": {
+    "columns": [
+      "Foreign exporting industry (TiVA)",
+      "Senegalese value added carried, % of Senegal's gross exports",
+      "USD million"
+    ],
+    "rows": [
+      [
+        "Precious and non-ferrous metals",
+        2.12,
+        139.8
+      ],
+      [
+        "Food, beverages and tobacco",
+        1.65,
+        109.0
+      ],
+      [
+        "Chemicals",
+        1.58,
+        104.4
+      ],
+      [
+        "Coke and refined petroleum",
+        0.87,
+        57.5
+      ],
+      [
+        "Textiles, apparel and leather",
+        0.82,
+        54.2
+      ],
+      [
+        "Manufacture of computer, electronic and optical products",
+        0.77,
+        50.6
+      ],
+      [
+        "Wholesale and retail trade",
+        0.75,
+        49.3
+      ],
+      [
+        "Basic iron and steel",
+        0.72,
+        47.4
+      ],
+      [
+        "All foreign industries",
+        18.53,
+        1221.7
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "OECD TiVA 2025 edition, principal indicators (shares) by industry, Sub-Saharan economies",
+      "url": "https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/EXGR_DVA+EXGR_FVA+FEXGR_DVA.SEN+CIV+NGA+CMR+COD+AGO+STP+ZAF+F..W..A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "OECD TiVA 2025 edition, principal indicators (levels) by industry, Sub-Saharan economies",
+      "url": "https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/EXGR+EXGR_DVA+EXGR_FVA.SEN+CIV+NGA+CMR+COD+AGO+STP+ZAF+F..W.USD.A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "TiVA's FEXGR_DVA by industry splits Senegal's forward participation by the industry of the FOREIGN exporter that embodies Senegalese value added, not by Senegal's own industry (OECD coverage workbook: 'VA source country, exporting industry'). So this table says inside which foreign industries' exports Senegal's value added travels. It cannot say which Senegalese industry is upstream (the World Bank sector forwardness chart does that). USD values = share x Senegal's gross exports, since TiVA publishes no DVX level.",
+  "takeaway": "Senegal's value added travels onward mostly inside other countries' exports of precious and non-ferrous metals (2.12% of Senegal's gross exports), food, beverages and tobacco (1.65%) and chemicals (1.58%). These eight foreign industries carry 50.1% of Senegal's 18.5% forward participation.",
+  "rubric_rows": [
+    "5.3"
+  ],
+  "script": "analysis/s5/sectors.py"
+}

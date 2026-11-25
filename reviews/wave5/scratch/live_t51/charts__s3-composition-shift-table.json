@@ -1,0 +1,155 @@
+{
+ "id": "s3-composition-shift-table",
+ "title": "Twenty-year shift in Senegal's goods trade mix, 2003, 2013 and 2024",
+ "type": "table",
+ "units": "percent of goods exports or imports, and percentage-point change",
+ "data": {
+  "columns": [
+   "Flow",
+   "Product group",
+   "2003, %",
+   "2013, %",
+   "2024, %",
+   "Change 2003 to 2024, points"
+  ],
+  "rows": [
+   [
+    "Exports",
+    "Agriculture and food",
+    20.1,
+    24.2,
+    17.9,
+    -2.2
+   ],
+   [
+    "Exports",
+    "Fish",
+    25.8,
+    15.2,
+    6.2,
+    -19.6
+   ],
+   [
+    "Exports",
+    "Fuels (HS 27)",
+    8.2,
+    6.7,
+    31.0,
+    22.9
+   ],
+   [
+    "Exports",
+    "Mining excluding fuels (gold, phosphates, cement, ores)",
+    4.8,
+    25.3,
+    22.6,
+    17.8
+   ],
+   [
+    "Exports",
+    "Chemicals",
+    21.4,
+    7.7,
+    9.4,
+    -12.0
+   ],
+   [
+    "Exports",
+    "Manufacturing",
+    19.8,
+    20.8,
+    12.9,
+    -6.9
+   ],
+   [
+    "Exports",
+    "Other",
+    0.0,
+    0.0,
+    0.0,
+    -0.0
+   ],
+   [
+    "Imports",
+    "Agriculture and food",
+    26.8,
+    22.3,
+    19.1,
+    -7.6
+   ],
+   [
+    "Imports",
+    "Fish",
+    0.2,
+    0.3,
+    0.7,
+    0.5
+   ],
+   [
+    "Imports",
+    "Fuels (HS 27)",
+    17.3,
+    25.9,
+    26.8,
+    9.5
+   ],
+   [
+    "Imports",
+    "Mining excluding fuels (gold, phosphates, cement, ores)",
+    2.6,
+    0.7,
+    0.9,
+    -1.7
+   ],
+   [
+    "Imports",
+    "Chemicals",
+    8.9,
+    8.0,
+    6.3,
+    -2.7
+   ],
+   [
+    "Imports",
+    "Manufacturing",
+    44.1,
+    42.9,
+    46.2,
+    2.0
+   ],
+   [
+    "Imports",
+    "Other",
+    0.0,
+    0.0,
+    0.0,
+    -0.0
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB",
+   "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WITS product metadata, HS sector groups (basis of config/product_groups.csv)",
+   "url": "https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSector.xlsx",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UNCTADstat product groups, SITC Rev. 3 (basis of the commodity vs manufacture split, HS2 approximation)",
+   "url": "https://unctadstat.unctad.org/EN/Classifications/DimSitcRev3Products_DsibSpecialGroupings_Hierarchy.pdf",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. Series start in 2003 because 2002 is incomplete for Senegal. 2024 is the least complete BACI year (world exports 7% below WDI), so its shares can move when CEPII revises. Groups follow config/product_groups.csv: Agriculture and food (HS 01-24 except 03), Fish (03), Fuels and mining (25-27 and 71, gold counted as a primary commodity as in UNCTAD), Chemicals (28-38), Manufacturing (39-96 except 71), Other (97). Fuels (HS 27) are split from the rest of Fuels and mining so the oil effect is visible. Services are in a separate chart (s3-services-share) because they come from the balance of payments.",
+ "takeaway": "Exports moved toward commodities: fuels plus other mining went from 13.0% of goods exports in 2003 to 53.6% in 2024, while Chemicals plus Manufacturing went from 41.1% to 22.3%. The import mix barely changed.",
+ "rubric_rows": [
+  "3.6",
+  "3.3"
+ ],
+ "script": "analysis/s3/structure.py",
+ "section": "3"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "s5-eora-peers-split",
+  "section": "5",
+  "title": "Backward vs forward participation, Senegal and peers, 2015 (UNCTAD-Eora)",
+  "type": "bar",
+  "x_label": "Measure",
+  "y_label": "Percent of gross exports",
+  "units": "percent of gross exports",
+  "peer_switcher": true,
+  "data": {
+    "series": [
+      {
+        "name": "Senegal",
+        "x": [
+          "Backward",
+          "Forward",
+          "Total GVC participation"
+        ],
+        "y": [
+          11.8,
+          32.0,
+          43.8
+        ],
+        "iso3": "SEN"
+      },
+      {
+        "name": "Côte d'Ivoire",
+        "x": [
+          "Backward",
+          "Forward",
+          "Total GVC participation"
+        ],
+        "y": [
+          7.4,
+          34.6,
+          42.1
+        ],
+        "iso3": "CIV"
+      },
+      {
+        "name": "Ghana",
+        "x": [
+          "Backward",
+          "Forward",
+          "Total GVC participation"
+        ],
+        "y": [
+          8.6,
+          43.0,
+          51.6
+        ],
+        "iso3": "GHA"
+      },
+      {
+        "name": "Mali",
+        "x": [
+          "Backward",
+          "Forward",
+          "Total GVC participation"
+        ],
+        "y": [
+          11.5,
+          23.6,
+          35.2
+        ],
+        "iso3": "MLI"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "UNCTAD-Eora GVC database (2018 update): DVA, FVA, DVX and GVC participation by country, 1990-2018",
+      "url": "https://worldmrio.com/unctadgvc/Database_GVC_2018update_rev0323.csv",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "UNCTAD-Eora GVC database web page (definitions, year status, exclusion list)",
+      "url": "https://worldmrio.com/unctadgvc/",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Warning: UNCTAD-Eora's export totals for West Africa are far below WDI exports of goods and services, so its shares rest on incomplete trade data. Ghana and Mali appear in no other GVC source. Only 1990-2015 are Eora table estimates (2016-2017 are provisional, 2018 is a nowcast), so those later years are not charted. Eora shows every one of the four with forward above backward, including Senegal, while OECD TiVA shows Senegal with backward above forward (s5-sources-disagree). Per G1.2 we do not call Senegal upstream from Eora alone. Ranks on backward in 2015 among 174 Eora economies (1 = highest): Senegal 133, Ghana 155, Mali 137. On forward: Senegal 46, Ghana 10, Mali 111.",
+  "takeaway": "Ghana and Mali, which TiVA does not cover, look upstream in Eora: Ghana 43.0% forward vs 8.6% backward, Mali 23.6% vs 11.5%. Raw gold is Ghana's largest export chapter and most of Mali's goods exports (HS 71 gold was 46.6% of Ghana's and 85.7% of Mali's goods exports in 2015 in BACI, see s5-eora-gap-check), which fits a forward position: other countries refine and re-export it. Both show little foreign content in their own exports (backward rank 155 and 137 of 174, 1 = highest). Eora also puts Senegal at 32.0% forward vs 11.8% backward, the reading TiVA contradicts.",
+  "rubric_rows": [
+    "5.2"
+  ],
+  "script": "analysis/s5/sources.py"
+}

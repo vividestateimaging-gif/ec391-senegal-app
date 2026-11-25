@@ -1,0 +1,2 @@
+-## Our regression in plain English: OLS first, PPML as the check
++## X1 Our regression in plain English: OLS first, PPML as the check

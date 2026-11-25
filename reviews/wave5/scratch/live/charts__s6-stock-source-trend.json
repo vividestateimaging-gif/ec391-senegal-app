@@ -1,0 +1,219 @@
+{
+ "id": "s6-stock-source-trend",
+ "title": "Senegal's inward FDI stock by investor economy, 2011-2022",
+ "subtitle": "Senegal's own reports to the IMF, the 5 largest investors at the end of 2022",
+ "type": "line",
+ "x_label": "Year (end of year)",
+ "y_label": "Inward FDI position, million current US dollars",
+ "units": "million current US dollars",
+ "data": {
+  "series": [
+   {
+    "name": "United Kingdom",
+    "iso3": "GBR",
+    "x": [
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "y": [
+     16.8739,
+     0.6626,
+     null,
+     15.8332,
+     null,
+     19.9105,
+     270.1463,
+     363.4863,
+     769.1068,
+     1588.2521,
+     1870.6332,
+     2405.0103
+    ]
+   },
+   {
+    "name": "Australia",
+    "iso3": "AUS",
+    "x": [
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "y": [
+     null,
+     null,
+     null,
+     22.5808,
+     null,
+     35.6746,
+     44.8213,
+     58.3587,
+     60.0493,
+     95.6707,
+     1264.099,
+     2075.4038
+    ]
+   },
+   {
+    "name": "France",
+    "iso3": "FRA",
+    "x": [
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "y": [
+     546.4788,
+     526.7469,
+     null,
+     822.7677,
+     null,
+     721.5397,
+     1032.7217,
+     1186.3082,
+     1609.2013,
+     1886.8236,
+     1818.49,
+     1818.2336
+    ]
+   },
+   {
+    "name": "Netherlands",
+    "iso3": "NLD",
+    "x": [
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "y": [
+     84.5173,
+     null,
+     null,
+     25.6292,
+     null,
+     null,
+     null,
+     null,
+     null,
+     1040.0392,
+     978.419,
+     1171.0418
+    ]
+   },
+   {
+    "name": "Mauritius",
+    "iso3": "MUS",
+    "x": [
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "y": [
+     13.3419,
+     16.9984,
+     null,
+     58.9854,
+     null,
+     null,
+     null,
+     null,
+     null,
+     208.4336,
+     324.2487,
+     540.6
+    ]
+   },
+   {
+    "name": "Not specified, incl. confidential",
+    "x": [
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "y": [
+     192.5284,
+     190.5477,
+     null,
+     601.9367,
+     null,
+     960.0962,
+     1231.04,
+     1174.2415,
+     1132.7219,
+     1211.6826,
+     1460.4691,
+     2095.982
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)",
+   "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "IMF DIP, official data reported by Senegal, by immediate investor. Senegal did not report for 2013 and 2015, so the lines break there. An economy with no point in a year was not listed separately that year. Shares are of the total for all economies (1,227.4 million US dollars in 2011, 12,074.4 million in 2022).",
+ "takeaway": "France's holdings grew from 546 million US dollars in 2011 to 1,818 million in 2022, but its share fell from 44.5% to 15.1%. During the debt-financed oil and gas build-up from 2019 to 2022, the United Kingdom's holdings rose from 769 to 2,405 million and Australia's from 60 to 2,075 million, and the Netherlands and Mauritius, not listed separately in 2019, reached 1,171 and 541 million.",
+ "rubric_rows": [
+  "6.2",
+  "6.5"
+ ],
+ "script": "analysis/s6/sources.py",
+ "section": "6"
+}

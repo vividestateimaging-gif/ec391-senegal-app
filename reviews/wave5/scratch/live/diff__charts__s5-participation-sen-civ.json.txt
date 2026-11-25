@@ -1,0 +1,5 @@
+--- repo/charts/s5-participation-sen-civ.json
++++ live/charts/s5-participation-sen-civ.json
+@@ -9 +9 @@
+-  "peer_switcher": false,
++  "peer_switcher": true,

@@ -1,0 +1,179 @@
+# Chart summary: id | title | source domains | pending_clearance | rank
+
+- gravity-coefficients | Gravity regression for Senegal's exports, 2003-2024 | ['api.worldbank.org', 'documents.worldbank.org', 'rtais.wto.org', 'www.bceao.int', 'www.cepii.fr', 'www.designoftradeagreements.org', 'www.worldbank.org', 'www.wto.org'] | pending=['G1.8'] | rank=
+- gravity-distance-elasticity-by-year | Distance elasticity of Senegal's exports, year by year, against the class benchmarks | ['api.worldbank.org', 'documents.worldbank.org', 'rtais.wto.org', 'www.bceao.int', 'www.cepii.fr', 'www.designoftradeagreements.org', 'www.worldbank.org', 'www.wto.org'] | pending=['G1.8'] | rank=
+- gravity-distance-scatter | Senegal's exports fall with distance, 2024 | ['api.worldbank.org', 'www.cepii.fr'] | pending=['G1.8'] | rank=
+- gravity-partner-residuals | Who buys more than gravity predicts? Senegal's 20 largest markets, 2020-2024 | ['api.worldbank.org', 'documents.worldbank.org', 'rtais.wto.org', 'www.bceao.int', 'www.cepii.fr', 'www.designoftradeagreements.org', 'www.worldbank.org', 'www.wto.org'] | pending=['G1.8'] | rank=
+- gravity-peer-distance-elasticity | How hard does distance bite? Senegal vs peers, 2003-2024 | ['api.worldbank.org', 'www.cepii.fr'] | pending=['G1.8'] | rank=
+- gravity-predicted-vs-observed | Predicted vs observed exports by partner, 2024 | ['api.worldbank.org', 'documents.worldbank.org', 'rtais.wto.org', 'www.bceao.int', 'www.cepii.fr', 'www.designoftradeagreements.org', 'www.worldbank.org', 'www.wto.org'] | pending=['G1.8'] | rank=
+- s1-enrollment | Gross school enrollment by level, latest year | ['api.worldbank.org'] | pending=None | rank=
+- s1-facts-table | Senegal at a glance | ['api.worldbank.org', 'documents.worldbank.org', 'www.bceao.int', 'www.worldbank.org', 'www.wto.org'] | pending=None | rank=
+- s1-growth-decomposition | Why income per person barely grew: GDP vs population, 1960-2025 | ['api.worldbank.org'] | pending=None | rank=
+- s1-hdi-trend | Human Development Index, 1990-2023 | ['api.worldbank.org', 'hdr.undp.org'] | pending=None | rank={"global": 169, "global_n": 193, "regional": 27, "regional_n": 48, "year": 2023, "index": "HDI"}
+- s1-human-development-table | Human development scorecard: Senegal vs Sub-Saharan Africa | ['api.worldbank.org', 'hdr.undp.org'] | pending=None | rank={"global": 169, "global_n": 193, "regional": 27, "regional_n": 48, "year": 2023, "index": "HDI"}
+- s1-income-peers | Real income per person: Senegal vs West African peers, 1960-2025 | ['api.worldbank.org'] | pending=None | rank=
+- s1-income-timeline | Senegal's real income per person, 1960-2025, with key events | ['api.worldbank.org', 'cofeb.bceao.int', 'documents.worldbank.org', 'documents1.worldbank.org', 'search.worldbank.org', 'thedocs.worldbank.org', 'www.bceao.int', 'www.wto.org'] | pending=None | rank=
+- s1-life-expectancy | Life expectancy at birth, 2000-2024 | ['api.worldbank.org'] | pending=None | rank={"global": 161, "global_n": 217, "regional": 6, "regional_n": 48, "year": 2024, "index": "Life expectancy at birth"}
+- s1-literacy | Adult literacy rate, 2000-2024 | ['api.worldbank.org'] | pending=None | rank={"global": 101, "global_n": 108, "regional": 29, "regional_n": 35, "year": 2023, "index": "Adult literacy rate"}
+- s1-phases-table | Five development phases, 1960-2025 | ['api.worldbank.org'] | pending=None | rank=
+- s1-timeline-events | 11 dates that shaped Senegal's economy, 1960-2025 | ['api.worldbank.org', 'cofeb.bceao.int', 'documents.worldbank.org', 'documents1.worldbank.org', 'search.worldbank.org', 'thedocs.worldbank.org', 'www.bceao.int', 'www.wto.org'] | pending=None | rank=
+- s2-bready-pillars | B-READY 2025: the three pillars of the business environment | ['api.worldbank.org'] | pending=None | rank=
+- s2-bready-topics | B-READY 2025: Senegal's scores and ranks on every pillar and topic | ['api.worldbank.org'] | pending=None | rank={"global": 59, "global_n": 100, "regional": 7, "regional_n": 27, "year": 2025, "index": "B-READY International Trade"}
+- s2-cpi-ranks | Senegal's Corruption Perceptions Index score and ranks, 2012-2025 | ['api.worldbank.org', 'images.transparencycdn.org'] | pending=None | rank={"global": 65, "global_n": 182, "regional": 6, "regional_n": 48, "year": 2025, "index": "CPI"}
+- s2-cpi-trend | Corruption Perceptions Index score, 2012-2025 | ['api.worldbank.org', 'images.transparencycdn.org'] | pending=None | rank={"global": 65, "global_n": 182, "regional": 6, "regional_n": 48, "year": 2025, "index": "CPI"}
+- s2-doing-business | Old context: Doing Business 2020 ranks and scores (data year 2019) | ['api.worldbank.org', 'www.worldbank.org'] | pending=None | rank={"global": 123, "global_n": 190, "regional": 16, "regional_n": 48, "year": 2019, "index": "Doing Business 2020 (discontinued)"}
+- s2-gdp-levels | Senegal's GDP in current US dollars and at purchasing power parity, 2005-2025 | ['api.worldbank.org'] | pending=None | rank=
+- s2-gdp-peers | GDP in current US dollars, Senegal and peers, 2005-2025 | ['api.worldbank.org'] | pending=None | rank={"global": 109, "global_n": 200, "regional": 14, "regional_n": 46, "year": 2024, "index": "GDP, current US$"}
+- s2-gdp-per-capita-ppp | GDP per person at purchasing power parity, 2005-2025 | ['api.worldbank.org'] | pending=None | rank={"global": 160, "global_n": 195, "regional": 20, "regional_n": 46, "year": 2024, "index": "GDP per capita, PPP"}
+- s2-gdp-per-capita-usd | GDP per person in current US dollars, 2005-2025 | ['api.worldbank.org'] | pending=None | rank={"global": 168, "global_n": 200, "regional": 20, "regional_n": 46, "year": 2024, "index": "GDP per capita, current US$"}
+- s2-gini | Inequality: Gini index, survey years | ['api.worldbank.org'] | pending=None | rank={"global": 90, "global_n": 151, "regional": 14, "regional_n": 44, "year": 2021, "index": "Gini index"}
+- s2-index-ranks | Senegal on every governance, business and logistics index: global and Sub-Saharan Africa ranks | ['api.worldbank.org', 'images.transparencycdn.org', 'www.worldbank.org'] | pending=None | rank=
+- s2-lpi-components | Logistics Performance Index 2018: overall score and its six components | ['api.worldbank.org'] | pending=None | rank={"global": 141, "global_n": 160, "regional": 28, "regional_n": 39, "year": 2018, "index": "Logistics Performance Index"}
+- s2-lpi-ranks | Senegal's Logistics Performance Index ranks, 2018 | ['api.worldbank.org'] | pending=None | rank={"global": 141, "global_n": 160, "regional": 28, "regional_n": 39, "year": 2018, "index": "Logistics Performance Index"}
+- s2-lpi-trend | Logistics Performance Index overall score, 2007-2023 editions | ['api.worldbank.org'] | pending=None | rank={"global": 141, "global_n": 160, "regional": 28, "regional_n": 39, "year": 2018, "index": "Logistics Performance Index"}
+- s2-macro-ranks | Senegal's size, income and growth: global and Sub-Saharan Africa ranks | ['api.worldbank.org'] | pending=None | rank=
+- s2-poverty-215 | Share of people living on less than $2.15 a day (2017 PPP), survey years | ['api.worldbank.org'] | pending=['G1.6'] | rank={"global": 102, "global_n": 140, "regional": 7, "regional_n": 40, "year": 2021, "index": "Poverty headcount at $2.15 a day (2017 PPP)"}
+- s2-poverty-300 | Share of people living on less than $3.00 a day (2021 PPP), survey years | ['api.worldbank.org'] | pending=['G1.6'] | rank={"global": 114, "global_n": 151, "regional": 11, "regional_n": 44, "year": 2021, "index": "Poverty headcount at $3.00 a day (2021 PPP)"}
+- s2-real-growth | Real GDP growth, 2005-2025 | ['api.worldbank.org'] | pending=None | rank={"global": 45, "global_n": 183, "regional": 17, "regional_n": 46, "year": "2005-2025", "index": "Average real GDP growth"}
+- s2-wgi-radar | Worldwide Governance Indicators, six dimensions, 2025 | ['api.worldbank.org', 'www.worldbank.org'] | pending=None | rank={"global": 119, "global_n": 215, "regional": 10, "regional_n": 48, "year": 2025, "index": "WGI Rule of Law"}
+- s2-wgi-ranks | Senegal's WGI ranks worldwide and in Sub-Saharan Africa, 2025 | ['api.worldbank.org', 'www.worldbank.org'] | pending=None | rank={"global": 119, "global_n": 215, "regional": 10, "regional_n": 48, "year": 2025, "index": "WGI Rule of Law"}
+- s2-wgi-rule-of-law | WGI Rule of Law score, 2005-2025 | ['api.worldbank.org', 'www.worldbank.org'] | pending=None | rank={"global": 119, "global_n": 215, "regional": 10, "regional_n": 48, "year": 2025, "index": "WGI Rule of Law"}
+- s3-baci-vs-wdi | Three measures of Senegal's goods trade: BACI vs WDI, 2003 to 2024 | ['api.worldbank.org', 'comtradeapi.un.org', 'www.cepii.fr'] | pending=None | rank=
+- s3-commodity-shift | Manufactures as a share of goods exports, Senegal vs peers, 2003 to 2024 | ['unctadstat.unctad.org', 'www.cepii.fr'] | pending=None | rank=
+- s3-composition-shift-table | Twenty-year shift in Senegal's goods trade mix, 2003, 2013 and 2024 | ['unctadstat.unctad.org', 'wits.worldbank.org', 'www.cepii.fr'] | pending=None | rank=
+- s3-concentration-table | Does Senegal depend on one or two partners? Concentration measures, 2024 | ['api.worldbank.org', 'www.cepii.fr'] | pending=None | rank=
+- s3-current-account | Current account balance, % of GDP, 2003 to 2023 | ['api.worldbank.org'] | pending=None | rank=
+- s3-export-destinations-blocs | Senegal's goods exports by destination bloc, 2003 to 2024 | ['api.worldbank.org', 'www.cepii.fr'] | pending=None | rank=
+- s3-export-partners | Where Senegal's exports go: top 10 destinations in 2024, share of goods exports | ['comtradeapi.un.org', 'www.cepii.fr'] | pending=None | rank=
+- s3-export-structure | What Senegal exports: goods export shares by broad product group, 2003 to 2024 | ['unctadstat.unctad.org', 'wits.worldbank.org', 'www.cepii.fr'] | pending=None | rank=
+- s3-exports-imports-gdp | Exports and imports of goods and services, % of GDP, 2003 to 2025 | ['api.worldbank.org'] | pending=None | rank=
+- s3-fuel-export-share | Fuels in Senegal's exports: BACI 2003 to 2024 and Senegal's own report to 2025 | ['comtradeapi.un.org', 'www.cepii.fr'] | pending=None | rank=
+- s3-fuel-exports-comtrade | Senegal's reported fuel exports by product, 2023 to 2025 (Senegal's own Comtrade report) | ['comtradeapi.un.org'] | pending=None | rank=
+- s3-goods-balance-peers | Goods trade balance, % of GDP, Senegal vs peers, 2003 onward | ['api.worldbank.org'] | pending=None | rank=
+- s3-goods-balance | Senegal's goods trade: exports, imports and balance, 2003 to 2023 | ['api.worldbank.org'] | pending=None | rank=
+- s3-import-partners | Where Senegal's imports come from: top 10 sources in 2024, share of goods imports | ['comtradeapi.un.org', 'www.cepii.fr'] | pending=None | rank=
+- s3-import-structure | What Senegal imports: goods import shares by broad product group, 2003 to 2024 | ['unctadstat.unctad.org', 'wits.worldbank.org', 'www.cepii.fr'] | pending=None | rank=
+- s3-openness-rank | Openness rank, 2024 (1 = most open) | ['api.worldbank.org'] | pending=None | rank=
+- s3-openness | Trade openness, (exports + imports) / GDP, 2003 to 2025 | ['api.worldbank.org'] | pending=None | rank={"global": 107, "global_n": 172, "regional": 18, "regional_n": 42, "year": 2024, "index": "Trade openness (X+M)/GDP, 1 = most open"}
+- s3-partner-hhi-exports | Export partner concentration (HHI), Senegal vs peers, 2003 to 2024 | ['api.worldbank.org', 'www.cepii.fr'] | pending=None | rank={"global": 62, "global_n": 212, "regional": 8, "regional_n": 48, "year": 2024, "index": "Export partner HHI, 1 = most diversified"}
+- s3-partner-hhi-imports | Import partner concentration (HHI), Senegal vs peers, 2003 to 2024 | ['api.worldbank.org', 'www.cepii.fr'] | pending=None | rank={"global": 19, "global_n": 212, "regional": 1, "regional_n": 48, "year": 2024, "index": "Import partner HHI, 1 = most diversified"}
+- s3-partner-shares | Share of Senegal's goods exports going to its top 6 destinations of 2024, 2003 to 2024 | ['www.cepii.fr'] | pending=None | rank=
+- s3-services-balance-peers | Services trade balance, % of GDP, Senegal vs peers, 2003 onward | ['api.worldbank.org'] | pending=None | rank=
+- s3-services-balance | Senegal's services trade: exports, imports and balance, 2003 to 2023 | ['api.worldbank.org'] | pending=None | rank=
+- s3-services-share | Services as a share of total exports of goods and services, 2003 onward | ['api.worldbank.org'] | pending=None | rank=
+- s3-structure-2025-comtrade | Export shares by broad group: BACI 2024 vs Senegal's own Comtrade report, 2024 and 2025 | ['comtradeapi.un.org', 'wits.worldbank.org', 'www.cepii.fr'] | pending=None | rank=
+- s3-top-exports | Senegal's top 10 export products (HS4), 2024, with their shares in 2003, 2013, 2024 | ['wits.worldbank.org', 'www.cepii.fr'] | pending=None | rank=
+- s3-top-imports | Senegal's top 10 import products (HS4), 2024, with their shares in 2003, 2013, 2024 | ['wits.worldbank.org', 'www.cepii.fr'] | pending=None | rank=
+- s4-abundance-ratios | Factor abundance, 2023: share of world factor supply over share of world GDP | ['api.worldbank.org', 'dataverse.nl'] | pending=None | rank=
+- s4-capital-per-worker-trend | Capital deepening: capital per worker, index 2003 = 100 | ['dataverse.nl'] | pending=None | rank=
+- s4-capital-per-worker | Capital per worker, 2023: Senegal, peers, region and world | ['api.worldbank.org', 'dataverse.nl'] | pending=None | rank={"global": 147, "global_n": 175, "regional": 21, "regional_n": 45, "year": 2023, "index": "capital per worker (PWT 11.0, 1 = most capital per worker)"}
+- s4-chapter-detail | What is inside Senegal's main RCA chapters, 2023 | ['www.cepii.fr'] | pending=None | rank=
+- s4-endowments-table | Endowment scorecard: is Senegal labour-abundant, capital-abundant or resource-rich? | ['api.worldbank.org', 'dataverse.nl', 'www.cepii.fr'] | pending=None | rank=
+- s4-fuel-share | Fuels (HS 27) as a share of goods exports, 2003 to 2024 | ['www.cepii.fr'] | pending=None | rank=
+- s4-rca-broad-groups | RCA by broad product group, 2023 | ['unctadstat.unctad.org', 'wits.worldbank.org', 'www.cepii.fr'] | pending=None | rank=
+- s4-rca-fuels-effect | Oil in the denominator: Senegal's non-fuel RCA with and without HS 27, 2024 | ['www.cepii.fr'] | pending=None | rank=
+- s4-rca-heatmap | Revealed comparative advantage by HS chapter, Senegal and peers | ['www.cepii.fr'] | pending=None | rank=
+- s4-rca-senegal-trend | Senegal's RCA by broad product group, 2003 to 2024 | ['unctadstat.unctad.org', 'wits.worldbank.org', 'www.cepii.fr'] | pending=None | rank=
+- s4-rca-shift-table | Where Senegal's comparative advantage moved, 2013 to 2023 (and 2024) | ['www.cepii.fr'] | pending=None | rank=
+- s4-resource-rents | Natural resource rents, % of GDP, 2003 to 2021 | ['api.worldbank.org'] | pending=None | rank={"global": 73, "global_n": 197, "regional": 33, "regional_n": 46, "year": 2021, "index": "natural resource rents % of GDP (WDI, 1 = highest share)"}
+- s4-top5-peers | Top five industries by RCA, Senegal and peers, 2023 | ['www.cepii.fr'] | pending=None | rank=
+- s4-top5-rca | Senegal's top five industries by RCA, 2024 (Problem Set 1 method) | ['api.worldbank.org', 'www.cepii.fr'] | pending=None | rank=
+- s5-eora-gap-check | Is gold the export Eora misses? Eora export totals vs WDI and BACI gold exports, 2015 | ['api.worldbank.org', 'worldmrio.com', 'www.cepii.fr'] | pending=None | rank=
+- s5-eora-peers-split | Backward vs forward participation, Senegal and peers, 2015 (UNCTAD-Eora) | ['worldmrio.com'] | pending=None | rank=
+- s5-eora-peers | GVC participation of Senegal and its peers, 1990-2015 (UNCTAD-Eora, the only source with Ghana and Mali) | ['api.worldbank.org', 'worldmrio.com'] | pending=None | rank=
+- s5-export-coverage | Data quality check: each GVC source's gross exports as a share of WDI exports of goods and services | ['api.worldbank.org', 'sdmx.oecd.org', 'worldmrio.com'] | pending=None | rank=
+- s5-foreign-content-share | Foreign value added as a share of gross exports, 1995-2022 (OECD TiVA) | ['api.worldbank.org', 'sdmx.oecd.org'] | pending=None | rank=
+- s5-forward-foreign-industries | Where Senegal's forward participation goes: foreign exporting industries that carry Senegalese value added, 2022 (OECD TiVA) | ['sdmx.oecd.org'] | pending=None | rank=
+- s5-forwardness-country | Upstream or downstream? World Bank forwardness index for Senegal and Côte d'Ivoire on two input-output tables | ['wits.worldbank.org'] | pending=None | rank={"global": 47, "global_n": 80, "regional": 8, "regional_n": 8, "year": 2022, "index": "World Bank forwardness, OECD tables (1 = most upstream)"}
+- s5-forwardness-sectors | Upstream or downstream by sector: World Bank forwardness index, Senegal, 2022 (OECD tables) | ['wits.worldbank.org'] | pending=None | rank=
+- s5-participation-sen-civ | GVC participation, backward vs forward, Senegal and Côte d'Ivoire, 1995-2022 (OECD TiVA) | ['sdmx.oecd.org', 'www.bceao.int'] | pending=None | rank=
+- s5-rank-table | GVC participation ranks, 2022 (OECD TiVA, 1 = highest) | ['api.worldbank.org', 'sdmx.oecd.org'] | pending=None | rank={"global": 54, "global_n": 80, "regional": 4, "regional_n": 8, "year": 2022, "index": "GVC participation (OECD TiVA)"}
+- s5-sectors-foreign-content | Export share and foreign content of Senegal's top 10 export industries, 2022 (OECD TiVA) | ['sdmx.oecd.org'] | pending=None | rank=
+- s5-sectors-table | Senegal's top 10 export industries and their foreign content, 2022 (OECD TiVA) | ['sdmx.oecd.org', 'www.cepii.fr'] | pending=None | rank=
+- s5-sources-disagree | The sources disagree on Senegal's position: four readings in 2015 and the latest OECD-based readings | ['api.worldbank.org', 'sdmx.oecd.org', 'wits.worldbank.org', 'worldmrio.com'] | pending=None | rank=
+- s5-ssa-participation | GVC participation of the 8 Sub-Saharan economies in TiVA, 2022 | ['api.worldbank.org', 'sdmx.oecd.org'] | pending=None | rank=
+- s5-value-added-vs-gross | Senegal's gross exports split into domestic and foreign value added, 1995-2022 (OECD TiVA) | ['sdmx.oecd.org', 'www.bceao.int'] | pending=None | rank=
+- s5-wb-sectors-table | Most GVC-integrated sectors of Senegal, 2022 (World Bank GVC database, OECD tables) | ['wits.worldbank.org'] | pending=None | rank=
+- s6-debt-share-stock | Debt share of the inward FDI stock, 2003-2024 | ['api.imf.org', 'www.bceao.int'] | pending=None | rank=
+- s6-fdi-motives | What foreign firms are looking for in Senegal | ['api.imf.org', 'www.bceao.int'] | pending=None | rank=
+- s6-flows-by-sector | Where FDI went in 2024: net FDI flows by sector | ['api.worldbank.org', 'www.bceao.int'] | pending=None | rank=
+- s6-greenfield-ma-peers | Greenfield against M&A, Senegal and peers, 2016-2025 | ['api.worldbank.org', 'unctad.org'] | pending=None | rank={"global": 37, "global_n": 142, "regional": 16, "regional_n": 41, "year": "2016-2025", "index": "Announced greenfield value, % of GDP (1 = highest)"}
+- s6-greenfield-ma | Greenfield projects and cross-border acquisitions in Senegal, 2003-2025 | ['unctad.org'] | pending=None | rank=
+- s6-inflows-by-instrument | Senegal's FDI inflows by instrument, 2003-2024 | ['api.imf.org', 'api.worldbank.org', 'unctadstat-api.unctad.org', 'www.bceao.int'] | pending=None | rank=
+- s6-inflows-gdp | FDI inflows relative to GDP, 2003-2025 (2025 preliminary) | ['api.worldbank.org', 'unctadstat-api.unctad.org', 'www.imf.org'] | pending=None | rank={"global": 8, "global_n": 144, "regional": 4, "regional_n": 40, "year": 2024, "index": "FDI inflows, % of GDP (1 = highest)"}
+- s6-inflows-usd | FDI inflows into Senegal, 2003-2025, million US dollars | ['unctadstat-api.unctad.org', 'www.imf.org'] | pending=None | rank=
+- s6-inward-stock-gdp | Inward FDI stock relative to GDP, 2003-2025 (2025 preliminary) | ['api.imf.org', 'api.worldbank.org', 'unctadstat-api.unctad.org'] | pending=None | rank={"global": 35, "global_n": 144, "regional": 10, "regional_n": 41, "year": 2024, "index": "Inward FDI stock, % of GDP (1 = highest)"}
+- s6-outflows-gdp | Senegal's FDI outflows relative to GDP, 2003-2025 (2025 preliminary) | ['api.worldbank.org', 'unctadstat-api.unctad.org'] | pending=None | rank={"global": 71, "global_n": 124, "regional": 11, "regional_n": 31, "year": "2015-2024", "index": "FDI outflows, % of GDP, ten-year average (1 = highest)"}
+- s6-outward-destinations | Where Senegal invests abroad: Senegal's report (end-2022) and partners' reports (end-2024) | ['api.imf.org', 'unctad.org'] | pending=None | rank=
+- s6-outward-stock-gdp | Senegal's outward FDI stock relative to GDP, 2003-2025 (2025 preliminary) | ['api.imf.org', 'api.worldbank.org', 'unctadstat-api.unctad.org'] | pending=None | rank={"global": 86, "global_n": 129, "regional": 12, "regional_n": 32, "year": 2024, "index": "Outward FDI stock, % of GDP (1 = highest)"}
+- s6-rank-exclusions | The rank rule: who is left out of the FDI ranks, and why | ['api.worldbank.org', 'unctad.org'] | pending=None | rank=
+- s6-rank-table | Senegal's FDI ranks, worldwide and in Sub-Saharan Africa | ['api.worldbank.org', 'unctad.org', 'unctadstat-api.unctad.org'] | pending=None | rank={"global": 8, "global_n": 144, "regional": 4, "regional_n": 40, "year": 2024, "index": "FDI inflows, % of GDP (1 = highest)"}
+- s6-stock-by-source | Who holds FDI in Senegal: Senegal's report (end-2022) and partners' reports (end-2024) | ['api.imf.org', 'sdmx.oecd.org', 'unctad.org'] | pending=None | rank=
+- s6-stock-source-mirror | The same stock seen from both sides, end-2022 | ['api.imf.org', 'sdmx.oecd.org', 'unctad.org'] | pending=None | rank=
+- s6-stock-source-trend | Senegal's inward FDI stock by investor economy, 2011-2022 | ['api.imf.org'] | pending=None | rank=
+- s7-agreements | Senegal's trade agreements: partners, dates and scope | ['au-afcfta.org', 'au.int', 'cofeb.bceao.int', 'investmentpolicy.unctad.org', 'ptadb.wto.org', 'rtais.wto.org', 'www.bceao.int', 'www.designoftradeagreements.org', 'www.govinfo.gov', 'www.wto.org'] | pending=['G1.9'] | rank=
+- s7-bits-fdi-sources | Do Senegal's biggest investors have a BIT? Top 10 sources of FDI stock, 2022 | ['api.imf.org', 'investmentpolicy.unctad.org'] | pending=None | rank=
+- s7-bits-table | Senegal's bilateral investment treaties: 29 signed, 21 in force | ['api.worldbank.org', 'investmentpolicy.unctad.org'] | pending=None | rank=
+- s7-bits-timeline | Bilateral investment treaties signed and in force, 1962 to 2026 | ['investmentpolicy.unctad.org'] | pending=None | rank=
+- s7-bloc-members | West African bloc membership and the common tariff, November 2026 | ['au-afcfta.org', 'au.int', 'cofeb.bceao.int', 'rtais.wto.org', 'www.bceao.int', 'www.ecowas.int', 'www.wto.org'] | pending=['G1.9'] | rank=
+- s7-bound-applied | Bound versus applied tariffs, Senegal and peers | ['www.wto.org'] | pending=None | rank=
+- s7-cet-bands | Senegal's tariff by ECOWAS common external tariff band, 2025 | ['www.wto.org'] | pending=None | rank=
+- s7-integration-stages | How far each bloc has integrated: the integration ladder | ['au-afcfta.org', 'cofeb.bceao.int', 'investmentpolicy.unctad.org', 'rtais.wto.org', 'www.bceao.int', 'www.designoftradeagreements.org', 'www.ecowas.int', 'www.wto.org'] | pending=['G1.9'] | rank=
+- s7-investment-provisions | Other treaties with investment provisions: 15 listed by UNCTAD | ['investmentpolicy.unctad.org', 'unctad.org'] | pending=None | rank=
+- s7-market-access | Duties Senegal's exports face in its top 5 markets for each product group | ['www.wto.org'] | pending=None | rank=
+- s7-ntm-chapters | Non-tariff measures by type, Senegal and peers (latest UNCTAD inventory) | ['wits.worldbank.org'] | pending=None | rank=
+- s7-ntm-coverage | How much trade non-tariff measures touch, Senegal and peers (latest UNCTAD inventory) | ['wits.worldbank.org'] | pending=None | rank=
+- s7-ntm-sectors | Where Senegal's non-tariff measures bite: imports by sector, 2012 | ['wits.worldbank.org'] | pending=None | rank=
+- s7-restrictions | Trade and investment restrictions and controversies, newest first | ['cofeb.bceao.int', 'unctad.org', 'www.bceao.int', 'www.ecowas.int', 'www.govinfo.gov', 'www.wto.org'] | pending=['G1.9'] | rank=
+- s7-sez-regime | Senegal's special economic zones and investment incentives, from export zones to the 2025 code | ['au-afcfta.org', 'faolex.fao.org', 'unctad.org', 'www.bceao.int', 'www.wto.org'] | pending=['G1.9'] | rank=
+- s7-tariff-peers | Average MFN applied tariff, Senegal and peers, 2025 | ['api.worldbank.org', 'www.wto.org'] | pending=None | rank={"global": 95, "global_n": 132, "regional": 10, "regional_n": 36, "year": 2025, "index": "MFN applied simple average tariff, all products (1 = lowest)"}
+- s7-tariff-ranks | Senegal's tariff ranks, worldwide and in Sub-Saharan Africa | ['api.worldbank.org', 'www.wto.org'] | pending=None | rank={"global": 95, "global_n": 132, "regional": 10, "regional_n": 36, "year": 2025, "index": "MFN applied simple average tariff, all products (1 = lowest)"}
+- s9-current-account | The current account swing: Senegal, 2010-2025, three sources and the World Bank's forecast to 2028 | ['api.worldbank.org', 'thedocs.worldbank.org', 'www.bceao.int', 'www.imf.org'] | pending=None | rank={"global": 96, "global_n": 192, "regional": 15, "regional_n": 47, "year": 2025, "index": "Current account balance, % of GDP, IMF WEO (1 = largest surplus)"}
+- s9-debt | Oil arrived into a debt crisis: general government gross debt, 2010-2025, with the World Bank's line to 2028 | ['api.worldbank.org', 'thedocs.worldbank.org', 'www.imf.org'] | pending=None | rank={"global": 181, "global_n": 190, "regional": 45, "regional_n": 46, "year": 2025, "index": "General government gross debt, % of GDP, IMF WEO (1 = lowest)"}
+- s9-export-mix | Oil arrives in the export mix: Senegal's goods exports by product, 2019-2025 | ['comtradeapi.un.org', 'www.cepii.fr'] | pending=None | rank=
+- s9-fiscal-balance | No windfall in the budget yet: revenue and the overall balance, Senegal, 2010-2025, World Bank line to 2028 | ['thedocs.worldbank.org', 'www.imf.org'] | pending=None | rank=
+- s9-growth-split | Growth with and without oil: Senegal's real GDP growth, 2010-2025, and the World Bank's outlook to 2028 | ['api.worldbank.org', 'documents.worldbank.org', 'thedocs.worldbank.org', 'www.imf.org'] | pending=None | rank={"global": 22, "global_n": 193, "regional": 8, "regional_n": 47, "year": 2025, "index": "Real GDP growth, IMF WEO (1 = fastest)"}
+- s9-inflation-gap | The Dutch disease price channel: inflation gap with the euro area, 2010-2025 | ['api.worldbank.org', 'www.imf.org'] | pending=None | rank={"global": 46, "global_n": 193, "regional": 11, "regional_n": 47, "year": 2025, "index": "Inflation, average consumer prices, IMF WEO (1 = lowest)"}
+- s9-monthly-ramp | The ramp-up month by month: Senegal's oil and gas exports, Jan 2023 to Sep 2026 (ANSD) | ['www.ansd.sn', 'www.bceao.int'] | pending=None | rank=
+- s9-monthly-tonnes | Volumes, not just values: crude and LNG exports and crude imports by month, Jan 2023 to Sep 2026 (ANSD) | ['documents.worldbank.org', 'www.ansd.sn'] | pending=None | rank=
+- s9-oil-destinations | Where the first crude went, 2024: crude oil and fish exports by destination (BACI) | ['api.worldbank.org', 'www.bceao.int', 'www.cepii.fr'] | pending=None | rank=
+- s9-rer-under-peg | The peg twist: Senegal's effective and bilateral real exchange rates, 2010-2025 | ['api.worldbank.org', 'www.imf.org'] | pending=None | rank={"global": null, "global_n": 0, "regional": 25, "regional_n": 42, "year": 2025, "index": "Real effective exchange rate change 2022-2025, IMF Africa REO (1 = smallest real appreciation, Sub-Saharan Africa only)"}
+- s9-sector-shares | Is anything moving out of farms and factories? Value added shares of GDP, Senegal, 2010-2025 | ['api.worldbank.org'] | pending=None | rank=
+- s9-timeline | From discovery to first oil and a debt crisis: the dated events behind the case study | ['cofeb.bceao.int', 'documents.worldbank.org', 'www.ansd.sn', 'www.bceao.int', 'www.imf.org'] | pending=None | rank=
+- s9-waemu-inflation | Inflation across the CFA franc zone: WAEMU countries, 2023-2025 averages and September 2026 | ['www.bceao.int'] | pending=None | rank=
+- s9-what-to-watch | What to watch: the indicators that would show Dutch disease, and where they stand | ['api.worldbank.org', 'comtradeapi.un.org', 'thedocs.worldbank.org', 'www.ansd.sn', 'www.bceao.int', 'www.imf.org'] | pending=None | rank=
+
+# Source domains used (domain -> number of charts)
+
+- api.imf.org: 10  e.g. ['s6-debt-share-stock', 's6-fdi-motives', 's6-inflows-by-instrument', 's6-inward-stock-gdp']
+- api.worldbank.org: 84  e.g. ['gravity-coefficients', 'gravity-distance-elasticity-by-year', 'gravity-distance-scatter', 'gravity-partner-residuals']
+- au-afcfta.org: 4  e.g. ['s7-agreements', 's7-bloc-members', 's7-integration-stages', 's7-sez-regime']
+- au.int: 2  e.g. ['s7-agreements', 's7-bloc-members']
+- cofeb.bceao.int: 7  e.g. ['s1-income-timeline', 's1-timeline-events', 's7-agreements', 's7-bloc-members']
+- comtradeapi.un.org: 8  e.g. ['s3-baci-vs-wdi', 's3-export-partners', 's3-fuel-export-share', 's3-fuel-exports-comtrade']
+- dataverse.nl: 4  e.g. ['s4-abundance-ratios', 's4-capital-per-worker', 's4-capital-per-worker-trend', 's4-endowments-table']
+- documents.worldbank.org: 10  e.g. ['gravity-coefficients', 'gravity-distance-elasticity-by-year', 'gravity-partner-residuals', 'gravity-predicted-vs-observed']
+- documents1.worldbank.org: 2  e.g. ['s1-income-timeline', 's1-timeline-events']
+- faolex.fao.org: 1  e.g. ['s7-sez-regime']
+- hdr.undp.org: 2  e.g. ['s1-hdi-trend', 's1-human-development-table']
+- images.transparencycdn.org: 3  e.g. ['s2-cpi-ranks', 's2-cpi-trend', 's2-index-ranks']
+- investmentpolicy.unctad.org: 6  e.g. ['s7-agreements', 's7-bits-fdi-sources', 's7-bits-table', 's7-bits-timeline']
+- ptadb.wto.org: 1  e.g. ['s7-agreements']
+- rtais.wto.org: 7  e.g. ['gravity-coefficients', 'gravity-distance-elasticity-by-year', 'gravity-partner-residuals', 'gravity-predicted-vs-observed']
+- sdmx.oecd.org: 12  e.g. ['s5-export-coverage', 's5-foreign-content-share', 's5-forward-foreign-industries', 's5-participation-sen-civ']
+- search.worldbank.org: 2  e.g. ['s1-income-timeline', 's1-timeline-events']
+- thedocs.worldbank.org: 7  e.g. ['s1-income-timeline', 's1-timeline-events', 's9-current-account', 's9-debt']
+- unctad.org: 10  e.g. ['s6-greenfield-ma', 's6-greenfield-ma-peers', 's6-outward-destinations', 's6-rank-exclusions']
+- unctadstat-api.unctad.org: 7  e.g. ['s6-inflows-by-instrument', 's6-inflows-gdp', 's6-inflows-usd', 's6-inward-stock-gdp']
+- unctadstat.unctad.org: 6  e.g. ['s3-commodity-shift', 's3-composition-shift-table', 's3-export-structure', 's3-import-structure']
+- wits.worldbank.org: 15  e.g. ['s3-composition-shift-table', 's3-export-structure', 's3-import-structure', 's3-structure-2025-comtrade']
+- worldmrio.com: 5  e.g. ['s5-eora-gap-check', 's5-eora-peers', 's5-eora-peers-split', 's5-export-coverage']
+- www.ansd.sn: 4  e.g. ['s9-monthly-ramp', 's9-monthly-tonnes', 's9-timeline', 's9-what-to-watch']
+- www.bceao.int: 24  e.g. ['gravity-coefficients', 'gravity-distance-elasticity-by-year', 'gravity-partner-residuals', 'gravity-predicted-vs-observed']
+- www.cepii.fr: 36  e.g. ['gravity-coefficients', 'gravity-distance-elasticity-by-year', 'gravity-distance-scatter', 'gravity-partner-residuals']
+- www.designoftradeagreements.org: 6  e.g. ['gravity-coefficients', 'gravity-distance-elasticity-by-year', 'gravity-partner-residuals', 'gravity-predicted-vs-observed']
+- www.ecowas.int: 3  e.g. ['s7-bloc-members', 's7-integration-stages', 's7-restrictions']
+- www.govinfo.gov: 2  e.g. ['s7-agreements', 's7-restrictions']
+- www.imf.org: 10  e.g. ['s6-inflows-gdp', 's6-inflows-usd', 's9-current-account', 's9-debt']
+- www.worldbank.org: 10  e.g. ['gravity-coefficients', 'gravity-distance-elasticity-by-year', 'gravity-partner-residuals', 'gravity-predicted-vs-observed']
+- www.wto.org: 17  e.g. ['gravity-coefficients', 'gravity-distance-elasticity-by-year', 'gravity-partner-residuals', 'gravity-predicted-vs-observed']

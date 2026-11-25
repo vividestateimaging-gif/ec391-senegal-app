@@ -1,0 +1,151 @@
+{
+ "id": "s3-import-partners",
+ "title": "Where Senegal's imports come from: top 10 sources in 2024, share of goods imports",
+ "type": "bar",
+ "x_label": "Partner (ranked by BACI imports in the latest year)",
+ "y_label": "Share of Senegal's goods imports, %",
+ "units": "percent of goods imports",
+ "data": {
+  "series": [
+   {
+    "name": "BACI 2024",
+    "iso3": "SEN",
+    "x": [
+     "China",
+     "France",
+     "Russian Federation",
+     "India",
+     "Belgium",
+     "United Arab Emirates",
+     "Nigeria",
+     "Spain",
+     "Türkiye",
+     "Nicaragua"
+    ],
+    "x_iso3": [
+     "CHN",
+     "FRA",
+     "RUS",
+     "IND",
+     "BEL",
+     "ARE",
+     "NGA",
+     "ESP",
+     "TUR",
+     "NIC"
+    ],
+    "y": [
+     17.7188,
+     9.1272,
+     6.7201,
+     4.8684,
+     4.5601,
+     4.5548,
+     3.3036,
+     3.1806,
+     3.1726,
+     2.7061
+    ]
+   },
+   {
+    "name": "BACI 2013",
+    "iso3": "SEN",
+    "x": [
+     "China",
+     "France",
+     "Russian Federation",
+     "India",
+     "Belgium",
+     "United Arab Emirates",
+     "Nigeria",
+     "Spain",
+     "Türkiye",
+     "Nicaragua"
+    ],
+    "x_iso3": [
+     "CHN",
+     "FRA",
+     "RUS",
+     "IND",
+     "BEL",
+     "ARE",
+     "NGA",
+     "ESP",
+     "TUR",
+     "NIC"
+    ],
+    "y": [
+     9.2333,
+     13.1711,
+     0.8694,
+     6.1285,
+     3.2652,
+     1.312,
+     8.9776,
+     4.3421,
+     2.5759,
+     0.0007
+    ]
+   },
+   {
+    "name": "Senegal's own report 2024 (Comtrade)",
+    "iso3": "SEN",
+    "x": [
+     "China",
+     "France",
+     "Russian Federation",
+     "India",
+     "Belgium",
+     "United Arab Emirates",
+     "Nigeria",
+     "Spain",
+     "Türkiye",
+     "Nicaragua"
+    ],
+    "x_iso3": [
+     "CHN",
+     "FRA",
+     "RUS",
+     "IND",
+     "BEL",
+     "ARE",
+     "NGA",
+     "ESP",
+     "TUR",
+     "NIC"
+    ],
+    "y": [
+     11.8127,
+     9.8909,
+     8.3585,
+     4.5846,
+     5.5911,
+     5.6676,
+     4.5394,
+     2.6754,
+     3.286,
+     3.3165
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB",
+   "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UN Comtrade public preview, Senegal as reporter (imports by partner 2024)",
+   "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&flowCode=M&cmdCode=TOTAL&includeDesc=true",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. 2024 is the least complete BACI year. BACI import values come mostly from partners' export reports and exceed Senegal's customs figures (see the data-quality chart). The third series is Senegal's own 2024 report to UN Comtrade (imports CIF), so shares, not levels, are the fair comparison. Main products by source in 2024, as a share of imports from that source: China: machinery and electrical equipment 23%, textiles and clothing 14% | France: machinery and electrical equipment 18%, mineral fuels and oils 14% | Russian Federation: mineral fuels and oils 86%, vegetable products 9% | India: vegetable products 26%, machinery and electrical equipment 16% | Belgium: mineral fuels and oils 69%, transport equipment 9% | United Arab Emirates: mineral fuels and oils 65%, machinery and electrical equipment 13% | Nigeria: mineral fuels and oils 94%, processed food, beverages and tobacco 2% | Spain: mineral fuels and oils 40%, machinery and electrical equipment 14% | Türkiye: machinery and electrical equipment 27%, base metals and articles 18% | Nicaragua: mineral fuels and oils 98%, processed food, beverages and tobacco 2%.",
+ "takeaway": "The top 10 sources supplied 59.9% of imports in 2024. China led with 17.7% (vs 9.2% in 2013), then France with 9.1%. China is 17.7% of imports in BACI but 11.8% in Senegal's own report (2.51 vs 1.35 billion USD). The largest single piece of the gap between BACI and Senegal's own 2024 import report is China: 1.16 of the 2.78 billion USD total, or 42%.",
+ "rubric_rows": [
+  "3.4"
+ ],
+ "script": "analysis/s3/partners.py",
+ "section": "3"
+}

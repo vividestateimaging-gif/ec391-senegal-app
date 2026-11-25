@@ -1,0 +1,28 @@
+{
+  "_verified": "Bloc membership verified by T1.5 on 2026-11-07 from official sources: ECOWAS Commission press statement of 29 Jan 2025 and communiques of 27 Nov 2025, 28 Jan 2026 and 19 Jul 2026 (ecowas.int), BCEAO UMOA page and BCEAO chronology (bceao.int), WTO RTA database export. 'blocs' lists CURRENT membership as of 2026-11-07. Use 'ecowas_exit' for years before 2025, when Burkina Faso, Mali and Niger were still ECOWAS members. Full detail, quotes and URLs: data/clean/policy_blocs.csv.",
+  "focus": "SEN",
+  "default_peers": ["CIV", "GHA", "MLI"],
+  "regional_aggregate": {"code": "SSF", "name": "Sub-Saharan Africa", "source": "World Bank WDI aggregate"},
+  "bloc_facts": {
+    "WAEMU": {"members": ["BEN", "BFA", "CIV", "GNB", "MLI", "NER", "SEN", "TGO"], "treaty_signed": "1994-01-10", "treaty_in_force": "1994-08-01", "customs_union_in_force": "2000-01-01", "integration_stage": "customs union and monetary union (CFA franc, BCEAO)", "source": "BCEAO, Presentation de l'UMOA (retrieved 2026-11-07) and Chronologie des evenements marquants de l'histoire de la BCEAO et de l'UMOA (Oct 2025); WTO RTA database RTA 97"},
+    "ECOWAS": {"members": ["BEN", "CIV", "CPV", "GHA", "GIN", "GMB", "GNB", "LBR", "NGA", "SEN", "SLE", "TGO"], "revised_treaty_signed": "1993-07-24", "in_force_wto_rta": "1995-08-23", "integration_stage": "customs union (goods), notified to the WTO under GATT Art. XXIV", "source": "WTO RTA database RTA 36 (export 2026-11-07); ECOWAS press statement 29 Jan 2025 for the three exits"},
+    "AES": {"members": ["BFA", "MLI", "NER"], "created": "2023-09-16", "source": "BCEAO chronology (Oct 2025)"}
+  },
+  "countries": {
+    "SEN": {"name": "Senegal", "blocs": ["WAEMU", "ECOWAS"], "verified": "Member of WAEMU and ECOWAS. Source: BCEAO UMOA page; WTO RTA database. Retrieved 2026-11-07."},
+    "BEN": {"name": "Benin", "blocs": ["WAEMU", "ECOWAS"], "verified": "Member of WAEMU and ECOWAS. Source: BCEAO UMOA page; WTO RTA database. Retrieved 2026-11-07."},
+    "BFA": {"name": "Burkina Faso", "blocs": ["WAEMU", "AES"], "ecowas_exit": "2025-01-29", "verified": "Left ECOWAS effective 29 Jan 2025; still in WAEMU; AES member since 16 Sep 2023. Source: ECOWAS press statement 29 Jan 2025; BCEAO chronology; BCEAO UMOA page. Retrieved 2026-11-07."},
+    "CIV": {"name": "Côte d'Ivoire", "blocs": ["WAEMU", "ECOWAS"], "verified": "Member of WAEMU and ECOWAS. Source: BCEAO UMOA page; WTO RTA database. Retrieved 2026-11-07."},
+    "GNB": {"name": "Guinea-Bissau", "blocs": ["WAEMU", "ECOWAS"], "waemu_joined": "1997-05-02", "ecowas_suspended_since": "2025-11-27", "verified": "WAEMU member since 2 May 1997. ECOWAS member, suspended from all ECOWAS decision-making bodies since 27 Nov 2025; no lifting found in ECOWAS communiques up to the 19 Jul 2026 summit (elections set for 6 Dec 2026). Source: BCEAO chronology; ECOWAS MSC communique 27 Nov 2025; ECOWAS final communique 19 Jul 2026. Retrieved 2026-11-07."},
+    "MLI": {"name": "Mali", "blocs": ["WAEMU", "AES"], "ecowas_exit": "2025-01-29", "verified": "Left ECOWAS effective 29 Jan 2025; still in WAEMU; AES member since 16 Sep 2023. Source: ECOWAS press statement 29 Jan 2025; BCEAO chronology; BCEAO UMOA page. Retrieved 2026-11-07."},
+    "NER": {"name": "Niger", "blocs": ["WAEMU", "AES"], "ecowas_exit": "2025-01-29", "verified": "Left ECOWAS effective 29 Jan 2025; still in WAEMU; AES member since 16 Sep 2023. Source: ECOWAS press statement 29 Jan 2025; BCEAO chronology; BCEAO UMOA page. Retrieved 2026-11-07."},
+    "TGO": {"name": "Togo", "blocs": ["WAEMU", "ECOWAS"], "verified": "Member of WAEMU and ECOWAS. Source: BCEAO UMOA page; WTO RTA database. Retrieved 2026-11-07."},
+    "CPV": {"name": "Cabo Verde", "blocs": ["ECOWAS"], "verified": "ECOWAS member (not WAEMU). Source: WTO RTA database; BCEAO UMOA page. Retrieved 2026-11-07."},
+    "GMB": {"name": "The Gambia", "blocs": ["ECOWAS"], "verified": "ECOWAS member (not WAEMU). Source: WTO RTA database; BCEAO UMOA page. Retrieved 2026-11-07."},
+    "GHA": {"name": "Ghana", "blocs": ["ECOWAS"], "verified": "ECOWAS member (not WAEMU). Source: WTO RTA database; BCEAO UMOA page. Retrieved 2026-11-07."},
+    "GIN": {"name": "Guinea", "blocs": ["ECOWAS"], "verified": "ECOWAS member. Suspended after the September 2021 coup; ECOWAS lifted all residual sanctions and fully reintegrated Guinea in all decision-making organs on 28 Jan 2026. Source: ECOWAS communique on the Republic of Guinea, Abuja, 28 Jan 2026. Retrieved 2026-11-07."},
+    "LBR": {"name": "Liberia", "blocs": ["ECOWAS"], "verified": "ECOWAS member (not WAEMU). Source: WTO RTA database; BCEAO UMOA page. Retrieved 2026-11-07."},
+    "NGA": {"name": "Nigeria", "blocs": ["ECOWAS"], "verified": "ECOWAS member (not WAEMU). Source: WTO RTA database; BCEAO UMOA page. Retrieved 2026-11-07."},
+    "SLE": {"name": "Sierra Leone", "blocs": ["ECOWAS"], "verified": "ECOWAS member (not WAEMU). Source: WTO RTA database; BCEAO UMOA page. Retrieved 2026-11-07."}
+  }
+}

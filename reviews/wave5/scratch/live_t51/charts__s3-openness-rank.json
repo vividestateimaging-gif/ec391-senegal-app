@@ -1,0 +1,94 @@
+{
+ "id": "s3-openness-rank",
+ "title": "Openness rank, 2024 (1 = most open)",
+ "type": "table",
+ "units": "percent of GDP and rank",
+ "data": {
+  "columns": [
+   "Economy",
+   "ISO3",
+   "Year",
+   "Trade, % of GDP",
+   "Global rank (of N)",
+   "Sub-Saharan Africa rank (of N)"
+  ],
+  "rows": [
+   [
+    "Senegal",
+    "SEN",
+    2024,
+    68.2,
+    "107 of 172",
+    "18 of 42"
+   ],
+   [
+    "Cote d'Ivoire",
+    "CIV",
+    2024,
+    51.3,
+    "130 of 172",
+    "23 of 42"
+   ],
+   [
+    "Ghana",
+    "GHA",
+    2024,
+    69.0,
+    "106 of 172",
+    "17 of 42"
+   ],
+   [
+    "Mali",
+    "MLI",
+    2024,
+    49.8,
+    "133 of 172",
+    "25 of 42"
+   ],
+   [
+    "Sub-Saharan Africa",
+    "SSF",
+    2024,
+    55.7,
+    "aggregate, not ranked",
+    "aggregate, not ranked"
+   ],
+   [
+    "Median of all ranked economies",
+    "-",
+    2024,
+    79.9,
+    "-",
+    "-"
+   ],
+   [
+    "Median of Sub-Saharan economies",
+    "-",
+    2024,
+    59.0,
+    "-",
+    "-"
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank WDI, NE.TRD.GNFS.ZS (Trade, % of GDP)",
+   "url": "https://api.worldbank.org/v2/en/indicator/NE.TRD.GNFS.ZS?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions, aggregates)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Rank 1 = highest (exports + imports) / GDP. N = economies with a value that year, World Bank aggregates excluded. Sub-Saharan Africa membership from the World Bank region list. Openness is a size-sensitive ratio, so a high rank is not 'better', it means more of GDP crosses the border.",
+ "takeaway": "Senegal ranks 107 of 172 economies worldwide and 18 of 42 in Sub-Saharan Africa on openness in 2024 (1 = most open). Of the three peers, Cote d'Ivoire is 130 of 172, Ghana is 106 of 172, Mali is 133 of 172.",
+ "rubric_rows": [
+  "3.1",
+  "G2"
+ ],
+ "script": "analysis/s3/openness.py",
+ "section": "3"
+}

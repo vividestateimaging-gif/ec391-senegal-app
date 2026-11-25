@@ -1,0 +1,107 @@
+{
+ "id": "s7-bits-fdi-sources",
+ "title": "Do Senegal's biggest investors have a BIT? Top 10 sources of FDI stock, 2022",
+ "type": "table",
+ "units": "US$ million, percent and treaty status",
+ "data": {
+  "columns": [
+   "Source economy",
+   "ISO3",
+   "Inward FDI stock from it, end 2022 (US$ million)",
+   "Share of Senegal's inward FDI stock (%)",
+   "BIT with Senegal"
+  ],
+  "rows": [
+   [
+    "United Kingdom",
+    "GBR",
+    "2,405",
+    "19.9",
+    "In force since 1984"
+   ],
+   [
+    "Australia",
+    "AUS",
+    "2,075",
+    "17.2",
+    "No BIT"
+   ],
+   [
+    "France",
+    "FRA",
+    "1,818",
+    "15.1",
+    "In force since 2010"
+   ],
+   [
+    "Netherlands",
+    "NLD",
+    "1,171",
+    "9.7",
+    "In force since 1981"
+   ],
+   [
+    "Mauritius",
+    "MUS",
+    "541",
+    "4.5",
+    "In force since 2009"
+   ],
+   [
+    "China",
+    "CHN",
+    "183",
+    "1.5",
+    "No BIT"
+   ],
+   [
+    "Indonesia",
+    "IDN",
+    "144",
+    "1.2",
+    "No BIT"
+   ],
+   [
+    "United States",
+    "USA",
+    "142",
+    "1.2",
+    "In force since 1990"
+   ],
+   [
+    "India",
+    "IND",
+    "138",
+    "1.1",
+    "In force since 2009"
+   ],
+   [
+    "Morocco",
+    "MAR",
+    "117",
+    "1.0",
+    "Signed in 2001 and 2006, not in force"
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "IMF Direct Investment Positions (formerly CDIS), Senegal's inward positions by source economy",
+   "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal",
+   "url": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal",
+   "retrieved": "2026-11-08"
+  }
+ ],
+ "note": "FDI stock by source economy as reported by Senegal itself to the IMF (official data, end 2022), from data/clean/fdi_by_source.csv, the file section 6 uses. Shares are of the total of 12,074 million US dollars, our calculation. 17% of the stock has no source economy (not specified or confidential). Sources are immediate investors, so a holding company in one country can channel money from another. BIT status from the UNCTAD IIA Navigator. Section 6 covers FDI itself, this table only asks whether the main investors are covered by a treaty.",
+ "takeaway": "Only 6 of Senegal's top 10 investor economies, holding 51% of its FDI stock, have a BIT in force. Australia, the second-largest source in 2022 with 17% of the stock, has no BIT, and neither do China and Indonesia.",
+ "rubric_rows": [
+  "7.5",
+  "7.6"
+ ],
+ "script": "analysis/s7/investment.py",
+ "section": "7"
+}

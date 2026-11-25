@@ -1,0 +1,5 @@
+--- repo/charts/s4-capital-per-worker.json
++++ live/charts/s4-capital-per-worker.json
+@@ -204 +204 @@
+-  "note": "Her first abundance measure: a factor per worker. Capital per worker = PWT capital stock at current PPPs (cn) divided by persons engaged (emp), the ratio saved in our clean data as PWT.cn_per_emp, which is the PWT variable meant for comparing levels across countries in one year. Medians are over the 175 World Bank economies with 2023 data (45 in Sub-Saharan Africa). Rank 1 = highest capital per worker.",
++  "note": "Her first abundance measure: a factor per worker. Capital per worker = PWT capital stock at current PPPs (cn) divided by persons engaged (emp), the ratio T1.1 saved as PWT.cn_per_emp, which is the PWT variable meant for comparing levels across countries in one year. Medians are over the 175 World Bank economies with 2023 data (45 in Sub-Saharan Africa). Rank 1 = highest capital per worker.",

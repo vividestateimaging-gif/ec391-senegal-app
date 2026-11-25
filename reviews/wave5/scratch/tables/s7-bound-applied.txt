@@ -1,0 +1,5 @@
+COLS: ["Economy", "ISO3", "Subheadings with a WTO binding (%)", "Bound duty, simple average (%)", "Highest bound duty (%)", "MFN applied duty, simple average 2025 (%)", "Highest applied duty (%)", "Applied subheadings above 15% (%)", "What the binding means"]
+["Senegal", "SEN", 100.0, 30.0, 30.0, 12.0, 35.0, 38.6, "Every subheading has a WTO ceiling, at most 30%. The common tariff's 35% band breaks it on 10.8% of agricultural and 0.5% of non-agricultural subheadings."]
+["Côte d'Ivoire", "CIV", 33.6, 11.2, 64.0, 12.0, 35.0, 38.6, "66.4% of subheadings have no WTO ceiling at all."]
+["Ghana", "GHA", 14.9, 91.9, 99.0, 12.0, 35.0, 38.6, "85.1% of subheadings have no WTO ceiling at all."]
+["Mali", "MLI", 40.0, 29.1, 75.0, 12.0, 35.0, 38.6, "60.0% of subheadings have no WTO ceiling at all."]

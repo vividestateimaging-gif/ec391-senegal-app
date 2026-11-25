@@ -1,0 +1,151 @@
+{
+ "id": "s3-export-partners",
+ "title": "Where Senegal's exports go: top 10 destinations in 2024, share of goods exports",
+ "type": "bar",
+ "x_label": "Partner (ranked by BACI exports in the latest year)",
+ "y_label": "Share of Senegal's goods exports, %",
+ "units": "percent of goods exports",
+ "data": {
+  "series": [
+   {
+    "name": "BACI 2024",
+    "iso3": "SEN",
+    "x": [
+     "Mali",
+     "China",
+     "India",
+     "Switzerland",
+     "Spain",
+     "USA",
+     "Gambia",
+     "Australia",
+     "Guinea",
+     "Côte d'Ivoire"
+    ],
+    "x_iso3": [
+     "MLI",
+     "CHN",
+     "IND",
+     "CHE",
+     "ESP",
+     "USA",
+     "GMB",
+     "AUS",
+     "GIN",
+     "CIV"
+    ],
+    "y": [
+     19.195,
+     15.046,
+     9.8647,
+     8.8081,
+     4.3086,
+     4.1447,
+     3.884,
+     2.9497,
+     2.761,
+     2.2999
+    ]
+   },
+   {
+    "name": "BACI 2013",
+    "iso3": "SEN",
+    "x": [
+     "Mali",
+     "China",
+     "India",
+     "Switzerland",
+     "Spain",
+     "USA",
+     "Gambia",
+     "Australia",
+     "Guinea",
+     "Côte d'Ivoire"
+    ],
+    "x_iso3": [
+     "MLI",
+     "CHN",
+     "IND",
+     "CHE",
+     "ESP",
+     "USA",
+     "GMB",
+     "AUS",
+     "GIN",
+     "CIV"
+    ],
+    "y": [
+     15.0443,
+     1.3995,
+     4.8433,
+     11.504,
+     3.0083,
+     1.1402,
+     3.6303,
+     0.0139,
+     4.0986,
+     3.5616
+    ]
+   },
+   {
+    "name": "Senegal's own report 2024 (Comtrade)",
+    "iso3": "SEN",
+    "x": [
+     "Mali",
+     "China",
+     "India",
+     "Switzerland",
+     "Spain",
+     "USA",
+     "Gambia",
+     "Australia",
+     "Guinea",
+     "Côte d'Ivoire"
+    ],
+    "x_iso3": [
+     "MLI",
+     "CHN",
+     "IND",
+     "CHE",
+     "ESP",
+     "USA",
+     "GMB",
+     "AUS",
+     "GIN",
+     "CIV"
+    ],
+    "y": [
+     20.7703,
+     11.3599,
+     9.2127,
+     12.0463,
+     3.958,
+     3.4738,
+     2.7076,
+     2.304,
+     2.9872,
+     2.7209
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB",
+   "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UN Comtrade public preview, Senegal as reporter (exports by partner 2024)",
+   "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&flowCode=X&cmdCode=TOTAL&includeDesc=true",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. 2024 is the least complete BACI year. The third series is Senegal's own customs report to UN Comtrade for 2024, which also books 5.7% of exports as 'bunkers' (fuel sold to foreign ships and planes), a category no partner records as an import. Main products by destination in 2024, as a share of exports to that partner: Mali: mineral fuels and oils 61%, salt, stone, sulphur, lime and cement 12% | China: mineral fuels and oils 57%, vegetable products 30% | India: inorganic and organic chemicals 67%, vegetable products 12% | Switzerland: precious stones and metals (mostly gold) 93%, vegetable products 3% | Spain: mineral fuels and oils 35%, fish, crustaceans and molluscs 23% | USA: mineral fuels and oils 27%, processed food, beverages and tobacco 21%.",
+ "takeaway": "The top 10 destinations took 73.3% of Senegal's goods exports in 2024. Mali led with 19.2% (vs 15.0% in 2013), then China with 15.0% (vs 1.4%).",
+ "rubric_rows": [
+  "3.4"
+ ],
+ "script": "analysis/s3/partners.py",
+ "section": "3"
+}

@@ -1,0 +1,5 @@
+--- repo/charts/s2-wgi-radar.json
++++ live/charts/s2-wgi-radar.json
+@@ -223 +223 @@
+- "takeaway": "Senegal scores above the Sub-Saharan average on 6 of 6 dimensions in 2025, and above all three peers on Government Effectiveness and Control of Corruption. Its strongest regional ranks are Government Effectiveness and Control of Corruption (both 6 of 48) and its weakest is Political Stability (16 of 48).",
++ "takeaway": "Senegal scores above the Sub-Saharan average on 6 of 6 dimensions in 2025, and above all three peers on Government Effectiveness and Control of Corruption. Its strongest regional rank is Government Effectiveness (6 of 48) and its weakest is Political Stability (16 of 48).",

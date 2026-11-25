@@ -1,0 +1,72 @@
+-    "concept": "Measuring institutions: governance indicators and Doing Business",
+-    "lecture_date": "2026-11-10",
+-    "reading": null,
+-    "one_line": "Class measured institutional quality with the World Bank's governance indicators and Doing Business. We rank Senegal on all six indicators and keep Doing Business, now discontinued, as old context.",
+-    "source_file": "materials/Class Material- Lecture notes and readings/8. Know-how and Institutions as Source of Comparative Advantage/Lecture Notes/CAS_EC391_know_how_institutions.pdf"
++    "concept": "GDP measurement and the informal sector",
++    "lecture_date": "2026-09-08",
++    "reading": null,
++    "one_line": "GDP can miss informal and subsistence production, which is large in many Sub-Saharan African economies. We read Senegal's GDP series with that gap in mind.",
++    "source_file": "notes/2026-09-08.md"
+-    "concept": "Contract enforcement as a source of comparative advantage (Nunn)",
+-    "lecture_date": "2026-11-10",
+-    "reading": "Nunn (2007), Relationship-specificity, incomplete contracts, and the pattern of trade, Quarterly Journal of Economics, through Section IV.B",
+-    "one_line": "Nunn found countries whose courts enforce contracts well export relatively more of goods that need custom-made inputs. We report Senegal's Rule of Law rank, the indicator that covers contract enforcement.",
+-    "source_file": "materials/Class Material- Lecture notes and readings/8. Know-how and Institutions as Source of Comparative Advantage/Lecture Notes/CAS_EC391_know_how_institutions.pdf"
++    "concept": "Institutions as a source of comparative advantage (first-class preview)",
++    "lecture_date": "2026-09-03",
++    "reading": null,
++    "one_line": "Institutions such as contract enforcement and rule of law are a source of comparative advantage, previewed in the first class. Our governance ranks show where Senegal stands.",
++    "source_file": "notes/2026-09-03.md"
+-    "concept": "GDP measurement and the informal sector",
+-    "lecture_date": "2026-09-08",
+-    "reading": null,
+-    "one_line": "GDP can miss informal and subsistence production, which is large in many Sub-Saharan African economies. We read Senegal's GDP series with that gap in mind.",
+-    "source_file": "notes/2026-09-08.md"
++    "concept": "Barriers to trade beyond distance",
++    "lecture_date": "2026-09-03",
++    "reading": null,
++    "one_line": "Trade barriers include borders, customs and regulation, not only distance. The Logistics Performance Index ranks how well Senegal's customs and logistics keep those costs down.",
++    "source_file": "notes/2026-09-03.md"
+-    "section": "2",
+-    "concept": "Barriers to trade beyond distance",
+-    "lecture_date": "2026-09-03",
+-    "reading": null,
+-    "one_line": "Trade barriers include borders, customs and regulation, not only distance. The Logistics Performance Index ranks how well Senegal's customs and logistics keep those costs down.",
+-    "source_file": "notes/2026-09-03.md"
+-  },
+-  {
+-    "section": "2",
+-    "concept": "Institutions as a source of comparative advantage (first-class preview)",
+-    "lecture_date": "2026-09-03",
+-    "reading": null,
+-    "one_line": "Institutions such as contract enforcement and rule of law are a source of comparative advantage, previewed in the first class. Our governance ranks show where Senegal stands.",
+-    "source_file": "notes/2026-09-03.md"
+-  },
+-  {
+-    "one_line": "The gravity equation adds shared language, colonial ties, trade agreements and common currency. We test France as former colonizer, ECOWAS and WAEMU, which shares the CFA franc, but not language.",
++    "one_line": "The gravity equation adds shared language, colonial ties, trade agreements and common currency. We test former colonizer France, ECOWAS and WAEMU, which shares the CFA franc, with French-speaking partners to follow once the CEPII dataset is cleared.",
+-    "concept": "Tariffs in a small country",
+-    "lecture_date": "2026-11-17",
+-    "reading": null,
+-    "one_line": "A small country cannot push world prices down, so its buyers pay the whole tariff and the country loses overall. We read Senegal's tariffs as a cost to its buyers.",
+-    "source_file": "materials/Class Material- Lecture notes and readings/9. Trade Policy/Lecture notes/CAS_EC_391_trade_policy.pdf"
+-  },
+-  {
+-    "section": "7",
+-    "concept": "WTO rules: tariff bindings and most-favored-nation treatment",
+-    "lecture_date": "2026-11-19",
+-    "reading": null,
+-    "one_line": "WTO members promise tariff ceilings, called bindings, and charge every member the same normal rate, called most-favored nation. We compare Senegal's applied and bound tariffs.",
+-    "source_file": "materials/Class Material- Lecture notes and readings/9. Trade Policy/Lecture notes/CAS_EC_391_trade_policy.pdf"
+-  },
+-  {
+-    "section": "7",
+-    "concept": "Non-tariff barriers: quotas, licences and standards",
+-    "lecture_date": "2026-11-19",
+-    "reading": null,
+-    "one_line": "Trade policy is more than tariffs. Quotas, import licences, product standards and local content rules also restrict trade. We chart Senegal's non-tariff measures by type and sector.",
+-    "source_file": "materials/Class Material- Lecture notes and readings/9. Trade Policy/Lecture notes/CAS_EC_391_trade_policy.pdf"
+-  },
+-  {
+-    "section": "7",

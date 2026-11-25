@@ -1,0 +1,133 @@
+{
+ "id": "s2-macro-ranks",
+ "title": "Senegal's size, income and growth: global and Sub-Saharan Africa ranks",
+ "type": "table",
+ "units": "as stated in each row, ranks with 1 = best as stated",
+ "data": {
+  "columns": [
+   "Measure",
+   "Year",
+   "Senegal",
+   "Sub-Saharan Africa (World Bank aggregate)",
+   "Global rank (of N)",
+   "Sub-Saharan Africa rank (of N)",
+   "Rank 1 means"
+  ],
+  "rows": [
+   [
+    "GDP, billions of current US$",
+    "2024",
+    "32.2",
+    "1,989.9",
+    "109 of 200",
+    "14 of 46",
+    "largest"
+   ],
+   [
+    "GDP, PPP, billions of current international $",
+    "2024",
+    "94.3",
+    "7,127.9",
+    "102 of 195",
+    "14 of 46",
+    "largest"
+   ],
+   [
+    "GDP per capita, current US$",
+    "2024",
+    "1,739",
+    "1,543",
+    "168 of 200",
+    "20 of 46",
+    "richest"
+   ],
+   [
+    "GDP per capita, PPP, current international $",
+    "2024",
+    "5,097",
+    "5,526",
+    "160 of 195",
+    "20 of 46",
+    "richest"
+   ],
+   [
+    "Real GDP growth, average % a year",
+    "2005-2025",
+    "4.4",
+    "3.5",
+    "45 of 183",
+    "17 of 46",
+    "fastest"
+   ],
+   [
+    "Real GDP per capita growth, average % a year",
+    "2005-2025",
+    "1.7",
+    "0.8",
+    "89 of 183",
+    "21 of 46",
+    "fastest"
+   ],
+   [
+    "Real GDP growth, %",
+    "2025",
+    "6.7",
+    "4.1",
+    "20 of 186",
+    "7 of 46",
+    "fastest"
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$)",
+   "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, NY.GDP.MKTP.PP.CD (GDP, PPP)",
+   "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.PP.CD?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, NY.GDP.PCAP.CD (GDP per capita, current US$)",
+   "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.CD?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, NY.GDP.PCAP.PP.CD (GDP per capita, PPP)",
+   "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.PP.CD?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, NY.GDP.MKTP.KD (GDP, constant 2015 US$)",
+   "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$)",
+   "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.KD?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, NY.GDP.MKTP.KD.ZG (GDP growth, annual %)",
+   "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD.ZG?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "N = economies with a value, World Bank aggregates excluded. Sub-Saharan Africa membership from the World Bank region list. Levels are ranked in the latest year with near-complete coverage, because many economies have no 2025 figure yet. Average growth is compound growth of constant 2015 US$ GDP. Ties share the better rank.",
+ "takeaway": "Senegal ranks 20 of 46 in Sub-Saharan Africa on GDP per person at PPP (in the upper half of the region) and 17 of 46 on average real growth from 2005 to 2025 (in the upper half). Worldwide it ranks 160 of 195 on income per person.",
+ "rubric_rows": [
+  "2.1",
+  "2.7",
+  "G2"
+ ],
+ "script": "analysis/s2/macro.py",
+ "section": "2"
+}

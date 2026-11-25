@@ -1,0 +1,7 @@
+COLS: ["Economy", "Ease of doing business score", "Global rank (of N)", "Sub-Saharan Africa rank (of N)", "Trading across borders score", "Trading across borders, global rank (of N)", "Trading across borders, Sub-Saharan rank (of N)"]
+["Senegal", "59.3", "123 of 190", "16 of 48", "60.9", "142 of 190", "22 of 48"]
+["Côte d'Ivoire", "60.7", "110 of 190", "11 of 48", "52.4", "163 of 190", "30 of 48"]
+["Ghana", "60.0", "118 of 190", "13 of 48", "54.8", "158 of 190", "28 of 48"]
+["Mali", "52.9", "148 of 190", "23 of 48", "73.3", "95 of 190", "7 of 48"]
+["Mauritius (best in Sub-Saharan Africa)", "81.5", "13 of 190", "1 of 48", "81.0", "73 of 190", "4 of 48"]
+["Sub-Saharan average (48 economies)", "51.8", "not ranked", "not ranked", "53.6", "not ranked", "not ranked"]

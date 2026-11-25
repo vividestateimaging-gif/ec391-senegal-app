@@ -1,0 +1,5 @@
+--- repo/charts/s4-fuel-share.json
++++ live/charts/s4-fuel-share.json
+@@ -910 +910 @@
+-  "note": "Before 2024 Senegal's fuel exports were refined products from the Dakar refinery (HS 2710), made from imported crude, plus small amounts of crude. In 2024 crude oil (HS 2709) reached 919 million US$ from 18 million in 2023. WDI resource rents stop in 2021, so this share is the trade-based resource indicator for later years. 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.",
++  "note": "Before 2024 Senegal's fuel exports were refined products from the Dakar refinery (HS 2710), made from imported crude, plus small amounts of crude. In 2024 crude oil (HS 2709) reached 919 million US$ from 18 million in 2023. WDI resource rents stop in 2021, so this share is the trade-based resource indicator for later years (T1.1). 2024 is the newest and least complete BACI year (world exports 7.1% below WDI's WTO-based total, T1.2), so treat 2024 values as provisional.",

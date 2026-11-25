@@ -1,0 +1,7 @@
+COLS: ["Dimension", "Senegal estimate", "Senegal score (0-100)", "Sub-Saharan average score", "Global rank (of N)", "Sub-Saharan Africa rank (of N)", "Sub-Saharan rank in 2005 (of N)", "Côte d'Ivoire, Sub-Saharan rank (of N)", "Ghana, Sub-Saharan rank (of N)", "Mali, Sub-Saharan rank (of N)"]
+["Voice and Accountability", "0.16", "60.7", "44.4", "95 of 208", "9 of 48", "12 of 47", "18 of 48", "7 of 48", "35 of 48"]
+["Political Stability", "-0.17", "62.7", "54.2", "137 of 215", "16 of 48", "19 of 47", "29 of 48", "9 of 48", "48 of 48"]
+["Government Effectiveness", "0.25", "57.5", "38.1", "89 of 213", "6 of 48", "10 of 47", "12 of 48", "7 of 48", "41 of 48"]
+["Regulatory Quality", "-0.26", "51.0", "43.2", "124 of 213", "10 of 48", "8 of 47", "8 of 48", "9 of 48", "30 of 48"]
+["Rule of Law", "-0.19", "55.5", "45.5", "119 of 215", "10 of 48", "7 of 47", "17 of 48", "8 of 48", "34 of 48"]
+["Control of Corruption", "0.15", "51.1", "34.1", "88 of 215", "6 of 48", "8 of 47", "13 of 48", "9 of 48", "28 of 48"]

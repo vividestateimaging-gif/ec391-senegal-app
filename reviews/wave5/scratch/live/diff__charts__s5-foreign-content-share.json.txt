@@ -1,0 +1,5 @@
+--- repo/charts/s5-foreign-content-share.json
++++ live/charts/s5-foreign-content-share.json
+@@ -9 +9 @@
+-  "peer_switcher": false,
++  "peer_switcher": true,

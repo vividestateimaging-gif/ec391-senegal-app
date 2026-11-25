@@ -1,0 +1,181 @@
+{
+ "id": "s9-inflation-gap",
+ "title": "The Dutch disease price channel: inflation gap with the euro area, 2010-2025",
+ "subtitle": "Consumer price inflation minus euro area inflation, percentage points, three CFA franc countries",
+ "type": "bar",
+ "x_label": "Year",
+ "y_label": "Inflation gap with the euro area, percentage points",
+ "units": "percentage points",
+ "events": [
+  {
+   "id": "first_oil",
+   "x": 2024,
+   "date": "2024-06-11",
+   "label": "First oil (June 2024)",
+   "description": "Sangomar first oil on 11 June 2024 (BCEAO).",
+   "priority": "core",
+   "sources": [
+    "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024"
+   ]
+  }
+ ],
+ "rank": {
+  "global": 46,
+  "global_n": 193,
+  "regional": 11,
+  "regional_n": 47,
+  "year": 2025,
+  "index": "Inflation, average consumer prices, IMF WEO (1 = lowest)"
+ },
+ "data": {
+  "series": [
+   {
+    "name": "Senegal minus euro area",
+    "iso3": "SEN",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     -0.2968,
+     0.1138,
+     -1.1791,
+     -0.5097,
+     -1.2884,
+     0.2398,
+     0.6885,
+     -0.0615,
+     -1.2426,
+     0.3145,
+     2.3241,
+     -0.3466,
+     1.1499,
+     -0.007,
+     -1.452,
+     -1.0071
+    ]
+   },
+   {
+    "name": "Côte d'Ivoire minus euro area",
+    "iso3": "CIV",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     -0.2991,
+     1.623,
+     -1.2929,
+     1.3612,
+     0.2506,
+     1.3561,
+     0.5744,
+     -0.6938,
+     -1.3023,
+     -0.6548,
+     2.1935,
+     1.6323,
+     -3.3133,
+     -1.5767,
+     1.194,
+     -2.341
+    ],
+    "dash": "dot"
+   },
+   {
+    "name": "Mali minus euro area",
+    "iso3": "MLI",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     -0.4166,
+     -0.3338,
+     2.7258,
+     -1.8267,
+     0.6857,
+     1.5553,
+     -1.9485,
+     0.3802,
+     -1.4041,
+     -3.1039,
+     0.219,
+     1.3987,
+     1.0746,
+     -3.8876,
+     0.9499,
+     0.8122
+    ],
+    "dash": "dot"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank WDI, FP.CPI.TOTL.ZG (inflation, consumer prices, annual %)",
+   "url": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2025&per_page=2000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF DataMapper, World Economic Outlook (October 2026), PCPIPCH: inflation, average consumer prices, all economies, used for the ranks",
+   "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Bars and lines are the consumer price inflation rate of each CFA franc country minus the euro area's, in percentage points, from World Bank WDI (FP.CPI.TOTL.ZG). With the nominal rate fixed to the euro, a positive gap is the only way the real exchange rate against the euro area can rise, so this is the Dutch disease price channel. Senegal's gap was 0.0 points in 2023, -1.5 in 2024 and -1.0 in 2025 (Senegal 1.5% against the euro area's 2.5%). Senegal's 2025 inflation of 1.4% in the IMF World Economic Outlook ranks 46 of 193 worldwide and 11 of 47 in Sub-Saharan Africa (1 = lowest inflation), after 16 of 193 worldwide and 2 of 47 in Sub-Saharan Africa in 2024. Food weighs heavily in Senegal's CPI, so single-year swings can come from harvests and import prices rather than oil money, and the 2022-2023 spike was imported inflation shared with the euro area.",
+ "takeaway": "The price channel has not opened. Senegal's inflation ran 1.5 points below the euro area's in 2024 and 1.0 points below in 2025, which ranks it 46 of 193 worldwide and 11 of 47 in Sub-Saharan Africa on 2025 inflation (1 = lowest). Oil money has not yet shown up as faster domestic price rises.",
+ "rubric_rows": [
+  "X2",
+  "9.2"
+ ],
+ "script": "analysis/s9/peg.py",
+ "section": "9"
+}

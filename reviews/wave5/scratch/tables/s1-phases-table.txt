@@ -1,0 +1,6 @@
+COLS: ["Phase", "Years", "The break that opens it", "Real GDP growth, % a year", "Population growth, % a year", "Real GDP per person growth, % a year", "Real GDP per person at the end (constant 2015 US$)", "Change in real GDP per person over the phase, %"]
+["1. Independence and the groundnut economy", "1960 to 1979", "Independence", 2.1, 2.9, -0.7, 998.0, -13.3]
+["2. Crisis and structural adjustment", "1980 to 1993", "First structural adjustment loan", 2.5, 2.8, -0.3, 961.0, -3.7]
+["3. Devaluation, recovery and debt relief", "1994 to 2013", "CFA franc devalued 50% and WAEMU treaty signed", 3.4, 2.5, 0.9, 1147.0, 19.5]
+["4. Plan Senegal Emergent", "2014 to 2023", "Plan Senegal Emergent and big oil find", 5.3, 2.8, 2.4, 1459.0, 27.2]
+["5. Oil, gas and a debt reckoning", "2024 to 2025", "First oil from Sangomar, audit reveals hidden debt", 6.6, 2.3, 4.1, 1582.0, 8.5]

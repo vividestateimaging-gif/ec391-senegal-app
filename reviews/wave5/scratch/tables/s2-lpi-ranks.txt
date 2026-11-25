@@ -1,0 +1,8 @@
+COLS: ["Measure", "Senegal score", "Sub-Saharan average score", "Global rank (of N)", "Sub-Saharan Africa rank (of N)", "Côte d'Ivoire, Sub-Saharan rank (of N)", "Ghana, Sub-Saharan rank (of N)", "Mali, Sub-Saharan rank (of N)"]
+["Overall LPI", "2.25", "2.45", "141 of 160", "28 of 39", "2 of 39", "13 of 39", "10 of 39"]
+["Customs", "2.17", "2.27", "130 of 160", "23 of 39", "2 of 39", "11 of 39", "24 of 39"]
+["Infrastructure", "2.22", "2.20", "118 of 160", "18 of 39", "2 of 39", "9 of 39", "14 of 39"]
+["International shipments", "2.36", "2.52", "128 of 160", "25 of 39", "3 of 39", "18 of 39", "12 of 39"]
+["Logistics competence", "2.11", "2.39", "149 of 160", "32 of 39", "1 of 39", "10 of 39", "17 of 39"]
+["Tracking and tracing", "2.11", "2.50", "150 of 160", "33 of 39", "2 of 39", "16 of 39", "3 of 39"]
+["Timeliness", "2.52", "2.77", "145 of 160", "31 of 39", "5 of 39", "16 of 39", "18 of 39"]

@@ -1,0 +1,163 @@
+{
+ "id": "s1-human-development-table",
+ "title": "Human development scorecard: Senegal vs Sub-Saharan Africa",
+ "type": "table",
+ "units": "units as named in each row",
+ "rank": {
+  "global": 169,
+  "global_n": 193,
+  "regional": 27,
+  "regional_n": 48,
+  "year": 2023,
+  "index": "HDI"
+ },
+ "data": {
+  "columns": [
+   "Indicator",
+   "Year",
+   "Senegal",
+   "Sub-Saharan Africa",
+   "Senegal minus Sub-Saharan Africa",
+   "Senegal's global rank (of N)",
+   "Senegal's Sub-Saharan rank (of N)",
+   "Source"
+  ],
+  "rows": [
+   [
+    "Human Development Index (0 to 1)",
+    2023,
+    0.53,
+    0.568,
+    -0.038,
+    "169 of 193",
+    "27 of 48",
+    "UNDP HDR 2025 (UNDP aggregate for Sub-Saharan Africa)"
+   ],
+   [
+    "Life expectancy at birth, years",
+    2024,
+    68.9,
+    62.8,
+    6.1,
+    "161 of 217",
+    "6 of 48",
+    "World Bank WDI (World Bank aggregate for Sub-Saharan Africa)"
+   ],
+   [
+    "Expected years of schooling",
+    2023,
+    9.1,
+    10.3,
+    -1.2,
+    "177 of 195",
+    "34 of 48",
+    "UNDP HDR 2025 (UNDP aggregate for Sub-Saharan Africa)"
+   ],
+   [
+    "Mean years of schooling",
+    2023,
+    2.9,
+    6.2,
+    -3.2,
+    "185 of 193",
+    "41 of 48",
+    "UNDP HDR 2025 (UNDP aggregate for Sub-Saharan Africa)"
+   ],
+   [
+    "Adult literacy rate, % of people 15 and older",
+    2023,
+    50.4,
+    68.4,
+    -18.1,
+    "101 of 108",
+    "29 of 35",
+    "World Bank WDI (World Bank aggregate for Sub-Saharan Africa)"
+   ],
+   [
+    "Gross enrollment, primary school, %",
+    2024,
+    85.3,
+    97.1,
+    -11.8,
+    "173 of 191",
+    "34 of 41",
+    "World Bank WDI (World Bank aggregate for Sub-Saharan Africa)"
+   ],
+   [
+    "Gross enrollment, secondary school, %",
+    2023,
+    44.1,
+    45.7,
+    -1.6,
+    "160 of 175",
+    "21 of 34",
+    "World Bank WDI (World Bank aggregate for Sub-Saharan Africa)"
+   ],
+   [
+    "Gross enrollment, tertiary education, %",
+    2021,
+    14.7,
+    9.3,
+    5.4,
+    "129 of 153",
+    "11 of 27",
+    "World Bank WDI (World Bank aggregate for Sub-Saharan Africa)"
+   ],
+   [
+    "GNI per person, 2021 PPP dollars",
+    2023,
+    4202,
+    4352,
+    -150,
+    "157 of 193",
+    "19 of 48",
+    "UNDP HDR 2025 (UNDP aggregate for Sub-Saharan Africa)"
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "UNDP Human Development Report 2025, composite indices time series 1990-2023",
+   "url": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Composite_indices_complete_time_series.csv",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, SP.DYN.LE00.IN (Life expectancy at birth, years)",
+   "url": "https://api.worldbank.org/v2/en/indicator/SP.DYN.LE00.IN?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, SE.ADT.LITR.ZS (Literacy rate, adult total, % of people ages 15 and above)",
+   "url": "https://api.worldbank.org/v2/en/indicator/SE.ADT.LITR.ZS?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, SE.PRM.ENRR (School enrollment, primary, % gross)",
+   "url": "https://api.worldbank.org/v2/en/indicator/SE.PRM.ENRR?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, SE.SEC.ENRR (School enrollment, secondary, % gross)",
+   "url": "https://api.worldbank.org/v2/en/indicator/SE.SEC.ENRR?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, SE.TER.ENRR (School enrollment, tertiary, % gross)",
+   "url": "https://api.worldbank.org/v2/en/indicator/SE.TER.ENRR?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions, aggregates, capital, income group)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Ranks: 1 = highest value, World Bank economies only, Sub-Saharan Africa = the 48 World Bank Sub-Saharan economies in regions.csv. UNDP rows rank every economy in the HDR 2025 file with a value that year (193 to 195 economies, depending on the indicator). WDI rows rank every economy with a value in the 5 years up to the year shown, so N depends on how many economies report: 217 for life expectancy at birth but only 108 for adult literacy rate. The year shown is the latest year in which both Senegal and the regional aggregate have data. Gap = Senegal minus the Sub-Saharan aggregate. Income vs HDI: Senegal's GNI per person rank minus its HDI rank is -12 (a negative number means a worse HDI rank than income rank). UNDP and WDI estimate life expectancy separately. The table shows WDI's figure. UNDP's 2023 figure, used inside the HDI, is 68.7 years (138 of 195 worldwide, 6 of 48 in Sub-Saharan Africa).",
+ "takeaway": "Senegal ranks 157 of 193 on income per person but 169 of 193 on the HDI, and schooling explains the gap: mean years of schooling is 2.9 against 6.2 in the region (41 of 48 in Sub-Saharan Africa). Health is the strength, with life expectancy 6 of 48 in the region.",
+ "rubric_rows": [
+  "1.3",
+  "G2"
+ ],
+ "script": "analysis/s1/human.py",
+ "section": "1"
+}

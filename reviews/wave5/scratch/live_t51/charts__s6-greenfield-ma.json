@@ -1,0 +1,150 @@
+{
+ "id": "s6-greenfield-ma",
+ "title": "Greenfield projects and cross-border acquisitions in Senegal, 2003-2025",
+ "subtitle": "Announced greenfield project value and net cross-border M&A sales, million US dollars",
+ "type": "bar",
+ "x_label": "Year",
+ "y_label": "Value, million current US dollars",
+ "units": "million current US dollars",
+ "data": {
+  "series": [
+   {
+    "name": "Announced greenfield projects (value)",
+    "iso3": "SEN",
+    "x": [
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     602.7,
+     322.6,
+     22.6,
+     814.5,
+     535.8,
+     1324.1,
+     498.0,
+     801.4,
+     101.5,
+     1095.54,
+     1835.4978,
+     358.48,
+     1472.9,
+     218.8322,
+     735.6717,
+     331.0,
+     2112.02,
+     705.9,
+     656.78,
+     1297.7,
+     341.6,
+     1542.07,
+     1577.45
+    ]
+   },
+   {
+    "name": "Net cross-border M&A sales (value)",
+    "iso3": "SEN",
+    "x": [
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     0.0,
+     0.0,
+     -456.539,
+     0.0,
+     0.0,
+     28.85,
+     0.0,
+     0.0,
+     -8.625,
+     0.0,
+     0.0,
+     0.0,
+     400.0,
+     187.824,
+     0.0,
+     0.0,
+     17.0,
+     0.0
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "UNCTAD World Investment Report 2026, annex table 14: value of announced greenfield FDI projects by destination",
+   "url": "https://unctad.org/system/files/non-official-document/wir26_tab14.xlsx",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UNCTAD World Investment Report 2026, annex table 17: number of announced greenfield FDI projects by destination",
+   "url": "https://unctad.org/system/files/non-official-document/wir26_tab17.xlsx",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UNCTAD World Investment Report 2026, annex table 05: value of net cross-border M&A sales by economy of seller",
+   "url": "https://unctad.org/system/files/non-official-document/wir26_tab05.xlsx",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UNCTAD World Investment Report 2026, annex table 07: number of net cross-border M&A sales by economy of seller",
+   "url": "https://unctad.org/system/files/non-official-document/wir26_tab07.xlsx",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Greenfield: capital spending announced for new foreign projects in Senegal (UNCTAD, based on fDi Markets). Announcements may be delayed, scaled down or cancelled. M&A: completed purchases of Senegalese firms by foreign buyers, net of sales by foreign owners. Neither is balance of payments FDI and the two are not added. Net M&A was positive in only five of the 23 years (2007, 2013, 2020-2021 and 2024) and negative in 2010 and 2016. In 2003, 2005, 2008, 2014, 2018-2019, 2022 and 2025 UNCTAD counts net deals but records no value for them. Over 2016-2025 there were 134 greenfield projects and 17 net M&A deals.",
+ "takeaway": "Foreign firms enter Senegal mainly by building new operations: over 2016-2025, 134 announced greenfield projects worth 9.5 billion US dollars against 17 net acquisitions worth 0.6 billion. The largest greenfield year was 2019 (2,112 million).",
+ "rubric_rows": [
+  "6.4"
+ ],
+ "script": "analysis/s6/greenfield.py",
+ "section": "6"
+}

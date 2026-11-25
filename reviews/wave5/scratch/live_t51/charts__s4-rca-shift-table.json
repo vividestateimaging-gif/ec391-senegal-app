@@ -1,0 +1,253 @@
+{
+  "id": "s4-rca-shift-table",
+  "section": "4",
+  "title": "Where Senegal's comparative advantage moved, 2013 to 2023 (and 2024)",
+  "type": "table",
+  "units": "RCA index and % of Senegal's goods exports",
+  "data": {
+    "columns": [
+      "HS chapter",
+      "RCA 2013",
+      "RCA 2023",
+      "RCA 2024",
+      "Export share 2023 (%)",
+      "Direction 2013 to 2023"
+    ],
+    "rows": [
+      [
+        "HS 67 Feathers, artificial flowers, hair articles",
+        35.66,
+        31.53,
+        31.35,
+        1.2,
+        "Stable"
+      ],
+      [
+        "HS 25 Salt, stone, cement, phosphates",
+        28.39,
+        17.02,
+        21.53,
+        6.0,
+        "Falling"
+      ],
+      [
+        "HS 03 Fish and seafood",
+        26.65,
+        14.92,
+        10.98,
+        8.6,
+        "Falling"
+      ],
+      [
+        "HS 16 Prepared meat and fish",
+        2.72,
+        9.88,
+        6.91,
+        2.7,
+        "Rising"
+      ],
+      [
+        "HS 28 Inorganic chemicals (phosphoric acid)",
+        5.06,
+        9.81,
+        8.46,
+        8.4,
+        "Rising"
+      ],
+      [
+        "HS 21 Misc. edible preparations",
+        11.92,
+        5.95,
+        5.33,
+        2.8,
+        "Falling"
+      ],
+      [
+        "HS 08 Fruit and nuts",
+        4.18,
+        5.51,
+        3.34,
+        3.7,
+        "Rising"
+      ],
+      [
+        "HS 12 Oil seeds (groundnuts)",
+        2.79,
+        4.48,
+        8.07,
+        3.0,
+        "Rising"
+      ],
+      [
+        "HS 07 Vegetables",
+        6.86,
+        4.46,
+        3.72,
+        1.8,
+        "Falling"
+      ],
+      [
+        "HS 71 Gold, precious stones",
+        3.75,
+        4.31,
+        3.08,
+        17.9,
+        "Stable"
+      ],
+      [
+        "HS 55 Man-made staple fibres",
+        5.06,
+        4.26,
+        3.39,
+        0.7,
+        "Stable"
+      ],
+      [
+        "HS 24 Tobacco",
+        18.61,
+        3.89,
+        3.6,
+        0.9,
+        "Falling"
+      ],
+      [
+        "HS 26 Ores, slag and ash",
+        0.0528,
+        3.08,
+        2.63,
+        4.8,
+        "New advantage"
+      ],
+      [
+        "HS 69 Ceramics",
+        0.0391,
+        2.34,
+        2.82,
+        0.6,
+        "New advantage"
+      ],
+      [
+        "HS 31 Fertilisers",
+        1.05,
+        2.09,
+        2.1,
+        1.0,
+        "Rising"
+      ],
+      [
+        "HS 19 Cereal and flour preparations",
+        4.69,
+        1.64,
+        1.37,
+        0.8,
+        "Falling"
+      ],
+      [
+        "HS 72 Iron and steel",
+        2.21,
+        1.58,
+        1.22,
+        3.4,
+        "Falling"
+      ],
+      [
+        "HS 33 Perfumery, cosmetics",
+        2.46,
+        1.33,
+        1.05,
+        1.0,
+        "Falling"
+      ],
+      [
+        "HS 27 Mineral fuels and oils",
+        0.38,
+        1.3,
+        2.36,
+        18.7,
+        "New advantage"
+      ],
+      [
+        "HS 23 Food residues, animal feed",
+        1.09,
+        1.19,
+        1.02,
+        0.6,
+        "Stable"
+      ],
+      [
+        "HS 74 Copper",
+        1.28,
+        1.19,
+        0.87,
+        1.1,
+        "Stable"
+      ],
+      [
+        "HS 52 Cotton",
+        2.78,
+        1.16,
+        0.7,
+        0.3,
+        "Falling"
+      ],
+      [
+        "HS 04 Dairy, eggs, honey",
+        2.72,
+        1.03,
+        0.46,
+        0.5,
+        "Falling"
+      ],
+      [
+        "HS 15 Animal and vegetable oils",
+        3.4,
+        0.88,
+        0.81,
+        0.6,
+        "Advantage lost"
+      ],
+      [
+        "HS 41 Raw hides and leather",
+        6.65,
+        0.82,
+        0.22,
+        0.1,
+        "Advantage lost"
+      ],
+      [
+        "HS 10 Cereals",
+        1.91,
+        0.64,
+        1.04,
+        0.5,
+        "Advantage lost"
+      ],
+      [
+        "HS 89 Ships and boats",
+        2.12,
+        0.52,
+        0.13,
+        0.3,
+        "Advantage lost"
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year",
+      "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "CEPII BACI documentation page",
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. Lists every chapter with RCA above 1 in 2013, 2023 or 2024 that reached at least 0.5% of Senegal's exports in one of those years (7 niche chapters left out). Direction: Rising if RCA grew by a quarter or more, Falling if it lost a fifth or more, otherwise Stable. New advantage and Advantage lost mark crossings of the 1 line. 2024 is the newest and least complete BACI year (world exports 7.1% below WDI's WTO-based total, T1.2), so treat 2024 values as provisional.",
+  "takeaway": "Senegal had 30 chapters above 1 in 2013 and 27 in 2023, covering 91% of its exports. New advantages: HS 26 Ores, slag and ash, HS 69 Ceramics, HS 27 Mineral fuels and oils. Lost: HS 15 Animal and vegetable oils, HS 41 Raw hides and leather, HS 10 Cereals, HS 89 Ships and boats.",
+  "rubric_rows": [
+    "4.2"
+  ],
+  "script": "analysis/s4/rca.py"
+}

@@ -1,0 +1,2485 @@
+{
+ "laptop:s6": {
+  "title": "6. Foreign direct investment | Senegal Country App",
+  "h1": "Foreign direct investment",
+  "kicker": "Section 6",
+  "lead": "How much foreign investment Senegal attracts, where it comes from, which sectors it goes to, and whether Senegal invests abroad.",
+  "toc": [
+   "How we rank FDI",
+   "6.1 FDI inflows relative to GDP, over 20 years",
+   "6.2 Who owns the FDI in Senegal?",
+   "6.3 FDI by sector",
+   "6.4 Greenfield or acquisitions?",
+   "6.5 What are foreign firms looking for?",
+   "6.6 Does Senegal invest abroad? Where, and in which sectors?",
+   "6.7 Outward FDI relative to GDP",
+   "A note on the data"
+  ],
+  "h2s": [
+   "From class",
+   "How we rank FDI",
+   "6.1 FDI inflows relative to GDP, over 20 years",
+   "6.2 Who owns the FDI in Senegal?",
+   "6.3 FDI by sector",
+   "6.4 Greenfield or acquisitions?",
+   "6.5 What are foreign firms looking for?",
+   "6.6 Does Senegal invest abroad? Where, and in which sectors?",
+   "6.7 Outward FDI relative to GDP",
+   "A note on the data"
+  ],
+  "fromClass": [
+   {
+    "title": "From class",
+    "items": 5,
+    "concepts": [
+     "FDI vs portfolio investment: the 10% threshold",
+     "Forms of FDI: greenfield, M&A, joint ventures",
+     "Horizontal vs vertical multinationals",
+     "Costa Rica and Intel: what attracts FDI",
+     "Dark matter: FDI is recorded at cost"
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "id": "s6-rank-exclusions",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "The rank rule: who is left out of the FDI ranks, and why",
+    "subtitle": "Financial centres and investment hubs named by UNCTAD, and economies under the population cut",
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 26,
+    "takeaway": "Takeaway. The rule matters for Senegal's world rank: in 2024 it moves Senegal on FDI inflows from 20 of 192 to 8 of 144 worldwide, because 12 economies above it, such as the Cayman Islands, Guyana, Hong Kong (China) and Luxembourg, are small or named financial centres. In Sub-Saharan Africa its place does not change (4 of 45 for all economies, 4 of 40 under the rule).",
+    "rank": null,
+    "units": "Units: list of economies",
+    "noteLen": 594,
+    "pending": null,
+    "sources": [
+     {
+      "text": "UNCTAD World Investment Report 2019: annex table 1 note a, regional investment hubs, conduits",
+      "href": "https://unctad.org/system/files/official-document/wir2019_en.pdf"
+     },
+     {
+      "text": "UNCTAD World Investment Report 2026, chapter I: conduit flows through major European financial centres, the United Kingdom as a hub",
+      "href": "https://unctad.org/system/files/official-document/wir2026_ch01_en.pdf"
+     },
+     {
+      "text": "World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule)",
+      "href": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2"
+     },
+     {
+      "text": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+      "href": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 2516.5625
+   },
+   {
+    "id": "s6-rank-table",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "Senegal's FDI ranks, worldwide and in Sub-Saharan Africa",
+    "subtitle": "1 = the highest value relative to GDP, always of N economies with data",
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 9,
+    "takeaway": "Takeaway. Relative to GDP, Senegal is in the top ten of FDI destinations worldwide under our rule: 3 of 145 in 2023 (2 of 41 in Sub-Saharan Africa) and 8 of 144 in 2024 (4 of 40). As an investor abroad it is in the lower half, 86 of 129 worldwide and 12 of 32 in Sub-Saharan Africa on its outward stock.",
+    "rank": "Rank in 2024 on FDI inflows, % of GDP (1 = highest): 8th of 144 worldwide and 4th of 40 in Sub-Saharan Africa.",
+    "units": "Units: rank of N (1 = highest), value in percent of GDP",
+    "noteLen": 679,
+    "pending": null,
+    "sources": [
+     {
+      "text": "UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars",
+      "href": "https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock"
+     },
+     {
+      "text": "World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP)",
+      "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2"
+     },
+     {
+      "text": "World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule)",
+      "href": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2"
+     },
+     {
+      "text": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+      "href": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+     },
+     {
+      "text": "UNCTAD World Investment Report 2026, annex table 14: value of announced greenfield FDI projects by destination",
+      "href": "https://unctad.org/system/files/non-official-document/wir26_tab14.xlsx"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1102.375
+   },
+   {
+    "id": "s6-inflows-gdp",
+    "state": "ready",
+    "cls": "chart chart-type-line",
+    "title": "FDI inflows relative to GDP, 2003-2025 (2025 preliminary)",
+    "subtitle": "UNCTAD inflows over World Bank GDP, Senegal against peers and Sub-Saharan Africa",
+    "hasPlot": true,
+    "xTitles": [
+     "Year"
+    ],
+    "yTitles": [
+     "FDI inflows, % of GDP"
+    ],
+    "legend": true,
+    "tableRows": 23,
+    "takeaway": "Takeaway. FDI inflows into Senegal averaged 1.6% of GDP in 2003-2014, then rose to a peak of 15.6% in 2023 and fell to 10.3% in 2024. Over 2015-2024 they averaged 6.9% of GDP, against 1.9% for Sub-Saharan Africa, and in 2024 Senegal ranked 8 of 144 worldwide and 4 of 40 in Sub-Saharan Africa.",
+    "rank": "Rank in 2024 on FDI inflows, % of GDP (1 = highest): 8th of 144 worldwide and 4th of 40 in Sub-Saharan Africa.",
+    "units": "Units: percent of GDP",
+    "noteLen": 1385,
+    "pending": null,
+    "sources": [
+     {
+      "text": "UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars",
+      "href": "https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock"
+     },
+     {
+      "text": "World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP)",
+      "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2"
+     },
+     {
+      "text": "World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule)",
+      "href": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2"
+     },
+     {
+      "text": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+      "href": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+     },
+     {
+      "text": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), BFD_GDP net FDI, % of GDP",
+      "href": "https://www.imf.org/external/datamapper/api/v1/BFD_GDP/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "World Bank WDI, BX.KLT.DINV.CD.WD (FDI net inflows, BoP, current US$, used only as a cross-check)",
+      "href": "https://api.worldbank.org/v2/en/indicator/BX.KLT.DINV.CD.WD?downloadformat=csv&source=2"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": true,
+    "yearSlider": false,
+    "height": 1215.5
+   },
+   {
+    "id": "s6-inflows-usd",
+    "state": "ready",
+    "cls": "chart chart-type-stacked_bar",
+    "title": "FDI inflows into Senegal, 2003-2025, million US dollars",
+    "subtitle": "2025 is preliminary and unexplained",
+    "hasPlot": true,
+    "xTitles": [
+     "Year"
+    ],
+    "yTitles": [
+     "FDI inflows, million current US dollars"
+    ],
+    "legend": true,
+    "tableRows": 23,
+    "takeaway": "Takeaway. Inflows grew from 52.5 million US dollars in 2003 to 4,790.0 million in 2023, then fell 31% to 3,318.7 million in 2024. The preliminary 2025 figure is only 36.6 million and should not be read as a trend until BCEAO confirms it.",
+    "rank": null,
+    "units": "Units: million current US dollars",
+    "noteLen": 654,
+    "pending": null,
+    "sources": [
+     {
+      "text": "UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars",
+      "href": "https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock"
+     },
+     {
+      "text": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), BFD_GDP net FDI, % of GDP",
+      "href": "https://www.imf.org/external/datamapper/api/v1/BFD_GDP/SEN/CIV/GHA/MLI/MRT/NGA"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 955.109375
+   },
+   {
+    "id": "s6-inflows-by-instrument",
+    "state": "ready",
+    "cls": "chart chart-type-stacked_bar",
+    "title": "Senegal's FDI inflows by instrument, 2003-2024",
+    "subtitle": "New equity, reinvested earnings and intercompany debt, million US dollars",
+    "hasPlot": true,
+    "xTitles": [
+     "Year"
+    ],
+    "yTitles": [
+     "FDI inflows, million current US dollars"
+    ],
+    "legend": true,
+    "tableRows": 22,
+    "takeaway": "Takeaway. Intercompany debt was 3.8% of Senegal's FDI inflows over 2003-2014, but more than half in every year since 2019, peaking at 88.2% in 2023 and still 84.2% in 2024. From 2019 to 2023 parent companies lent 11.1 billion US dollars to their Senegalese affiliates against 1.6 billion of new equity, and BCEAO says the loans went mostly to oil and gas projects.",
+    "rank": null,
+    "units": "Units: million current US dollars",
+    "noteLen": 1118,
+    "pending": null,
+    "sources": [
+     {
+      "text": "IMF Balance of Payments statistics, direct investment flows by instrument (api.imf.org, BOP 21.0.0)",
+      "href": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/BOP/21.0.0/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.A_NFA_T+L_NIL_T+NNAFANIL_T.D_F+D_F5+D_F5A+D_F5B+D_FL.USD.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE"
+     },
+     {
+      "text": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: annex tables of direct investment flows (PDF p.56-57) and financial account text (PDF p.44)",
+      "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf"
+     },
+     {
+      "text": "World Bank WDI, PA.NUS.FCRF (official exchange rate, CFA francs per US dollar, period average)",
+      "href": "https://api.worldbank.org/v2/en/indicator/PA.NUS.FCRF?downloadformat=csv&source=2"
+     },
+     {
+      "text": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2019: financial account text (PDF p.38)",
+      "href": "https://www.bceao.int/sites/default/files/2020-12/Balance%20des%20paiements%20et%20position%20ext%C3%A9rieure%20globale%20du%20S%C3%A9n%C3%A9gal%20-%202019.pdf"
+     },
+     {
+      "text": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2020: summary and financial account text (PDF p.16 and p.44)",
+      "href": "https://www.bceao.int/sites/default/files/2022-05/Balance%20des%20paiements%20et%20position%20ext%C3%A9rieure%20globale%20du%20S%C3%A9n%C3%A9gal%202020.pdf"
+     },
+     {
+      "text": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2021: summary and financial account text (PDF p.17 and p.42)",
+      "href": "https://www.bceao.int/sites/default/files/2023-01/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202021%20-%20S%C3%A9n%C3%A9gal.pdf"
+     },
+     {
+      "text": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2022: summary and financial account text (PDF p.16 and p.41)",
+      "href": "https://www.bceao.int/sites/default/files/2024-05/BDP%20SENEGAL-2022.pdf"
+     },
+     {
+      "text": "UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars",
+      "href": "https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1162.40625
+   },
+   {
+    "id": "s6-inward-stock-gdp",
+    "state": "ready",
+    "cls": "chart chart-type-line",
+    "title": "Inward FDI stock relative to GDP, 2003-2025 (2025 preliminary)",
+    "subtitle": "UNCTAD inward stock over World Bank GDP, end of year",
+    "hasPlot": true,
+    "xTitles": [
+     "Year (end of year)"
+    ],
+    "yTitles": [
+     "Inward FDI stock, % of GDP"
+    ],
+    "legend": true,
+    "tableRows": 23,
+    "takeaway": "Takeaway. The stock of foreign direct investment in Senegal reached 64.1% of GDP at the end of 2024, up from 19.3% in 2015, and ranks 35 of 144 worldwide and 10 of 41 in Sub-Saharan Africa. Sub-Saharan Africa's was 37.9%.",
+    "rank": "Rank in 2024 on Inward FDI stock, % of GDP (1 = highest): 35th of 144 worldwide and 10th of 41 in Sub-Saharan Africa.",
+    "units": "Units: percent of GDP",
+    "noteLen": 891,
+    "pending": null,
+    "sources": [
+     {
+      "text": "UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars",
+      "href": "https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock"
+     },
+     {
+      "text": "World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP)",
+      "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2"
+     },
+     {
+      "text": "IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)",
+      "href": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE"
+     },
+     {
+      "text": "World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule)",
+      "href": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2"
+     },
+     {
+      "text": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+      "href": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": true,
+    "yearSlider": false,
+    "height": 1110.5
+   },
+   {
+    "id": "s6-stock-by-source",
+    "state": "ready",
+    "cls": "chart chart-type-bar",
+    "title": "Who holds FDI in Senegal: Senegal's report (end-2022) and partners' reports (end-2024)",
+    "subtitle": "Inward direct investment position by immediate investor economy, million US dollars",
+    "hasPlot": true,
+    "xTitles": [
+     "Inward FDI position, million current US dollars"
+    ],
+    "yTitles": [
+     "Investor economy (immediate investor)"
+    ],
+    "legend": true,
+    "tableRows": 14,
+    "takeaway": "Takeaway. In Senegal's own report for 2022, the United Kingdom (19.9%), Australia (17.2%), France (15.1%) and the Netherlands (9.7%) held the most FDI, and 17.4% was not attributed to any economy. Partners' reports for 2024 put France (55.2%) and Mauritius (19.5%) first, but the United Kingdom keeps its figure confidential and Australia reports only 0.6 million US dollars.",
+    "rank": null,
+    "units": "Units: million current US dollars",
+    "noteLen": 933,
+    "pending": null,
+    "sources": [
+     {
+      "text": "IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)",
+      "href": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE"
+     },
+     {
+      "text": "OECD FDI statistics (BMD4), OECD reporters' positions in Senegal",
+      "href": "https://sdmx.oecd.org/public/rest/data/OECD.DAF.INV,DSD_FDI@DF_FDI_CTRY_IND_SUMM,1.0/.LE_FA_F+LE_FA_F5+LE_FA_FL+T_FA_F+T_FA_F5A+T_FA_F5B+T_FA_FL.USD_EXC......SEN...A.?dimensionAtObservation=AllDimensions&format=csvfilewithlabels"
+     },
+     {
+      "text": "UNCTAD World Investment Report 2019: regional investment hubs (PDF p.44-45)",
+      "href": "https://unctad.org/system/files/official-document/wir2019_en.pdf"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1384.65625
+   },
+   {
+    "id": "s6-stock-source-trend",
+    "state": "ready",
+    "cls": "chart chart-type-line",
+    "title": "Senegal's inward FDI stock by investor economy, 2011-2022",
+    "subtitle": "Senegal's own reports to the IMF, the 5 largest investors at the end of 2022",
+    "hasPlot": true,
+    "xTitles": [
+     "Year (end of year)"
+    ],
+    "yTitles": [
+     "Inward FDI position,million current US dollars"
+    ],
+    "legend": true,
+    "tableRows": 12,
+    "takeaway": "Takeaway. France's holdings grew from 546 million US dollars in 2011 to 1,818 million in 2022, but its share fell from 44.5% to 15.1%. During the debt-financed oil and gas build-up from 2019 to 2022, the United Kingdom's holdings rose from 769 to 2,405 million and Australia's from 60 to 2,075 million, and the Netherlands and Mauritius, not listed separately in 2019, reached 1,171 and 541 million.",
+    "rank": null,
+    "units": "Units: million current US dollars",
+    "noteLen": 318,
+    "pending": null,
+    "sources": [
+     {
+      "text": "IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)",
+      "href": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 868.40625
+   },
+   {
+    "id": "s6-stock-source-mirror",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "The same stock seen from both sides, end-2022",
+    "subtitle": "Senegal's report against each investor economy's own report, million US dollars",
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 14,
+    "takeaway": "Takeaway. For the end of 2022, Senegal records 12,074.4 million US dollars of FDI but its partners report only 4,540.2 million. Of the three largest investors in Senegal's report, the United Kingdom and Australia keep their figures confidential, and the Netherlands reports 18.1 million against Senegal's 1,171.0 million, a gap that fits UNCTAD's description of it as an investment hub.",
+    "rank": null,
+    "units": "Units: million current US dollars",
+    "noteLen": 425,
+    "pending": null,
+    "sources": [
+     {
+      "text": "IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)",
+      "href": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE"
+     },
+     {
+      "text": "OECD FDI statistics (BMD4), OECD reporters' positions in Senegal",
+      "href": "https://sdmx.oecd.org/public/rest/data/OECD.DAF.INV,DSD_FDI@DF_FDI_CTRY_IND_SUMM,1.0/.LE_FA_F+LE_FA_F5+LE_FA_FL+T_FA_F+T_FA_F5A+T_FA_F5B+T_FA_FL.USD_EXC......SEN...A.?dimensionAtObservation=AllDimensions&format=csvfilewithlabels"
+     },
+     {
+      "text": "UNCTAD World Investment Report 2019: regional investment hubs (PDF p.44-45)",
+      "href": "https://unctad.org/system/files/official-document/wir2019_en.pdf"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1055.75
+   },
+   {
+    "id": "s6-flows-by-sector",
+    "state": "ready",
+    "cls": "chart chart-type-bar",
+    "title": "Where FDI went in 2024: net FDI flows by sector",
+    "subtitle": "Share of BCEAO's 2024 net FDI total, the only sector data for Senegal",
+    "hasPlot": true,
+    "xTitles": [
+     "Share of 2024 net FDI, %"
+    ],
+    "yTitles": [
+     "Sector (BCEAO's names)"
+    ],
+    "legend": false,
+    "tableRows": 7,
+    "takeaway": "Takeaway. In 2024, hydrocarbons (20.7%) and telecommunications services (18.1%) took the largest shares of net FDI. Extractives (hydrocarbons and mining) took 35.9% and sectors that sell to Senegal's own market (telecoms, construction and energy) 32.6%.",
+    "rank": null,
+    "units": "Units: percent of net FDI in 2024",
+    "noteLen": 790,
+    "pending": null,
+    "sources": [
+     {
+      "text": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: financial account text, net FDI flows by sector (PDF p.44)",
+      "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf"
+     },
+     {
+      "text": "World Bank WDI, PA.NUS.FCRF (official exchange rate, CFA francs per US dollar, period average)",
+      "href": "https://api.worldbank.org/v2/en/indicator/PA.NUS.FCRF?downloadformat=csv&source=2"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 905.8125
+   },
+   {
+    "id": "s6-greenfield-ma",
+    "state": "ready",
+    "cls": "chart chart-type-bar",
+    "title": "Greenfield projects and cross-border acquisitions in Senegal, 2003-2025",
+    "subtitle": "Announced greenfield project value and net cross-border M&A sales, million US dollars",
+    "hasPlot": true,
+    "xTitles": [
+     "Year"
+    ],
+    "yTitles": [
+     "Value, million current US dollars"
+    ],
+    "legend": true,
+    "tableRows": 23,
+    "takeaway": "Takeaway. Foreign firms enter Senegal mainly by building new operations: over 2016-2025, 134 announced greenfield projects worth 9.5 billion US dollars against 17 net acquisitions worth 0.6 billion. The largest greenfield year was 2019 (2,112 million).",
+    "rank": null,
+    "units": "Units: million current US dollars",
+    "noteLen": 619,
+    "pending": null,
+    "sources": [
+     {
+      "text": "UNCTAD World Investment Report 2026, annex table 14: value of announced greenfield FDI projects by destination",
+      "href": "https://unctad.org/system/files/non-official-document/wir26_tab14.xlsx"
+     },
+     {
+      "text": "UNCTAD World Investment Report 2026, annex table 17: number of announced greenfield FDI projects by destination",
+      "href": "https://unctad.org/system/files/non-official-document/wir26_tab17.xlsx"
+     },
+     {
+      "text": "UNCTAD World Investment Report 2026, annex table 05: value of net cross-border M&A sales by economy of seller",
+      "href": "https://unctad.org/system/files/non-official-document/wir26_tab05.xlsx"
+     },
+     {
+      "text": "UNCTAD World Investment Report 2026, annex table 07: number of net cross-border M&A sales by economy of seller",
+      "href": "https://unctad.org/system/files/non-official-document/wir26_tab07.xlsx"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 947.8125
+   },
+   {
+    "id": "s6-greenfield-ma-peers",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "Greenfield against M&A, Senegal and peers, 2016-2025",
+    "subtitle": "Totals over ten years: announced greenfield projects and net cross-border M&A sales",
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 5,
+    "takeaway": "Takeaway. Over 2016-2025 announced greenfield projects in Senegal were worth 3.6% of GDP, the second highest of the four countries shown, which ranks 37 of 142 worldwide and 16 of 41 in Sub-Saharan Africa. Each peer also had more greenfield projects than net acquisitions.",
+    "rank": "Rank for 2016-2025 on Announced greenfield value, % of GDP (1 = highest): 37th of 142 worldwide and 16th of 41 in Sub-Saharan Africa.",
+    "units": "Units: number of projects or deals, million current US dollars, percent of GDP",
+    "noteLen": 682,
+    "pending": null,
+    "sources": [
+     {
+      "text": "UNCTAD World Investment Report 2026, annex table 14: value of announced greenfield FDI projects by destination",
+      "href": "https://unctad.org/system/files/non-official-document/wir26_tab14.xlsx"
+     },
+     {
+      "text": "UNCTAD World Investment Report 2026, annex table 17: number of announced greenfield FDI projects by destination",
+      "href": "https://unctad.org/system/files/non-official-document/wir26_tab17.xlsx"
+     },
+     {
+      "text": "UNCTAD World Investment Report 2026, annex table 05: value of net cross-border M&A sales by economy of seller",
+      "href": "https://unctad.org/system/files/non-official-document/wir26_tab05.xlsx"
+     },
+     {
+      "text": "UNCTAD World Investment Report 2026, annex table 07: number of net cross-border M&A sales by economy of seller",
+      "href": "https://unctad.org/system/files/non-official-document/wir26_tab07.xlsx"
+     },
+     {
+      "text": "World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP)",
+      "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2"
+     },
+     {
+      "text": "World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule)",
+      "href": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2"
+     },
+     {
+      "text": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+      "href": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 892.40625
+   },
+   {
+    "id": "s6-fdi-motives",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "What foreign firms are looking for in Senegal",
+    "subtitle": "Our reading of BCEAO's 2024 sector split and the 2019-2023 build-up",
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 5,
+    "takeaway": "Takeaway. Foreign firms in Senegal are mainly resource-seeking, with a market-seeking second leg: extractives took 35.9% of 2024 net FDI and the oil and gas build-up was financed by parent-company loans, while telecoms, construction and energy, which sell to Senegal's own market, took 32.6%. Nothing in the data shows the export-platform FDI of the Costa Rica and Intel case.",
+    "rank": null,
+    "units": "Units: percent of 2024 net FDI",
+    "noteLen": 467,
+    "pending": null,
+    "sources": [
+     {
+      "text": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: financial account text, net FDI flows by sector (PDF p.44)",
+      "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf"
+     },
+     {
+      "text": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2021: summary and financial account text (PDF p.17 and p.42)",
+      "href": "https://www.bceao.int/sites/default/files/2023-01/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202021%20-%20S%C3%A9n%C3%A9gal.pdf"
+     },
+     {
+      "text": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2022: summary and financial account text (PDF p.16 and p.41)",
+      "href": "https://www.bceao.int/sites/default/files/2024-05/BDP%20SENEGAL-2022.pdf"
+     },
+     {
+      "text": "IMF Balance of Payments statistics, direct investment flows by instrument (api.imf.org, BOP 21.0.0)",
+      "href": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/BOP/21.0.0/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.A_NFA_T+L_NIL_T+NNAFANIL_T.D_F+D_F5+D_F5A+D_F5B+D_FL.USD.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE"
+     },
+     {
+      "text": "IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)",
+      "href": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1085.9375
+   },
+   {
+    "id": "s6-debt-share-stock",
+    "state": "ready",
+    "cls": "chart chart-type-line",
+    "title": "Debt share of the inward FDI stock, 2003-2024",
+    "subtitle": "Intercompany debt as a share of equity plus debt in the inward direct investment position",
+    "hasPlot": true,
+    "xTitles": [
+     "Year (end of year)"
+    ],
+    "yTitles": [
+     "Intercompany debt, %of inward FDI position"
+    ],
+    "legend": true,
+    "tableRows": 23,
+    "takeaway": "Takeaway. Intercompany debt rose from 11.6% of Senegal's inward FDI stock at the end of 2015 to 73.7% at the end of 2024, above every peer's latest figure (Côte d'Ivoire 43.8% in 2024, Ghana 20.6% in 2025, Mali 42.3% in 2023). Most of the foreign stake in Senegal is now loans to be repaid, so inflows fall once projects start producing, as BCEAO reports for 2024.",
+    "rank": null,
+    "units": "Units: percent of the inward direct investment position",
+    "noteLen": 462,
+    "pending": null,
+    "sources": [
+     {
+      "text": "IMF International Investment Position, direct investment positions by instrument (api.imf.org, IIP 13.0.0)",
+      "href": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/IIP/13.0.0/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.A_P+L_P.D_F+D_F5+D_FL.USD.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE"
+     },
+     {
+      "text": "IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)",
+      "href": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE"
+     },
+     {
+      "text": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: international investment position annex (PDF p.64)",
+      "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": true,
+    "yearSlider": false,
+    "height": 989.796875
+   },
+   {
+    "id": "s6-outward-destinations",
+    "state": "ready",
+    "cls": "chart chart-type-bar",
+    "title": "Where Senegal invests abroad: Senegal's report (end-2022) and partners' reports (end-2024)",
+    "subtitle": "Outward direct investment position by destination economy, million US dollars",
+    "hasPlot": true,
+    "xTitles": [
+     "Outward FDI position, million current US dollars"
+    ],
+    "yTitles": [
+     "Destination economy (immediate)"
+    ],
+    "legend": true,
+    "tableRows": 14,
+    "takeaway": "Takeaway. Senegal's outward FDI is mostly regional: in its own 2022 report, 80% is in Sub-Saharan Africa and 61% in WAEMU or ECOWAS countries, led by Burkina Faso, the Seychelles and Cabo Verde. Partners' reports for 2024 add France, Mali and Guinea, and no source says which sectors it goes to.",
+    "rank": null,
+    "units": "Units: million current US dollars",
+    "noteLen": 793,
+    "pending": null,
+    "sources": [
+     {
+      "text": "IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)",
+      "href": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE"
+     },
+     {
+      "text": "UNCTAD World Investment Report 2026, annex table 13: value of announced greenfield FDI projects by source",
+      "href": "https://unctad.org/system/files/non-official-document/wir26_tab13.xlsx"
+     },
+     {
+      "text": "UNCTAD World Investment Report 2026, annex table 16: number of announced greenfield FDI projects by source",
+      "href": "https://unctad.org/system/files/non-official-document/wir26_tab16.xlsx"
+     },
+     {
+      "text": "UNCTAD World Investment Report 2026, annex table 06: value of net cross-border M&A purchases by economy of purchaser",
+      "href": "https://unctad.org/system/files/non-official-document/wir26_tab06.xlsx"
+     },
+     {
+      "text": "UNCTAD World Investment Report 2026, annex table 08: number of net cross-border M&A purchases by economy of purchaser",
+      "href": "https://unctad.org/system/files/non-official-document/wir26_tab08.xlsx"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1401.0625
+   },
+   {
+    "id": "s6-outward-stock-gdp",
+    "state": "ready",
+    "cls": "chart chart-type-line",
+    "title": "Senegal's outward FDI stock relative to GDP, 2003-2025 (2025 preliminary)",
+    "subtitle": "UNCTAD outward stock over World Bank GDP, end of year",
+    "hasPlot": true,
+    "xTitles": [
+     "Year (end of year)"
+    ],
+    "yTitles": [
+     "Outward FDI stock, % of GDP"
+    ],
+    "legend": true,
+    "tableRows": 23,
+    "takeaway": "Takeaway. Senegal does invest abroad, but little: its outward FDI stock was 3.5% of GDP at the end of 2024 (1,110.9 million US dollars), against an inward stock of 64.1%. It ranks 86 of 129 worldwide and 12 of 32 in Sub-Saharan Africa.",
+    "rank": "Rank in 2024 on Outward FDI stock, % of GDP (1 = highest): 86th of 129 worldwide and 12th of 32 in Sub-Saharan Africa.",
+    "units": "Units: percent of GDP",
+    "noteLen": 629,
+    "pending": null,
+    "sources": [
+     {
+      "text": "UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars",
+      "href": "https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock"
+     },
+     {
+      "text": "World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP)",
+      "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2"
+     },
+     {
+      "text": "IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)",
+      "href": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE"
+     },
+     {
+      "text": "World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule)",
+      "href": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2"
+     },
+     {
+      "text": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+      "href": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": true,
+    "yearSlider": false,
+    "height": 1068.5
+   },
+   {
+    "id": "s6-outflows-gdp",
+    "state": "ready",
+    "cls": "chart chart-type-line",
+    "title": "Senegal's FDI outflows relative to GDP, 2003-2025 (2025 preliminary)",
+    "subtitle": "UNCTAD outflows over World Bank GDP",
+    "hasPlot": true,
+    "xTitles": [
+     "Year"
+    ],
+    "yTitles": [
+     "FDI outflows, % of GDP"
+    ],
+    "legend": true,
+    "tableRows": 23,
+    "takeaway": "Takeaway. Senegal's FDI outflows averaged 0.36% of GDP over 2015-2024, against 0.32% for Sub-Saharan Africa, and were 81.0 million US dollars in 2024, only 2.4% of that year's inflows. The ten-year average ranks 71 of 124 worldwide and 11 of 31 in Sub-Saharan Africa.",
+    "rank": "Rank for 2015-2024 on FDI outflows, % of GDP, ten-year average (1 = highest): 71st of 124 worldwide and 11th of 31 in Sub-Saharan Africa.",
+    "units": "Units: percent of GDP",
+    "noteLen": 721,
+    "pending": null,
+    "sources": [
+     {
+      "text": "UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars",
+      "href": "https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock"
+     },
+     {
+      "text": "World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP)",
+      "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2"
+     },
+     {
+      "text": "World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule)",
+      "href": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2"
+     },
+     {
+      "text": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+      "href": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": true,
+    "yearSlider": false,
+    "height": 1092.5
+   }
+  ],
+  "nFigures": 17,
+  "nReady": 17,
+  "nError": 0,
+  "nLoading": 0,
+  "pendingClearanceInText": 0,
+  "classLinksPathInText": 0,
+  "chartIdRefsInText": 80,
+  "emDash": 0,
+  "semicolons": 0,
+  "words": 9872,
+  "scrollWidth": 1440,
+  "innerWidth": 1440,
+  "scrollHeight": 27532,
+  "siteError": null,
+  "placeholder": null,
+  "buildStamp": "Data files last copied into the site on November 25, 2026.",
+  "footer": "Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.Every chart on this site is drawn from a chart file that our code built from raw data. Methods lists every source. Prompt Log shows how we used AI. All charts lists every chart file.Data files last copied into the site on November 25, 2026.",
+  "navItems": [
+   "Home",
+   "1Country profile",
+   "2Macro and governance",
+   "3Openness and trade",
+   "4Comparative advantage",
+   "5Value chains",
+   "6FDI",
+   "7Trade policy",
+   "Case study",
+   "Methods",
+   "Prompt Log"
+  ],
+  "loadMs": 4201,
+  "consoleErrors": [],
+  "failedRequests": []
+ },
+ "laptop:s7": {
+  "title": "7. Trade policy and major agreements | Senegal Country App",
+  "h1": "Trade policy and major agreements",
+  "kicker": "Section 7",
+  "lead": "Tariffs, trade agreements, regional blocs, non-tariff measures, investment treaties and special economic zones.",
+  "toc": [
+   "7.1 Is Senegal in the WTO, and how high are its tariffs?",
+   "7.2 Which trade agreements does Senegal have?",
+   "7.3 Which regional blocs, and how far have they integrated?",
+   "7.4 What non-tariff measures does Senegal use?",
+   "7.5 How many investment treaties does Senegal have, and with whom?",
+   "7.6 Do special economic zones draw foreign investment?",
+   "7.7 What are the recent restrictions and controversies?",
+   "A note on the data"
+  ],
+  "h2s": [
+   "From class",
+   "7.1 Is Senegal in the WTO, and how high are its tariffs?",
+   "7.2 Which trade agreements does Senegal have?",
+   "7.3 Which regional blocs, and how far have they integrated?",
+   "7.4 What non-tariff measures does Senegal use?",
+   "7.5 How many investment treaties does Senegal have, and with whom?",
+   "7.6 Do special economic zones draw foreign investment?",
+   "7.7 What are the recent restrictions and controversies?",
+   "A note on the data"
+  ],
+  "fromClass": [
+   {
+    "title": "From class",
+    "items": 7,
+    "concepts": [
+     "Tariffs in a small country",
+     "WTO rules: tariff bindings and most-favored-nation treatment",
+     "Infant-industry protection",
+     "Napoleonic blockade: evidence on temporary protection",
+     "Non-tariff barriers: quotas, licences and standards",
+     "Investment promotion instead of protection (Costa Rica)",
+     "Tariffs are one tool of industrial policy"
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "id": "s7-tariff-ranks",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "Senegal's tariff ranks, worldwide and in Sub-Saharan Africa",
+    "subtitle": null,
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 6,
+    "takeaway": "Takeaway. Senegal's 12.0% average tariff ranks 95 of 132 worldwide and 10 of 36 in Sub-Saharan Africa (1 = lowest), a rank it shares with 14 other economies that apply the same rate. It is above the global median of 7.7% and equal to the Sub-Saharan median. Weighted by what it imports, its tariff is 9.2%, below the regional median of 10.2% (11 of 30 in the region).",
+    "rank": "Rank in 2025 on MFN applied simple average tariff, all products (1 = lowest): 95th of 132 worldwide and 10th of 36 in Sub-Saharan Africa.",
+    "units": "Units: percent and rank (1 = best as stated in each row)",
+    "noteLen": 663,
+    "pending": null,
+    "sources": [
+     {
+      "text": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables (all WTO members)",
+      "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip"
+     },
+     {
+      "text": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary trade tables",
+      "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TradeSummary_E.zip"
+     },
+     {
+      "text": "World Bank country metadata via data/clean/regions.csv (Sub-Saharan Africa list)",
+      "href": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1156.03125
+   },
+   {
+    "id": "s7-cet-bands",
+    "state": "ready",
+    "cls": "chart chart-type-bar",
+    "title": "Senegal's tariff by ECOWAS common external tariff band, 2025",
+    "subtitle": "The top band (35%) is above Senegal's 30% WTO ceiling",
+    "hasPlot": true,
+    "xTitles": [
+     "Share, % of subheadings or of import value"
+    ],
+    "yTitles": [
+     "Common external tariff band (dutyrate and the goods it covers)"
+    ],
+    "legend": true,
+    "tableRows": 5,
+    "takeaway": "Takeaway. The largest group of agricultural subheadings (43.8%) is in the 20% band. The 35% top band, which breaks Senegal's 30% WTO ceiling, covers 10.8% of agricultural subheadings and 10.3% of agricultural import value, but only 0.5% of non-agricultural subheadings.",
+    "rank": null,
+    "units": "Units: percent",
+    "noteLen": 726,
+    "pending": null,
+    "sources": [
+     {
+      "text": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Senegal",
+      "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SN_e.pdf"
+     },
+     {
+      "text": "WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members",
+      "href": "https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf"
+     },
+     {
+      "text": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables (all WTO members)",
+      "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 996.8125
+   },
+   {
+    "id": "s7-bound-applied",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "Bound versus applied tariffs, Senegal and peers",
+    "subtitle": null,
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 4,
+    "takeaway": "Takeaway. Senegal is the only one of the four with every tariff line bound, at no more than 30%. The common tariff's 35% top band therefore puts 10.8% of its agricultural and 0.5% of its non-agricultural subheadings above its own WTO ceiling.",
+    "rank": null,
+    "units": "Units: percent (shares of HS six-digit subheadings, or duty rates)",
+    "noteLen": 759,
+    "pending": null,
+    "sources": [
+     {
+      "text": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables (all WTO members)",
+      "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip"
+     },
+     {
+      "text": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Senegal",
+      "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SN_e.pdf"
+     },
+     {
+      "text": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Côte d'Ivoire",
+      "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/CI_e.pdf"
+     },
+     {
+      "text": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Ghana",
+      "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/GH_e.pdf"
+     },
+     {
+      "text": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Mali",
+      "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/ML_e.pdf"
+     },
+     {
+      "text": "WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, Annex 7: Senegal",
+      "href": "https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf"
+     },
+     {
+      "text": "WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members",
+      "href": "https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 960.84375
+   },
+   {
+    "id": "s7-tariff-peers",
+    "state": "ready",
+    "cls": "chart chart-type-bar",
+    "title": "Average MFN applied tariff, Senegal and peers, 2025",
+    "subtitle": "Simple averages are identical because all four apply the ECOWAS common external tariff",
+    "hasPlot": true,
+    "xTitles": [
+     "MFN applied tariff, % (average over tariff subheadings)"
+    ],
+    "yTitles": [
+     "Tariff measure"
+    ],
+    "legend": true,
+    "tableRows": 4,
+    "takeaway": "Takeaway. Senegal, Côte d'Ivoire, Ghana and Mali all charge the same 12.0% average MFN tariff because they apply one common ECOWAS tariff. Only the trade-weighted averages differ (Senegal 9.2%, Côte d'Ivoire 8.3%, Ghana 10.0% and Mali 10.4%), because each country imports a different mix of goods.",
+    "rank": "Rank in 2025 on MFN applied simple average tariff, all products (1 = lowest): 95th of 132 worldwide and 10th of 36 in Sub-Saharan Africa.",
+    "units": "Units: percent",
+    "noteLen": 781,
+    "pending": null,
+    "sources": [
+     {
+      "text": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables (all WTO members)",
+      "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip"
+     },
+     {
+      "text": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary trade tables",
+      "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TradeSummary_E.zip"
+     },
+     {
+      "text": "World Bank country metadata via data/clean/regions.csv (Sub-Saharan Africa list)",
+      "href": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1053.8125
+   },
+   {
+    "id": "s7-agreements",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "Senegal's trade agreements: partners, dates and scope",
+    "subtitle": null,
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 20,
+    "takeaway": "Takeaway. Senegal trades under 3 agreements in force: WAEMU and ECOWAS, both customs unions covering goods, and the AfCFTA, the only one whose text also covers services and investment (DESTA depth 5 of 7, against 3 for WAEMU and 2 for ECOWAS). It has no reciprocal deal with the EU or the US and relies on one-way preferences instead, because the West Africa EPA is not in force.",
+    "rank": null,
+    "units": "Units: dates, counts and DESTA flags",
+    "noteLen": 1239,
+    "pending": "Pending clearance: Some dates and legal facts here come from official texts (ECOWAS, the African Union and AfCFTA Secretariat, the US Trade Representative and the Federal Register, and Senegal's official journal) that are waiting for our professor's approval. Each one is marked (pending clearance).",
+    "sources": [
+     {
+      "text": "DESTA, Design of Trade Agreements database, v2.3 (Sept 2025) (treaty list and content coding)",
+      "href": "https://www.designoftradeagreements.org/downloads/"
+     },
+     {
+      "text": "WTO Regional Trade Agreements database, full export",
+      "href": "https://rtais.wto.org/UI/ExportAllRTAList.aspx"
+     },
+     {
+      "text": "BCEAO, chronology of key events of the BCEAO and UMOA",
+      "href": "https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf"
+     },
+     {
+      "text": "BCEAO, presentation of the West African Monetary Union (UMOA), member list",
+      "href": "https://www.bceao.int/fr/content/presentation-de-lumoa"
+     },
+     {
+      "text": "UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal",
+      "href": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal"
+     },
+     {
+      "text": "WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members",
+      "href": "https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf"
+     },
+     {
+      "text": "WTO Preferential Trade Arrangements database, Senegal as beneficiary",
+      "href": "https://ptadb.wto.org/Country.aspx?code=686"
+     },
+     {
+      "text": "WTO, least-developed countries page",
+      "href": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/org7_e.htm"
+     },
+     {
+      "text": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+      "href": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/"
+     },
+     {
+      "text": "African Union, AfCFTA status list (signature, ratification, deposit)",
+      "href": "https://au.int/sites/default/files/treaties/36437-sl-AGREEMENT_ESTABLISHING_THE_AFRICAN_CONTINENTAL_FREE_TRADE_AREA_1.pdf"
+     },
+     {
+      "text": "Federal Register notice on the AGOA extension",
+      "href": "https://www.govinfo.gov/content/pkg/FR-2026-09-18/pdf/2026-19191.pdf"
+     },
+     {
+      "text": "USTR notice in the Federal Register, AGOA designations for 2026",
+      "href": "https://www.govinfo.gov/content/pkg/FR-2026-06-30/pdf/2026-13177.pdf"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 3197.75
+   },
+   {
+    "id": "s7-market-access",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "Duties Senegal's exports face in its top 5 markets for each product group",
+    "subtitle": null,
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 11,
+    "takeaway": "Takeaway. Preferences do most of the work for Senegal's exporters. In its top markets the normal MFN duty would average about 6.6%, but after preferences Senegal pays about 0.1%, and 97% of the value enters duty-free. Mali, the top non-agricultural market, takes everything duty-free under regional free trade.",
+    "rank": null,
+    "units": "Units: US$ million and percent",
+    "noteLen": 636,
+    "pending": null,
+    "sources": [
+     {
+      "text": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Senegal",
+      "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SN_e.pdf"
+     },
+     {
+      "text": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary trade tables",
+      "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TradeSummary_E.zip"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 963.53125
+   },
+   {
+    "id": "s7-integration-stages",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "How far each bloc has integrated: the integration ladder",
+    "subtitle": null,
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 3,
+    "takeaway": "Takeaway. WAEMU is Senegal's deepest bloc, a customs union plus a monetary union, so Senegal sets neither its own tariff nor its own exchange rate. ECOWAS is a customs union with the same tariff but no common currency, and the AfCFTA is only a free trade area, which Senegal has ratified but does not yet trade under (pending clearance).",
+    "rank": null,
+    "units": "Units: stage reached (yes, partly, no)",
+    "noteLen": 841,
+    "pending": "Pending clearance: Some dates and legal facts here come from official texts (ECOWAS, the African Union and AfCFTA Secretariat, the US Trade Representative and the Federal Register, and Senegal's official journal) that are waiting for our professor's approval. Each one is marked (pending clearance).",
+    "sources": [
+     {
+      "text": "BCEAO, chronology of key events of the BCEAO and UMOA",
+      "href": "https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf"
+     },
+     {
+      "text": "BCEAO, presentation of the West African Monetary Union (UMOA), member list",
+      "href": "https://www.bceao.int/fr/content/presentation-de-lumoa"
+     },
+     {
+      "text": "WTO factual presentation of the WAEMU customs union",
+      "href": "https://rtais.wto.org/rtadocs/97/FactualDocs/English/WAEMU.pdf"
+     },
+     {
+      "text": "WTO Regional Trade Agreements database, full export",
+      "href": "https://rtais.wto.org/UI/ExportAllRTAList.aspx"
+     },
+     {
+      "text": "DESTA, Design of Trade Agreements database, v2.3 (Sept 2025) (treaty list and content coding)",
+      "href": "https://www.designoftradeagreements.org/downloads/"
+     },
+     {
+      "text": "UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal",
+      "href": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal"
+     },
+     {
+      "text": "WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members",
+      "href": "https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf"
+     },
+     {
+      "text": "BCEAO, \"Histoire du franc CFA\"",
+      "href": "https://www.bceao.int/fr/content/histoire-du-franc-cfa"
+     },
+     {
+      "text": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+      "href": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/"
+     },
+     {
+      "text": "ECOWAS, key decisions of the summit of 19 July 2026",
+      "href": "https://www.ecowas.int/key-decisions-of-the-69th-ecowas-summit-of-heads-of-state-and-government-held-on-19-july-2026-in-freetown-sierra-leone/"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1119.28125
+   },
+   {
+    "id": "s7-bloc-members",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "West African bloc membership and the common tariff, November 2026",
+    "subtitle": null,
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 15,
+    "takeaway": "Takeaway. 14 of these 15 countries apply the same 12.0% average tariff, including Burkina Faso, Mali and Niger, which left ECOWAS but stay in WAEMU. The exception is Cabo Verde (11.9%, 2024). Only Ghana and Nigeria, of these 15 West African countries, trade under the AfCFTA so far (pending clearance).",
+    "rank": null,
+    "units": "Units: membership status and percent",
+    "noteLen": 467,
+    "pending": "Pending clearance: Some dates and legal facts here come from official texts (ECOWAS, the African Union and AfCFTA Secretariat, the US Trade Representative and the Federal Register, and Senegal's official journal) that are waiting for our professor's approval. Each one is marked (pending clearance).",
+    "sources": [
+     {
+      "text": "BCEAO, presentation of the West African Monetary Union (UMOA), member list",
+      "href": "https://www.bceao.int/fr/content/presentation-de-lumoa"
+     },
+     {
+      "text": "WTO Regional Trade Agreements database, full export",
+      "href": "https://rtais.wto.org/UI/ExportAllRTAList.aspx"
+     },
+     {
+      "text": "BCEAO, chronology of key events of the BCEAO and UMOA",
+      "href": "https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf"
+     },
+     {
+      "text": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables",
+      "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip"
+     },
+     {
+      "text": "African Union, AfCFTA status list (signature, ratification, deposit)",
+      "href": "https://au.int/sites/default/files/treaties/36437-sl-AGREEMENT_ESTABLISHING_THE_AFRICAN_CONTINENTAL_FREE_TRADE_AREA_1.pdf"
+     },
+     {
+      "text": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+      "href": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/"
+     },
+     {
+      "text": "ECOWAS communique on Guinea-Bissau (suspension)",
+      "href": "https://www.ecowas.int/wp-content/uploads/2025/11/Final-Communique-on-Guinea-Bissau_ENG_251127_220518.pdf"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1408.5
+   },
+   {
+    "id": "s7-ntm-chapters",
+    "state": "ready",
+    "cls": "chart chart-type-bar",
+    "title": "Non-tariff measures by type, Senegal and peers (latest UNCTAD inventory)",
+    "subtitle": "Old data: Senegal's latest inventory is 2012",
+    "hasPlot": true,
+    "xTitles": [
+     "Number of NTM records (one per product and measure)"
+    ],
+    "yTitles": [
+     "Type of measure (UNCTAD chapter)"
+    ],
+    "legend": true,
+    "tableRows": 7,
+    "takeaway": "Takeaway. In 2012 the largest group of Senegal's recorded non-tariff measures was food-safety (SPS) rules, 50% of 2,575 records, against 4% for product standards (TBT) and only 21 records (0.8%) of licences, quotas or bans. The data are old, so they show the type of measure Senegal relies on, not today's count.",
+    "rank": null,
+    "units": "Units: count of records",
+    "noteLen": 775,
+    "pending": null,
+    "sources": [
+     {
+      "text": "UNCTAD TRAINS non-tariff measures via World Bank WITS, data availability page (counts by chapter)",
+      "href": "https://wits.worldbank.org/tariff/non-tariff-measures/en/ntm-dataavailability"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1031.8125
+   },
+   {
+    "id": "s7-ntm-coverage",
+    "state": "ready",
+    "cls": "chart chart-type-bar",
+    "title": "How much trade non-tariff measures touch, Senegal and peers (latest UNCTAD inventory)",
+    "subtitle": "Old data: Senegal 2012",
+    "hasPlot": true,
+    "xTitles": [
+     "Share covered by at least one NTM, %"
+    ],
+    "yTitles": [
+     "Trade flow and measure"
+    ],
+    "legend": true,
+    "tableRows": 4,
+    "takeaway": "Takeaway. In 2012, 48% of Senegal's import value and 29% of its imported products faced at least one non-tariff measure, more than Côte d'Ivoire (22%, 2012) but less than Ghana (51%, 2014). Measures touch value more than product count because they target big import lines such as food and fuel (see s7-ntm-sectors).",
+    "rank": null,
+    "units": "Units: percent",
+    "noteLen": 618,
+    "pending": null,
+    "sources": [
+     {
+      "text": "UNCTAD TRAINS non-tariff measures via World Bank WITS, country page for Senegal",
+      "href": "https://wits.worldbank.org/tariff/non-tariff-measures/en/country/SEN"
+     },
+     {
+      "text": "UNCTAD TRAINS non-tariff measures via World Bank WITS, country page for Côte d'Ivoire",
+      "href": "https://wits.worldbank.org/tariff/non-tariff-measures/en/country/CIV"
+     },
+     {
+      "text": "UNCTAD TRAINS non-tariff measures via World Bank WITS, country page for Ghana",
+      "href": "https://wits.worldbank.org/tariff/non-tariff-measures/en/country/GHA"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 884.0625
+   },
+   {
+    "id": "s7-ntm-sectors",
+    "state": "ready",
+    "cls": "chart chart-type-bar",
+    "title": "Where Senegal's non-tariff measures bite: imports by sector, 2012",
+    "subtitle": null,
+    "hasPlot": true,
+    "xTitles": [
+     "Share of sector imports covered by at least one NTM, %"
+    ],
+    "yTitles": [
+     "Product sector (WITS grouping)"
+    ],
+    "legend": true,
+    "tableRows": 15,
+    "takeaway": "Takeaway. Non-tariff measures cover essentially all of Senegal's imports of animal, fuel and vegetable products (at least 99.5% of value) and 91% of textiles and clothing, while chemicals (3.3%), machinery and electrical goods (2.3%) and metals (0.0%) are barely touched.",
+    "rank": null,
+    "units": "Units: percent",
+    "noteLen": 460,
+    "pending": null,
+    "sources": [
+     {
+      "text": "UNCTAD TRAINS non-tariff measures via World Bank WITS, country page for Senegal",
+      "href": "https://wits.worldbank.org/tariff/non-tariff-measures/en/country/SEN"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1224.8125
+   },
+   {
+    "id": "s7-bits-table",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "Senegal's bilateral investment treaties: 29 signed, 21 in force",
+    "subtitle": null,
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 29,
+    "takeaway": "Takeaway. Senegal has 21 BITs in force out of 29 signed. 10 of the 21 in force are with countries in the World Bank's Europe and Central Asia region, 11 were signed in 1997 or earlier, and Senegal has not signed a new BIT since 2015 (United Arab Emirates, not in force).",
+    "rank": null,
+    "units": "Units: dates and years",
+    "noteLen": 513,
+    "pending": null,
+    "sources": [
+     {
+      "text": "UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal",
+      "href": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal"
+     },
+     {
+      "text": "World Bank country metadata (regions) via data/clean/regions.csv",
+      "href": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1836.0625
+   },
+   {
+    "id": "s7-bits-timeline",
+    "state": "ready",
+    "cls": "chart chart-type-line",
+    "title": "Bilateral investment treaties signed and in force, 1962 to 2026",
+    "subtitle": null,
+    "hasPlot": true,
+    "xTitles": [
+     "Year"
+    ],
+    "yTitles": [
+     "Number of BITs (cumulative)"
+    ],
+    "legend": true,
+    "tableRows": 65,
+    "takeaway": "Takeaway. Senegal signed more BITs in the 2000s than in any other decade (9 of 29) and has signed none since 2015. The last one to enter into force was with Canada in 2016.",
+    "rank": null,
+    "units": "Units: count of treaties",
+    "noteLen": 350,
+    "pending": null,
+    "sources": [
+     {
+      "text": "UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal",
+      "href": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 768.21875
+   },
+   {
+    "id": "s7-bits-fdi-sources",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "Do Senegal's biggest investors have a BIT? Top 10 sources of FDI stock, 2022",
+    "subtitle": null,
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 10,
+    "takeaway": "Takeaway. Only 6 of Senegal's top 10 investor economies, holding 51% of its FDI stock, have a BIT in force. Australia, the second-largest source in 2022 with 17% of the stock, has no BIT, and neither do China and Indonesia.",
+    "rank": null,
+    "units": "Units: US$ million, percent and treaty status",
+    "noteLen": 549,
+    "pending": null,
+    "sources": [
+     {
+      "text": "IMF Direct Investment Positions (formerly CDIS), Senegal's inward positions by source economy",
+      "href": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE"
+     },
+     {
+      "text": "UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal",
+      "href": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 860.96875
+   },
+   {
+    "id": "s7-investment-provisions",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "Other treaties with investment provisions: 15 listed by UNCTAD",
+    "subtitle": null,
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 15,
+    "takeaway": "Takeaway. Beyond its BITs, Senegal is party to 10 treaties in force with investment rules, 7 of them through ECOWAS, WAEMU or the African Union. If the AfCFTA Investment Protocol takes effect, its 3 BITs in force with other AfCFTA parties (Mauritius, South Africa and Tunisia) would be phased out within 5 years.",
+    "rank": null,
+    "units": "Units: dates and status",
+    "noteLen": 370,
+    "pending": null,
+    "sources": [
+     {
+      "text": "UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal",
+      "href": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal"
+     },
+     {
+      "text": "UNCTAD, World Investment Report 2026",
+      "href": "https://unctad.org/system/files/official-document/wir2026_en.pdf"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1218.71875
+   },
+   {
+    "id": "s7-sez-regime",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "Senegal's special economic zones and investment incentives, from export zones to the 2025 code",
+    "subtitle": null,
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 9,
+    "takeaway": "Takeaway. Senegal has offered export zones since the 1970s and replaced its one-zone 2007 scheme with a broader zone law in January 2017 (a 15% corporate tax and duty-free inputs for up to 25 years). No approved source measures FDI in the zones. In 2024, hydrocarbons, mining, construction and energy, none of them on the zone law's target list, took 50% of net FDI inflows and industry 11%, so the zones cannot have been the main destination of foreign investment.",
+    "rank": null,
+    "units": "Units: dates and terms",
+    "noteLen": 526,
+    "pending": "Pending clearance: Some dates and legal facts here come from official texts (ECOWAS, the African Union and AfCFTA Secretariat, the US Trade Representative and the Federal Register, and Senegal's official journal) that are waiting for our professor's approval. Each one is marked (pending clearance).",
+    "sources": [
+     {
+      "text": "UNCTAD, World Investment Report 2019 (special economic zones)",
+      "href": "https://unctad.org/system/files/official-document/wir2019_en.pdf"
+     },
+     {
+      "text": "WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, Annex 7: Senegal",
+      "href": "https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf"
+     },
+     {
+      "text": "UNCTAD, World Investment Report 2026",
+      "href": "https://unctad.org/system/files/official-document/wir2026_en.pdf"
+     },
+     {
+      "text": "BCEAO, balance of payments and international investment position of Senegal, 2024",
+      "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf"
+     },
+     {
+      "text": "Senegal, Loi 2017-07 on SEZ incentives (Journal officiel via FAOLEX)",
+      "href": "https://faolex.fao.org/docs/pdf/sen165641.pdf"
+     },
+     {
+      "text": "AfCFTA Council of Ministers, regulation on goods from special economic zones",
+      "href": "https://au-afcfta.org/wp-content/uploads/2025/04/EN-FINAL-MINISTERIAL-REGULATION-ON-SEZ-FEB-23.pdf"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1538.234375
+   },
+   {
+    "id": "s7-restrictions",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "Trade and investment restrictions and controversies, newest first",
+    "subtitle": null,
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 14,
+    "takeaway": "Takeaway. A common thread is keeping raw materials at home for local processing: a groundnut export duty since January 2017 and a seed export restriction in Q4 2024, a scrap metal export ban since May 2013, and phosphate royalties that favour processed acid. The newest controversies are a 2025 investor-state case and the exit of Mali, its biggest regional market, from ECOWAS. On imports, the oldest sore points are tariffs above Senegal's WTO ceiling and a poultry ban that the US now calls unjustified (pending clearance).",
+    "rank": null,
+    "units": "Units: dates and terms",
+    "noteLen": 516,
+    "pending": "Pending clearance: Some dates and legal facts here come from official texts (ECOWAS, the African Union and AfCFTA Secretariat, the US Trade Representative and the Federal Register, and Senegal's official journal) that are waiting for our professor's approval. Each one is marked (pending clearance).",
+    "sources": [
+     {
+      "text": "WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, Annex 7: Senegal",
+      "href": "https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf"
+     },
+     {
+      "text": "UNCTAD, World Investment Report 2026",
+      "href": "https://unctad.org/system/files/official-document/wir2026_en.pdf"
+     },
+     {
+      "text": "UNCTAD, World Investment Report 2019 (special economic zones)",
+      "href": "https://unctad.org/system/files/official-document/wir2019_en.pdf"
+     },
+     {
+      "text": "BCEAO, balance of payments and international investment position of Senegal, 2024",
+      "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf"
+     },
+     {
+      "text": "BCEAO, chronology of key events of the BCEAO and UMOA",
+      "href": "https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf"
+     },
+     {
+      "text": "WTO, ITC and UNCTAD, tariff profile of Senegal, part B",
+      "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SN_e.pdf"
+     },
+     {
+      "text": "USTR, Federal Register notice of 29 April 2026 (trade barriers)",
+      "href": "https://www.govinfo.gov/content/pkg/FR-2026-04-29/pdf/2026-08347.pdf"
+     },
+     {
+      "text": "ECOWAS Commission press statement on the withdrawals",
+      "href": "https://www.ecowas.int/wp-content/uploads/2025/01/FINAL_Press-Statement-_-ECOWAS-_-Withdrawal-BURKINA_MALI_NIGER.pdf"
+     },
+     {
+      "text": "ECOWAS, final communique of the summit of 19 July 2026",
+      "href": "https://www.ecowas.int/wp-content/uploads/2026/07/Final-Communique_-ENG.pdf"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 2034.21875
+   }
+  ],
+  "nFigures": 17,
+  "nReady": 17,
+  "nError": 0,
+  "nLoading": 0,
+  "pendingClearanceInText": 30,
+  "classLinksPathInText": 0,
+  "chartIdRefsInText": 124,
+  "emDash": 0,
+  "semicolons": 0,
+  "words": 13385,
+  "scrollWidth": 1440,
+  "innerWidth": 1440,
+  "scrollHeight": 34681,
+  "siteError": null,
+  "placeholder": null,
+  "buildStamp": "Data files last copied into the site on November 25, 2026.",
+  "footer": "Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.Every chart on this site is drawn from a chart file that our code built from raw data. Methods lists every source. Prompt Log shows how we used AI. All charts lists every chart file.Data files last copied into the site on November 25, 2026.",
+  "navItems": [
+   "Home",
+   "1Country profile",
+   "2Macro and governance",
+   "3Openness and trade",
+   "4Comparative advantage",
+   "5Value chains",
+   "6FDI",
+   "7Trade policy",
+   "Case study",
+   "Methods",
+   "Prompt Log"
+  ],
+  "loadMs": 4676,
+  "consoleErrors": [],
+  "failedRequests": []
+ },
+ "laptop:s9": {
+  "title": "Senegal's oil arrived into a peg and a debt crisis: early evidence and the risks to watch | Senegal Country App",
+  "h1": "Senegal's oil arrived into a peg and a debt crisis: early evidence and the risks to watch",
+  "kicker": "Case study",
+  "lead": "One policy, shock or episode that is distinctive to Senegal, argued with our own data.",
+  "toc": [
+   "9.1 The episode: a new oil exporter with a fixed exchange rate, in the middle of a debt crisis",
+   "What Dutch disease is, and why the peg changes the test",
+   "9.2 What our data show, argued with our own numbers",
+   "The verdict so far: Dutch disease with the CFA peg twist",
+   "What to watch",
+   "Limits",
+   "Ranks used on this page",
+   "A note on sources"
+  ],
+  "h2s": [
+   "From class",
+   "9.1 The episode: a new oil exporter with a fixed exchange rate, in the middle of a debt crisis",
+   "What Dutch disease is, and why the peg changes the test",
+   "9.2 What our data show, argued with our own numbers",
+   "The verdict so far: Dutch disease with the CFA peg twist",
+   "What to watch",
+   "Limits",
+   "Ranks used on this page",
+   "A note on sources"
+  ],
+  "fromClass": [
+   {
+    "title": "From class",
+    "items": 4,
+    "concepts": [
+     "Oil exporters' current account and the oil price",
+     "Endowment growth tilts production toward the good that uses it",
+     "Intertemporal trade: borrowing during an oil boom (Norway)",
+     "GDP vs GNI: who owns the profits (Ireland)"
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "id": "s9-timeline",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "From discovery to first oil and a debt crisis: the dated events behind the case study",
+    "subtitle": "Each event with its approved source and the quote that supports it",
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 19,
+    "takeaway": "Takeaway. Ten years passed between the 2014 discovery and first oil on 11 June 2024, and the money arrived into a hidden-debt crisis that surfaced in 2025. The policy response to the Dutch disease risk was written before production: a local content law in 2019 and a revenue law with a stabilization fund and an intergenerational fund in 2022.",
+    "rank": null,
+    "units": "Units: dates",
+    "noteLen": 697,
+    "pending": null,
+    "sources": [
+     {
+      "text": "IMF Country Report 19/28, Selected Issues (Jan 2019): discoveries, the 2019 production plan and Table 1 (owners and shares in 2019)",
+      "href": "https://www.imf.org/-/media/files/publications/cr/2019/cr1928-senegal-si.pdf"
+     },
+     {
+      "text": "IMF Country Report 23/250 (July 2023), Annex IV: the 2022 hydrocarbon revenue law",
+      "href": "https://www.imf.org/-/media/files/publications/cr/2023/english/1senea2023002.pdf"
+     },
+     {
+      "text": "IMF Press Release 24/226 (June 2024): program approval date",
+      "href": "https://www.imf.org/en/news/articles/2024/06/18/pr24226-senegal-imf-staff-concludes-mission-2nd-reviews-eff-ecf-rsf"
+     },
+     {
+      "text": "IMF Press Release 25/282 (Aug 2025): audit and debt revision",
+      "href": "https://www.imf.org/en/news/articles/2025/08/26/pr25282-senegal-imf-staff-concludes-visit"
+     },
+     {
+      "text": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: first oil and first GTA well, local content law and the Sangomar partners (Box 3)",
+      "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf"
+     },
+     {
+      "text": "BCEAO, Chronologie des evenements marquants de l'histoire de la BCEAO et de l'UMOA (Oct 2025)",
+      "href": "https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf"
+     },
+     {
+      "text": "BCEAO, Histoire du franc CFA: the 1999 euro peg at 655.957 FCFA per euro",
+      "href": "https://www.bceao.int/fr/content/histoire-du-franc-cfa"
+     },
+     {
+      "text": "IMF Country Report 23/435 (Dec 2023): production delay",
+      "href": "https://www.imf.org/-/media/files/publications/cr/2023/english/1senea2023003.pdf"
+     },
+     {
+      "text": "IMF Press Release 26/282 (1 Sep 2026): staff-level agreement",
+      "href": "https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement"
+     },
+     {
+      "text": "World Bank Macro Poverty Outlook, Senegal, April 2026 (two-page country note)",
+      "href": "https://documents.worldbank.org/curated/en/099816508072670334/pdf/Bulk-912454e4-43cb-4187-b79d-bce49842500a.pdf"
+     },
+     {
+      "text": "ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), monthly bulletins January 2023 to September 2026 (listing page)",
+      "href": "https://www.ansd.sn/node/13514"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 2274.40625
+   },
+   {
+    "id": "s9-export-mix",
+    "state": "ready",
+    "cls": "chart chart-type-stacked_bar",
+    "title": "Oil arrives in the export mix: Senegal's goods exports by product, 2019-2025",
+    "subtitle": "BACI to 2024, Senegal's own Comtrade report for 2025, billion current US dollars",
+    "hasPlot": true,
+    "xTitles": [
+     "Year (2025 = Senegal's own report, not yet in BACI)"
+    ],
+    "yTitles": [
+     "Goods exports, billion current US dollars"
+    ],
+    "legend": true,
+    "tableRows": 7,
+    "takeaway": "Takeaway. Crude oil and gas were 0.4% of Senegal's exports in 2023 and 13.6% in 2024 on BACI, and 28.5% in 2025 on Senegal's own report, when total exports reached 10.0 billion US dollars. Non-oil exports did not shrink: on Senegal's report they were 4.2 billion in 2023, 4.3 billion in 2024 and 5.7 billion in 2025.",
+    "rank": null,
+    "units": "Units: billion current US dollars",
+    "noteLen": 1258,
+    "pending": null,
+    "sources": [
+     {
+      "text": "CEPII BACI HS02 V202601 (2002-2024), Senegal as exporter, values FOB in current US dollars",
+      "href": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip"
+     },
+     {
+      "text": "UN Comtrade public preview, Senegal's own report for 2025: exports by HS chapter",
+      "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true"
+     },
+     {
+      "text": "UN Comtrade public preview, Senegal's own report for 2025: exports of HS 2709, 2710 and 2711",
+      "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true"
+     },
+     {
+      "text": "UN Comtrade public preview, Senegal's own report for 2024: exports by HS chapter, used for the overlap note",
+      "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true"
+     },
+     {
+      "text": "UN Comtrade public preview, Senegal's own report for 2024: exports of HS 2709, 2710 and 2711",
+      "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1052.8125
+   },
+   {
+    "id": "s9-oil-destinations",
+    "state": "ready",
+    "cls": "chart chart-type-bar",
+    "title": "Where the first crude went, 2024: crude oil and fish exports by destination (BACI)",
+    "subtitle": "Million current US dollars, Senegal as exporter. Crude goes to Asia and Europe, fish splits between Europe and the neighbours",
+    "hasPlot": true,
+    "xTitles": [
+     "Destination"
+    ],
+    "yTitles": [
+     "Exports, million current US dollars"
+    ],
+    "legend": true,
+    "tableRows": 12,
+    "takeaway": "Takeaway. Senegal's first crude went far: 63.5% to China, 27.6% to Europe and 0.7% to Sub-Saharan Africa in 2024. After China the largest buyers were Netherlands (9.4%) and Spain (8.3%). Fish, the largest non-oil export, splits between Europe (40.2%) and Sub-Saharan Africa (38.5%), and its single largest buyer is next door, Côte d'Ivoire (23.9%). A homogeneous good shipped by tanker goes where the price is, so distance matters less for crude than for the goods in our gravity section.",
+    "rank": null,
+    "units": "Units: million current US dollars",
+    "noteLen": 784,
+    "pending": null,
+    "sources": [
+     {
+      "text": "CEPII BACI HS02 V202601 (2002-2024), Senegal as exporter, values FOB in current US dollars",
+      "href": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip"
+     },
+     {
+      "text": "World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)",
+      "href": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+     },
+     {
+      "text": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (crude export volume shares, printed p.13)",
+      "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1044
+   },
+   {
+    "id": "s9-monthly-ramp",
+    "state": "ready",
+    "cls": "chart chart-type-stacked_bar",
+    "title": "The ramp-up month by month: Senegal's oil and gas exports, Jan 2023 to Sep 2026 (ANSD)",
+    "subtitle": "Crude oil, LNG and other petroleum products, billion CFA francs, FOB",
+    "hasPlot": true,
+    "xTitles": [
+     "Month"
+    ],
+    "yTitles": [
+     "Exports, billion CFA francs"
+    ],
+    "legend": true,
+    "tableRows": 45,
+    "takeaway": "Takeaway. Crude exports were near zero until September 2024, three months after BCEAO's first-oil date, then became lumpy cargo-sized months of 36 to 303 billion FCFA in 2025. Crude and LNG together were 28.3% of 2025 exports, and 34.5% in January to September 2026.",
+    "rank": null,
+    "units": "Units: billion CFA francs",
+    "noteLen": 1366,
+    "pending": null,
+    "sources": [
+     {
+      "text": "ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), monthly bulletins January 2023 to September 2026 (listing page)",
+      "href": "https://www.ansd.sn/node/13514"
+     },
+     {
+      "text": "ANSD, BMSCE September 2026 (the latest bulletin, which also prints the year-earlier months)",
+      "href": "https://www.ansd.sn/sites/default/files/2026-11/BMSCE_SEPT_2026.pdf"
+     },
+     {
+      "text": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (first oil and first GTA well dates)",
+      "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1079.0625
+   },
+   {
+    "id": "s9-monthly-tonnes",
+    "state": "ready",
+    "cls": "chart chart-type-line",
+    "title": "Volumes, not just values: crude and LNG exports and crude imports by month, Jan 2023 to Sep 2026 (ANSD)",
+    "subtitle": "Thousand tonnes, net weight",
+    "hasPlot": true,
+    "xTitles": [
+     "Month"
+    ],
+    "yTitles": [
+     "Thousand tonnes"
+    ],
+    "legend": true,
+    "tableRows": 45,
+    "takeaway": "Takeaway. Senegal shipped 5.1 million tonnes of crude in 2025, its first full year, and 4.3 million in the first nine months of 2026, 13% more than in the same months of 2025. The refinery still imported about 1.4 million tonnes of crude in 2025.",
+    "rank": null,
+    "units": "Units: thousand tonnes",
+    "noteLen": 921,
+    "pending": null,
+    "sources": [
+     {
+      "text": "ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), monthly bulletins January 2023 to September 2026 (listing page)",
+      "href": "https://www.ansd.sn/node/13514"
+     },
+     {
+      "text": "ANSD, BMSCE September 2026 (the latest bulletin, which also prints the year-earlier months)",
+      "href": "https://www.ansd.sn/sites/default/files/2026-11/BMSCE_SEPT_2026.pdf"
+     },
+     {
+      "text": "World Bank Macro Poverty Outlook, Senegal, April 2026 (two-page country note)",
+      "href": "https://documents.worldbank.org/curated/en/099816508072670334/pdf/Bulk-912454e4-43cb-4187-b79d-bce49842500a.pdf"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1016.0625
+   },
+   {
+    "id": "s9-rer-under-peg",
+    "state": "ready",
+    "cls": "chart chart-type-line",
+    "title": "The peg twist: Senegal's effective and bilateral real exchange rates, 2010-2025",
+    "subtitle": "IMF real and nominal effective rates, our bilateral real rate against the euro area, and a France-only check, 2010 = 100",
+    "hasPlot": true,
+    "xTitles": [
+     "Year"
+    ],
+    "yTitles": [
+     "Index, 2010 = 100 (up =Senegal more expensive)"
+    ],
+    "legend": true,
+    "tableRows": 16,
+    "takeaway": "Takeaway. A real appreciation did happen: the IMF real effective rate rose 8.2% from 2022 to 2025. But the nominal effective rate rose more (13.3%), and against the euro area, where the peg shuts the nominal channel, Senegal got slightly cheaper (-2.4%). The appreciation came through the euro and partner currencies, not through Senegalese prices.",
+    "rank": "Rank in 2025 on Real effective exchange rate change 2022-2025, IMF Africa REO (1 = smallest real appreciation, Sub-Saharan Africa only): 25th of 42 in Sub-Saharan Africa. No worldwide rank is available for this measure.",
+    "units": "Units: index, 2010 = 100",
+    "noteLen": 1574,
+    "pending": null,
+    "sources": [
+     {
+      "text": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), EREER: real effective exchange rate, 2010 = 100",
+      "href": "https://www.imf.org/external/datamapper/api/v1/EREER/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), ENEER: nominal effective exchange rate, 2010 = 100",
+      "href": "https://www.imf.org/external/datamapper/api/v1/ENEER/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "World Bank WDI, FP.CPI.TOTL.ZG (inflation, consumer prices, annual %, Senegal and the euro area)",
+      "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2025&per_page=2000"
+     },
+     {
+      "text": "World Bank WDI, FP.CPI.TOTL (consumer price index, 2010 = 100, Senegal and France)",
+      "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL?format=json&date=2000:2025&per_page=2000"
+     },
+     {
+      "text": "World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)",
+      "href": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1220.40625
+   },
+   {
+    "id": "s9-inflation-gap",
+    "state": "ready",
+    "cls": "chart chart-type-bar",
+    "title": "The Dutch disease price channel: inflation gap with the euro area, 2010-2025",
+    "subtitle": "Consumer price inflation minus euro area inflation, percentage points, three CFA franc countries",
+    "hasPlot": true,
+    "xTitles": [
+     "Year"
+    ],
+    "yTitles": [
+     "Inflation gap with the euroarea, percentage points"
+    ],
+    "legend": true,
+    "tableRows": 16,
+    "takeaway": "Takeaway. The price channel has not opened. Senegal's inflation ran 1.5 points below the euro area's in 2024 and 1.0 points below in 2025, which ranks it 46 of 193 worldwide and 11 of 47 in Sub-Saharan Africa on 2025 inflation (1 = lowest). Oil money has not yet shown up as faster domestic price rises.",
+    "rank": "Rank in 2025 on Inflation, average consumer prices, IMF WEO (1 = lowest): 46th of 193 worldwide and 11th of 47 in Sub-Saharan Africa.",
+    "units": "Units: percentage points",
+    "noteLen": 870,
+    "pending": null,
+    "sources": [
+     {
+      "text": "World Bank WDI, FP.CPI.TOTL.ZG (inflation, consumer prices, annual %)",
+      "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2025&per_page=2000"
+     },
+     {
+      "text": "IMF DataMapper, World Economic Outlook (October 2026), PCPIPCH: inflation, average consumer prices, all economies, used for the ranks",
+      "href": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)",
+      "href": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1005.8125
+   },
+   {
+    "id": "s9-waemu-inflation",
+    "state": "ready",
+    "cls": "chart chart-type-bar",
+    "title": "Inflation across the CFA franc zone: WAEMU countries, 2023-2025 averages and September 2026",
+    "subtitle": "BCEAO monthly statistical bulletin, consumer prices, percent",
+    "hasPlot": true,
+    "xTitles": [
+     "Consumer price inflation, percent"
+    ],
+    "yTitles": [
+     "Period"
+    ],
+    "legend": true,
+    "tableRows": 4,
+    "takeaway": "Takeaway. Inside the CFA franc zone the picture is mixed. Senegal's 2025 inflation of 1.4% was above the WAEMU average of 0.0% and ranked 7 of 8 (1 = lowest), while in September 2026 it was 1.0% against 1.9% and ranked 2 of 8. One year above the zone average at a very low level is a point to watch, not yet a trend.",
+    "rank": null,
+    "units": "Units: percent",
+    "noteLen": 838,
+    "pending": null,
+    "sources": [
+     {
+      "text": "BCEAO, Bulletin mensuel des statistiques, September 2026, Tableau 2.3.2.1 (inflation by WAEMU member)",
+      "href": "https://www.bceao.int/sites/default/files/2026-11/Bulletin%20mensuel%20des%20statistiques%20-%20Septembre%202026.pdf"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1193.0625
+   },
+   {
+    "id": "s9-growth-split",
+    "state": "ready",
+    "cls": "chart chart-type-line",
+    "title": "Growth with and without oil: Senegal's real GDP growth, 2010-2025, and the World Bank's outlook to 2028",
+    "subtitle": "IMF headline and non-oil real GDP growth, percent a year, with the World Bank's April 2026 forecast",
+    "hasPlot": true,
+    "xTitles": [
+     "Year"
+    ],
+    "yTitles": [
+     "Real GDP growth, percent a year"
+    ],
+    "legend": true,
+    "tableRows": 19,
+    "takeaway": "Takeaway. Headline growth of 6.7% in 2025 ranks 22 of 193 worldwide and 8 of 47 in Sub-Saharan Africa, but it is an oil number: growth outside hydrocarbons slowed to 3.0% in 2024 and 2.2% in 2025, from an average of 6.2% in 2015-2019. That slowdown overlaps with the debt crisis, so it is a warning sign to watch, not proof of Dutch disease.",
+    "rank": "Rank in 2025 on Real GDP growth, IMF WEO (1 = fastest): 22nd of 193 worldwide and 8th of 47 in Sub-Saharan Africa.",
+    "units": "Units: percent a year",
+    "noteLen": 1266,
+    "pending": null,
+    "sources": [
+     {
+      "text": "IMF DataMapper, World Economic Outlook (October 2026), NGDP_RPCH: real GDP growth, all economies",
+      "href": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), NGDPXO_RPCH: real non-oil GDP growth, African economies",
+      "href": "https://www.imf.org/external/datamapper/api/v1/NGDPXO_RPCH/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028)",
+      "href": "https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf"
+     },
+     {
+      "text": "World Bank Macro Poverty Outlook, Senegal, April 2026 (two-page country note)",
+      "href": "https://documents.worldbank.org/curated/en/099816508072670334/pdf/Bulk-912454e4-43cb-4187-b79d-bce49842500a.pdf"
+     },
+     {
+      "text": "IMF Press Release 26/282 (1 Sep 2026): 2025 growth, non-hydrocarbon growth, Q1 2026 rebound",
+      "href": "https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement"
+     },
+     {
+      "text": "World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)",
+      "href": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1229.953125
+   },
+   {
+    "id": "s9-sector-shares",
+    "state": "ready",
+    "cls": "chart chart-type-line",
+    "title": "Is anything moving out of farms and factories? Value added shares of GDP, Senegal, 2010-2025",
+    "subtitle": "World Bank WDI, percent of GDP",
+    "hasPlot": true,
+    "xTitles": [
+     "Year"
+    ],
+    "yTitles": [
+     "Value added, percent of GDP"
+    ],
+    "legend": true,
+    "tableRows": 16,
+    "takeaway": "Takeaway. Manufacturing's share of GDP was already sliding before oil, from 17.0% in 2015 to 14.5% in 2023, and reached 13.2% in 2025. The trend predates oil, and services did not boom (49.6% to 46.3%), so the data show no resource movement into non-traded sectors yet.",
+    "rank": null,
+    "units": "Units: percent of GDP",
+    "noteLen": 784,
+    "pending": null,
+    "sources": [
+     {
+      "text": "World Bank WDI, NV.IND.MANF.ZS (Manufacturing, value added, % of GDP)",
+      "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.IND.MANF.ZS?format=json&date=2000:2025&per_page=2000"
+     },
+     {
+      "text": "World Bank WDI, NV.AGR.TOTL.ZS (Agriculture, forestry and fishing, value added, % of GDP)",
+      "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.AGR.TOTL.ZS?format=json&date=2000:2025&per_page=2000"
+     },
+     {
+      "text": "World Bank WDI, NV.SRV.TOTL.ZS (Services, value added, % of GDP)",
+      "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.SRV.TOTL.ZS?format=json&date=2000:2025&per_page=2000"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 974.0625
+   },
+   {
+    "id": "s9-debt",
+    "state": "ready",
+    "cls": "chart chart-type-line",
+    "title": "Oil arrived into a debt crisis: general government gross debt, 2010-2025, with the World Bank's line to 2028",
+    "subtitle": "Percent of GDP, IMF WEO for Senegal and peers, World Bank MPO April 2026 for Senegal (dotted)",
+    "hasPlot": true,
+    "xTitles": [
+     "Year"
+    ],
+    "yTitles": [
+     "Gross government debt, percent of GDP"
+    ],
+    "legend": true,
+    "tableRows": 19,
+    "takeaway": "Takeaway. Oil arrived into a debt crisis. Government debt was 128% of GDP in 2025 on the IMF's series, up from 80% in 2019, and ranks 181 of 190 worldwide and 45 of 46 in Sub-Saharan Africa (1 = lowest). After the Court of Auditors' report of February 2025, a reconciliation by an outside audit firm led the authorities to revise the end-2023 central government figure from 74.4% to 111.0% of GDP (IMF press release, August 2025), so the first oil money met a government that had already borrowed against it.",
+    "rank": "Rank in 2025 on General government gross debt, % of GDP, IMF WEO (1 = lowest): 181st of 190 worldwide and 45th of 46 in Sub-Saharan Africa.",
+    "units": "Units: percent of GDP",
+    "noteLen": 1415,
+    "pending": null,
+    "sources": [
+     {
+      "text": "IMF DataMapper, World Economic Outlook (October 2026), GGXWDG_NGDP: general government gross debt, % of GDP, all economies",
+      "href": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028)",
+      "href": "https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf"
+     },
+     {
+      "text": "IMF Press Release 25/282 (26 Aug 2025): central government debt revised after an outside audit firm's reconciliation",
+      "href": "https://www.imf.org/en/news/articles/2025/08/26/pr25282-senegal-imf-staff-concludes-visit"
+     },
+     {
+      "text": "World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)",
+      "href": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": true,
+    "yearSlider": false,
+    "height": 1316.9375
+   },
+   {
+    "id": "s9-fiscal-balance",
+    "state": "ready",
+    "cls": "chart chart-type-line",
+    "title": "No windfall in the budget yet: revenue and the overall balance, Senegal, 2010-2025, World Bank line to 2028",
+    "subtitle": "Percent of GDP, IMF Africa REO and WEO, World Bank MPO April 2026 (dotted)",
+    "hasPlot": true,
+    "xTitles": [
+     "Year"
+    ],
+    "yTitles": [
+     "Percent of GDP"
+    ],
+    "legend": true,
+    "tableRows": 19,
+    "takeaway": "Takeaway. Revenue has barely moved: 19.7% of GDP in 2023 and 20.3% in 2025. The IMF expected the oil take to be small (0.5 to 1.6% of GDP a year) and part of it is parked by law, so the spending effect that drives Dutch disease is small by design. The deficit fell from 13.7% of GDP in 2024 to 6.4% in 2025 through consolidation, not oil.",
+    "rank": null,
+    "units": "Units: percent of GDP",
+    "noteLen": 1001,
+    "pending": null,
+    "sources": [
+     {
+      "text": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), GGRXG_GDP: government revenue excluding grants, % of GDP",
+      "href": "https://www.imf.org/external/datamapper/api/v1/GGRXG_GDP/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "IMF DataMapper, World Economic Outlook (October 2026), GGXCNL_NGDP: general government net lending or borrowing, % of GDP",
+      "href": "https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028)",
+      "href": "https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf"
+     },
+     {
+      "text": "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 3: projected hydrocarbon revenue",
+      "href": "https://www.imf.org/-/media/files/publications/cr/2019/cr1928-senegal-si.pdf"
+     },
+     {
+      "text": "IMF Country Report 23/250 (July 2023), Annex IV: the 2022 hydrocarbon revenue law",
+      "href": "https://www.imf.org/-/media/files/publications/cr/2023/english/1senea2023002.pdf"
+     },
+     {
+      "text": "IMF Press Release 26/216 (22 June 2026): overall fiscal deficit 2024 and 2025",
+      "href": "https://www.imf.org/en/news/articles/2026/06/22/pr26216-senegal-imf-staff-concludes-visit"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 1132.953125
+   },
+   {
+    "id": "s9-current-account",
+    "state": "ready",
+    "cls": "chart chart-type-line",
+    "title": "The current account swing: Senegal, 2010-2025, three sources and the World Bank's forecast to 2028",
+    "subtitle": "Percent of GDP. IMF WEO (main), BCEAO and World Bank MPO (dotted), IMF trade balance (dashed), peers via the switcher",
+    "hasPlot": true,
+    "xTitles": [
+     "Year"
+    ],
+    "yTitles": [
+     "Balance, percent of GDP"
+    ],
+    "legend": true,
+    "tableRows": 19,
+    "takeaway": "Takeaway. The external side moved first and fastest: the current account deficit went from 19.8% of GDP in 2023, when the platforms were being built with imported equipment and foreign money, to 11.5% in 2024 and 1.2% in 2025 on the IMF's numbers (the World Bank puts the 2025 deficit at 5.5%). Senegal's rank moved from 183 of 192 worldwide and 46 of 47 in Sub-Saharan Africa to 96 of 192 worldwide and 15 of 47 in Sub-Saharan Africa (1 = largest surplus). This is the Norway pattern from class: borrow while you build, then export.",
+    "rank": "Rank in 2025 on Current account balance, % of GDP, IMF WEO (1 = largest surplus): 96th of 192 worldwide and 15th of 47 in Sub-Saharan Africa.",
+    "units": "Units: percent of GDP",
+    "noteLen": 1439,
+    "pending": null,
+    "sources": [
+     {
+      "text": "IMF DataMapper, World Economic Outlook (October 2026), BCA_NGDPD: current account balance, % of GDP, all economies",
+      "href": "https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), BT_GDP: trade balance, % of GDP",
+      "href": "https://www.imf.org/external/datamapper/api/v1/BT_GDP/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), BX_GDP: exports of goods and services, % of GDP",
+      "href": "https://www.imf.org/external/datamapper/api/v1/BX_GDP/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), TTT: terms of trade, 2010 = 100",
+      "href": "https://www.imf.org/external/datamapper/api/v1/TTT/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), BFD_GDP: net FDI, % of GDP",
+      "href": "https://www.imf.org/external/datamapper/api/v1/BFD_GDP/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Tableau 1 (current account, % of GDP)",
+      "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf"
+     },
+     {
+      "text": "World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028)",
+      "href": "https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf"
+     },
+     {
+      "text": "World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)",
+      "href": "https://api.worldbank.org/v2/country?format=json&per_page=400"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": true,
+    "yearSlider": false,
+    "height": 1400.9375
+   },
+   {
+    "id": "s9-what-to-watch",
+    "state": "ready",
+    "cls": "chart chart-type-table",
+    "title": "What to watch: the indicators that would show Dutch disease, and where they stand",
+    "subtitle": "Latest readings from the section 9 charts, with the bad sign to look for",
+    "hasPlot": false,
+    "xTitles": [],
+    "yTitles": [],
+    "legend": false,
+    "tableRows": 12,
+    "takeaway": "Takeaway. As of the latest data none of the price or sector indicators shows Dutch disease: inflation is below the euro area's, the bilateral real rate is lower than before oil, non-oil exports grew and manufacturing's slide predates oil. The live risks are fiscal and external: debt near 128% of GDP, oil revenue still unpublished, a current account that will move with the oil price, and a production plateau the World Bank already expects.",
+    "rank": null,
+    "units": "Units: mixed, stated in each row",
+    "noteLen": 766,
+    "pending": null,
+    "sources": [
+     {
+      "text": "IMF DataMapper, World Economic Outlook (October 2026), PCPIPCH: inflation, all economies",
+      "href": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), EREER: real effective exchange rate",
+      "href": "https://www.imf.org/external/datamapper/api/v1/EREER/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), NGDPXO_RPCH: real non-oil GDP growth",
+      "href": "https://www.imf.org/external/datamapper/api/v1/NGDPXO_RPCH/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "IMF DataMapper, World Economic Outlook (October 2026), GGXWDG_NGDP: general government gross debt",
+      "href": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "IMF DataMapper, World Economic Outlook (October 2026), BCA_NGDPD: current account balance",
+      "href": "https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), GGRXG_GDP: revenue excluding grants",
+      "href": "https://www.imf.org/external/datamapper/api/v1/GGRXG_GDP/SEN/CIV/GHA/MLI/MRT/NGA"
+     },
+     {
+      "text": "World Bank WDI, FP.CPI.TOTL.ZG (inflation)",
+      "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2025&per_page=2000"
+     },
+     {
+      "text": "World Bank WDI, NV.IND.MANF.ZS (manufacturing value added, % of GDP)",
+      "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.IND.MANF.ZS?format=json&date=2000:2025&per_page=2000"
+     },
+     {
+      "text": "UN Comtrade public preview, Senegal's own report for 2025: exports by chapter",
+      "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true"
+     },
+     {
+      "text": "ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), monthly bulletins January 2023 to September 2026 (listing page)",
+      "href": "https://www.ansd.sn/node/13514"
+     },
+     {
+      "text": "World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028)",
+      "href": "https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf"
+     },
+     {
+      "text": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Tableau 1 (primary income and nominal GDP)",
+      "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf"
+     },
+     {
+      "text": "BCEAO, Bulletin mensuel des statistiques, September 2026",
+      "href": "https://www.bceao.int/sites/default/files/2026-11/Bulletin%20mensuel%20des%20statistiques%20-%20Septembre%202026.pdf"
+     }
+    ],
+    "error": null,
+    "peerSwitcher": false,
+    "yearSlider": false,
+    "height": 2009.84375
+   }
+  ],
+  "nFigures": 14,
+  "nReady": 14,
+  "nError": 0,
+  "nLoading": 0,
+  "pendingClearanceInText": 0,
+  "classLinksPathInText": 0,
+  "chartIdRefsInText": 138,
+  "emDash": 0,
+  "semicolons": 0,
+  "words": 12350,
+  "scrollWidth": 1440,
+  "innerWidth": 1440,
+  "scrollHeight": 29827,
+  "siteError": null,
+  "placeholder": null,
+  "buildStamp": "Data files last copied into the site on November 25, 2026.",
+  "footer": "Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.Every chart on this site is drawn from a chart file that our code built from raw data. Methods lists every source. Prompt Log shows how we used AI. All charts lists every chart file.Data files last copied into the site on November 25, 2026.",
+  "navItems": [
+   "Home",
+   "1Country profile",
+   "2Macro and governance",
+   "3Openness and trade",
+   "4Comparative advantage",
+   "5Value chains",
+   "6FDI",
+   "7Trade policy",
+   "Case study",
+   "Methods",
+   "Prompt Log"
+  ],
+  "loadMs": 4203,
+  "consoleErrors": [],
+  "failedRequests": []
+ },
+ "laptop:methods": {
+  "title": "Methods | Senegal Country App",
+  "h1": "Methods and data",
+  "kicker": "Methods",
+  "lead": "How we built every chart on this site: where the data come from, how each measure is computed, how ranks are counted, and how we used AI.",
+  "toc": [],
+  "h2s": [
+   "How the numbers are built",
+   "Formulas",
+   "How ranks are counted",
+   "Choices that change what you see",
+   "Data sources",
+   "Code",
+   "How we used AI"
+  ],
+  "fromClass": [],
+  "figures": [],
+  "nFigures": 0,
+  "nReady": 0,
+  "nError": 0,
+  "nLoading": 0,
+  "pendingClearanceInText": 0,
+  "classLinksPathInText": 0,
+  "chartIdRefsInText": 9,
+  "emDash": 0,
+  "semicolons": 3,
+  "words": 4065,
+  "scrollWidth": 1440,
+  "innerWidth": 1440,
+  "scrollHeight": 11737,
+  "siteError": null,
+  "placeholder": null,
+  "buildStamp": "Data files last copied into the site on November 25, 2026.",
+  "footer": "Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.Every chart on this site is drawn from a chart file that our code built from raw data. Methods lists every source. Prompt Log shows how we used AI. All charts lists every chart file.Data files last copied into the site on November 25, 2026.",
+  "navItems": [
+   "Home",
+   "1Country profile",
+   "2Macro and governance",
+   "3Openness and trade",
+   "4Comparative advantage",
+   "5Value chains",
+   "6FDI",
+   "7Trade policy",
+   "Case study",
+   "Methods",
+   "Prompt Log"
+  ],
+  "loadMs": 2479,
+  "consoleErrors": [],
+  "failedRequests": []
+ },
+ "laptop:promptlog": {
+  "title": "Prompt Log | Senegal Country App",
+  "h1": "Prompt Log",
+  "kicker": "AI use",
+  "lead": "Our prompts and our critical review of AI output. These are the same Markdown files we submit with the site link.",
+  "toc": [],
+  "h2s": [
+   "Prompt log",
+   "Prompts in other AI tools",
+   "AI checks",
+   "How we check AI output"
+  ],
+  "fromClass": [],
+  "figures": [],
+  "nFigures": 0,
+  "nReady": 0,
+  "nError": 0,
+  "nLoading": 0,
+  "pendingClearanceInText": 0,
+  "classLinksPathInText": 0,
+  "chartIdRefsInText": 0,
+  "emDash": 0,
+  "semicolons": 0,
+  "words": 5197,
+  "scrollWidth": 1440,
+  "innerWidth": 1440,
+  "scrollHeight": 18373,
+  "siteError": null,
+  "placeholder": null,
+  "buildStamp": "Data files last copied into the site on November 25, 2026.",
+  "footer": "Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.Every chart on this site is drawn from a chart file that our code built from raw data. Methods lists every source. Prompt Log shows how we used AI. All charts lists every chart file.Data files last copied into the site on November 25, 2026.",
+  "navItems": [
+   "Home",
+   "1Country profile",
+   "2Macro and governance",
+   "3Openness and trade",
+   "4Comparative advantage",
+   "5Value chains",
+   "6FDI",
+   "7Trade policy",
+   "Case study",
+   "Methods",
+   "Prompt Log"
+  ],
+  "loadMs": 3087,
+  "consoleErrors": [],
+  "failedRequests": []
+ },
+ "laptop:allcharts": {
+  "title": "All charts | Senegal Country App",
+  "h1": "All charts",
+  "kicker": "Index",
+  "lead": "Every chart file on the site, grouped by page. Each file passes the schema check before the site is built.",
+  "toc": [],
+  "h2s": [
+   "1. Country profile",
+   "2. Macroeconomy, business climate and governance",
+   "3. Openness and trade patterns",
+   "4. Specialization and comparative advantage",
+   "5. Position in global value chains",
+   "6. Foreign direct investment",
+   "7. Trade policy and major agreements",
+   "Case study"
+  ],
+  "fromClass": [],
+  "figures": [],
+  "nFigures": 0,
+  "nReady": 0,
+  "nError": 0,
+  "nLoading": 0,
+  "pendingClearanceInText": 0,
+  "classLinksPathInText": 0,
+  "chartIdRefsInText": 0,
+  "emDash": 0,
+  "semicolons": 0,
+  "words": 1927,
+  "scrollWidth": 1440,
+  "innerWidth": 1440,
+  "scrollHeight": 7886,
+  "siteError": null,
+  "placeholder": null,
+  "buildStamp": "Data files last copied into the site on November 25, 2026.",
+  "footer": "Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.Every chart on this site is drawn from a chart file that our code built from raw data. Methods lists every source. Prompt Log shows how we used AI. All charts lists every chart file.Data files last copied into the site on November 25, 2026.",
+  "navItems": [
+   "Home",
+   "1Country profile",
+   "2Macro and governance",
+   "3Openness and trade",
+   "4Comparative advantage",
+   "5Value chains",
+   "6FDI",
+   "7Trade policy",
+   "Case study",
+   "Methods",
+   "Prompt Log"
+  ],
+  "loadMs": 2082,
+  "consoleErrors": [],
+  "failedRequests": []
+ }
+}

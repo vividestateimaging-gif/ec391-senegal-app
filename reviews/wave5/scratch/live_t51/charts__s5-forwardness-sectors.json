@@ -1,0 +1,78 @@
+{
+  "id": "s5-forwardness-sectors",
+  "section": "5",
+  "title": "Upstream or downstream by sector: World Bank forwardness index, Senegal, 2022 (OECD tables)",
+  "type": "bar",
+  "x_label": "Exporting sector (sectors with at least 1.0% of Senegal's exports)",
+  "y_label": "Forwardness index, -1 (downstream) to 1 (upstream)",
+  "units": "index from -1 to 1",
+  "data": {
+    "series": [
+      {
+        "name": "Forwardness",
+        "x": [
+          "Mining of metal ores",
+          "Agriculture and hunting",
+          "Other mining and quarrying",
+          "Manufacture of basic precious and other non-ferrous metals",
+          "Manufacture of basic iron and steel",
+          "Administrative and support service activities",
+          "Warehousing and support activities for transportation",
+          "Manufacture of furniture",
+          "Wholesale and retail trade",
+          "Professional, scientific and technical activities",
+          "Manufacture of chemicals and chemical products",
+          "Financial and insurance activities",
+          "Land transport and transport via pipelines",
+          "Telecommunications",
+          "Manufacture of textiles, wearing apparel, leather and related products",
+          "Manufacture of food products, beverages and tobacco products",
+          "Manufacture of coke and refined petroleum products",
+          "Manufacture of other non-metallic mineral products",
+          "Accommodation and food service activities"
+        ],
+        "y": [
+          0.76,
+          0.5,
+          0.45,
+          0.43,
+          0.19,
+          0.12,
+          0.08,
+          0.05,
+          0.03,
+          0.02,
+          0.0,
+          -0.03,
+          -0.17,
+          -0.48,
+          -0.52,
+          -0.56,
+          -0.73,
+          -0.84,
+          -0.97
+        ],
+        "iso3": "SEN"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "World Bank GVC database on WITS (Borin, Mancini and Taglioni, WDR 2020 method): GVC-related trade by exporter, sector, year and source table",
+      "url": "https://wits.worldbank.org/data/public/gvc_trade.zip",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "World Bank GVC database user guide (definitions of pure backward, pure forward, two-sided and forwardness)",
+      "url": "https://wits.worldbank.org/docs/gvc-data-usage-guide.pdf",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "World Bank forwardness = (pure forward minus pure backward) / GVC-related trade, from -1 to 1. Above 0 leans upstream (the country sells inputs that others process and re-export), below 0 leans downstream (the country assembles or processes imported inputs). The world value is 0 by construction. Computed by the World Bank from the OECD inter-country input-output tables (the same tables behind TiVA), traced in Senegal's exporting sector. Only the 19 sectors with at least 1.0% of Senegal's exports are shown, ordered from most upstream to most downstream. Country-wide forwardness is -0.15 in 2022. The FVA/DVX family (TiVA, UNCTAD-Eora) and the World Bank's Borin-Mancini family (pure backward, pure forward, two-sided) use different formulas, so values are compared only within one family.",
+  "takeaway": "Of Senegal's 19 export sectors with at least 1.0% of exports in 2022, 10 lean upstream (forwardness above 0), led by mining of metal ores (0.76), and 9 lean downstream, led by accommodation and food service activities (-0.97). Mining of metal ores sits upstream (0.76): its ore is processed and re-exported by others. Refined petroleum (-0.73) and food processing (-0.56) sit downstream, because they process imported crude and farm inputs. Chemicals sit near the middle at 0.0.",
+  "rubric_rows": [
+    "5.3",
+    "5.4"
+  ],
+  "script": "analysis/s5/sectors.py"
+}

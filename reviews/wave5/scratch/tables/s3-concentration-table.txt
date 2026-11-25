@@ -1,0 +1,6 @@
+COLS: ["Economy", "ISO3", "Year", "Export HHI", "Top export partner", "Top-1 share of exports, %", "Top-2 share of exports, %", "Export partners (count)", "Export HHI global rank (of N, 1 = most diversified)", "Export HHI Sub-Saharan Africa rank (of N)", "Import HHI", "Top import source", "Top-1 share of imports, %", "Import partners (count)", "Import HHI global rank (of N)", "Import HHI Sub-Saharan Africa rank (of N)"]
+["Senegal", "SEN", 2024, 0.087, "Mali", 19.2, 34.2, 165, "62 of 212", "8 of 48", 0.06, "China", 17.7, 166, "19 of 212", "1 of 48"]
+["Cote d'Ivoire", "CIV", 2024, 0.076, "Switzerland", 21.2, 32.0, 152, "48 of 212", "7 of 48", 0.062, "China", 16.7, 195, "24 of 212", "3 of 48"]
+["Ghana", "GHA", 2024, 0.113, "Switzerland", 26.7, 39.1, 125, "95 of 212", "17 of 48", 0.247, "China", 48.3, 113, "181 of 212", "41 of 48"]
+["Mali", "MLI", 2024, 0.155, "Uganda", 28.6, 45.7, 107, "131 of 212", "27 of 48", 0.154, "Cote d'Ivoire", 27.2, 88, "130 of 212", "29 of 48"]
+["Median of ranked economies", "-", 2024, 0.127, "-", null, null, null, "-", "-", 0.128, "-", null, null, "-", "-"]

@@ -1,0 +1,31 @@
+--- repo/charts/s9-timeline.json
++++ live/charts/s9-timeline.json
+@@ -52,12 +51,0 @@
+-    "January 2019",
+-    "IMF lists Cairn Energy as Sangomar's operator with 40%, next to Woodside (35%), FAR (15%) and Petrosen (10%)",
+-    "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 1",
+-    "Sangomar Block Cairn Energy PLC (40%) ● Woodside (35%)● FAR (15%)● Petrosen (10%)"
+-   ],
+-   [
+-    "January 2019",
+-    "IMF lists Kosmos as operator of the block that holds GTA with 30%, next to BP (60%) and Petrosen (10%)",
+-    "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 1",
+-    "Saint Louis off-shore profond Block (Greater Tortue deposit) Kosmos (30%) ● BP (60%)● Petrosen (10%)"
+-   ],
+-   [
+@@ -80,6 +67,0 @@
+-   ],
+-   [
+-    "2024",
+-    "BCEAO names Woodside, MODEC and Subsea7 as the partners at Sangomar, with more than 775 billion FCFA of local spending",
+-    "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Box 3 (printed p.8)",
+-    "A Sangomar, les partenaires Woodside, MODEC et Subsea7 totalisent plus de 775 milliards de francs CFA"
+@@ -133 +115 @@
+-   "name": "IMF Country Report 19/28, Selected Issues (Jan 2019): discoveries, the 2019 production plan and Table 1 (owners and shares in 2019)",
++   "name": "IMF Country Report 19/28, Selected Issues (Jan 2019): discoveries and the 2019 production plan",
+@@ -153 +135 @@
+-   "name": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: first oil and first GTA well, local content law and the Sangomar partners (Box 3)",
++   "name": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: first oil and first GTA well, local content law (Box 3)",
+@@ -188 +170 @@
+- "note": "19 dated events. Every row rests on a quote from a saved file of an approved source (IMF country reports and press releases, BCEAO reports and web pages, the World Bank's Macro Poverty Outlook, ANSD bulletins), checked by script before it was written here. Dates about the oil and gas start-up come from BCEAO's 2024 balance of payments report only. The owners and their shares are the IMF's table of January 2019, years before first oil, and BCEAO's 2024 report names the Sangomar partners. Not stated because no approved source gives them: the owners' shares at first oil and the first LNG cargo date. The ANSD row is a data observation, the month the LNG export line first turns positive.",
++ "note": "16 dated events. Every row rests on a quote from a saved file of an approved source (IMF country reports and press releases, BCEAO reports and web pages, the World Bank's Macro Poverty Outlook, ANSD bulletins), checked by script before it was written here. Dates about the oil and gas start-up come from BCEAO's 2024 balance of payments report only. Not stated because no approved source gives them: the first LNG cargo date, operator names and shares, barrels per day and the price Senegal receives. The ANSD row is a data observation, the month the LNG export line first turns positive.",

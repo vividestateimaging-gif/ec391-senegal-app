@@ -1,0 +1,8 @@
+COLS: ["Economy", "ISO3", "Year", "Trade, % of GDP", "Global rank (of N)", "Sub-Saharan Africa rank (of N)"]
+["Senegal", "SEN", 2024, 68.2, "107 of 172", "18 of 42"]
+["Cote d'Ivoire", "CIV", 2024, 51.3, "130 of 172", "23 of 42"]
+["Ghana", "GHA", 2024, 69.0, "106 of 172", "17 of 42"]
+["Mali", "MLI", 2024, 49.8, "133 of 172", "25 of 42"]
+["Sub-Saharan Africa", "SSF", 2024, 55.7, "aggregate, not ranked", "aggregate, not ranked"]
+["Median of all ranked economies", "-", 2024, 79.9, "-", "-"]
+["Median of Sub-Saharan economies", "-", 2024, 59.0, "-", "-"]

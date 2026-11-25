@@ -1,0 +1,164 @@
+{
+ "id": "s1-facts-table",
+ "title": "Senegal at a glance",
+ "type": "table",
+ "units": "as stated in each row",
+ "data": {
+  "columns": [
+   "Item",
+   "Fact",
+   "Source"
+  ],
+  "rows": [
+   [
+    "Capital",
+    "Dakar",
+    "World Bank country metadata [C24]"
+   ],
+   [
+    "Location",
+    "On the Atlantic Ocean at the westernmost point of Africa and of the Sahel. Its position puts it close to European and North American markets and makes it a gateway for landlocked countries in West Africa. The climate is tropical and dry.",
+    "World Bank Country Partnership Framework (2020) [C01, C09], World Bank country overview [C02]"
+   ],
+   [
+    "Borders",
+    "Land borders with Mauritania, Mali, Guinea, Guinea-Bissau and The Gambia. The Gambia forms an enclave along the Gambia River. Senegal also shares a sea border with Cabo Verde.",
+    "World Bank country overview [C02], WTO Trade Policy Review (2003) [C03], World Bank Country Partnership Framework (2020) [C04]"
+   ],
+   [
+    "Coast",
+    "700 km of Atlantic coastline and an exclusive economic zone of 180,000 km2.",
+    "WTO Trade Policy Review (2003) [C05]"
+   ],
+   [
+    "Area",
+    "196,710 km2 in total, of which 192,530 km2 is land (2024).",
+    "World Bank WDI (AG.SRF.TOTL.K2, AG.LND.TOTL.K2)"
+   ],
+   [
+    "Population",
+    "18.9 million (2025), 5.7 times the 3.3 million of 1960. By population it ranks 22 of 48 in Sub-Saharan Africa and 68 of 217 worldwide (2025, 1 = largest).",
+    "World Bank WDI (SP.POP.TOTL)"
+   ],
+   [
+    "Population density",
+    "96 people per km2 of land (2024).",
+    "World Bank WDI (SP.POP.TOTL, AG.LND.TOTL.K2), computed"
+   ],
+   [
+    "Where people live",
+    "55.8% live in towns and cities (2025), up from 22.6% in 1960. Nearly a quarter of the population lives in the Dakar region, which covers only 0.3% of the territory.",
+    "World Bank WDI (SP.URB.TOTL.IN.ZS), World Bank country overview [C11]"
+   ],
+   [
+    "Official language",
+    "French, used by the state and the school system. Wolof is the language most people speak day to day.",
+    "World Bank Country Partnership Framework (2020) [C15]"
+   ],
+   [
+    "Political system",
+    "A republic under the constitution of January 2001. Executive power lies with the President and a government led by a Prime Minister. The World Bank noted in 2020 that Senegal has never had a military coup and has had multi-party democracy since 1976.",
+    "WTO Trade Policy Review (2017) [C16, C17], World Bank Country Partnership Framework (2020) [C21]"
+   ],
+   [
+    "President",
+    "Bassirou Diomaye Faye",
+    "World Bank country overview [C27]"
+   ],
+   [
+    "Currency",
+    "CFA franc, fixed at 655.957 francs per euro since 1 January 1999. Monetary and exchange rate policy is set by the regional central bank, the BCEAO, which is based in Dakar.",
+    "BCEAO history of the CFA franc [C49, C23], WTO Trade Policy Review (2017) [C23]"
+   ],
+   [
+    "Regional blocs",
+    "WAEMU, a customs union and monetary union of 8 countries, and ECOWAS.",
+    "WTO Trade Policy Review (2017) [C23], BCEAO history of the CFA franc [C23]"
+   ],
+   [
+    "Income group",
+    "Lower middle income (current World Bank classification), in the World Bank's Sub-Saharan Africa region.",
+    "World Bank country metadata [C24]"
+   ],
+   [
+    "WTO membership",
+    "Member since 1 January 1995, and of the GATT since 27 September 1963.",
+    "WTO member page [C48]"
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank WDI, SP.POP.TOTL (Population, total), Senegal",
+   "url": "https://api.worldbank.org/v2/country/SEN/indicator/SP.POP.TOTL?format=json&per_page=200&date=1960:2026",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, AG.SRF.TOTL.K2 (Surface area, sq. km), Senegal",
+   "url": "https://api.worldbank.org/v2/country/SEN/indicator/AG.SRF.TOTL.K2?format=json&per_page=200&date=1960:2026",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, AG.LND.TOTL.K2 (Land area, sq. km), Senegal",
+   "url": "https://api.worldbank.org/v2/country/SEN/indicator/AG.LND.TOTL.K2?format=json&per_page=200&date=1960:2026",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, SP.URB.TOTL.IN.ZS (Urban population, % of total), Senegal",
+   "url": "https://api.worldbank.org/v2/country/SEN/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=200&date=1960:2026",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, SP.POP.TOTL (Population, total)",
+   "url": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions, aggregates, capital, income group)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI API (country metadata)",
+   "url": "https://api.worldbank.org/v2/country/SEN?format=json",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",
+   "url": "https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank, Senegal country overview page",
+   "url": "https://www.worldbank.org/en/country/senegal/overview",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WTO Trade Policy Review WT/TPR/S/119 Senegal (2003), Chapter I",
+   "url": "https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WTO Trade Policy Review WT/TPR/S/362 Annex 7 Senegal (14 Sep 2017)",
+   "url": "https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "BCEAO, Histoire du franc CFA (web page)",
+   "url": "https://www.bceao.int/fr/content/histoire-du-franc-cfa",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WTO, Senegal member information page",
+   "url": "https://www.wto.org/english/thewto_e/countries_e/senegal_e.htm",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Text facts come only from approved sources cited in research/profile-brief.md (claim ids in brackets). analysis/s1/profile.py checks each one against its quote in t16_brief_evidence.csv, and the profile data script (scripts/t16_profile_data.py) matched every quote to the saved source file. Numbers are computed from WDI or read out of those quotes. Capital, region and income group come from the World Bank country metadata in regions.csv, and bloc membership matches config/peers.json, where it was checked against BCEAO and the WTO's regional trade agreements database. Population ranks: 1 = largest, among the 217 World Bank economies with a 2025 value (aggregates dropped), and the 48 Sub-Saharan economies. Density = 2024 population divided by 2024 land area. Sources differ. The World Bank country page gives 18,032,473 people without a year, against WDI's 18,931,966 for 2025. The WTO's 2017 review gives an area of 196,712 km2, against WDI's 196,710. Senegal's latest census (ANSD) is not in our clean data, so WDI's estimate is used.",
+ "takeaway": "Senegal is a republic of 18.9 million people (2025) on the Atlantic at Africa's westernmost point, with Dakar as its capital and French as its official language. Its population is 5.7 times its 1960 size, and more than half of its people now live in towns and cities.",
+ "rubric_rows": [
+  "1.1"
+ ],
+ "script": "analysis/s1/profile.py",
+ "section": "1"
+}

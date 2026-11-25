@@ -1,0 +1,676 @@
+# Table charts: full text fields and rows
+
+## s1-facts-table [table]
+- title: Senegal at a glance
+- note: Text facts come only from approved sources cited in research/profile-brief.md (claim ids in brackets). analysis/s1/profile.py checks each one against its quote in t16_brief_evidence.csv, and the profile data script (scripts/t16_profile_data.py) matched every quote to the saved source file. Numbers are computed from WDI or read out of those quotes. Capital, region and income group come from the World Bank country metadata in regions.csv, and bloc membership matches config/peers.json, where it was checked against BCEAO and the WTO's regional trade agreements database. Population ranks: 1 = largest, among the 217 World Bank economies with a 2025 value (aggregates dropped), and the 48 Sub-Saharan economies. Density = 2024 population divided by 2024 land area. Sources differ. The World Bank country page gives 18,032,473 people without a year, against WDI's 18,931,966 for 2025. The WTO's 2017 review gives an area of 196,712 km2, against WDI's 196,710. Senegal's latest census (ANSD) is not in our clean data, so WDI's estimate is used.
+- takeaway: Senegal is a republic of 18.9 million people (2025) on the Atlantic at Africa's westernmost point, with Dakar as its capital and French as its official language. Its population is 5.7 times its 1960 size, and more than half of its people now live in towns and cities.
+- source: World Bank WDI, SP.POP.TOTL (Population, total), Senegal | https://api.worldbank.org/v2/country/SEN/indicator/SP.POP.TOTL?format=json&per_page=200&date=1960:2026 | 2026-11-07
+- source: World Bank WDI, AG.SRF.TOTL.K2 (Surface area, sq. km), Senegal | https://api.worldbank.org/v2/country/SEN/indicator/AG.SRF.TOTL.K2?format=json&per_page=200&date=1960:2026 | 2026-11-07
+- source: World Bank WDI, AG.LND.TOTL.K2 (Land area, sq. km), Senegal | https://api.worldbank.org/v2/country/SEN/indicator/AG.LND.TOTL.K2?format=json&per_page=200&date=1960:2026 | 2026-11-07
+- source: World Bank WDI, SP.URB.TOTL.IN.ZS (Urban population, % of total), Senegal | https://api.worldbank.org/v2/country/SEN/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=200&date=1960:2026 | 2026-11-07
+- source: World Bank WDI, SP.POP.TOTL (Population, total) | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | 2026-11-07
+- source: World Bank API country metadata (regions, aggregates, capital, income group) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+- source: World Bank WDI API (country metadata) | https://api.worldbank.org/v2/country/SEN?format=json | 2026-11-07
+- source: World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020) | https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf | 2026-11-07
+- source: World Bank, Senegal country overview page | https://www.worldbank.org/en/country/senegal/overview | 2026-11-07
+- source: WTO Trade Policy Review WT/TPR/S/119 Senegal (2003), Chapter I | https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc | 2026-11-07
+- source: WTO Trade Policy Review WT/TPR/S/362 Annex 7 Senegal (14 Sep 2017) | https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf | 2026-11-07
+- source: BCEAO, Histoire du franc CFA (web page) | https://www.bceao.int/fr/content/histoire-du-franc-cfa | 2026-11-07
+- source: WTO, Senegal member information page | https://www.wto.org/english/thewto_e/countries_e/senegal_e.htm | 2026-11-07
+- columns: ['Item', 'Fact', 'Source']
+    - ['Capital', 'Dakar', 'World Bank country metadata [C24]']
+    - ['Location', 'On the Atlantic Ocean at the westernmost point of Africa and of the Sahel. Its position puts it close to European and North American markets and makes it a gateway for landlocked countries in West Africa. The climate is tropical and dry.', 'World Bank Country Partnership Framework (2020) [C01, C09], World Bank country overview [C02]']
+    - ['Borders', 'Land borders with Mauritania, Mali, Guinea, Guinea-Bissau and The Gambia. The Gambia forms an enclave along the Gambia River. Senegal also shares a sea border with Cabo Verde.', 'World Bank country overview [C02], WTO Trade Policy Review (2003) [C03], World Bank Country Partnership Framework (2020) [C04]']
+    - ['Coast', '700 km of Atlantic coastline and an exclusive economic zone of 180,000 km2.', 'WTO Trade Policy Review (2003) [C05]']
+    - ['Area', '196,710 km2 in total, of which 192,530 km2 is land (2024).', 'World Bank WDI (AG.SRF.TOTL.K2, AG.LND.TOTL.K2)']
+    - ['Population', '18.9 million (2025), 5.7 times the 3.3 million of 1960. By population it ranks 22 of 48 in Sub-Saharan Africa and 68 of 217 worldwide (2025, 1 = largest).', 'World Bank WDI (SP.POP.TOTL)']
+    - ['Population density', '96 people per km2 of land (2024).', 'World Bank WDI (SP.POP.TOTL, AG.LND.TOTL.K2), computed']
+    - ['Where people live', '55.8% live in towns and cities (2025), up from 22.6% in 1960. Nearly a quarter of the population lives in the Dakar region, which covers only 0.3% of the territory.', 'World Bank WDI (SP.URB.TOTL.IN.ZS), World Bank country overview [C11]']
+    - ['Official language', 'French, used by the state and the school system. Wolof is the language most people speak day to day.', 'World Bank Country Partnership Framework (2020) [C15]']
+    - ['Political system', 'A republic under the constitution of January 2001. Executive power lies with the President and a government led by a Prime Minister. The World Bank noted in 2020 that Senegal has never had a military coup and has had multi-party democracy since 1976.', 'WTO Trade Policy Review (2017) [C16, C17], World Bank Country Partnership Framework (2020) [C21]']
+    - ['President', 'Bassirou Diomaye Faye', 'World Bank country overview [C27]']
+    - ['Currency', 'CFA franc, fixed at 655.957 francs per euro since 1 January 1999. Monetary and exchange rate policy is set by the regional central bank, the BCEAO, which is based in Dakar.', 'BCEAO history of the CFA franc [C49, C23], WTO Trade Policy Review (2017) [C23]']
+    - ['Regional blocs', 'WAEMU, a customs union and monetary union of 8 countries, and ECOWAS.', 'WTO Trade Policy Review (2017) [C23], BCEAO history of the CFA franc [C23]']
+    - ['Income group', "Lower middle income (current World Bank classification), in the World Bank's Sub-Saharan Africa region.", 'World Bank country metadata [C24]']
+    - ['WTO membership', 'Member since 1 January 1995, and of the GATT since 27 September 1963.', 'WTO member page [C48]']
+
+## s1-timeline-events [table]
+- title: 11 dates that shaped Senegal's economy, 1960-2025
+- note: 11 dated events from t16_timeline_events.csv, the timeline file of our profile research (research/profile-brief.md). Each one is backed by quotes that the profile data script (scripts/t16_profile_data.py) checked against the saved source file. Real GDP per person is WDI NY.GDP.PCAP.KD in constant 2015 US dollars for the event's year. 'vs 1960' = income that year divided by the 1960 level, minus one. Phases follow research/profile-brief.md, section 6. Full source titles, links and download dates are listed under the chart.
+- takeaway: Income per person bottomed out in 1994, the year of the CFA franc devaluation, at 935 dollars, 19% below 1960. It climbed back above the 1960 level for good in 2014, 10 years before first oil, so the recovery did not come from oil.
+- source: World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$), Senegal | https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.PCAP.KD?format=json&per_page=200&date=1960:2026 | 2026-11-07
+- source: BCEAO, Chronologie des evenements marquants de l'histoire de la BCEAO et de l'UMOA (Oct 2025 ed.) | https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf | 2026-11-07
+- source: World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020) | https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf | 2026-11-07
+- source: World Bank News Release No. 81/39 (22 Dec 1980) | https://documents.worldbank.org/curated/en/882201603900528809/pdf/Announcement-of-Senegal-to-Receive-Thirty-Million-US-Dollars-Loan-from-the-World-Bank-and-Thirty-Million-US-Dollars-from-IDA-for-Structural-Adjustment-on-December-22-1980.pdf | 2026-11-07
+- source: World Bank OED, The World Bank and Senegal, 1960-87 (1989) | https://documents.worldbank.org/curated/en/922521533559327885/pdf/The-World-Bank-and-Senegal-1960-87.pdf | 2026-11-07
+- source: World Bank Projects API | https://search.worldbank.org/api/v2/projects?format=json&countrycode_exact=SN&rows=500&fl=id,project_name,boardapprovaldate,closingdate,lendinginstr,totalamt,status,url&os=0 | 2026-11-07
+- source: BCEAO, Histoire du franc CFA (web page) | https://www.bceao.int/fr/content/histoire-du-franc-cfa | 2026-11-07
+- source: World Bank IEG, Senegal Country Assistance Evaluation (2006) | https://documents.worldbank.org/curated/en/254461468166495238/pdf/36286.pdf | 2026-11-07
+- source: World Bank WDI, PA.NUS.FCRF (Official exchange rate, CFA francs per US$), Senegal | https://api.worldbank.org/v2/country/SEN/indicator/PA.NUS.FCRF?format=json&per_page=200&date=1960:2026 | 2026-11-07
+- source: WTO, Senegal member information page | https://www.wto.org/english/thewto_e/countries_e/senegal_e.htm | 2026-11-07
+- source: IMF and IDA, Senegal Enhanced HIPC Initiative Completion Point Document (26 Mar 2004) | https://documents.worldbank.org/curated/en/689861583773296443/pdf/Senegal-Enhanced-Heavily-Indebted-Poor-Countries-HIPC-Debt-Initiative.pdf | 2026-11-07
+- source: World Bank, Senegal Public Expenditure Review (June 2012, French) | https://documents.worldbank.org/curated/en/258991468113966189/pdf/AAA820P107289000nal000Juin020120pdf.pdf | 2026-11-07
+- source: World Bank WDI, DT.DOD.DECT.GN.ZS (External debt stocks, % of GNI), Senegal | https://api.worldbank.org/v2/country/SEN/indicator/DT.DOD.DECT.GN.ZS?format=json&per_page=200&date=1960:2026 | 2026-11-07
+- source: WTO Trade Policy Review WT/TPR/S/362 Annex 7 Senegal (14 Sep 2017) | https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf | 2026-11-07
+- source: World Bank Macro Poverty Outlook, April 2024, Sub-Saharan Africa volume | https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm24-ssa.pdf | 2026-11-07
+- source: World Bank WDI, NY.GDP.MKTP.KD.ZG (GDP growth, annual %), Senegal | https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=200&date=1960:2026 | 2026-11-07
+- source: BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (posted Sep 2026) | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | 2026-11-07
+- source: BCEAO, Rapport sur la politique monetaire dans l'UMOA, Septembre 2024 | https://www.bceao.int/sites/default/files/2024-09/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-SEPTEMBRE-2024.pdf | 2026-11-07
+- source: World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume | https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf | 2026-11-07
+- source: World Bank, Program Information Document P510613 (23 Apr 2025) | https://documents1.worldbank.org/curated/en/099042325235030909/pdf/P510613-fcae79c4-b620-4afd-9748-dd77bfd9581b.pdf | 2026-11-07
+- source: World Bank Macro Poverty Outlook, April 2025, Sub-Saharan Africa volume | https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm25-ssa.pdf | 2026-11-07
+- source: BCEAO, Rapport sur la politique monetaire dans l'UMOA, Mars 2026 | https://www.bceao.int/sites/default/files/2026-03/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-DE-MARS-2026.pdf | 2026-11-07
+- source: World Bank, Senegal Economic Update, June 2024 | https://documents.worldbank.org/curated/en/099061024131035071/pdf/P500482184b7e40001a04f1cd9ea436625f.pdf | 2026-11-07
+- columns: ['Date', 'Event', 'What happened', 'Phase', 'Real GDP per person that year (constant 2015 US$)', 'Real GDP per person vs 1960, %', 'Sources']
+    - ['1960', 'Independence', 'Senegal becomes independent from France in 1960, first inside the Mali Federation (20 June) and on its own after the federation breaks up (20 August). It keeps 4 April as its independence day.', '1. Independence and the groundnut economy', 1151.0, 0.0, 'BCEAO chronology, World Bank Country Partnership Framework']
+    - ['18 Dec 1980', 'First structural adjustment loan', "After bad harvests and the 1979 oil price rise, the World Bank approves Senegal's first structural adjustment loan and credit. It is the first support of this kind for a West African country.", '2. Crisis and structural adjustment', 1012.0, -12.1, 'World Bank news release, World Bank OED evaluation, World Bank projects database']
+    - ['12 Jan 1994', 'CFA franc devalued 50% and WAEMU treaty signed', 'On 12 January 1994 the CFA franc is devalued from 50 to 100 per French franc. Two days earlier the WAEMU treaty is signed in Dakar. Reforms to support private business follow.', '3. Devaluation, recovery and debt relief', 935.0, -18.8, 'BCEAO history of the CFA franc, BCEAO chronology, World Bank IEG evaluation, World Bank WDI']
+    - ['1 Jan 1995', 'Joins the WTO', 'Senegal joins the WTO on 1 January 1995. It had been a GATT member since 1963.', '3. Devaluation, recovery and debt relief', 961.0, -16.5, 'WTO member page']
+    - ['1 Jan 1999', 'CFA franc pegged to the euro', 'The CFA franc is tied to the euro at a fixed rate of 655.957 per euro.', '3. Devaluation, recovery and debt relief', 1034.0, -10.2, 'BCEAO history of the CFA franc']
+    - ['Mar 2004', 'HIPC debt relief completed', 'Senegal reaches the completion point of the enhanced HIPC debt relief initiative in 2004, after qualifying in June 2000. Multilateral debt relief (MDRI) follows in 2005. External debt falls from 35% of GNI in 2005 to 17% in 2006.', '3. Devaluation, recovery and debt relief', 1098.0, -4.6, 'World Bank IEG evaluation, IMF and IDA HIPC completion point document, World Bank public expenditure review, World Bank WDI']
+    - ['2014', 'Plan Senegal Emergent and big oil find', 'The government adopts the Plan Senegal Emergent (PSE), a development plan aiming at upper-middle-income status by 2035. The same year, exploration finds large oil deposits offshore (about 473 million barrels).', '4. Plan Senegal Emergent', 1181.0, 2.6, 'WTO Trade Policy Review, World Bank Country Partnership Framework']
+    - ['2020', 'COVID-19 shock', 'Real GDP growth falls to 1.3% in 2020 as the COVID-19 pandemic hits.', '4. Plan Senegal Emergent', 1362.0, 18.3, 'World Bank Macro Poverty Outlook, World Bank WDI']
+    - ['11 Jun 2024', 'First oil from Sangomar', 'Oil production starts on 11 June 2024 at the offshore Sangomar field. Senegal had produced no oil before this.', '5. Oil, gas and a debt reckoning', 1518.0, 31.9, 'BCEAO balance of payments report, BCEAO monetary policy report, WTO Trade Policy Review, World Bank Macro Poverty Outlook']
+    - ['12 Feb 2025', 'Audit reveals hidden debt', 'The Court of Auditors publishes its audit of 2019 to 2023 public finances. It puts end-2023 debt at 99.7% of GDP and the 2023 deficit at 12.3% of GDP, far above what had been reported.', '5. Oil, gas and a debt reckoning', 1582.0, 37.5, 'World Bank program information document, World Bank Macro Poverty Outlook']
+    - ['2025', 'First LNG exports', 'The first well of the offshore GTA gas field opens on 31 December 2024 and Senegal ships its first liquefied natural gas in 2025. GTA straddles the sea border with Mauritania.', '5. Oil, gas and a debt reckoning', 1582.0, 37.5, 'BCEAO balance of payments report, BCEAO monetary policy report, World Bank Senegal Economic Update, World Bank Country Partnership Framework']
+
+## s1-phases-table [table]
+- title: Five development phases, 1960-2025
+- note: Growth rates are compound yearly rates between the last year of the previous phase and the last year of the phase (phase 1 starts from 1960), so the three growth columns fit together: (1 + GDP growth) = (1 + population growth) x (1 + per-person growth). Real GDP is WDI real GDP per person (NY.GDP.PCAP.KD, constant 2015 US$) times population (SP.POP.TOTL). Phase years and names follow research/profile-brief.md, section 6, and each phase opens on the dated events in s1-timeline-events. Phase 5 covers only 2 years of data.
+- takeaway: From 1960 to 1993 population grew faster than the economy, so income per person fell. It has risen in every phase since the 1994 devaluation, fastest in the oil years (4.1% a year, 2024 to 2025) after 2.4% a year under the Plan Senegal Emergent.
+- source: World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$), Senegal | https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.PCAP.KD?format=json&per_page=200&date=1960:2026 | 2026-11-07
+- source: World Bank WDI, SP.POP.TOTL (Population, total), Senegal | https://api.worldbank.org/v2/country/SEN/indicator/SP.POP.TOTL?format=json&per_page=200&date=1960:2026 | 2026-11-07
+- columns: ['Phase', 'Years', 'The break that opens it', 'Real GDP growth, % a year', 'Population growth, % a year', 'Real GDP per person growth, % a year', 'Real GDP per person at the end (constant 2015 US$)', 'Change in real GDP per person over the phase, %']
+    - ['1. Independence and the groundnut economy', '1960 to 1979', 'Independence', 2.1, 2.9, -0.7, 998.0, -13.3]
+    - ['2. Crisis and structural adjustment', '1980 to 1993', 'First structural adjustment loan', 2.5, 2.8, -0.3, 961.0, -3.7]
+    - ['3. Devaluation, recovery and debt relief', '1994 to 2013', 'CFA franc devalued 50% and WAEMU treaty signed', 3.4, 2.5, 0.9, 1147.0, 19.5]
+    - ['4. Plan Senegal Emergent', '2014 to 2023', 'Plan Senegal Emergent and big oil find', 5.3, 2.8, 2.4, 1459.0, 27.2]
+    - ['5. Oil, gas and a debt reckoning', '2024 to 2025', 'First oil from Sangomar, audit reveals hidden debt', 6.6, 2.3, 4.1, 1582.0, 8.5]
+
+## s7-agreements [table]
+- title: Senegal's trade agreements: partners, dates and scope
+- note: Every DESTA v2.3 (Sept 2025) base treaty that includes Senegal (18 treaties), plus two one-way preference schemes, which are not PTAs because Senegal gives nothing back. Dates: WTO RTA database where it has the agreement, otherwise DESTA's year. Scope uses DESTA's depth flags, which count a topic only when the text has a substantive provision on it. So 'goods only' for WAEMU and ECOWAS means no substantive services or investment chapter, although DESTA's detailed coding finds some services and investment language. Depth adds 7 such flags (full free trade, services, investment, standards, public procurement, competition, intellectual property). AfCFTA's depth is our own calculation, applying DESTA's published rule to DESTA's coding, so it is not an official DESTA value. The WTO notification of AfCFTA covers goods only. DESTA and the WTO list still show Burkina Faso, Mali and Niger in ECOWAS, so membership after 29 January 2025 comes from the BCEAO chronology. Partner counts for WAEMU and ECOWAS are current members, others are the largest member list DESTA records. The African Economic Community treaty is a framework treaty, so it is listed but not counted among the agreements in force. Status as of 7 November 2026.
+- takeaway: Senegal trades under 3 agreements in force: WAEMU and ECOWAS, both customs unions covering goods, and the AfCFTA, the only one whose text also covers services and investment (DESTA depth 5 of 7, against 3 for WAEMU and 2 for ECOWAS). It has no reciprocal deal with the EU or the US and relies on one-way preferences instead, because the West Africa EPA is not in force.
+- pending_clearance: ['G1.9']
+- source: DESTA, Design of Trade Agreements database, v2.3 (Sept 2025) (treaty list and content coding) | https://www.designoftradeagreements.org/downloads/ | 2026-11-07
+- source: WTO Regional Trade Agreements database, full export | https://rtais.wto.org/UI/ExportAllRTAList.aspx | 2026-11-07
+- source: BCEAO, chronology of key events of the BCEAO and UMOA | https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf | 2026-11-07
+- source: BCEAO, presentation of the West African Monetary Union (UMOA), member list | https://www.bceao.int/fr/content/presentation-de-lumoa | 2026-11-07
+- source: UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal | https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal | 2026-11-08
+- source: WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members | https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf | 2026-11-07
+- source: WTO Preferential Trade Arrangements database, Senegal as beneficiary | https://ptadb.wto.org/Country.aspx?code=686 | 2026-11-07
+- source: WTO, least-developed countries page | https://www.wto.org/english/thewto_e/whatis_e/tif_e/org7_e.htm | 2026-11-07
+- source: AfCFTA Secretariat, status of tariff offers (September 2026) | https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/ | 2026-11-07
+- source: African Union, AfCFTA status list (signature, ratification, deposit) | https://au.int/sites/default/files/treaties/36437-sl-AGREEMENT_ESTABLISHING_THE_AFRICAN_CONTINENTAL_FREE_TRADE_AREA_1.pdf | 2026-11-07
+- source: Federal Register notice on the AGOA extension | https://www.govinfo.gov/content/pkg/FR-2026-09-18/pdf/2026-19191.pdf | 2026-11-07
+- source: USTR notice in the Federal Register, AGOA designations for 2026 | https://www.govinfo.gov/content/pkg/FR-2026-06-30/pdf/2026-13177.pdf | 2026-11-07
+- columns: ['Agreement', 'Type', 'Partners', 'Signed', 'In force', 'Scope (DESTA)', 'Depth (DESTA, 0 to 7)', 'Status in 2026']
+    - ['West African Economic and Monetary Union', 'Customs union', '7 other WAEMU members', '10 January 1994', '1 August 1994 (treaty), 1 January 2000 (customs union)', 'Goods only. Also standards and competition', '3', 'In force. 8 members, all on the CFA franc (BCEAO)']
+    - ['Economic Community of West African States (ECOWAS), revised treaty', 'Customs union', '11 other ECOWAS members since 29 January 2025', '24 July 1993', '23 August 1995', 'Goods only. Also standards', '2', 'In force. 12 members after Burkina Faso, Mali and Niger left on 29 January 2025 (BCEAO chronology)']
+    - ['African Continental Free Trade Area (AfCFTA)', 'Free trade area', '53 other African signatories', '21 March 2018', '30 May 2019', 'Goods, services and investment. Also standards and intellectual property', '5 (derived, not an official DESTA value)', 'In force. Senegal is a party (WTO). Senegal ratified on 12 March 2019 but has not yet put its tariff schedule into national law, so it does not yet trade under AfCFTA preferences (AU, AfCFTA Secretariat) (pending clearance)']
+    - ['African Economic Community', 'Customs union as its goal (DESTA)', '51 other African states', '1991', '1994', 'Goods only. Also standards', '2', 'Framework treaty in force since 12 May 1994 (UNCTAD). Listed, not counted as a working trade agreement here']
+    - ['EC West African States EPA', 'Not coded', '42 other parties (the EU and West African states)', '2014', 'No date recorded', 'Not coded by DESTA', 'n/a', 'Not in force. Initialled on 30 June 2014, the WTO still lists it as under negotiation']
+    - ['Cotonou Agreement', 'Partial scope (some goods)', '90 other parties (European Union and ACP states)', '2000', '2003', 'Goods and investment. Also standards', '2', 'One-way EU trade preferences ended on 31 December 2007 (WTO review). Successor Samoa Agreement signed, not in force (UNCTAD)']
+    - ['Lome IV', 'Partial scope (some goods)', '79 other parties (EC and ACP states)', '1989', '1991', 'Goods, services and investment. Also competition', '3', 'Ended, followed by the Cotonou Agreement (DESTA)']
+    - ['Lome III', 'Partial scope (some goods)', '74 other parties (EEC and ACP states)', '8 December 1984', '1 March 1986', 'Goods, services and investment. Also competition', '3', 'Inactive since 1 September 1991 (WTO)']
+    - ['Lome II', 'Partial scope (some goods)', '66 other parties (EEC and ACP states)', '31 October 1979', '1 January 1981', 'Goods only', '0', 'Inactive since 1 March 1986 (WTO)']
+    - ['Lome I', 'Partial scope (some goods)', '54 other parties (EEC and ACP states)', '28 February 1975', '1 April 1976', 'Goods only', '0', 'Inactive since 1 January 1981 (WTO)']
+    - ['Yaounde II', 'Free trade area', '23 other parties (EEC and African states)', '29 July 1969', '1 January 1971', 'Goods only', '1', 'Inactive since 1 April 1976 (WTO)']
+    - ['Yaounde I', 'Partial scope (some goods)', '23 other parties (EEC and African states)', '20 July 1963', '1 January 1964', 'Goods and investment', '1', 'Inactive since 1 January 1971 (WTO)']
+    - ['Economic Community of West African States (ECOWAS)', 'Customs union', '14 other West African states', '1975', '1975', 'Goods only', '1', 'Replaced by the revised treaty, terminated 23 August 1995 (UNCTAD)']
+    - ['West African Economic Community (CEAO)', 'Customs union', '6 other West African states', '1973', '1974', 'Goods only', '1', 'Historical, it succeeded UDEAO (BCEAO chronology)']
+    - ['Customs and Economic Union of West African States (UDEAO)', 'Not coded', '6 other West African states', '1966', '1966', 'Not coded by DESTA', 'n/a', 'Historical (DESTA only)']
+    - ['West African Customs Union (UDAO)', 'Not coded', '6 other West African states', '1959', 'No date recorded', 'Not coded by DESTA', 'n/a', 'Historical (DESTA only)']
+    - ['Morocco Senegal', 'Partial scope (some goods)', 'Morocco', '1963', 'No date recorded', 'Goods only', '0', 'Status unclear, DESTA records no entry into force']
+    - ['Senegal Tunisia', 'Not coded', 'Tunisia', '1962', 'No date recorded', 'Not coded by DESTA', 'n/a', 'Status unclear, DESTA records no entry into force']
+    - ['EU Everything But Arms (part of the EU GSP)', 'One-way preference (not a PTA)', 'European Union', 'n/a', 'No end date listed (WTO preference database)', 'Goods, duty-free for all but arms', 'n/a', 'Senegal qualifies as a least developed country (WTO)']
+    - ['US African Growth and Opportunity Act (AGOA)', 'One-way preference (not a PTA)', 'United States', 'n/a', '18 May 2000 (WTO record)', 'Goods, duty-free for eligible products', 'n/a', 'WTO still lists Senegal as a beneficiary (November 2026). USTR designated Senegal for 2026, and AGOA was extended to 31 December 2028 by Public Law 119-103 (pending clearance)']
+
+## s7-restrictions [table]
+- title: Trade and investment restrictions and controversies, newest first
+- note: Measures dated only 'in place in 2017' come from the WTO Trade Policy Review (2017), Senegal annex, the newest WTO review of Senegal, and may have changed since. Leads that rest only on news reports or on sources we may not use (a groundnut seed export ban by ministry circular, the end of the EU fishing protocol, a mining suspension near the Faleme river, and the name of the arbitration claimant) are left out until an approved source covers them. Public debt and fiscal risks are covered in the case study.
+- takeaway: A common thread is keeping raw materials at home for local processing: a groundnut export duty since January 2017 and a seed export restriction in Q4 2024, a scrap metal export ban since May 2013, and phosphate royalties that favour processed acid. The newest controversies are a 2025 investor-state case and the exit of Mali, its biggest regional market, from ECOWAS. On imports, the oldest sore points are tariffs above Senegal's WTO ceiling and a poultry ban that the US now calls unjustified (pending clearance).
+- pending_clearance: ['G1.9']
+- source: WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, Annex 7: Senegal | https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf | 2026-11-07
+- source: UNCTAD, World Investment Report 2026 | https://unctad.org/system/files/official-document/wir2026_en.pdf | 2026-11-07
+- source: UNCTAD, World Investment Report 2019 (special economic zones) | https://unctad.org/system/files/official-document/wir2019_en.pdf | 2026-11-07
+- source: BCEAO, balance of payments and international investment position of Senegal, 2024 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | 2026-11-07
+- source: BCEAO, chronology of key events of the BCEAO and UMOA | https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf | 2026-11-07
+- source: WTO, ITC and UNCTAD, tariff profile of Senegal, part B | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SN_e.pdf | 2026-11-07
+- source: USTR, Federal Register notice of 29 April 2026 (trade barriers) | https://www.govinfo.gov/content/pkg/FR-2026-04-29/pdf/2026-08347.pdf | 2026-11-07
+- source: ECOWAS Commission press statement on the withdrawals | https://www.ecowas.int/wp-content/uploads/2025/01/FINAL_Press-Statement-_-ECOWAS-_-Withdrawal-BURKINA_MALI_NIGER.pdf | 2026-11-07
+- source: ECOWAS, final communique of the summit of 19 July 2026 | https://www.ecowas.int/wp-content/uploads/2026/07/Final-Communique_-ENG.pdf | 2026-11-07
+- columns: ['Measure', 'Type', 'Since', 'What it does', 'Source']
+    - ['Warning on bilateral deals', 'Regional trade', 'July 2026', "ECOWAS leaders warned that members' own bilateral trade deals risk undermining the ECOWAS customs union (pending clearance)", 'ECOWAS summit communique']
+    - ['New investor-state arbitration case', 'Investment dispute', '2025', 'UNCTAD counts Senegal among 7 least developed countries facing new investor-state cases in 2025. The investor is not named in an approved source we hold', 'UNCTAD World Investment Report 2026, PDF p.111']
+    - ['Burkina Faso, Mali and Niger leave ECOWAS', 'Regional trade', '29 January 2025', "Burkina Faso, Mali and Niger left ECOWAS. Mali was Senegal's top non-agricultural export market (1,315 million US$ in 2023, all duty-free) and stays in WAEMU with Senegal. ECOWAS says their goods keep ECOWAS free-trade treatment until further notice (pending clearance)", 'BCEAO chronology, WTO tariff profile (part B)']
+    - ['Groundnut seed export restriction', 'Export restriction', 'Q4 2024', 'Export restrictions on groundnut seeds shifted sales toward crude groundnut oil', 'BCEAO balance of payments report']
+    - ['Phosphate royalties that reward local processing', 'Mining royalty', '2016 (code), 2024 (reference price)', 'The 2016 Mining Code charges a 5% royalty on raw phosphate rock but 1.5% on processed phosphoric acid. Since 2024 the royalty uses the higher of an index-linked reference price and the declared price', 'UNCTAD World Investment Report 2026, PDF p.138']
+    - ['Tighter petroleum code', 'Investment rules (oil and gas)', 'January 2019', 'Changed to reinforce the preservation of national interests and local content', 'UNCTAD World Investment Report 2019, PDF p.101']
+    - ['Groundnut export duty', 'Export tax', 'January 2017', 'CFAF 15 per kg in the shell and CFAF 40 per kg shelled, to keep raw nuts for local oil mills', 'WTO Trade Policy Review (2017), Senegal annex, para 3.38']
+    - ['Seasonal import freezes', 'Import restriction', 'In place in 2017', 'Onion imports frozen from January to August and potato imports from January to June to protect local growers', 'WTO Trade Policy Review (2017), Senegal annex, para 3.27']
+    - ['Price-trigger import tax (TCI)', 'Import tax', 'In place in 2017', 'Extra tax on some foods, such as milk, fruit juices, sugar, tomatoes and wheat flour, when import prices fall below a set level. The WTO said this could be problematic under its safeguard rules', 'WTO Trade Policy Review (2017), Senegal annex, para 3.31']
+    - ['State stake in mining companies', 'Investment rules (mining)', '2016', 'The state gets a free 10% stake in every mining company and can negotiate up to 25% more', 'WTO Trade Policy Review (2017), Senegal annex, para 4.31']
+    - ["Applied tariffs above Senegal's WTO ceiling", 'Import tariff', '1 January 2015 (common tariff)', "The common tariff's top band is above Senegal's 30% binding on 10.8% of agricultural and 0.5% of non-agricultural subheadings (2025). Senegal reserved the right to renegotiate its schedule in 2015, not started as of 2017", 'WTO tariff profile, WTO Trade Policy Review (2017), Senegal annex, para 3.19']
+    - ['Maritime Fisheries Code', 'Rules on foreign fishing', '2015', 'Licence for industrial fishing, a government observer on every foreign industrial vessel, and a ban on monofilament nets', 'WTO Trade Policy Review (2017), Senegal annex, para 4.23, 4.27']
+    - ['Scrap metal export ban', 'Export ban', 'May 2013', 'Keeps scrap for local industry', 'WTO Trade Policy Review (2017), Senegal annex, para 3.39']
+    - ['Poultry import ban', 'Health (SPS) import ban', '2005', 'Bans imports of live poultry, poultry meat and poultry products on health grounds. Most such health rules had not been notified to the WTO as of 2017. USTR (April 2026) calls it "an unjustified ban on U.S. exports of uncooked poultry" (pending clearance)', 'WTO Trade Policy Review (2017), Senegal annex, para 3.59']
+
+## s7-sez-regime [table]
+- title: Senegal's special economic zones and investment incentives, from export zones to the 2025 code
+- note: Most terms are from the WTO Trade Policy Review (2017), Senegal annex, so they describe the rules in 2017. No approved source names today's zones or measures how much foreign investment they hold. The only sector data on FDI are the BCEAO's 2024 net inflows, which section 6 charts: hydrocarbons and mining took 36% and industry 11%, with 20% not broken down. The domestic-sales tax, the export-threshold rule and the AfCFTA rule come from official texts, which are pending the professor's clearance of official sources.
+- takeaway: Senegal has offered export zones since the 1970s and replaced its one-zone 2007 scheme with a broader zone law in January 2017 (a 15% corporate tax and duty-free inputs for up to 25 years). No approved source measures FDI in the zones. In 2024, hydrocarbons, mining, construction and energy, none of them on the zone law's target list, took 50% of net FDI inflows and industry 11%, so the zones cannot have been the main destination of foreign investment.
+- pending_clearance: ['G1.9']
+- source: UNCTAD, World Investment Report 2019 (special economic zones) | https://unctad.org/system/files/official-document/wir2019_en.pdf | 2026-11-07
+- source: WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, Annex 7: Senegal | https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf | 2026-11-07
+- source: UNCTAD, World Investment Report 2026 | https://unctad.org/system/files/official-document/wir2026_en.pdf | 2026-11-07
+- source: BCEAO, balance of payments and international investment position of Senegal, 2024 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | 2026-11-07
+- source: Senegal, Loi 2017-07 on SEZ incentives (Journal officiel via FAOLEX) | https://faolex.fao.org/docs/pdf/sen165641.pdf | 2026-11-07
+- source: AfCFTA Council of Ministers, regulation on goods from special economic zones | https://au-afcfta.org/wp-content/uploads/2025/04/EN-FINAL-MINISTERIAL-REGULATION-ON-SEZ-FEB-23.pdf | 2026-11-07
+- columns: ['When', 'Regime or rule', 'What it offers or requires', 'Source', 'Status']
+    - ['1970s', 'Export processing zones', 'Senegal was among the early African countries with export zones', 'UNCTAD World Investment Report 2019, PDF p.164', 'Historical']
+    - ['1995', 'Free export enterprise (EFE) status', 'Tax breaks for exporters, including a 15% corporate tax rate against 30% normally', 'WTO Trade Policy Review (2017), Senegal annex, para 2.30 and footnote 20, para 2.25', 'Expired in December 2016']
+    - ['2007', 'Special Integrated Economic Zone (ZESI)', 'One zone near the new Blaise Diagne airport, linked to Dakar by a toll highway. Weak governance and being limited to one zone held it back', 'WTO Trade Policy Review (2017), Senegal annex, para 2.33', 'Replaced in 2017']
+    - ['January 2017', 'Special economic zone law (Law 2017-06)', 'Allows several zones and widens the target sectors to agribusiness, information technology, tourism, medical services and manufacturing', 'WTO Trade Policy Review (2017), Senegal annex, para 2.34', 'In force (as of the WTO review)']
+    - ['January 2017', 'Incentives for approved zone firms', 'Up to 25 years of tax and customs breaks: duty-free imports of goods, raw materials and equipment, a 15% corporate tax rate, and exemption from some other taxes such as the business tax and property taxes', 'WTO Trade Policy Review (2017), Senegal annex, para 2.34', 'In force (as of the WTO review)']
+    - ['January 2017', 'Domestic sales and export rule (Loi 2017-07)', 'Zone firms also pay a 3% tax on turnover they sell inside Senegal, and lose approval if they miss the export threshold (pending clearance)', 'Journal officiel via FAOLEX', 'In force']
+    - ['May 2017', 'Diass zone created', 'Firms must invest at least CFAF 100 million, create at least 150 direct jobs in their first year and earn at least 60% of turnover from exports', 'WTO Trade Policy Review (2017), Senegal annex, para 2.35', 'In force (as of the WTO review)']
+    - ['February 2023', 'AfCFTA rule on zone goods', 'Goods made in special economic zones get AfCFTA preferences only if they meet AfCFTA rules of origin (pending clearance)', 'AfCFTA Council of Ministers', 'Adopted']
+    - ['2025', 'New Investment Code', 'Keeps standard incentives and adds a Strategic Investment Regime (favouring projects outside Dakar, in strategic sectors, or that export or replace imports) and a Socially Responsible Investment regime', 'UNCTAD World Investment Report 2026, PDF p.191', 'New']
+
+## s7-bloc-members [table]
+- title: West African bloc membership and the common tariff, November 2026
+- note: WAEMU members from the BCEAO's member list, ECOWAS from the WTO RTA database less the three exits, which take effect on 29 January 2025 in the BCEAO chronology. AES = Alliance of Sahel States (BCEAO chronology). Tariffs are WTO tariff profile simple averages. AfCFTA stages are from the African Union status list (22 May 2026) and the AfCFTA Secretariat's tariff-offer tracker (September 2026). Status checked on 7 November 2026, as recorded in the clean files.
+- takeaway: 14 of these 15 countries apply the same 12.0% average tariff, including Burkina Faso, Mali and Niger, which left ECOWAS but stay in WAEMU. The exception is Cabo Verde (11.9%, 2024). Only Ghana and Nigeria, of these 15 West African countries, trade under the AfCFTA so far (pending clearance).
+- pending_clearance: ['G1.9']
+- source: BCEAO, presentation of the West African Monetary Union (UMOA), member list | https://www.bceao.int/fr/content/presentation-de-lumoa | 2026-11-07
+- source: WTO Regional Trade Agreements database, full export | https://rtais.wto.org/UI/ExportAllRTAList.aspx | 2026-11-07
+- source: BCEAO, chronology of key events of the BCEAO and UMOA | https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf | 2026-11-07
+- source: WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip | 2026-11-07
+- source: African Union, AfCFTA status list (signature, ratification, deposit) | https://au.int/sites/default/files/treaties/36437-sl-AGREEMENT_ESTABLISHING_THE_AFRICAN_CONTINENTAL_FREE_TRADE_AREA_1.pdf | 2026-11-07
+- source: AfCFTA Secretariat, status of tariff offers (September 2026) | https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/ | 2026-11-07
+- source: ECOWAS communique on Guinea-Bissau (suspension) | https://www.ecowas.int/wp-content/uploads/2025/11/Final-Communique-on-Guinea-Bissau_ENG_251127_220518.pdf | 2026-11-07
+- columns: ['Country', 'ISO3', 'WAEMU', 'ECOWAS', 'AES', 'MFN applied tariff, simple average (%, year)', 'AfCFTA stage (AU and AfCFTA Secretariat) (pending clearance)']
+    - ['Senegal', 'SEN', 'Member', 'Member', 'No', '12.0 (2025)', 'Ratified, schedule not yet in national law']
+    - ['Benin', 'BEN', 'Member', 'Member', 'No', '12.0 (2025)', 'Signed, not ratified']
+    - ['Burkina Faso', 'BFA', 'Member', 'Left on 29 January 2025', 'Member', '12.0 (2025)', 'Ratified, schedule not yet in national law']
+    - ['Cabo Verde', 'CPV', 'No', 'Member', 'No', '11.9 (2024)', 'Ratified, schedule not yet in national law']
+    - ["Côte d'Ivoire", 'CIV', 'Member', 'Member', 'No', '12.0 (2025)', 'Ratified, schedule not yet in national law']
+    - ['Ghana', 'GHA', 'No', 'Member', 'No', '12.0 (2025)', 'Trading under it']
+    - ['Guinea', 'GIN', 'No', 'Member', 'No', '12.0 (2025)', 'Ratified, schedule not yet in national law']
+    - ['Guinea-Bissau', 'GNB', 'Member', 'Member, suspended from decision-making bodies since 27 November 2025 (pending clearance)', 'No', '12.0 (2025)', 'Ratified, schedule not yet in national law']
+    - ['Liberia', 'LBR', 'No', 'Member', 'No', '12.0 (2025)', 'Ratified, schedule not yet in national law']
+    - ['Mali', 'MLI', 'Member', 'Left on 29 January 2025', 'Member', '12.0 (2025)', 'Ratified, schedule not yet in national law']
+    - ['Niger', 'NER', 'Member', 'Left on 29 January 2025', 'Member', '12.0 (2025)', 'Ratified, schedule not yet in national law']
+    - ['Nigeria', 'NGA', 'No', 'Member', 'No', '12.0 (2024)', 'Trading under it']
+    - ['Sierra Leone', 'SLE', 'No', 'Member', 'No', '12.0 (2025)', 'Ratified, schedule in national law, not yet trading']
+    - ['The Gambia', 'GMB', 'No', 'Member', 'No', '12.0 (2025)', 'Ratified, schedule in national law, not yet trading']
+    - ['Togo', 'TGO', 'Member', 'Member', 'No', '12.0 (2025)', 'Ratified, schedule not yet in national law']
+
+## s7-integration-stages [table]
+- title: How far each bloc has integrated: the integration ladder
+- note: The ladder runs from free trade area (no tariffs inside) to customs union (plus one external tariff), common market (plus free movement of workers and capital), economic union and monetary union (one currency). WAEMU's customs union date and member list are from the BCEAO, its origin rule from the WTO's factual presentation, the euro peg from the BCEAO's history of the CFA franc. The common tariff date and the single-market and single-currency points are from the WTO Trade Policy Review (2017), WAEMU report (para 3.40, para 2.11 to 2.12 and para 2.16), so they describe 2017. ECOWAS membership is the WTO list less Burkina Faso, Mali and Niger, which left on 29 January 2025 (BCEAO chronology). They stay in WAEMU and still apply the common tariff. AfCFTA's in-force date and Senegal's party status are from the WTO RTA database.
+- takeaway: WAEMU is Senegal's deepest bloc, a customs union plus a monetary union, so Senegal sets neither its own tariff nor its own exchange rate. ECOWAS is a customs union with the same tariff but no common currency, and the AfCFTA is only a free trade area, which Senegal has ratified but does not yet trade under (pending clearance).
+- pending_clearance: ['G1.9']
+- source: BCEAO, chronology of key events of the BCEAO and UMOA | https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf | 2026-11-07
+- source: BCEAO, presentation of the West African Monetary Union (UMOA), member list | https://www.bceao.int/fr/content/presentation-de-lumoa | 2026-11-07
+- source: WTO factual presentation of the WAEMU customs union | https://rtais.wto.org/rtadocs/97/FactualDocs/English/WAEMU.pdf | 2026-11-07
+- source: WTO Regional Trade Agreements database, full export | https://rtais.wto.org/UI/ExportAllRTAList.aspx | 2026-11-07
+- source: DESTA, Design of Trade Agreements database, v2.3 (Sept 2025) (treaty list and content coding) | https://www.designoftradeagreements.org/downloads/ | 2026-11-07
+- source: UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal | https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal | 2026-11-08
+- source: WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members | https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf | 2026-11-07
+- source: BCEAO, "Histoire du franc CFA" | https://www.bceao.int/fr/content/histoire-du-franc-cfa | 2026-11-07
+- source: AfCFTA Secretariat, status of tariff offers (September 2026) | https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/ | 2026-11-07
+- source: ECOWAS, key decisions of the summit of 19 July 2026 | https://www.ecowas.int/key-decisions-of-the-69th-ecowas-summit-of-heads-of-state-and-government-held-on-19-july-2026-in-freetown-sierra-leone/ | 2026-11-07
+- columns: ['Bloc', 'Members now', 'Free trade inside the bloc', 'Common external tariff (customs union)', 'Common market (free movement of people and capital)', 'Monetary union', 'Stage reached', 'Senegal']
+    - ['WAEMU (UEMOA)', '8', 'Yes, for goods that meet its rules of origin (industrial goods need value added of at least 40% of the ex-factory price)', 'Yes. Customs union since 1 January 2000. Applies the ECOWAS common tariff since 1 January 2015', 'Not yet. Goods still do not move freely, with informal taxes and road checkpoints (WTO review)', 'Yes. One currency, the CFA franc, fixed to the euro since 1 January 1999, and one central bank, the BCEAO', 'Customs union plus monetary union', 'Member']
+    - ['ECOWAS (CEDEAO)', '12', 'Yes in principle, limited in practice by rules of origin and paperwork (WTO review)', 'Yes. Common external tariff since 1 January 2015. The WTO classes ECOWAS as a customs union', 'Partly. Free movement of persons protocol signed 29 May 1979, in force 8 April 1980 (UNCTAD)', 'No. A single currency is planned. It was first targeted for 2020 (WTO review)', 'Customs union', "Member. Senegal's president has chaired ECOWAS since 19 July 2026 (pending clearance)"]
+    - ['AfCFTA', '54 signatories (DESTA)', 'Being phased in. In force since 30 May 2019 (WTO)', 'No, each member keeps its own external tariff', 'No', 'No', 'Free trade area', 'Party (WTO). Ratified, tariff schedule adopted but not yet in national law, so not yet trading under it (pending clearance)']
+
+## s7-investment-provisions [table]
+- title: Other treaties with investment provisions: 15 listed by UNCTAD
+- note: Treaties with investment provisions (TIPs) are trade or economic treaties that also contain rules on investment, as listed by the UNCTAD IIA Navigator. The AfCFTA Investment Protocol, signed but not in force, says existing BITs between its parties are to be ended within 5 years of the Protocol entering into force (UNCTAD World Investment Report 2026, PDF p.171).
+- takeaway: Beyond its BITs, Senegal is party to 10 treaties in force with investment rules, 7 of them through ECOWAS, WAEMU or the African Union. If the AfCFTA Investment Protocol takes effect, its 3 BITs in force with other AfCFTA parties (Mauritius, South Africa and Tunisia) would be phased out within 5 years.
+- source: UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal | https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal | 2026-11-08
+- source: UNCTAD, World Investment Report 2026 | https://unctad.org/system/files/official-document/wir2026_en.pdf | 2026-11-07
+- columns: ['Treaty', 'Partner', 'Signed', 'In force since', 'Status']
+    - ['ECOWAS Common Investment Code (ECOWIC) (2019)', 'Regional or plurilateral', '22 December 2019', '22 December 2019', 'In force']
+    - ['AfCFTA (2018)', 'Regional or plurilateral', '21 March 2018', '30 May 2019', 'In force']
+    - ['ECOWAS Supplementary Act on Investments (2008)', 'Regional or plurilateral', '19 December 2008', '19 January 2009', 'In force']
+    - ['United States - WAEMU TIFA (2002)', 'United States of America', '24 April 2002', '24 April 2002', 'In force']
+    - ['Cotonou Agreement (2000)', 'European Union', '23 June 2000', '1 April 2003', 'In force']
+    - ['WAEMU Treaty (1994)', 'Regional or plurilateral', '10 January 1994', '1 August 1994', 'In force']
+    - ['Revised ECOWAS Treaty (1993)', 'Regional or plurilateral', '24 July 1993', '23 August 1995', 'In force']
+    - ['AU Treaty (1991)', 'Regional or plurilateral', '3 June 1991', '12 May 1994', 'In force']
+    - ['OIC Investment Agreement (1981)', 'Regional or plurilateral', '5 June 1981', 'February 1988', 'In force']
+    - ['ECOWAS Protocol on Movement of Persons and Establishment (1979)', 'Regional or plurilateral', '29 May 1979', '8 April 1980', 'In force']
+    - ['ACP - EU Samoa Agreement (2023)', 'European Union', '15 November 2023', 'Not in force', 'Signed, not in force']
+    - ['AfCFTA Protocol on Investment (2023)', 'Regional or plurilateral', '19 February 2023', 'Not in force', 'Signed, not in force']
+    - ['ECOWAS - United States TIFA (2014)', 'United States of America', '5 August 2014', 'Not in force', 'Signed, not in force']
+    - ['ECOWAS Energy Protocol (2003)', 'Regional or plurilateral', '31 January 2003', 'Not in force', 'Signed, not in force']
+    - ['ECOWAS Treaty (1975)', 'Regional or plurilateral', '28 May 1975', '20 June 1975', 'Terminated on 23 August 1995']
+
+## s9-timeline [table]
+- title: From discovery to first oil and a debt crisis: the dated events behind the case study
+- subtitle: Each event with its approved source and the quote that supports it
+- note: 19 dated events. Every row rests on a quote from a saved file of an approved source (IMF country reports and press releases, BCEAO reports and web pages, the World Bank's Macro Poverty Outlook, ANSD bulletins), checked by script before it was written here. Dates about the oil and gas start-up come from BCEAO's 2024 balance of payments report only. The owners and their shares are the IMF's table of January 2019, years before first oil, and BCEAO's 2024 report names the Sangomar partners. Not stated because no approved source gives them: the owners' shares at first oil and the first LNG cargo date. The ANSD row is a data observation, the month the LNG export line first turns positive.
+- takeaway: Ten years passed between the 2014 discovery and first oil on 11 June 2024, and the money arrived into a hidden-debt crisis that surfaced in 2025. The policy response to the Dutch disease risk was written before production: a local content law in 2019 and a revenue law with a stabilization fund and an intergenerational fund in 2022.
+- source: IMF Country Report 19/28, Selected Issues (Jan 2019): discoveries, the 2019 production plan and Table 1 (owners and shares in 2019) | https://www.imf.org/-/media/files/publications/cr/2019/cr1928-senegal-si.pdf | 2026-11-07
+- source: IMF Country Report 23/250 (July 2023), Annex IV: the 2022 hydrocarbon revenue law | https://www.imf.org/-/media/files/publications/cr/2023/english/1senea2023002.pdf | 2026-11-07
+- source: IMF Press Release 24/226 (June 2024): program approval date | https://www.imf.org/en/news/articles/2024/06/18/pr24226-senegal-imf-staff-concludes-mission-2nd-reviews-eff-ecf-rsf | 2026-11-07
+- source: IMF Press Release 25/282 (Aug 2025): audit and debt revision | https://www.imf.org/en/news/articles/2025/08/26/pr25282-senegal-imf-staff-concludes-visit | 2026-11-07
+- source: BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: first oil and first GTA well, local content law and the Sangomar partners (Box 3) | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | 2026-11-07
+- source: BCEAO, Chronologie des evenements marquants de l'histoire de la BCEAO et de l'UMOA (Oct 2025) | https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf | 2026-11-07
+- source: BCEAO, Histoire du franc CFA: the 1999 euro peg at 655.957 FCFA per euro | https://www.bceao.int/fr/content/histoire-du-franc-cfa | 2026-11-07
+- source: IMF Country Report 23/435 (Dec 2023): production delay | https://www.imf.org/-/media/files/publications/cr/2023/english/1senea2023003.pdf | 2026-11-07
+- source: IMF Press Release 26/282 (1 Sep 2026): staff-level agreement | https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement | 2026-11-07
+- source: World Bank Macro Poverty Outlook, Senegal, April 2026 (two-page country note) | https://documents.worldbank.org/curated/en/099816508072670334/pdf/Bulk-912454e4-43cb-4187-b79d-bce49842500a.pdf | 2026-11-07
+- source: ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), monthly bulletins January 2023 to September 2026 (listing page) | https://www.ansd.sn/node/13514 | 2026-11-09
+- columns: ['When', 'What happened', 'Source', 'Quote checked in the source file']
+    - ['12 January 1994', 'CFA franc devalued by 50% against the French franc', 'BCEAO chronology of the BCEAO and WAEMU (Oct 2025 edition)', 'Le franc CFA est dévalué de 50% par rapport au fran']
+    - ['1 January 1999', 'CFA franc pegged to the euro at 655.957 FCFA per euro', 'BCEAO, Histoire du franc CFA (web page)', "Arrimage du FCFA à l'euro 1er janvier 1999 655,957 FCFA = 1 euro"]
+    - ['2014', 'Oil found in the SNE field off Dakar, the field now called Sangomar', 'IMF Country Report 19/28, Selected Issues (Jan 2019)', 'In 2014, substantial oil discoveries off the coast of Senegal south of Dakar were reported in the SNE field']
+    - ['2016', 'Gas found in the Grand Tortue Ahmeyim (GTA) field, an area shared with Mauritania', 'IMF Country Report 19/28, Selected Issues (Jan 2019)', 'large gas reserves were found in the Greater Tortue deposit, notably in the Grand Tortue/Ahmeyim (GTA) and Terranga fields in 2016. The GTA area is shared between Senegal and Mauritania']
+    - ['2019', 'Local content law for the hydrocarbon sector (Loi n°2019-04)', 'BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Box 3 (printed p.8)', "Depuis l'adoption de la Loi n°2019-04 sur le contenu local dans le secteur des hydrocarbures"]
+    - ['January 2019', 'IMF expected production to start in 2022', 'IMF Country Report 19/28, Selected Issues (Jan 2019)', 'production is expected to start in 2022']
+    - ['January 2019', "IMF lists Cairn Energy as Sangomar's operator with 40%, next to Woodside (35%), FAR (15%) and Petrosen (10%)", 'IMF Country Report 19/28, Selected Issues (Jan 2019), Table 1', 'Sangomar Block Cairn Energy PLC (40%) ● Woodside (35%)● FAR (15%)● Petrosen (10%)']
+    - ['January 2019', 'IMF lists Kosmos as operator of the block that holds GTA with 30%, next to BP (60%) and Petrosen (10%)', 'IMF Country Report 19/28, Selected Issues (Jan 2019), Table 1', 'Saint Louis off-shore profond Block (Greater Tortue deposit) Kosmos (30%) ● BP (60%)● Petrosen (10%)']
+    - ['2022', 'Hydrocarbon revenue law: a fiscal rule excluding resource revenue, a stabilization fund and an intergenerational fund', 'IMF Country Report 23/250 (July 2023), Annex IV', 'In 2022, the law on the management of hydrocarbons created a new fiscal framework']
+    - ['26 June 2023', 'IMF Executive Board approves the EFF/ECF and RSF arrangements', 'IMF Press Release 24/226 (June 2024)', 'The EFF/ECF and RSF arrangements were approved by the IMF Executive Board on June 26, 2023']
+    - ['December 2023', 'IMF expects oil production to be delayed (to the second half of 2024)', 'IMF Country Report 23/435 (Dec 2023)', 'Oil production is expected to be delayed in the Sangomar field']
+    - ['2024', 'BCEAO names Woodside, MODEC and Subsea7 as the partners at Sangomar, with more than 775 billion FCFA of local spending', 'BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Box 3 (printed p.8)', 'A Sangomar, les partenaires Woodside, MODEC et Subsea7 totalisent plus de 775 milliards de francs CFA']
+    - ['11 June 2024', 'Sangomar first oil', 'BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (printed p.6 and Box 3)', 'First Oil de Sangomar (11 juin)']
+    - ['31 December 2024', 'First GTA well opened', 'BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (Box 3)', 'Grand Tortue Ahmeyim (GTA, 31 décembre)']
+    - ['12 February 2025', 'Court of Auditors report on 2019-2023 public finances published', 'IMF Press Release 25/282 (Aug 2025)', "Court of Auditors' report published on February 12, 2025"]
+    - ['May 2025', "First LNG export recorded in ANSD's monthly trade bulletin", 'ANSD, BMSCE monthly bulletins (data, not a cargo date)', 'LNG line first positive: 9.0 billion FCFA, 36 thousand tonnes']
+    - ['August 2025', 'Central government debt revised from 74.4% to 111.0% of GDP at end-2023', 'IMF Press Release 25/282 (Aug 2025)', 'revise the stock of central government debt from 74.4 percent to 111.0 percent of GDP at end-2023']
+    - ['April 2026', 'World Bank: hydrocarbon production is already at capacity and eases from its 2025 peak', 'World Bank Macro Poverty Outlook, Senegal, April 2026', 'as hydrocarbon production, already at capacity, eases from its 2025 peak']
+    - ['1 September 2026', 'IMF staff-level agreement on a new 36-month ECF (about 2.2 billion US dollars), subject to Board approval', 'IMF Press Release 26/282 (1 Sep 2026)', 'Financial envelope: about US$2.2 billion']
+
+## s9-what-to-watch [table]
+- title: What to watch: the indicators that would show Dutch disease, and where they stand
+- subtitle: Latest readings from the section 9 charts, with the bad sign to look for
+- note: Each row names an indicator, its latest reading from our charts, and what a Dutch disease signal would look like. Readings are from the IMF (WEO and Africa REO, October 2026), World Bank WDI and the April 2026 Macro Poverty Outlook, BCEAO's 2024 balance of payments report and September 2026 statistical bulletin, UN Comtrade (Senegal's own reports) and ANSD's monthly bulletins to September 2026. The primary income balance is BCEAO's figure in billion CFA francs divided by BCEAO's nominal GDP from the same table. Only 19 months of production sit in the annual data (first oil 11 June 2024 to end-2025) and 28 months in ANSD's monthly data (to September 2026). Dutch disease is a multi-year process, so none of these readings can confirm or rule it out yet.
+- takeaway: As of the latest data none of the price or sector indicators shows Dutch disease: inflation is below the euro area's, the bilateral real rate is lower than before oil, non-oil exports grew and manufacturing's slide predates oil. The live risks are fiscal and external: debt near 128% of GDP, oil revenue still unpublished, a current account that will move with the oil price, and a production plateau the World Bank already expects.
+- source: IMF DataMapper, World Economic Outlook (October 2026), PCPIPCH: inflation, all economies | https://www.imf.org/external/datamapper/api/v1/PCPIPCH/SEN/CIV/GHA/MLI/MRT/NGA | 2026-11-07
+- source: IMF DataMapper, AFR Regional Economic Outlook (October 2026), EREER: real effective exchange rate | https://www.imf.org/external/datamapper/api/v1/EREER/SEN/CIV/GHA/MLI/MRT/NGA | 2026-11-07
+- source: IMF DataMapper, AFR Regional Economic Outlook (October 2026), NGDPXO_RPCH: real non-oil GDP growth | https://www.imf.org/external/datamapper/api/v1/NGDPXO_RPCH/SEN/CIV/GHA/MLI/MRT/NGA | 2026-11-07
+- source: IMF DataMapper, World Economic Outlook (October 2026), GGXWDG_NGDP: general government gross debt | https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/SEN/CIV/GHA/MLI/MRT/NGA | 2026-11-07
+- source: IMF DataMapper, World Economic Outlook (October 2026), BCA_NGDPD: current account balance | https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/SEN/CIV/GHA/MLI/MRT/NGA | 2026-11-07
+- source: IMF DataMapper, AFR Regional Economic Outlook (October 2026), GGRXG_GDP: revenue excluding grants | https://www.imf.org/external/datamapper/api/v1/GGRXG_GDP/SEN/CIV/GHA/MLI/MRT/NGA | 2026-11-07
+- source: World Bank WDI, FP.CPI.TOTL.ZG (inflation) | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2025&per_page=2000 | 2026-11-07
+- source: World Bank WDI, NV.IND.MANF.ZS (manufacturing value added, % of GDP) | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.IND.MANF.ZS?format=json&date=2000:2025&per_page=2000 | 2026-11-07
+- source: UN Comtrade public preview, Senegal's own report for 2025: exports by chapter | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true | 2026-11-07
+- source: ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), monthly bulletins January 2023 to September 2026 (listing page) | https://www.ansd.sn/node/13514 | 2026-11-09
+- source: World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028) | https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf | 2026-11-07
+- source: BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Tableau 1 (primary income and nominal GDP) | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | 2026-11-07
+- source: BCEAO, Bulletin mensuel des statistiques, September 2026 | https://www.bceao.int/sites/default/files/2026-11/Bulletin%20mensuel%20des%20statistiques%20-%20Septembre%202026.pdf | 2026-11-07
+- columns: ['What to watch', 'Latest reading', 'What would signal Dutch disease', 'Source (chart)']
+    - ['Inflation gap with the euro area (the price channel)', '-1.0 points in 2025, -1.5 in 2024', "Senegal's inflation staying above the euro area's for several years in a row", 'World Bank WDI (s9-inflation-gap)']
+    - ['Inflation against the other CFA franc countries', '2025: 1.4% against a WAEMU average of 0.0%, rank 7 of 8 (1 = lowest). September 2026: 1.0% against 1.9%, rank 2 of 8', 'Senegal persistently above the zone average, which it was in 2025 but not in September 2026', 'BCEAO monthly bulletin (s9-waemu-inflation)']
+    - ['Bilateral real exchange rate against the euro area (ours)', '97.7 in 2025 (2010 = 100), -2.4% since 2022', 'A rising index, which under the peg can only come from Senegalese prices', 'Our calculation from World Bank WDI inflation (s9-rer-under-peg)']
+    - ['IMF real effective exchange rate', '101.1 in 2025 (2010 = 100), +8.2% since 2022, rank 25 of 42 in Sub-Saharan Africa (1 = smallest rise)', 'Further real appreciation that is not explained by the euro or by partner currencies', 'IMF Africa Regional Economic Outlook (s9-rer-under-peg)']
+    - ['Growth outside oil and gas', '2.2% in 2025 and 3.0% in 2024, against 6.2% a year in 2015-2019. IMF staff: 4.7% year on year in Q1 2026', 'Non-oil growth staying below its pre-oil average once the debt crisis fades', 'IMF Africa REO and press release (s9-growth-split)']
+    - ['Non-oil exports (total minus HS 2709, 2710 and 2711)', "5.7 billion US dollars in 2025, 4.3 billion in 2024, 4.2 billion in 2023 (Senegal's own report)", 'Falling non-oil exports, fish and chemicals in particular, while oil exports rise', 'UN Comtrade, Senegal as reporter (s9-export-mix)']
+    - ['Manufacturing share of GDP (the resource movement channel)', '13.2% in 2025, 14.5% in 2023, 17.0% in 2015', 'A faster decline after 2024 than before it, with services rising', 'World Bank WDI (s9-sector-shares)']
+    - ['Government revenue and the oil take', 'Revenue excluding grants 20.3% of GDP in 2025, 19.7% in 2023. Actual oil and gas revenue for 2024 and 2025 not yet published by an approved source. IMF 2019 plan: 0.5 to 1.6% of GDP a year', 'A revenue jump spent on non-traded goods and wages, rather than saved in the two funds or used to cut debt', 'IMF Africa REO and country reports (s9-fiscal-balance)']
+    - ['Public debt', '127.7% of GDP in 2025 (IMF WEO), rank 181 of 190 worldwide and 45 of 46 in Sub-Saharan Africa (1 = lowest). World Bank: 118.9% in 2025, 118.2% forecast for 2028. New IMF program agreed at staff level on 1 September 2026', 'Borrowing against future oil revenue, which is the Norway lesson in reverse', 'IMF WEO, World Bank MPO, IMF press release (s9-debt)']
+    - ['Current account', '-1.2% of GDP in 2025 (IMF), -5.5% (World Bank), from -19.8% in 2023', 'The balance swinging with the oil price, as class showed for oil exporters, and widening again if volumes fall', 'IMF WEO, World Bank MPO, BCEAO (s9-current-account)']
+    - ['Profits and interest paid abroad (GDP versus GNI)', 'BCEAO primary income balance -5.5% of GDP in 2024, -3.7% in 2023 (negative = net payments abroad)', 'A larger primary income deficit as foreign operators repatriate oil profits, so GNI grows less than GDP', 'BCEAO balance of payments 2024, Tableau 1']
+    - ['Crude volumes (the plateau)', 'January to September 2026: 4.29 million tonnes, +13.1% on the same months of 2025. World Bank: output already at capacity, easing from its 2025 peak', 'Tonnes falling from 2026 on while export values depend on the oil price', 'ANSD monthly bulletins, World Bank MPO (s9-monthly-tonnes)']
+
+## s2-index-ranks [table]
+- title: Senegal on every governance, business and logistics index: global and Sub-Saharan Africa ranks
+- note: Ranks: 1 = best, ties share the better rank, N = economies the index covers that year. Sub-Saharan Africa = World Bank Sub-Saharan economies the index covers. WGI and CPI cover all of them, the LPI and B-READY only some, so their N is smaller. Place in the region splits each regional ranking into quarters by rank / N, the rank divided by the number of economies ranked: top quarter at 0.25 or less, upper half above 0.25 up to 0.5, lower half above 0.5 up to 0.75, and bottom quarter above 0.75. All ranks are our calculation from the scores, except Doing Business, which uses the official global rank. B-READY has no overall rank, so its three pillars and its International Trade topic are shown. Doing Business is old context and is left out of the counts in the takeaway. Detail: s2-wgi-ranks, s2-cpi-ranks, s2-lpi-ranks, s2-bready-topics, s2-doing-business.
+- takeaway: Senegal is in the top quarter of Sub-Saharan Africa (rank / N of 0.25 or less) on 7 of 12 current index measures, including 6 of 7 governance measures, but in the lower half on the Logistics Performance Index (28 of 39, 2018). For trade and investment, institutions are a regional strength and moving goods is the weak link.
+- source: World Bank Worldwide Governance Indicators, 2026 update (data to 2025), estimate and 0-100 score | https://www.worldbank.org/content/dam/sites/govindicators/doc/wgidataset_with_sourcedata-2026.xlsx | 2026-11-07
+- source: Transparency International, Corruption Perceptions Index 2025, results and trends 2012-2025 (CC BY-ND 4.0) | https://images.transparencycdn.org/images/CPI2025_Results.xlsx | 2026-11-07
+- source: World Bank Logistics Performance Index, LP.LPI.OVRL.XQ (Overall LPI score) | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.OVRL.XQ?source=66&format=json&per_page=20000 | 2026-11-07
+- source: World Bank B-READY 2025 via WDI, IC.BRE.P1.RF (Regulatory Framework) | https://api.worldbank.org/v2/en/indicator/IC.BRE.P1.RF?downloadformat=csv&source=2 | 2026-11-07
+- source: World Bank B-READY 2025 via WDI, IC.BRE.P2.PS (Public Services) | https://api.worldbank.org/v2/en/indicator/IC.BRE.P2.PS?downloadformat=csv&source=2 | 2026-11-07
+- source: World Bank B-READY 2025 via WDI, IC.BRE.P3.OE (Operational Efficiency) | https://api.worldbank.org/v2/en/indicator/IC.BRE.P3.OE?downloadformat=csv&source=2 | 2026-11-07
+- source: World Bank B-READY 2025 via WDI, IC.BRE.IT.OS (International Trade) | https://api.worldbank.org/v2/en/indicator/IC.BRE.IT.OS?downloadformat=csv&source=2 | 2026-11-07
+- source: World Bank Doing Business (legacy), IC.BUS.EASE.XQ (ease of doing business rank) | https://api.worldbank.org/v2/country/all/indicator/IC.BUS.EASE.XQ?source=1&format=json&per_page=20000 | 2026-11-07
+- source: World Bank Doing Business (legacy), IC.BUS.EASE.DFRN.XQ.DB1719 (ease of doing business score) | https://api.worldbank.org/v2/country/all/indicator/IC.BUS.EASE.DFRN.XQ.DB1719?source=1&format=json&per_page=20000 | 2026-11-07
+- source: World Bank Doing Business (legacy), TRD.ACRS.BRDR.RK.DB19 (trading across borders rank) | https://api.worldbank.org/v2/country/all/indicator/TRD.ACRS.BRDR.RK.DB19?source=1&format=json&per_page=20000 | 2026-11-07
+- source: World Bank Doing Business (legacy), TRD.ACRS.BRDR.DB1619.DFRN (trading across borders score) | https://api.worldbank.org/v2/country/all/indicator/TRD.ACRS.BRDR.DB1619.DFRN?source=1&format=json&per_page=20000 | 2026-11-07
+- source: World Bank statement: World Bank Group to Discontinue Doing Business Report | https://www.worldbank.org/en/news/statement/2021/09/16/world-bank-group-to-discontinue-doing-business-report | 2026-11-07
+- source: World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+- columns: ['Index', 'Year', 'Senegal', 'Global rank (of N)', 'Sub-Saharan Africa rank (of N)', 'Place in Sub-Saharan Africa', 'What it means for trade and investment']
+    - ['WGI Voice and Accountability', '2025', '60.7 of 100', '95 of 208', '9 of 48', 'in the top quarter', 'Accountable government makes policy more predictable, which long-term investors value.']
+    - ['WGI Political Stability', '2025', '62.7 of 100', '137 of 215', '16 of 48', 'in the upper half', 'Political risk raises the return investors demand on long-lived projects such as oil, gas and ports.']
+    - ['WGI Government Effectiveness', '2025', '57.5 of 100', '89 of 213', '6 of 48', 'in the top quarter', 'Effective public services, such as customs and permits, cut the fixed cost of exporting and of opening a foreign-owned plant.']
+    - ['WGI Regulatory Quality', '2025', '51.0 of 100', '124 of 213', '10 of 48', 'in the top quarter', 'Rules that let private firms enter and compete make it easier for foreign investors and exporters to operate.']
+    - ['WGI Rule of Law', '2025', '55.5 of 100', '119 of 215', '10 of 48', 'in the top quarter', 'Contract enforcement matters most for goods made with relationship-specific inputs, so it shapes which industries can export (Nunn 2007, used in Problem Set 1).']
+    - ['WGI Control of Corruption', '2025', '51.1 of 100', '88 of 215', '6 of 48', 'in the top quarter', 'Corruption works like a hidden tax on importers, exporters and investors, for example at customs.']
+    - ['Corruption Perceptions Index', '2025', '46 of 100', '65 of 182', '6 of 48', 'in the top quarter', 'Lower perceived corruption lowers the hidden cost of clearing goods and getting permits, and the risk investors price in.']
+    - ['Logistics Performance Index (not in the 2023 edition)', '2018', '2.25 of 5', '141 of 160', '28 of 39', 'in the lower half', 'Poor logistics is a trade barrier beyond distance. Slow, unpredictable shipping raises the cost of every export and import, most of all for time-sensitive goods.']
+    - ['B-READY Regulatory Framework (pillar)', '2025', '67.4 of 100', '48 of 100', '5 of 27', 'in the top quarter', 'Clear rules for entry, trade, tax and disputes lower the legal risk for new and foreign firms.']
+    - ['B-READY Public Services (pillar)', '2025', '44.0 of 100', '70 of 100', '10 of 27', 'in the upper half', "Public services such as digital customs and one-stop shops are what turn rules into practice. It is Senegal's weakest pillar, so firms face more friction than its rules suggest."]
+    - ['B-READY Operational Efficiency (pillar)', '2025', '56.7 of 100', '61 of 100', '7 of 27', 'in the upper half', 'The time and cost firms actually face is what investors compare across locations.']
+    - ['B-READY International Trade (topic)', '2025', '55.3 of 100', '59 of 100', '7 of 27', 'in the upper half', 'Measures trade directly: the rules, the border services and the time and cost of moving goods in and out.']
+    - ['Doing Business 2020, ease of doing business (discontinued)', '2019', '59.3 of 100', '123 of 190', '16 of 48', 'in the upper half', 'Old context only. The World Bank discontinued the report after data irregularities, so do not compare it with B-READY.']
+    - ['Doing Business 2020, trading across borders (discontinued)', '2019', '60.9 of 100', '142 of 190', '22 of 48', 'in the upper half', 'Old context only. It measured the time and cost of exporting and importing a standard shipment.']
+
+## s6-rank-exclusions [table]
+- title: The rank rule: who is left out of the FDI ranks, and why
+- subtitle: Financial centres and investment hubs named by UNCTAD, and economies under the population cut
+- note: FDI into financial centres and tiny economies is mostly money passing through holding companies, or one project that swamps a small GDP, so ranking Senegal against them says little. We use only centres that UNCTAD itself names in the World Investment Report files we downloaded, and each name was checked on the cited page. 15 of the 24 named centres also fall under the population cut. Other places sometimes called financial centres stay in the ranks unless an approved source names them. Every rank in this section is also shown for all economies, so the effect of the rule is visible.
+- takeaway: The rule matters for Senegal's world rank: in 2024 it moves Senegal on FDI inflows from 20 of 192 to 8 of 144 worldwide, because 12 economies above it, such as the Cayman Islands, Guyana, Hong Kong (China) and Luxembourg, are small or named financial centres. In Sub-Saharan Africa its place does not change (4 of 45 for all economies, 4 of 40 under the rule).
+- source: UNCTAD World Investment Report 2019: annex table 1 note a, regional investment hubs, conduits | https://unctad.org/system/files/official-document/wir2019_en.pdf | 2026-11-07
+- source: UNCTAD World Investment Report 2026, chapter I: conduit flows through major European financial centres, the United Kingdom as a hub | https://unctad.org/system/files/official-document/wir2026_ch01_en.pdf | 2026-11-07
+- source: World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule) | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | 2026-11-07
+- source: World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+- columns: ['Economy', 'ISO3', 'In our ranks?', 'Reason', 'Source']
+    - ['Anguilla', 'AIA', 'left out', "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", 'UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230']
+    - ['Antigua and Barbuda', 'ATG', 'left out', "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", 'UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230']
+    - ['Aruba', 'ABW', 'left out', "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", 'UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230']
+    - ['The Bahamas', 'BHS', 'left out', "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", 'UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230']
+    - ['Barbados', 'BRB', 'left out', "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", 'UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230']
+    - ['British Virgin Islands', 'VGB', 'left out', "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", 'UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230']
+    - ['Cayman Islands', 'CYM', 'left out', "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", 'UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230']
+    - ['Curacao', 'CUW', 'left out', "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", 'UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230']
+    - ['Dominica', 'DMA', 'left out', "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", 'UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230']
+    - ['Grenada', 'GRD', 'left out', "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", 'UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230']
+    - ['Montserrat', 'MSR', 'left out', "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", 'UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230']
+    - ['St. Kitts and Nevis', 'KNA', 'left out', "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", 'UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230']
+    - ['St. Lucia', 'LCA', 'left out', "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", 'UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230']
+    - ['St. Vincent and the Grenadines', 'VCT', 'left out', "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", 'UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230']
+    - ['Sint Maarten', 'SXM', 'left out', "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", 'UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230']
+    - ['Turks and Caicos Islands', 'TCA', 'left out', "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", 'UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230']
+    - ['Netherlands', 'NLD', 'left out', "UNCTAD names it as a regional investment hub, a gateway for other countries' investment", 'UNCTAD World Investment Report 2019, chapter I, PDF p.44']
+    - ['Luxembourg', 'LUX', 'left out', "UNCTAD names it as a regional investment hub, a gateway for other countries' investment", 'UNCTAD World Investment Report 2019, chapter I, PDF p.44']
+    - ['Hong Kong (China)', 'HKG', 'left out', "UNCTAD names it as a regional investment hub, a gateway for other countries' investment", 'UNCTAD World Investment Report 2019, chapter I, PDF p.44']
+    - ['Singapore', 'SGP', 'left out', "UNCTAD names it as a regional investment hub, a gateway for other countries' investment", 'UNCTAD World Investment Report 2019, chapter I, PDF p.44']
+    - ['Mauritius', 'MUS', 'left out', 'UNCTAD says it plays the regional hub role in Africa, on a smaller scale', 'UNCTAD World Investment Report 2019, chapter I, PDF p.45']
+    - ['Cyprus', 'CYP', 'left out', 'UNCTAD names it as an important conduit for FDI from third countries', 'UNCTAD World Investment Report 2019, chapter II, PDF p.73']
+    - ['Switzerland', 'CHE', 'left out', 'UNCTAD names it when it strips conduit flows through major European financial centres', 'UNCTAD World Investment Report 2026, chapter I, PDF p.5']
+    - ['Ireland', 'IRL', 'left out', 'UNCTAD names it when it strips conduit flows through major European financial centres', 'UNCTAD World Investment Report 2026, chapter I, PDF p.5']
+    - ['United Kingdom', 'GBR', 'kept in', 'UNCTAD calls it both a large market and an investment hub. Kept in the ranks because it is a large market, not only a hub', 'UNCTAD World Investment Report 2026, chapter I, PDF p.18']
+    - ['Every economy with fewer than 1 million people', '', 'left out', 'World Bank WDI population in the rank year. In 2024, 41 economies with inflow and GDP data fall under the cut', 'World Bank WDI, SP.POP.TOTL']
+
+## s7-cet-bands [bar]
+- title: Senegal's tariff by ECOWAS common external tariff band, 2025
+- subtitle: The top band (35%) is above Senegal's 30% WTO ceiling
+- note: The ECOWAS common external tariff took effect on 1 January 2015 with 5 bands (0%, 5%, 10%, 20% and 35%) (WTO Trade Policy Review (2017), WAEMU report, para 3.43, and WTO Trade Policy Review (2017), WAEMU report, para 3.40 for the start date). The WTO profile reports shares by duty range (duty-free, 0 to 5%, 5 to 10%, 15 to 25% and 25 to 50%). Senegal has exactly 5 distinct applied rates and a maximum of 35%, and the ranges between bands are empty, so each range holds one band and we label it with that band. Shares of subheadings are pro rata shares of HS six-digit subheadings (2025). Import shares use 2024 import values. Every subheading is bound at no more than 30%, so all of the 35% band is above the binding.
+- takeaway: The largest group of agricultural subheadings (43.8%) is in the 20% band. The 35% top band, which breaks Senegal's 30% WTO ceiling, covers 10.8% of agricultural subheadings and 10.3% of agricultural import value, but only 0.5% of non-agricultural subheadings.
+- source: WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Senegal | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SN_e.pdf | 2026-11-07
+- source: WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members | https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf | 2026-11-07
+- source: WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables (all WTO members) | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip | 2026-11-07
+
+## s7-market-access [table]
+- title: Duties Senegal's exports face in its top 5 markets for each product group
+- note: WTO World Tariff Profiles 2026, part B (exports to major markets, as reported by each importing market, latest year available). MFN duty = the market's normal duty on these goods, weighted by Senegal's exports. Preference margin = how much lower the best duty Senegal can use is, for example under ECOWAS, the EU's Everything But Arms scheme or other schemes for least developed countries. Duty after preferences = MFN duty minus the margin, our calculation. The last row weights the 10 market and product pairs by export value, our calculation. The WTO's own figure for the duty faced in the top 5 markets, all products, is 0.1%.
+- takeaway: Preferences do most of the work for Senegal's exporters. In its top markets the normal MFN duty would average about 6.6%, but after preferences Senegal pays about 0.1%, and 97% of the value enters duty-free. Mali, the top non-agricultural market, takes everything duty-free under regional free trade.
+- source: WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Senegal | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SN_e.pdf | 2026-11-07
+- source: WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary trade tables | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TradeSummary_E.zip | 2026-11-07
+- columns: ['Market', 'Products', 'Year', "Senegal's exports to it (US$ million)", "Market's MFN duty, trade-weighted (%)", 'Preference margin (points)', 'Duty after preferences (%)', 'Export value entering duty-free (%)']
+    - ['China', 'Agricultural', '2024', '302', '14.9', '14.8', '0.1', '99.6']
+    - ['India', 'Agricultural', '2024', '129', '5.8', '5.1', '0.7', '80.5']
+    - ['European Union', 'Agricultural', '2024', '108', '8.9', '8.9', '0.0', '100.0']
+    - ['Viet Nam', 'Agricultural', '2023', '81', '5.0', '0.0', '5.0', '0.6']
+    - ['Mali', 'Agricultural', '2023', '77', '26.8', '26.8', '0.0', '100.0']
+    - ['Mali', 'Non-agricultural', '2023', '1,315', '12.4', '12.4', '0.0', '100.0']
+    - ['China', 'Non-agricultural', '2024', '786', '0.3', '0.3', '0.0', '100.0']
+    - ['European Union', 'Non-agricultural', '2024', '648', '3.7', '3.7', '0.0', '100.0']
+    - ['India', 'Non-agricultural', '2024', '610', '4.5', '4.4', '0.1', '97.5']
+    - ['Switzerland', 'Non-agricultural', '2024', '556', '0.0', '0.0', '0.0', '100.0']
+    - ['All 10 market and product pairs', "Weighted by Senegal's exports", '', '4,612', '6.6', '6.5', '0.1', '97.4']
+
+## s7-bits-fdi-sources [table]
+- title: Do Senegal's biggest investors have a BIT? Top 10 sources of FDI stock, 2022
+- note: FDI stock by source economy as reported by Senegal itself to the IMF (official data, end 2022), from data/clean/fdi_by_source.csv, the file section 6 uses. Shares are of the total of 12,074 million US dollars, our calculation. 17% of the stock has no source economy (not specified or confidential). Sources are immediate investors, so a holding company in one country can channel money from another. BIT status from the UNCTAD IIA Navigator. Section 6 covers FDI itself, this table only asks whether the main investors are covered by a treaty.
+- takeaway: Only 6 of Senegal's top 10 investor economies, holding 51% of its FDI stock, have a BIT in force. Australia, the second-largest source in 2022 with 17% of the stock, has no BIT, and neither do China and Indonesia.
+- source: IMF Direct Investment Positions (formerly CDIS), Senegal's inward positions by source economy | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | 2026-11-07
+- source: UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal | https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal | 2026-11-08
+- columns: ['Source economy', 'ISO3', 'Inward FDI stock from it, end 2022 (US$ million)', "Share of Senegal's inward FDI stock (%)", 'BIT with Senegal']
+    - ['United Kingdom', 'GBR', '2,405', '19.9', 'In force since 1984']
+    - ['Australia', 'AUS', '2,075', '17.2', 'No BIT']
+    - ['France', 'FRA', '1,818', '15.1', 'In force since 2010']
+    - ['Netherlands', 'NLD', '1,171', '9.7', 'In force since 1981']
+    - ['Mauritius', 'MUS', '541', '4.5', 'In force since 2009']
+    - ['China', 'CHN', '183', '1.5', 'No BIT']
+    - ['Indonesia', 'IDN', '144', '1.2', 'No BIT']
+    - ['United States', 'USA', '142', '1.2', 'In force since 1990']
+    - ['India', 'IND', '138', '1.1', 'In force since 2009']
+    - ['Morocco', 'MAR', '117', '1.0', 'Signed in 2001 and 2006, not in force']
+
+## s1-human-development-table [table]
+- title: Human development scorecard: Senegal vs Sub-Saharan Africa
+- note: Ranks: 1 = highest value, World Bank economies only, Sub-Saharan Africa = the 48 World Bank Sub-Saharan economies in regions.csv. UNDP rows rank every economy in the HDR 2025 file with a value that year (193 to 195 economies, depending on the indicator). WDI rows rank every economy with a value in the 5 years up to the year shown, so N depends on how many economies report: 217 for life expectancy at birth but only 108 for adult literacy rate. The year shown is the latest year in which both Senegal and the regional aggregate have data. Gap = Senegal minus the Sub-Saharan aggregate. Income vs HDI: Senegal's GNI per person rank minus its HDI rank is -12 (a negative number means a worse HDI rank than income rank). UNDP and WDI estimate life expectancy separately. The table shows WDI's figure. UNDP's 2023 figure, used inside the HDI, is 68.7 years (138 of 195 worldwide, 6 of 48 in Sub-Saharan Africa).
+- takeaway: Senegal ranks 157 of 193 on income per person but 169 of 193 on the HDI, and schooling explains the gap: mean years of schooling is 2.9 against 6.2 in the region (41 of 48 in Sub-Saharan Africa). Health is the strength, with life expectancy 6 of 48 in the region.
+- source: UNDP Human Development Report 2025, composite indices time series 1990-2023 | https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Composite_indices_complete_time_series.csv | 2026-11-07
+- source: World Bank WDI, SP.DYN.LE00.IN (Life expectancy at birth, years) | https://api.worldbank.org/v2/en/indicator/SP.DYN.LE00.IN?downloadformat=csv&source=2 | 2026-11-07
+- source: World Bank WDI, SE.ADT.LITR.ZS (Literacy rate, adult total, % of people ages 15 and above) | https://api.worldbank.org/v2/en/indicator/SE.ADT.LITR.ZS?downloadformat=csv&source=2 | 2026-11-07
+- source: World Bank WDI, SE.PRM.ENRR (School enrollment, primary, % gross) | https://api.worldbank.org/v2/en/indicator/SE.PRM.ENRR?downloadformat=csv&source=2 | 2026-11-07
+- source: World Bank WDI, SE.SEC.ENRR (School enrollment, secondary, % gross) | https://api.worldbank.org/v2/en/indicator/SE.SEC.ENRR?downloadformat=csv&source=2 | 2026-11-07
+- source: World Bank WDI, SE.TER.ENRR (School enrollment, tertiary, % gross) | https://api.worldbank.org/v2/en/indicator/SE.TER.ENRR?downloadformat=csv&source=2 | 2026-11-07
+- source: World Bank API country metadata (regions, aggregates, capital, income group) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+- columns: ['Indicator', 'Year', 'Senegal', 'Sub-Saharan Africa', 'Senegal minus Sub-Saharan Africa', "Senegal's global rank (of N)", "Senegal's Sub-Saharan rank (of N)", 'Source']
+    - ['Human Development Index (0 to 1)', 2023, 0.53, 0.568, -0.038, '169 of 193', '27 of 48', 'UNDP HDR 2025 (UNDP aggregate for Sub-Saharan Africa)']
+    - ['Life expectancy at birth, years', 2024, 68.9, 62.8, 6.1, '161 of 217', '6 of 48', 'World Bank WDI (World Bank aggregate for Sub-Saharan Africa)']
+    - ['Expected years of schooling', 2023, 9.1, 10.3, -1.2, '177 of 195', '34 of 48', 'UNDP HDR 2025 (UNDP aggregate for Sub-Saharan Africa)']
+    - ['Mean years of schooling', 2023, 2.9, 6.2, -3.2, '185 of 193', '41 of 48', 'UNDP HDR 2025 (UNDP aggregate for Sub-Saharan Africa)']
+    - ['Adult literacy rate, % of people 15 and older', 2023, 50.4, 68.4, -18.1, '101 of 108', '29 of 35', 'World Bank WDI (World Bank aggregate for Sub-Saharan Africa)']
+    - ['Gross enrollment, primary school, %', 2024, 85.3, 97.1, -11.8, '173 of 191', '34 of 41', 'World Bank WDI (World Bank aggregate for Sub-Saharan Africa)']
+    - ['Gross enrollment, secondary school, %', 2023, 44.1, 45.7, -1.6, '160 of 175', '21 of 34', 'World Bank WDI (World Bank aggregate for Sub-Saharan Africa)']
+    - ['Gross enrollment, tertiary education, %', 2021, 14.7, 9.3, 5.4, '129 of 153', '11 of 27', 'World Bank WDI (World Bank aggregate for Sub-Saharan Africa)']
+    - ['GNI per person, 2021 PPP dollars', 2023, 4202, 4352, -150, '157 of 193', '19 of 48', 'UNDP HDR 2025 (UNDP aggregate for Sub-Saharan Africa)']
+
+## s4-endowments-table [table]
+- title: Endowment scorecard: is Senegal labour-abundant, capital-abundant or resource-rich?
+- note: Abundance ratios = country share of the world supply of the factor divided by its share of world GDP (her second measure), computed over the World Bank economies with PWT data, so the World column is 1 by construction and the Sub-Saharan Africa column treats the region as one economy. Medians (capital per worker, human capital, fuel share) and WDI aggregates (rents, literacy) fill the other region and world cells. Fuel share ranks are among the 212 World Bank economies exporting in 2024. Literacy ranks use each economy's latest value from 2016 on (119 economies). 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.
+- takeaway: Senegal is labour-abundant (labour ratio 4.5) and capital-scarce (capital ratio 0.84), with capital per worker ranked 147 of 175 worldwide. Its resource rents were modest before oil (4.4% of GDP, rank 33 of 46 in the region), but fuels reached 31% of exports in 2024, rank 10 of 48 in Sub-Saharan Africa.
+- source: Penn World Table 11.0 (Feenstra, Inklaar and Timmer 2015), capital stock, employment, human capital, real GDP | https://dataverse.nl/api/access/datafile/554105 | 2026-11-07
+- source: World Bank WDI, NY.GDP.TOTL.RT.ZS (total natural resources rents, % of GDP) | https://api.worldbank.org/v2/en/indicator/NY.GDP.TOTL.RT.ZS?downloadformat=csv&source=2 | 2026-11-07
+- source: World Bank WDI, SE.ADT.LITR.ZS (adult literacy rate) | https://api.worldbank.org/v2/en/indicator/SE.ADT.LITR.ZS?downloadformat=csv&source=2 | 2026-11-07
+- source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | 2026-11-07
+- source: World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+- columns: ['Endowment measure', 'Senegal', "Côte d'Ivoire", 'Ghana', 'Mali', 'Sub-Saharan Africa', 'World', 'Senegal rank, world', 'Senegal rank, Sub-Saharan Africa']
+    - ['Capital per worker, 2023 (2021 US$, PPP)', 39760.0, 40246.0, 46135.0, 13542.0, 35283.0, 213172.0, '147 of 175', '21 of 45']
+    - ['Human capital index, 2023 (PWT hc)', 1.72, 1.74, 2.66, 1.48, 1.91, 2.86, '135 of 145', '27 of 37']
+    - ['Labour abundance ratio, 2023', 4.54, 2.85, 2.74, 5.41, 4.04, 1.0, None, None]
+    - ['Capital abundance ratio, 2023', 0.84, 0.54, 0.59, 0.34, 0.95, 1.0, None, None]
+    - ['Human capital abundance ratio, 2023', 2.9, 1.85, 2.71, 2.98, 2.96, 1.0, None, None]
+    - ['Natural resource rents, 2021 (% of GDP)', 4.4, 4.7, 13.3, 18.4, 10.0, 3.1, '73 of 197', '33 of 46']
+    - ['Fuel (HS 27) share of goods exports, 2024 (%)', 31.0, 12.3, 26.5, 10.1, 4.2, 5.1, '40 of 212', '10 of 48']
+    - ['Adult literacy, % (latest year)', '50 (2023)', '50 (2021)', '76 (2021)', '36 (2024)', '69 (2024)', '88 (2024)', '110 of 119', '31 of 39']
+
+## s5-rank-table [table]
+- title: GVC participation ranks, 2022 (OECD TiVA, 1 = highest)
+- note: Rank 1 = highest value among the 80 TiVA economies, or among the 8 Sub-Saharan economies in TiVA. A high rank on backward participation means more foreign content, which is not better or worse in itself. Backward participation = foreign value added in a country's own exports, as a percent of its gross exports (imported inputs that are re-exported inside its products). Forward participation = the country's domestic value added that other countries use as inputs and export again, as a percent of its gross exports. GVC participation = backward plus forward participation.
+- takeaway: On total GVC participation Senegal ranks 54 of 80 economies worldwide and 4 of 8 Sub-Saharan economies in 2022 (1 = highest). It ranks 42 of 80 economies worldwide and 1 of 8 Sub-Saharan economies on backward participation and 51 of 80 economies worldwide and 7 of 8 Sub-Saharan economies on forward participation. Côte d'Ivoire ranks 67 of 80 economies worldwide and 7 of 8 Sub-Saharan economies on participation.
+- source: OECD TiVA 2025 edition, principal indicators (levels): gross exports, domestic and foreign value added, total economy | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/EXGR+EXGR_DVA+EXGR_FVA.._T.W.USD.A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | 2026-11-07
+- source: OECD TiVA 2025 edition, principal indicators (shares): EXGR_FVA backward and FEXGR_DVA forward shares, total economy | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/EXGR_DVA+EXGR_FVA+FEXGR_DVA.._T.W..A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | 2026-11-07
+- source: World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+- columns: ['Measure', 'Senegal, %', 'Senegal global rank (of 80)', 'Senegal Sub-Saharan rank (of 8)', "Côte d'Ivoire, %", "Côte d'Ivoire global rank (of 80)", "Côte d'Ivoire Sub-Saharan rank (of 8)", 'Median of 80 TiVA economies, %', 'Median of 8 Sub-Saharan economies, %']
+    - ['Backward (foreign value added in own exports)', 27.0, '42 of 80', '1 of 8', 16.2, '60 of 80', '4 of 8', 27.4, 13.4]
+    - ["Forward (own value added in others' exports)", 18.5, '51 of 80', '7 of 8', 22.3, '39 of 80', '6 of 8', 21.6, 30.7]
+    - ['Total GVC participation', 45.5, '54 of 80', '4 of 8', 38.5, '67 of 80', '7 of 8', 50.1, 44.9]
+
+## s6-rank-table [table]
+- title: Senegal's FDI ranks, worldwide and in Sub-Saharan Africa
+- subtitle: 1 = the highest value relative to GDP, always of N economies with data
+- note: Every value is UNCTAD's US dollar figure (greenfield: UNCTAD's announced project value) over World Bank WDI GDP. 'Our rule' leaves out economies with fewer than 1 million people in the rank year and the 24 financial centres and investment hubs UNCTAD names (rank rule table). In 2024 the rule removes 48 of the 192 economies with data (41 for population, 7 more as named financial centres). 'All economies' keeps everyone with data, World Bank aggregates aside. N changes with data coverage: fewer economies have 2025 GDP, and fewer report outward FDI. 2025 values are preliminary, so the 2025 row and the 2016-2025 average are shown only next to their final-data versions.
+- takeaway: Relative to GDP, Senegal is in the top ten of FDI destinations worldwide under our rule: 3 of 145 in 2023 (2 of 41 in Sub-Saharan Africa) and 8 of 144 in 2024 (4 of 40). As an investor abroad it is in the lower half, 86 of 129 worldwide and 12 of 32 in Sub-Saharan Africa on its outward stock.
+- source: UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars | https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock | 2026-11-07
+- source: World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP) | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | 2026-11-07
+- source: World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule) | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | 2026-11-07
+- source: World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+- source: UNCTAD World Investment Report 2026, annex table 14: value of announced greenfield FDI projects by destination | https://unctad.org/system/files/non-official-document/wir26_tab14.xlsx | 2026-11-07
+- columns: ['Measure (1 = highest)', 'Year or period', 'Senegal, % of GDP', 'Rank worldwide, our rule', 'Rank in Sub-Saharan Africa, our rule', 'Rank worldwide, all economies', 'Rank in Sub-Saharan Africa, all economies']
+    - ['FDI inflows, % of GDP', '2024', '10.3', '8 of 144', '4 of 40', '20 of 192', '4 of 45']
+    - ['FDI inflows, % of GDP (peak year)', '2023', '15.6', '3 of 145', '2 of 41', '9 of 193', '2 of 46']
+    - ['FDI inflows, % of GDP (2025 preliminary)', '2025', '0.10', '127 of 142', '36 of 40', '163 of 182', '41 of 45']
+    - ['FDI inflows, % of GDP, average without the preliminary year', '2015-2024', '6.9', '8 of 143', '3 of 40', '24 of 189', '5 of 45']
+    - ['FDI inflows, % of GDP, average including preliminary 2025', '2016-2025', '6.7', '11 of 141', '5 of 40', '25 of 180', '7 of 45']
+    - ['Inward FDI stock, % of GDP', '2024', '64.1', '35 of 144', '10 of 41', '66 of 191', '13 of 46']
+    - ['Announced greenfield value, % of GDP', '2016-2025', '3.6', '37 of 142', '16 of 41', '47 of 178', '18 of 46']
+    - ['Outward FDI stock, % of GDP', '2024', '3.5', '86 of 129', '12 of 32', '116 of 168', '14 of 35']
+    - ['FDI outflows, % of GDP, average', '2015-2024', '0.36', '71 of 124', '11 of 31', '91 of 161', '12 of 35']
+
+## s3-concentration-table [table]
+- title: Does Senegal depend on one or two partners? Concentration measures, 2024
+- note: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. 2024 is the least complete BACI year. HHI = sum of squared partner shares. Ranks: 1 = lowest HHI among World Bank economies with BACI flows that year. Senegal's export HHI peaked at 0.105 in 2022 and was lowest at 0.055 in 2015. In 2023 Senegal's export HHI was 0.093, rank 78 of 212 worldwide and 13 of 48 in Sub-Saharan Africa. Mali's 2024 BACI exports are only 14% of its 2023 value, so its 2024 concentration figures are unreliable (partner reports for 2024 are still missing).
+- takeaway: Senegal does not depend on one or two partners: its top destination (Mali) took 19.2% of exports and the top two 34.2% in 2024, and its export HHI of 0.087 ranks 62 of 212 worldwide and 8 of 48 in Sub-Saharan Africa. Cote d'Ivoire: HHI 0.076, top partner Switzerland 21.2%. Ghana: HHI 0.113, top partner Switzerland 26.7%. Mali: HHI 0.155, top partner Uganda 28.6%.
+- source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | 2026-11-07
+- source: World Bank API country metadata (regions, aggregates) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+- columns: ['Economy', 'ISO3', 'Year', 'Export HHI', 'Top export partner', 'Top-1 share of exports, %', 'Top-2 share of exports, %', 'Export partners (count)', 'Export HHI global rank (of N, 1 = most diversified)', 'Export HHI Sub-Saharan Africa rank (of N)', 'Import HHI', 'Top import source', 'Top-1 share of imports, %', 'Import partners (count)', 'Import HHI global rank (of N)', 'Import HHI Sub-Saharan Africa rank (of N)']
+    - ['Senegal', 'SEN', 2024, 0.087, 'Mali', 19.2, 34.2, 165, '62 of 212', '8 of 48', 0.06, 'China', 17.7, 166, '19 of 212', '1 of 48']
+    - ["Cote d'Ivoire", 'CIV', 2024, 0.076, 'Switzerland', 21.2, 32.0, 152, '48 of 212', '7 of 48', 0.062, 'China', 16.7, 195, '24 of 212', '3 of 48']
+    - ['Ghana', 'GHA', 2024, 0.113, 'Switzerland', 26.7, 39.1, 125, '95 of 212', '17 of 48', 0.247, 'China', 48.3, 113, '181 of 212', '41 of 48']
+    - ['Mali', 'MLI', 2024, 0.155, 'Uganda', 28.6, 45.7, 107, '131 of 212', '27 of 48', 0.154, "Cote d'Ivoire", 27.2, 88, '130 of 212', '29 of 48']
+    - ['Median of ranked economies', '-', 2024, 0.127, '-', None, None, None, '-', '-', 0.128, '-', None, None, '-', '-']
+
+## s3-composition-shift-table [table]
+- title: Twenty-year shift in Senegal's goods trade mix, 2003, 2013 and 2024
+- note: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. Series start in 2003 because 2002 is incomplete for Senegal. 2024 is the least complete BACI year (world exports 7% below WDI), so its shares can move when CEPII revises. Groups follow config/product_groups.csv: Agriculture and food (HS 01-24 except 03), Fish (03), Fuels and mining (25-27 and 71, gold counted as a primary commodity as in UNCTAD), Chemicals (28-38), Manufacturing (39-96 except 71), Other (97). Fuels (HS 27) are split from the rest of Fuels and mining so the oil effect is visible. Services are in a separate chart (s3-services-share) because they come from the balance of payments.
+- takeaway: Exports moved toward commodities: fuels plus other mining went from 13.0% of goods exports in 2003 to 53.6% in 2024, while Chemicals plus Manufacturing went from 41.1% to 22.3%. The import mix barely changed.
+- source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | 2026-11-07
+- source: WITS product metadata, HS sector groups (basis of config/product_groups.csv) | https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSector.xlsx | 2026-11-07
+- source: UNCTADstat product groups, SITC Rev. 3 (basis of the commodity vs manufacture split, HS2 approximation) | https://unctadstat.unctad.org/EN/Classifications/DimSitcRev3Products_DsibSpecialGroupings_Hierarchy.pdf | 2026-11-07
+- columns: ['Flow', 'Product group', '2003, %', '2013, %', '2024, %', 'Change 2003 to 2024, points']
+    - ['Exports', 'Agriculture and food', 20.1, 24.2, 17.9, -2.2]
+    - ['Exports', 'Fish', 25.8, 15.2, 6.2, -19.6]
+    - ['Exports', 'Fuels (HS 27)', 8.2, 6.7, 31.0, 22.9]
+    - ['Exports', 'Mining excluding fuels (gold, phosphates, cement, ores)', 4.8, 25.3, 22.6, 17.8]
+    - ['Exports', 'Chemicals', 21.4, 7.7, 9.4, -12.0]
+    - ['Exports', 'Manufacturing', 19.8, 20.8, 12.9, -6.9]
+    - ['Exports', 'Other', 0.0, 0.0, 0.0, -0.0]
+    - ['Imports', 'Agriculture and food', 26.8, 22.3, 19.1, -7.6]
+    - ['Imports', 'Fish', 0.2, 0.3, 0.7, 0.5]
+    - ['Imports', 'Fuels (HS 27)', 17.3, 25.9, 26.8, 9.5]
+    - ['Imports', 'Mining excluding fuels (gold, phosphates, cement, ores)', 2.6, 0.7, 0.9, -1.7]
+    - ['Imports', 'Chemicals', 8.9, 8.0, 6.3, -2.7]
+    - ['Imports', 'Manufacturing', 44.1, 42.9, 46.2, 2.0]
+    - ['Imports', 'Other', 0.0, 0.0, 0.0, -0.0]
+
+## s5-sources-disagree [table]
+- title: The sources disagree on Senegal's position: four readings in 2015 and the latest OECD-based readings
+- note: 2015 is the last year covered by all four readings (Eora's table estimates stop there). Backward/forward (TiVA, Eora) and pure backward/pure forward (World Bank) are different formulas, so compare rows within one method. The FVA/DVX family (TiVA, UNCTAD-Eora) and the World Bank's Borin-Mancini family (pure backward, pure forward, two-sided) use different formulas, so values are compared only within one family. World Bank forwardness = (pure forward minus pure backward) / GVC-related trade, from -1 to 1. Above 0 leans upstream (the country sells inputs that others process and re-export), below 0 leans downstream (the country assembles or processes imported inputs). The world value is 0 by construction. 'Source exports as % of WDI' = the source's gross exports over WDI exports of goods and services: a low value means the source misses much of the country's trade. The World Bank's OECD-table export total for Senegal is 94.6% of TiVA's own in 2022 (94.8% in 2015), a second small gap to keep in mind. The OECD-based readings are the main ones on this site, and Senegal is never called upstream from Eora alone.
+- takeaway: Total participation differs by 7.3 points across sources (36.5% in TiVA, 43.8% in Eora, 2015), but the split flips: the OECD-based readings put backward above forward (20.0% vs 16.5%, forwardness -0.12), so Senegal leans downstream, while the Eora-based readings put forward above backward (11.8% vs 32.0%, forwardness 0.46), which would say upstream. Eora covers only 50.4% of Senegal's WDI exports against 80.2% for TiVA, so we trust the OECD reading.
+- source: OECD TiVA 2025 edition, principal indicators (shares): EXGR_FVA backward and FEXGR_DVA forward shares, total economy | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/EXGR_DVA+EXGR_FVA+FEXGR_DVA.._T.W..A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | 2026-11-07
+- source: UNCTAD-Eora GVC database (2018 update): DVA, FVA, DVX and GVC participation by country, 1990-2018 | https://worldmrio.com/unctadgvc/Database_GVC_2018update_rev0323.csv | 2026-11-07
+- source: World Bank GVC database on WITS (Borin, Mancini and Taglioni, WDR 2020 method): GVC-related trade by exporter, sector, year and source table | https://wits.worldbank.org/data/public/gvc_trade.zip | 2026-11-07
+- source: World Bank WDI, NE.EXP.GNFS.CD (exports of goods and services, current US$), used to test each source's export totals | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;NGA;CMR;COD;AGO;STP;ZAF/indicator/NE.EXP.GNFS.CD?format=json&date=1990:2024&per_page=1000 | 2026-11-07
+- columns: ['Source (method)', 'Input-output table', 'Year', 'Backward or pure backward, % of exports', 'Forward or pure forward, % of exports', 'Total participation or GVC-related trade, % of exports', 'Forwardness (-1 to 1)', 'Verdict', 'Source exports as % of WDI exports']
+    - ['OECD TiVA 2025 (FVA and DVX shares)', 'OECD ICIO', 2015, 20.0, 16.5, 36.5, '-', 'backward above forward: leans downstream', 80.2]
+    - ['UNCTAD-Eora (FVA and DVX shares)', 'Eora26', 2015, 11.8, 32.0, 43.8, '-', 'forward above backward: leans upstream', 50.4]
+    - ['World Bank GVC (Borin-Mancini)', 'OECD ICIO', 2015, 15.4, 11.9, 29.8, -0.12, 'forwardness below 0: leans downstream', 76.0]
+    - ['World Bank GVC (Borin-Mancini)', 'Eora26', 2015, 7.6, 22.8, 32.8, 0.46, 'forwardness above 0: leans upstream', 65.1]
+    - ['OECD TiVA 2025 (FVA and DVX shares)', 'OECD ICIO', 2022, 27.0, 18.5, 45.5, '-', 'backward above forward: leans downstream', 88.9]
+    - ['World Bank GVC (Borin-Mancini)', 'OECD ICIO', 2022, 19.6, 13.9, 37.2, -0.15, 'forwardness below 0: leans downstream', 84.1]
+
+## s4-chapter-detail [table]
+- title: What is inside Senegal's main RCA chapters, 2023
+- note: For each chapter in Senegal's top five by RCA or by export weight, the four-digit HS 2002 heading with the largest export value and its weight inside the chapter, from the BACI HS4 file. Heading names are shortened from the HS wording. This is what the chapter-level RCA actually stands for: for example chapter 28 is almost entirely phosphoric acid, not a broad chemicals industry.
+- takeaway: Each chapter-level advantage is really one or two products: cement is 47% of chapter 25, frozen fish is 56% of chapter 03, prepared or preserved fish is 64% of chapter 16, phosphoric acid is 99% of chapter 28, refined petroleum products is 97% of chapter 27. The manufacturing entry, chapter 67, is 99% wigs and other articles of human hair, a niche at 1.2% of exports.
+- source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | 2026-11-07
+- source: CEPII BACI documentation page | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | 2026-11-07
+- columns: ['HS chapter', 'RCA 2023', "Chapter share of Senegal's exports (%)", 'Leading 4-digit heading', "Heading's share of the chapter (%)"]
+    - ['HS 67 Feathers, artificial flowers, hair articles', 31.53, 1.2, 'HS 6704 wigs and other articles of human hair', 99.2]
+    - ['HS 25 Salt, stone, cement, phosphates', 17.02, 6.0, 'HS 2523 cement', 46.6]
+    - ['HS 03 Fish and seafood', 14.92, 8.6, 'HS 0303 frozen fish', 55.9]
+    - ['HS 16 Prepared meat and fish', 9.88, 2.7, 'HS 1604 prepared or preserved fish', 63.6]
+    - ['HS 28 Inorganic chemicals (phosphoric acid)', 9.81, 8.4, 'HS 2809 phosphoric acid', 98.7]
+    - ['HS 27 Mineral fuels and oils', 1.3, 18.7, 'HS 2710 refined petroleum products', 96.9]
+    - ['HS 71 Gold, precious stones', 4.31, 17.9, 'HS 7108 gold, unwrought or semi-manufactured', 99.7]
+    - ['HS 12 Oil seeds (groundnuts)', 4.48, 3.0, 'HS 1202 groundnuts (peanuts)', 92.9]
+    - ['HS 26 Ores, slag and ash', 3.08, 4.8, 'HS 2614 titanium ores (ilmenite)', 60.8]
+
+## s4-top5-rca [table]
+- title: Senegal's top five industries by RCA, 2024 (Problem Set 1 method)
+- note: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. Ranked as in Problem Set 1, Q1: compute RCA for every HS2 chapter and keep the five highest. Ranks compare Senegal's RCA in that chapter with every World Bank economy that exported anything in 2024 (RCA counted as 0 if the economy does not export the chapter). Sub-Saharan Africa follows the World Bank region list. Together the five chapters are 25% of Senegal's 2024 exports. 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.
+- takeaway: Four of Senegal's five strongest RCAs in 2024 rest on natural resources or farmland (HS 25 Salt, stone, cement, phosphates, HS 03 Fish and seafood, HS 28 Inorganic chemicals (phosphoric acid), HS 12 Oil seeds (groundnuts)). The other one is a niche: HS 67 Feathers, artificial flowers, hair articles at 1.2% of exports. The largest of the five, HS 28 Inorganic chemicals (phosphoric acid), ranks 8 of 212 economies worldwide and 3 of 48 in Sub-Saharan Africa.
+- source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | 2026-11-07
+- source: CEPII BACI documentation page | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | 2026-11-07
+- source: World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+- columns: ['Rank', 'HS chapter', 'RCA 2024', 'RCA 2023', 'RCA 2014', 'Share of exports 2024 (%)', 'World rank 2024', 'Sub-Saharan Africa rank 2024']
+    - [1, 'HS 67 Feathers, artificial flowers, hair articles', 31.35, 31.53, 40.4, 1.2, '2 of 212', '1 of 48']
+    - [2, 'HS 25 Salt, stone, cement, phosphates', 21.53, 17.02, 29.29, 6.2, '9 of 212', '3 of 48']
+    - [3, 'HS 03 Fish and seafood', 10.98, 14.92, 24.37, 6.2, '26 of 212', '5 of 48']
+    - [4, 'HS 28 Inorganic chemicals (phosphoric acid)', 8.46, 9.81, 8.55, 6.7, '8 of 212', '3 of 48']
+    - [5, 'HS 12 Oil seeds (groundnuts)', 8.07, 4.48, 1.17, 4.8, '15 of 212', '9 of 48']
+
+## s4-rca-shift-table [table]
+- title: Where Senegal's comparative advantage moved, 2013 to 2023 (and 2024)
+- note: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. Lists every chapter with RCA above 1 in 2013, 2023 or 2024 that reached at least 0.5% of Senegal's exports in one of those years (7 niche chapters left out). Direction: Rising if RCA grew by a quarter or more, Falling if it lost a fifth or more, otherwise Stable. New advantage and Advantage lost mark crossings of the 1 line. 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.
+- takeaway: Senegal had 30 chapters above 1 in 2013 and 27 in 2023, covering 91% of its exports. New advantages: HS 26 Ores, slag and ash, HS 69 Ceramics, HS 27 Mineral fuels and oils. Lost: HS 15 Animal and vegetable oils, HS 41 Raw hides and leather, HS 10 Cereals, HS 89 Ships and boats.
+- source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | 2026-11-07
+- source: CEPII BACI documentation page | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | 2026-11-07
+- columns: ['HS chapter', 'RCA 2013', 'RCA 2023', 'RCA 2024', 'Export share 2023 (%)', 'Direction 2013 to 2023']
+    - ['HS 67 Feathers, artificial flowers, hair articles', 35.66, 31.53, 31.35, 1.2, 'Stable']
+    - ['HS 25 Salt, stone, cement, phosphates', 28.39, 17.02, 21.53, 6.0, 'Falling']
+    - ['HS 03 Fish and seafood', 26.65, 14.92, 10.98, 8.6, 'Falling']
+    - ['HS 16 Prepared meat and fish', 2.72, 9.88, 6.91, 2.7, 'Rising']
+    - ['HS 28 Inorganic chemicals (phosphoric acid)', 5.06, 9.81, 8.46, 8.4, 'Rising']
+    - ['HS 21 Misc. edible preparations', 11.92, 5.95, 5.33, 2.8, 'Falling']
+    - ['HS 08 Fruit and nuts', 4.18, 5.51, 3.34, 3.7, 'Rising']
+    - ['HS 12 Oil seeds (groundnuts)', 2.79, 4.48, 8.07, 3.0, 'Rising']
+    - ['HS 07 Vegetables', 6.86, 4.46, 3.72, 1.8, 'Falling']
+    - ['HS 71 Gold, precious stones', 3.75, 4.31, 3.08, 17.9, 'Stable']
+    - ['HS 55 Man-made staple fibres', 5.06, 4.26, 3.39, 0.7, 'Stable']
+    - ['HS 24 Tobacco', 18.61, 3.89, 3.6, 0.9, 'Falling']
+    - ['HS 26 Ores, slag and ash', 0.0528, 3.08, 2.63, 4.8, 'New advantage']
+    - ['HS 69 Ceramics', 0.0391, 2.34, 2.82, 0.6, 'New advantage']
+    - ['HS 31 Fertilisers', 1.05, 2.09, 2.1, 1.0, 'Rising']
+    - ['HS 19 Cereal and flour preparations', 4.69, 1.64, 1.37, 0.8, 'Falling']
+    - ['HS 72 Iron and steel', 2.21, 1.58, 1.22, 3.4, 'Falling']
+    - ['HS 33 Perfumery, cosmetics', 2.46, 1.33, 1.05, 1.0, 'Falling']
+    - ['HS 27 Mineral fuels and oils', 0.38, 1.3, 2.36, 18.7, 'New advantage']
+    - ['HS 23 Food residues, animal feed', 1.09, 1.19, 1.02, 0.6, 'Stable']
+    - ['HS 74 Copper', 1.28, 1.19, 0.87, 1.1, 'Stable']
+    - ['HS 52 Cotton', 2.78, 1.16, 0.7, 0.3, 'Falling']
+    - ['HS 04 Dairy, eggs, honey', 2.72, 1.03, 0.46, 0.5, 'Falling']
+    - ['HS 15 Animal and vegetable oils', 3.4, 0.88, 0.81, 0.6, 'Advantage lost']
+    - ['HS 41 Raw hides and leather', 6.65, 0.82, 0.22, 0.1, 'Advantage lost']
+    - ['HS 10 Cereals', 1.91, 0.64, 1.04, 0.5, 'Advantage lost']
+    - ['HS 89 Ships and boats', 2.12, 0.52, 0.13, 0.3, 'Advantage lost']
+
+## s5-wb-sectors-table [table]
+- title: Most GVC-integrated sectors of Senegal, 2022 (World Bank GVC database, OECD tables)
+- note: GVC-related trade = exports that cross at least two borders (Borin and Mancini method, WDR 2020). Pure backward = made with imported inputs and sold to the final buyer. Pure forward = purely domestic value added that the buyer processes and exports again. Two-sided = made with imported inputs and re-exported by the buyer. World Bank forwardness = (pure forward minus pure backward) / GVC-related trade, from -1 to 1. Above 0 leans upstream (the country sells inputs that others process and re-export), below 0 leans downstream (the country assembles or processes imported inputs). The world value is 0 by construction. 'Leans' reads the index at two decimals: above 0 upstream, below 0 downstream, and 0.00 in the middle. Sectors with at least 1.0% of Senegal's exports, ordered by GVC-related trade in USD. The World Bank's export total for Senegal on these tables runs below TiVA's own (see s5-sources-disagree). The FVA/DVX family (TiVA, UNCTAD-Eora) and the World Bank's Borin-Mancini family (pure backward, pure forward, two-sided) use different formulas, so values are compared only within one family.
+- takeaway: By value, Senegal's most GVC-integrated sectors in 2022 are manufacture of coke and refined petroleum products (USD 430 million of GVC-related trade, 62.7% of its exports), manufacture of chemicals and chemical products (USD 366 million, 39.4%) and manufacture of food products, beverages and tobacco products (USD 266 million, 24.9%), together 45.8% of Senegal's GVC-related trade. As a share of the sector's own exports the most integrated are mining of metal ores (68.4%) and manufacture of coke and refined petroleum products (62.7%). Economy-wide, 37.2% of exports are GVC-related.
+- source: World Bank GVC database on WITS (Borin, Mancini and Taglioni, WDR 2020 method): GVC-related trade by exporter, sector, year and source table | https://wits.worldbank.org/data/public/gvc_trade.zip | 2026-11-07
+- source: World Bank GVC database user guide (definitions of pure backward, pure forward, two-sided and forwardness) | https://wits.worldbank.org/docs/gvc-data-usage-guide.pdf | 2026-11-07
+- columns: ['Sector (World Bank, OECD tables, 2022)', "Share of Senegal's exports, %", 'GVC-related trade, USD million', 'GVC-related trade, % of sector exports', 'Pure backward, %', 'Pure forward, %', 'Two-sided, %', 'Forwardness (-1 to 1)', 'Leans']
+    - ['Manufacture of coke and refined petroleum products', 11.0, 430.0, 62.7, 50.8, 5.0, 6.8, -0.73, 'downstream']
+    - ['Manufacture of chemicals and chemical products', 14.9, 366.0, 39.4, 17.3, 17.1, 4.9, 0.0, 'in the middle']
+    - ['Manufacture of food products, beverages and tobacco products', 17.1, 266.0, 24.9, 18.8, 4.9, 1.2, -0.56, 'downstream']
+    - ['Mining of metal ores', 5.9, 253.0, 68.4, 4.3, 56.4, 7.6, 0.76, 'upstream']
+    - ['Professional, scientific and technical activities', 8.4, 203.0, 38.6, 16.6, 17.3, 4.7, 0.02, 'upstream']
+    - ['Wholesale and retail trade', 9.8, 140.0, 22.8, 10.4, 11.0, 1.5, 0.03, 'upstream']
+    - ['Agriculture and hunting', 4.1, 62.0, 24.3, 5.5, 17.5, 1.3, 0.5, 'upstream']
+    - ['Land transport and transport via pipelines', 2.1, 58.0, 43.9, 22.6, 15.2, 6.1, -0.17, 'downstream']
+    - ['Manufacture of other non-metallic mineral products', 2.2, 55.0, 40.7, 36.7, 2.5, 1.5, -0.84, 'downstream']
+    - ['Telecommunications', 1.8, 54.0, 47.0, 32.0, 9.3, 5.6, -0.48, 'downstream']
+    - ['Manufacture of basic iron and steel', 2.8, 52.0, 29.9, 10.9, 16.5, 2.6, 0.19, 'upstream']
+    - ['Warehousing and support activities for transportation', 1.6, 48.0, 48.4, 18.3, 22.3, 7.9, 0.08, 'upstream']
+    - ['Manufacture of basic precious and other non-ferrous metals', 1.3, 46.0, 54.3, 11.3, 34.5, 8.5, 0.43, 'upstream']
+    - ['Other mining and quarrying', 1.8, 36.0, 31.8, 7.6, 21.8, 2.4, 0.45, 'upstream']
+    - ['Manufacture of textiles, wearing apparel, leather and related products', 2.8, 31.0, 17.9, 13.3, 3.9, 0.6, -0.52, 'downstream']
+    - ['Accommodation and food service activities', 2.1, 25.0, 19.0, 18.8, 0.2, 0.1, -0.97, 'downstream']
+    - ['Manufacture of furniture', 1.3, 24.0, 29.7, 12.8, 14.3, 2.6, 0.05, 'upstream']
+    - ['Administrative and support service activities', 1.2, 21.0, 27.7, 11.1, 14.4, 2.2, 0.12, 'upstream']
+    - ['Financial and insurance activities', 1.1, 21.0, 30.0, 14.1, 13.2, 2.7, -0.03, 'downstream']
+    - ['Whole economy', 100.0, 2321.0, 37.2, 19.6, 13.9, 3.6, -0.15, 'downstream']
+
+## s5-sectors-table [table]
+- title: Senegal's top 10 export industries and their foreign content, 2022 (OECD TiVA)
+- note: TiVA's 50 base industries, exporting industry of Senegal, partner World. Share of exports = the industry's gross exports over Senegal's total gross exports. Foreign content = the industry's foreign value added over its own gross exports (EXGR_FVA share). The top 10 industries cover 78.2% of exports. Cross-check of one surprise we found when reviewing the TiVA data: TiVA puts basic iron and steel at 2.8% of Senegal's exports, while CEPII BACI shows HS 72-73 iron and steel at 2.9% of goods exports in 2022, so the industry is real and the two sources agree in size (TiVA USD 184 million vs BACI USD 204 million). The FVA/DVX family (TiVA, UNCTAD-Eora) and the World Bank's Borin-Mancini family (pure backward, pure forward, two-sided) use different formulas, so values are compared only within one family.
+- takeaway: Senegal's three largest export industries in 2022 are food, beverages and tobacco (19.1% of exports, 25.3% foreign content), chemicals (13.6%, 25.9% foreign) and wholesale and retail trade (9.4%, 16.6% foreign). Among industries with at least 1.0% of exports, foreign content is highest in coke and refined petroleum (68.2%) and lowest in crop and animal production (8.2%), against 27.0% for the whole economy.
+- source: OECD TiVA 2025 edition, principal indicators (levels) by industry, Sub-Saharan economies | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/EXGR+EXGR_DVA+EXGR_FVA.SEN+CIV+NGA+CMR+COD+AGO+STP+ZAF+F..W.USD.A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | 2026-11-07
+- source: OECD TiVA 2025 edition, principal indicators (shares) by industry, Sub-Saharan economies | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/EXGR_DVA+EXGR_FVA+FEXGR_DVA.SEN+CIV+NGA+CMR+COD+AGO+STP+ZAF+F..W..A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | 2026-11-07
+- source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), goods exports by exporter, HS chapter and year | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | 2026-11-07
+- columns: ['Industry (TiVA code)', "Share of Senegal's exports 2022, %", 'Share in 1995, %', "Foreign content of the industry's exports 2022, %", 'Exports 2022, USD million', 'Domestic value added 2022, USD million']
+    - ['Food, beverages and tobacco (C10T12)', 19.1, 12.8, 25.3, 1260.0, 941.0]
+    - ['Chemicals (C20)', 13.6, 8.2, 25.9, 895.0, 663.0]
+    - ['Wholesale and retail trade (G)', 9.4, 10.2, 16.6, 617.0, 514.0]
+    - ['Coke and refined petroleum (C19)', 9.3, 9.2, 68.2, 616.0, 196.0]
+    - ['Professional, scientific and technical services (M)', 7.6, 7.9, 23.7, 499.0, 381.0]
+    - ['Mining of metal ores (B07)', 6.0, 3.8, 14.2, 393.0, 337.0]
+    - ['Crop and animal production (A01)', 4.9, 5.1, 8.2, 322.0, 296.0]
+    - ['Textiles, apparel and leather (C13T15)', 2.9, 3.2, 16.1, 192.0, 161.0]
+    - ['Basic iron and steel (C241_2431)', 2.8, 1.0, 17.3, 184.0, 153.0]
+    - ['Telecommunications (J61)', 2.8, 8.8, 25.6, 181.0, 135.0]
+    - ['All industries (_T)', 100.0, 100.0, 27.0, 6593.0, 4813.0]

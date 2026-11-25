@@ -1,0 +1,6 @@
+COLS: ["Economy", "Greenfield projects (number)", "Greenfield value, million US$", "Greenfield value, % of GDP", "Net M&A deals (number)", "Net M&A value, million US$", "Greenfield projects per net M&A deal"]
+["Senegal", "134", "9,519", "3.6", "17", "596", "7.9"]
+["Côte d'Ivoire", "270", "11,640", "1.7", "24", "-44", "11.2"]
+["Ghana", "333", "30,719", "4.1", "13", "-95", "25.6"]
+["Mali", "21", "2,199", "1.0", "9", "-12", "2.3"]
+["Sub-Saharan Africa (48 economies)", "5,328", "537,328", "", "806", "27,466", "6.6"]

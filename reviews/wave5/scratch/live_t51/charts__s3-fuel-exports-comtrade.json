@@ -1,0 +1,78 @@
+{
+ "id": "s3-fuel-exports-comtrade",
+ "title": "Senegal's reported fuel exports by product, 2023 to 2025 (Senegal's own Comtrade report)",
+ "type": "stacked_bar",
+ "x_label": "Year",
+ "y_label": "Billion current US dollars, FOB",
+ "units": "billion current USD",
+ "data": {
+  "series": [
+   {
+    "name": "Crude oil (HS 2709)",
+    "iso3": "SEN",
+    "x": [
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     0.0263,
+     0.7639,
+     2.6306
+    ]
+   },
+   {
+    "name": "Refined petroleum products (HS 2710)",
+    "iso3": "SEN",
+    "x": [
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     1.1019,
+     1.2788,
+     1.4604
+    ]
+   },
+   {
+    "name": "Petroleum gas (HS 2711)",
+    "iso3": "SEN",
+    "x": [
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     0.0069,
+     0.011,
+     0.2086
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "UN Comtrade public preview, Senegal as reporter (HS 2709, 2710, 2711 exports 2025)",
+   "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UN Comtrade public preview, Senegal as reporter (HS 2709, 2710, 2711 exports 2024)",
+   "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UN Comtrade public preview, Senegal as reporter (HS 2709, 2710, 2711 exports 2023)",
+   "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2023&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Senegal as reporter, UN Comtrade keyless public preview, HS 2022, exports FOB. This is the only source with 2025 so far and it is Senegal's own customs report, not the partner-reconciled BACI figure. 2025 crude shipments: 5.12 million tonnes.",
+ "takeaway": "Crude oil exports went from 0.76 billion USD in 2024 to 2.63 billion in 2025, and gas exports appeared at 0.21 billion. Refined products stayed near 1.46 billion.",
+ "rubric_rows": [
+  "3.6"
+ ],
+ "script": "analysis/s3/structure.py",
+ "section": "3"
+}

@@ -1,0 +1,55 @@
+{
+ "id": "s6-flows-by-sector",
+ "title": "Where FDI went in 2024: net FDI flows by sector",
+ "subtitle": "Share of BCEAO's 2024 net FDI total, the only sector data for Senegal",
+ "type": "bar",
+ "x_label": "Sector (BCEAO's names)",
+ "y_label": "Share of 2024 net FDI, %",
+ "units": "percent of net FDI in 2024",
+ "data": {
+  "series": [
+   {
+    "name": "Senegal, 2024",
+    "iso3": "SEN",
+    "x": [
+     "Hydrocarbons",
+     "Telecommunications services",
+     "Mining",
+     "Industry",
+     "Construction",
+     "Energy",
+     "Other sectors, not broken down by BCEAO"
+    ],
+    "y": [
+     20.6969,
+     18.0735,
+     15.1852,
+     11.3137,
+     8.1249,
+     6.4031,
+     20.2027
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: financial account text, net FDI flows by sector (PDF p.44)",
+   "url": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, PA.NUS.FCRF (official exchange rate, CFA francs per US dollar, period average)",
+   "url": "https://api.worldbank.org/v2/en/indicator/PA.NUS.FCRF?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "BCEAO names six sectors and their net FDI flows in 2024, in billions of CFA francs: hydrocarbons 406.3, telecommunications services 354.8, mining 298.1, industry 222.1, construction 159.5, energy 125.7. They are shares of BCEAO's total net direct investment of 1,963.1 billion (3,237.6 million US dollars at WDI's 2024 rate), which is inflows minus Senegal's small outward investment. Against gross inflows (2,012.3 billion) the six sectors are 77.8%. The rest is not broken down. This is one year of flows, not the stock: no approved source gives Senegal's FDI stock by sector, so the sector picture is partial. BCEAO links the extractive flows to the Boto mine and the Grand Tortue Ahmeyim field and the telecoms flows to the national digital strategy (BCEAO 2024 report, PDF p.44).",
+ "takeaway": "In 2024, hydrocarbons (20.7%) and telecommunications services (18.1%) took the largest shares of net FDI. Extractives (hydrocarbons and mining) took 35.9% and sectors that sell to Senegal's own market (telecoms, construction and energy) 32.6%.",
+ "rubric_rows": [
+  "6.3",
+  "6.5"
+ ],
+ "script": "analysis/s6/sectors.py",
+ "section": "6"
+}

@@ -4114,3 +4114,192 @@ analysis/s7/ (scripts and takeaways.md, via scripts), charts/s7-* (through scrip
 ## Final report
 End with: what changed (before and after hashes of the s7 charts and takeaways), check results with counts, anything left over, and AI-CHECK candidates. Set Status: done in the progress file only if every done_when item is met.
 ```
+
+### 2026-11-24 22:59 | Cayden Khullar | human prompt | session 7c4526e2-cf8e-4eec-98e1-eeaaa570926f
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-24 23:01 | Claude (directed by Cayden Khullar) -> subagent `number-verifier` (opus) | T5.1 number verifier | session 7c4526e2-cf8e-4eec-98e1-eeaaa570926f
+
+```text
+Task T5.1 (Number verifier), EC391 Senegal Country App.
+
+Task: Re-derive every number and check headline numbers against the original sites. Write `reviews/verify-report.md`.
+
+Done when: `reviews/verify-report.md` is written. The report must clearly state the count of number mismatches (zero or a list), with each mismatch giving the page, the number shown, the number you re-derived, and the file or source you used.
+
+Where the site is:
+- Live: https://ec391-senegal-app.vercel.app
+- Repo (source of truth): /Users/caydenkhullar/Projects/ec391-senegal-app. The site is built from `app/`, with charts in `charts/`, page text in `content/`, analysis code in `analysis/`, clean data in `data/clean/`, raw data in `data/raw/`, and the file list with source URLs in `data/MANIFEST.csv`. Rules are in `CLAUDE.md`. Allowed sources are in `SOURCES.md`.
+- Deploys are manual, so the live site can lag the repo. Check numbers against the repo's current content. If you see a live page that differs from the repo, list each difference in a separate section of the report rather than counting it as a mismatch.
+
+You may write only under `reviews/`. Do not change any other file, including by running scripts that write outputs elsewhere. Run Python with `.venv/bin/python`.
+
+Keep a progress file at `reviews/wave5/T5.1.md`. If it already exists, resume from it.
+```
+
+### 2026-11-24 23:01 | Claude (directed by Cayden Khullar) -> subagent `claim-checker` (fable) | T5.2 claim checker | session 7c4526e2-cf8e-4eec-98e1-eeaaa570926f
+
+```text
+Task T5.2 (Claim checker), EC391 Senegal Country App.
+
+Task: Check every claim, date and ranking on the site. Write `reviews/claims-report.md`.
+
+Done when: `reviews/claims-report.md` is written. The report must clearly state the count of failed claims (zero or a list), with each failure giving the page, the claim as written, why it fails, and the approved source that shows it.
+
+Where the site is:
+- Live: https://ec391-senegal-app.vercel.app
+- Repo (source of truth): /Users/caydenkhullar/Projects/ec391-senegal-app. The site is built from `app/`, with charts in `charts/`, page text in `content/`, analysis code in `analysis/`, clean data in `data/clean/`, raw data in `data/raw/`, and the file list with source URLs in `data/MANIFEST.csv`. Rules are in `CLAUDE.md`. Allowed sources are in `SOURCES.md`. Approved decisions are in `DECISIONS.md`.
+- Deploys are manual, so the live site can lag the repo. Check claims against the repo's current content. If you see a live page that differs from the repo, list each difference in a separate section of the report rather than counting it as a failed claim.
+
+You may write only under `reviews/`. Do not change any other file, including by running scripts that write outputs elsewhere. Run Python with `.venv/bin/python`.
+
+Keep a progress file at `reviews/wave5/T5.2.md`. If it already exists, resume from it.
+```
+
+### 2026-11-24 23:01 | Claude (directed by Cayden Khullar) -> subagent `ramondo-grader` (fable) | T5.3 Ramondo grader | session 7c4526e2-cf8e-4eec-98e1-eeaaa570926f
+
+```text
+Task T5.3 (Ramondo grader), EC391 Senegal Country App.
+
+Task: Grade the site as Professor Ramondo would. Write `reviews/grade-report.md`.
+
+Done when: `reviews/grade-report.md` is written. The report must give a clear score on the 80% of the grade you can see (out of 100 on that part), the score per rubric area, and the highest-value fixes ranked, each naming the page and exactly what to change.
+
+Where the site is:
+- Live: https://ec391-senegal-app.vercel.app
+- Repo (source of truth): /Users/caydenkhullar/Projects/ec391-senegal-app. The site is built from `app/`, with charts in `charts/`, page text in `content/`, and analysis code in `analysis/`. The requirements are in `RUBRIC-CHECKLIST.md`.
+- Deploys are manual, so the live site can lag the repo. Grade the repo's current content. If you see a live page that differs from the repo, list each difference in a separate section of the report.
+
+You may write only under `reviews/`. Do not change any other file, including by running scripts that write outputs elsewhere. Run Python with `.venv/bin/python`.
+
+Keep a progress file at `reviews/wave5/T5.3.md`. If it already exists, resume from it.
+```
+
+### 2026-11-25 02:03 | Cayden Khullar | human prompt | session e042148f-ee77-4679-aeea-9bd7d19c87cc
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-25 02:03 | Claude (directed by Cayden Khullar) -> subagent `number-verifier` (opus) | T5.1 number verifier | session e042148f-ee77-4679-aeea-9bd7d19c87cc
+
+```text
+Task T5.1 (Number verifier), EC391 Senegal Country App.
+
+Task: Re-derive every number and check headline numbers against the original sites. Write `reviews/verify-report.md`.
+
+Done when: `reviews/verify-report.md` is written. The report must clearly state the count of number mismatches (zero or a list), with each mismatch giving the page, the number shown, the number you re-derived, and the file or source you used.
+
+Where the site is:
+- Live: https://ec391-senegal-app.vercel.app
+- Repo (source of truth): /Users/caydenkhullar/Projects/ec391-senegal-app. The site is built from `app/`, with charts in `charts/`, page text in `content/`, analysis code in `analysis/`, clean data in `data/clean/`, raw data in `data/raw/`, and the file list with source URLs in `data/MANIFEST.csv`. Rules are in `CLAUDE.md`. Allowed sources are in `SOURCES.md`.
+- Deploys are manual, so the live site can lag the repo. Check numbers against the repo's current content. If you see a live page that differs from the repo, list each difference in a separate section of the report rather than counting it as a mismatch.
+
+You may write only under `reviews/`. Do not change any other file, including by running scripts that write outputs elsewhere. Run Python with `.venv/bin/python`.
+
+Keep a progress file at `reviews/wave5/T5.1.md`. If it already exists, resume from it. It does exist: your previous attempt was cut off by a usage limit after step 2. Continue from the first unticked step, reuse your scratch files in `reviews/wave5/scratch/`, and do not start over. Tick steps and items in the progress file as you finish them, so a later cut-off loses little.
+
+This session runs unattended. Any command that needs a permission prompt is denied automatically, so prefer simple single commands and scripts saved under `reviews/wave5/scratch/` run with `.venv/bin/python <script>`. If a check is blocked, note it in the report and move on.
+```
+
+### 2026-11-25 02:04 | Claude (directed by Cayden Khullar) -> subagent `claim-checker` (fable) | T5.2 claim checker | session e042148f-ee77-4679-aeea-9bd7d19c87cc
+
+```text
+Task T5.2 (Claim checker), EC391 Senegal Country App.
+
+Task: Check every claim, date and ranking on the site. Write `reviews/claims-report.md`.
+
+Done when: `reviews/claims-report.md` is written. The report must clearly state the count of failed claims (zero or a list), with each failure giving the page, the claim as written, why it fails, and the approved source that shows it.
+
+Where the site is:
+- Live: https://ec391-senegal-app.vercel.app
+- Repo (source of truth): /Users/caydenkhullar/Projects/ec391-senegal-app. The site is built from `app/`, with charts in `charts/`, page text in `content/`, analysis code in `analysis/`, clean data in `data/clean/`, raw data in `data/raw/`, and the file list with source URLs in `data/MANIFEST.csv`. Rules are in `CLAUDE.md`. Allowed sources are in `SOURCES.md`. Approved decisions are in `DECISIONS.md`.
+- Deploys are manual, so the live site can lag the repo. Check claims against the repo's current content. If you see a live page that differs from the repo, list each difference in a separate section of the report rather than counting it as a failed claim.
+
+You may write only under `reviews/`. Do not change any other file, including by running scripts that write outputs elsewhere. Run Python with `.venv/bin/python`.
+
+Keep a progress file at `reviews/wave5/T5.2.md`. If it already exists, resume from it. It does exist: your previous attempt was cut off by a usage limit right after you set up the checklist. Continue from the first unticked item and do not start over. Tick items and fill the results log in the progress file as you finish each file, so a later cut-off loses little.
+
+This session runs unattended. Any command that needs a permission prompt is denied automatically, so prefer simple single commands and scripts saved under `reviews/wave5/` run with `.venv/bin/python <script>`. If a check is blocked, note it in the report and move on.
+```
+
+### 2026-11-25 02:04 | Claude (directed by Cayden Khullar) -> subagent `ramondo-grader` (fable) | T5.3 Ramondo grader | session e042148f-ee77-4679-aeea-9bd7d19c87cc
+
+```text
+Task T5.3 (Ramondo grader), EC391 Senegal Country App.
+
+Task: Grade the site as Professor Ramondo would. Write `reviews/grade-report.md`.
+
+Done when: `reviews/grade-report.md` is written. The report must give a clear score on the 80% of the grade you can see (out of 100 on that part), the score per rubric area, and the highest-value fixes ranked, each naming the page and exactly what to change.
+
+Where the site is:
+- Live: https://ec391-senegal-app.vercel.app
+- Repo (source of truth): /Users/caydenkhullar/Projects/ec391-senegal-app. The site is built from `app/`, with charts in `charts/`, page text in `content/`, and analysis code in `analysis/`. The requirements are in `RUBRIC-CHECKLIST.md`.
+- Deploys are manual, so the live site can lag the repo. Grade the repo's current content. If you see a live page that differs from the repo, list each difference in a separate section of the report.
+
+You may write only under `reviews/`. Do not change any other file, including by running scripts that write outputs elsewhere. Run Python with `.venv/bin/python`.
+
+Keep a progress file at `reviews/wave5/T5.3.md`. If it already exists, resume from it. It does exist: your previous attempt was cut off by a usage limit during step 3 (screenshots). Many screenshots are already in `reviews/wave5/screens/` (live laptop and phone, plus local laptop for home and s1 to s5). Reuse them and take only the missing ones. Any local preview server from last time is gone, so start a new one if you need it and stop it when you finish. Continue from the first unticked step and do not start over. Tick steps and pages in the progress file as you finish them, so a later cut-off loses little.
+
+This session runs unattended. Any command that needs a permission prompt is denied automatically, so prefer simple single commands. If a check is blocked, note it in the report and move on.
+```
+
+### 2026-11-25 07:03 | Cayden Khullar | human prompt | session c1024bac-3074-4a4e-8e05-3909a3179fca
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-25 07:03 | Claude (directed by Cayden Khullar) -> subagent `number-verifier` (opus) | T5.1 number verifier | session c1024bac-3074-4a4e-8e05-3909a3179fca
+
+```text
+Task T5.1: Number verifier for the EC391 Senegal Country App.
+
+Task text (WORKFLOW.md section 3, Wave 5): Re-derive every number and check headline numbers against the original sites. Writes `reviews/verify-report.md`.
+Done when: `reviews/verify-report.md` is written, with counts of match, mismatch and untraceable.
+
+Where the site is:
+- Repo: /Users/caydenkhullar/Projects/ec391-senegal-app (page text in content/*.md, takeaways in analysis/*/takeaways.md, charts in charts/*.json, raw data in data/raw with data/MANIFEST.csv, clean data in data/clean).
+- Live site: https://ec391-senegal-app.vercel.app (it may lag the repo. Check the repo, and list live-vs-repo differences in their own section rather than as mismatches).
+
+Notes: Start in a fresh context. You were cut off twice by the usage limit. Keep a progress file at `reviews/wave5/T5.1.md`. It already exists, so resume from it: steps 0 to 2 and the s1 to s5 charts are done, with mismatches M1 and M2 logged. Continue with s6, s7, s9 charts, then pages, takeaways, headline checks against original sites, ranks, G1.3/G1.4 checks, live vs repo, and the report. Update the progress file after each chart group so another cutoff loses little.
+
+Rules: write only under `reviews/` (scratch in reviews/wave5/scratch/). Put candidate AI-check entries in `reviews/ai-checks/T5.1.md`. Run Python as `.venv/bin/python reviews/wave5/scratch/<x>.py` from the repo root with relative paths. Compound shell commands (&&, ;, pipes, loops with variables) and absolute-path Python are denied in this environment, so use one simple command per call. Never sign in anywhere.
+```
+
+### 2026-11-25 07:04 | Claude (directed by Cayden Khullar) -> subagent `claim-checker` (fable) | T5.2 claim checker | session c1024bac-3074-4a4e-8e05-3909a3179fca
+
+```text
+Task T5.2: Claim checker for the EC391 Senegal Country App.
+
+Task text (WORKFLOW.md section 3, Wave 5): Check every claim, date and ranking. Writes `reviews/claims-report.md`.
+Done when: `reviews/claims-report.md` is written.
+
+Where the site is:
+- Repo: /Users/caydenkhullar/Projects/ec391-senegal-app (page text in content/*.md, takeaways in analysis/*/takeaways.md, charts in charts/*.json, app page text in app/src).
+- Live site: https://ec391-senegal-app.vercel.app (may lag the repo).
+
+Notes: Fresh context. You were cut off by the usage limit. Keep a progress file at `reviews/wave5/T5.2.md`. It already exists, so resume from it. If it says Status: done and `reviews/claims-report.md` and `reviews/ai-checks/T5.2.md` are complete and match it, confirm that and stop without redoing work. If anything is missing, finish only that.
+
+Rules: write only under `reviews/`. Compound shell commands are denied in this environment, so use one simple command per call. Never sign in anywhere.
+```
+
+### 2026-11-25 07:04 | Claude (directed by Cayden Khullar) -> subagent `ramondo-grader` (fable) | T5.3 Ramondo grader | session c1024bac-3074-4a4e-8e05-3909a3179fca
+
+```text
+Task T5.3: Ramondo grader for the EC391 Senegal Country App.
+
+Task text (WORKFLOW.md section 3, Wave 5): Grade as Ramondo. Writes `reviews/grade-report.md`.
+Done when: `reviews/grade-report.md` is written, with a score on the 80% of the rubric you can see and the highest-value fixes.
+
+Where the site is:
+- Repo: /Users/caydenkhullar/Projects/ec391-senegal-app (built site in app/dist, preview with `npm run preview` inside app/).
+- Live site: https://ec391-senegal-app.vercel.app (may lag the repo).
+
+Notes: Fresh context. You were cut off by the usage limit. Keep a progress file at `reviews/wave5/T5.3.md`. It already exists, so resume from it. If it says Status: done and `reviews/grade-report.md` and `reviews/ai-checks/T5.3.md` are complete and match it, confirm that and stop without redoing work. If anything is missing, finish only that. Do not leave a preview server running when you finish.
+
+Rules: write only under `reviews/`. Compound shell commands are denied in this environment, so use one simple command per call. Never sign in anywhere.
+```

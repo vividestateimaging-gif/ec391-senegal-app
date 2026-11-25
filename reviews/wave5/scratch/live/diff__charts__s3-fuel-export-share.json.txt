@@ -1,0 +1,8 @@
+--- repo/charts/s3-fuel-export-share.json
++++ live/charts/s3-fuel-export-share.json
+@@ -125 +125 @@
+-    "dash": "dash"
++    "style": "dashed"
+@@ -140 +140 @@
+-    "dash": "dash"
++    "style": "dashed"
