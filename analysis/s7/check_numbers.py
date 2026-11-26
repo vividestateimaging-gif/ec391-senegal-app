@@ -3,6 +3,8 @@
 Part A re-derives the headline numbers straight from data/clean/ in a second way and compares them with the
 chart files. Part B checks the numbers that research/policy-brief.md (an AI-written Wave 1 brief) took from the
 2017 WTO Trade Policy Review against the text of the saved PDFs in data/raw/wto/ (read only, nothing is written).
+Part C re-reads the two 2017 zone laws in data/raw/sez_official/ (official texts, pending clearance) to confirm where
+BCEAO's fishing and services sectors fall against the zones' target list, as the s7-sez-regime note says.
 Prints PASS/FAIL per check. Exit code 1 if any check fails.
 
 Run: .venv/bin/python -I analysis/s7/check_numbers.py   (-I because it reads downloaded PDFs)
@@ -149,13 +151,32 @@ def part_a() -> None:
     tk = chart("s7-bits-fdi-sources")["takeaway"]
     check("top-10 FDI sources with a BIT in force", f"Only {cov_n} of" in tk and f"{cov_s:.0f}%" in tk, f"{cov_n}, {cov_s:.2f}")
 
-    # --- 7.6 FDI by sector shares (BCEAO)
-    sc = read("fdi_by_sector.csv")
-    yr = sc["year"].max()
-    s2 = sc[(sc["year"] == yr) & (sc["measure"] == "net_fdi_inflow_by_sector")].set_index("sector")["value"]
-    tot = float(sc[(sc["year"] == yr) & (sc["measure"] == "net_fdi_inflow_total_all_sectors")]["value"].iloc[0])
-    nt_share = 100 * float(s2[["Hydrocarbons", "Mining", "Construction", "Energy"]].sum()) / tot
-    check("non-target sectors share of net FDI inflows", f"{nt_share:.0f}% of net FDI" in chart("s7-sez-regime")["takeaway"], f"{nt_share:.2f}")
+    # --- 7.6 FDI debt inflows (intercompany loans) by sector (BCEAO), a second way: plain sums over the published total
+    sf = read("fdi_sector_flows.csv")
+    sf = sf[sf["iso3"] == "SEN"]
+    by = sf[sf["indicator"] == "fdi_inflow_debt_instruments_by_sector"]
+    yr = by["year"].max()
+    s2 = by[by["year"] == yr].set_index("sector_en")["value"]
+    tot = float(sf[(sf["indicator"] == "fdi_inflow_debt_instruments_total") & (sf["year"] == yr)]["value"].iloc[0])
+    check("eight sectors add up to the debt total", len(s2) == 8 and abs(float(s2.sum()) - tot) < 0.05,
+          f"{len(s2)} sectors, {float(s2.sum()):.1f} vs {tot}")
+    off = 100 * float(s2[["Hydrocarbons", "Mining", "Construction", "Energy"]].sum()) / tot
+    ind = 100 * float(s2["Industry"]) / tot
+    sz = chart("s7-sez-regime")
+    check("off-list sectors' share of FDI debt inflows and industry's in the takeaway",
+          f"took {off:.1f}% of FDI debt inflows (intercompany loans) and industry {ind:.1f}%" in sz["takeaway"]
+          and off > 50 and "cannot have taken most of these loans" in sz["takeaway"], f"{off:.2f}, {ind:.2f}")
+    check("note names the debt total and every sector's share", f"{tot:,.1f} billion CFA francs" in sz["note"]
+          and all(f"({100 * float(s2[k]) / tot:.1f}%)" in sz["note"]
+                  for k in ("Telecommunications services", "Industry", "Fishing", "Services")),
+          f"total {tot:,.1f}")
+    check("fishing and services are not in the off-list group", "We count hydrocarbons, mining, construction and "
+          "energy (" in sz["note"] and not re.search(r"(fishing|services)[^.]*none of them on the zone", sz["takeaway"]))
+    check("no net FDI wording left in the zone chart", "net FDI" not in json.dumps(sz), "")
+    bop = [s for s in sz["sources"] if s["name"].startswith("BCEAO")]
+    check("zone chart cites the sector file's own source", len(bop) == 1
+          and (bop[0]["url"], bop[0]["retrieved"]) == tuple(by[["source_url", "retrieved"]].drop_duplicates().iloc[0]),
+          str(bop))
 
     # --- every s7 chart: pending flag present exactly when a cell or text says pending
     for p in sorted(CHARTS.glob("s7-*.json")):
@@ -220,9 +241,38 @@ def part_b() -> None:
         check("W2 Table 3.3 exemptions in the zone table", False, f"table {bool(t33)}, row {bool(row)}")
 
 
+def part_c() -> None:
+    """The zone law's own target list, read from the two 2017 laws (official texts, pending clearance): where BCEAO's
+    fishing and services sectors fall, as zones_restrictions.py places them and the s7-sez-regime note says."""
+    l6 = ROOT / "data/raw/sez_official/faolex_sen165640.pdf"   # Law 2017-06, the zones
+    l7 = ROOT / "data/raw/sez_official/faolex_sen165641.pdf"   # Law 2017-07, the incentives
+    if not (l6.exists() and l7.exists()):
+        print("info zone law PDFs not on this machine, part C skipped")
+        return
+    t6, t7 = pdf_text(l6), pdf_text(l7)
+    semi = "[;;]"   # the Journal officiel text uses U+037E (Greek question mark), which looks like a semicolon
+    aim = re.search(r"orientées vers le développement (.{0,400}?)" + semi, t6)
+    targets = aim.group(1) if aim else ""
+    check("Law 2017-06 statement of reasons lists services in general among the zones' targets",
+          bool(re.search(r"manufacturières et de services\s*$", targets)) and "services médicaux" in targets,
+          targets[:200] or "not found")
+    a12 = re.search(r"Article 12\..{0,600}?(notamment dans les secteurs [^;;]+)" + semi, t6)
+    check("Law 2017-06 Article 12 names services among the sectors the zones should attract",
+          bool(a12) and "des services" in a12.group(1), a12.group(1) if a12 else "not found")
+    defs = re.search(r"Article 2\..*?Chapitre II", t6)
+    check("neither zone law mentions fishing, and agribusiness is named but never defined",
+          not re.search(r"p[êe]che|halieuti|poisson", f"{t6} {t7}", flags=re.I) and "agrobusiness" in t6
+          and bool(defs) and "agro" not in defs.group(0).lower() and "agro" not in t7.lower(),
+          f"definitions found {bool(defs)}")
+    note = chart("s7-sez-regime")["note"]
+    check("zone chart note says what the law says on fishing and services",
+          "services in general are a target as well" in note and "does not settle whether fishing counts" in note)
+
+
 def main() -> int:
     part_a()
     part_b()
+    part_c()
     print(f"\n{fails} check(s) failed")
     return 1 if fails else 0
 

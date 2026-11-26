@@ -1,6 +1,6 @@
-# Needs you (updated Wed Nov 25, 18:55)
+# Needs you (updated Wed Nov 25, 19:00)
 
-**Live site: https://ec391-senegal-app.vercel.app** Fix round 1 of 3 is nearly done. The section 6 sector fix and the Methods punctuation fix are done. Three small follow-ups are queued (IMF zeros, and old FDI shares on the home and section 7 pages). Then the three checkers run again.
+**Live site: https://ec391-senegal-app.vercel.app** Fix round 1 of 3 is nearly done. This round kept the IMF zeros in the data and put the new FDI shares on the home and section 7 pages. Two small tasks are left (the section 6 rebuild that shows the zeros, and a section 7 test fix). Then the three checkers run again.
 
 ## Do this first
 - **Redeploy the site.** The live site is still the Nov 21 build. Since then sections 2, 3, 4, 6, 7, 9, gravity, the home page and the Methods page changed, and tables no longer get cut off. In Terminal, from the repo folder, run `vercel deploy --prod --yes`. If it prints an error, paste it into an inbox note.
@@ -13,17 +13,17 @@
   This also lets agents read Ramondo's PDF decks for the next class links refresh.
 
 ## Decisions for you (reply in `inbox/`)
+- **Internal ids on the Methods page.** Its data dictionary shows the notes column of `data/MANIFEST.csv`, and 598 of 660 lines mention task ids such as "F-20261125-7 (rubric 6.3, 6.5)". D11 bans ids in chart text. Say "clean the manifest too" to queue a rewording, or "leave it".
 - **Fishing and services in the FDI motive grouping (D8).** They show as "not assigned to a motive" for now. The section 6 agent suggests fishing as resource-seeking (that group would rise to 47.1%) and services as market-seeking or unclear. The "mainly resource-seeking" conclusion holds either way. Say "use the suggestion" or give your own.
 - **Scroll shadow design change.** The faint scroll shadow you hadn't confirmed is replaced by the hint line and edge fades. Say so if you want it different.
 
 ## New this round, worth a look (no action needed)
-- **Section 6 FDI by sector.** The 2024 Senegal chart now shows all 8 sectors as shares of FDI debt inflows (intercompany loans), not of all FDI. Hydrocarbons 24.0%, telecoms 20.9%, mining 17.6%. A new chart shows the WAEMU-wide FDI stock by sector, labeled as the bloc, not Senegal. The page names every database searched and says no source splits Senegal's stock or its outward FDI by sector.
-- **2025 FDI points** for peers and the region are now dotted and labeled preliminary, like Senegal's. Line charts use a legend instead of end labels.
-- **Methods page** now has no semicolons or em dashes. 44 manifest lines were reworded, with no URL, file name or checksum changed.
-- **Still to fix (queued):** the home page and section 7 quote the old FDI shares (35.9%, 32.6%). Some IMF source zeros show as gaps because the original data cleaner dropped them.
+- **Home and section 7 FDI shares.** Both pages now say extractives took 41.6% of 2024 FDI debt inflows (the loans foreign parents make to their affiliates), and telecoms, construction and energy took 37.8%. The old 35.9% and 32.6% were shares of the wrong total.
+- **Section 7 zones.** Sectors the 2017 zone law does not target took 58.4% of these loans, so the zones cannot have taken most of them. The agent read the law itself and found services are on its target list, which the WTO summary left out. The law says nothing about fishing.
+- **IMF zeros.** The data cleaner now keeps every value the IMF publishes as zero, flagged as a reported zero. The section 6 charts pick them up next round.
 
 ## Only you can do these (they hold grade points)
-- **Write "Our take" on the AI-check candidates.** This is the whole of rubric row G6, and the grader marks the site down because the page says "No entries yet". This round added 8 more: `F-20261125-8.md` (5) and `F-20261125-9.md` (3), on top of the earlier files in `reviews/ai-checks/` and Part 3 of `reviews/gate2-review.md`. Paste your takes into `inbox/ai-checks-our-take.md` with the candidate id on each.
+- **Write "Our take" on the AI-check candidates.** This is the whole of rubric row G6, and the grader marks the site down because the page says "No entries yet". This round added 7 more: `F-20261125-12.md` (3) and `F-20261125-13.md` (4). The round before added `F-20261125-8.md` (5) and `F-20261125-9.md` (3). All sit on top of the earlier files in `reviews/ai-checks/` and Part 3 of `reviews/gate2-review.md`. Paste your takes into `inbox/ai-checks-our-take.md` with the candidate id on each.
 - **Close the three clearance questions with Ramondo** (poverty line, CEPII distances, official ECOWAS, AU and USTR texts). Or tell me to use the fallbacks for good. That removes 37 "(pending clearance)" tags (about +1.5).
 - **Fill or settle `prompt-log/OTHER-TOOLS.md`** so the Prompt Log page stops saying "No entries yet".
 - **Optional: the BCEAO 2023 Senegal report.** It is only behind a WeTransfer link: https://we.tl/t-0u0WyTcq7O (from https://www.bceao.int/node/8364). If it still opens in your browser, save the PDF untouched as `data/raw/bceao/fdi_sector/bceao_bdp_peg_senegal_2023.pdf` and say so in an inbox note. It may add a 2023 sector split.

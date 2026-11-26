@@ -4,8 +4,10 @@ Inputs: analysis/s7/facts/brief.json (2017 WTO review, UNCTAD WIR 2019 and 2026,
 analysis/s7/facts/tpr.json (2017 WTO review facts the brief lacks: the free export enterprises' export obligation,
 the 2009-2013 tax exemptions table and the check that the review counts no zone firms, jobs or exports, read from the
 saved PDF by tpr_facts.py), data/clean/policy_case_facts.csv (BCEAO, and official texts pending G1.9),
-policy_tariffs_duties_faced.csv (Mali as an export market), fdi_by_sector.csv (read only: BCEAO net FDI inflows by
-sector, 2024), facts/tariffs.json, facts/agreements.json. Charts: s7-sez-regime, s7-restrictions.
+policy_tariffs_duties_faced.csv (Mali as an export market), fdi_sector_flows.csv (read only: BCEAO's 2024 FDI debt
+inflows, the intercompany loans, split into eight sectors over their published total, as section 6 reads them. Equity
+is not split by sector. The old fdi_by_sector.csv framed six of these numbers as net FDI and is no longer read),
+facts/tariffs.json, facts/agreements.json. Charts: s7-sez-regime, s7-restrictions.
 Facts: analysis/s7/facts/zones.json
 Run: .venv/bin/python analysis/s7/zones_restrictions.py   (after brief_facts.py, tariffs.py, agreements.py)
 """
@@ -49,11 +51,33 @@ LAW_ZONES = re.search(r"Loi n\S* (\d{4}\S\d{2})", cf.loc["sez_law_2017_06", "fac
 LAW_TAX = re.search(r"Loi n\S* (\d{4}-\d{2})", cf.loc["sez_cit_rate", "fact"]).group(1)
 assert LAW_ZONES == v("sez_law", "law"), f"zone law number: FAOLEX {LAW_ZONES} vs WTO {v('sez_law', 'law')}"
 SRC_SEZ_TAX = fact_source("sez_domestic_sales_tax", f"Senegal, Loi {LAW_TAX} on SEZ incentives (Journal officiel via FAOLEX)")
+SRC_SEZ_LAW = fact_source("sez_law_2017_06", f"Senegal, Loi {LAW_ZONES} on special economic zones (Journal officiel via FAOLEX)")
 SRC_AFC_SEZ = fact_source("afcfta_sez_rule", "AfCFTA Council of Ministers, regulation on goods from special economic zones")
-_sec_src = c.load("fdi_by_sector.csv")["source"].iloc[0]
-BOP_YEAR = re.search(r"Senegal (\d{4})", _sec_src).group(1)
-SRC_BCEAO_BOP = c.manifest_source(f"data/raw/bceao/bceao_bdp_peg_senegal_{BOP_YEAR}.pdf",
+
+# BCEAO's sector split of Senegal's FDI (read only, section 6 owns the FDI charts): the latest year's FDI debt inflows,
+# the intercompany loans, in eight sectors that add up to the published debt total. Read as analysis/s6/sectors.py does.
+SEC_IND, TOT_IND = "fdi_inflow_debt_instruments_by_sector", "fdi_inflow_debt_instruments_total"
+SUM_TOL = 0.05  # billions of CFA francs: BCEAO publishes one decimal
+_fl = c.load("fdi_sector_flows.csv")
+_fl = _fl[(_fl["iso3"] == c.FOCUS) & _fl["indicator"].isin([SEC_IND, TOT_IND])]
+sy = int(_fl.loc[_fl["indicator"] == SEC_IND, "year"].max())
+SEC = _fl[_fl["year"] == sy]
+_files = list(SEC["source_file"].unique())
+_m = re.fullmatch(r"data/raw/bceao/bceao_bdp_peg_senegal_(\d{4})\.pdf", _files[0]) if len(_files) == 1 else None
+if not _m:
+    raise ValueError(f"the {sy} sector split should come from one BCEAO report for Senegal, not {_files}")
+BOP_YEAR = _m.group(1)
+# the report as a whole (the restrictions table cites it for the groundnut seed restriction) ...
+SRC_BCEAO_BOP = c.manifest_source(_files[0],
                                   f"BCEAO, balance of payments and international investment position of Senegal, {BOP_YEAR}")
+if cf.loc["groundnut_export_restriction", "source_url"] != SRC_BCEAO_BOP["url"]:
+    raise ValueError("the groundnut seed restriction is not from the BCEAO report the restrictions table cites")
+# ... and the pages with the sector split (the zone table)
+_pages = " and p.".join(str(p) for p in sorted({int(p) for p in SEC["pdf_page"]}))
+SRC_BCEAO_SECTORS = c.clean_source(SEC, f"BCEAO, balance of payments and international investment position of "
+                                        f"Senegal, {BOP_YEAR}: FDI debt inflows by sector (PDF p.{_pages})")
+if (SRC_BCEAO_SECTORS["url"], SRC_BCEAO_SECTORS["retrieved"]) != (SRC_BCEAO_BOP["url"], SRC_BCEAO_BOP["retrieved"]):
+    raise ValueError("the sector file's source URL or date differs from the manifest row of its raw file")
 SRC_USTR = fact_source("us_poultry_ban_claim", "USTR, Federal Register notice of "
                        + c.iso_date(cf.loc["us_poultry_ban_claim", "date_or_period"]) + " (trade barriers)")
 SRC_ECOWAS_EXIT = fact_source("ecowas_aes_exit", "ECOWAS Commission press statement on the withdrawals")
@@ -131,20 +155,36 @@ def when_key(s: str) -> float:
 
 sez_rows = sorted(sez_rows, key=lambda r: when_key(r[0]))
 
-# role in FDI: BCEAO sector split of 2024 net FDI inflows (read only, section 6 owns FDI charts)
-sec = c.load("fdi_by_sector.csv")
-sy = int(sec["year"].max())
-s24 = sec[(sec["year"] == sy) & (sec["measure"] == "net_fdi_inflow_by_sector")].set_index("sector")["value"]
-tot = float(sec[(sec["year"] == sy) & (sec["measure"] == "net_fdi_inflow_total_all_sectors")]["value"].iloc[0])
+# role in FDI: BCEAO's sector split of the year's FDI debt inflows (intercompany loans), read above. Shares are of the
+# debt total, which the eight sectors add up to. Equity, the rest of FDI, is not split by sector.
+# Each BCEAO sector name is placed against the zone law's target list. The WTO's summary of the law (2017 review, para
+# 2.34) lists agribusiness, information technology, tourism, medical services and manufacturing. For fishing and services
+# we read the law itself (data/raw/sez_official/faolex_sen165640.pdf, Journal officiel via FAOLEX, pending G1.9). Its
+# statement of reasons aims the zones at "l'agrobusiness, des technologies de l'information et de la communication, du
+# tourisme, de l'offre de services médicaux, d'industries manufacturières et de services", and its Article 12 names
+# services again, so services are a target. Neither zone law (2017-06, 2017-07) mentions fishing, and agribusiness is
+# never defined, so the law does not settle whether fishing counts. check_numbers.py part B re-reads both laws for this.
+OFF_LIST = ("Hydrocarbons", "Mining", "Construction", "Energy")  # no target on either list can cover them
+TARGET = {"Telecommunications services": "information technology", "Industry": "manufacturing",
+          "Services": "services (the law's own list)"}
+UNSETTLED = ("Fishing",)
+RESOURCE = ("Hydrocarbons", "Mining")
+s24 = SEC[SEC["indicator"] == SEC_IND].set_index("sector_en")["value"].astype(float)
+tot = float(SEC.loc[SEC["indicator"] == TOT_IND, "value"].iloc[0])
+_placed = list(OFF_LIST) + list(TARGET) + list(UNSETTLED)
+if sorted(_placed) != sorted(s24.index) or len(set(_placed)) != len(_placed):
+    raise ValueError(f"BCEAO's sector names ({sorted(s24.index)}) differ from the ones placed against the zone law's "
+                     f"target list ({sorted(_placed)}). Place each new name first.")
+if abs(float(s24.sum()) - tot) > SUM_TOL:
+    raise ValueError(f"the {len(s24)} sectors add up to {s24.sum():.1f}, not the debt total {tot}")
 share = (100 * s24 / tot).sort_values(ascending=False)
-resource = [k for k in ("Hydrocarbons", "Mining") if k in share.index]
-res_share = float(share[resource].sum())
-# sectors that are clearly not on the zone law's target list (agribusiness, IT, tourism, medical services,
-# manufacturing): telecoms is left out of this group because IT is on the list
-non_target = [k for k in ("Hydrocarbons", "Mining", "Construction", "Energy") if k in share.index]
+res_share = float(share[list(RESOURCE)].sum())
+non_target = list(OFF_LIST)
 non_target_share = float(share[non_target].sum())
-ind_share = float(share.get("Industry", float("nan")))
-named_share = float(share.sum())
+ind_share = float(share["Industry"])
+if non_target_share <= 50:
+    raise ValueError(f"the sectors off the target list took {non_target_share:.1f}% of the loans, not most of them, so "
+                     f"the takeaway's 'cannot have taken most of these loans' is wrong")
 # What the 2017 review's Senegal annex gives as zone numbers. tpr_facts.py scans only numbers of firms, jobs or exports
 # and CFAF amounts (counts, not rules): other zone terms such as tax rates, years and export shares are rules, shown in
 # the rows above. It stops if a zone-linked one is not a minimum requirement.
@@ -155,6 +195,22 @@ zone_numbers_txt = (
     f"only {c.word(_nzl)} concern{'s' if _nzl == 1 else ''} a zone, and "
     + ("it is a minimum requirement" if _nzl == 1 else f"{'both' if _nzl == 2 else 'all'} are minimum requirements")
     + f" for firms ({c.names_list([z['text'] for z in _zl])})")
+
+
+def sh(sector: str) -> str:
+    """A sector's share of the debt inflows, one decimal as in section 6."""
+    return c.pct(share[sector])
+
+
+# Fishing and services against the law's own list: an official text, so it carries the pending tag (G1.9).
+law_targets = c.official(f"According to the zone law itself (Law {LAW_ZONES}), services in general are a target as "
+                         f"well, and the law names agribusiness without defining it, so it does not settle whether "
+                         f"fishing counts", "sez_law_targets", CID, SRC_SEZ_LAW)
+_official = ("The law's own target list, the domestic-sales tax, the export-threshold rule and the AfCFTA rule come "
+             "from official texts")
+official_close = {"pending": f" {_official}, which are pending the professor's clearance of official sources.",
+                  "cleared": f" {_official}, which the professor cleared as sources.",
+                  "rejected": ""}[c.G19_STATUS]
 c.write_chart({
     "id": CID,
     "title": (f"Senegal's special economic zones and investment incentives, from export zones to the "
@@ -163,25 +219,31 @@ c.write_chart({
     "units": "dates and terms",
     "data": {"columns": ["When", "Regime or rule", "What it offers or requires", "Source", "Status"],
              "rows": sez_rows},
-    "sources": [BS["U2"], BS["W2"], BS["U1"], SRC_BCEAO_BOP]
-               + ([SRC_SEZ_TAX, SRC_AFC_SEZ] if c.G19_STATUS != "rejected" else []),
+    "sources": [BS["U2"], BS["W2"], BS["U1"], SRC_BCEAO_SECTORS]
+               + ([SRC_SEZ_LAW, SRC_SEZ_TAX, SRC_AFC_SEZ] if c.G19_STATUS != "rejected" else []),
     "note": (f"Most terms are from the {BS['W2']['short']}, so they describe the rules in {BS['W2']['year']}. "
              f"That review gives the zones' terms but no count of zone firms, jobs, exports or investment. Of the "
              f"numbers of firms, jobs or exports and the CFAF amounts in its Senegal annex, {zone_numbers_txt}. Its "
              f"table of tax exemptions ({EXM['table']}, {EX['first_year']} to {EX['last_year']}) has no line for the "
              f"zones. No approved source we hold measures FDI in the zones, in {BS['W2']['year']} or since. The only "
-             f"sector data on FDI are the BCEAO's {sy} net inflows, which section 6 charts: hydrocarbons and mining "
-             f"took {c.pct(res_share, 0)} and industry {c.pct(ind_share, 0)}, with {c.pct(100 - named_share, 0)} not "
-             f"broken down. The domestic-sales tax, the export-threshold rule and the AfCFTA rule come from official "
-             f"texts, which are pending the professor's clearance of official sources."),
+             f"sector split of FDI into Senegal, charted in section 6, is the BCEAO's {sy} FDI debt inflows, the "
+             f"intercompany loans from foreign parent companies and other group firms to their Senegalese affiliates. "
+             f"The BCEAO splits all {c.fmt(tot)} billion CFA francs of these loans across {c.word(len(s24))} sectors, "
+             f"but not equity, the rest of FDI. We count {c.names_list([k.lower() for k in non_target])} "
+             f"({c.pct(non_target_share)} together) as off the zone law's target list. Telecoms "
+             f"({sh('Telecommunications services')}) and industry ({sh('Industry')}) are not in that group, because "
+             f"the list names {TARGET['Telecommunications services']} and {TARGET['Industry']}. Nor are fishing "
+             f"({sh('Fishing')}) and services ({sh('Services')}), because the list names agribusiness and medical "
+             f"services, which may cover part of them."
+             + (f" {law_targets}." if law_targets else "") + official_close),
     "takeaway": (f"Senegal has offered export zones since the {v('zones_1970s', 'decade')}s and replaced its "
                  f"one-zone {v('zesi', 'year')} scheme with a broader zone law in {law_month} (a "
                  f"{v('sez_incentives', 'cit')}% corporate tax and duty-free inputs for up to "
                  f"{v('sez_incentives', 'years')} years). No approved source counts the firms in the zones or measures "
                  f"their FDI. In {sy}, "
                  f"{c.names_list([k.lower() for k in non_target])}, none of them on the zone law's target list, took "
-                 f"{c.pct(non_target_share, 0)} of net FDI inflows and industry {c.pct(ind_share, 0)}, so the zones "
-                 f"cannot have been the main destination of foreign investment."),
+                 f"{c.pct(non_target_share)} of FDI debt inflows (intercompany loans) and industry {c.pct(ind_share)}, "
+                 f"so the zones cannot have taken most of these loans."),
     "rubric_rows": ["7.6"],
     "script": SCRIPT,
 })
@@ -308,9 +370,11 @@ facts = {
             "exemptions_para": EXM["para"], "exemptions_table": EXM["table"],
             "zone_numbers_scanned": ZC["values"]["numbers_checked"], "zone_linked_numbers": ZC["values"]["zone_linked"],
             "code_2025": v("code_2025", "year"), "apix_days": BF["apix_days"]["values"],
-            "fdi_sector_year": sy, "fdi_resource_share": res_share, "fdi_industry_share": ind_share,
+            "fdi_sector_year": sy, "fdi_measure": "FDI debt inflows (intercompany loans), shares of their total",
+            "fdi_total_xof_bn": tot, "fdi_resource_share": res_share, "fdi_industry_share": ind_share,
             "fdi_non_target": non_target, "fdi_non_target_share": non_target_share,
-            "fdi_named_share": named_share, "fdi_shares": {k: float(x) for k, x in share.items()}, "fdi_total_xof_bn": tot},
+            "fdi_target_sectors": TARGET, "fdi_unsettled_sectors": list(UNSETTLED),
+            "fdi_shares": {k: float(x) for k, x in share.items()}},
     "restrictions": {"n_rows": len(rows), "groundnut_since": v("groundnut_duty", "since"), "groundnut_seed": gn_txt,
                      "scrap_since": v("scrap_ban", "since"), "poultry_since": v("poultry_ban", "year"),
                      "isds_year": v("isds_2025", "year"), "phosphate": BF["phosphate"]["values"],
@@ -319,4 +383,5 @@ facts = {
 }
 c.write_facts("zones", facts)
 c.write_pending("zones", SCRIPT)
-print(f"zones: {len(sez_rows)} SEZ rows, {len(rows)} restriction rows, FDI {sy}: resource {res_share:.1f}%, industry {ind_share:.1f}%")
+print(f"zones: {len(sez_rows)} SEZ rows, {len(rows)} restriction rows, FDI debt inflows {sy} (total {tot}): off the "
+      f"zone target list {non_target_share:.1f}%, resource {res_share:.1f}%, industry {ind_share:.1f}%")

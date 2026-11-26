@@ -19,6 +19,14 @@
    "status": "pending"
   },
   {
+   "key": "sez_law_targets",
+   "chart": "s7-sez-regime",
+   "text": "According to the zone law itself (Law 2017-06), services in general are a target as well, and the law names agribusiness without defining it, so it does not settle whether fishing counts",
+   "source": "Senegal, Loi 2017-06 on special economic zones (Journal officiel via FAOLEX)",
+   "url": "https://faolex.fao.org/docs/pdf/sen165640.pdf",
+   "status": "pending"
+  },
+  {
    "key": "ecowas_etls_aes",
    "chart": "s7-restrictions",
    "text": "ECOWAS says their goods keep ECOWAS free-trade treatment until further notice",

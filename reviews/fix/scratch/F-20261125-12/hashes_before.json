@@ -1,0 +1,44 @@
+{
+ "data/clean/fdi_flows_stocks.csv": {
+  "sha256": "fdbcecb240b34ca6f3799d01f49571e6fd55d0a4fed10d2aebda3a0a9aab77c4",
+  "bytes": 15785078,
+  "crlf": 0,
+  "lf": 141065
+ },
+ "data/clean/fdi_components.csv": {
+  "sha256": "8ace01280a0c18013ef87815da64460bbf4f01de3a347841fd6e8a0915d411b1",
+  "bytes": 786808,
+  "crlf": 0,
+  "lf": 7577
+ },
+ "data/clean/fdi_by_source.csv": {
+  "sha256": "bfb88165794dff535364270067001e02fefb7fc7b4013d8b165946a3c128c340",
+  "bytes": 6510054,
+  "crlf": 0,
+  "lf": 32511
+ },
+ "data/clean/fdi_by_sector.csv": {
+  "sha256": "73130f257c67d1b04e882c74a59c79a0715c41438bcdff8613165e5388ae603e",
+  "bytes": 3116,
+  "crlf": 0,
+  "lf": 10
+ },
+ "data/clean/fdi_greenfield_ma.csv": {
+  "sha256": "94f6710d6d0b13a93a09b0198d4b206c27de7ad01d26695a4ebbbac8ac45c6be",
+  "bytes": 5782973,
+  "crlf": 0,
+  "lf": 55021
+ },
+ "data/manifest/T1.4.csv": {
+  "sha256": "b2c181d985eb82728dd7c9ff03385e6cab80277514e347f0080b5efd9cbf21b1",
+  "bytes": 15987,
+  "crlf": 40,
+  "lf": 40
+ },
+ "data/MANIFEST.csv": {
+  "sha256": "0296e2eef4c5ee0ff7bd5abb3bf4f96209531e95646c68c41eb960ac58736044",
+  "bytes": 272572,
+  "crlf": 660,
+  "lf": 660
+ }
+}

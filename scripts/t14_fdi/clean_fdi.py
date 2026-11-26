@@ -6,14 +6,21 @@ Reads the raw files downloaded by pull_fdi.py and writes tidy long-format CSVs:
   data/clean/fdi_components.csv     IMF BOP flows and IMF IIP positions split into equity, reinvested earnings and debt,
                                     plus BCEAO's 2023-2024 Senegal figures (CFA francs) from its 2024 report annex
   data/clean/fdi_by_source.csv      FDI positions (and some flows) by partner economy: IMF DIP official and derived,
-                                    OECD reporters, UNCTAD bilateral statistics 2001-2012
-  data/clean/fdi_by_sector.csv      BCEAO 2024 net FDI inflows into Senegal by sector (the only sector split found)
+                                    OECD reporters, UNCTAD bilateral statistics 2001-2012. IMF DIP values published
+                                    as 0.0 are kept with flag "reported zero" (OECD and UNCTAD zeros are left out)
+  data/clean/fdi_by_sector.csv      BCEAO 2024 FDI debt inflows (intercompany loans) for the six sectors its text
+                                    names, NOT net FDI by sector. data/clean/fdi_sector_flows.csv (built by
+                                    scripts/f20261125_7_fdi_sector.py) has all eight sectors and their total
   data/clean/fdi_greenfield_ma.csv  WIR 2026 annex: announced greenfield projects and net cross-border M&A, all economies
 and the manifest part data/manifest/T1.4.csv.
 
-Run from the repo root:  python3 -I scripts/t14_fdi/clean_fdi.py
-Needs pandas, openpyxl, xlrd, pycountry, and the pdftotext command (poppler-utils / `brew install poppler`).
+Run from the repo root:  .venv/bin/python -I scripts/t14_fdi/clean_fdi.py
+Needs pandas, openpyxl, xlrd, pycountry, and either the poppler commands pdftotext and pdfinfo (`brew install poppler`)
+or pypdf, which reads the PDFs when poppler is missing (see pdf_text).
 Every value is copied or unit-converted from a raw file. Nothing is typed in by hand.
+
+2026-11-25 changes (fix round after the Wave 5 verification): IMF DIP zeros kept and flagged, fdi_by_sector.csv
+relabeled as debt inflows (same columns, measure ids and values), pypdf fallback for machines without poppler.
 """
 import csv
 import datetime as dt
@@ -93,12 +100,34 @@ def num_fr(s):
     return float(s)
 
 
+PDF_READER = []  # which tool read the PDFs in this run, printed with the cross-checks
+
+
 def pdf_text(path, layout):
+    """Text of every page, pages separated by form feeds, from pdftotext (poppler) when it is installed.
+
+    Without poppler (as on the Mac) pypdf reads the PDF instead. pypdf writes BCEAO's thousands separator as a narrow
+    no-break space (U+202F), so both no-break spaces become plain spaces, as in pdftotext's text. Checked 2026-11-25:
+    the pypdf route rebuilds fdi_components.csv byte for byte and gives the same sector values and pages as the
+    Wave 1 pdftotext run.
+    """
     args = ["pdftotext"] + (["-layout"] if layout else []) + [path, "-"]
     try:
-        return subprocess.run(args, capture_output=True, text=True, check=True).stdout
+        out = subprocess.run(args, capture_output=True, text=True, check=True).stdout
+        tool = "pdftotext"
     except FileNotFoundError:
-        sys.exit("pdftotext not found. Install poppler-utils (Linux) or `brew install poppler` (Mac).")
+        try:
+            import pypdf
+        except ImportError:
+            sys.exit("Neither pdftotext (`brew install poppler`) nor pypdf (`pip install pypdf`) is installed.")
+        mode = "layout" if layout else "plain"
+        pages = [p.extract_text(extraction_mode=mode).replace(" ", " ").replace("\xa0", " ")
+                 for p in pypdf.PdfReader(path).pages]
+        out = "\f".join(pages) + "\f"
+        tool = f"pypdf {pypdf.__version__} (pdftotext not installed)"
+    if tool not in PDF_READER:
+        PDF_READER.append(tool)
+    return out
 
 
 # ---------------------------------------------------------------- 1. UNCTADstat
@@ -258,6 +287,7 @@ def build_by_source():
     dip_ind = {"INWD_D_NETLA_FALL_ALL": "inward_position", "INWD_D_NETLA_F51_ALL": "inward_position_equity",
                "INWD_D_NETLA_FL_ALL": "inward_position_debt", "OTWD_D_NETAL_FALL_ALL": "outward_position",
                "OTWD_D_NETAL_F51_ALL": "outward_position_equity", "OTWD_D_NETAL_FL_ALL": "outward_position_debt"}
+    zeros, tiny = {}, 0
     for f in ("imf_dip_SEN_all_indicators.csv", "imf_dip_peers_totals.csv"):
         d = imf_read(f)
         d = d[d["INDICATOR"].isin(dip_ind)]
@@ -265,8 +295,9 @@ def build_by_source():
             conf = r.STATUS == "C"
             if pd.isna(r.OBS_VALUE) and not conf:
                 continue
-            if not pd.isna(r.OBS_VALUE) and r.OBS_VALUE == 0 and r.COUNTERPART_COUNTRY != "G001":
-                continue  # zeros dropped (a missing partner row means zero or not reported)
+            # A value the IMF publishes as 0.0 is kept and flagged "reported zero" (Wave 1 dropped them). So an
+            # economy-partner-year with no IMF DIP row has no IMF value at all, it is not a hidden zero.
+            zero = not conf and r.OBS_VALUE == 0
             cp = r.COUNTERPART_COUNTRY
             typ = cp_type(cp)
             if r.DV_TYPE == "O":
@@ -274,10 +305,20 @@ def build_by_source():
             else:
                 dtype = "derived (mirror, reported by the partner economy)"
                 by = cp if typ == "economy" else "sum of partner reports"
+            if zero:
+                zeros[dtype] = zeros.get(dtype, 0) + 1
+                value = 0.0  # also turns a raw -0.0 into 0.0
+            else:
+                value = None if pd.isna(r.OBS_VALUE) else round(r.OBS_VALUE / 1e6, 6)
+                tiny += value == 0  # under half a US dollar, rounds to 0 at six decimals in millions
             rows.append([r.COUNTRY, cp if typ == "economy" else "", names.get(cp, cp), typ, int(r.TIME_PERIOD),
-                         dip_ind[r.INDICATOR], None if pd.isna(r.OBS_VALUE) else round(r.OBS_VALUE / 1e6, 6),
+                         dip_ind[r.INDICATOR], value,
                          "USD millions, end of year", "IMF DIP, formerly CDIS (api.imf.org, DIP 12.0.1)", dtype, by,
-                         "confidential, value suppressed" if conf else ""])
+                         "confidential, value suppressed" if conf else ("reported zero" if zero else "")])
+    CHECKS.append(f"IMF DIP values published as 0.0, kept with flag 'reported zero': {sum(zeros.values())} rows ("
+                  + ", ".join(f"{k.split(' ')[0]} {v}" for k, v in sorted(zeros.items()))
+                  + f"). IMF DIP rows that show 0 only because the value is under half a US dollar (not flagged): "
+                  f"{tiny}.")
     # OECD reporters with Senegal as counterpart (mirror data seen from Senegal)
     o = pd.read_csv(os.path.join(RAW, "oecd_fdi", "oecd_fdi_by_counterpart_SEN.csv"), low_memory=False)
     assert set(o["UNIT_MULT"].dropna().astype(int)) == {6} and set(o["UNIT_MEASURE"]) == {"USD_EXC"}
@@ -331,9 +372,24 @@ def build_by_source():
 
 
 # ---------------------------------------------------------------- 4. by sector (BCEAO 2024 text)
+# The measure ids below are kept as Wave 1 wrote them because analysis code filters on them (analysis/s7 until it
+# moves to data/clean/fdi_sector_flows.csv). SECTOR_MEASURE is a FDI debt inflow, whatever its old name says.
+SECTOR_MEASURE = "net_fdi_inflow_by_sector"
+NET_TOTAL_MEASURE = "net_fdi_inflow_total_all_sectors"
+
+
 def build_by_sector():
+    """BCEAO's 2024 Senegal report names six sectors with 2024 amounts in its financial account text (PDF p.44).
+
+    The text calls them net FDI flows ("flux nets d'IDE"), but they are FDI debt inflows (intercompany loans). Chart 22
+    on the next page (a picture, so not parsed here, checked by eye on 2026-11-25) splits the 2024 total of FDI debt
+    instruments into eight sectors, six of them these six values, and the eight add up to that total. So a sector
+    share is out of the debt-instrument total, not out of net FDI. The notes say so and point to
+    data/clean/fdi_sector_flows.csv, which has all eight sectors. Columns, measure ids and values are unchanged.
+    """
     pdf = os.path.join(RAW, "bceao", "bceao_bdp_peg_senegal_2024.pdf")
     pages = pdf_text(pdf, layout=False).split("\f")
+    flat = [" ".join(p.split()) for p in pages]  # pypdf breaks "flux nets d'IDE" over two lines
     N = r"(\d{1,3}(?:[.\s]\d{3})*,\d)"
     pats = {"Hydrocarbons": r"des hydrocarbures \(" + N + r" milliards\)",
             "Telecommunications services": r"services de t.l.communications \(" + N,
@@ -341,30 +397,44 @@ def build_by_sector():
             "Industry": r"de l.industrie \(" + N + r" milliards\)",
             "Construction": r"de la construction \(" + N + r" milliards\)",
             "Energy": r"de l.(?:é|e)nergie \(" + N + r" milliards\)"}
-    hits = [i for i, p in enumerate(pages) if "flux nets d" in p and "hydrocarbures (" in " ".join(p.split())]
+    hits = [i for i, p in enumerate(flat) if "flux nets d" in p and "hydrocarbures (" in p]
     assert len(hits) == 1, hits
     pno = hits[0] + 1
-    page = " ".join(pages[hits[0]].split())
+    page = flat[hits[0]]
     src = f"BCEAO, Balance des paiements et PEG du Senegal 2024 (Compte financier, PDF p.{pno}, printed p.27)"
-    note = ("BCEAO text: 'consolidation des flux nets d'IDE concentres vers les secteurs strategiques'. "
-            "Net FDI flows into each sector in 2024. Only the six named sectors are given, the rest is not broken down.")
-    rows = []
+    vals = {}
     for sector, pat in pats.items():
         m = re.findall(pat, page)
         assert len(m) == 1, (sector, m)
-        rows.append(["SEN", 2024, "net_fdi_inflow_by_sector", sector, num_fr(m[0]), "XOF billions", src, note])
+        vals[sector] = num_fr(m[0])
     m = re.findall(r"IDE, " + N + r" milliards contre " + N, page)
     assert len(m) == 1, m
-    rows.append(["SEN", 2024, "net_fdi_inflow_total_all_sectors", "All sectors", num_fr(m[0][0]), "XOF billions", src,
-                 "Total net direct investment in the financial account (net incurrence of liabilities minus net "
-                 "acquisition of assets). Same paragraph."])
-    rows.append(["SEN", 2023, "net_fdi_inflow_total_all_sectors", "All sectors", num_fr(m[0][1]), "XOF billions", src,
-                 "2023 comparison figure in the same sentence. No 2023 sector split is given."])
+    net24, net23 = num_fr(m[0][0]), num_fr(m[0][1])
     m = re.findall(r"pour s.(?:é|e)tablir (?:à|a) " + N + r" milliards en 2024", page)
     assert len(m) == 1, m
-    rows.append(["SEN", 2024, "fdi_inflow_debt_instruments", "All sectors", num_fr(m[0]), "XOF billions", src,
-                 "Inward FDI in the form of debt instruments (intercompany loans). BCEAO says 2024 also saw the start "
-                 "of repayment of the debt contracted to finance the Sangomar oil project."])
+    debt24 = num_fr(m[0])
+    # the six named sectors must fit inside the debt-instrument total they belong to
+    assert sum(vals.values()) <= debt24, (sum(vals.values()), debt24)
+    chart = f"chart 22 (PDF p.{pno + 1})"  # the picture sits on the page after the text
+    note = (f"2024 FDI debt inflows (intercompany loans) into this sector, not net FDI. BCEAO's text calls the six "
+            f"values net FDI flows (flux nets d'IDE), but its {chart} splits the {debt24:,.1f} billion of 2024 FDI "
+            f"debt inflows into eight sectors, six of them these values, and the eight add up to that total. So a "
+            f"sector's share is out of {debt24:,.1f}, not out of the {net24:,.1f} billion of net FDI. Use "
+            f"data/clean/fdi_sector_flows.csv, which has all eight sectors (adding fishing and services) and the "
+            f"total. The measure name is unchanged so code that still reads it keeps working.")
+    rows = [["SEN", 2024, SECTOR_MEASURE, sector, v, "XOF billions", src, note] for sector, v in vals.items()]
+    rows.append(["SEN", 2024, NET_TOTAL_MEASURE, "All sectors", net24, "XOF billions", src,
+                 "Total net direct investment in the financial account (net incurrence of liabilities minus net "
+                 "acquisition of assets). Same paragraph. It is not the total of the six sector values, which are FDI "
+                 "debt inflows (see the debt instruments row)."])
+    rows.append(["SEN", 2023, NET_TOTAL_MEASURE, "All sectors", net23, "XOF billions", src,
+                 "2023 net direct investment, the comparison figure in the same sentence. No 2023 sector split is "
+                 "given."])
+    rows.append(["SEN", 2024, "fdi_inflow_debt_instruments", "All sectors", debt24, "XOF billions", src,
+                 f"Inward FDI in the form of debt instruments (intercompany loans). The six sector values are part of "
+                 f"this total, and BCEAO's {chart} splits all of it into eight sectors (in "
+                 f"data/clean/fdi_sector_flows.csv). BCEAO says 2024 also saw the start of repayment of the debt "
+                 f"contracted to finance the Sangomar oil project."])
     out = pd.DataFrame(rows, columns=["iso3", "year", "measure", "sector", "value", "unit", "source", "note"])
     path = os.path.join(CLEAN, "fdi_by_sector.csv")
     out.to_csv(path, index=False)
@@ -523,7 +593,11 @@ def count_rows(path):
         with open(path, encoding="utf-8") as f:
             return len(json.load(f)["data"]["codelists"][0]["codes"])
     if path.endswith(".pdf"):
-        out = subprocess.run(["pdfinfo", path], capture_output=True, text=True).stdout
+        try:
+            out = subprocess.run(["pdfinfo", path], capture_output=True, text=True).stdout
+        except FileNotFoundError:  # no poppler: pypdf gives the same page counts (checked 2026-11-25)
+            import pypdf
+            return len(pypdf.PdfReader(path).pages)
         return int(re.search(r"Pages:\s+(\d+)", out).group(1))
     return ""
 
@@ -567,16 +641,20 @@ def main():
          "data/raw/imf/imf_bop_di_flows.csv, data/raw/imf/imf_iip_di_positions.csv, "
          "data/raw/bceao/bceao_bdp_peg_senegal_2024.pdf"),
         (p3, "FDI positions and flows by partner economy: IMF DIP official and derived (SEN and peers), OECD "
-             "reporters' data with SEN as counterpart, UNCTAD bilateral statistics 2001-2012.",
+             "reporters' data with SEN as counterpart, UNCTAD bilateral statistics 2001-2012. IMF DIP values "
+             "published as 0.0 are kept with flag 'reported zero', OECD and UNCTAD zeros are left out.",
          "data/raw/imf/imf_dip_*.csv, data/raw/imf/imf_dip_codelist_country.json, "
          "data/raw/oecd_fdi/oecd_fdi_by_counterpart_SEN.csv, data/raw/unctad_bilateral/webdiaeia2014d3_SEN.xls"),
-        (p4, "Net FDI inflows into Senegal by sector in 2024 (six sectors named by BCEAO) plus totals, XOF billions.",
+        (p4, "2024 FDI debt inflows (intercompany loans) into Senegal for the six sectors BCEAO names in its text, "
+             "not net FDI by sector, plus the 2024 and 2023 net FDI totals and the 2024 debt-inflow total, XOF "
+             "billions. data/clean/fdi_sector_flows.csv has all eight sectors.",
          "data/raw/bceao/bceao_bdp_peg_senegal_2024.pdf"),
         (p5, "Announced greenfield FDI projects (value and number, by destination and by source, 2003-2025) and net "
              "cross-border M&A (value and number, sales by seller economy and purchases by purchaser economy, "
              "1990-2025), all economies.",
          "data/raw/unctad_wir/wir26_tab05-08,13,14,16,17.xlsx"),
     ])
+    CHECKS.append("PDF text read with: " + ", ".join(PDF_READER))
     for p, d in ((p1, fs), (p2, comp), (p3, src), (p4, sec), (p5, gm)):
         print(f"{rel(p)}: {len(d)} rows")
     print(f"{rel(man)} written")

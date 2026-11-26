@@ -39,25 +39,35 @@
    "efe_days": "21"
   },
   "fdi_sector_year": 2024,
-  "fdi_resource_share": 35.882,
-  "fdi_industry_share": 11.3137,
+  "fdi_measure": "FDI debt inflows (intercompany loans), shares of their total",
+  "fdi_total_xof_bn": 1694.6,
+  "fdi_resource_share": 41.5673,
+  "fdi_industry_share": 13.1063,
   "fdi_non_target": [
    "Hydrocarbons",
    "Mining",
    "Construction",
    "Energy"
   ],
-  "fdi_non_target_share": 50.4101,
-  "fdi_named_share": 79.7973,
-  "fdi_shares": {
-   "Hydrocarbons": 20.6969,
-   "Telecommunications services": 18.0735,
-   "Mining": 15.1852,
-   "Industry": 11.3137,
-   "Construction": 8.1249,
-   "Energy": 6.4031
+  "fdi_non_target_share": 58.3973,
+  "fdi_target_sectors": {
+   "Telecommunications services": "information technology",
+   "Industry": "manufacturing",
+   "Services": "services (the law's own list)"
   },
-  "fdi_total_xof_bn": 1963.1
+  "fdi_unsettled_sectors": [
+   "Fishing"
+  ],
+  "fdi_shares": {
+   "Hydrocarbons": 23.9762,
+   "Telecommunications services": 20.9371,
+   "Mining": 17.5912,
+   "Industry": 13.1063,
+   "Construction": 9.4123,
+   "Energy": 7.4177,
+   "Fishing": 5.5706,
+   "Services": 1.9887
+  }
  },
  "restrictions": {
   "n_rows": 14,

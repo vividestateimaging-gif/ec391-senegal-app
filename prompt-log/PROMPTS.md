@@ -5239,3 +5239,111 @@ F-20261125-8 (section-analyst) is rebuilding section 6 charts (analysis/s6/, cha
 - Final checks: `.venv/bin/python scripts/validate_charts.py`, `npm --prefix app run build`, the built Methods page punctuation count with every group open (reuse or adapt reviews/fix/scratch/table_overflow_cue.mjs, write any new script under reviews/fix/scratch/), a semicolon and em dash count over the source and notes columns, and a row count and checksum-column comparison against the backup showing only source/notes text changed.
 - Finish with a short final report in the progress file: lines changed (old and new text), each done_when item with pass/fail, AI-check candidates, and anything left for the orchestrator or Cayden.
 ```
+
+### 2026-11-25 18:35 | Cayden Khullar | human prompt | session 41121091-a997-4020-8b1f-6fef0e16c20f
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-25 18:36 | Claude (directed by Cayden Khullar) -> subagent `data-puller` (opus) | F-20261125-12 keep IMF zeros | session 41121091-a997-4020-8b1f-6fef0e16c20f
+
+```text
+You are running queue task **F-20261125-12: Keep IMF DIP zeros in fdi_by_source.csv, relabel fdi_by_sector.csv** for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Fix round 1 of the T5.4 fix loop. Today is Wed Nov 25 2026. Attempt 1.
+
+Keep a progress file at `reviews/fix/F-20261125-12.md`. If it already exists, resume from it. Log candidate AI-CHECKS in `reviews/ai-checks/F-20261125-12.md`.
+
+## Read first
+`CLAUDE.md`, `DECISIONS.md`, `reviews/wave1/T1.4.md` (the Wave 1 FDI data report, which built scripts/t14_fdi/clean_fdi.py), `reviews/fix/F-20261125-8.md` (its "Data request (for data-puller)" section is your brief), `reviews/fix/F-20261125-7.md` (where data/clean/fdi_sector_flows.csv came from), and `reviews/verify-report.md` section 3.
+
+## What to do (from F-20261125-8's data request)
+1. Keep IMF DIP zero values in data/clean/fdi_by_source.csv. In scripts/t14_fdi/clean_fdi.py around lines 268-269, the DIP loop skips every zero ("zeros dropped (a missing partner row means zero or not reported)"). Keep them, with a column or flag that tells a reported zero from a missing row (for example a `flag` value "reported zero"). Re-run the cleaner and update the manifest row. Raw zeros that matter for section 6: Australia 2011 and 2012 and the Netherlands 2012 (Senegal's official inward report), Indonesia 2024 (partners' derived inward view). The 2011 and 2012 official reports carry about 226 zero rows each, so the file grows. That is expected.
+2. Relabel data/clean/fdi_by_sector.csv: it still frames six 2024 BCEAO numbers as net FDI over 1,963.1 billion. They are 2024 FDI debt inflows (intercompany loans), and data/clean/fdi_sector_flows.csv is now the correct file (8 sectors, total 1,694.6 billion). Relabel the text in fdi_by_sector.csv (and its manifest notes) so it says 2024 FDI debt inflows, not net FDI, and points to fdi_sector_flows.csv. Do not change its columns and do not delete it. If the file is written by a script, change the script so a re-run gives the relabeled file.
+
+## done_when
+scripts/t14_fdi/clean_fdi.py keeps reported partner zeros in data/clean/fdi_by_source.csv (with a column or flag that tells a reported zero from a missing row), the other four FDI clean files it writes are byte-identical to before, data/clean/fdi_by_sector.csv is relabeled so its six sector values say 2024 FDI debt inflows (not net FDI) and points to fdi_sector_flows.csv, without changing its columns or deleting it, the MANIFEST rows for both files updated (sha, rows, notes) with no semicolons or em dashes in source or notes, analysis/s6 and analysis/s7 check_numbers still pass, validator passes.
+
+## DECISIONS.md items that apply
+- G1.3: World Bank WDI GDP for every "% of GDP", including FDI.
+- D8: FDI motive grouping covers BCEAO's six sector names only. Fishing and services stay "not assigned to a motive" until Cayden decides. Do not assign them.
+- D11: no internal ids (G1.x, T1.x, task ids) in any text the site shows. The Methods page shows MANIFEST source and notes text, so keep notes in plain words.
+- D16: manifest rows must exist and be right for every clean file.
+
+## Task notes
+Added Nov 25 by the orchestrator from F-20261125-8 (IMF zeros, T5.1 fix round 1). Raw files are on the Mac: data/raw/imf/imf_dip_SEN_all_indicators.csv and imf_dip_peers_totals.csv. **Do not edit analysis/, charts/, content/ or app/.** The next task (F-20261125-14, section-analyst) re-runs analysis/s6 to show the zeros. You only run the s6 and s7 check_numbers scripts to confirm they still pass (if a check script regenerates charts as a side effect, do not leave chart changes behind: compare `git status` before and after and restore anything in charts/ or analysis/ with `git checkout -- <path>`, then say so in the progress file). Before re-running the cleaner, save sha256 hashes of all five FDI clean files it writes, so you can show the other four are byte-identical.
+
+## Running alongside you this round
+F-20261125-13 (section-analyst) is switching charts/s7-sez-regime and the section 7 and home page text off data/clean/fdi_by_sector.csv and onto data/clean/fdi_sector_flows.csv at the same time. It edits analysis/s7/, charts/s7-*, content/s7.md and content/home.md. Keep fdi_by_sector.csv in place with the same columns so its build works whichever state it reads. Do not run analysis/s7/run_all.py yourself. If s7 check_numbers fails, check whether it is because F-20261125-13 is mid-edit (look at git diff on analysis/s7) and report it rather than fixing it. Do not edit data/clean/fdi_sector_flows.csv.
+
+## How to work
+- Run Python with `.venv/bin/python` (use `-I` when a script reads raw downloads). Shell prompts cannot be approved during a queue round, so prefer simple single commands with no shell variables or loops. If you need a multi-step script, save it under reviews/fix/scratch/ and run it.
+- Keep data/MANIFEST.csv line endings exactly as they are and keep it valid CSV.
+- Final checks: `.venv/bin/python scripts/validate_charts.py`, `.venv/bin/python analysis/s6/check_numbers.py`, `.venv/bin/python analysis/s7/check_numbers.py`, hash comparison of the four other FDI clean files, a count of reported-zero rows by report and year, and a semicolon and em dash check over the two manifest rows you changed.
+- Finish with a short final report in the progress file: files changed, each done_when item with pass/fail, AI-check candidates, and anything left for the orchestrator or Cayden.
+```
+
+### 2026-11-25 18:36 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261125-13 s7 and home shares | session 41121091-a997-4020-8b1f-6fef0e16c20f
+
+```text
+You are running queue task **F-20261125-13: Section 7 and home: use the FDI debt-inflow sector shares** for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Fix round 1 of the T5.4 fix loop. Today is Wed Nov 25 2026. Attempt 1.
+
+Keep a progress file at `reviews/fix/F-20261125-13.md`. If it already exists, resume from it. Log candidate AI-CHECKS in `reviews/ai-checks/F-20261125-13.md`.
+
+## Read first
+`CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, `reviews/wave1/T1.7.md` (trade policy brief) and `reviews/wave1/T1.4.md` (FDI data), and `reviews/fix/F-20261125-8.md`, especially "For the orchestrator (files I may not edit)" items 1 and 2, which list the exact sentences and suggested wording. Also `analysis/s7/` (zones_restrictions.py, check_numbers.py, run_all.py), `content/s7.md` and `content/home.md` as they stand, and `charts/s6-flows-by-sector.json` and `charts/s6-fdi-motives.json` (the s6 charts these pages cite).
+
+## Background
+F-20261125-8 rebuilt s6-flows-by-sector from data/clean/fdi_sector_flows.csv: the 2024 BCEAO sector figures are FDI debt inflows (intercompany loans), 8 sectors over a 1,694.6 billion CFA franc total, not net FDI over 1,963.1. Shares: hydrocarbons 24.0, telecoms 20.9, mining 17.6, industry 13.1, construction 9.4, energy 7.4, fishing 5.6, services 2.0. data/clean/fdi_by_sector.csv still carries the old net-FDI framing for six of these numbers. Three sentences on pages outside section 6, and s7-sez-regime, still use the old shares.
+
+## What to change
+1. analysis/s7/zones_restrictions.py (chart s7-sez-regime) and analysis/s7/check_numbers.py: stop reading data/clean/fdi_by_sector.csv. Read data/clean/fdi_sector_flows.csv with shares over the 1,694.6 billion debt-inflow total, and say debt inflows (intercompany loans), not net FDI, in the chart's title, note and takeaway. Decide where fishing and services fall against the 2017 SEZ law's target list from the law text already in the repo (do not guess). If the law does not settle it, say so in the chart note. Keep any `pending_clearance` the chart already carries (G1.9).
+2. content/s7.md: the sentence around line 125 ("50% of net FDI inflows, and industry took 11%") must match the rebuilt s7-sez-regime. Around line 142 (cites s6-flows-by-sector): 35.9% "of net FDI" and 32.6% become 41.6% "of FDI debt inflows" and 37.8%. Around line 160: "took 35.9% of net FDI in 2024, and hydrocarbons alone took 20.7%" becomes "took 41.6% of 2024 FDI debt inflows, and hydrocarbons alone took 24.0%".
+3. content/home.md around line 102 (cites s6-fdi-motives): "Extractives took 35.9% of net FDI in 2024, and telecoms, construction and energy took 32.6%." Suggested: "Extractives took 41.6% of 2024 FDI debt inflows, the loans foreign parents made to their affiliates, and telecoms, construction and energy took 37.8%." This one-sentence home edit is outside your usual lane and allowed for this task only. Check the sentence still reads well with the paragraph around it (the paragraph before it already explains the loans).
+4. Every number you write must be in the chart the sentence cites. Confirm 41.6 and 37.8 are in the cited s6 charts before using them. If one is not, cite the chart that has it or tell the orchestrator.
+
+## Original task text (WORKFLOW.md T2.8 Trade policy, for context)
+- MFN applied average 12.0% vs peers (common ECOWAS tariff), bound vs applied, peaks above the 30% binding.
+- Agreements table with year in force and scope.
+- Integration stage of each bloc: WAEMU customs union plus monetary union, ECOWAS customs union (common tariff since 2015), AfCFTA free trade area, ratified but not yet trading.
+- NTMs (2012, flagged old).
+- Investment treaties: data/clean/policy_bits.csv (UNCTAD IIA Navigator, saved Nov 8): 29 BITs, 21 in force, plus 15 treaties with investment provisions.
+- SEZs (2017 law).
+- Restrictions and controversies.
+- Official-text facts carry `pending_clearance` (G1.9).
+- Done when rows 7.1 to 7.7 are answered.
+
+Rules for every analyst:
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rubric rows (RUBRIC-CHECKLIST.md)
+- 7.6 SEZs / export processing zones and their role in FDI. Status draft. Where: s7-sez-regime (pending G1.9), s7-bits-fdi-sources.
+- The home page's FDI headline finding (the "Senegal at a glance" and five headline findings page) must stay consistent with section 6.
+
+## DECISIONS.md items that apply
+- G1.3: World Bank WDI GDP for every "% of GDP", including FDI.
+- G1.9: official texts (including Senegal's Journal officiel via FAOLEX) for dates and legal status only, pending Ramondo. Facts from them carry `pending_clearance` with the approved fallback.
+- D8: FDI motive grouping covers BCEAO's six sector names only. Fishing and services are "not assigned to a motive" until Cayden decides. Do not assign them a motive.
+- D11: no internal ids (G1.x, T1.x, task ids) in chart text or page text. Plain words.
+
+## done_when
+charts/s7-sez-regime reads data/clean/fdi_sector_flows.csv with shares over the 1,694.6 billion debt-inflow total and says debt inflows, content/s7.md lines around 142 and 160 and content/home.md line around 102 use the new shares (extractives 41.6%, telecoms, construction and energy 37.8%, hydrocarbons 24.0%) and say debt inflows, check_content.py and check_cited_numbers.py on s7 and home show no new misses (s7 keeps only its known WTO paragraph-number leads), analysis/s7/run_all.py gives byte-identical output twice, s7 check_numbers passes, find_internal_ids.py clean, validator passes.
+
+## Task notes
+Added Nov 25 by the orchestrator. Suggested wording is in reviews/fix/F-20261125-8.md. **Do not edit analysis/s6, scripts/, app/ or data/.** Known pre-existing check_cited_numbers misses on s7 that are not yours: the WTO paragraph-number leads, and lines around 93 (3.26, 3.28) and 166 (2.8). Report whether they are still there, but you need not fix them. If you see an easy, correct fix for them inside content/s7.md, note it in your progress file for the orchestrator rather than making it.
+
+## Running alongside you this round
+F-20261125-12 (data-puller) is changing scripts/t14_fdi/clean_fdi.py, data/clean/fdi_by_source.csv, data/clean/fdi_by_sector.csv (relabeled text, same columns) and data/MANIFEST.csv at the same time. Stop reading fdi_by_sector.csv. analysis/s7/investment.py reads fdi_by_source.csv. The latest official year 2022 has no zero rows, so no s7 change is expected, but the file is gaining reported-zero rows plus a flag column. If your byte-identical check or s7 check_numbers changes between runs because that file changed underneath you, re-run both at the end and say in the progress file which differences came from the data change and which from yours. If your s7 build reads source text from data/MANIFEST.csv, re-run your determinism check at the end as well.
+
+## How to work
+- Run Python with `.venv/bin/python`. Shell prompts cannot be approved during a queue round, so prefer simple single commands with no shell variables or loops. If you need a multi-step script, save it under reviews/fix/scratch/ and run it.
+- Checks to run at the end: `.venv/bin/python scripts/validate_charts.py`, `.venv/bin/python scripts/check_content.py s7`, `.venv/bin/python scripts/check_content.py home`, `.venv/bin/python scripts/check_cited_numbers.py s7`, `.venv/bin/python scripts/check_cited_numbers.py home`, `.venv/bin/python scripts/find_internal_ids.py`, `.venv/bin/python analysis/s7/check_numbers.py`, and run analysis/s7/run_all.py twice and confirm byte-identical output.
+- Plain-English site text: short sentences, no em dashes, no semicolons.
+- Finish with a short final report in the progress file: files changed, each done_when item with pass/fail, AI-check candidates, and anything left for the orchestrator or Cayden.
+```

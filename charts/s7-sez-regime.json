@@ -107,8 +107,13 @@
    "retrieved": "2026-11-07"
   },
   {
-   "name": "BCEAO, balance of payments and international investment position of Senegal, 2024",
+   "name": "BCEAO, balance of payments and international investment position of Senegal, 2024: FDI debt inflows by sector (PDF p.44 and p.45)",
    "url": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "Senegal, Loi 2017-06 on special economic zones (Journal officiel via FAOLEX)",
+   "url": "https://faolex.fao.org/docs/pdf/sen165640.pdf",
    "retrieved": "2026-11-07"
   },
   {
@@ -122,8 +127,8 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "Most terms are from the WTO Trade Policy Review (2017), Senegal annex, so they describe the rules in 2017. That review gives the zones' terms but no count of zone firms, jobs, exports or investment. Of the numbers of firms, jobs or exports and the CFAF amounts in its Senegal annex, only two concern a zone, and both are minimum requirements for firms (CFAF 100 million and 150 direct jobs). Its table of tax exemptions (Table 3.3, 2009 to 2013) has no line for the zones. No approved source we hold measures FDI in the zones, in 2017 or since. The only sector data on FDI are the BCEAO's 2024 net inflows, which section 6 charts: hydrocarbons and mining took 36% and industry 11%, with 20% not broken down. The domestic-sales tax, the export-threshold rule and the AfCFTA rule come from official texts, which are pending the professor's clearance of official sources.",
- "takeaway": "Senegal has offered export zones since the 1970s and replaced its one-zone 2007 scheme with a broader zone law in January 2017 (a 15% corporate tax and duty-free inputs for up to 25 years). No approved source counts the firms in the zones or measures their FDI. In 2024, hydrocarbons, mining, construction and energy, none of them on the zone law's target list, took 50% of net FDI inflows and industry 11%, so the zones cannot have been the main destination of foreign investment.",
+ "note": "Most terms are from the WTO Trade Policy Review (2017), Senegal annex, so they describe the rules in 2017. That review gives the zones' terms but no count of zone firms, jobs, exports or investment. Of the numbers of firms, jobs or exports and the CFAF amounts in its Senegal annex, only two concern a zone, and both are minimum requirements for firms (CFAF 100 million and 150 direct jobs). Its table of tax exemptions (Table 3.3, 2009 to 2013) has no line for the zones. No approved source we hold measures FDI in the zones, in 2017 or since. The only sector split of FDI into Senegal, charted in section 6, is the BCEAO's 2024 FDI debt inflows, the intercompany loans from foreign parent companies and other group firms to their Senegalese affiliates. The BCEAO splits all 1,694.6 billion CFA francs of these loans across eight sectors, but not equity, the rest of FDI. We count hydrocarbons, mining, construction and energy (58.4% together) as off the zone law's target list. Telecoms (20.9%) and industry (13.1%) are not in that group, because the list names information technology and manufacturing. Nor are fishing (5.6%) and services (2.0%), because the list names agribusiness and medical services, which may cover part of them. According to the zone law itself (Law 2017-06), services in general are a target as well, and the law names agribusiness without defining it, so it does not settle whether fishing counts (pending clearance). The law's own target list, the domestic-sales tax, the export-threshold rule and the AfCFTA rule come from official texts, which are pending the professor's clearance of official sources.",
+ "takeaway": "Senegal has offered export zones since the 1970s and replaced its one-zone 2007 scheme with a broader zone law in January 2017 (a 15% corporate tax and duty-free inputs for up to 25 years). No approved source counts the firms in the zones or measures their FDI. In 2024, hydrocarbons, mining, construction and energy, none of them on the zone law's target list, took 58.4% of FDI debt inflows (intercompany loans) and industry 13.1%, so the zones cannot have taken most of these loans.",
  "rubric_rows": [
   "7.6"
  ],
