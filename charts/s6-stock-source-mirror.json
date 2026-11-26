@@ -51,7 +51,7 @@
    [
     "Indonesia",
     "144.2",
-    "not reported",
+    "0.0",
     ""
    ],
    [
@@ -115,7 +115,7 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "Both columns are IMF DIP for the end of 2022: official (reported by Senegal) and derived (reported by each partner). 'Confidential' means the partner reports a figure but does not publish it. 'Not reported' means no figure. The two sides can differ because of confidentiality, different valuation, and because a firm may route its stake through a holding company in a third economy. Senegal's 2022 report is its latest.",
+ "note": "Both columns are IMF DIP for the end of 2022: official (reported by Senegal) and derived (reported by each partner). 'Confidential' means the partner reports a figure but does not publish it. 'Not reported' means no figure. A 0.0 is a reported zero, not a small figure rounded down: Indonesia reports zero for the end of 2022. The two sides can differ because of confidentiality, different valuation, and because a firm may route its stake through a holding company in a third economy. Senegal's 2022 report is its latest.",
  "takeaway": "For the end of 2022, Senegal records 12,074.4 million US dollars of FDI but its partners report only 4,540.2 million. Of the three largest investors in Senegal's report, the United Kingdom and Australia keep their figures confidential, and the Netherlands reports 18.1 million against Senegal's 1,171.0 million, a gap that fits UNCTAD's description of it as an investment hub.",
  "rubric_rows": [
   "6.2"

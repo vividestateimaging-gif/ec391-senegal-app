@@ -13,7 +13,7 @@
   2021,
   2022
  ],
- "zeros_kept": false,
+ "zeros_kept": true,
  "official_total": 12074.4129,
  "official_not_specified": 2095.982,
  "official_not_specified_share": 17.3589,
@@ -497,8 +497,8 @@
   },
   "IDN": {
    "official": 144.1536,
-   "derived": null,
-   "derived_text": "not reported"
+   "derived": 0.0,
+   "derived_text": "0.0"
   },
   "USA": {
    "official": 142.072,
@@ -552,6 +552,9 @@
    ],
    "value_years": [
     2017
+   ],
+   "zero_years": [
+    2015
    ]
   },
   "AUS": {
@@ -572,6 +575,10 @@
    ],
    "value_years": [
     2024
+   ],
+   "zero_years": [
+    2010,
+    2011
    ]
   },
   "FRA": {
@@ -593,7 +600,17 @@
     2022,
     2023,
     2024
-   ]
+   ],
+   "zero_years": []
   }
+ },
+ "trend_zero_points": {
+  "AUS": [
+   2011,
+   2012
+  ],
+  "NLD": [
+   2012
+  ]
  }
 }

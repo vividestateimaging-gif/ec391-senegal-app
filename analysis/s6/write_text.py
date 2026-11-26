@@ -161,6 +161,19 @@ mx = inf["unctad_max_diff"]
 ov = ins["overlap"]
 re_ = rk["rule_effect"]
 mir = src["mirror"]
+
+
+def own_figure(k: str, v: dict) -> str:
+    """'The United Kingdom's own figure is confidential in ..., reported as zero in 2015 and published in 2017.'
+    A value the IMF publishes as zero is kept apart from a published figure."""
+    parts = [f"confidential in {c.years_text(v['confidential_years'])}"]
+    if v["zero_years"]:
+        parts.append(f"reported as zero in {c.years_text(v['zero_years'])}")
+    if v["value_years"]:
+        parts.append(f"published in {c.years_text(v['value_years'])}")
+    return f"{c.poss(k, cap=True)} own figure is {c.names_list(parts)}."
+
+
 dq = [
     f"- GDP basis: every share of GDP uses WDI GDP. UNCTAD's own published % of GDP for Senegal differs by "
     f"{c.DIFF_PTS:g} points or more in {c.years_text(inf['unctad_differs_years'])}, most in {mx['year']} "
@@ -180,9 +193,7 @@ dq = [
     f"{f(src['official_total'])} million. Each chart names its source.",
     f"- Mirror data: for {src['mirror_year']} partners report {f(src['derived_same_year_total'])} million US dollars against "
     f"Senegal's {f(src['official_total'])} million. "
-    + " ".join(f"{c.poss(k, cap=True)} own figure is confidential in {c.years_text(v['confidential_years'])}"
-               + (f" and published in {c.years_text(v['value_years'])}." if v['value_years'] else ".")
-               for k, v in src["derived_flags_big3"].items() if v["confidential_years"])
+    + " ".join(own_figure(k, v) for k, v in src["derived_flags_big3"].items() if v["confidential_years"])
     + f" In {src['derived_year']} Australia reports {f(src['australia_derived_last'])} million, against "
     f"{f(mir['AUS']['official'])} million in Senegal's {src['mirror_year']} report, so the gap is not only confidentiality. "
     f"The Netherlands reports {f(mir['NLD']['derived'])} million against {f(mir['NLD']['official'])} million.",

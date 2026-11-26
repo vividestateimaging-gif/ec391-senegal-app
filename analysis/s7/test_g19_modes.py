@@ -1,12 +1,16 @@
 """Test the G1.9 switch without touching charts/ or the real facts: build section 7 in 'cleared' and 'rejected'
 mode into a scratch folder inside analysis/s7/, check the outputs, then delete the scratch folder.
 
-Checks per mode: every chart passes scripts/validate_charts.py's own check(), no text says "pending clearance",
-no chart carries pending_clearance, and in 'rejected' mode no chart cites an official-text domain (G1.9).
+First it checks that SCRIPTS below is run_all.py's build list, in the same order. The list is read from run_all.py's
+source without running it, so a script added to the build cannot be left out of this test without a FAIL that says so.
+Checks per mode: every chart passes scripts/validate_charts.py's own check(), no text says "pending clearance" or
+"pending the professor", no chart carries pending_clearance, and in 'rejected' mode no chart cites an official-text
+domain (G1.9).
 Run: .venv/bin/python analysis/s7/test_g19_modes.py
 """
 from __future__ import annotations
 
+import ast
 import json
 import pathlib
 import runpy
@@ -20,11 +24,32 @@ import common as c  # noqa: E402
 
 validator = runpy.run_path(str(ROOT / "scripts" / "validate_charts.py"))
 OFFICIAL = ("ecowas.int", "au.int", "au-afcfta.org", "ustr.gov", "govinfo.gov", "faolex.fao.org")
-SCRIPTS = ("brief_facts.py", "tariffs.py", "agreements.py", "ntm.py", "investment.py", "zones_restrictions.py",
-           "write_text.py")
+SCRIPTS = ("brief_facts.py", "tpr_facts.py", "tariffs.py", "agreements.py", "ntm.py", "investment.py",
+           "zones_restrictions.py", "write_text.py")
+
+
+def build_order(path: pathlib.Path) -> tuple:
+    """The scripts run_all.py runs, in order: its one tuple or list literal whose items are all '.py' names."""
+    lists = [tuple(e.value for e in node.elts) for node in ast.walk(ast.parse(path.read_text(encoding="utf-8")))
+             if isinstance(node, (ast.Tuple, ast.List)) and node.elts
+             and all(isinstance(e, ast.Constant) and isinstance(e.value, str) and e.value.endswith(".py")
+                     for e in node.elts)]
+    if len(lists) != 1:
+        sys.exit(f"FAIL expected one list of scripts in {path.name}, found {len(lists)}. Update build_order().")
+    return lists[0]
+
+
+order = build_order(HERE / "run_all.py")
+if SCRIPTS != order:
+    print(f"FAIL SCRIPTS is not run_all.py's build order. Copy run_all.py's list into SCRIPTS.\n"
+          f"  this test:  {', '.join(SCRIPTS)}\n  run_all.py: {', '.join(order)}\n\n1 failure(s)")
+    sys.exit(1)
+print(f"PASS SCRIPTS matches run_all.py's build order ({len(SCRIPTS)} scripts)")
 scratch = HERE / "_g19_test"
 fails = 0
 real = (c.CHARTS, c.FACTS_DIR, c.OUT, c.G19_STATUS)
+# Start from an empty folder, so facts files left by an interrupted run cannot stand in for a script that did not run.
+shutil.rmtree(scratch, ignore_errors=True)
 try:
     for mode in ("cleared", "rejected"):
         d = scratch / mode
@@ -41,7 +66,7 @@ try:
             ch = json.loads(f.read_text(encoding="utf-8"))
             blob = json.dumps(ch, ensure_ascii=False)
             bad = list(errs)
-            if "pending clearance" in blob:
+            if "pending clearance" in blob or "pending the professor" in blob:
                 bad.append("text still says pending clearance")
             if ch.get("pending_clearance"):
                 bad.append(f"pending_clearance field {ch['pending_clearance']}")

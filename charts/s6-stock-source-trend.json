@@ -58,8 +58,8 @@
      2022
     ],
     "y": [
-     null,
-     null,
+     0.0,
+     0.0,
      null,
      22.5808,
      null,
@@ -123,7 +123,7 @@
     ],
     "y": [
      84.5173,
-     null,
+     0.0,
      null,
      25.6292,
      null,
@@ -208,7 +208,7 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "IMF DIP, official data reported by Senegal, by immediate investor. Senegal did not report for 2013 and 2015, so the lines break there. An economy with no point in a year has no separate figure that year: it was not listed, or reported as zero. Shares are of the total for all economies (1,227.4 million US dollars in 2011, 12,074.4 million in 2022).",
+ "note": "IMF DIP, official data reported by Senegal, by immediate investor. Senegal did not report for 2013 and 2015, so the lines break there. In the years it reported, an economy with no point was not listed separately, and a point at zero is a figure Senegal reported as zero (Australia in 2011-2012 and the Netherlands in 2012). Shares are of the total for all economies (1,227.4 million US dollars in 2011, 12,074.4 million in 2022).",
  "takeaway": "France's holdings grew from 546 million US dollars in 2011 to 1,818 million in 2022, but its share fell from 44.5% to 15.1%. During the debt-financed oil and gas build-up from 2019 to 2022, the United Kingdom's holdings rose from 769 to 2,405 million and Australia's from 60 to 2,075 million, and the Netherlands and Mauritius, not listed separately in 2019, reached 1,171 and 541 million.",
  "rubric_rows": [
   "6.2",

@@ -89,8 +89,9 @@ def main() -> None:
     blocs_d = bloc_members(der_last)
     o_vals = {k: v for k, v in o["values"].items() if v is not None}
     d_vals = {k: v for k, v in d["values"].items() if v is not None}
-    o_top = sorted(o_vals, key=lambda k: -o_vals[k])[:TOP]
-    d_top = sorted(d_vals, key=lambda k: -d_vals[k])[:TOP]
+    # the largest destinations: a value the IMF publishes as zero (flag "reported zero") is never among them
+    o_top = sorted([k for k in o_vals if o_vals[k] != 0], key=lambda k: -o_vals[k])[:TOP]
+    d_top = sorted([k for k in d_vals if d_vals[k] != 0], key=lambda k: -d_vals[k])[:TOP]
     o_bloc = sum(v for k, v in o_vals.items() if k in blocs)
     d_bloc = sum(v for k, v in d_vals.items() if k in blocs_d)
     # which of the partners' largest destinations Senegal's own report does not list at all

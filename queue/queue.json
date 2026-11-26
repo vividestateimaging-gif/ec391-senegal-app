@@ -400,7 +400,9 @@
     "F-20261125-12",
     "F-20261125-13",
     "F-20261125-14",
-    "F-20261125-15"
+    "F-20261125-15",
+    "F-20261125-16",
+    "F-20261125-17"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.1",
@@ -439,7 +441,9 @@
     "F-20261125-12",
     "F-20261125-13",
     "F-20261125-14",
-    "F-20261125-15"
+    "F-20261125-15",
+    "F-20261125-16",
+    "F-20261125-17"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.2",
@@ -478,7 +482,9 @@
     "F-20261125-12",
     "F-20261125-13",
     "F-20261125-14",
-    "F-20261125-15"
+    "F-20261125-15",
+    "F-20261125-16",
+    "F-20261125-17"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.3",
@@ -1071,9 +1077,9 @@
    "not_before": null,
    "workflow_ref": "reviews/fix/F-20261125-8.md (IMF zeros), reviews/verify-report.md section 3",
    "done_when": "s6-stock-source-trend and s6-stock-by-source show reported IMF zeros as zeros and keep gaps for partners not listed, their notes no longer say a gap may be a zero (unless some gaps still are), analysis/s6/run_all.py byte-identical twice, s6 check_numbers passes, check_content.py and check_cited_numbers.py pass on s6, find_internal_ids.py clean, validator passes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Nov 25 18:35 from F-20261125-12: data/clean/fdi_by_source.csv now has a 'flag' column, with 'reported zero' on IMF values published as 0.0. Expected effect: s6-stock-source-trend gains three zero points (Australia 2011 and 2012, Netherlands 2012) and Indonesia's partners'-view 2024 bar in s6-stock-by-source becomes 0. Poland's 2019 zero is outside the trend's five economies. Details in reviews/fix/F-20261125-12.md. Added Nov 25 by the orchestrator, the last done_when item of F-20261125-8. F-20261125-8 said a plain rebuild should show the zeros with no code change once the clean file keeps them. Check that, and fix the two chart notes. Do not edit scripts/, app/ or data/. Keep a progress file at reviews/fix/F-20261125-14.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-14.md."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Done Wed Nov 25 (attempt 1). Australia 2011 and 2012 and Netherlands 2012 now plot at zero in s6-stock-source-trend, Indonesia's partners'-view 2024 bar in s6-stock-by-source is 0, unlisted partners stay gaps. F-20261125-8's 'no code change needed' held only in part: s6-stock-source-mirror also changed (Indonesia 2022 'not reported' became 0.0), the takeaways line called zeros 'published', content/s6.md (hand-written) still said a gap may be a zero, and the zeros_kept switch tested values, not the flag. sources.py now reads the flag, stops if a 0.0 and the flag disagree, keeps zeros out of every 'largest' list, and each note says what a gap means and names the zeros. outward.py same rule (no output change). write_text.py and content/s6.md data-notes line updated. check_numbers.py re-derives every zero and gap. Orchestrator checks: validator 143/143, check_content s6 clean, check_cited_numbers s6 334 numbers 0 misses, s6 check_numbers 0 failed, find_internal_ids clean, npm run build passes, changes stayed in allowed files. Agent: run_all byte-identical on three runs. Open: a zero bar is invisible on screen (F-20261125-16). 3 AI-CHECK candidates in reviews/ai-checks/F-20261125-14.md. EARLIER NOTES: Nov 25 18:35 from F-20261125-12: data/clean/fdi_by_source.csv now has a 'flag' column, with 'reported zero' on IMF values published as 0.0. Expected effect: s6-stock-source-trend gains three zero points (Australia 2011 and 2012, Netherlands 2012) and Indonesia's partners'-view 2024 bar in s6-stock-by-source becomes 0. Poland's 2019 zero is outside the trend's five economies. Details in reviews/fix/F-20261125-12.md. Added Nov 25 by the orchestrator, the last done_when item of F-20261125-8. F-20261125-8 said a plain rebuild should show the zeros with no code change once the clean file keeps them. Check that, and fix the two chart notes. Do not edit scripts/, app/ or data/. Keep a progress file at reviews/fix/F-20261125-14.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-14.md."
   },
   {
    "id": "F-20261125-15",
@@ -1086,9 +1092,39 @@
    "not_before": null,
    "workflow_ref": "reviews/fix/F-20261125-13.md (For the orchestrator 1 and 2)",
    "done_when": "analysis/s7/test_g19_modes.py lists tpr_facts.py after brief_facts.py and passes in both cleared and rejected modes and leaves the repo unchanged after it runs, content/s7.md around line 93 has the sentences that cite the WTO review by link in their own paragraph so check_cited_numbers.py s7 no longer reports 3.26 or 3.28 there (line 166 may stay), no other wording or number on the page changes, analysis/s7/run_all.py byte-identical twice, s7 check_numbers passes, check_content.py s7 clean, find_internal_ids.py clean, validator passes",
+   "status": "done",
+   "attempts": 1,
+   "notes": "Done Wed Nov 25 (attempt 1). test_g19_modes.py lists tpr_facts.py after brief_facts.py, checks its list matches run_all.py's (fails on drift), empties its scratch folder first, and also fails on 'pending the professor' leaking into cleared mode. Passes in cleared and rejected modes (17 charts each, 0 failures), repo unchanged after it runs. content/s7.md: one space at line 93 became a blank line, no other change (orchestrator read the diff). check_cited_numbers s7: 356 numbers, 1 miss (the known para 2.8, now line 168). Orchestrator checks: validator 143/143, check_content s7 clean, s7 check_numbers 0 failed, test_g19_modes 0 failures, find_internal_ids clean. Lines after 93 moved down by 2. The licensing paragraph is rubric row 7.4, not 7.5 as the brief said. 3 AI-CHECK candidates in reviews/ai-checks/F-20261125-15.md. EARLIER NOTES: Added Nov 25 18:35 by the orchestrator from F-20261125-13. The test has been broken since F-20261125-4 added tpr_facts.py to run_all.py but not to the test. F-20261125-13 says a copy with the one-line fix passes in both modes. Do not edit scripts/, app/, data/ or analysis/s6. F-20261125-14 rebuilds section 6 in the same round. Keep a progress file at reviews/fix/F-20261125-15.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-15.md."
+  },
+  {
+   "id": "F-20261125-16",
+   "title": "App: make zero values visible in bar and line charts",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "app-builder",
+   "model": "opus",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "reviews/fix/F-20261125-14.md (For the orchestrator)",
+   "done_when": "a chart value of exactly 0 is visibly different from a missing value on screen in bar charts (for example a thin marker or a '0' label at the axis) and stays a point at zero in line charts, checked on s6-stock-by-source (Indonesia, partners' view 2024) and s6-stock-source-trend (Australia 2011 and 2012), missing values (null) still draw nothing, no chart JSON, analysis or content file changed, npm run build passes, validator passes",
    "status": "todo",
    "attempts": 0,
-   "notes": "Added Nov 25 18:35 by the orchestrator from F-20261125-13. The test has been broken since F-20261125-4 added tpr_facts.py to run_all.py but not to the test. F-20261125-13 says a copy with the one-line fix passes in both modes. Do not edit scripts/, app/, data/ or analysis/s6. F-20261125-14 rebuilds section 6 in the same round. Keep a progress file at reviews/fix/F-20261125-15.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-15.md."
+   "notes": "Added Nov 25 19:19 by the orchestrator from F-20261125-14: the app draws bars without value labels, so Indonesia's reported zero looks exactly like a missing bar. The s6 notes already explain it in words. Fix in app/src/lib/figure.ts (or wherever bar traces are built), for every chart, not just s6. Do not edit analysis/, charts/, content/, data/ or scripts/. F-20261125-17 (section 4) may run in the same round. Keep a progress file at reviews/fix/F-20261125-16.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-16.md."
+  },
+  {
+   "id": "F-20261125-17",
+   "title": "Section 4: draw zero fuel shares as zeros in s4-fuel-share",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "fable",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "reviews/verify-report.md (s4-fuel-share row, line 235, and check row 896)",
+   "done_when": "the 9 points where BACI shows exports with zero fuel (GNB 2007, 2008, 2016, 2017, 2023 and the rest listed in verify-report row 896) are 0.0 in s4-fuel-share, not gaps, true gaps (no exports) stay null, the note says which, analysis/s4/run_all.py (or the s4 build) byte-identical twice, s4 check_numbers passes with a check that re-derives the zeros, check_content.py and check_cited_numbers.py s4 pass, find_internal_ids.py clean, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 25 19:19 by the orchestrator: the T5.1 verify report's only open s4 observation, not queued before. First check why rca.py writes 0.0 as a gap (for example a log axis, or a divide that drops zeros). If a zero cannot be drawn for a good reason, say so in the note instead. Do not edit scripts/, app/, data/ or other sections. F-20261125-16 (app-builder) may run in the same round. Keep a progress file at reviews/fix/F-20261125-17.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-17.md."
   }
  ]
 }

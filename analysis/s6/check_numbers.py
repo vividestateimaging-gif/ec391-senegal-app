@@ -166,6 +166,125 @@ def main() -> int:
               & (fb["year"] == 2024) & (fb["counterpart_iso3"] == "FRA")]["value"].iloc[0]
     check("France's own OECD report matches the IMF derived figure (2024)", abs(oecd - fra) < 1.0, f"{oecd:.1f} vs {fra:.1f}")
 
+    # --- reported zeros. The clean file keeps the positions the IMF publishes as 0.0, flagged "reported zero". The
+    # charts must draw them as 0, keep a gap where a partner has no row, and their notes must say which is which.
+    rz = "reported zero"
+    imf = fb[fb["source"].str.startswith("IMF DIP")]
+    sen_imf = imf[imf["iso3"] == "SEN"]
+    check("clean file: every Senegal IMF 0.0 carries the 'reported zero' flag, and the flag sits on nothing else",
+          bool(((sen_imf["value"] == 0) == (sen_imf["flag"] == rz)).all()))
+    check("facts: zeros_kept is true, as the clean file's flag says", src["zeros_kept"] is True and bool((imf["flag"] == rz).any()))
+
+    def cells(measure: str, data_type: str, year: int) -> dict:
+        """Senegal's IMF DIP economy rows for one view and year: partner -> 'zero', 'confidential' or the value."""
+        d = fb[(fb["iso3"] == "SEN") & fb["source"].str.startswith("IMF DIP") & (fb["measure"] == measure)
+               & fb["data_type"].str.startswith(data_type) & (fb["year"] == year) & (fb["counterpart_type"] == "economy")
+               & fb["counterpart_iso3"].notna()]
+        return {r.counterpart_iso3: ("zero" if r.flag == rz else "confidential" if isinstance(r.flag, str)
+                                     and "confidential" in r.flag else float(r.value)) for r in d.itertuples()}
+
+    def matches(y, cell) -> bool:
+        """A chart value against the clean file: 0 for a reported zero, a gap for no row or a confidential figure."""
+        if cell is None or cell == "confidential":
+            return y is None
+        return y == 0 if cell == "zero" else close(y, cell, 0.001)
+
+    def after(text: str, lead: str) -> str:
+        return text.split(lead, 1)[1].split(". ", 1)[0] if lead in text else ""
+
+    # trend: Senegal's own reports, five largest investors
+    tr = chart("s6-stock-source-trend")
+    rep_years = sorted(int(y) for y in dip.loc[dip["data_type"].str.startswith("official"), "year"].unique())
+    tz, gaps, bad = {}, [], []
+    for s in [s for s in tr["data"]["series"] if s.get("iso3")]:
+        for x, y in zip(s["x"], s["y"]):
+            cell = cells("inward_position", "official", x).get(s["iso3"]) if x in rep_years else None
+            if not matches(y, cell):
+                bad.append((s["iso3"], x, y, cell))
+            if cell == "zero":
+                tz.setdefault(s["iso3"], []).append(x)
+            elif cell is None and x in rep_years:
+                gaps.append((s["iso3"], x))
+    print(f"info trend: reported zeros drawn as 0 {tz}, gaps for partners not listed {gaps}")
+    check("trend: every point matches the clean file (0 for a reported zero, a gap where the partner has no row)",
+          not bad, str(bad[:5]))
+    check("trend: facts trend_zero_points are the clean file's reported zeros", src.get("trend_zero_points") == tz,
+          f"{src.get('trend_zero_points')} vs {tz}")
+    tn = tr["note"]
+    zs = after(tn, "a point at zero is a figure Senegal reported as zero")
+    named = all(s["name"] in zs and all(str(x) in zs for x in tz[s["iso3"]]) for s in tr["data"]["series"]
+                if s.get("iso3") in tz)
+    check("trend note: a gap means not listed (never 'or reported as zero'), and it names each zero point",
+          "an economy with no point was not listed separately" in tn and "or reported as zero" not in tn
+          and (named and bool(zs)) == bool(tz), zs)
+
+    # stock by source: Senegal's latest report and the partners' latest reports, top economies of each
+    bs = chart("s6-stock-by-source")
+    nm6 = {t["iso3"]: t["name"] for t in src["official_top"] + src["derived_top"]}
+    cats = list(dict.fromkeys([t["iso3"] for t in src["official_top"]] + [t["iso3"] for t in src["derived_top"]]))
+    s_off, s_der = bs["data"]["series"]
+    oc = cells("inward_position", "official", src["official_year"])
+    dc = cells("inward_position", "derived", src["derived_year"])
+    bad = [(k, i) for i, k in enumerate(cats) if s_off["x"][i] != nm6[k]]
+    bad += [(view, k, ser["y"][i], cl.get(k)) for i, k in enumerate(cats)
+            for view, ser, cl in (("official", s_off, oc), ("derived", s_der, dc)) if not matches(ser["y"][i], cl.get(k))]
+    check("by-source: every bar matches the clean file (0 for a reported zero, none where no row or confidential)",
+          not bad, str(bad[:5]))
+
+    def top_n(cl: dict, n: int) -> list[str]:
+        vals = {k: v for k, v in cl.items() if isinstance(v, float) and v != 0}
+        return sorted(vals, key=lambda k: -vals[k])[:n]
+
+    check("by-source: top economies recomputed, no reported zero among them",
+          [t["iso3"] for t in src["official_top"]] == top_n(oc, len(src["official_top"]))
+          and [t["iso3"] for t in src["derived_top"]] == top_n(dc, len(src["derived_top"]))
+          and all(t["value"] != 0 for t in src["official_top"] + src["derived_top"]))
+    zero_bars = [k for k in cats if oc.get(k) == "zero" or dc.get(k) == "zero"]
+    bz = after(bs["note"], "A figure of zero shows no bar either:")
+    print(f"info by-source: zero bars {zero_bars}, note says '{bz.strip()}'")
+    check("by-source note: a missing bar means not listed or confidential, and it names each zero bar",
+          "A missing bar means that view has no figure for the economy: it is not listed, or its figure is confidential."
+          in bs["note"] and "reported as zero, or confidential" not in bs["note"]
+          and all(nm6[k] in bz for k in zero_bars) and bool(bz) == bool(zero_bars), bz)
+
+    # mirror table: Senegal's latest report against each partner's report for the same year
+    mr = chart("s6-stock-source-mirror")
+    mc = cells("inward_position", "derived", src["mirror_year"])
+    bad, mz = [], []
+    for row, k in zip(mr["data"]["rows"], src["mirror"]):
+        cl = mc.get(k)
+        want = ("confidential" if cl == "confidential" else "not reported" if cl is None else "0.0" if cl == "zero"
+                else f"{cl:,.1f}")
+        if row[2] != want:
+            bad.append((k, row[2], want))
+        if cl == "zero":
+            mz.append(row[0].split(" (")[0])
+    mzs = after(mr["note"], "A 0.0 is a reported zero")
+    print(f"info mirror: partners reporting zero {mz}")
+    check("mirror: partner column matches the clean file (0.0 for a reported zero, 'not reported' where no row)",
+          not bad, str(bad[:5]))
+    check("mirror note: names each partner that reports zero", all(n in mzs for n in mz) and bool(mzs) == bool(mz), mzs)
+
+    # the big three's own reports by year: a reported zero is kept apart from a published figure
+    for k, v in src["derived_flags_big3"].items():
+        dk = dip[dip["data_type"].str.startswith("derived") & (dip["counterpart_iso3"] == k)]
+        z = sorted(int(y) for y in dk.loc[dk["flag"] == rz, "year"])
+        vy = sorted(int(y) for y, val, fl in zip(dk["year"], dk["value"], dk["flag"]) if pd.notna(val) and fl != rz)
+        check(f"{k}: years reported as zero {z} kept apart from years published {vy}",
+              v.get("zero_years") == z and v["value_years"] == vy, str(v))
+
+    # outward: no reported zero among the largest destinations, and bars match the clean file
+    out6 = facts("outward")
+    ob = chart("s6-outward-destinations")
+    ocats = list(dict.fromkeys([t["iso3"] for t in out6["official_top"]] + [t["iso3"] for t in out6["derived_top"]]))
+    ooc = cells("outward_position", "official", out6["official_year"])
+    odc = cells("outward_position", "derived", out6["derived_year"])
+    o_off, o_der = ob["data"]["series"]
+    bad = [(view, k) for i, k in enumerate(ocats) for view, ser, cl in (("official", o_off, ooc), ("derived", o_der, odc))
+           if not matches(ser["y"][i], cl.get(k))]
+    check("outward: bars match the clean file, and no reported zero is among the largest destinations",
+          not bad and all(t["value"] != 0 for t in out6["official_top"] + out6["derived_top"]), str(bad[:5]))
+
     # --- 6.3 sectors: Senegal's FDI debt inflows by sector, and the WAEMU-wide stock by sector
     sf = rd("fdi_sector_flows.csv")
     ds = sf[(sf["iso3"] == "SEN") & (sf["indicator"] == "fdi_inflow_debt_instruments_by_sector")]
@@ -273,6 +392,19 @@ def main() -> int:
     check("takeaways.md: no em dash, en dash or semicolon", not any(ch in tx for ch in ("—", "–", ";")))
     for row in ("6.1", "6.2", "6.3", "6.4", "6.5", "6.6", "6.7"):
         check(f"takeaways.md answers row {row}", f"| {row} " in tx)
+    # reported zeros in the text: the mirror-data line and the page's line on gaps
+    mline = next((ln for ln in tx.splitlines() if ln.startswith("- Mirror data:")), "")
+    zk = [k for k, v in src["derived_flags_big3"].items() if v.get("zero_years") and v["confidential_years"]]
+    check("takeaways.md: the mirror-data line keeps reported zeros apart from published figures",
+          mline.count("reported as zero in") == len(zk), f"{len(zk)} economies with zero years")
+    page = (ROOT / "content" / "s6.md").read_text(encoding="utf-8")
+    gap_line = next((ln for ln in page.splitlines() if "an investor with no point was not listed separately" in ln), "")
+    # tz: the trend's reported zeros, re-derived from the clean file above
+    tz_names = [s["name"] for s in chart("s6-stock-source-trend")["data"]["series"] if s.get("iso3") in tz]
+    check("content/s6.md: a gap means not listed, never 'or reported as zero', and the line names the trend's zeros",
+          "or reported as zero" not in page and "or reported as zero" not in tx and bool(gap_line)
+          and all(n in gap_line for n in tz_names)
+          and all(str(y) in gap_line for ys in tz.values() for y in ys), gap_line[:80])
 
     print(f"\n{fails} check(s) failed")
     return 1 if fails else 0

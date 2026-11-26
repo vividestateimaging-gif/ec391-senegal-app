@@ -665,3 +665,27 @@
   - Long inline Python was avoided. Queue updates ran from queue/scratch/round_20261125_1835_start.py and _end.py. One shell loop (listing Wave 1 report titles) was blocked and replaced by a Grep.
   - New task: F-20261125-15 (section-analyst, fix analysis/s7/test_g19_modes.py and split the s7 line 93 paragraph). T5.1 to T5.3 now also wait on it. 7 new AI-check candidates (3, 4).
   - Next round: F-20261125-14 and F-20261125-15. Then T5.1, T5.2 and T5.3.
+    - All 143 chart files pass the validator, and no internal task ids show up in site text.
+    - The number checks for sections 6 and 7 pass.
+    - Every number on the home page appears in a chart it cites.
+    - Section 7 still has the 3 old cases where a WTO paragraph number inside link text gets read as a figure.
+    - The app builds, and each agent changed only the files its task allowed.
+    
+    **New task F-20261125-15:** the section 7 test of the official-texts switch has been broken since an earlier fix. It also moves the section 7 sentences that link to the WTO review into their own paragraph, which clears two of those false flags. The three checkers now wait on it. Next round runs F-20261125-14 (redraw the section 6 charts so the zeros show) and F-20261125-15. Then the checkers run.
+    
+    **Needs you** (I updated `queue/NEEDS-YOU.md`):
+    1. Redeploy with `vercel deploy --prod --yes`. The live site is still the Nov 21 build.
+    2. Do the poppler step for F-20261125-10, then leave a note in `inbox/`.
+    3. New decision: the Methods page shows task ids in 598 of 660 manifest lines. Our no-ids decision (D11) only covers chart and page text. Say "clean the manifest too" or "leave it".
+    4. Write "Our take" on the AI-check candidates. This round added 7 more.
+    
+    One shell command was blocked because nobody can approve prompts during a round. I used a simpler search instead and nothing was lost. The prompt-log hook didn't report any errors.
+- 18:59 round 6 started
+  - 18:59 orchestrator entry (Wed Nov 25). Inbox empty, nothing left `running`. Ready: F-20261125-14 (section-analyst, opus) and F-20261125-15 (section-analyst, opus), launched together (builders only, each told the other's files).
+  - F-20261125-14: done. Australia 2011 and 2012 and Netherlands 2012 plot at zero in s6-stock-source-trend, Indonesia's partners'-view 2024 bar in s6-stock-by-source is 0, unlisted partners stay gaps. F-20261125-8's "no code change needed" held only in part: s6-stock-source-mirror also changed (Indonesia 2022 "not reported" became 0.0), the takeaways line called zeros "published", content/s6.md still said a gap may be a zero, and the zeros_kept switch tested values, not the flag. sources.py reads the flag and keeps zeros out of "largest" lists, outward.py same rule (no output change), write_text.py and the content/s6.md data-notes line updated, check_numbers.py re-derives every zero and gap.
+  - F-20261125-15: done. test_g19_modes.py lists tpr_facts.py, checks its list against run_all.py, empties its scratch folder first, fails on "pending the professor" in cleared mode. Passes in both modes, repo unchanged after. content/s7.md: one paragraph split at line 93, no other change (diff read). The licensing paragraph is rubric row 7.4, not 7.5 as the brief said.
+  - Orchestrator checks: validator 143/143, find_internal_ids clean, check_content s6 and s7 clean, check_cited_numbers s6 334 numbers 0 misses and s7 356 numbers 1 miss (the known para 2.8, now line 168), s6 and s7 check_numbers 0 failed, test_g19_modes 0 failures, npm run build passes. Git status after the agents showed changes only in each task's allowed files.
+  - Queue updates ran from queue/scratch/round_20261125_1859_start.py and _end.py. One check combining `cd app` with `git status` was blocked by the permission guard and replaced by single checks. An agent's absolute-path `.venv/bin/python` call was denied once.
+  - New tasks: F-20261125-16 (app-builder, opus, make zero values visible in bar charts, from F-20261125-14) and F-20261125-17 (section-analyst, fable, draw the 9 zero fuel shares in s4-fuel-share as zeros, verify-report row 896, not queued before). T5.1 to T5.3 now also wait on both. 6 new AI-check candidates (3, 3).
+  - Not queued: scripts/check_cited_numbers.py could skip numbers inside markdown link text (would clear the last s7 para 2.8 false lead). Low value, noted only.
+  - Next round: F-20261125-16 and F-20261125-17. Then T5.1, T5.2 and T5.3.

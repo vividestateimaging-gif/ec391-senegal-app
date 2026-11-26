@@ -5347,3 +5347,132 @@ F-20261125-12 (data-puller) is changing scripts/t14_fdi/clean_fdi.py, data/clean
 - Plain-English site text: short sentences, no em dashes, no semicolons.
 - Finish with a short final report in the progress file: files changed, each done_when item with pass/fail, AI-check candidates, and anything left for the orchestrator or Cayden.
 ```
+
+### 2026-11-25 18:59 | Cayden Khullar | human prompt | session fa6c28ed-c416-4c45-a163-ec33e36f430f
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-25 19:00 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261125-14 s6 IMF zeros | session fa6c28ed-c416-4c45-a163-ec33e36f430f
+
+```text
+You are running queue task **F-20261125-14: Rebuild section 6 so IMF zeros show as zeros** for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Fix round 1 of the T5.4 fix loop. Today is Wed Nov 25 2026. Attempt 1.
+
+Keep a progress file at `reviews/fix/F-20261125-14.md`. If it already exists, resume from it. Log candidate AI-CHECKS in `reviews/ai-checks/F-20261125-14.md`.
+
+## Read first
+`CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, `reviews/wave1/T1.4.md` (the Wave 1 FDI data report), `reviews/fix/F-20261125-8.md` (step 8, finding 2 and the "Data request" section: the IMF zeros item you are finishing), `reviews/fix/F-20261125-12.md` (what the data-puller changed: data/clean/fdi_by_source.csv now keeps IMF DIP zeros with flag "reported zero"), and `reviews/verify-report.md` section 3 (item 10). Then `analysis/s6/` (sources.py, common.py, check_numbers.py, write_text.py, run_all.py), `content/s6.md`, and `charts/s6-stock-source-trend.json` and `charts/s6-stock-by-source.json` as they stand.
+
+## What to do
+1. F-20261125-8 said a plain rebuild should show the zeros with no code change once the clean file keeps zeros, and that the two chart notes switch wording automatically through the `zeros_kept` switch in sources.py (facts sources.json). Check that claim, do not assume it. In particular, check how sources.py decides `zeros_kept`, and whether reading the new `flag` column (or the file now being 82,271 rows instead of 32,510) changes anything else, for example duplicate rows per partner-year, a filter that now lets in rows it should not, or ranks and top-N lists that a zero could enter.
+2. Expected effect (from F-20261125-12): s6-stock-source-trend gains three zero points (Australia 2011 and 2012, Netherlands 2012, Senegal's official inward report), and Indonesia's partners'-view 2024 bar in s6-stock-by-source becomes 0. Poland's 2019 zero is outside the trend's five economies. Confirm each one against data/clean/fdi_by_source.csv (not the raw file).
+3. Gaps for partners that are simply not listed must stay gaps (not zeros). The two chart notes must no longer say a gap may be a zero, unless some gaps in those charts still could be (for example OECD or UNCTAD rows, whose zeros the cleaner still leaves out). Say exactly what a gap means now.
+4. If code changes are needed, make them in analysis/s6/ only. Update analysis/s6/check_numbers.py so it checks the zeros (computed a second way from data/clean) and the note wording. Update analysis/s6/takeaways.md (via write_text.py) and content/s6.md only where they describe the gaps or zeros (for example the data notes line on zero gaps). No other wording or number changes.
+
+## Original task text (WORKFLOW.md T2.7 FDI, for context)
+- Inflows % of WDI GDP, 2003-2025, with 2025 shown preliminary (G1.3, G1.4).
+- Debt vs equity split (the oil-and-gas loans story).
+- Stock by source: official 2022 and derived 2024, with the immediate vs ultimate investor caveat.
+- 2024 flows by sector (BCEAO, the only sector data).
+- Greenfield vs M&A vs peers.
+- Outward FDI by destination and % of GDP.
+- Ranks exclude economies under 1 million people and known financial centers (state the rule).
+- "What foreign firms are looking for": resource-seeking plus market-seeking, argued from the data.
+- Done when rows 6.1 to 6.7 are answered (6.3 and 6.6 partly, limits stated).
+
+Rules for every analyst:
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rubric rows (RUBRIC-CHECKLIST.md)
+- 6.2 FDI stock by source country. Status draft. Where: s6-stock-by-source, s6-stock-source-mirror, s6-stock-source-trend, s6-inward-stock-gdp, s6-rank-table.
+- 6.5 What does the sector pattern say foreign firms are looking for? Status draft. Where: s6-fdi-motives, s6-flows-by-sector, s6-inflows-by-instrument, s6-debt-share-stock, s6-stock-source-trend. Gate 2: the motive grouping.
+
+## DECISIONS.md items that apply
+- G1.3: World Bank WDI GDP for every "% of GDP", including FDI.
+- G1.4: 2025 FDI shown, labeled preliminary.
+- D7: FDI rank rule (leave out economies under 1 million people and UNCTAD's 24 financial centres, UK kept, with all-economy ranks alongside). If a reported zero now enters any rank or top-N in section 6, check it is handled correctly and say so.
+- D8: FDI motive grouping covers BCEAO's sector names only. Fishing and services stay "not assigned to a motive". Do not assign them.
+- D11: no internal ids (G1.x, T1.x, task ids) in chart text or page text. Plain words.
+
+## done_when
+s6-stock-source-trend and s6-stock-by-source show reported IMF zeros as zeros and keep gaps for partners not listed, their notes no longer say a gap may be a zero (unless some gaps still are), analysis/s6/run_all.py byte-identical twice, s6 check_numbers passes, check_content.py and check_cited_numbers.py pass on s6, find_internal_ids.py clean, validator passes.
+
+## Task notes
+Nov 25 18:35 from F-20261125-12: data/clean/fdi_by_source.csv now has a 'flag' column, with 'reported zero' on IMF values published as 0.0. Details in reviews/fix/F-20261125-12.md. Added Nov 25 by the orchestrator, the last done_when item of F-20261125-8. **Do not edit scripts/, app/ or data/.** If you find the clean file itself is wrong, stop and write a data request in your progress file rather than reading raw files in a build script (rule 1).
+
+## Running alongside you this round
+F-20261125-15 (section-analyst) is editing analysis/s7/test_g19_modes.py and content/s7.md (one paragraph split near line 93) at the same time. Do not edit analysis/s7/ or content/s7.md. Section 7 reads data/clean/fdi_by_source.csv too, but you are not changing data, so there is no interaction. Run only analysis/s6 builds.
+
+## How to work
+- Run Python with `.venv/bin/python`. Shell prompts cannot be approved during a queue round, so prefer simple single commands with no shell variables or loops. If you need a multi-step script, save it under reviews/fix/scratch/F-20261125-14/ and run it.
+- Checks to run at the end: `.venv/bin/python scripts/validate_charts.py`, `.venv/bin/python scripts/check_content.py s6`, `.venv/bin/python scripts/check_cited_numbers.py s6`, `.venv/bin/python scripts/find_internal_ids.py`, `.venv/bin/python analysis/s6/check_numbers.py`, and run analysis/s6/run_all.py twice and confirm byte-identical output (sha256 over every s6 output).
+- Plain-English site text: short sentences, no em dashes, no semicolons.
+- Finish with a short final report in the progress file: files changed, each done_when item with pass/fail, AI-check candidates (including whether F-20261125-8's "no code change needed" claim held), and anything left for the orchestrator or Cayden.
+```
+
+### 2026-11-25 19:01 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261125-15 s7 test and paragraph | session fa6c28ed-c416-4c45-a163-ec33e36f430f
+
+```text
+You are running queue task **F-20261125-15: Section 7: fix the official-texts switch test, give the WTO-review sentences their own paragraph** for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Fix round 1 of the T5.4 fix loop. Today is Wed Nov 25 2026. Attempt 1.
+
+Keep a progress file at `reviews/fix/F-20261125-15.md`. If it already exists, resume from it. Log candidate AI-CHECKS in `reviews/ai-checks/F-20261125-15.md`.
+
+## Read first
+`CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, `reviews/wave1/T1.7.md` (trade policy brief), and `reviews/fix/F-20261125-13.md`, especially "For the orchestrator (files I may not edit, or optional)" items 1 and 2, which are your brief. Its scratch copy of the test with the one-line fix is reviews/fix/scratch/F-20261125-13/g19_modes.py. Also `analysis/s7/test_g19_modes.py`, `analysis/s7/run_all.py`, `analysis/s7/common.py` (G19_STATUS), `scripts/check_cited_numbers.py` (read only, to understand how it decides a number rests on a named source), and `content/s7.md` as it stands.
+
+## What to do
+1. analysis/s7/test_g19_modes.py has failed since F-20261125-4 added tpr_facts.py to run_all.py but not to the test (FileNotFoundError on facts/tpr.json in its scratch folder). Add "tpr_facts.py" after "brief_facts.py" in its SCRIPTS. Then compare the test's full script list against analysis/s7/run_all.py's current order, so it cannot drift silently again (if a cheap check fits, for example the test reading run_all.py's list or asserting the two lists match, add it). Run it and confirm it passes in both cleared and rejected modes (and any other mode it covers), and that the repo is unchanged after it runs (`git status --porcelain` before and after identical, and analysis/s7/common.py's G19_STATUS untouched).
+2. content/s7.md around line 93: put the sentences that cite the WTO review by link ("Senegal has notified the WTO ..." and "But some products still need approval ...", per F-20261125-13) in their own paragraph, so check_cited_numbers.py treats them as resting on a named source and no longer reports 3.26 or 3.28 there. Keep "As of 2017, Senegal also froze ... (s7-restrictions)" as the next paragraph. Check that the split paragraphs still read well. The line 166 miss (2.8) may stay. Do not change any other wording or number on the page. Do not edit scripts/check_cited_numbers.py.
+
+## Original task text (WORKFLOW.md T2.8 Trade policy, for context)
+- MFN applied average 12.0% vs peers (common ECOWAS tariff), bound vs applied, peaks above the 30% binding.
+- Agreements table with year in force and scope.
+- Integration stage of each bloc: WAEMU customs union plus monetary union, ECOWAS customs union (common tariff since 2015), AfCFTA free trade area, ratified but not yet trading.
+- NTMs (2012, flagged old).
+- Investment treaties: data/clean/policy_bits.csv (UNCTAD IIA Navigator, saved Nov 8): 29 BITs, 21 in force, plus 15 treaties with investment provisions.
+- SEZs (2017 law).
+- Restrictions and controversies.
+- Official-text facts carry `pending_clearance` (G1.9).
+- Done when rows 7.1 to 7.7 are answered.
+
+Rules for every analyst:
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rubric rows (RUBRIC-CHECKLIST.md)
+- 7.5 (non-tariff measures and restrictions) and 7.7 (restrictions and controversies): the paragraph near line 93 is part of these. Check which rows it serves in RUBRIC-CHECKLIST.md and make sure the split does not lose the answer. No rubric row text needs changing unless the split moves an answer.
+
+## DECISIONS.md items that apply
+- G1.9: official texts (ECOWAS, AU and AfCFTA Secretariat, USTR and the Federal Register, Senegal's Journal officiel via FAOLEX) for dates and legal status only, pending Ramondo. The test you are fixing checks the switch that turns these on and off (G19_STATUS in analysis/s7/common.py). Leave G19_STATUS as it is.
+- D11: no internal ids (G1.x, T1.x, task ids) in chart text or page text. Plain words.
+- D17(c): leave Guinea-Bissau's suspension off the section 7 page until Ramondo answers G1.9.
+
+## done_when
+analysis/s7/test_g19_modes.py lists tpr_facts.py after brief_facts.py and passes in both cleared and rejected modes and leaves the repo unchanged after it runs, content/s7.md around line 93 has the sentences that cite the WTO review by link in their own paragraph so check_cited_numbers.py s7 no longer reports 3.26 or 3.28 there (line 166 may stay), no other wording or number on the page changes, analysis/s7/run_all.py byte-identical twice, s7 check_numbers passes, check_content.py s7 clean, find_internal_ids.py clean, validator passes.
+
+## Task notes
+Added Nov 25 18:35 by the orchestrator from F-20261125-13. The test has been broken since F-20261125-4 added tpr_facts.py to run_all.py but not to the test. F-20261125-13 says a copy with the one-line fix passes in both modes. **Do not edit scripts/, app/, data/ or analysis/s6.**
+
+## Running alongside you this round
+F-20261125-14 (section-analyst) rebuilds section 6 at the same time (analysis/s6/, charts/s6-*, content/s6.md). Do not touch those. Section 7's build does not read section 6 outputs as far as we know. If your s7 byte-identical check or check_numbers changes between runs, check whether a section 6 chart or file it reads changed underneath you, and say in the progress file which differences came from that and which from yours. The s7 page cites some s6 charts (for example s6-flows-by-sector), so re-run check_cited_numbers.py s7 at the very end.
+
+## How to work
+- Run Python with `.venv/bin/python`. Shell prompts cannot be approved during a queue round, so prefer simple single commands with no shell variables or loops. If you need a multi-step script, save it under reviews/fix/scratch/F-20261125-15/ and run it.
+- Checks to run at the end: `.venv/bin/python analysis/s7/test_g19_modes.py`, `.venv/bin/python scripts/validate_charts.py`, `.venv/bin/python scripts/check_content.py s7`, `.venv/bin/python scripts/check_cited_numbers.py s7`, `.venv/bin/python scripts/find_internal_ids.py`, `.venv/bin/python analysis/s7/check_numbers.py`, and run analysis/s7/run_all.py twice and confirm byte-identical output.
+- Plain-English site text: short sentences, no em dashes, no semicolons.
+- Finish with a short final report in the progress file: files changed, each done_when item with pass/fail (with a `git diff content/s7.md` excerpt showing only the paragraph split), AI-check candidates, and anything left for the orchestrator or Cayden.
+```

@@ -3,8 +3,10 @@
 - s6-inward-stock-gdp: UNCTAD inward stock over WDI GDP, 2003-2025, Senegal against peers (2025 preliminary).
 - s6-stock-by-source: Senegal's own report (IMF DIP official, end-2022, the latest) against partners' reports
   (IMF DIP derived, end-2024), top economies.
-- s6-stock-source-trend: Senegal's own report by economy, 2011-2022, gaps left where Senegal did not report.
+- s6-stock-source-trend: Senegal's own report by economy, 2011-2022, gaps left where Senegal did not report or did
+  not list the economy.
 - s6-stock-source-mirror: same year (2022), Senegal's report against each partner's report.
+Values the IMF publishes as 0.0 (flag "reported zero" in the clean file) are drawn as zeros, and each note names them.
 
 The DIP records the immediate investor, not the ultimate owner. UNCTAD names the Netherlands and Mauritius as
 investment hubs (citations.py), so their positions may belong to firms based elsewhere.
@@ -24,12 +26,28 @@ NAMES = c.names()
 TOP = 8          # economies per view in the bar chart
 TREND_TOP = 5    # economies in the trend chart
 HUBS = [iso for iso, _, (reason, _, _, _) in ex.FINANCIAL_CENTRES if "hub" in reason]
+REPORTED_ZERO = "reported zero"   # the clean file's flag on a value the IMF publishes as 0.0
 
 
 def dip(measure: str, data_type: str) -> pd.DataFrame:
     fb = c.load("fdi_by_source.csv")
     return fb[(fb["iso3"] == c.FOCUS) & fb["source"].str.startswith("IMF DIP") & fb["data_type"].str.startswith(data_type)
               & (fb["measure"] == measure)].copy()
+
+
+def imf_zeros_kept() -> bool:
+    """True when the clean file keeps the values the IMF publishes as 0.0 (flag "reported zero"), so a missing IMF
+    partner row means no figure, not a hidden zero. Reads the flag, not the values: a tiny value can round to 0.0."""
+    fb = c.load("fdi_by_source.csv")
+    return bool((fb.loc[fb["source"].str.startswith("IMF DIP"), "flag"] == REPORTED_ZERO).any())
+
+
+def check_zero_flags(d: pd.DataFrame, what: str) -> None:
+    """Stop if a 0.0 lacks the flag, or the flag sits on another value: the notes call every zero a reported zero."""
+    odd = d[(d["value"] == 0) != (d["flag"] == REPORTED_ZERO)]
+    if len(odd):
+        raise ValueError(f"{what}: {len(odd)} rows where a 0.0 and the '{REPORTED_ZERO}' flag disagree, "
+                         f"for example {odd[['year', 'counterpart', 'value', 'flag']].head(3).values.tolist()}")
 
 
 def view(d: pd.DataFrame, year: int) -> dict:
@@ -44,28 +62,45 @@ def view(d: pd.DataFrame, year: int) -> dict:
 
 
 def top(v: dict, n: int) -> list[str]:
-    vals = {k: x for k, x in v["values"].items() if x is not None}
+    """The n economies with the largest positions. A reported zero is never among the largest."""
+    vals = {k: x for k, x in v["values"].items() if x is not None and x != 0}
     return sorted(vals, key=lambda k: -vals[k])[:n]
 
 
 def status(k: str, v: dict) -> tuple[str, float | None]:
-    """How a partner appears in a derived view: confidential, a value, or not reported."""
+    """How a partner appears in a derived view: confidential, a reported zero, a value, or not reported."""
     if k in v["confidential"]:
         return "confidential", None
+    if v["values"].get(k) == 0:
+        return "zero", 0.0
     if v["values"].get(k) is not None:
         return "value", v["values"][k]
     return "not reported", None
 
 
+def zero_who(off_zero: list[str], der_zero: list[str], off_year: int, der_year: int) -> str:
+    """Who reports zero: 'Indonesia reports zero for the end of 2024', 'Senegal reports zero for X for the end of 2022'."""
+    parts = []
+    if der_zero:
+        parts.append(f"{c.names_list([c.nm(k) for k in der_zero])} {'reports' if len(der_zero) == 1 else 'report'} "
+                     f"zero for the end of {der_year}")
+    if off_zero:
+        parts.append(f"Senegal reports zero for {c.names_list([c.nm(k) for k in off_zero])} for the end of {off_year}")
+    return c.names_list(parts)
+
+
 def gap_phrase(keys: list[str], v: dict) -> str:
     """'the United Kingdom keeps its figure confidential and Australia reports only 0.6 million'."""
     conf = [k for k in keys if status(k, v)[0] == "confidential"]
+    zero = [k for k in keys if status(k, v)[0] == "zero"]
     vals = [k for k in keys if status(k, v)[0] == "value"]
     none = [k for k in keys if status(k, v)[0] == "not reported"]
     parts = []
     if conf:
         who = c.names_list([c.nm(k) for k in conf])
         parts.append(f"{who} {'keeps its figure' if len(conf) == 1 else 'keep their figures'} confidential")
+    if zero:
+        parts.append(f"{c.names_list([c.nm(k) for k in zero])} {'reports' if len(zero) == 1 else 'report'} zero")
     for k in vals:
         parts.append(f"{c.nm(k)} reports only {c.fmt(status(k, v)[1])} million US dollars")
     if none:
@@ -81,10 +116,13 @@ def main() -> None:
     off_last = int(off["year"].max())
     der_last = int(der["year"].max())
     off_years = sorted(int(y) for y in off["year"].unique())
-    # The clean file leaves out the IMF's zero values (a missing partner row means zero or not listed), so a gap in
-    # these charts can be either. A 0.0 in the clean file passes through view() as 0, so if a later clean file keeps
-    # the zeros they are drawn as zeros and the notes below switch wording.
-    zeros_kept = bool((off["value"] == 0).any() or (der["value"] == 0).any())
+    # The clean file keeps the values the IMF publishes as 0.0, flagged "reported zero" (it used to drop them, so a
+    # gap could be either). A 0.0 passes through view() as 0 and is drawn as a zero. The notes below say what a gap
+    # and a zero mean, and name the zeros each chart shows. If a clean file ever drops the zeros again (no flag), the
+    # notes switch back to "not listed, or reported as zero".
+    zeros_kept = imf_zeros_kept()
+    check_zero_flags(off, "Senegal's own reports (official, inward)")
+    check_zero_flags(der, "partners' reports (derived, inward)")
     o = view(off, off_last)
     d = view(der, der_last)
     d_same = view(der, off_last)
@@ -172,15 +210,19 @@ def main() -> None:
         rows.append([NAMES.get(k, k) + hub, f(ov) if ov is not None else "not listed", dv_txt, ratio])
     rows.append(["Total, all economies", f(o["total"]), f(d_same["total"]),
                  f"{f(o['total'] / d_same['total'], 1)} times"])
+    # a 0.0 cell is a reported zero, not a small figure rounded down: the note names who reports it
+    mirror_zero = zero_who([k for k in mirror_iso if mirror[k]["official"] == 0],
+                           [k for k in mirror_iso if mirror[k]["derived"] == 0], off_last, off_last)
     facts["mirror"] = mirror
     facts["mirror_year"] = off_last
-    # in which years each big investor's own report is confidential, or has a value (derived view)
+    # in which years each big investor's own report is confidential, reported as zero, or has a figure (derived view)
     flags = {}
     for k in big3:
         dk = der[der["counterpart_iso3"] == k]
         conf_y = sorted(int(y) for y, fl in zip(dk["year"], dk["flag"]) if isinstance(fl, str) and "confidential" in fl)
-        val_y = sorted(int(y) for y, v in zip(dk["year"], dk["value"]) if pd.notna(v))
-        flags[k] = {"confidential_years": conf_y, "value_years": val_y}
+        val_y = sorted(int(y) for y, v in zip(dk["year"], dk["value"]) if pd.notna(v) and v != 0)
+        zero_y = sorted(int(y) for y, v in zip(dk["year"], dk["value"]) if pd.notna(v) and v == 0)
+        flags[k] = {"confidential_years": conf_y, "value_years": val_y, "zero_years": zero_y}
     facts["derived_flags_big3"] = flags
     c.write_facts("sources", facts)
 
@@ -227,6 +269,9 @@ def main() -> None:
     labels = [NAMES.get(k, k) for k in cats] + ["Not specified, incl. confidential"]
     y_off = [o["values"].get(k) for k in cats] + [o["not_specified"]]
     y_der = [d["values"].get(k) for k in cats] + [None]
+    # a zero bar has no height, so the note names the economies whose bar is a reported zero
+    bar_zero = zero_who([k for k in cats if o["values"].get(k) == 0], [k for k in cats if d["values"].get(k) == 0],
+                        off_last, der_last)
     top_o = facts["official_top"]
     c.write_chart({
         "id": "s6-stock-by-source",
@@ -250,8 +295,9 @@ def main() -> None:
                  f"the company that holds the shares, not the ultimate owner. UNCTAD names the Netherlands and Mauritius as "
                  f"regional investment hubs ({c.cite('wir2019_hubs')}-{c.cpage('wir2019_mauritius_hub')}), so money recorded "
                  f"under them may come from firms based elsewhere. The chart shows the top {TOP} economies of each view. "
-                 + ("A missing bar means that view has no figure for the economy (not listed, or confidential), and a "
-                    "zero is a reported zero." if zeros_kept else
+                 + ("A missing bar means that view has no figure for the economy: it is not listed, or its figure is "
+                    "confidential." + (f" A figure of zero shows no bar either: {bar_zero}." if bar_zero else "")
+                    if zeros_kept else
                     "A missing bar means that view has no separate figure for the economy: not listed, reported as zero, "
                     "or confidential.")),
         "takeaway": (f"In Senegal's own report for {off_last}, {c.names_list([c.nm(t['iso3']) + ' (' + f(t['share']) + '%)' for t in top_o[:4]])} "
@@ -271,6 +317,10 @@ def main() -> None:
         t_series.append({"name": NAMES.get(k, k), "iso3": k, "x": years_o, "y": vals})
     ns_vals = [None if yy not in off_years else view(off, yy)["not_specified"] for yy in years_o]
     t_series.append({"name": "Not specified, incl. confidential", "country": False, "x": years_o, "y": ns_vals})
+    # the reported zeros the trend draws, named in the note: 'Australia in 2011-2012 and the Netherlands in 2012'
+    trend_zero = {s["iso3"]: [x for x, v in zip(s["x"], s["y"]) if v == 0] for s in t_series[:len(trend_iso)]}
+    trend_zero_txt = c.names_list([f"{c.nm(k)} in {c.years_text(ys)}" for k, ys in trend_zero.items() if ys])
+    facts["trend_zero_points"] = {k: ys for k, ys in trend_zero.items() if ys}
     rise = facts["rise"]["by_iso"]
     grew_parts = ([f"{c.poss(grew[0])} holdings rose from {f(rise[grew[0]]['from'], 0)} to "
                    f"{f(rise[grew[0]]['to'], 0)} million"] if grew else [])
@@ -290,8 +340,10 @@ def main() -> None:
         "sources": [c.src_dip()],
         "note": (f"IMF DIP, official data reported by Senegal, by immediate investor. Senegal did not report for "
                  f"{c.years_text([y for y in years_o if y not in off_years])}, so the lines break there. "
-                 + ("An economy with no point in a year was not listed separately that year, and a point at zero is a "
-                    "reported zero. " if zeros_kept else
+                 + ("In the years it reported, an economy with no point was not listed separately"
+                    + (f", and a point at zero is a figure Senegal reported as zero ({trend_zero_txt}). " if trend_zero_txt
+                       else ". ")
+                    if zeros_kept else
                     "An economy with no point in a year has no separate figure that year: it was not listed, or reported "
                     "as zero. ")
                  + f"Shares are of the total for all economies "
@@ -318,7 +370,9 @@ def main() -> None:
                     c.src_wir2019(f"regional investment hubs (PDF p.{c.cpage('wir2019_hubs')}-{c.cpage('wir2019_mauritius_hub')})")],
         "note": (f"Both columns are IMF DIP for the end of {off_last}: official (reported by Senegal) and derived (reported by "
                  f"each partner). 'Confidential' means the partner reports a figure but does not publish it. 'Not reported' means "
-                 f"no figure. The two sides can differ because of confidentiality, different valuation, and because a firm may "
+                 f"no figure. " + (f"A 0.0 is a reported zero, not a small figure rounded down: {mirror_zero}. " if mirror_zero
+                                   else "")
+                 + f"The two sides can differ because of confidentiality, different valuation, and because a firm may "
                  f"route its stake through a holding company in a third economy. Senegal's {off_last} report is its latest."),
         "takeaway": (f"For the end of {off_last}, Senegal records {f(o['total'])} million US dollars of FDI but its partners report "
                      f"only {f(d_same['total'])} million. Of the {c.num_word(len(big3))} largest investors in Senegal's report, "
