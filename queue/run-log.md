@@ -801,3 +801,28 @@
   - Not queued, in NEEDS-YOU: AI-CHECKS Our take, clearances, 2024 change of government (against G1.10 and D9), widening D2.
   - Blocked by the permission guard (no approval surface): a for loop over progress files, a diff with process substitution, an ls with a nested command. Done with simpler commands instead. Nothing lost. The prompt-log hook reported no errors.
   - Next round: F-20261126-1, -3, -4 (first three ready in file order).
+    The checkers run again after these. Next round runs F-20261126-1, -3 and -4.
+    
+    **What needs you** (`queue/NEEDS-YOU.md` is rewritten)
+    1. **Write "Our take" on the AI-check candidates.** At about +2 this is the biggest gain left, and only you can do it. This round added `reviews/ai-checks/T5.1.md` and `T5.3-r2.md`.
+    2. **Two new decisions:**
+       - The grader wants section 1 to mention the 2024 change of government. That goes against our rule to leave election details off (G1.10 and D9).
+       - Decide whether D2, which lets section 9 use IMF GDP for debt and the current account, should also cover the revenue, fiscal balance, exports and net FDI ratios.
+    3. **Redeploy** with `vercel deploy --prod --yes`. It can wait until round 2 is done. Also still pending: the poppler step for F-20261125-10.
+    
+    The permission guard blocked three of my commands because nobody can approve prompts during a round:
+    - a loop over the progress files
+    - a before/after `diff` of git status
+    - a file listing
+    
+    I used simpler commands instead, so nothing was lost. The number checker says Python was blocked for its whole session, so it used Node. That is why 12 items weren't recomputed, mostly peer columns and heatmaps in sections 3 and 4. The prompt-log hook reported no errors.
+- 08:45 usage limit, sleeping 30 min
+- 09:15 round 9 started
+  - 09:15 orchestrator entry (Thu Nov 26). Inbox empty, nothing left `running`. Ready in file order: F-20261126-1 (data-puller, opus), -3 (section-analyst, opus), -4 (section-analyst, fable). Launched all three in parallel, attempt 1 each. No main task ready (T5.4 waits on the checkers).
+  - F-20261126-1: done. 5 provider pages saved (8 files under data/raw/doing_business, wdi/poverty_line_2025, pip, wgi/methodology_2025, ti_cpi/methodology), 8 manifest rows, retrieved 2026-11-26, each backing quote in reviews/fix/F-20261126-1.md. Nothing skipped. No chart, analysis or content file touched. Its date note (the 2021 statement is cited as retrieved 2026-11-07) passed to F-20261126-2.
+  - F-20261126-3: done. Claim ids removed from 12 of 15 s1-facts-table Source cells, links kept in analysis/s1/facts/profile.json. find_internal_ids.py gains a [Cnn] pattern. Agent: run_all byte-identical, check_content s1 clean, check_cited_numbers s1 277/0.
+  - F-20261126-4: done. New data/clean/hs_names.csv from the UN Comtrade H2 reference (cleaner analysis/s3/build_hs_names.py, manifest row). s3 top products show HS4 names, partner notes one sentence, Ghana and Mali 2024 flagged by a per-flow completeness rule, content/s3.md 5 lines changed. Agent: run_all byte-identical, check_content s3 clean, check_cited_numbers s3 366/0.
+  - Orchestrator checks: validator 143/143, find_internal_ids clean, npm run build passes, changes only in each task's allowed paths.
+  - New fix task F-20261126-12 (section-analyst, fable): s4 reads HS4 names from hs_names.csv instead of a typed dictionary (found by F-20261126-4). Added to T5.1 to T5.3 dependencies. 9 AI-check candidates this round (3 per task).
+  - Blocked by the permission guard (no approval surface): a git diff after cd, inline Python editing queue.json, and Python run by full path. Used the Edit tool and simpler commands. Nothing lost. The prompt-log hook reported no errors.
+  - Next round: F-20261126-2, -5, -6.

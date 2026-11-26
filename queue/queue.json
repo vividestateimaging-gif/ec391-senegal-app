@@ -416,7 +416,8 @@
     "F-20261126-8",
     "F-20261126-9",
     "F-20261126-10",
-    "F-20261126-11"
+    "F-20261126-11",
+    "F-20261126-12"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.1",
@@ -471,7 +472,8 @@
     "F-20261126-8",
     "F-20261126-9",
     "F-20261126-10",
-    "F-20261126-11"
+    "F-20261126-11",
+    "F-20261126-12"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.2",
@@ -526,7 +528,8 @@
     "F-20261126-8",
     "F-20261126-9",
     "F-20261126-10",
-    "F-20261126-11"
+    "F-20261126-11",
+    "F-20261126-12"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.3",
@@ -1224,9 +1227,9 @@
    "not_before": null,
    "workflow_ref": "reviews/verify-report.md (s2 untraceable link) and reviews/claims-report.md (failed item 3)",
    "done_when": "each of these pages is saved untouched under data/raw/<source>/ with a data/MANIFEST.csv row (url, retrieved 2026-11-26 or later, sha, notes in plain words): (1) the World Bank statement of 16 Sep 2021 'World Bank Group to Discontinue Doing Business Report', (2) the World Bank note on the 2025 move from the $2.15 to the $3.00 poverty line (or the SI.POV.DDAY metadata that says it), (3) the PIP survey metadata for Senegal naming ESPS-II and EHCVM, (4) the WGI methodology or update note saying percentile ranks are no longer published, (5) TI's CPI methodology or FAQ saying ranks move when the number of countries changes. Approved hosts only (worldbank.org and its subdomains, transparency.org, transparencycdn.org). A page that needs a login, a CAPTCHA or another host is skipped and named in the progress file. No chart, analysis or content file changed. Validator passes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 26 by the orchestrator (T5.4 fix round 2). T5.1 found that s2-doing-business and s2-index-ranks cite the 2021 World Bank statement with no raw file or manifest row. T5.2 found four provider statements in s2 with no document behind them: 'The World Bank replaced the $2.15 line with $3.00 in 2025' (s2-poverty-300), the survey names ESPS-II and EHCVM (s2-poverty-300, s2-poverty-215, s2-gini), 'The World Bank no longer publishes percentile ranks' (s2-wgi-radar), 'Transparency International warns that ranks move when the number of countries changes' (s2-cpi-trend). Save the pages only. F-20261126-2 then cites them. Edit only data/raw/, data/MANIFEST.csv (your rows only, never run write_manifest.py) and reviews/. Keep a progress file at reviews/fix/F-20261126-1.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-1.md."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Nov 26 round 9b: done (attempt 1). All 5 pages saved (8 files, 8 manifest rows, retrieved 2026-11-26), each backing quote in reviews/fix/F-20261126-1.md. Nothing skipped. 3 AI-check candidates. Added Nov 26 by the orchestrator (T5.4 fix round 2). T5.1 found that s2-doing-business and s2-index-ranks cite the 2021 World Bank statement with no raw file or manifest row. T5.2 found four provider statements in s2 with no document behind them: 'The World Bank replaced the $2.15 line with $3.00 in 2025' (s2-poverty-300), the survey names ESPS-II and EHCVM (s2-poverty-300, s2-poverty-215, s2-gini), 'The World Bank no longer publishes percentile ranks' (s2-wgi-radar), 'Transparency International warns that ranks move when the number of countries changes' (s2-cpi-trend). Save the pages only. F-20261126-2 then cites them. Edit only data/raw/, data/MANIFEST.csv (your rows only, never run write_manifest.py) and reviews/. Keep a progress file at reviews/fix/F-20261126-1.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-1.md."
   },
   {
    "id": "F-20261126-2",
@@ -1243,7 +1246,7 @@
    "done_when": "s2-doing-business, s2-index-ranks, s2-poverty-300, s2-poverty-215, s2-gini, s2-wgi-radar and s2-cpi-trend each list, set in analysis/s2, the saved provider page that backs its methodology statement (source name, the manifest URL and retrieved date). Any statement whose page F-20261126-1 could not save is reworded to what the cited data show, or dropped. No number changes. analysis/s2/run_all.py byte-identical twice, check_content.py s2 and check_cited_numbers.py s2 pass, find_internal_ids.py clean, validator passes",
    "status": "todo",
    "attempts": 0,
-   "notes": "Added Nov 26 by the orchestrator (T5.4 fix round 2). Read reviews/fix/F-20261126-1.md first for the saved files and manifest rows. Source names in plain words, no file paths, no task ids (D11). Edit only analysis/s2/, charts/s2-*.json (through the scripts) and reviews/. Keep a progress file at reviews/fix/F-20261126-2.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-2.md."
+   "notes": "Added Nov 26 by the orchestrator (T5.4 fix round 2). Read reviews/fix/F-20261126-1.md first for the saved files and manifest rows. From F-20261126-1: s2-doing-business and s2-index-ranks already cite the 2021 World Bank statement with retrieved 2026-11-07, but its new manifest row says 2026-11-26, so use the manifest date. The survey names were already backed by data/raw/wdi/footnotes_SI.POV.DDAY_focus4.json. Only the EHCVM description needed the new Microdata Library page. Source names in plain words, no file paths, no task ids (D11). Edit only analysis/s2/, charts/s2-*.json (through the scripts) and reviews/. Keep a progress file at reviews/fix/F-20261126-2.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-2.md."
   },
   {
    "id": "F-20261126-3",
@@ -1256,9 +1259,9 @@
    "not_before": null,
    "workflow_ref": "reviews/grade-report.md section 2, item 2(b)",
    "done_when": "the Source column of s1-facts-table shows plain source names with no '[C24]', '[C01, C09]' or other internal claim ids (D11), set in analysis/s1/profile.py, the claim-to-quote link kept in a field readers do not see or in the analysis code. No number or fact changes. analysis/s1/run_all.py byte-identical twice, check_content.py s1 and check_cited_numbers.py s1 pass, find_internal_ids.py clean (extend it to catch [Cnn] ids if it misses them), validator passes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 26 by the orchestrator (T5.4 fix round 2). The grader saw '[C24]' and '[C01, C09]' in the first table on the site. G1.10 and D9 stay strict: add no election or government-change detail. Edit only analysis/s1/, charts/s1-*.json (through the scripts), scripts/find_internal_ids.py (only to add the [Cnn] pattern) and reviews/. Keep a progress file at reviews/fix/F-20261126-3.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-3.md."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Nov 26 round 9b: done (attempt 1). Claim ids removed from 12 of 15 Source cells. Row-to-claim links kept in analysis/s1/facts/profile.json (claims_by_row, not loaded by the app). find_internal_ids.py gains a bracketed [Cnn] pattern, and the s1 build stops on one. 3 AI-check candidates. Added Nov 26 by the orchestrator (T5.4 fix round 2). The grader saw '[C24]' and '[C01, C09]' in the first table on the site. G1.10 and D9 stay strict: add no election or government-change detail. Edit only analysis/s1/, charts/s1-*.json (through the scripts), scripts/find_internal_ids.py (only to add the [Cnn] pattern) and reviews/. Keep a progress file at reviews/fix/F-20261126-3.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-3.md."
   },
   {
    "id": "F-20261126-4",
@@ -1271,9 +1274,9 @@
    "not_before": null,
    "workflow_ref": "reviews/grade-report.md section 2, items 2(a) and 2(d), and reviews/verify-report.md (minor, Ghana HHI)",
    "done_when": "(a) s3-top-exports and s3-top-imports print each product's own HS4 name (for example 1202 groundnuts, 1006 rice, 1001 wheat, 2523 cement, 2510 natural calcium phosphates, 2809 phosphoric acid, 2614 titanium ores, 8703 cars, 8704 trucks, 8905 light vessels and dredgers, 1701 sugar, 1901 malt extract and food preparations, 2104 soups), taken from the same approved names that s4-chapter-detail uses, never typed from memory, and the 'data/clean/hs_names.csv once added' sentence is gone from both notes. (b) s3-import-partners, s3-export-partners and s3-partner-shares no longer list 10 partners' products in the note: the detail moves to the chart data or hover where charts/SCHEMA.md allows, otherwise the note keeps one short sentence. (c) Ghana's incomplete 2024 data is flagged next to its import HHI the way Mali's is. Any page text sentence that names these products or partners still matches. analysis/s3/run_all.py byte-identical twice, check_content.py s3 and check_cited_numbers.py s3 pass, find_internal_ids.py clean, validator passes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 26 by the orchestrator (T5.4 fix round 2). Grader item 2(a) and 2(d), worth about +1 with the other label fixes. If no approved HS4 name file exists in data/clean, build the names from the source s4 already uses and add the manifest row. Edit only analysis/s3/, charts/s3-*.json (through the scripts), content/s3.md (only sentences these changes touch), data/clean and data/MANIFEST.csv (only for an HS4 names file) and reviews/. Keep a progress file at reviews/fix/F-20261126-4.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-4.md."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Nov 26 round 9b: done (attempt 1). HS4 names now come from the UN Comtrade HS 2002 reference through new data/clean/hs_names.csv (cleaner analysis/s3/build_hs_names.py, manifest row added). Partner notes cut to one computed sentence. Ghana and Mali 2024 flagged by a per-flow completeness rule. 3 AI-check candidates. Found that s4 still names headings from a typed HS4_NAMES dictionary (F-20261126-12). Added Nov 26 by the orchestrator (T5.4 fix round 2). Grader item 2(a) and 2(d), worth about +1 with the other label fixes. If no approved HS4 name file exists in data/clean, build the names from the source s4 already uses and add the manifest row. Edit only analysis/s3/, charts/s3-*.json (through the scripts), content/s3.md (only sentences these changes touch), data/clean and data/MANIFEST.csv (only for an HS4 names file) and reviews/. Keep a progress file at reviews/fix/F-20261126-4.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-4.md."
   },
   {
    "id": "F-20261126-5",
@@ -1379,6 +1382,21 @@
    "status": "todo",
    "attempts": 0,
    "notes": "Added Nov 26 by the orchestrator (T5.4 fix round 2). Grader: these three tables are clipped at 1440 px with the last column (Status) cut mid-word behind only a small 'scroll sideways' hint. Fix in app/ only. Do not deploy. Keep a progress file at reviews/fix/F-20261126-11.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-11.md."
+  },
+  {
+   "id": "F-20261126-12",
+   "title": "Section 4: read HS4 names from data/clean/hs_names.csv, not a typed dictionary",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "fable",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "reviews/fix/F-20261126-4.md and reviews/ai-checks/F-20261126-4.md (candidate 1)",
+   "done_when": "analysis/s4 takes every HS4 heading name from data/clean/hs_names.csv (built by F-20261126-4 from the UN Comtrade HS 2002 reference) with the same shortening rule as short_heading_name in analysis/s3/common.py (import it, do not retype names), and the typed HS4_NAMES dictionary in analysis/s4/common.py is gone. Names in s4 charts and content/s4.md match the s3 tables for the same heading. No number changes. analysis/s4/run_all.py byte-identical twice, analysis/s4/verify_outputs.py, check_content.py s4 and check_cited_numbers.py s4 pass, find_internal_ids.py clean, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 26 by the orchestrator (T5.4 fix round 2), from F-20261126-4: s4-chapter-detail names its lead HS4 headings from a dictionary typed into analysis/s4/common.py, so s3 and s4 can name the same heading differently, and the names were never traced to a raw file. If F-20261126-6 (also s4) has not run yet, do not touch its new chart. Edit only analysis/s4/, charts/s4-*.json (through the scripts), content/s4.md (only sentences whose product names change) and reviews/. Do not edit analysis/s3/ or data/clean/hs_names.csv. Keep a progress file at reviews/fix/F-20261126-12.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-12.md."
   }
  ]
 }

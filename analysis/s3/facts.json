@@ -392,7 +392,7 @@
    ],
    [
     "7108",
-    "Precious stones and metals (mostly gold)",
+    "Gold unwrought or in semi-manufactured forms, or in powder form",
     "Fuels and mining",
     822.715783,
     0.05796375677343861,
@@ -401,7 +401,7 @@
    ],
    [
     "2809",
-    "Inorganic and organic chemicals",
+    "Phosphoric acid",
     "Chemicals",
     452.587838,
     11.011516042895623,
@@ -410,7 +410,7 @@
    ],
    [
     "1202",
-    "Vegetable products",
+    "Ground-nuts, not roasted or otherwise cooked",
     "Agriculture and food",
     310.915262,
     0.008675681653022599,
@@ -419,7 +419,7 @@
    ],
    [
     "0303",
-    "Fish, crustaceans and molluscs",
+    "Fish, frozen",
     "Fish",
     235.560845,
     4.144776538433053,
@@ -428,7 +428,7 @@
    ],
    [
     "2523",
-    "Salt, stone, sulphur, lime and cement",
+    "Portland cement, aluminous cement, slag cement, supersulphate cement and similar hydraulic cements",
     "Fuels and mining",
     176.049774,
     1.1242210458873036,
@@ -437,7 +437,7 @@
    ],
    [
     "2510",
-    "Salt, stone, sulphur, lime and cement",
+    "Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk",
     "Fuels and mining",
     168.514946,
     1.2776433079383023,
@@ -446,7 +446,7 @@
    ],
    [
     "2614",
-    "Ores, slag and ash",
+    "Titanium ores and concentrates",
     "Fuels and mining",
     167.68309599999998,
     0.0,
@@ -455,7 +455,7 @@
    ],
    [
     "2104",
-    "Processed food, beverages and tobacco",
+    "Soups and broths and preparations therefor",
     "Agriculture and food",
     148.663998,
     1.322104127906039,
@@ -484,7 +484,7 @@
    ],
    [
     "1006",
-    "Vegetable products",
+    "Rice",
     "Agriculture and food",
     545.853525,
     7.790101667411645,
@@ -493,7 +493,7 @@
    ],
    [
     "8703",
-    "Transport equipment",
+    "Motor cars and other motor vehicles principally designed for the transport of persons",
     "Manufacturing",
     315.94858,
     2.896819079065677,
@@ -502,7 +502,7 @@
    ],
    [
     "1001",
-    "Vegetable products",
+    "Wheat and meslin",
     "Agriculture and food",
     282.031117,
     1.9587159712677826,
@@ -511,7 +511,7 @@
    ],
    [
     "3004",
-    "Pharmaceutical products",
+    "Medicaments consisting of mixed or unmixed products for therapeutic or prophylactic uses, put up in measured doses or in forms or packings for retail sale",
     "Chemicals",
     268.539076,
     2.6407097172818608,
@@ -520,7 +520,7 @@
    ],
    [
     "8905",
-    "Transport equipment",
+    "Light-vessels, fire-floats, dredgers, floating cranes and other vessels the navigability of which is subsidiary to their main function",
     "Manufacturing",
     261.2186,
     6.470737871869539e-05,
@@ -529,7 +529,7 @@
    ],
    [
     "1901",
-    "Processed food, beverages and tobacco",
+    "Food preparations of flour, groats, meal, starch or malt extract",
     "Agriculture and food",
     242.40501,
     1.077187361289341,
@@ -538,7 +538,7 @@
    ],
    [
     "1701",
-    "Processed food, beverages and tobacco",
+    "Cane or beet sugar and chemically pure sucrose, in solid form",
     "Agriculture and food",
     228.712881,
     0.5658117955964654,
@@ -547,7 +547,7 @@
    ],
    [
     "8704",
-    "Transport equipment",
+    "Motor vehicles for the transport of goods",
     "Manufacturing",
     199.400277,
     1.5174923105219713,
@@ -560,12 +560,12 @@
   "leading_export_heading": {
    "2003": [
     "2809",
-    "Inorganic and organic chemicals",
+    "Phosphoric acid",
     11.011516042895625
    ],
    "2013": [
     "7108",
-    "Precious stones and metals (mostly gold)",
+    "Gold unwrought or in semi-manufactured forms, or in powder form",
     15.201027121724021
    ],
    "2024": [
@@ -1219,33 +1219,211 @@
   },
   "completeness_latest_year": {
    "SEN": {
-    "exports_latest_bn": 6.827640943,
-    "exports_prev_bn": 5.98530343,
-    "exports_ratio_latest_to_prev": 1.1407343040919147,
-    "imports_ratio_latest_to_prev": 0.9675809692955443
+    "exports": {
+     "value_latest_bn": 6.827640943,
+     "value_prev_bn": 5.98530343,
+     "value_ratio_latest_to_prev": 1.1407343040919147,
+     "partners_latest": 165,
+     "partners_prev": 159,
+     "partners_ratio_latest_to_prev": 1.0377358490566038,
+     "flag_value": false,
+     "flag_partners": false
+    },
+    "imports": {
+     "value_latest_bn": 14.16566948,
+     "value_prev_bn": 14.640293608,
+     "value_ratio_latest_to_prev": 0.9675809692955442,
+     "partners_latest": 166,
+     "partners_prev": 173,
+     "partners_ratio_latest_to_prev": 0.9595375722543352,
+     "flag_value": false,
+     "flag_partners": false
+    },
+    "flagged": false
    },
    "CIV": {
-    "exports_latest_bn": 25.920344507,
-    "exports_prev_bn": 22.732304654,
-    "exports_ratio_latest_to_prev": 1.1402427031277285,
-    "imports_ratio_latest_to_prev": 0.9353108263089217
+    "exports": {
+     "value_latest_bn": 25.920344507,
+     "value_prev_bn": 22.732304654,
+     "value_ratio_latest_to_prev": 1.1402427031277285,
+     "partners_latest": 152,
+     "partners_prev": 166,
+     "partners_ratio_latest_to_prev": 0.9156626506024096,
+     "flag_value": false,
+     "flag_partners": false
+    },
+    "imports": {
+     "value_latest_bn": 18.336208088,
+     "value_prev_bn": 19.604400561000002,
+     "value_ratio_latest_to_prev": 0.9353108263089217,
+     "partners_latest": 195,
+     "partners_prev": 196,
+     "partners_ratio_latest_to_prev": 0.9948979591836735,
+     "flag_value": false,
+     "flag_partners": false
+    },
+    "flagged": false
    },
    "GHA": {
-    "exports_latest_bn": 16.030069671,
-    "exports_prev_bn": 27.490326547,
-    "exports_ratio_latest_to_prev": 0.5831167426692263,
-    "imports_ratio_latest_to_prev": 1.0383764460261964
+    "exports": {
+     "value_latest_bn": 16.030069671,
+     "value_prev_bn": 27.490326547,
+     "value_ratio_latest_to_prev": 0.5831167426692263,
+     "partners_latest": 125,
+     "partners_prev": 177,
+     "partners_ratio_latest_to_prev": 0.7062146892655368,
+     "flag_value": true,
+     "flag_partners": false
+    },
+    "imports": {
+     "value_latest_bn": 20.390952168000002,
+     "value_prev_bn": 19.637340818,
+     "value_ratio_latest_to_prev": 1.0383764460261964,
+     "partners_latest": 113,
+     "partners_prev": 206,
+     "partners_ratio_latest_to_prev": 0.5485436893203883,
+     "flag_value": false,
+     "flag_partners": true
+    },
+    "flagged": true
    },
    "MLI": {
-    "exports_latest_bn": 1.264182534,
-    "exports_prev_bn": 8.844367141000001,
-    "exports_ratio_latest_to_prev": 0.142936460443801,
-    "imports_ratio_latest_to_prev": 0.8060915884214267
+    "exports": {
+     "value_latest_bn": 1.264182534,
+     "value_prev_bn": 8.844367141000001,
+     "value_ratio_latest_to_prev": 0.142936460443801,
+     "partners_latest": 107,
+     "partners_prev": 146,
+     "partners_ratio_latest_to_prev": 0.7328767123287672,
+     "flag_value": true,
+     "flag_partners": false
+    },
+    "imports": {
+     "value_latest_bn": 6.139049588000001,
+     "value_prev_bn": 7.615821423000001,
+     "value_ratio_latest_to_prev": 0.8060915884214267,
+     "partners_latest": 88,
+     "partners_prev": 154,
+     "partners_ratio_latest_to_prev": 0.5714285714285714,
+     "flag_value": false,
+     "flag_partners": true
+    },
+    "flagged": true
    }
   },
   "incomplete_peers_latest_year": [
+   "GHA",
    "MLI"
   ],
+  "incomplete_rule": {
+   "threshold_ratio": 0.6666666666666666,
+   "flagged_exporters": 24,
+   "compared_exporters": 208,
+   "flagged_importers": 30,
+   "compared_importers": 208
+  },
+  "destination_top_products": {
+   "MLI": [
+    {
+     "sub_group": "Mineral fuels and oils",
+     "share_of_trade_with_partner": 60.52013379322231
+    },
+    {
+     "sub_group": "Salt, stone, sulphur, lime and cement",
+     "share_of_trade_with_partner": 12.198532716611137
+    }
+   ],
+   "CHN": [
+    {
+     "sub_group": "Mineral fuels and oils",
+     "share_of_trade_with_partner": 56.77425972826937
+    },
+    {
+     "sub_group": "Vegetable products",
+     "share_of_trade_with_partner": 29.99433010085426
+    }
+   ],
+   "IND": [
+    {
+     "sub_group": "Inorganic and organic chemicals",
+     "share_of_trade_with_partner": 67.21973827536378
+    },
+    {
+     "sub_group": "Vegetable products",
+     "share_of_trade_with_partner": 12.19387426713412
+    }
+   ],
+   "CHE": [
+    {
+     "sub_group": "Precious stones and metals (mostly gold)",
+     "share_of_trade_with_partner": 92.52078332710232
+    },
+    {
+     "sub_group": "Vegetable products",
+     "share_of_trade_with_partner": 2.6612357648451903
+    }
+   ],
+   "ESP": [
+    {
+     "sub_group": "Mineral fuels and oils",
+     "share_of_trade_with_partner": 35.07505177703326
+    },
+    {
+     "sub_group": "Fish, crustaceans and molluscs",
+     "share_of_trade_with_partner": 23.169422570396286
+    }
+   ],
+   "USA": [
+    {
+     "sub_group": "Mineral fuels and oils",
+     "share_of_trade_with_partner": 27.321027013390985
+    },
+    {
+     "sub_group": "Processed food, beverages and tobacco",
+     "share_of_trade_with_partner": 21.30258414583369
+    }
+   ],
+   "GMB": [
+    {
+     "sub_group": "Transport equipment",
+     "share_of_trade_with_partner": 18.724055896201104
+    },
+    {
+     "sub_group": "Processed food, beverages and tobacco",
+     "share_of_trade_with_partner": 17.226105284478287
+    }
+   ],
+   "AUS": [
+    {
+     "sub_group": "Precious stones and metals (mostly gold)",
+     "share_of_trade_with_partner": 98.27303982821867
+    },
+    {
+     "sub_group": "Ores, slag and ash",
+     "share_of_trade_with_partner": 0.7073532216431043
+    }
+   ],
+   "GIN": [
+    {
+     "sub_group": "Mineral fuels and oils",
+     "share_of_trade_with_partner": 21.956841913856145
+    },
+    {
+     "sub_group": "Processed food, beverages and tobacco",
+     "share_of_trade_with_partner": 18.442379257842674
+    }
+   ],
+   "CIV": [
+    {
+     "sub_group": "Fish, crustaceans and molluscs",
+     "share_of_trade_with_partner": 64.22739147448088
+    },
+    {
+     "sub_group": "Processed food, beverages and tobacco",
+     "share_of_trade_with_partner": 14.075739537862543
+    }
+   ]
+  },
   "bloc_export_shares": {
    "2003": {
     "WAEMU (customs and monetary union)": 25.562320717267536,

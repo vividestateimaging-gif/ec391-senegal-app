@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import pathlib
+import re
 
 import pandas as pd
 
@@ -114,6 +115,13 @@ def unctad_groups_source() -> dict:
             "url": row["url"], "retrieved": row["retrieved"]}
 
 
+def hs_names_source() -> dict:
+    """Source entry for the UN Comtrade HS 2002 classification list behind data/clean/hs_names.csv."""
+    row = _row_by_file_contains("T1.2_comtrade_reference_H2.json")
+    return {"name": "UN Comtrade HS 2002 classification reference (official chapter, heading and subheading names)",
+            "url": row["url"], "retrieved": row["retrieved"]}
+
+
 def regions_source() -> dict:
     row = _row_by_file_contains("data/raw/wdi/country_metadata.json")
     return {"name": "World Bank API country metadata (regions, aggregates)",
@@ -177,12 +185,57 @@ def sen_hs6() -> pd.DataFrame:
     return pd.read_parquet(CLEAN / "trade_sen_hs6.parquet")
 
 
-def hs_names() -> pd.DataFrame | None:
-    """Optional HS4/HS6 name lookup (requested from data-puller). Returns None if absent."""
+def hs_names() -> pd.DataFrame:
+    """HS 2002 code names: chapters, headings and subheadings from UN Comtrade's classification list, plus
+    CEPII BACI's six-digit descriptions (built by analysis/s3/build_hs_names.py, fix F-20261126-4).
+
+    Required. Until this file existed the product tables fell back to config sub-group names, which the
+    grade report flagged, so a missing file is now an error rather than a silent fallback.
+    """
     p = CLEAN / "hs_names.csv"
     if not p.exists():
-        return None
-    return pd.read_csv(p, dtype=str)
+        raise FileNotFoundError(f"{p} is missing. Run .venv/bin/python analysis/s3/build_hs_names.py first.")
+    return pd.read_csv(p, dtype=str, keep_default_na=False)
+
+
+# Qualifier phrases that follow the product words in an HS heading name. The name is cut before the first one.
+# "other than" is deliberately absent: "Petroleum oils ..., other than crude" needs it to differ from "..., crude".
+_HEADING_QUALIFIERS = re.compile(
+    r",?\s+(?:whether or not\b|excluding\b|not containing\b|not elsewhere specified\b|n\.e\.s\.?)|,\s+including\b",
+    re.IGNORECASE)
+_PARENS = re.compile(r"\s*\([^)]*\)")
+
+
+def short_heading_name(full_name: str, lead_line_description: str | None = None) -> str:
+    """Shorten an official HS 2002 heading name mechanically, with no product knowledge typed in.
+
+    1. Where the name has several parts separated by semicolons, keep the part that covers the heading's
+       largest six-digit line: the first part containing the first word of that line's CEPII description
+       (for HS 2809 "Diphosphorus pentaoxide; phosphoric acid; polyphosphoric acids ..." with lead line 280920
+       "Phosphoric acid and polyphosphoric acids" that is "phosphoric acid"). Otherwise keep the first part.
+    2. Drop text in parentheses (cross-references such as "(other than those of heading 87.02)").
+    3. Cut before the qualifiers "whether or not", "excluding", ", including", "not containing",
+       "not elsewhere specified" and "n.e.s.".
+    4. Capitalise the first letter.
+    """
+    name = str(full_name).strip().rstrip(".")
+    parts = [p.strip() for p in name.split(";") if p.strip()] or [name]
+    chosen = parts[0]
+    if len(parts) > 1 and lead_line_description:
+        first_word = re.sub(r"[^a-z0-9-]", "", str(lead_line_description).split()[0].lower())
+        if first_word:
+            for p in parts:
+                if re.search(rf"\b{re.escape(first_word)}\b", p, re.IGNORECASE):
+                    chosen = p
+                    break
+    short = _PARENS.sub("", chosen)
+    m = _HEADING_QUALIFIERS.search(short)
+    if m and m.start() > 0:
+        short = short[:m.start()]
+    short = re.sub(r"\s+", " ", short).strip(" ,;:.")
+    if not short:
+        short = chosen
+    return short[0].upper() + short[1:]
 
 
 # ----------------------------------------------------------------------------

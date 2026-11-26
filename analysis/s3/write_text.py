@@ -162,7 +162,7 @@ def takeaways(F: dict) -> str:
         "Rendered by `analysis/s3/write_text.py` from `analysis/s3/facts/*.json`. Every number below was computed by the scripts in "
         "`analysis/s3/` from `data/clean/` and `config/`. Sources: World Bank WDI for levels (openness, balances and the current "
         "account, with WDI GDP behind every share of GDP), CEPII BACI HS02 V202601 for product and partner structure (Senegal from "
-        "2003), UN Comtrade public preview "
+        "2003), UN Comtrade's HS 2002 classification list for product names, UN Comtrade public preview "
         "for Senegal's own 2024 and 2025 reports. Ranks use 1 = most open or most diversified and always say 'of N'. "
         "No chart in this section rests on a source pending clearance.",
         "",
@@ -210,7 +210,9 @@ def takeaways(F: dict) -> str:
         f"{rm['global_n']} worldwide and {rm['regional']} of {rm['regional_n']} in Sub-Saharan Africa. Concentration {'rose' if hhi_rose else 'fell'} from "
         f"{f(conc['exports_compare']['hhi'], 3)} in {p['compare_year']} (rank {conc['rank_exports_compare']['global']} of {conc['rank_exports_compare']['global_n']}) "
         f"as exports to {riser_txt} grew. Peers: " + ", ".join(
-            f"{names[i]} {f(p['concentration'][i]['exports']['hhi'], 3)}" for i in isos[1:]) + ". | s3-partner-hhi-exports, s3-partner-hhi-imports, s3-concentration-table |",
+            f"{names[i]} {f(p['concentration'][i]['exports']['hhi'], 3)}"
+            + (f" ({p['latest_year']} data incomplete)" if i in p["incomplete_peers_latest_year"] else "") for i in isos[1:])
+        + ". | s3-partner-hhi-exports, s3-partner-hhi-imports, s3-concentration-table |",
         f"| 3.6 Twenty-year evolution | **{d['verdict']} Primary commodities went from "
         f"{f(cm[y0]['Primary commodities'])}% of goods exports in {y0} to {f(cm[y1]['Primary commodities'])}% in {y1}, and fuels plus other mining from "
         f"{f(exd[y0]['Fuels (HS 27)'] + exd[y0]['Mining excluding fuels (gold, phosphates, cement, ores)'])}% to "
@@ -252,19 +254,33 @@ def takeaways(F: dict) -> str:
             f"report, almost entirely {nic['sub_group'].lower()} ({f(nic['share_of_trade_with_partner'], 0)}% of the flow). Nicaragua is not an oil producer, "
             f"so this flow is suspect.{code_txt} It is left in the charts as reported and flagged here.")
     if p["incomplete_peers_latest_year"]:
+        L_ = p["latest_year"]
         for iso in p["incomplete_peers_latest_year"]:
             cp = p["completeness_latest_year"][iso]
-            lines.append(
-                f"- {names[iso]}'s {p['latest_year']} BACI exports ({f(cp['exports_latest_bn'], 2)} bn USD) are only "
-                f"{f(cp['exports_ratio_latest_to_prev'] * 100, 0)}% of its {p['latest_year'] - 1} value ({f(cp['exports_prev_bn'], 2)} bn), so its "
-                f"{p['latest_year']} partner concentration is not reliable. Senegal's own {p['latest_year']} total is close to its customs report, so Senegal's figures stand.")
+            bits = []
+            for flow, word in (("exports", "export"), ("imports", "import")):
+                fc = cp[flow]
+                if fc["flag_value"]:
+                    bits.append(f"{flow} of {f(fc['value_latest_bn'], 2)} bn USD are only {f(fc['value_ratio_latest_to_prev'] * 100, 0)}% of the "
+                                f"{L_ - 1} value ({f(fc['value_prev_bn'], 2)} bn)")
+                if fc["flag_partners"]:
+                    bits.append(f"{word} partners fell from {fc['partners_prev']} to {fc['partners_latest']}")
+            lines.append(f"- {names[iso]}'s {L_} BACI data look incomplete: its " + " and its ".join(bits)
+                         + f". Its {L_} partner concentration is not reliable.")
+        rule = p["incomplete_rule"]
+        lines.append(f"- The incompleteness rule: a flow is flagged when its {L_} value or partner count is below two thirds of {L_ - 1}. "
+                     f"It flags {rule['flagged_exporters']} of {rule['compared_exporters']} exporters and {rule['flagged_importers']} of "
+                     f"{rule['compared_importers']} importers among the ranked economies with flows in both years, because partner reports "
+                     f"for {L_} are still arriving. Senegal's own {L_} total is close to its customs report, so Senegal's figures stand.")
     lines += [
         f"- Consistency checks passed: WDI net goods and services equals goods net plus services net (max relative gap "
         f"{f(b['consistency_max_rel_gap'] * 100, 3)}%), the manufactures share from the HS6 file equals the world HS2 file (max gap "
         f"{f(st['manuf_consistency_max_gap_points'], 4)} points), and the export HHI from the partner file equals the bilateral totals file "
         f"(gap {p['hhi_consistency_gap']:.1e}).",
-        "- Product tables label HS4 headings with the sub-group from config/product_groups.csv except the fuel headings, because no clean file "
-        "carries HS4 names yet (request to data-puller: `data/clean/hs_names.csv` with hs4 and hs4_name from the BACI product codes file).",
+        "- Product tables name HS4 headings with the official HS 2002 heading names from UN Comtrade's classification list "
+        "(`data/clean/hs_names.csv`, built from the raw reference file by `analysis/s3/build_hs_names.py`), shortened mechanically as the "
+        "chart notes explain. The fuel charts keep the names already in the fuels table: the same list for the BACI series, and Senegal's "
+        "own report's wording for the Comtrade series.",
         "",
         "## Ranks in this section (1 = best as defined, always of N)",
         "",

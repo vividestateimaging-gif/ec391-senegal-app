@@ -1,0 +1,1344 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Senegal - Enquête Harmonisée sur le Conditions de Vie des Ménages 2018-2019</title>
+<meta name="description" content="The Senegal EHCVM 2018/19 is implemented by the National Agency of Statistics and Demography (ANSD) with support from the World Bank and the WAEMU Commission. The objective of the program is to strengthen the capacity of its member countries (Benin, Burkina Faso, Cote d’Ivoire, Guinee Bissau, Mali, Niger, Senegal, and Togo) to conduct living conditions surveys that meet harmonized, regional standards and to make the collected micro-data publicly accessible. The EHCVM is a nationally representative survey of 7,100 households, which are also representative of the geopolitical zones (at both the urban and rural level). The survey uses two main survey instruments: a household/individual questionnaire, and a community-level questionnaire. The surveys took place in two waves with each wave covering half of the sample. The first wave was fielded between September 2018 and December 2018, while the second wave occurred between April 2019 and July 2019. The two-wave approach was chosen to account for seasonality of consumption."/>
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+    
+
+<link rel="stylesheet" href="https://microdata.worldbank.org/themes/nada52/css/fonts.css?v20260721">
+<link rel="stylesheet" href="https://microdata.worldbank.org/themes/nada52/css/style.css?v20260927-3">
+<link rel="stylesheet" href="https://microdata.worldbank.org/themes/nada52/css/custom.css?v20260625">
+<link rel="stylesheet" href="https://microdata.worldbank.org/themes/nada52/css/home.css?v20260927-1">
+<link rel="stylesheet" href="https://microdata.worldbank.org/themes/nada52/css/variables.css?v07042021">
+<link rel="stylesheet" href="https://microdata.worldbank.org/themes/nada52/css/facets.css?v062021">
+<link rel="stylesheet" href="https://microdata.worldbank.org/themes/nada52/css/catalog-tab.css?v07052021">
+<link rel="stylesheet" href="https://microdata.worldbank.org/themes/nada52/css/catalog-card.css?v10102021-1">
+<link rel="stylesheet" href="https://microdata.worldbank.org/themes/nada52/css/filter-action-bar.css?v14052021-3">
+
+    <script src="//code.jquery.com/jquery-3.2.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+
+<script type="text/javascript">
+    var CI = {'base_url': 'https://microdata.worldbank.org/'};
+
+    if (top.frames.length!=0) {
+        top.location=self.document.location;
+    }
+
+    $(document).ready(function()  {
+        /*global ajax error handler */
+        $( document ).ajaxError(function(event, jqxhr, settings, exception) {
+            if(jqxhr.status==401){
+                window.location=CI.base_url+'/auth/login/?destination=catalog/';
+            }
+            else if (jqxhr.status>=500){
+                alert(jqxhr.responseText);
+            }
+        });
+
+    }); //end-document-ready
+
+</script>
+
+
+<script type="application/ld+json">
+    {
+    "@context": "https://schema.org/",
+    "@type": "Dataset",
+    "url": "https://microdata.worldbank.org/catalog/4297",
+    "name": "Enqu\u00eate Harmonis\u00e9e sur le Conditions de Vie des M\u00e9nages 2018-2019 - Senegal",
+    "sameAs": "https://doi.org/10.48529/jgm9-ck77",
+    "identifier": [
+        "SEN_2018_EHCVM_v03_M",
+        "https://doi.org/10.48529/jgm9-ck77"
+    ],
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "Microdata Library",
+        "url": "https://microdata.worldbank.org/"
+    },
+    "dateCreated": "2022-02-15T14:36:23-05:00",
+    "dateModified": "2026-11-18T11:36:24-05:00",
+    "description": "The Senegal EHCVM 2018/19 is implemented by the National Agency of Statistics and Demography (ANSD) with support from the World Bank and the WAEMU Commission. The objective of the program is to strengthen the capacity of its member countries (Benin, Burkina Faso, Cote d\u2019Ivoire, Guinee Bissau, Mali, Niger, Senegal, and Togo) to conduct living conditions surveys that meet harmonized, regional standards and to make the collected micro-data publicly accessible. The EHCVM is a nationally representative survey of 7,100 households, which are also representative of the geopolitical zones (at both the urban and rural level). The survey uses two main survey instruments: a household/individual questionnaire, and a community-level questionnaire. The surveys took place in two waves with each wave covering half of the sample. The first wave was fielded between September 2018 and December 2018, while the second wave occurred between April 2019 and July 2019. The two-wave approach was chosen to account for seasonality of consumption.",
+    "temporalCoverage": "2018/2019",
+    "spatialCoverage": {
+        "@type": "Place",
+        "name": "Senegal"
+    },
+    "creator": [
+        {
+            "@type": "Organization",
+            "name": "Agence National de la Statistique et de la D\u00e9mographie (ANSD)"
+        }
+    ],
+    "producer": [
+        {
+            "@type": "Organization",
+            "name": "WAEMU Commission"
+        },
+        {
+            "@type": "Organization",
+            "name": "World Bank Group"
+        }
+    ]
+}</script>
+<script>var STUDY_ID = "4297";</script><script src="https://microdata.worldbank.org/javascript/analytics-tracker.js?v=1790974312"></script>
+<script>
+if (typeof NADA !== 'undefined' && NADA.Analytics) {
+	NADA.Analytics.init({
+		baseUrl: 'https://microdata.worldbank.org/',
+		enabled: true,
+		builtinEnabled: true,
+		gaEnabled: false,
+		debug: false,
+		sessionTimeoutMinutes: 5,
+		dedupeWindowMinutes: 5,
+		csrfToken: '9fe299f1cac0ff11967db2493d29d7bd',
+		csrfTokenName: 'ncsrf'
+	});
+}
+</script>
+</head>
+
+<body>
+
+    <!-- site header -->
+    <style>
+.site-header .navbar-light .no-logo .navbar-brand--sitename {border:0px!important;margin-left:0px}
+.site-header .navbar-light .no-logo .nada-site-title {font-size:18px;}
+</style>
+<header class="site-header">
+    
+        
+
+    <div class="container">
+
+        <div class="row">
+            <div class="col-12">
+                <nav class="navbar navbar-expand-md navbar-light rounded navbar-toggleable-md wb-navbar">
+
+                                                            <div class="navbar-brand">
+                        <a href="http://www.worldbank.org" class="g01v1-logo wb-logo">
+                            <img title="The World Bank Working for a World Free of Poverty" alt="The World Bank Working for a World Free of Poverty" src="https://microdata.worldbank.org/themes/nada52/images/logo-wb-header-en.svg" class="img-responsive">
+                        </a>
+                        <strong><a class="nada-sitename" href="https://microdata.worldbank.org/">Microdata Library</a></strong>
+                        
+                    </div>
+                    
+
+                                                            
+
+                    <button class="navbar-toggler navbar-toggler-right collapsed wb-navbar-button-toggler" type="button" data-toggle="collapse" data-target="#containerNavbar" aria-controls="containerNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <!-- Start menus -->
+                    <!-- Start menus -->
+<div class="navbar-collapse collapse" id="containerNavbar" aria-expanded="false">
+        <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+	<a class="nav-link"
+		href="https://microdata.worldbank.org/catalog">
+		Data Catalog	</a>
+</li>
+<li class="nav-item">
+	<a class="nav-link"
+		href="https://microdata.worldbank.org/about">
+		About	</a>
+</li>
+<li class="nav-item">
+	<a class="nav-link"
+		href="https://microdata.worldbank.org/collections">
+		Collections	</a>
+</li>
+<li class="nav-item">
+	<a class="nav-link"
+		href="https://microdata.worldbank.org/citations">
+		Citations	</a>
+</li>
+<li class="nav-item">
+	<a class="nav-link"
+		href="https://microdata.worldbank.org/terms-of-use">
+		Terms of use	</a>
+</li>
+        
+<li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="" id="dropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                <i class="fas fa-user-circle fa-lg"></i>Login            </a>
+            <div class="dropdown-menu dropdown-menu-right" aria-labelledby="dropdownMenuLink">
+                <a class="dropdown-item" href="https://microdata.worldbank.org/auth/login">Login</a>
+            </div>
+    </li>
+<!-- /row -->
+    </ul>
+
+</div>
+<!-- Close Menus -->
+                    <!-- Close Menus -->
+
+                </nav>
+            </div>
+
+        </div>
+        <!-- /row -->
+
+    </div>
+
+</header>
+    <!-- page body -->
+    <div class="wp-page-body container-fluid page-catalog catalog">
+
+        <div class="body-content-wrap theme-nada-2">
+
+            <!--breadcrumbs -->
+            <div class="container">
+                                                    <ol class="breadcrumb wb-breadcrumb">
+                        	    <div class="breadcrumbs" xmlns:v="http://rdf.data-vocabulary.org/#">
+           <span typeof="v:Breadcrumb">
+                		         <a href="https://microdata.worldbank.org//" rel="v:url" property="v:title">Home</a> /
+                        
+       </span>
+                  <span typeof="v:Breadcrumb">
+                		         <a href="https://microdata.worldbank.org//catalog" rel="v:url" property="v:title">Central Data Catalog</a> /
+                        
+       </span>
+                  <span typeof="v:Breadcrumb">
+                		         <a href="https://microdata.worldbank.org//catalog/lsms" rel="v:url" property="v:title">LSMS</a> /
+                        
+       </span>
+                  <span typeof="v:Breadcrumb">
+        	         	         <a class="active" href="https://microdata.worldbank.org//catalog/4297" rel="v:url" property="v:title">SEN_2018_EHCVM_V03_M</a>
+                        
+       </span>
+               </div>
+                    </ol>
+                            </div>
+            <!-- /breadcrumbs -->
+
+            <style>
+.metadata-sidebar-container .nav .active{
+	background:#e9ecef;		
+}
+.study-metadata-page .page-header .nav-tabs .active a {
+	background: white;
+	font-weight: bold;
+	border-top: 2px solid #0071bc;
+	border-left:1px solid gainsboro;
+	border-right:1px solid gainsboro;
+}
+
+.study-info-content {
+    font-size: 14px;
+}
+
+.study-subtitle{
+	font-size:.7em;
+	margin-bottom:10px;
+}
+
+.badge-outline{
+	background:transparent;
+	color:#03a9f4;
+	border:1px solid #9e9e9e;
+}
+.study-header-right-bar span{
+	display:block;
+	margin-bottom:15px;
+}
+.study-header-right-bar{
+	font-size:14px;
+	color:gray;
+}
+.get-microdata-btn{
+	font-size:14px;
+}
+
+.link-col .badge{
+	font-size:14px;
+	font-weight:normal;
+	background:transparent;
+	border:1px solid #9E9E9E;
+	color:#03a9f4;
+}
+
+.link-col .badge:hover{
+	background:#03a9f4;
+	color:#ffffff;
+}
+
+.study-header-right-bar .stat{
+	margin-bottom:10px;
+	font-size:small;
+}
+
+.study-header-right-bar .stat .stat-label{
+	font-weight:bold;
+	text-transform:uppercase;
+}
+
+.field-metadata__table_description__ref_country .field-value,
+.field-metadata__study_desc__study_info__nation .field-value{
+	max-height:350px;
+	overflow:auto;
+}
+.field-metadata__table_description__ref_country .field-value  ::-webkit-scrollbar,
+.field-metadata__study_desc__study_info__nation .field-value ::-webkit-scrollbar {
+  -webkit-appearance: none;
+  width: 7px;
+}
+
+.field-metadata__table_description__ref_country .field-value  ::-webkit-scrollbar-thumb,
+.field-metadata__study_desc__study_info__nation .field-value ::-webkit-scrollbar-thumb {
+  border-radius: 4px;
+  background-color: rgba(0, 0, 0, .5);
+  box-shadow: 0 0 1px rgba(255, 255, 255, .5);
+}
+</style>
+
+
+<div class="page-body-full study-metadata-page">
+	<span 
+		id="dataset-metadata-info" 
+		data-repositoryid="lsms"
+		data-id="4297"
+		data-idno="SEN_2018_EHCVM_v03_M"
+	></span>
+
+<div class="container-fluid page-header">
+<div class="container">
+
+
+<style>
+@media (max-width: 767.98px) {
+	.study-info .collection-thumb-container {
+		margin-bottom: 1rem;
+	}
+	.study-info .collection-thumb-container img {
+		max-width: 120px;
+	}
+}
+</style>
+<div class="row study-info">
+					<div class="col-md-2">
+			<div class="collection-thumb-container">
+				<a href="https://microdata.worldbank.org/catalog/lsms">
+				<img  src="https://microdata.worldbank.org/files/icon-lsms.png?v=1795019784" class="mr-3 img-fluid img-thumbnail" alt="lsms" title="Living Standards Measurement Study (LSMS)"/>
+				</a>
+			</div>		
+		</div>
+	
+	<div class="col">
+		
+		<div>
+		    <h1 class="mt-0 mb-1" id="dataset-title">
+                <span>Enquête Harmonisée sur le Conditions de Vie des Ménages 2018-2019</span>
+                            </h1>
+            <div class="clearfix">
+		        <h6 class="sub-title float-left" id="dataset-sub-title"><span id="dataset-country">Senegal</span>, <span id="dataset-year">2018 - 2019</span></h6>
+                                <a  
+                    href="https://microdata.worldbank.org/catalog/4297/get-microdata" 
+                    class="get-microdata-btn badge badge-primary wb-text-link-uppercase float-left ml-3" 
+                    title="Get Microdata">					
+                    <span class="fa fa-download"></span>
+                    Get Microdata                </a>
+                                
+            </div>
+		</div>
+
+		<div class="row study-info-content">
+		
+            <div class="col pr-5">
+
+                <div class="row mt-4 mb-2 pb-2  border-bottom">
+                    <div class="col-md-2">
+                        Reference ID                    </div>
+                    <div class="col">
+                        <div class="study-idno">
+                            SEN_2018_EHCVM_v03_M                            
+                        </div>
+                    </div>
+                </div>
+
+                                <div class="row mb-2 pb-2  border-bottom">
+                    <div class="col-md-2">
+                        DOI                    </div>
+                    <div class="col">
+                        <div class="study-doi">
+                                                            <a target="_blank" href="https://doi.org/10.48529/jgm9-ck77">https://doi.org/10.48529/jgm9-ck77</a>
+                                                    </div>
+                    </div>
+                </div>
+                		
+                                <div class="row mb-2 pb-2  border-bottom">
+                    <div class="col-md-2">
+                        Producer(s)                    </div>
+                    <div class="col">
+                        <div class="producers">
+                            Agence National de la Statistique et de la Démographie (ANSD)                        </div>
+                    </div>
+                </div>
+                                
+                
+                 
+                <div class="row  border-bottom mb-2 pb-2 mt-2">
+                    <div class="col-md-2">
+                        Collection(s)                    </div>
+                    <div class="col">
+                        <div class="collections link-col">           
+                                                            <span class="collection">
+                                    <a href="https://microdata.worldbank.org/collections/lsms">
+                                        <span class="badge badge-primary">Living Standards Measurement Study (LSMS)</span>
+                                    </a>                                    
+                                </span>
+                                                    </div>
+                    </div>
+                </div>
+                
+                
+                <div class="row border-bottom mb-2 pb-2 mt-2">
+                    <div class="col-md-2">
+                        Metadata                    </div>
+                    <div class="col">
+                        <div class="metadata">
+                            <!--metadata-->
+                            <span class="mr-2 link-col">
+                                                                                            
+                                                                    <a class="download" 
+                                       href="https://microdata.worldbank.org/metadata/export/4297/ddi" 
+                                       title="DDI Codebook (2.5)"
+                                       data-filename="metadata-4297.xml"
+                                       data-dctype="metadata"
+                                       data-isurl="0"
+                                       data-extension="xml"
+                                       data-sid="4297">
+                                        <span class="badge badge-primary"> DDI/XML</span>
+                                    </a>
+                                
+                                <a class="download" 
+                                   href="https://microdata.worldbank.org/metadata/export/4297/json" 
+                                   title="JSON"
+                                   data-filename="metadata-4297.json"
+                                   data-dctype="metadata"
+                                   data-isurl="0"
+                                   data-extension="json"
+                                   data-sid="4297">
+                                    <span class="badge badge-info">JSON</span>
+                                </a>
+                            </span>	
+                            <!--end-metadata-->
+                        </div>
+                    </div>
+                </div>
+
+                
+                	    </div>
+	
+	</div>
+
+	</div>
+
+    <div class="col-md-2 border-left">
+		<!--right-->
+		<div class="study-header-right-bar">
+				<div class="stat">
+					<div class="stat-label">Created on </div>
+					<div class="stat-value">Feb 15, 2022</div>
+				</div>
+
+				<div class="stat">
+					<div class="stat-label">Last modified </div>
+					<div class="stat-value">Nov 18, 2026</div>
+				</div>
+				
+									<div class="stat">
+						<div class="stat-label">Page views </div>
+						<div class="stat-value">253812</div>
+					</div>
+				
+									<div class="stat">
+						<div class="stat-label">Downloads </div>
+						<div class="stat-value">6013</div>
+					</div>				
+						</div>		
+		<!--end-right-->
+	</div>
+
+</div>
+
+
+
+
+<!-- Nav tabs -->
+<ul class="nav nav-tabs wb-nav-tab-space flex-wrap" role="tablist">
+								<li class="nav-item tab-description active"  >
+				<a href="https://microdata.worldbank.org/catalog/4297/study-description" class="nav-link wb-nav-link wb-text-link-uppercase active" role="tab"  data-id="related-materials" >Study Description</a>
+			</li>
+										<li class="nav-item tab-data_dictionary "  >
+				<a href="https://microdata.worldbank.org/catalog/4297/data-dictionary" class="nav-link wb-nav-link wb-text-link-uppercase " role="tab"  data-id="related-materials" >Data Description</a>
+			</li>
+										<li class="nav-item tab-related_materials "  >
+				<a href="https://microdata.worldbank.org/catalog/4297/related-materials" class="nav-link wb-nav-link wb-text-link-uppercase " role="tab"  data-id="related-materials" >Documentation</a>
+			</li>
+										<li class="nav-item nav-item-get-microdata tab-get_microdata " >
+				<a href="https://microdata.worldbank.org/catalog/4297/get-microdata" class="nav-link wb-nav-link wb-text-link-uppercase " role="tab" data-id="related-materials" >
+					<span class="get-microdata icon-da-public"></span> Get Microdata				</a>
+			</li>                            
+									</ul>
+<!-- end nav tabs -->
+</div>
+</div>
+
+
+
+<div class="container study-metadata-body-content " >
+
+
+<!-- tabs -->
+<div id="tabs" class="study-metadata ui-tabs ui-widget ui-widget-content ui-corner-all study-tabs" >	
+  
+  <div id="tabs-1" aria-labelledby="ui-id-1" class="ui-tabs-panel ui-widget-content ui-corner-bottom" role="tabpanel" >
+  	
+        <div class="tab-body-no-sidebar-x"><div class="container-fluid" data-display-template-uid="660466dfe15925fe8c3e3ac300e01856" data-display-template-name="Microdata Library Template" data-display-template-resolution="database_default" data-display-template-type="custom" data-display-template-status="published" data-display-template-data-type="survey">
+    <div class="row">
+        <div class="col-md-3">
+            <div class="navbar-collapse sticky-top metadata-sidebar-container">
+            <div class="nav flex-column">
+                            <li class="nav-item">                    
+                    <a class="nav-link" href="#study_desc.title_statement">Identification</a>
+                </li>
+                            <li class="nav-item">                    
+                    <a class="nav-link" href="#study_description.version">Version</a>
+                </li>
+                            <li class="nav-item">                    
+                    <a class="nav-link" href="#study_desc1674579453273">Scope</a>
+                </li>
+                            <li class="nav-item">                    
+                    <a class="nav-link" href="#study_desc1684331110642">Coverage</a>
+                </li>
+                            <li class="nav-item">                    
+                    <a class="nav-link" href="#study_desc1684331430702">Producers and sponsors</a>
+                </li>
+                            <li class="nav-item">                    
+                    <a class="nav-link" href="#study_desc1674579234511">Sampling</a>
+                </li>
+                            <li class="nav-item">                    
+                    <a class="nav-link" href="#study_desc1684332949622">Survey instrument</a>
+                </li>
+                            <li class="nav-item">                    
+                    <a class="nav-link" href="#study_desc1684332928200">Data collection</a>
+                </li>
+                            <li class="nav-item">                    
+                    <a class="nav-link" href="#data_access">Access policy</a>
+                </li>
+                            <li class="nav-item">                    
+                    <a class="nav-link" href="#study_desc1684335112393">Disclaimer and copyrights</a>
+                </li>
+                            <li class="nav-item">                    
+                    <a class="nav-link" href="#study_desc1684335140110">Contacts</a>
+                </li>
+                            <li class="nav-item">                    
+                    <a class="nav-link" href="#doc_desc.title_statement">Metadata production</a>
+                </li>
+                            <li class="nav-item">                    
+                    <a class="nav-link" href="#citations_section">Citation</a>
+                </li>
+                        </div>
+            </div>
+        </div>
+        <div class="col-md-9">
+            <div><div class="field-section-container pb-3"><h2 class="field-section" id="study_desc.title_statement">Identification</h2><div class="mb-2 field field-study_desc.title_statement.idno"><div class="font-weight-bold field-title">Survey ID number</div><div class="field-value"><span>SEN_2018_EHCVM_v03_M</span></div></div><div class="mb-2 field field-study_desc.title_statement.title"><div class="font-weight-bold field-title">Title</div><div class="field-value"><span>Enquête Harmonisée sur le Conditions de Vie des Ménages 2018-2019</span></div></div><div class="mb-2 field field-study_desc.title_statement.alternate_title"><div class="font-weight-bold field-title">Abbreviation or Acronym</div><div class="field-value"><span>EHCVM 2018-19</span></div></div><div class="mb-2 field field-study_desc.title_statement.translated_title"><div class="font-weight-bold field-title">Translated Title</div><div class="field-value"><span>Harmonized Survey on Households Living Standards 2018-2019</span></div></div><div class="table-responsive field field-study_desc_study_info_nation">
+	<div class="field-title">Country/Economy</div>
+<div class="">
+<table class="table table-sm table-bordered table-striped table-condensed xsl-table table-grid">
+		<tr>
+					<th>Name</th>
+					<th>Country code</th>
+			</tr>
+			<tr>
+				<td>
+							<span>Senegal</span>					</td>
+				<td>
+							<span>SEN</span>					</td>
+			</tr>
+	</table>
+</div>
+</div>
+<div class="mb-2 field field-study_desc.series_statement.series_name"><div class="font-weight-bold field-title">Study type</div><div class="field-value"><span>Living Standards Measurement Study [hh/lsms]</span></div></div><div class="mb-2 field field-study_desc.series_statement.series_info"><div class="font-weight-bold field-title">Series Information</div><div class="field-value"><span>The Senegal EHCVM 2018/19 is the first edition of a nationally representative household survey conducted within the West Africa Economic Monetary Union (WAEMU) Household Survey harmonization Project (P153702) a joint program by the World Bank and the WAEMU Commision that aims at producing household survey data in member countries (Benin, Burkina Faso, Chad, Cote d’Ivoire, Guinea Bissau, Mali, Niger, Senegal and Togo). The survey covers all regions and includes approximately 7,100 households.</span></div></div><div class="mb-2 field field-study_desc.study_info.abstract"><div class="font-weight-bold field-title">Abstract</div><div class="field-value"><span>The Senegal EHCVM 2018/19 is implemented by the National Agency of Statistics and Demography (ANSD) with support from the World Bank and the WAEMU Commission. The objective of the program is to strengthen the capacity of its member countries (Benin, Burkina Faso, Cote d’Ivoire, Guinee Bissau, Mali, Niger, Senegal, and Togo) to conduct living conditions surveys that meet harmonized, regional standards and to make the collected micro-data publicly accessible. The EHCVM is a nationally representative survey of 7,100 households, which are also representative of the geopolitical zones (at both the urban and rural level).<br>
+<br>
+The survey uses two main survey instruments: a household/individual questionnaire, and a community-level questionnaire. The surveys took place in two waves with each wave covering half of the sample. The first wave was fielded between September 2018 and December 2018, while the second wave occurred between April 2019 and July 2019. The two-wave approach was chosen to account for seasonality of consumption.</span></div></div><div class="mb-2 field field-study_desc.study_info.data_kind"><div class="font-weight-bold field-title">Kind of Data</div><div class="field-value"><span>Sample survey data [ssd]</span></div></div><div class="mb-2 field field-study_desc.study_info.analysis_unit"><div class="font-weight-bold field-title">Unit of Analysis</div><div class="field-value"><span>- Household<br>
+- Individual<br>
+- Community</span></div></div></div><div class="field-section-container pb-3"><h2 class="field-section" id="study_description.version">Version</h2><div class="mb-2 field field-study_desc.version_statement.version"><div class="font-weight-bold field-title">Version Description</div><div class="field-value"><span>Version 03: Edited and anonymous data for public distribution.</span></div></div><div class="mb-2 field field-study_desc.version_statement.version_notes"><div class="font-weight-bold field-title">Version Notes</div><div class="field-value"><p>Version 01: Additional data includes:</p>
+<ul>
+<li>ehcvm_ponderations_SEN2018</li>
+<li>ehcvm_individu_SEN2018</li>
+<li>ehcvm_menage_SEN2018</li>
+<li>ehcvm_welfare_SEN2018</li>
+</ul>
+<p>Version 02: One dataset has been added:</p>
+<ul>
+<li>grappe_gps_sen2018</li>
+</ul>
+<p>Version 03: Dataset updates</p>
+<ul>
+<li>s01_me_sen2018.dta</li>
+<li>s06_me_sen2018.dta</li>
+<li>s10_2_me_sen2018.dta</li>
+<li>s16a_me_sen2018.dta</li>
+<li>s16c_me_sen2018.dta</li>
+<li>s02_co_sen2018.dta</li>
+<li>s04_co_sen2018.dta</li>
+</ul></div></div></div><div class="field-section-container pb-3"><h2 class="field-section" id="study_desc1674579453273">Scope</h2><div class="mb-2 field field-study_desc.study_info.notes"><div class="font-weight-bold field-title">Notes</div><div class="field-value"><p>The EHCVM 2018-2019 covered the following topics:</p>
+<p>HOUSEHOLD </p>
+<ul>
+<li>Household identification including geographic area identification information</li>
+<li>Household roster</li>
+<li>Education (all individuals 3 years old and older)</li>
+<li>Health (past 30 days / three months recall / twelve months recall)</li>
+<li>Employment</li>
+<li>Non-employment income</li>
+<li>Saving and credits</li>
+<li>Food consumption (past 7 days / 30 days recall)</li>
+<li>Food security</li>
+<li>Nonfood consumption (past 7 days / 30 days / 3 months recall / 6 months recall)</li>
+<li>Nonagricultural enterprises</li>
+<li>Housing</li>
+<li>Household’s assets</li>
+<li>Transfers</li>
+<li>Shocks and survival strategies</li>
+<li>Safety nets</li>
+<li>Agriculture</li>
+<li>Livestock</li>
+<li>Fishing</li>
+<li>Agricultural equipment</li>
+<li>Relative poverty</li>
+</ul>
+<p>COMMUNITY</p>
+<ul>
+<li>Community identification</li>
+<li>Respondent characteristics</li>
+<li>Community existence and accessibility of social services</li>
+<li>Community agriculture</li>
+<li>Community participation</li>
+<li>Community food prices</li>
+</ul></div></div></div><div class="field-section-container pb-3"><h2 class="field-section" id="study_desc1684331110642">Coverage</h2><div class="mb-2 field field-study_desc.study_info.geog_coverage"><div class="font-weight-bold field-title">Geographic Coverage</div><div class="field-value"><p>National coverage</p></div></div><div class="mb-2 field field-study_desc.study_info.universe"><div class="font-weight-bold field-title">Universe</div><div class="field-value"><p>The survey covered all de jure households excluding prisons, hospitals, military barracks, and school dormitories.</p></div></div></div><div class="field-section-container pb-3"><h2 class="field-section" id="study_desc1684331430702">Producers and sponsors</h2><div class="table-responsive field field-study_desc_authoring_entity">
+	<div class="field-title">Primary investigators</div>
+<div class="">
+<table class="table table-sm table-bordered table-striped table-condensed xsl-table table-grid">
+		<tr>
+					<th>Name</th>
+					<th>Affiliation</th>
+			</tr>
+			<tr>
+				<td>
+							<span>Agence National de la Statistique et de la Démographie (ANSD)</span>					</td>
+				<td>
+							<span>Gouvernement du Senegal</span>					</td>
+			</tr>
+	</table>
+</div>
+</div>
+<div class="table-responsive field field-study_desc_production_statement_producers">
+	<div class="field-title">Producers</div>
+<div class="">
+<table class="table table-sm table-bordered table-striped table-condensed xsl-table table-grid">
+		<tr>
+					<th>Name</th>
+					<th>Role</th>
+			</tr>
+			<tr>
+				<td>
+							<span>WAEMU Commission</span>					</td>
+				<td>
+							<p>Collaborated in design, implementation and analysis</p>					</td>
+			</tr>
+		<tr>
+				<td>
+							<span>World Bank Group</span>					</td>
+				<td>
+							<p>Collaborated in design, implementation and analysis</p>					</td>
+			</tr>
+	</table>
+</div>
+</div>
+<div class="table-responsive field field-study_desc_production_statement_funding_agencies">
+	<div class="field-title">Funding Agency/Sponsor</div>
+<div class="">
+<table class="table table-sm table-bordered table-striped table-condensed xsl-table table-grid">
+		<tr>
+					<th>Name</th>
+					<th>Abbreviation</th>
+					<th>Role</th>
+			</tr>
+			<tr>
+				<td>
+							<span>World Bank Group</span>					</td>
+				<td>
+							<span>WBG</span>					</td>
+				<td>
+							<p>Funded the study</p>					</td>
+			</tr>
+	</table>
+</div>
+</div>
+</div><div class="field-section-container pb-3"><h2 class="field-section" id="study_desc1674579234511">Sampling</h2><div class="mb-2 field field-study_desc.method.data_collection.sampling_procedure"><div class="font-weight-bold field-title">Sampling Procedure</div><div class="field-value"><p>The Senegal EHCVM 2018/19 sample covers all regions with urban and rural areas surveyed in all regions.</p>
+<p>Upon deciding on the sample size and repartition, the survey design team implemented a 2-stage sampling methodology. At the first stage, 598 enumeration areas (EAs) were selected from the sample frame. In the second stage, 12 households were selected in each enumeration area randomly.</p>
+<p>The total survey sample size is 7156 households - 3941 from urban areas and 3215 from rural areas. After that, the survey design randomly divided each enumeration area into two equal groups. The survey team interrogated the first group in wave 1 and the other in wave 2. Finally, for various reasons, including availability and quality monitoring, the final sample size comprises slightly more households (twenty) in round 2 than in round 1. In wave one, the survey teams interviewed 3568 households (1961 in urban areas and 1607 in rural areas. In wave two, the teams interviewed 3588 households (1980 in urban areas and 1608 in rural areas).</p></div></div></div><div class="field-section-container pb-3"><h2 class="field-section" id="study_desc1684332949622">Survey instrument</h2><div class="mb-2 field field-study_desc.method.data_collection.research_instrument"><div class="font-weight-bold field-title">Questionnaires</div><div class="field-value"><p>The Senegal ECHVM 2018/19 consists of two questionnaires for each of the two visits. The Household Questionnaires was administered to all households in the sample. The Community Questionnaire was administered to the community to collect information on the socio-economic indicators of the enumeration areas where the sample households reside.</p>
+<p>EHCVM 2018/19 Household Questionnaire: The Households Questionnaire provides information on demographics; education; health; employment (including activity-related information, primary and secondary employments); nonjob revenues; saving and credit (including information for payments due for 15 years old members of the household); food consumption; food security; nonfood consumption; nonagricultural enterprises; housing; household’s assets; transfers (received and sent); shocks and survival strategies; safety nets; agriculture (including information on plots, costs of inputs, and crops); livestock; fishing; agricultural equipment; and a module that provides indicators to helps users situate the household on the poverty spectrum based on subjective considerations and comparative indicators.</p>
+<p>EHCVM 2018/19 Community Questionnaire: The Community Questionnaire solicits information on general community’s characteristics; community access to infrastructure and to social services; community agricultural activity; community participation; and local retail price information.</p></div></div></div><div class="field-section-container pb-3"><h2 class="field-section" id="study_desc1684332928200">Data collection</h2><div class="table-responsive field field-study_desc_study_info_coll_dates">
+	<div class="field-title">Dates of Data Collection</div>
+<div class="">
+<table class="table table-sm table-bordered table-striped table-condensed xsl-table table-grid">
+		<tr>
+					<th>Start</th>
+					<th>End</th>
+					<th>Cycle</th>
+			</tr>
+			<tr>
+				<td>
+							<span>2018-09</span>					</td>
+				<td>
+							<span>2018-12</span>					</td>
+				<td>
+							<span>First visit</span>					</td>
+			</tr>
+		<tr>
+				<td>
+							<span>2019-04</span>					</td>
+				<td>
+							<span>2019-07</span>					</td>
+				<td>
+							<span>Second visit</span>					</td>
+			</tr>
+	</table>
+</div>
+</div>
+<div class="field field-study_desc.method.data_collection.coll_mode">
+            <div class="field-title">Data Collection Mode</div>
+        <div class="field-value">                        
+        <ul>
+                    <li>Computer Assisted Personal Interview [capi]</li>
+                </ul>        
+    </div>
+</div>
+
+<div class="table-responsive field field-study_desc_method_data_collection_data_collectors">
+	<div class="field-title">Data Collectors</div>
+<div class="">
+<table class="table table-sm table-bordered table-striped table-condensed xsl-table table-grid">
+		<tr>
+					<th>Name</th>
+					<th>Affiliation</th>
+					<th>Abbreviation</th>
+			</tr>
+			<tr>
+				<td>
+							<span>Agence National de la Statistique et de la Démographie</span>					</td>
+				<td>
+							<span>Gouvernement du Senegal</span>					</td>
+				<td>
+							<span>ANSD</span>					</td>
+			</tr>
+	</table>
+</div>
+</div>
+</div><div class="field-section-container pb-3"><h2 class="field-section" id="data_access">Access policy</h2><div class="table-responsive field field-study_desc_data_access_dataset_use_conf_dec">
+	<div class="field-title">Confidentiality</div>
+<div class="">
+<table class="table table-sm table-bordered table-striped table-condensed xsl-table table-grid">
+		<tr>
+					<th>Is signing of a confidentiality declaration required?</th>
+					<th>Confidentiality declaration text</th>
+			</tr>
+			<tr>
+				<td>
+							<span>yes</span>					</td>
+				<td>
+							<p>Before being granted access to the dataset, all users have to formally agree:</p>
+<ol>
+<li>To make no copies of any files or portions of files to which s/he is granted access except those authorized by the data depositor.</li>
+<li>Not to use any technique in an attempt to learn the identity of any person, establishment, or sampling unit not identified on public use data files.</li>
+<li>To hold in strictest confidence the identification of any establishment or individual that may be inadvertently revealed in any documents or discussion, or analysis. Such inadvertent identification revealed in her/his analysis will be immediately brought to the attention of the data depositor.</li>
+</ol>					</td>
+			</tr>
+	</table>
+</div>
+</div>
+<div class="mb-2 field field-study_desc.data_access.dataset_use.conditions"><div class="font-weight-bold field-title">Access conditions</div><div class="field-value"><p>Public use files, accessible to all</p></div></div><div class="mb-2 field field-study_desc.data_access.dataset_use.cit_req"><div class="font-weight-bold field-title">Citation requirements</div><div class="field-value"><p>Use of the dataset must be acknowledged using a citation which would include:</p>
+<ul>
+<li>the Identification of the Primary Investigator</li>
+<li>the title of the survey (including country, acronym and year of implementation)</li>
+<li>the survey reference number</li>
+<li>the source and date of download</li>
+</ul>
+<p>WAEMU Commission, Harmonized Survey on Households Living Standards, Senegal 2018-2019. Ref.  SEN_2018_EHCVM_v03_M. Dataset downloaded from www.microdata.worldbank.org on [date].</p></div></div></div><div class="field-section-container pb-3"><h2 class="field-section" id="study_desc1684335112393">Disclaimer and copyrights</h2><div class="mb-2 field field-study_desc.data_access.dataset_use.disclaimer"><div class="font-weight-bold field-title">Disclaimer</div><div class="field-value"><p>The user of the data acknowledges that the original collector of the data, the authorized distributor of the data, and the relevant funding agency bear no responsibility for use of the data or for interpretations or inferences based upon such uses.</p></div></div></div><div class="field-section-container pb-3"><h2 class="field-section" id="study_desc1684335140110">Contacts</h2><div class="table-responsive field field-study_desc_distribution_statement_contact">
+	<div class="field-title">Contacts</div>
+<div class="">
+<table class="table table-sm table-bordered table-striped table-condensed xsl-table table-grid">
+		<tr>
+					<th>Name</th>
+					<th>Affiliation</th>
+					<th>Email</th>
+					<th>URL</th>
+			</tr>
+			<tr>
+				<td>
+							<span>Agence National de la Statistique et de la Démographie (ANSD)</span>					</td>
+				<td>
+							<span>Gouvernement du Senegal</span>					</td>
+				<td>
+							<span>statsenegal@ansd.sn</span>					</td>
+				<td>
+							<span><a href="www.ansd.sn" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i></a></span>					</td>
+			</tr>
+	</table>
+</div>
+</div>
+</div></div><div><div class="field-section-container pb-3"><h2 class="field-section" id="doc_desc.title_statement">Metadata production</h2><div class="mb-2 field field-doc_desc.idno"><div class="font-weight-bold field-title">DDI Document ID</div><div class="field-value"><span>DDI_SEN_2018_EHCVM_v03_M_WB</span></div></div><div class="table-responsive field field-doc_desc_producers">
+	<div class="field-title">Producers</div>
+<div class="">
+<table class="table table-sm table-bordered table-striped table-condensed xsl-table table-grid">
+		<tr>
+					<th>Name</th>
+					<th>Abbreviation</th>
+					<th>Affiliation</th>
+					<th>Role</th>
+			</tr>
+			<tr>
+				<td>
+							<span>Development Data Group</span>					</td>
+				<td>
+							<span>DECDG</span>					</td>
+				<td>
+							<span>World Bank Group</span>					</td>
+				<td>
+							<p>Documentation of the DDI</p>					</td>
+			</tr>
+	</table>
+</div>
+</div>
+<div class="mb-2 field field-doc_desc.prod_date"><div class="font-weight-bold field-title">Date of Metadata Production</div><div class="field-value"><span>2026-11-18</span></div></div><div class="field-section-container pb-3"><h2 class="field-section" id="doc_description1684333414594">Metadata version</h2><div class="mb-2 field field-doc_desc.version_statement.version"><div class="font-weight-bold field-title">DDI Document version</div><div class="field-value"><span>Version 03 (November 2026). Dataset updates.</span></div></div></div></div></div><div class="field-section-container pb-3"><h2 class="field-section" id="citations_section">Citation</h2>
+<div class="mb-2 field field-widgets.doi.citations">
+    <div class="font-weight-bold field-title">Citation</div>
+
+    <div class="doi-citation" ><a target="_blank" href="https://citation.crosscite.org/?doi=https://doi.org/10.48529/jgm9-ck77"><i class="fas fa-spinner fa-spin"></i> loading, please wait...</a></div>
+
+    <div class="pt-2" style="font-size:small;display:none">
+        <span class="btn btn-sm btn-outline-secondary collapsed" data-toggle="collapse" data-target="#citation_options" aria-expanded="false" aria-controls="citation_options">Citation format <i class="fas fa-cog"></i></span>
+    </div>
+    
+    <div class="collapse clearfix bg-light p-3" id="citation_options">
+        
+        <form action="https://microdata.worldbank.org/catalog/4297" class="form-inline pt-2" method="post" accept-charset="utf-8">
+                                <input type="hidden" name="ncsrf" value="9fe299f1cac0ff11967db2493d29d7bd" />
+            <div class="form-group">
+                <label for="doi_format" class="mr-2">Format</label>
+                <select class="form-control form-control-sm" id="doi_format">
+                    <option value="apa" selected="selected">APA</option>
+                    <option value="university-of-york-mla">MLA</option>
+                    <option value="harvard-cite-them-right">Harvard</option>
+                    <option value="chicago-fullnote-bibliography-16th-edition">Chicago</option>
+                </select>
+            </div>
+        </form>        
+    </div>
+
+    <div class="mt-3 text-secondary" style="font-size:small;">
+        Export citation:
+                                                                            
+        <a onclick="citation_export('ris')" href="#ris">RIS</a> | <a onclick="citation_export('bib')" href="#bib">BibTeX</a> | <a onclick="citation_export('txt')" href="#txt">Plain text</a>
+        <div id="export-citation-status"></div>
+    </div>
+
+</div>
+
+<script>
+
+    function get_citation_by_doi()
+    {        
+        var doi='https://doi.org/10.48529/jgm9-ck77';
+        var url='https://doi.org/'+doi;
+        var doi_citation=$('.doi-citation');
+
+        doi_citation.html('<i class="fas fa-spinner fa-spin"></i> loading, please wait...');
+
+        $.ajax({
+            url: url,
+            dataType: 'html',
+            headers:{
+                Accept: 'text/x-bibliography; style='+$('#doi_format').val()
+            },
+            success: function(data){
+                console.log("success",data);
+                var citation=data;
+                doi_citation.html(citation);
+            },
+            error: function(data){
+                console.log("error",data);
+                doi_citation.html('<i class="fas fa-exclamation-triangle"></i> Citation is not available.');
+                doi_citation.toggle();
+            }
+        });
+    }
+
+    function citation_export(format='txt')
+    {
+        var doi='https://doi.org/10.48529/jgm9-ck77';
+        var url='https://doi.org/'+doi;
+        var citation_export_status=$('#export-citation-status');
+        var formats={
+            'ris':'application/x-research-info-systems',
+            'bib':'application/x-bibtex',
+            'xml':'application/xml',
+            'json':'application/json',
+            'rdf':'application/rdf+xml',
+            'rdf_turtle':'text/turtle',
+            'txt':'text/x-bibliography',
+        };
+        
+        citation_export_status.html('<i class="fas fa-spinner fa-spin"></i> exporting, please wait...');
+
+        $.ajax({
+            url: url,
+            dataType: 'html',
+            headers:{
+                Accept: formats[format]
+            },
+            success: function(data){
+                var citation=data;
+                js_download('citation.'+format,citation);
+                citation_export_status.html('');
+            },
+            error: function(data){
+                citation_export_status.html('<i class="fas fa-exclamation-triangle"></i> Citation is not available.');                                
+            }
+        });
+    }
+
+    function js_download(filename, text) 
+    {
+        var element = document.createElement('a');
+        element.setAttribute('href', 'data:text/plain;charset=utf-8,' + encodeURIComponent(text));
+        element.setAttribute('download', filename);
+
+        element.style.display = 'none';
+        document.body.appendChild(element);
+
+        element.click();
+        document.body.removeChild(element);
+    }
+
+    $(document).ready(function()
+    {
+        get_citation_by_doi();
+        
+        $("#doi_format").change(function(){
+            get_citation_by_doi();
+        });
+               
+    });
+
+</script>
+</div>        </div>
+    </div>
+</div>
+
+<style>
+
+.study-metadata h2{
+    border-bottom:1px solid #e8e8e8;
+    padding-bottom:5px;
+    margin-bottom:25px;
+    padding-top:20px;
+}
+.study-metadata .field-title{
+    text-transform: uppercase;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+.study-metadata h4.field-title{
+    margin-top:0px;
+}
+
+.field-section-container .field-section-container h2{
+    font-size:22px;
+}
+
+.badge-tags{
+    font-size:14px!important;
+}
+.study-metadata .field-array-nested table{
+    width:auto;
+    margin:0;
+    min-width:8rem;
+}
+</style>
+</div>
+    
+	<div class="mt-5">                
+            <a class="btn btn-sm btn-secondary" href="https://microdata.worldbank.org/catalog"><i class="fas fa-arrow-circle-left"></i> Back to Catalog</a>
+        </div>
+  </div>
+</div>
+<!-- end-tabs-->    
+   </div> 
+</div>
+
+
+<!--survey summary resources-->
+<script type="text/javascript">
+	function toggle_resource(element_id){
+		$("#"+element_id).parent(".resource").toggleClass("active");
+		$("#"+element_id).toggle();
+	}
+	
+	function bind_pdf_preview_behaviours() {
+		if (!$("#pdf-preview-modal").length) {
+			return;
+		}
+
+		$(document).off("click.nadaPdfPreview", ".pdf-preview-btn").on("click.nadaPdfPreview", ".pdf-preview-btn", function(e) {
+			e.preventDefault();
+
+			var previewUrl = $(this).attr("data-preview-url");
+			var title = $(this).attr("data-title") || "PDF preview";
+			var $modal = $("#pdf-preview-modal");
+			var $frame = $("#pdf-preview-frame");
+
+			$("#pdf-preview-modal-title").text(title);
+			$frame.attr("src", "about:blank");
+
+			$modal.off("shown.bs.modal.nadaPdfPreview").one("shown.bs.modal.nadaPdfPreview", function() {
+				$frame.attr("src", previewUrl);
+			}).modal("show");
+		});
+
+		$("#pdf-preview-modal").off("hidden.bs.modal.nadaPdfPreview").on("hidden.bs.modal.nadaPdfPreview", function() {
+			$("#pdf-preview-frame").attr("src", "about:blank");
+		});
+	}
+
+	$(document).ready(function () { 
+		bind_behaviours();
+		bind_pdf_preview_behaviours();
+		
+		$(".show-datafiles").click(function(){
+			$(".data-files .hidden").removeClass("hidden");
+			$(".show-datafiles").hide();
+			return false;
+		});
+
+		//setup bootstrap scrollspy
+		$("body").attr('data-spy', 'scroll');
+		$("body").attr('data-target', '#dataset-metadata-sidebar');
+		$("body").attr('data-offset', '0');
+		$("body").scrollspy('refresh');
+
+	});	
+	
+	function bind_behaviours() {
+		//show variable info by id
+		$(".resource-info").unbind('click');
+		$(".resource-info").click(function(){
+			if($(this).attr("id")!=''){
+				toggle_resource('info_'+$(this).attr("id"));
+			}
+			return false;
+		});			
+	}
+</script>        </div>
+    </div>
+
+    <!-- page footer -->
+    <footer>
+    <!-- footer top section -->
+        <!-- End footer top section -->
+    <button onclick="javascript:uvClick()" style="background: #03A9F4;position: fixed;right: 0px;border: none;padding: 5px;color: white;bottom: 10px;"> 
+        <i class="fa fa-headphones headphones-help-widget" aria-hidden="true"></i><span>Help / Feedback</span>
+    </button>
+    <script type="text/javascript" src="https://microdata.worldbank.org/themes/bootstrap4/js/uservoice.inc.js?v=202010"></script>
+
+    <!-- footer bottom section -->
+    <div class="full-row-footer-black-components">
+        <div class="container">
+            <div class="footer">
+                <div class="row">
+
+                    <!-- / WB logo and Wbg partnership -->
+                    <div class="col-12 col-md-2">
+
+                        <div class="text-center text-lg-left">
+                            <a href="http://www.worldbank.org/">
+                                <img src="https://www.worldbank.org/content/dam/wbr-redesign/logos/logo-wbg-footer-en.svg" title="The World Bank Working for a World Free of Poverty" alt="The World Bank Working for a World Free of Poverty">
+                            </a>
+                        </div>
+
+                    </div>
+                    <div class="col-12 col-md-4  footer-bottom-left">
+                        <ul class="footer-ul-links-centered">
+                            <li>
+                                <a class="wbg-partnership" title="International Bank for Reconstruction and Development" href="http://www.worldbank.org/en/who-we-are/ibrd">IBRD</a>
+                                <a class="wbg-partnership" title="International Development Association" href="http://www.worldbank.org/ida">IDA</a>
+                                <a class="wbg-partnership" title="International Finance Corporation" href="http://www.ifc.org/">IFC</a>
+                                <a class="wbg-partnership" title="Multilateral Investment Guarantee Agency" href="http://www.miga.org/">MIGA</a>
+                                <a class="wbg-partnership" title="International Centre for Settlement of Investment Disputes" href="http://icsid.worldbank.org/">ICSID</a>
+                            </li>
+
+                        </ul>
+                    </div>
+                    <!-- / WB logo and Wbg partnership -->
+
+                    <!-- Dropdown and fraud  -->
+                    <div class="col-12 col-md-6 footer-bottom-right">
+                        <div class="">
+                            <div class="footer-copy-right">
+
+                                <p class="text-center text-lg-right">
+
+                                    <small>
+                                        ©
+                                        <script language="JavaScript">
+                                            var time = new Date();
+                                            var year = time.getYear();
+                                            if (year < 2000)
+                                                year = year + 1900 + ", ";
+                                            document.write(year); // End -->
+                                        </script> The World Bank Group, All Rights Reserved.
+                                    </small>
+
+                                </p>
+
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- / dropdown and fraud  -->
+
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<style>
+.consent-text,
+.consent-text p,
+.consent-text button,
+.consent-text a
+{
+    color:white;
+}
+
+.consent-text a:link{
+    text-decoration:underline;
+}
+
+.consent-text button,
+.consent-text button:hover
+{
+    color:white;
+    position:absolute;
+    top:10px;
+    right:10px;
+}
+
+.consent-popup{
+    display:none;
+	padding:25px 10px;
+}
+</style>
+
+
+<div class="fixed-bottom consent-popup" style="background:rgba(0,0,0,0.87);">
+
+<div class="container consent-text" >
+       <p>This site uses cookies to optimize functionality and give you the best possible experience. If you continue to navigate this website beyond this page, cookies will be placed on your browser. To learn more about cookies,&nbsp;<a href="https://www.worldbank.org/en/about/legal/privacy-notice">click here</a>.</p>        
+        <button type="button" class="close consent-close" aria-label="Close" >
+            <span aria-hidden="true">&times;</span>
+        </button>
+</div>
+
+</div>
+
+
+<script>
+
+function create_cookie(name,value,days) {
+	if (days) {
+		var date = new Date();
+		date.setTime(date.getTime()+(days*24*60*60*1000));
+		var expires = "; expires="+date.toGMTString();
+	}
+	else var expires = "";
+	document.cookie = name+"="+value+expires+"; path=/";
+}
+
+function read_cookie(name) {
+	var nameEQ = name + "=";
+	var ca = document.cookie.split(';');
+	for(var i=0;i < ca.length;i++) {
+		var c = ca[i];
+		while (c.charAt(0)==' ') c = c.substring(1,c.length);
+		if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length,c.length);
+	}
+	return null;
+}
+
+function erase_cookie(name) {
+	create_cookie(name,"",-1);
+}
+
+$(document).ready(function() {
+    var consent=read_cookie("ml_consent");
+		
+    if(consent==null || consent==''){
+        $(".consent-popup").show();
+    }
+    else{
+        $(".consent-popup").hide();
+    }
+});
+
+
+$(document.body).on("click",".consent-close", function(){ 
+    create_cookie('ml_consent',1,0);
+    $(".consent-popup").hide();
+});
+</script>    
+	<script src="//assets.adobedtm.com/572ee9d70241b5c796ae15c773eaaee4365408ec/satelliteLib-efd6120a6f6ed94da49cf49e2ba626ac110c7e3c.js"></script>
+	
+
+
+
+<script>
+	var s_repo="CENTRAL"; 				s_repo="LSMS";
+	
+var wbgData = wbgData || {};
+wbgData.page={
+	pageInfo: {
+		channel: "DEC Microdata Catalog EXT",
+		pageName: 'microdata-ext:'+document.title, //(required) - unique page name
+		pageCategory: "", //home, errorPage, search results
+		pageUid: 'microdata-ext:'+document.title,
+		pageFirstPub: "",
+		pageLastMod: "",
+		author: "",
+		topicTag: "",
+		subtopicTag: "",
+		contentType: "",
+		channel: 'DEC Microdata Catalog EXT',//required
+		webpackage: s_repo //repository
+	},
+      sectionInfo: {
+          siteSection: s_repo,
+          subsectionP2: $("#dataset-metadata-info").attr("data-idno"),
+          subsectionP3: $("#dataset-country").text(),
+          subsectionP4: $("#dataset-year").text(),
+          subsectionP5: $("#dataset-metadata-info").attr("data-idno"),
+      }
+}
+wbgData.site = {
+      pageLoad: "N",
+      siteInfo: {
+          siteLanguage: "en",
+          siteCountry: "",
+          siteEnv: "PROD",
+          siteType: "microdata",
+          siteRegion: "",
+          userIpaddressType: "",
+      },
+      techInfo: {
+          cmsType: "NADA",
+          bussVPUnit: "dec",
+          bussUnit: "decsu",
+          bussUserGroup: "external",
+          bussAgency: "ibrd",
+      }
+  }
+
+</script>
+
+<script type="text/javascript">
+$(document).ready(function(){
+	_satellite.track("dynamicdata");
+	_satellite.pageBottom();
+});	
+</script>
+
+<script language="JavaScript">
+$(document).ready(function() 
+{	
+	//make all download links open in new 
+	$(".download").attr('target', '_blank');
+	
+	//custom links
+	$(".download").mousedown(function(e) {
+		ss=s_gi(s_account);
+		ss.pageName='download:'+$(this).attr("title");
+		ss.pageURL=$(this).attr("href");
+		ss.events="download";
+		ss.prop2=$("#dataset-metadata-info").attr("data-repositoryid");//repositoryid
+		ss.prop3=$("#dataset-metadata-info").attr("data-id");//dataset-id
+		ss.prop4=$("#dataset-metadata-info").attr("data-idno");//dataset-idno
+		ss.prop5=$("#dataset-country").text();//dataset-country
+		ss.prop6=$("#dataset-year").text();//dataset-year
+		ss.prop12=$(this).attr("data-extension");//file-extension
+		ss.prop22=$(this).attr("data-filename");//file name
+		ss.prop9=$(this).attr("data-dctype");//file type
+		ss.prop33=$(this).attr("href");//download link
+		ss.prop20='download';
+		try{
+			ss.t();
+		}
+		catch(err){
+			console.log(err);
+		}	
+	});
+	
+	$(document).ajaxSend(function(event, request, settings) {		
+
+		var ss_prop1='search';
+		//catalog search
+		if (settings.url.indexOf("catalog/search") != -1) {
+			var pos=settings.url.indexOf("?");
+			if (pos != -1) {
+				ss_prop1=s_repo.concat("> Search " + settings.url.substring(pos) );
+			}
+		}	
+		else {
+				ss_prop1=settings.url;
+		}		
+				
+		ss=s_gi(s_account);
+		ss.pageName=ss_prop1;
+		ss.pageURL=ss_prop1;
+		ss.events="search";
+		try{
+			ss.t();
+		}
+		catch(err){
+			console.log(err);
+		}
+	});
+
+});
+</script>
+
+
+
+
+
+
+</body>
+
+</html>

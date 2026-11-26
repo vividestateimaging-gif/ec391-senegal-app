@@ -212,9 +212,13 @@ BANNED = {"—": "em dash", ";": "semicolon", "–": "en dash"}
 # D-ANSD, Gate 2's D-numbers, fix-task ids, the checklist's extra rows X1 and X2, "Wave N", "Gate N"), plus lowercase
 # "wave N" and "gate N" and the process words "orchestrator" and "DECISIONS.md". Only the pending_clearance field may
 # hold ids, and checklist ids (X1, X2) are allowed inside rubric_rows, as in the finder.
-# analysis/s1/test_internal_ids.py checks that this pattern still catches everything the finder's pattern catches.
+# The last branch catches the research brief's claim ids in square brackets ("[C24]", "[C01, C09]"), the finder's
+# CLAIM_ID pattern, which s1-facts-table printed in its Source column until the grader's Nov 26 review. Bare
+# C-numbers are left alone (OECD TiVA industry codes such as "C20" are public codes).
+# analysis/s1/test_internal_ids.py checks that this pattern still catches everything the finder's two patterns catch.
 INTERNAL_ID = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+[a-z]?|D-ANSD|D\d{1,2}|X\d+|F-\d{8}-\d+|[Gg]ate \d+|[Ww]ave \d+"
-                         r"|[Oo]rchestrator|DECISIONS\.md)\b")
+                         r"|[Oo]rchestrator|DECISIONS\.md)\b"
+                         r"|\[C\d{2,3}\b[^\]]*\]")
 CHECKLIST_ROW = re.compile(r"X\d+")
 
 # G1.10, kept strict at Gate 2 (D9): section 1 names the president (World Bank country overview) and says

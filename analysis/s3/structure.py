@@ -42,21 +42,24 @@ def stacked(g: pd.DataFrame, key: str, order: list[str], iso3: str) -> list[dict
 
 def main() -> dict:
     pg = c.product_groups()
+    # HS4 labels: the official HS 2002 heading names from UN Comtrade's classification list (data/clean/hs_names.csv,
+    # fix F-20261126-4), shortened mechanically by common.short_heading_name. Where a heading name has several parts,
+    # the part kept is the one covering the heading's largest six-digit line in Senegal's trade that year (matched on
+    # its CEPII description), so HS 2809 reads "Phosphoric acid" rather than "Diphosphorus pentaoxide". Before this fix
+    # the tables showed config sub-groups ("Vegetable products" for rice, groundnuts and wheat), which the grade report flagged.
     names_hs = c.hs_names()
-    # HS4 labels: a clean lookup if data-puller adds one, else the HS names already in the fuels table
-    # (2709, 2710, 2711), else the config sub-group. Text after the first semicolon is dropped.
-    # keep the first (BACI) name per code: the Comtrade variant puts a semicolon before "crude", which the split below would drop
-    fuel_names = (pd.read_csv(c.CLEAN / "trade_sen_fuels_hs27.csv", dtype={"hs_code": str})[["hs_code", "hs_name"]]
-                  .drop_duplicates(subset="hs_code", keep="first"))
-    label_map = {r["hs_code"]: r["hs_name"] for _, r in fuel_names.iterrows() if len(str(r["hs_code"])) == 4}
-    if names_hs is not None and {"hs4", "hs4_name"} <= set(names_hs.columns):
-        label_map.update(dict(zip(names_hs["hs4"], names_hs["hs4_name"])))
+    is_heading = names_hs["level"] == "4"
+    heading_name = dict(zip(names_hs.loc[is_heading, "code"], names_hs.loc[is_heading, "name"]))
+    hs6_desc = dict(zip(names_hs["code"], names_hs["name_cepii_baci"]))
 
-    def hs4_label(hs4: str, sub: str) -> str:
-        name = label_map.get(hs4)
-        if not name:
-            return sub
-        return str(name).split(";")[0].strip().rstrip(".")
+    def hs4_label(hs4: str, flow_year: pd.DataFrame) -> str:
+        """Short official name of a heading. flow_year is the one-flow, one-year frame used to find its largest six-digit line."""
+        full = heading_name.get(str(hs4))
+        if not full:
+            raise KeyError(f"HS heading {hs4} has no name in data/clean/hs_names.csv (rebuild it with analysis/s3/build_hs_names.py)")
+        by6 = flow_year.loc[flow_year["hs4"] == hs4].groupby("hs6")["value_kusd"].sum()
+        lead = str(by6.idxmax()) if len(by6) else None
+        return c.short_heading_name(full, hs6_desc.get(lead) if lead else None)
 
     h = c.sen_hs6()
     h = h[h["year"] >= c.START_YEAR].copy()
@@ -102,14 +105,14 @@ def main() -> dict:
         by4 = df.groupby(["year", "hs4", "hs2"], as_index=False)["value_kusd"].sum()
         by4["share"] = by4["value_kusd"] / by4.groupby("year")["value_kusd"].transform("sum") * 100
         top = by4[by4["year"] == latest].nlargest(TOP_N, "value_kusd")
+        d_latest = df[df["year"] == latest]
         rows = []
         for _, r in top.iterrows():
             hist = {y: by4[(by4["year"] == y) & (by4["hs4"] == r["hs4"])]["share"].sum() for y in snap}
             chap = pg.loc[pg["hs2"] == r["hs2"]]
-            sub = chap["sub_group"].iloc[0] if not chap.empty else "Unclassified"
             broad = chap["broad_group"].iloc[0] if not chap.empty else "Other"
             # full precision here, rounded once for the table display (display_rows) and once in text (fmt)
-            rows.append([r["hs4"], hs4_label(r["hs4"], sub), broad, float(r["value_kusd"]) / 1e3,
+            rows.append([r["hs4"], hs4_label(r["hs4"], d_latest), broad, float(r["value_kusd"]) / 1e3,
                          *[float(hist[y]) for y in snap]])
         return rows
 
@@ -125,12 +128,11 @@ def main() -> dict:
     # ---- the single largest HS4 heading in each snapshot year, over ALL headings that year
     # (round 2 fix: the text had taken the max 2003 share among the latest year's top 10, which is not the same thing)
     def leading_heading(df: pd.DataFrame, year: int) -> list:
-        by4 = df[df["year"] == year].groupby(["hs4", "hs2"], as_index=False)["value_kusd"].sum()
+        d_year = df[df["year"] == year]
+        by4 = d_year.groupby(["hs4", "hs2"], as_index=False)["value_kusd"].sum()
         by4["share"] = by4["value_kusd"] / by4["value_kusd"].sum() * 100
         r = by4.nlargest(1, "value_kusd").iloc[0]
-        chap = pg.loc[pg["hs2"] == r["hs2"]]
-        sub = chap["sub_group"].iloc[0] if not chap.empty else "Unclassified"
-        return [str(r["hs4"]), hs4_label(str(r["hs4"]), sub), float(r["share"])]
+        return [str(r["hs4"]), hs4_label(str(r["hs4"]), d_year), float(r["share"])]
 
     leading_ex = {str(y): leading_heading(ex, y) for y in snap}
     leading_im = {str(y): leading_heading(im, y) for y in snap}
@@ -308,6 +310,7 @@ def main() -> dict:
     }
 
     src_baci = c.baci_source()
+    src_hs_names = c.hs_names_source()
     src_wits = c.wits_groups_source()
     src_unctad = c.unctad_groups_source()
     src_ct_ag2 = c.comtrade_source("T1.2_comtrade_preview_SEN_2025_AG2.json", "HS2 chapters 2025")
@@ -370,7 +373,15 @@ def main() -> dict:
     })
 
     # --- top products tables
-    cols = ["HS4 code", "Product (HS4 name where a clean lookup exists, else the config sub-group)", "Broad group",
+    def naming_note(flow_word: str) -> str:
+        return ("Product rows are HS 2002 four-digit headings, named with the official heading names from UN Comtrade's HS 2002 "
+                "classification list and shortened mechanically: text in parentheses and the qualifiers that follow 'whether or not', "
+                "'excluding', 'including', 'not containing' or 'not elsewhere specified' are dropped, and where a heading name has "
+                "several parts separated by semicolons the part covering the heading's largest six-digit line in Senegal's "
+                f"{latest} {flow_word} is kept. ")
+
+    product_col = "Product (official HS 2002 heading name, shortened as the note explains)"
+    cols = ["HS4 code", product_col, "Broad group",
             f"{latest} exports, million USD"] + [f"Share of exports {y}, %" for y in snap]
     c.write_chart({
         "id": "s3-top-exports",
@@ -378,10 +389,8 @@ def main() -> dict:
         "type": "table",
         "units": "million current USD and percent of goods exports",
         "data": {"columns": cols, "rows": display_rows(top_ex)},
-        "sources": [src_baci, src_wits],
-        "note": base_note + ("Product rows are HS 2002 four-digit headings. Labels are HS4 names where a clean lookup exists "
-                             "(the fuel headings now, data/clean/hs_names.csv once added), otherwise the sub-group from "
-                             "config/product_groups.csv. The earlier-year columns show these same headings' shares then. "
+        "sources": [src_baci, src_hs_names, src_wits],
+        "note": base_note + naming_note("exports") + ("The earlier-year columns show these same headings' shares then. "
                              f"The single largest heading of all in {first_y} was HS {leading_ex[first_y][0]} "
                              f"({leading_ex[first_y][1]}) at {c.fmt(leading_ex[first_y][2])}% of exports"
                              + (f", and in {snap[1]} HS {leading_ex[str(snap[1])][0]} ({leading_ex[str(snap[1])][1]}) at "
@@ -393,7 +402,7 @@ def main() -> dict:
         "rubric_rows": ["3.3"],
         "script": SCRIPT,
     })
-    cols_m = ["HS4 code", "Product (HS4 name where a clean lookup exists, else the config sub-group)", "Broad group",
+    cols_m = ["HS4 code", product_col, "Broad group",
               f"{latest} imports, million USD"] + [f"Share of imports {y}, %" for y in snap]
     c.write_chart({
         "id": "s3-top-imports",
@@ -401,10 +410,10 @@ def main() -> dict:
         "type": "table",
         "units": "million current USD and percent of goods imports",
         "data": {"columns": cols_m, "rows": display_rows(top_im)},
-        "sources": [src_baci, src_wits],
-        "note": base_note + ("BACI import levels are partner-based and above Senegal's customs figures. Labels are HS4 names "
-                             "where a clean lookup exists (the fuel headings now, data/clean/hs_names.csv once added), otherwise "
-                             "the sub-group from config/product_groups.csv."),
+        "sources": [src_baci, src_hs_names, src_wits],
+        "note": base_note + ("BACI import levels are partner-based and above Senegal's customs figures. " + naming_note("imports")
+                             + f"The single largest heading of all in {first_y} was HS {leading_im[first_y][0]} "
+                             f"({leading_im[first_y][1]}) at {c.fmt(leading_im[first_y][2])}% of imports.").strip(),
         "takeaway": (f"The top {TOP_N} HS4 import headings were {c.fmt(top_im_share_latest)}% of goods imports in {latest}, so imports "
                      f"are far less concentrated by product than exports. The largest, HS {top_im[0][0]} ({top_im[0][1]}), was "
                      f"{c.fmt(top_im[0][-1])}% of imports, then HS {top_im[1][0]} ({top_im[1][1]}) at {c.fmt(top_im[1][-1])}% and "

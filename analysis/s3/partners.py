@@ -21,6 +21,18 @@ TOP_N = 10
 TRACK_N = 6  # partners followed over time
 COMPARE_YEAR_OFFSET = 11  # compare the latest year with the one 11 years earlier (2024 vs 2013)
 BN = 1e9
+DOMINANT_SHARE = 50.0  # a partner "buys (or sells) mostly one product group" when its top sub-group is at least this share
+INCOMPLETE_RATIO = 2 / 3  # a flow-year is flagged incomplete when its value or partner count is below this ratio of the year before
+NUM_WORDS = {0: "none", 1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten"}
+
+
+def num_word(n: int) -> str:
+    return NUM_WORDS.get(int(n), str(n))
+
+
+def join_and(items: list[str]) -> str:
+    """'a', 'a and b', 'a, b and c'."""
+    return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
 
 
 def hhi(shares: pd.Series) -> float:
@@ -153,31 +165,42 @@ def main() -> dict:
             out[iso] = [{"sub_group": k, "share_of_trade_with_partner": float(v)} for k, v in g.items()]
         return out
 
-    def products_txt(prod: dict, names_map: dict) -> str:
-        return " | ".join(f"{names_map[i]}: " + ", ".join(f"{d['sub_group'].lower()} {c.fmt(d['share_of_trade_with_partner'], 0)}%"
-                                                        for d in prod[i]) for i in prod)
+    def one_product_txt(prod: dict, names_map: dict, flow: str) -> str:
+        """One sentence on which of the partners shown trade mostly one product group with Senegal, grouped by product.
+
+        Replaces the ten-partner product list that used to sit in three chart notes (grade report item 2(d), fix
+        F-20261126-4). A partner counts when its largest sub-group is at least DOMINANT_SHARE percent of the flow. The
+        largest partner is described separately when its trade is spread. The full per-partner detail stays in the facts.
+        """
+        verb, prep, noun = ("buy", "exports to", "markets") if flow == "export" else ("sell", "imports from", "sources")
+        groups: dict[str, list[tuple[str, float]]] = {}
+        for iso in prod:
+            top = prod[iso][0]
+            if top["share_of_trade_with_partner"] >= DOMINANT_SHARE:
+                groups.setdefault(top["sub_group"].lower(), []).append((names_map[iso], top["share_of_trade_with_partner"]))
+        n = len(prod)
+        if groups:
+            k = sum(len(v) for v in groups.values())
+            items = [f"{g} for " + join_and([f"{nm} ({c.fmt(sh, 0)}%)" for nm, sh in lst]) for g, lst in groups.items()]
+            listed = items[0] if len(items) == 1 else ", ".join(items[:-1]) + ", and " + items[-1]
+            txt = (f"{num_word(k).capitalize()} of the {num_word(n)} {noun} shown {verb} mostly one product group "
+                   f"({latest}, share of {prep} that partner): {listed}.")
+        else:
+            txt = f"None of the {num_word(n)} {noun} shown {verb}s mostly one product group in {latest}."
+        first = next(iter(prod))
+        if prod[first][0]["share_of_trade_with_partner"] < DOMINANT_SHARE and len(prod[first]) > 1:
+            a, b = prod[first][0], prod[first][1]
+            txt += (f" {names_map[first]}, the largest, is spread across products: {a['sub_group'].lower()} "
+                    f"{c.fmt(a['share_of_trade_with_partner'], 0)}% and {b['sub_group'].lower()} "
+                    f"{c.fmt(b['share_of_trade_with_partner'], 0)}% of {prep} it.")
+        return txt
 
     partner_products = main_products("export", track)
-    prod_txt = products_txt(partner_products, name_of)
+    dest_products = main_products("export", [r["iso3"] for r in top_x])
     source_products = main_products("import", [r["iso3"] for r in top_m])
-    src_txt = products_txt(source_products, {r["iso3"]: r["name"] for r in top_m})
-
-    # completeness of the latest BACI year for each peer (partner reports for the newest year arrive late)
-    pt = pd.read_csv(c.CLEAN / "trade_peers_totals.csv")
-    completeness = {}
-    for iso in isos:
-        s = pt[pt["country_iso3"] == iso].set_index("year")
-        prev_x, prev_m = float(s["exports_kusd"].get(latest - 1, 0)), float(s["imports_kusd"].get(latest - 1, 0))
-        completeness[iso] = {
-            "exports_latest_bn": float(s["exports_kusd"].get(latest, 0)) / 1e6, "exports_prev_bn": prev_x / 1e6,
-            "exports_ratio_latest_to_prev": float(s["exports_kusd"].get(latest, 0)) / prev_x if prev_x else None,
-            "imports_ratio_latest_to_prev": float(s["imports_kusd"].get(latest, 0)) / prev_m if prev_m else None}
-    incomplete = [iso for iso, v in completeness.items()
-                  if v["exports_ratio_latest_to_prev"] is not None and v["exports_ratio_latest_to_prev"] < 0.5]
-    incomplete_txt = " ".join(
-        f"{cnames.get(i, i)}'s {latest} BACI exports are only {c.fmt(completeness[i]['exports_ratio_latest_to_prev'] * 100, 0)}% of its "
-        f"{latest - 1} value, so its {latest} concentration figures are unreliable (partner reports for {latest} are still missing)."
-        for i in incomplete)
+    prod_txt = one_product_txt(partner_products, name_of, "export")
+    dest_txt = one_product_txt(dest_products, {r["iso3"]: r["name"] for r in top_x}, "export")
+    src_txt = one_product_txt(source_products, {r["iso3"]: r["name"] for r in top_m}, "import")
 
     # ---- regional blocs: share of exports and imports by destination group, 2003 to latest
     bf = peers_cfg["bloc_facts"]
@@ -225,6 +248,63 @@ def main() -> dict:
 
     cx = conc_by("exporter")
     cm = conc_by("importer")
+
+    # completeness of the latest BACI year for each peer, by flow. Partner reports for the newest year arrive late, so a
+    # flow is flagged when its latest value or its partner count is below INCOMPLETE_RATIO of the year before. The earlier
+    # rule looked only at the export value and so missed Ghana's 2024 imports, whose partner count halved while the value
+    # held up (verify report, fix F-20261126-4). Mali's 2024 exports are still caught by the value test.
+    def flow_completeness(conc: pd.DataFrame, iso: str) -> dict:
+        s = conc[conc["iso3"] == iso].set_index("year")
+        v1, v0 = float(s["tot_kusd"].get(latest, 0.0)), float(s["tot_kusd"].get(latest - 1, 0.0))
+        n1, n0 = int(s["n_partners"].get(latest, 0)), int(s["n_partners"].get(latest - 1, 0))
+        vr = v1 / v0 if v0 else None
+        nr = n1 / n0 if n0 else None
+        return {"value_latest_bn": v1 / 1e6, "value_prev_bn": v0 / 1e6, "value_ratio_latest_to_prev": vr,
+                "partners_latest": n1, "partners_prev": n0, "partners_ratio_latest_to_prev": nr,
+                "flag_value": bool(vr is not None and vr < INCOMPLETE_RATIO),
+                "flag_partners": bool(nr is not None and nr < INCOMPLETE_RATIO)}
+
+    completeness = {}
+    for iso in isos:
+        ex_c, im_c = flow_completeness(cx, iso), flow_completeness(cm, iso)
+        completeness[iso] = {"exports": ex_c, "imports": im_c,
+                             "flagged": ex_c["flag_value"] or ex_c["flag_partners"] or im_c["flag_value"] or im_c["flag_partners"]}
+    incomplete = [iso for iso in isos if completeness[iso]["flagged"]]
+
+    def rule_count(conc: pd.DataFrame) -> tuple[int, int]:
+        """(flagged, compared): how many World Bank economies with flows in both years the same rule flags."""
+        econ = set(c.economies()["iso3"])
+        w = (conc[conc["year"].isin([latest - 1, latest]) & conc["iso3"].isin(econ)]
+             .pivot(index="iso3", columns="year", values=["tot_kusd", "n_partners"]).dropna())
+        vr = w[("tot_kusd", latest)] / w[("tot_kusd", latest - 1)]
+        nr = w[("n_partners", latest)] / w[("n_partners", latest - 1)]
+        return int(((vr < INCOMPLETE_RATIO) | (nr < INCOMPLETE_RATIO)).sum()), int(len(w))
+
+    flagged_x, compared_x = rule_count(cx)
+    flagged_m, compared_m = rule_count(cm)
+    incomplete_rule = {"threshold_ratio": INCOMPLETE_RATIO, "flagged_exporters": flagged_x, "compared_exporters": compared_x,
+                       "flagged_importers": flagged_m, "compared_importers": compared_m}
+
+    def evidence(iso: str) -> str:
+        bits = []
+        for flow, word in (("exports", "export"), ("imports", "import")):
+            fc = completeness[iso][flow]
+            if fc["flag_value"]:
+                bits.append(f"{flow} are {c.fmt(fc['value_ratio_latest_to_prev'] * 100, 0)}% of their {latest - 1} value")
+            if fc["flag_partners"]:
+                bits.append(f"{word} partners fell from {fc['partners_prev']} to {fc['partners_latest']}")
+        return f"{cnames.get(iso, iso)}'s " + " and ".join(bits)
+
+    incomplete_txt = ""
+    if incomplete:
+        whose = " and ".join(f"{cnames.get(i, i)}'s" for i in incomplete)
+        their = "their" if len(incomplete) > 1 else "its"
+        incomplete_txt = (f"{whose} {latest} BACI data look incomplete, so {their} {latest} concentration figures are unreliable: "
+                          + ", and ".join(evidence(i) for i in incomplete)
+                          + f". A flow is flagged when its {latest} value or partner count is below two thirds of {latest - 1}, "
+                          f"which is the case for {flagged_x} of the {compared_x} ranked exporters and {flagged_m} of the {compared_m} "
+                          f"ranked importers with flows in both years (partner reports for {latest} are still arriving).")
+
     # consistency: SEN export HHI from bilateral totals equals the one from the partner file
     sen_p = p[p["year"] == latest]
     hhi_from_partner_file = hhi(sen_p["exports_kusd"] / sen_p["exports_kusd"].sum())
@@ -281,6 +361,8 @@ def main() -> dict:
         "partner_codes": {k: int(v) for k, v in partner_codes.items() if k in {"NIC", "NGA"}},
         "completeness_latest_year": completeness,
         "incomplete_peers_latest_year": incomplete,
+        "incomplete_rule": incomplete_rule,
+        "destination_top_products": dest_products,
         "bloc_export_shares": {str(y): {b: float(bx.loc[y, b]) for b in bloc_order} for y in [years[0], compare_year, latest]},
         "bloc_import_shares": {str(y): {b: float(bm.loc[y, b]) for b in bloc_order} for y in [years[0], compare_year, latest]},
         "concentration": conc_facts,
@@ -322,8 +404,7 @@ def main() -> dict:
         "sources": [src_baci, src_ct_x],
         "note": base_note + (f"The third series is Senegal's own customs report to UN Comtrade for {ct_year}, which also books "
                              f"{c.fmt(bunkers_share)}% of exports as 'bunkers' (fuel sold to foreign ships and planes), a category "
-                             f"no partner records as an import. Main products by destination in {latest}, as a share of exports to "
-                             f"that partner: {prod_txt}."),
+                             f"no partner records as an import. {dest_txt}"),
         "takeaway": (f"The top {TOP_N} destinations took {c.fmt(top_x_total_share)}% of Senegal's goods exports in {latest}. "
                      f"{t1['name']} led with {c.fmt(t1['share_latest'])}% (vs {c.fmt(t1['share_compare'])}% in {compare_year}), then "
                      f"{t2['name']} with {c.fmt(t2['share_latest'])}% (vs {c.fmt(t2['share_compare'])}%)."),
@@ -353,8 +434,7 @@ def main() -> dict:
         "sources": [src_baci, src_ct_m],
         "note": base_note + ("BACI import values come mostly from partners' export reports and exceed Senegal's customs figures "
                              f"(see the data-quality chart). The third series is Senegal's own {ct_year} report to UN Comtrade "
-                             f"(imports CIF), so shares, not levels, are the fair comparison. Main products by source in {latest}, "
-                             f"as a share of imports from that source: {src_txt}."),
+                             f"(imports CIF), so shares, not levels, are the fair comparison. {src_txt}"),
         "takeaway": (f"The top {TOP_N} sources supplied {c.fmt(top_m_total_share)}% of imports in {latest}. {m1['name']} led with "
                      f"{c.fmt(m1['share_latest'])}% (vs {c.fmt(m1['share_compare'])}% in {compare_year}), then {m2['name']} with "
                      f"{c.fmt(m2['share_latest'])}%." + china_txt),
@@ -372,8 +452,7 @@ def main() -> dict:
         "units": "percent of goods exports",
         "data": {"series": track_series},
         "sources": [src_baci],
-        "note": base_note + (f"Series are partner countries of Senegal (iso3 = the partner). Main products by destination in {latest}, "
-                             f"as a share of exports to that partner: {prod_txt}."),
+        "note": base_note + (f"Series are partner countries of Senegal (iso3 = the partner). {prod_txt}"),
         "takeaway": (f"{track_series[0]['name']} was the top destination in {top_dest_years.get(track[0], 0)} of the {len(years)} years "
                      f"and took {c.fmt(track_series[0]['y'][-1])}% of exports in {latest}. Shares rose most for "
                      + " and ".join(chg_txt(i) for i in risers) + "."
@@ -480,7 +559,8 @@ def main() -> dict:
     for iso in isos:
         f_ = conc_facts[iso]
         e, m = f_["exports"], f_["imports"]
-        rows.append([cnames.get(iso, iso), iso, latest,
+        flag = f" ({latest} data incomplete, see note)" if completeness[iso]["flagged"] else ""
+        rows.append([cnames.get(iso, iso) + flag, iso, latest,
                      round(e["hhi"], 3), e["top1_name"], round(e["top1_share"], 1), round(e["top2_share"], 1), e["n_partners"],
                      f"{f_['rank_exports']['global']} of {f_['rank_exports']['global_n']}",
                      f"{f_['rank_exports']['regional']} of {f_['rank_exports']['regional_n']}",
@@ -516,7 +596,8 @@ def main() -> dict:
                      f"{c.fmt(top1x['top2_share'])}% in {latest}, and its export HHI of {c.fmt(top1x['hhi'], 3)} ranks "
                      f"{sen_c['rank_exports']['global']} of {sen_c['rank_exports']['global_n']} worldwide and "
                      f"{sen_c['rank_exports']['regional']} of {sen_c['rank_exports']['regional_n']} in Sub-Saharan Africa. "
-                     + " ".join(f"{cnames.get(i, i)}: HHI {c.fmt(conc_facts[i]['exports']['hhi'], 3)}, top partner {conc_facts[i]['exports']['top1_name']} "
+                     + " ".join(f"{cnames.get(i, i)}{f' ({latest} data incomplete)' if completeness[i]['flagged'] else ''}: HHI "
+                                f"{c.fmt(conc_facts[i]['exports']['hhi'], 3)}, top partner {conc_facts[i]['exports']['top1_name']} "
                                 f"{c.fmt(conc_facts[i]['exports']['top1_share'])}%." for i in isos[1:])),
         "rubric_rows": ["3.5", "G2"],
         "script": SCRIPT,

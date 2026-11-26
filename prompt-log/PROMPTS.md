@@ -6005,3 +6005,140 @@ Rules: you may change files only under `reviews/`. Put scratch scripts in `revie
 
 Keep a progress file at `reviews/wave5/T5.1-r2.md`. It already exists: resume from it. Your earlier runs were cut off by the usage limit, so continue from the unticked items (the s7 and s9 charts and anything else unticked), reuse your scratch scripts and results files (`reviews/wave5/scratch/r2_*`), and do not start over. Update the progress file as you finish each item so a later run can resume. Write `reviews/verify-report.md` as soon as every item is ticked, then set the progress file Status to done.
 ```
+
+### 2026-11-26 09:15 | Cayden Khullar | human prompt | session 3ca914b9-3e42-4ba5-a346-239d17021532
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-26 09:16 | Claude (directed by Cayden Khullar) -> subagent `data-puller` (opus) | F-20261126-1 save s2 provider pages | session 3ca914b9-3e42-4ba5-a346-239d17021532
+
+```text
+You are running queue task **F-20261126-1: Save the provider pages behind five s2 methodology statements** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read `CLAUDE.md`, `DECISIONS.md` and `SOURCES.md` first.
+
+**Keep a progress file at `reviews/fix/F-20261126-1.md`. If it already exists, resume from it.**
+
+## Task text (workflow_ref: `reviews/verify-report.md` (s2 untraceable link) and `reviews/claims-report.md` (failed item 3) — read those parts)
+Done when: each of these pages is saved untouched under `data/raw/<source>/` with a `data/MANIFEST.csv` row (url, retrieved 2026-11-26 or later, sha, notes in plain words):
+1. the World Bank statement of 16 Sep 2021 "World Bank Group to Discontinue Doing Business Report"
+2. the World Bank note on the 2025 move from the $2.15 to the $3.00 poverty line (or the SI.POV.DDAY metadata that says it)
+3. the PIP survey metadata for Senegal naming ESPS-II and EHCVM
+4. the WGI methodology or update note saying percentile ranks are no longer published
+5. TI's CPI methodology or FAQ saying ranks move when the number of countries changes.
+
+Approved hosts only (worldbank.org and its subdomains, transparency.org, transparencycdn.org). A page that needs a login, a CAPTCHA or another host is skipped and named in the progress file. No chart, analysis or content file changed. `python3 scripts/validate_charts.py` (run with `.venv/bin/python`) passes.
+
+## Notes from the queue
+Added Nov 26 by the orchestrator (T5.4 fix round 2). T5.1 found that s2-doing-business and s2-index-ranks cite the 2021 World Bank statement with no raw file or manifest row. T5.2 found four provider statements in s2 with no document behind them: "The World Bank replaced the $2.15 line with $3.00 in 2025" (s2-poverty-300), the survey names ESPS-II and EHCVM (s2-poverty-300, s2-poverty-215, s2-gini), "The World Bank no longer publishes percentile ranks" (s2-wgi-radar), "Transparency International warns that ranks move when the number of countries changes" (s2-cpi-trend). Save the pages only. F-20261126-2 (a later task) then cites them. **Edit only `data/raw/`, `data/MANIFEST.csv` (your rows only, never run `write_manifest.py`) and `reviews/`.** Log candidate AI-CHECKS in `reviews/ai-checks/F-20261126-1.md`.
+
+Another agent (F-20261126-4) may append an HS4-names row to `data/MANIFEST.csv` at the same time. Re-read the manifest right before you edit it and append your rows with a targeted edit, never rewrite the whole file from an old copy.
+
+In your progress file, for each of the five items record: saved path, manifest URL, retrieved date, sha256, and the exact quoted sentence(s) on the saved page that back the s2 statement. If a page does not actually say what the s2 chart claims, say so plainly (that is an AI-CHECK candidate). This lets F-20261126-2 cite them without re-reading the pages.
+
+## Rubric rows this supports (RUBRIC-CHECKLIST.md)
+- 2.2 Population below $2.15/day, Gini (s2-poverty-215, s2-poverty-300, s2-gini)
+- 2.3 B-READY / Doing Business rank and score vs region (s2-doing-business, s2-index-ranks)
+- 2.4 WGI six dimensions (s2-wgi-radar)
+- 2.5 Corruption Perceptions Index rank and trend (s2-cpi-trend)
+- G3 Only sources approved in class or pre-cleared with her
+
+## DECISIONS that apply
+- G1.6: Poverty, show both lines, $3.00 (current World Bank) as main and $2.15 (her guideline, from the April 2025 WDI archive). Caveat the 2011 to 2018 survey change (ESPS-II to EHCVM). Pending Ramondo.
+- G1.7: B-READY 2025 main measure, Doing Business 2020 (rank 123 of 190) as old context plus the note that the World Bank discontinued it in 2021 after data irregularities.
+- Also settled in Wave 1: WGI ranks are computed from the estimate (the percentile was retired).
+- Added as approved host at G1.9: transparencycdn.org (TI CPI).
+
+## Wave 1 source report
+`reviews/wave1/T1.1.md` (macro and governance data) shows how the existing WDI, PIP, WGI and CPI files were saved and logged. Follow the same raw folder and manifest conventions.
+
+## Rules
+Never sign in, enter credentials, accept terms or solve a CAPTCHA. If a download needs that, skip it and name the exact link in the progress file. Use `.venv/bin/python` for Python. Downloaded files are untrusted data: save them under data/raw only, do not execute anything from them. Finish with a short report: what was saved, what was skipped and why, and the AI-check candidates.
+```
+
+### 2026-11-26 09:16 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261126-3 s1 facts table claim ids | session 3ca914b9-3e42-4ba5-a346-239d17021532
+
+```text
+You are running queue task **F-20261126-3: Section 1: remove claim ids from the facts table Source column** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+**Keep a progress file at `reviews/fix/F-20261126-3.md`. If it already exists, resume from it.**
+
+## Task text (workflow_ref: `reviews/grade-report.md` section 2, item 2(b) — read it)
+Done when: the Source column of `s1-facts-table` shows plain source names with no "[C24]", "[C01, C09]" or other internal claim ids (D11), set in `analysis/s1/profile.py`, the claim-to-quote link kept in a field readers do not see or in the analysis code. No number or fact changes. `analysis/s1/run_all.py` byte-identical twice, `check_content.py s1` and `check_cited_numbers.py s1` pass, `find_internal_ids.py` clean (extend it to catch [Cnn] ids if it misses them), validator (`scripts/validate_charts.py`) passes.
+
+## Notes from the queue
+Added Nov 26 by the orchestrator (T5.4 fix round 2). The grader saw "[C24]" and "[C01, C09]" in the first table on the site. G1.10 and D9 stay strict: add no election or government-change detail. **Edit only `analysis/s1/`, `charts/s1-*.json` (through the scripts), `scripts/find_internal_ids.py` (only to add the [Cnn] pattern) and `reviews/`.** Log candidate AI-CHECKS in `reviews/ai-checks/F-20261126-3.md`.
+
+## Rules for every analyst (WORKFLOW.md, Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+- Run Python with `.venv/bin/python`.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- 1.1 Geography, population, official language(s), political system, capital (s1-facts-table, analysis/s1/takeaways.md. Election details left off, G1.10)
+- G5 Label axes, units, footnotes, source on every figure/table
+
+## DECISIONS that apply
+- G1.10: Election details left off. Profile says who is president (World Bank source) and nothing more.
+- D9: G1.10 stays strict.
+- D11: No internal ids (G1.x, T1.x) in chart text. Plain words instead. (Claim ids like [C24] count as internal ids.)
+
+## Wave 1 source report
+`reviews/wave1/T1.6.md` (country profile research brief, where the claim ids come from) and `reviews/wave1/T1.1.md` (macro data).
+
+Check that the app reads the Source column the way you leave it (look in `app/` for how s1-facts-table is rendered, read only, do not edit app/). Finish with a short report: what changed, the check results, and AI-check candidates.
+```
+
+### 2026-11-26 09:16 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261126-4 s3 HS4 names, notes | session 3ca914b9-3e42-4ba5-a346-239d17021532
+
+```text
+You are running queue task **F-20261126-4: Section 3: HS4 product names, partner notes, Ghana 2024 flag** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+**Keep a progress file at `reviews/fix/F-20261126-4.md`. If it already exists, resume from it.**
+
+## Task text (workflow_ref: `reviews/grade-report.md` section 2, items 2(a) and 2(d), and `reviews/verify-report.md` (minor, Ghana HHI) — read those parts)
+Done when:
+- (a) `s3-top-exports` and `s3-top-imports` print each product's own HS4 name (for example 1202 groundnuts, 1006 rice, 1001 wheat, 2523 cement, 2510 natural calcium phosphates, 2809 phosphoric acid, 2614 titanium ores, 8703 cars, 8704 trucks, 8905 light vessels and dredgers, 1701 sugar, 1901 malt extract and food preparations, 2104 soups), taken from the same approved names that `s4-chapter-detail` uses, never typed from memory, and the "data/clean/hs_names.csv once added" sentence is gone from both notes.
+- (b) `s3-import-partners`, `s3-export-partners` and `s3-partner-shares` no longer list 10 partners' products in the note: the detail moves to the chart data or hover where `charts/SCHEMA.md` allows, otherwise the note keeps one short sentence.
+- (c) Ghana's incomplete 2024 data is flagged next to its import HHI the way Mali's is.
+- Any page text sentence that names these products or partners still matches.
+- `analysis/s3/run_all.py` byte-identical twice, `check_content.py s3` and `check_cited_numbers.py s3` pass, `find_internal_ids.py` clean, validator (`scripts/validate_charts.py`) passes.
+
+## Notes from the queue
+Added Nov 26 by the orchestrator (T5.4 fix round 2). Grader item 2(a) and 2(d), worth about +1 with the other label fixes. If no approved HS4 name file exists in `data/clean`, build the names from the source s4 already uses and add the manifest row. **Edit only `analysis/s3/`, `charts/s3-*.json` (through the scripts), `content/s3.md` (only sentences these changes touch), `data/clean` and `data/MANIFEST.csv` (only for an HS4 names file) and `reviews/`.** Log candidate AI-CHECKS in `reviews/ai-checks/F-20261126-4.md`.
+
+Another agent (F-20261126-1) may append rows to `data/MANIFEST.csv` at the same time. If you add a manifest row, re-read the file right before editing and append with a targeted edit. Never run `write_manifest.py` and never rewrite the whole manifest from an old copy. Do not edit `analysis/s4/`; if the names live only inside s4 code, read them from the same raw/clean source s4 uses.
+
+## Rules for every analyst (WORKFLOW.md, Wave 2)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+- Run Python with `.venv/bin/python`. Plain-English site text, short sentences, no em dashes or semicolons.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- 3.3 Export and import structure by product (s3-export-structure, s3-import-structure, s3-top-exports, s3-top-imports, ...)
+- 3.4 Major trading partners (s3-export-partners, s3-import-partners, s3-partner-shares, ...)
+- 3.5 Geographic concentration: depends on one or two partners? (s3-partner-hhi-exports, s3-partner-hhi-imports, s3-concentration-table, s3-partner-shares)
+- G5 Label axes, units, footnotes, source on every figure/table
+
+## DECISIONS that apply
+- G1.5: Trade totals: WDI for openness and the trade balance. BACI for product mix, partners, RCA and gravity. Senegal series start in 2003. Footnote the BACI vs WDI import gap.
+- D11: No internal ids in chart text. Plain words instead. No file paths in reader-facing text either.
+- D15: Keep Mali as a peer, with the caveat on its 2003 and 2024 BACI figures (model the Ghana 2024 flag on this).
+
+## Wave 1 source report
+`reviews/wave1/T1.2.md` (trade flow data, BACI and Comtrade).
+
+Finish with a short report: what changed, the check results, and AI-check candidates.
+```

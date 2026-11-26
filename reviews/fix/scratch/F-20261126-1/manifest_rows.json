@@ -1,0 +1,82 @@
+[
+  {
+    "file": "data/raw/doing_business/wb_statement_2021-09-16/world-bank-group-to-discontinue-doing-business-report.html",
+    "source": "World Bank statement (16 Sep 2021), World Bank Group to Discontinue Doing Business Report",
+    "url": "https://www.worldbank.org/en/news/statement/2021/09/16/world-bank-group-to-discontinue-doing-business-report",
+    "retrieved": "2026-11-26",
+    "rows": "1",
+    "sha256": "429f452cfcce4093de3a1c25930ac306046b0d316114bfc885b58f72999e45b6",
+    "bytes": 18424,
+    "notes": "Row added 2026-11-26 by F-20261126-1 (fixes T5.1 finding SRC-1 and T5.2 failed claim 3). Saved untouched with curl from the canonical URL (HTTP 200, text/html). The page as served is the World Bank's 2026 site rendering of the statement, dated \"September 16, 2021\". It says \"After data irregularities on Doing Business 2018 and 2020 were reported internally in June 2020, World Bank management paused the next Doing Business report and initiated a series of reviews and audits of the report and its methodology\" and \"World Bank Group management has taken the decision to discontinue the Doing Business report\". Backs the discontinuation note in s2-doing-business, s2-index-ranks and content/s2.md 2.3, which cite this URL with retrieved 2026-11-07 (T1.1 read it live then but did not save it). 18424 bytes. sha256 429f452cfcce4093de3a1c25930ac306046b0d316114bfc885b58f72999e45b6"
+  },
+  {
+    "file": "data/raw/wdi/poverty_line_2025/june-2025-update-to-global-poverty-lines.html",
+    "source": "World Bank factsheet (5 Jun 2025), June 2025 Update to Global Poverty Lines",
+    "url": "https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines",
+    "retrieved": "2026-11-26",
+    "rows": "1",
+    "sha256": "15fdc0e55fdbdce34a28dfa94d6164447b7f042efd7d109aaa43ad33c4764947",
+    "bytes": 54553,
+    "notes": "Row added 2026-11-26 by F-20261126-1 (T5.2 failed claim 3). Saved untouched with curl (HTTP 200, text/html). Factsheet dated \"June 5, 2025\". It says \"The update results in a new international poverty line of $3.00 per person per day, which replaces the previous $2.15 poverty line based on 2017 PPPs.\" Backs \"The World Bank replaced the $2.15 line with $3.00 in 2025\" (content/s2.md 2.2) and the s2-poverty-300 note. 54553 bytes. sha256 15fdc0e55fdbdce34a28dfa94d6164447b7f042efd7d109aaa43ad33c4764947"
+  },
+  {
+    "file": "data/raw/pip/pip_SEN_all_years_povline3_ppp2021.csv",
+    "source": "World Bank Poverty and Inequality Platform (PIP) API",
+    "url": "https://api.worldbank.org/pip/v1/pip?country=SEN&year=all&povline=3&ppp_version=2021&fill_gaps=false&format=csv",
+    "retrieved": "2026-11-26",
+    "rows": "7",
+    "sha256": "694ab9b465a213bcd30fcbd93260d6b06f22c162c4deb3315390131236b6caab",
+    "bytes": 4057,
+    "notes": "Row added 2026-11-26 by F-20261126-1 (T5.2 failed claim 3). Senegal's survey-year rows from the World Bank's public Poverty and Inequality Platform API, documented on the World Bank Data Blog (\"How to use PIP's API\", 13 Jun 2022, example https://api.worldbank.org/pip/v1/pip?country=COL&format=csv). No key or sign-in. Saved untouched with curl (HTTP 200, text/csv). One row per survey, column survey_acronym: 1991 EP, 1994 ESAM, 2001 ESAM-II, 2005 ESPS-I, 2011 ESPS-II, 2018 EHCVM, 2021 EHCVM. PIP puts 2005 and 2011 in comparable spell \"2005 - 2011\" (survey_comparability 3) and 2018 and 2021 in \"2018 - 2021\" (4), so 2011 and 2018 are not comparable. Headcount at $3.00 (2021 PPP) 0.5329 (2011), 0.1915 (2018), 0.1789 (2021) and Gini 0.3616 (2021) equal the s2 values. Backs the survey names ESPS-II and EHCVM in s2-poverty-300, s2-poverty-215, s2-gini and content/s2.md 2.2. 4057 bytes. sha256 694ab9b465a213bcd30fcbd93260d6b06f22c162c4deb3315390131236b6caab"
+  },
+  {
+    "file": "data/raw/pip/microdata_catalog/microdata_catalog_4297_SEN_2018_EHCVM.html",
+    "source": "World Bank Microdata Library, Senegal EHCVM 2018-2019 study description",
+    "url": "https://microdata.worldbank.org/catalog/4297",
+    "retrieved": "2026-11-26",
+    "rows": "1",
+    "sha256": "0cd27191ab02a359a860ee89a1d0af06d1b82a2196de3f0d29f6d3ab690f222e",
+    "bytes": 59997,
+    "notes": "Row added 2026-11-26 by F-20261126-1 (T5.2 failed claim 3). Public study description page, saved untouched with curl (HTTP 200, text/html). The data download page needs a login and was not opened. Title \"Enquete Harmonisee sur le Conditions de Vie des Menages 2018-2019\" (accents dropped here), translated \"Harmonized Survey on Households Living Standards 2018-2019\", survey ID SEN_2018_EHCVM_v03_M. It says \"The Senegal EHCVM 2018/19 is the first edition of a nationally representative household survey conducted within the West Africa Economic Monetary Union (WAEMU) Household Survey harmonization Project (P153702)\" and that the program helps member countries \"conduct living conditions surveys that meet harmonized, regional standards\". Backs \"EHCVM, the harmonized household survey of the WAEMU countries\" in s2-poverty-300, s2-poverty-215, s2-gini and content/s2.md 2.2. Its member list also names Chad, which is not in WAEMU. 59997 bytes. sha256 0cd27191ab02a359a860ee89a1d0af06d1b82a2196de3f0d29f6d3ab690f222e"
+  },
+  {
+    "file": "data/raw/wgi/methodology_2025/wdi-release-note-jul-2026.html",
+    "source": "World Bank WDI release note, WDI Quarterly Update: July 2026",
+    "url": "https://datatopics.worldbank.org/world-development-indicators/release-note/jul-2026.html",
+    "retrieved": "2026-11-26",
+    "rows": "1",
+    "sha256": "2d126af912949517df78f575537350f5be9370f0015637a15abfd93802bcb552",
+    "bytes": 76457,
+    "notes": "Row added 2026-11-26 by F-20261126-1 (T5.2 failed claim 3). Saved untouched with curl (HTTP 200, text/html). Page \"WDI Quarterly Update: July 2026\", section 2 (New indicators), Worldwide Governance Indicators: \"Notably, the WGI now introduces an absolute 0-100 scale, replacing previous percentile ranks, and anchors these scores to fixed benchmark countries for greater consistency.\" and \"For each dimension, users receive two outputs: (i) governance estimates in standard statistical units, and (ii) scores on the new absolute 0-100 scale.\" Backs \"The World Bank no longer publishes percentile ranks\" (s2-wgi-radar note, content/s2.md 2.4). 76457 bytes. sha256 2d126af912949517df78f575537350f5be9370f0015637a15abfd93802bcb552"
+  },
+  {
+    "file": "data/raw/wgi/methodology_2025/worldwide-governance-indicators-documentation.html",
+    "source": "World Bank Worldwide Governance Indicators, Documentation page",
+    "url": "https://www.worldbank.org/en/publication/worldwide-governance-indicators/documentation",
+    "retrieved": "2026-11-26",
+    "rows": "1",
+    "sha256": "ac14b26e6d62db66e133c9c1fbafcde51da59d3307b2b53ea5cbd59bd36b01fe",
+    "bytes": 69059,
+    "notes": "Row added 2026-11-26 by F-20261126-1 (T5.2 failed claim 3). Saved untouched with curl (HTTP 200, text/html). It says \"The six dimension measures are reported in two ways: (1) a governance estimate ... and (2) as an absolute score, ranging from 0 to 100\" and, in step 4, that the estimates \"are mapped linearly between these two benchmarks to obtain governance scores\", the benchmarks being a hypothetical best-case and worst-case performer. Backs \"The 0 to 100 governance score is a linear rescaling of the WGI estimate between fixed best and worst benchmarks. It is not a percentile\" (s2-wgi-radar note). The page itself does not mention percentile ranks. 69059 bytes. sha256 ac14b26e6d62db66e133c9c1fbafcde51da59d3307b2b53ea5cbd59bd36b01fe"
+  },
+  {
+    "file": "data/raw/wgi/methodology_2025/The_Worldwide_Governance_Indicators_2025_Methodology_Revision.pdf",
+    "source": "World Bank Worldwide Governance Indicators, 2025 methodology paper (December 2025)",
+    "url": "https://www.worldbank.org/content/dam/sites/govindicators/doc/The%20Worldwide%20Governance%20Indicators%202025%20Methodology%20Revision.pdf",
+    "retrieved": "2026-11-26",
+    "rows": "87",
+    "sha256": "9330f8542dbd0e0dedbf013847f6f02207d0d3b1e21f277e0f262387f5a80490",
+    "bytes": 1779037,
+    "notes": "Row added 2026-11-26 by F-20261126-1 (T5.2 failed claim 3). WGI methodology paper \"The Worldwide Governance Indicators: Revised Methodology for Measuring Governance Using Perception Data\", dated December 2025, linked as \"The Worldwide Governance Indicators: 2025 Methodology Revision\" from the WGI documentation page. Saved untouched with curl (HTTP 200, application/pdf), 87 pages, file renamed only to drop the spaces. Annex 1 (PDF p.42-43), row \"Aggregation Method - Output Scores\": original WGI (1996-2024) \"Results reported as percentile ranks and standard normal scale\", revised WGI (2025-) \"Results reported on standard normal scale (approximately -2.5 to 2.5) and on absolute scales (0-100).\" Abstract (p.1): \"Historical estimates have been recalculated back to 1996\". p.19: estimates \"are then mapped linearly between these two benchmarks to obtain absolute governance scores\". Primary source behind the s2-wgi-radar note. Dashes written as hyphens here. 1779037 bytes. sha256 9330f8542dbd0e0dedbf013847f6f02207d0d3b1e21f277e0f262387f5a80490"
+  },
+  {
+    "file": "data/raw/ti_cpi/methodology/how-cpi-scores-are-calculated.html",
+    "source": "Transparency International, The ABCs of the CPI: How the Corruption Perceptions Index is calculated (11 Feb 2025)",
+    "url": "https://www.transparency.org/en/news/how-cpi-scores-are-calculated",
+    "retrieved": "2026-11-26",
+    "rows": "1",
+    "sha256": "485a31bfa77be62ca58073baf302ff00b407a99a095be65b3c4cb6def4662560",
+    "bytes": 331761,
+    "notes": "Row added 2026-11-26 by F-20261126-1 (T5.2 failed claim 3). TI's CPI methodology explainer, dated 11 February 2025, saved untouched with curl (HTTP 200, text/html). Under \"What is the difference between a country/territory's rank and its score?\" it says \"A country's rank is its position relative to the other countries in the index. Ranks can change merely if the number of countries included in the index changes.\" and \"The rank is therefore not as important as the score in terms of indicating the level of corruption in that country.\" It also says \"only CPI results from 2012 onwards can be compared\". Backs \"Transparency International warns that ranks move when the number of countries changes\" and \"Scores are comparable only from 2012 on\" (s2-cpi-trend note, content/s2.md 2.5). 331761 bytes, mostly inline page styling. sha256 485a31bfa77be62ca58073baf302ff00b407a99a095be65b3c4cb6def4662560"
+  }
+]

@@ -60,7 +60,7 @@
     "3 of 48"
    ],
    [
-    "Ghana",
+    "Ghana (2024 data incomplete, see note)",
     "GHA",
     2024,
     0.113,
@@ -78,7 +78,7 @@
     "41 of 48"
    ],
    [
-    "Mali",
+    "Mali (2024 data incomplete, see note)",
     "MLI",
     2024,
     0.155,
@@ -127,8 +127,8 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. 2024 is the least complete BACI year. HHI = sum of squared partner shares. Ranks: 1 = lowest HHI among World Bank economies with BACI flows that year (208 exporters and 208 importers in 2024, after dropping BACI codes that are not World Bank economies). Senegal's export HHI peaked at 0.105 in 2022 and was lowest at 0.055 in 2015. In 2023 Senegal's export HHI was 0.093, rank 78 of 208 worldwide and 13 of 48 in Sub-Saharan Africa. Mali's 2024 BACI exports are only 14% of its 2023 value, so its 2024 concentration figures are unreliable (partner reports for 2024 are still missing).",
- "takeaway": "Senegal does not depend on one or two partners: its top destination (Mali) took 19.2% of exports and the top two 34.2% in 2024, and its export HHI of 0.087 ranks 62 of 208 worldwide and 8 of 48 in Sub-Saharan Africa. Cote d'Ivoire: HHI 0.076, top partner Switzerland 21.2%. Ghana: HHI 0.113, top partner Switzerland 26.7%. Mali: HHI 0.155, top partner Uganda 28.6%.",
+ "note": "CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. 2024 is the least complete BACI year. HHI = sum of squared partner shares. Ranks: 1 = lowest HHI among World Bank economies with BACI flows that year (208 exporters and 208 importers in 2024, after dropping BACI codes that are not World Bank economies). Senegal's export HHI peaked at 0.105 in 2022 and was lowest at 0.055 in 2015. In 2023 Senegal's export HHI was 0.093, rank 78 of 208 worldwide and 13 of 48 in Sub-Saharan Africa. Ghana's and Mali's 2024 BACI data look incomplete, so their 2024 concentration figures are unreliable: Ghana's exports are 58% of their 2023 value and import partners fell from 206 to 113, and Mali's exports are 14% of their 2023 value and import partners fell from 154 to 88. A flow is flagged when its 2024 value or partner count is below two thirds of 2023, which is the case for 24 of the 208 ranked exporters and 30 of the 208 ranked importers with flows in both years (partner reports for 2024 are still arriving).",
+ "takeaway": "Senegal does not depend on one or two partners: its top destination (Mali) took 19.2% of exports and the top two 34.2% in 2024, and its export HHI of 0.087 ranks 62 of 208 worldwide and 8 of 48 in Sub-Saharan Africa. Cote d'Ivoire: HHI 0.076, top partner Switzerland 21.2%. Ghana (2024 data incomplete): HHI 0.113, top partner Switzerland 26.7%. Mali (2024 data incomplete): HHI 0.155, top partner Uganda 28.6%.",
  "rubric_rows": [
   "3.5",
   "G2"

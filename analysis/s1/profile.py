@@ -24,6 +24,9 @@ Rules applied here:
     referendum) and no election date, and there is no Prime Minister's name, vote share, seat or party.
     check_site_text in common.py enforces it on every row, the note and the takeaway.
   - Gate 2, D11: reader-facing text says things in plain words, never with internal ids (G1.x, T1.x).
+    The brief's claim ids (C24) count as internal ids, so the Source column names each document in plain words
+    and nothing more. The claim ids behind each row are kept in facts/profile.json (claims_by_row), which the app
+    never loads: row -> source code and claim id -> its quote in t16_brief_evidence.csv -> the saved raw file.
   - No source here is an official text under G1.9, so nothing is pending clearance. A check enforces it.
 Run: .venv/bin/python analysis/s1/profile.py
 """
@@ -71,17 +74,34 @@ class Claims:
         y = self.source_year.get(code)
         return f"{APPROVED_CODES[code]} ({y})" if y else APPROVED_CODES[code]
 
-    def cell(self, cites: list[tuple[str, str]], computed: str | None = None) -> str:
-        """'World Bank WDI (SP.POP.TOTL), World Bank country overview [C11]'."""
+    @staticmethod
+    def by_code(cites: list[tuple[str, str]]) -> dict[str, list[str]]:
+        """Claim ids grouped by source code, both in order of first use."""
         by_code: dict[str, list[str]] = {}
         for code, cid in cites:
-            by_code.setdefault(code, [])
-            if cid not in by_code[code]:
-                by_code[code].append(cid)
-        parts = [f"{self.label(c)} [{', '.join(ids)}]" for c, ids in by_code.items()]
+            ids = by_code.setdefault(code, [])
+            if cid not in ids:
+                ids.append(cid)
+        return by_code
+
+    def cell(self, cites: list[tuple[str, str]], computed: str | None = None) -> str:
+        """'World Bank WDI (SP.URB.TOTL.IN.ZS), World Bank country overview'. Plain source names, no claim ids (D11).
+
+        The ids go to claim_links(). Two sources in one cell must not share a name, or the reader could not tell
+        the documents apart.
+        """
+        parts = [self.label(c) for c in self.by_code(cites)]
+        if len(set(parts)) < len(parts):
+            raise ValueError(f"two sources in one Source cell have the same name {parts}, name them apart in "
+                             f"APPROVED_CODES")
         if computed:
             parts.insert(0, computed)
         return ", ".join(parts)
+
+    def claim_links(self, cites: list[tuple[str, str]]) -> list[dict]:
+        """The claim ids behind one row, by source, for facts/profile.json (not shown on the site)."""
+        return [{"source_code": code, "source": self.label(code), "claim_ids": ids}
+                for code, ids in self.by_code(cites).items()]
 
     def _rows(self, cid: str, code: str | None) -> pd.DataFrame:
         r = self.ev[self.ev["claim_id"] == cid]
@@ -207,11 +227,13 @@ def build() -> dict:
     peg_date = events.loc[events["event_id"] == "E10", "date"].iloc[0]
 
     rows: list[list[str]] = []
+    claims_by_row: list[dict] = []
     facts: dict = {"wdi": w, "population_rank": pr, "capital": capital, "income_group": income_group,
                    "region": region, "blocs": blocs, "waemu_members": waemu_n}
 
     def add(item: str, fact: str, cites: list[tuple[str, str]], computed: str | None = None) -> None:
         rows.append([item, fact, cl.cell(cites, computed)])
+        claims_by_row.append({"item": item, "cites": cl.claim_links(cites)})
 
     # Capital (World Bank metadata, checked against the brief's quote C24)
     cites = cl.need("C24", f'"capitalCity":"{capital}"')
@@ -359,7 +381,10 @@ def build() -> dict:
         check_site_text(" ".join(r), f"s1-facts-table row {r[0]!r}")
     facts["rows"] = {r[0]: r[1] for r in rows}
     facts["table_rows"] = rows
-    facts["claims_used"] = sorted({cid for r in rows for cid in re.findall(r"C\d{2}", r[2])})
+    # The claim behind each row, kept out of the chart (D11). The Source column no longer prints the ids, so the
+    # count of claims comes from here, not from the cell text.
+    facts["claims_by_row"] = claims_by_row
+    facts["claims_used"] = sorted({cid for r in claims_by_row for c in r["cites"] for cid in c["claim_ids"]})
     facts["raw_files_used"] = list(cl.used_files)
     return facts
 
@@ -375,7 +400,7 @@ def chart(facts: dict) -> None:
         f"its people now live in towns and cities."
     )
     note = (
-        "Text facts come only from approved sources cited in research/profile-brief.md (claim ids in brackets). "
+        "Text facts come only from approved sources cited in research/profile-brief.md. "
         "analysis/s1/profile.py checks each one against its quote in t16_brief_evidence.csv, and the profile "
         "data script (scripts/t16_profile_data.py) matched every quote to the saved source file. Numbers are "
         "computed from WDI or read out of those quotes. Capital, region and income group come from the World "

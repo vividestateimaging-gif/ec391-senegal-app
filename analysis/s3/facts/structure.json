@@ -177,7 +177,7 @@
   ],
   [
    "7108",
-   "Precious stones and metals (mostly gold)",
+   "Gold unwrought or in semi-manufactured forms, or in powder form",
    "Fuels and mining",
    822.715783,
    0.05796375677343861,
@@ -186,7 +186,7 @@
   ],
   [
    "2809",
-   "Inorganic and organic chemicals",
+   "Phosphoric acid",
    "Chemicals",
    452.587838,
    11.011516042895623,
@@ -195,7 +195,7 @@
   ],
   [
    "1202",
-   "Vegetable products",
+   "Ground-nuts, not roasted or otherwise cooked",
    "Agriculture and food",
    310.915262,
    0.008675681653022599,
@@ -204,7 +204,7 @@
   ],
   [
    "0303",
-   "Fish, crustaceans and molluscs",
+   "Fish, frozen",
    "Fish",
    235.560845,
    4.144776538433053,
@@ -213,7 +213,7 @@
   ],
   [
    "2523",
-   "Salt, stone, sulphur, lime and cement",
+   "Portland cement, aluminous cement, slag cement, supersulphate cement and similar hydraulic cements",
    "Fuels and mining",
    176.049774,
    1.1242210458873036,
@@ -222,7 +222,7 @@
   ],
   [
    "2510",
-   "Salt, stone, sulphur, lime and cement",
+   "Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk",
    "Fuels and mining",
    168.514946,
    1.2776433079383023,
@@ -231,7 +231,7 @@
   ],
   [
    "2614",
-   "Ores, slag and ash",
+   "Titanium ores and concentrates",
    "Fuels and mining",
    167.68309599999998,
    0.0,
@@ -240,7 +240,7 @@
   ],
   [
    "2104",
-   "Processed food, beverages and tobacco",
+   "Soups and broths and preparations therefor",
    "Agriculture and food",
    148.663998,
    1.322104127906039,
@@ -269,7 +269,7 @@
   ],
   [
    "1006",
-   "Vegetable products",
+   "Rice",
    "Agriculture and food",
    545.853525,
    7.790101667411645,
@@ -278,7 +278,7 @@
   ],
   [
    "8703",
-   "Transport equipment",
+   "Motor cars and other motor vehicles principally designed for the transport of persons",
    "Manufacturing",
    315.94858,
    2.896819079065677,
@@ -287,7 +287,7 @@
   ],
   [
    "1001",
-   "Vegetable products",
+   "Wheat and meslin",
    "Agriculture and food",
    282.031117,
    1.9587159712677826,
@@ -296,7 +296,7 @@
   ],
   [
    "3004",
-   "Pharmaceutical products",
+   "Medicaments consisting of mixed or unmixed products for therapeutic or prophylactic uses, put up in measured doses or in forms or packings for retail sale",
    "Chemicals",
    268.539076,
    2.6407097172818608,
@@ -305,7 +305,7 @@
   ],
   [
    "8905",
-   "Transport equipment",
+   "Light-vessels, fire-floats, dredgers, floating cranes and other vessels the navigability of which is subsidiary to their main function",
    "Manufacturing",
    261.2186,
    6.470737871869539e-05,
@@ -314,7 +314,7 @@
   ],
   [
    "1901",
-   "Processed food, beverages and tobacco",
+   "Food preparations of flour, groats, meal, starch or malt extract",
    "Agriculture and food",
    242.40501,
    1.077187361289341,
@@ -323,7 +323,7 @@
   ],
   [
    "1701",
-   "Processed food, beverages and tobacco",
+   "Cane or beet sugar and chemically pure sucrose, in solid form",
    "Agriculture and food",
    228.712881,
    0.5658117955964654,
@@ -332,7 +332,7 @@
   ],
   [
    "8704",
-   "Transport equipment",
+   "Motor vehicles for the transport of goods",
    "Manufacturing",
    199.400277,
    1.5174923105219713,
@@ -345,12 +345,12 @@
  "leading_export_heading": {
   "2003": [
    "2809",
-   "Inorganic and organic chemicals",
+   "Phosphoric acid",
    11.011516042895625
   ],
   "2013": [
    "7108",
-   "Precious stones and metals (mostly gold)",
+   "Gold unwrought or in semi-manufactured forms, or in powder form",
    15.201027121724021
   ],
   "2024": [
