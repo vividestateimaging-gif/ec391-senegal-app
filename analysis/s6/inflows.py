@@ -1,8 +1,9 @@
 """Section 6, row 6.1: FDI inflows relative to GDP, 2003-2025, with 2025 marked preliminary.
 
 Every "% of GDP" is UNCTAD's US dollar inflow divided by World Bank WDI GDP (G1.3). The 2025 values are
-preliminary (G1.4): Senegal's 2025 segment is its own series so the app draws it apart from the final data,
-and every 2025 figure that enters a rank or an average is reported next to a version without it.
+preliminary (G1.4): each economy's 2025 segment, the regional aggregate's included, is its own series
+(common.split_prelim) so the app draws it apart from the final data, and every 2025 figure that enters a rank or
+an average is reported next to a version without it.
 
 Writes charts/s6-inflows-gdp.json, charts/s6-inflows-usd.json and analysis/s6/facts/inflows.json.
 Run: .venv/bin/python analysis/s6/inflows.py
@@ -117,18 +118,12 @@ def main() -> None:
     # ------------------------------------------------------------ chart: inflows % of GDP
     f = c.fmt
     r_last, r_peak, r_pre = ranks[str(LAST_FINAL)], ranks[str(peak_year)], ranks[str(c.PRELIM_YEAR)]
-    series = []
-    x, y = c.xy(sen, [yy for yy in YEARS if yy <= LAST_FINAL])
-    series.append({"name": NAMES[c.FOCUS], "iso3": c.FOCUS, "x": x, "y": y})
-    x, y = c.xy(sen, [LAST_FINAL, c.PRELIM_YEAR])
-    series.append({"name": f"{NAMES[c.FOCUS]}, {c.PRELIM_YEAR} preliminary", "iso3": c.FOCUS, "x": x, "y": y,
-                   "preliminary": True, "dash": "dot"})
+    # every economy and the regional aggregate: final years, then a separate preliminary 2025 series (G1.4)
+    series = c.split_prelim(NAMES[c.FOCUS], c.FOCUS, sen, YEARS)
     for iso in [i for i in c.switcher_isos() if i != c.FOCUS]:
         if iso in pct.index:
-            x, y = c.xy(pct.loc[iso], YEARS)
-            series.append({"name": NAMES.get(iso, iso), "iso3": iso, "x": x, "y": y})
-    x, y = c.xy(ssa, YEARS)
-    series.append({"name": f"{NAMES[c.SSA_CODE]} (sum of economies)", "iso3": c.SSA_CODE, "x": x, "y": y})
+            series += c.split_prelim(NAMES.get(iso, iso), iso, pct.loc[iso], YEARS)
+    series += c.split_prelim(f"{NAMES[c.SSA_CODE]} (sum of economies)", c.SSA_CODE, ssa, YEARS)
 
     mx = facts["unctad_max_diff"]
     note = (
@@ -137,10 +132,10 @@ def main() -> None:
         f"this section uses WDI GDP. Sub-Saharan Africa is the sum of inflows over the sum of GDP of the World Bank's Sub-Saharan "
         f"economies with both figures ({facts['ssa_coverage_last_final']['n']} of {facts['ssa_coverage_last_final']['n_region']} "
         f"in {LAST_FINAL}, {facts['ssa_coverage_prelim']['n']} in {c.PRELIM_YEAR}). "
-        f"{c.PRELIM_YEAR} values are preliminary for every economy. Senegal's {c.PRELIM_YEAR} segment is drawn as a "
-        f"separate series because its value, {f(sen_usd[c.PRELIM_YEAR])} million US dollars or {f(sen[c.PRELIM_YEAR], 2)}% of GDP, "
-        f"is unexplained: UNCTAD and WDI agree on it, but the IMF's Regional Economic Outlook puts Senegal's {c.PRELIM_YEAR} net FDI "
-        f"at {f(imf.get(c.PRELIM_YEAR))}% of GDP. "
+        f"{c.PRELIM_YEAR} values are preliminary for every economy, so each economy's {c.PRELIM_YEAR} segment is a separate, "
+        f"lighter series. Senegal's {c.PRELIM_YEAR} value, {f(sen_usd[c.PRELIM_YEAR])} million US dollars or "
+        f"{f(sen[c.PRELIM_YEAR], 2)}% of GDP, is also unexplained: UNCTAD and WDI agree on it, but the IMF's Regional Economic "
+        f"Outlook puts Senegal's {c.PRELIM_YEAR} net FDI at {f(imf.get(c.PRELIM_YEAR))}% of GDP. "
         f"UNCTAD publishes its own % of GDP with a different GDP. {c.differs_text(differs)} The gap is largest in "
         f"{mx['year']} ({f(mx['wdi_basis'])}% on WDI GDP against {f(mx['unctad'])}% in UNCTAD). "
         f"In {c.years_text(diff_years)} UNCTAD's US dollar inflows for Senegal differ from WDI's balance of "

@@ -1,0 +1,75 @@
+{
+ "1. line endings, BOM and final newline as in the backup": {
+  "ok": true,
+  "detail": "before {'bom': False, 'crlf': 660, 'bare_lf': 0, 'bare_cr': 0, 'ends_crlf': True} after {'bom': False, 'crlf': 660, 'bare_lf': 0, 'bare_cr': 0, 'ends_crlf': True}"
+ },
+ "2. same record count, 7 fields each, same header": {
+  "ok": true,
+  "detail": "before 660 after 660, field counts Counter({7: 660})"
+ },
+ "3. file, url, retrieved, rows and task identical on every row, same order": {
+  "ok": true,
+  "detail": "[]"
+ },
+ "4. only the planned lines differ, and only in their source or notes cell": {
+  "ok": true,
+  "detail": "44 lines differ, planned 44"
+ },
+ "5. checksums, row and byte counts and dates inside changed cells unchanged": {
+  "ok": true,
+  "detail": "[]"
+ },
+ "punctuation by column after": {
+  "file": {
+   "semicolon": 0,
+   "em dash": 0,
+   "en dash (info)": 0
+  },
+  "source": {
+   "semicolon": 0,
+   "em dash": 0,
+   "en dash (info)": 0
+  },
+  "url": {
+   "semicolon": 300,
+   "em dash": 0,
+   "en dash (info)": 0
+  },
+  "retrieved": {
+   "semicolon": 0,
+   "em dash": 0,
+   "en dash (info)": 0
+  },
+  "rows": {
+   "semicolon": 0,
+   "em dash": 0,
+   "en dash (info)": 0
+  },
+  "notes": {
+   "semicolon": 0,
+   "em dash": 0,
+   "en dash (info)": 0
+  },
+  "task": {
+   "semicolon": 4,
+   "em dash": 0,
+   "en dash (info)": 0
+  }
+ },
+ "6. no semicolon or em dash in the source or notes column": {
+  "ok": true,
+  "detail": ""
+ },
+ "simulated page text": {
+  "semicolon": 0,
+  "em dash": 0
+ },
+ "simulated page code elements": {
+  "semicolon": 0,
+  "em dash": 0
+ },
+ "7. simulated dictionary text has 0 semicolons and 0 em dashes": {
+  "ok": true,
+  "detail": ""
+ }
+}

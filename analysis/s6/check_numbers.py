@@ -166,16 +166,61 @@ def main() -> int:
               & (fb["year"] == 2024) & (fb["counterpart_iso3"] == "FRA")]["value"].iloc[0]
     check("France's own OECD report matches the IMF derived figure (2024)", abs(oecd - fra) < 1.0, f"{oecd:.1f} vs {fra:.1f}")
 
-    # --- 6.3 sectors
-    sc = rd("fdi_by_sector.csv")
-    six = sc[sc["measure"] == "net_fdi_inflow_by_sector"]
-    total = sc.loc[(sc["measure"] == "net_fdi_inflow_total_all_sectors") & (sc["year"] == 2024), "value"].iloc[0]
-    res = six[six["sector"].isin(["Hydrocarbons", "Mining"])]["value"].sum() / total * 100
+    # --- 6.3 sectors: Senegal's FDI debt inflows by sector, and the WAEMU-wide stock by sector
+    sf = rd("fdi_sector_flows.csv")
+    ds = sf[(sf["iso3"] == "SEN") & (sf["indicator"] == "fdi_inflow_debt_instruments_by_sector")]
+    sy = int(ds["year"].max())
+    ds = ds[ds["year"] == sy]
+    dtot = sf.loc[(sf["iso3"] == "SEN") & (sf["indicator"] == "fdi_inflow_debt_instruments_total")
+                  & (sf["year"] == sy), "value"].iloc[0]
+    check(f"{len(ds)} sectors add up to the debt-inflow total", close(ds["value"].sum(), dtot, 0.05),
+          f"{ds['value'].sum():.1f} vs {dtot}")
+    bc_debt = bc.at[sy, "debt_instruments"] / 1000
+    check("debt-inflow total equals BCEAO's annex debt line", close(bc_debt, dtot, 0.05), f"{bc_debt:.1f} vs {dtot}")
+    res = ds[ds["sector_en"].isin(["Hydrocarbons", "Mining"])]["value"].sum() / dtot * 100
     sec = facts("sectors")
-    check("resource-seeking share 2024", close(res, sec["by_motive"]["resource"]["share"], 0.001), f"{res:.2f}")
-    check("six sectors share of net total", close(six["value"].sum() / total * 100, sec["named_share"], 0.001))
-    fl = series("s6-flows-by-sector", "Senegal, 2024")
-    check("sector chart shares sum to 100", close(sum(fl["y"]), 100, 0.001), f"{sum(fl['y']):.4f}")
+    check("resource-seeking share of debt inflows", close(res, sec["by_motive"]["resource"]["share"], 0.001), f"{res:.2f}")
+    fl = series("s6-flows-by-sector", f"Senegal, {sy} FDI debt inflows")
+    check("sector chart: one bar per sector, summing to 100", len(fl["y"]) == len(ds) and close(sum(fl["y"]), 100, 0.001),
+          f"{len(fl['y'])} bars, {sum(fl['y']):.4f}")
+    fc_chart = chart("s6-flows-by-sector")
+    check("sector chart is labeled as debt inflows, not net FDI",
+          "debt inflows" in fc_chart["title"] and all("net FDI" not in fc_chart[k] for k in ("title", "y_label", "units", "takeaway")))
+    mot = chart("s6-fdi-motives")
+    unassigned = [r for r in mot["data"]["rows"] if r[0] == "Not assigned to a motive"]
+    check("fishing and services shown as not assigned to a motive",
+          len(unassigned) == 1 and unassigned[0][1] == "Fishing, services", str(unassigned[:1]))
+    st = rd("fdi_sector_stock.csv")
+    ws = st[(st["area"] == "WAEMU") & (st["indicator"] == "fdi_inward_stock_share_by_sector")]
+    carried = sorted(int(y) for y, g in ws.groupby("year") if g["flag"].astype(str).str.contains("carry_over_suspected").all())
+    wc = chart("s6-waemu-stock-by-sector")
+    wx = wc["data"]["series"][0]["x"]
+    check("WAEMU chart years are the years not flagged as a carry-over",
+          wx == sorted(set(ws["year"].astype(int)) - set(carried)), f"x {wx}, left out {carried}")
+    for i, yy in enumerate(wx):
+        tot_y = sum(s["y"][i] for s in wc["data"]["series"] if s["y"][i] is not None)
+        check(f"WAEMU end-{yy} shares sum to 100", close(tot_y, 100, 0.05), f"{tot_y:.2f}")
+    ext = next(s for s in wc["data"]["series"] if s["name"] == "Extractive industries")
+    ext_clean = ws[ws["sector_en"] == "Extractive industries"].set_index("year")["value"]
+    check("WAEMU extractive shares match the clean file", all(close(ext["y"][i], ext_clean[yy], 1e-9) for i, yy in enumerate(wx)))
+    check("WAEMU chart is labeled as the bloc, not Senegal", "WAEMU" in wc["title"] and "not Senegal" in wc["title"])
+    check("WAEMU sector series carry the bloc code, the computed remainder none",
+          all((s.get("iso3") == "WAEMU") != s["name"].startswith("Other sectors") for s in wc["data"]["series"]))
+
+    # --- 2025 is preliminary for every economy: its own dotted series, never inside a final series
+    pr, lf = inf["prelim_year"], inf["last_final"]
+    for cid in ("s6-inflows-gdp", "s6-inward-stock-gdp", "s6-outflows-gdp", "s6-outward-stock-gdp"):
+        ss = chart(cid)["data"]["series"]
+        final_pr = [s["name"] for s in ss if not s.get("preliminary") and pr in s["x"]]
+        pre = [s for s in ss if s.get("preliminary")]
+        odd = [s["name"] for s in pre if s["x"] != [lf, pr] or s.get("dash") != "dot"
+               or not s["name"].endswith(f"{pr} preliminary") or s["y"][-1] is None]
+        order = [s["name"] for s in pre if not any(t["iso3"] == s["iso3"] and not t.get("preliminary")
+                                                   for t in ss[:ss.index(s)])]
+        check(f"{cid}: no {pr} point inside a final series", not final_pr, str(final_pr[:3]))
+        check(f"{cid}: {len(pre)} preliminary series, each {lf}-{pr}, dotted, after its own final series",
+              not odd and not order and len({s["iso3"] for s in pre}) == len(pre), str(odd[:3] + order[:3]))
+        check(f"{cid}: the regional aggregate's {pr} point is preliminary too", any(s["iso3"] == "SSF" for s in pre))
 
     # --- 6.4 greenfield and M&A
     gm = rd("fdi_greenfield_ma.csv")
@@ -199,6 +244,11 @@ def main() -> int:
     ssa_g = od.loc[od["counterpart"] == "Sub-Saharan Africa", "value"].iloc[0]
     ot = od.loc[od["counterpart_type"] == "world total", "value"].iloc[0]
     check("outward 2022 share in SSA", close(ssa_g / ot * 100, out["official_ssa_share"], 0.001), f"{ssa_g / ot * 100:.2f}")
+    listed = set(od.loc[(od["counterpart_type"] == "economy") & od["value"].notna(), "counterpart_iso3"])
+    for k in out["derived_top3"]:
+        is_new = k in out["derived_top3_new"]
+        check(f"outward: {k} {'missing from' if is_new else 'listed in'} Senegal's own report, as the takeaway says",
+              (k not in listed) if is_new else (k in listed))
     eco_sum = od[od["counterpart_type"] == "economy"]["value"].sum()
     print(f"info outward 2022: economies listed sum to {eco_sum:.1f} of {ot:.1f}, not specified "
           f"{od.loc[od['counterpart_type'] == 'not specified (incl. confidential)', 'value'].sum():.1f}")
@@ -215,7 +265,9 @@ def main() -> int:
             text += " ".join(str(x) for row in cj["data"]["rows"] for x in row)
         check(f"{p.stem}: no em dash, en dash or semicolon", not any(ch in text for ch in ("—", "–", ";")))
         if cj["type"] != "table":
-            miss = [s["name"] for s in cj["data"]["series"] if not s.get("iso3") and "Not specified" not in s["name"]]
+            # residual categories ("Not specified", the computed "Other sectors") are not countries
+            miss = [s["name"] for s in cj["data"]["series"]
+                    if not s.get("iso3") and not s["name"].startswith(("Not specified", "Other sectors"))]
             check(f"{p.stem}: country series carry iso3", not miss, str(miss))
     tx = (HERE / "takeaways.md").read_text(encoding="utf-8")
     check("takeaways.md: no em dash, en dash or semicolon", not any(ch in tx for ch in ("—", "–", ";")))

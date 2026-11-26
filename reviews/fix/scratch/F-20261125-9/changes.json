@@ -1,0 +1,310 @@
+[
+ {
+  "line": 226,
+  "file": "data/raw/imf/imf_bop_di_flows.csv",
+  "column": "notes",
+  "old": "T1.4 FDI. Direct investment financial flows (assets, liabilities, net) by instrument, USD, SEN and peers. Accept header: application/vnd.sdmx.data+csv;version=2.0.0. rows=6369. sha256=9692cbd5f4afcf6217079b311d19fac82efea6f78bb72284ab5d9844180e2471. bytes=869709.",
+  "new": "T1.4 FDI. Direct investment financial flows (assets, liabilities, net) by instrument, USD, SEN and peers. Accept header: application/vnd.sdmx.data+csv with version=2.0.0 (SDMX-CSV 2.0.0). rows=6369. sha256=9692cbd5f4afcf6217079b311d19fac82efea6f78bb72284ab5d9844180e2471. bytes=869709."
+ },
+ {
+  "line": 227,
+  "file": "data/raw/imf/imf_dip_SEN_all_indicators.csv",
+  "column": "notes",
+  "old": "T1.4 FDI. Senegal inward and outward direct investment positions by counterpart economy. DV_TYPE O = reported by Senegal, SCC = derived from partner reports. Accept header: application/vnd.sdmx.data+csv;version=2.0.0. rows=23129. sha256=813782685487646ff77e7462a8f7057ab3fd10401215ba965bc364d59efda6c5. bytes=3333500.",
+  "new": "T1.4 FDI. Senegal inward and outward direct investment positions by counterpart economy. DV_TYPE O = reported by Senegal, SCC = derived from partner reports. Accept header: application/vnd.sdmx.data+csv with version=2.0.0 (SDMX-CSV 2.0.0). rows=23129. sha256=813782685487646ff77e7462a8f7057ab3fd10401215ba965bc364d59efda6c5. bytes=3333500."
+ },
+ {
+  "line": 229,
+  "file": "data/raw/imf/imf_dip_peers_totals.csv",
+  "column": "notes",
+  "old": "T1.4 FDI. WAEMU/ECOWAS peers: total inward and outward DI positions by counterpart, official and derived. Accept header: application/vnd.sdmx.data+csv;version=2.0.0. rows=68093. sha256=dcb8d8c7f55a16ef1ba393f54ed7b5472a51235da6d388742cd5b77879b9ca0e. bytes=9910760.",
+  "new": "T1.4 FDI. WAEMU/ECOWAS peers: total inward and outward DI positions by counterpart, official and derived. Accept header: application/vnd.sdmx.data+csv with version=2.0.0 (SDMX-CSV 2.0.0). rows=68093. sha256=dcb8d8c7f55a16ef1ba393f54ed7b5472a51235da6d388742cd5b77879b9ca0e. bytes=9910760."
+ },
+ {
+  "line": 230,
+  "file": "data/raw/imf/imf_iip_di_positions.csv",
+  "column": "notes",
+  "old": "T1.4 FDI. Direct investment positions (assets, liabilities) by instrument, USD, SEN and peers. Accept header: application/vnd.sdmx.data+csv;version=2.0.0. rows=1165. sha256=bcc9cb34c3f4e850a819985c624fb33cd7f24a3e906f2d9e1e85144a72dbabf8. bytes=161245.",
+  "new": "T1.4 FDI. Direct investment positions (assets, liabilities) by instrument, USD, SEN and peers. Accept header: application/vnd.sdmx.data+csv with version=2.0.0 (SDMX-CSV 2.0.0). rows=1165. sha256=bcc9cb34c3f4e850a819985c624fb33cd7f24a3e906f2d9e1e85144a72dbabf8. bytes=161245."
+ },
+ {
+  "line": 278,
+  "file": "data/raw/wdi_tariffs/GC.TAX.EXPT.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 a24ee126ff1ecedf",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 a24ee126ff1ecedf"
+ },
+ {
+  "line": 279,
+  "file": "data/raw/wdi_tariffs/GC.TAX.IMPT.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 12f91079b47342fc",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 12f91079b47342fc"
+ },
+ {
+  "line": 280,
+  "file": "data/raw/wdi_tariffs/GC.TAX.INTT.RV.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 654c10aec62f3f96",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 654c10aec62f3f96"
+ },
+ {
+  "line": 281,
+  "file": "data/raw/wdi_tariffs/TM.TAX.MANF.BC.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 310e1b0a7e4e3d32",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 310e1b0a7e4e3d32"
+ },
+ {
+  "line": 282,
+  "file": "data/raw/wdi_tariffs/TM.TAX.MANF.BR.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 f8a6b4beac27c061",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 f8a6b4beac27c061"
+ },
+ {
+  "line": 283,
+  "file": "data/raw/wdi_tariffs/TM.TAX.MANF.SM.AR.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 fa5e939da3e49079",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 fa5e939da3e49079"
+ },
+ {
+  "line": 284,
+  "file": "data/raw/wdi_tariffs/TM.TAX.MANF.SM.FN.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 13aa530e63ebee1b",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 13aa530e63ebee1b"
+ },
+ {
+  "line": 285,
+  "file": "data/raw/wdi_tariffs/TM.TAX.MANF.WM.AR.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 6ba2ac70f6f997e3",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 6ba2ac70f6f997e3"
+ },
+ {
+  "line": 286,
+  "file": "data/raw/wdi_tariffs/TM.TAX.MANF.WM.FN.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 167c0d2f6281d7bb",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 167c0d2f6281d7bb"
+ },
+ {
+  "line": 287,
+  "file": "data/raw/wdi_tariffs/TM.TAX.MRCH.BC.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 2ae5726221c936e3",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 2ae5726221c936e3"
+ },
+ {
+  "line": 288,
+  "file": "data/raw/wdi_tariffs/TM.TAX.MRCH.BR.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 ee0bab95d6bd174d",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 ee0bab95d6bd174d"
+ },
+ {
+  "line": 289,
+  "file": "data/raw/wdi_tariffs/TM.TAX.MRCH.SM.AR.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 c91a429e5b9adc23",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 c91a429e5b9adc23"
+ },
+ {
+  "line": 290,
+  "file": "data/raw/wdi_tariffs/TM.TAX.MRCH.SM.FN.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 89ee75269d5eb0a3",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 89ee75269d5eb0a3"
+ },
+ {
+  "line": 291,
+  "file": "data/raw/wdi_tariffs/TM.TAX.MRCH.WM.AR.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 62e20393d21ef88f",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 62e20393d21ef88f"
+ },
+ {
+  "line": 292,
+  "file": "data/raw/wdi_tariffs/TM.TAX.MRCH.WM.FN.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 fa56d0ca9d1fb026",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 fa56d0ca9d1fb026"
+ },
+ {
+  "line": 293,
+  "file": "data/raw/wdi_tariffs/TM.TAX.TCOM.BC.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 388bfe05e2425140",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 388bfe05e2425140"
+ },
+ {
+  "line": 294,
+  "file": "data/raw/wdi_tariffs/TM.TAX.TCOM.BR.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 3435d2a53ae6ad12",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 3435d2a53ae6ad12"
+ },
+ {
+  "line": 295,
+  "file": "data/raw/wdi_tariffs/TM.TAX.TCOM.SM.AR.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 b178ac87e356663c",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 b178ac87e356663c"
+ },
+ {
+  "line": 296,
+  "file": "data/raw/wdi_tariffs/TM.TAX.TCOM.SM.FN.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 52d0a127016c5eb9",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 52d0a127016c5eb9"
+ },
+ {
+  "line": 297,
+  "file": "data/raw/wdi_tariffs/TM.TAX.TCOM.WM.AR.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 609d1d536077b3ef",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 609d1d536077b3ef"
+ },
+ {
+  "line": 298,
+  "file": "data/raw/wdi_tariffs/TM.TAX.TCOM.WM.FN.ZS.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 6b5d68ca9a8c17c5",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 6b5d68ca9a8c17c5"
+ },
+ {
+  "line": 299,
+  "file": "data/raw/wdi_tariffs/wdi_country_metadata.json",
+  "column": "notes",
+  "old": "T1.5. All economies and aggregates; WDI last updated 2026-10-08. sha256 c9acf3932785191a",
+  "new": "T1.5. All economies and aggregates. WDI last updated 2026-10-08. sha256 c9acf3932785191a"
+ },
+ {
+  "line": 307,
+  "file": "data/raw/wto_rta/WTO_RTA_AllRTAs_export_2026-11-07.xlsx",
+  "column": "notes",
+  "old": "T1.5. Full RTA list export; sheets AllRTAs and RTA Changes. sha256 b9cb3ad767ec25d5",
+  "new": "T1.5. Full RTA list export with sheets AllRTAs and RTA Changes. sha256 b9cb3ad767ec25d5"
+ },
+ {
+  "line": 372,
+  "file": "data/raw/us_gov_agoa/federal_register_2024-00051.pdf",
+  "column": "source",
+  "old": "USTR / Federal Register (US government, official; not on approved list)",
+  "new": "USTR / Federal Register (US government, official, not on approved list)"
+ },
+ {
+  "line": 373,
+  "file": "data/raw/us_gov_agoa/federal_register_2025-09795.pdf",
+  "column": "source",
+  "old": "USTR / Federal Register (US government, official; not on approved list)",
+  "new": "USTR / Federal Register (US government, official, not on approved list)"
+ },
+ {
+  "line": 374,
+  "file": "data/raw/us_gov_agoa/federal_register_2026-08347.pdf",
+  "column": "source",
+  "old": "USTR / Federal Register (US government, official; not on approved list)",
+  "new": "USTR / Federal Register (US government, official, not on approved list)"
+ },
+ {
+  "line": 375,
+  "file": "data/raw/us_gov_agoa/federal_register_2026-10398.pdf",
+  "column": "source",
+  "old": "USTR / Federal Register (US government, official; not on approved list)",
+  "new": "USTR / Federal Register (US government, official, not on approved list)"
+ },
+ {
+  "line": 376,
+  "file": "data/raw/us_gov_agoa/federal_register_2026-13177.pdf",
+  "column": "source",
+  "old": "USTR / Federal Register (US government, official; not on approved list)",
+  "new": "USTR / Federal Register (US government, official, not on approved list)"
+ },
+ {
+  "line": 377,
+  "file": "data/raw/us_gov_agoa/federal_register_2026-19191.pdf",
+  "column": "source",
+  "old": "USTR / Federal Register (US government, official; not on approved list)",
+  "new": "USTR / Federal Register (US government, official, not on approved list)"
+ },
+ {
+  "line": 378,
+  "file": "data/raw/us_gov_agoa/ustr_2024_list_agoa_eligible_ineligible.pdf",
+  "column": "source",
+  "old": "USTR / Federal Register (US government, official; not on approved list)",
+  "new": "USTR / Federal Register (US government, official, not on approved list)"
+ },
+ {
+  "line": 379,
+  "file": "data/raw/us_gov_agoa/ustr_agoa_page.html",
+  "column": "source",
+  "old": "USTR / Federal Register (US government, official; not on approved list)",
+  "new": "USTR / Federal Register (US government, official, not on approved list)"
+ },
+ {
+  "line": 380,
+  "file": "data/raw/us_gov_agoa/ustr_agoa_page.txt",
+  "column": "source",
+  "old": "USTR / Federal Register (US government, official; not on approved list)",
+  "new": "USTR / Federal Register (US government, official, not on approved list)"
+ },
+ {
+  "line": 398,
+  "file": "data/raw/sez_official/AfCFTA_Ministerial_Regulation_on_SEZ_Feb2023_EN.ocr-p1.txt",
+  "column": "source",
+  "old": "Official legal texts: Journal officiel du Senegal via FAOLEX; AfCFTA Council of Ministers (not on approved list)",
+  "new": "Official legal texts: Journal officiel du Senegal (via FAOLEX) and AfCFTA Council of Ministers (not on approved list)"
+ },
+ {
+  "line": 399,
+  "file": "data/raw/sez_official/AfCFTA_Ministerial_Regulation_on_SEZ_Feb2023_EN.ocr-p2.txt",
+  "column": "source",
+  "old": "Official legal texts: Journal officiel du Senegal via FAOLEX; AfCFTA Council of Ministers (not on approved list)",
+  "new": "Official legal texts: Journal officiel du Senegal (via FAOLEX) and AfCFTA Council of Ministers (not on approved list)"
+ },
+ {
+  "line": 400,
+  "file": "data/raw/sez_official/AfCFTA_Ministerial_Regulation_on_SEZ_Feb2023_EN.ocr-p3.txt",
+  "column": "source",
+  "old": "Official legal texts: Journal officiel du Senegal via FAOLEX; AfCFTA Council of Ministers (not on approved list)",
+  "new": "Official legal texts: Journal officiel du Senegal (via FAOLEX) and AfCFTA Council of Ministers (not on approved list)"
+ },
+ {
+  "line": 401,
+  "file": "data/raw/sez_official/AfCFTA_Ministerial_Regulation_on_SEZ_Feb2023_EN.pdf",
+  "column": "source",
+  "old": "Official legal texts: Journal officiel du Senegal via FAOLEX; AfCFTA Council of Ministers (not on approved list)",
+  "new": "Official legal texts: Journal officiel du Senegal (via FAOLEX) and AfCFTA Council of Ministers (not on approved list)"
+ },
+ {
+  "line": 402,
+  "file": "data/raw/sez_official/faolex_sen165640.pdf",
+  "column": "source",
+  "old": "Official legal texts: Journal officiel du Senegal via FAOLEX; AfCFTA Council of Ministers (not on approved list)",
+  "new": "Official legal texts: Journal officiel du Senegal (via FAOLEX) and AfCFTA Council of Ministers (not on approved list)"
+ },
+ {
+  "line": 403,
+  "file": "data/raw/sez_official/faolex_sen165641.pdf",
+  "column": "source",
+  "old": "Official legal texts: Journal officiel du Senegal via FAOLEX; AfCFTA Council of Ministers (not on approved list)",
+  "new": "Official legal texts: Journal officiel du Senegal (via FAOLEX) and AfCFTA Council of Ministers (not on approved list)"
+ },
+ {
+  "line": 543,
+  "file": "data/raw/imf/datamapper/imf_datamapper_total_theil.json",
+  "column": "source",
+  "old": "IMF DataMapper (IMF Board Policy Paper \"Sustaining Long-Run Growth and Macroeconomic Stability in Low-Income Countries—The Role of Structural Transformation and Diversification\", March 2014.)",
+  "new": "IMF DataMapper (IMF Board Policy Paper \"Sustaining Long-Run Growth and Macroeconomic Stability in Low-Income Countries: The Role of Structural Transformation and Diversification\", March 2014.)"
+ },
+ {
+  "line": 544,
+  "file": "data/raw/imf/datamapper/imf_datamapper_SITC1_total.json",
+  "column": "source",
+  "old": "IMF DataMapper (IMF Board Policy Paper \"Sustaining Long-Run Growth and Macroeconomic Stability in Low-Income Countries—The Role of Structural Transformation and Diversification\", March 2014.)",
+  "new": "IMF DataMapper (IMF Board Policy Paper \"Sustaining Long-Run Growth and Macroeconomic Stability in Low-Income Countries: The Role of Structural Transformation and Diversification\", March 2014.)"
+ }
+]

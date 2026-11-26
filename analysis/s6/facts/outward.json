@@ -428,6 +428,21 @@
   "UGA",
   "USA"
  ],
+ "derived_top3": [
+  "FRA",
+  "MLI",
+  "GIN"
+ ],
+ "derived_top3_new": [
+  "FRA"
+ ],
+ "derived_new_in_top": [
+  "FRA",
+  "NER",
+  "PRT",
+  "ZMB",
+  "MUS"
+ ],
  "unctad_vs_dip_outward": {
   "year": 2022,
   "unctad": 990.851,

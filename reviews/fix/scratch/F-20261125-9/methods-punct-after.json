@@ -1,0 +1,81 @@
+{
+  "label": "after",
+  "base": "http://127.0.0.1:58568",
+  "when": "2026-11-26T02:22:14.026Z",
+  "viewports": [
+    {
+      "viewport": "laptop",
+      "groups": 22,
+      "rowsShown": 659,
+      "summary": "659 files from 22 websites and our own code. 590 came from the web and are grouped below by who published them. 69 are tidy tables our scripts made from those downloads.",
+      "errors": [],
+      "onLoad": {
+        "semicolons": 0,
+        "emDashes": 0,
+        "inCode": {
+          "semicolon": 0,
+          "em dash": 0
+        },
+        "hits": []
+      },
+      "allOpen": {
+        "semicolons": 0,
+        "emDashes": 0,
+        "inCode": {
+          "semicolon": 0,
+          "em dash": 0
+        },
+        "hits": []
+      },
+      "newTextOnPage": {
+        "US government, official, not on approved list": true,
+        "Journal officiel du Senegal (via FAOLEX) and AfCFTA Council of Ministers": true,
+        "Low-Income Countries: The Role of Structural Transformation": true,
+        "application/vnd.sdmx.data+csv with version=2.0.0 (SDMX-CSV 2.0.0)": true,
+        "All economies and aggregates. WDI last updated": true,
+        "Full RTA list export with sheets AllRTAs and RTA Changes": true
+      },
+      "control": {
+        "semicolons": 1,
+        "emDashes": 1
+      }
+    },
+    {
+      "viewport": "phone",
+      "groups": 22,
+      "rowsShown": 659,
+      "summary": "659 files from 22 websites and our own code. 590 came from the web and are grouped below by who published them. 69 are tidy tables our scripts made from those downloads.",
+      "errors": [],
+      "onLoad": {
+        "semicolons": 0,
+        "emDashes": 0,
+        "inCode": {
+          "semicolon": 0,
+          "em dash": 0
+        },
+        "hits": []
+      },
+      "allOpen": {
+        "semicolons": 0,
+        "emDashes": 0,
+        "inCode": {
+          "semicolon": 0,
+          "em dash": 0
+        },
+        "hits": []
+      },
+      "newTextOnPage": {
+        "US government, official, not on approved list": true,
+        "Journal officiel du Senegal (via FAOLEX) and AfCFTA Council of Ministers": true,
+        "Low-Income Countries: The Role of Structural Transformation": true,
+        "application/vnd.sdmx.data+csv with version=2.0.0 (SDMX-CSV 2.0.0)": true,
+        "All economies and aggregates. WDI last updated": true,
+        "Full RTA list export with sheets AllRTAs and RTA Changes": true
+      },
+      "control": {
+        "semicolons": 1,
+        "emDashes": 1
+      }
+    }
+  ]
+}

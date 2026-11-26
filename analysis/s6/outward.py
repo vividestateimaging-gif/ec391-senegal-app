@@ -56,18 +56,12 @@ def ratio_chart(measure: str) -> dict:
     pub = c.unctad_pct_published(measure)
     ssa = c.ssa_ratio(measure)
     sen = pct.loc[c.FOCUS]
-    series = []
-    x, y = c.xy(sen, [yy for yy in YEARS if yy <= c.LAST_FINAL])
-    series.append({"name": NAMES[c.FOCUS], "iso3": c.FOCUS, "x": x, "y": y})
-    x, y = c.xy(sen, [c.LAST_FINAL, c.PRELIM_YEAR])
-    series.append({"name": f"{NAMES[c.FOCUS]}, {c.PRELIM_YEAR} preliminary", "iso3": c.FOCUS, "x": x, "y": y,
-                   "preliminary": True, "dash": "dot"})
+    # every economy and the regional aggregate: final years, then a separate preliminary 2025 series (G1.4)
+    series = c.split_prelim(NAMES[c.FOCUS], c.FOCUS, sen, YEARS)
     for iso in [i for i in c.switcher_isos() if i != c.FOCUS]:
         if iso in pct.index:
-            x, y = c.xy(pct.loc[iso], YEARS)
-            series.append({"name": NAMES.get(iso, iso), "iso3": iso, "x": x, "y": y})
-    x, y = c.xy(ssa, YEARS)
-    series.append({"name": f"{NAMES[c.SSA_CODE]} (sum of economies)", "iso3": c.SSA_CODE, "x": x, "y": y})
+            series += c.split_prelim(NAMES.get(iso, iso), iso, pct.loc[iso], YEARS)
+    series += c.split_prelim(f"{NAMES[c.SSA_CODE]} (sum of economies)", c.SSA_CODE, ssa, YEARS)
     r_last = c.both_ranks(pct[c.LAST_FINAL], c.FOCUS, c.LAST_FINAL)
     full = pct[c.AVG_FINAL]
     avg = full[full.notna().sum(axis=1) == len(c.AVG_FINAL)].mean(axis=1)
@@ -99,6 +93,12 @@ def main() -> None:
     d_top = sorted(d_vals, key=lambda k: -d_vals[k])[:TOP]
     o_bloc = sum(v for k, v in o_vals.items() if k in blocs)
     d_bloc = sum(v for k, v in d_vals.items() if k in blocs_d)
+    # which of the partners' largest destinations Senegal's own report does not list at all
+    d_top3 = d_top[:3]
+    d_top3_new = [k for k in d_top3 if k not in o_vals]
+    d_new = [k for k in d_top if k not in o_vals]
+    # what was searched for a sector split (sectors.py runs first)
+    searched = c.read_facts("sectors")["searched"]
 
     gm = c.load("fdi_greenfield_ma.csv")
     def tot(measure: str) -> float:
@@ -127,6 +127,7 @@ def main() -> None:
         "derived_top": [{"iso3": k, "name": NAMES.get(k, k), "value": d_vals[k], "share": d_vals[k] / d["total"] * 100}
                         for k in d_top],
         "derived_confidential": d["confidential"],
+        "derived_top3": d_top3, "derived_top3_new": d_top3_new, "derived_new_in_top": d_new,
         "unctad_vs_dip_outward": {"year": off_last, "unctad": float(su[off_last]), "dip": o["total"]},
         "abroad_window": [c.AVG_PRELIM[0], c.AVG_PRELIM[-1]], "abroad": abroad,
         "sectors": "no data",
@@ -152,7 +153,8 @@ def main() -> None:
         "sources": [c.src_unctad(), c.src_gdp(), c.src_dip(), c.src_pop(), c.src_regions()],
         "note": (f"UNCTAD outward FDI stock (what Senegalese firms own abroad, at book value), current US dollars, over WDI GDP. "
                  f"For the end of {off_last} UNCTAD has {f(su[off_last])} million US dollars and Senegal's own report to the IMF "
-                 f"{f(o['total'])} million. {c.differs_text(stock['differs'])} {c.PRELIM_YEAR} is preliminary. "
+                 f"{f(o['total'])} million. {c.differs_text(stock['differs'])} {c.PRELIM_YEAR} is preliminary for every "
+                 f"economy, so each economy's {c.PRELIM_YEAR} segment is a separate, lighter series. "
                  f"{c.rule_text()}"),
         "takeaway": (f"Senegal does invest abroad, but little: its outward FDI stock was {f(ss[c.LAST_FINAL])}% of GDP at the "
                      f"end of {c.LAST_FINAL} ({f(su[c.LAST_FINAL])} million US dollars), against an inward stock of "
@@ -180,7 +182,8 @@ def main() -> None:
         "note": (f"UNCTAD outward FDI flows (new investment abroad by Senegalese firms, net of disinvestment), current US dollars, "
                  f"over WDI GDP. Yearly outflows are small and swing, so the rank uses the {c.AVG_FINAL[0]}-{c.AVG_FINAL[-1]} "
                  f"average (economies with all {c.num_word(len(c.AVG_FINAL))} years). In {c.LAST_FINAL} alone Senegal ranked "
-                 f"{c.rank_text(rf['rule'])}. {c.differs_text(flow['differs'])} {c.PRELIM_YEAR} is preliminary. "
+                 f"{c.rank_text(rf['rule'])}. {c.differs_text(flow['differs'])} {c.PRELIM_YEAR} is preliminary for every "
+                 f"economy, so each economy's {c.PRELIM_YEAR} segment is a separate, lighter series. "
                  f"{c.rule_text()}"),
         "takeaway": (f"Senegal's FDI outflows averaged {f(flow['avg'][c.FOCUS], 2)}% of GDP over {c.AVG_FINAL[0]}-{c.AVG_FINAL[-1]}, "
                      f"against {f(facts['flow_ssa_avg_final'], 2)}% for Sub-Saharan Africa, and were {f(fu[c.LAST_FINAL])} million "
@@ -215,14 +218,22 @@ def main() -> None:
                  f"{f(o['total'])} million US dollars. Derived: what each destination economy reports as investment from "
                  f"Senegal, end-{der_last}, total {f(d['total'])} million, missing destinations that keep figures confidential "
                  f"({c.names_list([c.nm(k) for k in d['confidential']])}). WAEMU and ECOWAS membership is for the year shown "
-                 f"(config/peers.json). No approved source splits Senegal's outward FDI by sector. Over "
+                 f"(config/peers.json). "
+                 + (f"Of the {c.num_word(len(d_top))} largest destinations in the partners' reports, Senegal's own report "
+                    f"does not list {c.names_list([c.nm(k) for k in d_new])}. " if d_new else "")
+                 + f"No source splits Senegal's outward FDI by sector. We searched "
+                 f"{searched['text']}. Over "
                  f"{c.AVG_PRELIM[0]}-{c.AVG_PRELIM[-1]} Senegalese firms announced {f(abroad['gf_n'], 0)} greenfield projects "
                  f"abroad worth {f(abroad['gf_v'])} million US dollars and made {f(abroad['ma_n'], 0)} net cross-border "
                  f"acquisitions worth {f(abroad['ma_v'])} million (UNCTAD), but these tables give no sector by country either."),
         "takeaway": (f"Senegal's outward FDI is mostly regional: in its own {off_last} report, "
                      f"{f(facts['official_ssa_share'], 0)}% is in Sub-Saharan Africa and {f(facts['official_bloc_share'], 0)}% in "
                      f"WAEMU or ECOWAS countries, led by {c.names_list([c.nm(k) for k in o_top[:3]])}. Partners' reports for "
-                     f"{der_last} add {c.names_list([c.nm(k) for k in d_top[:3]])}, and no source says which sectors it goes to."),
+                     f"{der_last} put {c.names_list([c.nm(k) for k in d_top3])} first, and "
+                     + (f"of these only {c.names_list([c.nm(k) for k in d_top3_new])} "
+                        f"{'is' if len(d_top3_new) == 1 else 'are'} missing from Senegal's own report."
+                        if d_top3_new else "all of them are in Senegal's own report too.")
+                     + " No source says which sectors the money goes to."),
         "rubric_rows": ["6.6"],
         "script": SCRIPT,
     })

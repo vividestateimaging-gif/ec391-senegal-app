@@ -1,0 +1,172 @@
+{
+ "analysis/gravity": {
+  "keys": 0,
+  "lookups resolved": 0,
+  "lookups unresolved": 0
+ },
+ "analysis/s1": {
+  "keys": 5,
+  "lookups resolved": 12,
+  "lookups unresolved": 3
+ },
+ "analysis/s2": {
+  "keys": 16,
+  "lookups resolved": 38,
+  "lookups unresolved": 10
+ },
+ "analysis/s3": {
+  "keys": 2,
+  "lookups resolved": 6,
+  "lookups unresolved": 0
+ },
+ "analysis/s4": {
+  "keys": 7,
+  "lookups resolved": 21,
+  "lookups unresolved": 0
+ },
+ "analysis/s5": {
+  "keys": 11,
+  "lookups resolved": 33,
+  "lookups unresolved": 0
+ },
+ "analysis/s6": {
+  "keys": 9,
+  "lookups resolved": 27,
+  "lookups unresolved": 0
+ },
+ "analysis/s7": {
+  "keys": 7,
+  "lookups resolved": 21,
+  "lookups unresolved": 0
+ },
+ "analysis/s9": {
+  "keys": 19,
+  "lookups resolved": 51,
+  "lookups unresolved": 6
+ },
+ "scripts": {
+  "keys": 82,
+  "lookups resolved": 223,
+  "lookups unresolved": 23
+ },
+ "every manifest file path": {
+  "keys": 658,
+  "lookups resolved": 658,
+  "lookups unresolved": 0
+ },
+ "every manifest url (gravity style)": {
+  "keys": 537,
+  "lookups resolved": 537,
+  "lookups unresolved": 0
+ },
+ "s6 lookups": [
+  {
+   "path": "data/raw/imf/datamapper/imf_datamapper_BFD_GDP.json",
+   "resolves": true,
+   "same": true,
+   "url": "https://www.imf.org/external/datamapper/api/v1/BFD_GDP/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07",
+   "row edited by this task": false
+  },
+  {
+   "path": "data/raw/imf/imf_bop_di_flows.csv",
+   "resolves": true,
+   "same": true,
+   "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/BOP/21.0.0/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.A_NFA_T+L_NIL_T+NNAFANIL_T.D_F+D_F5+D_F5A+D_F5B+D_FL.USD.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE",
+   "retrieved": "2026-11-07",
+   "row edited by this task": true
+  },
+  {
+   "path": "data/raw/imf/imf_dip_SEN_all_indicators.csv",
+   "resolves": true,
+   "same": true,
+   "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE",
+   "retrieved": "2026-11-07",
+   "row edited by this task": true
+  },
+  {
+   "path": "data/raw/imf/imf_iip_di_positions.csv",
+   "resolves": true,
+   "same": true,
+   "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/IIP/13.0.0/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.A_P+L_P.D_F+D_F5+D_FL.USD.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE",
+   "retrieved": "2026-11-07",
+   "row edited by this task": true
+  },
+  {
+   "path": "data/raw/oecd_fdi/oecd_fdi_by_counterpart_SEN.csv",
+   "resolves": true,
+   "same": true,
+   "url": "https://sdmx.oecd.org/public/rest/data/OECD.DAF.INV,DSD_FDI@DF_FDI_CTRY_IND_SUMM,1.0/.LE_FA_F+LE_FA_F5+LE_FA_FL+T_FA_F+T_FA_F5A+T_FA_F5B+T_FA_FL.USD_EXC......SEN...A.?dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+   "retrieved": "2026-11-07",
+   "row edited by this task": false
+  },
+  {
+   "path": "data/raw/unctad_wir/t17_unctad_wir2019_en.pdf",
+   "resolves": true,
+   "same": true,
+   "url": "https://unctad.org/system/files/official-document/wir2019_en.pdf",
+   "retrieved": "2026-11-07",
+   "row edited by this task": false
+  },
+  {
+   "path": "data/raw/unctad_wir/wir2026_ch01_en.pdf",
+   "resolves": true,
+   "same": true,
+   "url": "https://unctad.org/system/files/official-document/wir2026_ch01_en.pdf",
+   "retrieved": "2026-11-07",
+   "row edited by this task": false
+  },
+  {
+   "path": "data/raw/unctadstat/US_FdiFlowsStock.csv",
+   "resolves": true,
+   "same": true,
+   "url": "https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock",
+   "retrieved": "2026-11-07",
+   "row edited by this task": false
+  },
+  {
+   "path": "data/raw/wdi/country_metadata.json",
+   "resolves": true,
+   "same": true,
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07",
+   "row edited by this task": false
+  },
+  {
+   "template": "data/raw/bceao/bceao_bdp_peg_senegal_{year}.pdf",
+   "rows matching": 5,
+   "same": true
+  },
+  {
+   "template": "data/raw/unctad_wir/wir26_tab{n}.xlsx",
+   "rows matching": 18,
+   "same": true
+  },
+  {
+   "template": "data/raw/wdi/{code}/",
+   "rows matching": 75,
+   "same": true
+  }
+ ],
+ "s1 income.py (source)": {
+  "paths": 21,
+  "text differs": [],
+  "rows edited by this task": []
+ },
+ "s1 profile.py (source)": {
+  "paths": 30,
+  "text differs": [],
+  "rows edited by this task": []
+ },
+ "s3 ansd_bulletin_source (source)": {
+  "paths": 54,
+  "text differs": [],
+  "rows edited by this task": []
+ },
+ "s1 wdi_last_updated (notes)": {
+  "paths": 1,
+  "text differs": [],
+  "rows edited by this task": []
+ },
+ "mismatches": []
+}

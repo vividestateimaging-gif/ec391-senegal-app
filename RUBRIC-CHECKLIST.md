@@ -75,7 +75,7 @@ Statuses last updated at the T2.10 Wave 2 merge (Mon Nov 9 2026). `draft` = answ
 |---|---|---|---|
 | 6.1 | FDI inflows % GDP, 15-20 year series | draft | s6-inflows-gdp, s6-inflows-usd, s6-inflows-by-instrument, s6-rank-table, s6-rank-exclusions, `analysis/s6/takeaways.md`. 2025 shown as preliminary (G1.4). Gate 2: the rank rule |
 | 6.2 | FDI stock by source country | draft | s6-stock-by-source, s6-stock-source-mirror, s6-stock-source-trend, s6-inward-stock-gdp, s6-rank-table |
-| 6.3 | FDI stock by sector | draft | Partly answered: s6-flows-by-sector, s6-fdi-motives. No approved source gives the stock by sector, so BCEAO's 2024 flows by sector stand in, with the limit stated |
+| 6.3 | FDI stock by sector | draft | Partly answered: s6-flows-by-sector, s6-waemu-stock-by-sector, s6-fdi-motives. No source publishes Senegal's stock by sector (BCEAO, OECD, IMF DIP and UNCTADstat searched), so BCEAO's 2024 FDI debt inflows by sector and the WAEMU-wide stock by sector stand in, with the limit stated |
 | 6.4 | Greenfield vs M&A if available | draft | s6-greenfield-ma, s6-greenfield-ma-peers, s6-rank-table |
 | 6.5 | What does the sector pattern say foreign firms are looking for? | draft | s6-fdi-motives, s6-flows-by-sector, s6-inflows-by-instrument, s6-debt-share-stock, s6-stock-source-trend. Gate 2: the motive grouping |
 | 6.6 | Does Senegal invest abroad? Where, which sectors? | draft | Partly answered: s6-outward-destinations, s6-outward-stock-gdp. Where yes. Which sectors: no approved source splits outward FDI by sector, stated |

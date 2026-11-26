@@ -584,6 +584,24 @@ def xy(values: pd.Series, years: list[int]) -> tuple[list, list]:
     return list(years), ys
 
 
+def prelim_name(name: str) -> str:
+    return f"{name}, {PRELIM_YEAR} preliminary"
+
+
+def split_prelim(name: str, iso3: str, values: pd.Series, years: list[int]) -> list[dict]:
+    """One economy's line as two series (G1.4): the final years, then a separate preliminary series that runs from the
+    last final year to the preliminary year, flagged "preliminary" and dotted. The app draws it in the economy's color
+    and lighter. Every economy and the regional aggregate get the same treatment, so no 2025 point looks final.
+    The final series comes first, because the app names an aggregate after its first series."""
+    x, y = xy(values, [yy for yy in years if yy <= LAST_FINAL])
+    out = [{"name": name, "iso3": iso3, "x": x, "y": y}]
+    if PRELIM_YEAR in years:
+        xp, yp = xy(values, [LAST_FINAL, PRELIM_YEAR])
+        if yp[-1] is not None:
+            out.append({"name": prelim_name(name), "iso3": iso3, "x": xp, "y": yp, "preliminary": True, "dash": "dot"})
+    return out
+
+
 def cite(key: str) -> str:
     """'BCEAO 2020 report, PDF p.16' or 'UNCTAD WIR 2019, PDF p.44' for a key in citations.py."""
     import citations as ci

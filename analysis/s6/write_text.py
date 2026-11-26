@@ -11,6 +11,7 @@ import json
 
 import common as c
 import exclusions as ex
+import sectors as sx
 
 f = c.fmt
 OUT = c.OUT / "takeaways.md"
@@ -68,14 +69,23 @@ charts62 = "s6-stock-by-source, s6-stock-source-trend, s6-stock-source-mirror, s
 
 # ---------------------------------------------------------------- 6.3
 secs = sec["sectors"]
-row63 = (f"**Partly answered. No approved source gives Senegal's FDI stock by sector. The only sector data are BCEAO's "
-         f"{sec['year']} net FDI flows: "
-         f"{c.names_list([s['sector'].lower() + ' ' + f(s['share']) + '%' for s in secs])}, with "
-         f"{f(sec['rest_share'])}% not broken down.** "
-         f"BCEAO's yearly reports add words, not numbers: gold and oil subsidiaries ({c.cite('bceao2019_debt_gold_oil')}), "
-         f"oil and gas projects ({c.cite('bceao2020_summary')}, and {c.cite('bceao2021_summary')}), and banks, hotels and "
-         f"mining ({c.cite('bceao2022_text')}). Detail: {tk('s6-flows-by-sector')}")
-charts63 = "s6-flows-by-sector"
+wa = sec["waemu"]
+srch = sec["searched"]
+SY = str(sec["year"])
+WA0, WA1 = wa["years"][0], wa["years"][-1]   # WAEMU stock years (W0, W1 below are the greenfield window)
+n_txt, n_pic = sec["text_sectors"], sec["picture_sectors"]
+row63 = (f"**No source publishes Senegal's FDI stock by sector. We searched {srch['text']}.** "
+         f"Two partial answers exist, both from BCEAO. First, for Senegal, the {SY} FDI debt inflows (intercompany loans, "
+         f"{f(sec['debt_share_of_gross'])}% of gross FDI inflows) split across {c.num_word(sec['n_sectors'])} sectors: "
+         f"{c.names_list([s['sector'].lower() + ' ' + f(s['share']) + '%' for s in secs])}. BCEAO's text calls the "
+         f"{c.num_word(len(n_txt))} largest net FDI flows, but with {sx.short_list(n_pic)} they add up to the debt total, so "
+         f"the shares are of debt inflows. Second, BCEAO splits the inward FDI stock by sector only for the WAEMU bloc as "
+         f"a whole. {tk('s6-waemu-stock-by-sector')} "
+         f"BCEAO's yearly reports for Senegal add words, not numbers: gold and oil subsidiaries "
+         f"({c.cite('bceao2019_debt_gold_oil')}), oil and gas projects ({c.cite('bceao2020_summary')}, and "
+         f"{c.cite('bceao2021_summary')}), and banks, hotels and mining ({c.cite('bceao2022_text')}). "
+         f"Detail: {tk('s6-flows-by-sector')}")
+charts63 = "s6-flows-by-sector, s6-waemu-stock-by-sector, s6-fdi-motives"
 
 # ---------------------------------------------------------------- 6.4
 g = gf["table"][c.FOCUS]
@@ -94,28 +104,41 @@ charts64 = "s6-greenfield-ma, s6-greenfield-ma-peers"
 rise = src["rise"]
 grew_txt = c.names_list([f"{c.poss(k)} from {f(rise['by_iso'][k]['from'], 0)} to {f(rise['by_iso'][k]['to'], 0)} million"
                          for k in rise["grew"]])
+bm = sec["by_motive"]
+unassigned = [s for s in secs if s["motive"] == "unassigned"]
 row65 = (f"**{tk('s6-fdi-motives')}** "
          f"The evidence: intercompany debt has been more than half of inflows every year since {ins['debt_over_half_since']} "
          f"and BCEAO ties it to oil and gas projects. {tk('s6-debt-share-stock')} "
          f"In Senegal's own reports, holdings rose fastest during that build-up ({rise['from_year']} to {rise['to_year']}): "
-         f"{grew_txt} US dollars. For the market-seeking leg, BCEAO links telecoms flows to the national digital strategy "
-         f"({c.cite('bceao2024_telecoms')}). In class terms, this is resource-seeking and horizontal FDI, not the vertical, "
-         f"export-platform FDI of Intel in Costa Rica.")
-charts65 = "s6-fdi-motives, s6-flows-by-sector, s6-inflows-by-instrument, s6-debt-share-stock, s6-stock-source-trend"
+         f"{grew_txt} US dollars. Across the WAEMU bloc, extractive industries rose from {f(wa['extractive_first'])}% of the "
+         f"inward FDI stock at the end of {WA0} to {f(wa['extractive_last'])}% at the end of {WA1}, and intercompany debt from "
+         f"{f(wa['debt_share'][str(WA0)])}% to {f(wa['debt_share'][str(WA1)])}% of it. For the market-seeking leg, BCEAO links "
+         f"telecoms flows to the national digital strategy ({c.cite('bceao2024_telecoms')}). Our grouping of BCEAO's sector "
+         f"names: {sx.short_list(bm['resource']['sectors'])} are resource-seeking, {sx.short_list(bm['market']['sectors'])} "
+         f"market-seeking, and {sx.short_list(bm['unclear']['sectors'])} unclear. "
+         f"{c.names_list([s['sector'] + ' (' + f(s['share']) + '%)' for s in unassigned[:1]] + [s['sector'].lower() + ' (' + f(s['share']) + '%)' for s in unassigned[1:]])} "
+         f"{'appears' if len(unassigned) == 1 else 'appear'} only in BCEAO's chart, not in the text our grouping follows, "
+         f"so {'it is' if len(unassigned) == 1 else 'they are'} not assigned to a motive. In class terms, this is "
+         f"resource-seeking and horizontal FDI, not the vertical, export-platform FDI of Intel in Costa Rica.")
+charts65 = ("s6-fdi-motives, s6-flows-by-sector, s6-waemu-stock-by-sector, s6-inflows-by-instrument, s6-debt-share-stock, "
+            "s6-stock-source-trend")
 
 # ---------------------------------------------------------------- 6.6
 ab = out["abroad"]
 otop = [c.nm(t["iso3"]) for t in out["official_top"][:3]]
+new3 = out["derived_top3_new"]
+new_txt66 = (f"and of these only {c.names_list([c.nm(k) for k in new3])} {'is' if len(new3) == 1 else 'are'} missing from "
+             f"Senegal's own report" if new3 else "and all of them are in Senegal's own report too")
 row66 = (f"**Yes, but little: the outward stock was {f(out['stock_usd'][LF])} million US dollars at the end of {LF} "
          f"({f(out['stock_pct'][LF])}% of GDP), and {f(out['official_ssa_share'], 0)}% of what Senegal reports for "
-         f"{out['official_year']} is in Sub-Saharan Africa, led by {c.names_list(otop)}. No approved source says which "
+         f"{out['official_year']} is in Sub-Saharan Africa, led by {c.names_list(otop)}. No source says which "
          f"sectors.** {f(out['official_bloc_share'], 0)}% is in WAEMU or ECOWAS countries. Partners' reports for "
-         f"{out['derived_year']} add {c.names_list([c.nm(t['iso3']) for t in out['derived_top'][:3]])} "
+         f"{out['derived_year']} put {c.names_list([c.nm(k) for k in out['derived_top3']])} first, {new_txt66} "
          f"(s6-outward-destinations). Over "
          f"{out['abroad_window'][0]}-{out['abroad_window'][1]} Senegalese firms announced {f(ab['gf_n'], 0)} greenfield "
          f"projects abroad worth {f(ab['gf_v'])} million US dollars and made {f(ab['ma_n'], 0)} net cross-border acquisitions "
-         f"worth {f(ab['ma_v'])} million. Which sectors: no data, because no approved source (IMF DIP, OECD, UNCTAD, BCEAO) "
-         f"splits Senegal's outward FDI by sector.")
+         f"worth {f(ab['ma_v'])} million. Which sectors: no data. No source splits Senegal's outward FDI by sector. We "
+         f"searched {srch['text']}, and the greenfield and acquisition tables give no sector by country either.")
 charts66 = "s6-outward-destinations, s6-outward-stock-gdp"
 
 # ---------------------------------------------------------------- 6.7
@@ -167,8 +190,19 @@ dq = [
     f"source on disk gives their home countries, so the site does not link any firm to Australia's position.",
     f"- Senegal's own investment position reports cover {c.years_text(src['official_years'])} only. The IMF IIP for "
     f"Senegal ends in {ins['stock_sources']['iip_last']} and the IMF balance of payments in {ins['imf_last']}.",
-    f"- Sectors: one year of flows ({sec['year']}) for six sectors, from BCEAO's text. No sector data for the stock or for "
-    f"outward FDI.",
+    f"- Sectors: one year ({SY}) of FDI debt inflows into Senegal for {c.num_word(sec['n_sectors'])} sectors, "
+    f"{c.num_word(len(n_txt))} from BCEAO's text and {c.num_word(len(n_pic))} ({sx.short_list(n_pic)}) from a chart "
+    f"picture (BCEAO {SY} report, chart {' and '.join(str(n) for n in sec['chart_numbers'])}, "
+    f"{sx.pages_text(sec['picture_pages'])}), read by eye and checked against the total. BCEAO's text calls "
+    f"the {c.num_word(len(n_txt))} largest net FDI flows, but all {c.num_word(sec['n_sectors'])} add up to the "
+    f"debt-instrument total ({f(sec['total'])} billion CFA francs, the same as the debt line of BCEAO's annex), not to "
+    f"net FDI ({f(sec['net_fdi_bn'])} billion), so the site's shares are of debt inflows. "
+    f"The stock by sector exists only for the WAEMU bloc, end-{WA0} to end-{WA1}"
+    + "".join(f", because BCEAO's {y} edition repeats every end-{y - 1} share" for y in wa["carry_years"])
+    + "."
+    + (f" BCEAO's {c.years_text(srch['senegal_years_missing'])} report for Senegal could not be downloaded."
+       if srch["senegal_years_missing"] else "")
+    + " No source splits Senegal's own FDI stock or its outward FDI by sector.",
     f"- Greenfield values are announced plans (UNCTAD, based on fDi Markets). Net M&A values are completed deals, and "
     f"UNCTAD sometimes counts deals with no value.",
     f"- Rank rule: in {re_['year']} it removes {re_['removed']} of the {re_['n_all']} economies with data "
@@ -196,8 +230,9 @@ lines = [
     "Rendered by `analysis/s6/write_text.py` from `analysis/s6/facts/*.json` and `charts/s6-*.json`. Every number below "
     "was computed by the scripts in `analysis/s6/` from `data/clean/` and `config/`. Sources: UNCTADstat and the UNCTAD World "
     "Investment Report (flows, stocks, greenfield, M&A), the IMF (balance of payments, investment position, direct investment "
-    "positions by economy, Regional Economic Outlook), the OECD, BCEAO's balance of payments reports for Senegal, and World "
-    "Bank WDI (GDP, population, exchange rate). Every share of GDP divides by WDI GDP, even where UNCTAD publishes its "
+    "positions by economy, Regional Economic Outlook), the OECD, BCEAO's balance of payments reports for Senegal and for "
+    "WAEMU, and World Bank WDI (GDP, population, exchange rate). Every share of GDP divides by WDI GDP, even where UNCTAD "
+    "publishes its "
     f"own % of GDP. {PR} values are preliminary and shown apart. Ranks use 1 = the highest value relative to GDP and "
     "always say 'of N'. 'Our rule' "
     f"leaves out economies under {c.pop_min_text()} people and the financial centres UNCTAD names (s6-rank-exclusions). "

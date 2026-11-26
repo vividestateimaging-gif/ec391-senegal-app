@@ -81,6 +81,10 @@ def main() -> None:
     off_last = int(off["year"].max())
     der_last = int(der["year"].max())
     off_years = sorted(int(y) for y in off["year"].unique())
+    # The clean file leaves out the IMF's zero values (a missing partner row means zero or not listed), so a gap in
+    # these charts can be either. A 0.0 in the clean file passes through view() as 0, so if a later clean file keeps
+    # the zeros they are drawn as zeros and the notes below switch wording.
+    zeros_kept = bool((off["value"] == 0).any() or (der["value"] == 0).any())
     o = view(off, off_last)
     d = view(der, der_last)
     d_same = view(der, off_last)
@@ -118,7 +122,7 @@ def main() -> None:
     differs = [y for y in years if pd.notna(diff[y]) and abs(diff[y]) >= c.DIFF_PTS]
 
     facts = {
-        "official_year": off_last, "derived_year": der_last, "official_years": off_years,
+        "official_year": off_last, "derived_year": der_last, "official_years": off_years, "zeros_kept": zeros_kept,
         "official_total": o["total"], "official_not_specified": o["not_specified"],
         "official_not_specified_share": o["not_specified"] / o["total"] * 100,
         "official_top": [{"iso3": k, "name": NAMES.get(k, k), "value": o["values"][k], "share": o_share[k]} for k in o_top],
@@ -181,18 +185,12 @@ def main() -> None:
     c.write_facts("sources", facts)
 
     # ------------------------------------------------------------ chart: inward stock % of GDP
-    series = []
-    x, y = c.xy(sen, [yy for yy in years if yy <= c.LAST_FINAL])
-    series.append({"name": NAMES[c.FOCUS], "iso3": c.FOCUS, "x": x, "y": y})
-    x, y = c.xy(sen, [c.LAST_FINAL, c.PRELIM_YEAR])
-    series.append({"name": f"{NAMES[c.FOCUS]}, {c.PRELIM_YEAR} preliminary", "iso3": c.FOCUS, "x": x, "y": y,
-                   "preliminary": True, "dash": "dot"})
+    # every economy and the regional aggregate: final years, then a separate preliminary 2025 series (G1.4)
+    series = c.split_prelim(NAMES[c.FOCUS], c.FOCUS, sen, years)
     for iso in [i for i in c.switcher_isos() if i != c.FOCUS]:
         if iso in pct.index:
-            x, y = c.xy(pct.loc[iso], years)
-            series.append({"name": NAMES.get(iso, iso), "iso3": iso, "x": x, "y": y})
-    x, y = c.xy(ssa, years)
-    series.append({"name": f"{NAMES[c.SSA_CODE]} (sum of economies)", "iso3": c.SSA_CODE, "x": x, "y": y})
+            series += c.split_prelim(NAMES.get(iso, iso), iso, pct.loc[iso], years)
+    series += c.split_prelim(f"{NAMES[c.SSA_CODE]} (sum of economies)", c.SSA_CODE, ssa, years)
     uv = un_vs_dip[str(off_last)]
     c.write_chart({
         "id": "s6-inward-stock-gdp",
@@ -211,7 +209,8 @@ def main() -> None:
                  f"Stocks from different publishers differ: for the end of {off_last} UNCTAD has {f(uv['unctad'])} million US "
                  f"dollars for Senegal, Senegal's own report to the IMF {f(uv['dip_official'])} million. "
                  f"{c.differs_text(differs)} {c.PRELIM_YEAR} is "
-                 f"preliminary. Book value misses know-how, brands and technology, so the stock understates what foreign firms "
+                 f"preliminary for every economy, so each economy's {c.PRELIM_YEAR} segment is a separate, lighter series. "
+                 f"Book value misses know-how, brands and technology, so the stock understates what foreign firms "
                  f"bring. {c.rule_text()}"),
         "takeaway": (f"The stock of foreign direct investment in Senegal reached {f(sen[c.LAST_FINAL])}% of GDP at the end of "
                      f"{c.LAST_FINAL}, up from {f(sen[c.AVG_FINAL[0]])}% in {c.AVG_FINAL[0]}, and ranks "
@@ -250,8 +249,11 @@ def main() -> None:
                  f"({c.names_list([c.nm(k) for k in d['confidential']])} in {der_last}). Both views record the immediate investor, "
                  f"the company that holds the shares, not the ultimate owner. UNCTAD names the Netherlands and Mauritius as "
                  f"regional investment hubs ({c.cite('wir2019_hubs')}-{c.cpage('wir2019_mauritius_hub')}), so money recorded "
-                 f"under them may come from firms based elsewhere. The chart shows the top {TOP} economies of each view. A "
-                 f"missing bar means that view has no figure for the economy (not listed, or confidential)."),
+                 f"under them may come from firms based elsewhere. The chart shows the top {TOP} economies of each view. "
+                 + ("A missing bar means that view has no figure for the economy (not listed, or confidential), and a "
+                    "zero is a reported zero." if zeros_kept else
+                    "A missing bar means that view has no separate figure for the economy: not listed, reported as zero, "
+                    "or confidential.")),
         "takeaway": (f"In Senegal's own report for {off_last}, {c.names_list([c.nm(t['iso3']) + ' (' + f(t['share']) + '%)' for t in top_o[:4]])} "
                      f"held the most FDI, and {f(facts['official_not_specified_share'])}% was not attributed to any economy. "
                      f"Partners' reports for {der_last} put "
@@ -287,8 +289,12 @@ def main() -> None:
         "data": {"series": t_series},
         "sources": [c.src_dip()],
         "note": (f"IMF DIP, official data reported by Senegal, by immediate investor. Senegal did not report for "
-                 f"{c.years_text([y for y in years_o if y not in off_years])}, so the lines break there. An economy with no "
-                 f"point in a year was not listed separately that year. Shares are of the total for all economies "
+                 f"{c.years_text([y for y in years_o if y not in off_years])}, so the lines break there. "
+                 + ("An economy with no point in a year was not listed separately that year, and a point at zero is a "
+                    "reported zero. " if zeros_kept else
+                    "An economy with no point in a year has no separate figure that year: it was not listed, or reported "
+                    "as zero. ")
+                 + f"Shares are of the total for all economies "
                  f"({f(o_first['total'])} million US dollars in {off_years[0]}, {f(o['total'])} million in {off_last})."),
         "takeaway": (f"France's holdings grew from {f(fra0, 0)} million US dollars in {off_years[0]} to {f(fra1, 0)} million in "
                      f"{off_last}, but its share fell from {f(facts['france']['first_share'])}% to {f(facts['france']['last_share'])}%. "

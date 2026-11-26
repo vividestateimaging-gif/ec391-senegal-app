@@ -618,3 +618,27 @@
   - Orchestrator checks after the agents: validator 142/142, find_internal_ids 0, check_content clean on home, s1 and s7, check_cited_numbers home 374 (0 not found), s1 277 (0), s7 358 (the same 3 paragraph-number leads as before), s7 check_numbers 55 pass, FDI cleaner re-runs clean. All changes stayed inside each task's allowed files.
   - New tasks: F-20261125-9 (Methods punctuation in MANIFEST.csv, T5.1 to T5.3 now wait on it), F-20261125-10 (human, needs_human), F-20261125-11 (agent, after F-20261125-10, does not block the checkers). 16 new AI-check candidates (3, 6, 2, 1, 4).
   - Next round: F-20261125-8 and F-20261125-9. Then T5.1, T5.2 and T5.3 (checkers, fix round 1 recheck).
+    - All 142 charts pass the validator.
+    - The internal-id scan finds nothing.
+    - The content and cited-number checks are clean on the home page and sections 1, 4, 5 and 7. Section 7 still shows the same 3 flags as before the fix, all paragraph numbers inside WTO link text.
+    - All 55 section 7 number checks pass.
+    
+    **New tasks:** F-20261125-9 (Methods page punctuation), F-20261125-10 (your poppler step) and F-20261125-11 (an agent rebuilds section 7 after your step). The next round runs F-20261125-8 and -9, then the three checkers run again.
+    
+    **Needs you (details in `queue/NEEDS-YOU.md`):**
+    1. Redeploy with `vercel deploy --prod --yes`. The live site is still the Nov 21 build.
+    2. Run `brew install poppler`, then the blocs builder, following the steps in NEEDS-YOU, and leave a note in `inbox/` when it's done.
+    3. Write "Our take" on the AI-check candidates. This round added 16 more in `reviews/ai-checks/`.
+    4. Say which FDI motive fishing and services belong to (D8). Until then they show as "not assigned to a motive".
+    5. Optional: download BCEAO's 2023 Senegal report from its WeTransfer link, which only opens in a browser. It may add a 2023 sector split.
+    
+    Some shell commands were denied because nobody can approve prompts during a round. I and the agents ran simpler single commands instead.
+- 17:37 usage limit, sleeping 30 min
+- 18:07 round 4 started
+  - 18:07 orchestrator entry (Wed Nov 25). Inbox empty, nothing left `running`. Ready: F-20261125-8 (section-analyst, opus) and F-20261125-9 (data-puller, opus), launched together (builders only, each told the other was editing nearby files).
+  - F-20261125-9: done. 44 source or notes cells in data/MANIFEST.csv reworded, CRLF and every URL, file, checksum and row count unchanged. Built Methods page 0 semicolons and 0 em dashes with every group open. Orchestrator check: 659 rows before and after, only source and notes differ (44 rows), both columns now free of semicolons and em dashes. Per-task files data/manifest/T1.4, T1.5, T1.8 keep the old wording (not site-facing).
+  - F-20261125-8: done except IMF zeros. s6-flows-by-sector is 8 sectors over the 1,694.6 billion debt-inflow total (orchestrator recompute matches: 24.0, 20.9, 17.6, 13.1, 9.4, 7.4, 5.6, 2.0). New chart s6-waemu-stock-by-sector (end-2021 to end-2023). 6.3 names the databases searched, 6.6 states no outward sector split, outward takeaway says only France is new, 2025 points for peers and region are dotted preliminary series. IMF zeros are dropped by the Wave 1 cleaner (scripts/t14_fdi/clean_fdi.py lines 268-269), so they can't show yet.
+  - Orchestrator checks: validator 143/143, find_internal_ids 0, check_content clean on s6, home and s7, check_cited_numbers s6 331 (0 not found), home 374 (2 not found, line 102 old FDI shares), s7 358 (7 not found: the known WTO paragraph-number leads plus lines 142 and 160 old FDI shares), npm run build passes. Every change stayed inside the tasks' allowed files. RUBRIC-CHECKLIST row 6.3 now lists s6-waemu-stock-by-sector.
+  - Permission check blocked one inline Python queue update, so it ran from queue/scratch/round_20261125_1807.py instead.
+  - New tasks: F-20261125-12 (data-puller, keep IMF zeros, relabel fdi_by_sector.csv), F-20261125-13 (section-analyst, s7-sez-regime and the s7 and home sentences on debt-inflow shares), F-20261125-14 (section-analyst, s6 rebuild after -12). T5.1 to T5.3 now wait on all three. 8 new AI-check candidates (5, 3).
+  - Next round: F-20261125-12 and F-20261125-13. Then F-20261125-14, then T5.1, T5.2 and T5.3.

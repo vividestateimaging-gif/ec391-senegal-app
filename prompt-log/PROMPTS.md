@@ -5146,3 +5146,96 @@ New folders under data/raw/, data/clean/fdi_sector_stock.csv (or fdi_sector_flow
 ## Final report
 End with: what was found (by source, years, inward or outward, stock or flow), files saved (path, sha256, manifest row), the clean file's shape and a few sample rows, the exact list of reports and databases checked (with URLs) for anything not found, an "Only Cayden can do" list, and AI-CHECK candidates. Set Status: done in the progress file when either the data is saved and cleaned or the "none publish it" note is complete.
 ```
+
+### 2026-11-25 18:07 | Cayden Khullar | human prompt | session 2ccc1453-c136-4e14-9d96-e0a166743700
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-25 18:08 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261125-8 section 6 FDI sector fix | session 2ccc1453-c136-4e14-9d96-e0a166743700
+
+```text
+You are running queue task **F-20261125-8: Section 6 FDI by sector chart and fixes (rubric 6.3, 6.6)** for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. This is fix round 1 of the T5.4 fix loop. Today is Wed Nov 25 2026. Attempt 1.
+
+Keep a progress file at `reviews/fix/F-20261125-8.md`. If it already exists, resume from it. Log candidate AI-CHECKS in `reviews/ai-checks/F-20261125-8.md`.
+
+## Read first
+`CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, `reviews/wave1/T1.4.md` (the Wave 1 FDI data report), `reviews/fix/F-20261125-7.md` (the sector data search this task builds on), `reviews/grade-report.md` fix 1, and `reviews/verify-report.md` section 3 items 5, 9 and 10. Also `analysis/s6/` and `content/s6.md` as they stand.
+
+## Original task text (WORKFLOW.md T2.7 FDI, for context)
+- Inflows % of WDI GDP, 2003-2025, with 2025 shown preliminary (G1.3, G1.4).
+- Debt vs equity split (the oil-and-gas loans story).
+- Stock by source: official 2022 and derived 2024, with the immediate vs ultimate investor caveat.
+- 2024 flows by sector (BCEAO, the only sector data).
+- Greenfield vs M&A vs peers.
+- Outward FDI by destination and % of GDP.
+- Ranks exclude economies under 1 million people and known financial centers (state the rule).
+- "What foreign firms are looking for": resource-seeking plus market-seeking, argued from the data.
+
+Rules for every analyst:
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rubric rows (RUBRIC-CHECKLIST.md)
+- 6.3 FDI stock by sector. Currently: partly answered, s6-flows-by-sector, s6-fdi-motives. No approved source gives the stock by sector, so BCEAO's 2024 flows by sector stand in, with the limit stated.
+- 6.5 What does the sector pattern say foreign firms are looking for? Charts s6-fdi-motives, s6-flows-by-sector, s6-inflows-by-instrument, s6-debt-share-stock, s6-stock-source-trend. Gate 2: the motive grouping.
+- 6.6 Does Senegal invest abroad? Where, which sectors? Partly answered: s6-outward-destinations, s6-outward-stock-gdp. Where yes. Which sectors: no approved source splits outward FDI by sector, stated.
+
+## DECISIONS.md items that apply
+- G1.3: World Bank WDI GDP for every "% of GDP", including FDI. Footnote where UNCTAD's published % differs.
+- G1.4: 2025 FDI shown, labeled preliminary. Chart the 2025 point in a lighter style, with a note.
+- D7: FDI rank rule approved (leave out economies under 1 million people and UNCTAD's 24 financial centres, UK kept, with all-economy ranks alongside). The s6 page states the rule.
+- D8: FDI motive grouping approved (our grouping of BCEAO's sector names). The s6 page states the grouping.
+- D11: no internal ids (G1.x, T1.x, task ids) in chart text or page text. Plain words.
+
+## done_when
+s6-flows-by-sector rebuilt from data/clean/fdi_sector_flows.csv (8 sectors over the 1,694.6 billion debt-inflow total, labeled as debt inflows), a new WAEMU-wide stock-by-sector chart from data/clean/fdi_sector_stock.csv labeled as WAEMU, rows 6.3, 6.5 and 6.6 in analysis/s6/takeaways.md and content/s6.md updated with the databases searched named in the first line of 6.3, the s6-outward-destinations takeaway says only France is new, peers' and the regional 2025 FDI points are styled preliminary like Senegal's (G1.4), IMF zeros show as zeros in s6-stock-source-trend and s6-stock-by-source, every changed section gives byte-identical output twice, check_content.py and check_cited_numbers.py pass on every changed section, scripts/find_internal_ids.py still clean, validator passes.
+
+## Task notes
+Added Nov 25 by the orchestrator from T5.1 and T5.3 (fix round 1). Do not edit scripts/ or app/. Nov 25 17:35: F-20261125-7 found no Senegal stock by sector. Use data/clean/fdi_sector_flows.csv (8 sectors, 2024 FDI debt inflows, total 1,694.6 billion) and stop using data/clean/fdi_by_sector.csv, which mislabels six of those numbers as net FDI. Fix charts/s6-flows-by-sector: shares over the 1,694.6 debt total, all 8 sectors, title and note say debt inflows (intercompany loans), not net FDI. Add a WAEMU-wide stock-by-sector chart from data/clean/fdi_sector_stock.csv, clearly labeled WAEMU not Senegal, end-2021 to end-2023, and leave end-2024 out or mark it as a repeat of end-2023 (flag carry_over_suspected). D8 covers six BCEAO sector names only: show fishing and services as "not assigned to a motive" until Cayden decides. First line of 6.3 names the databases searched (BCEAO Senegal and regional reports, OECD FDI by industry, IMF DIP, UNCTADstat), and 6.6 says no source splits outward FDI by sector. List from reviews/fix/F-20261125-7.md.
+
+## Running alongside you this round
+F-20261125-9 (data-puller) is editing `data/MANIFEST.csv` at the same time, rewording semicolons and em dashes in source and notes text. Do not edit `data/MANIFEST.csv` yourself. If your s6 build reads source names from the manifest, re-run your determinism check at the end so it reflects the manifest as it is then, and note in your progress file any chart text that changed because of the manifest rewording rather than your fix. If you need a manifest change, write it in your progress file for the orchestrator.
+
+## How to work
+- Run Python with `.venv/bin/python`. Shell prompts cannot be approved during a queue round, so prefer simple single commands.
+- Checks to run at the end: `.venv/bin/python scripts/validate_charts.py`, `.venv/bin/python scripts/check_content.py s6`, `.venv/bin/python scripts/check_cited_numbers.py s6`, `.venv/bin/python scripts/find_internal_ids.py`, s6 check_numbers if present, and run the s6 build twice and confirm byte-identical output.
+- Plain-English site text: short sentences, no em dashes, no semicolons.
+- If the new WAEMU chart needs a new chart id, say it in the progress file, the app picks charts up from the content page's citations (check how content/s6.md places charts and place it once).
+- Finish with a short final report in the progress file: what changed (files), each done_when item with pass/fail, AI-check candidates, and anything left for the orchestrator or Cayden.
+```
+
+### 2026-11-25 18:08 | Claude (directed by Cayden Khullar) -> subagent `data-puller` (opus) | F-20261125-9 manifest punctuation fix | session 2ccc1453-c136-4e14-9d96-e0a166743700
+
+```text
+You are running queue task **F-20261125-9: Methods page semicolons and em dashes from MANIFEST.csv text** for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Fix round 1 of the T5.4 fix loop. Today is Wed Nov 25 2026. Attempt 1.
+
+Keep a progress file at `reviews/fix/F-20261125-9.md`. If it already exists, resume from it. Log candidate AI-CHECKS in `reviews/ai-checks/F-20261125-9.md`.
+
+## Read first
+`CLAUDE.md`, `DECISIONS.md`, `reviews/grade-report.md` section 4 (Methods punctuation), and `reviews/fix/F-20261125-5.md`, especially "Open issue 1" and the steps 1 to 3 findings, which list the lines and suggested wording (line numbers may have moved since F-20261125-4 and F-20261125-7 added rows).
+
+What F-20261125-5 found: the Methods page data dictionary (built from data/MANIFEST.csv at each app build) shows MANIFEST text verbatim. 3 semicolons are visible on load, and 45 semicolons plus 2 em dashes with every group open. Sources include source names in the Source column (around lines 372 to 380 and 398 to 403), notes like "All economies and aggregates; WDI last updated" (around lines 278 to 299), "Full RTA list export; sheets" (around line 307), the MIME type "csv;version=2.0.0" in notes (around lines 226 to 230), and an em dash inside a quoted IMF paper title in the source (around lines 543 and 544). A semicolon on around line 473, added by F-20261125-4, sits in the task id column, which the site does not show.
+
+## done_when
+No semicolon or em dash in the source or notes text of data/MANIFEST.csv rows that the Methods data dictionary shows (reworded in plain words, no meaning lost, URLs, file names, checksums and row counts untouched), every script that reads MANIFEST source names (validator, check scripts, analysis builds, app) still works and gives the same chart output, scripts/validate_charts.py passes, npm --prefix app run build passes, and a check of the built Methods page text (as in reviews/fix/scratch/table_overflow_cue.mjs) counts 0 semicolons and 0 em dashes with every group open.
+
+## Task notes
+Split from F-20261125-5 (T5.3 fix round 1). The MIME string csv;version=2.0.0 in notes can be described in words (for example SDMX-CSV 2.0) instead of quoted. Before rewording a source name, grep the repo for every place that matches it (analysis scripts, check scripts such as analysis/s7 checking a manifest row, app/src/pages/methods/manifest.ts, scripts/validate_charts.py, chart files). **Edit data/MANIFEST.csv only.** Keep its line endings exactly as they are (some per-task manifest files are CRLF, check MANIFEST.csv's own endings and keep them) and keep it valid CSV (quote fields that need it). If a rewording would force a change outside data/MANIFEST.csv, leave that cell as is and list it in the progress file for the orchestrator. The paper title with an em dash is a quotation: reword around it carefully (for example replace the dash with a colon or comma only if that keeps the title recognisable, and say so in the progress file).
+
+## Running alongside you this round
+F-20261125-8 (section-analyst) is rebuilding section 6 charts (analysis/s6/, charts/s6-*, content/s6.md) at the same time. It will not edit data/MANIFEST.csv. When you check "same chart output", compare charts outside s6 byte for byte before and after your edit (save hashes first), and for s6 only confirm that whatever the s6 build reads from the manifest still resolves. Do not run the s6 build yourself, and do not edit anything in analysis/, charts/, content/ or app/.
+
+## How to work
+- Run Python with `.venv/bin/python`. Shell prompts cannot be approved during a queue round, so prefer simple single commands.
+- Back up the MANIFEST first into reviews/fix/scratch/ (for your own diff), then edit.
+- Final checks: `.venv/bin/python scripts/validate_charts.py`, `npm --prefix app run build`, the built Methods page punctuation count with every group open (reuse or adapt reviews/fix/scratch/table_overflow_cue.mjs, write any new script under reviews/fix/scratch/), a semicolon and em dash count over the source and notes columns, and a row count and checksum-column comparison against the backup showing only source/notes text changed.
+- Finish with a short final report in the progress file: lines changed (old and new text), each done_when item with pass/fail, AI-check candidates, and anything left for the orchestrator or Cayden.
+```
