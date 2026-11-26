@@ -1,0 +1,98 @@
+{
+ "id": "s6-inflows-usd",
+ "title": "FDI inflows into Senegal, 2003-2025, million US dollars",
+ "subtitle": "2025 is preliminary and unexplained",
+ "type": "stacked_bar",
+ "x_label": "Year",
+ "y_label": "FDI inflows, million current US dollars",
+ "units": "million current US dollars",
+ "preliminary_x": [
+  2025
+ ],
+ "data": {
+  "series": [
+   {
+    "name": "Senegal, final data",
+    "iso3": "SEN",
+    "x": [
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "y": [
+     52.495,
+     77.028,
+     44.588,
+     220.32,
+     297.427,
+     397.633,
+     320.033,
+     266.108,
+     338.219,
+     276.175,
+     311.367,
+     403.098,
+     409.166,
+     472.41,
+     588.293,
+     847.842,
+     1065.463,
+     1845.664,
+     2588.125,
+     2928.676,
+     4789.997,
+     3318.671
+    ]
+   },
+   {
+    "name": "Senegal, 2025 preliminary",
+    "iso3": "SEN",
+    "x": [
+     2025
+    ],
+    "y": [
+     36.577
+    ],
+    "preliminary": true
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars",
+   "url": "https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), BFD_GDP net FDI, % of GDP",
+   "url": "https://www.imf.org/external/datamapper/api/v1/BFD_GDP/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "UNCTAD inward FDI flows, current US dollars. The two series never overlap, so the bars are not stacked on each other. Each year is one bar. 2025 is preliminary. UNCTAD and WDI both show 36.6 million US dollars for 2025, while the IMF's Regional Economic Outlook has net FDI of 3.3% of GDP. BCEAO's balance of payments report for 2025 was not on its site when we downloaded its 2024 report (2026-11-07). BCEAO says repayment of the debt that financed the Sangomar oil project began in 2024 (BCEAO 2024 report, PDF p.44). Repayments to parent companies count as negative FDI, which could explain a low 2025 figure, but no approved source says so yet.",
+ "takeaway": "Inflows grew from 52.5 million US dollars in 2003 to 4,790.0 million in 2023, then fell 31% to 3,318.7 million in 2024. The preliminary 2025 figure is only 36.6 million and should not be read as a trend until BCEAO confirms it.",
+ "rubric_rows": [
+  "6.1"
+ ],
+ "script": "analysis/s6/inflows.py",
+ "section": "6"
+}

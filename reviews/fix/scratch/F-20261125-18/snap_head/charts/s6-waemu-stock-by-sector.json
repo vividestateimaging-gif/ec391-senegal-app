@@ -1,0 +1,154 @@
+{
+ "id": "s6-waemu-stock-by-sector",
+ "title": "WAEMU's inward FDI stock by sector, end-2021 to end-2023: the bloc, not Senegal",
+ "subtitle": "Share of the inward FDI stock of the eight WAEMU members together. BCEAO does not split it by member, and no source gives Senegal's own stock by sector",
+ "type": "stacked_bar",
+ "x_label": "End of year",
+ "y_label": "Share of WAEMU's inward FDI stock, %",
+ "units": "percent of the WAEMU inward FDI stock",
+ "data": {
+  "series": [
+   {
+    "name": "Extractive industries",
+    "iso3": "WAEMU",
+    "x": [
+     2021,
+     2022,
+     2023
+    ],
+    "y": [
+     35.7,
+     36.8,
+     52.6
+    ]
+   },
+   {
+    "name": "Financial intermediation, insurance and pensions",
+    "iso3": "WAEMU",
+    "x": [
+     2021,
+     2022,
+     2023
+    ],
+    "y": [
+     22.0,
+     22.8,
+     16.9
+    ]
+   },
+   {
+    "name": "Manufacturing",
+    "iso3": "WAEMU",
+    "x": [
+     2021,
+     2022,
+     2023
+    ],
+    "y": [
+     11.9,
+     12.6,
+     8.6
+    ]
+   },
+   {
+    "name": "Trade (commerce)",
+    "iso3": "WAEMU",
+    "x": [
+     2021,
+     2022,
+     2023
+    ],
+    "y": [
+     7.7,
+     7.4,
+     5.4
+    ]
+   },
+   {
+    "name": "Transport",
+    "iso3": "WAEMU",
+    "x": [
+     2021,
+     2022,
+     2023
+    ],
+    "y": [
+     null,
+     null,
+     4.7
+    ]
+   },
+   {
+    "name": "Communication",
+    "iso3": "WAEMU",
+    "x": [
+     2021,
+     2022,
+     2023
+    ],
+    "y": [
+     5.9,
+     4.8,
+     3.6
+    ]
+   },
+   {
+    "name": "Construction",
+    "iso3": "WAEMU",
+    "x": [
+     2021,
+     2022,
+     2023
+    ],
+    "y": [
+     null,
+     null,
+     3.4
+    ]
+   },
+   {
+    "name": "Other sectors (not named by BCEAO)",
+    "x": [
+     2021,
+     2022,
+     2023
+    ],
+    "y": [
+     16.8,
+     15.6,
+     4.8
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2021: section 2.3.1, inward FDI stock by sector and by instrument, and Senegal's share of the bloc's gross FDI inflows (PDF p.28)",
+   "url": "https://www.bceao.int/sites/default/files/2023-09/Rapport%20annuel%20de%20la%20balance%20des%20paiements%20et%20de%20la%20position%20ext%C3%A9rieure%20globale%20r%C3%A9gionales%20-%202021.pdf",
+   "retrieved": "2026-11-25"
+  },
+  {
+   "name": "BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2022: section 2.3.1, inward FDI stock by sector and by instrument, and Senegal's share of the bloc's gross FDI inflows (PDF p.31)",
+   "url": "https://www.bceao.int/sites/default/files/2024-08/Rapport-sur-la-balance-des-paiements-regionale-2022.pdf",
+   "retrieved": "2026-11-25"
+  },
+  {
+   "name": "BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2023: section 2.3.1, inward FDI stock by sector and by instrument (PDF p.27)",
+   "url": "https://cofeb.bceao.int/sites/default/files/2025-10/Rapport_sur_la_Balance_des_Paiements_Regionale_au_titre_de_l-annee_2023.pdf",
+   "retrieved": "2026-11-25"
+  },
+  {
+   "name": "BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2024: section 2.3.1, the same paragraph, which repeats the end-2023 shares (PDF p.27)",
+   "url": "https://www.bceao.int/sites/default/files/inline-files/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%20R%C3%A9gionales%20-%202024_1.pdf",
+   "retrieved": "2026-11-25"
+  }
+ ],
+ "note": "BCEAO's regional balance of payments reports give the inward FDI stock of the eight WAEMU members together by sector, as shares at the end of each year. They do not split it by member, so this is the bloc, not Senegal. Senegal received 50.2% of the bloc's gross FDI inflows in 2021 and 48.1% in 2022, so the bloc's recent mix leans on Senegal's, but it is not the same. BCEAO names five sectors for end-2021 and seven for end-2023. Transport and construction are named only from end-2023, and before that they sit inside other sectors. Other sectors (not named by BCEAO) is 100 minus the named shares, so it is not the same group every year. BCEAO's 2024 edition repeats every end-2023 share, sectors and the equity and debt split alike, so end-2024 is left out as a likely copy, not new data. Intercompany debt rose from 38.1% of the bloc's stock at the end of 2021 to 49.9% at the end of 2023.",
+ "takeaway": "Across the WAEMU bloc, extractive industries rose from 35.7% of the inward FDI stock at the end of 2021 to 52.6% at the end of 2023, ahead of financial intermediation, insurance and pensions (16.9%) and manufacturing (8.6%). This is the bloc, not Senegal, which received 50.2% of the bloc's gross FDI inflows in 2021 and 48.1% in 2022.",
+ "rubric_rows": [
+  "6.3",
+  "6.5"
+ ],
+ "script": "analysis/s6/sectors.py",
+ "section": "6"
+}

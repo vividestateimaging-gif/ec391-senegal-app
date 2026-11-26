@@ -22,6 +22,10 @@
 // bars name their zeros in the key under the chart (zeroSentence). A line keeps
 // a 0 as a point at zero, and a value with a gap on each side gets a dot. A
 // null still draws nothing.
+//
+// Phones: long category names of horizontal bars wrap onto short lines, and a
+// long x-axis title breaks onto as many lines as it needs to fit beside the
+// tick labels (wrapPhoneCategories, fitPhoneXTitle). Wider screens draw as before.
 
 import {
   DIVERGING_SCALE,
@@ -96,6 +100,8 @@ export interface FigureModel {
 
 export interface FigureOptions {
   narrow: boolean
+  /** A phone under 360px wide (a 320px screen): long axis titles get that screen's room. */
+  small?: boolean
   /** For series and radar charts: the series to draw and their styles, same order. */
   series?: { index: number; style: SeriesStyle }[]
   /** For heatmaps with a year slider: the frame to show. */
@@ -331,6 +337,134 @@ function wrapAxisTitle(ax: PlotObj, max: number) {
 }
 
 const yTitleMax = (narrow: boolean) => (narrow ? 30 : 42)
+
+/* ---------- Phones: long axis titles and category names that fit ---------- */
+
+// On a phone the plot sits right of the y-axis tick labels, and Plotly centers
+// the x-axis title on the plot, not on the chart. So a title wider than the
+// room that leaves ran off the right edge ("Inward FDI position, million
+// current U"), and the long category names of horizontal bars ran off the left
+// edge (the "35%" tariff band read "5%"). On phones, and only there, those
+// names wrap onto short even lines, and the x-axis title breaks onto as many
+// even lines as it needs, always in the chart's own words. The room is worked
+// out for a 360px screen (320px on a narrower one) from the widest text
+// measured in the built site: 12px titles take at most 5.93px per character,
+// 11px tick labels at most 5.63px.
+
+/** Plot width on a 360px and on a 320px screen (the page and the chart card take 46px). */
+const PHONE_SVG_W = 314
+const SMALL_PHONE_SVG_W = 274
+/** Estimated width of one character: 12px titles, 11px tick labels, 11px numbers. */
+const TITLE_CHAR_PX = 6.1
+const TICK_CHAR_PX = 5.7
+const DIGIT_PX = 6.3
+/** Lines are 1.3 font sizes apart: 12px titles (rounded up), 11px tick labels. */
+const TITLE_LINE_PX = 16
+const TICK_LINE_PX = 14.3
+/** Phones: the category names of horizontal bars wrap at this many characters (fewer under 360px). */
+const PHONE_CAT_CHARS = 24
+const SMALL_PHONE_CAT_CHARS = 20
+/** Phones: tallest horizontal bar chart when its names take three lines or more. */
+const PHONE_MAX_HEIGHT = 1400
+/** The plot's right margin (baseLayout), and a little room to spare. */
+const MARGIN_R = 12
+const SPARE_PX = 6
+
+/** Characters as the reader sees them: an escaped "&amp;" is one. */
+const shownLength = (s: string) => s.replace(/&(?:amp|lt|gt);/g, '&').length
+
+/** Number of lines in a Plotly label ("a<br>b" is two), 0 for none. */
+const lineCount = (s: unknown) => (typeof s === 'string' && s !== '' ? s.split('<br>').length : 0)
+
+/** Words filled in order into lines of at most `width` characters. A longer word gets a line of its own. */
+function fillLines(words: string[], width: number): string[] {
+  const lines: string[] = []
+  let line = ''
+  for (const w of words) {
+    if (line && shownLength(line) + 1 + shownLength(w) > width) {
+      lines.push(line)
+      line = w
+    } else {
+      line = line ? `${line} ${w}` : w
+    }
+  }
+  if (line) lines.push(line)
+  return lines
+}
+
+/**
+ * The fewest lines of at most maxChars characters, as even as possible:
+ * "Inward FDI position, million current US dollars" at 27 becomes "Inward FDI
+ * position," and "million current US dollars". A text that fits is kept as is.
+ */
+function evenLines(text: string, maxChars: number): string[] {
+  const words = text.split(/\s+/).filter(Boolean)
+  const fewest = fillLines(words, maxChars).length
+  if (fewest <= 1) return [text]
+  const total = shownLength(words.join(' '))
+  // The shortest width that still needs no more lines gives the most even lines.
+  const start = Math.max(...words.map(shownLength), Math.ceil((total - (fewest - 1)) / fewest))
+  for (let w = start; w < maxChars; w++) {
+    const lines = fillLines(words, w)
+    if (lines.length <= fewest) return lines
+  }
+  return fillLines(words, maxChars)
+}
+
+/**
+ * Phones: long category names of horizontal bars wrap onto even lines of at
+ * most maxChars characters, so they no longer take most of the width.
+ * Returns the most lines a name takes and the longest line, in characters.
+ */
+function wrapPhoneCategories(ax: PlotObj, cats: (string | number)[], maxChars: number): { lines: number; chars: number } {
+  const wrapped = cats.map((c) => evenLines(escapePlotly(String(c)), maxChars))
+  const lines = Math.max(1, ...wrapped.map((w) => w.length))
+  const chars = Math.max(0, ...wrapped.flat().map(shownLength))
+  if (lines > 1) {
+    ax.tickmode = 'array'
+    ax.tickvals = cats
+    ax.ticktext = wrapped.map((w) => w.join('<br>'))
+  }
+  return { lines, chars }
+}
+
+/** About how many characters the longest number on a value axis takes ("3,000", "-0.5"). */
+function numberChars(values: number[]): number {
+  if (!values.length) return 4
+  const lo = Math.min(...values)
+  const hi = Math.max(...values)
+  const big = Math.max(Math.abs(lo), Math.abs(hi))
+  const digits = big >= 1 ? Math.floor(Math.log10(big)) + 1 : 1
+  return digits + Math.floor((digits - 1) / 3) + (lo < 0 ? 1 : 0) + (hi - lo < 10 ? 2 : 0)
+}
+
+/** Width of a numeric y axis's tick labels: its own tick texts (log axes) or its numbers. */
+function numberTickPx(ax: PlotObj, values: number[]): number {
+  const texts = Array.isArray(ax.ticktext) ? ax.ticktext.map((t) => shownLength(String(t))) : []
+  return DIGIT_PX * (texts.length ? Math.max(...texts) : numberChars(values))
+}
+
+/**
+ * Phones: break the x-axis title onto as many even lines as it needs to fit
+ * the room the plot leaves it. tickPx is the width of the y-axis tick labels,
+ * which push the plot, and so the title's center, to the right. Returns the
+ * number of lines added (0 when the title fits on one line as it is).
+ */
+function fitPhoneXTitle(layout: PlotObj, tickPx: number, small: boolean): number {
+  const title = (layout.xaxis as PlotObj | undefined)?.title as PlotObj | undefined
+  const text = typeof title?.text === 'string' ? title.text : ''
+  if (!title || !text || text.includes('<br>')) return 0
+  const yTitle = ((layout.yaxis as PlotObj | undefined)?.title as PlotObj | undefined)?.text
+  // Left margin: tick labels, 4px ticks, then the y-axis title with Plotly's
+  // gaps around it (measured: 31px for a one-line y title, 47px for two lines).
+  const left = tickPx + 16 + TITLE_LINE_PX * Math.max(1, lineCount(yTitle))
+  // A title centered on the plot fits when it is no wider than the svg less the left margin plus the right one.
+  const room = (small ? SMALL_PHONE_SVG_W : PHONE_SVG_W) - left + MARGIN_R - SPARE_PX
+  const lines = evenLines(text, Math.max(12, Math.floor(room / TITLE_CHAR_PX)))
+  if (lines.length < 2) return 0
+  title.text = lines.join('<br>')
+  return lines.length - 1
+}
 
 function yearStep([min, max]: [number, number], narrow: boolean): number {
   const span = Math.max(1, max - min)
@@ -987,6 +1121,8 @@ function buildSeries(chart: SeriesChart, opts: FigureOptions): Part {
     wrapAxisTitle(layout.yaxis as PlotObj, yTitleMax(narrow))
     if (isLog) Object.assign(layout.yaxis as PlotObj, logTicks(allY))
     if (endLabels) layout.margin = { l: 8, r: Math.min(210, 18 + longestName * 7), t: 8, b: 8, pad: 0 }
+    // Phones: a long x-axis title takes more lines, and the chart grows by their height.
+    const titleLines = narrow ? fitPhoneXTitle(layout, numberTickPx(layout.yaxis as PlotObj, allY), opts.small === true) : 0
 
     const data = picked.flatMap(({ s, style }, k) =>
       lineTraces(s, style, { prelim, endLabels, everyPoint: false, group: `series-${k}` }),
@@ -997,7 +1133,7 @@ function buildSeries(chart: SeriesChart, opts: FigureOptions): Part {
     return {
       data,
       layout,
-      height,
+      height: height + titleLines * TITLE_LINE_PX,
       table: seriesTable(chart, shown, prelimCaption(prelim, marked)),
       eventKey: ov.eventKey,
       eventsTable: ov.eventsTable,
@@ -1020,6 +1156,15 @@ function buildSeries(chart: SeriesChart, opts: FigureOptions): Part {
   layout.xaxis = horizontal ? valueAxis : categoryAxis
   layout.yaxis = horizontal ? categoryAxis : valueAxis
   wrapAxisTitle(layout.yaxis as PlotObj, yTitleMax(narrow))
+  // Phones: long category names of horizontal bars wrap, and a long x-axis
+  // title (the value axis of horizontal bars) takes more lines beside them.
+  const names =
+    narrow && horizontal
+      ? wrapPhoneCategories(categoryAxis, unionX(shown), opts.small === true ? SMALL_PHONE_CAT_CHARS : PHONE_CAT_CHARS)
+      : { lines: 1, chars: 0 }
+  const titleLines = narrow
+    ? fitPhoneXTitle(layout, horizontal ? TICK_CHAR_PX * names.chars : numberTickPx(valueAxis, allY), opts.small === true)
+    : 0
 
   const word = prelim ? (prelim.forecastOnly ? 'estimate or forecast' : 'preliminary') : ''
   // A series with its own dash is a line drawn over the bars (vertical bars only).
@@ -1053,8 +1198,13 @@ function buildSeries(chart: SeriesChart, opts: FigureOptions): Part {
   })
   const nCats = unionX(shown).length
   const nBars = picked.filter(({ s }) => !asLine(s)).length
+  // Phones: a name on three lines or more needs a taller row (its lines plus a gap).
+  const nameRow = names.lines > 2 ? Math.ceil(TICK_LINE_PX * (names.lines - 1) + 19) : 0
   const height = horizontal
-    ? Math.min(900, Math.max(narrow ? 300 : 320, nCats * (stacked ? 30 : 22 + 12 * nBars) + 120))
+    ? Math.min(
+        nameRow ? PHONE_MAX_HEIGHT : 900,
+        Math.max(narrow ? 300 : 320, nCats * Math.max(stacked ? 30 : 22 + 12 * nBars, nameRow) + 120),
+      )
     : narrow
       ? 330
       : 400
@@ -1070,7 +1220,7 @@ function buildSeries(chart: SeriesChart, opts: FigureOptions): Part {
   return {
     data,
     layout,
-    height,
+    height: height + titleLines * TITLE_LINE_PX,
     table: seriesTable(chart, shown, prelimCaption(prelim, marked)),
     eventKey: ov?.eventKey ?? [],
     eventsTable: ov?.eventsTable ?? null,
@@ -1104,6 +1254,10 @@ function buildScatter(chart: SeriesChart, opts: FigureOptions): Part {
   wrapAxisTitle(layout.yaxis as PlotObj, yTitleMax(narrow))
   if (xLog) Object.assign(layout.xaxis as PlotObj, logTicks(allX))
   if (yLog) Object.assign(layout.yaxis as PlotObj, logTicks(shown.flatMap((s) => s.y)))
+  // Phones: a long x-axis title takes more lines, and the chart grows by their height.
+  const titleLines = narrow
+    ? fitPhoneXTitle(layout, numberTickPx(layout.yaxis as PlotObj, finite(shown.flatMap((s) => s.y))), opts.small === true)
+    : 0
 
   const allSizes = finite(shown.flatMap((s) => s.size ?? []))
   const maxSize = allSizes.length ? Math.max(...allSizes) : 0
@@ -1172,7 +1326,7 @@ function buildScatter(chart: SeriesChart, opts: FigureOptions): Part {
   return {
     data,
     layout,
-    height,
+    height: height + titleLines * TITLE_LINE_PX,
     table: { columns, rows, caption: `Data behind the chart. Values in ${chart.units}.` },
     eventKey: ov.eventKey,
     eventsTable: ov.eventsTable,
@@ -1327,7 +1481,10 @@ function buildHeatmap(chart: HeatmapChart, opts: FigureOptions): Part {
         `<br><b>%{text}</b> ${escapePlotly(chart.units)}${shownYear ? ` in ${escapePlotly(shownYear)}` : ''}<extra></extra>`,
     },
   ]
-  const height = Math.min(narrow ? 1100 : 760, Math.max(narrow ? 300 : 320, d.y.length * rowHeight + 150))
+  // Phones: a long x-axis title takes more lines, and the chart grows by their height.
+  const titleLines = narrow ? fitPhoneXTitle(layout, labelChars * charWidth, opts.small === true) : 0
+  const height =
+    Math.min(narrow ? 1100 : 760, Math.max(narrow ? 300 : 320, d.y.length * rowHeight + 150)) + titleLines * TITLE_LINE_PX
   const columns = [chart.y_label ?? '', ...d.x.map(String)]
   const rows: Cell[][] = d.y.map((y, i) => [String(y), ...(z[i] ?? [])])
   const when = opts.frameKey ? ` Showing ${opts.frameKey}.` : ''

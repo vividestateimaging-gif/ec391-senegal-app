@@ -75,6 +75,8 @@ function seriesOf(chart: ChartSpec): StyleInput[] | null {
 function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: string[]; entry?: ChartIndexEntry }) {
   const { peers } = useSiteData()
   const narrow = useMediaQuery('(max-width: 640px)')
+  // Phones under 360px wide (320px screens) give long axis titles less room.
+  const small = useMediaQuery('(max-width: 359px)')
   const titleId = useId()
   const figRef = useRef<HTMLElement>(null)
   const location = useLocation()
@@ -110,8 +112,8 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
   }, [seriesList, isVisible, dynamic, peers, chart.type])
 
   const figure = useMemo(
-    () => (chart.type === 'table' ? null : buildFigure(chart, { narrow, series: styled, frameKey })),
-    [chart, narrow, styled, frameKey],
+    () => (chart.type === 'table' ? null : buildFigure(chart, { narrow, small: narrow && small, series: styled, frameKey })),
+    [chart, narrow, small, styled, frameKey],
   )
 
   const [plotState, setPlotState] = useState<PlotState>('loading')

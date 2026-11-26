@@ -5717,3 +5717,113 @@ F-20261125-16 (app-builder) is resuming in app/, so a zero shows on screen diffe
 - Plain-English site text: short sentences, no em dashes, no semicolons.
 - Finish with a short final report in the progress file: files changed, why the zeros were gaps, each done_when item with pass/fail, AI-check candidates, and anything left for the orchestrator or Cayden. Set its Status line to done.
 ```
+
+### 2026-11-25 23:03 | Cayden Khullar | human prompt | session 0a4504a7-fa9b-49d1-b5cc-f28cad5e242e
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-25 23:03 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261125-18 s6 zero note wording | session 0a4504a7-fa9b-49d1-b5cc-f28cad5e242e
+
+```text
+You are running queue task **F-20261125-18: Section 6: s6-stock-by-source note says a zero shows no bar (the site now shows '0')** for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Fix round 1 of the T5.4 fix loop. Today is Wed Nov 25 2026. Attempt 1.
+
+Keep a progress file at `reviews/fix/F-20261125-18.md`. If it already exists, resume from it. Log candidate AI-CHECKS in `reviews/ai-checks/F-20261125-18.md`.
+
+## Read first
+`CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, `reviews/wave1/T1.4.md` (the Wave 1 FDI data report), and `reviews/fix/F-20261125-16.md` (the app fix that caused this task: see "How a 0 looks now, and a null" and "For the orchestrator or Cayden" item 2 in its final report). Then `analysis/s6/` (sources.py, check_numbers.py, run_all.py and whatever writes the takeaways), `content/s6.md`, `analysis/s6/takeaways.md`, and `charts/s6-stock-by-source.json`, `charts/s6-stock-source-trend.json` as they stand.
+
+## The problem
+The app (F-20261125-16, done this evening) now draws a small "0" at the axis for a grouped bar of exactly 0. Stacked bars name their zeros in the chart key instead ("X is 0, not missing, in ..."). Line zeros stay points at zero, and a lone value between two gaps now gets a dot. Nulls still draw nothing. So the s6-stock-by-source note text "A figure of zero shows no bar either: Indonesia reports zero for the end of 2024." (built in `analysis/s6/sources.py` around line 299, and checked in `analysis/s6/check_numbers.py` around line 243 via `after(bs["note"], "A figure of zero shows no bar either:")`) is now wrong on screen.
+
+## What to do
+1. Reword that note so it says in plain words that a reported zero shows as "0" at the axis (and names who reports zero, as now), and that a missing bar means the view has no figure for the economy (not listed, or confidential). Wording only. No number, ranking, top-N or series changes.
+2. Update `analysis/s6/check_numbers.py` so its check matches the new wording and still verifies every zero bar is named and none is named when there are no zero bars.
+3. Search every s6 chart note, takeaway (`analysis/s6/takeaways.md` and however it is generated), `content/s6.md`, and the s6 scripts that write text for any other line that says or implies a zero is invisible, draws nothing, or looks like a gap (for example in s6-stock-source-trend or s6-greenfield-ma, which now shows 16 "0" labels). Fix each so it matches what the site now shows. The s6-stock-source-trend note "an economy with no point was not listed separately" is now true on screen for 2014, so it can stay unless you find it wrong.
+4. Regenerate via `analysis/s6/run_all.py`. Run it twice and confirm byte-identical output (sha256 over every s6 output, including charts/s6-*.json). Confirm only note text changed in the chart files (diff the JSON: no data, axis, source or takeaway field change unless a takeaway carried the wrong zero wording).
+
+## Original task text (WORKFLOW.md T2.7 Foreign direct investment, for context)
+section-analyst. Writes charts/s6-*, analysis/s6/. FDI inflows % GDP (15-20 year series), FDI stock by source country, by sector where available, greenfield vs M&A, motives, outward FDI and outward FDI % GDP, with global and Sub-Saharan Africa ranks.
+
+Rules for every analyst:
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rubric rows (RUBRIC-CHECKLIST.md)
+- 6.2 FDI stock by source country. Status draft. Where: s6-stock-by-source, s6-stock-source-mirror, s6-stock-source-trend, s6-inward-stock-gdp, s6-rank-table.
+- 6.4 Greenfield vs M&A if available. Status draft. Where: s6-greenfield-ma, s6-greenfield-ma-peers, s6-rank-table (only if its notes mention how zeros look).
+No rubric row text should need changing.
+
+## DECISIONS.md items that apply
+- G1.4: 2025 FDI shown, labeled preliminary (do not disturb).
+- D7 and D8: the FDI rank rule and motive grouping stay as stated on the page (do not disturb).
+- D11: no internal ids (G1.x, T1.x, task ids) in chart text or page text. Plain words.
+
+## done_when
+The s6-stock-by-source note no longer says a zero shows no bar and says in plain words that a reported zero shows as '0' and a gap means not listed, analysis/s6/sources.py and check_numbers.py agree with it, no other s6 note, takeaway or content/s6.md line says a zero is invisible, analysis/s6/run_all.py byte-identical twice, s6 check_numbers 0 failed, check_content.py s6 and check_cited_numbers.py s6 pass, find_internal_ids.py clean, validator passes.
+
+## Task notes
+Added Nov 25 22:30 by the orchestrator from F-20261125-16. Change the wording only, no number changes. **Do not edit app/, scripts/, data/ or other sections.**
+
+## Running alongside you this round
+F-20261125-19 (app-builder) is working in app/ only, on phone-width axis titles of horizontal bar charts. Do not touch app/. Its `npm run build` copies chart files into the app, which does not affect you.
+
+## How to work
+- Run Python with `.venv/bin/python` (relative path, from the repo root, never the absolute path). Shell prompts cannot be approved during a queue round, so prefer simple single commands with no shell variables, loops or `cd x && y` chains. If you need a multi-step script, save it under reviews/fix/scratch/F-20261125-18/ and run it.
+- Checks to run at the end: `.venv/bin/python scripts/validate_charts.py`, `.venv/bin/python scripts/check_content.py s6`, `.venv/bin/python scripts/check_cited_numbers.py s6`, `.venv/bin/python scripts/find_internal_ids.py`, the s6 number check (`analysis/s6/check_numbers.py`, 0 failed), and run_all twice byte-identical.
+- Plain-English site text: short sentences, no em dashes, no semicolons.
+- Finish with a short final report in the progress file: files changed, old and new wording for each changed line, each done_when item with pass/fail, AI-check candidates, and anything left for the orchestrator or Cayden. Set its Status line to done.
+```
+
+### 2026-11-25 23:04 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | F-20261125-19 phone axis titles | session 0a4504a7-fa9b-49d1-b5cc-f28cad5e242e
+
+```text
+You are running queue task **F-20261125-19: App: value-axis title of horizontal bar charts cut off on phones** for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Fix round 1 of the T5.4 fix loop. Today is Wed Nov 25 2026. Attempt 1.
+
+Keep a progress file at `reviews/fix/F-20261125-19.md`. If it already exists, resume from it. Log candidate AI-CHECKS in `reviews/ai-checks/F-20261125-19.md`.
+
+## Read first
+`CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, `reviews/wave1/T1.10.md` (the app scaffold report), and `reviews/fix/F-20261125-16.md` (the last app fix, done this evening: its progress log line "Found, not from this change, not fixed" and its final report). Its scratch folder `reviews/fix/scratch/F-20261125-16/` has screenshot scripts you can reuse (shoot_zero_charts.mjs, zoom_phone_bars.mjs, compare_figures.py) and the before shot `shots/after-phone-s6-stock-by-source.png`. Then `app/src/lib/figure.ts` (layout, margins, axis titles, the `narrow` phone path), `app/src/components/Chart.tsx`, `app/scripts/test-render.mjs`, and `app/README.md`.
+
+## The problem
+On a phone, the value-axis title of a horizontal bar chart with long category names runs off the right edge. s6-stock-by-source shows "Inward FDI position, million current U" (the chart's axis text ends "...million current US dollars"). It was like that before F-20261125-16. The Units line under the chart still gives the unit, but an axis title must be fully readable (rubric: every chart shows axis labels and units).
+
+## What to do
+1. Find every horizontal bar chart (and any other chart type) whose value-axis title is clipped at phone width. Measure it in the real built app, for example by comparing the title's bounding box with the plot/svg width at phone size. List them in the progress file.
+2. Fix it in app/ only, for every chart, not just s6. Options: wrap the title onto two lines at phone width (Plotly accepts `<br>`), shrink the left margin for long category labels, or a smaller title font on phones. The text must come from the chart's own axis text in its JSON, never typed. Do not drop the unit.
+3. Desktop figures must be unchanged. Reuse the figure dump and compare approach of F-20261125-16 (compare_figures.py) to show desktop views are identical and only phone views of the affected charts changed.
+4. Add a render-test assertion in `app/scripts/test-render.mjs` (the existing test, no new framework) that at phone width every axis title fits inside the chart's svg. Save phone screenshots before and after of the worst cases (for example s6-stock-by-source) under `reviews/fix/scratch/F-20261125-19/`.
+5. Note in app/README.md if behavior changes in a way it documents.
+
+## Original task text (WORKFLOW.md T4.1, for context)
+T4.1: Wire real charts, text and "From class" boxes into every page. Owner app-builder (Opus). Writes `app/`. T4.2 added the peer switcher and year slider, T4.3 the Methods and Prompt Log pages.
+
+## Your rubric rows (RUBRIC-CHECKLIST.md)
+No single row. This is a display fix that affects every horizontal bar chart (for example 6.2, s6-stock-by-source). Every chart must still show axis labels, units, source and takeaway as now.
+
+## DECISIONS.md items that apply
+- D11: no internal ids (G1.x, T1.x, task ids) in anything shown on the site.
+- Site text: plain English, short sentences, no em dashes, no semicolons.
+
+## done_when
+At phone width the value-axis title of every horizontal bar chart is fully visible (wrapped or shortened from the chart's own axis text, never typed), checked by screenshots at phone size on the worst cases (for example s6-stock-by-source), desktop figures unchanged, npm run build and npm run test:render pass, validator passes, no chart JSON, analysis, content or data file changed.
+
+## Task notes
+Added Nov 25 22:30 by the orchestrator from F-20261125-16. Fix in app/ only (likely app/src/lib/figure.ts margins or title wrapping). **Do not edit analysis/, charts/, content/, data/ or scripts/** (the repo's top-level scripts/ folder; app/scripts/ is yours). Do not deploy (no `vercel` commands). Cayden redeploys himself.
+
+## Running alongside you this round
+F-20261125-18 (section-analyst) is changing the wording of s6 chart notes (analysis/s6/, charts/s6-*.json, possibly content/s6.md and analysis/s6/takeaways.md). Do not touch those. `npm run build` runs `npm run data` (prepare-data.mjs), which copies chart files into the app. If s6 chart notes change between your builds or figure dumps, that is the other agent, not you. Any generated data files under app/ that change only because of s6 chart changes are fine. Say in the progress file which differences came from that (notes are under the chart, not in the Plotly figure, so figure dumps should not move).
+
+## How to work
+- Run commands from the repo root where you can. Shell prompts cannot be approved during a queue round, so prefer simple single commands with no shell variables, loops or `cd x && y` chains. For npm, use `npm --prefix app run build` (and `npm --prefix app run test:render` etc.). Run Python with `.venv/bin/python` (relative path, never the absolute path). If you need a multi-step script, save it under reviews/fix/scratch/F-20261125-19/ and run it.
+- Never sign in anywhere.
+- Checks to run at the end: `npm --prefix app run build`, `npm --prefix app run lint` if it exists, `npm --prefix app run test:render`, `.venv/bin/python scripts/validate_charts.py`, `.venv/bin/python scripts/find_internal_ids.py`, and `git status --porcelain` to confirm you changed nothing under analysis/, charts/, content/, data/ or scripts/.
+- Finish with a short final report in the progress file: files changed, which charts were clipped and how they look now (with evidence paths), each done_when item with pass/fail, AI-check candidates, and anything left for the orchestrator or Cayden (for example that the live site needs a redeploy). Set its Status line to done.
+```

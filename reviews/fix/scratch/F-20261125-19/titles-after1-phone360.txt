@@ -1,0 +1,8 @@
+phone360: 102 plotted chart views, 202 axis titles, 0 run past an edge of the svg
+COLLISION /macro s2-wgi-radar {"yTicks":0,"xTicks":7,"yTitleOnTicks":0,"xTitleOnTicks":0}
+ROTATED X TICKS /macro s2-wgi-radar (8 labels turned sideways)
+COLLISION /comparative-advantage s4-rca-heatmap {"yTicks":0,"xTicks":2,"yTitleOnTicks":0,"xTitleOnTicks":0}
+ROTATED X TICKS /comparative-advantage s4-rca-heatmap (4 labels turned sideways)
+COLLISION /trade-policy s7-ntm-chapters {"yTicks":0,"xTicks":2,"yTitleOnTicks":0,"xTitleOnTicks":0}
+ROTATED X TICKS /trade-policy s7-ntm-chapters (5 labels turned sideways)
+COLLISION /case-study s9-export-mix {"yTicks":0,"xTicks":1,"yTitleOnTicks":0,"xTitleOnTicks":0}

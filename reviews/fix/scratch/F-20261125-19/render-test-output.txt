@@ -1,0 +1,34 @@
+npm --prefix app run test:render, final code of F-20261125-19 (Wed Nov 25 2026, about 23:40).
+Excerpt: the phone checks this task added (lines 453 to 496 of the run), and the run summary.
+Earlier run on the first version (390px check only): 474/474 passed.
+
+PASS  phone /profile: every axis title (14) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone /macro: every axis title (26) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone /trade: every axis title (58) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone /comparative-advantage: every axis title (22) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone /value-chains: every axis title (20) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone /fdi: every axis title (52) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone /trade-policy: every axis title (12) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone /case-study: every axis title (36) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone /: every axis title (10) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /profile: every axis title (14) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /profile: no console errors
+PASS  phone 320px /macro: every axis title (26) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /macro: no console errors
+PASS  phone 320px /trade: every axis title (58) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /trade: no console errors
+PASS  phone 320px /comparative-advantage: every axis title (22) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /comparative-advantage: no console errors
+PASS  phone 320px /value-chains: every axis title (20) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /value-chains: no console errors
+PASS  phone 320px /fdi: every axis title (52) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /fdi: no console errors
+PASS  phone 320px /trade-policy: every axis title (12) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /trade-policy: no console errors
+PASS  phone 320px /case-study: every axis title (36) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /case-study: no console errors
+PASS  phone 320px /: every axis title (10) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /: no console errors
+
+492/492 checks passed. Screenshots: test-output/
+[exited with code 0]

@@ -269,7 +269,8 @@ def main() -> None:
     labels = [NAMES.get(k, k) for k in cats] + ["Not specified, incl. confidential"]
     y_off = [o["values"].get(k) for k in cats] + [o["not_specified"]]
     y_der = [d["values"].get(k) for k in cats] + [None]
-    # a zero bar has no height, so the note names the economies whose bar is a reported zero
+    # a bar of exactly 0 has no length, so the site draws a '0' at the axis in its place, and nothing for a missing bar.
+    # The note says so and names who reports each zero, so a reader can tell a zero from a missing figure.
     bar_zero = zero_who([k for k in cats if o["values"].get(k) == 0], [k for k in cats if d["values"].get(k) == 0],
                         off_last, der_last)
     top_o = facts["official_top"]
@@ -296,7 +297,7 @@ def main() -> None:
                  f"regional investment hubs ({c.cite('wir2019_hubs')}-{c.cpage('wir2019_mauritius_hub')}), so money recorded "
                  f"under them may come from firms based elsewhere. The chart shows the top {TOP} economies of each view. "
                  + ("A missing bar means that view has no figure for the economy: it is not listed, or its figure is "
-                    "confidential." + (f" A figure of zero shows no bar either: {bar_zero}." if bar_zero else "")
+                    "confidential." + (f" A figure of zero shows as a '0' at the axis: {bar_zero}." if bar_zero else "")
                     if zeros_kept else
                     "A missing bar means that view has no separate figure for the economy: not listed, reported as zero, "
                     "or confidential.")),

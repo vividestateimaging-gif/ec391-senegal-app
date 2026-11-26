@@ -1,0 +1,146 @@
+{
+ "id": "s6-rank-table",
+ "title": "Senegal's FDI ranks, worldwide and in Sub-Saharan Africa",
+ "subtitle": "1 = the highest value relative to GDP, always of N economies with data",
+ "type": "table",
+ "units": "rank of N (1 = highest), value in percent of GDP",
+ "data": {
+  "columns": [
+   "Measure (1 = highest)",
+   "Year or period",
+   "Senegal, % of GDP",
+   "Rank worldwide, our rule",
+   "Rank in Sub-Saharan Africa, our rule",
+   "Rank worldwide, all economies",
+   "Rank in Sub-Saharan Africa, all economies"
+  ],
+  "rows": [
+   [
+    "FDI inflows, % of GDP",
+    "2024",
+    "10.3",
+    "8 of 144",
+    "4 of 40",
+    "20 of 192",
+    "4 of 45"
+   ],
+   [
+    "FDI inflows, % of GDP (peak year)",
+    "2023",
+    "15.6",
+    "3 of 145",
+    "2 of 41",
+    "9 of 193",
+    "2 of 46"
+   ],
+   [
+    "FDI inflows, % of GDP (2025 preliminary)",
+    "2025",
+    "0.10",
+    "127 of 142",
+    "36 of 40",
+    "163 of 182",
+    "41 of 45"
+   ],
+   [
+    "FDI inflows, % of GDP, average without the preliminary year",
+    "2015-2024",
+    "6.9",
+    "8 of 143",
+    "3 of 40",
+    "24 of 189",
+    "5 of 45"
+   ],
+   [
+    "FDI inflows, % of GDP, average including preliminary 2025",
+    "2016-2025",
+    "6.7",
+    "11 of 141",
+    "5 of 40",
+    "25 of 180",
+    "7 of 45"
+   ],
+   [
+    "Inward FDI stock, % of GDP",
+    "2024",
+    "64.1",
+    "35 of 144",
+    "10 of 41",
+    "66 of 191",
+    "13 of 46"
+   ],
+   [
+    "Announced greenfield value, % of GDP",
+    "2016-2025",
+    "3.6",
+    "37 of 142",
+    "16 of 41",
+    "47 of 178",
+    "18 of 46"
+   ],
+   [
+    "Outward FDI stock, % of GDP",
+    "2024",
+    "3.5",
+    "86 of 129",
+    "12 of 32",
+    "116 of 168",
+    "14 of 35"
+   ],
+   [
+    "FDI outflows, % of GDP, average",
+    "2015-2024",
+    "0.36",
+    "71 of 124",
+    "11 of 31",
+    "91 of 161",
+    "12 of 35"
+   ]
+  ]
+ },
+ "rank": {
+  "global": 8,
+  "global_n": 144,
+  "regional": 4,
+  "regional_n": 40,
+  "year": 2024,
+  "index": "FDI inflows, % of GDP (1 = highest)"
+ },
+ "sources": [
+  {
+   "name": "UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars",
+   "url": "https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP)",
+   "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule)",
+   "url": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UNCTAD World Investment Report 2026, annex table 14: value of announced greenfield FDI projects by destination",
+   "url": "https://unctad.org/system/files/non-official-document/wir26_tab14.xlsx",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Every value is UNCTAD's US dollar figure (greenfield: UNCTAD's announced project value) over World Bank WDI GDP. 'Our rule' leaves out economies with fewer than 1 million people in the rank year and the 24 financial centres and investment hubs UNCTAD names (rank rule table). In 2024 the rule removes 48 of the 192 economies with data (41 for population, 7 more as named financial centres). 'All economies' keeps everyone with data, World Bank aggregates aside. N changes with data coverage: fewer economies have 2025 GDP, and fewer report outward FDI. 2025 values are preliminary, so the 2025 row and the 2016-2025 average are shown only next to their final-data versions.",
+ "takeaway": "Relative to GDP, Senegal is in the top ten of FDI destinations worldwide under our rule: 3 of 145 in 2023 (2 of 41 in Sub-Saharan Africa) and 8 of 144 in 2024 (4 of 40). As an investor abroad it is in the lower half, 86 of 129 worldwide and 12 of 32 in Sub-Saharan Africa on its outward stock.",
+ "rubric_rows": [
+  "6.1",
+  "6.7",
+  "6.2",
+  "6.4"
+ ],
+ "script": "analysis/s6/ranks.py",
+ "section": "6"
+}

@@ -1,0 +1,219 @@
+{
+ "id": "s6-inflows-by-instrument",
+ "title": "Senegal's FDI inflows by instrument, 2003-2024",
+ "subtitle": "New equity, reinvested earnings and intercompany debt, million US dollars",
+ "type": "stacked_bar",
+ "x_label": "Year",
+ "y_label": "FDI inflows, million current US dollars",
+ "units": "million current US dollars",
+ "data": {
+  "series": [
+   {
+    "name": "New equity",
+    "iso3": "SEN",
+    "x": [
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "y": [
+     72.7336,
+     90.3917,
+     96.1199,
+     288.309,
+     299.9789,
+     409.6636,
+     234.8959,
+     268.3863,
+     274.248,
+     266.5857,
+     283.8269,
+     302.2337,
+     215.0737,
+     223.6889,
+     313.0026,
+     352.6846,
+     307.7012,
+     225.4874,
+     335.7167,
+     320.3825,
+     403.462,
+     428.7222
+    ]
+   },
+   {
+    "name": "Reinvested earnings",
+    "iso3": "SEN",
+    "x": [
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "y": [
+     24.4767,
+     51.4452,
+     56.424,
+     36.5794,
+     41.5558,
+     34.5291,
+     10.3765,
+     4.1229,
+     22.2091,
+     26.7649,
+     47.6958,
+     49.576,
+     44.4061,
+     47.8448,
+     54.9419,
+     85.9588,
+     106.7633,
+     93.0711,
+     74.395,
+     107.3993,
+     162.672,
+     95.1829
+    ]
+   },
+   {
+    "name": "Intercompany debt",
+    "iso3": "SEN",
+    "x": [
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "y": [
+     -10.7105,
+     -4.2534,
+     15.3815,
+     -35.0481,
+     9.9241,
+     11.5471,
+     86.2015,
+     -0.4163,
+     42.2049,
+     -17.1911,
+     -20.1559,
+     51.2883,
+     149.6863,
+     200.8761,
+     220.3484,
+     409.1982,
+     650.9968,
+     1527.1068,
+     2178.0155,
+     2500.8937,
+     4223.8628,
+     2794.7663
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "IMF Balance of Payments statistics, direct investment flows by instrument (api.imf.org, BOP 21.0.0)",
+   "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/BOP/21.0.0/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.A_NFA_T+L_NIL_T+NNAFANIL_T.D_F+D_F5+D_F5A+D_F5B+D_FL.USD.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: annex tables of direct investment flows (PDF p.56-57) and financial account text (PDF p.44)",
+   "url": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, PA.NUS.FCRF (official exchange rate, CFA francs per US dollar, period average)",
+   "url": "https://api.worldbank.org/v2/en/indicator/PA.NUS.FCRF?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2019: financial account text (PDF p.38)",
+   "url": "https://www.bceao.int/sites/default/files/2020-12/Balance%20des%20paiements%20et%20position%20ext%C3%A9rieure%20globale%20du%20S%C3%A9n%C3%A9gal%20-%202019.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2020: summary and financial account text (PDF p.16 and p.44)",
+   "url": "https://www.bceao.int/sites/default/files/2022-05/Balance%20des%20paiements%20et%20position%20ext%C3%A9rieure%20globale%20du%20S%C3%A9n%C3%A9gal%202020.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2021: summary and financial account text (PDF p.17 and p.42)",
+   "url": "https://www.bceao.int/sites/default/files/2023-01/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202021%20-%20S%C3%A9n%C3%A9gal.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2022: summary and financial account text (PDF p.16 and p.41)",
+   "url": "https://www.bceao.int/sites/default/files/2024-05/BDP%20SENEGAL-2022.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars",
+   "url": "https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Direct investment liabilities (inflows) by instrument, million US dollars. 2003-2023: IMF balance of payments. 2024: BCEAO's 2024 report annex (PDF p.56-57), converted from CFA francs at WDI's official rate (606.35 CFA francs per dollar in 2024). For 2023 the two sources agree: BCEAO's total converts to 4,790.0 million against the IMF's 4,790.0 million. Intercompany debt is loans between a foreign parent and its Senegalese affiliate. A negative bar is a net repayment. Where the loans went, in BCEAO's words: subsidiaries of multinationals in gold and oil exploration and production (BCEAO 2019 report, PDF p.38), oil and gas projects (BCEAO 2020 report, PDF p.16), mostly oil and gas projects (BCEAO 2021 report, PDF p.17), hydrocarbon projects, with direct investment also in banks, hotels and mining (BCEAO 2022 report, PDF p.16 and p.41). The 2024 report says debt inflows fell after the 2023 peak as production started and repayment of the Sangomar project's debt began (BCEAO 2024 report, PDF p.44). No split exists yet for 2025. IMF totals for 2003-2011 differ from UNCTAD's, which the GDP chart uses.",
+ "takeaway": "Intercompany debt was 3.8% of Senegal's FDI inflows over 2003-2014, but more than half in every year since 2019, peaking at 88.2% in 2023 and still 84.2% in 2024. From 2019 to 2023 parent companies lent 11.1 billion US dollars to their Senegalese affiliates against 1.6 billion of new equity, and BCEAO says the loans went mostly to oil and gas projects.",
+ "rubric_rows": [
+  "6.1",
+  "6.5"
+ ],
+ "script": "analysis/s6/instruments.py",
+ "section": "6"
+}

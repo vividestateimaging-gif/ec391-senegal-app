@@ -14,7 +14,9 @@
 //    which charts get a picker (worked out here from the file and peers.json),
 //    the default view, every chip, "Senegal only", "Default view", country
 //    colors, preliminary marks, every slider year, and that the labels, units,
-//    note, sources, takeaway and rank stay on screen.
+//    note, sources, takeaway and rank stay on screen. On every real page at a
+//    390px and a 320px phone, every axis title and tick label must sit inside
+//    its chart and the titles must be the chart files' own words (F-20261125-19).
 // 3. Saves screenshots in test-output/ and restores the normal public/data.
 //
 // Needs Chrome or Chromium. Set CHROME_PATH if it is not found.
@@ -77,10 +79,10 @@ function prepare(...flags) {
   if (r.status !== 0) throw new Error(`prepare-data ${flags.join(' ')} failed`)
 }
 
-async function openPage(browser, { mobile = false } = {}) {
+async function openPage(browser, { mobile = false, width = 390 } = {}) {
   const context = await browser.newContext(
     mobile
-      ? { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true }
+      ? { viewport: { width, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true }
       : { viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 },
   )
   // Generous limits for clicks and screenshots: on a busy machine (other
@@ -1670,15 +1672,116 @@ async function realHome(browser) {
 /** Section cards on home: one per page in lib/pages.ts SECTION_PAGES (sections 1 to 7 and the case study). */
 const SECTION_CARDS = 8
 
+// ---------- Phones: axis titles and tick labels inside the chart (F-20261125-19) ----------
+
+/** Every chart file the test build can show (real, mock and fixture), by id. Broken fixtures that are not JSON are left out. */
+function chartFiles() {
+  const dirs = [path.join(ROOT, 'charts'), path.join(APP, 'mock'), path.join(FIX, 'charts')]
+  const byId = new Map()
+  for (const dir of dirs) {
+    for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.json'))) {
+      try {
+        const c = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))
+        if (c && typeof c.id === 'string') byId.set(c.id, c)
+      } catch {
+        // a broken fixture: it shows the error box, so it has no axes to check
+      }
+    }
+  }
+  return byId
+}
+
+/**
+ * Every axis title of every drawn chart lies inside the chart's svg, and so
+ * does every tick label. On phones Plotly centers the x-axis title on the
+ * plot, which long category names push to the right, so a long title ran off
+ * the right edge ("Inward FDI position, million current U") and long names ran
+ * off the left one ("5% (goods ...)" for the 35% band). The titles must also
+ * show the chart file's own x_label and y_label, word for word (only the line
+ * breaks may differ), so nothing is cut or typed in, the unit included.
+ * Plotly draws a chart, then makes room for its titles and draws it again, so
+ * a chart caught in between is measured again (twice, a second apart) before
+ * a problem counts.
+ */
+async function fitProblems(page, files) {
+  let result = await measureFit(page, files)
+  for (let again = 0; again < 2 && result.problems.length; again++) {
+    await page.waitForTimeout(1000)
+    result = await measureFit(page, files)
+  }
+  return result
+}
+
+async function measureFit(page, files) {
+  const drawn = await page.evaluate(() =>
+    [...document.querySelectorAll('figure.chart')].flatMap((f) => {
+      const plot = f.querySelector('.js-plotly-plot')
+      const svg = plot?.querySelector('.main-svg')
+      if (!svg) return []
+      const box = svg.getBoundingClientRect()
+      const past = (e) => {
+        const r = e.getBoundingClientRect()
+        return Math.max(box.left - r.left, r.right - box.right, box.top - r.top, r.bottom - box.bottom)
+      }
+      const titles = [...plot.querySelectorAll('.infolayer g[class^="g-"][class$="title"]:not(.g-gtitle) text')]
+        .filter((t) => t.textContent)
+        .map((t) => ({ text: t.textContent, past: past(t) }))
+      const ticks = [...plot.querySelectorAll('g.xtick text, g.ytick text')]
+        .filter((t) => t.textContent && t.getBoundingClientRect().width > 0)
+        .map((t) => ({ text: t.textContent, past: past(t) }))
+      return [{ id: f.id.replace(/^chart-/, ''), titles, ticks }]
+    }),
+  )
+  const squash = (s) => String(s ?? '').replace(/\s+/g, '')
+  const problems = []
+  for (const d of drawn) {
+    for (const t of d.titles) if (t.past > 0.5) problems.push(`${d.id}: axis title "${t.text}" runs ${t.past.toFixed(1)}px past the chart's edge`)
+    for (const t of d.ticks) if (t.past > 0.5) problems.push(`${d.id}: tick label "${t.text}" runs ${t.past.toFixed(1)}px past the chart's edge`)
+    const c = files.get(d.id)
+    if (!c || ['table', 'radar', 'treemap'].includes(c.type)) continue
+    const want = [c.x_label, c.y_label].filter(Boolean).map(squash).sort()
+    const got = d.titles.map((t) => squash(t.text)).sort()
+    if (JSON.stringify(got) !== JSON.stringify(want)) {
+      problems.push(`${d.id}: axis titles drawn ${JSON.stringify(d.titles.map((t) => t.text))}, the chart file has ${JSON.stringify([c.x_label, c.y_label])}`)
+    }
+  }
+  return { problems, titles: drawn.reduce((n, d) => n + d.titles.length, 0) }
+}
+
 async function realPagesPhone(browser) {
+  const files = chartFiles()
   for (const p of [...REAL_PAGES, HOME]) {
     const { context, page, errors } = await openPage(browser, { mobile: true })
     await page.goto(`${BASE}${p.path}`)
     await waitAllCharts(page)
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
     check(`phone ${p.path}: no sideways scrolling`, overflow <= 1, overflow)
+    const fit = await fitProblems(page, files)
+    check(
+      `phone ${p.path}: every axis title (${fit.titles}) and tick label fits inside its chart, and the titles are the chart files' own axis text`,
+      fit.titles > 0 && fit.problems.length === 0,
+      fit.problems.join(' | '),
+    )
     await shot(page, { path: path.join(SHOTS, `phone-real${p.path === '/' ? '-home' : p.path.replace(/\//g, '-')}-top.png`) })
     check(`phone ${p.path}: no console errors`, errors.length === 0, errors.join(' || '))
+    await context.close()
+  }
+}
+
+/** Screens under 360px wide give long titles less room (`small` in Chart.tsx): the same checks on a 320px phone. */
+async function realPagesSmallPhone(browser) {
+  const files = chartFiles()
+  for (const p of [...REAL_PAGES, HOME]) {
+    const { context, page, errors } = await openPage(browser, { mobile: true, width: 320 })
+    await page.goto(`${BASE}${p.path}`)
+    await waitAllCharts(page)
+    const fit = await fitProblems(page, files)
+    check(
+      `phone 320px ${p.path}: every axis title (${fit.titles}) and tick label fits inside its chart, and the titles are the chart files' own axis text`,
+      fit.titles > 0 && fit.problems.length === 0,
+      fit.problems.join(' | '),
+    )
+    check(`phone 320px ${p.path}: no console errors`, errors.length === 0, errors.join(' || '))
     await context.close()
   }
 }
@@ -1712,6 +1815,7 @@ async function main() {
     await intercepted(browser)
     await mobile(browser)
     await realPagesPhone(browser)
+    await realPagesSmallPhone(browser)
     await realControlsPhone(browser)
   } catch (e) {
     check('test run finished without crashing', false, e?.stack ?? String(e))

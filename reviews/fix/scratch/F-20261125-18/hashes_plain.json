@@ -1,0 +1,33 @@
+{
+ "label": "plain",
+ "n": 26,
+ "combined": "edbbab5b0c110eaa7db6a385122650d6a6324fec1d3db00b6d7c9072505427b8",
+ "files": {
+  "charts/s6-debt-share-stock.json": "bf2cae90b6a3bfe2fd66b73d5c0bbb53e03c17ede940c69056065337adcaa948",
+  "charts/s6-fdi-motives.json": "086e8666f39cefb69a57ff367e71b0175dd93a1279a40f36b5df2968d3908775",
+  "charts/s6-flows-by-sector.json": "08d3edbc714be1bb2f31b9013216c9f0c4ca3bded7df6c396cff31dd6f6e94c0",
+  "charts/s6-greenfield-ma-peers.json": "8f84bdfd48c73a2a5c77313c742c5b857bd794c13ad777459725c70bd372d3fc",
+  "charts/s6-greenfield-ma.json": "8509f80bd73f394a236a32ecd216da52a1391c4c976a90c8c486ca020207402b",
+  "charts/s6-inflows-by-instrument.json": "efce00de1c0f3072810c5d8e3606ec6c4f267d436e94927c8c7d08df56420a01",
+  "charts/s6-inflows-gdp.json": "770a7f53420b570021f8ce3fdf6a6af76e6afee0db1c94175b0930e19c0a0614",
+  "charts/s6-inflows-usd.json": "4815865c3dc55281ac3e4d4bb0265a3a14909449e9e48b906bf378b521f8bef6",
+  "charts/s6-inward-stock-gdp.json": "b687a1e018e39c03bcca27119ce6c22504c676f4eff607c2cc9ae08ce1ce132f",
+  "charts/s6-outflows-gdp.json": "6eaab16de1f53531f8053d8c5ffa3ea2cef6b6658f45c25da9f95bb949391408",
+  "charts/s6-outward-destinations.json": "6476f84639f037d320eb815d7cb20add754bd0d7ee08384291267cc6f077a81d",
+  "charts/s6-outward-stock-gdp.json": "c92db0b91ee642aba5489d80dbe74b6722db1f2f08a36ac0fc8fd46440af682c",
+  "charts/s6-rank-exclusions.json": "7c3ef61e06d21c1c0327c42de83f139e213607fc3666dbe332215c1a4152f88a",
+  "charts/s6-rank-table.json": "d8edaec42d5fee53ac84b60179b4eb7d28572bdca733164ea7117de4e94e7da2",
+  "charts/s6-stock-by-source.json": "5d4b977bdf02a059b60eb1ea794004757473ce3b3ddaa57f2ff7343e7fc087fd",
+  "charts/s6-stock-source-mirror.json": "6490339022812da44fda025d6b5f16351705a9840b524915bd322d46d8f86078",
+  "charts/s6-stock-source-trend.json": "a1ca3b97ce67733cf22e81c778833896f56f7f455b9eb3a02b389c53e1147520",
+  "charts/s6-waemu-stock-by-sector.json": "d60f19492377f488fa3f1eb32e4256641015ca398ff9504331290cd429cff9d4",
+  "analysis/s6/facts/greenfield.json": "3d7e8fb442500bc2f19b59e1bdc97770ff0293f9a88e9940c6e2066d9603719c",
+  "analysis/s6/facts/inflows.json": "5ba4d4399aa307990dac0ae8783afd0c94acc67d45113aa5f53a3f1ae2eccf9f",
+  "analysis/s6/facts/instruments.json": "a2a2ecf2b24a07f64e70259f560631a8dc5de92abfccbfdde67516879e828d41",
+  "analysis/s6/facts/outward.json": "fe758d93508ade904b338bff749b38999f9b3bdfc635bddb526664ae911e9a91",
+  "analysis/s6/facts/ranks.json": "b72d2e2ad0bcfdbfa7de1ad118bad550a564e920cf7bc693accfb91d6b389e45",
+  "analysis/s6/facts/sectors.json": "790fe95ad82cfee331aff0caa64411a683271784b70415132c0b08b137d80c21",
+  "analysis/s6/facts/sources.json": "f9e5ff44b3c3a8e06c65f0e0c3ad7c63933e7617a03c6d189d45d1dbb7664d52",
+  "analysis/s6/takeaways.md": "3befe60672066bfd16317b56cc5a887537ea2dd8b7e1cfab10234504efc6b423"
+ }
+}

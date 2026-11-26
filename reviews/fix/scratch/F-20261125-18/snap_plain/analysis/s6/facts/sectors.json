@@ -1,0 +1,242 @@
+{
+ "year": 2024,
+ "unit": "XOF billions",
+ "total": 1694.6,
+ "total_usd_m": 2794.7772,
+ "rate": 606.3453,
+ "gross_inflow_bn": 2012.2608,
+ "net_fdi_bn": 1963.1168,
+ "debt_share_of_gross": 84.2134,
+ "n_sectors": 8,
+ "text_sectors": [
+  "Hydrocarbons",
+  "Telecommunications services",
+  "Mining",
+  "Industry",
+  "Construction",
+  "Energy"
+ ],
+ "picture_sectors": [
+  "Fishing",
+  "Services"
+ ],
+ "text_pages": [
+  44
+ ],
+ "picture_pages": [
+  45
+ ],
+ "chart_numbers": [
+  22
+ ],
+ "sectors": [
+  {
+   "sector": "Hydrocarbons",
+   "value": 406.3,
+   "share": 23.9762,
+   "usd_m": 670.0802,
+   "motive": "resource",
+   "from_picture": false
+  },
+  {
+   "sector": "Telecommunications services",
+   "value": 354.8,
+   "share": 20.9371,
+   "usd_m": 585.1451,
+   "motive": "market",
+   "from_picture": false
+  },
+  {
+   "sector": "Mining",
+   "value": 298.1,
+   "share": 17.5912,
+   "usd_m": 491.6341,
+   "motive": "resource",
+   "from_picture": false
+  },
+  {
+   "sector": "Industry",
+   "value": 222.1,
+   "share": 13.1063,
+   "usd_m": 366.2929,
+   "motive": "unclear",
+   "from_picture": false
+  },
+  {
+   "sector": "Construction",
+   "value": 159.5,
+   "share": 9.4123,
+   "usd_m": 263.0514,
+   "motive": "market",
+   "from_picture": false
+  },
+  {
+   "sector": "Energy",
+   "value": 125.7,
+   "share": 7.4177,
+   "usd_m": 207.3076,
+   "motive": "market",
+   "from_picture": false
+  },
+  {
+   "sector": "Fishing",
+   "value": 94.4,
+   "share": 5.5706,
+   "usd_m": 155.6869,
+   "motive": "unassigned",
+   "from_picture": true
+  },
+  {
+   "sector": "Services",
+   "value": 33.7,
+   "share": 1.9887,
+   "usd_m": 55.5789,
+   "motive": "unassigned",
+   "from_picture": true
+  }
+ ],
+ "by_motive": {
+  "resource": {
+   "sectors": [
+    "Hydrocarbons",
+    "Mining"
+   ],
+   "value": 704.4,
+   "share": 41.5673
+  },
+  "market": {
+   "sectors": [
+    "Telecommunications services",
+    "Construction",
+    "Energy"
+   ],
+   "value": 640.0,
+   "share": 37.767
+  },
+  "unclear": {
+   "sectors": [
+    "Industry"
+   ],
+   "value": 222.1,
+   "share": 13.1063
+  },
+  "unassigned": {
+   "sectors": [
+    "Fishing",
+    "Services"
+   ],
+   "value": 128.1,
+   "share": 7.5593
+  }
+ },
+ "waemu": {
+  "years": [
+   2021,
+   2022,
+   2023
+  ],
+  "carry_years": [
+   2024
+  ],
+  "members": 8,
+  "order": [
+   "Extractive industries",
+   "Financial intermediation, insurance and pensions",
+   "Manufacturing",
+   "Trade (commerce)",
+   "Transport",
+   "Communication",
+   "Construction",
+   "Other sectors (not named by BCEAO)"
+  ],
+  "other": "Other sectors (not named by BCEAO)",
+  "late": [
+   "Transport",
+   "Construction"
+  ],
+  "late_from": [
+   2023
+  ],
+  "n_named": {
+   "2021": 5,
+   "2022": 5,
+   "2023": 7
+  },
+  "shares": {
+   "Extractive industries": {
+    "2021": 35.7,
+    "2022": 36.8,
+    "2023": 52.6
+   },
+   "Financial intermediation, insurance and pensions": {
+    "2021": 22.0,
+    "2022": 22.8,
+    "2023": 16.9
+   },
+   "Manufacturing": {
+    "2021": 11.9,
+    "2022": 12.6,
+    "2023": 8.6
+   },
+   "Trade (commerce)": {
+    "2021": 7.7,
+    "2022": 7.4,
+    "2023": 5.4
+   },
+   "Transport": {
+    "2021": null,
+    "2022": null,
+    "2023": 4.7
+   },
+   "Communication": {
+    "2021": 5.9,
+    "2022": 4.8,
+    "2023": 3.6
+   },
+   "Construction": {
+    "2021": null,
+    "2022": null,
+    "2023": 3.4
+   },
+   "Other sectors (not named by BCEAO)": {
+    "2021": 16.8,
+    "2022": 15.6,
+    "2023": 4.8
+   }
+  },
+  "debt_share": {
+   "2021": 38.1,
+   "2022": 38.6,
+   "2023": 49.9
+  },
+  "extractive_first": 35.7,
+  "extractive_last": 52.6,
+  "senegal_share_of_inflows": {
+   "2021": 50.2,
+   "2022": 48.1
+  }
+ },
+ "searched": {
+  "senegal_report_years": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2024
+  ],
+  "senegal_years_missing": [
+   2023
+  ],
+  "waemu_report_years": [
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "study_years": [
+   2000,
+   2011
+  ],
+  "text": "BCEAO's balance of payments reports for Senegal (2019-2022 and 2024) and for the WAEMU bloc (2021-2024), BCEAO's study of FDI in WAEMU over 2000-2011, the OECD's FDI statistics by industry, the IMF's direct investment positions (formerly CDIS) and UNCTADstat"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "id": "s6-greenfield-ma-peers",
+ "title": "Greenfield against M&A, Senegal and peers, 2016-2025",
+ "subtitle": "Totals over ten years: announced greenfield projects and net cross-border M&A sales",
+ "type": "table",
+ "units": "number of projects or deals, million current US dollars, percent of GDP",
+ "data": {
+  "columns": [
+   "Economy",
+   "Greenfield projects (number)",
+   "Greenfield value, million US$",
+   "Greenfield value, % of GDP",
+   "Net M&A deals (number)",
+   "Net M&A value, million US$",
+   "Greenfield projects per net M&A deal"
+  ],
+  "rows": [
+   [
+    "Senegal",
+    "134",
+    "9,519",
+    "3.6",
+    "17",
+    "596",
+    "7.9"
+   ],
+   [
+    "Côte d'Ivoire",
+    "270",
+    "11,640",
+    "1.7",
+    "24",
+    "-44",
+    "11.2"
+   ],
+   [
+    "Ghana",
+    "333",
+    "30,719",
+    "4.1",
+    "13",
+    "-95",
+    "25.6"
+   ],
+   [
+    "Mali",
+    "21",
+    "2,199",
+    "1.0",
+    "9",
+    "-12",
+    "2.3"
+   ],
+   [
+    "Sub-Saharan Africa (48 economies)",
+    "5,328",
+    "537,328",
+    "",
+    "806",
+    "27,466",
+    "6.6"
+   ]
+  ]
+ },
+ "rank": {
+  "global": 37,
+  "global_n": 142,
+  "regional": 16,
+  "regional_n": 41,
+  "year": "2016-2025",
+  "index": "Announced greenfield value, % of GDP (1 = highest)"
+ },
+ "sources": [
+  {
+   "name": "UNCTAD World Investment Report 2026, annex table 14: value of announced greenfield FDI projects by destination",
+   "url": "https://unctad.org/system/files/non-official-document/wir26_tab14.xlsx",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UNCTAD World Investment Report 2026, annex table 17: number of announced greenfield FDI projects by destination",
+   "url": "https://unctad.org/system/files/non-official-document/wir26_tab17.xlsx",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UNCTAD World Investment Report 2026, annex table 05: value of net cross-border M&A sales by economy of seller",
+   "url": "https://unctad.org/system/files/non-official-document/wir26_tab05.xlsx",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UNCTAD World Investment Report 2026, annex table 07: number of net cross-border M&A sales by economy of seller",
+   "url": "https://unctad.org/system/files/non-official-document/wir26_tab07.xlsx",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP)",
+   "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule)",
+   "url": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Sums over 2016-2025. Greenfield value % of GDP = announced greenfield value over the sum of WDI GDP for the same years, only for economies with GDP in every year. Net M&A can be negative when foreign owners sell more than foreign buyers buy. Sub-Saharan Africa sums the World Bank's Sub-Saharan economies in the UNCTAD tables. Announced projects are plans, not money spent. Ranks: 1 = the highest value relative to GDP. Economies with fewer than 1 million people (WDI population) and the 24 financial centres and investment hubs that UNCTAD names in its World Investment Report are left out (listed with sources in the rank rule table). World Bank aggregates are never ranked.",
+ "takeaway": "Over 2016-2025 announced greenfield projects in Senegal were worth 3.6% of GDP, the second highest of the four countries shown, which ranks 37 of 142 worldwide and 16 of 41 in Sub-Saharan Africa. Each peer also had more greenfield projects than net acquisitions.",
+ "rubric_rows": [
+  "6.4"
+ ],
+ "script": "analysis/s6/greenfield.py",
+ "section": "6"
+}

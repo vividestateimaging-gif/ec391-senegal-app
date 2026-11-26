@@ -404,7 +404,8 @@
     "F-20261125-16",
     "F-20261125-17",
     "F-20261125-18",
-    "F-20261125-19"
+    "F-20261125-19",
+    "F-20261125-20"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.1",
@@ -447,7 +448,8 @@
     "F-20261125-16",
     "F-20261125-17",
     "F-20261125-18",
-    "F-20261125-19"
+    "F-20261125-19",
+    "F-20261125-20"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.2",
@@ -490,7 +492,8 @@
     "F-20261125-16",
     "F-20261125-17",
     "F-20261125-18",
-    "F-20261125-19"
+    "F-20261125-19",
+    "F-20261125-20"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.3",
@@ -1143,9 +1146,9 @@
    "not_before": null,
    "workflow_ref": "reviews/fix/F-20261125-16.md (final report, item 4)",
    "done_when": "the s6-stock-by-source note no longer says a zero shows no bar and says in plain words that a reported zero shows as '0' and a gap means not listed, analysis/s6/sources.py and check_numbers.py agree with it, no other s6 note, takeaway or content/s6.md line says a zero is invisible, analysis/s6/run_all.py byte-identical twice, s6 check_numbers 0 failed, check_content.py s6 and check_cited_numbers.py s6 pass, find_internal_ids.py clean, validator passes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 25 22:30 by the orchestrator from F-20261125-16: the app now labels a grouped bar of exactly 0 with '0' at its base (stacked bars name zeros in the key), so the note text 'A figure of zero shows no bar either' (analysis/s6/sources.py line 299, checked in analysis/s6/check_numbers.py line 243) is now wrong on screen. Change the wording only, no number changes. Also search s6 notes, takeaways and content/s6.md for any other line that says a zero is invisible. Do not edit app/, scripts/, data/ or other sections. F-20261125-19 (app-builder) may run in the same round. Keep a progress file at reviews/fix/F-20261125-18.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-18.md."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Done Wed Nov 25 (attempt 1). s6-stock-by-source note: 'A figure of zero shows no bar either: Indonesia reports zero for the end of 2024.' is now 'A figure of zero shows as a '0' at the axis: Indonesia reports zero for the end of 2024.' The sentence before it (a missing bar means not listed or confidential) is unchanged. Indonesia still comes from the script. check_numbers.py checks the new wording and adds a check that no s6 chart text, takeaways.md or content/s6.md says a zero shows no bar (10 negative tests in scratch). No other s6 line was wrong (s6-stock-source-trend and s6-greenfield-ma notes match the screen). Only the note field of one chart changed. Agent: run_all byte-identical twice (26 files), check_numbers 136 passed 0 failed, check_content s6 clean, check_cited_numbers s6 0 misses. Orchestrator checks: check_numbers 0 failed, validator 143/143, find_internal_ids clean, changes only in analysis/s6/sources.py, analysis/s6/check_numbers.py, charts/s6-stock-by-source.json and reviews/. Must go live in the same deploy as F-20261125-16. Optional, not queued: s6-greenfield-ma note could add 'so those years show 0'. 1 AI-CHECK candidate in reviews/ai-checks/F-20261125-18.md. EARLIER NOTES: Added Nov 25 22:30 by the orchestrator from F-20261125-16: the app now labels a grouped bar of exactly 0 with '0' at its base (stacked bars name zeros in the key), so the note text 'A figure of zero shows no bar either' (analysis/s6/sources.py line 299, checked in analysis/s6/check_numbers.py line 243) is now wrong on screen. Change the wording only, no number changes. Also search s6 notes, takeaways and content/s6.md for any other line that says a zero is invisible. Do not edit app/, scripts/, data/ or other sections. F-20261125-19 (app-builder) may run in the same round. Keep a progress file at reviews/fix/F-20261125-18.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-18.md."
   },
   {
    "id": "F-20261125-19",
@@ -1158,9 +1161,24 @@
    "not_before": null,
    "workflow_ref": "reviews/fix/F-20261125-16.md (final report, item 3)",
    "done_when": "at phone width the value-axis title of every horizontal bar chart is fully visible (wrapped or shortened from the chart's own axis text, never typed), checked by screenshots at phone size on the worst cases (for example s6-stock-by-source), desktop figures unchanged, npm run build and npm run test:render pass, validator passes, no chart JSON, analysis, content or data file changed",
+   "status": "done",
+   "attempts": 1,
+   "notes": "Done Wed Nov 25 (attempt 1). At 390px, 20 views of 19 charts had a clipped x-axis title (17 horizontal bar charts and 2 gravity scatters), more at 360 and 320px. Same cause also cut long category names (s7-cet-bands showed its 35% band as '5% (...)', s5-forwardness-sectors and s7-ntm-chapters names cut at the left). Fix in app/src/lib/figure.ts and app/src/components/Chart.tsx, phones only: long category names wrap (24 characters, 20 under 360px), x-axis titles break at spaces onto even lines from the chart file's own text, the chart grows per extra line. Desktop: all 148 views identical. Phone: 26 views of 25 charts changed, only title and name text (plus a tiny y-range shift on the two log scatters). New render-test check: at 390 and 320px every axis title and tick label sits inside its chart and the titles match x_label and y_label word for word. Agent: render test 492/492, lint clean. Orchestrator checks: validator 143/143, npm run build passes, find_internal_ids clean, changes only under app/ and reviews/, render-test-output.txt ends 492/492 exit 0. Needs a redeploy. Left as is (not caused here, readable): sideways value numbers on s7-ntm-chapters at 360px and s9-monthly-tonnes at 320px, touching label boxes on s4-rca-heatmap, s2-wgi-radar, s9-export-mix. Found: s4-rca-broad-groups x_label shows a file path (F-20261125-20). 1 AI-CHECK candidate in reviews/ai-checks/F-20261125-19.md. EARLIER NOTES: Added Nov 25 22:30 by the orchestrator from F-20261125-16: on phones the value-axis title of horizontal bar charts with long category names runs off the edge ('Inward FDI position, million current U'). It was like that before F-20261125-16. The Units line under the chart still gives the unit. Fix in app/ only (likely app/src/lib/figure.ts margins or title wrapping). Do not edit analysis/, charts/, content/, data/ or scripts/. Do not deploy. F-20261125-18 (section 6) may run in the same round. Keep a progress file at reviews/fix/F-20261125-19.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-19.md."
+  },
+  {
+   "id": "F-20261125-20",
+   "title": "Section 4: s4-rca-broad-groups axis title shows a file path",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "fable",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "reviews/fix/F-20261125-19.md (final report, For Cayden or the orchestrator item 2)",
+   "done_when": "the s4-rca-broad-groups x_label reads in plain words with no file path (for example 'Broad product group (HS chapters grouped by sector)'), set in analysis/s4/rca.py, no number, data or other chart field changes, analysis/s4/run_all.py byte-identical twice, s4 verify_outputs passes, check_content.py s4 and check_cited_numbers.py s4 pass, find_internal_ids.py clean, validator passes",
    "status": "todo",
    "attempts": 0,
-   "notes": "Added Nov 25 22:30 by the orchestrator from F-20261125-16: on phones the value-axis title of horizontal bar charts with long category names runs off the edge ('Inward FDI position, million current U'). It was like that before F-20261125-16. The Units line under the chart still gives the unit. Fix in app/ only (likely app/src/lib/figure.ts margins or title wrapping). Do not edit analysis/, charts/, content/, data/ or scripts/. Do not deploy. F-20261125-18 (section 6) may run in the same round. Keep a progress file at reviews/fix/F-20261125-19.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-19.md."
+   "notes": "Added Nov 25 by the orchestrator from F-20261125-19: the axis title on the site reads 'Broad product group (HS 2002 chapters grouped as in config/product_groups.csv)' (analysis/s4/rca.py line 336). An axis title is reader text, so say it in plain words. Change only this x_label. Leave config/ mentions in notes and source names alone (s1, s3, s4, s6, gravity): whether those stay is Cayden's call, listed in NEEDS-YOU. The app's new phone check compares drawn titles with x_label word for word, so run npm --prefix app run test:render if it runs headless, and report the result. Do not edit app/, scripts/, data/ or other sections. Keep a progress file at reviews/fix/F-20261125-20.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-20.md."
   }
  ]
 }

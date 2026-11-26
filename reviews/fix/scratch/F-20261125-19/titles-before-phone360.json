@@ -1,0 +1,7074 @@
+{
+ "/ s3-export-structure": {
+  "id": "s3-export-structure",
+  "plot": true,
+  "orientation": "v",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 74,
+   "r": 325,
+   "w": 251,
+   "h": 277
+  },
+  "margin": {
+   "l": 51,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 187,
+     "r": 212,
+     "t": 8541.6,
+     "b": 8556.6,
+     "w": 24.9
+    },
+    "over": {
+     "left": -164,
+     "right": -125,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Share of goods exports, %",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.9,
+     "r": 38.9,
+     "t": 8304,
+     "b": 8453.9,
+     "w": 15
+    },
+    "over": {
+     "left": -0.9,
+     "right": -298.1,
+     "top": -71.6,
+     "bottom": -108.6
+    },
+    "ownText": "Share of goods exports, %",
+    "sameText": true
+   }
+  ]
+ },
+ "/ gravity-distance-scatter": {
+  "id": "gravity-distance-scatter",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 360
+  },
+  "area": {
+   "l": 106,
+   "r": 325,
+   "w": 219,
+   "h": 307
+  },
+  "margin": {
+   "l": 83,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Great-circle distance from Dakar to partner capital, km (log scale)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 29.5,
+     "r": 401.5,
+     "t": 11078.2,
+     "b": 11093.2,
+     "w": 372
+    },
+    "over": {
+     "left": -6.5,
+     "right": 64.5,
+     "top": -339.1,
+     "bottom": -5.9
+    },
+    "ownText": "Great-circle distance from Dakar to partner capital, km (log scale)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Senegal's exports to partner,US$ million (log scale), 2024",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.9,
+     "r": 54.5,
+     "t": 10818.9,
+     "b": 10982.3,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.9,
+     "right": -282.5,
+     "top": -79.8,
+     "bottom": -116.8
+    },
+    "ownText": "Senegal's exports to partner, US$ million (log scale), 2024",
+    "sameText": true
+   }
+  ]
+ },
+ "/ s5-participation-sen-civ": {
+  "id": "s5-participation-sen-civ",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 69,
+   "r": 325,
+   "w": 256,
+   "h": 277
+  },
+  "margin": {
+   "l": 46,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 184.5,
+     "r": 209.5,
+     "t": 14217.9,
+     "b": 14232.9,
+     "w": 24.9
+    },
+    "over": {
+     "left": -161.5,
+     "right": -127.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Percent of gross exports",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 24.1,
+     "r": 39.1,
+     "t": 13985.8,
+     "b": 14124.8,
+     "w": 15
+    },
+    "over": {
+     "left": -1.1,
+     "right": -297.9,
+     "top": -77,
+     "bottom": -114
+    },
+    "ownText": "Percent of gross exports",
+    "sameText": true
+   }
+  ]
+ },
+ "/ s6-inflows-gdp": {
+  "id": "s6-inflows-gdp",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 67,
+   "r": 325,
+   "w": 258,
+   "h": 277
+  },
+  "margin": {
+   "l": 44,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 183.5,
+     "r": 208.5,
+     "t": 17258.4,
+     "b": 17273.4,
+     "w": 24.9
+    },
+    "over": {
+     "left": -160.5,
+     "right": -128.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "FDI inflows, % of GDP",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.9,
+     "r": 38.9,
+     "t": 17034.2,
+     "b": 17157.5,
+     "w": 15
+    },
+    "over": {
+     "left": -0.9,
+     "right": -298.1,
+     "top": -84.9,
+     "bottom": -121.9
+    },
+    "ownText": "FDI inflows, % of GDP",
+    "sameText": true
+   }
+  ]
+ },
+ "/ s9-debt": {
+  "id": "s9-debt",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 90,
+   "r": 325,
+   "w": 235,
+   "h": 277
+  },
+  "margin": {
+   "l": 67,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 195,
+     "r": 220,
+     "t": 21205.7,
+     "b": 21220.7,
+     "w": 24.9
+    },
+    "over": {
+     "left": -172,
+     "right": -117,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Gross governmentdebt, percent of GDP",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 24.2,
+     "r": 54.8,
+     "t": 20983.1,
+     "b": 21103,
+     "w": 30.6
+    },
+    "over": {
+     "left": -1.2,
+     "right": -282.2,
+     "top": -86.6,
+     "bottom": -123.6
+    },
+    "ownText": "Gross government debt, percent of GDP",
+    "sameText": true
+   }
+  ]
+ },
+ "/profile s1-facts-table": {
+  "id": "s1-facts-table",
+  "plot": false
+ },
+ "/profile s1-income-timeline": {
+  "id": "s1-income-timeline",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 101,
+   "r": 325,
+   "w": 224,
+   "h": 204
+  },
+  "margin": {
+   "l": 78,
+   "r": 12,
+   "t": 81,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 200.5,
+     "r": 225.5,
+     "t": 8374.6,
+     "b": 8389.6,
+     "w": 24.9
+    },
+    "over": {
+     "left": -177.5,
+     "right": -111.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Real GDP per person,constant 2015 US$",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 24.1,
+     "r": 54.7,
+     "t": 8188.1,
+     "b": 8309,
+     "w": 30.6
+    },
+    "over": {
+     "left": -1.1,
+     "right": -282.3,
+     "top": -122.5,
+     "bottom": -86.5
+    },
+    "ownText": "Real GDP per person, constant 2015 US$",
+    "sameText": true
+   }
+  ]
+ },
+ "/profile s1-growth-decomposition": {
+  "id": "s1-growth-decomposition",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 76,
+   "r": 325,
+   "w": 249,
+   "h": 277
+  },
+  "margin": {
+   "l": 53,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 188,
+     "r": 213,
+     "t": 11186.6,
+     "b": 11201.6,
+     "w": 24.9
+    },
+    "over": {
+     "left": -165,
+     "right": -124,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Index, 1960 = 100",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 24,
+     "r": 39,
+     "t": 10973.6,
+     "b": 11074.4,
+     "w": 15
+    },
+    "over": {
+     "left": -1,
+     "right": -298,
+     "top": -96.1,
+     "bottom": -133.1
+    },
+    "ownText": "Index, 1960 = 100",
+    "sameText": true
+   }
+  ]
+ },
+ "/profile s1-phases-table": {
+  "id": "s1-phases-table",
+  "plot": false
+ },
+ "/profile s1-timeline-events": {
+  "id": "s1-timeline-events",
+  "plot": false
+ },
+ "/profile s1-income-peers": {
+  "id": "s1-income-peers",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 101,
+   "r": 325,
+   "w": 224,
+   "h": 277
+  },
+  "margin": {
+   "l": 78,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 200.5,
+     "r": 225.5,
+     "t": 20027.6,
+     "b": 20042.6,
+     "w": 24.9
+    },
+    "over": {
+     "left": -177.5,
+     "right": -111.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Real GDP per person,constant 2015 US$",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 24,
+     "r": 54.6,
+     "t": 19804.6,
+     "b": 19925.5,
+     "w": 30.6
+    },
+    "over": {
+     "left": -1,
+     "right": -282.4,
+     "top": -86,
+     "bottom": -123
+    },
+    "ownText": "Real GDP per person, constant 2015 US$",
+    "sameText": true
+   }
+  ]
+ },
+ "/profile s1-hdi-trend": {
+  "id": "s1-hdi-trend",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 71,
+   "r": 325,
+   "w": 254,
+   "h": 277
+  },
+  "margin": {
+   "l": 48,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 185.5,
+     "r": 210.5,
+     "t": 22295.7,
+     "b": 22310.7,
+     "w": 24.9
+    },
+    "over": {
+     "left": -162.5,
+     "right": -126.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "HDI, 0 to 1 (higher is better)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 38.4,
+     "t": 22054.2,
+     "b": 22211.9,
+     "w": 15
+    },
+    "over": {
+     "left": -0.4,
+     "right": -298.6,
+     "top": -67.7,
+     "bottom": -104.7
+    },
+    "ownText": "HDI, 0 to 1 (higher is better)",
+    "sameText": true
+   }
+  ]
+ },
+ "/profile s1-human-development-table": {
+  "id": "s1-human-development-table",
+  "plot": false
+ },
+ "/profile s1-life-expectancy": {
+  "id": "s1-life-expectancy",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 84,
+   "r": 325,
+   "w": 241,
+   "h": 275
+  },
+  "margin": {
+   "l": 61,
+   "r": 13,
+   "t": 10,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 192,
+     "r": 217,
+     "t": 27487.7,
+     "b": 27502.7,
+     "w": 24.9
+    },
+    "over": {
+     "left": -169,
+     "right": -120,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Life expectancyat birth, years",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 54,
+     "t": 27281.5,
+     "b": 27370.8,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.4,
+     "right": -283,
+     "top": -102.9,
+     "bottom": -137.9
+    },
+    "ownText": "Life expectancy at birth, years",
+    "sameText": true
+   }
+  ]
+ },
+ "/profile s1-literacy": {
+  "id": "s1-literacy",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 360
+  },
+  "area": {
+   "l": 84,
+   "r": 325,
+   "w": 241,
+   "h": 303
+  },
+  "margin": {
+   "l": 61,
+   "r": 12,
+   "t": 11,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 192,
+     "r": 217,
+     "t": 29112.5,
+     "b": 29127.5,
+     "w": 24.9
+    },
+    "over": {
+     "left": -169,
+     "right": -120,
+     "top": -339.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Adult literacy rate, %of people 15 and older",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 54,
+     "t": 28873.7,
+     "b": 29000.1,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.4,
+     "right": -283,
+     "top": -100.3,
+     "bottom": -133.3
+    },
+    "ownText": "Adult literacy rate, % of people 15 and older",
+    "sameText": true
+   }
+  ]
+ },
+ "/profile s1-enrollment": {
+  "id": "s1-enrollment",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 366
+  },
+  "area": {
+   "l": 165,
+   "r": 325,
+   "w": 160,
+   "h": 313
+  },
+  "margin": {
+   "l": 142,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Gross enrollment ratio, %",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 173.4,
+     "r": 316.6,
+     "t": 31042,
+     "b": 31057,
+     "w": 143.3
+    },
+    "over": {
+     "left": -150.4,
+     "right": -20.4,
+     "top": -345.1,
+     "bottom": -5.9
+    },
+    "ownText": "Gross enrollment ratio, %",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Level of education(year compared)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.5,
+     "r": 54.1,
+     "t": 30809.6,
+     "b": 30913.2,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.5,
+     "right": -282.9,
+     "top": -112.7,
+     "bottom": -149.7
+    },
+    "ownText": "Level of education (year compared)",
+    "sameText": true
+   }
+  ]
+ },
+ "/macro s2-gdp-levels": {
+  "id": "s2-gdp-levels",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 89,
+   "r": 325,
+   "w": 236,
+   "h": 277
+  },
+  "margin": {
+   "l": 66,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 194.5,
+     "r": 219.5,
+     "t": 3592.1,
+     "b": 3607.1,
+     "w": 24.9
+    },
+    "over": {
+     "left": -171.5,
+     "right": -117.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "GDP, billions (current US$or current international $)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.3,
+     "r": 53.9,
+     "t": 3355.9,
+     "b": 3503,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.3,
+     "right": -283.1,
+     "top": -73,
+     "bottom": -110
+    },
+    "ownText": "GDP, billions (current US$ or current international $)",
+    "sameText": true
+   }
+  ]
+ },
+ "/macro s2-gdp-peers": {
+  "id": "s2-gdp-peers",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 74,
+   "r": 325,
+   "w": 251,
+   "h": 276
+  },
+  "margin": {
+   "l": 51,
+   "r": 12,
+   "t": 9,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 187,
+     "r": 212,
+     "t": 5096.6,
+     "b": 5111.6,
+     "w": 24.9
+    },
+    "over": {
+     "left": -164,
+     "right": -125,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "GDP, billions of current US$",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.9,
+     "r": 38.9,
+     "t": 4855.8,
+     "b": 5013.3,
+     "w": 15
+    },
+    "over": {
+     "left": -0.9,
+     "right": -298.1,
+     "top": -68.3,
+     "bottom": -104.3
+    },
+    "ownText": "GDP, billions of current US$",
+    "sameText": true
+   }
+  ]
+ },
+ "/macro s2-gdp-per-capita-usd": {
+  "id": "s2-gdp-per-capita-usd",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 85,
+   "r": 325,
+   "w": 240,
+   "h": 277
+  },
+  "margin": {
+   "l": 62,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 192.5,
+     "r": 217.5,
+     "t": 6856.5,
+     "b": 6871.5,
+     "w": 24.9
+    },
+    "over": {
+     "left": -169.5,
+     "right": -119.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "GDP per capita, current US$",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.6,
+     "r": 38.6,
+     "t": 6613.5,
+     "b": 6774.3,
+     "w": 15
+    },
+    "over": {
+     "left": -0.6,
+     "right": -298.4,
+     "top": -66.1,
+     "bottom": -103.1
+    },
+    "ownText": "GDP per capita, current US$",
+    "sameText": true
+   }
+  ]
+ },
+ "/macro s2-gdp-per-capita-ppp": {
+  "id": "s2-gdp-per-capita-ppp",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 101,
+   "r": 325,
+   "w": 224,
+   "h": 276
+  },
+  "margin": {
+   "l": 78,
+   "r": 12,
+   "t": 9,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 200.5,
+     "r": 225.5,
+     "t": 8255.6,
+     "b": 8270.6,
+     "w": 24.9
+    },
+    "over": {
+     "left": -177.5,
+     "right": -111.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "GDP per capita, PPP,current international $",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.8,
+     "r": 54.4,
+     "t": 8030.6,
+     "b": 8156.4,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.8,
+     "right": -282.6,
+     "top": -84.1,
+     "bottom": -120.1
+    },
+    "ownText": "GDP per capita, PPP, current international $",
+    "sameText": true
+   }
+  ]
+ },
+ "/macro s2-real-growth": {
+  "id": "s2-real-growth",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 68,
+   "r": 325,
+   "w": 257,
+   "h": 275
+  },
+  "margin": {
+   "l": 45,
+   "r": 12,
+   "t": 10,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 184,
+     "r": 209,
+     "t": 10234.6,
+     "b": 10249.6,
+     "w": 24.9
+    },
+    "over": {
+     "left": -161,
+     "right": -128,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Real GDP growth, % per year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.2,
+     "r": 38.2,
+     "t": 9991.3,
+     "b": 10154.7,
+     "w": 15
+    },
+    "over": {
+     "left": -0.2,
+     "right": -298.8,
+     "top": -65.8,
+     "bottom": -100.8
+    },
+    "ownText": "Real GDP growth, % per year",
+    "sameText": true
+   }
+  ]
+ },
+ "/macro s2-macro-ranks": {
+  "id": "s2-macro-ranks",
+  "plot": false
+ },
+ "/macro s2-poverty-300": {
+  "id": "s2-poverty-300",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 84,
+   "r": 325,
+   "w": 241,
+   "h": 277
+  },
+  "margin": {
+   "l": 61,
+   "r": 13,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Survey year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 171.2,
+     "r": 237.8,
+     "t": 14356.2,
+     "b": 14371.2,
+     "w": 66.5
+    },
+    "over": {
+     "left": -148.2,
+     "right": -99.2,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Survey year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Population below $3.00a day (2021 PPP), %",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 54,
+     "t": 14127.1,
+     "b": 14260.1,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.4,
+     "right": -283,
+     "top": -80,
+     "bottom": -117
+    },
+    "ownText": "Population below $3.00 a day (2021 PPP), %",
+    "sameText": true
+   }
+  ]
+ },
+ "/macro s2-poverty-215": {
+  "id": "s2-poverty-215",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 84,
+   "r": 325,
+   "w": 241,
+   "h": 273
+  },
+  "margin": {
+   "l": 61,
+   "r": 12,
+   "t": 12,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Survey year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 171.2,
+     "r": 237.8,
+     "t": 16670.3,
+     "b": 16685.3,
+     "w": 66.5
+    },
+    "over": {
+     "left": -148.2,
+     "right": -99.2,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Survey year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Population below $2.15a day (2017 PPP), %",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 54,
+     "t": 16444.2,
+     "b": 16575.1,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.4,
+     "right": -283,
+     "top": -83,
+     "bottom": -116
+    },
+    "ownText": "Population below $2.15 a day (2017 PPP), %",
+    "sameText": true
+   }
+  ]
+ },
+ "/macro s2-gini": {
+  "id": "s2-gini",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 84,
+   "r": 325,
+   "w": 241,
+   "h": 277
+  },
+  "margin": {
+   "l": 61,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Survey year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 171.2,
+     "r": 237.8,
+     "t": 19277,
+     "b": 19292,
+     "w": 66.5
+    },
+    "over": {
+     "left": -148.2,
+     "right": -99.2,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Survey year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Gini index, 0 (equal)to 100 (unequal)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.2,
+     "r": 53.8,
+     "t": 19057.7,
+     "b": 19171,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.2,
+     "right": -283.2,
+     "top": -89.9,
+     "bottom": -126.9
+    },
+    "ownText": "Gini index, 0 (equal) to 100 (unequal)",
+    "sameText": true
+   }
+  ]
+ },
+ "/macro s2-bready-pillars": {
+  "id": "s2-bready-pillars",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 366
+  },
+  "area": {
+   "l": 172,
+   "r": 325,
+   "w": 153,
+   "h": 313
+  },
+  "margin": {
+   "l": 149,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Pillar score, 0 to 100 (100 = best)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 154.4,
+     "r": 342.6,
+     "t": 22567.7,
+     "b": 22582.7,
+     "w": 188.2
+    },
+    "over": {
+     "left": -131.4,
+     "right": 5.6,
+     "top": -345.1,
+     "bottom": -5.9
+    },
+    "ownText": "Pillar score, 0 to 100 (100 = best)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "B-READY pillar",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 38.4,
+     "t": 22345.3,
+     "b": 22429,
+     "w": 15
+    },
+    "over": {
+     "left": -0.4,
+     "right": -298.6,
+     "top": -122.6,
+     "bottom": -159.6
+    },
+    "ownText": "B-READY pillar",
+    "sameText": true
+   }
+  ]
+ },
+ "/macro s2-bready-topics": {
+  "id": "s2-bready-topics",
+  "plot": false
+ },
+ "/macro s2-doing-business": {
+  "id": "s2-doing-business",
+  "plot": false
+ },
+ "/macro s2-wgi-radar": {
+  "id": "s2-wgi-radar",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatterpolar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 380
+  },
+  "area": null,
+  "margin": {
+   "l": 8,
+   "r": 8,
+   "t": 8,
+   "b": 8
+  },
+  "titles": []
+ },
+ "/macro s2-wgi-ranks": {
+  "id": "s2-wgi-ranks",
+  "plot": false
+ },
+ "/macro s2-wgi-rule-of-law": {
+  "id": "s2-wgi-rule-of-law",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 84,
+   "r": 325,
+   "w": 241,
+   "h": 277
+  },
+  "margin": {
+   "l": 61,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 192,
+     "r": 217,
+     "t": 34205.2,
+     "b": 34220.2,
+     "w": 24.9
+    },
+    "over": {
+     "left": -169,
+     "right": -120,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Rule of Law score, 0(worst) to 100 (best)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 54,
+     "t": 33984.4,
+     "b": 34100.9,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.4,
+     "right": -283,
+     "top": -88.3,
+     "bottom": -125.3
+    },
+    "ownText": "Rule of Law score, 0 (worst) to 100 (best)",
+    "sameText": true
+   }
+  ]
+ },
+ "/macro s2-cpi-trend": {
+  "id": "s2-cpi-trend",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 84,
+   "r": 325,
+   "w": 241,
+   "h": 277
+  },
+  "margin": {
+   "l": 61,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 192,
+     "r": 217,
+     "t": 36956,
+     "b": 36971,
+     "w": 24.9
+    },
+    "over": {
+     "left": -169,
+     "right": -120,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "CPI score, 0 (highlycorrupt) to 100 (very clean)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 54,
+     "t": 36715.6,
+     "b": 36871.2,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.4,
+     "right": -283,
+     "top": -68.7,
+     "bottom": -105.7
+    },
+    "ownText": "CPI score, 0 (highly corrupt) to 100 (very clean)",
+    "sameText": true
+   }
+  ]
+ },
+ "/macro s2-cpi-ranks": {
+  "id": "s2-cpi-ranks",
+  "plot": false
+ },
+ "/macro s2-lpi-components": {
+  "id": "s2-lpi-components",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 694
+  },
+  "area": {
+   "l": 178,
+   "r": 325,
+   "w": 147,
+   "h": 641
+  },
+  "margin": {
+   "l": 155,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "LPI score, 1 (low) to 5 (high)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 172,
+     "r": 331,
+     "t": 40980.6,
+     "b": 40995.6,
+     "w": 159.1
+    },
+    "over": {
+     "left": -149,
+     "right": -6,
+     "top": -673.1,
+     "bottom": -5.9
+    },
+    "ownText": "LPI score, 1 (low) to 5 (high)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "LPI component",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 24.1,
+     "r": 39.1,
+     "t": 40593.6,
+     "b": 40678.5,
+     "w": 15
+    },
+    "over": {
+     "left": -1.1,
+     "right": -297.9,
+     "top": -286,
+     "bottom": -323
+    },
+    "ownText": "LPI component",
+    "sameText": true
+   }
+  ]
+ },
+ "/macro s2-lpi-ranks": {
+  "id": "s2-lpi-ranks",
+  "plot": false
+ },
+ "/macro s2-lpi-trend": {
+  "id": "s2-lpi-trend",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 87,
+   "r": 325,
+   "w": 238,
+   "h": 277
+  },
+  "margin": {
+   "l": 64,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "LPI edition (year)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 157.8,
+     "r": 254.3,
+     "t": 45369,
+     "b": 45384,
+     "w": 96.5
+    },
+    "over": {
+     "left": -134.8,
+     "right": -82.8,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "LPI edition (year)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "LPI overall score,1 (low) to 5 (high)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.8,
+     "r": 54.4,
+     "t": 45156.5,
+     "b": 45256.3,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.8,
+     "right": -282.6,
+     "top": -96.6,
+     "bottom": -133.6
+    },
+    "ownText": "LPI overall score, 1 (low) to 5 (high)",
+    "sameText": true
+   }
+  ]
+ },
+ "/macro s2-index-ranks": {
+  "id": "s2-index-ranks",
+  "plot": false
+ },
+ "/trade s3-openness": {
+  "id": "s3-openness",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 89,
+   "r": 325,
+   "w": 236,
+   "h": 277
+  },
+  "margin": {
+   "l": 66,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 194.5,
+     "r": 219.5,
+     "t": 3464.2,
+     "b": 3479.2,
+     "w": 24.9
+    },
+    "over": {
+     "left": -171.5,
+     "right": -117.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "(Exports + imports of goodsand services) / GDP, %",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.3,
+     "r": 53.9,
+     "t": 3222.4,
+     "b": 3380.7,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.3,
+     "right": -283.1,
+     "top": -67.3,
+     "bottom": -104.3
+    },
+    "ownText": "(Exports + imports of goods and services) / GDP, %",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-openness-rank": {
+  "id": "s3-openness-rank",
+  "plot": false
+ },
+ "/trade s3-exports-imports-gdp": {
+  "id": "s3-exports-imports-gdp",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 69,
+   "r": 325,
+   "w": 256,
+   "h": 277
+  },
+  "margin": {
+   "l": 46,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 184.5,
+     "r": 209.5,
+     "t": 6014.7,
+     "b": 6029.7,
+     "w": 24.9
+    },
+    "over": {
+     "left": -161.5,
+     "right": -127.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "% of GDP",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 24,
+     "r": 39,
+     "t": 5824.8,
+     "b": 5879.4,
+     "w": 15
+    },
+    "over": {
+     "left": -1,
+     "right": -298,
+     "top": -119.2,
+     "bottom": -156.2
+    },
+    "ownText": "% of GDP",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-goods-balance": {
+  "id": "s3-goods-balance",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 68,
+   "r": 325,
+   "w": 257,
+   "h": 277
+  },
+  "margin": {
+   "l": 45,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 184,
+     "r": 209,
+     "t": 8865.7,
+     "b": 8880.7,
+     "w": 24.9
+    },
+    "over": {
+     "left": -161,
+     "right": -128,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Billion current US dollars",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.2,
+     "r": 38.2,
+     "t": 8633.3,
+     "b": 8772.8,
+     "w": 15
+    },
+    "over": {
+     "left": -0.2,
+     "right": -298.8,
+     "top": -76.8,
+     "bottom": -113.8
+    },
+    "ownText": "Billion current US dollars",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-services-balance": {
+  "id": "s3-services-balance",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 69,
+   "r": 325,
+   "w": 256,
+   "h": 277
+  },
+  "margin": {
+   "l": 46,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 184.5,
+     "r": 209.5,
+     "t": 10109,
+     "b": 10124,
+     "w": 24.9
+    },
+    "over": {
+     "left": -161.5,
+     "right": -127.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Billion current US dollars",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 24.1,
+     "r": 39.1,
+     "t": 9876.7,
+     "b": 10016.2,
+     "w": 15
+    },
+    "over": {
+     "left": -1.1,
+     "right": -297.9,
+     "top": -76.8,
+     "bottom": -113.8
+    },
+    "ownText": "Billion current US dollars",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-goods-balance-peers": {
+  "id": "s3-goods-balance-peers",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 91,
+   "r": 325,
+   "w": 234,
+   "h": 277
+  },
+  "margin": {
+   "l": 68,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 195.5,
+     "r": 220.5,
+     "t": 11329.5,
+     "b": 11344.5,
+     "w": 24.9
+    },
+    "over": {
+     "left": -172.5,
+     "right": -116.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Net trade in goods, % ofGDP (negative = deficit)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.8,
+     "r": 54.4,
+     "t": 11097.9,
+     "b": 11235.9,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.8,
+     "right": -282.6,
+     "top": -77.5,
+     "bottom": -114.5
+    },
+    "ownText": "Net trade in goods, % of GDP (negative = deficit)",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-services-balance-peers": {
+  "id": "s3-services-balance-peers",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 89,
+   "r": 325,
+   "w": 236,
+   "h": 277
+  },
+  "margin": {
+   "l": 66,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 194.5,
+     "r": 219.5,
+     "t": 12512.6,
+     "b": 12527.6,
+     "w": 24.9
+    },
+    "over": {
+     "left": -171.5,
+     "right": -117.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Services exports minus imports,% of GDP (negative = deficit)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.3,
+     "r": 53.9,
+     "t": 12259.3,
+     "b": 12440.7,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.3,
+     "right": -283.1,
+     "top": -55.8,
+     "bottom": -92.8
+    },
+    "ownText": "Services exports minus imports, % of GDP (negative = deficit)",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-current-account": {
+  "id": "s3-current-account",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 91,
+   "r": 325,
+   "w": 234,
+   "h": 274
+  },
+  "margin": {
+   "l": 68,
+   "r": 12,
+   "t": 11,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 195.5,
+     "r": 220.5,
+     "t": 13681.9,
+     "b": 13696.9,
+     "w": 24.9
+    },
+    "over": {
+     "left": -172.5,
+     "right": -116.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Current accountbalance, % of GDP",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.8,
+     "r": 54.4,
+     "t": 13467.9,
+     "b": 13573.6,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.8,
+     "right": -282.6,
+     "top": -95.1,
+     "bottom": -129.1
+    },
+    "ownText": "Current account balance, % of GDP",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-export-structure": {
+  "id": "s3-export-structure",
+  "plot": true,
+  "orientation": "v",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 74,
+   "r": 325,
+   "w": 251,
+   "h": 277
+  },
+  "margin": {
+   "l": 51,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 187,
+     "r": 212,
+     "t": 16207,
+     "b": 16222,
+     "w": 24.9
+    },
+    "over": {
+     "left": -164,
+     "right": -125,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Share of goods exports, %",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.9,
+     "r": 38.9,
+     "t": 15969.5,
+     "b": 16119.4,
+     "w": 15
+    },
+    "over": {
+     "left": -0.9,
+     "right": -298.1,
+     "top": -71.6,
+     "bottom": -108.6
+    },
+    "ownText": "Share of goods exports, %",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-top-exports": {
+  "id": "s3-top-exports",
+  "plot": false
+ },
+ "/trade s3-import-structure": {
+  "id": "s3-import-structure",
+  "plot": true,
+  "orientation": "v",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 74,
+   "r": 325,
+   "w": 251,
+   "h": 277
+  },
+  "margin": {
+   "l": 51,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 187,
+     "r": 212,
+     "t": 19509.5,
+     "b": 19524.5,
+     "w": 24.9
+    },
+    "over": {
+     "left": -164,
+     "right": -125,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Share of goods imports, %",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.9,
+     "r": 38.9,
+     "t": 19271.7,
+     "b": 19422,
+     "w": 15
+    },
+    "over": {
+     "left": -0.9,
+     "right": -298.1,
+     "top": -71.3,
+     "bottom": -108.3
+    },
+    "ownText": "Share of goods imports, %",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-top-imports": {
+  "id": "s3-top-imports",
+  "plot": false
+ },
+ "/trade s3-export-partners": {
+  "id": "s3-export-partners",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 700
+  },
+  "area": {
+   "l": 137,
+   "r": 325,
+   "w": 188,
+   "h": 647
+  },
+  "margin": {
+   "l": 114,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Share of Senegal's goods exports, %",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 126.8,
+     "r": 335.2,
+     "t": 24920.2,
+     "b": 24935.2,
+     "w": 208.4
+    },
+    "over": {
+     "left": -103.8,
+     "right": -1.8,
+     "top": -679.1,
+     "bottom": -5.9
+    },
+    "ownText": "Share of Senegal's goods exports, %",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Partner (ranked by BACIexports in the latest year)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.7,
+     "r": 54.3,
+     "t": 24500.3,
+     "b": 24644.9,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.7,
+     "right": -282.7,
+     "top": -259.2,
+     "bottom": -296.2
+    },
+    "ownText": "Partner (ranked by BACI exports in the latest year)",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-import-partners": {
+  "id": "s3-import-partners",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 700
+  },
+  "area": {
+   "l": 181,
+   "r": 325,
+   "w": 144,
+   "h": 647
+  },
+  "margin": {
+   "l": 158,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Share of Senegal's goods imports, %",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 148.5,
+     "r": 357.5,
+     "t": 26627.9,
+     "b": 26642.9,
+     "w": 208.9
+    },
+    "over": {
+     "left": -125.5,
+     "right": 20.5,
+     "top": -679.1,
+     "bottom": -5.9
+    },
+    "ownText": "Share of Senegal's goods imports, %",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Partner (ranked by BACIimports in the latest year)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.3,
+     "r": 53.9,
+     "t": 26207.7,
+     "b": 26352.8,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.3,
+     "right": -283.1,
+     "top": -259,
+     "bottom": -296
+    },
+    "ownText": "Partner (ranked by BACI imports in the latest year)",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-partner-shares": {
+  "id": "s3-partner-shares",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 84,
+   "r": 324,
+   "w": 240,
+   "h": 277
+  },
+  "margin": {
+   "l": 61,
+   "r": 14,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 191.5,
+     "r": 216.5,
+     "t": 28308.1,
+     "b": 28323.1,
+     "w": 24.9
+    },
+    "over": {
+     "left": -168.5,
+     "right": -120.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Share of Senegal'sgoods exports, %",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.8,
+     "r": 54.4,
+     "t": 28092.5,
+     "b": 28198.5,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.8,
+     "right": -282.6,
+     "top": -93.5,
+     "bottom": -130.5
+    },
+    "ownText": "Share of Senegal's goods exports, %",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-export-destinations-blocs": {
+  "id": "s3-export-destinations-blocs",
+  "plot": true,
+  "orientation": "v",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 89,
+   "r": 325,
+   "w": 236,
+   "h": 277
+  },
+  "margin": {
+   "l": 66,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 194.5,
+     "r": 219.5,
+     "t": 29656.3,
+     "b": 29671.3,
+     "w": 24.9
+    },
+    "over": {
+     "left": -171.5,
+     "right": -117.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Share of Senegal'sgoods exports, %",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.3,
+     "r": 53.9,
+     "t": 29440.8,
+     "b": 29546.7,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.3,
+     "right": -283.1,
+     "top": -93.5,
+     "bottom": -130.5
+    },
+    "ownText": "Share of Senegal's goods exports, %",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-partner-hhi-exports": {
+  "id": "s3-partner-hhi-exports",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 87,
+   "r": 324,
+   "w": 237,
+   "h": 277
+  },
+  "margin": {
+   "l": 64,
+   "r": 14,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 193,
+     "r": 218,
+     "t": 32173.5,
+     "b": 32188.5,
+     "w": 24.9
+    },
+    "over": {
+     "left": -170,
+     "right": -119,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Herfindahl-Hirschman index of exportdestinations (0 = fully spread, 1 = one partner)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.8,
+     "r": 54.4,
+     "t": 31879.8,
+     "b": 32142,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.8,
+     "right": -282.6,
+     "top": -15.4,
+     "bottom": -52.4
+    },
+    "ownText": "Herfindahl-Hirschman index of export destinations (0 = fully spread, 1 = one partner)",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-partner-hhi-imports": {
+  "id": "s3-partner-hhi-imports",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 94,
+   "r": 324,
+   "w": 230,
+   "h": 277
+  },
+  "margin": {
+   "l": 71,
+   "r": 14,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 196.5,
+     "r": 221.5,
+     "t": 33756.3,
+     "b": 33771.3,
+     "w": 24.9
+    },
+    "over": {
+     "left": -173.5,
+     "right": -115.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Herfindahl-Hirschman index of importsources (0 = fully spread, 1 = one partner)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 24.2,
+     "r": 54.8,
+     "t": 33474.9,
+     "b": 33712.6,
+     "w": 30.6
+    },
+    "over": {
+     "left": -1.2,
+     "right": -282.2,
+     "top": -27.6,
+     "bottom": -64.6
+    },
+    "ownText": "Herfindahl-Hirschman index of import sources (0 = fully spread, 1 = one partner)",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-concentration-table": {
+  "id": "s3-concentration-table",
+  "plot": false
+ },
+ "/trade s3-composition-shift-table": {
+  "id": "s3-composition-shift-table",
+  "plot": false
+ },
+ "/trade s3-commodity-shift": {
+  "id": "s3-commodity-shift",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 89,
+   "r": 324,
+   "w": 235,
+   "h": 274
+  },
+  "margin": {
+   "l": 66,
+   "r": 14,
+   "t": 11,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 194,
+     "r": 219,
+     "t": 40726.7,
+     "b": 40741.7,
+     "w": 24.9
+    },
+    "over": {
+     "left": -171,
+     "right": -118,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Manufactures shareof goods exports, %",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.3,
+     "r": 53.9,
+     "t": 40508.6,
+     "b": 40622.5,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.3,
+     "right": -283.1,
+     "top": -91,
+     "bottom": -125
+    },
+    "ownText": "Manufactures share of goods exports, %",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-services-share": {
+  "id": "s3-services-share",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 84,
+   "r": 325,
+   "w": 241,
+   "h": 277
+  },
+  "margin": {
+   "l": 61,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 192,
+     "r": 217,
+     "t": 42530.7,
+     "b": 42545.7,
+     "w": 24.9
+    },
+    "over": {
+     "left": -169,
+     "right": -120,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Services exports / (goods+ services exports), %",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 54,
+     "t": 42295.9,
+     "b": 42440.3,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.4,
+     "right": -283,
+     "top": -74.3,
+     "bottom": -111.3
+    },
+    "ownText": "Services exports / (goods + services exports), %",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-fuel-export-share": {
+  "id": "s3-fuel-export-share",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 84,
+   "r": 325,
+   "w": 241,
+   "h": 277
+  },
+  "margin": {
+   "l": 61,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 192,
+     "r": 217,
+     "t": 43680.7,
+     "b": 43695.7,
+     "w": 24.9
+    },
+    "over": {
+     "left": -169,
+     "right": -120,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Share of totalgoods exports, %",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 54,
+     "t": 43468.6,
+     "b": 43567.7,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.4,
+     "right": -283,
+     "top": -96.9,
+     "bottom": -133.9
+    },
+    "ownText": "Share of total goods exports, %",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-fuel-exports-comtrade": {
+  "id": "s3-fuel-exports-comtrade",
+  "plot": true,
+  "orientation": "v",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 77,
+   "r": 325,
+   "w": 248,
+   "h": 277
+  },
+  "margin": {
+   "l": 54,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 188.5,
+     "r": 213.5,
+     "t": 44944.7,
+     "b": 44959.7,
+     "w": 24.9
+    },
+    "over": {
+     "left": -165.5,
+     "right": -123.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Billion currentUS dollars, FOB",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.3,
+     "r": 53.9,
+     "t": 44737.8,
+     "b": 44826.5,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.3,
+     "right": -283.1,
+     "top": -102.1,
+     "bottom": -139.1
+    },
+    "ownText": "Billion current US dollars, FOB",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-structure-2025-comtrade": {
+  "id": "s3-structure-2025-comtrade",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 468
+  },
+  "area": {
+   "l": 162,
+   "r": 325,
+   "w": 163,
+   "h": 415
+  },
+  "margin": {
+   "l": 139,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Share of goods exports, %",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 168.6,
+     "r": 318.4,
+     "t": 46561.4,
+     "b": 46576.4,
+     "w": 149.9
+    },
+    "over": {
+     "left": -145.6,
+     "right": -18.6,
+     "top": -447.1,
+     "bottom": -5.9
+    },
+    "ownText": "Share of goods exports, %",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Broad product group",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 24.1,
+     "r": 39.1,
+     "t": 46271,
+     "b": 46388.6,
+     "w": 15
+    },
+    "over": {
+     "left": -1.1,
+     "right": -297.9,
+     "top": -156.7,
+     "bottom": -193.7
+    },
+    "ownText": "Broad product group",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade s3-baci-vs-wdi": {
+  "id": "s3-baci-vs-wdi",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 67,
+   "r": 325,
+   "w": 258,
+   "h": 277
+  },
+  "margin": {
+   "l": 44,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 183.5,
+     "r": 208.5,
+     "t": 49168,
+     "b": 49183,
+     "w": 24.9
+    },
+    "over": {
+     "left": -160.5,
+     "right": -128.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Billion current US dollars",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.8,
+     "r": 38.8,
+     "t": 48935.6,
+     "b": 49075.1,
+     "w": 15
+    },
+    "over": {
+     "left": -0.8,
+     "right": -298.2,
+     "top": -76.8,
+     "bottom": -113.8
+    },
+    "ownText": "Billion current US dollars",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade gravity-coefficients": {
+  "id": "gravity-coefficients",
+  "plot": false
+ },
+ "/trade gravity-predicted-vs-observed": {
+  "id": "gravity-predicted-vs-observed",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 360
+  },
+  "area": {
+   "l": 106,
+   "r": 325,
+   "w": 219,
+   "h": 307
+  },
+  "margin": {
+   "l": 83,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Predicted exports from the gravity model, US$ million (log scale)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 32.7,
+     "r": 398.3,
+     "t": 57520.9,
+     "b": 57535.9,
+     "w": 365.7
+    },
+    "over": {
+     "left": -9.7,
+     "right": 61.3,
+     "top": -339.1,
+     "bottom": -5.9
+    },
+    "ownText": "Predicted exports from the gravity model, US$ million (log scale)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Observed exports to partner,US$ million (log scale), 2024",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.9,
+     "r": 54.5,
+     "t": 57261.6,
+     "b": 57425,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.9,
+     "right": -282.5,
+     "top": -79.8,
+     "bottom": -116.8
+    },
+    "ownText": "Observed exports to partner, US$ million (log scale), 2024",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade gravity-distance-scatter": {
+  "id": "gravity-distance-scatter",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 360
+  },
+  "area": {
+   "l": 106,
+   "r": 325,
+   "w": 219,
+   "h": 307
+  },
+  "margin": {
+   "l": 83,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Great-circle distance from Dakar to partner capital, km (log scale)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 29.5,
+     "r": 401.5,
+     "t": 60027.3,
+     "b": 60042.3,
+     "w": 372
+    },
+    "over": {
+     "left": -6.5,
+     "right": 64.5,
+     "top": -339.1,
+     "bottom": -5.9
+    },
+    "ownText": "Great-circle distance from Dakar to partner capital, km (log scale)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Senegal's exports to partner,US$ million (log scale), 2024",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.9,
+     "r": 54.5,
+     "t": 59768,
+     "b": 59931.4,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.9,
+     "right": -282.5,
+     "top": -79.8,
+     "bottom": -116.8
+    },
+    "ownText": "Senegal's exports to partner, US$ million (log scale), 2024",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade gravity-distance-elasticity-by-year": {
+  "id": "gravity-distance-elasticity-by-year",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 94,
+   "r": 325,
+   "w": 231,
+   "h": 274
+  },
+  "margin": {
+   "l": 71,
+   "r": 13,
+   "t": 11,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 197,
+     "r": 222,
+     "t": 65345.1,
+     "b": 65360.1,
+     "w": 24.9
+    },
+    "over": {
+     "left": -174,
+     "right": -115,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Coefficient on log distance(elasticity, unitless)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 24.1,
+     "r": 54.7,
+     "t": 65108,
+     "b": 65259.9,
+     "w": 30.6
+    },
+    "over": {
+     "left": -1.1,
+     "right": -282.3,
+     "top": -72.1,
+     "bottom": -106.1
+    },
+    "ownText": "Coefficient on log distance (elasticity, unitless)",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade gravity-partner-residuals": {
+  "id": "gravity-partner-residuals",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 900
+  },
+  "area": {
+   "l": 95,
+   "r": 325,
+   "w": 230,
+   "h": 847
+  },
+  "margin": {
+   "l": 72,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Observed / predicted exports (ratio, log scale)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 79.6,
+     "r": 340.4,
+     "t": 69166.4,
+     "b": 69181.4,
+     "w": 260.8
+    },
+    "over": {
+     "left": -56.6,
+     "right": 3.4,
+     "top": -879.1,
+     "bottom": -5.9
+    },
+    "ownText": "Observed / predicted exports (ratio, log scale)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Partner (ISO3 code), ranked bythe size-and-distance ratio",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.2,
+     "r": 53.8,
+     "t": 68631,
+     "b": 68806.7,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.2,
+     "right": -283.2,
+     "top": -343.7,
+     "bottom": -380.7
+    },
+    "ownText": "Partner (ISO3 code), ranked by the size-and-distance ratio",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade gravity-peer-distance-elasticity": {
+  "id": "gravity-peer-distance-elasticity",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 530
+  },
+  "area": {
+   "l": 157,
+   "r": 325,
+   "w": 168,
+   "h": 477
+  },
+  "margin": {
+   "l": 134,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Distance elasticity of exports (coefficient on log distance, unitless)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 52.4,
+     "r": 429.6,
+     "t": 72548.8,
+     "b": 72563.8,
+     "w": 377.2
+    },
+    "over": {
+     "left": -29.4,
+     "right": 92.6,
+     "top": -509.1,
+     "bottom": -5.9
+    },
+    "ownText": "Distance elasticity of exports (coefficient on log distance, unitless)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Exporter",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.2,
+     "r": 38.2,
+     "t": 72262.1,
+     "b": 72310.3,
+     "w": 15
+    },
+    "over": {
+     "left": -0.2,
+     "right": -298.8,
+     "top": -222.4,
+     "bottom": -259.4
+    },
+    "ownText": "Exporter",
+    "sameText": true
+   }
+  ]
+ },
+ "/comparative-advantage s4-rca-heatmap": {
+  "id": "s4-rca-heatmap",
+  "plot": true,
+  "orientation": null,
+  "traceType": "heatmap",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 1074
+  },
+  "area": {
+   "l": 163,
+   "r": 325,
+   "w": 162,
+   "h": 872
+  },
+  "margin": {
+   "l": 140,
+   "r": 12,
+   "t": 131,
+   "b": 71
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Country",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 221.4,
+     "r": 266.6,
+     "t": 6200.7,
+     "b": 6215.7,
+     "w": 45.2
+    },
+    "over": {
+     "left": -198.4,
+     "right": -70.4,
+     "top": -1049.4,
+     "bottom": -9.6
+    },
+    "ownText": "Country",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "HS 2002 chapter (RCA capped at 5 for colour)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23,
+     "r": 38,
+     "t": 5587.3,
+     "b": 5849.2,
+     "w": 15
+    },
+    "over": {
+     "left": 0,
+     "right": -299,
+     "top": -436.1,
+     "bottom": -376.1
+    },
+    "ownText": "HS 2002 chapter (RCA capped at 5 for colour)",
+    "sameText": true
+   }
+  ]
+ },
+ "/comparative-advantage s4-rca-broad-groups": {
+  "id": "s4-rca-broad-groups",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 612
+  },
+  "area": {
+   "l": 177,
+   "r": 325,
+   "w": 148,
+   "h": 559
+  },
+  "margin": {
+   "l": 154,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Balassa RCA index (1 = same share as the world)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 113.9,
+     "r": 388.1,
+     "t": 8318.2,
+     "b": 8333.2,
+     "w": 274.2
+    },
+    "over": {
+     "left": -90.9,
+     "right": 51.1,
+     "top": -591.1,
+     "bottom": -5.9
+    },
+    "ownText": "Balassa RCA index (1 = same share as the world)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Broad product group (HS 2002 chaptersgrouped as in config/product_groups.csv)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.5,
+     "r": 54.1,
+     "t": 7896,
+     "b": 8133.1,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.5,
+     "right": -282.9,
+     "top": -169,
+     "bottom": -206
+    },
+    "ownText": "Broad product group (HS 2002 chapters grouped as in config/product_groups.csv)",
+    "sameText": true
+   }
+  ]
+ },
+ "/comparative-advantage s4-top5-rca": {
+  "id": "s4-top5-rca",
+  "plot": false
+ },
+ "/comparative-advantage s4-chapter-detail": {
+  "id": "s4-chapter-detail",
+  "plot": false
+ },
+ "/comparative-advantage s4-top5-peers": {
+  "id": "s4-top5-peers",
+  "plot": false
+ },
+ "/comparative-advantage s4-rca-senegal-trend": {
+  "id": "s4-rca-senegal-trend",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 84,
+   "r": 324,
+   "w": 240,
+   "h": 277
+  },
+  "margin": {
+   "l": 61,
+   "r": 14,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 191.5,
+     "r": 216.5,
+     "t": 17564.6,
+     "b": 17579.6,
+     "w": 24.9
+    },
+    "over": {
+     "left": -168.5,
+     "right": -120.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Balassa RCA index (1 =same share as the world)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.5,
+     "r": 54.1,
+     "t": 17331.1,
+     "b": 17472.9,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.5,
+     "right": -282.9,
+     "top": -75.6,
+     "bottom": -112.6
+    },
+    "ownText": "Balassa RCA index (1 = same share as the world)",
+    "sameText": true
+   }
+  ]
+ },
+ "/comparative-advantage s4-rca-shift-table": {
+  "id": "s4-rca-shift-table",
+  "plot": false
+ },
+ "/comparative-advantage s4-rca-fuels-effect": {
+  "id": "s4-rca-fuels-effect",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 580
+  },
+  "area": {
+   "l": 262,
+   "r": 326,
+   "w": 64,
+   "h": 527
+  },
+  "margin": {
+   "l": 239,
+   "r": 11,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Balassa RCA index (1 = same share as the world)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 156.9,
+     "r": 431.1,
+     "t": 22143.8,
+     "b": 22158.8,
+     "w": 274.2
+    },
+    "over": {
+     "left": -133.9,
+     "right": 94.1,
+     "top": -559.1,
+     "bottom": -5.9
+    },
+    "ownText": "Balassa RCA index (1 = same share as the world)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "HS 2002 chapter (Senegal's tenlargest non-fuel export chapters)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23,
+     "r": 53.6,
+     "t": 21762.6,
+     "b": 21949.8,
+     "w": 30.6
+    },
+    "over": {
+     "left": 0,
+     "right": -283.4,
+     "top": -177.9,
+     "bottom": -214.9
+    },
+    "ownText": "HS 2002 chapter (Senegal's ten largest non-fuel export chapters)",
+    "sameText": true
+   }
+  ]
+ },
+ "/comparative-advantage s4-capital-per-worker": {
+  "id": "s4-capital-per-worker",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 300
+  },
+  "area": {
+   "l": 199,
+   "r": 322,
+   "w": 123,
+   "h": 247
+  },
+  "margin": {
+   "l": 176,
+   "r": 16,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Capital stock per person engaged, 2021 US$ at current PPPs",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 88.5,
+     "r": 432.5,
+     "t": 26080.8,
+     "b": 26095.8,
+     "w": 344
+    },
+    "over": {
+     "left": -65.5,
+     "right": 95.5,
+     "top": -279.1,
+     "bottom": -5.9
+    },
+    "ownText": "Capital stock per person engaged, 2021 US$ at current PPPs",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Measure (one bar per economy,pick others with the switcher)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 54,
+     "t": 25843.8,
+     "b": 26022.7,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.4,
+     "right": -283,
+     "top": -42.1,
+     "bottom": -79.1
+    },
+    "ownText": "Measure (one bar per economy, pick others with the switcher)",
+    "sameText": true
+   }
+  ]
+ },
+ "/comparative-advantage s4-capital-per-worker-trend": {
+  "id": "s4-capital-per-worker-trend",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 91,
+   "r": 325,
+   "w": 234,
+   "h": 277
+  },
+  "margin": {
+   "l": 68,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 195.5,
+     "r": 220.5,
+     "t": 27563.9,
+     "b": 27578.9,
+     "w": 24.9
+    },
+    "over": {
+     "left": -172.5,
+     "right": -116.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Capital stock per personengaged, index (2003 = 100)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.8,
+     "r": 54.4,
+     "t": 27319.3,
+     "b": 27483.3,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.8,
+     "right": -282.6,
+     "top": -64.5,
+     "bottom": -101.5
+    },
+    "ownText": "Capital stock per person engaged, index (2003 = 100)",
+    "sameText": true
+   }
+  ]
+ },
+ "/comparative-advantage s4-abundance-ratios": {
+  "id": "s4-abundance-ratios",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 366
+  },
+  "area": {
+   "l": 257,
+   "r": 325,
+   "w": 68,
+   "h": 313
+  },
+  "margin": {
+   "l": 234,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "(Country share of world factor) / (country share of world GDP), ratio",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 99.5,
+     "r": 482.5,
+     "t": 28916.3,
+     "b": 28931.3,
+     "w": 383.1
+    },
+    "over": {
+     "left": -76.5,
+     "right": 145.5,
+     "top": -345.1,
+     "bottom": -5.9
+    },
+    "ownText": "(Country share of world factor) / (country share of world GDP), ratio",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Factor",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.6,
+     "r": 38.6,
+     "t": 28717.8,
+     "b": 28753.7,
+     "w": 15
+    },
+    "over": {
+     "left": -0.6,
+     "right": -298.4,
+     "top": -146.6,
+     "bottom": -183.6
+    },
+    "ownText": "Factor",
+    "sameText": true
+   }
+  ]
+ },
+ "/comparative-advantage s4-resource-rents": {
+  "id": "s4-resource-rents",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 82,
+   "r": 325,
+   "w": 243,
+   "h": 277
+  },
+  "margin": {
+   "l": 59,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 191,
+     "r": 216,
+     "t": 30343,
+     "b": 30358,
+     "w": 24.9
+    },
+    "over": {
+     "left": -168,
+     "right": -121,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Total natural resourcerents, % of GDP",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.3,
+     "r": 53.9,
+     "t": 30118.9,
+     "b": 30242,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.3,
+     "right": -283.1,
+     "top": -85,
+     "bottom": -122
+    },
+    "ownText": "Total natural resource rents, % of GDP",
+    "sameText": true
+   }
+  ]
+ },
+ "/comparative-advantage s4-fuel-share": {
+  "id": "s4-fuel-share",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 84,
+   "r": 324,
+   "w": 240,
+   "h": 277
+  },
+  "margin": {
+   "l": 61,
+   "r": 14,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 191.5,
+     "r": 216.5,
+     "t": 31933.6,
+     "b": 31948.6,
+     "w": 24.9
+    },
+    "over": {
+     "left": -168.5,
+     "right": -120.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "HS 27 exports / totalgoods exports, %",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 54,
+     "t": 31713.2,
+     "b": 31828.9,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.4,
+     "right": -283,
+     "top": -88.6,
+     "bottom": -125.6
+    },
+    "ownText": "HS 27 exports / total goods exports, %",
+    "sameText": true
+   }
+  ]
+ },
+ "/comparative-advantage s4-endowments-table": {
+  "id": "s4-endowments-table",
+  "plot": false
+ },
+ "/value-chains s5-value-added-vs-gross": {
+  "id": "s5-value-added-vs-gross",
+  "plot": true,
+  "orientation": "v",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 85,
+   "r": 325,
+   "w": 240,
+   "h": 277
+  },
+  "margin": {
+   "l": 62,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 192.5,
+     "r": 217.5,
+     "t": 4014.5,
+     "b": 4029.5,
+     "w": 24.9
+    },
+    "over": {
+     "left": -169.5,
+     "right": -119.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "USD million, current prices",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 38.4,
+     "t": 3776.3,
+     "b": 3927.5,
+     "w": 15
+    },
+    "over": {
+     "left": -0.4,
+     "right": -298.6,
+     "top": -70.9,
+     "bottom": -107.9
+    },
+    "ownText": "USD million, current prices",
+    "sameText": true
+   }
+  ]
+ },
+ "/value-chains s5-foreign-content-share": {
+  "id": "s5-foreign-content-share",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 84,
+   "r": 325,
+   "w": 241,
+   "h": 277
+  },
+  "margin": {
+   "l": 61,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 192,
+     "r": 217,
+     "t": 5482.5,
+     "b": 5497.5,
+     "w": 24.9
+    },
+    "over": {
+     "left": -169,
+     "right": -120,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Foreign value added,% of gross exports",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.5,
+     "r": 54.1,
+     "t": 5260.8,
+     "b": 5379,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.5,
+     "right": -282.9,
+     "top": -87.4,
+     "bottom": -124.4
+    },
+    "ownText": "Foreign value added, % of gross exports",
+    "sameText": true
+   }
+  ]
+ },
+ "/value-chains s5-sectors-foreign-content": {
+  "id": "s5-sectors-foreign-content",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 580
+  },
+  "area": {
+   "l": 262,
+   "r": 326,
+   "w": 64,
+   "h": 527
+  },
+  "margin": {
+   "l": 239,
+   "r": 11,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Percent",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 272.2,
+     "r": 315.8,
+     "t": 7258.3,
+     "b": 7273.3,
+     "w": 43.6
+    },
+    "over": {
+     "left": -249.2,
+     "right": -21.2,
+     "top": -559.1,
+     "bottom": -5.9
+    },
+    "ownText": "Percent",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Exporting industry (TiVA)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23,
+     "r": 38,
+     "t": 6899.7,
+     "b": 7041.8,
+     "w": 15
+    },
+    "over": {
+     "left": 0,
+     "right": -299,
+     "top": -200.5,
+     "bottom": -237.5
+    },
+    "ownText": "Exporting industry (TiVA)",
+    "sameText": true
+   }
+  ]
+ },
+ "/value-chains s5-participation-sen-civ": {
+  "id": "s5-participation-sen-civ",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 69,
+   "r": 325,
+   "w": 256,
+   "h": 277
+  },
+  "margin": {
+   "l": 46,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 184.5,
+     "r": 209.5,
+     "t": 10431.6,
+     "b": 10446.6,
+     "w": 24.9
+    },
+    "over": {
+     "left": -161.5,
+     "right": -127.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Percent of gross exports",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 24.1,
+     "r": 39.1,
+     "t": 10199.6,
+     "b": 10338.5,
+     "w": 15
+    },
+    "over": {
+     "left": -1.1,
+     "right": -297.9,
+     "top": -77,
+     "bottom": -114
+    },
+    "ownText": "Percent of gross exports",
+    "sameText": true
+   }
+  ]
+ },
+ "/value-chains s5-rank-table": {
+  "id": "s5-rank-table",
+  "plot": false
+ },
+ "/value-chains s5-ssa-participation": {
+  "id": "s5-ssa-participation",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 510
+  },
+  "area": {
+   "l": 262,
+   "r": 326,
+   "w": 64,
+   "h": 457
+  },
+  "margin": {
+   "l": 239,
+   "r": 11,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Percent of gross exports",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 224.5,
+     "r": 363.5,
+     "t": 13779.1,
+     "b": 13794.1,
+     "w": 139
+    },
+    "over": {
+     "left": -201.5,
+     "right": 26.5,
+     "top": -489.1,
+     "bottom": -5.9
+    },
+    "ownText": "Percent of gross exports",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Measure",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23,
+     "r": 38,
+     "t": 13502.3,
+     "b": 13550.8,
+     "w": 15
+    },
+    "over": {
+     "left": 0,
+     "right": -299,
+     "top": -212.3,
+     "bottom": -249.3
+    },
+    "ownText": "Measure",
+    "sameText": true
+   }
+  ]
+ },
+ "/value-chains s5-eora-peers": {
+  "id": "s5-eora-peers",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 84,
+   "r": 325,
+   "w": 241,
+   "h": 277
+  },
+  "margin": {
+   "l": 61,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 192,
+     "r": 217,
+     "t": 15413.3,
+     "b": 15428.3,
+     "w": 24.9
+    },
+    "over": {
+     "left": -169,
+     "right": -120,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "GVC participation (backward +forward), % of gross exports",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 54,
+     "t": 15164,
+     "b": 15337.4,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.4,
+     "right": -283,
+     "top": -59.8,
+     "bottom": -96.8
+    },
+    "ownText": "GVC participation (backward + forward), % of gross exports",
+    "sameText": true
+   }
+  ]
+ },
+ "/value-chains s5-eora-peers-split": {
+  "id": "s5-eora-peers-split",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 176,
+   "r": 325,
+   "w": 149,
+   "h": 277
+  },
+  "margin": {
+   "l": 153,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Percent of gross exports",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 181,
+     "r": 320,
+     "t": 17188,
+     "b": 17203,
+     "w": 139
+    },
+    "over": {
+     "left": -158,
+     "right": -17,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Percent of gross exports",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Measure",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.9,
+     "r": 38.9,
+     "t": 17001.1,
+     "b": 17049.6,
+     "w": 15
+    },
+    "over": {
+     "left": -0.9,
+     "right": -298.1,
+     "top": -122.3,
+     "bottom": -159.3
+    },
+    "ownText": "Measure",
+    "sameText": true
+   }
+  ]
+ },
+ "/value-chains s5-export-coverage": {
+  "id": "s5-export-coverage",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 84,
+   "r": 325,
+   "w": 241,
+   "h": 277
+  },
+  "margin": {
+   "l": 61,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 192,
+     "r": 217,
+     "t": 18902.1,
+     "b": 18917.1,
+     "w": 24.9
+    },
+    "over": {
+     "left": -169,
+     "right": -120,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Source gross exports / WDIexports of goods and services, %",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 54,
+     "t": 18645.1,
+     "b": 18833.9,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.4,
+     "right": -283,
+     "top": -52.1,
+     "bottom": -89.1
+    },
+    "ownText": "Source gross exports / WDI exports of goods and services, %",
+    "sameText": true
+   }
+  ]
+ },
+ "/value-chains s5-eora-gap-check": {
+  "id": "s5-eora-gap-check",
+  "plot": false
+ },
+ "/value-chains s5-forwardness-country": {
+  "id": "s5-forwardness-country",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 94,
+   "r": 325,
+   "w": 231,
+   "h": 277
+  },
+  "margin": {
+   "l": 71,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 197,
+     "r": 222,
+     "t": 23554.1,
+     "b": 23569.1,
+     "w": 24.9
+    },
+    "over": {
+     "left": -174,
+     "right": -115,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Forwardness index, -1(downstream) to 1 (upstream)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 24.1,
+     "r": 54.7,
+     "t": 23307.5,
+     "b": 23475.5,
+     "w": 30.6
+    },
+    "over": {
+     "left": -1.1,
+     "right": -282.3,
+     "top": -62.5,
+     "bottom": -99.5
+    },
+    "ownText": "Forwardness index, -1 (downstream) to 1 (upstream)",
+    "sameText": true
+   }
+  ]
+ },
+ "/value-chains s5-sources-disagree": {
+  "id": "s5-sources-disagree",
+  "plot": false
+ },
+ "/value-chains s5-forward-foreign-industries": {
+  "id": "s5-forward-foreign-industries",
+  "plot": false
+ },
+ "/value-chains s5-wb-sectors-table": {
+  "id": "s5-wb-sectors-table",
+  "plot": false
+ },
+ "/value-chains s5-forwardness-sectors": {
+  "id": "s5-forwardness-sectors",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 766
+  },
+  "area": {
+   "l": 262,
+   "r": 326,
+   "w": 64,
+   "h": 697
+  },
+  "margin": {
+   "l": 239,
+   "r": 11,
+   "t": 8,
+   "b": 61
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Forwardness index, -1 (downstream) to 1 (upstream)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 146.3,
+     "r": 441.7,
+     "t": 34324.4,
+     "b": 34339.4,
+     "w": 295.4
+    },
+    "over": {
+     "left": -123.3,
+     "right": 104.7,
+     "top": -745,
+     "bottom": -6
+    },
+    "ownText": "Forwardness index, -1 (downstream) to 1 (upstream)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Exporting sector (sectors with atleast 1.0% of Senegal's exports)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23,
+     "r": 53.6,
+     "t": 33843.4,
+     "b": 34028.3,
+     "w": 30.6
+    },
+    "over": {
+     "left": 0,
+     "right": -283.4,
+     "top": -264.1,
+     "bottom": -317.1
+    },
+    "ownText": "Exporting sector (sectors with at least 1.0% of Senegal's exports)",
+    "sameText": true
+   }
+  ]
+ },
+ "/value-chains s5-sectors-table": {
+  "id": "s5-sectors-table",
+  "plot": false
+ },
+ "/fdi s6-rank-exclusions": {
+  "id": "s6-rank-exclusions",
+  "plot": false
+ },
+ "/fdi s6-rank-table": {
+  "id": "s6-rank-table",
+  "plot": false
+ },
+ "/fdi s6-inflows-gdp": {
+  "id": "s6-inflows-gdp",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 67,
+   "r": 325,
+   "w": 258,
+   "h": 277
+  },
+  "margin": {
+   "l": 44,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 183.5,
+     "r": 208.5,
+     "t": 11475,
+     "b": 11490,
+     "w": 24.9
+    },
+    "over": {
+     "left": -160.5,
+     "right": -128.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "FDI inflows, % of GDP",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.9,
+     "r": 38.9,
+     "t": 11250.7,
+     "b": 11374,
+     "w": 15
+    },
+    "over": {
+     "left": -0.9,
+     "right": -298.1,
+     "top": -84.9,
+     "bottom": -121.9
+    },
+    "ownText": "FDI inflows, % of GDP",
+    "sameText": true
+   }
+  ]
+ },
+ "/fdi s6-inflows-usd": {
+  "id": "s6-inflows-usd",
+  "plot": true,
+  "orientation": "v",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 101,
+   "r": 320,
+   "w": 219,
+   "h": 272
+  },
+  "margin": {
+   "l": 78,
+   "r": 17,
+   "t": 13,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 198,
+     "r": 223,
+     "t": 13555.4,
+     "b": 13570.4,
+     "w": 24.9
+    },
+    "over": {
+     "left": -175,
+     "right": -114,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "FDI inflows, millioncurrent US dollars",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.8,
+     "r": 54.4,
+     "t": 13342.6,
+     "b": 13447.9,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.8,
+     "right": -282.6,
+     "top": -96.4,
+     "bottom": -128.4
+    },
+    "ownText": "FDI inflows, million current US dollars",
+    "sameText": true
+   }
+  ]
+ },
+ "/fdi s6-inflows-by-instrument": {
+  "id": "s6-inflows-by-instrument",
+  "plot": true,
+  "orientation": "v",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 101,
+   "r": 325,
+   "w": 224,
+   "h": 272
+  },
+  "margin": {
+   "l": 78,
+   "r": 12,
+   "t": 13,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 200.5,
+     "r": 225.5,
+     "t": 14918.2,
+     "b": 14933.2,
+     "w": 24.9
+    },
+    "over": {
+     "left": -177.5,
+     "right": -111.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "FDI inflows, millioncurrent US dollars",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.8,
+     "r": 54.4,
+     "t": 14705.5,
+     "b": 14810.8,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.8,
+     "right": -282.6,
+     "top": -96.4,
+     "bottom": -128.4
+    },
+    "ownText": "FDI inflows, million current US dollars",
+    "sameText": true
+   }
+  ]
+ },
+ "/fdi s6-inward-stock-gdp": {
+  "id": "s6-inward-stock-gdp",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 69,
+   "r": 325,
+   "w": 256,
+   "h": 277
+  },
+  "margin": {
+   "l": 46,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year (end of year)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 146.5,
+     "r": 247.5,
+     "t": 19091.6,
+     "b": 19106.6,
+     "w": 101.1
+    },
+    "over": {
+     "left": -123.5,
+     "right": -89.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year (end of year)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Inward FDI stock, % of GDP",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 24,
+     "r": 39,
+     "t": 18851.4,
+     "b": 19006.7,
+     "w": 15
+    },
+    "over": {
+     "left": -1,
+     "right": -298,
+     "top": -68.8,
+     "bottom": -105.8
+    },
+    "ownText": "Inward FDI stock, % of GDP",
+    "sameText": true
+   }
+  ]
+ },
+ "/fdi s6-stock-by-source": {
+  "id": "s6-stock-by-source",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 764
+  },
+  "area": {
+   "l": 233,
+   "r": 325,
+   "w": 92,
+   "h": 697
+  },
+  "margin": {
+   "l": 210,
+   "r": 12,
+   "t": 8,
+   "b": 59
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Inward FDI position, million current US dollars",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 150.5,
+     "r": 407.5,
+     "t": 21373.3,
+     "b": 21388.3,
+     "w": 257
+    },
+    "over": {
+     "left": -127.5,
+     "right": 70.5,
+     "top": -743.3,
+     "bottom": -5.7
+    },
+    "ownText": "Inward FDI position, million current US dollars",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Investor economy(immediate investor)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.7,
+     "r": 54.3,
+     "t": 20928.3,
+     "b": 21044.6,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.7,
+     "right": -282.7,
+     "top": -298.3,
+     "bottom": -349.3
+    },
+    "ownText": "Investor economy (immediate investor)",
+    "sameText": true
+   }
+  ]
+ },
+ "/fdi s6-stock-source-trend": {
+  "id": "s6-stock-source-trend",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 101,
+   "r": 325,
+   "w": 224,
+   "h": 277
+  },
+  "margin": {
+   "l": 78,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year (end of year)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 162.5,
+     "r": 263.5,
+     "t": 23061.7,
+     "b": 23076.7,
+     "w": 101.1
+    },
+    "over": {
+     "left": -139.5,
+     "right": -73.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year (end of year)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Inward FDI position,million current US dollars",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 24.1,
+     "r": 54.7,
+     "t": 22828.1,
+     "b": 22970.2,
+     "w": 30.6
+    },
+    "over": {
+     "left": -1.1,
+     "right": -282.3,
+     "top": -75.5,
+     "bottom": -112.5
+    },
+    "ownText": "Inward FDI position, million current US dollars",
+    "sameText": true
+   }
+  ]
+ },
+ "/fdi s6-stock-source-mirror": {
+  "id": "s6-stock-source-mirror",
+  "plot": false
+ },
+ "/fdi s6-flows-by-sector": {
+  "id": "s6-flows-by-sector",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 392
+  },
+  "area": {
+   "l": 209,
+   "r": 325,
+   "w": 116,
+   "h": 339
+  },
+  "margin": {
+   "l": 186,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Share of 2024 FDI debt inflows, %",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 170.6,
+     "r": 363.4,
+     "t": 27998.8,
+     "b": 28013.8,
+     "w": 192.9
+    },
+    "over": {
+     "left": -147.6,
+     "right": 26.4,
+     "top": -371.1,
+     "bottom": -5.9
+    },
+    "ownText": "Share of 2024 FDI debt inflows, %",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Sector (BCEAO's names)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.9,
+     "r": 38.9,
+     "t": 27734.8,
+     "b": 27875.6,
+     "w": 15
+    },
+    "over": {
+     "left": -0.9,
+     "right": -298.1,
+     "top": -107.1,
+     "bottom": -144.1
+    },
+    "ownText": "Sector (BCEAO's names)",
+    "sameText": true
+   }
+  ]
+ },
+ "/fdi s6-waemu-stock-by-sector": {
+  "id": "s6-waemu-stock-by-sector",
+  "plot": true,
+  "orientation": "v",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 89,
+   "r": 325,
+   "w": 236,
+   "h": 277
+  },
+  "margin": {
+   "l": 66,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "End of year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 175,
+     "r": 239,
+     "t": 30086.7,
+     "b": 30101.7,
+     "w": 64
+    },
+    "over": {
+     "left": -152,
+     "right": -98,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "End of year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Share of WAEMU'sinward FDI stock, %",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.3,
+     "r": 53.9,
+     "t": 29868.3,
+     "b": 29979.9,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.3,
+     "right": -283.1,
+     "top": -90.7,
+     "bottom": -127.7
+    },
+    "ownText": "Share of WAEMU's inward FDI stock, %",
+    "sameText": true
+   }
+  ]
+ },
+ "/fdi s6-greenfield-ma": {
+  "id": "s6-greenfield-ma",
+  "plot": true,
+  "orientation": "v",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 101,
+   "r": 320,
+   "w": 219,
+   "h": 277
+  },
+  "margin": {
+   "l": 78,
+   "r": 17,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 198,
+     "r": 223,
+     "t": 32966.6,
+     "b": 32981.6,
+     "w": 24.9
+    },
+    "over": {
+     "left": -175,
+     "right": -114,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Value, millioncurrent US dollars",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 24.1,
+     "r": 54.7,
+     "t": 32752.9,
+     "b": 32855,
+     "w": 30.6
+    },
+    "over": {
+     "left": -1.1,
+     "right": -282.3,
+     "top": -95.4,
+     "bottom": -132.4
+    },
+    "ownText": "Value, million current US dollars",
+    "sameText": true
+   }
+  ]
+ },
+ "/fdi s6-greenfield-ma-peers": {
+  "id": "s6-greenfield-ma-peers",
+  "plot": false
+ },
+ "/fdi s6-fdi-motives": {
+  "id": "s6-fdi-motives",
+  "plot": false
+ },
+ "/fdi s6-debt-share-stock": {
+  "id": "s6-debt-share-stock",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 84,
+   "r": 325,
+   "w": 241,
+   "h": 277
+  },
+  "margin": {
+   "l": 61,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year (end of year)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 154,
+     "r": 255,
+     "t": 41224.4,
+     "b": 41239.4,
+     "w": 101.1
+    },
+    "over": {
+     "left": -131,
+     "right": -82,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year (end of year)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Intercompany debt, %of inward FDI position",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 54,
+     "t": 40999.5,
+     "b": 41124.1,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.4,
+     "right": -283,
+     "top": -84.2,
+     "bottom": -121.2
+    },
+    "ownText": "Intercompany debt, % of inward FDI position",
+    "sameText": true
+   }
+  ]
+ },
+ "/fdi s6-outward-destinations": {
+  "id": "s6-outward-destinations",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 764
+  },
+  "area": {
+   "l": 233,
+   "r": 325,
+   "w": 92,
+   "h": 711
+  },
+  "margin": {
+   "l": 210,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Outward FDI position, million current US dollars",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 145.1,
+     "r": 412.9,
+     "t": 44274.1,
+     "b": 44289.1,
+     "w": 267.8
+    },
+    "over": {
+     "left": -122.1,
+     "right": 75.9,
+     "top": -743.1,
+     "bottom": -5.9
+    },
+    "ownText": "Outward FDI position, million current US dollars",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Destination economy(immediate)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.7,
+     "r": 54.3,
+     "t": 43835,
+     "b": 43954,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.7,
+     "right": -282.7,
+     "top": -304,
+     "bottom": -341
+    },
+    "ownText": "Destination economy (immediate)",
+    "sameText": true
+   }
+  ]
+ },
+ "/fdi s6-outward-stock-gdp": {
+  "id": "s6-outward-stock-gdp",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 68,
+   "r": 325,
+   "w": 257,
+   "h": 277
+  },
+  "margin": {
+   "l": 45,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year (end of year)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 146,
+     "r": 247,
+     "t": 47205.9,
+     "b": 47220.9,
+     "w": 101.1
+    },
+    "over": {
+     "left": -123,
+     "right": -90,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year (end of year)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Outward FDI stock, % of GDP",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 38.4,
+     "t": 46960.3,
+     "b": 47126.3,
+     "w": 15
+    },
+    "over": {
+     "left": -0.4,
+     "right": -298.6,
+     "top": -63.5,
+     "bottom": -100.5
+    },
+    "ownText": "Outward FDI stock, % of GDP",
+    "sameText": true
+   }
+  ]
+ },
+ "/fdi s6-outflows-gdp": {
+  "id": "s6-outflows-gdp",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 71,
+   "r": 325,
+   "w": 254,
+   "h": 277
+  },
+  "margin": {
+   "l": 48,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 185.5,
+     "r": 210.5,
+     "t": 49144.9,
+     "b": 49159.9,
+     "w": 24.9
+    },
+    "over": {
+     "left": -162.5,
+     "right": -126.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "FDI outflows, % of GDP",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.7,
+     "r": 38.7,
+     "t": 48916.4,
+     "b": 49048.2,
+     "w": 15
+    },
+    "over": {
+     "left": -0.7,
+     "right": -298.3,
+     "top": -80.6,
+     "bottom": -117.6
+    },
+    "ownText": "FDI outflows, % of GDP",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade-policy s7-tariff-ranks": {
+  "id": "s7-tariff-ranks",
+  "plot": false
+ },
+ "/trade-policy s7-cet-bands": {
+  "id": "s7-cet-bands",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 470
+  },
+  "area": {
+   "l": 262,
+   "r": 326,
+   "w": 64,
+   "h": 411
+  },
+  "margin": {
+   "l": 239,
+   "r": 11,
+   "t": 8,
+   "b": 51
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Share, % of subheadings or of import value",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 171.9,
+     "r": 416.1,
+     "t": 6930.2,
+     "b": 6945.2,
+     "w": 244.2
+    },
+    "over": {
+     "left": -148.9,
+     "right": 79.1,
+     "top": -449.7,
+     "bottom": -5.3
+    },
+    "ownText": "Share, % of subheadings or of import value",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Common external tariff band (dutyrate and the goods it covers)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23,
+     "r": 53.6,
+     "t": 6596.6,
+     "b": 6791.4,
+     "w": 30.6
+    },
+    "over": {
+     "left": 0,
+     "right": -283.4,
+     "top": -116.1,
+     "bottom": -159.1
+    },
+    "ownText": "Common external tariff band (duty rate and the goods it covers)",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade-policy s7-bound-applied": {
+  "id": "s7-bound-applied",
+  "plot": false
+ },
+ "/trade-policy s7-tariff-peers": {
+  "id": "s7-tariff-peers",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 448
+  },
+  "area": {
+   "l": 262,
+   "r": 326,
+   "w": 64,
+   "h": 395
+  },
+  "margin": {
+   "l": 239,
+   "r": 11,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "MFN applied tariff, % (average over tariff subheadings)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 138.7,
+     "r": 449.3,
+     "t": 11208.7,
+     "b": 11223.7,
+     "w": 310.5
+    },
+    "over": {
+     "left": -115.7,
+     "right": 112.3,
+     "top": -427.1,
+     "bottom": -5.9
+    },
+    "ownText": "MFN applied tariff, % (average over tariff subheadings)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Tariff measure",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23,
+     "r": 38,
+     "t": 10946.6,
+     "b": 11027.6,
+     "w": 15
+    },
+    "over": {
+     "left": 0,
+     "right": -299,
+     "top": -165,
+     "bottom": -202
+    },
+    "ownText": "Tariff measure",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade-policy s7-agreements": {
+  "id": "s7-agreements",
+  "plot": false
+ },
+ "/trade-policy s7-market-access": {
+  "id": "s7-market-access",
+  "plot": false
+ },
+ "/trade-policy s7-integration-stages": {
+  "id": "s7-integration-stages",
+  "plot": false
+ },
+ "/trade-policy s7-bloc-members": {
+  "id": "s7-bloc-members",
+  "plot": false
+ },
+ "/trade-policy s7-ntm-chapters": {
+  "id": "s7-ntm-chapters",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 526
+  },
+  "area": {
+   "l": 262,
+   "r": 326,
+   "w": 64,
+   "h": 450
+  },
+  "margin": {
+   "l": 239,
+   "r": 11,
+   "t": 8,
+   "b": 68
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Number of NTM records (one per product and measure)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 135.9,
+     "r": 452.1,
+     "t": 30391.5,
+     "b": 30406.5,
+     "w": 316.3
+    },
+    "over": {
+     "left": -112.9,
+     "right": 115.1,
+     "top": -505.3,
+     "bottom": -5.7
+    },
+    "ownText": "Number of NTM records (one per product and measure)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Type of measure(UNCTAD chapter)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23,
+     "r": 53.6,
+     "t": 30066.5,
+     "b": 30171.9,
+     "w": 30.6
+    },
+    "over": {
+     "left": 0,
+     "right": -283.4,
+     "top": -180.3,
+     "bottom": -240.3
+    },
+    "ownText": "Type of measure (UNCTAD chapter)",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade-policy s7-ntm-coverage": {
+  "id": "s7-ntm-coverage",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 352
+  },
+  "area": {
+   "l": 257,
+   "r": 325,
+   "w": 68,
+   "h": 293
+  },
+  "margin": {
+   "l": 234,
+   "r": 12,
+   "t": 8,
+   "b": 51
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Share covered by at least one NTM, %",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 183.1,
+     "r": 398.9,
+     "t": 32226.4,
+     "b": 32241.4,
+     "w": 215.9
+    },
+    "over": {
+     "left": -160.1,
+     "right": 61.9,
+     "top": -331.7,
+     "bottom": -5.3
+    },
+    "ownText": "Share covered by at least one NTM, %",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Trade flow and measure",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.5,
+     "r": 38.5,
+     "t": 31981.5,
+     "b": 32116.8,
+     "w": 15
+    },
+    "over": {
+     "left": -0.5,
+     "right": -298.5,
+     "top": -86.9,
+     "bottom": -129.9
+    },
+    "ownText": "Trade flow and measure",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade-policy s7-ntm-sectors": {
+  "id": "s7-ntm-sectors",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 810
+  },
+  "area": {
+   "l": 183,
+   "r": 325,
+   "w": 142,
+   "h": 757
+  },
+  "margin": {
+   "l": 160,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Share of sector imports covered by at least one NTM, %",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 95.8,
+     "r": 412.2,
+     "t": 34084.3,
+     "b": 34099.3,
+     "w": 316.4
+    },
+    "over": {
+     "left": -72.8,
+     "right": 75.2,
+     "top": -789.1,
+     "bottom": -5.9
+    },
+    "ownText": "Share of sector imports covered by at least one NTM, %",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Product sector (WITS grouping)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.6,
+     "r": 38.6,
+     "t": 33591.5,
+     "b": 33771.8,
+     "w": 15
+    },
+    "over": {
+     "left": -0.6,
+     "right": -298.4,
+     "top": -296.3,
+     "bottom": -333.3
+    },
+    "ownText": "Product sector (WITS grouping)",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade-policy s7-bits-table": {
+  "id": "s7-bits-table",
+  "plot": false
+ },
+ "/trade-policy s7-bits-timeline": {
+  "id": "s7-bits-timeline",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 69,
+   "r": 325,
+   "w": 256,
+   "h": 277
+  },
+  "margin": {
+   "l": 46,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 184.5,
+     "r": 209.5,
+     "t": 40646.9,
+     "b": 40661.9,
+     "w": 24.9
+    },
+    "over": {
+     "left": -161.5,
+     "right": -127.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Number of BITs (cumulative)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 24.1,
+     "r": 39.1,
+     "t": 40403.8,
+     "b": 40564.9,
+     "w": 15
+    },
+    "over": {
+     "left": -1.1,
+     "right": -297.9,
+     "top": -65.9,
+     "bottom": -102.9
+    },
+    "ownText": "Number of BITs (cumulative)",
+    "sameText": true
+   }
+  ]
+ },
+ "/trade-policy s7-bits-fdi-sources": {
+  "id": "s7-bits-fdi-sources",
+  "plot": false
+ },
+ "/trade-policy s7-investment-provisions": {
+  "id": "s7-investment-provisions",
+  "plot": false
+ },
+ "/trade-policy s7-sez-regime": {
+  "id": "s7-sez-regime",
+  "plot": false
+ },
+ "/trade-policy s7-restrictions": {
+  "id": "s7-restrictions",
+  "plot": false
+ },
+ "/case-study s9-timeline": {
+  "id": "s9-timeline",
+  "plot": false
+ },
+ "/case-study s9-export-mix": {
+  "id": "s9-export-mix",
+  "plot": true,
+  "orientation": "v",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 82,
+   "r": 318,
+   "w": 236,
+   "h": 249
+  },
+  "margin": {
+   "l": 59,
+   "r": 19,
+   "t": 8,
+   "b": 73
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year (2025 = Senegal's own report, not yet in BACI)",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 54.3,
+     "r": 345.7,
+     "t": 10353.8,
+     "b": 10368.8,
+     "w": 291.4
+    },
+    "over": {
+     "left": -31.3,
+     "right": 8.7,
+     "top": -309.7,
+     "bottom": -5.3
+    },
+    "ownText": "Year (2025 = Senegal's own report, not yet in BACI)",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Goods exports, billioncurrent US dollars",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.3,
+     "r": 53.9,
+     "t": 10115.1,
+     "b": 10238.2,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.3,
+     "right": -283.1,
+     "top": -70.9,
+     "bottom": -135.9
+    },
+    "ownText": "Goods exports, billion current US dollars",
+    "sameText": true
+   }
+  ]
+ },
+ "/case-study s9-oil-destinations": {
+  "id": "s9-oil-destinations",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 672
+  },
+  "area": {
+   "l": 126,
+   "r": 323,
+   "w": 197,
+   "h": 619
+  },
+  "margin": {
+   "l": 103,
+   "r": 14,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Exports, million current US dollars",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 128.5,
+     "r": 320.5,
+     "t": 12610.3,
+     "b": 12625.3,
+     "w": 192.1
+    },
+    "over": {
+     "left": -105.5,
+     "right": -16.5,
+     "top": -651.1,
+     "bottom": -5.9
+    },
+    "ownText": "Exports, million current US dollars",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Destination",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.9,
+     "r": 38.9,
+     "t": 12244.6,
+     "b": 12308.7,
+     "w": 15
+    },
+    "over": {
+     "left": -0.9,
+     "right": -298.1,
+     "top": -285.4,
+     "bottom": -322.4
+    },
+    "ownText": "Destination",
+    "sameText": true
+   }
+  ]
+ },
+ "/case-study s9-monthly-ramp": {
+  "id": "s9-monthly-ramp",
+  "plot": true,
+  "orientation": "v",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 76,
+   "r": 325,
+   "w": 249,
+   "h": 277
+  },
+  "margin": {
+   "l": 53,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Month",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 182.5,
+     "r": 218.5,
+     "t": 14293.3,
+     "b": 14308.3,
+     "w": 36
+    },
+    "over": {
+     "left": -159.5,
+     "right": -118.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Month",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Exports, billion CFA francs",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 24.1,
+     "r": 39.1,
+     "t": 14056.2,
+     "b": 14205.1,
+     "w": 15
+    },
+    "over": {
+     "left": -1.1,
+     "right": -297.9,
+     "top": -72.1,
+     "bottom": -109.1
+    },
+    "ownText": "Exports, billion CFA francs",
+    "sameText": true
+   }
+  ]
+ },
+ "/case-study s9-monthly-tonnes": {
+  "id": "s9-monthly-tonnes",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 76,
+   "r": 325,
+   "w": 249,
+   "h": 277
+  },
+  "margin": {
+   "l": 53,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Month",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 182.5,
+     "r": 218.5,
+     "t": 16144,
+     "b": 16159,
+     "w": 36
+    },
+    "over": {
+     "left": -159.5,
+     "right": -118.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Month",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Thousand tonnes",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 24,
+     "r": 39,
+     "t": 15932.5,
+     "b": 16030.4,
+     "w": 15
+    },
+    "over": {
+     "left": -1,
+     "right": -298,
+     "top": -97.5,
+     "bottom": -134.5
+    },
+    "ownText": "Thousand tonnes",
+    "sameText": true
+   }
+  ]
+ },
+ "/case-study s9-rer-under-peg": {
+  "id": "s9-rer-under-peg",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 89,
+   "r": 325,
+   "w": 236,
+   "h": 277
+  },
+  "margin": {
+   "l": 66,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 194.5,
+     "r": 219.5,
+     "t": 21890.8,
+     "b": 21905.8,
+     "w": 24.9
+    },
+    "over": {
+     "left": -171.5,
+     "right": -117.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Index, 2010 = 100 (up =Senegal more expensive)",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.3,
+     "r": 53.9,
+     "t": 21657.3,
+     "b": 21799.2,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.3,
+     "right": -283.1,
+     "top": -75.5,
+     "bottom": -112.5
+    },
+    "ownText": "Index, 2010 = 100 (up = Senegal more expensive)",
+    "sameText": true
+   }
+  ]
+ },
+ "/case-study s9-inflation-gap": {
+  "id": "s9-inflation-gap",
+  "plot": true,
+  "orientation": "v",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 84,
+   "r": 325,
+   "w": 241,
+   "h": 277
+  },
+  "margin": {
+   "l": 61,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 192,
+     "r": 217,
+     "t": 24160.8,
+     "b": 24175.8,
+     "w": 24.9
+    },
+    "over": {
+     "left": -169,
+     "right": -120,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Inflation gap with the euroarea, percentage points",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 54,
+     "t": 23924.3,
+     "b": 24072,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.4,
+     "right": -283,
+     "top": -72.7,
+     "bottom": -109.7
+    },
+    "ownText": "Inflation gap with the euro area, percentage points",
+    "sameText": true
+   }
+  ]
+ },
+ "/case-study s9-waemu-inflation": {
+  "id": "s9-waemu-inflation",
+  "plot": true,
+  "orientation": "h",
+  "traceType": "bar",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 640
+  },
+  "area": {
+   "l": 219,
+   "r": 325,
+   "w": 106,
+   "h": 587
+  },
+  "margin": {
+   "l": 196,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Consumer price inflation, percent",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 177.6,
+     "r": 366.4,
+     "t": 26222.4,
+     "b": 26237.4,
+     "w": 188.8
+    },
+    "over": {
+     "left": -154.6,
+     "right": 29.4,
+     "top": -619.1,
+     "bottom": -5.9
+    },
+    "ownText": "Consumer price inflation, percent",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Period",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.7,
+     "r": 38.7,
+     "t": 25886.7,
+     "b": 25923,
+     "w": 15
+    },
+    "over": {
+     "left": -0.7,
+     "right": -298.3,
+     "top": -283.3,
+     "bottom": -320.3
+    },
+    "ownText": "Period",
+    "sameText": true
+   }
+  ]
+ },
+ "/case-study s9-growth-split": {
+  "id": "s9-growth-split",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 77,
+   "r": 325,
+   "w": 248,
+   "h": 277
+  },
+  "margin": {
+   "l": 54,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 188.5,
+     "r": 213.5,
+     "t": 29335.5,
+     "b": 29350.5,
+     "w": 24.9
+    },
+    "over": {
+     "left": -165.5,
+     "right": -123.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Real GDP growth,percent a year",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.3,
+     "r": 53.9,
+     "t": 29123.3,
+     "b": 29222.4,
+     "w": 30.6
+    },
+    "over": {
+     "left": -0.3,
+     "right": -283.1,
+     "top": -97,
+     "bottom": -134
+    },
+    "ownText": "Real GDP growth, percent a year",
+    "sameText": true
+   }
+  ]
+ },
+ "/case-study s9-sector-shares": {
+  "id": "s9-sector-shares",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 69,
+   "r": 325,
+   "w": 256,
+   "h": 277
+  },
+  "margin": {
+   "l": 46,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 184.5,
+     "r": 209.5,
+     "t": 31464.9,
+     "b": 31479.9,
+     "w": 24.9
+    },
+    "over": {
+     "left": -161.5,
+     "right": -127.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Value added, percent of GDP",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 24,
+     "r": 39,
+     "t": 31220.3,
+     "b": 31384.2,
+     "w": 15
+    },
+    "over": {
+     "left": -1,
+     "right": -298,
+     "top": -64.5,
+     "bottom": -101.5
+    },
+    "ownText": "Value added, percent of GDP",
+    "sameText": true
+   }
+  ]
+ },
+ "/case-study s9-debt": {
+  "id": "s9-debt",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 90,
+   "r": 325,
+   "w": 235,
+   "h": 277
+  },
+  "margin": {
+   "l": 67,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 195,
+     "r": 220,
+     "t": 35995.3,
+     "b": 36010.3,
+     "w": 24.9
+    },
+    "over": {
+     "left": -172,
+     "right": -117,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Gross governmentdebt, percent of GDP",
+    "lines": 2,
+    "fontSize": "12px",
+    "box": {
+     "l": 24.2,
+     "r": 54.8,
+     "t": 35772.8,
+     "b": 35892.7,
+     "w": 30.6
+    },
+    "over": {
+     "left": -1.2,
+     "right": -282.2,
+     "top": -86.6,
+     "bottom": -123.6
+    },
+    "ownText": "Gross government debt, percent of GDP",
+    "sameText": true
+   }
+  ]
+ },
+ "/case-study s9-fiscal-balance": {
+  "id": "s9-fiscal-balance",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 74,
+   "r": 325,
+   "w": 251,
+   "h": 277
+  },
+  "margin": {
+   "l": 51,
+   "r": 12,
+   "t": 8,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 187,
+     "r": 212,
+     "t": 38296.1,
+     "b": 38311.1,
+     "w": 24.9
+    },
+    "over": {
+     "left": -164,
+     "right": -125,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Percent of GDP",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.9,
+     "r": 38.9,
+     "t": 38089.9,
+     "b": 38177,
+     "w": 15
+    },
+    "over": {
+     "left": -0.9,
+     "right": -298.1,
+     "top": -102.9,
+     "bottom": -139.9
+    },
+    "ownText": "Percent of GDP",
+    "sameText": true
+   }
+  ]
+ },
+ "/case-study s9-current-account": {
+  "id": "s9-current-account",
+  "plot": true,
+  "orientation": null,
+  "traceType": "scatter",
+  "svg": {
+   "l": 23,
+   "r": 337,
+   "w": 314,
+   "h": 330
+  },
+  "area": {
+   "l": 75,
+   "r": 325,
+   "w": 250,
+   "h": 273
+  },
+  "margin": {
+   "l": 52,
+   "r": 12,
+   "t": 12,
+   "b": 45
+  },
+  "titles": [
+   {
+    "axis": "g-xtitle",
+    "text": "Year",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 187.5,
+     "r": 212.5,
+     "t": 40999.3,
+     "b": 41014.3,
+     "w": 24.9
+    },
+    "over": {
+     "left": -164.5,
+     "right": -124.5,
+     "top": -309.1,
+     "bottom": -5.9
+    },
+    "ownText": "Year",
+    "sameText": true
+   },
+   {
+    "axis": "g-ytitle",
+    "text": "Balance, percent of GDP",
+    "lines": 1,
+    "fontSize": "12px",
+    "box": {
+     "l": 23.4,
+     "r": 38.4,
+     "t": 40769.4,
+     "b": 40908,
+     "w": 15
+    },
+    "over": {
+     "left": -0.4,
+     "right": -298.6,
+     "top": -79.2,
+     "bottom": -112.2
+    },
+    "ownText": "Balance, percent of GDP",
+    "sameText": true
+   }
+  ]
+ },
+ "/case-study s9-what-to-watch": {
+  "id": "s9-what-to-watch",
+  "plot": false
+ }
+}

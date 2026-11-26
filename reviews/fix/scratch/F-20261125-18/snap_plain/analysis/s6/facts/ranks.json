@@ -1,0 +1,216 @@
+{
+ "items": [
+  {
+   "label": "FDI inflows, % of GDP",
+   "period": "2024",
+   "value": 10.316,
+   "rule": {
+    "global": 8,
+    "global_n": 144,
+    "regional": 4,
+    "regional_n": 40,
+    "value": 10.316
+   },
+   "all": {
+    "global": 20,
+    "global_n": 192,
+    "regional": 4,
+    "regional_n": 45,
+    "value": 10.316
+   }
+  },
+  {
+   "label": "FDI inflows, % of GDP (peak year)",
+   "period": "2023",
+   "value": 15.6045,
+   "rule": {
+    "global": 3,
+    "global_n": 145,
+    "regional": 2,
+    "regional_n": 41,
+    "value": 15.6045
+   },
+   "all": {
+    "global": 9,
+    "global_n": 193,
+    "regional": 2,
+    "regional_n": 46,
+    "value": 15.6045
+   }
+  },
+  {
+   "label": "FDI inflows, % of GDP (2025 preliminary)",
+   "period": "2025",
+   "value": 0.0988,
+   "rule": {
+    "global": 127,
+    "global_n": 142,
+    "regional": 36,
+    "regional_n": 40,
+    "value": 0.0988
+   },
+   "all": {
+    "global": 163,
+    "global_n": 182,
+    "regional": 41,
+    "regional_n": 45,
+    "value": 0.0988
+   }
+  },
+  {
+   "label": "FDI inflows, % of GDP, average without the preliminary year",
+   "period": "2015-2024",
+   "value": 6.9199,
+   "rule": {
+    "global": 8,
+    "global_n": 143,
+    "regional": 3,
+    "regional_n": 40,
+    "value": 6.9199
+   },
+   "all": {
+    "global": 24,
+    "global_n": 189,
+    "regional": 5,
+    "regional_n": 45,
+    "value": 6.9199
+   }
+  },
+  {
+   "label": "FDI inflows, % of GDP, average including preliminary 2025",
+   "period": "2016-2025",
+   "value": 6.6996,
+   "rule": {
+    "global": 11,
+    "global_n": 141,
+    "regional": 5,
+    "regional_n": 40,
+    "value": 6.6996
+   },
+   "all": {
+    "global": 25,
+    "global_n": 180,
+    "regional": 7,
+    "regional_n": 45,
+    "value": 6.6996
+   }
+  },
+  {
+   "label": "Inward FDI stock, % of GDP",
+   "period": "2024",
+   "value": 64.13,
+   "rule": {
+    "global": 35,
+    "global_n": 144,
+    "regional": 10,
+    "regional_n": 41,
+    "value": 64.13
+   },
+   "all": {
+    "global": 66,
+    "global_n": 191,
+    "regional": 13,
+    "regional_n": 46,
+    "value": 64.13
+   }
+  },
+  {
+   "label": "Announced greenfield value, % of GDP",
+   "period": "2016-2025",
+   "value": 3.5754,
+   "rule": {
+    "global": 37,
+    "global_n": 142,
+    "regional": 16,
+    "regional_n": 41,
+    "value": 3.5754
+   },
+   "all": {
+    "global": 47,
+    "global_n": 178,
+    "regional": 18,
+    "regional_n": 46,
+    "value": 3.5754
+   }
+  },
+  {
+   "label": "Outward FDI stock, % of GDP",
+   "period": "2024",
+   "value": 3.4532,
+   "rule": {
+    "global": 86,
+    "global_n": 129,
+    "regional": 12,
+    "regional_n": 32,
+    "value": 3.4532
+   },
+   "all": {
+    "global": 116,
+    "global_n": 168,
+    "regional": 14,
+    "regional_n": 35,
+    "value": 3.4532
+   }
+  },
+  {
+   "label": "FDI outflows, % of GDP, average",
+   "period": "2015-2024",
+   "value": 0.3604,
+   "rule": {
+    "global": 71,
+    "global_n": 124,
+    "regional": 11,
+    "regional_n": 31,
+    "value": 0.3604
+   },
+   "all": {
+    "global": 91,
+    "global_n": 161,
+    "regional": 12,
+    "regional_n": 35,
+    "value": 0.3604
+   }
+  }
+ ],
+ "rule_effect": {
+  "year": 2024,
+  "n_all": 192,
+  "n_rule": 144,
+  "removed": 48,
+  "by_population": 41,
+  "by_financial_centre": 7,
+  "no_population_data": [],
+  "fc_also_small": [
+   "ABW",
+   "ATG",
+   "BHS",
+   "BRB",
+   "CUW",
+   "CYM",
+   "DMA",
+   "GRD",
+   "KNA",
+   "LCA",
+   "LUX",
+   "SXM",
+   "TCA",
+   "VCT",
+   "VGB"
+  ],
+  "dropped_above_sen": [
+   "CYM",
+   "GUY",
+   "HKG",
+   "LUX",
+   "SGP",
+   "PLW",
+   "MLT",
+   "SUR",
+   "GRD",
+   "ATG",
+   "MDV",
+   "VCT"
+  ],
+  "n_dropped_above_sen": 12
+ }
+}

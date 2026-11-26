@@ -1,0 +1,107 @@
+chart views compared: 296
+identical (traces, layout, key, table, drawn text): 269
+chart file changed between the dumps (another agent), compared anyway: 2
+   /fdi desktop s6-stock-by-source: identical figure, key, table and drawn text
+   /fdi phone s6-stock-by-source: {'layout': ['xaxis.title.text', 'yaxis.tickmode', 'yaxis.ticktext', 'yaxis.tickvals'], 'svgText': ['(root)']}
+in one dump only: 0
+changed views: 25 (charts: gravity-distance-scatter, gravity-partner-residuals, gravity-peer-distance-elasticity, gravity-predicted-vs-observed, s2-bready-pillars, s2-lpi-components, s3-export-partners, s3-import-partners, s4-abundance-ratios, s4-capital-per-worker, s4-rca-broad-groups, s4-rca-fuels-effect, s5-forwardness-sectors, s5-sectors-foreign-content, s5-ssa-participation, s6-flows-by-sector, s6-outward-destinations, s7-cet-bands, s7-ntm-chapters, s7-ntm-coverage, s7-ntm-sectors, s7-tariff-peers, s9-export-mix, s9-waemu-inflation)
+
+== / phone gravity-distance-scatter
+   layout: xaxis.title.text, yaxis.range
+   drawn text: only before ['Great-circle distance from Dakar to partner capital, km (log scale)'], only after ['Great-circle distance from Dakarto partner capital, km (log scale)']
+
+== /case-study phone s9-export-mix
+   layout: xaxis.title.text
+   drawn text: only before ["Year (2025 = Senegal's own report, not yet in BACI)"], only after ["Year (2025 = Senegal's ownreport, not yet in BACI)"]
+
+== /case-study phone s9-waemu-inflation
+   layout: yaxis.tickmode, yaxis.ticktext, yaxis.tickvals
+   drawn text: only before ['September 2026 (year on year)'], only after ['September 2026(year on year)']
+
+== /comparative-advantage phone s4-abundance-ratios
+   layout: xaxis.title.text, yaxis.tickmode, yaxis.ticktext, yaxis.tickvals
+   drawn text: only before ['Human capital (hc x persons engaged)', 'Physical capital (capital stock)', '(Country share of world factor) / (country share of world GDP), ratio'], only after ['Physical capital(capital stock)', 'Human capital (hcx persons engaged)', '(Country share of worldfactor) / (country shareof world GDP), ratio']
+
+== /comparative-advantage phone s4-capital-per-worker
+   layout: xaxis.title.text
+   drawn text: only before ['Capital stock per person engaged, 2021 US$ at current PPPs'], only after ['Capital stock perperson engaged, 2021US$ at current PPPs']
+
+== /comparative-advantage phone s4-rca-broad-groups
+   layout: xaxis.title.text
+   drawn text: only before ['Balassa RCA index (1 = same share as the world)'], only after ['Balassa RCA index (1 =same share as the world)']
+
+== /comparative-advantage phone s4-rca-fuels-effect
+   layout: xaxis.title.text, yaxis.tickmode, yaxis.ticktext, yaxis.tickvals
+   drawn text: only before ['HS 16 Prepared meat and fish', 'HS 21 Misc. edible preparations', 'HS 12 Oil seeds (groundnuts)', 'HS 25 Salt, stone, cement, phosphates', 'HS 28 Inorganic chemicals (phosphoric acid)', 'HS 71 Gold, precious stones', 'Balassa RCA index (1 = same share as the world)'], only after ['HS 71 Gold,precious stones', 'HS 28 Inorganicchemicals(phosphoric acid)', 'HS 25 Salt, stone,cement, phosphates', 'HS 12 Oil seeds(groundnuts)', 'HS 21 Misc. ediblepreparations', 'HS 16 Preparedmeat and fish', 'Balassa RCA index(1 = same shareas the world)']
+
+== /fdi phone s6-flows-by-sector
+   layout: xaxis.title.text, yaxis.tickmode, yaxis.ticktext, yaxis.tickvals
+   drawn text: only before ['Telecommunications services', 'Share of 2024 FDI debt inflows, %'], only after ['Telecommunicationsservices', 'Share of 2024 FDIdebt inflows, %']
+
+== /fdi phone s6-outward-destinations
+   layout: xaxis.title.text, yaxis.tickmode, yaxis.ticktext, yaxis.tickvals
+   drawn text: only before ['Not specified, incl. confidential', 'Outward FDI position, million current US dollars'], only after ['Not specified,incl. confidential', 'Outward FDI position,million current US dollars']
+
+== /macro phone s2-bready-pillars
+   layout: xaxis.title.text
+   drawn text: only before ['Pillar score, 0 to 100 (100 = best)'], only after ['Pillar score, 0 to100 (100 = best)']
+
+== /macro phone s2-lpi-components
+   layout: xaxis.title.text
+   drawn text: only before ['LPI score, 1 (low) to 5 (high)'], only after ['LPI score, 1(low) to 5 (high)']
+
+== /trade phone gravity-distance-scatter
+   layout: xaxis.title.text, yaxis.range
+   drawn text: only before ['Great-circle distance from Dakar to partner capital, km (log scale)'], only after ['Great-circle distance from Dakarto partner capital, km (log scale)']
+
+== /trade phone gravity-partner-residuals
+   layout: xaxis.title.text
+   drawn text: only before ['Observed / predicted exports (ratio, log scale)'], only after ['Observed / predictedexports (ratio, log scale)']
+
+== /trade phone gravity-peer-distance-elasticity
+   layout: xaxis.title.text
+   drawn text: only before ['Distance elasticity of exports (coefficient on log distance, unitless)'], only after ['Distance elasticity ofexports (coefficient onlog distance, unitless)']
+
+== /trade phone gravity-predicted-vs-observed
+   layout: xaxis.title.text, yaxis.range
+   drawn text: only before ['Predicted exports from the gravity model, US$ million (log scale)'], only after ['Predicted exports from the gravitymodel, US$ million (log scale)']
+
+== /trade phone s3-export-partners
+   layout: xaxis.title.text
+   drawn text: only before ["Share of Senegal's goods exports, %"], only after ["Share of Senegal'sgoods exports, %"]
+
+== /trade phone s3-import-partners
+   layout: xaxis.title.text
+   drawn text: only before ["Share of Senegal's goods imports, %"], only after ["Share of Senegal'sgoods imports, %"]
+
+== /trade-policy phone s7-cet-bands
+   layout: xaxis.title.text, yaxis.tickmode, yaxis.ticktext, yaxis.tickvals
+   drawn text: only before ['35% (goods specifically for economic development)', '20% (final consumer goods)', '5% (raw materials and capital goods)', '0% (essential social goods)', 'Share, % of subheadings or of import value'], only after ['0% (essentialsocial goods)', '5% (raw materialsand capital goods)', '20% (finalconsumer goods)', '35% (goodsspecifically foreconomic development)', 'Share, % ofsubheadings orof import value']
+
+== /trade-policy phone s7-ntm-chapters
+   layout: xaxis.title.text, yaxis.tickmode, yaxis.ticktext, yaxis.tickvals
+   drawn text: only before ['Export related measures (P)', 'Charges, taxes and other para-tariff measures (F)', 'Licences, quotas, prohibitions and other quantity control measures (E)', 'Price control measures (D)', 'Pre-shipment inspection and other formalities (C)', 'Technical barriers to trade (B)', 'Sanitary and phytosanitary measures (A)', 'Number of NTM records (one per product and measure)'], only after ['Sanitary andphytosanitarymeasures (A)', 'Technical barriersto trade (B)', 'Pre-shipmentinspection and otherformalities (C)', 'Price controlmeasures (D)', 'Licences, quotas,prohibitions andother quantitycontrol measures (E)', 'Charges, taxes and otherpara-tariff measures (F)', 'Export relatedmeasures (P)', 'Number of NTMrecords (one perproduct and measure)']
+
+== /trade-policy phone s7-ntm-coverage
+   layout: xaxis.title.text, yaxis.tickmode, yaxis.ticktext, yaxis.tickvals
+   drawn text: only before ['Exports: share of products covered', 'Exports: share of export value covered', 'Imports: share of products covered', 'Imports: share of import value covered', 'Share covered by at least one NTM, %'], only after ['Imports: share ofimport value covered', 'Imports: share ofproducts covered', 'Exports: share ofexport value covered', 'Exports: share ofproducts covered', 'Share covered by atleast one NTM, %']
+
+== /trade-policy phone s7-ntm-sectors
+   layout: xaxis.title.text
+   drawn text: only before ['Share of sector imports covered by at least one NTM, %'], only after ['Share of sectorimports covered byat least one NTM, %']
+
+== /trade-policy phone s7-tariff-peers
+   layout: xaxis.title.text, yaxis.tickmode, yaxis.ticktext, yaxis.tickvals
+   drawn text: only before ['Trade-weighted average, all products', 'Simple average, non-agricultural products', 'Simple average, agricultural products', 'Simple average, all products', 'MFN applied tariff, % (average over tariff subheadings)'], only after ['Simple average,all products', 'Simple average,agricultural products', 'Simple average,non-agriculturalproducts', 'Trade-weightedaverage, all products', 'MFN applied tariff,% (average overtariff subheadings)']
+
+== /value-chains phone s5-forwardness-sectors
+   layout: xaxis.title.text, yaxis.tickmode, yaxis.ticktext, yaxis.tickvals
+   drawn text: only before ['Accommodation and food service activities', 'Manufacture of other non-metallic mineral products', 'Manufacture of coke and refined petroleum products', 'Manufacture of food products, beverages and tobacco products', 'Manufacture of textiles, wearing apparel, leather and related products', 'Land transport and transport via pipelines', 'Financial and insurance activities', 'Manufacture of chemicals and chemical products', 'Professional, scientific and technical activities', 'Wholesale and retail trade', 'Warehousing and support activities for transportation', 'Administrative and support service activities', 'Manufacture of basic iron and steel', 'Manufacture of basic precious and other non-ferrous metals', 'Other mining and quarrying', 'Forwardness index, -1 (downstream) to 1 (upstream)'], only after ['Other miningand quarrying', 'Manufacture of basicprecious and othernon-ferrous metals', 'Manufacture of basiciron and steel', 'Administrative andsupport serviceactivities', 'Warehousing andsupport activitiesfor transportation', 'Wholesale andretail trade', 'Professional, scientificand technical activities', 'Manufacture of chemicalsand chemical products', 'Financial andinsurance activities', 'Land transport andtransport via pipelines', 'Manufacture of textiles,wearing apparel, leatherand related products', 'Manufacture of foodproducts, beveragesand tobacco products', 'Manufacture ofcoke and refinedpetroleum products', 'Manufacture ofother non-metallicmineral products', 'Accommodation and foodservice activities', 'Forwardness index,-1 (downstream) to1 (upstream)']
+
+== /value-chains phone s5-sectors-foreign-content
+   layout: yaxis.tickmode, yaxis.ticktext, yaxis.tickvals
+   drawn text: only before ['Textiles, apparel and leather', 'Crop and animal production', 'Professional, scientific and technical services', 'Coke and refined petroleum', 'Wholesale and retail trade', 'Food, beverages and tobacco'], only after ['Food, beveragesand tobacco', 'Wholesale andretail trade', 'Coke and refinedpetroleum', 'Professional, scientificand technical services', 'Crop and animalproduction', 'Textiles, appareland leather']
+
+== /value-chains phone s5-ssa-participation
+   layout: yaxis.tickmode, yaxis.ticktext, yaxis.tickvals
+   drawn text: only before ["Forward (own value added in others' exports)", 'Backward (foreign value added in own exports)'], only after ['Backward (foreign valueadded in own exports)', "Forward (own value addedin others' exports)"]

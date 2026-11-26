@@ -1,0 +1,593 @@
+{
+ "years": [
+  2003,
+  2025
+ ],
+ "last_final": 2024,
+ "prelim_year": 2025,
+ "avg_final_years": [
+  2015,
+  2024
+ ],
+ "avg_prelim_years": [
+  2016,
+  2025
+ ],
+ "sen": {
+  "2003": 0.5987,
+  "2004": 0.7644,
+  "2005": 0.405,
+  "2006": 1.8834,
+  "2007": 2.1254,
+  "2008": 2.3593,
+  "2009": 1.9821,
+  "2010": 1.6507,
+  "2011": 1.8986,
+  "2012": 1.5638,
+  "2013": 1.6458,
+  "2014": 2.0361,
+  "2015": 2.3019,
+  "2016": 2.4811,
+  "2017": 2.8061,
+  "2018": 3.6677,
+  "2019": 4.5525,
+  "2020": 7.524,
+  "2021": 9.4043,
+  "2022": 10.5411,
+  "2023": 15.6045,
+  "2024": 10.316,
+  "2025": 0.0988
+ },
+ "sen_usd_m": {
+  "2003": 52.495,
+  "2004": 77.028,
+  "2005": 44.588,
+  "2006": 220.32,
+  "2007": 297.427,
+  "2008": 397.633,
+  "2009": 320.033,
+  "2010": 266.108,
+  "2011": 338.219,
+  "2012": 276.175,
+  "2013": 311.367,
+  "2014": 403.098,
+  "2015": 409.166,
+  "2016": 472.41,
+  "2017": 588.293,
+  "2018": 847.842,
+  "2019": 1065.463,
+  "2020": 1845.664,
+  "2021": 2588.125,
+  "2022": 2928.676,
+  "2023": 4789.997,
+  "2024": 3318.671,
+  "2025": 36.577
+ },
+ "peak_year": 2023,
+ "pre_window": [
+  2003,
+  2014
+ ],
+ "pre_max": 2.3593,
+ "pre_max_year": 2008,
+ "pre_mean": 1.5761,
+ "avg_final": {
+  "SEN": 6.9199,
+  "CIV": 1.6666,
+  "GHA": 3.9732,
+  "MLI": 2.7615
+ },
+ "avg_prelim": {
+  "SEN": 6.6996,
+  "CIV": 1.7617,
+  "GHA": 3.4945,
+  "MLI": 2.8653
+ },
+ "ssa_avg_final": 1.8877,
+ "ssa_avg_prelim": 1.824,
+ "ssa": {
+  "2003": 2.3887,
+  "2004": 1.6646,
+  "2005": 2.2415,
+  "2006": 1.3592,
+  "2007": 2.6147,
+  "2008": 3.0054,
+  "2009": 3.3355,
+  "2010": 2.3067,
+  "2011": 2.5262,
+  "2012": 2.5959,
+  "2013": 2.179,
+  "2014": 2.307,
+  "2015": 2.8266,
+  "2016": 2.2885,
+  "2017": 1.2485,
+  "2018": 0.9903,
+  "2019": 1.3175,
+  "2020": 1.2099,
+  "2021": 3.2745,
+  "2022": 1.5285,
+  "2023": 1.9664,
+  "2024": 2.2263,
+  "2025": 2.1895
+ },
+ "peers_last_final": {
+  "CIV": 1.6952,
+  "GHA": 2.1198,
+  "MLI": 3.4417
+ },
+ "peers_prelim": {
+  "CIV": 2.0301,
+  "GHA": 1.6708,
+  "MLI": 2.806
+ },
+ "ssa_coverage_last_final": {
+  "n": 45,
+  "n_region": 48,
+  "missing": [
+   "ERI",
+   "SDN",
+   "SSD"
+  ]
+ },
+ "ssa_coverage_prelim": {
+  "n": 45,
+  "n_region": 48,
+  "missing": [
+   "ERI",
+   "SDN",
+   "SSD"
+  ]
+ },
+ "unctad_published": {
+  "2003": 0.5987,
+  "2004": 0.7644,
+  "2005": 0.405,
+  "2006": 1.8834,
+  "2007": 2.1254,
+  "2008": 2.3593,
+  "2009": 1.9821,
+  "2010": 1.6507,
+  "2011": 1.8986,
+  "2012": 1.5638,
+  "2013": 1.6458,
+  "2014": 2.0361,
+  "2015": 2.3019,
+  "2016": 2.4811,
+  "2017": 2.8018,
+  "2018": 3.6677,
+  "2019": 4.3648,
+  "2020": 6.9163,
+  "2021": 8.2883,
+  "2022": 9.2315,
+  "2023": 13.6657,
+  "2024": 9.0391,
+  "2025": 0.0892
+ },
+ "unctad_differs_years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024
+ ],
+ "unctad_max_diff": {
+  "year": 2023,
+  "wdi_basis": 15.6045,
+  "unctad": 13.6657
+ },
+ "wdi_usd_same_years": [
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "wdi_usd_diff_years": [
+  2003,
+  2004,
+  2005,
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011
+ ],
+ "wdi_usd_max_gap": 123.3562,
+ "wdi_usd_max_gap_year": 2005,
+ "imf_net_fdi_pct": {
+  "2023": 15.3742,
+  "2024": 10.064,
+  "2025": 3.3109
+ },
+ "ranks": {
+  "2024": {
+   "rule": {
+    "global": 8,
+    "global_n": 144,
+    "regional": 4,
+    "regional_n": 40,
+    "value": 10.316
+   },
+   "all": {
+    "global": 20,
+    "global_n": 192,
+    "regional": 4,
+    "regional_n": 45,
+    "value": 10.316
+   },
+   "above_rule": [
+    "MOZ",
+    "NAM",
+    "MRT",
+    "TLS",
+    "EGY",
+    "MNG",
+    "OMN"
+   ],
+   "n_above_rule": 7,
+   "above_rule_ssa": [
+    "MOZ",
+    "NAM",
+    "MRT"
+   ],
+   "dropped_above": [
+    "CYM",
+    "GUY",
+    "HKG",
+    "LUX",
+    "SGP",
+    "PLW",
+    "MLT",
+    "SUR",
+    "GRD",
+    "ATG",
+    "MDV",
+    "VCT"
+   ],
+   "n_dropped_above": 12,
+   "above_rule_names": [
+    "Mozambique",
+    "Namibia",
+    "Mauritania",
+    "Timor-Leste",
+    "Egypt",
+    "Mongolia",
+    "Oman"
+   ],
+   "above_rule_ssa_names": [
+    "Mozambique",
+    "Namibia",
+    "Mauritania"
+   ],
+   "dropped_above_names": [
+    "Cayman Islands",
+    "Guyana",
+    "Hong Kong (China)",
+    "Luxembourg",
+    "Singapore",
+    "Palau",
+    "Malta",
+    "Suriname",
+    "Grenada",
+    "Antigua and Barbuda",
+    "Maldives",
+    "St. Vincent and the Grenadines"
+   ]
+  },
+  "2023": {
+   "rule": {
+    "global": 3,
+    "global_n": 145,
+    "regional": 2,
+    "regional_n": 41,
+    "value": 15.6045
+   },
+   "all": {
+    "global": 9,
+    "global_n": 193,
+    "regional": 2,
+    "regional_n": 46,
+    "value": 15.6045
+   },
+   "above_rule": [
+    "NAM",
+    "BHR"
+   ],
+   "n_above_rule": 2,
+   "above_rule_ssa": [
+    "NAM"
+   ],
+   "dropped_above": [
+    "CYM",
+    "GUY",
+    "HKG",
+    "PLW",
+    "SGP",
+    "GRD"
+   ],
+   "n_dropped_above": 6,
+   "above_rule_names": [
+    "Namibia",
+    "Bahrain"
+   ],
+   "above_rule_ssa_names": [
+    "Namibia"
+   ],
+   "dropped_above_names": [
+    "Cayman Islands",
+    "Guyana",
+    "Hong Kong (China)",
+    "Palau",
+    "Singapore",
+    "Grenada"
+   ]
+  },
+  "2025": {
+   "rule": {
+    "global": 127,
+    "global_n": 142,
+    "regional": 36,
+    "regional_n": 40,
+    "value": 0.0988
+   },
+   "all": {
+    "global": 163,
+    "global_n": 182,
+    "regional": 41,
+    "regional_n": 45,
+    "value": 0.0988
+   },
+   "above_rule": [
+    "GIN",
+    "MOZ",
+    "TLS",
+    "OMN",
+    "MNG",
+    "GMB",
+    "KHM",
+    "XKX",
+    "NAM",
+    "LBR",
+    "LAO",
+    "NIC"
+   ],
+   "n_above_rule": 126,
+   "above_rule_ssa": [
+    "GIN",
+    "MOZ",
+    "GMB",
+    "NAM",
+    "LBR",
+    "SOM",
+    "RWA",
+    "MRT",
+    "UGA",
+    "ZMB",
+    "COG",
+    "MWI"
+   ],
+   "dropped_above": [
+    "MLT",
+    "SUR",
+    "GUY",
+    "HKG",
+    "SGP",
+    "PLW",
+    "GRD",
+    "SYC",
+    "ATG",
+    "CYP",
+    "MDV",
+    "LCA"
+   ],
+   "n_dropped_above": 36,
+   "above_rule_names": [
+    "Guinea",
+    "Mozambique",
+    "Timor-Leste",
+    "Oman",
+    "Mongolia",
+    "The Gambia",
+    "Cambodia",
+    "Kosovo",
+    "Namibia",
+    "Liberia",
+    "Lao PDR",
+    "Nicaragua"
+   ],
+   "above_rule_ssa_names": [
+    "Guinea",
+    "Mozambique",
+    "The Gambia",
+    "Namibia",
+    "Liberia",
+    "Somalia",
+    "Rwanda",
+    "Mauritania",
+    "Uganda",
+    "Zambia",
+    "Republic of Congo",
+    "Malawi"
+   ],
+   "dropped_above_names": [
+    "Malta",
+    "Suriname",
+    "Guyana",
+    "Hong Kong (China)",
+    "Singapore",
+    "Palau",
+    "Grenada",
+    "Seychelles",
+    "Antigua and Barbuda",
+    "Cyprus",
+    "Maldives",
+    "St. Lucia"
+   ]
+  },
+  "avg_final": {
+   "rule": {
+    "global": 8,
+    "global_n": 143,
+    "regional": 3,
+    "regional_n": 40,
+    "value": 6.9199
+   },
+   "all": {
+    "global": 24,
+    "global_n": 189,
+    "regional": 5,
+    "regional_n": 45,
+    "value": 6.9199
+   },
+   "above_rule": [
+    "MOZ",
+    "MRT",
+    "KHM",
+    "GEO",
+    "ALB",
+    "MNG",
+    "LAO"
+   ],
+   "n_above_rule": 7,
+   "above_rule_ssa": [
+    "MOZ",
+    "MRT"
+   ],
+   "dropped_above": [
+    "CYM",
+    "CYP",
+    "HKG",
+    "GUY",
+    "SGP",
+    "MLT",
+    "PLW",
+    "GRD",
+    "IRL",
+    "MDV",
+    "ATG",
+    "MNE"
+   ],
+   "n_dropped_above": 16,
+   "above_rule_names": [
+    "Mozambique",
+    "Mauritania",
+    "Cambodia",
+    "Georgia",
+    "Albania",
+    "Mongolia",
+    "Lao PDR"
+   ],
+   "above_rule_ssa_names": [
+    "Mozambique",
+    "Mauritania"
+   ],
+   "dropped_above_names": [
+    "Cayman Islands",
+    "Cyprus",
+    "Hong Kong (China)",
+    "Guyana",
+    "Singapore",
+    "Malta",
+    "Palau",
+    "Grenada",
+    "Ireland",
+    "Maldives",
+    "Antigua and Barbuda",
+    "Montenegro"
+   ]
+  },
+  "avg_prelim": {
+   "rule": {
+    "global": 11,
+    "global_n": 141,
+    "regional": 5,
+    "regional_n": 40,
+    "value": 6.6996
+   },
+   "all": {
+    "global": 25,
+    "global_n": 180,
+    "regional": 7,
+    "regional_n": 45,
+    "value": 6.6996
+   },
+   "above_rule": [
+    "MOZ",
+    "MRT",
+    "KHM",
+    "MNG",
+    "ALB",
+    "GEO",
+    "GIN",
+    "LAO",
+    "OMN",
+    "GMB"
+   ],
+   "n_above_rule": 10,
+   "above_rule_ssa": [
+    "MOZ",
+    "MRT",
+    "GIN",
+    "GMB"
+   ],
+   "dropped_above": [
+    "CYP",
+    "HKG",
+    "GUY",
+    "SGP",
+    "MLT",
+    "PLW",
+    "GRD",
+    "MDV",
+    "ATG",
+    "SUR",
+    "VCT",
+    "SYC"
+   ],
+   "n_dropped_above": 14,
+   "above_rule_names": [
+    "Mozambique",
+    "Mauritania",
+    "Cambodia",
+    "Mongolia",
+    "Albania",
+    "Georgia",
+    "Guinea",
+    "Lao PDR",
+    "Oman",
+    "The Gambia"
+   ],
+   "above_rule_ssa_names": [
+    "Mozambique",
+    "Mauritania",
+    "Guinea",
+    "The Gambia"
+   ],
+   "dropped_above_names": [
+    "Cyprus",
+    "Hong Kong (China)",
+    "Guyana",
+    "Singapore",
+    "Malta",
+    "Palau",
+    "Grenada",
+    "Maldives",
+    "Antigua and Barbuda",
+    "Suriname",
+    "St. Vincent and the Grenadines",
+    "Seychelles"
+   ]
+  }
+ }
+}

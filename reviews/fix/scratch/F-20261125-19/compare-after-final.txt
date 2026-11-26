@@ -1,0 +1,5 @@
+chart views compared: 296
+identical (traces, layout, key, table, drawn text): 296
+chart file changed between the dumps (another agent), compared anyway: 0
+in one dump only: 0
+changed views: 0 (charts: none)

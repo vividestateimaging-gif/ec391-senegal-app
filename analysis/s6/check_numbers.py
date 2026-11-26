@@ -240,11 +240,14 @@ def main() -> int:
           and [t["iso3"] for t in src["derived_top"]] == top_n(dc, len(src["derived_top"]))
           and all(t["value"] != 0 for t in src["official_top"] + src["derived_top"]))
     zero_bars = [k for k in cats if oc.get(k) == "zero" or dc.get(k) == "zero"]
-    bz = after(bs["note"], "A figure of zero shows no bar either:")
+    # On the site a bar of exactly 0 gets a '0' at the axis and a missing bar draws nothing. So the note must say a zero
+    # shows as '0' (never that it shows no bar), name every zero bar, and name none when no bar is a zero.
+    bz = after(bs["note"], "A figure of zero shows as a '0' at the axis:")
     print(f"info by-source: zero bars {zero_bars}, note says '{bz.strip()}'")
-    check("by-source note: a missing bar means not listed or confidential, and it names each zero bar",
+    check("by-source note: a missing bar means not listed or confidential, a zero shows as '0' at the axis, "
+          "and it names each zero bar",
           "A missing bar means that view has no figure for the economy: it is not listed, or its figure is confidential."
-          in bs["note"] and "reported as zero, or confidential" not in bs["note"]
+          in bs["note"] and "reported as zero, or confidential" not in bs["note"] and "shows no bar" not in bs["note"]
           and all(nm6[k] in bz for k in zero_bars) and bool(bz) == bool(zero_bars), bz)
 
     # mirror table: Senegal's latest report against each partner's report for the same year
@@ -405,6 +408,13 @@ def main() -> int:
           "or reported as zero" not in page and "or reported as zero" not in tx and bool(gap_line)
           and all(n in gap_line for n in tz_names)
           and all(str(y) in gap_line for ys in tz.values() for y in ys), gap_line[:80])
+    # the site draws a '0' at the axis for a zero bar and a point at zero on a line, so no section 6 text may say a
+    # zero shows no bar (the old by-source wording)
+    hidden = ("shows no bar", "no bar either")
+    texts = [(p.stem, " ".join(str(chart(p.stem).get(k, "")) for k in ("title", "subtitle", "note", "takeaway")))
+             for p in sorted(CHARTS.glob("s6-*.json"))] + [("takeaways.md", tx), ("content/s6.md", page)]
+    said = [name for name, t in texts if any(w in t.lower() for w in hidden)]
+    check("no section 6 chart text, takeaways.md or content/s6.md says a zero shows no bar", not said, str(said))
 
     print(f"\n{fails} check(s) failed")
     return 1 if fails else 0
