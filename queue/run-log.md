@@ -583,3 +583,38 @@
   - No new fix tasks. F-20261124-2's s4 leftovers (NOTE_2024 and typed lecture dates) folded into F-20261125-2's notes and done_when. 14 new AI-CHECK candidates (5, 5, 4) in reviews/ai-checks/.
   - One chained check command was denied by the approval check and redone as single commands. The agents report the same for full-path python and subprocess wrappers.
   - Next round: F-20261125-2, F-20261125-4, F-20261125-5 (builders). F-20261125-7 after.
+    - **Section 9:** world ranks now include Kosovo and West Bank and Gaza and leave out Taiwan. The fiscal chart has a GDP footnote. The verdict heading now says no Dutch disease is visible yet.
+    - **IMF oil revenue (section 9):** the claim checker misread the IMF table. 0.5% and 0.9% are the figures for 2022 and 2023, and 1.6% is the average for 2024 to 2040, not a third year. The page now follows the table and adds the IMF's 3% peak in 2030 and its 1.5% average over 25 years. The checker's misreading is logged as an AI-check candidate.
+    - **Gravity:** numbers that used to be typed into chart notes are now computed, and the notes name the WDI series behind the BACI gap. A note wrongly said 2024 was Senegal's first year of crude exports. BACI shows some crude in 19 of the 21 years before, so it now says 2024 is when exports took off.
+    - **Section 2:** all six rank charts now say what rank 1 means.
+    
+    **Checks I ran myself:** all 142 charts pass the validator. The internal-id finder found nothing. The content and cited-number checks found no problems on sections 2, 3, 4, 9 and gravity. The section 4 and section 9 check scripts pass. Every changed file is within the files each agent was allowed to write. I didn't build the app because no app task ran.
+    
+    **Queue changes:** I made no new fix tasks. Section 4 still has typed numbers (the year 2024 and some lecture dates), so I added them to F-20261125-2, which already owns section 4. The next round runs F-20261125-2, F-20261125-4 and F-20261125-5.
+    
+    **Blocked:** this session can't approve permission prompts, so one chained check command was refused and I ran the checks one at a time instead. The agents hit the same with full-path Python and wrapper scripts.
+    
+    **Waiting on you (details in `queue/NEEDS-YOU.md`):**
+    - Redeploy with `vercel deploy --prod --yes`. The live site is still the Nov 21 build, and this round changed 25 more charts.
+    - Write "Our take" on the AI-check candidates. This round added 14 more in `reviews/ai-checks/`.
+    - Close the three clearance questions with Ramondo, or tell me to keep the fallbacks for good.
+- 12:30 usage limit, sleeping 30 min
+- 13:00 round 4 started
+    All three agents are running (section 4, sections 7 and 1, and the app tables). No `main` task is ready this round, so I'm waiting for them to finish before I run the checks.
+    
+    The section 4 fix (F-20261125-2) is finished. Its report says every done_when item is met, and I'll re-run the checks myself once the other two agents finish.
+    
+    The app fix (F-20261125-5) is finished. The tables now fit or show a visible "scroll sideways" cue. The Methods page still has semicolons, and they come from `data/MANIFEST.csv`, which the app agent isn't allowed to edit. When the round ends I'll queue a separate fix task for those manifest lines. Still waiting on the sections 7 and 1 fix.
+    
+    You've hit your session limit · resets 5pm (America/Los_Angeles)
+- 13:27 usage limit, sleeping 215 min
+- 17:02 round 4 started
+  - 17:05 orchestrator entry (Wed Nov 25). Inbox empty. F-20261125-2, F-20261125-4 and F-20261125-5 were still `running` from the cut-off 13:00 round. F-20261125-2 and F-20261125-5 had finished before the cut-off (progress files hold final reports), so I re-ran their checks instead of relaunching them and marked both done. The Methods semicolons left in F-20261125-5 all come from data/MANIFEST.csv, so that item became new task F-20261125-9 (data-puller). F-20261125-4 was really cut off: relaunched with "resume from progress file" (attempt 2). With F-20261125-2 done, F-20261125-6 became ready. Launched F-20261125-4, F-20261125-6 and F-20261125-7 together (builders only).
+  - F-20261125-2 (section-analyst, fable): done. s4 world group is World Bank economies only: RCA ranks of 208, K/L 145 of 173, world median 199,425, hc 134 of 144, 48 abundance ratios recomputed, fuel-share zeros drawn as zeros, typed years and lecture dates now computed. Orchestrator checks: verify_outputs passes, check_determinism DETERMINISTIC (16 outputs), check_content and check_cited_numbers clean on s4 (319) and s5 (205).
+  - F-20261125-5 (app-builder, opus): done. New TableScroll box with hint line and edge fades. 0 tables cut without a cue on all 11 pages at 1440 and 390 px, render test 419/419, npm run build passes (re-run by orchestrator).
+  - F-20261125-4 (section-analyst, opus): done for every site-facing item. WAEMU origin rule 30% (2017 WTO review) with the 1994 40% as history, Guinea-Bissau "Member", TIFA counted (8 of 10 through a bloc), SEZ note says the 2017 review gives no zone counts (grader's premise wrong, logged), HIPC Apr 2004 from IMF PR 04/78. data/clean/policy_case_facts.csv still says 40%: its builder needs pdftotext (poppler), which agents may not install. Split into F-20261125-10 (human, brew install poppler and rerun) and F-20261125-11 (agent, rebuild s7 and s9 and fix the manifest row). bs4, lxml and soupsieve installed in .venv and pinned in requirements.txt.
+  - F-20261125-6 (research-writer, opus): done. Home ranks 8 of 208, 145 of 173, 46 of 194, 182 of 191. Twelve index table cells shortened, the table fits from 960 to 1920 px.
+  - F-20261125-7 (data-puller, opus): done. No source publishes Senegal FDI stock by sector (BCEAO Senegal and regional reports, OECD industry dataflows, IMF DIP, UNCTADstat checked). Saved data/clean/fdi_sector_flows.csv (2024 FDI debt inflows, 8 sectors, total 1,694.6 billion CFA francs) and data/clean/fdi_sector_stock.csv (WAEMU-wide stock shares, end-2024 flagged as a repeat of end-2023). 10 MANIFEST rows, two OECD files over 5 MB git-ignored. Found that s6-flows-by-sector divides by the wrong total and misses fishing and services. F-20261125-8's notes and done_when updated to fix that and add a WAEMU stock chart.
+  - Orchestrator checks after the agents: validator 142/142, find_internal_ids 0, check_content clean on home, s1 and s7, check_cited_numbers home 374 (0 not found), s1 277 (0), s7 358 (the same 3 paragraph-number leads as before), s7 check_numbers 55 pass, FDI cleaner re-runs clean. All changes stayed inside each task's allowed files.
+  - New tasks: F-20261125-9 (Methods punctuation in MANIFEST.csv, T5.1 to T5.3 now wait on it), F-20261125-10 (human, needs_human), F-20261125-11 (agent, after F-20261125-10, does not block the checkers). 16 new AI-check candidates (3, 6, 2, 1, 4).
+  - Next round: F-20261125-8 and F-20261125-9. Then T5.1, T5.2 and T5.3 (checkers, fix round 1 recheck).

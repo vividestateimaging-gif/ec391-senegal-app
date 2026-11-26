@@ -4735,3 +4735,414 @@ analysis/s9/ (scripts, and takeaways.md via scripts), charts/s9-* (through scrip
 ## Final report
 End with: what changed (before and after hashes of changed charts and takeaways), check results with counts, anything left over, and AI-CHECK candidates. Set Status: done in the progress file only if every done_when item is met.
 ```
+
+### 2026-11-25 13:00 | Cayden Khullar | human prompt | session c3ec7781-7e84-4149-a188-da3c0a8db08a
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-25 13:02 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261125-2 s4 world group fix | session c3ec7781-7e84-4149-a188-da3c0a8db08a
+
+```text
+You are the section-analyst for task F-20261125-2 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1. This is part of the T5.4 fix loop, fix round 1 of 3.
+
+**Keep a progress file at `reviews/fix/F-20261125-2.md`. If it already exists, resume from it.** Update it after every step so a cut-off run can resume.
+
+## Task
+Title: Section 4 world group (T5.1 M2) and s5 page repeat
+Workflow ref: reviews/verify-report.md M2 and section 3 item 10.
+
+Done when: The s4 world groups (BACI and Penn World Table) keep only World Bank economies from regions.csv: RCA ranks of 208 (HS 25 rank 8, HS 03 rank 25), fuel share 40 of 208, capital per worker 145 of 173 with world median 199,425 and Senegal at 0.20 of it, human capital 134 of 144, the 48 abundance ratios recomputed, content/s4.md, analysis/s4/takeaways.md and content/s5.md carry the new values, s4-fuel-share draws 0.0% fuel shares as zeros not gaps, analysis/s4/verify_outputs.py passes, every changed section gives byte-identical output twice, check_content.py and check_cited_numbers.py pass on every changed section, scripts/find_internal_ids.py still clean, validator passes, and no s4 chart note or takeaway types the year 2024 or a lecture date (each comes from data/clean or config/class_links.json by code).
+
+## Task notes (from queue/queue.json, copied in full)
+Added Nov 25 by the orchestrator from T5.1 (fix round 1). It waits for F-20261124-2 because both edit section 4 files. Read reviews/verify-report.md M2 and the s4-fuel-share point in item 10. Fix the world groups in code, never by typing numbers. The home page numbers are updated in F-20261125-6, so do not edit content/home.md. Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-2.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-2.md. Nov 25 round 5: F-20261124-2 left typed numbers in s4 for this task: NOTE_2024 in analysis/s4/common.py ("2024" typed three times, used in 7 s4 notes), endowments.py "first oil (2024)" and "lecture of Sep 29", write_text.py Sep 24 and Oct 15 lecture dates. Compute them from data/clean or read them from config/class_links.json, as F-20261124-2 did for gravity and s2. See reviews/fix/F-20261124-2.md "Left over".
+
+(F-20261124-2 is now done. Its progress file reviews/fix/F-20261124-2.md shows how it computed gravity and s2 years and read lecture dates from config/class_links.json. Follow the same pattern. Also note from it: endowments.py RENTS_YEAR now uses the same computed helper as the fuel-share note.)
+
+## The checker findings (reviews/verify-report.md, quoted)
+**M2. Section 4 world group counts territories that are not World Bank economies (home page, sections 4 and 5).** The notes say the world group is "every World Bank economy" (s4-top5-rca), "the 212 World Bank economies exporting in 2024" (s4-endowments-table) and "the 175 World Bank economies with 2023 data" (s4-capital-per-worker). The numbers are reproduced only when Anguilla, Cook Islands, Montserrat and Niue (BACI) or Anguilla, Montserrat and Taiwan (Penn World Table) are kept. They are in `regions.csv` with no World Bank region. Sub-Saharan ranks are right.
+
+| Number | Shown | Under the stated rule |
+|---|---|---|
+| RCA world ranks 2024, HS 67 / 25 / 03 / 28 / 12 | 2, 9, 26, 8, 15 of 212 | 2, 8, 25, 8, 15 of 208 |
+| Fuel share of goods exports 2024, world rank | 40 of 212 | 40 of 208 |
+| Capital per worker 2023, world rank | 147 of 175 | 145 of 173 |
+| World median capital per worker | 213,172 | 199,425 |
+| Senegal's capital per worker against the world median | 0.19 | 0.20 |
+| Human capital index, world rank | 135 of 145 | 134 of 144 |
+| World group for the abundance ratios | 175 / 144 economies | 173 / 143 |
+| Abundance ratios (48 values, 2 decimals) | e.g. Sub-Saharan Africa 4.04, Côte d'Ivoire 2.85, Ghana 2.74, Mali 5.41, Senegal 4.54 | 4.01, 2.84, 2.73, 5.38, 4.52 (30 of 48 values change; Senegal's 4.5 and 0.84 on the home page hold) |
+
+Where it appears: s4-top5-rca, s4-endowments-table, s4-capital-per-worker, s4-abundance-ratios; content/home.md lines 72 and 74 (NOT yours, F-20261125-6 does home); content/s4.md lines 7, 15, 49, 51, 53, 55; content/s5.md line 77 (135 of 145); analysis/s4/takeaways.md lines 7, 9, 10, 16, 20, 21, 23, 24.
+Raw files: data/raw/pwt/ (PWT 11.0), BACI via data/clean/trade_sen_hs6.parquet and trade_world_hs2.parquet (raw zip not on the Mac), data/clean/regions.csv.
+Common fix (as done for s3 in F-20261125-1 and s9 in F-20261125-3): build the world group from regions.csv rows that have a World Bank region (region != ''), not just is_aggregate == 0.
+
+Section 3 item 10 (s4 part): s4-fuel-share draws 9 peer points as gaps where BACI shows exports with 0.0% fuel (Guinea-Bissau 2007, 2008, 2016, 2017, 2023, 2024; Cabo Verde 2003; The Gambia 2005; Sierra Leone 2003). Draw them as zeros.
+
+Verify each finding yourself from data/clean before changing anything. If the checker is wrong on a point, say so with evidence in the progress file and log it as an AI-CHECK candidate. Any number in new text must come from code, not be typed. content/s5.md line 77 should cite the human capital rank in a way that stays in step with s4 (read from the s4 output by code if s5 text is built by a script, or update the hand-written page text to the computed value and make sure check_cited_numbers.py s5 passes).
+
+## Other agents running right now
+- F-20261125-4 (section-analyst) is editing analysis/s7/, analysis/s1/, charts/s7-*, charts/s1-*, content/s7.md, content/s1.md and two clean fact builders. Do not touch those.
+- F-20261125-5 (app-builder) is editing app/src. Do not touch app/.
+- Do not edit content/home.md (F-20261125-6 does that later). If a fix seems to need a shared module outside analysis/s4/ (and content/s5.md), stop and note it in the progress file instead.
+
+## Rules for every analyst (WORKFLOW.md)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your RUBRIC-CHECKLIST.md rows (answers must still hold)
+4.1 RCA by sector, compared with 2-3 regional peers. 4.2 Has comparative advantage shifted over the past decade? Which direction? 4.3 Labor-abundant, capital-abundant or resource-rich? Evidence (K/L ratio, resource rents % GDP). 4.4 Does RCA match the Heckscher-Ohlin prediction? 4.5 What exporters look like (optional, marked "no data"). Also G2: rankings with "of N" global and regional.
+
+## DECISIONS.md items that apply
+- G1.5: BACI for product mix, partners, RCA and gravity. Senegal series start in 2003.
+- G1.3: WDI GDP for every "% of GDP".
+- D10: "Top quarter" means rank / N of 0.25 or less, stated on the page.
+- D11: no internal ids (G1.x, T1.x) in chart text.
+- D13: keep wigs (HS 67) in the top five RCA products, and the s4 page says why a small product can have a high RCA.
+- Also settled in Wave 1: BACI V202601 runs through 2024. Every rank says "of N" and uses 1 as best.
+
+## Wave 1 source reports
+reviews/wave1/T1.2.md (trade flow data: BACI), reviews/wave1/T1.1.md (macro: PWT, resources, social).
+
+## How to run
+- Python: `.venv/bin/python`. Validator: `.venv/bin/python scripts/validate_charts.py`. Checks: `.venv/bin/python scripts/find_internal_ids.py`, `.venv/bin/python scripts/check_content.py s4` (and s5), `.venv/bin/python scripts/check_cited_numbers.py s4` (and s5), `.venv/bin/python analysis/s4/verify_outputs.py`.
+- Byte-identical check: run the s4 build twice and compare `shasum -a 256` of its outputs.
+- Nobody can approve permission prompts during this run, so prefer plain single commands (`.venv/bin/python path/to/script.py`, `shasum -a 256 files`) over inline Python heredocs, pipes, `&&` chains or for-loops, which may be denied. If a command is denied, find a simpler form and note it.
+- Plain English, short sentences, no em dashes or semicolons in site text.
+- Rule 4 of CLAUDE.md: any AI mistake you find goes in reviews/ai-checks/F-20261125-2.md as a candidate (the M2 world-group bug itself is one, and so are the typed years).
+
+## Files you may write
+analysis/s4/ (scripts, and takeaways.md via scripts), charts/s4-* (through scripts only), content/s4.md, content/s5.md (line 77 human capital rank only, unless another s5 line repeats an s4 number), reviews/fix/F-20261125-2.md, reviews/ai-checks/F-20261125-2.md. Nothing else.
+
+## Final report
+End with: what changed (before and after hashes of changed charts and takeaways), check results with counts, anything left over, and AI-CHECK candidates. Set Status: done in the progress file only if every done_when item is met.
+```
+
+### 2026-11-25 13:02 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261125-4 s7 and s1 claim fixes | session c3ec7781-7e84-4149-a188-da3c0a8db08a
+
+```text
+You are the section-analyst for task F-20261125-4 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1. This is part of the T5.4 fix loop, fix round 1 of 3.
+
+**Keep a progress file at `reviews/fix/F-20261125-4.md`. If it already exists, resume from it.** Update it after every step so a cut-off run can resume.
+
+## Task
+Title: Section 7 and section 1 claim fixes, SEZ number (T5.2, T5.3)
+Workflow ref: reviews/claims-report.md failed claims 1, 2, 4, reviews/verify-report.md section 3 item 6, reviews/grade-report.md fix 5.
+
+Done when: The WAEMU rule of origin says 30% from WTO TPR 2017 para 3.35 (or both rules with dates) in content/s7.md, s7-integration-stages and data/clean/policy_case_facts.csv, s7-bloc-members shows Guinea-Bissau as a member with no suspension (D17(c)), the s7-investment-provisions count includes the US-WAEMU TIFA or says why not, s7-sez-regime and content/s7.md give the SEZ numbers from WTO TPR 2017 paras 3.42 to 3.45 for row 7.6, the HIPC completion point reads Apr 2004 (IMF Press Release 04/78, saved to data/raw with a manifest row) in s1-timeline-events and s1-income-timeline, analysis/s7/check_numbers.py passes, G19_STATUS untouched, every pending_clearance field kept, every changed section gives byte-identical output twice, check_content.py and check_cited_numbers.py pass on every changed section, scripts/find_internal_ids.py still clean, validator passes.
+
+## Task notes (from queue/queue.json, copied in full)
+Added Nov 25 by the orchestrator from T5.1, T5.2 and T5.3 (fix round 1). It waits for F-20261124-2 because both edit section 1 build files. Read the four references in workflow_ref. Every new fact comes from a saved file in data/raw with a manifest row (rule 1). Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-4.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-4.md.
+
+**Orchestrator clarification this round (narrow exception to "do not edit scripts/"):** data/clean/policy_case_facts.csv is built by scripts/t15_policy/build_blocs_facts.py and data/clean/t16_timeline_events.csv by scripts/t16_profile_data.py. You may edit those two builder scripts only, and only for the rule-of-origin row and the HIPC row (E04). Rerun them only if every other output they write stays byte-identical (check with shasum before and after). If a builder needs a raw file that is not on the Mac, do not rerun it: stop and record exactly what is missing in the progress file. Update the matching data/MANIFEST.csv rows (row counts, sha, notes) only as those builders already do. Nothing else in scripts/.
+
+## The checker findings (quoted)
+**claims-report failed claim 1. Wrong (outdated): the WAEMU rule of origin is given as 40% value added, the newer WTO review says 30%.**
+- Where: content/s7.md 7.3 ("Industrial goods, for example, need value added of at least 40% of the ex-factory price"), charts/s7-integration-stages.json WAEMU row, data/clean/policy_case_facts.csv row waemu_rules_of_origin.
+- Cited source: WTO RTA factual presentation of the WAEMU customs union (RTA 97), p.2 (data/raw/wto_docs/WTO_RTA_factual_presentation_WAEMU.pdf): "...when the value added is at least 40% of the ex-factory price of the industrial product".
+- Why it fails: that summary describes the original 1994 treaty annex. The WTO Trade Policy Review 2017 common report on WAEMU (data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf, para 3.35, page 36) says: "the origin status (sufficient processing or working) requires either a change in the first four digits of the HS tariff heading or community value added of 30% or more of the ex-factory cost price excluding tax for the said products." The factual presentation itself warns "These percentages may be modified by the Council of Ministers."
+- Fix: "at least 30% community value added of the ex-factory price (or a change of four-digit tariff heading), per the WTO's 2017 review", or "40% under the 1994 treaty annex, 30% in the WTO's 2017 review". Update the chart note's source line and the clean fact row.
+
+**claims-report failed claim 2. Decision compliance: Guinea-Bissau suspension on the section 7 page although D17(c) says to leave it off.**
+- Where: charts/s7-bloc-members.json, Guinea-Bissau row, ECOWAS column: "Member, suspended from decision-making bodies since 27 November 2025 (pending clearance)".
+- D17(c): "Leave Guinea-Bissau's suspension off the section 7 page until Ramondo answers G1.9", and the SOURCES.md fallback for the ECOWAS Commission says "Leave the suspensions out". Guinea's suspension is already left out.
+- Fix: set the Guinea-Bissau ECOWAS cell to "Member" (as for Guinea). Keep the detail in config/peers.json and data/clean/policy_blocs.csv (do not edit those).
+
+**claims-report failed claim 4. Wrong (month): HIPC completion point dated "Mar 2004".**
+- Where: charts/s1-timeline-events.json Date column ("Mar 2004 | HIPC debt relief completed"), the matching event marker in charts/s1-income-timeline.json, data/clean/t16_timeline_events.csv E04 (date 2004-03, precision month). content/s1.md ("completed in 2004") is right.
+- The saved source (data/raw/worldbank/T1.6/wb_hipc_completion_point_2004.pdf, dated March 26, 2004) is the staff paper asking the Boards to decide. The completion point was reached when the Boards approved it on 19 April 2004 (IMF Press Release No. 04/78, April 19, 2004, https://www.imf.org/en/news/articles/2015/09/14/01/49/pr0478, an approved IMF page).
+- Fix: fetch and save that press release untouched in data/raw/imf/ (own new directory, e.g. data/raw/imf/press-releases/), add a data/MANIFEST.csv row (file, source, url, retrieved 2026-11-25, rows, notes), verify the date and quote yourself, then date the event Apr 2004 with the press release as its source. If the page will not download without a login or CAPTCHA, stop that item, drop the month to "2004" instead, and note it.
+
+**verify-report section 3 item 6. s7-investment-provisions takeaway:** "10 treaties in force ..., 7 of them through ECOWAS, WAEMU or the African Union". The count leaves out the in-force United States - WAEMU TIFA (2002), which Senegal is party to through WAEMU. Counting it gives 8. Include it (computed from data/clean/policy_bits.csv or whatever file holds it) or say in the note why it is left out.
+
+**grade-report fix 5 (the 7.6 part only).** For row 7.6, the 2017 WTO Trade Policy Review (Senegal annex, paras 3.42 to 3.45, already an approved source on file) describes the free-export enterprises and the Diass zone. Add whatever counts it gives (approved firms, exports, jobs) to charts/s7-sez-regime.json and content/s7.md, and say in one line that no approved source gives zone FDI after 2017. Every number must be read by code from the saved raw PDF (or a clean file built from it with a quote), not typed. Find the saved Senegal TPR file via data/MANIFEST.csv. (The text-cutting part of fix 5 is not in this task.)
+
+Verify each finding yourself from the saved raw files before changing anything. If the checker is wrong on a point, say so with evidence in the progress file and log it as an AI-CHECK candidate. Any number in new text must come from code, not be typed. Keep every pending_clearance field as it is, and leave G19_STATUS untouched.
+
+## Other agents running right now
+- F-20261125-2 (section-analyst) is editing analysis/s4/, charts/s4-*, content/s4.md, content/s5.md. Do not touch those.
+- F-20261125-5 (app-builder) is editing app/src. Do not touch app/.
+- Do not edit content/home.md (F-20261125-6 does that later). If a fix seems to need a shared module outside analysis/s7/, analysis/s1/ and the two builder scripts named above, stop and note it in the progress file instead.
+
+## Rules for every analyst (WORKFLOW.md)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your RUBRIC-CHECKLIST.md rows (answers must still hold)
+1.1 Geography, population, official language(s), political system, capital. 1.2 Historical trajectory: development phases, structural breaks.
+7.1 WTO membership, average MFN applied tariff, peak tariffs. 7.2 PTAs: partner, year in force, scope. 7.3 Regional bloc and stage of integration (FTA, CU, common market). 7.4 Non-tariff measures. 7.5 BITs in force: how many, which partners. 7.6 SEZs / export processing zones and their role in FDI. 7.7 Recent restrictions or controversies.
+
+## DECISIONS.md items that apply
+- G1.9: official texts (ECOWAS, AU and AfCFTA Secretariat, USTR and the Federal Register, FAOLEX) for dates and legal status only, pending Ramondo. Until cleared, every fact from these carries pending_clearance and has an approved fallback where one exists.
+- G1.10 and D9: election details left off. The profile says who is president and nothing more.
+- D11: no internal ids (G1.x, T1.x) in chart text.
+- D17(c): leave Guinea-Bissau's suspension off the section 7 page until Ramondo answers G1.9. D17(d): "of these 15" in the AfCFTA sentence (keep).
+- Also settled in Wave 1: investment treaties from the UNCTAD IIA Navigator (29 BITs, 21 in force, plus 15 treaties with investment provisions) in data/clean/policy_bits.csv. Bloc dates in config/peers.json are verified.
+
+## Wave 1 source reports
+reviews/wave1/T1.5.md (trade policy, blocs, agreements, BITs, SEZ law), reviews/wave1/T1.6.md (profile and timeline events, HIPC).
+
+## How to run
+- Python: `.venv/bin/python`. Validator: `.venv/bin/python scripts/validate_charts.py`. Checks: `.venv/bin/python scripts/find_internal_ids.py`, `.venv/bin/python scripts/check_content.py s7` (and s1), `.venv/bin/python scripts/check_cited_numbers.py s7` (and s1), `.venv/bin/python analysis/s7/check_numbers.py`.
+- Byte-identical check: run the s7 and s1 builds twice and compare `shasum -a 256` of their outputs.
+- Nobody can approve permission prompts during this run, so prefer plain single commands (`.venv/bin/python path/to/script.py`, `shasum -a 256 files`) over inline Python heredocs, pipes, `&&` chains or for-loops, which may be denied. If a command is denied, find a simpler form and note it.
+- Never sign in, enter credentials or solve a CAPTCHA.
+- Plain English, short sentences, no em dashes or semicolons in site text.
+- Rule 4 of CLAUDE.md: any AI mistake you find goes in reviews/ai-checks/F-20261125-4.md as a candidate (the outdated 40% rule, the D17(c) breach, the staff-paper date taken as the decision date and the missing TIFA are all candidates).
+
+## Files you may write
+analysis/s7/, analysis/s1/ (scripts, and takeaways.md via scripts), charts/s7-* and charts/s1-* (through scripts only), content/s7.md, content/s1.md (only if a fix needs it), scripts/t15_policy/build_blocs_facts.py and scripts/t16_profile_data.py (the narrow exception above) and the clean files and MANIFEST rows they write, a new data/raw/imf/press-releases/ folder with its one MANIFEST row, reviews/fix/F-20261125-4.md, reviews/ai-checks/F-20261125-4.md. Nothing else.
+
+## Final report
+End with: what changed (before and after hashes of changed charts, clean files and takeaways), check results with counts, anything left over, and AI-CHECK candidates. Set Status: done in the progress file only if every done_when item is met.
+```
+
+### 2026-11-25 13:02 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | F-20261125-5 app table overflow fix | session c3ec7781-7e84-4149-a188-da3c0a8db08a
+
+```text
+You are the app-builder for task F-20261125-5 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app, the site is in app/, Vite + React + TypeScript + Plotly). Attempt 1. This is part of the T5.4 fix loop, fix round 1 of 3.
+
+**Keep a progress file at `reviews/fix/F-20261125-5.md`. If it already exists, resume from it.** Update it after every step so a cut-off run can resume.
+
+## Task
+Title: Wide tables clipped, Methods semicolons (T5.3)
+Workflow ref: reviews/grade-report.md fix 4 and reviews/ai-checks/T5.3.md.
+
+Done when: No table on home, case study or Methods is cut off at 1440px or on a phone without a visible scroll cue or wrapped cells (re-run reviews/wave5/scratch/table_overflow.mjs or an equivalent check and record the result), the Methods page text has no semicolons or em dashes, npm run build passes in app/, validator passes.
+
+## Task notes (from queue/queue.json, copied in full)
+Added Nov 25 by the orchestrator from T5.3 (fix round 1). Fix the table styles in app/src. Shortening the home table cells is F-20261125-6. Do not deploy (Cayden deploys). Keep a progress file at reviews/fix/F-20261125-5.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-5.md.
+
+## The checker findings (quoted)
+**grade-report fix 4. +1 (data quality, G5): stop tables from being cut off.** At 1440 px the home page index table ("How Senegal ranks on governance, business climate and logistics", content/home.md) is 818 px in a 750 px column, so its "What it means for trade and investment" column ends mid-word. The case study "Ranks used on this page" table (content/s9.md) and the Methods data dictionary (22 tables, 979 to 1376 px in an 898 px column, visible when a publisher group is opened) do the same, and on a phone every table does. The container has `overflow-x: auto`, but macOS hides the scrollbar, so the table just looks truncated. Fix in the app's table styles (app/src): let long cells wrap, or show a visible scrollbar or edge fade with a "scroll sideways" hint. (Shortening the "What it means" cells in content/home.md is F-20261125-6, not yours.)
+
+**reviews/ai-checks/T5.3.md candidate.** The app's table styling (page-text tables and the "Show the numbers as a table" views inside chart cards) puts tables wider than their column in a container with overflow-x: auto. Measured with reviews/wave5/scratch/table_overflow.mjs on the local build: home index table 818 px in 750 px, cut mid-word ("Accountable government makes policy more predi"); Methods data dictionary 22 tables of 979 to 1376 px in 898 px; case study "Ranks used on this page" 764 px in 750 px, Source column clipped. At 390 px (phone) every one of the 142 chart data tables and both home tables are wider than the 344 px card. Screenshots: reviews/wave5/screens/local-laptop-home-01.png, local-laptop-methods-03.png, local-laptop-s9-12.png, localphone-phone-home-02.png. The chart-card tables visible by default (for example s7-bound-applied, s4-top5-rca) wrap their cells and fit, so the fix is known to work in this codebase. Suggested: let page-text and data tables wrap long cells (white-space: normal, table-layout: auto, max-width: 100%), and where side-scrolling is kept, show a visible scrollbar or an edge fade plus a "scroll sideways" hint.
+
+Also from the T5.3 grader: the Methods page text has semicolons and em dashes. Find where that text comes from (app/src page code, or a Markdown/data file it renders). Fix it in app/src. If the semicolons come from a file outside app/ (for example a content/ page or a generated data dictionary), note exactly which file and line in the progress file instead of editing it, and say so in your final report.
+
+Verify the problems yourself first (build, preview locally, measure) before changing anything. A note from an earlier round: wide tables on phones were given a scroll shadow, which is one of "four design changes" Cayden has yet to confirm. Make sure whatever cue you use is actually visible on macOS with hidden scrollbars.
+
+## Rubric rows this touches
+G5: Label axes, units, footnotes, source on every figure/table (readable tables). X5: Methods page with formulas and data dictionary.
+
+## DECISIONS.md items that apply
+- D11: no internal ids (G1.x, T1.x) in chart text.
+- Site text: plain English, short sentences, no em dashes or semicolons.
+
+## Other agents running right now
+- F-20261125-2 (section-analyst) edits analysis/s4/, charts/s4-*, content/s4.md, content/s5.md. F-20261125-4 (section-analyst) edits analysis/s7/, analysis/s1/, charts/s7-*, charts/s1-*, content/s7.md, content/s1.md and two clean data builders. Do not touch any of those. Chart JSON files may change under you while you work; that is expected.
+
+## How to run
+- Build: `npm run build` in app/ (use `npm --prefix app run build` from the repo root if cd is denied). Validator: `.venv/bin/python scripts/validate_charts.py`.
+- The overflow check: reviews/wave5/scratch/table_overflow.mjs (read it first to see how it is run, for example against `npm --prefix app run preview`). You may copy it to reviews/fix/scratch/ and adapt it there, rather than editing the checker's original. Keep any screenshots you take under reviews/fix/scratch/F-20261125-5/.
+- Do not deploy. Never sign in anywhere.
+- Nobody can approve permission prompts during this run, so prefer plain single commands over inline heredocs, pipes, `&&` chains or for-loops, which may be denied. If a command is denied, find a simpler form and note it. Stop any preview server you start before you finish.
+- Rule 4 of CLAUDE.md: any AI mistake you find goes in reviews/ai-checks/F-20261125-5.md as a candidate (the hidden-scrollbar table clipping is one).
+
+## Files you may write
+app/src/ (styles and components), reviews/fix/F-20261125-5.md, reviews/fix/scratch/ (your copy of the overflow check and screenshots), reviews/ai-checks/F-20261125-5.md. Nothing else. Do not change package.json dependencies.
+
+## Final report
+End with: what changed (files and a one-line why for each), the overflow measurements before and after at 1440 px and 390 px for home, case study and Methods, the build and validator results, anything left over (including any semicolon source outside app/), and AI-CHECK candidates. Set Status: done in the progress file only if every done_when item is met.
+```
+
+### 2026-11-25 17:03 | Cayden Khullar | human prompt | session 3fe31387-ff85-4aae-9dca-cf8890398b76
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-25 17:05 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261125-4 resume s7/s1 fixes | session 3fe31387-ff85-4aae-9dca-cf8890398b76
+
+```text
+You are the section-analyst for task F-20261125-4 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 2. This is part of the T5.4 fix loop, fix round 1 of 3.
+
+**Keep a progress file at `reviews/fix/F-20261125-4.md`. It already exists: resume from it, do not start over.** Attempt 1 was cut off by the usage limit. Its log shows steps 1 to 3 and 5 to 9 done (rules read, findings verified, IMF Press Release 04/78 saved with a manifest row, t16 builder edited and rerun, s1 rebuilt twice, build_blocs_facts.py edited but not rerun, s7 scripts edited including the new analysis/s7/tpr_facts.py). Still open: step 10 (content/s7.md), step 11 (s7 builds twice and all checks), step 12 (AI-check candidates), step 13 (final report). Re-check the state of every file the log says was changed before you continue, because the cut-off may have come mid-edit. Update the progress file after every step.
+
+## Task
+Title: Section 7 and section 1 claim fixes, SEZ number (T5.2, T5.3)
+Workflow ref: reviews/claims-report.md failed claims 1, 2, 4, reviews/verify-report.md section 3 item 6, reviews/grade-report.md fix 5.
+
+Done when: The WAEMU rule of origin says 30% from WTO TPR 2017 para 3.35 (or both rules with dates) in content/s7.md, s7-integration-stages and data/clean/policy_case_facts.csv, s7-bloc-members shows Guinea-Bissau as a member with no suspension (D17(c)), the s7-investment-provisions count includes the US-WAEMU TIFA or says why not, s7-sez-regime and content/s7.md give the SEZ numbers from WTO TPR 2017 paras 3.42 to 3.45 for row 7.6, the HIPC completion point reads Apr 2004 (IMF Press Release 04/78, saved to data/raw with a manifest row) in s1-timeline-events and s1-income-timeline, analysis/s7/check_numbers.py passes, G19_STATUS untouched, every pending_clearance field kept, every changed section gives byte-identical output twice, check_content.py and check_cited_numbers.py pass on every changed section, scripts/find_internal_ids.py still clean, validator passes.
+
+## Task notes (from queue/queue.json)
+Added Nov 25 by the orchestrator from T5.1, T5.2 and T5.3 (fix round 1). It waits for F-20261124-2 because both edit section 1 build files. Read the four references in workflow_ref. Every new fact comes from a saved file in data/raw with a manifest row (rule 1). Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-4.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-4.md. Nov 25 13:05 round: launched (attempt 1). Narrow exception granted by the orchestrator: it may edit scripts/t15_policy/build_blocs_facts.py and scripts/t16_profile_data.py, only for the rule-of-origin and HIPC rows, because done_when needs the clean rows changed and those builders write them. Nov 25 17:05 round: was still running when the 13:00 round was cut off. Resume from progress file. Relaunched (attempt 2). Known blocker: scripts/t15_policy/build_blocs_facts.py needs bs4, lxml and pdftotext, none installed on this Mac.
+
+## Orchestrator guidance this round on the builder blocker
+data/clean/policy_case_facts.csv must carry the 30% row for done_when, and it may only change by rerunning its builder (never hand-edit a clean file). You may try `.venv/bin/pip install beautifulsoup4 lxml` (single plain command). If that works, pin the exact versions in requirements.txt (you may edit requirements.txt for this only). pdftotext (poppler) is a system tool: do not install it with brew or anything else. If the builder still cannot run, do NOT work around it by rewriting the builder to drop pdftotext. Stop that item, leave policy_case_facts.csv untouched, and write in the progress file, under "Only Cayden can do", the exact commands Cayden must run (for example `brew install poppler`, then the builder command and the sha checks you already listed). Finish every other done_when item. The orchestrator will then route the leftover to Cayden.
+
+## The checker findings (summary, full text in the referenced reports)
+1. claims-report failed claim 1: WAEMU rule of origin given as 40% (1994 treaty annex via the WTO RTA factual presentation). The WTO TPR 2017 WAEMU report para 3.35 says a change in the first four HS digits or community value added of 30% or more. Fix in content/s7.md 7.3, s7-integration-stages, and policy_case_facts.csv.
+2. claims-report failed claim 2: Guinea-Bissau suspension shown on s7-bloc-members against D17(c). Cell should read "Member". Do not edit config/peers.json or data/clean/policy_blocs.csv.
+3. claims-report failed claim 4: HIPC completion point dated Mar 2004 (staff paper date). Should be Apr 2004 from IMF Press Release 04/78 (already saved by attempt 1).
+4. verify-report section 3 item 6: s7-investment-provisions count of 7 misses the in-force United States - WAEMU TIFA (2002). Include it (8) or say why not.
+5. grade-report fix 5 (7.6 part only): add whatever zone counts the 2017 WTO TPR Senegal annex paras 3.42 to 3.45 give to s7-sez-regime and content/s7.md, and say in one line that no approved source gives zone FDI after 2017. Attempt 1 found the paras give no firm, export or job counts for the zones (see the progress file step 3 item 4). Say that plainly on the page and log the grader's premise as an AI-check candidate. Every number read by code from the saved PDF.
+
+Verify each finding yourself from the saved raw files before changing anything (attempt 1 already did, see the log). If a checker is wrong on a point, say so with evidence and log it as an AI-CHECK candidate. Any number in new text must come from code, not be typed. Keep every pending_clearance field as it is, and leave G19_STATUS untouched.
+
+## Other agents running right now
+- F-20261125-6 (research-writer) is editing content/home.md. Do not touch it.
+- F-20261125-7 (data-puller) is adding FDI files under data/raw/, data/clean/fdi_sector_stock.csv and new rows at the end of data/MANIFEST.csv. If you need to change data/MANIFEST.csv, change only your own rows, re-read the file right before each edit, and never rewrite the whole file from an old copy.
+- Do not touch analysis/s4/, analysis/s6/, content/s4.md, content/s5.md, content/s6.md or app/.
+
+## Rules for every analyst (WORKFLOW.md)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your RUBRIC-CHECKLIST.md rows (answers must still hold)
+1.1 Geography, population, official language(s), political system, capital. 1.2 Historical trajectory: development phases, structural breaks.
+7.1 WTO membership, average MFN applied tariff, peak tariffs. 7.2 PTAs: partner, year in force, scope. 7.3 Regional bloc and stage of integration (FTA, CU, common market). 7.4 Non-tariff measures. 7.5 BITs in force: how many, which partners. 7.6 SEZs / export processing zones and their role in FDI. 7.7 Recent restrictions or controversies.
+
+## DECISIONS.md items that apply
+- G1.9: official texts (ECOWAS, AU and AfCFTA Secretariat, USTR and the Federal Register, FAOLEX) for dates and legal status only, pending Ramondo. Until cleared, every fact from these carries pending_clearance and has an approved fallback where one exists.
+- G1.10 and D9: election details left off. The profile says who is president and nothing more.
+- D11: no internal ids (G1.x, T1.x) in chart text.
+- D17(c): leave Guinea-Bissau's suspension off the section 7 page until Ramondo answers G1.9. D17(d): "of these 15" in the AfCFTA sentence (keep).
+- Wave 1: investment treaties from the UNCTAD IIA Navigator (29 BITs, 21 in force, plus 15 treaties with investment provisions) in data/clean/policy_bits.csv. Bloc dates in config/peers.json are verified.
+
+## Wave 1 source reports
+reviews/wave1/T1.5.md (trade policy, blocs, agreements, BITs, SEZ law), reviews/wave1/T1.6.md (profile and timeline events, HIPC).
+
+## How to run
+- Your working directory is the repo. Python: `.venv/bin/python`. Validator: `.venv/bin/python scripts/validate_charts.py`. Checks: `.venv/bin/python scripts/find_internal_ids.py`, `.venv/bin/python scripts/check_content.py s7` (and s1), `.venv/bin/python scripts/check_cited_numbers.py s7` (and s1), `.venv/bin/python analysis/s7/check_numbers.py`.
+- Byte-identical check: run the s7 and s1 builds twice and compare `shasum -a 256` of their outputs.
+- Nobody can approve permission prompts during this run, so use plain single commands (`.venv/bin/python path/to/script.py`, `shasum -a 256 files`). Avoid inline heredocs, pipes, `&&` chains, shell variables and for-loops, which are denied. If a command is denied, find a simpler form and note it.
+- Never sign in, enter credentials or solve a CAPTCHA.
+- Plain English, short sentences, no em dashes or semicolons in site text.
+- Rule 4 of CLAUDE.md: any AI mistake you find goes in reviews/ai-checks/F-20261125-4.md as a candidate.
+
+## Files you may write
+analysis/s7/, analysis/s1/ (scripts, and takeaways.md via scripts), charts/s7-* and charts/s1-* (through scripts only), content/s7.md, content/s1.md (only if a fix needs it), scripts/t15_policy/build_blocs_facts.py and scripts/t16_profile_data.py (the narrow exception above) and the clean files and MANIFEST rows they write, requirements.txt (only to pin bs4 and lxml if you install them), data/raw/imf/press-releases/ and its one MANIFEST row, reviews/fix/F-20261125-4.md, reviews/ai-checks/F-20261125-4.md. Nothing else.
+
+## Final report
+End with: what changed (before and after hashes of changed charts, clean files and takeaways), check results with counts, anything left over (and an "Only Cayden can do" list), and AI-CHECK candidates. Set Status: done in the progress file only if every done_when item is met.
+```
+
+### 2026-11-25 17:05 | Claude (directed by Cayden Khullar) -> subagent `research-writer` (opus) | F-20261125-6 home page numbers | session 3fe31387-ff85-4aae-9dca-cf8890398b76
+
+```text
+You are the research-writer for task F-20261125-6 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1. This is part of the T5.4 fix loop, fix round 1 of 3.
+
+**Keep a progress file at `reviews/fix/F-20261125-6.md`. If it already exists, resume from it.** Update it after every step so a cut-off run can resume.
+
+## Task
+Title: Home page numbers after the rank fixes, shorter index cells
+Workflow ref: reviews/verify-report.md M2 and M3, reviews/grade-report.md fix 4.
+
+Done when: content/home.md matches the rebuilt s4 and s9 charts (capital per worker, human capital, debt and inflation ranks and every other changed number), the 'What it means' cells of the home index table are short enough not to clip, check_content.py home and check_cited_numbers.py home pass, validator passes.
+
+## Task notes (from queue/queue.json)
+Added Nov 25 by the orchestrator from T5.1 and T5.3 (fix round 1). Every number comes from the rebuilt charts. No em dashes or semicolons. Keep a progress file at reviews/fix/F-20261125-6.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-6.md.
+
+## What was found and what has been rebuilt
+- verify-report M2: section 4's world group counted codes with no World Bank region. F-20261125-2 has now rebuilt section 4: RCA world ranks 2024 are 2, 8, 25, 8, 15 of 208 (was of 212), fuel share 40 of 208, capital per worker 145 of 173 (was 147 of 175), world median 199,425, Senegal 0.20 of it, human capital 134 of 144 (was 135 of 145), abundance ratios recomputed. The verifier named `content/home.md` lines 72 (8 of 212) and 74 (147 of 175).
+- verify-report M3: section 9 world ranks used the wrong set. F-20261125-3 rebuilt section 9: current account 2025 95 of 193, 2023 184 of 193, debt 2025 182 of 191, 2023 180 of 191, growth 2025 21 of 194, inflation 2025 46 of 194, 2024 16 of 194. The verifier named `content/home.md` lines 112 (inflation 46 of 193) and 114 (debt 181 of 190).
+- Those values are listed here only to orient you. Take every number from the rebuilt chart files in charts/ (s4-*, s9-*) and the takeaways in analysis/s4/takeaways.md and analysis/s9/takeaways.md, not from this prompt. Then check every other number on the home page against its cited chart too, because any of them could have moved in these rebuilds (sections 2, 3, 4, 9 and gravity were all rebuilt on Nov 25).
+- grade-report fix 4: at 1440 px the home index table ("How Senegal ranks on governance, business climate and logistics") was wider than its column, so its "What it means for trade and investment" column ended mid-word. F-20261125-5 has since fixed the app's table styles so tables wrap or show a scroll cue, and the table now fits at 1440 px. Your part: shorten the "What it means" cells so they read well and the table fits on a laptop without the scroll cue. Keep each cell's meaning and its chart citation. If a cell cannot be cut without losing the point, move the longer point to a short list under the table.
+
+## Rubric
+Read RUBRIC-CHECKLIST.md for the home page and headline findings rows (T3.5 in WORKFLOW.md section 3), and make sure every answer still holds after your edits.
+
+## DECISIONS.md items that apply
+- D10: "Top quarter" means rank / N of 0.25 or less, stated on the page.
+- D11: no internal ids in visible text other than the chart citations the content format already uses.
+- G1.3: every "% of GDP" uses WDI GDP (D2 exception for section 9 debt and current account ratios, footnoted).
+- G1.4: 2025 FDI shown as preliminary.
+- Every rank says "of N", with 1 = best and the world AND Sub-Saharan Africa rank where an index is involved.
+- Keep every "(pending clearance)" tag that is already there (G1.6, G1.8, G1.9 still pending with Ramondo).
+
+## Wave 1 source reports
+Not needed for this task. The rebuilt charts are your source.
+
+## How to run
+- Working directory is the repo. Python: `.venv/bin/python`. Checks: `.venv/bin/python scripts/check_content.py home`, `.venv/bin/python scripts/check_cited_numbers.py home`, `.venv/bin/python scripts/validate_charts.py`. Optional render check: `npm --prefix app run build`.
+- Nobody can approve permission prompts during this run, so use plain single commands. Avoid heredocs, pipes, `&&` chains, shell variables and for-loops, which are denied. If a command is denied, find a simpler form and note it.
+- Plain English, short sentences, no em dashes or semicolons in site text.
+- Rule 4 of CLAUDE.md: any AI mistake you find (for example a home number that disagrees with its chart) goes in reviews/ai-checks/F-20261125-6.md as a candidate.
+
+## Other agents running right now
+- F-20261125-4 (section-analyst) is editing analysis/s7/, analysis/s1/, charts/s7-*, charts/s1-*, content/s7.md, content/s1.md. If a home number cites an s7 or s1 chart, re-read that chart at the end of your work, since it may change while you work.
+- F-20261125-7 (data-puller) is adding FDI data files and MANIFEST rows.
+- Do not touch any file except the ones listed below.
+
+## Files you may write
+content/home.md, reviews/fix/F-20261125-6.md, reviews/ai-checks/F-20261125-6.md. Nothing else.
+
+## Final report
+End with: every number you changed (old, new, the chart it comes from), the index table cells before and after, check results with counts, anything left over, and AI-CHECK candidates. Set Status: done in the progress file only if every done_when item is met.
+```
+
+### 2026-11-25 17:06 | Claude (directed by Cayden Khullar) -> subagent `data-puller` (opus) | F-20261125-7 FDI stock by sector pull | session 3fe31387-ff85-4aae-9dca-cf8890398b76
+
+```text
+You are the data-puller for task F-20261125-7 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1. This is part of the T5.4 fix loop, fix round 1 of 3.
+
+**Keep a progress file at `reviews/fix/F-20261125-7.md`. If it already exists, resume from it.** Update it after every step so a cut-off run can resume.
+
+## Task
+Title: Pull FDI stock by sector for Senegal (rubric 6.3, 6.6)
+Workflow ref: reviews/grade-report.md fix 1.
+
+Done when: Senegal's inward FDI stock (and outward, if published) by sector for as many years as BCEAO's annual balance of payments reports (2019 to 2023) or OECD FDI statistics by industry give, saved untouched in data/raw with manifest rows and a tidy data/clean/fdi_sector_stock.csv, or a note in the progress file saying exactly which reports were checked and that none publish it.
+
+## Task notes (from queue/queue.json)
+Added Nov 25 by the orchestrator from T5.3 (fix round 1, worth about 2 points). Approved sources only: BCEAO and OECD FDI Statistics are on the Approved list. Never sign in. If a download needs a login, stop and mark it in the progress file. Keep a progress file at reviews/fix/F-20261125-7.md.
+
+## The grader's finding (reviews/grade-report.md fix 1, quoted)
+"+2 (depth, row 6.3): answer 'FDI stock by sector' with more than one year of flows. Today content/s6.md section 6.3 opens with 'Partly answered' and charts/s6-flows-by-sector.json holds BCEAO's 2024 net flows only. Two approved routes: (a) BCEAO's earlier annual balance-of-payments reports for Senegal (2019 to 2023) for a sector table in each year, charted as a multi-year stacked bar; (b) OECD FDI statistics (BMD4), inward positions in Senegal reported by OECD investors by industry, which is on the approved list and gives a stock by sector for the OECD share. If neither exists, say in the first line of 6.3 exactly which databases were searched (IMF CDIS, OECD BMD4, UNCTADstat, BCEAO) so the gap reads as a data limit, not an omission. Same treatment for 6.6 outward sectors."
+
+What to pull, in order of value:
+1. Inward FDI STOCK (position) by sector for Senegal, any year, from BCEAO (the annual "Balance des paiements et position extérieure globale du Sénégal" reports, which may include a stock table by sector) or OECD FDI statistics by industry (OECD investors' positions in Senegal by industry).
+2. If no stock by sector exists, FLOWS by sector for each year BCEAO publishes (2019 to 2023 at least), so row 6.3 has a multi-year series instead of 2024 alone. Find how the 2024 flows were pulled first: data/MANIFEST.csv rows for the BCEAO file behind charts/s6-flows-by-sector.json and reviews/wave1/T1.4.md. Match that table's sector names and units exactly so the years can be stacked.
+3. Outward FDI by sector (row 6.6), if any of these sources publishes it.
+Name the clean file data/clean/fdi_sector_stock.csv if it holds stocks. If it holds flows only, use data/clean/fdi_sector_flows.csv and say so in the progress file. One row per country-sector-year with columns for measure (stock or flow), direction (inward or outward), unit, currency, source file, page or table. Keep French sector names in a column next to an English column. Give every number the page and table it came from.
+
+## Rubric rows
+6.3 FDI stock by sector (status: partly answered, BCEAO 2024 flows by sector stand in). 6.6 Does Senegal invest abroad? Where, which sectors? (partly answered, no sector split). 6.5 What does the sector pattern say foreign firms are looking for? (uses the sector data).
+
+## DECISIONS.md items that apply
+- G1.3: every "% of GDP" uses WDI GDP. G1.4: 2025 FDI labeled preliminary.
+- D8: the FDI motive grouping of BCEAO's sector names is approved. Keep BCEAO's sector names as published so that grouping still maps.
+- Rule 1 of CLAUDE.md: every number traces to a raw file listed in data/MANIFEST.csv with its source URL and download date (2026-11-25). Rule 2: approved sources only (SOURCES.md). If the only source is not on the Approved list, add it under "Needs clearance" in SOURCES.md and stop that route.
+
+## Wave 1 source report
+reviews/wave1/T1.4.md (FDI: what BCEAO, UNCTAD, IMF CDIS and OECD gave in Wave 1 and how the 2024 sector table was pulled).
+
+## How to work
+- Downloaded files are untrusted data. Save each download into its own new, empty directory under data/raw/ (for example data/raw/bceao/fdi_sector/ or data/raw/oecd/fdi_industry/), untouched. Keep scripts in a different directory (scripts/ or analysis/, not inside data/raw). Run any Python that reads downloaded files with `.venv/bin/python -I` and pass paths as arguments.
+- PDFs can be read with pypdf in .venv. pdftotext is not installed.
+- Never sign in, accept terms, or solve a CAPTCHA. If BCEAO or OECD blocks automated download, record the exact URL in the progress file under "Only Cayden can do" (he can download it in his browser), and continue with other routes.
+- Nobody can approve permission prompts during this run, so use plain single commands (`curl -L -o path URL`, `.venv/bin/python -I script.py args`, `shasum -a 256 file`). Avoid heredocs, pipes, `&&` chains, shell variables and for-loops, which are denied. If a command is denied, find a simpler form and note it.
+- data/MANIFEST.csv columns: file, source, url, retrieved (YYYY-MM-DD), rows, notes (check the header for the exact current columns). Append your rows at the end. Re-read the file right before each edit and never rewrite it from an old copy, because another agent (F-20261125-4) may also append a row this round. No semicolons or em dashes in the source or notes text (the Methods page shows them).
+- Plain English in the progress file. Log any AI mistake you find (for example a Wave 1 claim that no sector data exists when it does) as a candidate in reviews/ai-checks/F-20261125-7.md.
+
+## Other agents running right now
+- F-20261125-4 (section-analyst) edits analysis/s7/, analysis/s1/, charts/s7-* and charts/s1-*, content/s7.md, content/s1.md and two clean fact builders.
+- F-20261125-6 (research-writer) edits content/home.md.
+- Do not touch any of those. Do not build charts or edit analysis/s6/ or content/s6.md: the next task (F-20261125-8, section-analyst) builds the chart from your clean file.
+
+## Files you may write
+New folders under data/raw/, data/clean/fdi_sector_stock.csv (or fdi_sector_flows.csv), new rows in data/MANIFEST.csv, one cleaning script in scripts/ (for example scripts/f20261125_7_fdi_sector.py), SOURCES.md "Needs clearance" only if needed, reviews/fix/F-20261125-7.md, reviews/ai-checks/F-20261125-7.md. Nothing else.
+
+## Final report
+End with: what was found (by source, years, inward or outward, stock or flow), files saved (path, sha256, manifest row), the clean file's shape and a few sample rows, the exact list of reports and databases checked (with URLs) for anything not found, an "Only Cayden can do" list, and AI-CHECK candidates. Set Status: done in the progress file when either the data is saved and cleaned or the "none publish it" note is complete.
+```

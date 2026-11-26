@@ -395,7 +395,8 @@
     "F-20261125-5",
     "F-20261125-6",
     "F-20261125-7",
-    "F-20261125-8"
+    "F-20261125-8",
+    "F-20261125-9"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.1",
@@ -429,7 +430,8 @@
     "F-20261125-5",
     "F-20261125-6",
     "F-20261125-7",
-    "F-20261125-8"
+    "F-20261125-8",
+    "F-20261125-9"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.2",
@@ -463,7 +465,8 @@
     "F-20261125-5",
     "F-20261125-6",
     "F-20261125-7",
-    "F-20261125-8"
+    "F-20261125-8",
+    "F-20261125-9"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.3",
@@ -859,9 +862,9 @@
    "not_before": null,
    "workflow_ref": "reviews/verify-report.md M2 and section 3 item 10",
    "done_when": "The s4 world groups (BACI and Penn World Table) keep only World Bank economies from regions.csv: RCA ranks of 208 (HS 25 rank 8, HS 03 rank 25), fuel share 40 of 208, capital per worker 145 of 173 with world median 199,425 and Senegal at 0.20 of it, human capital 134 of 144, the 48 abundance ratios recomputed, content/s4.md, analysis/s4/takeaways.md and content/s5.md carry the new values, s4-fuel-share draws 0.0% fuel shares as zeros not gaps, analysis/s4/verify_outputs.py passes, every changed section gives byte-identical output twice, check_content.py and check_cited_numbers.py pass on every changed section, scripts/find_internal_ids.py still clean, validator passes, and no s4 chart note or takeaway types the year 2024 or a lecture date (each comes from data/clean or config/class_links.json by code)",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 25 by the orchestrator from T5.1 (fix round 1). It waits for F-20261124-2 because both edit section 4 files. Read reviews/verify-report.md M2 and the s4-fuel-share point in item 10. Fix the world groups in code, never by typing numbers. The home page numbers are updated in F-20261125-6, so do not edit content/home.md. Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-2.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-2.md. Nov 25 round 5: F-20261124-2 left typed numbers in s4 for this task: NOTE_2024 in analysis/s4/common.py (\"2024\" typed three times, used in 7 s4 notes), endowments.py \"first oil (2024)\" and \"lecture of Sep 29\", write_text.py Sep 24 and Oct 15 lecture dates. Compute them from data/clean or read them from config/class_links.json, as F-20261124-2 did for gravity and s2. See reviews/fix/F-20261124-2.md \"Left over\"."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Added Nov 25 by the orchestrator from T5.1 (fix round 1). It waits for F-20261124-2 because both edit section 4 files. Read reviews/verify-report.md M2 and the s4-fuel-share point in item 10. Fix the world groups in code, never by typing numbers. The home page numbers are updated in F-20261125-6, so do not edit content/home.md. Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-2.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-2.md. Nov 25 round 5: F-20261124-2 left typed numbers in s4 for this task: NOTE_2024 in analysis/s4/common.py (\"2024\" typed three times, used in 7 s4 notes), endowments.py \"first oil (2024)\" and \"lecture of Sep 29\", write_text.py Sep 24 and Oct 15 lecture dates. Compute them from data/clean or read them from config/class_links.json, as F-20261124-2 did for gravity and s2. See reviews/fix/F-20261124-2.md \"Left over\". Nov 25 17:05 round: the agent had finished (progress file Status: done) before the 13:00 round was cut off. Orchestrator re-ran the checks: validator 142/142, s4 verify_outputs passes, check_determinism DETERMINISTIC (16 outputs), check_content and check_cited_numbers clean on s4 (319) and s5 (205), find_internal_ids 0. Marked done."
   },
   {
    "id": "F-20261125-3",
@@ -891,9 +894,9 @@
    "not_before": null,
    "workflow_ref": "reviews/claims-report.md failed claims 1, 2, 4, reviews/verify-report.md section 3 item 6, reviews/grade-report.md fix 5",
    "done_when": "The WAEMU rule of origin says 30% from WTO TPR 2017 para 3.35 (or both rules with dates) in content/s7.md, s7-integration-stages and data/clean/policy_case_facts.csv, s7-bloc-members shows Guinea-Bissau as a member with no suspension (D17(c)), the s7-investment-provisions count includes the US-WAEMU TIFA or says why not, s7-sez-regime and content/s7.md give the SEZ numbers from WTO TPR 2017 paras 3.42 to 3.45 for row 7.6, the HIPC completion point reads Apr 2004 (IMF Press Release 04/78, saved to data/raw with a manifest row) in s1-timeline-events and s1-income-timeline, analysis/s7/check_numbers.py passes, G19_STATUS untouched, every pending_clearance field kept, every changed section gives byte-identical output twice, check_content.py and check_cited_numbers.py pass on every changed section, scripts/find_internal_ids.py still clean, validator passes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 25 by the orchestrator from T5.1, T5.2 and T5.3 (fix round 1). It waits for F-20261124-2 because both edit section 1 build files. Read the four references in workflow_ref. Every new fact comes from a saved file in data/raw with a manifest row (rule 1). Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-4.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-4.md."
+   "status": "done",
+   "attempts": 2,
+   "notes": "Added Nov 25 by the orchestrator from T5.1, T5.2 and T5.3 (fix round 1). It waits for F-20261124-2 because both edit section 1 build files. Read the four references in workflow_ref. Every new fact comes from a saved file in data/raw with a manifest row (rule 1). Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-4.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-4.md. Nov 25 13:05 round: launched (attempt 1). Narrow exception granted by the orchestrator: it may edit scripts/t15_policy/build_blocs_facts.py and scripts/t16_profile_data.py, only for the rule-of-origin and HIPC rows, because done_when needs the clean rows changed and those builders write them. Nov 25 17:05 round: was still running when the 13:00 round was cut off. Resume from progress file (steps 1 to 3 and 5 to 9 logged). Relaunched (attempt 2). Known blocker: scripts/t15_policy/build_blocs_facts.py needs bs4, lxml and pdftotext, none installed on this Mac. Done Nov 25 17:35 (attempt 2) for every site-facing item: 30% rule (with the 1994 40% as history) in content/s7.md and s7-integration-stages, Guinea-Bissau Member, TIFA counted (8 of 10), SEZ note says the TPR gives no zone counts, HIPC Apr 2004 from IMF PR 04/78. Orchestrator re-ran: validator 142/142, check_numbers 55 pass, check_content s7 s1 clean, check_cited_numbers s7 358 with the same 3 paragraph-number leads as before and s1 0, find_internal_ids 0. The one item not met, data/clean/policy_case_facts.csv still 40%, needs pdftotext (poppler), which agents may not install. Split out as F-20261125-10 (human) and F-20261125-11 (agent). bs4 4.15.0, lxml 6.1.3 and soupsieve 2.8.4 installed in .venv and pinned. 6 AI-check candidates."
   },
   {
    "id": "F-20261125-5",
@@ -906,9 +909,9 @@
    "not_before": null,
    "workflow_ref": "reviews/grade-report.md fix 4 and reviews/ai-checks/T5.3.md",
    "done_when": "No table on home, case study or Methods is cut off at 1440px or on a phone without a visible scroll cue or wrapped cells (re-run reviews/wave5/scratch/table_overflow.mjs or an equivalent check and record the result), the Methods page text has no semicolons or em dashes, npm run build passes in app/, validator passes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 25 by the orchestrator from T5.3 (fix round 1). Fix the table styles in app/src. Shortening the home table cells is F-20261125-6. Do not deploy (Cayden deploys). Keep a progress file at reviews/fix/F-20261125-5.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-5.md."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Added Nov 25 by the orchestrator from T5.3 (fix round 1). Fix the table styles in app/src. Shortening the home table cells is F-20261125-6. Do not deploy (Cayden deploys). Keep a progress file at reviews/fix/F-20261125-5.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-5.md. Nov 25 17:05 round: the agent had finished before the cut-off. Tables: 0 cut without a cue on all 11 pages at 1440 and 390 px, render test 419/419, npm run build passes (re-run by the orchestrator). The Methods page text written in app/src has no semicolons or em dashes. The ones still visible all come from data/MANIFEST.csv, which this agent may not edit, so that item moved to F-20261125-9. Marked done."
   },
   {
    "id": "F-20261125-6",
@@ -924,9 +927,9 @@
    "not_before": null,
    "workflow_ref": "reviews/verify-report.md M2 and M3, reviews/grade-report.md fix 4",
    "done_when": "content/home.md matches the rebuilt s4 and s9 charts (capital per worker, human capital, debt and inflation ranks and every other changed number), the 'What it means' cells of the home index table are short enough not to clip, check_content.py home and check_cited_numbers.py home pass, validator passes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 25 by the orchestrator from T5.1 and T5.3 (fix round 1). Every number comes from the rebuilt charts. No em dashes or semicolons. Keep a progress file at reviews/fix/F-20261125-6.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-6.md."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Added Nov 25 by the orchestrator from T5.1 and T5.3 (fix round 1). Every number comes from the rebuilt charts. No em dashes or semicolons. Keep a progress file at reviews/fix/F-20261125-6.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-6.md. Nov 25 17:05 round: launched (attempt 1). Done Nov 25 17:35 (attempt 1): home ranks 8 of 208, 145 of 173, 46 of 194, 182 of 191, the twelve What it means cells shortened, table fits from 960 to 1920 px. Orchestrator re-ran check_content home (clean), check_cited_numbers home (374, 0 not found), validator 142/142. 1 AI-check candidate."
   },
   {
    "id": "F-20261125-7",
@@ -939,9 +942,9 @@
    "not_before": null,
    "workflow_ref": "reviews/grade-report.md fix 1",
    "done_when": "Senegal's inward FDI stock (and outward, if published) by sector for as many years as BCEAO's annual balance of payments reports (2019 to 2023) or OECD FDI statistics by industry give, saved untouched in data/raw with manifest rows and a tidy data/clean/fdi_sector_stock.csv, or a note in the progress file saying exactly which reports were checked and that none publish it",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 25 by the orchestrator from T5.3 (fix round 1, worth about 2 points). Approved sources only: BCEAO and OECD FDI Statistics are on the Approved list. Never sign in. If a download needs a login, stop and mark it in the progress file. Keep a progress file at reviews/fix/F-20261125-7.md."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Added Nov 25 by the orchestrator from T5.3 (fix round 1, worth about 2 points). Approved sources only: BCEAO and OECD FDI Statistics are on the Approved list. Never sign in. If a download needs a login, stop and mark it in the progress file. Keep a progress file at reviews/fix/F-20261125-7.md. Nov 25 17:05 round: launched (attempt 1). Done Nov 25 (attempt 1): no source publishes Senegal FDI stock by sector (BCEAO Senegal 2019 to 2024, BCEAO regional 2021 to 2024, OECD three industry dataflows, IMF DIP, UNCTADstat all checked). Saved instead: data/clean/fdi_sector_flows.csv (Senegal 2024 FDI debt inflows by 8 sectors from chart 22, summing to 1,694.6 billion CFA francs) and data/clean/fdi_sector_stock.csv (WAEMU-wide inward stock shares end-2021 to end-2024, end-2024 flagged carry_over_suspected). 10 MANIFEST rows. Found that charts/s6-flows-by-sector divides by the wrong total and misses fishing and services (for F-20261125-8). The 2023 Senegal report is behind a WeTransfer link only Cayden can open. 4 AI-check candidates."
   },
   {
    "id": "F-20261125-8",
@@ -956,10 +959,62 @@
    ],
    "not_before": null,
    "workflow_ref": "reviews/grade-report.md fix 1, reviews/verify-report.md section 3 items 5, 9, 10",
-   "done_when": "If F-20261125-7 found data, a new s6 chart of FDI stock by sector built from data/clean/fdi_sector_stock.csv answers row 6.3 (and 6.6 if outward data exists) in analysis/s6/takeaways.md and content/s6.md, the s6-outward-destinations takeaway says only France is new, peers' and the regional 2025 FDI points are styled preliminary like Senegal's (G1.4), IMF zeros show as zeros in s6-stock-source-trend and s6-stock-by-source, every changed section gives byte-identical output twice, check_content.py and check_cited_numbers.py pass on every changed section, scripts/find_internal_ids.py still clean, validator passes",
+   "done_when": "s6-flows-by-sector rebuilt from data/clean/fdi_sector_flows.csv (8 sectors over the 1,694.6 billion debt-inflow total, labeled as debt inflows), a new WAEMU-wide stock-by-sector chart from data/clean/fdi_sector_stock.csv labeled as WAEMU, rows 6.3, 6.5 and 6.6 in analysis/s6/takeaways.md and content/s6.md updated with the databases searched named in the first line of 6.3, the s6-outward-destinations takeaway says only France is new, peers' and the regional 2025 FDI points are styled preliminary like Senegal's (G1.4), IMF zeros show as zeros in s6-stock-source-trend and s6-stock-by-source, every changed section gives byte-identical output twice, check_content.py and check_cited_numbers.py pass on every changed section, scripts/find_internal_ids.py still clean, validator passes",
    "status": "todo",
    "attempts": 0,
-   "notes": "Added Nov 25 by the orchestrator from T5.1 and T5.3 (fix round 1). If F-20261125-7 found no sector data, do the other fixes and say so on the page. Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-8.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-8.md."
+   "notes": "Added Nov 25 by the orchestrator from T5.1 and T5.3 (fix round 1). If F-20261125-7 found no sector data, do the other fixes and say so on the page. Do not edit scripts/ or app/. Keep a progress file at reviews/fix/F-20261125-8.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-8.md. Nov 25 17:35: F-20261125-7 found no Senegal stock by sector. Use data/clean/fdi_sector_flows.csv (8 sectors, 2024 FDI debt inflows, total 1,694.6 billion) and stop using data/clean/fdi_by_sector.csv, which mislabels six of those numbers as net FDI. Fix charts/s6-flows-by-sector: shares over the 1,694.6 debt total, all 8 sectors, title and note say debt inflows (intercompany loans), not net FDI. Add a WAEMU-wide stock-by-sector chart from data/clean/fdi_sector_stock.csv, clearly labeled WAEMU not Senegal, end-2021 to end-2023, and leave end-2024 out or mark it as a repeat of end-2023 (flag carry_over_suspected). D8 covers six BCEAO sector names only: show fishing and services as not assigned to a motive until Cayden decides. First line of 6.3 names the databases searched (BCEAO Senegal and regional reports, OECD FDI by industry, IMF DIP, UNCTADstat), and 6.6 says no source splits outward FDI by sector. List from reviews/fix/F-20261125-7.md."
+  },
+  {
+   "id": "F-20261125-9",
+   "title": "Methods page semicolons and em dashes from MANIFEST.csv text",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "data-puller",
+   "model": "opus",
+   "depends_on": [
+    "F-20261125-4",
+    "F-20261125-7"
+   ],
+   "not_before": null,
+   "workflow_ref": "reviews/grade-report.md section 4 (Methods punctuation), reviews/fix/F-20261125-5.md Open issue 1",
+   "done_when": "No semicolon or em dash in the source or notes text of data/MANIFEST.csv rows that the Methods data dictionary shows (reworded in plain words, no meaning lost, URLs, file names, checksums and row counts untouched), every script that reads MANIFEST source names (validator, check scripts, analysis builds, app) still works and gives the same chart output, scripts/validate_charts.py passes, npm --prefix app run build passes, and a check of the built Methods page text (as in reviews/fix/scratch/table_overflow_cue.mjs) counts 0 semicolons and 0 em dashes with every group open",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 25 by the orchestrator, split from F-20261125-5 (T5.3 fix round 1). Lines and suggested wording are in reviews/fix/F-20261125-5.md Open issue 1 (line numbers may have moved). The MIME string csv;version=2.0.0 in notes can be described in words (for example SDMX-CSV 2.0) instead of quoted. It waits for F-20261125-4 and F-20261125-7 because both add MANIFEST rows. Before rewording a source name, grep the repo for every place that matches it. Edit data/MANIFEST.csv only. Keep a progress file at reviews/fix/F-20261125-9.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-9.md."
+  },
+  {
+   "id": "F-20261125-10",
+   "title": "Install poppler and rerun the blocs builder (WAEMU origin rule row)",
+   "wave": "fix",
+   "kind": "human",
+   "agent": "cayden",
+   "model": "",
+   "depends_on": [
+    "F-20261125-4"
+   ],
+   "not_before": null,
+   "workflow_ref": "reviews/fix/F-20261125-4.md Only Cayden can do",
+   "done_when": "brew install poppler done, scripts/t15_policy/build_blocs_facts.py rerun, data/clean/policy_blocs.csv unchanged and only the waemu_rules_of_origin row of data/clean/policy_case_facts.csv changed (to 30), Cayden says so in inbox/",
+   "status": "needs_human",
+   "attempts": 0,
+   "notes": "Split from F-20261125-4 on Nov 25. Agents may not install system tools. The site already shows 30%. Only the clean fact row still says 40%. Steps in reviews/fix/F-20261125-4.md under Only Cayden can do."
+  },
+  {
+   "id": "F-20261125-11",
+   "title": "After the blocs builder rerun: s7 and s9 rebuild, MANIFEST row",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "opus",
+   "depends_on": [
+    "F-20261125-10"
+   ],
+   "not_before": null,
+   "workflow_ref": "reviews/fix/F-20261125-4.md Only Cayden can do, step 5",
+   "done_when": "data/clean/policy_case_facts.csv has the 30% row from WTO TPR 2017 para 3.35 and its MANIFEST row (sha, notes, task) matches, analysis/s7/run_all.py gives byte-identical output twice, analysis/s9/run_all.py output unchanged or every change explained, check_numbers.py passes, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 25 by the orchestrator. Runs only after Cayden reruns the blocs builder. Edit only the MANIFEST row for policy_case_facts.csv (never run write_manifest.py). Keep a progress file at reviews/fix/F-20261125-11.md."
   }
  ]
 }

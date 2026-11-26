@@ -2,7 +2,7 @@
 
 Reference draft rendered by `analysis/s4/write_text.py` from the computed results. Not shown on the site: the page is `content/s4.md`, hand-edited.
 
-Which goods is Senegal relatively good at selling abroad, has that changed over the past decade, and does the pattern fit what its endowments predict? We answer with Balassa's revealed comparative advantage (RCA) index, computed from CEPII BACI trade data for 2003 to 2024, and with factor endowments from the Penn World Table and the World Bank. RCA = (Senegal's exports of a product / Senegal's total exports) divided by (world exports of that product / world total exports). A value above 1 means Senegal's export basket leans toward that product more than the world's does (s4-rca-heatmap). As the Sep 24 lecture warned, RCA is descriptive. It says what a country sells, not why.
+Which goods is Senegal relatively good at selling abroad, has that changed over the past decade, and does the pattern fit what its endowments predict? We answer with Balassa's revealed comparative advantage (RCA) index, computed from CEPII BACI trade data for 2003 to 2024, and with factor endowments from the Penn World Table and the World Bank. RCA = (Senegal's exports of a product / Senegal's total exports) divided by (world exports of that product / world total exports). A value above 1 means Senegal's export basket leans toward that product more than the world's does (s4-rca-heatmap). As the Sep 24 2026 lecture warned, RCA is descriptive. It says what a country sells, not why.
 
 ## What Senegal is relatively good at
 
@@ -16,7 +16,7 @@ Grouping the 96 HS chapters into six broad groups makes the pattern plain. In 20
 
 [[chart:s4-top5-rca]]
 
-Ranking every chapter by RCA, as in Problem Set 1, gives Senegal's top five for 2024: HS 67 Feathers, artificial flowers, hair articles, HS 25 Salt, stone, cement, phosphates, HS 03 Fish and seafood, HS 28 Inorganic chemicals (phosphoric acid) and HS 12 Oil seeds (groundnuts) (s4-top5-rca). Four of the five rest on natural resources or farmland. The exception is HS 67 Feathers, artificial flowers, hair articles, a niche worth 1.2% of exports. The largest of the five, HS 28 Inorganic chemicals (phosphoric acid), is 6.7% of exports and ranks 8 of 212 economies worldwide and 3 of 48 in Sub-Saharan Africa on RCA (s4-top5-rca). In 2023 the top five were HS 67 Feathers, artificial flowers, hair articles, HS 25 Salt, stone, cement, phosphates, HS 03 Fish and seafood, HS 16 Prepared meat and fish and HS 28 Inorganic chemicals (phosphoric acid) (s4-top5-rca).
+Ranking every chapter by RCA, as in Problem Set 1, gives Senegal's top five for 2024: HS 67 Feathers, artificial flowers, hair articles, HS 25 Salt, stone, cement, phosphates, HS 03 Fish and seafood, HS 28 Inorganic chemicals (phosphoric acid) and HS 12 Oil seeds (groundnuts) (s4-top5-rca). Four of the five rest on natural resources or farmland. The exception is HS 67 Feathers, artificial flowers, hair articles, a niche worth 1.2% of exports. The largest of the five, HS 28 Inorganic chemicals (phosphoric acid), is 6.7% of exports and ranks 8 of 208 economies worldwide and 3 of 48 in Sub-Saharan Africa on RCA (s4-top5-rca). In 2023 the top five were HS 67 Feathers, artificial flowers, hair articles, HS 25 Salt, stone, cement, phosphates, HS 03 Fish and seafood, HS 16 Prepared meat and fish and HS 28 Inorganic chemicals (phosphoric acid) (s4-top5-rca).
 
 [[chart:s4-chapter-detail]]
 
@@ -44,7 +44,7 @@ First oil changes the arithmetic of every other RCA. Fuels (HS 27) went from 18.
 
 [[chart:s4-capital-per-worker]]
 
-Her first abundance measure is a factor per worker. Senegal's capital stock per worker was 39,760 US$ in 2023 (2021 prices at PPP), against a world median of 213,172 and a Sub-Saharan median of 35,283 (s4-capital-per-worker). It ranks 147 of 175 economies worldwide and 21 of 45 in Sub-Saharan Africa, about level with Côte d'Ivoire (40,246), below Ghana (46,135) and far above Mali (13,542) (s4-capital-per-worker).
+Her first abundance measure is a factor per worker. Senegal's capital stock per worker was 39,760 US$ in 2023 (2021 prices at PPP), against a world median of 199,425 and a Sub-Saharan median of 35,283 (s4-capital-per-worker). It ranks 145 of 173 economies worldwide and 21 of 45 in Sub-Saharan Africa, about level with Côte d'Ivoire (40,246), below Ghana (46,135) and far above Mali (13,542) (s4-capital-per-worker).
 
 [[chart:s4-capital-per-worker-trend]]
 
@@ -52,7 +52,7 @@ Capital per worker has been rising. Senegal's grew 69% between 2003 and 2023, wh
 
 [[chart:s4-abundance-ratios]]
 
-Her second measure compares a country's share of the world supply of a factor with its share of world GDP. Senegal has 4.5 times as large a share of the world's workers as of world GDP, 2.9 times for education-weighted labour, but only 0.84 times for physical capital (s4-abundance-ratios). The region as a whole shows the same shape (labour 4.0, capital 0.95). On this measure Senegal is labour-abundant and capital-scarce. Its human capital per worker is low all the same: the PWT index is 1.72 against a world median of 2.86, rank 135 of 145 worldwide and 27 of 37 in the region, and adult literacy is 50% (2023) against 69% for Sub-Saharan Africa (s4-endowments-table). The education-weighted ratio is above 1 only because Senegal has so many workers, not because they are highly schooled.
+Her second measure compares a country's share of the world supply of a factor with its share of world GDP. Senegal has 4.5 times as large a share of the world's workers as of world GDP, 2.9 times for education-weighted labour, but only 0.84 times for physical capital (s4-abundance-ratios). The region as a whole shows the same shape (labour 4.0, capital 0.95). On this measure Senegal is labour-abundant and capital-scarce. Its human capital per worker is low all the same: the PWT index is 1.72 against a world median of 2.86, rank 134 of 144 worldwide and 27 of 37 in the region, and adult literacy is 50% (2023) against 69% for Sub-Saharan Africa (s4-endowments-table). The education-weighted ratio is above 1 only because Senegal has so many workers, not because they are highly schooled.
 
 [[chart:s4-resource-rents]]
 
@@ -60,15 +60,15 @@ Is Senegal resource-rich? Before oil, only mildly. Natural resource rents were 4
 
 [[chart:s4-fuel-share]]
 
-The WDI rents series ends in 2021, before production started, so for later years we use the trade data. Fuels were 31% of Senegal's goods exports in 2024, against 12% for Côte d'Ivoire, 26% for Ghana and 10% for Mali, and Senegal ranks 40 of 212 economies worldwide and 10 of 48 in Sub-Saharan Africa on that share (s4-endowments-table). Before 2024 most of Senegal's fuel exports were refined products from the Dakar refinery (HS 2710). In 2024 crude oil was 13.5% of exports and refined products 17.2% (s4-fuel-share). Senegal's own report to UN Comtrade puts fuels at 43% of 2025 exports (data/clean/trade_sen_fuels_hs27.csv, Comtrade rows), so the shift continued after BACI ends.
+The WDI rents series ends in 2021, before production started, so for later years we use the trade data. Fuels were 31% of Senegal's goods exports in 2024, against 12% for Côte d'Ivoire, 26% for Ghana and 10% for Mali, and Senegal ranks 40 of 208 economies worldwide and 10 of 48 in Sub-Saharan Africa on that share (s4-endowments-table). Before 2024 most of Senegal's fuel exports were refined products from the Dakar refinery (HS 2710). In 2024 crude oil was 13.5% of exports and refined products 17.2% (s4-fuel-share). Senegal's own report to UN Comtrade puts fuels at 43% of 2025 exports (data/clean/trade_sen_fuels_hs27.csv, Comtrade rows), so the shift continued after BACI ends.
 
 [[chart:s4-endowments-table]]
 
 ## Does the pattern fit Heckscher-Ohlin?
 
-Partly. Heckscher-Ohlin says a country exports the goods that use its abundant factors intensively. Taking natural resources as factors, as the Sep 29 lecture did, the fit is good: Senegal's fish, phosphates and phosphoric acid, cement and salt, groundnuts and now crude oil all use its coast, phosphate rock, limestone, farmland and oil fields intensively (s4-top5-rca, s4-endowments-table). The 2024 move toward oil is the textbook case of a new endowment tilting production and exports toward the good that uses it.
+Partly. Heckscher-Ohlin says a country exports the goods that use its abundant factors intensively. Taking natural resources as factors, as the Sep 29 2026 lecture did, the fit is good: Senegal's fish, phosphates and phosphoric acid, cement and salt, groundnuts and now crude oil all use its coast, phosphate rock, limestone, farmland and oil fields intensively (s4-top5-rca, s4-endowments-table). The 2024 move toward oil is the textbook case of a new endowment tilting production and exports toward the good that uses it.
 
-The two-factor version, capital against labour, fits poorly. By both of her measures Senegal is labour-abundant and capital-scarce, so the model predicts exports of labour-intensive manufactures such as clothing and footwear. Senegal's RCA in apparel and footwear (HS 61, 62 and 64) is 0.06, 0.06 and 0.19, and those chapters are 0.3% of its exports (s4-rca-broad-groups). Its peers show the same gap. This is the familiar Sub-Saharan puzzle rather than a Senegalese one: labour is plentiful but its human capital is low (rank 135 of 145, s4-endowments-table), the logistics and institutional weaknesses documented in section 2 raise the cost of exporting manufactures, and the domestic market is small, so the labour advantage does not turn into manufactured exports. Our check is suggestive, not a formal test, in the spirit of the Oct 15 lecture on testing H-O.
+The two-factor version, capital against labour, fits poorly. By both of her measures Senegal is labour-abundant and capital-scarce, so the model predicts exports of labour-intensive manufactures such as clothing and footwear. Senegal's RCA in apparel and footwear (HS 61, 62 and 64) is 0.06, 0.06 and 0.19, and those chapters are 0.3% of its exports (s4-rca-broad-groups). Its peers show the same gap. This is the familiar Sub-Saharan puzzle rather than a Senegalese one: labour is plentiful but its human capital is low (rank 134 of 144, s4-endowments-table), the logistics and institutional weaknesses documented in section 2 raise the cost of exporting manufactures, and the domestic market is small, so the labour advantage does not turn into manufactured exports. Our check is suggestive, not a formal test, in the spirit of the Oct 15 2026 lecture on testing H-O.
 
 ## What Senegal's exporters look like
 

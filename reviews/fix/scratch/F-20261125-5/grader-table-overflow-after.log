@@ -1,0 +1,156 @@
+laptop home: 0 table(s) wider than container
+laptop s1: 0 table(s) wider than container
+laptop s2: 0 table(s) wider than container
+laptop s3: 1 table(s) wider than container
+   #18 chart s3-concentration-table | first cell "Economy" | table 1189px vs container 854px | right edge 1555 vs main 1380 | parent overflow-x=auto scrollable=true
+laptop s4: 0 table(s) wider than container
+laptop s5: 0 table(s) wider than container
+laptop s6: 0 table(s) wider than container
+laptop s7: 2 table(s) wider than container
+   #4 chart s7-agreements | first cell "Agreement" | table 864px vs container 854px | right edge 1230 vs main 1380 | parent overflow-x=auto scrollable=true
+   #6 chart s7-integration-stages | first cell "Bloc" | table 1016px vs container 854px | right edge 1382 vs main 1380 | parent overflow-x=auto scrollable=true
+laptop s9: 0 table(s) wider than container
+laptop methods: 0 table(s) wider than container
+phone home: 8 table(s) wider than container
+   #0 page text | first cell "" | table 431px vs container 362px | right edge 446 vs main 390 | parent overflow-x=auto scrollable=true
+   #1 page text | first cell "" | table 511px vs container 362px | right edge 526 vs main 390 | parent overflow-x=auto scrollable=true
+   #2 page text | first cell "Index (year)" | table 579px vs container 362px | right edge 594 vs main 390 | parent overflow-x=auto scrollable=true
+   #3 chart s3-export-structure | first cell "Year" | table 498px vs container 344px | right edge 522 vs main 390 | parent overflow-x=auto scrollable=true
+   #4 chart gravity-distance-scatter | first cell "Series" | table 366px vs container 344px | right edge 390 vs main 390 | parent overflow-x=auto scrollable=true
+   #5 chart s5-participation-sen-civ | first cell "Year" | table 382px vs container 344px | right edge 406 vs main 390 | parent overflow-x=auto scrollable=true
+   #6 chart s6-inflows-gdp | first cell "Year" | table 466px vs container 344px | right edge 490 vs main 390 | parent overflow-x=auto scrollable=true
+   #7 chart s9-debt | first cell "Year" | table 471px vs container 344px | right edge 495 vs main 390 | parent overflow-x=auto scrollable=true
+phone s1: 9 table(s) wider than container
+   #0 chart s1-facts-table | first cell "Item" | table 468px vs container 344px | right edge 492 vs main 390 | parent overflow-x=auto scrollable=true
+   #2 chart s1-income-timeline | first cell "Date" | table 350px vs container 344px | right edge 374 vs main 390 | parent overflow-x=auto scrollable=true
+   #4 chart s1-phases-table | first cell "Phase" | table 655px vs container 344px | right edge 679 vs main 390 | parent overflow-x=auto scrollable=true
+   #5 chart s1-timeline-events | first cell "Date" | table 736px vs container 344px | right edge 760 vs main 390 | parent overflow-x=auto scrollable=true
+   #6 chart s1-income-peers | first cell "Year" | table 398px vs container 344px | right edge 422 vs main 390 | parent overflow-x=auto scrollable=true
+   #7 chart s1-hdi-trend | first cell "Year" | table 398px vs container 344px | right edge 422 vs main 390 | parent overflow-x=auto scrollable=true
+   #8 chart s1-human-development-table | first cell "Indicator" | table 620px vs container 344px | right edge 644 vs main 390 | parent overflow-x=auto scrollable=true
+   #9 chart s1-life-expectancy | first cell "Year" | table 398px vs container 344px | right edge 422 vs main 390 | parent overflow-x=auto scrollable=true
+   #11 chart s1-enrollment | first cell "Level of education (year compared)" | table 427px vs container 344px | right edge 451 vs main 390 | parent overflow-x=auto scrollable=true
+phone s2: 18 table(s) wider than container
+   #2 chart s2-gdp-per-capita-usd | first cell "Year" | table 398px vs container 344px | right edge 422 vs main 390 | parent overflow-x=auto scrollable=true
+   #3 chart s2-gdp-per-capita-ppp | first cell "Year" | table 398px vs container 344px | right edge 422 vs main 390 | parent overflow-x=auto scrollable=true
+   #4 chart s2-real-growth | first cell "Year" | table 396px vs container 344px | right edge 420 vs main 390 | parent overflow-x=auto scrollable=true
+   #5 chart s2-macro-ranks | first cell "Measure" | table 540px vs container 344px | right edge 564 vs main 390 | parent overflow-x=auto scrollable=true
+   #6 chart s2-poverty-300 | first cell "Survey year" | table 409px vs container 344px | right edge 433 vs main 390 | parent overflow-x=auto scrollable=true
+   #7 chart s2-poverty-215 | first cell "Survey year" | table 409px vs container 344px | right edge 433 vs main 390 | parent overflow-x=auto scrollable=true
+   #9 chart s2-bready-pillars | first cell "B-READY pillar" | table 459px vs container 344px | right edge 483 vs main 390 | parent overflow-x=auto scrollable=true
+   #10 chart s2-bready-topics | first cell "B-READY measure" | table 760px vs container 344px | right edge 784 vs main 390 | parent overflow-x=auto scrollable=true
+   #11 chart s2-doing-business | first cell "Economy" | table 520px vs container 344px | right edge 544 vs main 390 | parent overflow-x=auto scrollable=true
+   #12 chart s2-wgi-radar | first cell "Dimension" | table 477px vs container 344px | right edge 501 vs main 390 | parent overflow-x=auto scrollable=true
+   #13 chart s2-wgi-ranks | first cell "Dimension" | table 751px vs container 344px | right edge 775 vs main 390 | parent overflow-x=auto scrollable=true
+   #14 chart s2-wgi-rule-of-law | first cell "Year" | table 422px vs container 344px | right edge 446 vs main 390 | parent overflow-x=auto scrollable=true
+   #15 chart s2-cpi-trend | first cell "Year" | table 410px vs container 344px | right edge 434 vs main 390 | parent overflow-x=auto scrollable=true
+   #16 chart s2-cpi-ranks | first cell "Year" | table 515px vs container 344px | right edge 539 vs main 390 | parent overflow-x=auto scrollable=true
+   #17 chart s2-lpi-components | first cell "LPI component" | table 465px vs container 344px | right edge 489 vs main 390 | parent overflow-x=auto scrollable=true
+   #18 chart s2-lpi-ranks | first cell "Measure" | table 605px vs container 344px | right edge 629 vs main 390 | parent overflow-x=auto scrollable=true
+   #19 chart s2-lpi-trend | first cell "LPI edition (year)" | table 423px vs container 344px | right edge 447 vs main 390 | parent overflow-x=auto scrollable=true
+   #20 chart s2-index-ranks | first cell "Index" | table 622px vs container 344px | right edge 646 vs main 390 | parent overflow-x=auto scrollable=true
+phone s3: 18 table(s) wider than container
+   #0 chart s3-openness | first cell "Year" | table 410px vs container 344px | right edge 434 vs main 390 | parent overflow-x=auto scrollable=true
+   #1 chart s3-openness-rank | first cell "Economy" | table 504px vs container 344px | right edge 528 vs main 390 | parent overflow-x=auto scrollable=true
+   #2 chart s3-exports-imports-gdp | first cell "Year" | table 365px vs container 344px | right edge 389 vs main 390 | parent overflow-x=auto scrollable=true
+   #8 chart s3-export-structure | first cell "Year" | table 498px vs container 344px | right edge 522 vs main 390 | parent overflow-x=auto scrollable=true
+   #9 chart s3-top-exports | first cell "HS4 code" | table 596px vs container 344px | right edge 620 vs main 390 | parent overflow-x=auto scrollable=true
+   #10 chart s3-import-structure | first cell "Year" | table 506px vs container 344px | right edge 530 vs main 390 | parent overflow-x=auto scrollable=true
+   #11 chart s3-top-imports | first cell "HS4 code" | table 617px vs container 344px | right edge 641 vs main 390 | parent overflow-x=auto scrollable=true
+   #14 chart s3-partner-shares | first cell "Year" | table 401px vs container 344px | right edge 425 vs main 390 | parent overflow-x=auto scrollable=true
+   #15 chart s3-export-destinations-blocs | first cell "Year" | table 385px vs container 344px | right edge 409 vs main 390 | parent overflow-x=auto scrollable=true
+   #18 chart s3-concentration-table | first cell "Economy" | table 1189px vs container 344px | right edge 1213 vs main 390 | parent overflow-x=auto scrollable=true
+   #19 chart s3-composition-shift-table | first cell "Flow" | table 499px vs container 344px | right edge 523 vs main 390 | parent overflow-x=auto scrollable=true
+   #22 chart s3-fuel-export-share | first cell "Year" | table 363px vs container 344px | right edge 387 vs main 390 | parent overflow-x=auto scrollable=true
+   #24 chart s3-structure-2025-comtrade | first cell "Broad product group" | table 399px vs container 344px | right edge 423 vs main 390 | parent overflow-x=auto scrollable=true
+   #25 chart s3-baci-vs-wdi | first cell "Year" | table 583px vs container 344px | right edge 607 vs main 390 | parent overflow-x=auto scrollable=true
+   #26 chart gravity-coefficients | first cell "Variable" | table 606px vs container 344px | right edge 630 vs main 390 | parent overflow-x=auto scrollable=true
+   #28 chart gravity-distance-scatter | first cell "Series" | table 366px vs container 344px | right edge 390 vs main 390 | parent overflow-x=auto scrollable=true
+   #29 chart gravity-distance-elasticity-by-year | first cell "Year" | table 479px vs container 344px | right edge 503 vs main 390 | parent overflow-x=auto scrollable=true
+   #31 chart gravity-peer-distance-elasticity | first cell "Exporter" | table 443px vs container 344px | right edge 467 vs main 390 | parent overflow-x=auto scrollable=true
+phone s4: 12 table(s) wider than container
+   #0 chart s4-rca-heatmap | first cell "HS 2002 chapter (RCA capped at 5 for col" | table 420px vs container 344px | right edge 444 vs main 390 | parent overflow-x=auto scrollable=true
+   #1 chart s4-rca-broad-groups | first cell "Broad product group (HS 2002 chapters gr" | table 589px vs container 344px | right edge 613 vs main 390 | parent overflow-x=auto scrollable=true
+   #2 chart s4-top5-rca | first cell "Rank" | table 595px vs container 344px | right edge 619 vs main 390 | parent overflow-x=auto scrollable=true
+   #3 chart s4-chapter-detail | first cell "HS chapter" | table 471px vs container 344px | right edge 495 vs main 390 | parent overflow-x=auto scrollable=true
+   #4 chart s4-top5-peers | first cell "Country" | table 406px vs container 344px | right edge 430 vs main 390 | parent overflow-x=auto scrollable=true
+   #5 chart s4-rca-senegal-trend | first cell "Year" | table 485px vs container 344px | right edge 509 vs main 390 | parent overflow-x=auto scrollable=true
+   #6 chart s4-rca-shift-table | first cell "HS chapter" | table 506px vs container 344px | right edge 530 vs main 390 | parent overflow-x=auto scrollable=true
+   #8 chart s4-capital-per-worker | first cell "Measure (one bar per economy, pick other" | table 508px vs container 344px | right edge 532 vs main 390 | parent overflow-x=auto scrollable=true
+   #10 chart s4-abundance-ratios | first cell "Factor" | table 436px vs container 344px | right edge 460 vs main 390 | parent overflow-x=auto scrollable=true
+   #11 chart s4-resource-rents | first cell "Year" | table 402px vs container 344px | right edge 426 vs main 390 | parent overflow-x=auto scrollable=true
+   #12 chart s4-fuel-share | first cell "Year" | table 418px vs container 344px | right edge 442 vs main 390 | parent overflow-x=auto scrollable=true
+   #13 chart s4-endowments-table | first cell "Endowment measure" | table 663px vs container 344px | right edge 687 vs main 390 | parent overflow-x=auto scrollable=true
+phone s5: 11 table(s) wider than container
+   #1 chart s5-foreign-content-share | first cell "Year" | table 397px vs container 344px | right edge 421 vs main 390 | parent overflow-x=auto scrollable=true
+   #3 chart s5-participation-sen-civ | first cell "Year" | table 382px vs container 344px | right edge 406 vs main 390 | parent overflow-x=auto scrollable=true
+   #4 chart s5-rank-table | first cell "Measure" | table 703px vs container 344px | right edge 727 vs main 390 | parent overflow-x=auto scrollable=true
+   #5 chart s5-ssa-participation | first cell "Measure" | table 724px vs container 344px | right edge 748 vs main 390 | parent overflow-x=auto scrollable=true
+   #7 chart s5-eora-peers-split | first cell "Measure" | table 364px vs container 344px | right edge 388 vs main 390 | parent overflow-x=auto scrollable=true
+   #8 chart s5-export-coverage | first cell "Year" | table 434px vs container 344px | right edge 458 vs main 390 | parent overflow-x=auto scrollable=true
+   #9 chart s5-eora-gap-check | first cell "Economy" | table 719px vs container 344px | right edge 743 vs main 390 | parent overflow-x=auto scrollable=true
+   #10 chart s5-forwardness-country | first cell "Year" | table 364px vs container 344px | right edge 388 vs main 390 | parent overflow-x=auto scrollable=true
+   #11 chart s5-sources-disagree | first cell "Source (method)" | table 730px vs container 344px | right edge 754 vs main 390 | parent overflow-x=auto scrollable=true
+   #13 chart s5-wb-sectors-table | first cell "Sector (World Bank, OECD tables, 2022)" | table 790px vs container 344px | right edge 814 vs main 390 | parent overflow-x=auto scrollable=true
+   #15 chart s5-sectors-table | first cell "Industry (TiVA code)" | table 571px vs container 344px | right edge 595 vs main 390 | parent overflow-x=auto scrollable=true
+phone s6: 10 table(s) wider than container
+   #0 chart s6-rank-exclusions | first cell "Economy" | table 622px vs container 344px | right edge 646 vs main 390 | parent overflow-x=auto scrollable=true
+   #1 chart s6-rank-table | first cell "Measure (1 = highest)" | table 563px vs container 344px | right edge 587 vs main 390 | parent overflow-x=auto scrollable=true
+   #2 chart s6-inflows-gdp | first cell "Year" | table 466px vs container 344px | right edge 490 vs main 390 | parent overflow-x=auto scrollable=true
+   #5 chart s6-inward-stock-gdp | first cell "Year (end of year)" | table 466px vs container 344px | right edge 490 vs main 390 | parent overflow-x=auto scrollable=true
+   #7 chart s6-stock-source-trend | first cell "Year (end of year)" | table 513px vs container 344px | right edge 537 vs main 390 | parent overflow-x=auto scrollable=true
+   #8 chart s6-stock-source-mirror | first cell "Investor economy" | table 371px vs container 344px | right edge 395 vs main 390 | parent overflow-x=auto scrollable=true
+   #11 chart s6-greenfield-ma-peers | first cell "Economy" | table 565px vs container 344px | right edge 589 vs main 390 | parent overflow-x=auto scrollable=true
+   #12 chart s6-fdi-motives | first cell "Motive (class concept)" | table 597px vs container 344px | right edge 621 vs main 390 | parent overflow-x=auto scrollable=true
+   #15 chart s6-outward-stock-gdp | first cell "Year (end of year)" | table 474px vs container 344px | right edge 498 vs main 390 | parent overflow-x=auto scrollable=true
+   #16 chart s6-outflows-gdp | first cell "Year" | table 493px vs container 344px | right edge 517 vs main 390 | parent overflow-x=auto scrollable=true
+phone s7: 14 table(s) wider than container
+   #0 chart s7-tariff-ranks | first cell "Measure" | table 776px vs container 344px | right edge 800 vs main 390 | parent overflow-x=auto scrollable=true
+   #1 chart s7-cet-bands | first cell "Common external tariff band (duty rate a" | table 534px vs container 344px | right edge 558 vs main 390 | parent overflow-x=auto scrollable=true
+   #2 chart s7-bound-applied | first cell "Economy" | table 783px vs container 344px | right edge 807 vs main 390 | parent overflow-x=auto scrollable=true
+   #3 chart s7-tariff-peers | first cell "Tariff measure" | table 455px vs container 344px | right edge 479 vs main 390 | parent overflow-x=auto scrollable=true
+   #4 chart s7-agreements | first cell "Agreement" | table 864px vs container 344px | right edge 888 vs main 390 | parent overflow-x=auto scrollable=true
+   #5 chart s7-market-access | first cell "Market" | table 649px vs container 344px | right edge 673 vs main 390 | parent overflow-x=auto scrollable=true
+   #6 chart s7-integration-stages | first cell "Bloc" | table 1016px vs container 344px | right edge 1040 vs main 390 | parent overflow-x=auto scrollable=true
+   #7 chart s7-bloc-members | first cell "Country" | table 605px vs container 344px | right edge 629 vs main 390 | parent overflow-x=auto scrollable=true
+   #8 chart s7-ntm-chapters | first cell "Type of measure (UNCTAD chapter)" | table 392px vs container 344px | right edge 416 vs main 390 | parent overflow-x=auto scrollable=true
+   #11 chart s7-bits-table | first cell "Partner" | table 557px vs container 344px | right edge 581 vs main 390 | parent overflow-x=auto scrollable=true
+   #13 chart s7-bits-fdi-sources | first cell "Source economy" | table 420px vs container 344px | right edge 444 vs main 390 | parent overflow-x=auto scrollable=true
+   #14 chart s7-investment-provisions | first cell "Treaty" | table 537px vs container 344px | right edge 561 vs main 390 | parent overflow-x=auto scrollable=true
+   #15 chart s7-sez-regime | first cell "When" | table 623px vs container 344px | right edge 647 vs main 390 | parent overflow-x=auto scrollable=true
+   #16 chart s7-restrictions | first cell "Measure" | table 637px vs container 344px | right edge 661 vs main 390 | parent overflow-x=auto scrollable=true
+phone s9: 11 table(s) wider than container
+   #0 chart s9-timeline | first cell "When" | table 641px vs container 344px | right edge 665 vs main 390 | parent overflow-x=auto scrollable=true
+   #1 chart s9-export-mix | first cell "Year (2025 = Senegal's own report, not y" | table 573px vs container 344px | right edge 597 vs main 390 | parent overflow-x=auto scrollable=true
+   #4 chart s9-monthly-ramp | first cell "Date" | table 357px vs container 344px | right edge 381 vs main 390 | parent overflow-x=auto scrollable=true
+   #6 chart s9-monthly-tonnes | first cell "Date" | table 357px vs container 344px | right edge 381 vs main 390 | parent overflow-x=auto scrollable=true
+   #7 chart s9-rer-under-peg | first cell "Year" | table 378px vs container 344px | right edge 402 vs main 390 | parent overflow-x=auto scrollable=true
+   #11 chart s9-waemu-inflation | first cell "Period" | table 619px vs container 344px | right edge 643 vs main 390 | parent overflow-x=auto scrollable=true
+   #14 chart s9-sector-shares | first cell "Year" | table 352px vs container 344px | right edge 376 vs main 390 | parent overflow-x=auto scrollable=true
+   #16 chart s9-debt | first cell "Year" | table 471px vs container 344px | right edge 495 vs main 390 | parent overflow-x=auto scrollable=true
+   #20 chart s9-current-account | first cell "Year" | table 545px vs container 344px | right edge 569 vs main 390 | parent overflow-x=auto scrollable=true
+   #22 chart s9-what-to-watch | first cell "What to watch" | table 665px vs container 344px | right edge 689 vs main 390 | parent overflow-x=auto scrollable=true
+   #23 page text | first cell "Measure" | table 728px vs container 362px | right edge 743 vs main 390 | parent overflow-x=auto scrollable=true
+phone methods: 22 table(s) wider than container
+   #0 page text | first cell "File" | table 770px vs container 360px | right edge 785 vs main 390 | parent overflow-x=auto scrollable=true
+   #1 page text | first cell "File" | table 769px vs container 360px | right edge 784 vs main 390 | parent overflow-x=auto scrollable=true
+   #2 page text | first cell "File" | table 819px vs container 360px | right edge 834 vs main 390 | parent overflow-x=auto scrollable=true
+   #3 page text | first cell "File" | table 780px vs container 360px | right edge 795 vs main 390 | parent overflow-x=auto scrollable=true
+   #4 page text | first cell "File" | table 790px vs container 360px | right edge 805 vs main 390 | parent overflow-x=auto scrollable=true
+   #5 page text | first cell "File" | table 780px vs container 360px | right edge 795 vs main 390 | parent overflow-x=auto scrollable=true
+   #6 page text | first cell "File" | table 769px vs container 360px | right edge 784 vs main 390 | parent overflow-x=auto scrollable=true
+   #7 page text | first cell "File" | table 769px vs container 360px | right edge 784 vs main 390 | parent overflow-x=auto scrollable=true
+   #8 page text | first cell "File" | table 771px vs container 360px | right edge 786 vs main 390 | parent overflow-x=auto scrollable=true
+   #9 page text | first cell "File" | table 782px vs container 360px | right edge 797 vs main 390 | parent overflow-x=auto scrollable=true
+   #10 page text | first cell "File" | table 780px vs container 360px | right edge 795 vs main 390 | parent overflow-x=auto scrollable=true
+   #11 page text | first cell "File" | table 769px vs container 360px | right edge 784 vs main 390 | parent overflow-x=auto scrollable=true
+   #12 page text | first cell "File" | table 780px vs container 360px | right edge 795 vs main 390 | parent overflow-x=auto scrollable=true
+   #13 page text | first cell "File" | table 810px vs container 360px | right edge 825 vs main 390 | parent overflow-x=auto scrollable=true
+   #14 page text | first cell "File" | table 771px vs container 360px | right edge 786 vs main 390 | parent overflow-x=auto scrollable=true
+   #15 page text | first cell "File" | table 769px vs container 360px | right edge 784 vs main 390 | parent overflow-x=auto scrollable=true
+   #16 page text | first cell "File" | table 769px vs container 360px | right edge 784 vs main 390 | parent overflow-x=auto scrollable=true
+   #17 page text | first cell "File" | table 769px vs container 360px | right edge 784 vs main 390 | parent overflow-x=auto scrollable=true
+   #18 page text | first cell "File" | table 769px vs container 360px | right edge 784 vs main 390 | parent overflow-x=auto scrollable=true
+   #19 page text | first cell "File" | table 771px vs container 360px | right edge 786 vs main 390 | parent overflow-x=auto scrollable=true
+   #20 page text | first cell "File" | table 769px vs container 360px | right edge 784 vs main 390 | parent overflow-x=auto scrollable=true
+   #21 page text | first cell "File" | table 677px vs container 358px | right edge 694 vs main 390 | parent overflow-x=auto scrollable=true

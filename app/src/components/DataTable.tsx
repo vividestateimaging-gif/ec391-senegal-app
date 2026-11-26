@@ -3,6 +3,7 @@ import type { TableModel } from '../lib/figure'
 import { formatCell } from '../lib/format'
 import type { Cell } from '../lib/types'
 import { ChartRefText } from './ChartRef'
+import { TableScroll } from './TableScroll'
 
 interface Props {
   columns: string[]
@@ -14,7 +15,7 @@ interface Props {
   linkChartRefs?: boolean
 }
 
-/** Accessible table. The first column is the row header. Scrolls sideways on phones. */
+/** Accessible table. The first column is the row header. Scrolls sideways, with a hint, when wider than its column. */
 export function DataTable({ columns, rows, caption, showCaption = false, linkChartRefs = false }: Props) {
   const id = useId()
   // A column is numeric when every filled cell holds a number. Its header is
@@ -31,7 +32,7 @@ export function DataTable({ columns, rows, caption, showCaption = false, linkCha
     return linkChartRefs && typeof v === 'string' ? <ChartRefText text={text} /> : text
   }
   return (
-    <div className="table-scroll" role="region" aria-labelledby={id} tabIndex={0}>
+    <TableScroll labelledBy={id}>
       <table className={`data-table${columns.length >= 7 ? ' is-dense' : ''}`}>
         <caption id={id} className={showCaption ? 'table-caption' : 'sr-only'}>
           {caption}
@@ -63,7 +64,7 @@ export function DataTable({ columns, rows, caption, showCaption = false, linkCha
           ))}
         </tbody>
       </table>
-    </div>
+    </TableScroll>
   )
 }
 

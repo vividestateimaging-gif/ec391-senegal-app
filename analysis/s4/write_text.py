@@ -12,7 +12,7 @@ from __future__ import annotations
 import json
 import pathlib
 
-from common import FOCUS, OUT, ROOT, country_names, load_peers, load_product_groups, num_word
+from common import FOCUS, OUT, ROOT, country_names, lecture_text, load_peers, load_product_groups, num_word
 
 
 def load(name: str) -> dict:
@@ -39,11 +39,15 @@ def main() -> None:
     civ, gha, mli = names["CIV"], names["GHA"], names["MLI"]
 
     y0 = R["years"]["start"]
-    yl = R["years"]["latest"]  # 2024
-    yc = R["years"]["latest_complete"]  # 2023
-    yd = yc - 10  # 2013
+    yl = R["years"]["latest"]  # newest BACI year
+    yc = R["years"]["latest_complete"]  # reference year
+    yd = yc - 10  # a decade before the reference year
     ypwt = E["years"]["pwt"]
     yrent = E["years"]["rents"]
+    # Lecture dates from config/class_links.json (they used to be typed here)
+    lec_rca = lecture_text("Direct test of comparative advantage")  # the lecture that warned RCA is descriptive
+    lec_abundance = lecture_text("Measuring factor abundance")
+    lec_ho_test = lecture_text("Testing Heckscher-Ohlin")
 
     bg = R["broad_group_rca"]
     sen_bg = bg[str(yc)]["SEN"]
@@ -139,7 +143,7 @@ Written by `analysis/s4/write_text.py` from the numbers in `analysis/s4/results/
 - 4.1: Senegal's biggest chapters with RCA above 1 in {yc} are {fmt_list([f"{b['label']} (RCA {b['rca']:.1f}, {b['share_pct']:.0f}% of exports)" for b in big])}. Peers' top chapters by RCA (at least 1% of exports): {peer_tops}. Problem Set 1 top five for {yl}: {top5_labels} (s4-top5-rca). Inside the chapters: {fmt_list([f"{d['lead_name']} is {d['lead_share_of_chapter_pct']:.0f}% of {d['label']}" for d in R['chapter_detail'][:5]])} (s4-chapter-detail).
 - 4.2: new advantages since {yd}: {fmt_list(new_adv)}. Lost: {fmt_list(lost_adv)}. Chapters above 1: {above1[str(yd)]['chapters']} in {yd}, {above1[str(yc)]['chapters']} in {yc}, {above1[str(yl)]['chapters']} in {yl}, covering {above1[str(yd)]['export_share_pct']:.0f}%, {above1[str(yc)]['export_share_pct']:.0f}% and {above1[str(yl)]['export_share_pct']:.0f}% of exports (s4-rca-shift-table). Manufacturing RCA {sen_bg_old['Manufacturing']:.2f} in {yd}, {sen_bg['Manufacturing']:.2f} in {yc}.
 - 4.3: human capital (PWT hc {hc['SEN']:.2f}) {rank_pair(hcr)}. Education-weighted labour ratio {ab[hum_key]:.1f} (above 1 only because workers are many, not well schooled). World rents {rents['WLD']:.1f}%, Sub-Saharan Africa {rents['SSF']:.1f}%, {gha} {rents['GHA']:.1f}%, {mli} {rents['MLI']:.1f}%. Capital per worker {grew(growth['SEN'])} over {y0} to {ypwt}.
-- 4.4: apparel and footwear are {R['sen_labour_intensive_share_pct']:.1f}% of Senegal's exports. Peers' manufacturing RCA: {civ} {peers['CIV']['manufacturing_rca']:.2f}, {gha} {peers['GHA']['manufacturing_rca']:.2f}, {mli} {peers['MLI']['manufacturing_rca']:.2f}. Our check is suggestive, not a formal test (Oct 15 lecture).
+- 4.4: apparel and footwear are {R['sen_labour_intensive_share_pct']:.1f}% of Senegal's exports. Peers' manufacturing RCA: {civ} {peers['CIV']['manufacturing_rca']:.2f}, {gha} {peers['GHA']['manufacturing_rca']:.2f}, {mli} {peers['MLI']['manufacturing_rca']:.2f}. Our check is suggestive, not a formal test ({lec_ho_test} lecture).
 
 ## Ranks used (1 = best, "of N" = World Bank economies with data)
 - Capital per worker, {ypwt} (PWT cn/emp): {rk(klr, 'global')} worldwide, {rk(klr, 'regional')} in Sub-Saharan Africa (1 = most capital per worker).
@@ -154,7 +158,7 @@ Written by `analysis/s4/write_text.py` from the numbers in `analysis/s4/results/
 - {yl} is the least complete BACI year, so {yc} is the reference year for cross-country comparisons and {yl} is shown for the oil effect.
 - Chapter 71 (gold) is counted in fuels and mining as a primary commodity after UNCTAD, chemicals count as manufactures in UNCTAD but are shown as their own group here.
 - PWT values are in 2021 US$ at PPP. WDI rents end in {yrent}, before oil and gas production.
-- RCA is descriptive (her Sep 24 caveat): it shows what Senegal sells abroad, not why.
+- RCA is descriptive (her {lec_rca} caveat): it shows what Senegal sells abroad, not why.
 """
 
     # ------------------------------------------------------------------ content/s4.md
@@ -162,7 +166,7 @@ Written by `analysis/s4/write_text.py` from the numbers in `analysis/s4/results/
 
 Reference draft rendered by `analysis/s4/write_text.py` from the computed results. Not shown on the site: the page is `content/s4.md`, hand-edited.
 
-Which goods is Senegal relatively good at selling abroad, has that changed over the past decade, and does the pattern fit what its endowments predict? We answer with Balassa's revealed comparative advantage (RCA) index, computed from CEPII BACI trade data for {y0} to {yl}, and with factor endowments from the Penn World Table and the World Bank. RCA = (Senegal's exports of a product / Senegal's total exports) divided by (world exports of that product / world total exports). A value above 1 means Senegal's export basket leans toward that product more than the world's does (s4-rca-heatmap). As the Sep 24 lecture warned, RCA is descriptive. It says what a country sells, not why.
+Which goods is Senegal relatively good at selling abroad, has that changed over the past decade, and does the pattern fit what its endowments predict? We answer with Balassa's revealed comparative advantage (RCA) index, computed from CEPII BACI trade data for {y0} to {yl}, and with factor endowments from the Penn World Table and the World Bank. RCA = (Senegal's exports of a product / Senegal's total exports) divided by (world exports of that product / world total exports). A value above 1 means Senegal's export basket leans toward that product more than the world's does (s4-rca-heatmap). As the {lec_rca} lecture warned, RCA is descriptive. It says what a country sells, not why.
 
 ## What Senegal is relatively good at
 
@@ -208,7 +212,7 @@ Her first abundance measure is a factor per worker. Senegal's capital stock per 
 
 [[chart:s4-capital-per-worker-trend]]
 
-Capital per worker has been rising. Senegal's {grew(growth['SEN'])} between {y0} and {ypwt}, while {civ}'s {grew(growth['CIV'])}, {gha}'s {grew(growth['GHA'])} and {mli}'s {grew(growth['MLI'])} (s4-capital-per-worker-trend). Heckscher-Ohlin links a rising capital-labour ratio to a shift toward capital-intensive goods, and the 2024 shift toward oil, cement and phosphoric acid is at least consistent with that, since those are capital-intensive processes (s4-rca-senegal-trend).
+Capital per worker has been rising. Senegal's {grew(growth['SEN'])} between {y0} and {ypwt}, while {civ}'s {grew(growth['CIV'])}, {gha}'s {grew(growth['GHA'])} and {mli}'s {grew(growth['MLI'])} (s4-capital-per-worker-trend). Heckscher-Ohlin links a rising capital-labour ratio to a shift toward capital-intensive goods, and the {yl} shift toward oil, cement and phosphoric acid is at least consistent with that, since those are capital-intensive processes (s4-rca-senegal-trend).
 
 [[chart:s4-abundance-ratios]]
 
@@ -226,9 +230,9 @@ The WDI rents series ends in {yrent}, before production started, so for later ye
 
 ## Does the pattern fit Heckscher-Ohlin?
 
-Partly. Heckscher-Ohlin says a country exports the goods that use its abundant factors intensively. Taking natural resources as factors, as the Sep 29 lecture did, the fit is good: Senegal's fish, phosphates and phosphoric acid, cement and salt, groundnuts and now crude oil all use its coast, phosphate rock, limestone, farmland and oil fields intensively (s4-top5-rca, s4-endowments-table). The 2024 move toward oil is the textbook case of a new endowment tilting production and exports toward the good that uses it.
+Partly. Heckscher-Ohlin says a country exports the goods that use its abundant factors intensively. Taking natural resources as factors, as the {lec_abundance} lecture did, the fit is good: Senegal's fish, phosphates and phosphoric acid, cement and salt, groundnuts and now crude oil all use its coast, phosphate rock, limestone, farmland and oil fields intensively (s4-top5-rca, s4-endowments-table). The {yl} move toward oil is the textbook case of a new endowment tilting production and exports toward the good that uses it.
 
-The two-factor version, capital against labour, fits poorly. By both of her measures Senegal is labour-abundant and capital-scarce, so the model predicts exports of labour-intensive manufactures such as clothing and footwear. Senegal's RCA in apparel and footwear (HS 61, 62 and 64) is {fmt_list([f"{v:.2f}" for v in lab_rca.values()])}, and those chapters are {R['sen_labour_intensive_share_pct']:.1f}% of its exports (s4-rca-broad-groups). Its peers show the same gap. This is the familiar Sub-Saharan puzzle rather than a Senegalese one: labour is plentiful but its human capital is low (rank {rk(hcr, 'global')}, s4-endowments-table), the logistics and institutional weaknesses documented in section 2 raise the cost of exporting manufactures, and the domestic market is small, so the labour advantage does not turn into manufactured exports. Our check is suggestive, not a formal test, in the spirit of the Oct 15 lecture on testing H-O.
+The two-factor version, capital against labour, fits poorly. By both of her measures Senegal is labour-abundant and capital-scarce, so the model predicts exports of labour-intensive manufactures such as clothing and footwear. Senegal's RCA in apparel and footwear (HS 61, 62 and 64) is {fmt_list([f"{v:.2f}" for v in lab_rca.values()])}, and those chapters are {R['sen_labour_intensive_share_pct']:.1f}% of its exports (s4-rca-broad-groups). Its peers show the same gap. This is the familiar Sub-Saharan puzzle rather than a Senegalese one: labour is plentiful but its human capital is low (rank {rk(hcr, 'global')}, s4-endowments-table), the logistics and institutional weaknesses documented in section 2 raise the cost of exporting manufactures, and the domestic market is small, so the labour advantage does not turn into manufactured exports. Our check is suggestive, not a formal test, in the spirit of the {lec_ho_test} lecture on testing H-O.
 
 ## What Senegal's exporters look like
 

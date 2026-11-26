@@ -20,12 +20,14 @@ import numpy as np
 import pandas as pd
 
 from common import (
+    BACI_LATEST,
+    BACI_LATEST_COMPLETE,
     CLEAN,
     FOCUS,
     FRAME_YEARS,
     FUEL_HS2,
     HS4_NAMES,
-    NOTE_2024,
+    NOTE_LATEST,
     RCA_FORMULA,
     START_YEAR,
     country_names,
@@ -56,8 +58,8 @@ HEATMAP_CAP = 5.0  # display cap for the heatmap color scale, stated in the note
 MIN_SHARE_SHIFT = 0.005  # shift table: keep chapters that reached 0.5% of exports in at least one of the years shown
 PRIMARY_GROUPS = {"Agriculture and food", "Fish", "Fuels and mining"}
 GROUP_ORDER = ["Agriculture and food", "Fish", "Fuels and mining", "Chemicals", "Manufacturing", "Other"]
-LATEST_COMPLETE = 2023  # 2024 is the least complete BACI year (T1.2 section 9)
-LATEST = 2024
+LATEST = BACI_LATEST  # newest BACI year, computed in common.py from the world totals (it used to be typed)
+LATEST_COMPLETE = BACI_LATEST_COMPLETE  # reference year for cross-country comparisons, the newest year being the least complete
 DECADE_AGO = LATEST - 10
 DECADE_AGO_COMPLETE = LATEST_COMPLETE - 10
 PHOSPHORIC_ACID_HS4 = "2809"  # HS 2002 heading for phosphoric acid (named in common.HS4_NAMES)
@@ -155,6 +157,11 @@ def main() -> None:
     n_groups = len(set(grp.values()))
 
     ctry, world = load_trade()
+    # World group for the ranks: BACI exporter codes that are World Bank economies (regions.csv rows with a region).
+    # The other codes (territories and unspecified areas) are counted so the note can say how many were left out.
+    exporters_latest = set(ctry.loc[ctry["year"] == LATEST, "iso3"])
+    n_econ_latest = len(exporters_latest & economies)
+    n_dropped_latest = len(exporters_latest - economies)
     ctry = add_ssa_aggregate(ctry, ssa)
     n_ssa_baci = ctry[ctry["iso3"].isin(ssa)]["iso3"].nunique()
 
@@ -180,8 +187,14 @@ def main() -> None:
     }
 
     # ------------------------------------------------------------------ fuel shares
-    fuel = rca_all[rca_all["hs2"] == FUEL_HS2][["year", "iso3", "share", "w_share"]].copy()
-    fuel_sen = fuel[fuel["iso3"] == FOCUS].set_index("year")
+    # Fuel share for every exporter-year. RCA rows exist only for chapters an economy exported, so an economy that
+    # exported goods but no fuels has no HS 27 row: its share is 0, not missing (it used to be drawn as a gap).
+    fuel_rows = rca_all[rca_all["hs2"] == FUEL_HS2][["year", "iso3", "share"]]
+    fuel_w = rca_all[rca_all["hs2"] == FUEL_HS2].groupby("year")["w_share"].first()
+    fuel = rca_all[["year", "iso3"]].drop_duplicates().merge(fuel_rows, on=["year", "iso3"], how="left")
+    fuel["share"] = fuel["share"].fillna(0.0)
+    fuel["w_share"] = fuel["year"].map(fuel_w)
+    fuel_sen = fuel[fuel["iso3"] == FOCUS].set_index("year").sort_index()
     factor = (1 - fuel_sen["share"]) / (1 - fuel_sen["w_share"])  # RCA_all / RCA_no_fuel for non-fuel chapters
     results["fuel"] = {
         "sen_share_pct": {int(y): r1(100 * v) for y, v in fuel_sen["share"].items()},
@@ -275,7 +288,7 @@ def main() -> None:
                 f"and at least 1% of its exports in {LATEST_COMPLETE}, plus Senegal's ten largest export chapters in {LATEST_COMPLETE} and {LATEST}. "
                 f"The chart opens on {LATEST_COMPLETE}, the latest complete BACI year. "
                 f"Rows are sorted by Senegal's {LATEST_COMPLETE} RCA. Cells showing {HEATMAP_CAP:.0f} mean {HEATMAP_CAP:.0f} or more, exact values are in the top-5 table. "
-                f"Exports are CEPII BACI mirror-reconciled values. {NOTE_2024}"
+                f"Exports are CEPII BACI mirror-reconciled values. {NOTE_LATEST}"
             ),
             "takeaway": (
                 f"Senegal's biggest export chapters with RCA above 1 in {LATEST_COMPLETE} are {big_adv_txt}. "
@@ -362,7 +375,7 @@ def main() -> None:
             "sources": srcs_grp,
             "note": (
                 f"{RCA_FORMULA} Same groups as the bar chart. The Fuels and mining line mixes refined petroleum from the Dakar refinery, "
-                f"phosphates, cement and gold until {LATEST_COMPLETE}, and adds crude oil (HS 2709) in {LATEST}. {NOTE_2024}"
+                f"phosphates, cement and gold until {LATEST_COMPLETE}, and adds crude oil (HS 2709) in {LATEST}. {NOTE_LATEST}"
             ),
             "takeaway": (
                 f"Between {DECADE_AGO_COMPLETE} and {LATEST_COMPLETE} Senegal's advantage rose in {', '.join(rising) if rising else 'no group'} "
@@ -417,7 +430,7 @@ def main() -> None:
                 f"{RCA_FORMULA} Lists every chapter with RCA above 1 in {DECADE_AGO_COMPLETE}, {LATEST_COMPLETE} or {LATEST} that reached at least "
                 f"{100 * MIN_SHARE_SHIFT:.1f}% of Senegal's exports in one of those years ({len(chapters) - len(tbl)} niche chapters left out). "
                 f"Direction: Rising if RCA grew by a quarter or more, Falling if it lost a fifth or more, otherwise Stable. "
-                f"New advantage and Advantage lost mark crossings of the 1 line. {NOTE_2024}"
+                f"New advantage and Advantage lost mark crossings of the 1 line. {NOTE_LATEST}"
             ),
             "takeaway": (
                 f"Senegal had {n13} chapters above 1 in {DECADE_AGO_COMPLETE} and {n23} in {LATEST_COMPLETE}, covering {100 * share23:.0f}% of its exports. "
@@ -482,9 +495,11 @@ def main() -> None:
             "sources": srcs_rca + [src_regions()],
             "note": (
                 f"{RCA_FORMULA} Ranked as in Problem Set 1, Q1: compute RCA for every HS2 chapter and keep the five highest. "
-                f"Ranks compare Senegal's RCA in that chapter with every World Bank economy that exported anything in {LATEST} "
-                f"(RCA counted as 0 if the economy does not export the chapter). Sub-Saharan Africa follows the World Bank region list. "
-                f"Together the five chapters are {100 * top5_share:.0f}% of Senegal's {LATEST} exports. {NOTE_2024}"
+                f"Ranks compare Senegal's RCA in that chapter with every World Bank economy that exported anything in {LATEST}, "
+                f"{n_econ_latest} economies (RCA counted as 0 if the economy does not export the chapter). "
+                f"The {n_dropped_latest} other BACI exporter codes, territories and unspecified areas that are not World Bank economies, are left out. "
+                f"Sub-Saharan Africa follows the World Bank region list. "
+                f"Together the five chapters are {100 * top5_share:.0f}% of Senegal's {LATEST} exports. {NOTE_LATEST}"
             ),
             "takeaway": top5_takeaway,
             "rubric_rows": ["4.1", "4.2"],
@@ -618,7 +633,7 @@ def main() -> None:
                 f"Fuels were {100 * fuel_sen.loc[LATEST, 'share']:.1f}% of Senegal's {LATEST} exports (crude oil HS 2709 {crude[LATEST]['crude_2709_share_pct']}%, refined products HS 2710 {crude[LATEST]['refined_2710_share_pct']}%) "
                 f"against {100 * fuel_sen.loc[LATEST, 'w_share']:.1f}% for the world. "
                 f"Senegal's non-fuel exports (every chapter except HS 27) were {nonfuel_tot.loc[LATEST_COMPLETE] / 1000:,.0f} million US$ in {LATEST_COMPLETE} "
-                f"and {nonfuel_tot.loc[LATEST] / 1000:,.0f} million in {LATEST}. {NOTE_2024}"
+                f"and {nonfuel_tot.loc[LATEST] / 1000:,.0f} million in {LATEST}. {NOTE_LATEST}"
             ),
             "takeaway": (
                 f"First oil cut every non-fuel RCA by about {100 * (1 - f24):.0f}% in {LATEST} purely through the denominator, against {100 * (1 - f23):.0f}% in {LATEST_COMPLETE}. "
@@ -639,6 +654,9 @@ def main() -> None:
         ser_f.append(series(label, c, years, [r1(100 * v) if pd.notna(v) else None for v in d]))
     w = fuel_sen["w_share"].reindex(years)
     ser_f.append(series("World", "WLD", years, [r1(100 * v) for v in w]))
+    # Points where a switcher country exported goods but no fuels: drawn as 0, listed in the results for the record.
+    zero_pts = fuel[fuel["iso3"].isin(codes + ["SSF"]) & (fuel["share"] == 0)].sort_values(["iso3", "year"])
+    results["fuel"]["zero_fuel_points"] = [[str(r.iso3), int(r.year)] for r in zero_pts.itertuples()]
     write_chart(
         {
             "id": "s4-fuel-share",
@@ -654,7 +672,10 @@ def main() -> None:
             "note": (
                 f"Before {LATEST} Senegal's fuel exports were refined products from the Dakar refinery (HS 2710), made from imported crude, plus small amounts of crude. "
                 f"In {LATEST} crude oil (HS 2709) reached {crude[LATEST]['crude_2709_musd']:.0f} million US$ from {crude[LATEST_COMPLETE]['crude_2709_musd']:.0f} million in {LATEST_COMPLETE}. "
-                f"WDI resource rents stop in {rents_last_year()}, so this share is the trade-based resource indicator for later years. {NOTE_2024}"
+                f"WDI resource rents stop in {rents_last_year()}, so this share is the trade-based resource indicator for later years. "
+                f"Shares are rounded to one decimal, so 0 means fuels were absent or under 0.05% of the economy's exports that year "
+                f"({len(zero_pts)} points among the countries in the switcher had no fuel exports at all). "
+                f"A gap means the economy has no exports in BACI that year. {NOTE_LATEST}"
             ),
             "takeaway": (
                 f"Fuels went from {fuel_sen.loc[LATEST_COMPLETE, 'share'] * 100:.0f}% of Senegal's exports in {LATEST_COMPLETE} to {fuel_sen.loc[LATEST, 'share'] * 100:.0f}% in {LATEST}, "
@@ -689,6 +710,8 @@ def main() -> None:
     results["sen_labour_intensive_share_pct"] = r1(100 * float(sum(s23["share"].get(k, 0.0) for k in lab)))
     results["ssa_in_baci"] = int(n_ssa_baci)
     results["n_economies_latest"] = int(rca_all[(rca_all["year"] == LATEST) & (rca_all["iso3"].isin(economies))]["iso3"].nunique())
+    assert results["n_economies_latest"] == n_econ_latest, "the rank note's N differs from the ranked set"
+    results["n_baci_codes_not_wb_latest"] = int(n_dropped_latest)
 
     save_results("rca", results)
 
@@ -702,6 +725,8 @@ def main() -> None:
     print("Trend:", results["trend_direction"])
     print("Peers:", results["peers_latest_complete"])
     print("Heatmap rows:", row_labels)
+    print("World group:", results["n_economies_latest"], "economies in", LATEST, "/", results["n_baci_codes_not_wb_latest"], "BACI codes not World Bank economies")
+    print("Zero fuel points (switcher):", results["fuel"]["zero_fuel_points"])
     print("Shift table:")
     for r in tbl:
         print("  ", r)

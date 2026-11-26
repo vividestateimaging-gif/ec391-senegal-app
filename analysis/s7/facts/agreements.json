@@ -34,7 +34,14 @@
   ],
   "n": 8,
   "cu_date": "1 January 2000",
-  "origin_pct": "40",
+  "origin_pct": "30",
+  "origin_para": "3.35",
+  "origin_pct_treaty_annex": "40",
+  "treaty_year": "1994",
+  "origin_clean_row": {
+   "value": "40",
+   "source_file": "data/raw/wto_docs/WTO_RTA_factual_presentation_WAEMU.pdf"
+  },
   "treaty_signed": "1994-01-10",
   "treaty_in_force": "1994-08-01",
   "peg_date": "1 January 1999",

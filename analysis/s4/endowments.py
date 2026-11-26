@@ -1,7 +1,7 @@
 """Section 4, part 2: factor endowments for the Heckscher-Ohlin check.
 
-Her two abundance measures (lecture of Sep 29): (1) a factor per worker, for
-example capital per worker, and (2) a country's share of the world supply of a
+Her two abundance measures (her factor-abundance lecture, dated in config/class_links.json): (1) a factor per
+worker, for example capital per worker, and (2) a country's share of the world supply of a
 factor compared with its share of world GDP (above 1 = abundant in that factor).
 
 Inputs (data/clean/ and config/ only):
@@ -22,16 +22,21 @@ from __future__ import annotations
 import pandas as pd
 
 from common import (
+    BACI_LATEST,
     CLEAN,
     FOCUS,
     FUEL_HS2,
-    NOTE_2024,
+    NOTE_LATEST,
+    PWT_KL_CODE,
     START_YEAR,
     country_names,
+    first_oil_year,
     global_and_ssa_rank,
+    lecture_text,
     load_peers,
     load_regions,
     peer_codes,
+    pwt_latest_year,
     r0,
     r1,
     r2,
@@ -39,6 +44,7 @@ from common import (
     save_results,
     series,
     src_baci,
+    src_first_oil,
     src_pwt,
     src_regions,
     src_wdi,
@@ -47,10 +53,19 @@ from common import (
 )
 
 SCRIPT = "analysis/s4/endowments.py"
-PWT_YEAR = 2023  # latest PWT 11.0 year
+PWT_YEAR = pwt_latest_year()  # newest PWT 11.0 year with capital per worker, computed from macro_pwt.csv (was typed)
 RENTS_YEAR = rents_last_year()  # last year of WDI rents, computed from macro_resources.csv (was typed)
-TRADE_YEAR = 2024
+TRADE_YEAR = BACI_LATEST  # newest BACI year, computed in common.py from the world totals (was typed)
+FIRST_OIL_YEAR = first_oil_year()  # from the dated event in t16_timeline_events.csv, quoted from BCEAO (was typed)
+ABUNDANCE_LECTURE = lecture_text("Measuring factor abundance")  # from config/class_links.json (was typed)
 INDEX_BASE = START_YEAR
+
+
+def and_list(items: list[str]) -> str:
+    items = list(items)
+    if len(items) <= 1:
+        return "".join(items)
+    return ", ".join(items[:-1]) + " and " + items[-1]
 
 
 def rank_text(r: dict, which: str) -> str:
@@ -70,8 +85,13 @@ def main() -> None:
     results: dict = {"years": {"pwt": PWT_YEAR, "rents": RENTS_YEAR, "trade": TRADE_YEAR}}
 
     # ------------------------------------------------------------------ PWT
-    pwt = pd.read_csv(CLEAN / "macro_pwt.csv")
-    pwt = pwt[pwt["iso3"].isin(economies)]
+    pwt_all = pd.read_csv(CLEAN / "macro_pwt.csv")
+    # PWT also covers codes with no World Bank region in regions.csv. They are left out of every world group here,
+    # and the capital-per-worker note names them so the stated rule (World Bank economies) and the counts agree.
+    has_kl = pwt_all[(pwt_all["year"] == PWT_YEAR) & (pwt_all["indicator_code"] == PWT_KL_CODE) & pwt_all["value"].notna()]
+    pwt_not_wb = sorted(set(has_kl.loc[~has_kl["iso3"].isin(economies), "country"]))
+    results["pwt_not_wb"] = pwt_not_wb
+    pwt = pwt_all[pwt_all["iso3"].isin(economies)]
     wide = pwt.pivot_table(index=["iso3", "year"], columns="indicator_code", values="value")
     wide.columns = [c.replace("PWT.", "") for c in wide.columns]
     xs = wide.xs(PWT_YEAR, level="year")
@@ -127,7 +147,9 @@ def main() -> None:
             "note": (
                 "Her first abundance measure: a factor per worker. Capital per worker = PWT capital stock at current PPPs (cn) divided by persons engaged (emp), "
                 "the ratio saved in our clean data as PWT.cn_per_emp, which is the PWT variable meant for comparing levels across countries in one year. "
-                f"Medians are over the {medians['n_kl']} World Bank economies with {PWT_YEAR} data ({medians['n_kl_ssa']} in Sub-Saharan Africa). Rank 1 = highest capital per worker."
+                f"Medians are over the {medians['n_kl']} World Bank economies with {PWT_YEAR} data ({medians['n_kl_ssa']} in Sub-Saharan Africa). "
+                + (f"PWT also covers {and_list(pwt_not_wb)}, which are not World Bank economies and are left out of the medians and ranks. " if pwt_not_wb else "")
+                + "Rank 1 = highest capital per worker."
             ),
             "takeaway": (
                 f"Senegal's {kl[FOCUS]:,.0f} US$ of capital per worker is {results['kl_ratio_to_world_median']:.2f} times the world median and "
@@ -226,7 +248,7 @@ def main() -> None:
             "data": {"series": ser_r},
             "sources": [src_pwt(), src_regions()],
             "note": (
-                "Her second abundance measure (lecture of Sep 29): a country is abundant in a factor when its share of the world supply of that factor is larger than its share of world GDP. "
+                f"Her second abundance measure (lecture of {ABUNDANCE_LECTURE}): a country is abundant in a factor when its share of the world supply of that factor is larger than its share of world GDP. "
                 f"World = the {len(base)} World Bank economies with PWT {PWT_YEAR} employment, capital and output data ({len(base_h)} for human capital). "
                 "Capital = PWT capital stock at current PPPs (cn), GDP = output-side real GDP at current PPPs (cgdpo), human capital = PWT index hc (years of schooling and returns) times persons engaged."
             ),
@@ -281,10 +303,10 @@ def main() -> None:
             "peer_switcher": True,
             "rank": {"global": rents_rank["global"], "global_n": rents_rank["global_n"], "regional": rents_rank["regional"], "regional_n": rents_rank["regional_n"], "year": RENTS_YEAR, "index": "natural resource rents % of GDP (WDI, 1 = highest share)"},
             "data": {"series": ser_res},
-            "sources": [src_wdi("NY.GDP.TOTL.RT.ZS", "total natural resources rents, % of GDP"), src_regions()],
+            "sources": [src_wdi("NY.GDP.TOTL.RT.ZS", "total natural resources rents, % of GDP"), src_regions(), src_first_oil()],
             "note": (
                 "Rents = the value of extracted oil, gas, coal, minerals and forest products minus their production cost, as a share of GDP (World Bank method). "
-                f"The WDI series stops in {RENTS_YEAR}, before Senegal's first oil (2024) and gas, so later years use the fuel share of exports from BACI instead (see the fuels chart). "
+                f"The WDI series stops in {RENTS_YEAR}, before Senegal's first oil in {FIRST_OIL_YEAR} (BCEAO) and gas, so later years use the fuel share of exports from BACI instead (see the fuels chart). "
                 f"Senegal's {RENTS_YEAR} rents are mineral {results['rents_components_sen']['mineral']:.1f}% (phosphates, gold), forest {results['rents_components_sen']['forest']:.1f}%, "
                 f"gas {results['rents_components_sen']['gas']:.4f}% and oil {results['rents_components_sen']['oil']:.1f}% of GDP. Rank 1 = highest rents share."
             ),
@@ -356,7 +378,7 @@ def main() -> None:
                 "Abundance ratios = country share of the world supply of the factor divided by its share of world GDP (her second measure), computed over the World Bank economies with PWT data, "
                 "so the World column is 1 by construction and the Sub-Saharan Africa column treats the region as one economy. Medians (capital per worker, human capital, fuel share) and WDI aggregates (rents, literacy) fill the other region and world cells. "
                 f"Fuel share ranks are among the {fuel_rank['global_n']} World Bank economies exporting in {TRADE_YEAR}. Literacy ranks use each economy's latest value from {RENTS_YEAR - 5} on "
-                f"({lit_rank['global_n']} economies). {NOTE_2024}"
+                f"({lit_rank['global_n']} economies). {NOTE_LATEST}"
             ),
             "takeaway": (
                 f"Senegal is labour-abundant (labour ratio {lab:.1f}) and capital-scarce (capital ratio {cap:.2f}), with capital per worker ranked {rank_text(kl_rank, 'global')} worldwide. "
@@ -369,6 +391,8 @@ def main() -> None:
     )
 
     save_results("endowments", results)
+    print("Years:", results["years"], "first oil", FIRST_OIL_YEAR, "abundance lecture", ABUNDANCE_LECTURE)
+    print("PWT codes not World Bank economies (left out):", pwt_not_wb)
     print("K/L:", results["capital_per_worker"], kl_rank)
     print("hc:", results["human_capital"], hc_rank)
     print("ratios:", results["abundance_ratios"])

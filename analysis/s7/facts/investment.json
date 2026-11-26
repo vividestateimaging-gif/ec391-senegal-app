@@ -62,6 +62,15 @@
  "top_region": "Europe and Central Asia",
  "top_region_n": 10,
  "n_tips_regional_in_force": 7,
+ "n_tips_via_bloc_in_force": 8,
+ "tips_via_bloc_with_outside_partner": [
+  "United States - WAEMU TIFA (2002)"
+ ],
+ "tips_via_bloc_outside_text": "WAEMU's 2002 trade and investment framework agreement with the United States",
+ "tips_other_in_force": [
+  "OIC Investment Agreement (1981)",
+  "Cotonou Agreement (2000)"
+ ],
  "last_signed": {
   "partner": "United Arab Emirates",
   "year": 2015

@@ -35,6 +35,9 @@ ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
 CLEAN = ROOT / "data" / "clean"
 RETRIEVED = "2026-11-07"
+# Sources downloaded after the T1.6 pull, with their own date (also in data/MANIFEST.csv). A timeline event that
+# uses one carries the latest download date among its sources in its `retrieved` column. Only E04 does.
+SOURCE_RETRIEVED = {"IMF-PR0478": "2026-11-25"}
 
 WB = RAW / "worldbank" / "T1.6"
 WDI = RAW / "wdi" / "T1.6"
@@ -305,6 +308,11 @@ SRC = {
     "WB-HIPC04": ("IMF and IDA, Senegal Enhanced HIPC Initiative Completion Point Document (26 Mar 2004)",
                   "https://documents.worldbank.org/curated/en/689861583773296443/pdf/Senegal-Enhanced-Heavily-Indebted-Poor-Countries-HIPC-Debt-Initiative.pdf",
                   WB / "wb_hipc_completion_point_2004.pdf"),
+    # Added 2026-11-25 (fix F-20261125-4): the 26 Mar 2004 staff document above only recommends the completion
+    # point. The IMF announced that Senegal had reached it in this release of 19 Apr 2004, which dates event E04.
+    "IMF-PR0478": ("IMF Press Release No. 04/78, 19 Apr 2004",
+                   "https://www.imf.org/en/news/articles/2015/09/14/01/49/pr0478",
+                   RAW / "imf" / "press-releases" / "pr0478_2004-04-19_senegal-hipc-completion-point.html"),
     "WB-PER12": ("World Bank, Senegal Public Expenditure Review (June 2012, French)",
                  "https://documents.worldbank.org/curated/en/258991468113966189/pdf/AAA820P107289000nal000Juin020120pdf.pdf",
                  WB / "wb_per_2012_fr.pdf"),
@@ -396,12 +404,16 @@ EVENTS = [
       ("WB-CAE06", "change the parity of the CFAF from 1FF = 50CFAF"),
       ("WB-CAE06", "The devaluation was followed by a range of measures")],
      [("PA.NUS.FCRF", 1993, 283.2), ("PA.NUS.FCRF", 1994, 555.2)], []),
-    ("E04", "core", "2004-03", "month", 2004, "HIPC debt relief completed (2004)",
+    # E04 dated from the IMF's announcement (Press Release 04/78, 19 Apr 2004), not from the staff document of
+    # 26 Mar 2004 that asked the Boards to decide (fix F-20261125-4).
+    ("E04", "core", "2004-04", "month", 2004, "HIPC debt relief completed (2004)",
      "Senegal reaches the completion point of the enhanced HIPC debt relief initiative in 2004, after qualifying in June 2000. Multilateral debt relief (MDRI) follows in 2005. External debt falls from 35% of GNI in 2005 to 17% in 2006.",
-     [("WB-CAE06", "2004, reached its completion point"),
+     [("IMF-PR0478", "Senegal has reached its completion point under the enhanced Heavily Indebted Poor Countries (HIPC) Initiative"),
+      ("IMF-PR0478", "Press Release No. 04/78"),
+      ("IMF-PR0478", "April 19, 2004"),
+      ("WB-CAE06", "2004, reached its completion point"),
       ("WB-HIPC04", "In June 2000, the Executive Boards of the IDA and the IMF agreed that Senegal had met the conditions for a decision point"),
       ("WB-HIPC04", "Completion Point Document"),
-      ("WB-HIPC04", "March 26, 2004"),
       ("WB-PER12", "PPTE (2004) et IADM (2005)")],
      [("DT.DOD.DECT.GN.ZS", 2005, 35.4), ("DT.DOD.DECT.GN.ZS", 2006, 16.6)], []),
     ("E05", "core", "2014", "year", 2014, "Plan Senegal Emergent and big oil find (2014)",
@@ -495,7 +507,7 @@ def build_events(wdi_df):
                 ),
                 "raw_files": " | ".join(dict.fromkeys(files)),
                 "evidence_quotes": " | ".join(q for _, q in quotes),
-                "retrieved": RETRIEVED,
+                "retrieved": max(SOURCE_RETRIEVED.get(c, RETRIEVED) for c in src_codes),
                 "evidence_checked_by_script": True,
             }
         )

@@ -52,6 +52,7 @@ U = {  # source_file -> URL
     "us_gov_agoa/federal_register_2026-19191.pdf": "https://www.govinfo.gov/content/pkg/FR-2026-09-18/pdf/2026-19191.pdf",
     "wto_docs/wto_member_information_senegal.html": "https://www.wto.org/english/thewto_e/countries_e/senegal_e.htm",
     "wto_docs/WTO_RTA_factual_presentation_WAEMU.pdf": "https://rtais.wto.org/rtadocs/97/FactualDocs/English/WAEMU.pdf",
+    "wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf": "https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf",
     "imf_country_reports/imf_pr26282_senegal_sla_ecf_2026-09-01.html":
         "https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement",
     "imf_country_reports/imf_pr26216_senegal_staff_visit_2026-06-22.html":
@@ -249,8 +250,13 @@ def facts():
          "Signature à Dakar du Traité instituant l'Union Economique et Monétaire Ouest Africaine (UEMOA)"),
         ("waemu_customs_union", "UEMOA customs union enters into force", "2000-01-01", "", "date", "bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf",
          "Entrée en vigueur de l'Union Douanière de l'UEMOA"),
-        ("waemu_rules_of_origin", "WAEMU origin rule for industrial goods: value added at least 40% of ex-factory price", "", 40, "percent",
-         "wto_docs/WTO_RTA_factual_presentation_WAEMU.pdf", "at least 40% of the ex-factory price"),
+        # Corrected 2026-11-25 (fix F-20261125-4, claim check of 25 Nov 2026): the row first quoted the WTO factual
+        # presentation, which summarises the 1994 treaty annex (40%). The 2017 WTO Trade Policy Review gives the rule as
+        # it stood then. analysis/s7 reads both rules from the saved PDFs and checks this row against them.
+        ("waemu_rules_of_origin", "WAEMU origin rule for industrial goods made with non-WAEMU inputs (WTO Trade Policy Review 2017, "
+         "WAEMU report, para 3.35): a change in the first four digits of the HS tariff heading or community value added of at "
+         "least 30% of the ex-factory cost price excluding tax", "2017", 30, "percent",
+         "wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf", "community value added of 30% or more"),
         ("ecowas_aes_exit", "Burkina Faso, Mali and Niger leave ECOWAS", "2025-01-29", "", "date",
          "ecowas/FINAL_Press-Statement-_-ECOWAS-_-Withdrawal-BURKINA_MALI_NIGER.pdf", "from ECOWAS has become effective today, 29th January 2025"),
         ("ecowas_etls_continues_aes", "Goods from the three states still treated under the ECOWAS Trade Liberalization Scheme", "2025-01-29", "", "event",

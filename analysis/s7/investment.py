@@ -10,6 +10,8 @@ Run: .venv/bin/python analysis/s7/investment.py   (after brief_facts.py)
 """
 from __future__ import annotations
 
+import re
+
 import pandas as pd
 
 import common as c
@@ -233,9 +235,37 @@ for _, r in tt.iterrows():
     rows.append([r["short_title"], partner, c.iso_date(r["date_signed"]),
                  c.iso_date(r["date_in_force"]) if pd.notna(r["date_in_force"]) else "Not in force", status])
 yrs = BF["afcfta_protocol_bits"]["values"]["years"]
-REGIONAL_PREFIX = ("ECOWAS", "Revised ECOWAS", "WAEMU", "AU Treaty", "AfCFTA")
-tips_in = tips[tips["status"] == "In force"]
-n_regional_in = int(tips_in["short_title"].str.startswith(REGIONAL_PREFIX).sum())
+# A treaty comes "through ECOWAS, WAEMU or the African Union" when one of those blocs (or the AU's AfCFTA) is named in
+# its UNCTAD title. The first version counted only titles that start with a bloc name (7) and so missed the United
+# States - WAEMU TIFA (2002), in force, which Senegal is party to through WAEMU (verification report, 25 Nov 2026).
+# The bloc treaties with no outside partner are the African regional ones. The rest of the in-force list is named too.
+BLOC = re.compile(r"\b(?:ECOWAS|WAEMU|AU|AfCFTA)\b")
+tips_in = tips[tips["status"] == "In force"].sort_values("signed")
+via_bloc = tips_in[tips_in["short_title"].str.contains(BLOC)]
+n_via_bloc = len(via_bloc)
+african = via_bloc[via_bloc["partner"].isna()]
+n_regional_in = len(african)
+outside = via_bloc[via_bloc["partner"].notna()]
+other_in = tips_in[~tips_in["short_title"].str.contains(BLOC)]
+assert n_via_bloc + len(other_in) == len(tips_in)
+
+
+def with_partner(r: pd.Series) -> str:
+    """'United States - WAEMU TIFA (2002)' -> "WAEMU's 2002 trade and investment framework agreement with the United
+    States"."""
+    bloc = BLOC.search(r["short_title"]).group(0)
+    kind = "trade and investment framework agreement" if "TIFA" in r["short_title"] else "agreement"
+    try:
+        partner = NAMES.get(iso_of(r["partner"]), r["partner"])
+    except KeyError:
+        partner = str(r["partner"]).replace("EU (European Union)", "European Union")
+    the = "the " if partner.startswith(("United", "European", "Netherlands")) else ""
+    return f"{bloc}'s {r['signed'].year} {kind} with {the}{partner}"
+
+
+outside_txt = c.names_list([with_partner(r) for _, r in outside.iterrows()])
+other_txt = c.names_list([f"the {r['short_title']}" for _, r in other_in.iterrows()])
+assert tip_status.get("In force", 0) == len(tips_in)
 c.write_chart({
     "id": CID,
     "title": f"Other treaties with investment provisions: {n_tips} listed by UNCTAD",
@@ -244,13 +274,19 @@ c.write_chart({
     "data": {"columns": ["Treaty", "Partner", "Signed", "In force since", "Status"], "rows": rows},
     "sources": [SRC_IIA, BS["U1"]],
     "note": ("Treaties with investment provisions (TIPs) are trade or economic treaties that also contain rules on "
-             "investment, as listed by the UNCTAD IIA Navigator. The AfCFTA Investment Protocol, signed but not in "
-             f"force, says existing BITs between its parties are to be ended within {yrs} years of the Protocol "
-             f"entering into force ({BF['afcfta_protocol_bits']['cite_text'][0]})."),
-    "takeaway": (f"Beyond its BITs, Senegal is party to {tip_status.get('In force', 0)} treaties in force with "
-                 f"investment rules, {n_regional_in} of them through ECOWAS, WAEMU or the African Union. If the "
-                 f"AfCFTA Investment Protocol takes effect, its {len(afc_in)} BITs in force with other AfCFTA parties "
-                 f"({c.names_list([NAMES.get(i, i) for i in afc_in['iso3']])}) would be phased out within {yrs} years."),
+             "investment, as listed by the UNCTAD IIA Navigator. We count a treaty in force as coming through ECOWAS, "
+             "WAEMU or the African Union when one of them, or the African Union's AfCFTA, is named in its title: "
+             f"{n_regional_in} African regional treaties"
+             + (f" and {outside_txt}, which Senegal is party to as a member of the bloc" if len(outside) else "")
+             + f". The other {c.word(len(other_in))} in force are {other_txt}. The AfCFTA Investment Protocol, signed "
+             f"but not in force, says existing BITs between its parties are to be ended within {yrs} years of the "
+             f"Protocol entering into force ({BF['afcfta_protocol_bits']['cite_text'][0]})."),
+    "takeaway": (f"Beyond its BITs, Senegal is party to {len(tips_in)} treaties in force with investment rules, "
+                 f"{n_via_bloc} of them through ECOWAS, WAEMU or the African Union"
+                 + (f", including {outside_txt}" if len(outside) else "")
+                 + f". If the AfCFTA Investment Protocol takes effect, its {len(afc_in)} BITs in force with other AfCFTA "
+                 f"parties ({c.names_list([NAMES.get(i, i) for i in afc_in['iso3']])}) would be phased out within {yrs} "
+                 f"years."),
     "rubric_rows": ["7.5"],
     "script": SCRIPT,
 })
@@ -265,7 +301,9 @@ facts = {
     "signed_only_list": c.list_counted([NAMES.get(i, i) for i in bits[~bits["in_force_flag"]].sort_values("signed")["iso3"]]),
     "by_region_in_force": {k: int(v) for k, v in by_region.items()},
     "median_signed_in_force": median_signed, "n_signed_by_median": n_old, "top_region": top_region_txt,
-    "top_region_n": top_region_n, "n_tips_regional_in_force": n_regional_in,
+    "top_region_n": top_region_n, "n_tips_regional_in_force": n_regional_in, "n_tips_via_bloc_in_force": n_via_bloc,
+    "tips_via_bloc_with_outside_partner": list(outside["short_title"]), "tips_via_bloc_outside_text": outside_txt,
+    "tips_other_in_force": list(other_in["short_title"]),
     "last_signed": {"partner": NAMES.get(last_signed["iso3"]), "year": int(last_signed["signed"].year)},
     "last_in_force": {"partner": NAMES.get(last_in["iso3"]), "year": int(last_in["in_force"].year)},
     "median_lag_years": float(lags.median()), "busiest_decade": busiest, "busiest_n": busiest_n,

@@ -109,6 +109,44 @@
       "share_pct": 43.2,
       "source": "UN Comtrade public preview, Senegal as reporter (H6)"
     },
+    "zero_fuel_points": [
+      [
+        "CPV",
+        2003
+      ],
+      [
+        "GMB",
+        2005
+      ],
+      [
+        "GNB",
+        2007
+      ],
+      [
+        "GNB",
+        2008
+      ],
+      [
+        "GNB",
+        2016
+      ],
+      [
+        "GNB",
+        2017
+      ],
+      [
+        "GNB",
+        2023
+      ],
+      [
+        "GNB",
+        2024
+      ],
+      [
+        "SLE",
+        2003
+      ]
+    ],
     "peer_share_pct_latest_complete": {
       "SEN": 18.7,
       "CIV": 15.7,
@@ -623,7 +661,7 @@
       "rca_decade_ago": 40.4,
       "share_pct": 1.2,
       "global": 2,
-      "global_n": 212,
+      "global_n": 208,
       "regional": 1,
       "regional_n": 48
     },
@@ -635,8 +673,8 @@
       "rca_latest_complete": 17.02,
       "rca_decade_ago": 29.29,
       "share_pct": 6.2,
-      "global": 9,
-      "global_n": 212,
+      "global": 8,
+      "global_n": 208,
       "regional": 3,
       "regional_n": 48
     },
@@ -648,8 +686,8 @@
       "rca_latest_complete": 14.92,
       "rca_decade_ago": 24.37,
       "share_pct": 6.2,
-      "global": 26,
-      "global_n": 212,
+      "global": 25,
+      "global_n": 208,
       "regional": 5,
       "regional_n": 48
     },
@@ -662,7 +700,7 @@
       "rca_decade_ago": 8.55,
       "share_pct": 6.7,
       "global": 8,
-      "global_n": 212,
+      "global_n": 208,
       "regional": 3,
       "regional_n": 48
     },
@@ -675,7 +713,7 @@
       "rca_decade_ago": 1.17,
       "share_pct": 4.8,
       "global": 15,
-      "global_n": 212,
+      "global_n": 208,
       "regional": 9,
       "regional_n": 48
     }
@@ -724,7 +762,7 @@
       "rca_decade_ago": 40.4,
       "share_pct": 1.2,
       "global": 2,
-      "global_n": 212,
+      "global_n": 208,
       "regional": 1,
       "regional_n": 48
     }
@@ -1004,5 +1042,6 @@
   },
   "sen_labour_intensive_share_pct": 0.3,
   "ssa_in_baci": 48,
-  "n_economies_latest": 212
+  "n_economies_latest": 208,
+  "n_baci_codes_not_wb_latest": 18
 }

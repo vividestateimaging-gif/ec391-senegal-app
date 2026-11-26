@@ -5,6 +5,8 @@
 // Chart ids cited in the text, such as "(s9-debt)", link to their chart.
 // In page text a heading drops a leading checklist id ("X1 ") and a class
 // citation drops its file path (lib/pageText.ts, remarkReaderText).
+// Tables sit in a TableScroll box, and their columns get width hints
+// (lib/tableColumns.ts), so a wide table never looks cut off.
 
 import { useMemo, type ComponentPropsWithoutRef } from 'react'
 import ReactMarkdown, { type Components, type ExtraProps } from 'react-markdown'
@@ -12,9 +14,13 @@ import { Link } from 'react-router'
 import remarkGfm from 'remark-gfm'
 import { remarkChartRefs, useChartHref } from '../lib/chartRefs'
 import { remarkReaderText, slugify } from '../lib/pageText'
+import { rehypeTableColumns } from '../lib/tableColumns'
+import { TableScroll } from './TableScroll'
 
 type HeadingProps = ComponentPropsWithoutRef<'h2'> & ExtraProps
 type HeadingTag = 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
+
+const REHYPE = [rehypeTableColumns]
 
 interface HastNode {
   type: string
@@ -75,12 +81,12 @@ export function Markdown({ text, headingOffset = 1, className, pageText = false 
           </a>
         )
       },
-      table({ node, ...props }) {
+      table({ node, className, ...props }) {
         void node
         return (
-          <div className="table-scroll" role="region" aria-label="Table" tabIndex={0}>
-            <table className="data-table" {...props} />
-          </div>
+          <TableScroll label="Table">
+            <table className={className ? `data-table ${className}` : 'data-table'} {...props} />
+          </TableScroll>
         )
       },
     }),
@@ -88,7 +94,7 @@ export function Markdown({ text, headingOffset = 1, className, pageText = false 
   )
   return (
     <div className={`prose${className ? ` ${className}` : ''}`}>
-      <ReactMarkdown remarkPlugins={plugins} components={components}>
+      <ReactMarkdown remarkPlugins={plugins} rehypePlugins={REHYPE} components={components}>
         {text}
       </ReactMarkdown>
     </div>

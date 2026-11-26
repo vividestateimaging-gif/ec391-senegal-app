@@ -1,5 +1,6 @@
 import { useDeferredValue, useId, useMemo, useState } from 'react'
 import { Placeholder } from '../../components/PageParts'
+import { TableScroll } from '../../components/TableScroll'
 import { parseCsv } from '../../lib/csv'
 import { loadText } from '../../lib/data'
 import { formatDate } from '../../lib/format'
@@ -38,9 +39,11 @@ function matches(r: ManifestRow, q: string): boolean {
   return `${r.file}\n${r.source}\n${r.url}\n${r.notes}`.toLowerCase().includes(q)
 }
 
+// Column classes set the widths in styles.css ("Methods: data file list"), so a
+// group fits the page column of a laptop and scrolls, with a hint, on a phone.
 function RawTable({ group, rows }: { group: ManifestGroup; rows: ManifestRow[] }) {
   return (
-    <div className="table-scroll" role="region" aria-label={`Files from ${group.name}`} tabIndex={0}>
+    <TableScroll label={`Files from ${group.name}`}>
       <table className="data-table manifest-table">
         <thead>
           <tr>
@@ -57,10 +60,10 @@ function RawTable({ group, rows }: { group: ManifestGroup; rows: ManifestRow[] }
         <tbody>
           {rows.map((r, i) => (
             <tr key={i}>
-              <th scope="row">
+              <th scope="row" className="manifest-file">
                 <code>{r.file}</code>
               </th>
-              <td>{r.source}</td>
+              <td className="manifest-src">{r.source}</td>
               <td className="manifest-link">
                 {isWebLink(r.url) ? (
                   <a href={r.url} target="_blank" rel="noopener noreferrer" title={r.url}>
@@ -72,18 +75,18 @@ function RawTable({ group, rows }: { group: ManifestGroup; rows: ManifestRow[] }
               </td>
               <td className="nowrap">{formatDate(r.retrieved)}</td>
               <td className="num">{formatRows(r.rows)}</td>
-              <td>{r.notes}</td>
+              <td className="manifest-notes">{r.notes}</td>
             </tr>
           ))}
         </tbody>
       </table>
-    </div>
+    </TableScroll>
   )
 }
 
 function CodeTable({ rows }: { rows: ManifestRow[] }) {
   return (
-    <div className="table-scroll" role="region" aria-label="Files made by our code" tabIndex={0}>
+    <TableScroll label="Files made by our code">
       <table className="data-table manifest-table">
         <thead>
           <tr>
@@ -99,10 +102,10 @@ function CodeTable({ rows }: { rows: ManifestRow[] }) {
         <tbody>
           {rows.map((r, i) => (
             <tr key={i}>
-              <th scope="row">
+              <th scope="row" className="manifest-file">
                 <code>{r.file}</code>
               </th>
-              <td>{r.notes || r.source}</td>
+              <td className="manifest-notes">{r.notes || r.source}</td>
               <td className="manifest-link">
                 <code>{madeBy(r) || 'not given'}</code>
               </td>
@@ -112,7 +115,7 @@ function CodeTable({ rows }: { rows: ManifestRow[] }) {
           ))}
         </tbody>
       </table>
-    </div>
+    </TableScroll>
   )
 }
 

@@ -116,6 +116,24 @@ def part_a() -> None:
     check("TIP table rows", len(chart("s7-investment-provisions")["data"]["rows"]) == nt)
     tl = chart("s7-bits-timeline")["data"]["series"]
     check("timeline ends at 29 signed and 21 in force", tl[0]["y"][-1] == nb and tl[1]["y"][-1] == nbi)
+    # TIPs in force through a bloc: any title naming ECOWAS, WAEMU, AU or AfCFTA, so the US-WAEMU TIFA counts
+    tin = bt[(bt["agreement_type"] == "TIP") & (bt["status"] == "In force")]
+    via = tin[tin["short_title"].str.contains(r"\b(?:ECOWAS|WAEMU|AU|AfCFTA)\b", regex=True)]
+    tifa = via[via["short_title"].str.contains("TIFA")]
+    tk = chart("s7-investment-provisions")["takeaway"]
+    check("TIPs in force through ECOWAS, WAEMU or the AU, TIFA included",
+          len(via) == 8 and len(tifa) == 1 and f"{nti} treaties in force" in tk
+          and f"{len(via)} of them through ECOWAS, WAEMU or the African Union" in tk
+          and "trade and investment framework agreement with the United States" in tk,
+          f"{len(via)} via a bloc of {nti}, TIFA rows {list(tifa['short_title'])}")
+
+    # --- 7.3 Guinea-Bissau: suspension left off the page while official texts are pending (Gate 2, D17 c)
+    bm = chart("s7-bloc-members")
+    cols = bm["data"]["columns"]
+    gnb = [r for r in bm["data"]["rows"] if r[cols.index("ISO3")] == "GNB"][0]
+    gin = [r for r in bm["data"]["rows"] if r[cols.index("ISO3")] == "GIN"][0]
+    check("Guinea-Bissau ECOWAS cell is 'Member', as Guinea's", gnb[cols.index("ECOWAS")] == "Member" == gin[cols.index("ECOWAS")]
+          and "suspen" not in json.dumps(bm).lower(), str(gnb))
 
     # --- 7.5 BIT coverage of the top 10 FDI sources, second way: partner names matched by hand-made ISO list
     bit_in_iso = {"CAN", "TUR", "IND", "ESP", "FRA", "MUS", "ITA", "MYS", "ZAF", "QAT", "TWN", "ARG", "KOR", "TUN",
@@ -175,6 +193,31 @@ def part_b() -> None:
     for label, text, pat in probes:
         hit = re.search(pat, text, flags=re.I)
         check(label, bool(hit), hit.group(0)[:90] if hit else "not found")
+
+    # --- fixes of 25 Nov 2026: the numbers on the page against the PDF text, read here a second way
+    o = re.search(r"change in the first four digits of the HS tariff heading or community value added of (\d+) ?% or more", m)
+    cell = chart("s7-integration-stages")["data"]["rows"][0][2]
+    check("W3 para 3.35 origin rule on the integration ladder", bool(o) and f"at least {o.group(1)}% of the ex-factory price" in cell
+          and "four-digit tariff heading" in cell, f"{o.group(1) if o else None} vs {cell[:120]}")
+    fp = ROOT / "data/raw/wto_docs/WTO_RTA_factual_presentation_WAEMU.pdf"
+    old = re.search(r"value added is at least (\d+) ?% of the ex ?-?factory price", pdf_text(fp)) if fp.exists() else None
+    check("factual presentation's older rule kept in the note", bool(old)
+          and f"at least {old.group(1)}% of the ex-factory price" in chart("s7-integration-stages")["note"],
+          old.group(1) if old else "not found")
+    sez = chart("s7-sez-regime")["data"]["rows"]
+    efe = re.search(r"obligation to re ?-? ?export (\d+) ?% of output", a)
+    check("W2 para 3.4 free export enterprises' 80% export duty in the zone table", bool(efe)
+          and any(f"export {efe.group(1)}% of their output" in r[2] for r in sez), efe.group(1) if efe else "not found")
+    t33 = re.search(r"Total exemptions ((?:[\d.]+ ){4}[\d.]+) - Mining Code ((?:[\d.]+ ){4}[\d.]+) .{0,200}?Total, in % of "
+                    r"fiscal revenue (?:[\d.]+ ?% ){4}([\d.]+) ?%", a)
+    row = [r for r in sez if r[1].startswith("Tax exemptions")]
+    if t33 and row:
+        tot, mine = t33.group(1).split(), t33.group(2).split()
+        ok = (f"CFAF {tot[-1]} billion in 2013 ({t33.group(3)}% of fiscal revenue)" in row[0][2]
+              and f"{max(tot, key=float)} billion at the 2012 peak" in row[0][2] and f"took {mine[-1]} billion" in row[0][2])
+        check("W2 Table 3.3 exemptions in the zone table", ok, f"{tot}, {mine}, {t33.group(3)}")
+    else:
+        check("W2 Table 3.3 exemptions in the zone table", False, f"table {bool(t33)}, row {bool(row)}")
 
 
 def main() -> int:

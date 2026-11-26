@@ -135,11 +135,17 @@ charts75 = "s7-bits-table, s7-bits-timeline, s7-bits-fdi-sources, s7-investment-
 
 # ---------------------------------------------------------------- 7.6
 sz = Z["sez"]
+ex = sz["exemptions"]
 row76 = (f"**{tk('s7-sez-regime')}** The Diass zone (created {sz['diass']['month']}) asks firms to invest at least CFAF "
          f"{sz['diass']['invest']} million, create {sz['diass']['jobs']} jobs and export {sz['diass']['export']}% of "
-         f"turnover. The WTO calls the zone regimes Senegal's main export-promotion tools, and the {sz['code_2025']} "
-         f"Investment Code adds targeted incentives for projects outside Dakar (UNCTAD). No approved source names "
-         f"today's zones or measures their FDI, so the role in FDI is answered only indirectly.")
+         f"turnover, and the old free export enterprises had to export {sz['efe_reexport']}% of output. The WTO calls "
+         f"the zone regimes Senegal's main export-promotion tools, but its {BS['W2']['year']} review gives no count of "
+         f"zone firms, jobs or exports. Its table of tax exemptions under all incentive regimes (CFAF "
+         f"{fmt(ex['last_total'])} billion in {ex['last_year']}, {pct(ex['last_pct_revenue'])} of fiscal revenue, "
+         f"{fmt(ex['last_mining'])} billion of it under the Mining Code) has no line for the zones. The "
+         f"{sz['code_2025']} Investment Code adds targeted incentives for projects outside Dakar (UNCTAD). No approved "
+         f"source measures FDI in the zones, in {BS['W2']['year']} or since, so the role in FDI is answered only "
+         f"indirectly.")
 charts76 = "s7-sez-regime, s7-bits-fdi-sources"
 
 # ---------------------------------------------------------------- 7.7
@@ -208,6 +214,11 @@ dq = [
     f"{BF['waemu_date_w3']['values']['date']} by the {TPR_YEAR} WTO review (we use the first).",
     f"- The {TPR_YEAR} WTO review is the newest WTO review of Senegal, so facts drawn from it are labelled with its "
     f"year on the charts.",
+    f"- WAEMU's rule of origin differs by source. The WTO's factual presentation of the treaty signed in "
+    f"{A['waemu']['treaty_year']} gives the treaty annex's {A['waemu']['origin_pct_treaty_annex']}% value added, and "
+    f"says the Council of Ministers may change it. The {TPR_YEAR} WTO review gives a change of four-digit tariff "
+    f"heading or {A['waemu']['origin_pct']}% regional value added (para {A['waemu']['origin_para']}). We show the "
+    f"{TPR_YEAR} rule and keep the older one in the chart note.",
 ]
 
 # ---------------------------------------------------------------- pending clearance (official texts)
@@ -245,7 +256,8 @@ lines = [
     "",
     "Rendered by `analysis/s7/write_text.py` from `analysis/s7/facts/*.json` and `charts/s7-*.json`. Every number "
     "below was computed by the scripts in `analysis/s7/` from `data/clean/` and `config/`, or read by regex from "
-    "`research/policy-brief.md` (approved WTO, UNCTAD and BCEAO sources, with paragraph citations). Sources: WTO, ITC and "
+    "`research/policy-brief.md` (approved WTO, UNCTAD and BCEAO sources, with paragraph citations) or from the saved "
+    "WTO review PDFs in `data/raw/` (`analysis/s7/tpr_facts.py`). Sources: WTO, ITC and "
     "UNCTAD tariff profiles, DESTA, the WTO RTA and preference databases, UNCTAD TRAINS via WITS, the UNCTAD IIA "
     f"Navigator, the BCEAO, the {BS['W2']['year']} WTO Trade Policy Review and UNCTAD World Investment Reports. Ranks use 1 = best as "
     f"stated and always say 'of N'. Facts from official texts ({OFFICIAL_TEXTS}) are {G19_STATE}. "

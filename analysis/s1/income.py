@@ -57,6 +57,7 @@ SOURCE_SHORT = {
     "WB-PROJ": "World Bank projects database",
     "WB-CAE06": "World Bank IEG evaluation",
     "WB-HIPC04": "IMF and IDA HIPC completion point document",
+    "IMF-PR0478": "IMF press release",
     "WB-PER12": "World Bank public expenditure review",
     "WB-OV": "World Bank country overview",
     "WB-PID25": "World Bank program information document",

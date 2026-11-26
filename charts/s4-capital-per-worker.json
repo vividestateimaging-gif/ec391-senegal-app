@@ -8,8 +8,8 @@
   "units": "2021 US$ per worker (PPP)",
   "peer_switcher": true,
   "rank": {
-    "global": 147,
-    "global_n": 175,
+    "global": 145,
+    "global_n": 173,
     "regional": 21,
     "regional_n": 45,
     "year": 2023,
@@ -178,12 +178,12 @@
         "iso3": "SSF"
       },
       {
-        "name": "World median (175 economies)",
+        "name": "World median (173 economies)",
         "x": [
           "Capital per worker, 2023"
         ],
         "y": [
-          213172.0
+          199425.0
         ],
         "iso3": "WLD"
       }
@@ -201,8 +201,8 @@
       "retrieved": "2026-11-07"
     }
   ],
-  "note": "Her first abundance measure: a factor per worker. Capital per worker = PWT capital stock at current PPPs (cn) divided by persons engaged (emp), the ratio saved in our clean data as PWT.cn_per_emp, which is the PWT variable meant for comparing levels across countries in one year. Medians are over the 175 World Bank economies with 2023 data (45 in Sub-Saharan Africa). Rank 1 = highest capital per worker.",
-  "takeaway": "Senegal's 39,760 US$ of capital per worker is 0.19 times the world median and 1.13 times the Sub-Saharan median. It ranks 147 of 175 economies worldwide and 21 of 45 in Sub-Saharan Africa, close to Côte d'Ivoire and below Ghana, well above Mali.",
+  "note": "Her first abundance measure: a factor per worker. Capital per worker = PWT capital stock at current PPPs (cn) divided by persons engaged (emp), the ratio saved in our clean data as PWT.cn_per_emp, which is the PWT variable meant for comparing levels across countries in one year. Medians are over the 173 World Bank economies with 2023 data (45 in Sub-Saharan Africa). PWT also covers Montserrat and Taiwan, China, which are not World Bank economies and are left out of the medians and ranks. Rank 1 = highest capital per worker.",
+  "takeaway": "Senegal's 39,760 US$ of capital per worker is 0.20 times the world median and 1.13 times the Sub-Saharan median. It ranks 145 of 173 economies worldwide and 21 of 45 in Sub-Saharan Africa, close to Côte d'Ivoire and below Ghana, well above Mali.",
   "rubric_rows": [
     "4.3"
   ],

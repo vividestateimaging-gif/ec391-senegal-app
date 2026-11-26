@@ -91,14 +91,6 @@
    "status": "pending"
   },
   {
-   "key": "ecowas_suspension_GNB",
-   "chart": "s7-bloc-members",
-   "text": "suspended from decision-making bodies since 27 November 2025",
-   "source": "ECOWAS communique on Guinea-Bissau",
-   "url": "https://www.ecowas.int/wp-content/uploads/2025/11/Final-Communique-on-Guinea-Bissau_ENG_251127_220518.pdf",
-   "status": "pending"
-  },
-  {
    "key": "afcfta_stage_GNB",
    "chart": "s7-bloc-members",
    "text": "Ratified, schedule not yet in national law",

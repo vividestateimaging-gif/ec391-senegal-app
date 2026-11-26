@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--NSI Web Service v10.11.8.0-->
+<message:Structure xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:structure="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:common="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common">
+  <message:Header>
+    <message:ID>IDREF11632</message:ID>
+    <message:Test>false</message:Test>
+    <message:Prepared>2026-11-26T02:16:38.2756458+01:00</message:Prepared>
+    <message:Sender id="Unknown" />
+    <message:Receiver id="Unknown" />
+  </message:Header>
+  <message:Structures>
+    <structure:Dataflows>
+      <structure:Dataflow id="DSD_FDI@DF_FDI_AGGR_SUMM" agencyID="OECD.DAF.INV" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>MEASURE_PRINCIPLE,TIME_PERIOD</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>UNIT_MEASURE</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW_SECTION</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>ACCOUNTING_ENTRY=NET_FDI,TYPE_ENTITY=_Z,FDI_COMP=D,SECTOR=S1,COUNTERPART_AREA=W,LEVEL_COUNTERPART=IMC,ACTIVITY=_T,FDI_COLLECTION_ID=AGGR,OBS_STATUS=A,CONF_STATUS=F</common:AnnotationTitle>
+            <common:AnnotationType>NOT_DISPLAYED</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>MEASURE=T_FA_F,UNIT_MEASURE=USD_EXC+RC,FREQ=Q,LASTNPERIODS=5</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>COMBINED_UNIT_MEASURE:UNIT_MEASURE,CURRENCY,UNIT_MULT</common:AnnotationTitle>
+            <common:AnnotationType>COMBINED_CONCEPTS</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">COMBINED_UNIT_MEASURE:Combined unit of measure</common:AnnotationText>
+            <common:AnnotationText xml:lang="fr">COMBINED_UNIT_MEASURE:Unité de mesure combinée</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>8000</common:AnnotationTitle>
+            <common:AnnotationType>MAX_TABLE_DATA</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">FDI main aggregates, BMD4</common:Name>
+        <common:Name xml:lang="fr">Principaux agrégats d'IDE, BMD4</common:Name>
+        <common:Description xml:lang="en">&lt;b&gt;This dataset &lt;i&gt;FDI main aggregates, BMD4&lt;/i&gt; is updated every quarter and includes quarterly and annual aggregate inward and outward Foreign Direct Investment (FDI) flows, positions and income for OECD reporting economies and for non-OECD G20 countries (Argentina, Brazil, China, India, Indonesia, Saudi Arabia and South Africa).&lt;/b&gt;&lt;p&gt;It is a simplified dataset with fewer breakdowns compared to the other separate datasets specifically dedicated to FDI flows, FDI positions or FDI income aggregates. In this dataset, FDI statistics are presented on directional basis only (unless otherwise specified, see metadata attached at the reporting country level) and resident Special Purpose Entities (SPEs), when they exist, are excluded (unless otherwise stated, see metadata attached at the reporting country level).&lt;/p&gt;&lt;p&gt;FDI aggregates are measured in USD millions, in millions of national currency and as a share of GDP.&lt;/p&gt;&lt;p&gt; This dataset supports FDI aggregates indicators available from the &lt;a href="https://data.oecd.org/searchresults/?q=FDI”&gt;OECD Data Portal&lt;/a&gt;, and also supports the OECD bi-annual publication &lt;a href="https://www.oecd.org/investment/statistics.htm”&gt;FDI in Figures&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;In 2014, many countries implemented the latest international standards for Foreign Direct Investment (FDI) statistics:&lt;/p&gt;&lt;ul style="list-style-type=square"&gt; 
+&lt;li&gt;the &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;OECD’s Benchmark Definition of FDI, 4th edition (BMD4);&lt;/a&gt; and&lt;/li&gt;
+&lt;li&gt;the &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;IMF’s Balance of Payments and International Investment Position Manual, 6th edition (BPM6)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;This OECD database was launched in March 2015 which includes the data series reported by national experts according to BMD4. The data are for the most part based on balance of payments statistics published by Central Banks and Statistical Offices following the recommendations of the IMF’s BPM6 and the OECD’s BMD4. However, some of the data relate to other sources such as notifications or approvals.&lt;/p&gt;&lt;p&gt;Historical and unrevised series of FDI aggregates under the previous BMD3 methodology can be accessed in the archived dataset &lt;a href="https://data-explorer.oecd.org/vis?lc=en&amp;df[ds]=DisseminateArchiveDMZ&amp;df[id]=DF_FDI_BOP_IIP&amp;df[ag]=OECD&amp;df[vs]=1.0&amp;av=true&amp;pd=%2C&amp;dq=..&amp;to[TIME_PERIOD]=false&amp;lo=5&amp;lom=LASTNPERIODS"&gt;FDI series of BOP and IIP aggregates&lt;/a&gt;&lt;/p&gt;</common:Description>
+        <common:Description xml:lang="fr">&lt;b&gt;Cet ensemble de données &lt;i&gt;Principaux agrégats d'IDE, BMD4&lt;/i&gt; est mis à jour chaque trimestre et comprend les flux, positions et revenus d'investissements directs étrangers (IDE) trimestriels et annuels entrants et sortants, pour les économies déclarantes de l'OCDE et pour les pays non-OCDE du G20 (Argentine, Brésil, Chine, Inde, Indonésie, Arabie Saoudite et Afrique du Sud).&lt;/b&gt;&lt;p&gt;Il s’agit d’un ensemble de données simplifié avec moins de ventilations par rapport aux autres ensembles de données respectivement dédiés aux flux d’IDE, aux positions d’IDE ou aux agrégats de revenus d’IDE. Dans cet ensemble de données, les statistiques d'IDE sont présentées sur une base directionnelle uniquement (sauf indication contraire, voir les métadonnées attachées au niveau du pays déclarant) et les Entités à Vocation Spéciales (EVS) résidentes, lorsqu'elles existent, sont exclues (sauf indication contraire, voir les métadonnées attachées au niveau du pays déclarant).&lt;/p&gt;&lt;p&gt;Les agrégats d'IDE sont mesurés en millions de dollars américains, en millions de monnaie nationale et en pourcentage du PIB.&lt;/p&gt;&lt;p&gt; Cet ensemble de données sous-tend les indicateurs d'IDE par zone de contrepartie et par activité économique disponibles à partir du &lt;a href=" https://data.oecd.org/searchresults/?q=FDI”&gt;Portail de données de l'OCDE&lt;/a&gt;, et prend également en charge la publication semestrielle de l'OCDE &lt;a href="https://www.oecd.org/ Investment/statistics.htm”&gt;FDI in Figures&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;En 2014, de nombreux pays ont mis en œuvre les dernières normes internationales en matière de statistiques sur les investissements directs étrangers (IDE) :&lt;/p&gt;&lt;ul style=" liste-style-type=carré"&gt;
+&lt;li&gt;la &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;Définition de référence de l'OCDE sur l'IDE, 4e édition (BMD4) ;&lt;/a&gt; et&lt; /li&gt;
+&lt;li&gt;le &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;Manuel de la balance des paiements et de la position extérieure globale du FMI, 6e édition (BPM6)&lt; /a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Cette base de données de l'OCDE a été lancée en mars 2015 et comprend les séries de données rapportées par les experts nationaux selon BMD4. Les données sont pour l’essentiel basées sur les statistiques de balance des paiements publiées par les banques centrales et les offices statistiques suite aux recommandations du BPM6 du FMI et du BMD4 de l’OCDE. Cependant, certaines données se rapportent à d'autres sources telles que les notifications ou les approbations.&lt;/p&gt;&lt;p&gt;Les séries historiques et non révisées d'agrégats d'IDE selon la précédente méthodologie BMD3 sont accessibles dans l'ensemble de données archivé &lt;a href="https:/ /data-explorer.oecd.org/vis?lc=en&amp;df[ds]=DisseminateArchiveDMZ&amp;df[id]=DF_FDI_BOP_IIP&amp;df[ag]=OECD&amp;df[vs]=1.0&amp;av=true&amp;pd=%2C&amp;dq=..&amp;to[TIME_PERIOD]=false&amp;lo= 5&amp;lom=LASTNPERIODS"&gt;IDE séries agrégées de BP et PEG&lt;/a&gt;&lt;/p&gt;</common:Description>
+        <structure:Structure>
+          <Ref id="DSD_FDI" version="1.0" agencyID="OECD.DAF.INV" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FDI@DF_FDI_CTRY_IND_HIST" agencyID="OECD.DAF.INV" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>TIME_PERIOD</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>UNIT_MEASURE</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW_SECTION</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>ACCOUNTING_ENTRY=NET_FDI,TYPE_ENTITY=_Z,FDI_COMP=D,SECTOR=S1,LEVEL_COUNTERPART=_Z,FDI_COLLECTION_ID=CTRY_IND_HIST,OBS_STATUS=A,CONF_STATUS=F</common:AnnotationTitle>
+            <common:AnnotationType>NOT_DISPLAYED</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>MEASURE=LE_FA_F+T_FA_F+T_D4P_F,UNIT_MEASURE=USD_EXC+RC,MEASURE_PRINCIPLE=DI,MEASURE=T_FA_F,COUNTERPART_AREA=W,ACTIVITY=_T,TIME_PERIOD_START=2005</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>COMBINED_UNIT_MEASURE:UNIT_MEASURE,CURRENCY,UNIT_MULT</common:AnnotationTitle>
+            <common:AnnotationType>COMBINED_CONCEPTS</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">COMBINED_UNIT_MEASURE:Combined unit of measure</common:AnnotationText>
+            <common:AnnotationText xml:lang="fr">COMBINED_UNIT_MEASURE:Unité de mesure combinée</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>COUNTERPART_AREA:OECD.DAF.INV:HCL_AREA(1.0).H,ACTIVITY:OECD.DAF.INV:HCL_ACTIVITY_ISIC4(1.0).H</common:AnnotationTitle>
+            <common:AnnotationType>HIER_CONTEXT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>8000</common:AnnotationTitle>
+            <common:AnnotationType>MAX_TABLE_DATA</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">FDI by counterpart area and by economic activity, BMD4 and historical BMD3</common:Name>
+        <common:Name xml:lang="fr">Statistiques d'IDE par zone de contrepartie et par activité économique, BMD4 et séries historiques BMD3</common:Name>
+        <common:Description xml:lang="en">&lt;b&gt;This dataset &lt;i&gt;FDI by counterpart area and by economic activity, BMD4 and historical BMD3&lt;/i&gt; includes long time series of FDI statistics by partner country and by industry. It uses available BMD4 series and combines them with BMD3 historical series (from the unrevised OECD FDI datasets according to BMD3) as far back as 2005 and identifies breaks in series.&lt;/b&gt;&lt;p&gt;For selected countries, breaks in series were removed as there was no significant impact of BMD4 implementation.&lt;/p&gt;&lt;p&gt;In this dataset, inward and outward FDI flows, positions and income include resident SPEs when they exist (unless otherwise stated, see metadata attached at the reporting country level); and they are allocated to the immediate counterpart country (unless otherwise specified, see metadata attached at the reporting country level).&lt;/p&gt;&lt;p&gt;Inward and outward FDI statistics in this datset are presented on a directional basis (unless otherwise stated, see metadata attached at the reporting country level); they are measured in USD millions, in millions of national currency and as a share of total (for FDI positions only).&lt;/p&gt;&lt;p&gt;In 2014, many countries implemented the latest international standards for Foreign Direct Investment (FDI) statistics:&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;&lt;li&gt;the &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;OECD’s Benchmark Definition of FDI, 4th edition (BMD4);&lt;/a&gt; and&lt;/li&gt;&lt;li&gt;the &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;IMF’s Balance of Payments and International Investment Position Manual, 6th edition (BPM6)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;This OECD database was launched in March 2015 which includes the data series reported by national experts according to BMD4. The data are for the most part based on balance of payments statistics published by Central Banks and Statistical Offices following the recommendations of the IMF’s BPM6 and the OECD’s BMD4. However, some of the data relate to other sources such as notifications or approvals.&lt;/p&gt;</common:Description>
+        <common:Description xml:lang="fr">&lt;b&gt;Cet ensemble de données combine les statistiques d'IDE selon BMD4 avec des séries historiques de statistiques d'IDE selon BMD3.&lt;/b&gt;&lt;p&gt;&lt;b&gt;Cet sensemble de données &lt;i&gt;IDE par zone de contrepartie et par activité économique, BMD4 et séries historiques BMD3&lt;/i&gt; inclut des séries longues de statistiques d’IDE par zone de contrepartie et par activité économique. Cet ensemble de données utilise les séries BMD4 disponibles combinées avec des séries historiques BMD3 (provenant des ensembles de données d’IDE non réviséesselon BMD3) jusque 2005 avec indication des coupures de séries.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Dans cet ensemble de données, les flux, positions et revenus d’IDE entrants et sortants incluent les Entités à Vocation Spéciale (EVS) résidentes lorsqu’elles existent (sauf indication contraire, se référer aux métadonées attachées au niveau du pays déclarant); et ils sont alloués à la zone de contrepartie immédiate (sauf indication contraire, se référer aux métadonées attachées au niveau du pays déclarant).&lt;/p&gt;&lt;p&gt;Les statistiques d’IDE entrant et sortant dans cet ensemble de données sont présentées selon une base directionnelle (sauf indication contraire, se référer aux métadonées attachées au niveau du pays déclarant); elles sont mesureés en millions de dollars américains, en millions de monnaie nationale et en pourcentage du total (pour les données de positions d’IDE uniquement).&lt;/p&gt;&lt;p&gt;En 2014, de nombreux pays ont mis en œuvre les dernières normes internationales en matière d'investissement direct étranger (IDE) statistiques :&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;
+&lt;li&gt;la &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;Définition de référence de l'OCDE sur l'IDE, 4e édition (BMD4) ;&lt;/a&gt; et&lt; /li&gt;
+&lt;li&gt;le &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;Manuel de la balance des paiements et de la position extérieure globale du FMI, 6e édition (BPM6)&lt; /a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Cette base de données de l'OCDE a été lancée en mars 2015 et comprend les séries de données rapportées par les experts nationaux selon BMD4. Les données sont pour l’essentiel basées sur les statistiques de balance des paiements publiées par les banques centrales et les offices statistiques suite aux recommandations du BPM6 du FMI et du BMD4 de l’OCDE. Cependant, certaines données concernent d'autres sources telles que les notifications ou les approbations.&lt;/p&gt;</common:Description>
+        <structure:Structure>
+          <Ref id="DSD_FDI" version="1.0" agencyID="OECD.DAF.INV" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FDI@DF_FDI_CTRY_IND_SUMM" agencyID="OECD.DAF.INV" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>TIME_PERIOD,MEASURE_PRINCIPLE,MEASURE</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>UNIT_MEASURE</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW_SECTION</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>ACCOUNTING_ENTRY=NET_FDI,TYPE_ENTITY=_Z,FDI_COMP=D,SECTOR=S1,LEVEL_COUNTERPART=_Z,FDI_COLLECTION_ID=CTRY_IND,OBS_STATUS=A,CONF_STATUS=F</common:AnnotationTitle>
+            <common:AnnotationType>NOT_DISPLAYED</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>MEASURE=LE_FA_F+T_FA_F+T_D4P_F,UNIT_MEASURE=USD_EXC+RC,COUNTERPART_AREA=W,ACTIVITY=_T,LASTNPERIODS=2,DECIMALS=1</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>COMBINED_UNIT_MEASURE:UNIT_MEASURE,CURRENCY,UNIT_MULT</common:AnnotationTitle>
+            <common:AnnotationType>COMBINED_CONCEPTS</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">COMBINED_UNIT_MEASURE:Combined unit of measure</common:AnnotationText>
+            <common:AnnotationText xml:lang="fr">COMBINED_UNIT_MEASURE:Unité de mesure combinée</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>COUNTERPART_AREA:OECD.DAF.INV:HCL_AREA(1.0).H,ACTIVITY:OECD.DAF.INV:HCL_ACTIVITY_ISIC4(1.0).H</common:AnnotationTitle>
+            <common:AnnotationType>HIER_CONTEXT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>8000</common:AnnotationTitle>
+            <common:AnnotationType>MAX_TABLE_DATA</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">FDI by counterpart area and by economic activity, BMD4</common:Name>
+        <common:Name xml:lang="fr">Statistiques d'IDE par zone de contrepartie et par activité économique, BMD4</common:Name>
+        <common:Description xml:lang="en">&lt;b&gt;This dataset &lt;i&gt;FDI by counterpart area and by economic activity, BMD4&lt;/i&gt; includes inward and outward Foreign Direct Investment (FDI) flows, positions and income by partner country and by economic activity for OECD reporting economies.&lt;/b&gt;&lt;p&gt;It is a simplified dataset with fewer breakdowns compared to the other separate datasets specifically dedicated to FDI flows, FDI positions or FDI income by counterpart area, or by economic activity. In this dataset, FDI exclude resident SPEs, when they exist (unless otherwise stated, see metadata attached at the reporting country level); and inward FDI positions are allocated to the ultimate counterpart country when available (see metadata attached at the reporting country level). &lt;p&gt;Inward and outward FDI statistics in this dataset are presented on a directional basis (unless otherwise stated, see metadata attached at the reporting country level); they are measured in USD millions, in millions of national currency and as a share of total (for FDI positions only).&lt;/p&gt;&lt;p&gt; This dataset supports FDI indicators by counterpart area and by economic activity available from the &lt;a href="https://data.oecd.org/searchresults/?q=FDI"&gt;OECD Data Portal&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;In 2014, many countries implemented the latest international standards for Foreign Direct Investment (FDI) statistics:&lt;/p&gt;&lt;ul style="list-style-type=square"&gt; 
+&lt;li&gt;the &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;OECD’s Benchmark Definition of FDI, 4th edition (BMD4);&lt;/a&gt; and&lt;/li&gt;
+&lt;li&gt;the &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;IMF’s Balance of Payments and International Investment Position Manual, 6th edition (BPM6)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;This OECD database was launched in March 2015 which includes the data series reported by national experts according to BMD4. The data are for the most part based on balance of payments statistics published by Central Banks and Statistical Offices following the recommendations of the IMF’s BPM6 and the OECD’s BMD4. However, some of the data relate to other sources such as notifications or approvals.&lt;/p&gt;</common:Description>
+        <common:Description xml:lang="fr">&lt;b&gt;Cet ensemble de données &lt;i&gt;IDE par zone de contrepartie et par activité économique, BMD4&lt;/i&gt; comprend les flux, les positions et les revenus d’investissements directs étrangers (IDE) entrants et sortants par pays partenaire et par activité économique les économies déclarantes de l’OCDE.&lt;/b&gt;&lt;p&gt; Il s'agit d'un ensemble de données simplifié avec moins de ventilations par rapport aux autres ensembles de données distinctivement dédiés aux flux d'IDE, aux positions d'IDE ou aux revenus d'IDE par zone de contrepartie ou par activité économique. Dans cet ensemble de données, les entités à vocation spéciales (EVS) résidentes, lorsqu'elles existent, sont exclues (sauf indication contraire, voir les métadonnées attachées au niveau du pays déclarant) ; et les positions d'IDE entrants sont attribuées au pays de contrepartie ultime lorsque cette allocation est disponible (voir les métadonnées jointes au niveau du pays déclarant). &lt;p&gt;Les statistiques d’IDE entrants et sortants dans cet ensemble de données sont présentées sur une base directionnelle (sauf indication contraire, voir les métadonnées jointes au niveau du pays déclarant) ; elles sont mesurées en millions de dollars américains, en millions de monnaie nationale et en part du total (pour les positions d'IDE uniquement).&lt;/p&gt;&lt;p&gt; Cet ensemble de données sous-tend les indicateurs d'IDE par zone de contrepartie et par activité économique disponibles sur le &lt;a href ="https://data.oecd.org/searchresults/?q=FDI"&gt;Portail de données de l'OCDE&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;En 2014, de nombreux pays ont mis en œuvre les dernières normes internationales en matière d'investissement direct étranger ( IDE) statistiques :&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;
+&lt;li&gt;la &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;Définition de référence de l'OCDE sur l'IDE, 4e édition (BMD4) ;&lt;/a&gt; et&lt; /li&gt;
+&lt;li&gt;le &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;Manuel de la balance des paiements et de la position extérieure globale du FMI, 6e édition (BPM6)&lt; /a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Cette base de données de l'OCDE a été lancée en mars 2015 et comprend les séries de données rapportées par les experts nationaux selon BMD4. Les données sont pour l’essentiel basées sur les statistiques de balance des paiements publiées par les banques centrales et les offices statistiques suite aux recommandations du BPM6 du FMI et du BMD4 de l’OCDE. Cependant, certaines données concernent d'autres sources telles que les notifications ou les approbations.&lt;/p&gt;</common:Description>
+        <structure:Structure>
+          <Ref id="DSD_FDI" version="1.0" agencyID="OECD.DAF.INV" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FDI@DF_FDI_FLOW_AGGR" agencyID="OECD.DAF.INV" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA,TYPE_ENTITY</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>MEASURE_PRINCIPLE,ACCOUNTING_ENTRY,TIME_PERIOD</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>UNIT_MEASURE</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW_SECTION</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>SECTOR=S1,COUNTERPART_AREA=W,TYPE_ENTITY=_Z,LEVEL_COUNTERPART=IMC,ACTIVITY=_T,FDI_COLLECTION_ID=AGGR,OBS_STATUS=A,CONF_STATUS=F</common:AnnotationTitle>
+            <common:AnnotationType>NOT_DISPLAYED</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>MEASURE=T_FA_F,FDI_COMP=D,TYPE_ENTITY=ALL+RSP,UNIT_MEASURE=USD_EXC+RC,FREQ=Q,LASTNPERIODS=2</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>COMBINED_UNIT_MEASURE:UNIT_MEASURE,CURRENCY,UNIT_MULT</common:AnnotationTitle>
+            <common:AnnotationType>COMBINED_CONCEPTS</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">COMBINED_UNIT_MEASURE:Combined unit of measure</common:AnnotationText>
+            <common:AnnotationText xml:lang="fr">COMBINED_UNIT_MEASURE:Unité de mesure combinée</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>8000</common:AnnotationTitle>
+            <common:AnnotationType>MAX_TABLE_DATA</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">FDI flows main aggregates, BMD4</common:Name>
+        <common:Name xml:lang="fr">Flux d'IDE - Principaux agrégats, BMD4</common:Name>
+        <common:Description xml:lang="en">&lt;b&gt;This dataset &lt;i&gt;FDI flows main aggregates, BMD4&lt;/i&gt; is updated every quarter and includes annual and quarterly aggregate Foreign Direct Investment (FDI) flows for OECD member countries and for non-OECD G20 countries (Argentina, Brazil, China, India, Indonesia, Saudi Arabia and South Africa), which are included in Balance of Payments (BOP) accounts.&lt;/b&gt;&lt;p&gt;FDI flows record the value of cross-border transactions related to direct investment during a given period of time, usually a quarter or a year, and consist of equity transactions, reinvestment of earnings, and intercompany debt transactions.&lt;/p&gt;&lt;p&gt;In this dataset, FDI flows are presented on two different basis:&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;&lt;li&gt;&lt;b&gt;the asset/liability presentation&lt;/b&gt;: FDI statistics are organised according to whether the investment relates to an asset or a liability for the country compiling the statistics. The asset/liability presentation does not show the direction of influence as the directional presentation does.&lt;/li&gt;&lt;li&gt;&lt;b&gt;the directional presentation&lt;/b&gt;: FDI statistics are organised according to the direction of the investment for the reporting economy—either outward or inward.&lt;/li&gt;&lt;p&gt;For more details on the difference between the two presentations, see the OECD note &lt;a href="http://www.oecd.org/daf/inv/FDI-statistics-asset-liability-vs-directional-presentation.pdf"&gt;Implementing latest international standards-Asset liability versus directional presentation&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;&lt;p&gt;FDI flows aggregates in this dataset are measured in USD millions, in millions of national currency and as a share of GDP.&lt;/p&gt;&lt;p&gt;In 2014, many countries implemented the latest international standards for Foreign Direct Investment (FDI) statistics:&lt;/p&gt;&lt;ul style="list-style-type=square"&gt; 
+&lt;li&gt;the &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;OECD’s Benchmark Definition of FDI, 4th edition (BMD4);&lt;/a&gt; and&lt;/li&gt;
+&lt;li&gt;the &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;IMF’s Balance of Payments and International Investment Position Manual, 6th edition (BPM6)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;This OECD database was launched in March 2015 which includes the data series reported by national experts according to BMD4. The data are for the most part based on balance of payments statistics published by Central Banks and Statistical Offices following the recommendations of the IMF’s BPM6 and the OECD’s BMD4. However, some of the data relate to other sources such as notifications or approvals.&lt;/p&gt;&lt;p&gt;Historical and unrevised series of FDI flows aggregates under the previous BMD3 methodology can be accessed in the archived dataset &lt;a href="https://data-explorer.oecd.org/vis?lc=en&amp;df[ds]=DisseminateArchiveDMZ&amp;df[id]=DF_FDI_BOP_IIP&amp;df[ag]=OECD&amp;df[vs]=1.0&amp;av=true&amp;pd=%2C&amp;dq=IN%2BOUT.USD.&amp;to[TIME_PERIOD]=false&amp;lo=5&amp;lom=LASTNPERIODS&amp;ly[cl]=SERIES_BOP%2CTIME_PERIOD&amp;ly[rw]=COU&amp;vw=tb"&gt;FDI series of BOP and IIP aggregates&lt;/a&gt;&lt;/p&gt;</common:Description>
+        <common:Description xml:lang="fr">&lt;b&gt;Cet ensemble de données &lt;i&gt;Principaux agrégats des flux d'IDE, BMD4&lt;/i&gt; est mis à jour chaque trimestre et comprend les flux d'investissement direct étranger (IDE) agrégés annuels et trimestriels pour les pays membres de l'OCDE et pour les pays non OCDE du G20 (Argentine, Brésil, Chine, Inde, Indonésie, Arabie Saoudite et Afrique du Sud), qui sont inclus dans les comptes de la balance des paiements (BDP).&lt;/b&gt;&lt;p&gt;Les flux d'IDE enregistrent la valeur des transactions transfrontalières liées à l'investissement direct au cours d'une période de temps donnée, généralement un trimestre ou un an, et comprennent les acquisitions ou cessions de participations, le réinvestissement de bénéfices et les prêts interentreprises.&lt;/p&gt;&lt;p&gt; Dans cet ensemble de données, les flux d'IDE sont présentés sur deux bases différentes :&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;&lt;li&gt;&lt;b&gt;le principe actif/passif&lt;/b&gt; : les statistiques d'IDE sont organisées selon que l'investissement porte sur un actif ou un passif pour le pays qui établit les statistiques. La présentation selon le principe actif/passif ne reflète pas la direction d'influence comme le permet la présentation selon le principe directionnel.&lt;/li&gt;&lt;li&gt;&lt;b&gt;le principe directionnel&lt;/b&gt; : les statistiques d'IDE sont organisées en fonction de la direction de l'investissement de l’économie déclarante, sortant ou entrant.&lt;/li&gt;&lt;p&gt;Pour plus de détails sur la différence entre les deux présentations, voir la note de l'OCDE &lt;a href="http://www.oecd.org/daf/inv/FDI- Statistics-asset-liability-vs-directionnel-presentation.pdf"&gt;Implementing latest international standards-Asset liability versus directional presentation&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;&lt;p&gt;Les agrégats de flux d'IDE dans cet ensemble de données sont mesurés en millions de dollars américains, en millions de monnaie nationale et en pourcentage du PIB.&lt;/p&gt;&lt;p&gt;En 2014, de nombreux pays ont mis en œuvre les dernières normes internationales en matière de statistiques sur les investissements directs étrangers (IDE) :&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;
+&lt;li&gt;la &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;Définition de référence de l'OCDE sur l'IDE, 4e édition (BMD4) ;&lt;/a&gt; et&lt; /li&gt;
+&lt;li&gt;le &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;Manuel de la balance des paiements et de la position extérieure globale du FMI, 6e édition (BPM6)&lt; /a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Cette base de données de l'OCDE a été mise en place en mars 2015 et comprend les séries de données rapportées par les experts nationaux selon BMD4. Les données sont pour l’essentiel basées sur les statistiques de balance des paiements publiées par les banques centrales et les offices statistiques suite aux recommandations du BPM6 du FMI et du BMD4 de l’OCDE. Cependant, certaines données se rapportent à d'autres sources telles que les notifications ou les approbations.&lt;/p&gt;&lt;p&gt;Les séries historiques et non révisées d'agrégats de flux d'IDE selon la précédente méthodologie BMD3 sont accessibles dans l'ensemble de données archivé &lt;a href="https : //data-explorer.oecd.org/vis?lc=en&amp;df[ds]=DisseminateArchiveDMZ&amp;df[id]=DF_FDI_BOP_IIP&amp;df[ag]=OECD&amp;df[vs]=1.0&amp;av=true&amp;pd=%2C&amp;dq=IN%2BOUT.USD.&amp;to[ TIME_PERIOD]=false&amp;lo=5&amp;lom=LASTNPERIODS&amp;ly[cl]=SERIES_BOP%2CTIME_PERIOD&amp;ly[rw]=COU&amp;vw=tb"&gt;IDE séries agrégées de BP et PEG&lt;/a&gt;&lt;/p&gt;</common:Description>
+        <structure:Structure>
+          <Ref id="DSD_FDI" version="1.0" agencyID="OECD.DAF.INV" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FDI@DF_FDI_FLOW_CTRY" agencyID="OECD.DAF.INV" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>COUNTERPART_AREA</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>TIME_PERIOD,MEASURE_PRINCIPLE,MEASURE,TYPE_ENTITY,ACCOUNTING_ENTRY</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>FDI_COMP=D,SECTOR=S1,ACTIVITY=_T,FDI_COLLECTION_ID=CTRY_IND,OBS_STATUS=A,CONF_STATUS=F</common:AnnotationTitle>
+            <common:AnnotationType>NOT_DISPLAYED</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA=ITA,MEASURE=T_FA_F,ACCOUNTING_ENTRY=NET_FDI,LEVEL_COUNTERPART=IMC,COUNTERPART_AREA=W+W_X+OECD00+AUS+CAN+FRA+DEU+ITA+JPN+KOR+MEX+TUR+GBR+USA+E+F+ZAF+A+A7+ARG+BRA+S+S3+S35+SAU+S6+CHN+IND+IDN+O,UNIT_MEASURE=USD_EXC,LASTNPERIODS=2,DECIMALS=1</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>COMBINED_UNIT_MEASURE:UNIT_MEASURE,CURRENCY,UNIT_MULT</common:AnnotationTitle>
+            <common:AnnotationType>COMBINED_CONCEPTS</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">COMBINED_UNIT_MEASURE:Combined unit of measure</common:AnnotationText>
+            <common:AnnotationText xml:lang="fr">COMBINED_UNIT_MEASURE:Unité de mesure combinée</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>COUNTERPART_AREA:OECD.DAF.INV:HCL_AREA(1.0).H</common:AnnotationTitle>
+            <common:AnnotationType>HIER_CONTEXT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>8000</common:AnnotationTitle>
+            <common:AnnotationType>MAX_TABLE_DATA</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">FDI flows by counterpart area, BMD4</common:Name>
+        <common:Name xml:lang="fr">Flux d'IDE par zone de contrepartie, BMD4</common:Name>
+        <common:Description xml:lang="en">&lt;b&gt;This dataset &lt;i&gt;FDI flows by counterpart area, BMD4&lt;/i&gt; includes inward and outward Foreign Direct Investment (FDI) flows by partner country for OECD reporting economies:&lt;/b&gt;&lt;ul style="list-style-type=square"&gt;&lt;li&gt;Inward FDI flows by partner country measure the value of cross-border direct investment transactions received by the reporting economy during a year, by source country, enabling, for example, the identification of the major sources of FDI for a specific OECD economy in that year. Inward FDI flows are allocated to the immediate investing country.&lt;/li&gt;&lt;li&gt;Outward FDI flows by partner country measure the value of cross-border direct investment transactions from the reporting economy during a year, by destination country or region, enabling, for example, the identification of the major destinations of FDI for a specific OECD economy in that year. Outward FDI flows are allocated to the immediate counterpart country for all OECD countries.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Inward and outward FDI flows by partner country are presented according to the directional principle (unless otherwise specified in the country level metadata); they are measured in USD millions and in millions of national currency.&lt;/p&gt;&lt;p&gt;In 2014, many countries implemented the latest international standards for Foreign Direct Investment (FDI) statistics:&lt;/p&gt;&lt;ul style="list-style-type=square"&gt; 
+&lt;li&gt;the &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;OECD’s Benchmark Definition of FDI, 4th edition (BMD4);&lt;/a&gt; and&lt;/li&gt;
+&lt;li&gt;the &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;IMF’s Balance of Payments and International Investment Position Manual, 6th edition (BPM6)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;This OECD database was launched in March 2015 which includes the data series reported by national experts according to BMD4. The data are for the most part based on balance of payments statistics published by Central Banks and Statistical Offices following the recommendations of the IMF’s BPM6 and the OECD’s BMD4. However, some of the data relate to other sources such as notifications or approvals.&lt;/p&gt;&lt;p&gt;Historical and unrevised series of FDI flows by counterpart area under the previous BMD3 methodology can be accessed in the archived dataset &lt;a href="https://data-explorer.oecd.org/vis?lc=en&amp;df[ds]=DisseminateArchiveDMZ&amp;df[id]=DF_FDI_FLOW_PARTNER&amp;df[ag]=OECD&amp;df[vs]=1.0&amp;av=true&amp;pd=%2C&amp;dq=.V1%2BA1UN%2BA1%2BF7%2BIDN%2BIND%2BCHN%2BF6REC%2BSAU%2BF4%2BF2%2BBRA%2BARG%2BF1REC%2BF1%2BE7%2BZAF%2BE6%2BE4%2BE1%2BUSA%2BGBR%2BTUR%2BMEX%2BKOR%2BJPN%2BITA%2BDEU%2BFRA%2BCAN%2BAUS%2BA8.USD.ITA&amp;to[TIME_PERIOD]=false&amp;lo=5&amp;lom=LASTNPERIODS&amp;ly[cl]=FLOW%2CTIME_PERIOD&amp;ly[rw]=PC&amp;vw=tb"&gt;FDI flows by partner country&lt;/a&gt;.&lt;/p&gt;</common:Description>
+        <common:Description xml:lang="fr">&lt;b&gt;Cet ensemble de données &lt;i&gt;Flux d'IDE par zone de contrepartie, BMD4&lt;/i&gt; comprend les investissements directs étrangers entrants et sortants ( Flux d'IDE) par pays partenaire pour les économies déclarantes de l'OCDE :&lt;/b&gt; &lt;ul style="list-style-type=square"&gt;&lt;li&gt;Les flux d'IDE entrants par pays partenaire mesurent la valeur des transactions d’investissements directs transfrontalières reçues par l’économie déclarante au cours d’une année, par pays d’origine, permettant, par exemple, d’identifier les principales sources d’IDE pour une économie spécifique de l’OCDE au cours de cette année. Les flux d'IDE entrants sont attribués au pays investisseur immédiat.&lt;/li&gt;&lt;li&gt;Les flux d'IDE sortants par pays partenaire mesurent la valeur des transactions d'investissement direct transfrontalières de l'économie déclarante au cours d'une année, par pays ou région de destination, permettant par exemple l’identification des principales destinations des IDE pour une économie spécifique de l’OCDE au cours de cette année. Les flux d'IDE sortants sont attribués au pays de contrepartie immédiat pour tous les pays de l'OCDE.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Les flux d'IDE entrants et sortants par pays partenaire sont présentés selon le principe directionnel (sauf indication contraire dans les métadonnées attachées au niveau du pays déclarant) ; ils sont mesurés en millions de dollars américains et en millions de monnaie nationale.&lt;/p&gt;&lt;p&gt;En 2014, de nombreux pays ont mis en œuvre les dernières normes internationales en matière de statistiques sur les investissements directs étrangers (IDE) :&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;
+&lt;li&gt;la &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;Définition de référence de l'OCDE sur l'IDE, 4e édition (BMD4) ;&lt;/a&gt; et&lt; /li&gt;
+&lt;li&gt;le &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;Manuel de la balance des paiements et de la position extérieure globale du FMI, 6e édition (BPM6)&lt; /a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Cette base de données de l'OCDE a été lancée en mars 2015 et comprend les séries de données rapportées par les experts nationaux selon BMD4. Les données sont pour l’essentiel basées sur les statistiques de balance des paiements publiées par les banques centrales et les offices statistiques suite aux recommandations du BPM6 du FMI et du BMD4 de l’OCDE. Cependant, certaines données se rapportent à d'autres sources telles que les notifications ou les approbations.&lt;/p&gt;&lt;p&gt;Les séries historiques et non révisées de flux d'IDE par zone de contrepartie selon l'ancienne méthodologie BMD3 sont accessibles dans l'ensemble de données archivé&lt;a href="https://data-explorer.oecd.org/vis?lc=en&amp;df[ds]=DisseminateArchiveDMZ&amp;df[id]=DF_FDI_FLOW_PARTNER&amp;df[ag]=OECD&amp;df[vs]=1.0&amp;av=true&amp;pd=%2C&amp;dq=.V1%2BA1UN%2BA1%2BF7%2BIDN%2BIND%2BCHN%2BF6REC%2BSAU%2BF4%2BF2%2BBRA%2BARG%2BF1REC%2BF1%2BE7%2BZAF%2BE6%2BE4%2BE1%2BUSA%2BGBR%2BTUR%2BMEX%2BKOR%2BJPN%2BITA%2BDEU%2BFRA%2BCAN%2BAUS%2BA8.USD.ITA&amp;to[TIME_PERIOD]=false&amp;lo=5&amp;lom=LASTNPERIODS&amp;ly[cl]=FLOW%2CTIME_PERIOD&amp;ly[rw]=PC&amp;vw=tb"&gt;Flux d'IDE par pays partenaire&lt;/a&gt;.&lt;/p&gt;</common:Description>
+        <structure:Structure>
+          <Ref id="DSD_FDI" version="1.0" agencyID="OECD.DAF.INV" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FDI@DF_FDI_FLOW_IND" agencyID="OECD.DAF.INV" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>ACTIVITY</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>TIME_PERIOD,MEASURE_PRINCIPLE,MEASURE,TYPE_ENTITY,ACCOUNTING_ENTRY</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>FDI_COMP=D,SECTOR=S1,FDI_COLLECTION_ID=CTRY_IND,OBS_STATUS=A,CONF_STATUS=F</common:AnnotationTitle>
+            <common:AnnotationType>NOT_DISPLAYED</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA=ITA,MEASURE=T_FA_F,ACCOUNTING_ENTRY=NET_FDI,COUNTERPART_AREA=W,LEVEL_COUNTERPART=IMC,ACTIVITY=_T+A_B+C+C10T12+C13T18X15+C19T22+C24T28X27+C29_30+C15_23_27_31T33+D+E+F+GTU+G+H+I+J+K+L+M+N+O_T_U+P+Q+R+S+_X+PRV_RE,UNIT_MEASURE=USD_EXC,LASTNPERIODS=2,DECIMALS=1</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>COMBINED_UNIT_MEASURE:UNIT_MEASURE,CURRENCY,UNIT_MULT</common:AnnotationTitle>
+            <common:AnnotationType>COMBINED_CONCEPTS</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">COMBINED_UNIT_MEASURE:Combined unit of measure</common:AnnotationText>
+            <common:AnnotationText xml:lang="fr">COMBINED_UNIT_MEASURE:Unité de mesure combinée</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>ACTIVITY:OECD.DAF.INV:HCL_ACTIVITY_ISIC4(1.0).H</common:AnnotationTitle>
+            <common:AnnotationType>HIER_CONTEXT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>8000</common:AnnotationTitle>
+            <common:AnnotationType>MAX_TABLE_DATA</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">FDI flows by economic activity, BMD4</common:Name>
+        <common:Name xml:lang="fr">Flux d'IDE par activité économique, BMD4</common:Name>
+        <common:Description xml:lang="en">&lt;b&gt;This dataset &lt;i&gt;FDI flows by economic activity, BMD4&lt;/i&gt; includes inward and outward Foreign Direct Investment (FDI) flows by economic activity for OECD reporting economies:&lt;/b&gt;&lt;ul style="list-style-type=square"&gt;&lt;li&gt;Inward FDI flows by economic activity measure the value of cross-border direct investment transactions received by the reporting economy in a specific industry during a year, enabling, for example, the identification of the most attractive industries for FDI in each OECD economy in that year.&lt;/li&gt;&lt;li&gt;Outward FDI flows by economic activity measure the value of cross-border direct investment transactions from the reporting economy during a year, by industry. The industry sector corresponds to the activity of the direct investment enterprise or to the activity of the direct investor (more details on the activity allocation method for outward FDI flows are indicated in the metadata information attached at the country level).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Inward and outward FDI flows by economic activity are presented according to the directional principle (unless otherwise specified in the country level metadata); they are measured in USD millions and in millions of national currency. A cross-classification of inward and outward FDI flows by major ISIC4 sections and by main geographic aggregates are also available for some OECD reporting economies.&lt;/p&gt;&lt;p&gt;In 2014, many countries implemented the latest international standards for Foreign Direct Investment (FDI) statistics:&lt;/p&gt;&lt;ul style="list-style-type=square"&gt; 
+&lt;li&gt;the &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;OECD’s Benchmark Definition of FDI, 4th edition (BMD4);&lt;/a&gt; and&lt;/li&gt;
+&lt;li&gt;the &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;IMF’s Balance of Payments and International Investment Position Manual, 6th edition (BPM6)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;An OECD database was launched in March 2015 which includes the data series reported by national experts according to BMD4. The data are for the most part based on balance of payments statistics published by Central Banks and Statistical Offices following the recommendations of the IMF’s BPM6 and the OECD’s BMD4. However, some of the data relate to other sources such as notifications or approvals.&lt;/p&gt;&lt;p&gt;Historical and unrevised series of FDI flows by economic activity under the previous BMD3 methodology can be accessed in the archived dataset &lt;a href="https://data-explorer.oecd.org/vis?lc=en&amp;df[ds]=DisseminateArchiveDMZ&amp;df[id]=DF_FDI_FLOW_INDUSTRY&amp;df[ag]=OECD&amp;df[vs]=1.0&amp;av=true&amp;pd=%2C&amp;dq=.0100%2B9999%2B9200%2B9997%2B9998%2B9996D%2B7395%2B6895%2B6495%2B5500%2B5295%2B5095%2B4500%2B4195%2B3595%2B3300%2B3295%2B2995%2B2595%2B2295%2B3995%2B1495%2B0595.USD.ITA&amp;to[TIME_PERIOD]=false&amp;lo=5&amp;lom=LASTNPERIODS&amp;ly[cl]=FLOW%2CTIME_PERIOD&amp;ly[rw]=ECOACT&amp;vw=tb"&gt;FDI flows by industry&lt;/a&gt;.&lt;/p&gt;</common:Description>
+        <common:Description xml:lang="fr">&lt;b&gt;Cet ensemble de données &lt;i&gt;Flux d'IDE par activité économique, BMD4&lt;/i&gt; comprend les investissements directs étrangers entrants et sortants ( IDE) par activité économique pour les économies déclarantes de l'OCDE :&lt;/b&gt; &lt;ul style="list-style-type=square"&gt;&lt;li&gt;Les flux d'IDE entrants par activité économique mesurent la valeur des transactions d'investissement direct transfrontalières reçues par l'économie déclarante dans un secteur spécifique au cours d'une année, permettant, par exemple, d'identifier les secteurs les plus attractifs pour l'IDE dans chaque économie de l'OCDE au cours de cette année.&lt;/li&gt;&lt;li&gt;Les flux d'IDE sortants par activité économique mesurent la valeur des transactions d’investissement direct transfrontalières de l’économie déclarante au cours d’une année, par secteur. Le secteur industriel correspond à l'activité de l'entreprise d'investissement direct ou à l'activité de l'investisseur direct (plus de détails sur la méthode d'allocation des activités pour les flux d'IDE sortants sont indiqués dans les métadonnées jointes au niveau du pays).&lt;/li&gt;&lt;/ul&gt;&lt; p&gt;Les flux d'IDE entrants et sortants par activité économique sont présentés selon le principe directionnel (sauf indication contraire dans les métadonnées au niveau national) ; ils sont mesurés en millions de dollars américains et en milloins de monnaie nationale. Une classification croisée des flux d'IDE entrants et sortants par grandes sections de la CITI4 et par principaux agrégats géographiques est également disponible pour certaines économies déclarantes de l'OCDE.&lt;/p&gt;&lt;p&gt;En 2014, de nombreux pays ont mis en œuvre les dernières normes internationales en matière de statistiques sur les investissements directs étrangers (IDE) :&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;
+&lt;li&gt;la &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;Définition de référence de l'OCDE sur l'IDE, 4e édition (BMD4) ;&lt;/a&gt; et&lt; /li&gt;
+&lt;li&gt;le &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;Manuel de la balance des paiements et de la position extérieure globale du FMI, 6e édition (BPM6)&lt; /a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Cette base de données de l'OCDE a été lancée en mars 2015 et comprend les séries de données rapportées par les experts nationaux selon BMD4. Les données sont pour l’essentiel basées sur les statistiques de balance des paiements publiées par les banques centrales et les offices statistiques suite aux recommandations du BPM6 du FMI et du BMD4 de l’OCDE. Cependant, certaines données se rapportent à d'autres sources telles que les notifications ou les approbations.&lt;/p&gt;&lt;p&gt;Les séries historiques et non révisées de flux d'IDE par activité économique selon l'ancienne méthodologie BMD3 sont accessibles dans l'ensemble de données archivé&lt;a href="https://data-explorer.oecd.org/vis?lc=en&amp;df[ds]=DisseminateArchiveDMZ&amp;df[id]=DF_FDI_FLOW_INDUSTRY&amp;df[ag]=OECD&amp;df[vs]=1.0&amp;av=true&amp;pd=%2C&amp;dq=.0100%2B9999%2B9200%2B9997%2B9998%2B9996D%2B7395%2B6895%2B6495%2B5500%2B5295%2B5095%2B4500%2B4195%2B3595%2B3300%2B3295%2B2995%2B2595%2B2295%2B3995%2B1495%2B0595.USD.ITA&amp;to[TIME_PERIOD]=false&amp;lo=5&amp;lom=LASTNPERIODS&amp;ly[cl]=FLOW%2CTIME_PERIOD&amp;ly[rw]=ECOACT&amp;vw=tb"&gt;Flux d'IDE par industrie&lt;/a&gt;.&lt;/p&gt;</common:Description>
+        <structure:Structure>
+          <Ref id="DSD_FDI" version="1.0" agencyID="OECD.DAF.INV" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FDI@DF_FDI_INC_AGGR" agencyID="OECD.DAF.INV" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA,TYPE_ENTITY</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>MEASURE_PRINCIPLE,ACCOUNTING_ENTRY,TIME_PERIOD</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>UNIT_MEASURE</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW_SECTION</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>SECTOR=S1,COUNTERPART_AREA=W,TYPE_ENTITY=_Z,LEVEL_COUNTERPART=IMC,ACTIVITY=_T,FDI_COLLECTION_ID=AGGR,OBS_STATUS=A,CONF_STATUS=F</common:AnnotationTitle>
+            <common:AnnotationType>NOT_DISPLAYED</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>MEASURE=T_D4P_F,FDI_COMP=D,TYPE_ENTITY=ALL+RSP,UNIT_MEASURE=USD_EXC+RC,FREQ=Q,LASTNPERIODS=2</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>COMBINED_UNIT_MEASURE:UNIT_MEASURE,CURRENCY,UNIT_MULT</common:AnnotationTitle>
+            <common:AnnotationType>COMBINED_CONCEPTS</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">COMBINED_UNIT_MEASURE:Combined unit of measure</common:AnnotationText>
+            <common:AnnotationText xml:lang="fr">COMBINED_UNIT_MEASURE:Unité de mesure combinée</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>8000</common:AnnotationTitle>
+            <common:AnnotationType>MAX_TABLE_DATA</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">FDI income main aggregates, BMD4</common:Name>
+        <common:Name xml:lang="fr">Revenus d'IDE - Principaux agrégats, BMD4</common:Name>
+        <common:Description xml:lang="en">&lt;b&gt;This dataset &lt;i&gt;FDI income main aggregates, BMD4&lt;/i&gt; is updated every quarter and includes annual and quarterly aggregate Foreign Direct Investment (FDI) income for OECD member countries and for non-OECD G20 countries (Argentina, Brazil, China, India, Indonesia, Saudi Arabia and South Africa), which are included in Balance of Payments (BOP) accounts.&lt;/b&gt;&lt;p&gt;FDI income record measure the total returns within a given period of time, usually a quarter or a year, on direct investment stocks.&lt;/p&gt;&lt;p&gt;In this dataset, FDI income are presented on two different basis:&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;&lt;li&gt;&lt;b&gt;the asset/liability presentation&lt;/b&gt;: FDI statistics are organised according to whether the investment relates to an asset or a liability for the country compiling the statistics. The asset/liability presentation does not show the direction of influence as the directional presentation does.&lt;/li&gt;&lt;li&gt;&lt;b&gt;the directional presentation&lt;/b&gt;: FDI statistics are organised according to the direction of the investment for the reporting economy—either outward or inward.&lt;/li&gt;&lt;p&gt;For more details on the difference between the two presentations, see the OECD note &lt;a href="http://www.oecd.org/daf/inv/FDI-statistics-asset-liability-vs-directional-presentation.pdf"&gt;Implementing latest international standards-Asset liability versus directional presentation&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;&lt;p&gt;FDI income aggregates in this dataset are measured in USD millions, in millions of national currency and as a share of GDP.&lt;/p&gt;&lt;p&gt;In 2014, many countries implemented the latest international standards for Foreign Direct Investment (FDI) statistics:&lt;/p&gt;&lt;ul style="list-style-type=square"&gt; 
+&lt;li&gt;the &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;OECD’s Benchmark Definition of FDI, 4th edition (BMD4);&lt;/a&gt; and&lt;/li&gt;
+&lt;li&gt;the &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;IMF’s Balance of Payments and International Investment Position Manual, 6th edition (BPM6)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;This OECD database was launched in March 2015 which includes the data series reported by national experts according to BMD4. The data are for the most part based on balance of payments statistics published by Central Banks and Statistical Offices following the recommendations of the IMF’s BPM6 and the OECD’s BMD4. However, some of the data relate to other sources such as notifications or approvals.&lt;/p&gt;</common:Description>
+        <common:Description xml:lang="fr">&lt;b&gt;Cet ensemble de données &lt;i&gt;Principaux agrégats des revenus d'IDE, BMD4&lt;/i&gt; est mis à jour chaque trimestre et comprend les revenus d'investissement direct étranger (IDE) agrégés annuels et trimestriels pour les pays membres de l'OCDE et pour les pays non OCDE du G20 ( Argentine, Brésil, Chine, Inde, Indonésie, Arabie Saoudite et Afrique du Sud), qui sont inclus dans les comptes de la balance des paiements (BDP).&lt;/b&gt;&lt;p&gt;Les revenus d'IDE mesurent les rendements totaux des stocks d'investissement direct étrangers, sur une période de temps donnée, généralement un trimestre ou un an.&lt;/p&gt;&lt;p&gt; Dans cet ensemble de données, les revenus d'IDE sont présentés sur deux bases différentes :&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;&lt;li&gt;&lt;b&gt;le principe actif/passif&lt;/b&gt; : les statistiques d'IDE sont organisées selon que l'investissement porte sur un actif ou un passif pour le pays qui établit les statistiques. La présentation selon le principe actif/passif ne reflète pas la direction d'influence comme le permet la présentation selon le principe directionnel.&lt;/li&gt;&lt;li&gt;&lt;b&gt;le principe directionnel&lt;/b&gt; : les statistiques d'IDE sont organisées en fonction de la direction de l'investissement de l’économie déclarante, sortant ou entrant.&lt;/li&gt;&lt;p&gt;Pour plus de détails sur la différence entre les deux présentations, voir la note de l'OCDE &lt;a href="http://www.oecd.org/daf/inv/FDI- Statistics-asset-liability-vs-directionnel-presentation.pdf"&gt;Implementing latest international standards-Asset liability versus directional presentation&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;&lt;p&gt;Les agrégats de revenus d'IDE dans cet ensemble de données sont mesurés en millions de dollars américains, en millions de monnaie nationale et en pourcentage du PIB.&lt;/p&gt;&lt;p&gt;En 2014, de nombreux pays ont mis en œuvre les dernières normes internationales en matière de statistiques sur les investissements directs étrangers (IDE) :&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;
+&lt;li&gt;la &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;Définition de référence de l'OCDE sur l'IDE, 4e édition (BMD4) ;&lt;/a&gt; et&lt; /li&gt;
+&lt;li&gt;le &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;Manuel de la balance des paiements et de la position extérieure globale du FMI, 6e édition (BPM6)&lt; /a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Cette base de données de l'OCDE a été mise en place en mars 2015 et comprend les séries de données rapportées par les experts nationaux selon BMD4. Les données sont pour l’essentiel basées sur les statistiques de balance des paiements publiées par les banques centrales et les offices statistiques suite aux recommandations du BPM6 du FMI et du BMD4 de l’OCDE. Cependant, certaines données se rapportent à d'autres sources telles que les notifications ou les approbations.&lt;/p&gt;</common:Description>
+        <structure:Structure>
+          <Ref id="DSD_FDI" version="1.0" agencyID="OECD.DAF.INV" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FDI@DF_FDI_INC_CTRY" agencyID="OECD.DAF.INV" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>COUNTERPART_AREA</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>TIME_PERIOD,MEASURE_PRINCIPLE,MEASURE,TYPE_ENTITY</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>ACCOUNTING_ENTRY=NET_FDI,FDI_COMP=D,SECTOR=S1,LEVEL_COUNTERPART=IMC,ACTIVITY=_T,FDI_COLLECTION_ID=CTRY_IND,OBS_STATUS=A,CONF_STATUS=F</common:AnnotationTitle>
+            <common:AnnotationType>NOT_DISPLAYED</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA=ITA,MEASURE=T_4P_F,LEVEL_COUNTERPART=IMC,COUNTERPART_AREA=W+W_X+OECD00+AUS+CAN+FRA+DEU+ITA+JPN+KOR+MEX+TUR+GBR+USA+E+F+ZAF+A+A7+ARG+BRA+S+S3+S35+SAU+S6+CHN+IND+IDN+O,UNIT_MEASURE=USD_EXC,LASTNPERIODS=2,DECIMALS=1</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>COMBINED_UNIT_MEASURE:UNIT_MEASURE,CURRENCY,UNIT_MULT</common:AnnotationTitle>
+            <common:AnnotationType>COMBINED_CONCEPTS</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">COMBINED_UNIT_MEASURE:Combined unit of measure</common:AnnotationText>
+            <common:AnnotationText xml:lang="fr">COMBINED_UNIT_MEASURE:Unité de mesure combinée</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>COUNTERPART_AREA:OECD.DAF.INV:HCL_AREA(1.0).H</common:AnnotationTitle>
+            <common:AnnotationType>HIER_CONTEXT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>8000</common:AnnotationTitle>
+            <common:AnnotationType>MAX_TABLE_DATA</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">FDI income by counterpart area, BMD4</common:Name>
+        <common:Name xml:lang="fr">Revenus d'IDE par zone de contrepartie, BMD4</common:Name>
+        <common:Description xml:lang="en">&lt;b&gt;This dataset &lt;i&gt;FDI income by counterpart area, BMD4&lt;/i&gt; includes Foreign Direct Investment (FDI) payments and receipts by partner country for OECD reporting economies:&lt;/b&gt; &lt;ul style="list-style-type=square"&gt;&lt;li&gt;FDI income payments (or income on inward FDI) by partner country measure the total returns within a year on direct investment stocks paid by enterprises in the reporting economy to their foreign investors, by destination countries or regions, enabling, for example, the identification of the major destinations of FDI income payments for a specific OECD economy in that year. FDI income payments are allocated to the immediate counterpart country.&lt;/li&gt;&lt;li&gt;FDi income receipts (or income on outward FDI) by partner country measure the total returns within a year on direct investment stocks received by investors in the reporting economy from their direct investment enterprises abroad, by source countries or region, enabling, for example, the identification of the major sources of FDI income receipts for a specific OECD economy in that year.. FDI income receipts are allocated to the immediate counterpart country or region for all OECD countries.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Income payments and receipts (or income on inward and outward FDI respectively) by partner country are presented according to the directional principle (unless otherwise specified in the country level metadata); they are measured in USD millions and in millions of national currency.&lt;/p&gt;&lt;p&gt;In 2014, many countries implemented the latest international standards for Foreign Direct Investment (FDI) statistics:&lt;/p&gt;&lt;ul style="list-style-type=square"&gt; 
+&lt;li&gt;the &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;OECD’s Benchmark Definition of FDI, 4th edition (BMD4);&lt;/a&gt; and&lt;/li&gt;
+&lt;li&gt;the &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;IMF’s Balance of Payments and International Investment Position Manual, 6th edition (BPM6)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;This OECD database was launched in March 2015 which includes the data series reported by national experts according to BMD4. The data are for the most part based on balance of payments statistics published by Central Banks and Statistical Offices following the recommendations of the IMF’s BPM6 and the OECD’s BMD4. However, some of the data relate to other sources such as notifications or approvals.&lt;/p&gt;</common:Description>
+        <common:Description xml:lang="fr">&lt;b&gt;Cet ensemble de données &lt;i&gt;Revenus d'IDE par zone de contrepartie, BMD4&lt;/i&gt; inclut les paiements et les recettes d'investissements directs étrangers (IDE) par pays partenaire pour les économies déclarantes de l'OCDE :&lt;/b&gt; &lt;ul style="list-style-type=square"&gt;&lt;li&gt;Les paiements de revenus d'IDE (ou les revenus des IDE entrants) par pays partenaire mesurent les rendements totaux des stocks d'investissements directs, au cours d'une année,  payés par les entreprises de l'économie déclarante à leurs investisseurs étrangers, par pays ou régions de destination. Ils permettent, par exemple, d'identifier les principales destinations des paiements de revenus d'IDE pour une économie spécifique de l'OCDE au cours de cette année. Les paiements de revenus d'IDE sont alloués au pays de contrepartie immédiat.&lt;/li&gt;&lt;li&gt;Les recettes de revenus d'IDE (ou les revenus sur les IDE sortants) par pays partenaire mesurent les rendements totaux des stocks d'investissement direct, au cours d'une année, reçus par les investisseurs dans l'économie déclarante de la part de leurs entreprises d’investissement direct à l’étranger, par pays ou région d’origine. Ils permettent, par exemple, d’identifier les principales sources de recettes d’IDE pour une économie spécifique de l’OCDE au cours de cette année. Les recettes d’IDE sont allouées au pays ou à la région de contrepartie immédiate pour tous les pays de l'OCDE.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Les paimenst et recettes de revenus d’IDE (ou les revenus sur les IDE entrants et sortants respectivement) par pays partenaire sont présentés selon le principe directionnel (sauf indication contraire dans les métadonnées au niveau du pays) ; ils sont mesurés en millions de dollars américains et en millions de monnaie nationale.&lt;/p&gt;&lt;p&gt;En 2014, de nombreux pays ont mis en œuvre les dernières normes internationales en matière de relations directes avec l'étranger. Statistiques d'investissement (IDE) :&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;
+&lt;li&gt;la &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;Définition de référence de l'OCDE sur l'IDE, 4e édition (BMD4) ;&lt;/a&gt; et&lt; /li&gt;
+&lt;li&gt;le &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;Manuel de la balance des paiements et de la position extérieure globale du FMI, 6e édition (BPM6)&lt; /a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Cette base de données de l'OCDE a été lancée en mars 2015 et comprend les séries de données rapportées par les experts nationaux selon BMD4. Les données sont pour l’essentiel basées sur les statistiques de balance des paiements publiées par les banques centrales et les offices statistiques suite aux recommandations du BPM6 du FMI et du BMD4 de l’OCDE. Cependant, certaines données se rapportent à d'autres sources telles que les notifications ou les approbations.&lt;/p&gt;</common:Description>
+        <structure:Structure>
+          <Ref id="DSD_FDI" version="1.0" agencyID="OECD.DAF.INV" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FDI@DF_FDI_INC_IND" agencyID="OECD.DAF.INV" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>ACTIVITY</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>TIME_PERIOD,MEASURE_PRINCIPLE,MEASURE,TYPE_ENTITY</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>ACCOUNTING_ENTRY=NET_FDI,FDI_COMP=D,SECTOR=S1,LEVEL_COUNTERPART=IMC,FDI_COLLECTION_ID=CTRY_IND,OBS_STATUS=A,CONF_STATUS=F</common:AnnotationTitle>
+            <common:AnnotationType>NOT_DISPLAYED</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA=ITA,MEASURE=T_D4P_F,COUNTERPART_AREA=W,LEVEL_COUNTERPART=IMC,ACTIVITY=_T+A_B+C+C10T12+C13T18X15+C19T22+C24T28X27+C29_30+C15_23_27_31T33+D+E+F+GTU+G+H+I+J+K+L+M+N+O_T_U+P+Q+R+S+_X,UNIT_MEASURE=USD_EXC,LASTNPERIODS=2,DECIMALS=1</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>COMBINED_UNIT_MEASURE:UNIT_MEASURE,CURRENCY,UNIT_MULT</common:AnnotationTitle>
+            <common:AnnotationType>COMBINED_CONCEPTS</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">COMBINED_UNIT_MEASURE:Combined unit of measure</common:AnnotationText>
+            <common:AnnotationText xml:lang="fr">COMBINED_UNIT_MEASURE:Unité de mesure combinée</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>ACTIVITY:OECD.DAF.INV:HCL_ACTIVITY_ISIC4(1.0).H</common:AnnotationTitle>
+            <common:AnnotationType>HIER_CONTEXT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>8000</common:AnnotationTitle>
+            <common:AnnotationType>MAX_TABLE_DATA</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">FDI income by economic activity, BMD4</common:Name>
+        <common:Name xml:lang="fr">Revenus d'IDE par activité économique, BMD4</common:Name>
+        <common:Description xml:lang="en">&lt;b&gt;This dataset &lt;i&gt;FDI income by economic activity, BMD4&lt;/i&gt; includes Foreign Direct Investment (FDI) payments and receipts by economic activity for OECD reporting economies:&lt;/b&gt; &lt;ul style="list-style-type=square"&gt;&lt;li&gt;FDI income payments (or income on inward FDI) by economic activity measure the total returns within a year on direct investment stocks paid by enterprises in the reporting economy, in a specific industry, to their foreign investors.&lt;/li&gt;&lt;li&gt;FDi income receipts (or income on outward FDI) by economic activity measure the total returns within a year on direct investment stocks received by investors in the reporting economy from their direct investment enterprises abroad, by industry. The industry sector corresponds to the activity of the direct investment enterprise or to the activity of the direct investor (more details on the activity allocation method for FDI income receipts are indicated in the metadata information attached at the country level).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Income payments and receipts (or income on inward and outward FDI respectively) by economic activity are presented according to the directional principle (unless otherwise specified in the country level metadata); they are measured in USD millions and in millions of national currency.&lt;/p&gt;&lt;p&gt;In 2014, many countries implemented the latest international standards for Foreign Direct Investment (FDI) statistics:&lt;/p&gt;&lt;ul style="list-style-type=square"&gt; 
+&lt;li&gt;the &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;OECD’s Benchmark Definition of FDI, 4th edition (BMD4);&lt;/a&gt; and&lt;/li&gt;
+&lt;li&gt;the &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;IMF’s Balance of Payments and International Investment Position Manual, 6th edition (BPM6)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;This OECD database was launched in March 2015 which includes the data series reported by national experts according to BMD4. The data are for the most part based on balance of payments statistics published by Central Banks and Statistical Offices following the recommendations of the IMF’s BPM6 and the OECD’s BMD4. However, some of the data relate to other sources such as notifications or approvals.&lt;/p&gt;</common:Description>
+        <common:Description xml:lang="fr">&lt;b&gt;Cet ensemble de données &lt;i&gt;Revenus d'IDE par activité économique, BMD4&lt;/i&gt; inclut les paiements et les recettes d'investissements directs étrangers (IDE) par activité économique pour les économies déclarantes de l'OCDE :&lt;/b&gt; &lt;ul style="list-style-type=square"&gt;&lt;li&gt;Les paiements de revenus d'IDE (ou revenus sur les IDE entrants) par activité économique mesurent les rendements totaux des stocks d'investissements directs, au cours d'une année, payés par les entreprises de l'économie déclarante, dans un secteur industriel spécifique, à leurs investisseurs étrangers.&lt;/li&gt;&lt;li&gt;Les recettes des revenus d'IDE (ou les revenus des IDE sortants) par activité économique mesurent les rendements totaux des stocks d'investissements directs étrangers, au cours d'une année, reçus par les investisseurs de l'économie déclarante de leurs entreprises d'investissement direct à l'étranger, par secteur industriel. Le secteur industriel correspond à l'activité de l'entreprise d'investissement direct ou à l'activité de l'investisseur direct (plus de détails sur la méthode d'allocation des activités économiques pour les recettes d'IDE sont indiqués dans les métadonnées jointes au niveau du pays).&lt;/li&gt;&lt;/ul&gt;&lt; p&gt;Les revenus payés et reçus (ou les revenus sur les IDE entrants et sortants respectivement) par activité économique sont présentés selon le principe directionnel (sauf indication contraire dans les métadonnées au niveau du pays) ; ils sont mesurés en millions de dollars et en millions de monnaie nationale.&lt;/p&gt;mesurés en millions de dollars américains et en millions de monnaie nationale.&lt;/p&gt;&lt;p&gt;En 2014, de nombreux pays ont mis en œuvre les dernières normes internationales en matière de relations directes avec l'étranger. Statistiques d'investissement (IDE) :&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;
+&lt;li&gt;la &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;Définition de référence de l'OCDE sur l'IDE, 4e édition (BMD4) ;&lt;/a&gt; et&lt; /li&gt;
+&lt;li&gt;le &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;Manuel de la balance des paiements et de la position extérieure globale du FMI, 6e édition (BPM6)&lt; /a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Cette base de données de l'OCDE a été lancée en mars 2015 et comprend les séries de données rapportées par les experts nationaux selon BMD4. Les données sont pour l’essentiel basées sur les statistiques de balance des paiements publiées par les banques centrales et les offices statistiques suite aux recommandations du BPM6 du FMI et du BMD4 de l’OCDE. Cependant, certaines données se rapportent à d'autres sources telles que les notifications ou les approbations.&lt;/p&gt;</common:Description>
+        <structure:Structure>
+          <Ref id="DSD_FDI" version="1.0" agencyID="OECD.DAF.INV" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FDI@DF_FDI_POS_AGGR" agencyID="OECD.DAF.INV" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA,TYPE_ENTITY</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>MEASURE_PRINCIPLE,ACCOUNTING_ENTRY,TIME_PERIOD</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>UNIT_MEASURE</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW_SECTION</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>SECTOR=S1,COUNTERPART_AREA=W,TYPE_ENTITY=_Z,LEVEL_COUNTERPART=IMC,ACTIVITY=_T,FDI_COLLECTION_ID=AGGR,OBS_STATUS=A,CONF_STATUS=F</common:AnnotationTitle>
+            <common:AnnotationType>NOT_DISPLAYED</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>MEASURE=LE_FA_F,FDI_COMP=D,TYPE_ENTITY=ALL+RSP,FREQ=A,LASTNPERIODS=2</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>COMBINED_UNIT_MEASURE:UNIT_MEASURE,CURRENCY,UNIT_MULT</common:AnnotationTitle>
+            <common:AnnotationType>COMBINED_CONCEPTS</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">COMBINED_UNIT_MEASURE:Combined unit of measure</common:AnnotationText>
+            <common:AnnotationText xml:lang="fr">COMBINED_UNIT_MEASURE:Unité de mesure combinée</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>8000</common:AnnotationTitle>
+            <common:AnnotationType>MAX_TABLE_DATA</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">FDI positions main aggregates, BMD4</common:Name>
+        <common:Name xml:lang="fr">Positions d'IDE - Principaux agrégats, BMD4</common:Name>
+        <common:Description xml:lang="en">&lt;b&gt;This dataset &lt;i&gt;FDI positions main aggregates, BMD4&lt;/i&gt; is updated every quarter and includes annual aggregate Foreign Direct Investment (FDI) positions for OECD member countries and for non-OECD G20 countries (Argentina, Brazil, China, India, Indonesia, Saudi Arabia and South Africa), which are included in International Investment Position (IIP) accounts.&lt;/b&gt;&lt;p&gt;FDI positions record the total level of direct investment at a given point in time, usually the end of a quarter or of a year.&lt;/p&gt;&lt;p&gt;In this dataset, FDI positions are presented on two different basis:&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;&lt;li&gt;&lt;b&gt;the asset/liability presentation&lt;/b&gt;: FDI statistics are organised according to whether the investment relates to an asset or a liability for the country compiling the statistics. The asset/liability presentation does not show the direction of influence as the directional presentation does.&lt;/li&gt;&lt;li&gt;&lt;b&gt;the directional presentation&lt;/b&gt;: FDI statistics are organised according to the direction of the investment for the reporting economy—either outward or inward.&lt;/li&gt;&lt;p&gt;For more details on the difference between the two presentations, see the OECD note &lt;a href="http://www.oecd.org/daf/inv/FDI-statistics-asset-liability-vs-directional-presentation.pdf"&gt;Implementing latest international standards-Asset liability versus directional presentation&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;&lt;p&gt;FDI positions aggregates in this dataset are measured in USD millions, in millions of national currency and as a share of GDP.&lt;/p&gt;&lt;p&gt;In 2014, many countries implemented the latest international standards for Foreign Direct Investment (FDI) statistics:&lt;/p&gt;&lt;ul style="list-style-type=square"&gt; 
+&lt;li&gt;the &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;OECD’s Benchmark Definition of FDI, 4th edition (BMD4);&lt;/a&gt; and&lt;/li&gt;
+&lt;li&gt;the &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;IMF’s Balance of Payments and International Investment Position Manual, 6th edition (BPM6)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;This OECD database was launched in March 2015 which includes the data series reported by national experts according to BMD4. The data are for the most part based on balance of payments statistics published by Central Banks and Statistical Offices following the recommendations of the IMF’s BPM6 and the OECD’s BMD4. However, some of the data relate to other sources such as notifications or approvals.&lt;/p&gt;&lt;p&gt;Historical and unrevised series of FDI positions aggregates under the previous BMD3 methodology can be accessed in the archived dataset &lt;a href="https://data-explorer.oecd.org/vis?lc=fr&amp;df[ds]=DisseminateArchiveDMZ&amp;df[id]=DF_FDI_BOP_IIP&amp;df[ag]=OECD&amp;df[vs]=1.0&amp;av=true&amp;pd=%2C&amp;dq=INWARD%2BOUTWARD.USD.&amp;to[TIME_PERIOD]=false&amp;lo=5&amp;lom=LASTNPERIODS&amp;ly[cl]=SERIES_BOP%2CTIME_PERIOD&amp;ly[rw]=COU&amp;vw=tb&amp;pg=0 "&gt;FDI series of BOP and IIP aggregates&lt;/a&gt;&lt;/p&gt;</common:Description>
+        <common:Description xml:lang="fr">&lt;b&gt;Cet ensemble de données &lt;i&gt;Principaux agrégats des positions d'IDE, BMD4&lt;/i&gt; est mis à jour chaque trimestre et comprend les positions d'investissement direct étranger (IDE) agrégés annuels pour les pays membres de l'OCDE et pour les pays non OCDE du G20 ( Argentine, Brésil, Chine, Inde, Indonésie, Arabie Saoudite et Afrique du Sud), qui sont inclus dans les comptes de la position extérieure globale (PEG).&lt;/b&gt;&lt;p&gt;Les positions d'IDE enregistrent le niveau total des investissements directs à un moment donné, généralement à la fin d'un trimestre ou d'une année.&lt;/p&gt;&lt;p&gt; Dans cet ensemble de données, les positions d'IDE sont présentés sur deux bases différentes :&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;&lt;li&gt;&lt;b&gt;le principe actif/passif&lt;/b&gt; : les statistiques d'IDE sont organisées selon que l'investissement porte sur un actif ou un passif pour le pays qui établit les statistiques. La présentation selon le principe actif/passif ne reflète pas la direction d'influence comme le permet la présentation selon le principe directionnel.&lt;/li&gt;&lt;li&gt;&lt;b&gt;le principe directionnel&lt;/b&gt; : les statistiques d'IDE sont organisées en fonction de la direction de l'investissement de l’économie déclarante, sortant ou entrant.&lt;/li&gt;&lt;p&gt;Pour plus de détails sur la différence entre les deux présentations, voir la note de l'OCDE &lt;a href="http://www.oecd.org/daf/inv/FDI- Statistics-asset-liability-vs-directionnel-presentation.pdf"&gt;Implementing latest international standards-Asset liability versus directional presentation&lt;/a&gt;&lt;/p&gt;&lt;/ul&gt;&lt;p&gt;Les agrégats de positions d'IDE dans cet ensemble de données sont mesurés en millions de dollars américains, en millions de monnaie nationale et en pourcentage du PIB.&lt;/p&gt;&lt;p&gt;En 2014, de nombreux pays ont mis en œuvre les dernières normes internationales en matière de statistiques sur les investissements directs étrangers (IDE) :&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;
+&lt;li&gt;la &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;Définition de référence de l'OCDE sur l'IDE, 4e édition (BMD4) ;&lt;/a&gt; et&lt; /li&gt;
+&lt;li&gt;le &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;Manuel de la balance des paiements et de la position extérieure globale du FMI, 6e édition (BPM6)&lt; /a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Cette base de données de l'OCDE a été mise en place en mars 2015 et comprend les séries de données rapportées par les experts nationaux selon BMD4. Les données sont pour l’essentiel basées sur les statistiques de balance des paiements publiées par les banques centrales et les offices statistiques suite aux recommandations du BPM6 du FMI et du BMD4 de l’OCDE. Cependant, certaines données se rapportent à d'autres sources telles que les notifications ou les approbations.&lt;/p&gt;&lt;p&gt;Les séries historiques et non révisées d'agrégats de positions d'IDE selon la précédente méthodologie BMD3 sont accessibles dans l'ensemble de données archivé &lt;a href=" https://data-explorer.oecd.org/vis?lc=fr&amp;df[ds]=DisseminateArchiveDMZ&amp;df[id]=DF_FDI_BOP_IIP&amp;df[ag]=OECD&amp;df[vs]=1.0&amp;av=true&amp;pd=%2C&amp;dq=INWARD%2BOUTWARD.USD.&amp;to[TIME_PERIOD]=false&amp;lo=5&amp;lom=LASTNPERIODS&amp;ly[cl]=SERIES_BOP%2CTIME_PERIOD&amp;ly[rw]=COU&amp;vw=tb&amp;pg=0"&gt;IDE séries agrégées de BP et PEG&lt;/a&gt;&lt;/p&gt;</common:Description>
+        <structure:Structure>
+          <Ref id="DSD_FDI" version="1.0" agencyID="OECD.DAF.INV" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FDI@DF_FDI_POS_CTRY" agencyID="OECD.DAF.INV" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>COUNTERPART_AREA</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>TIME_PERIOD,MEASURE_PRINCIPLE,LEVEL_COUNTERPART,MEASURE,TYPE_ENTITY,ACCOUNTING_ENTRY</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>FDI_COMP=D,SECTOR=S1,ACTIVITY=_T,FDI_COLLECTION_ID=CTRY_IND,OBS_STATUS=A,CONF_STATUS=F</common:AnnotationTitle>
+            <common:AnnotationType>NOT_DISPLAYED</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA=ITA,MEASURE=LE_FA_F,ACCOUNTING_ENTRY=NET_FDI,COUNTERPART_AREA=W+W_X+OECD00+AUS+CAN+FRA+DEU+ITA+JPN+KOR+MEX+TUR+GBR+USA+E+F+ZAF+A+A7+ARG+BRA+S+S3+S35+SAU+S6+CHN+IND+IDN+O,UNIT_MEASURE=USD_EXC,LASTNPERIODS=2,DECIMALS=1</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>COMBINED_UNIT_MEASURE:UNIT_MEASURE,CURRENCY,UNIT_MULT</common:AnnotationTitle>
+            <common:AnnotationType>COMBINED_CONCEPTS</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">COMBINED_UNIT_MEASURE:Combined unit of measure</common:AnnotationText>
+            <common:AnnotationText xml:lang="fr">COMBINED_UNIT_MEASURE:Unité de mesure combinée</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>COUNTERPART_AREA:OECD.DAF.INV:HCL_AREA(1.0).H</common:AnnotationTitle>
+            <common:AnnotationType>HIER_CONTEXT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>8000</common:AnnotationTitle>
+            <common:AnnotationType>MAX_TABLE_DATA</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">FDI positions by counterpart area, BMD4</common:Name>
+        <common:Name xml:lang="fr">Positions d'IDE par zone de contrepartie, BMD4</common:Name>
+        <common:Description xml:lang="en">&lt;b&gt;This dataset &lt;i&gt;FDI positions by counterpart area, BMD4&lt;/i&gt; includes inward and outward Foreign Direct Investment (FDI) positions by partner country for OECD reporting economies:&lt;/b&gt;&lt;ul style="list-style-type=square"&gt;&lt;li&gt;Inward FDI positions by partner country measure the total level of direct investment in the reporting economy at the end of the year, by source countries, enabling, for example, the identification of the major sources of FDI for a specific OECD economy. Inward FDI positions are allocated to the immediate investing country but inward FDI positions allocated to the ultimate investing country are also available for some OECD economies.&lt;/li&gt;&lt;li&gt;Outward FDI positions by partner country measure the total level of direct investment from the reporting economy at the end of the year, by destination countries, enabling, for example, the identification of the major destinations of FDI for a specific OECD economy. Outward FDI positions are allocated to the immediate counterpart country for all OECD countries. &lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Inward and outward FDI positions by partner country are presented according to the directional principle (unless otherwise specified in the country level metadata); they are measured in USD millions, in millions of national currency and as a share of total FDI positions.&lt;/p&gt;&lt;p&gt;In 2014, many countries implemented the latest international standards for Foreign Direct Investment (FDI) statistics:&lt;/p&gt;&lt;ul style="list-style-type=square"&gt; 
+&lt;li&gt;the &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;OECD’s Benchmark Definition of FDI, 4th edition (BMD4);&lt;/a&gt; and&lt;/li&gt;
+&lt;li&gt;the &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;IMF’s Balance of Payments and International Investment Position Manual, 6th edition (BPM6)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;This OECD database was launched in March 2015 which includes the data series reported by national experts according to BMD4. The data are for the most part based on balance of payments statistics published by Central Banks and Statistical Offices following the recommendations of the IMF’s BPM6 and the OECD’s BMD4. However, some of the data relate to other sources such as notifications or approvals.&lt;/p&gt;&lt;p&gt;Historical and unrevised series of FDI positions by counterpart area under the previous BMD3 methodology can be accessed in the archived dataset &lt;a href="https://data-explorer.oecd.org/vis?lc=en&amp;df[ds]=DisseminateArchiveDMZ&amp;df[id]=DF_FDI_POSITION_PARTNER&amp;df[ag]=OECD&amp;df[vs]=1.0&amp;av=true&amp;pd=%2C&amp;dq=.V1%2BA1UN%2BA1%2BF7%2BIDN%2BIND%2BCHN%2BF6REC%2BSAU%2BF4%2BF2%2BBRA%2BARG%2BF1REC%2BF1%2BE7%2BZAF%2BE6%2BE4%2BE1%2BUSA%2BGBR%2BTUR%2BMEX%2BKOR%2BJPN%2BITA%2BDEU%2BFRA%2BCAN%2BAUS%2BA8.USD.ITA&amp;to[TIME_PERIOD]=false&amp;lo=5&amp;lom=LASTNPERIODS&amp;ly[cl]=FLOW%2CTIME_PERIOD&amp;ly[rw]=PC&amp;vw=tb"&gt;FDI positions by partner country&lt;/a&gt;.&lt;/p&gt;</common:Description>
+        <common:Description xml:lang="fr">&lt;b&gt;Cet ensemble de données &lt;i&gt;Positions d'IDE par zone de contrepartie, BMD4&lt;/i&gt; inclut les investissements directs étrangers entrants et sortants ( Positions d'IDE) par pays partenaire pour les économies déclarantes de l'OCDE :&lt;/b&gt; &lt;ul style="list-style-type=square"&gt;&lt;li&gt;Les positions d'IDE entrant par pays partenaire mesurent le niveau total d'investissement direct dans l’économie déclarante à la fin de l’année, par pays d’origine, ce qui permet, par exemple, d’identifier les principales sources d’IDE pour une économie spécifique de l’OCDE. Les positions d'IDE entrants sont alloués au pays investisseur immédiat, mais les positions d'IDE entrants allouées au pays investisseur final sont également disponibles pour certaines économies de l'OCDE.&lt;/li&gt;&lt;li&gt;Les positions d'IDE sortants par pays partenaire mesurent le niveau total d'investissement direct du pays l’économie déclarante à la fin de l’année, par pays de destination, permettant, par exemple, d’identifier les principales destinations des IDE pour une économie spécifique de l’OCDE. Les positions d’IDE sortants sont alloués au pays de contrepartie immédiat pour tous les pays de l’OCDE. &lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Les positions d'IDE entrants et sortants par pays partenaire sont présentées selon le principe directionnel (sauf indication contraire dans les métadonnées attachées au niveau du pays); elles sont mesurées en millions de dollars américains, en millions de monnaie nationale et en pourcentage du total des positions d'IDE.&lt;/p&gt;&lt;p&gt;En 2014, de nombreux pays ont mis en œuvre les dernières normes internationales en matière de statistiques sur les investissements directs étrangers (IDE) :&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;&lt;li&gt;la &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;Définition de référence de l'OCDE sur l'IDE, 4e édition (BMD4) ;&lt;/a&gt; et&lt; /li&gt;&lt;li&gt;le &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;Manuel de la balance des paiements et de la position extérieure globale du FMI, 6e édition (BPM6)&lt; /a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Cette base de données de l'OCDE a été publiée en mars 2015 et comprend les séries de données rapportées par les experts nationaux selon BMD4. Les données sont pour l’essentiel basées sur les statistiques de balance des paiements publiées par les banques centrales et les offices statistiques suite aux recommandations du BPM6 du FMI et du BMD4 de l’OCDE. Cependant, certaines données se rapportent à d'autres sources telles que les notifications ou les approbations.&lt;/p&gt;&lt;p&gt;Les séries historiques et non révisées de positions d'IDE par zone de contrepartie selon l'ancienne méthodologie BMD3 sont accessibles dans l'ensemble de données archivé&lt;a href="https://data-explorer.oecd.org/vis?lc=en&amp;df[ds]=DisseminateArchiveDMZ&amp;df[id]=DF_FDI_POSITION_PARTNER&amp;df[ag]=OECD&amp;df[vs]=1.0&amp;av=true&amp;pd=%2C&amp;dq=.V1%2BA1UN%2BA1%2BF7%2BIDN%2BIND%2BCHN%2BF6REC%2BSAU%2BF4%2BF2%2BBRA%2BARG%2BF1REC%2BF1%2BE7%2BZAF%2BE6%2BE4%2BE1%2BUSA%2BGBR%2BTUR%2BMEX%2BKOR%2BJPN%2BITA%2BDEU%2BFRA%2BCAN%2BAUS%2BA8.USD.ITA&amp;to[TIME_PERIOD]=false&amp;lo=5&amp;lom=LASTNPERIODS&amp;ly[cl]=FLOW%2CTIME_PERIOD&amp;ly[rw]=PC&amp;vw=tb"&gt;Positions d'IDE par pays partenaire&lt;/a&gt;.&lt;/p&gt;</common:Description>
+        <structure:Structure>
+          <Ref id="DSD_FDI" version="1.0" agencyID="OECD.DAF.INV" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FDI@DF_FDI_POS_IND" agencyID="OECD.DAF.INV" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>ACTIVITY</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>TIME_PERIOD,MEASURE_PRINCIPLE,MEASURE,TYPE_ENTITY,ACCOUNTING_ENTRY</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>FDI_COMP=D,SECTOR=S1,LEVEL_COUNTERPART=IMC,FDI_COLLECTION_ID=CTRY_IND,OBS_STATUS=A,CONF_STATUS=F</common:AnnotationTitle>
+            <common:AnnotationType>NOT_DISPLAYED</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA=ITA,MEASURE=LE_FA_F,ACCOUNTING_ENTRY=NET_FDI,COUNTERPART_AREA=W,ACTIVITY=_T+A_B+C+C10T12+C13T18X15+C19T22+C24T28X27+C29_30+C15_23_27_31T33+D+E+F+GTU+G+H+I+J+K+L+M+N+O_T_U+P+Q+R+S+_X+PRV_RE+ATUXFPRV,LEVEL_COUNTERPART=IMC,UNIT_MEASURE=USD_EXC,LASTNPERIODS=2,DECIMALS=1</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>COMBINED_UNIT_MEASURE:UNIT_MEASURE,CURRENCY,UNIT_MULT</common:AnnotationTitle>
+            <common:AnnotationType>COMBINED_CONCEPTS</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">COMBINED_UNIT_MEASURE:Combined unit of measure</common:AnnotationText>
+            <common:AnnotationText xml:lang="fr">COMBINED_UNIT_MEASURE:Unité de mesure combinée</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>ACTIVITY:OECD.DAF.INV:HCL_ACTIVITY_ISIC4(1.0).H</common:AnnotationTitle>
+            <common:AnnotationType>HIER_CONTEXT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>8000</common:AnnotationTitle>
+            <common:AnnotationType>MAX_TABLE_DATA</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">FDI positions by economic activity, BMD4</common:Name>
+        <common:Name xml:lang="fr">Positions d'IDE par activité économique, BMD4</common:Name>
+        <common:Description xml:lang="en">&lt;b&gt;This dataset &lt;i&gt;FDI positions by economic activity, BMD4&lt;/i&gt; includes inward and outward Foreign Direct Investment (FDI) positions by economic activity according to ISIC4 for OECD reporting economies:&lt;/b&gt; &lt;ul style="list-style-type=square"&gt;&lt;li&gt;Inward FDI positions by economic activity measure the total level of direct investment in a specific industry of the reporting economy at the end of the year, enabling, for example, the identification of the most attractive industry sectors for FDI in each OECD economy.&lt;/li&gt;&lt;li&gt;Outward FDI positions by economic activity measure the total level of direct investment from the reporting economy at the end of the year, by industry sector. The industry sector corresponds to the activity of the direct investment enterprise or to the activity of the direct investor (more details on the activity allocation method for outward FDI positions are indicated in the metadata information attached at the country level). &lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Inward and outward FDI positions by economic activity are presented according to the directional principle (unless otherwise specified in the country level metadata); they are measured in USD millions, in millions of national currency and as a share of total FDI positions. A cross-classification of inward and outward FDI positions by major ISIC4 sections and by main geographic aggregates are also available for some OECD reporting economies.&lt;/p&gt;&lt;p&gt;In 2014, many countries implemented the latest international standards for Foreign Direct Investment (FDI) statistics:&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;&lt;li&gt;the &lt;a href="http://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;OECD’s Benchmark Definition of FDI, 4th edition (BMD4);&lt;/a&gt; and&lt;/li&gt;&lt;li&gt;the &lt;a href="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;IMF’s Balance of Payments and International Investment Position Manual, 6th edition (BPM6)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;This OECD database was launched in March 2015 which includes the data series reported by national experts according to BMD4. The data are for the most part based on balance of payments statistics published by Central Banks and Statistical Offices following the recommendations of the IMF’s BPM6 and the OECD’s BMD4. However, some of the data relate to other sources such as notifications or approvals.&lt;/p&gt;&lt;p&gt;Historical and unrevised series of FDI positions by economic activity under the previous BMD3 methodology can be accessed in the archived dataset &lt;a href="https://data-explorer.oecd.org/vis?lc=en&amp;df[ds]=DisseminateArchiveDMZ&amp;df[id]=DF_FDI_POSITION_INDUSTRY&amp;df[ag]=OECD&amp;df[vs]=1.0&amp;av=true&amp;pd=%2C&amp;dq=.0100%2B9999%2B9998%2B9997%2B9996D%2B9995%2B7395%2B6895%2B6495%2B5500%2B5295%2B5095%2B4500%2B4195%2B3595%2B3300%2B3295%2B2995%2B2595%2B2295%2B1605%2B3995%2B1495%2B0595.USD.ITA&amp;to[TIME_PERIOD]=false&amp;lo=5&amp;lom=LASTNPERIODS&amp;ly[cl]=FLOW%2CTIME_PERIOD&amp;ly[rw]=ECOACT&amp;vw=tb"&gt;FDI positions by industry&lt;/a&gt;.&lt;/p&gt;</common:Description>
+        <common:Description xml:lang="fr">&lt;b&gt;Cet ensemble de données &lt;i&gt;Positions d'IDE par activité économique, BMD4&lt;/i&gt; comprend les investissements directs étrangers entrants et sortants ( Positions d'IDE) par activité économique selon la CITI4 pour les économies déclarantes de l'OCDE :&lt;/b&gt; &lt;ul style="list-style-type=square"&gt;&lt;li&gt;Les positions d'IDE entrant par activité économique mesurent le niveau total de l’investissement direct dans un secteur spécifique de l’économie déclarante à la fin de l’année, permettant, par exemple, d’identifier les secteurs industriels les plus attractifs pour l’IDE dans chaque économie de l’OCDE. &lt;/li&gt;&lt;li&gt;Les positions d'IDE sortant par activité économique mesurent le niveau total d'investissement direct de l'économie déclarante à la fin de l'année, par secteur industriel. Le secteur industriel correspond à l'activité de l'entreprise d'investissement direct ou à l'activité de l'investisseur direct (plus de détails sur la méthode d'allocation des activités pour les positions d'IDE sortants sont indiqués dans les métadonnées jointes au niveau du pays). &lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Les positions d'IDE entrants et sortants par activité économique sont présentées selon le principe directionnel (sauf indication contraire dans les métadonnées au niveau du pays) ; ils sont mesurés en millions de dollars américains, en milloins de monnaie nationale et en proportion du total des positions d’IDE. Une classification croisée des positions d'IDE entrants et sortants par grandes sections de la CITI4 et par principaux agrégats géographiques est également disponible pour certaines économies déclarantes de l'OCDE.&lt;/p&gt;&lt;p&gt;En 2014, de nombreux pays ont mis en œuvre les dernières normes internationales en matière de statistiques sur les investissements directs étrangers (IDE) :&lt;/p&gt;&lt;ul style="list-style-type=square"&gt;&lt;li&gt;le &lt;a href="http ://www.oecd.org/daf/inv/investment-policy/fdibenchmarkdefinition.htm"&gt;Définition de référence de l'OCDE de l'IDE, 4e édition (BMD4) ;&lt;/a&gt; et&lt;/li&gt;&lt;li&gt;le &lt;a href ="http://www.imf.org/external/pubs/ft/bop/2007/bopman6.htm"&gt;Manuel de la balance des paiements et de la position extérieure globale du FMI, 6e édition (BPM6)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Cette base de données de l'OCDE a été lancée en mars 2015 et comprend les séries de données rapportées par les experts nationaux selon BMD4. Les données sont pour l’essentiel basées sur les statistiques de balance des paiements publiées par les banques centrales et les offices statistiques suite aux recommandations du BPM6 du FMI et du BMD4 de l’OCDE. Cependant, certaines données se rapportent à d'autres sources telles que les notifications ou les approbations.&lt;/p&gt;&lt;p&gt;Les séries historiques et non révisées de positions d'IDE par activité économique selon l'ancienne méthodologie BMD3 sont accessibles dans l'ensemble de données archivé&lt;a href="https://data-explorer.oecd.org/vis?lc=en&amp;df[ds]=DisseminateArchiveDMZ&amp;df[id]=DF_FDI_POSITION_INDUSTRY&amp;df[ag]=OECD&amp;df[vs]=1.0&amp;av=true&amp;pd=%2C&amp;dq=.0100%2B9999%2B9998%2B9997%2B9996D%2B9995%2B7395%2B6895%2B6495%2B5500%2B5295%2B5095%2B4500%2B4195%2B3595%2B3300%2B3295%2B2995%2B2595%2B2295%2B1605%2B3995%2B1495%2B0595.USD.ITA&amp;to[TIME_PERIOD]=false&amp;lo=5&amp;lom=LASTNPERIODS&amp;ly[cl]=FLOW%2CTIME_PERIOD&amp;ly[rw]=ECOACT&amp;vw=tb"&gt;Positions d'IDE par industrie&lt;/a&gt;.&lt;/p&gt;</common:Description>
+        <structure:Structure>
+          <Ref id="DSD_FDI" version="1.0" agencyID="OECD.DAF.INV" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FDIRRI_REG_DATABASE@DF_FDIRRI_REG_DATABASE" agencyID="OECD.DAF.INV" version="2.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>V2/structure/dataflow/,/DSD_FDIRRI_SCORES@DF_FDIRRI_SCORES/latest</common:AnnotationTitle>
+            <common:AnnotationType>RELATED_DATA</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>ACTIVITY,POL_CAT,MEASURE</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>TIME_PERIOD</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW_SECTION</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>OBS_STATUS=A,UNIT_MULT=0</common:AnnotationTitle>
+            <common:AnnotationType>NOT_DISPLAYED</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA=AUS+AUT+BEL+CAN+CHL+COL+CRI+CZE+DNK+EST+FIN+FRA+DEU+GRC+HUN+ISL+IRL+ISR+ITA+JPN+KOR+LVA+LTU+LUX+MEX+NLD+NZL+NOR+POL+PRT+SVK+SVN+ESP+SWE+CHE+TUR+GBR+USA,LASTNPERIODS=1,MEASURE=I11+I12+I13+I14+I15+I21+I22+I23+I24+I25+I31+I32+I33+I34+I35+I41+I42+I43+I44+I45+I51+I52+I53+I54+I55+I61+I62+I63+I64+I65+I71+I72+I73+I74+I75++II11+II21++III11+III21+III22+IV11+IV21+IV31+IV41+IV51+IV61+IV71+IV81+IV91+IV92+IV93
+</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>ACTIVITY:OECD.DAF.INV:HCL_ACTIVITY_ISIC4_FDIRRI(1.0).H,MEASURE:OECD.DAF.INV:HCL_MEASURE_FDIRRI_POL(1.0).H</common:AnnotationTitle>
+            <common:AnnotationType>HIER_CONTEXT</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">OECD FDI Regulatory Restrictiveness Index - Regulatory Database</common:Name>
+        <common:Name xml:lang="fr">L'Indice de l'OCDE de restrictivité de la réglementation de l'IDE - Base de données réglementaire</common:Name>
+        <common:Description xml:lang="en">The OECD FDI Regulatory Restrictiveness Index (FDIRRI) - Regulatory Database provides information on all regulatory measures underlying the FDIRRI, including extracts of key legislation, explanatory comments, sources, and links. The Regulatory Database also shows the scores associated with each individual regulatory measure. Please note, however, that these do not represent sector or economy-level scores. Note also that the horizontal (cross-sector) measures recorded in the database may not necessarily apply to all sectors or sub-sectors and may sometimes overlap with other sector-specific database entries. The overlap of horizontal and sector-specific entries does not affect FDIRRI scores, i.e., it does not result in double counting. For cross-country comparisons, users should refer to the &lt;a href="https://data-explorer.oecd.org/s/5ep"&gt;OECD FDI Regulatory Restrictiveness Index - Scores database&lt;/a&gt;. &lt;p&gt;The OECD FDIRRI is a policy-based tool designed to measure statutory restrictions on foreign direct investment (FDI) across countries and over time. First established in 2003 and last revised in 2022, the FDIRRI serves as a benchmark for evaluating market access and other regulatory barriers to FDI, while also providing a means to monitor and promote FDI policy reforms. The FDIRRI assesses regulatory restrictions in 22 economic sectors, categorised into four policy areas: foreign equity limits, screening and approval, restrictions on key foreign personnel, and other restrictions. Only statutory measures that discriminate against foreign investors, or which are deemed particularly more burdensome to foreign investors, are accounted for as restrictions. Other important aspects of the investment climate (e.g., regulatory transparency, state monopolies, and any preferential treatment for selected investors, such as treaty-covered investors or those in special economic zones), as well as measures implemented for protecting the public order and essential security interests are not considered. Each policy measure is scored on a scale from 0 (fully open to FDI) to 1 (fully closed), with sectoral scores reflecting the sum across all policy categories, capped at 1. Standard sector weights are applied consistently across countries and over time to capture differences in the economic significance of sectors, ensuring that any variation in scores between countries is attributed to policy differences. Data are collected annually and reflect regulatory restrictions as of end December of the indicated year.&lt;p&gt;&lt;p&gt;Please refer to the &lt;a href="https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html"&gt;FDIRRI webpage&lt;/a&gt; for further details on the &lt;a href="https://www.oecd.org/en/publications/oecd-fdi-regulatory-restrictiveness-index_6491e99d-en.html"&gt;methodology&lt;/a&gt;.&lt;/p&gt;</common:Description>
+        <common:Description xml:lang="fr">La base de données réglementaire de l’Indice de restrictivité réglementaire de l’investissement direct étranger (FDIRRI) de l’OCDE fournit des informations sur l’ensemble des mesures réglementaires sous-jacentes à l’Indice, notamment des extraits de la législation pertinente, des commentaires explicatifs, des sources et des liens. La base de données réglementaire présente également les notes associées à chaque mesure réglementaire individuelle. Il convient toutefois de noter que ces notes ne représentent pas les scores au niveau sectoriel ou économique. Il convient également de noter que les mesures horizontales (transversales) enregistrées dans la base peuvent ne pas s’appliquer à tous les secteurs ou sous-secteurs et peuvent parfois se chevaucher avec d’autres entrées sectorielles spécifiques. Ce chevauchement entre mesures horizontales et sectorielles n’a aucun impact sur les scores du FDIRRI, c’est-à-dire qu’il ne conduit pas à un double comptage. Pour les comparaisons internationales, les utilisateurs sont invités à se référer à la &lt;a href="https://data-explorer.oecd.org/s/5ep"&gt;Base de données des scores de l’Indice de restrictivité réglementaire de l’investissement direct étranger de l’OCDE&lt;/a&gt;.
+&lt;p&gt;L’Indice de restrictivité réglementaire de l’investissement direct étranger (FDIRRI) de l’OCDE est un outil fondé sur les politiques, conçu pour mesurer les restrictions légales applicables à l’investissement direct étranger (IDE) entre pays et dans le temps. Créé en 2003 et révisé pour la dernière fois en 2022, le FDIRRI sert de référence pour évaluer l’accès aux marchés et les autres obstacles réglementaires à l’IDE, tout en offrant un instrument de suivi et de promotion des réformes des politiques d’investissement. L’Indice évalue les restrictions réglementaires dans 22 secteurs économiques, regroupées en quatre catégories de politiques : limitations à la participation étrangère au capital, procédures d’examen et d’autorisation, restrictions concernant le personnel clé étranger, et autres restrictions. Seules les mesures légales discriminant à l’égard des investisseurs étrangers, ou considérées comme particulièrement plus contraignantes pour ceux-ci, sont comptabilisées comme des restrictions. D’autres aspects importants du climat d’investissement (par exemple, la transparence réglementaire, les monopoles d’État, ou les traitements préférentiels accordés à certains investisseurs, tels que ceux couverts par des traités ou établis dans des zones économiques spéciales), ainsi que les mesures destinées à la protection de l’ordre public et des intérêts essentiels de sécurité, ne sont pas pris en compte. Chaque mesure de politique publique est notée sur une échelle de 0 (entièrement ouvert à l’IDE) à 1 (entièrement fermé), les scores sectoriels correspondant à la somme de toutes les catégories de politiques, plafonnée à 1. Des pondérations sectorielles standard sont appliquées de manière cohérente entre les pays et au fil du temps afin de refléter les différences dans l’importance économique des secteurs et de garantir que toute variation des scores entre pays soit attribuable uniquement à des différences de politiques. Les données sont collectées chaque année et reflètent les restrictions réglementaires en vigueur à la fin décembre de l’année indiquée.&lt;/p&gt; &lt;p&gt;Pour plus de détails, veuillez consulter la &lt;a href="https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html"&gt;page web du FDIRRI&lt;/a&gt; ainsi que la &lt;a href="https://www.oecd.org/en/publications/oecd-fdi-regulatory-restrictiveness-index_6491e99d-en.html"&gt;méthodologie&lt;/a&gt;.&lt;/p&gt;</common:Description>
+        <structure:Structure>
+          <Ref id="DSD_FDIRRI_REG_DATABASE" version="2.0" agencyID="OECD.DAF.INV" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_FDIRRI_SCORES@DF_FDIRRI_SCORES" agencyID="OECD.DAF.INV" version="2.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>V2/structure/dataflow/,/DSD_FDIRRI_REG_DATABASE@DF_FDIRRI_REG_DATABASE/latest</common:AnnotationTitle>
+            <common:AnnotationType>RELATED_DATA</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA,ACTIVITY</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>TIME_PERIOD,POL_CAT</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>MEASURE,SAF,EU_EX,LEG_PROV,COMMENT,OFF_SOURCES,OTH_SOURCES,LINK_SOURCES,MEASURE_STATUS,MEASURE_ID_FDIRRI,OBS_STATUS=A,UNIT_MULT=0</common:AnnotationTitle>
+            <common:AnnotationType>NOT_DISPLAYED</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>LASTNPERIODS=1,ACTIVITY=_T,POL_CAT=ALL</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>ACTIVITY:OECD.DAF.INV:HCL_ACTIVITY_ISIC4_FDIRRI(1.0).H</common:AnnotationTitle>
+            <common:AnnotationType>HIER_CONTEXT</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">OECD FDI Regulatory Restrictiveness Index - Scores</common:Name>
+        <common:Name xml:lang="fr">L'Indice de l'OCDE de restrictivité de la réglementation de l'IDE - Scores</common:Name>
+        <common:Description xml:lang="en">The OECD FDI Regulatory Restrictiveness Index (FDIRRI) is a policy-based tool designed to measure statutory restrictions on foreign direct investment (FDI) across countries and over time. First established in 2003 and last revised in 2022, the FDIRRI serves as a benchmark for evaluating market access and other regulatory barriers to FDI, while also providing a means to monitor and promote FDI policy reforms. The FDIRRI assesses regulatory restrictions in 22 economic sectors, categorised into four policy areas: foreign equity limits, screening and approval, restrictions on key foreign personnel, and other restrictions. Other important aspects of the investment climate (e.g., regulatory transparency, state monopolies, and any preferential treatment for selected investors, such as treaty-covered investors or those in special economic zones), as well as measures implemented for protecting the public order and essential security interests are not considered. Each policy measure is scored on a scale from 0 (fully open to FDI) to 1 (fully closed), with sectoral scores reflecting the sum across all policy categories, capped at 1. Standard sector weights are applied consistently across countries and over time to capture differences in the economic significance of sectors, ensuring that any variation in scores between countries is attributed to policy differences. Data are collected annually and reflect regulatory restrictions as of end December of the indicated year.&lt;p&gt;Please refer to the &lt;a href="https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html"&gt;FDIRRI webpage&lt;/a&gt; for further details on the &lt;a href="https://www.oecd.org/en/publications/oecd-fdi-regulatory-restrictiveness-index_6491e99d-en.html"&gt;methodology&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;For information on the individual regulatory measures underlying the scores, including extracts of key legislation, explanatory notes and sources, please refer to the &lt;a href="https://data-explorer.oecd.org/s/5es"&gt;OECD FDI Regulatory Restrictiveness Index - Regulatory Database&lt;/a&gt;.&lt;/p&gt;</common:Description>
+        <common:Description xml:lang="fr">L'Indice de l'OCDE de restrictivité de la réglementation de l'IDE (FDIRRI) est un outil conçu pour mesurer les restrictions statutaires à l'investissement direct étranger (IDE) dans les différents pays et au fil du temps. Établi en 2003 et révisé pour la dernière fois en 2022, l'indice FDIRRI sert de référence pour évaluer l'accès au marché et les autres obstacles réglementaires à l'IDE, tout en fournissant un moyen de suivre et de promouvoir les réformes des politiques d'IDE. Le FDIRRI évalue les barrières réglementaires dans 22 secteurs économiques, répartis en quatre catégories de restrictions : les limites de participation étrangère, la filtrage et l'approbation de l'IDE, les restrictions sur le personnel étranger clé, et d'autres restrictions. Seules les mesures statutaires discriminatoires à l'égard des investisseurs étrangers ou jugées particulièrement contraignantes pour ces derniers sont considérées comme des restrictions. D'autres aspects importants du climat d'investissement (par exemple la transparence des réglementations, les monopoles d'État et tout traitement préférentiel accordé de manière selective à certains investisseurs, par exemple les investisseurs couverts par un traité et les investisseurs dans les zones économiques spéciales) ne sont pas pris en compte. Chaque mesure réglementaire est notée sur une échelle de 0 (totalement ouvert aux IDE) à 1 (totalement fermé), les scores sectoriels reflétant la somme des scores de toutes les catégories de restrictions, plafonnée à 1. Des pondérations sectorielles standard sont appliquées de manière cohérente entre les pays et au fil du temps pour refléter les différences générales dans l'importance économique des secteurs, tout en garantissant que les variations de scores entre les pays sont attribuées aux différences de politiques appliqué. Les données reflètent les restrictions réglementaires à la fin du mois de décembre. Pour plus d'informations sur la méthodologie, veuillez consulter la page web du FDIRRI.&lt;p&gt;Pour des informations sur les mesures réglementaires individuelles sous-jacentes aux scores, y compris des extraits de la législation pertinente, des notes explicatives et des sources, veuillez vous référer à la &lt;a href="https://data-explorer.oecd.org/s/5es"&gt;Base de données réglementaire de l’Indice de l’OCDE de restrictivité de la réglementation de l’IDE&lt;/a&gt;.&lt;/p&gt;</common:Description>
+        <structure:Structure>
+          <Ref id="DSD_FDIRRI_SCORES" version="2.0" agencyID="OECD.DAF.INV" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_ITID_DASH@DF_SECTOR_PREV" agencyID="OECD.DAF.INV" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">ITID Dashboard Visualisation (Comparator tab - Figure 4)</common:Name>
+        <structure:Structure>
+          <Ref id="DSD_ITID_DASH" version="1.0" agencyID="OECD.DAF.INV" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DSD_QDD_FDI@DF_FDI_BMD4" agencyID="OECD.DAF.INV" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>MEASURE</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA=IRL</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>MEASURE:OECD.DAF.INV:HCL_MEASURE_QDD(1.0).H</common:AnnotationTitle>
+            <common:AnnotationType>HIER_CONTEXT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>8000</common:AnnotationTitle>
+            <common:AnnotationType>MAX_TABLE_DATA</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">FDI statistics metadata, BMD4</common:Name>
+        <common:Name xml:lang="fr">Statistiques d'IDE, métadonnées selon BMD4</common:Name>
+        <common:Description xml:lang="en">The qualitative database on FDI statistics according to the OECD Benchmark Definition, 4th edition (BMD4) includes information for OECD countries on methodology and practices underlying FDI statistics by partner country and by industry published by the OECD in the FDI statistics according to BMD4 database. &lt;p&gt;The FDI according to BMD4 metadata database includes a list of 80 questions, organised in nine main sections: &lt;/p&gt;
+&lt;ul style ="list-style-type=square"&gt; 
+&lt;li&gt;&lt;b&gt;Section 1&lt;/b&gt; relates to data and metadata dissemination by national sources;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Section 2&lt;/b&gt; relates to criteria and methods used for identifying direct investment enterprises;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Section 3&lt;/b&gt; on the coverage of FDI statistics is divided into three main sub-sections: &lt;b&gt;Section 3.A&lt;/b&gt; relates to the general coverage of FDI statistics for example on the type of debt instruments covered; &lt;b&gt;Section 3.B&lt;/b&gt; relates to the coverage of fellow enterprises specifically while &lt;b&gt;Section 3.C&lt;/b&gt;relates to specific aspects of coverage for example the coverage of Collective Investment institutions;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Section 4&lt;/b&gt; relates to the valuation of FDI positions;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Section 5&lt;/b&gt; is divided into two sub-sections: Section 5.A relate to data sources used while Section 5.B relates to confidentiality management;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Sections 6.A and 6.B&lt;/b&gt; relate to the geographic and industry breakdown respectively of FDI;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Section 7&lt;/b&gt; covers Special Purpose Entities (SPEs);&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Section 8&lt;/b&gt; covers FDI statistics by ultimate investing country;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Section 9&lt;/b&gt; covers the coherence of FDI statistics by partner country and industry published by the OECD with quarterly FDI aggregates published by the OECD, and with FDI CDIS positions published by the IMF.&lt;/li&gt;&lt;/p&gt;&lt;p&gt;For any questions, you can contact investment@oecd.org.&lt;/p&gt;</common:Description>
+        <common:Description xml:lang="fr">La base de données qualitatives concernant les statistiques d'IDE selon la 4ème édition de la Définition de Référence de l'OCDE pour les statistiques d'investissement direct international (BMD4) comprend, pour les pays de l'OCDE, des informations relatives à la méthodologie et aux pratiques sous-tendant les statistiques d'IDE par pays partenaire et par secteur, publiées par l'OCDE dans la base de données sur les statistiques d'IDE selon BMD4. &lt;p&gt;Cette base de métadonnées comprend une liste de 80 questions, organisées en neuf sections principales : &lt;/p&gt;
+&lt;ul style="list-style-type=square"&gt;
+&lt;li&gt;La&lt;b&gt; Section 1&lt;/b&gt; concerne la diffusion des données et des métadonnées par les sources nationales ;&lt;/li&gt;
+&lt;li&gt;La&lt;b&gt; Section 2&lt;/b&gt; concerne les critères et les méthodes utilisés pour identifier les entreprises d'investissement direct ;&lt;/li&gt;
+&lt;li&gt;La&lt;b&gt; Section 3&lt;/b&gt; concerne la couverture des statistiques d'IDE et est divisée en trois sous-sections principales : la &lt;b&gt;Section 3.A&lt;/b&gt; concerne la couverture générale des statistiques d'IDE, par exemple sur le type de titres de créance couverts ; la &lt;b&gt;Section 3.B&lt;/b&gt; concerne spécifiquement la couverture des entreprises sœurs, tandis que la &lt;b&gt;Section 3.C&lt;/b&gt; se rapporte à des aspects spécifiques de la couverture, par exemple la couverture des institutions de placement collectif ;&lt;/li&gt;&lt;li&gt;La&lt;b&gt; Section 4&lt;/b&gt; concerne la valorisation des positions d'IDE ;&lt;/li&gt;
+&lt;li&gt;La&lt;b&gt;Section 5&lt;/b&gt; est divisée en deux sous-sections : la section 5.A concerne les sources de données utilisées tandis que la section 5.B concerne la gestion de la confidentialité ;&lt;/li&gt;
+&lt;li&gt;Les&lt;b&gt; Sections 6.A et 6.B&lt;/b&gt; concernent respectivement la répartition géographique et sectorielle des IDE ;&lt;/li&gt;
+&lt;li&gt;La&lt;b&gt; Section 7&lt;/b&gt; couvre les entités ad hoc (SPE) ;&lt;/li&gt;
+&lt;li&gt;La&lt;b&gt; Section 8&lt;/b&gt; couvre les statistiques d'IDE par pays investisseur final ;&lt;/li&gt;
+&lt;li&gt;La&lt;b&gt; Section 9&lt;/b&gt; couvre la cohérence des statistiques d'IDE par pays partenaire et par secteur d'activité publiées par l'OCDE avec les agrégats trimestriels d'IDE publiés par l'OCDE et avec les positions CDIS sur les IDE publiées par le FMI.&lt;/li&gt;&lt;/p&gt;&lt;p&gt;Pour toute question, vous pouvez contacter investment@oecd.org.&lt;/p&gt;</common:Description>
+        <structure:Structure>
+          <Ref id="DSD_QDD_FDI" version="1.0" agencyID="OECD.DAF.INV" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+    </structure:Dataflows>
+  </message:Structures>
+</message:Structure>

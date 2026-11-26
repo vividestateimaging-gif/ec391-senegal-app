@@ -1,0 +1,181 @@
+laptop home: 9 tables, 9 fit, 0 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+   shot after3-laptop-home-index-table.png
+   shot after3-laptop-home-glance-table.png
+laptop s1: 12 tables, 12 fit, 0 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+laptop s2: 21 tables, 21 fit, 0 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+laptop s3: 32 tables, 31 fit, 1 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+   #18 table chart s3-concentration-table | "Economy" | 16 cols | table 1189px in box 852px (+337) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+laptop s4: 14 tables, 14 fit, 0 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+laptop s5: 16 tables, 16 fit, 0 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+laptop s6: 17 tables, 17 fit, 0 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+laptop s7: 17 tables, 15 fit, 2 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+   #4 table chart s7-agreements | "Agreement" | 8 cols | table 864px in box 852px (+12) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #6 table chart s7-integration-stages | "Bloc" | 8 cols | table 1016px in box 852px (+164) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+laptop s9: 24 tables, 24 fit, 0 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+   shot after3-laptop-s9-ranks-table.png
+   shot after3-laptop-s9-current-account-data.png
+laptop methods: 22 tables, 22 fit, 0 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+   methods visible text: 3 semicolons, 0 em dashes
+      3 in data dictionary group summary (data/MANIFEST.csv source names)
+   methods all text: 45 semicolons, 2 em dashes
+      44 in data dictionary table (data/MANIFEST.csv)
+      3 in data dictionary group summary (data/MANIFEST.csv source names)
+   shot after3-laptop-methods-dictionary-first.png
+   shot after3-laptop-methods-dictionary-code.png
+laptop charts: 8 tables, 8 fit, 0 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+phone home: 9 tables, 1 fit, 8 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+   #0 page text | "" | 3 cols | table 431px in box 360px (+71) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #1 page text | "" | 3 cols | table 511px in box 360px (+151) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #2 page text | "Index (year)" | 5 cols | table 579px in box 360px (+219) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #3 chart data view s3-export-structure | "Year" | 7 cols | table 498px in box 342px (+156) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #4 chart data view gravity-distance-scatter | "Series" | 5 cols | table 366px in box 342px (+24) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #5 chart data view s5-participation-sen-civ | "Year" | 5 cols | table 382px in box 342px (+40) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #6 chart data view s6-inflows-gdp | "Year" | 7 cols | table 466px in box 342px (+124) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #7 chart data view s9-debt | "Year" | 7 cols | table 471px in box 342px (+129) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   shot after3-phone-home-index-table.png
+   shot after3-phone-home-glance-table.png
+phone s1: 12 tables, 3 fit, 9 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+   #0 table chart s1-facts-table | "Item" | 3 cols | table 468px in box 342px (+126) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #2 chart data view s1-income-timeline | "Date" | 3 cols | table 350px in box 342px (+8) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #4 table chart s1-phases-table | "Phase" | 8 cols | table 655px in box 342px (+313) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #5 table chart s1-timeline-events | "Date" | 7 cols | table 736px in box 342px (+394) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #6 chart data view s1-income-peers | "Year" | 6 cols | table 398px in box 342px (+56) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #7 chart data view s1-hdi-trend | "Year" | 6 cols | table 398px in box 342px (+56) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #8 table chart s1-human-development-table | "Indicator" | 8 cols | table 620px in box 342px (+278) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #9 chart data view s1-life-expectancy | "Year" | 6 cols | table 398px in box 342px (+56) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #11 chart data view s1-enrollment | "Level of education (year compared)" | 6 cols | table 427px in box 342px (+85) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+phone s2: 21 tables, 3 fit, 18 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+   #2 chart data view s2-gdp-per-capita-usd | "Year" | 6 cols | table 398px in box 342px (+56) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #3 chart data view s2-gdp-per-capita-ppp | "Year" | 6 cols | table 398px in box 342px (+56) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #4 chart data view s2-real-growth | "Year" | 6 cols | table 396px in box 342px (+54) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #5 table chart s2-macro-ranks | "Measure" | 7 cols | table 540px in box 342px (+198) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #6 chart data view s2-poverty-300 | "Survey year" | 6 cols | table 409px in box 342px (+67) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #7 chart data view s2-poverty-215 | "Survey year" | 6 cols | table 409px in box 342px (+67) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #9 chart data view s2-bready-pillars | "B-READY pillar" | 6 cols | table 459px in box 342px (+117) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #10 table chart s2-bready-topics | "B-READY measure" | 9 cols | table 760px in box 342px (+418) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #11 table chart s2-doing-business | "Economy" | 7 cols | table 520px in box 342px (+178) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #12 chart data view s2-wgi-radar | "Dimension" | 6 cols | table 477px in box 342px (+135) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #13 table chart s2-wgi-ranks | "Dimension" | 10 cols | table 751px in box 342px (+409) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #14 chart data view s2-wgi-rule-of-law | "Year" | 6 cols | table 422px in box 342px (+80) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #15 chart data view s2-cpi-trend | "Year" | 6 cols | table 410px in box 342px (+68) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #16 table chart s2-cpi-ranks | "Year" | 7 cols | table 515px in box 342px (+173) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #17 chart data view s2-lpi-components | "LPI component" | 6 cols | table 465px in box 342px (+123) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #18 table chart s2-lpi-ranks | "Measure" | 8 cols | table 605px in box 342px (+263) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #19 chart data view s2-lpi-trend | "LPI edition (year)" | 6 cols | table 423px in box 342px (+81) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #20 table chart s2-index-ranks | "Index" | 7 cols | table 622px in box 342px (+280) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+phone s3: 32 tables, 14 fit, 18 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+   #0 chart data view s3-openness | "Year" | 7 cols | table 410px in box 342px (+68) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #1 table chart s3-openness-rank | "Economy" | 6 cols | table 504px in box 342px (+162) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #2 chart data view s3-exports-imports-gdp | "Year" | 5 cols | table 365px in box 342px (+23) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #8 chart data view s3-export-structure | "Year" | 7 cols | table 498px in box 342px (+156) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #9 table chart s3-top-exports | "HS4 code" | 7 cols | table 596px in box 342px (+254) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #10 chart data view s3-import-structure | "Year" | 7 cols | table 506px in box 342px (+164) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #11 table chart s3-top-imports | "HS4 code" | 7 cols | table 617px in box 342px (+275) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #14 chart data view s3-partner-shares | "Year" | 7 cols | table 401px in box 342px (+59) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #15 chart data view s3-export-destinations-blocs | "Year" | 5 cols | table 385px in box 342px (+43) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #18 table chart s3-concentration-table | "Economy" | 16 cols | table 1189px in box 342px (+847) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #19 table chart s3-composition-shift-table | "Flow" | 6 cols | table 499px in box 342px (+157) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #22 chart data view s3-fuel-export-share | "Year" | 5 cols | table 363px in box 342px (+21) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #24 chart data view s3-structure-2025-comtrade | "Broad product group" | 4 cols | table 399px in box 342px (+57) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #25 chart data view s3-baci-vs-wdi | "Year" | 7 cols | table 583px in box 342px (+241) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #26 table chart gravity-coefficients | "Variable" | 5 cols | table 606px in box 342px (+264) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #28 chart data view gravity-distance-scatter | "Series" | 5 cols | table 366px in box 342px (+24) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #29 chart data view gravity-distance-elasticity-by-year | "Year" | 7 cols | table 479px in box 342px (+137) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #31 chart data view gravity-peer-distance-elasticity | "Exporter" | 6 cols | table 443px in box 342px (+101) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+phone s4: 14 tables, 2 fit, 12 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+   #0 chart data view s4-rca-heatmap | "HS 2002 chapter (RCA capped at 5 for col" | 5 cols | table 420px in box 342px (+78) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #1 chart data view s4-rca-broad-groups | "Broad product group (HS 2002 chapters gr" | 6 cols | table 589px in box 342px (+247) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #2 table chart s4-top5-rca | "Rank" | 8 cols | table 595px in box 342px (+253) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #3 table chart s4-chapter-detail | "HS chapter" | 5 cols | table 471px in box 342px (+129) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #4 table chart s4-top5-peers | "Country" | 5 cols | table 406px in box 342px (+64) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #5 chart data view s4-rca-senegal-trend | "Year" | 6 cols | table 485px in box 342px (+143) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #6 table chart s4-rca-shift-table | "HS chapter" | 6 cols | table 506px in box 342px (+164) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #8 chart data view s4-capital-per-worker | "Measure (one bar per economy, pick other" | 7 cols | table 508px in box 342px (+166) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #10 chart data view s4-abundance-ratios | "Factor" | 6 cols | table 436px in box 342px (+94) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #11 chart data view s4-resource-rents | "Year" | 7 cols | table 402px in box 342px (+60) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #12 chart data view s4-fuel-share | "Year" | 7 cols | table 418px in box 342px (+76) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #13 table chart s4-endowments-table | "Endowment measure" | 9 cols | table 663px in box 342px (+321) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+phone s5: 16 tables, 5 fit, 11 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+   #1 chart data view s5-foreign-content-share | "Year" | 5 cols | table 397px in box 342px (+55) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #3 chart data view s5-participation-sen-civ | "Year" | 5 cols | table 382px in box 342px (+40) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #4 table chart s5-rank-table | "Measure" | 9 cols | table 703px in box 342px (+361) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #5 chart data view s5-ssa-participation | "Measure" | 10 cols | table 724px in box 342px (+382) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #7 chart data view s5-eora-peers-split | "Measure" | 5 cols | table 364px in box 342px (+22) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #8 chart data view s5-export-coverage | "Year" | 7 cols | table 434px in box 342px (+92) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #9 table chart s5-eora-gap-check | "Economy" | 10 cols | table 719px in box 342px (+377) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #10 chart data view s5-forwardness-country | "Year" | 5 cols | table 364px in box 342px (+22) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #11 table chart s5-sources-disagree | "Source (method)" | 9 cols | table 730px in box 342px (+388) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #13 table chart s5-wb-sectors-table | "Sector (World Bank, OECD tables, 2022)" | 9 cols | table 790px in box 342px (+448) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #15 table chart s5-sectors-table | "Industry (TiVA code)" | 6 cols | table 571px in box 342px (+229) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+phone s6: 17 tables, 7 fit, 10 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+   #0 table chart s6-rank-exclusions | "Economy" | 5 cols | table 622px in box 342px (+280) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #1 table chart s6-rank-table | "Measure (1 = highest)" | 7 cols | table 563px in box 342px (+221) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #2 chart data view s6-inflows-gdp | "Year" | 7 cols | table 466px in box 342px (+124) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #5 chart data view s6-inward-stock-gdp | "Year (end of year)" | 7 cols | table 466px in box 342px (+124) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #7 chart data view s6-stock-source-trend | "Year (end of year)" | 7 cols | table 513px in box 342px (+171) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #8 table chart s6-stock-source-mirror | "Investor economy" | 4 cols | table 371px in box 342px (+29) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #11 table chart s6-greenfield-ma-peers | "Economy" | 7 cols | table 565px in box 342px (+223) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #12 table chart s6-fdi-motives | "Motive (class concept)" | 4 cols | table 597px in box 342px (+255) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #15 chart data view s6-outward-stock-gdp | "Year (end of year)" | 7 cols | table 474px in box 342px (+132) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #16 chart data view s6-outflows-gdp | "Year" | 7 cols | table 493px in box 342px (+151) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+phone s7: 17 tables, 3 fit, 14 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+   #0 table chart s7-tariff-ranks | "Measure" | 9 cols | table 776px in box 342px (+434) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #1 chart data view s7-cet-bands | "Common external tariff band (duty rate a" | 5 cols | table 534px in box 342px (+192) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #2 table chart s7-bound-applied | "Economy" | 9 cols | table 783px in box 342px (+441) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #3 chart data view s7-tariff-peers | "Tariff measure" | 6 cols | table 455px in box 342px (+113) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #4 table chart s7-agreements | "Agreement" | 8 cols | table 864px in box 342px (+522) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #5 table chart s7-market-access | "Market" | 8 cols | table 649px in box 342px (+307) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #6 table chart s7-integration-stages | "Bloc" | 8 cols | table 1016px in box 342px (+674) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #7 table chart s7-bloc-members | "Country" | 7 cols | table 605px in box 342px (+263) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #8 chart data view s7-ntm-chapters | "Type of measure (UNCTAD chapter)" | 4 cols | table 392px in box 342px (+50) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #11 table chart s7-bits-table | "Partner" | 7 cols | table 557px in box 342px (+215) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #13 table chart s7-bits-fdi-sources | "Source economy" | 5 cols | table 420px in box 342px (+78) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #14 table chart s7-investment-provisions | "Treaty" | 5 cols | table 537px in box 342px (+195) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #15 table chart s7-sez-regime | "When" | 5 cols | table 623px in box 342px (+281) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #16 table chart s7-restrictions | "Measure" | 5 cols | table 637px in box 342px (+295) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+phone s9: 24 tables, 13 fit, 11 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+   #0 table chart s9-timeline | "When" | 4 cols | table 641px in box 342px (+299) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #1 chart data view s9-export-mix | "Year (2025 = Senegal's own report, not y" | 8 cols | table 573px in box 342px (+231) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #4 chart data view s9-monthly-ramp | "Date" | 3 cols | table 357px in box 342px (+15) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #6 chart data view s9-monthly-tonnes | "Date" | 3 cols | table 357px in box 342px (+15) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #7 chart data view s9-rer-under-peg | "Year" | 5 cols | table 378px in box 342px (+36) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #11 chart data view s9-waemu-inflation | "Period" | 10 cols | table 619px in box 342px (+277) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #14 chart data view s9-sector-shares | "Year" | 4 cols | table 352px in box 342px (+10) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #16 chart data view s9-debt | "Year" | 7 cols | table 471px in box 342px (+129) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #20 chart data view s9-current-account | "Year" | 8 cols | table 545px in box 342px (+203) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #22 table chart s9-what-to-watch | "What to watch" | 4 cols | table 665px in box 342px (+323) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #23 page text | "Measure" | 7 cols | table 728px in box 360px (+368) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   shot after3-phone-s9-ranks-table.png
+   shot after3-phone-s9-current-account-data.png
+phone methods: 22 tables, 0 fit, 22 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+   #0 data dictionary | "File" | 6 cols | table 770px in box 360px (+410) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #1 data dictionary | "File" | 6 cols | table 769px in box 360px (+409) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #2 data dictionary | "File" | 6 cols | table 819px in box 360px (+459) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #3 data dictionary | "File" | 6 cols | table 780px in box 360px (+420) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #4 data dictionary | "File" | 6 cols | table 790px in box 360px (+430) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #5 data dictionary | "File" | 6 cols | table 780px in box 360px (+420) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #6 data dictionary | "File" | 6 cols | table 769px in box 360px (+409) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #7 data dictionary | "File" | 6 cols | table 769px in box 360px (+409) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #8 data dictionary | "File" | 6 cols | table 771px in box 360px (+411) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #9 data dictionary | "File" | 6 cols | table 782px in box 360px (+422) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #10 data dictionary | "File" | 6 cols | table 780px in box 360px (+420) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #11 data dictionary | "File" | 6 cols | table 769px in box 360px (+409) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #12 data dictionary | "File" | 6 cols | table 780px in box 360px (+420) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #13 data dictionary | "File" | 6 cols | table 810px in box 360px (+450) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #14 data dictionary | "File" | 6 cols | table 771px in box 360px (+411) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #15 data dictionary | "File" | 6 cols | table 769px in box 360px (+409) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #16 data dictionary | "File" | 6 cols | table 769px in box 360px (+409) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #17 data dictionary | "File" | 6 cols | table 769px in box 360px (+409) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #18 data dictionary | "File" | 6 cols | table 769px in box 360px (+409) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #19 data dictionary | "File" | 6 cols | table 771px in box 360px (+411) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #20 data dictionary | "File" | 6 cols | table 769px in box 360px (+409) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   #21 data dictionary | "File" | 5 cols | table 677px in box 358px (+319) | scrolls, cue visible | hint "↔ Scroll sideways to see the whole table." | fade
+   methods visible text: 3 semicolons, 0 em dashes
+      3 in data dictionary group summary (data/MANIFEST.csv source names)
+   methods all text: 45 semicolons, 2 em dashes
+      44 in data dictionary table (data/MANIFEST.csv)
+      3 in data dictionary group summary (data/MANIFEST.csv source names)
+   shot after3-phone-methods-dictionary-first.png
+   shot after3-phone-methods-dictionary-code.png
+phone charts: 8 tables, 8 fit, 0 scroll with a visible cue, 0 CUT with no cue | page sideways overflow 0px
+wrote /Users/caydenkhullar/Projects/ec391-senegal-app/reviews/fix/scratch/F-20261125-5/overflow-after3.json

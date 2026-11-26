@@ -744,21 +744,75 @@ code {
   margin-top: 4px;
 }
 
-/* Wide tables scroll sideways on phones. A soft shadow at an edge shows that
-   there is more to see that way, and fades once that edge is reached (the
-   white covers scroll with the table, the shadows stay with the box). */
+/*
+  Every table sits in a box (components/TableScroll.tsx). Long cells wrap, so
+  most tables fit their column. A table that is still wider scrolls sideways
+  inside its box. macOS and phones hide scrollbars until you scroll, so such
+  a box also shows a hint line above the table and a fade on each edge that
+  has more to see. The fades sit over the table, so the text fades out
+  instead of looking cut off, and clicks pass through them. The frame is a
+  grid, which lets the fades cover exactly the box and not the hint.
+*/
+.table-frame {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin: 8px 0;
+}
+.table-frame > .table-hint {
+  grid-row: 1;
+  grid-column: 1;
+}
+.table-frame > .table-scroll {
+  grid-row: 2;
+  grid-column: 1;
+}
+.table-frame::before,
+.table-frame::after {
+  content: '';
+  z-index: 1;
+  grid-row: 2;
+  grid-column: 1;
+  width: 44px;
+  margin: 1px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+.table-frame::before {
+  justify-self: start;
+  border-radius: 7px 0 0 7px;
+  background: linear-gradient(to right, var(--surface) 20%, rgb(255 255 255 / 0));
+  box-shadow: inset 8px 0 8px -8px rgb(0 0 0 / 0.4);
+}
+.table-frame::after {
+  justify-self: end;
+  border-radius: 0 7px 7px 0;
+  background: linear-gradient(to left, var(--surface) 20%, rgb(255 255 255 / 0));
+  box-shadow: inset -8px 0 8px -8px rgb(0 0 0 / 0.4);
+}
+.table-frame.more-left::before,
+.table-frame.more-right::after {
+  opacity: 1;
+}
+.table-hint {
+  margin: 0 0 6px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+.table-hint-arrow {
+  font-weight: 700;
+  color: var(--accent);
+}
+/* The box is a size container, so a visible caption can wrap to the width
+   that is on screen (.table-caption below) instead of to the table's width. */
 .table-scroll {
   max-width: 100%;
-  margin: 8px 0;
   overflow-x: auto;
   border: 1px solid var(--rule);
   border-radius: 8px;
-  background:
-    linear-gradient(to right, var(--surface) 30%, rgb(255 255 255 / 0)) left center / 40px 100% no-repeat local,
-    linear-gradient(to left, var(--surface) 30%, rgb(255 255 255 / 0)) right center / 40px 100% no-repeat local,
-    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 0.18), rgb(0 0 0 / 0)) left center / 14px 100% no-repeat scroll,
-    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 0.18), rgb(0 0 0 / 0)) right center / 14px 100% no-repeat scroll,
-    var(--surface);
+  background: var(--surface);
+  container-type: inline-size;
 }
 .data-table {
   width: 100%;
@@ -773,10 +827,11 @@ code {
   text-align: left;
   vertical-align: top;
 }
+/* Column names wrap, so a long series name does not push the table wider than
+   its column. */
 .data-table thead th {
   background: var(--tint);
   font-weight: 600;
-  white-space: nowrap;
 }
 .data-table tbody th {
   font-weight: 600;
@@ -802,8 +857,8 @@ code {
   min-width: 13em;
 }
 /*
-  Table charts: long, descriptive column names wrap, and no column is squeezed
-  to one word per line by a neighbor with long text. Wide tables scroll sideways.
+  Table charts: no column is squeezed to one word per line by a neighbor with
+  long text. Wide tables scroll sideways.
 */
 .chart-type-table .data-table th,
 .chart-type-table .data-table td {
@@ -812,9 +867,6 @@ code {
 .chart-type-table .data-table th.wide,
 .chart-type-table .data-table td.wide {
   min-width: 13em;
-}
-.chart-type-table .data-table thead th {
-  white-space: normal;
 }
 /* Seven or more columns: a little smaller, so more fits before the table scrolls. */
 .data-table.is-dense {
@@ -830,6 +882,7 @@ code {
 }
 .table-caption {
   caption-side: top;
+  max-width: 100cqw;
   padding: 8px 10px;
   text-align: left;
   font-size: 13px;
@@ -1111,31 +1164,51 @@ code {
   font-size: 14px;
   color: var(--ink-3);
 }
-.manifest-group .table-scroll {
+.manifest-group .table-frame {
   margin: 0;
+}
+.manifest-group .table-hint {
+  margin: 0;
+  padding: 0 14px 8px;
+}
+.manifest-group .table-scroll {
   border: 0;
   border-top: 1px solid var(--rule);
   border-radius: 0 0 8px 8px;
+}
+.manifest-group .table-frame::before {
+  border-radius: 0 0 0 7px;
+}
+.manifest-group .table-frame::after {
+  border-radius: 0 0 7px 0;
 }
 .manifest-names {
   flex-basis: 100%;
   font-size: 14px;
   color: var(--ink-2);
 }
-.manifest-table th,
-.manifest-table td {
-  min-width: 8em;
+/*
+  Data dictionary columns (pages/methods/DataDictionary.tsx). With the date
+  on one line the minimum widths add up to about 880 px, so an open group fits
+  the 898 px page column of a laptop. File names, links, notes and checksums
+  break anywhere. On a phone the table scrolls sideways, with the hint.
+*/
+.manifest-table tbody th,
+.manifest-table tbody td {
+  overflow-wrap: anywhere;
 }
-.manifest-table th[scope='row'] {
-  min-width: 14em;
+.manifest-table .manifest-file {
+  min-width: 11em;
   font-weight: 400;
 }
-.manifest-table td:last-child {
-  min-width: 18em;
+.manifest-table .manifest-src {
+  min-width: 9em;
 }
-.manifest-table td.manifest-link {
-  min-width: 12em;
-  overflow-wrap: anywhere;
+.manifest-table .manifest-link {
+  min-width: 8em;
+}
+.manifest-table .manifest-notes {
+  min-width: 13em;
 }
 
 /* ---------- Home ---------- */
@@ -1362,7 +1435,10 @@ code {
   .year-play,
   .prev-next,
   .skip-link,
-  .table-view {
+  .table-view,
+  .table-hint,
+  .table-frame::before,
+  .table-frame::after {
     display: none !important;
   }
   .site-body {

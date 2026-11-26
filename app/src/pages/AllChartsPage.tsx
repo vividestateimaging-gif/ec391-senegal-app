@@ -1,5 +1,6 @@
 import { Link } from 'react-router'
 import { PageHeader, Placeholder } from '../components/PageParts'
+import { TableScroll } from '../components/TableScroll'
 import { chartsFor } from '../lib/data'
 import { usePageTitle } from '../lib/hooks'
 import { HOME_PAGE, SECTION_PAGES } from '../lib/pages'
@@ -37,7 +38,7 @@ export function AllChartsPage() {
           <h2 id={`all-${page.key}`}>
             <Link to={page.path}>{page.num ? `${page.num}. ${page.title}` : page.title}</Link>
           </h2>
-          <div className="table-scroll" role="region" aria-label={`Charts on ${page.title}`} tabIndex={0}>
+          <TableScroll label={`Charts on ${page.title}`}>
             <table className="data-table">
               <thead>
                 <tr>
@@ -61,7 +62,7 @@ export function AllChartsPage() {
                 ))}
               </tbody>
             </table>
-          </div>
+          </TableScroll>
         </section>
       ))}
     </article>

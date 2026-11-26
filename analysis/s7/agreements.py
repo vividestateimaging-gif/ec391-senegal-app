@@ -2,7 +2,8 @@
 
 Inputs: data/clean/policy_agreements.csv (DESTA v2.3 with WTO RTA cross-reference), policy_blocs.csv and
 policy_case_facts.csv (bloc facts with verbatim quotes), policy_bits.csv (UNCTAD IIA Navigator, for treaty
-dates), policy_tariffs.csv (who applies the common tariff), config/peers.json, analysis/s7/facts/brief.json.
+dates), policy_tariffs.csv (who applies the common tariff), config/peers.json, analysis/s7/facts/brief.json,
+analysis/s7/facts/tpr.json (the WAEMU origin rule, read from the saved WTO PDFs by tpr_facts.py).
 Charts: s7-agreements, s7-integration-stages, s7-bloc-members. Facts: analysis/s7/facts/agreements.json
 Official-text facts (AU, AfCFTA Secretariat, ECOWAS, USTR) go through c.official() (G1.9).
 Run: .venv/bin/python analysis/s7/agreements.py   (after brief_facts.py and tariffs.py)
@@ -21,6 +22,8 @@ BRIEF = c.read_facts("brief")
 BF = BRIEF["facts"]
 BS = BRIEF["sources"]
 TAR = c.read_facts("tariffs")
+TPR = c.read_facts("tpr")
+TF = TPR["facts"]
 PEERS_CFG = c.peers_config()
 
 ag = c.load("policy_agreements.csv", dtype={"desta_number": str, "base_treaty": str})
@@ -67,7 +70,17 @@ SRC_AGOA_LAW = fact_source("agoa_extension_2028", "Federal Register notice on th
 SRC_ECOWAS_EXIT = fact_source("ecowas_aes_exit", "ECOWAS Commission press statement on the withdrawal of Burkina Faso, Mali and Niger")
 SRC_ECOWAS_CHAIR = fact_source("senegal_chairs_ecowas", "ECOWAS, key decisions of the summit of "
                                + c.iso_date(cf.loc["senegal_chairs_ecowas", "date_or_period"]))
-SRC_ORIGIN = fact_source("waemu_rules_of_origin", "WTO factual presentation of the WAEMU customs union")
+# WAEMU origin rule. The 2017 WTO review (common report, para 3.35) gives the rule as it stood then: a change of
+# four-digit tariff heading or regional value added of at least 30%. The WTO factual presentation of the 1994 treaty
+# summarises the treaty annex's older 40%, so it is kept as history in the note (claim check of 25 Nov 2026). Both are
+# read from the saved PDFs by tpr_facts.py. The clean fact row must agree with whichever PDF it cites: the treaty
+# annex's rule today, the 2017 rule once scripts/t15_policy/build_blocs_facts.py is rerun with its corrected row.
+ORIGIN_2017, ORIGIN_TREATY = TF["origin_2017"], TF["origin_treaty"]
+SRC_ORIGIN = TPR["sources"]["FP"]
+_ro = cf.loc["waemu_rules_of_origin"]
+_rule_by_file = {TPR["files"][f["tag"]]: f["values"]["pct"] for f in (ORIGIN_2017, ORIGIN_TREATY)}
+assert _ro["source_file"] in _rule_by_file and round(float(_ro["value"])) == _rule_by_file[_ro["source_file"]], \
+    f"policy_case_facts.csv origin rule {_ro['value']} ({_ro['source_file']}) disagrees with the PDF it cites"
 tar_rows = c.load("policy_tariffs.csv")
 _wtp = tar_rows["source"].str.extract(r"(World Tariff Profiles \d{4})")[0].dropna().iloc[0]
 SRC_WTO_TAR = c.clean_source(tar_rows[tar_rows["source"].str.contains("summary tariff tables")],
@@ -303,7 +316,10 @@ c.write_chart({
 
 # ------------------------------------------------------------------ chart: s7-integration-stages
 CID = "s7-integration-stages"
-origin_pct = c.fmt(cf.loc["waemu_rules_of_origin", "value"], 0)
+origin_pct = c.fmt(ORIGIN_2017["values"]["pct"], 0)
+origin_pct_treaty = c.fmt(ORIGIN_TREATY["values"]["pct"], 0)
+treaty_year = c.iso_date(str(pd.Timestamp(ORIGIN_TREATY["values"]["treaty_signed"]).date()))[-4:]
+origin_para = f"para {ORIGIN_2017['para']}"
 cu_date = c.iso_date(cf.loc["waemu_customs_union", "date_or_period"])
 peg = BF["peg"]["values"]
 cet_start = BF["cet_start"]["values"]["date"]
@@ -318,8 +334,9 @@ afc_sen = c.official("Ratified, tariff schedule adopted but not yet in national 
                      "afcfta_senegal_stage", CID, SRC_AFCFTA_SEC)
 stage_rows = [
     ["WAEMU (UEMOA)", f"{len(waemu_members)}",
-     f"Yes, for goods that meet its rules of origin (industrial goods need value added of at least {origin_pct}% "
-     f"of the ex-factory price)",
+     f"Yes, for goods that meet its rules of origin. Industrial goods made with inputs from outside the bloc must "
+     f"change their four-digit tariff heading or have regional value added of at least {origin_pct}% of the "
+     f"ex-factory price ({BS['W3']['year']} WTO review)",
      f"Yes. Customs union since {cu_date}. Applies the ECOWAS common tariff since {cet_start}",
      "Not yet. Goods still do not move freely, with informal taxes and road checkpoints (WTO review)",
      f"Yes. One currency, the CFA franc, fixed to the euro since {peg['date']}, and one central bank, the BCEAO",
@@ -349,11 +366,14 @@ c.write_chart({
     "sources": src_stage,
     "note": ("The ladder runs from free trade area (no tariffs inside) to customs union (plus one external tariff), "
              "common market (plus free movement of workers and capital), economic union and monetary union (one "
-             "currency). WAEMU's customs union date and member list are from the BCEAO, its origin rule from the WTO's "
-             "factual presentation, the euro peg from the BCEAO's history of the CFA franc. The common tariff date and "
-             f"the single-market and single-currency points are from the {BS['W3']['short']} "
-             f"({c.names_list([c.para(BF[k]['cites'][0]) for k in ('cet_start', 'no_single_market', 'eco_planned')])}), "
-             f"so they describe {BS['W3']['year']}. ECOWAS membership is the WTO list less {exit_names}, which left on "
+             "currency). WAEMU's customs union date and member list are from the BCEAO, the euro peg from the BCEAO's "
+             "history of the CFA franc. WAEMU's origin rule, the common tariff date and the single-market and "
+             f"single-currency points are from the {BS['W3']['short']} "
+             f"({c.names_list([origin_para] + [c.para(BF[k]['cites'][0]) for k in ('cet_start', 'no_single_market', 'eco_planned')])}), "
+             f"so they describe {BS['W3']['year']}. The WTO's factual presentation of the WAEMU treaty, signed in "
+             f"{treaty_year}, gives an older rule from the treaty's annex, value added of at least {origin_pct_treaty}% "
+             f"of the ex-factory price, and says the Council of Ministers may change these percentages. "
+             f"ECOWAS membership is the WTO list less {exit_names}, which left on "
              f"{c.iso_date(exit_date)} "
              "(BCEAO chronology). They stay in WAEMU and still apply the common tariff. AfCFTA's in-force date and "
              "Senegal's party status are from the WTO RTA database."),
@@ -377,6 +397,7 @@ STAGE = {"ratified; trading under AfCFTA (notified)": "Trading under it",
          "signed, not ratified; tariff schedule adopted, not yet domesticated": "Signed, not ratified"}
 mem_rows = []
 afc_counts: dict[str, int] = {}
+suspended: list[str] = []
 for iso in west:
     w = "Member" if iso in waemu_members else "No"
     if iso in exits:
@@ -384,7 +405,11 @@ for iso in west:
     elif iso in ecowas_members:
         e = "Member"
         susp = bloc_row(iso, "ECOWAS")["suspension"]
-        if isinstance(susp, str) and susp.startswith("since"):
+        # Gate 2, D17 (c): a suspension rests on an ECOWAS communique, an official text, and stays off the section 7
+        # page until the professor answers on official texts. So it is shown only once they are cleared, and the
+        # cell reads "Member" as Guinea's does. The detail stays in config/peers.json and data/clean/policy_blocs.csv.
+        if c.G19_STATUS == "cleared" and isinstance(susp, str) and susp.startswith("since"):
+            suspended.append(iso)
             when = re.search(r"since (\d{4}-\d{2}-\d{2})", susp).group(1)
             t = c.official(f"suspended from decision-making bodies since {c.iso_date(when)}", f"ecowas_suspension_{iso}",
                            CID, c.row_source(bloc_row(iso, "ECOWAS"), "ECOWAS communique on Guinea-Bissau"))
@@ -422,8 +447,8 @@ off_cet_txt = c.names_list([f"{NAMES[i]} ({c.pct(TAR['off_cet_values'][i])}, {TA
                             for i in TAR["off_cet"]])
 mem_sources = [SRC_UMOA, SRC_RTA, SRC_CHRONO, SRC_WTO_TAR]
 if c.G19_STATUS != "rejected":
-    mem_sources += [SRC_AU, SRC_AFCFTA_SEC,
-                    c.row_source(bloc_row("GNB", "ECOWAS"), "ECOWAS communique on Guinea-Bissau (suspension)")]
+    mem_sources += [SRC_AU, SRC_AFCFTA_SEC]
+mem_sources += [c.row_source(bloc_row(i, "ECOWAS"), f"ECOWAS communique on {NAMES[i]} (suspension)") for i in suspended]
 c.write_chart({
     "id": CID,
     "title": f"West African bloc membership and the common tariff, {c.iso_date(STATUS_ASOF[:7])}",
@@ -452,6 +477,8 @@ facts = {
                                                           .replace(". Also ", ", plus "))
                      for no in ("688", "367", "988")},
     "waemu": {"members": waemu_members, "n": len(waemu_members), "cu_date": cu_date, "origin_pct": origin_pct,
+              "origin_para": ORIGIN_2017["para"], "origin_pct_treaty_annex": origin_pct_treaty,
+              "treaty_year": treaty_year, "origin_clean_row": {"value": _ro["value"], "source_file": _ro["source_file"]},
               "treaty_signed": bf["WAEMU"]["treaty_signed"], "treaty_in_force": bf["WAEMU"]["treaty_in_force"],
               "peg_date": peg["date"], "peg_rate": peg["rate"]},
     "ecowas": {"members": ecowas_members, "n": len(ecowas_members), "exit_date": exit_date, "exits": sorted(exits),

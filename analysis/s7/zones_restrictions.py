@@ -1,9 +1,12 @@
 """Rubric 7.6 (special economic zones and their role in FDI) and 7.7 (recent restrictions or controversies).
 
 Inputs: analysis/s7/facts/brief.json (2017 WTO review, UNCTAD WIR 2019 and 2026, read from research/policy-brief.md),
-data/clean/policy_case_facts.csv (BCEAO, and official texts pending G1.9), policy_tariffs_duties_faced.csv (Mali as
-an export market), fdi_by_sector.csv (read only: BCEAO net FDI inflows by sector, 2024), facts/tariffs.json,
-facts/agreements.json. Charts: s7-sez-regime, s7-restrictions. Facts: analysis/s7/facts/zones.json
+analysis/s7/facts/tpr.json (2017 WTO review facts the brief lacks: the free export enterprises' export obligation,
+the 2009-2013 tax exemptions table and the check that the review counts no zone firms, jobs or exports, read from the
+saved PDF by tpr_facts.py), data/clean/policy_case_facts.csv (BCEAO, and official texts pending G1.9),
+policy_tariffs_duties_faced.csv (Mali as an export market), fdi_by_sector.csv (read only: BCEAO net FDI inflows by
+sector, 2024), facts/tariffs.json, facts/agreements.json. Charts: s7-sez-regime, s7-restrictions.
+Facts: analysis/s7/facts/zones.json
 Run: .venv/bin/python analysis/s7/zones_restrictions.py   (after brief_facts.py, tariffs.py, agreements.py)
 """
 from __future__ import annotations
@@ -21,6 +24,10 @@ BF = BRIEF["facts"]
 BS = BRIEF["sources"]
 TAR = c.read_facts("tariffs")
 AGR = c.read_facts("agreements")
+TF = c.read_facts("tpr")["facts"]
+EFE = TF["efe_reexport"]
+EXM, EX = TF["exemptions"], TF["exemptions"]["values"]
+ZC = TF["zone_counts"]
 
 cf = c.load("policy_case_facts.csv", dtype=str).set_index("fact_id")
 
@@ -70,8 +77,15 @@ sez_rows = [
      "Senegal was among the early African countries with export zones", cite("zones_1970s"), "Historical"],
     [v("efe", "year"), "Free export enterprise (EFE) status",
      f"Tax breaks for exporters, including a {v('efe', 'cit')}% corporate tax rate against {v('efe', 'cit_normal')}% "
-     f"normally", f"{cite('efe', 0)}, {c.para(BF['efe']['cites'][1])}",
+     f"normally. Firms had to export {EFE['values']['pct']}% of their output",
+     f"{cite('efe', 0)}, {c.para(BF['efe']['cites'][1])}, para {EFE['para']}",
      f"Expired in {v('efe', 'expired')}"],
+    [f"{EX['first_year']} to {EX['last_year']}", "Tax exemptions under all incentive regimes",
+     f"CFAF {c.fmt(EX['last_total'])} billion in {EX['last_year']} ({c.pct(EX['last_pct_revenue'])} of fiscal revenue), "
+     f"down from {c.fmt(EX['peak_total'])} billion at the {EX['peak_year']} peak. The Mining Code took "
+     f"{c.fmt(EX['last_mining'])} billion of the {EX['last_year']} total, close to two thirds. The table has no line "
+     f"for the zones or the free export enterprises",
+     f"{BS['W2']['short']}, para {EXM['para']} and {EXM['table']}", f"Figures end in {EX['last_year']}"],
     [v("zesi", "year"), "Special Integrated Economic Zone (ZESI)",
      "One zone near the new Blaise Diagne airport, linked to Dakar by a toll highway. Weak governance and being "
      "limited to one zone held it back", cite("zesi"), "Replaced in " + law_month.split()[-1]],
@@ -104,11 +118,13 @@ if extra:
 
 
 def when_key(s: str) -> float:
-    """Sort key for the 'When' column: '1970s', '1995', 'January 2017'."""
+    """Sort key for the 'When' column: '1970s', '1995', '2009 to 2013' (by its last year), 'January 2017'."""
     if s.endswith("s") and s[:-1].isdigit():
         return float(s[:-1])
     if s.isdigit():
         return float(s)
+    if re.fullmatch(r"\d{4} to \d{4}", s):
+        return float(s[-4:])
     ts = pd.Timestamp("1 " + s)
     return ts.year + ts.month / 100
 
@@ -129,6 +145,16 @@ non_target = [k for k in ("Hydrocarbons", "Mining", "Construction", "Energy") if
 non_target_share = float(share[non_target].sum())
 ind_share = float(share.get("Industry", float("nan")))
 named_share = float(share.sum())
+# What the 2017 review's Senegal annex gives as zone numbers. tpr_facts.py scans only numbers of firms, jobs or exports
+# and CFAF amounts (counts, not rules): other zone terms such as tax rates, years and export shares are rules, shown in
+# the rows above. It stops if a zone-linked one is not a minimum requirement.
+_zl = ZC["zone_linked"]
+_nzl = len(_zl)
+zone_numbers_txt = (
+    "none of them concerns a zone" if _nzl == 0 else
+    f"only {c.word(_nzl)} concern{'s' if _nzl == 1 else ''} a zone, and "
+    + ("it is a minimum requirement" if _nzl == 1 else f"{'both' if _nzl == 2 else 'all'} are minimum requirements")
+    + f" for firms ({c.names_list([z['text'] for z in _zl])})")
 c.write_chart({
     "id": CID,
     "title": (f"Senegal's special economic zones and investment incentives, from export zones to the "
@@ -140,7 +166,10 @@ c.write_chart({
     "sources": [BS["U2"], BS["W2"], BS["U1"], SRC_BCEAO_BOP]
                + ([SRC_SEZ_TAX, SRC_AFC_SEZ] if c.G19_STATUS != "rejected" else []),
     "note": (f"Most terms are from the {BS['W2']['short']}, so they describe the rules in {BS['W2']['year']}. "
-             f"No approved source names today's zones or measures how much foreign investment they hold. The only "
+             f"That review gives the zones' terms but no count of zone firms, jobs, exports or investment. Of the "
+             f"numbers of firms, jobs or exports and the CFAF amounts in its Senegal annex, {zone_numbers_txt}. Its "
+             f"table of tax exemptions ({EXM['table']}, {EX['first_year']} to {EX['last_year']}) has no line for the "
+             f"zones. No approved source we hold measures FDI in the zones, in {BS['W2']['year']} or since. The only "
              f"sector data on FDI are the BCEAO's {sy} net inflows, which section 6 charts: hydrocarbons and mining "
              f"took {c.pct(res_share, 0)} and industry {c.pct(ind_share, 0)}, with {c.pct(100 - named_share, 0)} not "
              f"broken down. The domestic-sales tax, the export-threshold rule and the AfCFTA rule come from official "
@@ -148,7 +177,8 @@ c.write_chart({
     "takeaway": (f"Senegal has offered export zones since the {v('zones_1970s', 'decade')}s and replaced its "
                  f"one-zone {v('zesi', 'year')} scheme with a broader zone law in {law_month} (a "
                  f"{v('sez_incentives', 'cit')}% corporate tax and duty-free inputs for up to "
-                 f"{v('sez_incentives', 'years')} years). No approved source measures FDI in the zones. In {sy}, "
+                 f"{v('sez_incentives', 'years')} years). No approved source counts the firms in the zones or measures "
+                 f"their FDI. In {sy}, "
                  f"{c.names_list([k.lower() for k in non_target])}, none of them on the zone law's target list, took "
                  f"{c.pct(non_target_share, 0)} of net FDI inflows and industry {c.pct(ind_share, 0)}, so the zones "
                  f"cannot have been the main destination of foreign investment."),
@@ -272,6 +302,11 @@ facts = {
             "zesi_year": v("zesi", "year"), "law": law, "law_month": law_month, "law_date_official": law_date_official,
             "sectors": v("sez_law", "sectors"), "incentive_years": v("sez_incentives", "years"),
             "cit": v("sez_incentives", "cit"), "diass": BF["diass"]["values"], "domestic_tax": tax_dom,
+            "efe_reexport": EFE["values"]["pct"], "efe_reexport_para": EFE["para"],
+            "exemptions": {k: EX[k] for k in ("first_year", "last_year", "last_total", "last_pct_revenue",
+                                              "last_mining", "mining_share_last", "peak_year", "peak_total")},
+            "exemptions_para": EXM["para"], "exemptions_table": EXM["table"],
+            "zone_numbers_scanned": ZC["values"]["numbers_checked"], "zone_linked_numbers": ZC["values"]["zone_linked"],
             "code_2025": v("code_2025", "year"), "apix_days": BF["apix_days"]["values"],
             "fdi_sector_year": sy, "fdi_resource_share": res_share, "fdi_industry_share": ind_share,
             "fdi_non_target": non_target, "fdi_non_target_share": non_target_share,

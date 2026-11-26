@@ -22,7 +22,6 @@ MANIFEST = ROOT / "data" / "MANIFEST.csv"
 
 FOCUS = "SEN"
 START_YEAR = 2003  # G1.5: Senegal's BACI series start in 2003 (2002 is incomplete)
-FRAME_YEARS = [2003, 2008, 2013, 2018, 2023, 2024]
 FUEL_HS2 = "27"
 
 RCA_FORMULA = (
@@ -31,20 +30,38 @@ RCA_FORMULA = (
     "revealed comparative advantage."
 )
 
-def baci_world_gap_pct(year: int) -> float:
-    """How far BACI's world exports in `year` fall below WDI's WTO-based world merchandise exports
-    (TX.VAL.MRCH.CD.WT, WLD), in percent. Computed from data/clean so the 2024 caveat traces to files
-    (it used to be typed in from the BACI data-pull report)."""
+def baci_world_gaps() -> pd.Series:
+    """How far BACI's world exports fall below WDI's WTO-based world merchandise exports (TX.VAL.MRCH.CD.WT, WLD),
+    in percent, for every BACI year from START_YEAR. Computed from data/clean so the provisional-year caveat traces
+    to files (it used to be typed in from the BACI data-pull report)."""
     baci = pd.read_csv(CLEAN / "trade_world_hs2_world_totals.csv", dtype={"hs2": str})
-    baci_usd = 1000 * float(baci.loc[baci["year"] == year, "export_value_kusd"].sum())
+    baci_usd = 1000 * baci[baci["year"] >= START_YEAR].groupby("year")["export_value_kusd"].sum()
     wdi = pd.read_csv(CLEAN / "macro_trade.csv", usecols=["iso3", "year", "indicator_code", "value"])
-    row = wdi[(wdi["iso3"] == "WLD") & (wdi["year"] == year) & (wdi["indicator_code"] == "TX.VAL.MRCH.CD.WT")]
-    return 100 * (1 - baci_usd / float(row["value"].iloc[0]))
+    wdi = wdi[(wdi["iso3"] == "WLD") & (wdi["indicator_code"] == "TX.VAL.MRCH.CD.WT")].set_index("year")["value"]
+    gaps = 100 * (1 - baci_usd / wdi.reindex(baci_usd.index))
+    if gaps.isna().any():
+        raise ValueError("WDI world merchandise exports are missing for a BACI year")
+    return gaps.sort_index()
 
 
-NOTE_2024 = (
-    f"2024 is the newest and least complete BACI year (world exports {baci_world_gap_pct(2024):.1f}% below "
-    "WDI's WTO-based total), so treat 2024 values as provisional."
+def baci_world_gap_pct(year: int) -> float:
+    return float(baci_world_gaps().loc[year])
+
+
+_GAPS = baci_world_gaps()
+# Newest BACI year, read from the world totals (it used to be typed as a literal in every section 4 script).
+BACI_LATEST = int(_GAPS.index.max())
+# The notes call it "the newest and least complete BACI year". Stop the build if the data stop supporting that.
+if int(_GAPS.idxmax()) != BACI_LATEST:
+    raise ValueError(f"the newest BACI year {BACI_LATEST} is not the least complete one ({int(_GAPS.idxmax())} is): reword NOTE_LATEST")
+# Reference year for cross-country comparisons: the year before the newest, which CEPII still revises (settled in Wave 1).
+BACI_LATEST_COMPLETE = BACI_LATEST - 1
+# Heatmap slider: every fifth year from START_YEAR to the reference year, plus the newest year for the oil effect.
+FRAME_YEARS = list(range(START_YEAR, BACI_LATEST_COMPLETE + 1, 5)) + [BACI_LATEST]
+
+NOTE_LATEST = (
+    f"{BACI_LATEST} is the newest and least complete BACI year (world exports {_GAPS.loc[BACI_LATEST]:.1f}% below "
+    f"WDI's WTO-based total), so treat {BACI_LATEST} values as provisional."
 )
 
 RENTS_CODE = "NY.GDP.TOTL.RT.ZS"  # WDI total natural resources rents, % of GDP
@@ -63,6 +80,54 @@ def rents_last_year() -> int:
     if last != int(d["year"].max()):
         raise ValueError(f"Senegal's rents end in {last} but the series runs to {int(d['year'].max())}: reword the notes")
     return last
+
+
+PWT_KL_CODE = "PWT.cn_per_emp"  # PWT capital stock at current PPPs per person engaged, the cross-country level measure
+
+
+def pwt_latest_year() -> int:
+    """Newest PWT year with capital per worker for Senegal in data/clean/macro_pwt.csv (it used to be typed).
+
+    Stops the build if PWT runs later for other economies, because the endowment charts would then compare years.
+    """
+    d = pd.read_csv(CLEAN / "macro_pwt.csv", usecols=["iso3", "year", "indicator_code", "value"])
+    d = d[(d["indicator_code"] == PWT_KL_CODE) & d["value"].notna()]
+    last = int(d.loc[d["iso3"] == FOCUS, "year"].max())
+    if last != int(d["year"].max()):
+        raise ValueError(f"Senegal's PWT capital per worker ends in {last} but PWT runs to {int(d['year'].max())}")
+    return last
+
+
+FIRST_OIL_FILE = "data/raw/bceao/T1.6/bceao_bdp_peg_senegal_2024.pdf"  # BCEAO report quoted by the timeline event
+
+
+def first_oil_year() -> int:
+    """Year oil production started at Sangomar, from the dated 'First oil' event in data/clean/t16_timeline_events.csv.
+
+    The event's quote was checked against the BCEAO report in FIRST_OIL_FILE by the T1.6 cleaner. The s4-resource-rents
+    note used to type this year.
+    """
+    ev = pd.read_csv(CLEAN / "t16_timeline_events.csv", keep_default_na=False)
+    row = ev[ev["label"].str.startswith("First oil")]
+    if len(row) != 1:
+        raise ValueError(f"t16_timeline_events.csv has {len(row)} 'First oil' events, expected one")
+    if FIRST_OIL_FILE not in str(row["raw_files"].iloc[0]):
+        raise ValueError("the 'First oil' event no longer cites the BCEAO report named in FIRST_OIL_FILE")
+    return int(row["year"].iloc[0])
+
+
+def lecture_text(concept_prefix: str, section: str = "4") -> str:
+    """Month, day and year (as in the gravity notes) of the config/class_links.json entry of `section` whose concept
+    starts with concept_prefix.
+
+    Lecture dates used to be typed in the notes and takeaways. G1.11: Cayden corrects class dates in that file.
+    """
+    links = json.loads((CONFIG / "class_links.json").read_text(encoding="utf-8"))
+    hits = sorted({x["lecture_date"] for x in links if str(x.get("section")) == section and x["concept"].startswith(concept_prefix)})
+    if len(hits) != 1:
+        raise ValueError(f"class_links.json: {len(hits)} lecture dates for section {section}, concept '{concept_prefix}'")
+    d = pd.Timestamp(hits[0])
+    return f"{d.strftime('%b')} {d.day} {d.year}"
 
 
 # ----------------------------------------------------------------------------
@@ -93,10 +158,15 @@ def country_names(peers: dict | None = None) -> dict[str, str]:
 
 
 def load_regions() -> pd.DataFrame:
-    """World Bank economies only (aggregates dropped). Namibia's ISO2 is 'NA'."""
+    """World Bank economies only: not an aggregate and assigned to a World Bank region. Namibia's ISO2 is 'NA'.
+
+    regions.csv also lists codes that turn up in BACI or PWT but are not World Bank economies (no region, for
+    example Anguilla, Cook Islands, Montserrat, Niue and Taiwan). They are dropped here, so every "of N" in
+    section 4 counts World Bank economies, as the notes say (verify-report M2).
+    """
     reg = pd.read_csv(CLEAN / "regions.csv", keep_default_na=False)
     reg["is_aggregate"] = reg["is_aggregate"].astype(str)
-    return reg[reg["is_aggregate"] == "0"].copy()
+    return reg[(reg["is_aggregate"] == "0") & (reg["region"] != "")].copy()
 
 
 def ssa_codes(reg: pd.DataFrame | None = None) -> set[str]:
@@ -335,6 +405,13 @@ def src_regions() -> dict:
     return source_from_manifest(
         "data/raw/wdi/country_metadata.json",
         "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+    )
+
+
+def src_first_oil() -> dict:
+    return source_from_manifest(
+        FIRST_OIL_FILE,
+        "BCEAO, Balance des paiements et position extérieure globale du Sénégal 2024 (date of first oil at Sangomar)",
     )
 
 

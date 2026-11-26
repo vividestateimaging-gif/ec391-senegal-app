@@ -17,6 +17,22 @@
    "export": "60"
   },
   "domestic_tax": "3",
+  "efe_reexport": 80,
+  "efe_reexport_para": "3.4",
+  "exemptions": {
+   "first_year": 2009,
+   "last_year": 2013,
+   "last_total": 64.0,
+   "last_pct_revenue": 4.8,
+   "last_mining": 41.0,
+   "mining_share_last": 64.0625,
+   "peak_year": 2012,
+   "peak_total": 122.1
+  },
+  "exemptions_para": "3.44",
+  "exemptions_table": "Table 3.3",
+  "zone_numbers_scanned": 95,
+  "zone_linked_numbers": 2,
   "code_2025": "2025",
   "apix_days": {
    "code_days": "10",

@@ -4,17 +4,21 @@
     "rents": 2021,
     "trade": 2024
   },
+  "pwt_not_wb": [
+    "Montserrat",
+    "Taiwan, China"
+  ],
   "capital_per_worker": {
     "SEN": 39760.0,
     "CIV": 40246.0,
     "GHA": 46135.0,
     "MLI": 13542.0,
     "SSA_median": 35283.0,
-    "World_median": 213172.0
+    "World_median": 199425.0
   },
   "capital_per_worker_rank": {
-    "global": 147,
-    "global_n": 175,
+    "global": 145,
+    "global_n": 173,
     "regional": 21,
     "regional_n": 45
   },
@@ -27,19 +31,19 @@
     "World_median": 2.86
   },
   "human_capital_rank": {
-    "global": 135,
-    "global_n": 145,
+    "global": 134,
+    "global_n": 144,
     "regional": 27,
     "regional_n": 37
   },
   "medians_n": {
-    "n_kl": 175,
+    "n_kl": 173,
     "n_kl_ssa": 45,
-    "n_hc": 145,
+    "n_hc": 144,
     "n_hc_ssa": 37
   },
   "kl_ratio_to_ssa_median": 1.13,
-  "kl_ratio_to_world_median": 0.19,
+  "kl_ratio_to_world_median": 0.2,
   "kl_vs_peers": {
     "CIV": 0.99,
     "GHA": 0.86,
@@ -53,34 +57,34 @@
   },
   "abundance_ratios": {
     "SEN": {
-      "Labour (persons engaged)": 4.54,
+      "Labour (persons engaged)": 4.52,
       "Physical capital (capital stock)": 0.84,
-      "Human capital (hc x persons engaged)": 2.9
+      "Human capital (hc x persons engaged)": 2.89
     },
     "CIV": {
-      "Labour (persons engaged)": 2.85,
+      "Labour (persons engaged)": 2.84,
       "Physical capital (capital stock)": 0.54,
-      "Human capital (hc x persons engaged)": 1.85
+      "Human capital (hc x persons engaged)": 1.84
     },
     "GHA": {
-      "Labour (persons engaged)": 2.74,
+      "Labour (persons engaged)": 2.73,
       "Physical capital (capital stock)": 0.59,
-      "Human capital (hc x persons engaged)": 2.71
+      "Human capital (hc x persons engaged)": 2.7
     },
     "MLI": {
-      "Labour (persons engaged)": 5.41,
+      "Labour (persons engaged)": 5.38,
       "Physical capital (capital stock)": 0.34,
-      "Human capital (hc x persons engaged)": 2.98
+      "Human capital (hc x persons engaged)": 2.97
     },
     "SSF": {
-      "Labour (persons engaged)": 4.04,
+      "Labour (persons engaged)": 4.01,
       "Physical capital (capital stock)": 0.95,
-      "Human capital (hc x persons engaged)": 2.96
+      "Human capital (hc x persons engaged)": 2.95
     }
   },
   "abundance_n": {
-    "labour_capital": 175,
-    "human_capital": 144
+    "labour_capital": 173,
+    "human_capital": 143
   },
   "ho_flags": {
     "labour_abundant": true,
@@ -121,7 +125,7 @@
   },
   "fuel_share_rank": {
     "global": 40,
-    "global_n": 212,
+    "global_n": 208,
     "regional": 10,
     "regional_n": 48
   },

@@ -24,8 +24,8 @@
         46135.0,
         13542.0,
         35283.0,
-        213172.0,
-        "147 of 175",
+        199425.0,
+        "145 of 173",
         "21 of 45"
       ],
       [
@@ -36,16 +36,16 @@
         1.48,
         1.91,
         2.86,
-        "135 of 145",
+        "134 of 144",
         "27 of 37"
       ],
       [
         "Labour abundance ratio, 2023",
-        4.54,
-        2.85,
-        2.74,
-        5.41,
-        4.04,
+        4.52,
+        2.84,
+        2.73,
+        5.38,
+        4.01,
         1.0,
         null,
         null
@@ -63,11 +63,11 @@
       ],
       [
         "Human capital abundance ratio, 2023",
-        2.9,
-        1.85,
-        2.71,
-        2.98,
-        2.96,
+        2.89,
+        1.84,
+        2.7,
+        2.97,
+        2.95,
         1.0,
         null,
         null
@@ -91,7 +91,7 @@
         10.1,
         4.2,
         5.1,
-        "40 of 212",
+        "40 of 208",
         "10 of 48"
       ],
       [
@@ -134,8 +134,8 @@
       "retrieved": "2026-11-07"
     }
   ],
-  "note": "Abundance ratios = country share of the world supply of the factor divided by its share of world GDP (her second measure), computed over the World Bank economies with PWT data, so the World column is 1 by construction and the Sub-Saharan Africa column treats the region as one economy. Medians (capital per worker, human capital, fuel share) and WDI aggregates (rents, literacy) fill the other region and world cells. Fuel share ranks are among the 212 World Bank economies exporting in 2024. Literacy ranks use each economy's latest value from 2016 on (119 economies). 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.",
-  "takeaway": "Senegal is labour-abundant (labour ratio 4.5) and capital-scarce (capital ratio 0.84), with capital per worker ranked 147 of 175 worldwide. Its resource rents were modest before oil (4.4% of GDP, rank 33 of 46 in the region), but fuels reached 31% of exports in 2024, rank 10 of 48 in Sub-Saharan Africa.",
+  "note": "Abundance ratios = country share of the world supply of the factor divided by its share of world GDP (her second measure), computed over the World Bank economies with PWT data, so the World column is 1 by construction and the Sub-Saharan Africa column treats the region as one economy. Medians (capital per worker, human capital, fuel share) and WDI aggregates (rents, literacy) fill the other region and world cells. Fuel share ranks are among the 208 World Bank economies exporting in 2024. Literacy ranks use each economy's latest value from 2016 on (119 economies). 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.",
+  "takeaway": "Senegal is labour-abundant (labour ratio 4.5) and capital-scarce (capital ratio 0.84), with capital per worker ranked 145 of 173 worldwide. Its resource rents were modest before oil (4.4% of GDP, rank 33 of 46 in the region), but fuels reached 31% of exports in 2024, rank 10 of 48 in Sub-Saharan Africa.",
   "rubric_rows": [
     "4.3",
     "4.4"
