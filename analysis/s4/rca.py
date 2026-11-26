@@ -333,7 +333,7 @@ def main() -> None:
             "title": f"RCA by broad product group, {LATEST_COMPLETE}",
             "subtitle": "Senegal, its peers and Sub-Saharan Africa as a whole. Pick other West African countries with the switcher.",
             "type": "bar",
-            "x_label": "Broad product group (HS 2002 chapters grouped as in config/product_groups.csv)",
+            "x_label": "Broad product group (HS 2002 chapters grouped by sector, listed in the note)",
             "y_label": "Balassa RCA index (1 = same share as the world)",
             "units": "RCA index",
             "peer_switcher": True,

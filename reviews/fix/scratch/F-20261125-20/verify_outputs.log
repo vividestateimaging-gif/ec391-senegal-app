@@ -1,0 +1,359 @@
+==============================================================================
+s4-abundance-ratios | bar | Factor abundance, 2023: share of world factor supply over share of world GDP
+  x_label: Factor | y_label: (Country share of world factor) / (country share of world GDP), ratio
+  units: ratio (1 = same share of the factor as of world GDP) | rubric_rows: ['4.3', '4.4'] | script: analysis/s4/endowments.py
+  source: Penn World Table 11.0 (Feenstra, Inklaar and Timmer 2015), capital stock, employment, human capital, real GDP | https://dataverse.nl/api/access/datafile/554105 | 2026-11-07
+  source: World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+  takeaway: Senegal's share of the world's workers is 4.5 times its share of world GDP (2.9 times for education-weighted labour), but its share of the world's capital stock is only 0.84 times. By her measure it is labour-abundant and capital-scarce, like its peers, so Heckscher-Ohlin predicts exports of labour-intensive goods.
+  note: Her second abundance measure (lecture of Sep 29 2026): a country is abundant in a factor when its share of the world supply of that factor is larger than its share of world GDP. World = the 173 World Bank economies with PWT 2023 employment, capital and output data (143 for human capital). Capital = PWT capital stock at current PPPs (cn), GDP = output-side real GDP at current PPPs (cgdpo), human capital = PWT index hc (years of schooling and returns) times persons engaged.
+  peer_switcher: True
+  series: 'Senegal' iso3='SEN' n=3 x=[Labour (persons engaged) .. Human capital (hc x persons engaged)]
+  series: "Côte d'Ivoire" iso3='CIV' n=3 x=[Labour (persons engaged) .. Human capital (hc x persons engaged)]
+  series: 'Ghana' iso3='GHA' n=3 x=[Labour (persons engaged) .. Human capital (hc x persons engaged)]
+  series: 'Mali' iso3='MLI' n=3 x=[Labour (persons engaged) .. Human capital (hc x persons engaged)]
+  series: 'Benin' iso3='BEN' n=3 x=[Labour (persons engaged) .. Human capital (hc x persons engaged)]
+  series: 'Burkina Faso' iso3='BFA' n=3 x=[Labour (persons engaged) .. Human capital (hc x persons engaged)]
+  series: 'Guinea-Bissau' iso3='GNB' n=3 x=[Labour (persons engaged) .. Human capital (hc x persons engaged)]
+  series: 'Niger' iso3='NER' n=3 x=[Labour (persons engaged) .. Human capital (hc x persons engaged)]
+  series: 'Togo' iso3='TGO' n=3 x=[Labour (persons engaged) .. Human capital (hc x persons engaged)]
+  series: 'Cabo Verde' iso3='CPV' n=3 x=[Labour (persons engaged) .. Human capital (hc x persons engaged)]
+  series: 'The Gambia' iso3='GMB' n=3 x=[Labour (persons engaged) .. Human capital (hc x persons engaged)]
+  series: 'Guinea' iso3='GIN' n=3 x=[Labour (persons engaged) .. Human capital (hc x persons engaged)]
+  series: 'Liberia' iso3='LBR' n=3 x=[Labour (persons engaged) .. Human capital (hc x persons engaged)]
+  series: 'Nigeria' iso3='NGA' n=3 x=[Labour (persons engaged) .. Human capital (hc x persons engaged)]
+  series: 'Sierra Leone' iso3='SLE' n=3 x=[Labour (persons engaged) .. Human capital (hc x persons engaged)]
+  series: 'Sub-Saharan Africa (45 economies combined)' iso3='SSF' n=3 x=[Labour (persons engaged) .. Human capital (hc x persons engaged)]
+==============================================================================
+s4-capital-per-worker-trend | line | Capital deepening: capital per worker, index 2003 = 100
+  x_label: Year | y_label: Capital stock per person engaged, index (2003 = 100)
+  units: index, 2003 = 100 | rubric_rows: ['4.3', '4.2'] | script: analysis/s4/endowments.py
+  source: Penn World Table 11.0 (Feenstra, Inklaar and Timmer 2015), capital stock, employment, human capital, real GDP | https://dataverse.nl/api/access/datafile/554105 | 2026-11-07
+  takeaway: Senegal's capital per worker rose +69% between 2003 and 2023 (Côte d'Ivoire +101%, Ghana +42%, Mali +166%). The economy is deepening its capital, but from a low base, so its revealed advantages have stayed in resource-based goods.
+  note: Built from PWT capital stock at constant 2021 national prices per person engaged (PWT.rnna_per_emp), the variable PWT recommends for change over time within a country. Each line is indexed to its own 2003 value, so the chart compares growth rates, not levels (levels are in the bar chart). Heckscher-Ohlin links a rising capital-labour ratio to a shift toward capital-intensive exports.
+  peer_switcher: True
+  series: 'Senegal' iso3='SEN' n=21 x=[2003 .. 2023]
+  series: "Côte d'Ivoire" iso3='CIV' n=21 x=[2003 .. 2023]
+  series: 'Ghana' iso3='GHA' n=21 x=[2003 .. 2023]
+  series: 'Mali' iso3='MLI' n=21 x=[2003 .. 2023]
+  series: 'Benin' iso3='BEN' n=21 x=[2003 .. 2023]
+  series: 'Burkina Faso' iso3='BFA' n=21 x=[2003 .. 2023]
+  series: 'Guinea-Bissau' iso3='GNB' n=21 x=[2003 .. 2023]
+  series: 'Niger' iso3='NER' n=21 x=[2003 .. 2023]
+  series: 'Togo' iso3='TGO' n=21 x=[2003 .. 2023]
+  series: 'Cabo Verde' iso3='CPV' n=21 x=[2003 .. 2023]
+  series: 'The Gambia' iso3='GMB' n=21 x=[2003 .. 2023]
+  series: 'Guinea' iso3='GIN' n=21 x=[2003 .. 2023]
+  series: 'Liberia' iso3='LBR' n=21 x=[2003 .. 2023]
+  series: 'Nigeria' iso3='NGA' n=21 x=[2003 .. 2023]
+  series: 'Sierra Leone' iso3='SLE' n=21 x=[2003 .. 2023]
+==============================================================================
+s4-capital-per-worker | bar | Capital per worker, 2023: Senegal, peers, region and world
+  x_label: Measure (one bar per economy, pick others with the switcher) | y_label: Capital stock per person engaged, 2021 US$ at current PPPs
+  units: 2021 US$ per worker (PPP) | rubric_rows: ['4.3'] | script: analysis/s4/endowments.py
+  source: Penn World Table 11.0 (Feenstra, Inklaar and Timmer 2015), capital stock, employment, human capital, real GDP | https://dataverse.nl/api/access/datafile/554105 | 2026-11-07
+  source: World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+  takeaway: Senegal's 39,760 US$ of capital per worker is 0.20 times the world median and 1.13 times the Sub-Saharan median. It ranks 145 of 173 economies worldwide and 21 of 45 in Sub-Saharan Africa, close to Côte d'Ivoire and below Ghana, well above Mali.
+  note: Her first abundance measure: a factor per worker. Capital per worker = PWT capital stock at current PPPs (cn) divided by persons engaged (emp), the ratio saved in our clean data as PWT.cn_per_emp, which is the PWT variable meant for comparing levels across countries in one year. Medians are over the 173 World Bank economies with 2023 data (45 in Sub-Saharan Africa). PWT also covers Montserrat and Taiwan, China, which are not World Bank economies and are left out of the medians and ranks. Rank 1 = highest capital per worker.
+  peer_switcher: True
+  rank: {'global': 145, 'global_n': 173, 'regional': 21, 'regional_n': 45, 'year': 2023, 'index': 'capital per worker (PWT 11.0, 1 = most capital per worker)'}
+  series: 'Senegal' iso3='SEN' n=1 x=[Capital per worker, 2023 .. Capital per worker, 2023]
+  series: "Côte d'Ivoire" iso3='CIV' n=1 x=[Capital per worker, 2023 .. Capital per worker, 2023]
+  series: 'Ghana' iso3='GHA' n=1 x=[Capital per worker, 2023 .. Capital per worker, 2023]
+  series: 'Mali' iso3='MLI' n=1 x=[Capital per worker, 2023 .. Capital per worker, 2023]
+  series: 'Benin' iso3='BEN' n=1 x=[Capital per worker, 2023 .. Capital per worker, 2023]
+  series: 'Burkina Faso' iso3='BFA' n=1 x=[Capital per worker, 2023 .. Capital per worker, 2023]
+  series: 'Guinea-Bissau' iso3='GNB' n=1 x=[Capital per worker, 2023 .. Capital per worker, 2023]
+  series: 'Niger' iso3='NER' n=1 x=[Capital per worker, 2023 .. Capital per worker, 2023]
+  series: 'Togo' iso3='TGO' n=1 x=[Capital per worker, 2023 .. Capital per worker, 2023]
+  series: 'Cabo Verde' iso3='CPV' n=1 x=[Capital per worker, 2023 .. Capital per worker, 2023]
+  series: 'The Gambia' iso3='GMB' n=1 x=[Capital per worker, 2023 .. Capital per worker, 2023]
+  series: 'Guinea' iso3='GIN' n=1 x=[Capital per worker, 2023 .. Capital per worker, 2023]
+  series: 'Liberia' iso3='LBR' n=1 x=[Capital per worker, 2023 .. Capital per worker, 2023]
+  series: 'Nigeria' iso3='NGA' n=1 x=[Capital per worker, 2023 .. Capital per worker, 2023]
+  series: 'Sierra Leone' iso3='SLE' n=1 x=[Capital per worker, 2023 .. Capital per worker, 2023]
+  series: 'Sub-Saharan Africa median (45 economies)' iso3='SSF' n=1 x=[Capital per worker, 2023 .. Capital per worker, 2023]
+  series: 'World median (173 economies)' iso3='WLD' n=1 x=[Capital per worker, 2023 .. Capital per worker, 2023]
+==============================================================================
+s4-chapter-detail | table | What is inside Senegal's main RCA chapters, 2023
+  units: RCA index and % shares | rubric_rows: ['4.1', '4.4'] | script: analysis/s4/rca.py
+  source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | 2026-11-07
+  source: CEPII BACI documentation page | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | 2026-11-07
+  takeaway: Each chapter-level advantage is really one or two products: cement is 47% of chapter 25, frozen fish is 56% of chapter 03, prepared or preserved fish is 64% of chapter 16, phosphoric acid is 99% of chapter 28, refined petroleum products is 97% of chapter 27. The manufacturing entry, chapter 67, is 99% wigs and other articles of human hair, a niche at 1.2% of exports.
+  note: For each chapter in Senegal's top five by RCA or by export weight, the four-digit HS 2002 heading with the largest export value and its weight inside the chapter, from the BACI HS4 file. Heading names are shortened from the HS wording. This is what the chapter-level RCA actually stands for: for example chapter 28 is almost entirely phosphoric acid, not a broad chemicals industry.
+  columns: ['HS chapter', 'RCA 2023', "Chapter share of Senegal's exports (%)", 'Leading 4-digit heading', "Heading's share of the chapter (%)"]
+    ['HS 67 Feathers, artificial flowers, hair articles', 31.53, 1.2, 'HS 6704 wigs and other articles of human hair', 99.2]
+    ['HS 25 Salt, stone, cement, phosphates', 17.02, 6.0, 'HS 2523 cement', 46.6]
+    ['HS 03 Fish and seafood', 14.92, 8.6, 'HS 0303 frozen fish', 55.9]
+    ['HS 16 Prepared meat and fish', 9.88, 2.7, 'HS 1604 prepared or preserved fish', 63.6]
+    ['HS 28 Inorganic chemicals (phosphoric acid)', 9.81, 8.4, 'HS 2809 phosphoric acid', 98.7]
+    ['HS 27 Mineral fuels and oils', 1.3, 18.7, 'HS 2710 refined petroleum products', 96.9]
+    ['HS 71 Gold, precious stones', 4.31, 17.9, 'HS 7108 gold, unwrought or semi-manufactured', 99.7]
+    ['HS 12 Oil seeds (groundnuts)', 4.48, 3.0, 'HS 1202 groundnuts (peanuts)', 92.9]
+    ['HS 26 Ores, slag and ash', 3.08, 4.8, 'HS 2614 titanium ores (ilmenite)', 60.8]
+==============================================================================
+s4-endowments-table | table | Endowment scorecard: is Senegal labour-abundant, capital-abundant or resource-rich?
+  units: mixed, stated in each row (ranks: 1 = highest value) | rubric_rows: ['4.3', '4.4'] | script: analysis/s4/endowments.py
+  source: Penn World Table 11.0 (Feenstra, Inklaar and Timmer 2015), capital stock, employment, human capital, real GDP | https://dataverse.nl/api/access/datafile/554105 | 2026-11-07
+  source: World Bank WDI, NY.GDP.TOTL.RT.ZS (total natural resources rents, % of GDP) | https://api.worldbank.org/v2/en/indicator/NY.GDP.TOTL.RT.ZS?downloadformat=csv&source=2 | 2026-11-07
+  source: World Bank WDI, SE.ADT.LITR.ZS (adult literacy rate) | https://api.worldbank.org/v2/en/indicator/SE.ADT.LITR.ZS?downloadformat=csv&source=2 | 2026-11-07
+  source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | 2026-11-07
+  source: World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+  takeaway: Senegal is labour-abundant (labour ratio 4.5) and capital-scarce (capital ratio 0.84), with capital per worker ranked 145 of 173 worldwide. Its resource rents were modest before oil (4.4% of GDP, rank 33 of 46 in the region), but fuels reached 31% of exports in 2024, rank 10 of 48 in Sub-Saharan Africa.
+  note: Abundance ratios = country share of the world supply of the factor divided by its share of world GDP (her second measure), computed over the World Bank economies with PWT data, so the World column is 1 by construction and the Sub-Saharan Africa column treats the region as one economy. Medians (capital per worker, human capital, fuel share) and WDI aggregates (rents, literacy) fill the other region and world cells. Fuel share ranks are among the 208 World Bank economies exporting in 2024. Literacy ranks use each economy's latest value from 2016 on (119 economies). 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.
+  columns: ['Endowment measure', 'Senegal', "Côte d'Ivoire", 'Ghana', 'Mali', 'Sub-Saharan Africa', 'World', 'Senegal rank, world', 'Senegal rank, Sub-Saharan Africa']
+    ['Capital per worker, 2023 (2021 US$, PPP)', 39760.0, 40246.0, 46135.0, 13542.0, 35283.0, 199425.0, '145 of 173', '21 of 45']
+    ['Human capital index, 2023 (PWT hc)', 1.72, 1.74, 2.66, 1.48, 1.91, 2.86, '134 of 144', '27 of 37']
+    ['Labour abundance ratio, 2023', 4.52, 2.84, 2.73, 5.38, 4.01, 1.0, None, None]
+    ['Capital abundance ratio, 2023', 0.84, 0.54, 0.59, 0.34, 0.95, 1.0, None, None]
+    ['Human capital abundance ratio, 2023', 2.89, 1.84, 2.7, 2.97, 2.95, 1.0, None, None]
+    ['Natural resource rents, 2021 (% of GDP)', 4.4, 4.7, 13.3, 18.4, 10.0, 3.1, '73 of 197', '33 of 46']
+    ['Fuel (HS 27) share of goods exports, 2024 (%)', 31.0, 12.3, 26.5, 10.1, 4.2, 5.1, '40 of 208', '10 of 48']
+    ['Adult literacy, % (latest year)', '50 (2023)', '50 (2021)', '76 (2021)', '36 (2024)', '69 (2024)', '88 (2024)', '110 of 119', '31 of 39']
+==============================================================================
+s4-fuel-share | line | Fuels (HS 27) as a share of goods exports, 2003 to 2024
+  x_label: Year | y_label: HS 27 exports / total goods exports, %
+  units: percent of goods exports | rubric_rows: ['4.3', '4.2'] | script: analysis/s4/rca.py
+  source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | 2026-11-07
+  source: CEPII BACI documentation page | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | 2026-11-07
+  takeaway: Fuels went from 19% of Senegal's exports in 2023 to 31% in 2024, far above the world's 13%, with crude oil now almost as large as the refinery's products.
+  note: Before 2024 Senegal's fuel exports were refined products from the Dakar refinery (HS 2710), made from imported crude, plus small amounts of crude. In 2024 crude oil (HS 2709) reached 919 million US$ from 18 million in 2023. WDI resource rents stop in 2021, so this share is the trade-based resource indicator for later years. Shares are rounded to one decimal, so 0 means fuels were absent or under 0.05% of the economy's exports that year (9 points among the countries in the switcher had no fuel exports at all). A gap means the economy has no exports in BACI that year. 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.
+  peer_switcher: True
+  series: 'Senegal' iso3='SEN' n=22 x=[2003 .. 2024]
+  series: "Côte d'Ivoire" iso3='CIV' n=22 x=[2003 .. 2024]
+  series: 'Ghana' iso3='GHA' n=22 x=[2003 .. 2024]
+  series: 'Mali' iso3='MLI' n=22 x=[2003 .. 2024]
+  series: 'Benin' iso3='BEN' n=22 x=[2003 .. 2024]
+  series: 'Burkina Faso' iso3='BFA' n=22 x=[2003 .. 2024]
+  series: 'Guinea-Bissau' iso3='GNB' n=22 x=[2003 .. 2024]
+  series: 'Niger' iso3='NER' n=22 x=[2003 .. 2024]
+  series: 'Togo' iso3='TGO' n=22 x=[2003 .. 2024]
+  series: 'Cabo Verde' iso3='CPV' n=22 x=[2003 .. 2024]
+  series: 'The Gambia' iso3='GMB' n=22 x=[2003 .. 2024]
+  series: 'Guinea' iso3='GIN' n=22 x=[2003 .. 2024]
+  series: 'Liberia' iso3='LBR' n=22 x=[2003 .. 2024]
+  series: 'Nigeria' iso3='NGA' n=22 x=[2003 .. 2024]
+  series: 'Sierra Leone' iso3='SLE' n=22 x=[2003 .. 2024]
+  series: 'Sub-Saharan Africa (48 BACI exporters combined)' iso3='SSF' n=22 x=[2003 .. 2024]
+  series: 'World' iso3='WLD' n=22 x=[2003 .. 2024]
+==============================================================================
+s4-rca-broad-groups | bar | RCA by broad product group, 2023
+  x_label: Broad product group (HS 2002 chapters grouped by sector, listed in the note) | y_label: Balassa RCA index (1 = same share as the world)
+  units: RCA index | rubric_rows: ['4.1'] | script: analysis/s4/rca.py
+  source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | 2026-11-07
+  source: CEPII BACI documentation page | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | 2026-11-07
+  source: WITS product metadata (HS sector groups), used for config/product_groups.csv | https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSector.xlsx | 2026-11-07
+  source: UNCTADstat product groups (SITC Rev. 3), basis of the commodity vs manufacture split | https://unctadstat.unctad.org/EN/Classifications/DimSitcRev3Products_DsibSpecialGroupings_Hierarchy.pdf | 2026-11-07
+  takeaway: In 2023 Senegal has a revealed comparative advantage in Agriculture and food, Fish, Fuels and mining, Chemicals (RCA 2.2, 14.9, 2.3, 1.1) and none in Manufacturing (RCA 0.23).
+  note: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. Groups from config/product_groups.csv: Agriculture and food (HS 01-02, 04-24), Fish (HS 03), Fuels and mining (HS 25-27, 71), Chemicals (HS 28-38), Manufacturing (HS 39-70, 72-76, 78-96), Other (HS 97). Gold (HS 71) is counted as a primary commodity after UNCTAD. 2023 is the latest complete BACI year. The Sub-Saharan Africa bar treats all 48 Sub-Saharan exporters in BACI as one economy. Inside manufacturing, Senegal's RCA in the labour-intensive apparel and footwear chapters (HS 61, 62 and 64) was 0.06, 0.06 and 0.19 in 2023, together 0.3% of its exports.
+  peer_switcher: True
+  subtitle: Senegal, its peers and Sub-Saharan Africa as a whole. Pick other West African countries with the switcher.
+  series: 'Senegal' iso3='SEN' n=6 x=[Agriculture and food .. Other]
+  series: "Côte d'Ivoire" iso3='CIV' n=6 x=[Agriculture and food .. Other]
+  series: 'Ghana' iso3='GHA' n=6 x=[Agriculture and food .. Other]
+  series: 'Mali' iso3='MLI' n=6 x=[Agriculture and food .. Other]
+  series: 'Benin' iso3='BEN' n=6 x=[Agriculture and food .. Other]
+  series: 'Burkina Faso' iso3='BFA' n=6 x=[Agriculture and food .. Other]
+  series: 'Guinea-Bissau' iso3='GNB' n=6 x=[Agriculture and food .. Other]
+  series: 'Niger' iso3='NER' n=6 x=[Agriculture and food .. Other]
+  series: 'Togo' iso3='TGO' n=6 x=[Agriculture and food .. Other]
+  series: 'Cabo Verde' iso3='CPV' n=6 x=[Agriculture and food .. Other]
+  series: 'The Gambia' iso3='GMB' n=6 x=[Agriculture and food .. Other]
+  series: 'Guinea' iso3='GIN' n=6 x=[Agriculture and food .. Other]
+  series: 'Liberia' iso3='LBR' n=6 x=[Agriculture and food .. Other]
+  series: 'Nigeria' iso3='NGA' n=6 x=[Agriculture and food .. Other]
+  series: 'Sierra Leone' iso3='SLE' n=6 x=[Agriculture and food .. Other]
+  series: 'Sub-Saharan Africa (48 BACI exporters combined)' iso3='SSF' n=6 x=[Agriculture and food .. Other]
+==============================================================================
+s4-rca-fuels-effect | bar | Oil in the denominator: Senegal's non-fuel RCA with and without HS 27, 2024
+  x_label: HS 2002 chapter (Senegal's ten largest non-fuel export chapters) | y_label: Balassa RCA index (1 = same share as the world)
+  units: RCA index | rubric_rows: ['4.1', '4.2'] | script: analysis/s4/rca.py
+  source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | 2026-11-07
+  source: CEPII BACI documentation page | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | 2026-11-07
+  takeaway: First oil cut every non-fuel RCA by about 21% in 2024 purely through the denominator, against 5% in 2023. That is a 16% mechanical drop with no change in what Senegal's farms, boats or plants actually sell abroad.
+  note: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. Removing fuels drops HS 27 from Senegal's total and from the world total. For every non-fuel chapter the two bars differ by the same factor, (1 - Senegal's fuel share) / (1 - world fuel share) = 0.79 in 2024 and 0.95 in 2023. Fuels were 31.0% of Senegal's 2024 exports (crude oil HS 2709 13.5%, refined products HS 2710 17.2%) against 13.1% for the world. Senegal's non-fuel exports (every chapter except HS 27) were 4,866 million US$ in 2023 and 4,709 million in 2024. 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.
+  series: 'All products in the denominator' iso3=None n=10 x=[HS 71 Gold, precious stones .. HS 16 Prepared meat and fish]
+  series: "Fuels (HS 27) removed from Senegal's and the world's totals" iso3=None n=10 x=[HS 71 Gold, precious stones .. HS 16 Prepared meat and fish]
+==============================================================================
+s4-rca-heatmap | heatmap | Revealed comparative advantage by HS chapter, Senegal and peers
+  x_label: Country | y_label: HS 2002 chapter (RCA capped at 5 for colour)
+  units: RCA index (1 = same export share as the world) | rubric_rows: ['4.1', '4.2'] | script: analysis/s4/rca.py
+  source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | 2026-11-07
+  source: CEPII BACI documentation page | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | 2026-11-07
+  takeaway: Senegal's biggest export chapters with RCA above 1 in 2023 are HS 27 Mineral fuels and oils (RCA 1.3, 19% of exports), HS 71 Gold, precious stones (RCA 4.3, 18% of exports), HS 03 Fish and seafood (RCA 14.9, 9% of exports), HS 28 Inorganic chemicals (phosphoric acid) (RCA 9.8, 8% of exports). Its peers are far more concentrated: Côte d'Ivoire in HS 18 Cocoa (RCA 109, 29% of exports), Ghana in HS 18 Cocoa (RCA 28, 8% of exports), Mali in HS 71 Gold, precious stones (RCA 21, 87% of exports). None of the four has an advantage in machinery, electrical equipment or vehicles (HS 84, 85, 87).
+  note: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. Chapters shown: every chapter where Senegal, Côte d'Ivoire, Ghana, Mali has RCA of 1 or more and at least 1% of its exports in 2023, plus Senegal's ten largest export chapters in 2023 and 2024. The chart opens on 2023, the latest complete BACI year. Rows are sorted by Senegal's 2023 RCA. Cells showing 5 mean 5 or more, exact values are in the top-5 table. Exports are CEPII BACI mirror-reconciled values. 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.
+  year_slider: True
+  subtitle: Balassa RCA, 2003 to 2024 (use the slider). Colour centred on 1.
+  x: ['Senegal', "Côte d'Ivoire", 'Ghana', 'Mali']
+  y: ['HS 67 Feathers, artificial flowers, hair articles', 'HS 25 Salt, stone, cement, phosphates', 'HS 03 Fish and seafood', 'HS 16 Prepared meat and fish', 'HS 28 Inorganic chemicals (phosphoric acid)', 'HS 21 Misc. edible preparations', 'HS 08 Fruit and nuts', 'HS 12 Oil seeds (groundnuts)', 'HS 07 Vegetables', 'HS 71 Gold, precious stones', 'HS 26 Ores, slag and ash', 'HS 72 Iron and steel', 'HS 33 Perfumery, cosmetics', 'HS 27 Mineral fuels and oils', 'HS 74 Copper', 'HS 52 Cotton', 'HS 15 Animal and vegetable oils', 'HS 89 Ships and boats', 'HS 18 Cocoa', 'HS 40 Rubber', 'HS 01 Live animals']
+  zmid: 1 | frames: ['2003', '2008', '2013', '2018', '2023', '2024']
+  z range across frames: 0.0 to 5.0
+  (z differs from the last frame)
+==============================================================================
+s4-rca-senegal-trend | line | Senegal's RCA by broad product group, 2003 to 2024
+  x_label: Year | y_label: Balassa RCA index (1 = same share as the world)
+  units: RCA index | rubric_rows: ['4.2'] | script: analysis/s4/rca.py
+  source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | 2026-11-07
+  source: CEPII BACI documentation page | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | 2026-11-07
+  source: WITS product metadata (HS sector groups), used for config/product_groups.csv | https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSector.xlsx | 2026-11-07
+  source: UNCTADstat product groups (SITC Rev. 3), basis of the commodity vs manufacture split | https://unctadstat.unctad.org/EN/Classifications/DimSitcRev3Products_DsibSpecialGroupings_Hierarchy.pdf | 2026-11-07
+  takeaway: Between 2013 and 2023 Senegal's advantage rose in Fuels and mining, Chemicals and fell in Agriculture and food, Fish, Manufacturing. Manufacturing stayed far below 1 throughout (RCA 0.23 in 2023).
+  note: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. Same groups as the bar chart. The Fuels and mining line mixes refined petroleum from the Dakar refinery, phosphates, cement and gold until 2023, and adds crude oil (HS 2709) in 2024. 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.
+  series: 'Agriculture and food' iso3=None n=22 x=[2003 .. 2024]
+  series: 'Fish' iso3=None n=22 x=[2003 .. 2024]
+  series: 'Fuels and mining' iso3=None n=22 x=[2003 .. 2024]
+  series: 'Chemicals' iso3=None n=22 x=[2003 .. 2024]
+  series: 'Manufacturing' iso3=None n=22 x=[2003 .. 2024]
+==============================================================================
+s4-rca-shift-table | table | Where Senegal's comparative advantage moved, 2013 to 2023 (and 2024)
+  units: RCA index and % of Senegal's goods exports | rubric_rows: ['4.2'] | script: analysis/s4/rca.py
+  source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | 2026-11-07
+  source: CEPII BACI documentation page | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | 2026-11-07
+  takeaway: Senegal had 30 chapters above 1 in 2013 and 27 in 2023, covering 91% of its exports. New advantages: HS 26 Ores, slag and ash, HS 69 Ceramics, HS 27 Mineral fuels and oils. Lost: HS 15 Animal and vegetable oils, HS 41 Raw hides and leather, HS 10 Cereals, HS 89 Ships and boats.
+  note: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. Lists every chapter with RCA above 1 in 2013, 2023 or 2024 that reached at least 0.5% of Senegal's exports in one of those years (7 niche chapters left out). Direction: Rising if RCA grew by a quarter or more, Falling if it lost a fifth or more, otherwise Stable. New advantage and Advantage lost mark crossings of the 1 line. 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.
+  columns: ['HS chapter', 'RCA 2013', 'RCA 2023', 'RCA 2024', 'Export share 2023 (%)', 'Direction 2013 to 2023']
+    ['HS 67 Feathers, artificial flowers, hair articles', 35.66, 31.53, 31.35, 1.2, 'Stable']
+    ['HS 25 Salt, stone, cement, phosphates', 28.39, 17.02, 21.53, 6.0, 'Falling']
+    ['HS 03 Fish and seafood', 26.65, 14.92, 10.98, 8.6, 'Falling']
+    ['HS 16 Prepared meat and fish', 2.72, 9.88, 6.91, 2.7, 'Rising']
+    ['HS 28 Inorganic chemicals (phosphoric acid)', 5.06, 9.81, 8.46, 8.4, 'Rising']
+    ['HS 21 Misc. edible preparations', 11.92, 5.95, 5.33, 2.8, 'Falling']
+    ['HS 08 Fruit and nuts', 4.18, 5.51, 3.34, 3.7, 'Rising']
+    ['HS 12 Oil seeds (groundnuts)', 2.79, 4.48, 8.07, 3.0, 'Rising']
+    ['HS 07 Vegetables', 6.86, 4.46, 3.72, 1.8, 'Falling']
+    ['HS 71 Gold, precious stones', 3.75, 4.31, 3.08, 17.9, 'Stable']
+    ['HS 55 Man-made staple fibres', 5.06, 4.26, 3.39, 0.7, 'Stable']
+    ['HS 24 Tobacco', 18.61, 3.89, 3.6, 0.9, 'Falling']
+    ['HS 26 Ores, slag and ash', 0.0528, 3.08, 2.63, 4.8, 'New advantage']
+    ['HS 69 Ceramics', 0.0391, 2.34, 2.82, 0.6, 'New advantage']
+    ['HS 31 Fertilisers', 1.05, 2.09, 2.1, 1.0, 'Rising']
+    ['HS 19 Cereal and flour preparations', 4.69, 1.64, 1.37, 0.8, 'Falling']
+    ['HS 72 Iron and steel', 2.21, 1.58, 1.22, 3.4, 'Falling']
+    ['HS 33 Perfumery, cosmetics', 2.46, 1.33, 1.05, 1.0, 'Falling']
+    ['HS 27 Mineral fuels and oils', 0.38, 1.3, 2.36, 18.7, 'New advantage']
+    ['HS 23 Food residues, animal feed', 1.09, 1.19, 1.02, 0.6, 'Stable']
+    ['HS 74 Copper', 1.28, 1.19, 0.87, 1.1, 'Stable']
+    ['HS 52 Cotton', 2.78, 1.16, 0.7, 0.3, 'Falling']
+    ['HS 04 Dairy, eggs, honey', 2.72, 1.03, 0.46, 0.5, 'Falling']
+    ['HS 15 Animal and vegetable oils', 3.4, 0.88, 0.81, 0.6, 'Advantage lost']
+    ['HS 41 Raw hides and leather', 6.65, 0.82, 0.22, 0.1, 'Advantage lost']
+    ['HS 10 Cereals', 1.91, 0.64, 1.04, 0.5, 'Advantage lost']
+    ['HS 89 Ships and boats', 2.12, 0.52, 0.13, 0.3, 'Advantage lost']
+==============================================================================
+s4-resource-rents | line | Natural resource rents, % of GDP, 2003 to 2021
+  x_label: Year | y_label: Total natural resource rents, % of GDP
+  units: percent of GDP | rubric_rows: ['4.3'] | script: analysis/s4/endowments.py
+  source: World Bank WDI, NY.GDP.TOTL.RT.ZS (total natural resources rents, % of GDP) | https://api.worldbank.org/v2/en/indicator/NY.GDP.TOTL.RT.ZS?downloadformat=csv&source=2 | 2026-11-07
+  source: World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+  source: BCEAO, Balance des paiements et position extérieure globale du Sénégal 2024 (date of first oil at Sangomar) | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | 2026-11-07
+  takeaway: At 4.4% of GDP in 2021, Senegal's resource rents were above the world's 3.1% but well below Sub-Saharan Africa's 10.0% and below Ghana (13.3%) and Mali (18.4%). It ranks 73 of 197 worldwide and 33 of 46 in the region, so before oil Senegal was only mildly resource-rich.
+  note: Rents = the value of extracted oil, gas, coal, minerals and forest products minus their production cost, as a share of GDP (World Bank method). The WDI series stops in 2021, before Senegal's first oil in 2024 (BCEAO) and gas, so later years use the fuel share of exports from BACI instead (see the fuels chart). Senegal's 2021 rents are mineral 2.9% (phosphates, gold), forest 1.5%, gas 0.0026% and oil 0.0% of GDP. Rank 1 = highest rents share.
+  peer_switcher: True
+  rank: {'global': 73, 'global_n': 197, 'regional': 33, 'regional_n': 46, 'year': 2021, 'index': 'natural resource rents % of GDP (WDI, 1 = highest share)'}
+  series: 'Senegal' iso3='SEN' n=19 x=[2003 .. 2021]
+  series: "Côte d'Ivoire" iso3='CIV' n=19 x=[2003 .. 2021]
+  series: 'Ghana' iso3='GHA' n=19 x=[2003 .. 2021]
+  series: 'Mali' iso3='MLI' n=19 x=[2003 .. 2021]
+  series: 'Benin' iso3='BEN' n=19 x=[2003 .. 2021]
+  series: 'Burkina Faso' iso3='BFA' n=19 x=[2003 .. 2021]
+  series: 'Guinea-Bissau' iso3='GNB' n=19 x=[2003 .. 2021]
+  series: 'Niger' iso3='NER' n=19 x=[2003 .. 2021]
+  series: 'Togo' iso3='TGO' n=19 x=[2003 .. 2021]
+  series: 'Cabo Verde' iso3='CPV' n=19 x=[2003 .. 2021]
+  series: 'The Gambia' iso3='GMB' n=19 x=[2003 .. 2021]
+  series: 'Guinea' iso3='GIN' n=19 x=[2003 .. 2021]
+  series: 'Liberia' iso3='LBR' n=19 x=[2003 .. 2021]
+  series: 'Nigeria' iso3='NGA' n=19 x=[2003 .. 2021]
+  series: 'Sierra Leone' iso3='SLE' n=19 x=[2003 .. 2021]
+  series: 'Sub-Saharan Africa' iso3='SSF' n=19 x=[2003 .. 2021]
+  series: 'World' iso3='WLD' n=19 x=[2003 .. 2021]
+==============================================================================
+s4-top5-peers | table | Top five industries by RCA, Senegal and peers, 2023
+  units: RCA index and % of each country's goods exports | rubric_rows: ['4.1'] | script: analysis/s4/rca.py
+  source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | 2026-11-07
+  source: CEPII BACI documentation page | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | 2026-11-07
+  takeaway: Senegal's top five in 2023 span 5 broad groups (Agriculture and food, Chemicals, Fish, Fuels and mining, Manufacturing), a wider base than its peers: Côte d'Ivoire tops out in HS 18 Cocoa (RCA 109), Ghana tops out in HS 18 Cocoa (RCA 28), Mali tops out in HS 71 Gold, precious stones (RCA 21).
+  note: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. Same Problem Set 1 method applied to each country in 2023, the latest complete BACI year. A very high RCA on a small share means a niche product, so read the two columns together.
+  columns: ['Country', 'Rank', 'HS chapter', 'RCA 2023', 'Share of exports 2023 (%)']
+    ['Senegal', 1, 'HS 67 Feathers, artificial flowers, hair articles', 31.53, 1.2]
+    ['Senegal', 2, 'HS 25 Salt, stone, cement, phosphates', 17.02, 6.0]
+    ['Senegal', 3, 'HS 03 Fish and seafood', 14.92, 8.6]
+    ['Senegal', 4, 'HS 16 Prepared meat and fish', 9.88, 2.7]
+    ['Senegal', 5, 'HS 28 Inorganic chemicals (phosphoric acid)', 9.81, 8.4]
+    ["Côte d'Ivoire", 1, 'HS 18 Cocoa', 109.27, 29.4]
+    ["Côte d'Ivoire", 2, 'HS 08 Fruit and nuts', 12.45, 8.3]
+    ["Côte d'Ivoire", 3, 'HS 40 Rubber', 11.03, 10.6]
+    ["Côte d'Ivoire", 4, 'HS 89 Ships and boats', 7.2, 4.3]
+    ["Côte d'Ivoire", 5, 'HS 71 Gold, precious stones', 4.53, 18.9]
+    ['Ghana', 1, 'HS 18 Cocoa', 28.31, 7.6]
+    ['Ghana', 2, 'HS 71 Gold, precious stones', 13.71, 57.0]
+    ['Ghana', 3, 'HS 78 Lead', 5.32, 0.2]
+    ['Ghana', 4, 'HS 08 Fruit and nuts', 4.2, 2.8]
+    ['Ghana', 5, 'HS 69 Ceramics', 2.47, 0.6]
+    ['Mali', 1, 'HS 71 Gold, precious stones', 20.88, 86.9]
+    ['Mali', 2, 'HS 52 Cotton', 19.44, 4.3]
+    ['Mali', 3, 'HS 01 Live animals', 14.01, 1.8]
+    ['Mali', 4, 'HS 13 Gums and resins', 7.07, 0.3]
+    ['Mali', 5, 'HS 78 Lead', 1.57, 0.1]
+==============================================================================
+s4-top5-rca | table | Senegal's top five industries by RCA, 2024 (Problem Set 1 method)
+  units: RCA index, % of exports, and rank (1 = highest RCA) | rubric_rows: ['4.1', '4.2'] | script: analysis/s4/rca.py
+  source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | 2026-11-07
+  source: CEPII BACI documentation page | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | 2026-11-07
+  source: World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+  takeaway: Four of Senegal's five strongest RCAs in 2024 rest on natural resources or farmland (HS 25 Salt, stone, cement, phosphates, HS 03 Fish and seafood, HS 28 Inorganic chemicals (phosphoric acid), HS 12 Oil seeds (groundnuts)). The other one is a niche: HS 67 Feathers, artificial flowers, hair articles at 1.2% of exports. The largest of the five, HS 28 Inorganic chemicals (phosphoric acid), ranks 8 of 208 economies worldwide and 3 of 48 in Sub-Saharan Africa.
+  note: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. Ranked as in Problem Set 1, Q1: compute RCA for every HS2 chapter and keep the five highest. Ranks compare Senegal's RCA in that chapter with every World Bank economy that exported anything in 2024, 208 economies (RCA counted as 0 if the economy does not export the chapter). The 18 other BACI exporter codes, territories and unspecified areas that are not World Bank economies, are left out. Sub-Saharan Africa follows the World Bank region list. Together the five chapters are 25% of Senegal's 2024 exports. 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.
+  columns: ['Rank', 'HS chapter', 'RCA 2024', 'RCA 2023', 'RCA 2014', 'Share of exports 2024 (%)', 'World rank 2024', 'Sub-Saharan Africa rank 2024']
+    [1, 'HS 67 Feathers, artificial flowers, hair articles', 31.35, 31.53, 40.4, 1.2, '2 of 208', '1 of 48']
+    [2, 'HS 25 Salt, stone, cement, phosphates', 21.53, 17.02, 29.29, 6.2, '8 of 208', '3 of 48']
+    [3, 'HS 03 Fish and seafood', 10.98, 14.92, 24.37, 6.2, '25 of 208', '5 of 48']
+    [4, 'HS 28 Inorganic chemicals (phosphoric acid)', 8.46, 9.81, 8.55, 6.7, '8 of 208', '3 of 48']
+    [5, 'HS 12 Oil seeds (groundnuts)', 8.07, 4.48, 1.17, 4.8, '15 of 208', '9 of 48']
+==============================================================================
+content/s4.md places 14 charts: ['s4-rca-heatmap', 's4-rca-broad-groups', 's4-top5-rca', 's4-chapter-detail', 's4-top5-peers', 's4-rca-senegal-trend', 's4-rca-shift-table', 's4-rca-fuels-effect', 's4-capital-per-worker', 's4-capital-per-worker-trend', 's4-abundance-ratios', 's4-resource-rents', 's4-fuel-share', 's4-endowments-table']
+takeaways.md rows: ['4.1', '4.2', '4.3', '4.4', '4.5']
+rubric_rows covered by charts: {
+ "4.3": [
+  "s4-abundance-ratios",
+  "s4-capital-per-worker-trend",
+  "s4-capital-per-worker",
+  "s4-endowments-table",
+  "s4-fuel-share",
+  "s4-resource-rents"
+ ],
+ "4.4": [
+  "s4-abundance-ratios",
+  "s4-chapter-detail",
+  "s4-endowments-table"
+ ],
+ "4.2": [
+  "s4-capital-per-worker-trend",
+  "s4-fuel-share",
+  "s4-rca-fuels-effect",
+  "s4-rca-heatmap",
+  "s4-rca-senegal-trend",
+  "s4-rca-shift-table",
+  "s4-top5-rca"
+ ],
+ "4.1": [
+  "s4-chapter-detail",
+  "s4-rca-broad-groups",
+  "s4-rca-fuels-effect",
+  "s4-rca-heatmap",
+  "s4-top5-peers",
+  "s4-top5-rca"
+ ]
+}
+==============================================================================
+s4-fuel-share zero and gap check: passed
+==============================================================================
+INFO (9):
+ - s4-rca-fuels-effect: non-country series 'All products in the denominator' has no iso3 (keyed by name in the app, by design)
+ - s4-rca-fuels-effect: non-country series "Fuels (HS 27) removed from Senegal's and the world's totals" has no iso3 (keyed by name in the app, by design)
+ - s4-rca-senegal-trend: non-country series 'Agriculture and food' has no iso3 (keyed by name in the app, by design)
+ - s4-rca-senegal-trend: non-country series 'Fish' has no iso3 (keyed by name in the app, by design)
+ - s4-rca-senegal-trend: non-country series 'Fuels and mining' has no iso3 (keyed by name in the app, by design)
+ - s4-rca-senegal-trend: non-country series 'Chemicals' has no iso3 (keyed by name in the app, by design)
+ - s4-rca-senegal-trend: non-country series 'Manufacturing' has no iso3 (keyed by name in the app, by design)
+ - s4-fuel-share: in 2024, 3 of the 208 World Bank economies with exports had no HS 27 exports ['GNB', 'MNP', 'PSE'] (ranked with a 0% share)
+ - s4-fuel-share: 374 points re-derived from data/clean, 9 zero-fuel points [('CPV', 2003), ('GMB', 2005), ('GNB', 2007), ('GNB', 2008), ('GNB', 2016), ('GNB', 2017), ('GNB', 2023), ('GNB', 2024), ('SLE', 2003)], 0 gaps []
+All structural checks passed for 14 chart files, and the s4-fuel-share zero and gap check passed.

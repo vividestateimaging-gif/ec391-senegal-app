@@ -1,0 +1,507 @@
+
+> ec391-senegal-app@0.1.0 test:render
+> node scripts/test-render.mjs
+
+[prepare-data] Running python3 scripts/validate_charts.py
+
+143/143 chart files pass.
+[prepare-data] Wrote public/data/index.json: 173 chart file(s) (30 mock or test), 10 page text file(s), config: class_links, peers.
+[prepare-data] MOCK MODE: mock charts are included. Do not deploy this output.
+PASS  line (mock-line): renders
+PASS  line (mock-line): title shown
+PASS  line (mock-line): x axis label "Year"
+PASS  line (mock-line): y axis label "Mock index, points (invented)"
+PASS  line (mock-line): units line
+PASS  line (mock-line): footnote
+PASS  line (mock-line): source with link and retrieved date
+PASS  line (mock-line): takeaway under the chart
+PASS  line (mock-line): MOCK badge visible
+PASS  line: default peers shown
+PASS  line: fixed country colors
+PASS  line: direct end labels on desktop
+PASS  line: peer switcher shown, folded, and its summary names the default view
+PASS  line: Plotly draws the legend on desktop
+PASS  line: table view has one row per year
+PASS  line: year ticks have no thousands comma
+PASS  switcher: adding Benin draws it
+PASS  switcher: Senegal keeps its color
+PASS  switcher: four extra countries drawn
+PASS  switcher: a fifth extra country is blocked (8 color limit)
+PASS  switcher: limit message shown
+PASS  switcher: removing a peer removes its line
+PASS  switcher: survivors keep their colors
+PASS  switcher: "Default view" restores the default view
+PASS  switcher: "Senegal only" leaves one line
+PASS  stacked_bar (fixture): renders
+PASS  stacked_bar (fixture): title shown
+PASS  stacked_bar (fixture): x axis label "Year"
+PASS  stacked_bar (fixture): y axis label "Invented total (test units)"
+PASS  stacked_bar (fixture): units line
+PASS  stacked_bar (fixture): footnote
+PASS  stacked_bar (fixture): source with link and retrieved date
+PASS  stacked_bar (fixture): takeaway under the chart
+PASS  stacked_bar (fixture): MOCK badge visible
+PASS  stacked_bar: bars are stacked
+PASS  scatter (fixture): renders
+PASS  scatter (fixture): title shown
+PASS  scatter (fixture): x axis label "Invented distance"
+PASS  scatter (fixture): y axis label "Invented flow"
+PASS  scatter (fixture): units line
+PASS  scatter (fixture): footnote
+PASS  scatter (fixture): source with link and retrieved date
+PASS  scatter (fixture): takeaway under the chart
+PASS  scatter (fixture): MOCK badge visible
+PASS  scatter: log axes from x_scale and y_scale
+PASS  scatter: point labels drawn
+PASS  From class: one box per block on page 3 (real class_links.json)
+PASS  From class: private note paths are not shown
+PASS  radar (mock-radar): renders
+PASS  radar (mock-radar): title shown
+PASS  radar (mock-radar): units line
+PASS  radar (mock-radar): footnote
+PASS  radar (mock-radar): source with link and retrieved date
+PASS  radar (mock-radar): takeaway under the chart
+PASS  radar (mock-radar): MOCK badge visible
+PASS  radar: polar chart drawn
+PASS  radar: default peers shown
+PASS  radar: rank line
+PASS  heatmap (mock-heatmap): renders
+PASS  heatmap (mock-heatmap): title shown
+PASS  heatmap (mock-heatmap): x axis label "Country"
+PASS  heatmap (mock-heatmap): y axis label "Product group"
+PASS  heatmap (mock-heatmap): units line
+PASS  heatmap (mock-heatmap): footnote
+PASS  heatmap (mock-heatmap): source with link and retrieved date
+PASS  heatmap (mock-heatmap): takeaway under the chart
+PASS  heatmap (mock-heatmap): MOCK badge visible
+PASS  heatmap: year slider starts at the last year
+PASS  heatmap: neutral gray at zmid (1), range from the data (0 to 3), so no impossible negative ticks
+PASS  heatmap: slider moves to the first year
+PASS  heatmap: the cells change with the year
+PASS  heatmap: the color range stays fixed across years
+PASS  heatmap: table view follows the year
+PASS  heatmap: Play moves through the years
+PASS  treemap (fixture): renders
+PASS  treemap (fixture): title shown
+PASS  treemap (fixture): units line
+PASS  treemap (fixture): footnote
+PASS  treemap (fixture): source with link and retrieved date
+PASS  treemap (fixture): takeaway under the chart
+PASS  treemap (fixture): MOCK badge visible
+PASS  treemap: drawn with parent totals
+PASS  bar (fixture): renders
+PASS  bar (fixture): title shown
+PASS  bar (fixture): x axis label "Invented category"
+PASS  bar (fixture): y axis label "Invented value"
+PASS  bar (fixture): units line
+PASS  bar (fixture): footnote
+PASS  bar (fixture): source with link and retrieved date
+PASS  bar (fixture): takeaway under the chart
+PASS  bar (fixture): MOCK badge visible
+PASS  bar: grouped with country colors
+PASS  horizontal bar (fixture): renders
+PASS  horizontal bar (fixture): title shown
+PASS  horizontal bar (fixture): x axis label "Invented value"
+PASS  horizontal bar (fixture): y axis label "Invented category"
+PASS  horizontal bar (fixture): units line
+PASS  horizontal bar (fixture): footnote
+PASS  horizontal bar (fixture): source with link and retrieved date
+PASS  horizontal bar (fixture): takeaway under the chart
+PASS  horizontal bar (fixture): MOCK badge visible
+PASS  bar: long category names turn the bars horizontal
+PASS  table (fixture): renders
+PASS  table (fixture): title shown
+PASS  table (fixture): units line
+PASS  table (fixture): footnote
+PASS  table (fixture): source with link and retrieved date
+PASS  table (fixture): takeaway under the chart
+PASS  table (fixture): MOCK badge visible
+PASS  table: rows rendered as an HTML table
+PASS  table: years stay plain and blanks read n/a
+PASS  error box: missing fields
+PASS  error box: bad data, unsafe link, bad date
+PASS  error box: unknown chart type
+PASS  home: title and 8 section cards
+PASS  home: mock preview banner in the test build
+PASS  methods: data sources section
+PASS  prompt log: PROMPTS.md rendered
+PASS  prompt log: AI-CHECKS.md rendered
+PASS  prompt log: download link for the Markdown file
+PASS  all charts: every mock and fixture chart listed
+PASS  unknown address shows "Page not found"
+PASS  link to #chart-<id> scrolls to the chart
+PASS  side navigation works without a reload
+PASS  desktop: no console errors
+PASS  fields: forecast fixture renders
+PASS  fields: forecast series is dotted
+PASS  fields: estimate and forecast years leave the solid part of the forecast line
+PASS  fields: lighter dotted segment for the forecast years
+PASS  fields: open markers with "estimate or forecast" in the tooltip
+PASS  fields: series that are not forecasts keep their 2025 point
+PASS  fields: key line explains the lighter marks
+PASS  fields: one event without a y is a dotted vertical line with a rotated label
+PASS  fields: events table in the table view
+PASS  fields: rank with no worldwide rank says so
+PASS  fields: pending clearance in plain words, no id
+PASS  fields: question numbers only, no checklist ids
+PASS  fields: preliminary series keeps the color of the series it continues
+PASS  fields: every series is marked when there is no forecast series
+PASS  fields: key line for preliminary values
+PASS  fields: an unknown pending id gets the general sentence, never the id
+PASS  fields: preliminary bar is lighter and hatched in Senegal blue
+PASS  fields: key line for hatched bars
+PASS  fields: "YYYY-MM" months get a date axis
+PASS  fields: a dashed series in a bar chart is a line over the bars
+PASS  fields: three month events, each a line with a rotated label
+PASS  fields: events with a y are markers on the line
+PASS  fields: events are numbered in date order on the chart
+PASS  fields: event key lists every event with its date
+PASS  fields: reference line with its label
+PASS  fields: a long text x label wraps onto two lines
+PASS  fields: no console errors
+PASS  zero (desktop): fixture-zero-bar is drawn vertical
+PASS  zero (desktop): fixture-zero-bar: every bar of exactly 0 has a "0" at the axis, no null or other bar has one
+PASS  zero (desktop): fixture-zero-bar: the "0" labels use the tick label size (12px)
+PASS  zero (desktop): fixture-zero-bar: grouped bars get no key line for zeros
+PASS  zero (desktop): fixture-zero-bar: the table shows 0 as "0" and a missing value as "n/a"
+PASS  zero (desktop): fixture-zero-hbar is drawn horizontal
+PASS  zero (desktop): fixture-zero-hbar: every bar of exactly 0 has a "0" at the axis, no null or other bar has one
+PASS  zero (desktop): fixture-zero-hbar: the "0" labels use the tick label size (12px)
+PASS  zero (desktop): fixture-zero-hbar: grouped bars get no key line for zeros
+PASS  zero (desktop): fixture-zero-hbar: the table shows 0 as "0" and a missing value as "n/a"
+PASS  zero (desktop): stacked bars draw no label inside the stack
+PASS  zero (desktop): stacked bars name their zeros in the key (not the missing value)
+PASS  zero (desktop): stacked table shows 0 as "0" and a missing value as "n/a"
+PASS  zero (desktop): line keeps every 0 as 0 and every null as a gap (no connected gaps)
+PASS  zero (desktop): line draws a dot at a lone value (Senegal 2005) and at a lone 0 (Côte d'Ivoire 2004), plus the end points
+PASS  zero (desktop): the lone 0 is drawn at zero
+PASS  zero (desktop): line table shows 0 as "0" and a missing value as "n/a"
+PASS  zero (desktop): a bar chart without a 0 gets no labels or label settings
+PASS  zero (desktop): tooltip lists a 0 bar as "0" and leaves the null bar out
+PASS  zero (desktop): tooltip, the other way round
+PASS  zero (desktop): horizontal bars, tooltip lists the 0 and leaves the null out
+PASS  zero (desktop): stacked bars, tooltip lists the 0 part and leaves the null part out
+PASS  zero (desktop): line tooltip lists a 0 and leaves the gap out
+PASS  zero (desktop): a stacked chart without a 0 gets no key line and no labels
+PASS  zero (desktop): no console errors
+PASS  zero (phone): fixture-zero-bar is drawn vertical
+PASS  zero (phone): fixture-zero-bar: every bar of exactly 0 has a "0" at the axis, no null or other bar has one
+PASS  zero (phone): fixture-zero-bar: the "0" labels use the tick label size (11px)
+PASS  zero (phone): fixture-zero-bar: grouped bars get no key line for zeros
+PASS  zero (phone): fixture-zero-bar: the table shows 0 as "0" and a missing value as "n/a"
+PASS  zero (phone): fixture-zero-hbar is drawn horizontal
+PASS  zero (phone): fixture-zero-hbar: every bar of exactly 0 has a "0" at the axis, no null or other bar has one
+PASS  zero (phone): fixture-zero-hbar: the "0" labels use the tick label size (11px)
+PASS  zero (phone): fixture-zero-hbar: grouped bars get no key line for zeros
+PASS  zero (phone): fixture-zero-hbar: the table shows 0 as "0" and a missing value as "n/a"
+PASS  zero (phone): stacked bars draw no label inside the stack
+PASS  zero (phone): stacked bars name their zeros in the key (not the missing value)
+PASS  zero (phone): stacked table shows 0 as "0" and a missing value as "n/a"
+PASS  zero (phone): line keeps every 0 as 0 and every null as a gap (no connected gaps)
+PASS  zero (phone): line draws a dot at a lone value (Senegal 2005) and at a lone 0 (Côte d'Ivoire 2004), plus the end points
+PASS  zero (phone): the lone 0 is drawn at zero
+PASS  zero (phone): line table shows 0 as "0" and a missing value as "n/a"
+PASS  zero (phone): a bar chart without a 0 gets no labels or label settings
+PASS  zero (phone): no sideways scrolling on the FDI page with the zero fixtures
+PASS  zero (phone): a stacked chart without a 0 gets no key line and no labels
+PASS  zero (phone): no console errors
+PASS  colors: default view draws Senegal, the default peers and the median, not Benin
+PASS  colors: both of Senegal's series are Senegal blue, both of Côte d'Ivoire's orange
+PASS  colors: source A is solid and source B dashed in every country
+PASS  colors: a median without an iso3 is a gray reference
+PASS  switcher: folded summary names the peers and offers more
+PASS  switcher: one chip per country, not per series
+PASS  switcher: one chip hides both of a country's series
+PASS  switcher: the other lines keep their colors and styles
+PASS  switcher: an added country takes a switcher color (never Senegal blue) and its variant style
+PASS  switcher: "Senegal only" keeps all of Senegal's series and the median
+PASS  switcher: "Default view" brings the default lines back
+PASS  colors: one-country chart groups "Imports: ..." and "Exports: ..." by color, sources by line style
+PASS  colors: "Name (qualifier)" series share a color, and "style": "dashed" draws a dashed line
+PASS  switcher: none on a chart without the flag
+PASS  colors: both band edges match the estimate they bound, the second estimate has its own color
+PASS  colors: two dashed gray benchmarks are told apart by shade
+PASS  switcher: none on a fixed set with countries outside the peer list, and every economy is drawn
+PASS  colors: no other country takes Senegal's blue, and the median bar is gray
+PASS  switcher: none when only one country can be chosen
+PASS  switcher: a country named in the takeaway starts on the chart (Niger), a similar name does not (Nigeria)
+PASS  switcher: the named country gets a switcher color
+PASS  colors: region dashed gray, world dotted gray
+PASS  switcher: World is named World, under "Region and world", next to Sub-Saharan Africa
+PASS  switcher: summary lists Niger and World and no aggregate twice
+PASS  switcher: no internal ids in the picker
+PASS  switcher: an added country's 2025 point is drawn as preliminary (open marker, "(preliminary)" tooltip)
+PASS  switcher: Senegal's preliminary series stays Senegal blue and dotted
+PASS  switcher: the key line for preliminary values stays
+PASS  switcher: "Senegal only" keeps the preliminary series and its key line
+PASS  slider: opens on the year the takeaway names (2005), not the last year
+PASS  slider: the year is in the figure itself (color bar title)
+PASS  slider: no "takeaway describes" line on the takeaway's own year
+PASS  slider: on another year, a line says which year the takeaway describes
+PASS  slider: "Show 2005" goes back
+PASS  switcher and slider: no console errors
+PASS  /profile: the page title is the page text's title
+PASS  /profile: "On this page" lists every section in order (3) and each link has a target
+PASS  /profile: one From class box per block with class links (1)
+PASS  /profile #profile: From class box with all 3 class links, after the opening text, titled at the right level
+PASS  /profile: no heading or "On this page" entry shows an internal id
+PASS  /profile: class citations read "(class, date)" without the file path
+PASS  /profile: every chart placed in the text is drawn (11)
+PASS  /profile: every chart of the section is on the page (11)
+PASS  /profile: no error boxes on real charts
+PASS  /profile: the app prints no internal ids
+PASS  /profile: chart ids in the text link to their charts
+PASS  /profile: every chart id link points to the page that shows the chart
+PASS  /profile: every chart shows axis titles, units, note, linked and dated sources, takeaway and rank (11)
+PASS  /profile: events, preliminary marks, ranks, pending notes, months, guide lines and dashes all drawn
+PASS  /profile: no console errors
+PASS  /macro: the page title is the page text's title
+PASS  /macro: "On this page" lists every section in order (7) and each link has a target
+PASS  /macro: one From class box per block with class links (1)
+PASS  /macro #macro: From class box with all 6 class links, after the opening text, titled at the right level
+PASS  /macro: no heading or "On this page" entry shows an internal id
+PASS  /macro: class citations read "(class, date)" without the file path
+PASS  /macro: every chart placed in the text is drawn (21)
+PASS  /macro: every chart of the section is on the page (21)
+PASS  /macro: no error boxes on real charts
+PASS  /macro: the app prints no internal ids
+PASS  /macro: chart ids in the text link to their charts
+PASS  /macro: every chart id link points to the page that shows the chart
+PASS  /macro: every chart shows axis titles, units, note, linked and dated sources, takeaway and rank (21)
+PASS  /macro: events, preliminary marks, ranks, pending notes, months, guide lines and dashes all drawn
+PASS  /macro: no console errors
+PASS  /trade: the page title is the page text's title
+PASS  /trade: "On this page" lists every section in order (8) and each link has a target
+PASS  /trade: one From class box per block with class links (2)
+PASS  /trade #trade: From class box with all 4 class links, after the opening text, titled at the right level
+PASS  /trade #gravity: From class box with all 3 class links, after the opening text, titled at the right level
+PASS  /trade #gravity: the text's first heading "3.7 Does Senegal's trade follow gravity?" is the block heading, shown once
+PASS  /trade: no heading or "On this page" entry shows an internal id
+PASS  /trade: class citations read "(class, date)" without the file path
+PASS  /trade: every chart placed in the text is drawn (32)
+PASS  /trade: every chart of the section is on the page (32)
+PASS  /trade: no error boxes on real charts
+PASS  /trade: the app prints no internal ids
+PASS  /trade: chart ids in the text link to their charts
+PASS  /trade: every chart id link points to the page that shows the chart
+PASS  /trade: every chart shows axis titles, units, note, linked and dated sources, takeaway and rank (32)
+PASS  /trade: events, preliminary marks, ranks, pending notes, months, guide lines and dashes all drawn
+PASS  /trade: no console errors
+PASS  /comparative-advantage: the page title is the page text's title
+PASS  /comparative-advantage: "On this page" lists every section in order (6) and each link has a target
+PASS  /comparative-advantage: one From class box per block with class links (1)
+PASS  /comparative-advantage #comparative-advantage: From class box with all 7 class links, after the opening text, titled at the right level
+PASS  /comparative-advantage: no heading or "On this page" entry shows an internal id
+PASS  /comparative-advantage: class citations read "(class, date)" without the file path
+PASS  /comparative-advantage: every chart placed in the text is drawn (14)
+PASS  /comparative-advantage: every chart of the section is on the page (14)
+PASS  /comparative-advantage: no error boxes on real charts
+PASS  /comparative-advantage: the app prints no internal ids
+PASS  /comparative-advantage: chart ids in the text link to their charts
+PASS  /comparative-advantage: every chart id link points to the page that shows the chart
+PASS  /comparative-advantage: every chart shows axis titles, units, note, linked and dated sources, takeaway and rank (14)
+PASS  /comparative-advantage: events, preliminary marks, ranks, pending notes, months, guide lines and dashes all drawn
+PASS  /comparative-advantage: no console errors
+PASS  /value-chains: the page title is the page text's title
+PASS  /value-chains: "On this page" lists every section in order (5) and each link has a target
+PASS  /value-chains: one From class box per block with class links (1)
+PASS  /value-chains #value-chains: From class box with all 4 class links, after the opening text, titled at the right level
+PASS  /value-chains: "The sources disagree" shows as a box with its paragraph
+PASS  /value-chains: no heading or "On this page" entry shows an internal id
+PASS  /value-chains: class citations read "(class, date)" without the file path
+PASS  /value-chains: every chart placed in the text is drawn (16)
+PASS  /value-chains: every chart of the section is on the page (16)
+PASS  /value-chains: no error boxes on real charts
+PASS  /value-chains: the app prints no internal ids
+PASS  /value-chains: chart ids in the text link to their charts
+PASS  /value-chains: every chart id link points to the page that shows the chart
+PASS  /value-chains: every chart shows axis titles, units, note, linked and dated sources, takeaway and rank (16)
+PASS  /value-chains: events, preliminary marks, ranks, pending notes, months, guide lines and dashes all drawn
+PASS  /value-chains: no console errors
+PASS  /fdi: the page title is the page text's title
+PASS  /fdi: "On this page" lists every section in order (9) and each link has a target
+PASS  /fdi: one From class box per block with class links (1)
+PASS  /fdi #fdi: From class box with all 5 class links, after the opening text, titled at the right level
+PASS  /fdi: no heading or "On this page" entry shows an internal id
+PASS  /fdi: class citations read "(class, date)" without the file path
+PASS  /fdi: every chart placed in the text is drawn (18)
+PASS  /fdi: every chart of the section is on the page (18)
+PASS  /fdi: no error boxes on real charts
+PASS  /fdi: the app prints no internal ids
+PASS  /fdi: chart ids in the text link to their charts
+PASS  /fdi: every chart id link points to the page that shows the chart
+PASS  /fdi: every chart shows axis titles, units, note, linked and dated sources, takeaway and rank (18)
+PASS  /fdi: events, preliminary marks, ranks, pending notes, months, guide lines and dashes all drawn
+PASS  /fdi: no console errors
+PASS  /trade-policy: the page title is the page text's title
+PASS  /trade-policy: "On this page" lists every section in order (8) and each link has a target
+PASS  /trade-policy: one From class box per block with class links (1)
+PASS  /trade-policy #trade-policy: From class box with all 7 class links, after the opening text, titled at the right level
+PASS  /trade-policy: no heading or "On this page" entry shows an internal id
+PASS  /trade-policy: class citations read "(class, date)" without the file path
+PASS  /trade-policy: every chart placed in the text is drawn (17)
+PASS  /trade-policy: every chart of the section is on the page (17)
+PASS  /trade-policy: no error boxes on real charts
+PASS  /trade-policy: the app prints no internal ids
+PASS  /trade-policy: chart ids in the text link to their charts
+PASS  /trade-policy: every chart id link points to the page that shows the chart
+PASS  /trade-policy: every chart shows axis titles, units, note, linked and dated sources, takeaway and rank (17)
+PASS  /trade-policy: events, preliminary marks, ranks, pending notes, months, guide lines and dashes all drawn
+PASS  /trade-policy: no console errors
+PASS  /case-study: the page title is the page text's title
+PASS  /case-study: "On this page" lists every section in order (8) and each link has a target
+PASS  /case-study: one From class box per block with class links (1)
+PASS  /case-study #case-study: From class box with all 4 class links, after the opening text, titled at the right level
+PASS  /case-study: no heading or "On this page" entry shows an internal id
+PASS  /case-study: class citations read "(class, date)" without the file path
+PASS  /case-study: every chart placed in the text is drawn (14)
+PASS  /case-study: every chart of the section is on the page (14)
+PASS  /case-study: no error boxes on real charts
+PASS  /case-study: the app prints no internal ids
+PASS  /case-study: chart ids in the text link to their charts
+PASS  /case-study: every chart id link points to the page that shows the chart
+PASS  /case-study: every chart shows axis titles, units, note, linked and dated sources, takeaway and rank (14)
+PASS  /case-study: events, preliminary marks, ranks, pending notes, months, guide lines and dashes all drawn
+PASS  /case-study: no console errors
+PASS  direct link to a section (/case-study#limits) scrolls to its heading
+PASS  direct link to a section: no console errors
+PASS  direct link to the gravity part (/trade#gravity) scrolls to its heading
+PASS  direct link to the gravity part: no console errors
+PASS  home: the site title is the one h1 (the text's "# " headings are not the page title)
+PASS  home: the text's "# " headings are its sections (Senegal at a glance, Five headline findings)
+PASS  home: the text's "## " headings sit under them (8)
+PASS  home: the text's tables render (3)
+PASS  home: no From class box and no "On this page" list (not a section page)
+PASS  home: the section cards follow the text
+PASS  home: every chart placed in the text is drawn (5)
+PASS  home: no error boxes
+PASS  home: every chart id link (86) points to the page that shows the chart
+PASS  home: no heading shows an internal id
+PASS  home: no file paths in the text
+PASS  home: every chart shows axis titles, units, note, linked and dated sources, takeaway and rank (5)
+PASS  home: no console errors
+PASS  controls /profile: 3 switchers, 0 flagged charts without one, 0 sliders work and keep every label
+PASS  controls /profile: no console errors
+PASS  controls /macro: 13 switchers, 0 flagged charts without one, 0 sliders work and keep every label
+PASS  controls /macro: no console errors
+PASS  controls /trade: 8 switchers, 0 flagged charts without one, 0 sliders work and keep every label
+PASS  controls /trade: no console errors
+PASS  controls /comparative-advantage: 6 switchers, 0 flagged charts without one, 1 sliders work and keep every label
+PASS  controls /comparative-advantage: no console errors
+PASS  controls /value-chains: 3 switchers, 0 flagged charts without one, 0 sliders work and keep every label
+PASS  controls /value-chains: no console errors
+PASS  controls /fdi: 5 switchers, 0 flagged charts without one, 0 sliders work and keep every label
+PASS  controls /fdi: no console errors
+PASS  controls /case-study: 2 switchers, 0 flagged charts without one, 0 sliders work and keep every label
+PASS  controls /case-study: no console errors
+PASS  page text: the "# heading" becomes the page title (one h1, not repeated in the text)
+PASS  page text: [[chart:id]] places the chart between paragraphs
+PASS  page text: charts not placed in the text follow it
+PASS  page text: Markdown tables render
+PASS  page text: internal links stay in the site
+PASS  page text: outside links open in a new tab
+PASS  page text: an unknown chart id shows the error box
+PASS  page text: no console errors
+PASS  From class: section 3 box shows its entry
+PASS  From class: gravity box shows its entry only
+PASS  From class: source_file is never shown
+PASS  From class (fixture): no console errors
+PASS  From class: missing class_links.json shows no box and no error
+PASS  From class: malformed file is ignored safely
+PASS  no peers.json: chart still renders every series without a switcher
+PASS  no peers.json: no console errors
+PASS  methods: file list counts files and websites
+PASS  methods: one group per website plus one for files our code made
+PASS  methods: a group shows its date range
+PASS  methods: quoted commas and quotes in notes survive
+PASS  methods: source links point to the URL
+PASS  methods: an unsafe URL stays plain text
+PASS  methods: no console errors
+PASS  missing index.json shows a visible site error
+PASS  phone: no sideways scrolling on page 3
+PASS  phone line (mock-line): renders
+PASS  phone line (mock-line): title shown
+PASS  phone line (mock-line): x axis label "Year"
+PASS  phone line (mock-line): y axis label "Mock index"
+PASS  phone line (mock-line): units line
+PASS  phone line (mock-line): footnote
+PASS  phone line (mock-line): source with link and retrieved date
+PASS  phone line (mock-line): takeaway under the chart
+PASS  phone line (mock-line): MOCK badge visible
+PASS  phone: chart fits the screen
+PASS  phone: no end labels (legend instead)
+PASS  phone: peer switcher starts folded
+PASS  phone: HTML legend lists every line (wraps like text)
+PASS  phone: menu is hidden until opened
+PASS  phone: menu opens
+PASS  phone: menu button reports its state
+PASS  phone: menu closes after choosing a page
+PASS  phone heatmap (mock-heatmap): renders
+PASS  phone heatmap (mock-heatmap): title shown
+PASS  phone heatmap (mock-heatmap): x axis label "Country"
+PASS  phone heatmap (mock-heatmap): y axis label "Product group"
+PASS  phone heatmap (mock-heatmap): units line
+PASS  phone heatmap (mock-heatmap): footnote
+PASS  phone heatmap (mock-heatmap): source with link and retrieved date
+PASS  phone heatmap (mock-heatmap): takeaway under the chart
+PASS  phone heatmap (mock-heatmap): MOCK badge visible
+PASS  phone: heatmap color bar sits flat above the chart
+PASS  phone: no sideways scrolling on page 4
+PASS  phone: no sideways scrolling on page 2 (radar)
+PASS  phone: no console errors
+PASS  phone /profile: no sideways scrolling
+PASS  phone /profile: every axis title (14) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone /profile: no console errors
+PASS  phone /macro: no sideways scrolling
+PASS  phone /macro: every axis title (26) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone /macro: no console errors
+PASS  phone /trade: no sideways scrolling
+PASS  phone /trade: every axis title (58) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone /trade: no console errors
+PASS  phone /comparative-advantage: no sideways scrolling
+PASS  phone /comparative-advantage: every axis title (22) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone /comparative-advantage: no console errors
+PASS  phone /value-chains: no sideways scrolling
+PASS  phone /value-chains: every axis title (20) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone /value-chains: no console errors
+PASS  phone /fdi: no sideways scrolling
+PASS  phone /fdi: every axis title (52) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone /fdi: no console errors
+PASS  phone /trade-policy: no sideways scrolling
+PASS  phone /trade-policy: every axis title (12) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone /trade-policy: no console errors
+PASS  phone /case-study: no sideways scrolling
+PASS  phone /case-study: every axis title (36) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone /case-study: no console errors
+PASS  phone /: no sideways scrolling
+PASS  phone /: every axis title (10) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone /: no console errors
+PASS  phone 320px /profile: every axis title (14) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /profile: no console errors
+PASS  phone 320px /macro: every axis title (26) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /macro: no console errors
+PASS  phone 320px /trade: every axis title (58) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /trade: no console errors
+PASS  phone 320px /comparative-advantage: every axis title (22) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /comparative-advantage: no console errors
+PASS  phone 320px /value-chains: every axis title (20) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /value-chains: no console errors
+PASS  phone 320px /fdi: every axis title (52) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /fdi: no console errors
+PASS  phone 320px /trade-policy: every axis title (12) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /trade-policy: no console errors
+PASS  phone 320px /case-study: every axis title (36) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /case-study: no console errors
+PASS  phone 320px /: every axis title (10) and tick label fits inside its chart, and the titles are the chart files' own axis text
+PASS  phone 320px /: no console errors
+PASS  phone /macro: an open country picker causes no sideways scrolling
+PASS  phone /macro controls: no console errors
+PASS  phone heatmap: long row names wrap, the color bar title wraps instead of being cut, cell numbers are sized to fit (8px or more)
+PASS  phone /comparative-advantage: no sideways scrolling
+PASS  phone /comparative-advantage: no console errors
+[prepare-data] Running python3 scripts/validate_charts.py
+
+143/143 chart files pass.
+[prepare-data] Wrote public/data/index.json: 143 chart file(s), 10 page text file(s), config: class_links, peers.
+
+492/492 checks passed. Screenshots: test-output/

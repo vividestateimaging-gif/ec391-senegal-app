@@ -5827,3 +5827,49 @@ F-20261125-18 (section-analyst) is changing the wording of s6 chart notes (analy
 - Checks to run at the end: `npm --prefix app run build`, `npm --prefix app run lint` if it exists, `npm --prefix app run test:render`, `.venv/bin/python scripts/validate_charts.py`, `.venv/bin/python scripts/find_internal_ids.py`, and `git status --porcelain` to confirm you changed nothing under analysis/, charts/, content/, data/ or scripts/.
 - Finish with a short final report in the progress file: files changed, which charts were clipped and how they look now (with evidence paths), each done_when item with pass/fail, AI-check candidates, and anything left for the orchestrator or Cayden (for example that the live site needs a redeploy). Set its Status line to done.
 ```
+
+### 2026-11-25 23:44 | Cayden Khullar | human prompt | session b1aec3ce-d8fa-4e9f-a281-1104b3c9cfde
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-25 23:44 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261125-20 s4 axis title fix | session b1aec3ce-d8fa-4e9f-a281-1104b3c9cfde
+
+```text
+You are running queue task **F-20261125-20** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Run Python with `.venv/bin/python`.
+
+## Task
+**Title:** Section 4: s4-rca-broad-groups axis title shows a file path
+**Source (workflow_ref):** reviews/fix/F-20261125-19.md, final report, "For the orchestrator or Cayden" item 2: "s4-rca-broad-groups shows a file path in its category-axis title: 'Broad product group (HS 2002 chapters grouped as in config/product_groups.csv)'. The app shows chart text as written. A reader-facing title could say 'grouped by us (see Methods)' or similar."
+
+**Done when:** the s4-rca-broad-groups x_label reads in plain words with no file path (for example 'Broad product group (HS chapters grouped by sector)'), set in analysis/s4/rca.py, no number, data or other chart field changes, analysis/s4/run_all.py byte-identical twice, s4 verify_outputs passes, check_content.py s4 and check_cited_numbers.py s4 pass, find_internal_ids.py clean, validator passes (`.venv/bin/python scripts/validate_charts.py`).
+
+**Notes from the queue:** The axis title on the site reads 'Broad product group (HS 2002 chapters grouped as in config/product_groups.csv)' (analysis/s4/rca.py line 336). An axis title is reader text, so say it in plain words. Change only this x_label. Leave config/ mentions in notes and source names alone (s1, s3, s4, s6, gravity): whether those stay is Cayden's call, listed in NEEDS-YOU. The app's new phone check compares drawn titles with x_label word for word, so run `npm --prefix app run test:render` if it runs headless, and report the result. Do not edit app/, scripts/, data/ or other sections. Keep a progress file at `reviews/fix/F-20261125-20.md`. If it already exists, resume from it. Log candidate AI-CHECKS in `reviews/ai-checks/F-20261125-20.md`.
+
+Keep the wording accurate: the grouping is still of HS 2002 chapters (BACI's HS 2002 nomenclature), so if you drop "2002" make sure the meaning stays true. Plain English, no em dashes or semicolons, no internal ids (D11). Check that any other place that repeats this axis title word for word (takeaways, content pages, check scripts in analysis/s4) stays consistent. If a check script in analysis/s4 asserts the old wording, update it there. If something outside analysis/s4 and charts/s4-rca-broad-groups.json would need to change, do not change it, report it instead.
+
+## Rules for every analyst (WORKFLOW.md)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- G5: Label axes, units, footnotes, source on every figure/table.
+- 4.1: RCA by sector, compared with 2-3 regional peers (s4-rca-broad-groups is one of its charts).
+
+## DECISIONS.md items that apply
+- D11: No internal ids (G1.x, T1.x) in chart text. Plain words instead.
+- G1.5: BACI for product mix, partners, RCA and gravity.
+- D13: Keep wigs (HS 67) in the top five RCA products (do not touch).
+
+## Wave 1 source report
+`reviews/wave1/T1.2.md` (BACI trade data, HS 2002 nomenclature, `config/product_groups.csv`).
+
+When done, give a short final report: the old and new x_label, every file you changed, the result of each done_when check (with numbers), the render test result (or why it could not run), and any AI-CHECK candidates.
+```

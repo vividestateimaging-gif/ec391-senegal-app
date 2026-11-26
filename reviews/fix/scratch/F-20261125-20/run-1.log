@@ -1,0 +1,52 @@
+--- rca.py
+Senegal fuel share %: {2013: 6.7, 2023: 18.7, 2024: 31.0}
+Denominator factor: {2023: 0.95, 2024: 0.79}
+Top 5 latest: [('HS 67 Feathers, artificial flowers, hair articles', 31.35, 1.2, 2, 208, 1, 48), ('HS 25 Salt, stone, cement, phosphates', 21.53, 6.2, 8, 208, 3, 48), ('HS 03 Fish and seafood', 10.98, 6.2, 25, 208, 5, 48), ('HS 28 Inorganic chemicals (phosphoric acid)', 8.46, 6.7, 8, 208, 3, 48), ('HS 12 Oil seeds (groundnuts)', 8.07, 4.8, 15, 208, 9, 48)]
+Top 5 latest complete: [('HS 67 Feathers, artificial flowers, hair articles', 31.53, 1.2), ('HS 25 Salt, stone, cement, phosphates', 17.02, 6.0), ('HS 03 Fish and seafood', 14.92, 8.6), ('HS 16 Prepared meat and fish', 9.88, 2.7), ('HS 28 Inorganic chemicals (phosphoric acid)', 9.81, 8.4)]
+RCA>1: {'2013': {'chapters': 30, 'export_share_pct': 83.0}, '2023': {'chapters': 27, 'export_share_pct': 91.3}, '2024': {'chapters': 23, 'export_share_pct': 89.4}}
+Broad groups latest complete: {'Agriculture and food': 2.17, 'Chemicals': 1.11, 'Fish': 14.92, 'Fuels and mining': 2.32, 'Manufacturing': 0.23, 'Other': 0.31}
+Trend: {'rising': ['Fuels and mining', 'Chemicals'], 'falling': ['Agriculture and food', 'Fish', 'Manufacturing'], 'from': 2013, 'to': 2023}
+Peers: {'SEN': {'name': 'Senegal', 'chapters_above_1': 27, 'manufacturing_rca': 0.23, 'fish_rca': 14.92, 'fuels_mining_rca': 2.32, 'agri_rca': 2.17, 'chem_rca': 1.11}, 'CIV': {'name': "Côte d'Ivoire", 'chapters_above_1': 17, 'manufacturing_rca': 0.33, 'fish_rca': 0.11, 'fuels_mining_rca': 1.75, 'agri_rca': 4.84, 'chem_rca': 0.2}, 'GHA': {'name': 'Ghana', 'chapters_above_1': 11, 'manufacturing_rca': 0.0973, 'fish_rca': 0.56, 'fuels_mining_rca': 3.89, 'agri_rca': 1.54, 'chem_rca': 0.085}, 'MLI': {'name': 'Mali', 'chapters_above_1': 9, 'manufacturing_rca': 0.12, 'fish_rca': 0.00901, 'fuels_mining_rca': 4.31, 'agri_rca': 0.42, 'chem_rca': 0.0827}}
+Heatmap rows: ['HS 67 Feathers, artificial flowers, hair articles', 'HS 25 Salt, stone, cement, phosphates', 'HS 03 Fish and seafood', 'HS 16 Prepared meat and fish', 'HS 28 Inorganic chemicals (phosphoric acid)', 'HS 21 Misc. edible preparations', 'HS 08 Fruit and nuts', 'HS 12 Oil seeds (groundnuts)', 'HS 07 Vegetables', 'HS 71 Gold, precious stones', 'HS 26 Ores, slag and ash', 'HS 72 Iron and steel', 'HS 33 Perfumery, cosmetics', 'HS 27 Mineral fuels and oils', 'HS 74 Copper', 'HS 52 Cotton', 'HS 15 Animal and vegetable oils', 'HS 89 Ships and boats', 'HS 18 Cocoa', 'HS 40 Rubber', 'HS 01 Live animals']
+World group: 208 economies in 2024 / 18 BACI codes not World Bank economies
+Zero fuel points (switcher): [['CPV', 2003], ['GMB', 2005], ['GNB', 2007], ['GNB', 2008], ['GNB', 2016], ['GNB', 2017], ['GNB', 2023], ['GNB', 2024], ['SLE', 2003]]
+Shift table:
+   ['HS 67 Feathers, artificial flowers, hair articles', 35.66, 31.53, 31.35, 1.2, 'Stable']
+   ['HS 25 Salt, stone, cement, phosphates', 28.39, 17.02, 21.53, 6.0, 'Falling']
+   ['HS 03 Fish and seafood', 26.65, 14.92, 10.98, 8.6, 'Falling']
+   ['HS 16 Prepared meat and fish', 2.72, 9.88, 6.91, 2.7, 'Rising']
+   ['HS 28 Inorganic chemicals (phosphoric acid)', 5.06, 9.81, 8.46, 8.4, 'Rising']
+   ['HS 21 Misc. edible preparations', 11.92, 5.95, 5.33, 2.8, 'Falling']
+   ['HS 08 Fruit and nuts', 4.18, 5.51, 3.34, 3.7, 'Rising']
+   ['HS 12 Oil seeds (groundnuts)', 2.79, 4.48, 8.07, 3.0, 'Rising']
+   ['HS 07 Vegetables', 6.86, 4.46, 3.72, 1.8, 'Falling']
+   ['HS 71 Gold, precious stones', 3.75, 4.31, 3.08, 17.9, 'Stable']
+   ['HS 55 Man-made staple fibres', 5.06, 4.26, 3.39, 0.7, 'Stable']
+   ['HS 24 Tobacco', 18.61, 3.89, 3.6, 0.9, 'Falling']
+   ['HS 26 Ores, slag and ash', 0.0528, 3.08, 2.63, 4.8, 'New advantage']
+   ['HS 69 Ceramics', 0.0391, 2.34, 2.82, 0.6, 'New advantage']
+   ['HS 31 Fertilisers', 1.05, 2.09, 2.1, 1.0, 'Rising']
+   ['HS 19 Cereal and flour preparations', 4.69, 1.64, 1.37, 0.8, 'Falling']
+   ['HS 72 Iron and steel', 2.21, 1.58, 1.22, 3.4, 'Falling']
+   ['HS 33 Perfumery, cosmetics', 2.46, 1.33, 1.05, 1.0, 'Falling']
+   ['HS 27 Mineral fuels and oils', 0.38, 1.3, 2.36, 18.7, 'New advantage']
+   ['HS 23 Food residues, animal feed', 1.09, 1.19, 1.02, 0.6, 'Stable']
+   ['HS 74 Copper', 1.28, 1.19, 0.87, 1.1, 'Stable']
+   ['HS 52 Cotton', 2.78, 1.16, 0.7, 0.3, 'Falling']
+   ['HS 04 Dairy, eggs, honey', 2.72, 1.03, 0.46, 0.5, 'Falling']
+   ['HS 15 Animal and vegetable oils', 3.4, 0.88, 0.81, 0.6, 'Advantage lost']
+   ['HS 41 Raw hides and leather', 6.65, 0.82, 0.22, 0.1, 'Advantage lost']
+   ['HS 10 Cereals', 1.91, 0.64, 1.04, 0.5, 'Advantage lost']
+   ['HS 89 Ships and boats', 2.12, 0.52, 0.13, 0.3, 'Advantage lost']
+--- endowments.py
+Years: {'pwt': 2023, 'rents': 2021, 'trade': 2024} first oil 2024 abundance lecture Sep 29 2026
+PWT codes not World Bank economies (left out): ['Montserrat', 'Taiwan, China']
+K/L: {'SEN': 39760.0, 'CIV': 40246.0, 'GHA': 46135.0, 'MLI': 13542.0, 'SSA_median': 35283.0, 'World_median': 199425.0} {'global': 145, 'global_n': 173, 'regional': 21, 'regional_n': 45}
+hc: {'SEN': 1.72, 'CIV': 1.74, 'GHA': 2.66, 'MLI': 1.48, 'SSA_median': 1.91, 'World_median': 2.86} {'global': 134, 'global_n': 144, 'regional': 27, 'regional_n': 37}
+ratios: {'SEN': {'Labour (persons engaged)': 4.52, 'Physical capital (capital stock)': 0.84, 'Human capital (hc x persons engaged)': 2.89}, 'CIV': {'Labour (persons engaged)': 2.84, 'Physical capital (capital stock)': 0.54, 'Human capital (hc x persons engaged)': 1.84}, 'GHA': {'Labour (persons engaged)': 2.73, 'Physical capital (capital stock)': 0.59, 'Human capital (hc x persons engaged)': 2.7}, 'MLI': {'Labour (persons engaged)': 5.38, 'Physical capital (capital stock)': 0.34, 'Human capital (hc x persons engaged)': 2.97}, 'SSF': {'Labour (persons engaged)': 4.01, 'Physical capital (capital stock)': 0.95, 'Human capital (hc x persons engaged)': 2.95}}
+rents: {'SEN': 4.4, 'CIV': 4.7, 'GHA': 13.3, 'MLI': 18.4, 'SSF': 10.0, 'WLD': 3.1} {'global': 73, 'global_n': 197, 'regional': 33, 'regional_n': 46} SSA median 7.4
+fuel share: {'SEN': 31.0, 'CIV': 12.3, 'GHA': 26.5, 'MLI': 10.1, 'SSA_median': 4.2, 'World_median': 5.1} {'global': 40, 'global_n': 208, 'regional': 10, 'regional_n': 48}
+literacy: {'SEN': {'value': 50.4, 'year': 2023}, 'CIV': {'value': 50.0, 'year': 2021}, 'GHA': {'value': 76.5, 'year': 2021}, 'MLI': {'value': 35.6, 'year': 2024}, 'SSF': {'value': 68.7, 'year': 2024}, 'WLD': {'value': 87.7, 'year': 2024}} {'global': 110, 'global_n': 119, 'regional': 31, 'regional_n': 39}
+K/L growth: {'SEN': 69.1, 'CIV': 101.3, 'GHA': 42.4, 'MLI': 165.6}
+--- write_text.py
+wrote /Users/caydenkhullar/Projects/ec391-senegal-app/analysis/s4/takeaways.md and /Users/caydenkhullar/Projects/ec391-senegal-app/analysis/s4/page_draft.md
