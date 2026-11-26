@@ -1,0 +1,155 @@
+
+[[page 1]]
+UNCTAD product groups and composition (SITC Rev. 3)
+Code Label Weight
+TOTAL TOTAL ALL PRODUCTS
+A00 All allocated products (SITC 0 to 8 + 961 + 971) 1
+0 Food and live animals 1
+1 Beverages and tobacco 1
+2 Crude materials, inedible, except fuels 1
+3 Mineral fuels, lubricants and related materials 1
+4 Animal and vegetable oils, fats and waxes 1
+5 Chemicals and related products, n.e.s. 1
+6 Manufactured goods 1
+7 Machinery and transport equipment 1
+8 Miscellaneous manufactured articles 1
+961 Coin (other than gold coin), not being legal tender 1
+971 Gold, non-monetary (excluding gold ores and concentrates) 1
+A99 Unallocated (SITC 911 + 931) 1
+A11 Primary commodities, precious stones and non-monetary gold (SITC 0 + 1 + 2 + 3 + 4 + 68 + 
+667+ 971)
+0 Food and live animals 1
+1 Beverages and tobacco 1
+2 Crude materials, inedible, except fuels 1
+3 Mineral fuels, lubricants and related materials 1
+4 Animal and vegetable oils, fats and waxes 1
+667 Pearls, precious & semi-precious stones 1
+68 Non-ferrous metals 1
+971 Gold, non-monetary (excluding gold ores and concentrates) 1
+A20 Primary commodities (SITC 0 + 1 + 2 + 3 + 4 + 68)
+0 Food and live animals 1
+1 Beverages and tobacco 1
+2 Crude materials, inedible, except fuels 1
+3 Mineral fuels, lubricants and related materials 1
+4 Animal and vegetable oils, fats and waxes 1
+Generation date: 09 September 2026 Page 1 of 5
+[[page 2]]
+UNCTAD product groups and composition (SITC Rev. 3)
+Code Label Weight
+68 Non-ferrous metals 1
+A13 Primary commodities, excluding fuels (SITC 0 + 1 + 2 + 4 + 68)
+0 Food and live animals 1
+1 Beverages and tobacco 1
+2 Crude materials, inedible, except fuels 1
+4 Animal and vegetable oils, fats and waxes 1
+68 Non-ferrous metals 1
+A01 All food items (SITC 0 + 1 + 22 + 4)
+0 Food and live animals 1
+1 Beverages and tobacco 1
+22 Oil seeds and oleaginous fruits 1
+4 Animal and vegetable oils, fats and waxes 1
+A14 Food, basic (SITC 0 + 22 + 4)
+0 Food and live animals 1
+22 Oil seeds and oleaginous fruits 1
+4 Animal and vegetable oils, fats and waxes 1
+A15 Food, basic excluding tea, coffee, cocoa and spices (SITC 0 + 22 + 4 less 07)
+0 Food and live animals 1
+07 Coffee, tea, cocoa, spices, and manufactures thereof -1
+22 Oil seeds and oleaginous fruits 1
+4 Animal and vegetable oils, fats and waxes 1
+A16 Beverages and tobacco (SITC 1)
+1 Beverages and tobacco 1
+A02 Agricultural raw materials (SITC 2 less 22, 27 and 28)
+2 Crude materials, inedible, except fuels 1
+22 Oil seeds and oleaginous fruits -1
+27 Crude fertilizers other than division 56, and crude minerals -1
+28 Metalliferous ores and metal scrap -1
+A03 Ores and metals (SITC 27 + 28 + 68)
+27 Crude fertilizers other than division 56, and crude minerals 1
+Generation date: 09 September 2026 Page 2 of 5
+[[page 3]]
+UNCTAD product groups and composition (SITC Rev. 3)
+Code Label Weight
+28 Metalliferous ores and metal scrap 1
+68 Non-ferrous metals 1
+A07 Non-ferrous metals (SITC 68)
+68 Non-ferrous metals 1
+A18 Other ores and metals (SITC 27 + 28)
+27 Crude fertilizers other than division 56, and crude minerals 1
+28 Metalliferous ores and metal scrap 1
+A04 Fuels (SITC 3)
+3 Mineral fuels, lubricants and related materials 1
+A19 Pearls, precious stones and non-monetary gold (SITC 667 + 971)
+667 Pearls, precious & semi-precious stones 1
+971 Gold, non-monetary (excluding gold ores and concentrates) 1
+A12 Manufactured goods (SITC 5 to 8 less 667 and 68)
+5 Chemicals and related products, n.e.s. 1
+6 Manufactured goods 1
+667 Pearls, precious & semi-precious stones -1
+68 Non-ferrous metals -1
+7 Machinery and transport equipment 1
+8 Miscellaneous manufactured articles 1
+A05 Chemical products (SITC 5)
+5 Chemicals and related products, n.e.s. 1
+A08 Machinery and transport equipment (SITC 7)
+7 Machinery and transport equipment 1
+A22 Electronic excluding parts and components (SITC 751 + 752 + 761 + 762 + 763 + 775)
+751 Office machines 1
+752 Automatic data processing machines, n.e.s. 1
+761 Television receivers, whether or not combined 1
+762 Radio-broadcast receivers, whether or not combined 1
+763 Sound recorders or reproducers 1
+775 Household type equipment, electrical or not, n.e.s. 1
+Generation date: 09 September 2026 Page 3 of 5
+[[page 4]]
+UNCTAD product groups and composition (SITC Rev. 3)
+Code Label Weight
+A23 Parts and components for electrical and electronic goods (SITC 759 + 764 + 772 +776)
+759 Parts, accessories for machines of groups 751, 752 1
+764 Telecommunication equipment, n.e.s.; & parts, n.e.s. 1
+772 Apparatus for electrical circuits; board, panels 1
+776 Cathode valves & tubes 1
+A24 Other machinery and transport equipment (SITC 7 - (751 + 752 + 761 + 762 + 763 + 775 + 759 
++ 764 + 772 + 776))
+7 Machinery and transport equipment 1
+751 Office machines -1
+752 Automatic data processing machines, n.e.s. -1
+759 Parts, accessories for machines of groups 751, 752 -1
+761 Television receivers, whether or not combined -1
+762 Radio-broadcast receivers, whether or not combined -1
+763 Sound recorders or reproducers -1
+764 Telecommunication equipment, n.e.s.; & parts, n.e.s. -1
+772 Apparatus for electrical circuits; board, panels -1
+775 Household type equipment, electrical or not, n.e.s. -1
+776 Cathode valves & tubes -1
+A09 Other manufactured goods (SITC 6 + 8 less 667 and 68)
+6 Manufactured goods 1
+667 Pearls, precious & semi-precious stones -1
+68 Non-ferrous metals -1
+8 Miscellaneous manufactured articles 1
+A06 Iron and steel (SITC 67)
+67 Iron and steel 1
+A10 Textile fibres, yarn, fabrics and clothing (SITC 26 + 65 + 84)
+26 Textiles fibres and their wastes 1
+65 Textile yarn and related products 1
+84 Articles of apparel & clothing accessories 1
+A21 Memo: Primary commodities, precious stones and non-monetary gold, excluding fuels (SITC 
+0 + 1 + 2 + 4 + 68 + 667+ 971)
+Generation date: 09 September 2026 Page 4 of 5
+[[page 5]]
+UNCTAD product groups and composition (SITC Rev. 3)
+Code Label Weight
+0 Food and live animals 1
+1 Beverages and tobacco 1
+2 Crude materials, inedible, except fuels 1
+4 Animal and vegetable oils, fats and waxes 1
+667 Pearls, precious & semi-precious stones 1
+68 Non-ferrous metals 1
+971 Gold, non-monetary (excluding gold ores and concentrates) 1
+A17 Memo: Ores, metals, precious stones and non-monetary gold (SITC 27 + 28 + 68 + 667 + 971)
+27 Crude fertilizers other than division 56, and crude minerals 1
+28 Metalliferous ores and metal scrap 1
+667 Pearls, precious & semi-precious stones 1
+68 Non-ferrous metals 1
+971 Gold, non-monetary (excluding gold ores and concentrates) 1
+Generation date: 09 September 2026 Page 5 of 5

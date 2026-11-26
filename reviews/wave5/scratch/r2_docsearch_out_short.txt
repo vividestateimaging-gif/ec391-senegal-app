@@ -1,0 +1,1102 @@
+
+######## A1 BOP24 first oil / GTA / LNG dates
+   FILE data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf
+--- '11 juin 2024': 1 hits
+   p23: ..premières. En effet, le Sénégal a officiellement intégré le groupe des pays producteurs de pétrole depuis le 11 juin 2024. Les ventes extérieures des produits pétroliers de Sangomar ont contribué à renforcer les exportations de ma..
+--- '31 d.cembre 2024': 0 hits
+--- 'premi.re huile|premier baril|first oil': 1 hits
+   p25: ..es de l’exploitation pétrolière et gazière. 1. Un impact macroéconomique tangible L’année 2024, marquée par le First Oil de Sangomar (11 juin) et l’ouverture du premier puits de Grand Tortue Ahmeyim (GTA, 31 décembre), en fournit ..
+--- 'GNL': 0 hits
+--- 'Sangomar': 18 hits
+   p11: .............................................................. 13 Graphique 14. Exportations de la production de Sangomar par zone géographique ... ............................................... 13 Graphique 15. Importations de pro..
+   p17: ..e, en raison principalement du démarrage du remboursement de la dette contractée pour le financement du projet Sangomar, malgré une mobilisation observée dans les secteurs des télécommunications, minier, industriel et de la constr..
+
+######## A2 BOP24 Box 3 partners and local spend
+   FILE data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf
+--- 'Woodside': 2 hits
+   p25: ..et traduisent la part croissante des revenus réinjectés dans l’économie nationale. A Sangomar, les partenaires Woodside, MODEC et Subsea7 totalisent plus de 775 milliards de francs CFA (≈ 1,28 milliard de dollars US, 1,18 milliard..
+   p25: ..ollars US, 1,37 milliard d’euros) de dépenses locales cumulées sur les projets phares, des segments opérés par Woodside dépassant 80% de contenu local dans les services et travaux de support, des milliers d’emplois sénégalais créé..
+--- 'MODEC': 2 hits
+   p25: ..isent la part croissante des revenus réinjectés dans l’économie nationale. A Sangomar, les partenaires Woodside, MODEC et Subsea7 totalisent plus de 775 milliards de francs CFA (≈ 1,28 milliard de dollars US, 1,18 milliards d’euro..
+   p25: ..ale des projets, avec comme contribution 4.500 emplois mobilisés à Sangomar, 70 salariés nationaux intégrés chez MODEC et la moitié des 47 apprentis techniciens à GTA. Ces revenus contribuent ainsi à accroître le pouvoir d’achat d..
+--- 'Subsea': 1 hits
+   p25: ..art croissante des revenus réinjectés dans l’économie nationale. A Sangomar, les partenaires Woodside, MODEC et Subsea7 totalisent plus de 775 milliards de francs CFA (≈ 1,28 milliard de dollars US, 1,18 milliards d’euros) de dépe..
+--- '775': 2 hits
+   p25: ..s réinjectés dans l’économie nationale. A Sangomar, les partenaires Woodside, MODEC et Subsea7 totalisent plus de 775 milliards de francs CFA (≈ 1,28 milliard de dollars US, 1,18 milliards d’euros) de dépenses locales. Ces résulta..
+   p65: ..7,3 9 475,7 486 425,3 0,0 1 315 104,0 828 678,6 343000_4_N_O . - - - - - - - - - - À long terme 388 166,6 0,0 428 775,0 40 608,4 2 164 052,8 0,0 2 888 800,0 724 747,2 343000_4_N_F . - - - - - - - - Autres sociétés financières 240 ..
+--- '864': 8 hits
+   p25: ..e), en fournit la première mesure pleinement observable. En effet, les projets Sangomar et GTA ont généré près de 864 milliards de francs CFA (≈ 1,43 milliard de dollars US, 1,32 milliard d’euros) de dépenses locales, dont plus de..
+   p41: ..ction. Les fonds reçus par mobile money sont ainsi ressortis à 1.939,6 milliards en 2024, soit une progression de 864,9 milliards en variation annuelle. S’agissant des montants reçus via les opérateurs de transfert traditionnels, ..
+--- 'Encadr. 3|Encadre 3': 2 hits
+   p10: ..…………………………… 3 Encadré 2 : Améliorer la balance commerciale : Etude sur l’anacarde et le blé…………………………………………. 5 Encadré 3 : Le contenu local: le pétrole, un vecteur de souveraineté et de transformation économique…………….. 8 Encadré 4..
+   p25: ..portations (+5,6 points, 20,4% du PIB) et du repli des importations (-2,9 points, 32,4% du PIB). 7 [[page 25]] Encadré 3 : “Le contenu local : le pétrole, un vecteur de souveraineté et de transformation économique” Depuis l’adopti..
+
+######## A3 BOP24 China crude share, local content, intergenerational fund
+   FILE data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf
+--- '65,0': 2 hits
+   p30: ..épartition géographique, les exportations de pétrole brut sont majoritairement destinées à la Chine, qui absorbe 65,0% du volume exporté, suivie de l’Italie (16,2%), des Pays-Bas (9,0%) et de l’Espagne (8,3%). Graphique 14 : Expor..
+   p52: ..1.A. b.4. 2.3 124230_1_B_N_N_E . - - - - - - - - - - Autres 217 580,1 16 009,6 201 570,5 226 718,5 15 753,5 210 965,0 1.A. b.4. 0 124000_1_B_N_N_E . - - - - - - - - Pour les voyages à titre professionnel et les voyages à titre per..
+--- 'contenu local': 7 hits
+   p10: ..adré 2 : Améliorer la balance commerciale : Etude sur l’anacarde et le blé…………………………………………. 5 Encadré 3 : Le contenu local: le pétrole, un vecteur de souveraineté et de transformation économique…………….. 8 Encadré 4 : Ajustement des..
+   p25: ..oints, 20,4% du PIB) et du repli des importations (-2,9 points, 32,4% du PIB). 7 [[page 25]] Encadré 3 : “Le contenu local : le pétrole, un vecteur de souveraineté et de transformation économique” Depuis l’adoption de la Loi n°201..
+--- 'interg.n.rationnel': 0 hits
+--- 'loi.{0,60}2019': 1 hits
+   p25: ..ntenu local : le pétrole, un vecteur de souveraineté et de transformation économique” Depuis l’adoption de la Loi n°2019-04 sur le contenu local dans le secteur des hydrocarbures, le Sénégal a méthodiquement installé un dispositif..
+--- 'loi.{0,60}2022': 0 hits
+--- '10 ?%': 0 hits
+
+######## A4 BOP24 FDI debt inflows, net FDI, sectors
+   FILE data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf
+--- '1 ?694,6': 1 hits
+   p57: ..3.2. 1.4. 1 321000_4_N_FC_AL _E . - - - - - - - - Autres sociétés financières 120,0 609,2 -474,2 544,6 2 239,2 -1 694,6 3.2. 1.4. 2 321000_4_N_NC_AL _E . - - - - - - - - Sociétés non financières, ménages et ISBLSM 1 458,7 4 638,9 ..
+--- '1 ?963,1': 3 hits
+   p12: ..,7 61,9 3 -1 040,9 -1 298,6 -1 862,9 -3 286,0 -3 630,8 -2 139,9 3.1 -582,6 -1 005,2 -1 406,5 -1 783,1 -2 862,6 -1 963,1 3.2 -60,7 -298,8 -562,2 -528,3 -89,3 -395,9 3.3 -4,0 -3,0 -2,0 -1,0 0,0 0,0 3.4 -393,5 8,4 107,9 -973,7 -679,0..
+   p13: ..iards de FCFA) -303,0 225,8 3 531,8 2 012,3 411,8 0,0 1 107,7 -7 148,6 -189,3 16,0 173,3 301,0 -127,7 -2 139,9 -1 963,1 -395,9 0,0 219,2 7,1 89,0 -11,8 -77,2 -53,4 2 330,3 2 139,8 186,7 -3,2 189,9 128,0 61,9 Solde 83,7 276,9 200,4..
+--- '24,0 ?%': 0 hits
+--- '20,9 ?%': 1 hits
+   p30: ..lumes expédiés (+70,5%). La baisse des prix internationaux des fertilisants (-1,5% pour l’acide phosphorique et -20,9% pour l’engrais) a toutefois limité l’ampleur des expéditions en valeur. Au total, les exportations de produits ..
+--- '17,6 ?%': 1 hits
+   p18: ..a bonne tenue de la demande intérieure, malgré des tensions inflationnistes encore élevées (18,1% en 2024 contre 17,6% en 2023). Dans la zone UEMOA , l’activité économique est demeurée vigoureuse au cours de la période sous revue,..
+--- '13,1 ?%': 0 hits
+--- '9,4 ?%': 0 hits
+--- '7,4 ?%': 0 hits
+--- 'Boto': 1 hits
+   p44: ..,7 milliards). Cette orientation reflète la poursuite des projets extractifs majeurs (exploitation de la mine de BOTO et développement du champ Grand Tortue Ahmeyim) continue d’attirer des investissements étrangers. De plus, la mi..
+--- 'num.rique': 2 hits
+   p44: ..Ahmeyim) continue d’attirer des investissements étrangers. De plus, la mise en œuvre de la stratégie nationale numérique 2025 a entraîné des investissements importants dans le développement des infrastructures de télécommunication..
+   p44: ..oppement des infrastructures de télécommunications, afin de garantir un meilleur accès aux réseaux et services numériques. 27 [[page 45]] Investissements de portefeuille Les investissements de portefeuille ont affiché une accumula..
+
+######## A5 BOP24 repayment of Sangomar debt, primary income, groundnut seed, CA 2024, growth
+   FILE data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf
+--- 'remboursement': 4 hits
+   p17: ..(1.963,1 milliards contre 2.862,6 milliards) en variation annuelle, en raison principalement du démarrage du remboursement de la dette contractée pour le financement du projet Sangomar, malgré une mobilisation observée dans les se..
+   p44: ..vé en 2023. L’année 2024 marque le démarrage de la production des gisements pétroliers ainsi que le début du remboursement de la dette contractée pour le financement du projet Sangomar. A cet effet, la quasi-totalité des recettes ..
+--- 'revenu primaire': 14 hits
+   p6: .......................................................................................... 22 I.3 - Compte de revenu primaire ………………......................................................................................................
+   p9: ............................................................ 22 Tableau 13. Evolution des soldes du compte de revenu primaire………………………………………………………….. 23 Tableau 14. Evolution des revenus secondaires ...................................
+--- 'graine': 3 hits
+   p28: ..2023, en dépit du repli des prix internationaux de 2,4%. Les exportations demeurent principalement composées de graines d’arachide (65,3 milliards contre 66,4 milliards un an plus tôt) et d’huile brute d’arachide (7,0 milliards co..
+   p28: ..vient de relever que la mise en œuvre, au dernier trimestre 2024, de mesures de restriction à l’exportation des graines d’arachide par les Autorités sénégalaises a conduit à une baisse modérée des ventes de graines, au profit d’un..
+--- 'arachide': 3 hits
+   p28: ..pit du repli des prix internationaux de 2,4%. Les exportations demeurent principalement composées de graines d’arachide (65,3 milliards contre 66,4 milliards un an plus tôt) et d’huile brute d’arachide (7,0 milliards contre 3,8 mi..
+   p28: ..ement composées de graines d’arachide (65,3 milliards contre 66,4 milliards un an plus tôt) et d’huile brute d’arachide (7,0 milliards contre 3,8 milliards). Il convient de relever que la mise en œuvre, au dernier trimestre 2024, ..
+--- '11,3 ?%': 5 hits
+   p16: ..t considérablement améliorés, enregistrant une atténuation de 39,1% du déficit courant en 2024, pour se situer à 11,3% du PIB , sous l’effet de la réduction du déficit de la balance de biens et de services et du renforcement de l’..
+   p19: ..u titre des comptes extérieurs , le Sénégal a enregistré une amélioration sensible du déficit du compte courant (11,3% du PIB contre 19,8% en 2023), sous l’effet d’une atténuation du déficit de la balance des biens et services et ..
+--- '6,1 ?%': 6 hits
+   p16: ..ement approprié de l'économie. 7. Au Sénégal , la croissance du Produit Intérieur Brut (PIB) réel a progressé de 6,1% contre 4,3% en 2023, tirée par le dynamisme du secteur secondaire (+18,7%), en liaison avec le démarrage de la p..
+   p18: ..roissance du PIB réel du Sénégal (%) Source : DPEE Le Produit Intérieur Brut (PIB) réel s’est toutefois accru de 6,1%, en amélioration de 1,8 points comparativement à 2023, reflétant la forte expansion du secteur secondaire (+18,7..
+--- 'flux nets d.IDE': 1 hits
+   p44: ..é affectée à l’amortissement de la dette extérieure. Néanmoins, il convient de relever la consolidation des flux nets d’IDE concentrés vers les secteurs stratégiques, à l’instar des hydrocarbures (406,3 milliards), des services de..
+
+######## A6 BOP24 OCR page 21
+   FILE data/raw/bceao/ocr_bop2024/page_21.txt
+--- '11 juin': 0 hits
+--- '31 d.cembre': 0 hits
+--- 'Woodside': 0 hits
+--- '775': 0 hits
+--- '864': 0 hits
+--- '65,0': 0 hits
+--- 'interg': 0 hits
+--- 'remboursement': 0 hits
+--- '1 ?694': 0 hits
+--- '1 ?963': 0 hits
+--- 'Boto': 0 hits
+
+######## A6 BOP24 OCR page 24
+   FILE data/raw/bceao/ocr_bop2024/page_24.txt
+--- '11 juin': 0 hits
+--- '31 d.cembre': 0 hits
+--- 'Woodside': 0 hits
+--- '775': 0 hits
+--- '864': 0 hits
+--- '65,0': 0 hits
+--- 'interg': 0 hits
+--- 'remboursement': 0 hits
+--- '1 ?694': 0 hits
+--- '1 ?963': 0 hits
+--- 'Boto': 0 hits
+
+######## A6 BOP24 OCR page 27
+   FILE data/raw/bceao/ocr_bop2024/page_27.txt
+--- '11 juin': 0 hits
+--- '31 d.cembre': 0 hits
+--- 'Woodside': 0 hits
+--- '775': 0 hits
+--- '864': 0 hits
+--- '65,0': 0 hits
+--- 'interg': 0 hits
+--- 'remboursement': 0 hits
+--- '1 ?694': 0 hits
+--- '1 ?963': 0 hits
+--- 'Boto': 0 hits
+
+######## A6 BOP24 OCR page 28
+   FILE data/raw/bceao/ocr_bop2024/page_28.txt
+--- '11 juin': 0 hits
+--- '31 d.cembre': 0 hits
+--- 'Woodside': 0 hits
+--- '775': 0 hits
+--- '864': 0 hits
+--- '65,0': 0 hits
+--- 'interg': 0 hits
+--- 'remboursement': 0 hits
+--- '1 ?694': 0 hits
+--- '1 ?963': 0 hits
+--- 'Boto': 0 hits
+
+######## A6 BOP24 OCR page 34
+   FILE data/raw/bceao/ocr_bop2024/page_34.txt
+--- '11 juin': 0 hits
+--- '31 d.cembre': 0 hits
+--- 'Woodside': 0 hits
+--- '775': 0 hits
+--- '864': 0 hits
+--- '65,0': 0 hits
+--- 'interg': 0 hits
+--- 'remboursement': 0 hits
+--- '1 ?694': 0 hits
+--- '1 ?963': 0 hits
+--- 'Boto': 0 hits
+
+######## B1 CR19/28 discoveries and start date
+   FILE data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf
+--- 'In 2014': 4 hits
+   p5: ..ion barrels of oil and 40 Trillion cubic feet (Tcf) of gas (most of it shared with Mauritania) were discovered. In 2014, substantial oil discoveries off the coast of Senegal south of Dakar were reported in the SNE field. This was ..
+   p7: ..m 3.2 percent om 2013 to 5.2 percent in 2016 (Figure 1—bottom right panel). If one adjusts for one-off revenues in 2014 related to the breaking of an iron ore contract, the rise is relatively steady, with the increases in 2014-15 ..
+--- 'Greater Tortue': 2 hits
+   p8: ..2014 (see Figure 2 for a map of recent hyrdrocarbon activity). Second, large gas reserves were found in the Greater Tortue deposit, notably in the Grand Tortue/Ahmeyim (GTA) and Terranga fields in 2016. The GTA area is shared betw..
+   p8: ..30 mio barrels Gas: 1.3 Tcf 2019H1 FAN-1 well Oil: 330 mio barrels N/A Saint Louis off-shore profond Block (Greater Tortue deposit) Kosmos (30%) ● BP (60%)● Petrosen (10%) Grand Tortue / Ahmeyim (GTA) Gas: 15 Tcf Dec-18 Marsouin G..
+--- 'expected to start in 2022': 2 hits
+   p5: ..roduction 1. Substantial oil and gas discoveries have recently been made in Senegal, and production is expected to start in 2022. Between 2014 and 2017, oil and gas reserves worth about 1 billion barrels of oil and 40 Trillion cub..
+   p15: ..cent of GDP, on average over the production period 2022-2043 (bottom part of Table 3). With production expected to start in 2022 and build-up to full capacity by 2030, fiscal revenues are projected to grow from ½ percent of GDP to..
+--- 'SNE': 26 hits
+   p2: .. 9 4. Hydrocarbon Production, Value Added and Investment___________________________ 12 5. Projected Revenues from SNE and GTA Fields ________________________________ ____ 15 6. PIH, Modified PIH, and FSF Non-Resource Primary Balan..
+   p5: ..ere discovered. In 2014, substantial oil discoveries off the coast of Senegal south of Dakar were reported in the SNE field. This was followed by gas discoveries in 2016 and 2017 in the waters near the Senegal-Mauritania border. T..
+--- 'Mauritania': 9 hits
+   p2: ..ibution of the Mining Sector to the Senegalese _______________________ 5 2. Oil and Gas Fields in Senegal and Mauritania ________________________________ _______ 8 3. Expected Oil and Gas Production in Senegal ____________________..
+   p5: ..reserves worth about 1 billion barrels of oil and 40 Trillion cubic feet (Tcf) of gas (most of it shared with Mauritania) were discovered. In 2014, substantial oil discoveries off the coast of Senegal south of Dakar were reported ..
+
+######## B2 CR19/28 Table 1 ownership
+   FILE data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf
+--- 'Cairn': 7 hits
+   p8: .. in Senegal (Table 1). First, oil was discovered in the FAN and SNE wells in the offshore Sangomar Deep block by Cairn Energy at the end of 2014 (see Figure 2 for a map of recent hyrdrocarbon activity). Second, large gas reserves ..
+   p8: ..gas related prospects. 9. The SNE well is to start oil production around 2021-22, with the FID expected in 2019. Cairn (2018) estimates total reserves to be between 346 and 998 million barrels, with a central estimate of 530 milli..
+--- 'Woodside': 1 hits
+   p8: ..lock Operator Partners Well / field Estimated reserves1 Expected FID 2 Sangomar Block Cairn Energy PLC (40%) ● Woodside (35%)● FAR (15%)● Petrosen (10%) SNE-1 well Oil : 530 mio barrels Gas: 1.3 Tcf 2019H1 FAN-1 well Oil: 330 mio ..
+--- 'FAR': 11 hits
+   p8: .. Partners Well / field Estimated reserves1 Expected FID 2 Sangomar Block Cairn Energy PLC (40%) ● Woodside (35%)● FAR (15%)● Petrosen (10%) SNE-1 well Oil : 530 mio barrels Gas: 1.3 Tcf 2019H1 FAN-1 well Oil: 330 mio barrels N/A S..
+   p11: ..h flow balances of hydrocarbon projects and IMF modeling tools. The IMF’s Fiscal Analysis of Resource Industries (FARI) is a tool developed to model the revenue impact of individual resource projects.4 Each project model first com..
+--- 'Petrosen': 5 hits
+   p8: ..Grand Tortue/Ahmeyim (GTA) and Terranga fields in 2016. The GTA area is shared between Senegal and Mauritania. Petrosen, the Senegalese national oil and gas company, which currently owns 10 percent of both SNE and GTA, has the pos..
+   p8: .. / field Estimated reserves1 Expected FID 2 Sangomar Block Cairn Energy PLC (40%) ● Woodside (35%)● FAR (15%)● Petrosen (10%) SNE-1 well Oil : 530 mio barrels Gas: 1.3 Tcf 2019H1 FAN-1 well Oil: 330 mio barrels N/A Saint Louis off..
+--- 'Kosmos': 6 hits
+   p8: ..1.3 Tcf 2019H1 FAN-1 well Oil: 330 mio barrels N/A Saint Louis off-shore profond Block (Greater Tortue deposit) Kosmos (30%) ● BP (60%)● Petrosen (10%) Grand Tortue / Ahmeyim (GTA) Gas: 15 Tcf Dec-18 Marsouin Gas: 5 Tcf N/A Terang..
+   p8: ../ Ahmeyim (GTA) Gas: 15 Tcf Dec-18 Marsouin Gas: 5 Tcf N/A Teranga Gas: 5 Tcf N/A Cayar off-shore profond Block Kosmos (30%) ● BP (60%)● Petrosen (10%) Yakaar-1 Gas: 15 Tcf N/A Source: Senegalese authorities. 1 These are estimates..
+--- 'BP': 5 hits
+   p8: ..he estimated lifespan of the well is 25 years, with a maximum daily production of around 100,000 barrels per day (bpd). 10. Grand Tortue/Ahmeyim (GTA) is expected to start gas production in 2022, with the FID announced in December..
+   p8: ..1 FAN-1 well Oil: 330 mio barrels N/A Saint Louis off-shore profond Block (Greater Tortue deposit) Kosmos (30%) ● BP (60%)● Petrosen (10%) Grand Tortue / Ahmeyim (GTA) Gas: 15 Tcf Dec-18 Marsouin Gas: 5 Tcf N/A Teranga Gas: 5 Tcf ..
+
+######## B3 CR19/28 revenue projections
+   FILE data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf
+--- '0\\.5 percent of GDP': 0 hits
+--- '0\\.9 percent': 0 hits
+--- '1\\.5 percent of GDP': 5 hits
+   p5: ..with hydrocarbons expected to make up not more than 5 percent of GDP. Fiscal revenues would average about 1.5 percent of GDP over a 25-year period and about 3 percent of GDP when production peaks. Given the relatively small gains ..
+   p21: ..financial savings of the year. It is defined as a percentage of GDP and must be greater than or equal to -1.5 percent of GDP. Based on a threshold of -1.5 percent of GDP, the new balance offers a certain temporal flexibility in th..
+--- '3 percent of GDP': 4 hits
+   p5: ..n 5 percent of GDP. Fiscal revenues would average about 1.5 percent of GDP over a 25-year period and about 3 percent of GDP when production peaks. Given the relatively small gains in revenue, staff recommends a fiscal framework th..
+   p18: ..019 values, which is the year at which the government is expected to comply with the WAEMU deficit target (3 percent of GDP): non-oil GDP grows at 8.7 percent, non-oil revenues excluding grants represent 18.2 percent of non-oil GD..
+--- '2030': 8 hits
+   p10: ..and Gas Production in Senegal Source:Senegalese authorities 0 10 20 30 40 50 60 70 80 90 100 2022 2024 2026 2028 2030 2032 2034 2036 2038 2040 2042 2044 2046 SNE Oil Production (million barrels per day) 0 100 200 300 400 500 600 7..
+   p15: ..d 2022-2043 (bottom part of Table 3). With production expected to start in 2022 and build-up to full capacity by 2030, fiscal revenues are projected to grow from ½ percent of GDP to about 3 percent, and to steadily decline until t..
+--- 'Table 3': 6 hits
+   p11: ..f the ground is complex, implying the need for large up-front investment, which requires substantial financing. Table 3 gives an overview of the impact on growth, balance of payments and public finances of GTA and SNE. The three p..
+   p12: ..tions guiding integration of hydrocarbons in macro-framework [[page 12]] SENEGAL INTERNATIONAL MONETARY FUND 11 Table 3. Senegal: Integrating Oil and Gas in the Macro-Framework, 2019-23 Impact on Economic Activity 15. The level of..
+--- '25 years': 3 hits
+   p7: ..tribution of revenues between the government and private investors by lowering the period of exploitation from 25 years to 20 years and increasing the tax rate from 3 percent to 5 percent. C. Oil and Gas in Senegal: History, Disco..
+   p8: ..ies have indicated this gas could be used for domestic power generation. The estimated lifespan of the well is 25 years, with a maximum daily production of around 100,000 barrels per day (bpd). 10. Grand Tortue/Ahmeyim (GTA) is ex..
+--- '1\\.6 percent': 1 hits
+   p12: .. 2022 as oil and gas start flowing from SNE and GTA fields, while real growth would jump from 7.1 percent to 11.6 percent (Table 3, and Figure 4 middle panel). However, contributions to real growth from the hydrocarbon sector are ..
+
+######## C1 PR25/282 debt revision
+   FILE data/raw/imf/press/pr25282_2025-08-26_staff-visit-senegal.html
+--- '74\\.4': 1 hits
+   p-: ..mprehensive reconciliation exercise that led the authorities to revise the stock of central government debt from 74.4 percent to 111.0 percent of GDP at end-2023. At end-2024, the revised debt statistics show central government de..
+--- '111\\.0': 1 hits
+   p-: ..nciliation exercise that led the authorities to revise the stock of central government debt from 74.4 percent to 111.0 percent of GDP at end-2023. At end-2024, the revised debt statistics show central government debt reached 118.8..
+--- '118\\.8': 1 hits
+   p-: .. 111.0 percent of GDP at end-2023. At end-2024, the revised debt statistics show central government debt reached 118.8 percent of GDP. The Court of Auditors’ report confirmed significant data misreporting for the 2019-2023 period...
+--- 'audit': 5 hits
+   p-: ... Edward Gemayel, visited Senegal from August 19-26, 2025, to discuss corrective measures following the Court of Auditors' report published on February 12, 2025. The mission engaged with the authorities on actions needed to addres..
+   p-: ..e contours of a potential new IMF-supported program. Key findings and statistics Forvis Mazars, an international audit firm, conducted a comprehensive reconciliation exercise that led the authorities to revise the stock of central..
+--- 'reconcil': 1 hits
+   p-: ..ted program. Key findings and statistics Forvis Mazars, an international audit firm, conducted a comprehensive reconciliation exercise that led the authorities to revise the stock of central government debt from 74.4 percent to 11..
+--- 'Court of Auditors|Cour des Comptes': 2 hits
+   p-: .. Mr. Edward Gemayel, visited Senegal from August 19-26, 2025, to discuss corrective measures following the Court of Auditors' report published on February 12, 2025. The mission engaged with the authorities on actions needed to add..
+   p-: ..3. At end-2024, the revised debt statistics show central government debt reached 118.8 percent of GDP. The Court of Auditors’ report confirmed significant data misreporting for the 2019-2023 period. Growth dynamics: Overall growth..
+
+######## C2 PR26/282 non-hydrocarbon growth 4.7
+   FILE data/raw/imf_country_reports/imf_pr26282_senegal_sla_ecf_2026-09-01.txt
+--- '4\\.7': 1 hits
+   p-: ..on GDP growth eased to 2.2 percent in 2025. In the first quarter of 2026, non-hydrocarbon GDP growth rebounded to 4.7 percent year-on-year, supported by strong private consumption. Inflation: Inflation remained within the target r..
+--- 'non-hydrocarbon': 2 hits
+   p-: ..rowth: Senegal’s overall economy grew by 6.7 percent in 2025 as oil production entered its first full year. Non-hydrocarbon GDP growth eased to 2.2 percent in 2025. In the first quarter of 2026, non-hydrocarbon GDP growth rebounde..
+   p-: ..its first full year. Non-hydrocarbon GDP growth eased to 2.2 percent in 2025. In the first quarter of 2026, non-hydrocarbon GDP growth rebounded to 4.7 percent year-on-year, supported by strong private consumption. Inflation: Infl..
+--- 'first quarter': 1 hits
+   p-: .. oil production entered its first full year. Non-hydrocarbon GDP growth eased to 2.2 percent in 2025. In the first quarter of 2026, non-hydrocarbon GDP growth rebounded to 4.7 percent year-on-year, supported by strong private cons..
+
+######## C3 CR23/250 2022 revenue law, intergenerational fund 10%
+   FILE data/raw/imf/country-reports/CR23-250_2023-07_senegal_program-request.pdf
+--- 'intergenerational': 9 hits
+   p54: ..2, the law on the management of hydrocarbons created a new fiscal framework to ensure debt sustainability, intergenerational wealth sharing, and macroeconomic stabilization. This fiscal framework includes: (i) a fiscal rule exclud..
+   p54: .. (ii) two funds: a stabilization fund to shield fiscal policy from volatility in resource revenues, and an intergenerational fund to ensure a fair distribution of resource wealth across generations; (iii) a revenue sharing rule, w..
+--- 'stabilization fund': 4 hits
+   p54: ..revenue, which should be consistent with the WAEMU fiscal deficit convergence criteria; (ii) two funds: a stabilization fund to shield fiscal policy from volatility in resource revenues, and an intergenerational fund to ensure a f..
+   p54: ..cated to the intergenerational fund each year, and (iv) a ceiling on the accumulation of resources in the stabilization fund that serves to determine annual resources allocated to reach this ceiling within 6 years. 2. Given debt v..
+--- '10 percent': 10 hits
+   p49: ..articular, the US$) amid spillovers to the euro area from the war in Ukraine. The 2022 average REER was about 10 percent lower than during the five preceding years. Assessment. The current account model suggests REER over-valuatio..
+   p50: ..s subjective assessment of the risks surrounding the baseline (“low” is meant to indicate a probability below 10 percent, “medium” a probability between 10 and 30 percent, and “high” a probability between 30 and 50 percent). The R..
+--- 'Annex IV': 5 hits
+   p16: ..n GDP—to limit procyclicality and set aside resources, in line with the law on the management of hydrocarbons (Annex IV). As a transition path toward a full-fledged fiscal rule framework, and during the program period (2023-2026),..
+   p54: ..rdinated, efficient manner, rather than on an ad-hoc basis. [[page 54]] SENEGAL 50 INTERNATIONAL MONETARY FUND Annex IV. A New Fiscal Rule Senegal recently adopted a new fiscal framework to manage oil and gas revenues (which will ..
+--- 'local content': 0 hits
+
+######## D1 PID Court of Auditors 99.7 / 12.3
+   FILE data/raw/worldbank/T1.6/wb_pid_p510613_2025_04.pdf
+--- '99\\.7': 1 hits
+   p4: ..the period 2019 - 2023. The audit report assessed the end-2023 fiscal deficit at 12.3 percent and debt to GDP at 99.7 percent, 7.40 an d 20 percentage points higher, respectively, than previously reported official figures. Key und..
+--- '12\\.3': 1 hits
+   p4: ..vere fiscal misreporting during the period 2019 - 2023. The audit report assessed the end-2023 fiscal deficit at 12.3 percent and debt to GDP at 99.7 percent, 7.40 an d 20 percentage points higher, respectively, than previously re..
+--- 'Court of Auditors|Cour des Comptes': 1 hits
+   p3: ..gram is intended to urgently respond to the findings of the audit report by the Supreme Audit Institution (Cour des Comptes - CdC) made public on February [[page 4]] The World Bank Public Financial and Debt Management and Digitali..
+--- 'February 2025|February 12|12 February': 0 hits
+
+######## E1 WTO member page dates
+   FILE data/raw/wto/T1.6/wto_senegal_member_page.htm
+--- '1 January 1995': 1 hits
+   p-: ..his page gathers key information on Senegal's participation in the WTO. Senegal has been a WTO member since 1 January 1995 and a member of GATT since 27 September 1963. News Trade statistics Maps Trade per capita Trade to GDP rati..
+--- '27 September 1963': 1 hits
+   p-: ..'s participation in the WTO. Senegal has been a WTO member since 1 January 1995 and a member of GATT since 27 September 1963. News Trade statistics Maps Trade per capita Trade to GDP ratio Merchandise exports Merchandise imports C..
+
+######## E2 WTO member info (docs copy)
+   FILE data/raw/wto_docs/wto_member_information_senegal.html
+--- '1 January 1995': 1 hits
+   p-: ..his page gathers key information on Senegal's participation in the WTO. Senegal has been a WTO member since 1 January 1995 and a member of GATT since 27 September 1963. News Trade statistics Maps Trade per capita Trade to GDP rati..
+--- '27 September 1963': 1 hits
+   p-: ..'s participation in the WTO. Senegal has been a WTO member since 1 January 1995 and a member of GATT since 27 September 1963. News Trade statistics Maps Trade per capita Trade to GDP ratio Merchandise exports Merchandise imports C..
+
+######## E3 WTO LDC list
+   FILE data/raw/wto/t17_wto_ldc_members_page_2026-11-07.html
+--- 'Senegal': 1 hits
+   p-: ..atic Republic Lesotho Liberia Madagascar Malawi Mali Mauritania Mozambique Myanmar Nepal Niger Rwanda Samoa --> Senegal Sierra Leone Solomon Islands Tanzania Timor-Leste Togo Uganda Yemen Zambia Four more least-developed countries..
+--- 'least.developed': 6 hits
+   p-: .. WTO | Understanding the WTO - least-developed countries WORLD TRADE ORGANIZATION Home | About WTO | News & events | Trade topics | WTO membership | Documents & resources | External relations Contact us | Site map | ..
+   p-: ..ons Contact us | Site map | A-Z | Search espaol franais home the wto what is the wto? understanding the wto least-developed countries UNDERSTANDING THE WTO: THE ORGANIZATION Least-developed countries The WTO recognizes as least-de..
+
+######## F1 WTO RTA factual presentation WAEMU
+   FILE data/raw/wto_docs/WTO_RTA_factual_presentation_WAEMU.pdf
+--- '10 January 1994': 1 hits
+   p1: .. d'Ivoire, Republic of Mali, Republic of Niger, Republic of Senegal and Togolese Republic Date of signature 10 January 1994 Date of entry into force 1 January 2000 Transition period for full implementation Not available Date of fu..
+--- '1 August 1994': 0 hits
+--- '1 January 2000': 1 hits
+   p1: ..Niger, Republic of Senegal and Togolese Republic Date of signature 10 January 1994 Date of entry into force 1 January 2000 Transition period for full implementation Not available Date of full implementation Not available Website a..
+--- 'customs union': 0 hits
+--- '40 ?%|40 per cent': 1 hits
+   p2: ..ct is less than 60% of the total raw material used in the production process and when the value added is at least 40% of the ex -factory price of the industrial product . T hese percentages may be modified by the Council of Minist..
+--- 'value added': 1 hits
+   p2: ..f the imported product is less than 60% of the total raw material used in the production process and when the value added is at least 40% of the ex -factory price of the industrial product . T hese percentages may be modified by t..
+--- 'rules of origin': 2 hits
+   p2: .. [[page 2]] - 2 - Table 4: Provisions of the Agreement Provision Relevant Article(s) Additional Information Rules of origin Title III of the Annex Rules of origin are set o ut in Title III of the Annex to the Agreement. Chapter I ..
+   p2: ..f the Agreement Provision Relevant Article(s) Additional Information Rules of origin Title III of the Annex Rules of origin are set o ut in Title III of the Annex to the Agreement. Chapter I deals with non -processed products, as ..
+--- 'Council of Ministers': 2 hits
+   p2: ..least 40% of the ex -factory price of the industrial product . T hese percentages may be modified by the Council of Ministers. The originating status is proved by a "certificate of or igin" issued by the competent authorities of t..
+   p3: ..on comprises the following bodies : The Conference of Heads of State and Government (paragraph 1) ; t he Council of Ministers (paragraph 2) ; t he Commission (paragraph 3) ; a nd the Court of Justice and Court of Auditors (Section..
+
+######## G1 BCEAO chronology key dates
+   FILE data/raw/bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf
+--- '29 janvier 2025': 0 hits
+--- 'CEDEAO': 9 hits
+   p56: ..re. 28 mai – Signature à Lagos du Traité instituant la Communauté Economique des Etats de l'Afrique de l'Ouest (CEDEAO). 25 juin – Signature à Lagos de l'accord portant création de la Chambre de Compensation de l'Afrique de l'Oues..
+   p74: .., bilan et perspectives ». 23-25 juillet – Au cours de sa réunion tenue à Dakar, le Conseil des Ministres de la CEDEAO entérine la proposition du Comité des Gouverneurs de banques centrales des pays membres de la CEDEAO relative à..
+--- '12 janvier 1994': 0 hits
+--- '10 janvier 1994': 0 hits
+--- '1er janvier 1999|1 janvier 1999': 0 hits
+--- '655,957': 0 hits
+--- 'd.valuation': 7 hits
+   p18: .. BCEAO ETATS MEMBRES DE L'UMOA AFRIQUE ET MONDEEMISSION ET AUTRES ACTIVITES BANCAIRES 1945 1946 26 décembre – Dévaluation du franc. La livre s'établit à 480 F et le dollar à 119,10 F. Le franc ne sera stabilisé qu'après 7 dévaluat..
+   p18: ..valuation du franc. La livre s'établit à 480 F et le dollar à 119,10 F. Le franc ne sera stabilisé qu'après 7 dévaluations successives en 13 ans. 22 mars – Création à Lomé de l’agence de la Banque Nationale pour le Commerce et l’I..
+--- 'si.ge': 55 hits
+   p9: ..e Occidentale Française (AOF). 29 juin – Décret portant création de la Banque de l’Afrique Occidentale (BAO). Le siège de la BAO est fixé à Paris (78, rue de Provence) et Henri NOUVION fut nommé premier Directeur du nouvel établis..
+   p13: ..20 janvier – Signature des accords de la Haye instituant la Banque des Règlements Internationaux. La BRI dont le siège est à Bâle a commencé son activité le 17 avril 1930, ce qui fait d'elle la plus ancienne institution financière..
+
+######## G2 BCEAO histoire du franc CFA
+   FILE data/raw/bceao/t17_bceao_histoire-du-franc-cfa_2026-11-07.html
+--- '655,957': 1 hits
+   p-: .. FCFA = 0,02 FF Dévaluation du FCFA 12 janvier 1994 1 FCFA = 0,01 FF Arrimage du FCFA à l’euro 1er janvier 1999 655,957 FCFA = 1 euro Convertibilité garantie en franc français par le Trésor Français ; possible en devises à travers..
+--- '1999': 1 hits
+   p-: ..1960 1 FCFA = 0,02 FF Dévaluation du FCFA 12 janvier 1994 1 FCFA = 0,01 FF Arrimage du FCFA à l’euro 1er janvier 1999 655,957 FCFA = 1 euro Convertibilité garantie en franc français par le Trésor Français ; possible en devises à t..
+--- '1994': 1 hits
+   p-: .. 2,00 FF Instauration du nouveau Franc Français 1er janvier 1960 1 FCFA = 0,02 FF Dévaluation du FCFA 12 janvier 1994 1 FCFA = 0,01 FF Arrimage du FCFA à l’euro 1er janvier 1999 655,957 FCFA = 1 euro Convertibilité garantie en fra..
+--- '50 ?F|100 ?F': 0 hits
+--- 'd.valuation': 2 hits
+   p-: ..’Union Monétaire de l’Afrique Centrale (UMAC). Parité FCFA Création du FCFA 26 décembre 1945 1 FCFA = 1,70 FF Dévaluation du franc Francais (FF) 17 octobre 1948 1 FCFA = 2,00 FF Instauration du nouveau Franc Français 1er janvier 1..
+   p-: ..FF) 17 octobre 1948 1 FCFA = 2,00 FF Instauration du nouveau Franc Français 1er janvier 1960 1 FCFA = 0,02 FF Dévaluation du FCFA 12 janvier 1994 1 FCFA = 0,01 FF Arrimage du FCFA à l’euro 1er janvier 1999 655,957 FCFA = 1 euro Co..
+
+######## G3 BCEAO presentation UMOA
+   FILE data/raw/bceao/t17_bceao_presentation-de-lumoa_2026-11-07.html
+--- 'huit': 0 hits
+--- 'Dakar': 1 hits
+   p-: ..ue Centrale des Etats de l’Afrique de l’Ouest est un établissement public international dont le siège est fixé à Dakar. Elle est l’Institut d’émission commun aux états membres de l’UMOA... Lire plus Missions Cadre Institutionnel O..
+--- '10 janvier 1994': 0 hits
+--- 'si.ge': 1 hits
+   p-: .. la BCEAO La Banque Centrale des Etats de l’Afrique de l’Ouest est un établissement public international dont le siège est fixé à Dakar. Elle est l’Institut d’émission commun aux états membres de l’UMOA... Lire plus Missions Cadre..
+--- 'union douani': 0 hits
+
+######## H1 TPR annex: constitution, PM, geography
+   FILE data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf
+--- 'January 2001': 2 hits
+   p12: .. 2 TRADE AND INVESTMENT REGIMES 2.1 Overview 2.1. The Constitution of the Republic of Senegal was adopted in January 2001, and a mended three times during the review period: in 2009, in 2012 and in 2016. 1 The constitutional refor..
+   p13: ..d, 2009-2017 Area Instrument/text Latest amendment General Constitution of the Republic of Senegal, dated 22 January 2001 Law No. 2013-10 containing the General Code on Local Authorities 2016 Customs regime Law No. 2014-10 on the ..
+--- 'Prime Minister': 2 hits
+   p12: ..rm of office. 2.2. Executive power is vested in the President of the Republic, and the Government, led by a Prime Minister. 2 The President of the Republic is elected by direct universal suffrage and by an absolute majority of vot..
+   p12: ..vities. 2.4. The power to initiate legislation is vested concurrently in the President of the Republic, the Prime Minister and the deputies. Draft and proposed laws are prepared by the various ministerial departments and submitted..
+--- '700 km': 0 hits
+--- '180,000': 0 hits
+--- 'Cabo Verde|Cape Verde': 0 hits
+--- 'westernmost': 0 hits
+--- 'tropical': 0 hits
+--- 'Wolof': 0 hits
+--- 'Dakar region': 1 hits
+   p45: ..onstruction materials, energy and water subsectors. Manufacturing activities are heavily concentrated in the Dakar region, where 91% of the enterprises are located. Table 4.9 Some manufacturing indicators, 2009-2016 2009 2010 2011..
+
+######## H2 TPR annex: CET 2015, bindings, 115 lines, renegotiate
+   FILE data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf
+--- '1 January 2015': 0 hits
+--- '115 ': 1 hits
+   p22: .. rates ranging from 15 % to 30%. With a maximum CET at 35%, the rates applied by Senegal exceed bound levels for 115 tariff lines (common report, section 3.1.4.1). Senegal bound "other duties and taxes" on imports at 150 %. In 201..
+--- 'bound': 6 hits
+   p22: ..the preferential tariff regime of each of these comm unities (common report, section 3.1.4.2). 3.19. Senegal has bound all its tariff lines at rates ranging from 15 % to 30%. With a maximum CET at 35%, the rates applied by Senegal..
+   p22: ..s tariff lines at rates ranging from 15 % to 30%. With a maximum CET at 35%, the rates applied by Senegal exceed bound levels for 115 tariff lines (common report, section 3.1.4.1). Senegal bound "other duties and taxes" on imports..
+--- 'renegotiat': 1 hits
+   p22: ..rved the right to modify its schedule of tariff concessions over the following three years12, but the work of renegotiation has not yet commenced. 3.1.5 Other taxes 3.20. VAT is an important source of revenue for Senegal's Governm..
+--- 'Article XXVIII': 0 hits
+
+######## H3 TPR annex: SEZ law 2017-06, Diass, free export enterprise
+   FILE data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf
+--- '2017-06': 2 hits
+   p13: ..on the establishment, organization and functioning of commercial courts and commercial appeal chambers. Law No. 2017-06 of 6 January 2017 on special economic zones (ZES) Law No. 2011-07 on the property ownership system 2012 2011 T..
+   p18: ..ng and establishing the rules of organization and operation of the special integrated economic zone. 22 Law No. 2017-06 of 6 January 2017 on special economic zones. (ZES). 23 Law No. 2017-07 of 6 January 2017 on the package of inc..
+--- '2017-07': 1 hits
+   p18: ..ial integrated economic zone. 22 Law No. 2017-06 of 6 January 2017 on special economic zones. (ZES). 23 Law No. 2017-07 of 6 January 2017 on the package of incentives applicable in special economic zones. 24 Decree No. 2017-932 es..
+--- '15%': 7 hits
+   p6: ..r review, the share of the agricultural sector (including livestock, hunting, fishing and forestry) varied around 15% of GDP, while the manufacturing share is about 13%. Senegal's external sector is characterized by a structural d..
+   p16: ..under community provisions (common report sectio n 2). In 2013, it was readjusted from 25% to 30%, with a reduced 15% rate for free export enterprises. The minimum flat rate tax (IMF), which is payable in the event of a deficit or..
+--- '25 years': 1 hits
+   p42: ..xploration permit (with a maximum duration of two years); and exploitation concession, granted for a period of 25 years, renewable once only for ten years). The Petroleum Code is being revised. 4.43. Exploration permits and exploi..
+--- 'Diass': 2 hits
+   p18: ..tain taxes and charges such as the business tax and property taxes. 2.35. In May 2017, a new zone was created in Diass under the ZES regime. 24 The zone is dedicated to enterprises with a minimum investment of CFAF 100 million and..
+   p18: .. 2017 on the package of incentives applicable in special economic zones. 24 Decree No. 2017-932 establishing the DIASS special integrated economic zone (ZESID). [[page 19]] WT/TPR/S/362 • Senegal - 428 - 3 TRADE POLICIES AND PRACT..
+--- '100 million': 5 hits
+   p17: ..sions apply to newly established enterprises and to expansion projects involving a minimum investment of CFAF 100 million. The Code is open to enterprises acti ve in traditional sectors (agriculture, manufacturing, mining and tour..
+   p18: ..ated in Diass under the ZES regime. 24 The zone is dedicated to enterprises with a minimum investment of CFAF 100 million and which are able to create at least 150 direct jobs during their first year of operation. These enterprise..
+--- '150 ': 5 hits
+   p12: ..ions were held in 2012. 2.3. Legislative power is exercised by the National Assembly , which currently comprises 150 deputies elected by direct universal suffrage for a term of five years. Reinstated in 2007, the Senate was again ..
+   p18: .. is dedicated to enterprises with a minimum investment of CFAF 100 million and which are able to create at least 150 direct jobs during their first year of operation. These enterprises undertake to generate at least 60% of their t..
+--- '60%': 2 hits
+   p18: ..e at least 150 direct jobs during their first year of operation. These enterprises undertake to generate at least 60% of their turnover from exports. 2.36. Businesses may also set up under other sectoral regimes, in particular the..
+   p36: ..ector. 4.11. Within this subsector, the Senegalese State subsidizes the purchase of agricultural machinery (up to 60%) and seeds. In t he case of seeds, the level of the subsidy is set each year, but the total amount has varied be..
+--- '80%': 2 hits
+   p19: .. at least 40 % of the compensating products. The free export enterprises regime, with the obligation to re-export 80% of output, has expired (section 2.4.3). 3.5. Customs clearance is handled through the c omputerized processing o..
+   p46: ..upgrading and modernization programme (PMN). 24 The grants provided under the programme include the financing of: 80% of the costs for the diagnostic study and preparation of the Upgrading Plan; 30 % of the costs of equipment, in ..
+--- 'December 2016': 12 hits
+   p4: ..09-2013 ...................................................... 435 Table 3.4 Technical regulations in force, December 2016 ...................................................... 436 Table 3.5 Situation of the principal State-owned..
+   p4: ............................................. 454 Table 4.10 Situation of approved credit establishments at 31 December 2016 ......................... 455 Table 4.11 Port traffic trends, 2009-2016 .....................................
+--- 'free export enterprise': 7 hits
+   p16: ..n to the provisions of ordinary law, investment legislation encompasses the Investment Code; the Law on Free Export Enterprises; and the Law on the Special Integrated Economic Zone. 2.25. Reformed in 2012, the General Tax Code (CG..
+   p16: ..ons (common report sectio n 2). In 2013, it was readjusted from 25% to 30%, with a reduced 15% rate for free export enterprises. The minimum flat rate tax (IMF), which is payable in the event of a deficit or a weak performance, is..
+--- 'Special Integrated Economic Zone|special integrated economic zone': 4 hits
+   p16: ..egislation encompasses the Investment Code; the Law on Free Export Enterprises; and the Law on the Special Integrated Economic Zone. 2.25. Reformed in 2012, the General Tax Code (CGI) 15 covers the main taxes and charges levied on..
+   p18: ..e labour regime.19 2.4.3 Other regimes 2.33. The free zone regime 20 expired in December 2016. The Special Integrated Economic Zone (ZESI) regime21 was established in 2007 and is supposed to replace the free zone regimes. It is me..
+--- 'agribusiness': 3 hits
+   p18: ..gime 22, which extends the scope of application specifically to include activities geared towards developing agribusiness, information and communication technologies, tourism, medical services, and manufacturing industries . Enter..
+   p45: ..gional industrial logistics hub".22 The planned action includes the establishment of industrial platforms in agribusiness, textiles/clothing and construction materials; the creation of an industrial pole for high value added activ..
+--- 'main tools for promoting exports': 1 hits
+   p25: ..tial). 3.42. The free zone regime and, since 2017, the Special Economic Zone (ZES) regime, are the main tools for promoting exports in Senegal (section 2.4.3). 24 These are (tariff reference in brackets): sugar (1701); double conc..
+--- 'APIX': 5 hits
+   p16: .. institutional framework for the supervision of businesses comprises the Ag ency for Investment and Major Works (APIX), the Senegalese Export Promotion Agency (section 3.2.2), and the SME Development and Management Agency (ADEPME)..
+   p16: ..ntify constraints on the development of investment and propose remedial action or formulate guidelines. In 2007, APIX was transformed into a public limited company with a majority State holding, and a Board of Directors that inclu..
+
+######## H4 TPR annex: restrictions
+   FILE data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf
+--- 'poultry': 15 hits
+   p29: ..he products at the border. 3.59. Most of the SPS measures have not been notified to the WTO. The import of live poultry, edible poultry meat and offal, poultry products, used poultry -breeding equipment and appliances has been ban..
+   p29: ..he border. 3.59. Most of the SPS measures have not been notified to the WTO. The import of live poultry, edible poultry meat and offal, poultry products, used poultry -breeding equipment and appliances has been banned since 2005. ..
+--- 'onion': 4 hits
+   p23: ..cept for VAT and the registration tax. 3.25. Senegal has abolished the surtax previously levied on the import of onions and potatoes, as well as the parafiscal tax of 1% on fabrics. 3.1.6 Import prohibitions, restrictions and lice..
+   p23: ..ons, as was the case for sugar in 2013. The same applies to some seasonal products such as carrots, potatoes and onions, which may be subject to an import freeze depending on the time of year. According to the authorities, the pur..
+--- 'potato': 3 hits
+   p23: .. and the registration tax. 3.25. Senegal has abolished the surtax previously levied on the import of onions and potatoes, as well as the parafiscal tax of 1% on fabrics. 3.1.6 Import prohibitions, restrictions and licensing 3.26. ..
+   p23: ..conomic reasons, as was the case for sugar in 2013. The same applies to some seasonal products such as carrots, potatoes and onions, which may be subject to an import freeze depending on the time of year. According to the authorit..
+--- 'groundnut': 26 hits
+   p3: .................................................................................................... 445 4.1.3.1 Groundnuts ........................................................................................................ 445..
+   p22: ..uished between so-called "premium" cigarettes and "value" cigarettes. 14 Edible oil containing at least 30% of groundnut oil is not subject to excise duty. 15 Law No. 2014-29 containing the revised Finance Law for 2014. [[page 23]..
+--- 'CFAF 15': 6 hits
+   p25: ..ort up to the border.24 3.2.2 Export taxes, duties and levies 3.38. Since January 2017, exit duty amoun ting to CFAF 15/kg has been imposed on exports of groundnuts in the shell and CFAF 40/kg on shelled groundnuts. 25 This measur..
+   p26: ..edit for investment made, but have to prove minimum investment of CFAF 100 million. This threshold decreases to CFAF 15 million for companies operating in the primary sector and related activities, as well as those providing certa..
+--- 'CFAF 40': 2 hits
+   p25: ..nce January 2017, exit duty amoun ting to CFAF 15/kg has been imposed on exports of groundnuts in the shell and CFAF 40/kg on shelled groundnuts. 25 This measure is intended to boost local processing, to guarantee sufficient suppl..
+   p53: ..ence was withdrawn in 2016. A new airline company (Air Sénégal SA) was created in April 2016, with a capital of CFAF 40 billion entirely held by the Caisse de dépôt et de consignation. The company is supposed to operate its inaugu..
+--- 'scrap': 3 hits
+   p25: ..community provisions (common report, section 3.2.3), and to multilateral agreements it has signed. The export of scrap metal and ferrous by -products has been banned since May 2013.26 This measure is intended to guarantee supplies..
+   p25: ..tal and ferrous by -products has been banned since May 2013.26 This measure is intended to guarantee supplies of scrap metal for domest ic industry. Following the inclusion of Pterocarpus erinaceus in Appendix II to the Convention..
+--- 'May 2013': 2 hits
+   p25: ..ultilateral agreements it has signed. The export of scrap metal and ferrous by -products has been banned since May 2013.26 This measure is intended to guarantee supplies of scrap metal for domest ic industry. Following the inclusi..
+   p25: ..ts (Chapter 27 of the HS). 25 Law No. 2016-35 containing the Finance Law for 2017. 26 Decree No. 2013-587 of 2 May 2013 suspending the export of scrap metal and ferrous by-products. 27 The listing of Pterocarpus erinaceus (togethe..
+--- 'Mining Code': 10 hits
+   p13: ..ities Law No. 2015-18 of 13 July 2015 on the Maritime Fisheries Code Mining and energy Law No. 2016-32 on the Mining Code Law No. 2010-21 on renewable energy Law No. 2010-22 of 15 December 2010 governing the biofuels sector Law No..
+   p18: ..sinesses may also set up under other sectoral regimes, in particular the Petroleum Code (section 4.2) and the Mining Code (section 4.2). 19 Workers recruited by enterprises approved under the Investment Code are considered as addi..
+--- '1\\.5%': 2 hits
+   p41: ..e (percentage of commercial value where applicable) Phosphate of aluminium, phosphate of lime 5% Phosphoric acid 1.5% Cement 1% Iron 5% (2% in case of local processing) Base metals, radioactive substances 3.5% (1.5% in case of loc..
+   p41: ..hosphoric acid 1.5% Cement 1% Iron 5% (2% in case of local processing) Base metals, radioactive substances 3.5% (1.5% in case of local processing) Gold 5% (3.5% if refined locally) Zircon, ilmenite and other heavy metals 5% Diamon..
+--- 'Fisheries Code|fisheries code|Maritime Fisheries': 5 hits
+   p13: ..6 implementing the PPP Law 2015 Agriculture and related activities Law No. 2015-18 of 13 July 2015 on the Maritime Fisheries Code Mining and energy Law No. 2016-32 on the Mining Code Law No. 2010-21 on renewable energy Law No. 201..
+   p38: ..conomy is responsible for the supervision and regulation of fishery activities, which are governed by the Maritime Fisheries Code. Legislation on inland fisheries and aquaculture is in the process of adoption. 4.23. Senegal adopte..
+--- 'observer': 1 hits
+   p39: ..ns the use of monofilament nets, and obliges foreign vessels engaged in industrial fishing to take on board an observer appointed by the Senegalese go vernment. The legislation raised the amounts of fines and introduced the possib..
+--- 'monofilament': 1 hits
+   p39: ..Fisheries Code provides, among other things, for the consideration of port State measures 9, bans the use of monofilament nets, and obliges foreign vessels engaged in industrial fishing to take on board an observer appointed by th..
+--- 'import licensing': 3 hits
+   p15: ..N/1-7, 27 August 2009 Gaseous fuels - specifications for butane G/TBT/N/SEN/7, 27 August 2009 Agreement on Import Licensing Procedures (3) Notification under Article 7.3 of the Agreement on Import Licensing Procedures G/LIC/N/3/SE..
+   p15: ..ugust 2009 Agreement on Import Licensing Procedures (3) Notification under Article 7.3 of the Agreement on Import Licensing Procedures G/LIC/N/3/SEN/5, 23 September 2013 Tariffs (1) Schedule XLIX – Senegal G/MA/323, 7 January 2015..
+--- 'safeguard': 2 hits
+   p23: ..ecurity or morality; to protect the life or health of persons and animals; to protect the envi ronment; and to safeguard competition. For example, drugs and narcotic substances, pornographic publications, hallucinogenic products a..
+   p24: ..e's general budget. The a pplication of this measure could be problematic with regard to the WTO provisions on safeguard measures. 3.1.8 Other measures 3.32. Senegal applies the trade sanctions adopted by the United Nations or by ..
+--- 'wheat flour': 5 hits
+   p15: ..rriers to Trade (9) Sterile packaging G/TBT/N/SEN/9, 4 May 2016 Edible oils fortified with vitamin A and soft wheat flour fortified with iron and folic acid G/TBT/N/SEN/8, 16 November 2009 Specifications for fuel oil, diesel oil; ..
+   p20: ..utonomous port of Dakar (which deal with close to 95 % of customs revenue). These are mo tor vehicles, sugar, wheat flour, tomato paste, pepper, refined ve getable oil, electric batteries and exercise books. 3.11. In August 2016, ..
+--- 'not been notified|not notified': 1 hits
+   p29: ..ry certificate and assesses the quality of the products at the border. 3.59. Most of the SPS measures have not been notified to the WTO. The import of live poultry, edible poultry meat and offal, poultry products, used poultry -br..
+--- 'petroleum code|Petroleum Code': 9 hits
+   p13: ..gy Law No. 2010-22 of 15 December 2010 governing the biofuels sector Law No. 98-05 of 8 January 1998 on the Petroleum Code 2012 Environment Law No. 2015-09 on the banning of plastic bags Services Law No. 2011-01 on the Telecommuni..
+   p18: ..eir turnover from exports. 2.36. Businesses may also set up under other sectoral regimes, in particular the Petroleum Code (section 4.2) and the Mining Code (section 4.2). 19 Workers recruited by enterprises approved under the Inv..
+
+######## H5 TPR annex: BITs 28/16, tax exemptions 122.1 / 64.0 / 4.8% / 41.0
+   FILE data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf
+--- 'bilateral investment': 1 hits
+   p17: ..F 1.8 million), to 14 % on gross income between CFAF 2.4 and CFAF 3 million. 2.28. Senegal has signed 28 bilateral investment treaties (BITs) of which 16 are currently in force.16 During the review period, BITs were concluded with..
+--- '16 ': 93 hits
+   p2: .. Recent economic developments .................................................................................. 416 1.3 Trade performance .............................................................................................
+   p3: ................................................... 464 CHARTS Chart 1.1 Structure of merchandise trade, 2009 and 2016 .................................................... 418 Chart 1.2 Direction of merchandise trade, 2009 and 2016 ..
+--- '122\\.1': 1 hits
+   p26: .., 2009-2013 (CFAF billion, unless otherwise indicated) 2009 2010 2011 2012 2013 Total exemptions 64.7 87.8 107.6 122.1 64.0 - Mining Code 18.2 60.1 82.9 102.0 41.0 - Petroleum Code 0.1 0.1 3.4 1.7 9.0 - Exempt transactions 3.6 7.6..
+--- '64\\.0': 2 hits
+   p26: ..-2013 (CFAF billion, unless otherwise indicated) 2009 2010 2011 2012 2013 Total exemptions 64.7 87.8 107.6 122.1 64.0 - Mining Code 18.2 60.1 82.9 102.0 41.0 - Petroleum Code 0.1 0.1 3.4 1.7 9.0 - Exempt transactions 3.6 7.6 8.2 3..
+   p37: ..sand head) Year 2009 2010 2011 2012 2013 2014 2015 2016 Bovine cattle 3,260.9 3,313.1 3,345.5 3,379.0 3,429.7 3,464.0 3,498.6 3,540.6 Sheep 5,382.9 5,571.3 5,715.6 5,887.1 6,081.3 6,263.8 6,464.2 6,677.5 Goats 4,598.5 4,754.8 4,88..
+--- '4\\.8%': 3 hits
+   p10: ..United Arab Emirates 2.9% France 15.9% Nigeria 8.8% Netherlands 4.0% Spain 4.0% Spain 4.9% Netherlands5.3% China 4.8% Thailand 4.8% Source: WTO Secretariat calculations based on data from the UNSD Comtrade database (SITC Rev.3). 1..
+   p10: ..irates 2.9% France 15.9% Nigeria 8.8% Netherlands 4.0% Spain 4.0% Spain 4.9% Netherlands5.3% China 4.8% Thailand 4.8% Source: WTO Secretariat calculations based on data from the UNSD Comtrade database (SITC Rev.3). 1.16. During th..
+--- '41\\.0': 1 hits
+   p26: ..dicated) 2009 2010 2011 2012 2013 Total exemptions 64.7 87.8 107.6 122.1 64.0 - Mining Code 18.2 60.1 82.9 102.0 41.0 - Petroleum Code 0.1 0.1 3.4 1.7 9.0 - Exempt transactions 3.6 7.6 8.2 3.2 n.a. - Suspension of VAT 42.8 20.0 13..
+
+######## H6 TPR main: WAEMU treaty 11 January 1994, rules of origin 30%, AGOA, ECOWAS free movement, single currency 2020
+   FILE data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf
+--- '11 January 1994': 1 hits
+   p24: ..on (WAEMU) complements the West African Monetary Union (WAMU) (section 1.2). The WAEMU Treaty was signed on 11 January 1994 by all member States except the Republic of Guinea -Bissau, which acceded to it on 5 March 1997, and was r..
+--- '10 January 1994': 0 hits
+--- '30%': 15 hits
+   p26: ..l assi stance for the period 2014-2020 is €31.5 billion, of which €29 billion under the 11 th EDF, an increase of 30% over the 10th EDF. 2.20. The Cotonou Agreement provides for the negotiation of regional EPAs, which were to repl..
+   p36: ..r working) requires either a change in the first four digits of the HS tariff heading or community value added of 30% or more of the ex -factory cost price excluding tax for the said products. 3.36. The status of originating indus..
+--- 'four-digit|4-digit|tariff heading': 1 hits
+   p36: ..rigin status (sufficient processing or working) requires either a change in the first four digits of the HS tariff heading or community value added of 30% or more of the ex -factory cost price excluding tax for the said products. ..
+--- 'AGOA': 7 hits
+   p17: ..y 's share in WAEMU exports has not increased despite implementation of the African Growth and Opportunity Act ( AGOA). The Commission explains this by the low supply capacity of local companies, the lack of an adequate legal and ..
+   p26: ..merica 2.22. The countries eligible for preferences under the United States' African Growth and Opportunity Act (AGOA) of October 2000 are those that have achieved or made p rogress in any of the following: establishing a market e..
+--- 'eligib': 14 hits
+   p26: .. MFN customs duties are higher than zero. 2.3.2 Relations with the United States of America 2.22. The countries eligible for preferences under the United States' African Growth and Opportunity Act (AGOA) of October 2000 are those ..
+   p26: ..rtain forms of child labour. When these principles are deemed not to be observed, the country may be declared ineligible. Thus, Guinea-Bissau was one of the 34 countries initially declared eligible under the Act, but was declared ..
+--- 'free movement': 21 hits
+   p8: .. guarantee the origin of the product and the nationality of the manufacturer. Numerous problems apply to the free movement of community goods (either of origin or after release for consumption in a member State) or those in transi..
+   p10: ..tizens of a WAEMU member State, such services are the subject of several regulations designed to install the free movement and establishment of authorized professionals citizens of WAEMU within the community area. Under the GATS, ..
+--- '1980': 0 hits
+--- 'single currency': 1 hits
+   p25: .. Brown Card system (section 4.4.3), and launched a monetary cooperation programme with a view to creating a single currency in 2020. 2.17. In December 2001, a decision by the ECOWAS Conference of Heads of State and Government mand..
+--- '2020': 9 hits
+   p7: .. suppos ed to allow member States, if needed, to adjust over a transitional period of five years until 1 January 2020. 11. This supplementary provision comprises an import adjustment tax, which allows tariff protection to be raise..
+   p25: ..stem (section 4.4.3), and launched a monetary cooperation programme with a view to creating a single currency in 2020. 2.17. In December 2001, a decision by the ECOWAS Conference of Heads of State and Government mandated the ECOWA..
+--- '1 January 2015': 3 hits
+   p38: ..n in effect since 2000. 27 The ECOWAS CET has been applied by all member States since it came into force on 1 January 2015, with the exception of Guinea-Bissau, which has applied it since 30 September 2016. 20 Online information v..
+   p42: ..ts (except for petroleum products) from non -ECOWAS countries for a transitional period of five years as of 1 January 2015. The revenue serves to finance WAEMU. This rate should fall to 0.8% in July 2017, and then to 0.5% in 20193..
+--- 'checkpoint|road': 39 hits
+   p5: ..y the member States, May 2017 .................73 Table 4.7 Texts containing restrictions on access to the WAEMU road transport market, 2017 ...........................................................................................
+   p10: ..ogramme launched by the WAEMU Commission in 2009 should help to end the chaotic competition that is a feature of road transport, encourage the entry of new operators and thus allow costs to fall and improve the security and reliab..
+
+######## H7 TPR govt report g362
+   FILE data/raw/wto/t17_wto_tpr_WT-TPR-G-362_govt_report_waemu_2017_g362_e.pdf
+--- '1980': 0 hits
+--- 'free movement': 12 hits
+   p2: .. of customs computer systems ............................................................ 17 5.2.5 Regime of free movement of goods ............................................................................ 17 5.2.6 Free movemen..
+   p2: ..free movement of goods ............................................................................ 17 5.2.6 Free movement of services ....................................................................................... 18 5.2...
+--- 'single currency': 1 hits
+   p7: ..favourable thanks to a regional market in goods and services and a regional financial market supported by a single currency that facilitates trade among member States by removing the foreign exchange and other risks. 3.2. The citi..
+--- '2020': 6 hits
+   p7: ..hey include Benin's "Benin Revealed", Burkina Faso's National Economic and Social Development Plan (PNDES) 2016 -2020, Côte d'Ivoire's National Development Plan 2016-2020, Mali's Strategic Framework for Economic Recovery and Susta..
+   p7: ..National Economic and Social Development Plan (PNDES) 2016 -2020, Côte d'Ivoire's National Development Plan 2016-2020, Mali's Strategic Framework for Economic Recovery and Sustainable Development (CREDD, 2016 -2018), Niger 's Econ..
+
+######## I1 WTO tariff profile SN
+   FILE data/raw/wto_tariff_profiles/SN_e.pdf
+--- '12\\.0': 3 hits
+   p1: ..member since 1995 Simple average final bound 30.0 29.9 30.0 Total 100 MFN applied Non-Ag 100 Simple average 2025 12.0 15.7 11.5 Ag: Tariff quotas (in %) 0 Trade weighted average 2025 9.2 12.7 8.3 Ag: Special safeguards (in % ) 0 I..
+   p1: ..30 100 11.9 0.2 35 12.4 10.5 30.0 0 30 100 7.7 19.0 10 25.8 29.6 30.0 0 30 100 7.1 6.5 35 9.8 34.3 30.0 0 30 100 12.0 3.8 20 2.4 3.9 30.0 0 30 100 16.2 0.2 35 1.6 1.5 30.0 0 30 100 20.0 0 20 0.3 0 30.0 0 30 100 12.3 1.3 20 0.9 2.1..
+--- '38\\.6': 0 hits
+--- '15\\.7': 2 hits
+   p1: ..r since 1995 Simple average final bound 30.0 29.9 30.0 Total 100 MFN applied Non-Ag 100 Simple average 2025 12.0 15.7 11.5 Ag: Tariff quotas (in %) 0 Trade weighted average 2025 9.2 12.7 8.3 Ag: Special safeguards (in % ) 0 Import..
+   p1: ..ltural products Final bound 0 0 0 0.0 0 100.0 0 0 0 MFN applied 2025 2.0 40.5 21.4 0 35.5 0.5 0 0 0 Imports 2024 15.7 36.7 29.8 0 17.5 0.3 0 0 0 Part A.2 Tariffs and imports by product groups AVG Duty-free Max Binding AVG Duty-fre..
+--- '11\\.5': 1 hits
+   p1: ..ce 1995 Simple average final bound 30.0 29.9 30.0 Total 100 MFN applied Non-Ag 100 Simple average 2025 12.0 15.7 11.5 Ag: Tariff quotas (in %) 0 Trade weighted average 2025 9.2 12.7 8.3 Ag: Special safeguards (in % ) 0 Imports in ..
+--- '9\\.2': 3 hits
+   p1: .. MFN applied Non-Ag 100 Simple average 2025 12.0 15.7 11.5 Ag: Tariff quotas (in %) 0 Trade weighted average 2025 9.2 12.7 8.3 Ag: Special safeguards (in % ) 0 Imports in billion US$ 2024 10.6 2.1 8.5 Duty-free 0 <= 5 5 <= 10 10 <..
+   p1: ..n % in % 30.0 0 30 100 21.5 0 35 0.4 0 29.1 0 30 100 16.3 0 35 0.6 0 30.0 0 30 100 19.8 0 35 1.7 0 30.0 0 30 100 19.2 0 35 0.5 0 29.1 0 30 100 13.2 0 35 11.8 0 30.0 0 30 100 12.3 0 35 1.6 0 30.0 0 30 100 12.6 0 35 1.1 0 29.7 0 30 ..
+--- '10\\.8': 1 hits
+   p1: .. 100 > 100 NAV in % Agricultural products Final bound 0 0 0 0.9 0 99.1 0 0 0 MFN applied 2025 0 26.6 18.9 0 43.8 10.8 0 0 0 Imports 2024 0 37.9 36.0 0 15.8 10.3 0 0 0 Non-agricultural products Final bound 0 0 0 0.0 0 100.0 0 0 0 M..
+--- '0\\.5': 8 hits
+   p1: ..0 37.9 36.0 0 15.8 10.3 0 0 0 Non-agricultural products Final bound 0 0 0 0.0 0 100.0 0 0 0 MFN applied 2025 2.0 40.5 21.4 0 35.5 0.5 0 0 0 Imports 2024 15.7 36.7 29.8 0 17.5 0.3 0 0 0 Part A.2 Tariffs and imports by product group..
+   p1: ...8 10.3 0 0 0 Non-agricultural products Final bound 0 0 0 0.0 0 100.0 0 0 0 MFN applied 2025 2.0 40.5 21.4 0 35.5 0.5 0 0 0 Imports 2024 15.7 36.7 29.8 0 17.5 0.3 0 0 0 Part A.2 Tariffs and imports by product groups AVG Duty-free ..
+--- '30\\.0': 21 hits
+   p1: ..fs and imports: Summary and duty ranges Total Ag Non-Ag WTO member since 1995 Simple average final bound 30.0 29.9 30.0 Total 100 MFN applied Non-Ag 100 Simple average 2025 12.0 15.7 11.5 Ag: Tariff quotas (in %) 0 Trade weighted ..
+   p1: ..d imports: Summary and duty ranges Total Ag Non-Ag WTO member since 1995 Simple average final bound 30.0 29.9 30.0 Total 100 MFN applied Non-Ag 100 Simple average 2025 12.0 15.7 11.5 Ag: Tariff quotas (in %) 0 Trade weighted avera..
+--- '100': 38 hits
+   p1: ..ts: Summary and duty ranges Total Ag Non-Ag WTO member since 1995 Simple average final bound 30.0 29.9 30.0 Total 100 MFN applied Non-Ag 100 Simple average 2025 12.0 15.7 11.5 Ag: Tariff quotas (in %) 0 Trade weighted average 2025..
+   p1: ..nges Total Ag Non-Ag WTO member since 1995 Simple average final bound 30.0 29.9 30.0 Total 100 MFN applied Non-Ag 100 Simple average 2025 12.0 15.7 11.5 Ag: Tariff quotas (in %) 0 Trade weighted average 2025 9.2 12.7 8.3 Ag: Speci..
+
+######## I2 CI binding coverage 33.6
+   FILE data/raw/wto_tariff_profiles/CI_e.pdf
+--- '33\\.6': 1 hits
+   p1: ..ts: Summary and duty ranges Total Ag Non-Ag WTO member since 1995 Simple average final bound 11.2 15.0 8.5 Total 33.6 MFN applied Non-Ag 23.1 Simple average 2025 12.0 15.7 11.5 Ag: Tariff quotas (in %) 0 Trade weighted average 202..
+
+######## I3 GH 14.9
+   FILE data/raw/wto_tariff_profiles/GH_e.pdf
+--- '14\\.9': 1 hits
+   p1: ..s: Summary and duty ranges Total Ag Non-Ag WTO member since 1995 Simple average final bound 91.9 96.7 39.8 Total 14.9 MFN applied Non-Ag 1.5 Simple average 2025 12.0 15.7 11.5 Ag: Tariff quotas (in %) 0 Trade weighted average 2025..
+
+######## I4 ML 40.0
+   FILE data/raw/wto_tariff_profiles/ML_e.pdf
+--- '40\\.0': 1 hits
+   p1: ..s: Summary and duty ranges Total Ag Non-Ag WTO member since 1995 Simple average final bound 29.1 59.1 13.6 Total 40.0 MFN applied Non-Ag 30.5 Simple average 2025 12.0 15.7 11.5 Ag: Tariff quotas (in %) 0 Trade weighted average 202..
+
+######## I5 CV 11.9
+   FILE data/raw/wto_tariff_profiles/CV_e.pdf
+--- '11\\.9': 2 hits
+   p1: ..er since 2008 Simple average final bound 15.9 19.4 15.3 Total 100.0 MFN applied Non-Ag 100.0 Simple average 2024 11.9 13.3 11.7 Ag: Tariff quotas (in %) 0 Trade weighted average 2024 13.0 17.2 11.1 Ag: Special safeguards (in % ) 0..
+   p1: ...8 0 30 4.2 0 21.3 0 35 100 11.5 0.6 30 5.5 0.4 31.8 0 55 100 27.4 0 50 0.9 0 16.7 0 45 100 11.2 8.1 40 7.2 17.6 11.9 0 25 100 4.3 22.1 20 2.1 1.1 15.0 0 35 100 9.1 0 30 1.5 0 36.2 0 55 100 34.5 4.0 55 3.5 1.5 5.0 0 5 100 5.0 0 5 ..
+
+######## K1 WIR 2019 Senegal zones 1970s
+   FILE data/raw/unctad_wir/t17_unctad_wir2019_en.pdf
+--- 'Senegal': 10 hits
+   p81: ..Regional Trends 65 [[page 81]] FDI /f_lows, top 5 host economies, 2018 (Value and change) Togo Cambodia Liberia Senegal .. -28.4% +7.9% +55.2% -11.3% Flows, by range Above $2.0 bn $1.0 to $1.9 bn $0.5 to $0.9 bn $0.1 to $0.4 bn Be..
+   p101: ..st 20 per cent in a mandatory joint-venture arrangement, for the supply of goods and services. In January 2019, Senegal changed its petroleum code to reinforce the preservation of national interests and local content. (iii) New re..
+--- '1970s': 7 hits
+   p155: ..s within a short period of time. Most countries in East and South-South East Asia began establishing SEZs in the 1970s and the early 1980s. In Latin America, the majority of SEZ programmes were introduced in the late 1980s and 199..
+   p157: ..Chapter IV Special Economic Zones 141 [[page 157]] In both West and South Asia, SEZ programmes introduced in the 1970s have also recently been revitalized. Since the 2000s, these economies have introduced different types of zones,..
+
+######## K2 WIR 2026 Senegal
+   FILE data/raw/unctad_wir/t17_unctad_wir2026_en.pdf
+--- 'Senegal': 12 hits
+   p92: .. technology and high-tech projects (Viet Nam). Several countries also enhanced digital investment facilitation: Senegal established a digital investment platform, Mauritania expanded its digital one-stop shop, Indonesia broadened ..
+   p111: ..countries (figure II.18). This included cases against seven LDCs (Angola, Bangladesh, Comoros, Guinea, Myanmar, Senegal and the United Republic of Tanzania), with Comoros and Guinea facing their first known ISDS claims. Figure II...
+--- 'Strategic Investment': 8 hits
+   p18: ..t that the 2025 increase was concentrated in economies with stronger capacity to attract large-scale and strategic investment. This concentration reflects the growing importance of the capital- and technology-intensive high- techn..
+   p39: ..tination for FDI in 2025, with trends indicating a transition from rapid expansion to more selective and strategic investment. Source: UNCTAD, based on information from the Ministry of Commerce, People’s Republic of China. a. Xiny..
+--- 'Socially Responsible': 1 hits
+   p191: .. on national skills, local inputs, quality standards, reporting, and technology and skills transfer. The Socially Responsible Investment regime links incentives to commitments with local authorities and contributions to local deve..
+--- 'seven LDCs|7 LDCs|seven least developed|least developed countries.{0,160}(ISDS|arbitration|cases)': 1 hits
+   p111: ..0 per cent of new cases were brought against developing countries (figure II.18). This included cases against seven LDCs (Angola, Bangladesh, Comoros, Guinea, Myanmar, Senegal and the United Republic of Tanzania), with Comoros and..
+
+######## K3 WIR 2026 financial centres list
+   FILE data/raw/unctad_wir/t17_unctad_wir2026_en.pdf
+--- 'financial cent': 17 hits
+   p15: ..veloped economies and by 2 per cent in developing economies. Excluding conduit flows through major European financial centres, global FDI increased 4 per cent after two consecutive years of decline. The outlook for 2026 is affecte..
+   p17: ..ite geopolitical tensions, trade policy uncertainty and high financing costs. Excluding flows through major financial centres and investment hubs, FDI increased by 4 per cent, after two consecutive years of decline. However, inves..
+--- 'investment hub': 8 hits
+   p17: ..ons, trade policy uncertainty and high financing costs. Excluding flows through major financial centres and investment hubs, FDI increased by 4 per cent, after two consecutive years of decline. However, investment activity became ..
+   p17: ..$1.6 trillion in 2025, from $1.5 trillion in 2024. Conduit flows through major global financial centres and investment hubs subtracted about $40 billion from the total, compared with -$70 billion in 2024. Switzerland and Ireland, ..
+--- 'Mauritius': 8 hits
+   p51: ..number of economies and sectors. African SIDS recorded a 38 per cent increase, to roughly $1.3 billion, led by Mauritius, Seychelles and Cabo Verde. Greenfield and project finance activity also increased, mainly in tourism, logist..
+   p92: ..FDI procedures (Bhutan), eased reinvestment formalities (China), fast-track permits and infrastructure access (Mauritius), single windows for SEZs (Congo, Papua New Guinea), and accelerated procedures for strategic technology and ..
+--- 'Luxembourg': 5 hits
+   p24: .. 20 home economies (Billions of dollars) 2024 2025 United States (1) 252263 Japan (2) 204186 China (3) 192174 Luxembourg (7) 75 101 Hong Kong, China (5) 9395 Singapore (9) 55 94 Germany (11) 46 87 United Kingdom (178) -43 85 Unite..
+   p157: ..ms under IIAs in the past, with several high-profile cases in recent years (e.g. Huawei v. Sweden; Fridman v. Luxembourg). From 1987 to 2025, investors initiated at least 131 treaty-based investor–State arbitration cases related t..
+
+######## K4 WIR 2026 ch01 ISDS LDC
+   FILE data/raw/unctad_wir/wir2026_ch01_en.pdf
+--- 'least developed': 11 hits
+   p3: .. renewable energy, infrastructure (excluding data centres) and manufacturing. Inflows rose significantly in least developed countries FDI in structurally weak and vulnerable economies was driven by least developed countries (+21 p..
+   p3: .. significantly in least developed countries FDI in structurally weak and vulnerable economies was driven by least developed countries (+21 per cent) but remained highly concentrated in a small number of economies and largely confi..
+--- 'Senegal': 0 hits
+--- 'ISDS': 0 hits
+
+######## K5 WIR 2026 ch02 Senegal
+   FILE data/raw/unctad_wir/wir2026_ch02_en.pdf
+--- 'Senegal': 2 hits
+   p12: .. technology and high-tech projects (Viet Nam). Several countries also enhanced digital investment facilitation: Senegal established a digital investment platform, Mauritania expanded its digital one-stop shop, Indonesia broadened ..
+   p31: ..countries (figure II.18). This included cases against seven LDCs (Angola, Bangladesh, Comoros, Guinea, Myanmar, Senegal and the United Republic of Tanzania), with Comoros and Guinea facing their first known ISDS claims. Figure II...
+--- 'Strategic Investment': 0 hits
+--- 'Socially Responsible': 0 hits
+
+######## L1 WTO PTA db Senegal beneficiary
+   FILE data/raw/wto/t17_wto_ptadb_senegal_beneficiary_page_2026-11-07.html
+--- 'Everything But Arms|EBA': 1 hits
+   p-: ..ic of Kosovo (under UNSC res. 1244) Kuwait, the State of Kyrgyz Republic Lao People's Democratic Republic Latvia Lebanese Republic Lesotho Liberia Libya Liechtenstein Lithuania Luxembourg Macao, China Madagascar Malawi Malaysia Ma..
+--- 'African Growth|AGOA': 1 hits
+   p-: ..0 85 326 764 Korea, Republic of Preferential Tariff for LDCs - Republic of Korea LDC-specific 0 01-Jan-2000 52 285 410 United States of America African Growth and Opportunity Act Other PTAs 1 18-May-2000 37 340 840 See also Region..
+--- '18 May 2000|18/05/2000|2000': 2 hits
+   p-: ..-Apr-2015 31-Dec-2020 85 326 764 Korea, Republic of Preferential Tariff for LDCs - Republic of Korea LDC-specific 0 01-Jan-2000 52 285 410 United States of America African Growth and Opportunity Act Other PTAs 1 18-May-2000 37 340..
+   p-: ..of Preferential Tariff for LDCs - Republic of Korea LDC-specific 0 01-Jan-2000 52 285 410 United States of America African Growth and Opportunity Act Other PTAs 1 18-May-2000 37 340 840 See also Regional Trade Agreements (RTAs) ..
+--- 'Cotonou': 0 hits
+--- '31 December 2007|31/12/2007|2007': 0 hits
+--- 'Samoa': 2 hits
+   p-: ..pañol Preferential Trade Arrangements Senegal Select country / territory... Afghanistan Albania Algeria American Samoa Andorra Angola Anguilla Antarctica Antigua and Barbuda Argentina Armenia Australia Austria Azerbaijan Bahamas B..
+   p-: ..helemy Saint Kitts and Nevis Saint Lucia Saint Martin Saint Pierre and Miquelon Saint Vincent and the Grenadines Samoa San Marino Sao Tomé and Principe Saudi Arabia, Kingdom of Senegal Serbia Seychelles Sierra Leone Singapore Sint..
+--- 'Yaound|Lom': 2 hits
+   p-: ..an Islands Central African Republic Ceuta and Melilla Chad Chile China Christmas Island Cocos (Keeling) Islands Colombia Comoros Congo Cook Islands Costa Rica Côte d'Ivoire Croatia Cuba Curaçao Cyprus Czech Republic Democratic Rep..
+   p-: ..Saudi Arabia, Kingdom of Senegal Serbia Seychelles Sierra Leone Singapore Sint Maarten Slovak Republic Slovenia Solomon Islands Somalia South Africa South Georgia and the South Sandwich Islands South Sudan Spain Sri Lanka Sudan Su..
+--- 'end date|End date|expir': 1 hits
+   p-: ..ern Sahara Yemen Zambia Zimbabwe (256) Beneficiary of: Provider Name Type Sub-schemes Initial Entry Into Force End Date United Kingdom Developing Countries Trading Scheme – United Kingdom (As of 19.06.2023) GSP 3 19-Jun-2023 101 3..
+
+######## L2 WTO PTA db all list
+   FILE data/raw/wto/t17_wto_ptadb_all_pta_list_2026-11-07.html
+--- 'Everything But Arms': 0 hits
+--- 'African Growth': 1 hits
+   p-: ..United Kingdom (31.12.2020 to 18.06.2023) GSP 3 01-Jan-2021 18-Jun-2023 99 321 826 United States of America African Growth and Opportunity Act Other PTAs 1 18-May-2000 37 340 840 United States of America Andean Trade Preference Ac..
+--- 'Cotonou': 0 hits
+--- 'Samoa': 0 hits
+--- 'Yaound|Lom': 0 hits
+
+######## L3 WTO Senegal country page (t17)
+   FILE data/raw/wto/t17_wto_senegal_country_page_2026-11-07.html
+--- '1 January 1995': 1 hits
+   p-: ..his page gathers key information on Senegal's participation in the WTO. Senegal has been a WTO member since 1 January 1995 and a member of GATT since 27 September 1963. News Trade statistics Maps Trade per capita Trade to GDP rati..
+--- '27 September 1963': 1 hits
+   p-: ..'s participation in the WTO. Senegal has been a WTO member since 1 January 1995 and a member of GATT since 27 September 1963. News Trade statistics Maps Trade per capita Trade to GDP ratio Merchandise exports Merchandise imports C..
+--- 'West Africa|EPA': 0 hits
+--- 'initialled|30 June 2014': 0 hits
+
+######## M1 AU treaty page: Senegal ratification 12 March 2019, in force 30 May 2019, signed 21 March 2018
+   FILE data/raw/african_union/au_treaty_agreement-establishing-african-continental-free-trade-area.html
+--- 'Senegal': 0 hits
+--- '12/03/2019|12 March 2019': 0 hits
+--- '30/05/2019|30 May 2019|30 may 2019': 0 hits
+--- '21/03/2018|21 March 2018': 0 hits
+--- '54': 0 hits
+
+######## M2 AU investment protocol page: 19 Feb 2023, Senegal, 5 years
+   FILE data/raw/african_union/au_treaty_protocol-agreement-establishing-african-continental-free-trade-area-investment.html
+--- '19/02/2023|19 February 2023|February 2023': 0 hits
+--- 'Senegal': 0 hits
+--- 'five \\(5\\) years|five years|5 years': 0 hits
+--- 'in force|into force': 0 hits
+
+######## M3 AfCFTA secretariat tariff offer status Sep 2026
+   FILE data/raw/afcfta_secretariat/etat_des_lieux_offres_tarifaires_septembre_2026.txt
+--- 'S.n.gal': 3 hits
+   p-: ..rice Maroc Mozambique Namibie Niger Nigeria Rwanda République arabe sahraouie démocratique São Tomé-et-Príncipe Sénégal Seychelles Sierra Leone Somalie * Afrique du Sud Tanzanie Togo Tunisie Ouganda Zambie Zimbabwe — Étape 02 48 L..
+   p-: ..u Kenya Lesotho Libéria Madagascar Malawi Mali Mauritanie Maurice Maroc Mozambique Namibie Niger Nigeria Rwanda Sénégal Seychelles Sierra Leone Afrique du Sud Soudan du Sud Tanzanie Gambie Togo Tunisie Ouganda Zambie Zimbabwe — Ét..
+--- 'Ghana': 4 hits
+   p-: ..Côte d’Ivoire République démocratique du Congo Djibouti Égypte Guinée équatoriale Eswatini Éthiopie Gabon Gambie Ghana Guinée Guinée-Bissau Kenya Lesotho Libéria Madagascar Malawi Mali Mauritanie Maurice Maroc Mozambique Namibie N..
+   p-: ..d Comores Congo Côte d’Ivoire République démocratique du Congo Égypte Guinée équatoriale Eswatini Éthiopie Gabon Ghana Guinée Guinée-Bissau Kenya Lesotho Libéria Madagascar Malawi Mali Mauritanie Maurice Maroc Mozambique Namibie N..
+--- 'Nigeria': 4 hits
+   p-: ..ée Guinée-Bissau Kenya Lesotho Libéria Madagascar Malawi Mali Mauritanie Maurice Maroc Mozambique Namibie Niger Nigeria Rwanda République arabe sahraouie démocratique São Tomé-et-Príncipe Sénégal Seychelles Sierra Leone Somalie * ..
+   p-: ..ée Guinée-Bissau Kenya Lesotho Libéria Madagascar Malawi Mali Mauritanie Maurice Maroc Mozambique Namibie Niger Nigeria Rwanda Sénégal Seychelles Sierra Leone Afrique du Sud Soudan du Sud Tanzanie Gambie Togo Tunisie Ouganda Zambi..
+--- 'adopt': 3 hits
+   p-: ..erra Leone Somalie * Afrique du Sud Tanzanie Togo Tunisie Ouganda Zambie Zimbabwe — Étape 02 48 LPCT vérifiés et adoptés par le CdM Algérie Angola Bénin Botswana Burkina Faso Burundi Cap-Vert Cameroun République centrafricaine Tch..
+   p-: ..e Éthiopie Ghana Kenya Maurice Namibie Nigeria Rwanda Tanzanie Tunisie Afrique du Sud — Étape 05 22 Pays qui ont adopté des LPCT mais qui ne les ont pas encore domestiquées Angola Bénin Burkina Faso Cap-Vert République centrafrica..
+--- 'national|gazett|journal': 4 hits
+   p-: ..o Tunisie Ouganda Zambie Zimbabwe — Étape 03 26 LPCT domestiquées (offres tarifaires transposées dans le droit national et prêtes à être implémentées) Algérie Botswana Burundi Cameroun Égypte Eswatini Éthiopie Ghana Kenya Lesotho ..
+   p-: .., les États parties sont tenus de domestiquer ces listes. Il s’agit de les intégrer dans leur corpus juridique national. Dans certains pays, la domestication des listes de concessions tarifaires se fait à travers la publication da..
+
+######## M4 AfCFTA secretariat tariff offer status Jul 2026
+   FILE data/raw/afcfta_secretariat/status_of_tariff_offers_july_2026.txt
+--- 'Senegal': 3 hits
+   p-: .. Mauritius Morocco Mozambique Namibia Niger Nigeria Rwanda Sahrawi Arab Democratic Republic São Tomé & Príncipe Senegal Seychelles Sierra Leone Somalia * South Africa Tanzania Togo Tunisia Uganda Zambia Zimbabwe No matching countr..
+   p-: ..nya Lesotho Liberia Madagascar Malawi Mali Mauritania Mauritius Morocco Mozambique Namibia Niger Nigeria Rwanda Senegal Seychelles Sierra Leone South Africa South Sudan Tanzania The Gambia Togo Tunisia Uganda Zambia Zimbabwe No ma..
+--- 'Ghana': 4 hits
+   p-: ..ic Chad Comoros Congo Côte d’Ivoire DR Congo Djibouti Egypt Equatorial Guinea Eswatini Ethiopia Gabon The Gambia Ghana Guinea Guinea-Bissau Kenya Lesotho Liberia Madagascar Malawi Mali Mauritania Mauritius Morocco Mozambique Namib..
+   p-: ..ntral African Republic Chad Comoros Congo Côte d’Ivoire DR Congo Egypt Equatorial Guinea Eswatini Ethiopia Gabon Ghana Guinea Guinea-Bissau Kenya Lesotho Liberia Madagascar Malawi Mali Mauritania Mauritius Morocco Mozambique Namib..
+--- 'Nigeria': 4 hits
+   p-: ..uinea-Bissau Kenya Lesotho Liberia Madagascar Malawi Mali Mauritania Mauritius Morocco Mozambique Namibia Niger Nigeria Rwanda Sahrawi Arab Democratic Republic São Tomé & Príncipe Senegal Seychelles Sierra Leone Somalia * South Af..
+   p-: ..uinea-Bissau Kenya Lesotho Liberia Madagascar Malawi Mali Mauritania Mauritius Morocco Mozambique Namibia Niger Nigeria Rwanda Senegal Seychelles Sierra Leone South Africa South Sudan Tanzania The Gambia Togo Tunisia Uganda Zambia..
+--- 'gazett|national law|domestic': 14 hits
+   p-: ..isia Uganda Zambia Zimbabwe No matching countries in this group. Stage 03 22 countries Adopted PSTCs, yet to be gazetted State Parties whose tariff schedules have been adopted but have not yet been published in their national Gaze..
+   p-: ..zetted State Parties whose tariff schedules have been adopted but have not yet been published in their national Gazette. Angola Benin Burkina Faso Cabo Verde Central African Republic Chad Comoros Congo Côte d’Ivoire DR Congo Equat..
+
+######## M5 AfCFTA guided trade initiative
+   FILE data/raw/afcfta_secretariat/guided_trade_initiative.txt
+--- 'Ghana': 0 hits
+--- 'Nigeria': 0 hits
+--- 'Senegal': 0 hits
+--- 'trading under|trade under': 0 hits
+
+######## M6 AfCFTA SEZ regulation Feb 2023
+   FILE data/raw/sez_official/AfCFTA_Ministerial_Regulation_on_SEZ_Feb2023_EN.ocr-p1.txt
+--- 'rules of origin': 0 hits
+--- '2023': 1 hits
+   p-: ..ments or Zones of State Parties to the Agreement Establishing the African Continental Free Trade Area Ministerial Regulations 1/2023 A AE A FT SE AfCFTA Secretariat Africa Trade House Ambassadorial Enclave Liberia Road, Accra - Gh..
+--- 'Council of Ministers': 0 hits
+
+######## M6b AfCFTA SEZ regulation p2/p3
+   FILE data/raw/sez_official/AfCFTA_Ministerial_Regulation_on_SEZ_Feb2023_EN.ocr-p2.txt
+--- 'rules of origin': 1 hits
+   p-: ..ote and accelerate development in their territories; Determined to ensure the uniform application of AfCFTA rules of origin, particularly in the promotion of regional and continental value chains; Recalling the powers of the Counc..
+--- 'preferen': 0 hits
+
+######## M7 FAOLEX Law 2017-07: 3% turnover, approval loss
+   FILE data/raw/sez_official/faolex_sen165641.pdf
+--- '3 ?%': 1 hits
+   p3: ..tie de son chiffre d’affaires sur le territoire douanier national, il lui est appliqué une taxe supplémentaire de 3% sur cette partie du chiffre d’affaires réalisé à l’intérieur des frontières. Toute entreprise exonérée est exempt..
+--- 'chiffre d.affaires': 2 hits
+   p3: ..dispositions du Code général des Impôts. Dans le cas où une entreprise exonérée réalise une partie de son chiffre d’affaires sur le territoire douanier national, il lui est appliqué une taxe supplémentaire de 3% sur cette partie d..
+   p3: ..ur le territoire douanier national, il lui est appliqué une taxe supplémentaire de 3% sur cette partie du chiffre d’affaires réalisé à l’intérieur des frontières. Toute entreprise exonérée est exemptée du paiement des impôts et ta..
+--- 'agr.ment': 5 hits
+   p2: ..ouv.sn/spip.php?page=imprimer&id_article=11006 2/5 6. entreprise de la ZES : l’entité économique qui a reçu un agrément délivré par l’administrateur des ZES pour exploiter un commerce ou toute autre activité économique, pour réali..
+   p2: ..ar la présente loi sont garantis pour une période de vingt­cinq (25) ans, à compter de la date d’émission de l’agrément de l’entreprise exonérée. Cette période est renouvelable une fois selon des modalités définies par décret. Son..
+--- '2017-07': 0 hits
+--- '2017-06': 0 hits
+--- 'retrait': 2 hits
+   p2: ..nditions d’éligibilité précisées par décret. L’agrément accordé aux entreprises exonérées peut faire l’objet de retrait pour non­respect des critères d’éligibilité, notamment celui relatif au seuil d’exportation. Les modalités de ..
+   p2: ..t pour non­respect des critères d’éligibilité, notamment celui relatif au seuil d’exportation. Les modalités de retrait dudit agrément sont définies par voie réglementaire. Chapitre II.­ Régime foncier des zones économiques spécia..
+
+######## M8 FAOLEX Law 2017-06
+   FILE data/raw/sez_official/faolex_sen165640.pdf
+--- '2017-06': 0 hits
+--- '2017-07': 0 hits
+--- 'services': 18 hits
+   p1: ..massivement des emplois. L’objectif est ainsi de démontrer la capacité du Sénégal à offrir des produits et des services à haute valeur ajoutée pour attirer les investisseurs étrangers et retenir les ressources humaines nationales...
+   p1: ..pement de l’agrobusiness, des technologies de l’information et de la communication, du tourisme, de l’offre de services médicaux, d’industries manufacturières et de services ; le réaménagement du cadre de gouvernance des ZES qui s..
+--- 'agro': 1 hits
+   p1: ..ication de la loi à toutes les zones économiques spéciales notamment celles orientées vers le développement de l’agrobusiness, des technologies de l’information et de la communication, du tourisme, de l’offre de services médicaux,..
+--- 'p.che|halieut': 0 hits
+--- 'tourisme': 3 hits
+   p1: ..rientées vers le développement de l’agrobusiness, des technologies de l’information et de la communication, du tourisme, de l’offre de services médicaux, d’industries manufacturières et de services ; le réaménagement du cadre de g..
+   p2: ..té économique, pour réaliser notamment toute activité industrielle, commerciale, de service, de logistique, de tourisme et d’immobilier ou pour créer une unité industrielle dans la ZES, y compris un promoteur/développeur de la ZES..
+--- 'm.dic': 1 hits
+   p1: ..de l’agrobusiness, des technologies de l’information et de la communication, du tourisme, de l’offre de services médicaux, d’industries manufacturières et de services ; le réaménagement du cadre de gouvernance des ZES qui s’inspir..
+
+######## M9 ECOWAS 2025-01-29 press statement: goods treatment
+   FILE data/raw/ecowas/2025-01-29_press_statement_withdrawal_en.txt
+--- 'goods': 0 hits
+--- 'until further notice': 0 hits
+--- 'free movement': 0 hits
+--- 'passport': 0 hits
+
+######## M10 ECOWAS 2026-07-20 final communique: chair, bilateral trade deals
+   FILE data/raw/ecowas/2026-07-20_final_communique_69th_summit.txt
+--- 'Faye|FAYE': 0 hits
+--- 'Chair': 0 hits
+--- 'bilateral': 0 hits
+--- 'customs union': 0 hits
+--- 'undermin': 0 hits
+
+######## M11 ECOWAS 2026-07-19 key decisions: chair
+   FILE data/raw/ecowas/2026-07-19_key_decisions_69th_summit.txt
+--- 'Faye|FAYE': 1 hits
+   p-: ..ATE AND GOVERNMENT, HELD ON 19 JULY 2026 IN FREETOWN, SIERRA LEONE Jul 19, 2026 1 min read H.E. BASSIROU DIOMAYE FAYE, PRESIDENT OF THE REPUBLIC OF SENEGAL, HAS ASSUMED THE CHAIRMANSHIP OF THE ECOWAS AUTHORITY OF HEADS OF STATE AN..
+--- 'Chair': 1 hits
+   p-: .. LEONE Jul 19, 2026 1 min read H.E. BASSIROU DIOMAYE FAYE, PRESIDENT OF THE REPUBLIC OF SENEGAL, HAS ASSUMED THE CHAIRMANSHIP OF THE ECOWAS AUTHORITY OF HEADS OF STATE AND GOVERNMENT. GENERAL BIRAME DIOP, FORMER MINISTER OF DEFENC..
+
+######## M12 Federal Register 2026-19191: AGOA extension PL 119-103, 2028, Senegal
+   FILE data/raw/us_gov_agoa/federal_register_2026-19191.pdf
+--- '119-103|119–103': 1 hits
+   p2: ..ub. L. 119–75); and Division B, Section 2008 of the Continuing Appropriations and Extensions Act, 2027 (Pub. L. 119–103). Title I of TDA 2000 provides for duty- free treatment for certain textile and apparel articles imported from..
+--- '2028': 1 hits
+   p2: ..tative limitation. Public Law 119– 103 extended preferential treatment under these programs through December 31, 2028. The AGOA Acceleration Act of 2004 provides that the quantitative limitation will be an amount not to exceed sev..
+--- 'Senegal': 0 hits
+
+######## M13 USTR AGOA page
+   FILE data/raw/us_gov_agoa/ustr_agoa_page.txt
+--- '2028': 0 hits
+--- '119-103|119–103': 0 hits
+--- 'Senegal': 0 hits
+--- 'poultry': 0 hits
+
+######## M14 FR 2026-08347 poultry
+   FILE data/raw/us_gov_agoa/federal_register_2026-08347.pdf
+--- 'poultry': 3 hits
+   p2: ... Nigeria maintains import prohibitions on 25 categories of products, including vegetable oils, beef, pork, and poultry. Senegal maintains an unjustified ban on U.S. exports of uncooked poultry. South Africa maintains high tariffs..
+   p2: ..uding vegetable oils, beef, pork, and poultry. Senegal maintains an unjustified ban on U.S. exports of uncooked poultry. South Africa maintains high tariffs on U.S. poultry, wine, and spirits while providing preferred access to th..
+--- 'unjustified': 2 hits
+   p2: ..bitions on 25 categories of products, including vegetable oils, beef, pork, and poultry. Senegal maintains an unjustified ban on U.S. exports of uncooked poultry. South Africa maintains high tariffs on U.S. poultry, wine, and spir..
+   p2: ... poultry, wine, and spirits while providing preferred access to the European Union. South Africa has imposed unjustified animal health restrictions on U.S. pork products, permitting a very limited list of U.S. pork exports to ent..
+--- 'Senegal': 2 hits
+   p2: ..significant AGOA recipient countries maintain high barriers to U.S. agricultural trade including Angola, Ghana, Senegal, South Africa, Tanzania, and Nigeria. Nigeria maintains import prohibitions on 25 categories of products, incl..
+   p2: .. maintains import prohibitions on 25 categories of products, including vegetable oils, beef, pork, and poultry. Senegal maintains an unjustified ban on U.S. exports of uncooked poultry. South Africa maintains high tariffs on U.S. ..
+--- 'April': 6 hits
+   p1: ..ge 1]] 23142 Federal Register / Vol. 91, No. 82 / Wednesday, April 29, 2026 / Notices (Catalog of Federal Domestic Assistance Number 59008) (Authority: 13 CFR 123.3(b).) James Stallings, Associate Administrator, Office of Disaster..
+   p1: .. a correction to the Presidential declaration of a major disaster for the State of Hawaii (FEMA– 4909–DR), dated April 7, 2026. Incident: Severe Storms, Flooding, Landslides, and Mudslides. DATES: Issued on April 24, 2026. Inciden..
+
+######## M15 FR 2026-10398
+   FILE data/raw/us_gov_agoa/federal_register_2026-10398.pdf
+--- 'poultry': 0 hits
+--- 'unjustified': 0 hits
+--- 'Senegal': 0 hits
+
+######## M16 FR 2026-13177
+   FILE data/raw/us_gov_agoa/federal_register_2026-13177.pdf
+--- 'poultry': 0 hits
+--- 'unjustified': 0 hits
+--- 'Senegal': 1 hits
+   p2: ..ia 25. Nigeria 26. Rwanda (AGOA apparel benefits suspended effective July 31, 2018) 27. Sao Tome & Principe 28. Senegal 29. Sierra Leone 30. South Africa 31. Tanzania 32. Togo 33. Zambia The President did not designate the followi..
+--- '2028': 0 hits
+
+######## M17 FR 2025-09795
+   FILE data/raw/us_gov_agoa/federal_register_2025-09795.pdf
+--- 'Senegal': 1 hits
+   p2: ..ia 24. Nigeria 25. Rwanda (AGOA apparel benefits suspended effective July 31, 2018) 26. Sao Tome & Principe 27. Senegal 28. Sierra Leone 29. South Africa 30. Tanzania 31. Togo 32. Zambia The President did not designate the followi..
+--- '2028': 0 hits
+--- 'poultry': 0 hits
+
+######## M18 USTR 2024 list
+   FILE data/raw/us_gov_agoa/ustr_2024_list_agoa_eligible_ineligible.pdf
+--- 'Senegal': 1 hits
+   p1: ..geria 25. Rwanda (AGOA apparel benefits suspended by POTUS effective July 31, 2018) 26. Sao Tome & Principe 27. Senegal 28. Sierra Leone 29. South Africa 30. Tanzania 31. Togo 32. Zambia Countries Not Eligible for AGOA 1. Burundi ..
+
+######## M19 FR 2024-00051
+   FILE data/raw/us_gov_agoa/federal_register_2024-00051.pdf
+--- 'Senegal': 0 hits
+--- 'poultry': 0 hits
+
+######## O1 CPF: oil 473 million barrels, 2035 upper-middle, coup, 1976, Dakar region, gateway
+   FILE data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf
+--- '473 million': 0 hits
+--- 'upper.middle': 0 hits
+--- '2035': 9 hits
+   p8: ..r the FY20–FY24 period, which aims to support the country in its path towards achieving middle- income status by 2035. To support the Government’s ambition to prom ote sustainable, resilient and inclusive growth, as laid out in th..
+   p17: ..t growth performance would allow the country to meet its own objective of poverty reduction, set at 5 percent by 2035, based on the simple average of poverty rates of a set of aspirational peer countries identified during the form..
+--- 'coup': 1 hits
+   p9: ..u Diouf (1981 –2000), Abdoulaye Wade (2000 –2012) and Macky Sall (2012-present). It never experienced a military coup and has enjoyed expanding democratic freedoms since the introduction of multi -party democracy in 1 976. The cou..
+--- '1976': 0 hits
+--- 'multi.party': 0 hits
+--- 'Dakar region|Dakar.{0,80}0\\.3': 0 hits
+--- 'gateway': 4 hits
+   p6: ..al: 2G (left panel) and 3G (right panel) ................................... 109 List of Boxes: Box 1: Senegal: Gateway to the Sahel ...................................................................................................
+   p10: .. from a strategic coastal location, which places it close to European and North American markets and makes it a gateway for landlocked countries in West Africa (Box 1). Despite its location in the dry Sahel (Box 6 describes Senega..
+--- 'Bamako': 11 hits
+   p11: ..vation, digital finance), to promote inclusion and regional integration. Regional programs include: • The Dakar-Bamako road and rail corridor between Senegal and Mali provides an important gateway for intra-West African trade. Tra..
+   p11: ..with costs representing about 30 percent of merchandise value and transport ti mes of up to 24 days. The Dakar -Bamako railway line ceased operations in 2018 due to dilapidated infrastructure and rolling stock, poor management and..
+--- 'European and North American|North American': 1 hits
+   p10: ..inter-ethnic harmony. 7. Senegal benefits from a strategic coastal location, which places it close to European and North American markets and makes it a gateway for landlocked countries in West Africa (Box 1). Despite its location..
+--- 'Wolof': 2 hits
+   p9: ..andates from seven to five years. Like most West African countries, Senegal is a multi -ethnic society, with the Wolof (37 percent), Pular (26 (Nigeria, Benin, Burkina Faso, Ivory Coast , Togo and Bangladesh , among others) to map..
+   p10: ..ansformations witnessed thereafter —continue to influence electoral competition and citizen participation.11 The Wolof language remains the dominant form of verbal communication among the population and is accompanied by the diffu..
+
+######## O2 WB country overview: president, population
+   FILE data/raw/worldbank/T1.6/wb_senegal_country_overview.html
+--- 'Faye': 1 hits
+   p-: ..nced three peaceful political transitions since gaining independence in 1960. President Bassirou Diomaye Diakhar Faye was elected on March 24, 2024, becoming Senegal’s fifth president. Read More Read Less col-xs-12 col-sm-12 col-m..
+--- '18,032,473|18 032 473': 1 hits
+   p-: ..Mali, Guinea, The Gambia, and Guinea-Bissau. With a tropical and dry climate, the country has a population of 18,032,473 people, nearly a quarter of whom live in the Dakar region (which accounts for only 0.3% of the country's terr..
+--- 'Diomaye': 1 hits
+   p-: ..try has experienced three peaceful political transitions since gaining independence in 1960. President Bassirou Diomaye Diakhar Faye was elected on March 24, 2024, becoming Senegal’s fifth president. Read More Read Less col-xs-12 ..
+--- 'Population': 2 hits
+   p-: ..age change per annum line ITU_DH_INT_USER_PT Percentage of individuals using the internet (ITU) Percentage of population line sec-spacing section-none sec-spacing-bottom section-padding-between style default OVERVIEW: SENEGAL fals..
+   p-: ..y Mauritania, Mali, Guinea, The Gambia, and Guinea-Bissau. With a tropical and dry climate, the country has a population of 18,032,473 people, nearly a quarter of whom live in the Dakar region (which accounts for only 0.3% of the ..
+
+######## P1 IMF PR 04/78 HIPC completion point April 2004
+   FILE data/raw/imf/press-releases/pr0478_2004-04-19_senegal-hipc-completion-point.html
+--- 'completion point': 5 hits
+   p-: ..rsion Bundle manifest Bibliographic details Published: April 19, 2004 Key outcomes Senegal has reached its completion point under the enhanced Heavily Indebted Poor Countries (HIPC) Initiative and becomes the 12th country to reach..
+   p-: ..NDP Human Development Index ranked Senegal 156th out of 175 countries in 2003. Steps required to reach the completion point under the enhanced HIPC Initiative Upon reaching the decision point in June 2000, Senegal committed to ref..
+--- 'April 19, 2004|April 2004': 3 hits
+   p-: ..negal Press Release: IMF and World Bank Support US$850 million in Debt Service Relief for Senegal IMF News, April 19, 2004 Source details Canonical URL Press Release: IMF and World Bank Support US$850 million in Debt Service Relie..
+   p-: ..gal Other formats Markdown version Structured JSON version Bundle manifest Bibliographic details Published: April 19, 2004 Key outcomes Senegal has reached its completion point under the enhanced Heavily Indebted Poor Countries (H..
+--- 'HIPC': 12 hits
+   p-: .., 2004 Key outcomes Senegal has reached its completion point under the enhanced Heavily Indebted Poor Countries (HIPC) Initiative and becomes the 12th country to reach this point. Total debt relief under the enhanced HIPC Initiati..
+   p-: ..untries (HIPC) Initiative and becomes the 12th country to reach this point. Total debt relief under the enhanced HIPC Initiative from all of Senegal's creditors amounts to US$850 million in nominal terms. The assistance is equival..
+
+######## P2 WB HIPC completion 2004 doc
+   FILE data/raw/worldbank/T1.6/wb_hipc_completion_point_2004.pdf
+--- 'completion point': 59 hits
+   p1: ..IONAL DEVELOPMENT ASSOCIATION SENEGAL Enhanced Heavily Indebted Poor Countries (HIPC) Initiative Completion Point Document Prepared by the Staffs of the International Monetary Fund and International Development Association Approve..
+   p1: ..rlos Mufiiz (IMF) and Callisto Madavo and Gobind Nankani (IDA) March 26, 2004 Summary and Conclusions HIPC Completion Point. The staffs of the IMF and IDA are of the view that Senegal has broadly met the conditions needed to reach..
+--- 'April 2004|2004': 28 hits
+   p1: ..sociation Approved by Amor Tahari and Carlos Mufiiz (IMF) and Callisto Madavo and Gobind Nankani (IDA) March 26, 2004 Summary and Conclusions HIPC Completion Point. The staffs of the IMF and IDA are of the view that Senegal has br..
+   p1: ..ew and subsequent performance that should allow consideration of the second review by the Executive Board in May 2004. Senegal has implemented most of the floating completion point conditions: it has put in place policies which re..
+--- 'MDRI|Multilateral Debt Relief': 0 hits
+
+######## P3 IEG CAE 2006: MDRI 2005, devaluation, terms of trade, French franc appreciation
+   FILE data/raw/worldbank/T1.6/wb_ieg_cae_2006.pdf
+--- 'MDRI|Multilateral Debt Relief': 0 hits
+--- 'terms of trade': 5 hits
+   p17: ..xed parity with the French franc had become incompatible with the sustained deterioration of the CFA zone’s terms of trade and the sharp appreciation of the French franc against the US. dollar. As Senegal could not independently u..
+   p52: ..Bank support 37 [[page 52]] CHAPTER 3 PROGRESS IN ACHIEVING THE BANK'S MAJOR O3JECTNES the exchange rate. A terms of trade shock, real appreciation of the euro against other currencies, or cumulative inflation in the CFA zone at a..
+--- 'French franc': 4 hits
+   p15: .. had a well educated elite; and its currency, the CFA franc (CFAF), was sta- ble and convertible against the French franc (FFI.2 1.2 come gains in the three and a half decades after independence. In the period 1985-93, GDP growth ..
+   p17: ..y stability and low inflation for an extended pe- riod, In the mid-1980s, however, the fixed parity with the French franc had become incompatible with the sustained deterioration of the CFA zone’s terms of trade and the sharp appr..
+--- 'appreciat': 2 hits
+   p17: .. franc had become incompatible with the sustained deterioration of the CFA zone’s terms of trade and the sharp appreciation of the French franc against the US. dollar. As Senegal could not independently undertake a devaluation of ..
+   p52: ..2]] CHAPTER 3 PROGRESS IN ACHIEVING THE BANK'S MAJOR O3JECTNES the exchange rate. A terms of trade shock, real appreciation of the euro against other currencies, or cumulative inflation in the CFA zone at a rate faster than in the..
+--- 'devalu': 19 hits
+   p3: ........... 3 A Stable but Over-valued Currency Became an Obstacle to Gnwvth .............................. 3 The Devaluation of the CFA Franc and the Response ofthe Economy in 1994-3 Development Challenges ...........................
+   p11: ..ries. In 1994,68 percent of the population lived below the poverty line; in rural areas, it was 71 per- cent. A devaluation in January 1994 helped correct a fundamental ex- change rate misalignment, boosting exports and investment..
+--- 'spending cuts|expenditure cuts|burden of adjustment': 1 hits
+   p17: ..US. dollar. As Senegal could not independently undertake a devaluation of the nominal exchange rate, the burden of adjustment fell heavily on expenditure reduction; but this strategy was ineffective in maintaining external competi..
+
+######## Q1 WB SAL1 news release
+   FILE data/raw/worldbank/T1.6/wb_sal1_news_release_1980.pdf
+--- 'December': 2 hits
+   p1: ..Washington, D.C. 20433, U.S.A • TelephonE: (202; 477-n34 BANK NEWS RELEASE N0.81/39 IDA NEWS RELEASE NO. 81/27 December 22, 1980 SENEGAL TO RECEIVE $30 MILLION LOAN FROM THE WORLD BANK AND SDR 22.9 MILLION ($30 MILLION) FROM IDA F..
+   p1: ..o create an unfavo­ rable balance of payments position and made the need for structural adjustment acute. ~ In December 1979, the government launched the Economic and Financial Recovery Program, of which some important measures ar..
+--- '1980': 1 hits
+   p1: .. D.C. 20433, U.S.A • TelephonE: (202; 477-n34 BANK NEWS RELEASE N0.81/39 IDA NEWS RELEASE NO. 81/27 December 22, 1980 SENEGAL TO RECEIVE $30 MILLION LOAN FROM THE WORLD BANK AND SDR 22.9 MILLION ($30 MILLION) FROM IDA FOR STRUCTUR..
+--- 'first': 4 hits
+   p1: ..of SDR 22.9 million ($30 million) for the program. IDA is the soft-loan affiliate of the World Bank. This is the first time that the World Bank has provided this type of assistance to a West African nation since it began a new for..
+   p1: .. balance of payments--to stimulate growth, and to reduce the in­ equalities between urban and rural incomes. The first two to three years of the program will focus on the stabilization objective, after which time it is expected th..
+--- 'West Africa': 1 hits
+   p1: ..liate of the World Bank. This is the first time that the World Bank has provided this type of assistance to a West African nation since it began a new form of program lending to help developing countries adjust to permanent or lon..
+--- 'structural adjustment': 4 hits
+   p1: .. SENEGAL TO RECEIVE $30 MILLION LOAN FROM THE WORLD BANK AND SDR 22.9 MILLION ($30 MILLION) FROM IDA FOR STRUCTURAL ADJUSTMENT The Government of Senegal will receive support from the World Bank and the International Development As..
+   p1: ..receive support from the World Bank and the International Development Association (IDA) for a program of structural adjustment covering a five-year period ending June 30, 1985. The World Rank has approved a loan of $30 million and..
+--- 'harvest': 0 hits
+--- 'oil': 1 hits
+   p1: ..economic environment. Two factors, both outside Senegal's control--bad crop years in 1977/78 and 1979/80, and the oil price increases in 1979--combined to create an unfavo­ rable balance of payments position and made the need for ..
+
+######## Q2 IEG Senegal 1960-87: independence 1960, SAL 1980, harvests, oil
+   FILE data/raw/worldbank/T1.6/wb_ieg_senegal_1960_87.pdf
+--- 'December 1980': 1 hits
+   p42: ..ief Description of the Three SALs 41. Three SALs have been extended to Senegal so far. SAL I was approved in December 1980, SAL II in early 1986 and SAL III in mid-1987. The rationale and strategies underlying these loans are desc..
+--- 'independen': 28 hits
+   p8: .. are gratefully acknowledged. [[page 8]] SUMMARY AND CONCLUSIONS Introduction i. In the quarter century since Independence, Senegal's GDP has grown at barely 2.Q? per annum, the lowest growth rate of any African state not affected..
+   p9: ..g 1970-86. An Overview v. Senegal became a member of the Bank on August 31, 1962. The first Bank operation in independent Senegal was an IDA credit for railway development in 1966. Since then and through 1987 there have been a tot..
+--- 'harvest': 5 hits
+   p47: .. adjustment process is that good performance can be caused by favorable exogenous factors (such as an excellent harvest brought about by an unusually high rainfall) rather than by the right set of policies and conditions or that, ..
+   p71: ..[[page 71]] - 49 - the previous year are negatively associated with current millet output. During years of good harvest, subsistence stocks can be built up reducing the pressure to allocate land to food production in the next year..
+--- 'oil price': 2 hits
+   p9: ..Bank assessments. The country's growing financial difficulties and economic stagnation, aggravated by the 1979 oil price increase, together with often unsatisfactory past project experience led to a major shift in strategy with th..
+   p35: .. into question previous Bank assessments. The country's growing financial difficulties, aggravated by the 1979 oil price increase, together with often unsatisfactory past [[page 36]] - 13 - project experience led to a complete shi..
+--- 'first structural|first SAL': 6 hits
+   p88: .. and tolerant approach of the Bank vis-a-vis public enterprises even as late as 1977. 148. It is only with the first SAL that the Bank started to push seriously for public sector disengagement (see conditions 18-20). With the brea..
+   p121: ..78). This view was reversed following the Government's preparation of the PREF in 1979 and the approval of the first SAL in 1980. Since then, two further SALs have been approved. In addition, six further agricultural sector projec..
+
+######## R1 WB MPO Apr 2026: already at capacity
+   FILE data/raw/worldbank/docs/WB_MPO_Senegal_April2026.pdf
+--- 'already at capacity': 1 hits
+   p2: ..ecasted to slow to 2.2 percent in 2026 and average 2.8 percent over 2027–2028, as hydrocarbon production, already at capacity, eases from its 2025 peak and fiscal consolida- tion weighs on domestic activity. Inflation is expected ..
+--- 'eases from its 2025 peak': 1 hits
+   p2: ..ercent in 2026 and average 2.8 percent over 2027–2028, as hydrocarbon production, already at capacity, eases from its 2025 peak and fiscal consolida- tion weighs on domestic activity. Inflation is expected to average 2.4 percent i..
+--- '2\\.2': 5 hits
+   p2: ..ing. Non-resident and diaspora financing programs also expanded. Outlook Real GDP growth is forecasted to slow to 2.2 percent in 2026 and average 2.8 percent over 2027–2028, as hydrocarbon production, already at capacity, eases fr..
+   p2: .. history and projections 2023 2024 2025e 2026f 2027f 2028f Real GDP growth, at constant market prices 4.3 6.1 6.7 2.2 2.6 3.0 Private consumption 5.0 3.0 0.1 0.7 1.1 1.5 Government consumption 5.0 4.4 3.8 -0.3 3.6 7.0 Gross fixed ..
+--- '6\\.2 percent|6\\.2%': 2 hits
+   p1: ..ulture. Low inflation at 1.4 percent and the rebound in agriculture are estimated to have reduced poverty to 36.2 percent. The fiscal deficit de- clined sharply to 8.1 percent of GDP supported by GDP growth. Senegal’s economic out..
+   p2: ..or incomes from the agricultural rebound, poverty is estimated to have declined from 37.7 percent in 2024 to 36.2 percent in 2025 (measured at the US$4.20/day, 2021 PPP threshold), equivalent to 6.9 million Senegalese. The current..
+--- '5\\.5': 5 hits
+   p2: ..and the capital adequacy ratio was above the 11.3 percent regulatory minimum at 14.8 per- cent, though down from 15.5 percent over the same period. The overall fiscal deficit narrowed to 8.1 percent of GDP in 2025, driven by econo..
+   p2: ..alent to 6.9 million Senegalese. The current account deficit narrowed sharply from 12.5 percent of GDP in 2024 to 5.5 percent in 2025, driven by a surge in hy- drocarbon exports (+4.3 percentage points of GDP) and declining oil an..
+
+######## R2 WB SEU June 2024
+   FILE data/raw/worldbank/T1.6/wb_seu_2024_06.pdf
+--- 'Sangomar': 2 hits
+   p21: ..eserves of approximately 1 billion barrels of oil and 40 trillion cubic feet (Tcf) of gas. Addi- tionally, the Sangomar field, set to begin production in mid-2024, boasts recoverable oil reserves of 560 million barrels, along with..
+   p21: ..development objectives. Nominal GDP is expected to increase by 12.8 percent in 2024 as oil starts flowing from Sangomar. Real growth is projected to surge from 3.8 percent in 2023 to 7.1 percent in 2024 and further 9.7 percent in ..
+--- 'June 2024|11 June': 2 hits
+   p1: .. 1]] 1 SEIZING THE OPPORTUNITY SENEGAL | ECONOMIC UPDATE - JUNE 2024 Seizing the Opportunity Public Disclosure Authorized Public Disclosure Authorized Public Disclosure Authorized Public Disclosure Authorized [[page 2]] © 2024 The..
+   p2: ..bution—Please cite the work as follows: “World Bank. 2024. Seizing the Oppor- tunity. Senegal Economic Update, June 2024. © World Bank.” All queries on rights and licenses, including subsidiary rights, should be addressed to World..
+--- 'first oil': 0 hits
+
+######## R3 WB PER 2012 fr: Dakar 0,3
+   FILE data/raw/worldbank/T1.6/wb_per_2012_fr.pdf
+--- '0,3 ?%': 0 hits
+--- 'quart': 16 hits
+   p12: .., il y a néanmoins des marges d’amélioration aussi bien en termes d’équité que de diversification. Plus de trois quarts des recettes fiscales au Sénégal sont des taxes indirectes supportées par les consommateurs, a vec la TVA sur ..
+   p13: ..ées sous la barre des 32% des recettes intérieures (en deçà du seuil de 35% de l’UEMOA) et légèrement moins d’un quart des dépenses totales. 10. Néanmoins, le Sénégal fera face à des défis dans les années à venir pour maîtriser la..
+--- 'Wolof': 0 hits
+
+######## R4 WB MPO Senegal Apr 2024
+   FILE data/raw/worldbank/docs/WB_MPO_Senegal_April2024.pdf
+--- 'Sangomar': 0 hits
+--- 'first oil|oil production': 0 hits
+
+######## S2019 BCEAO BoP Senegal 2019: FDI description
+   FILE data/raw/bceao/bceao_bdp_peg_senegal_2019.pdf
+--- 'investissements directs.{0,300}': 15 hits
+   p7: ..e Harmonisé des Prix à la Consommation PED : Pays Emergents et en Développement PEG : Position Extérieure Globale PEGN : Position Extérieure Globale Nette PIB : Produit Intérieur Brut UEMOA : Union Economique et Monétaire Ouest Af..
+   p11: ..293,7 -441,6 -582,6 3.2 Investissements de portefeuille -257,0 -188,2 76,5 -524,7 -858,9 -60,8 3.3 Dérivés financiers 0,0 0,0 0,0 0,0 0,0 0,0 3.4 Autres Investissements -220,6 -100,2 -232,9 42,6 -207,6 -393,5 3.4.0.3 Administratio..
+--- 'filiales': 2 hits
+   p5: ..ers vivant dans le pays ou y séjournant depuis plus d’un an, entreprises installées dans le pays y compris les filiales et succursales d’entreprises étrangères. Les non-résidents ont en revanche leur pôle d’intérêt économique à l’..
+   p38: ..). La bonne tenue des IDE reflète notamment le niveau des engagements, sous forme d'instruments de dettes, des filiales de multinationales intervenant dans les activités d'exploration et d'exploitation aurifère et pétrolière. L'an..
+--- 'hydrocarbure': 5 hits
+   p16: ..nt des I DE est lié, en partie, aux services de recherche- développement dans le cadre de l'exploitation des hydrocarbures ainsi qu'aux investissements dans le sous-secteur a urifère. Pour leur part, les e ntrées nettes au titre d..
+   p21: ..services spécialisés sollicités, auprès des non-résidents, par les entreprises des secteurs des mines et des hydrocarbures. Graphique 3 : Evolution du compte courant (en Mds) Source : BCEAO Le déficit du compte de revenu primaire ..
+--- 'or ': 19 hits
+   p10: ..utiques................................................................ 11 Graphique 9. Volume des exportations d'or non monétaire, de zircon et de titane.................................... 11 Graphique 10. Volume des exportation..
+   p11: ..5 3,7 4,9 5,2 5,5 18,1 1.A.a.2 Exportations dans le cadre du négoce international 0,5 1,2 1,6 2,0 2,6 3,4 1.A.a.3 Or non monétaire 182,3 168,0 215,8 245,9 350,0 419,7 1.A.b Services -65,6 -68,5 -72,8 -119,4 -153,7 -265,9 1.A.b.3 T..
+--- 'banque|bancaire': 60 hits
+   p6: ..titutions de dépôts...................................................... 23 IV.2 - Avoirs et engagements de la Banque Centrale..................................................................... 23 V - POSITION EXTERIEURE GLOBAL..
+   p7: ..T ACRONYMES AEN : Avoirs Extérieurs Nets ANSD : Agence Nationale de la Statistique et de la Démographie BCEAO : Banque Centrale des Etats de l'Afrique de l'Ouest BCE : Bank Centrale Européenne BOE : Bank of England BOJ : Banque of..
+--- 'h.tel': 1 hits
+   p20: ..sées, tabac et stupéfiants» (+10,4%), du «transport» (+1,0%), de l’«enseignement» (+1,9%) et des «restaurants et hôtels» (+1,2%). S’agissant des finances publiques, l’exécution du budget de l'Etat, au titre de l'exercice 2019, a é..
+
+######## S2020 BCEAO BoP Senegal 2020: FDI description
+   FILE data/raw/bceao/bceao_bdp_peg_senegal_2020.pdf
+--- 'investissements directs.{0,300}': 13 hits
+   p7: ..e Harmonisé des Prix à la Consommation PED : Pays Emergents et en Développement PEG : Position Extérieure Globale PEGN : Position Extérieure Globale Nette PIB : Produit Intérieur Brut UEMOA : Union Economique et Monétaire Ouest Af..
+   p11: ..441,6 -582,6 -1 005,2 3.2 Investissements de portefeuille -188,2 76,5 -524,7 -858,9 -60,8 -298,8 3.3 Dérivés financiers 0,0 0,0 0,0 0,0 0,0 0,0 3.4 Autres Investissements -100,2 -232,9 42,6 -207,6 -393,5 8,4 4 Erreurs et omissions..
+--- 'filiales': 1 hits
+   p5: ..ers vivant dans le pays ou y séjournant depuis plus d’un an, entreprises installées dans le pays y compris les filiales et succursales d’entreprises étrangères. Les non-résidents ont en revanche leur pôle d’intérêt économique à l’..
+--- 'hydrocarbure': 1 hits
+   p33: ..visionnements en provenance des pays de la CEDEAO, non membres de l’UEMOA, sont constitués essentiellement d’hydrocarbures non raffinés en provenance du Nigeria, principal fournisseur du Sénégal au sein de la Communauté. Encadré B..
+--- 'or ': 21 hits
+   p10: ..tiques..................................... ........................... 12 Graphique 8. Volume des exportations d'or non monétaire, de zircon et de titane .................................... 13 Graphique 9. Volume des exportation..
+   p11: .. 4,9 5,2 5,5 18,1 23,7 1.A.a.2 Exportations dans le cadre du négoce international 1,2 1,6 2,0 2,6 3,4 3,2 1.A.a.3 Or non monétaire 168,0 215,8 245,9 350,0 419,7 472,9 1.A.b Services -68,5 -72,8 -119,4 -153,7 -265,9 -1 017,2 1.A.b...
+--- 'banque|bancaire': 64 hits
+   p6: ..stitutions de dépôts..................................................... 29 IV.2 - Avoirs et engagements de la Banque Centrale..................................................................... 29 V - POSITION EXTERIEURE GLOBAL..
+   p7: ..T ACRONYMES AEN : Avoirs Extérieurs Nets ANSD : Agence Nationale de la Statistique et de la Démographie BCEAO : Banque Centrale des Etats de l'Afrique de l'Ouest BCE : Banque Centrale Européenne BOE : Bank of England BOJ : Bank of..
+--- 'h.tel': 0 hits
+
+######## S2021 BCEAO BoP Senegal 2021: FDI description
+   FILE data/raw/bceao/bceao_bdp_peg_senegal_2021.pdf
+--- 'investissements directs.{0,300}': 13 hits
+   p7: ..e Harmonisé des Prix à la Consommation PED : Pays Emergents et en Développement PEG : Position Extérieure Globale PEGN : Position Extérieure Globale Nette PIB : Produit Intérieur Brut UEMOA : Union Economique et Monétaire Ouest Af..
+   p11: ..582,6 -1 005,2 -1 406,5 3.2 Investissements de portefeuille 76,5 -524,7 -858,9 -60,8 -298,8 -562,2 3.3 Dérivés financiers 0,0 0,0 0,0 0,0 0,0 0,0 3.4 Autres Investissements -232,9 42,6 -207,6 -393,5 8,4 107,9 4 Erreurs et omission..
+--- 'filiales': 1 hits
+   p5: ..ers vivant dans le pays ou y séjournant depuis plus d’un an, entreprises installées dans le pays y compris les filiales et succursales d’entreprises étrangères. Les non-résidents ont en revanche leur pôle d’intérêt économique à l’..
+--- 'hydrocarbure': 5 hits
+   p22: ..ortations de services de construction et de services techniques dans le cadre du développement des projets d’hydrocarbures. La balance commerciale s’est, quant à elle, détériorée de 52,8 Mds en variation annuelle pour ressortir à ..
+   p36: ..[page 36]] I.2- BALANCE DES SERVICES Dans un contexte marqué par la poursuite du développement des projets d’hydrocarbures et la reprise timide du secteur touristique, la balance des services est ressortie à -1.386,4 Mds en 2021, ..
+--- 'or ': 19 hits
+   p10: .. halieutiques………………................................... ........................... 11 Graphique 8. Exportations d'or non monétaire, de zircon et de titane ........................................................ 11 Graphique 9. Vo..
+   p11: ..5,2 5,5 18,1 23,7 28,2 1.A.a.2 Exportations dans le cadre du négoce international 1,6 2,0 2,6 3,4 3,2 3,5 1.A.a.3 Or non monétaire 215,8 245,9 350,0 419,7 472,9 604,2 1.A.b Services -72,8 -119,4 -153,7 -265,9 -1 017,2 -1 386,4 1.A..
+--- 'banque|bancaire': 57 hits
+   p6: ..stitutions de dépôts..................................................... 28 IV.2 - Avoirs et engagements de la Banque Centrale..................................................................... 28 V - POSITION EXTERIEURE GLOBAL..
+   p7: ..T ACRONYMES AEN : Actifs Extérieurs Nets ANSD : Agence Nationale de la Statistique et de la Démographie BCEAO : Banque Centrale des Etats de l'Afrique de l'Ouest BCE : Banque Centrale Européenne CAF : Coût, assurance et fret CEDEA..
+--- 'h.tel': 1 hits
+   p20: ..9%), «meubles, articles de ménage et entretien courant du foyer» (+2,9%), «transports» (+2,3%), « restaurants et hôtels » (+2,3%) et «logement, eau, gaz, électricité et autres combustibles» (+1,5%). Les prix des services de «commu..
+
+######## S2022 BCEAO BoP Senegal 2022: FDI description
+   FILE data/raw/bceao/bceao_bdp_peg_senegal_2022.pdf
+--- 'investissements directs.{0,300}': 13 hits
+   p7: ..e Harmonisé des Prix à la Consommation PED : Pays Emergents et en Développement PEG : Position Extérieure Globale PEGN : Position Extérieure Globale Nette PIB : Produit Intérieur Brut UEMOA : Union Economique et Monétaire Ouest Af..
+   p11: ..1 005,2 -1 406,5 -1 783,1 3.2 Investissements de portefeuille -524,7 -858,9 -60,8 -298,8 -562,2 -528,3 3.3 Dérivés financiers 0,0 0,0 0,0 0,0 0,0 0,0 3.4 Autres Investissements 42,6 -207,6 -393,5 8,4 107,9 -960,6 4 Erreurs et omis..
+--- 'filiales': 1 hits
+   p5: ..ers vivant dans le pays ou y séjournant depuis plus d’un an, entreprises installées dans le pays y compris les filiales et succursales d’entreprises étrangères. Les non-résidents ont en revanche leur pôle d’intérêt économique à l’..
+--- 'hydrocarbure': 4 hits
+   p16: ..ents de dette (1.550,4 Mds contre 1.199,3 Mds) observée notamment dans le cadre du financement des projets d’hydrocarbures. 16. Le profil des investissements de portefeuille traduit la légère baisse des mobilisations en 2022, en r..
+   p36: .. des services a été caractérisée, en 2022, par la poursuite de l’accélération du développement des projets d’hydrocarbures, le renchérissement du fret et le dynamisme du secteur touristique. Dans ce contexte, le déficit de la bala..
+--- 'or ': 16 hits
+   p10: ........ ................................................. 11 Graphique 5. Exportations de zircon et de titane et d'or non monétaire ............................................ 12 Graphique 6. Exportations de produits pétroliers et..
+   p11: ..,5 18,1 23,7 28,2 40,1 1.A.a.2 Exportations dans le cadre du négoce international 2,0 2,6 3,4 3,2 3,5 3,9 1.A.a.3 Or non monétaire 245,9 350,0 419,7 472,9 604,2 649,9 1.A.b Services -119,4 -153,7 -265,9 -1 017,2 -1 386,4 -1 530,6 ..
+--- 'banque|bancaire': 54 hits
+   p6: ..stitutions de dépôts..................................................... 26 IV.2 - Avoirs et engagements de la Banque Centrale..................................................................... 26 V - POSITION EXTERIEURE GLOBAL..
+   p7: ..T ACRONYMES AEN : Actifs Extérieurs Nets ANSD : Agence Nationale de la Statistique et de la Démographie BCEAO : Banque Centrale des Etats de l'Afrique de l'Ouest BCE : Banque Centrale Européenne BEAC : Banque des Etats de l'Afriqu..
+--- 'h.tel': 1 hits
+   p41: ..ment des projets d’hydrocarbures. Des investissements directs sont également notés dans les secteurs bancaire et hôtelier ainsi que dans les industries minières. Tableau 17 : Evolution du compte financier (en milliards de FCFA) So..
+
+######## T1 BCEAO bulletin Sep 2026
+   FILE data/raw/bceao/BCEAO_Bulletin_mensuel_statistiques_Septembre_2026.pdf
+--- 'S.n.gal': 68 hits
+   p13: ..onnaie Tableau 2.1.1 – Agrégats de monnaie à fin juin 2026 Bénin Burkina Côte d'Ivoire Guinée-Bissau Mali Niger Sénégal Togo Union milliards de francs CFA Monnaie au sens large et ses composantes Circulation fiduciaire 350,9 407,7..
+   p14: ..Tableau 2.1.1 bis – Agrégats de monnaie à fin juillet 2026 Bénin Burkina Côte d'Ivoire Guinée-Bissau Mali Niger Sénégal Togo Union milliards de francs CFA Monnaie au sens large et ses composantes Circulation fiduciaire 331,3 363,2..
+--- 'inflation': 12 hits
+   p4: ..TERNATIONAL…..........………….......................…....................................................... 1.1. Inflation et marché des matières premières…………………….......................................................... 1.1.1. Inf..
+   p4: ..tion et marché des matières premières…………………….......................................................... 1.1.1. Inflation dans les principaux pays partenaires……………………….......………............................... 1.1.2. Prix des produi..
+
+DONE

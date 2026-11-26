@@ -1,0 +1,97 @@
+where,what,shown,derived,raw,match,note
+s1-facts-table/home,population 2025 (million),18.9,18.93,data/raw/wdi/SP.POP.TOTL/API_SP.POP.TOTL_*.csv,match,"18,931,966"
+s1-facts-table,population 1960 (million),3.3,3.341,data/raw/wdi/SP.POP.TOTL/API_SP.POP.TOTL_*.csv,match,
+s1-facts-table,population multiple 2025/1960,5.7,5.667,data/raw/wdi/SP.POP.TOTL/API_SP.POP.TOTL_*.csv,match,
+s1-facts-table/home,population rank world 2025,68 of 217,68 of 217,data/raw/wdi/SP.POP.TOTL/API_SP.POP.TOTL_*.csv,match,
+s1-facts-table/home,population rank SSA 2025,22 of 48,22 of 48,data/raw/wdi/SP.POP.TOTL/API_SP.POP.TOTL_*.csv,match,
+s1 note,WDI population 2025 exact,"18,931,966","18,931,966",data/raw/wdi/SP.POP.TOTL/API_SP.POP.TOTL_*.csv,match,
+s1-facts-table/home,surface area km2 (2024),196710,196710,data/raw/wdi/T1.6/SEN_AG.SRF.TOTL.K2.json,match,
+s1-facts-table,land area km2 (2024),192530,192530,data/raw/wdi/T1.6/SEN_AG.LND.TOTL.K2.json,match,
+s1-facts-table,density per km2 land 2024,96,96.1,SP.POP.TOTL + AG.LND.TOTL.K2,match,
+s1-facts-table,urban share 2025 %,55.8,55.7672494455246,data/raw/wdi/T1.6/SEN_SP.URB.TOTL.IN.ZS.json,match,
+s1-facts-table,urban share 1960 %,22.6,22.6143820537868,data/raw/wdi/T1.6/SEN_SP.URB.TOTL.IN.ZS.json,match,
+s1 cross,T1.6 json pop 2025 = bulk csv,18931966.0,18931966,data/raw/wdi/T1.6/SEN_SP.POP.TOTL.json,match,
+s1-income-timeline,series NY.GDP.PCAP.KD SEN 1960-2025 (66 values),66 values,0 differ,data/raw/wdi/NY.GDP.PCAP.KD,match,[]
+s1-income-timeline/home,2025 vs 1960 %,37,37.47,NY.GDP.PCAP.KD,match,
+s1-income-timeline,1960 level,1151,1151.0,NY.GDP.PCAP.KD,match,
+s1-income-timeline,2025 level,1582,1582.26,NY.GDP.PCAP.KD,match,
+s1-income-timeline/home,low year,1994,1994,NY.GDP.PCAP.KD,match,
+s1-income-timeline,low value,935,934.69,NY.GDP.PCAP.KD,match,
+s1-income-timeline,low vs 1960 % below,19,18.79,NY.GDP.PCAP.KD,match,
+s1-income-timeline/home,first back above 1960 after 1994,2010,2010,NY.GDP.PCAP.KD,match,
+s1-income-timeline,years back below after first return,"2011, 2013","[2011, 2013]",NY.GDP.PCAP.KD,match,
+s1-income-timeline/home,above since,2014,2014,NY.GDP.PCAP.KD,match,
+s1-income-timeline,years above 1960 level before 1994 (context),n/a,[1961],NY.GDP.PCAP.KD,match,context only: years before 1994 also above 1960 level
+s1-income-timeline,event marker y values (11),11 values,0 differ,NY.GDP.PCAP.KD,match,[]
+s1-timeline-events,GDP per person + vs 1960 % for 11 events (22 values),22 values,0 differ,NY.GDP.PCAP.KD,match,[]
+s1-timeline-events,2020 real GDP growth %,1.3,1.342,data/raw/wdi/T1.6/SEN_NY.GDP.MKTP.KD.ZG.json,match,
+s1-timeline-events,external debt % GNI 2005,35,35.36,data/raw/wdi/T1.6/SEN_DT.DOD.DECT.GN.ZS.json,match,
+s1-timeline-events,external debt % GNI 2006,17,16.64,data/raw/wdi/T1.6/SEN_DT.DOD.DECT.GN.ZS.json,match,
+s1 cross,bulk NY.GDP.MKTP.KD.ZG 2020 = T1.6,1.3421,1.3421,data/raw/wdi/NY.GDP.MKTP.KD.ZG,match,
+s1-growth-decomposition,index series Real GDP (66),66 values,0 differ,NY.GDP.PCAP.KD x SP.POP.TOTL,match,[]
+s1-growth-decomposition,index series Population (66),66 values,0 differ,NY.GDP.PCAP.KD x SP.POP.TOTL,match,[]
+s1-growth-decomposition,index series Real GDP per person (66),66 values,0 differ,NY.GDP.PCAP.KD x SP.POP.TOTL,match,[]
+s1-growth-decomposition,real GDP multiple 1960-2025,7.8,7.79,derived,match,
+s1-growth-decomposition,avg real GDP growth %/yr,3.2,3.209,derived,match,
+s1-growth-decomposition,avg population growth %/yr,2.7,2.705,derived,match,
+s1-growth-decomposition/s1.md,avg per person growth %/yr,0.5,0.491,derived,match,
+s1-growth-decomposition,compounded NY.GDP.MKTP.KD.ZG multiple,7.79,7.7899,data/raw/wdi/NY.GDP.MKTP.KD.ZG,match,
+s1-phases-table,"phase growth rates, end level, change (25 values)",25 values,0 rows differ,"NY.GDP.PCAP.KD, SP.POP.TOTL",match,[]
+s1-income-peers,16 series NY.GDP.PCAP.KD (1003 values),1003 values,0 series differ,data/raw/wdi/NY.GDP.PCAP.KD,match,[]
+s1-income-peers,SEN/SSA 1960 %,99,99.41,NY.GDP.PCAP.KD,match,
+s1-income-peers,SEN/SSA 2025 %,98,97.97,NY.GDP.PCAP.KD,match,
+s1-income-peers,SSA gain 1960-2025 %,39,39.48,NY.GDP.PCAP.KD,match,
+s1-income-peers,CIV gain since 1960 %,67,66.59,NY.GDP.PCAP.KD,match,
+s1-income-peers,GHA gain since 1960 %,105,105.36,NY.GDP.PCAP.KD,match,
+s1-income-peers,MLI gain since 1967 %,82,81.69,NY.GDP.PCAP.KD,match,
+s1-income-peers,other West African with 1960 data,9,9,NY.GDP.PCAP.KD,match,"BEN,BFA,CIV,NER,TGO,GHA,LBR,NGA,SLE"
+s1-income-peers,of them gained more than SEN,6,6,NY.GDP.PCAP.KD,match,"BEN,BFA,CIV,TGO,GHA,NGA"
+s1-hdi-trend/home,HDI 2023,0.53,0.53,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-hdi-trend/home,SSA HDI 2023 (UNDP aggregate),0.568,0.568,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-hdi-trend/home,HDI rank world 2023,169 of 193,169 of 193,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,UNDP published hdi_rank_2023 = 169.0
+s1-hdi-trend/home,HDI rank SSA 2023,27 of 48,27 of 48,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-hdi-trend,our HDI ranks = UNDP published ranks for all 193,0 mismatches,0 mismatches of 193,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-hdi-trend,HDI SSA rank 1990,20 of 31,20 of 31,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-hdi-trend,HDI SSA rank 2000,27 of 40,27 of 40,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-hdi-trend,HDI SSA rank 2010,29 of 47,29 of 47,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-hdi-trend,HDI SSA rank 2023,27 of 48,27 of 48,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-hdi-trend,SEN HDI change 1990-2023,0.153,0.153,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-hdi-trend,SSA HDI change 1990-2023,0.163,0.163,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-hdi-trend,HDI 1990 SEN,0.377,0.377,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-hdi-trend,gap 1990 / 2023,0.028 / 0.038,0.0280 / 0.0380,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-hdi-trend,16 HDI series (495 values),495 values,0 series differ,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,[]
+s1-human-development-table,UNDP life exp 2023,68.7; 138 of 195; 6 of 48; SSA None,68.683; 138 of 195; 6 of 48; SSA 62.506,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-human-development-table,expected yrs schooling,9.1; 177 of 195; 34 of 48; SSA 10.3,9.143; 177 of 195; 34 of 48; SSA 10.346,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-human-development-table,mean yrs schooling,2.9; 185 of 193; 41 of 48; SSA 6.2,2.935; 185 of 193; 41 of 48; SSA 6.163,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-human-development-table,GNI pc 2021 PPP,4202; 157 of 193; 19 of 48; SSA 4352,4202.031; 157 of 193; 19 of 48; SSA 4351.555,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-human-development-table,gap hdi_2023,-0.038,-0.038,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-human-development-table,gap eys_2023,-1.2,-1.2029,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-human-development-table,gap mys_2023,-3.2,-3.2289,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-human-development-table,gap gnipc_2023,-150,-149.5242,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-human-development-table,GNI rank minus HDI rank,-12,-12,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,UNDP's own published column? see note
+s1-human-development-table,CIV GNI rank minus HDI rank,-21,-21,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-human-development-table,GHA GNI rank minus HDI rank,-8,-8,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-human-development-table,MLI GNI rank minus HDI rank,-10,-10,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1.md,mean years as % of region,48,47.61,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1.md,expected years as % of region,88,88.37,data/raw/undp_hdr/HDR25_Composite_indices_complete_time_series.csv,match,
+s1-human-development-table/s1 charts,life expectancy 2024,68.9 vs 62.8; 161 of 217; 6 of 48,68.92 vs 62.80; 161 of 217; 6 of 48,data/raw/wdi/SP.DYN.LE00.IN,match,
+s1-life-expectancy,life expectancy series (400 values),400 values,0 series differ,data/raw/wdi/SP.DYN.LE00.IN,match,[]
+s1-life-expectancy,lead over region 2000 / 2024,6.0 / 6.1,5.971 / 6.120,data/raw/wdi/SP.DYN.LE00.IN,match,
+s1-human-development-table/s1 charts,adult literacy 2023,50.4 vs 68.4; 101 of 108; 29 of 35,50.36 vs 68.44; 101 of 108; 29 of 35,data/raw/wdi/SE.ADT.LITR.ZS,match,
+s1-literacy,high income among the 108,16,16,data/raw/wdi/SE.ADT.LITR.ZS + regions.csv,match,
+s1-literacy,SEN literacy 2011 / 2013,51.8 / 43.5,51.81 / 43.53,data/raw/wdi/SE.ADT.LITR.ZS,match,
+s1-literacy,SEN literacy values 2002-2023 count,11,11,data/raw/wdi/SE.ADT.LITR.ZS,match,
+s1-literacy,CIV literacy 2021,50,50.0,data/raw/wdi/SE.ADT.LITR.ZS,match,
+s1-literacy,GHA literacy 2021,76,76.49,data/raw/wdi/SE.ADT.LITR.ZS,match,
+s1-literacy,Mali no value 2019-2023,none,0,data/raw/wdi/SE.ADT.LITR.ZS,match,
+s1-literacy,literacy series (53 values),53 values,0 series differ,data/raw/wdi/SE.ADT.LITR.ZS,match,[]
+s1-human-development-table/s1 charts,primary gross enrollment 2024,85.3 vs 97.1; 173 of 191; 34 of 41,85.33 vs 97.10; 173 of 191; 34 of 41,data/raw/wdi/SE.PRM.ENRR,match,
+s1-human-development-table/s1 charts,secondary gross enrollment 2023,44.1 vs 45.7; 160 of 175; 21 of 34,44.07 vs 45.71; 160 of 175; 21 of 34,data/raw/wdi/SE.SEC.ENRR,match,
+s1-human-development-table/s1 charts,tertiary gross enrollment 2021,14.7 vs 9.3; 129 of 153; 11 of 27,14.68 vs 9.27; 129 of 153; 11 of 27,data/raw/wdi/SE.TER.ENRR,match,
+s1-enrollment,enrollment bars (14 values),14 values,0 differ,data/raw/wdi/SE.*.ENRR,match,[]
+s1-enrollment,secondary 2015 / 2019,50.5 / 44.5,50.54 / 44.46,data/raw/wdi/SE.SEC.ENRR,match,
+s1 takeaways,primary 2015 / 2019,84.9 / 83.3,84.90 / 83.26,data/raw/wdi/SE.PRM.ENRR,match,
+s1-enrollment,missing primary years 2000-2024,2016-2018,"[2016, 2017, 2018]",data/raw/wdi/SE.PRM.ENRR,match,
+s1-enrollment,missing secondary years 2000-last (2023),"2003, 2007, 2009, 2016-2018","[2003, 2007, 2009, 2016, 2017, 2018]",data/raw/wdi/SE.SEC.ENRR,match,
+s1 takeaways,tertiary SEN 2024,15.3,15.33,data/raw/wdi/SE.TER.ENRR,match,
+s1 takeaways,SSF tertiary ends,2021,2021,data/raw/wdi/SE.TER.ENRR,match,

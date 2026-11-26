@@ -1,0 +1,1260 @@
+Skip to content
+★
+Senegal Country App
+EC391 International Trade, Group 1
+Home
+1
+Country profile
+2
+Macro and governance
+3
+Openness and trade
+4
+Comparative advantage
+5
+Value chains
+6
+FDI
+7
+Trade policy
+Case study
+Methods
+Prompt Log
+
+SECTION 3
+
+Openness and trade patterns
+
+How open Senegal is to trade, what it buys and sells, who it trades with, and whether its trade follows the gravity model.
+
+ON THIS PAGE
+
+3.1 How open is Senegal?
+3.2 Trade balance: goods and services, charted separately
+3.3 What Senegal exports and imports
+3.4 Who Senegal trades with
+3.5 Does Senegal depend on one or two partners?
+3.6 Twenty years: toward commodities, manufacturing or services?
+A note on the data
+3.7 Does Senegal's trade follow gravity?
+
+This page asks how open Senegal is, whether it runs trade deficits in goods and in services, what it sells and buys, with whom, how concentrated that trade is, and which way the mix has moved over twenty years. The last part of the page tests whether Senegal's exports follow the gravity equation. Levels (openness, balances) come from the World Bank's World Development Indicators (WDI). Product and partner shares come from CEPII's BACI database, which reconciles both partners' customs reports and runs from 2003 for Senegal through 2024. Senegal's own 2025 customs report to UN Comtrade adds the newest year (s3-baci-vs-wdi). The chart id in parentheses after a claim points to the figure that shows it. Every rank says "of N" and which way is best.
+
+FROM CLASS
+
+Openness ratio: (exports + imports) / GDP
+
+Openness is a ratio, (exports + imports) / GDP, and small economies look more open than large ones. We plot Senegal's ratio over time against its peers.
+
+Lecture: September 8, 2026
+
+Goods vs services in the trade balance
+
+Goods trade is recorded at customs and measured well, while services are measured less well. We chart Senegal's goods and services balances separately and flag the services caveat.
+
+Lecture: September 8, 2026
+
+Current account: net exports, factor income and transfers
+
+The current account is net exports plus net factor income plus transfers such as migrant remittances. We read Senegal's trade balance next to its factor income and transfers.
+
+Lecture: September 8, 2026
+
+Show 1 more from class
+3.1 How open is Senegal?
+
+Moderately open, and more open than it was. Senegal's trade was 71.1% of GDP in 2025, above the Sub-Saharan Africa aggregate on average over 2011 to 2024 and rising since 2003. On openness it ranks 107 of 172 economies worldwide and 18 of 42 in Sub-Saharan Africa in 2024, where 1 is the most open (s3-openness, s3-openness-rank).
+
+Openness is exports plus imports of goods and services over GDP (class, Sep 8). Senegal's ratio rose from 50.8% in 2003 to 71.1% in 2025, with a peak of 79.4% in 2022 (s3-openness). Over 2011 to 2024 it averaged 63.1%, above the Sub-Saharan Africa aggregate's 57.8% (s3-openness).
+
+The rank is for 2024, the latest year in which at least 160 economies report (s3-openness). Senegal sits above the regional median of 59.0% but below the world median of 79.9% (s3-openness-rank). Among the peers, Côte d'Ivoire is at 51.3% (rank 130 of 172), Ghana at 69.0% (106 of 172) and Mali at 49.8% (133 of 172) (s3-openness-rank). A high rank here is not a grade. Openness is a size-sensitive ratio: small economies look more open than large ones because more of what they make and use crosses the border, so a high rank means more of GDP crosses the border, not better policy (s3-openness-rank).
+
+Senegal's openness is import-heavy. In 2025 imports were 38.6% of GDP and exports 32.5%, a gap of 6.1 points of GDP (s3-exports-imports-gdp).
+
+Trade openness, (exports + imports) / GDP, 2003 to 2025
+
+Senegal vs Cote d'Ivoire, Ghana, Mali and the Sub-Saharan Africa aggregate
+
+Compare Senegal with:
+Côte d'Ivoire, Ghana, Mali, Sub-Saharan Africa and World
+Change
+2005
+2010
+2015
+2020
+2025
+40
+50
+60
+70
+80
+90
+100
+Senegal
+Cote d'Ivoire
+Ghana
+Mali
+Sub-Saharan Africa
+World
+Year
+(Exports + imports of goodsand services) / GDP, %
+
+Takeaway. Senegal's openness was 71.1% of GDP in 2025, up from 50.8% in 2003, and averaged 63.1% over 2011 to 2024, above the Sub-Saharan aggregate's 57.8%. Senegal ranks 107 of 172 economies worldwide and 18 of 42 in Sub-Saharan Africa on openness in 2024 (1 = most open).
+
+Rank in 2024 on Trade openness (X+M)/GDP, 1 = most open: 107th of 172 worldwide and 18th of 42 in Sub-Saharan Africa.
+
+Units: percent of GDP
+
+Note: Openness = (exports + imports of goods and services) / GDP, national-accounts basis, current prices (WDI NE.TRD.GNFS.ZS). Sub-Saharan Africa and World are World Bank aggregates. Ranks are computed across all World Bank economies with data in 2024 (aggregates dropped, 1 = most open), the latest year in which at least 160 economies report. Later years have thinner coverage. Within this window (2003 to 2025) the Sub-Saharan Africa aggregate has values only from 2011 to 2024, so the averages in the takeaway cover 2011 to 2024 (14 years). Small economies tend to look more open than large ones (class, Sep 8).
+
+Sources: World Bank WDI, NE.TRD.GNFS.ZS (Trade, % of GDP), retrieved November 7, 2026. World Bank API country metadata (regions, aggregates), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-openness.json, made by analysis/s3/openness.py. Answers question 3.1.
+
+Openness rank, 2024 (1 = most open)
+Openness rank, 2024 (1 = most open). Values in percent of GDP and rank.
+Economy	ISO3	Year	Trade, % of GDP	Global rank (of N)	Sub-Saharan Africa rank (of N)
+Senegal	SEN	2024	68.2	107 of 172	18 of 42
+Cote d'Ivoire	CIV	2024	51.3	130 of 172	23 of 42
+Ghana	GHA	2024	69	106 of 172	17 of 42
+Mali	MLI	2024	49.8	133 of 172	25 of 42
+Sub-Saharan Africa	SSF	2024	55.7	aggregate, not ranked	aggregate, not ranked
+Median of all ranked economies	-	2024	79.9	-	-
+Median of Sub-Saharan economies	-	2024	59	-	-
+
+Takeaway. Senegal ranks 107 of 172 economies worldwide and 18 of 42 in Sub-Saharan Africa on openness in 2024 (1 = most open). Of the three peers, Cote d'Ivoire is 130 of 172, Ghana is 106 of 172, Mali is 133 of 172.
+
+Units: percent of GDP and rank
+
+Note: Rank 1 = highest (exports + imports) / GDP. N = economies with a value that year, World Bank aggregates excluded. Sub-Saharan Africa membership from the World Bank region list. Openness is a size-sensitive ratio, so a high rank is not 'better', it means more of GDP crosses the border.
+
+Sources: World Bank WDI, NE.TRD.GNFS.ZS (Trade, % of GDP), retrieved November 7, 2026. World Bank API country metadata (regions, aggregates), retrieved November 7, 2026.
+
+Chart file charts/s3-openness-rank.json, made by analysis/s3/openness.py. Answers question 3.1.
+
+Exports and imports of goods and services, % of GDP, 2003 to 2025
+2005
+2010
+2015
+2020
+2025
+20
+25
+30
+35
+40
+45
+50
+55
+Senegal: exports
+Senegal: imports
+Sub-Saharan Africa: exports
+Sub-Saharan Africa: imports
+Year
+% of GDP
+
+Takeaway. In 2025 Senegal imported 38.6% of GDP and exported 32.5%, a gap of 6.1 points of GDP. Senegal's openness is import-heavy.
+
+Units: percent of GDP
+
+Note: National-accounts exports and imports of goods and services over GDP, current prices (WDI NE.EXP.GNFS.ZS and NE.IMP.GNFS.ZS). The gap between the two lines is the trade deficit in goods and services as a share of GDP.
+
+Sources: World Bank WDI, NE.EXP.GNFS.ZS (Exports of goods and services, % of GDP), retrieved November 7, 2026. World Bank WDI, NE.IMP.GNFS.ZS (Imports of goods and services, % of GDP), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-exports-imports-gdp.json, made by analysis/s3/openness.py. Answers questions 3.1 and 3.2.
+
+3.2 Trade balance: goods and services, charted separately
+
+Senegal runs deficits in both. The goods balance was -17.3% of GDP and the services balance -8.5% of GDP in 2023, with no surplus year in either since 2003, and the goods deficit is the widest of the four economies compared (s3-goods-balance, s3-services-balance, s3-goods-balance-peers).
+
+Goods. Senegal has run a goods deficit in every one of the 21 years from 2003 to 2023 (s3-goods-balance). In 2023 goods exports were 5.5 billion dollars and goods imports 10.8 billion, a gap of 5.3 billion or 17.3% of GDP (s3-goods-balance). In dollars that is the widest gap of the period, but as a share of GDP the deficit was wider in 2008, at 20.2% (s3-goods-balance, s3-goods-balance-peers). Exports grew 4.4 times since 2003 while imports grew 5.3 times (s3-goods-balance). Goods trade is recorded at customs and measured well (class, Sep 8).
+
+Services. Services are a much smaller flow. Exports were 1.5 billion dollars and imports 4.1 billion in 2023, a deficit of 2.6 billion or 8.5% of GDP (s3-services-balance). The services balance has not been in surplus in any of the 21 years since 2003 and averaged -2.2% of GDP (s3-services-balance, s3-services-balance-peers). Services are measured less well than goods, so the small services numbers carry more uncertainty (class, Sep 8).
+
+Against the peers. Senegal's goods deficit of 17.3% of GDP in 2023 is the largest of the four economies. Côte d'Ivoire ran a goods surplus of 6.3% of GDP in 2024, Ghana a surplus of 12.1% in 2025, and Mali was roughly balanced at 0.0% in 2024 (s3-goods-balance-peers). All four run services deficits: Côte d'Ivoire -6.2% in 2024, Ghana -4.0% in 2025 and Mali -4.8% in 2024, against Senegal's -8.5% in 2023 (s3-services-balance-peers). These peer figures are World Bank balance-of-payments data, not BACI, so the caution about Mali's BACI trade data (see 3.5) does not apply to them.
+
+The current account. The current account adds net income and transfers, including migrant remittances, to the goods and services balance (class, Sep 8). Senegal's current account was in deficit in 21 of 21 years since 2003, averaging -8.6% of GDP, with the widest gap of -19.9% in 2022 (s3-current-account). In 2023 the current account deficit of 19.8% of GDP was smaller than the goods and services deficit of 25.8%, so net income and transfers such as remittances offset part of the trade gap (s3-current-account). Senegal's balance-of-payments series end in 2023 (s3-goods-balance).
+
+Senegal's goods trade: exports, imports and balance, 2003 to 2023
+2005
+2010
+2015
+2020
+−5
+0
+5
+10
+Goods exports
+Goods imports
+Goods balance (exports minus imports)
+Year
+Billion current US dollars
+
+Takeaway. Senegal has run a goods deficit in every one of the 21 years shown. In 2023 goods exports were 5.5 billion dollars against imports of 10.8 billion, a gap of 5.3 billion or 17.3% of GDP. Exports grew 4.4 times since 2003 and imports 5.3 times.
+
+Units: billion current USD
+
+Note: Balance-of-payments basis, both flows FOB (WDI BX.GSR.MRCH.CD, BM.GSR.MRCH.CD, BN.GSR.MRCH.CD). Senegal's BoP series end in 2023. Goods trade is recorded at customs and measured well (class, Sep 8). These official levels are lower than CEPII BACI's partner-reported import values, see the data-quality chart. The deficit was widest in dollars in 2023 (5.3 billion) and widest as a share of GDP in 2008 (20.2% of GDP, shown in s3-goods-balance-peers).
+
+Sources: World Bank WDI, BX.GSR.MRCH.CD (Goods exports, BoP), retrieved November 7, 2026. World Bank WDI, BM.GSR.MRCH.CD (Goods imports, BoP), retrieved November 7, 2026. World Bank WDI, BN.GSR.MRCH.CD (Net trade in goods, BoP), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-goods-balance.json, made by analysis/s3/balances.py. Answers question 3.2.
+
+Senegal's services trade: exports, imports and balance, 2003 to 2023
+2005
+2010
+2015
+2020
+−3
+−2
+−1
+0
+1
+2
+3
+4
+Services exports
+Services imports
+Services balance (exports minus imports)
+Year
+Billion current US dollars
+
+Takeaway. Services are a much smaller flow than goods: 1.5 billion dollars of exports and 4.1 billion of imports in 2023, a deficit of 2.6 billion (-8.5% of GDP). Senegal's services balance has not been in surplus in any of the 21 years since 2003.
+
+Units: billion current USD
+
+Note: Balance-of-payments basis (WDI BX.GSR.NFSV.CD and BM.GSR.NFSV.CD). The balance is computed as exports minus imports. Senegal's series end in 2023. Services (transport, travel, business services) are measured less well than goods (class, Sep 8), so treat small balances with care. Charted separately from goods as the rubric asks.
+
+Sources: World Bank WDI, BX.GSR.NFSV.CD (Service exports, BoP), retrieved November 7, 2026. World Bank WDI, BM.GSR.NFSV.CD (Service imports, BoP), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-services-balance.json, made by analysis/s3/balances.py. Answers question 3.2.
+
+Goods trade balance, % of GDP, Senegal vs peers, 2003 onward
+Compare Senegal with:
+Côte d'Ivoire, Ghana and Mali
+Change
+Senegal
+Cote d'Ivoire
+Ghana
+Mali
+2005
+2010
+2015
+2020
+2025
+−20
+−10
+0
+10
+Senegal
+Cote d'Ivoire
+Ghana
+Mali
+Year
+Net trade in goods, % ofGDP (negative = deficit)
+
+Takeaway. Senegal's goods balance was -17.3% of GDP in 2023, the largest deficit of the four economies. Cote d'Ivoire: 6.3% in 2024 (surplus). Ghana: 12.1% in 2025 (surplus). Mali: 0.0% in 2024 (roughly balanced). As a share of GDP Senegal's deficit was widest in 2008, at -20.2%.
+
+Units: percent of GDP
+
+Note: Net trade in goods (BoP, WDI BN.GSR.MRCH.CD) divided by GDP in current US dollars (WDI NY.GDP.MKTP.CD, the World Bank GDP used for every share of GDP on this site). Senegal's series ends in 2023. Cote d'Ivoire's BoP series starts in 2005.
+
+Sources: World Bank WDI, BN.GSR.MRCH.CD (Net trade in goods, BoP), retrieved November 7, 2026. World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-goods-balance-peers.json, made by analysis/s3/balances.py. Answers question 3.2.
+
+Services trade balance, % of GDP, Senegal vs peers, 2003 onward
+Compare Senegal with:
+Côte d'Ivoire, Ghana and Mali
+Change
+Senegal
+Cote d'Ivoire
+Ghana
+Mali
+2005
+2010
+2015
+2020
+2025
+−10
+−8
+−6
+−4
+−2
+0
+Senegal
+Cote d'Ivoire
+Ghana
+Mali
+Year
+Services exports minus imports,% of GDP (negative = deficit)
+
+Takeaway. Senegal's services balance was -8.5% of GDP in 2023, averaging -2.2% since 2003. Cote d'Ivoire: -6.2% in 2024. Ghana: -4.0% in 2025. Mali: -4.8% in 2024.
+
+Units: percent of GDP
+
+Note: Services exports minus services imports (BoP, WDI BX.GSR.NFSV.CD and BM.GSR.NFSV.CD) divided by GDP in current US dollars (WDI NY.GDP.MKTP.CD, the World Bank GDP used for every share of GDP on this site). Senegal's series ends in 2023. Services are measured less well than goods (class, Sep 8).
+
+Sources: World Bank WDI, BX.GSR.NFSV.CD (Service exports, BoP), retrieved November 7, 2026. World Bank WDI, BM.GSR.NFSV.CD (Service imports, BoP), retrieved November 7, 2026. World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-services-balance-peers.json, made by analysis/s3/balances.py. Answers question 3.2.
+
+Current account balance, % of GDP, 2003 to 2023
+Compare Senegal with:
+Côte d'Ivoire, Ghana and Mali
+Change
+2005
+2010
+2015
+2020
+2025
+−20
+−15
+−10
+−5
+0
+5
+10
+Senegal
+Cote d'Ivoire
+Ghana
+Mali
+Year
+Current account balance, % of GDP
+
+Takeaway. Senegal ran a current account deficit in 21 of 21 years since 2003, averaging -8.6% of GDP, with the widest gap of -19.9% in 2022. In 2023 the current account deficit (19.8% of GDP) was smaller than the goods and services deficit (25.8%), so net income and transfers such as remittances offset part of the trade gap.
+
+Units: percent of GDP
+
+Note: Current account = net exports of goods and services + net primary income + net secondary income (transfers, including migrant remittances) (class, Sep 8). WDI BN.CAB.XOKA.GD.ZS. The goods and services balance quoted in the takeaway is WDI BN.GSR.GNFS.CD over WDI GDP, the World Bank GDP used for every share of GDP on this site. Senegal's series ends in 2023. No Sub-Saharan Africa aggregate exists for this series.
+
+Sources: World Bank WDI, BN.CAB.XOKA.GD.ZS (Current account balance, % of GDP), retrieved November 7, 2026. World Bank WDI, BN.GSR.GNFS.CD (Net trade in goods and services, BoP), retrieved November 7, 2026. World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-current-account.json, made by analysis/s3/openness.py. Answers question 3.2.
+
+3.3 What Senegal exports and imports
+
+Exports are mostly primary commodities. Fuels, gold and other mining were 53.6% of goods exports in 2024, then agriculture and food 17.9%, manufacturing 12.9%, chemicals 9.4% and fish 6.2% (s3-export-structure, s3-composition-shift-table). Imports are led by manufacturing at 46.2%, fuels at 26.8% and agriculture and food at 19.1% (s3-import-structure, s3-composition-shift-table).
+
+Senegal's goods exports were 6.8 billion dollars in 2024 in BACI (s3-export-structure). Fuels (HS 27) alone were 31.0% of them and other mining, led by gold, 22.6% (s3-composition-shift-table). The top ten HS4 headings make up 67.0% of exports (s3-top-exports). The largest are refined petroleum products (HS 2710) at 17.2%, crude oil (HS 2709) at 13.5% and gold (HS 7108) at 12.0% (s3-top-exports). Twenty years earlier the single largest heading was HS 2809, labelled inorganic chemicals here and almost all phosphoric acid, at 11.0% of exports, and in 2013 it was gold (HS 7108) at 15.2% (s3-top-exports, s4-chapter-detail).
+
+Imports are a different picture. BACI puts them at 14.2 billion dollars in 2024, above Senegal's own customs figure of 11.4 billion, so shares matter more than the level (s3-import-structure, s3-baci-vs-wdi). Manufacturing was 46.2% of imports, fuels 26.8%, agriculture and food 19.1% and chemicals 6.3% (s3-composition-shift-table). The top ten import headings are only 40.3% of imports, led by refined petroleum products (HS 2710) at 18.4%, crude oil (HS 2709) at 5.4%, the Dakar refinery's input, and a vegetable products heading (HS 1006) at 3.9% (s3-top-imports, s4-fuel-share). Imports are spread across many products, exports across few.
+
+What Senegal exports: goods export shares by broad product group, 2003 to 2024
+2005
+2010
+2015
+2020
+0
+20
+40
+60
+80
+100
+Agriculture and food
+Fish
+Fuels and mining
+Chemicals
+Manufacturing
+Other
+Year
+Share of goods exports, %
+
+Takeaway. Fuels and mining rose from 13.0% of goods exports in 2003 to 53.6% in 2024, with fuels alone (HS 27) going from 8.2% to 31.0%. Chemicals (led by inorganic and organic chemicals) fell from 21.4% to 9.4%, and fish from 25.8% to 6.2%.
+
+Units: percent of goods exports
+
+Note: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. Series start in 2003 because 2002 is incomplete for Senegal. 2024 is the least complete BACI year (world exports 7% below WDI), so its shares can move when CEPII revises. Groups follow config/product_groups.csv: Agriculture and food (HS 01-24 except 03), Fish (03), Fuels and mining (25-27 and 71, gold counted as a primary commodity as in UNCTAD), Chemicals (28-38), Manufacturing (39-96 except 71), Other (97). Total goods exports in 2024: 6.8 billion USD (BACI).
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB, retrieved November 7, 2026. WITS product metadata, HS sector groups (basis of config/product_groups.csv), retrieved November 7, 2026. UNCTADstat product groups, SITC Rev. 3 (basis of the commodity vs manufacture split, HS2 approximation), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-export-structure.json, made by analysis/s3/structure.py. Answers questions 3.3 and 3.6.
+
+Senegal's top 10 export products (HS4), 2024, with their shares in 2003, 2013, 2024
+Senegal's top 10 export products (HS4), 2024, with their shares in 2003, 2013, 2024. Values in million current USD and percent of goods exports.
+HS4 code	Product (HS4 name where a clean lookup exists, else the config sub-group)	Broad group	2024 exports, million USD	Share of exports 2003, %	Share of exports 2013, %	Share of exports 2024, %
+2710	Petroleum oils and oils obtained from bituminous minerals, other than crude	Fuels and mining	1,176	5.98	6.41	17.22
+2709	Petroleum oils and oils obtained from bituminous minerals, crude	Fuels and mining	918.6	1.83	0	13.45
+7108	Precious stones and metals (mostly gold)	Fuels and mining	822.7	0.06	15.2	12.05
+2809	Inorganic and organic chemicals	Chemicals	452.6	11.01	3.53	6.63
+1202	Vegetable products	Agriculture and food	310.9	0.01	0.95	4.55
+0303	Fish, crustaceans and molluscs	Fish	235.6	4.14	8.78	3.45
+2523	Salt, stone, sulphur, lime and cement	Fuels and mining	176	1.12	5.81	2.58
+2510	Salt, stone, sulphur, lime and cement	Fuels and mining	168.5	1.28	1.49	2.47
+2614	Ores, slag and ash	Fuels and mining	167.7	0	0	2.46
+2104	Processed food, beverages and tobacco	Agriculture and food	148.7	1.32	3.94	2.18
+
+Takeaway. The top 10 HS4 headings made up 67.0% of goods exports in 2024. The largest, HS 2710 (Petroleum oils and oils obtained from bituminous minerals, other than crude), was 17.2% of exports in 2024 against 6.0% in 2003. HS 2709 (Petroleum oils and oils obtained from bituminous minerals, crude) was second at 13.5% and HS 7108 (Precious stones and metals (mostly gold)) third at 12.0%.
+
+Units: million current USD and percent of goods exports
+
+Note: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. Series start in 2003 because 2002 is incomplete for Senegal. 2024 is the least complete BACI year (world exports 7% below WDI), so its shares can move when CEPII revises. Groups follow config/product_groups.csv: Agriculture and food (HS 01-24 except 03), Fish (03), Fuels and mining (25-27 and 71, gold counted as a primary commodity as in UNCTAD), Chemicals (28-38), Manufacturing (39-96 except 71), Other (97). Product rows are HS 2002 four-digit headings. Labels are HS4 names where a clean lookup exists (the fuel headings now, data/clean/hs_names.csv once added), otherwise the sub-group from config/product_groups.csv. The earlier-year columns show these same headings' shares then. The single largest heading of all in 2003 was HS 2809 (Inorganic and organic chemicals) at 11.0% of exports, and in 2013 HS 7108 (Precious stones and metals (mostly gold)) at 15.2%.
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB, retrieved November 7, 2026. WITS product metadata, HS sector groups (basis of config/product_groups.csv), retrieved November 7, 2026.
+
+Chart file charts/s3-top-exports.json, made by analysis/s3/structure.py. Answers question 3.3.
+
+What Senegal imports: goods import shares by broad product group, 2003 to 2024
+2005
+2010
+2015
+2020
+0
+20
+40
+60
+80
+100
+Agriculture and food
+Fish
+Fuels and mining
+Chemicals
+Manufacturing
+Other
+Year
+Share of goods imports, %
+
+Takeaway. Imports are dominated by manufactures: Manufacturing plus Chemicals were 52.4% of goods imports in 2024, with Agriculture and food at 19.1% and Fuels and mining at 27.7%. The mix has been stable since 2003, when manufactures plus chemicals were 53.1%.
+
+Units: percent of goods imports
+
+Note: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. Series start in 2003 because 2002 is incomplete for Senegal. 2024 is the least complete BACI year (world exports 7% below WDI), so its shares can move when CEPII revises. Groups follow config/product_groups.csv: Agriculture and food (HS 01-24 except 03), Fish (03), Fuels and mining (25-27 and 71, gold counted as a primary commodity as in UNCTAD), Chemicals (28-38), Manufacturing (39-96 except 71), Other (97). BACI import values are built mainly from partners' export reports and sit well above Senegal's official customs figures (see the data-quality chart). Shares are more reliable than levels. Total goods imports in 2024: 14.2 billion USD (BACI).
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB, retrieved November 7, 2026. WITS product metadata, HS sector groups (basis of config/product_groups.csv), retrieved November 7, 2026. UNCTADstat product groups, SITC Rev. 3 (basis of the commodity vs manufacture split, HS2 approximation), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-import-structure.json, made by analysis/s3/structure.py. Answers question 3.3.
+
+Senegal's top 10 import products (HS4), 2024, with their shares in 2003, 2013, 2024
+Senegal's top 10 import products (HS4), 2024, with their shares in 2003, 2013, 2024. Values in million current USD and percent of goods imports.
+HS4 code	Product (HS4 name where a clean lookup exists, else the config sub-group)	Broad group	2024 imports, million USD	Share of imports 2003, %	Share of imports 2013, %	Share of imports 2024, %
+2710	Petroleum oils and oils obtained from bituminous minerals, other than crude	Fuels and mining	2,608	5.09	14.79	18.41
+2709	Petroleum oils and oils obtained from bituminous minerals, crude	Fuels and mining	760	10.26	8.88	5.36
+1006	Vegetable products	Agriculture and food	545.9	7.79	5.83	3.85
+8703	Transport equipment	Manufacturing	315.9	2.9	2.07	2.23
+1001	Vegetable products	Agriculture and food	282	1.96	2.41	1.99
+3004	Pharmaceutical products	Chemicals	268.5	2.64	2.13	1.9
+8905	Transport equipment	Manufacturing	261.2	0	2.13	1.84
+1901	Processed food, beverages and tobacco	Agriculture and food	242.4	1.08	1.52	1.71
+1701	Processed food, beverages and tobacco	Agriculture and food	228.7	0.57	1.2	1.61
+8704	Transport equipment	Manufacturing	199.4	1.52	1.24	1.41
+
+Takeaway. The top 10 HS4 import headings were 40.3% of goods imports in 2024, so imports are far less concentrated by product than exports. The largest, HS 2710 (Petroleum oils and oils obtained from bituminous minerals, other than crude), was 18.4% of imports, then HS 2709 (Petroleum oils and oils obtained from bituminous minerals, crude) at 5.4% and HS 1006 (Vegetable products) at 3.9%.
+
+Units: million current USD and percent of goods imports
+
+Note: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. Series start in 2003 because 2002 is incomplete for Senegal. 2024 is the least complete BACI year (world exports 7% below WDI), so its shares can move when CEPII revises. Groups follow config/product_groups.csv: Agriculture and food (HS 01-24 except 03), Fish (03), Fuels and mining (25-27 and 71, gold counted as a primary commodity as in UNCTAD), Chemicals (28-38), Manufacturing (39-96 except 71), Other (97). BACI import levels are partner-based and above Senegal's customs figures. Labels are HS4 names where a clean lookup exists (the fuel headings now, data/clean/hs_names.csv once added), otherwise the sub-group from config/product_groups.csv.
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB, retrieved November 7, 2026. WITS product metadata, HS sector groups (basis of config/product_groups.csv), retrieved November 7, 2026.
+
+Chart file charts/s3-top-imports.json, made by analysis/s3/structure.py. Answers question 3.3.
+
+3.4 Who Senegal trades with
+
+The top export destinations in 2024 were Mali, China, India, Switzerland and Spain. The top import sources were China, France, the Russian Federation, India and Belgium. ECOWAS partners took 33.3% of exports but supplied only 5.5% of imports (s3-export-partners, s3-import-partners, s3-export-destinations-blocs).
+
+The top ten destinations took 73.3% of goods exports in 2024: Mali 19.2%, China 15.0%, India 9.9%, Switzerland 8.8% and Spain 4.3% lead the list (s3-export-partners). Mali was the top destination in 20 of the 22 years (s3-partner-shares). Shares rose most for China, from 1.5% in 2003 to 15.0% in 2024, and for Mali, from 10.3% to 19.2%, while India fell from 12.9% to 9.9% (s3-partner-shares). Each market buys something different: Mali mainly mineral fuels and oils (61% of exports to it), China mineral fuels and oils (57%), India inorganic and organic chemicals (67%) and Switzerland precious stones and metals, mostly gold (93%) (s3-partner-shares). Mali's own 2024 BACI data are incomplete (see 3.5), but Senegal's 2024 export total is close to its own customs report, so Senegal's figures stand (s3-concentration-table, s3-baci-vs-wdi).
+
+Regional markets matter more for exports than for imports. In 2024, 25.9% of exports went to the other WAEMU members and 33.3% to ECOWAS as a whole, against 33.7% in 2003, while only 5.5% of imports came from ECOWAS (s3-export-destinations-blocs). ECOWAS membership is counted as it stood in the data years. Burkina Faso, Mali and Niger left ECOWAS on 29 January 2025, after the last BACI year, so they still count as members through 2024 (s3-export-destinations-blocs). The exit date comes from the BCEAO, the regional central bank, an approved source. Mali, Senegal's largest market, is one of the three, which the trade policy page comes back to.
+
+On the import side the top ten sources supplied 59.9% of imports in 2024: China 17.7%, France 9.1%, the Russian Federation 6.7%, India 4.9% and Belgium 4.6% (s3-import-partners). China sells Senegal machinery and electrical equipment (23% of imports from it) and textiles and clothing (14%), while the Russian Federation (86%), Belgium (69%) and Nigeria (94%) sell mainly mineral fuels and oils (s3-import-partners). Senegal's own report to UN Comtrade for 2024 also puts China first but orders the next sources differently, with a smaller China share, 11.8% against 17.7% in BACI, or 1.35 against 2.51 billion dollars (s3-import-partners). China is the largest single piece of the gap between partners' reports and Senegal's own 2024 import report: 1.16 of the 2.78 billion dollars, or 42% (s3-import-partners).
+
+Where Senegal's exports go: top 10 destinations in 2024, share of goods exports
+Mali
+China
+India
+Switzerland
+Spain
+USA
+Gambia
+Australia
+Guinea
+Côte d'Ivoire
+0
+5
+10
+15
+20
+BACI 2024
+BACI 2013
+Senegal's own report 2024 (Comtrade)
+Partner (ranked by BACI exports in the latest year)
+Share of Senegal's goods exports, %
+
+Takeaway. The top 10 destinations took 73.3% of Senegal's goods exports in 2024. Mali led with 19.2% (vs 15.0% in 2013), then China with 15.0% (vs 1.4%).
+
+Units: percent of goods exports
+
+Note: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. 2024 is the least complete BACI year. The third series is Senegal's own customs report to UN Comtrade for 2024, which also books 5.7% of exports as 'bunkers' (fuel sold to foreign ships and planes), a category no partner records as an import. Main products by destination in 2024, as a share of exports to that partner: Mali: mineral fuels and oils 61%, salt, stone, sulphur, lime and cement 12% | China: mineral fuels and oils 57%, vegetable products 30% | India: inorganic and organic chemicals 67%, vegetable products 12% | Switzerland: precious stones and metals (mostly gold) 93%, vegetable products 3% | Spain: mineral fuels and oils 35%, fish, crustaceans and molluscs 23% | USA: mineral fuels and oils 27%, processed food, beverages and tobacco 21%.
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB, retrieved November 7, 2026. UN Comtrade public preview, Senegal as reporter (exports by partner 2024), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-export-partners.json, made by analysis/s3/partners.py. Answers question 3.4.
+
+Where Senegal's imports come from: top 10 sources in 2024, share of goods imports
+0
+2
+4
+6
+8
+10
+12
+14
+16
+18
+Nicaragua
+Türkiye
+Spain
+Nigeria
+United Arab Emirates
+Belgium
+India
+Russian Federation
+France
+China
+BACI 2024
+BACI 2013
+Senegal's own report 2024 (Comtrade)
+Share of Senegal's goods imports, %
+Partner (ranked by BACIimports in the latest year)
+
+Takeaway. The top 10 sources supplied 59.9% of imports in 2024. China led with 17.7% (vs 9.2% in 2013), then France with 9.1%. China is 17.7% of imports in BACI but 11.8% in Senegal's own report (2.51 vs 1.35 billion USD). The largest single piece of the gap between BACI and Senegal's own 2024 import report is China: 1.16 of the 2.78 billion USD total, or 42%.
+
+Units: percent of goods imports
+
+Note: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. 2024 is the least complete BACI year. BACI import values come mostly from partners' export reports and exceed Senegal's customs figures (see the data-quality chart). The third series is Senegal's own 2024 report to UN Comtrade (imports CIF), so shares, not levels, are the fair comparison. Main products by source in 2024, as a share of imports from that source: China: machinery and electrical equipment 23%, textiles and clothing 14% | France: machinery and electrical equipment 18%, mineral fuels and oils 14% | Russian Federation: mineral fuels and oils 86%, vegetable products 9% | India: vegetable products 26%, machinery and electrical equipment 16% | Belgium: mineral fuels and oils 69%, transport equipment 9% | United Arab Emirates: mineral fuels and oils 65%, machinery and electrical equipment 13% | Nigeria: mineral fuels and oils 94%, processed food, beverages and tobacco 2% | Spain: mineral fuels and oils 40%, machinery and electrical equipment 14% | Türkiye: machinery and electrical equipment 27%, base metals and articles 18% | Nicaragua: mineral fuels and oils 98%, processed food, beverages and tobacco 2%.
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB, retrieved November 7, 2026. UN Comtrade public preview, Senegal as reporter (imports by partner 2024), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-import-partners.json, made by analysis/s3/partners.py. Answers question 3.4.
+
+Share of Senegal's goods exports going to its top 6 destinations of 2024, 2003 to 2024
+2005
+2010
+2015
+2020
+2025
+0
+5
+10
+15
+20
+25
+Mali
+China
+India
+Switzerland
+Spain
+USA
+Year
+Share of Senegal's goods exports, %
+
+Takeaway. Mali was the top destination in 20 of the 22 years and took 19.2% of exports in 2024. Shares rose most for China from 1.5% in 2003 to 15.0% in 2024 and Mali from 10.3% in 2003 to 19.2% in 2024. The biggest fall was India from 12.9% in 2003 to 9.9% in 2024.
+
+Units: percent of goods exports
+
+Note: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. 2024 is the least complete BACI year. Series are partner countries of Senegal (iso3 = the partner). Main products by destination in 2024, as a share of exports to that partner: Mali: mineral fuels and oils 61%, salt, stone, sulphur, lime and cement 12% | China: mineral fuels and oils 57%, vegetable products 30% | India: inorganic and organic chemicals 67%, vegetable products 12% | Switzerland: precious stones and metals (mostly gold) 93%, vegetable products 3% | Spain: mineral fuels and oils 35%, fish, crustaceans and molluscs 23% | USA: mineral fuels and oils 27%, processed food, beverages and tobacco 21%.
+
+Source: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB, retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-partner-shares.json, made by analysis/s3/partners.py. Answers questions 3.4 and 3.5.
+
+Senegal's goods exports by destination bloc, 2003 to 2024
+2005
+2010
+2015
+2020
+0
+20
+40
+60
+80
+100
+WAEMU (customs and monetary union)
+Other ECOWAS members (membership as of the data years)
+Other Sub-Saharan Africa
+Rest of the world
+Year
+Share of Senegal's goods exports, %
+
+Takeaway. In 2024, 25.9% of Senegal's goods exports went to WAEMU partners and 33.3% to ECOWAS as a whole, against 33.7% in 2003. Imports are the mirror image: only 5.5% of imports came from ECOWAS in 2024.
+
+Units: percent of goods exports
+
+Note: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. 2024 is the least complete BACI year. WAEMU = the seven other members of the West African Economic and Monetary Union (config/peers.json, BCEAO). ECOWAS uses membership as of the data years, so Burkina Faso, Mali and Niger count as ECOWAS members through 2024 (they left on 29 January 2025, after the last BACI year). Sub-Saharan Africa follows the World Bank region list.
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB, retrieved November 7, 2026. World Bank API country metadata (regions, aggregates), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-export-destinations-blocs.json, made by analysis/s3/partners.py. Answers question 3.4.
+
+3.5 Does Senegal depend on one or two partners?
+
+No, but exports have become more concentrated since 2013. The top destination, Mali, took 19.2% of exports in 2024 and the top two 34.2% (s3-concentration-table). The export Herfindahl index of 0.087, about 11.5 equal-sized partners, ranks 62 of 208 economies worldwide and 8 of 48 in Sub-Saharan Africa, where 1 is the most diversified (s3-partner-hhi-exports).
+
+The Herfindahl index (HHI) is the sum of squared partner shares, and 1 over the HHI is the number of equal-sized partners that would give the same value (s3-partner-hhi-exports). Senegal's 0.087 is below the median of 0.126 among ranked economies (s3-partner-hhi-exports). In 2013 the index was 0.056 and the rank 21 of 208, so the growth of exports to China and Mali, both buying mainly mineral fuels and oils, has made exports more concentrated (s3-partner-hhi-exports, s3-partner-shares). The export HHI peaked at 0.105 in 2022 and was lowest at 0.055 in 2015, and in 2023 it was 0.093, rank 78 of 208 worldwide and 13 of 48 in Sub-Saharan Africa (s3-concentration-table).
+
+Imports are more spread out than exports. The import HHI was 0.060 in 2024, about 16.7 equal-sized suppliers, ranking 19 of 208 worldwide and 1 of 48 in Sub-Saharan Africa, where 1 is the most diversified (s3-partner-hhi-imports). Among the peers, Côte d'Ivoire's export HHI was 0.076 with Switzerland at 21.2%, Ghana's 0.113 with Switzerland at 26.7% and Mali's 0.155 with Uganda at 28.6% (s3-concentration-table). Mali's 2024 BACI exports are only 14% of its 2023 value, because partner reports for 2024 are still missing, so its 2024 concentration figures are unreliable (s3-concentration-table).
+
+Export partner concentration (HHI), Senegal vs peers, 2003 to 2024
+Compare Senegal with:
+Côte d'Ivoire, Ghana and Mali
+Change
+2005
+2010
+2015
+2020
+2025
+0.1
+0.2
+0.3
+0.4
+0.5
+Senegal
+Cote d'Ivoire
+Ghana
+Mali
+Year
+Herfindahl-Hirschman index of exportdestinations (0 = fully spread, 1 = one partner)
+
+Takeaway. Senegal's export HHI was 0.087 in 2024, equal to about 11.5 equal-sized partners, with the top destination at 19.2% and the top two at 34.2%. Senegal's export concentration ranks 62 of 208 economies worldwide and 8 of 48 in Sub-Saharan Africa (1 = most diversified).
+
+Rank in 2024 on Export partner HHI, 1 = most diversified: 62nd of 208 worldwide and 8th of 48 in Sub-Saharan Africa.
+
+Units: index, 0 to 1
+
+Note: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. 2024 is the least complete BACI year. HHI = sum over partners of (partner share of exports) squared. 1 / HHI is the 'effective number' of equally sized partners. Ranks cover every World Bank economy that exported in BACI that year: 208 economies in 2024, after dropping 18 BACI exporter codes that are not World Bank economies (territories without a World Bank region and areas not elsewhere specified). Sub-Saharan Africa membership follows the World Bank region list. Median HHI of ranked economies in 2024: 0.126. In 2023 Senegal ranked 78 of 208 worldwide and 13 of 48 in Sub-Saharan Africa. Mali's 2024 BACI exports are only 14% of its 2023 value, so its 2024 concentration figures are unreliable (partner reports for 2024 are still missing).
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB, retrieved November 7, 2026. World Bank API country metadata (regions, aggregates), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-partner-hhi-exports.json, made by analysis/s3/partners.py. Answers question 3.5.
+
+Import partner concentration (HHI), Senegal vs peers, 2003 to 2024
+Compare Senegal with:
+Côte d'Ivoire, Ghana and Mali
+Change
+2005
+2010
+2015
+2020
+2025
+0.05
+0.1
+0.15
+0.2
+0.25
+Senegal
+Cote d'Ivoire
+Ghana
+Mali
+Year
+Herfindahl-Hirschman index of importsources (0 = fully spread, 1 = one partner)
+
+Takeaway. Senegal's import HHI was 0.060 in 2024, about 16.7 equal-sized suppliers. The top source (China) was 17.7% of imports. Senegal's import concentration ranks 19 of 208 economies worldwide and 1 of 48 in Sub-Saharan Africa (1 = most diversified).
+
+Rank in 2024 on Import partner HHI, 1 = most diversified: 19th of 208 worldwide and 1st of 48 in Sub-Saharan Africa.
+
+Units: index, 0 to 1
+
+Note: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. 2024 is the least complete BACI year. HHI = sum over partners of (partner share of imports) squared, BACI import values (partner-based). Ranks cover every World Bank economy that imported in BACI that year: 208 economies in 2024, after dropping 18 BACI importer codes that are not World Bank economies (territories without a World Bank region and areas not elsewhere specified). Median HHI of ranked economies in 2024: 0.125. In 2023 Senegal ranked 18 of 208 worldwide and 2 of 48 in Sub-Saharan Africa. Mali's 2024 BACI exports are only 14% of its 2023 value, so its 2024 concentration figures are unreliable (partner reports for 2024 are still missing).
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB, retrieved November 7, 2026. World Bank API country metadata (regions, aggregates), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-partner-hhi-imports.json, made by analysis/s3/partners.py. Answers question 3.5.
+
+Does Senegal depend on one or two partners? Concentration measures, 2024
+
+↔ Scroll sideways to see the whole table.
+
+Does Senegal depend on one or two partners? Concentration measures, 2024. Values in HHI (0 to 1), percent shares, counts and ranks.
+Economy	ISO3	Year	Export HHI	Top export partner	Top-1 share of exports, %	Top-2 share of exports, %	Export partners (count)	Export HHI global rank (of N, 1 = most diversified)	Export HHI Sub-Saharan Africa rank (of N)	Import HHI	Top import source	Top-1 share of imports, %	Import partners (count)	Import HHI global rank (of N)	Import HHI Sub-Saharan Africa rank (of N)
+Senegal	SEN	2024	0.087	Mali	19.2	34.2	165	62 of 208	8 of 48	0.06	China	17.7	166	19 of 208	1 of 48
+Cote d'Ivoire	CIV	2024	0.076	Switzerland	21.2	32	152	48 of 208	7 of 48	0.062	China	16.7	195	24 of 208	3 of 48
+Ghana	GHA	2024	0.113	Switzerland	26.7	39.1	125	95 of 208	17 of 48	0.247	China	48.3	113	180 of 208	41 of 48
+Mali	MLI	2024	0.155	Uganda	28.6	45.7	107	131 of 208	27 of 48	0.154	Cote d'Ivoire	27.2	88	130 of 208	29 of 48
+Median of ranked economies	-	2024	0.126	-	n/a	n/a	n/a	-	-	0.125	-	n/a	n/a	-	-
+
+Takeaway. Senegal does not depend on one or two partners: its top destination (Mali) took 19.2% of exports and the top two 34.2% in 2024, and its export HHI of 0.087 ranks 62 of 208 worldwide and 8 of 48 in Sub-Saharan Africa. Cote d'Ivoire: HHI 0.076, top partner Switzerland 21.2%. Ghana: HHI 0.113, top partner Switzerland 26.7%. Mali: HHI 0.155, top partner Uganda 28.6%.
+
+Units: HHI (0 to 1), percent shares, counts and ranks
+
+Note: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. 2024 is the least complete BACI year. HHI = sum of squared partner shares. Ranks: 1 = lowest HHI among World Bank economies with BACI flows that year (208 exporters and 208 importers in 2024, after dropping BACI codes that are not World Bank economies). Senegal's export HHI peaked at 0.105 in 2022 and was lowest at 0.055 in 2015. In 2023 Senegal's export HHI was 0.093, rank 78 of 208 worldwide and 13 of 48 in Sub-Saharan Africa. Mali's 2024 BACI exports are only 14% of its 2023 value, so its 2024 concentration figures are unreliable (partner reports for 2024 are still missing).
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB, retrieved November 7, 2026. World Bank API country metadata (regions, aggregates), retrieved November 7, 2026.
+
+Chart file charts/s3-concentration-table.json, made by analysis/s3/partners.py. Answers question 3.5.
+
+3.6 Twenty years: toward commodities, manufacturing or services?
+
+Toward commodities, away from manufacturing, and not toward services. Primary commodities went from 59.4% of goods exports in 2003 to 79.6% in 2024, and fuels plus other mining from 13.0% to 53.6% (s3-composition-shift-table). Services fell from 31.1% of total exports in 2003 to 21.1% in 2023 (s3-services-share).
+
+Fuels plus other mining went from 13.0% to 53.6% of goods exports between 2003 and 2024, while chemicals plus manufacturing went from 41.1% to 22.3% and fish from 25.8% to 6.2% (s3-composition-shift-table). Chemicals alone fell from 21.4% to 9.4% (s3-export-structure). The import mix barely moved: manufacturing was 44.1% of imports in 2003 and 46.2% in 2024 (s3-composition-shift-table).
+
+The manufactures share of exports fell from 40.6% in 2003 to 20.4% in 2024 (s3-commodity-shift). Senegal still exports more manufactures than its peers, Côte d'Ivoire 18.7%, Ghana 6.1% and Mali 19.3% in 2024, and the direction is the same for all four (s3-commodity-shift). Two cautions on Mali. Its 2003 figure of 95.3% is not a manufacturing base: HS 52 (cotton) was 84.1% of its 0.20 billion dollars of recorded exports that year, and the chapter rule counts cotton as a manufacture (s3-commodity-shift). And its 2024 BACI exports are incomplete, as 3.5 explains (s3-concentration-table). In class, East Asia's RCA charts showed the opposite move, from apparel into machinery and electronics (class, Sep 24).
+
+Not toward services either. Services were 31.1% of total exports of goods and services in 2003, peaked at 41.5% in 2007 and were 21.1% in 2023 (s3-services-share).
+
+Oil is the newest force. Fuels were 8.2% of goods exports in 2003 and 18.7% in 2023, when refined products (HS 2710) were 96.9% of fuel exports (s3-fuel-export-share). Before 2024 those refined products were made at the Dakar refinery from imported crude (s4-fuel-share). In 2024 crude oil exports of 0.92 billion dollars appeared in BACI, 13.5% of exports, and fuels reached 31.0% (s3-fuel-export-share). Senegal's own 2025 report, the only source for that year, puts crude at 2.63 billion dollars, 26.4% of exports, and all fuels at 43.2%, with refined products staying near 1.46 billion (s3-fuel-exports-comtrade, s3-fuel-export-share). Petroleum gas exports (HS 2711) rose from 0.01 billion in 2024 to 0.21 billion in 2025 (s3-fuel-exports-comtrade). The heading itself is not new: Senegal's report already had 6.9 million dollars of it in 2023 and 11.0 million in 2024 (s3-fuel-exports-comtrade). What is new in 2025 is LNG: ANSD's monthly trade bulletin first records LNG exports in May 2025 (s3-fuel-exports-comtrade, s9-timeline). The 2025 crude shipments came to 5.12 million tonnes (s3-fuel-exports-comtrade). On the same report, fuels and mining together were 66.1% of goods exports in 2025, up from 57.4% in 2024, and total exports reached 10.0 billion dollars (s3-structure-2025-comtrade). What this shift means for an economy with a fixed exchange rate is the question of the case study page.
+
+Twenty-year shift in Senegal's goods trade mix, 2003, 2013 and 2024
+Twenty-year shift in Senegal's goods trade mix, 2003, 2013 and 2024. Values in percent of goods exports or imports, and percentage-point change.
+Flow	Product group	2003, %	2013, %	2024, %	Change 2003 to 2024, points
+Exports	Agriculture and food	20.1	24.2	17.9	-2.2
+Exports	Fish	25.8	15.2	6.2	-19.6
+Exports	Fuels (HS 27)	8.2	6.7	31	22.9
+Exports	Mining excluding fuels (gold, phosphates, cement, ores)	4.8	25.3	22.6	17.8
+Exports	Chemicals	21.4	7.7	9.4	-12
+Exports	Manufacturing	19.8	20.8	12.9	-6.9
+Exports	Other	0	0	0	0
+Imports	Agriculture and food	26.8	22.3	19.1	-7.6
+Imports	Fish	0.2	0.3	0.7	0.5
+Imports	Fuels (HS 27)	17.3	25.9	26.8	9.5
+Imports	Mining excluding fuels (gold, phosphates, cement, ores)	2.6	0.7	0.9	-1.7
+Imports	Chemicals	8.9	8	6.3	-2.7
+Imports	Manufacturing	44.1	42.9	46.2	2
+Imports	Other	0	0	0	0
+
+Takeaway. Exports moved toward commodities: fuels plus other mining went from 13.0% of goods exports in 2003 to 53.6% in 2024, while Chemicals plus Manufacturing went from 41.1% to 22.3%. The import mix barely changed.
+
+Units: percent of goods exports or imports, and percentage-point change
+
+Note: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. Series start in 2003 because 2002 is incomplete for Senegal. 2024 is the least complete BACI year (world exports 7% below WDI), so its shares can move when CEPII revises. Groups follow config/product_groups.csv: Agriculture and food (HS 01-24 except 03), Fish (03), Fuels and mining (25-27 and 71, gold counted as a primary commodity as in UNCTAD), Chemicals (28-38), Manufacturing (39-96 except 71), Other (97). Fuels (HS 27) are split from the rest of Fuels and mining so the oil effect is visible. Services are in a separate chart (s3-services-share) because they come from the balance of payments.
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB, retrieved November 7, 2026. WITS product metadata, HS sector groups (basis of config/product_groups.csv), retrieved November 7, 2026. UNCTADstat product groups, SITC Rev. 3 (basis of the commodity vs manufacture split, HS2 approximation), retrieved November 7, 2026.
+
+Chart file charts/s3-composition-shift-table.json, made by analysis/s3/structure.py. Answers questions 3.3 and 3.6.
+
+Manufactures as a share of goods exports, Senegal vs peers, 2003 to 2024
+Compare Senegal with:
+Côte d'Ivoire, Ghana and Mali
+Change
+2005
+2010
+2015
+2020
+2025
+0
+20
+40
+60
+80
+100
+Senegal
+Cote d'Ivoire
+Ghana
+Mali
+Year
+Manufactures share of goods exports, %
+
+Takeaway. Senegal's manufactures share of goods exports went from 40.6% in 2003 to 20.4% in 2024. Cote d'Ivoire: 26.1% to 18.7%. Ghana: 14.9% to 6.1%. Mali: 95.3% to 19.3%. Mali's 2003 figure is HS 52 (cotton) counted as a manufacture, see the note. Senegal remains more manufacturing-heavy than its peers but is drifting toward commodities.
+
+Units: percent of goods exports
+
+Note: Manufactures = HS chapters 28 to 46, 48 to 70, 72 to 73 and 82 to 97, the chapters that config/product_groups.csv (column commodity_or_manufacture) maps to UNCTAD's 'Manufactured goods (SITC 5 to 8 less 667 and 68)' at the HS2 chapter level. Primary commodities = the other chapters, HS 01 to 27, 47, 71, 74 to 76 and 78 to 81: food, fish, agricultural raw materials, fuels, ores and gold. The primary chapters numbered above HS 28 follow UNCTAD's groups: HS 47 as Agricultural raw materials (SITC 2 less 22, 27 and 28), HS 71 as Pearls, precious stones and non-monetary gold (SITC 667 + 971), and HS 74 to 76 and 78 to 81 as Ores and metals (SITC 27 + 28 + 68). Whole chapters are assigned, so cement (chapter 25, a manufacture in SITC) counts as a commodity and raw cotton (chapter 52, an agricultural raw material in SITC) as a manufacture. Exports only, BACI. Mali's 2003 value is an artefact of this rule: HS 52 (cotton, sub-group 'Textiles and clothing') was 84.1% of its 0.20 billion USD of recorded BACI exports that year and is counted as a manufacture, while HS 71 (gold) was 0.7% of its recorded exports in 2003 against 55.8% in 2024, so its early BACI exports are small and cotton-heavy.
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB, retrieved November 7, 2026. UNCTADstat product groups, SITC Rev. 3 (basis of the commodity vs manufacture split, HS2 approximation), retrieved November 7, 2026. WITS product metadata, HS sector groups (basis of config/product_groups.csv), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-commodity-shift.json, made by analysis/s3/structure.py. Answers question 3.6.
+
+Services as a share of total exports of goods and services, 2003 onward
+Compare Senegal with:
+Côte d'Ivoire, Ghana and Mali
+Change
+Senegal
+Cote d'Ivoire
+Ghana
+Mali
+2005
+2010
+2015
+2020
+2025
+5
+10
+15
+20
+25
+30
+35
+40
+Senegal
+Cote d'Ivoire
+Ghana
+Mali
+Year
+Services exports / (goods+ services exports), %
+
+Takeaway. Services were 21.1% of Senegal's exports in 2023, against 31.1% in 2003 (peak 41.5% in 2007). The services share fell over the period, so the export mix did not move toward services.
+
+Units: percent of total exports
+
+Note: Share = BoP services exports / (BoP goods exports + BoP services exports), WDI BX.GSR.NFSV.CD and BX.GSR.MRCH.CD. Senegal's series ends in 2023. Answers the 'toward services?' part of rubric 3.6.
+
+Sources: World Bank WDI, BX.GSR.MRCH.CD (Goods exports, BoP), retrieved November 7, 2026. World Bank WDI, BX.GSR.NFSV.CD (Service exports, BoP), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-services-share.json, made by analysis/s3/balances.py. Answers questions 3.2 and 3.6.
+
+Fuels in Senegal's exports: BACI 2003 to 2024 and Senegal's own report to 2025
+2005
+2010
+2015
+2020
+2025
+0
+10
+20
+30
+40
+All fuels (HS 27), BACI
+Crude oil (HS 2709), BACI
+All fuels (HS 27), Comtrade, Senegal's own report
+Crude oil (HS 2709), Comtrade, Senegal's own report
+Year
+Share of total goods exports, %
+
+Takeaway. Fuels were 8.2% of Senegal's goods exports in 2003 and 18.7% in 2023, then 31.0% in 2024 as crude exports began (0.92 billion USD, 13.5% of exports). In Senegal's own 2025 report fuels reached 43.2% of exports and crude alone 26.4%.
+
+Units: percent of goods exports
+
+Note: BACI (solid) is CEPII's reconciliation of partner reports, FOB, HS 2002. The Comtrade lines (dashed) are Senegal's own customs report in HS 2022, exports FOB, from the keyless public preview, and are not in BACI yet. The two sources overlap in 2023 and 2024 and differ by a few points. In 2023, refined products (HS 2710) were 96.9% of Senegal's fuel exports. Crude (HS 2709) jumps in 2024.
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB, retrieved November 7, 2026. UN Comtrade public preview, Senegal as reporter (HS 2709, 2710, 2711 exports 2025), retrieved November 7, 2026. UN Comtrade public preview, Senegal as reporter (totals 2025), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-fuel-export-share.json, made by analysis/s3/structure.py. Answers questions 3.3 and 3.6.
+
+Senegal's reported fuel exports by product, 2023 to 2025 (Senegal's own Comtrade report)
+2023
+2024
+2025
+0
+1
+2
+3
+4
+Crude oil (HS 2709)
+Refined petroleum products (HS 2710)
+Petroleum gas (HS 2711)
+Year
+Billion current US dollars, FOB
+
+Takeaway. Crude oil exports went from 0.76 billion USD in 2024 to 2.63 billion in 2025. Petroleum gas (HS 2711) rose from 0.01 billion in 2024 to 0.21 billion in 2025, the year ANSD's monthly bulletin first records LNG exports (May 2025). Refined products stayed near 1.46 billion.
+
+Units: billion current USD
+
+Note: Senegal as reporter, UN Comtrade keyless public preview, HS 2022, exports FOB. This is the only source with 2025 so far and it is Senegal's own customs report, not the partner-reconciled BACI figure. 2025 crude shipments: 5.12 million tonnes. Petroleum gas (HS 2711) is not a new heading in 2025: Senegal's report shows 6.9 million dollars in 2023 and 11.0 million in 2024, and in BACI 2024 one six-digit line, HS 271113, was 99.98% of the heading. What is new in 2025 is LNG: ANSD's monthly trade bulletin first records LNG exports in May 2025 (9.0 billion FCFA, 36 thousand tonnes).
+
+Sources: UN Comtrade public preview, Senegal as reporter (HS 2709, 2710, 2711 exports 2025), retrieved November 7, 2026. UN Comtrade public preview, Senegal as reporter (HS 2709, 2710, 2711 exports 2024), retrieved November 7, 2026. UN Comtrade public preview, Senegal as reporter (HS 2709, 2710, 2711 exports 2023), retrieved November 7, 2026. CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB, retrieved November 7, 2026. ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), May 2026, retrieved November 9, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-fuel-exports-comtrade.json, made by analysis/s3/structure.py. Answers question 3.6.
+
+Export shares by broad group: BACI 2024 vs Senegal's own Comtrade report, 2024 and 2025
+0
+10
+20
+30
+40
+50
+60
+Other
+Manufacturing
+Chemicals
+Fuels and mining
+Fish
+Agriculture and food
+BACI 2024 (partner-reconciled)
+Comtrade 2024 (Senegal's own report)
+Comtrade 2025 (Senegal's own report)
+Share of goods exports, %
+Broad product group
+
+Takeaway. In Senegal's own 2025 report, Fuels and mining reached 66.1% of goods exports, up from 57.4% in 2024 on the same source. Chemicals were 7.3% and Fish 5.4%. For 2024, the year both sources cover, the largest gap between them is 3.8 points of share, in Fuels and mining.
+
+Units: percent of goods exports
+
+Note: The Comtrade series is Senegal's own customs report (HS 2022 chapters, exports FOB, keyless public preview). The BACI series is CEPII's reconciliation of both partners' reports (HS 2002). HS2 chapter totals compare across the two classifications, some HS6 codes do not. Senegal's report includes bunker fuel sold to foreign ships and planes, which BACI cannot include. Total exports reported for 2025: 10.0 billion USD.
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB, retrieved November 7, 2026. UN Comtrade public preview, Senegal as reporter (HS2 chapters 2024), retrieved November 7, 2026. UN Comtrade public preview, Senegal as reporter (HS2 chapters 2025), retrieved November 7, 2026. WITS product metadata, HS sector groups (basis of config/product_groups.csv), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-structure-2025-comtrade.json, made by analysis/s3/structure.py. Answers questions 3.3 and 3.6.
+
+A note on the data
+
+Senegal's trade has three official-looking sizes. Over 2003 to 2023, BACI's import figure for Senegal was 30.8% to 56.1% above the World Bank's balance-of-payments figure, with a median gap of 39.8%, while exports ranged from -16.9% to 26.8% with a median gap of 6.2% (s3-baci-vs-wdi). In 2024 BACI puts imports at 14.2 billion dollars against 11.4 billion in Senegal's customs data, 24.4% higher, while exports differ less, 6.8 against 6.3 billion (s3-baci-vs-wdi). BACI removes shipping and insurance from import values, so valuation alone would make its figure smaller than Senegal's customs figure, not larger (s3-baci-vs-wdi). The gap comes from partners reporting more shipped to Senegal than Senegal's customs record, with China the largest piece (s3-import-partners). Goods landing in Dakar for inland neighbours, under-recorded imports and timing differences are possible reasons, not findings (s3-baci-vs-wdi). The peers show the same pattern on imports, with median gaps of 22.2% for Côte d'Ivoire, 11.2% for Ghana and 34.2% for Mali (s3-baci-vs-wdi). That is why this page uses WDI for levels and BACI only for shares.
+
+Two more cautions. 2024 is the least complete BACI year, so its shares can move when CEPII revises (s3-top-exports). And in 2024, the one year both BACI and Senegal's Comtrade report cover, the largest difference in broad-group export shares is 3.8 points, in fuels and mining (s3-structure-2025-comtrade). Senegal's 2024 report also books 5.7% of exports as bunkers, fuel sold to foreign ships and planes, which no partner records as an import, so BACI cannot include it (s3-export-partners).
+
+Three measures of Senegal's goods trade: BACI vs WDI, 2003 to 2024
+2005
+2010
+2015
+2020
+2025
+5
+10
+15
+Imports: BACI (partner-reconciled, FOB)
+Imports: WDI merchandise, customs basis (CIF)
+Imports: WDI balance of payments (FOB)
+Exports: BACI (partner-reconciled, FOB)
+Exports: WDI merchandise, customs basis (FOB)
+Exports: WDI balance of payments (FOB)
+Year
+Billion current US dollars
+
+Takeaway. Senegal's trade has three official-looking sizes. In 2024 BACI puts imports at 14.2 billion USD against 11.4 billion in Senegal's customs data (24.4% higher), while exports differ less (6.8 vs 6.3 billion). So this section uses WDI for levels (openness, balances) and BACI only for shares (products, partners).
+
+Units: billion current USD
+
+Note: Gap = BACI / WDI minus 1. Over 2003 to 2023, BACI's Senegal imports were 30.8% to 56.1% above the WDI balance-of-payments figure (median 39.8%), and exports ranged from -16.9% to 26.8% (median 6.2%). BACI removes shipping and insurance from import values, so valuation alone would make BACI smaller than Senegal's CIF customs figure, not larger. The gap comes from partners reporting more shipped to Senegal than Senegal's customs record (the partner-by-partner breakdown, computed in partners.py, is in chart s3-import-partners). Goods landing in Dakar for inland neighbours, under-recorded imports and timing differences are possible reasons, not findings. Peers show the same pattern on imports: median BACI vs BoP gaps Cote d'Ivoire 22.2%, Ghana 11.2%, Mali 34.2%.
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB, retrieved November 7, 2026. World Bank WDI, BM.GSR.MRCH.CD (Goods imports, BoP), retrieved November 7, 2026. World Bank WDI, BX.GSR.MRCH.CD (Goods exports, BoP), retrieved November 7, 2026. World Bank WDI, TM.VAL.MRCH.CD.WT (Merchandise imports, WTO basis), retrieved November 7, 2026. World Bank WDI, TX.VAL.MRCH.CD.WT (Merchandise exports, WTO basis), retrieved November 7, 2026. UN Comtrade public preview, Senegal as reporter (totals 2024), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s3-baci-vs-wdi.json, made by analysis/s3/data_quality.py. Answers questions 3.3 and 3.4.
+
+The last part of this page asks whether these partner patterns follow the gravity equation: does Senegal sell more to bigger and closer economies, and how much do borders and the regional blocs add (gravity-coefficients)?
+
+3.7 Does Senegal's trade follow gravity?
+
+The gravity equation says trade between two countries rises with both their GDPs and falls with the distance between them (class, Oct 27). We test it on Senegal's goods exports to every partner in BACI from 2003 to 2024, using Professor Ramondo's Problem Set 1 template: ordinary least squares (OLS) of log exports on log partner GDP, log distance and dummies for a shared land border, France as the former colonial power, ECOWAS membership and WAEMU membership, with year effects (gravity-coefficients). A Poisson (PPML) estimate that keeps the zero-trade partners is the robustness check. Distances are great-circle distances from Dakar to each partner's capital, built from World Bank coordinates. That is our fallback while the CEPII Gravity dataset, which her class estimates use, waits for her clearance (pending clearance) (gravity-coefficients, gravity-distance-elasticity-by-year). The chart id in parentheses after a claim points to the figure that shows it.
+
+FROM CLASS
+
+Gravity equation: size and distance
+
+Trade between two countries rises with both GDPs and falls with the distance between them. We test whether Senegal's exports to each partner follow that rule.
+
+Lecture: October 27, 2026
+
+Gravity: language, colonial ties, trade agreements, common currency
+
+The gravity equation adds shared language, colonial ties, trade agreements and common currency. We test France as former colonizer, ECOWAS and WAEMU, which shares the CFA franc, but not language.
+
+Lecture: October 27, 2026
+
+Suez Canal closure as a natural experiment
+
+When the Suez Canal closed, longer sea routes cut trade until it reopened. That shows distance is a real trade cost, which is why it sits in our regression.
+
+Lecture: October 27, 2026. Reading: Feyrer (2009), The 1967-75 Suez Canal closure: Lessons for trade and the trade-income link, VOX-EU
+
+Yes. A partner with 10% more GDP buys about 8.2% more from Senegal, and a partner 10% farther from Dakar buys about 10.5% less. The distance elasticity is -1.17 (clustered standard error 0.34) and the GDP elasticity 0.82 (standard error 0.07), both clear at the 1% level, with an R squared of 0.45 over 3,455 positive partner-years and 193 partners (gravity-coefficients).
+
+The fit is visible partner by partner. In 2024 the model explains 45% of the variation in log exports across 157 partners, with 34 partners more than ten times above their prediction and 30 more than ten times below (gravity-predicted-vs-observed). Distance alone explains 11% of the spread in Senegal's 2024 exports, and the five nearest partners, Gambia, Guinea-Bissau, Mauritania, Cabo Verde and Guinea, are all West African (gravity-distance-scatter). ECOWAS partners hold 0.5% of the GDP of Senegal's export markets but take 33% of its exports, which is gravity at work (gravity-distance-scatter).
+
+Gravity regression for Senegal's exports, 2003-2024
+
+Dependent variable: Senegal's goods exports to each partner. Her Problem Set 1 Q2 template, pooled with year effects
+
+Gravity regression for Senegal's exports, 2003-2024. Values in elasticities for log variables, log points for dummies.
+Variable	OLS, size and distance	OLS, full (her template)	PPML, full (keeps zeros)	In plain English (full OLS)
+log partner GDP (current US$)	0.77 (0.07)***	0.82 (0.07)***	0.72 (0.08)***	A partner with 10% more GDP buys about 8.2% more from Senegal (elasticity 0.82). Exports scale almost one for one with partner size. Effect is statistically clear (p below 0.01).
+log distance, Dakar to partner capital (km)	-2.37 (0.21)***	-1.17 (0.34)***	-0.61 (0.32)*	A partner 10% farther from Dakar buys about 10.5% less (elasticity -1.17). Doubling the distance cuts exports by about 55%. Effect is statistically clear (p below 0.01).
+Shares a land border with Senegal (5 partners)	n/a	2.25 (0.73)***	2.48 (0.43)***	A land neighbour buys about 9.5 times what its GDP, distance and bloc membership predict (exp(2.25) = 9.47). Effect is statistically clear (p below 0.01), with only five neighbours behind it.
+France, former colonial power (1 partner)	n/a	2.30 (0.14)***	0.41 (0.14)***	France buys about 10.0 times what its size and distance predict (exp(2.30) = 10.00). One partner carries this estimate, so it is really a France effect. Effect is statistically clear (p below 0.01).
+ECOWAS member (14 partners in 2003-2024, the 15 members minus Senegal)	n/a	2.62 (0.70)***	0.72 (0.48)	An ECOWAS partner buys about 13.7 times what its size and distance predict (exp(2.62) = 13.71). Effect is statistically clear (p below 0.01).
+WAEMU member, also CFA franc common currency (7 partners)	n/a	1.60 (0.39)***	1.61 (0.32)***	A WAEMU partner, which also uses the CFA franc, buys about 4.9 times more on top of the ECOWAS effect (exp(1.60) = 4.94). ECOWAS plus WAEMU together: 67.7 times. The extra WAEMU effect is statistically clear (p below 0.01). Common currency and WAEMU membership are the same partners, so this one number carries both.
+Year effects	yes	yes	yes	One dummy per year, 2003 to 2024. They absorb Senegal's own GDP and world shocks.
+Observations (partner-years)	3455	3455	4362	OLS drops the 907 partner-years with zero exports because log(0) is undefined. PPML keeps them.
+Partners	193	193	201	n/a
+R squared (PPML: squared correlation of fitted and actual exports)	0.39	0.45	0.61	Ramondo's world-sample OLS fits were 0.77 (2000) and 0.63 (2024), slide 8.
+
+Takeaway. Senegal's exports follow gravity: a partner with 10% more GDP buys 8.2% more and a partner 10% farther away buys 10.5% less (distance elasticity -1.17 in the full OLS, -0.61 in PPML, which keeps the zero flows and weights big flows more). The OLS distance effect is between Ramondo's two world-sample estimates (-1.12 for 2000 and -1.46 for 2024, class slide 8) and about 2.5 times Feyrer's Suez sea-distance estimate of -0.46 (slide 27), and sharing a border or WAEMU membership raises exports several times over in both estimators (9 and 5 times in OLS, 12 and 5 times in PPML).
+
+Units: elasticities for log variables, log points for dummies
+
+Note: log(exports) = a + b1 log(GDP partner) + b2 log(distance) + c1 border + c2 France + c3 ECOWAS + c4 WAEMU + year effects. No importer fixed effects: with one exporter they would absorb distance and every partner-level variable. Standard errors in parentheses are clustered by partner (each partner appears up to 22 times). France is a single partner, so its row uses heteroskedasticity-robust (HC1) standard errors instead. *** p below 0.01, ** p below 0.05, * p below 0.1. Sample: Senegal's goods exports to every country that appears as an importer in BACI, 2003 to 2024 (201 partners, 4362 partner-years, of which 907 or 21% record zero exports). OLS uses the 3455 positive flows, PPML uses all 4362. Partners without World Bank coordinates or WDI GDP are dropped (0.19% of Senegal's exports). Distance is the great-circle distance between Dakar and the partner capital from World Bank coordinates, a fallback used pending the professor's approval of the CEPII Gravity dataset. Known coordinate issues: Mali's World Bank point sits 115 km from Bamako, and Cote d'Ivoire's point is labelled Yamoussoukro but sits at Abidjan. BACI values are mirror-reconciled from both partners' customs reports. Against WDI's balance-of-payments goods series (BX.GSR.MRCH.CD and BM.GSR.MRCH.CD, 2003 to 2023), they run close for Senegal's exports (median gap plus 6%), unlike imports, which are 31% to 56% above WDI and are not used here. 2003 is the first complete BACI year for Senegal. 2024 is the least complete BACI year and the year crude oil exports took off (HS 2709, 919 million US$, against at most 34 million a year in 2003-2023). Dummies: land border (Mauritania, Mali, Guinea, Guinea-Bissau, The Gambia, from the World Bank country overview and WTO TPR 2003), France as former colonial power (World Bank CPF FY20-24 and IEG 2006), ECOWAS and WAEMU membership from the WTO RTA database and BCEAO via config/peers.json, cross-checked with DESTA v2.3. ECOWAS membership is as it stood in 2003 to 2024: Burkina Faso, Mali and Niger left only on 29 Jan 2025, Guinea is a member although DESTA omits it, and Mauritania had withdrawn before 2003. Every WAEMU partner uses the CFA franc and no other partner does, so WAEMU membership and common currency are one dummy. A French-language dummy is not coded because no approved file carries official languages. It waits for the CEPII Gravity dataset, pending the professor's approval. Senegal's own GDP is absorbed by the year effects. Class benchmarks: Ramondo's gravity deck (EC391, Oct 27 2026), slide 8, OLS on a world sample with CEPII and UN Comtrade data, distance elasticity -1.12 in 2000 and -1.46 in 2024. Slide 27, Feyrer's Suez Canal study, sea-distance elasticity -0.46.
+
+Pending clearance: Distances are great-circle distances between capitals from World Bank coordinates. That is our fallback while the CEPII gravity dataset waits for our professor's approval.
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$, retrieved November 7, 2026. World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$), retrieved November 7, 2026. World Bank API country list (capital city, latitude, longitude), used for great-circle distances, retrieved November 7, 2026. World Bank, Senegal country overview, retrieved November 7, 2026. WTO Trade Policy Review WT/TPR/S/119, Senegal (2003), Chapter I, retrieved November 7, 2026. World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020), retrieved November 7, 2026. World Bank IEG, Senegal Country Assistance Evaluation (2006), retrieved November 7, 2026. WTO RTA database, full RTA list export (RTA 36 ECOWAS, RTA 97 WAEMU), retrieved November 7, 2026. BCEAO, Presentation de l'UMOA (WAEMU members and the CFA franc), retrieved November 7, 2026. DESTA v2.3 dyadic list of treaties (Sept 2025), retrieved November 7, 2026.
+
+Chart file charts/gravity-coefficients.json, made by analysis/gravity/gravity.py. Answers question 3.7.
+
+Predicted vs observed exports by partner, 2024
+
+Prediction from the pooled full OLS. Points on the 45-degree line are exactly as gravity predicts
+
+0.01
+0.1
+1
+10
+100
+1,000
+0.0001
+0.001
+0.01
+0.1
+1
+10
+100
+1,000
+Partners, 2024
+45-degree line (observed = predicted)
+Predicted exports from the gravity model, US$ million (log scale)
+Observed exports to partner,US$ million (log scale), 2024
+
+Takeaway. The gravity model explains 45% of the variation in Senegal's log exports across 157 partners in 2024, with 34 partners more than ten times above their prediction and 30 more than ten times below. The three largest markets show how single commodities pull a few partners off the line: Mali at 1.6 times its prediction (61% of it HS 27, Mineral fuels and oils), China at 64.0 times its prediction (57% of it HS 27, Mineral fuels and oils), India at 119.0 times its prediction (67% of it HS 28, Inorganic and organic chemicals).
+
+Units: US$ million, current prices
+
+Note: Her Problem Set 1 method plots predicted against observed trade. Our prediction uses partner GDP, distance, the four dummies and the 2024 year effect from the pooled OLS (positive flows, 2003-2024). The problem set swaps GDPs for exporter and importer dummies at this step, which is not possible with one exporter. Squared correlation between predicted and observed log exports in 2024: 0.45. Sample: Senegal's goods exports to every country that appears as an importer in BACI, 2003 to 2024 (201 partners, 4362 partner-years, of which 907 or 21% record zero exports). OLS uses the 3455 positive flows, PPML uses all 4362. Partners without World Bank coordinates or WDI GDP are dropped (0.19% of Senegal's exports). Distance is the great-circle distance between Dakar and the partner capital from World Bank coordinates, a fallback used pending the professor's approval of the CEPII Gravity dataset. Known coordinate issues: Mali's World Bank point sits 115 km from Bamako, and Cote d'Ivoire's point is labelled Yamoussoukro but sits at Abidjan. BACI values are mirror-reconciled from both partners' customs reports. Against WDI's balance-of-payments goods series (BX.GSR.MRCH.CD and BM.GSR.MRCH.CD, 2003 to 2023), they run close for Senegal's exports (median gap plus 6%), unlike imports, which are 31% to 56% above WDI and are not used here. 2003 is the first complete BACI year for Senegal. 2024 is the least complete BACI year and the year crude oil exports took off (HS 2709, 919 million US$, against at most 34 million a year in 2003-2023).
+
+Pending clearance: Distances are great-circle distances between capitals from World Bank coordinates. That is our fallback while the CEPII gravity dataset waits for our professor's approval.
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$, retrieved November 7, 2026. World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$), retrieved November 7, 2026. World Bank API country list (capital city, latitude, longitude), used for great-circle distances, retrieved November 7, 2026. World Bank, Senegal country overview, retrieved November 7, 2026. WTO Trade Policy Review WT/TPR/S/119, Senegal (2003), Chapter I, retrieved November 7, 2026. World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020), retrieved November 7, 2026. World Bank IEG, Senegal Country Assistance Evaluation (2006), retrieved November 7, 2026. WTO RTA database, full RTA list export (RTA 36 ECOWAS, RTA 97 WAEMU), retrieved November 7, 2026. BCEAO, Presentation de l'UMOA (WAEMU members and the CFA franc), retrieved November 7, 2026. DESTA v2.3 dyadic list of treaties (Sept 2025), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/gravity-predicted-vs-observed.json, made by analysis/gravity/gravity.py. Answers question 3.7.
+
+Senegal's exports fall with distance, 2024
+
+Each bubble is a partner. Bubble area scales with partner GDP
+
+300
+1K
+3K
+10K
+0.0001
+0.001
+0.01
+0.1
+1
+10
+100
+1,000
+Sub-Saharan Africa partners
+Other partners
+Fitted line, exports on distance only (slope -1.81)
+Great-circle distance from Dakar to partner capital, km (log scale)
+Senegal's exports to partner,US$ million (log scale), 2024
+
+Takeaway. Distance alone explains 11% of the spread in Senegal's 2024 exports across 157 partners, and the five nearest partners (Gambia, Guinea-Bissau, Mauritania, Cabo Verde, Guinea) are all West African. ECOWAS partners hold 0.5% of the GDP of Senegal's export markets but take 33% of its exports, which is gravity at work.
+
+Units: US$ million, current prices, and km
+
+Note: Bubble size is proportional to the square root of partner GDP (current US$), so bubble area scales with GDP. The fitted line is a simple regression of log exports on log distance for 2024 alone, without GDP or dummies, slope -1.81 (HC1 standard error 0.34). The full model's distance elasticity, which holds GDP and the dummies fixed, is -1.17. Sub-Saharan Africa follows the World Bank region list. Sample: Senegal's goods exports to every country that appears as an importer in BACI, 2003 to 2024 (201 partners, 4362 partner-years, of which 907 or 21% record zero exports). OLS uses the 3455 positive flows, PPML uses all 4362. Partners without World Bank coordinates or WDI GDP are dropped (0.19% of Senegal's exports). Distance is the great-circle distance between Dakar and the partner capital from World Bank coordinates, a fallback used pending the professor's approval of the CEPII Gravity dataset. Known coordinate issues: Mali's World Bank point sits 115 km from Bamako, and Cote d'Ivoire's point is labelled Yamoussoukro but sits at Abidjan. BACI values are mirror-reconciled from both partners' customs reports. Against WDI's balance-of-payments goods series (BX.GSR.MRCH.CD and BM.GSR.MRCH.CD, 2003 to 2023), they run close for Senegal's exports (median gap plus 6%), unlike imports, which are 31% to 56% above WDI and are not used here. 2003 is the first complete BACI year for Senegal. 2024 is the least complete BACI year and the year crude oil exports took off (HS 2709, 919 million US$, against at most 34 million a year in 2003-2023).
+
+Pending clearance: Distances are great-circle distances between capitals from World Bank coordinates. That is our fallback while the CEPII gravity dataset waits for our professor's approval.
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$, retrieved November 7, 2026. World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$), retrieved November 7, 2026. World Bank API country list (capital city, latitude, longitude), used for great-circle distances, retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/gravity-distance-scatter.json, made by analysis/gravity/gravity.py. Answers question 3.7.
+
+Our regression in plain English: OLS first, PPML as the check
+
+The headline is OLS, her Problem Set 1 template. Size and distance work as gravity predicts, and on top of them a land border multiplies exports about 9.5 times and WAEMU membership about 4.9 times. PPML, the robustness check, keeps every sign and the border and WAEMU effects but gives a flatter distance effect of -0.61 (gravity-coefficients).
+
+Each coefficient in one line, with the PPML estimate in brackets (gravity-coefficients).
+
+Log partner GDP, 0.82 (PPML 0.72). A partner with 10% more GDP buys about 8.2% more from Senegal. Exports scale almost one for one with partner size. Statistically clear (gravity-coefficients).
+Log distance, -1.17 (PPML -0.61). A partner 10% farther from Dakar buys about 10.5% less. Doubling the distance cuts exports by about 55% (PPML about 35%). Clear in OLS, borderline in PPML (p = 0.06) (gravity-coefficients).
+Land border, 2.25 (PPML 2.48). A land neighbour buys about 9.5 times (PPML 11.9 times) what its GDP, distance and bloc membership predict. Clear in both, but only five neighbours carry it (gravity-coefficients).
+France, the former colonial power, 2.30 (PPML 0.41). France buys about 10 times (PPML 1.5 times) what its size and distance predict. One partner carries this estimate, so it is really a France effect, and its standard error is heteroskedasticity-robust rather than clustered (gravity-coefficients).
+ECOWAS member, 2.62 (PPML 0.72). An ECOWAS partner buys about 13.7 times what its size and distance predict in OLS. In PPML the effect is 2.0 times and not distinguishable from zero (p = 0.14), because the dollar-weighted estimator gives the near-market premium to the border and WAEMU dummies instead (gravity-coefficients).
+WAEMU member, which also means the CFA franc, 1.60 (PPML 1.61). A WAEMU partner buys about 4.9 times (PPML 5.0 times) more on top of the ECOWAS effect. Clear in both. For Senegal every WAEMU partner uses the CFA franc and no other partner does, so one dummy carries both "same customs and monetary union" and "common currency". ECOWAS plus WAEMU together: 68 times in OLS, 10 times in PPML (gravity-coefficients).
+French language: not estimated. No approved file lists official languages, so this coefficient waits on the CEPII Gravity dataset (pending clearance) (gravity-coefficients).
+Year effects, one per year, absorb Senegal's own GDP and world shocks, which is why exporter GDP does not appear (gravity-coefficients).
+Robustness: the PPML check
+
+PPML (Poisson pseudo-maximum likelihood) estimates exports in levels, so it keeps the 907 partner-years with zero exports, 20.8% of the 4,362 in the sample, which OLS in logs must drop, and it weights large flows more (gravity-coefficients). On the same regressors and the same 2003 to 2024 sample, with 201 partners, it gives GDP 0.72, distance -0.61, border 2.48, France 0.41, ECOWAS 0.72 and WAEMU 1.61, with a squared correlation of fitted and actual exports of 0.61 (gravity-coefficients). It agrees with OLS on the signs and on the size of the border and WAEMU effects, but it attributes more of the near-market pattern to the border and WAEMU dummies and less to distance itself, so its distance coefficient is flatter and only borderline. The France and ECOWAS effects also shrink under PPML, because they are large in log points for many small flows but small in dollars (gravity-coefficients).
+
+Year by year, and against the class benchmarks
+
+With size and distance only, the specification closest to her slide, Senegal's pooled distance elasticity is -2.37 (GDP 0.77, R squared 0.39) and ranges from -2.85 in 2015 to -1.86 in 2008 year by year (gravity-distance-elasticity-by-year). That is steeper than both of her world-sample estimates, -1.12 for 2000 and -1.46 for 2024 (class slide 8), and about 5.2 times Feyrer's Suez Canal sea-distance estimate of -0.46 (slide 27) (gravity-distance-elasticity-by-year). Adding the border and bloc dummies moves the yearly average from -2.41 to -1.23, because part of what looks like distance is really the West African neighbourhood (gravity-distance-elasticity-by-year). The full OLS elasticity of -1.17 sits between her two numbers and is about 2.5 times Feyrer's, and our GDP elasticity of 0.82 is a little below her 0.98 and 1.00 (gravity-coefficients). Feyrer's number is a lower bound on the distance effect, because the canal closure isolates sea distance alone, while ours bundles every cost that rises with distance (class, Oct 27).
+
+Distance elasticity of Senegal's exports, year by year, against the class benchmarks
+
+Cross-section OLS for each year. More negative means distance bites harder
+
+2000
+2005
+2010
+2015
+2020
+2025
+−3
+−2
+−1
+0
+Senegal, size and distance only (comparable to class slide 8)
+95% band, lower
+95% band, upper
+Senegal, full model (border, France, ECOWAS, WAEMU added)
+Ramondo, world sample (class slide 8)
+Feyrer, Suez sea-distance estimate (class slide 27)
+Year
+Coefficient on log distance(elasticity, unitless)
+
+Takeaway. With size and distance only, Senegal's distance elasticity ranges from -2.85 to -1.86 across years (pooled -2.37), which is steeper than both of Ramondo's world-sample estimates (-1.12 for 2000 and -1.46 for 2024, class slide 8) and about 5.2 times Feyrer's Suez sea-distance estimate of -0.46 (slide 27). Adding the border and bloc dummies moves the yearly average from -2.41 to -1.23, because part of what looks like distance is really the West African neighbourhood.
+
+Units: elasticity
+
+Note: Each point is a separate OLS on that year's positive export flows, with HC1 standard errors. The core line uses log GDP and log distance only, the same regressors as the class slide (which also has exporter GDP, absorbed here because Senegal is the only exporter). Pooled 2003-2024 estimates with year effects: core -2.37, full -1.17, PPML full -0.61. Class benchmarks: Ramondo's gravity deck (EC391, Oct 27 2026), slide 8, OLS on a world sample with CEPII and UN Comtrade data, distance elasticity -1.12 in 2000 and -1.46 in 2024. Slide 27, Feyrer's Suez Canal study, sea-distance elasticity -0.46. The class estimates are not our data and are shown only for comparison. Sample: Senegal's goods exports to every country that appears as an importer in BACI, 2003 to 2024 (201 partners, 4362 partner-years, of which 907 or 21% record zero exports). OLS uses the 3455 positive flows, PPML uses all 4362. Partners without World Bank coordinates or WDI GDP are dropped (0.19% of Senegal's exports). Distance is the great-circle distance between Dakar and the partner capital from World Bank coordinates, a fallback used pending the professor's approval of the CEPII Gravity dataset. Known coordinate issues: Mali's World Bank point sits 115 km from Bamako, and Cote d'Ivoire's point is labelled Yamoussoukro but sits at Abidjan. BACI values are mirror-reconciled from both partners' customs reports. Against WDI's balance-of-payments goods series (BX.GSR.MRCH.CD and BM.GSR.MRCH.CD, 2003 to 2023), they run close for Senegal's exports (median gap plus 6%), unlike imports, which are 31% to 56% above WDI and are not used here. 2003 is the first complete BACI year for Senegal. 2024 is the least complete BACI year and the year crude oil exports took off (HS 2709, 919 million US$, against at most 34 million a year in 2003-2023).
+
+Pending clearance: Distances are great-circle distances between capitals from World Bank coordinates. That is our fallback while the CEPII gravity dataset waits for our professor's approval.
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$, retrieved November 7, 2026. World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$), retrieved November 7, 2026. World Bank API country list (capital city, latitude, longitude), used for great-circle distances, retrieved November 7, 2026. World Bank, Senegal country overview, retrieved November 7, 2026. WTO Trade Policy Review WT/TPR/S/119, Senegal (2003), Chapter I, retrieved November 7, 2026. World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020), retrieved November 7, 2026. World Bank IEG, Senegal Country Assistance Evaluation (2006), retrieved November 7, 2026. WTO RTA database, full RTA list export (RTA 36 ECOWAS, RTA 97 WAEMU), retrieved November 7, 2026. BCEAO, Presentation de l'UMOA (WAEMU members and the CFA franc), retrieved November 7, 2026. DESTA v2.3 dyadic list of treaties (Sept 2025), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/gravity-distance-elasticity-by-year.json, made by analysis/gravity/gravity.py. Answers question 3.7.
+
+Who buys more than gravity predicts?
+
+The exceptions are single commodities sold to a few distant buyers. Over 2020 to 2024, relative to size and distance alone, Senegal sold 403 times what the model predicts to Australia (98% of it gold, HS 71), 185 times to India (76% inorganic chemicals, HS 28), 93 times to the United Arab Emirates (96% gold) and 68 times to Switzerland (95% gold) (gravity-partner-residuals). Those gaps survive every dummy. The West African gaps do not: Mali falls from 86 times to 1.5 times, Côte d'Ivoire from 17.6 to 1.5 and Burkina Faso from 14.3 to 1.3 once the border and bloc dummies are in (gravity-partner-residuals). In 2024, the first oil year, China sits 64.0 times above its prediction, 57% of it fuels (HS 27), and India 119.0 times, 67% of it inorganic chemicals, while Mali is at 1.6 times (gravity-predicted-vs-observed).
+
+Who buys more than gravity predicts? Senegal's 20 largest markets, 2020-2024
+
+Ratio of observed to predicted exports, averaged over five years. 1 = exactly as predicted
+
+AUS
+IND
+ARE
+MLI
+CHE
+CHN
+KOR
+NOR
+CIV
+BFA
+NLD
+ESP
+USA
+ITA
+GIN
+FRA
+GNB
+GBR
+MRT
+GMB
+2
+5
+1
+2
+5
+10
+2
+5
+100
+2
+5
+Size and distance only
+Full model (border, France, ECOWAS, WAEMU added)
+Partner (ISO3 code), ranked by the size-and-distance ratio
+Observed / predictedexports (ratio, log scale)
+
+Takeaway. Relative to size and distance alone, the biggest gaps are Australia (403 times, 98% of it HS 71, Precious stones and metals (mostly gold)), India (185 times, 76% of it HS 28, Inorganic and organic chemicals), United Arab Emirates (93 times, 96% of it HS 71, Precious stones and metals (mostly gold)), single commodities sold to a few distant buyers that no gravity variable captures. For the West African markets the border and bloc dummies close most of the gap: Mali from 86.0 to 1.5 times, Côte d'Ivoire from 17.6 to 1.5 times, Burkina Faso from 14.3 to 1.3 times.
+
+Units: ratio
+
+Note: Ratio = exp(mean of log observed minus log predicted) over 2020-2024, from the pooled OLS models. Partners ranked by total exports over the window, top 20 shown, each with at least three years of positive exports. The size-and-distance model has no dummies, so neighbours and bloc partners show up as large positive gaps. The full model gives the border, France, ECOWAS and WAEMU dummies credit for part of those gaps. Sample: Senegal's goods exports to every country that appears as an importer in BACI, 2003 to 2024 (201 partners, 4362 partner-years, of which 907 or 21% record zero exports). OLS uses the 3455 positive flows, PPML uses all 4362. Partners without World Bank coordinates or WDI GDP are dropped (0.19% of Senegal's exports). Distance is the great-circle distance between Dakar and the partner capital from World Bank coordinates, a fallback used pending the professor's approval of the CEPII Gravity dataset. Known coordinate issues: Mali's World Bank point sits 115 km from Bamako, and Cote d'Ivoire's point is labelled Yamoussoukro but sits at Abidjan. BACI values are mirror-reconciled from both partners' customs reports. Against WDI's balance-of-payments goods series (BX.GSR.MRCH.CD and BM.GSR.MRCH.CD, 2003 to 2023), they run close for Senegal's exports (median gap plus 6%), unlike imports, which are 31% to 56% above WDI and are not used here. 2003 is the first complete BACI year for Senegal. 2024 is the least complete BACI year and the year crude oil exports took off (HS 2709, 919 million US$, against at most 34 million a year in 2003-2023).
+
+Pending clearance: Distances are great-circle distances between capitals from World Bank coordinates. That is our fallback while the CEPII gravity dataset waits for our professor's approval.
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$, retrieved November 7, 2026. World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$), retrieved November 7, 2026. World Bank API country list (capital city, latitude, longitude), used for great-circle distances, retrieved November 7, 2026. World Bank, Senegal country overview, retrieved November 7, 2026. WTO Trade Policy Review WT/TPR/S/119, Senegal (2003), Chapter I, retrieved November 7, 2026. World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020), retrieved November 7, 2026. World Bank IEG, Senegal Country Assistance Evaluation (2006), retrieved November 7, 2026. WTO RTA database, full RTA list export (RTA 36 ECOWAS, RTA 97 WAEMU), retrieved November 7, 2026. BCEAO, Presentation de l'UMOA (WAEMU members and the CFA franc), retrieved November 7, 2026. DESTA v2.3 dyadic list of treaties (Sept 2025), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/gravity-partner-residuals.json, made by analysis/gravity/gravity.py. Answers question 3.7.
+
+Distance bites harder for West African exporters
+
+The same size-and-distance OLS with each peer as the exporter gives distance elasticities of -2.65 for Côte d'Ivoire, -2.37 for Senegal, -2.32 for Ghana and -1.56 for Mali (gravity-peer-distance-elasticity). All four are steeper than her world-sample estimate of -1.46 for 2024, so distance matters more for these West African exporters than in the world average (gravity-peer-distance-elasticity). No index is involved here, so there is no global or regional rank to report. Among the four exporters, Senegal's distance elasticity is the 2nd steepest of 4, behind Côte d'Ivoire (gravity-peer-distance-elasticity). Two coordinate issues sit under the peer bars: Côte d'Ivoire's World Bank point is labelled Yamoussoukro but sits at Abidjan, and Mali's point sits 115 km from Bamako. The CEPII distances would settle both (pending clearance) (gravity-peer-distance-elasticity).
+
+How hard does distance bite? Senegal vs peers, 2003-2024
+
+Coefficient on log distance from the same size-and-distance OLS run with each country as the exporter
+
+−2.5
+−2
+−1.5
+−1
+−0.5
+0
+World, 2024 (class)
+Mali
+Ghana
+Côte d'Ivoire
+Senegal
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Class benchmark, world sample 2024 (slide 8)
+Distance elasticity of exports (coefficient on log distance, unitless)
+Exporter
+
+Takeaway. Senegal's distance elasticity of -2.37 compares with Côte d'Ivoire -2.65, Ghana -2.32, Mali -1.56. Distance bites harder for Côte d'Ivoire than for Senegal. All four are steeper than the class world-sample estimate of -1.46 for 2024, so for these West African exporters distance matters more than in the world average.
+
+Units: elasticity
+
+Note: Same specification for every exporter: log exports on log partner GDP and log distance from the exporter's capital, pooled 2003-2024 with year effects, positive flows, standard errors clustered by partner. Partner universe is every BACI importer with World Bank coordinates and WDI GDP. The 95% confidence intervals are in each bar's label. Coordinate caveats: Cote d'Ivoire's World Bank point is labelled Yamoussoukro but sits at Abidjan, and Mali's point sits 115 km from Bamako. These coordinates are a fallback pending the professor's approval of the CEPII Gravity dataset. Class benchmarks: Ramondo's gravity deck (EC391, Oct 27 2026), slide 8, OLS on a world sample with CEPII and UN Comtrade data, distance elasticity -1.12 in 2000 and -1.46 in 2024. Slide 27, Feyrer's Suez Canal study, sea-distance elasticity -0.46. Senegal: -2.37 (SE 0.21), GDP elasticity 0.77, R squared 0.39, N 3455. Côte d'Ivoire: -2.65 (SE 0.24), GDP elasticity 1.07, R squared 0.50, N 3466. Ghana: -2.32 (SE 0.19), GDP elasticity 1.32, R squared 0.56, N 3347. Mali: -1.56 (SE 0.32), GDP elasticity 0.93, R squared 0.33, N 2861.
+
+Pending clearance: Distances are great-circle distances between capitals from World Bank coordinates. That is our fallback while the CEPII gravity dataset waits for our professor's approval.
+
+Sources: CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$, retrieved November 7, 2026. World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$), retrieved November 7, 2026. World Bank API country list (capital city, latitude, longitude), used for great-circle distances, retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/gravity-peer-distance-elasticity.json, made by analysis/gravity/gravity.py. Answers question 3.7.
+
+Data and limits
+Trade data. CEPII BACI HS02, Senegal's goods exports by partner, FOB, reconciled from both partners' customs reports. Against WDI's balance-of-payments goods series for 2003 to 2023, BACI's exports run close (median gap plus 6%), while its imports run 31% to 56% above WDI and are not used here (gravity-coefficients). 2003 is the first complete BACI year for Senegal. 2024 is the least complete BACI year and the year crude oil exports took off, at 919 million US$ against at most 34 million a year in 2003 to 2023 (gravity-coefficients).
+Sample. Every country that appears as a BACI importer in a year is a potential partner that year: 201 partners, 4,362 partner-years, 907 of them zeros (20.8%). Partners without World Bank coordinates or WDI GDP are dropped. They carry 0.19% of Senegal's exports. Only 14 partners lack capital coordinates, 0.15% of Senegal's trade, because the World Bank list gives coordinates for Hong Kong, Israel and Macao even though it leaves their capital name blank (gravity-coefficients).
+Distances (pending clearance). Great-circle distance between Dakar and the partner capital from World Bank coordinates, the fallback while the CEPII Gravity dataset waits for clearance. If CEPII is cleared, the distances are swapped in and a French-language dummy added (gravity-coefficients).
+Dummies. The land border covers Mauritania, Mali, Guinea, Guinea-Bissau and The Gambia. ECOWAS membership is as it stood in 2003 to 2024, 14 partners: Burkina Faso, Mali and Niger left only on 29 January 2025, outside the sample, Guinea is a member although the DESTA database omits it, and Mauritania is out because it withdrew before 2003. WAEMU has 7 partners (gravity-coefficients).
+Standard errors are clustered by partner, since each partner appears up to 22 times. France is one partner, so its row uses heteroskedasticity-robust errors. Only five neighbours carry the border coefficient (gravity-coefficients).
+No importer fixed effects. With one exporter they would absorb distance and every partner-level variable, so the problem set's second step, swapping GDPs for country dummies, cannot be run here (gravity-predicted-vs-observed).
+PREVIOUS
+2 Macro and governance
+NEXT
+4 Comparative advantage
+
+Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.
+
+Every chart on this site is drawn from a chart file that our code built from raw data. Methods lists every source. Prompt Log shows how we used AI. All charts lists every chart file.
+
+Data files last copied into the site on November 26, 2026.

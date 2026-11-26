@@ -1,0 +1,10 @@
+# UNCTAD IIA Navigator, Senegal (retrieved 2026-11-08)
+
+Page: https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal
+How obtained: the site blocks automated access behind a Cloudflare browser check. On 2026-11-08 Cayden opened the page in his own Chrome and passed the check himself. Claude (via Claude in Chrome) then read the two treaty tables from the loaded page (the "Bilateral Investment Treaties (BITs)" and "Treaties with Investment Provisions (TIPs)" tabs) and saved them here as CSV. Columns are copied as shown on the page. Full titles and text links were left out.
+
+- `senegal_iia_navigator_bits.csv`: 29 BITs (21 in force, 8 signed but not in force)
+- `tips/senegal_iia_navigator_tips.csv`: 15 treaties with investment provisions
+- Clean output: `data/clean/policy_bits.csv` (BITs and TIPs, ISO dates)
+
+Note: the 2017 WTO Trade Policy Review count was 28 signed, 16 in force. The page now lists 29 BITs with 21 in force.

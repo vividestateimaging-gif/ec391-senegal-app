@@ -1,0 +1,30 @@
+where,what,shown,derived,raw,match,note
+s5-foreign-content-share/home,SEN backward 2022; ranks; medians,27.0; 42 of 80; 1 of 8; 27.4 / 13.4,27.000; 42 of 80; 1 of 8; 27.41 / 13.36,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv (EXGR_FVA),match,80 economies = 98 areas minus 18 aggregates
+s5-rank-table/home,SEN forward 2022; ranks; medians,18.5; 51 of 80; 7 of 8; 21.6 / 30.7,18.530; 51 of 80; 7 of 8; 21.59 / 30.68,TiVA FEXGR_DVA,match,
+s5-rank-table/home,SEN participation 2022; ranks; medians,45.5; 54 of 80; 4 of 8; 50.1 / 44.9,45.530; 54 of 80; 4 of 8; 50.14 / 44.93,TiVA,match,
+s5-rank-table,CIV backward / forward / participation and ranks,16.2 (60/80 4/8); 22.3 (39/80 6/8); 38.5 (67/80 7/8),16.215 (60 4); 22.306 (39 6); 38.521 (67 7),TiVA,match,
+s5-participation-sen-civ,1995 values; rank 1995; low year; years backward above forward,23.4 / 36.0; 35 of 80; 33.5 in 2016; 28 of 28,23.407 / 35.992; 35 of 80; 33.542 in 2016; 28,TiVA,match,
+s5-participation-sen-civ,all points (112),112 values,0 differ,TiVA,match,
+s5-foreign-content-share,all points incl. both medians (112),112 values,0 differ,TiVA,match,
+s5-value-added-vs-gross,2022 EXGR / FVA / DVA; 1995 DVA; growth,"6,593 / 1,780 / 4,813; 787; 6.4x","6,593.4 / 1,780.2 / 4,813.1; 786.8; 6.42",TiVA mainlv_total,match,
+s5-value-added-vs-gross,all points (56),56 values,0 differ,TiVA mainlv_total,match,
+s5-sources-disagree,2015 TiVA 20.0 / 16.5 / 36.5; Eora 11.8 / 32.0 / 43.8; gap 7.3,as shown,19.987 / 16.478 / 36.465; 11.85 / 31.96 / 43.81; 7.34,TiVA + data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,
+s5-sources-disagree,coverage 2015 TiVA 80.2 / Eora 50.4; 2022 TiVA 88.9 / WB 84.1,as shown,80.2 / 50.4; 88.9 / 84.1,TiVA + Eora + NE.EXP.GNFS.CD (raw),match,
+s5-ssa-participation,8 economies (27 bars incl. median),as shown,0 differ (COD 61.26; NGA 57.04 fwd 47.77; ZAF 50.30 ...),TiVA,match,
+s5-sectors-table,10 industries x 5 columns,as shown,0 differ (e.g. C19 9.35% / 68.19%; top 10 = 78.2497%),data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv + mainsh,match,base-industry list from clean gvc_sector.csv labels
+s5-sectors-foreign-content,20 bars,as shown,0 differ,TiVA industry files,match,
+s5-forward-foreign-industries,8 industries + total; 50.1% of 18.53,2.12 1.65 1.58 ...; 50.1,2.121 1.653 1.584 ...; 50.11,TiVA mainsh_industry FEXGR_DVA by foreign activity,match,
+s5-eora-peers/home,2015 GHA 51.6 (8.6 + 43.0); SEN 43.8; CIV 42.1; MLI 35.2 (11.5 + 23.6),as shown,51.59 (8.59 + 43.01); 43.81; 42.07; 35.18 (11.5477 + 23.63),Eora raw,match,
+s5-eora-peers,ranks 2015 SEN 109/174 25/37; GHA 76 14; MLI 155 36; CIV 122 30,as shown,same (SSA 37 incl. Somalia whose regions.csv name differs),Eora raw + regions.csv,match,
+s5-eora-peers,all points (104); 2018 nowcast 11.1 / 31.3 / 42.3,as shown,0 differ; 11.06 / 31.27 / 42.33,Eora raw,match,
+s5-eora-peers-split,12 bars,as shown,0 differ,Eora raw,match,
+s5-export-coverage,ranges and averages (Eora SEN 43.5-68.3; GHA 26.8-48.1 avg 38.5; MLI 15.6-27.6 avg 19.9; TiVA 78.2-90.1 avg 81.7),as shown,SEN max 68.354 (2001) rounds to 68.4; all others equal,Eora raw + TiVA + NE.EXP.GNFS.CD,MISMATCH,double rounding: clean file holds 68.35 then rounded to 68.3; 0.1 point; text in content/s5.md and takeaways
+s5-export-coverage,all points (160),160 values,5 differ by 0.1 (double rounding),same,MISMATCH,e.g. CIV TiVA 2002 79.9497 shown 80.0; SEN Eora 2001 68.354 shown 68.3; CIV Eora 1992 42.748 shown 42.8; MLI Eora 1994 21.848 shown 21.9
+s5-eora-gap-check,Eora totals; WDI exports; coverage; BACI totals,as shown,"2031 / 6247 / 4484 / 552; 4031 / 12533 / 16725 / 3152; 50.4 49.8 26.8 17.5; 3099 / 14389 / 15261 / 3600",Eora raw + NE.EXP.GNFS.CD + trade_peers_totals.csv,match,
+s5-eora-gap-check,BACI HS71 gold 2015 (356 / 785 / 7113 / 3087),as shown,NOT RE-DERIVED,needs parquet,not re-derived,
+s5-forwardness-country,all points (108),108 values,0 differ,data/clean/gvc_wb_country_year.csv (raw WITS GVC zip not on Mac),match,clean only
+s5-forwardness-country/home,SEN -0.15 rank 47 of 80 and 8 of 8; CIV 0.22 18 of 80 5 of 8,as shown,-0.1521 49 of 82 with WLD and ROW; 47 of 80 without them; CIV 0.2190 18 of 80,gvc_wb_country_year.csv,match,
+s5-forwardness-country,range 1995-2022; negative years; 2015; Eora range and 2015,-0.33 to -0.1; 28; -0.12; 0.19 to 0.5; 0.46,-0.3320 to -0.0990; 28; -0.1184; 0.1895 to 0.5002; 0.4636,gvc_wb_country_year.csv,match,
+s5-wb-sectors-table,whole economy 37.2 (19.6 / 13.9 / 3.6); 2321 of 6240 (94.6% of TiVA); rank 54 of 80 4 of 8,as shown,37.19 (19.61 / 13.95 / 3.64); 2320.8 of 6240.0 (94.64%); 54 of 80 4 of 8,gvc_wb_country_year.csv,match,
+s5-wb-sectors-table/s5-forwardness-sectors,19 sector rows; top three 430 / 366 / 266 = 45.8%; metal ores 68.4 / 56.4 / 0.76; refinery 50.8 / -0.73; 10 up 8 down 1 middle,as shown,430.3 / 365.8 / 265.9 = 45.76%; 68.35 / 56.41 / 0.7625; 50.78 / -0.7301; same split,data/clean/gvc_wb_sector.csv,match,clean only
+s5 note,BACI HS 72-73 2022 = 2.91% / USD 204 million,as shown,NOT RE-DERIVED,needs parquet,not re-derived,

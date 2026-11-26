@@ -1,0 +1,31 @@
+where,what,shown,derived,raw,match,note
+s4-capital-per-worker/home,SEN capital per worker 2023; ranks,"39,760; 145 of 173; 21 of 45","39,760.3; 145 of 173; 21 of 45",data/clean/macro_pwt.csv (SEN checked against data/raw/pwt/pwt110.xlsx sheet3),match,WB economies only (region not blank); MSR and TWN out
+s4-capital-per-worker,world / SSA median; ratios,"199,425 / 35,283; 0.20 / 1.13","199,424.7 / 35,282.9; 0.199 / 1.127",macro_pwt.csv,match,
+s4-capital-per-worker,15 country bars,15 values,0 differ,macro_pwt.csv,match,
+s4-capital-per-worker-trend,315 index points; growth 2003-2023 SEN/CIV/GHA/MLI,69 / 101 / 42 / 166%,69.1 / 101.3 / 42.4 / 165.6%,macro_pwt.csv rnna_per_emp (SEN raw rnna/emp 23556.2 to 39825.6),match,
+s4-abundance-ratios/home,labour / capital / human ratios SEN CIV GHA MLI SSA,4.52 0.84 2.89; 2.84 0.54 1.84; 2.73 0.59 2.70; 5.38 0.34 2.97; 4.01 0.95 2.95,4.517 0.842 2.889; 2.839 0.536 1.843; 2.727 0.590 2.701; 5.380 0.342 2.968; 4.013 0.953 2.945,macro_pwt.csv (emp cn cgdpo hc),match,world = 173 economies (143 with hc) as the note says; other 11 bar groups not compared
+s4-endowments-table,human capital 2023 SEN CIV GHA MLI; medians; ranks,1.72 1.74 2.66 1.48; 1.91 / 2.86; 134 of 144; 27 of 37,1.717 1.743 2.659 1.481; 1.910 / 2.860; 134 of 144; 27 of 37,macro_pwt.csv (SEN hc 1.71726 = raw xlsx),match,
+s4-resource-rents,323 plotted points,323 values,0 differ,NY.GDP.TOTL.RT.ZS (raw),match,
+s4-resource-rents/home,rents 2021 SEN; ranks,4.4; 73 of 197; 33 of 46,4.4016; 73 of 197; 33 of 46,NY.GDP.TOTL.RT.ZS,match,
+s4-resource-rents,world / SSA / CIV / GHA / MLI 2021,3.1 / 10.0 / 4.7 / 13.3 / 18.4,3.061 / 10.042 / 4.735 / 13.347 / 18.418,NY.GDP.TOTL.RT.ZS,match,
+s4-resource-rents,SEN minerals / forests / gas / oil 2021; series ends 2021,2.9 / 1.5 / 0.0026 / 0.0; 2021,2.8957 / 1.5033 / 0.00260 / 0.00000; 2021,NY.GDP.MINR/FRST/NGAS/PETR.RT.ZS,match,
+s4-endowments-table,adult literacy SEN (year); ranks; CIV GHA MLI SSA World,50 (2023); 110 of 119; 31 of 39; 50 76 36 69 88,50.36 (2023); 110 of 119; 31 of 39; 50.00 76.49 35.63 68.69 87.74,SE.ADT.LITR.ZS (raw),match,latest value from 2016 on
+s4-endowments-table/home,fuel share 2024 SEN,31.0,31.036,trade_sen_fuels_hs27.csv,match,
+s4-endowments-table,fuel share CIV GHA MLI; SSA median 4.2; world median 5.1; ranks 40 of 208 and 10 of 48,as shown,NOT RE-DERIVED,needs trade_world_hs2.parquet,not re-derived,
+s4-fuel-share,SEN and World series (44),44 values,0 differ,trade_sen_fuels_hs27.csv; trade_world_hs2_world_totals.csv,match,peer series need parquet
+s4-fuel-share,crude exports 2024 vs 2023,919 vs 18 million,918.6 vs 17.5 million,trade_sen_fuels_hs27.csv,match,
+s4-rca-fuels-effect,20 bars (with and without fuels),20 values,0 differ,gap_2024 file (SEN HS2 BACI 2024) + world HS2 totals,match,clean only
+s4-rca-fuels-effect,world fuel share 2024; factor 2023 / 2024; cut 21% vs 5%,13.1; 0.95 / 0.79; 21 / 5,13.125; 0.9492 / 0.7938; 20.6 / 5.1,same,match,
+s4-rca-fuels-effect,non-fuel exports 2023 / 2024,"4,866 / 4,709 million","4,865.5 / 4,708.6",trade_peers_totals + fuels file,match,
+s4-rca-fuels-effect,BACI world exports 2024 vs WDI WTO-based total,7.0% below,7.05% below,trade_world_hs2_world_totals.csv + TX.VAL.MRCH.CD.WT (WLD),match,
+s4-top5-rca/home,2024 RCA HS67 / 25 / 03 / 28 / 12,31.35 / 21.53 / 10.98 / 8.46 / 8.07,31.35 / 21.53 / 10.98 / 8.46 / 8.07,gap_2024 + world HS2 totals,match,
+s4-top5-rca,top five share; HS67 share; HS28 share 2024,25%; 1.2%; 6.7%,25.1%; 1.22%; 6.70%,same,match,
+s4-top5-rca/home,ranks among 208 / 48 (2/1 8/3 25/5 8/3 15/9),as shown,NOT RE-DERIVED,needs trade_world_hs2.parquet,not re-derived,
+s4-rca-senegal-trend,2024 broad groups (5),2.04 10.98 2.83 0.91 0.21,2.039 10.976 2.827 0.909 0.211,gap_2024 + world totals + config/product_groups.csv,match,
+s4-rca-senegal-trend/home,2013 and 2023 values (fish 26.6 to 14.9; fuels and mining 1.3 to 2.3; etc.),as shown,NOT RE-DERIVED,needs parquet,not re-derived,
+s4-rca-shift-table,RCA 2024 column (27 rows),27 values,0 differ,gap_2024 + world HS2 totals,match,
+s4-rca-shift-table,chapters above 1 in 2024 and coverage,23; 89%,23; 89.4%,same,match,2013 and 2023 counts (30; 27) and coverage (83; 91) not re-derived
+s4-rca-heatmap/home,2023 chapter RCAs SEN and peers,as shown,NOT RE-DERIVED,needs parquet,not re-derived,
+s4-rca-broad-groups/home,2023 broad groups (14.9 / 2.3 / 2.2 / 1.11 / 0.23; apparel 0.06 0.06 0.19; peers),as shown,NOT RE-DERIVED,needs parquet,not re-derived,
+s4-top5-peers,2023 top fives and shares (gold 57.0% of Ghana and 86.9% of Mali),as shown,NOT RE-DERIVED,needs parquet,not re-derived,
+s4-chapter-detail,HS27 97% refined (2023),97,96.93,trade_sen_fuels_hs27.csv,match,other within-chapter shares need trade_sen_hs6.parquet

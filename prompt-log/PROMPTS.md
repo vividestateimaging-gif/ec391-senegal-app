@@ -5873,3 +5873,135 @@ Keep the wording accurate: the grouping is still of HS 2002 chapters (BACI's HS 
 
 When done, give a short final report: the old and new x_label, every file you changed, the result of each done_when check (with numbers), the render test result (or why it could not run), and any AI-CHECK candidates.
 ```
+
+### 2026-11-25 23:54 | Cayden Khullar | human prompt | session a08d99db-b49a-4626-b413-09c66d9b05be
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-25 23:55 | Claude (directed by Cayden Khullar) -> subagent `number-verifier` (opus) | T5.1 number verifier | session a08d99db-b49a-4626-b413-09c66d9b05be
+
+```text
+Task T5.1: Number verifier (EC391 Senegal Country App, repo at /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+Task text (WORKFLOW.md section 3, Wave 5): "Re-derive every number and check headline numbers against the original sites." Output: `reviews/verify-report.md`. Done when `reviews/verify-report.md` is written. Overall Wave 5 standard: zero number mismatches.
+
+Where the site is:
+- The repo files: `content/*.md`, `analysis/*/takeaways.md`, `charts/*.json`, and the app in `app/`.
+- Use the local build (`cd app && npm run preview` after a build, or serve `app/dist` if it exists). The live URL in README.md is an older deploy that has not been updated with the current files, so do not judge the site on it. You may still use it for nothing more than noting that it is stale.
+
+Progress file: keep it at `reviews/wave5/T5.1-r2.md`. If it already exists, resume from it. This is a fresh full check: do not read or reuse the older `reviews/wave5/T5.1.md`. Overwrite `reviews/verify-report.md` with your new report. Candidate AI-check entries for each mismatch go in `reviews/ai-checks/T5.1.md` (overwrite it with this run's candidates). Write only inside `reviews/`. Scratch scripts go in `reviews/wave5/scratch/` with a `r2_` prefix.
+
+Python: use `.venv/bin/python` (system python3 has no pandas).
+
+Finish with your summary: counts (checked, match, mismatch, untraceable), each mismatch, and anything only Cayden can do.
+```
+
+### 2026-11-25 23:55 | Claude (directed by Cayden Khullar) -> subagent `claim-checker` (fable) | T5.2 claim checker | session a08d99db-b49a-4626-b413-09c66d9b05be
+
+```text
+Task T5.2: Claim checker (EC391 Senegal Country App, repo at /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+Task text (WORKFLOW.md section 3, Wave 5): "Check every claim, date and ranking." Output: `reviews/claims-report.md`. Done when `reviews/claims-report.md` is written. Overall Wave 5 standard: zero failed claims.
+
+Where the site is:
+- The repo files: `content/*.md`, `analysis/*/takeaways.md`, `charts/*.json`, and the app in `app/`.
+- Use the local build (`cd app && npm run preview` after a build, or serve `app/dist` if it exists). The live URL in README.md is an older deploy that has not been updated with the current files, so do not judge the site on it.
+
+Progress file: keep it at `reviews/wave5/T5.2-r2.md`. If it already exists, resume from it. This is a fresh full check: do not read or reuse the older `reviews/wave5/T5.2.md`. Overwrite `reviews/claims-report.md` with your new report. Candidate AI-check entries for each failed claim go in `reviews/ai-checks/T5.2.md` (overwrite it with this run's candidates). Write only inside `reviews/`. Scratch files go in `reviews/wave5/scratch/` with a `r2_` prefix.
+
+Python: use `.venv/bin/python` (system python3 has no pandas).
+
+Finish with your summary: counts (claims checked, pass, fail, unverifiable), each failed claim, and anything only Cayden can do.
+```
+
+### 2026-11-25 23:55 | Claude (directed by Cayden Khullar) -> subagent `ramondo-grader` (fable) | T5.3 Ramondo grader | session a08d99db-b49a-4626-b413-09c66d9b05be
+
+```text
+Task T5.3: Ramondo grader (EC391 Senegal Country App, repo at /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+Task text (WORKFLOW.md section 3, Wave 5): "Grade as Ramondo." Output: `reviews/grade-report.md`. Done when `reviews/grade-report.md` is written. Overall Wave 5 standard: 90 or more on the 80% of the grade you can see.
+
+Where the site is:
+- The repo files: `content/*.md`, `analysis/*/takeaways.md`, `charts/*.json`, and the app in `app/`.
+- Use the local build (`cd app && npm run preview` after a build, or serve `app/dist` if it exists). The live URL in README.md is an older deploy that has not been updated with the current files, so do not grade the site on it.
+
+Progress file: keep it at `reviews/wave5/T5.3-r2.md`. If it already exists, resume from it. This is a fresh full grade: do not read or reuse the older `reviews/wave5/T5.3.md`. Overwrite `reviews/grade-report.md` with your new report. Write only inside `reviews/`. Scratch files go in `reviews/wave5/scratch/` with a `r2_` prefix.
+
+Python: use `.venv/bin/python` (system python3 has no pandas).
+
+Finish with your summary: the score on the visible 80% (and by rubric weight), the highest-value fixes in order, and anything only Cayden can do.
+```
+
+### 2026-11-26 03:03 | Cayden Khullar | human prompt | session 775ff28c-25e4-4999-b2c5-e5d0d71491c4
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-26 03:03 | Claude (directed by Cayden Khullar) -> subagent `number-verifier` (opus) | T5.1 number verifier resume | session 775ff28c-25e4-4999-b2c5-e5d0d71491c4
+
+```text
+Task T5.1: Number verifier (Wave 5, independent check). Project root: /Users/caydenkhullar/Projects/ec391-senegal-app
+
+Task text (WORKFLOW.md section 3, Wave 5 T5.1): Re-derive every number on the Senegal site from data/raw and check headline numbers against the original public sites. Writes `reviews/verify-report.md`.
+Done when: `reviews/verify-report.md` is written (overwrite the old one).
+
+Where the site is: judge the local build in `app/` (built output in `app/dist`, serve with `npm run preview` if you need it). The page text is in `content/*.md` and `analysis/*/takeaways.md`, the charts are `charts/*.json`. The live URL in README.md is stale (not redeployed), so do not judge it.
+
+Rules: you may change files only under `reviews/`. Put scratch scripts in `reviews/wave5/scratch/` with an `r2_` prefix. Write candidate AI-check entries to `reviews/ai-checks/T5.1.md`. Use `.venv/bin/python` to run Python.
+
+Keep a progress file at `reviews/wave5/T5.1-r2.md`. It already exists: resume from it. Your earlier run was cut off by the usage limit, so continue from the unticked items, reuse your scratch scripts and results, and do not start over. Update the progress file as you finish each item so a later run can resume.
+```
+
+### 2026-11-26 03:03 | Claude (directed by Cayden Khullar) -> subagent `claim-checker` (fable) | T5.2 claim checker resume | session 775ff28c-25e4-4999-b2c5-e5d0d71491c4
+
+```text
+Task T5.2: Claim checker (Wave 5, independent check). Project root: /Users/caydenkhullar/Projects/ec391-senegal-app
+
+Task text (WORKFLOW.md section 3, Wave 5 T5.2): Check every written fact, date, agreement and ranking on the Senegal site against approved sources. Writes `reviews/claims-report.md`.
+Done when: `reviews/claims-report.md` is written (overwrite the old one).
+
+Where the site is: judge the local build in `app/` (built output in `app/dist`, serve with `npm run preview` if you need it). The page text is in `content/*.md` and `analysis/*/takeaways.md`, the charts are `charts/*.json`. The live URL in README.md is stale (not redeployed), so do not judge it.
+
+Rules: you may change files only under `reviews/`. Put scratch files in `reviews/wave5/scratch/` with an `r2_` prefix. Write candidate AI-check entries to `reviews/ai-checks/T5.2.md`.
+
+Keep a progress file at `reviews/wave5/T5.2-r2.md`. It already exists: resume from it. Your earlier run was cut off by the usage limit, so continue from the unticked items, reuse your scratch files, and do not start over. Update the progress file as you finish each item so a later run can resume.
+```
+
+### 2026-11-26 03:03 | Claude (directed by Cayden Khullar) -> subagent `ramondo-grader` (fable) | T5.3 Ramondo grader resume | session 775ff28c-25e4-4999-b2c5-e5d0d71491c4
+
+```text
+Task T5.3: Ramondo grader (Wave 5, independent check). Project root: /Users/caydenkhullar/Projects/ec391-senegal-app
+
+Task text (WORKFLOW.md section 3, Wave 5 T5.3): Grade the Senegal site the way Professor Ramondo would, using her rubric weights and RUBRIC-CHECKLIST.md, and list the highest-value fixes. Writes `reviews/grade-report.md`.
+Done when: `reviews/grade-report.md` is written (overwrite the old one).
+
+Where the site is: judge the local build in `app/` (built output in `app/dist`, serve with `npm run preview`). The page text is in `content/*.md` and `analysis/*/takeaways.md`, the charts are `charts/*.json`. The live URL in README.md is stale (not redeployed), so do not judge it.
+
+Rules: you may change files only under `reviews/`. Put scratch files in `reviews/wave5/scratch/` and screenshots in `reviews/wave5/screens/`, both with an `r2_` prefix.
+
+Keep a progress file at `reviews/wave5/T5.3-r2.md`. It already exists: resume from it. Your earlier run was cut off by the usage limit, so continue from the unfinished steps, reuse your screenshots and scratch files, and do not start over. Update the progress file as you finish each step so a later run can resume.
+```
+
+### 2026-11-26 08:03 | Cayden Khullar | human prompt | session b6ede447-3560-4566-ac21-11189366795b
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-26 08:04 | Claude (directed by Cayden Khullar) -> subagent `number-verifier` (opus) | T5.1 number verifier resume | session b6ede447-3560-4566-ac21-11189366795b
+
+```text
+Task T5.1: Number verifier (Wave 5, independent check). Project root: /Users/caydenkhullar/Projects/ec391-senegal-app
+
+Task text (WORKFLOW.md section 3, Wave 5 T5.1): Re-derive every number on the Senegal site from data/raw and check headline numbers against the original public sites. Writes `reviews/verify-report.md`.
+Done when: `reviews/verify-report.md` is written (overwrite the old one).
+
+Where the site is: judge the local build in `app/` (built output in `app/dist`, serve with `npm run preview` if you need it). The page text is in `content/*.md` and `analysis/*/takeaways.md`, the charts are `charts/*.json`. The live URL in README.md is stale (not redeployed), so do not judge it.
+
+Rules: you may change files only under `reviews/`. Put scratch scripts in `reviews/wave5/scratch/` with an `r2_` prefix. Write candidate AI-check entries to `reviews/ai-checks/T5.1.md`. Use `.venv/bin/python` to run Python. Prefer saving a script to `reviews/wave5/scratch/` and running it over inline `python -c` or shell loops, since commands that need approval are denied automatically in this unattended run.
+
+Keep a progress file at `reviews/wave5/T5.1-r2.md`. It already exists: resume from it. Your earlier runs were cut off by the usage limit, so continue from the unticked items (the s7 and s9 charts and anything else unticked), reuse your scratch scripts and results files (`reviews/wave5/scratch/r2_*`), and do not start over. Update the progress file as you finish each item so a later run can resume. Write `reviews/verify-report.md` as soon as every item is ticked, then set the progress file Status to done.
+```

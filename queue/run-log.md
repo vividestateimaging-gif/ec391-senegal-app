@@ -765,3 +765,39 @@
   - No new fix tasks. 1 new AI-check candidate (reviews/ai-checks/F-20261125-20.md). The agent suggests a scripts/ check for "config/", "data/" and ".csv" in chart text, added to the file-path decision in NEEDS-YOU.
   - Blocked by the permission guard (no approval surface): writing a helper script to /tmp, and a command joining the app build with a grep. I edited queue.json with the Edit tool and ran the build on its own. Nothing was lost. The prompt-log hook reported no errors.
   - Next round: T5.1, T5.2 and T5.3 (checkers only, no build history).
+    - One line changed in `analysis/s4/rca.py` and one in `charts/s4-rca-broad-groups.json`. No numbers or other chart fields moved.
+    
+    **My checks:** all 143 chart files pass the validator, the app builds, the section 4 output check passes, and no task ids appear in site text. The agent also reported that the section 4 scripts give identical output on two runs and that the phone render test passes 492 of 492. Nothing outside `analysis/s4`, that one chart file and `reviews/` changed.
+    
+    **New tasks:** none. The agent wrote one AI-check candidate in `reviews/ai-checks/F-20261125-20.md`.
+    
+    **Next round:** T5.1, T5.2 and T5.3, the number, claim and grade checkers. They are ready now. They didn't run this round because checkers never share a round with builders.
+    
+    **Needs you** (I rewrote `queue/NEEDS-YOU.md`):
+    1. Redeploy with `vercel deploy --prod --yes`. The live site is still the Nov 21 build.
+    2. Do the poppler step for F-20261125-10, then leave a note in `inbox/`.
+    3. Decide on file paths in chart text, about 20 fields in 13 charts. The fixed chart's own note still names `config/product_groups.csv`. The agent also suggests a check that would catch file paths in chart text automatically.
+    4. Write "Our take" on the AI-check candidates, which now include `F-20261125-20.md`.
+    
+    Two of my commands were blocked because nobody can approve prompts during a round. One saved a helper script to /tmp. The other combined the app build with a text search. I edited the queue file directly and ran the build on its own, so nothing was lost. The prompt-log hook didn't report any errors.
+- 23:54 round 9 started
+    You've hit your session limit · resets 3am (America/Los_Angeles)
+- 00:05 usage limit, sleeping 177 min
+- 03:02 round 9 started
+  - 03:05 orchestrator entry (Thu Nov 26). Inbox empty. T5.1, T5.2 and T5.3 were still `running` from the 23:54 run, which the usage limit cut off. Reset to todo ("resume from progress file reviews/wave5/T5.x-r2.md") and relaunched as attempt 2, checkers only, no build history. Pre-launch git status saved to reviews/wave5/scratch/pre-checker-status-r2b.txt. No main task ready (T5.4 waits on the checkers). F-20261125-10 still needs_human.
+    The three checkers are running in the background. I'll check their results when they finish.
+    
+    The grader finished with 88 out of 100 on the visible 80%, below the 90 target. The number and claim checkers are still running, and I'll process all three together once they're done.
+    
+    You've hit your session limit · resets 8am (America/Los_Angeles)
+- 03:38 usage limit, sleeping 264 min
+- 08:02 round 9 started
+  - 08:03 orchestrator entry (Thu Nov 26, round 9 restart). Inbox empty. T5.1, T5.2, T5.3 still `running` from 03:02. T5.2 and T5.3 had finished before the 03:38 usage limit (claims-report.md 03:37, grade-report.md 03:13, both progress files Status: done), so marked done. T5.1 reset and relaunched as attempt 3 (number-verifier, opus, resume from reviews/wave5/T5.1-r2.md), checkers only. Pre-launch git status saved to reviews/wave5/scratch/pre-checker-status-r2c.txt.
+  - T5.1: done (attempt 3). verify-report.md written: 472 claims, 457 match, 2 mismatch (one s5 rounding slip, 68.354 shown as 68.3), 1 untraceable (s2 World Bank 2021 statement, no raw file), 12 not re-derived (Python blocked for the agent's whole session, it used Node). 592 of 596 chart citations match the manifest. 5 AI-check candidates in reviews/ai-checks/T5.1.md.
+  - T5.2: 141 claims, 138 supported, 0 wrong, 3 unsupported (gravity Mauritania "withdrew before 2003", s9 Dutch disease naming, s2 provider statements), 3 caveats. T5.3: 70 of 80 visible = 88, target 90.
+  - Checker guard: git status outside reviews/ unchanged after T5.1 (only the queue and prompt-log files I had edited). Nothing restored.
+  - Orchestrator checks: validator 143/143.
+  - T5.4 fix loop: reports show mismatches, unsupported claims and grade 88 < 90, so fix round 2 started. New fix tasks F-20261126-1 (data-puller, s2 provider pages), -2 (s2 cite them, needs -1), -3 (s1 claim ids), -4 (s3 HS4 names, partner notes, Ghana flag), -5 (gravity Mauritania, sample paragraph, exact GDP effect), -6 (s4 H-O test chart, World labels), -7 (s5 rounding), -8 (s7 DESTA URLs, tariff year label), -9 (s9 verdict first, wording, citation, non-oil definition), -10 (s6 page order), -11 (app tables at 1440 px). T5.1 to T5.3 back to todo (attempts 0, new progress files -r3) and wait on all 11. T5.4 notes: fix rounds 2.
+  - Not queued, in NEEDS-YOU: AI-CHECKS Our take, clearances, 2024 change of government (against G1.10 and D9), widening D2.
+  - Blocked by the permission guard (no approval surface): a for loop over progress files, a diff with process substitution, an ls with a nested command. Done with simpler commands instead. Nothing lost. The prompt-log hook reported no errors.
+  - Next round: F-20261126-1, -3, -4 (first three ready in file order).

@@ -1,0 +1,199 @@
+
+######## P1 TPR main: checkpoints / roadblocks wording
+   FILE data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf
+--- 'check.?points?.{0,200}': 0 hits
+--- 'road.?blocks?.{0,200}': 1 hits
+   p24: ..05 the Irregular Practices Observatory (OPA) has enabled the Commission to monitor member States' efforts to reduce the number of roadblocks on the main inter -State road corridors, thereby reducing illegal trade levies. The 26 th report of the OPA has been available since May 2017. In light of these problems the Union has taken some initiatives, including the construction of 11 juxtaposed control 10 Online information from WAEMU, viewed at: http://www.uemoa.int/fr/..
+--- 'control posts?.{0,200}': 2 hits
+   p25: ..donors. 13 Decision No. 08/2001/CM/UEMOA of 26 November 2001 on the adoption and financing of a community programme of juxtaposed control posts at the borders between the member States of the Union. 14 The ECOWAS members are: Benin, Burkina Faso, Cabo Verde, Côte d'Ivoire, Gambia, Ghana, Guinea, Guinea-Bissau, Liberia, Mali, Niger, Nigeria, Senegal, Sierra Leone and Togo. 15 Online information viewed at: https://www.ilo.org/dyn/natlex/docs/ELECTRONIC/39769/114931/F1913..
+   p35: ..d at the community level. 3.29. In order to boost cooperation and coordination among authorities at common land borders, 11 joint control posts have been created. 12 Their aim is to group together police and customs services, lift certain barriers to trade, particularly in products of WAEMU origin, and facilitate the transit of goods. In May 2017, pilot projects to interlink customs offices were under way between Burkina Faso and Togo, and Côte d'Ivoire, Burkina Faso, ..
+--- 'illicit.{0,200}': 1 hits
+   p24: ..f the West Africa Trade Hub, to identify obstacles to intra-WAEMU trade with a view to eliminating them: these include abusive or illicit taxation; attempts at tariff rearmament on certain products originating in the Union; technical or administrative obstacles imp osed on community products; abusive inspection formalities; minimum import quantities in order to benefit from duty -free status; importation of originating products contingent on the purchase of natio..
+--- 'do not move freely|free movement of goods.{0,200}': 2 hits
+   p53: ..ify the WAEMU Commission of their respective regimes on technical barriers to trade and eliminate any unjustified obstacle to the free movement of goods and services. Support for achieving co nsistency of national regimes is provided by three technical structures: the West African Accreditation System (SOAC); the Regional Standardization, Certification and Quality Promotion Agency (NORMCERQ); and the West African Metrology System (SOAMET). Thei r activities are coordinated by a..
+   p74: ..se of the weakness of the rail and crucial river transport systems, road freight transport services play an important role in the free movement of goods within WAEMU and ECOWAS. Both bodies have been working since 2003 to reduce the numerous obstacles, which include restrictive national road transport regulations and bilateral market -sharing agreements (Table 4.7) which, to a large extent, are preventing economies of scale and productivity i ncreases that could result in bette..
+
+######## P2 TPR annex: Table 3.2 gold and arms, 3.31 sugar wheat flour
+   FILE data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf
+--- 'gold.{0,120}': 10 hits
+   p5: ..nt transfers 9.8 10.7 10.5 10.3 11.1 11.8 12.0 12.6 Overall balance -1.9 -2.0 -2.0 -1.5 -1.9 -2.5 -2.8 -1.6 Total reserves, excl. gold (US$ million) 208.3 204.6 203.7 205.4 207.8 193.7 153.6 116.9 CFAF per US$ (annual average) 472.2 495.3 471.9 510.5 494.0 494.4 591.4 593.0 1 Online information from the National Agency for Statistics and Demography (ANSD), viewed at: http://www.ans..
+   p8: ..griculture increased from 27.9% in 2009 to 34.2 % in 2016 (Chart 1.1). The share of fuels shrank by half to 10.7 % in 2016, while gold exports increased to represent 12.5% of the total in 2016. 1.15. Nearly half of Senegalese exports are destined for other African countries, with Mali being the main market, although its share of Senegal's total exports declined from 20.6 % in 2009 ..
+--- 'arms.{0,120}|weapons.{0,120}': 1 hits
+   p23: ..s Endorsement Validity: 5 years Directorate of Pharmacies and Medicines Gold Approval: 1 year Ministry of the Economy and Finance Arms and ammunition Authorization Ministry of the Interior Transmitter-receiver apparatus Approval Regulatory Authority for Telecommunications and Postal Services Petroleum products Licence Ministry responsible for energy Plastic bags of a thickness exce..
+--- 'sugar \\(1701\\)|CFAF.{0,20}/kg of sugar|sugar.{0,80}trigger|wheat flour.{0,60}CFAF|CFAF.{0,40}wheat flour': 2 hits
+   p24: ..FAF 877,300/tonne of sweetened condensed milk; CFAF 645,300/tonne of unsweetened condensed milk; CFAF 201,400/tonne of tomato es; CFAF 201,400/tonne of wheat flour; and CFAF 626/kg of mixed juice (2009.90.00.00). 23 The revenue generated by the TCI is paid into the State's general budget. The..
+   p25: ..e (ZES) regime, are the main tools for promoting exports in Senegal (section 2.4.3). 24 These are (tariff reference in brackets): sugar (1701); double concentrated tomato paste (2002.90.20.00); refined vegetable oil (1507 to 1514); electric batteries (8506); textiles (sec..
+--- 'tomato.{0,100}': 8 hits
+   p15: ..e Agreement G/SCM/N/253/SEN, 25 April 2014 Agreement on the Application of Sanitary and Phytosanitary Measures (3) Notification – Tomatoes originating in and coming from areas infested by the tomato leaf miner, Tutta absoluta G/SPS/SEN/7, 22 April 2010 Notification – Wood materials and packaging G/SPS/SEN/7, 26 March 2010 Notification – plants G/SPS/SEN/6, 26 Marc..
+   p20: ..n the autonomous port of Dakar (which deal with close to 95 % of customs revenue). These are mo tor vehicles, sugar, wheat flour, tomato paste, pepper, refined ve getable oil, electric batteries and exercise books. 3.11. In August 2016, Senegal ratified the WTO Agreement on Trade Facilitation and identified 19 measures (or 45 % of the total) as category A co mmitm..
+
+######## P3 TPR annex: Table 3.3 fiscal revenue row
+   FILE data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf
+--- 'Table 3\\.3.{0,500}': 2 hits
+   p4: ................ 430 Table 3.2 Products subject to authorization or approval, March 2017 ...................................... 432 Table 3.3 Exemptions from duties and taxes, 2009-2013 ...................................................... 435 Table 3.4 Technical regulations in force, December 2016 ...................................................... 436 Table 3.5 Situation of the principal State-owned enterprises, 2016......................................... 439 Table 3.6 Trend in government procurement, 2009-2015 ...................................................... 440 Table 3.7 Thresholds for government p rocurement contracts by type of institution and contract ..............................................................................................
+   p26: ..ching a peak in 2012, the total amount of exemptions fell to CFAF 64 billion in 2013, equivalent to almost 5 % of fiscal revenue (Table 3.3). Exemptions under the Mining Code account for close to two thirds of these exemptions. Table 3.3 Exemptions from duties and taxes, 2009-2013 (CFAF billion, unless otherwise indicated) 2009 2010 2011 2012 2013 Total exemptions 64.7 87.8 107.6 122.1 64.0 - Mining Code 18.2 60.1 82.9 102.0 41.0 - Petroleum Code 0.1 0.1 3.4 1.7 9.0 - Exempt transactions 3.6 7.6 8.2 3.2 n.a. - Suspension of VAT 42.8 20.0 13.3 15.2 14.0 Total, in % of fiscal revenue 6.0% 7.3% 8.4% 9.0% 4.8% n.a. Not available. Source: Information provided by the Directorate-General of Taxation and Domains. 3.45. Until 2013, tax incentives involved a dual syste..
+--- 'As a percentage of fiscal revenue.{0,120}|% of fiscal revenue.{0,120}|of tax revenue.{0,120}': 4 hits
+   p22: ..e in Senegal. In 2016, the reve nue collected by the customs administration was estimated to be CFAF 588.1 billion, or around 32.8% of fiscal revenue. 3.17. Senegal has applied the ECOWAS common external tariff (CET) since January 2015, together with the other community duties and taxes (commo n report, sections 3.1.4 and 3.1.5). The special import tax (TCI) is levied on some food products when t..
+   p22: .. has not yet commenced. 3.1.5 Other taxes 3.20. VAT is an important source of revenue for Senegal's Government, accounting for 38 % of fiscal revenue in 2014, with imports yielding 57.8% of the VAT collected. The VAT regime has been bound at the community level, with a degree of flexibility as to rate (common report, section 3.1.6.1). Senegal has opted for a standard rate of 18 % and a reduced ra..
+
+######## P4 WIR 2019: Cyprus conduit (p73), Caribbean list note a (p230)
+   FILE data/raw/unctad_wir/t17_unctad_wir2019_en.pdf
+--- 'Cyprus.{0,160}conduit|conduit.{0,200}Cyprus': 1 hits
+   p73: .. Kazakhstan. The profile of key investors in transition economies has changed markedly in the past few years. The Netherlands and Cyprus remained important conduits for FDI from third countries, as well as for capital from the Russian Federation. By 2017, the Netherlands had become the larges..
+--- 'Anguilla.{0,400}': 4 hits
+   p229: ..567 4 459 4 556 4 866 4 569 5 549 331 329 584 214 -62 158 Caribbean a 1 567 3 551 3 412 3 416 4 377 2 979 -23 -20 133 296 137 167 Anguilla 42b 73b 79b 60b 54b 56b - -15b 11b -2b -1b -1b Antigua and Barbuda 95 b 46b 107b 81b 113b 116b - 3b 10b 12b 13b 9b Aruba 227 208 -27 28 162 136 4 -35 10 -0 83 27 Bahamas 1 590 3 704 865 1 260 1 037 943 277 2 679 170 359 130 119 Barbados 56 559 69 230 286 195 d 39 -213 141 -10 -28 34d British Virgin Islands 113 424 d 55 756 d 25 360 d 49 738 d 57 635 d 44 244 d 104 600 d 85 821 d 79 624 d 33 724 d 54 710 d 56 019 d Cayman Islands 68 000 d 49 833 d 86 944 d 59 647 d 25 559 d 57 384 d 20 014 d 23 386 d 72 184 d 19 668 d 29 281..
+   p230: .. 703 348 433 Source: UNCTAD, FDI/MNE database (www.unctad.org/fdistatistics). a Excluding the financial centers in the Caribbean (Anguilla, Antigua and Barbuda, Aruba, the Bahamas, Barbados, the British Virgin Islands, the Cayman Islands, Curaçao, Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Sint Maarten and the Turks and Caicos Islands). b Directional basis calculated from asset/liability basis. c Asset/liability basis. d Estimates. e Least developed countries include Afghanistan, Angola, Bangladesh, Benin, Bhutan, Burkina Faso, Burundi, Cambodia, the Central African Republic, Chad, the Comoros, the Demo..
+--- 'note a.{0,300}|Financial centres in the Caribbean.{0,400}': 1 hits
+   p79: .. objective. The slump in FDI from the United States was recorded not only in Europe (down $150 billion), but also in the offshore financial centres in the Caribbean (down $193 billion – an effect that is excluded from UNCTAD’s aggregate FDI data). In Asia, United States outflows to Singapore also fell, by $38 billion.21 Prior to 2018, reinvested earnings accounted for almost all FDI outflows from the United States. In 2018, however, reinvested earnings fell to -$157 billion, down from $307 billion in 2017. Most of these negative flows took place in the first two quarters. The 2017 tax reform lifted tax liabilities from liquid overseas assets, making them available for repatriation and ..
+
+######## P5 WIR 2026: 2024 reference price royalty (p138), five-year BIT phase-out (p171)
+   FILE data/raw/unctad_wir/t17_unctad_wir2026_en.pdf
+--- 'In the years fo.{0,400}': 1 hits
+   p138: ..per cent royalty to phosphate acid, differentiating between exports of an upstream mineral and a processed chemical intermediate. In the years following the reform, UN Comtrade data show a marked shift in the composition of Senegal’s phosphate exports: exports of phosphoric acid increased from $158.9 million in 2015 to $282.6 million in 2018, while exports of unground phosphate rock fell from $26.3 million to $6.8 million. In value terms, phosphoric acid exports rose from about six times the value of unground phosphate rock exports in 2015 to more than 40 times by 2018, consistent with a stronger orientation toward processed phosphate exports. In 2024, Senegal also s..
+--- 'reference price.{0,300}|declared price.{0,300}|index.{0,80}price.{0,200}': 2 hits
+   p25: .. 2.8 Inflation outlook (%) 4.1 4.4 Short-term interest rate a 3.2 2.8 Foreign exchange volatility 8.0 6.8 Stock market volatility index 18.9 16.9 Commodity/energy price index 98.4 139.8 Purchasing managers’ index 49.2 51.7 Geopolitical risk index 145.1 230.8 Sources: UNCTAD, based on International Monetary Fund for gross domestic product growth, gross fixed capital formation, trade, inflation outlook and short-term interest rate; World Bank for commodity/energy price index; and www. matteoiaco..
+   p138: .. stronger orientation toward processed phosphate exports. In 2024, Senegal also strengthened royalty collection by introducing an index-linked reference price for exports of phosphate rock and calculating royalties on the higher of the reference price and the declared sale price. Source: UNCTAD, based on official documents and governmental websites. [[page 139]] Chapter III International Investment in a Turbulent Era: Trends and policy response 127 d. Energy transition technologies a..
+--- 'existing BITs.{0,300}|existing bilateral investment treaties.{0,300}|terminat.{0,160}five|within five.{0,200}|phased out.{0,200}': 2 hits
+   p171: ..tment treaty networks. For example, upon its entry into force, the Chile–European Union Advanced Framework Agreement will replace existing BITs with new-generation provisions on investment protection. Similarly, the AfCFTA Investment Protocol stipulates that existing BITs between the parties shall be terminated within five years of the Protocol’s entry into force, leaving the new-generation Protocol to govern the investment relationship between the parties. The majority of what is being labelled “regional” policymaking extends beyond geographic regions, often connect..
+   p190: ..ations can help ensure that incentives remain aligned with development priorities and that ineffective programmes are adjusted or phased out. Finally, better fiscal management of incentive regimes can itself help create fiscal space that can be redeployed through more targeted and transparent industrial policy instruments, including direct support for R&D, training, fixed investment, supplier development and other capability-building activities. c. Mobilize catalyti..
+
+######## P6 473 barrels / upper-middle 2035 in data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf
+--- '473.{0,10}million.{0,150}|473 ?mn.{0,100}': 0 hits
+--- 'upper.middle.{0,160}': 0 hits
+--- 'emerg.{0,120}2035|2035.{0,120}emerg': 0 hits
+
+######## P6 473 barrels / upper-middle 2035 in data/raw/worldbank/T1.6/wb_hipc_completion_point_2004.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/worldbank/T1.6/wb_hipc_completion_point_2004.pdf
+--- '473.{0,10}million.{0,150}|473 ?mn.{0,100}': 0 hits
+--- 'upper.middle.{0,160}': 0 hits
+--- 'emerg.{0,120}2035|2035.{0,120}emerg': 0 hits
+
+######## P6 473 barrels / upper-middle 2035 in data/raw/worldbank/T1.6/wb_ieg_cae_2006.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/worldbank/T1.6/wb_ieg_cae_2006.pdf
+--- '473.{0,10}million.{0,150}|473 ?mn.{0,100}': 0 hits
+--- 'upper.middle.{0,160}': 0 hits
+--- 'emerg.{0,120}2035|2035.{0,120}emerg': 0 hits
+
+######## P6 473 barrels / upper-middle 2035 in data/raw/worldbank/T1.6/wb_ieg_senegal_1960_87.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/worldbank/T1.6/wb_ieg_senegal_1960_87.pdf
+--- '473.{0,10}million.{0,150}|473 ?mn.{0,100}': 0 hits
+--- 'upper.middle.{0,160}': 0 hits
+--- 'emerg.{0,120}2035|2035.{0,120}emerg': 0 hits
+
+######## P6 473 barrels / upper-middle 2035 in data/raw/worldbank/T1.6/wb_mpo_ssa_2024_04.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/worldbank/T1.6/wb_mpo_ssa_2024_04.pdf
+--- '473.{0,10}million.{0,150}|473 ?mn.{0,100}': 0 hits
+--- 'upper.middle.{0,160}': 140 hits
+   p4: ..n 92.2 GDP per capita, current US$ 2549.9 International poverty rate ($2.15)a 31.1 Lower middle-income poverty rate ($3.65)a 52.9 Upper middle-income poverty rate ($6.85)a 78.0 Gini indexa 51.3 School enrollment, primary (% gross)b 88.6 Life expectancy at birth, yearsb 61.6 Total GHG emissions (mtCO2e) 110.5 Source: WDI, Macro Poverty Outlook, and official data. a/ Most recent value (2018), 2017 PPPs. b/ Most recent WDI value (2..
+   p4: ..0 30 40 50 60 70 80 90 2008 2010 2012 2014 2016 2018 2020 2022 2024 2026 International poverty rate Lower middle-income pov. rate Upper middle-income pov. rate Real GDP pc Real GDP per capita (constant LCU)Poverty rate (%) Source: World Bank. Notes: see Table 2. MPO Apr 24 2 [[page 5]] 40 percent depreciation in May-June 2023 and widened the gap betw een the official and the parallel exchange rates. The slide in the kwanza resul..
+--- 'emerg.{0,120}2035|2035.{0,120}emerg': 0 hits
+
+######## P6 473 barrels / upper-middle 2035 in data/raw/worldbank/T1.6/wb_mpo_ssa_2024_10.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/worldbank/T1.6/wb_mpo_ssa_2024_10.pdf
+--- '473.{0,10}million.{0,150}|473 ?mn.{0,100}': 0 hits
+--- 'upper.middle.{0,160}': 136 hits
+   p4: ..n 90.5 GDP per capita, current US$ 2462.5 International poverty rate ($2.15)a 31.1 Lower middle-income poverty rate ($3.65)a 52.9 Upper middle-income poverty rate ($6.85)a 78.0 Gini indexa 51.3 School enrollment, primary (% gross)b 88.6 Life expectancy at birth, yearsb 61.9 Total GHG emissions (mtCO2e) 110.5 Source: WDI, Macro Poverty Outlook, and official data. a/ Most recent value (2018), 2017 PPPs. b/ Most recent WDI value (2..
+   p4: ..0 30 40 50 60 70 80 90 2008 2010 2012 2014 2016 2018 2020 2022 2024 2026 International poverty rate Lower middle-income pov. rate Upper middle-income pov. rate Real GDP pc Real GDP per capita (constant LCU)Poverty rate (%) Source: World Bank. Notes: see Table 2. MPO Oct 24 2 [[page 5]] driven by recov ery in oil production and the services sector (domestic trade and transport and storage). Angola registered a stronger current ac..
+--- 'emerg.{0,120}2035|2035.{0,120}emerg': 0 hits
+
+######## P6 473 barrels / upper-middle 2035 in data/raw/worldbank/T1.6/wb_mpo_ssa_2025_04.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/worldbank/T1.6/wb_mpo_ssa_2025_04.pdf
+--- '473.{0,10}million.{0,150}|473 ?mn.{0,100}': 0 hits
+--- 'upper.middle.{0,160}': 92 hits
+   p4: ..0 30 40 50 60 70 80 90 2008 2010 2012 2014 2016 2018 2020 2022 2024 2026 International poverty rate Lower middle-income pov. rate Upper middle-income pov. rate Real GDP pc Real GDP per capita (constant LCU)Poverty rate (%) Source: World Bank. Notes: See footnotes in table on the next page. This outlook reflects information available as of April 10, 2025. Macro Poverty Outlook / April 20252 [[page 5]] stable, with national estima..
+   p5: .. 2017 PPP)2,3 35.4 35.9 35.6 35.7 35.8 35.7 Lower middle-income poverty rate ($3.65 in 2017 PPP)2,3 57.7 58.3 57.9 58.0 58.1 58.0 Upper middle-income poverty rate ($6.85 in 2017 PPP)2,3 81.4 81.6 81.4 81.5 81.6 81.5 GHG emissions growth (mtCO2e) -0.8 -0.4 -0.1 0.0 0.0 9.8 Source: World Bank, Poverty and Economic Policy Global Departments. Emissions data sourced from CAIT and OECD. Notes: e = estimate, f = forecast. Data in annua..
+--- 'emerg.{0,120}2035|2035.{0,120}emerg': 0 hits
+
+######## P6 473 barrels / upper-middle 2035 in data/raw/worldbank/T1.6/wb_mpo_ssa_2025_10.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/worldbank/T1.6/wb_mpo_ssa_2025_10.pdf
+--- '473.{0,10}million.{0,150}|473 ?mn.{0,100}': 0 hits
+--- 'upper.middle.{0,160}': 97 hits
+   p4: .. growth through a combination of heavy state intervention and widespread corruption. Angola has the potential to transition to an Upper-Middle Income status by implementing critical structural reforms to address its key economic challenges. Economic growth could nearly double by 2050 if the country accelerates the implementation of reforms to improve macroeconomic stability, boost productivity growth, expand physical and human c..
+   p4: ..0 30 40 50 60 70 80 90 2008 2010 2012 2014 2016 2018 2020 2022 2024 2026 International poverty rate Lower middle-income pov. rate Upper middle-income pov. rate Real GDP pc Real GDP per capita (constant LCU)Poverty rate (%) Source: World Bank. Notes: See footnotes in table on the next page. Macro Poverty Outlook / October 20252 [[page 5]] Inflation eased to 18.9 percent in August, mainly due to moderating food prices. The central..
+--- 'emerg.{0,120}2035|2035.{0,120}emerg': 0 hits
+
+######## P6 473 barrels / upper-middle 2035 in data/raw/worldbank/T1.6/wb_mpo_ssa_2026_04.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/worldbank/T1.6/wb_mpo_ssa_2026_04.pdf
+--- '473.{0,10}million.{0,150}|473 ?mn.{0,100}': 0 hits
+--- 'upper.middle.{0,160}': 100 hits
+   p4: ..0 62000 64000 0 10 20 30 40 50 60 70 80 90 2018 2020 2022 2024 2026 2028 International poverty rate Lower middle-income pov. rate Upper middle-income pov. rate Real GDP pc Real GDP per capita (constant LCU)Poverty rate (%) Source: World Bank. Notes: See footnotes in table on the next page. Macro Poverty Outlook / April 20262 [[page 5]] contain earlier cost pressures from fuel price, water and electricity tariff adjustments. Mone..
+   p5: .. 2021 PPP)1,2 42.8 42.3 42.3 42.4 42.4 42.4 Lower middle-income poverty rate ($4.20 in 2021 PPP)1,2 57.7 57.2 57.1 57.2 57.3 57.3 Upper middle-income poverty rate ($8.30 in 2021 PPP)1,2 82.8 82.5 82.5 82.5 82.6 82.6 GHG emissions growth (mtCO2e) 0.2 -0.3 -1.4 -1.2 2.9 -0.8 Source: World Bank, Fiscal Policy & Growth Department. Emissions data sourced from CAIT and OECD. Notes: e = estimate, f = forecast. Data in annual percent ch..
+--- 'emerg.{0,120}2035|2035.{0,120}emerg': 0 hits
+
+######## P6 473 barrels / upper-middle 2035 in data/raw/worldbank/T1.6/wb_per_2012_fr.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/worldbank/T1.6/wb_per_2012_fr.pdf
+--- '473.{0,10}million.{0,150}|473 ?mn.{0,100}': 0 hits
+--- 'upper.middle.{0,160}': 0 hits
+--- 'emerg.{0,120}2035|2035.{0,120}emerg': 0 hits
+
+######## P6 473 barrels / upper-middle 2035 in data/raw/worldbank/T1.6/wb_pid_p510613_2025_04.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/worldbank/T1.6/wb_pid_p510613_2025_04.pdf
+--- '473.{0,10}million.{0,150}|473 ?mn.{0,100}': 0 hits
+--- 'upper.middle.{0,160}': 1 hits
+   p3: ..4 legislative elections. With these political foundations, Senegal is poised to purse its Vision 2050, aiming to transition to an upper-middle income country by 2050. Senegal emerged as one of the fastest-growing economies in the region over the past decade but faces key constraints to sustain growth. The start of hydrocarbon production, if strategically leveraged could help Senegal boost growth and reach its ambitious developme..
+--- 'emerg.{0,120}2035|2035.{0,120}emerg': 0 hits
+
+######## P6 473 barrels / upper-middle 2035 in data/raw/worldbank/T1.6/wb_sal1_news_release_1980.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/worldbank/T1.6/wb_sal1_news_release_1980.pdf
+--- '473.{0,10}million.{0,150}|473 ?mn.{0,100}': 0 hits
+--- 'upper.middle.{0,160}': 0 hits
+--- 'emerg.{0,120}2035|2035.{0,120}emerg': 0 hits
+
+######## P6 473 barrels / upper-middle 2035 in data/raw/worldbank/T1.6/wb_seu_2024_06.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/worldbank/T1.6/wb_seu_2024_06.pdf
+--- '473.{0,10}million.{0,150}|473 ?mn.{0,100}': 0 hits
+--- 'upper.middle.{0,160}': 0 hits
+--- 'emerg.{0,120}2035|2035.{0,120}emerg': 1 hits
+   p34: ..he Plan Senegal Emergent (PSE), which aimed at accelerating struc- tural transformation to help Senegal achieved the status of an emerging economy by 2035. Senegal’s ambitions were hindered by multiple shocks over 2018–2022 including the COVID-19 pandemic, the spillover from Russia’s..
+
+######## P6 473 barrels / upper-middle 2035 in data/raw/worldbank/docs/WB_MPO_Senegal_April2024.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/worldbank/docs/WB_MPO_Senegal_April2024.pdf
+--- '473.{0,10}million.{0,150}|473 ?mn.{0,100}': 0 hits
+--- 'upper.middle.{0,160}': 3 hits
+   p1: ..on 31.1 GDP per capita, current US$ 1753.3 International poverty rate ($2.15)a 9.9 Lower middle-income poverty rate ($3.65)a 36.3 Upper middle-income poverty rate ($6.85)a 75.6 Gini indexa 36.2 School enrollment, primary (% gross)b 83.3 Life expectancy at birth, yearsb 67.1 Total GHG emissions (mtCO2e) 36.4 Source: WDI, Macro Poverty Outlook, and official data. a/ Most recent value (2021), 2017 PPPs. b/ WDI for School enrollment..
+   p1: ..0 10 20 30 40 50 60 70 80 90 100 2011 2013 2015 2017 2019 2021 2023 2025 International poverty rate Lower middle-income pov. rate Upper middle-income pov. rate Real GDP pc Real GDP per capita (constant LCU)Poverty rate (%) Source: World Bank. Notes: see Table 2. MPO Apr 24 1 Public Disclosure Authorized Public Disclosure Authorized Public Disclosure Authorized Public Disclosure Authorized [[page 2]] and energy sector subsidies e..
+--- 'emerg.{0,120}2035|2035.{0,120}emerg': 0 hits
+
+######## P6 473 barrels / upper-middle 2035 in data/raw/worldbank/docs/WB_MPO_Senegal_April2026.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/worldbank/docs/WB_MPO_Senegal_April2026.pdf
+--- '473.{0,10}million.{0,150}|473 ?mn.{0,100}': 0 hits
+--- 'upper.middle.{0,160}': 2 hits
+   p1: ..20 30 40 50 60 70 80 90 100 2011 2013 2015 2017 2019 2021 2023 2025 2027 International poverty rate Lower middle-income pov. rate Upper middle-income pov. rate Real GDP pc Real GDP per capita (constant LCU)Poverty rate (%) Source: World Bank. Notes: See footnotes in table on the next page. Macro Poverty Outlook / April 20261 Public Disclosure Authorized Public Disclosure Authorized Public Disclosure Authorized Public Disclosure ..
+   p2: .. 2021 PPP)1,2 18.5 17.7 16.6 16.2 15.7 15.3 Lower middle-income poverty rate ($4.20 in 2021 PPP)1,2 39.0 37.7 36.2 36.0 35.5 35.1 Upper middle-income poverty rate ($8.30 in 2021 PPP)1,2 80.2 79.5 78.9 79.6 79.7 79.6 GHG emissions growth (mtCO2e) 1.0 3.3 5.3 2.0 2.2 2.5 Source: World Bank, Fiscal Policy & Growth Department. Emissions data sourced from CAIT and OECD. Notes: e = estimate, f = forecast. Data in annual percent change..
+--- 'emerg.{0,120}2035|2035.{0,120}emerg': 0 hits
+
+######## P6 473 barrels / upper-middle 2035 in data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf
+--- '473.{0,10}million.{0,150}|473 ?mn.{0,100}': 1 hits
+   p42: ..l is not yet a producer of petroleum products. In 2014, prospecting work revealed exploitable deposits with reserves estimated at 473 million barrels. Production start-up is foreseen for 2021. 4.40. The Ministry of Energy and Devel opment of Renewable Energies is responsible for the implementation of government policy on hydrocarbons. The Société des pétroles du Sénégal (Petrosen), 99 % State-owned, manages the State'..
+--- 'upper.middle.{0,160}': 1 hits
+   p7: ..-2023, which aims to implement a group of projects with high value -added and employment content, to enable the country to attain upper middle-income status by 2035.6 The Priority Action Plan (PAP) is a su bset of the PSE covering the period 2014 -2018 based on the following three pillars: the structural transformation of the economy; the promotion of human capital, social protection and sustainable development; and the consolid..
+--- 'emerg.{0,120}2035|2035.{0,120}emerg': 0 hits
+
+######## P6 473 barrels / upper-middle 2035 in data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf
+--- '473.{0,10}million.{0,150}|473 ?mn.{0,100}': 0 hits
+--- 'upper.middle.{0,160}': 1 hits
+   p33: ..5 percent and tax revenues by 0.8 percent of GDP. The measure would affect low-income women who would join the labor force, while upper-middle-income women would spend more time in the formal labor market (+16 percent in intensive margin). These two factors would push up female workers’ average earnings by 7 percentage points. When all the effects are taken into account, the policy would slightly diminish males’ average earnings..
+--- 'emerg.{0,120}2035|2035.{0,120}emerg': 1 hits
+   p35: ..[page 35]] SENEGAL 34 INTERNATIONAL MONETARY FUND C. Conclusions and Recommendations 22. For Senegal to meet its goal of reaching emerging market status by 2035, reforms should address development challenges, including gender inequality. Gender inequality is associated with lower economic ..
+
+######## P7 WB country overview html: 473 / upper middle / 2035
+   FILE data/raw/worldbank/T1.6/wb_senegal_country_overview.html
+--- '473.{0,160}': 1 hits
+   p-: .. Mauritania, Mali, Guinea, The Gambia, and Guinea-Bissau. With a tropical and dry climate, the country has a population of 18,032,473 people, nearly a quarter of whom live in the Dakar region (which accounts for only 0.3% of the country's territory). Political Situation Senegal remains one of the most stable countries in Africa. The country has experienced three peaceful political transitions since gaining independence ..
+--- 'upper.middle.{0,160}': 0 hits
+--- '2035.{0,160}': 0 hits
+--- 'oil.{0,200}': 1 hits
+   p-: ..c growth reached 6.7% in 2025, driven by hydrocarbon production and strong agricultural output, but is slowing to 2.7% in 2026 as oil production plateaus and fiscal consolidation weighs on demand. Agricultural gains have supported rural incomes, helping reduce poverty even as the non-hydrocarbon sector faces headwinds. Inflation remains subdued, estimated at 1.4% in 2025 and projected at 1.3% in 2026, well below the WAEMU convergence ceiling. The fiscal defic..
+
+######## P8 BCEAO chronology: 2014 oil discovery
+   FILE data/raw/bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf
+--- 'p.trol.{0,200}': 3 hits
+   p53: .. transfert du service de l'émission à la Mauritanie. 6 octobre – Eclatement de la guerre israélo-arabe entraînant le premier choc pétrolier. L'Organisation des Pays Arabes Exportateurs de Pétrole (OPAEP) décrète un embargo sur les exportations pétrolières et double le prix du baril. 24 septembre – Proclamation de l'indépendance de la Guinée-Bissau. 8 novembre – Réunion à Paris des Ministres des Finances des pays de l'UMOA avec leur homologue français au cours de..
+   p61: ..ire de San Pedro (Côte d'Ivoire). 22 septembre – Début de la guerre irako- iranienne qui va durer 8 ans et entraîner le 2ème choc pétrolier. Le prix du pétrole flambe et atteint 41 dollars le baril. 30 septembre – Premier exercice de la BCEAO affichant un solde négatif du compte d’opérations qui le restera jusqu’en 1984. 2 octobre – Ouverture de l'Agence Auxiliaire de Man (Côte d'Ivoire). 23 décembre – Demande d'adhésion du Mali à l'UMOA. 6 avril – Ouverture de ..
+--- 'Sangomar.{0,200}|SNE.{0,200}': 1 hits
+   p124: ..) de l'UEMOA. 11 juin – La République du Sénégal devient producteur de pétrole avec la mise en service du projet pétrolier en mer Sangomar. 05 septembre – Signature du premier traité international sur l'intelligence artificielle par les États-Unis, le Royaune-Uni et l'Union européenne. [[page 125]] 122 DATES VIE DE LA BCEAO ETATS MEMBRES DE L'UMOA AFRIQUE ET MONDEEMISSION ET AUTRES ACTIVITES BANCAIRES 2024 2025 09 décembre - Le Gouverneur de la BCEAO, Monsieur Jea..
+
+DONE

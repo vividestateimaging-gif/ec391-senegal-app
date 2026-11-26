@@ -1,0 +1,876 @@
+Skip to content
+★
+Senegal Country App
+EC391 International Trade, Group 1
+Home
+1
+Country profile
+2
+Macro and governance
+3
+Openness and trade
+4
+Comparative advantage
+5
+Value chains
+6
+FDI
+7
+Trade policy
+Case study
+Methods
+Prompt Log
+
+SECTION 2
+
+Macroeconomy, business climate and governance
+
+Growth, income, poverty and inequality, and where Senegal ranks on business climate, governance, corruption and logistics.
+
+ON THIS PAGE
+
+2.1 How big is the economy, how rich, and how fast does it grow?
+2.2 How many people are poor, and how unequal is Senegal?
+2.3 How good is the business climate?
+2.4 How well governed is Senegal? The six WGI dimensions
+2.5 How corrupt is Senegal perceived to be?
+2.6 How good is Senegal's logistics?
+2.7 Every index at a glance: ranks and what they mean for trade and investment
+
+This page sizes Senegal's economy, compares its income, poverty and inequality with the region, and ranks it on every business, governance, corruption and logistics index the course names. Every rank says "of N" and which way is best. Sub-Saharan Africa means the World Bank's Sub-Saharan economies: all 48 for governance and corruption, fewer where an index covers fewer. Sources are the World Bank's World Development Indicators (GDP, poverty, Gini, B-READY and the old Doing Business), the Worldwide Governance Indicators, Transparency International's Corruption Perceptions Index and the World Bank's Logistics Performance Index (s2-macro-ranks, s2-index-ranks). The governance, corruption, business and logistics indices publish no Sub-Saharan aggregate, so their regional averages are our unweighted means of the economies covered.
+
+FROM CLASS
+
+Measuring institutions: governance indicators and Doing Business
+
+Class measured institutional quality with the World Bank's governance indicators and Doing Business. We rank Senegal on all six indicators and keep Doing Business, now discontinued, as old context.
+
+Lecture: November 10, 2026
+
+Contract enforcement as a source of comparative advantage (Nunn)
+
+Nunn found countries whose courts enforce contracts well export relatively more of goods that need custom-made inputs. We report Senegal's Rule of Law rank, the indicator that covers contract enforcement.
+
+Lecture: November 10, 2026. Reading: Nunn (2007), Relationship-specificity, incomplete contracts, and the pattern of trade, Quarterly Journal of Economics, through Section IV.B
+
+GDP measurement and the informal sector
+
+GDP can miss informal and subsistence production, which is large in many Sub-Saharan African economies. We read Senegal's GDP series with that gap in mind.
+
+Lecture: September 8, 2026
+
+Show 3 more from class
+2.1 How big is the economy, how rich, and how fast does it grow?
+
+Senegal's GDP was 37.0 billion US dollars in 2025, or 103.4 billion international dollars at purchasing power parity (PPP), which values output at the same prices in every country. GDP per person was 1,955 dollars, or 5,463 at PPP. Real GDP grew 4.4% a year from 2005 to 2025, faster than Sub-Saharan Africa's 3.5% (s2-gdp-levels, s2-gdp-per-capita-usd, s2-gdp-per-capita-ppp, s2-real-growth).
+
+Size. In current dollars, GDP in 2025 was 3.4 times its 2005 level. At PPP it was 2.8 times the dollar figure, because prices in Senegal are lower than in the United States (s2-gdp-levels). Senegal's economy was 37% the size of Côte d'Ivoire's, 32% the size of Ghana's and 1.2 times Mali's in 2025. By size it ranks 109 of 200 worldwide and 14 of 46 in Sub-Saharan Africa (2024, 1 = largest). Ranks use 2024 because many economies have no 2025 figure yet (s2-gdp-peers).
+
+Two cautions on the dollar figures. The CFA franc is pegged to the euro, so dollar GDP also moves with the euro-dollar rate. In 2009, 2010, 2012 and 2015 dollar GDP fell while real GDP grew, and in each of those years the CFA franc lost value against the dollar. And GDP misses much informal and subsistence activity (s2-gdp-levels), which is large in many Sub-Saharan economies (class, Sep 8).
+
+Senegal's GDP in current US dollars and at purchasing power parity, 2005-2025
+2005
+2010
+2015
+2020
+2025
+20
+40
+60
+80
+100
+GDP, current US$
+GDP, PPP (current international $)
+Year
+GDP, billions (current US$or current international $)
+
+Takeaway. Senegal's GDP reached 37.0 billion US dollars in 2025, 3.4 times its 2005 level in current dollars. At purchasing power parity it was 103.4 billion international dollars, 2.8 times the dollar figure, because prices in Senegal are lower than in the United States.
+
+Units: billions of current US dollars (market exchange rates) or current international dollars (PPP)
+
+Note: Current US$ converts GDP at market exchange rates. PPP converts it at purchasing power parity, which prices the same goods the same way in every country, in current international dollars. The PPP figure divided by the dollar figure is about 1 over Senegal's price level relative to the United States. The CFA franc is pegged to the euro, so the dollar series also moves with the euro-dollar rate. In 2009, 2010, 2012 and 2015, dollar GDP fell while real GDP grew, and in each of those years the CFA franc lost value against the dollar (WDI official exchange rate). Both are current-price series, so their growth includes inflation. GDP also misses much informal and subsistence activity.
+
+Sources: World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$), retrieved November 7, 2026. World Bank WDI, NY.GDP.MKTP.PP.CD (GDP, PPP, current international $), retrieved November 7, 2026. World Bank WDI, PA.NUS.FCRF (official exchange rate, CFA francs per US$, used for the note only), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s2-gdp-levels.json, made by analysis/s2/macro.py. Answers question 2.1.
+
+GDP in current US dollars, Senegal and peers, 2005-2025
+Compare Senegal with:
+Côte d'Ivoire, Ghana and Mali
+Add or remove countries
+2005
+2010
+2015
+2020
+2025
+20
+40
+60
+80
+100
+120
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Year
+GDP, billions of current US$
+
+Takeaway. In 2025 Senegal's economy was 37.0 billion dollars, 37% the size of Côte d'Ivoire's, 32% the size of Ghana's and 1.2 times Mali's. By size it ranks 109 of 200 worldwide and 14 of 46 in Sub-Saharan Africa (2024, 1 = largest).
+
+Rank in 2024 on GDP, current US$: 109th of 200 worldwide and 14th of 46 in Sub-Saharan Africa.
+
+Units: billions of current US dollars
+
+Note: GDP at market exchange rates. The Sub-Saharan Africa total is not drawn because a regional sum is not comparable with one economy. Size ranks (1 = largest) use 2024, the latest year with near-complete coverage (200 economies, against 186 in 2025). World Bank aggregates are excluded from ranks. Use the country menu to add other WAEMU or ECOWAS members.
+
+Sources: World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$), retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s2-gdp-peers.json, made by analysis/s2/macro.py. Answers question 2.1.
+
+Income per person. GDP per person was 1,955 US dollars in 2025, above the Sub-Saharan average of 1,673, as it has been every year since 2023 (s2-gdp-per-capita-usd). At PPP, the better measure for comparing living standards, it was 5,463 international dollars, 94% of the Sub-Saharan average, above Mali but below Côte d'Ivoire and Ghana. On that measure Senegal ranks 160 of 195 worldwide and 20 of 46 in Sub-Saharan Africa (2024, 1 = richest) (s2-gdp-per-capita-ppp). In the Ricardian model more productive countries stay richer, so income per person is a rough guide to productivity (class, Sep 22).
+
+GDP per person in current US dollars, 2005-2025
+Compare Senegal with:
+Côte d'Ivoire, Ghana, Mali and Sub-Saharan Africa
+Add or remove countries
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Sub-Saharan Africa
+2005
+2010
+2015
+2020
+2025
+500
+1,000
+1,500
+2,000
+2,500
+3,000
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Sub-Saharan Africa
+Year
+GDP per capita, current US$
+
+Takeaway. Senegal's GDP per person was 1,955 US dollars in 2025, above the Sub-Saharan average of 1,673 dollars, as it has been every year since 2023, though it is below the average at purchasing power parity. It ranks 168 of 200 worldwide and 20 of 46 in Sub-Saharan Africa (2024, 1 = richest).
+
+Rank in 2024 on GDP per capita, current US$: 168th of 200 worldwide and 20th of 46 in Sub-Saharan Africa.
+
+Units: current US dollars per person
+
+Note: GDP divided by midyear population, at market exchange rates. Sub-Saharan Africa is the World Bank aggregate. Ranks (1 = richest) use 2024, the latest year with near-complete coverage, and exclude World Bank aggregates. Dollar values move with exchange rates, so a falling line can mean a weaker currency rather than lower output. The World Bank classes Senegal as lower middle income.
+
+Sources: World Bank WDI, NY.GDP.PCAP.CD (GDP per capita, current US$), retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s2-gdp-per-capita-usd.json, made by analysis/s2/macro.py. Answers questions 2.1 and 2.7.
+
+GDP per person at purchasing power parity, 2005-2025
+Compare Senegal with:
+Côte d'Ivoire, Ghana, Mali and Sub-Saharan Africa
+Add or remove countries
+2005
+2010
+2015
+2020
+2025
+2,000
+3,000
+4,000
+5,000
+6,000
+7,000
+8,000
+9,000
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Sub-Saharan Africa
+Year
+GDP per capita, PPP,current international $
+
+Takeaway. At purchasing power parity Senegal's GDP per person was 5,463 international dollars in 2025, 94% of the Sub-Saharan average and above Mali but below Côte d'Ivoire and Ghana. It ranks 160 of 195 worldwide and 20 of 46 in Sub-Saharan Africa (2024, 1 = richest).
+
+Rank in 2024 on GDP per capita, PPP: 160th of 195 worldwide and 20th of 46 in Sub-Saharan Africa.
+
+Units: current international dollars per person (PPP)
+
+Note: PPP values output at the same prices in every country, so it is the better measure for comparing living standards. It is in current international dollars, so the rise over time includes inflation. Sub-Saharan Africa is the World Bank aggregate. Ranks (1 = richest) use 2024, the latest year with near-complete coverage (195 economies, against 185 in 2025, and 9 of the 10 economies without a 2025 figure are richer than Senegal, so ranking on 2025 would flatter it). World Bank aggregates are excluded.
+
+Sources: World Bank WDI, NY.GDP.PCAP.PP.CD (GDP per capita, PPP, current international $), retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s2-gdp-per-capita-ppp.json, made by analysis/s2/macro.py. Answers questions 2.1 and 2.7.
+
+Growth. Real GDP grew 4.4% a year from 2005 to 2025, against 3.5% for Sub-Saharan Africa. It picked up over the period: 3.5% a year from 2005 to 2015, then 5.4% a year from 2015 to 2025 (s2-real-growth). That ranks 45 of 183 worldwide and 17 of 46 in Sub-Saharan Africa (1 = fastest). Per person, growth was only 1.7% a year, because the population grew about 2.6% a year. That ranks 89 of 183 worldwide and 21 of 46 in the region (s2-real-growth, s2-macro-ranks).
+
+Growth was 6.7% in 2025, 20 of 186 worldwide and 7 of 46 in the region (s2-macro-ranks). That was the first full year of oil production (s1-timeline-events), and on IMF figures growth outside oil and gas was only 2.2% (s9-growth-split). The case study in section 9 looks at what that gap means.
+
+Real GDP growth, 2005-2025
+Compare Senegal with:
+Côte d'Ivoire, Ghana, Mali and Sub-Saharan Africa
+Add or remove countries
+2005
+2010
+2015
+2020
+2025
+−5
+0
+5
+10
+15
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Sub-Saharan Africa
+Year
+Real GDP growth, % per year
+
+Takeaway. Senegal's real GDP grew 4.4% a year on average from 2005 to 2025, faster than Sub-Saharan Africa (3.5%), and it picked up from 3.5% a year over 2005-2015 to 5.4% over 2015-2025. Per person it was only 1.7% a year, because the population grew about 2.6% a year.
+
+Rank for 2005-2025 on Average real GDP growth: 45th of 183 worldwide and 17th of 46 in Sub-Saharan Africa.
+
+Units: percent change in GDP at constant prices
+
+Note: Annual change in GDP at constant prices. Average growth is compound growth of constant 2015 US$ GDP from 2005 to 2025. Sub-Saharan Africa is the World Bank aggregate. Ranks of average growth (1 = fastest) cover the 183 economies with GDP in both 2005 and 2025, World Bank aggregates excluded.
+
+Sources: World Bank WDI, NY.GDP.MKTP.KD.ZG (GDP growth, annual %), retrieved November 7, 2026. World Bank WDI, NY.GDP.MKTP.KD (GDP, constant 2015 US$, for average growth), retrieved November 7, 2026. World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$, for average growth per person), retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s2-real-growth.json, made by analysis/s2/macro.py. Answers question 2.1.
+
+Senegal's size, income and growth: global and Sub-Saharan Africa ranks
+Senegal's size, income and growth: global and Sub-Saharan Africa ranks. Values in as stated in each row, ranks with 1 = best as stated.
+Measure	Year	Senegal	Sub-Saharan Africa (World Bank aggregate)	Global rank (of N)	Sub-Saharan Africa rank (of N)	Rank 1 means
+GDP, billions of current US$	2024	32.2	1,989.9	109 of 200	14 of 46	largest
+GDP, PPP, billions of current international $	2024	94.3	7,127.9	102 of 195	14 of 46	largest
+GDP per capita, current US$	2024	1,739	1,543	168 of 200	20 of 46	richest
+GDP per capita, PPP, current international $	2024	5,097	5,526	160 of 195	20 of 46	richest
+Real GDP growth, average % a year	2005-2025	4.4	3.5	45 of 183	17 of 46	fastest
+Real GDP per capita growth, average % a year	2005-2025	1.7	0.8	89 of 183	21 of 46	fastest
+Real GDP growth, %	2025	6.7	4.1	20 of 186	7 of 46	fastest
+
+Takeaway. Senegal ranks 20 of 46 in Sub-Saharan Africa on GDP per person at PPP (in the upper half of the region) and 17 of 46 on average real growth from 2005 to 2025 (in the upper half). Worldwide it ranks 160 of 195 on income per person.
+
+Units: as stated in each row, ranks with 1 = best as stated
+
+Note: N = economies with a value, World Bank aggregates excluded. Sub-Saharan Africa membership from the World Bank region list. Levels are ranked in the latest year with near-complete coverage, because many economies have no 2025 figure yet. Average growth is compound growth of constant 2015 US$ GDP. Ties share the better rank.
+
+Sources: World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$), retrieved November 7, 2026. World Bank WDI, NY.GDP.MKTP.PP.CD (GDP, PPP), retrieved November 7, 2026. World Bank WDI, NY.GDP.PCAP.CD (GDP per capita, current US$), retrieved November 7, 2026. World Bank WDI, NY.GDP.PCAP.PP.CD (GDP per capita, PPP), retrieved November 7, 2026. World Bank WDI, NY.GDP.MKTP.KD (GDP, constant 2015 US$), retrieved November 7, 2026. World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$), retrieved November 7, 2026. World Bank WDI, NY.GDP.MKTP.KD.ZG (GDP growth, annual %), retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Chart file charts/s2-macro-ranks.json, made by analysis/s2/macro.py. Answers questions 2.1 and 2.7.
+
+2.2 How many people are poor, and how unequal is Senegal?
+
+In 2021, 17.9% of Senegalese lived below the World Bank's current poverty line of $3.00 a day, and 9.9% below the older $2.15 line that the course guidelines name. Both rates are far below the Sub-Saharan rates on the same lines. Inequality is a little below the regional median, with a Gini index of 36.2 against 38.4 (s2-poverty-300, s2-poverty-215, s2-gini).
+
+The World Bank replaced the $2.15 line with $3.00 in 2025. So we show both lines, each in its own chart and never mixed, with $3.00 as the main measure. Which line the page should lead with is still pending our professor's guidance (pending clearance) (s2-poverty-300, s2-poverty-215).
+
+$3.00 a day (2021 PPP), the World Bank's current line. 17.9% of Senegal's population was poor in 2021, against 46.2% for Sub-Saharan Africa that year. Senegal ranks 114 of 151 worldwide and 11 of 44 in Sub-Saharan Africa (1 = least poor). The rate fell from 53.3% in 2011 to 19.1% in 2018, but that fall spans a change of household survey, so it is not a clean trend. On the same survey, the rate went from 19.1% in 2018 to 17.9% in 2021 (s2-poverty-300).
+
+Share of people living on less than $3.00 a day (2021 PPP), survey years
+Compare Senegal with:
+Côte d'Ivoire, Ghana, Mali and Sub-Saharan Africa
+Change
+2000
+2005
+2010
+2015
+2020
+2025
+20
+30
+40
+50
+60
+70
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Sub-Saharan Africa (World Bank regional estimate)
+Survey year
+Population below $3.00 a day (2021 PPP), %
+
+Takeaway. At $3.00 a day (2021 PPP), 17.9% of Senegal's population was poor in 2021 (rank 114 of 151 worldwide and 11 of 44 in Sub-Saharan Africa, 1 = least poor), against 46.2% for Sub-Saharan Africa that year. The fall from 53.3% in 2011 to 19.1% in 2018 spans a change of survey, while on the same survey the rate went from 19.1% in 2018 to 17.9% in 2021.
+
+Rank in 2021 on Poverty headcount at $3.00 a day (2021 PPP): 114th of 151 worldwide and 11th of 44 in Sub-Saharan Africa.
+
+Units: percent of population
+
+Note: This is the current World Bank line, which replaced $2.15 a day (2017 PPP), shown as the main measure. Points are household survey years, so the gaps between them are long. Survey change: Senegal's 2011 figure comes from ESPS-II and its 2018 and 2021 figures from EHCVM, the harmonized household survey of the WAEMU countries, so the change between 2011 and 2018 mixes real change with a change of survey. The line is broken there. Côte d'Ivoire (ENV to EHCVM) and Mali (ELIM to EHCVM) switch in 2018 too. Senegal's earlier points also come from other surveys: ESAM-II (2001), ESPS-I (2005). Sub-Saharan Africa is the World Bank regional estimate, which fills the years between surveys. Ranks (1 = least poor) use each economy's latest survey from 2015 on, World Bank aggregates excluded. The $2.15 a day (2017 PPP) line has its own chart. Which line leads is pending the professor's guidance on which poverty line she prefers.
+
+Pending clearance: Which poverty line this page leads with is waiting for our professor's guidance, so we show both lines, each in its own chart.
+
+Sources: World Bank WDI, SI.POV.DDAY (poverty headcount at $3.00 a day (2021 PPP)), retrieved November 7, 2026. World Bank WDI footnotes for SI.POV.DDAY (household survey behind each year), retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s2-poverty-300.json, made by analysis/s2/poverty.py. Answers questions 2.2 and 2.7.
+
+$2.15 a day (2017 PPP), the line in the course guidelines. 9.9% of Senegal's population was poor in 2021, against 36.7% for Sub-Saharan Africa in 2019, the latest regional estimate on this line. Senegal ranks 102 of 140 worldwide and 7 of 40 in Sub-Saharan Africa (1 = least poor). The fall from 41.0% in 2011 to 9.2% in 2018 spans the same change of survey. On the same survey, the rate went from 9.2% in 2018 to 9.9% in 2021. These values come from the World Bank's April 2025 data archive and will not be revised (s2-poverty-215).
+
+Share of people living on less than $2.15 a day (2017 PPP), survey years
+Compare Senegal with:
+Côte d'Ivoire, Ghana, Mali and Sub-Saharan Africa
+Change
+2000
+2005
+2010
+2015
+2020
+10
+20
+30
+40
+50
+60
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Sub-Saharan Africa (World Bank regional estimate)
+Survey year
+Population below $2.15 a day (2017 PPP), %
+
+Takeaway. At $2.15 a day (2017 PPP), 9.9% of Senegal's population was poor in 2021 (rank 102 of 140 worldwide and 7 of 40 in Sub-Saharan Africa, 1 = least poor), against 36.7% for Sub-Saharan Africa in 2019, the latest regional estimate in this series. The fall from 41.0% in 2011 to 9.2% in 2018 spans a change of survey, while on the same survey the rate went from 9.2% in 2018 to 9.9% in 2021.
+
+Rank in 2021 on Poverty headcount at $2.15 a day (2017 PPP): 102nd of 140 worldwide and 7th of 40 in Sub-Saharan Africa.
+
+Units: percent of population
+
+Note: This is the line in the course guidelines. It is the line WDI used Sep 2022 to May 2025, so these values come from the April 2025 WDI archive and will not be revised. Points are household survey years, so the gaps between them are long. Survey change: Senegal's 2011 figure comes from ESPS-II and its 2018 and 2021 figures from EHCVM, the harmonized household survey of the WAEMU countries, so the change between 2011 and 2018 mixes real change with a change of survey. The line is broken there. Côte d'Ivoire (ENV to EHCVM) and Mali (ELIM to EHCVM) switch in 2018 too. Senegal's earlier points also come from other surveys: ESAM-II (2001), ESPS-I (2005). Sub-Saharan Africa is the World Bank regional estimate, which fills the years between surveys. Ranks (1 = least poor) use each economy's latest survey from 2015 on, World Bank aggregates excluded. The $3.00 a day (2021 PPP) line has its own chart. Which line leads is pending the professor's guidance on which poverty line she prefers.
+
+Pending clearance: Which poverty line this page leads with is waiting for our professor's guidance, so we show both lines, each in its own chart.
+
+Sources: World Bank WDI Database Archives, version 202504, SI.POV.DDAY ($2.15 a day, 2017 PPP), retrieved November 7, 2026. World Bank WDI footnotes for SI.POV.DDAY (household survey behind each year), retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s2-poverty-215.json, made by analysis/s2/poverty.py. Answers questions 2.2 and 2.7.
+
+The survey change. Senegal's 2011 figures come from one household survey (ESPS-II) and its 2018 and 2021 figures from another (EHCVM, the harmonized household survey of the WAEMU countries). The change between 2011 and 2018 therefore mixes real change with a change of survey. Côte d'Ivoire and Mali switched to EHCVM in 2018 too, so their lines break there as well (s2-poverty-300, s2-poverty-215).
+
+Inequality. The Gini index runs from 0 (everyone has the same) to 100 (one person has everything). Senegal's was 36.2 in 2021, below the Sub-Saharan median of 38.4, and it ranks 90 of 151 worldwide and 14 of 44 in Sub-Saharan Africa (1 = most equal). On the same survey it fell from 38.3 in 2018 to 36.2 in 2021 (s2-gini).
+
+The World Bank publishes no regional Gini, so the comparison is the median of the 44 Sub-Saharan economies with a survey from 2015 on. Global ranks mix the consumption surveys used here with the income surveys of many richer economies, which are not directly comparable (s2-gini).
+
+Inequality: Gini index, survey years
+Compare Senegal with:
+Côte d'Ivoire, Ghana and Mali
+Change
+2000
+2005
+2010
+2015
+2020
+34
+36
+38
+40
+42
+44
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Survey year
+Gini index, 0 (equal) to 100 (unequal)
+
+Takeaway. Senegal's Gini index was 36.2 in 2021, below the Sub-Saharan median of 38.4. It ranks 90 of 151 worldwide and 14 of 44 in Sub-Saharan Africa (1 = most equal, latest survey from 2015 on).
+
+Rank in 2021 on Gini index: 90th of 151 worldwide and 14th of 44 in Sub-Saharan Africa.
+
+Units: Gini index (0 = perfect equality, 100 = perfect inequality)
+
+Note: Gini index of household consumption per person from the same surveys as the poverty figures. 0 means everyone has the same, 100 means one person has everything. The World Bank publishes no regional Gini, so the regional comparison is the median of the 44 Sub-Saharan economies with a survey from 2015 on. Survey change: Senegal's 2011 figure comes from ESPS-II and its 2018 and 2021 figures from EHCVM, the harmonized household survey of the WAEMU countries, so the change between 2011 and 2018 mixes real change with a change of survey. The line is broken there. Côte d'Ivoire (ENV to EHCVM) and Mali (ELIM to EHCVM) switch in 2018 too. Senegal's earlier points also come from other surveys: ESAM-II (2001), ESPS-I (2005). Ranks (1 = most equal) use each economy's latest survey from 2015 on. They mix consumption surveys, used here, with the income surveys of many richer economies, which are not directly comparable.
+
+Sources: World Bank WDI, SI.POV.GINI (Gini index), retrieved November 7, 2026. World Bank WDI footnotes for SI.POV.DDAY (household survey behind each year), retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s2-gini.json, made by analysis/s2/poverty.py. Answers questions 2.2 and 2.7.
+
+What it means for trade and investment. Poverty far below the regional rate gives firms that sell to Senegal's own market a wider base of buyers than in most of the region. Section 6 finds that this kind of market-seeking investment is the second leg of foreign investment in Senegal, after resources (s6-fdi-motives). Still, 17.9% of people lived below $3.00 a day in 2021 (s2-poverty-300).
+
+2.3 How good is the business climate?
+
+Good by regional standards, with public services the weak spot. B-READY 2025, the World Bank's current measure, gives no overall score or rank, so we report its three pillars. Senegal scores above the Sub-Saharan average on all three and ranks 5 of 27 in the region on Regulatory Framework, 7 of 27 on Operational Efficiency and 10 of 27 on Public Services (s2-bready-pillars, s2-bready-topics).
+
+Each pillar, with its score (0 to 100, 100 = best), its ranks (1 = best) and what it means for trade and investment (s2-bready-topics, s2-index-ranks):
+
+Regulatory Framework, the rules firms must follow: 67.4, against a Sub-Saharan average of 60.4. 48 of 100 worldwide and 5 of 27 in Sub-Saharan Africa. Clear rules for entry, trade, tax and disputes lower the legal risk for new and foreign firms.
+Public Services, the services and institutions the government provides to support firms: 44.0, against 38.9. 70 of 100 worldwide and 10 of 27 in the region. This is Senegal's weakest pillar and the one where it falls furthest below the average of all 100 economies (53.8). Services such as digital customs and one-stop shops turn rules into practice, so firms face more friction than Senegal's rules suggest.
+Operational Efficiency, how easily firms comply and use those services in practice: 56.7, against 51.7. 61 of 100 worldwide and 7 of 27 in the region. The time and cost firms actually face is what investors compare across locations.
+
+Senegal beats Côte d'Ivoire, Ghana and Mali on Operational Efficiency but trails Côte d'Ivoire and Ghana on the other two pillars. Of the ten B-READY topics, it ranks best in the region on Labor (4 of 27) and worst on Business Entry (14 of 27) (s2-bready-topics).
+
+B-READY 2025: the three pillars of the business environment
+Compare Senegal with:
+Côte d'Ivoire, Ghana, Mali and Sub-Saharan Africa
+Add or remove countries
+0
+10
+20
+30
+40
+50
+60
+70
+Operational Efficiency
+Public Services
+Regulatory Framework
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Sub-Saharan Africa, average of the 27 economies covered
+Pillar score, 0 to 100 (100 = best)
+B-READY pillar
+
+Takeaway. Senegal scores 67.4 on Regulatory Framework, 44.0 on Public Services and 56.7 on Operational Efficiency, above the Sub-Saharan average on all three. In Sub-Saharan Africa it ranks 5 of 27 on Regulatory Framework but 10 of 27 on Public Services, the pillar where it falls furthest below the average of all 100 economies.
+
+Units: B-READY score, 0 to 100
+
+Note: B-READY 2025 scores 100 economies on three pillars: the rules firms must follow (Regulatory Framework), the services and institutions the government provides to support them (Public Services), and how easily firms comply and use those services in practice (Operational Efficiency). The World Bank publishes no overall B-READY score or rank, so we rank each pillar on its own and do not average them. B-READY covers 27 of the 48 Sub-Saharan economies, so the Sub-Saharan average is the unweighted mean of those 27, our calculation. Use the country menu to add other WAEMU or ECOWAS members that B-READY covers.
+
+Sources: World Bank B-READY 2025 via WDI, IC.BRE.P1.RF (Pillar 1: Regulatory Framework), retrieved November 7, 2026. World Bank B-READY 2025 via WDI, IC.BRE.P2.PS (Pillar 2: Public Services), retrieved November 7, 2026. World Bank B-READY 2025 via WDI, IC.BRE.P3.OE (Pillar 3: Operational Efficiency), retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s2-bready-pillars.json, made by analysis/s2/business.py. Answers questions 2.3 and 2.7.
+
+Trade itself. On International Trade, the B-READY topic closest to this course, Senegal scores 55.3, ranking 59 of 100 worldwide and 7 of 27 in the region. Inside that topic its public services for trade are the strength (5 of 27 in the region) and its trade regulations the weak part (14 of 27, with a score of 50.2 against a Sub-Saharan average of 50.3). The efficiency of importing and exporting ranks 9 of 27 (s2-bready-topics). This topic measures trade directly: the rules, the border services and the time and cost of moving goods in and out (s2-index-ranks).
+
+Why there is no single rank: the World Bank publishes no overall B-READY score, so we rank each pillar on its own and do not average them. B-READY covers 27 of the 48 Sub-Saharan economies, so its regional ranks are out of 27. It is new, so there is no trend yet (s2-bready-pillars, s2-bready-topics).
+
+B-READY 2025: Senegal's scores and ranks on every pillar and topic
+B-READY 2025: Senegal's scores and ranks on every pillar and topic. Values in B-READY score 0 to 100 (100 = best), ranks with 1 = best.
+B-READY measure	Senegal score	Sub-Saharan average (27 economies)	Average of all 100 economies	Global rank (of N)	Sub-Saharan Africa rank (of N)	Côte d'Ivoire score	Ghana score	Mali score
+Pillar 1: Regulatory Framework	67.4	60.4	66.3	48 of 100	5 of 27	68.5	68.9	66.0
+Pillar 2: Public Services	44.0	38.9	53.8	70 of 100	10 of 27	46.9	50.0	35.4
+Pillar 3: Operational Efficiency	56.7	51.7	59.9	61 of 100	7 of 27	47.9	51.7	47.5
+Topic: Business Entry	58.6	60.9	71.8	77 of 100	14 of 27	69.7	69.2	41.5
+Topic: Business Location	49.1	48.7	59.6	74 of 100	11 of 27	45.2	58.7	48.6
+Topic: Utility Services	64.3	56.6	70.5	67 of 100	8 of 27	65.7	65.2	62.4
+Topic: Labor	70.9	61.5	65.2	22 of 100	4 of 27	70.8	71.5	57.0
+Topic: Financial Services	65.8	58.5	69.0	69 of 100	9 of 27	56.2	72.0	60.1
+Topic: International Trade	55.3	47.2	59.0	59 of 100	7 of 27	41.0	53.5	54.0
+Topic: Taxation	54.2	48.3	54.0	54 of 100	9 of 27	52.0	50.4	54.1
+Topic: Dispute Resolution	45.6	43.3	52.6	66 of 100	8 of 27	50.4	47.9	37.3
+Topic: Market Competition	43.9	38.7	50.0	64 of 100	7 of 27	43.2	34.3	39.1
+Topic: Business Insolvency	52.9	39.8	48.2	42 of 100	6 of 27	50.2	45.9	42.3
+International Trade, pillar 1: regulations	50.2	50.3	63.4	79 of 100	14 of 27	48.7	56.2	67.8
+International Trade, pillar 2: public services	56.7	42.7	54.0	45 of 100	5 of 27	50.4	64.7	38.0
+International Trade, pillar 3: efficiency of importing and exporting	59.0	48.5	59.6	55 of 100	9 of 27	23.8	39.5	56.4
+
+Takeaway. Of the ten topics, Senegal ranks best in Sub-Saharan Africa on Labor (4 of 27) and worst on Business Entry (14 of 27). On International Trade it ranks 59 of 100 worldwide and 7 of 27 in the region.
+
+Rank in 2025 on B-READY International Trade: 59th of 100 worldwide and 7th of 27 in Sub-Saharan Africa.
+
+Units: B-READY score 0 to 100 (100 = best), ranks with 1 = best
+
+Note: Ranks are ours, computed from each score among the 100 economies B-READY 2025 covers (global) and the 27 Sub-Saharan economies among them (regional), 1 = best, ties share the better rank. The World Bank gives no overall score or rank. The ten topics follow a firm from entry to insolvency. International Trade is the topic closest to this course, so its three pillars are shown too. Averages are unweighted means, our calculation. B-READY is new, so there is no trend yet.
+
+Sources: World Bank B-READY 2025 via WDI, IC.BRE.IT.OS (International Trade: Overall Score), retrieved November 7, 2026. World Bank B-READY 2025 via WDI, IC.BRE.IT.P1 (International Trade Pillar 1: Quality of Regulations for International Trade), retrieved November 7, 2026. World Bank B-READY 2025 via WDI, IC.BRE.IT.P2 (International Trade Pillar 2: Quality of Public Services for the Facilitation of International Trade), retrieved November 7, 2026. World Bank B-READY 2025 via WDI, IC.BRE.IT.P3 (International Trade Pillar 3: Efficiency of Importing Goods, Exporting Goods, and Engaging in Digital Trade), retrieved November 7, 2026. World Bank B-READY 2025 via WDI, IC.BRE.P1.RF (Pillar 1: Regulatory Framework), retrieved November 7, 2026. World Bank B-READY 2025 via WDI, IC.BRE.P2.PS (Pillar 2: Public Services), retrieved November 7, 2026. World Bank B-READY 2025 via WDI, IC.BRE.P3.OE (Pillar 3: Operational Efficiency), retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Chart file charts/s2-bready-topics.json, made by analysis/s2/business.py. Answers questions 2.3 and 2.7.
+
+Old context: Doing Business 2020. In the last Doing Business report (data year 2019) Senegal scored 59.3 and ranked 123 of 190 worldwide and 16 of 48 in Sub-Saharan Africa. Côte d'Ivoire (110 of 190) and Ghana (118 of 190) ranked a little higher and Mali (148 of 190) lower. On trading across borders Senegal ranked 142 of 190 worldwide and 22 of 48 in the region (s2-doing-business). The World Bank discontinued the report on 16 September 2021, "after data irregularities on Doing Business 2018 and 2020 were reported internally in June 2020" (World Bank statement). So it is old context only and should not be compared with B-READY (s2-index-ranks).
+
+Old context: Doing Business 2020 ranks and scores (data year 2019)
+Old context: Doing Business 2020 ranks and scores (data year 2019). Values in score 0 to 100 (100 = best), ranks with 1 = most business-friendly rules.
+Economy	Ease of doing business score	Global rank (of N)	Sub-Saharan Africa rank (of N)	Trading across borders score	Trading across borders, global rank (of N)	Trading across borders, Sub-Saharan rank (of N)
+Senegal	59.3	123 of 190	16 of 48	60.9	142 of 190	22 of 48
+Côte d'Ivoire	60.7	110 of 190	11 of 48	52.4	163 of 190	30 of 48
+Ghana	60.0	118 of 190	13 of 48	54.8	158 of 190	28 of 48
+Mali	52.9	148 of 190	23 of 48	73.3	95 of 190	7 of 48
+Mauritius (best in Sub-Saharan Africa)	81.5	13 of 190	1 of 48	81.0	73 of 190	4 of 48
+Sub-Saharan average (48 economies)	51.8	not ranked	not ranked	53.6	not ranked	not ranked
+
+Takeaway. In Doing Business 2020, the last edition before the World Bank dropped the report, Senegal ranked 123 of 190 worldwide and 16 of 48 in Sub-Saharan Africa. On trading across borders it ranked 142 of 190 worldwide and 22 of 48 in the region.
+
+Rank in 2019 on Doing Business 2020 (discontinued): 123rd of 190 worldwide and 16th of 48 in Sub-Saharan Africa.
+
+Units: score 0 to 100 (100 = best), ranks with 1 = most business-friendly rules
+
+Note: Doing Business 2020 was the last edition. The World Bank discontinued the report on 16 September 2021, "after data irregularities on Doing Business 2018 and 2020 were reported internally in June 2020" (World Bank statement). It is shown only as old context, and B-READY 2025 is the current measure. Global ranks are the official ranks of the 190 economies ranked, 1 = most business-friendly rules. Liechtenstein has a score but no rank, so it is left out. Sub-Saharan ranks order the official ranks of the 48 Sub-Saharan economies, our calculation. Re-ranking the scores of the ranked economies gives the official ranks (0 differences for the overall rank, 0 for trading across borders). The Sub-Saharan average is an unweighted mean, our calculation.
+
+Sources: World Bank Doing Business (legacy), IC.BUS.EASE.XQ (ease of doing business rank), retrieved November 7, 2026. World Bank Doing Business (legacy), IC.BUS.EASE.DFRN.XQ.DB1719 (ease of doing business score), retrieved November 7, 2026. World Bank Doing Business (legacy), TRD.ACRS.BRDR.RK.DB19 (trading across borders rank), retrieved November 7, 2026. World Bank Doing Business (legacy), TRD.ACRS.BRDR.DB1619.DFRN (trading across borders score), retrieved November 7, 2026. World Bank statement: World Bank Group to Discontinue Doing Business Report, retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Chart file charts/s2-doing-business.json, made by analysis/s2/business.py. Answers questions 2.3 and 2.7.
+
+2.4 How well governed is Senegal? The six WGI dimensions
+
+Well by regional standards, middling by world standards. Senegal scores above the Sub-Saharan average on all six Worldwide Governance Indicators in 2025 and ranks 10 of 48 in Sub-Saharan Africa on Rule of Law (119 of 215 worldwide). Its best regional ranks are Government Effectiveness and Control of Corruption (both 6 of 48) and its weakest is Political Stability (16 of 48) (s2-wgi-ranks, s2-wgi-radar).
+
+Each dimension, with its 2025 score (0 = worst, 100 = best), the Sub-Saharan average, its ranks (1 = best) and what it means for trade and investment (s2-wgi-ranks, s2-index-ranks):
+
+Voice and Accountability: 60.7 (average 44.4). 95 of 208 worldwide and 9 of 48 in Sub-Saharan Africa. Accountable government makes policy more predictable, which long-term investors value.
+Political Stability: 62.7 (average 54.2). 137 of 215 worldwide and 16 of 48 in the region. Political risk raises the return investors demand on long-lived projects such as oil, gas and ports.
+Government Effectiveness: 57.5 (average 38.1). 89 of 213 worldwide and 6 of 48 in the region. Effective public services, such as customs and permits, cut the fixed cost of exporting and of opening a foreign-owned plant.
+Regulatory Quality: 51.0 (average 43.2). 124 of 213 worldwide and 10 of 48 in the region. Rules that let private firms enter and compete make it easier for foreign investors and exporters to operate.
+Rule of Law: 55.5 (average 45.5). 119 of 215 worldwide and 10 of 48 in the region. Contract enforcement matters most for goods made with relationship-specific inputs, so it shapes which industries can export (Nunn 2007, used in Problem Set 1).
+Control of Corruption: 51.1 (average 34.1). 88 of 215 worldwide and 6 of 48 in the region. Corruption works like a hidden tax on importers, exporters and investors, for example at customs.
+Worldwide Governance Indicators, six dimensions, 2025
+Compare Senegal with:
+Côte d'Ivoire, Ghana, Mali and Sub-Saharan Africa
+Add or remove countries
+Voice andAccountability
+Political Stability
+GovernmentEffectiveness
+Regulatory Quality
+Rule of Law
+Control ofCorruption
+0
+10
+20
+30
+40
+50
+60
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Sub-Saharan Africa, average of 48 economies
+
+Takeaway. Senegal scores above the Sub-Saharan average on 6 of 6 dimensions in 2025, and above all three peers on Government Effectiveness and Control of Corruption. Its strongest regional ranks are Government Effectiveness and Control of Corruption (both 6 of 48) and its weakest is Political Stability (16 of 48).
+
+Rank in 2025 on WGI Rule of Law: 119th of 215 worldwide and 10th of 48 in Sub-Saharan Africa.
+
+Units: governance score, 0 (worst) to 100 (best)
+
+Note: The 0 to 100 governance score is a linear rescaling of the WGI estimate between fixed best and worst benchmarks. It is not a percentile. The World Bank no longer publishes percentile ranks, so our ranks come from the estimate, with 1 = best. The Sub-Saharan average is the unweighted mean of the 48 Sub-Saharan economies with a score, our calculation, because WGI has no regional aggregate. WGI publishes margins of error, so economies with close scores are not clearly different. Use the country menu to add other WAEMU or ECOWAS members.
+
+Sources: World Bank Worldwide Governance Indicators, 2026 update (data to 2025), estimate and 0-100 score, retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s2-wgi-radar.json, made by analysis/s2/governance.py. Answers questions 2.4 and 2.7.
+
+Against the peers. Senegal is above Côte d'Ivoire, Ghana and Mali on Government Effectiveness and Control of Corruption. Ghana ranks above it in the region on the other four dimensions, and Côte d'Ivoire on Regulatory Quality (8 of 48). Mali ranks 48 of 48 on Political Stability (s2-wgi-ranks).
+
+Over time. Since 2005 Senegal's regional rank has improved on four dimensions (Voice and Accountability, Political Stability, Government Effectiveness and Control of Corruption) and slipped on two (Regulatory Quality and Rule of Law) (s2-wgi-ranks). On Rule of Law the score was 55.5 in 2025 against a Sub-Saharan average of 45.5, but the regional rank went from 7 of 47 in 2005 to 10 of 48, so 2005 is still its best year (s2-wgi-rule-of-law).
+
+Senegal's WGI ranks worldwide and in Sub-Saharan Africa, 2025
+Senegal's WGI ranks worldwide and in Sub-Saharan Africa, 2025. Values in estimate (about -2.5 to 2.5), score (0 to 100), ranks with 1 = best governance.
+Dimension	Senegal estimate	Senegal score (0-100)	Sub-Saharan average score	Global rank (of N)	Sub-Saharan Africa rank (of N)	Sub-Saharan rank in 2005 (of N)	Côte d'Ivoire, Sub-Saharan rank (of N)	Ghana, Sub-Saharan rank (of N)	Mali, Sub-Saharan rank (of N)
+Voice and Accountability	0.16	60.7	44.4	95 of 208	9 of 48	12 of 47	18 of 48	7 of 48	35 of 48
+Political Stability	-0.17	62.7	54.2	137 of 215	16 of 48	19 of 47	29 of 48	9 of 48	48 of 48
+Government Effectiveness	0.25	57.5	38.1	89 of 213	6 of 48	10 of 47	12 of 48	7 of 48	41 of 48
+Regulatory Quality	-0.26	51.0	43.2	124 of 213	10 of 48	8 of 47	8 of 48	9 of 48	30 of 48
+Rule of Law	-0.19	55.5	45.5	119 of 215	10 of 48	7 of 47	17 of 48	8 of 48	34 of 48
+Control of Corruption	0.15	51.1	34.1	88 of 215	6 of 48	8 of 47	13 of 48	9 of 48	28 of 48
+
+Takeaway. Senegal ranks 10 of 48 in Sub-Saharan Africa on Rule of Law and 119 of 215 worldwide in 2025. Its regional rank improved since 2005 on 4 of 6 dimensions.
+
+Rank in 2025 on WGI Rule of Law: 119th of 215 worldwide and 10th of 48 in Sub-Saharan Africa.
+
+Units: estimate (about -2.5 to 2.5), score (0 to 100), ranks with 1 = best governance
+
+Note: Ranks are computed from the WGI estimate, 1 = best, ties share the better rank. N = economies with an estimate that year. The global N counts every economy WGI covers, including a few that are not World Bank economies, such as Taiwan, China. Sub-Saharan Africa = the 48 World Bank Sub-Saharan economies. Ranking on the 0 to 100 score gives the same ranks (0 differences). The Sub-Saharan average score is an unweighted mean, our calculation.
+
+Sources: World Bank Worldwide Governance Indicators, 2026 update (data to 2025), estimate and 0-100 score, retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Chart file charts/s2-wgi-ranks.json, made by analysis/s2/governance.py. Answers questions 2.4 and 2.7.
+
+WGI Rule of Law score, 2005-2025
+Compare Senegal with:
+Côte d'Ivoire, Ghana, Mali and Sub-Saharan Africa
+Add or remove countries
+2005
+2010
+2015
+2020
+2025
+35
+40
+45
+50
+55
+60
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Sub-Saharan Africa, unweighted average
+Year
+Rule of Law score, 0 (worst) to 100 (best)
+
+Takeaway. Senegal's Rule of Law score was 55.5 in 2025, against a Sub-Saharan average of 45.5. Its regional rank went from 7 of 47 in 2005 to 10 of 48 in 2025, with its best year in 2005 (7 of 47).
+
+Rank in 2025 on WGI Rule of Law: 119th of 215 worldwide and 10th of 48 in Sub-Saharan Africa.
+
+Units: governance score, 0 to 100
+
+Note: Rule of Law measures confidence in the rules of society: contract enforcement, property rights, the police and the courts. Score = linear rescaling of the WGI estimate, not a percentile. Regional ranks come from the estimate, with 1 = best. The Sub-Saharan line is the unweighted mean of the Sub-Saharan economies with a score each year, our calculation. WGI publishes margins of error, so small year-to-year moves are usually not significant.
+
+Sources: World Bank Worldwide Governance Indicators, 2026 update (data to 2025), estimate and 0-100 score, retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s2-wgi-rule-of-law.json, made by analysis/s2/governance.py. Answers questions 2.4 and 2.7.
+
+How to read the scores. The World Bank no longer publishes percentile ranks, so our ranks come from the WGI estimate. The 0 to 100 score is a rescaling of that estimate, not a percentile. WGI has no regional aggregate, so the Sub-Saharan average is our unweighted mean of the 48 economies. WGI publishes margins of error, so economies with close scores are not clearly different (s2-wgi-radar). In class, institutions such as contract enforcement and the rule of law were previewed as a source of comparative advantage (class, Sep 3).
+
+2.5 How corrupt is Senegal perceived to be?
+
+Less than most of the region, and less than in 2012. Senegal's Corruption Perceptions Index (CPI) score rose from 36 in 2012 to 46 in 2025 (0 = highly corrupt, 100 = very clean), above the Sub-Saharan average of 32. In 2025 it ranks 65 of 182 worldwide and 6 of 48 in Sub-Saharan Africa (1 = least corrupt), up from 94 of 176 and 16 of 47 in 2012 (s2-cpi-trend, s2-cpi-ranks).
+
+Most of the gain came early. The score reached 44 by 2015 and has stayed between 43 and 46 since. The 90% confidence intervals of 2015 (40 to 48) and 2025 (44 to 48) overlap, so the 2025 score is not clearly different from the 2015 one (s2-cpi-ranks). Peers in 2025: Côte d'Ivoire and Ghana both score 43 (10 of 48 in the region) and Mali 28 (27 of 48) (s2-cpi-trend).
+
+The score leads, not the rank, because Transparency International warns that ranks move when the number of countries changes, and that number ranged from 168 to 182 over these years. Scores are comparable only from 2012 on, so earlier editions are left out (s2-cpi-trend).
+
+What it means for trade and investment. Lower perceived corruption lowers the hidden cost of clearing goods and getting permits, and the risk investors price in (s2-index-ranks). The WGI's Control of Corruption gives the same regional rank, 6 of 48 (s2-index-ranks).
+
+Corruption Perceptions Index score, 2012-2025
+Compare Senegal with:
+Côte d'Ivoire, Ghana, Mali and Sub-Saharan Africa
+Add or remove countries
+2012
+2014
+2016
+2018
+2020
+2022
+2024
+30
+35
+40
+45
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Sub-Saharan Africa, unweighted average
+Year
+CPI score, 0 (highlycorrupt) to 100 (very clean)
+
+Takeaway. Senegal's CPI score rose from 36 in 2012 to 46 in 2025, above the Sub-Saharan average of 32. In 2025 it ranks 65 of 182 worldwide and 6 of 48 in Sub-Saharan Africa.
+
+Rank in 2025 on CPI: 65th of 182 worldwide and 6th of 48 in Sub-Saharan Africa.
+
+Units: CPI score, 0 to 100
+
+Note: Transparency International scores perceived public-sector corruption from expert and business surveys. Scores are comparable only from 2012 on, so earlier editions are left out. TI warns that ranks move when the number of countries changes (168 to 182 over these years), so the score leads. Senegal's 2025 score has a 90% confidence interval of 44.1 to 47.9. The Sub-Saharan line is the unweighted mean of the Sub-Saharan economies scored each year, our calculation. Ranks are ours from the score, 1 = least corrupt, and match TI's published ranks (0 differences). CC BY-ND 4.0.
+
+Sources: Transparency International, Corruption Perceptions Index 2025, results and trends 2012-2025 (CC BY-ND 4.0), retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s2-cpi-trend.json, made by analysis/s2/governance.py. Answers questions 2.5 and 2.7.
+
+Senegal's Corruption Perceptions Index score and ranks, 2012-2025
+Senegal's Corruption Perceptions Index score and ranks, 2012-2025. Values in CPI score 0 to 100, ranks with 1 = least corrupt.
+Year	Senegal score	90% confidence interval	Sub-Saharan average score	Global rank (of N)	Sub-Saharan Africa rank (of N)	Number of sources
+2012	36	33 to 39	33	94 of 176	16 of 47	9
+2013	41	39 to 43	32	77 of 177	11 of 48	9
+2014	43	39 to 47	33	69 of 175	10 of 47	8
+2015	44	40 to 48	32	61 of 168	8 of 46	8
+2016	45	40 to 49	31	64 of 176	7 of 45	8
+2017	45	41 to 49	32	66 of 180	8 of 48	9
+2018	45	41 to 49	32	67 of 180	8 of 48	9
+2019	45	42 to 48	32	66 of 180	8 of 48	9
+2020	45	43 to 47	32	67 of 180	8 of 48	9
+2021	43	41 to 45	33	73 of 180	9 of 48	9
+2022	43	41 to 45	32	72 of 180	8 of 48	9
+2023	43	41 to 45	33	70 of 180	8 of 48	9
+2024	45	43 to 47	33	69 of 180	7 of 48	9
+2025	46	44 to 48	32	65 of 182	6 of 48	9
+
+Takeaway. Senegal's global rank went from 94 of 176 in 2012 to 65 of 182 in 2025, and its Sub-Saharan rank from 16 of 47 to 6 of 48. Its best regional rank was 6 of 48 in 2025.
+
+Rank in 2025 on CPI: 65th of 182 worldwide and 6th of 48 in Sub-Saharan Africa.
+
+Units: CPI score 0 to 100, ranks with 1 = least corrupt
+
+Note: Ranks are computed from the score, 1 = least corrupt, ties share the better rank, and equal TI's published ranks. N = countries scored that year. Sub-Saharan Africa = World Bank Sub-Saharan economies scored that year. Overlapping confidence intervals mean two scores are not clearly different. The Sub-Saharan average is an unweighted mean, our calculation.
+
+Sources: Transparency International, Corruption Perceptions Index 2025, results and trends 2012-2025 (CC BY-ND 4.0), retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Chart file charts/s2-cpi-ranks.json, made by analysis/s2/governance.py. Answers questions 2.5 and 2.7.
+
+2.6 How good is Senegal's logistics?
+
+Weak, on data that are now old. Senegal's latest Logistics Performance Index (LPI) is from 2018, because Senegal is not covered by LPI 2023. It scored 2.25 out of 5, below the Sub-Saharan average of 2.45, and ranked 141 of 160 worldwide and 28 of 39 in Sub-Saharan Africa (1 = best logistics) (s2-lpi-components, s2-lpi-ranks).
+
+Where it falls short. In 2018 Senegal was below the Sub-Saharan average on 5 of 6 components. The weakest were tracking and tracing (150 of 160 worldwide, 33 of 39 in the region), logistics competence (149 of 160, 32 of 39) and timeliness (145 of 160, 31 of 39). The best was infrastructure (118 of 160, 18 of 39), the only component above the regional average. All three peers ranked higher in the region: Côte d'Ivoire 2, Mali 10 and Ghana 13, each of 39 (s2-lpi-ranks).
+
+Logistics Performance Index 2018: overall score and its six components
+Compare Senegal with:
+Côte d'Ivoire, Ghana, Mali and Sub-Saharan Africa
+Add or remove countries
+0
+0.5
+1
+1.5
+2
+2.5
+3
+Timeliness
+Tracking and tracing
+Logistics competence
+International shipments
+Infrastructure
+Customs
+Overall LPI
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Sub-Saharan Africa, average of 39 economies
+LPI score, 1 (low) to 5 (high)
+LPI component
+
+Takeaway. In 2018 Senegal's LPI score was 2.25 out of 5, below the Sub-Saharan average of 2.45, ranking 141 of 160 worldwide and 28 of 39 in Sub-Saharan Africa. Its weakest components were tracking and tracing (150 of 160) and logistics competence (149 of 160).
+
+Rank in 2018 on Logistics Performance Index: 141st of 160 worldwide and 28th of 39 in Sub-Saharan Africa.
+
+Units: LPI score, 1 to 5
+
+Note: The LPI rates how well a country moves goods across its borders, from 1 (low) to 5 (high), based on a survey of logistics professionals. Customs: efficiency of the clearance process. Infrastructure: quality of trade- and transport-related infrastructure. International shipments: ease of arranging competitively priced international shipments. Logistics competence: competence and quality of logistics services. Tracking and tracing: ability to track and trace consignments. Timeliness: frequency with which shipments reach consignee within scheduled or expected time. 2018 is Senegal's latest edition, because Senegal is not covered by LPI 2023. The Sub-Saharan average is the unweighted mean of the 39 Sub-Saharan economies scored in 2018, our calculation. Ranks use 1 = best logistics. The LPI publishes a range for each rank: Senegal's 2018 rank lies between 115 and 159 of 160, so even the best case is in the lower half. Use the country menu to add other WAEMU or ECOWAS members.
+
+Sources: World Bank Logistics Performance Index, LP.LPI.OVRL.XQ (Overall LPI score), retrieved November 7, 2026. World Bank Logistics Performance Index, LP.LPI.CUST.XQ (Customs score), retrieved November 7, 2026. World Bank Logistics Performance Index, LP.LPI.INFR.XQ (Infrastructure score), retrieved November 7, 2026. World Bank Logistics Performance Index, LP.LPI.ITRN.XQ (International shipments score), retrieved November 7, 2026. World Bank Logistics Performance Index, LP.LPI.LOGS.XQ (Logistics competence score), retrieved November 7, 2026. World Bank Logistics Performance Index, LP.LPI.TRAC.XQ (Tracking and tracing score), retrieved November 7, 2026. World Bank Logistics Performance Index, LP.LPI.TIME.XQ (Timeliness score), retrieved November 7, 2026. World Bank Logistics Performance Index, LP.LPI.OVRL.RK.LB (overall rank, lower bound), retrieved November 7, 2026. World Bank Logistics Performance Index, LP.LPI.OVRL.RK.UB (overall rank, upper bound), retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s2-lpi-components.json, made by analysis/s2/lpi.py. Answers questions 2.6 and 2.7.
+
+Senegal's Logistics Performance Index ranks, 2018
+Senegal's Logistics Performance Index ranks, 2018. Values in LPI score 1 to 5, ranks with 1 = best logistics.
+Measure	Senegal score	Sub-Saharan average score	Global rank (of N)	Sub-Saharan Africa rank (of N)	Côte d'Ivoire, Sub-Saharan rank (of N)	Ghana, Sub-Saharan rank (of N)	Mali, Sub-Saharan rank (of N)
+Overall LPI	2.25	2.45	141 of 160	28 of 39	2 of 39	13 of 39	10 of 39
+Customs	2.17	2.27	130 of 160	23 of 39	2 of 39	11 of 39	24 of 39
+Infrastructure	2.22	2.20	118 of 160	18 of 39	2 of 39	9 of 39	14 of 39
+International shipments	2.36	2.52	128 of 160	25 of 39	3 of 39	18 of 39	12 of 39
+Logistics competence	2.11	2.39	149 of 160	32 of 39	1 of 39	10 of 39	17 of 39
+Tracking and tracing	2.11	2.50	150 of 160	33 of 39	2 of 39	16 of 39	3 of 39
+Timeliness	2.52	2.77	145 of 160	31 of 39	5 of 39	16 of 39	18 of 39
+
+Takeaway. In 2018 Senegal was below the Sub-Saharan average on 5 of 6 LPI components and in the bottom quarter of the region on 3: tracking and tracing (33 of 39), logistics competence (32 of 39) and timeliness (31 of 39). Its best component was infrastructure (18 of 39 in the region, 118 of 160 worldwide).
+
+Rank in 2018 on Logistics Performance Index: 141st of 160 worldwide and 28th of 39 in Sub-Saharan Africa.
+
+Units: LPI score 1 to 5, ranks with 1 = best logistics
+
+Note: Ranks are computed from the score, 1 = best, ties share the better rank. N = economies scored in 2018, World Bank aggregates excluded. Our ranks equal the official LPI ranks in 2018 except for 4 economies with exactly tied component scores, which the official ranks split and ours do not. Senegal is not among them, so its ranks are the official ones. Sub-Saharan Africa = World Bank Sub-Saharan economies scored that year. The average is an unweighted mean, our calculation. Senegal is not covered by LPI 2023, so 2018 is its latest edition.
+
+Sources: World Bank Logistics Performance Index, LP.LPI.OVRL.XQ (Overall LPI score), retrieved November 7, 2026. World Bank Logistics Performance Index, LP.LPI.CUST.XQ (Customs score), retrieved November 7, 2026. World Bank Logistics Performance Index, LP.LPI.INFR.XQ (Infrastructure score), retrieved November 7, 2026. World Bank Logistics Performance Index, LP.LPI.ITRN.XQ (International shipments score), retrieved November 7, 2026. World Bank Logistics Performance Index, LP.LPI.LOGS.XQ (Logistics competence score), retrieved November 7, 2026. World Bank Logistics Performance Index, LP.LPI.TRAC.XQ (Tracking and tracing score), retrieved November 7, 2026. World Bank Logistics Performance Index, LP.LPI.TIME.XQ (Timeliness score), retrieved November 7, 2026. World Bank Logistics Performance Index, LP.LPI.OVRL.RK (overall rank, used to check our ranks), retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Chart file charts/s2-lpi-ranks.json, made by analysis/s2/lpi.py. Answers questions 2.6 and 2.7.
+
+A fall since 2010. Senegal's score peaked at 2.86 in 2010, when it ranked 58 of 155 worldwide and 2 of 36 in the region, and fell to 2.25 in 2018, its lowest in 6 editions. Its global rank by edition was 101 of 150 (2007), 58 of 155 (2010), 110 of 155 (2012), 101 of 160 (2014), 132 of 160 (2016) and 141 of 160 (2018) (s2-lpi-trend). Survey respondents change between editions, so small moves need care. The LPI also publishes a range for each rank: Senegal's 2018 rank lies between 115 and 159 of 160, so even the best case is in the lower half (s2-lpi-components).
+
+Logistics Performance Index overall score, 2007-2023 editions
+Compare Senegal with:
+Côte d'Ivoire, Ghana, Mali and Sub-Saharan Africa
+Add or remove countries
+2008
+2010
+2012
+2014
+2016
+2018
+2020
+2022
+2.2
+2.4
+2.6
+2.8
+3
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Sub-Saharan Africa, unweighted average
+LPI edition (year)
+LPI overall score, 1 (low) to 5 (high)
+
+Takeaway. Senegal's LPI score peaked at 2.86 in 2010 (58 of 155 worldwide) and fell to 2.25 in 2018 (141 of 160), its lowest score in 6 editions. It is not in LPI 2023, so 2018 is its latest score.
+
+Rank in 2018 on Logistics Performance Index: 141st of 160 worldwide and 28th of 39 in Sub-Saharan Africa.
+
+Units: LPI score, 1 to 5
+
+Note: The LPI is published in survey editions, not every year. Senegal's global rank by edition (1 = best): 101 of 150 (2007), 58 of 155 (2010), 110 of 155 (2012), 101 of 160 (2014), 132 of 160 (2016), 141 of 160 (2018). Its Sub-Saharan rank: 16 of 39 (2007), 2 of 36 (2010), 17 of 38 (2012), 11 of 42 (2014), 26 of 40 (2016), 28 of 39 (2018). Senegal, Côte d'Ivoire and other economies are not covered by LPI 2023 (139 economies, 26 of them Sub-Saharan), so their lines stop in 2018. The Sub-Saharan line is the unweighted mean of the Sub-Saharan economies scored in each edition, and that group changes from edition to edition, our calculation. LPI 2023 scores are published to one decimal, so many economies tie. Survey respondents change between editions, so read small moves with care.
+
+Sources: World Bank Logistics Performance Index, LP.LPI.OVRL.XQ (Overall LPI score), retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s2-lpi-trend.json, made by analysis/s2/lpi.py. Answers questions 2.6 and 2.7.
+
+What it means for trade and investment. Poor logistics is a trade barrier beyond distance. Slow, unpredictable shipping raises the cost of every export and import, most of all for time-sensitive goods (s2-index-ranks). Class made the same point: trade barriers include customs and regulation, not only distance (class, Sep 3).
+
+One caution. The newest trade measure, B-READY 2025's International Trade topic, puts Senegal 7 of 27 in the region (s2-bready-topics). It measures the rules, the border services and the time and cost of moving goods (s2-index-ranks), not the quality of logistics services that the LPI surveys, so the two do not contradict each other. But 2018 data cannot tell us whether the logistics weakness has lasted.
+
+2.7 Every index at a glance: ranks and what they mean for trade and investment
+
+Senegal's global and Sub-Saharan ranks on every index, with 1 = best and N = the economies each index covers (s2-index-ranks):
+
+Governance (WGI, 2025): Government Effectiveness 6 of 48 in the region (89 of 213 worldwide), Control of Corruption 6 of 48 (88 of 215), Voice and Accountability 9 of 48 (95 of 208), Regulatory Quality 10 of 48 (124 of 213), Rule of Law 10 of 48 (119 of 215), Political Stability 16 of 48 (137 of 215).
+Corruption (CPI, 2025): 6 of 48 in the region, 65 of 182 worldwide.
+Business climate (B-READY, 2025): Regulatory Framework 5 of 27 in the region (48 of 100 worldwide), Operational Efficiency 7 of 27 (61 of 100), Public Services 10 of 27 (70 of 100), and the International Trade topic 7 of 27 (59 of 100).
+Logistics (LPI, 2018, the latest for Senegal): 28 of 39 in the region, 141 of 160 worldwide.
+Old context (Doing Business 2020, discontinued): 16 of 48 in the region, 123 of 190 worldwide.
+Human development (HDI, 2023, see section 1): 27 of 48 in the region, 169 of 193 worldwide (s1-hdi-trend).
+
+The pattern. Institutions are a regional strength, and moving goods was the weak link in the latest logistics data. On our counting rule, Senegal is in the top quarter of Sub-Saharan Africa on 7 of 12 current index measures, including 6 of the 7 governance measures (the six WGI dimensions and the CPI), but in the lower half on the LPI (s2-index-ranks). The 12 are the six WGI dimensions, the CPI, the LPI, the three B-READY pillars and its International Trade topic, with Doing Business left out as old context. The rule counts a rank as top quarter when the rank is no more than a quarter of N, so 7 of 27 does not count. Worldwide Senegal sits nearer the middle: on the same rule, 11 of 12 current measures are in the middle two quarters and the LPI is in the bottom quarter (s2-index-ranks).
+
+What it implies. Governance that is strong by regional standards helps Senegal compete for investment within West Africa, but weak logistics raise the cost of every export and import (s2-index-ranks). The advantage is regional, not global, because worldwide the same institutions rank in the middle. In class, Costa Rica won an Intel plant by offering clean government, educated workers and closeness to the United States (class, Oct 29). Senegal offers the first by regional standards, at 6 of 48 on both the CPI and Control of Corruption, but not the second, at 41 of 48 in the region on mean years of schooling (s1-human-development-table). Section 6 finds that foreign investment in Senegal is mainly resource-seeking, with nothing like the export-platform investment of the Costa Rica case (s6-fdi-motives).
+
+Senegal on every governance, business and logistics index: global and Sub-Saharan Africa ranks
+Senegal on every governance, business and logistics index: global and Sub-Saharan Africa ranks. Values in each index on its own scale, ranks with 1 = best.
+Index	Year	Senegal	Global rank (of N)	Sub-Saharan Africa rank (of N)	Place in Sub-Saharan Africa	What it means for trade and investment
+WGI Voice and Accountability	2025	60.7 of 100	95 of 208	9 of 48	in the top quarter	Accountable government makes policy more predictable, which long-term investors value.
+WGI Political Stability	2025	62.7 of 100	137 of 215	16 of 48	in the upper half	Political risk raises the return investors demand on long-lived projects such as oil, gas and ports.
+WGI Government Effectiveness	2025	57.5 of 100	89 of 213	6 of 48	in the top quarter	Effective public services, such as customs and permits, cut the fixed cost of exporting and of opening a foreign-owned plant.
+WGI Regulatory Quality	2025	51.0 of 100	124 of 213	10 of 48	in the top quarter	Rules that let private firms enter and compete make it easier for foreign investors and exporters to operate.
+WGI Rule of Law	2025	55.5 of 100	119 of 215	10 of 48	in the top quarter	Contract enforcement matters most for goods made with relationship-specific inputs, so it shapes which industries can export (Nunn 2007, used in Problem Set 1).
+WGI Control of Corruption	2025	51.1 of 100	88 of 215	6 of 48	in the top quarter	Corruption works like a hidden tax on importers, exporters and investors, for example at customs.
+Corruption Perceptions Index	2025	46 of 100	65 of 182	6 of 48	in the top quarter	Lower perceived corruption lowers the hidden cost of clearing goods and getting permits, and the risk investors price in.
+Logistics Performance Index (not in the 2023 edition)	2018	2.25 of 5	141 of 160	28 of 39	in the lower half	Poor logistics is a trade barrier beyond distance. Slow, unpredictable shipping raises the cost of every export and import, most of all for time-sensitive goods.
+B-READY Regulatory Framework (pillar)	2025	67.4 of 100	48 of 100	5 of 27	in the top quarter	Clear rules for entry, trade, tax and disputes lower the legal risk for new and foreign firms.
+B-READY Public Services (pillar)	2025	44.0 of 100	70 of 100	10 of 27	in the upper half	Public services such as digital customs and one-stop shops are what turn rules into practice. It is Senegal's weakest pillar, so firms face more friction than its rules suggest.
+B-READY Operational Efficiency (pillar)	2025	56.7 of 100	61 of 100	7 of 27	in the upper half	The time and cost firms actually face is what investors compare across locations.
+B-READY International Trade (topic)	2025	55.3 of 100	59 of 100	7 of 27	in the upper half	Measures trade directly: the rules, the border services and the time and cost of moving goods in and out.
+Doing Business 2020, ease of doing business (discontinued)	2019	59.3 of 100	123 of 190	16 of 48	in the upper half	Old context only. The World Bank discontinued the report after data irregularities, so do not compare it with B-READY.
+Doing Business 2020, trading across borders (discontinued)	2019	60.9 of 100	142 of 190	22 of 48	in the upper half	Old context only. It measured the time and cost of exporting and importing a standard shipment.
+
+Takeaway. Senegal is in the top quarter of Sub-Saharan Africa (rank / N of 0.25 or less) on 7 of 12 current index measures, including 6 of 7 governance measures, but in the lower half on the Logistics Performance Index (28 of 39, 2018). For trade and investment, institutions are a regional strength and moving goods is the weak link.
+
+Units: each index on its own scale, ranks with 1 = best
+
+Note: Ranks: 1 = best, ties share the better rank, N = economies the index covers that year. Sub-Saharan Africa = World Bank Sub-Saharan economies the index covers. WGI and CPI cover all of them, the LPI and B-READY only some, so their N is smaller. Place in the region splits each regional ranking into quarters by rank / N, the rank divided by the number of economies ranked: top quarter at 0.25 or less, upper half above 0.25 up to 0.5, lower half above 0.5 up to 0.75, and bottom quarter above 0.75. All ranks are our calculation from the scores, except Doing Business, which uses the official global rank. B-READY has no overall rank, so its three pillars and its International Trade topic are shown. Doing Business is old context and is left out of the counts in the takeaway. Detail: s2-wgi-ranks, s2-cpi-ranks, s2-lpi-ranks, s2-bready-topics, s2-doing-business.
+
+Sources: World Bank Worldwide Governance Indicators, 2026 update (data to 2025), estimate and 0-100 score, retrieved November 7, 2026. Transparency International, Corruption Perceptions Index 2025, results and trends 2012-2025 (CC BY-ND 4.0), retrieved November 7, 2026. World Bank Logistics Performance Index, LP.LPI.OVRL.XQ (Overall LPI score), retrieved November 7, 2026. World Bank B-READY 2025 via WDI, IC.BRE.P1.RF (Regulatory Framework), retrieved November 7, 2026. World Bank B-READY 2025 via WDI, IC.BRE.P2.PS (Public Services), retrieved November 7, 2026. World Bank B-READY 2025 via WDI, IC.BRE.P3.OE (Operational Efficiency), retrieved November 7, 2026. World Bank B-READY 2025 via WDI, IC.BRE.IT.OS (International Trade), retrieved November 7, 2026. World Bank Doing Business (legacy), IC.BUS.EASE.XQ (ease of doing business rank), retrieved November 7, 2026. World Bank Doing Business (legacy), IC.BUS.EASE.DFRN.XQ.DB1719 (ease of doing business score), retrieved November 7, 2026. World Bank Doing Business (legacy), TRD.ACRS.BRDR.RK.DB19 (trading across borders rank), retrieved November 7, 2026. World Bank Doing Business (legacy), TRD.ACRS.BRDR.DB1619.DFRN (trading across borders score), retrieved November 7, 2026. World Bank statement: World Bank Group to Discontinue Doing Business Report, retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Chart file charts/s2-index-ranks.json, made by analysis/s2/summary.py. Answers questions 2.3, 2.4, 2.5, 2.6 and 2.7.
+
+PREVIOUS
+1 Country profile
+NEXT
+3 Openness and trade
+
+Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.
+
+Every chart on this site is drawn from a chart file that our code built from raw data. Methods lists every source. Prompt Log shows how we used AI. All charts lists every chart file.
+
+Data files last copied into the site on November 26, 2026.

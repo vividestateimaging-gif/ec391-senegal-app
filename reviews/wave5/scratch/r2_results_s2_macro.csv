@@ -1,0 +1,42 @@
+where,what,shown,derived,raw,match,note
+s2-gdp-levels,all plotted values (42),42 values,0 series differ,data/raw/wdi,match,[]
+s2-gdp-peers,all plotted values (315),315 values,0 series differ,data/raw/wdi,match,[]
+s2-gdp-per-capita-usd,all plotted values (336),336 values,0 series differ,data/raw/wdi,match,[]
+s2-gdp-per-capita-ppp,all plotted values (336),336 values,0 series differ,data/raw/wdi,match,[]
+s2-real-growth,all plotted values (336),336 values,0 series differ,data/raw/wdi,match,[]
+s2-gdp-levels/home,GDP 2025 bn US$,37.0,37.007,NY.GDP.MKTP.CD,match,
+s2-gdp-levels,GDP 2025/2005,3.4,3.361,NY.GDP.MKTP.CD,match,
+s2-gdp-levels,GDP PPP 2025 bn,103.4,103.429,NY.GDP.MKTP.PP.CD,match,
+s2-gdp-levels,PPP / US$ 2025,2.8,2.795,derived,match,
+s2-gdp-levels,years $ GDP fell while real grew,"2009, 2010, 2012, 2015","[2009, 2010, 2012, 2015]","NY.GDP.MKTP.CD, NY.GDP.MKTP.KD.ZG",match,
+s2-gdp-levels,"in each, CFA lost value vs US$",all 4,"[2009, 2010, 2012, 2015]",PA.NUS.FCRF,match,
+s2-gdp-peers/home,GDP rank 2024,109 of 200; 14 of 46,109 of 200; 14 of 46,NY.GDP.MKTP.CD,match,
+s2-gdp-peers,economies with GDP 2025,186,186,NY.GDP.MKTP.CD,match,
+s2-gdp-peers,SEN GDP vs CIV 2025,37,0.3709,NY.GDP.MKTP.CD,match,
+s2-gdp-peers,SEN GDP vs GHA 2025,32,0.324,NY.GDP.MKTP.CD,match,
+s2-gdp-peers,SEN GDP vs MLI 2025,1.2,1.2307,NY.GDP.MKTP.CD,match,
+s2-gdp-per-capita-usd/home,GDP pc 2025,1955,1954.71,NY.GDP.PCAP.CD,match,
+s2-gdp-per-capita-usd,SSA GDP pc 2025,1673,1673.07,NY.GDP.PCAP.CD,match,
+s2-gdp-per-capita-usd,above SSA every year since,2023,2023,NY.GDP.PCAP.CD,match,"years above: [2023, 2024, 2025]"
+s2-gdp-per-capita-usd,GDP pc rank 2024,168 of 200; 20 of 46,168 of 200; 20 of 46,NY.GDP.PCAP.CD,match,
+s2-gdp-per-capita-ppp/home,GDP pc PPP 2025,5463,5463.22,NY.GDP.PCAP.PP.CD,match,
+s2-gdp-per-capita-ppp,PPP pc as % SSA 2025,94,94.42,NY.GDP.PCAP.PP.CD,match,
+s2-gdp-per-capita-ppp,"above MLI, below CIV and GHA 2025",yes,"{'SEN': 5463, 'CIV': 8209, 'GHA': 8610, 'MLI': 3503}",NY.GDP.PCAP.PP.CD,match,
+s2-gdp-per-capita-ppp/home,GDP pc PPP rank 2024,160 of 195; 20 of 46,160 of 195; 20 of 46,NY.GDP.PCAP.PP.CD,match,
+s2-gdp-per-capita-ppp,economies with PPP pc 2025 / missing 2025 / of which richer,185; 10; 9,185; 10; 9,NY.GDP.PCAP.PP.CD,match,
+s2-real-growth/home,avg real growth 2005-2025 SEN,4.4,4.436,NY.GDP.MKTP.KD,match,
+s2-real-growth/home,avg real growth 2005-2025 SSA,3.5,3.536,NY.GDP.MKTP.KD,match,
+s2-real-growth,avg 2005-2015 SEN,3.5,3.523,NY.GDP.MKTP.KD,match,
+s2-real-growth,avg 2015-2025 SEN,5.4,5.358,NY.GDP.MKTP.KD,match,
+s2-real-growth/home,avg per person growth 2005-2025,1.7,1.747,NY.GDP.PCAP.KD,match,
+s2-macro-ranks,SSA per person growth 2005-2025,0.8,0.837,NY.GDP.PCAP.KD,match,
+s2-real-growth,population growth about,2.6,2.643,SP.POP.TOTL,match,
+s2-real-growth/home,avg growth rank,45 of 183; 17 of 46,45 of 183; 17 of 46,NY.GDP.MKTP.KD,match,
+s2-macro-ranks,avg per person growth rank,89 of 183; 21 of 46,89 of 183; 21 of 46,NY.GDP.PCAP.KD,match,
+s2-macro-ranks,growth 2025 and rank,6.7 (SSA 4.1); 20 of 186; 7 of 46,6.68 (SSA 4.14); 20 of 186; 7 of 46,NY.GDP.MKTP.KD.ZG,match,
+s2-macro-ranks,"GDP, billions of current US$ 2024","32.2; 1,989.9; 109 of 200; 14 of 46","32.2; 1,989.9; 109 of 200; 14 of 46",WDI,match,
+s2-macro-ranks,"GDP, PPP, billions of current international $ 2024","94.3; 7,127.9; 102 of 195; 14 of 46","94.3; 7,127.9; 102 of 195; 14 of 46",WDI,match,
+s2-macro-ranks,"GDP per capita, current US$ 2024","1,739; 1,543; 168 of 200; 20 of 46","1,739; 1,543; 168 of 200; 20 of 46",WDI,match,
+s2-macro-ranks,"GDP per capita, PPP, current international $ 2024","5,097; 5,526; 160 of 195; 20 of 46","5,097; 5,526; 160 of 195; 20 of 46",WDI,match,
+s2-macro-ranks,avg growth row,4.4; 3.5,4.44; 3.54,NY.GDP.MKTP.KD,match,
+s2-macro-ranks,avg pc growth row,1.7; 0.8,1.75; 0.84,NY.GDP.PCAP.KD,match,

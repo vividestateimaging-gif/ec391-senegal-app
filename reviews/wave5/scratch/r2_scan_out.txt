@@ -1,0 +1,89 @@
+=== G1.10 election words (content, takeaways, app/src) ===
+content/s9.md 11 :: Oil was found in the SNE field, now called Sangomar, in 2014, and gas in the Grand Tortue Ahmeyim (GTA) field, an area shared with Mauritania, in 2016 (IMF Country Report 19/28, Selected Issues, PDF p
+app/src/pages/MethodsPage.tsx 215 :: <strong>Election details left out.</strong> Vote shares, seats and party names appear only in news
+app/src/components/Chart.tsx 23 :: import { usePeerSelection } from '../lib/peerSelection'
+app/src/components/Chart.tsx 86 :: // The chart's own words: countries they name start selected in the switcher.
+app/src/components/Chart.tsx 88 :: const { selection, skip } = usePeerSelection(seriesList, chart.peer_switcher === true, peers, ownWords)
+app/src/components/Chart.tsx 89 :: const isVisible = selection?.isVisible
+app/src/components/Chart.tsx 90 :: const dynamic = selection?.dynamic
+app/src/components/Chart.tsx 189 :: {selection && (
+app/src/components/Chart.tsx 193 :: <PeerSwitcher selection={selection} focusName={focusName(peers)} colorOf={colorOf} defaultOpen={false} />
+app/src/components/PeerSwitcher.tsx 2 :: // The selection logic lives in lib/peerSelection.ts. The picker sits between
+app/src/components/PeerSwitcher.tsx 7 :: import type { PeerGroup, PeerSelection } from '../lib/peerSelection'
+app/src/components/PeerSwitcher.tsx 22 :: selection: PeerSelection
+app/src/components/PeerSwitcher.tsx 28 :: export function PeerSwitcher({ selection, focusName, colorOf, defaultOpen }: Props) {
+app/src/components/PeerSwitcher.tsx 32 :: const chosen = selection.options.filter((o) => selection.selected.has(o.key)).map((o) => o.name)
+app/src/components/PeerSwitcher.tsx 33 :: const groups = GROUP_ORDER.map((g) => ({ g, options: selection.options.filter((o) => o.group === g) })).filter(
+app/src/components/PeerSwitcher.tsx 36 :: const atLimit = selection.options.some((o) => !selection.canAdd(o.key))
+app/src/components/PeerSwitcher.tsx 38 :: ? `That is the most extra countries at once (${selection.extraLimit}). Remove one to add another.`
+app/src/components/PeerSwitcher.tsx 39 :: : selection.hasExtras
+app/src/components/PeerSwitcher.tsx 40 :: ? `Add up to ${selection.extraLimit} more countries at a time.`
+app/src/components/PeerSwitcher.tsx 49 :: {open ? 'Hide' : selection.hasExtras ? 'Add or remove countries' : 'Change'}
+app/src/components/PeerSwitcher.tsx 55 :: const label = g === 'region' ? selection.regionLabel : GROUP_LABEL[g]
+app/src/components/PeerSwitcher.tsx 63 :: const on = selection.selected.has(o.key)
+app/src/components/PeerSwitcher.tsx 64 :: const disabled = !selection.canAdd(o.key)
+app/src/components/PeerSwitcher.tsx 72 :: onChange={() => selection.toggle(o.key)}
+app/src/components/PeerSwitcher.tsx 85 :: <button type="button" className="btn btn-quiet" onClick={selection.reset}>
+app/src/components/PeerSwitcher.tsx 88 :: <button type="button" className="btn btn-quiet" onClick={selection.focusOnly}>
+app/src/lib/peerSelection.ts 1 :: // Selection state for the peer switcher (charts with "peer_switcher": true).
+app/src/lib/peerSelection.ts 39 :: /** Keys selected when the chart first draws. */
+app/src/lib/peerSelection.ts 45 :: export interface PeerSelection {
+app/src/lib/peerSelection.ts 48 :: selected: ReadonlySet<string>
+app/src/lib/peerSelection.ts 151 :: selected: string[]
+app/src/lib/peerSelection.ts 156 :: export function usePeerSelection(
+app/src/lib/peerSelection.ts 161 :: ): { selection: PeerSelection | null; skip: string | null } {
+app/src/lib/peerSelection.ts 184 :: return { selected: plan.defaults, dynamic }
+app/src/lib/peerSelection.ts 189 :: const selected = useMemo(() => new Set(state.selected), [state.selected])
+app/src/lib/peerSelection.ts 194 :: (key: string) => selected.has(key) || !needsSlot(key) || freeSlots > 0,
+app/src/lib/peerSelection.ts 195 :: [selected, needsSlot, freeSlots],
+app/src/lib/peerSelection.ts 201 :: const sel = new Set(prev.selected)
+app/src/lib/peerSelection.ts 215 :: return { selected: [...sel], dynamic: dyn }
+app/src/lib/peerSelection.ts 221 :: const focusOnly = useCallback(() => setState({ selected: [], dynamic: {} }), [])
+app/src/lib/peerSelection.ts 226 :: return key === focus || !optionKeys.has(key) || selected.has(key)
+app/src/lib/peerSelection.ts 228 :: [focus, optionKeys, selected],
+app/src/lib/peerSelection.ts 231 :: if (!active || options.length === 0) return { selection: null, skip: active ? plan.skip : null }
+app/src/lib/peerSelection.ts 234 :: selection: {
+app/src/lib/peerSelection.ts 237 :: selected,
+=== G1.10 election words in charts ===
+s9-fiscal-balance.json :: ",    "retrieved": "2026-11-07"   },   {    "name": "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 3 and paragraph 35: projected hydrocarbon revenue, the
+s9-timeline.json :: ield off Dakar, the field now called Sangomar",     "IMF Country Report 19/28, Selected Issues (Jan 2019)",     "In 2014, substantial oil discoveries off the coast of 
+s9-timeline.json :: m (GTA) field, an area shared with Mauritania",     "IMF Country Report 19/28, Selected Issues (Jan 2019)",     "large gas reserves were found in the Greater Tortue de
+s9-timeline.json ::     "IMF expected production to start in 2022",     "IMF Country Report 19/28, Selected Issues (Jan 2019)",     "production is expected to start in 2022"    ],    [   
+s9-timeline.json ::  Woodside (35%), FAR (15%) and Petrosen (10%)",     "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 1",     "Sangomar Block Cairn Energy PLC (40%) ● Woods
+s9-timeline.json :: with 30%, next to BP (60%) and Petrosen (10%)",     "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 1",     "Saint Louis off-shore profond Block (Greater 
+s9-timeline.json ::  billion"    ]   ]  },  "sources": [   {    "name": "IMF Country Report 19/28, Selected Issues (Jan 2019): discoveries, the 2019 production plan and Table 1 (owners an
+=== G1.2 upstream wording (s5 and home) ===
+content/s5.md :: This page asks how much of what Senegal exports was made abroad, how much of Senegal's own value travels on inside other countries' exports, whether Senegal sits upstream or downstream in production chains, and which of 
+analysis/s5/takeaways.md :: 46 in 2015), so the verdict depends on the source, and we never call Senegal upstream from Eora alone
+analysis/s5/takeaways.md :: We follow the OECD reading and never call Senegal upstream from Eora alone
+charts/s5-eora-peers-split.json :: We never call Senegal upstream from Eora alone
+charts/s5-sources-disagree.json :: The OECD-based readings are the main ones on this site, and Senegal is never called upstream from Eora alone
+=== em dashes / en dashes / semicolons in content and takeaways ===
+=== em dashes / semicolons inside chart text fields ===
+=== em dashes / semicolons in app/src user-visible strings (JSX text and quoted strings) ===
+app/src/lib/figure.ts 521 SEMI? :: >= 0; i--) if (typeof ys[i] === '
+=== pending_clearance flags per chart ===
+gravity-coefficients ['G1.8']
+gravity-distance-elasticity-by-year ['G1.8']
+gravity-distance-scatter ['G1.8']
+gravity-partner-residuals ['G1.8']
+gravity-peer-distance-elasticity ['G1.8']
+gravity-predicted-vs-observed ['G1.8']
+s2-poverty-215 ['G1.6']
+s2-poverty-300 ['G1.6']
+s7-agreements ['G1.9']
+s7-bloc-members ['G1.9']
+s7-integration-stages ['G1.9']
+s7-restrictions ['G1.9']
+s7-sez-regime ['G1.9']
+=== (pending clearance) text markers per file ===
+content/gravity.md 4
+content/home.md 2
+content/s2.md 1
+content/s7.md 12
+analysis/s1/takeaways.md 1
+analysis/s2/takeaways.md 2
+analysis/s3/takeaways.md 1
+analysis/s5/takeaways.md 1
+analysis/s6/takeaways.md 1
+analysis/s7/takeaways.md 4

@@ -1,0 +1,242 @@
+[
+  {
+    "name": "home",
+    "sizeName": "laptop",
+    "path": "/",
+    "height": 14061,
+    "segments": 3,
+    "plots": 5,
+    "fromClass": 0,
+    "errors": []
+  },
+  {
+    "name": "s1",
+    "sizeName": "laptop",
+    "path": "/profile",
+    "height": 19291,
+    "segments": 4,
+    "plots": 7,
+    "fromClass": 1,
+    "errors": []
+  },
+  {
+    "name": "s2",
+    "sizeName": "laptop",
+    "path": "/macro",
+    "height": 31082,
+    "segments": 7,
+    "plots": 14,
+    "fromClass": 2,
+    "errors": []
+  },
+  {
+    "name": "s3",
+    "sizeName": "laptop",
+    "path": "/trade",
+    "height": 44622,
+    "segments": 9,
+    "plots": 26,
+    "fromClass": 3,
+    "errors": []
+  },
+  {
+    "name": "s4",
+    "sizeName": "laptop",
+    "path": "/comparative-advantage",
+    "height": 21807,
+    "segments": 5,
+    "plots": 9,
+    "fromClass": 2,
+    "errors": []
+  },
+  {
+    "name": "s5",
+    "sizeName": "laptop",
+    "path": "/value-chains",
+    "height": 23085,
+    "segments": 5,
+    "plots": 10,
+    "fromClass": 2,
+    "errors": []
+  },
+  {
+    "name": "s6",
+    "sizeName": "laptop",
+    "path": "/fdi",
+    "height": 30140,
+    "segments": 7,
+    "plots": 13,
+    "fromClass": 2,
+    "errors": []
+  },
+  {
+    "name": "s7",
+    "sizeName": "laptop",
+    "path": "/trade-policy",
+    "height": 35814,
+    "segments": 8,
+    "plots": 6,
+    "fromClass": 2,
+    "errors": []
+  },
+  {
+    "name": "s9",
+    "sizeName": "laptop",
+    "path": "/case-study",
+    "height": 30447,
+    "segments": 7,
+    "plots": 12,
+    "fromClass": 5,
+    "errors": []
+  },
+  {
+    "name": "methods",
+    "sizeName": "laptop",
+    "path": "/methods",
+    "height": 11761,
+    "segments": 3,
+    "plots": 0,
+    "fromClass": 0,
+    "errors": []
+  },
+  {
+    "name": "promptlog",
+    "sizeName": "laptop",
+    "path": "/prompt-log",
+    "height": 22897,
+    "segments": 5,
+    "plots": 0,
+    "fromClass": 8,
+    "errors": []
+  },
+  {
+    "name": "charts",
+    "sizeName": "laptop",
+    "path": "/charts",
+    "height": 7942,
+    "segments": 2,
+    "plots": 0,
+    "fromClass": 0,
+    "errors": []
+  },
+  {
+    "name": "home",
+    "sizeName": "phone",
+    "path": "/",
+    "height": 23310,
+    "segments": 5,
+    "plots": 5,
+    "fromClass": 0,
+    "errors": []
+  },
+  {
+    "name": "s1",
+    "sizeName": "phone",
+    "path": "/profile",
+    "height": 31007,
+    "segments": 7,
+    "plots": 7,
+    "fromClass": 1,
+    "errors": []
+  },
+  {
+    "name": "s2",
+    "sizeName": "phone",
+    "path": "/macro",
+    "height": 49676,
+    "segments": 10,
+    "plots": 14,
+    "fromClass": 2,
+    "errors": []
+  },
+  {
+    "name": "s3",
+    "sizeName": "phone",
+    "path": "/trade",
+    "height": 71122,
+    "segments": 15,
+    "plots": 26,
+    "fromClass": 3,
+    "errors": []
+  },
+  {
+    "name": "s4",
+    "sizeName": "phone",
+    "path": "/comparative-advantage",
+    "height": 36237,
+    "segments": 8,
+    "plots": 9,
+    "fromClass": 2,
+    "errors": []
+  },
+  {
+    "name": "s5",
+    "sizeName": "phone",
+    "path": "/value-chains",
+    "height": 36774,
+    "segments": 8,
+    "plots": 10,
+    "fromClass": 2,
+    "errors": []
+  },
+  {
+    "name": "s6",
+    "sizeName": "phone",
+    "path": "/fdi",
+    "height": 49174,
+    "segments": 10,
+    "plots": 13,
+    "fromClass": 2,
+    "errors": []
+  },
+  {
+    "name": "s7",
+    "sizeName": "phone",
+    "path": "/trade-policy",
+    "height": 58013,
+    "segments": 12,
+    "plots": 6,
+    "fromClass": 2,
+    "errors": []
+  },
+  {
+    "name": "s9",
+    "sizeName": "phone",
+    "path": "/case-study",
+    "height": 49950,
+    "segments": 10,
+    "plots": 12,
+    "fromClass": 5,
+    "errors": []
+  },
+  {
+    "name": "methods",
+    "sizeName": "phone",
+    "path": "/methods",
+    "height": 18218,
+    "segments": 4,
+    "plots": 0,
+    "fromClass": 0,
+    "errors": []
+  },
+  {
+    "name": "promptlog",
+    "sizeName": "phone",
+    "path": "/prompt-log",
+    "height": 30751,
+    "segments": 7,
+    "plots": 0,
+    "fromClass": 8,
+    "errors": []
+  },
+  {
+    "name": "charts",
+    "sizeName": "phone",
+    "path": "/charts",
+    "height": 17591,
+    "segments": 4,
+    "plots": 0,
+    "fromClass": 0,
+    "errors": []
+  }
+]

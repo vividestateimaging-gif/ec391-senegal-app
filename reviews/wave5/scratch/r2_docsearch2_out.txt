@@ -1,0 +1,263 @@
+
+######## X1 AU AfCFTA status list PDF: Senegal row, totals
+   FILE data/raw/african_union/36437-sl-AGREEMENT_ESTABLISHING_THE_AFRICAN_CONTINENTAL_FREE_TRADE_AREA_1.pdf
+--- 'Senegal.{0,120}': 1 hits
+   p1: ..rica 02/07/2018 31/01/2019 10/02/2019 41 Sahrawi Arab Democratic Republic 21/03/2018 27/04/2019 30/04/2019 42 Senegal 21/03/2018 12/03/2019 02/04/2019 43 Seychelles 21/03/2018 08/07/2021 15/09/2021 44 Sierra Leone 02/07/2018 19/04/2019 30/04/2019 45 Somalia 21/03/2018 - - 46 South Sudan 21/03/2018 - - 47 Sao Tome & Principe 21/03/2018 28/05/2019..
+--- 'TOTAL|Total': 1 hits
+   p2: ..20/11/2018 09/02/2019 54 Zambia 10/02/2019 28/01/2021 05/02/2021 55 Zimbabwe 21/03/2018 25/04/2019 24/05/2019 Total countries : 55 of signature : 54 of ratification : 49 of deposit : 49 Note - Adopted BY THE 10th EXTRAORDINAR..
+--- '21/03/2018': 44 hits
+   p1: .. COUNTRY/PAYS DATE OF/DE SIGNATURE DATE OF/DE RATIFICATION/ ACCESSION DATE DEPOSITED/ DATE DE DEPOT 1 Algeria 21/03/2018 07/06/2021 23/06/2021 2 Angola 21/03/2018 06/10/2020 04/11/2020 3 Benin 07/07/2019 - - 4 Botswana 10/02/2019 ..
+   p1: ../DE RATIFICATION/ ACCESSION DATE DEPOSITED/ DATE DE DEPOT 1 Algeria 21/03/2018 07/06/2021 23/06/2021 2 Angola 21/03/2018 06/10/2020 04/11/2020 3 Benin 07/07/2019 - - 4 Botswana 10/02/2019 16/02/2023 19/02/2023 5 Burkina Faso 21/03..
+--- '30/05/2019|30 May 2019|entry into force|entered into force': 1 hits
+   p2: ..: 49 Note - Adopted BY THE 10th EXTRAORDINARY SESSION OF THE ASSEMBLY IN KIGALI, RWANDA, ON 21st MARCH 2018 - ENTERED INTO FORCE ON 30th MAY 2019..
+
+######## X2 WTO TPR 2003 ch1: Gambia enclave, 700 km, EEZ 180,000, Cabo Verde
+   FILE data/raw/wto/T1.6/wto_tpr_s119_ch1_senegal_2003.doc
+--- 'enclave': 1 hits
+   p-: ..rs with Mauritania to the north, Mali to the east, and Guinea and Guinea-Bissau to the south; Gambia forms an enclave 24 to 50 km wide, covering some 470 km on each side of the Gambia River up to its estuary. Senegal has 700 ki..
+--- '700 ?km': 1 hits
+   p-: ..ic zone (EEZ) covers 180,000 km2. Three major rivers flow to the west into the Atlantic, the Senegal River (1,700 km), the Gambia River (750 km) and the Casamance (300 km). In 2001, Senegals population was estimated to be aro..
+--- '180,000|180 000': 1 hits
+   p-: ..River up to its estuary. Senegal has 700 kilometres of coastline and its exclusive economic zone (EEZ) covers 180,000 km2. Three major rivers flow to the west into the Atlantic, the Senegal River (1,700 km), the Gambia River (7..
+--- 'Cape Verde|Cabo Verde': 0 hits
+--- 'westernmost': 0 hits
+--- 'Mauritania': 3 hits
+   p-: ..nd Senegal is situated on the western coast of Africa and covers an area of 196,000 km2. It has borders with Mauritania to the north, Mali to the east, and Guinea and Guinea-Bissau to the south; Gambia forms an enclave 24 to 50 k..
+   p-: .. Union (15) - France - Greece - Italy - Spain - Netherlands Middle East Asia - India Africa - Mali - Guinea - Mauritania - Gambia - Côte dIvoire Other 3.1 15.2 15.0 8.7 0.0 1.8 1.7 1.1 3.1 30.6 27.0 27.6 9.4 0.8 3.0 1.8 1.5 20.3..
+
+######## X3 WB overview: Dakar region quarter 0.3%, Faye, population
+   FILE data/raw/worldbank/T1.6/wb_senegal_country_overview.html
+--- 'Dakar': 4 hits
+   p-: ..ical and dry climate, the country has a population of 18,032,473 people, nearly a quarter of whom live in the Dakar region (which accounts for only 0.3% of the country's territory). Political Situation Senegal remains one of ..
+   p-: ..d 70.3%, respectively. In transport, the Bus Rapid Transit project reduced travel time between Guediawaye and Dakar from 95 to 45 minutes, while 6,650 jobs were created and 27 km of urban roads paved. Water and sanitation int..
+--- '0\\.3': 2 hits
+   p-: ..a population of 18,032,473 people, nearly a quarter of whom live in the Dakar region (which accounts for only 0.3% of the country's territory). Political Situation Senegal remains one of the most stable countries in Africa...
+   p-: ..of 56,869 out-of-school children. Literacy and numeracy proficiency among Grade 4 students rose to 75.4% and 70.3%, respectively. In transport, the Bus Rapid Transit project reduced travel time between Guediawaye and Dakar ..
+--- 'quarter': 2 hits
+   p-: ..d Guinea-Bissau. With a tropical and dry climate, the country has a population of 18,032,473 people, nearly a quarter of whom live in the Dakar region (which accounts for only 0.3% of the country's territory). Political Situati..
+   p-: ..uTube lp-youtube-solid https://www.youtube.com/playlist?list=PL59FB6C9C9D741D01&feature=plcp Subscribe to our quarterly newsletter Western and Central Africa Update World Bank news, data, publications, job opportunities from We..
+--- 'Faye': 1 hits
+   p-: ..d three peaceful political transitions since gaining independence in 1960. President Bassirou Diomaye Diakhar Faye was elected on March 24, 2024, becoming Senegal’s fifth president. Read More Read Less col-xs-12 col-sm-12 co..
+--- '18,032,473': 1 hits
+   p-: ..Mali, Guinea, The Gambia, and Guinea-Bissau. With a tropical and dry climate, the country has a population of 18,032,473 people, nearly a quarter of whom live in the Dakar region (which accounts for only 0.3% of the country's terr..
+--- 'Gambia': 1 hits
+   p-: ..ocated in the westernmost part of the African continent, Senegal is bordered by Mauritania, Mali, Guinea, The Gambia, and Guinea-Bissau. With a tropical and dry climate, the country has a population of 18,032,473 people, nearl..
+--- 'Mauritania': 1 hits
+   p-: .. col-sm-12 col-md-5 col-lg-5 Located in the westernmost part of the African continent, Senegal is bordered by Mauritania, Mali, Guinea, The Gambia, and Guinea-Bissau. With a tropical and dry climate, the country has a population o..
+
+######## X4 IIA file data/raw/unctad_iia/README.md
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/unctad_iia/README.md
+--- 'AfCFTA.{0,80}Investment|Protocol on Investment.{0,80}': 0 hits
+--- 'Samoa.{0,80}': 0 hits
+--- 'Movement of Persons.{0,80}': 0 hits
+--- '29 BITs|21 .{0,20}in force|Total.{0,40}': 0 hits
+
+######## X4 IIA file data/raw/unctad_iia/README_2026-11-08.md
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/unctad_iia/README_2026-11-08.md
+--- 'AfCFTA.{0,80}Investment|Protocol on Investment.{0,80}': 0 hits
+--- 'Samoa.{0,80}': 0 hits
+--- 'Movement of Persons.{0,80}': 0 hits
+--- '29 BITs|21 .{0,20}in force|Total.{0,40}': 4 hits
+   p-: ..re copied as shown on the page. Full titles and text links were left out. - `senegal_iia_navigator_bits.csv`: 29 BITs (21 in force, 8 signed but not in force) - `tips/senegal_iia_navigator_tips.csv`: 15 treaties with investment..
+   p-: .. as shown on the page. Full titles and text links were left out. - `senegal_iia_navigator_bits.csv`: 29 BITs (21 in force, 8 signed but not in force) - `tips/senegal_iia_navigator_tips.csv`: 15 treaties with investment provisions -..
+
+######## X4 IIA file data/raw/unctad_iia/senegal_iia_navigator_bits.csv
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/unctad_iia/senegal_iia_navigator_bits.csv
+--- 'AfCFTA.{0,80}Investment|Protocol on Investment.{0,80}': 0 hits
+--- 'Samoa.{0,80}': 0 hits
+--- 'Movement of Persons.{0,80}': 0 hits
+--- '29 BITs|21 .{0,20}in force|Total.{0,40}': 0 hits
+
+######## X4 IIA file data/raw/unctad_iia/tips/senegal_iia_navigator_tips.csv
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/unctad_iia/tips/senegal_iia_navigator_tips.csv
+--- 'AfCFTA.{0,80}Investment|Protocol on Investment.{0,80}': 1 hits
+   p-: ..,Termination date ACP - EU Samoa Agreement (2023),TIPs,Signed (not in force),EU (European Union),15/11/2023,, AfCFTA Protocol on Investment (2023),TIPs,Signed (not in force),,19/02/2023,, ECOWAS Common Investment Code (ECOWIC) (2019),TIPs,In force,,..
+--- 'Samoa.{0,80}': 1 hits
+   p-: ..Short title,Type,Status,Parties,Date of signature,Date of entry into force,Termination date ACP - EU Samoa Agreement (2023),TIPs,Signed (not in force),EU (European Union),15/11/2023,, AfCFTA Protocol on Investment (2023),TIPs,Signed (not in force),,19/02/2023,, ECOWAS Common Investment Code (ECO..
+--- 'Movement of Persons.{0,80}': 1 hits
+   p-: ..,03/06/1991,12/05/1994, OIC Investment Agreement (1981),TIPs,In force,,05/06/1981,02-1988, ECOWAS Protocol on Movement of Persons and Establishment (1979),TIPs,In force,,29/05/1979,08/04/1980, ECOWAS Treaty (1975),TIPs,Terminated,,28/05/1975,20/06/1975,23/08/1995 ..
+--- '29 BITs|21 .{0,20}in force|Total.{0,40}': 0 hits
+
+######## X5 TPR main: Mauritania ECOWAS withdrawal
+   FILE data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf
+--- 'Mauritania.{0,160}': 5 hits
+   p26: ..from 1 Janua ry 2008; the WAEMU member S tates are part of the "West Africa" group, which includes ECOWAS and Mauritania. In June 2014, one such EPA was signed by the West African States (except for Gambia, Mauritania and Nigeria), the ECOWAS and WAEMU Commissions on th e one hand, and the European Commission and EU Member States on the other.20 To enter into force, the EPA must be signe..
+   p55: ..Agreement are Cameroon, Central African Republic, Chad, Comoros, Congo, Equatorial Guinea, Gabon, Guinea, and Mauritania. Viewed at: http://www.oapi.int/index.php/en/aipo/etats-membres. 68 WTO document IP/Q/GAB/1, IP/Q2/GAB/1, IP/Q3/GAB/1, and IP/Q4/GAB/1 of 18 May 2004. 69 Annex VI to the revised Agreement states that geographical indication "means an indication that serves to identify ..
+
+######## X6 WTO RTA factual WAEMU: Mauritania
+   FILE data/raw/wto_docs/WTO_RTA_factual_presentation_WAEMU.pdf
+--- 'Mauritania.{0,160}': 0 hits
+
+######## X7 WTO RTA export data/raw/wto_rta/README.md
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/wto_rta/README.md
+--- 'Mauritania.{0,120}': 0 hits
+--- 'ECOWAS.{0,200}': 1 hits
+   p-: ..FTA), coverage, notification, signature and entry-into-force dates, status and current signatories. Note: the ECOWAS record still lists Burkina Faso, Mali and Niger as signatories. ..
+--- 'WAEMU.{0,200}': 0 hits
+--- 'African Continental.{0,200}': 0 hits
+--- 'West Africa.{0,200}': 0 hits
+
+######## X7 WTO RTA export data/raw/wto_rta/WTO_RTA_AllRTAs_export_2026-11-07.xlsx
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/wto_rta/WTO_RTA_AllRTAs_export_2026-11-07.xlsx
+--- 'Mauritania.{0,120}': 0 hits
+--- 'ECOWAS.{0,200}': 0 hits
+--- 'WAEMU.{0,200}': 0 hits
+--- 'African Continental.{0,200}': 0 hits
+--- 'West Africa.{0,200}': 0 hits
+
+######## X8 BCEAO chronology: Mauritanie, AES, CEDEAO
+   FILE data/raw/bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf
+--- 'Mauritanie.{0,160}': 11 hits
+   p35: .. mises en commun. 9 juin – Signature à Paris, entre la Côte d'Ivoire, le Dahomey, la Haute-Volta, le Mali, la Mauritanie, le Niger et le Sénégal, d'une Union Douanière de l'Afrique de l'Ouest (UDAO). 12 juin – Le Président de la Communauté (Charles de GAULLE) prend cinq décisions relatives à la monnaie, au régime des changes et au commerce extérieur, à la politique économique commune, au..
+   p39: ..S DE L'UMOA AFRIQUE ET MONDEEMISSION ET AUTRES ACTIVITES BANCAIRES 1960 1961 28 novembre – Indépendance de la Mauritanie. 10 janvier – Rapport des services de la BCEAO intitulé : « Des problèmes posés par une réforme des institutions monétaires ouest africaines ». 13 mars – Conférence monétaire ouest africaine à Paris. Les Ministres représentant les pays de l'ex-AOF et les représentants ..
+--- 'AES|Alliance des .tats du Sahel.{0,120}': 2 hits
+   p23: .. du Togo. L'équipe de la Direction Générale du nouvel établissement est constituée. Elle comprend MM. Pierre MAESTRACCI (Directeur Général Adjoint), Pierre SANNER (Directeur des Etudes Economiques), Michel DURAND (Directeur..
+   p124: ..tallation officielle du Gouverneur de la BCEAO Monsieur Jean- Claude Kassi BROU. 16 septembre – Création de l'Alliance des États du Sahel (AES) par le Burkina Faso, le Mali et le Niger. Octobre – Création d'un nouveau siège pour l'Afrique Subsaharienne au Conseil d'Administration du Fonds Monétaire International 19 janvier – Inauguration de l'Agence auxiliaire de l..
+--- '16 septembre 2023': 0 hits
+--- 'Guin.e-Bissau.{0,100}1997': 1 hits
+   p81: ..ES BANCAIRES 1996 10-11 mai – La Conférence des Chefs d'Etat, réunie à Ouagadougou décide de l'adhésion de la Guinée-Bissau à l'UMOA pour compter du 1er janvier 1997, lui laissant le temps de remplir avant cette date les préalables requis, notamment la réalisation de l'équil..
+
+######## X9 DESTA codebook depth rule
+   FILE data/raw/desta/t17_desta_codebook_02_00.pdf
+--- 'depth.{0,200}': 3 hits
+   p7: ..d have to correspond to the type of membership indicated in [typememb]. 4 [[page 7]] 3 Market Access [mar_typedepth] 1 Partial Scope Agreement 2 (full) Free Trade Agreement 3 Customs Union 4 Services Agreement 5 Framework Agreement; no specific provisions Explanation: Relies on the Hufbauer and WTO coding – if the two lists did not coincide, we acted as referee. If no code was available from either source, we coded based ..
+   p8: ..t (NT) obligation or schedules of commitments). The purpose here is to make a qualitative judgement about the depth of the services obligations. Note: It can be both general and specific. [ser_specific] Does this agreement include specific provisions stipulating the liberalization of trade in ser- vices? 0 No mention of services trade liberalization 1 Substantive provisions liberalizing trade in services Explanation: Code..
+--- 'seven|7 ': 20 hits
+   p2: ..15 6 Investments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17 7 Temporary Entry of Business Persons . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31 8 Intel..
+   p2: .. 6 Investments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17 7 Temporary Entry of Business Persons . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31 8 Intelle..
+
+######## X10 brief evidence data/clean/t16_brief_evidence.csv
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/clean/t16_brief_evidence.csv
+--- 'C11,.{0,300}': 1 hits
+   p-: .._cpf_fy20_24.pdf,quote present in raw file,The Dakar-Bamako railway line ceased operations in 2018,2026-11-07 C11,People,World Bank page population figure and Dakar concentration,WB-OV,"World Bank, Senegal country overview page (undated)",https://www.worldbank.org/en/country/senegal/overview,data/raw/worldbank/T1.6/wb_senegal_country_overview.html,quote present in raw file,"the country has a population of 18,032,473 people, nearly a quarter of whom live in the Dakar region (which accounts for only 0.3% of the country's..
+--- 'C15,.{0,300}': 2 hits
+   p-: ..raw file,"The traditional form of Sufi Islam, practiced by more than 90 percent of the population",2026-11-07 C15,People,French is the official language of the state and schools. Wolof is the main spoken language,WB-CPF20,"World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf,data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf,quote present in raw file,The Wolof language remains ..
+   p-: ..raw file,The Wolof language remains the dominant form of verbal communication among the population,2026-11-07 C15,People,French is the official language of the state and schools. Wolof is the main spoken language,WB-CPF20,"World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf,data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf,quote present in raw file,the state bureaucracy and t..
+--- 'C16,.{0,300}': 1 hits
+   p-: ..t in raw file,the state bureaucracy and the education system use French as their official language,2026-11-07 C16,Political system,"Constitution adopted January 2001, amended in 2009, 2012 and 2016",WTO-TPR17,"WTO Trade Policy Review WT/TPR/S/362, Annex 7 Senegal (14 Sep 2017)",https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf,data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf,quote present in raw file,"The Constitution of the Republic of Senegal was adopted in January 2001, and amended three times during th..
+--- 'C17,.{0,300}': 4 hits
+   p-: ..d in January 2001, and amended three times during the review period: in 2009, in 2012 and in 2016",2026-11-07 C17,Political system,"Executive is the President plus a government led by a Prime Minister. President elected directly by absolute majority, five-year term, two consecutive terms at most",WTO-TPR17,"WTO Trade Policy Review WT/TPR/S/362, Annex 7 Senegal (14 Sep 2017)",https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf,data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf,quote present in raw file,"Executi..
+   p-: ..ive power is vested in the President of the Republic, and the Government, led by a Prime Minister",2026-11-07 C17,Political system,"Executive is the President plus a government led by a Prime Minister. President elected directly by absolute majority, five-year term, two consecutive terms at most",WTO-TPR17,"WTO Trade Policy Review WT/TPR/S/362, Annex 7 Senegal (14 Sep 2017)",https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf,data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf,quote present in raw file,The Pres..
+--- 'C21,.{0,300}': 2 hits
+   p-: ..,quote present in raw file,"Senegal is organized into 14 regions, subdivided into 45 départements",2026-11-07 C21,Political system,"Presidents since 1960, no military coup, multi-party democracy since 1976",WB-CPF20,"World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf,data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf,quote present in raw file,"Leopold Sedar Senghor (1960–1980..
+   p-: ..or (1960–1980), Abdou Diouf (1981–2000), Abdoulaye Wade (2000–2012) and Macky Sall (2012-present)",2026-11-07 C21,Political system,"Presidents since 1960, no military coup, multi-party democracy since 1976",WB-CPF20,"World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf,data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf,quote present in raw file,It never experienced a military c..
+--- 'C23,.{0,300}': 3 hits
+   p-: ..he country has experienced three peaceful political transitions since gaining independence in 1960,2026-11-07 C23,Political system,"Senegal is in WAEMU and ECOWAS, so the BCEAO sets monetary and exchange rate policy. The BCEAO is based in Dakar",WTO-TPR17,"WTO Trade Policy Review WT/TPR/S/362, Annex 7 Senegal (14 Sep 2017)",https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf,data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf,quote present in raw file,"Senegal is a member of both the West African Economic and M..
+   p-: ..monetary and foreign exchange policies are set by the Central Bank of West African States (BCEAO)",2026-11-07 C23,Political system,"Senegal is in WAEMU and ECOWAS, so the BCEAO sets monetary and exchange rate policy. The BCEAO is based in Dakar",BCEAO-CFA,"BCEAO, Histoire du franc CFA (web page)",https://www.bceao.int/fr/content/histoire-du-franc-cfa,data/raw/bceao/T1.6/bceao_histoire_du_franc_cfa.html,quote present in raw file,dont le siège est fixé à Dakar,2026-11-07 C23,Political system,"Senegal is in WAEMU and ECOW..
+--- 'C03,.{0,300}': 2 hits
+   p-: ..nk/T1.6/wb_senegal_country_overview.html,quote present in raw file,With a tropical and dry climate,2026-11-07 C03,Geography,"Mauritania is north, Mali east, Guinea and Guinea-Bissau south. The Gambia is an enclave along the Gambia River",WTO-TPR03,"WTO Trade Policy Review WT/TPR/S/119, Senegal, Chapter I (2003)",https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc,data/raw/wto/T1.6/wto_tpr_s119_ch1_senegal_2003.doc,quote present in raw file,"It has borders with Mauritania to the north, Mali to the east, and Guinea a..
+   p-: ..borders with Mauritania to the north, Mali to the east, and Guinea and Guinea-Bissau to the south",2026-11-07 C03,Geography,"Mauritania is north, Mali east, Guinea and Guinea-Bissau south. The Gambia is an enclave along the Gambia River",WTO-TPR03,"WTO Trade Policy Review WT/TPR/S/119, Senegal, Chapter I (2003)",https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc,data/raw/wto/T1.6/wto_tpr_s119_ch1_senegal_2003.doc,quote present in raw file,"Gambia forms an enclave 24 to 50 km wide, covering some 470 km on each side..
+--- 'C05,.{0,300}': 2 hits
+   p-: ..ote present in raw file,Senegal also shares a maritime border with the island nation of Cabo Verde,2026-11-07 C05,Geography,"About 700 km of coastline, EEZ of 180,000 km2, three main rivers",WTO-TPR03,"WTO Trade Policy Review WT/TPR/S/119, Senegal, Chapter I (2003)",https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc,data/raw/wto/T1.6/wto_tpr_s119_ch1_senegal_2003.doc,quote present in raw file,"Senegal has 700 kilometres of coastline and its exclusive economic zone (EEZ) covers 180,000 km2",2026-11-07 C05,Geography..
+   p-: .."Senegal has 700 kilometres of coastline and its exclusive economic zone (EEZ) covers 180,000 km2",2026-11-07 C05,Geography,"About 700 km of coastline, EEZ of 180,000 km2, three main rivers",WTO-TPR03,"WTO Trade Policy Review WT/TPR/S/119, Senegal, Chapter I (2003)",https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc,data/raw/wto/T1.6/wto_tpr_s119_ch1_senegal_2003.doc,quote present in raw file,"the Senegal River (1,700 km), the Gambia River (750 km) and the Casamance (300 km)",2026-11-07 C06,Geography,"Other area f..
+--- 'C01,.{0,300}': 1 hits
+   p-: ..claim_id,brief_section,claim,source_code,source_name,source_url,raw_file,check,quote,retrieved C01,Geography,"Senegal is at the westernmost point of Africa, on the Atlantic, in the Sahel",WB-CPF20,"World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf,data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf,quote present in raw file,Located on the Atlantic Ocean at the ..
+--- 'C09,.{0,300}': 1 hits
+   p-: ..a/raw/worldbank/T1.6/wb_ieg_cae_2006.pdf,quote present in raw file,Dakar was one of the best ports,2026-11-07 C09,Geography,Senegal is close to European and North American markets and a gateway for landlocked West African countries,WB-CPF20,"World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf,data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf,quote present in raw file,places i..
+--- 'C02,.{0,300}': 2 hits
+   p-: ..present in raw file,Located on the Atlantic Ocean at the westernmost point of Africa and the Sahel,2026-11-07 C02,Geography,"Land neighbours are Mauritania, Mali, Guinea, The Gambia and Guinea-Bissau. Climate is tropical and dry",WB-OV,"World Bank, Senegal country overview page (undated)",https://www.worldbank.org/en/country/senegal/overview,data/raw/worldbank/T1.6/wb_senegal_country_overview.html,quote present in raw file,"Senegal is bordered by Mauritania, Mali, Guinea, The Gambia, and Guinea-Bissau",2026-11-07 C02,G..
+   p-: ..esent in raw file,"Senegal is bordered by Mauritania, Mali, Guinea, The Gambia, and Guinea-Bissau",2026-11-07 C02,Geography,"Land neighbours are Mauritania, Mali, Guinea, The Gambia and Guinea-Bissau. Climate is tropical and dry",WB-OV,"World Bank, Senegal country overview page (undated)",https://www.worldbank.org/en/country/senegal/overview,data/raw/worldbank/T1.6/wb_senegal_country_overview.html,quote present in raw file,With a tropical and dry climate,2026-11-07 C03,Geography,"Mauritania is north, Mali east, Guinea ..
+--- 'C04,.{0,300}': 3 hits
+   p-: ..enclave 24 to 50 km wide, covering some 470 km on each side of the Gambia River up to its estuary",2026-11-07 C04,Geography,Senegal shares a sea border with Cabo Verde,WB-CPF20,"World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf,data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf,quote present in raw file,Senegal also shares a maritime border with the island nation of Cabo Ver..
+   p-: ..rcent per year,2026-11-07 C46,Phase 4,"HIPC decision point June 2000, completion point 2004, MDRI 2005",WB-HIPC04,"IMF and IDA, Senegal Enhanced HIPC Initiative Completion Point Document (26 Mar 2004)",https://documents.worldbank.org/curated/en/689861583773296443/pdf/Senegal-Enhanced-Heavily-Indebted-Poor-Countries-HIPC-Debt-Initiative.pdf,data/raw/worldbank/T1.6/wb_hipc_completion_point_2004.pdf,quote present in raw file,"In June 2000, the Executive Boards of the IDA and the IMF agreed that Senegal had met the conditi..
+
+######## X10 brief evidence data/clean/t16_brief_evidence.csv
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/clean/t16_brief_evidence.csv
+--- 'C11,.{0,300}': 1 hits
+   p-: .._cpf_fy20_24.pdf,quote present in raw file,The Dakar-Bamako railway line ceased operations in 2018,2026-11-07 C11,People,World Bank page population figure and Dakar concentration,WB-OV,"World Bank, Senegal country overview page (undated)",https://www.worldbank.org/en/country/senegal/overview,data/raw/worldbank/T1.6/wb_senegal_country_overview.html,quote present in raw file,"the country has a population of 18,032,473 people, nearly a quarter of whom live in the Dakar region (which accounts for only 0.3% of the country's..
+--- 'C15,.{0,300}': 2 hits
+   p-: ..raw file,"The traditional form of Sufi Islam, practiced by more than 90 percent of the population",2026-11-07 C15,People,French is the official language of the state and schools. Wolof is the main spoken language,WB-CPF20,"World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf,data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf,quote present in raw file,The Wolof language remains ..
+   p-: ..raw file,The Wolof language remains the dominant form of verbal communication among the population,2026-11-07 C15,People,French is the official language of the state and schools. Wolof is the main spoken language,WB-CPF20,"World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf,data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf,quote present in raw file,the state bureaucracy and t..
+--- 'C16,.{0,300}': 1 hits
+   p-: ..t in raw file,the state bureaucracy and the education system use French as their official language,2026-11-07 C16,Political system,"Constitution adopted January 2001, amended in 2009, 2012 and 2016",WTO-TPR17,"WTO Trade Policy Review WT/TPR/S/362, Annex 7 Senegal (14 Sep 2017)",https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf,data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf,quote present in raw file,"The Constitution of the Republic of Senegal was adopted in January 2001, and amended three times during th..
+--- 'C17,.{0,300}': 4 hits
+   p-: ..d in January 2001, and amended three times during the review period: in 2009, in 2012 and in 2016",2026-11-07 C17,Political system,"Executive is the President plus a government led by a Prime Minister. President elected directly by absolute majority, five-year term, two consecutive terms at most",WTO-TPR17,"WTO Trade Policy Review WT/TPR/S/362, Annex 7 Senegal (14 Sep 2017)",https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf,data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf,quote present in raw file,"Executi..
+   p-: ..ive power is vested in the President of the Republic, and the Government, led by a Prime Minister",2026-11-07 C17,Political system,"Executive is the President plus a government led by a Prime Minister. President elected directly by absolute majority, five-year term, two consecutive terms at most",WTO-TPR17,"WTO Trade Policy Review WT/TPR/S/362, Annex 7 Senegal (14 Sep 2017)",https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf,data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf,quote present in raw file,The Pres..
+--- 'C21,.{0,300}': 2 hits
+   p-: ..,quote present in raw file,"Senegal is organized into 14 regions, subdivided into 45 départements",2026-11-07 C21,Political system,"Presidents since 1960, no military coup, multi-party democracy since 1976",WB-CPF20,"World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf,data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf,quote present in raw file,"Leopold Sedar Senghor (1960–1980..
+   p-: ..or (1960–1980), Abdou Diouf (1981–2000), Abdoulaye Wade (2000–2012) and Macky Sall (2012-present)",2026-11-07 C21,Political system,"Presidents since 1960, no military coup, multi-party democracy since 1976",WB-CPF20,"World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf,data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf,quote present in raw file,It never experienced a military c..
+--- 'C23,.{0,300}': 3 hits
+   p-: ..he country has experienced three peaceful political transitions since gaining independence in 1960,2026-11-07 C23,Political system,"Senegal is in WAEMU and ECOWAS, so the BCEAO sets monetary and exchange rate policy. The BCEAO is based in Dakar",WTO-TPR17,"WTO Trade Policy Review WT/TPR/S/362, Annex 7 Senegal (14 Sep 2017)",https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf,data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf,quote present in raw file,"Senegal is a member of both the West African Economic and M..
+   p-: ..monetary and foreign exchange policies are set by the Central Bank of West African States (BCEAO)",2026-11-07 C23,Political system,"Senegal is in WAEMU and ECOWAS, so the BCEAO sets monetary and exchange rate policy. The BCEAO is based in Dakar",BCEAO-CFA,"BCEAO, Histoire du franc CFA (web page)",https://www.bceao.int/fr/content/histoire-du-franc-cfa,data/raw/bceao/T1.6/bceao_histoire_du_franc_cfa.html,quote present in raw file,dont le siège est fixé à Dakar,2026-11-07 C23,Political system,"Senegal is in WAEMU and ECOW..
+--- 'C03,.{0,300}': 2 hits
+   p-: ..nk/T1.6/wb_senegal_country_overview.html,quote present in raw file,With a tropical and dry climate,2026-11-07 C03,Geography,"Mauritania is north, Mali east, Guinea and Guinea-Bissau south. The Gambia is an enclave along the Gambia River",WTO-TPR03,"WTO Trade Policy Review WT/TPR/S/119, Senegal, Chapter I (2003)",https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc,data/raw/wto/T1.6/wto_tpr_s119_ch1_senegal_2003.doc,quote present in raw file,"It has borders with Mauritania to the north, Mali to the east, and Guinea a..
+   p-: ..borders with Mauritania to the north, Mali to the east, and Guinea and Guinea-Bissau to the south",2026-11-07 C03,Geography,"Mauritania is north, Mali east, Guinea and Guinea-Bissau south. The Gambia is an enclave along the Gambia River",WTO-TPR03,"WTO Trade Policy Review WT/TPR/S/119, Senegal, Chapter I (2003)",https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc,data/raw/wto/T1.6/wto_tpr_s119_ch1_senegal_2003.doc,quote present in raw file,"Gambia forms an enclave 24 to 50 km wide, covering some 470 km on each side..
+--- 'C05,.{0,300}': 2 hits
+   p-: ..ote present in raw file,Senegal also shares a maritime border with the island nation of Cabo Verde,2026-11-07 C05,Geography,"About 700 km of coastline, EEZ of 180,000 km2, three main rivers",WTO-TPR03,"WTO Trade Policy Review WT/TPR/S/119, Senegal, Chapter I (2003)",https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc,data/raw/wto/T1.6/wto_tpr_s119_ch1_senegal_2003.doc,quote present in raw file,"Senegal has 700 kilometres of coastline and its exclusive economic zone (EEZ) covers 180,000 km2",2026-11-07 C05,Geography..
+   p-: .."Senegal has 700 kilometres of coastline and its exclusive economic zone (EEZ) covers 180,000 km2",2026-11-07 C05,Geography,"About 700 km of coastline, EEZ of 180,000 km2, three main rivers",WTO-TPR03,"WTO Trade Policy Review WT/TPR/S/119, Senegal, Chapter I (2003)",https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc,data/raw/wto/T1.6/wto_tpr_s119_ch1_senegal_2003.doc,quote present in raw file,"the Senegal River (1,700 km), the Gambia River (750 km) and the Casamance (300 km)",2026-11-07 C06,Geography,"Other area f..
+--- 'C01,.{0,300}': 1 hits
+   p-: ..claim_id,brief_section,claim,source_code,source_name,source_url,raw_file,check,quote,retrieved C01,Geography,"Senegal is at the westernmost point of Africa, on the Atlantic, in the Sahel",WB-CPF20,"World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf,data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf,quote present in raw file,Located on the Atlantic Ocean at the ..
+--- 'C09,.{0,300}': 1 hits
+   p-: ..a/raw/worldbank/T1.6/wb_ieg_cae_2006.pdf,quote present in raw file,Dakar was one of the best ports,2026-11-07 C09,Geography,Senegal is close to European and North American markets and a gateway for landlocked West African countries,WB-CPF20,"World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf,data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf,quote present in raw file,places i..
+--- 'C02,.{0,300}': 2 hits
+   p-: ..present in raw file,Located on the Atlantic Ocean at the westernmost point of Africa and the Sahel,2026-11-07 C02,Geography,"Land neighbours are Mauritania, Mali, Guinea, The Gambia and Guinea-Bissau. Climate is tropical and dry",WB-OV,"World Bank, Senegal country overview page (undated)",https://www.worldbank.org/en/country/senegal/overview,data/raw/worldbank/T1.6/wb_senegal_country_overview.html,quote present in raw file,"Senegal is bordered by Mauritania, Mali, Guinea, The Gambia, and Guinea-Bissau",2026-11-07 C02,G..
+   p-: ..esent in raw file,"Senegal is bordered by Mauritania, Mali, Guinea, The Gambia, and Guinea-Bissau",2026-11-07 C02,Geography,"Land neighbours are Mauritania, Mali, Guinea, The Gambia and Guinea-Bissau. Climate is tropical and dry",WB-OV,"World Bank, Senegal country overview page (undated)",https://www.worldbank.org/en/country/senegal/overview,data/raw/worldbank/T1.6/wb_senegal_country_overview.html,quote present in raw file,With a tropical and dry climate,2026-11-07 C03,Geography,"Mauritania is north, Mali east, Guinea ..
+--- 'C04,.{0,300}': 3 hits
+   p-: ..enclave 24 to 50 km wide, covering some 470 km on each side of the Gambia River up to its estuary",2026-11-07 C04,Geography,Senegal shares a sea border with Cabo Verde,WB-CPF20,"World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf,data/raw/worldbank/T1.6/wb_cpf_fy20_24.pdf,quote present in raw file,Senegal also shares a maritime border with the island nation of Cabo Ver..
+   p-: ..rcent per year,2026-11-07 C46,Phase 4,"HIPC decision point June 2000, completion point 2004, MDRI 2005",WB-HIPC04,"IMF and IDA, Senegal Enhanced HIPC Initiative Completion Point Document (26 Mar 2004)",https://documents.worldbank.org/curated/en/689861583773296443/pdf/Senegal-Enhanced-Heavily-Indebted-Poor-Countries-HIPC-Debt-Initiative.pdf,data/raw/worldbank/T1.6/wb_hipc_completion_point_2004.pdf,quote present in raw file,"In June 2000, the Executive Boards of the IDA and the IMF agreed that Senegal had met the conditi..
+
+######## X11 timeline events data/clean/t16_timeline_events.csv
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/clean/t16_timeline_events.csv
+--- 'MDRI.{0,300}': 1 hits
+   p-: ..of the enhanced HIPC debt relief initiative in 2004, after qualifying in June 2000. Multilateral debt relief (MDRI) follows in 2005. External debt falls from 35% of GNI in 2005 to 17% in 2006.",IMF-PR0478 | WB-CAE06 | WB-HIPC04 | WB-PER12 | WDI,"IMF Press Release No. 04/78, 19 Apr 2004 | World Bank IEG, Senegal Country Assistance Evaluation (2006) | IMF and IDA, Senegal Enhanced HIPC Initiative Completion Point Document (26 Mar 2004) | World Bank, Senegal Public Expenditure Review (June 2012, French) | World Bank WDI A..
+--- 'E04.{0,400}': 1 hits
+   p-: ..e parity of the CFAF from 1FF = 50CFAF | The devaluation was followed by a range of measures",2026-11-07,True E04,core,2004-04,month,2004,HIPC debt relief completed (2004),"Senegal reaches the completion point of the enhanced HIPC debt relief initiative in 2004, after qualifying in June 2000. Multilateral debt relief (MDRI) follows in 2005. External debt falls from 35% of GNI in 2005 to 17% in 2006.",IMF-PR0478 | WB-CAE06 | WB-HIPC04 | WB-PER12 | WDI,"IMF Press Release No. 04/78, 19 Apr 2004 | World Bank IEG, Senegal Country Assistance Evaluation (2006) | IMF and IDA, Senegal Enhanced HIPC Initiative Completion Poin..
+--- 'E02.{0,400}': 1 hits
+   p-: ..ira le 4 avril comme date d'indépendance | since gaining its independence from France in 1960,2026-11-07,True E02,core,1980-12-18,day,1980,First structural adjustment loan (1980),"After bad harvests and the 1979 oil price rise, the World Bank approves Senegal's first structural adjustment loan and credit. It is the first support of this kind for a West African country.",WB-SAL80 | WB-IEG89 | WB-PROJ,"World Bank News Release No. 81/39, 22 Dec 1980 | World Bank OED, The World Bank and Senegal, 1960-87 (1989) | World Bank Projects API, Senegal projects","https://documents.worldbank.org/curated/en/882201603900528809/pdf..
+--- 'E01.{0,400}': 1 hits
+   p-: ..cription,source_codes,source_names,source_urls,raw_files,evidence_quotes,retrieved,evidence_checked_by_script E01,core,1960,year,1960,Independence (1960),"Senegal becomes independent from France in 1960, first inside the Mali Federation (20 June) and on its own after the federation breaks up (20 August). It keeps 4 April as its independence day.",BCEAO-CHRONO | WB-CPF20,"BCEAO, Chronologie des evenements marquants de l'histoire de la BCEAO et de l'UMOA (Oct 2025 ed.) | World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C..
+--- 'Mali Federation.{0,200}': 1 hits
+   p-: ..01,core,1960,year,1960,Independence (1960),"Senegal becomes independent from France in 1960, first inside the Mali Federation (20 June) and on its own after the federation breaks up (20 August). It keeps 4 April as its independence day.",BCEAO-CHRONO | WB-CPF20,"BCEAO, Chronologie des evenements marquants de l'histoire de la BCEAO et de l'UMOA (Oct 2025 ed.) | World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)",..
+--- 'LNG.{0,300}': 1 hits
+   p-: ..NY.GDP.MKTP.KD.ZG.json,as seen during the COVID-19 pandemic,2026-11-07,True E12,optional,2025,year,2025,First LNG exports (2025),The first well of the offshore GTA gas field opens on 31 December 2024 and Senegal ships its first liquefied natural gas in 2025. GTA straddles the sea border with Mauritania.,BCEAO-BDP24 | BCEAO-RPM2603 | WB-SEU24 | WB-CPF20,"BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (posted Sep 2026) | BCEAO, Rapport sur la politique monetaire dans l'UMOA, Mars 2026 | Worl..
+
+######## X12 IMF PR24/226 approval date
+   FILE data/raw/imf/press/pr24226_2024-06-18_2nd-reviews-mission-senegal.html
+--- 'June 26, 2023': 1 hits
+   p-: .. million (about US$320 million). The EFF/ECF and RSF arrangements were approved by the IMF Executive Board on June 26, 2023. End-of-mission statement summarizes preliminary findings; staff will prepare a report for the IMF's Executiv..
+--- 'approved': 1 hits
+   p-: ..ainability Facility (RSF) of SDR 242.70 million (about US$320 million). The EFF/ECF and RSF arrangements were approved by the IMF Executive Board on June 26, 2023. End-of-mission statement summarizes preliminary findings; staff ..
+
+######## X13 IMF CR23/435 delay
+   FILE data/raw/imf/country-reports/CR23-435_2023-12_senegal_first-reviews.pdf
+--- 'expected to be delayed': 1 hits
+   p12: ..Figure 4. Implications of the Revised Hydrocarbon Production Profile on the Macro Framework Oil production is expected to be delayed in the Sangomar field…. …as well as in the GTA field…. …reducing oil revenue in 2024-25… …and lowering oil an..
+--- 'second half of 2024|mid-2024|2024': 233 hits
+   p2: ..under the RSF is advancing as planned, supporting Senegal’s effort to build resilience to climate change. The 2024 budget law approved by the National Assembly, aligns with the agreed- upon deficit target of 3.9 percent of G..
+   p3: ..d a gradual phasing out of untargeted energy subsidies with a commitment to limit them to 1 percent of GDP in 2024. Medium-term growth prospects appear more favorable with the oil and gas production set to start in mid-2024,..
+
+######## X14 IMF PR26/282 envelope
+   FILE data/raw/imf_country_reports/imf_pr26282_senegal_sla_ecf_2026-09-01.txt
+--- '2\\.2 billion': 1 hits
+   p-: ..osed arrangement: 36-month arrangement under The Extended Credit Facility (ECF). Financial envelope: about US$2.2 billion (SDR 1,537.1 million, or 475 percent of quota). Program period: 2026–29. The IMF-supported program is expecte..
+--- '36.month': 1 hits
+   p-: ..e necessary financing assurances from Senegal's partners. Program design and financials Proposed arrangement: 36-month arrangement under The Extended Credit Facility (ECF). Financial envelope: about US$2.2 billion (SDR 1,537.1 m..
+--- 'staff-level agreement': 3 hits
+   p-: ..IMF Reaches Staff-Level Agreement on an Extended Credit Facility Arrangement with Senegal IMF News, September 1, 2026 Source details Canonical ..
+   p-: ..Credit Facility Arrangement with Senegal IMF News, September 1, 2026 Source details Canonical URL IMF Reaches Staff-Level Agreement on an Extended Credit Facility Arrangement with Senegal Other formats Markdown version Structured JSON versio..
+
+######## X15 WB MPO 2026 data/raw/worldbank/docs/WB_MPO_Senegal_April2026.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/worldbank/docs/WB_MPO_Senegal_April2026.pdf
+--- 'already at capacity.{0,120}': 1 hits
+   p2: .. forecasted to slow to 2.2 percent in 2026 and average 2.8 percent over 2027–2028, as hydrocarbon production, already at capacity, eases from its 2025 peak and fiscal consolida- tion weighs on domestic activity. Inflation is expected to average 2.4 percent in 2026–2028, reflecting global food and energy infla- tion spillovers from the conflict in the Middle..
+--- 'Senegal.{0,60}2\\.2': 0 hits
+--- '118\\.9|118\\.2': 3 hits
+   p2: ..ned by tax administration efficiency improvements. Cen- tral government debt is estimated to have declined to 118.9 per- cent of GDP in 2025, from 122.7 percent in 2024. Supported by higher labor incomes from the agricultural..
+   p2: ..-14.8 -13.4 -8.1 -6.7 -4.9 -4.0 Revenues (% of GDP) 20.7 20.1 21.5 22.1 22.4 22.9 Debt (% of GDP) 111.0 122.7 118.9 118.7 119.3 118.2 Primary balance (% of GDP) -11.4 -9.3 -3.2 -1.5 0.5 1.8 International poverty rate ($3.00 i..
+--- '6\\.2 percent|6\\.2%|-6\\.2|6\\.2 ': 5 hits
+   p1: ..ulture. Low inflation at 1.4 percent and the rebound in agriculture are estimated to have reduced poverty to 36.2 percent. The fiscal deficit de- clined sharply to 8.1 percent of GDP supported by GDP growth. Senegal’s economic outl..
+   p2: ..or incomes from the agricultural rebound, poverty is estimated to have declined from 37.7 percent in 2024 to 36.2 percent in 2025 (measured at the US$4.20/day, 2021 PPP threshold), equivalent to 6.9 million Senegalese. The current ..
+
+######## X15 WB MPO 2026 data/raw/worldbank/T1.6/wb_mpo_ssa_2026_04.pdf
+   FILE /Users/caydenkhullar/Projects/ec391-senegal-app/data/raw/worldbank/T1.6/wb_mpo_ssa_2026_04.pdf
+--- 'already at capacity.{0,120}': 1 hits
+   p77: .. forecasted to slow to 2.2 percent in 2026 and average 2.8 percent over 2027–2028, as hydrocarbon production, already at capacity, eases from its 2025 peak and fiscal consolida- tion weighs on domestic activity. Inflation is expected to average 2.4 percent in 2026–2028, reflecting global food and energy infla- tion spillovers from the conflict in the Middle..
+--- 'Senegal.{0,60}2\\.2': 0 hits
+--- '118\\.9|118\\.2': 3 hits
+   p77: ..ned by tax administration efficiency improvements. Cen- tral government debt is estimated to have declined to 118.9 per- cent of GDP in 2025, from 122.7 percent in 2024. Supported by higher labor incomes from the agricultural..
+   p77: ..-14.8 -13.4 -8.1 -6.7 -4.9 -4.0 Revenues (% of GDP) 20.7 20.1 21.5 22.1 22.4 22.9 Debt (% of GDP) 111.0 122.7 118.9 118.7 119.3 118.2 Primary balance (% of GDP) -11.4 -9.3 -3.2 -1.5 0.5 1.8 International poverty rate ($3.00 i..
+--- '6\\.2 percent|6\\.2%|-6\\.2|6\\.2 ': 67 hits
+   p7: ...4 4.3 6.9 7.8 Real GDP growth, at constant factor prices 6.3 7.5 8.1 7.0 7.2 7.3 Agriculture 5.1 5.9 6.0 6.1 6.2 6.2 Industry 7.3 9.7 9.7 9.4 9.6 9.5 Services 6.6 7.5 8.7 6.6 6.8 7.0 Employment rate (% of working-age popula..
+   p7: ...3 6.9 7.8 Real GDP growth, at constant factor prices 6.3 7.5 8.1 7.0 7.2 7.3 Agriculture 5.1 5.9 6.0 6.1 6.2 6.2 Industry 7.3 9.7 9.7 9.4 9.6 9.5 Services 6.6 7.5 8.7 6.6 6.8 7.0 Employment rate (% of working-age population..
+
+DONE

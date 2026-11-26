@@ -1,0 +1,81 @@
+where,what,shown,derived,raw,match,note
+s2-wgi-ranks/home/s2-index-ranks,WGI Voice and Accountability 2025 row (10 cells),0.16 | 60.7 | 44.4 | 95 of 208 | 9 of 48 | 12 of 47 | 18 of 48 | 7 of 48 | 35 of 48,0.16 | 60.7 | 44.4 | 95 of 208 | 9 of 48 | 12 of 47 | 18 of 48 | 7 of 48 | 35 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,score-rank 95 of 208; SSA n with score 48
+s2-wgi-ranks/home/s2-index-ranks,WGI Political Stability 2025 row (10 cells),-0.17 | 62.7 | 54.2 | 137 of 215 | 16 of 48 | 19 of 47 | 29 of 48 | 9 of 48 | 48 of 48,-0.17 | 62.7 | 54.2 | 137 of 215 | 16 of 48 | 19 of 47 | 29 of 48 | 9 of 48 | 48 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,score-rank 137 of 215; SSA n with score 48
+s2-wgi-ranks/home/s2-index-ranks,WGI Government Effectiveness 2025 row (10 cells),0.25 | 57.5 | 38.1 | 89 of 213 | 6 of 48 | 10 of 47 | 12 of 48 | 7 of 48 | 41 of 48,0.25 | 57.5 | 38.1 | 89 of 213 | 6 of 48 | 10 of 47 | 12 of 48 | 7 of 48 | 41 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,score-rank 89 of 213; SSA n with score 48
+s2-wgi-ranks/home/s2-index-ranks,WGI Regulatory Quality 2025 row (10 cells),-0.26 | 51.0 | 43.2 | 124 of 213 | 10 of 48 | 8 of 47 | 8 of 48 | 9 of 48 | 30 of 48,-0.26 | 51.0 | 43.2 | 124 of 213 | 10 of 48 | 8 of 47 | 8 of 48 | 9 of 48 | 30 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,score-rank 124 of 213; SSA n with score 48
+s2-wgi-ranks/home/s2-index-ranks,WGI Rule of Law 2025 row (10 cells),-0.19 | 55.5 | 45.5 | 119 of 215 | 10 of 48 | 7 of 47 | 17 of 48 | 8 of 48 | 34 of 48,-0.19 | 55.5 | 45.5 | 119 of 215 | 10 of 48 | 7 of 47 | 17 of 48 | 8 of 48 | 34 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,score-rank 119 of 215; SSA n with score 48
+s2-wgi-ranks/home/s2-index-ranks,WGI Control of Corruption 2025 row (10 cells),0.15 | 51.1 | 34.1 | 88 of 215 | 6 of 48 | 8 of 47 | 13 of 48 | 9 of 48 | 28 of 48,0.15 | 51.1 | 34.1 | 88 of 215 | 6 of 48 | 8 of 47 | 13 of 48 | 9 of 48 | 28 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,score-rank 88 of 215; SSA n with score 48
+s2-wgi-radar,radar values (96) checked,96 values,see any MISMATCH rows,wgi xlsx,match,
+s2-wgi-radar,dimensions above SSA average,6 of 6,6,wgi xlsx,match,
+s2-wgi-radar,"ge SEN above CIV, GHA, MLI",yes,"{'SEN': np.float64(57.5), 'CIV': np.float64(47.1), 'GHA': np.float64(55.1), 'MLI': np.float64(24.3)}",wgi xlsx,match,
+s2-wgi-radar,"cc SEN above CIV, GHA, MLI",yes,"{'SEN': np.float64(51.1), 'CIV': np.float64(42.5), 'GHA': np.float64(45.8), 'MLI': np.float64(29.1)}",wgi xlsx,match,
+s2.md,"Ghana ranks above SEN on VA, PV, RQ, RL",yes,True,wgi xlsx,match,
+s2-wgi-rule-of-law,RL score lines (336 values),336 values,0 differ,wgi xlsx,match,[]
+s2-wgi-rule-of-law,RL SSA rank 2005 / 2025 / best year,7 of 47 / 10 of 48 / 2005,7 of 47 / 10 of 48 / 2005 (7 of 47),wgi xlsx,match,"{2005: '7 of 47', 2006: '12 of 47', 2007: '11 of 47', 2008: '11 of 47', 2009: '12 of 47', 2010: '12 of 47', 2011: '11 of 48', 2012: '9 of 48', 2013: '9 of 48', 2014: '9 of 48', 2015: '9 of 48', 2016: '8 of 48', 2017: '8 of 48', 2018: '9 of 48', 2019: '8 of 48', 2020: '9 of 48', 2021: '9 of 48', 2022: '9 of 48', 2023: '10 of 48', 2024: '10 of 48', 2025: '10 of 48'}"
+s2-wgi-ranks,regional rank improved since 2005,"4 of 6: VA, PV, GE, CC","['Voice and Accountability', 'Political Stability', 'Government Effectiveness', 'Control of Corruption']",wgi xlsx,match,
+s2-cpi-ranks,CPI table 2012-2025 (98 cells),14 rows,0 rows differ,data/raw/ti_cpi/CPI2025_Results.xlsx (CPI Historical),match,[]
+s2-cpi-ranks,"our ranks = TI published ranks, all years",0 differences,0 years differ [],CPI Historical,match,
+s2-cpi-trend,number of countries 2012-2025 range,168 to 182,168 to 182,CPI Historical,match,"{2012: 176, 2013: 177, 2014: 175, 2015: 168, 2016: 176, 2017: 180, 2018: 180, 2019: 180, 2020: 180, 2021: 180, 2022: 180, 2023: 180, 2024: 180, 2025: 182}"
+s2-cpi-trend,SEN 2025 CI,44.1 to 47.9,44.07494 to 47.92506,CPI Historical,match,
+s2.md,"reached 44 by 2015, 43 to 46 since",44; 43-46,44; 43-46,CPI Historical,match,
+s2-cpi-trend/takeaways,CIV CPI 2025,43; 10 of 48,43; 10 of 48,CPI Historical,match,
+s2-cpi-trend/takeaways,GHA CPI 2025,43; 10 of 48,43; 10 of 48,CPI Historical,match,
+s2-cpi-trend/takeaways,MLI CPI 2025,28; 27 of 48,28; 27 of 48,CPI Historical,match,
+s2-cpi-trend,CPI lines (224 values),224 values,0 differ,CPI Historical,match,[]
+s2-lpi-ranks/home,LPI 2018 Overall LPI row,2.25 | 2.45 | 141 of 160 | 28 of 39 | 2 of 39 | 13 of 39 | 10 of 39,2.25 | 2.45 | 137 of 156 | 27 of 38 | 2 of 38 | 13 of 38 | 10 of 38,data/raw/lpi/LP.LPI.OVRL.XQ_source66.json,MISMATCH,
+s2-lpi-ranks/home,LPI 2018 Customs row,2.17 | 2.27 | 130 of 160 | 23 of 39 | 2 of 39 | 11 of 39 | 24 of 39,2.17 | 2.26 | 126 of 156 | 22 of 38 | 2 of 38 | 11 of 38 | 23 of 38,data/raw/lpi/LP.LPI.CUST.XQ_source66.json,MISMATCH,
+s2-lpi-ranks/home,LPI 2018 Infrastructure row,2.22 | 2.20 | 118 of 160 | 18 of 39 | 2 of 39 | 9 of 39 | 14 of 39,2.22 | 2.21 | 116 of 156 | 18 of 38 | 2 of 38 | 9 of 38 | 14 of 38,data/raw/lpi/LP.LPI.INFR.XQ_source66.json,MISMATCH,
+s2-lpi-ranks/home,LPI 2018 International shipments row,2.36 | 2.52 | 128 of 160 | 25 of 39 | 3 of 39 | 18 of 39 | 12 of 39,2.36 | 2.53 | 125 of 156 | 24 of 38 | 3 of 38 | 18 of 38 | 12 of 38,data/raw/lpi/LP.LPI.ITRN.XQ_source66.json,MISMATCH,
+s2-lpi-ranks/home,LPI 2018 Logistics competence row,2.11 | 2.39 | 149 of 160 | 32 of 39 | 1 of 39 | 10 of 39 | 17 of 39,2.11 | 2.39 | 145 of 156 | 31 of 38 | 1 of 38 | 10 of 38 | 16 of 38,data/raw/lpi/LP.LPI.LOGS.XQ_source66.json,MISMATCH,
+s2-lpi-ranks/home,LPI 2018 Tracking and tracing row,2.11 | 2.50 | 150 of 160 | 33 of 39 | 2 of 39 | 16 of 39 | 3 of 39,2.11 | 2.50 | 146 of 156 | 32 of 38 | 2 of 38 | 16 of 38 | 3 of 38,data/raw/lpi/LP.LPI.TRAC.XQ_source66.json,MISMATCH,
+s2-lpi-ranks/home,LPI 2018 Timeliness row,2.52 | 2.77 | 145 of 160 | 31 of 39 | 5 of 39 | 16 of 39 | 18 of 39,2.52 | 2.77 | 142 of 156 | 30 of 38 | 5 of 38 | 16 of 38 | 18 of 38,data/raw/lpi/LP.LPI.TIME.XQ_source66.json,MISMATCH,
+s2-lpi-ranks,official SEN 2018 overall rank (CSV),141,141.0,data/raw/lpi/LP.LPI.OVRL.RK,match,
+s2-lpi-components,rank range 2018,115 to 159,115.0 to 159.0,LP.LPI.OVRL.RK.LB/UB,match,
+s2-lpi-ranks,components below SSA avg,5 of 6,5,LPI json,match,
+s2-lpi-components,bars (105 values),105 values,0 differ,LPI json,match,[]
+s2-lpi-trend,SEN global and SSA rank by edition (12 ranks),"{2007: '101 of 150', 2010: '58 of 155', 2012: '110 of 155', 2014: '101 of 160', 2016: '132 of 160', 2018: '141 of 160'}{2007: '16 of 39', 2010: '2 of 36', 2012: '17 of 38', 2014: '11 of 42', 2016: '26 of 40', 2018: '28 of 39'}","{np.int64(2007): ('100 of 146', '16 of 39', np.float64(2.37)), np.int64(2010): ('57 of 151', '2 of 35', np.float64(2.86)), np.int64(2012): ('107 of 151', '17 of 37', np.float64(2.49)), np.int64(2014): ('99 of 156', '11 of 41', np.float64(2.62)), np.int64(2016): ('129 of 157', '25 of 39', np.float64(2.33)), np.int64(2018): ('137 of 156', '27 of 38', np.float64(2.25))}",LPI json,MISMATCH,
+s2-lpi-trend,"peak 2.86 in 2010, low 2.25 in 2018, 6 editions",2.86 / 2.25 / 6,2.86 / 2.25 / 6,LPI json,match,
+s2-lpi-trend,LPI 2023 coverage (all / SSA),139 / 26,135 / 25,LPI json,MISMATCH,
+s2-lpi-trend,trend lines (105 values),105 values,3 differ,LPI json,MISMATCH,"[('SSF', 2010, 2.4214, np.float64(2.4141336)), ('SSF', 2012, 2.4597, np.float64(2.4665879189189193)), ('SSF', 2014, 2.4612, np.float64(2.475409536585366))]"
+s2-bready-topics/home,B-READY Pillar 1: Regulatory Framework (2025) row,67.4 | 60.4 | 66.3 | 48 of 100 | 5 of 27 | 68.5 | 68.9 | 66.0,67.4 | 60.4 | 66.3 | 48 of 100 | 5 of 27 | 68.5 | 68.9 | 66.0,data/raw/wdi/IC.BRE.P1.RF,match,"N=100, SSA N=27"
+s2-bready-topics/home,B-READY Pillar 2: Public Services (2025) row,44.0 | 38.9 | 53.8 | 70 of 100 | 10 of 27 | 46.9 | 50.0 | 35.4,44.0 | 38.9 | 53.8 | 70 of 100 | 10 of 27 | 46.9 | 50.0 | 35.4,data/raw/wdi/IC.BRE.P2.PS,match,"N=100, SSA N=27"
+s2-bready-topics/home,B-READY Pillar 3: Operational Efficiency (2025) row,56.7 | 51.7 | 59.9 | 61 of 100 | 7 of 27 | 47.9 | 51.7 | 47.5,56.7 | 51.7 | 59.9 | 61 of 100 | 7 of 27 | 47.9 | 51.7 | 47.5,data/raw/wdi/IC.BRE.P3.OE,match,"N=100, SSA N=27"
+s2-bready-topics/home,B-READY Topic: Business Entry (2025) row,58.6 | 60.9 | 71.8 | 77 of 100 | 14 of 27 | 69.7 | 69.2 | 41.5,58.6 | 60.9 | 71.8 | 77 of 100 | 14 of 27 | 69.7 | 69.2 | 41.5,data/raw/wdi/IC.BRE.BE.OS,match,"N=100, SSA N=27"
+s2-bready-topics/home,B-READY Topic: Business Location (2025) row,49.1 | 48.7 | 59.6 | 74 of 100 | 11 of 27 | 45.2 | 58.7 | 48.6,49.1 | 48.7 | 59.6 | 74 of 100 | 11 of 27 | 45.2 | 58.7 | 48.6,data/raw/wdi/IC.BRE.BL.OS,match,"N=100, SSA N=27"
+s2-bready-topics/home,B-READY Topic: Utility Services (2025) row,64.3 | 56.6 | 70.5 | 67 of 100 | 8 of 27 | 65.7 | 65.2 | 62.4,64.3 | 56.6 | 70.5 | 67 of 100 | 8 of 27 | 65.7 | 65.2 | 62.4,data/raw/wdi/IC.BRE.US.OS,match,"N=100, SSA N=27"
+s2-bready-topics/home,B-READY Topic: Labor (2025) row,70.9 | 61.5 | 65.2 | 22 of 100 | 4 of 27 | 70.8 | 71.5 | 57.0,70.9 | 61.5 | 65.2 | 22 of 100 | 4 of 27 | 70.8 | 71.5 | 57.0,data/raw/wdi/IC.BRE.LB.OS,match,"N=100, SSA N=27"
+s2-bready-topics/home,B-READY Topic: Financial Services (2025) row,65.8 | 58.5 | 69.0 | 69 of 100 | 9 of 27 | 56.2 | 72.0 | 60.1,65.8 | 58.5 | 69.0 | 69 of 100 | 9 of 27 | 56.2 | 72.0 | 60.1,data/raw/wdi/IC.BRE.FS.OS,match,"N=100, SSA N=27"
+s2-bready-topics/home,B-READY Topic: International Trade (2025) row,55.3 | 47.2 | 59.0 | 59 of 100 | 7 of 27 | 41.0 | 53.5 | 54.0,55.3 | 47.2 | 59.0 | 59 of 100 | 7 of 27 | 41.0 | 53.5 | 54.0,data/raw/wdi/IC.BRE.IT.OS,match,"N=100, SSA N=27"
+s2-bready-topics/home,B-READY Topic: Taxation (2025) row,54.2 | 48.3 | 54.0 | 54 of 100 | 9 of 27 | 52.0 | 50.4 | 54.1,54.2 | 48.3 | 54.0 | 54 of 100 | 9 of 27 | 52.0 | 50.4 | 54.1,data/raw/wdi/IC.BRE.TX.OS,match,"N=100, SSA N=27"
+s2-bready-topics/home,B-READY Topic: Dispute Resolution (2025) row,45.6 | 43.3 | 52.6 | 66 of 100 | 8 of 27 | 50.4 | 47.9 | 37.3,45.6 | 43.3 | 52.6 | 66 of 100 | 8 of 27 | 50.4 | 47.9 | 37.3,data/raw/wdi/IC.BRE.DR.OS,match,"N=100, SSA N=27"
+s2-bready-topics/home,B-READY Topic: Market Competition (2025) row,43.9 | 38.7 | 50.0 | 64 of 100 | 7 of 27 | 43.2 | 34.3 | 39.1,43.9 | 38.7 | 50.0 | 64 of 100 | 7 of 27 | 43.2 | 34.3 | 39.1,data/raw/wdi/IC.BRE.MC.OS,match,"N=100, SSA N=27"
+s2-bready-topics/home,B-READY Topic: Business Insolvency (2025) row,52.9 | 39.8 | 48.2 | 42 of 100 | 6 of 27 | 50.2 | 45.9 | 42.3,52.9 | 39.8 | 48.2 | 42 of 100 | 6 of 27 | 50.2 | 45.9 | 42.3,data/raw/wdi/IC.BRE.BI.OS,match,"N=100, SSA N=27"
+s2-bready-topics/home,"B-READY International Trade, pillar 1: regulations (2025) row",50.2 | 50.3 | 63.4 | 79 of 100 | 14 of 27 | 48.7 | 56.2 | 67.8,50.2 | 50.3 | 63.4 | 79 of 100 | 14 of 27 | 48.7 | 56.2 | 67.8,data/raw/wdi/IC.BRE.IT.P1,match,"N=100, SSA N=27"
+s2-bready-topics/home,"B-READY International Trade, pillar 2: public services (2025) row",56.7 | 42.7 | 54.0 | 45 of 100 | 5 of 27 | 50.4 | 64.7 | 38.0,56.7 | 42.7 | 54.0 | 45 of 100 | 5 of 27 | 50.4 | 64.7 | 38.0,data/raw/wdi/IC.BRE.IT.P2,match,"N=100, SSA N=27"
+s2-bready-topics/home,"B-READY International Trade, pillar 3: efficiency of importing and exporting (2025) row",59.0 | 48.5 | 59.6 | 55 of 100 | 9 of 27 | 23.8 | 39.5 | 56.4,59.0 | 48.5 | 59.6 | 55 of 100 | 9 of 27 | 23.8 | 39.5 | 56.4,data/raw/wdi/IC.BRE.IT.P3,match,"N=100, SSA N=27"
+s2-bready-pillars,pillar bars (33 values),33 values,0 differ,data/raw/wdi/IC.BRE.P*,match,[]
+s2-bready-pillars/home,B-READY SSA coverage,27 of 48,27 of 48,IC.BRE.P1.RF,match,
+s2-bready-pillars,pillar furthest below 100-economy average,Public Services,IC.BRE.P2.PS,IC.BRE,match,"{'IC.BRE.P1.RF': np.float64(1.13), 'IC.BRE.P2.PS': np.float64(-9.82), 'IC.BRE.P3.OE': np.float64(-3.14)}"
+s2.md,"beats peers on OE, trails CIV and GHA on RF and PS",yes,True,IC.BRE,match,
+s2-doing-business,DB 2020 row Senegal,59.3 | 123 of 190 | 16 of 48 | 60.9 | 142 of 190 | 22 of 48,59.3 | 123 of 190 | 16 of 48 | 60.9 | 142 of 190 | 22 of 48,data/raw/doing_business/*.json,match,
+s2-doing-business,DB 2020 row Côte d'Ivoire,60.7 | 110 of 190 | 11 of 48 | 52.4 | 163 of 190 | 30 of 48,60.7 | 110 of 190 | 11 of 48 | 52.4 | 163 of 190 | 30 of 48,data/raw/doing_business/*.json,match,
+s2-doing-business,DB 2020 row Ghana,60.0 | 118 of 190 | 13 of 48 | 54.8 | 158 of 190 | 28 of 48,60.0 | 118 of 190 | 13 of 48 | 54.8 | 158 of 190 | 28 of 48,data/raw/doing_business/*.json,match,
+s2-doing-business,DB 2020 row Mali,52.9 | 148 of 190 | 23 of 48 | 73.3 | 95 of 190 | 7 of 48,52.9 | 148 of 190 | 23 of 48 | 73.3 | 95 of 190 | 7 of 48,data/raw/doing_business/*.json,match,
+s2-doing-business,DB 2020 row Mauritius (best in Sub-Saharan Africa),81.5 | 13 of 190 | 1 of 48 | 81.0 | 73 of 190 | 4 of 48,81.5 | 13 of 190 | 1 of 48 | 81.0 | 73 of 190 | 4 of 48,data/raw/doing_business/*.json,match,
+s2-doing-business,SSA average ease / TAB score,51.8 / 53.6,51.8 / 53.6,doing_business json,match,n=48
+s2-doing-business,best in SSA,Mauritius,MUS,doing_business json,match,
+s2-doing-business,re-rank scores of ranked = official,0 differences,0,doing_business json,match,
+s2 takeaways,re-rank all 191 scores puts SEN at,124,124,doing_business json,match,
+s2-poverty-300/home,SEN 2021 rate; ranks,17.9; 114 of 151; 11 of 44,17.90; 114 of 151; 11 of 44,SI.POV.DDAY,match,
+s2-poverty-300/home,SSA rate 2021,46.2,46.2,raw,match,last SSF year 2024
+s2-poverty-300,plotted values,43 values,0 differ,raw,match,[]
+s2-poverty-215/home,SEN 2021 rate; ranks,9.9; 102 of 140; 7 of 40,9.90; 102 of 140; 7 of 40,wdi_archive v202504,match,
+s2-poverty-215/home,SSA rate 2019,36.7,36.7,raw,match,last SSF year 2019
+s2-poverty-215,plotted values,38 values,0 differ,raw,match,[]
+s2-poverty-300,SEN 2011,53.3,53.3,SI.POV.DDAY,match,
+s2-poverty-300,SEN 2018,19.1,19.1,SI.POV.DDAY,match,
+s2-poverty-215,SEN 2011,41.0,41.0,wdi_archive,match,
+s2-poverty-215,SEN 2018,9.2,9.2,wdi_archive,match,
+s2-gini/home,Gini 2021; ranks; SSA median (n),36.2; 90 of 151; 14 of 44; 38.4 (44),36.20; 90 of 151; 14 of 44; 38.35 (44),SI.POV.GINI,match,
+s2-gini,Gini 2018,38.3,38.3,SI.POV.GINI,match,
+s2-gini,plotted values,all,0 differ,SI.POV.GINI,match,[]

@@ -1,0 +1,42 @@
+where,what,shown,derived,raw,match,note
+s6-rank-table/s6/home,FDI inflows % GDP 2024; ranks rule/SSA rule/all/SSA all,10.3; 8 of 144; 4 of 40; 20 of 192; 4 of 45,10.316; 8 of 144; 4 of 40; 20 of 192; 4 of 45,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD + SP.POP.TOTL,match,UNCTAD USD / WDI GDP; rule = pop >= 1m in rank year and not one of 24 named centres
+s6-rank-table/s6,FDI inflows % GDP 2023 (peak); ranks,15.6; 3 of 145; 2 of 41; 9 of 193; 2 of 46,15.6045; 3 of 145; 2 of 41; 9 of 193; 2 of 46,same,match,
+s6-rank-table/s6,FDI inflows % GDP 2025 preliminary; ranks,0.10; 127 of 142; 36 of 40; 163 of 182; 41 of 45,0.0988; 127 of 142; 36 of 40; 163 of 182; 41 of 45,same,match,marked preliminary (G1.4)
+s6-rank-table/s6,avg 2015-2024; ranks,6.9; 8 of 143; 3 of 40; 24 of 189; 5 of 45,6.9199; 8 of 143; 3 of 40; 24 of 189; 5 of 45,same,match,mean of yearly ratios; only economies with all 10 years
+s6-rank-table/s6,avg 2016-2025; ranks,6.7; 11 of 141; 5 of 40; 25 of 180; 7 of 45,6.6996; 11 of 141; 5 of 40; 25 of 180; 7 of 45,same,match,
+s6-rank-table/s6,inward stock % GDP 2024; ranks,64.1; 35 of 144; 10 of 41; 66 of 191; 13 of 46,64.130; 35 of 144; 10 of 41; 66 of 191; 13 of 46,same,match,
+s6-rank-table/s6,outward stock % GDP 2024; ranks,3.5; 86 of 129; 12 of 32; 116 of 168; 14 of 35,3.4532; 86 of 129; 12 of 32; 116 of 168; 14 of 35,same,match,
+s6-rank-table/s6,outflows avg 2015-2024; ranks,0.36; 71 of 124; 11 of 31; 91 of 161; 12 of 35,0.3604; 71 of 124; 11 of 31; 91 of 161; 12 of 35,same,match,
+s6-outflows-gdp/s6,outflows 2024 alone rank (rule),81 of 131; 17 of 35,81 of 131; 17 of 35,same,match,
+s6-rank-table/s6,greenfield value % GDP 2016-2025; ranks,3.6; 37 of 142; 16 of 41; 47 of 178; 18 of 46,3.575; 37 of 142; 16 of 41; 47 of 178; 18 of 46,data/raw/unctad_wir/wir26_tab14.xlsx + WDI GDP,match,sum of value / sum of GDP; all 10 years required
+s6-rank-exclusions,rule effect 2024: 12 above SEN removed; 48 = 41 pop + 7 centres,12; 48; 41; 7,12 (VCT CYM MLT GRD SGP SUR PLW ATG GUY LUX HKG MDV); 192-144=48,same,match,
+s6-inflows-gdp,382 plotted points incl. SSA sum/sum,382 points,0 differ,UNCTADstat + WDI GDP,match,SSA 45 economies in 2024 and 2025 as noted
+s6-inward-stock-gdp,384 plotted points,384 points,0 differ,same,match,
+s6-outflows-gdp,335 plotted points,335 points,0 differ,same,match,
+s6-outward-stock-gdp,323 plotted points,323 points,0 differ,same,match,
+s6 text,avg 2003-2014; SSA 2015-2024; peers 2015-2024,1.6; 1.9; CIV 1.7 GHA 4.0 MLI 2.8,1.576; 1.888; 1.667 3.973 2.762,same,match,
+s6-inflows-usd,USD 2003; 2023; 2024; fall; 2025,52.5; 4790.0; 3318.7; 31%; 36.6,52.495; 4789.997; 3318.671; 30.7%; 36.577,data/raw/unctadstat/US_FdiFlowsStock.csv,match,
+s6-inflows-usd,IMF REO net FDI 2025,3.3,3.311,data/raw/imf/datamapper/imf_datamapper_BFD_GDP.json,match,
+s6 notes,UNCTAD vs WDI BoP: max gap 2005; agree within 0.1% from 2012,123.4; 2012-2025,123.356 (2005); 2011 gap 0.131% and 2012+ under 0.01%,UNCTADstat + data/raw/wdi/BX.KLT.DINV.CD.WD,match,
+s6 notes,UNCTAD own % GDP differs >= 0.05 only 2019-2024; 2023 13.7,2019-2024; 13.7,2019-2024; 13.666,UNCTADstat,match,
+s6-inflows-by-instrument,63 IMF points 2003-2023,63 points,0 differ,data/raw/imf/imf_bop_di_flows.csv (L_NIL_T),match,
+s6-inflows-by-instrument,debt share 2003-2014; 2023; 2024; 2019-2023 debt vs equity,3.8; 88.2; 84.2; 11.1 bn vs 1.6 bn,3.76; 88.18; 84.21; 11.081 vs 1.593,IMF BOP + BCEAO 2024 annex p.56-57,match,
+s6-inflows-by-instrument,2024 bars from BCEAO (XOF / WDI rate 606.3453),428.7222; 95.1829; 2794.7663,259953.7/606.3453=428.72; 57713.7/..=95.18; 1694593.4/..=2794.77,data/raw/bceao/bceao_bdp_peg_senegal_2024.pdf p.56-57,match,
+s6-inflows-by-instrument,2023 cross-check BCEAO vs IMF,4790.0 vs 4790.0,(343399.7+2562067.4)/606.5698=4789.99,BCEAO p.56-57 + WDI PA.NUS.FCRF,match,
+s6-flows-by-sector,6 text sectors bn XOF and shares,406.3 354.8 298.1 222.1 159.5 125.7; 24.0 20.9 17.6 13.1 9.4 7.4,same values in BCEAO text p.44; shares of 1694.6 re-derive,data/raw/bceao/bceao_bdp_peg_senegal_2024.pdf p.44,match,
+s6-flows-by-sector,fishing; services,94.4 (5.6); 33.7 (2.0),sum of eight = 1694.6,BCEAO chart 22 p.45 (image),untraceable by code,read by eye from a chart picture; only the sum check is reproducible
+s6-flows-by-sector,debt total; share of gross; net FDI,1694.6; 84.2; 1963.1,1694593.4; 84.21 of 2012260.8; -1963116.8,BCEAO p.56-57,match,
+s6-fdi-motives,resource; market; unclear; unassigned,41.6; 37.8; 13.1; 7.6,41.57; 37.77; 13.11; 7.56,BCEAO p.44 + chart 22,match,
+s6-waemu-stock-by-sector,2021 / 2022 / 2023 shares (8 series) and debt 38.1 to 49.9,35.7/36.8/52.6 ...; 38.1; 49.9,same words in BCEAO regional reports; other = 100 - named,data/raw/bceao/fdi_sector/bceao_bdp_peg_regionales_uemoa_2021-2024.pdf,match,2024 edition repeats end-2023 shares verbatim
+s6-waemu-stock-by-sector,SEN share of bloc gross FDI inflows 2021; 2022,50.2; 48.1,50.2; 48.1,regional reports 2021 p.28 and 2022,match,
+s6-debt-share-stock,68 IIP points SEN to 2021 and peers,68 points,0 differ,data/raw/imf/imf_iip_di_positions.csv,match,GHA 2025 = 2024 in raw
+s6-debt-share-stock,SEN 2022; 2023; 2024; 207.3bn gap,65.8161; 71.6474; 73.731; 207.3,65.8161 (DIP O); 71.647; 73.731; 207307.9 m,DIP + BCEAO 2024 p.64,match,
+s6-stock-by-source,2022 own report shares; unattributed; hubs,UK 19.9 AUS 17.2 FRA 15.1 NLD 9.7; 17.4; 15.6,19.92 17.19 15.06 9.70; 17.36 (TX983); 15.57,data/raw/imf/imf_dip_SEN_all_indicators.csv (O),match,
+s6-stock-by-source,2024 partners: FRA; MUS; AUS; UK,55.2; 19.5; 0.6 m; confidential,55.22; 19.52; 0.6217; status C,DIP SCC,match,
+s6-stock-source-mirror,14 rows incl. totals 12074.4 vs 4540.2 and NLD 18.1,all rows,all rows and ratios,DIP O and SCC 2022,match,
+s6-stock-source-trend,UK 769->2405; AUS 60->2075; FRA 546->1818 (44.5->15.1); NLD 1171; MUS 541,as shown,769.1->2405.0; 60.0->2075.4; 546.5->1818.2; 1171.0; 540.6,DIP O,match,
+s6-outward-destinations,own 2022 total; SSA share; WAEMU/ECOWAS share; partners 2024 total,925.5; 80; 61; 1157.9,925.5; 79.85; 61.25; 1157.9,DIP OTWD O/SCC,match,28 bars match
+s6-outward-destinations,outward greenfield 2016-2025; net M&A purchases,12 projects 75.0 m; 4 deals 43.3 m,12; 75.0; 4; 43.32,wir26_tab13/16/06/08.xlsx,match,
+s6-greenfield-ma,2016-2025 projects; value; net deals; value; peak year; positive years,134; 9.5 bn; 17; 0.6 bn; 2019 2112; 5 of 23,134; 9519.0; 17; 596.2; 2112.02; 5,wir26_tab14/17/05/07.xlsx,match,
+s6-greenfield-ma-peers,CIV / GHA / MLI / SSA rows,270 11640 1.7 24 -44 11.2; 333 30719 4.1 13 -95 25.6; 21 2199 1.0 9 -12 2.3; 5328 537328 806 27466 6.6,270 11640.5 1.677 24 -44.4 11.25; 333 30719.4 4.076 13 -94.8 25.62; 21 2199.4 0.983 9 -11.9 2.33; 5328 537328.4 806 27466.4 6.61,WIR xlsx + WDI GDP,match,11.25 shown 11.2 (half-even)
+s6-outflows-gdp/s6,outflows 2024 USD; share of inflows,81.0; 2.4,81.05; 2.44,UNCTADstat,match,81.05 shown 81.0 (half-way case)

@@ -1,0 +1,26 @@
+where,what,shown,derived,raw,match,note
+s7-tariff-ranks/s7/home,MFN simple avg all 2025; ranks; tie; medians,12.0; 95 of 132; 10 of 36; 15/14; 7.7 / 12.0,12.0; 95 of 132; 10 of 36; 15/14; 7.70 / 12.00,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_all),match,1 = lowest; EU one row; 12 SSA without value as listed
+s7-tariff-ranks,ag 15.7; non-ag 11.5; ranks; ties; medians,84 of 132 12 of 36 (14/13) 12.3/15.7; 97 of 132 11 of 36 (13/13) 7.0/11.5,same,Summ_ag / Summ_nonag,match,
+s7-tariff-ranks,weighted 9.2 (2024); ranks; median,77 of 111; 11 of 30; 6.6 / 10.2,77 of 111; 11 of 30; 6.60 / 10.20,TradeSummary_E.zip,match,
+s7-tariff-ranks,peaks 38.6; ranks; medians,106 of 132; 13 of 36; 10.8 / 38.6,same,Summ_all col 11,match,
+s7-tariff-ranks,binding 100; ranks; ties; medians,1 of 138; 1 of 41; 68/11; 99.9 / 38.9,same,Summ_all col 3,match,
+s7-bound-applied/s7-tariff-peers,peers binding and weighted,CIV 33.6 8.3; GHA 14.9 10.0; MLI 40.0 10.4,same,summary xlsx,match,
+s7-cet-bands,20 band shares and 43.8 / 10.8 / 0.5,as shown,identical,data/raw/wto_tariff_profiles/SN_e.pdf part A.1,match,
+s7-bound-applied,115 tariff lines above binding,115,115,data/raw/wto/t17_wto_tpr_..._s362-07_e.pdf p.22,match,
+s7-market-access,10 market rows and weighted summary 4612 / 6.6 / 0.1 / 97,as shown,identical after decoding the substituted digits; weighted 6.583 / 0.127 / 97.35,SN_e.pdf part B,match,market names not decodable (font without Unicode map)
+s7-ntm-chapters,SEN chapters total 2575; SPS 50%; TBT 4%; E 21 (0.8%); C 729; P 427; CIV and GHA rows,as shown,identical,data/raw/wits_ntm/wits_ntm_dataavailability.html,match,
+s7-ntm-coverage,48.3 / 28.77 / 32.94 / 10.49; CIV 21.87; GHA 51.34,as shown,identical,wits_ntm_summary_SEN/CIV/GHA.html,match,
+s7-ntm-sectors,15 sectors x 2,as shown,identical,wits_ntm_summary_SEN.html,match,
+s7-bits-table/timeline,21 of 29; 28 partners; 10 ECA; 11 signed <= 1997; 9 in 2000s; none since 2015; Canada 2016; median 2.8 y,as shown,21/29; 28; 10; 11; 9; 2015; 2016; 2.845,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,
+s7-investment-provisions,15 TIPs; 10 in force; 8 via ECOWAS/WAEMU/AU; AfCFTA protocol 19 Feb 2023; 3 BITs with AfCFTA parties,as shown,identical,data/raw/unctad_iia/tips/senegal_iia_navigator_tips.csv,match,
+s7-bits-fdi-sources,6 of top 10 with BIT; 51%; AUS 17.2,6; 51; 17.2,6; 51.48; 17.19,IMF DIP 2022 official + IIA,match,
+s7-agreements,dates WAEMU / ECOWAS / AfCFTA; EPA initialled 30 Jun 2014,as shown,WTO RTA serials 34344 36526 34174 34934 43180 43615,data/raw/wto_rta/WTO_RTA_AllRTAs_export_2026-11-07.xlsx,match,
+s7-agreements,partner counts for 18 DESTA treaties,as shown,largest DESTA member list minus Senegal,data/raw/desta/desta_list_of_treaties_02_03.csv,match,
+s7-agreements,DESTA depth WAEMU 3; ECOWAS 2; AfCFTA 5 (derived); others,as shown,official index; AfCFTA 5 by DESTA rule (no comp_chap no proc_prov),desta_indices_version_02_03.csv + desta_version_02_03.csv,match,
+s7-restrictions/s7-sez-regime,TPR 2017 facts (onion potato poultry groundnut scrap mining 10%/25% exemptions 122.1/64.0/41.0/4.8% free zone Diass 100m/150/60%),as shown,found on cited pages,t17_wto_tpr_..._s362-07_e.pdf,match,
+s7-restrictions,WIR 2026 seven LDCs ISDS 2025; phosphate 5% / 1.5%; 2024 reference price; 2025 code,as shown,found p.111 p.138 p.191,data/raw/unctad_wir/t17_unctad_wir2026_en.pdf,match,
+s7-restrictions,WIR 2019 petroleum code Jan 2019; zones 1970s,as shown,found p.101 p.164,data/raw/unctad_wir/t17_unctad_wir2019_en.pdf,match,
+s7-restrictions,BCEAO Q4 2024 groundnut seed restriction,as shown,found p.28,data/raw/bceao/bceao_bdp_peg_senegal_2024.pdf,match,
+s7-bloc-members/s7-agreements,ECOWAS exit 29 Jan 2025,29 January 2025,p.125,data/raw/bceao/t17_bceao_chronologie...pdf,match,
+s7 text,GATT member since 27 September 1963,27 September 1963,in raw WTO member page,data/raw/wto/t17_wto_senegal_country_page_2026-11-07.html,match,
+s7 pending,AfCFTA stages; AGOA 2028; ECOWAS chair; Law 2017-07 3% tax; SEZ rule; USTR quote,as shown,not checked (G1.9 pending clearance),au-afcfta.org / govinfo / ecowas.int / faolex,not checked,flagged pending clearance as required

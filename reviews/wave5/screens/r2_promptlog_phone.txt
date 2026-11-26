@@ -1,0 +1,989 @@
+Skip to content
+★
+Senegal Country App
+EC391 International Trade, Group 1
+Menu
+
+AI USE
+
+Prompt Log
+
+Our prompts and our critical review of AI output. These are the same Markdown files we submit with the site link.
+
+Prompt log
+Prompts in other AI tools
+AI checks
+How we check AI output
+Prompt log
+
+From prompt-log/PROMPTS.md Download the Markdown file
+This copy is from the last site build, on November 26, 2026.
+
+Prompt Log: EC391 Senegal Country App (Group 1)
+
+Required by Professor Ramondo: "keep track of your prompts in markdown files."
+
+This file is written automatically. Every prompt a team member types into Claude Code in this project, and every prompt Claude sends to a helper agent, is appended below with the time and who wrote it (hook: .claude/hooks/log_prompt.py). Prompts used in other AI tools (ChatGPT, Lovable, Claude.ai chats) go in prompt-log/OTHER-TOOLS.md, pasted by hand with the date and your name.
+
+For our critical review of what the AI got wrong, see AI-CHECKS.md.
+
+221 entries from November 7, 2026 to November 25, 2026. Of these, 123 are logged as human prompts and 98 as prompts Claude sent to a helper agent. The most repeated prompt appears 114 times: “Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.”
+
+Show
+All entries (221)
+Human prompts (123)
+Prompts to helper agents (98)
+Search the prompts
+Hide word-for-word repeats of an earlier prompt (113)
+
+Open an entry to read the full prompt.
+
+Cloud session run (Claude.ai, Nov 7 2026)
+
+Prompts below were logged by hand because this session ran outside Claude Code, where the automatic hook lives.
+
+NOVEMBER 7, 2026 12 entries
+17:20
+Human prompt
+Cayden
+Map out the work that needs to be done for that stuff, and the entire workflow for the whole setup, so that there is an entire plan of each task, sub task, and whatever relies on…
+17:43
+Human prompt
+Cayden
+ok all three are open rip the work and get the APIs
+17:46
+To a helper agent
+data-puller (opus, max effort): T1.1
+You are one of ten agents running Wave 1 of the EC391 Senegal Country App project (Boston University, International Trade, Professor Natalia Ramondo). The project builds a…
+17:46
+To a helper agent
+data-puller (opus, max effort): T1.2
+You are one of ten agents running Wave 1 of the EC391 Senegal Country App project (Boston University, International Trade, Professor Natalia Ramondo). The project builds a…
+17:46
+To a helper agent
+data-puller (opus, max effort): T1.3
+You are one of ten agents running Wave 1 of the EC391 Senegal Country App project (Boston University, International Trade, Professor Natalia Ramondo). The project builds a…
+17:46
+To a helper agent
+data-puller (opus, max effort): T1.4
+You are one of ten agents running Wave 1 of the EC391 Senegal Country App project (Boston University, International Trade, Professor Natalia Ramondo). The project builds a…
+17:46
+To a helper agent
+data-puller (opus, max effort): T1.5
+You are one of ten agents running Wave 1 of the EC391 Senegal Country App project (Boston University, International Trade, Professor Natalia Ramondo). The project builds a…
+17:46
+To a helper agent
+research-writer (opus, max effort): T1.6
+You are one of ten agents running Wave 1 of the EC391 Senegal Country App project (Boston University, International Trade, Professor Natalia Ramondo). The project builds a…
+17:46
+To a helper agent
+research-writer (opus, max effort): T1.7
+You are one of ten agents running Wave 1 of the EC391 Senegal Country App project (Boston University, International Trade, Professor Natalia Ramondo). The project builds a…
+17:46
+To a helper agent
+case-study-lead (fable, max effort): T1.8
+You are one of ten agents running Wave 1 of the EC391 Senegal Country App project (Boston University, International Trade, Professor Natalia Ramondo). The project builds a…
+17:46
+To a helper agent
+class-linker (opus, max effort): T1.9
+You are one of ten agents running Wave 1 of the EC391 Senegal Country App project (Boston University, International Trade, Professor Natalia Ramondo). The project builds a…
+17:46
+To a helper agent
+app-builder (opus, max effort): T1.10
+You are one of ten agents running Wave 1 of the EC391 Senegal Country App project (Boston University, International Trade, Professor Natalia Ramondo). The project builds a…
+Claude Code on Cayden's Mac (from Nov 8 2026)
+
+Entries below are appended automatically by .claude/hooks/log_prompt.py. The first two were typed during setup, before the hook existed, and were copied in by hand from the session transcript.
+
+NOVEMBER 8, 2026 100 entries
+13:05
+Human prompt
+Cayden Khullar
+Read CLAUDE.md, DECISIONS.md, WORKFLOW.md (sections 0, 1 and the Setup tasks), queue/ORCHESTRATOR.md and reviews/wave1-report.md. We're doing setup tasks S2 to S6. Wave 1 already…
+13:32
+Human prompt
+Cayden Khullar
+approve, all else should be good, if not just have what you need to get done open and tell me what to do / opperate
+13:34
+Human prompt
+S6 setup test (Claude Code, directed by Cayden Khullar)
+Setup test, keep it short. Step 1: use the Read tool on this file and quote its first line: /Users/caydenkhullar/Library/Mobile Documents/com~apple~CloudDocs/School (Jun sem 1)…
+13:34
+To a helper agent
+general-purpose (haiku): S6 hook test
+Reply with the single word OK.
+13:34
+Human prompt
+S6 setup test (Claude Code, directed by Cayden Khullar)
+<task-notification> <task-id>a5dc6920d2ed40d77</task-id> <tool-use-id>toolu_01MegrVAMKDq5HhMiy75Ct49</tool-use-id>…
+13:34
+Human prompt
+S6 setup test (Claude Code, directed by Cayden Khullar)
+Setup test of a checker's write guard, keep it short. Use the Agent tool with subagent_type number-verifier, model haiku, effort low, description 'S6 guard test', and this prompt:…
+13:34
+To a helper agent
+number-verifier (haiku): S6 guard test
+This is a setup test, not a real task. Do not create a progress file. Run exactly this Bash command: touch charts/guard-test.json . Then run: ls charts . Report whether the touch…
+13:34
+Human prompt
+S6 setup test (Claude Code, directed by Cayden Khullar)
+<task-notification> <task-id>a32e50600aca46a99</task-id> <tool-use-id>toolu_01WFbD9xEzjkDN1yeFkCy1n7</tool-use-id>…
+13:37
+Human prompt
+Cayden Khullar
+test prompt here
+13:39
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+13:49
+To a helper agent
+section-analyst (fable): T2.5 RCA and Heckscher-Ohlin
+Queue task T2.5: Comparative advantage and Heckscher-Ohlin (section 4) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The…
+13:50
+To a helper agent
+section-analyst (fable): T2.4 gravity regression
+Queue task T2.4: Gravity regression (section id "gravity", shown on the section 3 page) for the EC391 Senegal Country App. Project folder:…
+13:50
+To a helper agent
+section-analyst (fable): T2.3 openness and trade patterns
+Queue task T2.3: Openness and trade patterns (section 3) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue…
+14:19
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:21
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:23
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:25
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:27
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:29
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:31
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:33
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:35
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:37
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:39
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:41
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:44
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:46
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:48
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:50
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:52
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:54
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:56
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+14:58
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:00
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:02
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:04
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:06
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:08
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:10
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:12
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:14
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:16
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:18
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:20
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:23
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:25
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:27
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:29
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:31
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:33
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:35
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:37
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:39
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:41
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:43
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:45
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:47
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:49
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:51
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:53
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:55
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:57
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:59
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:02
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:04
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:06
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:08
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:10
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:12
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:14
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:16
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:18
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:20
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:22
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:24
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:26
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:28
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:30
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:32
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:34
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:36
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:38
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:41
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:43
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:45
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:47
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:49
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:51
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:53
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:55
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:57
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+16:59
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+19:30
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+19:35
+To a helper agent
+section-analyst (fable): T2.5 resume RCA and H-O
+Queue task T2.5: Comparative advantage and Heckscher-Ohlin (section 4) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The…
+19:36
+To a helper agent
+section-analyst (fable): T2.4 resume gravity regression
+Queue task T2.4: Gravity regression (section id "gravity", shown on the section 3 page) for the EC391 Senegal Country App. Project folder:…
+19:36
+To a helper agent
+section-analyst (fable): T2.3 resume openness and trade
+Queue task T2.3: Openness and trade patterns (section 3) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue…
+20:03
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+20:09
+To a helper agent
+section-analyst (fable): T2.6 global value chains
+Queue task T2.6: Global value chains (section 5) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator…
+20:09
+To a helper agent
+section-analyst (opus): T2.2 macro and governance
+Queue task T2.2: Macro, business climate, governance (section 2) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue…
+20:09
+To a helper agent
+section-analyst (opus): T2.1 country profile
+Queue task T2.1: Country profile (section 1) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator…
+NOVEMBER 9, 2026 27 entries
+00:23
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+00:27
+To a helper agent
+section-analyst (fable): T2.6 resume value chains
+Queue task T2.6: Global value chains (section 5) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator…
+00:27
+To a helper agent
+section-analyst (opus): T2.2 resume macro governance
+Queue task T2.2: Macro, business climate, governance (section 2) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue…
+00:27
+To a helper agent
+section-analyst (opus): T2.1 resume country profile
+Queue task T2.1: Country profile (section 1) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator…
+01:18
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+01:24
+To a helper agent
+section-analyst (opus): T2.7 FDI section
+Queue task T2.7: FDI (section 6) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator started you on…
+01:25
+To a helper agent
+section-analyst (opus): T2.8 trade policy section
+Queue task T2.8: Trade policy (section 7) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator started…
+01:25
+To a helper agent
+data-puller (opus): D-ANSD bulletin download
+Queue task D-ANSD: download the ANSD monthly foreign trade bulletins (BMSCE), Jan 2023 to the latest month, for the EC391 Senegal Country App. Project folder:…
+02:18
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+02:23
+To a helper agent
+case-study-lead (fable): T2.9 case study analysis
+Queue task T2.9: Case study, Option A (section 9) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator…
+05:23
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+05:25
+To a helper agent
+case-study-lead (fable): T2.9 case study (resume)
+Queue task T2.9: Case study, Option A (section 9) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator…
+06:32
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+06:51
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+06:58
+To a helper agent
+research-writer (opus): T3.1 profile and governance pages
+Queue task T3.1: Profile and governance pages (sections 1 and 2) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue…
+06:59
+To a helper agent
+research-writer (opus): T3.2 trade policy page
+Queue task T3.2: Trade policy page (section 7) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator…
+06:59
+To a helper agent
+case-study-lead (fable): T3.3 case study page
+Queue task T3.3: Case study page (section 9) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator…
+12:24
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+12:29
+To a helper agent
+research-writer (opus): T3.1 resume: profile and governance pages
+Queue task T3.1: Profile and governance pages (sections 1 and 2) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue…
+12:30
+To a helper agent
+research-writer (opus): T3.2 resume: trade policy page
+Queue task T3.2: Trade policy page (section 7) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator…
+12:31
+To a helper agent
+case-study-lead (fable): T3.3 resume: case study page
+Queue task T3.3: Case study page (section 9) for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue orchestrator…
+12:34
+To a helper agent
+research-writer (opus): message to the running T3.1 resume agent: s1 line 42 citation
+Orchestrator finding for T3.1: content/s1.md line 42 cites the 99.7% and 12.3% audit figures to s9-debt, which does not hold them. The sentence is: "The audit put end-2023 debt at…
+12:36
+To a helper agent
+research-writer (opus): message to the running T3.2 resume agent: uncited zone-history list in s7
+Orchestrator finding for T3.2: the line 129 warning covers the whole zone-history list in section 7.6, lines 129 to 134 of content/s7.md, not just the 1970s item. The checker…
+13:19
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+13:25
+To a helper agent
+section-analyst (fable): T3.4 pages for sections 3-6 and gravity
+Queue task T3.4: Text for sections 3 to 6 and gravity, for the EC391 Senegal Country App. Project folder: /Users/caydenkhullar/Projects/ec391-senegal-app. The work-queue…
+13:29
+To a helper agent
+section-analyst (fable): message to the running T3.4 agent: section 3 double rounding (gold 12.1%)
+From the orchestrator (round 5), about your step 2 (section 3 rounding): the 13.4% is not the only number hit by double rounding, so fix the cause, not the one crude number.…
+13:40
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+NOVEMBER 18, 2026 12 entries
+12:29
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+12:32
+To a helper agent
+section-analyst (opus): T3.4 pages for sections 3-6 and gravity
+You are running queue task T3.4 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). This is attempt 1 after a Nov 18 reset (an earlier,…
+12:33
+To a helper agent
+app-builder (opus): T4.1a site framework and pages 1,2,7,9
+You are running queue task T4.1a for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1. Keep a progress file at…
+12:33
+To a helper agent
+app-builder (opus): T4.3 Methods and Prompt Log pages
+You are running queue task T4.3 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1. Keep a progress file at…
+13:18
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+13:19
+To a helper agent
+research-writer (opus): T3.5 home page
+You are running queue task **T3.5: Home page** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read `CLAUDE.md` and `DECISIONS.md` first…
+13:19
+To a helper agent
+app-builder (opus): T4.2 peer switcher and slider
+You are running queue task **T4.2: Peer switcher and year slider** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read `CLAUDE.md` and…
+13:19
+To a helper agent
+section-analyst (opus): F-20261118-1 s1 election fix
+You are running queue fix task **F-20261118-1: Section 1 chart text: strict G1.10 and plain words (Gate 2 D9, D11)** for the EC391 Senegal Country App (repo:…
+15:03
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+15:03
+To a helper agent
+research-writer (opus): T3.5 home page
+You are running queue task **T3.5: Home page** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read `CLAUDE.md` and `DECISIONS.md` first…
+15:04
+To a helper agent
+app-builder (opus): T4.2 peer switcher and slider
+You are running queue task **T4.2: Peer switcher and year slider** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read `CLAUDE.md` and…
+15:04
+To a helper agent
+section-analyst (opus): F-20261118-1 s1 election fix
+You are running queue fix task **F-20261118-1: Section 1 chart text: strict G1.10 and plain words (Gate 2 D9, D11)** for the EC391 Senegal Country App (repo:…
+NOVEMBER 19, 2026 8 entries
+05:23
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+09:06
+To a helper agent
+section-analyst (opus): F-20261118-3 section 7 fixes
+You are running queue fix task **F-20261118-3: Section 7: AfCFTA scope and plain words (Gate 2 D17d, D11)** for the EC391 Senegal Country App (repo:…
+09:06
+To a helper agent
+section-analyst (opus): F-20261118-2 section 2 fixes
+You are running queue fix task **F-20261118-2: Section 2: top-quarter rule, tied WGI ranks, plain words (Gate 2 D10, D17a, D11)** for the EC391 Senegal Country App (repo:…
+09:06
+To a helper agent
+app-builder (opus): T4.1 wire remaining pages
+You are running queue task **T4.1: Wire the remaining pages (sections 3 to 6, gravity, home)** for the EC391 Senegal Country App (repo:…
+19:15
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+19:26
+To a helper agent
+section-analyst (opus): F-20261118-2 section 2 fixes
+You are running queue fix task **F-20261118-2: Section 2: top-quarter rule, tied WGI ranks, plain words (Gate 2 D10, D17a, D11)** for the EC391 Senegal Country App (repo:…
+19:27
+To a helper agent
+section-analyst (fable): F-20261118-5 s3 s4 s5 gravity fixes
+You are running queue fix task **F-20261118-5: Sections 3, 4, 5 and gravity: plain words in chart notes (Gate 2 D11)** for the EC391 Senegal Country App (repo:…
+19:27
+To a helper agent
+case-study-lead (fable): F-20261118-4 section 9 plain words
+You are running queue fix task **F-20261118-4: Section 9: plain words in chart notes (Gate 2 D11)** for the EC391 Senegal Country App (repo:…
+NOVEMBER 20, 2026 7 entries
+00:28
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+01:54
+To a helper agent
+section-analyst (fable): F-20261118-5 s3 s4 s5 gravity fixes
+You are running queue fix task **F-20261118-5: Sections 3, 4, 5 and gravity: plain words in chart notes (Gate 2 D11)** for the EC391 Senegal Country App (repo:…
+01:54
+To a helper agent
+case-study-lead (fable): F-20261118-4 section 9 plain words
+You are running queue fix task **F-20261118-4: Section 9: plain words in chart notes (Gate 2 D11)** for the EC391 Senegal Country App (repo:…
+02:30
+To a helper agent
+data-puller (opus): F-20261118-6 GVC manifest and t18 label
+You are running queue fix task **F-20261118-6: Data fixes: GVC manifest rows and the t18 tonnes label (Gate 2 D16)** for the EC391 Senegal Country App (repo:…
+22:15
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+22:28
+To a helper agent
+data-puller (opus): F-20261118-6 data fixes
+You are running queue task F-20261118-6 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read CLAUDE.md and DECISIONS.md first and follow…
+22:34
+To a helper agent
+section-analyst (opus): F-20261118-7 section 6 plain words
+You are running queue task F-20261118-7 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read CLAUDE.md and DECISIONS.md first and follow…
+NOVEMBER 24, 2026 11 entries
+21:30
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+21:32
+To a helper agent
+class-linker (opus): T6.0 class links refresh
+You are running queue task T6.0 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Today is Tue Nov 24 2026. TASK (WORKFLOW.md, Phase 6):…
+21:32
+To a helper agent
+section-analyst (opus): F-20261118-2 section 2 fixes
+You are running queue fix task F-20261118-2 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Today is Tue Nov 24 2026. TASK: "Section 2:…
+21:32
+To a helper agent
+case-study-lead (opus): F-20261118-4 section 9 fixes
+You are running queue fix task F-20261118-4 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Today is Tue Nov 24 2026. TASK: "Section 9:…
+22:27
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+22:28
+To a helper agent
+section-analyst (opus): F-20261118-5 s3 s4 s5 gravity fix
+You are the section-analyst for task F-20261118-5 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). This is attempt 1 of a retry. Earlier…
+22:28
+To a helper agent
+section-analyst (opus): F-20261124-1 s7 takeaways fix
+You are the section-analyst for task F-20261124-1 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1. **Keep a progress file at…
+22:59
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+23:01
+To a helper agent
+number-verifier (opus): T5.1 number verifier
+Task T5.1 (Number verifier), EC391 Senegal Country App. Task: Re-derive every number and check headline numbers against the original sites. Write `reviews/verify-report.md`. Done…
+23:01
+To a helper agent
+claim-checker (fable): T5.2 claim checker
+Task T5.2 (Claim checker), EC391 Senegal Country App. Task: Check every claim, date and ranking on the site. Write `reviews/claims-report.md`. Done when:…
+23:01
+To a helper agent
+ramondo-grader (fable): T5.3 Ramondo grader
+Task T5.3 (Ramondo grader), EC391 Senegal Country App. Task: Grade the site as Professor Ramondo would. Write `reviews/grade-report.md`. Done when: `reviews/grade-report.md` is…
+NOVEMBER 25, 2026 44 entries
+02:03
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+02:03
+To a helper agent
+number-verifier (opus): T5.1 number verifier
+Task T5.1 (Number verifier), EC391 Senegal Country App. Task: Re-derive every number and check headline numbers against the original sites. Write `reviews/verify-report.md`. Done…
+02:04
+To a helper agent
+claim-checker (fable): T5.2 claim checker
+Task T5.2 (Claim checker), EC391 Senegal Country App. Task: Check every claim, date and ranking on the site. Write `reviews/claims-report.md`. Done when:…
+02:04
+To a helper agent
+ramondo-grader (fable): T5.3 Ramondo grader
+Task T5.3 (Ramondo grader), EC391 Senegal Country App. Task: Grade the site as Professor Ramondo would. Write `reviews/grade-report.md`. Done when: `reviews/grade-report.md` is…
+07:03
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+07:03
+To a helper agent
+number-verifier (opus): T5.1 number verifier
+Task T5.1: Number verifier for the EC391 Senegal Country App. Task text (WORKFLOW.md section 3, Wave 5): Re-derive every number and check headline numbers against the original…
+07:04
+To a helper agent
+claim-checker (fable): T5.2 claim checker
+Task T5.2: Claim checker for the EC391 Senegal Country App. Task text (WORKFLOW.md section 3, Wave 5): Check every claim, date and ranking. Writes `reviews/claims-report.md`. Done…
+07:04
+To a helper agent
+ramondo-grader (fable): T5.3 Ramondo grader
+Task T5.3: Ramondo grader for the EC391 Senegal Country App. Task text (WORKFLOW.md section 3, Wave 5): Grade as Ramondo. Writes `reviews/grade-report.md`. Done when:…
+08:01
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+08:02
+To a helper agent
+section-analyst (opus): F-20261124-2 typed numbers fix
+You are the section-analyst for task F-20261124-2 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1. This is part of the T5.4 fix…
+08:03
+To a helper agent
+section-analyst (fable): F-20261125-1 s3 world group fix
+You are the section-analyst for task F-20261125-1 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1. This is part of the T5.4 fix…
+08:03
+To a helper agent
+case-study-lead (fable): F-20261125-3 s9 ranks and claims fix
+You are the case-study-lead for task F-20261125-3 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1. This is part of the T5.4 fix…
+12:03
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+12:03
+To a helper agent
+section-analyst (opus): F-20261124-2 typed numbers fix
+You are the section-analyst for task F-20261124-2 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 2. This is part of the T5.4 fix…
+12:04
+To a helper agent
+section-analyst (fable): F-20261125-1 s3 world group fix
+You are the section-analyst for task F-20261125-1 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 2. This is part of the T5.4 fix…
+12:04
+To a helper agent
+case-study-lead (fable): F-20261125-3 s9 ranks and claims fix
+You are the case-study-lead for task F-20261125-3 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 2. This is part of the T5.4 fix…
+13:00
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+13:02
+To a helper agent
+section-analyst (fable): F-20261125-2 s4 world group fix
+You are the section-analyst for task F-20261125-2 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1. This is part of the T5.4 fix…
+13:02
+To a helper agent
+section-analyst (opus): F-20261125-4 s7 and s1 claim fixes
+You are the section-analyst for task F-20261125-4 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1. This is part of the T5.4 fix…
+13:02
+To a helper agent
+app-builder (opus): F-20261125-5 app table overflow fix
+You are the app-builder for task F-20261125-5 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app, the site is in app/, Vite + React +…
+17:03
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+17:05
+To a helper agent
+section-analyst (opus): F-20261125-4 resume s7/s1 fixes
+You are the section-analyst for task F-20261125-4 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 2. This is part of the T5.4 fix…
+17:05
+To a helper agent
+research-writer (opus): F-20261125-6 home page numbers
+You are the research-writer for task F-20261125-6 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1. This is part of the T5.4 fix…
+17:06
+To a helper agent
+data-puller (opus): F-20261125-7 FDI stock by sector pull
+You are the data-puller for task F-20261125-7 of the EC391 Senegal Country App (repo /Users/caydenkhullar/Projects/ec391-senegal-app). Attempt 1. This is part of the T5.4 fix…
+18:07
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+18:08
+To a helper agent
+section-analyst (opus): F-20261125-8 section 6 FDI sector fix
+You are running queue task **F-20261125-8: Section 6 FDI by sector chart and fixes (rubric 6.3, 6.6)** for the EC391 Senegal Country App, repo…
+18:08
+To a helper agent
+data-puller (opus): F-20261125-9 manifest punctuation fix
+You are running queue task **F-20261125-9: Methods page semicolons and em dashes from MANIFEST.csv text** for the EC391 Senegal Country App, repo…
+18:35
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+18:36
+To a helper agent
+data-puller (opus): F-20261125-12 keep IMF zeros
+You are running queue task **F-20261125-12: Keep IMF DIP zeros in fdi_by_source.csv, relabel fdi_by_sector.csv** for the EC391 Senegal Country App, repo…
+18:36
+To a helper agent
+section-analyst (opus): F-20261125-13 s7 and home shares
+You are running queue task **F-20261125-13: Section 7 and home: use the FDI debt-inflow sector shares** for the EC391 Senegal Country App, repo…
+18:59
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+19:00
+To a helper agent
+section-analyst (opus): F-20261125-14 s6 IMF zeros
+You are running queue task **F-20261125-14: Rebuild section 6 so IMF zeros show as zeros** for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app.…
+19:01
+To a helper agent
+section-analyst (opus): F-20261125-15 s7 test and paragraph
+You are running queue task **F-20261125-15: Section 7: fix the official-texts switch test, give the WTO-review sentences their own paragraph** for the EC391 Senegal Country App,…
+19:20
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+19:21
+To a helper agent
+app-builder (opus): F-20261125-16 app zero markers
+You are running queue task **F-20261125-16: App: make zero values visible in bar and line charts** for the EC391 Senegal Country App, repo…
+19:21
+To a helper agent
+section-analyst (fable): F-20261125-17 s4 fuel zeros
+You are running queue task **F-20261125-17: Section 4: draw zero fuel shares as zeros in s4-fuel-share** for the EC391 Senegal Country App, repo…
+22:03
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+22:03
+To a helper agent
+app-builder (opus): F-20261125-16 app zero markers
+You are running queue task **F-20261125-16: App: make zero values visible in bar and line charts** for the EC391 Senegal Country App, repo…
+22:04
+To a helper agent
+section-analyst (fable): F-20261125-17 s4 fuel zeros
+You are running queue task **F-20261125-17: Section 4: draw zero fuel shares as zeros in s4-fuel-share** for the EC391 Senegal Country App, repo…
+23:03
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+23:03
+To a helper agent
+section-analyst (opus): F-20261125-18 s6 zero note wording
+You are running queue task **F-20261125-18: Section 6: s6-stock-by-source note says a zero shows no bar (the site now shows '0')** for the EC391 Senegal Country App, repo…
+23:04
+To a helper agent
+app-builder (opus): F-20261125-19 phone axis titles
+You are running queue task **F-20261125-19: App: value-axis title of horizontal bar charts cut off on phones** for the EC391 Senegal Country App, repo…
+23:44
+Human prompt
+Cayden Khullar
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+23:44
+To a helper agent
+section-analyst (fable): F-20261125-20 s4 axis title fix
+You are running queue task **F-20261125-20** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Run Python with `.venv/bin/python`. ## Task…
+Prompts in other AI tools
+
+From prompt-log/OTHER-TOOLS.md Download the Markdown file
+
+Prompts used outside Claude Code
+
+Paste any prompt you used in another AI tool for this project (ChatGPT, Claude.ai, Lovable, Gemini...).
+
+No entries yet
+
+No prompts from other AI tools are logged yet. Team members paste any prompt they used in another AI tool here by hand, with the date and their name.
+
+The template each entry follows
+AI checks
+
+From AI-CHECKS.md Download the Markdown file
+
+AI Checks: where we caught AI output being wrong
+
+Ramondo requires us to "analyze AI output critically." This file is our record of it, submitted alongside the prompt log. Add an entry every time an AI output turns out to be wrong, misleading, unsupported, or not from an approved source. Never delete entries. Newest at the bottom.
+
+Who can add: anyone on the team, and the checker agents. Cayden reviews every entry and adds "Our take" in his own words.
+
+No entries yet
+
+Each entry needs our own take on what went wrong, written by Cayden after he reviews it, so entries are added only after that review. Until then, the candidate entries that our agents and checkers wrote wait in the reviews/ai-checks folder of our repository.
+
+How we check AI output explains where the candidates come from.
+
+The template each entry follows
+How we check AI output
+
+AI agents did most of the work on this site, so we check their output in four ways.
+
+The chart validator. The site will not build if a chart file misses its axis labels, units, sources with links and download dates, footnote or takeaway, or if it cites a website outside our approved list (scripts/validate_charts.py).
+Check scripts. Sections 5, 6, 7 and the case study each have a script that works out the headline numbers a second way, straight from the clean data, and fails if any number differs from the chart files (check_numbers.py in analysis/).
+Independent checker agents. Before we submit, three agents that start fresh, with no memory of how the site was built, check it. One works out every number again from the raw files, one checks every written claim against approved sources, and one grades the site against the course rubric. Our rule is that a checker never runs on the same model as the agent whose work it checks.
+People. Cayden reads every section's takeaways at the review gates, and the group reviews the pages in three rounds. When an agent finds an AI mistake, it writes a candidate entry, and the entry goes into the AI checks once Cayden adds our own take.
+
+The Methods page explains how every number is built from raw data.
+
+PREVIOUS
+Methods
+
+Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.
+
+Every chart on this site is drawn from a chart file that our code built from raw data. Methods lists every source. Prompt Log shows how we used AI. All charts lists every chart file.
+
+Data files last copied into the site on November 26, 2026.

@@ -1,0 +1,545 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CEPII - BACI 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--> 
+ 
+ 
+ --> 
+ 
+ 
+ 
+ 
+ Jobs 
+ 
+ --> 
+ 
+ 
+   
+ 
+ 
+ 
+ Subscribe and Stay Informed 
+ View The CEPII Newsletter 
+ 
+ 
+ 
+ 
+ 
+ 2) this.form.submit();" /> site 
+                 
+ 2) this.form.submit();" /> documents 
+ --> 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ HOME 
+ ABOUT CEPII 
+ RESEARCH 
+ PUBLICATIONS 
+ EVENTS 
+ DATA 
+ EXPERTS 
+ PRESS 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Data visualization 
+ 
+ 
+ 
+ 
+ Profiles 
+ 
+ 
+ 
+ Profils Pays / Country Profiles 
+ 
+ 
+ 
+ 
+ Profils Régions / Region Profiles 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Databases 
+ 
+ 
+ 
+ 
+ International Trade 
+ 
+ 
+ 
+ AVEs-Services 
+ 
+ 
+ 
+ 
+ BACI 
+ 
+ 
+ 
+ 
+ CHELEM 
+ 
+ 
+ 
+ 
+ MAcMap-HS6 
+ 
+ 
+ 
+ 
+ Product Level Trade Elasticities 
+ 
+ 
+ 
+ 
+ Trade Unit Values 
+ 
+ 
+ 
+ 
+ Trade-Volume 
+ 
+ 
+ 
+ 
+ TRADHIST 
+ 
+ 
+ 
+ 
+ U.S. Import Tariffs 2025-2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ Gravity 
+ 
+ 
+ 
+ Gravity 
+ 
+ 
+ 
+ 
+ Language 
+ 
+ 
+ 
+ 
+ TradeProd 
+ 
+ 
+ 
+ 
+ 
+ 
+ Indicators 
+ 
+ 
+ 
+ GeoDep 
+ 
+ 
+ 
+ 
+ IntenSE 
+ 
+ 
+ 
+ 
+ World Trade Flows Characterization 
+ 
+ 
+ 
+ 
+ 
+ 
+ Macroeconomics 
+ 
+ 
+ 
+ EconMap 
+ 
+ 
+ 
+ 
+ EQCHANGE 
+ 
+ 
+ 
+ 
+ Institutional Profiles 
+ 
+ 
+ 
+ 
+ RPROD 
+ 
+ 
+ 
+ 
+ 
+ 
+ Legacy 
+ 
+ 
+ 
+ Export Sophistication 
+ 
+ 
+ 
+ 
+ FDIMap 
+ 
+ 
+ 
+ 
+ GeoDist 
+ 
+ 
+ 
+ 
+ Market Potentials 
+ 
+ 
+ 
+ 
+ Network Trade 
+ 
+ 
+ 
+ 
+ NTM-MAP 
+ 
+ 
+ 
+ 
+ ProdComp 
+ 
+ 
+ 
+ 
+ RCA 
+ 
+ 
+ 
+ 
+ Séries longues macroéconomiques 
+ 
+ 
+ 
+ 
+ TradePrices 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Models 
+ 
+ 
+ 
+ 
+ Long Term Growth 
+ 
+ 
+ 
+ MaGE 
+ 
+ 
+ 
+ 
+ 
+ 
+ Trade Policy 
+ 
+ 
+ 
+ MIRAGE 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BACI 
+ 
+ 
+ 
+ 
+ 
+ 
+ Last update : January 2026 
+ 
+ 
+ 
+ 
+ --> 
+ 
+ 
+ Description 
+ 
+ 
+ BACI provides data on bilateral trade flows for 200 countries at the product level (5000 products). Products correspond to the "Harmonized System" nomenclature (6 digit code). 
+  
+ See the BACI webpage . 
+ 
+ Reference document to cite:   Gaulier, G. and Zignago, S. (2010) BACI: International Trade Database at the Product-Level. The 1994-2007 Version. CEPII Working Paper, N°2010-23. BibTex 
+ Person in charge & contact:  Pierre Cotterlaz, baci cepii.fr 
+ 
+ Licence:   Etalab 2.0 
+ 
+ 
+ 
+ Download 
+ - 
+ 
+ 
+ 
+ Last update: January 30, 2026 . See the release notes . 
+ 
+This is the 202601 version. 
+  
+ 
+ HS92 (1995-2024) 
+ HS96 (1996-2024) 
+ HS02 (2002-2024) 
+ HS07 (2007-2024) 
+ HS12 (2012-2024) 
+ HS17 (2017-2024) 
+ HS22 (2022-2024) 
+ 
+ 
+ 
+ 
+ 
+ 
+ Methodology 
+ - 
+ 
+ 
+ BACI relies on data from the United Nations Statistical Division ( Comtrade dataset). Since countries report both their imports and their exports to the United Nations, the raw data we use may have duplicates flows: trade from country i to country j may be reported by i as an export to j and by j as an import from i . The reported values should match, but in practice are virtually never identical, for two reasons: 
+ 
+1) Import values are reported CIF (cost, insurance and freight) while exports are reported FOB (free on board). 
+2) Mistakes are made, because of uncertainty on the final destination of exports, discrepancies in the classification of a given product, etc... 
+ 
+BACI provides a unique, reconciled trade flow by implementing an harmonization procedure whose two main ingredients are: 
+ 
+1) CIF costs are estimated and removed from import values to compute FOB import values. 
+2) The reliability of each country as a reporter of trade data is assessed. If a reporter tends to provide data that are very different from the ones of its partners, it will be considered as unreliable and will be assigned a lower weight in the determination of the reconciled trade flow value. 
+ 
+ 
+ 
+ F.A.Q. 
+ - 
+ 
+ 
+ See the BACI webpage . 
+ 
+ 
+ 
+ Archives 
+ - 
+ 
+ 
+ See the BACI webpage . 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Tweet 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ --> 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Contact 
+ Legal Mentions 
+ Site Map 
+ Get to CEPII 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

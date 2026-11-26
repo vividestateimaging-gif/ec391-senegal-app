@@ -1,0 +1,720 @@
+Skip to content
+★
+Senegal Country App
+EC391 International Trade, Group 1
+Home
+1
+Country profile
+2
+Macro and governance
+3
+Openness and trade
+4
+Comparative advantage
+5
+Value chains
+6
+FDI
+7
+Trade policy
+Case study
+Methods
+Prompt Log
+
+SECTION 7
+
+Trade policy and major agreements
+
+Tariffs, trade agreements, regional blocs, non-tariff measures, investment treaties and special economic zones.
+
+ON THIS PAGE
+
+7.1 Is Senegal in the WTO, and how high are its tariffs?
+7.2 Which trade agreements does Senegal have?
+7.3 Which regional blocs, and how far have they integrated?
+7.4 What non-tariff measures does Senegal use?
+7.5 How many investment treaties does Senegal have, and with whom?
+7.6 Do special economic zones draw foreign investment?
+7.7 What are the recent restrictions and controversies?
+A note on the data
+
+Senegal does not set its own import tariff. Like the other WAEMU members, it has applied the ECOWAS common external tariff since 1 January 2015 (s7-integration-stages). Its own trade policy works through other tools: export taxes and bans that keep raw materials at home, seasonal import freezes, investment treaties and special economic zones (s7-restrictions, s7-bits-table, s7-sez-regime). Class framed tariffs as just one tool of industrial policy (class, Sep 3), so this page covers the other tools too.
+
+Three cautions about the sources. The newest WTO review of Senegal's trade policy dates from 2017, so rules taken from it carry that year and may have changed since (s7-restrictions). Senegal's latest inventory of non-tariff measures is from 2012 (s7-ntm-chapters). And a few recent facts come from official texts of ECOWAS, the African Union and the AfCFTA Secretariat, the US Trade Representative and the Federal Register, and Senegal's official journal. Those sources are waiting for our professor's approval. Each sentence that uses one names it and ends with "(pending clearance)", and where an approved source covers the same point we give that too (s7-agreements, s7-sez-regime).
+
+FROM CLASS
+
+Tariffs in a small country
+
+A small country cannot push world prices down, so its buyers pay the whole tariff and the country loses overall. We read Senegal's tariffs as a cost to its buyers.
+
+Lecture: November 17, 2026
+
+WTO rules: tariff bindings and most-favored-nation treatment
+
+WTO members promise tariff ceilings, called bindings, and charge every member the same normal rate, called most-favored nation. We compare Senegal's applied and bound tariffs.
+
+Lecture: November 19, 2026
+
+Infant-industry protection
+
+Infant-industry protection shields a young industry until it learns enough to compete, but nobody knows the learning curve in advance. We read Senegal's tariff peaks with that caveat.
+
+Lecture: October 29, 2026
+
+Show 4 more from class
+7.1 Is Senegal in the WTO, and how high are its tariffs?
+
+Yes. Senegal has been a WTO member since 1 January 1995, and a GATT member since 27 September 1963 (WTO, Senegal and the WTO). It is on the WTO's list of least developed countries (s7-agreements). Its average MFN applied tariff, the normal duty it charges on imports from WTO members, is 12.0% (2025). That is the ECOWAS common external tariff. It ranks 95 of 132 economies worldwide and 10 of 36 in Sub-Saharan Africa, where 1 is the lowest average tariff (s7-tariff-ranks). Peaks are common: 38.6% of tariff subheadings (six-digit product codes) carry a duty above 15%, and the top rate is 35% (s7-tariff-ranks, s7-bound-applied).
+
+How to read the rank. Because 1 is the lowest tariff, a high rank number means a high tariff. N is the 132 economies in the WTO's 2026 tariff profiles that have an applied average, with the European Union counted once. In Sub-Saharan Africa it is the 36 of the World Bank's 48 economies that have a value (s7-tariff-ranks). Economies with the same average share the best rank of their group. Senegal shares rank 95 with 14 other economies that apply the same 12.0% average, including its neighbours on the common tariff (s7-tariff-ranks, s7-bloc-members). Its 12.0% is above the global median of 7.7% and equal to the Sub-Saharan median (s7-tariff-ranks). So the rank is not a grade on Senegal's own choices. It shows where the bloc's tariff sits: higher than in most of the world, and typical for the region.
+
+Senegal's tariff ranks, worldwide and in Sub-Saharan Africa
+Senegal's tariff ranks, worldwide and in Sub-Saharan Africa. Values in percent and rank (1 = best as stated in each row).
+Measure	Year	Senegal	Global rank (of N)	Sub-Saharan Africa rank (of N)	Economies with Senegal's exact value	Rank 1 means	Median, all economies	Median, Sub-Saharan Africa
+MFN applied tariff, simple average, all products	2025	12.0%	95 of 132	10 of 36	15 worldwide, 14 in the region	1 = lowest average tariff	7.7%	12.0%
+MFN applied tariff, simple average, agricultural products	2025	15.7%	84 of 132	12 of 36	14 worldwide, 13 in the region	1 = lowest average tariff	12.3%	15.7%
+MFN applied tariff, simple average, non-agricultural products	2025	11.5%	97 of 132	11 of 36	13 worldwide, 13 in the region	1 = lowest average tariff	7.0%	11.5%
+MFN applied tariff, trade-weighted average, all products	2024	9.2%	77 of 111	11 of 30	1 worldwide, 1 in the region	1 = lowest average tariff	6.6%	10.2%
+Share of subheadings with an applied duty above 15% (international peaks)	2025	38.6%	106 of 132	13 of 36	14 worldwide, 14 in the region	1 = fewest peaks	10.8%	38.6%
+Share of subheadings with a WTO binding	WTO schedule (no year)	100.0%	1 of 138	1 of 41	68 worldwide, 11 in the region	1 = most subheadings bound	99.9%	38.9%
+
+Takeaway. Senegal's 12.0% average tariff ranks 95 of 132 worldwide and 10 of 36 in Sub-Saharan Africa (1 = lowest), a rank it shares with 14 other economies that apply the same rate. It is above the global median of 7.7% and equal to the Sub-Saharan median. Weighted by what it imports, its tariff is 9.2%, below the regional median of 10.2% (11 of 30 in the region).
+
+Rank in 2025 on MFN applied simple average tariff, all products (1 = lowest): 95th of 132 worldwide and 10th of 36 in Sub-Saharan Africa.
+
+Units: percent and rank (1 = best as stated in each row)
+
+Note: Ranks over every economy in the WTO World Tariff Profiles 2026 with a value. For the simple average that is 132 economies, with the latest year 120 in 2025 and 12 in 2024. The European Union is one WTO member, so it counts once and its member states are not listed. 14 of the 132 have no WTO bound schedule in the file. Sub-Saharan Africa = the World Bank's Sub-Saharan economies with a value (36 of 48). Values are published to one decimal. Economies with the same value share the best rank of their group, and the group's size is shown. Every ECOWAS member on the common tariff has the same simple averages, so ties are large. Medians are our calculation.
+
+Sources: WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables (all WTO members), retrieved November 7, 2026. WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary trade tables, retrieved November 7, 2026. World Bank country metadata via data/clean/regions.csv (Sub-Saharan Africa list), retrieved November 7, 2026.
+
+Chart file charts/s7-tariff-ranks.json, made by analysis/s7/tariffs.py. Answers question 7.1.
+
+Peaks. The WTO counts any duty above 15% as an international peak. Peaks cover 38.6% of Senegal's subheadings, against a global median of 10.8%. That ranks 106 of 132 worldwide and 13 of 36 in Sub-Saharan Africa, where 1 means the fewest peaks (s7-tariff-ranks). The peaks come from the common tariff's two top bands: 20% for final consumer goods and 35% for "goods specifically for economic development". The lower bands are 0% for essential social goods, 5% for raw materials and capital goods and 10% for intermediate goods (s7-cet-bands). So the tariff rises with how finished a good is. That shelters local firms that make finished goods for the home market, while keeping their inputs cheap.
+
+Farm goods are taxed more. Their average is 15.7%, against 11.5% for other goods, and the largest group of agricultural subheadings (43.8%) sits in the 20% band (s7-tariff-ranks, s7-cet-bands). Other economies protect farming too, with a global median of 12.3% for farm goods against 7.0% for other goods. Worldwide, Senegal's farm tariff therefore ranks better (84 of 132) than its tariff on other goods (97 of 132), with 1 = lowest. In Sub-Saharan Africa the two ranks are 12 and 11 of 36 (s7-tariff-ranks).
+
+Class discussed infant-industry protection, which shields a young industry until it learns enough to compete, though nobody knows the learning curve in advance (class, Oct 29). Juhasz's study of the Napoleonic blockade showed accidental protection building a lasting French cotton industry. Planned policies differ from accidents, so it shows what is possible, not what will happen in Senegal (class, Oct 29). We read Senegal's tariff peaks with both points in mind. They raise prices for local buyers now, for a payoff in local industry that may or may not come.
+
+Senegal's tariff by ECOWAS common external tariff band, 2025
+
+The top band (35%) is above Senegal's 30% WTO ceiling
+
+0
+0
+0
+10
+20
+30
+40
+35% (goods specifically for economic development)
+20% (final consumer goods)
+10% (intermediate goods)
+5% (raw materials and capital goods)
+0% (essential social goods)
+Agricultural subheadings, 2025 (% of subheadings)
+Non-agricultural subheadings, 2025 (% of subheadings)
+Agricultural imports, 2024 (% of import value)
+Non-agricultural imports, 2024 (% of import value)
+Share, % of subheadings or of import value
+Common external tariff band (dutyrate and the goods it covers)
+
+Takeaway. The largest group of agricultural subheadings (43.8%) is in the 20% band. The 35% top band, which breaks Senegal's 30% WTO ceiling, covers 10.8% of agricultural subheadings and 10.3% of agricultural import value, but only 0.5% of non-agricultural subheadings.
+
+Units: percent
+
+Note: The ECOWAS common external tariff took effect on 1 January 2015 with 5 bands (0%, 5%, 10%, 20% and 35%) (WTO Trade Policy Review (2017), WAEMU report, para 3.43, and WTO Trade Policy Review (2017), WAEMU report, para 3.40 for the start date). The WTO profile reports shares by duty range (duty-free, 0 to 5%, 5 to 10%, 15 to 25% and 25 to 50%). Senegal has exactly 5 distinct applied rates and a maximum of 35%, and the ranges between bands are empty, so each range holds one band and we label it with that band. Shares of subheadings are pro rata shares of HS six-digit subheadings (2025). Import shares use 2024 import values. Every subheading is bound at no more than 30%, so all of the 35% band is above the binding.
+
+Sources: WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Senegal, retrieved November 7, 2026. WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members, retrieved November 7, 2026. WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables (all WTO members), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s7-cet-bands.json, made by analysis/s7/tariffs.py. Answers questions 7.1 and 7.3.
+
+Bound versus applied. A bound tariff is the ceiling a country has promised the WTO not to exceed. Senegal has bound every subheading, at no more than 30% (s7-bound-applied). That ranks 1 of 138 worldwide and 1 of 41 in Sub-Saharan Africa, where 1 means the most subheadings bound. The rank is shared by 68 economies worldwide, Senegal included, and by 11 in the region (s7-tariff-ranks). Its peers bind far less: 33.6% of subheadings for Côte d'Ivoire, 14.9% for Ghana and 40.0% for Mali (s7-bound-applied). For trading partners and investors, a full binding is a promise that duties will not rise above the ceiling. The catch is that the common tariff's 35% band already breaks Senegal's 30% ceiling on 10.8% of agricultural and 0.5% of non-agricultural subheadings (s7-bound-applied). The WTO's last review, in 2017, counted 115 tariff lines applied above the binding (s7-bound-applied).
+
+Bound versus applied tariffs, Senegal and peers
+Bound versus applied tariffs, Senegal and peers. Values in percent (shares of HS six-digit subheadings, or duty rates).
+Economy	ISO3	Subheadings with a WTO binding (%)	Bound duty, simple average (%)	Highest bound duty (%)	MFN applied duty, simple average 2025 (%)	Highest applied duty (%)	Applied subheadings above 15% (%)	What the binding means
+Senegal	SEN	100	30	30	12	35	38.6	Every subheading has a WTO ceiling, at most 30%. The common tariff's 35% band breaks it on 10.8% of agricultural and 0.5% of non-agricultural subheadings.
+Côte d'Ivoire	CIV	33.6	11.2	64	12	35	38.6	66.4% of subheadings have no WTO ceiling at all.
+Ghana	GHA	14.9	91.9	99	12	35	38.6	85.1% of subheadings have no WTO ceiling at all.
+Mali	MLI	40	29.1	75	12	35	38.6	60.0% of subheadings have no WTO ceiling at all.
+
+Takeaway. Senegal is the only one of the four with every tariff line bound, at no more than 30%. The common tariff's 35% top band therefore puts 10.8% of its agricultural and 0.5% of its non-agricultural subheadings above its own WTO ceiling.
+
+Units: percent (shares of HS six-digit subheadings, or duty rates)
+
+Note: Bound duty = the ceiling a country promised in the WTO. Applied = what it charges today. Bound averages cover bound subheadings only, so they compare poorly across countries with different binding coverage. Applied rates above 15% are what the WTO calls international peaks (WTO Trade Policy Review (2017), WAEMU report, Table 3.7 notes). The 35% subheadings sit in the WTO's 25 to 50% applied range (2025), which in Senegal holds only the common tariff's top rate (see s7-cet-bands). Shares are pro rata shares of HS six-digit subheadings, and the WTO warns that bound and applied schedules use different nomenclatures. The WTO's last review counted 115 tariff lines applied above the binding (WTO Trade Policy Review (2017), Senegal annex, para 3.19).
+
+Sources: WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables (all WTO members), retrieved November 7, 2026. WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Senegal, retrieved November 7, 2026. WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Côte d'Ivoire, retrieved November 7, 2026. WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Ghana, retrieved November 7, 2026. WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Mali, retrieved November 7, 2026. WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, Annex 7: Senegal, retrieved November 7, 2026. WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members, retrieved November 7, 2026.
+
+Chart file charts/s7-bound-applied.json, made by analysis/s7/tariffs.py. Answers question 7.1.
+
+Weighted by what Senegal actually imports, its tariff is 9.2% (2024). That ranks 77 of 111 worldwide and 11 of 30 in Sub-Saharan Africa, again with 1 = lowest, and it is below the regional median of 10.2% (s7-tariff-ranks). Côte d'Ivoire, Ghana and Mali charge the same simple averages as Senegal, so only their weighted averages differ: 8.3% for Côte d'Ivoire (2024), 10.0% for Ghana (2023) and 10.4% for Mali (2023). The gap comes from what each country buys, not from its tariff schedule (s7-tariff-peers).
+
+Average MFN applied tariff, Senegal and peers, 2025
+
+Simple averages are identical because all four apply the ECOWAS common external tariff
+
+0
+5
+10
+15
+Trade-weighted average, all products
+Simple average, non-agricultural products
+Simple average, agricultural products
+Simple average, all products
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Sub-Saharan Africa, median (our calculation)
+MFN applied tariff, % (average over tariff subheadings)
+Tariff measure
+
+Takeaway. Senegal, Côte d'Ivoire, Ghana and Mali all charge the same 12.0% average MFN tariff because they apply one common ECOWAS tariff. Only the trade-weighted averages differ (Senegal 9.2%, Côte d'Ivoire 8.3%, Ghana 10.0% and Mali 10.4%), because each country imports a different mix of goods.
+
+Rank in 2025 on MFN applied simple average tariff, all products (1 = lowest): 95th of 132 worldwide and 10th of 36 in Sub-Saharan Africa.
+
+Units: percent
+
+Note: MFN applied duties from the WTO World Tariff Profiles 2026. Simple average = unweighted mean over HS six-digit subheadings, 2025. Trade-weighted average = HS six-digit averages weighted by import values, for Senegal 2024, Côte d'Ivoire 2024, Ghana 2023 and Mali 2023. Agricultural products follow the WTO Agreement on Agriculture definition. Sub-Saharan Africa = median of the World Bank's Sub-Saharan economies with a value (36 for simple averages, 30 for the trade-weighted average), our calculation, because the WTO publishes no regional figure. Rank: 1 = lowest simple average. Economies with the same average share the best rank of their group. N = 132 economies with an applied average in the World Tariff Profiles 2026, the European Union counted once as the WTO does.
+
+Sources: WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables (all WTO members), retrieved November 7, 2026. WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary trade tables, retrieved November 7, 2026. World Bank country metadata via data/clean/regions.csv (Sub-Saharan Africa list), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s7-tariff-peers.json, made by analysis/s7/tariffs.py. Answers question 7.1.
+
+What this means for trade and investment. Imports face higher tariffs in Senegal than in most economies. But 14 of the 15 West African countries in the bloc table apply the same 12.0% average, and the exception, Cabo Verde, is at 11.9% (s7-bloc-members). So the tariff does not favour one West African location over another for a firm that imports from outside the region.
+
+7.2 Which trade agreements does Senegal have?
+
+Senegal trades under 3 agreements in force. Two are West African customs unions that cover goods, WAEMU and ECOWAS. The third is the Africa-wide AfCFTA, the only one whose text also covers services and investment (s7-agreements). Senegal has no two-way free trade deal with the European Union or the United States. It relies on one-way preferences instead, because the West Africa Economic Partnership Agreement with the EU is not in force (s7-agreements).
+
+WAEMU (West African Economic and Monetary Union, UEMOA in French). Partners: the 7 other WAEMU members. Signed 10 January 1994, in force 1 August 1994, and a customs union since 1 January 2000. Scope: goods, plus standards and competition rules (s7-agreements).
+ECOWAS (Economic Community of West African States), revised treaty. Partners: the 11 other members since 29 January 2025. Signed 24 July 1993, in force 23 August 1995. Scope: goods, plus standards (s7-agreements).
+AfCFTA (African Continental Free Trade Area). Partners: 53 other African signatories. Signed 21 March 2018, in force 30 May 2019. Scope: goods, services and investment, plus standards and intellectual property (s7-agreements).
+
+Scope comes from DESTA, a research database that reads each treaty and counts a topic only when the text has a substantive provision on it. On DESTA's depth scale of 0 to 7, the AfCFTA scores 5, WAEMU 3 and ECOWAS 2 (s7-agreements). "Goods only" for WAEMU and ECOWAS means no substantive services or investment chapter, though DESTA's detailed coding finds some services and investment language in both. The AfCFTA's score is our own calculation with DESTA's published rule, not an official DESTA value, and the AfCFTA's notification to the WTO covers goods only (s7-agreements).
+
+The AfCFTA has been in force since 30 May 2019, and the WTO lists Senegal as a party (s7-agreements). According to the African Union and the AfCFTA Secretariat (s7-agreements), Senegal ratified it on 12 March 2019 but has not yet put its tariff schedule into national law, so it does not yet trade under AfCFTA preferences (pending clearance).
+
+One-way preferences are tariff cuts that a richer economy grants without asking for anything back, so they do not count as preferential trade agreements (s7-agreements). As a least developed country, Senegal qualifies for the EU's Everything But Arms scheme, which lets all goods except arms enter duty-free. The WTO's preference database lists no end date for it (s7-agreements). The same database still lists Senegal as a beneficiary of the US African Growth and Opportunity Act (AGOA) in November 2026, and the WTO records AGOA from 18 May 2000 (s7-agreements). According to the US Trade Representative and the Federal Register (s7-agreements), Senegal was designated for 2026, and AGOA was extended to 31 December 2028 by Public Law 119-103 (pending clearance).
+
+Older deals with Europe, the Yaoundé and Lomé conventions, are inactive or ended. The Cotonou Agreement's one-way EU trade preferences ended on 31 December 2007, and its successor, the Samoa Agreement, is signed but not in force (s7-agreements). The West Africa EPA, a two-way deal with the EU, was initialled on 30 June 2014, and the WTO still lists it as under negotiation (s7-agreements).
+
+Senegal's trade agreements: partners, dates and scope
+
+↔ Scroll sideways to see the whole table.
+
+Senegal's trade agreements: partners, dates and scope. Values in dates, counts and DESTA flags.
+Agreement	Type	Partners	Signed	In force	Scope (DESTA)	Depth (DESTA, 0 to 7)	Status in 2026
+West African Economic and Monetary Union	Customs union	7 other WAEMU members	10 January 1994	1 August 1994 (treaty), 1 January 2000 (customs union)	Goods only. Also standards and competition	3	In force. 8 members, all on the CFA franc (BCEAO)
+Economic Community of West African States (ECOWAS), revised treaty	Customs union	11 other ECOWAS members since 29 January 2025	24 July 1993	23 August 1995	Goods only. Also standards	2	In force. 12 members after Burkina Faso, Mali and Niger left on 29 January 2025 (BCEAO chronology)
+African Continental Free Trade Area (AfCFTA)	Free trade area	53 other African signatories	21 March 2018	30 May 2019	Goods, services and investment. Also standards and intellectual property	5 (derived, not an official DESTA value)	In force. Senegal is a party (WTO). Senegal ratified on 12 March 2019 but has not yet put its tariff schedule into national law, so it does not yet trade under AfCFTA preferences (AU, AfCFTA Secretariat) (pending clearance)
+African Economic Community	Customs union as its goal (DESTA)	51 other African states	1991	1994	Goods only. Also standards	2	Framework treaty in force since 12 May 1994 (UNCTAD). Listed, not counted as a working trade agreement here
+EC West African States EPA	Not coded	42 other parties (the EU and West African states)	2014	No date recorded	Not coded by DESTA	n/a	Not in force. Initialled on 30 June 2014, the WTO still lists it as under negotiation
+Cotonou Agreement	Partial scope (some goods)	90 other parties (European Union and ACP states)	2000	2003	Goods and investment. Also standards	2	One-way EU trade preferences ended on 31 December 2007 (WTO review). Successor Samoa Agreement signed, not in force (UNCTAD)
+Lome IV	Partial scope (some goods)	79 other parties (EC and ACP states)	1989	1991	Goods, services and investment. Also competition	3	Ended, followed by the Cotonou Agreement (DESTA)
+Lome III	Partial scope (some goods)	74 other parties (EEC and ACP states)	8 December 1984	1 March 1986	Goods, services and investment. Also competition	3	Inactive since 1 September 1991 (WTO)
+Lome II	Partial scope (some goods)	66 other parties (EEC and ACP states)	31 October 1979	1 January 1981	Goods only	0	Inactive since 1 March 1986 (WTO)
+Lome I	Partial scope (some goods)	54 other parties (EEC and ACP states)	28 February 1975	1 April 1976	Goods only	0	Inactive since 1 January 1981 (WTO)
+Yaounde II	Free trade area	23 other parties (EEC and African states)	29 July 1969	1 January 1971	Goods only	1	Inactive since 1 April 1976 (WTO)
+Yaounde I	Partial scope (some goods)	23 other parties (EEC and African states)	20 July 1963	1 January 1964	Goods and investment	1	Inactive since 1 January 1971 (WTO)
+Economic Community of West African States (ECOWAS)	Customs union	14 other West African states	1975	1975	Goods only	1	Replaced by the revised treaty, terminated 23 August 1995 (UNCTAD)
+West African Economic Community (CEAO)	Customs union	6 other West African states	1973	1974	Goods only	1	Historical, it succeeded UDEAO (BCEAO chronology)
+Customs and Economic Union of West African States (UDEAO)	Not coded	6 other West African states	1966	1966	Not coded by DESTA	n/a	Historical (DESTA only)
+West African Customs Union (UDAO)	Not coded	6 other West African states	1959	No date recorded	Not coded by DESTA	n/a	Historical (DESTA only)
+Morocco Senegal	Partial scope (some goods)	Morocco	1963	No date recorded	Goods only	0	Status unclear, DESTA records no entry into force
+Senegal Tunisia	Not coded	Tunisia	1962	No date recorded	Not coded by DESTA	n/a	Status unclear, DESTA records no entry into force
+EU Everything But Arms (part of the EU GSP)	One-way preference (not a PTA)	European Union	n/a	No end date listed (WTO preference database)	Goods, duty-free for all but arms	n/a	Senegal qualifies as a least developed country (WTO)
+US African Growth and Opportunity Act (AGOA)	One-way preference (not a PTA)	United States	n/a	18 May 2000 (WTO record)	Goods, duty-free for eligible products	n/a	WTO still lists Senegal as a beneficiary (November 2026). USTR designated Senegal for 2026, and AGOA was extended to 31 December 2028 by Public Law 119-103 (pending clearance)
+
+Takeaway. Senegal trades under 3 agreements in force: WAEMU and ECOWAS, both customs unions covering goods, and the AfCFTA, the only one whose text also covers services and investment (DESTA depth 5 of 7, against 3 for WAEMU and 2 for ECOWAS). It has no reciprocal deal with the EU or the US and relies on one-way preferences instead, because the West Africa EPA is not in force.
+
+Units: dates, counts and DESTA flags
+
+Note: Every DESTA v2.3 (Sept 2025) base treaty that includes Senegal (18 treaties), plus two one-way preference schemes, which are not PTAs because Senegal gives nothing back. Dates: WTO RTA database where it has the agreement, otherwise DESTA's year. Scope uses DESTA's depth flags, which count a topic only when the text has a substantive provision on it. So 'goods only' for WAEMU and ECOWAS means no substantive services or investment chapter, although DESTA's detailed coding finds some services and investment language. Depth adds 7 such flags (full free trade, services, investment, standards, public procurement, competition, intellectual property). AfCFTA's depth is our own calculation, applying DESTA's published rule to DESTA's coding, so it is not an official DESTA value. The WTO notification of AfCFTA covers goods only. DESTA and the WTO list still show Burkina Faso, Mali and Niger in ECOWAS, so membership after 29 January 2025 comes from the BCEAO chronology. Partner counts for WAEMU and ECOWAS are current members, others are the largest member list DESTA records. The African Economic Community treaty is a framework treaty, so it is listed but not counted among the agreements in force. Status as of 7 November 2026.
+
+Pending clearance: Some dates and legal facts here come from official texts (ECOWAS, the African Union and AfCFTA Secretariat, the US Trade Representative and the Federal Register, and Senegal's official journal) that are waiting for our professor's approval. Each one is marked (pending clearance).
+
+Sources: DESTA, Design of Trade Agreements database, v2.3 (Sept 2025) (treaty list and content coding), retrieved November 7, 2026. WTO Regional Trade Agreements database, full export, retrieved November 7, 2026. BCEAO, chronology of key events of the BCEAO and UMOA, retrieved November 7, 2026. BCEAO, presentation of the West African Monetary Union (UMOA), member list, retrieved November 7, 2026. UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal, retrieved November 8, 2026. WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members, retrieved November 7, 2026. WTO Preferential Trade Arrangements database, Senegal as beneficiary, retrieved November 7, 2026. WTO, least-developed countries page, retrieved November 7, 2026. AfCFTA Secretariat, status of tariff offers (September 2026), retrieved November 7, 2026. African Union, AfCFTA status list (signature, ratification, deposit), retrieved November 7, 2026. Federal Register notice on the AGOA extension, retrieved November 7, 2026. USTR notice in the Federal Register, AGOA designations for 2026, retrieved November 7, 2026.
+
+Chart file charts/s7-agreements.json, made by analysis/s7/agreements.py. Answers question 7.2.
+
+Do the preferences matter? Yes. They do most of the work for Senegal's exporters. In its top 5 markets for each product group, the normal MFN duty on its exports would average 6.6%. After preferences Senegal pays 0.1%, and 97% of the value enters duty-free (s7-market-access). The EU's normal duty on Senegal's farm exports averages 8.9%, and preferences cut it to zero. China, its top farm market (302 million US$ in 2024), has a normal duty of 14.9% on these goods but lets 99.6% of their value in duty-free. Mali, its top non-agricultural market (1,315 million US$ in 2023), let all of it in duty-free that year under regional free trade. The main exception is Viet Nam, which gives Senegal's farm exports (81 million US$ in 2023) no preference, so they pay its normal duty, 5.0% on average (s7-market-access).
+
+What this means for trade. For now, Senegal's exporters face almost no tariffs in their main markets. But one-way preferences are not Senegal's to keep. Everything But Arms is for least developed countries, and the US can declare a country ineligible for AGOA if it judges that conditions such as the rule of law or workers' rights are not met (WTO Trade Policy Review (2017), WAEMU report, para 2.21 to 2.22).
+
+Duties Senegal's exports face in its top 5 markets for each product group
+Duties Senegal's exports face in its top 5 markets for each product group. Values in US$ million and percent.
+Market	Products	Year	Senegal's exports to it (US$ million)	Market's MFN duty, trade-weighted (%)	Preference margin (points)	Duty after preferences (%)	Export value entering duty-free (%)
+China	Agricultural	2024	302	14.9	14.8	0.1	99.6
+India	Agricultural	2024	129	5.8	5.1	0.7	80.5
+European Union	Agricultural	2024	108	8.9	8.9	0.0	100.0
+Viet Nam	Agricultural	2023	81	5.0	0.0	5.0	0.6
+Mali	Agricultural	2023	77	26.8	26.8	0.0	100.0
+Mali	Non-agricultural	2023	1,315	12.4	12.4	0.0	100.0
+China	Non-agricultural	2024	786	0.3	0.3	0.0	100.0
+European Union	Non-agricultural	2024	648	3.7	3.7	0.0	100.0
+India	Non-agricultural	2024	610	4.5	4.4	0.1	97.5
+Switzerland	Non-agricultural	2024	556	0.0	0.0	0.0	100.0
+All 10 market and product pairs	Weighted by Senegal's exports	n/a	4,612	6.6	6.5	0.1	97.4
+
+Takeaway. Preferences do most of the work for Senegal's exporters. In its top markets the normal MFN duty would average about 6.6%, but after preferences Senegal pays about 0.1%, and 97% of the value enters duty-free. Mali, the top non-agricultural market, takes everything duty-free under regional free trade.
+
+Units: US$ million and percent
+
+Note: WTO World Tariff Profiles 2026, part B (exports to major markets, as reported by each importing market, latest year available). MFN duty = the market's normal duty on these goods, weighted by Senegal's exports. Preference margin = how much lower the best duty Senegal can use is, for example under ECOWAS, the EU's Everything But Arms scheme or other schemes for least developed countries. Duty after preferences = MFN duty minus the margin, our calculation. The last row weights the 10 market and product pairs by export value, our calculation. The WTO's own figure for the duty faced in the top 5 markets, all products, is 0.1%.
+
+Sources: WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Senegal, retrieved November 7, 2026. WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary trade tables, retrieved November 7, 2026.
+
+Chart file charts/s7-market-access.json, made by analysis/s7/tariffs.py. Answers questions 7.1 and 7.2.
+
+7.3 Which regional blocs, and how far have they integrated?
+
+WAEMU is Senegal's deepest bloc. It is a customs union plus a monetary union, so Senegal sets neither its own tariff nor its own exchange rate. ECOWAS is a customs union with the same tariff but no common currency. The AfCFTA is only a free trade area. Neither West African bloc is a full common market yet (s7-integration-stages).
+
+Blocs climb a ladder. A free trade area removes tariffs inside the bloc. A customs union adds one common tariff on outsiders. A common market adds free movement of workers and capital. An economic union adds shared policies, and a monetary union adds one currency (s7-integration-stages).
+
+WAEMU has 8 members. It has been a customs union since 1 January 2000, and its currency, the CFA franc, has been fixed to the euro since 1 January 1999, with one central bank, the BCEAO (s7-integration-stages). Goods move duty-free inside WAEMU when they meet its rules of origin. Under the rule in the WTO's 2017 review, an industrial good made with inputs from outside the bloc qualifies if it changes its four-digit tariff heading or has regional value added of at least 30% of its ex-factory price (s7-integration-stages). An older WTO summary of the treaty signed in 1994 gives a rule of 40% value added, and notes that WAEMU's Council of Ministers may change these percentages (s7-integration-stages). It is not yet a common market. As of the WTO's 2017 review, goods still did not move freely, with informal taxes and road checkpoints (s7-integration-stages).
+
+ECOWAS has had 12 members since Burkina Faso, Mali and Niger left on 29 January 2025, a date we take from the BCEAO (s7-bloc-members). The three are members of the Alliance of Sahel States. They stay in WAEMU, so they still share the CFA franc and the common tariff with Senegal (s7-bloc-members, s7-integration-stages). The ECOWAS common external tariff has applied since 1 January 2015. Free movement of people is partly in place, under a protocol in force since 8 April 1980. A single currency is planned. It was first targeted for 2020 and does not exist yet (s7-integration-stages). According to ECOWAS (s7-integration-stages), Senegal's president has chaired the bloc since 19 July 2026 (pending clearance).
+
+The AfCFTA is a free trade area. Its members are phasing out tariffs between themselves, and each keeps its own tariff on outsiders. It has been in force since 30 May 2019, and the WTO lists Senegal as a party (s7-integration-stages). According to the AfCFTA Secretariat (s7-integration-stages), Senegal has ratified it and its tariff schedule has been adopted, but the schedule is not yet in national law, so Senegal is not yet trading under the agreement (pending clearance). According to the Secretariat's tracker (s7-bloc-members), only Ghana and Nigeria, of the 15 West African countries in the bloc table, trade under the AfCFTA so far (pending clearance).
+
+The common tariff holds across both blocs. Of the 15 West African countries in the bloc table, 14 apply the same 12.0% average tariff, including Burkina Faso, Mali and Niger. The exception is Cabo Verde, at 11.9% (2024) (s7-bloc-members).
+
+What this means for trade and investment. Inside the blocs, trade can be duty-free: all of Senegal's 1,315 million US$ of non-agricultural exports to Mali entered duty-free in 2023 (s7-market-access). The price is control. Senegal cannot set its own tariff or move its own exchange rate (s7-integration-stages). Section 9 looks at what the fixed exchange rate means now that Senegal exports oil (s9-export-mix).
+
+How far each bloc has integrated: the integration ladder
+
+↔ Scroll sideways to see the whole table.
+
+How far each bloc has integrated: the integration ladder. Values in stage reached (yes, partly, no).
+Bloc	Members now	Free trade inside the bloc	Common external tariff (customs union)	Common market (free movement of people and capital)	Monetary union	Stage reached	Senegal
+WAEMU (UEMOA)	8	Yes, for goods that meet its rules of origin. Industrial goods made with inputs from outside the bloc must change their four-digit tariff heading or have regional value added of at least 30% of the ex-factory price (2017 WTO review)	Yes. Customs union since 1 January 2000. Applies the ECOWAS common tariff since 1 January 2015	Not yet. Goods still do not move freely, with informal taxes and road checkpoints (WTO review)	Yes. One currency, the CFA franc, fixed to the euro since 1 January 1999, and one central bank, the BCEAO	Customs union plus monetary union	Member
+ECOWAS (CEDEAO)	12	Yes in principle, limited in practice by rules of origin and paperwork (WTO review)	Yes. Common external tariff since 1 January 2015. The WTO classes ECOWAS as a customs union	Partly. Free movement of persons protocol signed 29 May 1979, in force 8 April 1980 (UNCTAD)	No. A single currency is planned. It was first targeted for 2020 (WTO review)	Customs union	Member. Senegal's president has chaired ECOWAS since 19 July 2026 (pending clearance)
+AfCFTA	54 signatories (DESTA)	Being phased in. In force since 30 May 2019 (WTO)	No, each member keeps its own external tariff	No	No	Free trade area	Party (WTO). Ratified, tariff schedule adopted but not yet in national law, so not yet trading under it (pending clearance)
+
+Takeaway. WAEMU is Senegal's deepest bloc, a customs union plus a monetary union, so Senegal sets neither its own tariff nor its own exchange rate. ECOWAS is a customs union with the same tariff but no common currency, and the AfCFTA is only a free trade area, which Senegal has ratified but does not yet trade under (pending clearance).
+
+Units: stage reached (yes, partly, no)
+
+Note: The ladder runs from free trade area (no tariffs inside) to customs union (plus one external tariff), common market (plus free movement of workers and capital), economic union and monetary union (one currency). WAEMU's customs union date and member list are from the BCEAO, the euro peg from the BCEAO's history of the CFA franc. WAEMU's origin rule, the common tariff date and the single-market and single-currency points are from the WTO Trade Policy Review (2017), WAEMU report (para 3.35, para 3.40, para 2.11 to 2.12 and para 2.16), so they describe 2017. The WTO's factual presentation of the WAEMU treaty, signed in 1994, gives an older rule from the treaty's annex, value added of at least 40% of the ex-factory price, and says the Council of Ministers may change these percentages. ECOWAS membership is the WTO list less Burkina Faso, Mali and Niger, which left on 29 January 2025 (BCEAO chronology). They stay in WAEMU and still apply the common tariff. AfCFTA's in-force date and Senegal's party status are from the WTO RTA database.
+
+Pending clearance: Some dates and legal facts here come from official texts (ECOWAS, the African Union and AfCFTA Secretariat, the US Trade Representative and the Federal Register, and Senegal's official journal) that are waiting for our professor's approval. Each one is marked (pending clearance).
+
+Sources: BCEAO, chronology of key events of the BCEAO and UMOA, retrieved November 7, 2026. BCEAO, presentation of the West African Monetary Union (UMOA), member list, retrieved November 7, 2026. WTO factual presentation of the WAEMU customs union, retrieved November 7, 2026. WTO Regional Trade Agreements database, full export, retrieved November 7, 2026. DESTA, Design of Trade Agreements database, v2.3 (Sept 2025) (treaty list and content coding), retrieved November 7, 2026. UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal, retrieved November 8, 2026. WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members, retrieved November 7, 2026. BCEAO, "Histoire du franc CFA", retrieved November 7, 2026. AfCFTA Secretariat, status of tariff offers (September 2026), retrieved November 7, 2026. ECOWAS, key decisions of the summit of 19 July 2026, retrieved November 7, 2026.
+
+Chart file charts/s7-integration-stages.json, made by analysis/s7/agreements.py. Answers question 7.3.
+
+West African bloc membership and the common tariff, November 2026
+West African bloc membership and the common tariff, November 2026. Values in membership status and percent.
+Country	ISO3	WAEMU	ECOWAS	AES	MFN applied tariff, simple average (%, year)	AfCFTA stage (AU and AfCFTA Secretariat) (pending clearance)
+Senegal	SEN	Member	Member	No	12.0 (2025)	Ratified, schedule not yet in national law
+Benin	BEN	Member	Member	No	12.0 (2025)	Signed, not ratified
+Burkina Faso	BFA	Member	Left on 29 January 2025	Member	12.0 (2025)	Ratified, schedule not yet in national law
+Cabo Verde	CPV	No	Member	No	11.9 (2024)	Ratified, schedule not yet in national law
+Côte d'Ivoire	CIV	Member	Member	No	12.0 (2025)	Ratified, schedule not yet in national law
+Ghana	GHA	No	Member	No	12.0 (2025)	Trading under it
+Guinea	GIN	No	Member	No	12.0 (2025)	Ratified, schedule not yet in national law
+Guinea-Bissau	GNB	Member	Member	No	12.0 (2025)	Ratified, schedule not yet in national law
+Liberia	LBR	No	Member	No	12.0 (2025)	Ratified, schedule not yet in national law
+Mali	MLI	Member	Left on 29 January 2025	Member	12.0 (2025)	Ratified, schedule not yet in national law
+Niger	NER	Member	Left on 29 January 2025	Member	12.0 (2025)	Ratified, schedule not yet in national law
+Nigeria	NGA	No	Member	No	12.0 (2024)	Trading under it
+Sierra Leone	SLE	No	Member	No	12.0 (2025)	Ratified, schedule in national law, not yet trading
+The Gambia	GMB	No	Member	No	12.0 (2025)	Ratified, schedule in national law, not yet trading
+Togo	TGO	Member	Member	No	12.0 (2025)	Ratified, schedule not yet in national law
+
+Takeaway. 14 of these 15 countries apply the same 12.0% average tariff, including Burkina Faso, Mali and Niger, which left ECOWAS but stay in WAEMU. The exception is Cabo Verde (11.9%, 2024). Only Ghana and Nigeria, of these 15 West African countries, trade under the AfCFTA so far (pending clearance).
+
+Units: membership status and percent
+
+Note: WAEMU members from the BCEAO's member list, ECOWAS from the WTO RTA database less the three exits, which take effect on 29 January 2025 in the BCEAO chronology. AES = Alliance of Sahel States (BCEAO chronology). Tariffs are WTO tariff profile simple averages. AfCFTA stages are from the African Union status list (22 May 2026) and the AfCFTA Secretariat's tariff-offer tracker (September 2026). Status checked on 7 November 2026, as recorded in the clean files.
+
+Pending clearance: Some dates and legal facts here come from official texts (ECOWAS, the African Union and AfCFTA Secretariat, the US Trade Representative and the Federal Register, and Senegal's official journal) that are waiting for our professor's approval. Each one is marked (pending clearance).
+
+Sources: BCEAO, presentation of the West African Monetary Union (UMOA), member list, retrieved November 7, 2026. WTO Regional Trade Agreements database, full export, retrieved November 7, 2026. BCEAO, chronology of key events of the BCEAO and UMOA, retrieved November 7, 2026. WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables, retrieved November 7, 2026. African Union, AfCFTA status list (signature, ratification, deposit), retrieved November 7, 2026. AfCFTA Secretariat, status of tariff offers (September 2026), retrieved November 7, 2026.
+
+Chart file charts/s7-bloc-members.json, made by analysis/s7/agreements.py. Answers question 7.3.
+
+7.4 What non-tariff measures does Senegal use?
+
+The largest group of Senegal's recorded non-tariff measures is food-safety and health rules. Licences, quotas and bans are rare. In Senegal's latest UNCTAD inventory, from 2012 and so 14 years old when we pulled it, 50% of 2,575 records were sanitary and phytosanitary (SPS) rules, 4% were technical barriers to trade (TBT) and only 21 records (0.8%) were licences, quotas or bans (s7-ntm-chapters). The data are old, so they show the kind of rules Senegal relies on, not today's count.
+
+A non-tariff measure is any trade rule that is not a tariff. SPS rules cover food safety and animal and plant health. TBT rules cover product standards, labels and testing (s7-ntm-chapters). Licensing means a firm needs government permission to trade a product. One record is one measure applied to one product, so a rule that covers many products counts many times. The other large groups were pre-shipment inspection and other formalities (729 records) and export-related measures (427 records) (s7-ntm-chapters).
+
+Non-tariff measures by type, Senegal and peers (latest UNCTAD inventory)
+
+Old data: Senegal's latest inventory is 2012
+
+0
+0
+0
+2,000
+4,000
+6,000
+8,000
+Export related measures (P)
+Charges, taxes and other para-tariff measures (F)
+Licences, quotas, prohibitions and other quantity control measures (E)
+Price control measures (D)
+Pre-shipment inspection and other formalities (C)
+Technical barriers to trade (B)
+Sanitary and phytosanitary measures (A)
+Senegal (2012)
+Côte d'Ivoire (2012)
+Ghana (2014)
+Number of NTM records (one per product and measure)
+Type of measure (UNCTAD chapter)
+
+Takeaway. In 2012 the largest group of Senegal's recorded non-tariff measures was food-safety (SPS) rules, 50% of 2,575 records, against 4% for product standards (TBT) and only 21 records (0.8%) of licences, quotas or bans. The data are old, so they show the type of measure Senegal relies on, not today's count.
+
+Units: count of records
+
+Note: Counts as listed on the WITS NTM data availability page. A record is one measure applied to one HS six-digit product, so one rule that covers many products counts many times. Countries code their inventories differently, so compare the mix within a country more than the totals across countries. SPS = sanitary and phytosanitary (food safety, animal and plant health). TBT = technical barriers to trade (standards, labels, testing). Chapter E covers licences, quotas and prohibitions. Chapter P covers measures on exports. These are the latest inventories WITS shows: Senegal (2012), Côte d'Ivoire (2012) and Ghana (2014). Senegal's was 14 years old when we pulled it in 2026, so it shows the kind of rules Senegal uses, not today's list. WITS has no NTM data for Mali.
+
+Source: UNCTAD TRAINS non-tariff measures via World Bank WITS, data availability page (counts by chapter), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s7-ntm-chapters.json, made by analysis/s7/ntm.py. Answers question 7.4.
+
+In 2012 these measures touched 48% of Senegal's import value and 29% of its imported products. That is more than Côte d'Ivoire (22% of import value, 2012) and less than Ghana (51%, 2014). WITS has no data for Mali (s7-ntm-coverage). The measures touch value more than product count because they target big import lines such as food and fuel (s7-ntm-coverage). They covered essentially all imports of animal, fuel and vegetable products (at least 99.5% of value) and 91% of textiles and clothing. Chemicals (3.3%), machinery and electrical goods (2.3%) and metals (0.0%) were barely touched (s7-ntm-sectors).
+
+How much trade non-tariff measures touch, Senegal and peers (latest UNCTAD inventory)
+
+Old data: Senegal 2012
+
+0
+20
+40
+60
+80
+Exports: share of products covered
+Exports: share of export value covered
+Imports: share of products covered
+Imports: share of import value covered
+Senegal (2012)
+Côte d'Ivoire (2012)
+Ghana (2014)
+Share covered by at least one NTM, %
+Trade flow and measure
+
+Takeaway. In 2012, 48% of Senegal's import value and 29% of its imported products faced at least one non-tariff measure, more than Côte d'Ivoire (22%, 2012) but less than Ghana (51%, 2014). Measures touch value more than product count because they target big import lines such as food and fuel (see s7-ntm-sectors).
+
+Units: percent
+
+Note: Coverage ratio = share of the value of trade in products that face at least one non-tariff measure. Frequency ratio = share of products (HS six-digit lines) that face at least one. Both as published on the WITS country NTM pages, from UNCTAD TRAINS. Each country's ratios use its own inventory year, and inventories are coded with different detail across countries. These are the latest inventories WITS shows: Senegal (2012), Côte d'Ivoire (2012) and Ghana (2014). Senegal's was 14 years old when we pulled it in 2026, so it shows the kind of rules Senegal uses, not today's list. WITS has no NTM data for Mali.
+
+Sources: UNCTAD TRAINS non-tariff measures via World Bank WITS, country page for Senegal, retrieved November 7, 2026. UNCTAD TRAINS non-tariff measures via World Bank WITS, country page for Côte d'Ivoire, retrieved November 7, 2026. UNCTAD TRAINS non-tariff measures via World Bank WITS, country page for Ghana, retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s7-ntm-coverage.json, made by analysis/s7/ntm.py. Answers question 7.4.
+
+Where Senegal's non-tariff measures bite: imports by sector, 2012
+0
+20
+40
+60
+80
+100
+Metals
+Miscellaneous
+Stone and Glass
+Wood
+Machinery and electrical
+Minerals
+Chemicals
+Footwear
+Hides and Skins
+Food Products
+Transportation
+Textiles and Clothing
+Vegetable
+Fuels
+Animal
+Share of import value covered (2012)
+Share of products covered (2012)
+Share of sector imports covered by at least one NTM, %
+Product sector (WITS grouping)
+
+Takeaway. Non-tariff measures cover essentially all of Senegal's imports of animal, fuel and vegetable products (at least 99.5% of value) and 91% of textiles and clothing, while chemicals (3.3%), machinery and electrical goods (2.3%) and metals (0.0%) are barely touched.
+
+Units: percent
+
+Note: Sectors as grouped on the WITS country NTM page. Coverage ratio = share of the sector's import value in products facing at least one NTM. Frequency ratio = share of the sector's products facing at least one. These are the latest inventories WITS shows: Senegal (2012), Côte d'Ivoire (2012) and Ghana (2014). Senegal's was 14 years old when we pulled it in 2026, so it shows the kind of rules Senegal uses, not today's list. WITS has no NTM data for Mali.
+
+Source: UNCTAD TRAINS non-tariff measures via World Bank WITS, country page for Senegal, retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s7-ntm-sectors.json, made by analysis/s7/ntm.py. Answers question 7.4.
+
+We give no rank for non-tariff measures, because only these few inventories are on file and countries code them differently, so totals are not comparable across countries (s7-ntm-chapters).
+
+The WTO's 2017 review adds detail on licensing. Senegal has notified the WTO that it does not have an import licensing regime (WTO Trade Policy Review (2017), Senegal annex, para 3.26). But some products still need approval to import, such as food, medicines, gold and arms (same review, para 3.28).
+
+As of 2017, Senegal also froze onion imports from January to August and potato imports from January to June to protect local growers, and it had banned poultry imports since 2005 on health grounds (s7-restrictions).
+
+What this means for trade. In 2012 a foreign firm selling animal, vegetable or fuel products to Senegal met at least one non-tariff measure on almost all of that trade, while sellers of machinery, chemicals or metals mostly faced the tariff alone (s7-ntm-sectors). The onion and potato freezes shut out foreign growers for months at a time. And most of Senegal's health rules had not been notified to the WTO as of 2017, which makes them harder for foreign suppliers to know about (s7-restrictions).
+
+7.5 How many investment treaties does Senegal have, and with whom?
+
+Senegal has 21 bilateral investment treaties (BITs) in force out of 29 signed. The 29 cover 28 partners, because Morocco has 2. Senegal also has 15 other treaties with investment provisions, 10 of them in force (s7-bits-table, s7-investment-provisions). The counts come from UNCTAD's International Investment Agreements Navigator, saved on 8 November 2026 (s7-bits-table). A BIT is a treaty between two countries that protects investors from each side. Typical promises are compensation if property is taken, the right to send profits home and no discrimination.
+
+BITs are in force with Switzerland, Germany, Sweden, the Netherlands, the United Kingdom, Romania, Tunisia, the Republic of Korea, the United States, Taiwan (China), Malaysia, Italy, Qatar, Mauritius, India, Argentina, France, South Africa, Spain, Türkiye and Canada, listed in the order they entered into force. Treaties with Syria, Egypt, Morocco (2 treaties), Mali, Kuwait, Portugal and the United Arab Emirates are signed but not in force (s7-bits-table).
+
+Of the 21 in force, 10 are with countries in the World Bank's Europe and Central Asia region, and 11 were signed in 1997 or earlier (s7-bits-table). The 2000s were the busiest decade for signing, with 9 of the 29. Senegal has signed no BIT since 2015, and the last one to enter into force was with Canada in 2016 (s7-bits-timeline). The median BIT in force took 2.8 years to go from signature to entry into force (s7-bits-timeline).
+
+The WTO's 2017 review counted 28 BITs signed and 16 in force. That count is now history. UNCTAD's current list dates all 21 entries into force to 2016 or earlier, so the gap reflects UNCTAD updating its records, not new treaties (s7-bits-table).
+
+Senegal's bilateral investment treaties: 29 signed, 21 in force
+Senegal's bilateral investment treaties: 29 signed, 21 in force. Values in dates and years.
+Partner	ISO3	World Bank region	Signed	In force since	Status	Years from signing to entry into force
+Canada	CAN	North America	27 November 2014	5 August 2016	In force	1.7
+Turkiye	TUR	Europe & Central Asia	15 June 2010	17 July 2012	In force	2.1
+India	IND	South Asia	3 July 2008	17 October 2009	In force	1.3
+Spain	ESP	Europe & Central Asia	22 November 2007	4 February 2011	In force	3.2
+France	FRA	Europe & Central Asia	26 July 2007	30 May 2010	In force	2.8
+Mauritius	MUS	Sub-Saharan Africa	14 March 2002	14 October 2009	In force	7.6
+Italy	ITA	Europe & Central Asia	13 October 2000	16 December 2008	In force	8.2
+Malaysia	MYS	East Asia & Pacific	10 February 1999	24 October 2008	In force	9.7
+South Africa	ZAF	Sub-Saharan Africa	19 June 1998	29 December 2010	In force	12.5
+Qatar	QAT	Middle East, North Africa, Afghanistan & Pakistan	10 June 1998	9 January 2009	In force	10.6
+Taiwan, China	TWN	No World Bank region	24 October 1997	17 May 1999	In force	1.6
+Argentina	ARG	Latin America & Caribbean	6 April 1993	1 February 2010	In force	16.8
+Korea, Rep.	KOR	East Asia & Pacific	12 July 1984	2 September 1985	In force	1.1
+Tunisia	TUN	Middle East, North Africa, Afghanistan & Pakistan	17 May 1984	7 May 1985	In force	1.0
+United States	USA	North America	6 December 1983	25 October 1990	In force	6.9
+Romania	ROU	Europe & Central Asia	19 June 1980	20 May 1984	In force	3.9
+United Kingdom	GBR	Europe & Central Asia	7 May 1980	9 February 1984	In force	3.8
+Netherlands	NLD	Europe & Central Asia	3 August 1979	5 May 1981	In force	1.8
+Sweden	SWE	Europe & Central Asia	24 February 1967	23 February 1968	In force	1.0
+Germany	DEU	Europe & Central Asia	24 January 1964	16 January 1966	In force	2.0
+Switzerland	CHE	Europe & Central Asia	16 August 1962	13 August 1964	In force	2.0
+United Arab Emirates	ARE	Middle East, North Africa, Afghanistan & Pakistan	22 October 2015	Not in force	Signed, not in force	n/a
+Portugal	PRT	Europe & Central Asia	25 January 2011	Not in force	Signed, not in force	n/a
+Kuwait	KWT	Middle East, North Africa, Afghanistan & Pakistan	25 July 2009	Not in force	Signed, not in force	n/a
+Morocco	MAR	Middle East, North Africa, Afghanistan & Pakistan	15 November 2006	Not in force	Signed, not in force	n/a
+Mali	MLI	Sub-Saharan Africa	12 April 2005	Not in force	Signed, not in force	n/a
+Morocco	MAR	Middle East, North Africa, Afghanistan & Pakistan	18 February 2001	Not in force	Signed, not in force	n/a
+Egypt, Arab Rep.	EGY	Middle East, North Africa, Afghanistan & Pakistan	5 March 1998	Not in force	Signed, not in force	n/a
+Syrian Arab Republic	SYR	Middle East, North Africa, Afghanistan & Pakistan	14 November 1975	Not in force	Signed, not in force	n/a
+
+Takeaway. Senegal has 21 BITs in force out of 29 signed. 10 of the 21 in force are with countries in the World Bank's Europe and Central Asia region, 11 were signed in 1997 or earlier, and Senegal has not signed a new BIT since 2015 (United Arab Emirates, not in force).
+
+Units: dates and years
+
+Note: Every bilateral investment treaty (BIT) the UNCTAD IIA Navigator lists for Senegal, saved on 8 November 2026. Morocco has 2 treaties, so the 29 BITs cover 28 partners. None has been terminated. Taiwan, China has no World Bank region. The WTO's last review counted 28 BITs signed and 16 in force in 2017 (WTO Trade Policy Review (2017), Senegal annex, para 2.28), but UNCTAD's current list dates all 21 entries into force to 2016 or earlier, so the gap reflects UNCTAD updating its records, not new treaties.
+
+Sources: UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal, retrieved November 8, 2026. World Bank country metadata (regions) via data/clean/regions.csv, retrieved November 7, 2026.
+
+Chart file charts/s7-bits-table.json, made by analysis/s7/investment.py. Answers question 7.5.
+
+Bilateral investment treaties signed and in force, 1962 to 2026
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+0
+5
+10
+15
+20
+25
+30
+Signed (cumulative)
+In force (cumulative, by year of entry into force)
+Year
+Number of BITs (cumulative)
+
+Takeaway. Senegal signed more BITs in the 2000s than in any other decade (9 of 29) and has signed none since 2015. The last one to enter into force was with Canada in 2016.
+
+Units: count of treaties
+
+Note: Counts of BITs by year of signature and by year of entry into force, from the UNCTAD IIA Navigator list saved on 8 November 2026. No BIT has been terminated, so in-force counts never fall. The gap between the lines is treaties signed but never ratified (8 today). The median BIT in force took 2.8 years to go from signature to entry into force.
+
+Source: UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal, retrieved November 8, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s7-bits-timeline.json, made by analysis/s7/investment.py. Answers question 7.5.
+
+Do Senegal's biggest investors have a treaty? Only some do. Of its 10 largest investor economies, 6 have a BIT in force, and together those 6 hold 51% of Senegal's FDI stock (s7-bits-fdi-sources). Australia, the second-largest source in 2022 with 17% of the stock, has no BIT, and neither do China and Indonesia (s7-bits-fdi-sources). The figures are Senegal's own report to the IMF for end 2022, the same data section 6 uses (s6-stock-by-source). Two limits apply: 17% of the stock has no named source, and the data record the immediate investor, so a holding company in one country can channel money from another (s7-bits-fdi-sources).
+
+Do Senegal's biggest investors have a BIT? Top 10 sources of FDI stock, 2022
+Do Senegal's biggest investors have a BIT? Top 10 sources of FDI stock, 2022. Values in US$ million, percent and treaty status.
+Source economy	ISO3	Inward FDI stock from it, end 2022 (US$ million)	Share of Senegal's inward FDI stock (%)	BIT with Senegal
+United Kingdom	GBR	2,405	19.9	In force since 1984
+Australia	AUS	2,075	17.2	No BIT
+France	FRA	1,818	15.1	In force since 2010
+Netherlands	NLD	1,171	9.7	In force since 1981
+Mauritius	MUS	541	4.5	In force since 2009
+China	CHN	183	1.5	No BIT
+Indonesia	IDN	144	1.2	No BIT
+United States	USA	142	1.2	In force since 1990
+India	IND	138	1.1	In force since 2009
+Morocco	MAR	117	1.0	Signed in 2001 and 2006, not in force
+
+Takeaway. Only 6 of Senegal's top 10 investor economies, holding 51% of its FDI stock, have a BIT in force. Australia, the second-largest source in 2022 with 17% of the stock, has no BIT, and neither do China and Indonesia.
+
+Units: US$ million, percent and treaty status
+
+Note: FDI stock by source economy as reported by Senegal itself to the IMF (official data, end 2022), from data/clean/fdi_by_source.csv, the file section 6 uses. Shares are of the total of 12,074 million US dollars, our calculation. 17% of the stock has no source economy (not specified or confidential). Sources are immediate investors, so a holding company in one country can channel money from another. BIT status from the UNCTAD IIA Navigator. Section 6 covers FDI itself, this table only asks whether the main investors are covered by a treaty.
+
+Sources: IMF Direct Investment Positions (formerly CDIS), Senegal's inward positions by source economy, retrieved November 7, 2026. UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal, retrieved November 8, 2026.
+
+Chart file charts/s7-bits-fdi-sources.json, made by analysis/s7/investment.py. Answers questions 7.5 and 7.6.
+
+Beyond its BITs, Senegal is party to 10 treaties in force with investment rules, 8 of them through ECOWAS, WAEMU or the African Union (s7-investment-provisions). They are 7 African regional treaties, such as the ECOWAS Common Investment Code, and WAEMU's 2002 trade and investment framework agreement with the United States, which Senegal is party to as a member of the bloc (s7-investment-provisions). A change may come. The AfCFTA Investment Protocol, signed on 19 February 2023 but not yet in force, says existing BITs between its parties are to be ended within 5 years of it entering into force. That would cover Senegal's 3 BITs in force with other AfCFTA parties: Mauritius, South Africa and Tunisia (s7-investment-provisions).
+
+What this means for investors. Firms from the United Kingdom, France and the Netherlands, the three largest sources with a BIT, have a treaty behind them, while firms from Australia, China and Indonesia have no BIT to rely on (s7-bits-fdi-sources). The network is also old: Senegal has signed no new BIT since 2015 (s7-bits-table).
+
+Other treaties with investment provisions: 15 listed by UNCTAD
+Other treaties with investment provisions: 15 listed by UNCTAD. Values in dates and status.
+Treaty	Partner	Signed	In force since	Status
+ECOWAS Common Investment Code (ECOWIC) (2019)	Regional or plurilateral	22 December 2019	22 December 2019	In force
+AfCFTA (2018)	Regional or plurilateral	21 March 2018	30 May 2019	In force
+ECOWAS Supplementary Act on Investments (2008)	Regional or plurilateral	19 December 2008	19 January 2009	In force
+United States - WAEMU TIFA (2002)	United States of America	24 April 2002	24 April 2002	In force
+Cotonou Agreement (2000)	European Union	23 June 2000	1 April 2003	In force
+WAEMU Treaty (1994)	Regional or plurilateral	10 January 1994	1 August 1994	In force
+Revised ECOWAS Treaty (1993)	Regional or plurilateral	24 July 1993	23 August 1995	In force
+AU Treaty (1991)	Regional or plurilateral	3 June 1991	12 May 1994	In force
+OIC Investment Agreement (1981)	Regional or plurilateral	5 June 1981	February 1988	In force
+ECOWAS Protocol on Movement of Persons and Establishment (1979)	Regional or plurilateral	29 May 1979	8 April 1980	In force
+ACP - EU Samoa Agreement (2023)	European Union	15 November 2023	Not in force	Signed, not in force
+AfCFTA Protocol on Investment (2023)	Regional or plurilateral	19 February 2023	Not in force	Signed, not in force
+ECOWAS - United States TIFA (2014)	United States of America	5 August 2014	Not in force	Signed, not in force
+ECOWAS Energy Protocol (2003)	Regional or plurilateral	31 January 2003	Not in force	Signed, not in force
+ECOWAS Treaty (1975)	Regional or plurilateral	28 May 1975	20 June 1975	Terminated on 23 August 1995
+
+Takeaway. Beyond its BITs, Senegal is party to 10 treaties in force with investment rules, 8 of them through ECOWAS, WAEMU or the African Union, including WAEMU's 2002 trade and investment framework agreement with the United States. If the AfCFTA Investment Protocol takes effect, its 3 BITs in force with other AfCFTA parties (Mauritius, South Africa and Tunisia) would be phased out within 5 years.
+
+Units: dates and status
+
+Note: Treaties with investment provisions (TIPs) are trade or economic treaties that also contain rules on investment, as listed by the UNCTAD IIA Navigator. We count a treaty in force as coming through ECOWAS, WAEMU or the African Union when one of them, or the African Union's AfCFTA, is named in its title: 7 African regional treaties and WAEMU's 2002 trade and investment framework agreement with the United States, which Senegal is party to as a member of the bloc. The other two in force are the OIC Investment Agreement (1981) and the Cotonou Agreement (2000). The AfCFTA Investment Protocol, signed but not in force, says existing BITs between its parties are to be ended within 5 years of the Protocol entering into force (UNCTAD World Investment Report 2026, PDF p.171).
+
+Sources: UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal, retrieved November 8, 2026. UNCTAD, World Investment Report 2026, retrieved November 7, 2026.
+
+Chart file charts/s7-investment-provisions.json, made by analysis/s7/investment.py. Answers question 7.5.
+
+7.6 Do special economic zones draw foreign investment?
+
+We cannot measure it. The WTO's 2017 review, the newest on Senegal, sets out the zones' terms but gives no count of zone firms, jobs, exports or investment. The only firm, job or money figures it ties to a zone are entry rules for firms, the Diass minimums for investment and jobs listed below (s7-sez-regime). The nearest it comes to a size is its table of tax exemptions under all incentive regimes. These peaked at CFAF 122.1 billion in 2012 and fell to CFAF 64.0 billion in 2013, 4.8% of fiscal revenue, with 41.0 billion under the Mining Code. The table has no line for the zones (s7-sez-regime). No approved source we hold measures FDI in the zones, in 2017 or since (s7-sez-regime).
+
+The indirect evidence points one way. In 2024, hydrocarbons, mining, construction and energy, none of them on the zone law's target list, took 58.4% of FDI debt inflows, the loans foreign parent companies made to their Senegalese affiliates, and industry took 13.1% (s7-sez-regime). So the zones cannot have taken most of these loans that year, though the data cannot say how much they did draw. The sector split comes from the BCEAO and is charted in section 6 (s6-flows-by-sector). The BCEAO does not split equity, the rest of FDI, by sector, so the split covers only these loans (s6-flows-by-sector). According to the zone law itself, Law 2017-06 (s7-sez-regime), services are among its targets, and it names agribusiness without saying whether that covers fishing, so neither services nor fishing is counted with the four sectors above (pending clearance).
+
+Senegal has offered export zones since the 1970s. In January 2017 it replaced its one-zone 2007 scheme with a broader zone law, which offers a 15% corporate tax rate and duty-free inputs for up to 25 years (s7-sez-regime). The steps, mostly as described in the WTO's 2017 review (s7-sez-regime):
+
+1970s: Senegal was among the early African countries with export zones, according to UNCTAD's World Investment Report 2019 (s7-sez-regime).
+1995: a free export enterprise status gave exporters tax breaks, including a 15% corporate tax rate against 30% normally. In return, firms had to export 80% of their output. It expired in December 2016 (s7-sez-regime).
+2007: a Special Integrated Economic Zone was set up near the new Blaise Diagne airport, linked to Dakar by a toll highway. Weak governance and being limited to one zone held it back (s7-sez-regime).
+January 2017: a new law (Law 2017-06) allows several zones and widens the target sectors to agribusiness, information technology, tourism, medical services and manufacturing. Approved zone firms get up to 25 years of tax and customs breaks: duty-free imports of goods, raw materials and equipment, a 15% corporate tax rate and exemption from some other taxes, such as the business tax and property taxes (s7-sez-regime).
+May 2017: the Diass zone was created. Firms there must invest at least CFAF 100 million, create at least 150 direct jobs in their first year and earn at least 60% of turnover from exports (s7-sez-regime).
+2025: a new Investment Code keeps standard incentives and adds a Strategic Investment Regime, favouring projects outside Dakar, in strategic sectors, or that export or replace imports, and a Socially Responsible Investment regime, according to UNCTAD's World Investment Report 2026 (s7-sez-regime).
+
+According to Law 2017-07 on zone incentives, published in Senegal's official journal (s7-sez-regime), zone firms also pay a 3% tax on turnover they sell inside Senegal, and lose their approval if they miss the export threshold (pending clearance). According to a February 2023 rule of the AfCFTA Council of Ministers (s7-sez-regime), goods made in special economic zones get AfCFTA preferences only if they meet AfCFTA rules of origin (pending clearance).
+
+The WTO's 2017 review calls the free zone regime and, since 2017, the special economic zone regime "the main tools for promoting exports in Senegal" (WTO Trade Policy Review (2017), Senegal annex, para 3.42). The same review says APIX, Senegal's Agency for Investment Promotion and Major Works, issues approvals under the Investment Code and the free export enterprise regime (same review, para 2.30).
+
+In class, Costa Rica gained high-tech know-how through an investment promotion agency, not tariffs (class, Oct 29). Senegal has both an agency, APIX, and zones that target sectors such as information technology and manufacturing (s7-sez-regime). What no approved source shows yet is whether they draw foreign firms the way Costa Rica's agency did. For who invests in Senegal, see the table of top investors in 7.5 (s7-bits-fdi-sources).
+
+What this means for investors. A zone firm trades a lower tax bill and duty-free inputs for a duty to export, at Diass 60% of turnover (s7-sez-regime). That suits export-oriented manufacturers. In 2024, by contrast, extractives (hydrocarbons and mining), which the zone law does not target, took 41.6% of FDI debt inflows. Sectors that sell to Senegal's own market (telecoms, construction and energy) took 37.8% (s6-flows-by-sector).
+
+Senegal's special economic zones and investment incentives, from export zones to the 2025 code
+Senegal's special economic zones and investment incentives, from export zones to the 2025 code. Values in dates and terms.
+When	Regime or rule	What it offers or requires	Source	Status
+1970s	Export processing zones	Senegal was among the early African countries with export zones	UNCTAD World Investment Report 2019, PDF p.164	Historical
+1995	Free export enterprise (EFE) status	Tax breaks for exporters, including a 15% corporate tax rate against 30% normally. Firms had to export 80% of their output	WTO Trade Policy Review (2017), Senegal annex, para 2.30 and footnote 20, para 2.25, para 3.4	Expired in December 2016
+2007	Special Integrated Economic Zone (ZESI)	One zone near the new Blaise Diagne airport, linked to Dakar by a toll highway. Weak governance and being limited to one zone held it back	WTO Trade Policy Review (2017), Senegal annex, para 2.33	Replaced in 2017
+2009 to 2013	Tax exemptions under all incentive regimes	CFAF 64.0 billion in 2013 (4.8% of fiscal revenue), down from 122.1 billion at the 2012 peak. The Mining Code took 41.0 billion of the 2013 total, close to two thirds. The table has no line for the zones or the free export enterprises	WTO Trade Policy Review (2017), Senegal annex, para 3.44 and Table 3.3	Figures end in 2013
+January 2017	Special economic zone law (Law 2017-06)	Allows several zones and widens the target sectors to agribusiness, information technology, tourism, medical services and manufacturing	WTO Trade Policy Review (2017), Senegal annex, para 2.34	In force (as of the WTO review)
+January 2017	Domestic sales and export rule (Loi 2017-07)	Zone firms also pay a 3% tax on turnover they sell inside Senegal, and lose approval if they miss the export threshold (pending clearance)	Journal officiel via FAOLEX	In force
+January 2017	Incentives for approved zone firms	Up to 25 years of tax and customs breaks: duty-free imports of goods, raw materials and equipment, a 15% corporate tax rate, and exemption from some other taxes such as the business tax and property taxes	WTO Trade Policy Review (2017), Senegal annex, para 2.34	In force (as of the WTO review)
+May 2017	Diass zone created	Firms must invest at least CFAF 100 million, create at least 150 direct jobs in their first year and earn at least 60% of turnover from exports	WTO Trade Policy Review (2017), Senegal annex, para 2.35	In force (as of the WTO review)
+February 2023	AfCFTA rule on zone goods	Goods made in special economic zones get AfCFTA preferences only if they meet AfCFTA rules of origin (pending clearance)	AfCFTA Council of Ministers	Adopted
+2025	New Investment Code	Keeps standard incentives and adds a Strategic Investment Regime (favouring projects outside Dakar, in strategic sectors, or that export or replace imports) and a Socially Responsible Investment regime	UNCTAD World Investment Report 2026, PDF p.191	New
+
+Takeaway. Senegal has offered export zones since the 1970s and replaced its one-zone 2007 scheme with a broader zone law in January 2017 (a 15% corporate tax and duty-free inputs for up to 25 years). No approved source counts the firms in the zones or measures their FDI. In 2024, hydrocarbons, mining, construction and energy, none of them on the zone law's target list, took 58.4% of FDI debt inflows (intercompany loans) and industry 13.1%, so the zones cannot have taken most of these loans.
+
+Units: dates and terms
+
+Note: Most terms are from the WTO Trade Policy Review (2017), Senegal annex, so they describe the rules in 2017. That review gives the zones' terms but no count of zone firms, jobs, exports or investment. Of the numbers of firms, jobs or exports and the CFAF amounts in its Senegal annex, only two concern a zone, and both are minimum requirements for firms (CFAF 100 million and 150 direct jobs). Its table of tax exemptions (Table 3.3, 2009 to 2013) has no line for the zones. No approved source we hold measures FDI in the zones, in 2017 or since. The only sector split of FDI into Senegal, charted in section 6, is the BCEAO's 2024 FDI debt inflows, the intercompany loans from foreign parent companies and other group firms to their Senegalese affiliates. The BCEAO splits all 1,694.6 billion CFA francs of these loans across eight sectors, but not equity, the rest of FDI. We count hydrocarbons, mining, construction and energy (58.4% together) as off the zone law's target list. Telecoms (20.9%) and industry (13.1%) are not in that group, because the list names information technology and manufacturing. Nor are fishing (5.6%) and services (2.0%), because the list names agribusiness and medical services, which may cover part of them. According to the zone law itself (Law 2017-06), services in general are a target as well, and the law names agribusiness without defining it, so it does not settle whether fishing counts (pending clearance). The law's own target list, the domestic-sales tax, the export-threshold rule and the AfCFTA rule come from official texts, which are pending the professor's clearance of official sources.
+
+Pending clearance: Some dates and legal facts here come from official texts (ECOWAS, the African Union and AfCFTA Secretariat, the US Trade Representative and the Federal Register, and Senegal's official journal) that are waiting for our professor's approval. Each one is marked (pending clearance).
+
+Sources: UNCTAD, World Investment Report 2019 (special economic zones), retrieved November 7, 2026. WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, Annex 7: Senegal, retrieved November 7, 2026. UNCTAD, World Investment Report 2026, retrieved November 7, 2026. BCEAO, balance of payments and international investment position of Senegal, 2024: FDI debt inflows by sector (PDF p.44 and p.45), retrieved November 7, 2026. Senegal, Loi 2017-06 on special economic zones (Journal officiel via FAOLEX), retrieved November 7, 2026. Senegal, Loi 2017-07 on SEZ incentives (Journal officiel via FAOLEX), retrieved November 7, 2026. AfCFTA Council of Ministers, regulation on goods from special economic zones, retrieved November 7, 2026.
+
+Chart file charts/s7-sez-regime.json, made by analysis/s7/zones_restrictions.py. Answers question 7.6.
+
+7.7 What are the recent restrictions and controversies?
+
+A common thread is keeping raw materials at home for local processing. Senegal introduced an export duty on groundnuts in January 2017, restricted groundnut seed exports in Q4 2024, banned scrap metal exports in May 2013 and set phosphate royalties that favour processed acid (s7-restrictions). The newest controversies are a 2025 investor-state case and the exit of Mali, Senegal's biggest regional market, from ECOWAS. On imports, the oldest sore points are tariffs above Senegal's WTO ceiling and a poultry import ban (s7-restrictions). Rules taken from the WTO's 2017 review are described as they stood in 2017 and may have changed since (s7-restrictions).
+
+Exports. As of 2017 the groundnut duty was CFAF 15 per kg in the shell and CFAF 40 per kg shelled, to keep raw nuts for local oil mills. The BCEAO reports that the Q4 2024 restrictions on groundnut seed exports shifted sales toward crude groundnut oil (s7-restrictions). The scrap metal ban was meant to keep scrap for local industry. The 2016 Mining Code charges a 5% royalty on raw phosphate rock but 1.5% on processed phosphoric acid. Since 2024 the royalty uses the higher of an index-linked reference price and the declared price (s7-restrictions).
+
+Investment. In January 2019 Senegal changed its petroleum code to reinforce the preservation of national interests and local content (s7-restrictions). As of 2017, the 2016 Mining Code gave the state a free 10% stake in every mining company, with the right to negotiate up to 25% more (s7-restrictions). UNCTAD counts Senegal among 7 least developed countries facing new investor-state arbitration cases in 2025. No approved source we hold names the investor or says what the case is about (s7-restrictions).
+
+Regional trade. Burkina Faso, Mali and Niger left ECOWAS on 29 January 2025, according to the BCEAO. Mali was Senegal's top non-agricultural export market, taking 1,315 million US$ in 2023, all duty-free, and it stays in WAEMU with Senegal (s7-restrictions). So the two remain in the same customs union (s7-integration-stages). According to an ECOWAS Commission statement on the exits (s7-restrictions), goods from the three countries keep ECOWAS free-trade treatment until further notice (pending clearance). At their July 2026 summit, according to the ECOWAS communique (s7-restrictions), ECOWAS leaders warned that members' own bilateral trade deals risk undermining the customs union (pending clearance).
+
+Imports. The common tariff's top band is above Senegal's 30% WTO binding on 10.8% of agricultural and 0.5% of non-agricultural subheadings (2025). Senegal reserved the right to renegotiate its schedule in 2015, but the work had not started as of 2017 (s7-restrictions). The poultry ban dates from 2005 and, as of 2017, covered live poultry, poultry meat and poultry products on health grounds (s7-restrictions). A US Trade Representative notice of April 2026 (s7-restrictions) calls it "an unjustified ban on U.S. exports of uncooked poultry" (pending clearance). As of 2017 the WTO also flagged a price-trigger import tax on some foods, such as milk, sugar and wheat flour, which it said could be problematic under its safeguard rules (s7-restrictions).
+
+Fishing. As of 2017, the 2015 Maritime Fisheries Code required a licence for industrial fishing, put a government observer on every foreign industrial vessel and banned monofilament nets (s7-restrictions).
+
+What this means for trade and investment. The export rules aim to swap raw exports for processed ones, and after the 2024 seed restriction the BCEAO saw groundnut sales shift toward crude groundnut oil (s7-restrictions). Several of these rules concern oil, gas and mining: local content for petroleum, a free state stake in mining companies and royalties that reward processing phosphate at home (s7-restrictions). These sectors draw a large share of foreign investment. Extractives (hydrocarbons and mining) took 41.6% of 2024 FDI debt inflows, and hydrocarbons alone took 24.0%, more than any other sector the BCEAO names (s6-flows-by-sector). Investors will also watch the 2025 arbitration case, though no approved source we hold says which sector it concerns (s7-restrictions).
+
+Trade and investment restrictions and controversies, newest first
+Trade and investment restrictions and controversies, newest first. Values in dates and terms.
+Measure	Type	Since	What it does	Source
+Warning on bilateral deals	Regional trade	July 2026	ECOWAS leaders warned that members' own bilateral trade deals risk undermining the ECOWAS customs union (pending clearance)	ECOWAS summit communique
+New investor-state arbitration case	Investment dispute	2025	UNCTAD counts Senegal among 7 least developed countries facing new investor-state cases in 2025. The investor is not named in an approved source we hold	UNCTAD World Investment Report 2026, PDF p.111
+Burkina Faso, Mali and Niger leave ECOWAS	Regional trade	29 January 2025	Burkina Faso, Mali and Niger left ECOWAS. Mali was Senegal's top non-agricultural export market (1,315 million US$ in 2023, all duty-free) and stays in WAEMU with Senegal. ECOWAS says their goods keep ECOWAS free-trade treatment until further notice (pending clearance)	BCEAO chronology, WTO tariff profile (part B)
+Groundnut seed export restriction	Export restriction	Q4 2024	Export restrictions on groundnut seeds shifted sales toward crude groundnut oil	BCEAO balance of payments report
+Phosphate royalties that reward local processing	Mining royalty	2016 (code), 2024 (reference price)	The 2016 Mining Code charges a 5% royalty on raw phosphate rock but 1.5% on processed phosphoric acid. Since 2024 the royalty uses the higher of an index-linked reference price and the declared price	UNCTAD World Investment Report 2026, PDF p.138
+Tighter petroleum code	Investment rules (oil and gas)	January 2019	Changed to reinforce the preservation of national interests and local content	UNCTAD World Investment Report 2019, PDF p.101
+Groundnut export duty	Export tax	January 2017	CFAF 15 per kg in the shell and CFAF 40 per kg shelled, to keep raw nuts for local oil mills	WTO Trade Policy Review (2017), Senegal annex, para 3.38
+Seasonal import freezes	Import restriction	In place in 2017	Onion imports frozen from January to August and potato imports from January to June to protect local growers	WTO Trade Policy Review (2017), Senegal annex, para 3.27
+Price-trigger import tax (TCI)	Import tax	In place in 2017	Extra tax on some foods, such as milk, fruit juices, sugar, tomatoes and wheat flour, when import prices fall below a set level. The WTO said this could be problematic under its safeguard rules	WTO Trade Policy Review (2017), Senegal annex, para 3.31
+State stake in mining companies	Investment rules (mining)	2016	The state gets a free 10% stake in every mining company and can negotiate up to 25% more	WTO Trade Policy Review (2017), Senegal annex, para 4.31
+Applied tariffs above Senegal's WTO ceiling	Import tariff	1 January 2015 (common tariff)	The common tariff's top band is above Senegal's 30% binding on 10.8% of agricultural and 0.5% of non-agricultural subheadings (2025). Senegal reserved the right to renegotiate its schedule in 2015, not started as of 2017	WTO tariff profile, WTO Trade Policy Review (2017), Senegal annex, para 3.19
+Maritime Fisheries Code	Rules on foreign fishing	2015	Licence for industrial fishing, a government observer on every foreign industrial vessel, and a ban on monofilament nets	WTO Trade Policy Review (2017), Senegal annex, para 4.23, 4.27
+Scrap metal export ban	Export ban	May 2013	Keeps scrap for local industry	WTO Trade Policy Review (2017), Senegal annex, para 3.39
+Poultry import ban	Health (SPS) import ban	2005	Bans imports of live poultry, poultry meat and poultry products on health grounds. Most such health rules had not been notified to the WTO as of 2017. USTR (April 2026) calls it "an unjustified ban on U.S. exports of uncooked poultry" (pending clearance)	WTO Trade Policy Review (2017), Senegal annex, para 3.59
+
+Takeaway. A common thread is keeping raw materials at home for local processing: a groundnut export duty since January 2017 and a seed export restriction in Q4 2024, a scrap metal export ban since May 2013, and phosphate royalties that favour processed acid. The newest controversies are a 2025 investor-state case and the exit of Mali, its biggest regional market, from ECOWAS. On imports, the oldest sore points are tariffs above Senegal's WTO ceiling and a poultry ban that the US now calls unjustified (pending clearance).
+
+Units: dates and terms
+
+Note: Measures dated only 'in place in 2017' come from the WTO Trade Policy Review (2017), Senegal annex, the newest WTO review of Senegal, and may have changed since. Leads that rest only on news reports or on sources we may not use (a groundnut seed export ban by ministry circular, the end of the EU fishing protocol, a mining suspension near the Faleme river, and the name of the arbitration claimant) are left out until an approved source covers them. Public debt and fiscal risks are covered in the case study.
+
+Pending clearance: Some dates and legal facts here come from official texts (ECOWAS, the African Union and AfCFTA Secretariat, the US Trade Representative and the Federal Register, and Senegal's official journal) that are waiting for our professor's approval. Each one is marked (pending clearance).
+
+Sources: WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, Annex 7: Senegal, retrieved November 7, 2026. UNCTAD, World Investment Report 2026, retrieved November 7, 2026. UNCTAD, World Investment Report 2019 (special economic zones), retrieved November 7, 2026. BCEAO, balance of payments and international investment position of Senegal, 2024, retrieved November 7, 2026. BCEAO, chronology of key events of the BCEAO and UMOA, retrieved November 7, 2026. WTO, ITC and UNCTAD, tariff profile of Senegal, part B, retrieved November 7, 2026. USTR, Federal Register notice of 29 April 2026 (trade barriers), retrieved November 7, 2026. ECOWAS Commission press statement on the withdrawals, retrieved November 7, 2026. ECOWAS, final communique of the summit of 19 July 2026, retrieved November 7, 2026.
+
+Chart file charts/s7-restrictions.json, made by analysis/s7/zones_restrictions.py. Answers question 7.7.
+
+A note on the data
+
+Approved sources disagree on a few points. The BCEAO and the WTO's agreements database date the WAEMU Treaty to 10 January 1994, and the WTO's 2017 review to 11 January 1994 (WTO Trade Policy Review (2017), WAEMU report, para 2.8). We use the first (s7-agreements). WTO sources also differ on WAEMU's rule of origin, 40% value added in the WTO's summary of the 1994 treaty and 30% (or a change of four-digit tariff heading) in the 2017 review (same review, para 3.35). We show the 2017 rule (s7-integration-stages). DESTA and the WTO's agreements database also still list Burkina Faso, Mali and Niger as ECOWAS members, so membership after 29 January 2025 comes from the BCEAO (s7-agreements). And the 2012 inventory of non-tariff measures is the latest on WITS, so section 7.4 describes the kind of rules Senegal uses rather than today's list (s7-ntm-coverage).
+
+PREVIOUS
+6 FDI
+NEXT
+Case study
+
+Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.
+
+Every chart on this site is drawn from a chart file that our code built from raw data. Methods lists every source. Prompt Log shows how we used AI. All charts lists every chart file.
+
+Data files last copied into the site on November 26, 2026.

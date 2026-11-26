@@ -1,0 +1,611 @@
+Skip to content
+★
+Senegal Country App
+EC391 International Trade, Group 1
+Home
+1
+Country profile
+2
+Macro and governance
+3
+Openness and trade
+4
+Comparative advantage
+5
+Value chains
+6
+FDI
+7
+Trade policy
+Case study
+Methods
+Prompt Log
+
+SECTION 5
+
+Position in global value chains
+
+How much foreign value sits inside Senegal's exports, how much of Senegal's value travels inside other countries' exports, and where it sits in the chain.
+
+ON THIS PAGE
+
+5.1 How much of Senegal's exports is foreign value added?
+5.2 How much does Senegal take part in global value chains?
+5.3 Is Senegal upstream or downstream?
+5.4 Which sectors are most tied into value chains?
+A note on the data
+
+This page asks how much of what Senegal exports was made abroad, how much of Senegal's own value travels on inside other countries' exports, whether Senegal sits upstream or downstream in production chains, and which of its sectors are most tied into them. Our main source is the OECD's Trade in Value Added database (TiVA, 2025 edition), which covers Senegal and Côte d'Ivoire from 1995 to 2022 among 80 economies, 8 of them in Sub-Saharan Africa, so regional ranks are "of 8 Sub-Saharan economies" (s5-rank-table, s5-ssa-participation). Ghana and Mali are only in UNCTAD-Eora, which we show with a warning, and the World Bank's value chain database on the OECD tables gives the sector detail (s5-eora-peers, s5-wb-sectors-table). No value chain source reaches the oil years. TiVA ends in 2022, Eora's table estimates end in 2015, and first oil from Sangomar came in June 2024, so nothing on this page shows what oil did to Senegal's position (s5-value-added-vs-gross). The chart id in parentheses after a claim points to the figure that shows it. Every rank says "of N" and which way is best.
+
+FROM CLASS
+
+Production in stages: upstream vs downstream
+
+Production runs in stages: upstream sectors make inputs, downstream sectors make final goods. We place Senegal by whether its exports feed others' production or finish goods.
+
+Lecture: October 15, 2026
+
+Gross vs value-added exports
+
+Gross exports count imported parts again each time they cross a border. We split Senegal's exports into domestic and foreign value added to see how much is its own.
+
+Lecture: October 15, 2026
+
+Supply chains transmit shocks: the Tohoku earthquake
+
+After the Tohoku earthquake, US affiliates of Japanese firms cut output almost one-for-one with lost Japanese inputs. Senegal's backward participation shows its exposure to such foreign supply shocks.
+
+Lecture: October 20, 2026. Reading: Boehm, Flaaen and Pandalai-Nayar (2015), The role of global supply chains in the transmission of shocks: Firm-level evidence from the 2011 Tohoku earthquake, VOX-EU
+
+Show 1 more from class
+5.1 How much of Senegal's exports is foreign value added?
+
+About a quarter. In 2022 foreign value added was 27.0% of Senegal's gross exports, USD 1,780 million of USD 6,593 million, so 73.0% of what Senegal exports was made in Senegal (s5-value-added-vs-gross). Its foreign content ranks 42 of 80 economies worldwide and 1 of 8 Sub-Saharan economies in TiVA, where 1 is the highest, just below the TiVA median of 27.4% and well above the Sub-Saharan median of 13.4% (s5-foreign-content-share, s5-rank-table).
+
+Why the split matters. Gross exports count imported parts again each time they cross a border, so domestic value added is the better measure of what Senegal earns from exporting (class, Oct 15). Foreign content is the imported inputs Senegal re-exports inside its own products (s5-value-added-vs-gross). A high rank on foreign content is not a grade. It means more imported inputs, not a better position (s5-rank-table).
+
+Over time. The foreign share was 23.4% in 1995. Gross exports grew 6.4 times since then, so domestic value added in exports went from USD 787 million to USD 4,813 million (s5-value-added-vs-gross). Côte d'Ivoire's foreign content was 16.2% in 2022, ranking 60 of 80 economies worldwide and 4 of 8 Sub-Saharan economies (s5-rank-table). Senegal's foreign content is the highest of the 8 Sub-Saharan economies in TiVA (s5-foreign-content-share). In class, the Tohoku earthquake showed how foreign inputs pass supply shocks along a chain, and this foreign content is Senegal's exposure to such shocks (class, Oct 20).
+
+By industry. The spread is wide. Foreign content was 68.2% in coke and refined petroleum but 8.2% in crop and animal production, and 25.3% in food, beverages and tobacco, the largest export industry at 19.1% of exports (s5-sectors-foreign-content, s5-sectors-table). The refinery's high figure fits its input. Before 2024 Senegal's fuel exports were refined products made from imported crude (s4-fuel-share).
+
+Senegal's gross exports split into domestic and foreign value added, 1995-2022 (OECD TiVA)
+1995
+2000
+2005
+2010
+2015
+2020
+0
+1,000
+2,000
+3,000
+4,000
+5,000
+6,000
+Domestic value added in exports
+Foreign value added in exports
+Year
+USD million, current prices
+
+Takeaway. In 2022 Senegal exported USD 6,593 million gross, but only USD 4,813 million (73.0%) was value created in Senegal. The other 27.0% (USD 1,780 million) was foreign value added, imported inputs re-exported inside Senegal's products. Gross exports grew 6.4 times since 1995 and the foreign share moved from 23.4% to 27.0%.
+
+Units: USD million (current)
+
+Note: Gross exports = domestic value added (EXGR_DVA) + foreign value added (EXGR_FVA), total economy, partner World. Gross exports count imported inputs again each time they cross a border, so domestic value added is the better measure of what Senegal earns from exporting (Oct 15 lecture). TiVA's gross exports cover goods and services and run below WDI exports of goods and services (see s5-export-coverage). No GVC source reaches the oil and gas years: TiVA ends in 2022, Eora's table estimates end in 2015, and first oil from Sangomar came in June 2024. Nothing here shows the effect of oil on Senegal's value-chain position.
+
+Sources: OECD TiVA 2025 edition, principal indicators (levels): gross exports, domestic and foreign value added, total economy, retrieved November 7, 2026. BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (posted Sep 2026), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s5-value-added-vs-gross.json, made by analysis/s5/tiva.py. Answers question 5.1.
+
+Foreign value added as a share of gross exports, 1995-2022 (OECD TiVA)
+1995
+2000
+2005
+2010
+2015
+2020
+10
+15
+20
+25
+30
+Senegal: foreign content
+Côte d'Ivoire: foreign content
+Median of 80 TiVA economies
+Median of 8 Sub-Saharan economies in TiVA
+Year
+Foreign value added, % of gross exports
+
+Takeaway. Senegal's foreign content of exports was 27.0% in 2022, below the median of the 80 TiVA economies (27.4%) and above the median of the 8 Sub-Saharan economies in TiVA (13.4%). It ranks 42 of 80 economies worldwide and 1 of 8 Sub-Saharan economies on foreign content (1 = highest), against 16.2% for Côte d'Ivoire.
+
+Units: percent of gross exports
+
+Note: Backward participation = foreign value added in a country's own exports, as a percent of its gross exports (imported inputs that are re-exported inside its products). The same number is the backward participation share. Medians are computed each year across the 80 TiVA economies and across the 8 Sub-Saharan economies in TiVA (Angola, Côte d'Ivoire, Cameroon, Democratic Republic of the Congo, Nigeria, Senegal, Sao Tome and Principe, South Africa). Sub-Saharan membership from the World Bank region list. A high foreign share is not good or bad in itself: it shows how much a country's exports lean on imported inputs (and how exposed they are to foreign supply shocks, the Tohoku reading).
+
+Sources: OECD TiVA 2025 edition, principal indicators (levels): gross exports, domestic and foreign value added, total economy, retrieved November 7, 2026. OECD TiVA 2025 edition, principal indicators (shares): EXGR_FVA backward and FEXGR_DVA forward shares, total economy, retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s5-foreign-content-share.json, made by analysis/s5/tiva.py. Answers question 5.1.
+
+Export share and foreign content of Senegal's top 10 export industries, 2022 (OECD TiVA)
+0
+10
+20
+30
+40
+50
+60
+70
+Telecommunications
+Basic iron and steel
+Textiles, apparel and leather
+Crop and animal production
+Mining of metal ores
+Professional, scientific and technical services
+Coke and refined petroleum
+Wholesale and retail trade
+Chemicals
+Food, beverages and tobacco
+Share of Senegal's gross exports, %
+Foreign value added, % of the industry's exports
+Percent
+Exporting industry (TiVA)
+
+Takeaway. Foreign content varies widely across Senegal's big export industries: 68.2% in coke and refined petroleum but 8.2% in crop and animal production. The largest industry, food, beverages and tobacco, has 25.3% foreign content, close to the economy-wide 27.0%.
+
+Units: percent (of Senegal's exports, and of the industry's own exports)
+
+Note: Industries ordered by their share of Senegal's gross exports in 2022. The two bars have different denominators: the first is the industry's share of all Senegalese exports, the second is the foreign share inside that industry's own exports. Economy-wide foreign content is 27.0%. A refinery that imports crude and exports fuel shows high foreign content, a mine that digs and ships ore shows low foreign content.
+
+Sources: OECD TiVA 2025 edition, principal indicators (levels) by industry, Sub-Saharan economies, retrieved November 7, 2026. OECD TiVA 2025 edition, principal indicators (shares) by industry, Sub-Saharan economies, retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s5-sectors-foreign-content.json, made by analysis/s5/sectors.py. Answers questions 5.1 and 5.4.
+
+5.2 How much does Senegal take part in global value chains?
+
+In the middle of the pack, and mostly through imported inputs. Senegal's value chain participation was 45.5% of gross exports in 2022, made of 27.0% backward and 18.5% forward (s5-participation-sen-civ). It ranks 54 of 80 economies worldwide and 4 of 8 Sub-Saharan economies in TiVA, where 1 is the highest, below the TiVA median of 50.1% and above the Sub-Saharan median of 44.9% (s5-rank-table).
+
+What the two parts mean. Backward participation is foreign value added in Senegal's own exports. Forward participation is Senegalese value added that other countries use as inputs and export again. Participation is the sum, as a share of gross exports (s5-participation-sen-civ). Backward ranks 42 of 80 economies worldwide and 1 of 8 Sub-Saharan economies, but forward only 51 of 80 and 7 of 8 (s5-rank-table).
+
+Over time and against Côte d'Ivoire. Participation rose from 36.0% in 1995, when it ranked 35 of 80, with a low of 33.5% in 2016 (s5-participation-sen-civ). Côte d'Ivoire's was 38.5% in 2022, ranking 67 of 80 economies worldwide and 7 of 8 Sub-Saharan economies (s5-rank-table).
+
+Against the region. Among the 8 Sub-Saharan economies in TiVA, the Democratic Republic of the Congo leads at 61.3%, then Nigeria at 57.0%, South Africa at 50.3% and Senegal at 45.5% (s5-ssa-participation). Raw-material exporters score high on forward participation because their output is an input to other countries' exports, which is why Nigeria (47.8%) and the Democratic Republic of the Congo (42.1%) have the highest forward shares (s5-ssa-participation).
+
+Ghana and Mali, with a warning. TiVA does not cover Ghana or Mali, so the only comparison is UNCTAD-Eora for 2015. There Ghana's participation is 51.6% (8.6% backward, 43.0% forward), Senegal's 43.8%, Côte d'Ivoire's 42.1% and Mali's 35.2% (11.5% backward, 23.6% forward) (s5-eora-peers, s5-eora-peers-split). Eora ranks Senegal 109 of 174 economies worldwide and 25 of 37 Sub-Saharan economies, where 1 is the highest (s5-eora-peers). Read these as rough. Eora's export totals cover only 38.5% of Ghana's and 19.9% of Mali's exports in the World Bank's data on average, against 81.7% for Senegal in TiVA (s5-export-coverage). Gold is what Eora misses. In 2015 Mali's Eora export total of USD 552 million was below its gold exports alone, USD 3,087 million in BACI, and Ghana's USD 4,484 million was below its USD 7,113 million of gold (s5-eora-gap-check).
+
+A second measure. On the World Bank's method, 37.2% of Senegal's 2022 exports crossed at least two borders (s5-wb-sectors-table). It uses a different formula from TiVA's, so the two are never compared directly (s5-wb-sectors-table).
+
+GVC participation, backward vs forward, Senegal and Côte d'Ivoire, 1995-2022 (OECD TiVA)
+Senegal: backward
+Senegal: forward
+Côte d'Ivoire: backward
+Côte d'Ivoire: forward
+1995
+2000
+2005
+2010
+2015
+2020
+10
+15
+20
+25
+30
+Senegal: backward
+Senegal: forward
+Côte d'Ivoire: backward
+Côte d'Ivoire: forward
+Year
+Percent of gross exports
+
+Takeaway. In 2022 Senegal's backward participation was 27.0% of gross exports and its forward participation 18.5%, so total GVC participation was 45.5% (from 36.0% in 1995). Backward exceeds forward in 28 of 28 years, which points downstream in the OECD data, while Côte d'Ivoire has backward above forward in 14 of 28 years.
+
+Units: percent of gross exports
+
+Note: Backward participation = foreign value added in a country's own exports, as a percent of its gross exports (imported inputs that are re-exported inside its products). Forward participation = the country's domestic value added that other countries use as inputs and export again, as a percent of its gross exports. GVC participation = backward plus forward participation. TiVA publishes both shares directly (EXGR_FVA and FEXGR_DVA). Backward above forward points downstream, forward above backward points upstream. Ghana and Mali are not in TiVA (see the Eora charts). No GVC source reaches the oil and gas years: TiVA ends in 2022, Eora's table estimates end in 2015, and first oil from Sangomar came in June 2024. Nothing here shows the effect of oil on Senegal's value-chain position.
+
+Sources: OECD TiVA 2025 edition, principal indicators (levels): gross exports, domestic and foreign value added, total economy, retrieved November 7, 2026. OECD TiVA 2025 edition, principal indicators (shares): EXGR_FVA backward and FEXGR_DVA forward shares, total economy, retrieved November 7, 2026. BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (posted Sep 2026), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s5-participation-sen-civ.json, made by analysis/s5/tiva.py. Answers questions 5.2 and 5.3.
+
+GVC participation ranks, 2022 (OECD TiVA, 1 = highest)
+GVC participation ranks, 2022 (OECD TiVA, 1 = highest). Values in percent of gross exports and rank.
+Measure	Senegal, %	Senegal global rank (of 80)	Senegal Sub-Saharan rank (of 8)	Côte d'Ivoire, %	Côte d'Ivoire global rank (of 80)	Côte d'Ivoire Sub-Saharan rank (of 8)	Median of 80 TiVA economies, %	Median of 8 Sub-Saharan economies, %
+Backward (foreign value added in own exports)	27	42 of 80	1 of 8	16.2	60 of 80	4 of 8	27.4	13.4
+Forward (own value added in others' exports)	18.5	51 of 80	7 of 8	22.3	39 of 80	6 of 8	21.6	30.7
+Total GVC participation	45.5	54 of 80	4 of 8	38.5	67 of 80	7 of 8	50.1	44.9
+
+Takeaway. On total GVC participation Senegal ranks 54 of 80 economies worldwide and 4 of 8 Sub-Saharan economies in 2022 (1 = highest). It ranks 42 of 80 economies worldwide and 1 of 8 Sub-Saharan economies on backward participation and 51 of 80 economies worldwide and 7 of 8 Sub-Saharan economies on forward participation. Côte d'Ivoire ranks 67 of 80 economies worldwide and 7 of 8 Sub-Saharan economies on participation.
+
+Rank in 2022 on GVC participation (OECD TiVA): 54th of 80 worldwide and 4th of 8 in Sub-Saharan Africa.
+
+Units: percent of gross exports and rank
+
+Note: Rank 1 = highest value among the 80 TiVA economies, or among the 8 Sub-Saharan economies in TiVA. A high rank on backward participation means more foreign content, which is not better or worse in itself. Backward participation = foreign value added in a country's own exports, as a percent of its gross exports (imported inputs that are re-exported inside its products). Forward participation = the country's domestic value added that other countries use as inputs and export again, as a percent of its gross exports. GVC participation = backward plus forward participation.
+
+Sources: OECD TiVA 2025 edition, principal indicators (levels): gross exports, domestic and foreign value added, total economy, retrieved November 7, 2026. OECD TiVA 2025 edition, principal indicators (shares): EXGR_FVA backward and FEXGR_DVA forward shares, total economy, retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Chart file charts/s5-rank-table.json, made by analysis/s5/tiva.py. Answers questions 5.1 and 5.2.
+
+GVC participation of the 8 Sub-Saharan economies in TiVA, 2022
+0
+10
+20
+30
+40
+50
+60
+Total GVC participation
+Forward (own value added in others' exports)
+Backward (foreign value added in own exports)
+Democratic Republic of the Congo
+Nigeria
+South Africa
+Senegal
+Cameroon
+Angola
+Côte d'Ivoire
+Sao Tome and Principe
+Median of 80 TiVA economies
+Percent of gross exports
+Measure
+
+Takeaway. Among the 8 Sub-Saharan economies in TiVA, Senegal ranks 4 of 8 on total participation (45.5%) in 2022, 1 of 8 on backward and 7 of 8 on forward (1 = highest). The regional leader on participation is Democratic Republic of the Congo (61.3%), and the median of all 80 TiVA economies is 50.1%.
+
+Units: percent of gross exports
+
+Note: Backward participation = foreign value added in a country's own exports, as a percent of its gross exports (imported inputs that are re-exported inside its products). Forward participation = the country's domestic value added that other countries use as inputs and export again, as a percent of its gross exports. GVC participation = backward plus forward participation. Countries are ordered by total participation. TiVA 2025 covers 80 economies, of which 8 are in Sub-Saharan Africa (World Bank region list), so regional ranks are 'of 8'. Ghana and Mali are not in TiVA. The highest forward shares in the group are Nigeria (47.8%) and Democratic Republic of the Congo (42.1%): raw-material exporters score high on forward participation because their output is an input to other countries' exports.
+
+Sources: OECD TiVA 2025 edition, principal indicators (levels): gross exports, domestic and foreign value added, total economy, retrieved November 7, 2026. OECD TiVA 2025 edition, principal indicators (shares): EXGR_FVA backward and FEXGR_DVA forward shares, total economy, retrieved November 7, 2026. World Bank API country metadata (regions used for Sub-Saharan Africa ranks), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s5-ssa-participation.json, made by analysis/s5/tiva.py. Answers question 5.2.
+
+GVC participation of Senegal and its peers, 1990-2015 (UNCTAD-Eora, the only source with Ghana and Mali)
+Compare Senegal with:
+Côte d'Ivoire, Ghana and Mali
+Change
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+1990
+1995
+2000
+2005
+2010
+2015
+35
+40
+45
+50
+55
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Year
+GVC participation (backward +forward), % of gross exports
+
+Takeaway. In Eora's data Ghana shows the highest participation of the four in 2015 (51.6%), then Senegal 43.8%, Côte d'Ivoire 42.1% and Mali 35.2%. Ghana's is mostly forward (43.0%), consistent with raw gold feeding other countries' exports (HS 71 gold was 46.6% of Ghana's and 85.7% of Mali's goods exports in 2015 in BACI, see s5-eora-gap-check). Senegal ranks 109 of 174 economies worldwide and 25 of 37 Sub-Saharan economies in Eora (1 = highest). These numbers rest on export totals that cover only part of each country's trade (s5-export-coverage), so read them as rough.
+
+Units: percent of gross exports
+
+Note: Warning: UNCTAD-Eora's export totals for West Africa are far below WDI exports of goods and services, so its shares rest on incomplete trade data. Ghana and Mali appear in no other GVC source. Only 1990-2015 are Eora table estimates (2016-2017 are provisional, 2018 is a nowcast), so those later years are not charted. Participation = (FVA + DVX) / gross exports, where Eora's gross exports equal DVA + FVA by definition. Rank on participation in 2015 among the 174 Eora economies with data (1 = highest): Senegal 109, Côte d'Ivoire 122, Ghana 76, Mali 155. Among 37 Sub-Saharan economies: Senegal 25, Côte d'Ivoire 30, Ghana 14, Mali 36. Eora's own exclusion list drops Benin, Burkina Faso and Guinea for data quality, so they could not be added as peers here.
+
+Sources: UNCTAD-Eora GVC database (2018 update): DVA, FVA, DVX and GVC participation by country, 1990-2018, retrieved November 7, 2026. UNCTAD-Eora GVC database web page (definitions, year status, exclusion list), retrieved November 7, 2026. World Bank WDI, NE.EXP.GNFS.CD (exports of goods and services, current US$), used to test each source's export totals, retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s5-eora-peers.json, made by analysis/s5/sources.py. Answers question 5.2.
+
+Backward vs forward participation, Senegal and peers, 2015 (UNCTAD-Eora)
+Compare Senegal with:
+Côte d'Ivoire, Ghana and Mali
+Change
+0
+10
+20
+30
+40
+50
+Total GVC participation
+Forward
+Backward
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Percent of gross exports
+Measure
+
+Takeaway. Ghana and Mali, which TiVA does not cover, look upstream in Eora: Ghana 43.0% forward vs 8.6% backward, Mali 23.6% vs 11.5%. Raw gold is Ghana's largest export chapter and most of Mali's goods exports (HS 71 gold was 46.6% of Ghana's and 85.7% of Mali's goods exports in 2015 in BACI, see s5-eora-gap-check), which fits a forward position: other countries refine and re-export it. Both show little foreign content in their own exports (backward rank 155 and 137 of 174, 1 = highest). Eora also puts Senegal at 32.0% forward vs 11.8% backward, the reading TiVA contradicts.
+
+Units: percent of gross exports
+
+Note: Warning: UNCTAD-Eora's export totals for West Africa are far below WDI exports of goods and services, so its shares rest on incomplete trade data. Ghana and Mali appear in no other GVC source. Only 1990-2015 are Eora table estimates (2016-2017 are provisional, 2018 is a nowcast), so those later years are not charted. Eora shows every one of the four with forward above backward, including Senegal, while OECD TiVA shows Senegal with backward above forward (s5-sources-disagree). We never call Senegal upstream from Eora alone. Ranks on backward in 2015 among 174 Eora economies (1 = highest): Senegal 133, Ghana 155, Mali 137. On forward: Senegal 46, Ghana 10, Mali 111.
+
+Sources: UNCTAD-Eora GVC database (2018 update): DVA, FVA, DVX and GVC participation by country, 1990-2018, retrieved November 7, 2026. UNCTAD-Eora GVC database web page (definitions, year status, exclusion list), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s5-eora-peers-split.json, made by analysis/s5/sources.py. Answers question 5.2.
+
+Data quality check: each GVC source's gross exports as a share of WDI exports of goods and services
+Compare Senegal with:
+Côte d'Ivoire, Ghana and Mali
+Change
+1990
+1995
+2000
+2005
+2010
+2015
+2020
+20
+40
+60
+80
+Senegal: TiVA
+Côte d'Ivoire: TiVA
+Senegal: Eora
+Côte d'Ivoire: Eora
+Ghana: Eora
+Mali: Eora
+Year
+Source gross exports / WDIexports of goods and services, %
+
+Takeaway. TiVA's export base for Senegal is 88.9% of WDI exports in 2022 (average 81.7%), while Eora's is only 50.4% in 2015 (average 57.3%). For Ghana Eora covers 38.5% on average and for Mali 19.9%, so the Ghana and Mali GVC shares rest on a small slice of their real exports. This is why TiVA is our main source.
+
+Units: percent of WDI exports
+
+Note: A GVC share is only as good as the export total under it. This chart divides each source's gross exports by WDI exports of goods and services (NE.EXP.GNFS.CD) for the same year. TiVA covers 78.2-90.1% of Senegal's WDI exports over 1995-2022. Eora covers 43.5-68.3% for Senegal, 26.8-48.1% for Ghana and 15.6-27.6% for Mali over 1990-2015. Eora's 2016-2018 values (provisional and nowcast) are not shown. Neither source will match WDI exactly, since input-output tables are balanced to national accounts and re-exports are treated differently, but a ratio far below 100% means the source misses much of the country's trade.
+
+Sources: OECD TiVA 2025 edition, principal indicators (levels): gross exports, domestic and foreign value added, total economy, retrieved November 7, 2026. UNCTAD-Eora GVC database (2018 update): DVA, FVA, DVX and GVC participation by country, 1990-2018, retrieved November 7, 2026. World Bank WDI, NE.EXP.GNFS.CD (exports of goods and services, current US$), used to test each source's export totals, retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s5-export-coverage.json, made by analysis/s5/sources.py. Answers question 5.2.
+
+Is gold the export Eora misses? Eora export totals vs WDI and BACI gold exports, 2015
+Is gold the export Eora misses? Eora export totals vs WDI and BACI gold exports, 2015. Values in USD million (current) and percent.
+Economy	ISO3	Year	Eora gross exports, USD million	WDI exports of goods and services, USD million	Eora as % of WDI	BACI goods exports, USD million	BACI HS 71 (gold, precious stones), USD million	HS 71 as % of BACI goods exports	Eora total below gold exports alone?
+Senegal	SEN	2015	2031	4,031	50.4	3,099	356	11.5	no
+Côte d'Ivoire	CIV	2015	6,247	12,533	49.8	14,389	785	5.5	no
+Ghana	GHA	2015	4,484	16,725	26.8	15,261	7,113	46.6	yes
+Mali	MLI	2015	552	3,152	17.5	3,600	3,087	85.7	yes
+
+Takeaway. Yes for both Ghana and Mali: in 2015 Mali's Eora export total (USD 552 million) is below its BACI gold exports alone (USD 3,087 million, 85.7% of goods exports), and Ghana's (USD 4,484 million) is below its gold exports (USD 7,113 million, 46.6%). Eora's input-output tables miss much of the gold trade, so Ghana's and Mali's GVC shares describe only part of their exports.
+
+Units: USD million (current) and percent
+
+Note: Our review of the value chain data asked whether gold explains Eora's low export totals for Ghana and Mali. BACI records exports by product, so HS 71 (gold, precious stones and metals) can be compared with Eora's total. BACI is used here for product mix only (trade totals on this site come from WDI), and its totals are partner-reported, so they also differ from WDI. Warning: UNCTAD-Eora's export totals for West Africa are far below WDI exports of goods and services, so its shares rest on incomplete trade data. Ghana and Mali appear in no other GVC source. Only 1990-2015 are Eora table estimates (2016-2017 are provisional, 2018 is a nowcast), so those later years are not charted.
+
+Sources: UNCTAD-Eora GVC database (2018 update): DVA, FVA, DVX and GVC participation by country, 1990-2018, retrieved November 7, 2026. World Bank WDI, NE.EXP.GNFS.CD (exports of goods and services, current US$), used to test each source's export totals, retrieved November 7, 2026. CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), goods exports by exporter, HS chapter and year, retrieved November 7, 2026.
+
+Chart file charts/s5-eora-gap-check.json, made by analysis/s5/sources.py. Answers question 5.2.
+
+5.3 Is Senegal upstream or downstream?
+
+Downstream-leaning on our main source, but the sources disagree. In TiVA, backward participation exceeds forward in all 28 years from 1995 to 2022, 27.0% against 18.5% in 2022 (s5-participation-sen-civ). The World Bank's forwardness index on the same OECD tables is negative in all 28 years, -0.15 in 2022, which ranks 47 of 80 economies worldwide and 8 of 8 Sub-Saharan economies, where 1 is the most upstream (s5-forwardness-country). Data built on Eora say the opposite, so we do not call Senegal upstream (s5-sources-disagree).
+
+What upstream means. Production runs in stages. Upstream sectors make inputs and downstream sectors make final goods (class, Oct 15). The World Bank's forwardness index runs from -1 to 1. Above 0 a country leans upstream, selling inputs that others process and re-export. Below 0 it leans downstream, processing imported inputs (s5-forwardness-country).
+
+The sources disagree
+
+Four readings for 2015 split two ways. On the OECD tables, TiVA puts backward above forward (20.0% against 16.5%) and the World Bank's forwardness is -0.12, so Senegal leans downstream. On the Eora tables, UNCTAD-Eora puts forward above backward (32.0% against 11.8%) and the World Bank's forwardness is 0.46, which would say upstream (s5-sources-disagree). Total participation differs by only 7.3 points, 36.5% in TiVA against 43.8% in Eora, but the split flips (s5-sources-disagree). We follow the OECD reading because its export base covers 80.2% of Senegal's exports in the World Bank's data in 2015, against 50.4% for Eora (s5-sources-disagree). On the OECD tables Senegal's forwardness has stayed below 0 in every year from 1995 to 2022 (s5-forwardness-country).
+
+Where Senegal's forward value goes. The value Senegal adds that travels on inside other countries' exports goes mostly into their precious and non-ferrous metals (2.12% of Senegal's gross exports), food, beverages and tobacco (1.65%) and chemicals (1.58%). Eight foreign industries carry 50.1% of Senegal's forward participation (s5-forward-foreign-industries).
+
+Côte d'Ivoire leans the other way. Its forwardness on the OECD tables is 0.22, ranking 18 of 80 economies worldwide and 5 of 8 Sub-Saharan economies (s5-forwardness-country).
+
+Upstream or downstream? World Bank forwardness index for Senegal and Côte d'Ivoire on two input-output tables
+1990
+1995
+2000
+2005
+2010
+2015
+2020
+−0.2
+0
+0.2
+0.4
+0.6
+Senegal: OECD tables (1995-2022)
+Senegal: Eora tables (1990-2015)
+Côte d'Ivoire: OECD tables (1995-2022)
+Côte d'Ivoire: Eora tables (1990-2015)
+Year
+Forwardness index, -1(downstream) to 1 (upstream)
+
+Takeaway. On the OECD tables Senegal's forwardness is negative in 28 of 28 years (-0.15 in 2022), so it leans downstream, processing imported inputs. On the Eora tables it is positive in 26 of 26 years (0.46 in 2015), which would say upstream. In the overlap year 2015 the two readings are -0.12 and 0.46. We follow the OECD reading, our main source: downstream-leaning, ranked 47 of 80 economies worldwide and 8 of 8 Sub-Saharan economies on forwardness in 2022 (1 = most upstream). Côte d'Ivoire is at 0.22 on the OECD tables.
+
+Rank in 2022 on World Bank forwardness, OECD tables (1 = most upstream): 47th of 80 worldwide and 8th of 8 in Sub-Saharan Africa.
+
+Units: index from -1 to 1
+
+Note: World Bank forwardness = (pure forward minus pure backward) / GVC-related trade, from -1 to 1. Above 0 leans upstream (the country sells inputs that others process and re-export), below 0 leans downstream (the country assembles or processes imported inputs). The world value is 0 by construction. The World Bank applies the same formula to two sets of input-output tables: the OECD inter-country tables behind TiVA, and the Eora26 tables. For Senegal the sign flips with the table, so the upstream-or-downstream verdict depends on the data source, not the formula. The OECD-based result is our main reading, because OECD TiVA is the main value chain source on this site. Rank among the 80 economies on the OECD tables in 2022: Senegal 47 of 80 worldwide and 8 of 8 in Sub-Saharan Africa (1 = most upstream). Warning: UNCTAD-Eora's export totals for West Africa are far below WDI exports of goods and services, so its shares rest on incomplete trade data. Ghana and Mali appear in no other GVC source. Only 1990-2015 are Eora table estimates (2016-2017 are provisional, 2018 is a nowcast), so those later years are not charted.
+
+Sources: World Bank GVC database on WITS (Borin, Mancini and Taglioni, WDR 2020 method): GVC-related trade by exporter, sector, year and source table, retrieved November 7, 2026. World Bank GVC database user guide (definitions of pure backward, pure forward, two-sided and forwardness), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s5-forwardness-country.json, made by analysis/s5/sources.py. Answers question 5.3.
+
+The sources disagree on Senegal's position: four readings in 2015 and the latest OECD-based readings
+The sources disagree on Senegal's position: four readings in 2015 and the latest OECD-based readings. Values in percent of gross exports, index from -1 to 1.
+Source (method)	Input-output table	Year	Backward or pure backward, % of exports	Forward or pure forward, % of exports	Total participation or GVC-related trade, % of exports	Forwardness (-1 to 1)	Verdict	Source exports as % of WDI exports
+OECD TiVA 2025 (FVA and DVX shares)	OECD ICIO	2015	20	16.5	36.5	-	backward above forward: leans downstream	80.2
+UNCTAD-Eora (FVA and DVX shares)	Eora26	2015	11.8	32	43.8	-	forward above backward: leans upstream	50.4
+World Bank GVC (Borin-Mancini)	OECD ICIO	2015	15.4	11.9	29.8	-0.12	forwardness below 0: leans downstream	76
+World Bank GVC (Borin-Mancini)	Eora26	2015	7.6	22.8	32.8	0.46	forwardness above 0: leans upstream	65.1
+OECD TiVA 2025 (FVA and DVX shares)	OECD ICIO	2022	27	18.5	45.5	-	backward above forward: leans downstream	88.9
+World Bank GVC (Borin-Mancini)	OECD ICIO	2022	19.6	13.9	37.2	-0.15	forwardness below 0: leans downstream	84.1
+
+Takeaway. Total participation differs by 7.3 points across sources (36.5% in TiVA, 43.8% in Eora, 2015), but the split flips: the OECD-based readings put backward above forward (20.0% vs 16.5%, forwardness -0.12), so Senegal leans downstream, while the Eora-based readings put forward above backward (11.8% vs 32.0%, forwardness 0.46), which would say upstream. Eora covers only 50.4% of Senegal's WDI exports against 80.2% for TiVA, so we trust the OECD reading.
+
+Units: percent of gross exports, index from -1 to 1
+
+Note: 2015 is the last year covered by all four readings (Eora's table estimates stop there). Backward/forward (TiVA, Eora) and pure backward/pure forward (World Bank) are different formulas, so compare rows within one method. The FVA/DVX family (TiVA, UNCTAD-Eora) and the World Bank's Borin-Mancini family (pure backward, pure forward, two-sided) use different formulas, so values are compared only within one family. World Bank forwardness = (pure forward minus pure backward) / GVC-related trade, from -1 to 1. Above 0 leans upstream (the country sells inputs that others process and re-export), below 0 leans downstream (the country assembles or processes imported inputs). The world value is 0 by construction. 'Source exports as % of WDI' = the source's gross exports over WDI exports of goods and services: a low value means the source misses much of the country's trade. The World Bank's OECD-table export total for Senegal is 94.6% of TiVA's own in 2022 (94.8% in 2015), a second small gap to keep in mind. The OECD-based readings are the main ones on this site, and Senegal is never called upstream from Eora alone.
+
+Sources: OECD TiVA 2025 edition, principal indicators (shares): EXGR_FVA backward and FEXGR_DVA forward shares, total economy, retrieved November 7, 2026. UNCTAD-Eora GVC database (2018 update): DVA, FVA, DVX and GVC participation by country, 1990-2018, retrieved November 7, 2026. World Bank GVC database on WITS (Borin, Mancini and Taglioni, WDR 2020 method): GVC-related trade by exporter, sector, year and source table, retrieved November 7, 2026. World Bank WDI, NE.EXP.GNFS.CD (exports of goods and services, current US$), used to test each source's export totals, retrieved November 7, 2026.
+
+Chart file charts/s5-sources-disagree.json, made by analysis/s5/sources.py. Answers question 5.3.
+
+Where Senegal's forward participation goes: foreign exporting industries that carry Senegalese value added, 2022 (OECD TiVA)
+Where Senegal's forward participation goes: foreign exporting industries that carry Senegalese value added, 2022 (OECD TiVA). Values in percent of Senegal's gross exports and USD million (current).
+Foreign exporting industry (TiVA)	Senegalese value added carried, % of Senegal's gross exports	USD million
+Precious and non-ferrous metals	2.12	139.8
+Food, beverages and tobacco	1.65	109
+Chemicals	1.58	104.4
+Coke and refined petroleum	0.87	57.5
+Textiles, apparel and leather	0.82	54.2
+Manufacture of computer, electronic and optical products	0.77	50.6
+Wholesale and retail trade	0.75	49.3
+Basic iron and steel	0.72	47.4
+All foreign industries	18.53	1,222
+
+Takeaway. Senegal's value added travels onward mostly inside other countries' exports of precious and non-ferrous metals (2.12% of Senegal's gross exports), food, beverages and tobacco (1.65%) and chemicals (1.58%). These eight foreign industries carry 50.1% of Senegal's 18.5% forward participation.
+
+Units: percent of Senegal's gross exports and USD million (current)
+
+Note: TiVA's FEXGR_DVA by industry splits Senegal's forward participation by the industry of the FOREIGN exporter that embodies Senegalese value added, not by Senegal's own industry (OECD coverage workbook: 'VA source country, exporting industry'). So this table says inside which foreign industries' exports Senegal's value added travels. It cannot say which Senegalese industry is upstream (the World Bank sector forwardness chart does that). USD values = share x Senegal's gross exports, since TiVA publishes no DVX level.
+
+Sources: OECD TiVA 2025 edition, principal indicators (shares) by industry, Sub-Saharan economies, retrieved November 7, 2026. OECD TiVA 2025 edition, principal indicators (levels) by industry, Sub-Saharan economies, retrieved November 7, 2026.
+
+Chart file charts/s5-forward-foreign-industries.json, made by analysis/s5/sectors.py. Answers question 5.3.
+
+5.4 Which sectors are most tied into value chains?
+
+By value, refined petroleum, chemicals and food processing. In 2022 coke and refined petroleum had USD 430 million of value chain trade, 62.7% of its exports, chemicals USD 366 million (39.4%) and food, beverages and tobacco USD 266 million (24.9%), together 45.8% of Senegal's value chain trade (s5-wb-sectors-table). As a share of a sector's own exports, mining of metal ores (68.4%) and refined petroleum (62.7%) lead (s5-wb-sectors-table).
+
+Two directions. Value chain trade here means exports that cross at least two borders (s5-wb-sectors-table). The two most integrated sectors face opposite ways. Refined petroleum is mostly pure backward, at 50.8% of its exports, and leans downstream (-0.73), because it processes imported crude. Mining of metal ores is mostly pure forward, at 56.4%, and leans upstream (0.76), because others process its ore and export it again (s5-wb-sectors-table, s5-forwardness-sectors). Food processing leans downstream (-0.56) and chemicals sit in the middle at 0.0 (s5-forwardness-sectors). Of the 19 sectors with at least 1.0% of exports, 10 lean upstream, 8 lean downstream and 1, chemicals, sits in the middle (s5-forwardness-sectors).
+
+The biggest export industries. In TiVA, Senegal's largest export industries in 2022 were food, beverages and tobacco (19.1% of exports, 25.3% foreign content), chemicals (13.6%, 25.9%), wholesale and retail trade (9.4%, 16.6%), coke and refined petroleum (9.3%, 68.2%) and professional, scientific and technical services (7.6%, 23.7%) (s5-sectors-table). The top 10 industries are 78.2% of exports (s5-sectors-table).
+
+What it means. Senegal joins value chains mainly by processing. It imports crude and farm inputs and exports fuel, food and chemicals, while its mines feed other countries' metal exports (s5-forwardness-sectors, s5-forward-foreign-industries). In class, Fort found that better communication technology boosts offshoring to high-skill countries, not low-skill ones (class, Oct 22). Senegal's human capital ranks 134 of 144 worldwide (s4-endowments-table), which may help explain why its role is processing resources rather than assembling parts for foreign firms. Our data do not test that.
+
+Most GVC-integrated sectors of Senegal, 2022 (World Bank GVC database, OECD tables)
+Most GVC-integrated sectors of Senegal, 2022 (World Bank GVC database, OECD tables). Values in USD million (current), percent of sector exports, index from -1 to 1.
+Sector (World Bank, OECD tables, 2022)	Share of Senegal's exports, %	GVC-related trade, USD million	GVC-related trade, % of sector exports	Pure backward, %	Pure forward, %	Two-sided, %	Forwardness (-1 to 1)	Leans
+Manufacture of coke and refined petroleum products	11	430	62.7	50.8	5	6.8	-0.73	downstream
+Manufacture of chemicals and chemical products	14.9	366	39.4	17.3	17.1	4.9	0	in the middle
+Manufacture of food products, beverages and tobacco products	17.1	266	24.9	18.8	4.9	1.2	-0.56	downstream
+Mining of metal ores	5.9	253	68.4	4.3	56.4	7.6	0.76	upstream
+Professional, scientific and technical activities	8.4	203	38.6	16.6	17.3	4.7	0.02	upstream
+Wholesale and retail trade	9.8	140	22.8	10.4	11	1.5	0.03	upstream
+Agriculture and hunting	4.1	62	24.3	5.5	17.5	1.3	0.5	upstream
+Land transport and transport via pipelines	2.1	58	43.9	22.6	15.2	6.1	-0.17	downstream
+Manufacture of other non-metallic mineral products	2.2	55	40.7	36.7	2.5	1.5	-0.84	downstream
+Telecommunications	1.8	54	47	32	9.3	5.6	-0.48	downstream
+Manufacture of basic iron and steel	2.8	52	29.9	10.9	16.5	2.6	0.19	upstream
+Warehousing and support activities for transportation	1.6	48	48.4	18.3	22.3	7.9	0.08	upstream
+Manufacture of basic precious and other non-ferrous metals	1.3	46	54.3	11.3	34.5	8.5	0.43	upstream
+Other mining and quarrying	1.8	36	31.8	7.6	21.8	2.4	0.45	upstream
+Manufacture of textiles, wearing apparel, leather and related products	2.8	31	17.9	13.3	3.9	0.6	-0.52	downstream
+Accommodation and food service activities	2.1	25	19	18.8	0.2	0.1	-0.97	downstream
+Manufacture of furniture	1.3	24	29.7	12.8	14.3	2.6	0.05	upstream
+Administrative and support service activities	1.2	21	27.7	11.1	14.4	2.2	0.12	upstream
+Financial and insurance activities	1.1	21	30	14.1	13.2	2.7	-0.03	downstream
+Whole economy	100	2,321	37.2	19.6	13.9	3.6	-0.15	downstream
+
+Takeaway. By value, Senegal's most GVC-integrated sectors in 2022 are manufacture of coke and refined petroleum products (USD 430 million of GVC-related trade, 62.7% of its exports), manufacture of chemicals and chemical products (USD 366 million, 39.4%) and manufacture of food products, beverages and tobacco products (USD 266 million, 24.9%), together 45.8% of Senegal's GVC-related trade. As a share of the sector's own exports the most integrated are mining of metal ores (68.4%) and manufacture of coke and refined petroleum products (62.7%). Economy-wide, 37.2% of exports are GVC-related.
+
+Units: USD million (current), percent of sector exports, index from -1 to 1
+
+Note: GVC-related trade = exports that cross at least two borders (Borin and Mancini method, WDR 2020). Pure backward = made with imported inputs and sold to the final buyer. Pure forward = purely domestic value added that the buyer processes and exports again. Two-sided = made with imported inputs and re-exported by the buyer. World Bank forwardness = (pure forward minus pure backward) / GVC-related trade, from -1 to 1. Above 0 leans upstream (the country sells inputs that others process and re-export), below 0 leans downstream (the country assembles or processes imported inputs). The world value is 0 by construction. 'Leans' reads the index at two decimals: above 0 upstream, below 0 downstream, and 0.00 in the middle. Sectors with at least 1.0% of Senegal's exports, ordered by GVC-related trade in USD. The World Bank's export total for Senegal on these tables runs below TiVA's own (see s5-sources-disagree). The FVA/DVX family (TiVA, UNCTAD-Eora) and the World Bank's Borin-Mancini family (pure backward, pure forward, two-sided) use different formulas, so values are compared only within one family.
+
+Sources: World Bank GVC database on WITS (Borin, Mancini and Taglioni, WDR 2020 method): GVC-related trade by exporter, sector, year and source table, retrieved November 7, 2026. World Bank GVC database user guide (definitions of pure backward, pure forward, two-sided and forwardness), retrieved November 7, 2026.
+
+Chart file charts/s5-wb-sectors-table.json, made by analysis/s5/sectors.py. Answers questions 5.3 and 5.4.
+
+Upstream or downstream by sector: World Bank forwardness index, Senegal, 2022 (OECD tables)
+0
+−1
+−0.5
+0
+0.5
+Accommodation and food service activities
+Manufacture of other non-metallic mineral products
+Manufacture of coke and refined petroleum products
+Manufacture of food products, beverages and tobacco products
+Manufacture of textiles, wearing apparel, leather and related products
+Telecommunications
+Land transport and transport via pipelines
+Financial and insurance activities
+Manufacture of chemicals and chemical products
+Professional, scientific and technical activities
+Wholesale and retail trade
+Manufacture of furniture
+Warehousing and support activities for transportation
+Administrative and support service activities
+Manufacture of basic iron and steel
+Manufacture of basic precious and other non-ferrous metals
+Other mining and quarrying
+Agriculture and hunting
+Mining of metal ores
+Forwardness index, -1 (downstream) to 1 (upstream)
+Exporting sector (sectors with atleast 1.0% of Senegal's exports)
+
+Takeaway. Of Senegal's 19 export sectors with at least 1.0% of exports in 2022, 10 lean upstream (forwardness above 0), led by mining of metal ores (0.76), 8 lean downstream, led by accommodation and food service activities (-0.97), and 1 sits in the middle (0.0 when rounded). Mining of metal ores sits upstream (0.76): its ore is processed and re-exported by others. Refined petroleum (-0.73) and food processing (-0.56) sit downstream, because they process imported crude and farm inputs. Chemicals sit in the middle at 0.0.
+
+Units: index from -1 to 1
+
+Note: World Bank forwardness = (pure forward minus pure backward) / GVC-related trade, from -1 to 1. Above 0 leans upstream (the country sells inputs that others process and re-export), below 0 leans downstream (the country assembles or processes imported inputs). The world value is 0 by construction. Computed by the World Bank from the OECD inter-country input-output tables (the same tables behind TiVA), traced in Senegal's exporting sector. Only the 19 sectors with at least 1.0% of Senegal's exports are shown, ordered from most upstream to most downstream. A sector leans upstream when its index is above 0 and downstream when it is below 0, read at two decimals. An index that rounds to 0.00 sits in the middle. Country-wide forwardness is -0.15 in 2022. The FVA/DVX family (TiVA, UNCTAD-Eora) and the World Bank's Borin-Mancini family (pure backward, pure forward, two-sided) use different formulas, so values are compared only within one family.
+
+Sources: World Bank GVC database on WITS (Borin, Mancini and Taglioni, WDR 2020 method): GVC-related trade by exporter, sector, year and source table, retrieved November 7, 2026. World Bank GVC database user guide (definitions of pure backward, pure forward, two-sided and forwardness), retrieved November 7, 2026.
+
+Show the numbers as a table
+
+Chart file charts/s5-forwardness-sectors.json, made by analysis/s5/sectors.py. Answers questions 5.3 and 5.4.
+
+Senegal's top 10 export industries and their foreign content, 2022 (OECD TiVA)
+Senegal's top 10 export industries and their foreign content, 2022 (OECD TiVA). Values in percent of gross exports and USD million (current).
+Industry (TiVA code)	Share of Senegal's exports 2022, %	Share in 1995, %	Foreign content of the industry's exports 2022, %	Exports 2022, USD million	Domestic value added 2022, USD million
+Food, beverages and tobacco (C10T12)	19.1	12.8	25.3	1,260	941
+Chemicals (C20)	13.6	8.2	25.9	895	663
+Wholesale and retail trade (G)	9.4	10.2	16.6	617	514
+Coke and refined petroleum (C19)	9.3	9.2	68.2	616	196
+Professional, scientific and technical services (M)	7.6	7.9	23.7	499	381
+Mining of metal ores (B07)	6	3.8	14.2	393	337
+Crop and animal production (A01)	4.9	5.1	8.2	322	296
+Textiles, apparel and leather (C13T15)	2.9	3.2	16.1	192	161
+Basic iron and steel (C241_2431)	2.8	1	17.3	184	153
+Telecommunications (J61)	2.8	8.8	25.6	181	135
+All industries (_T)	100	100	27	6,593	4,813
+
+Takeaway. Senegal's three largest export industries in 2022 are food, beverages and tobacco (19.1% of exports, 25.3% foreign content), chemicals (13.6%, 25.9% foreign) and wholesale and retail trade (9.4%, 16.6% foreign). Among industries with at least 1.0% of exports, foreign content is highest in coke and refined petroleum (68.2%) and lowest in crop and animal production (8.2%), against 27.0% for the whole economy.
+
+Units: percent of gross exports and USD million (current)
+
+Note: TiVA's 50 base industries, exporting industry of Senegal, partner World. Share of exports = the industry's gross exports over Senegal's total gross exports. Foreign content = the industry's foreign value added over its own gross exports (EXGR_FVA share). The top 10 industries cover 78.2% of exports. Cross-check of one surprise we found when reviewing the TiVA data: TiVA puts basic iron and steel at 2.8% of Senegal's exports, while CEPII BACI shows HS 72-73 iron and steel at 2.9% of goods exports in 2022, so the industry is real and the two sources agree in size (TiVA USD 184 million vs BACI USD 204 million). The FVA/DVX family (TiVA, UNCTAD-Eora) and the World Bank's Borin-Mancini family (pure backward, pure forward, two-sided) use different formulas, so values are compared only within one family.
+
+Sources: OECD TiVA 2025 edition, principal indicators (levels) by industry, Sub-Saharan economies, retrieved November 7, 2026. OECD TiVA 2025 edition, principal indicators (shares) by industry, Sub-Saharan economies, retrieved November 7, 2026. CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), goods exports by exporter, HS chapter and year, retrieved November 7, 2026.
+
+Chart file charts/s5-sectors-table.json, made by analysis/s5/sectors.py. Answers questions 5.1 and 5.4.
+
+A note on the data
+Coverage. TiVA's export base covers 78.2% to 90.1% of Senegal's exports of goods and services in the World Bank's data over 1995 to 2022 (s5-export-coverage). Eora's covers 43.5% to 68.3% for Senegal, 26.8% to 48.1% for Ghana and 15.6% to 27.6% for Mali over 1990 to 2015 (s5-export-coverage). Eora's values after 2015 are provisional or a nowcast, so they are not charted (s5-eora-peers).
+Two families of measures. TiVA and UNCTAD-Eora measure foreign and domestic value added in exports. The World Bank's database splits exports into pure backward, pure forward and two-sided trade. The formulas differ, so values are compared only within one family (s5-forwardness-sectors).
+The World Bank's export total for Senegal on the OECD tables is 94.6% of TiVA's own in 2022 (s5-wb-sectors-table).
+A cross-check with trade data. TiVA's basic iron and steel industry (2.8% of exports, USD 184 million in 2022) is close in size to BACI's iron and steel chapters, HS 72 and 73 (2.91% of goods exports, USD 204 million), so the industry is real and the two sources agree (s5-sectors-table).
+Eora's exclusions. Eora's own data-quality list drops Benin, Burkina Faso and Guinea, so they could not be added as peers (s5-eora-peers).
+PREVIOUS
+4 Comparative advantage
+NEXT
+6 FDI
+
+Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.
+
+Every chart on this site is drawn from a chart file that our code built from raw data. Methods lists every source. Prompt Log shows how we used AI. All charts lists every chart file.
+
+Data files last copied into the site on November 26, 2026.

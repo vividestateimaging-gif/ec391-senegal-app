@@ -1,0 +1,19 @@
+where,what,shown,derived,raw,match,note
+home (s1-facts-table),population 2025; SSA rank; world rank; area,18.9 m; 22 of 48; 68 of 217; 196710 km2,same (session 1),data/raw/wdi/SP.POP.TOTL + AG.SRF.TOTL.K2,match,1 = largest
+home (s1-income-timeline),real income per person 2025 vs 1960; 1994 low; above 1960 since 2014,37%; 1994; 2014,same (session 1),data/raw/wdi (constant-price GDP per capita),match,
+home (s2-gdp-levels / s2-gdp-peers),GDP 2025; ranks (2024),37.0 bn; 109 of 200; 14 of 46,37.0065 bn; same (session 1); live World Bank API 2026-11-26 = 37006536238 (database updated 2026-11-11 and unchanged),data/raw/wdi/NY.GDP.MKTP.CD,match,headline checked against the live source
+home (s2-gdp-per-capita-usd / ppp),GDP per person 2025 USD and PPP; PPP ranks (2024),1955; 5463; 160 of 195; 20 of 46,same (session 1),data/raw/wdi/NY.GDP.PCAP.CD + NY.GDP.PCAP.PP.CD,match,
+home (s2-real-growth),growth 2005-2025 SEN vs SSA; ranks; per person,4.4 vs 3.5; 45 of 183; 17 of 46; 1.7,same (session 1),data/raw/wdi/NY.GDP.MKTP.KD(.ZG),match,
+home (s1-hdi-trend / table),HDI 2023; SSA; ranks,0.530; 0.568; 169 of 193; 27 of 48,same (session 1),UNDP HDR raw file,match,
+home (s2-poverty-300 / 215),poverty rates and ranks,17.9 vs 46.2 (114 of 151; 11 of 44); 9.9 vs 36.7 (102 of 140; 7 of 40),same (session 1),WDI poverty raw files,match,two lines kept apart as stated (pending clearance G1.6)
+home (s2-gini),Gini 2021; SSA median; ranks,36.2; 38.4; 90 of 151; 14 of 44,same (session 1),data/raw/wdi/SI.POV.GINI,match,
+home (s3-openness),openness 2025; ranks (2024),71.1; 107 of 172; 18 of 42,same (session 2),data/raw/wdi/NE.TRD.GNFS.ZS,match,
+home (s3-goods-balance / services),2023 goods and services deficits,17.3; 8.5,same (session 2),WDI BoP raw files,match,
+home (s3-top-exports / s3-export-partners),2024 export shares by product and buyer,refined 17.2 crude 13.5 gold 12.0; Mali 19.2 China 15.0 India 9.9,17.22 13.45 12.05 (session 3); partners same (session 2),data/clean/trade_sen_hs6.parquet,match (vs clean),BACI raw zip not on Mac
+home (s7-tariff-ranks),MFN average 2025 and ranks,12.0; 95 of 132; 10 of 36,same (session 3),TariffProfilesSummary_E.zip,match,
+home (s2-index-ranks),12 governance rows (WGI x6; CPI; B-READY x4; LPI),as shown,same (sessions 1-2; LPI redone with iso2 ids),WGI / TI / B-READY / LPI raw files,match,
+home finding 1,commodity and manufacture shares; fuels 2025; broad RCAs; HS28 rank; endowments; apparel,13.0 to 53.6; 40.6 to 20.4; 43.2; 14.9 2.3 2.2 1.11 0.23; 8 of 208 3 of 48; 4.5 0.84 145 of 173 21 of 45; 0.06 0.06 0.19,12.95 to 53.59; 40.635 to 20.421; 43.23 (raw Comtrade); 14.92 2.32 2.17 1.11 0.23; 8 of 208 3 of 48; endowments same (session 2); 0.058 0.059 0.193,parquet + Comtrade raw + PWT raw,match,
+home finding 2,gravity headline numbers,8.2%; 10.5%; -1.17; -1.12 / -1.46 (class); 9.5; 4.9; 0.5% / 33%; -0.61,same (session 3 re-estimation),bilateral totals parquet + WDI + regions.csv,match,class benchmarks are slide values (not re-derived)
+home finding 3,TiVA / WB GVC / coverage,27.0 (42 of 80; 1 of 8); 18.5; 45.5 (54 of 80; 4 of 8); -0.15 (47 of 80; 8 of 8); 68.2; 80.2 vs 50.4,same (session 2),OECD TiVA raw + WB GVC clean + Eora raw,match,
+home finding 4,FDI headline numbers,1.6; 6.9; 1.9; 15.6; 10.3; 8 of 144; 4 of 40; 3 of 145; 2 of 41; 20 of 192; 4 of 45; 88.2; 41.6; 37.8; 73.7; 0.10; 3.3,same (session 3),UNCTADstat + WDI + IMF BOP + BCEAO + IMF REO raw,match,2025 marked preliminary (G1.4)
+home finding 5,oil case headline numbers,0.4; 13.6; 28.5; -1.0; 46 of 194; 11 of 47; 8.2; 25 of 42; 4.2 to 5.7 bn; 128; 182 of 191; 45 of 46; 74.4 to 111.0; 2.2 vs 6.2; 19 / 28 months,same (session 3); live IMF DataMapper 2026-11-26 debt 79.5 120.6 136.1 127.7 unchanged,IMF / WDI / Comtrade / BACI / ANSD raw,match,IMF-basis ratios under decision D2

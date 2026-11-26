@@ -1,0 +1,221 @@
+
+[[page 1]]
+International Trade CAS EC 391
+Prof. Ramondo
+The Gravity Equation:
+Geography and Size as Sources of Comparative 
+Advantage
+
+[[page 2]]
+Why do Countries Trade?
+• Sources of comparative advantage
+– Technology
+– Factor endowments
+– Offshoring
+– Geography
+– Know-how & Institutions
+2
+[[page 3]]
+Source of Comparative Advantage: 
+Country-Pair Specific Factors 
+– Country A has a comparative advantage in supplying country B
+The Gravity 
+Equation
+3
+[[page 4]]
+– All EU countries have the same tariffs
+– None of them speak Japanese
+Source: Head and Mayer (2014), updated to 2024
+Gravity: Trade is Proportional to Country Size
+4
+
+[[page 5]]
+Gravity: Trade is Inversely Proportional to Distance
+Source: Updated to 2019 from Head and Mayer (2014) 5
+Imports and exports of France relative to partners’ GDP
+[[page 6]]
+The Gravity Equation
+• Exports between origin-destination countries depend strongly on:
+– Origin GDP (+)
+– Destination GDP (+)
+– Distance (-)
+– Common Language (+)
+– Colonial Link (+)
+– Same RTA (+)
+– Common Currency (+)
+– Border (-)
+Bilateral-Specific
+Advantages
+6
+[[page 7]]
+Gravity Specification
+𝑌𝑒,𝑖 =𝐶𝑜𝑛𝑠×𝐺𝐷𝑃𝑒×𝐺𝐷𝑃𝑖𝐷𝑖𝑠𝑡𝑒,𝑖
+𝑙𝑜𝑔𝑌𝑒,𝑖 =𝐶𝑜𝑛𝑠+𝛽𝑑 𝑙𝑜𝑔𝐷𝑖𝑠𝑡𝑒,𝑖 + 𝛽𝑒 𝑙𝑜𝑔𝐺𝐷𝑃𝑒 + 𝛽𝑖 𝑙𝑜𝑔𝐺𝐷𝑃𝑖+𝑒𝑒,𝑖
+e = exporter
+ 
+ i = importer
+7
+[[page 8]]
+OLS Gravity Coefficients Are Very Stable Across 
+Years 
+• Trade flows, year 2000: R2 = 0.77; Obs = 1,560
+log Ye,i = Cons -1.12 log diste,i +1.11 log GDPe + 0.98 log GDPi + ee,i
+ (0.03) (0.02) (0.02)
+• Trade flows, year 2024: R2 = 0.63; Obs = 23,790
+log Ye,i = Cons -1.46 log diste,i +1.35 log GDPe + 1.00 log GDPi + ee,i
+ (0.02) (0.01) (0.01)
+Source: CEPII trade data and UN COMTRADE. 8
+[[page 9]]
+Gravity Fits Bilateral Trade Data Really Well
+9
+
+[[page 10]]
+Using Gravity to Locate Lost Ancient Cities:
+Anatolia Circa 1890 B.C.
+Source: “Trade, Merchants, and the Lost Cities of the Bronze Age” by Barjamovic, Chaney, Cosar, 
+and Hortacsu. 2018. 10
+[[page 11]]
+Service Trade Also Follows Gravity
+11
+
+[[page 12]]
+Distance: Proxying for Trust?
+“We always have been, we are, 
+and I hope that we always 
+shall be detested in France”
+Arthur Wellesley 
+1st Duke of Wellington
+12
+[[page 13]]
+How Much do Cultural Biases Affect Trade?
+• Survey across European managers
+“How would you score fellow managers of different countries 
+in their trustworthiness?” (5 best - 1 worst)
+GB France Germany Italy Spain
+British 5 2 4 1 3
+French 2 4 5 1 3
+German 4 3 5 1 2
+Italian 3 4 5 2 1
+Spanish 4 2 5 1 3
+Source: Guiso, Sapienza and Zingales (2009)
+13
+[[page 14]]
+Bilateral Trust and Trade Patterns
+Bilateral Trade Flows
+Trust of importing country to people in 
+exporting country
+0.36***
+(0.17)
+Common language 0.58***
+(0.22)
+Distance -0.31***
+(0.09)
+Colonial origin 0.49***
+(0.11)
+Transport Cost -1.81**
+(0.79)
+Exporting-Country FE Yes
+Importing-Country FE Yes
+Sample: 15 countries.
+Source: Guiso, Sapienza and Zingales (2009)14
+[[page 15]]
+Borders matter
+15
+Trade from British Columbia to:
+In $CAN millions
+Alberta Province = 15,387
+Washington State = 6,370
+ 
+As percentage of GDP
+Alberta Province = 6%
+Washington State = 1.1%
+[[page 16]]
+Trade and Gravity: US-CAN and CAN-CAN
+16
+[[page 17]]
+OLS Estimates of Border Effects
+17
+• OLS estimate: exp (3.1) = 22!
+– Controlling for size and distance, 
+trade between 2 CAN provinces 
+is 22 times larger than trade 
+between a CAN province and 
+U.S. state
+[[page 18]]
+• We can use changes in geography to evaluate this question
+o “Shocks” to distance will create changes in trade flows across countries
+o Changes in trade will create (or not) changes in countries’ income
+o We can attribute these changes in income to the changes in trade if the 
+changes in distances are not directly affecting income 
+• We need an “exceptional situation” that changes geography
+o Sudden opening of Japan in XIX century 
+o Sudden closure of the Suez Canal 1967-1975 (Feyrer, 21)
+o Blockade of the Gaza Strip mid-2007-mid-2010 
+o "Jeffersonian Embargo" in US Dec. 1807- March 1809
+Using Geography to Answer:
+Does More Trade Causes More Growth?
+18
+[[page 19]]
+“Distance, Trade, and Income--The 1967 to 1975 
+Closing of the Suez Canal as a Natural Experiment”
+Describe the historical context
+We are interest in the effect of … 
+on …
+Why the author uses this political 
+event as his empirical setup? 
+Describe the construction of the 
+“shock”
+Describe the results: How big are 
+they?
+Are there policy implications?
+19
+[[page 20]]
+20
+
+[[page 21]]
+21
+
+[[page 22]]
+Trade and Growth
+Source: Feyrer, 2009. 22
+[[page 23]]
+Does Trade Increase Income?
+• Cannot run OLS on
+log𝐼𝑛𝑐𝑜𝑚𝑒𝑖𝑡 =𝛾𝑖+𝛾𝑡+β 𝑙𝑜𝑔 𝑇𝑟𝑎𝑑𝑒𝑖𝑡+𝜖𝑖𝑡
+• To establish a causal link, we need
+Shock 
+ Δ Trade
+ Δ income
+• Suez Canal Closure: changes in trade unrelated to income
+– Variation in trade flows coming from changes in sea distance 
+due to an exogenous event
+• We need to isolate the changes in trade due to changes in (sea) 
+distance (“instrument”)
+23
+[[page 24]]
+The Event
+• June 5, 1967
+– Six Day War begins between 
+Israel and Egypt
+• Suez Canal closed till 1975
+Suez Canal
+24
+[[page 25]]
+A Temporary Shock to (Ocean) Distance:
+Suez Canal (black) vs Cape of Good Hope (red)
+Currently: 7.5% of world trade goes through the Canal. 25
+[[page 26]]
+The Effect of Trade Costs on Trade:
+10% decrease in ocean distance increases trade by 5%
+Source: Feyrer, 09. Country-pair and year dummies removed. Countries grouped by 
+Suez-distance increase.
+ 26
+[[page 27]]
+We First Predict Trade; Then Income
+• First stage: Gravity equation
+ln𝑇𝑟𝑎𝑑𝑒𝑖𝑛𝑡 =𝛾𝑖𝑛+𝛾𝑡+𝛼 𝑙𝑛 𝑠𝑒𝑎 𝑑𝑖𝑠𝑡𝑎𝑛𝑐𝑒𝑖𝑛𝑡+𝑢𝑖𝑛𝑡 
+o 𝛼=−0.46∗∗. We get ln ෣𝑇𝑟𝑎𝑑𝑒𝑖𝑛𝑡and aggregate across n
+• Second stage:
+log𝐼𝑛𝑐𝑜𝑚𝑒𝑖𝑡 =𝛾𝑖+𝛾𝑡+β 𝑙𝑜𝑔 ෣𝑇𝑟𝑎𝑑𝑒𝑖𝑡+𝜖𝑖𝑡
+o 𝜷= 1$ of increased trade (by sea) raises income by 25¢
+27

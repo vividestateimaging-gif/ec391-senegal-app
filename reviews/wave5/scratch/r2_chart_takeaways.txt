@@ -1,0 +1,714 @@
+gravity-coefficients [table, sgravity] TITLE: Gravity regression for Senegal's exports, 2003-2024
+   X: undefined | Y: undefined | UNITS: elasticities for log variables, log points for dummies
+   RANK: -
+   TAKEAWAY: Senegal's exports follow gravity: a partner with 10% more GDP buys 8.2% more and a partner 10% farther away buys 10.5% less (distance elasticity -1.17 in the full OLS, -0.61 in PPML, which keeps the zero flows and weights big flows more). The OLS distance effect is between Ramondo's two world-sample estimates (-1.12 for 2000 and -1.46 for 2024, class slide 8) and about 2.5 times Feyrer's Suez sea-distance estimate of -0.46 (slide 27), and sharing a border or WAEMU membership raises exports several times over in both estimators (9 and 5 times in OLS, 12 and 5 times in PPML).
+
+gravity-distance-elasticity-by-year [line, sgravity] TITLE: Distance elasticity of Senegal's exports, year by year, against the class benchmarks
+   X: Year | Y: Coefficient on log distance (elasticity, unitless) | UNITS: elasticity
+   RANK: -
+   TAKEAWAY: With size and distance only, Senegal's distance elasticity ranges from -2.85 to -1.86 across years (pooled -2.37), which is steeper than both of Ramondo's world-sample estimates (-1.12 for 2000 and -1.46 for 2024, class slide 8) and about 5.2 times Feyrer's Suez sea-distance estimate of -0.46 (slide 27). Adding the border and bloc dummies moves the yearly average from -2.41 to -1.23, because part of what looks like distance is really the West African neighbourhood.
+
+gravity-distance-scatter [scatter, sgravity] TITLE: Senegal's exports fall with distance, 2024
+   X: Great-circle distance from Dakar to partner capital, km (log scale) | Y: Senegal's exports to partner, US$ million (log scale), 2024 | UNITS: US$ million, current prices, and km
+   RANK: -
+   TAKEAWAY: Distance alone explains 11% of the spread in Senegal's 2024 exports across 157 partners, and the five nearest partners (Gambia, Guinea-Bissau, Mauritania, Cabo Verde, Guinea) are all West African. ECOWAS partners hold 0.5% of the GDP of Senegal's export markets but take 33% of its exports, which is gravity at work.
+
+gravity-partner-residuals [bar, sgravity] TITLE: Who buys more than gravity predicts? Senegal's 20 largest markets, 2020-2024
+   X: Partner (ISO3 code), ranked by the size-and-distance ratio | Y: Observed / predicted exports (ratio, log scale) | UNITS: ratio
+   RANK: -
+   TAKEAWAY: Relative to size and distance alone, the biggest gaps are Australia (403 times, 98% of it HS 71, Precious stones and metals (mostly gold)), India (185 times, 76% of it HS 28, Inorganic and organic chemicals), United Arab Emirates (93 times, 96% of it HS 71, Precious stones and metals (mostly gold)), single commodities sold to a few distant buyers that no gravity variable captures. For the West African markets the border and bloc dummies close most of the gap: Mali from 86.0 to 1.5 times, Côte d'Ivoire from 17.6 to 1.5 times, Burkina Faso from 14.3 to 1.3 times.
+
+gravity-peer-distance-elasticity [bar, sgravity] TITLE: How hard does distance bite? Senegal vs peers, 2003-2024
+   X: Exporter | Y: Distance elasticity of exports (coefficient on log distance, unitless) | UNITS: elasticity
+   RANK: -
+   TAKEAWAY: Senegal's distance elasticity of -2.37 compares with Côte d'Ivoire -2.65, Ghana -2.32, Mali -1.56. Distance bites harder for Côte d'Ivoire than for Senegal. All four are steeper than the class world-sample estimate of -1.46 for 2024, so for these West African exporters distance matters more than in the world average.
+
+gravity-predicted-vs-observed [scatter, sgravity] TITLE: Predicted vs observed exports by partner, 2024
+   X: Predicted exports from the gravity model, US$ million (log scale) | Y: Observed exports to partner, US$ million (log scale), 2024 | UNITS: US$ million, current prices
+   RANK: -
+   TAKEAWAY: The gravity model explains 45% of the variation in Senegal's log exports across 157 partners in 2024, with 34 partners more than ten times above their prediction and 30 more than ten times below. The three largest markets show how single commodities pull a few partners off the line: Mali at 1.6 times its prediction (61% of it HS 27, Mineral fuels and oils), China at 64.0 times its prediction (57% of it HS 27, Mineral fuels and oils), India at 119.0 times its prediction (67% of it HS 28, Inorganic and organic chemicals).
+
+s1-enrollment [bar, s1] TITLE: Gross school enrollment by level, latest year
+   X: Level of education (year compared) | Y: Gross enrollment ratio, % | UNITS: percent of the official age group
+   RANK: -
+   TAKEAWAY: Senegal enrolls fewer children than the regional average in primary school (85% against 97%) and about the same share in secondary (44% against 46%), but a larger share of the age group in tertiary education (15% against 9%).
+
+s1-facts-table [table, s1] TITLE: Senegal at a glance
+   X: undefined | Y: undefined | UNITS: as stated in each row
+   RANK: -
+   TAKEAWAY: Senegal is a republic of 18.9 million people (2025) on the Atlantic at Africa's westernmost point, with Dakar as its capital and French as its official language. Its population is 5.7 times its 1960 size, and more than half of its people now live in towns and cities.
+
+s1-growth-decomposition [line, s1] TITLE: Why income per person barely grew: GDP vs population, 1960-2025
+   X: Year | Y: Index, 1960 = 100 | UNITS: index, 1960 = 100
+   RANK: -
+   TAKEAWAY: Between 1960 and 2025 the economy grew 7.8 times in real terms, but the population grew 5.7 times, from 3.3 million to 18.9 million. That is why income per person rose only 37%.
+
+s1-hdi-trend [line, s1] TITLE: Human Development Index, 1990-2023
+   X: Year | Y: HDI, 0 to 1 (higher is better) | UNITS: index, 0 to 1
+   RANK: {"global":169,"global_n":193,"regional":27,"regional_n":48,"year":2023,"index":"HDI"}
+   TAKEAWAY: Senegal's HDI was 0.530 in 2023, below the Sub-Saharan average of 0.568. It ranks 169 of 193 worldwide and 27 of 48 in Sub-Saharan Africa (1 = highest).
+
+s1-human-development-table [table, s1] TITLE: Human development scorecard: Senegal vs Sub-Saharan Africa
+   X: undefined | Y: undefined | UNITS: units as named in each row
+   RANK: {"global":169,"global_n":193,"regional":27,"regional_n":48,"year":2023,"index":"HDI"}
+   TAKEAWAY: Senegal ranks 157 of 193 on income per person but 169 of 193 on the HDI, and schooling explains the gap: mean years of schooling is 2.9 against 6.2 in the region (41 of 48 in Sub-Saharan Africa). Health is the strength, with life expectancy 6 of 48 in the region.
+
+s1-income-peers [line, s1] TITLE: Real income per person: Senegal vs West African peers, 1960-2025
+   X: Year | Y: Real GDP per person, constant 2015 US$ | UNITS: constant 2015 US dollars per person
+   RANK: -
+   TAKEAWAY: Senegal's stagnation is the region's story too: its real income per person was 99% of the Sub-Saharan level in 1960 and 98% in 2025, as the region gained only 39% against Senegal's 37%. Peers did better: Côte d'Ivoire +67%, Ghana +105%, Mali +82% (since 1967).
+
+s1-income-timeline [line, s1] TITLE: Senegal's real income per person, 1960-2025, with key events
+   X: Year | Y: Real GDP per person, constant 2015 US$ | UNITS: constant 2015 US dollars per person
+   RANK: -
+   TAKEAWAY: Real income per person in 2025 was only 37% above its 1960 level. It slid to a low in 1994, the year of the CFA franc devaluation, first got back above the 1960 level in 2010 and has stayed above it only since 2014.
+
+s1-life-expectancy [line, s1] TITLE: Life expectancy at birth, 2000-2024
+   X: Year | Y: Life expectancy at birth, years | UNITS: years
+   RANK: {"global":161,"global_n":217,"regional":6,"regional_n":48,"year":2024,"index":"Life expectancy at birth"}
+   TAKEAWAY: A Senegalese baby born in 2024 could expect to live 68.9 years, 6.1 years longer than the Sub-Saharan average of 62.8. Senegal ranks 161 of 217 worldwide and 6 of 48 in Sub-Saharan Africa.
+
+s1-literacy [scatter, s1] TITLE: Adult literacy rate, 2000-2024
+   X: Year | Y: Adult literacy rate, % of people 15 and older | UNITS: percent of people aged 15 and older
+   RANK: {"global":101,"global_n":108,"regional":29,"regional_n":35,"year":2023,"index":"Adult literacy rate"}
+   TAKEAWAY: Only 50% of Senegalese adults could read and write in 2023, against 68% across Sub-Saharan Africa, a gap of 18 points. Senegal ranks 101 of 108 worldwide and 29 of 35 in Sub-Saharan Africa.
+
+s1-phases-table [table, s1] TITLE: Five development phases, 1960-2025
+   X: undefined | Y: undefined | UNITS: percent a year, constant 2015 US dollars and percent
+   RANK: -
+   TAKEAWAY: From 1960 to 1993 population grew faster than the economy, so income per person fell. It has risen in every phase since the 1994 devaluation, fastest in the oil years (4.1% a year, 2024 to 2025) after 2.4% a year under the Plan Senegal Emergent.
+
+s1-timeline-events [table, s1] TITLE: 11 dates that shaped Senegal's economy, 1960-2025
+   X: undefined | Y: undefined | UNITS: constant 2015 US dollars per person and percent
+   RANK: -
+   TAKEAWAY: Income per person bottomed out in 1994, the year of the CFA franc devaluation, at 935 dollars, 19% below 1960. It climbed back above the 1960 level for good in 2014, 10 years before first oil, so the recovery did not come from oil.
+
+s2-bready-pillars [bar, s2] TITLE: B-READY 2025: the three pillars of the business environment
+   X: B-READY pillar | Y: Pillar score, 0 to 100 (100 = best) | UNITS: B-READY score, 0 to 100
+   RANK: -
+   TAKEAWAY: Senegal scores 67.4 on Regulatory Framework, 44.0 on Public Services and 56.7 on Operational Efficiency, above the Sub-Saharan average on all three. In Sub-Saharan Africa it ranks 5 of 27 on Regulatory Framework but 10 of 27 on Public Services, the pillar where it falls furthest below the average of all 100 economies.
+
+s2-bready-topics [table, s2] TITLE: B-READY 2025: Senegal's scores and ranks on every pillar and topic
+   X: undefined | Y: undefined | UNITS: B-READY score 0 to 100 (100 = best), ranks with 1 = best
+   RANK: {"global":59,"global_n":100,"regional":7,"regional_n":27,"year":2025,"index":"B-READY International Trade"}
+   TAKEAWAY: Of the ten topics, Senegal ranks best in Sub-Saharan Africa on Labor (4 of 27) and worst on Business Entry (14 of 27). On International Trade it ranks 59 of 100 worldwide and 7 of 27 in the region.
+
+s2-cpi-ranks [table, s2] TITLE: Senegal's Corruption Perceptions Index score and ranks, 2012-2025
+   X: undefined | Y: undefined | UNITS: CPI score 0 to 100, ranks with 1 = least corrupt
+   RANK: {"global":65,"global_n":182,"regional":6,"regional_n":48,"year":2025,"index":"CPI"}
+   TAKEAWAY: Senegal's global rank went from 94 of 176 in 2012 to 65 of 182 in 2025, and its Sub-Saharan rank from 16 of 47 to 6 of 48. Its best regional rank was 6 of 48 in 2025.
+
+s2-cpi-trend [line, s2] TITLE: Corruption Perceptions Index score, 2012-2025
+   X: Year | Y: CPI score, 0 (highly corrupt) to 100 (very clean) | UNITS: CPI score, 0 to 100
+   RANK: {"global":65,"global_n":182,"regional":6,"regional_n":48,"year":2025,"index":"CPI"}
+   TAKEAWAY: Senegal's CPI score rose from 36 in 2012 to 46 in 2025, above the Sub-Saharan average of 32. In 2025 it ranks 65 of 182 worldwide and 6 of 48 in Sub-Saharan Africa.
+
+s2-doing-business [table, s2] TITLE: Old context: Doing Business 2020 ranks and scores (data year 2019)
+   X: undefined | Y: undefined | UNITS: score 0 to 100 (100 = best), ranks with 1 = most business-friendly rules
+   RANK: {"global":123,"global_n":190,"regional":16,"regional_n":48,"year":2019,"index":"Doing Business 2020 (discontinued)"}
+   TAKEAWAY: In Doing Business 2020, the last edition before the World Bank dropped the report, Senegal ranked 123 of 190 worldwide and 16 of 48 in Sub-Saharan Africa. On trading across borders it ranked 142 of 190 worldwide and 22 of 48 in the region.
+
+s2-gdp-levels [line, s2] TITLE: Senegal's GDP in current US dollars and at purchasing power parity, 2005-2025
+   X: Year | Y: GDP, billions (current US$ or current international $) | UNITS: billions of current US dollars (market exchange rates) or current international dollars (PPP)
+   RANK: -
+   TAKEAWAY: Senegal's GDP reached 37.0 billion US dollars in 2025, 3.4 times its 2005 level in current dollars. At purchasing power parity it was 103.4 billion international dollars, 2.8 times the dollar figure, because prices in Senegal are lower than in the United States.
+
+s2-gdp-peers [line, s2] TITLE: GDP in current US dollars, Senegal and peers, 2005-2025
+   X: Year | Y: GDP, billions of current US$ | UNITS: billions of current US dollars
+   RANK: {"global":109,"global_n":200,"regional":14,"regional_n":46,"year":2024,"index":"GDP, current US$"}
+   TAKEAWAY: In 2025 Senegal's economy was 37.0 billion dollars, 37% the size of Côte d'Ivoire's, 32% the size of Ghana's and 1.2 times Mali's. By size it ranks 109 of 200 worldwide and 14 of 46 in Sub-Saharan Africa (2024, 1 = largest).
+
+s2-gdp-per-capita-ppp [line, s2] TITLE: GDP per person at purchasing power parity, 2005-2025
+   X: Year | Y: GDP per capita, PPP, current international $ | UNITS: current international dollars per person (PPP)
+   RANK: {"global":160,"global_n":195,"regional":20,"regional_n":46,"year":2024,"index":"GDP per capita, PPP"}
+   TAKEAWAY: At purchasing power parity Senegal's GDP per person was 5,463 international dollars in 2025, 94% of the Sub-Saharan average and above Mali but below Côte d'Ivoire and Ghana. It ranks 160 of 195 worldwide and 20 of 46 in Sub-Saharan Africa (2024, 1 = richest).
+
+s2-gdp-per-capita-usd [line, s2] TITLE: GDP per person in current US dollars, 2005-2025
+   X: Year | Y: GDP per capita, current US$ | UNITS: current US dollars per person
+   RANK: {"global":168,"global_n":200,"regional":20,"regional_n":46,"year":2024,"index":"GDP per capita, current US$"}
+   TAKEAWAY: Senegal's GDP per person was 1,955 US dollars in 2025, above the Sub-Saharan average of 1,673 dollars, as it has been every year since 2023, though it is below the average at purchasing power parity. It ranks 168 of 200 worldwide and 20 of 46 in Sub-Saharan Africa (2024, 1 = richest).
+
+s2-gini [line, s2] TITLE: Inequality: Gini index, survey years
+   X: Survey year | Y: Gini index, 0 (equal) to 100 (unequal) | UNITS: Gini index (0 = perfect equality, 100 = perfect inequality)
+   RANK: {"global":90,"global_n":151,"regional":14,"regional_n":44,"year":2021,"index":"Gini index"}
+   TAKEAWAY: Senegal's Gini index was 36.2 in 2021, below the Sub-Saharan median of 38.4. It ranks 90 of 151 worldwide and 14 of 44 in Sub-Saharan Africa (1 = most equal, latest survey from 2015 on).
+
+s2-index-ranks [table, s2] TITLE: Senegal on every governance, business and logistics index: global and Sub-Saharan Africa ranks
+   X: undefined | Y: undefined | UNITS: each index on its own scale, ranks with 1 = best
+   RANK: -
+   TAKEAWAY: Senegal is in the top quarter of Sub-Saharan Africa (rank / N of 0.25 or less) on 7 of 12 current index measures, including 6 of 7 governance measures, but in the lower half on the Logistics Performance Index (28 of 39, 2018). For trade and investment, institutions are a regional strength and moving goods is the weak link.
+
+s2-lpi-components [bar, s2] TITLE: Logistics Performance Index 2018: overall score and its six components
+   X: LPI component | Y: LPI score, 1 (low) to 5 (high) | UNITS: LPI score, 1 to 5
+   RANK: {"global":141,"global_n":160,"regional":28,"regional_n":39,"year":2018,"index":"Logistics Performance Index"}
+   TAKEAWAY: In 2018 Senegal's LPI score was 2.25 out of 5, below the Sub-Saharan average of 2.45, ranking 141 of 160 worldwide and 28 of 39 in Sub-Saharan Africa. Its weakest components were tracking and tracing (150 of 160) and logistics competence (149 of 160).
+
+s2-lpi-ranks [table, s2] TITLE: Senegal's Logistics Performance Index ranks, 2018
+   X: undefined | Y: undefined | UNITS: LPI score 1 to 5, ranks with 1 = best logistics
+   RANK: {"global":141,"global_n":160,"regional":28,"regional_n":39,"year":2018,"index":"Logistics Performance Index"}
+   TAKEAWAY: In 2018 Senegal was below the Sub-Saharan average on 5 of 6 LPI components and in the bottom quarter of the region on 3: tracking and tracing (33 of 39), logistics competence (32 of 39) and timeliness (31 of 39). Its best component was infrastructure (18 of 39 in the region, 118 of 160 worldwide).
+
+s2-lpi-trend [line, s2] TITLE: Logistics Performance Index overall score, 2007-2023 editions
+   X: LPI edition (year) | Y: LPI overall score, 1 (low) to 5 (high) | UNITS: LPI score, 1 to 5
+   RANK: {"global":141,"global_n":160,"regional":28,"regional_n":39,"year":2018,"index":"Logistics Performance Index"}
+   TAKEAWAY: Senegal's LPI score peaked at 2.86 in 2010 (58 of 155 worldwide) and fell to 2.25 in 2018 (141 of 160), its lowest score in 6 editions. It is not in LPI 2023, so 2018 is its latest score.
+
+s2-macro-ranks [table, s2] TITLE: Senegal's size, income and growth: global and Sub-Saharan Africa ranks
+   X: undefined | Y: undefined | UNITS: as stated in each row, ranks with 1 = best as stated
+   RANK: -
+   TAKEAWAY: Senegal ranks 20 of 46 in Sub-Saharan Africa on GDP per person at PPP (in the upper half of the region) and 17 of 46 on average real growth from 2005 to 2025 (in the upper half). Worldwide it ranks 160 of 195 on income per person.
+
+s2-poverty-215 [line, s2] TITLE: Share of people living on less than $2.15 a day (2017 PPP), survey years
+   X: Survey year | Y: Population below $2.15 a day (2017 PPP), % | UNITS: percent of population
+   RANK: {"global":102,"global_n":140,"regional":7,"regional_n":40,"year":2021,"index":"Poverty headcount at $2.15 a day (2017 PPP)"}
+   TAKEAWAY: At $2.15 a day (2017 PPP), 9.9% of Senegal's population was poor in 2021 (rank 102 of 140 worldwide and 7 of 40 in Sub-Saharan Africa, 1 = least poor), against 36.7% for Sub-Saharan Africa in 2019, the latest regional estimate in this series. The fall from 41.0% in 2011 to 9.2% in 2018 spans a change of survey, while on the same survey the rate went from 9.2% in 2018 to 9.9% in 2021.
+
+s2-poverty-300 [line, s2] TITLE: Share of people living on less than $3.00 a day (2021 PPP), survey years
+   X: Survey year | Y: Population below $3.00 a day (2021 PPP), % | UNITS: percent of population
+   RANK: {"global":114,"global_n":151,"regional":11,"regional_n":44,"year":2021,"index":"Poverty headcount at $3.00 a day (2021 PPP)"}
+   TAKEAWAY: At $3.00 a day (2021 PPP), 17.9% of Senegal's population was poor in 2021 (rank 114 of 151 worldwide and 11 of 44 in Sub-Saharan Africa, 1 = least poor), against 46.2% for Sub-Saharan Africa that year. The fall from 53.3% in 2011 to 19.1% in 2018 spans a change of survey, while on the same survey the rate went from 19.1% in 2018 to 17.9% in 2021.
+
+s2-real-growth [line, s2] TITLE: Real GDP growth, 2005-2025
+   X: Year | Y: Real GDP growth, % per year | UNITS: percent change in GDP at constant prices
+   RANK: {"global":45,"global_n":183,"regional":17,"regional_n":46,"year":"2005-2025","index":"Average real GDP growth"}
+   TAKEAWAY: Senegal's real GDP grew 4.4% a year on average from 2005 to 2025, faster than Sub-Saharan Africa (3.5%), and it picked up from 3.5% a year over 2005-2015 to 5.4% over 2015-2025. Per person it was only 1.7% a year, because the population grew about 2.6% a year.
+
+s2-wgi-radar [radar, s2] TITLE: Worldwide Governance Indicators, six dimensions, 2025
+   X: undefined | Y: undefined | UNITS: governance score, 0 (worst) to 100 (best)
+   RANK: {"global":119,"global_n":215,"regional":10,"regional_n":48,"year":2025,"index":"WGI Rule of Law"}
+   TAKEAWAY: Senegal scores above the Sub-Saharan average on 6 of 6 dimensions in 2025, and above all three peers on Government Effectiveness and Control of Corruption. Its strongest regional ranks are Government Effectiveness and Control of Corruption (both 6 of 48) and its weakest is Political Stability (16 of 48).
+
+s2-wgi-ranks [table, s2] TITLE: Senegal's WGI ranks worldwide and in Sub-Saharan Africa, 2025
+   X: undefined | Y: undefined | UNITS: estimate (about -2.5 to 2.5), score (0 to 100), ranks with 1 = best governance
+   RANK: {"global":119,"global_n":215,"regional":10,"regional_n":48,"year":2025,"index":"WGI Rule of Law"}
+   TAKEAWAY: Senegal ranks 10 of 48 in Sub-Saharan Africa on Rule of Law and 119 of 215 worldwide in 2025. Its regional rank improved since 2005 on 4 of 6 dimensions.
+
+s2-wgi-rule-of-law [line, s2] TITLE: WGI Rule of Law score, 2005-2025
+   X: Year | Y: Rule of Law score, 0 (worst) to 100 (best) | UNITS: governance score, 0 to 100
+   RANK: {"global":119,"global_n":215,"regional":10,"regional_n":48,"year":2025,"index":"WGI Rule of Law"}
+   TAKEAWAY: Senegal's Rule of Law score was 55.5 in 2025, against a Sub-Saharan average of 45.5. Its regional rank went from 7 of 47 in 2005 to 10 of 48 in 2025, with its best year in 2005 (7 of 47).
+
+s3-baci-vs-wdi [line, s3] TITLE: Three measures of Senegal's goods trade: BACI vs WDI, 2003 to 2024
+   X: Year | Y: Billion current US dollars | UNITS: billion current USD
+   RANK: -
+   TAKEAWAY: Senegal's trade has three official-looking sizes. In 2024 BACI puts imports at 14.2 billion USD against 11.4 billion in Senegal's customs data (24.4% higher), while exports differ less (6.8 vs 6.3 billion). So this section uses WDI for levels (openness, balances) and BACI only for shares (products, partners).
+
+s3-commodity-shift [line, s3] TITLE: Manufactures as a share of goods exports, Senegal vs peers, 2003 to 2024
+   X: Year | Y: Manufactures share of goods exports, % | UNITS: percent of goods exports
+   RANK: -
+   TAKEAWAY: Senegal's manufactures share of goods exports went from 40.6% in 2003 to 20.4% in 2024. Cote d'Ivoire: 26.1% to 18.7%. Ghana: 14.9% to 6.1%. Mali: 95.3% to 19.3%. Mali's 2003 figure is HS 52 (cotton) counted as a manufacture, see the note. Senegal remains more manufacturing-heavy than its peers but is drifting toward commodities.
+
+s3-composition-shift-table [table, s3] TITLE: Twenty-year shift in Senegal's goods trade mix, 2003, 2013 and 2024
+   X: undefined | Y: undefined | UNITS: percent of goods exports or imports, and percentage-point change
+   RANK: -
+   TAKEAWAY: Exports moved toward commodities: fuels plus other mining went from 13.0% of goods exports in 2003 to 53.6% in 2024, while Chemicals plus Manufacturing went from 41.1% to 22.3%. The import mix barely changed.
+
+s3-concentration-table [table, s3] TITLE: Does Senegal depend on one or two partners? Concentration measures, 2024
+   X: undefined | Y: undefined | UNITS: HHI (0 to 1), percent shares, counts and ranks
+   RANK: -
+   TAKEAWAY: Senegal does not depend on one or two partners: its top destination (Mali) took 19.2% of exports and the top two 34.2% in 2024, and its export HHI of 0.087 ranks 62 of 208 worldwide and 8 of 48 in Sub-Saharan Africa. Cote d'Ivoire: HHI 0.076, top partner Switzerland 21.2%. Ghana: HHI 0.113, top partner Switzerland 26.7%. Mali: HHI 0.155, top partner Uganda 28.6%.
+
+s3-current-account [line, s3] TITLE: Current account balance, % of GDP, 2003 to 2023
+   X: Year | Y: Current account balance, % of GDP | UNITS: percent of GDP
+   RANK: -
+   TAKEAWAY: Senegal ran a current account deficit in 21 of 21 years since 2003, averaging -8.6% of GDP, with the widest gap of -19.9% in 2022. In 2023 the current account deficit (19.8% of GDP) was smaller than the goods and services deficit (25.8%), so net income and transfers such as remittances offset part of the trade gap.
+
+s3-export-destinations-blocs [stacked_bar, s3] TITLE: Senegal's goods exports by destination bloc, 2003 to 2024
+   X: Year | Y: Share of Senegal's goods exports, % | UNITS: percent of goods exports
+   RANK: -
+   TAKEAWAY: In 2024, 25.9% of Senegal's goods exports went to WAEMU partners and 33.3% to ECOWAS as a whole, against 33.7% in 2003. Imports are the mirror image: only 5.5% of imports came from ECOWAS in 2024.
+
+s3-export-partners [bar, s3] TITLE: Where Senegal's exports go: top 10 destinations in 2024, share of goods exports
+   X: Partner (ranked by BACI exports in the latest year) | Y: Share of Senegal's goods exports, % | UNITS: percent of goods exports
+   RANK: -
+   TAKEAWAY: The top 10 destinations took 73.3% of Senegal's goods exports in 2024. Mali led with 19.2% (vs 15.0% in 2013), then China with 15.0% (vs 1.4%).
+
+s3-export-structure [stacked_bar, s3] TITLE: What Senegal exports: goods export shares by broad product group, 2003 to 2024
+   X: Year | Y: Share of goods exports, % | UNITS: percent of goods exports
+   RANK: -
+   TAKEAWAY: Fuels and mining rose from 13.0% of goods exports in 2003 to 53.6% in 2024, with fuels alone (HS 27) going from 8.2% to 31.0%. Chemicals (led by inorganic and organic chemicals) fell from 21.4% to 9.4%, and fish from 25.8% to 6.2%.
+
+s3-exports-imports-gdp [line, s3] TITLE: Exports and imports of goods and services, % of GDP, 2003 to 2025
+   X: Year | Y: % of GDP | UNITS: percent of GDP
+   RANK: -
+   TAKEAWAY: In 2025 Senegal imported 38.6% of GDP and exported 32.5%, a gap of 6.1 points of GDP. Senegal's openness is import-heavy.
+
+s3-fuel-export-share [line, s3] TITLE: Fuels in Senegal's exports: BACI 2003 to 2024 and Senegal's own report to 2025
+   X: Year | Y: Share of total goods exports, % | UNITS: percent of goods exports
+   RANK: -
+   TAKEAWAY: Fuels were 8.2% of Senegal's goods exports in 2003 and 18.7% in 2023, then 31.0% in 2024 as crude exports began (0.92 billion USD, 13.5% of exports). In Senegal's own 2025 report fuels reached 43.2% of exports and crude alone 26.4%.
+
+s3-fuel-exports-comtrade [stacked_bar, s3] TITLE: Senegal's reported fuel exports by product, 2023 to 2025 (Senegal's own Comtrade report)
+   X: Year | Y: Billion current US dollars, FOB | UNITS: billion current USD
+   RANK: -
+   TAKEAWAY: Crude oil exports went from 0.76 billion USD in 2024 to 2.63 billion in 2025. Petroleum gas (HS 2711) rose from 0.01 billion in 2024 to 0.21 billion in 2025, the year ANSD's monthly bulletin first records LNG exports (May 2025). Refined products stayed near 1.46 billion.
+
+s3-goods-balance-peers [line, s3] TITLE: Goods trade balance, % of GDP, Senegal vs peers, 2003 onward
+   X: Year | Y: Net trade in goods, % of GDP (negative = deficit) | UNITS: percent of GDP
+   RANK: -
+   TAKEAWAY: Senegal's goods balance was -17.3% of GDP in 2023, the largest deficit of the four economies. Cote d'Ivoire: 6.3% in 2024 (surplus). Ghana: 12.1% in 2025 (surplus). Mali: 0.0% in 2024 (roughly balanced). As a share of GDP Senegal's deficit was widest in 2008, at -20.2%.
+
+s3-goods-balance [line, s3] TITLE: Senegal's goods trade: exports, imports and balance, 2003 to 2023
+   X: Year | Y: Billion current US dollars | UNITS: billion current USD
+   RANK: -
+   TAKEAWAY: Senegal has run a goods deficit in every one of the 21 years shown. In 2023 goods exports were 5.5 billion dollars against imports of 10.8 billion, a gap of 5.3 billion or 17.3% of GDP. Exports grew 4.4 times since 2003 and imports 5.3 times.
+
+s3-import-partners [bar, s3] TITLE: Where Senegal's imports come from: top 10 sources in 2024, share of goods imports
+   X: Partner (ranked by BACI imports in the latest year) | Y: Share of Senegal's goods imports, % | UNITS: percent of goods imports
+   RANK: -
+   TAKEAWAY: The top 10 sources supplied 59.9% of imports in 2024. China led with 17.7% (vs 9.2% in 2013), then France with 9.1%. China is 17.7% of imports in BACI but 11.8% in Senegal's own report (2.51 vs 1.35 billion USD). The largest single piece of the gap between BACI and Senegal's own 2024 import report is China: 1.16 of the 2.78 billion USD total, or 42%.
+
+s3-import-structure [stacked_bar, s3] TITLE: What Senegal imports: goods import shares by broad product group, 2003 to 2024
+   X: Year | Y: Share of goods imports, % | UNITS: percent of goods imports
+   RANK: -
+   TAKEAWAY: Imports are dominated by manufactures: Manufacturing plus Chemicals were 52.4% of goods imports in 2024, with Agriculture and food at 19.1% and Fuels and mining at 27.7%. The mix has been stable since 2003, when manufactures plus chemicals were 53.1%.
+
+s3-openness-rank [table, s3] TITLE: Openness rank, 2024 (1 = most open)
+   X: undefined | Y: undefined | UNITS: percent of GDP and rank
+   RANK: -
+   TAKEAWAY: Senegal ranks 107 of 172 economies worldwide and 18 of 42 in Sub-Saharan Africa on openness in 2024 (1 = most open). Of the three peers, Cote d'Ivoire is 130 of 172, Ghana is 106 of 172, Mali is 133 of 172.
+
+s3-openness [line, s3] TITLE: Trade openness, (exports + imports) / GDP, 2003 to 2025
+   X: Year | Y: (Exports + imports of goods and services) / GDP, % | UNITS: percent of GDP
+   RANK: {"global":107,"global_n":172,"regional":18,"regional_n":42,"year":2024,"index":"Trade openness (X+M)/GDP, 1 = most open"}
+   TAKEAWAY: Senegal's openness was 71.1% of GDP in 2025, up from 50.8% in 2003, and averaged 63.1% over 2011 to 2024, above the Sub-Saharan aggregate's 57.8%. Senegal ranks 107 of 172 economies worldwide and 18 of 42 in Sub-Saharan Africa on openness in 2024 (1 = most open).
+
+s3-partner-hhi-exports [line, s3] TITLE: Export partner concentration (HHI), Senegal vs peers, 2003 to 2024
+   X: Year | Y: Herfindahl-Hirschman index of export destinations (0 = fully spread, 1 = one partner) | UNITS: index, 0 to 1
+   RANK: {"global":62,"global_n":208,"regional":8,"regional_n":48,"year":2024,"index":"Export partner HHI, 1 = most diversified"}
+   TAKEAWAY: Senegal's export HHI was 0.087 in 2024, equal to about 11.5 equal-sized partners, with the top destination at 19.2% and the top two at 34.2%. Senegal's export concentration ranks 62 of 208 economies worldwide and 8 of 48 in Sub-Saharan Africa (1 = most diversified).
+
+s3-partner-hhi-imports [line, s3] TITLE: Import partner concentration (HHI), Senegal vs peers, 2003 to 2024
+   X: Year | Y: Herfindahl-Hirschman index of import sources (0 = fully spread, 1 = one partner) | UNITS: index, 0 to 1
+   RANK: {"global":19,"global_n":208,"regional":1,"regional_n":48,"year":2024,"index":"Import partner HHI, 1 = most diversified"}
+   TAKEAWAY: Senegal's import HHI was 0.060 in 2024, about 16.7 equal-sized suppliers. The top source (China) was 17.7% of imports. Senegal's import concentration ranks 19 of 208 economies worldwide and 1 of 48 in Sub-Saharan Africa (1 = most diversified).
+
+s3-partner-shares [line, s3] TITLE: Share of Senegal's goods exports going to its top 6 destinations of 2024, 2003 to 2024
+   X: Year | Y: Share of Senegal's goods exports, % | UNITS: percent of goods exports
+   RANK: -
+   TAKEAWAY: Mali was the top destination in 20 of the 22 years and took 19.2% of exports in 2024. Shares rose most for China from 1.5% in 2003 to 15.0% in 2024 and Mali from 10.3% in 2003 to 19.2% in 2024. The biggest fall was India from 12.9% in 2003 to 9.9% in 2024.
+
+s3-services-balance-peers [line, s3] TITLE: Services trade balance, % of GDP, Senegal vs peers, 2003 onward
+   X: Year | Y: Services exports minus imports, % of GDP (negative = deficit) | UNITS: percent of GDP
+   RANK: -
+   TAKEAWAY: Senegal's services balance was -8.5% of GDP in 2023, averaging -2.2% since 2003. Cote d'Ivoire: -6.2% in 2024. Ghana: -4.0% in 2025. Mali: -4.8% in 2024.
+
+s3-services-balance [line, s3] TITLE: Senegal's services trade: exports, imports and balance, 2003 to 2023
+   X: Year | Y: Billion current US dollars | UNITS: billion current USD
+   RANK: -
+   TAKEAWAY: Services are a much smaller flow than goods: 1.5 billion dollars of exports and 4.1 billion of imports in 2023, a deficit of 2.6 billion (-8.5% of GDP). Senegal's services balance has not been in surplus in any of the 21 years since 2003.
+
+s3-services-share [line, s3] TITLE: Services as a share of total exports of goods and services, 2003 onward
+   X: Year | Y: Services exports / (goods + services exports), % | UNITS: percent of total exports
+   RANK: -
+   TAKEAWAY: Services were 21.1% of Senegal's exports in 2023, against 31.1% in 2003 (peak 41.5% in 2007). The services share fell over the period, so the export mix did not move toward services.
+
+s3-structure-2025-comtrade [bar, s3] TITLE: Export shares by broad group: BACI 2024 vs Senegal's own Comtrade report, 2024 and 2025
+   X: Broad product group | Y: Share of goods exports, % | UNITS: percent of goods exports
+   RANK: -
+   TAKEAWAY: In Senegal's own 2025 report, Fuels and mining reached 66.1% of goods exports, up from 57.4% in 2024 on the same source. Chemicals were 7.3% and Fish 5.4%. For 2024, the year both sources cover, the largest gap between them is 3.8 points of share, in Fuels and mining.
+
+s3-top-exports [table, s3] TITLE: Senegal's top 10 export products (HS4), 2024, with their shares in 2003, 2013, 2024
+   X: undefined | Y: undefined | UNITS: million current USD and percent of goods exports
+   RANK: -
+   TAKEAWAY: The top 10 HS4 headings made up 67.0% of goods exports in 2024. The largest, HS 2710 (Petroleum oils and oils obtained from bituminous minerals, other than crude), was 17.2% of exports in 2024 against 6.0% in 2003. HS 2709 (Petroleum oils and oils obtained from bituminous minerals, crude) was second at 13.5% and HS 7108 (Precious stones and metals (mostly gold)) third at 12.0%.
+
+s3-top-imports [table, s3] TITLE: Senegal's top 10 import products (HS4), 2024, with their shares in 2003, 2013, 2024
+   X: undefined | Y: undefined | UNITS: million current USD and percent of goods imports
+   RANK: -
+   TAKEAWAY: The top 10 HS4 import headings were 40.3% of goods imports in 2024, so imports are far less concentrated by product than exports. The largest, HS 2710 (Petroleum oils and oils obtained from bituminous minerals, other than crude), was 18.4% of imports, then HS 2709 (Petroleum oils and oils obtained from bituminous minerals, crude) at 5.4% and HS 1006 (Vegetable products) at 3.9%.
+
+s4-abundance-ratios [bar, s4] TITLE: Factor abundance, 2023: share of world factor supply over share of world GDP
+   X: Factor | Y: (Country share of world factor) / (country share of world GDP), ratio | UNITS: ratio (1 = same share of the factor as of world GDP)
+   RANK: -
+   TAKEAWAY: Senegal's share of the world's workers is 4.5 times its share of world GDP (2.9 times for education-weighted labour), but its share of the world's capital stock is only 0.84 times. By her measure it is labour-abundant and capital-scarce, like its peers, so Heckscher-Ohlin predicts exports of labour-intensive goods.
+
+s4-capital-per-worker-trend [line, s4] TITLE: Capital deepening: capital per worker, index 2003 = 100
+   X: Year | Y: Capital stock per person engaged, index (2003 = 100) | UNITS: index, 2003 = 100
+   RANK: -
+   TAKEAWAY: Senegal's capital per worker rose +69% between 2003 and 2023 (Côte d'Ivoire +101%, Ghana +42%, Mali +166%). The economy is deepening its capital, but from a low base, so its revealed advantages have stayed in resource-based goods.
+
+s4-capital-per-worker [bar, s4] TITLE: Capital per worker, 2023: Senegal, peers, region and world
+   X: Measure (one bar per economy, pick others with the switcher) | Y: Capital stock per person engaged, 2021 US$ at current PPPs | UNITS: 2021 US$ per worker (PPP)
+   RANK: {"global":145,"global_n":173,"regional":21,"regional_n":45,"year":2023,"index":"capital per worker (PWT 11.0, 1 = most capital per worker)"}
+   TAKEAWAY: Senegal's 39,760 US$ of capital per worker is 0.20 times the world median and 1.13 times the Sub-Saharan median. It ranks 145 of 173 economies worldwide and 21 of 45 in Sub-Saharan Africa, close to Côte d'Ivoire and below Ghana, well above Mali.
+
+s4-chapter-detail [table, s4] TITLE: What is inside Senegal's main RCA chapters, 2023
+   X: undefined | Y: undefined | UNITS: RCA index and % shares
+   RANK: -
+   TAKEAWAY: Each chapter-level advantage is really one or two products: cement is 47% of chapter 25, frozen fish is 56% of chapter 03, prepared or preserved fish is 64% of chapter 16, phosphoric acid is 99% of chapter 28, refined petroleum products is 97% of chapter 27. The manufacturing entry, chapter 67, is 99% wigs and other articles of human hair, a niche at 1.2% of exports.
+
+s4-endowments-table [table, s4] TITLE: Endowment scorecard: is Senegal labour-abundant, capital-abundant or resource-rich?
+   X: undefined | Y: undefined | UNITS: mixed, stated in each row (ranks: 1 = highest value)
+   RANK: -
+   TAKEAWAY: Senegal is labour-abundant (labour ratio 4.5) and capital-scarce (capital ratio 0.84), with capital per worker ranked 145 of 173 worldwide. Its resource rents were modest before oil (4.4% of GDP, rank 33 of 46 in the region), but fuels reached 31% of exports in 2024, rank 10 of 48 in Sub-Saharan Africa.
+
+s4-fuel-share [line, s4] TITLE: Fuels (HS 27) as a share of goods exports, 2003 to 2024
+   X: Year | Y: HS 27 exports / total goods exports, % | UNITS: percent of goods exports
+   RANK: -
+   TAKEAWAY: Fuels went from 19% of Senegal's exports in 2023 to 31% in 2024, far above the world's 13%, with crude oil now almost as large as the refinery's products.
+
+s4-rca-broad-groups [bar, s4] TITLE: RCA by broad product group, 2023
+   X: Broad product group (HS 2002 chapters grouped by sector, listed in the note) | Y: Balassa RCA index (1 = same share as the world) | UNITS: RCA index
+   RANK: -
+   TAKEAWAY: In 2023 Senegal has a revealed comparative advantage in Agriculture and food, Fish, Fuels and mining, Chemicals (RCA 2.2, 14.9, 2.3, 1.1) and none in Manufacturing (RCA 0.23).
+
+s4-rca-fuels-effect [bar, s4] TITLE: Oil in the denominator: Senegal's non-fuel RCA with and without HS 27, 2024
+   X: HS 2002 chapter (Senegal's ten largest non-fuel export chapters) | Y: Balassa RCA index (1 = same share as the world) | UNITS: RCA index
+   RANK: -
+   TAKEAWAY: First oil cut every non-fuel RCA by about 21% in 2024 purely through the denominator, against 5% in 2023. That is a 16% mechanical drop with no change in what Senegal's farms, boats or plants actually sell abroad.
+
+s4-rca-heatmap [heatmap, s4] TITLE: Revealed comparative advantage by HS chapter, Senegal and peers
+   X: Country | Y: HS 2002 chapter (RCA capped at 5 for colour) | UNITS: RCA index (1 = same export share as the world)
+   RANK: -
+   TAKEAWAY: Senegal's biggest export chapters with RCA above 1 in 2023 are HS 27 Mineral fuels and oils (RCA 1.3, 19% of exports), HS 71 Gold, precious stones (RCA 4.3, 18% of exports), HS 03 Fish and seafood (RCA 14.9, 9% of exports), HS 28 Inorganic chemicals (phosphoric acid) (RCA 9.8, 8% of exports). Its peers are far more concentrated: Côte d'Ivoire in HS 18 Cocoa (RCA 109, 29% of exports), Ghana in HS 18 Cocoa (RCA 28, 8% of exports), Mali in HS 71 Gold, precious stones (RCA 21, 87% of exports). None of the four has an advantage in machinery, electrical equipment or vehicles (HS 84, 85, 87).
+
+s4-rca-senegal-trend [line, s4] TITLE: Senegal's RCA by broad product group, 2003 to 2024
+   X: Year | Y: Balassa RCA index (1 = same share as the world) | UNITS: RCA index
+   RANK: -
+   TAKEAWAY: Between 2013 and 2023 Senegal's advantage rose in Fuels and mining, Chemicals and fell in Agriculture and food, Fish, Manufacturing. Manufacturing stayed far below 1 throughout (RCA 0.23 in 2023).
+
+s4-rca-shift-table [table, s4] TITLE: Where Senegal's comparative advantage moved, 2013 to 2023 (and 2024)
+   X: undefined | Y: undefined | UNITS: RCA index and % of Senegal's goods exports
+   RANK: -
+   TAKEAWAY: Senegal had 30 chapters above 1 in 2013 and 27 in 2023, covering 91% of its exports. New advantages: HS 26 Ores, slag and ash, HS 69 Ceramics, HS 27 Mineral fuels and oils. Lost: HS 15 Animal and vegetable oils, HS 41 Raw hides and leather, HS 10 Cereals, HS 89 Ships and boats.
+
+s4-resource-rents [line, s4] TITLE: Natural resource rents, % of GDP, 2003 to 2021
+   X: Year | Y: Total natural resource rents, % of GDP | UNITS: percent of GDP
+   RANK: {"global":73,"global_n":197,"regional":33,"regional_n":46,"year":2021,"index":"natural resource rents % of GDP (WDI, 1 = highest share)"}
+   TAKEAWAY: At 4.4% of GDP in 2021, Senegal's resource rents were above the world's 3.1% but well below Sub-Saharan Africa's 10.0% and below Ghana (13.3%) and Mali (18.4%). It ranks 73 of 197 worldwide and 33 of 46 in the region, so before oil Senegal was only mildly resource-rich.
+
+s4-top5-peers [table, s4] TITLE: Top five industries by RCA, Senegal and peers, 2023
+   X: undefined | Y: undefined | UNITS: RCA index and % of each country's goods exports
+   RANK: -
+   TAKEAWAY: Senegal's top five in 2023 span 5 broad groups (Agriculture and food, Chemicals, Fish, Fuels and mining, Manufacturing), a wider base than its peers: Côte d'Ivoire tops out in HS 18 Cocoa (RCA 109), Ghana tops out in HS 18 Cocoa (RCA 28), Mali tops out in HS 71 Gold, precious stones (RCA 21).
+
+s4-top5-rca [table, s4] TITLE: Senegal's top five industries by RCA, 2024 (Problem Set 1 method)
+   X: undefined | Y: undefined | UNITS: RCA index, % of exports, and rank (1 = highest RCA)
+   RANK: -
+   TAKEAWAY: Four of Senegal's five strongest RCAs in 2024 rest on natural resources or farmland (HS 25 Salt, stone, cement, phosphates, HS 03 Fish and seafood, HS 28 Inorganic chemicals (phosphoric acid), HS 12 Oil seeds (groundnuts)). The other one is a niche: HS 67 Feathers, artificial flowers, hair articles at 1.2% of exports. The largest of the five, HS 28 Inorganic chemicals (phosphoric acid), ranks 8 of 208 economies worldwide and 3 of 48 in Sub-Saharan Africa.
+
+s5-eora-gap-check [table, s5] TITLE: Is gold the export Eora misses? Eora export totals vs WDI and BACI gold exports, 2015
+   X: undefined | Y: undefined | UNITS: USD million (current) and percent
+   RANK: -
+   TAKEAWAY: Yes for both Ghana and Mali: in 2015 Mali's Eora export total (USD 552 million) is below its BACI gold exports alone (USD 3,087 million, 85.7% of goods exports), and Ghana's (USD 4,484 million) is below its gold exports (USD 7,113 million, 46.6%). Eora's input-output tables miss much of the gold trade, so Ghana's and Mali's GVC shares describe only part of their exports.
+
+s5-eora-peers-split [bar, s5] TITLE: Backward vs forward participation, Senegal and peers, 2015 (UNCTAD-Eora)
+   X: Measure | Y: Percent of gross exports | UNITS: percent of gross exports
+   RANK: -
+   TAKEAWAY: Ghana and Mali, which TiVA does not cover, look upstream in Eora: Ghana 43.0% forward vs 8.6% backward, Mali 23.6% vs 11.5%. Raw gold is Ghana's largest export chapter and most of Mali's goods exports (HS 71 gold was 46.6% of Ghana's and 85.7% of Mali's goods exports in 2015 in BACI, see s5-eora-gap-check), which fits a forward position: other countries refine and re-export it. Both show little foreign content in their own exports (backward rank 155 and 137 of 174, 1 = highest). Eora also puts Senegal at 32.0% forward vs 11.8% backward, the reading TiVA contradicts.
+
+s5-eora-peers [line, s5] TITLE: GVC participation of Senegal and its peers, 1990-2015 (UNCTAD-Eora, the only source with Ghana and Mali)
+   X: Year | Y: GVC participation (backward + forward), % of gross exports | UNITS: percent of gross exports
+   RANK: -
+   TAKEAWAY: In Eora's data Ghana shows the highest participation of the four in 2015 (51.6%), then Senegal 43.8%, Côte d'Ivoire 42.1% and Mali 35.2%. Ghana's is mostly forward (43.0%), consistent with raw gold feeding other countries' exports (HS 71 gold was 46.6% of Ghana's and 85.7% of Mali's goods exports in 2015 in BACI, see s5-eora-gap-check). Senegal ranks 109 of 174 economies worldwide and 25 of 37 Sub-Saharan economies in Eora (1 = highest). These numbers rest on export totals that cover only part of each country's trade (s5-export-coverage), so read them as rough.
+
+s5-export-coverage [line, s5] TITLE: Data quality check: each GVC source's gross exports as a share of WDI exports of goods and services
+   X: Year | Y: Source gross exports / WDI exports of goods and services, % | UNITS: percent of WDI exports
+   RANK: -
+   TAKEAWAY: TiVA's export base for Senegal is 88.9% of WDI exports in 2022 (average 81.7%), while Eora's is only 50.4% in 2015 (average 57.3%). For Ghana Eora covers 38.5% on average and for Mali 19.9%, so the Ghana and Mali GVC shares rest on a small slice of their real exports. This is why TiVA is our main source.
+
+s5-foreign-content-share [line, s5] TITLE: Foreign value added as a share of gross exports, 1995-2022 (OECD TiVA)
+   X: Year | Y: Foreign value added, % of gross exports | UNITS: percent of gross exports
+   RANK: -
+   TAKEAWAY: Senegal's foreign content of exports was 27.0% in 2022, below the median of the 80 TiVA economies (27.4%) and above the median of the 8 Sub-Saharan economies in TiVA (13.4%). It ranks 42 of 80 economies worldwide and 1 of 8 Sub-Saharan economies on foreign content (1 = highest), against 16.2% for Côte d'Ivoire.
+
+s5-forward-foreign-industries [table, s5] TITLE: Where Senegal's forward participation goes: foreign exporting industries that carry Senegalese value added, 2022 (OECD TiVA)
+   X: undefined | Y: undefined | UNITS: percent of Senegal's gross exports and USD million (current)
+   RANK: -
+   TAKEAWAY: Senegal's value added travels onward mostly inside other countries' exports of precious and non-ferrous metals (2.12% of Senegal's gross exports), food, beverages and tobacco (1.65%) and chemicals (1.58%). These eight foreign industries carry 50.1% of Senegal's 18.5% forward participation.
+
+s5-forwardness-country [line, s5] TITLE: Upstream or downstream? World Bank forwardness index for Senegal and Côte d'Ivoire on two input-output tables
+   X: Year | Y: Forwardness index, -1 (downstream) to 1 (upstream) | UNITS: index from -1 to 1
+   RANK: {"global":47,"global_n":80,"regional":8,"regional_n":8,"year":2022,"index":"World Bank forwardness, OECD tables (1 = most upstream)"}
+   TAKEAWAY: On the OECD tables Senegal's forwardness is negative in 28 of 28 years (-0.15 in 2022), so it leans downstream, processing imported inputs. On the Eora tables it is positive in 26 of 26 years (0.46 in 2015), which would say upstream. In the overlap year 2015 the two readings are -0.12 and 0.46. We follow the OECD reading, our main source: downstream-leaning, ranked 47 of 80 economies worldwide and 8 of 8 Sub-Saharan economies on forwardness in 2022 (1 = most upstream). Côte d'Ivoire is at 0.22 on the OECD tables.
+
+s5-forwardness-sectors [bar, s5] TITLE: Upstream or downstream by sector: World Bank forwardness index, Senegal, 2022 (OECD tables)
+   X: Exporting sector (sectors with at least 1.0% of Senegal's exports) | Y: Forwardness index, -1 (downstream) to 1 (upstream) | UNITS: index from -1 to 1
+   RANK: -
+   TAKEAWAY: Of Senegal's 19 export sectors with at least 1.0% of exports in 2022, 10 lean upstream (forwardness above 0), led by mining of metal ores (0.76), 8 lean downstream, led by accommodation and food service activities (-0.97), and 1 sits in the middle (0.0 when rounded). Mining of metal ores sits upstream (0.76): its ore is processed and re-exported by others. Refined petroleum (-0.73) and food processing (-0.56) sit downstream, because they process imported crude and farm inputs. Chemicals sit in the middle at 0.0.
+
+s5-participation-sen-civ [line, s5] TITLE: GVC participation, backward vs forward, Senegal and Côte d'Ivoire, 1995-2022 (OECD TiVA)
+   X: Year | Y: Percent of gross exports | UNITS: percent of gross exports
+   RANK: -
+   TAKEAWAY: In 2022 Senegal's backward participation was 27.0% of gross exports and its forward participation 18.5%, so total GVC participation was 45.5% (from 36.0% in 1995). Backward exceeds forward in 28 of 28 years, which points downstream in the OECD data, while Côte d'Ivoire has backward above forward in 14 of 28 years.
+
+s5-rank-table [table, s5] TITLE: GVC participation ranks, 2022 (OECD TiVA, 1 = highest)
+   X: undefined | Y: undefined | UNITS: percent of gross exports and rank
+   RANK: {"global":54,"global_n":80,"regional":4,"regional_n":8,"year":2022,"index":"GVC participation (OECD TiVA)"}
+   TAKEAWAY: On total GVC participation Senegal ranks 54 of 80 economies worldwide and 4 of 8 Sub-Saharan economies in 2022 (1 = highest). It ranks 42 of 80 economies worldwide and 1 of 8 Sub-Saharan economies on backward participation and 51 of 80 economies worldwide and 7 of 8 Sub-Saharan economies on forward participation. Côte d'Ivoire ranks 67 of 80 economies worldwide and 7 of 8 Sub-Saharan economies on participation.
+
+s5-sectors-foreign-content [bar, s5] TITLE: Export share and foreign content of Senegal's top 10 export industries, 2022 (OECD TiVA)
+   X: Exporting industry (TiVA) | Y: Percent | UNITS: percent (of Senegal's exports, and of the industry's own exports)
+   RANK: -
+   TAKEAWAY: Foreign content varies widely across Senegal's big export industries: 68.2% in coke and refined petroleum but 8.2% in crop and animal production. The largest industry, food, beverages and tobacco, has 25.3% foreign content, close to the economy-wide 27.0%.
+
+s5-sectors-table [table, s5] TITLE: Senegal's top 10 export industries and their foreign content, 2022 (OECD TiVA)
+   X: undefined | Y: undefined | UNITS: percent of gross exports and USD million (current)
+   RANK: -
+   TAKEAWAY: Senegal's three largest export industries in 2022 are food, beverages and tobacco (19.1% of exports, 25.3% foreign content), chemicals (13.6%, 25.9% foreign) and wholesale and retail trade (9.4%, 16.6% foreign). Among industries with at least 1.0% of exports, foreign content is highest in coke and refined petroleum (68.2%) and lowest in crop and animal production (8.2%), against 27.0% for the whole economy.
+
+s5-sources-disagree [table, s5] TITLE: The sources disagree on Senegal's position: four readings in 2015 and the latest OECD-based readings
+   X: undefined | Y: undefined | UNITS: percent of gross exports, index from -1 to 1
+   RANK: -
+   TAKEAWAY: Total participation differs by 7.3 points across sources (36.5% in TiVA, 43.8% in Eora, 2015), but the split flips: the OECD-based readings put backward above forward (20.0% vs 16.5%, forwardness -0.12), so Senegal leans downstream, while the Eora-based readings put forward above backward (11.8% vs 32.0%, forwardness 0.46), which would say upstream. Eora covers only 50.4% of Senegal's WDI exports against 80.2% for TiVA, so we trust the OECD reading.
+
+s5-ssa-participation [bar, s5] TITLE: GVC participation of the 8 Sub-Saharan economies in TiVA, 2022
+   X: Measure | Y: Percent of gross exports | UNITS: percent of gross exports
+   RANK: -
+   TAKEAWAY: Among the 8 Sub-Saharan economies in TiVA, Senegal ranks 4 of 8 on total participation (45.5%) in 2022, 1 of 8 on backward and 7 of 8 on forward (1 = highest). The regional leader on participation is Democratic Republic of the Congo (61.3%), and the median of all 80 TiVA economies is 50.1%.
+
+s5-value-added-vs-gross [stacked_bar, s5] TITLE: Senegal's gross exports split into domestic and foreign value added, 1995-2022 (OECD TiVA)
+   X: Year | Y: USD million, current prices | UNITS: USD million (current)
+   RANK: -
+   TAKEAWAY: In 2022 Senegal exported USD 6,593 million gross, but only USD 4,813 million (73.0%) was value created in Senegal. The other 27.0% (USD 1,780 million) was foreign value added, imported inputs re-exported inside Senegal's products. Gross exports grew 6.4 times since 1995 and the foreign share moved from 23.4% to 27.0%.
+
+s5-wb-sectors-table [table, s5] TITLE: Most GVC-integrated sectors of Senegal, 2022 (World Bank GVC database, OECD tables)
+   X: undefined | Y: undefined | UNITS: USD million (current), percent of sector exports, index from -1 to 1
+   RANK: -
+   TAKEAWAY: By value, Senegal's most GVC-integrated sectors in 2022 are manufacture of coke and refined petroleum products (USD 430 million of GVC-related trade, 62.7% of its exports), manufacture of chemicals and chemical products (USD 366 million, 39.4%) and manufacture of food products, beverages and tobacco products (USD 266 million, 24.9%), together 45.8% of Senegal's GVC-related trade. As a share of the sector's own exports the most integrated are mining of metal ores (68.4%) and manufacture of coke and refined petroleum products (62.7%). Economy-wide, 37.2% of exports are GVC-related.
+
+s6-debt-share-stock [line, s6] TITLE: Debt share of the inward FDI stock, 2003-2024
+   X: Year (end of year) | Y: Intercompany debt, % of inward FDI position | UNITS: percent of the inward direct investment position
+   RANK: -
+   TAKEAWAY: Intercompany debt rose from 11.6% of Senegal's inward FDI stock at the end of 2015 to 73.7% at the end of 2024, above every peer's latest figure (Côte d'Ivoire 43.8% in 2024, Ghana 20.6% in 2025, Mali 42.3% in 2023). Most of the foreign stake in Senegal is now loans to be repaid, so inflows fall once projects start producing, as BCEAO reports for 2024.
+
+s6-fdi-motives [table, s6] TITLE: What foreign firms are looking for in Senegal
+   X: undefined | Y: undefined | UNITS: percent of 2024 FDI debt inflows
+   RANK: -
+   TAKEAWAY: Foreign firms in Senegal are mainly resource-seeking, with a market-seeking second leg: extractives took 41.6% of 2024 FDI debt inflows and the oil and gas build-up was financed by parent-company loans, while telecoms, construction and energy, which sell to Senegal's own market, took 37.8%. Nothing in the data shows the export-platform FDI of the Costa Rica and Intel case.
+
+s6-flows-by-sector [bar, s6] TITLE: Where FDI debt inflows went in 2024: intercompany loans by sector
+   X: Sector (BCEAO's names) | Y: Share of 2024 FDI debt inflows, % | UNITS: percent of FDI debt inflows in 2024
+   RANK: -
+   TAKEAWAY: In 2024, hydrocarbons (24.0%) and telecoms (20.9%) took the largest shares of FDI debt inflows, the loans foreign parent companies made to their Senegalese affiliates. Extractives (hydrocarbons and mining) took 41.6% and sectors that sell to Senegal's own market (telecoms, construction and energy) 37.8%.
+
+s6-greenfield-ma-peers [table, s6] TITLE: Greenfield against M&A, Senegal and peers, 2016-2025
+   X: undefined | Y: undefined | UNITS: number of projects or deals, million current US dollars, percent of GDP
+   RANK: {"global":37,"global_n":142,"regional":16,"regional_n":41,"year":"2016-2025","index":"Announced greenfield value, % of GDP (1 = highest)"}
+   TAKEAWAY: Over 2016-2025 announced greenfield projects in Senegal were worth 3.6% of GDP, the second highest of the four countries shown, which ranks 37 of 142 worldwide and 16 of 41 in Sub-Saharan Africa. Each peer also had more greenfield projects than net acquisitions.
+
+s6-greenfield-ma [bar, s6] TITLE: Greenfield projects and cross-border acquisitions in Senegal, 2003-2025
+   X: Year | Y: Value, million current US dollars | UNITS: million current US dollars
+   RANK: -
+   TAKEAWAY: Foreign firms enter Senegal mainly by building new operations: over 2016-2025, 134 announced greenfield projects worth 9.5 billion US dollars against 17 net acquisitions worth 0.6 billion. The largest greenfield year was 2019 (2,112 million).
+
+s6-inflows-by-instrument [stacked_bar, s6] TITLE: Senegal's FDI inflows by instrument, 2003-2024
+   X: Year | Y: FDI inflows, million current US dollars | UNITS: million current US dollars
+   RANK: -
+   TAKEAWAY: Intercompany debt was 3.8% of Senegal's FDI inflows over 2003-2014, but more than half in every year since 2019, peaking at 88.2% in 2023 and still 84.2% in 2024. From 2019 to 2023 parent companies lent 11.1 billion US dollars to their Senegalese affiliates against 1.6 billion of new equity, and BCEAO says the loans went mostly to oil and gas projects.
+
+s6-inflows-gdp [line, s6] TITLE: FDI inflows relative to GDP, 2003-2025 (2025 preliminary)
+   X: Year | Y: FDI inflows, % of GDP | UNITS: percent of GDP
+   RANK: {"global":8,"global_n":144,"regional":4,"regional_n":40,"year":2024,"index":"FDI inflows, % of GDP (1 = highest)"}
+   TAKEAWAY: FDI inflows into Senegal averaged 1.6% of GDP in 2003-2014, then rose to a peak of 15.6% in 2023 and fell to 10.3% in 2024. Over 2015-2024 they averaged 6.9% of GDP, against 1.9% for Sub-Saharan Africa, and in 2024 Senegal ranked 8 of 144 worldwide and 4 of 40 in Sub-Saharan Africa.
+
+s6-inflows-usd [stacked_bar, s6] TITLE: FDI inflows into Senegal, 2003-2025, million US dollars
+   X: Year | Y: FDI inflows, million current US dollars | UNITS: million current US dollars
+   RANK: -
+   TAKEAWAY: Inflows grew from 52.5 million US dollars in 2003 to 4,790.0 million in 2023, then fell 31% to 3,318.7 million in 2024. The preliminary 2025 figure is only 36.6 million and should not be read as a trend until BCEAO confirms it.
+
+s6-inward-stock-gdp [line, s6] TITLE: Inward FDI stock relative to GDP, 2003-2025 (2025 preliminary)
+   X: Year (end of year) | Y: Inward FDI stock, % of GDP | UNITS: percent of GDP
+   RANK: {"global":35,"global_n":144,"regional":10,"regional_n":41,"year":2024,"index":"Inward FDI stock, % of GDP (1 = highest)"}
+   TAKEAWAY: The stock of foreign direct investment in Senegal reached 64.1% of GDP at the end of 2024, up from 19.3% in 2015, and ranks 35 of 144 worldwide and 10 of 41 in Sub-Saharan Africa. Sub-Saharan Africa's was 37.9%.
+
+s6-outflows-gdp [line, s6] TITLE: Senegal's FDI outflows relative to GDP, 2003-2025 (2025 preliminary)
+   X: Year | Y: FDI outflows, % of GDP | UNITS: percent of GDP
+   RANK: {"global":71,"global_n":124,"regional":11,"regional_n":31,"year":"2015-2024","index":"FDI outflows, % of GDP, ten-year average (1 = highest)"}
+   TAKEAWAY: Senegal's FDI outflows averaged 0.36% of GDP over 2015-2024, against 0.32% for Sub-Saharan Africa, and were 81.0 million US dollars in 2024, only 2.4% of that year's inflows. The ten-year average ranks 71 of 124 worldwide and 11 of 31 in Sub-Saharan Africa.
+
+s6-outward-destinations [bar, s6] TITLE: Where Senegal invests abroad: Senegal's report (end-2022) and partners' reports (end-2024)
+   X: Destination economy (immediate) | Y: Outward FDI position, million current US dollars | UNITS: million current US dollars
+   RANK: -
+   TAKEAWAY: Senegal's outward FDI is mostly regional: in its own 2022 report, 80% is in Sub-Saharan Africa and 61% in WAEMU or ECOWAS countries, led by Burkina Faso, the Seychelles and Cabo Verde. Partners' reports for 2024 put France, Mali and Guinea first, and of these only France is missing from Senegal's own report. No source says which sectors the money goes to.
+
+s6-outward-stock-gdp [line, s6] TITLE: Senegal's outward FDI stock relative to GDP, 2003-2025 (2025 preliminary)
+   X: Year (end of year) | Y: Outward FDI stock, % of GDP | UNITS: percent of GDP
+   RANK: {"global":86,"global_n":129,"regional":12,"regional_n":32,"year":2024,"index":"Outward FDI stock, % of GDP (1 = highest)"}
+   TAKEAWAY: Senegal does invest abroad, but little: its outward FDI stock was 3.5% of GDP at the end of 2024 (1,110.9 million US dollars), against an inward stock of 64.1%. It ranks 86 of 129 worldwide and 12 of 32 in Sub-Saharan Africa.
+
+s6-rank-exclusions [table, s6] TITLE: The rank rule: who is left out of the FDI ranks, and why
+   X: undefined | Y: undefined | UNITS: list of economies
+   RANK: -
+   TAKEAWAY: The rule matters for Senegal's world rank: in 2024 it moves Senegal on FDI inflows from 20 of 192 to 8 of 144 worldwide, because 12 economies above it, such as the Cayman Islands, Guyana, Hong Kong (China) and Luxembourg, are small or named financial centres. In Sub-Saharan Africa its place does not change (4 of 45 for all economies, 4 of 40 under the rule).
+
+s6-rank-table [table, s6] TITLE: Senegal's FDI ranks, worldwide and in Sub-Saharan Africa
+   X: undefined | Y: undefined | UNITS: rank of N (1 = highest), value in percent of GDP
+   RANK: {"global":8,"global_n":144,"regional":4,"regional_n":40,"year":2024,"index":"FDI inflows, % of GDP (1 = highest)"}
+   TAKEAWAY: Relative to GDP, Senegal is in the top ten of FDI destinations worldwide under our rule: 3 of 145 in 2023 (2 of 41 in Sub-Saharan Africa) and 8 of 144 in 2024 (4 of 40). As an investor abroad it is in the lower half, 86 of 129 worldwide and 12 of 32 in Sub-Saharan Africa on its outward stock.
+
+s6-stock-by-source [bar, s6] TITLE: Who holds FDI in Senegal: Senegal's report (end-2022) and partners' reports (end-2024)
+   X: Investor economy (immediate investor) | Y: Inward FDI position, million current US dollars | UNITS: million current US dollars
+   RANK: -
+   TAKEAWAY: In Senegal's own report for 2022, the United Kingdom (19.9%), Australia (17.2%), France (15.1%) and the Netherlands (9.7%) held the most FDI, and 17.4% was not attributed to any economy. Partners' reports for 2024 put France (55.2%) and Mauritius (19.5%) first, but the United Kingdom keeps its figure confidential and Australia reports only 0.6 million US dollars.
+
+s6-stock-source-mirror [table, s6] TITLE: The same stock seen from both sides, end-2022
+   X: undefined | Y: undefined | UNITS: million current US dollars
+   RANK: -
+   TAKEAWAY: For the end of 2022, Senegal records 12,074.4 million US dollars of FDI but its partners report only 4,540.2 million. Of the three largest investors in Senegal's report, the United Kingdom and Australia keep their figures confidential, and the Netherlands reports 18.1 million against Senegal's 1,171.0 million, a gap that fits UNCTAD's description of it as an investment hub.
+
+s6-stock-source-trend [line, s6] TITLE: Senegal's inward FDI stock by investor economy, 2011-2022
+   X: Year (end of year) | Y: Inward FDI position, million current US dollars | UNITS: million current US dollars
+   RANK: -
+   TAKEAWAY: France's holdings grew from 546 million US dollars in 2011 to 1,818 million in 2022, but its share fell from 44.5% to 15.1%. During the debt-financed oil and gas build-up from 2019 to 2022, the United Kingdom's holdings rose from 769 to 2,405 million and Australia's from 60 to 2,075 million, and the Netherlands and Mauritius, not listed separately in 2019, reached 1,171 and 541 million.
+
+s6-waemu-stock-by-sector [stacked_bar, s6] TITLE: WAEMU's inward FDI stock by sector, end-2021 to end-2023: the bloc, not Senegal
+   X: End of year | Y: Share of WAEMU's inward FDI stock, % | UNITS: percent of the WAEMU inward FDI stock
+   RANK: -
+   TAKEAWAY: Across the WAEMU bloc, extractive industries rose from 35.7% of the inward FDI stock at the end of 2021 to 52.6% at the end of 2023, ahead of financial intermediation, insurance and pensions (16.9%) and manufacturing (8.6%). This is the bloc, not Senegal, which received 50.2% of the bloc's gross FDI inflows in 2021 and 48.1% in 2022.
+
+s7-agreements [table, s7] TITLE: Senegal's trade agreements: partners, dates and scope
+   X: undefined | Y: undefined | UNITS: dates, counts and DESTA flags
+   RANK: -
+   TAKEAWAY: Senegal trades under 3 agreements in force: WAEMU and ECOWAS, both customs unions covering goods, and the AfCFTA, the only one whose text also covers services and investment (DESTA depth 5 of 7, against 3 for WAEMU and 2 for ECOWAS). It has no reciprocal deal with the EU or the US and relies on one-way preferences instead, because the West Africa EPA is not in force.
+
+s7-bits-fdi-sources [table, s7] TITLE: Do Senegal's biggest investors have a BIT? Top 10 sources of FDI stock, 2022
+   X: undefined | Y: undefined | UNITS: US$ million, percent and treaty status
+   RANK: -
+   TAKEAWAY: Only 6 of Senegal's top 10 investor economies, holding 51% of its FDI stock, have a BIT in force. Australia, the second-largest source in 2022 with 17% of the stock, has no BIT, and neither do China and Indonesia.
+
+s7-bits-table [table, s7] TITLE: Senegal's bilateral investment treaties: 29 signed, 21 in force
+   X: undefined | Y: undefined | UNITS: dates and years
+   RANK: -
+   TAKEAWAY: Senegal has 21 BITs in force out of 29 signed. 10 of the 21 in force are with countries in the World Bank's Europe and Central Asia region, 11 were signed in 1997 or earlier, and Senegal has not signed a new BIT since 2015 (United Arab Emirates, not in force).
+
+s7-bits-timeline [line, s7] TITLE: Bilateral investment treaties signed and in force, 1962 to 2026
+   X: Year | Y: Number of BITs (cumulative) | UNITS: count of treaties
+   RANK: -
+   TAKEAWAY: Senegal signed more BITs in the 2000s than in any other decade (9 of 29) and has signed none since 2015. The last one to enter into force was with Canada in 2016.
+
+s7-bloc-members [table, s7] TITLE: West African bloc membership and the common tariff, November 2026
+   X: undefined | Y: undefined | UNITS: membership status and percent
+   RANK: -
+   TAKEAWAY: 14 of these 15 countries apply the same 12.0% average tariff, including Burkina Faso, Mali and Niger, which left ECOWAS but stay in WAEMU. The exception is Cabo Verde (11.9%, 2024). Only Ghana and Nigeria, of these 15 West African countries, trade under the AfCFTA so far (pending clearance).
+
+s7-bound-applied [table, s7] TITLE: Bound versus applied tariffs, Senegal and peers
+   X: undefined | Y: undefined | UNITS: percent (shares of HS six-digit subheadings, or duty rates)
+   RANK: -
+   TAKEAWAY: Senegal is the only one of the four with every tariff line bound, at no more than 30%. The common tariff's 35% top band therefore puts 10.8% of its agricultural and 0.5% of its non-agricultural subheadings above its own WTO ceiling.
+
+s7-cet-bands [bar, s7] TITLE: Senegal's tariff by ECOWAS common external tariff band, 2025
+   X: Common external tariff band (duty rate and the goods it covers) | Y: Share, % of subheadings or of import value | UNITS: percent
+   RANK: -
+   TAKEAWAY: The largest group of agricultural subheadings (43.8%) is in the 20% band. The 35% top band, which breaks Senegal's 30% WTO ceiling, covers 10.8% of agricultural subheadings and 10.3% of agricultural import value, but only 0.5% of non-agricultural subheadings.
+
+s7-integration-stages [table, s7] TITLE: How far each bloc has integrated: the integration ladder
+   X: undefined | Y: undefined | UNITS: stage reached (yes, partly, no)
+   RANK: -
+   TAKEAWAY: WAEMU is Senegal's deepest bloc, a customs union plus a monetary union, so Senegal sets neither its own tariff nor its own exchange rate. ECOWAS is a customs union with the same tariff but no common currency, and the AfCFTA is only a free trade area, which Senegal has ratified but does not yet trade under (pending clearance).
+
+s7-investment-provisions [table, s7] TITLE: Other treaties with investment provisions: 15 listed by UNCTAD
+   X: undefined | Y: undefined | UNITS: dates and status
+   RANK: -
+   TAKEAWAY: Beyond its BITs, Senegal is party to 10 treaties in force with investment rules, 8 of them through ECOWAS, WAEMU or the African Union, including WAEMU's 2002 trade and investment framework agreement with the United States. If the AfCFTA Investment Protocol takes effect, its 3 BITs in force with other AfCFTA parties (Mauritius, South Africa and Tunisia) would be phased out within 5 years.
+
+s7-market-access [table, s7] TITLE: Duties Senegal's exports face in its top 5 markets for each product group
+   X: undefined | Y: undefined | UNITS: US$ million and percent
+   RANK: -
+   TAKEAWAY: Preferences do most of the work for Senegal's exporters. In its top markets the normal MFN duty would average about 6.6%, but after preferences Senegal pays about 0.1%, and 97% of the value enters duty-free. Mali, the top non-agricultural market, takes everything duty-free under regional free trade.
+
+s7-ntm-chapters [bar, s7] TITLE: Non-tariff measures by type, Senegal and peers (latest UNCTAD inventory)
+   X: Type of measure (UNCTAD chapter) | Y: Number of NTM records (one per product and measure) | UNITS: count of records
+   RANK: -
+   TAKEAWAY: In 2012 the largest group of Senegal's recorded non-tariff measures was food-safety (SPS) rules, 50% of 2,575 records, against 4% for product standards (TBT) and only 21 records (0.8%) of licences, quotas or bans. The data are old, so they show the type of measure Senegal relies on, not today's count.
+
+s7-ntm-coverage [bar, s7] TITLE: How much trade non-tariff measures touch, Senegal and peers (latest UNCTAD inventory)
+   X: Trade flow and measure | Y: Share covered by at least one NTM, % | UNITS: percent
+   RANK: -
+   TAKEAWAY: In 2012, 48% of Senegal's import value and 29% of its imported products faced at least one non-tariff measure, more than Côte d'Ivoire (22%, 2012) but less than Ghana (51%, 2014). Measures touch value more than product count because they target big import lines such as food and fuel (see s7-ntm-sectors).
+
+s7-ntm-sectors [bar, s7] TITLE: Where Senegal's non-tariff measures bite: imports by sector, 2012
+   X: Product sector (WITS grouping) | Y: Share of sector imports covered by at least one NTM, % | UNITS: percent
+   RANK: -
+   TAKEAWAY: Non-tariff measures cover essentially all of Senegal's imports of animal, fuel and vegetable products (at least 99.5% of value) and 91% of textiles and clothing, while chemicals (3.3%), machinery and electrical goods (2.3%) and metals (0.0%) are barely touched.
+
+s7-restrictions [table, s7] TITLE: Trade and investment restrictions and controversies, newest first
+   X: undefined | Y: undefined | UNITS: dates and terms
+   RANK: -
+   TAKEAWAY: A common thread is keeping raw materials at home for local processing: a groundnut export duty since January 2017 and a seed export restriction in Q4 2024, a scrap metal export ban since May 2013, and phosphate royalties that favour processed acid. The newest controversies are a 2025 investor-state case and the exit of Mali, its biggest regional market, from ECOWAS. On imports, the oldest sore points are tariffs above Senegal's WTO ceiling and a poultry ban that the US now calls unjustified (pending clearance).
+
+s7-sez-regime [table, s7] TITLE: Senegal's special economic zones and investment incentives, from export zones to the 2025 code
+   X: undefined | Y: undefined | UNITS: dates and terms
+   RANK: -
+   TAKEAWAY: Senegal has offered export zones since the 1970s and replaced its one-zone 2007 scheme with a broader zone law in January 2017 (a 15% corporate tax and duty-free inputs for up to 25 years). No approved source counts the firms in the zones or measures their FDI. In 2024, hydrocarbons, mining, construction and energy, none of them on the zone law's target list, took 58.4% of FDI debt inflows (intercompany loans) and industry 13.1%, so the zones cannot have taken most of these loans.
+
+s7-tariff-peers [bar, s7] TITLE: Average MFN applied tariff, Senegal and peers, 2025
+   X: Tariff measure | Y: MFN applied tariff, % (average over tariff subheadings) | UNITS: percent
+   RANK: {"global":95,"global_n":132,"regional":10,"regional_n":36,"year":2025,"index":"MFN applied simple average tariff, all products (1 = lowest)"}
+   TAKEAWAY: Senegal, Côte d'Ivoire, Ghana and Mali all charge the same 12.0% average MFN tariff because they apply one common ECOWAS tariff. Only the trade-weighted averages differ (Senegal 9.2%, Côte d'Ivoire 8.3%, Ghana 10.0% and Mali 10.4%), because each country imports a different mix of goods.
+
+s7-tariff-ranks [table, s7] TITLE: Senegal's tariff ranks, worldwide and in Sub-Saharan Africa
+   X: undefined | Y: undefined | UNITS: percent and rank (1 = best as stated in each row)
+   RANK: {"global":95,"global_n":132,"regional":10,"regional_n":36,"year":2025,"index":"MFN applied simple average tariff, all products (1 = lowest)"}
+   TAKEAWAY: Senegal's 12.0% average tariff ranks 95 of 132 worldwide and 10 of 36 in Sub-Saharan Africa (1 = lowest), a rank it shares with 14 other economies that apply the same rate. It is above the global median of 7.7% and equal to the Sub-Saharan median. Weighted by what it imports, its tariff is 9.2%, below the regional median of 10.2% (11 of 30 in the region).
+
+s9-current-account [line, s9] TITLE: The current account swing: Senegal, 2010-2025, three sources and the World Bank's forecast to 2028
+   X: Year | Y: Balance, percent of GDP | UNITS: percent of GDP
+   RANK: {"global":95,"global_n":193,"regional":15,"regional_n":47,"year":2025,"index":"Current account balance, % of GDP, IMF WEO (1 = largest surplus)"}
+   TAKEAWAY: The external side moved first and fastest: the current account deficit went from 19.8% of GDP in 2023, when the platforms were being built with imported equipment and foreign money, to 11.5% in 2024 and 1.2% in 2025 on the IMF's numbers (the World Bank puts the 2025 deficit at 5.5%). Senegal's rank moved from 184 of 193 worldwide and 46 of 47 in Sub-Saharan Africa to 95 of 193 worldwide and 15 of 47 in Sub-Saharan Africa (1 = largest surplus). This is the Norway pattern from class: borrow while you build, then export.
+
+s9-debt [line, s9] TITLE: Oil arrived into a debt crisis: general government gross debt, 2010-2025, with the World Bank's line to 2028
+   X: Year | Y: Gross government debt, percent of GDP | UNITS: percent of GDP
+   RANK: {"global":182,"global_n":191,"regional":45,"regional_n":46,"year":2025,"index":"General government gross debt, % of GDP, IMF WEO (1 = lowest)"}
+   TAKEAWAY: Oil arrived into a debt crisis. Government debt was 128% of GDP in 2025 on the IMF's series, up from 80% in 2019, and ranks 182 of 191 worldwide and 45 of 46 in Sub-Saharan Africa (1 = lowest). After the Court of Auditors' report of February 2025, a reconciliation by an outside audit firm led the authorities to revise the end-2023 central government figure from 74.4% to 111.0% of GDP (IMF press release, August 2025), so the first oil money met a government that had already borrowed against it.
+
+s9-export-mix [stacked_bar, s9] TITLE: Oil arrives in the export mix: Senegal's goods exports by product, 2019-2025
+   X: Year (2025 = Senegal's own report, not yet in BACI) | Y: Goods exports, billion current US dollars | UNITS: billion current US dollars
+   RANK: -
+   TAKEAWAY: Crude oil and gas were 0.4% of Senegal's exports in 2023 and 13.6% in 2024 on BACI, and 28.5% in 2025 on Senegal's own report, when total exports reached 10.0 billion US dollars. Non-oil exports did not shrink: on Senegal's report they were 4.2 billion in 2023, 4.3 billion in 2024 and 5.7 billion in 2025.
+
+s9-fiscal-balance [line, s9] TITLE: No windfall in the budget yet: revenue and the overall balance, Senegal, 2010-2025, World Bank line to 2028
+   X: Year | Y: Percent of GDP | UNITS: percent of GDP
+   RANK: -
+   TAKEAWAY: Revenue has barely moved: 19.7% of GDP in 2023 and 20.3% in 2025. The IMF's 2019 plan expected the oil take to start small (0.5% of GDP in 2022 and 0.9% in 2023), to average about 1.5% of GDP a year over 25 years and to reach around 3% at the 2030 peak. Part of it is parked by law. So the spending effect that drives Dutch disease was planned to be moderate and to build toward 2030, not to be absent. The deficit fell from 13.7% of GDP in 2024 to 6.4% in 2025 through consolidation, not oil.
+
+s9-growth-split [line, s9] TITLE: Growth with and without oil: Senegal's real GDP growth, 2010-2025, and the World Bank's outlook to 2028
+   X: Year | Y: Real GDP growth, percent a year | UNITS: percent a year
+   RANK: {"global":21,"global_n":194,"regional":8,"regional_n":47,"year":2025,"index":"Real GDP growth, IMF WEO (1 = fastest)"}
+   TAKEAWAY: Headline growth of 6.7% in 2025 ranks 21 of 194 worldwide and 8 of 47 in Sub-Saharan Africa, but it is an oil number: growth outside hydrocarbons slowed to 3.0% in 2024 and 2.2% in 2025, from an average of 6.2% in 2015-2019. That slowdown overlaps with the debt crisis, so it is a warning sign to watch, not proof of Dutch disease.
+
+s9-inflation-gap [bar, s9] TITLE: The Dutch disease price channel: inflation gap with the euro area, 2010-2025
+   X: Year | Y: Inflation gap with the euro area, percentage points | UNITS: percentage points
+   RANK: {"global":46,"global_n":194,"regional":11,"regional_n":47,"year":2025,"index":"Inflation, average consumer prices, IMF WEO (1 = lowest)"}
+   TAKEAWAY: The price channel has not opened. Senegal's inflation ran 1.5 points below the euro area's in 2024 and 1.0 points below in 2025, which ranks it 46 of 194 worldwide and 11 of 47 in Sub-Saharan Africa on 2025 inflation (1 = lowest). Oil money has not yet shown up as faster domestic price rises.
+
+s9-monthly-ramp [stacked_bar, s9] TITLE: The ramp-up month by month: Senegal's oil and gas exports, Jan 2023 to Sep 2026 (ANSD)
+   X: Month | Y: Exports, billion CFA francs | UNITS: billion CFA francs
+   RANK: -
+   TAKEAWAY: Crude exports were near zero until September 2024, three months after BCEAO's first-oil date, then became lumpy cargo-sized months of 36 to 303 billion FCFA in 2025. Crude and LNG together were 28.3% of 2025 exports, and 34.5% in January to September 2026.
+
+s9-monthly-tonnes [line, s9] TITLE: Volumes, not just values: crude and LNG exports and crude imports by month, Jan 2023 to Sep 2026 (ANSD)
+   X: Month | Y: Thousand tonnes | UNITS: thousand tonnes
+   RANK: -
+   TAKEAWAY: Senegal shipped 5.1 million tonnes of crude in 2025, its first full year, and 4.3 million in the first nine months of 2026, 13% more than in the same months of 2025. The refinery still imported about 1.4 million tonnes of crude in 2025.
+
+s9-oil-destinations [bar, s9] TITLE: Where the first crude went, 2024: crude oil and fish exports by destination (BACI)
+   X: Destination | Y: Exports, million current US dollars | UNITS: million current US dollars
+   RANK: -
+   TAKEAWAY: Senegal's first crude went far: 63.5% to China, 27.6% to Europe and 0.7% to Sub-Saharan Africa in 2024. After China the largest buyers were Netherlands (9.4%) and Spain (8.3%). Fish, the largest non-oil export, splits between Europe (40.2%) and Sub-Saharan Africa (38.5%), and its single largest buyer is next door, Côte d'Ivoire (23.9%). A homogeneous good shipped by tanker goes where the price is, so distance matters less for crude than for the goods in our gravity section.
+
+s9-rer-under-peg [line, s9] TITLE: The peg twist: Senegal's effective and bilateral real exchange rates, 2010-2025
+   X: Year | Y: Index, 2010 = 100 (up = Senegal more expensive) | UNITS: index, 2010 = 100
+   RANK: {"global":null,"global_n":0,"regional":25,"regional_n":42,"year":2025,"index":"Real effective exchange rate change 2022-2025, IMF Africa REO (1 = smallest real appreciation, Sub-Saharan Africa only)"}
+   TAKEAWAY: A real appreciation did happen: the IMF real effective rate rose 8.2% from 2022 to 2025. But the nominal effective rate rose more (13.3%), and against the euro area, where the peg shuts the nominal channel, Senegal got slightly cheaper (-2.4%). The appreciation came through the euro and partner currencies, not through Senegalese prices.
+
+s9-sector-shares [line, s9] TITLE: Is anything moving out of farms and factories? Value added shares of GDP, Senegal, 2010-2025
+   X: Year | Y: Value added, percent of GDP | UNITS: percent of GDP
+   RANK: -
+   TAKEAWAY: Manufacturing's share of GDP was already sliding before oil, from 17.0% in 2015 to 14.5% in 2023, and reached 13.2% in 2025. The trend predates oil, and services did not boom (49.6% to 46.3%), so the data show no resource movement into non-traded sectors yet.
+
+s9-timeline [table, s9] TITLE: From discovery to first oil and a debt crisis: the dated events behind the case study
+   X: undefined | Y: undefined | UNITS: dates
+   RANK: -
+   TAKEAWAY: Ten years passed between the 2014 discovery and first oil on 11 June 2024, and the money arrived into a hidden-debt crisis that surfaced in 2025. The policy response to the Dutch disease risk was written before production: a local content law in 2019 and a revenue law with a stabilization fund and an intergenerational fund in 2022.
+
+s9-waemu-inflation [bar, s9] TITLE: Inflation across the CFA franc zone: WAEMU countries, 2023-2025 averages and September 2026
+   X: Period | Y: Consumer price inflation, percent | UNITS: percent
+   RANK: -
+   TAKEAWAY: Inside the CFA franc zone the picture is mixed. Senegal's 2025 inflation of 1.4% was above the WAEMU average of 0.0% and ranked 7 of 8 (1 = lowest), while in September 2026 it was 1.0% against 1.9% and ranked 2 of 8. One year above the zone average at a very low level is a point to watch, not yet a trend.
+
+s9-what-to-watch [table, s9] TITLE: What to watch: the indicators that would show Dutch disease, and where they stand
+   X: undefined | Y: undefined | UNITS: mixed, stated in each row
+   RANK: -
+   TAKEAWAY: As of the latest data none of the price or sector indicators shows Dutch disease: inflation is below the euro area's, the bilateral real rate is lower than before oil, non-oil exports grew and manufacturing's slide predates oil. The live risks are fiscal and external: debt near 128% of GDP, oil revenue still unpublished, a current account that will move with the oil price, and a production plateau the World Bank already expects.

@@ -1,0 +1,76 @@
+where,what,shown,derived,raw,match,note
+s3-openness/home,all plotted values (128),128 values,0 differ (4 dp),data/raw/wdi/NE.TRD.GNFS.ZS,match,session 2 awk
+s3-openness/home,SEN openness 2025,71.1,71.0687,NE.TRD.GNFS.ZS,match,
+s3-openness,SEN 2003 / peak year,50.8 / 79.4 in 2022,50.8212 / 79.3974 in 2022,NE.TRD.GNFS.ZS,match,
+s3-openness,avg 2011-2024 SEN vs SSF,63.1 vs 57.8,63.0953 vs 57.8405,NE.TRD.GNFS.ZS,match,SSF series starts 2011
+s3-openness,latest year with at least 160 economies,2024,2024 (172; 2025 has 1),NE.TRD.GNFS.ZS + regions.csv,match,
+s3-openness-rank/home,SEN rank 2024,107 of 172; 18 of 42,107 of 172; 18 of 42,NE.TRD.GNFS.ZS + regions.csv,match,aggregates excluded; 1 = most open
+s3-openness-rank,peers 2024,CIV 51.3 130/172 23/42; GHA 69.0 106/172 17/42; MLI 49.8 133/172 25/42,same,NE.TRD.GNFS.ZS,match,
+s3-openness-rank,world / SSA median 2024,79.9 / 59.0,79.9473 / 59.015,NE.TRD.GNFS.ZS,match,
+s3-exports-imports-gdp,all plotted values (92),92 values,0 differ,NE.EXP.GNFS.ZS + NE.IMP.GNFS.ZS,match,
+s3-exports-imports-gdp,2025 imports / exports / gap,38.6 / 32.5 / 6.1,38.5808 / 32.4879 / 6.093,NE.IMP/EXP.GNFS.ZS,match,
+s3-goods-balance,all plotted values (63),63 values,0 differ,BX/BM/BN.GSR.MRCH.CD,match,
+s3-goods-balance/home,goods deficit years 2003-2023,21 of 21,21 of 21,BN.GSR.MRCH.CD,match,
+s3-goods-balance/home,2023 X / M / gap / % GDP,5.5 / 10.8 / 5.3 / 17.3,5.5204 / 10.841 / 5.3206 / 17.3329,BX/BM/BN.GSR.MRCH.CD + NY.GDP.MKTP.CD,match,WDI GDP (G1.3)
+s3-goods-balance,widest share year,20.2 in 2008,20.1774 in 2008,BN.GSR.MRCH.CD / NY.GDP.MKTP.CD,match,widest in dollars 2023 also matches
+s3-goods-balance,exports / imports growth 2003-2023,4.4x / 5.3x,4.3932 / 5.252,BX/BM.GSR.MRCH.CD,match,
+s3-services-balance,all plotted values (63),63 values,0 differ,BX/BM.GSR.NFSV.CD,match,
+s3-services-balance/home,2023 X / M / deficit / % GDP,1.5 / 4.1 / 2.6 / 8.5,1.4804 / 4.0752 / 2.5948 / 8.4531,BX/BM.GSR.NFSV.CD + NY.GDP.MKTP.CD,match,
+s3-services-balance,average balance 2003-2023; surplus years,-2.2; 0,-2.1654; 0,BX/BM.GSR.NFSV.CD,match,
+s3-goods-balance-peers,all plotted values (86),86 values,0 differ,BN.GSR.MRCH.CD / NY.GDP.MKTP.CD,match,WDI GDP (G1.3)
+s3-goods-balance-peers,peers latest,CIV 6.3 (2024); GHA 12.1 (2025); MLI 0.0 (2024),6.2623; 12.0794; -0.0448,same,match,
+s3-services-balance-peers,all plotted values (86),86 values,0 differ,(BX-BM).GSR.NFSV.CD / NY.GDP.MKTP.CD,match,
+s3-services-balance-peers,peers latest,CIV -6.2; GHA -4.0; MLI -4.8,-6.2202; -4.0095; -4.7888,same,match,
+s3-current-account,all plotted values (86),86 values,0 differ,BN.CAB.XOKA.GD.ZS,match,
+s3-current-account,deficit years; average; widest; 2023,21 of 21; -8.6; -19.9 (2022); -19.8,21; -8.5892; -19.9486 (2022); -19.7803,BN.CAB.XOKA.GD.ZS,match,
+s3-current-account,goods and services gap 2023,25.8,25.786,BN.GSR.GNFS.CD / NY.GDP.MKTP.CD,match,
+s3-services-share,all plotted values (86),86 values,0 differ,BX.GSR.NFSV.CD / (BX.GSR.MRCH.CD + BX.GSR.NFSV.CD),match,
+s3-services-share,2003 / peak / 2023,31.1 / 41.5 (2007) / 21.1,31.1294 / 41.4902 (2007) / 21.1464,same,match,
+s3-baci-vs-wdi,WDI series (merch customs + BoP),as plotted,equal to raw,TX/TM.VAL.MRCH.CD.WT + BX/BM.GSR.MRCH.CD,match,
+s3-baci-vs-wdi,BACI series,as plotted,equal to data/clean/trade_peers_totals.csv,clean only (raw BACI zip not on Mac),match,
+s3-baci-vs-wdi,SEN import gap 2003-2023 min/max/median,30.8 / 56.1 / 39.8,30.78 / 56.08 / 39.78,trade_peers_totals + BM.GSR.MRCH.CD,match,
+s3-baci-vs-wdi,SEN export gap min/max/median; within 10%,-16.9 / 26.8 / 6.2; 11,-16.86 / 26.77 / 6.16; 11,trade_peers_totals + BX.GSR.MRCH.CD,match,
+s3-baci-vs-wdi,peer median import gaps,CIV 22.2; GHA 11.2; MLI 34.2,22.23; 11.17; 34.23 on 2003-2024 (22.65; 10.61; 35.06 on 2003-2023),same,match,window differs from Senegal's 2003-2023 and is not stated; includes the incomplete 2024 BACI year
+s3-baci-vs-wdi,2024 BACI vs customs imports; exports,14.2 vs 11.4 (+24.4%); 6.8 vs 6.3,14.1657 vs 11.3890 (+24.38%); 6.8276 vs 6.3105,trade_peers_totals + comtrade 2024 TOTAL json,match,
+s3-export-partners,BACI 2024 + 2013 bars (20),20 values,0 differ,data/clean/trade_sen_partner_year.csv,match,clean only
+s3-export-partners,Comtrade 2024 bars (10),10 values,0 differ,data/raw/comtrade/..._2024_TOTAL_by_partner_X.json,match,
+s3-export-partners,bunkers share of 2024 own-report exports,5.7,5.6553,comtrade by_partner_X 2024,match,
+s3-import-partners,BACI 2024 + 2013 bars (20),20 values,0 differ,trade_sen_partner_year.csv,match,clean only
+s3-import-partners,Comtrade 2024 bars (10),10 values,0 differ,comtrade by_partner_M 2024,match,
+s3-import-partners,China own report vs BACI 2024,11.8% = 1.35 vs 2.51 bn,11.8127% = 1.3453 vs 2.5100 bn,comtrade + partner_year,match,
+s3-import-partners,China piece of import gap,1.16 of 2.78 bn (42%),1.1647 of 2.7766 (41.9%),same,match,
+s3-import-partners,partner product mixes (China 23% / 14%; RUS 86; BEL 69; NGA 94),as text,NOT RE-DERIVED,needs trade_sen_hs6.parquet,not re-derived,parquet unreadable in session 2
+s3-partner-shares/home,all plotted values (132),132 values,0 differ,trade_sen_partner_year.csv,match,
+s3-partner-shares/home,2024 top 5 + top 10,Mali 19.2 China 15.0 India 9.9 CHE 8.8 ESP 4.3; 73.3,19.19 15.05 9.86 8.81 4.31; 73.26,partner_year,match,
+s3-partner-shares,Mali top destination,20 of 22 years,20 of 22 (FRA 2003; IND 2005),partner_year,match,
+s3-partner-shares,2003 shares China / Mali / India,1.5 / 10.3 / 12.9,1.5086 / 10.2652 / 12.8648,partner_year,match,
+s3-partner-shares,product mix by market (61 / 57 / 67 / 93%),as text,NOT RE-DERIVED,needs parquet,not re-derived,
+s3-import-partners,2024 import top 5 + top 10,China 17.7 FRA 9.1 RUS 6.7 IND 4.9 BEL 4.6; 59.9,17.72 9.13 6.72 4.87 4.56; 59.91,partner_year,match,
+s3-export-destinations-blocs/home,all plotted values (88),88 values,0 differ,partner_year + own ECOWAS/WAEMU lists + regions.csv,match,
+s3-export-destinations-blocs,WAEMU / ECOWAS 2024; ECOWAS 2003; ECOWAS imports,25.9 / 33.3; 33.7; 5.5,25.93 / 33.33; 33.7; 5.5,partner_year,match,
+s3-partner-hhi-exports,SEN series (22),22 values,0 differ,partner_year,match,
+s3-partner-hhi-exports,SEN HHI 2024 / 2013 / peak / low / 2023,0.087 (11.5) / 0.056 / 0.105 (2022) / 0.055 (2015) / 0.093,0.0870 (11.5) / 0.0557 / 0.1054 / 0.0547 / 0.0925,partner_year,match,
+s3-partner-hhi-exports,ranks 62/208 8/48; 2013 21/208; 2023 78/208 13/48; median 0.126; peer series,as shown,NOT RE-DERIVED,needs trade_bilateral_totals.parquet,not re-derived,
+s3-partner-hhi-imports,SEN series (22); 2024 0.060 (16.7),22 values,0 differ; 0.0600 (16.7),partner_year,match,
+s3-partner-hhi-imports,ranks 19/208 1/48; 2023 18/208 2/48; median 0.125; peer series,as shown,NOT RE-DERIVED,needs parquet,not re-derived,Ghana 2024 0.247 looks like incomplete BACI data (import partners 206 to 113) and is not flagged like Mali
+s3-concentration-table,SEN row,0.087 Mali 19.2 34.2 165; 0.06 China 17.7 166,same,partner_year + trade_peers_totals,match,
+s3-concentration-table,partner counts peers,CIV 152/195; GHA 125/113; MLI 107/88,same,trade_peers_totals.csv,match,
+s3-concentration-table,peer HHIs / top partners / ranks,as shown,NOT RE-DERIVED,needs parquet,not re-derived,
+s3-concentration-table,Mali 2024 vs 2023 BACI exports,1.26 vs 8.84 bn (14%),1.2642 vs 8.8444 (14.3%),trade_peers_totals.csv,match,
+s3-fuel-export-share,BACI series (44),44 values,0 differ,data/clean/trade_sen_fuels_hs27.csv,match,clean only
+s3-fuel-export-share,fuels 2003 / 2023; refined share of fuels 2023,8.2 / 18.7; 96.9,8.150 / 18.709; 96.93,trade_sen_fuels_hs27.csv,match,
+s3-fuel-export-share/home,crude 2024 bn and share; fuels 2024,0.92 bn 13.5%; 31.0%,0.9186 bn 13.454%; 31.036%,trade_sen_fuels_hs27.csv,match,
+s3-top-exports/home,HS 2710 share 2024,17.2,17.22 (1.1757 / 6.8276),trade_sen_fuels_hs27.csv + trade_peers_totals,match,
+s3-top-exports/home,HS 7108 12.0; top 10 = 67.0; 2003 HS2809 11.0; 2013 HS7108 15.2,as shown,NOT RE-DERIVED,needs parquet,not re-derived,
+s3-fuel-export-share,Comtrade series (5),32.711 43.23; 0.495 12.105 26.374,same,comtrade HS2709-2711 + TOTAL + AG2 json,match,
+s3-fuel-exports-comtrade,9 bars,as plotted,0 differ,comtrade HS2709-2711 json 2023-2025,match,
+s3-fuel-exports-comtrade,2025 crude bn / share / tonnes; refined; HS2711,2.63 / 26.4% / 5.12 Mt; 1.46; 0.01 to 0.21 bn; 6.9 m (2023) 11.0 m (2024),2.6306 / 26.374% / 5.1199 Mt; 1.4604; 0.0110 to 0.2086; 6.946 m; 10.960 m,comtrade json,match,
+s3-fuel-export-share/home,all fuels 2025 own report,43.2,43.23 (HS 27 chapter 4.3117 / 9.9740),comtrade AG2 + TOTAL 2025,match,HS 2709+2710+2711 alone = 43.11
+s3-structure-2025-comtrade,Comtrade 2024 + 2025 bars (12),12 values,0 differ,comtrade AG2 json + config/product_groups.csv,match,
+s3-structure-2025-comtrade,fuels and mining 2025 / 2024; total exports 2025,66.1 / 57.4; 10.0 bn,66.13 / 57.37; 9.974 bn,comtrade AG2 + TOTAL,match,
+s3-structure-2025-comtrade,largest BACI vs Comtrade gap 2024,3.8 (fuels and mining),3.78 (57.37 vs chart's BACI 53.589),comtrade + chart BACI bar,match,BACI side not re-derived
+s3-export-structure/home,broad-group shares 2003-2024 (53.6 / 17.9 / 12.9 / 9.4 / 6.2; 13.0 in 2003),as shown,NOT RE-DERIVED,needs parquet,not re-derived,internally consistent with s3-structure-2025-comtrade BACI bars
+s3-import-structure,import broad groups 2024 (46.2 / 26.8 / 19.1 / 6.3),as shown,NOT RE-DERIVED,needs parquet,not re-derived,
+s3-composition-shift-table,fuels HS27 2024 31.0; other rows,31.0; as shown,31.036; NOT RE-DERIVED,fuels file; parquet,partial,
+s3-commodity-shift/home,manufactures 40.6 to 20.4; peers 18.7 / 6.1 / 19.3; Mali 2003 95.3 / HS52 84.1,as shown,NOT RE-DERIVED,needs parquet,not re-derived,
+s3-top-imports,HS 2710 18.4; 2709 5.4; 1006 3.9; top 10 40.3,as shown,NOT RE-DERIVED,needs parquet,not re-derived,

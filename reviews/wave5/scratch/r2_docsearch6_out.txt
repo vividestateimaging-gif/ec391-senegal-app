@@ -1,0 +1,53 @@
+--- 'international peaks?.{0,250}': 0 hits
+--- 'Table 3\\.7.{0,300}': 2 hits
+   p4: ..37 Table 3.6 Authorities responsible for issuing certificates of origin .............................................37 Table 3.7 Structure of the CET, 2011 and 2016 .....................................................................39 Table 3.8 Summary analysis of the CET, 2011 and 2016 .........................................................40 Table 3.9 Tariff bindings by WAEMU members, 2016 ..............................................................41 [[page 5]] WT/TPR/S/362 • WAEMU member countries - 5 - Table 3.10 Exemptions and oth..
+   p39: ..over five percentage points, while for sugar and confectionery and fisheries products the increase is around one point. Table 3.7 Structure of the CET, 2011 and 2016 2011 WAEMU CET 2016 ECOWAS CET 1. Simple average MFN applied rate 12.1 12.3 Agricultural products (WTO definition) 14.6 15.5 Non-agricultural products (WTO definition) 11.6 11.7 Agriculture, hunting, forestry and fishing (ISIC 1) 13.1 11.9 Mining and quarrying (ISIC 2) 5.0 5.1 Manufacturing (ISIC 3) 12.1 12.4 2. Duty-free tariff lines (% of all tariff lines) 1.5 1.4 3. Simple aver..
+--- 'exceeding 15%.{0,200}|above 15%.{0,200}|higher than 15%.{0,200}': 1 hits
+   p58: ..vitations to tender. 3.137. Any discrimination against nationals of WAEMU member States is prohibited. A preference not exceeding 15% of the amount of the bid has been introduced in favour of any bid submitted by a community enterprise, in place of preferences for nat ionals. A person holding a procurement contract with a preference is not authorized to subcontract more than 40% of the total value to a non-community enterprise. Bidders who commit to..
+
+=== app/dist scan ===
+dist exists: True
+13 md files, 146 json files under dist
+SEMICOLON app/dist/data/docs/PROMPTS.md:332: PreToolUse:Bash hook error: [python3 ${CLAUDE_PROJECT_DIR}/.claude/hooks/reviews_only.py]: Blocked by the checker write guard: `touch` writes to charts/guard-te
+SEMICOLON app/dist/data/docs/PROMPTS.md:1319: - `reviews/wave1/T1.9.md`: the section 5 class links (upstream vs downstream and gross vs value added, Oct 15; the Tohoku reading, Oct 20; the Fort reading, Oct
+SEMICOLON app/dist/data/docs/PROMPTS.md:1391: - `reviews/wave1/T1.9.md`: the section 2 class links (informal sector and GDP, Sep 8; institutions preview, Sep 3; barriers beyond distance, for the LPI, Sep 3;
+SEMICOLON app/dist/data/docs/PROMPTS.md:1456: - `reviews/wave1/T1.9.md`: the section 1 class links (the world is not flat, Sep 3; what GDP leaves out, such as health, Sep 8; skills measured by education, Se
+SEMICOLON app/dist/data/docs/PROMPTS.md:1548: - `reviews/wave1/T1.9.md`: the section 5 class links (upstream vs downstream and gross vs value added, Oct 15; the Tohoku reading, Oct 20; the Fort reading, Oct
+SEMICOLON app/dist/data/docs/PROMPTS.md:1640: - `reviews/wave1/T1.9.md`: the section 2 class links (informal sector and GDP, Sep 8; institutions preview, Sep 3; barriers beyond distance, for the LPI, Sep 3;
+SEMICOLON app/dist/data/docs/PROMPTS.md:1724: - `reviews/wave1/T1.9.md`: the section 1 class links (the world is not flat, Sep 3; what GDP leaves out, such as health, Sep 8; skills measured by education, Se
+SEMICOLON app/dist/data/docs/PROMPTS.md:2033: - `reviews/wave1/T1.9.md`: section 9 class links (oil exporters' current account, Sep 8; endowment growth tilts production, Oct 1; Norway's oil-boom borrowing, 
+SEMICOLON app/dist/data/docs/PROMPTS.md:2145: - `reviews/wave1/T1.9.md`: section 9 class links (oil exporters' current account, Sep 8; endowment growth tilts production, Oct 1; Norway's oil-boom borrowing, 
+SEMICOLON app/dist/data/docs/PROMPTS.md:2949: NOV 18 RESTART: reassigned from Fable to Opus to save Fable for the review window, attempts reset. Resume from reviews/wave3/T3.4.md and the drafts already in c
+SEMICOLON app/dist/data/docs/PROMPTS.md:3632: - The X-id check must not flag ordinary text such as "X1" inside a data value or the rubric ids that `content/*.md` files are allowed to hold in cited chart ids
+SEMICOLON app/dist/data/docs/PROMPTS.md:4270: Rules: write only under `reviews/` (scratch in reviews/wave5/scratch/). Put candidate AI-check entries in `reviews/ai-checks/T5.1.md`. Run Python as `.venv/bin/
+SEMICOLON app/dist/data/docs/PROMPTS.md:4400: | s3-concentration-table peer ranks (CIV, GHA, MLI) | of 212; Ghana imports 181 | of 208; Ghana imports 180 |
+SEMICOLON app/dist/data/docs/PROMPTS.md:4401: Where it appears: s3-concentration-table, s3-partner-hhi-exports, s3-partner-hhi-imports; content/s3.md lines 79, 81, 83; analysis/s3/takeaways.md lines 11, 28,
+SEMICOLON app/dist/data/docs/PROMPTS.md:4480: Where it appears: rank fields, notes and takeaways of s9-current-account, s9-debt, s9-growth-split and s9-inflation-gap; s9-what-to-watch (debt row); content/s9
+SEMICOLON app/dist/data/docs/PROMPTS.md:4502: - D1 (GTA named, IMF CR 19/28 p.8 para 8), D3 (keep both World Bank capacity quote and ANSD tonnes), D4 (19 and 28 months), D5 (verdict: no Dutch disease visibl
+SEMICOLON app/dist/data/docs/PROMPTS.md:4615: | s3-concentration-table peer ranks (CIV, GHA, MLI) | of 212; Ghana imports 181 | of 208; Ghana imports 180 |
+SEMICOLON app/dist/data/docs/PROMPTS.md:4616: Where it appears: s3-concentration-table, s3-partner-hhi-exports, s3-partner-hhi-imports; content/s3.md lines 79, 81, 83; analysis/s3/takeaways.md lines 11, 28,
+SEMICOLON app/dist/data/docs/PROMPTS.md:4697: Where it appears: rank fields, notes and takeaways of s9-current-account, s9-debt, s9-growth-split and s9-inflation-gap; s9-what-to-watch (debt row); content/s9
+SEMICOLON app/dist/data/docs/PROMPTS.md:4719: - D1 (GTA named, IMF CR 19/28 p.8 para 8), D3 (keep both World Bank capacity quote and ANSD tonnes), D4 (19 and 28 months), D5 (verdict: no Dutch disease visibl
+SEMICOLON app/dist/data/docs/PROMPTS.md:4775: | Abundance ratios (48 values, 2 decimals) | e.g. Sub-Saharan Africa 4.04, Côte d'Ivoire 2.85, Ghana 2.74, Mali 5.41, Senegal 4.54 | 4.01, 2.84, 2.73, 5.38, 4.5
+SEMICOLON app/dist/data/docs/PROMPTS.md:4777: Where it appears: s4-top5-rca, s4-endowments-table, s4-capital-per-worker, s4-abundance-ratios; content/home.md lines 72 and 74 (NOT yours, F-20261125-6 does ho
+SEMICOLON app/dist/data/docs/PROMPTS.md:4781: Section 3 item 10 (s4 part): s4-fuel-share draws 9 peer points as gaps where BACI shows exports with 0.0% fuel (Guinea-Bissau 2007, 2008, 2016, 2017, 2023, 2024
+SEMICOLON app/dist/data/docs/PROMPTS.md:4932: **reviews/ai-checks/T5.3.md candidate.** The app's table styling (page-text tables and the "Show the numbers as a table" views inside chart cards) puts tables w
+SEMICOLON app/dist/data/docs/PROMPTS.md:4946: - F-20261125-2 (section-analyst) edits analysis/s4/, charts/s4-*, content/s4.md, content/s5.md. F-20261125-4 (section-analyst) edits analysis/s7/, analysis/s1/,
+SEMICOLON app/dist/data/docs/PROMPTS.md:5111: "+2 (depth, row 6.3): answer 'FDI stock by sector' with more than one year of flows. Today content/s6.md section 6.3 opens with 'Partly answered' and charts/s6-
+SEMICOLON app/dist/data/docs/PROMPTS.md:5225: What F-20261125-5 found: the Methods page data dictionary (built from data/MANIFEST.csv at each app build) shows MANIFEST text verbatim. 3 semicolons are visibl
+SEMICOLON app/dist/data/docs/PROMPTS.md:5231: Split from F-20261125-5 (T5.3 fix round 1). The MIME string csv;version=2.0.0 in notes can be described in words (for example SDMX-CSV 2.0) instead of quoted. B
+SEMICOLON app/dist/data/docs/PROMPTS.md:5519: Added Nov 25 19:19 by the orchestrator from F-20261125-14: the app draws bars without value labels, so Indonesia's reported zero looks exactly like a missing ba
+SEMICOLON app/dist/data/docs/PROMPTS.md:5641: Added Nov 25 19:19 by the orchestrator from F-20261125-14: the app draws bars without value labels, so Indonesia's reported zero looks exactly like a missing ba
+SEMICOLON app/dist/data/docs/PROMPTS.md:5819: Added Nov 25 22:30 by the orchestrator from F-20261125-16. Fix in app/ only (likely app/src/lib/figure.ts margins or title wrapping). **Do not edit analysis/, c
+md files with em dash: 0, md lines with semicolon: 31
+gravity.md: dist copy identical to content/ -> True
+s9.md: dist copy identical to content/ -> True
+s2.md: dist copy identical to content/ -> True
+s6.md: dist copy identical to content/ -> True
+s7.md: dist copy identical to content/ -> True
+s3.md: dist copy identical to content/ -> True
+home.md: dist copy identical to content/ -> True
+s4.md: dist copy identical to content/ -> True
+s1.md: dist copy identical to content/ -> True
+s5.md: dist copy identical to content/ -> True
+DONE

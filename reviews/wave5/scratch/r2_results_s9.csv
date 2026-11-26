@@ -1,0 +1,26 @@
+where,what,shown,derived,raw,match,note
+s9-inflation-gap/s9,IMF inflation 2025 and 2024; ranks,1.4 (46 of 194; 11 of 47); 0.8 (16 of 194; 2 of 47),same,data/raw/imf/datamapper/imf_datamapper_PCPIPCH.json,match,N = WB economies with a value; UVK/WBG mapped
+s9-growth-split/s9,IMF growth 2025; ranks; 2024,6.7 (21 of 194; 8 of 47); 6.5,same,imf_datamapper_NGDP_RPCH.json,match,
+s9-growth-split/s9,non-oil growth 2024; 2025; 2015-2019 avg; SSA rank,3.0; 2.2; 6.2; 34 of 43,3.01; 2.23; 6.19; 34 of 43,imf_datamapper_NGDPXO_RPCH.json,match,
+s9-debt/s9,IMF debt 2025 / 2023 / 2024 / 2019; ranks; peers,127.7 (182 of 191; 45 of 46); 120.6 (180 of 191; 43 of 46); 136.1; 80; CIV 57.1 GHA 48.8 MLI 40.3,same,imf_datamapper_GGXWDG_NGDP.json,match,rise 48.2 points
+s9-current-account/s9,IMF CA 2023 / 2024 / 2025; ranks,-19.8 (184 of 193; 46 of 47); -11.5; -1.2 (95 of 193; 15 of 47),same,imf_datamapper_BCA_NGDPD.json,match,
+s9-current-account,exports % GDP; terms of trade; net FDI,22.8 to 32.4; 93 to 121; 15.4 to 3.3,22.81 to 32.45; 93.06 to 120.60; 15.37 to 3.31,BX_GDP / TTT / BFD_GDP json,match,32.448 -> 32.4
+s9-current-account,BCEAO CA % GDP 2019-2024; primary income % GDP 2023 2024,-8.1 -10.9 -12.1 -19.9 -19.8 -11.3; -3.7 -5.5,same; -690.1/18619.5 and -1096.8/19893.0,data/raw/bceao/ocr_bop2024/page_21.txt (Tableau 1),match,
+s9-current-account/s9-debt/s9-growth-split,World Bank MPO April 2026 values and quote,CA -12.5 -5.5 -6.2; debt 111.0 122.7 118.9; growth 6.1 (2024) 2.2 (2026),same,data/raw/worldbank/docs/WB_MPO_Senegal_April2026.pdf p.2,match,
+s9-fiscal-balance,revenue ex grants 2023 2025; balance 2024 2025,19.7; 20.3; -13.7; -6.4,19.72; 20.31; -13.70; -6.40,GGRXG_GDP / GGXCNL_NGDP json,match,
+s9-fiscal-balance,IMF 2019 hydrocarbon revenue plan,0.5 (2022); 0.9 (2023); 1.6; about 1.5 over 25 y; around 3 at 2030 peak,same,data/raw/imf/country-reports/CR19-28 p.12 Table 3 and p.22,match,
+s9-rer-under-peg,REER change; rank; NEER change; REER 2025,+8.2; 25 of 42; 13.3; 101.1,8.217; 25 of 42; 13.301; 101.09,EREER / ENEER json,match,
+s9-rer-under-peg,bilateral RER vs EA 2023 2025 change; vs France 2025 change,100.1; 97.7; -2.4; 106.5; +0.3,100.10; 97.71; -2.39; 106.548; +0.34,data/raw/worldbank/wdi_FP.CPI.TOTL(.ZG)_2000-2025.json,match,
+s9-inflation-gap,48 gap points; SEN 1.5 vs EA 2.5 2025; gap -1.5 / -1.0,as shown,1.46 vs 2.47; -1.45 / -1.01,wdi_FP.CPI.TOTL.ZG_2000-2025.json,match,
+s9-sector-shares,48 points; manuf 17.0 14.5 13.2; services 49.6 to 46.3; agri 14.3 17.4 17.1,as shown,17.04 14.54 13.20; 49.59 to 46.33; 14.28 17.41 17.08,wdi_NV.*_2000-2025.json,match,
+s9-waemu-inflation,32 values; SEN 1.4 vs 0.0 rank 7 of 8; Sep 2026 1.0 vs 1.9 rank 2 of 8,as shown,identical,data/raw/bceao/BCEAO_Bulletin_mensuel_statistiques_Septembre_2026.pdf p.60,match,
+s9-monthly-ramp/tonnes,212 monthly points vs clean; text numbers,117.5 bn 333 kt Sep 2024; LNG May 2025 9.0 bn 36 kt; 36 to 303; 28.3; 34.5; 5.1 m t; 4.29 m t +13.1; 1.4 m t; 10.7; 8.4,117.459 333.141 kt; 9.004 35.721 kt; 36.253 to 303.079; 28.32; 34.54; 5.120; 4.288 +13.13; 1.421; 10.70; 8.38,data/clean/ansd_bmsce_monthly.csv; raw spot checks bmsce_2025_09.pdf p.13-16 and bmsce_2026_05.pdf p.13-14,match,
+s9-export-mix,BACI bars 2019-2024 (42 points); 0.4 / 13.6 / 13.5; HS2711 butane >= 98.7,as shown,identical; 0.41 / 13.62 / 13.45; min 98.72 (2020),data/clean/trade_sen_hs6.parquet (BACI raw zip not on Mac),match (vs clean),
+s9-export-mix,2025 Comtrade bars; total; shares; non-oil 2023-2025; 2024 BACI vs Comtrade,10.0 bn; 28.5; 26.4; 4.2 4.3 5.7; 6.83 vs 6.31,9.974; 28.47; 26.37; 4.18 4.26 5.67; 6.828 vs 6.310,data/raw/comtrade/T1.2_comtrade_preview_SEN_2023-2025_*.json,match,non-oil = total minus HS 2709-2711
+s9-oil-destinations,crude 2024 shares and bars; fish shares and bars,63.5 27.6 0.7 9.4 8.3; 40.2 38.5 23.9,63.49 27.62 0.71 9.42 8.32; 40.17 38.52 23.90,trade_sen_hs6.parquet,match (vs clean),
+s9-oil-destinations,BCEAO China share of crude volume,65.0,65.0,BCEAO 2024 report p.30,match,
+s9-timeline,first oil 11 Jun 2024; GTA 31 Dec 2024; 864 bn and 775 bn; partners,as shown,found p.25,BCEAO 2024 report,match,
+s9-timeline,2014 SNE; 2016 gas; owners Cairn 40 Woodside 35 FAR 15 Petrosen 10 / Kosmos 30 BP 60 Petrosen 10,as shown,found p.5 and p.8,CR19-28,match,
+s9-timeline,2022 law: at least 10% to intergenerational fund,10,10,CR23-250 p.54,match,
+s9-timeline,peg 655.957 since 1 Jan 1999,655.957,655.957,data/raw/bceao/t17_bceao_histoire-du-franc-cfa_2026-11-07.html,match,
+s9-debt/s9-timeline,IMF PR 25/282 74.4 -> 111.0; 118.8 end-2024,as shown,same,data/raw/imf/press/pr25282_2025-08-26_staff-visit-senegal.html,match,
