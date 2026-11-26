@@ -1,0 +1,59 @@
+npm --prefix app run test:render, F-20261125-16, Wed Nov 25 2026 (lines copied from the run logs)
+
+RUN 1 (zero fixtures and checks added, dash check not yet fixed): 464/465 checks passed
+  The 46 zero checks below all passed. The one failure, not from this change:
+  FAIL  /fdi: events, preliminary marks, ranks, pending notes, months, guide lines and dashes all drawn
+        got: s6-inflows-gdp: Benin, 2025 preliminary not dot | s6-inflows-gdp: Burkina Faso, 2025 preliminary not dot | ... (11 peers each in s6-inflows-gdp, s6-inward-stock-gdp, s6-outflows-gdp, s6-outward-stock-gdp)
+  Cause: commit 79070e4 (18:34, F-20261125-8) added a "2025 preliminary" series for every economy to those charts.
+  Peers the switcher hides by default have no trace, and the check expected every dashed series in the file to be drawn.
+
+RUN 2 (dash check limited to the series the default view draws, from the test's own expectedSwitcher()): 465/465 checks passed, exit 0
+
+162:PASS  zero (desktop): fixture-zero-bar is drawn vertical
+163:PASS  zero (desktop): fixture-zero-bar: every bar of exactly 0 has a "0" at the axis, no null or other bar has one
+164:PASS  zero (desktop): fixture-zero-bar: the "0" labels use the tick label size (12px)
+165:PASS  zero (desktop): fixture-zero-bar: grouped bars get no key line for zeros
+166:PASS  zero (desktop): fixture-zero-bar: the table shows 0 as "0" and a missing value as "n/a"
+167:PASS  zero (desktop): fixture-zero-hbar is drawn horizontal
+168:PASS  zero (desktop): fixture-zero-hbar: every bar of exactly 0 has a "0" at the axis, no null or other bar has one
+169:PASS  zero (desktop): fixture-zero-hbar: the "0" labels use the tick label size (12px)
+170:PASS  zero (desktop): fixture-zero-hbar: grouped bars get no key line for zeros
+171:PASS  zero (desktop): fixture-zero-hbar: the table shows 0 as "0" and a missing value as "n/a"
+172:PASS  zero (desktop): stacked bars draw no label inside the stack
+173:PASS  zero (desktop): stacked bars name their zeros in the key (not the missing value)
+174:PASS  zero (desktop): stacked table shows 0 as "0" and a missing value as "n/a"
+175:PASS  zero (desktop): line keeps every 0 as 0 and every null as a gap (no connected gaps)
+176:PASS  zero (desktop): line draws a dot at a lone value (Senegal 2005) and at a lone 0 (Côte d'Ivoire 2004), plus the end points
+177:PASS  zero (desktop): the lone 0 is drawn at zero
+178:PASS  zero (desktop): line table shows 0 as "0" and a missing value as "n/a"
+179:PASS  zero (desktop): a bar chart without a 0 gets no labels or label settings
+180:PASS  zero (desktop): tooltip lists a 0 bar as "0" and leaves the null bar out
+181:PASS  zero (desktop): tooltip, the other way round
+182:PASS  zero (desktop): horizontal bars, tooltip lists the 0 and leaves the null out
+183:PASS  zero (desktop): stacked bars, tooltip lists the 0 part and leaves the null part out
+184:PASS  zero (desktop): line tooltip lists a 0 and leaves the gap out
+185:PASS  zero (desktop): a stacked chart without a 0 gets no key line and no labels
+186:PASS  zero (desktop): no console errors
+187:PASS  zero (phone): fixture-zero-bar is drawn vertical
+188:PASS  zero (phone): fixture-zero-bar: every bar of exactly 0 has a "0" at the axis, no null or other bar has one
+189:PASS  zero (phone): fixture-zero-bar: the "0" labels use the tick label size (11px)
+190:PASS  zero (phone): fixture-zero-bar: grouped bars get no key line for zeros
+191:PASS  zero (phone): fixture-zero-bar: the table shows 0 as "0" and a missing value as "n/a"
+192:PASS  zero (phone): fixture-zero-hbar is drawn horizontal
+193:PASS  zero (phone): fixture-zero-hbar: every bar of exactly 0 has a "0" at the axis, no null or other bar has one
+194:PASS  zero (phone): fixture-zero-hbar: the "0" labels use the tick label size (11px)
+195:PASS  zero (phone): fixture-zero-hbar: grouped bars get no key line for zeros
+196:PASS  zero (phone): fixture-zero-hbar: the table shows 0 as "0" and a missing value as "n/a"
+197:PASS  zero (phone): stacked bars draw no label inside the stack
+198:PASS  zero (phone): stacked bars name their zeros in the key (not the missing value)
+199:PASS  zero (phone): stacked table shows 0 as "0" and a missing value as "n/a"
+200:PASS  zero (phone): line keeps every 0 as 0 and every null as a gap (no connected gaps)
+201:PASS  zero (phone): line draws a dot at a lone value (Senegal 2005) and at a lone 0 (Côte d'Ivoire 2004), plus the end points
+202:PASS  zero (phone): the lone 0 is drawn at zero
+203:PASS  zero (phone): line table shows 0 as "0" and a missing value as "n/a"
+204:PASS  zero (phone): a bar chart without a 0 gets no labels or label settings
+205:PASS  zero (phone): no sideways scrolling on the FDI page with the zero fixtures
+206:PASS  zero (phone): a stacked chart without a 0 gets no key line and no labels
+207:PASS  zero (phone): no console errors
+334:PASS  /fdi: events, preliminary marks, ranks, pending notes, months, guide lines and dashes all drawn
+480:465/465 checks passed. Screenshots: test-output/

@@ -1,0 +1,141 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>F-20261125-16 zero-bar design harness (scratch, not part of the site)</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #f7f6f2; margin: 0; padding: 12px; }
+  .case { background: #fff; margin: 0 0 14px; padding: 6px; display: inline-block; vertical-align: top; }
+  .case h4 { margin: 2px 4px 4px; font-size: 13px; font-weight: 600; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="file:///Users/caydenkhullar/Projects/ec391-senegal-app/app/node_modules/plotly.js-dist-min/plotly.min.js"></script>
+<script>
+// Mimics app/src/lib/figure.ts settings (baseLayout, axis, bar traces), so the
+// candidate zero markers can be judged by eye. Invented values only.
+const INK = { primary: '#1b1b19', secondary: '#4a4945', muted: '#5f5e59', grid: '#e6e5df', axis: '#c3c2b7', surface: '#ffffff' }
+const FONT = 'system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif'
+const BLUE = '#2a78d6', ORANGE = '#eb6834', AQUA = '#1baf7a'
+
+function axis(title, o) {
+  const ax = {
+    title: { text: title, font: { size: o.narrow ? 12 : 13, color: INK.secondary }, standoff: 8 },
+    automargin: true, fixedrange: true, showgrid: !!o.grid, gridcolor: INK.grid, gridwidth: 1,
+    showline: true, linecolor: INK.axis, linewidth: 1, zeroline: !!o.numeric, zerolinecolor: '#a9a89f', zerolinewidth: 1,
+    ticks: 'outside', tickcolor: INK.axis, ticklen: 4, tickfont: { size: o.narrow ? 11 : 12, color: INK.muted },
+  }
+  if (o.category) ax.type = 'category'
+  else if (o.numeric) ax.separatethousands = true
+  if (o.reversed) ax.autorange = 'reversed'
+  return ax
+}
+function layoutFor(narrow, horizontal, stacked) {
+  const cat = horizontal ? axis('Category', { narrow, category: true, reversed: true }) : axis('Category', { narrow, category: true })
+  const val = axis('Value, units', { narrow, grid: true, numeric: true })
+  return {
+    font: { family: FONT, size: narrow ? 12 : 13, color: INK.primary },
+    paper_bgcolor: '#fff', plot_bgcolor: '#fff', margin: { l: 8, r: 12, t: 8, b: 8, pad: 0 }, dragmode: false,
+    showlegend: true, legend: { orientation: 'h', x: 0, y: 1.02, yanchor: 'bottom', font: { size: 12, color: INK.secondary } },
+    barmode: stacked ? 'stack' : 'group', bargap: 0.35, bargroupgap: 0.08, barcornerradius: 3,
+    hovermode: horizontal ? 'y unified' : 'x unified',
+    xaxis: horizontal ? val : cat, yaxis: horizontal ? cat : val,
+  }
+}
+const fmt = (v) => (v === null ? 'n/a' : v === 0 ? '0' : v.toLocaleString('en-US', { maximumFractionDigits: 2 }))
+
+// Candidate marker: a "0" label at the base of a zero bar (Plotly bar text).
+function zeroLabel(trace, ys, narrow, opts = {}) {
+  if (!ys.some((v) => v === 0)) return trace
+  return Object.assign(trace, {
+    text: ys.map((v) => (v === 0 ? '0' : '')),
+    textposition: ys.map((v) => (v === 0 ? 'outside' : 'none')),
+    constraintext: 'none',
+    textangle: 0,
+    outsidetextfont: { family: FONT, size: narrow ? 11 : 12, color: INK.secondary },
+    insidetextfont: { family: FONT, size: narrow ? 11 : 12, color: opts.insideColor ?? INK.secondary },
+    cliponaxis: false,
+  })
+}
+// Candidate marker: Plotly's own zero-bar outline, only on zero bars.
+function zeroStub(trace, ys, color, base) {
+  if (!ys.some((v) => v === 0)) return trace
+  trace.marker.line = {
+    color: ys.map((v) => (v === 0 ? color : base.color)),
+    width: ys.map((v) => (v === 0 ? 3 : base.width)),
+  }
+  return trace
+}
+
+function barTrace(name, xs, ys, color, horizontal, stacked) {
+  return {
+    type: 'bar', orientation: horizontal ? 'h' : 'v', name,
+    x: horizontal ? ys : xs, y: horizontal ? xs : ys,
+    marker: { color, line: { color: INK.surface, width: stacked ? 1.5 : 0 } },
+    customdata: ys.map(fmt), hovertemplate: `<b>%{customdata}</b>  ${name}<extra></extra>`,
+  }
+}
+
+const CASES = []
+function add(title, narrow, build) { CASES.push({ title, narrow, build }) }
+
+const cats = ['United Kingdom', 'Australia', 'France', 'Indonesia', 'Portugal', 'Spain']
+const a = [2405, 2075, 1818, 144, null, 33.5]
+const b = [null, 0.62, 3119, 0, 137, 147]
+for (const narrow of [false, true]) {
+  for (const mark of ['none', 'label', 'stub', 'label+stub']) {
+    add(`horizontal grouped, ${mark}${narrow ? ', phone' : ''}`, narrow, () => {
+      const t1 = barTrace("Own report", cats, a, BLUE, true, false)
+      const t2 = barTrace("Partners' reports", cats, b, ORANGE, true, false)
+      if (mark.includes('label')) { zeroLabel(t1, a, narrow); zeroLabel(t2, b, narrow) }
+      if (mark.includes('stub')) { zeroStub(t1, a, BLUE, { color: INK.surface, width: 0 }); zeroStub(t2, b, ORANGE, { color: INK.surface, width: 0 }) }
+      return { data: [t1, t2], layout: layoutFor(narrow, true, false), height: 420 }
+    })
+  }
+}
+const yrs = ['Cat A', 'Cat B', 'Cat C', 'Cat D', 'Cat E']
+const v1 = [5, 0, 3, null, 4]
+const v2 = [2, 4, 0, 1, -2]
+for (const narrow of [false, true]) {
+  add(`vertical grouped with negatives, label${narrow ? ', phone' : ''}`, narrow, () => {
+    const t1 = zeroLabel(barTrace('Series one', yrs, v1, BLUE, false, false), v1, narrow)
+    const t2 = zeroLabel(barTrace('Series two', yrs, v2, ORANGE, false, false), v2, narrow)
+    return { data: [t1, t2], layout: layoutFor(narrow, false, false), height: narrow ? 330 : 400 }
+  })
+  const p1 = [5, 0, 3, null, 4]
+  const p2 = [2, 4, 0, 1, 0.01]
+  add(`vertical grouped all positive, label${narrow ? ', phone' : ''}`, narrow, () => {
+    const t1 = zeroLabel(barTrace('Series one', yrs, p1, BLUE, false, false), p1, narrow)
+    const t2 = zeroLabel(barTrace('Series two', yrs, p2, ORANGE, false, false), p2, narrow)
+    return { data: [t1, t2], layout: layoutFor(narrow, false, false), height: narrow ? 330 : 400 }
+  })
+  const s1 = [3, 3, 3, 3, 3]
+  const s2 = [null, 0, 2, 0, 1]
+  const s3 = [2, 2, 0, 2, null]
+  add(`stacked, label (middle zero goes inside)${narrow ? ', phone' : ''}`, narrow, () => {
+    const t1 = zeroLabel(barTrace('Part one', yrs, s1, BLUE, false, true), s1, narrow)
+    const t2 = zeroLabel(barTrace('Part two', yrs, s2, ORANGE, false, true), s2, narrow)
+    const t3 = zeroLabel(barTrace('Part three', yrs, s3, AQUA, false, true), s3, narrow)
+    return { data: [t1, t2, t3], layout: layoutFor(narrow, false, true), height: narrow ? 330 : 400 }
+  })
+}
+
+const root = document.getElementById('root')
+CASES.forEach((c, i) => {
+  const box = document.createElement('div')
+  box.className = 'case'
+  box.id = `case-${i}`
+  box.style.width = c.narrow ? '358px' : '760px'
+  box.innerHTML = `<h4>${c.title}</h4><div class="plot"></div>`
+  root.appendChild(box)
+  const f = c.build()
+  const el = box.querySelector('.plot')
+  el.style.height = `${f.height}px`
+  Plotly.newPlot(el, f.data, f.layout, { displayModeBar: false, responsive: false, staticPlot: false })
+})
+window.CASE_TITLES = CASES.map((c) => c.title)
+window.HARNESS_READY = true
+</script>
+</body>
+</html>

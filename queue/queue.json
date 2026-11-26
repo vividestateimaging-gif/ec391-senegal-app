@@ -402,7 +402,9 @@
     "F-20261125-14",
     "F-20261125-15",
     "F-20261125-16",
-    "F-20261125-17"
+    "F-20261125-17",
+    "F-20261125-18",
+    "F-20261125-19"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.1",
@@ -443,7 +445,9 @@
     "F-20261125-14",
     "F-20261125-15",
     "F-20261125-16",
-    "F-20261125-17"
+    "F-20261125-17",
+    "F-20261125-18",
+    "F-20261125-19"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.2",
@@ -484,7 +488,9 @@
     "F-20261125-14",
     "F-20261125-15",
     "F-20261125-16",
-    "F-20261125-17"
+    "F-20261125-17",
+    "F-20261125-18",
+    "F-20261125-19"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.3",
@@ -510,7 +516,7 @@
    "done_when": "Zero number mismatches, zero failed claims, grader 90+ on the 80% it can see. Max 3 fix rounds, then needs_human with reviews/gate3-questions.md",
    "status": "todo",
    "attempts": 0,
-   "notes": "Fix rounds: 1. Round 1 started Nov 25 from T5.1 (185 mismatches, 3 ranking bugs M1 to M3), T5.2 (3 wrong claims, 1 against D17(c)) and T5.3 (88 of 100 on the visible 80%). Fix tasks: F-20261124-2 (widened) and F-20261125-1 to -8. T5.1 to T5.3 re-run after them. Nov 25 18:50: F-20261125-12 to -14 added (IMF zeros, and the old net-FDI shares on s7 and home, both from F-20261125-8). T5.1 to T5.3 now wait on them too."
+   "notes": "Fix rounds: 1. Round 1 started Nov 25 from T5.1 (185 mismatches, 3 ranking bugs M1 to M3), T5.2 (3 wrong claims, 1 against D17(c)) and T5.3 (88 of 100 on the visible 80%). Fix tasks: F-20261124-2 (widened) and F-20261125-1 to -8. T5.1 to T5.3 re-run after them. Nov 25 18:50: F-20261125-12 to -14 added (IMF zeros, and the old net-FDI shares on s7 and home, both from F-20261125-8). T5.1 to T5.3 now wait on them too. Nov 25 22:30: F-20261125-16 and -17 done. F-20261125-18 (s6 note wording after the app's zero labels) and -19 (phone axis titles) added. T5.1 to T5.3 now wait on them too. Still fix round 1."
   },
   {
    "id": "G3-REVIEW",
@@ -1107,9 +1113,9 @@
    "not_before": null,
    "workflow_ref": "reviews/fix/F-20261125-14.md (For the orchestrator)",
    "done_when": "a chart value of exactly 0 is visibly different from a missing value on screen in bar charts (for example a thin marker or a '0' label at the axis) and stays a point at zero in line charts, checked on s6-stock-by-source (Indonesia, partners' view 2024) and s6-stock-source-trend (Australia 2011 and 2012), missing values (null) still draw nothing, no chart JSON, analysis or content file changed, npm run build passes, validator passes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 25 19:19 by the orchestrator from F-20261125-14: the app draws bars without value labels, so Indonesia's reported zero looks exactly like a missing bar. The s6 notes already explain it in words. Fix in app/src/lib/figure.ts (or wherever bar traces are built), for every chart, not just s6. Do not edit analysis/, charts/, content/, data/ or scripts/. F-20261125-17 (section 4) may run in the same round. Keep a progress file at reviews/fix/F-20261125-16.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-16.md."
+   "status": "done",
+   "attempts": 2,
+   "notes": "Done Wed Nov 25 (attempt 2, resumed). A grouped bar of exactly 0 (vertical or horizontal) gets a small '0' label at its base. Stacked bars name their zeros in the key under the chart (s9-monthly-ramp: LNG is 0 in Jan to Apr 2025). Null still draws nothing. Line zeros stay points at zero. Extra fix: a line value with a gap on each side drew nothing (France, UK, Australia, Not specified 2014 in s6-stock-source-trend, CIV 2003 in s6-outward-stock-gdp), now gets a dot. Agent: figure dump before and after, 278 of 296 chart views identical, the 18 changed are the 9 intended charts. render test 465/465 (4 zero fixtures, 46 new checks), one old check narrowed to the default-visible series after the 18:34 s6 '2025 preliminary' series. Orchestrator checks: validator 143/143, npm run build passes, find_internal_ids clean, changes only under app/ and reviews/. Open: s6-stock-by-source note still says a zero shows no bar (F-20261125-18), phone axis title cut off on horizontal bars (F-20261125-19, was already so), phone '0' labels on s6-greenfield-ma overlap by about 1.6 px (left as is). Needs a redeploy to show live. 2 AI-CHECK candidates in reviews/ai-checks/F-20261125-16.md. EARLIER NOTES: Added Nov 25 19:19 by the orchestrator from F-20261125-14: the app draws bars without value labels, so Indonesia's reported zero looks exactly like a missing bar. The s6 notes already explain it in words. Fix in app/src/lib/figure.ts (or wherever bar traces are built), for every chart, not just s6. Do not edit analysis/, charts/, content/, data/ or scripts/. F-20261125-17 (section 4) may run in the same round. Keep a progress file at reviews/fix/F-20261125-16.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-16.md. Nov 25 19:31 round cut off by the usage limit: resume from progress file."
   },
   {
    "id": "F-20261125-17",
@@ -1122,9 +1128,39 @@
    "not_before": null,
    "workflow_ref": "reviews/verify-report.md (s4-fuel-share row, line 235, and check row 896)",
    "done_when": "the 9 points where BACI shows exports with zero fuel (GNB 2007, 2008, 2016, 2017, 2023 and the rest listed in verify-report row 896) are 0.0 in s4-fuel-share, not gaps, true gaps (no exports) stay null, the note says which, analysis/s4/run_all.py (or the s4 build) byte-identical twice, s4 check_numbers passes with a check that re-derives the zeros, check_content.py and check_cited_numbers.py s4 pass, find_internal_ids.py clean, validator passes",
+   "status": "done",
+   "attempts": 2,
+   "notes": "Done Wed Nov 25 (attempt 2, resumed). The fix was already in HEAD (04961f6, F-20261125-2 goal line 'Draw 0.0% fuel shares as zeros in s4-fuel-share (item 10)'), so this was verification plus the second-way check. Cause: BACI lists only positive flows, the old rca.py built the fuel series from HS 27 rows, so no row became NaN. verify_outputs.py now re-derives all 374 points, the 9 zeros and the gaps from data/clean without rca.py (section 4 has no check_numbers.py, the notes allowed this). 0 true gaps exist. Negative tests 17 of 17. No chart, result, takeaway or page file changed. run_all byte-identical twice and equal to HEAD. Orchestrator checks: verify_outputs.py passes (9 zeros listed), validator 143/143, only analysis/s4/verify_outputs.py changed outside reviews/. Agent: check_content s4 clean, check_cited_numbers s4/s3/s5 0 misses. 2 AI-CHECK candidates in reviews/ai-checks/F-20261125-17.md (queued as open though already fixed, attempt 1 claimed a file it had not written). EARLIER NOTES: Added Nov 25 19:19 by the orchestrator: the T5.1 verify report's only open s4 observation, not queued before. First check why rca.py writes 0.0 as a gap (for example a log axis, or a divide that drops zeros). If a zero cannot be drawn for a good reason, say so in the note instead. Do not edit scripts/, app/, data/ or other sections. F-20261125-16 (app-builder) may run in the same round. Keep a progress file at reviews/fix/F-20261125-17.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-17.md. Nov 25 19:31 round cut off by the usage limit: resume from progress file."
+  },
+  {
+   "id": "F-20261125-18",
+   "title": "Section 6: s6-stock-by-source note says a zero shows no bar (the site now shows '0')",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "opus",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "reviews/fix/F-20261125-16.md (final report, item 4)",
+   "done_when": "the s6-stock-by-source note no longer says a zero shows no bar and says in plain words that a reported zero shows as '0' and a gap means not listed, analysis/s6/sources.py and check_numbers.py agree with it, no other s6 note, takeaway or content/s6.md line says a zero is invisible, analysis/s6/run_all.py byte-identical twice, s6 check_numbers 0 failed, check_content.py s6 and check_cited_numbers.py s6 pass, find_internal_ids.py clean, validator passes",
    "status": "todo",
    "attempts": 0,
-   "notes": "Added Nov 25 19:19 by the orchestrator: the T5.1 verify report's only open s4 observation, not queued before. First check why rca.py writes 0.0 as a gap (for example a log axis, or a divide that drops zeros). If a zero cannot be drawn for a good reason, say so in the note instead. Do not edit scripts/, app/, data/ or other sections. F-20261125-16 (app-builder) may run in the same round. Keep a progress file at reviews/fix/F-20261125-17.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-17.md."
+   "notes": "Added Nov 25 22:30 by the orchestrator from F-20261125-16: the app now labels a grouped bar of exactly 0 with '0' at its base (stacked bars name zeros in the key), so the note text 'A figure of zero shows no bar either' (analysis/s6/sources.py line 299, checked in analysis/s6/check_numbers.py line 243) is now wrong on screen. Change the wording only, no number changes. Also search s6 notes, takeaways and content/s6.md for any other line that says a zero is invisible. Do not edit app/, scripts/, data/ or other sections. F-20261125-19 (app-builder) may run in the same round. Keep a progress file at reviews/fix/F-20261125-18.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-18.md."
+  },
+  {
+   "id": "F-20261125-19",
+   "title": "App: value-axis title of horizontal bar charts cut off on phones",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "app-builder",
+   "model": "opus",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "reviews/fix/F-20261125-16.md (final report, item 3)",
+   "done_when": "at phone width the value-axis title of every horizontal bar chart is fully visible (wrapped or shortened from the chart's own axis text, never typed), checked by screenshots at phone size on the worst cases (for example s6-stock-by-source), desktop figures unchanged, npm run build and npm run test:render pass, validator passes, no chart JSON, analysis, content or data file changed",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 25 22:30 by the orchestrator from F-20261125-16: on phones the value-axis title of horizontal bar charts with long category names runs off the edge ('Inward FDI position, million current U'). It was like that before F-20261125-16. The Units line under the chart still gives the unit. Fix in app/ only (likely app/src/lib/figure.ts margins or title wrapping). Do not edit analysis/, charts/, content/, data/ or scripts/. Do not deploy. F-20261125-18 (section 6) may run in the same round. Keep a progress file at reviews/fix/F-20261125-19.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261125-19.md."
   }
  ]
 }

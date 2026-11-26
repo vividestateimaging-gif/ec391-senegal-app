@@ -689,3 +689,33 @@
   - New tasks: F-20261125-16 (app-builder, opus, make zero values visible in bar charts, from F-20261125-14) and F-20261125-17 (section-analyst, fable, draw the 9 zero fuel shares in s4-fuel-share as zeros, verify-report row 896, not queued before). T5.1 to T5.3 now also wait on both. 6 new AI-check candidates (3, 3).
   - Not queued: scripts/check_cited_numbers.py could skip numbers inside markdown link text (would clear the last s7 para 2.8 false lead). Low value, noted only.
   - Next round: F-20261125-16 and F-20261125-17. Then T5.1, T5.2 and T5.3.
+    
+    **New tasks for next round.** The three checkers now wait on both of these, and run after them.
+    - **F-20261125-16:** the site draws bars without value labels, so Indonesia's zero bar looks exactly like a missing one. The app needs a visible marker for zero.
+    - **F-20261125-17:** the section 4 fuel-share chart draws 9 zero values as gaps. The number checker flagged this earlier, but it was never queued.
+    
+    **Needs you** (I updated `queue/NEEDS-YOU.md`):
+    1. Redeploy with `vercel deploy --prod --yes`. The live site is still the Nov 21 build.
+    2. Do the poppler step for F-20261125-10, then leave a note in `inbox/`.
+    3. Write "Our take" on the AI-check candidates. This round added 6 more.
+    
+    Two commands were blocked because nobody can approve prompts during a round:
+    - Mine combined `cd app` with `git status`. I ran the same checks another way and nothing was lost.
+    - One agent used the full path to `.venv/bin/python`. It switched to the relative path.
+    
+    The prompt-log hook didn't report any errors.
+- 19:20 round 7 started
+  - 19:22 orchestrator entry (Wed Nov 25). Inbox empty, nothing left `running`. Ready: F-20261125-16 (app-builder, opus) and F-20261125-17 (section-analyst, fable), launched together (builders only, each told the other's files).
+    Both agents are running in the background: the app fix (F-20261125-16) and the section 4 fuel-share fix (F-20261125-17). No main tasks are ready this round, so I'll wait for them to finish, then run the checks, update the queue, NEEDS-YOU and the run log, and commit.
+    
+    You've hit your session limit · resets 10pm (America/Los_Angeles)
+- 19:31 usage limit, sleeping 151 min
+- 22:02 round 7 started
+- 22:03 orchestrator entry (Wed Nov 25). Inbox empty. F-20261125-16 and F-20261125-17 were still running (cut off 19:31 by the usage limit): reset to todo with "resume from progress file", then relaunched as attempt 2. No other task ready (T5.1 to T5.3 wait on both, F-20261125-11 waits on Cayden's F-20261125-10).
+  - F-20261125-16: done (attempt 2, resumed). Grouped bars of exactly 0 get a "0" label at the base, stacked bars name zeros in the key (s9-monthly-ramp), null still draws nothing, line zeros stay points. Extra fix: a line value with a gap on each side drew nothing (France, UK, Australia, Not specified 2014 in s6-stock-source-trend, CIV 2003 in s6-outward-stock-gdp), now gets a dot. Agent figure dump: 278 of 296 views identical, the 18 changed are the 9 intended charts. render test 465/465, one old check narrowed to default-visible series.
+  - F-20261125-17: done (attempt 2, resumed). The fix was already in HEAD (04961f6, F-20261125-2), so this was verification plus a second-way check in analysis/s4/verify_outputs.py (9 zeros, 0 gaps, 17 of 17 negative tests). No chart, result or page file changed, run_all byte-identical to HEAD.
+  - Orchestrator checks: validator 143/143, npm run build passes, find_internal_ids clean, s4 verify_outputs passes, changes only under app/, analysis/s4/verify_outputs.py and reviews/. Grep confirmed analysis/s6/sources.py line 299 still says "A figure of zero shows no bar either".
+  - New tasks: F-20261125-18 (section-analyst, opus, s6-stock-by-source note wording after the app's zero labels) and F-20261125-19 (app-builder, opus, phone value-axis title cut off on horizontal bars, already so before). T5.1 to T5.3 now also wait on both. 4 new AI-check candidates (2, 2).
+  - Not queued: phone "0" labels on s6-greenfield-ma overlap by about 1.6 px (agent: still readable). Orchestrator note: before queueing a verify item as open, grep reviews/fix/*.md for the item number, not only titles.
+  - My combined log, commit and push command was blocked by the permission guard (no approval surface), so I re-ran it as single steps. Nothing was lost.
+  - Next round: F-20261125-18 and F-20261125-19. Then T5.1, T5.2 and T5.3.

@@ -1,0 +1,73 @@
+chart views compared: 296
+identical (traces, layout, key, table, drawn text): 278
+chart file changed between the dumps (another agent, not compared): 0
+in one dump only: 0
+changed views: 18 (charts: s5-forwardness-sectors, s6-greenfield-ma, s6-outward-stock-gdp, s6-stock-by-source, s6-stock-source-trend, s7-cet-bands, s7-ntm-chapters, s9-monthly-ramp, s9-waemu-inflation)
+
+== /case-study desktop s9-monthly-ramp
+   key: None -> 'Liquefied natural gas is 0, not missing, in January to April 2025.'
+
+== /case-study desktop s9-waemu-inflation
+   data: [8].cliponaxis, [8].constraintext, [8].text, [8].textangle, [8].textfont, [8].textposition
+   drawn text: '...' differs; '0' labels before 1, after 2
+
+== /case-study phone s9-monthly-ramp
+   key: None -> 'Liquefied natural gas is 0, not missing, in January to April 2025.'
+
+== /case-study phone s9-waemu-inflation
+   data: [8].cliponaxis, [8].constraintext, [8].text, [8].textangle, [8].textfont, [8].textposition
+   drawn text: '...' differs; '0' labels before 1, after 2
+
+== /fdi desktop s6-greenfield-ma
+   data: [1].cliponaxis, [1].constraintext, [1].text, [1].textangle, [1].textfont, [1].textposition
+   drawn text: '...' differs; '0' labels before 1, after 17
+
+== /fdi desktop s6-outward-stock-gdp
+   data: [4].marker.line.width, [4].marker.size
+   layout: xaxis.range, yaxis.range
+
+== /fdi desktop s6-stock-by-source
+   data: [1].cliponaxis, [1].constraintext, [1].text, [1].textangle, [1].textfont, [1].textposition
+   drawn text: '...' differs; '0' labels before 1, after 2
+
+== /fdi desktop s6-stock-source-trend
+   data: [0].marker.line.width, [0].marker.size, [1].marker.line.width, [1].marker.size, [2].marker.line.width, [2].marker.size, [5].marker.line.width, [5].marker.size
+
+== /fdi phone s6-greenfield-ma
+   data: [1].cliponaxis, [1].constraintext, [1].text, [1].textangle, [1].textfont, [1].textposition
+   drawn text: '...' differs; '0' labels before 1, after 17
+
+== /fdi phone s6-outward-stock-gdp
+   data: [4].marker.line.width, [4].marker.size
+   layout: xaxis.range, yaxis.range
+
+== /fdi phone s6-stock-by-source
+   data: [1].cliponaxis, [1].constraintext, [1].text, [1].textangle, [1].textfont, [1].textposition
+   drawn text: '...' differs; '0' labels before 1, after 2
+
+== /fdi phone s6-stock-source-trend
+   data: [0].marker.line.width, [0].marker.size, [1].marker.line.width, [1].marker.size, [2].marker.line.width, [2].marker.size, [5].marker.line.width, [5].marker.size
+
+== /trade-policy desktop s7-cet-bands
+   data: [0].cliponaxis, [0].constraintext, [0].text, [0].textangle, [0].textfont, [0].textposition, [2].cliponaxis, [2].constraintext, [2].text, [2].textangle, [2].textfont, [2].textposition
+   drawn text: '...' differs; '0' labels before 1, after 3
+
+== /trade-policy desktop s7-ntm-chapters
+   data: [0].cliponaxis, [0].constraintext, [0].text, [0].textangle, [0].textfont, [0].textposition, [2].cliponaxis, [2].constraintext, [2].text, [2].textangle, [2].textfont, [2].textposition
+   drawn text: '...' differs; '0' labels before 1, after 3
+
+== /trade-policy phone s7-cet-bands
+   data: [0].cliponaxis, [0].constraintext, [0].text, [0].textangle, [0].textfont, [0].textposition, [2].cliponaxis, [2].constraintext, [2].text, [2].textangle, [2].textfont, [2].textposition
+   drawn text: '...' differs; '0' labels before 1, after 3
+
+== /trade-policy phone s7-ntm-chapters
+   data: [0].cliponaxis, [0].constraintext, [0].text, [0].textangle, [0].textfont, [0].textposition, [2].cliponaxis, [2].constraintext, [2].text, [2].textangle, [2].textfont, [2].textposition
+   drawn text: '...' differs; '0' labels before 1, after 3
+
+== /value-chains desktop s5-forwardness-sectors
+   data: [0].cliponaxis, [0].constraintext, [0].text, [0].textangle, [0].textfont, [0].textposition
+   drawn text: '...' differs; '0' labels before 1, after 2
+
+== /value-chains phone s5-forwardness-sectors
+   data: [0].cliponaxis, [0].constraintext, [0].text, [0].textangle, [0].textfont, [0].textposition
+   drawn text: '...' differs; '0' labels before 1, after 2

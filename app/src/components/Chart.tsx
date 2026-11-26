@@ -213,8 +213,8 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
               ariaLabel={figure.ariaLabel}
               onState={setPlotState}
             />
-            {(figure.prelimNote || figure.eventKey.length > 0) && (
-              <ChartKey prelimNote={figure.prelimNote} events={figure.eventKey} />
+            {(figure.prelimNote || figure.zeroNote || figure.eventKey.length > 0) && (
+              <ChartKey prelimNote={figure.prelimNote} zeroNote={figure.zeroNote} events={figure.eventKey} />
             )}
           </>
         )
@@ -268,13 +268,23 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
 }
 
 /**
- * The key under a chart: what the lighter preliminary marks mean, and the
- * numbered events with their dates.
+ * The key under a chart: what the lighter preliminary marks mean, which parts
+ * of a stacked bar are 0 (they have no height), and the numbered events with
+ * their dates.
  */
-function ChartKey({ prelimNote, events }: { prelimNote: string | null; events: EventKeyItem[] }) {
+function ChartKey({
+  prelimNote,
+  zeroNote,
+  events,
+}: {
+  prelimNote: string | null
+  zeroNote: string | null
+  events: EventKeyItem[]
+}) {
   return (
     <div className="chart-key">
       {prelimNote && <p className="chart-key-prelim">{prelimNote}</p>}
+      {zeroNote && <p className="chart-key-zero">{zeroNote}</p>}
       {events.length > 0 && (
         <>
           <p className="chart-key-title">Events marked on the chart</p>

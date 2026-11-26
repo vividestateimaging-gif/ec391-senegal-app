@@ -718,6 +718,219 @@ async function fieldFixtures(browser) {
   await context.close()
 }
 
+// ---------- Values of exactly 0 next to missing values (F-20261125-16) ----------
+
+const fixtureFile = (id) => JSON.parse(fs.readFileSync(path.join(FIX, 'charts', `${id}.json`), 'utf8'))
+
+/**
+ * A bar chart as drawn: per bar trace and per point, the bar's box and its
+ * label (null when it has none), where the value 0 sits on the page, the key
+ * under the chart and the rows of the table view.
+ */
+async function zeroBars(page, id) {
+  return page.evaluate((cid) => {
+    const fig = document.getElementById(`chart-${cid}`)
+    const plot = fig?.querySelector('.js-plotly-plot')
+    if (!plot) return null
+    const rect = (e) => {
+      const r = e.getBoundingClientRect()
+      return { l: r.left, r: r.right, t: r.top, b: r.bottom, cx: r.left + r.width / 2, cy: r.top + r.height / 2 }
+    }
+    const bars = plot.data.filter((t) => t.type === 'bar')
+    const horizontal = bars[0]?.orientation === 'h'
+    const fl = plot._fullLayout
+    const area = plot.querySelector('.nsewdrag').getBoundingClientRect()
+    return {
+      horizontal,
+      // The value 0 on the page: an x for horizontal bars, a y for vertical ones.
+      zeroAt: horizontal ? area.left + fl.xaxis.d2p(0) : area.top + fl.yaxis.d2p(0),
+      traces: bars.map((t) => ({ name: t.name, text: t.text ?? null, textposition: t.textposition ?? null })),
+      // Plotly keeps one point per value (a null included), so point i is value i.
+      points: [...plot.querySelectorAll('.barlayer .trace')].map((tr) =>
+        [...tr.querySelectorAll('.point')].map((p) => {
+          const label = p.querySelector('text.bartext')
+          return {
+            bar: rect(p.querySelector('path')),
+            label: label ? { text: label.textContent, ...rect(label), size: getComputedStyle(label).fontSize } : null,
+          }
+        }),
+      ),
+      key: fig.querySelector('.chart-key')?.textContent?.replace(/\s+/g, ' ').trim() ?? null,
+      rows: [...fig.querySelectorAll('.table-view tbody tr')].map((tr) => [...tr.children].map((c) => c.textContent.trim())),
+    }
+  }, id)
+}
+
+/** A line chart as drawn: the traces' values, the markers drawn with a visible size (x value, y pixel), and the table rows. */
+async function zeroLine(page, id) {
+  return page.evaluate((cid) => {
+    const fig = document.getElementById(`chart-${cid}`)
+    const plot = fig?.querySelector('.js-plotly-plot')
+    if (!plot) return null
+    const fl = plot._fullLayout
+    const area = plot.querySelector('.nsewdrag').getBoundingClientRect()
+    const seen = (p) => {
+      const r = p.getBoundingClientRect()
+      return r.width > 0.5 && r.height > 0.5
+    }
+    return {
+      traces: plot.data.map((t) => ({ name: t.name, y: t.y, connectgaps: t.connectgaps ?? null })),
+      markers: [...plot.querySelectorAll('.scatterlayer .trace')].map((tr) =>
+        [...tr.querySelectorAll('path.point')].filter(seen).map((p) => {
+          const r = p.getBoundingClientRect()
+          return { x: Math.round(fl.xaxis.p2d(r.left + r.width / 2 - area.left)), y: r.top + r.height / 2 }
+        }),
+      ),
+      zeroY: area.top + fl.yaxis.d2p(0),
+      rows: [...fig.querySelectorAll('.table-view tbody tr')].map((tr) => [...tr.children].map((c) => c.textContent.trim())),
+    }
+  }, id)
+}
+
+/** Hover over a category (bars) or an x value (lines) and return the tooltip's lines. */
+async function hoverLines(page, id, at) {
+  await page.locator(`#chart-${id} .js-plotly-plot`).evaluate((e) => e.scrollIntoView({ block: 'center' }))
+  await page.waitForTimeout(200)
+  const pos = await page.evaluate(
+    ({ cid, at }) => {
+      const plot = document.querySelector(`#chart-${cid} .js-plotly-plot`)
+      const fl = plot._fullLayout
+      const area = plot.querySelector('.nsewdrag').getBoundingClientRect()
+      return plot.data[0]?.orientation === 'h'
+        ? { x: area.left + area.width / 2, y: area.top + fl.yaxis.d2p(at) }
+        : { x: area.left + fl.xaxis.d2p(at), y: area.top + area.height / 2 }
+    },
+    { cid: id, at },
+  )
+  await page.mouse.move(pos.x, pos.y)
+  await page.waitForTimeout(350)
+  const lines = await page.evaluate((cid) => [...document.querySelectorAll(`#chart-${cid} .hoverlayer text`)].map((t) => t.textContent), id)
+  await page.mouse.move(2, 2)
+  await page.waitForTimeout(150)
+  return lines
+}
+
+/**
+ * Every bar of the file that is exactly 0 carries a "0" label at the axis,
+ * where the bar starts, and no other bar has one (a null, a tiny 0.01 or any
+ * other value). Returns a list of problems.
+ */
+function zeroLabelProblems(file, drawn) {
+  const problems = []
+  const series = file.data.series
+  if (drawn.points.length !== series.length) return [`${drawn.points.length} bar traces drawn for ${series.length} series`]
+  series.forEach((s, k) => {
+    const pts = drawn.points[k]
+    if (pts.length !== s.y.length) problems.push(`${s.name}: ${pts.length} points for ${s.y.length} values`)
+    s.y.forEach((v, i) => {
+      const p = pts[i]
+      if (!p) return
+      if (v !== 0) {
+        if (p.label) problems.push(`${s.name} ${s.x[i]} (${v}) has a label "${p.label.text}"`)
+        return
+      }
+      if (!p.label || p.label.text !== '0') {
+        problems.push(`${s.name} ${s.x[i]} is 0 but has no "0" label`)
+        return
+      }
+      const l = p.label
+      // Vertical bars: centered on the bar, sitting on the zero line. Horizontal
+      // bars: just right of the zero line, centered on the bar's row.
+      const placed = drawn.horizontal
+        ? l.l >= drawn.zeroAt - 1 && l.l - drawn.zeroAt <= 8 && Math.abs(l.cy - p.bar.cy) <= 2
+        : Math.abs(l.cx - p.bar.cx) <= 1.5 && l.b <= drawn.zeroAt + 1 && drawn.zeroAt - l.b <= 6
+      if (!placed) problems.push(`${s.name} ${s.x[i]}: "0" label at ${JSON.stringify(l)}, bar ${JSON.stringify(p.bar)}, zero at ${drawn.zeroAt}`)
+    })
+  })
+  return problems
+}
+
+async function zeroFixtures(browser) {
+  const ids = ['fixture-zero-bar', 'fixture-zero-hbar', 'fixture-zero-stacked', 'fixture-zero-line', 'fixture-bar', 'fixture-stacked-bar']
+  for (const size of ['desktop', 'phone']) {
+    const { context, page, errors } = await openPage(browser, { mobile: size === 'phone' })
+    const tag = `zero (${size})`
+    // fixture-stacked-bar is on page 3, the rest on the FDI page.
+    await page.goto(`${BASE}/fdi`)
+    await waitCharts(page, ids.filter((id) => id !== 'fixture-stacked-bar'))
+    const fontSize = size === 'phone' ? '11px' : '12px'
+
+    // Grouped bars, vertical (a negative and a tiny 0.01 nearby) and horizontal.
+    for (const id of ['fixture-zero-bar', 'fixture-zero-hbar']) {
+      const file = fixtureFile(id)
+      const d = await zeroBars(page, id)
+      check(`${tag}: ${id} is drawn ${id.endsWith('hbar') ? 'horizontal' : 'vertical'}`, d && d.horizontal === id.endsWith('hbar'), JSON.stringify(d?.horizontal))
+      if (!d) continue
+      const problems = zeroLabelProblems(file, d)
+      check(`${tag}: ${id}: every bar of exactly 0 has a "0" at the axis, no null or other bar has one`, problems.length === 0, problems.join(' | '))
+      const sizes = d.points.flat().filter((p) => p.label).map((p) => p.label.size)
+      check(`${tag}: ${id}: the "0" labels use the tick label size (${fontSize})`, sizes.length > 0 && sizes.every((s) => s === fontSize), sizes.join(','))
+      check(`${tag}: ${id}: grouped bars get no key line for zeros`, d.key === null, d.key)
+      // Table view: a 0 reads "0", a null reads "n/a".
+      const want = file.data.series[0].x.map((x, i) => [String(x), ...file.data.series.map((s) => (s.y[i] === null ? 'n/a' : s.y[i] === 0 ? '0' : null))])
+      const tableOk = want.every((w, r) => w.every((c, j) => c === null || d.rows[r]?.[j] === c))
+      check(`${tag}: ${id}: the table shows 0 as "0" and a missing value as "n/a"`, tableOk && d.rows.length === want.length, JSON.stringify(d.rows))
+    }
+
+    // Stacked bars: no label inside the stack, the key names the zeros.
+    const st = await zeroBars(page, 'fixture-zero-stacked')
+    check(`${tag}: stacked bars draw no label inside the stack`, st && st.points.flat().every((p) => !p.label) && st.traces.every((t) => t.text === null), JSON.stringify(st?.traces))
+    check(`${tag}: stacked bars name their zeros in the key (not the missing value)`, st?.key === 'Invented part two is 0, not missing, in 2002 and 2004.', st?.key)
+    check(`${tag}: stacked table shows 0 as "0" and a missing value as "n/a"`, JSON.stringify(st?.rows.slice(0, 2)) === JSON.stringify([['2001', '1', 'n/a', '2'], ['2002', '1', '0', '2']]), JSON.stringify(st?.rows))
+
+    // Lines: a 0 stays a point at zero, a null stays a gap, a lone value gets a dot.
+    const ln = await zeroLine(page, 'fixture-zero-line')
+    const lf = fixtureFile('fixture-zero-line')
+    check(
+      `${tag}: line keeps every 0 as 0 and every null as a gap (no connected gaps)`,
+      ln && lf.data.series.every((s, k) => JSON.stringify(ln.traces[k]?.y) === JSON.stringify(s.y) && ln.traces[k]?.connectgaps === false),
+      JSON.stringify(ln?.traces),
+    )
+    check(
+      `${tag}: line draws a dot at a lone value (Senegal 2005) and at a lone 0 (Côte d'Ivoire 2004), plus the end points`,
+      ln && JSON.stringify(ln.markers[0]?.map((m) => m.x)) === '[2005,2015]' && JSON.stringify(ln.markers[1]?.map((m) => m.x)) === '[2004,2015]',
+      JSON.stringify(ln?.markers.map((t) => t.map((m) => m.x))),
+    )
+    const lone0 = ln?.markers[1]?.find((m) => m.x === 2004)
+    check(`${tag}: the lone 0 is drawn at zero`, !!lone0 && Math.abs(lone0.y - ln.zeroY) <= 1.5, `${lone0?.y} vs ${ln?.zeroY}`)
+    check(`${tag}: line table shows 0 as "0" and a missing value as "n/a"`, JSON.stringify(ln?.rows[3]) === JSON.stringify(['2004', 'n/a', '0']), JSON.stringify(ln?.rows[3]))
+
+    // Charts without a 0 draw as before: no label settings, no labels, no key.
+    const plain = await zeroBars(page, 'fixture-bar')
+    check(`${tag}: a bar chart without a 0 gets no labels or label settings`, plain && plain.traces.every((t) => t.text === null && t.textposition === null) && plain.points.flat().every((p) => !p.label) && plain.key === null, JSON.stringify(plain?.traces))
+
+    if (size === 'desktop') {
+      // Tooltips: a 0 is listed as "0", a null is left out.
+      const b = await hoverLines(page, 'fixture-zero-bar', 'Cat B')
+      check('zero (desktop): tooltip lists a 0 bar as "0" and leaves the null bar out', b.includes('0  Senegal') && !b.some((t) => t.endsWith("Côte d'Ivoire")), b.join(' | '))
+      const c = await hoverLines(page, 'fixture-zero-bar', 'Cat C')
+      check('zero (desktop): tooltip, the other way round', c.includes("0  Côte d'Ivoire") && !c.some((t) => t.endsWith('Senegal')), c.join(' | '))
+      const h = await hoverLines(page, 'fixture-zero-hbar', 'Invented economy with a long name three')
+      check('zero (desktop): horizontal bars, tooltip lists the 0 and leaves the null out', h.includes('0  Invented report two') && !h.some((t) => t.endsWith('Invented report one')), h.join(' | '))
+      const s2 = await hoverLines(page, 'fixture-zero-stacked', 2002)
+      const s1 = await hoverLines(page, 'fixture-zero-stacked', 2001)
+      check('zero (desktop): stacked bars, tooltip lists the 0 part and leaves the null part out', s2.includes('0  Invented part two') && !s1.some((t) => t.endsWith('Invented part two')), `${s2.join(' | ')} || ${s1.join(' | ')}`)
+      const l4 = await hoverLines(page, 'fixture-zero-line', 2004)
+      check('zero (desktop): line tooltip lists a 0 and leaves the gap out', l4.includes("0  Côte d'Ivoire") && !l4.some((t) => t.endsWith('Senegal')), l4.join(' | '))
+    } else {
+      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
+      check('zero (phone): no sideways scrolling on the FDI page with the zero fixtures', overflow <= 1, overflow)
+    }
+    for (const id of ['fixture-zero-bar', 'fixture-zero-hbar', 'fixture-zero-stacked', 'fixture-zero-line']) {
+      await page.locator(`#chart-${id}`).evaluate((e) => e.scrollIntoView({ block: 'start' }))
+      await shot(page.locator(`#chart-${id}`), { path: path.join(SHOTS, `${size}-${id}.png`) })
+    }
+
+    // A stacked chart without a 0 gets no key line (page 3).
+    await page.goto(`${BASE}/trade`)
+    await waitCharts(page, ['fixture-stacked-bar'])
+    const plainStack = await zeroBars(page, 'fixture-stacked-bar')
+    check(`${tag}: a stacked chart without a 0 gets no key line and no labels`, plainStack && plainStack.key === null && plainStack.points.flat().every((p) => !p.label), plainStack?.key)
+    check(`${tag}: no console errors`, errors.length === 0, errors.join(' || '))
+    await context.close()
+  }
+}
+
 // ---------- Peer switcher, colors and year slider (T4.2) ----------
 
 /** Same as darken() in src/lib/colors.ts: mix a #rrggbb color with black. */
@@ -1256,6 +1469,7 @@ async function waitAllCharts(page) {
 }
 
 async function realPages(browser) {
+  const peers = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'peers.json'), 'utf8'))
   for (const p of REAL_PAGES) {
     const { context, page, errors } = await openPage(browser)
     const want = expected(p)
@@ -1364,8 +1578,13 @@ async function realPages(browser) {
       const xs = (c.data?.series ?? []).flatMap((s) => s.x ?? [])
       if (xs.length && xs.every((v) => typeof v === 'string' && /^\d{4}-\d{2}$/.test(v)) && info.xtype !== 'date') problems.push(`${c.id}: months not on a date axis`)
       if (Array.isArray(c.reference_lines) && c.reference_lines.length && !info.shapes.some((s) => s.yref === 'y' || s.xref === 'x')) problems.push(`${c.id}: reference line missing`)
+      // Only series the default view draws can show their dash here. The peer
+      // switcher hides the other countries (worked out from the file and
+      // peers.json, not the app code), and realControls checks them after a click.
+      const sw = c.peer_switcher === true ? expectedSwitcher(c, peers) : null
+      const drawnByDefault = (s) => !sw || !s.iso3 || s.iso3.toUpperCase() === peers.focus || sw.defaults.has(s.iso3.toUpperCase())
       for (const s of c.data?.series ?? []) {
-        if (s.dash && c.type === 'line' && !byName(info, s.name).some((t) => t.dash === s.dash)) problems.push(`${c.id}: ${s.name} not ${s.dash}`)
+        if (s.dash && c.type === 'line' && drawnByDefault(s) && !byName(info, s.name).some((t) => t.dash === s.dash)) problems.push(`${c.id}: ${s.name} not ${s.dash}`)
       }
     }
     check(`${label}: events, preliminary marks, ranks, pending notes, months, guide lines and dashes all drawn`, problems.length === 0, problems.join(' | '))
@@ -1485,6 +1704,7 @@ async function main() {
     browser = await chromium.launch({ executablePath: chrome, headless: true, args: ['--no-sandbox'] })
     await desktop(browser)
     await fieldFixtures(browser)
+    await zeroFixtures(browser)
     await controlFixtures(browser)
     await realPages(browser)
     await realHome(browser)

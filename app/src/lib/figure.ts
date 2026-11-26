@@ -16,6 +16,12 @@
 //   reference_lines        labeled guide lines.
 //   x_scale, y_scale       "log" axes. data.zmid puts a heatmap's neutral gray at this value.
 //   String x values        "YYYY-MM" months get a date axis. Long category labels wrap.
+//
+// Zeros and gaps: a value of exactly 0 is data, a null is a gap. A bar of 0
+// has no height, so it gets a small "0" at the axis (zeroLabels), and stacked
+// bars name their zeros in the key under the chart (zeroSentence). A line keeps
+// a 0 as a point at zero, and a value with a gap on each side gets a dot. A
+// null still draws nothing.
 
 import {
   DIVERGING_SCALE,
@@ -84,6 +90,8 @@ export interface FigureModel {
   eventKey: EventKeyItem[]
   /** One plain sentence that explains the lighter preliminary marks, or null. */
   prelimNote: string | null
+  /** Stacked bars only: the parts that are exactly 0 (they have no height), or null. */
+  zeroNote: string | null
 }
 
 export interface FigureOptions {
@@ -133,7 +141,7 @@ export function buildFigure(chart: PlotChart, opts: FigureOptions): FigureModel 
 }
 
 type Part = Pick<FigureModel, 'data' | 'layout' | 'height' | 'table'> &
-  Partial<Pick<FigureModel, 'eventKey' | 'eventsTable' | 'prelimNote'>>
+  Partial<Pick<FigureModel, 'eventKey' | 'eventsTable' | 'prelimNote' | 'zeroNote'>>
 
 function legendItems(data: PlotObj[]): LegendItem[] {
   return data
@@ -178,6 +186,7 @@ function withCommon(chart: PlotChart, opts: FigureOptions, part: Part): FigureMo
     eventsTable: part.eventsTable ?? null,
     eventKey: part.eventKey ?? [],
     prelimNote: part.prelimNote ?? null,
+    zeroNote: part.zeroNote ?? null,
     config,
     htmlLegend,
     ariaLabel: `${TYPE_LABEL[chart.type]}: ${chart.title}. Takeaway: ${chart.takeaway} The data table below the chart lists every value.`,
@@ -442,6 +451,85 @@ function prelimCaption(p: Prelim | null, marked: (string | number)[]): string {
     : ` Values for ${list} are preliminary.`
 }
 
+/* ---------- Values of exactly 0 in bar charts ---------- */
+
+/** Exactly 0 (or -0). A 0 is a value. Only null is a gap. */
+const isZero = (v: Num | undefined): boolean => typeof v === 'number' && v === 0
+
+/**
+ * A bar of exactly 0 has no height, so on its own it looks like a missing
+ * value (null, no bar). It gets a small "0" at the axis where the bar starts,
+ * in the chart's number format and the size of the tick labels. A null still
+ * draws nothing. A trace with no 0 gets nothing new, so a chart without one
+ * draws exactly as before. Grouped bars only: stacked bars use zeroSentence.
+ */
+function zeroLabels(ys: Num[], narrow: boolean): PlotObj {
+  if (!ys.some(isZero)) return {}
+  return {
+    text: ys.map((v) => (isZero(v) ? formatNumber(0) : '')),
+    textposition: ys.map((v) => (isZero(v) ? 'outside' : 'none')),
+    // Upright and full size even on a thin bar, and never cut at the plot edge.
+    textangle: 0,
+    constraintext: 'none',
+    cliponaxis: false,
+    textfont: { family: FONT_STACK, size: narrow ? 11 : 12, color: INK.secondary },
+  }
+}
+
+const joinAnd = (items: string[]) =>
+  items.length <= 1 ? items.join('') : `${items.slice(0, -1).join(', ')} and ${items[items.length - 1]}`
+
+/** Runs of consecutive whole numbers, as [first, last] pairs, from a sorted list. */
+function runsOf(nums: number[]): [number, number][] {
+  const out: [number, number][] = []
+  for (const n of nums) {
+    const last = out[out.length - 1]
+    if (last && n === last[1] + 1) last[1] = n
+    else out.push([n, n])
+  }
+  return out
+}
+
+/** Run items: "2003 to 2006" for three or more in a row, else each one. */
+function runItems(runs: [number, number][], name: (n: number) => string, span: (a: number, b: number) => string): string[] {
+  return runs.flatMap(([a, b]) => (b - a >= 2 ? [span(a, b)] : b > a ? [name(a), name(b)] : [name(a)]))
+}
+
+/**
+ * x values in a short list: "2003 to 2006, 2008 and 2011" for years,
+ * "January to April 2025" for "YYYY-MM" months, else as written in the file.
+ */
+function xList(xs: (string | number)[]): string {
+  const uniq = [...new Map(xs.map((x) => [String(x), x])).values()]
+  if (uniq.every(isYearLike)) {
+    const years = uniq.map(Number).sort((a, b) => a - b)
+    return joinAnd(runItems(runsOf(years), String, (a, b) => `${a} to ${b}`))
+  }
+  if (uniq.every((x) => typeof x === 'string' && MONTH_RE.test(x))) {
+    const months = uniq.map((m) => monthIndex(String(m))).sort((a, b) => a - b)
+    const name = (n: number) => formatDateText(`${Math.floor(n / 12)}-${String((n % 12) + 1).padStart(2, '0')}`)
+    const span = (a: number, b: number) =>
+      Math.floor(a / 12) === Math.floor(b / 12) ? `${name(a).replace(/ \d{4}$/, '')} to ${name(b)}` : `${name(a)} to ${name(b)}`
+    return joinAnd(runItems(runsOf(months), name, span))
+  }
+  return listValues(uniq)
+}
+
+/**
+ * Stacked bars: a part of exactly 0 has no height either, and a "0" inside a
+ * stack would cover the parts next to it. So the key under the chart names
+ * the zeros: "Liquefied natural gas is 0, not missing, in January to April
+ * 2025." A null part is not named (it is missing). Null when no part is 0.
+ */
+function zeroSentence(series: XYSeries[]): string | null {
+  const zeros = series
+    .map((s) => ({ name: s.name, xs: s.x.filter((x, i): x is string | number => x !== null && isZero(s.y[i])) }))
+    .filter((z) => z.xs.length > 0)
+  if (!zeros.length) return null
+  if (zeros.length > 3) return 'Some parts of these bars are 0, not missing, so they have no height. Show the numbers as a table to see which.'
+  return zeros.map((z) => `${z.name} is 0, not missing, in ${xList(z.xs)}.`).join(' ')
+}
+
 /* ---------- Table view ---------- */
 
 function seriesTable(chart: SeriesChart, shown: XYSeries[], extraCaption = ''): TableModel {
@@ -519,8 +607,17 @@ function lineTraces(s: XYSeries, style: SeriesStyle, ctx: LineCtx): PlotObj[] {
   // Survey years and index editions (few points over many years) get a dot
   // at every observation, so the reader sees where the data actually are.
   const dots = ctx.everyPoint || !mode.lines || isSparse(s)
-  const markerSize = dots ? s.y.map((_, i) => (endMarker(i) ? 9 : 6)) : s.y.map((_, i) => (endMarker(i) ? 9 : 0))
-  const markerLine = dots ? 1.5 : s.y.map((_, i) => (endMarker(i) ? 2 : 0))
+  // A value with a gap (or the end of the series) on each side has no line to
+  // sit on, so it gets a dot too. Without one it would look like a gap (null),
+  // whatever its value, 0 included. A gap still draws nothing. Neighbors are
+  // read from the full series: a point next to a preliminary one is joined to
+  // it by the lighter segment below.
+  const has = (i: number) => i >= 0 && i < s.y.length && typeof s.y[i] === 'number'
+  const alone = (i: number) => has(i) && !has(i - 1) && !has(i + 1)
+  const markerSize = dots
+    ? s.y.map((_, i) => (endMarker(i) ? 9 : 6))
+    : s.y.map((_, i) => (endMarker(i) ? 9 : alone(i) ? 6 : 0))
+  const markerLine = dots ? 1.5 : s.y.map((_, i) => (endMarker(i) ? 2 : alone(i) ? 1.5 : 0))
   const labelHere = ctx.endLabels && !lastIsPre
 
   const main: PlotObj = {
@@ -949,6 +1046,8 @@ function buildSeries(chart: SeriesChart, opts: FigureOptions): Part {
         },
         customdata: s.y.map((v, i) => `${formatNumber(v)}${pre[i] ? ` (${word})` : ''}`),
         hovertemplate: `<b>%{customdata}</b>  ${name}<extra></extra>`,
+        // A "0" at the axis for bars of exactly 0 (grouped bars, only traces that have one).
+        ...(stacked ? {} : zeroLabels(s.y, narrow)),
       },
     ]
   })
@@ -976,6 +1075,7 @@ function buildSeries(chart: SeriesChart, opts: FigureOptions): Part {
     eventKey: ov?.eventKey ?? [],
     eventsTable: ov?.eventsTable ?? null,
     prelimNote: notes.filter(Boolean).join(' ') || null,
+    zeroNote: stacked ? zeroSentence(barsOnly) : null,
   }
 }
 

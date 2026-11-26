@@ -5476,3 +5476,244 @@ F-20261125-14 (section-analyst) rebuilds section 6 at the same time (analysis/s6
 - Plain-English site text: short sentences, no em dashes, no semicolons.
 - Finish with a short final report in the progress file: files changed, each done_when item with pass/fail (with a `git diff content/s7.md` excerpt showing only the paragraph split), AI-check candidates, and anything left for the orchestrator or Cayden.
 ```
+
+### 2026-11-25 19:20 | Cayden Khullar | human prompt | session 3c6fbc48-39e4-48d2-8af1-62e789721dde
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-25 19:21 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | F-20261125-16 app zero markers | session 3c6fbc48-39e4-48d2-8af1-62e789721dde
+
+```text
+You are running queue task **F-20261125-16: App: make zero values visible in bar and line charts** for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Fix round 1 of the T5.4 fix loop. Today is Wed Nov 25 2026. Attempt 1.
+
+Keep a progress file at `reviews/fix/F-20261125-16.md`. If it already exists, resume from it. Log candidate AI-CHECKS in `reviews/ai-checks/F-20261125-16.md`.
+
+## Read first
+`CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, `reviews/wave1/T1.10.md` (the app scaffold report), `reviews/fix/F-20261125-14.md` (especially "For the orchestrator or Cayden" item 1, which is your brief), and `reviews/verify-report.md` section 3 item 10 (line 98). Then `app/src/lib/figure.ts` and whatever else builds Plotly traces (bar, line, and any other kinds that can show a zero), plus `charts/s6-stock-by-source.json` and `charts/s6-stock-source-trend.json` as they stand.
+
+## The problem
+The site draws bars without value labels. A reported value of exactly 0 gives a zero-height bar, which looks exactly like a missing value (null), except on hover and in the data table. Section 6 now plots IMF reported zeros as 0 (Indonesia's partners'-view 2024 bar in s6-stock-by-source, Australia 2011 and 2012 and Netherlands 2012 in s6-stock-source-trend). Section 4 (s4-fuel-share, being fixed alongside you) will soon also plot zeros in a line chart.
+
+## What to do
+1. Find where bar traces are built and make a value of exactly 0 visibly different from null in bar charts, for every chart, not just s6. For example a thin marker at the axis, or a small "0" label at the base. Choose something clean that works for vertical and horizontal bars, grouped and stacked bars, light and dark themes if the site has them, desktop and phone sizes, and does not clutter charts that have no zeros (charts without zeros must render exactly as before).
+2. Line charts: confirm a 0 stays a drawn point at zero (not a gap, not hidden by `connectgaps` or a filter that drops falsy values such as `v || null`, `if (!v)`, or `.filter(Boolean)`). Search the app code for any such falsy check on values that would turn 0 into a gap anywhere (bars, lines, tables, hovers, peer switcher, year slider), and fix those too. Null must still draw nothing.
+3. Hover text and the data table should show 0 (in the chart's normal number format), not blank or a dash, for a reported zero. Null stays blank or whatever the site uses for missing now.
+4. Check on screen: s6-stock-by-source (Indonesia, partners' view 2024) and s6-stock-source-trend (Australia 2011 and 2012, Netherlands 2012). If the app has a render test (`npm run test:render`, `app/scripts/test-render.mjs`) or a chart screenshot script (`app/scripts/shoot-charts.mjs`), use it to show the zero and a null side by side, and save evidence (screenshots or test output) under `reviews/fix/scratch/F-20261125-16/`. If you add a test assertion for zero vs null, put it in the app's existing test, not a new framework.
+
+## Original task text (WORKFLOW.md T4.1, for context)
+T4.1: Wire real charts, text and "From class" boxes into every page. Owner app-builder (Opus). Writes `app/`. T4.2 added the peer switcher and year slider, T4.3 the Methods and Prompt Log pages.
+
+## Your rubric rows (RUBRIC-CHECKLIST.md)
+No single row. This is a display fix that affects how 6.2 (FDI stock by source: s6-stock-by-source, s6-stock-source-trend) and 4.2 and 4.3 (s4-fuel-share) read on the site. Every chart must still show axis labels, units, source and takeaway as now.
+
+## DECISIONS.md items that apply
+- D11: no internal ids (G1.x, T1.x, task ids) in anything shown on the site. Any label you add must be plain words or the number.
+- Site text: plain English, short sentences, no em dashes, no semicolons.
+
+## done_when
+A chart value of exactly 0 is visibly different from a missing value on screen in bar charts (for example a thin marker or a '0' label at the axis) and stays a point at zero in line charts, checked on s6-stock-by-source (Indonesia, partners' view 2024) and s6-stock-source-trend (Australia 2011 and 2012), missing values (null) still draw nothing, no chart JSON, analysis or content file changed, npm run build passes, validator passes.
+
+## Task notes
+Added Nov 25 19:19 by the orchestrator from F-20261125-14: the app draws bars without value labels, so Indonesia's reported zero looks exactly like a missing bar. The s6 notes already explain it in words. Fix in app/src/lib/figure.ts (or wherever bar traces are built), for every chart, not just s6. **Do not edit analysis/, charts/, content/, data/ or scripts/** (the repo's top-level scripts/ folder; app/scripts/ is yours if a test needs it). Do not deploy (no `vercel` commands). Cayden redeploys himself.
+
+## Running alongside you this round
+F-20261125-17 (section-analyst) is editing analysis/s4/, charts/s4-*.json and possibly content/s4.md and analysis/s4/takeaways.md at the same time, to draw 9 zero fuel shares in s4-fuel-share as zeros. Do not touch those. `npm run build` runs `npm run data` (prepare-data.mjs), which copies chart files into the app. If s4-fuel-share changes between your builds, that is the other agent, not you. Any generated data files under app/ that change only because of s4 chart changes are fine. Say in the progress file which generated-file changes came from that.
+
+## How to work
+- Run commands from the repo root where you can. Shell prompts cannot be approved during a queue round, so prefer simple single commands with no shell variables, loops or `cd x && y` chains. For npm, use `npm --prefix app run build` (and `npm --prefix app run test:render` etc.). Run Python with `.venv/bin/python` (relative path). If you need a multi-step script, save it under reviews/fix/scratch/F-20261125-16/ and run it.
+- Never sign in anywhere.
+- Checks to run at the end: `npm --prefix app run build`, `npm --prefix app run lint` if it exists, `npm --prefix app run test:render` if it runs headless without a sign-in, `.venv/bin/python scripts/validate_charts.py`, `.venv/bin/python scripts/find_internal_ids.py`, and `git status --porcelain` to confirm you changed nothing under analysis/, charts/, content/, data/ or scripts/.
+- Finish with a short final report in the progress file: files changed, how a zero now looks vs a null (with the evidence path), each done_when item with pass/fail, AI-check candidates, and anything left for the orchestrator or Cayden (for example that the live site needs a redeploy to show this).
+```
+
+### 2026-11-25 19:21 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261125-17 s4 fuel zeros | session 3c6fbc48-39e4-48d2-8af1-62e789721dde
+
+```text
+You are running queue task **F-20261125-17: Section 4: draw zero fuel shares as zeros in s4-fuel-share** for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Fix round 1 of the T5.4 fix loop. Today is Wed Nov 25 2026. Attempt 1.
+
+Keep a progress file at `reviews/fix/F-20261125-17.md`. If it already exists, resume from it. Log candidate AI-CHECKS in `reviews/ai-checks/F-20261125-17.md`.
+
+## Read first
+`CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, `reviews/wave1/T1.2.md` (the Wave 1 trade flow data report: BACI and the clean trade files), and `reviews/verify-report.md`: section 3 item 10 (line 98), the s4-fuel-share row at line 235, and check row 896 (line 1230). Also `reviews/fix/F-20261125-14.md` item 3 under "For the orchestrator or Cayden". Then `analysis/s4/` (rca.py, common.py, run_all.py, write_text.py, verify_outputs.py, check_determinism.py, and whichever file is the s4 number check), `content/s4.md`, `analysis/s4/takeaways.md`, and `charts/s4-fuel-share.json` as it stands.
+
+## The problem
+The number verifier found that s4-fuel-share draws 9 peer points as gaps (null) where BACI shows the economy had exports but 0.0% of them were fuels: Guinea-Bissau 2007, 2008, 2016, 2017, 2023, 2024, Cabo Verde 2003, The Gambia 2005, Sierra Leone 2003. A real zero share should be drawn as 0.0. A true gap (no exports reported at all for that economy-year, so the share is undefined) should stay null.
+
+## What to do
+1. First find out why rca.py writes these as null. For example a log axis, a divide that turns 0 into NaN, a `replace(0, nan)`, a merge or pivot that drops economy-years with no HS 27 rows (so the fuel value is missing rather than 0), or a filter on positive values. Say which in the progress file.
+2. Recompute the list from data/clean (not the raw file): every economy-year in the chart where total exports are positive and fuel (HS 27) exports are zero or absent. Confirm it is exactly the verifier's 9 points, or explain any difference.
+3. Fix it in analysis/s4/ so those points are 0.0 and true gaps stay null. Check the fix does not change any other chart or number in section 4 (RCA, ranks, medians, the endowments table, rca-fuels-effect). If a zero now enters a median, rank or "of N" count anywhere, check it is right and say so. If a zero cannot be drawn for a good reason (for example the axis is logarithmic), keep the gap and say exactly why in the chart note instead.
+4. The chart note must say what a gap means and that zero means exports with no fuels. Plain words.
+5. Update the s4 number check so it re-derives the zeros and the gaps a second way from data/clean. Update analysis/s4/takeaways.md (via write_text.py if that is how it is made) and content/s4.md only if they describe the gaps. No other wording or number changes.
+
+## Original task text (WORKFLOW.md T2.5 Comparative advantage and Heckscher-Ohlin, for context)
+section-analyst (Fable). Inputs: trade_world_hs2.parquet, trade_world_hs4.parquet, trade_world_hs2_world_totals.csv, config/product_groups.csv, macro_pwt.csv, macro_resources.csv, macro_social.csv. Writes charts/s4-*, analysis/s4/.
+- Balassa RCA = (Senegal's exports of k / Senegal's total exports) / (world exports of k / world total exports). Show the formula on the chart.
+- RCA by HS2 and by broad group for SEN, CIV, GHA, MLI.
+- Heatmap with year frames (2003, 2008, 2013, 2018, 2023, 2024), color centered at 1 (`zmid`).
+- Top 5 RCA industries (her Problem Set 1 Q1 method).
+- Compute with and without fuels (HS 27), and explain the denominator effect of 2024 oil.
+- Endowments: capital per worker (PWT 11.0), resource rents % GDP (to 2021), human capital, using her abundance measures (factor per worker, or world share of factor vs world share of GDP).
+- H-O verdict in plain English.
+- Done when rows 4.1 to 4.4 are answered (4.5 optional, marked "no data").
+
+Rules for every analyst:
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rubric rows (RUBRIC-CHECKLIST.md)
+- 4.2 Has comparative advantage shifted over the past decade? Which direction? Status draft. Where: s4-rca-shift-table, s4-rca-senegal-trend, s4-rca-heatmap, s4-rca-fuels-effect, s4-fuel-share, s4-top5-rca, s4-capital-per-worker-trend.
+- 4.3 Labor-abundant, capital-abundant or resource-rich? Evidence (K/L ratio, resource rents % GDP). Status draft. Where: s4-endowments-table, s4-capital-per-worker, s4-capital-per-worker-trend, s4-abundance-ratios, s4-resource-rents, s4-fuel-share.
+No rubric row text should need changing.
+
+## DECISIONS.md items that apply
+- G1.5: BACI for product mix, partners and RCA. Senegal series start in 2003.
+- D11: no internal ids (G1.x, T1.x, task ids) in chart text or page text. Plain words.
+- D13: keep wigs (HS 67) in the top five RCA products (do not disturb).
+- D15: keep Mali as a peer, with the caveat on its 2003 and 2024 BACI figures.
+
+## done_when
+The 9 points where BACI shows exports with zero fuel (GNB 2007, 2008, 2016, 2017, 2023 and the rest listed in verify-report row 896) are 0.0 in s4-fuel-share, not gaps, true gaps (no exports) stay null, the note says which, analysis/s4/run_all.py (or the s4 build) byte-identical twice, s4 check_numbers passes with a check that re-derives the zeros, check_content.py and check_cited_numbers.py s4 pass, find_internal_ids.py clean, validator passes.
+
+## Task notes
+Added Nov 25 19:19 by the orchestrator: the T5.1 verify report's only open s4 observation, not queued before. First check why rca.py writes 0.0 as a gap (for example a log axis, or a divide that drops zeros). If a zero cannot be drawn for a good reason, say so in the note instead. **Do not edit scripts/, app/, data/ or other sections.** If you find the clean file itself is wrong, stop and write a data request in your progress file rather than reading raw files in a build script (rule 1). If section 4 has no check_numbers.py yet, put the zero check in its existing verify script (verify_outputs.py) and say so.
+
+## Running alongside you this round
+F-20261125-16 (app-builder) is editing app/ at the same time, so a zero shows on screen differently from a gap. Do not touch app/. Its builds copy chart files into the app, which does not affect you. Other sections (s3, s5) cite s4-fuel-share in their page text. Re-run check_cited_numbers.py on s3 and s5 at the end too, and report (but do not fix) anything that changed there.
+
+## How to work
+- Run Python with `.venv/bin/python` (relative path, from the repo root). Shell prompts cannot be approved during a queue round, so prefer simple single commands with no shell variables, loops or `cd x && y` chains. If you need a multi-step script, save it under reviews/fix/scratch/F-20261125-17/ and run it.
+- Checks to run at the end: `.venv/bin/python scripts/validate_charts.py`, `.venv/bin/python scripts/check_content.py s4`, `.venv/bin/python scripts/check_cited_numbers.py s4` (and s3 and s5), `.venv/bin/python scripts/find_internal_ids.py`, the s4 number check, and run analysis/s4/run_all.py twice and confirm byte-identical output (sha256 over every s4 output, including the charts).
+- Plain-English site text: short sentences, no em dashes, no semicolons.
+- Finish with a short final report in the progress file: files changed, why the zeros were gaps, each done_when item with pass/fail, AI-check candidates, and anything left for the orchestrator or Cayden.
+```
+
+### 2026-11-25 22:03 | Cayden Khullar | human prompt | session 3bbe9e28-abfe-4319-a70d-b5b91326c373
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-25 22:03 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | F-20261125-16 app zero markers | session 3bbe9e28-abfe-4319-a70d-b5b91326c373
+
+```text
+You are running queue task **F-20261125-16: App: make zero values visible in bar and line charts** for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Fix round 1 of the T5.4 fix loop. Today is Wed Nov 25 2026. Attempt 2.
+
+**RESUME.** Attempt 1 (19:21) was cut off by the usage limit. Keep a progress file at `reviews/fix/F-20261125-16.md`. It already exists, so resume from it, do not start over. Its log only ticks step 1, but attempt 1 got further than that: there is scratch work in `reviews/fix/scratch/F-20261125-16/` (harness.html, harness.built.html, scan_zeros.py, shoot_harness.mjs and 14 screenshots in shots/ comparing marker designs: none, label, stub, label-stub, grouped, stacked, phone). Look at those and at `git diff app/` and `git status --porcelain app/` to see what was already changed in app/ before you continue. Update the progress log as you go so another restart can resume. Log candidate AI-CHECKS in `reviews/ai-checks/F-20261125-16.md`.
+
+## Read first
+`CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, `reviews/wave1/T1.10.md` (the app scaffold report), `reviews/fix/F-20261125-14.md` (especially "For the orchestrator or Cayden" item 1, which is your brief), and `reviews/verify-report.md` section 3 item 10 (line 98). Then `app/src/lib/figure.ts` and whatever else builds Plotly traces (bar, line, and any other kinds that can show a zero), plus `charts/s6-stock-by-source.json` and `charts/s6-stock-source-trend.json` as they stand.
+
+## The problem
+The site draws bars without value labels. A reported value of exactly 0 gives a zero-height bar, which looks exactly like a missing value (null), except on hover and in the data table. Section 6 now plots IMF reported zeros as 0 (Indonesia's partners'-view 2024 bar in s6-stock-by-source, Australia 2011 and 2012 and Netherlands 2012 in s6-stock-source-trend). Section 4 (s4-fuel-share) also plots zeros in a line chart.
+
+## What to do
+1. Find where bar traces are built and make a value of exactly 0 visibly different from null in bar charts, for every chart, not just s6. For example a thin marker at the axis, or a small "0" label at the base. Choose something clean that works for vertical and horizontal bars, grouped and stacked bars, light and dark themes if the site has them, desktop and phone sizes, and does not clutter charts that have no zeros (charts without zeros must render exactly as before).
+2. Line charts: confirm a 0 stays a drawn point at zero (not a gap, not hidden by `connectgaps` or a filter that drops falsy values such as `v || null`, `if (!v)`, or `.filter(Boolean)`). Search the app code for any such falsy check on values that would turn 0 into a gap anywhere (bars, lines, tables, hovers, peer switcher, year slider), and fix those too. Null must still draw nothing.
+3. Hover text and the data table should show 0 (in the chart's normal number format), not blank or a dash, for a reported zero. Null stays blank or whatever the site uses for missing now.
+4. Check on screen: s6-stock-by-source (Indonesia, partners' view 2024) and s6-stock-source-trend (Australia 2011 and 2012, Netherlands 2012). If the app has a render test (`npm run test:render`, `app/scripts/test-render.mjs`) or a chart screenshot script (`app/scripts/shoot-charts.mjs`), use it to show the zero and a null side by side, and save evidence (screenshots or test output) under `reviews/fix/scratch/F-20261125-16/`. If you add a test assertion for zero vs null, put it in the app's existing test, not a new framework.
+
+## Original task text (WORKFLOW.md T4.1, for context)
+T4.1: Wire real charts, text and "From class" boxes into every page. Owner app-builder (Opus). Writes `app/`. T4.2 added the peer switcher and year slider, T4.3 the Methods and Prompt Log pages.
+
+## Your rubric rows (RUBRIC-CHECKLIST.md)
+No single row. This is a display fix that affects how 6.2 (FDI stock by source: s6-stock-by-source, s6-stock-source-trend) and 4.2 and 4.3 (s4-fuel-share) read on the site. Every chart must still show axis labels, units, source and takeaway as now.
+
+## DECISIONS.md items that apply
+- D11: no internal ids (G1.x, T1.x, task ids) in anything shown on the site. Any label you add must be plain words or the number.
+- Site text: plain English, short sentences, no em dashes, no semicolons.
+
+## Wave 1 source report
+`reviews/wave1/T1.10.md` (app scaffold).
+
+## done_when
+A chart value of exactly 0 is visibly different from a missing value on screen in bar charts (for example a thin marker or a '0' label at the axis) and stays a point at zero in line charts, checked on s6-stock-by-source (Indonesia, partners' view 2024) and s6-stock-source-trend (Australia 2011 and 2012), missing values (null) still draw nothing, no chart JSON, analysis or content file changed, npm run build passes, validator passes.
+
+## Task notes
+Added Nov 25 19:19 by the orchestrator from F-20261125-14: the app draws bars without value labels, so Indonesia's reported zero looks exactly like a missing bar. The s6 notes already explain it in words. Fix in app/src/lib/figure.ts (or wherever bar traces are built), for every chart, not just s6. **Do not edit analysis/, charts/, content/, data/ or scripts/** (the repo's top-level scripts/ folder; app/scripts/ is yours if a test needs it). Do not deploy (no `vercel` commands). Cayden redeploys himself. Nov 25 19:31 round cut off by the usage limit: resume from progress file.
+
+## Running alongside you this round
+F-20261125-17 (section-analyst) is resuming in analysis/s4/ (mainly analysis/s4/verify_outputs.py, possibly charts/s4-*.json, content/s4.md, analysis/s4/takeaways.md). Do not touch those. `npm run build` runs `npm run data` (prepare-data.mjs), which copies chart files into the app. If s4 chart files change between your builds, that is the other agent, not you. Any generated data files under app/ that change only because of s4 chart changes are fine. Say in the progress file which generated-file changes came from that.
+
+## How to work
+- Run commands from the repo root where you can. Shell prompts cannot be approved during a queue round, so prefer simple single commands with no shell variables, loops or `cd x && y` chains. For npm, use `npm --prefix app run build` (and `npm --prefix app run test:render` etc.). Run Python with `.venv/bin/python` (relative path, never the absolute path). If you need a multi-step script, save it under reviews/fix/scratch/F-20261125-16/ and run it.
+- Never sign in anywhere.
+- Checks to run at the end: `npm --prefix app run build`, `npm --prefix app run lint` if it exists, `npm --prefix app run test:render` if it runs headless without a sign-in, `.venv/bin/python scripts/validate_charts.py`, `.venv/bin/python scripts/find_internal_ids.py`, and `git status --porcelain` to confirm you changed nothing under analysis/, charts/, content/, data/ or scripts/.
+- Finish with a short final report in the progress file: files changed, how a zero now looks vs a null (with the evidence path), each done_when item with pass/fail, AI-check candidates, and anything left for the orchestrator or Cayden (for example that the live site needs a redeploy to show this). Set its Status line to done.
+```
+
+### 2026-11-25 22:04 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261125-17 s4 fuel zeros | session 3bbe9e28-abfe-4319-a70d-b5b91326c373
+
+```text
+You are running queue task **F-20261125-17: Section 4: draw zero fuel shares as zeros in s4-fuel-share** for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Fix round 1 of the T5.4 fix loop. Today is Wed Nov 25 2026. Attempt 2.
+
+**RESUME.** Attempt 1 (19:21) was cut off by the usage limit. Keep a progress file at `reviews/fix/F-20261125-17.md`. It already exists, so resume from it, do not start over. It records steps 1 to 3 done and the key finding that the fix itself already landed in HEAD (commit 04961f6, F-20261125-2), so this task is verification plus the missing second-way check. It also records baseline sha256 hashes for every s4 output. Attempt 1 also left work in progress that is not in the log: `analysis/s4/verify_outputs.py` has a large uncommitted diff (see `git diff analysis/s4/verify_outputs.py`), and scratch scripts exist in `reviews/fix/scratch/F-20261125-17/` (hash_s4.py, negtest_fuel_check.py, rederive_zeros.py). Read those, judge whether they are complete and correct, and continue from step 4. Update the progress log as you go so another restart can resume. Log candidate AI-CHECKS in `reviews/ai-checks/F-20261125-17.md` (check whether attempt 1 already wrote it).
+
+## Read first
+`CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, `reviews/wave1/T1.2.md` (the Wave 1 trade flow data report: BACI and the clean trade files), and `reviews/verify-report.md`: section 3 item 10 (line 98), the s4-fuel-share row at line 235, and check row 896 (line 1230). Also `reviews/fix/F-20261125-14.md` item 3 under "For the orchestrator or Cayden", and `reviews/fix/F-20261125-2.md` plus `reviews/ai-checks/F-20261125-2.md`. Then `analysis/s4/` (rca.py, common.py, run_all.py, write_text.py, verify_outputs.py, check_determinism.py), `content/s4.md`, `analysis/s4/takeaways.md`, and `charts/s4-fuel-share.json` as it stands.
+
+## The problem
+The number verifier found that s4-fuel-share draws 9 peer points as gaps (null) where BACI shows the economy had exports but 0.0% of them were fuels: Guinea-Bissau 2007, 2008, 2016, 2017, 2023, 2024, Cabo Verde 2003, The Gambia 2005, Sierra Leone 2003. A real zero share should be drawn as 0.0. A true gap (no exports reported at all for that economy-year, so the share is undefined) should stay null.
+
+## What to do
+1. First find out why rca.py writes these as null. (Done in attempt 1: see the progress file.)
+2. Recompute the list from data/clean (not the raw file): every economy-year in the chart where total exports are positive and fuel (HS 27) exports are zero or absent. Confirm it is exactly the verifier's 9 points, or explain any difference.
+3. Make sure analysis/s4/ draws those points as 0.0 and true gaps stay null. Check the fix does not change any other chart or number in section 4 (RCA, ranks, medians, the endowments table, rca-fuels-effect). If a zero now enters a median, rank or "of N" count anywhere, check it is right and say so. If a zero cannot be drawn for a good reason (for example the axis is logarithmic), keep the gap and say exactly why in the chart note instead.
+4. The chart note must say what a gap means and that zero means exports with no fuels. Plain words.
+5. Update the s4 number check so it re-derives the zeros and the gaps a second way from data/clean. Update analysis/s4/takeaways.md (via write_text.py if that is how it is made) and content/s4.md only if they describe the gaps. No other wording or number changes.
+
+## Original task text (WORKFLOW.md T2.5 Comparative advantage and Heckscher-Ohlin, for context)
+section-analyst (Fable). Inputs: trade_world_hs2.parquet, trade_world_hs4.parquet, trade_world_hs2_world_totals.csv, config/product_groups.csv, macro_pwt.csv, macro_resources.csv, macro_social.csv. Writes charts/s4-*, analysis/s4/.
+- Balassa RCA = (Senegal's exports of k / Senegal's total exports) / (world exports of k / world total exports). Show the formula on the chart.
+- RCA by HS2 and by broad group for SEN, CIV, GHA, MLI.
+- Heatmap with year frames (2003, 2008, 2013, 2018, 2023, 2024), color centered at 1 (`zmid`).
+- Top 5 RCA industries (her Problem Set 1 Q1 method).
+- Compute with and without fuels (HS 27), and explain the denominator effect of 2024 oil.
+- Endowments: capital per worker (PWT 11.0), resource rents % GDP (to 2021), human capital, using her abundance measures (factor per worker, or world share of factor vs world share of GDP).
+- H-O verdict in plain English.
+- Done when rows 4.1 to 4.4 are answered (4.5 optional, marked "no data").
+
+Rules for every analyst:
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rows in `RUBRIC-CHECKLIST.md`, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/<section>/`, chart files in `charts/`, and answers in `analysis/<section>/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/<task>.md`.
+- The validator must pass.
+
+## Your rubric rows (RUBRIC-CHECKLIST.md)
+- 4.2 Has comparative advantage shifted over the past decade? Which direction? Status draft. Where: s4-rca-shift-table, s4-rca-senegal-trend, s4-rca-heatmap, s4-rca-fuels-effect, s4-fuel-share, s4-top5-rca, s4-capital-per-worker-trend.
+- 4.3 Labor-abundant, capital-abundant or resource-rich? Evidence (K/L ratio, resource rents % GDP). Status draft. Where: s4-endowments-table, s4-capital-per-worker, s4-capital-per-worker-trend, s4-abundance-ratios, s4-resource-rents, s4-fuel-share.
+No rubric row text should need changing.
+
+## DECISIONS.md items that apply
+- G1.5: BACI for product mix, partners and RCA. Senegal series start in 2003.
+- D11: no internal ids (G1.x, T1.x, task ids) in chart text or page text. Plain words.
+- D13: keep wigs (HS 67) in the top five RCA products (do not disturb).
+- D15: keep Mali as a peer, with the caveat on its 2003 and 2024 BACI figures.
+
+## done_when
+The 9 points where BACI shows exports with zero fuel (GNB 2007, 2008, 2016, 2017, 2023 and the rest listed in verify-report row 896) are 0.0 in s4-fuel-share, not gaps, true gaps (no exports) stay null, the note says which, analysis/s4/run_all.py (or the s4 build) byte-identical twice, s4 check_numbers passes with a check that re-derives the zeros, check_content.py and check_cited_numbers.py s4 pass, find_internal_ids.py clean, validator passes.
+
+## Task notes
+Added Nov 25 19:19 by the orchestrator: the T5.1 verify report's only open s4 observation, not queued before. First check why rca.py writes 0.0 as a gap. If a zero cannot be drawn for a good reason, say so in the note instead. **Do not edit scripts/, app/, data/ or other sections.** If you find the clean file itself is wrong, stop and write a data request in your progress file rather than reading raw files in a build script (rule 1). If section 4 has no check_numbers.py yet, put the zero check in its existing verify script (verify_outputs.py) and say so. Nov 25 19:31 round cut off by the usage limit: resume from progress file.
+
+## Running alongside you this round
+F-20261125-16 (app-builder) is resuming in app/, so a zero shows on screen differently from a gap. Do not touch app/. Its builds copy chart files into the app, which does not affect you. Other sections (s3, s5) cite s4-fuel-share in their page text. Re-run check_cited_numbers.py on s3 and s5 at the end too, and report (but do not fix) anything that changed there.
+
+## How to work
+- Run Python with `.venv/bin/python` (relative path, from the repo root, never the absolute path). Shell prompts cannot be approved during a queue round, so prefer simple single commands with no shell variables, loops or `cd x && y` chains. If you need a multi-step script, save it under reviews/fix/scratch/F-20261125-17/ and run it.
+- Checks to run at the end: `.venv/bin/python scripts/validate_charts.py`, `.venv/bin/python scripts/check_content.py s4`, `.venv/bin/python scripts/check_cited_numbers.py s4` (and s3 and s5), `.venv/bin/python scripts/find_internal_ids.py`, the s4 number check, and run analysis/s4/run_all.py twice and confirm byte-identical output (sha256 over every s4 output, including the charts).
+- Plain-English site text: short sentences, no em dashes, no semicolons.
+- Finish with a short final report in the progress file: files changed, why the zeros were gaps, each done_when item with pass/fail, AI-check candidates, and anything left for the orchestrator or Cayden. Set its Status line to done.
+```

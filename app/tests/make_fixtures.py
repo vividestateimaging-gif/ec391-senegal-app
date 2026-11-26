@@ -13,7 +13,9 @@ worldwide rank, pending_clearance and checklist ids in rubric_rows. The T4.2
 fixtures cover the peer switcher and the color rules (several series of one
 country, measure groups, band edges, references, a fixed set, one peer, region
 and world, a country named in the takeaway, preliminary points under the
-switcher) and a year slider whose takeaway names a middle year.
+switcher) and a year slider whose takeaway names a middle year. The zero
+fixtures (F-20261125-16) put values of exactly 0 next to missing values
+(null) in grouped, horizontal and stacked bars and in lines.
 All values are invented. They are never copied into charts/ and never appear
 in a production build.
 """
@@ -295,6 +297,56 @@ def all_fixtures():
             x_label="Year", y_label="Invented flow (test units)",
             preliminary_x=[2025],
             peer_switcher=True,
+        ),
+        # Values of exactly 0 next to missing values (null), on the FDI page
+        # (section 6). A 0 must be visibly different from a null: a "0" at the
+        # axis in grouped bars, a key line in stacked bars, a point at zero in
+        # lines (a lone value gets a dot). A null draws nothing. The 0.01 bar is
+        # tiny but not 0, so it gets no label.
+        fixture(
+            "fixture-zero-bar", "6", "bar", "a 0 and a missing value in grouped bars",
+            {"series": [
+                {"name": "Senegal", "iso3": "SEN", "x": ["Cat A", "Cat B", "Cat C", "Cat D"], "y": [3, 0, None, -1]},
+                {"name": "Côte d'Ivoire", "iso3": "CIV", "x": ["Cat A", "Cat B", "Cat C", "Cat D"], "y": [2, None, 0, 0.01]},
+            ]},
+            x_label="Invented category", y_label="Invented value (test units)",
+        ),
+        fixture(
+            "fixture-zero-hbar", "6", "bar", "a 0 and a missing value in horizontal bars",
+            {"series": [
+                {"name": "Invented report one", "x": [
+                    "Invented economy with a long name one",
+                    "Invented economy with a long name two",
+                    "Invented economy with a long name three",
+                    "Invented economy with a long name four",
+                ], "y": [5, 0, None, 2]},
+                {"name": "Invented report two", "x": [
+                    "Invented economy with a long name one",
+                    "Invented economy with a long name two",
+                    "Invented economy with a long name three",
+                    "Invented economy with a long name four",
+                ], "y": [None, 4, 0, 0.01]},
+            ]},
+            x_label="Invented economy", y_label="Invented value (test units)",
+        ),
+        fixture(
+            "fixture-zero-stacked", "6", "stacked_bar", "a 0 and a missing value in stacked bars",
+            {"series": [
+                {"name": "Invented part one", "x": years, "y": [1, 1, 1, 1, 1]},
+                {"name": "Invented part two", "x": years, "y": [None, 0, 2, 0, 1]},
+                {"name": "Invented part three", "x": years, "y": [2, 2, 2, 2, 2]},
+            ]},
+            x_label="Year", y_label="Invented total (test units)",
+        ),
+        fixture(
+            "fixture-zero-line", "6", "line", "zeros, gaps and lone values in lines",
+            {"series": [
+                {"name": "Senegal", "iso3": "SEN", "x": list(range(2001, 2016)),
+                 "y": [2, 0, 0, None, 3, None, 1, 0, 1, 2, 2, 2, 2, 2, 4]},
+                {"name": "Côte d'Ivoire", "iso3": "CIV", "x": list(range(2001, 2016)),
+                 "y": [1, 1, None, 0, None, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]},
+            ]},
+            x_label="Year", y_label="Invented value (test units)",
         ),
         fixture(
             "fixture-slider", "4", "heatmap", "year slider that opens on the year the takeaway names",
