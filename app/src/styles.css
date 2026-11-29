@@ -2068,8 +2068,9 @@ code {
 /* ---------- Phones and tablets ---------- */
 
 @media (max-width: 959px) {
+  /* 45 px: a 1 px rule on top and a 44 px button. */
   :root:has(.section-bar) {
-    --bar-h: 44px;
+    --bar-h: 45px;
   }
   .site-body {
     display: block;
