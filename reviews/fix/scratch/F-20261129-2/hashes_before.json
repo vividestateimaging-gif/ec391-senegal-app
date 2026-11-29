@@ -1,0 +1,100 @@
+{
+ "s9-current-account.json": {
+  "file_sha256": "0f6b66bed5aa3e214e7eb3d1df6f298ca19f1d141c983346f5b9a5cedf00b967",
+  "data_sha256": "6ba1b9908b5b56a2041016703c9157db611333c287774eeeb021abd843c155c3",
+  "other_fields_sha256": "ce40f001faaaad92840f0467db3293c8107a50ac3c1ce3017044675371ad722d",
+  "text_sha256": "655910d6a035bd225add7f2aa206f81f67a1c09feb4ec2089c0b2541f98f5c75",
+  "bytes": 8169
+ },
+ "s9-debt.json": {
+  "file_sha256": "dcf869f823f09b750708b6293481415c3e6e64e53b9ed0a5244cc513bed7533d",
+  "data_sha256": "1b5ecb66b0629b12d3a42318fee01b6c4092b2dcc157165a0d1460ebcc8f145f",
+  "other_fields_sha256": "47c85399a4a419331cb9f7be7f27125fe96ad82d0144f277cdcc2f266c2afdf6",
+  "text_sha256": "e804972ce011744b1e97a013d21ef8adb55f83bcbb346c7174b25a9c7f6bd7c2",
+  "bytes": 6657
+ },
+ "s9-export-mix.json": {
+  "file_sha256": "b066f37693f2c418e44a0c1284602abfcdf046cb4e902780e4784d3ff73577bf",
+  "data_sha256": "a645a141353ca7c4b2fb28a54c01a7f63f078503c0f4a9a39f2074d919d48e65",
+  "other_fields_sha256": "bed870f8ef4ea1288a50f48f69ac43d2bf28fe24e9b35e709cc3c1c2ae16006e",
+  "text_sha256": "c43fe7b9e03fa93ace12b823e9dda9586a92f90df699c48816214a898b918dfd",
+  "bytes": 5730
+ },
+ "s9-fiscal-balance.json": {
+  "file_sha256": "2b89220a21d0c5960901230a9a742e6c8adce0b9131491bf59e3bdd818573d8a",
+  "data_sha256": "0d11baee9b2bca057ae771c9113f198a12d78c7d7c6fdd37cda4f783c7b213d0",
+  "other_fields_sha256": "2e3dd87c49e28ae503532acb70cb9d0f869ba486911146f62e80a8fcf420a2df",
+  "text_sha256": "8aef0cbc21060f82d56b7ef7aae746db0c5b609244509b301119365dac3b52a2",
+  "bytes": 5999
+ },
+ "s9-growth-split.json": {
+  "file_sha256": "993f25f49d1811c3a4a075016be88c758e491f39c4e31ae98ac9fba62f1fd915",
+  "data_sha256": "ef6919f3608aa18de799ab2e98f1820d097d83bd0f207c0a5f7490630b401689",
+  "other_fields_sha256": "e53e3328fdd4682a5828fbc0553fccef959e62e03639d6e5c4af0535403ffc71",
+  "text_sha256": "f3146c6b989359501339cf4954a59c81e2ca602f9fe4aa6b2f352a4d8aba336f",
+  "bytes": 5373
+ },
+ "s9-inflation-gap.json": {
+  "file_sha256": "2c89ed7027fbb0fa9cd97fdee99f8daa75c7460ac6e86e177ee5c431e286bd94",
+  "data_sha256": "5b29ad37d4e7915f8e9fccf9e3bed025b4604b0baf1fc5fd23157f3ba7260d65",
+  "other_fields_sha256": "01847bd9ca86f4c255afc247a2aaaf4132d5d51b64b7680998a817fa0c3f0da5",
+  "text_sha256": "80503cba7475f9f9fde41ce1bdf95b31cbacdf4535dd98053ac49d34310a18e9",
+  "bytes": 4461
+ },
+ "s9-monthly-ramp.json": {
+  "file_sha256": "98f17704c779f71f0176354113c9940808555128863dd002c25f2a6b573a1122",
+  "data_sha256": "733a503c440cd8db82928e28ab774cff54d243b13d2e0734ce1810e9f2bf871d",
+  "other_fields_sha256": "7bdac89f7b5611f8529cb974fe250ccd800976cc9fadc6defb1beeff65213b77",
+  "text_sha256": "45928faab8f3f044da357669169bec92836ed96561bb42d14fd5f40fc38bd8ad",
+  "bytes": 8152
+ },
+ "s9-monthly-tonnes.json": {
+  "file_sha256": "46387b3c77a3c53821ba3fb3396a00aebd8ba55e0ce22bb720394f1c0ed9fafc",
+  "data_sha256": "927e2be98d0f36d98f89c774d2f63c943cda1e04b3066791277b2ecbac9507cb",
+  "other_fields_sha256": "313ac5002c9a371fff9ce608995f8c7f20d8f4aeac0f2e1fd3c7583b21d9e874",
+  "text_sha256": "7aed69ad189fa5430e514f6ea7419b9c2d420c6bb744080020874dc3b27fb9bc",
+  "bytes": 7607
+ },
+ "s9-oil-destinations.json": {
+  "file_sha256": "f155ced2b27ce47f4637a26461d9da1fcfa5d56a830cc7c2e2fa45e736809886",
+  "data_sha256": "34fce092af258539d357535eff724f4c5b52db322999b9be4929590628c900e9",
+  "other_fields_sha256": "efdfae129ab583c98b8351c9f2988409c53a0ab294cf5a72c530c3335283f450",
+  "text_sha256": "985c148624de9f219f7f7f75f726dc8d5de490322e251fe6d8e03ce81845a401",
+  "bytes": 3897
+ },
+ "s9-rer-under-peg.json": {
+  "file_sha256": "fc8b50ba6224177a7e40f64caedff1ae7067a94eefe200352a6076145886267c",
+  "data_sha256": "f57766d140ab1d93d763bb20e80a8856edb76be35ed7f425329b36c516a720b6",
+  "other_fields_sha256": "e3de8b35964a25b602e3fb55d15dc3df42b7879079b01f36f14ace1be1ea48a7",
+  "text_sha256": "bd6f631df6a629f7b795407905b3760d41f5d6e0113f50e142d88d74f2bf751b",
+  "bytes": 6473
+ },
+ "s9-sector-shares.json": {
+  "file_sha256": "0afa6be1890df050ab6f6183f9008ceb763570ab4a0e278c91a14040e151d8dd",
+  "data_sha256": "8f5c0c2cfe2bad27aba127c23d8031e28e6390a8468b279f0ec2cc0a6a701ec2",
+  "other_fields_sha256": "50b2df0609ea4171fa094ba07e4dd7b5d11ca66762facd3e6792cf75bffb4e7a",
+  "text_sha256": "8db1b53ac7a2f5d56d94b847f512227a6988cdd4c86e8a47fcfc707be4f87c01",
+  "bytes": 4155
+ },
+ "s9-timeline.json": {
+  "file_sha256": "94f0b2f2cf8d2332e669297d70d8f4497f84ba670294e03790484aa2ad8ab3ba",
+  "data_sha256": "9753774395fdd1a95dc9733586e96454c51ac79e170014392e00013e70dc9185",
+  "other_fields_sha256": "2a21f12bf1bd8bce534cc1b9bab7ab88c3e44e8906e6258c34a625cadf3262f7",
+  "text_sha256": "536e36e9596f96439bc26bb0a81384f55499dd308e2cebe28c814475d924ae05",
+  "bytes": 9185
+ },
+ "s9-waemu-inflation.json": {
+  "file_sha256": "ba675df812a4ac574c393498ed5a2d97460737dfb93d0586b24480acadf7f01f",
+  "data_sha256": "62a4198bd9e80584a191b15a7064bc39119362d346f875c834aeaf207ff336dc",
+  "other_fields_sha256": "cfb0c12139bca224ad6e62068f5152e8651eeebb0c0aed8dc492b04cdf425bac",
+  "text_sha256": "ab1ecdf04c6e7fa0d130612f3f0d2e79be0eb93f8bf65e1418b092891711611f",
+  "bytes": 3979
+ },
+ "s9-what-to-watch.json": {
+  "file_sha256": "4dc9494351840f54c56d6b0728dfab10bb1e6bc85c8a5fa78b9c180ec8291b80",
+  "data_sha256": "0e2b01af7e4d983c31a32e46af1de98c60e0fd76e5ffa448cd6e02771ba7655f",
+  "other_fields_sha256": "c711b1bbdffcfa531a4c5da11d8ad73d3c76250e226b83f61413c9a8c8f9008a",
+  "text_sha256": "cb09e4d5bf48520438c290afed125b0dad46448bb7983aad6287cd99c02dd831",
+  "bytes": 9046
+ }
+}

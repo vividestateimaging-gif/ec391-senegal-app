@@ -1,0 +1,164 @@
+{
+ "id": "s9-what-to-watch",
+ "title": "What to watch: the indicators that would show Dutch disease, and where they stand",
+ "subtitle": "Latest readings from the section 9 charts, with the bad sign to look for",
+ "type": "table",
+ "units": "mixed, stated in each row",
+ "data": {
+  "columns": [
+   "What to watch",
+   "Latest reading",
+   "What would signal Dutch disease",
+   "Source (chart)"
+  ],
+  "rows": [
+   [
+    "Inflation gap with the euro area (the price channel)",
+    "-1.0 points in 2025, -1.5 in 2024",
+    "Senegal's inflation staying above the euro area's for several years in a row",
+    "World Bank WDI (s9-inflation-gap)"
+   ],
+   [
+    "Inflation against the other CFA franc countries",
+    "2025: 1.4% against a WAEMU average of 0.0%, rank 7 of 8 (1 = lowest). September 2026: 1.0% against 1.9%, rank 2 of 8",
+    "Senegal persistently above the zone average, which it was in 2025 but not in September 2026",
+    "BCEAO monthly bulletin (s9-waemu-inflation)"
+   ],
+   [
+    "Bilateral real exchange rate against the euro area (ours)",
+    "97.7 in 2025 (2010 = 100), -2.4% since 2022",
+    "A rising index, which under the peg can only come from Senegalese prices",
+    "Our calculation from World Bank WDI inflation (s9-rer-under-peg)"
+   ],
+   [
+    "IMF real effective exchange rate",
+    "101.1 in 2025 (2010 = 100), +8.2% since 2022, rank 25 of 42 in Sub-Saharan Africa (1 = smallest rise)",
+    "Further real appreciation that is not explained by the euro or by partner currencies",
+    "IMF Africa Regional Economic Outlook (s9-rer-under-peg)"
+   ],
+   [
+    "Growth outside oil and gas",
+    "2.2% in 2025 and 3.0% in 2024, against 6.2% a year in 2015-2019. IMF staff: 4.7% year on year in Q1 2026",
+    "Non-oil growth staying below its pre-oil average once the debt crisis fades",
+    "IMF Africa REO and press release (s9-growth-split)"
+   ],
+   [
+    "Non-oil exports (total minus HS 2709, 2710 and 2711)",
+    "5.7 billion US dollars in 2025, 4.3 billion in 2024, 4.2 billion in 2023 (Senegal's own report)",
+    "Falling non-oil exports, fish and chemicals in particular, while oil exports rise",
+    "UN Comtrade, Senegal as reporter (s9-export-mix)"
+   ],
+   [
+    "Manufacturing share of GDP (the resource movement channel)",
+    "13.2% in 2025, 14.5% in 2023, 17.0% in 2015",
+    "A faster decline after 2024 than before it, with services rising",
+    "World Bank WDI (s9-sector-shares)"
+   ],
+   [
+    "Government revenue and the oil take",
+    "Revenue excluding grants 20.3% of GDP in 2025, 19.7% in 2023. Actual oil and gas revenue for 2024 and 2025 not yet published by an approved source. IMF 2019 plan: 0.5% of GDP in 2022 and 0.9% in 2023, 1.6% a year on average over 2024 to 2040, about 1.5% over 25 years and around 3% at the 2030 peak",
+    "A revenue jump spent on non-traded goods and wages, rather than saved in the two funds or used to cut debt",
+    "IMF Africa REO and country reports (s9-fiscal-balance)"
+   ],
+   [
+    "Public debt",
+    "127.7% of GDP in 2025 (IMF WEO), rank 182 of 191 worldwide and 45 of 46 in Sub-Saharan Africa (1 = lowest). World Bank: 118.9% in 2025, 118.2% forecast for 2028. New IMF program agreed at staff level on 1 September 2026",
+    "Borrowing against future oil revenue, which is the Norway lesson in reverse",
+    "IMF WEO, World Bank MPO, IMF press release (s9-debt)"
+   ],
+   [
+    "Current account",
+    "-1.2% of GDP in 2025 (IMF), -5.5% (World Bank), from -19.8% in 2023",
+    "The balance swinging with the oil price, as class showed for oil exporters, and widening again if volumes fall",
+    "IMF WEO, World Bank MPO, BCEAO (s9-current-account)"
+   ],
+   [
+    "Profits and interest paid abroad (GDP versus GNI)",
+    "BCEAO primary income balance -5.5% of GDP in 2024, -3.7% in 2023 (negative = net payments abroad)",
+    "A larger primary income deficit as foreign operators repatriate oil profits, so GNI grows less than GDP",
+    "BCEAO balance of payments 2024, Tableau 1"
+   ],
+   [
+    "Crude volumes (the plateau)",
+    "January to September 2026: 4.29 million tonnes, +13.1% on the same months of 2025. World Bank: output already at capacity, easing from its 2025 peak",
+    "Tonnes falling from 2026 on while export values depend on the oil price",
+    "ANSD monthly bulletins, World Bank MPO (s9-monthly-tonnes)"
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "IMF DataMapper, World Economic Outlook (October 2026), PCPIPCH: inflation, all economies",
+   "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), EREER: real effective exchange rate",
+   "url": "https://www.imf.org/external/datamapper/api/v1/EREER/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), NGDPXO_RPCH: real non-oil GDP growth",
+   "url": "https://www.imf.org/external/datamapper/api/v1/NGDPXO_RPCH/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF DataMapper, World Economic Outlook (October 2026), GGXWDG_NGDP: general government gross debt",
+   "url": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF DataMapper, World Economic Outlook (October 2026), BCA_NGDPD: current account balance",
+   "url": "https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), GGRXG_GDP: revenue excluding grants",
+   "url": "https://www.imf.org/external/datamapper/api/v1/GGRXG_GDP/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, FP.CPI.TOTL.ZG (inflation)",
+   "url": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2025&per_page=2000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, NV.IND.MANF.ZS (manufacturing value added, % of GDP)",
+   "url": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.IND.MANF.ZS?format=json&date=2000:2025&per_page=2000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UN Comtrade public preview, Senegal's own report for 2025: exports by chapter",
+   "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), monthly bulletins January 2023 to September 2026 (listing page)",
+   "url": "https://www.ansd.sn/node/13514",
+   "retrieved": "2026-11-09"
+  },
+  {
+   "name": "World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028)",
+   "url": "https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Tableau 1 (primary income and nominal GDP)",
+   "url": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "BCEAO, Bulletin mensuel des statistiques, September 2026",
+   "url": "https://www.bceao.int/sites/default/files/2026-11/Bulletin%20mensuel%20des%20statistiques%20-%20Septembre%202026.pdf",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Each row names an indicator, its latest reading from our charts, and what a Dutch disease signal would look like. Readings are from the IMF (WEO and Africa REO, October 2026), World Bank WDI and the April 2026 Macro Poverty Outlook, BCEAO's 2024 balance of payments report and September 2026 statistical bulletin, UN Comtrade (Senegal's own reports) and ANSD's monthly bulletins to September 2026. The primary income balance is BCEAO's figure in billion CFA francs divided by BCEAO's nominal GDP from the same table. Only 19 months of production sit in the annual data (first oil 11 June 2024 to end-2025) and 28 months in ANSD's monthly data (to September 2026). Dutch disease is a multi-year process, so none of these readings can confirm or rule it out yet.",
+ "takeaway": "As of the latest data none of the price or sector indicators shows Dutch disease: inflation is below the euro area's, the bilateral real rate is lower than before oil, non-oil exports grew and manufacturing's slide predates oil. The live risks are fiscal and external: debt near 128% of GDP, oil revenue still unpublished, a current account that will move with the oil price, and a production plateau the World Bank already expects.",
+ "rubric_rows": [
+  "9.2",
+  "X2"
+ ],
+ "script": "analysis/s9/watch.py",
+ "section": "9"
+}

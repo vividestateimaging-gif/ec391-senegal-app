@@ -1,0 +1,195 @@
+{
+ "id": "s9-timeline",
+ "title": "From discovery to first oil and a debt crisis: the dated events behind the case study",
+ "subtitle": "Each event with its approved source and the quote that supports it",
+ "type": "table",
+ "units": "dates",
+ "data": {
+  "columns": [
+   "When",
+   "What happened",
+   "Source",
+   "Quote checked in the source file"
+  ],
+  "rows": [
+   [
+    "12 January 1994",
+    "CFA franc devalued by 50% against the French franc",
+    "BCEAO chronology of the BCEAO and WAEMU (Oct 2025 edition)",
+    "Le franc CFA est dévalué de 50% par rapport au fran"
+   ],
+   [
+    "1 January 1999",
+    "CFA franc pegged to the euro at 655.957 FCFA per euro",
+    "BCEAO, Histoire du franc CFA (web page)",
+    "Arrimage du FCFA à l'euro 1er janvier 1999 655,957 FCFA = 1 euro"
+   ],
+   [
+    "2014",
+    "Oil found in the SNE field off Dakar, the field now called Sangomar",
+    "IMF Country Report 19/28, Selected Issues (Jan 2019)",
+    "In 2014, substantial oil discoveries off the coast of Senegal south of Dakar were reported in the SNE field"
+   ],
+   [
+    "2016",
+    "Gas found in the Grand Tortue Ahmeyim (GTA) field, an area shared with Mauritania",
+    "IMF Country Report 19/28, Selected Issues (Jan 2019)",
+    "large gas reserves were found in the Greater Tortue deposit, notably in the Grand Tortue/Ahmeyim (GTA) and Terranga fields in 2016. The GTA area is shared between Senegal and Mauritania"
+   ],
+   [
+    "2019",
+    "Local content law for the hydrocarbon sector (Loi n°2019-04)",
+    "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Box 3 (printed p.8)",
+    "Depuis l'adoption de la Loi n°2019-04 sur le contenu local dans le secteur des hydrocarbures"
+   ],
+   [
+    "January 2019",
+    "IMF expected production to start in 2022",
+    "IMF Country Report 19/28, Selected Issues (Jan 2019)",
+    "production is expected to start in 2022"
+   ],
+   [
+    "January 2019",
+    "IMF lists Cairn Energy as Sangomar's operator with 40%, next to Woodside (35%), FAR (15%) and Petrosen (10%)",
+    "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 1",
+    "Sangomar Block Cairn Energy PLC (40%) ● Woodside (35%)● FAR (15%)● Petrosen (10%)"
+   ],
+   [
+    "January 2019",
+    "IMF lists Kosmos as operator of the block that holds GTA with 30%, next to BP (60%) and Petrosen (10%)",
+    "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 1",
+    "Saint Louis off-shore profond Block (Greater Tortue deposit) Kosmos (30%) ● BP (60%)● Petrosen (10%)"
+   ],
+   [
+    "2022",
+    "Hydrocarbon revenue law: a fiscal rule excluding resource revenue, a stabilization fund and an intergenerational fund",
+    "IMF Country Report 23/250 (July 2023), Annex IV (printed p.50)",
+    "In 2022, the law on the management of hydrocarbons created a new fiscal framework"
+   ],
+   [
+    "26 June 2023",
+    "IMF Executive Board approves the EFF/ECF and RSF arrangements",
+    "IMF Press Release 24/226 (June 2024)",
+    "The EFF/ECF and RSF arrangements were approved by the IMF Executive Board on June 26, 2023"
+   ],
+   [
+    "December 2023",
+    "IMF expects oil production to be delayed (to the second half of 2024)",
+    "IMF Country Report 23/435 (Dec 2023)",
+    "Oil production is expected to be delayed in the Sangomar field"
+   ],
+   [
+    "2024",
+    "BCEAO names Woodside, MODEC and Subsea7 as the partners at Sangomar, with more than 775 billion FCFA of local spending",
+    "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Box 3 (printed p.8)",
+    "A Sangomar, les partenaires Woodside, MODEC et Subsea7 totalisent plus de 775 milliards de francs CFA"
+   ],
+   [
+    "11 June 2024",
+    "Sangomar first oil",
+    "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (printed p.6 and Box 3)",
+    "First Oil de Sangomar (11 juin)"
+   ],
+   [
+    "31 December 2024",
+    "First GTA well opened",
+    "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (Box 3)",
+    "Grand Tortue Ahmeyim (GTA, 31 décembre)"
+   ],
+   [
+    "12 February 2025",
+    "Court of Auditors report on 2019-2023 public finances published",
+    "IMF Press Release 25/282 (Aug 2025)",
+    "Court of Auditors' report published on February 12, 2025"
+   ],
+   [
+    "May 2025",
+    "First LNG export recorded in ANSD's monthly trade bulletin",
+    "ANSD, BMSCE monthly bulletins (data, not a cargo date)",
+    "LNG line first positive: 9.0 billion FCFA, 36 thousand tonnes"
+   ],
+   [
+    "August 2025",
+    "Central government debt revised from 74.4% to 111.0% of GDP at end-2023",
+    "IMF Press Release 25/282 (Aug 2025)",
+    "revise the stock of central government debt from 74.4 percent to 111.0 percent of GDP at end-2023"
+   ],
+   [
+    "April 2026",
+    "World Bank: hydrocarbon production is already at capacity and eases from its 2025 peak",
+    "World Bank Macro Poverty Outlook, Senegal, April 2026",
+    "as hydrocarbon production, already at capacity, eases from its 2025 peak"
+   ],
+   [
+    "1 September 2026",
+    "IMF staff-level agreement on a new 36-month ECF (about 2.2 billion US dollars), subject to Board approval",
+    "IMF Press Release 26/282 (1 Sep 2026)",
+    "Financial envelope: about US$2.2 billion"
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "IMF Country Report 19/28, Selected Issues (Jan 2019): discoveries, the 2019 production plan and Table 1 (owners and shares in 2019)",
+   "url": "https://www.imf.org/-/media/files/publications/cr/2019/cr1928-senegal-si.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF Country Report 23/250 (July 2023), Annex IV: the 2022 hydrocarbon revenue law",
+   "url": "https://www.imf.org/-/media/files/publications/cr/2023/english/1senea2023002.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF Press Release 24/226 (June 2024): program approval date",
+   "url": "https://www.imf.org/en/news/articles/2024/06/18/pr24226-senegal-imf-staff-concludes-mission-2nd-reviews-eff-ecf-rsf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF Press Release 25/282 (Aug 2025): audit and debt revision",
+   "url": "https://www.imf.org/en/news/articles/2025/08/26/pr25282-senegal-imf-staff-concludes-visit",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: first oil and first GTA well, local content law and the Sangomar partners (Box 3)",
+   "url": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "BCEAO, Chronologie des evenements marquants de l'histoire de la BCEAO et de l'UMOA (Oct 2025)",
+   "url": "https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "BCEAO, Histoire du franc CFA: the 1999 euro peg at 655.957 FCFA per euro",
+   "url": "https://www.bceao.int/fr/content/histoire-du-franc-cfa",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF Country Report 23/435 (Dec 2023): production delay",
+   "url": "https://www.imf.org/-/media/files/publications/cr/2023/english/1senea2023003.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF Press Release 26/282 (1 Sep 2026): staff-level agreement",
+   "url": "https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Macro Poverty Outlook, Senegal, April 2026 (two-page country note)",
+   "url": "https://documents.worldbank.org/curated/en/099816508072670334/pdf/Bulk-912454e4-43cb-4187-b79d-bce49842500a.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), monthly bulletins January 2023 to September 2026 (listing page)",
+   "url": "https://www.ansd.sn/node/13514",
+   "retrieved": "2026-11-09"
+  }
+ ],
+ "note": "19 dated events. Every row rests on a quote from a saved file of an approved source (IMF country reports and press releases, BCEAO reports and web pages, the World Bank's Macro Poverty Outlook, ANSD bulletins), checked by script before it was written here. Dates about the oil and gas start-up come from BCEAO's 2024 balance of payments report only. The owners and their shares are the IMF's table of January 2019, years before first oil, and BCEAO's 2024 report names the Sangomar partners. Not stated because no approved source gives them: the owners' shares at first oil and the first LNG cargo date. The ANSD row is a data observation, the month the LNG export line first turns positive.",
+ "takeaway": "Ten years passed between the 2014 discovery and first oil on 11 June 2024, and the money arrived into a hidden-debt crisis that surfaced in 2025. The policy response to the Dutch disease risk was written before production: a local content law in 2019 and a revenue law with a stabilization fund and an intergenerational fund in 2022.",
+ "rubric_rows": [
+  "9.1"
+ ],
+ "script": "analysis/s9/timeline.py",
+ "section": "9"
+}

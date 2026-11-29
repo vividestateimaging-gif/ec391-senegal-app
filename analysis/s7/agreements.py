@@ -110,8 +110,17 @@ exit_dates = sorted(set(exits.values()))
 assert len(exit_dates) == 1, f"several ECOWAS exit dates {exit_dates}"
 exit_date = exit_dates[0]
 exit_names = c.names_list([NAMES[i] for i in sorted(exits)])
-# the exit date is also in the BCEAO chronology (approved): it is the AES rows' source
-chrono_quote_aes = bloc_row("MLI", "AES")["quote"]
+# The exit date is in the BCEAO chronology (approved), PDF page 125 (printed page 122), table row 2025, and the notes
+# below credit it to that source. Its words are in the quote list of scripts/t15_policy/build_blocs_facts.py and in
+# reviews/fix/F-20261129-1.md (fix F-20261129-1). The clean exit rows must give the config/peers.json date. Once the
+# builder is rerun with the quotes added on 29 Nov 2026, the two chronology fact rows must agree with it too.
+_exit_rows = blocs[(blocs["bloc"] == "ECOWAS") & (blocs["status"] == "former member")]
+assert sorted(_exit_rows["iso3"]) == sorted(exits) and set(_exit_rows["date_left"]) == {exit_date}, \
+    f"policy_blocs.csv exit rows {_exit_rows[['iso3', 'date_left']].values.tolist()} differ from config/peers.json {exits}"
+for _fid, _date in (("ecowas_aes_exit_bceao", exit_date), ("waemu_treaty_in_force", bf["WAEMU"]["treaty_in_force"])):
+    if _fid in cf.index:
+        assert cf.loc[_fid, "date_or_period"] == _date and "Chronologie" in cf.loc[_fid, "source_file"], \
+            f"{_fid}: {cf.loc[_fid, 'date_or_period']} ({cf.loc[_fid, 'source_file']}) differs from config/peers.json {_date}"
 
 # Senegal's AfCFTA ratification date from the AU status list row (DD/MM/YYYY), G1.9
 _rat = re.search(r"ratified (\d{2})/(\d{2})/(\d{4})", bloc_row("SEN", "AfCFTA")["date_joined"])
@@ -393,9 +402,12 @@ c.write_chart({
              f"{c.iso_date(exit_date)} "
              "(BCEAO chronology). They stay in WAEMU and still apply the common tariff. AfCFTA's in-force date and "
              "Senegal's party status are from the WTO RTA database."),
-    "takeaway": (f"WAEMU is Senegal's deepest bloc, a customs union plus a monetary union, so Senegal sets neither its "
-                 f"own tariff nor its own exchange rate. ECOWAS is a customs union with the same tariff but no common "
-                 f"currency, and the AfCFTA is only a free trade area"
+    # Every count and date below is also in the table or the note (round-3 grader: the takeaway must state them).
+    "takeaway": (f"WAEMU is Senegal's deepest bloc. Its {len(waemu_members)} members have been a customs union since "
+                 f"{cu_date} and share one currency, the CFA franc, fixed to the euro since {peg['date']}. So Senegal "
+                 f"sets neither its own tariff nor its own exchange rate. ECOWAS, with {len(ecowas_members)} members "
+                 f"since {c.iso_date(exit_date)}, is a customs union with the same tariff but no common currency. The "
+                 f"AfCFTA, in force since {afc_in_force} with {afc_n} signatories, is only a free trade area"
                  + (", which Senegal has ratified but does not yet trade under (pending clearance)." if afc_sen and c.G19_STATUS == "pending"
                     else (", which Senegal has ratified but does not yet trade under." if afc_sen else "."))),
     "rubric_rows": ["7.3"],

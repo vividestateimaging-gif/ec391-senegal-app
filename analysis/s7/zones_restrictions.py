@@ -129,8 +129,11 @@ sez_rows = [
      "strategic sectors, or that export or replace imports) and a Socially Responsible Investment regime",
      cite("code_2025"), "New"],
 ]
-extra = c.official(f"Zone firms also pay a {tax_dom}% tax on turnover they sell inside Senegal, and lose approval if "
-                   f"they miss the export threshold", "sez_law_terms", CID, SRC_SEZ_TAX)
+# Loi 2017-07, Article 3 (FAOLEX sen165641, PDF page 2 of 5): the approval "peut faire l'objet de retrait" (may be
+# withdrawn) for failing the eligibility criteria, notably the export threshold, with the procedure set by regulation.
+# So the firm can lose it, not "loses" it (fix F-20261129-1, quote in reviews/fix/F-20261129-1.md).
+extra = c.official(f"Zone firms also pay a {tax_dom}% tax on turnover they sell inside Senegal, and can have their "
+                   f"approval withdrawn if they miss the export threshold", "sez_law_terms", CID, SRC_SEZ_TAX)
 if extra:
     sez_rows.insert(5, [law_month, f"Domestic sales and export rule (Loi {LAW_TAX})", extra,
                         "Journal officiel via FAOLEX", "In force"])

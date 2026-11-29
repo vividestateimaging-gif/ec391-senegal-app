@@ -100,14 +100,17 @@ FACTS = [
      "les exportations de pétrole brut sont majoritairement destinées à la Chine, qui absorbe 65,0% du volume exporté, "
      "suivie de l'Italie (16,2%), des Pays-Bas (9,0%) et de l'Espagne (8,3%)",
      "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (printed p.13, the text above Graphique 14)"),
+    # The 2022 law and its 10% rule (fix round 3, claims-report caveat 3). Both quotes sit in Annex IV, paragraph 1, on PDF
+    # page 54 of Country Report 23/250, whose printed page number is 50 (checked again with pypdf and pdfplumber). The
+    # BCEAO 2024 report does not mention the funds, so the page credits the 2022 law to the IMF report only.
     ("law_2022_revenue", "2022", "Hydrocarbon revenue law: a fiscal rule excluding resource revenue, a stabilization fund and an intergenerational fund", "", "",
      "data/raw/imf/country-reports/CR23-250_2023-07_senegal_program-request.pdf", 54,
      "In 2022, the law on the management of hydrocarbons created a new fiscal framework",
-     "IMF Country Report 23/250 (July 2023), Annex IV"),
+     "IMF Country Report 23/250 (July 2023), Annex IV (printed p.50)"),
     ("law_2022_ten_percent", "2022", "At least 10% of oil and gas revenue goes to the intergenerational fund each year", "10", "percent of oil and gas revenue",
      "data/raw/imf/country-reports/CR23-250_2023-07_senegal_program-request.pdf", 54,
      "at least 10 percent of oil and gas revenues allocated to the intergenerational fund each year",
-     "IMF Country Report 23/250 (July 2023), Annex IV"),
+     "IMF Country Report 23/250 (July 2023), Annex IV (printed p.50)"),
     ("imf_program_2023", "2023-06-26", "IMF Executive Board approves the EFF/ECF and RSF arrangements", "", "",
      "data/raw/imf/press/pr24226_2024-06-18_2nd-reviews-mission-senegal.html", "",
      "The EFF/ECF and RSF arrangements were approved by the IMF Executive Board on June 26, 2023",

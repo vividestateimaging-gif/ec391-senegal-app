@@ -155,7 +155,7 @@ def main() -> None:
               f"report expects oil and gas revenue to reach around {plan['peak_pct']}% of GDP at peak production in {plan['peak_year']} and "
               f"to average about {plan['avg25_pct']}% of GDP a year over a {plan['avg25_years']}-year period (paragraph 35, quote: "
               f"'{plan['quote_para35']}'). The 2022 hydrocarbon revenue law sends at least {ten['value']}% of oil and gas revenue to an "
-              f"intergenerational fund each year (Country Report 23/250). Actual oil and gas revenue for {c.OIL_YEAR} and {L} is not yet in "
+              f"intergenerational fund each year ({ten['source_name']}, quote: '{ten['quote']}'). Actual oil and gas revenue for {c.OIL_YEAR} and {L} is not yet in "
               f"a published approved source. The overall deficit was {f(-sen_bal[c.OIL_YEAR])}% of GDP in {c.OIL_YEAR} and {f(-sen_bal[L])}% "
               f"in {L} on the WEO, matching the IMF staff figures of {d24['value']}% and {d25['value']}% (quote: '{d24['quote']}'). "
               f"{GDP_BASIS}: each ratio is the IMF's or the World Bank's own, on its own GDP, because the approved IMF and World Bank files "

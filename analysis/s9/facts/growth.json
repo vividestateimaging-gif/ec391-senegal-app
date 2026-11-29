@@ -84,6 +84,15 @@
   "regional_n": 43,
   "value": 2.2274
  },
+ "rank_growth_wdi_s2": {
+  "global": 20,
+  "global_n": 186,
+  "regional": 7,
+  "regional_n": 46,
+  "value": 6.7,
+  "year": 2025,
+  "source": "World Bank WDI, section 2 chart s2-macro-ranks"
+ },
  "wb_growth": {
   "2025": 6.7,
   "2026": 2.2,

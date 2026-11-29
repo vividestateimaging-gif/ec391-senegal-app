@@ -1,0 +1,202 @@
+{
+ "id": "s9-export-mix",
+ "title": "Oil arrives in the export mix: Senegal's goods exports by product, 2019-2025",
+ "subtitle": "BACI to 2024, Senegal's own Comtrade report for 2025, billion current US dollars",
+ "type": "stacked_bar",
+ "x_label": "Year (2025 = Senegal's own report, not yet in BACI)",
+ "y_label": "Goods exports, billion current US dollars",
+ "units": "billion current US dollars",
+ "data": {
+  "series": [
+   {
+    "name": "Crude oil (HS 2709)",
+    "iso3": "SEN",
+    "x": [
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025 (Senegal's report)"
+    ],
+    "y": [
+     0.0336,
+     0.007,
+     0.0175,
+     0.0267,
+     0.0175,
+     0.9186,
+     2.6306
+    ]
+   },
+   {
+    "name": "Petroleum gas (HS 2711)",
+    "iso3": "SEN",
+    "x": [
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025 (Senegal's report)"
+    ],
+    "y": [
+     0.0057,
+     0.0063,
+     0.0125,
+     0.0131,
+     0.0069,
+     0.0112,
+     0.2086
+    ]
+   },
+   {
+    "name": "Refined petroleum products (HS 2710)",
+    "iso3": "SEN",
+    "x": [
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025 (Senegal's report)"
+    ],
+    "y": [
+     0.8517,
+     0.6971,
+     0.7444,
+     1.2117,
+     1.0854,
+     1.1757,
+     1.4604
+    ]
+   },
+   {
+    "name": "Other fuels (rest of HS 27)",
+    "iso3": "SEN",
+    "x": [
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025 (Senegal's report)"
+    ],
+    "y": [
+     0.0109,
+     0.0074,
+     0.0079,
+     0.0081,
+     0.0099,
+     0.0135,
+     0.0122
+    ]
+   },
+   {
+    "name": "Fish (HS 03)",
+    "iso3": "SEN",
+    "x": [
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025 (Senegal's report)"
+    ],
+    "y": [
+     0.5569,
+     0.4738,
+     0.504,
+     0.4926,
+     0.514,
+     0.422,
+     0.5349
+    ]
+   },
+   {
+    "name": "Gold and precious metals (HS 71)",
+    "iso3": "SEN",
+    "x": [
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025 (Senegal's report)"
+    ],
+    "y": [
+     0.7962,
+     0.8005,
+     1.0659,
+     1.352,
+     1.0726,
+     0.826,
+     1.6849
+    ]
+   },
+   {
+    "name": "Everything else",
+    "iso3": "SEN",
+    "x": [
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025 (Senegal's report)"
+    ],
+    "y": [
+     2.6264,
+     2.4545,
+     3.2796,
+     3.897,
+     3.2789,
+     3.4606,
+     3.4424
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "CEPII BACI HS02 V202601 (2002-2024), Senegal as exporter, values FOB in current US dollars",
+   "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UN Comtrade public preview, Senegal's own report for 2025: exports by HS chapter",
+   "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UN Comtrade public preview, Senegal's own report for 2025: exports of HS 2709, 2710 and 2711",
+   "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UN Comtrade public preview, Senegal's own report for 2024: exports by HS chapter, used for the overlap note",
+   "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UN Comtrade public preview, Senegal's own report for 2024: exports of HS 2709, 2710 and 2711",
+   "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Stacked bars are Senegal's goods exports by product group in billion current US dollars. 2019 to 2024 come from CEPII BACI (HS 2002, partner-reconciled, FOB). The 2025 bar is Senegal's own customs report to UN Comtrade (HS 2022, FOB, keyless public preview), which BACI will only reconcile in 2027, so it is labeled as Senegal's own report. The two sources differ for the same year: for 2024, BACI gives total exports of 6.83 billion and crude of 0.92 billion, while Senegal's report gives 6.31 and 0.76 billion (chart s3-structure-2025-comtrade compares them chapter by chapter). Crude oil and gas in the takeaway means HS 2709 plus HS 2711. Crude alone was 13.5% of exports in 2024 on BACI and 26.4% in 2025 on Senegal's report, the shares in s3-fuel-export-share. From 2019 to 2024 the HS 2711 line is not natural gas: HS 271113 ('Petroleum gases and other gaseous hydrocarbons: liquefied, butanes' in BACI's product list) was at least 98.7% of it every year. Gold and precious metals is all of HS chapter 71. Fish is HS chapter 03 only. Refined petroleum products come from the Dakar refinery, which still imports crude (see s9-monthly-tonnes). Non-oil exports in the takeaway are total exports minus HS 2709, 2710 and 2711 on Senegal's own report.",
+ "takeaway": "Crude oil and gas were 0.4% of Senegal's exports in 2023 and 13.6% in 2024 on BACI, and 28.5% in 2025 on Senegal's own report, when total exports reached 10.0 billion US dollars. Non-oil exports, meaning total exports minus HS 2709, 2710 and 2711, did not shrink: on Senegal's report they were 4.2 billion in 2023, 4.3 billion in 2024 and 5.7 billion in 2025.",
+ "rubric_rows": [
+  "9.1",
+  "9.2"
+ ],
+ "script": "analysis/s9/oil_arrival.py",
+ "section": "9"
+}

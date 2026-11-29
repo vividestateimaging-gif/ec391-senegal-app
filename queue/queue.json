@@ -420,7 +420,8 @@
     "F-20261126-12",
     "F-20261129-1",
     "F-20261129-2",
-    "F-20261129-3"
+    "F-20261129-3",
+    "F-20261129-4"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.1",
@@ -479,7 +480,8 @@
     "F-20261126-12",
     "F-20261129-1",
     "F-20261129-2",
-    "F-20261129-3"
+    "F-20261129-3",
+    "F-20261129-4"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.2",
@@ -538,7 +540,8 @@
     "F-20261126-12",
     "F-20261129-1",
     "F-20261129-2",
-    "F-20261129-3"
+    "F-20261129-3",
+    "F-20261129-4"
    ],
    "not_before": null,
    "workflow_ref": "WORKFLOW.md section 3, Wave 5 T5.3",
@@ -564,7 +567,7 @@
    "done_when": "Zero number mismatches, zero failed claims, grader 90+ on the 80% it can see. Max 3 fix rounds, then needs_human with reviews/gate3-questions.md",
    "status": "todo",
    "attempts": 0,
-   "notes": "Fix rounds: 3. Round 3 started Nov 29 from the round 2 re-check: T5.1 (0 mismatches, 0 untraceable, two sentences with hidden years), T5.2 (0 wrong, 2 unsupported from one finding, 1 imprecise wording, 3 facts with no recorded quote) and T5.3 (90.0 of 100 on the visible 80%, target met). Fix tasks F-20261129-1 to -3. This is the last fix round: after the round 3 re-check, write reviews/gate3-questions.md, mark T5.4 done and list leftovers in queue/NEEDS-YOU.md. Round 2: Round 2 started Nov 26 from the round 1 re-check: T5.1 (2 mismatches from one s5 rounding slip, 1 untraceable link, 4 citation URLs off the manifest), T5.2 (0 wrong, 3 unsupported, 3 caveats) and T5.3 (88 of 100 on the visible 80%, target 90). Fix tasks F-20261126-1 to -11. Not queued, left for Cayden in NEEDS-YOU: AI-CHECKS Our take (+2), Ramondo clearances (+1), the 2024 change of government in s1 (against G1.10 and D9), and whether D2 should also name s9 revenue, fiscal balance, exports and net FDI ratios. T5.1 to T5.3 re-run after the round 2 fixes. Round 1 started Nov 25 from T5.1 (185 mismatches, 3 ranking bugs M1 to M3), T5.2 (3 wrong claims, 1 against D17(c)) and T5.3 (88 of 100 on the visible 80%). Fix tasks: F-20261124-2 (widened) and F-20261125-1 to -8. T5.1 to T5.3 re-run after them. Nov 25 18:50: F-20261125-12 to -14 added (IMF zeros, and the old net-FDI shares on s7 and home, both from F-20261125-8). T5.1 to T5.3 now wait on them too. Nov 25 22:30: F-20261125-16 and -17 done. F-20261125-18 (s6 note wording after the app's zero labels) and -19 (phone axis titles) added. T5.1 to T5.3 now wait on them too. Still fix round 1."
+   "notes": "Fix rounds: 3. Round 3 started Nov 29 from the round 2 re-check: T5.1 (0 mismatches, 0 untraceable, two sentences with hidden years), T5.2 (0 wrong, 2 unsupported from one finding, 1 imprecise wording, 3 facts with no recorded quote) and T5.3 (90.0 of 100 on the visible 80%, target met). Fix tasks F-20261129-1 to -4 (-4 added Nov 29 12:33 from the design audit). This is the last fix round: after the round 3 re-check, write reviews/gate3-questions.md, mark T5.4 done and list leftovers in queue/NEEDS-YOU.md. Round 2: Round 2 started Nov 26 from the round 1 re-check: T5.1 (2 mismatches from one s5 rounding slip, 1 untraceable link, 4 citation URLs off the manifest), T5.2 (0 wrong, 3 unsupported, 3 caveats) and T5.3 (88 of 100 on the visible 80%, target 90). Fix tasks F-20261126-1 to -11. Not queued, left for Cayden in NEEDS-YOU: AI-CHECKS Our take (+2), Ramondo clearances (+1), the 2024 change of government in s1 (against G1.10 and D9), and whether D2 should also name s9 revenue, fiscal balance, exports and net FDI ratios. T5.1 to T5.3 re-run after the round 2 fixes. Round 1 started Nov 25 from T5.1 (185 mismatches, 3 ranking bugs M1 to M3), T5.2 (3 wrong claims, 1 against D17(c)) and T5.3 (88 of 100 on the visible 80%). Fix tasks: F-20261124-2 (widened) and F-20261125-1 to -8. T5.1 to T5.3 re-run after them. Nov 25 18:50: F-20261125-12 to -14 added (IMF zeros, and the old net-FDI shares on s7 and home, both from F-20261125-8). T5.1 to T5.3 now wait on them too. Nov 25 22:30: F-20261125-16 and -17 done. F-20261125-18 (s6 note wording after the app's zero labels) and -19 (phone axis titles) added. T5.1 to T5.3 now wait on them too. Still fix round 1."
   },
   {
    "id": "G3-REVIEW",
@@ -1066,10 +1069,10 @@
    ],
    "not_before": null,
    "workflow_ref": "reviews/fix/F-20261125-4.md Only Cayden can do",
-   "done_when": "brew install poppler done, scripts/t15_policy/build_blocs_facts.py rerun, data/clean/policy_blocs.csv unchanged and only the waemu_rules_of_origin row of data/clean/policy_case_facts.csv changed (to 30), Cayden says so in inbox/",
+   "done_when": "brew install poppler done, scripts/t15_policy/build_blocs_facts.py rerun. Expected changes: in data/clean/policy_case_facts.csv the waemu_rules_of_origin row changes to 30 and two new rows appear (ecowas_aes_exit_bceao and waemu_treaty_in_force, 34 to 36 rows). In data/clean/policy_blocs.csv only the three ECOWAS former-member rows (Burkina Faso, Mali, Niger) change, to quote the BCEAO chronology. Nothing else changes. Cayden says so in inbox/",
    "status": "needs_human",
    "attempts": 0,
-   "notes": "Split from F-20261125-4 on Nov 25. Agents may not install system tools. The site already shows 30%. Only the clean fact row still says 40%. Steps in reviews/fix/F-20261125-4.md under Only Cayden can do."
+   "notes": "Nov 29 12:33: done_when updated because F-20261129-1 added two BCEAO chronology quotes to the builder (ECOWAS exit, PDF p.125, and WAEMU treaty in force, PDF p.77). If the builder stops on a new quote, run pdftotext -f 125 -l 125 data/raw/bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf - and check the word 'quittent' appears once (steps in reviews/fix/F-20261129-1.md). Split from F-20261125-4 on Nov 25. Agents may not install system tools. The site already shows 30%. Only the clean fact row still says 40%. Steps in reviews/fix/F-20261125-4.md under Only Cayden can do."
   },
   {
    "id": "F-20261125-11",
@@ -1083,10 +1086,10 @@
    ],
    "not_before": null,
    "workflow_ref": "reviews/fix/F-20261125-4.md Only Cayden can do, step 5",
-   "done_when": "data/clean/policy_case_facts.csv has the 30% row from WTO TPR 2017 para 3.35 and its MANIFEST row (sha, notes, task) matches, analysis/s7/run_all.py gives byte-identical output twice, analysis/s9/run_all.py output unchanged or every change explained, check_numbers.py passes, validator passes",
+   "done_when": "data/clean/policy_case_facts.csv has the 30% row from WTO TPR 2017 para 3.35 and the two new BCEAO chronology rows, data/clean/policy_blocs.csv has the three new ECOWAS quotes, and the MANIFEST rows for both files (sha, rows, notes, task) match. analysis/s7/run_all.py gives byte-identical output twice and its new BCEAO exit checks in agreements.py are active and pass, analysis/s9/run_all.py output unchanged or every change explained, check_numbers.py passes, validator passes",
    "status": "todo",
    "attempts": 0,
-   "notes": "Added Nov 25 by the orchestrator. Runs only after Cayden reruns the blocs builder. Edit only the MANIFEST row for policy_case_facts.csv (never run write_manifest.py). Keep a progress file at reviews/fix/F-20261125-11.md."
+   "notes": "Nov 29 12:33: widened after F-20261129-1 (builder now also writes the ECOWAS exit and WAEMU treaty quotes, and agreements.py checks them once the clean files have them). Edit only the MANIFEST rows for policy_case_facts.csv and policy_blocs.csv (never run write_manifest.py). Added Nov 25 by the orchestrator. Runs only after Cayden reruns the blocs builder. Edit only the MANIFEST row for policy_case_facts.csv (never run write_manifest.py). Keep a progress file at reviews/fix/F-20261125-11.md."
   },
   {
    "id": "F-20261125-12",
@@ -1431,9 +1434,9 @@
    "not_before": null,
    "workflow_ref": "inbox/processed/design-track.md task 1",
    "done_when": "reviews/design/audit.md lists the top 10 design changes ranked by reader impact and grade impact, each with what to change, which files and the risk, based on screenshots of every page at 1440x900 and 390x844 saved under reviews/design/. No file changes outside reviews/design/",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 28 22:40 from inbox/design-track.md (Cayden). Read-only audit. Goal: the site reads better, feels more intuitive and interactive and flows better, without changing any facts, numbers or rubric answers. The grader marked us down for readability and page length (sections 3, 7 and 9 could lose about a quarter). Starts only after fix round 2 (all F-20261126-* tasks) is done. Consider Cayden's ideas listed under D-BUILD in inbox/processed/design-track.md. Keep a progress file at reviews/design/D-AUDIT.md."
+   "status": "done",
+   "attempts": 2,
+   "notes": "Nov 29 12:33 round: done (attempt 2). reviews/design/audit.md has the top 10 ranked, each with what to change, files and risk, plus ideas not to do, a build order and the checks to keep green. Shots of 13 routes plus the gravity block at 1440x900 and 390x844 in reviews/design/shots/. Longest pages: /trade 44,939 px at 1440, /trade-policy 35,901, /macro 31,292, /case-study 30,898. Items 1, 3 and 6 cut /trade by about 45%. Item 3 (gravity page) and item 7 (figure numbers) need content sentences changed, so D-BUILD must leave those parts out or flag them. No changes outside reviews/design/ and reviews/ai-checks/D-AUDIT.md. No server left running. Nov 29 12:33 round: the 09:12 run (attempt 1) was cut off by the usage limit at 09:23. Reset to todo, resume from progress file, relaunched as attempt 2. State at cut-off: progress file reviews/design/D-AUDIT.md: steps 1 and 2 done (routes and serving plan), some shots in reviews/design/shots/. Screenshot script, review, ideas check and audit.md still to do. Added Nov 28 22:40 from inbox/design-track.md (Cayden). Read-only audit. Goal: the site reads better, feels more intuitive and interactive and flows better, without changing any facts, numbers or rubric answers. The grader marked us down for readability and page length (sections 3, 7 and 9 could lose about a quarter). Starts only after fix round 2 (all F-20261126-* tasks) is done. Consider Cayden's ideas listed under D-BUILD in inbox/processed/design-track.md. Keep a progress file at reviews/design/D-AUDIT.md."
   },
   {
    "id": "D-BUILD",
@@ -1480,9 +1483,9 @@
    "not_before": null,
    "workflow_ref": "reviews/claims-report.md finding 1 and caveat 3, reviews/ai-checks/T5.3-r3.md (third entry)",
    "done_when": "(a) The ECOWAS exit date (29 Jan 2025) is settled: open data/raw/bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf with pdfplumber or pypdf (pages 124 to 125 first, then search the whole file). If the chronology dates the exit, the exact French words and PDF page are in reviews/fix/F-20261129-1.md and the quote is added to the quote list of scripts/t15_policy/build_blocs_facts.py so it lands in data/clean/policy_blocs.csv when Cayden reruns the builder (F-20261125-10). Do not hand-edit the clean CSV. If it does not, every 'from the BCEAO' / 'a date we take from the BCEAO' / 'an approved source' wording for the exit date in content/s3.md (3.4), content/s7.md (7.3, 7.7, A note on the data), the notes of s7-agreements, s7-bloc-members, s7-integration-stages, s7-restrictions and gravity-coefficients names the ECOWAS press statement of 29 Jan 2025 with a (pending clearance) note, and reviews/fix/F-20261129-1.md says DECISIONS.md needs the same correction (the orchestrator lists it for Cayden, do not edit DECISIONS.md). (b) The same search is done for the WAEMU treaty 'in force 1 August 1994' (BCEAO chronology) and for the Loi 2017-07 rule that a firm loses its approval if it misses the export threshold (data/raw FAOLEX text for sen165641). Each one found gets its exact words and page in the progress file (and the builder quote list for the chronology one). Each one not found is softened or removed on the page and in the chart note. (c) The takeaway of charts/s7-integration-stages.json states the member counts (8, 12, 54 signatories) and the key dates it shows, through analysis/s7/agreements.py. analysis/s7/run_all.py byte-identical twice, gravity and s3 scripts rerun with only the note text changed, check_content.py s3 s7 gravity and check_cited_numbers.py s3 s7 gravity pass, find_internal_ids.py clean, validator passes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 29 by the orchestrator (T5.4 fix round 3). T5.2-r3 found 0 wrong claims and 2 unsupported, both this one finding: the date is right but the only saved quote for it is the ECOWAS press statement (pending clearance, G1.9). The chronology is quoted elsewhere for the AES creation, the devaluation, the WAEMU signature and customs union, never for the exit. pdfplumber and pypdf are in .venv (poppler is not installed, so build_blocs_facts.py itself cannot run). Edit only content/s3.md, content/s7.md and content/gravity.md (only the sentences named), analysis/s7/, the note-building lines in analysis/s3/ and analysis/gravity/, charts/s7-*, s3-* and gravity-* (through scripts), scripts/t15_policy/build_blocs_facts.py (quote list only) and reviews/. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Change chart text only through the section's scripts. Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/<task id>/. Keep a progress file at reviews/fix/F-20261129-1.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-1.md."
+   "status": "done",
+   "attempts": 2,
+   "notes": "Nov 29 12:33 round: done (attempt 2). The BCEAO chronology dates the ECOWAS exit (PDF p.125, printed p.122, row 2025, 29 janvier: 'Le Burkina Faso, le Mali et le Niger quittent officiellement la ... CEDEAO') and the WAEMU treaty entry into force (PDF p.77, printed p.74, 1er aout 1994). Both quotes added to the builder quote list. The site's BCEAO attribution stays. DECISIONS.md needs no correction. FAOLEX sen165641 Art. 3 says the approval 'peut faire l'objet de retrait' (may be withdrawn), so s7 7.6 and s7-sez-regime were softened. s7-integration-stages takeaway now gives 8, 12, 54 signatories and the key dates. run_all byte-identical twice, s3 and gravity reruns unchanged, 2 of 49 charts changed (text only), validator 144/144, s7 check_numbers 0 failed. Builder rerun (F-20261125-10) now changes more rows: done_when updated. Nov 29 12:33 round: the 09:12 run (attempt 1) was cut off by the usage limit at 09:23. Reset to todo, resume from progress file, relaunched as attempt 2. State at cut-off: progress file reviews/fix/F-20261129-1.md: chart hashes saved, BCEAO chronology dates the ECOWAS exit (PDF p.125) and the WAEMU treaty entry into force (PDF p.77). FAOLEX search and all edits still to do. Added Nov 29 by the orchestrator (T5.4 fix round 3). T5.2-r3 found 0 wrong claims and 2 unsupported, both this one finding: the date is right but the only saved quote for it is the ECOWAS press statement (pending clearance, G1.9). The chronology is quoted elsewhere for the AES creation, the devaluation, the WAEMU signature and customs union, never for the exit. pdfplumber and pypdf are in .venv (poppler is not installed, so build_blocs_facts.py itself cannot run). Edit only content/s3.md, content/s7.md and content/gravity.md (only the sentences named), analysis/s7/, the note-building lines in analysis/s3/ and analysis/gravity/, charts/s7-*, s3-* and gravity-* (through scripts), scripts/t15_policy/build_blocs_facts.py (quote list only) and reviews/. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Change chart text only through the section's scripts. Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/<task id>/. Keep a progress file at reviews/fix/F-20261129-1.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-1.md."
   },
   {
    "id": "F-20261129-2",
@@ -1495,9 +1498,9 @@
    "not_before": null,
    "workflow_ref": "reviews/claims-report.md finding 2 and caveat 3, reviews/verify-report.md (s9 services years), reviews/ai-checks/T5.3-r3.md (second entry)",
    "done_when": "(a) The s9 opening no longer says 'Senegal became an oil and gas exporter in 2024': it says oil in 2024 and gas (LNG) in 2025, matching the site's own sources (first GTA well 31 Dec 2024, first LNG shipments 2025). (b) The 'services did not boom (49.6% to 46.3%)' sentence names its years (2023 to 2025) so it no longer reads as the 2015 to 2023 comparison before it, or uses the 2015 value (51.4%) if the sentence is about 2015 onward. (c) The 'intergenerational fund takes at least 10% of oil and gas revenue' claim has an exact quote with page from a saved approved file (IMF Country Report 23/250 Annex IV, BCEAO BoP 2024 Box 3, or another file already in data/raw), recorded in reviews/fix/F-20261129-2.md and wherever s9 keeps its quote evidence. If no saved file says 10%, the figure is removed and the sentence keeps only what the quote supports. (d) Where s9 gives the 2025 growth rank (21 of 194, IMF WEO), half a sentence says section 2 uses WDI (20 of 186) so the ranks differ. analysis/s9/run_all.py byte-identical twice, check_content.py s9 and check_cited_numbers.py s9 pass, find_internal_ids.py clean, validator passes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 29 by the orchestrator (T5.4 fix round 3). From T5.2-r3 (finding 2, caveat 3), T5.1-r3 (two sentences with right numbers but hidden years, this is the s9 one: 2015 was 51.4%, the chart note already gives all three values) and T5.3-r3 (same growth rate, two world ranks on two pages). Edit only content/s9.md, analysis/s9/, charts/s9-* (through scripts) and reviews/. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Change chart text only through the section's scripts. Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/<task id>/. Keep a progress file at reviews/fix/F-20261129-2.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-2.md."
+   "status": "done",
+   "attempts": 2,
+   "notes": "Nov 29 12:33 round: done (attempt 2). (a) 'an oil exporter in 2024 and a liquefied natural gas exporter in 2025' (LNG year from analysis/s9/facts/monthly.json). (b) services 51.4% in 2015, 49.6% in 2023, 46.3% in 2025. (c) 10% kept: IMF CR 23/250 PDF p.54 (printed p.50) Annex IV para 1 'at least 10 percent of oil and gas revenues allocated to the intergenerational fund each year', now on the page and in the s9-fiscal-balance note. (d) growth rank note names section 2's WDI rank (20 of 186, 7 of 46), read from charts/s2-macro-ranks.json. run_all byte-identical, 4 charts text-only changes, data/clean/s9_case_timeline.csv source cell gained '(printed p.50)' (script output, no numbers, 27 rows). check_content and check_cited_numbers s9 clean (573/0), validator 144/144, s9 check_numbers passes. Nov 29 12:33 round: the 09:12 run (attempt 1) was cut off by the usage limit at 09:23. Reset to todo, resume from progress file, relaunched as attempt 2. State at cut-off: progress file reviews/fix/F-20261129-2.md: chart hashes saved, PDF search for the 10% done (results in scratch), first edits to analysis/s9 and content/s9.md made but not yet checked. Added Nov 29 by the orchestrator (T5.4 fix round 3). From T5.2-r3 (finding 2, caveat 3), T5.1-r3 (two sentences with right numbers but hidden years, this is the s9 one: 2015 was 51.4%, the chart note already gives all three values) and T5.3-r3 (same growth rate, two world ranks on two pages). Edit only content/s9.md, analysis/s9/, charts/s9-* (through scripts) and reviews/. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Change chart text only through the section's scripts. Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/<task id>/. Keep a progress file at reviews/fix/F-20261129-2.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-2.md."
   },
   {
    "id": "F-20261129-3",
@@ -1513,6 +1516,21 @@
    "status": "todo",
    "attempts": 0,
    "notes": "Added Nov 29 by the orchestrator (T5.4 fix round 3). T5.1-r3 found the s3 peer medians (22.2%, 11.2%, 34.2%) cover 2003 to 2024 while Senegal's 39.8% covers 2003 to 2023, and 2024 is the year the page calls incomplete for Ghana and Mali. T5.3-r3 found two manufactures shares for the same years with no sentence on why they differ. Both numbers are right on their own definitions. Edit only content/s3.md, analysis/s3/, charts/s3-* (through scripts) and reviews/. Do not edit content/home.md. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Change chart text only through the section's scripts. Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/<task id>/. Keep a progress file at reviews/fix/F-20261129-3.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-3.md."
+  },
+  {
+   "id": "F-20261129-4",
+   "title": "Section 7: '3 agreements in force' vs not yet trading under the AfCFTA",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "opus",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "reviews/ai-checks/D-AUDIT.md (first entry), reviews/design/audit.md 'Content issues found while auditing'",
+   "done_when": "content/s7.md 7.2 no longer says Senegal 'trades under 3 agreements in force' while 7.2 and 7.3 say it does not yet trade under AfCFTA preferences. It says Senegal is party to 3 agreements in force and trades under the preferences of the two West African ones so far (or equivalent plain wording that matches the pending-clearance AfCFTA status). Any chart takeaway or note, takeaways.md row or home page reference built by analysis/s7 with the same 'trades under' count is fixed through the s7 scripts. analysis/s7/run_all.py byte-identical twice, analysis/s7/check_numbers.py 0 failed, check_content.py s7 and check_cited_numbers.py s7 show no new flags, find_internal_ids.py clean, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 29 12:33 by the orchestrator (T5.4 fix round 3, the last round). Found by the D-AUDIT design audit: content/s7.md says 'Senegal trades under 3 agreements in force' counting the AfCFTA, and a few lines later says 'it does not yet trade under AfCFTA preferences (pending clearance)'. A claim checker would read this as a contradiction. Wording only, no number changes (the 3 stays). Edit only content/s7.md, analysis/s7/, charts/s7-* (through scripts) and reviews/. Do not edit content/home.md: if home has the same wording, report it in the progress file for the orchestrator. Keep G1.9 pending clearance notes. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/F-20261129-4/. Keep a progress file at reviews/fix/F-20261129-4.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-4.md."
   }
  ]
 }

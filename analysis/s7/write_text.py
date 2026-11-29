@@ -99,11 +99,10 @@ row72 = (f"**{tk('s7-agreements')}** Dates and scope: WAEMU signed {c.iso_date(A
 charts72 = "s7-agreements, s7-market-access"
 
 # ---------------------------------------------------------------- 7.3
-w, e, af = A["waemu"], A["ecowas"], A["afcfta"]
-row73 = (f"**{tk('s7-integration-stages')}** WAEMU has {w['n']} members, a customs union since {w['cu_date']} and the CFA "
-         f"franc fixed to the euro since {w['peg_date']}. ECOWAS has {e['n']} members since "
-         f"{c.names_list([NAMES[i] for i in e['exits']])} left on {c.iso_date(e['exit_date'])} (BCEAO), and its common "
-         f"external tariff has applied since {e['cet_start']}. Neither bloc is a full common market yet. "
+# The chart takeaway already gives the member counts and the key dates, so the row adds only what it lacks.
+e = A["ecowas"]
+row73 = (f"**{tk('s7-integration-stages')}** The ECOWAS exit date is from the BCEAO. Both blocs have applied the ECOWAS "
+         f"common external tariff since {e['cet_start']}, and neither is a full common market yet. "
          f"{tk('s7-bloc-members')}")
 charts73 = "s7-integration-stages, s7-bloc-members, s7-cet-bands"
 

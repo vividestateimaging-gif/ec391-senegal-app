@@ -1,0 +1,2246 @@
+{
+ "home": {
+  "390": {
+   "url": "/",
+   "refs": 86,
+   "refChars": 1366,
+   "refsInCards": 0,
+   "maxRefs": 6,
+   "maxRefsText": "Does this fit the Heckscher-Ohlin model? Partly. Counting natural resources as factors, Se",
+   "proseChars": 17057,
+   "pending": {
+    "prose": 2,
+    "chartNote": 0,
+    "chartPendingLine": 1,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 3
+   },
+   "small": {
+    "11px code. in chart-meta": 270,
+    "12px span.peer-group-label in peer-group": 78,
+    "12px span.card-kicker in card": 73
+   },
+   "tables": [],
+   "proseTables": [
+    {
+     "rows": 11,
+     "h": 1194
+    },
+    {
+     "rows": 13,
+     "h": 2137
+    },
+    {
+     "rows": 12,
+     "h": 1168
+    }
+   ],
+   "firstScreen": {
+    "firstChartTop": 7775,
+    "firstH2Top": 618,
+    "firstTakeawayTop": 8286,
+    "vh": 844
+   },
+   "longParas": [
+    {
+     "words": 165,
+     "start": "Dutch disease is when a resource boom makes a country more expensive, ",
+     "top": 17613
+    }
+   ],
+   "qHeads": [],
+   "answers": {
+    "3.3": 1,
+    "3.6": 1,
+    "3.7": 1,
+    "5.2": 1,
+    "5.3": 1,
+    "6.1": 1,
+    "9.1": 1,
+    "9.2": 1
+   }
+  },
+  "1440": {
+   "url": "/",
+   "refs": 86,
+   "refChars": 1366,
+   "refsInCards": 0,
+   "maxRefs": 6,
+   "maxRefsText": "Does this fit the Heckscher-Ohlin model? Partly. Counting natural resources as factors, Se",
+   "proseChars": 16934,
+   "pending": {
+    "prose": 2,
+    "chartNote": 0,
+    "chartPendingLine": 1,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 3
+   },
+   "small": {
+    "11px code. in chart-meta": 270,
+    "12px span.peer-group-label in peer-group": 78,
+    "12px span.card-kicker in card": 73
+   },
+   "tables": [],
+   "proseTables": [
+    {
+     "rows": 11,
+     "h": 707
+    },
+    {
+     "rows": 13,
+     "h": 1204
+    },
+    {
+     "rows": 12,
+     "h": 762
+    }
+   ],
+   "firstScreen": {
+    "firstChartTop": 4802,
+    "firstH2Top": 495,
+    "firstTakeawayTop": 5275,
+    "vh": 900
+   },
+   "longParas": [
+    {
+     "words": 165,
+     "start": "Dutch disease is when a resource boom makes a country more expensive, ",
+     "top": 10962
+    }
+   ],
+   "qHeads": [],
+   "answers": {
+    "3.3": 1,
+    "3.6": 1,
+    "3.7": 1,
+    "5.2": 1,
+    "5.3": 1,
+    "6.1": 1,
+    "9.1": 1,
+    "9.2": 1
+   }
+  }
+ },
+ "s1": {
+  "390": {
+   "url": "/profile",
+   "refs": 42,
+   "refChars": 669,
+   "refsInCards": 2,
+   "maxRefs": 3,
+   "maxRefsText": "The recovery came before oil. Income per person has risen in every phase since the 1994 de",
+   "proseChars": 12671,
+   "pending": {
+    "prose": 0,
+    "chartNote": 0,
+    "chartPendingLine": 0,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 0
+   },
+   "small": {
+    "11px code. in chart-meta": 542,
+    "12px span.event-badge in LI": 8,
+    "12px span.event-badge in is-optional": 5,
+    "12px span.peer-group-label in peer-group": 117,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [
+    {
+     "id": "s1-facts-table",
+     "card": 3372,
+     "table": 2032,
+     "rows": 15,
+     "cols": 3,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s1-phases-table",
+     "card": 1384,
+     "table": 632,
+     "rows": 5,
+     "cols": 8,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s1-timeline-events",
+     "card": 3663,
+     "table": 2010,
+     "rows": 11,
+     "cols": 7,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s1-human-development-table",
+     "card": 2777,
+     "table": 1608,
+     "rows": 9,
+     "cols": 8,
+     "scrollsX": true,
+     "hint": true
+    }
+   ],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": 3780,
+    "firstH2Top": 1546,
+    "firstTakeawayTop": 5877,
+    "vh": 844
+   },
+   "longParas": [],
+   "qHeads": [
+    "1.1 Where is Senegal, who lives there and how is it governed?",
+    "1.2 How did the economy get here? Phases and structural breaks",
+    "1.3 How healthy and educated are Senegalese compared with the region?"
+   ],
+   "answers": {
+    "1.1": 1,
+    "1.2": 5,
+    "1.3": 5
+   }
+  },
+  "1440": {
+   "url": "/profile",
+   "refs": 42,
+   "refChars": 669,
+   "refsInCards": 2,
+   "maxRefs": 3,
+   "maxRefsText": "The recovery came before oil. Income per person has risen in every phase since the 1994 de",
+   "proseChars": 12671,
+   "pending": {
+    "prose": 0,
+    "chartNote": 0,
+    "chartPendingLine": 0,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 0
+   },
+   "small": {
+    "11px code. in chart-meta": 542,
+    "12px span.event-badge in LI": 8,
+    "12px span.event-badge in is-optional": 5,
+    "12px span.peer-group-label in peer-group": 117,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [
+    {
+     "id": "s1-facts-table",
+     "card": 1675,
+     "table": 1012,
+     "rows": 15,
+     "cols": 3,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s1-phases-table",
+     "card": 867,
+     "table": 456,
+     "rows": 5,
+     "cols": 8,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s1-timeline-events",
+     "card": 2282,
+     "table": 1514,
+     "rows": 11,
+     "cols": 7,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s1-human-development-table",
+     "card": 1382,
+     "table": 791,
+     "rows": 9,
+     "cols": 8,
+     "scrollsX": false,
+     "hint": false
+    }
+   ],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": 2424,
+    "firstH2Top": 1091,
+    "firstTakeawayTop": 3510,
+    "vh": 900
+   },
+   "longParas": [],
+   "qHeads": [
+    "1.1 Where is Senegal, who lives there and how is it governed?",
+    "1.2 How did the economy get here? Phases and structural breaks",
+    "1.3 How healthy and educated are Senegalese compared with the region?"
+   ],
+   "answers": {
+    "1.1": 1,
+    "1.2": 5,
+    "1.3": 5
+   }
+  }
+ },
+ "s2": {
+  "390": {
+   "url": "/macro",
+   "refs": 71,
+   "refChars": 1014,
+   "refsInCards": 5,
+   "maxRefs": 4,
+   "maxRefsText": "Senegal's GDP was 37.0 billion US dollars in 2025, or 103.4 billion international dollars ",
+   "proseChars": 19213,
+   "pending": {
+    "prose": 1,
+    "chartNote": 0,
+    "chartPendingLine": 2,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 3
+   },
+   "small": {
+    "11px code. in chart-meta": 1009,
+    "12px span.peer-group-label in peer-group": 495,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [
+    {
+     "id": "s2-macro-ranks",
+     "card": 1628,
+     "table": 752,
+     "rows": 7,
+     "cols": 7,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s2-bready-topics",
+     "card": 2142,
+     "table": 1001,
+     "rows": 16,
+     "cols": 9,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s2-doing-business",
+     "card": 1738,
+     "table": 589,
+     "rows": 6,
+     "cols": 7,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s2-wgi-ranks",
+     "card": 1216,
+     "table": 457,
+     "rows": 6,
+     "cols": 10,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s2-cpi-ranks",
+     "card": 1563,
+     "table": 825,
+     "rows": 14,
+     "cols": 7,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s2-lpi-ranks",
+     "card": 1705,
+     "table": 507,
+     "rows": 7,
+     "cols": 8,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s2-index-ranks",
+     "card": 3495,
+     "table": 1974,
+     "rows": 14,
+     "cols": 7,
+     "scrollsX": true,
+     "hint": true
+    }
+   ],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": 2847,
+    "firstH2Top": 1937,
+    "firstTakeawayTop": 3336,
+    "vh": 844
+   },
+   "longParas": [],
+   "qHeads": [
+    "2.1 How big is the economy, how rich, and how fast does it grow?",
+    "2.2 How many people are poor, and how unequal is Senegal?",
+    "2.3 How good is the business climate?",
+    "2.4 How well governed is Senegal? The six WGI dimensions",
+    "2.5 How corrupt is Senegal perceived to be?",
+    "2.6 How good is Senegal's logistics?",
+    "2.7 Every index at a glance: ranks and what they mean for trade and investment"
+   ],
+   "answers": {
+    "2.1": 6,
+    "2.7": 18,
+    "2.2": 3,
+    "2.3": 4,
+    "2.4": 4,
+    "2.5": 3,
+    "2.6": 4
+   }
+  },
+  "1440": {
+   "url": "/macro",
+   "refs": 71,
+   "refChars": 1014,
+   "refsInCards": 5,
+   "maxRefs": 4,
+   "maxRefsText": "Senegal's GDP was 37.0 billion US dollars in 2025, or 103.4 billion international dollars ",
+   "proseChars": 19213,
+   "pending": {
+    "prose": 1,
+    "chartNote": 0,
+    "chartPendingLine": 2,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 3
+   },
+   "small": {
+    "11px code. in chart-meta": 1009,
+    "12px span.peer-group-label in peer-group": 495,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [
+    {
+     "id": "s2-macro-ranks",
+     "card": 803,
+     "table": 350,
+     "rows": 7,
+     "cols": 7,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s2-bready-topics",
+     "card": 1276,
+     "table": 731,
+     "rows": 16,
+     "cols": 9,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s2-doing-business",
+     "card": 887,
+     "table": 337,
+     "rows": 6,
+     "cols": 7,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s2-wgi-ranks",
+     "card": 811,
+     "table": 412,
+     "rows": 6,
+     "cols": 10,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s2-cpi-ranks",
+     "card": 875,
+     "table": 498,
+     "rows": 14,
+     "cols": 7,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s2-lpi-ranks",
+     "card": 921,
+     "table": 350,
+     "rows": 7,
+     "cols": 8,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s2-index-ranks",
+     "card": 1808,
+     "table": 1119,
+     "rows": 14,
+     "cols": 7,
+     "scrollsX": false,
+     "hint": false
+    }
+   ],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": 1910,
+    "firstH2Top": 1359,
+    "firstTakeawayTop": 2384,
+    "vh": 900
+   },
+   "longParas": [],
+   "qHeads": [
+    "2.1 How big is the economy, how rich, and how fast does it grow?",
+    "2.2 How many people are poor, and how unequal is Senegal?",
+    "2.3 How good is the business climate?",
+    "2.4 How well governed is Senegal? The six WGI dimensions",
+    "2.5 How corrupt is Senegal perceived to be?",
+    "2.6 How good is Senegal's logistics?",
+    "2.7 Every index at a glance: ranks and what they mean for trade and investment"
+   ],
+   "answers": {
+    "2.1": 6,
+    "2.7": 18,
+    "2.2": 3,
+    "2.3": 4,
+    "2.4": 4,
+    "2.5": 3,
+    "2.6": 4
+   }
+  }
+ },
+ "s3": {
+  "390": {
+   "url": "/trade",
+   "refs": 142,
+   "refChars": 2877,
+   "refsInCards": 3,
+   "maxRefs": 11,
+   "maxRefsText": "Oil is the newest force. Fuels were 8.2% of goods exports in 2003 and 18.7% in 2023, when ",
+   "proseChars": 27523,
+   "pending": {
+    "prose": 4,
+    "chartNote": 0,
+    "chartPendingLine": 6,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 10
+   },
+   "small": {
+    "12px span.peer-group-label in peer-group": 280,
+    "11px code. in chart-meta": 1829,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [
+    {
+     "id": "s3-openness-rank",
+     "card": 1155,
+     "table": 553,
+     "rows": 7,
+     "cols": 6,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s3-top-exports",
+     "card": 2085,
+     "table": 848,
+     "rows": 10,
+     "cols": 7,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s3-top-imports",
+     "card": 2210,
+     "table": 999,
+     "rows": 10,
+     "cols": 7,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s3-concentration-table",
+     "card": 1568,
+     "table": 519,
+     "rows": 5,
+     "cols": 16,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s3-composition-shift-table",
+     "card": 1715,
+     "table": 820,
+     "rows": 14,
+     "cols": 6,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "gravity-coefficients",
+     "card": 4430,
+     "table": 1714,
+     "rows": 10,
+     "cols": 5,
+     "scrollsX": true,
+     "hint": true
+    }
+   ],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": 2814,
+    "firstH2Top": 1876,
+    "firstTakeawayTop": 3467,
+    "vh": 844
+   },
+   "longParas": [
+    {
+     "words": 214,
+     "start": "Oil is the newest force. Fuels were 8.2% of goods exports in 2003 and ",
+     "top": 36687
+    },
+    {
+     "words": 171,
+     "start": "Senegal's trade has three official-looking sizes. Over 2003 to 2023, B",
+     "top": 46166
+    },
+    {
+     "words": 159,
+     "start": "With size and distance only, the specification closest to her slide, S",
+     "top": 61069
+    }
+   ],
+   "qHeads": [
+    "3.1 How open is Senegal?",
+    "3.2 Trade balance: goods and services, charted separately",
+    "3.3 What Senegal exports and imports",
+    "3.4 Who Senegal trades with",
+    "3.5 Does Senegal depend on one or two partners?",
+    "3.6 Twenty years: toward commodities, manufacturing or services?",
+    "3.7 Does Senegal's trade follow gravity?"
+   ],
+   "answers": {
+    "3.1": 3,
+    "3.2": 7,
+    "3.3": 8,
+    "3.6": 7,
+    "3.4": 5,
+    "3.5": 4,
+    "3.7": 6
+   }
+  },
+  "1440": {
+   "url": "/trade",
+   "refs": 142,
+   "refChars": 2877,
+   "refsInCards": 3,
+   "maxRefs": 11,
+   "maxRefsText": "Oil is the newest force. Fuels were 8.2% of goods exports in 2003 and 18.7% in 2023, when ",
+   "proseChars": 27523,
+   "pending": {
+    "prose": 4,
+    "chartNote": 0,
+    "chartPendingLine": 6,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 10
+   },
+   "small": {
+    "12px span.peer-group-label in peer-group": 280,
+    "11px code. in chart-meta": 1829,
+    "12px caption.sr-only in data-table": 131,
+    "12px th. in TR": 329,
+    "12px th.num in TR": 145,
+    "12px td. in TR": 229,
+    "12px td.num in TR": 138,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [
+    {
+     "id": "s3-openness-rank",
+     "card": 708,
+     "table": 365,
+     "rows": 7,
+     "cols": 6,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s3-top-exports",
+     "card": 1140,
+     "table": 577,
+     "rows": 10,
+     "cols": 7,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s3-top-imports",
+     "card": 1178,
+     "table": 615,
+     "rows": 10,
+     "cols": 7,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s3-concentration-table",
+     "card": 944,
+     "table": 444,
+     "rows": 5,
+     "cols": 16,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s3-composition-shift-table",
+     "card": 1044,
+     "table": 591,
+     "rows": 14,
+     "cols": 6,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "gravity-coefficients",
+     "card": 2127,
+     "table": 917,
+     "rows": 10,
+     "cols": 5,
+     "scrollsX": false,
+     "hint": false
+    }
+   ],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": 1807,
+    "firstH2Top": 1244,
+    "firstTakeawayTop": 2367,
+    "vh": 900
+   },
+   "longParas": [
+    {
+     "words": 214,
+     "start": "Oil is the newest force. Fuels were 8.2% of goods exports in 2003 and ",
+     "top": 23974
+    },
+    {
+     "words": 171,
+     "start": "Senegal's trade has three official-looking sizes. Over 2003 to 2023, B",
+     "top": 30340
+    },
+    {
+     "words": 159,
+     "start": "With size and distance only, the specification closest to her slide, S",
+     "top": 38937
+    }
+   ],
+   "qHeads": [
+    "3.1 How open is Senegal?",
+    "3.2 Trade balance: goods and services, charted separately",
+    "3.3 What Senegal exports and imports",
+    "3.4 Who Senegal trades with",
+    "3.5 Does Senegal depend on one or two partners?",
+    "3.6 Twenty years: toward commodities, manufacturing or services?",
+    "3.7 Does Senegal's trade follow gravity?"
+   ],
+   "answers": {
+    "3.1": 3,
+    "3.2": 7,
+    "3.3": 8,
+    "3.6": 7,
+    "3.4": 5,
+    "3.5": 4,
+    "3.7": 6
+   }
+  }
+ },
+ "s4": {
+  "390": {
+   "url": "/comparative-advantage",
+   "refs": 94,
+   "refChars": 1596,
+   "refsInCards": 0,
+   "maxRefs": 8,
+   "maxRefsText": "Oil changes the arithmetic. Crude oil exports jumped to 919 million US dollars in 2024 fro",
+   "proseChars": 18172,
+   "pending": {
+    "prose": 0,
+    "chartNote": 0,
+    "chartPendingLine": 0,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 0
+   },
+   "small": {
+    "12px span. in year-slider-ticks": 24,
+    "11px code. in chart-meta": 757,
+    "12px span.peer-group-label in peer-group": 258,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [
+    {
+     "id": "s4-top5-rca",
+     "card": 1607,
+     "table": 557,
+     "rows": 5,
+     "cols": 8,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s4-chapter-detail",
+     "card": 2209,
+     "table": 988,
+     "rows": 9,
+     "cols": 5,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s4-top5-peers",
+     "card": 2194,
+     "table": 1519,
+     "rows": 20,
+     "cols": 5,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s4-rca-shift-table",
+     "card": 2854,
+     "table": 2050,
+     "rows": 27,
+     "cols": 6,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s4-endowments-table",
+     "card": 1996,
+     "table": 879,
+     "rows": 8,
+     "cols": 9,
+     "scrollsX": true,
+     "hint": true
+    }
+   ],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": 4786,
+    "firstH2Top": 1937,
+    "firstTakeawayTop": 6138,
+    "vh": 844
+   },
+   "longParas": [
+    {
+     "words": 191,
+     "start": "Why wigs top the list. HS 67 is 99% one heading, HS 6704 (Wigs, false ",
+     "top": 3581
+    },
+    {
+     "words": 169,
+     "start": "Chapter by chapter. Senegal had 30 chapters with an RCA above 1 in 201",
+     "top": 15517
+    },
+    {
+     "words": 199,
+     "start": "Oil changes the arithmetic. Crude oil exports jumped to 919 million US",
+     "top": 16148
+    },
+    {
+     "words": 187,
+     "start": "The test: countries that did it. Our data do not say why the labour ad",
+     "top": 35320
+    },
+    {
+     "words": 152,
+     "start": "What the LPI adds, and how far to trust it. Senegal has the worst LPI ",
+     "top": 35950
+    }
+   ],
+   "qHeads": [
+    "4.1 Where does Senegal have a comparative advantage, compared with its peers?",
+    "4.2 Has comparative advantage shifted over the past decade?",
+    "4.3 Labour-abundant, capital-abundant or resource-rich?",
+    "4.4 Does Senegal's RCA match the Heckscher-Ohlin prediction?",
+    "4.5 What do Senegal's exporters look like?"
+   ],
+   "answers": {
+    "4.1": 6,
+    "4.2": 7,
+    "4.4": 4,
+    "4.3": 6
+   }
+  },
+  "1440": {
+   "url": "/comparative-advantage",
+   "refs": 94,
+   "refChars": 1596,
+   "refsInCards": 0,
+   "maxRefs": 8,
+   "maxRefsText": "Oil changes the arithmetic. Crude oil exports jumped to 919 million US dollars in 2024 fro",
+   "proseChars": 18172,
+   "pending": {
+    "prose": 0,
+    "chartNote": 0,
+    "chartPendingLine": 0,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 0
+   },
+   "small": {
+    "12px span. in year-slider-ticks": 24,
+    "11px code. in chart-meta": 757,
+    "12px span.peer-group-label in peer-group": 258,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [
+    {
+     "id": "s4-top5-rca",
+     "card": 811,
+     "table": 286,
+     "rows": 5,
+     "cols": 8,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s4-chapter-detail",
+     "card": 1210,
+     "table": 638,
+     "rows": 9,
+     "cols": 5,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s4-top5-peers",
+     "card": 1111,
+     "table": 742,
+     "rows": 20,
+     "cols": 5,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s4-rca-shift-table",
+     "card": 1461,
+     "table": 1050,
+     "rows": 27,
+     "cols": 6,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s4-endowments-table",
+     "card": 1133,
+     "table": 570,
+     "rows": 8,
+     "cols": 9,
+     "scrollsX": false,
+     "hint": false
+    }
+   ],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": 2874,
+    "firstH2Top": 1248,
+    "firstTakeawayTop": 3825,
+    "vh": 900
+   },
+   "longParas": [
+    {
+     "words": 191,
+     "start": "Why wigs top the list. HS 67 is 99% one heading, HS 6704 (Wigs, false ",
+     "top": 2187
+    },
+    {
+     "words": 169,
+     "start": "Chapter by chapter. Senegal had 30 chapters with an RCA above 1 in 201",
+     "top": 9077
+    },
+    {
+     "words": 199,
+     "start": "Oil changes the arithmetic. Crude oil exports jumped to 919 million US",
+     "top": 9420
+    },
+    {
+     "words": 187,
+     "start": "The test: countries that did it. Our data do not say why the labour ad",
+     "top": 21167
+    },
+    {
+     "words": 152,
+     "start": "What the LPI adds, and how far to trust it. Senegal has the worst LPI ",
+     "top": 21510
+    }
+   ],
+   "qHeads": [
+    "4.1 Where does Senegal have a comparative advantage, compared with its peers?",
+    "4.2 Has comparative advantage shifted over the past decade?",
+    "4.3 Labour-abundant, capital-abundant or resource-rich?",
+    "4.4 Does Senegal's RCA match the Heckscher-Ohlin prediction?",
+    "4.5 What do Senegal's exporters look like?"
+   ],
+   "answers": {
+    "4.1": 6,
+    "4.2": 7,
+    "4.4": 4,
+    "4.3": 6
+   }
+  }
+ },
+ "s5": {
+  "390": {
+   "url": "/value-chains",
+   "refs": 60,
+   "refChars": 1148,
+   "refsInCards": 3,
+   "maxRefs": 5,
+   "maxRefsText": "This page asks how much of what Senegal exports was made abroad, how much of Senegal's own",
+   "proseChars": 11445,
+   "pending": {
+    "prose": 0,
+    "chartNote": 0,
+    "chartPendingLine": 0,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 0
+   },
+   "small": {
+    "11px code. in chart-meta": 853,
+    "12px span.peer-group-label in peer-group": 99,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [
+    {
+     "id": "s5-rank-table",
+     "card": 1466,
+     "table": 418,
+     "rows": 3,
+     "cols": 9,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s5-eora-gap-check",
+     "card": 1298,
+     "table": 318,
+     "rows": 4,
+     "cols": 10,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s5-sources-disagree",
+     "card": 2160,
+     "table": 834,
+     "rows": 6,
+     "cols": 9,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s5-forward-foreign-industries",
+     "card": 1547,
+     "table": 679,
+     "rows": 9,
+     "cols": 3,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s5-wb-sectors-table",
+     "card": 2639,
+     "table": 1317,
+     "rows": 20,
+     "cols": 9,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s5-sectors-table",
+     "card": 1925,
+     "table": 816,
+     "rows": 11,
+     "cols": 6,
+     "scrollsX": true,
+     "hint": true
+    }
+   ],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": 3349,
+    "firstH2Top": 2040,
+    "firstTakeawayTop": 3838,
+    "vh": 844
+   },
+   "longParas": [
+    {
+     "words": 181,
+     "start": "This page asks how much of what Senegal exports was made abroad, how m",
+     "top": 602
+    }
+   ],
+   "qHeads": [
+    "5.1 How much of Senegal's exports is foreign value added?",
+    "5.2 How much does Senegal take part in global value chains?",
+    "5.3 Is Senegal upstream or downstream?",
+    "5.4 Which sectors are most tied into value chains?"
+   ],
+   "answers": {
+    "5.1": 5,
+    "5.4": 4,
+    "5.2": 7,
+    "5.3": 6
+   }
+  },
+  "1440": {
+   "url": "/value-chains",
+   "refs": 60,
+   "refChars": 1148,
+   "refsInCards": 3,
+   "maxRefs": 5,
+   "maxRefsText": "This page asks how much of what Senegal exports was made abroad, how much of Senegal's own",
+   "proseChars": 11445,
+   "pending": {
+    "prose": 0,
+    "chartNote": 0,
+    "chartPendingLine": 0,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 0
+   },
+   "small": {
+    "11px code. in chart-meta": 853,
+    "12px span.peer-group-label in peer-group": 99,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [
+    {
+     "id": "s5-rank-table",
+     "card": 855,
+     "table": 317,
+     "rows": 3,
+     "cols": 9,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s5-eora-gap-check",
+     "card": 780,
+     "table": 254,
+     "rows": 4,
+     "cols": 10,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s5-sources-disagree",
+     "card": 1238,
+     "table": 582,
+     "rows": 6,
+     "cols": 9,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s5-forward-foreign-industries",
+     "card": 832,
+     "table": 395,
+     "rows": 9,
+     "cols": 3,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s5-wb-sectors-table",
+     "card": 1797,
+     "table": 1179,
+     "rows": 20,
+     "cols": 9,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s5-sectors-table",
+     "card": 1107,
+     "table": 607,
+     "rows": 11,
+     "cols": 6,
+     "scrollsX": false,
+     "hint": false
+    }
+   ],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": 2008,
+    "firstH2Top": 1282,
+    "firstTakeawayTop": 2508,
+    "vh": 900
+   },
+   "longParas": [
+    {
+     "words": 181,
+     "start": "This page asks how much of what Senegal exports was made abroad, how m",
+     "top": 438
+    }
+   ],
+   "qHeads": [
+    "5.1 How much of Senegal's exports is foreign value added?",
+    "5.2 How much does Senegal take part in global value chains?",
+    "5.3 Is Senegal upstream or downstream?",
+    "5.4 Which sectors are most tied into value chains?"
+   ],
+   "answers": {
+    "5.1": 5,
+    "5.4": 4,
+    "5.2": 7,
+    "5.3": 6
+   }
+  }
+ },
+ "s6": {
+  "390": {
+   "url": "/fdi",
+   "refs": 104,
+   "refChars": 1870,
+   "refsInCards": 0,
+   "maxRefs": 5,
+   "maxRefsText": "This page asks how much foreign direct investment (FDI) Senegal attracts, who owns it, whi",
+   "proseChars": 18754,
+   "pending": {
+    "prose": 0,
+    "chartNote": 0,
+    "chartPendingLine": 0,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 0
+   },
+   "small": {
+    "12px span.peer-group-label in peer-group": 189,
+    "11px code. in chart-meta": 956,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [
+    {
+     "id": "s6-stock-source-mirror",
+     "card": 1725,
+     "table": 800,
+     "rows": 14,
+     "cols": 4,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s6-greenfield-ma-peers",
+     "card": 1635,
+     "table": 368,
+     "rows": 5,
+     "cols": 7,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s6-fdi-motives",
+     "card": 2852,
+     "table": 1294,
+     "rows": 5,
+     "cols": 4,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s6-rank-table",
+     "card": 2096,
+     "table": 910,
+     "rows": 9,
+     "cols": 7,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s6-rank-exclusions",
+     "card": 3981,
+     "table": 2948,
+     "rows": 26,
+     "cols": 5,
+     "scrollsX": true,
+     "hint": true
+    }
+   ],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": 2355,
+    "firstH2Top": 2021,
+    "firstTakeawayTop": 3163,
+    "vh": 844
+   },
+   "longParas": [
+    {
+     "words": 163,
+     "start": "2025, preliminary. UNCTAD and the World Bank both show only 36.6 milli",
+     "top": 5281
+    }
+   ],
+   "qHeads": [
+    "6.1 FDI inflows relative to GDP, over 20 years",
+    "6.2 Who owns the FDI in Senegal?",
+    "6.3 FDI by sector",
+    "6.4 Greenfield or acquisitions?",
+    "6.5 What are foreign firms looking for?",
+    "6.6 Does Senegal invest abroad? Where, and in which sectors?",
+    "6.7 Outward FDI relative to GDP"
+   ],
+   "answers": {
+    "6.1": 5,
+    "6.5": 6,
+    "6.2": 5,
+    "6.3": 3,
+    "6.4": 3,
+    "6.6": 2,
+    "6.7": 3
+   }
+  },
+  "1440": {
+   "url": "/fdi",
+   "refs": 104,
+   "refChars": 1870,
+   "refsInCards": 0,
+   "maxRefs": 5,
+   "maxRefsText": "This page asks how much foreign direct investment (FDI) Senegal attracts, who owns it, whi",
+   "proseChars": 18754,
+   "pending": {
+    "prose": 0,
+    "chartNote": 0,
+    "chartPendingLine": 0,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 0
+   },
+   "small": {
+    "12px span.peer-group-label in peer-group": 189,
+    "11px code. in chart-meta": 956,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [
+    {
+     "id": "s6-stock-source-mirror",
+     "card": 1077,
+     "table": 591,
+     "rows": 14,
+     "cols": 4,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s6-greenfield-ma-peers",
+     "card": 892,
+     "table": 249,
+     "rows": 5,
+     "cols": 7,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s6-fdi-motives",
+     "card": 1396,
+     "table": 680,
+     "rows": 5,
+     "cols": 4,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s6-rank-table",
+     "card": 1102,
+     "table": 546,
+     "rows": 9,
+     "cols": 7,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s6-rank-exclusions",
+     "card": 2517,
+     "table": 1989,
+     "rows": 26,
+     "cols": 5,
+     "scrollsX": false,
+     "hint": false
+    }
+   ],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": 1586,
+    "firstH2Top": 1373,
+    "firstTakeawayTop": 2174,
+    "vh": 900
+   },
+   "longParas": [
+    {
+     "words": 163,
+     "start": "2025, preliminary. UNCTAD and the World Bank both show only 36.6 milli",
+     "top": 3255
+    }
+   ],
+   "qHeads": [
+    "6.1 FDI inflows relative to GDP, over 20 years",
+    "6.2 Who owns the FDI in Senegal?",
+    "6.3 FDI by sector",
+    "6.4 Greenfield or acquisitions?",
+    "6.5 What are foreign firms looking for?",
+    "6.6 Does Senegal invest abroad? Where, and in which sectors?",
+    "6.7 Outward FDI relative to GDP"
+   ],
+   "answers": {
+    "6.1": 5,
+    "6.5": 6,
+    "6.2": 5,
+    "6.3": 3,
+    "6.4": 3,
+    "6.6": 2,
+    "6.7": 3
+   }
+  }
+ },
+ "s7": {
+  "390": {
+   "url": "/trade-policy",
+   "refs": 137,
+   "refChars": 2126,
+   "refsInCards": 1,
+   "maxRefs": 5,
+   "maxRefsText": "Bound versus applied. A bound tariff is the ceiling a country has promised the WTO not to ",
+   "proseChars": 30940,
+   "pending": {
+    "prose": 12,
+    "chartNote": 1,
+    "chartPendingLine": 10,
+    "chartTakeaway": 3,
+    "tableCells": 10,
+    "tableView": 0,
+    "other": 0,
+    "total": 36
+   },
+   "small": {
+    "11px code. in chart-meta": 876,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [
+    {
+     "id": "s7-tariff-ranks",
+     "card": 1722,
+     "table": 683,
+     "rows": 6,
+     "cols": 9,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s7-bound-applied",
+     "card": 1634,
+     "table": 544,
+     "rows": 4,
+     "cols": 9,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s7-agreements",
+     "card": 4295,
+     "table": 2429,
+     "rows": 20,
+     "cols": 8,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s7-market-access",
+     "card": 1493,
+     "table": 673,
+     "rows": 11,
+     "cols": 8,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s7-integration-stages",
+     "card": 2028,
+     "table": 550,
+     "rows": 3,
+     "cols": 8,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s7-bloc-members",
+     "card": 2476,
+     "table": 1422,
+     "rows": 15,
+     "cols": 7,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s7-bits-table",
+     "card": 3185,
+     "table": 2452,
+     "rows": 29,
+     "cols": 7,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s7-bits-fdi-sources",
+     "card": 1674,
+     "table": 902,
+     "rows": 10,
+     "cols": 5,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s7-investment-provisions",
+     "card": 2201,
+     "table": 1241,
+     "rows": 15,
+     "cols": 5,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s7-sez-regime",
+     "card": 3486,
+     "table": 1694,
+     "rows": 10,
+     "cols": 5,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s7-restrictions",
+     "card": 3548,
+     "table": 2220,
+     "rows": 14,
+     "cols": 5,
+     "scrollsX": true,
+     "hint": true
+    }
+   ],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": 3042,
+    "firstH2Top": 2104,
+    "firstTakeawayTop": 3814,
+    "vh": 844
+   },
+   "longParas": [],
+   "qHeads": [
+    "7.1 Is Senegal in the WTO, and how high are its tariffs?",
+    "7.2 Which trade agreements does Senegal have?",
+    "7.3 Which regional blocs, and how far have they integrated?",
+    "7.4 What non-tariff measures does Senegal use?",
+    "7.5 How many investment treaties does Senegal have, and with whom?",
+    "7.6 Do special economic zones draw foreign investment?",
+    "7.7 What are the recent restrictions and controversies?"
+   ],
+   "answers": {
+    "7.1": 5,
+    "7.3": 3,
+    "7.2": 2,
+    "7.4": 3,
+    "7.5": 4,
+    "7.6": 2,
+    "7.7": 1
+   }
+  },
+  "1440": {
+   "url": "/trade-policy",
+   "refs": 137,
+   "refChars": 2126,
+   "refsInCards": 1,
+   "maxRefs": 5,
+   "maxRefsText": "Bound versus applied. A bound tariff is the ceiling a country has promised the WTO not to ",
+   "proseChars": 30940,
+   "pending": {
+    "prose": 12,
+    "chartNote": 1,
+    "chartPendingLine": 10,
+    "chartTakeaway": 3,
+    "tableCells": 10,
+    "tableView": 0,
+    "other": 0,
+    "total": 36
+   },
+   "small": {
+    "11px code. in chart-meta": 876,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [
+    {
+     "id": "s7-tariff-ranks",
+     "card": 1194,
+     "table": 657,
+     "rows": 6,
+     "cols": 9,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s7-bound-applied",
+     "card": 961,
+     "table": 424,
+     "rows": 4,
+     "cols": 9,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s7-agreements",
+     "card": 3089,
+     "table": 2253,
+     "rows": 20,
+     "cols": 8,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s7-market-access",
+     "card": 964,
+     "table": 553,
+     "rows": 11,
+     "cols": 8,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s7-integration-stages",
+     "card": 1444,
+     "table": 713,
+     "rows": 3,
+     "cols": 8,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s7-bloc-members",
+     "card": 1293,
+     "table": 755,
+     "rows": 15,
+     "cols": 7,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s7-bits-table",
+     "card": 1836,
+     "table": 1446,
+     "rows": 29,
+     "cols": 7,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s7-bits-fdi-sources",
+     "card": 861,
+     "table": 450,
+     "rows": 10,
+     "cols": 5,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s7-investment-provisions",
+     "card": 1328,
+     "table": 850,
+     "rows": 15,
+     "cols": 5,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s7-sez-regime",
+     "card": 1884,
+     "table": 1059,
+     "rows": 10,
+     "cols": 5,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s7-restrictions",
+     "card": 2034,
+     "table": 1403,
+     "rows": 14,
+     "cols": 5,
+     "scrollsX": false,
+     "hint": false
+    }
+   ],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": 1908,
+    "firstH2Top": 1379,
+    "firstTakeawayTop": 2639,
+    "vh": 900
+   },
+   "longParas": [],
+   "qHeads": [
+    "7.1 Is Senegal in the WTO, and how high are its tariffs?",
+    "7.2 Which trade agreements does Senegal have?",
+    "7.3 Which regional blocs, and how far have they integrated?",
+    "7.4 What non-tariff measures does Senegal use?",
+    "7.5 How many investment treaties does Senegal have, and with whom?",
+    "7.6 Do special economic zones draw foreign investment?",
+    "7.7 What are the recent restrictions and controversies?"
+   ],
+   "answers": {
+    "7.1": 5,
+    "7.3": 3,
+    "7.2": 2,
+    "7.4": 3,
+    "7.5": 4,
+    "7.6": 2,
+    "7.7": 1
+   }
+  }
+ },
+ "s9": {
+  "390": {
+   "url": "/case-study",
+   "refs": 169,
+   "refChars": 2455,
+   "refsInCards": 16,
+   "maxRefs": 12,
+   "maxRefsText": "The verdict so far: after 19 months of production, no Dutch disease is visible in Senegal'",
+   "proseChars": 29344,
+   "pending": {
+    "prose": 0,
+    "chartNote": 0,
+    "chartPendingLine": 0,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 0
+   },
+   "small": {
+    "11px code. in chart-meta": 723,
+    "12px span.peer-group-label in peer-group": 72,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [
+    {
+     "id": "s9-timeline",
+     "card": 3641,
+     "table": 2214,
+     "rows": 19,
+     "cols": 4,
+     "scrollsX": true,
+     "hint": true
+    },
+    {
+     "id": "s9-what-to-watch",
+     "card": 3471,
+     "table": 1825,
+     "rows": 12,
+     "cols": 4,
+     "scrollsX": true,
+     "hint": true
+    }
+   ],
+   "proseTables": [
+    {
+     "rows": 11,
+     "h": 1133
+    }
+   ],
+   "firstScreen": {
+    "firstChartTop": 6248,
+    "firstH2Top": 2401,
+    "firstTakeawayTop": 8626,
+    "vh": 844
+   },
+   "longParas": [
+    {
+     "words": 281,
+     "start": "The verdict so far: after 19 months of production, no Dutch disease is",
+     "top": 720
+    },
+    {
+     "words": 224,
+     "start": "What makes it distinctive is the combination. A new oil exporter usual",
+     "top": 3116
+    },
+    {
+     "words": 187,
+     "start": "The export shock is large and visible. Crude oil and gas, meaning HS 2",
+     "top": 3874
+    },
+    {
+     "words": 172,
+     "start": "Where the first crude went. Senegal's first crude went far: 63.5% to C",
+     "top": 4530
+    },
+    {
+     "words": 166,
+     "start": "Month by month, in CFA francs from ANSD. Crude exports were near zero ",
+     "top": 5186
+    },
+    {
+     "words": 168,
+     "start": "Both effects show up as a rise in the real exchange rate. The real exc",
+     "top": 17849
+    },
+    {
+     "words": 160,
+     "start": "Two complications make the test honest rather than tidy. The peg is to",
+     "top": 18428
+    },
+    {
+     "words": 158,
+     "start": "Senegal's inflation ran 1.5 points below the euro area's in 2024 and 1",
+     "top": 19492
+    },
+    {
+     "words": 223,
+     "start": "Headline growth of 6.7% in 2025 ranks 21 of 194 worldwide and 8 of 47 ",
+     "top": 26485
+    },
+    {
+     "words": 157,
+     "start": "Class gives the frame for the sector test. A bigger endowment of one f",
+     "top": 27294
+    },
+    {
+     "words": 192,
+     "start": "Oil arrived into a debt crisis. Government debt was 128% of GDP in 202",
+     "top": 31444
+    },
+    {
+     "words": 170,
+     "start": "Revenue has barely moved: 19.7% of GDP in 2023 and 20.3% in 2025 (s9-f",
+     "top": 32074
+    },
+    {
+     "words": 241,
+     "start": "The external side moved first and fastest. The current account deficit",
+     "top": 32627
+    }
+   ],
+   "qHeads": [
+    "9.1 The episode: a new oil exporter with a fixed exchange rate, in the middle of a debt crisis",
+    "9.2 What our data show, argued with our own numbers"
+   ],
+   "answers": {
+    "9.1": 6,
+    "9.2": 13
+   }
+  },
+  "1440": {
+   "url": "/case-study",
+   "refs": 169,
+   "refChars": 2455,
+   "refsInCards": 16,
+   "maxRefs": 12,
+   "maxRefsText": "The verdict so far: after 19 months of production, no Dutch disease is visible in Senegal'",
+   "proseChars": 29303,
+   "pending": {
+    "prose": 0,
+    "chartNote": 0,
+    "chartPendingLine": 0,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 0
+   },
+   "small": {
+    "11px code. in chart-meta": 723,
+    "12px span.peer-group-label in peer-group": 72,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [
+    {
+     "id": "s9-timeline",
+     "card": 2274,
+     "table": 1600,
+     "rows": 19,
+     "cols": 4,
+     "scrollsX": false,
+     "hint": false
+    },
+    {
+     "id": "s9-what-to-watch",
+     "card": 2071,
+     "table": 1312,
+     "rows": 12,
+     "cols": 4,
+     "scrollsX": false,
+     "hint": false
+    }
+   ],
+   "proseTables": [
+    {
+     "rows": 11,
+     "h": 1092
+    }
+   ],
+   "firstScreen": {
+    "firstChartTop": 3617,
+    "firstH2Top": 1475,
+    "firstTakeawayTop": 5318,
+    "vh": 900
+   },
+   "longParas": [
+    {
+     "words": 281,
+     "start": "The verdict so far: after 19 months of production, no Dutch disease is",
+     "top": 518
+    },
+    {
+     "words": 224,
+     "start": "What makes it distinctive is the combination. A new oil exporter usual",
+     "top": 1890
+    },
+    {
+     "words": 187,
+     "start": "The export shock is large and visible. Crude oil and gas, meaning HS 2",
+     "top": 2315
+    },
+    {
+     "words": 172,
+     "start": "Where the first crude went. Senegal's first crude went far: 63.5% to C",
+     "top": 2685
+    },
+    {
+     "words": 166,
+     "start": "Month by month, in CFA francs from ANSD. Crude exports were near zero ",
+     "top": 3028
+    },
+    {
+     "words": 168,
+     "start": "Both effects show up as a rise in the real exchange rate. The real exc",
+     "top": 10677
+    },
+    {
+     "words": 160,
+     "start": "Two complications make the test honest rather than tidy. The peg is to",
+     "top": 10993
+    },
+    {
+     "words": 158,
+     "start": "Senegal's inflation ran 1.5 points below the euro area's in 2024 and 1",
+     "top": 11585
+    },
+    {
+     "words": 223,
+     "start": "Headline growth of 6.7% in 2025 ranks 21 of 194 worldwide and 8 of 47 ",
+     "top": 15981
+    },
+    {
+     "words": 157,
+     "start": "Class gives the frame for the sector test. A bigger endowment of one f",
+     "top": 16406
+    },
+    {
+     "words": 192,
+     "start": "Oil arrived into a debt crisis. Government debt was 128% of GDP in 202",
+     "top": 19062
+    },
+    {
+     "words": 170,
+     "start": "Revenue has barely moved: 19.7% of GDP in 2023 and 20.3% in 2025 (s9-f",
+     "top": 19406
+    },
+    {
+     "words": 241,
+     "start": "The external side moved first and fastest. The current account deficit",
+     "top": 19722
+    }
+   ],
+   "qHeads": [
+    "9.1 The episode: a new oil exporter with a fixed exchange rate, in the middle of a debt crisis",
+    "9.2 What our data show, argued with our own numbers"
+   ],
+   "answers": {
+    "9.1": 6,
+    "9.2": 13
+   }
+  }
+ },
+ "methods": {
+  "390": {
+   "url": "/methods",
+   "refs": 10,
+   "refChars": 153,
+   "refsInCards": 0,
+   "maxRefs": 2,
+   "maxRefsText": "Two poverty lines. Poverty is shown at the World Bank's current line of $3.00 a day and at",
+   "proseChars": 11037,
+   "pending": {
+    "prose": 2,
+    "chartNote": 0,
+    "chartPendingLine": 0,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 2
+   },
+   "small": {
+    "12px mi. in mrow": 101,
+    "12px mo. in mrow": 50,
+    "11px mi. in mrow": 16,
+    "11px mo. in mrow": 9,
+    "12px code. in A": 175,
+    "12px mn. in msubsup": 1,
+    "11px mn. in mrow": 1,
+    "11px mi. in msub": 5,
+    "9px mi. in mrow": 2,
+    "9px mo. in mrow": 1,
+    "12px mi. in msub": 17,
+    "12px mn. in msub": 6,
+    "11px mi. in msup": 2,
+    "12px mn. in msup": 2,
+    "12px mi. in msubsup": 6,
+    "12px span.status-badge in manifest-sum": 238,
+    "12px code. in manifest-file": 34963,
+    "12px code. in manifest-link": 3074,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": null,
+    "firstH2Top": 458,
+    "firstTakeawayTop": null,
+    "vh": 844
+   },
+   "longParas": [],
+   "qHeads": [],
+   "answers": {}
+  },
+  "1440": {
+   "url": "/methods",
+   "refs": 10,
+   "refChars": 153,
+   "refsInCards": 0,
+   "maxRefs": 2,
+   "maxRefsText": "Two poverty lines. Poverty is shown at the World Bank's current line of $3.00 a day and at",
+   "proseChars": 11037,
+   "pending": {
+    "prose": 2,
+    "chartNote": 0,
+    "chartPendingLine": 0,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 2
+   },
+   "small": {
+    "11px mi. in mrow": 16,
+    "11px mo. in mrow": 9,
+    "12px code. in A": 175,
+    "11px mn. in mrow": 1,
+    "11px mi. in msub": 5,
+    "9px mi. in mrow": 2,
+    "9px mo. in mrow": 1,
+    "11px mi. in msup": 2,
+    "12px span.status-badge in manifest-sum": 238,
+    "12px code. in manifest-file": 34963,
+    "12px code. in manifest-link": 3074,
+    "12px span.pn-dir in pn": 12
+   },
+   "tables": [],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": null,
+    "firstH2Top": 392,
+    "firstTakeawayTop": null,
+    "vh": 900
+   },
+   "longParas": [],
+   "qHeads": [],
+   "answers": {}
+  }
+ },
+ "prompt-log": {
+  "390": {
+   "url": "/prompt-log",
+   "refs": 0,
+   "refChars": 0,
+   "refsInCards": 0,
+   "maxRefs": 0,
+   "maxRefsText": "",
+   "proseChars": 3230,
+   "pending": {
+    "prose": 0,
+    "chartNote": 0,
+    "chartPendingLine": 0,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 0
+   },
+   "small": {
+    "12px code. in A": 58,
+    "12px span.log-kind in log-line": 3791,
+    "11px code. in log-head": 34535,
+    "12px span.pn-dir in pn": 8
+   },
+   "tables": [],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": null,
+    "firstH2Top": 386,
+    "firstTakeawayTop": null,
+    "vh": 844
+   },
+   "longParas": [],
+   "qHeads": [],
+   "answers": {}
+  },
+  "1440": {
+   "url": "/prompt-log",
+   "refs": 0,
+   "refChars": 0,
+   "refsInCards": 0,
+   "maxRefs": 0,
+   "maxRefsText": "",
+   "proseChars": 3230,
+   "pending": {
+    "prose": 0,
+    "chartNote": 0,
+    "chartPendingLine": 0,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 0
+   },
+   "small": {
+    "12px code. in A": 58,
+    "12px span.log-kind in log-line": 3791,
+    "11px code. in log-head": 34535,
+    "12px span.pn-dir in pn": 8
+   },
+   "tables": [],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": null,
+    "firstH2Top": 348,
+    "firstTakeawayTop": null,
+    "vh": 900
+   },
+   "longParas": [],
+   "qHeads": [],
+   "answers": {}
+  }
+ },
+ "charts": {
+  "390": {
+   "url": "/charts",
+   "refs": 0,
+   "refChars": 0,
+   "refsInCards": 0,
+   "maxRefs": 0,
+   "maxRefsText": "",
+   "proseChars": 0,
+   "pending": {
+    "prose": 0,
+    "chartNote": 0,
+    "chartPendingLine": 0,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 0
+   },
+   "small": {
+    "12px code. in TD": 4287
+   },
+   "tables": [],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": null,
+    "firstH2Top": 277,
+    "firstTakeawayTop": null,
+    "vh": 844
+   },
+   "longParas": [],
+   "qHeads": [],
+   "answers": {}
+  },
+  "1440": {
+   "url": "/charts",
+   "refs": 0,
+   "refChars": 0,
+   "refsInCards": 0,
+   "maxRefs": 0,
+   "maxRefsText": "",
+   "proseChars": 0,
+   "pending": {
+    "prose": 0,
+    "chartNote": 0,
+    "chartPendingLine": 0,
+    "chartTakeaway": 0,
+    "tableCells": 0,
+    "tableView": 0,
+    "other": 0,
+    "total": 0
+   },
+   "small": {
+    "12px code. in TD": 4287
+   },
+   "tables": [],
+   "proseTables": [],
+   "firstScreen": {
+    "firstChartTop": null,
+    "firstH2Top": 284,
+    "firstTakeawayTop": null,
+    "vh": 900
+   },
+   "longParas": [],
+   "qHeads": [],
+   "answers": {}
+  }
+ }
+}

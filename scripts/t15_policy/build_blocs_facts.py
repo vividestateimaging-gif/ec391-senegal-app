@@ -148,12 +148,20 @@ def blocs():
         base = {"iso3": iso, "country": NAMES[iso]}
         # ECOWAS
         if iso in AES:
+            # Quote changed 2026-11-29 (fix F-20261129-1, reviews/fix/F-20261129-1.md): the exit is quoted from the BCEAO
+            # chronology, an approved source and the fallback G1.9 names for the ECOWAS exits. PDF page 125 (printed page
+            # 122), table row "2025", column "ETATS MEMBRES DE L'UMOA". The row gives the year, the entry gives the day.
+            # The ECOWAS press statement (PS, pending clearance) gives the same date. It stays quoted in
+            # policy_case_facts.csv (ecowas_aes_exit, ecowas_etls_continues_aes), and the note below keeps its facts.
             rows.append({**base, "bloc": "ECOWAS", "status": "former member", "date_joined": "", "date_left": "2025-01-29",
                          "suspension": "", "status_as_of": "2026-11-07",
-                         "note": "Goods from the three states still treated under the ECOWAS Trade Liberalization Scheme until "
-                                 "further notice; ECOWAS negotiates with the AES as one bloc",
-                         "quote": "The withdrawal of Burkina Faso, the Republic of Mali and the Republic of Niger from ECOWAS has "
-                                  "become effective today, 29th January 2025", "source_file": PS})
+                         "note": "Exit date from the BCEAO chronology (PDF page 125, 2025 row, entry dated 29 janvier). The "
+                                 "ECOWAS Commission press statement of 29 Jan 2025 (pending clearance) gives the same date. "
+                                 "Goods from the three states still treated under the ECOWAS Trade Liberalization Scheme until "
+                                 "further notice; ECOWAS negotiates with the AES as one bloc (ECOWAS, pending clearance)",
+                         "quote": "29 janvier – Le Burkina Faso, le Mali et le Niger quittent officiellement la Communauté "
+                                  "Économique des États de l'Afrique de l'Ouest (CEDEAO)",
+                         "source_file": "bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf"})
         elif iso == "GNB":
             rows.append({**base, "bloc": "ECOWAS", "status": "member, suspended from decision-making bodies", "date_joined": "",
                          "date_left": "", "suspension": "since 2025-11-27 (coup of 26 Nov 2025); no lifting found up to 2026-11-07",
@@ -248,6 +256,11 @@ def facts():
          "bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf", "Le franc CFA est dévalué de 50% par rapport au fran"),
         ("waemu_treaty_signed", "UEMOA Treaty signed in Dakar", "1994-01-10", "", "date", "bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf",
          "Signature à Dakar du Traité instituant l'Union Economique et Monétaire Ouest Africaine (UEMOA)"),
+        # Added 2026-11-29 (fix F-20261129-1): PDF page 77 (printed page 74), table row "1994", entry dated "1er août",
+        # same column as the signature above. The quote leaves out "1er août" because its "er" is set as a superscript,
+        # which a text extractor can split from the "1". The date is in this row instead.
+        ("waemu_treaty_in_force", "UEMOA Treaty enters into force (BCEAO chronology, PDF page 77, 1994 row, entry dated 1er août)",
+         "1994-08-01", "", "date", "bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf", "Entrée en vigueur du Traité de l'UEMOA"),
         ("waemu_customs_union", "UEMOA customs union enters into force", "2000-01-01", "", "date", "bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf",
          "Entrée en vigueur de l'Union Douanière de l'UEMOA"),
         # Corrected 2026-11-25 (fix F-20261125-4, claim check of 25 Nov 2026): the row first quoted the WTO factual
@@ -259,6 +272,12 @@ def facts():
          "wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf", "community value added of 30% or more"),
         ("ecowas_aes_exit", "Burkina Faso, Mali and Niger leave ECOWAS", "2025-01-29", "", "date",
          "ecowas/FINAL_Press-Statement-_-ECOWAS-_-Withdrawal-BURKINA_MALI_NIGER.pdf", "from ECOWAS has become effective today, 29th January 2025"),
+        # Added 2026-11-29 (fix F-20261129-1): the same exit in the BCEAO chronology (approved), PDF page 125 (printed
+        # page 122), table row "2025". The site credits the exit date to this source.
+        ("ecowas_aes_exit_bceao", "Burkina Faso, Mali and Niger officially leave ECOWAS (BCEAO chronology, PDF page 125, 2025 row)",
+         "2025-01-29", "", "date", "bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf",
+         "29 janvier – Le Burkina Faso, le Mali et le Niger quittent officiellement la Communauté Économique des États de "
+         "l'Afrique de l'Ouest (CEDEAO)"),
         ("ecowas_etls_continues_aes", "Goods from the three states still treated under the ECOWAS Trade Liberalization Scheme", "2025-01-29", "", "event",
          "ecowas/FINAL_Press-Statement-_-ECOWAS-_-Withdrawal-BURKINA_MALI_NIGER.pdf", "in accordance with the ECOWAS Trade Liberalization Scheme (ETLS)"),
         ("ecowas_cu_bilateral_warning", "ECOWAS summit warns bilateral trade agreements by members risk undermining the customs union", "2026-07-19", "",

@@ -959,3 +959,33 @@
   - T5.4 fix loop: 2 unsupported claims count as failed claims, so fix round 3 (the last) started. New fix tasks F-20261129-1 (ECOWAS exit source, two missing quotes, s7-integration-stages takeaway, section-analyst opus), F-20261129-2 (s9 gas year, services years, 10% fund quote, growth rank note, case-study-lead fable), F-20261129-3 (s3 import-gap years, two manufactures definitions, section-analyst fable). T5.1 to T5.3 back to todo (attempts 0, fresh r4 progress files) and now depend on them. Grader fixes 2 to 4 (page length, Ghana comparison, ECI and remoteness) not queued: page length is the design track, the other two are in NEEDS-YOU as optional.
   - 8 AI-check candidates this round (T5.1-r3 3, T5.2-r3 2, T5.3-r3 3). Blocked by the permission guard: two chained shell commands (used simple ones instead). Prompt-log hook logged all four prompts, no errors.
   - Next round: D-AUDIT, F-20261129-1, F-20261129-2. F-20261129-3 the round after.
+      - say gas exports began in 2025, not 2024
+      - name the years in the services sentence
+      - find a quote for the 10% fund share or drop it
+      - explain why the 2025 growth rank differs from section 2
+    - **F-20261129-3 (section 3):** name the years behind the import-gap comparison, and say why there are two "manufactures" shares.
+    
+    Next round runs the design audit with F-20261129-1 and -2. F-20261129-3 follows the round after, since only 3 agents run at once. Then the checkers re-check one last time and I write the Gate 3 questions.
+    
+    **What needs you** (all in `queue/NEEDS-YOU.md`):
+    - **Write "Our take" on the AI-check candidates.** This is the grader's top fix, worth about +1.5. The Prompt Log page still says "No entries yet".
+    - **Redeploy once round 3 is done** with `vercel deploy --prod --yes`. The live site is still the Nov 28 21:42 build.
+    - **Two quick checks:** the five lecture numbers on the gravity page against the slides, and HDI 0.530 (169 of 193) on hdr.undp.org.
+    - **Decide on two optional extras:** Ghana as a Dutch disease comparison (about +1), and a complexity rank plus remoteness in gravity (about +0.5).
+    
+    The permission guard blocked two of my shell commands because they chained several steps. I reran them as simpler commands and nothing was lost. The prompt-log hook recorded all four prompts with no errors.
+- 08:42 usage limit, sleeping 30 min
+- 09:12 round 1 started
+    The prompt log has all four entries with no hook errors. No `main` tasks are ready this round, since T5.4 waits on the checkers. I'll wait for the three agents to finish, then check their results.
+    
+    You've hit your session limit · resets 12:30pm (America/Los_Angeles)
+- 09:23 usage limit, sleeping 189 min
+- 12:33 round 1 started
+- 13:04 round (orchestrator log). Inbox empty. Recovered D-AUDIT, F-20261129-1, F-20261129-2 (left running by the 09:12 round, cut off by the usage limit at 09:23): reset to todo, resume from progress file, relaunched as attempt 2 each. Queue updates from reviews/fix/scratch/orchestrator/round_20261129_1233_start.py and _end.py.
+  - D-AUDIT: done. reviews/design/audit.md: top 10 ranked with files and risk (1 chart card fold, 2 "Answers by question" page, 3 gravity on its own page, 4 sticky nav, 5 home story strip, 6 "More detail" folds, 7 quieter chart-id citations, 8 phone layout, 9 pending clearance banner, 10 Prompt Log order), ideas not to do, build order. Shots of 13 routes plus gravity at 1440 and 390. /trade 44,939 px at 1440. Items 3 and 7 need content sentences, listed for Cayden. No changes outside reviews/. No server left running.
+  - F-20261129-1: done. BCEAO chronology dates the ECOWAS exit (PDF p.125) and WAEMU treaty in force (PDF p.77), both quotes added to build_blocs_facts.py. BCEAO attribution stays, DECISIONS.md needs no correction. Loi 2017-07 says approval "may be withdrawn": s7 7.6 and s7-sez-regime softened. s7-integration-stages takeaway has 8, 12, 54 and the dates. 2 of 49 charts changed, text only. F-20261125-10 and -11 done_when updated for the new builder rows.
+  - F-20261129-2: done. s9 says oil exporter in 2024, LNG exporter in 2025. Services years named. 10% kept with IMF CR 23/250 PDF p.54 quote now shown. Growth rank note names section 2's WDI rank. 4 charts text only. data/clean/s9_case_timeline.csv changed one source cell (script output from analysis/s9/timeline_facts.py, no numbers, 27 rows), accepted.
+  - Orchestrator checks: validator 144/144, npm run build passes (no tracked app/ changes), s7 check_numbers 0 failed, s9 check_numbers passes, check_content s7 s9 clean, check_cited_numbers s9 573/0 and s7 357/1 (the old "para 2.8" in a WTO link, a lead not a failure), find_internal_ids clean. Every change inside its task's paths.
+  - New fix task F-20261129-4 (section-analyst opus): content/s7.md says "trades under 3 agreements in force" but then "does not yet trade under AfCFTA preferences". From the D-AUDIT AI-check candidate. T5.1 to T5.3 now also wait on it. Still fix round 3.
+  - 5 AI-check candidates (D-AUDIT 2, F-20261129-1 2, F-20261129-2 1). Blocked by the permission guard: one git status after a cd chain (used git -C instead), one Python script run by absolute path (reran from the repo folder). Prompt-log hook logged all four prompts, no errors.
+  - Next round: D-BUILD, F-20261129-3, F-20261129-4. Then T5.1 to T5.3.

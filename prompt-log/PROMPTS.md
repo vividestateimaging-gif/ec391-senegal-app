@@ -7277,3 +7277,299 @@ Rules:
 
 Finish with a short summary: the score by part and total, and the top 5 fixes with points.
 ```
+
+### 2026-11-29 09:12 | Cayden Khullar | human prompt | session 69b40c69-68a0-4cd9-88b2-47bdb7042097
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-29 09:13 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | D-AUDIT design audit | session 69b40c69-68a0-4cd9-88b2-47bdb7042097
+
+```text
+You are running queue task D-AUDIT (attempt 1) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sun Nov 29 2026.
+
+## Task: Design audit: top 10 changes ranked by reader and grade impact
+Workflow ref: inbox/processed/design-track.md task 1 (Cayden's note). Read it first. Its text for this task:
+"D-AUDIT. Read-only. Open every page at 1440x900 and 390x844, take screenshots, and write reviews/design/audit.md: the top 10 design changes ranked by reader impact and grade impact, each with what to change, which files, and the risk. No file changes outside reviews/design/."
+Goal (from the note): make the site read better, feel more intuitive and interactive, and flow better, without changing any facts, numbers or rubric answers. The grader marked us down for readability and page length, so this should also help the score.
+
+Done when:
+reviews/design/audit.md lists the top 10 design changes ranked by reader impact and grade impact, each with what to change, which files and the risk, based on screenshots of every page at 1440x900 and 390x844 saved under reviews/design/. No file changes outside reviews/design/.
+
+Task notes (from the queue): Read-only audit. The grader marked us down for readability and page length (sections 3, 7 and 9 could lose about a quarter, see reviews/grade-report.md). Fix round 2 is done. Consider Cayden's ideas listed under D-BUILD in inbox/processed/design-track.md (Rubric map page, Key findings box per section built only from existing takeaways text, collapsible chart notes and sources, sticky section navigation with progress, takeaway-first chart cards, a home page that tells the story of oil boom then debt then case study, scroll-story feel on the case study if it fits, better phone layout, tap targets and tables). For each of your top 10, say whether it is one of those ideas, and flag any idea you would NOT do and why. The follow-up task D-BUILD will implement your list on a `design` branch, editing only app/ (never content/, charts/, analysis/, data/ or config/), so every item must be buildable in app/ alone. Say so if an item would need a content change.
+
+## How to view the site (important)
+- The live site (https://ec391-senegal-app.vercel.app) is an older build from Nov 28 and misses the fix round 2 layout changes. Audit the CURRENT main checkout instead.
+- Do NOT run `npm run build` or `npm run dev` in app/: their pre-step re-syncs chart data while two other agents are editing content and charts right now. Instead run `npm --prefix app run preview` only if app/dist exists and is recent, or else run `npm --prefix app run data` is also not allowed. If app/dist is missing or stale, say so in the progress file and use `npx --prefix app vite build --outDir ../reviews/design/dist` style output only if it writes nothing outside reviews/design/ (app/dist and app/public/data are git-ignored, so a build into app/dist is acceptable too, but never commit or edit tracked app/ files). Pick the simplest option that changes no tracked file outside reviews/design/.
+- Earlier tasks drove headless Chrome with Node scripts. Reuse their pattern: see reviews/fix/scratch/F-20261126-11/all_tables.mjs and app/scripts/test-render.mjs. Put your scripts under reviews/design/scratch/.
+- Screenshot every route (home, s1 to s7, gravity, s9, methods, prompt log, and any other route in app/src) full-page at 1440x900 and 390x844, saved as reviews/design/shots/<route>-1440.png and <route>-390.png. Also measure page length (scroll height) per route so you can rank the long pages.
+- Stop any server you start when done.
+
+## Rules
+- Read CLAUDE.md and DECISIONS.md first. D11: no internal ids in reader-facing text.
+- Write only under reviews/design/. Do not edit app/, content/, charts/, analysis/, data/, config/ or queue/.
+- No facts, numbers or rubric answers may change through any recommendation. Every rubric answer in RUBRIC-CHECKLIST.md must still render.
+- Plain English in the audit, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Use simple standalone commands (no shell variables, no loops, no `for`, no brace expansion like `{a,b}`, no `cd ... &&` chains, no writing to /tmp, no `$` in commands, no inline heredocs). Run Node scripts as `node reviews/design/scratch/<file>.mjs`. Use the Read tool to read files instead of cat.
+
+## Your RUBRIC-CHECKLIST.md rows
+All rows, read-only: the audit must not drop or hide any rubric answer. The Data quality weight (sources used, quality of visuals) and the grader's readability and page-length points are what this task targets. Read reviews/grade-report.md for the grader's exact design and length comments.
+
+## DECISIONS.md items that apply
+- D11 No internal ids in chart or page text.
+- G1.6, G1.8, G1.9: pending_clearance notes on charts must stay visible in any design (collapsing them behind a toggle is fine if the toggle is obvious, say so).
+
+## Wave 1 source reports
+reviews/wave1/T1.10.md (app scaffold) only.
+
+Keep a progress file at reviews/design/D-AUDIT.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS (for example, a layout bug that an earlier AI fix claimed to have solved) in reviews/ai-checks/D-AUDIT.md. When finished, reply with a short summary: the top 10 in one line each, the longest pages, and anything you could not do.
+```
+
+### 2026-11-29 09:14 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261129-1 ECOWAS exit source | session 69b40c69-68a0-4cd9-88b2-47bdb7042097
+
+```text
+You are running queue task F-20261129-1 (attempt 1) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sun Nov 29 2026.
+
+## Task: ECOWAS exit date source, two missing quotes, s7-integration-stages takeaway
+Workflow ref: reviews/claims-report.md finding 1 and caveat 3 (also full-table rows 37, 61, 74, 88), and reviews/ai-checks/T5.3-r3.md (third entry, "A chart takeaway with no number"). Read those first.
+
+Summary of finding 1: the date 29 January 2025 is right, but the site credits it to the BCEAO chronology ("The exit date comes from the BCEAO, the regional central bank, an approved source" in content/s3.md 3.4, "a date we take from the BCEAO" / "according to the BCEAO" in content/s7.md 7.3, 7.7 and "A note on the data", the notes of s7-agreements, s7-bloc-members, s7-integration-stages, s7-restrictions and gravity-coefficients). The only saved quote is the ECOWAS Commission press statement ("The withdrawal of Burkina Faso, the Republic of Mali and the Republic of Niger from ECOWAS has become effective today, 29th January 2025"), which is pending Ramondo's clearance (G1.9). research/policy-brief.md cites "B3 PDF p.124 to 125" with no quote.
+Caveat 3 (your two items): the WAEMU treaty "in force 1 August 1994" (content/s7.md 7.2, s7-agreements) and the Loi 2017-07 rule that a firm loses its approval if it misses the export threshold (content/s7.md 7.6, s7-sez-regime, pending clearance) have no recorded quote.
+
+Done when:
+(a) The ECOWAS exit date (29 Jan 2025) is settled: open data/raw/bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf with pdfplumber or pypdf (pages 124 to 125 first, then search the whole file). If the chronology dates the exit, the exact French words and PDF page are in reviews/fix/F-20261129-1.md and the quote is added to the quote list of scripts/t15_policy/build_blocs_facts.py so it lands in data/clean/policy_blocs.csv when Cayden reruns the builder (F-20261125-10). Do not hand-edit the clean CSV. If it does not, every 'from the BCEAO' / 'a date we take from the BCEAO' / 'an approved source' wording for the exit date in content/s3.md (3.4), content/s7.md (7.3, 7.7, A note on the data), the notes of s7-agreements, s7-bloc-members, s7-integration-stages, s7-restrictions and gravity-coefficients names the ECOWAS press statement of 29 Jan 2025 with a (pending clearance) note, and reviews/fix/F-20261129-1.md says DECISIONS.md needs the same correction (the orchestrator lists it for Cayden, do not edit DECISIONS.md). (b) The same search is done for the WAEMU treaty 'in force 1 August 1994' (BCEAO chronology) and for the Loi 2017-07 rule that a firm loses its approval if it misses the export threshold (data/raw FAOLEX text for sen165641). Each one found gets its exact words and page in the progress file (and the builder quote list for the chronology one). Each one not found is softened or removed on the page and in the chart note. (c) The takeaway of charts/s7-integration-stages.json states the member counts (8, 12, 54 signatories) and the key dates it shows, through analysis/s7/agreements.py. analysis/s7/run_all.py byte-identical twice, gravity and s3 scripts rerun with only the note text changed, check_content.py s3 s7 gravity and check_cited_numbers.py s3 s7 gravity pass, find_internal_ids.py clean, validator passes.
+
+Task notes (from the queue): Added Nov 29 by the orchestrator (T5.4 fix round 3, the last round). T5.2-r3 found 0 wrong claims and 2 unsupported, both this one finding: the date is right but the only saved quote for it is the ECOWAS press statement (pending clearance, G1.9). The chronology is quoted elsewhere for the AES creation, the devaluation, the WAEMU signature and customs union, never for the exit. pdfplumber and pypdf are in .venv (poppler is not installed, so build_blocs_facts.py itself cannot run). Edit only content/s3.md, content/s7.md and content/gravity.md (only the sentences named), analysis/s7/, the note-building lines in analysis/s3/ and analysis/gravity/, charts/s7-*, s3-* and gravity-* (through scripts), scripts/t15_policy/build_blocs_facts.py (quote list only) and reviews/. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Change chart text only through the section's scripts. Before changing anything, hash every charts/s3-*, s7-* and gravity-* file into your scratch folder, and afterwards confirm only note or takeaway text moved, never a number. Another agent is editing section 9 (content/s9.md, analysis/s9/, charts/s9-*) and a design auditor is reading the app at the same time. Do not touch s9 or app/. Another fix task (F-20261129-3) will edit s3 next round, so change only the 3.4 exit sentence in content/s3.md and the s3 note lines that carry the exit attribution.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables, loops, brace expansion like `{a,b}`, `cd ... &&` chains, `$` in commands, or writing to /tmp). Run Python as `.venv/bin/python <repo-relative script>`, not by absolute path. Use the Read tool to read files instead of cat. Put multi-step logic in a script under reviews/fix/scratch/F-20261129-1/.
+
+## Section briefs (WORKFLOW.md)
+- Section 7 (T2.8): trade policy tables. WTO membership and tariffs, PTAs with partner, year in force and scope, regional bloc and stage of integration, NTMs, BITs, SEZ regime, recent restrictions. Official texts are for dates and legal status only and pending clearance (G1.9), with the BCEAO chronology as the approved fallback for the ECOWAS exits.
+- Section 3 (T2.3) and gravity (T2.8 gravity): only the note text carrying the exit attribution is in scope.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 3.4 Major trading partners: s3-export-partners, s3-import-partners, s3-partner-shares, s3-export-destinations-blocs, s3-baci-vs-wdi (only the bloc-membership note)
+- 7.2 PTAs: partner, year in force, scope (goods / services / investment): s7-agreements (pending G1.9), s7-market-access
+- 7.3 Regional bloc and stage of integration (FTA, CU, common market): s7-integration-stages and s7-bloc-members (pending G1.9), s7-cet-bands
+- 7.6 SEZs / export processing zones and their role in FDI: s7-sez-regime (pending G1.9), s7-bits-fdi-sources
+- 7.7 Recent restrictions or controversies: s7-restrictions (pending G1.9)
+- Gravity: gravity-coefficients note only
+
+## DECISIONS.md items that apply
+- G1.9 Official texts (ECOWAS, AU and AfCFTA Secretariat, USTR and the Federal Register, Senegal's Journal officiel via FAOLEX) for dates and legal status only, pending Ramondo. Until cleared, every fact from these carries pending_clearance and has an approved fallback where one exists (BCEAO for the ECOWAS exits, the WTO preference database for AGOA).
+- "Also settled in Wave 1": Burkina Faso, Mali and Niger left ECOWAS on 29 Jan 2025 (BCEAO) and stay in WAEMU. This is the line that may need correcting. Do not edit DECISIONS.md, report it.
+- D11 No internal ids in chart or page text.
+- D17(c) Leave Guinea-Bissau's suspension off the section 7 page until Ramondo answers G1.9. D17(d) "of these 15" in the AfCFTA sentence stays.
+- CLAUDE.md: any date or fact about bloc membership changes must be verified from an approved source before use.
+
+## Wave 1 source reports
+reviews/wave1/T1.5.md (policy and national data, including the BCEAO chronology and FAOLEX) and reviews/wave1/T1.7.md (trade policy research brief).
+
+Keep a progress file at reviews/fix/F-20261129-1.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-1.md (for example, if the brief's "p.124 to 125" citation turns out to be wrong). When finished, reply with a short summary: what you found in each PDF (with page), what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-29 09:14 | Claude (directed by Cayden Khullar) -> subagent `case-study-lead` (fable) | F-20261129-2 section 9 fixes | session 69b40c69-68a0-4cd9-88b2-47bdb7042097
+
+```text
+You are running queue task F-20261129-2 (attempt 1) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sun Nov 29 2026.
+
+## Task: Section 9: gas export year, services years, 10% fund quote, growth rank note
+Workflow ref: reviews/claims-report.md finding 2 and caveat 3 (also full-table rows 101 and 108), reviews/verify-report.md (s9 services years, summary item 5), and reviews/ai-checks/T5.3-r3.md (second entry, "The same 2025 growth rate carries two different world ranks on two pages"). Read those first.
+
+Summary of the findings:
+- Finding 2: content/s9.md's first paragraph says "Senegal became an oil and gas exporter in 2024". By the site's own sources oil exports began in 2024 (Sangomar first oil 11 June 2024), gas production started with the first GTA well on 31 December 2024, and the first LNG shipments came in 2025 (BCEAO monetary policy report March 2026 para 112, cited in s1-timeline-events, and ANSD's first LNG export line in May 2025 in s9-monthly-ramp). The home page's "began producing oil and gas in 2024" is accurate.
+- Verify report: "services did not boom (49.6% to 46.3%)" gives no years right after a 2015 to 2023 comparison. The values are 2023 and 2025. 2015 was 51.4%. The chart note has all three.
+- Caveat 3: the 2022 hydrocarbon revenue law's intergenerational fund "takes at least 10% of oil and gas revenue each year" (content/s9.md 9.1 and the Dutch disease section, s9-timeline) has no recorded quote. IMF Country Report 23/250 is quoted only for the law itself ("In 2022, the law on the management of hydrocarbons created a new fiscal framework").
+- Grader: content/s2.md says growth was 6.7% in 2025, 20 of 186 worldwide (WDI). content/s9.md says 6.7% ranks 21 of 194 worldwide and 8 of 47 in Sub-Saharan Africa (IMF WEO, s9-growth-split). Neither page explains the difference.
+
+Done when:
+(a) The s9 opening no longer says 'Senegal became an oil and gas exporter in 2024': it says oil in 2024 and gas (LNG) in 2025, matching the site's own sources (first GTA well 31 Dec 2024, first LNG shipments 2025). (b) The 'services did not boom (49.6% to 46.3%)' sentence names its years (2023 to 2025) so it no longer reads as the 2015 to 2023 comparison before it, or uses the 2015 value (51.4%) if the sentence is about 2015 onward. (c) The 'intergenerational fund takes at least 10% of oil and gas revenue' claim has an exact quote with page from a saved approved file (IMF Country Report 23/250 Annex IV, BCEAO BoP 2024 Box 3, or another file already in data/raw), recorded in reviews/fix/F-20261129-2.md and wherever s9 keeps its quote evidence. If no saved file says 10%, the figure is removed and the sentence keeps only what the quote supports. (d) Where s9 gives the 2025 growth rank (21 of 194, IMF WEO), half a sentence says section 2 uses WDI (20 of 186) so the ranks differ. analysis/s9/run_all.py byte-identical twice, check_content.py s9 and check_cited_numbers.py s9 pass, find_internal_ids.py clean, validator passes.
+
+Task notes (from the queue): Added Nov 29 by the orchestrator (T5.4 fix round 3, the last round). From T5.2-r3 (finding 2, caveat 3), T5.1-r3 (two sentences with right numbers but hidden years, this is the s9 one: 2015 was 51.4%, the chart note already gives all three values) and T5.3-r3 (same growth rate, two world ranks on two pages). Edit only content/s9.md, analysis/s9/, charts/s9-* (through scripts) and reviews/. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Change chart text only through the section's scripts. Before changing anything, hash every charts/s9-*.json into your scratch folder, and afterwards confirm only text moved, never a number (unless the 10% figure is removed from a note). Use pdfplumber or pypdf from .venv to search the saved PDFs (poppler is not installed). Do not quote from memory: the exact words must come from a file in data/raw listed in data/MANIFEST.csv. If the 2022 law's "10%" appears in a source that is not saved, do not download it yourself, note the URL in the progress file for Cayden and drop the figure. Another agent is editing content/s3.md, content/s7.md, analysis/s7/ and s7/gravity charts, and a design auditor is reading the app at the same time. Do not touch those or app/ or content/home.md or content/s2.md.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 9.1 One policy, shock or episode distinctive to Senegal: s9-timeline, s9-export-mix, s9-oil-destinations, s9-monthly-ramp, s9-debt, s9-current-account, analysis/s9/takeaways.md
+- 9.2 Argued with our own data, limits stated: 13 s9 charts (s9-export-mix, s9-monthly-ramp, s9-monthly-tonnes, s9-rer-under-peg, s9-inflation-gap, s9-waemu-inflation, s9-growth-split, s9-sector-shares, s9-debt, s9-fiscal-balance, s9-current-account, s9-oil-destinations, s9-what-to-watch). 10 limits stated in analysis/s9/takeaways.md. Keep every limit.
+
+## DECISIONS.md items that apply
+- G1.1 Case study = Option A, oil and gas under the CFA peg: "Senegal's oil arrived into a peg and a debt crisis: early evidence and the risks to watch." Production months are the computed counts (19 annual, 28 monthly).
+- D1 The 2016 gas find names GTA (IMF CR 19/28 p.8 para 8). D2 Section 9 debt and current account ratios keep the IMF, World Bank or BCEAO GDP, footnoted. D3 Keep both the World Bank "already at capacity" quote and ANSD's 2026 crude tonnes. D4 Production months are the computed counts. D5 Verdict: no Dutch disease visible yet, the live risk is fiscal. D6 ANSD late-2025 totals: the June 2026 re-posting.
+- D11 No internal ids in chart or page text.
+- CLAUDE.md: any date or fact about oil and gas start-up must be verified from an approved source before use.
+
+## Wave 1 source reports
+reviews/wave1/T1.8.md (case study scoping) and reviews/wave1/T1.5.md (policy and national data, BCEAO and IMF files).
+
+## Rules
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md and research/case-study-options.md first.
+- Use only data/clean/ and data/raw/ files. Never type a number.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas).
+- This session is unattended and cannot answer permission prompts. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables, loops, brace expansion like `{a,b}`, `cd ... &&` chains, `$` in commands, or writing to /tmp). Run Python as `.venv/bin/python <repo-relative script>`, not by absolute path. Use the Read tool to read files instead of cat. Put multi-step logic in a script under reviews/fix/scratch/F-20261129-2/.
+
+Keep a progress file at reviews/fix/F-20261129-2.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-2.md. When finished, reply with a short summary: what changed for (a) to (d), the quote and page found for the 10% (or that it was dropped), the check results, and anything you could not do.
+```
+
+### 2026-11-29 12:33 | Cayden Khullar | human prompt | session 3f7be162-682f-4900-97f0-1cd028f5890f
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-29 12:34 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | D-AUDIT design audit resume | session 3f7be162-682f-4900-97f0-1cd028f5890f
+
+```text
+You are running queue task D-AUDIT (attempt 2) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sun Nov 29 2026.
+
+RESUME: attempt 1 was cut off by the usage limit at 09:23. Your progress file reviews/design/D-AUDIT.md already exists (steps 1 and 2 done, some screenshots already in reviews/design/shots/, scripts in reviews/design/scratch/). Read it first and continue from the first unticked step. Do not start over. Reuse any screenshot that is complete and valid. If a server from attempt 1 is still running, reuse it or start a fresh one on another port.
+
+## Task: Design audit: top 10 changes ranked by reader and grade impact
+Workflow ref: inbox/processed/design-track.md task 1 (Cayden's note). Read it first. Its text for this task:
+"D-AUDIT. Read-only. Open every page at 1440x900 and 390x844, take screenshots, and write reviews/design/audit.md: the top 10 design changes ranked by reader impact and grade impact, each with what to change, which files, and the risk. No file changes outside reviews/design/."
+Goal (from the note): make the site read better, feel more intuitive and interactive, and flow better, without changing any facts, numbers or rubric answers. The grader marked us down for readability and page length, so this should also help the score.
+
+Done when:
+reviews/design/audit.md lists the top 10 design changes ranked by reader impact and grade impact, each with what to change, which files and the risk, based on screenshots of every page at 1440x900 and 390x844 saved under reviews/design/. No file changes outside reviews/design/.
+
+Task notes (from the queue): Read-only audit. The grader marked us down for readability and page length (sections 3, 7 and 9 could lose about a quarter, see reviews/grade-report.md). Fix round 2 is done. Consider Cayden's ideas listed under D-BUILD in inbox/processed/design-track.md (Rubric map page, Key findings box per section built only from existing takeaways text, collapsible chart notes and sources, sticky section navigation with progress, takeaway-first chart cards, a home page that tells the story of oil boom then debt then case study, scroll-story feel on the case study if it fits, better phone layout, tap targets and tables). For each of your top 10, say whether it is one of those ideas, and flag any idea you would NOT do and why. The follow-up task D-BUILD will implement your list on a `design` branch, editing only app/ (never content/, charts/, analysis/, data/ or config/), so every item must be buildable in app/ alone. Say so if an item would need a content change.
+
+## How to view the site (important)
+- The live site (https://ec391-senegal-app.vercel.app) is an older build from Nov 28 and misses the fix round 2 layout changes. Audit the CURRENT main checkout instead.
+- Do NOT run `npm run build` or `npm run dev` in app/: their pre-step re-syncs chart data while two other agents are editing content and charts right now. Serve an existing build (app/dist, git-ignored) with `npm --prefix app run preview`, or a build output under reviews/design/. Pick the simplest option that changes no tracked file outside reviews/design/. Small wording changes from the two fix agents (sections 3, 7, 9 and gravity notes) do not matter for a layout audit.
+- Earlier tasks drove headless Chrome with Node scripts. Reuse their pattern: see reviews/fix/scratch/F-20261126-11/all_tables.mjs and app/scripts/test-render.mjs. Put your scripts under reviews/design/scratch/.
+- Screenshot every route (home, s1 to s7, gravity, s9, methods, prompt log, and any other route in app/src) full-page at 1440x900 and 390x844, saved as reviews/design/shots/<route>-1440.png and <route>-390.png. Also measure page length (scroll height) per route so you can rank the long pages.
+- Stop any server you start when done. If you cannot stop it (kill may be blocked), write its port and PID in the progress file.
+
+## Rules
+- Read CLAUDE.md and DECISIONS.md first. D11: no internal ids in reader-facing text.
+- Write only under reviews/design/ (plus reviews/ai-checks/D-AUDIT.md). Do not edit app/, content/, charts/, analysis/, data/, config/ or queue/.
+- No facts, numbers or rubric answers may change through any recommendation. Every rubric answer in RUBRIC-CHECKLIST.md must still render.
+- Plain English in the audit, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Use simple standalone commands (no shell variables, no loops, no `for`, no brace expansion like `{a,b}`, no `cd ... &&` chains, no writing to /tmp, no `$` in commands, no inline heredocs). Run Node scripts as `node reviews/design/scratch/<file>.mjs`. Use the Read tool to read files instead of cat.
+
+## Your RUBRIC-CHECKLIST.md rows
+All rows, read-only: the audit must not drop or hide any rubric answer. The Data quality weight (sources used, quality of visuals) and the grader's readability and page-length points are what this task targets. Read reviews/grade-report.md for the grader's exact design and length comments.
+
+## DECISIONS.md items that apply
+- D11 No internal ids in chart or page text.
+- G1.6, G1.8, G1.9: pending_clearance notes on charts must stay visible in any design (collapsing them behind a toggle is fine if the toggle is obvious, say so).
+
+## Wave 1 source reports
+reviews/wave1/T1.10.md (app scaffold) only.
+
+Keep a progress file at reviews/design/D-AUDIT.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS (for example, a layout bug that an earlier AI fix claimed to have solved) in reviews/ai-checks/D-AUDIT.md. When finished, reply with a short summary: the top 10 in one line each, the longest pages, and anything you could not do.
+```
+
+### 2026-11-29 12:34 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261129-1 ECOWAS exit resume | session 3f7be162-682f-4900-97f0-1cd028f5890f
+
+```text
+You are running queue task F-20261129-1 (attempt 2) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sun Nov 29 2026.
+
+RESUME: attempt 1 was cut off by the usage limit at 09:23. Your progress file reviews/fix/F-20261129-1.md already exists. Steps 1 to 4 are done: chart hashes saved in reviews/fix/scratch/F-20261129-1/before_hashes.json and before_snapshot.json (taken BEFORE any edit, keep using them as the baseline), the BCEAO chronology dates the ECOWAS exit (PDF page 125, finding A) and the WAEMU treaty entry into force (PDF page 77, finding B). Read the progress file and continue from step 5 (FAOLEX search). Do not start over and do not re-hash the "before" state.
+
+## Task: ECOWAS exit date source, two missing quotes, s7-integration-stages takeaway
+Workflow ref: reviews/claims-report.md finding 1 and caveat 3 (also full-table rows 37, 61, 74, 88), and reviews/ai-checks/T5.3-r3.md (third entry, "A chart takeaway with no number"). Read those first.
+
+Summary of finding 1: the date 29 January 2025 is right, but the site credits it to the BCEAO chronology ("The exit date comes from the BCEAO, the regional central bank, an approved source" in content/s3.md 3.4, "a date we take from the BCEAO" / "according to the BCEAO" in content/s7.md 7.3, 7.7 and "A note on the data", the notes of s7-agreements, s7-bloc-members, s7-integration-stages, s7-restrictions and gravity-coefficients). The only saved quote was the ECOWAS Commission press statement, which is pending Ramondo's clearance (G1.9). research/policy-brief.md cites "B3 PDF p.124 to 125" with no quote.
+Caveat 3 (your two items): the WAEMU treaty "in force 1 August 1994" (content/s7.md 7.2, s7-agreements) and the Loi 2017-07 rule that a firm loses its approval if it misses the export threshold (content/s7.md 7.6, s7-sez-regime, pending clearance) have no recorded quote.
+
+Done when:
+(a) The ECOWAS exit date (29 Jan 2025) is settled: open data/raw/bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf with pdfplumber or pypdf (pages 124 to 125 first, then search the whole file). If the chronology dates the exit, the exact French words and PDF page are in reviews/fix/F-20261129-1.md and the quote is added to the quote list of scripts/t15_policy/build_blocs_facts.py so it lands in data/clean/policy_blocs.csv when Cayden reruns the builder (F-20261125-10). Do not hand-edit the clean CSV. If it does not, every 'from the BCEAO' / 'a date we take from the BCEAO' / 'an approved source' wording for the exit date in content/s3.md (3.4), content/s7.md (7.3, 7.7, A note on the data), the notes of s7-agreements, s7-bloc-members, s7-integration-stages, s7-restrictions and gravity-coefficients names the ECOWAS press statement of 29 Jan 2025 with a (pending clearance) note, and reviews/fix/F-20261129-1.md says DECISIONS.md needs the same correction (the orchestrator lists it for Cayden, do not edit DECISIONS.md). (b) The same search is done for the WAEMU treaty 'in force 1 August 1994' (BCEAO chronology) and for the Loi 2017-07 rule that a firm loses its approval if it misses the export threshold (data/raw FAOLEX text for sen165641). Each one found gets its exact words and page in the progress file (and the builder quote list for the chronology one). Each one not found is softened or removed on the page and in the chart note. (c) The takeaway of charts/s7-integration-stages.json states the member counts (8, 12, 54 signatories) and the key dates it shows, through analysis/s7/agreements.py. analysis/s7/run_all.py byte-identical twice, gravity and s3 scripts rerun with only the note text changed, check_content.py s3 s7 gravity and check_cited_numbers.py s3 s7 gravity pass, find_internal_ids.py clean, validator passes.
+
+Since the chronology does date the exit (finding A), the existing BCEAO attribution on the pages is now supported: keep it, make sure the cited page is right (the brief said p.124 to 125, you found p.125, log a candidate AI-CHECK if the brief's citation was off), and add the quote to the builder quote list. Change page or note wording only where it is wrong or unsupported.
+
+Task notes (from the queue): Added Nov 29 by the orchestrator (T5.4 fix round 3, the last round). T5.2-r3 found 0 wrong claims and 2 unsupported, both this one finding. pdfplumber and pypdf are in .venv (poppler is not installed, so build_blocs_facts.py itself cannot run). Edit only content/s3.md, content/s7.md and content/gravity.md (only the sentences named), analysis/s7/, the note-building lines in analysis/s3/ and analysis/gravity/, charts/s7-*, s3-* and gravity-* (through scripts), scripts/t15_policy/build_blocs_facts.py (quote list only) and reviews/. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Change chart text only through the section's scripts. Afterwards confirm against the before hashes that only note or takeaway text moved, never a number. Another agent is editing section 9 (content/s9.md, analysis/s9/, charts/s9-*) and a design auditor is reading the app at the same time. Do not touch s9 or app/. Another fix task (F-20261129-3) will edit s3 next round, so change only the 3.4 exit sentence in content/s3.md and the s3 note lines that carry the exit attribution.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables, loops, brace expansion like `{a,b}`, `cd ... &&` chains, `$` in commands, or writing to /tmp). Run Python as `.venv/bin/python <repo-relative script>`, not by absolute path. Use the Read tool to read files instead of cat. Put multi-step logic in a script under reviews/fix/scratch/F-20261129-1/.
+
+## Section briefs (WORKFLOW.md)
+- Section 7 (T2.8): trade policy tables. WTO membership and tariffs, PTAs with partner, year in force and scope, regional bloc and stage of integration, NTMs, BITs, SEZ regime, recent restrictions. Official texts are for dates and legal status only and pending clearance (G1.9), with the BCEAO chronology as the approved fallback for the ECOWAS exits.
+- Section 3 (T2.3) and gravity (T2.8 gravity): only the note text carrying the exit attribution is in scope.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 3.4 Major trading partners: s3-export-partners, s3-import-partners, s3-partner-shares, s3-export-destinations-blocs, s3-baci-vs-wdi (only the bloc-membership note)
+- 7.2 PTAs: partner, year in force, scope (goods / services / investment): s7-agreements (pending G1.9), s7-market-access
+- 7.3 Regional bloc and stage of integration (FTA, CU, common market): s7-integration-stages and s7-bloc-members (pending G1.9), s7-cet-bands
+- 7.6 SEZs / export processing zones and their role in FDI: s7-sez-regime (pending G1.9), s7-bits-fdi-sources
+- 7.7 Recent restrictions or controversies: s7-restrictions (pending G1.9)
+- Gravity: gravity-coefficients note only
+
+## DECISIONS.md items that apply
+- G1.9 Official texts (ECOWAS, AU and AfCFTA Secretariat, USTR and the Federal Register, Senegal's Journal officiel via FAOLEX) for dates and legal status only, pending Ramondo. Until cleared, every fact from these carries pending_clearance and has an approved fallback where one exists (BCEAO for the ECOWAS exits, the WTO preference database for AGOA).
+- "Also settled in Wave 1": Burkina Faso, Mali and Niger left ECOWAS on 29 Jan 2025 (BCEAO) and stay in WAEMU. Finding A appears to confirm this line. Do not edit DECISIONS.md, report it.
+- D11 No internal ids in chart or page text.
+- D17(c) Leave Guinea-Bissau's suspension off the section 7 page until Ramondo answers G1.9. D17(d) "of these 15" in the AfCFTA sentence stays.
+- CLAUDE.md: any date or fact about bloc membership changes must be verified from an approved source before use.
+
+## Wave 1 source reports
+reviews/wave1/T1.5.md (policy and national data, including the BCEAO chronology and FAOLEX) and reviews/wave1/T1.7.md (trade policy research brief).
+
+Keep a progress file at reviews/fix/F-20261129-1.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-1.md (for example, if the brief's "p.124 to 125" citation turns out to be wrong). When finished, reply with a short summary: what you found in each PDF (with page), what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-29 12:35 | Claude (directed by Cayden Khullar) -> subagent `case-study-lead` (fable) | F-20261129-2 section 9 resume | session 3f7be162-682f-4900-97f0-1cd028f5890f
+
+```text
+You are running queue task F-20261129-2 (attempt 2) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sun Nov 29 2026.
+
+RESUME: attempt 1 was cut off by the usage limit at 09:23. Your progress file reviews/fix/F-20261129-2.md already exists. Chart hashes from BEFORE any edit are in reviews/fix/scratch/F-20261129-2/hashes_before.json (keep using them as the baseline, do not re-hash the "before" state). The PDF search for the 10% is in reviews/fix/scratch/F-20261129-2/pdf_search_results.txt. Some edits were already made and are uncommitted: see `git diff analysis/s9 content/s9.md` (analysis/s9/external_fiscal.py, timeline_facts.py, write_text.py and content/s9.md). Read the progress file and the diff, check those edits are right and complete, then continue. Do not start over.
+
+## Task: Section 9: gas export year, services years, 10% fund quote, growth rank note
+Workflow ref: reviews/claims-report.md finding 2 and caveat 3 (also full-table rows 101 and 108), reviews/verify-report.md (s9 services years, summary item 5), and reviews/ai-checks/T5.3-r3.md (second entry, "The same 2025 growth rate carries two different world ranks on two pages"). Read those first.
+
+Summary of the findings:
+- Finding 2: content/s9.md's first paragraph says "Senegal became an oil and gas exporter in 2024". By the site's own sources oil exports began in 2024 (Sangomar first oil 11 June 2024), gas production started with the first GTA well on 31 December 2024, and the first LNG shipments came in 2025 (BCEAO monetary policy report March 2026 para 112, cited in s1-timeline-events, and ANSD's first LNG export line in May 2025 in s9-monthly-ramp). The home page's "began producing oil and gas in 2024" is accurate.
+- Verify report: "services did not boom (49.6% to 46.3%)" gives no years right after a 2015 to 2023 comparison. The values are 2023 and 2025. 2015 was 51.4%. The chart note has all three.
+- Caveat 3: the 2022 hydrocarbon revenue law's intergenerational fund "takes at least 10% of oil and gas revenue each year" (content/s9.md 9.1 and the Dutch disease section, s9-timeline) has no recorded quote. IMF Country Report 23/250 is quoted only for the law itself ("In 2022, the law on the management of hydrocarbons created a new fiscal framework").
+- Grader: content/s2.md says growth was 6.7% in 2025, 20 of 186 worldwide (WDI). content/s9.md says 6.7% ranks 21 of 194 worldwide and 8 of 47 in Sub-Saharan Africa (IMF WEO, s9-growth-split). Neither page explains the difference.
+
+Done when:
+(a) The s9 opening no longer says 'Senegal became an oil and gas exporter in 2024': it says oil in 2024 and gas (LNG) in 2025, matching the site's own sources (first GTA well 31 Dec 2024, first LNG shipments 2025). (b) The 'services did not boom (49.6% to 46.3%)' sentence names its years (2023 to 2025) so it no longer reads as the 2015 to 2023 comparison before it, or uses the 2015 value (51.4%) if the sentence is about 2015 onward. (c) The 'intergenerational fund takes at least 10% of oil and gas revenue' claim has an exact quote with page from a saved approved file (IMF Country Report 23/250 Annex IV, BCEAO BoP 2024 Box 3, or another file already in data/raw), recorded in reviews/fix/F-20261129-2.md and wherever s9 keeps its quote evidence. If no saved file says 10%, the figure is removed and the sentence keeps only what the quote supports. (d) Where s9 gives the 2025 growth rank (21 of 194, IMF WEO), half a sentence says section 2 uses WDI (20 of 186) so the ranks differ. analysis/s9/run_all.py byte-identical twice, check_content.py s9 and check_cited_numbers.py s9 pass, find_internal_ids.py clean, validator passes.
+
+Task notes (from the queue): Added Nov 29 by the orchestrator (T5.4 fix round 3, the last round). From T5.2-r3 (finding 2, caveat 3), T5.1-r3 (two sentences with right numbers but hidden years, this is the s9 one: 2015 was 51.4%, the chart note already gives all three values) and T5.3-r3 (same growth rate, two world ranks on two pages). Edit only content/s9.md, analysis/s9/, charts/s9-* (through scripts) and reviews/. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Change chart text only through the section's scripts. Afterwards confirm against the before hashes that only text moved, never a number (unless the 10% figure is removed from a note). Use pdfplumber or pypdf from .venv to search the saved PDFs (poppler is not installed). Do not quote from memory: the exact words must come from a file in data/raw listed in data/MANIFEST.csv. If the 2022 law's "10%" appears in a source that is not saved, do not download it yourself, note the URL in the progress file for Cayden and drop the figure. Another agent is editing content/s3.md, content/s7.md, analysis/s7/ and s7/gravity charts, and a design auditor is reading the app at the same time. Do not touch those or app/ or content/home.md or content/s2.md.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 9.1 One policy, shock or episode distinctive to Senegal: s9-timeline, s9-export-mix, s9-oil-destinations, s9-monthly-ramp, s9-debt, s9-current-account, analysis/s9/takeaways.md
+- 9.2 Argued with our own data, limits stated: 13 s9 charts (s9-export-mix, s9-monthly-ramp, s9-monthly-tonnes, s9-rer-under-peg, s9-inflation-gap, s9-waemu-inflation, s9-growth-split, s9-sector-shares, s9-debt, s9-fiscal-balance, s9-current-account, s9-oil-destinations, s9-what-to-watch). 10 limits stated in analysis/s9/takeaways.md. Keep every limit.
+
+## DECISIONS.md items that apply
+- G1.1 Case study = Option A, oil and gas under the CFA peg: "Senegal's oil arrived into a peg and a debt crisis: early evidence and the risks to watch." Production months are the computed counts (19 annual, 28 monthly).
+- D1 The 2016 gas find names GTA (IMF CR 19/28 p.8 para 8). D2 Section 9 debt and current account ratios keep the IMF, World Bank or BCEAO GDP, footnoted. D3 Keep both the World Bank "already at capacity" quote and ANSD's 2026 crude tonnes. D4 Production months are the computed counts. D5 Verdict: no Dutch disease visible yet, the live risk is fiscal. D6 ANSD late-2025 totals: the June 2026 re-posting.
+- D11 No internal ids in chart or page text.
+- CLAUDE.md: any date or fact about oil and gas start-up must be verified from an approved source before use.
+
+## Wave 1 source reports
+reviews/wave1/T1.8.md (case study scoping) and reviews/wave1/T1.5.md (policy and national data, BCEAO and IMF files).
+
+## Rules
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md and research/case-study-options.md first.
+- Use only data/clean/ and data/raw/ files. Never type a number.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas).
+- This session is unattended and cannot answer permission prompts. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables, loops, brace expansion like `{a,b}`, `cd ... &&` chains, `$` in commands, or writing to /tmp). Run Python as `.venv/bin/python <repo-relative script>`, not by absolute path. Use the Read tool to read files instead of cat. Put multi-step logic in a script under reviews/fix/scratch/F-20261129-2/.
+
+Keep a progress file at reviews/fix/F-20261129-2.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-2.md. When finished, reply with a short summary: what changed for (a) to (d), the quote and page found for the 10% (or that it was dropped), the check results, and anything you could not do.
+```

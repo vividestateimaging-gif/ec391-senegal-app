@@ -1,0 +1,178 @@
+{
+ "id": "s9-growth-split",
+ "title": "Growth with and without oil: Senegal's real GDP growth, 2010-2025, and the World Bank's outlook to 2028",
+ "subtitle": "IMF headline and non-oil real GDP growth, percent a year, with the World Bank's April 2026 forecast",
+ "type": "line",
+ "x_label": "Year",
+ "y_label": "Real GDP growth, percent a year",
+ "units": "percent a year",
+ "events": [
+  {
+   "id": "first_oil",
+   "x": 2024,
+   "date": "2024-06-11",
+   "label": "First oil (June 2024)",
+   "description": "Sangomar first oil on 11 June 2024 (BCEAO).",
+   "priority": "core",
+   "sources": [
+    "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024"
+   ]
+  }
+ ],
+ "preliminary_x": [
+  2025,
+  2026,
+  2027,
+  2028
+ ],
+ "rank": {
+  "global": 21,
+  "global_n": 194,
+  "regional": 8,
+  "regional_n": 47,
+  "year": 2025,
+  "index": "Real GDP growth, IMF WEO (1 = fastest)"
+ },
+ "data": {
+  "series": [
+   {
+    "name": "Real GDP growth (IMF)",
+    "iso3": "SEN",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     3.4,
+     1.3,
+     4.0,
+     2.4,
+     6.2,
+     6.4,
+     6.4,
+     7.4,
+     6.2,
+     4.6,
+     1.3,
+     6.5,
+     3.9,
+     4.3,
+     6.5,
+     6.7
+    ]
+   },
+   {
+    "name": "Non-oil real GDP growth (IMF)",
+    "iso3": "SEN",
+    "x": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     3.3909,
+     1.3341,
+     4.003,
+     2.4124,
+     6.2241,
+     6.367,
+     6.3205,
+     7.4175,
+     6.1813,
+     4.649,
+     1.3476,
+     6.4014,
+     3.8867,
+     4.2966,
+     3.0145,
+     2.2274
+    ]
+   },
+   {
+    "name": "World Bank growth forecast (April 2026)",
+    "iso3": "SEN",
+    "x": [
+     2025,
+     2026,
+     2027,
+     2028
+    ],
+    "y": [
+     6.7,
+     2.2,
+     2.6,
+     3.0
+    ],
+    "dash": "dot",
+    "forecast": true
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "IMF DataMapper, World Economic Outlook (October 2026), NGDP_RPCH: real GDP growth, all economies",
+   "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), NGDPXO_RPCH: real non-oil GDP growth, African economies",
+   "url": "https://www.imf.org/external/datamapper/api/v1/NGDPXO_RPCH/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028)",
+   "url": "https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Macro Poverty Outlook, Senegal, April 2026 (two-page country note)",
+   "url": "https://documents.worldbank.org/curated/en/099816508072670334/pdf/Bulk-912454e4-43cb-4187-b79d-bce49842500a.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF Press Release 26/282 (1 Sep 2026): 2025 growth, non-hydrocarbon growth, Q1 2026 rebound",
+   "url": "https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Real GDP growth (IMF World Economic Outlook, October 2026) and real non-oil GDP growth (IMF Africa Regional Economic Outlook, October 2026) for Senegal, percent a year. The dotted World Bank line is the April 2026 Macro Poverty Outlook (2025 estimate, 2026 forecast, 2027 forecast, 2028 forecast), used because the IMF publishes no Senegal projections past 2025. Headline growth was 6.5% in 2024 and 6.7% in 2025, non-oil growth 3.0% and 2.2%, so oil added roughly 3.5 and 4.5 points. Sources differ on 2024: the IMF gives 6.5%, BCEAO 6.1% and the World Bank's Macro Poverty Outlook 6.1%. Non-oil growth averaged 6.2% over 2015-2019. Senegal's 2025 headline growth ranks 21 of 194 worldwide and 8 of 47 in Sub-Saharan Africa (1 = fastest), and its non-oil growth ranks 34 of 43 among Sub-Saharan economies in the IMF Africa file (no global non-oil series exists). Section 2 ranks the same 2025 growth at 20 of 186 worldwide and 7 of 46 in Sub-Saharan Africa on World Bank WDI data, so the two pages give different ranks for the same growth rate, because the IMF file has a 2025 value for 194 economies and the WDI file for 186. The non-oil slowdown coincides with the hidden-debt crisis, arrears and fiscal tightening, so it cannot be attributed to Dutch disease. The IMF's September 2026 statement adds: 'In the first quarter of 2026, non-hydrocarbon GDP growth rebounded to 4.7 percent year-on-year'. The World Bank expects growth of 2.2% in 2026 'as hydrocarbon production, already at capacity, eases from its 2025 peak'.",
+ "takeaway": "Headline growth of 6.7% in 2025 ranks 21 of 194 worldwide and 8 of 47 in Sub-Saharan Africa on the IMF file (section 2 gives 20 of 186 and 7 of 46 on World Bank WDI data), but it is an oil number: growth outside hydrocarbons slowed to 3.0% in 2024 and 2.2% in 2025, from an average of 6.2% in 2015-2019. That slowdown overlaps with the debt crisis, so it is a warning sign to watch, not proof of Dutch disease.",
+ "rubric_rows": [
+  "9.2",
+  "X2"
+ ],
+ "script": "analysis/s9/growth_sectors.py",
+ "section": "9"
+}

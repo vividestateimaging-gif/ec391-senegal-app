@@ -1,0 +1,86 @@
+{
+ "id": "s9-oil-destinations",
+ "title": "Where the first crude went, 2024: crude oil and fish exports by destination (BACI)",
+ "subtitle": "Million current US dollars, Senegal as exporter. Crude goes to Asia and Europe, fish splits between Europe and the neighbours",
+ "type": "bar",
+ "x_label": "Destination",
+ "y_label": "Exports, million current US dollars",
+ "units": "million current US dollars",
+ "data": {
+  "series": [
+   {
+    "name": "Crude oil (HS 2709), 2024",
+    "iso3": "SEN",
+    "x": [
+     "China",
+     "Netherlands",
+     "Spain",
+     "United States",
+     "Germany",
+     "Italy",
+     "Gibraltar",
+     "Mali",
+     "All others"
+    ],
+    "y": [
+     583.2352,
+     86.5242,
+     76.4075,
+     75.1467,
+     51.6017,
+     32.3808,
+     6.1607,
+     5.2949,
+     1.8597
+    ]
+   },
+   {
+    "name": "Fish (HS 03), 2024",
+    "iso3": "SEN",
+    "x": [
+     "Côte d'Ivoire",
+     "Spain",
+     "France",
+     "Italy",
+     "Guinea",
+     "China",
+     "All others"
+    ],
+    "y": [
+     100.855,
+     68.1592,
+     30.3649,
+     28.4859,
+     25.6982,
+     21.4507,
+     146.9828
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "CEPII BACI HS02 V202601 (2002-2024), Senegal as exporter, values FOB in current US dollars",
+   "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (crude export shares by volume, printed p.13, PDF page 30, quote checked by script against the saved file)",
+   "url": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Both panels are CEPII BACI 2024 exports from Senegal in million current US dollars, FOB, partner-reconciled. Crude oil is HS 2709, fish is HS chapter 03. Partners below 0.5% of crude are grouped in All others. BACI's crude total for 2024 is 919 million US dollars across 13 partners. By value, 63.5% went to China, 27.6% to Europe (Netherlands, Spain, Germany, Italy, Gibraltar and United Kingdom) and 8.2% to the United States. BCEAO's balance of payments report counts volume, not value, and gives a different order for 2024 crude: China 65.0%, Italy 16.2%, Netherlands 9.0% and Spain 8.3% (quote: 'les exportations de pétrole brut sont majoritairement destinées à la Chine, qui absorbe 65,0% du volume exporté, suivie de l'Italie (16,2%), des Pays-Bas (9,0%) et de l'Espagne (8,3%)'). Italy, second by volume in BCEAO's report, is 3.5% of crude by value in BACI, so the two sources do not agree on the partner detail and both are shown. Fish went mostly to Sub-Saharan Africa (38.5% of 422 million) and Europe (40.2%). No partner detail exists yet for 2025 crude in the approved files (the keyless Comtrade preview gives totals only, and BACI 2025 arrives in 2027).",
+ "takeaway": "Senegal's first crude went far: 63.5% to China, 27.6% to Europe and 0.7% to Sub-Saharan Africa in 2024, by value on BACI. On BACI by value, after China the largest buyers were Netherlands (9.4%) and Spain (8.3%). BCEAO counts volume and gives a different order: China 65.0%, Italy 16.2%, Netherlands 9.0% and Spain 8.3%. Fish, the largest non-oil export, splits between Europe (40.2%) and Sub-Saharan Africa (38.5%), and its single largest buyer is next door, Côte d'Ivoire (23.9%). A homogeneous good shipped by tanker goes where the price is, so distance matters less for crude than for the goods in our gravity section.",
+ "rubric_rows": [
+  "9.1",
+  "9.2"
+ ],
+ "script": "analysis/s9/oil_arrival.py",
+ "section": "9"
+}
