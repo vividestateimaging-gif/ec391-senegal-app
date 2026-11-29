@@ -10,10 +10,10 @@
 
 import { useMemo, type ComponentPropsWithoutRef } from 'react'
 import ReactMarkdown, { type Components, type ExtraProps } from 'react-markdown'
-import { Link } from 'react-router'
+import { Link, useLocation } from 'react-router'
 import remarkGfm from 'remark-gfm'
-import { remarkChartRefs, useChartHref } from '../lib/chartRefs'
-import { remarkReaderText, slugify } from '../lib/pageText'
+import { remarkChartRefs, useChartHref, useChartTitle } from '../lib/chartRefs'
+import { remarkPendingMarks, remarkReaderText, slugify } from '../lib/pageText'
 import { rehypeTableColumns } from '../lib/tableColumns'
 import { TableScroll } from './TableScroll'
 
@@ -34,10 +34,11 @@ function hastText(node: HastNode | undefined): string {
   return (node.children ?? []).map(hastText).join('')
 }
 
-function makeHeading(level: number, offset: number, withIds: boolean) {
-  const Tag = `h${Math.min(6, Math.max(2, level + offset))}` as HeadingTag
+function makeHeading(level: number, offset: number, withIds: boolean, idUpTo: number) {
+  const tagLevel = Math.min(6, Math.max(2, level + offset))
+  const Tag = `h${tagLevel}` as HeadingTag
   return function Heading({ node, ...props }: HeadingProps) {
-    const id = withIds && Tag === 'h2' ? slugify(hastText(node as HastNode).replace(/\s+/g, ' ').trim()) : undefined
+    const id = withIds && tagLevel <= idUpTo ? slugify(hastText(node as HastNode).replace(/\s+/g, ' ').trim()) : undefined
     return <Tag id={id} {...props} />
   }
 }
@@ -49,22 +50,29 @@ interface Props {
   className?: string
   /** Give h2 headings anchor ids and link cited chart ids (page text). */
   pageText?: boolean
+  /** With pageText: the deepest heading level that gets an anchor id (2, or 3 for the home page's findings). */
+  idUpTo?: number
 }
 
-export function Markdown({ text, headingOffset = 1, className, pageText = false }: Props) {
+export function Markdown({ text, headingOffset = 1, className, pageText = false, idUpTo = 2 }: Props) {
   const resolve = useChartHref()
+  const titleOf = useChartTitle()
+  const { pathname } = useLocation()
   const plugins = useMemo(
-    () => (pageText ? [remarkGfm, remarkReaderText, remarkChartRefs(resolve)] : [remarkGfm]),
-    [pageText, resolve],
+    () =>
+      pageText
+        ? [remarkGfm, remarkReaderText, remarkChartRefs(resolve, titleOf, pathname), remarkPendingMarks]
+        : [remarkGfm],
+    [pageText, resolve, titleOf, pathname],
   )
   const components = useMemo<Components>(
     () => ({
-      h1: makeHeading(1, headingOffset, pageText),
-      h2: makeHeading(2, headingOffset, pageText),
-      h3: makeHeading(3, headingOffset, pageText),
-      h4: makeHeading(4, headingOffset, pageText),
-      h5: makeHeading(5, headingOffset, pageText),
-      h6: makeHeading(6, headingOffset, pageText),
+      h1: makeHeading(1, headingOffset, pageText, idUpTo),
+      h2: makeHeading(2, headingOffset, pageText, idUpTo),
+      h3: makeHeading(3, headingOffset, pageText, idUpTo),
+      h4: makeHeading(4, headingOffset, pageText, idUpTo),
+      h5: makeHeading(5, headingOffset, pageText, idUpTo),
+      h6: makeHeading(6, headingOffset, pageText, idUpTo),
       a({ node, href, children, ...props }) {
         void node
         if (href && href.startsWith('/') && !href.startsWith('//')) {
@@ -90,7 +98,7 @@ export function Markdown({ text, headingOffset = 1, className, pageText = false 
         )
       },
     }),
-    [headingOffset, pageText],
+    [headingOffset, pageText, idUpTo],
   )
   return (
     <div className={`prose${className ? ` ${className}` : ''}`}>

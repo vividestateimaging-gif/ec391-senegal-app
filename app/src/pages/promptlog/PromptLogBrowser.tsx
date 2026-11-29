@@ -1,8 +1,13 @@
 // Shows prompt-log/PROMPTS.md as a list of entries grouped by part and day,
 // with a filter, a search box and an option to hide word-for-word repeats.
-// Every entry keeps its full text and the heading exactly as logged.
+// Every entry keeps its full text and the heading exactly as logged. Each day
+// starts folded (its heading gives the date and the number of entries), and
+// repeats start hidden, so the page opens short. A search opens every day
+// with a match, a link to one entry opens its day, and "Show all entries"
+// brings back every entry.
 
 import { useDeferredValue, useId, useMemo, useState } from 'react'
+import { useLocation } from 'react-router'
 import { Markdown } from '../../components/Markdown'
 import { formatDate } from '../../lib/format'
 import { parsePromptLog, type EntryKind, type PromptEntry, type PromptPart } from './parse'
@@ -53,16 +58,26 @@ function EntryView({ entry }: { entry: PromptEntry }) {
   )
 }
 
+/** The fold of one day in one part. */
+const dayKey = (partIndex: number, day: string | null | undefined) => `${partIndex}|${day ?? ''}`
+
 function PartView({
   part,
   index,
   visible,
   filtering,
+  searching,
+  openDays,
+  onToggleDay,
 }: {
   part: PromptPart
   index: number
   visible: (e: PromptEntry) => boolean
   filtering: boolean
+  /** A search is on: every day with a match is open. */
+  searching: boolean
+  openDays: Set<string>
+  onToggleDay: (key: string, open: boolean) => void
 }) {
   const list = part.entries.filter(visible)
   if (filtering && list.length === 0) return null
@@ -81,29 +96,41 @@ function PartView({
         </h4>
       )}
       {part.intro && <Markdown text={part.intro} headingOffset={3} className="doc-body log-part-intro" />}
-      {days.map(([day, items]) => (
-        <div className="log-day" key={day || 'undated'}>
-          <h5 className="log-day-title">
-            {day ? formatDate(day) : 'No date'}{' '}
-            <span className="log-day-count">{count(items.length, 'entry', 'entries')}</span>
-          </h5>
-          <ul className="log-list">
-            {items.map((e) => (
-              <li key={e.id}>
-                <EntryView entry={e} />
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
+      {days.map(([day, items]) => {
+        const key = dayKey(index, day)
+        return (
+          <details
+            className="log-day"
+            key={day || 'undated'}
+            open={searching || openDays.has(key)}
+            onToggle={(e) => {
+              if (!searching) onToggleDay(key, e.currentTarget.open)
+            }}
+          >
+            <summary className="log-day-summary">
+              <h5 className="log-day-title">
+                {day ? formatDate(day) : 'No date'}{' '}
+                <span className="log-day-count">{count(items.length, 'entry', 'entries')}</span>
+              </h5>
+            </summary>
+            <ul className="log-list">
+              {items.map((e) => (
+                <li key={e.id}>
+                  <EntryView entry={e} />
+                </li>
+              ))}
+            </ul>
+          </details>
+        )
+      })}
     </section>
   )
 }
 
 export function PromptLogBrowser({ text }: { text: string }) {
   const log = useMemo(() => parsePromptLog(text), [text])
+  const { hash } = useLocation()
   const [filter, setFilter] = useState<Filter>('all')
-  const [hideRepeats, setHideRepeats] = useState(false)
   const [query, setQuery] = useState('')
   const q = useDeferredValue(query.trim().toLowerCase())
   const ids = { search: useId(), repeats: useId(), filter: useId() }
@@ -128,6 +155,31 @@ export function PromptLogBrowser({ text }: { text: string }) {
       last: dates[dates.length - 1] ?? null,
     }
   }, [log])
+
+  // A link to one entry (/prompt-log#<entry id>) must find it: its day starts
+  // open, and repeats start shown when that entry is a repeat.
+  const linked = useMemo(() => {
+    let id = hash.slice(1)
+    try {
+      id = decodeURIComponent(id)
+    } catch {
+      // keep the raw id
+    }
+    const entry = id ? log.entries.find((e) => e.id === id) : undefined
+    if (!entry) return null
+    const partIndex = log.parts.findIndex((p) => p.entries.some((e) => e.id === entry.id))
+    return { entry, day: dayKey(partIndex, entry.date) }
+  }, [hash, log])
+  const [hideRepeats, setHideRepeats] = useState(() => !(linked && facts.repeats.has(linked.entry.id)))
+  const [openDays, setOpenDays] = useState<Set<string>>(() => new Set(linked ? [linked.day] : []))
+  const toggleDay = (key: string, open: boolean) =>
+    setOpenDays((s) => {
+      if (s.has(key) === open) return s
+      const next = new Set(s)
+      if (open) next.add(key)
+      else next.delete(key)
+      return next
+    })
 
   // A file with no entries in the expected shape is shown as written.
   if (log.entries.length === 0) return <Markdown text={text} headingOffset={2} className="doc-body" />
@@ -201,11 +253,37 @@ export function PromptLogBrowser({ text }: { text: string }) {
           </label>
         )}
         <p className="log-count" aria-live="polite">
-          {filtering ? `Showing ${count(shown, 'entry', 'entries')} of ${total}.` : 'Open an entry to read the full prompt.'}
+          {filtering ? `Showing ${count(shown, 'entry', 'entries')} of ${total}. ` : ''}
+          Open a day, then an entry, to read the full prompt.
+          {filtering && (
+            <>
+              {' '}
+              <button
+                type="button"
+                className="btn btn-small log-show-all"
+                onClick={() => {
+                  setFilter('all')
+                  setHideRepeats(false)
+                  setQuery('')
+                }}
+              >
+                Show all {total} entries
+              </button>
+            </>
+          )}
         </p>
       </div>
       {log.parts.map((part, i) => (
-        <PartView key={i} part={part} index={i} visible={visible} filtering={filtering} />
+        <PartView
+          key={i}
+          part={part}
+          index={i}
+          visible={visible}
+          filtering={filtering}
+          searching={!!q}
+          openDays={openDays}
+          onToggleDay={toggleDay}
+        />
       ))}
       {filtering && shown === 0 && <p className="placeholder">No entry matches. Clear the search or the filter.</p>}
     </>

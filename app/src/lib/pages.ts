@@ -140,6 +140,33 @@ export const SECTION_PAGES: PageDef[] = [
 export const METHODS_PATH = '/methods'
 export const PROMPT_LOG_PATH = '/prompt-log'
 export const ALL_CHARTS_PATH = '/charts'
+/** "Answers by question": every numbered question of the course guidelines and where the site answers it. */
+export const ANSWERS_PATH = '/answers'
+
+/**
+ * Cross-check charts shown folded, as one "More detail: <title>" line that
+ * draws the chart when opened (components/ChartFold.tsx). These are the ten
+ * the grader named as making pages heavy. Each question keeps its main charts
+ * in view, the paragraphs about these charts stay as written, and a link to
+ * one of them opens its fold. Take an id out of this list to show it in full.
+ */
+export const MORE_DETAIL_CHARTS: ReadonlySet<string> = new Set([
+  's3-baci-vs-wdi',
+  's3-structure-2025-comtrade',
+  's3-fuel-exports-comtrade',
+  's3-services-balance-peers',
+  'gravity-distance-elasticity-by-year',
+  'gravity-peer-distance-elasticity',
+  's6-stock-source-mirror',
+  's6-rank-exclusions',
+  's5-eora-gap-check',
+  's5-export-coverage',
+])
+
+/** The anchor of a section page's group on the answers page ("answers-s3"). */
+export const answersGroupId = (page: PageDef) => `answers-${page.key}`
+/** The label of a section page in short lists ("3 Openness and trade", "Case study"). */
+export const shortPageLabel = (page: PageDef) => (page.num ? `${page.num} ${page.navLabel}` : page.navLabel)
 
 /** Reading order used for the previous and next links at the bottom of pages. */
 export const READING_ORDER: { path: string; label: string }[] = [

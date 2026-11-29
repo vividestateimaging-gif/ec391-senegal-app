@@ -402,7 +402,8 @@ async function desktop(browser) {
   check('link to #chart-<id> scrolls to the chart', top >= 0 && top < 200, top)
 
   await page.goto(`${BASE}/trade`)
-  await page.locator('.site-nav a', { hasText: 'FDI' }).click()
+  // Page links only: the active page also lists its parts in the navigation (design track, item 4).
+  await page.locator('.site-nav a.nav-page', { hasText: 'FDI' }).click()
   await page.waitForURL(`${BASE}/fdi`)
   await waitCharts(page, ['fixture-bar'])
   check('side navigation works without a reload', (await page.locator('h1').textContent()) === 'Foreign direct investment')
@@ -576,13 +577,23 @@ async function mobile(browser) {
   )
   await shot(page,{ path: path.join(SHOTS, 'phone-trade.png'), fullPage: true })
 
+  // The bar under the header names the part on screen and lists every part of the page (design track, item 4).
+  const tocCount = await page.locator('.page-toc a').count()
+  const barToggle = page.locator('.section-bar-toggle')
+  check('phone: the parts bar shows under the header on a section page', await barToggle.isVisible())
+  check('phone: the parts list starts closed', !(await page.locator('#section-bar-list').isVisible()))
+  await barToggle.click()
+  const barLinks = await page.locator('#section-bar-list a').count()
+  check('phone: the parts bar opens a list of every part of the page', (await page.locator('#section-bar-list').isVisible()) && barLinks === tocCount && barLinks > 1, `${barLinks} of ${tocCount}`)
+  await page.keyboard.press('Escape')
+  check('phone: Escape closes the parts list', !(await page.locator('#section-bar-list').isVisible()))
   const nav = page.locator('#site-nav')
   check('phone: menu is hidden until opened', !(await nav.isVisible()))
   await page.locator('.menu-toggle').click()
   check('phone: menu opens', await nav.isVisible())
   check('phone: menu button reports its state', (await page.locator('.menu-toggle').getAttribute('aria-expanded')) === 'true')
   await shot(page,{ path: path.join(SHOTS, 'phone-menu-open.png') })
-  await nav.locator('a', { hasText: 'Comparative advantage' }).click()
+  await nav.locator('a.nav-page', { hasText: 'Comparative advantage' }).click()
   await page.waitForURL(`${BASE}/comparative-advantage`)
   await waitCharts(page, ['mock-heatmap'])
   check('phone: menu closes after choosing a page', !(await nav.isVisible()))
@@ -650,6 +661,8 @@ async function inspectFields(page, id) {
       rank: txt('.chart-rank'),
       pending: txt('.chart-pending'),
       meta: txt('.chart-meta'),
+      // "Answers question 9.2" sits above the chart title (design track, item 1).
+      questions: txt('.chart-questions'),
       eventsTableRows: tables[1] ? tables[1].querySelectorAll('tbody tr').length : 0,
     }
   }, id)
@@ -681,7 +694,11 @@ async function fieldFixtures(browser) {
   check('fields: events table in the table view', f.eventsTableRows === 1, f.eventsTableRows)
   check('fields: rank with no worldwide rank says so', f.rank?.includes('3rd of 9 in Sub-Saharan Africa') && f.rank.includes('No worldwide rank is available') && !f.rank.includes('worldwide and'), f.rank)
   check('fields: pending clearance in plain words, no id', f.pending?.includes('CEPII') && !INTERNAL_ID.test(f.pending), f.pending)
-  check('fields: question numbers only, no checklist ids', f.meta?.includes('Answers question 9.2.') && !INTERNAL_ID.test(f.meta), f.meta)
+  check(
+    'fields: question numbers only, no checklist ids (above the title)',
+    f.questions === 'Answers question 9.2' && !INTERNAL_ID.test(f.questions) && !INTERNAL_ID.test(f.meta ?? ''),
+    `${f.questions} / ${f.meta}`,
+  )
 
   // preliminary_x without forecast series: every series is marked, and the
   // "preliminary" continuation series keeps Senegal's color.
@@ -1199,6 +1216,7 @@ async function realControls(browser) {
     const { context, page, errors } = await openPage(browser)
     await page.goto(`${BASE}${pagePath}`)
     await waitAllCharts(page)
+    await openFolds(page)
     const problems = []
     let switchers = 0
     let without = 0
@@ -1470,6 +1488,38 @@ async function waitAllCharts(page) {
   }
 }
 
+/**
+ * The cross-check charts the grader named start folded to one "More detail"
+ * line and are drawn only when opened (design track, item 6). Every check of
+ * a page first opens them, so they are drawn and checked like every other chart.
+ */
+const MORE_DETAIL = [
+  's3-baci-vs-wdi',
+  's3-structure-2025-comtrade',
+  's3-fuel-exports-comtrade',
+  's3-services-balance-peers',
+  'gravity-distance-elasticity-by-year',
+  'gravity-peer-distance-elasticity',
+  's6-stock-source-mirror',
+  's6-rank-exclusions',
+  's5-eora-gap-check',
+  's5-export-coverage',
+]
+
+async function openFolds(page) {
+  const n = await page.evaluate(() => {
+    const folds = [...document.querySelectorAll('details.chart-fold')]
+    folds.forEach((d) => {
+      d.open = true
+    })
+    return folds.length
+  })
+  if (!n) return 0
+  await page.waitForFunction(() => [...document.querySelectorAll('details.chart-fold')].every((d) => d.querySelector('figure.chart')), null, { timeout: 90000 })
+  await waitAllCharts(page)
+  return n
+}
+
 async function realPages(browser) {
   const peers = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'peers.json'), 'utf8'))
   for (const p of REAL_PAGES) {
@@ -1477,6 +1527,17 @@ async function realPages(browser) {
     const want = expected(p)
     await page.goto(`${BASE}${p.path}`)
     await waitAllCharts(page)
+    // Cross-check charts start folded and undrawn, one line each, then open for the checks below.
+    const folded = want.shown.map((c) => c.id).filter((id) => MORE_DETAIL.includes(id))
+    const foldState = await page.evaluate(() =>
+      [...document.querySelectorAll('details.chart-fold')].map((d) => ({ id: d.id.replace(/^fold-/, ''), open: d.open, drawn: !!d.querySelector('figure.chart') })),
+    )
+    check(
+      `${p.path}: the cross-check charts start folded and undrawn (${folded.length})`,
+      JSON.stringify(foldState.map((f) => f.id).sort()) === JSON.stringify([...folded].sort()) && foldState.every((f) => !f.open && !f.drawn),
+      JSON.stringify(foldState),
+    )
+    await openFolds(page)
     const got = await page.evaluate((blockIds) => {
       const follows = (a, b) => !!(a && b && a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING)
       const txt = (e) => e?.textContent?.replace(/\s+/g, ' ').trim() ?? null
@@ -1505,7 +1566,7 @@ async function realPages(browser) {
         textBoxes: [...document.querySelectorAll('.text-box')].map((b) => ({ title: txt(b.querySelector('.text-box-title')), body: txt(b.querySelector('.prose')) })),
         figures: Object.fromEntries([...document.querySelectorAll('figure.chart')].map((f) => [f.id.replace(/^chart-/, ''), f.dataset.state])),
         errorBoxes: [...document.querySelectorAll('.chart-error')].map((e) => e.closest('figure')?.id ?? '?').filter((id) => !id.startsWith('chart-fixture-')),
-        appText: [...document.querySelectorAll('.chart-pending, .chart-meta, .chart-rank, .chart-key')].map((e) => e.textContent).join(' | '),
+        appText: [...document.querySelectorAll('.chart-pending, .chart-meta, .chart-rank, .chart-key, .chart-questions, .chart-more > summary')].map((e) => e.textContent).join(' | '),
         refs: [...document.querySelectorAll('.prose a.chart-ref')].map((a) => [a.textContent, a.getAttribute('href')]),
         sameRefsResolve: sameRefs.every((a) => !!document.getElementById(a.getAttribute('href').split('#')[1])),
         sameRefs: sameRefs.length,
@@ -1603,6 +1664,8 @@ async function realPages(browser) {
     await page.waitForTimeout(1500)
     const top = await page.evaluate(() => document.getElementById('limits')?.getBoundingClientRect().top ?? null)
     check('direct link to a section (/case-study#limits) scrolls to its heading', top !== null && top >= 0 && top < 200, top)
+    const current = await page.evaluate(() => document.querySelector('.nav-sections a[aria-current="location"]')?.textContent ?? null)
+    check('section navigation marks the part the page jumped to ("Limits")', current === 'Limits', current)
     check('direct link to a section: no console errors', errors.length === 0, errors.join(' || '))
     await context.close()
   }
@@ -1615,6 +1678,21 @@ async function realPages(browser) {
     const top = await page.evaluate(() => document.getElementById('gravity-heading')?.getBoundingClientRect().top ?? null)
     check('direct link to the gravity part (/trade#gravity) scrolls to its heading', top !== null && top >= 0 && top < 200, top)
     check('direct link to the gravity part: no console errors', errors.length === 0, errors.join(' || '))
+    await context.close()
+  }
+  // A link to a folded cross-check chart opens its fold, draws the chart and lands on it.
+  {
+    const { context, page, errors } = await openPage(browser)
+    await page.goto(`${BASE}/trade#chart-s3-baci-vs-wdi`)
+    await waitAllCharts(page)
+    await page.waitForFunction(() => document.getElementById('chart-s3-baci-vs-wdi')?.dataset.state === 'ready', null, { timeout: 90000 })
+    await page.waitForTimeout(1500)
+    const r = await page.evaluate(() => ({
+      open: document.getElementById('fold-s3-baci-vs-wdi')?.open ?? null,
+      top: document.getElementById('chart-s3-baci-vs-wdi')?.getBoundingClientRect().top ?? null,
+    }))
+    check('a link to a folded chart (/trade#chart-s3-baci-vs-wdi) opens its fold, draws it and scrolls to it', r.open === true && r.top !== null && r.top >= 0 && r.top < 200, JSON.stringify(r))
+    check('link to a folded chart: no console errors', errors.length === 0, errors.join(' || '))
     await context.close()
   }
 }
@@ -1671,6 +1749,79 @@ async function realHome(browser) {
 
 /** Section cards on home: one per page in lib/pages.ts SECTION_PAGES (sections 1 to 7 and the case study). */
 const SECTION_CARDS = 8
+
+/** Anchor id of a heading, the same rule as slugify() in src/lib/pageText.ts. */
+function slugify(text) {
+  const slug = text
+    .toLowerCase()
+    .normalize('NFKD')
+    .replace(/[̀-ͯ]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+  if (slug.length <= 60) return slug || 'section'
+  const cut = slug.slice(0, 60)
+  return cut.slice(0, cut.lastIndexOf('-') > 20 ? cut.lastIndexOf('-') : 60)
+}
+
+/**
+ * "Answers by question" (design track, item 2): every numbered question of
+ * RUBRIC-CHECKLIST.md in order, each linked to its own heading on its page
+ * (worked out here from the page text), chart links that point to the pages
+ * that show the charts, takeaways that are a chart file's own words in full,
+ * and the question with no chart saying where its answer is.
+ */
+async function realAnswers(browser) {
+  const { context, page, errors } = await openPage(browser)
+  const checklist = fs.readFileSync(path.join(ROOT, 'RUBRIC-CHECKLIST.md'), 'utf8')
+  const questions = [...checklist.matchAll(/^\|\s*(\d+\.\d+)\s*\|/gm)].map((m) => m[1])
+  const real = readCharts()
+  const byId = new Map(real.map((c) => [c.id, c]))
+  const want = new Map()
+  const qOf = (h) => /^(\d+\.\d+)(?=\s|$)/.exec(h)?.[1] ?? null
+  for (const p of REAL_PAGES) {
+    p.blocks.forEach((b, i) => {
+      const h2 = headingsOf(readText(b.content), '##')
+      if (i === 0) {
+        for (const h of h2) if (qOf(h)) want.set(qOf(h), { href: `${p.path}#${slugify(h)}`, text: h })
+      } else if (b.lift && h2[0] && qOf(h2[0])) {
+        want.set(qOf(h2[0]), { href: `${p.path}#${b.id}`, text: h2[0] })
+      }
+    })
+  }
+  await page.goto(`${BASE}/answers`)
+  await page.waitForSelector('.answer-row')
+  await page.waitForFunction(() => !document.querySelector('.page-answers .loading-text'))
+  const got = await page.evaluate(() =>
+    [...document.querySelectorAll('.answer-row')].map((r) => ({
+      q: r.dataset.question,
+      text: r.querySelector('.answer-q a')?.textContent ?? null,
+      href: r.querySelector('.answer-q a')?.getAttribute('href') ?? null,
+      takeaway: r.querySelector('.answer-takeaway')?.textContent?.replace(/\s+/g, ' ').trim() ?? null,
+      charts: [...r.querySelectorAll('.answer-chart-list a')].map((a) => a.getAttribute('href')),
+      none: !!r.querySelector('.answer-none a'),
+    })),
+  )
+  check(`answers: every numbered question of the checklist, in order (${questions.length})`, questions.length > 0 && JSON.stringify(got.map((g) => g.q)) === JSON.stringify(questions), got.map((g) => g.q).join(' '))
+  const bad = got.filter((g) => want.get(g.q)?.href !== g.href || want.get(g.q)?.text !== g.text)
+  check('answers: each question links to its own heading on its page', bad.length === 0, bad.map((g) => `${g.q} ${g.href} "${g.text}"`).join(' | '))
+  const wrong = got.flatMap((g) =>
+    g.charts.filter((h) => {
+      const id = String(h).split('#chart-')[1]
+      const c = byId.get(id)
+      return c && h !== `${SECTION_PATH[String(c.section)]}#chart-${id}`
+    }),
+  )
+  check('answers: every chart link points to the page that shows the chart', wrong.length === 0, wrong.join(', '))
+  const takeaways = new Set(real.map((c) => `Takeaway. ${c.takeaway}`.replace(/\s+/g, ' ').trim()))
+  const notFull = got.filter((g) => g.takeaway && !takeaways.has(g.takeaway))
+  check("answers: each takeaway is a chart file's own takeaway, in full", got.some((g) => g.takeaway) && notFull.length === 0, notFull.map((g) => g.q).join(', '))
+  const noAnswer = got.filter((g) => !g.charts.length && !g.none)
+  check('answers: a question with no chart links to the text that answers it', noAnswer.length === 0, noAnswer.map((g) => g.q).join(', '))
+  const appText = await page.evaluate(() => [...document.querySelectorAll('.page-header, .answers-group-title, .answer-q, .answer-none, .answers-more, .toc')].map((e) => e.textContent).join(' | '))
+  check('answers: the page prints no internal ids', !INTERNAL_ID.test(appText), (appText.match(INTERNAL_ID) ?? []).join(', '))
+  check('answers: no console errors', errors.length === 0, errors.join(' || '))
+  await context.close()
+}
 
 // ---------- Phones: axis titles and tick labels inside the chart (F-20261125-19) ----------
 
@@ -1754,6 +1905,7 @@ async function realPagesPhone(browser) {
     const { context, page, errors } = await openPage(browser, { mobile: true })
     await page.goto(`${BASE}${p.path}`)
     await waitAllCharts(page)
+    await openFolds(page)
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
     check(`phone ${p.path}: no sideways scrolling`, overflow <= 1, overflow)
     const fit = await fitProblems(page, files)
@@ -1775,6 +1927,7 @@ async function realPagesSmallPhone(browser) {
     const { context, page, errors } = await openPage(browser, { mobile: true, width: 320 })
     await page.goto(`${BASE}${p.path}`)
     await waitAllCharts(page)
+    await openFolds(page)
     const fit = await fitProblems(page, files)
     check(
       `phone 320px ${p.path}: every axis title (${fit.titles}) and tick label fits inside its chart, and the titles are the chart files' own axis text`,
@@ -1811,6 +1964,7 @@ async function main() {
     await controlFixtures(browser)
     await realPages(browser)
     await realHome(browser)
+    await realAnswers(browser)
     await realControls(browser)
     await intercepted(browser)
     await mobile(browser)

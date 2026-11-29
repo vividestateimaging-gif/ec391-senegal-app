@@ -2,11 +2,12 @@ import { createElement, useMemo, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { chartsFor, loadText } from '../lib/data'
 import { splitBoxes, splitEmbeds, type Part } from '../lib/embeds'
-import { useAsync } from '../lib/hooks'
+import { useAsync, useMediaQuery } from '../lib/hooks'
 import { liftFirstHeading, parsePageText, slugify, splitIntro, type PageHeading } from '../lib/pageText'
-import { READING_ORDER, type PageBlock } from '../lib/pages'
+import { MORE_DETAIL_CHARTS, READING_ORDER, type PageBlock } from '../lib/pages'
 import { useSiteData } from '../lib/useSiteData'
 import { ChartById, ChartLoader } from './Chart'
+import { ChartFold } from './ChartFold'
 import { FromClass } from './FromClass'
 import { Markdown } from './Markdown'
 
@@ -24,21 +25,46 @@ export function Placeholder({ children }: { children: ReactNode }) {
   return <p className="placeholder">{children}</p>
 }
 
-/** The "On this page" list: the page's h2 sections. Shown when there are at least two. */
-export function PageToc({ items }: { items: PageHeading[] }) {
+/**
+ * The "On this page" list: the page's h2 sections. Shown when there are at
+ * least two. Beside a question sits the rank line of the chart that leads its
+ * answer (lib/answers.ts), outside the link, in the card's own words. On a
+ * phone it starts folded to one line ("On this page, 8 parts"), so the first
+ * question is near the top of the first screen.
+ */
+export function PageToc({ items, ranks }: { items: PageHeading[]; ranks?: Map<string, string> }) {
+  const phone = useMediaQuery('(max-width: 640px)')
   if (items.length < 2) return null
+  const list = (
+    <ol>
+      {items.map((h) => (
+        <li key={h.id}>
+          <a href={`#${h.id}`}>{h.text}</a>
+          {ranks?.get(h.id) && <span className="toc-rank">{ranks.get(h.id)}</span>}
+        </li>
+      ))}
+    </ol>
+  )
   return (
     <nav className="page-toc" aria-labelledby="page-toc-title">
-      <p className="page-toc-title" id="page-toc-title">
-        On this page
-      </p>
-      <ol>
-        {items.map((h) => (
-          <li key={h.id}>
-            <a href={`#${h.id}`}>{h.text}</a>
-          </li>
-        ))}
-      </ol>
+      {phone ? (
+        <details className="page-toc-fold">
+          <summary>
+            <span className="page-toc-title" id="page-toc-title">
+              On this page
+            </span>
+            <span className="page-toc-count">{items.length} parts</span>
+          </summary>
+          {list}
+        </details>
+      ) : (
+        <>
+          <p className="page-toc-title" id="page-toc-title">
+            On this page
+          </p>
+          {list}
+        </>
+      )}
     </nav>
   )
 }
@@ -55,14 +81,29 @@ function TextBox({ title, depth, text, offset }: { title: string; depth: number;
   )
 }
 
-function renderParts(parts: Part[], offset: number, keyPrefix: string) {
+/** Page text parts in order: Markdown, boxes and placed charts. `idUpTo` is the deepest heading level with an anchor id. */
+export function renderParts(parts: Part[], offset: number, keyPrefix: string, idUpTo = 2) {
   return parts.map((p, i) => {
-    if (p.kind === 'md') return <Markdown key={`${keyPrefix}-md-${i}`} text={p.text} headingOffset={offset} pageText />
+    if (p.kind === 'md') {
+      return <Markdown key={`${keyPrefix}-md-${i}`} text={p.text} headingOffset={offset} pageText idUpTo={idUpTo} />
+    }
     if (p.kind === 'box') {
       return <TextBox key={`${keyPrefix}-box-${i}`} title={p.title} depth={p.depth} text={p.text} offset={offset} />
     }
-    return <ChartById key={`${keyPrefix}-chart-${i}-${p.id}`} id={p.id} />
+    return <PlacedChart key={`${keyPrefix}-chart-${i}-${p.id}`} id={p.id} />
   })
+}
+
+/** A chart placed in the text: drawn in place, or behind a "More detail" line for a cross-check chart. */
+function PlacedChart({ id }: { id: string }) {
+  const { index } = useSiteData()
+  if (!MORE_DETAIL_CHARTS.has(id)) return <ChartById id={id} />
+  const title = index?.charts.find((c) => c.id === id)?.title ?? id
+  return (
+    <ChartFold id={id} title={title}>
+      <ChartById id={id} />
+    </ChartFold>
+  )
 }
 
 /**
@@ -133,9 +174,15 @@ export function PageBlockView({
       {renderParts(restParts, offset, 'rest')}
       {rest.length > 0 && (
         <div className="chart-list">
-          {rest.map((e) => (
-            <ChartLoader key={e.id} entry={e} />
-          ))}
+          {rest.map((e) =>
+            MORE_DETAIL_CHARTS.has(e.id) ? (
+              <ChartFold key={e.id} id={e.id} title={e.title ?? e.id}>
+                <ChartLoader entry={e} />
+              </ChartFold>
+            ) : (
+              <ChartLoader key={e.id} entry={e} />
+            ),
+          )}
         </div>
       )}
       {empty && (

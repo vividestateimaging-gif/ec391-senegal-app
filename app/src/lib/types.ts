@@ -191,6 +191,12 @@ export interface ChartIndexEntry {
   type: string | null
   peer_switcher: boolean
   year_slider: boolean
+  /** The chart's pending_clearance ids (DECISIONS.md), for the page banner. Never shown as ids. */
+  pending: string[]
+  /** The chart's rubric_rows, for "Answers by question" and "Questions on this page". */
+  rubric_rows: string[]
+  /** The chart's rank, or null. */
+  rank: Rank | null
   mock: boolean
   fixture: boolean
 }

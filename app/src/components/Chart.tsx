@@ -1,15 +1,20 @@
 // Renders any chart file that follows charts/SCHEMA.md: line, bar,
 // stacked_bar, scatter, heatmap (with an optional year slider), radar, table
-// and treemap. Every chart shows its title, axis labels with units, the
-// takeaway right under the chart, the units, the footnote, and each source
-// with its link and retrieval date. A file that breaks the schema shows a
-// visible error box instead of a chart.
+// and treemap. Every card has one layout: the question it answers, the title,
+// the plot, the takeaway right under the chart, the rank line, the pending
+// clearance line (never folded), and one short line with the units and the
+// first source. One toggle under it holds the footnote, every source with its
+// link and retrieval date, the numbers as a table and the chart file. Folded
+// text stays in the page (a native details element), so search and screen
+// readers still find it, and it opens for print. A file that breaks the
+// schema shows a visible error box instead of a chart.
 
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react'
 import { useLocation } from 'react-router'
 import { loadJson } from '../lib/data'
 import { buildFigure, sortedFrameKeys, startFrame, type EventKeyItem } from '../lib/figure'
-import { formatDate, listValues, ordinal } from '../lib/format'
+import { formatDate, listValues } from '../lib/format'
+import { NO_WORLD_RANK, rankWords } from '../lib/rank'
 import { useAsync, useMediaQuery } from '../lib/hooks'
 import { pendingNotes } from '../lib/pending'
 import { assignStyles, focusName, regionName, seriesKey, type StyleInput } from '../lib/peers'
@@ -18,7 +23,7 @@ import { SERIES_TYPES, type ChartIndexEntry, type ChartSpec, type Rank } from '.
 import { isObj, validateChart } from '../lib/validate'
 import { ChartError } from './ChartError'
 import { ChartLegend } from './ChartLegend'
-import { ChartRefText } from './ChartRef'
+import { ChartRefText, PendingText } from './ChartRef'
 import { DataTable, TableView } from './DataTable'
 import { usePeerSelection } from '../lib/peerSelection'
 import { PeerSwitcher } from './PeerSwitcher'
@@ -149,6 +154,7 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
   }, [location.hash, chart.id, state])
 
   const pending = useMemo(() => pendingNotes(chart.pending_clearance), [chart.pending_clearance])
+  const sourceCount = chart.sources.length
   // Only the question numbers of the page ("2.7") are shown, in order.
   // Checklist ids such as G2 or X2 are internal (Gate 2, D11).
   const questions = useMemo(
@@ -180,6 +186,11 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
         </p>
       )}
       <header className="chart-head">
+        {questions.length > 0 && (
+          <p className="chart-questions">
+            Answers {questions.length > 1 ? 'questions' : 'question'} {listValues(questions)}
+          </p>
+        )}
         <h3 className="chart-title" id={titleId}>
           {chart.title}
         </h3>
@@ -224,50 +235,85 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
       )}
 
       <p className="chart-takeaway">
-        <span className="chart-label">Takeaway.</span> {chart.takeaway}
+        <span className="chart-label">Takeaway.</span> <PendingText text={chart.takeaway} />
       </p>
       {chart.rank && <RankLine rank={chart.rank} region={regionName(peers)} />}
 
       <div className="chart-foot">
-        <p className="chart-units">
-          <span className="chart-label">Units:</span> {chart.units}
-        </p>
-        <p className="chart-note">
-          <span className="chart-label">Note:</span> <ChartRefText text={chart.note} />
-        </p>
         {pending.length > 0 && (
+          // Never folded (DECISIONS.md G1.6, G1.8, G1.9): the reader sees it on every card that has one.
           <p className="chart-pending">
-            <span className="chart-label">Pending clearance:</span> {pending.join(' ')}
+            <span className="pending-badge">Pending clearance</span>
+            <span className="sr-only">:</span> {pending.join(' ')}
           </p>
         )}
-        <p className="chart-sources">
-          <span className="chart-label">{chart.sources.length > 1 ? 'Sources:' : 'Source:'}</span>{' '}
-          {chart.sources.map((s, i) => (
-            <span key={i} className="chart-source">
-              {i > 0 ? ' ' : ''}
-              <a href={s.url} target="_blank" rel="noopener noreferrer">
-                {s.name}
+        <p className="chart-brief">
+          <span className="chart-units">
+            <span className="chart-label">Units:</span> {withStop(chart.units)}
+          </span>{' '}
+          {sourceCount > 0 && (
+            <span className="chart-source-short">
+              <span className="chart-label">{sourceCount > 1 ? 'Sources:' : 'Source:'}</span>{' '}
+              <a href={chart.sources[0].url} target="_blank" rel="noopener noreferrer">
+                {chart.sources[0].name}
               </a>
-              , retrieved {formatDate(s.retrieved)}.
+              {sourceCount > 1 ? ` and ${sourceCount - 1} more.` : '.'}
             </span>
-          ))}
+          )}
         </p>
-        {figure && (
-          <TableView
-            chartId={chart.id}
-            columns={figure.table.columns}
-            rows={figure.table.rows}
-            caption={figure.table.caption}
-            extra={figure.eventsTable}
-          />
-        )}
-        <p className="chart-meta">
-          Chart file <code>{entry?.source ?? `charts/${chart.id}.json`}</code>, made by <ScriptRef path={chart.script} />.
-          {questions.length > 0 && ` Answers ${questions.length > 1 ? 'questions' : 'question'} ${listValues(questions)}.`}
-        </p>
+        <details className="chart-more">
+          <summary>
+            <span className="chart-more-label">{foldLabel(sourceCount, !!figure)}</span>
+          </summary>
+          <div className="chart-more-body">
+            <p className="chart-note">
+              <span className="chart-label">Note:</span> <ChartRefText text={chart.note} />
+            </p>
+            <div className="chart-sources">
+              <p className="chart-sources-head">
+                <span className="chart-label">{sourceCount > 1 ? 'Sources:' : 'Source:'}</span>
+              </p>
+              <ul className="chart-source-list">
+                {chart.sources.map((s, i) => (
+                  <li key={i} className="chart-source">
+                    <a href={s.url} target="_blank" rel="noopener noreferrer">
+                      {s.name}
+                    </a>
+                    , retrieved {formatDate(s.retrieved)}.
+                  </li>
+                ))}
+              </ul>
+            </div>
+            {figure && (
+              <TableView
+                chartId={chart.id}
+                columns={figure.table.columns}
+                rows={figure.table.rows}
+                caption={figure.table.caption}
+                extra={figure.eventsTable}
+              />
+            )}
+            <p className="chart-meta">
+              Chart file <code>{entry?.source ?? `charts/${chart.id}.json`}</code>, made by <ScriptRef path={chart.script} />.
+            </p>
+          </div>
+        </details>
       </div>
     </figure>
   )
+}
+
+/** "percent of GDP" becomes "percent of GDP." so the units and the source read as two sentences on one line. */
+function withStop(text: string): string {
+  const t = text.trim()
+  return /[.!?]$/.test(t) ? t : `${t}.`
+}
+
+/** The label of the one toggle under a card: "Note, all 3 sources and the numbers". */
+function foldLabel(sources: number, numbers: boolean): string {
+  const parts = ['Note', sources > 1 ? `all ${sources} sources` : 'source details']
+  if (numbers) parts.push('the numbers')
+  return parts.length === 2 ? `${parts[0]} and ${parts[1]}` : `${parts[0]}, ${parts[1]} and ${parts[2]}`
 }
 
 /**
@@ -309,22 +355,12 @@ function ChartKey({
 }
 
 function RankLine({ rank, region }: { rank: Rank; region: string }) {
-  const parts: string[] = []
-  const worldwide = typeof rank.global === 'number'
-  if (typeof rank.global === 'number') {
-    parts.push(`${ordinal(rank.global)}${rank.global_n ? ` of ${rank.global_n}` : ''} worldwide`)
-  }
-  if (typeof rank.regional === 'number') {
-    parts.push(`${ordinal(rank.regional)}${rank.regional_n ? ` of ${rank.regional_n}` : ''} in ${region}`)
-  }
-  if (!parts.length) return null
-  // "in 2025", but "for 2005-2025" when the rank covers a period.
-  const year = rank.year ? `${/[-\s]/.test(String(rank.year)) ? ' for' : ' in'} ${rank.year}` : ''
-  const label = `Rank${year}${rank.index ? ` on ${rank.index}` : ''}:`
+  const words = rankWords(rank, region)
+  if (!words) return null
   return (
     <p className="chart-rank">
-      <span className="chart-label">{label}</span> {parts.join(' and ')}.
-      {!worldwide && ' No worldwide rank is available for this measure.'}
+      <span className="chart-label">{words.label}</span> {words.places}
+      {words.regionalOnly && ` ${NO_WORLD_RANK}`}
     </p>
   )
 }

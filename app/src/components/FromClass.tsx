@@ -1,15 +1,18 @@
 // "From class" box: the EC391 lectures and readings a section applies,
 // read from config/class_links.json. If the file is missing, nothing shows
 // (a gray placeholder shows in mock preview builds). The first three links
-// show right away and the rest sit behind a "Show more" toggle.
+// show right away (the first one on a phone, so the first question is not
+// pushed two screens down) and the rest sit behind a "Show more" toggle.
 
 import { createElement, useId } from 'react'
 import type { ClassLink } from '../lib/classLinks'
 import { formatDate } from '../lib/format'
+import { useMediaQuery } from '../lib/hooks'
 import { useSiteData } from '../lib/useSiteData'
 import { isIsoDate } from '../lib/validate'
 
 const SHOW_FIRST = 3
+const SHOW_FIRST_PHONE = 1
 
 function Item({ link }: { link: ClassLink }) {
   const meta = [
@@ -29,6 +32,7 @@ function Item({ link }: { link: ClassLink }) {
 export function FromClass({ sections, level = 2 }: { sections: string[]; level?: 2 | 3 }) {
   const { classLinks, index } = useSiteData()
   const headingId = useId()
+  const phone = useMediaQuery('(max-width: 640px)')
   const entries = (classLinks ?? []).filter((l) => sections.includes(l.section))
 
   if (!entries.length) {
@@ -45,8 +49,9 @@ export function FromClass({ sections, level = 2 }: { sections: string[]; level?:
     )
   }
 
-  const first = entries.slice(0, SHOW_FIRST)
-  const more = entries.slice(SHOW_FIRST)
+  const shown = phone ? SHOW_FIRST_PHONE : SHOW_FIRST
+  const first = entries.slice(0, shown)
+  const more = entries.slice(shown)
   return (
     <aside className="from-class" aria-labelledby={headingId}>
       {createElement(`h${level}`, { className: 'from-class-title', id: headingId }, 'From class')}
