@@ -1216,6 +1216,7 @@ async function realControls(browser) {
     const { context, page, errors } = await openPage(browser)
     await page.goto(`${BASE}${pagePath}`)
     await waitAllCharts(page)
+    await openFolds(page)
     const problems = []
     let switchers = 0
     let without = 0
@@ -1487,6 +1488,38 @@ async function waitAllCharts(page) {
   }
 }
 
+/**
+ * The cross-check charts the grader named start folded to one "More detail"
+ * line and are drawn only when opened (design track, item 6). Every check of
+ * a page first opens them, so they are drawn and checked like every other chart.
+ */
+const MORE_DETAIL = [
+  's3-baci-vs-wdi',
+  's3-structure-2025-comtrade',
+  's3-fuel-exports-comtrade',
+  's3-services-balance-peers',
+  'gravity-distance-elasticity-by-year',
+  'gravity-peer-distance-elasticity',
+  's6-stock-source-mirror',
+  's6-rank-exclusions',
+  's5-eora-gap-check',
+  's5-export-coverage',
+]
+
+async function openFolds(page) {
+  const n = await page.evaluate(() => {
+    const folds = [...document.querySelectorAll('details.chart-fold')]
+    folds.forEach((d) => {
+      d.open = true
+    })
+    return folds.length
+  })
+  if (!n) return 0
+  await page.waitForFunction(() => [...document.querySelectorAll('details.chart-fold')].every((d) => d.querySelector('figure.chart')), null, { timeout: 90000 })
+  await waitAllCharts(page)
+  return n
+}
+
 async function realPages(browser) {
   const peers = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'peers.json'), 'utf8'))
   for (const p of REAL_PAGES) {
@@ -1494,6 +1527,17 @@ async function realPages(browser) {
     const want = expected(p)
     await page.goto(`${BASE}${p.path}`)
     await waitAllCharts(page)
+    // Cross-check charts start folded and undrawn, one line each, then open for the checks below.
+    const folded = want.shown.map((c) => c.id).filter((id) => MORE_DETAIL.includes(id))
+    const foldState = await page.evaluate(() =>
+      [...document.querySelectorAll('details.chart-fold')].map((d) => ({ id: d.id.replace(/^fold-/, ''), open: d.open, drawn: !!d.querySelector('figure.chart') })),
+    )
+    check(
+      `${p.path}: the cross-check charts start folded and undrawn (${folded.length})`,
+      JSON.stringify(foldState.map((f) => f.id).sort()) === JSON.stringify([...folded].sort()) && foldState.every((f) => !f.open && !f.drawn),
+      JSON.stringify(foldState),
+    )
+    await openFolds(page)
     const got = await page.evaluate((blockIds) => {
       const follows = (a, b) => !!(a && b && a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING)
       const txt = (e) => e?.textContent?.replace(/\s+/g, ' ').trim() ?? null
@@ -1634,6 +1678,21 @@ async function realPages(browser) {
     const top = await page.evaluate(() => document.getElementById('gravity-heading')?.getBoundingClientRect().top ?? null)
     check('direct link to the gravity part (/trade#gravity) scrolls to its heading', top !== null && top >= 0 && top < 200, top)
     check('direct link to the gravity part: no console errors', errors.length === 0, errors.join(' || '))
+    await context.close()
+  }
+  // A link to a folded cross-check chart opens its fold, draws the chart and lands on it.
+  {
+    const { context, page, errors } = await openPage(browser)
+    await page.goto(`${BASE}/trade#chart-s3-baci-vs-wdi`)
+    await waitAllCharts(page)
+    await page.waitForFunction(() => document.getElementById('chart-s3-baci-vs-wdi')?.dataset.state === 'ready', null, { timeout: 90000 })
+    await page.waitForTimeout(1500)
+    const r = await page.evaluate(() => ({
+      open: document.getElementById('fold-s3-baci-vs-wdi')?.open ?? null,
+      top: document.getElementById('chart-s3-baci-vs-wdi')?.getBoundingClientRect().top ?? null,
+    }))
+    check('a link to a folded chart (/trade#chart-s3-baci-vs-wdi) opens its fold, draws it and scrolls to it', r.open === true && r.top !== null && r.top >= 0 && r.top < 200, JSON.stringify(r))
+    check('link to a folded chart: no console errors', errors.length === 0, errors.join(' || '))
     await context.close()
   }
 }
@@ -1846,6 +1905,7 @@ async function realPagesPhone(browser) {
     const { context, page, errors } = await openPage(browser, { mobile: true })
     await page.goto(`${BASE}${p.path}`)
     await waitAllCharts(page)
+    await openFolds(page)
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
     check(`phone ${p.path}: no sideways scrolling`, overflow <= 1, overflow)
     const fit = await fitProblems(page, files)
@@ -1867,6 +1927,7 @@ async function realPagesSmallPhone(browser) {
     const { context, page, errors } = await openPage(browser, { mobile: true, width: 320 })
     await page.goto(`${BASE}${p.path}`)
     await waitAllCharts(page)
+    await openFolds(page)
     const fit = await fitProblems(page, files)
     check(
       `phone 320px ${p.path}: every axis title (${fit.titles}) and tick label fits inside its chart, and the titles are the chart files' own axis text`,

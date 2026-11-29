@@ -903,6 +903,60 @@ code {
   margin-top: 2px;
 }
 
+/* A cross-check chart folded to one line (components/ChartFold.tsx). */
+.chart-fold {
+  margin: 22px 0;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--surface-2);
+}
+.chart-fold > summary {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  min-height: 48px;
+  padding: 12px 16px 10px 38px;
+  position: relative;
+  cursor: pointer;
+  list-style: none;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.chart-fold > summary::-webkit-details-marker {
+  display: none;
+}
+.chart-fold > summary::before {
+  content: '';
+  position: absolute;
+  left: 17px;
+  top: 19px;
+  width: 7px;
+  height: 7px;
+  border-right: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+  transform: rotate(-45deg);
+  transition: transform 0.15s ease;
+}
+.chart-fold[open] > summary::before {
+  transform: rotate(45deg);
+}
+.chart-fold-label {
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+}
+.chart-fold-title {
+  color: var(--ink);
+}
+.chart-fold > summary:hover .chart-fold-title {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.chart-fold > .chart {
+  margin: 0 10px 10px;
+}
+
 /* Key under a chart: preliminary marks and numbered events. */
 .chart-key {
   margin: 8px 0 0;
@@ -2155,6 +2209,9 @@ code {
   }
   .chart-title {
     font-size: 19px;
+  }
+  .chart-fold > .chart {
+    margin: 0 4px 4px;
   }
   .year-slider-row {
     flex-wrap: wrap;

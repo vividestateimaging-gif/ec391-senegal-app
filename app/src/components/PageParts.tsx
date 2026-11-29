@@ -4,9 +4,10 @@ import { chartsFor, loadText } from '../lib/data'
 import { splitBoxes, splitEmbeds, type Part } from '../lib/embeds'
 import { useAsync, useMediaQuery } from '../lib/hooks'
 import { liftFirstHeading, parsePageText, slugify, splitIntro, type PageHeading } from '../lib/pageText'
-import { READING_ORDER, type PageBlock } from '../lib/pages'
+import { MORE_DETAIL_CHARTS, READING_ORDER, type PageBlock } from '../lib/pages'
 import { useSiteData } from '../lib/useSiteData'
 import { ChartById, ChartLoader } from './Chart'
+import { ChartFold } from './ChartFold'
 import { FromClass } from './FromClass'
 import { Markdown } from './Markdown'
 
@@ -89,8 +90,20 @@ export function renderParts(parts: Part[], offset: number, keyPrefix: string, id
     if (p.kind === 'box') {
       return <TextBox key={`${keyPrefix}-box-${i}`} title={p.title} depth={p.depth} text={p.text} offset={offset} />
     }
-    return <ChartById key={`${keyPrefix}-chart-${i}-${p.id}`} id={p.id} />
+    return <PlacedChart key={`${keyPrefix}-chart-${i}-${p.id}`} id={p.id} />
   })
+}
+
+/** A chart placed in the text: drawn in place, or behind a "More detail" line for a cross-check chart. */
+function PlacedChart({ id }: { id: string }) {
+  const { index } = useSiteData()
+  if (!MORE_DETAIL_CHARTS.has(id)) return <ChartById id={id} />
+  const title = index?.charts.find((c) => c.id === id)?.title ?? id
+  return (
+    <ChartFold id={id} title={title}>
+      <ChartById id={id} />
+    </ChartFold>
+  )
 }
 
 /**
@@ -161,9 +174,15 @@ export function PageBlockView({
       {renderParts(restParts, offset, 'rest')}
       {rest.length > 0 && (
         <div className="chart-list">
-          {rest.map((e) => (
-            <ChartLoader key={e.id} entry={e} />
-          ))}
+          {rest.map((e) =>
+            MORE_DETAIL_CHARTS.has(e.id) ? (
+              <ChartFold key={e.id} id={e.id} title={e.title ?? e.id}>
+                <ChartLoader entry={e} />
+              </ChartFold>
+            ) : (
+              <ChartLoader key={e.id} entry={e} />
+            ),
+          )}
         </div>
       )}
       {empty && (
