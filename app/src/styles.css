@@ -2298,4 +2298,8 @@ code {
     transition: none !important;
     scroll-behavior: auto !important;
   }
+  /* The reading progress line moves with the scroll, so it is left out for readers who ask for less motion. */
+  .reading-progress {
+    display: none;
+  }
 }
