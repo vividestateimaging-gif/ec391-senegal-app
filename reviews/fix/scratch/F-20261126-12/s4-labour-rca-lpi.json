@@ -1,0 +1,157 @@
+{
+  "id": "s4-labour-rca-lpi",
+  "section": "4",
+  "title": "Testing the labour prediction: RCA in apparel and footwear beside each country's LPI rank, 2023",
+  "subtitle": "Senegal and its peers against two labour-abundant exporters that built these industries. Log scale, 1 = same share as the world.",
+  "type": "bar",
+  "x_label": "HS 2002 chapter (labour-intensive goods)",
+  "y_label": "Balassa RCA index, log scale (1 = same share as the world)",
+  "units": "RCA index",
+  "y_scale": "log",
+  "rank": {
+    "global": 121,
+    "global_n": 208,
+    "regional": 16,
+    "regional_n": 48,
+    "year": 2023,
+    "index": "RCA in apparel and footwear, HS 61, 62 and 64 combined (1 = highest)"
+  },
+  "data": {
+    "series": [
+      {
+        "name": "Senegal (LPI 2018 rank 141 of 160)",
+        "x": [
+          "HS 61 Knitted apparel",
+          "HS 62 Woven apparel",
+          "HS 64 Footwear",
+          "HS 61, 62 and 64 together"
+        ],
+        "y": [
+          0.0581,
+          0.0594,
+          0.19,
+          0.0924
+        ],
+        "iso3": "SEN"
+      },
+      {
+        "name": "Côte d'Ivoire (LPI 2018 rank 50 of 160)",
+        "x": [
+          "HS 61 Knitted apparel",
+          "HS 62 Woven apparel",
+          "HS 64 Footwear",
+          "HS 61, 62 and 64 together"
+        ],
+        "y": [
+          0.00742,
+          0.00987,
+          0.41,
+          0.11
+        ],
+        "iso3": "CIV"
+      },
+      {
+        "name": "Ghana (LPI 2018 rank 106 of 160)",
+        "x": [
+          "HS 61 Knitted apparel",
+          "HS 62 Woven apparel",
+          "HS 64 Footwear",
+          "HS 61, 62 and 64 together"
+        ],
+        "y": [
+          0.14,
+          0.0107,
+          0.0189,
+          0.0642
+        ],
+        "iso3": "GHA"
+      },
+      {
+        "name": "Mali (LPI 2018 rank 96 of 160)",
+        "x": [
+          "HS 61 Knitted apparel",
+          "HS 62 Woven apparel",
+          "HS 64 Footwear",
+          "HS 61, 62 and 64 together"
+        ],
+        "y": [
+          0.0124,
+          0.00328,
+          0.00766,
+          0.00793
+        ],
+        "iso3": "MLI"
+      },
+      {
+        "name": "Bangladesh (LPI 2018 rank 100 of 160)",
+        "x": [
+          "HS 61 Knitted apparel",
+          "HS 62 Woven apparel",
+          "HS 64 Footwear",
+          "HS 61, 62 and 64 together"
+        ],
+        "y": [
+          44.02,
+          40.2,
+          3.66,
+          32.51
+        ],
+        "iso3": "BGD"
+      },
+      {
+        "name": "Viet Nam (LPI 2018 rank 39 of 160)",
+        "x": [
+          "HS 61 Knitted apparel",
+          "HS 62 Woven apparel",
+          "HS 64 Footwear",
+          "HS 61, 62 and 64 together"
+        ],
+        "y": [
+          3.87,
+          4.34,
+          10.02,
+          5.58
+        ],
+        "iso3": "VNM"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year",
+      "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "CEPII BACI documentation page",
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "World Bank Logistics Performance Index, LP.LPI.OVRL.XQ (overall score)",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.OVRL.XQ?source=66&format=json&per_page=20000",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "World Bank Logistics Performance Index, LP.LPI.OVRL.RK (overall rank, used to check our ranks)",
+      "url": "https://api.worldbank.org/v2/en/indicator/LP.LPI.OVRL.RK?downloadformat=csv&source=66",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "Penn World Table 11.0 (Feenstra, Inklaar and Timmer 2015), capital stock, employment, human capital, real GDP",
+      "url": "https://dataverse.nl/api/access/datafile/554105",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+      "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. HS 61 and 62 are knitted and woven apparel and HS 64 is footwear, the labour-intensive goods a labour-abundant country is expected to export under Heckscher-Ohlin. The last group treats the three chapters as one product: Senegal 0.0924, Côte d'Ivoire 0.11, Ghana 0.0642, Mali 0.00793, Bangladesh 32.51 and Viet Nam 5.58. 2023 is the latest complete BACI year. The bars sit on a log scale so values from 0.00328 to 44.02 fit one chart, and 1 is the line between an advantage and none. Bangladesh and Viet Nam are the benchmark for what the prediction looks like when it holds. Labour abundance by her second measure, share of the world's workers over share of world GDP (PWT 2023, 173 World Bank economies): Senegal 4.5, Côte d'Ivoire 2.8, Ghana 2.7, Mali 5.4, Bangladesh 2.5 and Viet Nam 1.9. LPI = World Bank Logistics Performance Index, overall score, rank 1 = best logistics. Ranks are computed from the 2018 score, ties share the better rank, and equal the official LPI ranks for all six. 2018 is Senegal's latest edition, because Senegal is not in LPI 2023. Sub-Saharan Africa LPI ranks in 2018: Senegal 28 of 39, Côte d'Ivoire 2 of 39, Ghana 13 of 39 and Mali 10 of 39. LPI 2023 ranks for the countries it covers: Ghana 97 of 139, Mali 88 of 139, Bangladesh 88 of 139 and Viet Nam 43 of 139. Rank on the combined RCA among the 208 World Bank economies exporting in 2023 (1 = highest): Senegal 121 (16 of 48 in Sub-Saharan Africa), Côte d'Ivoire 114, Ghana 131, Mali 182, Bangladesh 1 and Viet Nam 15. A comparison across six countries is not a formal test of Heckscher-Ohlin (her lecture of Oct 15 2026).",
+  "takeaway": "All six are labour-abundant by her measure (labour ratio 1.9 to 5.4), yet combined RCA in apparel and footwear in 2023 runs from 0.00793 (Mali) to 32.51 (Bangladesh), with Senegal at 0.0924. Senegal also has the worst LPI rank of the six (141 of 160, 1 = best), which is consistent with trade costs holding back labour-intensive exports, but Côte d'Ivoire ranks 50 of 160 with an RCA of 0.11, so logistics cannot be the whole story and this chart does not prove the link.",
+  "rubric_rows": [
+    "4.4"
+  ],
+  "script": "analysis/s4/labour_test.py"
+}

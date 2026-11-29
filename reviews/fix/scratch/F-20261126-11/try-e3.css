@@ -1,0 +1,11 @@
+/* E3: the card uses the whole main column (main is a size container), no floors, 13 px type. */
+.site-main {
+  container-type: inline-size;
+}
+#chart-s3-concentration-table {
+  width: 100cqw;
+}
+#chart-s3-concentration-table .data-table th,
+#chart-s3-concentration-table .data-table td {
+  min-width: 0;
+}

@@ -12,7 +12,7 @@ Senegal's advantages are spread across resource-based goods rather than concentr
 
 [[chart:s4-rca-broad-groups]]
 
-Grouping the 96 HS chapters into six broad groups makes the pattern plain. In 2023 Senegal's RCA was 14.9 in fish, 2.2 in agriculture and food, 2.3 in fuels and mining and 1.11 in chemicals, but only 0.23 in manufacturing (s4-rca-broad-groups). Manufacturing is weak for every peer too: Côte d'Ivoire 0.33, Ghana 0.10, Mali 0.12 (s4-rca-broad-groups). Senegal's chemicals advantage is phosphoric acid (99% of the chapter), made from its phosphate rock, so it is a processed natural resource rather than a sign of a broad chemicals industry (s4-chapter-detail).
+Grouping the 96 HS chapters into six broad groups makes the pattern plain. In 2023 Senegal's RCA was 14.9 in fish, 2.2 in agriculture and food, 2.3 in fuels and mining and 1.11 in chemicals, but only 0.23 in manufacturing (s4-rca-broad-groups). Manufacturing is weak for every peer too: Côte d'Ivoire 0.33, Ghana 0.10, Mali 0.12 (s4-rca-broad-groups). Senegal's chemicals advantage is HS 2809 (Phosphoric acid), 99% of the chapter, made from its phosphate rock, so it is a processed natural resource rather than a sign of a broad chemicals industry (s4-chapter-detail).
 
 [[chart:s4-top5-rca]]
 
@@ -20,7 +20,7 @@ Ranking every chapter by RCA, as in Problem Set 1, gives Senegal's top five for 
 
 [[chart:s4-chapter-detail]]
 
-Chapter names hide what Senegal actually ships. The four-digit detail shows that wigs and other articles of human hair is 99% of HS 67 Feathers, artificial flowers, hair articles, cement is 47% of HS 25 Salt, stone, cement, phosphates, frozen fish is 56% of HS 03 Fish and seafood, prepared or preserved fish is 64% of HS 16 Prepared meat and fish and phosphoric acid is 99% of HS 28 Inorganic chemicals (phosphoric acid) (s4-chapter-detail). So each advantage is one or two specific products tied to the coast, the phosphate basin, limestone quarries or groundnut farms, which matters for the Heckscher-Ohlin reading below.
+Chapter names hide what Senegal actually ships. The four-digit detail shows that HS 6704 (Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair or of textile materials) is 99% of HS 67 Feathers, artificial flowers, hair articles, HS 2523 (Portland cement, aluminous cement, slag cement, supersulphate cement and similar hydraulic cements) is 47% of HS 25 Salt, stone, cement, phosphates, HS 0303 (Fish, frozen) is 56% of HS 03 Fish and seafood, HS 1604 (Prepared or preserved fish) is 64% of HS 16 Prepared meat and fish and HS 2809 (Phosphoric acid) is 99% of HS 28 Inorganic chemicals (phosphoric acid) (s4-chapter-detail). So each advantage is one or two specific products tied to the coast, the phosphate basin, limestone quarries or groundnut farms, which matters for the Heckscher-Ohlin reading below.
 
 [[chart:s4-top5-peers]]
 

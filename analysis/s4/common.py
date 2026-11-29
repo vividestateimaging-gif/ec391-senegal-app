@@ -7,6 +7,7 @@ from data/MANIFEST.csv, never typed.
 from __future__ import annotations
 
 import csv
+import importlib.util
 import json
 import pathlib
 from typing import Iterable
@@ -283,31 +284,92 @@ SHORT_NAMES = {
 }
 
 
-# HS 2002 four-digit headings that dominate Senegal's main chapters. Names only
-# (the clean HS4 file carries codes, not names). Shortened from the HS wording.
-HS4_NAMES = {
-    "0303": "frozen fish",
-    "0302": "fresh or chilled fish",
-    "0307": "molluscs (octopus, cuttlefish)",
-    "0306": "crustaceans",
-    "1202": "groundnuts (peanuts)",
-    "1508": "groundnut oil",
-    "1604": "prepared or preserved fish",
-    "1605": "prepared crustaceans and molluscs",
-    "2501": "salt",
-    "2510": "natural calcium phosphates",
-    "2523": "cement",
-    "2614": "titanium ores (ilmenite)",
-    "2615": "zirconium ores (zircon)",
-    "2709": "crude petroleum",
-    "2710": "refined petroleum products",
-    "2711": "petroleum gas",
-    "2809": "phosphoric acid",
-    "3105": "compound fertilisers",
-    "6704": "wigs and other articles of human hair",
-    "7108": "gold, unwrought or semi-manufactured",
-    "7204": "iron and steel scrap",
-}
+# ----------------------------------------------------------------------------
+# HS 2002 four-digit heading names: data/clean/hs_names.csv through section 3's rule
+# ----------------------------------------------------------------------------
+# Until fix F-20261126-12 this file held a typed dictionary of 21 heading names ("shortened from the HS wording"),
+# which no clean file fed and which section 3 could contradict for the same heading. One of them was wrong on the
+# facts: HS 6704 was typed as "wigs and other articles of human hair", while Senegal's largest six-digit line in it is
+# 670419, articles of synthetic textile materials. Now every heading name is the official HS 2002 name in
+# data/clean/hs_names.csv (UN Comtrade's classification list, built by analysis/s3/build_hs_names.py), shortened by
+# analysis/s3/common.py short_heading_name, the same function section 3 uses, so both sections print identical names.
+
+
+def _load_s3_common():
+    """Load analysis/s3/common.py under the module name s3_common.
+
+    Both sections' helper modules are called common.py, so `import common` from a section 4 script can only ever be
+    this file. Loading by path under a distinct name avoids retyping (or copying) the shortening rule here.
+    """
+    path = ROOT / "analysis" / "s3" / "common.py"
+    spec = importlib.util.spec_from_file_location("s3_common", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+_S3_COMMON = _load_s3_common()
+# The one shortening rule for HS heading names on the site (documented in analysis/s3/common.py).
+short_heading_name = _S3_COMMON.short_heading_name
+
+
+def hs_names() -> pd.DataFrame:
+    """data/clean/hs_names.csv (code, level, name, name_cepii_baci, ...) through section 3's loader, which stops the
+    build if the file is missing rather than falling back to anything typed."""
+    return _S3_COMMON.hs_names()
+
+
+def sen_hs6_exports(year: int) -> pd.DataFrame:
+    """Senegal's exports by HS6 line in one year, from data/clean/trade_sen_hs6.parquet, codes zero-padded."""
+    d = pd.read_parquet(CLEAN / "trade_sen_hs6.parquet")
+    d = d[(d["flow"] == "export") & (d["year"] == year)].copy()
+    for col, width in (("hs2", 2), ("hs4", 4), ("hs6", 6)):
+        d[col] = d[col].astype(str).str.zfill(width)
+    return d
+
+
+class HeadingNamer:
+    """Official HS 2002 heading names, shortened with section 3's rule for one year of Senegal's exports.
+
+    Mirrors hs4_label in analysis/s3/structure.py: where a heading name has several parts separated by semicolons, the
+    part kept is the one covering the heading's largest six-digit line in Senegal's exports that year, matched on the
+    line's CEPII description (so HS 2809 reads "Phosphoric acid", not "Diphosphorus pentaoxide"). A heading with no
+    name in data/clean/hs_names.csv is an error, never a blank.
+    """
+
+    def __init__(self, year: int):
+        names = hs_names()
+        heading = names[names["level"] == "4"]
+        self.year = int(year)
+        self._full = dict(zip(heading["code"], heading["name"]))
+        self._hs6_desc = dict(zip(names["code"], names["name_cepii_baci"]))
+        self._sen6 = sen_hs6_exports(year)
+
+    def full_name(self, hs4: str) -> str:
+        full = self._full.get(str(hs4))
+        if not full:
+            raise KeyError(f"HS heading {hs4} has no name in data/clean/hs_names.csv (rebuild it with analysis/s3/build_hs_names.py)")
+        return full
+
+    def heading_total_kusd(self, hs4: str) -> float:
+        """Senegal's exports under the heading that year in the HS6 file (cross-checked against the HS4 file by the caller)."""
+        return float(self._sen6.loc[self._sen6["hs4"] == str(hs4), "value_kusd"].sum())
+
+    def lead_line(self, hs4: str) -> tuple[str | None, float | None]:
+        """The heading's largest six-digit line that year and its share of the heading in percent (None, None if no exports)."""
+        by6 = self._sen6.loc[self._sen6["hs4"] == str(hs4)].groupby("hs6")["value_kusd"].sum()
+        if by6.empty:
+            return None, None
+        return str(by6.idxmax()), 100 * float(by6.max()) / float(by6.sum())
+
+    def hs6_description(self, hs6: str | None) -> str:
+        """CEPII BACI's self-contained description of a six-digit line (data/clean/hs_names.csv name_cepii_baci)."""
+        return self._hs6_desc.get(str(hs6), "") if hs6 else ""
+
+    def short_name(self, hs4: str) -> str:
+        lead, _ = self.lead_line(hs4)
+        return short_heading_name(self.full_name(hs4), self.hs6_description(lead) or None)
+
 
 NUM_WORDS = {0: "none", 1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten"}
 
@@ -384,6 +446,14 @@ def src_unctad_groups() -> dict:
     return source_from_manifest(
         "data/raw/unctadstat_t12/T1.2_unctadstat_DimSitcRev3Products_DsibSpecialGroupings_Hierarchy.pdf",
         "UNCTADstat product groups (SITC Rev. 3), basis of the commodity vs manufacture split",
+    )
+
+
+def src_hs_names() -> dict:
+    """The UN Comtrade HS 2002 classification list behind data/clean/hs_names.csv (the same source entry section 3 cites)."""
+    return source_from_manifest(
+        "data/raw/comtrade/T1.2_comtrade_reference_H2.json",
+        "UN Comtrade HS 2002 classification reference (official chapter, heading and subheading names)",
     )
 
 

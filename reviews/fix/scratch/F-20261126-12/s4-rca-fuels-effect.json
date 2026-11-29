@@ -1,0 +1,86 @@
+{
+  "id": "s4-rca-fuels-effect",
+  "section": "4",
+  "title": "Oil in the denominator: Senegal's non-fuel RCA with and without HS 27, 2024",
+  "type": "bar",
+  "x_label": "HS 2002 chapter (Senegal's ten largest non-fuel export chapters)",
+  "y_label": "Balassa RCA index (1 = same share as the world)",
+  "units": "RCA index",
+  "data": {
+    "series": [
+      {
+        "name": "All products in the denominator",
+        "x": [
+          "HS 71 Gold, precious stones",
+          "HS 28 Inorganic chemicals (phosphoric acid)",
+          "HS 25 Salt, stone, cement, phosphates",
+          "HS 03 Fish and seafood",
+          "HS 12 Oil seeds (groundnuts)",
+          "HS 26 Ores, slag and ash",
+          "HS 21 Misc. edible preparations",
+          "HS 72 Iron and steel",
+          "HS 08 Fruit and nuts",
+          "HS 16 Prepared meat and fish"
+        ],
+        "y": [
+          3.08,
+          8.46,
+          21.53,
+          10.98,
+          8.07,
+          2.63,
+          5.33,
+          1.22,
+          3.34,
+          6.91
+        ]
+      },
+      {
+        "name": "Fuels (HS 27) removed from Senegal's and the world's totals",
+        "x": [
+          "HS 71 Gold, precious stones",
+          "HS 28 Inorganic chemicals (phosphoric acid)",
+          "HS 25 Salt, stone, cement, phosphates",
+          "HS 03 Fish and seafood",
+          "HS 12 Oil seeds (groundnuts)",
+          "HS 26 Ores, slag and ash",
+          "HS 21 Misc. edible preparations",
+          "HS 72 Iron and steel",
+          "HS 08 Fruit and nuts",
+          "HS 16 Prepared meat and fish"
+        ],
+        "y": [
+          3.88,
+          10.66,
+          27.13,
+          13.83,
+          10.16,
+          3.32,
+          6.71,
+          1.54,
+          4.21,
+          8.7
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year",
+      "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "CEPII BACI documentation page",
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. Removing fuels drops HS 27 from Senegal's total and from the world total. For every non-fuel chapter the two bars differ by the same factor, (1 - Senegal's fuel share) / (1 - world fuel share) = 0.79 in 2024 and 0.95 in 2023. Fuels were 31.0% of Senegal's 2024 exports (crude oil HS 2709 13.5%, refined products HS 2710 17.2%) against 13.1% for the world. Senegal's non-fuel exports (every chapter except HS 27) were 4,866 million US$ in 2023 and 4,709 million in 2024. 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.",
+  "takeaway": "First oil cut every non-fuel RCA by about 21% in 2024 purely through the denominator, against 5% in 2023. That is a 16% mechanical drop with no change in what Senegal's farms, boats or plants actually sell abroad.",
+  "rubric_rows": [
+    "4.1",
+    "4.2"
+  ],
+  "script": "analysis/s4/rca.py"
+}

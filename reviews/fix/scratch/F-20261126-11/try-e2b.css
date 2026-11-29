@@ -1,0 +1,14 @@
+/* E2b: E2a plus hyphenated column names (long words only). */
+#chart-s3-concentration-table .data-table th,
+#chart-s3-concentration-table .data-table td {
+  min-width: 0;
+  padding: 6px 5px;
+}
+#chart-s3-concentration-table .data-table {
+  font-size: 12px;
+}
+#chart-s3-concentration-table .data-table thead th {
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  hyphenate-limit-chars: 7 3 3;
+}

@@ -1,0 +1,10 @@
+/* E2c: no floors, 13 px type and the usual 8 px side padding, hyphenated column names. */
+#chart-s3-concentration-table .data-table th,
+#chart-s3-concentration-table .data-table td {
+  min-width: 0;
+}
+#chart-s3-concentration-table .data-table thead th {
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  hyphenate-limit-chars: 7 3 3;
+}

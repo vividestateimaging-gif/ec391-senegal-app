@@ -101,9 +101,15 @@ def main() -> None:
 
     detail = {d["hs2"]: d for d in R["chapter_detail"]}
 
+    def heading(d: dict) -> str:
+        """A lead heading as section 3 writes it: the code, then the official HS 2002 name shortened by the shared rule."""
+        return f"HS {d['lead_hs4']} ({d['lead_name']})"
+
     def inside(hs2: str) -> str:
         d = detail.get(hs2)
-        return f"{d['lead_name']} ({d['lead_share_of_chapter_pct']:.0f}% of the chapter)" if d else ""
+        return f"{heading(d)}, {d['lead_share_of_chapter_pct']:.0f}% of the chapter" if d else ""
+
+    inside_list = fmt_list([f"{heading(d)} is {d['lead_share_of_chapter_pct']:.0f}% of {d['label']}" for d in R["chapter_detail"][:5]])
 
     comtrade = fuel.get("comtrade_latest")
     comtrade_txt = (
@@ -175,7 +181,7 @@ Written by `analysis/s4/write_text.py` from the numbers in `analysis/s4/results/
 | 4.5 What exporters look like (optional) | No data: `data/clean/` has no firm-level or exporter-level file (number of exporters, size, survival), so this row is not answered. A data-puller request is listed in `reviews/wave2/T2.5.md`. | none |
 
 ## Supporting numbers
-- 4.1: Senegal's biggest chapters with RCA above 1 in {yc} are {fmt_list([f"{b['label']} (RCA {b['rca']:.1f}, {b['share_pct']:.0f}% of exports)" for b in big])}. Peers' top chapters by RCA (at least 1% of exports): {peer_tops}. Problem Set 1 top five for {yl}: {top5_labels} (s4-top5-rca). Inside the chapters: {fmt_list([f"{d['lead_name']} is {d['lead_share_of_chapter_pct']:.0f}% of {d['label']}" for d in R['chapter_detail'][:5]])} (s4-chapter-detail).
+- 4.1: Senegal's biggest chapters with RCA above 1 in {yc} are {fmt_list([f"{b['label']} (RCA {b['rca']:.1f}, {b['share_pct']:.0f}% of exports)" for b in big])}. Peers' top chapters by RCA (at least 1% of exports): {peer_tops}. Problem Set 1 top five for {yl}: {top5_labels} (s4-top5-rca). Inside the chapters: {inside_list} (s4-chapter-detail).
 - 4.2: new advantages since {yd}: {fmt_list(new_adv)}. Lost: {fmt_list(lost_adv)}. Chapters above 1: {above1[str(yd)]['chapters']} in {yd}, {above1[str(yc)]['chapters']} in {yc}, {above1[str(yl)]['chapters']} in {yl}, covering {above1[str(yd)]['export_share_pct']:.0f}%, {above1[str(yc)]['export_share_pct']:.0f}% and {above1[str(yl)]['export_share_pct']:.0f}% of exports (s4-rca-shift-table). Manufacturing RCA {sen_bg_old['Manufacturing']:.2f} in {yd}, {sen_bg['Manufacturing']:.2f} in {yc}.
 - 4.3: human capital (PWT hc {hc['SEN']:.2f}) {rank_pair(hcr)}. Education-weighted labour ratio {ab[hum_key]:.1f} (above 1 only because workers are many, not well schooled). World rents {rents['WLD']:.1f}%, Sub-Saharan Africa {rents['SSF']:.1f}%, {gha} {rents['GHA']:.1f}%, {mli} {rents['MLI']:.1f}%. Capital per worker {grew(growth['SEN'])} over {y0} to {ypwt}.
 - 4.4: apparel and footwear are {R['sen_labour_intensive_share_pct']:.1f}% of Senegal's exports, with chapter RCAs of {fmt_list([f"{v:.2f}" for v in lab_rca.values()])} (HS 61, 62, 64) and manufacturing as a whole at {sen_bg['Manufacturing']:.2f}. Peers' manufacturing RCA: {civ} {peers['CIV']['manufacturing_rca']:.2f}, {gha} {peers['GHA']['manufacturing_rca']:.2f}, {mli} {peers['MLI']['manufacturing_rca']:.2f}. Labour test (s4-labour-rca-lpi), {yc} RCA for HS 61, 62 and 64 together with the LPI {lab_ed} rank (1 = best): {lab_six_txt}. LPI {lab_ed} is used for all {lab_n} because it is Senegal's latest edition. Our check is a comparison across {lab_n} countries, not a formal test ({lec_ho_test} lecture).
@@ -221,7 +227,7 @@ Ranking every chapter by RCA, as in Problem Set 1, gives Senegal's top five for 
 
 [[chart:s4-chapter-detail]]
 
-Chapter names hide what Senegal actually ships. The four-digit detail shows that {fmt_list([f"{d['lead_name']} is {d['lead_share_of_chapter_pct']:.0f}% of {d['label']}" for d in R['chapter_detail'][:5]])} (s4-chapter-detail). So each advantage is one or two specific products tied to the coast, the phosphate basin, limestone quarries or groundnut farms, which matters for the Heckscher-Ohlin reading below.
+Chapter names hide what Senegal actually ships. The four-digit detail shows that {inside_list} (s4-chapter-detail). So each advantage is one or two specific products tied to the coast, the phosphate basin, limestone quarries or groundnut farms, which matters for the Heckscher-Ohlin reading below.
 
 [[chart:s4-top5-peers]]
 

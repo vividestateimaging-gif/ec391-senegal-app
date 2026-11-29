@@ -1,19 +1,17 @@
-# Queue status (2026-11-28 22:54)
+# Queue status (2026-11-29 03:05)
 
-Done: 59 of 82
+Done: 62 of 82
 
 ## Ready to run
-- F-20261126-10: Section 6: open the FDI page with inflows, not the 26-row exclusion list
-- F-20261126-11: App: wide tables clipped at 1440 px
-- F-20261126-12: Section 4: read HS4 names from data/clean/hs_names.csv, not a typed dictionary
+- T5.1: Number verifier
+- T5.2: Claim checker
+- T5.3: Ramondo grader
+- D-AUDIT: Design audit: top 10 changes ranked by reader and grade impact
 
 ## Waiting on Cayden
 - F-20261125-10: Install poppler and rerun the blocs builder (WAEMU origin rule row) (Split from F-20261125-4 on Nov 25. Agents may not install system tools. The site already shows 30%. Only the clean fact row still says 40%. Steps in reviews/fix/F-20261125-4.md under Only Cayden can do.)
 
 ## Waiting on other tasks
-- T5.1: Number verifier (needs T4.1, T4.2, T4.3, F-20261118-2, F-20261118-4, F-20261118-5, F-20261118-6, F-20261118-7, F-20261124-1, F-20261124-2, F-20261125-1, F-20261125-2, F-20261125-3, F-20261125-4, F-20261125-5, F-20261125-6, F-20261125-7, F-20261125-8, F-20261125-9, F-20261125-12, F-20261125-13, F-20261125-14, F-20261125-15, F-20261125-16, F-20261125-17, F-20261125-18, F-20261125-19, F-20261125-20, F-20261126-1, F-20261126-2, F-20261126-3, F-20261126-4, F-20261126-5, F-20261126-6, F-20261126-7, F-20261126-8, F-20261126-9, F-20261126-10, F-20261126-11, F-20261126-12)
-- T5.2: Claim checker (needs T4.1, T4.2, T4.3, F-20261118-2, F-20261118-4, F-20261118-5, F-20261118-6, F-20261118-7, F-20261124-1, F-20261124-2, F-20261125-1, F-20261125-2, F-20261125-3, F-20261125-4, F-20261125-5, F-20261125-6, F-20261125-7, F-20261125-8, F-20261125-9, F-20261125-12, F-20261125-13, F-20261125-14, F-20261125-15, F-20261125-16, F-20261125-17, F-20261125-18, F-20261125-19, F-20261125-20, F-20261126-1, F-20261126-2, F-20261126-3, F-20261126-4, F-20261126-5, F-20261126-6, F-20261126-7, F-20261126-8, F-20261126-9, F-20261126-10, F-20261126-11, F-20261126-12)
-- T5.3: Ramondo grader (needs T4.1, T4.2, T4.3, F-20261118-2, F-20261118-4, F-20261118-5, F-20261118-6, F-20261118-7, F-20261124-1, F-20261124-2, F-20261125-1, F-20261125-2, F-20261125-3, F-20261125-4, F-20261125-5, F-20261125-6, F-20261125-7, F-20261125-8, F-20261125-9, F-20261125-12, F-20261125-13, F-20261125-14, F-20261125-15, F-20261125-16, F-20261125-17, F-20261125-18, F-20261125-19, F-20261125-20, F-20261126-1, F-20261126-2, F-20261126-3, F-20261126-4, F-20261126-5, F-20261126-6, F-20261126-7, F-20261126-8, F-20261126-9, F-20261126-10, F-20261126-11, F-20261126-12)
 - T5.4: Fix loop (needs T5.1, T5.2, T5.3)
 - G3-REVIEW: Gate 3 review sheet for Cayden (does not block) (needs T5.4)
 - P2-BUILD: Build Packet 2 for the group (needs T5.4)
@@ -27,7 +25,6 @@ Done: 59 of 82
 - T7: Build the submission bundle (needs T6.5)
 - T7-UPLOAD: Upload to Blackboard (needs T7)
 - F-20261125-11: After the blocs builder rerun: s7 and s9 rebuild, MANIFEST row (needs F-20261125-10)
-- D-AUDIT: Design audit: top 10 changes ranked by reader and grade impact (needs F-20261126-1, F-20261126-2, F-20261126-3, F-20261126-4, F-20261126-5, F-20261126-6, F-20261126-7, F-20261126-8, F-20261126-9, F-20261126-10, F-20261126-11, F-20261126-12)
 - D-BUILD: Design build on the design branch, preview deploy (needs D-AUDIT)
 - D-MERGE: Cayden approves the design (then merge design into main) (needs D-BUILD)
 

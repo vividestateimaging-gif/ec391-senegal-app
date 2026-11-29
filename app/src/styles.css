@@ -291,10 +291,13 @@ code {
   border-top: 1px solid var(--rule);
 }
 
+/* A size container, so a chart card can span the whole main column (100cqw)
+   when its table needs the room (the "card" fit step under "Tables"). */
 .site-main {
   min-width: 0;
   padding: 32px 32px 48px;
   outline: none;
+  container-type: inline-size;
 }
 
 /* ---------- Pages ---------- */
@@ -746,8 +749,9 @@ code {
 
 /*
   Every table sits in a box (components/TableScroll.tsx). Long cells wrap, so
-  most tables fit their column. A table that is still wider scrolls sideways
-  inside its box. macOS and phones hide scrollbars until you scroll, so such
+  most tables fit their column. A chart table that is still wider first tries
+  the fit steps below. A table that is still wider scrolls sideways inside
+  its box. macOS and phones hide scrollbars until you scroll, so such
   a box also shows a hint line above the table and a fade on each edge that
   has more to see. The fades sit over the table, so the text fades out
   instead of looking cut off, and clicks pass through them. The frame is a
@@ -858,7 +862,8 @@ code {
 }
 /*
   Table charts: no column is squeezed to one word per line by a neighbor with
-  long text. Wide tables scroll sideways.
+  long text. Wide tables scroll sideways, after the fit steps below on a wide
+  screen.
 */
 .chart-type-table .data-table th,
 .chart-type-table .data-table td {
@@ -879,6 +884,34 @@ code {
 .chart-type-table .data-table.is-dense th.wide,
 .chart-type-table .data-table.is-dense td.wide {
   min-width: 12em;
+}
+/*
+  Fit steps (components/TableScroll.tsx). On a wide screen a chart table that
+  is wider than its box tries these before it scrolls, and keeps a step only
+  when the whole table then fits. Phones never use them.
+  1. Any step: no fixed minimum column width. Each column takes the room its
+     longest word needs, and long text still wraps in lines of at least 9em.
+  2. data-fit="card", table charts only: the card spans the whole main column
+     instead of the 900px page column, and the table uses smaller type and
+     closer columns. A 16-column table then fits a 1280px laptop.
+*/
+.table-frame[data-fit] .data-table th,
+.table-frame[data-fit] .data-table td {
+  min-width: 0;
+}
+.table-frame[data-fit] .data-table th.wide,
+.table-frame[data-fit] .data-table td.wide {
+  min-width: 9em;
+}
+.chart:has(> .table-frame[data-fit='card']) {
+  width: 100cqw;
+}
+.table-frame[data-fit='card'] .data-table {
+  font-size: 12px;
+}
+.table-frame[data-fit='card'] .data-table th,
+.table-frame[data-fit='card'] .data-table td {
+  padding: 6px 4px;
 }
 .table-caption {
   caption-side: top;

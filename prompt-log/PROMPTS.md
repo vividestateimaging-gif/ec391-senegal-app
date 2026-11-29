@@ -6806,3 +6806,313 @@ reviews/wave1/T1.8.md (case study scoping) and reviews/wave1/T1.5.md (policy and
 
 Keep a progress file at reviews/fix/F-20261126-9.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-9.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
 ```
+
+### 2026-11-28 22:55 | Cayden Khullar | human prompt | session bec61417-e191-44a9-b2fd-96d7bcb2da37
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-28 22:56 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261126-10 s6 page order | session bec61417-e191-44a9-b2fd-96d7bcb2da37
+
+```text
+You are running queue task F-20261126-10 (attempt 1) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sat Nov 28 2026.
+
+## Task: Section 6: open the FDI page with inflows, not the 26-row exclusion list
+Workflow ref: reviews/grade-report.md section 2 "Smaller items" (and the Data quality row: "the FDI page opening with a 26-row exclusion list"). Read that item first.
+
+Done when:
+content/s6.md opens with the inflows chart and its answer, and the s6-rank-exclusions table moves to the end of the page (or right after the rank table), with the rank rule (D7) still stated in one or two sentences before the first rank. Every chart and rubric answer on the page is still there. `python3 scripts/check_content.py s6` and `python3 scripts/check_cited_numbers.py s6` pass, `python3 scripts/find_internal_ids.py` clean, `python3 scripts/validate_charts.py` passes, `npm --prefix app run build` passes.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2). Grader: "the FDI page opening with a 26-row exclusion list" (part of -2 data quality polish). This is a page order change, no numbers or chart files change. D7 and D8 apply. Edit only content/s6.md and reviews/. Another agent is editing analysis/s4 and another app/ at the same time, so stay in your paths. Before and after, list every [[chart:...]] placeholder in content/s6.md and confirm the same set is present (only order changes). If the app build fails for a reason in app/ that is not yours, note it and do not edit app/.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Use simple standalone commands (no shell variables, no loops, no `for`, no `cd ... &&` chains, no writing to /tmp, no `$` in commands, no inline heredocs). Run Python as `.venv/bin/python <repo-relative script>`, not by absolute path. Use the Read tool to read files instead of cat. Keep scratch files and one-off scripts under reviews/fix/scratch/F-20261126-10/.
+
+## Section brief (WORKFLOW.md T2.7)
+- Inflows % of WDI GDP, 2003-2025, with 2025 shown preliminary (G1.3, G1.4).
+- Debt vs equity split (the oil-and-gas loans story).
+- Stock by source: official 2022 and derived 2024, with the immediate vs ultimate investor caveat.
+- 2024 flows by sector (BCEAO, the only sector data).
+- Greenfield vs M&A vs peers.
+- Outward FDI by destination and % of GDP.
+- Ranks exclude economies under 1 million people and known financial centers (state the rule).
+- "What foreign firms are looking for": resource-seeking plus market-seeking, argued from the data.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 6.1 FDI inflows % GDP, 15-20 year series: s6-inflows-gdp, s6-inflows-usd, s6-inflows-by-instrument, s6-rank-table, s6-rank-exclusions, analysis/s6/takeaways.md. 2025 shown as preliminary (G1.4). Gate 2: the rank rule
+- 6.2 FDI stock by source country: s6-stock-by-source, s6-stock-source-mirror, s6-stock-source-trend, s6-inward-stock-gdp, s6-rank-table
+- 6.3 FDI stock by sector: partly answered: s6-flows-by-sector, s6-waemu-stock-by-sector, s6-fdi-motives (limit stated)
+- 6.4 Greenfield vs M&A if available: s6-greenfield-ma, s6-greenfield-ma-peers, s6-rank-table
+- 6.5 What does the sector pattern say foreign firms are looking for? s6-fdi-motives, s6-flows-by-sector, s6-inflows-by-instrument, s6-debt-share-stock, s6-stock-source-trend. Gate 2: the motive grouping
+- 6.6 Does Senegal invest abroad? Where, which sectors? Partly answered: s6-outward-destinations, s6-outward-stock-gdp
+- 6.7 Outward FDI relative to GDP: s6-outward-stock-gdp, s6-outflows-gdp, s6-rank-table
+
+## DECISIONS.md items that apply
+- G1.3 GDP basis = World Bank WDI for every "% of GDP", including FDI.
+- G1.4 2025 FDI shown, labeled preliminary.
+- D7 FDI rank rule approved: leave out economies under 1 million people and UNCTAD's 24 financial centres (UK kept), with all-economy ranks alongside. The section 6 page states the rule.
+- D8 FDI motive grouping approved (our grouping of BCEAO's sector names). The section 6 page states the grouping.
+- D11 No internal ids in chart or page text.
+
+## Wave 1 source report
+reviews/wave1/T1.4.md (FDI data).
+
+Keep a progress file at reviews/fix/F-20261126-10.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-10.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-28 22:56 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | F-20261126-11 wide tables at 1440 | session bec61417-e191-44a9-b2fd-96d7bcb2da37
+
+```text
+You are running queue task F-20261126-11 (attempt 1) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sat Nov 28 2026.
+
+## Task: App: wide tables clipped at 1440 px
+Workflow ref: reviews/grade-report.md section 2 item 2(e), and the table row near line 148 of the same report. Read those first. The grader wrote: "App table component: s7-agreements, s7-integration-stages and s3-concentration-table are clipped at 1440 px with the last column cut mid-word. Wrap the text or split the table so no column is hidden on a laptop." And: "Clipped at the right edge at 1440 px, last column cut mid-word, with only a small 'scroll sideways' hint. Fine on the phone."
+
+Done when:
+At 1440x900 every column of s7-agreements, s7-integration-stages and s3-concentration-table is fully visible without a hidden last column (text wraps, or the table fits), checked by screenshots. Phone views (390x844) keep the sideways scroll and hint. `npm run build` and `npm run test:render` pass (in app/), `python3 scripts/validate_charts.py` passes, and no chart JSON, analysis, content or data file changed.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2). Fix in app/ only. Do not deploy (no vercel commands). An earlier fix (see reviews/fix/scratch/table_overflow_cue.mjs and table_scroll_states.mjs, and the F-20261125-* progress files that touched the table component) added the scroll hint and edge fades. Keep that behaviour for phones. Prefer a general fix in the table component (e.g. wrapping long cell text, sensible column widths, letting the table use the full content width on desktop) over special-casing the three ids, and check that other table charts did not get worse at 1440 and 390. Save before and after screenshots of the three tables at 1440x900 and 390x844 under reviews/fix/scratch/F-20261126-11/. Another agent is editing content/s6.md and another analysis/s4 at the same time, so stay in app/ and reviews/. Note that app/ build may copy chart files (prebuild sync), which is fine; do not hand-edit chart copies.
+
+## Rules
+- Read CLAUDE.md and DECISIONS.md first. D11: no internal ids in reader-facing text.
+- No heavy new dependencies. Plain-English text, short sentences, no em dashes or semicolons in any reader-facing text you add.
+- This session is unattended and cannot answer permission prompts. Use simple standalone commands (no shell variables, no loops, no `for`, no `cd ... &&` chains, no writing to /tmp, no `$` in commands, no inline heredocs). Use `npm --prefix app run build` and `npm --prefix app run test:render` rather than cd chains. Run Python as `.venv/bin/python <repo-relative script>`. Use the Read tool to read files instead of cat. Keep scratch files and one-off scripts under reviews/fix/scratch/F-20261126-11/.
+- If you start a local dev or preview server for screenshots, stop it when done.
+
+## Your RUBRIC-CHECKLIST.md rows
+Data quality (sources used, quality of visuals): the grader's "visible polish defects: clipped wide tables" item. Rows 3.x (s3-concentration-table) and 7.2 / 7.3 (s7-agreements, s7-integration-stages) are displayed by these tables. Their content must not change.
+
+## DECISIONS.md items that apply
+- D11 No internal ids in chart or page text.
+- G1.9: s7-agreements and s7-integration-stages carry pending_clearance notes. Keep those notes visible.
+
+## Wave 1 source reports
+None for this app task.
+
+Keep a progress file at reviews/fix/F-20261126-11.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-11.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-28 22:56 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261126-12 s4 HS4 names | session bec61417-e191-44a9-b2fd-96d7bcb2da37
+
+```text
+You are running queue task F-20261126-12 (attempt 1) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sat Nov 28 2026.
+
+## Task: Section 4: read HS4 names from data/clean/hs_names.csv, not a typed dictionary
+Workflow ref: reviews/fix/F-20261126-4.md and reviews/ai-checks/F-20261126-4.md (candidate 1). Read those first.
+
+Done when:
+analysis/s4 takes every HS4 heading name from data/clean/hs_names.csv (built by F-20261126-4 from the UN Comtrade HS 2002 reference) with the same shortening rule as short_heading_name in analysis/s3/common.py (import it, do not retype names), and the typed HS4_NAMES dictionary in analysis/s4/common.py is gone. Names in s4 charts and content/s4.md match the s3 tables for the same heading. No number changes. analysis/s4/run_all.py byte-identical twice, analysis/s4/verify_outputs.py, `python3 scripts/check_content.py s4` and `python3 scripts/check_cited_numbers.py s4` pass, `python3 scripts/find_internal_ids.py` clean, `python3 scripts/validate_charts.py` passes.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2), from F-20261126-4: s4-chapter-detail names its lead HS4 headings from a dictionary typed into analysis/s4/common.py, so s3 and s4 can name the same heading differently, and the names were never traced to a raw file. F-20261126-6 (also s4) is done and added s4-labour-rca-lpi; keep that chart's numbers unchanged. Edit only analysis/s4/, charts/s4-*.json (through the scripts), content/s4.md (only sentences whose product names change) and reviews/. Do not edit analysis/s3/ or data/clean/hs_names.csv. Before you change anything, hash every charts/s4-*.json and save the list under your scratch folder, then after the change diff every s4 chart and confirm only name strings moved, never a number. Another agent is editing content/s6.md and another app/ at the same time, so stay in your paths.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Use simple standalone commands (no shell variables, no loops, no `for`, no `cd ... &&` chains, no writing to /tmp, no `$` in commands, no inline heredocs). Run Python as `.venv/bin/python <repo-relative script>`, not by absolute path. Use the Read tool to read files instead of cat. Keep scratch files and one-off scripts under reviews/fix/scratch/F-20261126-12/.
+
+## Section brief (WORKFLOW.md T2.5)
+- Balassa RCA = (Senegal's exports of k / Senegal's total exports) / (world exports of k / world total exports). Show the formula on the chart.
+- RCA by HS2 and by broad group for SEN, CIV, GHA, MLI.
+- Heatmap with year frames (2003, 2008, 2013, 2018, 2023, 2024), color centered at 1 (zmid).
+- Top 5 RCA industries (her Problem Set 1 Q1 method).
+- Compute with and without fuels (HS 27), and explain the denominator effect of 2024 oil.
+- Endowments: capital per worker (PWT 11.0), resource rents % GDP (to 2021), human capital, using her abundance measures.
+- H-O verdict in plain English.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 4.1 RCA by sector, compared with 2-3 regional peers: s4-rca-heatmap, s4-rca-broad-groups, s4-top5-rca, s4-top5-peers, s4-chapter-detail, s4-rca-fuels-effect, analysis/s4/takeaways.md
+- 4.2 Has comparative advantage shifted over the past decade? s4-rca-shift-table, s4-rca-senegal-trend, s4-rca-heatmap, s4-rca-fuels-effect, s4-fuel-share, s4-top5-rca, s4-capital-per-worker-trend
+- 4.3 Labor-abundant, capital-abundant or resource-rich? s4-endowments-table, s4-capital-per-worker, s4-capital-per-worker-trend, s4-abundance-ratios, s4-resource-rents, s4-fuel-share
+- 4.4 Does RCA match the Heckscher-Ohlin prediction? s4-abundance-ratios, s4-endowments-table, s4-chapter-detail
+- 4.5 What exporters look like (optional, no data, stated in takeaways)
+
+## DECISIONS.md items that apply
+- G1.5 BACI for product mix, partners, RCA and gravity. Senegal series start in 2003.
+- D11 No internal ids in chart or page text.
+- D13 Keep wigs (HS 67) in the top five RCA products. The section 4 page says why a small product can have a high RCA.
+- D15 Keep Mali as a peer, with the caveat on its 2003 and 2024 BACI figures.
+- Rule 1 in CLAUDE.md: every name/number traces to a raw file listed in data/MANIFEST.csv. This task exists because the HS4 names did not.
+
+## Wave 1 source reports
+reviews/wave1/T1.1.md (trade data, BACI) and reviews/wave1/T1.6.md if it covers PWT/endowments.
+
+Keep a progress file at reviews/fix/F-20261126-12.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-12.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-28 23:14 | Cayden Khullar | human prompt | session f79b70fb-1d62-4318-aa5d-4b7820c0df3e
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-29 02:33 | Cayden Khullar | human prompt | session 2bd358ad-a6e2-4fa4-86c1-7891c12539e8
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-29 02:34 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261126-10 s6 page order | session 2bd358ad-a6e2-4fa4-86c1-7891c12539e8
+
+```text
+You are running queue task F-20261126-10 (attempt 2) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sun Nov 29 2026.
+
+RESUME: attempt 1 (Nov 28 23:00) was cut off by the usage limit after writing only the plan. Your progress file reviews/fix/F-20261126-10.md already exists with the plan and no steps ticked. Read it and continue from it, do not start over. content/s6.md has not been changed yet.
+
+## Task: Section 6: open the FDI page with inflows, not the 26-row exclusion list
+Workflow ref: reviews/grade-report.md section 2 "Smaller items" (and the Data quality row: "the FDI page opening with a 26-row exclusion list"). Read that item first.
+
+Done when:
+content/s6.md opens with the inflows chart and its answer, and the s6-rank-exclusions table moves to the end of the page (or right after the rank table), with the rank rule (D7) still stated in one or two sentences before the first rank. Every chart and rubric answer on the page is still there. `python3 scripts/check_content.py s6` and `python3 scripts/check_cited_numbers.py s6` pass, `python3 scripts/find_internal_ids.py` clean, `python3 scripts/validate_charts.py` passes, `npm --prefix app run build` passes.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2). Grader: "the FDI page opening with a 26-row exclusion list" (part of -2 data quality polish). This is a page order change, no numbers or chart files change. D7 and D8 apply. Edit only content/s6.md and reviews/. Another agent is editing analysis/s4 and another app/ at the same time, so stay in your paths. Before and after, list every [[chart:...]] placeholder in content/s6.md and confirm the same set is present (only order changes). If the app build fails for a reason in app/ that is not yours, note it and do not edit app/.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Use simple standalone commands (no shell variables, no loops, no `for`, no brace expansion like `{a,b}`, no `cd ... &&` chains, no writing to /tmp, no `$` in commands, no inline heredocs). Run Python as `.venv/bin/python <repo-relative script>`, not by absolute path. Use the Read tool to read files instead of cat. Keep scratch files and one-off scripts under reviews/fix/scratch/F-20261126-10/.
+
+## Section brief (WORKFLOW.md T2.7)
+- Inflows % of WDI GDP, 2003-2025, with 2025 shown preliminary (G1.3, G1.4).
+- Debt vs equity split (the oil-and-gas loans story).
+- Stock by source: official 2022 and derived 2024, with the immediate vs ultimate investor caveat.
+- 2024 flows by sector (BCEAO, the only sector data).
+- Greenfield vs M&A vs peers.
+- Outward FDI by destination and % of GDP.
+- Ranks exclude economies under 1 million people and known financial centers (state the rule).
+- "What foreign firms are looking for": resource-seeking plus market-seeking, argued from the data.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 6.1 FDI inflows % GDP, 15-20 year series: s6-inflows-gdp, s6-inflows-usd, s6-inflows-by-instrument, s6-rank-table, s6-rank-exclusions, analysis/s6/takeaways.md. 2025 shown as preliminary (G1.4). Gate 2: the rank rule
+- 6.2 FDI stock by source country: s6-stock-by-source, s6-stock-source-mirror, s6-stock-source-trend, s6-inward-stock-gdp, s6-rank-table
+- 6.3 FDI stock by sector: partly answered: s6-flows-by-sector, s6-waemu-stock-by-sector, s6-fdi-motives (limit stated)
+- 6.4 Greenfield vs M&A if available: s6-greenfield-ma, s6-greenfield-ma-peers, s6-rank-table
+- 6.5 What does the sector pattern say foreign firms are looking for? s6-fdi-motives, s6-flows-by-sector, s6-inflows-by-instrument, s6-debt-share-stock, s6-stock-source-trend. Gate 2: the motive grouping
+- 6.6 Does Senegal invest abroad? Where, which sectors? Partly answered: s6-outward-destinations, s6-outward-stock-gdp
+- 6.7 Outward FDI relative to GDP: s6-outward-stock-gdp, s6-outflows-gdp, s6-rank-table
+
+## DECISIONS.md items that apply
+- G1.3 GDP basis = World Bank WDI for every "% of GDP", including FDI.
+- G1.4 2025 FDI shown, labeled preliminary.
+- D7 FDI rank rule approved: leave out economies under 1 million people and UNCTAD's 24 financial centres (UK kept), with all-economy ranks alongside. The section 6 page states the rule.
+- D8 FDI motive grouping approved (our grouping of BCEAO's sector names). The section 6 page states the grouping.
+- D11 No internal ids in chart or page text.
+
+## Wave 1 source report
+reviews/wave1/T1.4.md (FDI data).
+
+Keep a progress file at reviews/fix/F-20261126-10.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-10.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-29 02:34 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | F-20261126-11 wide tables at 1440 | session 2bd358ad-a6e2-4fa4-86c1-7891c12539e8
+
+```text
+You are running queue task F-20261126-11 (attempt 2) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sun Nov 29 2026.
+
+RESUME: attempt 1 (Nov 28 23:00) was cut off by the usage limit after writing only the plan. Your progress file reviews/fix/F-20261126-11.md already exists with the plan and no steps ticked, and reviews/fix/scratch/F-20261126-11/ may hold partial scratch files from attempt 1. Read them and continue, do not start over. No app/ source file has been changed yet.
+
+## Task: App: wide tables clipped at 1440 px
+Workflow ref: reviews/grade-report.md section 2 item 2(e), and the table row near line 148 of the same report. Read those first. The grader wrote: "App table component: s7-agreements, s7-integration-stages and s3-concentration-table are clipped at 1440 px with the last column cut mid-word. Wrap the text or split the table so no column is hidden on a laptop." And: "Clipped at the right edge at 1440 px, last column cut mid-word, with only a small 'scroll sideways' hint. Fine on the phone."
+
+Done when:
+At 1440x900 every column of s7-agreements, s7-integration-stages and s3-concentration-table is fully visible without a hidden last column (text wraps, or the table fits), checked by screenshots. Phone views (390x844) keep the sideways scroll and hint. `npm run build` and `npm run test:render` pass (in app/), `python3 scripts/validate_charts.py` passes, and no chart JSON, analysis, content or data file changed.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2). Fix in app/ only. Do not deploy (no vercel commands). An earlier fix (see reviews/fix/scratch/table_overflow_cue.mjs and table_scroll_states.mjs, and the F-20261125-* progress files that touched the table component) added the scroll hint and edge fades. Keep that behaviour for phones. Prefer a general fix in the table component (e.g. wrapping long cell text, sensible column widths, letting the table use the full content width on desktop) over special-casing the three ids, and check that other table charts did not get worse at 1440 and 390. Save before and after screenshots of the three tables at 1440x900 and 390x844 under reviews/fix/scratch/F-20261126-11/. Another agent is editing content/s6.md and another analysis/s4 at the same time, so stay in app/ and reviews/. Note that app/ build may copy chart files (prebuild sync), which is fine; do not hand-edit chart copies.
+
+## Rules
+- Read CLAUDE.md and DECISIONS.md first. D11: no internal ids in reader-facing text.
+- No heavy new dependencies. Plain-English text, short sentences, no em dashes or semicolons in any reader-facing text you add.
+- This session is unattended and cannot answer permission prompts. Use simple standalone commands (no shell variables, no loops, no `for`, no brace expansion like `{a,b}`, no `cd ... &&` chains, no writing to /tmp, no `$` in commands, no inline heredocs). Use `npm --prefix app run build` and `npm --prefix app run test:render` rather than cd chains. Run Python as `.venv/bin/python <repo-relative script>`. Use the Read tool to read files instead of cat. Keep scratch files and one-off scripts under reviews/fix/scratch/F-20261126-11/.
+- If you start a local dev or preview server for screenshots, stop it when done.
+
+## Your RUBRIC-CHECKLIST.md rows
+Data quality (sources used, quality of visuals): the grader's "visible polish defects: clipped wide tables" item. Rows 3.x (s3-concentration-table) and 7.2 / 7.3 (s7-agreements, s7-integration-stages) are displayed by these tables. Their content must not change.
+
+## DECISIONS.md items that apply
+- D11 No internal ids in chart or page text.
+- G1.9: s7-agreements and s7-integration-stages carry pending_clearance notes. Keep those notes visible.
+
+## Wave 1 source reports
+None for this app task.
+
+Keep a progress file at reviews/fix/F-20261126-11.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-11.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-29 02:35 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261126-12 s4 HS4 names | session 2bd358ad-a6e2-4fa4-86c1-7891c12539e8
+
+```text
+You are running queue task F-20261126-12 (attempt 2) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sun Nov 29 2026.
+
+RESUME: attempt 1 (Nov 28 23:00) was cut off by the usage limit after writing only the plan. Your progress file reviews/fix/F-20261126-12.md already exists with the plan and no steps ticked, and reviews/fix/scratch/F-20261126-12/ may hold partial scratch files (for example chart hashes) from attempt 1. Read them and continue, do not start over. No analysis/s4, chart or content file has been changed yet, so any saved hashes are still a valid baseline (re-hash if unsure).
+
+## Task: Section 4: read HS4 names from data/clean/hs_names.csv, not a typed dictionary
+Workflow ref: reviews/fix/F-20261126-4.md and reviews/ai-checks/F-20261126-4.md (candidate 1). Read those first.
+
+Done when:
+analysis/s4 takes every HS4 heading name from data/clean/hs_names.csv (built by F-20261126-4 from the UN Comtrade HS 2002 reference) with the same shortening rule as short_heading_name in analysis/s3/common.py (import it, do not retype names), and the typed HS4_NAMES dictionary in analysis/s4/common.py is gone. Names in s4 charts and content/s4.md match the s3 tables for the same heading. No number changes. analysis/s4/run_all.py byte-identical twice, analysis/s4/verify_outputs.py, `python3 scripts/check_content.py s4` and `python3 scripts/check_cited_numbers.py s4` pass, `python3 scripts/find_internal_ids.py` clean, `python3 scripts/validate_charts.py` passes.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2), from F-20261126-4: s4-chapter-detail names its lead HS4 headings from a dictionary typed into analysis/s4/common.py, so s3 and s4 can name the same heading differently, and the names were never traced to a raw file. F-20261126-6 (also s4) is done and added s4-labour-rca-lpi; keep that chart's numbers unchanged. Edit only analysis/s4/, charts/s4-*.json (through the scripts), content/s4.md (only sentences whose product names change) and reviews/. Do not edit analysis/s3/ or data/clean/hs_names.csv. Before you change anything, hash every charts/s4-*.json and save the list under your scratch folder, then after the change diff every s4 chart and confirm only name strings moved, never a number. Another agent is editing content/s6.md and another app/ at the same time, so stay in your paths.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Use simple standalone commands (no shell variables, no loops, no `for`, no brace expansion like `{a,b}`, no `cd ... &&` chains, no writing to /tmp, no `$` in commands, no inline heredocs). Run Python as `.venv/bin/python <repo-relative script>`, not by absolute path. Use the Read tool to read files instead of cat. Keep scratch files and one-off scripts under reviews/fix/scratch/F-20261126-12/.
+
+## Section brief (WORKFLOW.md T2.5)
+- Balassa RCA = (Senegal's exports of k / Senegal's total exports) / (world exports of k / world total exports). Show the formula on the chart.
+- RCA by HS2 and by broad group for SEN, CIV, GHA, MLI.
+- Heatmap with year frames (2003, 2008, 2013, 2018, 2023, 2024), color centered at 1 (zmid).
+- Top 5 RCA industries (her Problem Set 1 Q1 method).
+- Compute with and without fuels (HS 27), and explain the denominator effect of 2024 oil.
+- Endowments: capital per worker (PWT 11.0), resource rents % GDP (to 2021), human capital, using her abundance measures.
+- H-O verdict in plain English.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 4.1 RCA by sector, compared with 2-3 regional peers: s4-rca-heatmap, s4-rca-broad-groups, s4-top5-rca, s4-top5-peers, s4-chapter-detail, s4-rca-fuels-effect, analysis/s4/takeaways.md
+- 4.2 Has comparative advantage shifted over the past decade? s4-rca-shift-table, s4-rca-senegal-trend, s4-rca-heatmap, s4-rca-fuels-effect, s4-fuel-share, s4-top5-rca, s4-capital-per-worker-trend
+- 4.3 Labor-abundant, capital-abundant or resource-rich? s4-endowments-table, s4-capital-per-worker, s4-capital-per-worker-trend, s4-abundance-ratios, s4-resource-rents, s4-fuel-share
+- 4.4 Does RCA match the Heckscher-Ohlin prediction? s4-abundance-ratios, s4-endowments-table, s4-chapter-detail
+- 4.5 What exporters look like (optional, no data, stated in takeaways)
+
+## DECISIONS.md items that apply
+- G1.5 BACI for product mix, partners, RCA and gravity. Senegal series start in 2003.
+- D11 No internal ids in chart or page text.
+- D13 Keep wigs (HS 67) in the top five RCA products. The section 4 page says why a small product can have a high RCA.
+- D15 Keep Mali as a peer, with the caveat on its 2003 and 2024 BACI figures.
+- Rule 1 in CLAUDE.md: every name/number traces to a raw file listed in data/MANIFEST.csv. This task exists because the HS4 names did not.
+
+## Wave 1 source reports
+reviews/wave1/T1.1.md (trade data, BACI) and reviews/wave1/T1.6.md if it covers PWT/endowments.
+
+Keep a progress file at reviews/fix/F-20261126-12.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-12.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```

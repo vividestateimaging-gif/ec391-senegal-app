@@ -1,0 +1,257 @@
+{
+  "id": "s4-abundance-ratios",
+  "section": "4",
+  "title": "Factor abundance, 2023: share of world factor supply over share of world GDP",
+  "type": "bar",
+  "x_label": "Factor",
+  "y_label": "(Country share of world factor) / (country share of world GDP), ratio",
+  "units": "ratio (1 = same share of the factor as of world GDP)",
+  "peer_switcher": true,
+  "data": {
+    "series": [
+      {
+        "name": "Senegal",
+        "x": [
+          "Labour (persons engaged)",
+          "Physical capital (capital stock)",
+          "Human capital (hc x persons engaged)"
+        ],
+        "y": [
+          4.52,
+          0.84,
+          2.89
+        ],
+        "iso3": "SEN"
+      },
+      {
+        "name": "Côte d'Ivoire",
+        "x": [
+          "Labour (persons engaged)",
+          "Physical capital (capital stock)",
+          "Human capital (hc x persons engaged)"
+        ],
+        "y": [
+          2.84,
+          0.54,
+          1.84
+        ],
+        "iso3": "CIV"
+      },
+      {
+        "name": "Ghana",
+        "x": [
+          "Labour (persons engaged)",
+          "Physical capital (capital stock)",
+          "Human capital (hc x persons engaged)"
+        ],
+        "y": [
+          2.73,
+          0.59,
+          2.7
+        ],
+        "iso3": "GHA"
+      },
+      {
+        "name": "Mali",
+        "x": [
+          "Labour (persons engaged)",
+          "Physical capital (capital stock)",
+          "Human capital (hc x persons engaged)"
+        ],
+        "y": [
+          5.38,
+          0.34,
+          2.97
+        ],
+        "iso3": "MLI"
+      },
+      {
+        "name": "Benin",
+        "x": [
+          "Labour (persons engaged)",
+          "Physical capital (capital stock)",
+          "Human capital (hc x persons engaged)"
+        ],
+        "y": [
+          4.04,
+          0.67,
+          3.08
+        ],
+        "iso3": "BEN"
+      },
+      {
+        "name": "Burkina Faso",
+        "x": [
+          "Labour (persons engaged)",
+          "Physical capital (capital stock)",
+          "Human capital (hc x persons engaged)"
+        ],
+        "y": [
+          6.24,
+          0.43,
+          3.2
+        ],
+        "iso3": "BFA"
+      },
+      {
+        "name": "Guinea-Bissau",
+        "x": [
+          "Labour (persons engaged)",
+          "Physical capital (capital stock)",
+          "Human capital (hc x persons engaged)"
+        ],
+        "y": [
+          5.27,
+          0.3,
+          null
+        ],
+        "iso3": "GNB"
+      },
+      {
+        "name": "Niger",
+        "x": [
+          "Labour (persons engaged)",
+          "Physical capital (capital stock)",
+          "Human capital (hc x persons engaged)"
+        ],
+        "y": [
+          9.32,
+          0.72,
+          4.37
+        ],
+        "iso3": "NER"
+      },
+      {
+        "name": "Togo",
+        "x": [
+          "Labour (persons engaged)",
+          "Physical capital (capital stock)",
+          "Human capital (hc x persons engaged)"
+        ],
+        "y": [
+          6.09,
+          0.67,
+          4.84
+        ],
+        "iso3": "TGO"
+      },
+      {
+        "name": "Cabo Verde",
+        "x": [
+          "Labour (persons engaged)",
+          "Physical capital (capital stock)",
+          "Human capital (hc x persons engaged)"
+        ],
+        "y": [
+          1.96,
+          0.99,
+          null
+        ],
+        "iso3": "CPV"
+      },
+      {
+        "name": "The Gambia",
+        "x": [
+          "Labour (persons engaged)",
+          "Physical capital (capital stock)",
+          "Human capital (hc x persons engaged)"
+        ],
+        "y": [
+          5.01,
+          0.5,
+          2.78
+        ],
+        "iso3": "GMB"
+      },
+      {
+        "name": "Guinea",
+        "x": [
+          "Labour (persons engaged)",
+          "Physical capital (capital stock)",
+          "Human capital (hc x persons engaged)"
+        ],
+        "y": [
+          3.15,
+          0.33,
+          null
+        ],
+        "iso3": "GIN"
+      },
+      {
+        "name": "Liberia",
+        "x": [
+          "Labour (persons engaged)",
+          "Physical capital (capital stock)",
+          "Human capital (hc x persons engaged)"
+        ],
+        "y": [
+          6.01,
+          0.52,
+          4.54
+        ],
+        "iso3": "LBR"
+      },
+      {
+        "name": "Nigeria",
+        "x": [
+          "Labour (persons engaged)",
+          "Physical capital (capital stock)",
+          "Human capital (hc x persons engaged)"
+        ],
+        "y": [
+          3.58,
+          2.08,
+          2.85
+        ],
+        "iso3": "NGA"
+      },
+      {
+        "name": "Sierra Leone",
+        "x": [
+          "Labour (persons engaged)",
+          "Physical capital (capital stock)",
+          "Human capital (hc x persons engaged)"
+        ],
+        "y": [
+          5.82,
+          0.31,
+          3.75
+        ],
+        "iso3": "SLE"
+      },
+      {
+        "name": "Sub-Saharan Africa (45 economies combined)",
+        "x": [
+          "Labour (persons engaged)",
+          "Physical capital (capital stock)",
+          "Human capital (hc x persons engaged)"
+        ],
+        "y": [
+          4.01,
+          0.95,
+          2.95
+        ],
+        "iso3": "SSF"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Penn World Table 11.0 (Feenstra, Inklaar and Timmer 2015), capital stock, employment, human capital, real GDP",
+      "url": "https://dataverse.nl/api/access/datafile/554105",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+      "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Her second abundance measure (lecture of Sep 29 2026): a country is abundant in a factor when its share of the world supply of that factor is larger than its share of world GDP. World = the 173 World Bank economies with PWT 2023 employment, capital and output data (143 for human capital). Capital = PWT capital stock at current PPPs (cn), GDP = output-side real GDP at current PPPs (cgdpo), human capital = PWT index hc (years of schooling and returns) times persons engaged.",
+  "takeaway": "Senegal's share of the world's workers is 4.5 times its share of world GDP (2.9 times for education-weighted labour), but its share of the world's capital stock is only 0.84 times. By her measure it is labour-abundant and capital-scarce, like its peers, so Heckscher-Ohlin predicts exports of labour-intensive goods.",
+  "rubric_rows": [
+    "4.3",
+    "4.4"
+  ],
+  "script": "analysis/s4/endowments.py"
+}

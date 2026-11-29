@@ -1,0 +1,9 @@
+/* E2a: E1 rules on the s3 concentration table only, plus 12 px type and 5 px side padding. */
+#chart-s3-concentration-table .data-table th,
+#chart-s3-concentration-table .data-table td {
+  min-width: 0;
+  padding: 6px 5px;
+}
+#chart-s3-concentration-table .data-table {
+  font-size: 12px;
+}

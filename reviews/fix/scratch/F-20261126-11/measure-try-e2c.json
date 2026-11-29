@@ -1,0 +1,254 @@
+{
+ "label": "try-e2c",
+ "baseUrl": "http://127.0.0.1:4311",
+ "css": "reviews/fix/scratch/F-20261126-11/try-e2c.css",
+ "when": "2026-11-29T10:45:11.760Z",
+ "pages": [
+  {
+   "viewport": "laptop",
+   "key": "s3",
+   "route": "/trade",
+   "tables": [
+    {
+     "id": "s3-openness-rank",
+     "cols": 6,
+     "rows": 7,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 504,
+     "overflow": 0,
+     "tableH": 363,
+     "fontPx": 14,
+     "colW": [
+      225,
+      77,
+      77,
+      121,
+      149,
+      203
+     ],
+     "lines": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 77,
+      "header": "ISO3"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s3-top-exports",
+     "cols": 7,
+     "rows": 10,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 596,
+     "overflow": 0,
+     "tableH": 575,
+     "fontPx": 13,
+     "colW": [
+      73,
+      283,
+      97,
+      100,
+      99,
+      99,
+      99
+     ],
+     "lines": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "narrowest": {
+      "col": 0,
+      "w": 73,
+      "header": "HS4 code"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s3-top-imports",
+     "cols": 7,
+     "rows": 10,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 617,
+     "overflow": 0,
+     "tableH": 613,
+     "fontPx": 13,
+     "colW": [
+      73,
+      304,
+      111,
+      92,
+      91,
+      91,
+      91
+     ],
+     "lines": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "narrowest": {
+      "col": 0,
+      "w": 73,
+      "header": "HS4 code"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s3-concentration-table",
+     "cols": 16,
+     "rows": 5,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 1032,
+     "minContentW": 1032,
+     "overflow": 180,
+     "tableH": 529,
+     "fontPx": 13,
+     "colW": [
+      91,
+      47,
+      48,
+      58,
+      87,
+      68,
+      68,
+      63,
+      58,
+      68,
+      58,
+      61,
+      69,
+      63,
+      58,
+      68
+     ],
+     "lines": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 47,
+      "header": "ISO3"
+     },
+     "spills": [],
+     "hint": true,
+     "fadeRight": 1
+    },
+    {
+     "id": "s3-composition-shift-table",
+     "cols": 6,
+     "rows": 14,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 499,
+     "overflow": 0,
+     "tableH": 589,
+     "fontPx": 14,
+     "colW": [
+      77,
+      345,
+      77,
+      77,
+      77,
+      198
+     ],
+     "lines": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "narrowest": {
+      "col": 0,
+      "w": 77,
+      "header": "Flow"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "gravity-coefficients",
+     "cols": 5,
+     "rows": 10,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 606,
+     "overflow": 0,
+     "tableH": 915,
+     "fontPx": 14,
+     "colW": [
+      216,
+      87,
+      94,
+      89,
+      366
+     ],
+     "lines": [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 87,
+      "header": "OLS, size and distance"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    }
+   ],
+   "pageOverflow": 0
+  }
+ ]
+}

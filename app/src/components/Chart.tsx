@@ -202,6 +202,7 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
           rows={chart.data.rows}
           caption={`${chart.title}. Values in ${chart.units}.`}
           linkChartRefs
+          fit="card"
         />
       ) : (
         figure && (

@@ -1,0 +1,13 @@
+/* E1: in a wide table box, cells keep no fixed floor, long-text columns keep a smaller one. */
+@container (min-width: 640px) {
+  .chart-type-table .data-table th,
+  .chart-type-table .data-table td {
+    min-width: 0;
+  }
+  .chart-type-table .data-table th.wide,
+  .chart-type-table .data-table td.wide,
+  .chart-type-table .data-table.is-dense th.wide,
+  .chart-type-table .data-table.is-dense td.wide {
+    min-width: 9em;
+  }
+}

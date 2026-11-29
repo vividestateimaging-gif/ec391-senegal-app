@@ -1,0 +1,1812 @@
+{
+ "label": "try-e1",
+ "baseUrl": "http://127.0.0.1:4311",
+ "css": "reviews/fix/scratch/F-20261126-11/try-e1.css",
+ "when": "2026-11-29T10:43:39.047Z",
+ "pages": [
+  {
+   "viewport": "laptop",
+   "key": "s1",
+   "route": "/profile",
+   "tables": [
+    {
+     "id": "s1-facts-table",
+     "cols": 3,
+     "rows": 15,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 390,
+     "overflow": 0,
+     "tableH": 1010,
+     "fontPx": 14,
+     "colW": [
+      113,
+      451,
+      288
+     ],
+     "lines": [
+      5,
+      5,
+      5
+     ],
+     "narrowest": {
+      "col": 0,
+      "w": 113,
+      "header": "Item"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s1-phases-table",
+     "cols": 8,
+     "rows": 5,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 614,
+     "overflow": 0,
+     "tableH": 435,
+     "fontPx": 13,
+     "colW": [
+      139,
+      59,
+      140,
+      85,
+      102,
+      97,
+      122,
+      108
+     ],
+     "lines": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 59,
+      "header": "Years"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s1-timeline-events",
+     "cols": 7,
+     "rows": 11,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 625,
+     "overflow": 0,
+     "tableH": 1455,
+     "fontPx": 13,
+     "colW": [
+      53,
+      119,
+      214,
+      117,
+      97,
+      72,
+      180
+     ],
+     "lines": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "narrowest": {
+      "col": 0,
+      "w": 53,
+      "header": "Date"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s1-human-development-table",
+     "cols": 8,
+     "rows": 9,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 584,
+     "overflow": 0,
+     "tableH": 694,
+     "fontPx": 13,
+     "colW": [
+      150,
+      48,
+      67,
+      87,
+      111,
+      108,
+      119,
+      162
+     ],
+     "lines": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 48,
+      "header": "Year"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    }
+   ],
+   "pageOverflow": 0
+  },
+  {
+   "viewport": "laptop",
+   "key": "s2",
+   "route": "/macro",
+   "tables": [
+    {
+     "id": "s2-macro-ranks",
+     "cols": 7,
+     "rows": 7,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 485,
+     "overflow": 0,
+     "tableH": 348,
+     "fontPx": 13,
+     "colW": [
+      204,
+      70,
+      67,
+      194,
+      93,
+      142,
+      81
+     ],
+     "lines": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "narrowest": {
+      "col": 2,
+      "w": 67,
+      "header": "Senegal"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s2-bready-topics",
+     "cols": 9,
+     "rows": 16,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 654,
+     "overflow": 0,
+     "tableH": 917,
+     "fontPx": 13,
+     "colW": [
+      180,
+      75,
+      123,
+      108,
+      71,
+      97,
+      78,
+      64,
+      57
+     ],
+     "lines": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "narrowest": {
+      "col": 8,
+      "w": 57,
+      "header": "Mali score"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s2-doing-business",
+     "cols": 7,
+     "rows": 6,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 492,
+     "overflow": 0,
+     "tableH": 335,
+     "fontPx": 13,
+     "colW": [
+      145,
+      114,
+      80,
+      114,
+      109,
+      138,
+      152
+     ],
+     "lines": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "narrowest": {
+      "col": 2,
+      "w": 80,
+      "header": "Global rank (of N)"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s2-wgi-ranks",
+     "cols": 10,
+     "rows": 6,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 709,
+     "overflow": 0,
+     "tableH": 410,
+     "fontPx": 13,
+     "colW": [
+      116,
+      78,
+      78,
+      83,
+      65,
+      85,
+      86,
+      91,
+      86,
+      84
+     ],
+     "lines": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "narrowest": {
+      "col": 4,
+      "w": 65,
+      "header": "Global rank (of N)"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s2-cpi-ranks",
+     "cols": 7,
+     "rows": 14,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 461,
+     "overflow": 0,
+     "tableH": 496,
+     "fontPx": 13,
+     "colW": [
+      49,
+      95,
+      149,
+      158,
+      109,
+      173,
+      118
+     ],
+     "lines": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "narrowest": {
+      "col": 0,
+      "w": 49,
+      "header": "Year"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s2-lpi-ranks",
+     "cols": 8,
+     "rows": 7,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 567,
+     "overflow": 0,
+     "tableH": 386,
+     "fontPx": 13,
+     "colW": [
+      123,
+      79,
+      106,
+      79,
+      113,
+      127,
+      115,
+      110
+     ],
+     "lines": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 79,
+      "header": "Senegal score"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s2-index-ranks",
+     "cols": 7,
+     "rows": 14,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 532,
+     "overflow": 0,
+     "tableH": 1061,
+     "fontPx": 13,
+     "colW": [
+      167,
+      48,
+      70,
+      71,
+      97,
+      93,
+      306
+     ],
+     "lines": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 48,
+      "header": "Year"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    }
+   ],
+   "pageOverflow": 0
+  },
+  {
+   "viewport": "laptop",
+   "key": "s3",
+   "route": "/trade",
+   "tables": [
+    {
+     "id": "s3-openness-rank",
+     "cols": 6,
+     "rows": 7,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 444,
+     "overflow": 0,
+     "tableH": 342,
+     "fontPx": 14,
+     "colW": [
+      243,
+      53,
+      55,
+      126,
+      157,
+      218
+     ],
+     "lines": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 53,
+      "header": "ISO3"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s3-top-exports",
+     "cols": 7,
+     "rows": 10,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 510,
+     "overflow": 0,
+     "tableH": 575,
+     "fontPx": 13,
+     "colW": [
+      59,
+      286,
+      101,
+      105,
+      101,
+      100,
+      101
+     ],
+     "lines": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "narrowest": {
+      "col": 0,
+      "w": 59,
+      "header": "HS4 code"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s3-top-imports",
+     "cols": 7,
+     "rows": 10,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 535,
+     "overflow": 0,
+     "tableH": 613,
+     "fontPx": 13,
+     "colW": [
+      57,
+      314,
+      112,
+      96,
+      91,
+      91,
+      91
+     ],
+     "lines": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "narrowest": {
+      "col": 0,
+      "w": 57,
+      "header": "HS4 code"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s3-concentration-table",
+     "cols": 16,
+     "rows": 5,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 1077,
+     "minContentW": 1077,
+     "overflow": 225,
+     "tableH": 492,
+     "fontPx": 13,
+     "colW": [
+      91,
+      47,
+      48,
+      58,
+      87,
+      68,
+      68,
+      70,
+      88,
+      68,
+      58,
+      61,
+      69,
+      70,
+      58,
+      68
+     ],
+     "lines": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 47,
+      "header": "ISO3"
+     },
+     "spills": [],
+     "hint": true,
+     "fadeRight": 1
+    },
+    {
+     "id": "s3-composition-shift-table",
+     "cols": 6,
+     "rows": 14,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 436,
+     "overflow": 0,
+     "tableH": 589,
+     "fontPx": 14,
+     "colW": [
+      73,
+      353,
+      75,
+      73,
+      75,
+      202
+     ],
+     "lines": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "narrowest": {
+      "col": 0,
+      "w": 73,
+      "header": "Flow"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "gravity-coefficients",
+     "cols": 5,
+     "rows": 10,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 494,
+     "overflow": 0,
+     "tableH": 915,
+     "fontPx": 14,
+     "colW": [
+      181,
+      90,
+      98,
+      93,
+      391
+     ],
+     "lines": [
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 90,
+      "header": "OLS, size and distance"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    }
+   ],
+   "pageOverflow": 0
+  },
+  {
+   "viewport": "laptop",
+   "key": "s4",
+   "route": "/comparative-advantage",
+   "tables": [
+    {
+     "id": "s4-top5-rca",
+     "cols": 8,
+     "rows": 5,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 484,
+     "overflow": 0,
+     "tableH": 265,
+     "fontPx": 13,
+     "colW": [
+      48,
+      214,
+      69,
+      69,
+      68,
+      137,
+      95,
+      153
+     ],
+     "lines": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "narrowest": {
+      "col": 0,
+      "w": 48,
+      "header": "Rank"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s4-chapter-detail",
+     "cols": 5,
+     "rows": 9,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 453,
+     "overflow": 0,
+     "tableH": 535,
+     "fontPx": 14,
+     "colW": [
+      213,
+      73,
+      182,
+      216,
+      169
+     ],
+     "lines": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 73,
+      "header": "RCA 2023"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s4-top5-peers",
+     "cols": 5,
+     "rows": 20,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 356,
+     "overflow": 0,
+     "tableH": 740,
+     "fontPx": 14,
+     "colW": [
+      119,
+      60,
+      350,
+      99,
+      224
+     ],
+     "lines": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 60,
+      "header": "Rank"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s4-rca-shift-table",
+     "cols": 6,
+     "rows": 27,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 447,
+     "overflow": 0,
+     "tableH": 1048,
+     "fontPx": 14,
+     "colW": [
+      289,
+      83,
+      83,
+      83,
+      154,
+      160
+     ],
+     "lines": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 83,
+      "header": "RCA 2013"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s4-endowments-table",
+     "cols": 9,
+     "rows": 8,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 656,
+     "overflow": 0,
+     "tableH": 568,
+     "fontPx": 13,
+     "colW": [
+      146,
+      69,
+      72,
+      64,
+      65,
+      125,
+      117,
+      86,
+      109
+     ],
+     "lines": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "narrowest": {
+      "col": 3,
+      "w": 64,
+      "header": "Ghana"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    }
+   ],
+   "pageOverflow": 0
+  },
+  {
+   "viewport": "laptop",
+   "key": "s5",
+   "route": "/value-chains",
+   "tables": [
+    {
+     "id": "s5-rank-table",
+     "cols": 9,
+     "rows": 3,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 679,
+     "overflow": 0,
+     "tableH": 315,
+     "fontPx": 13,
+     "colW": [
+      127,
+      73,
+      84,
+      90,
+      75,
+      85,
+      94,
+      108,
+      115
+     ],
+     "lines": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 73,
+      "header": "Senegal, %"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s5-eora-gap-check",
+     "cols": 10,
+     "rows": 4,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 623,
+     "overflow": 0,
+     "tableH": 234,
+     "fontPx": 13,
+     "colW": [
+      78,
+      47,
+      48,
+      96,
+      118,
+      59,
+      97,
+      116,
+      95,
+      98
+     ],
+     "lines": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 47,
+      "header": "ISO3"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s5-sources-disagree",
+     "cols": 9,
+     "rows": 6,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 685,
+     "overflow": 0,
+     "tableH": 580,
+     "fontPx": 13,
+     "colW": [
+      101,
+      68,
+      48,
+      107,
+      93,
+      129,
+      104,
+      115,
+      87
+     ],
+     "lines": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "narrowest": {
+      "col": 2,
+      "w": 48,
+      "header": "Year"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s5-forward-foreign-industries",
+     "cols": 3,
+     "rows": 9,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 268,
+     "overflow": 0,
+     "tableH": 393,
+     "fontPx": 14,
+     "colW": [
+      367,
+      392,
+      93
+     ],
+     "lines": [
+      2,
+      2,
+      2
+     ],
+     "narrowest": {
+      "col": 2,
+      "w": 93,
+      "header": "USD million"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s5-wb-sectors-table",
+     "cols": 9,
+     "rows": 20,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 744,
+     "overflow": 0,
+     "tableH": 1139,
+     "fontPx": 13,
+     "colW": [
+      180,
+      92,
+      77,
+      86,
+      87,
+      75,
+      60,
+      103,
+      91
+     ],
+     "lines": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "narrowest": {
+      "col": 6,
+      "w": 60,
+      "header": "Two-sided, %"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s5-sectors-table",
+     "cols": 6,
+     "rows": 11,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 549,
+     "overflow": 0,
+     "tableH": 605,
+     "fontPx": 14,
+     "colW": [
+      216,
+      137,
+      81,
+      166,
+      108,
+      145
+     ],
+     "lines": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "narrowest": {
+      "col": 2,
+      "w": 81,
+      "header": "Share in 1995, %"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    }
+   ],
+   "pageOverflow": 0
+  },
+  {
+   "viewport": "laptop",
+   "key": "s6",
+   "route": "/fdi",
+   "tables": [
+    {
+     "id": "s6-rank-exclusions",
+     "cols": 5,
+     "rows": 26,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 475,
+     "overflow": 0,
+     "tableH": 1967,
+     "fontPx": 14,
+     "colW": [
+      172,
+      53,
+      77,
+      319,
+      231
+     ],
+     "lines": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 53,
+      "header": "ISO3"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s6-rank-table",
+     "cols": 7,
+     "rows": 9,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 544,
+     "overflow": 0,
+     "tableH": 544,
+     "fontPx": 13,
+     "colW": [
+      185,
+      72,
+      91,
+      112,
+      123,
+      124,
+      146
+     ],
+     "lines": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 72,
+      "header": "Year or period"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s6-stock-source-mirror",
+     "cols": 4,
+     "rows": 14,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 371,
+     "overflow": 0,
+     "tableH": 589,
+     "fontPx": 14,
+     "colW": [
+      216,
+      174,
+      225,
+      237
+     ],
+     "lines": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 174,
+      "header": "Senegal's report, end-2022"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s6-greenfield-ma-peers",
+     "cols": 7,
+     "rows": 5,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 551,
+     "overflow": 0,
+     "tableH": 247,
+     "fontPx": 13,
+     "colW": [
+      142,
+      122,
+      121,
+      118,
+      108,
+      102,
+      139
+     ],
+     "lines": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "narrowest": {
+      "col": 5,
+      "w": 102,
+      "header": "Net M&A value, million US$"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s6-fdi-motives",
+     "cols": 4,
+     "rows": 5,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 485,
+     "overflow": 0,
+     "tableH": 698,
+     "fontPx": 14,
+     "colW": [
+      160,
+      168,
+      94,
+      430
+     ],
+     "lines": [
+      11,
+      11,
+      11,
+      11
+     ],
+     "narrowest": {
+      "col": 2,
+      "w": 94,
+      "header": "Share of 2024 FDI debt inflows, %"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    }
+   ],
+   "pageOverflow": 0
+  },
+  {
+   "viewport": "laptop",
+   "key": "s7",
+   "route": "/trade-policy",
+   "tables": [
+    {
+     "id": "s7-tariff-ranks",
+     "cols": 9,
+     "rows": 6,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 710,
+     "overflow": 0,
+     "tableH": 542,
+     "fontPx": 13,
+     "colW": [
+      160,
+      92,
+      67,
+      65,
+      84,
+      105,
+      104,
+      93,
+      82
+     ],
+     "lines": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     "narrowest": {
+      "col": 3,
+      "w": 65,
+      "header": "Global rank (of N)"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s7-bound-applied",
+     "cols": 9,
+     "rows": 4,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 697,
+     "overflow": 0,
+     "tableH": 422,
+     "fontPx": 13,
+     "colW": [
+      76,
+      47,
+      112,
+      80,
+      74,
+      86,
+      75,
+      110,
+      192
+     ],
+     "lines": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 47,
+      "header": "ISO3"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s7-agreements",
+     "cols": 8,
+     "rows": 20,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 745,
+     "overflow": 0,
+     "tableH": 2251,
+     "fontPx": 13,
+     "colW": [
+      130,
+      87,
+      92,
+      80,
+      92,
+      130,
+      77,
+      164
+     ],
+     "lines": [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     "narrowest": {
+      "col": 6,
+      "w": 77,
+      "header": "Depth (DESTA, 0 to 7)"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s7-market-access",
+     "cols": 8,
+     "rows": 11,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 623,
+     "overflow": 0,
+     "tableH": 551,
+     "fontPx": 13,
+     "colW": [
+      120,
+      113,
+      48,
+      117,
+      120,
+      109,
+      114,
+      110
+     ],
+     "lines": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "narrowest": {
+      "col": 2,
+      "w": 48,
+      "header": "Year"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s7-integration-stages",
+     "cols": 8,
+     "rows": 3,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 821,
+     "overflow": 0,
+     "tableH": 711,
+     "fontPx": 13,
+     "colW": [
+      81,
+      83,
+      128,
+      121,
+      121,
+      122,
+      75,
+      122
+     ],
+     "lines": [
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15
+     ],
+     "narrowest": {
+      "col": 6,
+      "w": 75,
+      "header": "Stage reached"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s7-bloc-members",
+     "cols": 7,
+     "rows": 15,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 477,
+     "overflow": 0,
+     "tableH": 659,
+     "fontPx": 13,
+     "colW": [
+      89,
+      47,
+      67,
+      123,
+      66,
+      191,
+      269
+     ],
+     "lines": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 47,
+      "header": "ISO3"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s7-bits-table",
+     "cols": 7,
+     "rows": 29,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 514,
+     "overflow": 0,
+     "tableH": 1444,
+     "fontPx": 13,
+     "colW": [
+      123,
+      47,
+      206,
+      107,
+      109,
+      100,
+      161
+     ],
+     "lines": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 47,
+      "header": "ISO3"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s7-bits-fdi-sources",
+     "cols": 5,
+     "rows": 10,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 386,
+     "overflow": 0,
+     "tableH": 448,
+     "fontPx": 14,
+     "colW": [
+      123,
+      53,
+      253,
+      223,
+      200
+     ],
+     "lines": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 53,
+      "header": "ISO3"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s7-investment-provisions",
+     "cols": 5,
+     "rows": 15,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 481,
+     "overflow": 0,
+     "tableH": 848,
+     "fontPx": 14,
+     "colW": [
+      320,
+      138,
+      117,
+      117,
+      160
+     ],
+     "lines": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "narrowest": {
+      "col": 2,
+      "w": 117,
+      "header": "Signed"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s7-sez-regime",
+     "cols": 5,
+     "rows": 10,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 514,
+     "overflow": 0,
+     "tableH": 976,
+     "fontPx": 14,
+     "colW": [
+      87,
+      127,
+      329,
+      202,
+      107
+     ],
+     "lines": [
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "narrowest": {
+      "col": 0,
+      "w": 87,
+      "header": "When"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s7-restrictions",
+     "cols": 5,
+     "rows": 14,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 525,
+     "overflow": 0,
+     "tableH": 1381,
+     "fontPx": 14,
+     "colW": [
+      126,
+      106,
+      108,
+      336,
+      175
+     ],
+     "lines": [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     "narrowest": {
+      "col": 1,
+      "w": 106,
+      "header": "Type"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    }
+   ],
+   "pageOverflow": 0
+  },
+  {
+   "viewport": "laptop",
+   "key": "s9",
+   "route": "/case-study",
+   "tables": [
+    {
+     "id": "s9-timeline",
+     "cols": 4,
+     "rows": 19,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 476,
+     "overflow": 0,
+     "tableH": 1639,
+     "fontPx": 14,
+     "colW": [
+      103,
+      239,
+      212,
+      299
+     ],
+     "lines": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "narrowest": {
+      "col": 0,
+      "w": 103,
+      "header": "When"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    },
+    {
+     "id": "s9-what-to-watch",
+     "cols": 4,
+     "rows": 12,
+     "cardW": 900,
+     "boxW": 852,
+     "tableW": 852,
+     "minContentW": 529,
+     "overflow": 0,
+     "tableH": 1331,
+     "fontPx": 14,
+     "colW": [
+      152,
+      323,
+      189,
+      188
+     ],
+     "lines": [
+      7,
+      7,
+      7,
+      7
+     ],
+     "narrowest": {
+      "col": 0,
+      "w": 152,
+      "header": "What to watch"
+     },
+     "spills": [],
+     "hint": false,
+     "fadeRight": 0
+    }
+   ],
+   "pageOverflow": 0
+  }
+ ]
+}

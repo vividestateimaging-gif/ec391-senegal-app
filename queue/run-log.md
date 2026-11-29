@@ -894,3 +894,36 @@
   - Orchestrator checks: validator 144/144, find_internal_ids clean, npm run build passes (prebuild syncs app chart copies), no em dashes or semicolons added, changes only in each task's allowed paths plus pipeline-written data rows.
   - No new fix tasks. 7 AI-check candidates this round (1 from -7, 2 from -8, 4 from -9). Blocked by the permission guard: one inline Python heredoc (queue update), re-run from reviews/fix/scratch/orchestrator/. Prompt-log hook reported no errors.
   - Next round: F-20261126-10, -11, -12. Then T5.1 to T5.3 and D-AUDIT become ready.
+    **Fix tasks:**
+    - **F-20261126-7 (section 5):** The data cleaner saved one file at 2 decimals, then the chart rounded it again. The cleaner now keeps 4 decimals. Senegal's export coverage peak now reads 68.4, and the 5 points that were off by 0.1 now match the raw data.
+    - **F-20261126-8 (section 7):** The agreements charts now link to the DESTA data files instead of the downloads page. The 9.2% tariff now reads "2025 tariffs weighted by 2024 imports", matching the WTO profile. No number changed.
+    - **F-20261126-9 (section 9):** The page now opens with the verdict: no Dutch disease visible yet, and the live risk is fiscal. The crude buyers paragraph now keeps BACI's shares by value apart from BCEAO's shares by volume (China 65.0%, Italy 16.2%). The sentence on how Dutch disease got its name had no approved source, so it's gone. "Non-oil exports" is defined where it first appears.
+    
+    **My checks:** all 144 chart files pass the validator, no internal ids turned up, and the app builds. No em dashes or semicolons were added. Each agent stayed in the files its task allowed, apart from two data rows written by existing scripts. I added no new fix tasks. The agents logged 7 new AI-check candidates.
+    
+    **New decision for you:** the section 7 agent also changed the next sentence, so the peer countries' years now read "(2024 imports)" instead of a bare "(2024)". Otherwise those bare years would look like older tariff years. Say "keep it" or "revert that sentence". I've added this to `queue/NEEDS-YOU.md`. Your other open items there are unchanged:
+    1. Write "Our take" on the AI-check candidates (worth about +2).
+    2. Redeploy with `vercel deploy --prod --yes` once fix round 2 is done.
+    3. Do the poppler step for F-20261125-10.
+    
+    The permission guard blocked one command, my first attempt at the queue update. I ran the same code from a saved script, so nothing was lost. The prompt-log hook reported no errors.
+    
+    The next round runs F-20261126-10, -11 and -12. After those, the three checkers and the design audit become ready.
+- 22:55 round 2 started
+    The hook logged all three prompts. Waiting for the agents to finish.
+    
+    You've hit your session limit · resets 2:30am (America/Los_Angeles)
+- 23:01 usage limit, sleeping 211 min
+
+## Run started 2026-11-28 23:14
+- 23:14 round 1 started
+    You've hit your session limit · resets 2:30am (America/Los_Angeles)
+- 23:14 usage limit, sleeping 198 min
+- 02:33 round 1 started
+- 03:05 round (orchestrator log). Inbox empty. Recovered F-20261126-10, -11, -12 (left running by the 23:00 round, cut off by the usage limit with only plans in their progress files, no source changes): reset to todo, resume from progress file, relaunched as attempt 2 each. Queue update run from reviews/fix/scratch/orchestrator/round_20261129_0233.py.
+  - F-20261126-10: done. content/s6.md opens with the 6.1 answer and s6-inflows-gdp, two-sentence rank rule (D7) before the first rank, "How we rank FDI" moved word for word to the end (rank table, then exclusions). Same 18 charts and 9 headings. Agent did not run test:render (it swaps app data while another agent worked in app/).
+  - F-20261126-11: done. Table charts too wide on a laptop drop T4.1a's fixed minimum column widths, then widen the card with 12px type, each step kept only if the table then fits. Boxes under 560px unchanged (phone scroll hint and fades kept). 191 of 191 tables fit at 1440 (was 188). Agent: test:render 492/492, screenshots at 1440, 1280 and 390. Preview server on port 4311 (PID 3519) left running: kill not permitted for the agent, and ps was blocked for the orchestrator.
+  - F-20261126-12: done. HS4_NAMES gone, s4 names from data/clean/hs_names.csv through s3's short_heading_name, new verify_outputs check against s3-top-exports and s3-top-imports. run_all byte-identical twice, s4-chapter-detail 15 string changes and 0 numeric, other 14 s4 charts byte-identical. Typed HS 6704 name was wrong (98.0% synthetic, line 670419), page fixed.
+  - Orchestrator checks: validator 144/144, find_internal_ids clean, check_content s4 s6 clean, check_cited_numbers s4 364/0 and s6 337/0, npm run build passes, no em dashes or semicolons added in content or chart text, every change inside its task's paths.
+  - No new fix tasks. 5 AI-check candidates (1 from -10, 2 from -11, 2 from -12). Three new decisions for Cayden in NEEDS-YOU (long official names on the s4 page, "wigs" vs hairpieces, typed HS2 chapter labels). Blocked by the permission guard: one file read with brace expansion (used Read instead), ps on the preview server. Prompt-log hook logged all three prompts, no errors.
+  - Fix round 2 complete. Next round: T5.1, T5.2, T5.3 (checkers only, no builders). D-AUDIT is also ready but waits a round so it does not share one with the checkers. Cayden asked to redeploy first.

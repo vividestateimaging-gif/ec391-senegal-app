@@ -39,6 +39,11 @@ START_YEAR = 2003  # G1.5: Senegal's BACI series start in 2003
 GAP_SENTENCE = "A gap means the economy has no exports in BACI that year."
 ZERO_COUNT = re.compile(r"\((\d+) points among the countries in the switcher had no fuel exports at all\)")
 
+# s4-chapter-detail name check: the lead headings must carry the same names as section 3's product tables
+DETAIL_CHART = "s4-chapter-detail"
+S3_PRODUCT_TABLES = ("s3-top-exports", "s3-top-imports")
+HEADING_CELL = re.compile(r"^HS (\d{4}) (.+)$")
+
 # s4-labour-rca-lpi number check (the Heckscher-Ohlin labour test)
 LABOUR_CHART = "s4-labour-rca-lpi"
 LABOUR_NAME = re.compile(r"^(.+) \(LPI (\d{4}) rank (\d+) of (\d+)\)$")
@@ -193,6 +198,68 @@ def fuel_share_problems(chart, results):
         n_econ = sum(1 for (c, y) in share_d if y == latest and c in economies)
         notes.append(f"{FUEL_CHART}: in {latest}, {len(zero_econ)} of the {n_econ} World Bank economies with exports had no HS 27 exports {zero_econ} (ranked with a 0% share)")
     notes.append(f"{FUEL_CHART}: {n_points} points re-derived from data/clean, {len(zero_pts)} zero-fuel points {zero_pts}, {len(gaps)} gaps {gaps}")
+    return probs, notes
+
+
+def heading_name_problems(chart):
+    """Names in s4-chapter-detail must equal section 3's for the same heading (fix F-20261126-12). Returns (problems, infos).
+
+    Every "Leading 4-digit heading" cell reads "HS <code> <name>". The name must be the official HS 2002 heading name
+    from data/clean/hs_names.csv shortened by analysis/s3/common.py short_heading_name, which is also what the s3 product
+    tables print in their "Product" column, so the two are compared directly: where s3-top-exports or s3-top-imports has
+    a row for the same code, the names must be identical. A code that no s3 table lists is checked against the clean
+    file instead: its name must start with the first word of one of the official name's semicolon-separated parts
+    (the rule keeps one part, the one covering the heading's largest six-digit line, and cuts qualifiers after the
+    product words, so the kept part's first word survives: HS 2809 keeps its second part, "phosphoric acid"), and the
+    chart must cite the UN Comtrade classification list among its sources.
+    """
+    probs, notes = [], []
+    cols = chart.get("data", {}).get("columns", [])
+    idx = next((i for i, c in enumerate(cols) if c.startswith("Leading 4-digit heading")), None)
+    if idx is None:
+        return [f"{DETAIL_CHART}: no 'Leading 4-digit heading' column"], notes
+    s3_names = {}
+    for cid in S3_PRODUCT_TABLES:
+        path = os.path.join(ROOT, "charts", f"{cid}.json")
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding="utf-8") as f:
+            c3 = json.load(f)
+        c3_cols = c3.get("data", {}).get("columns", [])
+        code_i = next((i for i, c in enumerate(c3_cols) if c == "HS4 code"), None)
+        name_i = next((i for i, c in enumerate(c3_cols) if c.startswith("Product")), None)
+        if code_i is None or name_i is None:
+            probs.append(f"{DETAIL_CHART}: {cid} has no 'HS4 code' or 'Product' column to compare names with")
+            continue
+        for r in c3.get("data", {}).get("rows", []):
+            s3_names.setdefault(str(r[code_i]), (cid, str(r[name_i])))
+    official = {}
+    with open(os.path.join(ROOT, "data", "clean", "hs_names.csv"), newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            if row["level"] == "4":
+                official[row["code"]] = row["name"]
+    if not any("UN Comtrade HS 2002 classification" in (s.get("name") or "") for s in chart.get("sources", [])):
+        probs.append(f"{DETAIL_CHART}: sources do not cite the UN Comtrade HS 2002 classification list the heading names come from")
+    n_shared = 0
+    for r in chart.get("data", {}).get("rows", []):
+        m = HEADING_CELL.match(str(r[idx]))
+        if not m:
+            probs.append(f"{DETAIL_CHART}: heading cell {r[idx]!r} is not 'HS <code> <name>'")
+            continue
+        code, name = m.group(1), m.group(2)
+        if code not in official:
+            probs.append(f"{DETAIL_CHART}: HS {code} is not a heading in data/clean/hs_names.csv")
+            continue
+        if code in s3_names:
+            n_shared += 1
+            cid, s3_name = s3_names[code]
+            if name != s3_name:
+                probs.append(f"{DETAIL_CHART}: HS {code} is named {name!r} here but {s3_name!r} in {cid}")
+        parts = [p.strip() for p in official[code].split(";") if p.strip()]
+        first_words = {p.split()[0].strip(",;:.()").lower() for p in parts}
+        if not any(name.lower().startswith(w) for w in first_words):
+            probs.append(f"{DETAIL_CHART}: HS {code} name {name!r} does not start like any part of the official name {official[code]!r}")
+    notes.append(f"{DETAIL_CHART}: {n_shared} of {len(chart.get('data', {}).get('rows', []))} lead headings also appear in the s3 product tables with the same name, the rest match the official names in data/clean/hs_names.csv")
     return probs, notes
 
 
@@ -422,6 +489,20 @@ def main():
             info(msg)
         print(f"{FUEL_CHART} zero and gap check:", "passed" if not fp else f"{len(fp)} problem(s)")
 
+    # s4-chapter-detail name check: lead heading names equal section 3's for the same heading
+    detail_path = os.path.join(ROOT, "charts", f"{DETAIL_CHART}.json")
+    if not os.path.exists(detail_path):
+        flag(f"{DETAIL_CHART}: chart file is missing, heading name check did not run")
+    else:
+        with open(detail_path, encoding="utf-8") as f:
+            detail_chart = json.load(f)
+        dp, di = heading_name_problems(detail_chart)
+        for msg in dp:
+            flag(msg)
+        for msg in di:
+            info(msg)
+        print(f"{DETAIL_CHART} heading name check:", "passed" if not dp else f"{len(dp)} problem(s)")
+
     # s4-labour-rca-lpi number check: RCA bars and LPI ranks re-derived from data/clean
     labour_path = os.path.join(ROOT, "charts", f"{LABOUR_CHART}.json")
     labour_results = os.path.join(ROOT, "analysis", "s4", "results", "labour_test.json")
@@ -449,7 +530,7 @@ def main():
         for p in problems:
             print(" -", p)
         return 1
-    print("All structural checks passed for", len(ids), "chart files, and the s4-fuel-share and s4-labour-rca-lpi number checks passed.")
+    print("All structural checks passed for", len(ids), "chart files, and the s4-fuel-share and s4-labour-rca-lpi number checks and the s4-chapter-detail heading name check passed.")
     return 0
 
 

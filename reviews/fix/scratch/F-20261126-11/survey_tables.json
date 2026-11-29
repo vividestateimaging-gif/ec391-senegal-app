@@ -1,0 +1,2508 @@
+[
+ {
+  "id": "gravity-coefficients",
+  "section": "gravity",
+  "ncols": 5,
+  "nrows": 10,
+  "n_wide": 2,
+  "n_numeric": 0,
+  "longest_header": 27,
+  "longest_cell": 316,
+  "total_chars": 2089,
+  "cols": [
+   {
+    "name": "Variable",
+    "longest": 70,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "OLS, size and distance",
+    "longest": 15,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "OLS, full (her template)",
+    "longest": 15,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "PPML, full (keeps zeros)",
+    "longest": 21,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "In plain English (full OLS)",
+    "longest": 316,
+    "numeric": false,
+    "wide": true
+   }
+  ]
+ },
+ {
+  "id": "s1-facts-table",
+  "section": "1",
+  "ncols": 3,
+  "nrows": 15,
+  "n_wide": 2,
+  "n_numeric": 0,
+  "longest_header": 6,
+  "longest_cell": 250,
+  "total_chars": 2603,
+  "cols": [
+   {
+    "name": "Item",
+    "longest": 18,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Fact",
+    "longest": 250,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Source",
+    "longest": 108,
+    "numeric": false,
+    "wide": true
+   }
+  ]
+ },
+ {
+  "id": "s1-human-development-table",
+  "section": "1",
+  "ncols": 8,
+  "nrows": 9,
+  "n_wide": 0,
+  "n_numeric": 4,
+  "longest_header": 33,
+  "longest_cell": 60,
+  "total_chars": 1117,
+  "cols": [
+   {
+    "name": "Indicator",
+    "longest": 45,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Year",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Senegal",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan Africa",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Senegal minus Sub-Saharan Africa",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Senegal's global rank (of N)",
+    "longest": 10,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal's Sub-Saharan rank (of N)",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Source",
+    "longest": 60,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s1-phases-table",
+  "section": "1",
+  "ncols": 8,
+  "nrows": 5,
+  "n_wide": 0,
+  "n_numeric": 5,
+  "longest_header": 50,
+  "longest_cell": 50,
+  "total_chars": 505,
+  "cols": [
+   {
+    "name": "Phase",
+    "longest": 41,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Years",
+    "longest": 12,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "The break that opens it",
+    "longest": 50,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Real GDP growth, % a year",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Population growth, % a year",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Real GDP per person growth, % a year",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Real GDP per person at the end (constant 2015 US$)",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Change in real GDP per person over the phase, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s1-timeline-events",
+  "section": "1",
+  "ncols": 7,
+  "nrows": 11,
+  "n_wide": 2,
+  "n_numeric": 2,
+  "longest_header": 49,
+  "longest_cell": 229,
+  "total_chars": 3396,
+  "cols": [
+   {
+    "name": "Date",
+    "longest": 11,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Event",
+    "longest": 46,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "What happened",
+    "longest": 229,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Phase",
+    "longest": 41,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Real GDP per person that year (constant 2015 US$)",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Real GDP per person vs 1960, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Sources",
+    "longest": 142,
+    "numeric": false,
+    "wide": true
+   }
+  ]
+ },
+ {
+  "id": "s2-bready-topics",
+  "section": "2",
+  "ncols": 9,
+  "nrows": 16,
+  "n_wide": 1,
+  "n_numeric": 0,
+  "longest_header": 34,
+  "longest_cell": 68,
+  "total_chars": 1109,
+  "cols": [
+   {
+    "name": "B-READY measure",
+    "longest": 68,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Senegal score",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan average (27 economies)",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Average of all 100 economies",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Global rank (of N)",
+    "longest": 9,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan Africa rank (of N)",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "C\u00f4te d'Ivoire score",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Ghana score",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Mali score",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s2-cpi-ranks",
+  "section": "2",
+  "ncols": 7,
+  "nrows": 14,
+  "n_wide": 0,
+  "n_numeric": 0,
+  "longest_header": 30,
+  "longest_cell": 9,
+  "total_chars": 465,
+  "cols": [
+   {
+    "name": "Year",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal score",
+    "longest": 2,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "90% confidence interval",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan average score",
+    "longest": 2,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Global rank (of N)",
+    "longest": 9,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan Africa rank (of N)",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Number of sources",
+    "longest": 1,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s2-doing-business",
+  "section": "2",
+  "ncols": 7,
+  "nrows": 6,
+  "n_wide": 0,
+  "n_numeric": 0,
+  "longest_header": 47,
+  "longest_cell": 38,
+  "total_chars": 363,
+  "cols": [
+   {
+    "name": "Economy",
+    "longest": 38,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Ease of doing business score",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Global rank (of N)",
+    "longest": 10,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan Africa rank (of N)",
+    "longest": 10,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Trading across borders score",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Trading across borders, global rank (of N)",
+    "longest": 10,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Trading across borders, Sub-Saharan rank (of N)",
+    "longest": 10,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s2-index-ranks",
+  "section": "2",
+  "ncols": 7,
+  "nrows": 14,
+  "n_wide": 1,
+  "n_numeric": 0,
+  "longest_header": 38,
+  "longest_cell": 177,
+  "total_chars": 2798,
+  "cols": [
+   {
+    "name": "Index",
+    "longest": 58,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Year",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal",
+    "longest": 11,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Global rank (of N)",
+    "longest": 10,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan Africa rank (of N)",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Place in Sub-Saharan Africa",
+    "longest": 18,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "What it means for trade and investment",
+    "longest": 177,
+    "numeric": false,
+    "wide": true
+   }
+  ]
+ },
+ {
+  "id": "s2-lpi-ranks",
+  "section": "2",
+  "ncols": 8,
+  "nrows": 7,
+  "n_wide": 0,
+  "n_numeric": 0,
+  "longest_header": 38,
+  "longest_cell": 23,
+  "total_chars": 446,
+  "cols": [
+   {
+    "name": "Measure",
+    "longest": 23,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal score",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan average score",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Global rank (of N)",
+    "longest": 10,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan Africa rank (of N)",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "C\u00f4te d'Ivoire, Sub-Saharan rank (of N)",
+    "longest": 7,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Ghana, Sub-Saharan rank (of N)",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Mali, Sub-Saharan rank (of N)",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s2-macro-ranks",
+  "section": "2",
+  "ncols": 7,
+  "nrows": 7,
+  "n_wide": 0,
+  "n_numeric": 0,
+  "longest_header": 41,
+  "longest_cell": 45,
+  "total_chars": 508,
+  "cols": [
+   {
+    "name": "Measure",
+    "longest": 45,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Year",
+    "longest": 9,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal",
+    "longest": 5,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan Africa (World Bank aggregate)",
+    "longest": 7,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Global rank (of N)",
+    "longest": 10,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan Africa rank (of N)",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Rank 1 means",
+    "longest": 7,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s2-wgi-ranks",
+  "section": "2",
+  "ncols": 10,
+  "nrows": 6,
+  "n_wide": 0,
+  "n_numeric": 0,
+  "longest_header": 38,
+  "longest_cell": 24,
+  "total_chars": 476,
+  "cols": [
+   {
+    "name": "Dimension",
+    "longest": 24,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal estimate",
+    "longest": 5,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal score (0-100)",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan average score",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Global rank (of N)",
+    "longest": 10,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan Africa rank (of N)",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan rank in 2005 (of N)",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "C\u00f4te d'Ivoire, Sub-Saharan rank (of N)",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Ghana, Sub-Saharan rank (of N)",
+    "longest": 7,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Mali, Sub-Saharan rank (of N)",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s3-composition-shift-table",
+  "section": "3",
+  "ncols": 6,
+  "nrows": 14,
+  "n_wide": 0,
+  "n_numeric": 4,
+  "longest_header": 27,
+  "longest_cell": 55,
+  "total_chars": 538,
+  "cols": [
+   {
+    "name": "Flow",
+    "longest": 7,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Product group",
+    "longest": 55,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "2003, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "2013, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "2024, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Change 2003 to 2024, points",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s3-concentration-table",
+  "section": "3",
+  "ncols": 16,
+  "nrows": 5,
+  "n_wide": 0,
+  "n_numeric": 8,
+  "longest_header": 51,
+  "longest_cell": 38,
+  "total_chars": 495,
+  "cols": [
+   {
+    "name": "Economy",
+    "longest": 38,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "ISO3",
+    "longest": 3,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Year",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Export HHI",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Top export partner",
+    "longest": 11,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Top-1 share of exports, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Top-2 share of exports, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Export partners (count)",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Export HHI global rank (of N, 1 = most diversified)",
+    "longest": 10,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Export HHI Sub-Saharan Africa rank (of N)",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Import HHI",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Top import source",
+    "longest": 13,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Top-1 share of imports, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Import partners (count)",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Import HHI global rank (of N)",
+    "longest": 10,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Import HHI Sub-Saharan Africa rank (of N)",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s3-openness-rank",
+  "section": "3",
+  "ncols": 6,
+  "nrows": 7,
+  "n_wide": 0,
+  "n_numeric": 2,
+  "longest_header": 30,
+  "longest_cell": 31,
+  "total_chars": 299,
+  "cols": [
+   {
+    "name": "Economy",
+    "longest": 31,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "ISO3",
+    "longest": 3,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Year",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Trade, % of GDP",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Global rank (of N)",
+    "longest": 21,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan Africa rank (of N)",
+    "longest": 21,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s3-top-exports",
+  "section": "3",
+  "ncols": 7,
+  "nrows": 10,
+  "n_wide": 1,
+  "n_numeric": 4,
+  "longest_header": 71,
+  "longest_cell": 98,
+  "total_chars": 889,
+  "cols": [
+   {
+    "name": "HS4 code",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Product (official HS 2002 heading name, shortened as the note explains)",
+    "longest": 98,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Broad group",
+    "longest": 20,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "2024 exports, million USD",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Share of exports 2003, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Share of exports 2013, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Share of exports 2024, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s3-top-imports",
+  "section": "3",
+  "ncols": 7,
+  "nrows": 10,
+  "n_wide": 1,
+  "n_numeric": 4,
+  "longest_header": 71,
+  "longest_cell": 154,
+  "total_chars": 1068,
+  "cols": [
+   {
+    "name": "HS4 code",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Product (official HS 2002 heading name, shortened as the note explains)",
+    "longest": 154,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Broad group",
+    "longest": 20,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "2024 imports, million USD",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Share of imports 2003, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Share of imports 2013, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Share of imports 2024, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s4-chapter-detail",
+  "section": "4",
+  "ncols": 5,
+  "nrows": 9,
+  "n_wide": 0,
+  "n_numeric": 3,
+  "longest_header": 38,
+  "longest_cell": 49,
+  "total_chars": 662,
+  "cols": [
+   {
+    "name": "HS chapter",
+    "longest": 49,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "RCA 2023",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Chapter share of Senegal's exports (%)",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Leading 4-digit heading",
+    "longest": 45,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Heading's share of the chapter (%)",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s4-endowments-table",
+  "section": "4",
+  "ncols": 9,
+  "nrows": 8,
+  "n_wide": 0,
+  "n_numeric": 0,
+  "longest_header": 37,
+  "longest_cell": 45,
+  "total_chars": 859,
+  "cols": [
+   {
+    "name": "Endowment measure",
+    "longest": 45,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal",
+    "longest": 9,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "C\u00f4te d'Ivoire",
+    "longest": 9,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Ghana",
+    "longest": 9,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Mali",
+    "longest": 9,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan Africa (what the cell is)",
+    "longest": 28,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "World (what the cell is)",
+    "longest": 24,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal rank, world",
+    "longest": 10,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal rank, Sub-Saharan Africa",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s4-rca-shift-table",
+  "section": "4",
+  "ncols": 6,
+  "nrows": 27,
+  "n_wide": 0,
+  "n_numeric": 4,
+  "longest_header": 22,
+  "longest_cell": 49,
+  "total_chars": 1320,
+  "cols": [
+   {
+    "name": "HS chapter",
+    "longest": 49,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "RCA 2013",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "RCA 2023",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "RCA 2024",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Export share 2023 (%)",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Direction 2013 to 2023",
+    "longest": 14,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s4-top5-peers",
+  "section": "4",
+  "ncols": 5,
+  "nrows": 20,
+  "n_wide": 0,
+  "n_numeric": 3,
+  "longest_header": 25,
+  "longest_cell": 49,
+  "total_chars": 760,
+  "cols": [
+   {
+    "name": "Country",
+    "longest": 13,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Rank",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "HS chapter",
+    "longest": 49,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "RCA 2023",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Share of exports 2023 (%)",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s4-top5-rca",
+  "section": "4",
+  "ncols": 8,
+  "nrows": 5,
+  "n_wide": 0,
+  "n_numeric": 4,
+  "longest_header": 28,
+  "longest_cell": 49,
+  "total_chars": 344,
+  "cols": [
+   {
+    "name": "Rank",
+    "longest": 0,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "HS chapter",
+    "longest": 49,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "RCA 2024",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "RCA 2023",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "RCA 2014",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Share of exports 2024 (%)",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "World rank 2024",
+    "longest": 9,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan Africa rank 2024",
+    "longest": 7,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s5-eora-gap-check",
+  "section": "5",
+  "ncols": 10,
+  "nrows": 4,
+  "n_wide": 0,
+  "n_numeric": 7,
+  "longest_header": 47,
+  "longest_cell": 13,
+  "total_chars": 195,
+  "cols": [
+   {
+    "name": "Economy",
+    "longest": 13,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "ISO3",
+    "longest": 3,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Year",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Eora gross exports, USD million",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "WDI exports of goods and services, USD million",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Eora as % of WDI",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "BACI goods exports, USD million",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "BACI HS 71 (gold, precious stones), USD million",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "HS 71 as % of BACI goods exports",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Eora total below gold exports alone?",
+    "longest": 3,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s5-forward-foreign-industries",
+  "section": "5",
+  "ncols": 3,
+  "nrows": 9,
+  "n_wide": 0,
+  "n_numeric": 2,
+  "longest_header": 60,
+  "longest_cell": 56,
+  "total_chars": 324,
+  "cols": [
+   {
+    "name": "Foreign exporting industry (TiVA)",
+    "longest": 56,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegalese value added carried, % of Senegal's gross exports",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "USD million",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s5-rank-table",
+  "section": "5",
+  "ncols": 9,
+  "nrows": 3,
+  "n_wide": 0,
+  "n_numeric": 4,
+  "longest_header": 37,
+  "longest_cell": 45,
+  "total_chars": 244,
+  "cols": [
+   {
+    "name": "Measure",
+    "longest": 45,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Senegal global rank (of 80)",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal Sub-Saharan rank (of 8)",
+    "longest": 6,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "C\u00f4te d'Ivoire, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "C\u00f4te d'Ivoire global rank (of 80)",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "C\u00f4te d'Ivoire Sub-Saharan rank (of 8)",
+    "longest": 6,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Median of 80 TiVA economies, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Median of 8 Sub-Saharan economies, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s5-sectors-table",
+  "section": "5",
+  "ncols": 6,
+  "nrows": 11,
+  "n_wide": 0,
+  "n_numeric": 5,
+  "longest_header": 49,
+  "longest_cell": 51,
+  "total_chars": 565,
+  "cols": [
+   {
+    "name": "Industry (TiVA code)",
+    "longest": 51,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Share of Senegal's exports 2022, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Share in 1995, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Foreign content of the industry's exports 2022, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Exports 2022, USD million",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Domestic value added 2022, USD million",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s5-sources-disagree",
+  "section": "5",
+  "ncols": 9,
+  "nrows": 6,
+  "n_wide": 0,
+  "n_numeric": 5,
+  "longest_header": 54,
+  "longest_cell": 40,
+  "total_chars": 603,
+  "cols": [
+   {
+    "name": "Source (method)",
+    "longest": 35,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Input-output table",
+    "longest": 9,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Year",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Backward or pure backward, % of exports",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Forward or pure forward, % of exports",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Total participation or GVC-related trade, % of exports",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Forwardness (-1 to 1)",
+    "longest": 1,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Verdict",
+    "longest": 40,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Source exports as % of WDI exports",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s5-wb-sectors-table",
+  "section": "5",
+  "ncols": 9,
+  "nrows": 20,
+  "n_wide": 1,
+  "n_numeric": 7,
+  "longest_header": 38,
+  "longest_cell": 70,
+  "total_chars": 1497,
+  "cols": [
+   {
+    "name": "Sector (World Bank, OECD tables, 2022)",
+    "longest": 70,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Share of Senegal's exports, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "GVC-related trade, USD million",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "GVC-related trade, % of sector exports",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Pure backward, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Pure forward, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Two-sided, %",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Forwardness (-1 to 1)",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Leans",
+    "longest": 13,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s6-fdi-motives",
+  "section": "6",
+  "ncols": 4,
+  "nrows": 5,
+  "n_wide": 2,
+  "n_numeric": 0,
+  "longest_header": 33,
+  "longest_cell": 594,
+  "total_chars": 1492,
+  "cols": [
+   {
+    "name": "Motive (class concept)",
+    "longest": 81,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Sectors in BCEAO's 2024 split",
+    "longest": 49,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Share of 2024 FDI debt inflows, %",
+    "longest": 14,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Evidence",
+    "longest": 594,
+    "numeric": false,
+    "wide": true
+   }
+  ]
+ },
+ {
+  "id": "s6-greenfield-ma-peers",
+  "section": "6",
+  "ncols": 7,
+  "nrows": 5,
+  "n_wide": 0,
+  "n_numeric": 0,
+  "longest_header": 36,
+  "longest_cell": 33,
+  "total_chars": 164,
+  "cols": [
+   {
+    "name": "Economy",
+    "longest": 33,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Greenfield projects (number)",
+    "longest": 5,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Greenfield value, million US$",
+    "longest": 7,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Greenfield value, % of GDP",
+    "longest": 3,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Net M&A deals (number)",
+    "longest": 3,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Net M&A value, million US$",
+    "longest": 6,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Greenfield projects per net M&A deal",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s6-rank-exclusions",
+  "section": "6",
+  "ncols": 5,
+  "nrows": 26,
+  "n_wide": 2,
+  "n_numeric": 0,
+  "longest_header": 13,
+  "longest_cell": 121,
+  "total_chars": 4725,
+  "cols": [
+   {
+    "name": "Economy",
+    "longest": 46,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "ISO3",
+    "longest": 3,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "In our ranks?",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Reason",
+    "longest": 121,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Source",
+    "longest": 69,
+    "numeric": false,
+    "wide": true
+   }
+  ]
+ },
+ {
+  "id": "s6-rank-table",
+  "section": "6",
+  "ncols": 7,
+  "nrows": 9,
+  "n_wide": 0,
+  "n_numeric": 0,
+  "longest_header": 41,
+  "longest_cell": 59,
+  "total_chars": 715,
+  "cols": [
+   {
+    "name": "Measure (1 = highest)",
+    "longest": 59,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Year or period",
+    "longest": 9,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal, % of GDP",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Rank worldwide, our rule",
+    "longest": 10,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Rank in Sub-Saharan Africa, our rule",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Rank worldwide, all economies",
+    "longest": 10,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Rank in Sub-Saharan Africa, all economies",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s6-stock-source-mirror",
+  "section": "6",
+  "ncols": 4,
+  "nrows": 14,
+  "n_wide": 0,
+  "n_numeric": 0,
+  "longest_header": 42,
+  "longest_cell": 30,
+  "total_chars": 433,
+  "cols": [
+   {
+    "name": "Investor economy",
+    "longest": 30,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal's report, end-2022",
+    "longest": 10,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Investor economy's report, end-2022",
+    "longest": 12,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal's figure relative to the partner's",
+    "longest": 10,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s7-agreements",
+  "section": "7",
+  "ncols": 8,
+  "nrows": 20,
+  "n_wide": 3,
+  "n_numeric": 0,
+  "longest_header": 21,
+  "longest_cell": 223,
+  "total_chars": 3989,
+  "cols": [
+   {
+    "name": "Agreement",
+    "longest": 66,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Type",
+    "longest": 33,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Partners",
+    "longest": 49,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Signed",
+    "longest": 16,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "In force",
+    "longest": 54,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Scope (DESTA)",
+    "longest": 72,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Depth (DESTA, 0 to 7)",
+    "longest": 40,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Status in 2026",
+    "longest": 223,
+    "numeric": false,
+    "wide": true
+   }
+  ]
+ },
+ {
+  "id": "s7-bits-fdi-sources",
+  "section": "7",
+  "ncols": 5,
+  "nrows": 10,
+  "n_wide": 0,
+  "n_numeric": 0,
+  "longest_header": 48,
+  "longest_cell": 37,
+  "total_chars": 358,
+  "cols": [
+   {
+    "name": "Source economy",
+    "longest": 14,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "ISO3",
+    "longest": 3,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Inward FDI stock from it, end 2022 (US$ million)",
+    "longest": 5,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Share of Senegal's inward FDI stock (%)",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "BIT with Senegal",
+    "longest": 37,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s7-bits-table",
+  "section": "7",
+  "ncols": 7,
+  "nrows": 29,
+  "n_wide": 0,
+  "n_numeric": 0,
+  "longest_header": 38,
+  "longest_cell": 49,
+  "total_chars": 2347,
+  "cols": [
+   {
+    "name": "Partner",
+    "longest": 20,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "ISO3",
+    "longest": 3,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "World Bank region",
+    "longest": 49,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Signed",
+    "longest": 16,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "In force since",
+    "longest": 16,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Status",
+    "longest": 20,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Years from signing to entry into force",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s7-bloc-members",
+  "section": "7",
+  "ncols": 7,
+  "nrows": 15,
+  "n_wide": 0,
+  "n_numeric": 0,
+  "longest_header": 60,
+  "longest_cell": 51,
+  "total_chars": 1149,
+  "cols": [
+   {
+    "name": "Country",
+    "longest": 13,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "ISO3",
+    "longest": 3,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "WAEMU",
+    "longest": 6,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "ECOWAS",
+    "longest": 23,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "AES",
+    "longest": 6,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "MFN applied tariff, simple average (%, year)",
+    "longest": 11,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "AfCFTA stage (AU and AfCFTA Secretariat) (pending clearance)",
+    "longest": 51,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s7-bound-applied",
+  "section": "7",
+  "ncols": 9,
+  "nrows": 4,
+  "n_wide": 1,
+  "n_numeric": 6,
+  "longest_header": 41,
+  "longest_cell": 154,
+  "total_chars": 436,
+  "cols": [
+   {
+    "name": "Economy",
+    "longest": 13,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "ISO3",
+    "longest": 3,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Subheadings with a WTO binding (%)",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Bound duty, simple average (%)",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Highest bound duty (%)",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "MFN applied duty, simple average 2025 (%)",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Highest applied duty (%)",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "Applied subheadings above 15% (%)",
+    "longest": 0,
+    "numeric": true,
+    "wide": false
+   },
+   {
+    "name": "What the binding means",
+    "longest": 154,
+    "numeric": false,
+    "wide": true
+   }
+  ]
+ },
+ {
+  "id": "s7-integration-stages",
+  "section": "7",
+  "ncols": 8,
+  "nrows": 3,
+  "n_wide": 5,
+  "n_numeric": 0,
+  "longest_header": 51,
+  "longest_cell": 232,
+  "total_chars": 1300,
+  "cols": [
+   {
+    "name": "Bloc",
+    "longest": 15,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Members now",
+    "longest": 22,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Free trade inside the bloc",
+    "longest": 232,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Common external tariff (customs union)",
+    "longest": 94,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Common market (free movement of people and capital)",
+    "longest": 94,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Monetary union",
+    "longest": 105,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Stage reached",
+    "longest": 33,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal",
+    "longest": 123,
+    "numeric": false,
+    "wide": true
+   }
+  ]
+ },
+ {
+  "id": "s7-investment-provisions",
+  "section": "7",
+  "ncols": 5,
+  "nrows": 15,
+  "n_wide": 1,
+  "n_numeric": 0,
+  "longest_header": 14,
+  "longest_cell": 63,
+  "total_chars": 1387,
+  "cols": [
+   {
+    "name": "Treaty",
+    "longest": 63,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Partner",
+    "longest": 24,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Signed",
+    "longest": 16,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "In force since",
+    "longest": 16,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Status",
+    "longest": 28,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s7-market-access",
+  "section": "7",
+  "ncols": 8,
+  "nrows": 11,
+  "n_wide": 0,
+  "n_numeric": 0,
+  "longest_header": 37,
+  "longest_cell": 31,
+  "total_chars": 504,
+  "cols": [
+   {
+    "name": "Market",
+    "longest": 31,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Products",
+    "longest": 29,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Year",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal's exports to it (US$ million)",
+    "longest": 5,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Market's MFN duty, trade-weighted (%)",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Preference margin (points)",
+    "longest": 4,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Duty after preferences (%)",
+    "longest": 3,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Export value entering duty-free (%)",
+    "longest": 5,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s7-restrictions",
+  "section": "7",
+  "ncols": 5,
+  "nrows": 14,
+  "n_wide": 2,
+  "n_numeric": 0,
+  "longest_header": 12,
+  "longest_cell": 269,
+  "total_chars": 3550,
+  "cols": [
+   {
+    "name": "Measure",
+    "longest": 48,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Type",
+    "longest": 30,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Since",
+    "longest": 35,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "What it does",
+    "longest": 269,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Source",
+    "longest": 76,
+    "numeric": false,
+    "wide": true
+   }
+  ]
+ },
+ {
+  "id": "s7-sez-regime",
+  "section": "7",
+  "ncols": 5,
+  "nrows": 10,
+  "n_wide": 2,
+  "n_numeric": 0,
+  "longest_header": 26,
+  "longest_cell": 234,
+  "total_chars": 2615,
+  "cols": [
+   {
+    "name": "When",
+    "longest": 13,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Regime or rule",
+    "longest": 44,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "What it offers or requires",
+    "longest": 234,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Source",
+    "longest": 93,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Status",
+    "longest": 31,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s7-tariff-ranks",
+  "section": "7",
+  "ncols": 9,
+  "nrows": 6,
+  "n_wide": 1,
+  "n_numeric": 0,
+  "longest_header": 36,
+  "longest_cell": 73,
+  "total_chars": 917,
+  "cols": [
+   {
+    "name": "Measure",
+    "longest": 73,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Year",
+    "longest": 37,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Senegal",
+    "longest": 6,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Global rank (of N)",
+    "longest": 10,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Sub-Saharan Africa rank (of N)",
+    "longest": 8,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Economies with Senegal's exact value",
+    "longest": 30,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Rank 1 means",
+    "longest": 26,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Median, all economies",
+    "longest": 5,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Median, Sub-Saharan Africa",
+    "longest": 5,
+    "numeric": false,
+    "wide": false
+   }
+  ]
+ },
+ {
+  "id": "s9-timeline",
+  "section": "9",
+  "ncols": 4,
+  "nrows": 19,
+  "n_wide": 3,
+  "n_numeric": 0,
+  "longest_header": 32,
+  "longest_cell": 185,
+  "total_chars": 4078,
+  "cols": [
+   {
+    "name": "When",
+    "longest": 16,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "What happened",
+    "longest": 118,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Source",
+    "longest": 99,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Quote checked in the source file",
+    "longest": 185,
+    "numeric": false,
+    "wide": true
+   }
+  ]
+ },
+ {
+  "id": "s9-what-to-watch",
+  "section": "9",
+  "ncols": 4,
+  "nrows": 12,
+  "n_wide": 3,
+  "n_numeric": 0,
+  "longest_header": 31,
+  "longest_cell": 298,
+  "total_chars": 3415,
+  "cols": [
+   {
+    "name": "What to watch",
+    "longest": 58,
+    "numeric": false,
+    "wide": false
+   },
+   {
+    "name": "Latest reading",
+    "longest": 298,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "What would signal Dutch disease",
+    "longest": 110,
+    "numeric": false,
+    "wide": true
+   },
+   {
+    "name": "Source (chart)",
+    "longest": 64,
+    "numeric": false,
+    "wide": true
+   }
+  ]
+ }
+]

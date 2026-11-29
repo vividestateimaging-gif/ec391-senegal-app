@@ -3,7 +3,7 @@ import type { TableModel } from '../lib/figure'
 import { formatCell } from '../lib/format'
 import type { Cell } from '../lib/types'
 import { ChartRefText } from './ChartRef'
-import { TableScroll } from './TableScroll'
+import { TableScroll, type TableFit } from './TableScroll'
 
 interface Props {
   columns: string[]
@@ -13,10 +13,16 @@ interface Props {
   showCaption?: boolean
   /** Turn chart ids cited in text cells, such as "(s9-debt)", into links (table charts). */
   linkChartRefs?: boolean
+  /** How far the table may go to fit a wide screen before it scrolls: "card" lets a table chart widen its card. */
+  fit?: TableFit
 }
 
-/** Accessible table. The first column is the row header. Scrolls sideways, with a hint, when wider than its column. */
-export function DataTable({ columns, rows, caption, showCaption = false, linkChartRefs = false }: Props) {
+/**
+ * Accessible table. The first column is the row header. When it is wider than
+ * its column on a wide screen it first tries to fit (components/TableScroll.tsx).
+ * Otherwise, and always on a phone, it scrolls sideways with a hint.
+ */
+export function DataTable({ columns, rows, caption, showCaption = false, linkChartRefs = false, fit = 'columns' }: Props) {
   const id = useId()
   // A column is numeric when every filled cell holds a number. Its header is
   // right-aligned so it sits over its numbers.
@@ -32,7 +38,7 @@ export function DataTable({ columns, rows, caption, showCaption = false, linkCha
     return linkChartRefs && typeof v === 'string' ? <ChartRefText text={text} /> : text
   }
   return (
-    <TableScroll labelledBy={id}>
+    <TableScroll labelledBy={id} fit={fit}>
       <table className={`data-table${columns.length >= 7 ? ' is-dense' : ''}`}>
         <caption id={id} className={showCaption ? 'table-caption' : 'sr-only'}>
           {caption}

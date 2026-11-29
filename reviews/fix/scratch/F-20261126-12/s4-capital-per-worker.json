@@ -1,0 +1,210 @@
+{
+  "id": "s4-capital-per-worker",
+  "section": "4",
+  "title": "Capital per worker, 2023: Senegal, peers, region and world",
+  "type": "bar",
+  "x_label": "Measure (one bar per economy, pick others with the switcher)",
+  "y_label": "Capital stock per person engaged, 2021 US$ at current PPPs",
+  "units": "2021 US$ per worker (PPP)",
+  "peer_switcher": true,
+  "rank": {
+    "global": 145,
+    "global_n": 173,
+    "regional": 21,
+    "regional_n": 45,
+    "year": 2023,
+    "index": "capital per worker (PWT 11.0, 1 = most capital per worker)"
+  },
+  "data": {
+    "series": [
+      {
+        "name": "Senegal",
+        "x": [
+          "Capital per worker, 2023"
+        ],
+        "y": [
+          39760.0
+        ],
+        "iso3": "SEN"
+      },
+      {
+        "name": "Côte d'Ivoire",
+        "x": [
+          "Capital per worker, 2023"
+        ],
+        "y": [
+          40246.0
+        ],
+        "iso3": "CIV"
+      },
+      {
+        "name": "Ghana",
+        "x": [
+          "Capital per worker, 2023"
+        ],
+        "y": [
+          46135.0
+        ],
+        "iso3": "GHA"
+      },
+      {
+        "name": "Mali",
+        "x": [
+          "Capital per worker, 2023"
+        ],
+        "y": [
+          13542.0
+        ],
+        "iso3": "MLI"
+      },
+      {
+        "name": "Benin",
+        "x": [
+          "Capital per worker, 2023"
+        ],
+        "y": [
+          35283.0
+        ],
+        "iso3": "BEN"
+      },
+      {
+        "name": "Burkina Faso",
+        "x": [
+          "Capital per worker, 2023"
+        ],
+        "y": [
+          14647.0
+        ],
+        "iso3": "BFA"
+      },
+      {
+        "name": "Guinea-Bissau",
+        "x": [
+          "Capital per worker, 2023"
+        ],
+        "y": [
+          12239.0
+        ],
+        "iso3": "GNB"
+      },
+      {
+        "name": "Niger",
+        "x": [
+          "Capital per worker, 2023"
+        ],
+        "y": [
+          16530.0
+        ],
+        "iso3": "NER"
+      },
+      {
+        "name": "Togo",
+        "x": [
+          "Capital per worker, 2023"
+        ],
+        "y": [
+          23596.0
+        ],
+        "iso3": "TGO"
+      },
+      {
+        "name": "Cabo Verde",
+        "x": [
+          "Capital per worker, 2023"
+        ],
+        "y": [
+          108256.0
+        ],
+        "iso3": "CPV"
+      },
+      {
+        "name": "The Gambia",
+        "x": [
+          "Capital per worker, 2023"
+        ],
+        "y": [
+          21269.0
+        ],
+        "iso3": "GMB"
+      },
+      {
+        "name": "Guinea",
+        "x": [
+          "Capital per worker, 2023"
+        ],
+        "y": [
+          22150.0
+        ],
+        "iso3": "GIN"
+      },
+      {
+        "name": "Liberia",
+        "x": [
+          "Capital per worker, 2023"
+        ],
+        "y": [
+          18430.0
+        ],
+        "iso3": "LBR"
+      },
+      {
+        "name": "Nigeria",
+        "x": [
+          "Capital per worker, 2023"
+        ],
+        "y": [
+          124033.0
+        ],
+        "iso3": "NGA"
+      },
+      {
+        "name": "Sierra Leone",
+        "x": [
+          "Capital per worker, 2023"
+        ],
+        "y": [
+          11451.0
+        ],
+        "iso3": "SLE"
+      },
+      {
+        "name": "Sub-Saharan Africa median (45 economies)",
+        "x": [
+          "Capital per worker, 2023"
+        ],
+        "y": [
+          35283.0
+        ],
+        "iso3": "SSF"
+      },
+      {
+        "name": "World median (173 economies)",
+        "x": [
+          "Capital per worker, 2023"
+        ],
+        "y": [
+          199425.0
+        ],
+        "iso3": "WLD"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Penn World Table 11.0 (Feenstra, Inklaar and Timmer 2015), capital stock, employment, human capital, real GDP",
+      "url": "https://dataverse.nl/api/access/datafile/554105",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+      "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Her first abundance measure: a factor per worker. Capital per worker = PWT capital stock at current PPPs (cn) divided by persons engaged (emp), the ratio saved in our clean data as PWT.cn_per_emp, which is the PWT variable meant for comparing levels across countries in one year. Medians are over the 173 World Bank economies with 2023 data (45 in Sub-Saharan Africa). PWT also covers Montserrat and Taiwan, China, which are not World Bank economies and are left out of the medians and ranks. Rank 1 = highest capital per worker.",
+  "takeaway": "Senegal's 39,760 US$ of capital per worker is 0.20 times the world median and 1.13 times the Sub-Saharan median. It ranks 145 of 173 economies worldwide and 21 of 45 in Sub-Saharan Africa, close to Côte d'Ivoire and below Ghana, well above Mali.",
+  "rubric_rows": [
+    "4.3"
+  ],
+  "script": "analysis/s4/endowments.py"
+}

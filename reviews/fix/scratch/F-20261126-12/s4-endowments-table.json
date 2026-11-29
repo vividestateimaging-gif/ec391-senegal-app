@@ -1,0 +1,144 @@
+{
+  "id": "s4-endowments-table",
+  "section": "4",
+  "title": "Endowment scorecard: is Senegal labour-abundant, capital-abundant or resource-rich?",
+  "type": "table",
+  "units": "mixed, stated in each row (ranks: 1 = highest value)",
+  "data": {
+    "columns": [
+      "Endowment measure",
+      "Senegal",
+      "Côte d'Ivoire",
+      "Ghana",
+      "Mali",
+      "Sub-Saharan Africa (what the cell is)",
+      "World (what the cell is)",
+      "Senegal rank, world",
+      "Senegal rank, Sub-Saharan Africa"
+    ],
+    "rows": [
+      [
+        "Capital per worker, 2023 (2021 US$, PPP)",
+        39760.0,
+        40246.0,
+        46135.0,
+        13542.0,
+        "35,283 (median)",
+        "199,425 (median)",
+        "145 of 173",
+        "21 of 45"
+      ],
+      [
+        "Human capital index, 2023 (PWT hc)",
+        1.72,
+        1.74,
+        2.66,
+        1.48,
+        "1.91 (median)",
+        "2.86 (median)",
+        "134 of 144",
+        "27 of 37"
+      ],
+      [
+        "Labour abundance ratio, 2023",
+        4.52,
+        2.84,
+        2.73,
+        5.38,
+        "4.01 (region as one economy)",
+        "1 (by construction)",
+        null,
+        null
+      ],
+      [
+        "Capital abundance ratio, 2023",
+        0.84,
+        0.54,
+        0.59,
+        0.34,
+        "0.95 (region as one economy)",
+        "1 (by construction)",
+        null,
+        null
+      ],
+      [
+        "Human capital abundance ratio, 2023",
+        2.89,
+        1.84,
+        2.7,
+        2.97,
+        "2.95 (region as one economy)",
+        "1 (by construction)",
+        null,
+        null
+      ],
+      [
+        "Natural resource rents, 2021 (% of GDP)",
+        4.4,
+        4.7,
+        13.3,
+        18.4,
+        "10.0 (WDI aggregate)",
+        "3.1 (WDI aggregate)",
+        "73 of 197",
+        "33 of 46"
+      ],
+      [
+        "Fuel (HS 27) share of goods exports, 2024 (%)",
+        31.0,
+        12.3,
+        26.5,
+        10.1,
+        "4.2 (median)",
+        "5.1 (median)",
+        "40 of 208",
+        "10 of 48"
+      ],
+      [
+        "Adult literacy, % (latest year)",
+        "50 (2023)",
+        "50 (2021)",
+        "76 (2021)",
+        "36 (2024)",
+        "69 (2024, WDI aggregate)",
+        "88 (2024, WDI aggregate)",
+        "110 of 119",
+        "31 of 39"
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "Penn World Table 11.0 (Feenstra, Inklaar and Timmer 2015), capital stock, employment, human capital, real GDP",
+      "url": "https://dataverse.nl/api/access/datafile/554105",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "World Bank WDI, NY.GDP.TOTL.RT.ZS (total natural resources rents, % of GDP)",
+      "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.TOTL.RT.ZS?downloadformat=csv&source=2",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "World Bank WDI, SE.ADT.LITR.ZS (adult literacy rate)",
+      "url": "https://api.worldbank.org/v2/en/indicator/SE.ADT.LITR.ZS?downloadformat=csv&source=2",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year",
+      "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+      "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Abundance ratios = country share of the world supply of the factor divided by its share of world GDP (her second measure), computed over the World Bank economies with PWT data, so the World cell is 1 by construction and the Sub-Saharan Africa cell treats the region as one economy. Every other region and world cell says what it is: (median) is the median across World Bank economies with data, (WDI aggregate) is the World Bank's own regional or world figure. So the fuel-share World cell here is a median across economies, not the world's own fuel share, which the fuels chart draws as an aggregate line. Fuel share ranks are among the 208 World Bank economies exporting in 2024. Literacy ranks use each economy's latest value from 2016 on (119 economies). 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.",
+  "takeaway": "Senegal is labour-abundant (labour ratio 4.5) and capital-scarce (capital ratio 0.84), with capital per worker ranked 145 of 173 worldwide. Its resource rents were modest before oil (4.4% of GDP, rank 33 of 46 in the region), but fuels reached 31% of exports in 2024, rank 10 of 48 in Sub-Saharan Africa.",
+  "rubric_rows": [
+    "4.3",
+    "4.4"
+  ],
+  "script": "analysis/s4/endowments.py"
+}

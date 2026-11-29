@@ -26,7 +26,7 @@ from common import (
     FOCUS,
     FRAME_YEARS,
     FUEL_HS2,
-    HS4_NAMES,
+    HeadingNamer,
     NOTE_LATEST,
     RCA_FORMULA,
     START_YEAR,
@@ -46,6 +46,7 @@ from common import (
     short_label,
     src_baci,
     src_baci_page,
+    src_hs_names,
     src_regions,
     src_unctad_groups,
     src_wits_groups,
@@ -62,7 +63,7 @@ LATEST = BACI_LATEST  # newest BACI year, computed in common.py from the world t
 LATEST_COMPLETE = BACI_LATEST_COMPLETE  # reference year for cross-country comparisons, the newest year being the least complete
 DECADE_AGO = LATEST - 10
 DECADE_AGO_COMPLETE = LATEST_COMPLETE - 10
-PHOSPHORIC_ACID_HS4 = "2809"  # HS 2002 heading for phosphoric acid (named in common.HS4_NAMES)
+PHOSPHORIC_ACID_HS4 = "2809"  # HS 2002 heading for phosphoric acid (its name is checked against data/clean/hs_names.csv below)
 
 
 # ----------------------------------------------------------------------------
@@ -547,6 +548,13 @@ def main() -> None:
     sen_total_h4 = float(h4["export_value_kusd"].sum())
     detail_chapters = [k for k in dict.fromkeys(list(top5c.index) + list(sen_big.index) + [k for k in top5.index] + ["26", "12"])]
     detail_chapters = [k for k in detail_chapters if k in s23.index][:10]
+    # Heading names: the official HS 2002 names in data/clean/hs_names.csv, shortened with section 3's rule (the part
+    # covering the heading's largest six-digit line in Senegal's exports this year is kept). The typed dictionary this
+    # replaced is described in common.py (fix F-20261126-12).
+    namer = HeadingNamer(LATEST_COMPLETE)
+    acid_name = namer.short_name(PHOSPHORIC_ACID_HS4)
+    if "phosphoric acid" not in acid_name.lower():
+        raise ValueError(f"HS {PHOSPHORIC_ACID_HS4} is named {acid_name!r} in data/clean/hs_names.csv, not phosphoric acid: check the code")
     rows_d = []
     res_d = []
     for k in detail_chapters:
@@ -554,16 +562,36 @@ def main() -> None:
         ch_total = float(ch["export_value_kusd"].sum())
         lead = ch.iloc[0]
         code = lead["hs4"]
+        lead_kusd = float(lead["export_value_kusd"])
+        # The HS6 file that picks the six-digit line must agree with the HS4 file that gives the shares (same BACI cleaner).
+        hs6_total = namer.heading_total_kusd(code)
+        if abs(hs6_total - lead_kusd) > 1e-6 * lead_kusd:
+            raise ValueError(f"HS {code} in {LATEST_COMPLETE}: trade_sen_hs6 sums to {hs6_total} kUSD, trade_world_hs4 has {lead_kusd}")
+        name = namer.short_name(code)
+        lead6, lead6_share = namer.lead_line(code)
         rows_d.append(
             [
                 short_label(k, pg),
                 rca_round(float(s23["rca"].get(k, 0.0))),
                 r1(100 * ch_total / sen_total_h4),
-                f"HS {code} {HS4_NAMES.get(code, '')}".strip(),
-                r1(100 * float(lead["export_value_kusd"]) / ch_total),
+                f"HS {code} {name}",
+                r1(100 * lead_kusd / ch_total),
             ]
         )
-        res_d.append({"hs2": k, "label": short_label(k, pg), "lead_hs4": code, "lead_name": HS4_NAMES.get(code, ""), "lead_share_of_chapter_pct": r1(100 * float(lead["export_value_kusd"]) / ch_total), "chapter_share_pct": r1(100 * ch_total / sen_total_h4)})
+        res_d.append(
+            {
+                "hs2": k,
+                "label": short_label(k, pg),
+                "lead_hs4": code,
+                "lead_name": name,
+                "lead_name_official": namer.full_name(code),
+                "lead_hs6": lead6,
+                "lead_hs6_description": namer.hs6_description(lead6),
+                "lead_hs6_share_of_heading_pct": r1(lead6_share),
+                "lead_share_of_chapter_pct": r1(100 * lead_kusd / ch_total),
+                "chapter_share_pct": r1(100 * ch_total / sen_total_h4),
+            }
+        )
     results["chapter_detail"] = res_d
     # How much of the whole chemicals group is phosphoric acid (takeaway 4.1). HS 28 is almost all phosphoric acid,
     # but the group also holds fertilisers, cosmetics and other chapters, so the group share is smaller.
@@ -576,6 +604,8 @@ def main() -> None:
         "phosphoric_acid_share_of_exports_pct": r1(100 * acid_kusd / sen_total_h4),
         "phosphoric_acid_share_of_chemicals_pct": r1(100 * acid_kusd / chem_kusd),
     }
+    primary_d = [d for d in res_d if grp[d["hs2"]] in PRIMARY_GROUPS or d["hs2"] == "28"][:5]
+    manuf_d = [d for d in res_d if grp[d["hs2"]] == "Manufacturing"]
     write_chart(
         {
             "id": "s4-chapter-detail",
@@ -584,19 +614,36 @@ def main() -> None:
             "type": "table",
             "units": "RCA index and % shares",
             "data": {
-                "columns": ["HS chapter", f"RCA {LATEST_COMPLETE}", "Chapter share of Senegal's exports (%)", "Leading 4-digit heading", "Heading's share of the chapter (%)"],
+                "columns": [
+                    "HS chapter",
+                    f"RCA {LATEST_COMPLETE}",
+                    "Chapter share of Senegal's exports (%)",
+                    "Leading 4-digit heading (official HS 2002 name, shortened as the note explains)",
+                    "Heading's share of the chapter (%)",
+                ],
                 "rows": rows_d,
             },
-            "sources": srcs_rca,
+            "sources": srcs_rca + [src_hs_names()],
             "note": (
                 "For each chapter in Senegal's top five by RCA or by export weight, the four-digit HS 2002 heading with the largest export value and its weight inside the chapter, from the BACI HS4 file. "
-                "Heading names are shortened from the HS wording. This is what the chapter-level RCA actually stands for: for example chapter 28 is almost entirely phosphoric acid, not a broad chemicals industry."
+                "Headings are named with the official heading names from UN Comtrade's HS 2002 classification list and shortened mechanically, "
+                "the same way as the product tables in section 3: text in parentheses and the qualifiers that follow 'whether or not', 'excluding', "
+                "'including', 'not containing' or 'not elsewhere specified' are dropped, and where a heading name has several parts separated by "
+                f"semicolons the part covering the heading's largest six-digit line in Senegal's {LATEST_COMPLETE} exports is kept. "
+                "This is what the chapter-level RCA actually stands for: for example chapter 28 is almost entirely phosphoric acid, not a broad chemicals industry. "
+                + " ".join(
+                    f"Within HS {d['lead_hs4']}, the manufacturing niche, Senegal's largest six-digit line in {LATEST_COMPLETE} is HS {d['lead_hs6']} ({d['lead_hs6_description']})."
+                    for d in manuf_d
+                )
             ),
             "takeaway": (
-                "Each chapter-level advantage is really one or two products: "
-                + ", ".join(f"{d['lead_name']} is {d['lead_share_of_chapter_pct']:.0f}% of chapter {d['hs2']}" for d in [d for d in res_d if grp[d["hs2"]] in PRIMARY_GROUPS or d["hs2"] == "28"][:5])
-                + ". "
-                + " ".join(f"The manufacturing entry, chapter {d['hs2']}, is {d['lead_share_of_chapter_pct']:.0f}% {d['lead_name']}, a niche at {d['chapter_share_pct']}% of exports." for d in res_d if grp[d["hs2"]] == "Manufacturing")
+                "Each chapter-level advantage is really one or two products. "
+                + " ".join(f"HS {d['lead_hs4']} ({d['lead_name']}) is {d['lead_share_of_chapter_pct']:.0f}% of chapter {d['hs2']}." for d in primary_d)
+                + " "
+                + " ".join(
+                    f"The manufacturing entry, chapter {d['hs2']}, is {d['lead_share_of_chapter_pct']:.0f}% HS {d['lead_hs4']} ({d['lead_name']}), a niche at {d['chapter_share_pct']}% of exports."
+                    for d in manuf_d
+                )
             ),
             "rubric_rows": ["4.1", "4.4"],
             "script": SCRIPT,
