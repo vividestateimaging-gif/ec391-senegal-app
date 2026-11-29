@@ -473,6 +473,10 @@ code {
 .page-toc:has(> .page-toc-fold) {
   padding: 0 14px;
 }
+/* The bar under the header lists the same parts on a phone, so the folded copy in the page gives way to it (it stays in the page). */
+:root:has(.section-bar) .page-toc:has(> .page-toc-fold) {
+  display: none;
+}
 .page-toc-fold > summary {
   display: flex;
   align-items: center;
