@@ -1,57 +1,70 @@
-# Needs you (updated Sun Nov 29, 02:33)
+# Needs you (updated Sun Nov 29, 07:33)
 
-**Live site: https://ec391-senegal-app.vercel.app** Fix round 2 of 3 is finished. All 12 of its tasks are done. The three checkers run next round.
+**Live site: https://ec391-senegal-app.vercel.app** The three checkers finished the round 2 re-check. The site is close to clean. Fix round 3 of 3 (the last one) is queued with three small tasks.
 
 ## Done this round (no action needed)
-- **Section 6 opens with inflows.** The FDI page now starts with the inflows answer and chart. The rank rule is stated in two sentences before the first rank. The 26-row exclusion table moved to the end, right after the rank table. Nothing was cut.
-- **Wide tables fit on a laptop.** At 1440 px all three clipped tables now show every column. On phones they still scroll sideways with the hint. All 191 tables on the site fit at 1440.
-- **Section 4 product names come from the data file.** The typed list of product names is gone. Names now match section 3 exactly. One typed name was wrong: HS 6704 said "articles of human hair", but 98% of Senegal's exports there are hairpieces of synthetic material. The page now says so.
+- **Numbers: 0 wrong.** The number checker re-derived 3,693 numbers from the raw files with its own code. All match, with none untraceable. This time it covered the peer columns, product mixes, heatmaps and the gravity regressions too. All 621 chart sources match the manifest. 19 of 20 headline numbers match the live World Bank, IMF and TI sites today.
+- **Claims: 0 wrong.** 136 claims checked, 121 supported. Two are unsupported, and both come from one finding: the ECOWAS exit date is right, but the site credits it to the BCEAO and no saved quote shows the BCEAO saying it.
+- **Grade: 90.0 of 100** on the 80% the grader can see. That reaches the 90 target. Data 22.5 of 25, depth 31.5 of 35, case study and generalities 18.0 of 20.
+
+## Fix round 3 (queued, runs next)
+- **F-20261129-1.** Settle where the ECOWAS exit date comes from. The agent will search the BCEAO chronology PDF. If the date is not there, the site will credit the ECOWAS statement and mark it pending clearance. It also looks for quotes behind two other facts, and puts numbers in one section 7 takeaway.
+- **F-20261129-2.** Section 9 fixes:
+  - It now says gas exports began in 2025, not 2024.
+  - It names the years in the services sentence.
+  - It finds a quote for the 10% fund share or drops that figure.
+  - It explains why the 2025 growth rank differs from section 2.
+- **F-20261129-3.** Section 3 fixes. It names the years behind the import-gap comparison. It adds one sentence on why there are two "manufactures" shares.
+- Next round runs the design audit (D-AUDIT) with F-20261129-1 and -2. F-20261129-3 follows the round after, since at most 3 agents run at once. Then the checkers re-check one last time, and I write the Gate 3 questions.
 
 ## Do this first
-- **Redeploy the site now, before the checkers run.** The live site is still the Nov 21 build. In Terminal, from the repo folder, run `vercel deploy --prod --yes`. Then the checkers can test the live site.
-- **Stop a leftover preview server.** A screenshot server from this round is still running on port 4311. Neither the agent nor I could stop it. Run `kill 3519`, or let it stop by itself after 2 hours.
-- **Write "Our take" on the AI-check candidates.** This is worth about +2, the biggest single gain left. The Prompt Log page still says "No entries yet". Pick the 8 to 12 clearest from `reviews/ai-checks/` and put your takes in `inbox/ai-checks-our-take.md` with the candidate id on each. Good ones:
-  - `F-20261126-12.md`: an AI typed the wig product name from memory, and it was wrong (synthetic, not human hair).
+- **Write "Our take" on the AI-check candidates.** The grader's top fix, worth about +1.5. The Prompt Log page still says "No entries yet" under AI checks. Pick 10 to 15 from `reviews/ai-checks/` and put your takes in `inbox/ai-checks-our-take.md` with the file name on each. Good ones:
+  - `F-20261126-12.md`: an AI typed the wig product name from memory, and it was wrong.
   - `F-20261126-5.md`: the Mauritania withdrawal date was typed from memory, in two places.
-  - `F-20261126-9.md`: the Dutch disease naming story had no source, and the crude buyer shares mixed value and volume.
-  - `F-20261126-7.md`: a cleaner rounded a number, then the chart rounded it again.
-  - `F-20261126-2.md`: a script took the Doing Business date from the wrong file.
-  - `F-20261126-6.md`: section 4 said trade costs explain the gap without testing it, and the test shows the link is loose.
+  - `F-20261126-9.md`: the Dutch disease naming story had no source.
+  - `T5.3-r3.md`: the same 2025 growth rate shows two different world ranks on two pages.
+  - `T5.1-r3.md`: the checker's own first pass flagged about 40 false mismatches before it traced them to its own reading of the files.
+- **Redeploy after fix round 3.** The live site is the Nov 28 21:42 build. It is missing the last three round 2 fixes and the coming round 3 fixes. Run `vercel deploy --prod --yes` from the repo folder once round 3 is done.
 - **Install poppler and rerun one builder (task F-20261125-10).** The site already says the WAEMU origin rule is 30%. One clean data file still says 40%. From the repo folder, one command at a time:
   1. `brew install poppler`
   2. `pdftotext -f 36 -l 36 data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf - | grep -c "community value added of 30% or more"` should print 1. If it prints 0, stop and say so in an inbox note.
   3. `.venv/bin/python -I scripts/t15_policy/build_blocs_facts.py .`
-  4. `git diff --stat data/clean/` should list only `policy_case_facts.csv`. If anything else changed, run `git checkout -- data/clean/` and say so in an inbox note.
+  4. `git diff --stat data/clean/` should list only `policy_case_facts.csv`. If F-20261129-1 has added a BCEAO quote by then, `policy_blocs.csv` may change too. Anything else changed: run `git checkout -- data/clean/` and say so in an inbox note.
   5. Write "ran the blocs builder" in an inbox note.
 
-## Decisions for you (reply in `inbox/`)
-- **Long product names on the section 4 page (new).** Four sentences now use full official names so they match section 3, for example "HS 2523 (Portland cement, aluminous cement, slag cement, supersulphate cement and similar hydraulic cements)". Say "keep the official names" or "use short names in page text".
-- **"Wigs" in section 4 (new).** D13 and the heading "Why wigs top the list" say wigs. The data say hairpieces of synthetic material, other than complete wigs. Say "keep wigs" or "say hairpieces".
-- **Typed chapter labels in section 4 (new).** The two-digit chapter labels in 8 section 4 charts are still typed into the code. Say "fix them too" or "leave them".
-- **Section 7 peer tariff years.** The peers' years now read "(2024 imports)" and not just "(2024)". Say "keep it" or "revert that sentence".
-- **The 2024 change of government in section 1 (about +1).** The grader wants the profile to say a new president took office in April 2024 and the new government ordered the February 2025 Court of Auditors report. G1.10 and D9 keep this off for now. Say "add the change of government" or "keep G1.10 strict".
-- **Doing Business quote.** The quote on s2-doing-business is exact, but on the World Bank page it opens the sentence about pausing the report, not the one about stopping it. Say "reword the quote" or "leave it".
-- **Section 9 GDP exception.** D2 lets section 9 use IMF, World Bank or BCEAO GDP for debt and the current account. Section 9 also puts revenue, the fiscal balance, exports and net FDI over IMF GDP. Say "widen D2" or "switch them to WDI GDP".
-- **File paths in chart text.** About 20 notes in 13 charts show paths like `config/peers.json`. Say "plain words everywhere" or "leave the notes".
-- **Ghana 2024 flag reach.** The new rule also flags Ghana's 2024 exports and one 2024 manufactures point, not only its imports. Say "keep it" or "imports only".
-- **Internal ids on the Methods page.** Its data dictionary shows manifest notes with task ids. Say "clean the manifest too" or "leave it".
-- **Fishing and services in the FDI motive grouping (D8).** Say "use the suggestion" (fishing as resource-seeking) or give your own.
+## Quick checks only you can do
+- **Five lecture numbers on the gravity page.** Check them against Ramondo's slide 8 and Feyrer's slide 27. No data file holds them.
+- **HDI 0.530, rank 169 of 193.** Confirm it on hdr.undp.org. The checker's tool could not load that page.
 
-## Coming up (no action needed)
-Next round: the three checkers re-check the site (numbers, claims, and the grade). They run on their own, with no builder agents alongside. After them, the design audit (D-AUDIT) starts.
+## Decisions for you (reply in `inbox/`)
+- **New: optional grade extras.** The grader suggests these:
+  - Add Ghana (oil since 2010, floating currency) as a comparison case in the Dutch disease test. About +1.
+  - Add an OEC complexity rank and a remoteness term in gravity. About +0.5.
+  - Say "add Ghana", "add both" or "skip".
+- **New: file names in section 1 chart notes.** Two notes name internal files a reader cannot open. Say "plain words" or "leave them".
+- **Long product names on the section 4 page.** Say "keep the official names" or "use short names in page text".
+- **"Wigs" in section 4.** The data say synthetic hairpieces. Say "keep wigs" or "say hairpieces".
+- **Typed chapter labels in section 4.** 8 charts still have typed two-digit chapter labels. Say "fix them too" or "leave them".
+- **Section 7 peer tariff years.** They read "(2024 imports)". Say "keep it" or "revert that sentence".
+- **The 2024 change of government in section 1 (about +1).** G1.10 and D9 keep it off. Say "add the change of government" or "keep G1.10 strict".
+- **Doing Business quote placement.** Say "reword the quote" or "leave it".
+- **Section 9 GDP exception.** Revenue, the fiscal balance, exports and net FDI also use IMF GDP. Say "widen D2" or "switch them to WDI GDP".
+- **File paths in chart text.** About 20 notes in 13 charts show paths. Say "plain words everywhere" or "leave the notes".
+- **Ghana 2024 flag reach.** Say "keep it" or "imports only".
+- **Internal ids on the Methods page.** Say "clean the manifest too" or "leave it".
+- **Fishing and services in the FDI motive grouping (D8).** Say "use the suggestion" or give your own.
 
 ## Only you can do these (they hold grade points)
-- **Close the three clearance questions with Ramondo** (poverty line, CEPII distances, official ECOWAS, AU and USTR texts). Or tell me to use the fallbacks for good. Worth about +1.
-- **Fill or settle `prompt-log/OTHER-TOOLS.md`** so the Prompt Log page stops saying "No entries yet".
-- **Optional: the BCEAO 2023 Senegal report.** It is only behind a WeTransfer link: https://we.tl/t-0u0WyTcq7O. If it opens in your browser, save the PDF untouched as `data/raw/bceao/fdi_sector/bceao_bdp_peg_senegal_2023.pdf` and say so in an inbox note.
-- **Check two things on a phone after the redeploy.** The new section 4 chart has long legend names that may get cut off. The wide tables should still scroll sideways with the hint.
+- **Close the three clearance questions with Ramondo** (poverty line, CEPII distances, official ECOWAS, AU and USTR texts), or tell me to use the fallbacks for good. Worth about +1. When you write to her, also mention that the site cites IMF press releases, IMF country reports and World Bank country documents. These come from approved providers, but the Approved list names datasets.
+- **Fill or settle `prompt-log/OTHER-TOOLS.md`** so the Prompt Log page stops saying "No entries yet" there too.
+- **Optional: the BCEAO 2023 Senegal report.** It is only behind a WeTransfer link: https://we.tl/t-0u0WyTcq7O. If it opens, save the PDF untouched as `data/raw/bceao/fdi_sector/bceao_bdp_peg_senegal_2023.pdf` and say so in an inbox note.
 
 ## Still open from earlier
 - **Confirm three class dates.** Institutions Nov 10, tariffs Nov 17, and WTO rules and non-tariff barriers Nov 19 (could be Nov 24). Details are in `reviews/wave6/T6.0.md`.
 - **Repository access for Ramondo.** The Methods page and every chart link to a private repo. Make it public or give her access before you submit.
 - **Did the Ramondo email go out?** `SOURCES.md` says she was asked on Nov 8, but the `WORKFLOW.md` status board still says "Ready to send".
-- **Design changes to confirm.** The RCA color bar runs from 0 to 5 with gray at 1. The gravity heading comes from the page text. "The sources disagree" shows as a box. Wide tables now widen on a laptop and scroll on a phone.
-- **Approval prompts in queue rounds.** Nobody can answer them during a round. This round the guard blocked a file read that used brace expansion, a `ps` check and a `kill`. Nothing was lost. Allowing `.venv/bin/python` scripts, `git status`, `git diff`, `ps`, `kill`, `vercel deploy` and `npm --prefix app run build` in `.claude/settings.json` would help.
+- **Leftover preview server.** If port 4311 is still in use, run `kill 3519`.
+- **Approval prompts in queue rounds.** Nobody can answer them during a round. This round the guard blocked two of my commands, both shell commands that chained steps. I used simpler commands and nothing was lost. Allowing `git status`, `git diff`, `ls` and `.venv/bin/python` scripts in `.claude/settings.json` would help.
 
 ## When replies arrive
 - Ramondo's answer: paste it into `inbox/ramondo-reply.md`.

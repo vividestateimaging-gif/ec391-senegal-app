@@ -927,3 +927,35 @@
   - Orchestrator checks: validator 144/144, find_internal_ids clean, check_content s4 s6 clean, check_cited_numbers s4 364/0 and s6 337/0, npm run build passes, no em dashes or semicolons added in content or chart text, every change inside its task's paths.
   - No new fix tasks. 5 AI-check candidates (1 from -10, 2 from -11, 2 from -12). Three new decisions for Cayden in NEEDS-YOU (long official names on the s4 page, "wigs" vs hairpieces, typed HS2 chapter labels). Blocked by the permission guard: one file read with brace expansion (used Read instead), ps on the preview server. Prompt-log hook logged all three prompts, no errors.
   - Fix round 2 complete. Next round: T5.1, T5.2, T5.3 (checkers only, no builders). D-AUDIT is also ready but waits a round so it does not share one with the checkers. Cayden asked to redeploy first.
+    - **Section 4 product names (F-20261126-12):** the product names typed into the code are gone, and names now come from the data file, matching section 3. One typed name was wrong: HS 6704 said "articles of human hair", but 98% of Senegal's exports there are synthetic hairpieces. The page now says so.
+    
+    **My checks:** all 144 charts pass the validator and the app builds. The content checks on sections 4 and 6 are clean, with every number found in a cited chart. No internal ids turned up, and no em dashes or semicolons were added. Each agent changed only the files its task allowed. The agents logged 5 new AI-check candidates, and I added no new fix tasks.
+    
+    **What needs you** (all in `queue/NEEDS-YOU.md`):
+    1. **Redeploy before the next round** with `vercel deploy --prod --yes`. The live site is still the Nov 21 build, and the checkers run next.
+    2. **Stop a leftover screenshot server** with `kill 3519`. Neither the agent nor I was allowed to stop it. It shuts down by itself after 2 hours.
+    3. **Three new section 4 decisions:**
+       - Four page sentences now use long official product names, for example the full Portland cement heading. Keep them or switch to short names?
+       - Keep "wigs" or say "hairpieces"?
+       - The chapter labels in 8 section 4 charts are still typed into the code. Fix them too, or leave them?
+    
+    **Blocked:** the permission guard stopped three commands: a file read that used brace expansion (I used the Read tool instead), a process check on the leftover server, and the agent's attempt to stop it. Nothing was lost apart from that server still running. The prompt-log hook logged all three agent prompts with no errors.
+    
+    **Next round:** the three checkers (numbers, claims, grade) run on their own, with no builder agents alongside. The design audit is also ready, but it waits a round so it doesn't share one with the checkers.
+- 03:05 usage limit, sleeping 30 min
+- 03:35 round 1 started
+    The prompt log gained 77 lines. That covers this round's prompt and the three checker prompts, with no hook errors. I'll wait for the checkers to finish.
+    
+    The grader has written its report but is still finishing a background screenshot job. I'll wait for all three checkers to complete.
+    
+    You've hit your session limit · resets 7:30am (America/Los_Angeles)
+- 03:56 usage limit, sleeping 216 min
+- 07:32 round 1 started
+- 08:40 round (orchestrator log). Inbox empty. Recovered T5.1, T5.2, T5.3 (left running by the 03:35 round, cut off by the usage limit at 03:56): reset to todo, resume from progress file, relaunched as attempt 2 each (checkers only, no builders). Queue updates from reviews/fix/scratch/orchestrator/round_20261129_0733_start.py and _end.py.
+  - T5.1: done. reviews/verify-report.md: 3,693 numbers (15,102 points), 3,686 match, 0 mismatch, 0 untraceable, 7 not re-derived (5 lecture numbers, ANSD monthly series spot-checked, AfCFTA depth score). Peer columns, product mixes, heatmaps and gravity regressions all re-derived this time. 621 of 621 citations match the manifest. 19 of 20 headline numbers match the live sites (UNDP would not load). Two sentences with right numbers but hidden years (s3 import-gap window, s9 services).
+  - T5.2: done. reviews/claims-report.md: 136 claims, 121 supported, 0 wrong, 2 unsupported (one finding: ECOWAS exit date credited to the BCEAO with no saved quote), 1 imprecise (s9 "oil and gas exporter in 2024"), 3 cited facts with no recorded quote.
+  - T5.3: done. reviews/grade-report.md: 72.0 of 80 visible = 90.0 of 100 (data 22.5, depth 31.5, case and generalities 18.0). Target met. Resumed step 9 re-ran screenshots for all 12 routes: 149 chart cards ready, 0 errors.
+  - Checker guard: git status outside reviews/ showed only prompt-log, queue/queue.json, queue/run-log.md (orchestrator) and a timestamp line in queue/STATUS.md (status script). Nothing to restore. Validator 144/144.
+  - T5.4 fix loop: 2 unsupported claims count as failed claims, so fix round 3 (the last) started. New fix tasks F-20261129-1 (ECOWAS exit source, two missing quotes, s7-integration-stages takeaway, section-analyst opus), F-20261129-2 (s9 gas year, services years, 10% fund quote, growth rank note, case-study-lead fable), F-20261129-3 (s3 import-gap years, two manufactures definitions, section-analyst fable). T5.1 to T5.3 back to todo (attempts 0, fresh r4 progress files) and now depend on them. Grader fixes 2 to 4 (page length, Ghana comparison, ECI and remoteness) not queued: page length is the design track, the other two are in NEEDS-YOU as optional.
+  - 8 AI-check candidates this round (T5.1-r3 3, T5.2-r3 2, T5.3-r3 3). Blocked by the permission guard: two chained shell commands (used simple ones instead). Prompt-log hook logged all four prompts, no errors.
+  - Next round: D-AUDIT, F-20261129-1, F-20261129-2. F-20261129-3 the round after.

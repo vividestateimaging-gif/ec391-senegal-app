@@ -1,0 +1,433 @@
+section,where,item,shown,derived,raw_file,status,note,points
+s6,s6-inflows-gdp,Senegal,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inflows-gdp,"Senegal, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inflows-gdp,Côte d'Ivoire,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inflows-gdp,"Côte d'Ivoire, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inflows-gdp,Ghana,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inflows-gdp,"Ghana, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inflows-gdp,Mali,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inflows-gdp,"Mali, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inflows-gdp,Benin,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inflows-gdp,"Benin, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inflows-gdp,Burkina Faso,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inflows-gdp,"Burkina Faso, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inflows-gdp,Guinea-Bissau,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inflows-gdp,"Guinea-Bissau, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inflows-gdp,Niger,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inflows-gdp,"Niger, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inflows-gdp,Togo,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inflows-gdp,"Togo, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inflows-gdp,Cabo Verde,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inflows-gdp,"Cabo Verde, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inflows-gdp,The Gambia,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inflows-gdp,"The Gambia, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inflows-gdp,Guinea,series n=20,20/20 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,20/20 points match,20
+s6,s6-inflows-gdp,"Guinea, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inflows-gdp,Liberia,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inflows-gdp,"Liberia, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inflows-gdp,Nigeria,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inflows-gdp,"Nigeria, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inflows-gdp,Sierra Leone,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inflows-gdp,"Sierra Leone, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inflows-gdp,Sub-Saharan Africa (sum of economies),series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inflows-gdp,"Sub-Saharan Africa (sum of economies), 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inflows-gdp,2025 drawn as separate preliminary series (DECISIONS G1.4),yes,True,chart JSON,match,,1
+s6,s6-inward-stock-gdp,Senegal,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inward-stock-gdp,"Senegal, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inward-stock-gdp,Côte d'Ivoire,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inward-stock-gdp,"Côte d'Ivoire, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inward-stock-gdp,Ghana,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inward-stock-gdp,"Ghana, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inward-stock-gdp,Mali,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inward-stock-gdp,"Mali, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inward-stock-gdp,Benin,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inward-stock-gdp,"Benin, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inward-stock-gdp,Burkina Faso,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inward-stock-gdp,"Burkina Faso, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inward-stock-gdp,Guinea-Bissau,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inward-stock-gdp,"Guinea-Bissau, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inward-stock-gdp,Niger,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inward-stock-gdp,"Niger, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inward-stock-gdp,Togo,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inward-stock-gdp,"Togo, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inward-stock-gdp,Cabo Verde,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inward-stock-gdp,"Cabo Verde, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inward-stock-gdp,The Gambia,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inward-stock-gdp,"The Gambia, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inward-stock-gdp,Guinea,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inward-stock-gdp,"Guinea, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inward-stock-gdp,Liberia,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inward-stock-gdp,"Liberia, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inward-stock-gdp,Nigeria,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inward-stock-gdp,"Nigeria, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inward-stock-gdp,Sierra Leone,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inward-stock-gdp,"Sierra Leone, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inward-stock-gdp,Sub-Saharan Africa (sum of economies),series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-inward-stock-gdp,"Sub-Saharan Africa (sum of economies), 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outward-stock-gdp,Senegal,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outward-stock-gdp,"Senegal, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outward-stock-gdp,Côte d'Ivoire,series n=21,21/21 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s6,s6-outward-stock-gdp,"Côte d'Ivoire, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outward-stock-gdp,Ghana,series n=18,18/18 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,18/18 points match,18
+s6,s6-outward-stock-gdp,"Ghana, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outward-stock-gdp,Mali,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outward-stock-gdp,"Mali, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outward-stock-gdp,Benin,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outward-stock-gdp,"Benin, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outward-stock-gdp,Burkina Faso,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outward-stock-gdp,"Burkina Faso, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outward-stock-gdp,Guinea-Bissau,series n=18,18/18 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,18/18 points match,18
+s6,s6-outward-stock-gdp,"Guinea-Bissau, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outward-stock-gdp,Niger,series n=21,21/21 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s6,s6-outward-stock-gdp,"Niger, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outward-stock-gdp,Togo,series n=18,18/18 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,18/18 points match,18
+s6,s6-outward-stock-gdp,"Togo, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outward-stock-gdp,Cabo Verde,series n=16,16/16 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,16/16 points match,16
+s6,s6-outward-stock-gdp,"Cabo Verde, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outward-stock-gdp,The Gambia,series n=5,5/5 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,5/5 points match,5
+s6,s6-outward-stock-gdp,"The Gambia, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outward-stock-gdp,Guinea,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outward-stock-gdp,"Guinea, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outward-stock-gdp,Liberia,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outward-stock-gdp,"Liberia, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outward-stock-gdp,Nigeria,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outward-stock-gdp,"Nigeria, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outward-stock-gdp,Sub-Saharan Africa (sum of economies),series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outward-stock-gdp,"Sub-Saharan Africa (sum of economies), 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outflows-gdp,Senegal,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outflows-gdp,"Senegal, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outflows-gdp,Côte d'Ivoire,series n=18,18/18 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,18/18 points match,18
+s6,s6-outflows-gdp,"Côte d'Ivoire, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outflows-gdp,Ghana,series n=18,18/18 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,18/18 points match,18
+s6,s6-outflows-gdp,"Ghana, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outflows-gdp,Mali,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outflows-gdp,"Mali, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outflows-gdp,Benin,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outflows-gdp,"Benin, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outflows-gdp,Burkina Faso,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outflows-gdp,"Burkina Faso, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outflows-gdp,Guinea-Bissau,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outflows-gdp,"Guinea-Bissau, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outflows-gdp,Niger,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outflows-gdp,"Niger, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outflows-gdp,Togo,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outflows-gdp,"Togo, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outflows-gdp,Cabo Verde,series n=18,18/18 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,18/18 points match,18
+s6,s6-outflows-gdp,"Cabo Verde, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outflows-gdp,The Gambia,series n=13,13/13 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,13/13 points match,13
+s6,s6-outflows-gdp,"The Gambia, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outflows-gdp,Guinea,series n=17,17/17 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,17/17 points match,17
+s6,s6-outflows-gdp,"Guinea, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outflows-gdp,Liberia,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outflows-gdp,"Liberia, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outflows-gdp,Nigeria,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outflows-gdp,"Nigeria, 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-outflows-gdp,Sierra Leone,series n=1,1/1 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,1/1 points match,1
+s6,s6-outflows-gdp,Sub-Saharan Africa (sum of economies),series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,22/22 points match,22
+s6,s6-outflows-gdp,"Sub-Saharan Africa (sum of economies), 2025 preliminary",series n=2,2/2 equal,data/raw/unctadstat/US_FdiFlowsStock.csv + data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,2/2 points match,2
+s6,s6-inflows-gdp note,SSA economies with inflow and GDP 2024,45,45,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-inflows-gdp note,SSA economies with inflow and GDP 2025,45,45,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.1 / home,SEN inflows avg 2003-2014 % GDP,1.6,1.576102,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.1 / home,SEN inflows avg 2015-2024 % GDP,6.9,6.91991,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.1 / home,SSA inflows avg 2015-2024 % GDP,1.9,1.887714,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.1 / home,SEN peak 2023,15.6,15.604461,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.1,Peak year,2023,2023,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.1 / home,SEN 2024,10.3,10.316044,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.1,CIV avg 2015-2024,1.7,1.666567,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.1,GHA avg 2015-2024,4.0,3.973159,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.1,MLI avg 2015-2024,2.8,2.761511,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.1 / home,SEN 2025 preliminary % GDP,0.1,0.098839,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.1,SEN avg 2016-2025 % GDP,6.7,6.699599,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-inflows-usd,final,series n=22,22/22 equal,data/raw/unctadstat/US_FdiFlowsStock.csv,match,22/22 points match,22
+s6,s6-inflows-usd,2025 prelim,series n=1,1/1 equal,data/raw/unctadstat/US_FdiFlowsStock.csv,match,1/1 points match,1
+s6,s6.md 6.1 / s6-inflows-usd,SEN inflows 2003 USD m,52.5,52.495,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.1 / s6-inflows-usd,SEN inflows 2023 USD m,4790.0,4789.997,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.1 / s6-inflows-usd,SEN inflows 2024 USD m,3318.7,3318.671,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.1 / s6-inflows-usd,SEN inflows 2025 USD m,36.6,36.577,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.1,Fall 2023->2024 %,31,30.716637,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-inflows-usd note,WDI BoP 2025 USD m (= UNCTAD 36.6),36.6,36.576601,data/raw/wdi/BX.KLT.DINV.CD.WD/API_BX.KLT.DINV.CD.WD_DS2_en_csv_v2_7715.csv,match,,1
+s6,s6-inflows-gdp note / s6.md,"UNCTAD vs WDI BoP differ 2003-2011, max in 2005 = 123.4 m","2005, 123.4","2005, 123.4",data/raw/unctadstat/US_FdiFlowsStock.csv + WDI,match,,1
+s6,s6-inflows-gdp note,UNCTAD and WDI agree within 0.1% in 2012-2025,< 0.1%,max 0.0056%,data/raw/unctadstat/US_FdiFlowsStock.csv + WDI,match,,1
+s6,s6-inflows-gdp note / s6.md,UNCTAD published % GDP differs >= 0.05 in 2019-2024,2019-2024,"2019,2020,2021,2022,2023,2024",data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-inflows-gdp note / s6.md,UNCTAD published % GDP 2023,13.7,13.66572,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-inward-stock-gdp note,UNCTAD published stock % GDP differs >= 0.05 in 2019-2025,2019-2025,"2019,2020,2021,2022,2023,2024,2025",data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-outward-stock-gdp note,UNCTAD published outward stock % GDP differs >= 0.05 in 2019-2025,2019-2025,"2019,2020,2021,2022,2023,2024,2025",data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-outflows-gdp note,UNCTAD published outflows % GDP within 0.05 every year,none >= 0.05,none,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.2,Inward stock 2024 % GDP,64.1,64.129961,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.2,Inward stock 2015 % GDP,19.3,19.303145,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.2,SSA inward stock 2024 % GDP,37.9,37.936373,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md data note,UNCTAD inward stock 2022 USD m,13184.3,13184.347,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.6,Outward stock 2024 USD m,1110.9,1110.91,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.7,Outward stock 2024 % GDP,3.5,3.453249,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-outward-stock-gdp note,UNCTAD outward stock 2022 USD m,990.9,990.851,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.7,Outflows avg 2015-2024 % GDP,0.36,0.360419,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.7,SSA outflows avg 2015-2024 % GDP,0.32,0.320185,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.7,Outflows 2024 USD m,81.0,81.05,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6.md 6.7,Outflows 2024 / inflows 2024 %,2.4,2.442243,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP",SEN value,10.3,10.316044,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP","world, our rule",8 of 144,8 of 144,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP","SSA, our rule",4 of 40,4 of 40,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP","world, all",20 of 192,20 of 192,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP","SSA, all",4 of 45,4 of 45,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP (peak year)",SEN value,15.6,15.604461,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP (peak year)","world, our rule",3 of 145,3 of 145,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP (peak year)","SSA, our rule",2 of 41,2 of 41,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP (peak year)","world, all",9 of 193,9 of 193,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP (peak year)","SSA, all",2 of 46,2 of 46,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP (2025 preliminary)",SEN value,0.1,0.098839,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP (2025 preliminary)","world, our rule",127 of 142,127 of 142,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP (2025 preliminary)","SSA, our rule",36 of 40,36 of 40,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP (2025 preliminary)","world, all",163 of 182,163 of 182,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP (2025 preliminary)","SSA, all",41 of 45,41 of 45,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP, average without the preliminary year",SEN value,6.9,6.91991,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP, average without the preliminary year","world, our rule",8 of 143,8 of 143,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP, average without the preliminary year","SSA, our rule",3 of 40,3 of 40,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP, average without the preliminary year","world, all",24 of 189,24 of 189,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP, average without the preliminary year","SSA, all",5 of 45,5 of 45,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP, average including preliminary 2025",SEN value,6.7,6.699599,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP, average including preliminary 2025","world, our rule",11 of 141,11 of 141,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP, average including preliminary 2025","SSA, our rule",5 of 40,5 of 40,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP, average including preliminary 2025","world, all",25 of 180,25 of 180,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI inflows, % of GDP, average including preliminary 2025","SSA, all",7 of 45,7 of 45,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table Inward FDI stock, % of GDP",SEN value,64.1,64.129961,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table Inward FDI stock, % of GDP","world, our rule",35 of 144,35 of 144,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table Inward FDI stock, % of GDP","SSA, our rule",10 of 41,10 of 41,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table Inward FDI stock, % of GDP","world, all",66 of 191,66 of 191,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table Inward FDI stock, % of GDP","SSA, all",13 of 46,13 of 46,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table Outward FDI stock, % of GDP",SEN value,3.5,3.453249,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table Outward FDI stock, % of GDP","world, our rule",86 of 129,86 of 129,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table Outward FDI stock, % of GDP","SSA, our rule",12 of 32,12 of 32,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table Outward FDI stock, % of GDP","world, all",116 of 168,116 of 168,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table Outward FDI stock, % of GDP","SSA, all",14 of 35,14 of 35,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI outflows, % of GDP, average",SEN value,0.36,0.360419,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI outflows, % of GDP, average","world, our rule",71 of 124,71 of 124,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI outflows, % of GDP, average","SSA, our rule",11 of 31,11 of 31,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI outflows, % of GDP, average","world, all",91 of 161,91 of 161,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,"s6-rank-table FDI outflows, % of GDP, average","SSA, all",12 of 35,12 of 35,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-outflows-gdp note / s6.md,"Outflows 2024 world, our rule",81 of 131,81 of 131,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-outflows-gdp note / s6.md,"Outflows 2024 SSA, our rule",17 of 35,17 of 35,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-inflows-gdp rank field,world,8 of 144,8 of 144,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-inflows-gdp rank field,SSA,4 of 40,4 of 40,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-inward-stock-gdp rank field,world,35 of 144,35 of 144,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-inward-stock-gdp rank field,SSA,10 of 41,10 of 41,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-outward-stock-gdp rank field,world,86 of 129,86 of 129,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-outward-stock-gdp rank field,SSA,12 of 32,12 of 32,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-outflows-gdp rank field,world,71 of 124,71 of 124,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-outflows-gdp rank field,SSA,11 of 31,11 of 31,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-rank-table note / s6.md,2024 economies with data,192,192,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-rank-table note / s6.md,removed for population,41,41,data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-rank-table note / s6.md,removed as named hubs (not under the population cut),7,7,data/raw/unctadstat/US_FdiFlowsStock.csv,match,"CHE,CYP,HKG,IRL,MUS,NLD,SGP",1
+s6,s6-rank-exclusions takeaway / s6.md,Economies above SEN removed by the rule (2024),12,12,data/raw/unctadstat/US_FdiFlowsStock.csv,match,"ATG,CYM,GRD,GUY,HKG,LUX,MDV,MLT,PLW,SGP,SUR,VCT",1
+s6,s6-rank-exclusions takeaway,"Removed above SEN include CYM, GUY, HKG, LUX","CYM, GUY, HKG, LUX","CYM,GUY,HKG,LUX",data/raw/unctadstat/US_FdiFlowsStock.csv,match,,1
+s6,s6-rank-exclusions note,Named centres also under the population cut (any data),15,15,data/raw/wdi/SP.POP.TOTL/API_SP.POP.TOTL_DS2_en_csv_v2_5254.csv,match,WB economies among the 24 with 2024 population < 1m; AIA and MSR are not WB economies and have no WDI population,1
+s6,s6-rank-exclusions,Table lists 24 named centres + GBR kept,"24 left out, GBR kept","24 left out, GBR kept",chart,match,,1
+s6,s6 BCEAO 2024 annex,"Rows used: debt 1,694,593.4; equity 259,953.7; reinvested 57,713.7 (million CFA, 2024)",found,"True, True, True",data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf (annex PDF p.56-57),match,,1
+s6,s6 BCEAO 2024 annex,"equity + reinvested + debt = total 2,012,260.8",2012260.8,2012260.8,data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf (annex PDF p.56-57),match,,1
+s6,s6-inflows-by-instrument note,WDI rate 2024 CFA per USD,606.35,606.345298,data/raw/wdi/PA.NUS.FCRF/API_PA.NUS.FCRF_DS2_en_csv_v2_3350.csv,match,,1
+s6,s6-inflows-by-instrument,New equity,series n=22,22/22 equal,data/raw/imf/imf_bop_di_flows.csv + data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf (annex PDF p.56-57),match,22/22 points match,22
+s6,s6-inflows-by-instrument,Reinvested earnings,series n=22,22/22 equal,data/raw/imf/imf_bop_di_flows.csv + data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf (annex PDF p.56-57),match,22/22 points match,22
+s6,s6-inflows-by-instrument,Intercompany debt,series n=22,22/22 equal,data/raw/imf/imf_bop_di_flows.csv + data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf (annex PDF p.56-57),match,22/22 points match,22
+s6,s6-inflows-by-instrument note,BCEAO 2023 total converted,4790.0,4789.996697,data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf (annex PDF p.56-57),match,,1
+s6,s6-inflows-by-instrument note,IMF 2023 total,4790.0,4789.996739,data/raw/imf/imf_bop_di_flows.csv,match,,1
+s6,s6.md 6.1 / takeaway,Debt share of inflows 2003-2014 (sum/sum),3.8,3.763152,data/raw/imf/imf_bop_di_flows.csv,match,,1
+s6,s6.md 6.1 / home,Debt more than half of inflows every year 2019-2024,all > 50,"2019:61.1, 2020:82.7, 2021:84.2, 2022:85.4, 2023:88.2, 2024:84.2",data/raw/imf/imf_bop_di_flows.csv,match,,1
+s6,s6.md 6.1 / home,Debt share 2023,88.2,88.180911,data/raw/imf/imf_bop_di_flows.csv,match,,1
+s6,s6.md 6.1,Debt share 2024,84.2,84.213408,data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf (annex PDF p.56-57),match,,1
+s6,s6.md 6.1,Debt 2019-2023 bn USD,11.1,11.080876,data/raw/imf/imf_bop_di_flows.csv,match,,1
+s6,s6.md 6.1,New equity 2019-2023 bn USD,1.6,1.59275,data/raw/imf/imf_bop_di_flows.csv,match,,1
+s6,s6-flows-by-sector note,Debt inflows 2024 USD m at WDI rate,2794.8,2794.766294,data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf (annex PDF p.56-57),match,,1
+s6,"s6 BCEAO 2024 annex (positions, PDF p.64)","Rows used: debt 7,253,516.4 / 8,948,109.8; equity 2,870,384.1 / 3,188,051.5",found,"True, True",data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf,match,,1
+s6,s6-debt-share-stock,Senegal,series n=22,22/22 equal,data/raw/imf/imf_iip_di_positions.csv + DIP + BCEAO annex,match,22/22 points match,22
+s6,s6-debt-share-stock,Côte d'Ivoire,series n=8,8/8 equal,data/raw/imf/imf_iip_di_positions.csv + DIP + BCEAO annex,match,8/8 points match,8
+s6,s6-debt-share-stock,Ghana,series n=20,20/20 equal,data/raw/imf/imf_iip_di_positions.csv + DIP + BCEAO annex,match,20/20 points match,20
+s6,s6-debt-share-stock,Mali,series n=21,21/21 equal,data/raw/imf/imf_iip_di_positions.csv + DIP + BCEAO annex,match,21/21 points match,21
+s6,s6.md 6.5,SEN 2015 debt share,11.6,11.564991,data/raw/imf/imf_iip_di_positions.csv,match,,1
+s6,s6.md 6.5 / home,SEN 2024 debt share,73.7,73.730973,BCEAO annex,match,,1
+s6,s6.md 6.5,CIV 2024 debt share,43.8,43.77678,data/raw/imf/imf_iip_di_positions.csv,match,,1
+s6,s6.md 6.5,CIV latest year,2024,2024,data/raw/imf/imf_iip_di_positions.csv,match,,1
+s6,s6.md 6.5,GHA 2025 debt share,20.6,20.56636,data/raw/imf/imf_iip_di_positions.csv,match,,1
+s6,s6.md 6.5,GHA latest year,2025,2025,data/raw/imf/imf_iip_di_positions.csv,match,,1
+s6,s6.md 6.5,MLI 2023 debt share,42.3,42.263783,data/raw/imf/imf_iip_di_positions.csv,match,,1
+s6,s6.md 6.5,MLI latest year,2023,2023,data/raw/imf/imf_iip_di_positions.csv,match,,1
+s6,s6-debt-share-stock note,2021 DIP share,55.7,55.674056,DIP,match,,1
+s6,s6-debt-share-stock note,2021 IIP share,55.7,55.674057,data/raw/imf/imf_iip_di_positions.csv,match,,1
+s6,s6-debt-share-stock note / s6.md,"BCEAO position total minus equity+debt (bn CFA, max of 2023/2024)",207.3,207.3079,BCEAO annex,match,,1
+s6,s6.md 6.2,Official 2022 total USD m,12074.4,12074.412912,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2 / s6-stock-by-source takeaway,GBR share of 2022 official,19.9,19.918238,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2 / s6-stock-by-source takeaway,AUS share of 2022 official,17.2,17.188445,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2 / s6-stock-by-source takeaway,FRA share of 2022 official,15.1,15.058567,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2 / s6-stock-by-source takeaway,NLD share of 2022 official,9.7,9.69854,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2 / s6-stock-by-source takeaway,TX983 share of 2022 official,17.4,17.358873,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2,FRA share of 2024 derived,55.2,55.217605,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2,MUS share of 2024 derived,19.5,19.524676,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2,AUS 2024 derived USD m,0.6,0.6217,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2,GBR 2024 derived confidential,confidential,C,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-by-source note,"Confidential investors 2024: AUT, BEL, CHE, EST, GBR, HKG, JPN, SWE",8 listed,"AUT,BEL,CHE,EST,GBR,HKG,JPN,SWE",data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2,UNCTAD-named hubs share of 2022 official,15.6,15.570805,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-by-source,"Senegal's own report, end-2022",series n=12,12/12 equal,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,"labels: United Kingdom; Australia; France; Netherlands; Mauritius; China; Indonesia; United States; Morocco; Spain; Portugal; Nigeria; Algeria; Not specified, incl. confidential 12/12 points match",12
+s6,s6-stock-by-source,"Partners' reports (derived), end-2024",series n=12,12/12 equal,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,"labels: United Kingdom; Australia; France; Netherlands; Mauritius; China; Indonesia; United States; Morocco; Spain; Portugal; Nigeria; Algeria; Not specified, incl. confidential 12/12 points match",12
+s6,s6-stock-source-mirror GBR,Senegal's report,2405.0,2405.010291,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror GBR,partner's report,confidential,C,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror AUS,Senegal's report,2075.4,2075.403801,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror AUS,partner's report,confidential,C,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror FRA,Senegal's report,1818.2,1818.233617,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror FRA,partner's report,2141.5,2141.485483,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror FRA,ratio,0.8,0.849053,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror NLD,Senegal's report,1171.0,1171.04176,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror NLD,partner's report,18.1,18.1322,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror NLD,ratio,64.6,64.583545,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror MUS,Senegal's report,540.6,540.600022,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror MUS,partner's report,1011.0,1011.0,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror MUS,ratio,0.5,0.534718,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror CHN,Senegal's report,183.0,182.989284,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror CHN,partner's report,176.8,176.8089,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror CHN,ratio,1.0,1.034955,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror IDN,Senegal's report,144.2,144.15361,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror IDN,partner's report,0.0,0.0,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror USA,Senegal's report,142.1,142.071978,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror USA,partner's report,37.0,37.0,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror USA,ratio,3.8,3.839783,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror CIV,Senegal's report,108.0,107.995776,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror CIV,partner's report,184.5,184.532555,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror CIV,ratio,0.6,0.58524,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror NGA,Senegal's report,75.7,75.7108,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror NGA,partner's report,175.1,175.063582,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror NGA,ratio,0.4,0.432476,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror ESP,Senegal's report,33.6,33.552739,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror ESP,partner's report,171.7,171.7226,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror ESP,ratio,0.2,0.195389,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror CAN,Senegal's report,not listed,None,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror CAN,partner's report,162.5,162.464162,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror MAR,Senegal's report,117.2,117.169072,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror MAR,partner's report,154.4,154.3549,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror MAR,ratio,0.8,0.759089,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror G001,Senegal's report,12074.4,12074.412912,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror G001,partner's report,4540.2,4540.216677,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-mirror G001,ratio,2.7,2.659435,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-trend,United Kingdom,series n=10,10/10 equal,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,10/10 points match,10
+s6,s6-stock-source-trend,Australia,series n=10,10/10 equal,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,10/10 points match,10
+s6,s6-stock-source-trend,France,series n=10,10/10 equal,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,10/10 points match,10
+s6,s6-stock-source-trend,Netherlands,series n=6,6/6 equal,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,6/6 points match,6
+s6,s6-stock-source-trend,Mauritius,series n=6,6/6 equal,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,6/6 points match,6
+s6,s6-stock-source-trend,"Not specified, incl. confidential",series n=10,10/10 equal,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,10/10 points match,10
+s6,s6.md 6.2,France 2011,546,546.478785,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2,France 2022,1818,1818.233617,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2,France share 2011,44.5,44.522093,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-stock-source-trend note,Total 2011,1227.4,1227.432833,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2,GBR 2019,769,769.106764,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2,GBR 2022,2405,2405.010291,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2,AUS 2019,60,60.049324,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2,AUS 2022,2075,2075.403801,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2,NLD 2022,1171,1171.04176,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2,MUS 2022,541,540.600022,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2,NLD and MUS not listed separately in 2019,not listed,"NLD nan, MUS nan",data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md data note,"Official reports cover 2011-2012, 2014, 2016-2022","2011,2012,2014,2016-2022","2011,2012,2014,2016,2017,2018,2019,2020,2021,2022",data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md data note,"Zeros: AUS 2011-2012, NLD 2012",0,"AUS 0.0, 0.0; NLD 0.0",data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.2,Partners' total 2022 USD m,4540.2,4540.216677,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.6,Senegal outward 2022 total USD m,925.5,925.520708,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.6,Partners' outward 2024 total USD m,1157.9,1157.879815,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.6,Outward 2022 share in SSA,80,79.854882,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.6,Outward 2022 share in WAEMU/ECOWAS,61,61.248872,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.6,"Senegal's own 2022 report led by BFA, SYC, CPV","BFA, SYC, CPV","BFA,SYC,CPV",data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6.md 6.6,"Partners' 2024 led by FRA, MLI, GIN","FRA, MLI, GIN","FRA,MLI,GIN",data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-outward-destinations note,"Of top 8 partner-reported, not in Senegal's report: FRA, NER, PRT, ZMB, MUS","FRA,NER,PRT,ZMB,MUS","FRA,NER,PRT,ZMB,MUS",data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-outward-destinations note,Confidential destinations 2024 (13),"ARG,AUS,BEL,CHE,CZE,HKG,HUN,LTU,ROU,SGP,SWE,UGA,USA","ARG,AUS,BEL,CHE,CZE,HKG,HUN,LTU,ROU,SGP,SWE,UGA,USA",data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s6,s6-outward-destinations,"Senegal's own report, end-2022 labels","Burkina Faso; Seychelles; Cabo Verde; Côte d'Ivoire; Mali; Guinea; Ghana; Mauritania; France; Niger; Portugal; Zambia; Mauritius; Not specified, incl. confidential",,data/raw/imf/imf_dip_SEN_all_indicators.csv,info,,1
+s6,s6-outward-destinations,"Senegal's own report, end-2022 values",series n=14,each value found in the DIP view,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,14
+s6,s6-outward-destinations,"Partners' reports (derived), end-2024 labels","Burkina Faso; Seychelles; Cabo Verde; Côte d'Ivoire; Mali; Guinea; Ghana; Mauritania; France; Niger; Portugal; Zambia; Mauritius; Not specified, incl. confidential",,data/raw/imf/imf_dip_SEN_all_indicators.csv,info,,1
+s6,s6-outward-destinations,"Partners' reports (derived), end-2024 values",series n=14,each value found in the DIP view,data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,14
+s6,s6-greenfield-ma-peers Senegal,greenfield projects,134.0,134.0,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Senegal,greenfield value,9519.0,9519.0239,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Senegal,greenfield % GDP,3.6,3.575441,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx + WDI GDP,match,,1
+s6,s6-greenfield-ma-peers Senegal,net M&A deals,17.0,17.0,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Senegal,net M&A value,596.0,596.19901,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Senegal,projects per deal,7.9,7.882353,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Côte d'Ivoire,greenfield projects,270.0,270.0,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Côte d'Ivoire,greenfield value,11640.0,11640.47775,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Côte d'Ivoire,greenfield % GDP,1.7,1.676728,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx + WDI GDP,match,,1
+s6,s6-greenfield-ma-peers Côte d'Ivoire,net M&A deals,24.0,24.0,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Côte d'Ivoire,net M&A value,-44.0,-44.3598,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Côte d'Ivoire,projects per deal,11.2,11.25,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Ghana,greenfield projects,333.0,333.0,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Ghana,greenfield value,30719.0,30719.39006,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Ghana,greenfield % GDP,4.1,4.076197,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx + WDI GDP,match,,1
+s6,s6-greenfield-ma-peers Ghana,net M&A deals,13.0,13.0,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Ghana,net M&A value,-95.0,-94.79512,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Ghana,projects per deal,25.6,25.615385,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Mali,greenfield projects,21.0,21.0,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Mali,greenfield value,2199.0,2199.42003,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Mali,greenfield % GDP,1.0,0.983008,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx + WDI GDP,match,,1
+s6,s6-greenfield-ma-peers Mali,net M&A deals,9.0,9.0,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Mali,net M&A value,-12.0,-11.92271,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Mali,projects per deal,2.3,2.333333,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Sub-Saharan Africa (,SSA economies found in tab14,48,48,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Sub-Saharan Africa (,greenfield projects,5328.0,5328.0,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Sub-Saharan Africa (,greenfield value,537328.0,537328.37455,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Sub-Saharan Africa (,net M&A deals,806.0,806.0,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Sub-Saharan Africa (,net M&A value,27466.0,27466.38273,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma-peers Sub-Saharan Africa (,projects per deal,6.6,6.610422,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6 WIR,WIR tab14 rows without an UNCTADstat-name match (aggregates and others),,33,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,info,"Developed economies; Europe; European Union; Other Europe; North America; Other developed economies; Developing economies; Africa; North Africa; Other Africa; Central Africa; East Africa; Southern Africa; West Africa; Asia; East and South-East Asia; East Asia; South-East Asia; South Asia; West Asia; Central Asia; Latin America and the Caribbean; South and Central America; South America; Central America; Caribbean; Oceania; Memorandum; Least developed countries (LDCs); Landlocked countries (LLCs); Small island developing states (SIDS); Source: UNCTAD, based on information from the Financial Times Ltd, fDi Markets (www.fDimarkets.com).; Note: Data refer to estimated amounts of capital investment. Totals exclude the financial centres in the Caribbean.",1
+s6,s6-rank-table greenfield,SEN value,3.6,3.575441,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-rank-table greenfield,"world, our rule",37 of 142,37 of 142,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-rank-table greenfield,"SSA, our rule",16 of 41,16 of 41,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-rank-table greenfield,"world, all",47 of 178,47 of 178,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-rank-table greenfield,"SSA, all",18 of 46,18 of 46,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma,greenfield value,series n=23,23/23 equal,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,23/23 points match,23
+s6,s6-greenfield-ma,net M&A value,series n=23,23/23 equal,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,23/23 points match,23
+s6,s6.md 6.4,"Largest greenfield year 2019 (2,112 m)","2019, 2112","2019, 2112",data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma note / s6.md,"Net M&A positive in 5 of 23 years (2007, 2013, 2020, 2021, 2024); negative 2010, 2016","5: 2007,2013,2020,2021,2024; neg 2010,2016","5: [2007, 2013, 2020, 2021, 2024]; neg [2010, 2016]",data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6-greenfield-ma note,"Deals counted but no value: 2003, 2005, 2008, 2014, 2018, 2019, 2022, 2025",8 years,"2003,2005,2008,2014,2018,2019,2022,2025",data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6.md 6.4 / home,Greenfield value 2016-2025 bn,9.5,9.519024,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6.md 6.4,Net M&A value 2016-2025 bn,0.6,0.596199,data/raw/unctad_wir/wir26_tab14/17/05/07.xlsx,match,,1
+s6,s6.md 6.6,Outward greenfield projects 2016-2025,12,12.0,data/raw/unctad_wir/wir26_tab16.xlsx,match,,1
+s6,s6.md 6.6,Outward greenfield value 2016-2025 USD m,75.0,75.0,data/raw/unctad_wir/wir26_tab13.xlsx,match,,1
+s6,s6.md 6.6,Outward net M&A deals 2016-2025,4,4.0,data/raw/unctad_wir/wir26_tab08.xlsx,match,,1
+s6,s6.md 6.6,Outward net M&A value 2016-2025 USD m,43.3,43.31577,data/raw/unctad_wir/wir26_tab06.xlsx,match,,1
+s6,"s6-flows-by-sector (BCEAO text, PDF p.44)","Six sector values and the 1,694.6 total in the saved text",found,"True, True, True",data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf,match,,1
+s6,"s6-flows-by-sector (BCEAO chart 22, PDF p.45)","Fishing 94.4 and services 33.7 (chart picture, read by the checker from a render: Pêche 94,4, Services 33,7)",94.4 / 33.7,94.4 / 33.7 (visual read of scratch/r3_out/r3_bceao2024_p45.png),data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf,match,"Also: the eight values sum to 1,694.6",1
+s6,s6-flows-by-sector note,Eight sectors sum (bn CFA),1694.6,1694.6,BCEAO 2024,match,,1
+s6,s6.md 6.3 / s6-flows-by-sector note,"Gross FDI inflows 2,012.3 bn and net FDI 1,963.1 bn (financial account table)",found,found,data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf,match,,1
+s6,s6-flows-by-sector,"Senegal, 2024 FDI debt inflows",series n=8,8/8 equal,BCEAO 2024 report,match,labels: Hydrocarbons; Telecommunications services; Mining; Industry; Construction; Energy; Fishing; Services 8/8 points match,8
+s6,s6.md 6.3/6.5 / s6-fdi-motives / home,Hydrocarbons,24.0,23.97616,BCEAO 2024,match,,1
+s6,s6.md 6.3/6.5 / s6-fdi-motives / home,Telecoms,20.9,20.937094,BCEAO 2024,match,,1
+s6,s6.md 6.3/6.5 / s6-fdi-motives / home,Mining,17.6,17.591172,BCEAO 2024,match,,1
+s6,s6.md 6.3/6.5 / s6-fdi-motives / home,Industry,13.1,13.106338,BCEAO 2024,match,,1
+s6,s6.md 6.3/6.5 / s6-fdi-motives / home,Construction,9.4,9.412251,BCEAO 2024,match,,1
+s6,s6.md 6.3/6.5 / s6-fdi-motives / home,Energy,7.4,7.41768,BCEAO 2024,match,,1
+s6,s6.md 6.3/6.5 / s6-fdi-motives / home,Fishing,5.6,5.570636,BCEAO 2024,match,,1
+s6,s6.md 6.3/6.5 / s6-fdi-motives / home,Services,2.0,1.98867,BCEAO 2024,match,,1
+s6,s6.md 6.3/6.5 / s6-fdi-motives / home,Extractives (resource-seeking),41.6,41.567332,BCEAO 2024,match,,1
+s6,s6.md 6.3/6.5 / s6-fdi-motives / home,Telecoms + construction + energy (market-seeking),37.8,37.767025,BCEAO 2024,match,,1
+s6,s6.md 6.3/6.5 / s6-fdi-motives / home,Fishing + services (unassigned),7.6,7.559306,BCEAO 2024,match,,1
+s6,s6.md 6.3,Debt inflows share of gross FDI inflows,84.2,84.212096,BCEAO 2024,match,,1
+s6,s6.md 6.3 / notes (BCEAO 2024 text),Boto mine link,found,True,data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf,match,,1
+s6,s6.md 6.3 / notes (BCEAO 2024 text),GTA link,found,True,data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf,match,,1
+s6,s6.md 6.3 / notes (BCEAO 2024 text),digital strategy link (two-column text interleaved),found,True,data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf,match,,1
+s6,s6.md 6.3 / notes (BCEAO 2024 text),Sangomar debt repayment began 2024,found,True,data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf,match,,1
+s6,s6.md 6.3 / notes (BCEAO 2024 text),BCEAO calls them net FDI flows,found,True,data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf,match,,1
+s6,s6-fdi-motives row,"Resource-seeking (oil, gas and minerals)",41.6,checked above,BCEAO 2024,info,,1
+s6,s6-fdi-motives row,"Market-seeking (horizontal FDI, selling ",37.8,checked above,BCEAO 2024,info,,1
+s6,s6-fdi-motives row,Unclear,13.1,checked above,BCEAO 2024,info,,1
+s6,s6-fdi-motives row,Not assigned to a motive,7.6,checked above,BCEAO 2024,info,,1
+s6,"s6-waemu-stock-by-sector (BCEAO regional report, section 2.3.1)",Stock paragraph end-2021,found,found,data/raw/bceao/fdi_sector/bceao_bdp_peg_regionales_uemoa_2021.pdf,match,,1
+s6,"s6-waemu-stock-by-sector (BCEAO regional report, section 2.3.1)",Stock paragraph end-2022,found,found,data/raw/bceao/fdi_sector/bceao_bdp_peg_regionales_uemoa_2022.pdf,match,,1
+s6,"s6-waemu-stock-by-sector (BCEAO regional report, section 2.3.1)",Stock paragraph end-2023,found,found,data/raw/bceao/fdi_sector/bceao_bdp_peg_regionales_uemoa_2023.pdf,match,,1
+s6,"s6-waemu-stock-by-sector (BCEAO regional report, section 2.3.1)",Stock paragraph end-2024 (repeats end-2023 word for word),found,found,data/raw/bceao/fdi_sector/bceao_bdp_peg_regionales_uemoa_2024.pdf,match,,1
+s6,s6.md 6.3 / s6-waemu-stock-by-sector note,Senegal 50.2% of the bloc's gross FDI inflows 2021,found,found,data/raw/bceao/fdi_sector/bceao_bdp_peg_regionales_uemoa_2021.pdf,match,,1
+s6,s6.md 6.3 / s6-waemu-stock-by-sector note,Senegal 48.1% of the bloc's gross FDI inflows 2022,found,found,data/raw/bceao/fdi_sector/bceao_bdp_peg_regionales_uemoa_2022.pdf,match,,1
+s6,s6-waemu-stock-by-sector,Extractive industries,series n=3,3/3 equal,BCEAO regional reports 2021-2023 (section 2.3.1),match,3/3 points match,3
+s6,s6-waemu-stock-by-sector,"Financial intermediation, insurance and pensions",series n=3,3/3 equal,BCEAO regional reports 2021-2023 (section 2.3.1),match,3/3 points match,3
+s6,s6-waemu-stock-by-sector,Manufacturing,series n=3,3/3 equal,BCEAO regional reports 2021-2023 (section 2.3.1),match,3/3 points match,3
+s6,s6-waemu-stock-by-sector,Trade (commerce),series n=3,3/3 equal,BCEAO regional reports 2021-2023 (section 2.3.1),match,3/3 points match,3
+s6,s6-waemu-stock-by-sector,Transport,series n=1,1/1 equal,BCEAO regional reports 2021-2023 (section 2.3.1),match,1/1 points match,1
+s6,s6-waemu-stock-by-sector,Communication,series n=3,3/3 equal,BCEAO regional reports 2021-2023 (section 2.3.1),match,3/3 points match,3
+s6,s6-waemu-stock-by-sector,Construction,series n=1,1/1 equal,BCEAO regional reports 2021-2023 (section 2.3.1),match,1/1 points match,1
+s6,s6-waemu-stock-by-sector,Other sectors (not named by BCEAO),series n=3,3/3 equal,BCEAO regional reports 2021-2023 (section 2.3.1),match,3/3 points match,3
+s6,s6.md 6.5,Intercompany debt 38.1% (end-2021) -> 49.9% (end-2023) of the WAEMU stock,38.1 -> 49.9,38.1 -> 49.9,BCEAO regional reports,match,,1
+s6,s6 IMF REO,DataMapper files with BFD_GDP,,imf_datamapper_BFD_GDP.json,data/raw/imf/datamapper,info,,1
+s6,s6.md 6.1 / home / s6-inflows-usd,IMF REO 2025 net FDI % GDP (SEN),3.3,3.310865,data/raw/imf/datamapper/imf_datamapper_BFD_GDP.json,match,,1
+s6,s6-rank-exclusions sources,WIR 2019 annex table 1 note a lists the Caribbean financial centres,found,"58 3 663 492 2 752 573 703 348 433 (SIDS)g Source: UNCTAD, FDI/MNE database (www.unctad.org/fdistatistics). a Excluding the financial centers in the Caribbean (",data/raw/unctad_wir/t17_unctad_wir2019_en.pdf,match,,1
+s6,s6-rank-exclusions sources,WIR 2019 names Mauritius as an African hub,found,"ngapore in Asia, are often gateways Source: Bilateral FDI by ultimate investing countries: UNCTAD estimates. Bilateral for investment in the region. In Africa, ",data/raw/unctad_wir/t17_unctad_wir2019_en.pdf,match,,1
+s6,s6-rank-exclusions sources,WIR 2019 names Cyprus as a conduit,found," $41 billion (table I.2), mostly due to projects in metals mining, which trebled in value to $20 billion in 2018, the highest level since 2011. Karo Resources (",data/raw/unctad_wir/t17_unctad_wir2019_en.pdf,match,,1
+s6,s6-rank-exclusions sources,WIR 2026 ch. I names Ireland among conduit centres,found," $40 billion from I.1). Year-to-year movements continued the total, compared with -$70 billion in to be affected by one-off transactions, 2024. Switzerland and ",data/raw/unctad_wir/wir2026_ch01_en.pdf,match,,1
+s6,s6-rank-exclusions sources,WIR 2026 ch. I names Switzerland,found,"subtracted about $40 billion from I.1). Year-to-year movements continued the total, compared with -$70 billion in to be affected by one-off transactions, 2024. ",data/raw/unctad_wir/wir2026_ch01_en.pdf,match,,1

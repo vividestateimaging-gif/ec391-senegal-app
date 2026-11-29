@@ -1,0 +1,121 @@
+section,where,item,shown,derived,raw_file,status,note,points
+gravity,gravity-coefficients / gravity.md,Partner-years (PPML sample),4362,4362,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,Partners (PPML),201,201,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,Zero partner-years,907,907,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,Zero share %,20.8,20.793214,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients,Positive partner-years (OLS),3455,3455,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients,Partners (OLS),193,193,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md data,Dropped partners' share of exports %,0.19,0.188414,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md data,Partners with any trade (exports or imports) lacking capital coordinates,14,14,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,"ANT,COK,CUW,FLK,GIB,IOT,MYT,NIU,PSE,S19,SCG,SHN,SPM,TKL; 25 BACI importer codes lack coordinates in all",1
+gravity,gravity.md data,Their share of Senegal's trade (exports + imports) %,0.15,0.149187,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,share of exports only: 0.163%,1
+gravity,gravity.md data,"HKG, ISR, MAC have coordinates but blank capital names in WB metadata",yes,"{'HKG': ('', True), 'ISR': ('', True), 'MAC': ('', True)}",data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients lgdp,OLS size-distance coef,0.77,0.7716,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients lgdp,OLS size-distance SE (clustered),0.07,0.073289,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients lgdp,OLS full coef,0.82,0.822173,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients lgdp,OLS full SE (clustered),0.07,0.070264,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients lgdp,PPML full coef,0.72,0.716053,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients lgdp,PPML full SE (clustered),0.08,0.075676,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients ldist,OLS size-distance coef,-2.37,-2.374306,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients ldist,OLS size-distance SE (clustered),0.21,0.209056,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients ldist,OLS full coef,-1.17,-1.16595,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients ldist,OLS full SE (clustered),0.34,0.344942,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients ldist,PPML full coef,-0.61,-0.611391,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients ldist,PPML full SE (clustered),0.32,0.323939,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients border,OLS full coef,2.25,2.247871,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients border,OLS full SE (clustered),0.73,0.726991,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients border,PPML full coef,2.48,2.47806,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients border,PPML full SE (clustered),0.43,0.43353,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients fra,OLS full coef,2.3,2.302842,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients fra,OLS full SE (HC1),0.14,0.136052,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients fra,PPML full coef,0.41,0.411864,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients fra,PPML full SE (HC1),0.14,0.142537,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients eco,OLS full coef,2.62,2.618254,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients eco,OLS full SE (clustered),0.7,0.702257,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients eco,PPML full coef,0.72,0.716694,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients eco,PPML full SE (clustered),0.48,0.479949,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients wae,OLS full coef,1.6,1.596671,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients wae,OLS full SE (clustered),0.39,0.392875,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients wae,PPML full coef,1.61,1.608412,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients wae,PPML full SE (clustered),0.32,0.317038,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients,R2 OLS size-distance,0.39,0.390191,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients,R2 OLS full,0.45,0.449374,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients,"PPML corr(fitted, actual)^2",0.61,0.60837,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,PPML distance p-value (0.06),0.06,0.059111,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,PPML ECOWAS p-value (0.14),0.14,0.135366,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md / home,GDP 10% effect %,8.2,8.151346,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md / home,distance 10% effect %,-10.5,-10.517478,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md / home,doubling distance cut % (OLS),-55,-55.432917,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md / home,doubling distance cut % (PPML),-35,-34.543468,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md / home,border times (OLS),9.5,9.46756,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md / home,border times (PPML),11.9,11.918118,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md / home,France times (OLS),10.0,10.002574,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md / home,France times (PPML),1.5,1.509629,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md / home,ECOWAS times (OLS),13.7,13.711756,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md / home,ECOWAS times (PPML),2.0,2.047653,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md / home,WAEMU times (OLS),4.9,4.936569,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md / home,WAEMU times (PPML),5.0,4.994872,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md / home,ECOWAS+WAEMU times (OLS),68,67.689033,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md / home,ECOWAS+WAEMU times (PPML),10,10.227764,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md data note,unrounded GDP coefficient 0.8222,0.8222,0.822173,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md data note,unrounded distance coefficient -1.1659,-1.1659,-1.16595,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-coefficients note,ECOWAS + WAEMU together 67.7,67.7,67.689033,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-distance-elasticity-by-year,size and distance only,series n=22,22/22 equal,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,22/22 points match,22
+gravity,gravity-distance-elasticity-by-year,full model,series n=22,22/22 equal,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,22/22 points match,22
+gravity,gravity-distance-elasticity-by-year,"95% band, lower",series n=22,HC1 band equal; classical band differs,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,22
+gravity,gravity-distance-elasticity-by-year,"95% band, upper",series n=22,HC1 band equal; classical band differs,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,22
+gravity,gravity.md,Yearly range -2.85 (2015) to -1.86 (2008),-2.85 (2015) / -1.86 (2008),-2.85 (2015) / -1.86 (2008),data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,Yearly average size-distance,-2.41,-2.405001,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,Yearly average full,-1.23,-1.225443,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,Pooled size-distance vs Feyrer -0.46 (ratio),5.2,5.161534,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,Feyrer -0.46 is a class-slide number,1
+gravity,gravity.md,Full OLS vs Feyrer (ratio),2.5,2.534673,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-predicted-vs-observed,Partners 2024,157,157,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,2024 R2 (corr^2 log obs vs log pred),0.45,0.454851,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,1-SSR/SST = 0.442,1
+gravity,gravity.md,Partners >10x above prediction 2024,34,34,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,Partners >10x below prediction 2024,30,30,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-predicted-vs-observed,"Points (predicted x, observed y, US$ m) found among our 2024 fits",series n=157,157/157 found,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,157
+gravity,gravity.md,2024 CHN observed / predicted,64.0,63.986334,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,2024 IND observed / predicted,119.0,118.968118,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,2024 MLI observed / predicted,1.6,1.639708,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md / gravity-distance-scatter,Distance-only R2 2024,0.11,0.109029,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-distance-scatter,Fitted slope,-1.81,-1.811837,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,"Five nearest partners: GMB, GNB, MRT, CPV, GIN","GMB,GNB,MRT,CPV,GIN","GMB,GNB,MRT,CPV,GIN",data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-distance-scatter,"Points (distance km, exports US$ m) equal our 2024 sample",157 points,157/157 of ours found,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,157
+gravity,gravity.md / home,ECOWAS share of export-market GDP 2024 %,0.5,0.52672,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md / home,ECOWAS share of exports 2024 %,33,33.418336,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-partner-residuals,"size-distance ratio (sum obs / sum pred, 2020-2024)",series n=20,20/20 equal,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,20/20 points match,20
+gravity,gravity-partner-residuals,full model ratio,series n=20,20/20 equal,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,20/20 points match,20
+gravity,gravity.md,AUS size-distance ratio 2020-2024,403,402.8853,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,IND size-distance ratio 2020-2024,185,184.792671,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,ARE size-distance ratio 2020-2024,93,93.328595,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,CHE size-distance ratio 2020-2024,68,67.505517,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,MLI size-distance ratio 2020-2024,86,85.987981,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,CIV size-distance ratio 2020-2024,17.6,17.577243,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,BFA size-distance ratio 2020-2024,14.3,14.34522,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,MLI full-model ratio 2020-2024,1.5,1.476357,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,CIV full-model ratio 2020-2024,1.5,1.455332,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,BFA full-model ratio 2020-2024,1.3,1.323739,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,AUS main product share 2020-2024 %,98,98.199901,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,IND main product share 2020-2024 %,76,76.407534,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,ARE main product share 2020-2024 %,96,96.113197,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,CHE main product share 2020-2024 %,95,94.695224,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,2024 CHN main product share %,57,56.77426,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md,2024 IND main product share %,67,67.1967,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md data,Crude exports 2024 US$ m,919,918.61137,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md data,Max crude 2003-2023 US$ m,34,33.581484,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity.md / gravity charts (class benchmark),Ramondo world-sample distance elasticity 2000 (slide 8),-1.12,,class slides (not a data/raw file),not re-derived,"Lecture number, not data. Cayden can confirm against the slide.",1
+gravity,gravity.md / gravity charts (class benchmark),Ramondo world-sample distance elasticity 2024 (slide 8),-1.46,,class slides (not a data/raw file),not re-derived,"Lecture number, not data. Cayden can confirm against the slide.",1
+gravity,gravity.md / gravity charts (class benchmark),Ramondo GDP elasticities (slide 8),0.98 / 1.00,,class slides (not a data/raw file),not re-derived,"Lecture number, not data. Cayden can confirm against the slide.",1
+gravity,gravity.md / gravity charts (class benchmark),Ramondo world-sample R2 2000 / 2024 (slide 8),0.77 / 0.63,,class slides (not a data/raw file),not re-derived,"Lecture number, not data. Cayden can confirm against the slide.",1
+gravity,gravity.md / gravity charts (class benchmark),Feyrer Suez sea-distance estimate (slide 27),-0.46,,class slides (not a data/raw file),not re-derived,"Lecture number, not data. Cayden can confirm against the slide.",1
+gravity,gravity-peer-distance-elasticity SEN,distance elasticity,-2.374,-2.374306,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-peer-distance-elasticity SEN,CI low (clustered),-2.784,-2.784049,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-peer-distance-elasticity SEN,CI high (clustered),-1.965,-1.964563,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-peer-distance-elasticity CIV,distance elasticity,-2.647,-2.646539,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-peer-distance-elasticity CIV,CI low (clustered),-3.116,-3.115837,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-peer-distance-elasticity CIV,CI high (clustered),-2.177,-2.177241,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-peer-distance-elasticity GHA,distance elasticity,-2.321,-2.320679,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-peer-distance-elasticity GHA,CI low (clustered),-2.692,-2.69218,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-peer-distance-elasticity GHA,CI high (clustered),-1.949,-1.949178,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-peer-distance-elasticity MLI,distance elasticity,-1.562,-1.562299,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-peer-distance-elasticity MLI,CI low (clustered),-2.18,-2.179758,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1
+gravity,gravity-peer-distance-elasticity MLI,CI high (clustered),-0.945,-0.94484,data/raw/baci (our aggregate) + WDI NY.GDP.MKTP.CD + data/raw/wdi/country_metadata.json,match,,1

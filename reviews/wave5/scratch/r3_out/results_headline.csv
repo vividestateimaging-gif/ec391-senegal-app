@@ -1,0 +1,21 @@
+section,where,item,shown,derived,raw_file,status,note,points
+headline,headline (home page),"GDP 2025, US$ bn",37.0,37.0065,"World Bank API v2 NY.GDP.MKTP.CD (live, lastupdated 2026-11-11)",match,checked 2026-11-29; no revision since retrieval,1
+headline,headline (home page),"GDP per capita 2025, US$",1955.0,1954.7117,"World Bank API v2 NY.GDP.PCAP.CD (live, lastupdated 2026-11-11)",match,checked 2026-11-29; no revision since retrieval,1
+headline,headline (home page),"GDP per capita PPP 2025, intl $",5463.0,5463.2183,"World Bank API v2 NY.GDP.PCAP.PP.CD (live, lastupdated 2026-11-11)",match,checked 2026-11-29; no revision since retrieval,1
+headline,headline (home page),"Population 2025, million",18.9,18.932,"World Bank API v2 SP.POP.TOTL (live, lastupdated 2026-11-11)",match,checked 2026-11-29; no revision since retrieval,1
+headline,headline (home page),"Poverty $3.00 (2021 PPP) 2021, %",17.9,17.9,"World Bank API v2 SI.POV.DDAY (live, lastupdated 2026-11-11)",match,checked 2026-11-29; no revision since retrieval,1
+headline,headline (home page),"Trade openness 2025, % of GDP",71.1,71.0687,"World Bank API v2 NE.TRD.GNFS.ZS (live, lastupdated 2026-11-11)",match,checked 2026-11-29; no revision since retrieval,1
+headline,headline (home page),"Real GDP growth 2025, %",6.7,6.6823,"World Bank API v2 NY.GDP.MKTP.KD.ZG (live, lastupdated 2026-11-11)",match,checked 2026-11-29; no revision since retrieval,1
+headline,headline (home page),"Inflation 2025 (WDI), %",1.5,1.459,"World Bank API v2 FP.CPI.TOTL.ZG (live, lastupdated 2026-11-11)",match,checked 2026-11-29; no revision since retrieval,1
+headline,headline (home page),"FDI net inflows 2025 (prelim), US$ m",36.6,36.5766,"World Bank API v2 BX.KLT.DINV.CD.WD (live, lastupdated 2026-11-11)",match,checked 2026-11-29; no revision since retrieval,1
+headline,headline (home page),"Natural resource rents 2021, % of GDP",4.4,4.4016,"World Bank API v2 NY.GDP.TOTL.RT.ZS (live, lastupdated 2026-11-11)",match,checked 2026-11-29; no revision since retrieval,1
+headline,headline (home page),"Poverty $2.15 (2017 PPP) 2021, % (PIP, original source of the archived WDI line)",9.9,9.93,"World Bank PIP API v1, ppp_version=2017 (live)",match,checked 2026-11-29;  the site uses the April 2025 WDI archive; PIP is the original,1
+headline,headline (home page),Gini 2021 (and 2018),36.2 (38.3),36.2 (38.3),"World Bank API v2 SI.POV.GINI (live via WebFetch, lastupdated 2026-11-11)",match,"checked 2026-11-29; WDI updated 2026-11-11 after our 2026-11-07 download, values unchanged",1
+headline,headline (home page),"Government debt 2025, % of GDP (IMF WEO); also 2019, 2023, 2024",127.7; 80 (2019); 120.6; 136.1,127.7; 79.5; 120.6; 136.1,IMF DataMapper API GGXWDG_NGDP/SEN (live via WebFetch),match,checked 2026-11-29; equal to the saved raw file,1
+headline,headline (home page),"Inflation 2024 and 2025 (IMF WEO), %",0.8; 1.4,0.8; 1.4,IMF DataMapper API PCPIPCH/SEN (live via WebFetch),match,checked 2026-11-29; equal to the saved raw file,1
+headline,headline (home page),"Current account 2023, 2024, 2025 (IMF WEO), % of GDP",-19.8; -11.5; -1.2,-19.8; -11.5; -1.2,IMF DataMapper API BCA_NGDPD/SEN (live via WebFetch),match,checked 2026-11-29,1
+headline,headline (home page),"Non-oil growth 2024, 2025 and 2015-2019 average (IMF Africa REO), %",3.0; 2.2; 6.2,3.01; 2.23; 6.19,IMF DataMapper API NGDPXO_RPCH/SEN (live via WebFetch),match,checked 2026-11-29,1
+headline,headline (home page),"Net FDI 2023 and 2025 (IMF Africa REO), % of GDP",15.4; 3.3,15.37; 3.31,IMF DataMapper API BFD_GDP/SEN (live via WebFetch),match,checked 2026-11-29,1
+headline,headline (home page),REER 2025 and change 2022-2025 (IMF Africa REO),101.1; +8.2%,101.09; +8.22%,IMF DataMapper API EREER/SEN (live via WebFetch),match,checked 2026-11-29,1
+headline,headline (home page),CPI 2025 score and global rank (Transparency International),46; 65 of 182,46; 65 of 182,transparency.org/en/countries/senegal (live via WebFetch),match,checked 2026-11-29,1
+headline,headline (home page),HDI 2023 value and rank (UNDP),0.530; 169 of 193,,"hdr.undp.org data center (JavaScript page, no values returned)",not re-derived,live page not readable by the tool; the site's values equal UNDP's own published CSV saved in data/raw/undp_hdr (see s1 results). Cayden can confirm on hdr.undp.org,1

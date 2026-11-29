@@ -1,0 +1,15 @@
+section,where,item,shown,derived,raw_file,status,note,points
+baci_clean,data/clean BACI,Total raw data rows 2002-2024 (manifest 'rows'),229376229,229376229,BACI zip,match,,1
+baci_clean,trade_world_hs2.parquet (exporter x HS2 x year),rows clean=441301 ours=441301,only in clean 0,only in ours 0; value diffs 0; max abs diff 0.000000,BACI zip,match,,441301
+baci_clean,trade_world_hs2_world_totals.csv,rows clean=2208 ours=2208,only in clean 0,only in ours 0; value diffs 0; max abs diff 0.000000,BACI zip,match,,2208
+baci_clean,trade_world_hs2.parquet world-total rows,rows clean=2208 ours=2208,only in clean 0,only in ours 0; value diffs 0; max abs diff 0.000000,BACI zip,match,,2208
+baci_clean,trade_world_hs4_world_totals.csv,rows clean=28481 ours=28481,only in clean 0,only in ours 0; value diffs 0; max abs diff 0.000000,BACI zip,match,,28481
+baci_clean,trade_world_hs4.parquet,exporters covered,,"BEN,BFA,CIV,CPV,GHA,GIN,GMB,GNB,LBR,MLI,NER,NGA,SEN,SLE,TGO",,info,,1
+baci_clean,"trade_world_hs4.parquet (SEN, CIV, GHA, MLI x HS4)",rows clean=79087 ours=79087,only in clean 0,only in ours 0; value diffs 0; max abs diff 0.000000,BACI zip,match,,79087
+baci_clean,trade_bilateral_totals.parquet,rows clean=691915 ours=691915,only in clean 0,only in ours 0; value diffs 0; max abs diff 0.000000,BACI zip,match,,691915
+baci_clean,trade_sen_hs6.parquet value,rows clean=1106406 ours=1106406,only in clean 0,only in ours 0; value diffs 0; max abs diff 0.000000,BACI zip,match,,1106406
+baci_clean,trade_sen_hs6.parquet quantity (NA as -1),rows clean=1106406 ours=1106406,only in clean 0,only in ours 0; value diffs 0; max abs diff 0.000000,BACI zip,match,,1106406
+baci_clean,trade_peers_totals.csv exports,rows clean=5167 ours=5167,only in clean 0,only in ours 0; value diffs 0; max abs diff 0.000000,BACI zip,match,,5167
+baci_clean,trade_peers_totals.csv imports,rows clean=5167 ours=5167,only in clean 0,only in ours 0; value diffs 0; max abs diff 0.000000,BACI zip,match,,5167
+baci_clean,trade_sen_partner_year.csv exports,rows clean=3959 ours=3959,only in clean 0,only in ours 0; value diffs 0; max abs diff 0.000000,BACI zip,match,,3959
+baci_clean,trade_sen_partner_year.csv imports,rows clean=3959 ours=3959,only in clean 0,only in ours 0; value diffs 0; max abs diff 0.000000,BACI zip,match,,3959

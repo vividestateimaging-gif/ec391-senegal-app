@@ -1,0 +1,34 @@
+{
+ "laptop": {
+  "headings": [
+   "H2: Prompt log",
+   "H3: Prompt Log: EC391 Senegal Country App (Group 1)",
+   "H2: Prompts in other AI tools",
+   "H3: Prompts used outside Claude Code",
+   "H3: No entries yet",
+   "H2: AI checks",
+   "H3: AI Checks: where we caught AI output being wrong",
+   "H3: No entries yet",
+   "H2: How we check AI output"
+  ],
+  "aichecks": "From AI-CHECKS.md Download the Markdown file\nAI Checks: where we caught AI output being wrong\n\nRamondo requires us to \"analyze AI output critically.\" This file is our record of it, submitted alongside the prompt log. Add an entry every time an AI output turns out to be wrong, misleading, unsupported, or not from an approved source. Never delete entries. Newest at the bottom.\n\nWho can add: anyone on the team, and the checker agents. Cayden reviews every entry and adds \"Our take\" in his own words.\nNo entries yet\nEach entry needs our own take on what went wrong, written by Cayden after he reviews it, so entries are added only after that review. Until then, the candidate entries that our agents and checkers wrote wait in the reviews/ai-checks folder of our repository.\n\nHow we check AI output explains where the candidates come from.\nThe template each entry follows",
+  "othertools": "From prompt-log/OTHER-TOOLS.md Download the Markdown file\nPrompts used outside Claude Code\n\nPaste any prompt you used in another AI tool for this project (ChatGPT, Claude.ai, Lovable, Gemini...).\nNo entries yet\nNo prompts from other AI tools are logged yet. Team members paste any prompt they used in another AI tool here by hand, with the date and their name.\nThe template each entry follows",
+  "howwecheck": "AI agents did most of the work on this site, so we check their output in four ways.\n\nThe chart validator. The site will not build if a chart file misses its axis labels, units, sources with links and download dates, footnote or takeaway, or if it cites a website outside our approved list (scripts/validate_charts.py).\nCheck scripts. Sections 5, 6, 7 and the case study each have a script that works out the headline numbers a second way, straight from the clean data, and fails if any number differs from the chart files (check_numbers.py in analysis/).\nIndependent checker agents. Before we submit, three agents that start fresh, with no memory of how the site was built, check it. One works out every number again from the raw files, one checks every written claim against approved sources, and one grades the site against the course rubric. Our rule is that a checker never runs on the same model as the agent whose work it checks.\nPeople. Cayden reads every section's takeaways at the review gates, and the group reviews the pages in three rounds. When an agent finds an AI mistake, it writes a candidate entry, and the entry goes into the AI checks once Cayden adds our own take.\n\nThe Methods page explains how every number is built from raw data."
+ },
+ "phone": {
+  "headings": [
+   "H2: Prompt log",
+   "H3: Prompt Log: EC391 Senegal Country App (Group 1)",
+   "H2: Prompts in other AI tools",
+   "H3: Prompts used outside Claude Code",
+   "H3: No entries yet",
+   "H2: AI checks",
+   "H3: AI Checks: where we caught AI output being wrong",
+   "H3: No entries yet",
+   "H2: How we check AI output"
+  ],
+  "aichecks": "From AI-CHECKS.md Download the Markdown file\nAI Checks: where we caught AI output being wrong\n\nRamondo requires us to \"analyze AI output critically.\" This file is our record of it, submitted alongside the prompt log. Add an entry every time an AI output turns out to be wrong, misleading, unsupported, or not from an approved source. Never delete entries. Newest at the bottom.\n\nWho can add: anyone on the team, and the checker agents. Cayden reviews every entry and adds \"Our take\" in his own words.\nNo entries yet\nEach entry needs our own take on what went wrong, written by Cayden after he reviews it, so entries are added only after that review. Until then, the candidate entries that our agents and checkers wrote wait in the reviews/ai-checks folder of our repository.\n\nHow we check AI output explains where the candidates come from.\nThe template each entry follows",
+  "othertools": "From prompt-log/OTHER-TOOLS.md Download the Markdown file\nPrompts used outside Claude Code\n\nPaste any prompt you used in another AI tool for this project (ChatGPT, Claude.ai, Lovable, Gemini...).\nNo entries yet\nNo prompts from other AI tools are logged yet. Team members paste any prompt they used in another AI tool here by hand, with the date and their name.\nThe template each entry follows",
+  "howwecheck": "AI agents did most of the work on this site, so we check their output in four ways.\n\nThe chart validator. The site will not build if a chart file misses its axis labels, units, sources with links and download dates, footnote or takeaway, or if it cites a website outside our approved list (scripts/validate_charts.py).\nCheck scripts. Sections 5, 6, 7 and the case study each have a script that works out the headline numbers a second way, straight from the clean data, and fails if any number differs from the chart files (check_numbers.py in analysis/).\nIndependent checker agents. Before we submit, three agents that start fresh, with no memory of how the site was built, check it. One works out every number again from the raw files, one checks every written claim against approved sources, and one grades the site against the course rubric. Our rule is that a checker never runs on the same model as the agent whose work it checks.\nPeople. Cayden reads every section's takeaways at the review gates, and the group reviews the pages in three rounds. When an agent finds an AI mistake, it writes a candidate entry, and the entry goes into the AI checks once Cayden adds our own take.\n\nThe Methods page explains how every number is built from raw data."
+ }
+}

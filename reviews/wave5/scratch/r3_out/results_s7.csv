@@ -1,0 +1,383 @@
+section,where,item,shown,derived,raw_file,status,note,points
+s7,s7 tariff universe,Applied-average economies that are not WB economies (EU counted once as EUN),,"COK,M892,M893,TWN",data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),info,132 rows with an applied average,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, all produ",SEN value,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, all produ",global,95 of 132,95 of 132,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, all produ",SSA,10 of 36,10 of 36,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, all produ",economies with SEN's exact value (world),15,15,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, all produ",economies with SEN's exact value (SSA),14,14,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, all produ",median all,7.7,7.7,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, all produ",median SSA,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, agricultu",SEN value,15.7,15.7,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, agricultu",global,84 of 132,84 of 132,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, agricultu",SSA,12 of 36,12 of 36,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, agricultu",economies with SEN's exact value (world),14,14,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, agricultu",economies with SEN's exact value (SSA),13,13,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, agricultu",median all,12.3,12.3,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, agricultu",median SSA,15.7,15.7,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, non-agric",SEN value,11.5,11.5,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, non-agric",global,97 of 132,97 of 132,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, non-agric",SSA,11 of 36,11 of 36,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, non-agric",economies with SEN's exact value (world),13,13,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, non-agric",economies with SEN's exact value (SSA),13,13,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, non-agric",median all,7.0,7.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, simple average, non-agric",median SSA,11.5,11.5,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, trade-weighted average, a",SEN value,9.2,9.2,data/raw/wto_tariff_profiles/TradeSummary_E.zip (Summ_Trade_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, trade-weighted average, a",global,77 of 111,77 of 111,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, trade-weighted average, a",SSA,11 of 30,11 of 30,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, trade-weighted average, a",economies with SEN's exact value (world),1,1,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, trade-weighted average, a",economies with SEN's exact value (SSA),1,1,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, trade-weighted average, a",median all,6.6,6.6,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,"s7-tariff-ranks MFN applied tariff, trade-weighted average, a",median SSA,10.2,10.2,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks Share of subheadings with an applied duty abo,SEN value,38.6,38.6,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks Share of subheadings with an applied duty abo,global,106 of 132,106 of 132,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks Share of subheadings with an applied duty abo,SSA,13 of 36,13 of 36,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks Share of subheadings with an applied duty abo,economies with SEN's exact value (world),14,14,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks Share of subheadings with an applied duty abo,economies with SEN's exact value (SSA),14,14,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks Share of subheadings with an applied duty abo,median all,10.8,10.8,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks Share of subheadings with an applied duty abo,median SSA,38.6,38.6,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks Share of subheadings with a WTO binding,SEN value,100.0,100.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks Share of subheadings with a WTO binding,global,1 of 138,1 of 138,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks Share of subheadings with a WTO binding,SSA,1 of 41,1 of 41,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks Share of subheadings with a WTO binding,economies with SEN's exact value (world),68,68,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks Share of subheadings with a WTO binding,economies with SEN's exact value (SSA),11,11,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks Share of subheadings with a WTO binding,median all,99.9,99.9,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks Share of subheadings with a WTO binding,median SSA,38.9,38.9,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks,SEN applied year,2025,2025.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks,SEN trade-weight year (imports),2024,2024.0,data/raw/wto_tariff_profiles/TradeSummary_E.zip (Summ_Trade_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks rank field / home,global,95 of 132,95 of 132,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-ranks rank field / home,SSA,10 of 36,10 of 36,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7.md 7.1 / s7-bound-applied,SEN max applied duty,35,35.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7.md 7.1,SEN max bound,30,30.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied SEN,binding coverage,100.0,100.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied SEN,bound avg,30.0,30.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied SEN,max bound,30.0,30.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied SEN,applied avg,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied SEN,max applied,35.0,35.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied SEN,applied >15%,38.6,38.6,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied CIV,binding coverage,33.6,33.6,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied CIV,bound avg,11.2,11.2,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied CIV,max bound,64.0,64.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied CIV,applied avg,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied CIV,max applied,35.0,35.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied CIV,applied >15%,38.6,38.6,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied GHA,binding coverage,14.9,14.9,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied GHA,bound avg,91.9,91.9,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied GHA,max bound,99.0,99.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied GHA,applied avg,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied GHA,max applied,35.0,35.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied GHA,applied >15%,38.6,38.6,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied MLI,binding coverage,40.0,40.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied MLI,bound avg,29.1,29.1,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied MLI,max bound,75.0,75.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied MLI,applied avg,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied MLI,max applied,35.0,35.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bound-applied MLI,applied >15%,38.6,38.6,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-tariff-peers,Senegal,series n=4,4/4 equal,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx) + data/raw/wto_tariff_profiles/TradeSummary_E.zip (Summ_Trade_EN_WTP26.xlsx),match,4/4 points match,4
+s7,s7-tariff-peers,Côte d'Ivoire,series n=4,4/4 equal,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx) + data/raw/wto_tariff_profiles/TradeSummary_E.zip (Summ_Trade_EN_WTP26.xlsx),match,4/4 points match,4
+s7,s7-tariff-peers,Ghana,series n=4,4/4 equal,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx) + data/raw/wto_tariff_profiles/TradeSummary_E.zip (Summ_Trade_EN_WTP26.xlsx),match,4/4 points match,4
+s7,s7-tariff-peers,Mali,series n=4,4/4 equal,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx) + data/raw/wto_tariff_profiles/TradeSummary_E.zip (Summ_Trade_EN_WTP26.xlsx),match,4/4 points match,4
+s7,s7-tariff-peers,"Sub-Saharan Africa, median (our calculation)",series n=4,4/4 equal,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx) + data/raw/wto_tariff_profiles/TradeSummary_E.zip (Summ_Trade_EN_WTP26.xlsx),match,4/4 points match,4
+s7,s7.md 7.1,CIV trade-weight import year,2024,2024.0,data/raw/wto_tariff_profiles/TradeSummary_E.zip (Summ_Trade_EN_WTP26.xlsx),match,,1
+s7,s7.md 7.1,GHA trade-weight import year,2023,2023.0,data/raw/wto_tariff_profiles/TradeSummary_E.zip (Summ_Trade_EN_WTP26.xlsx),match,,1
+s7,s7.md 7.1,MLI trade-weight import year,2023,2023.0,data/raw/wto_tariff_profiles/TradeSummary_E.zip (Summ_Trade_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members SEN,MFN applied average,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members SEN,year,2025,2025.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members BEN,MFN applied average,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members BEN,year,2025,2025.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members BFA,MFN applied average,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members BFA,year,2025,2025.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members CPV,MFN applied average,11.9,11.9,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members CPV,year,2024,2024.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members CIV,MFN applied average,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members CIV,year,2025,2025.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members GHA,MFN applied average,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members GHA,year,2025,2025.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members GIN,MFN applied average,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members GIN,year,2025,2025.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members GNB,MFN applied average,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members GNB,year,2025,2025.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members LBR,MFN applied average,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members LBR,year,2025,2025.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members MLI,MFN applied average,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members MLI,year,2025,2025.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members NER,MFN applied average,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members NER,year,2025,2025.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members NGA,MFN applied average,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members NGA,year,2024,2024.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members SLE,MFN applied average,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members SLE,year,2025,2025.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members GMB,MFN applied average,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members GMB,year,2025,2025.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members TGO,MFN applied average,12.0,12.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-bloc-members TGO,year,2025,2025.0,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7.md 7.1 / 7.3,Bloc-table countries at 12.0%,14,14,data/raw/wto_tariff_profiles/TariffProfilesSummary_E.zip (Summ_*_EN_WTP26.xlsx),match,,1
+s7,s7-cet-bands,"Agricultural subheadings, 2025 (% of subheadings)",series n=5,5/5 equal,"data/raw/wto_tariff_profiles/SN_e.pdf (A.1 frequency distribution: duty-free, 0-5, 5-10, 15-25, 25-50)",match,"10-15 band = 0.0; >50 bands = [0.0, 0.0, 0.0] 5/5 points match",5
+s7,s7-cet-bands,"Non-agricultural subheadings, 2025 (% of subheadings)",series n=5,5/5 equal,"data/raw/wto_tariff_profiles/SN_e.pdf (A.1 frequency distribution: duty-free, 0-5, 5-10, 15-25, 25-50)",match,"10-15 band = 0.0; >50 bands = [0.0, 0.0, 0.0] 5/5 points match",5
+s7,s7-cet-bands,"Agricultural imports, 2024 (% of import value)",series n=5,5/5 equal,"data/raw/wto_tariff_profiles/SN_e.pdf (A.1 frequency distribution: duty-free, 0-5, 5-10, 15-25, 25-50)",match,"10-15 band = 0.0; >50 bands = [0.0, 0.0, 0.0] 5/5 points match",5
+s7,s7-cet-bands,"Non-agricultural imports, 2024 (% of import value)",series n=5,5/5 equal,"data/raw/wto_tariff_profiles/SN_e.pdf (A.1 frequency distribution: duty-free, 0-5, 5-10, 15-25, 25-50)",match,"10-15 band = 0.0; >50 bands = [0.0, 0.0, 0.0] 5/5 points match",5
+s7,s7.md 7.1,Agricultural share of subheadings in 20% band,43.8,43.8,SN_e.pdf,match,,1
+s7,s7.md 7.1 / s7-bound-applied,Ag subheadings in 35% band (above 30% binding),10.8,10.8,SN_e.pdf,match,,1
+s7,s7.md 7.1 / s7-bound-applied,Non-ag subheadings in 35% band,0.5,0.5,SN_e.pdf,match,,1
+s7,s7-market-access China Agricultural,year,2024,2024,SN_e.pdf,match,,1
+s7,s7-market-access China Agricultural,exports US$ m,302.0,302.0,SN_e.pdf,match,,1
+s7,s7-market-access China Agricultural,MFN weighted,14.9,14.9,SN_e.pdf,match,,1
+s7,s7-market-access China Agricultural,pref margin,14.8,14.8,SN_e.pdf,match,,1
+s7,s7-market-access China Agricultural,duty after,0.1,0.1,SN_e.pdf,match,,1
+s7,s7-market-access China Agricultural,duty-free value %,99.6,99.6,SN_e.pdf,match,,1
+s7,s7-market-access India Agricultural,year,2024,2024,SN_e.pdf,match,,1
+s7,s7-market-access India Agricultural,exports US$ m,129.0,129.0,SN_e.pdf,match,,1
+s7,s7-market-access India Agricultural,MFN weighted,5.8,5.8,SN_e.pdf,match,,1
+s7,s7-market-access India Agricultural,pref margin,5.1,5.1,SN_e.pdf,match,,1
+s7,s7-market-access India Agricultural,duty after,0.7,0.7,SN_e.pdf,match,,1
+s7,s7-market-access India Agricultural,duty-free value %,80.5,80.5,SN_e.pdf,match,,1
+s7,s7-market-access European Union Agricultural,year,2024,2024,SN_e.pdf,match,,1
+s7,s7-market-access European Union Agricultural,exports US$ m,108.0,108.0,SN_e.pdf,match,,1
+s7,s7-market-access European Union Agricultural,MFN weighted,8.9,8.9,SN_e.pdf,match,,1
+s7,s7-market-access European Union Agricultural,pref margin,8.9,8.9,SN_e.pdf,match,,1
+s7,s7-market-access European Union Agricultural,duty after,0.0,0.0,SN_e.pdf,match,,1
+s7,s7-market-access European Union Agricultural,duty-free value %,100.0,100.0,SN_e.pdf,match,,1
+s7,s7-market-access Viet Nam Agricultural,year,2023,2023,SN_e.pdf,match,,1
+s7,s7-market-access Viet Nam Agricultural,exports US$ m,81.0,81.0,SN_e.pdf,match,,1
+s7,s7-market-access Viet Nam Agricultural,MFN weighted,5.0,5.0,SN_e.pdf,match,,1
+s7,s7-market-access Viet Nam Agricultural,pref margin,0.0,0.0,SN_e.pdf,match,,1
+s7,s7-market-access Viet Nam Agricultural,duty after,5.0,5.0,SN_e.pdf,match,,1
+s7,s7-market-access Viet Nam Agricultural,duty-free value %,0.6,0.6,SN_e.pdf,match,,1
+s7,s7-market-access Mali Agricultural,year,2023,2023,SN_e.pdf,match,,1
+s7,s7-market-access Mali Agricultural,exports US$ m,77.0,77.0,SN_e.pdf,match,,1
+s7,s7-market-access Mali Agricultural,MFN weighted,26.8,26.8,SN_e.pdf,match,,1
+s7,s7-market-access Mali Agricultural,pref margin,26.8,26.8,SN_e.pdf,match,,1
+s7,s7-market-access Mali Agricultural,duty after,0.0,0.0,SN_e.pdf,match,,1
+s7,s7-market-access Mali Agricultural,duty-free value %,100.0,100.0,SN_e.pdf,match,,1
+s7,s7-market-access Mali Non-agricultural,year,2023,2023,SN_e.pdf,match,,1
+s7,s7-market-access Mali Non-agricultural,exports US$ m,1315.0,1315.0,SN_e.pdf,match,,1
+s7,s7-market-access Mali Non-agricultural,MFN weighted,12.4,12.4,SN_e.pdf,match,,1
+s7,s7-market-access Mali Non-agricultural,pref margin,12.4,12.4,SN_e.pdf,match,,1
+s7,s7-market-access Mali Non-agricultural,duty after,0.0,0.0,SN_e.pdf,match,,1
+s7,s7-market-access Mali Non-agricultural,duty-free value %,100.0,100.0,SN_e.pdf,match,,1
+s7,s7-market-access China Non-agricultural,year,2024,2024,SN_e.pdf,match,,1
+s7,s7-market-access China Non-agricultural,exports US$ m,786.0,786.0,SN_e.pdf,match,,1
+s7,s7-market-access China Non-agricultural,MFN weighted,0.3,0.3,SN_e.pdf,match,,1
+s7,s7-market-access China Non-agricultural,pref margin,0.3,0.3,SN_e.pdf,match,,1
+s7,s7-market-access China Non-agricultural,duty after,0.0,0.0,SN_e.pdf,match,,1
+s7,s7-market-access China Non-agricultural,duty-free value %,100.0,100.0,SN_e.pdf,match,,1
+s7,s7-market-access European Union Non-agricultural,year,2024,2024,SN_e.pdf,match,,1
+s7,s7-market-access European Union Non-agricultural,exports US$ m,648.0,648.0,SN_e.pdf,match,,1
+s7,s7-market-access European Union Non-agricultural,MFN weighted,3.7,3.7,SN_e.pdf,match,,1
+s7,s7-market-access European Union Non-agricultural,pref margin,3.7,3.7,SN_e.pdf,match,,1
+s7,s7-market-access European Union Non-agricultural,duty after,0.0,0.0,SN_e.pdf,match,,1
+s7,s7-market-access European Union Non-agricultural,duty-free value %,100.0,100.0,SN_e.pdf,match,,1
+s7,s7-market-access India Non-agricultural,year,2024,2024,SN_e.pdf,match,,1
+s7,s7-market-access India Non-agricultural,exports US$ m,610.0,610.0,SN_e.pdf,match,,1
+s7,s7-market-access India Non-agricultural,MFN weighted,4.5,4.5,SN_e.pdf,match,,1
+s7,s7-market-access India Non-agricultural,pref margin,4.4,4.4,SN_e.pdf,match,,1
+s7,s7-market-access India Non-agricultural,duty after,0.1,0.1,SN_e.pdf,match,,1
+s7,s7-market-access India Non-agricultural,duty-free value %,97.5,97.5,SN_e.pdf,match,,1
+s7,s7-market-access Switzerland Non-agricultural,year,2024,2024,SN_e.pdf,match,,1
+s7,s7-market-access Switzerland Non-agricultural,exports US$ m,556.0,556.0,SN_e.pdf,match,,1
+s7,s7-market-access Switzerland Non-agricultural,MFN weighted,0.0,0.0,SN_e.pdf,match,,1
+s7,s7-market-access Switzerland Non-agricultural,pref margin,0.0,0.0,SN_e.pdf,match,,1
+s7,s7-market-access Switzerland Non-agricultural,duty after,0.0,0.0,SN_e.pdf,match,,1
+s7,s7-market-access Switzerland Non-agricultural,duty-free value %,100.0,100.0,SN_e.pdf,match,,1
+s7,s7-market-access total,exports,4612.0,4612.0,SN_e.pdf,match,,1
+s7,s7-market-access total / s7.md,MFN weighted (export-weighted),6.6,6.583304,SN_e.pdf,match,,1
+s7,s7-market-access total,pref margin,6.5,6.456136,SN_e.pdf,match,,1
+s7,s7-market-access total / s7.md,duty after,0.1,0.127168,SN_e.pdf,match,,1
+s7,s7-market-access total / s7.md,duty-free value %,97.4,97.351973,SN_e.pdf,match,,1
+s7,s7-ntm-chapters,"Rows found in WITS data availability page (SEN 2012, CIV 2012, GHA 2014)",3,3,data/raw/wits_ntm/wits_ntm_dataavailability.html,match,,1
+s7,s7-ntm-chapters,Senegal (2012),series n=7,7/7 equal,data/raw/wits_ntm/wits_ntm_dataavailability.html,match,7/7 points match,7
+s7,s7-ntm-chapters,Côte d'Ivoire (2012),series n=7,7/7 equal,data/raw/wits_ntm/wits_ntm_dataavailability.html,match,7/7 points match,7
+s7,s7-ntm-chapters,Ghana (2014),series n=7,7/7 equal,data/raw/wits_ntm/wits_ntm_dataavailability.html,match,7/7 points match,7
+s7,s7.md 7.4,SEN records total,2575,2575,WITS,match,,1
+s7,s7.md 7.4,SPS share %,50,49.941748,WITS,match,,1
+s7,s7.md 7.4,TBT share %,4,4.0,WITS,match,,1
+s7,s7.md 7.4,E records,21,21,WITS,match,,1
+s7,s7.md 7.4,E share %,0.8,0.815534,WITS,match,,1
+s7,s7.md 7.4,C records,729,729,WITS,match,,1
+s7,s7.md 7.4,P records,427,427,WITS,match,,1
+s7,s7.md 7.4,No Mali row in the WITS inventory,none,absent,WITS,match,,1
+s7,s7-ntm-coverage,Senegal (2012),series n=4,4/4 equal,data/raw/wits_ntm/wits_ntm_summary_SEN.html,match,4/4 points match,4
+s7,s7-ntm-coverage,Côte d'Ivoire (2012),series n=4,4/4 equal,data/raw/wits_ntm/wits_ntm_summary_CIV.html,match,4/4 points match,4
+s7,s7-ntm-coverage,Ghana (2014),series n=4,4/4 equal,data/raw/wits_ntm/wits_ntm_summary_GHA.html,match,4/4 points match,4
+s7,s7-ntm-sectors,Share of import value covered (2012),series n=15,15/15 equal,data/raw/wits_ntm/wits_ntm_summary_SEN.html,match,15/15 points match,15
+s7,s7-ntm-sectors,Share of products covered (2012),series n=15,15/15 equal,data/raw/wits_ntm/wits_ntm_summary_SEN.html,match,15/15 points match,15
+s7,s7.md 7.4,WITS has no NTM data for Mali (summary page),no data,no coverage sentence,data/raw/wits_ntm/wits_ntm_summary_MLI.html,match,,1
+s7,s7.md 7.5 / s7-bits-table,BITs signed,29,29,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7.md 7.5,BITs in force,21,21,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7.md 7.5,Distinct partners,28,28,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7.md 7.5,Morocco treaties,2,2,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table CAN 27 November 2014,in force since,5 August 2016,5 August 2016,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table CAN 27 November 2014,years signature to force,1.7,1.689254,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table CAN 27 November 2014,WB region,North America,North America,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table TUR 15 June 2010,in force since,17 July 2012,17 July 2012,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table TUR 15 June 2010,years signature to force,2.1,2.08898,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table TUR 15 June 2010,WB region,Europe & Central Asia,Europe & Central Asia,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table IND 3 July 2008,in force since,17 October 2009,17 October 2009,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table IND 3 July 2008,years signature to force,1.3,1.289528,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table IND 3 July 2008,WB region,South Asia,South Asia,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table ESP 22 November 2007,in force since,4 February 2011,4 February 2011,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table ESP 22 November 2007,years signature to force,3.2,3.203285,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table ESP 22 November 2007,WB region,Europe & Central Asia,Europe & Central Asia,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table FRA 26 July 2007,in force since,30 May 2010,30 May 2010,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table FRA 26 July 2007,years signature to force,2.8,2.844627,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table FRA 26 July 2007,WB region,Europe & Central Asia,Europe & Central Asia,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table MUS 14 March 2002,in force since,14 October 2009,14 October 2009,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table MUS 14 March 2002,years signature to force,7.6,7.586585,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table MUS 14 March 2002,WB region,Sub-Saharan Africa,Sub-Saharan Africa,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table ITA 13 October 2000,in force since,16 December 2008,16 December 2008,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table ITA 13 October 2000,years signature to force,8.2,8.175222,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table ITA 13 October 2000,WB region,Europe & Central Asia,Europe & Central Asia,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table MYS 10 February 1999,in force since,24 October 2008,24 October 2008,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table MYS 10 February 1999,years signature to force,9.7,9.702943,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table MYS 10 February 1999,WB region,East Asia & Pacific,East Asia & Pacific,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table ZAF 19 June 1998,in force since,29 December 2010,29 December 2010,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table ZAF 19 June 1998,years signature to force,12.5,12.528405,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table ZAF 19 June 1998,WB region,Sub-Saharan Africa,Sub-Saharan Africa,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table QAT 10 June 1998,in force since,9 January 2009,9 January 2009,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table QAT 10 June 1998,years signature to force,10.6,10.584531,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table QAT 10 June 1998,WB region,"Middle East, North Africa, Afghanistan & Pakistan","Middle East, North Africa, Afghanistan & Pakistan",data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table TWN 24 October 1997,in force since,17 May 1999,17 May 1999,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table TWN 24 October 1997,years signature to force,1.6,1.560575,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table TWN 24 October 1997,WB region,No World Bank region,No World Bank region,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table ARG 6 April 1993,in force since,1 February 2010,1 February 2010,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table ARG 6 April 1993,years signature to force,16.8,16.824093,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table ARG 6 April 1993,WB region,Latin America & Caribbean,Latin America & Caribbean,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table KOR 12 July 1984,in force since,2 September 1985,2 September 1985,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table KOR 12 July 1984,years signature to force,1.1,1.141684,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table KOR 12 July 1984,WB region,East Asia & Pacific,East Asia & Pacific,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table TUN 17 May 1984,in force since,7 May 1985,7 May 1985,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table TUN 17 May 1984,years signature to force,1.0,0.971937,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table TUN 17 May 1984,WB region,"Middle East, North Africa, Afghanistan & Pakistan","Middle East, North Africa, Afghanistan & Pakistan",data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table USA 6 December 1983,in force since,25 October 1990,25 October 1990,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table USA 6 December 1983,years signature to force,6.9,6.885695,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table USA 6 December 1983,WB region,North America,North America,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table ROU 19 June 1980,in force since,20 May 1984,20 May 1984,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table ROU 19 June 1980,years signature to force,3.9,3.917864,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table ROU 19 June 1980,WB region,Europe & Central Asia,Europe & Central Asia,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table GBR 7 May 1980,in force since,9 February 1984,9 February 1984,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table GBR 7 May 1980,years signature to force,3.8,3.759069,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table GBR 7 May 1980,WB region,Europe & Central Asia,Europe & Central Asia,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table NLD 3 August 1979,in force since,5 May 1981,5 May 1981,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table NLD 3 August 1979,years signature to force,1.8,1.754962,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table NLD 3 August 1979,WB region,Europe & Central Asia,Europe & Central Asia,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table SWE 24 February 1967,in force since,23 February 1968,23 February 1968,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table SWE 24 February 1967,years signature to force,1.0,0.996578,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table SWE 24 February 1967,WB region,Europe & Central Asia,Europe & Central Asia,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table DEU 24 January 1964,in force since,16 January 1966,16 January 1966,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table DEU 24 January 1964,years signature to force,2.0,1.979466,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table DEU 24 January 1964,WB region,Europe & Central Asia,Europe & Central Asia,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table CHE 16 August 1962,in force since,13 August 1964,13 August 1964,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table CHE 16 August 1962,years signature to force,2.0,1.993155,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table CHE 16 August 1962,WB region,Europe & Central Asia,Europe & Central Asia,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table ARE 22 October 2015,in force since,Not in force,Not in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table ARE 22 October 2015,WB region,"Middle East, North Africa, Afghanistan & Pakistan","Middle East, North Africa, Afghanistan & Pakistan",data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table PRT 25 January 2011,in force since,Not in force,Not in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table PRT 25 January 2011,WB region,Europe & Central Asia,Europe & Central Asia,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table KWT 25 July 2009,in force since,Not in force,Not in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table KWT 25 July 2009,WB region,"Middle East, North Africa, Afghanistan & Pakistan","Middle East, North Africa, Afghanistan & Pakistan",data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table MAR 15 November 2006,in force since,Not in force,Not in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table MAR 15 November 2006,WB region,"Middle East, North Africa, Afghanistan & Pakistan","Middle East, North Africa, Afghanistan & Pakistan",data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table MLI 12 April 2005,in force since,Not in force,Not in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table MLI 12 April 2005,WB region,Sub-Saharan Africa,Sub-Saharan Africa,data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table MAR 18 February 2001,in force since,Not in force,Not in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table MAR 18 February 2001,WB region,"Middle East, North Africa, Afghanistan & Pakistan","Middle East, North Africa, Afghanistan & Pakistan",data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table EGY 5 March 1998,in force since,Not in force,Not in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table EGY 5 March 1998,WB region,"Middle East, North Africa, Afghanistan & Pakistan","Middle East, North Africa, Afghanistan & Pakistan",data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table SYR 14 November 1975,in force since,Not in force,Not in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-table SYR 14 November 1975,WB region,"Middle East, North Africa, Afghanistan & Pakistan","Middle East, North Africa, Afghanistan & Pakistan",data/raw/wdi/country_metadata.json,match,,1
+s7,s7-bits-table,Rows matched to the IIA CSV,29,29,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7.md 7.5,In force with Europe & Central Asia,10,10,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7.md 7.5,In force signed 1997 or earlier,11,11,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7.md 7.5,Busiest signing decade 2000s with 9 of 29,"2000s, 9","2000s, 9",data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7.md 7.5,Last signature year (none since 2015),2015,2015,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7.md 7.5,Last into force: Canada 2016,Canada 2016,Canada 2016,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7.md 7.5,Median years signature to force (in force),2.8,2.844627,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7.md 7.5,All in-force dates 2016 or earlier (latest year),2016,2016,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-timeline,signed cumulative,series n=65,65/65 equal,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,65/65 points match,65
+s7,s7-bits-timeline,in force cumulative,series n=65,65/65 equal,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,65/65 points match,65
+s7,s7 IIA,TIPs CSV columns,,"Short title,Type,Status,Parties,Date of signature,Date of entry into force,Termination date",data/raw/unctad_iia/tips/senegal_iia_navigator_tips.csv,info,,1
+s7,s7.md 7.5 / s7-investment-provisions,Other treaties with investment provisions,15,15,data/raw/unctad_iia/tips/senegal_iia_navigator_tips.csv,match,,1
+s7,s7.md 7.5,of which in force,10,10,data/raw/unctad_iia/tips/senegal_iia_navigator_tips.csv,match,,1
+s7,s7-investment-provisions,Treaty rows equal the TIPs list,15,15,data/raw/unctad_iia/tips/senegal_iia_navigator_tips.csv,match,,1
+s7,s7.md 7.5,"BITs in force with AfCFTA parties: Mauritius, South Africa, Tunisia","MUS, ZAF, TUN","MUS,TUN,ZAF",data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,"African BIT partners in force = MUS, ZAF, TUN (EGY, MAR, MLI are signed only)",1
+s7,s7-bits-fdi-sources,Top 10 investors (official 2022),"GBR,AUS,FRA,NLD,MUS,CHN,IDN,USA,IND,MAR","GBR,AUS,FRA,NLD,MUS,CHN,IDN,USA,IND,MAR",data/raw/imf/imf_dip_SEN_all_indicators.csv,match,,1
+s7,s7-bits-fdi-sources GBR,stock US$ m,2405.0,2405.010291,DIP,match,,1
+s7,s7-bits-fdi-sources GBR,share %,19.9,19.918238,DIP,match,,1
+s7,s7-bits-fdi-sources GBR,BIT status,In force since 1984,in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-fdi-sources AUS,stock US$ m,2075.0,2075.403801,DIP,match,,1
+s7,s7-bits-fdi-sources AUS,share %,17.2,17.188445,DIP,match,,1
+s7,s7-bits-fdi-sources AUS,BIT status,No BIT,no BIT in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-fdi-sources FRA,stock US$ m,1818.0,1818.233617,DIP,match,,1
+s7,s7-bits-fdi-sources FRA,share %,15.1,15.058567,DIP,match,,1
+s7,s7-bits-fdi-sources FRA,BIT status,In force since 2010,in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-fdi-sources NLD,stock US$ m,1171.0,1171.04176,DIP,match,,1
+s7,s7-bits-fdi-sources NLD,share %,9.7,9.69854,DIP,match,,1
+s7,s7-bits-fdi-sources NLD,BIT status,In force since 1981,in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-fdi-sources MUS,stock US$ m,541.0,540.600022,DIP,match,,1
+s7,s7-bits-fdi-sources MUS,share %,4.5,4.477237,DIP,match,,1
+s7,s7-bits-fdi-sources MUS,BIT status,In force since 2009,in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-fdi-sources CHN,stock US$ m,183.0,182.989284,DIP,match,,1
+s7,s7-bits-fdi-sources CHN,share %,1.5,1.515513,DIP,match,,1
+s7,s7-bits-fdi-sources CHN,BIT status,No BIT,no BIT in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-fdi-sources IDN,stock US$ m,144.0,144.15361,DIP,match,,1
+s7,s7-bits-fdi-sources IDN,share %,1.2,1.193877,DIP,match,,1
+s7,s7-bits-fdi-sources IDN,BIT status,No BIT,no BIT in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-fdi-sources USA,stock US$ m,142.0,142.071978,DIP,match,,1
+s7,s7-bits-fdi-sources USA,share %,1.2,1.176637,DIP,match,,1
+s7,s7-bits-fdi-sources USA,BIT status,In force since 1990,in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-fdi-sources IND,stock US$ m,138.0,138.363852,DIP,match,,1
+s7,s7-bits-fdi-sources IND,share %,1.1,1.145926,DIP,match,,1
+s7,s7-bits-fdi-sources IND,BIT status,In force since 2009,in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7-bits-fdi-sources MAR,stock US$ m,117.0,117.169072,DIP,match,,1
+s7,s7-bits-fdi-sources MAR,share %,1.0,0.970391,DIP,match,,1
+s7,s7-bits-fdi-sources MAR,BIT status,"Signed in 2001 and 2006, not in force",no BIT in force,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7.md 7.5,Top-10 investors with a BIT in force,6,6,data/raw/unctad_iia/senegal_iia_navigator_bits.csv,match,,1
+s7,s7.md 7.5,Their share of the stock %,51,51.475145,DIP,match,,1
+s7,s7.md 7.5,Australia share %,17,17.188445,DIP,match,,1
+s7,s7.md 7.5,No named source %,17,17.358873,DIP,match,,1
+s7,s7 DESTA,list columns,,"number,base_treaty,name,entry_type,consolidated,year,entryforceyear,language,typememb,regioncon,wto_listed,wto_name,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13",data/raw/desta/desta_list_of_treaties_02_03.csv,info,,1
+s7,s7 DESTA,indices columns,,"number,base_treaty,name,year,entry_type,full_fta,standards,investments,services,procurement,competition,iprs,depth_index,depth_rasch,flexrigid,flexescape,enforce,enforce01",data/raw/desta/desta_indices_version_02_03.csv,info,,1
+s7,s7-agreements DESTA,treaty matching /West African Economic and Monetary Union|WAEMU|UEMOA/,,West African Economic and Monetary Union; West African Economic and Monetary Union Guinea-Bissau accession,data/raw/desta/desta_list_of_treaties_02_03.csv,info,,1
+s7,s7-agreements DESTA,treaty matching /ECOWAS.*(revised|1993)|Revised.*ECOWAS/,,,data/raw/desta/desta_list_of_treaties_02_03.csv,info,,1
+s7,s7-agreements / s7.md 7.2,DESTA depth index WAEMU,3,3.0,data/raw/desta/desta_indices_version_02_03.csv,match,West African Economic and Monetary Union; flags fta 1 std 1 inv 0 serv 0 proc 0 comp 1 ipr 0,1
+s7,s7-agreements / s7.md 7.2,DESTA depth index ECOWAS revised,2,2.0,data/raw/desta/desta_indices_version_02_03.csv,match,Economic Community Of West African States (ECOWAS); flags fta 1 std 1 inv 0 serv 0 proc 0 comp 0 ipr 0,1
+s7,s7-agreements / s7.md 7.2,AfCFTA has no official DESTA depth index (site's 5 is derived),not in indices,0 rows,data/raw/desta/desta_indices_version_02_03.csv,match,derived score not re-computed,1
+s7,s7-agreements / s7.md 7.2,"WAEMU signed 10 Jan 1994, CU in force 1 Jan 2000",found,found,data/raw/wto_rta/WTO_RTA_AllRTAs_export_2026-11-07.xlsx,match,,1
+s7,s7-agreements / s7.md 7.2,"ECOWAS signed 24 Jul 1993, in force 23 Aug 1995",found,found,data/raw/wto_rta/WTO_RTA_AllRTAs_export_2026-11-07.xlsx,match,,1
+s7,s7-agreements / s7.md 7.2,"AfCFTA signed 21 Mar 2018, in force 30 May 2019",found,found,data/raw/wto_rta/WTO_RTA_AllRTAs_export_2026-11-07.xlsx,match,,1
+s7,s7.md 7.1,"WTO member since 1 January 1995, GATT since 27 September 1963",doc fact,e wto membership senegal MEMBER INFORMATION Senegal and the WTO This page gathers key information on Senegal's participation in the WTO. Senegal has been a WTO member since 1 January 1995 and a member,data/raw/wto/T1.6/wto_senegal_member_page.htm,match,text search in saved raw file,1
+s7,s7.md 7.1 / s7-agreements,Senegal on the WTO LDC list,doc fact,a Guinea Guinea Bissau Haiti Lao People�s Democratic Republic Lesotho Liberia Madagascar Malawi Mali Mauritania Mozambique Myanmar Nepal Niger Rwanda Samoa --> Senegal Sierra Leone Solomon Islands Tan,data/raw/wto/t17_wto_ldc_members_page_2026-11-07.html,match,text search in saved raw file,1
+s7,s7.md 7.1 / s7-bound-applied,2017 review: 115 tariff lines applied above the binding,doc fact,://www.ansd.sn. WT/TPR/S/362 • Senegal - 415 -2009 2010 2011 2012 2013 2014 2015 2016 Nominal effective exchange rate 116.7 111.4 112.9 110.4 114.9 117.8 113.1 115.4 (2000 = 100) Real effective exchan,data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.4 / s7-restrictions,"Onion freeze January-August, potato January-June",doc fact,"f. value, plus the duties and taxes payable, except for VAT and the registration tax. 3.25. Senegal has abolished the surtax previously levied on the import of onions and potatoes, as well as the para",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.4,Poultry ban since 2005,doc fact,"st a higher rate (25.7% in 2013). The proportion of the population living below the monetary poverty line remains high, albeit trending downwards from 48.3% in 2005 to 46.7% in 2011. Table 1.1 Main ma",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.4,No import licensing regime notified (para 3.26),doc fact,"xes ........................................................................................................... 431 3.1.6 Import prohibitions, restrictions and licensing ..............................",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.7,"Groundnut export duty CFAF 15 / 40 per kg (January 2017, para 3.38)",doc fact," lack of network coverage in some areas. Certain goods deemed to be sensitive require an escort up to the border.24 3.2.2 Export taxes, duties and levies 3.38. Since January 2017, exit duty amounting ",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.7,Scrap metal export ban May 2013,doc fact,"on the export of some products pursuant to the community provisions (common report, section 3.2.3), and to multilateral agreements it has signed. The export of scrap metal and ferrous by-products has ",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.7,"Mining Code: free 10% state stake, up to 25% more (para 4.31)",doc fact," also required for the opening and exploitation of quarries. 4.31. The resources of the soil and subsoil in Senegal belong to the State, which has a right to a free 10% share in the equity capital of ",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.6,"Diass: CFAF 100 million, 150 jobs, 60% exports",doc fact,"operty taxes. 2.35. In May 2017, a new zone was created in Diass under the ZES regime.24 The zone is dedicated to enterprises with a minimum investment of CFAF 100 million and which are able to create",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.6,"Tax exemptions CFAF 122.1 bn (2012), 64.0 bn (2013), 4.8%, Mining Code 41.0",doc fact,"ons. Table 3.3 Exemptions from duties and taxes, 2009-2013 (CFAF billion, unless otherwise indicated) 2009 2010 2011 2012 2013 Total exemptions 64.7 87.8 107.6 122.1 64.0 - Mining Code 18.2 60.1 82.9 ",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.6,... 64.0 bn and 4.8% of fiscal revenue,doc fact,"able 3.3 Exemptions from duties and taxes, 2009-2013 (CFAF billion, unless otherwise indicated) 2009 2010 2011 2012 2013 Total exemptions 64.7 87.8 107.6 122.1 64.0 - Mining Code 18.2 60.1 82.9 102.0 ",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.6,... Mining Code 41.0 bn,doc fact,"s, 2009-2013 (CFAF billion, unless otherwise indicated) 2009 2010 2011 2012 2013 Total exemptions 64.7 87.8 107.6 122.1 64.0 - Mining Code 18.2 60.1 82.9 102.0 41.0 - Petroleum Code 0.1 0.1 3.4 1.7 9.",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.6,"EFE: 15% vs 30% corporate tax, 80% export requirement",doc fact,"e duties and taxes provided that they re-export at least 40% of the compensating products. The free export enterprises regime, with the obligation to re-export 80% of output, has expired (section 2.4.",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.6,'the main tools for promoting exports in Senegal' (para 3.42),doc fact,"loans on favourable terms (for companies showing export potential). 3.42. The free zone regime and, since 2017, the Special Economic Zone (ZES) regime, are the main tools for promoting exports in Sene",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.5,"2017 review: 28 BITs signed, 16 in force",doc fact,"ng below the monetary poverty line remains high, albeit trending downwards from 48.3% in 2005 to 46.7% in 2011. Table 1.1 Main macroeconomic indicators, 2009-2016 2009 2010 2011 2012 2013 2014 2015 20",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.7,Fisheries Code 2015: monofilament nets banned,doc fact,"the obligation of local landing. 4.27. The Maritime Fisheries Code provides, among other things, for the consideration of port State measures9, bans the use of monofilament nets, and obliges foreign v",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.3,WAEMU rule of origin 30% value added or 4-digit heading change (2017 review),doc fact," of harmonization at the community level and include numerous exceptions and exemptions made necessary by relatively high corporation tax, amounting to 25% and 30% of the profits, as provided in the c",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf,match,text search in saved raw file,1
+s7,s7.md data note,WTO 2017 review dates the WAEMU Treaty 11 January 1994,doc fact,"omponent, the West African Economic and Monetary Union (WAEMU) complements the West African Monetary Union (WAMU) (section 1.2). The WAEMU Treaty was signed on 11 January 1994 by all member States exc",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.2,Cotonou one-way preferences ended 31 December 2007,doc fact,oducts and most processed agricultural products originating in 78 ACP countries (excluding South Africa) to enter on a duty-free and non-reciprocal basis up to 31 December 2007.19 Development aid is p,data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.2,"West Africa EPA initialled 30 June 2014 (WTO TPR government report G/362, para 6.16)",doc fact,". Negotiations are still under way with some of the other countries, namely Morocco, Tunisia, Algeria and Egypt. 6.16. The negotiations with the European Union concluded on 30 June 2014 in Ouagadougou",data/raw/wto/t17_wto_tpr_WT-TPR-G-362_govt_report_waemu_2017_g362_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.3,ECOWAS single currency first targeted for 2020,doc fact,"supplementary measure of national application is supposed to allow member States, if needed, to adjust over a transitional period of five years until 1 January 2020. 11. This supplementary provision c",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.3,ECOWAS CET applied since 1 January 2015,doc fact,"al tariff (CET) replaced that of WAEMU, which had been in effect since 2000.27 The ECOWAS CET has been applied by all member States since it came into force on 1 January 2015, with the exception of Gu",data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf,match,text search in saved raw file,1
+s7,s7.md 7.2,AGOA beneficiary in WTO preference database,doc fact,"-2015 31-Dec-2020 85 326 764 Korea, Republic of Preferential Tariff for LDCs - Republic of Korea LDC-specific 0 01-Jan-2000 52 285 410 United States of America African Growth and Opportunity Act Other",data/raw/wto/t17_wto_ptadb_senegal_beneficiary_page_2026-11-07.html,match,text search in saved raw file,1
+s7,s7.md 7.2,WTO record of AGOA from 18 May 2000,doc fact,s - United Kingdom (31.12.2020 to 18.06.2023) GSP 3 01-Jan-2021 18-Jun-2023 99 321 826 United States of America African Growth and Opportunity Act Other PTAs 1 18-May-2000 37 340 840 United States of ,data/raw/wto/t17_wto_ptadb_all_pta_list_2026-11-07.html,match,text search in saved raw file,1
+s7,s7.md 7.7,WIR 2026: 7 LDCs facing new ISDS cases in 2025,doc fact," China accounted 26 Chapter I International investment trends for nearly one fifth of the country's total FDI inflows, with its share having risen steadily for seven consecutive years to nearly four t",data/raw/unctad_wir/t17_unctad_wir2026_en.pdf,match,text search in saved raw file,1
+s7,s7.md 7.7,"WIR 2026: phosphate royalty 5% raw, 1.5% acid",doc fact,"hat varies by mineral and by the degree and location of processing. In the phosphate value chain, the Code applies a 5 per cent royalty to phosphate rock and a 1.5 per cent royalty to phosphate acid, ",data/raw/unctad_wir/t17_unctad_wir2026_en.pdf,match,text search in saved raw file,1
+s7,s7.md 7.6,"WIR 2026: Strategic Investment Regime, Socially Responsible Investment",doc fact," import substitution, and links approval to obligations on national skills, local inputs, quality standards, reporting, and technology and skills transfer. The Socially Responsible Investment regime l",data/raw/unctad_wir/t17_unctad_wir2026_en.pdf,match,text search in saved raw file,1
+s7,s7.md 7.7,"WIR 2019: petroleum code January 2019, national interests and local content",doc fact,"established a framework for FDI screening in April 2019. (For further information on rising national security-related concerns, see subsection III.3.) (ii) New local content requirements Several count",data/raw/unctad_wir/t17_unctad_wir2019_en.pdf,match,text search in saved raw file,1
+s7,s7.md 7.6,WIR 2019: Senegal among early African export zone countries (1970s),doc fact,"gal 6 Togo $0.3 .. 6 Congo, D R e e m pu o b c l r ic a t o ic f $0.2 -28.4% United States 4 4 Cambodia $0.1 +7.9% Norway 4 6 Liberia $0.1 +55.2% Singapore 4 1 Senegal $0.1 -11.3% South Africa 3 2 201",data/raw/unctad_wir/t17_unctad_wir2019_en.pdf,match,text search in saved raw file,1
+s7,s7.md 7.7,BCEAO 2024: Q4 2024 groundnut seed export restrictions shifted sales toward crude oil (two-column text interleaved),doc fact,"e la filière horticole, constituée majoritairement de fruits (65,4%), les Il convient de relever que la mise en œuvre, exportations se sont établies à 144,7 au dernier trimestre 2024, de mesures de mi",data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf,match,text search in saved raw file,1
+s7,s7.md 7.3 (pending clearance),ECOWAS 19 July 2026: Senegal's president chairs ECOWAS,doc fact,"ISIONS OF THE 69TH ECOWAS SUMMIT OF HEADS OF STATE AND GOVERNMENT, HELD ON 19 JULY 2026 IN FREETOWN, SIERRA LEONE Jul 19, 2026 1 min read H.E. BASSIROU DIOMAYE FAYE, PRESIDENT OF THE REPUBLIC OF SENEG",data/raw/ecowas/2026-07-19_key_decisions_69th_summit.txt,match,text search in saved raw file,1
+s7,s7.md 7.7 (pending clearance),ECOWAS statement: goods from the 3 keep ECOWAS free-trade treatment,doc fact,"tity cards bearing ECOWAS logo held by the citizens of Burkina Faso, the Republic of Mali and the Republic of Niger, until further notice. b) continue to treat goods and services coming from the three",data/raw/ecowas/FINAL_Press-Statement-_-ECOWAS-_-Withdrawal-BURKINA_MALI_NIGER.pdf,match,text search in saved raw file,1
+s7,s7.md 7.6 (pending clearance),Law 2017-07: 3% tax on domestic turnover,doc fact,"cas où une entreprise exonérée réalise une partie de son chiffre d'affaires sur le territoire douanier national, il lui est appliqué une taxe supplémentaire de 3% sur cette partie du chiffre d'affaire",data/raw/sez_official/faolex_sen165641.pdf,match,text search in saved raw file,1
+s7,s7.md 7.2 (pending clearance),AfCFTA Secretariat status of tariff offers (Senegal),doc fact,ho Libéria Madagascar Malawi Mali Mauritanie Maurice Maroc Mozambique Namibie Niger Nigeria Rwanda République arabe sahraouie démocratique São Tomé-et-Príncipe Sénégal Seychelles Sierra Leone Somalie ,data/raw/afcfta_secretariat/etat_des_lieux_offres_tarifaires_septembre_2026.txt,match,text search in saved raw file,1
+s7,s7.md 7.6 / s7-sez-regime,Hydrocarbons + mining + construction + energy share of 2024 debt inflows,58.4,58.397262,BCEAO 2024 (see s6),match,,1
+s7,s7-agreements / s7.md 7.2,AfCFTA DESTA depth score 5 (site's own calculation),5,,data/raw/desta/desta_version_02_03.csv (content coding) + explanatory_notes_indices_final.pdf,not re-derived,"The site labels it derived, not official. DESTA's indices file has no AfCFTA row (checked). The 0-7 count from DESTA's content coding was not recomputed.",1

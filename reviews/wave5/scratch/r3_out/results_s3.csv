@@ -1,0 +1,562 @@
+section,where,item,shown,derived,raw_file,status,note,points
+s3,s3-openness,Senegal,series n=23,23/23 equal,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,23/23 points match,23
+s3,s3-openness,Cote d'Ivoire,series n=23,23/23 equal,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,23/23 points match,23
+s3,s3-openness,Ghana,series n=22,22/22 equal,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,22/22 points match,22
+s3,s3-openness,Mali,series n=23,23/23 equal,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,23/23 points match,23
+s3,s3-openness,Sub-Saharan Africa,series n=14,14/14 equal,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,14/14 points match,14
+s3,s3-openness,World,series n=23,23/23 equal,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,23/23 points match,23
+s3,s3-openness / s3.md / home,SEN 2025,71.1,71.068706,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness / s3.md,SEN 2003,50.8,50.82122,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3.md,Peak 79.4% in 2022,79.4 in 2022,79.4 in 2022,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness / s3.md,SEN avg 2011-2024,63.1,63.095254,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness / s3.md,SSF avg 2011-2024,57.8,57.840467,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness note,SSF has values only 2011-2024 within 2003-2025 (14 years),"2011-2024, 14","2011-2024, 14",data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness note,2024 is the latest year with >= 160 economies,2024,"2024: 172, 2025: 138",data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness-rank SEN,value 2024,68.2,68.236351,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness-rank SEN,global,107 of 172,107 of 172,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness-rank SEN,SSA,18 of 42,18 of 42,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness-rank CIV,value 2024,51.3,51.264985,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness-rank CIV,global,130 of 172,130 of 172,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness-rank CIV,SSA,23 of 42,23 of 42,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness-rank GHA,value 2024,69.0,68.966872,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness-rank GHA,global,106 of 172,106 of 172,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness-rank GHA,SSA,17 of 42,17 of 42,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness-rank MLI,value 2024,49.8,49.766485,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness-rank MLI,global,133 of 172,133 of 172,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness-rank MLI,SSA,25 of 42,25 of 42,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness-rank SSF,aggregate 2024,55.7,55.676766,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness-rank / s3.md,median all ranked 2024,79.9,79.947278,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness-rank / s3.md,median SSA 2024,59.0,59.01496,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness rank field / home,global,107 of 172,107 of 172,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-openness rank field / home,SSA,18 of 42,18 of 42,data/raw/wdi/NE.TRD.GNFS.ZS/API_NE.TRD.GNFS.ZS_DS2_en_csv_v2_1202.csv,match,,1
+s3,s3-exports-imports-gdp,Senegal: exports,series n=23,23/23 equal,data/raw/wdi/NE.EXP.GNFS.ZS/API_NE.EXP.GNFS.ZS_DS2_en_csv_v2_4727.csv,match,23/23 points match,23
+s3,s3-exports-imports-gdp,Senegal: imports,series n=23,23/23 equal,data/raw/wdi/NE.IMP.GNFS.ZS/API_NE.IMP.GNFS.ZS_DS2_en_csv_v2_7454.csv,match,23/23 points match,23
+s3,s3-exports-imports-gdp,Sub-Saharan Africa: exports,series n=23,23/23 equal,data/raw/wdi/NE.EXP.GNFS.ZS/API_NE.EXP.GNFS.ZS_DS2_en_csv_v2_4727.csv,match,23/23 points match,23
+s3,s3-exports-imports-gdp,Sub-Saharan Africa: imports,series n=23,23/23 equal,data/raw/wdi/NE.IMP.GNFS.ZS/API_NE.IMP.GNFS.ZS_DS2_en_csv_v2_7454.csv,match,23/23 points match,23
+s3,s3-exports-imports-gdp / s3.md,imports 2025,38.6,38.580838,data/raw/wdi/NE.IMP.GNFS.ZS/API_NE.IMP.GNFS.ZS_DS2_en_csv_v2_7454.csv,match,,1
+s3,s3-exports-imports-gdp / s3.md,exports 2025,32.5,32.487868,data/raw/wdi/NE.EXP.GNFS.ZS/API_NE.EXP.GNFS.ZS_DS2_en_csv_v2_4727.csv,match,,1
+s3,s3-exports-imports-gdp / s3.md,gap 2025,6.1,6.09297,data/raw/wdi/NE.IMP.GNFS.ZS/API_NE.IMP.GNFS.ZS_DS2_en_csv_v2_7454.csv,match,,1
+s3,s3-goods-balance,Goods exports bn,series n=21,21/21 equal,data/raw/wdi/BX.GSR.MRCH.CD/API_BX.GSR.MRCH.CD_DS2_en_csv_v2_11742.csv,match,21/21 points match,21
+s3,s3-goods-balance,Goods imports bn,series n=21,21/21 equal,data/raw/wdi/BM.GSR.MRCH.CD/API_BM.GSR.MRCH.CD_DS2_en_csv_v2_1504.csv,match,21/21 points match,21
+s3,s3-goods-balance,Goods balance bn (BX - BM),series n=21,21/21 equal,data/raw/wdi/BX.GSR.MRCH.CD/API_BX.GSR.MRCH.CD_DS2_en_csv_v2_11742.csv,match,21/21 points match,21
+s3,s3-goods-balance,Goods balance bn vs BN.GSR.MRCH.CD,series n=21,21/21 equal,data/raw/wdi/BN.GSR.MRCH.CD/API_BN.GSR.MRCH.CD_DS2_en_csv_v2_23525.csv,match,21/21 points match,21
+s3,s3-goods-balance / s3.md / home,Goods deficit in every year 2003-2023 (21 years),21 of 21,21 of 21,data/raw/wdi/BX.GSR.MRCH.CD/API_BX.GSR.MRCH.CD_DS2_en_csv_v2_11742.csv,match,,1
+s3,s3-goods-balance / s3.md,goods exports 2023 bn,5.5,5.520415,data/raw/wdi/BX.GSR.MRCH.CD/API_BX.GSR.MRCH.CD_DS2_en_csv_v2_11742.csv,match,,1
+s3,s3-goods-balance / s3.md,goods imports 2023 bn,10.8,10.840983,data/raw/wdi/BM.GSR.MRCH.CD/API_BM.GSR.MRCH.CD_DS2_en_csv_v2_1504.csv,match,,1
+s3,s3-goods-balance / s3.md,goods gap 2023 bn,5.3,5.320569,data/raw/wdi/BX.GSR.MRCH.CD/API_BX.GSR.MRCH.CD_DS2_en_csv_v2_11742.csv,match,,1
+s3,s3-goods-balance / s3.md / home,goods deficit 2023 % GDP (BN.GSR.MRCH.CD / WDI GDP),-17.3,-17.332913,data/raw/wdi/BN.GSR.MRCH.CD/API_BN.GSR.MRCH.CD_DS2_en_csv_v2_23525.csv,match,,1
+s3,s3-goods-balance note,Widest dollar gap in 2023,2023,2023,data/raw/wdi/BX.GSR.MRCH.CD/API_BX.GSR.MRCH.CD_DS2_en_csv_v2_11742.csv,match,,1
+s3,s3-goods-balance note / s3.md,Widest % GDP in 2008 at 20.2%,"2008, -20.2","2008, -20.2",data/raw/wdi/BN.GSR.MRCH.CD/API_BN.GSR.MRCH.CD_DS2_en_csv_v2_23525.csv,match,,1
+s3,s3-goods-balance / s3.md,exports 2023/2003,4.4,4.393196,data/raw/wdi/BX.GSR.MRCH.CD/API_BX.GSR.MRCH.CD_DS2_en_csv_v2_11742.csv,match,,1
+s3,s3-goods-balance / s3.md,imports 2023/2003,5.3,5.251999,data/raw/wdi/BM.GSR.MRCH.CD/API_BM.GSR.MRCH.CD_DS2_en_csv_v2_1504.csv,match,,1
+s3,s3-goods-balance-peers,Senegal,series n=21,21/21 equal,data/raw/wdi/BN.GSR.MRCH.CD/API_BN.GSR.MRCH.CD_DS2_en_csv_v2_23525.csv,match,21/21 points match,21
+s3,s3-goods-balance-peers,Cote d'Ivoire,series n=20,20/20 equal,data/raw/wdi/BN.GSR.MRCH.CD/API_BN.GSR.MRCH.CD_DS2_en_csv_v2_23525.csv,match,20/20 points match,20
+s3,s3-goods-balance-peers,Ghana,series n=23,23/23 equal,data/raw/wdi/BN.GSR.MRCH.CD/API_BN.GSR.MRCH.CD_DS2_en_csv_v2_23525.csv,match,23/23 points match,23
+s3,s3-goods-balance-peers,Mali,series n=22,22/22 equal,data/raw/wdi/BN.GSR.MRCH.CD/API_BN.GSR.MRCH.CD_DS2_en_csv_v2_23525.csv,match,22/22 points match,22
+s3,s3-goods-balance-peers / s3.md,CIV 2024,6.3,6.262269,data/raw/wdi/BN.GSR.MRCH.CD/API_BN.GSR.MRCH.CD_DS2_en_csv_v2_23525.csv,match,,1
+s3,s3-goods-balance-peers / s3.md,CIV latest year,2024,2024,data/raw/wdi/BN.GSR.MRCH.CD/API_BN.GSR.MRCH.CD_DS2_en_csv_v2_23525.csv,match,,1
+s3,s3-goods-balance-peers / s3.md,GHA 2025,12.1,12.079409,data/raw/wdi/BN.GSR.MRCH.CD/API_BN.GSR.MRCH.CD_DS2_en_csv_v2_23525.csv,match,,1
+s3,s3-goods-balance-peers / s3.md,GHA latest year,2025,2025,data/raw/wdi/BN.GSR.MRCH.CD/API_BN.GSR.MRCH.CD_DS2_en_csv_v2_23525.csv,match,,1
+s3,s3-goods-balance-peers / s3.md,MLI 2024,0.0,-0.044785,data/raw/wdi/BN.GSR.MRCH.CD/API_BN.GSR.MRCH.CD_DS2_en_csv_v2_23525.csv,match,,1
+s3,s3-goods-balance-peers / s3.md,MLI latest year,2024,2024,data/raw/wdi/BN.GSR.MRCH.CD/API_BN.GSR.MRCH.CD_DS2_en_csv_v2_23525.csv,match,,1
+s3,s3-services-balance,Services exports bn,series n=21,21/21 equal,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,21/21 points match,21
+s3,s3-services-balance,Services imports bn,series n=21,21/21 equal,data/raw/wdi/BM.GSR.NFSV.CD/API_BM.GSR.NFSV.CD_DS2_en_csv_v2_7712.csv,match,21/21 points match,21
+s3,s3-services-balance,Services balance bn,series n=21,21/21 equal,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,21/21 points match,21
+s3,s3-services-balance / s3.md,services exports 2023 bn,1.5,1.480427,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,,1
+s3,s3-services-balance / s3.md,services imports 2023 bn,4.1,4.07523,data/raw/wdi/BM.GSR.NFSV.CD/API_BM.GSR.NFSV.CD_DS2_en_csv_v2_7712.csv,match,,1
+s3,s3-services-balance / s3.md,services deficit 2023 bn,2.6,2.594802,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,,1
+s3,s3-services-balance / s3.md / home,services deficit 2023 % GDP,-8.5,-8.453135,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,,1
+s3,s3-services-balance / s3.md / home,No services surplus in 21 years 2003-2023,0 surplus of 21,0 surplus of 21,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,,1
+s3,s3-services-balance-peers / s3.md,services balance avg 2003-2023 % GDP,-2.2,-2.1654,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,,1
+s3,s3-services-balance-peers,Senegal,series n=21,21/21 equal,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,21/21 points match,21
+s3,s3-services-balance-peers,Cote d'Ivoire,series n=20,20/20 equal,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,20/20 points match,20
+s3,s3-services-balance-peers,Ghana,series n=23,23/23 equal,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,23/23 points match,23
+s3,s3-services-balance-peers,Mali,series n=22,22/22 equal,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,22/22 points match,22
+s3,s3-services-balance-peers / s3.md,CIV 2024,-6.2,-6.22017,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,,1
+s3,s3-services-balance-peers / s3.md,GHA 2025,-4.0,-4.009524,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,,1
+s3,s3-services-balance-peers / s3.md,MLI 2024,-4.8,-4.788773,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,,1
+s3,s3-current-account,Senegal,series n=21,21/21 equal,data/raw/wdi/BN.CAB.XOKA.GD.ZS/API_BN.CAB.XOKA.GD.ZS_DS2_en_csv_v2_4881.csv,match,21/21 points match,21
+s3,s3-current-account,Cote d'Ivoire,series n=20,20/20 equal,data/raw/wdi/BN.CAB.XOKA.GD.ZS/API_BN.CAB.XOKA.GD.ZS_DS2_en_csv_v2_4881.csv,match,20/20 points match,20
+s3,s3-current-account,Ghana,series n=23,23/23 equal,data/raw/wdi/BN.CAB.XOKA.GD.ZS/API_BN.CAB.XOKA.GD.ZS_DS2_en_csv_v2_4881.csv,match,23/23 points match,23
+s3,s3-current-account,Mali,series n=22,22/22 equal,data/raw/wdi/BN.CAB.XOKA.GD.ZS/API_BN.CAB.XOKA.GD.ZS_DS2_en_csv_v2_4881.csv,match,22/22 points match,22
+s3,s3-current-account / s3.md,CA deficit 21 of 21 years,21 of 21,21 of 21,data/raw/wdi/BN.CAB.XOKA.GD.ZS/API_BN.CAB.XOKA.GD.ZS_DS2_en_csv_v2_4881.csv,match,,1
+s3,s3-current-account / s3.md,CA average 2003-2023,-8.6,-8.589199,data/raw/wdi/BN.CAB.XOKA.GD.ZS/API_BN.CAB.XOKA.GD.ZS_DS2_en_csv_v2_4881.csv,match,,1
+s3,s3-current-account / s3.md,Widest CA gap -19.9 in 2022,-19.9 in 2022,-19.9 in 2022,data/raw/wdi/BN.CAB.XOKA.GD.ZS/API_BN.CAB.XOKA.GD.ZS_DS2_en_csv_v2_4881.csv,match,,1
+s3,s3-current-account / s3.md,CA 2023,-19.8,-19.78034,data/raw/wdi/BN.CAB.XOKA.GD.ZS/API_BN.CAB.XOKA.GD.ZS_DS2_en_csv_v2_4881.csv,match,,1
+s3,s3-current-account / s3.md,G&S deficit 2023 % GDP (BN.GSR.GNFS.CD / GDP),-25.8,-25.786049,data/raw/wdi/BN.GSR.GNFS.CD/API_BN.GSR.GNFS.CD_DS2_en_csv_v2_6284.csv,match,,1
+s3,takeaways (data-quality),"Max relative gap net G&S vs goods net + services net (%, 4 economies)",0.006,0.005787,"WDI BN.GSR.GNFS.CD, BN.GSR.MRCH.CD, BX/BM.GSR.NFSV.CD",match,,1
+s3,s3-services-share,Senegal,series n=21,21/21 equal,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,21/21 points match,21
+s3,s3-services-share,Cote d'Ivoire,series n=20,20/20 equal,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,20/20 points match,20
+s3,s3-services-share,Ghana,series n=23,23/23 equal,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,23/23 points match,23
+s3,s3-services-share,Mali,series n=22,22/22 equal,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,22/22 points match,22
+s3,s3-services-share / s3.md,services share 2003,31.1,31.12938,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,,1
+s3,s3-services-share / s3.md,services share 2023,21.1,21.146417,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,,1
+s3,s3-services-share / s3.md,Peak 41.5% in 2007,41.5 in 2007,41.5 in 2007,data/raw/wdi/BX.GSR.NFSV.CD/API_BX.GSR.NFSV.CD_DS2_en_csv_v2_707.csv,match,,1
+s3,s3-export-structure,Agriculture and food,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-export-structure,Fish,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-export-structure,Fuels and mining,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-export-structure,Chemicals,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-export-structure,Manufacturing,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-export-structure,Other,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-import-structure,Agriculture and food,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-import-structure,Fish,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-import-structure,Fuels and mining,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-import-structure,Chemicals,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-import-structure,Manufacturing,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-import-structure,Other,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-composition-shift-table Exports Agriculture and food,2003,20.1,20.083449,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Agriculture and food,2013,24.2,24.156172,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Agriculture and food,2024,17.9,17.916712,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Agriculture and food,change,-2.2,-2.166737,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,change shown to 1 dp; tolerance 0.05 + rounding of the two shares,1
+s3,s3-composition-shift-table Exports Fish,2003,25.8,25.77467,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Fish,2013,15.2,15.240639,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Fish,2024,6.2,6.180708,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Fish,change,-19.6,-19.593962,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,change shown to 1 dp; tolerance 0.05 + rounding of the two shares,1
+s3,s3-composition-shift-table Exports Fuels (HS 27),2003,8.2,8.150049,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Fuels (HS 27),2013,6.7,6.723289,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Fuels (HS 27),2024,31.0,31.036017,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Fuels (HS 27),change,22.9,22.885967,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,change shown to 1 dp; tolerance 0.05 + rounding of the two shares,1
+s3,"s3-composition-shift-table Exports Mining excluding fuels (gold, phosphates, cement, ores)",2003,4.8,4.801383,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,"s3-composition-shift-table Exports Mining excluding fuels (gold, phosphates, cement, ores)",2013,25.3,25.258728,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,"s3-composition-shift-table Exports Mining excluding fuels (gold, phosphates, cement, ores)",2024,22.6,22.553028,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,"s3-composition-shift-table Exports Mining excluding fuels (gold, phosphates, cement, ores)",change,17.8,17.751644,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,change shown to 1 dp; tolerance 0.05 + rounding of the two shares,1
+s3,s3-composition-shift-table Exports Chemicals,2003,21.4,21.356505,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Chemicals,2013,7.7,7.738605,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Chemicals,2024,9.4,9.374154,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Chemicals,change,-12.0,-11.982351,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,change shown to 1 dp; tolerance 0.05 + rounding of the two shares,1
+s3,s3-composition-shift-table Exports Manufacturing,2003,19.8,19.785434,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Manufacturing,2013,20.8,20.845701,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Manufacturing,2024,12.9,12.910191,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Manufacturing,change,-6.9,-6.875243,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,change shown to 1 dp; tolerance 0.05 + rounding of the two shares,1
+s3,s3-composition-shift-table Exports Other,2003,0.0,0.04851,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Other,2013,0.0,0.036865,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Other,2024,0.0,0.029191,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Exports Other,change,-0.0,-0.019319,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,change shown to 1 dp; tolerance 0.05 + rounding of the two shares,1
+s3,s3-composition-shift-table Imports Agriculture and food,2003,26.8,26.751927,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Agriculture and food,2013,22.3,22.288445,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Agriculture and food,2024,19.1,19.108698,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Agriculture and food,change,-7.6,-7.643229,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,change shown to 1 dp; tolerance 0.05 + rounding of the two shares,1
+s3,s3-composition-shift-table Imports Fish,2003,0.2,0.1921,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Fish,2013,0.3,0.299984,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Fish,2024,0.7,0.730854,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Fish,change,0.5,0.538754,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,change shown to 1 dp; tolerance 0.05 + rounding of the two shares,1
+s3,s3-composition-shift-table Imports Fuels (HS 27),2003,17.3,17.319357,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Fuels (HS 27),2013,25.9,25.864734,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Fuels (HS 27),2024,26.8,26.840849,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Fuels (HS 27),change,9.5,9.521492,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,change shown to 1 dp; tolerance 0.05 + rounding of the two shares,1
+s3,"s3-composition-shift-table Imports Mining excluding fuels (gold, phosphates, cement, ores)",2003,2.6,2.627637,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,"s3-composition-shift-table Imports Mining excluding fuels (gold, phosphates, cement, ores)",2013,0.7,0.674728,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,"s3-composition-shift-table Imports Mining excluding fuels (gold, phosphates, cement, ores)",2024,0.9,0.892344,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,"s3-composition-shift-table Imports Mining excluding fuels (gold, phosphates, cement, ores)",change,-1.7,-1.735293,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,change shown to 1 dp; tolerance 0.05 + rounding of the two shares,1
+s3,s3-composition-shift-table Imports Chemicals,2003,8.9,8.94654,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Chemicals,2013,8.0,7.979458,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Chemicals,2024,6.3,6.269632,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Chemicals,change,-2.7,-2.676908,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,change shown to 1 dp; tolerance 0.05 + rounding of the two shares,1
+s3,s3-composition-shift-table Imports Manufacturing,2003,44.1,44.146735,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Manufacturing,2013,42.9,42.875487,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Manufacturing,2024,46.2,46.1553,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Manufacturing,change,2.0,2.008566,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,change shown to 1 dp; tolerance 0.05 + rounding of the two shares,1
+s3,s3-composition-shift-table Imports Other,2003,0.0,0.015704,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Other,2013,0.0,0.017164,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Other,2024,0.0,0.002322,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table Imports Other,change,-0.0,-0.013382,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,change shown to 1 dp; tolerance 0.05 + rounding of the two shares,1
+s3,s3.md / home / takeaways (exports),Fuels and mining 2003,13.0,12.951433,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / home / takeaways (exports),Fuels and mining 2024,53.6,53.589044,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / home / takeaways (exports),Agriculture and food 2024,17.9,17.916712,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / home / takeaways (exports),Manufacturing 2024,12.9,12.910191,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / home / takeaways (exports),Chemicals 2024,9.4,9.374154,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / home / takeaways (exports),Fish 2024,6.2,6.180708,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / home / takeaways (exports),Chemicals 2003,21.4,21.356505,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / home / takeaways (exports),Fish 2003,25.8,25.77467,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / takeaways (imports),Manufacturing 2024,46.2,46.1553,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / takeaways (imports),Agriculture and food 2024,19.1,19.108698,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / takeaways (imports),Chemicals 2024,6.3,6.269632,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / takeaways (imports),Manufacturing 2003,44.1,44.146735,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / takeaways (imports),Fuels and mining 2024,27.7,27.733193,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md (imports),Fuels (HS 27) 2024,26.8,26.840849,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md,Fuels (HS 27) exports 2024,31.0,31.036017,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md,Other mining exports 2024,22.6,22.553028,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table takeaway / s3.md,Chem + Manuf exports 2003,41.1,41.141939,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-composition-shift-table takeaway / s3.md,Chem + Manuf exports 2024,22.3,22.284345,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-import-structure takeaway,Manuf + Chem imports 2024,52.4,52.424932,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-import-structure takeaway,Manuf + Chem imports 2003,53.1,53.093274,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-export-structure note / s3.md,BACI exports 2024 bn,6.8,6.827641,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-import-structure note / s3.md,BACI imports 2024 bn,14.2,14.165669,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-commodity-shift,Senegal,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-commodity-shift,Cote d'Ivoire,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-commodity-shift,Ghana,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-commodity-shift,Mali,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,takeaways (data-quality),"Manufactures share HS6 file vs HS2 file, max gap (points)",0.0,0.0,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / home,SEN manufactures 2003,40.6,40.635381,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / home,SEN manufactures 2024,20.4,20.42104,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / takeaways,Primary commodities 2003 (100 - manuf),59.4,59.364619,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / takeaways,Primary commodities 2024,79.6,79.57896,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-commodity-shift / s3.md,CIV 2024,18.7,18.698484,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-commodity-shift / s3.md,GHA 2024,6.1,6.065796,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-commodity-shift / s3.md,MLI 2024,19.3,19.318187,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-commodity-shift / s3.md,MLI 2003,95.3,95.334902,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-commodity-shift / s3.md,CIV 2003,26.1,26.056258,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-commodity-shift / s3.md,GHA 2003,14.9,14.86432,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-commodity-shift note / s3.md,Mali HS52 share 2003,84.1,84.082399,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-commodity-shift note / s3.md,Mali exports 2003 bn,0.2,0.199062,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-commodity-shift note,Mali HS71 share 2003,0.7,0.711655,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-commodity-shift note,Mali HS71 share 2024,55.8,55.797954,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports,Top-10 HS4 headings and order (2024),"2710,2709,7108,2809,1202,303,2523,2510,2614,2104","2710,2709,7108,2809,1202,303,2523,2510,2614,2104","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2710,2024 value million USD,1175.7,1175.680372,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2710,share 2003,5.98,5.984726,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2710,share 2013,6.41,6.413823,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2710,share 2024,17.22,17.219423,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2710,Name derived from official HS 2002 heading,"Petroleum oils and oils obtained from bituminous minerals, o","Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations ",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-exports 2710,Broad group,Fuels and mining,Fuels and mining,rule in chart note,match,,1
+s3,s3-top-exports 2709,2024 value million USD,918.6,918.61137,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2709,share 2003,1.83,1.833122,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2709,share 2013,0.0,0.003861,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2709,share 2024,13.45,13.454301,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2709,Name derived from official HS 2002 heading,"Petroleum oils and oils obtained from bituminous minerals, c","Petroleum oils and oils obtained from bituminous minerals, crude.",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-exports 2709,Broad group,Fuels and mining,Fuels and mining,rule in chart note,match,,1
+s3,s3-top-exports 7108,2024 value million USD,822.7,822.715783,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 7108,share 2003,0.06,0.057964,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 7108,share 2013,15.2,15.201027,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 7108,share 2024,12.05,12.049781,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 7108,Name derived from official HS 2002 heading,"Gold unwrought or in semi-manufactured forms, or in powder f","Gold (including gold plated with platinum) unwrought or in semi-manufactured forms, or in ",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-exports 7108,Broad group,Fuels and mining,Fuels and mining,rule in chart note,match,,1
+s3,s3-top-exports 2809,2024 value million USD,452.6,452.587838,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2809,share 2003,11.01,11.011516,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2809,share 2013,3.53,3.531575,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2809,share 2024,6.63,6.628759,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2809,Name derived from official HS 2002 heading,Phosphoric acid,"Diphosphorus pentaoxide; phosphoric acid; polyphosphoric acids, whether or not chemically ",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-exports 2809,Broad group,Chemicals,Chemicals,rule in chart note,match,,1
+s3,s3-top-exports 1202,2024 value million USD,310.9,310.915262,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 1202,share 2003,0.01,0.008676,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 1202,share 2013,0.95,0.953497,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 1202,share 2024,4.55,4.553773,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 1202,Name derived from official HS 2002 heading,"Ground-nuts, not roasted or otherwise cooked","Ground-nuts, not roasted or otherwise cooked, whether or not shelled or broken.",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-exports 1202,Broad group,Agriculture and food,Agriculture and food,rule in chart note,match,,1
+s3,s3-top-exports 303,2024 value million USD,235.6,235.560845,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 303,share 2003,4.14,4.144777,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 303,share 2013,8.78,8.776563,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 303,share 2024,3.45,3.450106,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 303,Name derived from official HS 2002 heading,"Fish, frozen","Fish, frozen, excluding fish fillets and other fish meat of heading 03.04.",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-exports 303,Broad group,Fish,Fish,rule in chart note,match,,1
+s3,s3-top-exports 2523,2024 value million USD,176.0,176.049774,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2523,share 2003,1.12,1.124221,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2523,share 2013,5.81,5.814131,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2523,share 2024,2.58,2.578486,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2523,Name derived from official HS 2002 heading,"Portland cement, aluminous cement, slag cement, supersulphat","Portland cement, aluminous cement, slag cement, supersulphate cement and similar hydraulic",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-exports 2523,Broad group,Fuels and mining,Fuels and mining,rule in chart note,match,,1
+s3,s3-top-exports 2510,2024 value million USD,168.5,168.514946,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2510,share 2003,1.28,1.277643,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2510,share 2013,1.49,1.490101,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2510,share 2024,2.47,2.468128,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2510,Name derived from official HS 2002 heading,"Natural calcium phosphates, natural aluminium calcium phosph","Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk.",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-exports 2510,Broad group,Fuels and mining,Fuels and mining,rule in chart note,match,,1
+s3,s3-top-exports 2614,2024 value million USD,167.7,167.683096,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2614,share 2003,0.0,0.0,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2614,share 2013,0.0,0.0,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2614,share 2024,2.46,2.455945,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2614,Name derived from official HS 2002 heading,Titanium ores and concentrates,Titanium ores and concentrates.,data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-exports 2614,Broad group,Fuels and mining,Fuels and mining,rule in chart note,match,,1
+s3,s3-top-exports 2104,2024 value million USD,148.7,148.663998,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2104,share 2003,1.32,1.322104,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2104,share 2013,3.94,3.938854,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2104,share 2024,2.18,2.177385,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports 2104,Name derived from official HS 2002 heading,Soups and broths and preparations therefor,Soups and broths and preparations therefor; homogenised composite food preparations.,data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-exports 2104,Broad group,Agriculture and food,Agriculture and food,rule in chart note,match,,1
+s3,s3-top-imports,Top-10 HS4 headings and order (2024),"2710,2709,1006,8703,1001,3004,8905,1901,1701,8704","2710,2709,1006,8703,1001,3004,8905,1901,1701,8704","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 2710,2024 value million USD,2607.6,2607.600708,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 2710,share 2003,5.09,5.092546,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 2710,share 2013,14.79,14.787859,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 2710,share 2024,18.41,18.407889,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 2710,Name derived from official HS 2002 heading,"Petroleum oils and oils obtained from bituminous minerals, o","Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations ",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-imports 2710,Broad group,Fuels and mining,Fuels and mining,rule in chart note,match,,1
+s3,s3-top-imports 2709,2024 value million USD,760.0,759.9522,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 2709,share 2003,10.26,10.258844,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 2709,share 2013,8.88,8.881647,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 2709,share 2024,5.36,5.364746,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 2709,Name derived from official HS 2002 heading,"Petroleum oils and oils obtained from bituminous minerals, c","Petroleum oils and oils obtained from bituminous minerals, crude.",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-imports 2709,Broad group,Fuels and mining,Fuels and mining,rule in chart note,match,,1
+s3,s3-top-imports 1006,2024 value million USD,545.9,545.853525,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 1006,share 2003,7.79,7.790102,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 1006,share 2013,5.83,5.827122,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 1006,share 2024,3.85,3.853355,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 1006,Name derived from official HS 2002 heading,Rice,Rice.,data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-imports 1006,Broad group,Agriculture and food,Agriculture and food,rule in chart note,match,,1
+s3,s3-top-imports 8703,2024 value million USD,315.9,315.94858,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 8703,share 2003,2.9,2.896819,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 8703,share 2013,2.07,2.074521,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 8703,share 2024,2.23,2.230382,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 8703,Name derived from official HS 2002 heading,Motor cars and other motor vehicles principally designed for,Motor cars and other motor vehicles principally designed for the transport of persons (oth,data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-imports 8703,Broad group,Manufacturing,Manufacturing,rule in chart note,match,,1
+s3,s3-top-imports 1001,2024 value million USD,282.0,282.031117,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 1001,share 2003,1.96,1.958716,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 1001,share 2013,2.41,2.410624,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 1001,share 2024,1.99,1.990948,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 1001,Name derived from official HS 2002 heading,Wheat and meslin,Wheat and meslin.,data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-imports 1001,Broad group,Agriculture and food,Agriculture and food,rule in chart note,match,,1
+s3,s3-top-imports 3004,2024 value million USD,268.5,268.539076,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 3004,share 2003,2.64,2.64071,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 3004,share 2013,2.13,2.134732,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 3004,share 2024,1.9,1.895703,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 3004,Name derived from official HS 2002 heading,Medicaments consisting of mixed or unmixed products for ther,"Medicaments (excluding goods of heading 30.02, 30.05 or 30.06) consisting of mixed or unmi",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-imports 3004,Broad group,Chemicals,Chemicals,rule in chart note,match,,1
+s3,s3-top-imports 8905,2024 value million USD,261.2,261.2186,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 8905,share 2003,0.0,6.5e-05,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 8905,share 2013,2.13,2.130999,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 8905,share 2024,1.84,1.844026,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 8905,Name derived from official HS 2002 heading,"Light-vessels, fire-floats, dredgers, floating cranes and ot","Light-vessels, fire-floats, dredgers, floating cranes and other vessels the navigability o",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-imports 8905,Broad group,Manufacturing,Manufacturing,rule in chart note,match,,1
+s3,s3-top-imports 1901,2024 value million USD,242.4,242.40501,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 1901,share 2003,1.08,1.077187,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 1901,share 2013,1.52,1.515758,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 1901,share 2024,1.71,1.711215,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 1901,Name derived from official HS 2002 heading,"Food preparations of flour, groats, meal, starch or malt ext","Malt extract; food preparations of flour, groats, meal, starch or malt extract, not contai",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-imports 1901,Broad group,Agriculture and food,Agriculture and food,rule in chart note,match,,1
+s3,s3-top-imports 1701,2024 value million USD,228.7,228.712881,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 1701,share 2003,0.57,0.565812,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 1701,share 2013,1.2,1.196528,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 1701,share 2024,1.61,1.614558,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 1701,Name derived from official HS 2002 heading,"Cane or beet sugar and chemically pure sucrose, in solid for","Cane or beet sugar and chemically pure sucrose, in solid form.",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-imports 1701,Broad group,Agriculture and food,Agriculture and food,rule in chart note,match,,1
+s3,s3-top-imports 8704,2024 value million USD,199.4,199.400277,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 8704,share 2003,1.52,1.517492,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 8704,share 2013,1.24,1.243339,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 8704,share 2024,1.41,1.40763,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports 8704,Name derived from official HS 2002 heading,Motor vehicles for the transport of goods,Motor vehicles for the transport of goods.,data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s3,s3-top-imports 8704,Broad group,Manufacturing,Manufacturing,rule in chart note,match,,1
+s3,s3-top-exports takeaway / s3.md,Top 10 share 2024,67.0,67.036086,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports / s3.md,Top 10 share 2024,40.3,40.320452,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports note / s3.md,Largest heading 2003,2809 at 11.0,2809 at 11.0,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports note / s3.md,Largest heading 2013,7108 at 15.2,7108 at 15.2,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-imports note / s3.md,Largest heading 2003,2709 at 10.3,2709 at 10.3,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-top-exports takeaway,HS2710 share 2003 (6.0),6.0,5.984726,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,home / s3.md,HS2710 share 2024,17.2,17.219423,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,home / s3.md,HS2709 share 2024,13.5,13.454301,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,home / s3.md,HS7108 share 2024,12.0,12.049781,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md imports,HS2710 share 2024,18.4,18.407889,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md imports,HS2709 share 2024,5.4,5.364746,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md imports,HS1006 share 2024,3.9,3.853355,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-fuel-export-share,"All fuels (HS 27), BACI",series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-fuel-export-share,"Crude oil (HS 2709), BACI",series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-fuel-export-share / s3.md,fuels 2003,8.2,8.150049,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-fuel-export-share / s3.md,fuels 2023,18.7,18.709003,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-fuel-export-share / s3.md,fuels 2024,31.0,31.036017,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-fuel-export-share / s3.md,crude 2024 share,13.5,13.454301,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-fuel-export-share / s3.md,crude 2024 bn,0.92,0.918611,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-fuel-export-share note / s3.md,HS2710 share of fuel exports 2023 (BACI),96.9,96.930194,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-fuel-exports-comtrade note,"HS271113 share of HS2711 exports, BACI 2024",99.98,99.975532,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-export-partners,BACI 2024,series n=10,10/10 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,10/10 points match,10
+s3,s3-export-partners,BACI 2013,series n=10,10/10 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,10/10 points match,10
+s3,s3-export-partners,Top 10 destinations and order 2024,"MLI,CHN,IND,CHE,ESP,USA,GMB,AUS,GIN,CIV","MLI,CHN,IND,CHE,ESP,USA,GMB,AUS,GIN,CIV","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-export-partners takeaway / s3.md,Top 10 share 2024,73.3,73.261616,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / home,MLI export share 2024,19.2,19.194978,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / home,CHN export share 2024,15.0,15.046018,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / home,IND export share 2024,9.9,9.864709,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / home,CHE export share 2024,8.8,8.808082,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / home,ESP export share 2024,4.3,4.308622,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-export-partners takeaway,Mali 2013,15.0,15.044346,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-export-partners takeaway,China 2013,1.4,1.399462,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-import-partners,BACI 2024,series n=10,10/10 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,10/10 points match,10
+s3,s3-import-partners,BACI 2013,series n=10,10/10 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,10/10 points match,10
+s3,s3-import-partners,Top 10 sources and order 2024,"CHN,FRA,RUS,IND,BEL,ARE,NGA,ESP,TUR,NIC","CHN,FRA,RUS,IND,BEL,ARE,NGA,ESP,TUR,NIC","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-import-partners takeaway / s3.md,Top 10 share 2024,59.9,59.912389,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md,CHN import share 2024,17.7,17.718807,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md,FRA import share 2024,9.1,9.127194,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md,RUS import share 2024,6.7,6.720145,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md,IND import share 2024,4.9,4.868399,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md,BEL import share 2024,4.6,4.5601,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-import-partners takeaway,China 2013,9.2,9.233252,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,takeaways (data-quality),Nicaragua import share BACI 2024,2.7,2.706102,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-export-partners note / s3-partner-shares note / s3.md,exports to MLI: fuels share,61,60.520134,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-export-partners note / s3-partner-shares note / s3.md,exports to CHN: fuels share,57,56.77426,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-export-partners note / s3-partner-shares note / s3.md,exports to IND: chemicals 28-29 share,67,67.219738,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-export-partners note / s3-partner-shares note / s3.md,exports to CHE: HS71 share,93,92.520783,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-export-partners note / s3-partner-shares note / s3.md,exports to AUS: HS71 share,98,98.27304,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-export-partners note / s3-partner-shares note / s3.md,exports to CIV: fish share,64,64.227391,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-import-partners note / s3.md,imports from RUS: fuels share,86,85.763955,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-import-partners note / s3.md,imports from BEL: fuels share,69,68.747738,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-import-partners note / s3.md,imports from ARE: fuels share,65,64.778087,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-import-partners note / s3.md,imports from NGA: fuels share,94,94.074917,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-import-partners note / s3.md,imports from NIC: fuels share,98,98.009119,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-import-partners note / s3.md,imports from CHN: machinery+electrical 84-85 share,23,22.596528,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-import-partners note / s3.md,imports from CHN: textiles+clothing 50-63 share,14,14.498053,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-partner-shares,Mali,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-partner-shares,China,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-partner-shares,India,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-partner-shares,Switzerland,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-partner-shares,Spain,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-partner-shares,USA,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-partner-shares takeaway / s3.md,Mali top destination in 20 of 22 years,20 of 22,"20 of 22 (others: [(2003, 'FRA'), (2005, 'IND')])","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-partner-shares / s3.md,CHN 2003,1.5,1.508565,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-partner-shares / s3.md,MLI 2003,10.3,10.265203,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-partner-shares / s3.md,IND 2003,12.9,12.864835,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-partner-shares / s3.md,IND 2024,9.9,9.864709,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-partner-shares takeaway,Rose most: China then Mali; biggest fall: India (among the 6 shown),"CHN, MLI / IND","['CHN', 'MLI'] / IND","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-export-destinations-blocs,WAEMU (customs and monetary union),series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-export-destinations-blocs,Other ECOWAS members (membership as of the data years),series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-export-destinations-blocs,Other Sub-Saharan Africa,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-export-destinations-blocs,Rest of the world,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3.md,WAEMU share 2024,25.9,25.933336,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / home,ECOWAS share 2024,33.3,33.330971,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md,ECOWAS share 2003,33.7,33.70338,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / s3-export-destinations-blocs takeaway,Imports from ECOWAS 2024,5.5,5.495758,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-partner-hhi-exports note,BACI exporter codes 2024 dropped as non-WB economies,18,18,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-partner-hhi-exports note,Ranked exporters 2024,208,208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-partner-hhi-imports note,BACI importer codes 2024 dropped,18,18,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-partner-hhi-imports note,Ranked importers 2024,208,208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-partner-hhi-exports,Senegal,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-partner-hhi-exports,Cote d'Ivoire,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-partner-hhi-exports,Ghana,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-partner-hhi-exports,Mali,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-partner-hhi-imports,Senegal,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-partner-hhi-imports,Cote d'Ivoire,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-partner-hhi-imports,Ghana,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-partner-hhi-imports,Mali,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-concentration-table note / s3.md,"Export HHI peak 0.105 in 2022, low 0.055 in 2015",2022 0.105 / 2015 0.055,2022 0.105 / 2015 0.055,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI export 2024,SEN HHI,0.087,0.087036,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI export 2024,global,62 of 208,62 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI export 2024,SSA,8 of 48,8 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI export 2023,SEN HHI,0.093,0.092522,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI export 2023,global,78 of 208,78 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI export 2023,SSA,13 of 48,13 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI export 2013,SEN HHI,0.056,0.05573,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI export 2013,global,21 of 208,21 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI import 2024,SEN HHI,0.06,0.060035,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI import 2024,global,19 of 208,19 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI import 2024,SSA,1 of 48,1 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI import 2023,global,18 of 208,18 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI import 2023,SSA,2 of 48,2 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-partner-hhi-exports takeaway / s3.md,1/HHI exports 2024,11.5,11.48952,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-partner-hhi-imports takeaway / s3.md,1/HHI imports 2024,16.7,16.656881,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI,median export HHI ranked 2024,0.126,0.125605,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI,median import HHI ranked 2024,0.125,0.125163,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI rank field / home,"Export partner HHI, 1 = most diversified global",62 of 208,62 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI rank field,"Export partner HHI, 1 = most diversified SSA",8 of 48,8 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI rank field / home,"Import partner HHI, 1 = most diversified global",19 of 208,19 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 HHI rank field,"Import partner HHI, 1 = most diversified SSA",1 of 48,1 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table SEN,export HHI,0.087,0.087036,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table SEN,top export partner,Mali,MLI,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table SEN,top-1 export share,19.2,19.194978,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table SEN,top-2 export share,34.2,34.240996,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table SEN,export partners,165,165,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table SEN,export HHI global,62 of 208,62 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table SEN,export HHI SSA,8 of 48,8 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table SEN,import HHI,0.06,0.060035,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table SEN,top import source,China,CHN,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table SEN,top-1 import share,17.7,17.718807,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table SEN,import partners,166,166,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table SEN,import HHI global,19 of 208,19 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table SEN,import HHI SSA,1 of 48,1 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table CIV,export HHI,0.076,0.076272,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table CIV,top export partner,Switzerland,CHE,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table CIV,top-1 export share,21.2,21.22399,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table CIV,top-2 export share,32.0,32.01683,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table CIV,export partners,152,152,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table CIV,export HHI global,48 of 208,48 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table CIV,export HHI SSA,7 of 48,7 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table CIV,import HHI,0.062,0.062302,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table CIV,top import source,China,CHN,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table CIV,top-1 import share,16.7,16.657683,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table CIV,import partners,195,195,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table CIV,import HHI global,24 of 208,24 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table CIV,import HHI SSA,3 of 48,3 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table GHA,export HHI,0.113,0.113444,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table GHA,top export partner,Switzerland,CHE,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table GHA,top-1 export share,26.7,26.678787,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table GHA,top-2 export share,39.1,39.130166,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table GHA,export partners,125,125,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table GHA,export HHI global,95 of 208,95 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table GHA,export HHI SSA,17 of 48,17 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table GHA,import HHI,0.247,0.246972,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table GHA,top import source,China,CHN,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table GHA,top-1 import share,48.3,48.260532,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table GHA,import partners,113,113,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table GHA,import HHI global,180 of 208,180 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table GHA,import HHI SSA,41 of 48,41 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table MLI,export HHI,0.155,0.154883,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table MLI,top export partner,Uganda,UGA,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table MLI,top-1 export share,28.6,28.557105,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table MLI,top-2 export share,45.7,45.733222,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table MLI,export partners,107,107,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table MLI,export HHI global,131 of 208,131 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table MLI,export HHI SSA,27 of 48,27 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table MLI,import HHI,0.154,0.153578,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table MLI,top import source,Cote d'Ivoire,CIV,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table MLI,top-1 import share,27.2,27.189683,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table MLI,import partners,88,88,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table MLI,import HHI global,130 of 208,130 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table MLI,import HHI SSA,29 of 48,29 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table median row,export HHI median,0.126,0.125605,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-concentration-table median row,import HHI median,0.125,0.125163,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 notes / takeaways,Ghana exports 2024 bn,16.03,16.03007,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 notes / takeaways,Ghana exports 2023 bn,27.49,27.490327,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 notes / s3.md,Ghana exports 2024/2023 %,58,58.311674,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 notes / s3.md,Ghana import partners 2023,206,206,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 notes / s3.md,Ghana import partners 2024,113,113,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 notes / takeaways,Mali exports 2024 bn,1.26,1.264183,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 notes / takeaways,Mali exports 2023 bn,8.84,8.844367,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 notes / s3.md,Mali exports 2024/2023 %,14,14.293646,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 notes / s3.md,Mali import partners 2023,154,154,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 notes / s3.md,Mali import partners 2024,88,88,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 notes / takeaways,Flagged ranked exporters,24,24,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3 notes / takeaways,Flagged ranked importers,30,30,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,takeaways (data-quality),Export HHI partner file vs bilateral file (gap),0.0,0.0,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-baci-vs-wdi,Imports BACI,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-baci-vs-wdi,Exports BACI,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s3,s3-baci-vs-wdi,Imports WDI customs,series n=23,23/23 equal,data/raw/wdi/TM.VAL.MRCH.CD.WT/API_TM.VAL.MRCH.CD.WT_DS2_en_csv_v2_518.csv,match,23/23 points match,23
+s3,s3-baci-vs-wdi,Exports WDI customs,series n=23,23/23 equal,data/raw/wdi/TX.VAL.MRCH.CD.WT/API_TX.VAL.MRCH.CD.WT_DS2_en_csv_v2_338.csv,match,23/23 points match,23
+s3,s3-baci-vs-wdi,Imports WDI BoP,series n=21,21/21 equal,data/raw/wdi/BM.GSR.MRCH.CD/API_BM.GSR.MRCH.CD_DS2_en_csv_v2_1504.csv,match,21/21 points match,21
+s3,s3-baci-vs-wdi,Exports WDI BoP,series n=21,21/21 equal,data/raw/wdi/BX.GSR.MRCH.CD/API_BX.GSR.MRCH.CD_DS2_en_csv_v2_11742.csv,match,21/21 points match,21
+s3,s3-baci-vs-wdi note / s3.md,BACI vs BoP gap 2003-2023 imports min,30.8,30.783154,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate) + WDI BoP",match,,1
+s3,s3-baci-vs-wdi note / s3.md,BACI vs BoP gap 2003-2023 imports max,56.1,56.083714,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate) + WDI BoP",match,,1
+s3,s3-baci-vs-wdi note / s3.md,BACI vs BoP gap 2003-2023 imports median,39.8,39.783167,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate) + WDI BoP",match,,1
+s3,s3-baci-vs-wdi note / s3.md,BACI vs BoP gap 2003-2023 exports min,-16.9,-16.856064,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate) + WDI BoP",match,,1
+s3,s3-baci-vs-wdi note / s3.md,BACI vs BoP gap 2003-2023 exports max,26.8,26.767278,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate) + WDI BoP",match,,1
+s3,s3-baci-vs-wdi note / s3.md,BACI vs BoP gap 2003-2023 exports median,6.2,6.159094,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate) + WDI BoP",match,,1
+s3,takeaways (data-quality),Imports within 10% (years),0,0,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,takeaways (data-quality),Exports within 10% (years),11,11,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-baci-vs-wdi / s3.md,WDI customs imports 2024 bn,11.4,11.389,data/raw/wdi/TM.VAL.MRCH.CD.WT/API_TM.VAL.MRCH.CD.WT_DS2_en_csv_v2_518.csv,match,,1
+s3,s3-baci-vs-wdi / s3.md,BACI vs customs imports 2024 %,24.4,24.380275,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3-baci-vs-wdi / s3.md,WDI customs exports 2024 bn,6.3,6.31,data/raw/wdi/TX.VAL.MRCH.CD.WT/API_TX.VAL.MRCH.CD.WT_DS2_en_csv_v2_338.csv,match,,1
+s3,s3-baci-vs-wdi note / s3.md,"CIV median BACI vs BoP import gap (all years with BoP, 2003-2024)",22.2,22.229146,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate) + WDI BoP",match,"n years=20. Window not stated on the site: Senegal's median is over 2003-2023, the peers' include 2024 (BACI year flagged incomplete for GHA and MLI). Over 2003-2023 the median is 22.7.",1
+s3,s3-baci-vs-wdi note / s3.md,"GHA median BACI vs BoP import gap (all years with BoP, 2003-2024)",11.2,11.172203,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate) + WDI BoP",match,"n years=22. Window not stated on the site: Senegal's median is over 2003-2023, the peers' include 2024 (BACI year flagged incomplete for GHA and MLI). Over 2003-2023 the median is 10.6.",1
+s3,s3-baci-vs-wdi note / s3.md,"MLI median BACI vs BoP import gap (all years with BoP, 2003-2024)",34.2,34.233032,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate) + WDI BoP",match,"n years=22. Window not stated on the site: Senegal's median is over 2003-2023, the peers' include 2024 (BACI year flagged incomplete for GHA and MLI). Over 2003-2023 the median is 35.1.",1
+s3,s3-fuel-exports-comtrade,Crude oil (HS 2709),series n=3,3/3 equal,data/raw/comtrade/T1.2_..._HS2709-2711_X.json,match,3/3 points match,3
+s3,s3-fuel-exports-comtrade,Refined petroleum products (HS 2710),series n=3,3/3 equal,data/raw/comtrade/T1.2_..._HS2709-2711_X.json,match,3/3 points match,3
+s3,s3-fuel-exports-comtrade,Petroleum gas (HS 2711),series n=3,3/3 equal,data/raw/comtrade/T1.2_..._HS2709-2711_X.json,match,3/3 points match,3
+s3,s3-fuel-exports-comtrade / s3.md,crude 2024 bn,0.76,0.763878,data/raw/comtrade/,match,,1
+s3,s3-fuel-exports-comtrade / s3.md,crude 2025 bn,2.63,2.630573,data/raw/comtrade/,match,,1
+s3,s3-fuel-exports-comtrade / s3.md,refined 2025 bn,1.46,1.460398,data/raw/comtrade/,match,,1
+s3,s3-fuel-exports-comtrade / s3.md,gas 2024 bn,0.01,0.01096,data/raw/comtrade/,match,,1
+s3,s3-fuel-exports-comtrade / s3.md,gas 2025 bn,0.21,0.208577,data/raw/comtrade/,match,,1
+s3,s3-fuel-exports-comtrade note / s3.md,gas 2023 million,6.9,6.946298,data/raw/comtrade/,match,,1
+s3,s3-fuel-exports-comtrade note / s3.md,gas 2024 million,11.0,10.959574,data/raw/comtrade/,match,,1
+s3,s3-fuel-exports-comtrade note / s3.md,crude 2025 million tonnes,5.12,5.119888,data/raw/comtrade/,match,,1
+s3,s3-structure-2025-comtrade,BACI 2024 (partner-reconciled),series n=6,6/6 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,6/6 points match,6
+s3,s3-structure-2025-comtrade,Comtrade 2024 (Senegal's own report),series n=6,6/6 equal,data/raw/comtrade/T1.2_..._2024_AG2.json,match,chapter sum / TOTAL = 1.000000 6/6 points match,6
+s3,s3-structure-2025-comtrade,Comtrade 2025 (Senegal's own report),series n=6,6/6 equal,data/raw/comtrade/T1.2_..._2025_AG2.json,match,chapter sum / TOTAL = 1.000000 6/6 points match,6
+s3,s3-structure-2025-comtrade / s3.md,Comtrade Fuels and mining 2025,66.1,66.125826,data/raw/comtrade/,match,,1
+s3,s3-structure-2025-comtrade / s3.md,Comtrade Fuels and mining 2024,57.4,57.36662,data/raw/comtrade/,match,,1
+s3,s3-structure-2025-comtrade takeaway,Comtrade Chemicals 2025,7.3,7.256449,data/raw/comtrade/,match,,1
+s3,s3-structure-2025-comtrade takeaway,Comtrade Fish 2025,5.4,5.363292,data/raw/comtrade/,match,,1
+s3,s3-structure-2025-comtrade / s3.md,Largest 2024 gap BACI vs Comtrade = 3.8 points in Fuels and mining,"3.8, Fuels and mining","3.8, Fuels and mining","data/raw/baci (BACI_HS02_V202601.zip, our aggregate) + data/raw/comtrade/",match,,1
+s3,s3-structure-2025-comtrade note / s3.md,Comtrade total exports 2025 bn,10.0,9.973993,data/raw/comtrade/,match,,1
+s3,s3-fuel-export-share,All fuels Comtrade,series n=2,2/2 equal,data/raw/comtrade/,match,2/2 points match,2
+s3,s3-fuel-export-share,Crude Comtrade,series n=3,3/3 equal,data/raw/comtrade/,match,3/3 points match,3
+s3,s3-fuel-export-share / s3.md / home,Comtrade fuels 2025,43.2,43.229766,data/raw/comtrade/,match,,1
+s3,s3-fuel-export-share / s3.md,Comtrade crude 2025 share,26.4,26.374327,data/raw/comtrade/,match,,1
+s3,s3-export-partners note / s3.md / takeaways,Bunkers share of 2024 exports,5.7,5.655346,data/raw/comtrade/,match,,1
+s3,s3-export-partners,Senegal's own report 2024 (Comtrade),series n=10,10/10 equal,data/raw/comtrade/..._by_partner_X.json,match,10/10 points match,10
+s3,s3-import-partners,Senegal's own report 2024 (Comtrade),series n=10,10/10 equal,data/raw/comtrade/..._by_partner_M.json,match,10/10 points match,10
+s3,s3.md / s3-import-partners,China Comtrade 2024 share,11.8,11.812652,data/raw/comtrade/,match,,1
+s3,s3.md / s3-import-partners,China Comtrade 2024 bn,1.35,1.345349,data/raw/comtrade/,match,,1
+s3,s3.md / s3-import-partners,China BACI 2024 bn,2.51,2.509988,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / s3-import-partners,China gap bn,1.16,1.164639,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,s3.md / s3-import-partners,Total gap BACI - Comtrade imports 2024 bn,2.78,2.77662,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,Comtrade World imports 11.389 bn,1
+s3,s3.md / s3-import-partners,China share of gap %,42,41.944479,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,takeaways (data-quality),Nicaragua share in Senegal's own 2024 report,3.3,3.31648,data/raw/comtrade/,match,,1
+s3,takeaways (data-quality),Nicaragua imports: fuels share (98%),98,98.009119,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s3,takeaways (data-quality),"Nicaragua code 558, Nigeria 566",558 / 566,558 / 566,data/raw/comtrade/t18_ref_partnerAreas.json,match,,1
+s3,s3-baci-vs-wdi takeaway,Comtrade 2024 exports bn (vs 6.3 customs),6.3,6.310483,data/raw/comtrade/,match,,1
+s3,s3-fuel-exports-comtrade note / s3.md,"LNG May 2025 = 9,004 million FCFA, Jan-May 2025 cumulative also 9,004 (so first month)","9.0 bn FCFA, first May 2025",found,data/raw/ansd/bmsce_2026_05.pdf,match,,1
+s3,s3-fuel-exports-comtrade note,"LNG May 2025 = 35,721 tonnes (36 thousand)",36 thousand tonnes,found,data/raw/ansd/bmsce_2026_05.pdf,match,,1
+s3,s3.md / s3-export-destinations-blocs note,"Burkina Faso, Mali, Niger left ECOWAS 29 January 2025 (BCEAO chronology, 2025 block; two-column text interleaved)",29 Jan 2025,found,data/raw/bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf,match,,1

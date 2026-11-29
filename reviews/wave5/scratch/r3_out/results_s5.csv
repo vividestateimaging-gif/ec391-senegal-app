@@ -1,0 +1,447 @@
+section,where,item,shown,derived,raw_file,status,note,points
+s5,s5 intro / notes,"TiVA economies (3-letter areas, aggregates excluded)",80,80,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,"AGO,ARE,ARG,AUS,AUT,BEL,BGD,BGR,BLR,BRA,BRN,CAN,CHE,CHL,CHN,CIV,CMR,COD,COL,CRI,CYP,CZE,DEU,DNK,EGY,ESP,EST,FIN,FRA,GBR,GRC,HKG,HRV,HUN,IDN,IND,IRL,ISL,ISR,ITA,JOR,JPN,KAZ,KHM,KOR,LAO,LTU,LUX,LVA,MAR,MEX,MLT,MMR,MYS,NGA,NLD,NOR,NZL,PAK,PER,PHL,POL,PRT,ROU,RUS,SAU,SEN,SGP,STP,SVK,SVN,SWE,THA,TUN,TUR,TWN,UKR,USA,VNM,ZAF",1
+s5,s5 intro / notes,TiVA Sub-Saharan economies (WB region list),"AGO, CIV, CMR, COD, NGA, SEN, STP, ZAF","AGO, CIV, CMR, COD, NGA, SEN, STP, ZAF",data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,,1
+s5,s5-value-added-vs-gross,DVA SEN,series n=28,28/28 equal,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,28/28 points match,28
+s5,s5-value-added-vs-gross,FVA SEN,series n=28,28/28 equal,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,28/28 points match,28
+s5,s5.md 5.1,Gross exports 2022 USD m,6593,6593.352,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,,1
+s5,s5.md 5.1,FVA 2022 USD m,1780,1780.237,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,,1
+s5,s5.md 5.1,DVA 2022 USD m,4813,4813.114,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,,1
+s5,s5.md 5.1,DVA 1995 USD m,787,786.8,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,,1
+s5,s5.md 5.1 / home,Foreign share 2022 (levels),27.0,27.000485,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,,1
+s5,s5.md 5.1,Domestic share 2022,73.0,72.9995,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,,1
+s5,s5.md 5.1,Foreign share 1995,23.4,23.406805,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,,1
+s5,s5.md 5.1,Gross exports 2022/1995,6.4,6.418487,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,,1
+s5,s5 notes,"DVA + FVA = EXGR (SEN 2022, max abs gap USD m)",0,0.001,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,,1
+s5,s5-foreign-content-share,SEN,series n=28,28/28 equal,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,28/28 points match,28
+s5,s5-foreign-content-share,CIV,series n=28,28/28 equal,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,28/28 points match,28
+s5,s5-foreign-content-share,median 80,series n=28,28/28 equal,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,28/28 points match,28
+s5,s5-foreign-content-share,median 8 SSA,series n=28,28/28 equal,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,28/28 points match,28
+s5,s5 check,Backward share (shares file) equals FVA/EXGR (levels) SEN 2022,27.0,27.0,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-participation-sen-civ,Senegal: backward,series n=28,28/28 equal,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,28/28 points match,28
+s5,s5-participation-sen-civ,Senegal: forward,series n=28,28/28 equal,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,28/28 points match,28
+s5,s5-participation-sen-civ,Côte d'Ivoire: backward,series n=28,28/28 equal,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,28/28 points match,28
+s5,s5-participation-sen-civ,Côte d'Ivoire: forward,series n=28,28/28 equal,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,28/28 points match,28
+s5,s5-participation-sen-civ takeaway / s5.md / home,SEN years backward > forward (of 28),28,28,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-participation-sen-civ takeaway,CIV years backward > forward (of 28),14,14,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5.md 5.2 / home,SEN participation 2022,45.5,45.53,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5.md 5.2 / home,SEN forward 2022,18.5,18.53,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5.md 5.2,SEN participation 1995,36.0,35.992,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5.md 5.2,Participation low 33.5% in 2016,33.5 in 2016,33.5 in 2016,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5.md 5.2,Participation rank 1995,35 of 80,35 of 80,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Backward (foreign va,SEN %,27.0,27.0,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Backward (foreign va,SEN global,42 of 80,42 of 80,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Backward (foreign va,SEN SSA,1 of 8,1 of 8,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Backward (foreign va,CIV %,16.2,16.215,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Backward (foreign va,CIV global,60 of 80,60 of 80,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Backward (foreign va,CIV SSA,4 of 8,4 of 8,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Backward (foreign va,median 80,27.4,27.4095,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Backward (foreign va,median 8,13.4,13.3585,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Forward (own value a,SEN %,18.5,18.53,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Forward (own value a,SEN global,51 of 80,51 of 80,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Forward (own value a,SEN SSA,7 of 8,7 of 8,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Forward (own value a,CIV %,22.3,22.306,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Forward (own value a,CIV global,39 of 80,39 of 80,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Forward (own value a,CIV SSA,6 of 8,6 of 8,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Forward (own value a,median 80,21.6,21.59,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Forward (own value a,median 8,30.7,30.683,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Total GVC participat,SEN %,45.5,45.53,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Total GVC participat,SEN global,54 of 80,54 of 80,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Total GVC participat,SEN SSA,4 of 8,4 of 8,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Total GVC participat,CIV %,38.5,38.521,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Total GVC participat,CIV global,67 of 80,67 of 80,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Total GVC participat,CIV SSA,7 of 8,7 of 8,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Total GVC participat,median 80,50.1,50.137,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table Total GVC participat,median 8,44.9,44.9285,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table rank field / home,participation global,54 of 80,54 of 80,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-rank-table rank field / home,participation SSA,4 of 8,4 of 8,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,home / s5.md 5.1,foreign content global,42 of 80,42 of 80,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,home / s5.md 5.1,foreign content SSA,1 of 8,1 of 8,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-ssa-participation,Democratic Republic of the Congo,series n=3,3/3 equal,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,3/3 points match,3
+s5,s5-ssa-participation,Nigeria,series n=3,3/3 equal,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,3/3 points match,3
+s5,s5-ssa-participation,South Africa,series n=3,3/3 equal,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,3/3 points match,3
+s5,s5-ssa-participation,Senegal,series n=3,3/3 equal,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,3/3 points match,3
+s5,s5-ssa-participation,Cameroon,series n=3,3/3 equal,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,3/3 points match,3
+s5,s5-ssa-participation,Angola,series n=3,3/3 equal,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,3/3 points match,3
+s5,s5-ssa-participation,Côte d'Ivoire,series n=3,3/3 equal,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,3/3 points match,3
+s5,s5-ssa-participation,Sao Tome and Principe,series n=3,3/3 equal,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,3/3 points match,3
+s5,s5-ssa-participation,Median of 80 TiVA economies,series n=3,3/3 equal,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,3/3 points match,3
+s5,s5-ssa-participation,"Order by participation: COD, NGA, ZAF, SEN, ...","COD,NGA,ZAF,SEN,CMR,AGO,CIV,STP","COD,NGA,ZAF,SEN,CMR,AGO,CIV,STP",data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5.md 5.2 / note,"Highest forward shares: NGA 47.8, COD 42.1","NGA, COD","NGA,COD",data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5.md 5.3 / sources-disagree,TiVA 2015 backward,20.0,19.987,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5.md 5.3 / sources-disagree,TiVA 2015 forward,16.5,16.478,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5.md 5.3 / sources-disagree,TiVA 2015 participation,36.5,36.465,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5 notes,TiVA base industries read from the coverage workbook,50,50,data/raw/oecd_tiva/TiVA_2025_structure_coverage.xlsx,match,,1
+s5,s5-sectors-table,Top 10 base industries by 2022 exports (order),"C10T12,C20,G,C19,M,B07,A01,C13T15,C241_2431,J61","C10T12,C20,G,C19,M,B07,A01,C13T15,C241_2431,J61",data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C10T12,share 2022,19.1,19.105563,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C10T12,share 1995,12.8,12.779632,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C10T12,foreign content,25.3,25.297433,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C10T12,exports 2022,1260.0,1259.697,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C10T12,DVA 2022,941.0,941.026,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C20,share 2022,13.6,13.579132,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C20,share 1995,8.2,8.219177,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C20,foreign content,25.9,25.898338,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C20,exports 2022,895.0,895.32,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C20,DVA 2022,663.0,663.448,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table G,share 2022,9.4,9.35098,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table G,share 1995,10.2,10.246348,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table G,foreign content,16.6,16.575811,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table G,exports 2022,617.0,616.543,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table G,DVA 2022,514.0,514.347,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C19,share 2022,9.3,9.347522,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C19,share 1995,9.2,9.175814,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C19,foreign content,68.2,68.192402,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C19,exports 2022,616.0,616.315,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C19,DVA 2022,196.0,196.035,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table M,share 2022,7.6,7.566364,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table M,share 1995,7.9,7.918177,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table M,foreign content,23.7,23.668159,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table M,exports 2022,499.0,498.877,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table M,DVA 2022,381.0,380.802,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table B07,share 2022,6.0,5.954422,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table B07,share 1995,3.8,3.751494,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table B07,foreign content,14.2,14.225565,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table B07,exports 2022,393.0,392.596,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table B07,DVA 2022,337.0,336.747,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table A01,share 2022,4.9,4.886164,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table A01,share 1995,5.1,5.07046,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table A01,foreign content,8.2,8.174769,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table A01,exports 2022,322.0,322.162,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table A01,DVA 2022,296.0,295.826,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C13T15,share 2022,2.9,2.91166,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C13T15,share 1995,3.2,3.159035,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C13T15,foreign content,16.1,16.085344,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C13T15,exports 2022,192.0,191.976,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C13T15,DVA 2022,161.0,161.096,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C241_2431,share 2022,2.8,2.797848,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C241_2431,share 1995,1.0,1.007745,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C241_2431,foreign content,17.3,17.305065,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C241_2431,exports 2022,184.0,184.472,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table C241_2431,DVA 2022,153.0,152.549,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table J61,share 2022,2.8,2.750028,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table J61,share 1995,8.8,8.800149,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table J61,foreign content,25.6,25.577022,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table J61,exports 2022,181.0,181.319,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table J61,DVA 2022,135.0,134.944,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table _T,exports 2022,6593.0,6593.352,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table _T,DVA 2022,4813.0,4813.114,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table _T,foreign content,27.0,27.000485,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-table note / s5.md,Top 10 share of exports,78.2,78.249682,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-sectors-foreign-content,share,series n=10,10/10 equal,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,10/10 points match,10
+s5,s5-sectors-foreign-content,foreign content,series n=10,10/10 equal,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,10/10 points match,10
+s5,s5-sectors-table takeaway / s5.md,"Among >=1% industries: highest FC = C19 (68.2), lowest = A01 (8.2)",C19 / A01,C19 68.2 / A01 8.2,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5 check,"Industry FC: shares file vs levels ratio, max gap (points)",0.0,0.000435,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,,1
+s5,s5-sectors-table note / s5.md,BACI HS72-73 2022 USD m,204,204.00618,data/raw/baci (our aggregate),match,,1
+s5,s5-sectors-table note / s5.md,BACI HS72-73 share of goods exports 2022,2.91,2.91395,data/raw/baci (our aggregate),match,,1
+s5,s5-sectors-table note / s5.md,TiVA C241_2431 2022 USD m,184,184.472,data/raw/oecd_tiva/tiva2025_mainlv_industry_ssa.csv,match,,1
+s5,s5-forward-foreign-industries Precious and non-ferrous metal,share (rank 1),2.12,2.121,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,industry C242_2432,1
+s5,s5-forward-foreign-industries Precious and non-ferrous metal,USD m (= share x gross exports),139.8,139.844996,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,,1
+s5,"s5-forward-foreign-industries Food, beverages and tobacco",share (rank 2),1.65,1.653,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,industry C10T12,1
+s5,"s5-forward-foreign-industries Food, beverages and tobacco",USD m (= share x gross exports),109.0,108.988109,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,,1
+s5,s5-forward-foreign-industries Chemicals,share (rank 3),1.58,1.584,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,industry C20,1
+s5,s5-forward-foreign-industries Chemicals,USD m (= share x gross exports),104.4,104.438696,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,,1
+s5,s5-forward-foreign-industries Coke and refined petroleum,share (rank 4),0.87,0.872,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,industry C19,1
+s5,s5-forward-foreign-industries Coke and refined petroleum,USD m (= share x gross exports),57.5,57.494029,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,,1
+s5,"s5-forward-foreign-industries Textiles, apparel and leather",share (rank 5),0.82,0.822,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,industry C13T15,1
+s5,"s5-forward-foreign-industries Textiles, apparel and leather",USD m (= share x gross exports),54.2,54.197353,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,,1
+s5,"s5-forward-foreign-industries Manufacture of computer, elect",share (rank 6),0.77,0.767,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,industry C26,1
+s5,"s5-forward-foreign-industries Manufacture of computer, elect",USD m (= share x gross exports),50.6,50.57101,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,,1
+s5,s5-forward-foreign-industries Wholesale and retail trade,share (rank 7),0.75,0.748,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,industry G,1
+s5,s5-forward-foreign-industries Wholesale and retail trade,USD m (= share x gross exports),49.3,49.318273,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,,1
+s5,s5-forward-foreign-industries Basic iron and steel,share (rank 8),0.72,0.719,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,industry C241_2431,1
+s5,s5-forward-foreign-industries Basic iron and steel,USD m (= share x gross exports),47.4,47.406201,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,,1
+s5,s5-forward-foreign-industries total,all foreign industries share (_T),18.53,18.53,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,,1
+s5,s5-forward-foreign-industries total,USD m,1221.7,1221.748126,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,,1
+s5,s5-forward-foreign-industries total,Sum of base industries equals _T,18.53,18.53,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,,1
+s5,s5-forward-foreign-industries takeaway / s5.md,Top 8 carry % of forward participation,50.1,50.11333,data/raw/oecd_tiva/tiva2025_mainsh_industry_ssa.csv,match,,1
+s5,s5 Eora exclusion list,15 names on the saved page,"Belarus, Benin, Burkina Faso, Congo, Eritrea, Ethiopia, Guinea, Guyana, Libya, Moldova, Serbia, Sudan, Yemen, Zimbabwe, Former USSR",all found,data/raw/unctad_eora_gvc/unctadgvc_page_2026-11-07.html,match,,1
+s5,s5 Eora,Eora rows without an ISO3 code from the sector file,,Rest of World,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,info,,1
+s5,s5-eora-peers note,Eora economies with data 2015 (after exclusions),174,174,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-peers note,of which Sub-Saharan,37,37,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-peers,Senegal,series n=26,26/26 equal,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,26/26 points match,26
+s5,s5-eora-peers,Côte d'Ivoire,series n=26,26/26 equal,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,26/26 points match,26
+s5,s5-eora-peers,Ghana,series n=26,26/26 equal,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,26/26 points match,26
+s5,s5-eora-peers,Mali,series n=26,26/26 equal,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,26/26 points match,26
+s5,s5-eora-peers note / s5.md,SEN participation rank 2015,109 of 174,109 of 174,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-peers note / s5.md,SEN SSA rank 2015,25 of 37,25 of 37,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-peers note / s5.md,CIV participation rank 2015,122 of 174,122 of 174,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-peers note / s5.md,CIV SSA rank 2015,30 of 37,30 of 37,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-peers note / s5.md,GHA participation rank 2015,76 of 174,76 of 174,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-peers note / s5.md,GHA SSA rank 2015,14 of 37,14 of 37,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-peers note / s5.md,MLI participation rank 2015,155 of 174,155 of 174,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-peers note / s5.md,MLI SSA rank 2015,36 of 37,36 of 37,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-peers-split note,SEN backward rank 2015,133 of 174,133 of 174,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-peers-split note,SEN forward rank 2015,46 of 174,46 of 174,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-peers-split note,GHA backward rank 2015,155 of 174,155 of 174,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-peers-split note,GHA forward rank 2015,10 of 174,10 of 174,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-peers-split note,MLI backward rank 2015,137 of 174,137 of 174,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-peers-split note,MLI forward rank 2015,111 of 174,111 of 174,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-peers-split,Senegal,series n=3,3/3 equal,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,3/3 points match,3
+s5,s5-eora-peers-split,Côte d'Ivoire,series n=3,3/3 equal,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,3/3 points match,3
+s5,s5-eora-peers-split,Ghana,series n=3,3/3 equal,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,3/3 points match,3
+s5,s5-eora-peers-split,Mali,series n=3,3/3 equal,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,3/3 points match,3
+s5,s5.md / sources-disagree,Eora SEN 2015 backward,11.8,11.849274,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5.md / sources-disagree,Eora SEN 2015 forward,32.0,31.964965,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5.md / sources-disagree,Eora SEN 2015 participation,43.8,43.814239,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5.md / sources-disagree,Participation gap Eora - TiVA 2015 (points),7.3,7.349239,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5 takeaways 5.2,Eora SEN 2018 nowcast backward,11.1,11.060235,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5 takeaways 5.2,Eora SEN 2018 nowcast forward,31.3,31.272878,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5 takeaways 5.2,Eora SEN 2018 nowcast participation,42.3,42.333112,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5 takeaways 5.1,"TiVA identity: max gap published FVA share vs FVA/EXGR, 80 economies x 28 years (points)",0.0035,0.003513,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv + data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,2240 pairs,1
+s5,s5-eora-peers note / s5.md,"Benin, Burkina Faso, Guinea on the exclusion list","BEN, BFA, GIN",listed,data/raw/unctad_eora_gvc/unctadgvc_page_2026-11-07.html,match,,1
+s5,s5-export-coverage,Senegal: TiVA,series n=28,28/28 equal,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv / data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv / data/raw/worldbank/t13_wdi_NE.EXP.GNFS.CD_1990-2024.json,match,28/28 points match,28
+s5,s5-export-coverage,Côte d'Ivoire: TiVA,series n=28,28/28 equal,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv / data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv / data/raw/worldbank/t13_wdi_NE.EXP.GNFS.CD_1990-2024.json,match,28/28 points match,28
+s5,s5-export-coverage,Senegal: Eora,series n=26,26/26 equal,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv / data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv / data/raw/worldbank/t13_wdi_NE.EXP.GNFS.CD_1990-2024.json,match,26/26 points match,26
+s5,s5-export-coverage,Côte d'Ivoire: Eora,series n=26,26/26 equal,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv / data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv / data/raw/worldbank/t13_wdi_NE.EXP.GNFS.CD_1990-2024.json,match,26/26 points match,26
+s5,s5-export-coverage,Ghana: Eora,series n=26,26/26 equal,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv / data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv / data/raw/worldbank/t13_wdi_NE.EXP.GNFS.CD_1990-2024.json,match,26/26 points match,26
+s5,s5-export-coverage,Mali: Eora,series n=26,26/26 equal,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv / data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv / data/raw/worldbank/t13_wdi_NE.EXP.GNFS.CD_1990-2024.json,match,26/26 points match,26
+s5,s5-export-coverage note / s5.md,TiVA SEN range 1995-2022,78.2-90.1,78.2-90.1,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,,1
+s5,s5-export-coverage takeaway / s5.md,TiVA SEN 2022,88.9,88.884138,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,,1
+s5,s5-export-coverage takeaway / s5.md,TiVA SEN average,81.7,81.745223,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,,1
+s5,s5.md 5.3,TiVA SEN 2015,80.2,80.176943,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,,1
+s5,s5-export-coverage note / s5.md,Eora SEN range 1990-2015,43.5-68.4,43.5-68.4,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-export-coverage takeaway / s5.md,Eora SEN average,57.3,57.298167,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-export-coverage note / s5.md,Eora GHA range 1990-2015,26.8-48.1,26.8-48.1,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-export-coverage takeaway / s5.md,Eora GHA average,38.5,38.478014,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-export-coverage note / s5.md,Eora MLI range 1990-2015,15.6-27.6,15.6-27.6,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-export-coverage takeaway / s5.md,Eora MLI average,19.9,19.853774,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5.md 5.3,Eora SEN 2015,50.4,50.391258,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-gap-check SEN,Eora gross exports,2031.0,2031.1801,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-gap-check SEN,WDI exports,4031.0,4030.818416,data/raw/worldbank/t13_wdi_NE.EXP.GNFS.CD_1990-2024.json,match,,1
+s5,s5-eora-gap-check SEN,Eora % of WDI,50.4,50.391258,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-gap-check SEN,BACI goods exports,3099.0,3099.284797,data/raw/baci (our aggregate),match,,1
+s5,s5-eora-gap-check SEN,BACI HS71,356.0,356.066642,data/raw/baci (our aggregate),match,,1
+s5,s5-eora-gap-check SEN,HS71 %,11.5,11.488671,data/raw/baci (our aggregate),match,,1
+s5,s5-eora-gap-check SEN,Eora total below gold alone?,no,no,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv + BACI,match,,1
+s5,s5-eora-gap-check CIV,Eora gross exports,6247.0,6246.6292,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-gap-check CIV,WDI exports,12533.0,12532.872785,data/raw/worldbank/t13_wdi_NE.EXP.GNFS.CD_1990-2024.json,match,,1
+s5,s5-eora-gap-check CIV,Eora % of WDI,49.8,49.841958,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-gap-check CIV,BACI goods exports,14389.0,14388.566728,data/raw/baci (our aggregate),match,,1
+s5,s5-eora-gap-check CIV,BACI HS71,785.0,785.238627,data/raw/baci (our aggregate),match,,1
+s5,s5-eora-gap-check CIV,HS71 %,5.5,5.457379,data/raw/baci (our aggregate),match,,1
+s5,s5-eora-gap-check CIV,Eora total below gold alone?,no,no,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv + BACI,match,,1
+s5,s5-eora-gap-check GHA,Eora gross exports,4484.0,4484.2147,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-gap-check GHA,WDI exports,16725.0,16725.314358,data/raw/worldbank/t13_wdi_NE.EXP.GNFS.CD_1990-2024.json,match,,1
+s5,s5-eora-gap-check GHA,Eora % of WDI,26.8,26.810944,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-gap-check GHA,BACI goods exports,15261.0,15261.371014,data/raw/baci (our aggregate),match,,1
+s5,s5-eora-gap-check GHA,BACI HS71,7113.0,7113.180251,data/raw/baci (our aggregate),match,,1
+s5,s5-eora-gap-check GHA,HS71 %,46.6,46.609051,data/raw/baci (our aggregate),match,,1
+s5,s5-eora-gap-check GHA,Eora total below gold alone?,yes,yes,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv + BACI,match,,1
+s5,s5-eora-gap-check MLI,Eora gross exports,552.0,551.72158,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-gap-check MLI,WDI exports,3152.0,3151.534393,data/raw/worldbank/t13_wdi_NE.EXP.GNFS.CD_1990-2024.json,match,,1
+s5,s5-eora-gap-check MLI,Eora % of WDI,17.5,17.506443,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-eora-gap-check MLI,BACI goods exports,3600.0,3600.124517,data/raw/baci (our aggregate),match,,1
+s5,s5-eora-gap-check MLI,BACI HS71,3087.0,3086.625219,data/raw/baci (our aggregate),match,,1
+s5,s5-eora-gap-check MLI,HS71 %,85.7,85.736624,data/raw/baci (our aggregate),match,,1
+s5,s5-eora-gap-check MLI,Eora total below gold alone?,yes,yes,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv + BACI,match,,1
+s5,s5 WB check,Self-trade rows (exp = imp) total gtrade in tiva/eora (should be 0),0,0.0,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-forwardness-country,Senegal: OECD tables (1995-2022),series n=28,28/28 equal,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,28/28 points match,28
+s5,s5-forwardness-country,Senegal: Eora tables (1990-2015),series n=26,26/26 equal,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,26/26 points match,26
+s5,s5-forwardness-country,Côte d'Ivoire: OECD tables (1995-2022),series n=28,28/28 equal,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,28/28 points match,28
+s5,s5-forwardness-country,Côte d'Ivoire: Eora tables (1990-2015),series n=26,26/26 equal,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,26/26 points match,26
+s5,s5 WB,Exporter codes in the tiva table 2022,,ROW,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",info,81 codes; not in the 80 TiVA economies: listed,1
+s5,s5-forwardness-country rank / s5.md / home,SEN forwardness 2022 global,47 of 80,47 of 80,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-forwardness-country rank / s5.md / home,SEN forwardness 2022 SSA,8 of 8,8 of 8,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5.md 5.3,CIV forwardness 2022 global,18 of 80,18 of 80,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5.md 5.3,CIV forwardness 2022 SSA,5 of 8,5 of 8,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5.md / home,SEN forwardness 2022,-0.15,-0.152095,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5.md 5.3,CIV forwardness 2022,0.22,0.218971,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-forwardness-country takeaway,SEN OECD years negative (of 28),28,28,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-forwardness-country takeaway,SEN Eora years positive (of 26),26,26,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5.md 5.3 / sources-disagree,SEN forwardness 2015 OECD,-0.12,-0.118426,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5.md 5.3 / sources-disagree,SEN forwardness 2015 Eora,0.46,0.463601,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-sources-disagree OECD TiVA 2025 (FVA  OECD ICIO 2015,backward,20.0,19.987,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-sources-disagree OECD TiVA 2025 (FVA  OECD ICIO 2015,forward,16.5,16.478,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-sources-disagree OECD TiVA 2025 (FVA  OECD ICIO 2015,total,36.5,36.465,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-sources-disagree OECD TiVA 2025 (FVA  OECD ICIO 2015,exports % WDI,80.2,80.176943,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,,1
+s5,s5-sources-disagree UNCTAD-Eora (FVA and Eora26 2015,backward,11.8,11.849274,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-sources-disagree UNCTAD-Eora (FVA and Eora26 2015,forward,32.0,31.964965,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-sources-disagree UNCTAD-Eora (FVA and Eora26 2015,total,43.8,43.814239,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-sources-disagree UNCTAD-Eora (FVA and Eora26 2015,exports % WDI,50.4,50.391258,data/raw/unctad_eora_gvc/Database_GVC_2018update_rev0323.csv,match,,1
+s5,s5-sources-disagree World Bank GVC (Bori OECD ICIO 2015,pure backward %,15.4,15.425589,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-sources-disagree World Bank GVC (Bori OECD ICIO 2015,pure forward %,11.9,11.896129,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-sources-disagree World Bank GVC (Bori OECD ICIO 2015,GVC trade %,29.8,29.802988,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-sources-disagree World Bank GVC (Bori OECD ICIO 2015,forwardness,-0.12,-0.118426,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-sources-disagree World Bank GVC (Bori OECD ICIO 2015,exports % WDI,76.0,75.972418,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate) + data/raw/worldbank/t13_wdi_NE.EXP.GNFS.CD_1990-2024.json",match,,1
+s5,s5-sources-disagree World Bank GVC (Bori Eora26 2015,pure backward %,7.6,7.594708,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-sources-disagree World Bank GVC (Bori Eora26 2015,pure forward %,22.8,22.809331,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-sources-disagree World Bank GVC (Bori Eora26 2015,GVC trade %,32.8,32.818374,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-sources-disagree World Bank GVC (Bori Eora26 2015,forwardness,0.46,0.463601,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-sources-disagree World Bank GVC (Bori Eora26 2015,exports % WDI,65.1,65.097282,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate) + data/raw/worldbank/t13_wdi_NE.EXP.GNFS.CD_1990-2024.json",match,,1
+s5,s5-sources-disagree OECD TiVA 2025 (FVA  OECD ICIO 2022,backward,27.0,27.0,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-sources-disagree OECD TiVA 2025 (FVA  OECD ICIO 2022,forward,18.5,18.53,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-sources-disagree OECD TiVA 2025 (FVA  OECD ICIO 2022,total,45.5,45.53,data/raw/oecd_tiva/tiva2025_mainsh_total_allareas.csv,match,,1
+s5,s5-sources-disagree OECD TiVA 2025 (FVA  OECD ICIO 2022,exports % WDI,88.9,88.884138,data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv,match,,1
+s5,s5-sources-disagree World Bank GVC (Bori OECD ICIO 2022,pure backward %,19.6,19.604997,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-sources-disagree World Bank GVC (Bori OECD ICIO 2022,pure forward %,13.9,13.948234,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-sources-disagree World Bank GVC (Bori OECD ICIO 2022,GVC trade %,37.2,37.192281,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-sources-disagree World Bank GVC (Bori OECD ICIO 2022,forwardness,-0.15,-0.152095,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-sources-disagree World Bank GVC (Bori OECD ICIO 2022,exports % WDI,84.1,84.120732,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate) + data/raw/worldbank/t13_wdi_NE.EXP.GNFS.CD_1990-2024.json",match,,1
+s5,s5-sources-disagree note / s5.md,WB OECD-table exports / TiVA EXGR 2022 (%),94.6,94.640882,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate) + data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv",match,,1
+s5,s5-sources-disagree note / s5.md,WB OECD-table exports / TiVA EXGR 2015 (%),94.8,94.755942,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate) + data/raw/oecd_tiva/tiva2025_mainlv_total_allareas.csv",match,,1
+s5,s5 WB,gvc-sectors.csv columns,,"sect,source,sect_name,sect_group",data/raw/wits_gvc/gvc-sectors.csv,info,,1
+s5,s5-wb-sectors-table,"Sectors with >= 1.0% of exports, ordered by GVC trade","Manufacture of coke and r | Manufacture of chemicals  | Manufacture of food produ | Mining of metal ores | Professional, scientific  | Wholesale and retail trad | Agriculture and hunting | Land transport and transp | Manufacture of other non- | Telecommunications | Manufacture of basic iron | Warehousing and support a | Manufacture of basic prec | Other mining and quarryin | Manufacture of textiles,  | Accommodation and food se | Manufacture of furniture | Administrative and suppor | Financial and insurance a","Manufacture of coke and r | Manufacture of chemicals  | Manufacture of food produ | Mining of metal ores | Professional, scientific  | Wholesale and retail trad | Agriculture and hunting | Land transport and transp | Manufacture of other non- | Telecommunications | Manufacture of basic iron | Warehousing and support a | Manufacture of basic prec | Other mining and quarryin | Manufacture of textiles,  | Accommodation and food se | Manufacture of furniture | Administrative and suppor | Financial and insurance a","data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of coke and refine,share,11.0,11.006639,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of coke and refine,GVC USD m,430.0,430.322666,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of coke and refine,GVC %,62.7,62.654815,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of coke and refine,pure backward,50.8,50.77698,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of coke and refine,pure forward,5.0,5.033693,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of coke and refine,two-sided,6.8,6.844142,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of coke and refine,forwardness,-0.73,-0.730084,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of coke and refine,leans,downstream,downstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of chemicals and c,share,14.9,14.885319,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of chemicals and c,GVC USD m,366.0,365.840206,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of chemicals and c,GVC %,39.4,39.386576,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of chemicals and c,pure backward,17.3,17.337487,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of chemicals and c,pure forward,17.1,17.145032,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of chemicals and c,two-sided,4.9,4.904058,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of chemicals and c,forwardness,0.0,-0.004886,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of chemicals and c,leans,in the middle,in the middle,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Manufacture of food products, ",share,17.1,17.080671,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Manufacture of food products, ",GVC USD m,266.0,265.873595,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Manufacture of food products, ",GVC %,24.9,24.945099,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Manufacture of food products, ",pure backward,18.8,18.805281,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Manufacture of food products, ",pure forward,4.9,4.90968,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Manufacture of food products, ",two-sided,1.2,1.230138,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Manufacture of food products, ",forwardness,-0.56,-0.557047,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Manufacture of food products, ",leans,downstream,downstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Mining of metal ores,share,5.9,5.940358,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Mining of metal ores,GVC USD m,253.0,253.362923,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Mining of metal ores,GVC %,68.4,68.351088,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Mining of metal ores,pure backward,4.3,4.291485,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Mining of metal ores,pure forward,56.4,56.410527,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Mining of metal ores,two-sided,7.6,7.649076,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Mining of metal ores,forwardness,0.76,0.76252,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Mining of metal ores,leans,upstream,upstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Professional, scientific and t",share,8.4,8.425611,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Professional, scientific and t",GVC USD m,203.0,202.893643,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Professional, scientific and t",GVC %,38.6,38.590639,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Professional, scientific and t",pure backward,16.6,16.566179,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Professional, scientific and t",pure forward,17.3,17.345286,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Professional, scientific and t",two-sided,4.7,4.679174,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Professional, scientific and t",forwardness,0.02,0.020189,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Professional, scientific and t",leans,upstream,upstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Wholesale and retail trade,share,9.8,9.810121,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Wholesale and retail trade,GVC USD m,140.0,139.680169,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Wholesale and retail trade,GVC %,22.8,22.817882,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Wholesale and retail trade,pure backward,10.4,10.37289,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Wholesale and retail trade,pure forward,11.0,10.970598,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Wholesale and retail trade,two-sided,1.5,1.474394,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Wholesale and retail trade,forwardness,0.03,0.026195,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Wholesale and retail trade,leans,upstream,upstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Agriculture and hunting,share,4.1,4.112726,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Agriculture and hunting,GVC USD m,62.0,62.355766,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Agriculture and hunting,GVC %,24.3,24.297509,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Agriculture and hunting,pure backward,5.5,5.486584,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Agriculture and hunting,pure forward,17.5,17.539723,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Agriculture and hunting,two-sided,1.3,1.271202,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Agriculture and hunting,forwardness,0.5,0.496065,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Agriculture and hunting,leans,upstream,upstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Land transport and transport v,share,2.1,2.124283,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Land transport and transport v,GVC USD m,58.0,58.234969,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Land transport and transport v,GVC %,43.9,43.932551,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Land transport and transport v,pure backward,22.6,22.552766,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Land transport and transport v,pure forward,15.2,15.246842,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Land transport and transport v,two-sided,6.1,6.132943,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Land transport and transport v,forwardness,-0.17,-0.166299,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Land transport and transport v,leans,downstream,downstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of other non-metal,share,2.2,2.172422,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of other non-metal,GVC USD m,55.0,55.152635,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of other non-metal,GVC %,40.7,40.685246,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of other non-metal,pure backward,36.7,36.651675,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of other non-metal,pure forward,2.5,2.493062,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of other non-metal,two-sided,1.5,1.540509,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of other non-metal,forwardness,-0.84,-0.839582,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of other non-metal,leans,downstream,downstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Telecommunications,share,1.8,1.841448,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Telecommunications,GVC USD m,54.0,54.026169,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Telecommunications,GVC %,47.0,47.017505,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Telecommunications,pure backward,32.0,32.027991,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Telecommunications,pure forward,9.3,9.342164,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Telecommunications,two-sided,5.6,5.647351,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Telecommunications,forwardness,-0.48,-0.482497,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Telecommunications,leans,downstream,downstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of basic iron and ,share,2.8,2.772854,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of basic iron and ,GVC USD m,52.0,51.701719,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of basic iron and ,GVC %,29.9,29.880844,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of basic iron and ,pure backward,10.9,10.872005,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of basic iron and ,pure forward,16.5,16.45715,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of basic iron and ,two-sided,2.6,2.551688,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of basic iron and ,forwardness,0.19,0.186914,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of basic iron and ,leans,upstream,upstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Warehousing and support activi,share,1.6,1.602841,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Warehousing and support activi,GVC USD m,48.0,48.428627,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Warehousing and support activi,GVC %,48.4,48.420202,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Warehousing and support activi,pure backward,18.3,18.268414,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Warehousing and support activi,pure forward,22.3,22.265755,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Warehousing and support activi,two-sided,7.9,7.886034,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Warehousing and support activi,forwardness,0.08,0.082555,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Warehousing and support activi,leans,upstream,upstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of basic precious ,share,1.3,1.345048,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of basic precious ,GVC USD m,46.0,45.612264,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of basic precious ,GVC %,54.3,54.34489,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of basic precious ,pure backward,11.3,11.30983,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of basic precious ,pure forward,34.5,34.490871,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of basic precious ,two-sided,8.5,8.544189,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of basic precious ,forwardness,0.43,0.426554,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of basic precious ,leans,upstream,upstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Other mining and quarrying,share,1.8,1.827562,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Other mining and quarrying,GVC USD m,36.0,36.250334,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Other mining and quarrying,GVC %,31.8,31.787385,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Other mining and quarrying,pure backward,7.6,7.575526,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Other mining and quarrying,pure forward,21.8,21.791723,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Other mining and quarrying,two-sided,2.4,2.420136,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Other mining and quarrying,forwardness,0.45,0.447228,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Other mining and quarrying,leans,upstream,upstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Manufacture of textiles, weari",share,2.8,2.771997,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Manufacture of textiles, weari",GVC USD m,31.0,30.901347,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Manufacture of textiles, weari",GVC %,17.9,17.864859,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Manufacture of textiles, weari",pure backward,13.3,13.279473,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Manufacture of textiles, weari",pure forward,3.9,3.947207,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Manufacture of textiles, weari",two-sided,0.6,0.638178,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Manufacture of textiles, weari",forwardness,-0.52,-0.522381,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,"s5-wb-sectors-table Manufacture of textiles, weari",leans,downstream,downstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Accommodation and food service,share,2.1,2.06635,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Accommodation and food service,GVC USD m,25.0,24.543681,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Accommodation and food service,GVC %,19.0,19.034904,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Accommodation and food service,pure backward,18.8,18.764654,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Accommodation and food service,pure forward,0.2,0.219401,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Accommodation and food service,two-sided,0.1,0.050849,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Accommodation and food service,forwardness,-0.97,-0.974276,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Accommodation and food service,leans,downstream,downstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of furniture,share,1.3,1.307633,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of furniture,GVC USD m,24.0,24.271357,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of furniture,GVC %,29.7,29.745622,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of furniture,pure backward,12.8,12.785451,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of furniture,pure forward,14.3,14.348853,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of furniture,two-sided,2.6,2.611318,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of furniture,forwardness,0.05,0.052559,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Manufacture of furniture,leans,upstream,upstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Administrative and support ser,share,1.2,1.241358,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Administrative and support ser,GVC USD m,21.0,21.437955,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Administrative and support ser,GVC %,27.7,27.675876,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Administrative and support ser,pure backward,11.1,11.062293,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Administrative and support ser,pure forward,14.4,14.409575,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Administrative and support ser,two-sided,2.2,2.204008,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Administrative and support ser,forwardness,0.12,0.120946,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Administrative and support ser,leans,upstream,upstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Financial and insurance activi,share,1.1,1.099199,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Financial and insurance activi,GVC USD m,21.0,20.555201,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Financial and insurance activi,GVC %,30.0,29.968174,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Financial and insurance activi,pure backward,14.1,14.094528,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Financial and insurance activi,pure forward,13.2,13.214176,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Financial and insurance activi,two-sided,2.7,2.65947,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Financial and insurance activi,forwardness,-0.03,-0.029376,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table Financial and insurance activi,leans,downstream,downstream,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table whole economy,GVC USD m,2321.0,2320.800761,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table whole economy,GVC %,37.2,37.192281,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table whole economy,pure backward,19.6,19.604997,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table whole economy,pure forward,13.9,13.948234,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table whole economy,two-sided,3.6,3.63905,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table whole economy,forwardness,-0.15,-0.152095,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-wb-sectors-table takeaway / s5.md,Top 3 share of GVC trade,45.8,45.761639,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5.md 5.2 / home,Share of exports crossing 2+ borders 2022,37.2,37.192281,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-forwardness-sectors,19 sectors ordered most upstream to most downstream,19 sectors,19 sectors,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-forwardness-sectors,forwardness,series n=19,19/19 equal,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,19/19 points match,19
+s5,s5 takeaways 5.4,WB gross exports SEN 2022 (USD m),6240,6240.0065,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,shown rounded to the nearest 10,1
+s5,s5 takeaways 5.3,SEN forwardness range OECD 1995-2022 / Eora 1990-2015,-0.33 to -0.1 / 0.19 to 0.5,-0.33 to -0.10 / 0.19 to 0.50,"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1
+s5,s5-forwardness-sectors takeaway / s5.md,"10 upstream, 8 downstream, 1 middle (chemicals)",10 / 8 / 1,10 / 8 / 1 (Manufacture of chemicals and chemical products),"data/raw/wits_gvc/gvc_trade.zip (re-downloaded, sha256 = manifest; our aggregate)",match,,1

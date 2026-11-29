@@ -1,0 +1,717 @@
+====================================================================================================
+ID s6-debt-share-stock | type line | units percent of the inward direct investment position | script analysis/s6/instruments.py
+TITLE Debt share of the inward FDI stock, 2003-2024
+SUBTITLE Intercompany debt as a share of equity plus debt in the inward direct investment position
+X Year (end of year) | Y Intercompany debt, % of inward FDI position
+  SERIES Senegal [SEN] n=22 extra_keys=[]
+    [[2003, 14.4124], [2004, 17.8306], [2005, 23.8918], [2006, 7.6211], [2007, 6.4015], [2008, 5.1838], [2009, 9.8894], [2010, 8.2951], [2011, 9.3774], [2012, 7.5179], [2013, 5.9311], [2014, 6.9934], [2015, 11.565], [2016, 16.3336], [2017, 19.8567], [2018, 25.3266], [2019, 31.7102], [2020, 45.9176], [2021, 55.6741], [2022, 65.8161], [2023, 71.6474], [2024, 73.731]]
+  SERIES Côte d'Ivoire [CIV] n=23 extra_keys=[]
+    [[2003, null], [2004, null], [2005, null], [2006, null], [2007, null], [2008, null], [2009, null], [2010, null], [2011, null], [2012, null], [2013, null], [2014, null], [2015, null], [2016, null], [2017, 33.5388], [2018, 35.5914], [2019, 32.6377], [2020, 32.5479], [2021, 33.2455], [2022, 35.4056], [2023, 40.2213], [2024, 43.7768], [2025, null]]
+  SERIES Ghana [GHA] n=23 extra_keys=[]
+    [[2003, null], [2004, null], [2005, null], [2006, 50.0026], [2007, 51.9583], [2008, 50.1968], [2009, 46.8911], [2010, 57.2456], [2011, 55.4502], [2012, 60.3611], [2013, 79.855], [2014, 70.9727], [2015, 78.3219], [2016, 78.8666], [2017, 62.7597], [2018, 62.1429], [2019, 34.7618], [2020, 48.2616], [2021, 46.5781], [2022, 29.41], [2023, 21.1567], [2024, 20.5664], [2025, 20.5664]]
+  SERIES Mali [MLI] n=23 extra_keys=[]
+    [[2003, 19.2239], [2004, 9.7157], [2005, 24.901], [2006, 29.797], [2007, 32.2314], [2008, 37.7526], [2009, 69.5074], [2010, 58.4695], [2011, 40.8336], [2012, 44.5543], [2013, 37.8245], [2014, 56.6638], [2015, 62.8679], [2016, 59.3228], [2017, 52.0713], [2018, 42.6834], [2019, 45.6679], [2020, 33.6681], [2021, 32.1586], [2022, 34.4211], [2023, 42.2638], [2024, null], [2025, null]]
+  SRC IMF International Investment Position, direct investment positions by instrument (api.imf.org, IIP 13.0.0) | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/IIP/13.0.0/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.A_P+L_P.D_F+D_F5+D_FL.USD.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | 2026-11-07
+  SRC IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1) | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | 2026-11-07
+  SRC BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: international investment position annex (PDF p.64) | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | 2026-11-07
+NOTE Debt share = intercompany debt / (equity + intercompany debt) in the inward direct investment position, end of year. Senegal: IMF IIP to 2021, IMF DIP official totals for 2022 (in 2021 the DIP gives 55.7% against the IIP's 55.7%), BCEAO's annex for 2023 and 2024. BCEAO's position totals are larger than equity plus debt by up to 207.3 billion CFA francs, a gap BCEAO does not explain, so the share uses equity plus debt. Peers: IMF IIP, years as reported.
+TAKEAWAY Intercompany debt rose from 11.6% of Senegal's inward FDI stock at the end of 2015 to 73.7% at the end of 2024, above every peer's latest figure (Côte d'Ivoire 43.8% in 2024, Ghana 20.6% in 2025, Mali 42.3% in 2023). Most of the foreign stake in Senegal is now loans to be repaid, so inflows fall once projects start producing, as BCEAO reports for 2024.
+OTHER_TOP {"peer_switcher": true}
+====================================================================================================
+ID s6-fdi-motives | type table | units percent of 2024 FDI debt inflows | script analysis/s6/sectors.py
+TITLE What foreign firms are looking for in Senegal
+SUBTITLE Our reading of BCEAO's 2024 sector split and the 2019-2023 build-up
+X None | Y None
+  COLUMNS ['Motive (class concept)', "Sectors in BCEAO's 2024 split", 'Share of 2024 FDI debt inflows, %', 'Evidence']
+  ROW ["Resource-seeking (oil, gas and minerals)", "Hydrocarbons, mining", "41.6", "Intercompany debt was more than half of FDI inflows every year since 2019, and BCEAO says the loans went mostly to oil and gas projects (BCEAO 2021 report, PDF p.17). BCEAO links 2024 extractive flows to the Boto mine and the Grand Tortue Ahmeyim field. In Senegal's own reports, holdings recorded under the United Kingdom and Australia rose fastest from 2019 to 2022, and the Netherlands and Mauritius, not listed separately in 2019, held large stakes by 2022. Across the WAEMU bloc, extractive industries rose from 35.7% of the inward FDI stock at the end of 2021 to 52.6% at the end of 2023."]
+  ROW ["Market-seeking (horizontal FDI, selling in Senegal)", "Telecommunications services, construction, energy", "37.8", "These sectors mostly sell to buyers in Senegal. BCEAO links telecoms to the national digital strategy (BCEAO 2024 report, PDF p.44) and also names banks and hotels (BCEAO 2022 report, PDF p.41)."]
+  ROW ["Unclear", "Industry", "13.1", "BCEAO does not say whether these plants sell at home or export, and its chart calls the sector industry and others, so we do not assign a motive."]
+  ROW ["Efficiency-seeking (vertical FDI, an export platform as with Intel in Costa Rica)", "None named", "not identified", "No sector in BCEAO's list points to foreign firms using Senegal as a low-cost base to export."]
+  ROW ["Not assigned to a motive", "Fishing, services", "7.6", "These two sectors appear only in BCEAO's chart, not in the report's text, which our grouping follows, so we leave them unassigned."]
+  SRC BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: FDI debt inflows by sector, financial account text (PDF p.44) and chart 22 (PDF p.45) | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | 2026-11-07
+  SRC BCEAO, Balance des paiements et position exterieure globale du Senegal 2021: summary and financial account text (PDF p.17 and p.42) | https://www.bceao.int/sites/default/files/2023-01/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202021%20-%20S%C3%A9n%C3%A9gal.pdf | 2026-11-07
+  SRC BCEAO, Balance des paiements et position exterieure globale du Senegal 2022: summary and financial account text (PDF p.16 and p.41) | https://www.bceao.int/sites/default/files/2024-05/BDP%20SENEGAL-2022.pdf | 2026-11-07
+  SRC IMF Balance of Payments statistics, direct investment flows by instrument (api.imf.org, BOP 21.0.0) | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/BOP/21.0.0/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.A_NFA_T+L_NIL_T+NNAFANIL_T.D_F+D_F5+D_F5A+D_F5B+D_FL.USD.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | 2026-11-07
+  SRC IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1) | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | 2026-11-07
+  SRC BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2021: section 2.3.1, inward FDI stock by sector and by instrument, and Senegal's share of the bloc's gross FDI inflows (PDF p.28) | https://www.bceao.int/sites/default/files/2023-09/Rapport%20annuel%20de%20la%20balance%20des%20paiements%20et%20de%20la%20position%20ext%C3%A9rieure%20globale%20r%C3%A9gionales%20-%202021.pdf | 2026-11-25
+  SRC BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2022: section 2.3.1, inward FDI stock by sector and by instrument, and Senegal's share of the bloc's gross FDI inflows (PDF p.31) | https://www.bceao.int/sites/default/files/2024-08/Rapport-sur-la-balance-des-paiements-regionale-2022.pdf | 2026-11-25
+  SRC BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2023: section 2.3.1, inward FDI stock by sector and by instrument (PDF p.27) | https://cofeb.bceao.int/sites/default/files/2025-10/Rapport_sur_la_Balance_des_Paiements_Regionale_au_titre_de_l-annee_2023.pdf | 2026-11-25
+  SRC BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2024: section 2.3.1, the same paragraph, which repeats the end-2023 shares (PDF p.27) | https://www.bceao.int/sites/default/files/inline-files/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%20R%C3%A9gionales%20-%202024_1.pdf | 2026-11-25
+NOTE The motive for each sector is our grouping of BCEAO's sector names, not BCEAO's. Resource-seeking firms go where the oil, gas or ore is. Market-seeking firms (horizontal multinationals) produce in Senegal to sell there. Efficiency-seeking firms (vertical multinationals) move one stage of production to cut costs and export. Shares are of BCEAO's 2024 FDI debt inflows into Senegal (1,694.6 billion CFA francs, 84.2% of gross FDI inflows), the only sector split. Equity is not split by sector. One year of sector flows is a thin base, so the debt and investor-country evidence carries much of the argument.
+TAKEAWAY Foreign firms in Senegal are mainly resource-seeking, with a market-seeking second leg: extractives took 41.6% of 2024 FDI debt inflows and the oil and gas build-up was financed by parent-company loans, while telecoms, construction and energy, which sell to Senegal's own market, took 37.8%. Nothing in the data shows the export-platform FDI of the Costa Rica and Intel case.
+====================================================================================================
+ID s6-flows-by-sector | type bar | units percent of FDI debt inflows in 2024 | script analysis/s6/sectors.py
+TITLE Where FDI debt inflows went in 2024: intercompany loans by sector
+SUBTITLE Share of the 1,694.6 billion CFA francs of FDI debt inflows, 84.2% of gross FDI inflows. The only sector split for Senegal
+X Sector (BCEAO's names) | Y Share of 2024 FDI debt inflows, %
+  SERIES Senegal, 2024 FDI debt inflows [SEN] n=8 extra_keys=[]
+    [["Hydrocarbons", 23.9762], ["Telecommunications services", 20.9371], ["Mining", 17.5912], ["Industry", 13.1063], ["Construction", 9.4123], ["Energy", 7.4177], ["Fishing", 5.5706], ["Services", 1.9887]]
+  SRC BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: FDI debt inflows by sector, financial account text (PDF p.44) and chart 22 (PDF p.45), and the annex table of direct investment flows (PDF p.56-57) | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | 2026-11-07
+  SRC World Bank WDI, PA.NUS.FCRF (official exchange rate, CFA francs per US dollar, period average) | https://api.worldbank.org/v2/en/indicator/PA.NUS.FCRF?downloadformat=csv&source=2 | 2026-11-07
+NOTE FDI debt inflows are loans from foreign parent companies and other firms in the same group to their Senegalese affiliates, net of repayments. BCEAO splits the 2024 total across eight sectors, in billions of CFA francs: hydrocarbons 406.3, telecommunications services 354.8, mining 298.1, industry 222.1, construction 159.5, energy 125.7, fishing 94.4, services 33.7. They add up to 1,694.6 billion (2,794.8 million US dollars at WDI's 2024 rate), the same as the debt line of BCEAO's annex, which was 84.2% of gross FDI inflows (2,012.3 billion). Equity, the rest of FDI, is not split by sector. BCEAO's text (BCEAO 2024 report, PDF p.44) calls the six largest net FDI flows, but with fishing and services they add up to the debt total, not to net FDI (1,963.1 billion), so the shares here are of debt inflows. The fishing and services figures appear only in BCEAO's chart 22 (PDF p.45), a picture read by eye and checked against the total. BCEAO's chart calls industry 'industry and others'. This is one year of flows, not the stock. No source publishes Senegal's FDI stock by sector, inward or outward. We searched BCEAO's balance of payments reports for Senegal (2019-2022 and 2024) and for the WAEMU bloc (2021-2024), BCEAO's study of FDI in WAEMU over 2000-2011, the OECD's FDI statistics by industry, the IMF's direct investment positions (formerly CDIS) and UNCTADstat (BCEAO's 2023 report for Senegal could not be downloaded). BCEAO links the extractive flows to the Boto mine and the Grand Tortue Ahmeyim field and the telecoms flows to the national digital strategy (BCEAO 2024 report, PDF p.44).
+TAKEAWAY In 2024, hydrocarbons (24.0%) and telecoms (20.9%) took the largest shares of FDI debt inflows, the loans foreign parent companies made to their Senegalese affiliates. Extractives (hydrocarbons and mining) took 41.6% and sectors that sell to Senegal's own market (telecoms, construction and energy) 37.8%.
+====================================================================================================
+ID s6-greenfield-ma-peers | type table | units number of projects or deals, million current US dollars, percent of GDP | script analysis/s6/greenfield.py
+TITLE Greenfield against M&A, Senegal and peers, 2016-2025
+SUBTITLE Totals over ten years: announced greenfield projects and net cross-border M&A sales
+X None | Y None
+RANK {"global": 37, "global_n": 142, "regional": 16, "regional_n": 41, "year": "2016-2025", "index": "Announced greenfield value, % of GDP (1 = highest)"}
+  COLUMNS ['Economy', 'Greenfield projects (number)', 'Greenfield value, million US$', 'Greenfield value, % of GDP', 'Net M&A deals (number)', 'Net M&A value, million US$', 'Greenfield projects per net M&A deal']
+  ROW ["Senegal", "134", "9,519", "3.6", "17", "596", "7.9"]
+  ROW ["Côte d'Ivoire", "270", "11,640", "1.7", "24", "-44", "11.2"]
+  ROW ["Ghana", "333", "30,719", "4.1", "13", "-95", "25.6"]
+  ROW ["Mali", "21", "2,199", "1.0", "9", "-12", "2.3"]
+  ROW ["Sub-Saharan Africa (48 economies)", "5,328", "537,328", "", "806", "27,466", "6.6"]
+  SRC UNCTAD World Investment Report 2026, annex table 14: value of announced greenfield FDI projects by destination | https://unctad.org/system/files/non-official-document/wir26_tab14.xlsx | 2026-11-07
+  SRC UNCTAD World Investment Report 2026, annex table 17: number of announced greenfield FDI projects by destination | https://unctad.org/system/files/non-official-document/wir26_tab17.xlsx | 2026-11-07
+  SRC UNCTAD World Investment Report 2026, annex table 05: value of net cross-border M&A sales by economy of seller | https://unctad.org/system/files/non-official-document/wir26_tab05.xlsx | 2026-11-07
+  SRC UNCTAD World Investment Report 2026, annex table 07: number of net cross-border M&A sales by economy of seller | https://unctad.org/system/files/non-official-document/wir26_tab07.xlsx | 2026-11-07
+  SRC World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP) | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | 2026-11-07
+  SRC World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule) | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | 2026-11-07
+  SRC World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+NOTE Sums over 2016-2025. Greenfield value % of GDP = announced greenfield value over the sum of WDI GDP for the same years, only for economies with GDP in every year. Net M&A can be negative when foreign owners sell more than foreign buyers buy. Sub-Saharan Africa sums the World Bank's Sub-Saharan economies in the UNCTAD tables. Announced projects are plans, not money spent. Ranks: 1 = the highest value relative to GDP. Economies with fewer than 1 million people (WDI population) and the 24 financial centres and investment hubs that UNCTAD names in its World Investment Report are left out (listed with sources in the rank rule table). World Bank aggregates are never ranked.
+TAKEAWAY Over 2016-2025 announced greenfield projects in Senegal were worth 3.6% of GDP, the second highest of the four countries shown, which ranks 37 of 142 worldwide and 16 of 41 in Sub-Saharan Africa. Each peer also had more greenfield projects than net acquisitions.
+====================================================================================================
+ID s6-greenfield-ma | type bar | units million current US dollars | script analysis/s6/greenfield.py
+TITLE Greenfield projects and cross-border acquisitions in Senegal, 2003-2025
+SUBTITLE Announced greenfield project value and net cross-border M&A sales, million US dollars
+X Year | Y Value, million current US dollars
+  SERIES Announced greenfield projects (value) [SEN] n=23 extra_keys=[]
+    [[2003, 602.7], [2004, 322.6], [2005, 22.6], [2006, 814.5], [2007, 535.8], [2008, 1324.1], [2009, 498.0], [2010, 801.4], [2011, 101.5], [2012, 1095.54], [2013, 1835.4978], [2014, 358.48], [2015, 1472.9], [2016, 218.8322], [2017, 735.6717], [2018, 331.0], [2019, 2112.02], [2020, 705.9], [2021, 656.78], [2022, 1297.7], [2023, 341.6], [2024, 1542.07], [2025, 1577.45]]
+  SERIES Net cross-border M&A sales (value) [SEN] n=23 extra_keys=[]
+    [[2003, 0.0], [2004, 0.0], [2005, 0.0], [2006, 0.0], [2007, 80.0], [2008, 0.0], [2009, 0.0], [2010, -456.539], [2011, 0.0], [2012, 0.0], [2013, 28.85], [2014, 0.0], [2015, 0.0], [2016, -8.625], [2017, 0.0], [2018, 0.0], [2019, 0.0], [2020, 400.0], [2021, 187.824], [2022, 0.0], [2023, 0.0], [2024, 17.0], [2025, 0.0]]
+  SRC UNCTAD World Investment Report 2026, annex table 14: value of announced greenfield FDI projects by destination | https://unctad.org/system/files/non-official-document/wir26_tab14.xlsx | 2026-11-07
+  SRC UNCTAD World Investment Report 2026, annex table 17: number of announced greenfield FDI projects by destination | https://unctad.org/system/files/non-official-document/wir26_tab17.xlsx | 2026-11-07
+  SRC UNCTAD World Investment Report 2026, annex table 05: value of net cross-border M&A sales by economy of seller | https://unctad.org/system/files/non-official-document/wir26_tab05.xlsx | 2026-11-07
+  SRC UNCTAD World Investment Report 2026, annex table 07: number of net cross-border M&A sales by economy of seller | https://unctad.org/system/files/non-official-document/wir26_tab07.xlsx | 2026-11-07
+NOTE Greenfield: capital spending announced for new foreign projects in Senegal (UNCTAD, based on fDi Markets). Announcements may be delayed, scaled down or cancelled. M&A: completed purchases of Senegalese firms by foreign buyers, net of sales by foreign owners. Neither is balance of payments FDI and the two are not added. Net M&A was positive in only five of the 23 years (2007, 2013, 2020-2021 and 2024) and negative in 2010 and 2016. In 2003, 2005, 2008, 2014, 2018-2019, 2022 and 2025 UNCTAD counts net deals but records no value for them. Over 2016-2025 there were 134 greenfield projects and 17 net M&A deals.
+TAKEAWAY Foreign firms enter Senegal mainly by building new operations: over 2016-2025, 134 announced greenfield projects worth 9.5 billion US dollars against 17 net acquisitions worth 0.6 billion. The largest greenfield year was 2019 (2,112 million).
+====================================================================================================
+ID s6-inflows-by-instrument | type stacked_bar | units million current US dollars | script analysis/s6/instruments.py
+TITLE Senegal's FDI inflows by instrument, 2003-2024
+SUBTITLE New equity, reinvested earnings and intercompany debt, million US dollars
+X Year | Y FDI inflows, million current US dollars
+  SERIES New equity [SEN] n=22 extra_keys=[]
+    [[2003, 72.7336], [2004, 90.3917], [2005, 96.1199], [2006, 288.309], [2007, 299.9789], [2008, 409.6636], [2009, 234.8959], [2010, 268.3863], [2011, 274.248], [2012, 266.5857], [2013, 283.8269], [2014, 302.2337], [2015, 215.0737], [2016, 223.6889], [2017, 313.0026], [2018, 352.6846], [2019, 307.7012], [2020, 225.4874], [2021, 335.7167], [2022, 320.3825], [2023, 403.462], [2024, 428.7222]]
+  SERIES Reinvested earnings [SEN] n=22 extra_keys=[]
+    [[2003, 24.4767], [2004, 51.4452], [2005, 56.424], [2006, 36.5794], [2007, 41.5558], [2008, 34.5291], [2009, 10.3765], [2010, 4.1229], [2011, 22.2091], [2012, 26.7649], [2013, 47.6958], [2014, 49.576], [2015, 44.4061], [2016, 47.8448], [2017, 54.9419], [2018, 85.9588], [2019, 106.7633], [2020, 93.0711], [2021, 74.395], [2022, 107.3993], [2023, 162.672], [2024, 95.1829]]
+  SERIES Intercompany debt [SEN] n=22 extra_keys=[]
+    [[2003, -10.7105], [2004, -4.2534], [2005, 15.3815], [2006, -35.0481], [2007, 9.9241], [2008, 11.5471], [2009, 86.2015], [2010, -0.4163], [2011, 42.2049], [2012, -17.1911], [2013, -20.1559], [2014, 51.2883], [2015, 149.6863], [2016, 200.8761], [2017, 220.3484], [2018, 409.1982], [2019, 650.9968], [2020, 1527.1068], [2021, 2178.0155], [2022, 2500.8937], [2023, 4223.8628], [2024, 2794.7663]]
+  SRC IMF Balance of Payments statistics, direct investment flows by instrument (api.imf.org, BOP 21.0.0) | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/BOP/21.0.0/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.A_NFA_T+L_NIL_T+NNAFANIL_T.D_F+D_F5+D_F5A+D_F5B+D_FL.USD.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | 2026-11-07
+  SRC BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: annex tables of direct investment flows (PDF p.56-57) and financial account text (PDF p.44) | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | 2026-11-07
+  SRC World Bank WDI, PA.NUS.FCRF (official exchange rate, CFA francs per US dollar, period average) | https://api.worldbank.org/v2/en/indicator/PA.NUS.FCRF?downloadformat=csv&source=2 | 2026-11-07
+  SRC BCEAO, Balance des paiements et position exterieure globale du Senegal 2019: financial account text (PDF p.38) | https://www.bceao.int/sites/default/files/2020-12/Balance%20des%20paiements%20et%20position%20ext%C3%A9rieure%20globale%20du%20S%C3%A9n%C3%A9gal%20-%202019.pdf | 2026-11-07
+  SRC BCEAO, Balance des paiements et position exterieure globale du Senegal 2020: summary and financial account text (PDF p.16 and p.44) | https://www.bceao.int/sites/default/files/2022-05/Balance%20des%20paiements%20et%20position%20ext%C3%A9rieure%20globale%20du%20S%C3%A9n%C3%A9gal%202020.pdf | 2026-11-07
+  SRC BCEAO, Balance des paiements et position exterieure globale du Senegal 2021: summary and financial account text (PDF p.17 and p.42) | https://www.bceao.int/sites/default/files/2023-01/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202021%20-%20S%C3%A9n%C3%A9gal.pdf | 2026-11-07
+  SRC BCEAO, Balance des paiements et position exterieure globale du Senegal 2022: summary and financial account text (PDF p.16 and p.41) | https://www.bceao.int/sites/default/files/2024-05/BDP%20SENEGAL-2022.pdf | 2026-11-07
+  SRC UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars | https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock | 2026-11-07
+NOTE Direct investment liabilities (inflows) by instrument, million US dollars. 2003-2023: IMF balance of payments. 2024: BCEAO's 2024 report annex (PDF p.56-57), converted from CFA francs at WDI's official rate (606.35 CFA francs per dollar in 2024). For 2023 the two sources agree: BCEAO's total converts to 4,790.0 million against the IMF's 4,790.0 million. Intercompany debt is loans between a foreign parent and its Senegalese affiliate. A negative bar is a net repayment. Where the loans went, in BCEAO's words: subsidiaries of multinationals in gold and oil exploration and production (BCEAO 2019 report, PDF p.38), oil and gas projects (BCEAO 2020 report, PDF p.16), mostly oil and gas projects (BCEAO 2021 report, PDF p.17), hydrocarbon projects, with direct investment also in banks, hotels and mining (BCEAO 2022 report, PDF p.16 and p.41). The 2024 report says debt inflows fell after the 2023 peak as production started and repayment of the Sangomar project's debt began (BCEAO 2024 report, PDF p.44). No split exists yet for 2025. IMF totals for 2003-2011 differ from UNCTAD's, which the GDP chart uses.
+TAKEAWAY Intercompany debt was 3.8% of Senegal's FDI inflows over 2003-2014, but more than half in every year since 2019, peaking at 88.2% in 2023 and still 84.2% in 2024. From 2019 to 2023 parent companies lent 11.1 billion US dollars to their Senegalese affiliates against 1.6 billion of new equity, and BCEAO says the loans went mostly to oil and gas projects.
+====================================================================================================
+ID s6-inflows-gdp | type line | units percent of GDP | script analysis/s6/inflows.py
+TITLE FDI inflows relative to GDP, 2003-2025 (2025 preliminary)
+SUBTITLE UNCTAD inflows over World Bank GDP, Senegal against peers and Sub-Saharan Africa
+X Year | Y FDI inflows, % of GDP
+RANK {"global": 8, "global_n": 144, "regional": 4, "regional_n": 40, "year": 2024, "index": "FDI inflows, % of GDP (1 = highest)"}
+  SERIES Senegal [SEN] n=22 extra_keys=[]
+    [[2003, 0.5987], [2004, 0.7644], [2005, 0.405], [2006, 1.8834], [2007, 2.1254], [2008, 2.3593], [2009, 1.9821], [2010, 1.6507], [2011, 1.8986], [2012, 1.5638], [2013, 1.6458], [2014, 2.0361], [2015, 2.3019], [2016, 2.4811], [2017, 2.8061], [2018, 3.6677], [2019, 4.5525], [2020, 7.524], [2021, 9.4043], [2022, 10.5411], [2023, 15.6045], [2024, 10.316]]
+  SERIES Senegal, 2025 preliminary [SEN] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 10.316], [2025, 0.0988]]
+    preliminary: true
+    dash: "dot"
+  SERIES Côte d'Ivoire [CIV] n=22 extra_keys=[]
+    [[2003, 0.7782], [2004, 1.2036], [2005, 1.2977], [2006, 1.2613], [2007, 1.4839], [2008, 1.3092], [2009, 1.1129], [2010, 0.9702], [2011, 0.8219], [2012, 0.9098], [2013, 0.9532], [2014, 0.8995], [2015, 1.0791], [2016, 1.1938], [2017, 1.8567], [2018, 1.06], [2019, 1.4058], [2020, 1.1311], [2021, 1.9127], [2022, 2.2548], [2023, 3.0764], [2024, 1.6952]]
+  SERIES Côte d'Ivoire, 2025 preliminary [CIV] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 1.6952], [2025, 2.0301]]
+    preliminary: true
+    dash: "dot"
+  SERIES Ghana [GHA] n=22 extra_keys=[]
+    [[2003, 1.4414], [2004, 1.5681], [2005, 1.3492], [2006, 3.0453], [2007, 3.4454], [2008, 4.2554], [2009, 11.1219], [2010, 7.8495], [2011, 8.23], [2012, 7.9799], [2013, 5.1337], [2014, 6.1395], [2015, 6.4573], [2016, 6.2078], [2017, 5.3904], [2018, 4.4441], [2019, 5.6762], [2020, 2.6794], [2021, 3.1863], [2022, 1.9324], [2023, 1.6379], [2024, 2.1198]]
+  SERIES Ghana, 2025 preliminary [GHA] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 2.1198], [2025, 1.6708]]
+    preliminary: true
+    dash: "dot"
+  SERIES Mali [MLI] n=22 extra_keys=[]
+    [[2003, 2.3594], [2004, 1.5573], [2005, 3.0125], [2006, 1.0155], [2007, 0.7505], [2008, 1.5728], [2009, 6.1566], [2010, 3.1934], [2011, 3.599], [2012, 2.6892], [2013, 1.9555], [2014, 0.8443], [2015, 1.7681], [2016, 2.129], [2017, 3.0762], [2018, 2.2943], [2019, 3.5192], [2020, 2.5937], [2021, 2.7825], [2022, 3.1751], [2023, 2.8354], [2024, 3.4417]]
+  SERIES Mali, 2025 preliminary [MLI] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 3.4417], [2025, 2.806]]
+    preliminary: true
+    dash: "dot"
+  SERIES Benin [BEN] n=22 extra_keys=[]
+    [[2003, 0.8362], [2004, 1.0314], [2005, 0.8077], [2006, 0.7563], [2007, 3.1245], [2008, 1.7352], [2009, 1.3789], [2010, 1.8542], [2011, 1.5065], [2012, 2.5272], [2013, 2.8786], [2014, 3.0542], [2015, 1.315], [2016, 1.1149], [2017, 1.5817], [2018, 1.3607], [2019, 1.5162], [2020, 1.1093], [2021, 1.9561], [2022, 2.1577], [2023, 2.2516], [2024, 1.8452]]
+  SERIES Benin, 2025 preliminary [BEN] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 1.8452], [2025, 1.9606]]
+    preliminary: true
+    dash: "dot"
+  SERIES Burkina Faso [BFA] n=22 extra_keys=[]
+    [[2003, 0.6143], [2004, 0.2632], [2005, 0.5556], [2006, 0.5131], [2007, 4.5049], [2008, 1.1191], [2009, 1.0676], [2010, 0.3424], [2011, 1.1892], [2012, 2.6216], [2013, 3.6477], [2014, 2.5561], [2015, 1.9599], [2016, 3.0438], [2017, 0.0182], [2018, 1.6892], [2019, 1.0165], [2020, -0.5768], [2021, -0.4059], [2022, 3.5964], [2023, 2.5201], [2024, -0.874]]
+  SERIES Burkina Faso, 2025 preliminary [BFA] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, -0.874], [2025, 1.1289]]
+    preliminary: true
+    dash: "dot"
+  SERIES Guinea-Bissau [GNB] n=22 extra_keys=[]
+    [[2003, 0.6302], [2004, 1.577], [2005, 1.25], [2006, 2.7296], [2007, 2.4669], [2008, 0.5399], [2009, 1.9606], [2010, 3.534], [2011, 2.1627], [2012, 0.6313], [2013, 1.7703], [2014, 2.5449], [2015, 1.6126], [2016, 1.9275], [2017, 1.0674], [2018, 1.3232], [2019, 4.4893], [2020, 1.231], [2021, 0.9714], [2022, 1.7832], [2023, 0.9557], [2024, 1.2126]]
+  SERIES Guinea-Bissau, 2025 preliminary [GNB] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 1.2126], [2025, 1.3281]]
+    preliminary: true
+    dash: "dot"
+  SERIES Niger [NER] n=22 extra_keys=[]
+    [[2003, 0.338], [2004, 0.5404], [2005, 0.6911], [2006, 1.0627], [2007, 2.2514], [2008, 4.6649], [2009, 10.7556], [2010, 11.9767], [2011, 12.1486], [2012, 8.9242], [2013, 7.0352], [2014, 7.5759], [2015, 5.4676], [2016, 2.9139], [2017, 2.9818], [2018, 3.6407], [2019, 5.7737], [2020, 2.6425], [2021, 3.9825], [2022, 6.2193], [2023, 6.0505], [2024, 1.8149]]
+  SERIES Niger, 2025 preliminary [NER] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 1.8149], [2025, 1.1875]]
+    preliminary: true
+    dash: "dot"
+  SERIES Togo [TGO] n=22 extra_keys=[]
+    [[2003, 1.129], [2004, 1.8598], [2005, 2.3896], [2006, 2.3288], [2007, 1.3075], [2008, 0.5216], [2009, 1.0278], [2010, 1.8083], [2011, 13.1138], [2012, 2.2447], [2013, 3.0489], [2014, 0.8449], [2015, 4.4803], [2016, -0.7628], [2017, 1.3865], [2018, -2.6089], [2019, 4.9435], [2020, -0.7909], [2021, -1.5948], [2022, -2.0043], [2023, 0.8201], [2024, 1.9004]]
+  SERIES Togo, 2025 preliminary [TGO] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 1.9004], [2025, 1.8611]]
+    preliminary: true
+    dash: "dot"
+  SERIES Cabo Verde [CPV] n=22 extra_keys=[]
+    [[2003, 1.5263], [2004, 3.8412], [2005, 5.4965], [2006, 11.796], [2007, 9.8738], [2008, 8.6811], [2009, 8.0779], [2010, 5.5371], [2011, 5.5537], [2012, 5.0558], [2013, 3.5261], [2014, 7.1313], [2015, 4.603], [2016, 5.2667], [2017, 4.1061], [2018, 3.5001], [2019, 4.4215], [2020, 2.7981], [2021, 3.7522], [2022, 4.7596], [2023, 5.163], [2024, 2.375]]
+  SERIES Cabo Verde, 2025 preliminary [CPV] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 2.375], [2025, 5.0083]]
+    preliminary: true
+    dash: "dot"
+  SERIES The Gambia [GMB] n=22 extra_keys=[]
+    [[2003, 2.1978], [2004, 5.7725], [2005, 5.2204], [2006, 7.7988], [2007, 5.9749], [2008, 4.4886], [2009, 2.7199], [2010, 2.4049], [2011, 2.5608], [2012, 2.9117], [2013, 1.8537], [2014, 2.8956], [2015, 0.907], [2016, -1.8658], [2017, 1.2257], [2018, 3.1089], [2019, 3.9194], [2020, 10.4613], [2021, 12.5026], [2022, 10.4996], [2023, 8.628], [2024, 9.6619]]
+  SERIES The Gambia, 2025 preliminary [GMB] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 9.6619], [2025, 10.2773]]
+    preliminary: true
+    dash: "dot"
+  SERIES Guinea [GIN] n=22 extra_keys=[]
+    [[2003, 1.6477], [2004, 1.8469], [2005, 2.4519], [2006, 2.9621], [2007, 6.143], [2008, 5.4835], [2009, null], [2010, null], [2011, 14.0905], [2012, 0.0038], [2013, -1.5746], [2014, -0.8402], [2015, 0.6058], [2016, 18.5825], [2017, 5.5837], [2018, 2.9778], [2019, 0.3226], [2020, 1.2517], [2021, 1.1577], [2022, 3.3063], [2023, 5.8682], [2024, 5.6054]]
+  SERIES Guinea, 2025 preliminary [GIN] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 5.6054], [2025, 27.3882]]
+    preliminary: true
+    dash: "dot"
+  SERIES Liberia [LBR] n=22 extra_keys=[]
+    [[2003, 49.762], [2004, 8.4011], [2005, 8.7258], [2006, 9.6382], [2007, 9.5849], [2008, 16.4427], [2009, 12.3192], [2010, 22.5205], [2011, 32.7481], [2012, 35.2699], [2013, 33.4027], [2014, 8.5781], [2015, 7.2102], [2016, 9.1719], [2017, 7.3095], [2018, 3.7727], [2019, 2.6112], [2020, -2.9602], [2021, -0.3737], [2022, 3.0934], [2023, 7.1132], [2024, 9.8663]]
+  SERIES Liberia, 2025 preliminary [LBR] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 9.8663], [2025, 9.5312]]
+    preliminary: true
+    dash: "dot"
+  SERIES Nigeria [NGA] n=22 extra_keys=[]
+    [[2003, 2.0731], [2004, 1.5667], [2005, 2.8339], [2006, 2.054], [2007, 2.1874], [2008, 2.4298], [2009, 2.932], [2010, 1.6619], [2011, 2.1509], [2012, 1.5362], [2013, 1.0783], [2014, 0.8175], [2015, 0.6215], [2016, 0.8534], [2017, 0.6422], [2018, 0.1838], [2019, 0.345], [2020, 0.3985], [2021, 0.5439], [2022, 0.1383], [2023, 0.3842], [2024, 0.6398]]
+  SERIES Nigeria, 2025 preliminary [NGA] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 0.6398], [2025, 1.3774]]
+    preliminary: true
+    dash: "dot"
+  SERIES Sierra Leone [SLE] n=22 extra_keys=[]
+    [[2003, 0.4021], [2004, 2.7333], [2005, 3.2681], [2006, 1.8007], [2007, 2.6584], [2008, 1.3859], [2009, 2.8038], [2010, 5.5934], [2011, 19.5506], [2012, 11.763], [2013, 5.7267], [2014, 4.8801], [2015, 3.7187], [2016, 2.2766], [2017, 7.1954], [2018, 2.905], [2019, 1.8668], [2020, 0.7625], [2021, 2.9859], [2022, 2.0362], [2023, 2.2742], [2024, 1.747]]
+  SERIES Sierra Leone, 2025 preliminary [SLE] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 1.747], [2025, 2.3719]]
+    preliminary: true
+    dash: "dot"
+  SERIES Sub-Saharan Africa (sum of economies) [SSF] n=22 extra_keys=[]
+    [[2003, 2.3887], [2004, 1.6646], [2005, 2.2415], [2006, 1.3592], [2007, 2.6147], [2008, 3.0054], [2009, 3.3355], [2010, 2.3067], [2011, 2.5262], [2012, 2.5959], [2013, 2.179], [2014, 2.307], [2015, 2.8266], [2016, 2.2885], [2017, 1.2485], [2018, 0.9903], [2019, 1.3175], [2020, 1.2099], [2021, 3.2745], [2022, 1.5285], [2023, 1.9664], [2024, 2.2263]]
+  SERIES Sub-Saharan Africa (sum of economies), 2025 preliminary [SSF] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 2.2263], [2025, 2.1895]]
+    preliminary: true
+    dash: "dot"
+  SRC UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars | https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock | 2026-11-07
+  SRC World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP) | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | 2026-11-07
+  SRC World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule) | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | 2026-11-07
+  SRC World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+  SRC IMF DataMapper, AFR Regional Economic Outlook (October 2026), BFD_GDP net FDI, % of GDP | https://www.imf.org/external/datamapper/api/v1/BFD_GDP/SEN/CIV/GHA/MLI/MRT/NGA | 2026-11-07
+  SRC World Bank WDI, BX.KLT.DINV.CD.WD (FDI net inflows, BoP, current US$, used only as a cross-check) | https://api.worldbank.org/v2/en/indicator/BX.KLT.DINV.CD.WD?downloadformat=csv&source=2 | 2026-11-07
+NOTE FDI inflows are UNCTAD's directional inward FDI flows in current US dollars (new equity, reinvested earnings and intercompany loans, net of repayments), divided by World Bank WDI GDP in current US dollars. Every share of GDP in this section uses WDI GDP. Sub-Saharan Africa is the sum of inflows over the sum of GDP of the World Bank's Sub-Saharan economies with both figures (45 of 48 in 2024, 45 in 2025). 2025 values are preliminary for every economy, so each economy's 2025 segment is a separate, lighter series. Senegal's 2025 value, 36.6 million US dollars or 0.10% of GDP, is also unexplained: UNCTAD and WDI agree on it, but the IMF's Regional Economic Outlook puts Senegal's 2025 net FDI at 3.3% of GDP. UNCTAD publishes its own % of GDP with a different GDP. UNCTAD's published % of GDP differs from ours by 0.05 points or more in 2019-2024. The gap is largest in 2023 (15.6% on WDI GDP against 13.7% in UNCTAD). In 2003-2011 UNCTAD's US dollar inflows for Senegal differ from WDI's balance of payments figures (by up to 123.4 million in 2005). In 2012-2025 they agree (within 0.1%). Ranks: 1 = the highest value relative to GDP. Economies with fewer than 1 million people (WDI population) and the 24 financial centres and investment hubs that UNCTAD names in its World Investment Report are left out (listed with sources in the rank rule table). World Bank aggregates are never ranked.
+TAKEAWAY FDI inflows into Senegal averaged 1.6% of GDP in 2003-2014, then rose to a peak of 15.6% in 2023 and fell to 10.3% in 2024. Over 2015-2024 they averaged 6.9% of GDP, against 1.9% for Sub-Saharan Africa, and in 2024 Senegal ranked 8 of 144 worldwide and 4 of 40 in Sub-Saharan Africa.
+OTHER_TOP {"peer_switcher": true, "preliminary_x": [2025]}
+====================================================================================================
+ID s6-inflows-usd | type stacked_bar | units million current US dollars | script analysis/s6/inflows.py
+TITLE FDI inflows into Senegal, 2003-2025, million US dollars
+SUBTITLE 2025 is preliminary and unexplained
+X Year | Y FDI inflows, million current US dollars
+  SERIES Senegal, final data [SEN] n=22 extra_keys=[]
+    [[2003, 52.495], [2004, 77.028], [2005, 44.588], [2006, 220.32], [2007, 297.427], [2008, 397.633], [2009, 320.033], [2010, 266.108], [2011, 338.219], [2012, 276.175], [2013, 311.367], [2014, 403.098], [2015, 409.166], [2016, 472.41], [2017, 588.293], [2018, 847.842], [2019, 1065.463], [2020, 1845.664], [2021, 2588.125], [2022, 2928.676], [2023, 4789.997], [2024, 3318.671]]
+  SERIES Senegal, 2025 preliminary [SEN] n=1 extra_keys=['preliminary']
+    [[2025, 36.577]]
+    preliminary: true
+  SRC UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars | https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock | 2026-11-07
+  SRC IMF DataMapper, AFR Regional Economic Outlook (October 2026), BFD_GDP net FDI, % of GDP | https://www.imf.org/external/datamapper/api/v1/BFD_GDP/SEN/CIV/GHA/MLI/MRT/NGA | 2026-11-07
+NOTE UNCTAD inward FDI flows, current US dollars. The two series never overlap, so the bars are not stacked on each other. Each year is one bar. 2025 is preliminary. UNCTAD and WDI both show 36.6 million US dollars for 2025, while the IMF's Regional Economic Outlook has net FDI of 3.3% of GDP. BCEAO's balance of payments report for 2025 was not on its site when we downloaded its 2024 report (2026-11-07). BCEAO says repayment of the debt that financed the Sangomar oil project began in 2024 (BCEAO 2024 report, PDF p.44). Repayments to parent companies count as negative FDI, which could explain a low 2025 figure, but no approved source says so yet.
+TAKEAWAY Inflows grew from 52.5 million US dollars in 2003 to 4,790.0 million in 2023, then fell 31% to 3,318.7 million in 2024. The preliminary 2025 figure is only 36.6 million and should not be read as a trend until BCEAO confirms it.
+OTHER_TOP {"preliminary_x": [2025]}
+====================================================================================================
+ID s6-inward-stock-gdp | type line | units percent of GDP | script analysis/s6/sources.py
+TITLE Inward FDI stock relative to GDP, 2003-2025 (2025 preliminary)
+SUBTITLE UNCTAD inward stock over World Bank GDP, end of year
+X Year (end of year) | Y Inward FDI stock, % of GDP
+RANK {"global": 35, "global_n": 144, "regional": 10, "regional_n": 41, "year": 2024, "index": "Inward FDI stock, % of GDP (1 = highest)"}
+  SERIES Senegal [SEN] n=22 extra_keys=[]
+    [[2003, 3.9524], [2004, 4.3781], [2005, 3.2539], [2006, 4.0785], [2007, 5.9922], [2008, 6.9453], [2009, 9.5578], [2010, 10.541], [2011, 11.0044], [2012, 12.9246], [2013, 14.3202], [2014, 17.0658], [2015, 19.3031], [2016, 19.8102], [2017, 23.4487], [2018, 23.8593], [2019, 27.69], [2020, 36.9585], [2021, 39.4101], [2022, 47.4542], [2023, 60.4419], [2024, 64.13]]
+  SERIES Senegal, 2025 preliminary [SEN] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 64.13], [2025, 67.4784]]
+    preliminary: true
+    dash: "dot"
+  SERIES Côte d'Ivoire [CIV] n=22 extra_keys=[]
+    [[2003, 19.884], [2004, 20.7042], [2005, 18.7701], [2006, 21.2472], [2007, 22.4729], [2008, 19.1739], [2009, 21.1138], [2010, 19.9742], [2011, 19.1805], [2012, 20.7036], [2013, 19.3619], [2014, 15.7447], [2015, 16.1105], [2016, 15.8998], [2017, 18.6471], [2018, 17.0023], [2019, 17.7225], [2020, 19.764], [2021, 17.605], [2022, 19.3036], [2023, 20.7017], [2024, 19.6763]]
+  SERIES Côte d'Ivoire, 2025 preliminary [CIV] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 19.6763], [2025, 21.5464]]
+    preliminary: true
+    dash: "dot"
+  SERIES Ghana [GHA] n=22 extra_keys=[]
+    [[2003, 23.7436], [2004, 21.9734], [2005, 19.9594], [2006, 12.3512], [2007, 13.8353], [2008, 16.2324], [2009, 28.9931], [2010, 31.3057], [2011, 33.88], [2012, 40.2741], [2013, 31.5823], [2014, 42.4392], [2015, 53.3963], [2016, 53.225], [2017, 54.877], [2018, 53.7126], [2019, 58.5297], [2020, 59.8249], [2021, 55.9588], [2022, 62.1269], [2023, 58.6525], [2024, 58.8417]]
+  SERIES Ghana, 2025 preliminary [GHA] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 58.8417], [2025, 44.5817]]
+    preliminary: true
+    dash: "dot"
+  SERIES Mali [MLI] n=22 extra_keys=[]
+    [[2003, 12.1777], [2004, 11.6618], [2005, 11.7322], [2006, 11.7588], [2007, 9.9672], [2008, 8.529], [2009, 15.4893], [2010, 15.4483], [2011, 15.6547], [2012, 19.4342], [2013, 21.116], [2014, 17.9089], [2015, 19.3384], [2016, 19.4533], [2017, 23.5074], [2018, 22.398], [2019, 25.3894], [2020, 30.2295], [2021, 27.7745], [2022, 29.9093], [2023, 31.0846], [2024, 30.3644]]
+  SERIES Mali, 2025 preliminary [MLI] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 30.3644], [2025, 33.4893]]
+    preliminary: true
+    dash: "dot"
+  SERIES Benin [BEN] n=22 extra_keys=[]
+    [[2003, 4.3222], [2004, 4.3454], [2005, 4.3294], [2006, 5.4669], [2007, 6.8095], [2008, 6.1544], [2009, 7.8327], [2010, 6.3355], [2011, 6.8728], [2012, 9.3216], [2013, 11.6611], [2014, 12.4646], [2015, 14.3288], [2016, 14.427], [2017, 16.9555], [2018, 15.7357], [2019, 16.8217], [2020, 18.0494], [2021, 16.648], [2022, 18.0992], [2023, 18.9093], [2024, 18.0528]]
+  SERIES Benin, 2025 preliminary [BEN] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 18.0528], [2025, 19.8986]]
+    preliminary: true
+    dash: "dot"
+  SERIES Burkina Faso [BFA] n=22 extra_keys=[]
+    [[2003, 1.0941], [2004, 0.8954], [2005, 1.2262], [2006, 2.5896], [2007, 7.3366], [2008, 3.4445], [2009, 6.0459], [2010, 3.5002], [2011, 5.3551], [2012, 7.9437], [2013, 11.5453], [2014, 12.1365], [2015, 14.7476], [2016, 16.0635], [2017, 16.6456], [2018, 15.7464], [2019, 16.3318], [2020, 15.5151], [2021, 12.4976], [2022, 16.0964], [2023, 18.0204], [2024, 13.884]]
+  SERIES Burkina Faso, 2025 preliminary [BFA] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 13.884], [2025, 14.3271]]
+    preliminary: true
+    dash: "dot"
+  SERIES Guinea-Bissau [GNB] n=22 extra_keys=[]
+    [[2003, 8.3029], [2004, 8.184], [2005, 0.9267], [2006, 0.2084], [2007, 1.2947], [2008, 1.6482], [2009, 1.5368], [2010, 6.6534], [2011, 7.2476], [2012, 8.7969], [2013, 10.5339], [2014, 11.3905], [2015, 11.6445], [2016, 12.2706], [2017, 12.9581], [2018, 12.9844], [2019, 16.9083], [2020, 18.6156], [2021, 16.2876], [2022, 17.5716], [2023, 17.2478], [2024, 16.4875]]
+  SERIES Guinea-Bissau, 2025 preliminary [GNB] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 16.4875], [2025, 17.5965]]
+    preliminary: true
+    dash: "dot"
+  SERIES Niger [NER] n=22 extra_keys=[]
+    [[2003, 2.3222], [2004, 3.0624], [2005, 2.2806], [2006, 3.387], [2007, 4.8268], [2008, 8.548], [2009, 19.1005], [2010, 28.6734], [2011, 36.156], [2012, 43.475], [2013, 49.2009], [2014, 47.6937], [2015, 53.3399], [2016, 51.1378], [2017, 56.132], [2018, 51.085], [2019, 57.4486], [2020, 59.9532], [2021, 54.3781], [2022, 55.5534], [2023, 58.9212], [2024, 49.3339]]
+  SERIES Niger, 2025 preliminary [NER] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 49.3339], [2025, 52.0948]]
+    preliminary: true
+    dash: "dot"
+  SERIES Togo [TGO] n=22 extra_keys=[]
+    [[2003, 4.4308], [2004, 5.8494], [2005, 7.2853], [2006, 10.3355], [2007, 11.61], [2008, 9.8314], [2009, 10.9344], [2010, 11.9139], [2011, 22.3044], [2012, 25.0864], [2013, 26.7391], [2014, 22.944], [2015, 27.2506], [2016, 24.2861], [2017, 27.7353], [2018, 21.5324], [2019, 26.1963], [2020, 25.8781], [2021, 19.4063], [2022, 16.0211], [2023, 15.5976], [2024, 15.2218]]
+  SERIES Togo, 2025 preliminary [TGO] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 15.2218], [2025, 17.3511]]
+    preliminary: true
+    dash: "dot"
+  SERIES Cabo Verde [CPV] n=22 extra_keys=[]
+    [[2003, 34.006], [2004, 35.2466], [2005, 37.0338], [2006, 48.6761], [2007, 48.8631], [2008, 49.0932], [2009, 63.5216], [2010, 260.0129], [2011, 251.1324], [2012, 327.8842], [2013, 344.9857], [2014, 329.3828], [2015, 374.6781], [2016, 362.8781], [2017, 409.5595], [2018, 96.1634], [2019, 97.404], [2020, 135.8047], [2021, 115.0845], [2022, 104.4336], [2023, 103.1841], [2024, 94.3702]]
+  SERIES Cabo Verde, 2025 preliminary [CPV] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 94.3702], [2025, 99.5525]]
+    preliminary: true
+    dash: "dot"
+  SERIES The Gambia [GMB] n=22 extra_keys=[]
+    [[2003, 57.2141], [2004, 34.0741], [2005, 36.2412], [2006, 42.0893], [2007, 26.0382], [2008, 21.0216], [2009, 19.5316], [2010, 20.9137], [2011, 25.9599], [2012, 26.5216], [2013, 27.2348], [2014, 27.6417], [2015, 28.9755], [2016, 24.2424], [2017, 25.1405], [2018, 25.755], [2019, 27.6446], [2020, 38.1457], [2021, 46.6604], [2022, 53.1267], [2023, 57.7957], [2024, 66.9138]]
+  SERIES The Gambia, 2025 preliminary [GMB] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 66.9138], [2025, 72.3207]]
+    preliminary: true
+    dash: "dot"
+  SERIES Guinea [GIN] n=22 extra_keys=[]
+    [[2003, 7.518], [2004, 8.974], [2005, 13.5597], [2006, 16.7224], [2007, 17.3767], [2008, 3.5022], [2009, 5.7273], [2010, 7.0928], [2011, 21.2553], [2012, 24.6686], [2013, 24.0921], [2014, 23.8294], [2015, 24.3929], [2016, 43.7835], [2017, 21.2029], [2018, 20.9905], [2019, 18.5242], [2020, 24.843], [2021, 27.6277], [2022, 29.3549], [2023, 32.0466], [2024, 32.1524]]
+  SERIES Guinea, 2025 preliminary [GIN] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 32.1524], [2025, 55.7551]]
+    preliminary: true
+    dash: "dot"
+  SERIES Liberia [LBR] n=22 extra_keys=[]
+    [[2003, 485.2781], [2004, 413.07], [2005, 399.1619], [2006, 348.1588], [2007, 293.3355], [2008, 244.9303], [2009, 380.0876], [2010, 510.7893], [2011, 333.8356], [2012, 373.959], [2013, 278.3425], [2014, 235.5782], [2015, 244.1748], [2016, 241.0357], [2017, 248.8938], [2018, 250.3357], [2019, 260.7263], [2020, 269.5434], [2021, 243.3188], [2022, 216.7353], [2023, 204.6458], [2024, 197.8425]]
+  SERIES Liberia, 2025 preliminary [LBR] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 197.8425], [2025, 189.7752]]
+    preliminary: true
+    dash: "dot"
+  SERIES Nigeria [NGA] n=22 extra_keys=[]
+    [[2003, 27.9508], [2004, 23.1301], [2005, 14.9968], [2006, 13.1022], [2007, 13.4153], [2008, 13.426], [2009, 18.3817], [2010, 18.2012], [2011, 19.3354], [2012, 21.0173], [2013, 22.7092], [2014, 24.8729], [2015, 28.9544], [2016, 22.2421], [2017, 20.0961], [2018, 19.0621], [2019, 12.6646], [2020, 14.5363], [2021, 14.3685], [2022, 13.3302], [2023, 15.4287], [2024, 34.1565]]
+  SERIES Nigeria, 2025 preliminary [NGA] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 34.1565], [2025, 31.9443]]
+    preliminary: true
+    dash: "dot"
+  SERIES Sierra Leone [SLE] n=22 extra_keys=[]
+    [[2003, 14.6012], [2004, 16.7162], [2005, 11.7821], [2006, 13.8798], [2007, 16.8473], [2008, 11.8069], [2009, 6.9021], [2010, 11.3119], [2011, 26.9594], [2012, 23.0784], [2013, 13.4715], [2014, 14.2429], [2015, 15.3515], [2016, 13.873], [2017, 26.0677], [2018, 25.8651], [2019, 26.0858], [2020, 26.2001], [2021, 27.5759], [2022, 30.0651], [2023, 37.3427], [2024, 37.0455]]
+  SERIES Sierra Leone, 2025 preliminary [SLE] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 37.0455], [2025, 36.9704]]
+    preliminary: true
+    dash: "dot"
+  SERIES Sub-Saharan Africa (sum of economies) [SSF] n=22 extra_keys=[]
+    [[2003, 28.1472], [2004, 27.8047], [2005, 24.947], [2006, 23.7394], [2007, 25.1536], [2008, 19.8682], [2009, 28.0428], [2010, 30.2106], [2011, 28.1766], [2012, 29.9798], [2013, 29.998], [2014, 30.0508], [2015, 34.9858], [2016, 37.0072], [2017, 36.3902], [2018, 33.7414], [2019, 31.219], [2020, 34.6109], [2021, 33.7111], [2022, 31.9455], [2023, 33.0086], [2024, 37.9364]]
+  SERIES Sub-Saharan Africa (sum of economies), 2025 preliminary [SSF] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 37.9364], [2025, 37.6667]]
+    preliminary: true
+    dash: "dot"
+  SRC UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars | https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock | 2026-11-07
+  SRC World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP) | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | 2026-11-07
+  SRC IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1) | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | 2026-11-07
+  SRC World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule) | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | 2026-11-07
+  SRC World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+NOTE UNCTAD inward FDI stock (positions at the end of the year, at book value), current US dollars, over WDI GDP. Sub-Saharan Africa is the sum over the sum for the World Bank's Sub-Saharan economies with both figures. Stocks from different publishers differ: for the end of 2022 UNCTAD has 13,184.3 million US dollars for Senegal, Senegal's own report to the IMF 12,074.4 million. UNCTAD's published % of GDP differs from ours by 0.05 points or more in 2019-2025. 2025 is preliminary for every economy, so each economy's 2025 segment is a separate, lighter series. Book value misses know-how, brands and technology, so the stock understates what foreign firms bring. Ranks: 1 = the highest value relative to GDP. Economies with fewer than 1 million people (WDI population) and the 24 financial centres and investment hubs that UNCTAD names in its World Investment Report are left out (listed with sources in the rank rule table). World Bank aggregates are never ranked.
+TAKEAWAY The stock of foreign direct investment in Senegal reached 64.1% of GDP at the end of 2024, up from 19.3% in 2015, and ranks 35 of 144 worldwide and 10 of 41 in Sub-Saharan Africa. Sub-Saharan Africa's was 37.9%.
+OTHER_TOP {"peer_switcher": true, "preliminary_x": [2025]}
+====================================================================================================
+ID s6-outflows-gdp | type line | units percent of GDP | script analysis/s6/outward.py
+TITLE Senegal's FDI outflows relative to GDP, 2003-2025 (2025 preliminary)
+SUBTITLE UNCTAD outflows over World Bank GDP
+X Year | Y FDI outflows, % of GDP
+RANK {"global": 71, "global_n": 124, "regional": 11, "regional_n": 31, "year": "2015-2024", "index": "FDI outflows, % of GDP, ten-year average (1 = highest)"}
+  SERIES Senegal [SEN] n=22 extra_keys=[]
+    [[2003, 0.0303], [2004, 0.1296], [2005, -0.0701], [2006, 0.0846], [2007, 0.1765], [2008, 0.7492], [2009, 0.4777], [2010, 0.0138], [2011, 0.2664], [2012, 0.317], [2013, 0.1762], [2014, 0.1387], [2015, 0.1765], [2016, 1.1757], [2017, 0.3931], [2018, 0.2284], [2019, 0.3036], [2020, 0.4043], [2021, 0.1878], [2022, 0.2523], [2023, 0.2304], [2024, 0.2519]]
+  SERIES Senegal, 2025 preliminary [SEN] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 0.2519], [2025, 0.0017]]
+    preliminary: true
+    dash: "dot"
+  SERIES Côte d'Ivoire [CIV] n=22 extra_keys=[]
+    [[2003, 0.109], [2004, -0.1085], [2005, null], [2006, null], [2007, null], [2008, null], [2009, -0.0279], [2010, 0.0712], [2011, 0.0416], [2012, 0.0394], [2013, -0.015], [2014, 0.0332], [2015, 0.0314], [2016, 0.0592], [2017, 1.2874], [2018, 0.2472], [2019, 0.1979], [2020, 0.0021], [2021, 0.3918], [2022, 0.2363], [2023, 0.5967], [2024, 0.3082]]
+  SERIES Côte d'Ivoire, 2025 preliminary [CIV] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 0.3082], [2025, 0.3631]]
+    preliminary: true
+    dash: "dot"
+  SERIES Ghana [GHA] n=22 extra_keys=[]
+    [[2003, 0.1408], [2004, -0.011], [2005, null], [2006, null], [2007, null], [2008, 0.0278], [2009, 0.0266], [2010, null], [2011, 0.0644], [2012, 0.0026], [2013, 0.014], [2014, 0.0216], [2015, 0.4478], [2016, 0.0262], [2017, 0.0263], [2018, 0.1204], [2019, 0.86], [2020, 0.7748], [2021, 0.1505], [2022, -0.0597], [2023, 0.0137], [2024, 0.0064]]
+  SERIES Ghana, 2025 preliminary [GHA] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 0.0064], [2025, 0.034]]
+    preliminary: true
+    dash: "dot"
+  SERIES Mali [MLI] n=22 extra_keys=[]
+    [[2003, 0.0254], [2004, 0.0121], [2005, -0.0126], [2006, 0.0152], [2007, 0.0754], [2008, 0.0053], [2009, -0.0084], [2010, 0.0583], [2011, 0.0283], [2012, 0.1078], [2013, 0.0181], [2014, 0.0036], [2015, 0.5286], [2016, 0.5794], [2017, 0.0806], [2018, 0.0014], [2019, 0.0049], [2020, 0.0056], [2021, 0.2429], [2022, 0.1936], [2023, 0.1197], [2024, 0.2917]]
+  SERIES Mali, 2025 preliminary [MLI] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 0.2917], [2025, 0.1941]]
+    preliminary: true
+    dash: "dot"
+  SERIES Benin [BEN] n=22 extra_keys=[]
+    [[2003, 0.0059], [2004, -0.0212], [2005, -0.0059], [2006, -0.0246], [2007, -0.0746], [2008, -0.0408], [2009, 0.3202], [2010, -0.1879], [2011, 0.5578], [2012, 0.362], [2013, 0.4681], [2014, 0.1301], [2015, 0.2871], [2016, 0.147], [2017, 0.2512], [2018, 0.0685], [2019, 0.1887], [2020, 0.1372], [2021, 0.2426], [2022, 0.2673], [2023, 0.0661], [2024, 0.064]]
+  SERIES Benin, 2025 preliminary [BEN] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 0.064], [2025, 0.2166]]
+    preliminary: true
+    dash: "dot"
+  SERIES Burkina Faso [BFA] n=22 extra_keys=[]
+    [[2003, 0.0405], [2004, -0.1641], [2005, -0.0032], [2006, 0.0154], [2007, 0.003], [2008, -0.0025], [2009, 0.0898], [2010, -0.0349], [2011, 0.8463], [2012, 0.5808], [2013, 0.4337], [2014, 0.4988], [2015, 0.1192], [2016, 0.3936], [2017, 0.0728], [2018, 0.4261], [2019, 0.1025], [2020, -0.0403], [2021, -0.2189], [2022, 0.1264], [2023, 0.2243], [2024, 0.2465]]
+  SERIES Burkina Faso, 2025 preliminary [BFA] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 0.2465], [2025, 0.1099]]
+    preliminary: true
+    dash: "dot"
+  SERIES Guinea-Bissau [GNB] n=22 extra_keys=[]
+    [[2003, 0.0932], [2004, -1.2886], [2005, 0.1088], [2006, 0.0654], [2007, -0.0332], [2008, -0.0867], [2009, -0.0109], [2010, 0.5865], [2011, 0.0742], [2012, -0.0142], [2013, 0.0002], [2014, 0.2423], [2015, 0.2036], [2016, 0.0361], [2017, 0.0227], [2018, -0.0261], [2019, 0.0244], [2020, 0.0184], [2021, 0.0496], [2022, 0.0288], [2023, 0.0144], [2024, 0.0177]]
+  SERIES Guinea-Bissau, 2025 preliminary [GNB] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 0.0177], [2025, 0.0262]]
+    preliminary: true
+    dash: "dot"
+  SERIES Niger [NER] n=22 extra_keys=[]
+    [[2003, 0.0001], [2004, 0.1882], [2005, -0.1009], [2006, -0.0206], [2007, 0.1405], [2008, 0.334], [2009, 0.806], [2010, -0.7609], [2011, 0.1059], [2012, 0.0232], [2013, 0.9854], [2014, 0.8162], [2015, 0.3525], [2016, 0.3889], [2017, 0.2561], [2018, 0.3017], [2019, 0.2579], [2020, 0.1098], [2021, 0.2628], [2022, 0.0561], [2023, 0.0493], [2024, 0.1051]]
+  SERIES Niger, 2025 preliminary [NER] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 0.1051], [2025, 0.0301]]
+    preliminary: true
+    dash: "dot"
+  SERIES Togo [TGO] n=22 extra_keys=[]
+    [[2003, -0.212], [2004, -0.3941], [2005, -0.4616], [2006, -0.4337], [2007, -0.0187], [2008, -0.3481], [2009, 0.7924], [2010, 0.7834], [2011, 19.5442], [2012, 7.7644], [2013, -0.3434], [2014, 5.6148], [2015, 6.0578], [2016, 4.2326], [2017, -0.51], [2018, 0.9988], [2019, 0.6126], [2020, -1.4996], [2021, -0.8305], [2022, -0.6276], [2023, -1.0186], [2024, 0.7039]]
+  SERIES Togo, 2025 preliminary [TGO] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 0.7039], [2025, 1.592]]
+    preliminary: true
+    dash: "dot"
+  SERIES Cabo Verde [CPV] n=22 extra_keys=[]
+    [[2003, null], [2004, null], [2005, null], [2006, null], [2007, -0.0222], [2008, -0.0029], [2009, -0.0448], [2010, -0.0089], [2011, -0.0752], [2012, -0.5818], [2013, 1.5922], [2014, 0.4502], [2015, -0.9035], [2016, 0.4255], [2017, 0.7839], [2018, 0.3826], [2019, 0.663], [2020, 0.1479], [2021, -0.054], [2022, 0.7969], [2023, 0.2807], [2024, 0.7556]]
+  SERIES Cabo Verde, 2025 preliminary [CPV] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 0.7556], [2025, 0.7743]]
+    preliminary: true
+    dash: "dot"
+  SERIES The Gambia [GMB] n=22 extra_keys=[]
+    [[2003, null], [2004, null], [2005, null], [2006, null], [2007, null], [2008, null], [2009, null], [2010, null], [2011, -4.1286], [2012, -0.7067], [2013, -3.5693], [2014, null], [2015, -1.6544], [2016, -0.0943], [2017, 0.157], [2018, 0.0288], [2019, -0.0897], [2020, -0.1923], [2021, -0.1681], [2022, 0.0907], [2023, -0.0256], [2024, -0.0277]]
+  SERIES The Gambia, 2025 preliminary [GMB] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, -0.0277], [2025, -0.0336]]
+    preliminary: true
+    dash: "dot"
+  SERIES Guinea [GIN] n=22 extra_keys=[]
+    [[2003, null], [2004, null], [2005, null], [2006, null], [2007, null], [2008, 0.9138], [2009, -0.7414], [2010, -1.4788], [2011, 0.0121], [2012, 0.0263], [2013, -0.0104], [2014, 0.0376], [2015, 0.057], [2016, 0.2455], [2017, 0.0108], [2018, -0.0028], [2019, 0.0076], [2020, 0.0168], [2021, -0.0183], [2022, 0.0412], [2023, 0.0885], [2024, 0.0001]]
+  SERIES Guinea, 2025 preliminary [GIN] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 0.0001], [2025, 0.005]]
+    preliminary: true
+    dash: "dot"
+  SERIES Liberia [LBR] n=22 extra_keys=[]
+    [[2003, 23.1255], [2004, 33.946], [2005, 46.032], [2006, 30.9555], [2007, 26.4076], [2008, 22.1285], [2009, 20.5676], [2010, 75.9995], [2011, -9.2707], [2012, 49.7337], [2013, 10.2962], [2014, -1.1015], [2015, 0.9417], [2016, 4.9336], [2017, 1.5977], [2018, 2.4564], [2019, 3.0718], [2020, 0.4194], [2021, 1.8019], [2022, 2.3556], [2023, 2.0214], [2024, 1.5672]]
+  SERIES Liberia, 2025 preliminary [LBR] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 1.5672], [2025, 1.6387]]
+    preliminary: true
+    dash: "dot"
+  SERIES Nigeria [NGA] n=22 extra_keys=[]
+    [[2003, 0.1598], [2004, -0.1921], [2005, 0.0083], [2006, 0.1352], [2007, 0.3144], [2008, 0.3117], [2009, 0.5227], [2010, 0.2514], [2011, 0.1987], [2012, 0.3325], [2013, 0.2379], [2014, 0.2811], [2015, 0.2911], [2016, 0.0829], [2017, 0.0827], [2018, 0.1341], [2019, 0.0427], [2020, 0.2461], [2021, 0.2984], [2022, 0.4345], [2023, 0.0525], [2024, 0.1617]]
+  SERIES Nigeria, 2025 preliminary [NGA] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 0.1617], [2025, 0.408]]
+    preliminary: true
+    dash: "dot"
+  SERIES Sierra Leone [SLE] n=22 extra_keys=[]
+    [[2003, null], [2004, null], [2005, -0.2966], [2006, null], [2007, null], [2008, null], [2009, null], [2010, null], [2011, null], [2012, null], [2013, null], [2014, null], [2015, null], [2016, null], [2017, null], [2018, null], [2019, null], [2020, null], [2021, null], [2022, null], [2023, null], [2024, null]]
+  SERIES Sub-Saharan Africa (sum of economies) [SSF] n=22 extra_keys=[]
+    [[2003, 0.2588], [2004, 0.3828], [2005, 0.2589], [2006, 0.9071], [2007, 0.606], [2008, 0.126], [2009, 0.3683], [2010, 0.4549], [2011, 0.2637], [2012, 0.4903], [2013, 0.668], [2014, 0.5847], [2015, 0.5721], [2016, 0.529], [2017, 0.7447], [2018, 0.4305], [2019, 0.1725], [2020, 0.1702], [2021, 0.1999], [2022, 0.3841], [2023, -0.091], [2024, 0.09]]
+  SERIES Sub-Saharan Africa (sum of economies), 2025 preliminary [SSF] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 0.09], [2025, 0.0035]]
+    preliminary: true
+    dash: "dot"
+  SRC UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars | https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock | 2026-11-07
+  SRC World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP) | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | 2026-11-07
+  SRC World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule) | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | 2026-11-07
+  SRC World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+NOTE UNCTAD outward FDI flows (new investment abroad by Senegalese firms, net of disinvestment), current US dollars, over WDI GDP. Yearly outflows are small and swing, so the rank uses the 2015-2024 average (economies with all ten years). In 2024 alone Senegal ranked 81 of 131 worldwide and 17 of 35 in Sub-Saharan Africa. UNCTAD's published % of GDP is within 0.05 points of ours in every year. 2025 is preliminary for every economy, so each economy's 2025 segment is a separate, lighter series. Ranks: 1 = the highest value relative to GDP. Economies with fewer than 1 million people (WDI population) and the 24 financial centres and investment hubs that UNCTAD names in its World Investment Report are left out (listed with sources in the rank rule table). World Bank aggregates are never ranked.
+TAKEAWAY Senegal's FDI outflows averaged 0.36% of GDP over 2015-2024, against 0.32% for Sub-Saharan Africa, and were 81.0 million US dollars in 2024, only 2.4% of that year's inflows. The ten-year average ranks 71 of 124 worldwide and 11 of 31 in Sub-Saharan Africa.
+OTHER_TOP {"peer_switcher": true, "preliminary_x": [2025]}
+====================================================================================================
+ID s6-outward-destinations | type bar | units million current US dollars | script analysis/s6/outward.py
+TITLE Where Senegal invests abroad: Senegal's report (end-2022) and partners' reports (end-2024)
+SUBTITLE Outward direct investment position by destination economy, million US dollars
+X Destination economy (immediate) | Y Outward FDI position, million current US dollars
+  SERIES Senegal's own report, end-2022 [SEN] n=14 extra_keys=[]
+    [["Burkina Faso", 231.3796], ["Seychelles", 153.3377], ["Cabo Verde", 109.8338], ["Côte d'Ivoire", 85.6617], ["Mali", 70.7238], ["Guinea", 38.1414], ["Ghana", 31.1307], ["Mauritania", 18.194], ["France", null], ["Niger", null], ["Portugal", null], ["Zambia", null], ["Mauritius", null], ["Not specified, incl. confidential", 186.4472]]
+  SERIES Partners' reports (derived), end-2024 [SEN] n=14 extra_keys=[]
+    [["Burkina Faso", 74.8133], ["Seychelles", null], ["Cabo Verde", null], ["Côte d'Ivoire", null], ["Mali", 313.9988], ["Guinea", 207.38], ["Ghana", 0.2978], ["Mauritania", null], ["France", 350.1842], ["Niger", 113.3913], ["Portugal", 46.283], ["Zambia", 45.5248], ["Mauritius", 17.0], ["Not specified, incl. confidential", null]]
+  SRC IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1) | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | 2026-11-07
+  SRC UNCTAD World Investment Report 2026, annex table 13: value of announced greenfield FDI projects by source | https://unctad.org/system/files/non-official-document/wir26_tab13.xlsx | 2026-11-07
+  SRC UNCTAD World Investment Report 2026, annex table 16: number of announced greenfield FDI projects by source | https://unctad.org/system/files/non-official-document/wir26_tab16.xlsx | 2026-11-07
+  SRC UNCTAD World Investment Report 2026, annex table 06: value of net cross-border M&A purchases by economy of purchaser | https://unctad.org/system/files/non-official-document/wir26_tab06.xlsx | 2026-11-07
+  SRC UNCTAD World Investment Report 2026, annex table 08: number of net cross-border M&A purchases by economy of purchaser | https://unctad.org/system/files/non-official-document/wir26_tab08.xlsx | 2026-11-07
+NOTE IMF DIP outward positions by destination. Official: Senegal's own report, latest end-2022, total 925.5 million US dollars. Derived: what each destination economy reports as investment from Senegal, end-2024, total 1,157.9 million, missing destinations that keep figures confidential (Argentina, Australia, Belgium, Switzerland, Czechia, Hong Kong (China), Hungary, Lithuania, Romania, Singapore, Sweden, Uganda and the United States). WAEMU and ECOWAS membership is for the year shown (config/peers.json). Of the eight largest destinations in the partners' reports, Senegal's own report does not list France, Niger, Portugal, Zambia and Mauritius. No source splits Senegal's outward FDI by sector. We searched BCEAO's balance of payments reports for Senegal (2019-2022 and 2024) and for the WAEMU bloc (2021-2024), BCEAO's study of FDI in WAEMU over 2000-2011, the OECD's FDI statistics by industry, the IMF's direct investment positions (formerly CDIS) and UNCTADstat. Over 2016-2025 Senegalese firms announced 12 greenfield projects abroad worth 75.0 million US dollars and made 4 net cross-border acquisitions worth 43.3 million (UNCTAD), but these tables give no sector by country either.
+TAKEAWAY Senegal's outward FDI is mostly regional: in its own 2022 report, 80% is in Sub-Saharan Africa and 61% in WAEMU or ECOWAS countries, led by Burkina Faso, the Seychelles and Cabo Verde. Partners' reports for 2024 put France, Mali and Guinea first, and of these only France is missing from Senegal's own report. No source says which sectors the money goes to.
+====================================================================================================
+ID s6-outward-stock-gdp | type line | units percent of GDP | script analysis/s6/outward.py
+TITLE Senegal's outward FDI stock relative to GDP, 2003-2025 (2025 preliminary)
+SUBTITLE UNCTAD outward stock over World Bank GDP, end of year
+X Year (end of year) | Y Outward FDI stock, % of GDP
+RANK {"global": 86, "global_n": 129, "regional": 12, "regional_n": 32, "year": 2024, "index": "Outward FDI stock, % of GDP (1 = highest)"}
+  SERIES Senegal [SEN] n=22 extra_keys=[]
+    [[2003, 0.8611], [2004, 0.7792], [2005, 0.5294], [2006, 0.6939], [2007, 0.9405], [2008, 1.1472], [2009, 1.7361], [2010, 1.6283], [2011, 1.6749], [2012, 2.0483], [2013, 2.1816], [2014, 1.9621], [2015, 2.1328], [2016, 3.0474], [2017, 3.5662], [2018, 3.3093], [2019, 3.5117], [2020, 4.0951], [2021, 3.5488], [2022, 3.5664], [2023, 3.5796], [2024, 3.4532]]
+  SERIES Senegal, 2025 preliminary [SEN] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 3.4532], [2025, 3.3668]]
+    preliminary: true
+    dash: "dot"
+  SERIES Côte d'Ivoire [CIV] n=22 extra_keys=[]
+    [[2003, 0.1057], [2004, null], [2005, 0.204], [2006, 0.0862], [2007, 0.2974], [2008, 0.2095], [2009, 0.2181], [2010, 0.268], [2011, 0.2859], [2012, 0.3351], [2013, 0.2818], [2014, 0.2476], [2015, 0.2675], [2016, 0.3015], [2017, 1.6829], [2018, 1.6814], [2019, 1.701], [2020, 1.7823], [2021, 1.7995], [2022, 1.9789], [2023, 2.4098], [2024, 2.3969]]
+  SERIES Côte d'Ivoire, 2025 preliminary [CIV] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 2.3969], [2025, 2.7454]]
+    preliminary: true
+    dash: "dot"
+  SERIES Ghana [GHA] n=22 extra_keys=[]
+    [[2003, null], [2004, null], [2005, null], [2006, null], [2007, 0.2707], [2008, 0.2651], [2009, 0.3183], [2010, 0.2575], [2011, 0.2752], [2012, 0.265], [2013, 0.188], [2014, 0.2377], [2015, 0.7108], [2016, 0.652], [2017, 0.6326], [2018, 0.6883], [2019, 1.5373], [2020, 2.2757], [2021, 2.2538], [2022, 2.3647], [2023, 2.1838], [2024, 2.1183]]
+  SERIES Ghana, 2025 preliminary [GHA] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 2.1183], [2025, 1.5788]]
+    preliminary: true
+    dash: "dot"
+  SERIES Mali [MLI] n=22 extra_keys=[]
+    [[2003, 0.1179], [2004, 0.1569], [2005, 0.1059], [2006, 0.0457], [2007, 0.1251], [2008, 0.0956], [2009, 0.0869], [2010, 0.1385], [2011, 0.1367], [2012, 0.2563], [2013, 0.2705], [2014, 0.2229], [2015, 0.7377], [2016, 1.2166], [2017, 1.3515], [2018, 1.1612], [2019, 1.1381], [2020, 1.2359], [2021, 1.2592], [2022, 1.4064], [2023, 1.4477], [2024, 1.5404]]
+  SERIES Mali, 2025 preliminary [MLI] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 1.5404], [2025, 1.7529]]
+    preliminary: true
+    dash: "dot"
+  SERIES Benin [BEN] n=22 extra_keys=[]
+    [[2003, 0.3686], [2004, 0.1507], [2005, 0.2983], [2006, 0.2057], [2007, 0.3634], [2008, 0.248], [2009, 0.5901], [2010, 0.2246], [2011, 0.7132], [2012, 1.0698], [2013, 1.4812], [2014, 1.3476], [2015, 1.6914], [2016, 1.7177], [2017, 2.0855], [2018, 1.8396], [2019, 1.978], [2020, 2.1296], [2021, 1.9756], [2022, 2.1591], [2023, 2.0488], [2024, 1.8255]]
+  SERIES Benin, 2025 preliminary [BEN] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 1.8255], [2025, 2.0312]]
+    preliminary: true
+    dash: "dot"
+  SERIES Burkina Faso [BFA] n=22 extra_keys=[]
+    [[2003, 0.0709], [2004, 0.0667], [2005, 0.1206], [2006, 0.1288], [2007, 0.1291], [2008, 0.0411], [2009, 0.1254], [2010, 0.075], [2011, 0.8759], [2012, 1.4554], [2013, 1.8716], [2014, 2.0446], [2015, 2.2775], [2016, 2.4079], [2017, 2.5695], [2018, 2.591], [2019, 2.6224], [2020, 2.5476], [2021, 1.9063], [2022, 2.0271], [2023, 2.1742], [2024, 2.0132]]
+  SERIES Burkina Faso, 2025 preliminary [BFA] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 2.0132], [2025, 2.0213]]
+    preliminary: true
+    dash: "dot"
+  SERIES Guinea-Bissau [GNB] n=22 extra_keys=[]
+    [[2003, null], [2004, null], [2005, 0.1032], [2006, 0.0687], [2007, 0.0268], [2008, null], [2009, null], [2010, 0.5016], [2011, 0.4637], [2012, 0.5068], [2013, 0.5011], [2014, 0.6527], [2015, 0.7764], [2016, 0.7302], [2017, 0.7278], [2018, 0.6319], [2019, 0.6282], [2020, 0.6622], [2021, 0.5938], [2022, 0.6039], [2023, 0.5739], [2024, 0.5269]]
+  SERIES Guinea-Bissau, 2025 preliminary [GNB] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 0.5269], [2025, 0.5453]]
+    preliminary: true
+    dash: "dot"
+  SERIES Niger [NER] n=22 extra_keys=[]
+    [[2003, null], [2004, 0.2177], [2005, 0.0437], [2006, 0.1269], [2007, 0.0876], [2008, 0.177], [2009, 1.0177], [2010, 0.1163], [2011, 0.1993], [2012, 0.2129], [2013, 1.2284], [2014, 1.7638], [2015, 2.1202], [2016, 2.2926], [2017, 2.6465], [2018, 2.5346], [2019, 2.8216], [2020, 2.9232], [2021, 2.7171], [2022, 2.5176], [2023, 2.4404], [2024, 2.072]]
+  SERIES Niger, 2025 preliminary [NER] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 2.072], [2025, 2.1673]]
+    preliminary: true
+    dash: "dot"
+  SERIES Togo [TGO] n=22 extra_keys=[]
+    [[2003, 0.093], [2004, null], [2005, null], [2006, null], [2007, null], [2008, 1.189], [2009, 2.0152], [2010, 2.6499], [2011, 20.4374], [2012, 28.8475], [2013, 26.7508], [2014, 27.3128], [2015, 33.1502], [2016, 34.4583], [2017, 36.7223], [2018, 32.8269], [2019, 32.9895], [2020, 32.0464], [2021, 25.1278], [2022, 22.7402], [2023, 19.909], [2024, 17.7758]]
+  SERIES Togo, 2025 preliminary [TGO] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 17.7758], [2025, 19.6563]]
+    preliminary: true
+    dash: "dot"
+  SERIES Cabo Verde [CPV] n=22 extra_keys=[]
+    [[2003, null], [2004, null], [2005, null], [2006, null], [2007, null], [2008, null], [2009, 0.1216], [2010, 0.1167], [2011, 0.1659], [2012, 2.4223], [2013, 5.8691], [2014, 13.8672], [2015, 8.2261], [2016, 8.6429], [2017, 10.5237], [2018, 2.4224], [2019, 3.0501], [2020, 4.6029], [2021, 3.9295], [2022, 4.2148], [2023, 4.2119], [2024, 4.4291]]
+  SERIES Cabo Verde, 2025 preliminary [CPV] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 4.4291], [2025, 5.2408]]
+    preliminary: true
+    dash: "dot"
+  SERIES The Gambia [GMB] n=22 extra_keys=[]
+    [[2003, null], [2004, null], [2005, null], [2006, null], [2007, null], [2008, null], [2009, null], [2010, null], [2011, null], [2012, null], [2013, null], [2014, null], [2015, null], [2016, null], [2017, null], [2018, null], [2019, null], [2020, 3.2558], [2021, 1.8251], [2022, 2.1514], [2023, 1.9655], [2024, 1.9193]]
+  SERIES The Gambia, 2025 preliminary [GMB] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 1.9193], [2025, 1.746]]
+    preliminary: true
+    dash: "dot"
+  SERIES Guinea [GIN] n=22 extra_keys=[]
+    [[2003, 0.348], [2004, 0.33], [2005, 0.4084], [2006, 0.4145], [2007, 0.2784], [2008, 2.062], [2009, 2.1377], [2010, 2.0951], [2011, 2.1376], [2012, 1.9371], [2013, 0.8034], [2014, 0.8043], [2015, 0.849], [2016, 1.1141], [2017, 0.0359], [2018, 0.0367], [2019, 0.0399], [2020, 0.0548], [2021, 0.027], [2022, 0.0648], [2023, 0.0836], [2024, 0.075]]
+  SERIES Guinea, 2025 preliminary [GIN] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 0.075], [2025, 0.0712]]
+    preliminary: true
+    dash: "dot"
+  SERIES Liberia [LBR] n=22 extra_keys=[]
+    [[2003, 264.6432], [2004, 253.4613], [2005, 308.6921], [2006, 289.2538], [2007, 262.1506], [2008, 230.6643], [2009, 245.7524], [2010, 235.9502], [2011, 179.7593], [2012, 204.1472], [2013, 136.7526], [2014, 133.5969], [2015, 134.4797], [2016, 132.6329], [2017, 134.5325], [2018, 135.7291], [2019, 143.0187], [2020, 149.8985], [2021, 137.3241], [2022, 122.9307], [2023, 114.0605], [2024, 106.3368]]
+  SERIES Liberia, 2025 preliminary [LBR] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 106.3368], [2025, 98.5166]]
+    preliminary: true
+    dash: "dot"
+  SERIES Nigeria [NGA] n=22 extra_keys=[]
+    [[2003, 4.3701], [2004, 3.5635], [2005, 0.1719], [2006, 0.2619], [2007, 0.5414], [2008, 0.7555], [2009, 1.396], [2010, 3.4269], [2011, 3.0178], [2012, 2.8332], [2013, 2.6348], [2014, 2.2884], [2015, 2.3589], [2016, 1.9156], [2017, 1.8134], [2018, 1.7119], [2019, 1.8283], [2020, 2.05], [2021, 2.5563], [2022, 2.8282], [2023, 3.4596], [2024, 6.9631]]
+  SERIES Nigeria, 2025 preliminary [NGA] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 6.9631], [2025, 6.3721]]
+    preliminary: true
+    dash: "dot"
+  SERIES Sub-Saharan Africa (sum of economies) [SSF] n=22 extra_keys=[]
+    [[2003, 7.4166], [2004, 8.2382], [2005, 5.6577], [2006, 6.0787], [2007, 6.8867], [2008, 6.0188], [2009, 8.4645], [2010, 8.6614], [2011, 8.6329], [2012, 9.4614], [2013, 10.1064], [2014, 10.776], [2015, 12.9001], [2016, 15.7894], [2017, 21.2489], [2018, 17.8677], [2019, 14.1626], [2020, 17.7164], [2021, 14.5021], [2022, 13.1144], [2023, 11.141], [2024, 12.5278]]
+  SERIES Sub-Saharan Africa (sum of economies), 2025 preliminary [SSF] n=2 extra_keys=['preliminary', 'dash']
+    [[2024, 12.5278], [2025, 12.9768]]
+    preliminary: true
+    dash: "dot"
+  SRC UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars | https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock | 2026-11-07
+  SRC World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP) | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | 2026-11-07
+  SRC IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1) | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | 2026-11-07
+  SRC World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule) | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | 2026-11-07
+  SRC World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+NOTE UNCTAD outward FDI stock (what Senegalese firms own abroad, at book value), current US dollars, over WDI GDP. For the end of 2022 UNCTAD has 990.9 million US dollars and Senegal's own report to the IMF 925.5 million. UNCTAD's published % of GDP differs from ours by 0.05 points or more in 2019-2025. 2025 is preliminary for every economy, so each economy's 2025 segment is a separate, lighter series. Ranks: 1 = the highest value relative to GDP. Economies with fewer than 1 million people (WDI population) and the 24 financial centres and investment hubs that UNCTAD names in its World Investment Report are left out (listed with sources in the rank rule table). World Bank aggregates are never ranked.
+TAKEAWAY Senegal does invest abroad, but little: its outward FDI stock was 3.5% of GDP at the end of 2024 (1,110.9 million US dollars), against an inward stock of 64.1%. It ranks 86 of 129 worldwide and 12 of 32 in Sub-Saharan Africa.
+OTHER_TOP {"peer_switcher": true, "preliminary_x": [2025]}
+====================================================================================================
+ID s6-rank-exclusions | type table | units list of economies | script analysis/s6/ranks.py
+TITLE The rank rule: who is left out of the FDI ranks, and why
+SUBTITLE Financial centres and investment hubs named by UNCTAD, and economies under the population cut
+X None | Y None
+  COLUMNS ['Economy', 'ISO3', 'In our ranks?', 'Reason', 'Source']
+  ROW ["Anguilla", "AIA", "left out", "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"]
+  ROW ["Antigua and Barbuda", "ATG", "left out", "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"]
+  ROW ["Aruba", "ABW", "left out", "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"]
+  ROW ["The Bahamas", "BHS", "left out", "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"]
+  ROW ["Barbados", "BRB", "left out", "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"]
+  ROW ["British Virgin Islands", "VGB", "left out", "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"]
+  ROW ["Cayman Islands", "CYM", "left out", "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"]
+  ROW ["Curacao", "CUW", "left out", "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"]
+  ROW ["Dominica", "DMA", "left out", "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"]
+  ROW ["Grenada", "GRD", "left out", "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"]
+  ROW ["Montserrat", "MSR", "left out", "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"]
+  ROW ["St. Kitts and Nevis", "KNA", "left out", "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"]
+  ROW ["St. Lucia", "LCA", "left out", "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"]
+  ROW ["St. Vincent and the Grenadines", "VCT", "left out", "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"]
+  ROW ["Sint Maarten", "SXM", "left out", "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"]
+  ROW ["Turks and Caicos Islands", "TCA", "left out", "UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals", "UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230"]
+  ROW ["Netherlands", "NLD", "left out", "UNCTAD names it as a regional investment hub, a gateway for other countries' investment", "UNCTAD World Investment Report 2019, chapter I, PDF p.44"]
+  ROW ["Luxembourg", "LUX", "left out", "UNCTAD names it as a regional investment hub, a gateway for other countries' investment", "UNCTAD World Investment Report 2019, chapter I, PDF p.44"]
+  ROW ["Hong Kong (China)", "HKG", "left out", "UNCTAD names it as a regional investment hub, a gateway for other countries' investment", "UNCTAD World Investment Report 2019, chapter I, PDF p.44"]
+  ROW ["Singapore", "SGP", "left out", "UNCTAD names it as a regional investment hub, a gateway for other countries' investment", "UNCTAD World Investment Report 2019, chapter I, PDF p.44"]
+  ROW ["Mauritius", "MUS", "left out", "UNCTAD says it plays the regional hub role in Africa, on a smaller scale", "UNCTAD World Investment Report 2019, chapter I, PDF p.45"]
+  ROW ["Cyprus", "CYP", "left out", "UNCTAD names it as an important conduit for FDI from third countries", "UNCTAD World Investment Report 2019, chapter II, PDF p.73"]
+  ROW ["Switzerland", "CHE", "left out", "UNCTAD names it when it strips conduit flows through major European financial centres", "UNCTAD World Investment Report 2026, chapter I, PDF p.5"]
+  ROW ["Ireland", "IRL", "left out", "UNCTAD names it when it strips conduit flows through major European financial centres", "UNCTAD World Investment Report 2026, chapter I, PDF p.5"]
+  ROW ["United Kingdom", "GBR", "kept in", "UNCTAD calls it both a large market and an investment hub. Kept in the ranks because it is a large market, not only a hub", "UNCTAD World Investment Report 2026, chapter I, PDF p.18"]
+  ROW ["Every economy with fewer than 1 million people", "", "left out", "World Bank WDI population in the rank year. In 2024, 41 economies with inflow and GDP data fall under the cut", "World Bank WDI, SP.POP.TOTL"]
+  SRC UNCTAD World Investment Report 2019: annex table 1 note a, regional investment hubs, conduits | https://unctad.org/system/files/official-document/wir2019_en.pdf | 2026-11-07
+  SRC UNCTAD World Investment Report 2026, chapter I: conduit flows through major European financial centres, the United Kingdom as a hub | https://unctad.org/system/files/official-document/wir2026_ch01_en.pdf | 2026-11-07
+  SRC World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule) | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | 2026-11-07
+  SRC World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+NOTE FDI into financial centres and tiny economies is mostly money passing through holding companies, or one project that swamps a small GDP, so ranking Senegal against them says little. We use only centres that UNCTAD itself names in the World Investment Report files we downloaded, and each name was checked on the cited page. 15 of the 24 named centres also fall under the population cut. Other places sometimes called financial centres stay in the ranks unless an approved source names them. Every rank in this section is also shown for all economies, so the effect of the rule is visible.
+TAKEAWAY The rule matters for Senegal's world rank: in 2024 it moves Senegal on FDI inflows from 20 of 192 to 8 of 144 worldwide, because 12 economies above it, such as the Cayman Islands, Guyana, Hong Kong (China) and Luxembourg, are small or named financial centres. In Sub-Saharan Africa its place does not change (4 of 45 for all economies, 4 of 40 under the rule).
+====================================================================================================
+ID s6-rank-table | type table | units rank of N (1 = highest), value in percent of GDP | script analysis/s6/ranks.py
+TITLE Senegal's FDI ranks, worldwide and in Sub-Saharan Africa
+SUBTITLE 1 = the highest value relative to GDP, always of N economies with data
+X None | Y None
+RANK {"global": 8, "global_n": 144, "regional": 4, "regional_n": 40, "year": 2024, "index": "FDI inflows, % of GDP (1 = highest)"}
+  COLUMNS ['Measure (1 = highest)', 'Year or period', 'Senegal, % of GDP', 'Rank worldwide, our rule', 'Rank in Sub-Saharan Africa, our rule', 'Rank worldwide, all economies', 'Rank in Sub-Saharan Africa, all economies']
+  ROW ["FDI inflows, % of GDP", "2024", "10.3", "8 of 144", "4 of 40", "20 of 192", "4 of 45"]
+  ROW ["FDI inflows, % of GDP (peak year)", "2023", "15.6", "3 of 145", "2 of 41", "9 of 193", "2 of 46"]
+  ROW ["FDI inflows, % of GDP (2025 preliminary)", "2025", "0.10", "127 of 142", "36 of 40", "163 of 182", "41 of 45"]
+  ROW ["FDI inflows, % of GDP, average without the preliminary year", "2015-2024", "6.9", "8 of 143", "3 of 40", "24 of 189", "5 of 45"]
+  ROW ["FDI inflows, % of GDP, average including preliminary 2025", "2016-2025", "6.7", "11 of 141", "5 of 40", "25 of 180", "7 of 45"]
+  ROW ["Inward FDI stock, % of GDP", "2024", "64.1", "35 of 144", "10 of 41", "66 of 191", "13 of 46"]
+  ROW ["Announced greenfield value, % of GDP", "2016-2025", "3.6", "37 of 142", "16 of 41", "47 of 178", "18 of 46"]
+  ROW ["Outward FDI stock, % of GDP", "2024", "3.5", "86 of 129", "12 of 32", "116 of 168", "14 of 35"]
+  ROW ["FDI outflows, % of GDP, average", "2015-2024", "0.36", "71 of 124", "11 of 31", "91 of 161", "12 of 35"]
+  SRC UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars | https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock | 2026-11-07
+  SRC World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP) | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | 2026-11-07
+  SRC World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule) | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | 2026-11-07
+  SRC World Bank API country metadata (regions used for Sub-Saharan Africa ranks) | https://api.worldbank.org/v2/country?format=json&per_page=400 | 2026-11-07
+  SRC UNCTAD World Investment Report 2026, annex table 14: value of announced greenfield FDI projects by destination | https://unctad.org/system/files/non-official-document/wir26_tab14.xlsx | 2026-11-07
+NOTE Every value is UNCTAD's US dollar figure (greenfield: UNCTAD's announced project value) over World Bank WDI GDP. 'Our rule' leaves out economies with fewer than 1 million people in the rank year and the 24 financial centres and investment hubs UNCTAD names (rank rule table). In 2024 the rule removes 48 of the 192 economies with data (41 for population, 7 more as named financial centres). 'All economies' keeps everyone with data, World Bank aggregates aside. N changes with data coverage: fewer economies have 2025 GDP, and fewer report outward FDI. 2025 values are preliminary, so the 2025 row and the 2016-2025 average are shown only next to their final-data versions.
+TAKEAWAY Relative to GDP, Senegal is in the top ten of FDI destinations worldwide under our rule: 3 of 145 in 2023 (2 of 41 in Sub-Saharan Africa) and 8 of 144 in 2024 (4 of 40). As an investor abroad it is in the lower half, 86 of 129 worldwide and 12 of 32 in Sub-Saharan Africa on its outward stock.
+====================================================================================================
+ID s6-stock-by-source | type bar | units million current US dollars | script analysis/s6/sources.py
+TITLE Who holds FDI in Senegal: Senegal's report (end-2022) and partners' reports (end-2024)
+SUBTITLE Inward direct investment position by immediate investor economy, million US dollars
+X Investor economy (immediate investor) | Y Inward FDI position, million current US dollars
+  SERIES Senegal's own report, end-2022 [SEN] n=14 extra_keys=[]
+    [["United Kingdom", 2405.0103], ["Australia", 2075.4038], ["France", 1818.2336], ["Netherlands", 1171.0418], ["Mauritius", 540.6], ["China", 182.9893], ["Indonesia", 144.1536], ["United States", 142.072], ["Morocco", 117.1691], ["Spain", 33.5527], ["Portugal", null], ["Nigeria", 75.7108], ["Algeria", null], ["Not specified, incl. confidential", 2095.982]]
+  SERIES Partners' reports (derived), end-2024 [SEN] n=14 extra_keys=[]
+    [["United Kingdom", null], ["Australia", 0.6217], ["France", 3119.3332], ["Netherlands", 23.8947], ["Mauritius", 1102.981], ["China", 239.3237], ["Indonesia", 0.0], ["United States", 52.0], ["Morocco", 285.6578], ["Spain", 147.5238], ["Portugal", 137.353], ["Nigeria", 134.1677], ["Algeria", 133.3494], ["Not specified, incl. confidential", null]]
+  SRC IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1) | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | 2026-11-07
+  SRC OECD FDI statistics (BMD4), OECD reporters' positions in Senegal | https://sdmx.oecd.org/public/rest/data/OECD.DAF.INV,DSD_FDI@DF_FDI_CTRY_IND_SUMM,1.0/.LE_FA_F+LE_FA_F5+LE_FA_FL+T_FA_F+T_FA_F5A+T_FA_F5B+T_FA_FL.USD_EXC......SEN...A.?dimensionAtObservation=AllDimensions&format=csvfilewithlabels | 2026-11-07
+  SRC UNCTAD World Investment Report 2019: regional investment hubs (PDF p.44-45) | https://unctad.org/system/files/official-document/wir2019_en.pdf | 2026-11-07
+NOTE Official data are what Senegal's central bank reports about foreign money invested in Senegal. Derived (mirror) data flip the view: the IMF adds up what every other country says its own companies have invested in Senegal. Senegal's own reports stop at 2022 and skip 2013 and 2015, so the latest view is the derived one. It misses investors whose home countries keep the figure confidential (Austria, Belgium, Switzerland, Estonia, the United Kingdom, Hong Kong (China), Japan and Sweden in 2024). Both views record the immediate investor, the company that holds the shares, not the ultimate owner. UNCTAD names the Netherlands and Mauritius as regional investment hubs (UNCTAD World Investment Report 2019, PDF p.44-45), so money recorded under them may come from firms based elsewhere. The chart shows the top 8 economies of each view. A missing bar means that view has no figure for the economy: it is not listed, or its figure is confidential. A figure of zero shows as a '0' at the axis: Indonesia reports zero for the end of 2024.
+TAKEAWAY In Senegal's own report for 2022, the United Kingdom (19.9%), Australia (17.2%), France (15.1%) and the Netherlands (9.7%) held the most FDI, and 17.4% was not attributed to any economy. Partners' reports for 2024 put France (55.2%) and Mauritius (19.5%) first, but the United Kingdom keeps its figure confidential and Australia reports only 0.6 million US dollars.
+====================================================================================================
+ID s6-stock-source-mirror | type table | units million current US dollars | script analysis/s6/sources.py
+TITLE The same stock seen from both sides, end-2022
+SUBTITLE Senegal's report against each investor economy's own report, million US dollars
+X None | Y None
+  COLUMNS ['Investor economy', "Senegal's report, end-2022", "Investor economy's report, end-2022", "Senegal's figure relative to the partner's"]
+  ROW ["United Kingdom", "2,405.0", "confidential", ""]
+  ROW ["Australia", "2,075.4", "confidential", ""]
+  ROW ["France", "1,818.2", "2,141.5", "0.8 times"]
+  ROW ["Netherlands (UNCTAD-named hub)", "1,171.0", "18.1", "64.6 times"]
+  ROW ["Mauritius (UNCTAD-named hub)", "540.6", "1,011.0", "0.5 times"]
+  ROW ["China", "183.0", "176.8", "1.0 times"]
+  ROW ["Indonesia", "144.2", "0.0", ""]
+  ROW ["United States", "142.1", "37.0", "3.8 times"]
+  ROW ["Côte d'Ivoire", "108.0", "184.5", "0.6 times"]
+  ROW ["Nigeria", "75.7", "175.1", "0.4 times"]
+  ROW ["Spain", "33.6", "171.7", "0.2 times"]
+  ROW ["Canada", "not listed", "162.5", ""]
+  ROW ["Morocco", "117.2", "154.4", "0.8 times"]
+  ROW ["Total, all economies", "12,074.4", "4,540.2", "2.7 times"]
+  SRC IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1) | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | 2026-11-07
+  SRC OECD FDI statistics (BMD4), OECD reporters' positions in Senegal | https://sdmx.oecd.org/public/rest/data/OECD.DAF.INV,DSD_FDI@DF_FDI_CTRY_IND_SUMM,1.0/.LE_FA_F+LE_FA_F5+LE_FA_FL+T_FA_F+T_FA_F5A+T_FA_F5B+T_FA_FL.USD_EXC......SEN...A.?dimensionAtObservation=AllDimensions&format=csvfilewithlabels | 2026-11-07
+  SRC UNCTAD World Investment Report 2019: regional investment hubs (PDF p.44-45) | https://unctad.org/system/files/official-document/wir2019_en.pdf | 2026-11-07
+NOTE Both columns are IMF DIP for the end of 2022: official (reported by Senegal) and derived (reported by each partner). 'Confidential' means the partner reports a figure but does not publish it. 'Not reported' means no figure. A 0.0 is a reported zero, not a small figure rounded down: Indonesia reports zero for the end of 2022. The two sides can differ because of confidentiality, different valuation, and because a firm may route its stake through a holding company in a third economy. Senegal's 2022 report is its latest.
+TAKEAWAY For the end of 2022, Senegal records 12,074.4 million US dollars of FDI but its partners report only 4,540.2 million. Of the three largest investors in Senegal's report, the United Kingdom and Australia keep their figures confidential, and the Netherlands reports 18.1 million against Senegal's 1,171.0 million, a gap that fits UNCTAD's description of it as an investment hub.
+====================================================================================================
+ID s6-stock-source-trend | type line | units million current US dollars | script analysis/s6/sources.py
+TITLE Senegal's inward FDI stock by investor economy, 2011-2022
+SUBTITLE Senegal's own reports to the IMF, the 5 largest investors at the end of 2022
+X Year (end of year) | Y Inward FDI position, million current US dollars
+  SERIES United Kingdom [GBR] n=12 extra_keys=[]
+    [[2011, 16.8739], [2012, 0.6626], [2013, null], [2014, 15.8332], [2015, null], [2016, 19.9105], [2017, 270.1463], [2018, 363.4863], [2019, 769.1068], [2020, 1588.2521], [2021, 1870.6332], [2022, 2405.0103]]
+  SERIES Australia [AUS] n=12 extra_keys=[]
+    [[2011, 0.0], [2012, 0.0], [2013, null], [2014, 22.5808], [2015, null], [2016, 35.6746], [2017, 44.8213], [2018, 58.3587], [2019, 60.0493], [2020, 95.6707], [2021, 1264.099], [2022, 2075.4038]]
+  SERIES France [FRA] n=12 extra_keys=[]
+    [[2011, 546.4788], [2012, 526.7469], [2013, null], [2014, 822.7677], [2015, null], [2016, 721.5397], [2017, 1032.7217], [2018, 1186.3082], [2019, 1609.2013], [2020, 1886.8236], [2021, 1818.49], [2022, 1818.2336]]
+  SERIES Netherlands [NLD] n=12 extra_keys=[]
+    [[2011, 84.5173], [2012, 0.0], [2013, null], [2014, 25.6292], [2015, null], [2016, null], [2017, null], [2018, null], [2019, null], [2020, 1040.0392], [2021, 978.419], [2022, 1171.0418]]
+  SERIES Mauritius [MUS] n=12 extra_keys=[]
+    [[2011, 13.3419], [2012, 16.9984], [2013, null], [2014, 58.9854], [2015, null], [2016, null], [2017, null], [2018, null], [2019, null], [2020, 208.4336], [2021, 324.2487], [2022, 540.6]]
+  SERIES Not specified, incl. confidential [None] n=12 extra_keys=[]
+    [[2011, 192.5284], [2012, 190.5477], [2013, null], [2014, 601.9367], [2015, null], [2016, 960.0962], [2017, 1231.04], [2018, 1174.2415], [2019, 1132.7219], [2020, 1211.6826], [2021, 1460.4691], [2022, 2095.982]]
+  SRC IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1) | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | 2026-11-07
+NOTE IMF DIP, official data reported by Senegal, by immediate investor. Senegal did not report for 2013 and 2015, so the lines break there. In the years it reported, an economy with no point was not listed separately, and a point at zero is a figure Senegal reported as zero (Australia in 2011-2012 and the Netherlands in 2012). Shares are of the total for all economies (1,227.4 million US dollars in 2011, 12,074.4 million in 2022).
+TAKEAWAY France's holdings grew from 546 million US dollars in 2011 to 1,818 million in 2022, but its share fell from 44.5% to 15.1%. During the debt-financed oil and gas build-up from 2019 to 2022, the United Kingdom's holdings rose from 769 to 2,405 million and Australia's from 60 to 2,075 million, and the Netherlands and Mauritius, not listed separately in 2019, reached 1,171 and 541 million.
+====================================================================================================
+ID s6-waemu-stock-by-sector | type stacked_bar | units percent of the WAEMU inward FDI stock | script analysis/s6/sectors.py
+TITLE WAEMU's inward FDI stock by sector, end-2021 to end-2023: the bloc, not Senegal
+SUBTITLE Share of the inward FDI stock of the eight WAEMU members together. BCEAO does not split it by member, and no source gives Senegal's own stock by sector
+X End of year | Y Share of WAEMU's inward FDI stock, %
+  SERIES Extractive industries [WAEMU] n=3 extra_keys=[]
+    [[2021, 35.7], [2022, 36.8], [2023, 52.6]]
+  SERIES Financial intermediation, insurance and pensions [WAEMU] n=3 extra_keys=[]
+    [[2021, 22.0], [2022, 22.8], [2023, 16.9]]
+  SERIES Manufacturing [WAEMU] n=3 extra_keys=[]
+    [[2021, 11.9], [2022, 12.6], [2023, 8.6]]
+  SERIES Trade (commerce) [WAEMU] n=3 extra_keys=[]
+    [[2021, 7.7], [2022, 7.4], [2023, 5.4]]
+  SERIES Transport [WAEMU] n=3 extra_keys=[]
+    [[2021, null], [2022, null], [2023, 4.7]]
+  SERIES Communication [WAEMU] n=3 extra_keys=[]
+    [[2021, 5.9], [2022, 4.8], [2023, 3.6]]
+  SERIES Construction [WAEMU] n=3 extra_keys=[]
+    [[2021, null], [2022, null], [2023, 3.4]]
+  SERIES Other sectors (not named by BCEAO) [None] n=3 extra_keys=[]
+    [[2021, 16.8], [2022, 15.6], [2023, 4.8]]
+  SRC BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2021: section 2.3.1, inward FDI stock by sector and by instrument, and Senegal's share of the bloc's gross FDI inflows (PDF p.28) | https://www.bceao.int/sites/default/files/2023-09/Rapport%20annuel%20de%20la%20balance%20des%20paiements%20et%20de%20la%20position%20ext%C3%A9rieure%20globale%20r%C3%A9gionales%20-%202021.pdf | 2026-11-25
+  SRC BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2022: section 2.3.1, inward FDI stock by sector and by instrument, and Senegal's share of the bloc's gross FDI inflows (PDF p.31) | https://www.bceao.int/sites/default/files/2024-08/Rapport-sur-la-balance-des-paiements-regionale-2022.pdf | 2026-11-25
+  SRC BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2023: section 2.3.1, inward FDI stock by sector and by instrument (PDF p.27) | https://cofeb.bceao.int/sites/default/files/2025-10/Rapport_sur_la_Balance_des_Paiements_Regionale_au_titre_de_l-annee_2023.pdf | 2026-11-25
+  SRC BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2024: section 2.3.1, the same paragraph, which repeats the end-2023 shares (PDF p.27) | https://www.bceao.int/sites/default/files/inline-files/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%20R%C3%A9gionales%20-%202024_1.pdf | 2026-11-25
+NOTE BCEAO's regional balance of payments reports give the inward FDI stock of the eight WAEMU members together by sector, as shares at the end of each year. They do not split it by member, so this is the bloc, not Senegal. Senegal received 50.2% of the bloc's gross FDI inflows in 2021 and 48.1% in 2022, so the bloc's recent mix leans on Senegal's, but it is not the same. BCEAO names five sectors for end-2021 and seven for end-2023. Transport and construction are named only from end-2023, and before that they sit inside other sectors. Other sectors (not named by BCEAO) is 100 minus the named shares, so it is not the same group every year. BCEAO's 2024 edition repeats every end-2023 share, sectors and the equity and debt split alike, so end-2024 is left out as a likely copy, not new data. Intercompany debt rose from 38.1% of the bloc's stock at the end of 2021 to 49.9% at the end of 2023.
+TAKEAWAY Across the WAEMU bloc, extractive industries rose from 35.7% of the inward FDI stock at the end of 2021 to 52.6% at the end of 2023, ahead of financial intermediation, insurance and pensions (16.9%) and manufacturing (8.6%). This is the bloc, not Senegal, which received 50.2% of the bloc's gross FDI inflows in 2021 and 48.1% in 2022.

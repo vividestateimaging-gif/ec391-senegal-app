@@ -1,0 +1,580 @@
+section,where,item,shown,derived,raw_file,status,note,points
+s4,s4-rca-broad-groups,Senegal,series n=6,6/6 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,6/6 points match,6
+s4,s4-rca-broad-groups,Côte d'Ivoire,series n=6,6/6 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,6/6 points match,6
+s4,s4-rca-broad-groups,Ghana,series n=6,6/6 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,6/6 points match,6
+s4,s4-rca-broad-groups,Mali,series n=6,6/6 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,6/6 points match,6
+s4,s4-rca-broad-groups,Benin,series n=6,6/6 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,6/6 points match,6
+s4,s4-rca-broad-groups,Burkina Faso,series n=6,6/6 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,6/6 points match,6
+s4,s4-rca-broad-groups,Guinea-Bissau,series n=6,6/6 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,6/6 points match,6
+s4,s4-rca-broad-groups,Niger,series n=6,6/6 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,6/6 points match,6
+s4,s4-rca-broad-groups,Togo,series n=6,6/6 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,6/6 points match,6
+s4,s4-rca-broad-groups,Cabo Verde,series n=6,6/6 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,6/6 points match,6
+s4,s4-rca-broad-groups,The Gambia,series n=6,6/6 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,6/6 points match,6
+s4,s4-rca-broad-groups,Guinea,series n=6,6/6 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,6/6 points match,6
+s4,s4-rca-broad-groups,Liberia,series n=6,6/6 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,6/6 points match,6
+s4,s4-rca-broad-groups,Nigeria,series n=6,6/6 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,6/6 points match,6
+s4,s4-rca-broad-groups,Sierra Leone,series n=6,6/6 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,6/6 points match,6
+s4,s4-rca-broad-groups,Sub-Saharan Africa (48 BACI exporters combined),series n=6,6/6 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,6/6 points match,6
+s4,s4-rca-broad-groups note,SSA BACI exporters combined (48),48,48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / home,SEN Fish RCA 2023,14.9,14.917657,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / home,SEN Fuels and mining RCA 2023,2.3,2.321047,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / home,SEN Agriculture and food RCA 2023,2.2,2.166351,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / home,SEN Chemicals RCA 2023,1.11,1.108527,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / home,SEN Manufacturing RCA 2023,0.23,0.228798,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / 4.4,CIV manufacturing RCA 2023,0.33,0.334341,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / 4.4,GHA manufacturing RCA 2023,0.1,0.097333,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / 4.4,MLI manufacturing RCA 2023,0.12,0.121184,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / 4.4,SSA manufacturing RCA 2023,0.37,0.367453,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.4 / home / s4-rca-broad-groups note,SEN HS61 RCA 2023,0.06,0.058086,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.4 / home / s4-rca-broad-groups note,SEN HS62 RCA 2023,0.06,0.059369,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.4 / home / s4-rca-broad-groups note,SEN HS64 RCA 2023,0.19,0.193033,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.4 / note,HS 61+62+64 share of 2023 exports,0.3,0.251858,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-senegal-trend,Agriculture and food,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-rca-senegal-trend,Fish,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-rca-senegal-trend,Fuels and mining,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-rca-senegal-trend,Chemicals,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-rca-senegal-trend,Manufacturing,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4.md 4.2,SEN Fuels and mining RCA 2013,1.3,1.342506,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.2,SEN Fuels and mining RCA 2023,2.3,2.321047,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.2,SEN Chemicals RCA 2013,0.88,0.87571,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.2,SEN Chemicals RCA 2023,1.11,1.108527,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.2,SEN Fish RCA 2013,26.6,26.648709,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.2,SEN Fish RCA 2023,14.9,14.917657,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.2,SEN Agriculture and food RCA 2013,3.1,3.090695,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.2,SEN Agriculture and food RCA 2023,2.2,2.166351,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.2,SEN Manufacturing RCA 2013,0.35,0.354326,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.2,SEN Manufacturing RCA 2023,0.23,0.228798,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.2,SEN Fuels and mining RCA 2024,2.83,2.82724,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.2,SEN Fish RCA 2024,10.98,10.975542,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-senegal-trend takeaway,"Rose: Fuels and mining, Chemicals; fell: Agri, Fish, Manufacturing","rose FM, Chem","Fuels and mining,Chemicals","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-heatmap,"All cells (z and 6 year frames), RCA capped at 5",588 cells,588/588 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,588
+s4,s4-rca-heatmap note,"Chapter list = rule in note, sorted by SEN 2023 RCA","67,25,3,16,28,21,8,12,7,71,26,72,33,27,74,52,15,89,18,40,1","67,25,3,16,28,21,8,12,7,71,26,72,33,27,74,52,15,89,18,40,1","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / s4-rca-heatmap takeaway,SEN HS27 RCA 2023,1.3,1.302624,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / s4-rca-heatmap takeaway,SEN HS27 share 2023,19,18.709003,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / s4-rca-heatmap takeaway,SEN HS71 RCA 2023,4.3,4.307343,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / s4-rca-heatmap takeaway,SEN HS71 share 2023,18,17.920754,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / s4-rca-heatmap takeaway,SEN HS3 RCA 2023,14.9,14.917657,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / s4-rca-heatmap takeaway,SEN HS3 share 2023,9,8.587972,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / s4-rca-heatmap takeaway,SEN HS28 RCA 2023,9.8,9.81195,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / s4-rca-heatmap takeaway,SEN HS28 share 2023,8,8.4217,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / s4-rca-heatmap takeaway,CIV HS18 RCA 2023,109,109.270342,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / s4-rca-heatmap takeaway,CIV HS18 share 2023,29,29.439759,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / s4-rca-heatmap takeaway,GHA HS18 RCA 2023,28,28.306338,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / s4-rca-heatmap takeaway,GHA HS18 share 2023,8,7.626331,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / s4-rca-heatmap takeaway,MLI HS71 RCA 2023,21,20.879479,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1 / s4-rca-heatmap takeaway,MLI HS71 share 2023,87,86.869319,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1,"None of the four has RCA >= 1 in HS 84, 85, 87 (2023)",none,True,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1,"Largest SEN 2023 chapters with RCA > 1: 27, 71, 03, 28","27,71,3,28","27,71,3,28","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,"s4 takeaways (peer top chapter by RCA, >= 1% of exports)",CIV top chapter,HS 18,HS 18,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,"s4 takeaways (peer top chapter by RCA, >= 1% of exports)",GHA top chapter,HS 18,HS 18,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,"s4 takeaways (peer top chapter by RCA, >= 1% of exports)",MLI top chapter,HS 71,HS 71,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca,Top five chapters by RCA 2024 (order),"67,25,3,28,12","67,25,3,28,12","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS67,RCA 2024,31.35,31.353169,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS67,RCA 2023,31.53,31.531718,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS67,RCA 2014,40.4,40.399582,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS67,share 2024,1.2,1.217514,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS67,world rank 2024,2 of 208,2 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS67,SSA rank 2024,1 of 48,1 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS25,RCA 2024,21.53,21.534751,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS25,RCA 2023,17.02,17.018204,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS25,RCA 2014,29.29,29.290463,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS25,share 2024,6.2,6.209794,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS25,world rank 2024,8 of 208,8 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS25,SSA rank 2024,3 of 48,3 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS3,RCA 2024,10.98,10.975542,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS3,RCA 2023,14.92,14.917657,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS3,RCA 2014,24.37,24.366177,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS3,share 2024,6.2,6.180708,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS3,world rank 2024,25 of 208,25 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS3,SSA rank 2024,5 of 48,5 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS28,RCA 2024,8.46,8.463193,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS28,RCA 2023,9.81,9.81195,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS28,RCA 2014,8.55,8.548941,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS28,share 2024,6.7,6.703674,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS28,world rank 2024,8 of 208,8 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS28,SSA rank 2024,3 of 48,3 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS12,RCA 2024,8.07,8.068148,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS12,RCA 2023,4.48,4.484313,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS12,RCA 2014,1.17,1.167608,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS12,share 2024,4.8,4.792465,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS12,world rank 2024,15 of 208,15 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca HS12,SSA rank 2024,9 of 48,9 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca note / s4.md,Top five share of 2024 exports,25,25.104154,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca note,WB economies exporting in 2024,208,208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-rca note,Other BACI exporter codes 2024 (not WB economies),18,18,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1,HS 28 share of 2024 exports,6.7,6.703674,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1,Chemicals share of 2024 exports,9.4,9.374154,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers,SEN top five 2023 (order),"67,25,3,16,28","67,25,3,16,28","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers SEN HS67,RCA 2023,31.53,31.531718,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers SEN HS67,share 2023,1.2,1.166406,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers SEN HS25,RCA 2023,17.02,17.018204,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers SEN HS25,share 2023,6.0,5.986045,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers SEN HS3,RCA 2023,14.92,14.917657,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers SEN HS3,share 2023,8.6,8.587972,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers SEN HS16,RCA 2023,9.88,9.879317,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers SEN HS16,share 2023,2.7,2.749234,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers SEN HS28,RCA 2023,9.81,9.81195,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers SEN HS28,share 2023,8.4,8.4217,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers,CIV top five 2023 (order),"18,8,40,89,71","18,8,40,89,71","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers CIV HS18,RCA 2023,109.27,109.270342,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers CIV HS18,share 2023,29.4,29.439759,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers CIV HS8,RCA 2023,12.45,12.448633,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers CIV HS8,share 2023,8.3,8.302754,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers CIV HS40,RCA 2023,11.03,11.0252,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers CIV HS40,share 2023,10.6,10.615314,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers CIV HS89,RCA 2023,7.2,7.198828,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers CIV HS89,share 2023,4.3,4.302646,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers CIV HS71,RCA 2023,4.53,4.532569,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers CIV HS71,share 2023,18.9,18.857807,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers,GHA top five 2023 (order),"18,71,78,8,69","18,71,78,8,69","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers GHA HS18,RCA 2023,28.31,28.306338,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers GHA HS18,share 2023,7.6,7.626331,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers GHA HS71,RCA 2023,13.71,13.710246,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers GHA HS71,share 2023,57.0,57.04164,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers GHA HS78,RCA 2023,5.32,5.319096,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers GHA HS78,share 2023,0.2,0.227971,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers GHA HS8,RCA 2023,4.2,4.1978,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers GHA HS8,share 2023,2.8,2.799769,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers GHA HS69,RCA 2023,2.47,2.470204,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers GHA HS69,share 2023,0.6,0.589025,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers,MLI top five 2023 (order),"71,52,1,13,78","71,52,1,13,78","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers MLI HS71,RCA 2023,20.88,20.879479,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers MLI HS71,share 2023,86.9,86.869319,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers MLI HS52,RCA 2023,19.44,19.436896,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers MLI HS52,share 2023,4.3,4.288705,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers MLI HS1,RCA 2023,14.01,14.007131,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers MLI HS1,share 2023,1.8,1.77254,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers MLI HS13,RCA 2023,7.07,7.066707,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers MLI HS13,share 2023,0.3,0.286666,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers MLI HS78,RCA 2023,1.57,1.574958,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers MLI HS78,share 2023,0.1,0.067501,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-top5-peers takeaway / s4.md,SEN 2023 top five span 5 broad groups,5,5,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1,2023 top five has HS 16 instead of HS 12,"HS16 in, HS12 out","True, False","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1,Gold share Ghana 2023,57.0,57.04164,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1,Gold share Mali 2023,86.9,86.869319,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.2,"Of 2024 top five, 67, 03, 28 fell 2023->2024; 25, 12 rose","fell 67,3,28","67,3,28","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS67,RCA 2023,31.53,31.531718,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS67,share 2023,1.2,1.166406,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS67,Leading HS4 heading 2023,6704,6704,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS67,heading share of chapter,99.2,99.205817,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS67,Heading name derived from official HS 2002 name,"HS 6704 Wigs, false beards, eyebrows and eyelashes, switches","Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s4,s4-chapter-detail HS25,RCA 2023,17.02,17.018204,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS25,share 2023,6.0,5.986045,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS25,Leading HS4 heading 2023,2523,2523,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS25,heading share of chapter,46.6,46.551062,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS25,Heading name derived from official HS 2002 name,"HS 2523 Portland cement, aluminous cement, slag cement, supe","Portland cement, aluminous cement, slag cement, supersulphate cement and similar hydraulic",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s4,s4-chapter-detail HS3,RCA 2023,14.92,14.917657,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS3,share 2023,8.6,8.587972,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS3,Leading HS4 heading 2023,303,303,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS3,heading share of chapter,55.9,55.898213,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS3,Heading name derived from official HS 2002 name,"HS 0303 Fish, frozen","Fish, frozen, excluding fish fillets and other fish meat of heading 03.04.",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s4,s4-chapter-detail HS16,RCA 2023,9.88,9.879317,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS16,share 2023,2.7,2.749234,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS16,Leading HS4 heading 2023,1604,1604,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS16,heading share of chapter,63.6,63.619598,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS16,Heading name derived from official HS 2002 name,HS 1604 Prepared or preserved fish,Prepared or preserved fish; caviar and caviar substitutes prepared from fish eggs.,data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s4,s4-chapter-detail HS28,RCA 2023,9.81,9.81195,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS28,share 2023,8.4,8.4217,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS28,Leading HS4 heading 2023,2809,2809,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS28,heading share of chapter,98.7,98.662247,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS28,Heading name derived from official HS 2002 name,HS 2809 Phosphoric acid,"Diphosphorus pentaoxide; phosphoric acid; polyphosphoric acids, whether or not chemically ",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s4,s4-chapter-detail HS27,RCA 2023,1.3,1.302624,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS27,share 2023,18.7,18.709003,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS27,Leading HS4 heading 2023,2710,2710,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS27,heading share of chapter,96.9,96.930194,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS27,Heading name derived from official HS 2002 name,HS 2710 Petroleum oils and oils obtained from bituminous min,"Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations ",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s4,s4-chapter-detail HS71,RCA 2023,4.31,4.307343,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS71,share 2023,17.9,17.920754,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS71,Leading HS4 heading 2023,7108,7108,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS71,heading share of chapter,99.7,99.6512,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS71,Heading name derived from official HS 2002 name,"HS 7108 Gold unwrought or in semi-manufactured forms, or in ","Gold (including gold plated with platinum) unwrought or in semi-manufactured forms, or in ",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s4,s4-chapter-detail HS12,RCA 2023,4.48,4.484313,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS12,share 2023,3.0,2.983919,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS12,Leading HS4 heading 2023,1202,1202,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS12,heading share of chapter,92.9,92.855395,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS12,Heading name derived from official HS 2002 name,"HS 1202 Ground-nuts, not roasted or otherwise cooked","Ground-nuts, not roasted or otherwise cooked, whether or not shelled or broken.",data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s4,s4-chapter-detail HS26,RCA 2023,3.08,3.082916,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS26,share 2023,4.8,4.82962,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS26,Leading HS4 heading 2023,2614,2614,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS26,heading share of chapter,60.8,60.844387,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-chapter-detail HS26,Heading name derived from official HS 2002 name,HS 2614 Titanium ores and concentrates,Titanium ores and concentrates.,data/raw/comtrade/T1.2_comtrade_reference_H2.json,match,,1
+s4,s4-chapter-detail note / s4.md,Largest HS6 line in HS 6704 (2023) = 670419,670419,670419,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md (no year given),Largest HS6 line in HS 6704 (2024) also 670419,670419,670419,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md,HS 67 share of 2024 exports (1.2%),1.2,1.217514,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4 takeaways 4.1,Phosphoric acid share of chemical exports 2023 (73%),73,73.036186,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1,Leading heading share of HS12 2023,92.9,92.855395,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4.md 4.1,Leading heading share of HS27 2023,97,96.930194,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS67,RCA 2013,35.66,35.659815,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS67,RCA 2023,31.53,31.531718,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS67,RCA 2024,31.35,31.353169,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS67,share 2023,1.2,1.166406,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS67,direction,Stable,Stable,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS25,RCA 2013,28.39,28.394033,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS25,RCA 2023,17.02,17.018204,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS25,RCA 2024,21.53,21.534751,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS25,share 2023,6.0,5.986045,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS25,direction,Falling,Falling,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS3,RCA 2013,26.65,26.648709,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS3,RCA 2023,14.92,14.917657,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS3,RCA 2024,10.98,10.975542,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS3,share 2023,8.6,8.587972,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS3,direction,Falling,Falling,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS16,RCA 2013,2.72,2.720145,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS16,RCA 2023,9.88,9.879317,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS16,RCA 2024,6.91,6.909853,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS16,share 2023,2.7,2.749234,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS16,direction,Rising,Rising,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS28,RCA 2013,5.06,5.061843,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS28,RCA 2023,9.81,9.81195,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS28,RCA 2024,8.46,8.463193,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS28,share 2023,8.4,8.4217,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS28,direction,Rising,Rising,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS21,RCA 2013,11.92,11.91883,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS21,RCA 2023,5.95,5.949317,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS21,RCA 2024,5.33,5.325036,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS21,share 2023,2.8,2.765518,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS21,direction,Falling,Falling,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS8,RCA 2013,4.18,4.180729,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS8,RCA 2023,5.51,5.511526,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS8,RCA 2024,3.34,3.339288,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS8,share 2023,3.7,3.675973,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS8,direction,Rising,Rising,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS12,RCA 2013,2.79,2.792605,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS12,RCA 2023,4.48,4.484313,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS12,RCA 2024,8.07,8.068148,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS12,share 2023,3.0,2.983919,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS12,direction,Rising,Rising,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS7,RCA 2013,6.86,6.855371,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS7,RCA 2023,4.46,4.45523,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS7,RCA 2024,3.72,3.71525,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS7,share 2023,1.8,1.845966,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS7,direction,Falling,Falling,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS71,RCA 2013,3.75,3.751599,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS71,RCA 2023,4.31,4.307343,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS71,RCA 2024,3.08,3.079193,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS71,share 2023,17.9,17.920754,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS71,direction,Stable,Stable,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS55,RCA 2013,5.06,5.056905,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS55,RCA 2023,4.26,4.258508,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS55,RCA 2024,3.39,3.392095,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS55,share 2023,0.7,0.688456,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS55,direction,Stable,Stable,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS24,RCA 2013,18.61,18.609898,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS24,RCA 2023,3.89,3.888616,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS24,RCA 2024,3.6,3.599674,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS24,share 2023,0.9,0.919558,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS24,direction,Falling,Falling,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS26,RCA 2013,0.0528,0.052829,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS26,RCA 2023,3.08,3.082916,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS26,RCA 2024,2.63,2.633869,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS26,share 2023,4.8,4.82962,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS26,direction,New advantage,New advantage,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS69,RCA 2013,0.0391,0.039118,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS69,RCA 2023,2.34,2.343498,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS69,RCA 2024,2.82,2.819243,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS69,share 2023,0.6,0.558811,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS69,direction,New advantage,New advantage,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS31,RCA 2013,1.05,1.045696,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS31,RCA 2023,2.09,2.092163,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS31,RCA 2024,2.1,2.097058,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS31,share 2023,1.0,0.953655,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS31,direction,Rising,Rising,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS19,RCA 2013,4.69,4.69101,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS19,RCA 2023,1.64,1.636391,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS19,RCA 2024,1.37,1.36713,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS19,share 2023,0.8,0.758074,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS19,direction,Falling,Falling,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS72,RCA 2013,2.21,2.214216,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS72,RCA 2023,1.58,1.583928,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS72,RCA 2024,1.22,1.224509,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS72,share 2023,3.4,3.35271,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS72,direction,Falling,Falling,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS33,RCA 2013,2.46,2.461492,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS33,RCA 2023,1.33,1.334495,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS33,RCA 2024,1.05,1.05113,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS33,share 2023,1.0,1.001044,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS33,direction,Falling,Falling,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS27,RCA 2013,0.38,0.378486,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS27,RCA 2023,1.3,1.302624,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS27,RCA 2024,2.36,2.364573,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS27,share 2023,18.7,18.709003,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS27,direction,New advantage,New advantage,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS23,RCA 2013,1.09,1.086723,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS23,RCA 2023,1.19,1.190579,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS23,RCA 2024,1.02,1.018982,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS23,share 2023,0.6,0.600631,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS23,direction,Stable,Stable,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS74,RCA 2013,1.28,1.277921,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS74,RCA 2023,1.19,1.187241,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS74,RCA 2024,0.87,0.87008,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS74,share 2023,1.1,1.140913,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS74,direction,Stable,Stable,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS52,RCA 2013,2.78,2.783202,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS52,RCA 2023,1.16,1.161573,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS52,RCA 2024,0.7,0.703049,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS52,share 2023,0.3,0.256298,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS52,direction,Falling,Falling,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS4,RCA 2013,2.72,2.719512,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS4,RCA 2023,1.03,1.033567,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS4,RCA 2024,0.46,0.458742,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS4,share 2023,0.5,0.509139,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS4,direction,Falling,Falling,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS15,RCA 2013,3.4,3.399143,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS15,RCA 2023,0.88,0.883986,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS15,RCA 2024,0.81,0.813102,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS15,share 2023,0.6,0.603408,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS15,direction,Advantage lost,Advantage lost,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS41,RCA 2013,6.65,6.649572,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS41,RCA 2023,0.82,0.817651,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS41,RCA 2024,0.22,0.220024,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS41,share 2023,0.1,0.062676,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS41,direction,Advantage lost,Advantage lost,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS10,RCA 2013,1.91,1.905367,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS10,RCA 2023,0.64,0.641986,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS10,RCA 2024,1.04,1.040362,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS10,share 2023,0.5,0.497892,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS10,direction,Advantage lost,Advantage lost,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS89,RCA 2013,2.12,2.120852,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS89,RCA 2023,0.52,0.522532,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS89,RCA 2024,0.13,0.133912,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS89,share 2023,0.3,0.312311,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table HS89,direction,Advantage lost,Advantage lost,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table / s4.md / takeaways,Chapters with RCA > 1 in 2013,30,30,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table / s4.md / takeaways,Their share of exports 2013,83,83.045278,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table / s4.md / takeaways,Chapters with RCA > 1 in 2023,27,27,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table / s4.md / takeaways,Their share of exports 2023,91,91.291231,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table / s4.md / takeaways,Chapters with RCA > 1 in 2024,23,23,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table / s4.md / takeaways,Their share of exports 2024,89,89.416001,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table note,Niche chapters left out (RCA > 1 but < 0.5% in all three years),7,7,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-shift-table,Rows = chapters with RCA > 1 in 2013/2023/2024 and >= 0.5% share,"3,4,7,8,10,12,15,16,19,21,23,24,25,26,27,28,31,33,41,52,55,67,69,71,72,74,89","3,4,7,8,10,12,15,16,19,21,23,24,25,26,27,28,31,33,41,52,55,67,69,71,72,74,89","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-fuels-effect,Ten largest non-fuel chapters 2024,"71,28,25,3,12,26,21,72,8,16","71,28,25,3,12,26,21,72,8,16","data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-fuels-effect,All products,series n=10,10/10 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,10/10 points match,10
+s4,s4-rca-fuels-effect,Fuels removed,series n=10,10/10 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,10/10 points match,10
+s4,s4-rca-fuels-effect note / s4.md,Factor 2024,0.79,0.793834,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-fuels-effect note / s4.md,Factor 2023,0.95,0.949246,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-fuels-effect takeaway / s4.md,Cut 2024 %,21,20.616614,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-fuels-effect takeaway / s4.md,Cut 2023 %,5,5.075408,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-fuels-effect takeaway / s4.md,Extra drop (points),16,15.541206,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,21% - 5% rounded,1
+s4,s4-rca-fuels-effect note / s4.md / s4-endowments,Fuel share 2024,31.0,31.036017,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-fuels-effect note / s4.md,Crude share 2024,13.5,13.454301,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-fuels-effect note / s4.md,Refined share 2024,17.2,17.219423,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-fuels-effect note / s4.md,World fuel share 2024,13.1,13.12542,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-fuels-effect note / s4.md,Non-fuel exports 2023 (million),4866,4865.512858,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-rca-fuels-effect note / s4.md,Non-fuel exports 2024 (million),4709,4708.613169,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-fuel-share note / s4.md,Crude exports 2024 (million),919,918.61137,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-fuel-share note / s4.md,Crude exports 2023 (million),18,17.542649,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-fuel-share,Senegal,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-fuel-share,Côte d'Ivoire,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-fuel-share,Ghana,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-fuel-share,Mali,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-fuel-share,Benin,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-fuel-share,Burkina Faso,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-fuel-share,Guinea-Bissau,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-fuel-share,Niger,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-fuel-share,Togo,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-fuel-share,Cabo Verde,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-fuel-share,The Gambia,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-fuel-share,Guinea,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-fuel-share,Liberia,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-fuel-share,Nigeria,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-fuel-share,Sierra Leone,series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-fuel-share,Sub-Saharan Africa (48 BACI exporters combined),series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-fuel-share,World (all BACI exporters combined),series n=22,22/22 equal,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,22/22 points match,22
+s4,s4-fuel-share note,Country-years in the switcher with no fuel exports,9,9,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-endowments-table fuel row,SEN,31.0,31.036017,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-endowments-table fuel row,CIV,12.3,12.272631,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-endowments-table fuel row,GHA,26.5,26.546642,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-endowments-table fuel row,MLI,10.1,10.097637,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-endowments-table fuel row,SSA median,4.2,4.184663,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-endowments-table fuel row,World median,5.1,5.126159,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-endowments-table fuel row / s4.md,world,40 of 208,40 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-endowments-table fuel row / s4.md,SSA,10 of 48,10 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-capital-per-worker note,"WB economies with 2023 emp, cn, cgdpo",173,173,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker note,of which SSA,45,45,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker,Senegal,39760.0,39760.347509,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker,Côte d'Ivoire,40246.0,40246.361005,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker,Ghana,46135.0,46135.20652,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker,Mali,13542.0,13542.080429,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker,Benin,35283.0,35282.903204,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker,Burkina Faso,14647.0,14646.65707,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker,Guinea-Bissau,12239.0,12239.027361,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker,Niger,16530.0,16530.348581,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker,Togo,23596.0,23596.460142,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker,Cabo Verde,108256.0,108256.281426,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker,The Gambia,21269.0,21268.954998,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker,Guinea,22150.0,22149.603231,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker,Liberia,18430.0,18430.138042,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker,Nigeria,124033.0,124033.31157,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker,Sierra Leone,11451.0,11451.413078,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker,Sub-Saharan Africa median (45 economies),35283.0,35282.903204,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker,World median (173 economies),199425.0,199424.698927,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker rank / home / s4.md,world,145 of 173,145 of 173,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker rank / home / s4.md,SSA,21 of 45,21 of 45,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker takeaway / s4.md,x world median,0.2,0.199375,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker takeaway / s4.md,x SSA median,1.13,1.126901,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table capital row,SEN,39760.0,39760.347509,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table capital row,CIV,40246.0,40246.361005,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table capital row,GHA,46135.0,46135.20652,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table capital row,MLI,13542.0,13542.080429,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table capital row,SSA median,35283.0,35282.903204,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table capital row,World median,199425.0,199424.698927,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table capital row,world,145 of 173,145 of 173,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table capital row,SSA,21 of 45,21 of 45,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker-trend,Senegal,series n=21,21/21 equal,data/raw/pwt/pwt110.xlsx,match,21/21 points match,21
+s4,s4-capital-per-worker-trend,Côte d'Ivoire,series n=21,21/21 equal,data/raw/pwt/pwt110.xlsx,match,21/21 points match,21
+s4,s4-capital-per-worker-trend,Ghana,series n=21,21/21 equal,data/raw/pwt/pwt110.xlsx,match,21/21 points match,21
+s4,s4-capital-per-worker-trend,Mali,series n=21,21/21 equal,data/raw/pwt/pwt110.xlsx,match,21/21 points match,21
+s4,s4-capital-per-worker-trend,Benin,series n=21,21/21 equal,data/raw/pwt/pwt110.xlsx,match,21/21 points match,21
+s4,s4-capital-per-worker-trend,Burkina Faso,series n=21,21/21 equal,data/raw/pwt/pwt110.xlsx,match,21/21 points match,21
+s4,s4-capital-per-worker-trend,Guinea-Bissau,series n=21,21/21 equal,data/raw/pwt/pwt110.xlsx,match,21/21 points match,21
+s4,s4-capital-per-worker-trend,Niger,series n=21,21/21 equal,data/raw/pwt/pwt110.xlsx,match,21/21 points match,21
+s4,s4-capital-per-worker-trend,Togo,series n=21,21/21 equal,data/raw/pwt/pwt110.xlsx,match,21/21 points match,21
+s4,s4-capital-per-worker-trend,Cabo Verde,series n=21,21/21 equal,data/raw/pwt/pwt110.xlsx,match,21/21 points match,21
+s4,s4-capital-per-worker-trend,The Gambia,series n=21,21/21 equal,data/raw/pwt/pwt110.xlsx,match,21/21 points match,21
+s4,s4-capital-per-worker-trend,Guinea,series n=21,21/21 equal,data/raw/pwt/pwt110.xlsx,match,21/21 points match,21
+s4,s4-capital-per-worker-trend,Liberia,series n=21,21/21 equal,data/raw/pwt/pwt110.xlsx,match,21/21 points match,21
+s4,s4-capital-per-worker-trend,Nigeria,series n=21,21/21 equal,data/raw/pwt/pwt110.xlsx,match,21/21 points match,21
+s4,s4-capital-per-worker-trend,Sierra Leone,series n=21,21/21 equal,data/raw/pwt/pwt110.xlsx,match,21/21 points match,21
+s4,s4-capital-per-worker-trend takeaway / s4.md,SEN growth 2003-2023 %,69,69.066727,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker-trend takeaway / s4.md,CIV growth 2003-2023 %,101,101.341004,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker-trend takeaway / s4.md,GHA growth 2003-2023 %,42,42.44215,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-capital-per-worker-trend takeaway / s4.md,MLI growth 2003-2023 %,166,165.564903,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-abundance-ratios note,Economies with hc (abundance),143,143,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-abundance-ratios,Senegal,series n=3,3/3 equal,data/raw/pwt/pwt110.xlsx,match,3/3 points match,3
+s4,s4-abundance-ratios,Côte d'Ivoire,series n=3,3/3 equal,data/raw/pwt/pwt110.xlsx,match,3/3 points match,3
+s4,s4-abundance-ratios,Ghana,series n=3,3/3 equal,data/raw/pwt/pwt110.xlsx,match,3/3 points match,3
+s4,s4-abundance-ratios,Mali,series n=3,3/3 equal,data/raw/pwt/pwt110.xlsx,match,3/3 points match,3
+s4,s4-abundance-ratios,Benin,series n=3,3/3 equal,data/raw/pwt/pwt110.xlsx,match,3/3 points match,3
+s4,s4-abundance-ratios,Burkina Faso,series n=3,3/3 equal,data/raw/pwt/pwt110.xlsx,match,3/3 points match,3
+s4,s4-abundance-ratios,Guinea-Bissau,series n=2,2/2 equal,data/raw/pwt/pwt110.xlsx,match,2/2 points match,2
+s4,s4-abundance-ratios,Niger,series n=3,3/3 equal,data/raw/pwt/pwt110.xlsx,match,3/3 points match,3
+s4,s4-abundance-ratios,Togo,series n=3,3/3 equal,data/raw/pwt/pwt110.xlsx,match,3/3 points match,3
+s4,s4-abundance-ratios,Cabo Verde,series n=2,2/2 equal,data/raw/pwt/pwt110.xlsx,match,2/2 points match,2
+s4,s4-abundance-ratios,The Gambia,series n=3,3/3 equal,data/raw/pwt/pwt110.xlsx,match,3/3 points match,3
+s4,s4-abundance-ratios,Guinea,series n=2,2/2 equal,data/raw/pwt/pwt110.xlsx,match,2/2 points match,2
+s4,s4-abundance-ratios,Liberia,series n=3,3/3 equal,data/raw/pwt/pwt110.xlsx,match,3/3 points match,3
+s4,s4-abundance-ratios,Nigeria,series n=3,3/3 equal,data/raw/pwt/pwt110.xlsx,match,3/3 points match,3
+s4,s4-abundance-ratios,Sierra Leone,series n=3,3/3 equal,data/raw/pwt/pwt110.xlsx,match,3/3 points match,3
+s4,s4-abundance-ratios,Sub-Saharan Africa (45 economies combined),series n=3,3/3 equal,data/raw/pwt/pwt110.xlsx,match,3/3 points match,3
+s4,s4.md / home,SEN labour ratio (4.5),4.5,4.517139,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4.md / home,SEN capital ratio,0.84,0.842362,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4.md,SEN education-weighted labour ratio (2.9),2.9,2.889271,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4.md 4.3,CIV labour ratio,2.84,2.838721,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4.md 4.3,GHA labour ratio,2.73,2.727143,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4.md 4.3,MLI labour ratio,5.38,5.379854,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4.md 4.3,SSA labour ratio,4.01,4.012917,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4.md 4.3,SSA capital ratio,0.95,0.953466,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-labour-rca-lpi note / s4.md,BGD labour ratio (1 dp),2.5,2.459502,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-labour-rca-lpi note / s4.md,VNM labour ratio (1 dp),1.9,1.895014,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-labour-rca-lpi note / s4.md,SEN labour ratio (1 dp),4.5,4.517139,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-labour-rca-lpi note / s4.md,CIV labour ratio (1 dp),2.8,2.838721,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-labour-rca-lpi note / s4.md,GHA labour ratio (1 dp),2.7,2.727143,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-labour-rca-lpi note / s4.md,MLI labour ratio (1 dp),5.4,5.379854,data/raw/pwt/pwt110.xlsx,match,,1
+s4,"s4-endowments-table Labour abundance ratio, 2023",SEN,4.52,4.517139,data/raw/pwt/pwt110.xlsx,match,,1
+s4,"s4-endowments-table Labour abundance ratio, 2023",CIV,2.84,2.838721,data/raw/pwt/pwt110.xlsx,match,,1
+s4,"s4-endowments-table Labour abundance ratio, 2023",GHA,2.73,2.727143,data/raw/pwt/pwt110.xlsx,match,,1
+s4,"s4-endowments-table Labour abundance ratio, 2023",MLI,5.38,5.379854,data/raw/pwt/pwt110.xlsx,match,,1
+s4,"s4-endowments-table Labour abundance ratio, 2023",SSA,4.01,4.012917,data/raw/pwt/pwt110.xlsx,match,,1
+s4,"s4-endowments-table Capital abundance ratio, 2023",SEN,0.84,0.842362,data/raw/pwt/pwt110.xlsx,match,,1
+s4,"s4-endowments-table Capital abundance ratio, 2023",CIV,0.54,0.535839,data/raw/pwt/pwt110.xlsx,match,,1
+s4,"s4-endowments-table Capital abundance ratio, 2023",GHA,0.59,0.5901,data/raw/pwt/pwt110.xlsx,match,,1
+s4,"s4-endowments-table Capital abundance ratio, 2023",MLI,0.34,0.341697,data/raw/pwt/pwt110.xlsx,match,,1
+s4,"s4-endowments-table Capital abundance ratio, 2023",SSA,0.95,0.953466,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table HC ratio,SEN,2.89,2.889271,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table HC ratio,CIV,1.84,1.843178,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table HC ratio,GHA,2.7,2.70061,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table HC ratio,MLI,2.97,2.967992,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table HC ratio,SSA,2.95,2.94518,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table HC index,SEN,1.72,1.71726,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table HC index,CIV,1.74,1.743235,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table HC index,GHA,2.66,2.658676,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table HC index,MLI,1.48,1.481166,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table HC index,SSA median,1.91,1.909742,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table HC index,World median,2.86,2.859546,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table HC index / s4.md,world,134 of 144,134 of 144,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-endowments-table HC index / s4.md,SSA,27 of 37,27 of 37,data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4-resource-rents,Senegal,series n=19,19/19 equal,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,19/19 points match,19
+s4,s4-resource-rents,Côte d'Ivoire,series n=19,19/19 equal,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,19/19 points match,19
+s4,s4-resource-rents,Ghana,series n=19,19/19 equal,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,19/19 points match,19
+s4,s4-resource-rents,Mali,series n=19,19/19 equal,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,19/19 points match,19
+s4,s4-resource-rents,Benin,series n=19,19/19 equal,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,19/19 points match,19
+s4,s4-resource-rents,Burkina Faso,series n=19,19/19 equal,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,19/19 points match,19
+s4,s4-resource-rents,Guinea-Bissau,series n=19,19/19 equal,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,19/19 points match,19
+s4,s4-resource-rents,Niger,series n=19,19/19 equal,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,19/19 points match,19
+s4,s4-resource-rents,Togo,series n=19,19/19 equal,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,19/19 points match,19
+s4,s4-resource-rents,Cabo Verde,series n=19,19/19 equal,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,19/19 points match,19
+s4,s4-resource-rents,The Gambia,series n=19,19/19 equal,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,19/19 points match,19
+s4,s4-resource-rents,Guinea,series n=19,19/19 equal,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,19/19 points match,19
+s4,s4-resource-rents,Liberia,series n=19,19/19 equal,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,19/19 points match,19
+s4,s4-resource-rents,Nigeria,series n=19,19/19 equal,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,19/19 points match,19
+s4,s4-resource-rents,Sierra Leone,series n=19,19/19 equal,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,19/19 points match,19
+s4,s4-resource-rents,Sub-Saharan Africa,series n=19,19/19 equal,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,19/19 points match,19
+s4,s4-resource-rents,World,series n=19,19/19 equal,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,19/19 points match,19
+s4,s4-resource-rents rank / s4.md,world 2021,73 of 197,73 of 197,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,,1
+s4,s4-resource-rents rank / s4.md,SSA 2021,33 of 46,33 of 46,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,,1
+s4,s4-resource-rents / s4.md / s4-endowments-table,SEN rents 2021,4.4,4.401597,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,,1
+s4,s4-resource-rents / s4.md / s4-endowments-table,WLD rents 2021,3.1,3.061449,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,,1
+s4,s4-resource-rents / s4.md / s4-endowments-table,SSF rents 2021,10.0,10.041933,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,,1
+s4,s4-resource-rents / s4.md / s4-endowments-table,GHA rents 2021,13.3,13.347485,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,,1
+s4,s4-resource-rents / s4.md / s4-endowments-table,MLI rents 2021,18.4,18.417882,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,,1
+s4,s4-resource-rents / s4.md / s4-endowments-table,CIV rents 2021,4.7,4.735022,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,,1
+s4,s4-endowments-table rents,world,73 of 197,73 of 197,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,,1
+s4,s4-endowments-table rents,SSA,33 of 46,33 of 46,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,,1
+s4,s4-resource-rents note / s4.md,SEN 2021 NY.GDP.MINR.RT.ZS,2.9,2.895663,data/raw/wdi/NY.GDP.MINR.RT.ZS/API_NY.GDP.MINR.RT.ZS_DS2_en_csv_v2_10202.csv,match,,1
+s4,s4-resource-rents note / s4.md,SEN 2021 NY.GDP.FRST.RT.ZS,1.5,1.503335,data/raw/wdi/NY.GDP.FRST.RT.ZS/API_NY.GDP.FRST.RT.ZS_DS2_en_csv_v2_10196.csv,match,,1
+s4,s4-resource-rents note / s4.md,SEN 2021 NY.GDP.NGAS.RT.ZS,0.0026,0.002599,data/raw/wdi/NY.GDP.NGAS.RT.ZS/API_NY.GDP.NGAS.RT.ZS_DS2_en_csv_v2_20335.csv,match,,1
+s4,s4-resource-rents note / s4.md,SEN 2021 NY.GDP.PETR.RT.ZS,0.0,0.0,data/raw/wdi/NY.GDP.PETR.RT.ZS/API_NY.GDP.PETR.RT.ZS_DS2_en_csv_v2_3132.csv,match,,1
+s4,s4-resource-rents note,WDI rents series stops in 2021,2021,2021,data/raw/wdi/NY.GDP.TOTL.RT.ZS/API_NY.GDP.TOTL.RT.ZS_DS2_en_csv_v2_2430.csv,match,,1
+s4,s4-endowments-table literacy,SEN value,50.0,50.360001,data/raw/wdi/SE.ADT.LITR.ZS/API_SE.ADT.LITR.ZS_DS2_en_csv_v2_7054.csv,match,,1
+s4,s4-endowments-table literacy,SEN year,2023,2023,data/raw/wdi/SE.ADT.LITR.ZS/API_SE.ADT.LITR.ZS_DS2_en_csv_v2_7054.csv,match,,1
+s4,s4-endowments-table literacy,CIV value,50.0,50.0,data/raw/wdi/SE.ADT.LITR.ZS/API_SE.ADT.LITR.ZS_DS2_en_csv_v2_7054.csv,match,,1
+s4,s4-endowments-table literacy,CIV year,2021,2021,data/raw/wdi/SE.ADT.LITR.ZS/API_SE.ADT.LITR.ZS_DS2_en_csv_v2_7054.csv,match,,1
+s4,s4-endowments-table literacy,GHA value,76.0,76.489998,data/raw/wdi/SE.ADT.LITR.ZS/API_SE.ADT.LITR.ZS_DS2_en_csv_v2_7054.csv,match,,1
+s4,s4-endowments-table literacy,GHA year,2021,2021,data/raw/wdi/SE.ADT.LITR.ZS/API_SE.ADT.LITR.ZS_DS2_en_csv_v2_7054.csv,match,,1
+s4,s4-endowments-table literacy,MLI value,36.0,35.630001,data/raw/wdi/SE.ADT.LITR.ZS/API_SE.ADT.LITR.ZS_DS2_en_csv_v2_7054.csv,match,,1
+s4,s4-endowments-table literacy,MLI year,2024,2024,data/raw/wdi/SE.ADT.LITR.ZS/API_SE.ADT.LITR.ZS_DS2_en_csv_v2_7054.csv,match,,1
+s4,s4-endowments-table literacy,SSF value,69.0,68.690002,data/raw/wdi/SE.ADT.LITR.ZS/API_SE.ADT.LITR.ZS_DS2_en_csv_v2_7054.csv,match,,1
+s4,s4-endowments-table literacy,SSF year,2024,2024,data/raw/wdi/SE.ADT.LITR.ZS/API_SE.ADT.LITR.ZS_DS2_en_csv_v2_7054.csv,match,,1
+s4,s4-endowments-table literacy,WLD value,88.0,87.739998,data/raw/wdi/SE.ADT.LITR.ZS/API_SE.ADT.LITR.ZS_DS2_en_csv_v2_7054.csv,match,,1
+s4,s4-endowments-table literacy,WLD year,2024,2024,data/raw/wdi/SE.ADT.LITR.ZS/API_SE.ADT.LITR.ZS_DS2_en_csv_v2_7054.csv,match,,1
+s4,s4-endowments-table literacy / s4.md,world,110 of 119,110 of 119,data/raw/wdi/SE.ADT.LITR.ZS/API_SE.ADT.LITR.ZS_DS2_en_csv_v2_7054.csv,match,,1
+s4,s4-endowments-table literacy / s4.md,SSA,31 of 39,31 of 39,data/raw/wdi/SE.ADT.LITR.ZS/API_SE.ADT.LITR.ZS_DS2_en_csv_v2_7054.csv,match,,1
+s4,s4-labour-rca-lpi,Senegal (LPI 2018 rank 141 of 160),series n=4,all equal (3 s.f.),"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,4
+s4,s4-labour-rca-lpi,Côte d'Ivoire (LPI 2018 rank 50 of 160),series n=4,all equal (3 s.f.),"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,4
+s4,s4-labour-rca-lpi,Ghana (LPI 2018 rank 106 of 160),series n=4,all equal (3 s.f.),"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,4
+s4,s4-labour-rca-lpi,Mali (LPI 2018 rank 96 of 160),series n=4,all equal (3 s.f.),"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,4
+s4,s4-labour-rca-lpi,Bangladesh (LPI 2018 rank 100 of 160),series n=4,all equal (3 s.f.),"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,4
+s4,s4-labour-rca-lpi,Viet Nam (LPI 2018 rank 39 of 160),series n=4,all equal (3 s.f.),"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,4
+s4,s4-labour-rca-lpi note,WB economies exporting in 2023,208,208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-labour-rca-lpi note / s4.md,SEN combined RCA world rank,121 of 208,121 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-labour-rca-lpi note / s4.md,CIV combined RCA world rank,114 of 208,114 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-labour-rca-lpi note / s4.md,GHA combined RCA world rank,131 of 208,131 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-labour-rca-lpi note / s4.md,MLI combined RCA world rank,182 of 208,182 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-labour-rca-lpi note / s4.md,BGD combined RCA world rank,1 of 208,1 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-labour-rca-lpi note / s4.md,VNM combined RCA world rank,15 of 208,15 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-labour-rca-lpi rank / s4.md / takeaways,SEN combined RCA SSA rank,16 of 48,16 of 48,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-labour-rca-lpi rank field,global,121 of 208,121 of 208,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate)",match,,1
+s4,s4-labour-rca-lpi legend,SEN LPI 2018 rank,141 of 160,141 of 160,data/raw/lpi/LP.LPI.OVRL.XQ_source66.json,match,,1
+s4,s4-labour-rca-lpi note,SEN LPI 2018 rank equals official,141,141.0,data/raw/lpi/LP.LPI.OVRL.RK,match,,1
+s4,s4-labour-rca-lpi legend,CIV LPI 2018 rank,50 of 160,50 of 160,data/raw/lpi/LP.LPI.OVRL.XQ_source66.json,match,,1
+s4,s4-labour-rca-lpi note,CIV LPI 2018 rank equals official,50,50.0,data/raw/lpi/LP.LPI.OVRL.RK,match,,1
+s4,s4-labour-rca-lpi legend,GHA LPI 2018 rank,106 of 160,106 of 160,data/raw/lpi/LP.LPI.OVRL.XQ_source66.json,match,,1
+s4,s4-labour-rca-lpi note,GHA LPI 2018 rank equals official,106,106.0,data/raw/lpi/LP.LPI.OVRL.RK,match,,1
+s4,s4-labour-rca-lpi legend,MLI LPI 2018 rank,96 of 160,96 of 160,data/raw/lpi/LP.LPI.OVRL.XQ_source66.json,match,,1
+s4,s4-labour-rca-lpi note,MLI LPI 2018 rank equals official,96,96.0,data/raw/lpi/LP.LPI.OVRL.RK,match,,1
+s4,s4-labour-rca-lpi legend,BGD LPI 2018 rank,100 of 160,100 of 160,data/raw/lpi/LP.LPI.OVRL.XQ_source66.json,match,,1
+s4,s4-labour-rca-lpi note,BGD LPI 2018 rank equals official,100,100.0,data/raw/lpi/LP.LPI.OVRL.RK,match,,1
+s4,s4-labour-rca-lpi legend,VNM LPI 2018 rank,39 of 160,39 of 160,data/raw/lpi/LP.LPI.OVRL.XQ_source66.json,match,,1
+s4,s4-labour-rca-lpi note,VNM LPI 2018 rank equals official,39,39.0,data/raw/lpi/LP.LPI.OVRL.RK,match,,1
+s4,s4-labour-rca-lpi note / s4.md,SEN LPI 2018 SSA rank,28 of 39,28 of 39,data/raw/lpi/LP.LPI.OVRL.XQ_source66.json,match,,1
+s4,s4-labour-rca-lpi note / s4.md,CIV LPI 2018 SSA rank,2 of 39,2 of 39,data/raw/lpi/LP.LPI.OVRL.XQ_source66.json,match,,1
+s4,s4-labour-rca-lpi note / s4.md,GHA LPI 2018 SSA rank,13 of 39,13 of 39,data/raw/lpi/LP.LPI.OVRL.XQ_source66.json,match,,1
+s4,s4-labour-rca-lpi note / s4.md,MLI LPI 2018 SSA rank,10 of 39,10 of 39,data/raw/lpi/LP.LPI.OVRL.XQ_source66.json,match,,1
+s4,s4-labour-rca-lpi note / s4.md,GHA LPI 2023 rank,97 of 139,97 of 139,data/raw/lpi/LP.LPI.OVRL.XQ_source66.json,match,,1
+s4,s4-labour-rca-lpi note / s4.md,MLI LPI 2023 rank,88 of 139,88 of 139,data/raw/lpi/LP.LPI.OVRL.XQ_source66.json,match,,1
+s4,s4-labour-rca-lpi note / s4.md,BGD LPI 2023 rank,88 of 139,88 of 139,data/raw/lpi/LP.LPI.OVRL.XQ_source66.json,match,,1
+s4,s4-labour-rca-lpi note / s4.md,VNM LPI 2023 rank,43 of 139,43 of 139,data/raw/lpi/LP.LPI.OVRL.XQ_source66.json,match,,1
+s4,s4-labour-rca-lpi note / s4.md,Senegal not in LPI 2023,absent,True,data/raw/lpi/LP.LPI.OVRL.XQ_source66.json,match,,1
+s4,s3/s4 notes ('world exports 7.0% below WDI's WTO-based total'),"BACI world exports 2024 vs WDI TX.VAL.MRCH.CD.WT (WLD), % below",7.0,7.045975,"data/raw/baci (BACI_HS02_V202601.zip, our aggregate) + data/raw/wdi/TX.VAL.MRCH.CD.WT/API_TX.VAL.MRCH.CD.WT_DS2_en_csv_v2_338.csv",match,,1
+s4,s4 data note / s4-capital-per-worker note,"PWT covers MSR and TWN, which are not WB economies","MSR, TWN","MSR True, TWN True",data/raw/pwt/pwt110.xlsx,match,,1
+s4,s4 data note,PWT 2023 economies with data that are not WB economies (left out of N),"MSR, TWN","MSR,TWN",data/raw/pwt/pwt110.xlsx,match,,1

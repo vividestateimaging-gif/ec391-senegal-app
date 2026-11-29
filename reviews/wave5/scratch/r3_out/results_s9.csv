@@ -1,0 +1,140 @@
+section,where,item,shown,derived,raw_file,status,note,points
+s9,s9 ranks PCPIPCH 2025 / s9.md / home,SEN value,1.4,1.4,data/raw/imf/datamapper/imf_datamapper_PCPIPCH.json,match,,1
+s9,s9 ranks PCPIPCH 2025 / home,world,46 of 194,46 of 194,data/raw/imf/datamapper/imf_datamapper_PCPIPCH.json,match,,1
+s9,s9 ranks PCPIPCH 2025,SSA,11 of 47,11 of 47,data/raw/imf/datamapper/imf_datamapper_PCPIPCH.json,match,,1
+s9,s9 ranks PCPIPCH 2024 / s9.md / home,SEN value,0.8,0.8,data/raw/imf/datamapper/imf_datamapper_PCPIPCH.json,match,,1
+s9,s9 ranks PCPIPCH 2024 / home,world,16 of 194,16 of 194,data/raw/imf/datamapper/imf_datamapper_PCPIPCH.json,match,,1
+s9,s9 ranks PCPIPCH 2024,SSA,2 of 47,2 of 47,data/raw/imf/datamapper/imf_datamapper_PCPIPCH.json,match,,1
+s9,s9 ranks NGDP_RPCH 2025 / s9.md / home,SEN value,6.7,6.7,data/raw/imf/datamapper/imf_datamapper_NGDP_RPCH.json,match,,1
+s9,s9 ranks NGDP_RPCH 2025 / home,world,21 of 194,21 of 194,data/raw/imf/datamapper/imf_datamapper_NGDP_RPCH.json,match,,1
+s9,s9 ranks NGDP_RPCH 2025,SSA,8 of 47,8 of 47,data/raw/imf/datamapper/imf_datamapper_NGDP_RPCH.json,match,,1
+s9,s9 ranks GGXWDG_NGDP 2025 / s9.md / home,SEN value,127.7,127.7,data/raw/imf/datamapper/imf_datamapper_GGXWDG_NGDP.json,match,,1
+s9,s9 ranks GGXWDG_NGDP 2025 / home,world,182 of 191,182 of 191,data/raw/imf/datamapper/imf_datamapper_GGXWDG_NGDP.json,match,,1
+s9,s9 ranks GGXWDG_NGDP 2025,SSA,45 of 46,45 of 46,data/raw/imf/datamapper/imf_datamapper_GGXWDG_NGDP.json,match,,1
+s9,s9 ranks GGXWDG_NGDP 2023 / s9.md / home,SEN value,120.6,120.6,data/raw/imf/datamapper/imf_datamapper_GGXWDG_NGDP.json,match,,1
+s9,s9 ranks GGXWDG_NGDP 2023 / home,world,180 of 191,180 of 191,data/raw/imf/datamapper/imf_datamapper_GGXWDG_NGDP.json,match,,1
+s9,s9 ranks GGXWDG_NGDP 2023,SSA,43 of 46,43 of 46,data/raw/imf/datamapper/imf_datamapper_GGXWDG_NGDP.json,match,,1
+s9,s9 ranks BCA_NGDPD 2025 / s9.md / home,SEN value,-1.2,-1.2,data/raw/imf/datamapper/imf_datamapper_BCA_NGDPD.json,match,,1
+s9,s9 ranks BCA_NGDPD 2025 / home,world,95 of 193,95 of 193,data/raw/imf/datamapper/imf_datamapper_BCA_NGDPD.json,match,,1
+s9,s9 ranks BCA_NGDPD 2025,SSA,15 of 47,15 of 47,data/raw/imf/datamapper/imf_datamapper_BCA_NGDPD.json,match,,1
+s9,s9 ranks BCA_NGDPD 2023 / s9.md / home,SEN value,-19.8,-19.8,data/raw/imf/datamapper/imf_datamapper_BCA_NGDPD.json,match,,1
+s9,s9 ranks BCA_NGDPD 2023 / home,world,184 of 193,184 of 193,data/raw/imf/datamapper/imf_datamapper_BCA_NGDPD.json,match,,1
+s9,s9 ranks BCA_NGDPD 2023,SSA,46 of 47,46 of 47,data/raw/imf/datamapper/imf_datamapper_BCA_NGDPD.json,match,,1
+s9,s9 ranks non-oil growth 2025,SSA (Africa file),34 of 43,34 of 43,data/raw/imf/datamapper/imf_datamapper_NGDPXO_RPCH.json,match,,1
+s9,s9 ranks REER change 2022-2025,SSA (1 = smallest rise),25 of 42,25 of 42,data/raw/imf/datamapper/imf_datamapper_EREER.json,match,,1
+s9,s9.md / home,REER change 2022-2025 %,8.2,8.217333,data/raw/imf/datamapper/,match,,1
+s9,s9.md,REER 2025,101.1,101.090511,data/raw/imf/datamapper/,match,,1
+s9,s9.md,NEER change 2022-2025 %,13.3,13.301234,data/raw/imf/datamapper/,match,,1
+s9,s9-current-account,Current account (IMF WEO),series n=16,16/16 equal,data/raw/imf/datamapper/imf_datamapper_BCA_NGDPD.json,match,16/16 points match,16
+s9,s9-current-account,"Trade balance, goods and services (IMF Africa REO)",series n=16,16/16 equal,data/raw/imf/datamapper/imf_datamapper_BT_GDP.json,match,16/16 points match,16
+s9,s9-current-account,Côte d'Ivoire current account (IMF WEO),series n=16,16/16 equal,data/raw/imf/datamapper/imf_datamapper_BCA_NGDPD.json,match,16/16 points match,16
+s9,s9-current-account,Ghana current account (IMF WEO),series n=16,16/16 equal,data/raw/imf/datamapper/imf_datamapper_BCA_NGDPD.json,match,16/16 points match,16
+s9,s9-current-account,Mali current account (IMF WEO),series n=16,16/16 equal,data/raw/imf/datamapper/imf_datamapper_BCA_NGDPD.json,match,16/16 points match,16
+s9,s9-debt,"Senegal (IMF WEO, general government)",series n=16,16/16 equal,data/raw/imf/datamapper/imf_datamapper_GGXWDG_NGDP.json,match,16/16 points match,16
+s9,s9-debt,Côte d'Ivoire,series n=16,16/16 equal,data/raw/imf/datamapper/imf_datamapper_GGXWDG_NGDP.json,match,16/16 points match,16
+s9,s9-debt,Ghana,series n=16,16/16 equal,data/raw/imf/datamapper/imf_datamapper_GGXWDG_NGDP.json,match,16/16 points match,16
+s9,s9-debt,Mali,series n=16,16/16 equal,data/raw/imf/datamapper/imf_datamapper_GGXWDG_NGDP.json,match,16/16 points match,16
+s9,s9-fiscal-balance,Revenue excluding grants (IMF Africa REO),series n=16,16/16 equal,data/raw/imf/datamapper/imf_datamapper_GGRXG_GDP.json,match,16/16 points match,16
+s9,s9-fiscal-balance,Overall fiscal balance (IMF WEO),series n=16,16/16 equal,data/raw/imf/datamapper/imf_datamapper_GGXCNL_NGDP.json,match,16/16 points match,16
+s9,s9-growth-split,Real GDP growth (IMF),series n=16,16/16 equal,data/raw/imf/datamapper/imf_datamapper_NGDP_RPCH.json,match,16/16 points match,16
+s9,s9-growth-split,Non-oil real GDP growth (IMF),series n=16,16/16 equal,data/raw/imf/datamapper/imf_datamapper_NGDPXO_RPCH.json,match,16/16 points match,16
+s9,s9-rer-under-peg,Real effective exchange rate (IMF),series n=16,16/16 equal,data/raw/imf/datamapper/imf_datamapper_EREER.json,match,16/16 points match,16
+s9,s9-rer-under-peg,Nominal effective exchange rate (IMF),series n=16,16/16 equal,data/raw/imf/datamapper/imf_datamapper_ENEER.json,match,16/16 points match,16
+s9,s9-debt,Sub-Saharan Africa (IMF aggregate) series equals an IMF aggregate key,series,SSA,data/raw/imf/datamapper/imf_datamapper_GGXWDG_NGDP.json,match,,16
+s9,s9.md / charts,growth 2024 (IMF),6.5,6.5,data/raw/imf/datamapper/imf_datamapper_NGDP_RPCH.json,match,,1
+s9,s9.md / charts,non-oil growth 2024,3.0,3.0145,data/raw/imf/datamapper/imf_datamapper_NGDPXO_RPCH.json,match,,1
+s9,s9.md / charts,non-oil growth 2025,2.2,2.227439,data/raw/imf/datamapper/imf_datamapper_NGDPXO_RPCH.json,match,,1
+s9,s9.md / charts,debt 2019,80,79.5,data/raw/imf/datamapper/imf_datamapper_GGXWDG_NGDP.json,match,,1
+s9,s9.md / charts,debt 2024,136.1,136.1,data/raw/imf/datamapper/imf_datamapper_GGXWDG_NGDP.json,match,,1
+s9,s9.md / charts,CIV debt 2025,57.1,57.1,data/raw/imf/datamapper/imf_datamapper_GGXWDG_NGDP.json,match,,1
+s9,s9.md / charts,GHA debt 2025,48.8,48.8,data/raw/imf/datamapper/imf_datamapper_GGXWDG_NGDP.json,match,,1
+s9,s9.md / charts,MLI debt 2025,40.3,40.3,data/raw/imf/datamapper/imf_datamapper_GGXWDG_NGDP.json,match,,1
+s9,s9.md / charts,revenue 2023,19.7,19.716796,data/raw/imf/datamapper/imf_datamapper_GGRXG_GDP.json,match,,1
+s9,s9.md / charts,revenue 2025,20.3,20.314639,data/raw/imf/datamapper/imf_datamapper_GGRXG_GDP.json,match,,1
+s9,s9.md / charts,fiscal balance 2024,-13.7,-13.7,data/raw/imf/datamapper/imf_datamapper_GGXCNL_NGDP.json,match,,1
+s9,s9.md / charts,fiscal balance 2025,-6.4,-6.4,data/raw/imf/datamapper/imf_datamapper_GGXCNL_NGDP.json,match,,1
+s9,s9.md / charts,CA 2024,-11.5,-11.5,data/raw/imf/datamapper/imf_datamapper_BCA_NGDPD.json,match,,1
+s9,s9.md / charts,exports 2023 % GDP,22.8,22.806777,data/raw/imf/datamapper/imf_datamapper_BX_GDP.json,match,,1
+s9,s9.md / charts,exports 2025 % GDP,32.4,32.447871,data/raw/imf/datamapper/imf_datamapper_BX_GDP.json,match,,1
+s9,s9.md / charts,terms of trade 2022,93,93.064714,data/raw/imf/datamapper/imf_datamapper_TTT.json,match,,1
+s9,s9.md / charts,terms of trade 2025,121,120.595884,data/raw/imf/datamapper/imf_datamapper_TTT.json,match,,1
+s9,s9.md / charts,net FDI 2023,15.4,15.374233,data/raw/imf/datamapper/imf_datamapper_BFD_GDP.json,match,,1
+s9,s9.md / charts,net FDI 2025,3.3,3.310865,data/raw/imf/datamapper/imf_datamapper_BFD_GDP.json,match,,1
+s9,s9.md,Non-oil growth average 2015-2019,6.2,6.187052,data/raw/imf/datamapper/,match,,1
+s9,s9.md,Debt rise 2019-2025 (points),48,48.2,data/raw/imf/datamapper/,match,,1
+s9,s9-inflation-gap,Senegal minus euro area,series n=16,16/16 equal,data/raw/worldbank/wdi_FP.CPI.TOTL.ZG_2000-2025.json,match,16/16 points match,16
+s9,s9-inflation-gap,Côte d'Ivoire minus euro area,series n=16,16/16 equal,data/raw/worldbank/wdi_FP.CPI.TOTL.ZG_2000-2025.json,match,16/16 points match,16
+s9,s9-inflation-gap,Mali minus euro area,series n=16,16/16 equal,data/raw/worldbank/wdi_FP.CPI.TOTL.ZG_2000-2025.json,match,16/16 points match,16
+s9,s9.md,gap 2024,-1.5,-1.451995,data/raw/worldbank/wdi_FP.CPI.TOTL.ZG_2000-2025.json,match,,1
+s9,s9.md / home,gap 2025,-1.0,-1.00705,data/raw/worldbank/wdi_FP.CPI.TOTL.ZG_2000-2025.json,match,,1
+s9,s9.md,SEN WDI inflation 2025,1.5,1.459007,data/raw/worldbank/wdi_FP.CPI.TOTL.ZG_2000-2025.json,match,,1
+s9,s9.md,Euro area inflation 2025,2.5,2.466058,data/raw/worldbank/wdi_FP.CPI.TOTL.ZG_2000-2025.json,match,,1
+s9,s9-rer-under-peg,"bilateral vs euro area (chained WDI inflation, 2010 = 100)",series n=16,16/16 equal,data/raw/worldbank/wdi_FP.CPI.TOTL.ZG_2000-2025.json,match,16/16 points match,16
+s9,s9-rer-under-peg,bilateral vs France (WDI CPI indexes),series n=16,16/16 equal,data/raw/worldbank/wdi_FP.CPI.TOTL_2000-2025.json,match,16/16 points match,16
+s9,s9.md,RER vs euro area 2023,100.1,100.100669,data/raw/worldbank/wdi_FP.CPI.TOTL.ZG_2000-2025.json,match,,1
+s9,s9.md,RER vs euro area 2025,97.7,97.709453,data/raw/worldbank/wdi_FP.CPI.TOTL.ZG_2000-2025.json,match,,1
+s9,s9.md / home,change since 2023 %,-2.4,-2.388812,data/raw/worldbank/wdi_FP.CPI.TOTL.ZG_2000-2025.json,match,,1
+s9,s9.md,RER vs France 2025,106.5,106.548327,data/raw/worldbank/wdi_FP.CPI.TOTL.ZG_2000-2025.json,match,,1
+s9,s9.md,RER vs France change since 2022 %,0.3,0.338295,data/raw/worldbank/wdi_FP.CPI.TOTL.ZG_2000-2025.json,match,,1
+s9,s9-sector-shares,Manufacturing,series n=16,16/16 equal,data/raw/worldbank/wdi_NV.IND.MANF.ZS_2000-2025.json,match,16/16 points match,16
+s9,s9.md,Manufacturing 2015,17.0,17.043055,data/raw/worldbank/wdi_NV.IND.MANF.ZS_2000-2025.json,match,,1
+s9,s9.md,Manufacturing 2023,14.5,14.543505,data/raw/worldbank/wdi_NV.IND.MANF.ZS_2000-2025.json,match,,1
+s9,s9.md,Manufacturing 2025,13.2,13.20249,data/raw/worldbank/wdi_NV.IND.MANF.ZS_2000-2025.json,match,,1
+s9,s9-sector-shares,"Agriculture, forestry and fishing",series n=16,16/16 equal,data/raw/worldbank/wdi_NV.AGR.TOTL.ZS_2000-2025.json,match,16/16 points match,16
+s9,s9.md,"Agriculture, forestry and fishing 2015",14.3,14.282577,data/raw/worldbank/wdi_NV.AGR.TOTL.ZS_2000-2025.json,match,,1
+s9,s9.md,"Agriculture, forestry and fishing 2023",17.4,17.411251,data/raw/worldbank/wdi_NV.AGR.TOTL.ZS_2000-2025.json,match,,1
+s9,s9.md,"Agriculture, forestry and fishing 2025",17.1,17.083891,data/raw/worldbank/wdi_NV.AGR.TOTL.ZS_2000-2025.json,match,,1
+s9,s9-sector-shares,Services,series n=16,16/16 equal,data/raw/worldbank/wdi_NV.SRV.TOTL.ZS_2000-2025.json,match,16/16 points match,16
+s9,s9.md,Services 2023,49.6,49.586734,data/raw/worldbank/wdi_NV.SRV.TOTL.ZS_2000-2025.json,match,Services: the page quotes '49.6% to 46.3%' with no years right after a 2015-2023 comparison. These are 2023 and 2025; 2015 was 51.4% (chart note gives all three).,1
+s9,s9.md,Services 2025,46.3,46.330955,data/raw/worldbank/wdi_NV.SRV.TOTL.ZS_2000-2025.json,match,Services: the page quotes '49.6% to 46.3%' with no years right after a 2015-2023 comparison. These are 2023 and 2025; 2015 was 51.4% (chart note gives all three).,1
+s9,s9-export-mix,Crude oil (HS 2709),series n=7,7/7 equal,data/raw/baci (our aggregate) (2019-2024) + Comtrade 2025,match,"x labels: 2019, 2020, 2021, 2022, 2023, 2024, 2025 (Senegal's report) 7/7 points match",7
+s9,s9-export-mix,Petroleum gas (HS 2711),series n=7,7/7 equal,data/raw/baci (our aggregate) (2019-2024) + Comtrade 2025,match,"x labels: 2019, 2020, 2021, 2022, 2023, 2024, 2025 (Senegal's report) 7/7 points match",7
+s9,s9-export-mix,Refined petroleum products (HS 2710),series n=7,7/7 equal,data/raw/baci (our aggregate) (2019-2024) + Comtrade 2025,match,"x labels: 2019, 2020, 2021, 2022, 2023, 2024, 2025 (Senegal's report) 7/7 points match",7
+s9,s9-export-mix,Other fuels (rest of HS 27),series n=7,7/7 equal,data/raw/baci (our aggregate) (2019-2024) + Comtrade 2025,match,"x labels: 2019, 2020, 2021, 2022, 2023, 2024, 2025 (Senegal's report) 7/7 points match",7
+s9,s9-export-mix,Fish (HS 03),series n=7,7/7 equal,data/raw/baci (our aggregate) (2019-2024) + Comtrade 2025,match,"x labels: 2019, 2020, 2021, 2022, 2023, 2024, 2025 (Senegal's report) 7/7 points match",7
+s9,s9-export-mix,Gold and precious metals (HS 71),series n=7,7/7 equal,data/raw/baci (our aggregate) (2019-2024) + Comtrade 2025,match,"x labels: 2019, 2020, 2021, 2022, 2023, 2024, 2025 (Senegal's report) 7/7 points match",7
+s9,s9-export-mix,Everything else,series n=7,7/7 equal,data/raw/baci (our aggregate) (2019-2024) + Comtrade 2025,match,"x labels: 2019, 2020, 2021, 2022, 2023, 2024, 2025 (Senegal's report) 7/7 points match",7
+s9,s9.md / home,Crude+gas share 2023 BACI %,0.4,0.408511,data/raw/baci (our aggregate),match,,1
+s9,s9.md / home,Crude+gas share 2024 BACI %,13.6,13.618255,data/raw/baci (our aggregate),match,,1
+s9,s9.md / home,Crude+gas share 2025 Comtrade %,28.5,28.465533,Comtrade 2025,match,,1
+s9,s9.md,Comtrade 2025 total exports bn,10.0,9.973993,Comtrade 2025,match,,1
+s9,s9.md,BACI 2024 exports bn,6.83,6.827641,data/raw/baci (our aggregate),match,,1
+s9,s9.md,Comtrade 2024 exports bn,6.31,6.310483,Comtrade 2024,match,,1
+s9,s9.md / home,"Non-oil exports 2023 bn (Comtrade, total - 2709-2711)",4.2,4.181748,Comtrade,match,,1
+s9,s9.md / home,"Non-oil exports 2024 bn (Comtrade, total - 2709-2711)",4.3,4.256817,Comtrade,match,,1
+s9,s9.md / home,"Non-oil exports 2025 bn (Comtrade, total - 2709-2711)",5.7,5.674444,Comtrade,match,,1
+s9,s9.md,"Min share of HS 271113 (butane) in HS 2711, 2019-2024 %",98.7,98.71656,data/raw/baci (our aggregate),match,"{2019: np.float64(99.96), 2020: np.float64(98.72), 2021: np.float64(99.69), 2022: np.float64(99.73), 2023: np.float64(99.86), 2024: np.float64(99.98)}",1
+s9,s9-oil-destinations,"Crude oil (HS 2709), 2024",China=583.2352; Netherlands=86.5242; Spain=76.4075; United States=75.1467; Germany=51.6017; Italy=32.3808; Gibraltar=6.1607; Mali=5.2949; All others=1.8597,CHN=583.2; NLD=86.5; ESP=76.4; USA=75.1; DEU=51.6; ITA=32.4; GIB=6.2; MLI=5.3,data/raw/baci (our aggregate),info,,1
+s9,s9-oil-destinations,"Fish (HS 03), 2024",Côte d'Ivoire=100.855; Spain=68.1592; France=30.3649; Italy=28.4859; Guinea=25.6982; China=21.4507; All others=146.9828,CIV=100.9; ESP=68.2; FRA=30.4; ITA=28.5; GIN=25.7; CHN=21.5; KOR=16.9; MAR=15.8,data/raw/baci (our aggregate),info,,1
+s9,s9.md,Crude 2024 to China %,63.5,63.490965,data/raw/baci (our aggregate),match,,1
+s9,s9.md,Crude 2024 to Europe %,27.6,27.619206,data/raw/baci (our aggregate),match,,1
+s9,s9.md,Crude 2024 to SSA %,0.7,0.709293,data/raw/baci (our aggregate),match,,1
+s9,s9.md,Crude 2024 to NLD %,9.4,9.419019,data/raw/baci (our aggregate),match,,1
+s9,s9.md,Crude 2024 to ESP %,8.3,8.317715,data/raw/baci (our aggregate),match,,1
+s9,s9.md,Crude 2024 to ITA %,3.5,3.524969,data/raw/baci (our aggregate),match,,1
+s9,s9.md,Fish 2024 to Europe %,40.2,40.167923,data/raw/baci (our aggregate),match,,1
+s9,s9.md,Fish 2024 to SSA %,38.5,38.517103,data/raw/baci (our aggregate),match,,1
+s9,s9.md,Fish 2024 to CIV %,23.9,23.899482,data/raw/baci (our aggregate),match,,1
+s9,s9.md 9.1,"BCEAO volume shares: China 65.0, Italy 16.2, Netherlands 9.0, Spain 8.3",doc fact,"illiards exportations de pétrole brut sont en 2024 contre 296,1 milliards en 2023 et majoritairement destinées à la Chine, qui 506,4 milliards en 2022. absorbe 65,0% du volume exporté, suivie de l'Italie (16,2%), des Pay",data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf,match,text search in saved raw file,1
+s9,s9.md 9.1,"Box 3: Woodside, MODEC, Subsea7, more than 775 bn FCFA local spending",doc fact,"IB et traduisent la part croissante des revenus réinjectés dans l'économie nationale. A Sangomar, les partenaires Woodside, MODEC et Subsea7 totalisent plus de 775 milliards de francs CFA (≈ 1,28 milliard de dollars US, ",data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf,match,text search in saved raw file,1
+s9,s9.md 9.2,Box 3: about 864 bn FCFA local spending by Sangomar and GTA,doc fact,"puits de Grand Tortue Ahmeyim (GTA, 31 décembre), en fournit la première mesure pleinement observable. En effet, les projets Sangomar et GTA ont généré près de 864 milliards de francs CFA (≈ 1,43 milliard de dollars US, ",data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf,match,text search in saved raw file,1
+s9,s9.md 9.1,Local content law 2019 / stabilization and intergenerational fund,doc fact,"ternational en 2024 ……………...…………………………………………… 3 Encadré 2 : Améliorer la balance commerciale : Etude sur l'anacarde et le blé…………………………………………. 5 Encadré 3 : Le contenu local: le pétrole, un vecteur de souveraineté et de ",data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf,match,text search in saved raw file,1
+s9,s9.md 9.1,CR 19/28: oil found 2014 (SNE) and gas 2016 (GTA),doc fact,"2017, oil and gas reserves worth about 1 billion barrels of oil and 40 Trillion cubic feet (Tcf) of gas (most of it shared with Mauritania) were discovered. In 2014, substantial oil discoveries off the coast of Senegal s",data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf,match,text search in saved raw file,1
+s9,s9.md 9.1,CR 19/28: production expected to start in 2022,doc fact,"nt (2019-2021) will lead to an increase in the current account deficit, but this will be followed by a boost to exports as hydrocarbon production comes online (2022 onwards). Discoveries are important but will not lead t",data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf,match,text search in saved raw file,1
+s9,s9.md 9.1,"CR 19/28 Table 1: Woodside 35, FAR 15, Cairn 40, Petrosen 10 (Sangomar); BP 60, Kosmos 30, Petrosen 10 (GTA)",doc fact,erview of Recent Major Hydrocarbon Discoveries Expected Block Operator Partners Well / field Estimated reserves1 FID 2 SNE-1 well Oil : 530 mio barrels 2019H1 ●Woodside (35%) Gas: 1.3 Tcf Cairn Energy Sangomar Block ●FAR,data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf,match,text search in saved raw file,1
+s9,s9.md 9.2,"CR 19/28: about 1.5% of GDP over 25 years, around 3% at the 2030 peak",doc fact,"ll not lead to a major transformation of the economy, with hydrocarbons expected to make up not more than 5 percent of GDP. Fiscal revenues would average about 1.5 percent of GDP over a 25-year period and about 3 percent",data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf,match,text search in saved raw file,1
+s9,s9.md 9.1,CR 23/250 Annex IV: intergenerational fund at least 10% of revenue,doc fact,"ciation of the euro against third currencies (in particular, the US$) amid spillovers to the euro area from the war in Ukraine. The 2022 average REER was about 10 percent lower than during the five preceding years. Asses",data/raw/imf/country-reports/CR23-250_2023-07_senegal_program-request.pdf,match,text search in saved raw file,1
+s9,s9.md 9.1 / home,PR 25/282: end-2023 debt revised from 74.4% to 111.0% of GDP,doc fact,"rs, an international audit firm, conducted a comprehensive reconciliation exercise that led the authorities to revise the stock of central government debt from 74.4 percent to 111.0 percent of GDP at end-2023. At end-202",data/raw/imf/press/pr25282_2025-08-26_staff-visit-senegal.html,match,text search in saved raw file,1
+s9,s9.md 9.2,PR 25/282: central government debt 118.8% end-2024,doc fact,"of central government debt from 74.4 percent to 111.0 percent of GDP at end-2023. At end-2024, the revised debt statistics show central government debt reached 118.8 percent of GDP. The Court of Auditors' report confirme",data/raw/imf/press/pr25282_2025-08-26_staff-visit-senegal.html,match,text search in saved raw file,1
+s9,s9.md 9.2,PR 26/282: non-hydrocarbon growth rebounded to 4.7% y/y in Q1 2026,doc fact,"ion entered its first full year. Non-hydrocarbon GDP growth eased to 2.2 percent in 2025. In the first quarter of 2026, non-hydrocarbon GDP growth rebounded to 4.7 percent year-on-year, supported by strong private consum",data/raw/imf_country_reports/imf_pr26282_senegal_sla_ecf_2026-09-01.txt,match,text search in saved raw file,1
+s9,s9.md 9.2,"WB MPO: quote 'already at capacity, eases from its 2025 peak' (extracted text has no spaces)",doc fact,"rce: World Bank. Notes: See footnotes in table on the next page. 1 Macro Poverty Outlook / April 2026 Domestically,bankingsectorassetqualityremainsaconcern:the alreadyatcapacity,easesfromits2025peakandfiscalconsolida-non",data/raw/worldbank/docs/WB_MPO_Senegal_April2026.pdf,match,text search in saved raw file,1
+s9,s9.md 9.2,WB MPO: growth forecast to slow to 2.2 percent in 2026,doc fact,"e pres-sures. Key domestic risks encompass rainfall shocks to agricul-ture, lower-than-expected hydrocarbon production, unmet fiscal RealGDPgrowthisforecastedtoslowto2.2percentin2026and consolidation targets, investment ",data/raw/worldbank/docs/WB_MPO_Senegal_April2026.pdf,match,text search in saved raw file,1
+s9,s9.md 9.2 / limits,"WB MPO table: current account -19.8 (2023), -12.5 (2024), -5.5 (2025), -6.2 (2026)",doc fact,riculture 5.9 -3.0 7.0 5.5 5.6 5.8 Industry 5.2 18.7 16.7 3.1 3.9 4.4 Services 3.8 3.5 1.4 0.7 1.0 1.2 Inflation (consumer price index) 5.9 0.8 1.4 2.8 2.2 2.1 Current account balance (% of GDP) -19.8 -12.5 -5.5 -6.2 -5.,data/raw/worldbank/docs/WB_MPO_Senegal_April2026.pdf,match,text search in saved raw file,1
+s9,s9.md 9.2,WB MPO: 6.1% growth 2024,doc fact,"e. Significant Real GDP growth is estimated at 6.7 percent in 2025 (4.3 per-u r investment in the extractives sector led to the start cent per capita), up from 6.1 percent in 2024 (3.6 percent per o s of hydrocarbon prod",data/raw/worldbank/docs/WB_MPO_Senegal_April2026.pdf,match,text search in saved raw file,1
+s9,s9.md 9.2,BCEAO 2024: primary income balance (% of GDP),doc fact, 1-2-3 - Autres services ………………............................................................................................................. 22 I.3 - Compte de revenu primaire ………………......................................,data/raw/bceao/BCEAO_BOP_PEG_2024_Senegal.pdf,match,text search in saved raw file,1
+s9,s9.md 9.2 (ANSD),Sep 2024 crude exports 117.5 bn FCFA,doc fact,"ur la même période de 2023, soit une augmentation de 7,8%. Les principaux produits exportés, au cours du mois de septembre 2024, sont l'huile brute de pétrole (117,5 milliards de FCFA), l'or non monétaire (96,7 milliards",data/raw/ansd/bmsce_2024_09.pdf,match,text search in saved raw file,1
+s9,s9.md 9.2 (ANSD),"May 2025 LNG first recorded: 9,004 m FCFA, 35,721 t (also in s3)",doc fact,"271 227 521 138 480 208 840 712 500 852 150 50,81 185,14 19,60 AUTRES PRODUITS PETROLIERS 93 102 40 749 48 569 48 475 50 935 347 887 239 648 5,08 -45,29 -31,11 GAZ NATUREL LIQUEFIE 9 004 17 756 30 664 21 061 15 125 9 004",data/raw/ansd/bmsce_2026_05.pdf,match,text search in saved raw file,1
+s9,s9 WAEMU inflation,BCEAO bulletin Sep 2026 table 2.3.2.1 present,doc fact,.......................4.. I. ENVIRONNEMENT INTERNATIONAL…..........………….......................…..............................................6........... 1.1. Inflation et marché des matières premières……………………..........,data/raw/bceao/BCEAO_Bulletin_mensuel_statistiques_Septembre_2026.pdf,match,text search in saved raw file,1
+s9,s9.md 9.2 / limits,"CR 19/28 Table 3: hydrocarbon revenue 0.5% (2022), 0.9% (2023), 1.6% (2024-40 avg) of GDP",0.5 / 0.9 / 1.6,0.5 / 0.9 / 1.6 (visual read of scratch/r3_out/r3_cr1928_p12.png; table text is rotated),data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf,match,,1
+s9,s9.md / s9-what-to-watch (ANSD Sep 2026 bulletin),"Crude exports Jan-Sep 2026 = 4,287,538 t vs 3,789,963 t Jan-Sep 2025","4.29 Mt, +13.1%","found: 4.29 Mt, +13.1%",data/raw/ansd/bmsce_2026_09.pdf,match,,1
+s9,s9-monthly-ramp / s9-monthly-tonnes,Monthly ANSD series (45 months x 3 series x 2 charts),270 points,spot-checked only (see ANSD rows),data/raw/ansd/bmsce_*.pdf,not re-derived,"ANSD prints thousands with spaces, so a row of numbers cannot be split into values without a layout-aware parser. Key months and totals are checked separately.",270

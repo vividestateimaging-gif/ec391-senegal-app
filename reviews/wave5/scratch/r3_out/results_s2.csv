@@ -1,0 +1,767 @@
+section,where,item,shown,derived,raw_file,status,note,points
+s2,s2-gdp-levels,GDP current US$ bn,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s2,s2-gdp-levels,GDP PPP bn,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.PP.CD/API_NY.GDP.MKTP.PP.CD_DS2_en_csv_v2_1784.csv,match,21/21 points match,21
+s2,s2-gdp-levels / s2.md / home.md,GDP 2025 bn US$,37.0,37.006536,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,,1
+s2,s2-gdp-levels / s2.md,GDP PPP 2025 bn,103.4,103.429463,data/raw/wdi/NY.GDP.MKTP.PP.CD/API_NY.GDP.MKTP.PP.CD_DS2_en_csv_v2_1784.csv,match,,1
+s2,s2-gdp-levels / s2.md,GDP 2025 / 2005,3.4,3.36147,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,,1
+s2,s2-gdp-levels / s2.md,PPP / US$ 2025,2.8,2.794897,data/raw/wdi/NY.GDP.MKTP.PP.CD/API_NY.GDP.MKTP.PP.CD_DS2_en_csv_v2_1784.csv,match,,1
+s2,s2-gdp-levels note / s2.md,Years dollar GDP fell while real GDP grew (2006-2025),"2009, 2010, 2012, 2015","2009, 2010, 2012, 2015",data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,,1
+s2,s2-gdp-levels note / s2.md,...and in each the CFA franc lost value vs US$ (PA.NUS.FCRF up),all 4,"2009, 2010, 2012, 2015",data/raw/wdi/PA.NUS.FCRF/API_PA.NUS.FCRF_DS2_en_csv_v2_3350.csv,match,,1
+s2,s2-gdp-peers,Senegal GDP bn,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s2,s2-gdp-peers,Côte d'Ivoire GDP bn,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s2,s2-gdp-peers,Ghana GDP bn,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s2,s2-gdp-peers,Mali GDP bn,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s2,s2-gdp-peers,Benin GDP bn,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s2,s2-gdp-peers,Burkina Faso GDP bn,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s2,s2-gdp-peers,Guinea-Bissau GDP bn,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s2,s2-gdp-peers,Niger GDP bn,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s2,s2-gdp-peers,Togo GDP bn,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s2,s2-gdp-peers,Cabo Verde GDP bn,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s2,s2-gdp-peers,The Gambia GDP bn,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s2,s2-gdp-peers,Guinea GDP bn,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s2,s2-gdp-peers,Liberia GDP bn,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s2,s2-gdp-peers,Nigeria GDP bn,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s2,s2-gdp-peers,Sierra Leone GDP bn,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,21/21 points match,21
+s2,s2-gdp-peers / s2.md,SEN GDP 2025 vs CIV,37,37.090526,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,,1
+s2,s2-gdp-peers / s2.md,SEN GDP 2025 vs GHA,32,32.402213,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,,1
+s2,s2-gdp-peers / s2.md,SEN GDP 2025 vs MLI,1.2,1.230714,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,,1
+s2,s2-gdp-peers rank / home / s2.md,GDP size world 2024,109 of 200,109 of 200,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,,1
+s2,s2-gdp-peers rank / home / s2.md,GDP size SSA 2024,14 of 46,14 of 46,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,,1
+s2,s2-gdp-peers note,Economies with 2025 GDP,186,186,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,,1
+s2,s2-gdp-per-capita-usd,Senegal GDP pc,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-usd,Côte d'Ivoire GDP pc,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-usd,Ghana GDP pc,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-usd,Mali GDP pc,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-usd,Benin GDP pc,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-usd,Burkina Faso GDP pc,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-usd,Guinea-Bissau GDP pc,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-usd,Niger GDP pc,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-usd,Togo GDP pc,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-usd,Cabo Verde GDP pc,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-usd,The Gambia GDP pc,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-usd,Guinea GDP pc,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-usd,Liberia GDP pc,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-usd,Nigeria GDP pc,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-usd,Sierra Leone GDP pc,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-usd,Sub-Saharan Africa GDP pc,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-usd rank,GDP pc world 2024,168 of 200,168 of 200,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,,1
+s2,s2-gdp-per-capita-usd rank,GDP pc SSA 2024,20 of 46,20 of 46,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,,1
+s2,s2-gdp-per-capita-usd / s2.md / home.md,GDP pc 2025,1955,1954.711742,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,,1
+s2,s2-gdp-per-capita-usd / s2.md,SSA GDP pc 2025,1673,1673.070776,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,,1
+s2,s2-gdp-per-capita-usd / s2.md,Above SSA every year since,2023,2023,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,"years above: 2023,2024,2025",1
+s2,s2-gdp-per-capita-ppp,Senegal GDP pc PPP,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-ppp,Côte d'Ivoire GDP pc PPP,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-ppp,Ghana GDP pc PPP,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-ppp,Mali GDP pc PPP,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-ppp,Benin GDP pc PPP,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-ppp,Burkina Faso GDP pc PPP,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-ppp,Guinea-Bissau GDP pc PPP,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-ppp,Niger GDP pc PPP,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-ppp,Togo GDP pc PPP,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-ppp,Cabo Verde GDP pc PPP,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-ppp,The Gambia GDP pc PPP,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-ppp,Guinea GDP pc PPP,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-ppp,Liberia GDP pc PPP,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-ppp,Nigeria GDP pc PPP,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-ppp,Sierra Leone GDP pc PPP,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-ppp,Sub-Saharan Africa GDP pc PPP,series n=21,21/21 equal,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,21/21 points match,21
+s2,s2-gdp-per-capita-ppp rank / home / s2.md,GDP pc PPP world 2024,160 of 195,160 of 195,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,,1
+s2,s2-gdp-per-capita-ppp rank / home / s2.md,GDP pc PPP SSA 2024,20 of 46,20 of 46,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,,1
+s2,s2-gdp-per-capita-ppp / s2.md / home.md,GDP pc PPP 2025,5463,5463.218286,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,,1
+s2,s2-gdp-per-capita-ppp / s2.md,SEN/SSA PPP pc 2025 %,94,94.421416,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,,1
+s2,s2-gdp-per-capita-ppp / s2.md,"Above Mali, below CIV and GHA (2025)",yes,True,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,,1
+s2,s2-gdp-per-capita-ppp note,Economies with 2025 PPP pc,185,185,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,,1
+s2,s2-gdp-per-capita-ppp note / takeaways,Economies with 2024 but no 2025 value,10,10,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,"ABW,AFG,ARE,BHS,BMU,CUW,CYM,FRO,LBN,TCA",1
+s2,s2-gdp-per-capita-ppp note / takeaways,...of which richer than SEN (2024),9,9,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,,1
+s2,s2-real-growth,Senegal growth,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,21/21 points match,21
+s2,s2-real-growth,Côte d'Ivoire growth,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,21/21 points match,21
+s2,s2-real-growth,Ghana growth,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,21/21 points match,21
+s2,s2-real-growth,Mali growth,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,21/21 points match,21
+s2,s2-real-growth,Benin growth,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,21/21 points match,21
+s2,s2-real-growth,Burkina Faso growth,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,21/21 points match,21
+s2,s2-real-growth,Guinea-Bissau growth,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,21/21 points match,21
+s2,s2-real-growth,Niger growth,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,21/21 points match,21
+s2,s2-real-growth,Togo growth,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,21/21 points match,21
+s2,s2-real-growth,Cabo Verde growth,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,21/21 points match,21
+s2,s2-real-growth,The Gambia growth,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,21/21 points match,21
+s2,s2-real-growth,Guinea growth,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,21/21 points match,21
+s2,s2-real-growth,Liberia growth,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,21/21 points match,21
+s2,s2-real-growth,Nigeria growth,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,21/21 points match,21
+s2,s2-real-growth,Sierra Leone growth,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,21/21 points match,21
+s2,s2-real-growth,Sub-Saharan Africa growth,series n=21,21/21 equal,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,21/21 points match,21
+s2,s2-real-growth / home / s2.md,SEN avg growth 2005-2025,4.4,4.436331,data/raw/wdi/NY.GDP.MKTP.KD/API_NY.GDP.MKTP.KD_DS2_en_csv_v2_64.csv,match,,1
+s2,s2-real-growth / home / s2.md,SSA avg growth 2005-2025,3.5,3.536416,data/raw/wdi/NY.GDP.MKTP.KD/API_NY.GDP.MKTP.KD_DS2_en_csv_v2_64.csv,match,,1
+s2,s2-real-growth / s2.md,SEN 2005-2015,3.5,3.522867,data/raw/wdi/NY.GDP.MKTP.KD/API_NY.GDP.MKTP.KD_DS2_en_csv_v2_64.csv,match,,1
+s2,s2-real-growth / s2.md,SEN 2015-2025,5.4,5.357856,data/raw/wdi/NY.GDP.MKTP.KD/API_NY.GDP.MKTP.KD_DS2_en_csv_v2_64.csv,match,,1
+s2,s2-real-growth / home / s2.md,SEN per person 2005-2025,1.7,1.746947,data/raw/wdi/NY.GDP.PCAP.KD/API_NY.GDP.PCAP.KD_DS2_en_csv_v2_4863.csv,match,,1
+s2,s2-real-growth / s2.md,SEN population growth 2005-2025 (~2.6),2.6,2.643209,data/raw/wdi/SP.POP.TOTL/API_SP.POP.TOTL_DS2_en_csv_v2_5254.csv,match,,1
+s2,s2-real-growth rank / home,Avg growth world,45 of 183,45 of 183,data/raw/wdi/NY.GDP.MKTP.KD/API_NY.GDP.MKTP.KD_DS2_en_csv_v2_64.csv,match,,1
+s2,s2-real-growth rank / home,Avg growth SSA,17 of 46,17 of 46,data/raw/wdi/NY.GDP.MKTP.KD/API_NY.GDP.MKTP.KD_DS2_en_csv_v2_64.csv,match,,1
+s2,s2-macro-ranks / s2.md,Avg pc growth world,89 of 183,89 of 183,data/raw/wdi/NY.GDP.PCAP.KD/API_NY.GDP.PCAP.KD_DS2_en_csv_v2_4863.csv,match,,1
+s2,s2-macro-ranks / s2.md,Avg pc growth SSA,21 of 46,21 of 46,data/raw/wdi/NY.GDP.PCAP.KD/API_NY.GDP.PCAP.KD_DS2_en_csv_v2_4863.csv,match,,1
+s2,s2-macro-ranks,"GDP, billions of current US$ SEN 2024",32.2,32.169996,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,,1
+s2,s2-macro-ranks,"GDP, billions of current US$ SSA 2024",1989.9,1989.931102,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,,1
+s2,s2-macro-ranks,"GDP, billions of current US$ world rank",109 of 200,109 of 200,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,,1
+s2,s2-macro-ranks,"GDP, billions of current US$ SSA rank",14 of 46,14 of 46,data/raw/wdi/NY.GDP.MKTP.CD/API_NY.GDP.MKTP.CD_DS2_en_csv_v2_512.csv,match,,1
+s2,s2-macro-ranks,"GDP, PPP, billions of current international $ SEN 2024",94.3,94.309112,data/raw/wdi/NY.GDP.MKTP.PP.CD/API_NY.GDP.MKTP.PP.CD_DS2_en_csv_v2_1784.csv,match,,1
+s2,s2-macro-ranks,"GDP, PPP, billions of current international $ SSA 2024",7127.9,7127.86845,data/raw/wdi/NY.GDP.MKTP.PP.CD/API_NY.GDP.MKTP.PP.CD_DS2_en_csv_v2_1784.csv,match,,1
+s2,s2-macro-ranks,"GDP, PPP, billions of current international $ world rank",102 of 195,102 of 195,data/raw/wdi/NY.GDP.MKTP.PP.CD/API_NY.GDP.MKTP.PP.CD_DS2_en_csv_v2_1784.csv,match,,1
+s2,s2-macro-ranks,"GDP, PPP, billions of current international $ SSA rank",14 of 46,14 of 46,data/raw/wdi/NY.GDP.MKTP.PP.CD/API_NY.GDP.MKTP.PP.CD_DS2_en_csv_v2_1784.csv,match,,1
+s2,s2-macro-ranks,"GDP per capita, current US$ SEN 2024",1739.0,1738.732238,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,,1
+s2,s2-macro-ranks,"GDP per capita, current US$ SSA 2024",1543.0,1542.658443,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,,1
+s2,s2-macro-ranks,"GDP per capita, current US$ world rank",168 of 200,168 of 200,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,,1
+s2,s2-macro-ranks,"GDP per capita, current US$ SSA rank",20 of 46,20 of 46,data/raw/wdi/NY.GDP.PCAP.CD/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_1529.csv,match,,1
+s2,s2-macro-ranks,"GDP per capita, PPP, current international $ SEN 2024",5097.0,5097.243188,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,,1
+s2,s2-macro-ranks,"GDP per capita, PPP, current international $ SSA 2024",5526.0,5525.75234,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,,1
+s2,s2-macro-ranks,"GDP per capita, PPP, current international $ world rank",160 of 195,160 of 195,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,,1
+s2,s2-macro-ranks,"GDP per capita, PPP, current international $ SSA rank",20 of 46,20 of 46,data/raw/wdi/NY.GDP.PCAP.PP.CD/API_NY.GDP.PCAP.PP.CD_DS2_en_csv_v2_1247.csv,match,,1
+s2,s2-macro-ranks,avg growth SEN,4.4,4.436331,data/raw/wdi/NY.GDP.MKTP.KD/API_NY.GDP.MKTP.KD_DS2_en_csv_v2_64.csv,match,,1
+s2,s2-macro-ranks,avg growth SSA,3.5,3.536416,data/raw/wdi/NY.GDP.MKTP.KD/API_NY.GDP.MKTP.KD_DS2_en_csv_v2_64.csv,match,,1
+s2,s2-macro-ranks,avg pc growth SEN,1.7,1.746947,data/raw/wdi/NY.GDP.PCAP.KD/API_NY.GDP.PCAP.KD_DS2_en_csv_v2_4863.csv,match,,1
+s2,s2-macro-ranks,avg pc growth SSA,0.8,0.837163,data/raw/wdi/NY.GDP.PCAP.KD/API_NY.GDP.PCAP.KD_DS2_en_csv_v2_4863.csv,match,,1
+s2,s2-macro-ranks / s2.md,growth 2025 SEN,6.7,6.682277,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,,1
+s2,s2-macro-ranks,growth 2025 SSA,4.1,4.139281,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,,1
+s2,s2-macro-ranks / s2.md,growth 2025 world rank,20 of 186,20 of 186,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,,1
+s2,s2-macro-ranks / s2.md,growth 2025 SSA rank,7 of 46,7 of 46,data/raw/wdi/NY.GDP.MKTP.KD.ZG/API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_207871.csv,match,,1
+s2,s2-poverty-300,Senegal $3.00,series n=5,5/5 equal,data/raw/wdi/SI.POV.DDAY/API_SI.POV.DDAY_DS2_en_csv_v2_1487.csv,match,5/5 points match,5
+s2,s2-poverty-300,Côte d'Ivoire $3.00,series n=5,5/5 equal,data/raw/wdi/SI.POV.DDAY/API_SI.POV.DDAY_DS2_en_csv_v2_1487.csv,match,5/5 points match,5
+s2,s2-poverty-300,Ghana $3.00,series n=3,3/3 equal,data/raw/wdi/SI.POV.DDAY/API_SI.POV.DDAY_DS2_en_csv_v2_1487.csv,match,3/3 points match,3
+s2,s2-poverty-300,Mali $3.00,series n=5,5/5 equal,data/raw/wdi/SI.POV.DDAY/API_SI.POV.DDAY_DS2_en_csv_v2_1487.csv,match,5/5 points match,5
+s2,s2-poverty-300,Sub-Saharan Africa (World Bank regional estimate) $3.00,series n=25,25/25 equal,data/raw/wdi/SI.POV.DDAY/API_SI.POV.DDAY_DS2_en_csv_v2_1487.csv,match,25/25 points match,25
+s2,s2-poverty-300 rank / home,$3.00 world,114 of 151,114 of 151,data/raw/wdi/SI.POV.DDAY/API_SI.POV.DDAY_DS2_en_csv_v2_1487.csv,match,,1
+s2,s2-poverty-300 rank / home,$3.00 SSA,11 of 44,11 of 44,data/raw/wdi/SI.POV.DDAY/API_SI.POV.DDAY_DS2_en_csv_v2_1487.csv,match,,1
+s2,s2-poverty-300 / home / s2.md,SSA $3.00 2021,46.2,46.2,data/raw/wdi/SI.POV.DDAY/API_SI.POV.DDAY_DS2_en_csv_v2_1487.csv,match,,1
+s2,s2-poverty-215,Archive v202504 series label (as returned by the API),$2.15 (2017 PPP),Poverty headcount ratio at $1.90 a day (2011 PPP) (% of population),data/raw/wdi_archive/SI.POV.DDAY_v202504_all.json,info,The archive JSON labels the series '$1.90 a day (2011 PPP)'. Values are checked against PIP below.,1
+s2,s2-poverty-215,Senegal $2.15 (archive 202504),series n=5,5/5 equal,data/raw/wdi_archive/SI.POV.DDAY_v202504_all.json,match,5/5 points match,5
+s2,s2-poverty-215,Côte d'Ivoire $2.15 (archive 202504),series n=5,5/5 equal,data/raw/wdi_archive/SI.POV.DDAY_v202504_all.json,match,5/5 points match,5
+s2,s2-poverty-215,Ghana $2.15 (archive 202504),series n=3,3/3 equal,data/raw/wdi_archive/SI.POV.DDAY_v202504_all.json,match,3/3 points match,3
+s2,s2-poverty-215,Mali $2.15 (archive 202504),series n=5,5/5 equal,data/raw/wdi_archive/SI.POV.DDAY_v202504_all.json,match,5/5 points match,5
+s2,s2-poverty-215,Sub-Saharan Africa (World Bank regional estimate) $2.15 (archive 202504),series n=20,20/20 equal,data/raw/wdi_archive/SI.POV.DDAY_v202504_all.json,match,20/20 points match,20
+s2,s2-poverty-215 rank / home,$2.15 world,102 of 140,102 of 140,data/raw/wdi_archive/SI.POV.DDAY_v202504_all.json,match,,1
+s2,s2-poverty-215 rank / home,$2.15 SSA,7 of 40,7 of 40,data/raw/wdi_archive/SI.POV.DDAY_v202504_all.json,match,,1
+s2,s2-poverty-215 / home,SSA $2.15 2019,36.7,36.7,archive,match,,1
+s2,s2-poverty-215,SSA archive last year,2019,2019,archive,match,,1
+s2,s2.md / s2-poverty-215,SEN $2.15 2011,41.0,41.0,archive,match,,1
+s2,s2.md / s2-poverty-215,SEN $2.15 2018,9.2,9.2,archive,match,,1
+s2,s2.md / s2-poverty-215,SEN $2.15 2021,9.9,9.9,archive,match,,1
+s2,s2.md / s2-poverty-300 / home,SEN $3.00 2011,53.3,53.3,data/raw/wdi/SI.POV.DDAY/API_SI.POV.DDAY_DS2_en_csv_v2_1487.csv,match,,1
+s2,s2.md / s2-poverty-300 / home,SEN $3.00 2018,19.1,19.1,data/raw/wdi/SI.POV.DDAY/API_SI.POV.DDAY_DS2_en_csv_v2_1487.csv,match,,1
+s2,s2.md / s2-poverty-300 / home,SEN $3.00 2021,17.9,17.9,data/raw/wdi/SI.POV.DDAY/API_SI.POV.DDAY_DS2_en_csv_v2_1487.csv,match,,1
+s2,s2-poverty-300 (cross-check),PIP raw file columns,,"region_name,region_code,country_name,country_code,reporting_year,reporting_level,survey_acronym,survey_coverage,survey_year,welfare_type,survey_comparability,comparable_spell",data/raw/pip/pip_SEN_all_years_povline3_ppp2021.csv,info,,1
+s2,s2-gini,Senegal Gini,series n=5,5/5 equal,data/raw/wdi/SI.POV.GINI/API_SI.POV.GINI_DS2_en_csv_v2_1424.csv,match,5/5 points match,5
+s2,s2-gini,Côte d'Ivoire Gini,series n=5,5/5 equal,data/raw/wdi/SI.POV.GINI/API_SI.POV.GINI_DS2_en_csv_v2_1424.csv,match,5/5 points match,5
+s2,s2-gini,Ghana Gini,series n=3,3/3 equal,data/raw/wdi/SI.POV.GINI/API_SI.POV.GINI_DS2_en_csv_v2_1424.csv,match,3/3 points match,3
+s2,s2-gini,Mali Gini,series n=5,5/5 equal,data/raw/wdi/SI.POV.GINI/API_SI.POV.GINI_DS2_en_csv_v2_1424.csv,match,5/5 points match,5
+s2,s2-gini rank / home,Gini world,90 of 151,90 of 151,data/raw/wdi/SI.POV.GINI/API_SI.POV.GINI_DS2_en_csv_v2_1424.csv,match,,1
+s2,s2-gini rank / home,Gini SSA,14 of 44,14 of 44,data/raw/wdi/SI.POV.GINI/API_SI.POV.GINI_DS2_en_csv_v2_1424.csv,match,,1
+s2,s2-gini / home / s2.md,"SSA median Gini (44 economies, survey 2015+)",38.4,38.35,data/raw/wdi/SI.POV.GINI/API_SI.POV.GINI_DS2_en_csv_v2_1424.csv,match,,1
+s2,s2.md,Gini 2018,38.3,38.3,data/raw/wdi/SI.POV.GINI/API_SI.POV.GINI_DS2_en_csv_v2_1424.csv,match,,1
+s2,s2-bready-topics Pillar 1: Regulatory Framework,SEN score,67.4,67.422805,data/raw/wdi/IC.BRE.P1.RF/API_IC.BRE.P1.RF_DS2_en_csv_v2_22412.csv,match,,1
+s2,s2-bready-topics Pillar 1: Regulatory Framework,SSA avg (27),60.4,60.353024,data/raw/wdi/IC.BRE.P1.RF/API_IC.BRE.P1.RF_DS2_en_csv_v2_22412.csv,match,n SSA covered=27,1
+s2,s2-bready-topics Pillar 1: Regulatory Framework,All-economy avg,66.3,66.291984,data/raw/wdi/IC.BRE.P1.RF/API_IC.BRE.P1.RF_DS2_en_csv_v2_22412.csv,match,n=100,1
+s2,s2-bready-topics Pillar 1: Regulatory Framework,global rank,48 of 100,48 of 100,data/raw/wdi/IC.BRE.P1.RF/API_IC.BRE.P1.RF_DS2_en_csv_v2_22412.csv,match,,1
+s2,s2-bready-topics Pillar 1: Regulatory Framework,SSA rank,5 of 27,5 of 27,data/raw/wdi/IC.BRE.P1.RF/API_IC.BRE.P1.RF_DS2_en_csv_v2_22412.csv,match,,1
+s2,s2-bready-topics Pillar 1: Regulatory Framework,CIV score,68.5,68.459987,data/raw/wdi/IC.BRE.P1.RF/API_IC.BRE.P1.RF_DS2_en_csv_v2_22412.csv,match,,1
+s2,s2-bready-topics Pillar 1: Regulatory Framework,GHA score,68.9,68.87706,data/raw/wdi/IC.BRE.P1.RF/API_IC.BRE.P1.RF_DS2_en_csv_v2_22412.csv,match,,1
+s2,s2-bready-topics Pillar 1: Regulatory Framework,MLI score,66.0,65.991712,data/raw/wdi/IC.BRE.P1.RF/API_IC.BRE.P1.RF_DS2_en_csv_v2_22412.csv,match,,1
+s2,s2-bready-topics Pillar 2: Public Services,SEN score,44.0,44.000776,data/raw/wdi/IC.BRE.P2.PS/API_IC.BRE.P2.PS_DS2_en_csv_v2_60019.csv,match,,1
+s2,s2-bready-topics Pillar 2: Public Services,SSA avg (27),38.9,38.923534,data/raw/wdi/IC.BRE.P2.PS/API_IC.BRE.P2.PS_DS2_en_csv_v2_60019.csv,match,n SSA covered=27,1
+s2,s2-bready-topics Pillar 2: Public Services,All-economy avg,53.8,53.824806,data/raw/wdi/IC.BRE.P2.PS/API_IC.BRE.P2.PS_DS2_en_csv_v2_60019.csv,match,n=100,1
+s2,s2-bready-topics Pillar 2: Public Services,global rank,70 of 100,70 of 100,data/raw/wdi/IC.BRE.P2.PS/API_IC.BRE.P2.PS_DS2_en_csv_v2_60019.csv,match,,1
+s2,s2-bready-topics Pillar 2: Public Services,SSA rank,10 of 27,10 of 27,data/raw/wdi/IC.BRE.P2.PS/API_IC.BRE.P2.PS_DS2_en_csv_v2_60019.csv,match,,1
+s2,s2-bready-topics Pillar 2: Public Services,CIV score,46.9,46.942939,data/raw/wdi/IC.BRE.P2.PS/API_IC.BRE.P2.PS_DS2_en_csv_v2_60019.csv,match,,1
+s2,s2-bready-topics Pillar 2: Public Services,GHA score,50.0,49.993501,data/raw/wdi/IC.BRE.P2.PS/API_IC.BRE.P2.PS_DS2_en_csv_v2_60019.csv,match,,1
+s2,s2-bready-topics Pillar 2: Public Services,MLI score,35.4,35.400911,data/raw/wdi/IC.BRE.P2.PS/API_IC.BRE.P2.PS_DS2_en_csv_v2_60019.csv,match,,1
+s2,s2-bready-topics Pillar 3: Operational Efficiency,SEN score,56.7,56.735819,data/raw/wdi/IC.BRE.P3.OE/API_IC.BRE.P3.OE_DS2_en_csv_v2_57495.csv,match,,1
+s2,s2-bready-topics Pillar 3: Operational Efficiency,SSA avg (27),51.7,51.72824,data/raw/wdi/IC.BRE.P3.OE/API_IC.BRE.P3.OE_DS2_en_csv_v2_57495.csv,match,n SSA covered=27,1
+s2,s2-bready-topics Pillar 3: Operational Efficiency,All-economy avg,59.9,59.876877,data/raw/wdi/IC.BRE.P3.OE/API_IC.BRE.P3.OE_DS2_en_csv_v2_57495.csv,match,n=100,1
+s2,s2-bready-topics Pillar 3: Operational Efficiency,global rank,61 of 100,61 of 100,data/raw/wdi/IC.BRE.P3.OE/API_IC.BRE.P3.OE_DS2_en_csv_v2_57495.csv,match,,1
+s2,s2-bready-topics Pillar 3: Operational Efficiency,SSA rank,7 of 27,7 of 27,data/raw/wdi/IC.BRE.P3.OE/API_IC.BRE.P3.OE_DS2_en_csv_v2_57495.csv,match,,1
+s2,s2-bready-topics Pillar 3: Operational Efficiency,CIV score,47.9,47.897426,data/raw/wdi/IC.BRE.P3.OE/API_IC.BRE.P3.OE_DS2_en_csv_v2_57495.csv,match,,1
+s2,s2-bready-topics Pillar 3: Operational Efficiency,GHA score,51.7,51.725476,data/raw/wdi/IC.BRE.P3.OE/API_IC.BRE.P3.OE_DS2_en_csv_v2_57495.csv,match,,1
+s2,s2-bready-topics Pillar 3: Operational Efficiency,MLI score,47.5,47.513488,data/raw/wdi/IC.BRE.P3.OE/API_IC.BRE.P3.OE_DS2_en_csv_v2_57495.csv,match,,1
+s2,s2-bready-topics Topic: Business Entry,SEN score,58.6,58.557787,data/raw/wdi/IC.BRE.BE.OS/API_IC.BRE.BE.OS_DS2_en_csv_v2_7838.csv,match,,1
+s2,s2-bready-topics Topic: Business Entry,SSA avg (27),60.9,60.856727,data/raw/wdi/IC.BRE.BE.OS/API_IC.BRE.BE.OS_DS2_en_csv_v2_7838.csv,match,n SSA covered=27,1
+s2,s2-bready-topics Topic: Business Entry,All-economy avg,71.8,71.829557,data/raw/wdi/IC.BRE.BE.OS/API_IC.BRE.BE.OS_DS2_en_csv_v2_7838.csv,match,n=100,1
+s2,s2-bready-topics Topic: Business Entry,global rank,77 of 100,77 of 100,data/raw/wdi/IC.BRE.BE.OS/API_IC.BRE.BE.OS_DS2_en_csv_v2_7838.csv,match,,1
+s2,s2-bready-topics Topic: Business Entry,SSA rank,14 of 27,14 of 27,data/raw/wdi/IC.BRE.BE.OS/API_IC.BRE.BE.OS_DS2_en_csv_v2_7838.csv,match,,1
+s2,s2-bready-topics Topic: Business Entry,CIV score,69.7,69.694635,data/raw/wdi/IC.BRE.BE.OS/API_IC.BRE.BE.OS_DS2_en_csv_v2_7838.csv,match,,1
+s2,s2-bready-topics Topic: Business Entry,GHA score,69.2,69.206754,data/raw/wdi/IC.BRE.BE.OS/API_IC.BRE.BE.OS_DS2_en_csv_v2_7838.csv,match,,1
+s2,s2-bready-topics Topic: Business Entry,MLI score,41.5,41.487198,data/raw/wdi/IC.BRE.BE.OS/API_IC.BRE.BE.OS_DS2_en_csv_v2_7838.csv,match,,1
+s2,s2-bready-topics Topic: Business Location,SEN score,49.1,49.1302,data/raw/wdi/IC.BRE.BL.OS/API_IC.BRE.BL.OS_DS2_en_csv_v2_35450.csv,match,,1
+s2,s2-bready-topics Topic: Business Location,SSA avg (27),48.7,48.662871,data/raw/wdi/IC.BRE.BL.OS/API_IC.BRE.BL.OS_DS2_en_csv_v2_35450.csv,match,n SSA covered=27,1
+s2,s2-bready-topics Topic: Business Location,All-economy avg,59.6,59.555494,data/raw/wdi/IC.BRE.BL.OS/API_IC.BRE.BL.OS_DS2_en_csv_v2_35450.csv,match,n=100,1
+s2,s2-bready-topics Topic: Business Location,global rank,74 of 100,74 of 100,data/raw/wdi/IC.BRE.BL.OS/API_IC.BRE.BL.OS_DS2_en_csv_v2_35450.csv,match,,1
+s2,s2-bready-topics Topic: Business Location,SSA rank,11 of 27,11 of 27,data/raw/wdi/IC.BRE.BL.OS/API_IC.BRE.BL.OS_DS2_en_csv_v2_35450.csv,match,,1
+s2,s2-bready-topics Topic: Business Location,CIV score,45.2,45.224447,data/raw/wdi/IC.BRE.BL.OS/API_IC.BRE.BL.OS_DS2_en_csv_v2_35450.csv,match,,1
+s2,s2-bready-topics Topic: Business Location,GHA score,58.7,58.734655,data/raw/wdi/IC.BRE.BL.OS/API_IC.BRE.BL.OS_DS2_en_csv_v2_35450.csv,match,,1
+s2,s2-bready-topics Topic: Business Location,MLI score,48.6,48.55701,data/raw/wdi/IC.BRE.BL.OS/API_IC.BRE.BL.OS_DS2_en_csv_v2_35450.csv,match,,1
+s2,s2-bready-topics Topic: Utility Services,SEN score,64.3,64.253756,data/raw/wdi/IC.BRE.US.OS/API_IC.BRE.US.OS_DS2_en_csv_v2_62558.csv,match,,1
+s2,s2-bready-topics Topic: Utility Services,SSA avg (27),56.6,56.557967,data/raw/wdi/IC.BRE.US.OS/API_IC.BRE.US.OS_DS2_en_csv_v2_62558.csv,match,n SSA covered=27,1
+s2,s2-bready-topics Topic: Utility Services,All-economy avg,70.5,70.523108,data/raw/wdi/IC.BRE.US.OS/API_IC.BRE.US.OS_DS2_en_csv_v2_62558.csv,match,n=100,1
+s2,s2-bready-topics Topic: Utility Services,global rank,67 of 100,67 of 100,data/raw/wdi/IC.BRE.US.OS/API_IC.BRE.US.OS_DS2_en_csv_v2_62558.csv,match,,1
+s2,s2-bready-topics Topic: Utility Services,SSA rank,8 of 27,8 of 27,data/raw/wdi/IC.BRE.US.OS/API_IC.BRE.US.OS_DS2_en_csv_v2_62558.csv,match,,1
+s2,s2-bready-topics Topic: Utility Services,CIV score,65.7,65.741534,data/raw/wdi/IC.BRE.US.OS/API_IC.BRE.US.OS_DS2_en_csv_v2_62558.csv,match,,1
+s2,s2-bready-topics Topic: Utility Services,GHA score,65.2,65.217195,data/raw/wdi/IC.BRE.US.OS/API_IC.BRE.US.OS_DS2_en_csv_v2_62558.csv,match,,1
+s2,s2-bready-topics Topic: Utility Services,MLI score,62.4,62.38394,data/raw/wdi/IC.BRE.US.OS/API_IC.BRE.US.OS_DS2_en_csv_v2_62558.csv,match,,1
+s2,s2-bready-topics Topic: Labor,SEN score,70.9,70.889838,data/raw/wdi/IC.BRE.LB.OS/API_IC.BRE.LB.OS_DS2_en_csv_v2_62546.csv,match,,1
+s2,s2-bready-topics Topic: Labor,SSA avg (27),61.5,61.523112,data/raw/wdi/IC.BRE.LB.OS/API_IC.BRE.LB.OS_DS2_en_csv_v2_62546.csv,match,n SSA covered=27,1
+s2,s2-bready-topics Topic: Labor,All-economy avg,65.2,65.244574,data/raw/wdi/IC.BRE.LB.OS/API_IC.BRE.LB.OS_DS2_en_csv_v2_62546.csv,match,n=100,1
+s2,s2-bready-topics Topic: Labor,global rank,22 of 100,22 of 100,data/raw/wdi/IC.BRE.LB.OS/API_IC.BRE.LB.OS_DS2_en_csv_v2_62546.csv,match,,1
+s2,s2-bready-topics Topic: Labor,SSA rank,4 of 27,4 of 27,data/raw/wdi/IC.BRE.LB.OS/API_IC.BRE.LB.OS_DS2_en_csv_v2_62546.csv,match,,1
+s2,s2-bready-topics Topic: Labor,CIV score,70.8,70.7741,data/raw/wdi/IC.BRE.LB.OS/API_IC.BRE.LB.OS_DS2_en_csv_v2_62546.csv,match,,1
+s2,s2-bready-topics Topic: Labor,GHA score,71.5,71.466446,data/raw/wdi/IC.BRE.LB.OS/API_IC.BRE.LB.OS_DS2_en_csv_v2_62546.csv,match,,1
+s2,s2-bready-topics Topic: Labor,MLI score,57.0,57.017345,data/raw/wdi/IC.BRE.LB.OS/API_IC.BRE.LB.OS_DS2_en_csv_v2_62546.csv,match,,1
+s2,s2-bready-topics Topic: Financial Services,SEN score,65.8,65.817818,data/raw/wdi/IC.BRE.FS.OS/API_IC.BRE.FS.OS_DS2_en_csv_v2_13007.csv,match,,1
+s2,s2-bready-topics Topic: Financial Services,SSA avg (27),58.5,58.512387,data/raw/wdi/IC.BRE.FS.OS/API_IC.BRE.FS.OS_DS2_en_csv_v2_13007.csv,match,n SSA covered=27,1
+s2,s2-bready-topics Topic: Financial Services,All-economy avg,69.0,68.961897,data/raw/wdi/IC.BRE.FS.OS/API_IC.BRE.FS.OS_DS2_en_csv_v2_13007.csv,match,n=100,1
+s2,s2-bready-topics Topic: Financial Services,global rank,69 of 100,69 of 100,data/raw/wdi/IC.BRE.FS.OS/API_IC.BRE.FS.OS_DS2_en_csv_v2_13007.csv,match,,1
+s2,s2-bready-topics Topic: Financial Services,SSA rank,9 of 27,9 of 27,data/raw/wdi/IC.BRE.FS.OS/API_IC.BRE.FS.OS_DS2_en_csv_v2_13007.csv,match,,1
+s2,s2-bready-topics Topic: Financial Services,CIV score,56.2,56.20916,data/raw/wdi/IC.BRE.FS.OS/API_IC.BRE.FS.OS_DS2_en_csv_v2_13007.csv,match,,1
+s2,s2-bready-topics Topic: Financial Services,GHA score,72.0,72.019667,data/raw/wdi/IC.BRE.FS.OS/API_IC.BRE.FS.OS_DS2_en_csv_v2_13007.csv,match,,1
+s2,s2-bready-topics Topic: Financial Services,MLI score,60.1,60.081492,data/raw/wdi/IC.BRE.FS.OS/API_IC.BRE.FS.OS_DS2_en_csv_v2_13007.csv,match,,1
+s2,s2-bready-topics Topic: International Trade,SEN score,55.3,55.306615,data/raw/wdi/IC.BRE.IT.OS/API_IC.BRE.IT.OS_DS2_en_csv_v2_3679.csv,match,,1
+s2,s2-bready-topics Topic: International Trade,SSA avg (27),47.2,47.169985,data/raw/wdi/IC.BRE.IT.OS/API_IC.BRE.IT.OS_DS2_en_csv_v2_3679.csv,match,n SSA covered=27,1
+s2,s2-bready-topics Topic: International Trade,All-economy avg,59.0,59.001381,data/raw/wdi/IC.BRE.IT.OS/API_IC.BRE.IT.OS_DS2_en_csv_v2_3679.csv,match,n=100,1
+s2,s2-bready-topics Topic: International Trade,global rank,59 of 100,59 of 100,data/raw/wdi/IC.BRE.IT.OS/API_IC.BRE.IT.OS_DS2_en_csv_v2_3679.csv,match,,1
+s2,s2-bready-topics Topic: International Trade,SSA rank,7 of 27,7 of 27,data/raw/wdi/IC.BRE.IT.OS/API_IC.BRE.IT.OS_DS2_en_csv_v2_3679.csv,match,,1
+s2,s2-bready-topics Topic: International Trade,CIV score,41.0,40.963904,data/raw/wdi/IC.BRE.IT.OS/API_IC.BRE.IT.OS_DS2_en_csv_v2_3679.csv,match,,1
+s2,s2-bready-topics Topic: International Trade,GHA score,53.5,53.475891,data/raw/wdi/IC.BRE.IT.OS/API_IC.BRE.IT.OS_DS2_en_csv_v2_3679.csv,match,,1
+s2,s2-bready-topics Topic: International Trade,MLI score,54.0,54.049069,data/raw/wdi/IC.BRE.IT.OS/API_IC.BRE.IT.OS_DS2_en_csv_v2_3679.csv,match,,1
+s2,s2-bready-topics Topic: Taxation,SEN score,54.2,54.166692,data/raw/wdi/IC.BRE.TX.OS/API_IC.BRE.TX.OS_DS2_en_csv_v2_10532.csv,match,,1
+s2,s2-bready-topics Topic: Taxation,SSA avg (27),48.3,48.257211,data/raw/wdi/IC.BRE.TX.OS/API_IC.BRE.TX.OS_DS2_en_csv_v2_10532.csv,match,n SSA covered=27,1
+s2,s2-bready-topics Topic: Taxation,All-economy avg,54.0,53.965256,data/raw/wdi/IC.BRE.TX.OS/API_IC.BRE.TX.OS_DS2_en_csv_v2_10532.csv,match,n=100,1
+s2,s2-bready-topics Topic: Taxation,global rank,54 of 100,54 of 100,data/raw/wdi/IC.BRE.TX.OS/API_IC.BRE.TX.OS_DS2_en_csv_v2_10532.csv,match,,1
+s2,s2-bready-topics Topic: Taxation,SSA rank,9 of 27,9 of 27,data/raw/wdi/IC.BRE.TX.OS/API_IC.BRE.TX.OS_DS2_en_csv_v2_10532.csv,match,,1
+s2,s2-bready-topics Topic: Taxation,CIV score,52.0,51.992134,data/raw/wdi/IC.BRE.TX.OS/API_IC.BRE.TX.OS_DS2_en_csv_v2_10532.csv,match,,1
+s2,s2-bready-topics Topic: Taxation,GHA score,50.4,50.399138,data/raw/wdi/IC.BRE.TX.OS/API_IC.BRE.TX.OS_DS2_en_csv_v2_10532.csv,match,,1
+s2,s2-bready-topics Topic: Taxation,MLI score,54.1,54.08373,data/raw/wdi/IC.BRE.TX.OS/API_IC.BRE.TX.OS_DS2_en_csv_v2_10532.csv,match,,1
+s2,s2-bready-topics Topic: Dispute Resolution,SEN score,45.6,45.632776,data/raw/wdi/IC.BRE.DR.OS/API_IC.BRE.DR.OS_DS2_en_csv_v2_62537.csv,match,,1
+s2,s2-bready-topics Topic: Dispute Resolution,SSA avg (27),43.3,43.277962,data/raw/wdi/IC.BRE.DR.OS/API_IC.BRE.DR.OS_DS2_en_csv_v2_62537.csv,match,n SSA covered=27,1
+s2,s2-bready-topics Topic: Dispute Resolution,All-economy avg,52.6,52.635489,data/raw/wdi/IC.BRE.DR.OS/API_IC.BRE.DR.OS_DS2_en_csv_v2_62537.csv,match,n=100,1
+s2,s2-bready-topics Topic: Dispute Resolution,global rank,66 of 100,66 of 100,data/raw/wdi/IC.BRE.DR.OS/API_IC.BRE.DR.OS_DS2_en_csv_v2_62537.csv,match,,1
+s2,s2-bready-topics Topic: Dispute Resolution,SSA rank,8 of 27,8 of 27,data/raw/wdi/IC.BRE.DR.OS/API_IC.BRE.DR.OS_DS2_en_csv_v2_62537.csv,match,,1
+s2,s2-bready-topics Topic: Dispute Resolution,CIV score,50.4,50.352162,data/raw/wdi/IC.BRE.DR.OS/API_IC.BRE.DR.OS_DS2_en_csv_v2_62537.csv,match,,1
+s2,s2-bready-topics Topic: Dispute Resolution,GHA score,47.9,47.891576,data/raw/wdi/IC.BRE.DR.OS/API_IC.BRE.DR.OS_DS2_en_csv_v2_62537.csv,match,,1
+s2,s2-bready-topics Topic: Dispute Resolution,MLI score,37.3,37.289196,data/raw/wdi/IC.BRE.DR.OS/API_IC.BRE.DR.OS_DS2_en_csv_v2_62537.csv,match,,1
+s2,s2-bready-topics Topic: Market Competition,SEN score,43.9,43.898234,data/raw/wdi/IC.BRE.MC.OS/API_IC.BRE.MC.OS_DS2_en_csv_v2_28189.csv,match,,1
+s2,s2-bready-topics Topic: Market Competition,SSA avg (27),38.7,38.704898,data/raw/wdi/IC.BRE.MC.OS/API_IC.BRE.MC.OS_DS2_en_csv_v2_28189.csv,match,n SSA covered=27,1
+s2,s2-bready-topics Topic: Market Competition,All-economy avg,50.0,50.030236,data/raw/wdi/IC.BRE.MC.OS/API_IC.BRE.MC.OS_DS2_en_csv_v2_28189.csv,match,n=100,1
+s2,s2-bready-topics Topic: Market Competition,global rank,64 of 100,64 of 100,data/raw/wdi/IC.BRE.MC.OS/API_IC.BRE.MC.OS_DS2_en_csv_v2_28189.csv,match,,1
+s2,s2-bready-topics Topic: Market Competition,SSA rank,7 of 27,7 of 27,data/raw/wdi/IC.BRE.MC.OS/API_IC.BRE.MC.OS_DS2_en_csv_v2_28189.csv,match,,1
+s2,s2-bready-topics Topic: Market Competition,CIV score,43.2,43.190634,data/raw/wdi/IC.BRE.MC.OS/API_IC.BRE.MC.OS_DS2_en_csv_v2_28189.csv,match,,1
+s2,s2-bready-topics Topic: Market Competition,GHA score,34.3,34.339357,data/raw/wdi/IC.BRE.MC.OS/API_IC.BRE.MC.OS_DS2_en_csv_v2_28189.csv,match,,1
+s2,s2-bready-topics Topic: Market Competition,MLI score,39.1,39.101988,data/raw/wdi/IC.BRE.MC.OS/API_IC.BRE.MC.OS_DS2_en_csv_v2_28189.csv,match,,1
+s2,s2-bready-topics Topic: Business Insolvency,SEN score,52.9,52.877617,data/raw/wdi/IC.BRE.BI.OS/API_IC.BRE.BI.OS_DS2_en_csv_v2_3236.csv,match,,1
+s2,s2-bready-topics Topic: Business Insolvency,SSA avg (27),39.8,39.826206,data/raw/wdi/IC.BRE.BI.OS/API_IC.BRE.BI.OS_DS2_en_csv_v2_3236.csv,match,n SSA covered=27,1
+s2,s2-bready-topics Topic: Business Insolvency,All-economy avg,48.2,48.231902,data/raw/wdi/IC.BRE.BI.OS/API_IC.BRE.BI.OS_DS2_en_csv_v2_3236.csv,match,n=100,1
+s2,s2-bready-topics Topic: Business Insolvency,global rank,42 of 100,42 of 100,data/raw/wdi/IC.BRE.BI.OS/API_IC.BRE.BI.OS_DS2_en_csv_v2_3236.csv,match,,1
+s2,s2-bready-topics Topic: Business Insolvency,SSA rank,6 of 27,6 of 27,data/raw/wdi/IC.BRE.BI.OS/API_IC.BRE.BI.OS_DS2_en_csv_v2_3236.csv,match,,1
+s2,s2-bready-topics Topic: Business Insolvency,CIV score,50.2,50.191799,data/raw/wdi/IC.BRE.BI.OS/API_IC.BRE.BI.OS_DS2_en_csv_v2_3236.csv,match,,1
+s2,s2-bready-topics Topic: Business Insolvency,GHA score,45.9,45.902778,data/raw/wdi/IC.BRE.BI.OS/API_IC.BRE.BI.OS_DS2_en_csv_v2_3236.csv,match,,1
+s2,s2-bready-topics Topic: Business Insolvency,MLI score,42.3,42.302738,data/raw/wdi/IC.BRE.BI.OS/API_IC.BRE.BI.OS_DS2_en_csv_v2_3236.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 1: regulations",SEN score,50.2,50.247835,data/raw/wdi/IC.BRE.IT.P1/API_IC.BRE.IT.P1_DS2_en_csv_v2_62544.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 1: regulations",SSA avg (27),50.3,50.341474,data/raw/wdi/IC.BRE.IT.P1/API_IC.BRE.IT.P1_DS2_en_csv_v2_62544.csv,match,n SSA covered=27,1
+s2,"s2-bready-topics International Trade, pillar 1: regulations",All-economy avg,63.4,63.429887,data/raw/wdi/IC.BRE.IT.P1/API_IC.BRE.IT.P1_DS2_en_csv_v2_62544.csv,match,n=100,1
+s2,"s2-bready-topics International Trade, pillar 1: regulations",global rank,79 of 100,79 of 100,data/raw/wdi/IC.BRE.IT.P1/API_IC.BRE.IT.P1_DS2_en_csv_v2_62544.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 1: regulations",SSA rank,14 of 27,14 of 27,data/raw/wdi/IC.BRE.IT.P1/API_IC.BRE.IT.P1_DS2_en_csv_v2_62544.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 1: regulations",CIV score,48.7,48.744589,data/raw/wdi/IC.BRE.IT.P1/API_IC.BRE.IT.P1_DS2_en_csv_v2_62544.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 1: regulations",GHA score,56.2,56.201299,data/raw/wdi/IC.BRE.IT.P1/API_IC.BRE.IT.P1_DS2_en_csv_v2_62544.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 1: regulations",MLI score,67.8,67.783923,data/raw/wdi/IC.BRE.IT.P1/API_IC.BRE.IT.P1_DS2_en_csv_v2_62544.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 2: public services",SEN score,56.7,56.662698,data/raw/wdi/IC.BRE.IT.P2/API_IC.BRE.IT.P2_DS2_en_csv_v2_62545.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 2: public services",SSA avg (27),42.7,42.661302,data/raw/wdi/IC.BRE.IT.P2/API_IC.BRE.IT.P2_DS2_en_csv_v2_62545.csv,match,n SSA covered=27,1
+s2,"s2-bready-topics International Trade, pillar 2: public services",All-economy avg,54.0,53.961111,data/raw/wdi/IC.BRE.IT.P2/API_IC.BRE.IT.P2_DS2_en_csv_v2_62545.csv,match,n=100,1
+s2,"s2-bready-topics International Trade, pillar 2: public services",global rank,45 of 100,45 of 100,data/raw/wdi/IC.BRE.IT.P2/API_IC.BRE.IT.P2_DS2_en_csv_v2_62545.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 2: public services",SSA rank,5 of 27,5 of 27,data/raw/wdi/IC.BRE.IT.P2/API_IC.BRE.IT.P2_DS2_en_csv_v2_62545.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 2: public services",CIV score,50.4,50.396825,data/raw/wdi/IC.BRE.IT.P2/API_IC.BRE.IT.P2_DS2_en_csv_v2_62545.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 2: public services",GHA score,64.7,64.68254,data/raw/wdi/IC.BRE.IT.P2/API_IC.BRE.IT.P2_DS2_en_csv_v2_62545.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 2: public services",MLI score,38.0,37.988095,data/raw/wdi/IC.BRE.IT.P2/API_IC.BRE.IT.P2_DS2_en_csv_v2_62545.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 3: efficiency of importing and exporting",SEN score,59.0,59.009311,data/raw/wdi/IC.BRE.IT.P3/API_IC.BRE.IT.P3_DS2_en_csv_v2_62547.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 3: efficiency of importing and exporting",SSA avg (27),48.5,48.50718,data/raw/wdi/IC.BRE.IT.P3/API_IC.BRE.IT.P3_DS2_en_csv_v2_62547.csv,match,n SSA covered=27,1
+s2,"s2-bready-topics International Trade, pillar 3: efficiency of importing and exporting",All-economy avg,59.6,59.613144,data/raw/wdi/IC.BRE.IT.P3/API_IC.BRE.IT.P3_DS2_en_csv_v2_62547.csv,match,n=100,1
+s2,"s2-bready-topics International Trade, pillar 3: efficiency of importing and exporting",global rank,55 of 100,55 of 100,data/raw/wdi/IC.BRE.IT.P3/API_IC.BRE.IT.P3_DS2_en_csv_v2_62547.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 3: efficiency of importing and exporting",SSA rank,9 of 27,9 of 27,data/raw/wdi/IC.BRE.IT.P3/API_IC.BRE.IT.P3_DS2_en_csv_v2_62547.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 3: efficiency of importing and exporting",CIV score,23.8,23.750299,data/raw/wdi/IC.BRE.IT.P3/API_IC.BRE.IT.P3_DS2_en_csv_v2_62547.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 3: efficiency of importing and exporting",GHA score,39.5,39.543834,data/raw/wdi/IC.BRE.IT.P3/API_IC.BRE.IT.P3_DS2_en_csv_v2_62547.csv,match,,1
+s2,"s2-bready-topics International Trade, pillar 3: efficiency of importing and exporting",MLI score,56.4,56.37519,data/raw/wdi/IC.BRE.IT.P3/API_IC.BRE.IT.P3_DS2_en_csv_v2_62547.csv,match,,1
+s2,s2-bready-pillars,Senegal pillars,series n=3,3/3 equal,WDI IC.BRE.P1.RF / P2.PS / P3.OE,match,3/3 points match,3
+s2,s2-bready-pillars,Côte d'Ivoire pillars,series n=3,3/3 equal,WDI IC.BRE.P1.RF / P2.PS / P3.OE,match,3/3 points match,3
+s2,s2-bready-pillars,Ghana pillars,series n=3,3/3 equal,WDI IC.BRE.P1.RF / P2.PS / P3.OE,match,3/3 points match,3
+s2,s2-bready-pillars,Mali pillars,series n=3,3/3 equal,WDI IC.BRE.P1.RF / P2.PS / P3.OE,match,3/3 points match,3
+s2,s2-bready-pillars,Benin pillars,series n=3,3/3 equal,WDI IC.BRE.P1.RF / P2.PS / P3.OE,match,3/3 points match,3
+s2,s2-bready-pillars,Burkina Faso pillars,series n=3,3/3 equal,WDI IC.BRE.P1.RF / P2.PS / P3.OE,match,3/3 points match,3
+s2,s2-bready-pillars,Togo pillars,series n=3,3/3 equal,WDI IC.BRE.P1.RF / P2.PS / P3.OE,match,3/3 points match,3
+s2,s2-bready-pillars,Cabo Verde pillars,series n=3,3/3 equal,WDI IC.BRE.P1.RF / P2.PS / P3.OE,match,3/3 points match,3
+s2,s2-bready-pillars,The Gambia pillars,series n=3,3/3 equal,WDI IC.BRE.P1.RF / P2.PS / P3.OE,match,3/3 points match,3
+s2,s2-bready-pillars,Sierra Leone pillars,series n=3,3/3 equal,WDI IC.BRE.P1.RF / P2.PS / P3.OE,match,3/3 points match,3
+s2,s2-bready-pillars,"Sub-Saharan Africa, average of the 27 economies covered pillars",series n=3,3/3 equal,WDI IC.BRE.P1.RF / P2.PS / P3.OE,match,3/3 points match,3
+s2,s2.md / home,B-READY covers N of 48 SSA economies,27,27,data/raw/wdi/IC.BRE.P1.RF/API_IC.BRE.P1.RF_DS2_en_csv_v2_22412.csv,match,,1
+s2,s2-bready-pillars takeaway,Pillar furthest below all-100 average = Public Services,Public Services,Public Services,data/raw/wdi/IC.BRE.P2.PS/API_IC.BRE.P2.PS_DS2_en_csv_v2_60019.csv,match,,1
+s2,s2-bready-topics takeaway / s2.md,"Best topic in region = Labor (4), worst = Business Entry (14)",Labor 4 / Business Entry 14,Topic: Labor 4 / Topic: Business Entry 14,WDI IC.BRE.*,match,,1
+s2,s2.md,"Beats CIV/GHA/MLI on OE, trails CIV and GHA on the other two",yes,True,WDI IC.BRE.P*,match,,1
+s2,s2-doing-business SEN,score,59.3,59.275,data/raw/doing_business/IC.BUS.EASE.DFRN.XQ.DB1719.json,match,,1
+s2,s2-doing-business SEN,global rank,123 of 190,123 of 190,data/raw/doing_business/IC.BUS.EASE.XQ.json,match,,1
+s2,s2-doing-business SEN,SSA rank,16 of 48,16 of 48,data/raw/doing_business/IC.BUS.EASE.XQ.json,match,,1
+s2,s2-doing-business SEN,TAB score,60.9,60.85167,data/raw/doing_business/TRD.ACRS.BRDR.DB1619.DFRN.json,match,,1
+s2,s2-doing-business SEN,TAB global rank,142 of 190,142 of 190,data/raw/doing_business/TRD.ACRS.BRDR.RK.DB19.json,match,,1
+s2,s2-doing-business SEN,TAB SSA rank,22 of 48,22 of 48,data/raw/doing_business/TRD.ACRS.BRDR.RK.DB19.json,match,,1
+s2,s2-doing-business CIV,score,60.7,60.68796,data/raw/doing_business/IC.BUS.EASE.DFRN.XQ.DB1719.json,match,,1
+s2,s2-doing-business CIV,global rank,110 of 190,110 of 190,data/raw/doing_business/IC.BUS.EASE.XQ.json,match,,1
+s2,s2-doing-business CIV,SSA rank,11 of 48,11 of 48,data/raw/doing_business/IC.BUS.EASE.XQ.json,match,,1
+s2,s2-doing-business CIV,TAB score,52.4,52.44345,data/raw/doing_business/TRD.ACRS.BRDR.DB1619.DFRN.json,match,,1
+s2,s2-doing-business CIV,TAB global rank,163 of 190,163 of 190,data/raw/doing_business/TRD.ACRS.BRDR.RK.DB19.json,match,,1
+s2,s2-doing-business CIV,TAB SSA rank,30 of 48,30 of 48,data/raw/doing_business/TRD.ACRS.BRDR.RK.DB19.json,match,,1
+s2,s2-doing-business GHA,score,60.0,59.96017,data/raw/doing_business/IC.BUS.EASE.DFRN.XQ.DB1719.json,match,,1
+s2,s2-doing-business GHA,global rank,118 of 190,118 of 190,data/raw/doing_business/IC.BUS.EASE.XQ.json,match,,1
+s2,s2-doing-business GHA,SSA rank,13 of 48,13 of 48,data/raw/doing_business/IC.BUS.EASE.XQ.json,match,,1
+s2,s2-doing-business GHA,TAB score,54.8,54.83928,data/raw/doing_business/TRD.ACRS.BRDR.DB1619.DFRN.json,match,,1
+s2,s2-doing-business GHA,TAB global rank,158 of 190,158 of 190,data/raw/doing_business/TRD.ACRS.BRDR.RK.DB19.json,match,,1
+s2,s2-doing-business GHA,TAB SSA rank,28 of 48,28 of 48,data/raw/doing_business/TRD.ACRS.BRDR.RK.DB19.json,match,,1
+s2,s2-doing-business MLI,score,52.9,52.94472,data/raw/doing_business/IC.BUS.EASE.DFRN.XQ.DB1719.json,match,,1
+s2,s2-doing-business MLI,global rank,148 of 190,148 of 190,data/raw/doing_business/IC.BUS.EASE.XQ.json,match,,1
+s2,s2-doing-business MLI,SSA rank,23 of 48,23 of 48,data/raw/doing_business/IC.BUS.EASE.XQ.json,match,,1
+s2,s2-doing-business MLI,TAB score,73.3,73.29979,data/raw/doing_business/TRD.ACRS.BRDR.DB1619.DFRN.json,match,,1
+s2,s2-doing-business MLI,TAB global rank,95 of 190,95 of 190,data/raw/doing_business/TRD.ACRS.BRDR.RK.DB19.json,match,,1
+s2,s2-doing-business MLI,TAB SSA rank,7 of 48,7 of 48,data/raw/doing_business/TRD.ACRS.BRDR.RK.DB19.json,match,,1
+s2,s2-doing-business MUS,score,81.5,81.46811,data/raw/doing_business/IC.BUS.EASE.DFRN.XQ.DB1719.json,match,,1
+s2,s2-doing-business MUS,global rank,13 of 190,13 of 190,data/raw/doing_business/IC.BUS.EASE.XQ.json,match,,1
+s2,s2-doing-business MUS,SSA rank,1 of 48,1 of 48,data/raw/doing_business/IC.BUS.EASE.XQ.json,match,,1
+s2,s2-doing-business MUS,TAB score,81.0,81.00271,data/raw/doing_business/TRD.ACRS.BRDR.DB1619.DFRN.json,match,,1
+s2,s2-doing-business MUS,TAB global rank,73 of 190,73 of 190,data/raw/doing_business/TRD.ACRS.BRDR.RK.DB19.json,match,,1
+s2,s2-doing-business MUS,TAB SSA rank,4 of 48,4 of 48,data/raw/doing_business/TRD.ACRS.BRDR.RK.DB19.json,match,,1
+s2,s2-doing-business SSA avg,score avg (48),51.8,51.846074,DB score json,match,n=48,1
+s2,s2-doing-business SSA avg,TAB score avg (48),53.6,53.552201,DB TAB json,match,,1
+s2,s2-doing-business note / takeaways,Scored but not ranked (Liechtenstein),LIE,LIE,DB jsons,match,,1
+s2,takeaways (data-quality),Re-ranking all 191 scores puts SEN at,124,124,DB score json,match,N=191,1
+s2,s2-doing-business note,Re-rank of ranked economies vs official: differences,0,0,DB jsons,match,,1
+s2,lib,WGI 2025: SSA economies with an estimate (rl),48,48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,missing: ,1
+s2,s2-wgi-ranks Voice and Accountability,SEN estimate,0.16,0.160694,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Voice and Accountability,SEN score,60.7,60.671425,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Voice and Accountability,SSA avg score,44.4,44.406337,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,n=48,1
+s2,s2-wgi-ranks Voice and Accountability,global rank (all WGI economies),95 of 208,95 of 208,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Voice and Accountability,rank on score equals rank on estimate,95,95,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Voice and Accountability,SSA rank 2025,9 of 48,9 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Voice and Accountability,SSA rank 2005,12 of 47,12 of 47,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Voice and Accountability,CIV SSA rank,18 of 48,18 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Voice and Accountability,GHA SSA rank,7 of 48,7 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Voice and Accountability,MLI SSA rank,35 of 48,35 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Political Stability,SEN estimate,-0.17,-0.166425,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Political Stability,SEN score,62.7,62.691713,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Political Stability,SSA avg score,54.2,54.207032,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,n=48,1
+s2,s2-wgi-ranks Political Stability,global rank (all WGI economies),137 of 215,137 of 215,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Political Stability,rank on score equals rank on estimate,137,137,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Political Stability,SSA rank 2025,16 of 48,16 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Political Stability,SSA rank 2005,19 of 47,19 of 47,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Political Stability,CIV SSA rank,29 of 48,29 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Political Stability,GHA SSA rank,9 of 48,9 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Political Stability,MLI SSA rank,48 of 48,48 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Government Effectiveness,SEN estimate,0.25,0.250601,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Government Effectiveness,SEN score,57.5,57.473121,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Government Effectiveness,SSA avg score,38.1,38.115771,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,n=48,1
+s2,s2-wgi-ranks Government Effectiveness,global rank (all WGI economies),89 of 213,89 of 213,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Government Effectiveness,rank on score equals rank on estimate,89,89,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Government Effectiveness,SSA rank 2025,6 of 48,6 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Government Effectiveness,SSA rank 2005,10 of 47,10 of 47,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Government Effectiveness,CIV SSA rank,12 of 48,12 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Government Effectiveness,GHA SSA rank,7 of 48,7 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Government Effectiveness,MLI SSA rank,41 of 48,41 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Regulatory Quality,SEN estimate,-0.26,-0.26308,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Regulatory Quality,SEN score,51.0,50.967389,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Regulatory Quality,SSA avg score,43.2,43.233559,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,n=48,1
+s2,s2-wgi-ranks Regulatory Quality,global rank (all WGI economies),124 of 213,124 of 213,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Regulatory Quality,rank on score equals rank on estimate,124,124,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Regulatory Quality,SSA rank 2025,10 of 48,10 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Regulatory Quality,SSA rank 2005,8 of 47,8 of 47,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Regulatory Quality,CIV SSA rank,8 of 48,8 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Regulatory Quality,GHA SSA rank,9 of 48,9 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Regulatory Quality,MLI SSA rank,30 of 48,30 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Rule of Law,SEN estimate,-0.19,-0.192705,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Rule of Law,SEN score,55.5,55.456196,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Rule of Law,SSA avg score,45.5,45.490902,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,n=48,1
+s2,s2-wgi-ranks Rule of Law,global rank (all WGI economies),119 of 215,119 of 215,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Rule of Law,rank on score equals rank on estimate,119,119,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Rule of Law,SSA rank 2025,10 of 48,10 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Rule of Law,SSA rank 2005,7 of 47,7 of 47,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Rule of Law,CIV SSA rank,17 of 48,17 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Rule of Law,GHA SSA rank,8 of 48,8 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Rule of Law,MLI SSA rank,34 of 48,34 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Control of Corruption,SEN estimate,0.15,0.150111,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Control of Corruption,SEN score,51.1,51.070625,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Control of Corruption,SSA avg score,34.1,34.052383,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,n=48,1
+s2,s2-wgi-ranks Control of Corruption,global rank (all WGI economies),88 of 215,88 of 215,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Control of Corruption,rank on score equals rank on estimate,88,88,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Control of Corruption,SSA rank 2025,6 of 48,6 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Control of Corruption,SSA rank 2005,8 of 47,8 of 47,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Control of Corruption,CIV SSA rank,13 of 48,13 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Control of Corruption,GHA SSA rank,9 of 48,9 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks Control of Corruption,MLI SSA rank,28 of 48,28 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-radar,Senegal scores,series n=6,6/6 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,6/6 points match,6
+s2,s2-wgi-radar,Côte d'Ivoire scores,series n=6,6/6 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,6/6 points match,6
+s2,s2-wgi-radar,Ghana scores,series n=6,6/6 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,6/6 points match,6
+s2,s2-wgi-radar,Mali scores,series n=6,6/6 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,6/6 points match,6
+s2,s2-wgi-radar,Benin scores,series n=6,6/6 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,6/6 points match,6
+s2,s2-wgi-radar,Burkina Faso scores,series n=6,6/6 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,6/6 points match,6
+s2,s2-wgi-radar,Guinea-Bissau scores,series n=6,6/6 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,6/6 points match,6
+s2,s2-wgi-radar,Niger scores,series n=6,6/6 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,6/6 points match,6
+s2,s2-wgi-radar,Togo scores,series n=6,6/6 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,6/6 points match,6
+s2,s2-wgi-radar,Cabo Verde scores,series n=6,6/6 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,6/6 points match,6
+s2,s2-wgi-radar,The Gambia scores,series n=6,6/6 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,6/6 points match,6
+s2,s2-wgi-radar,Guinea scores,series n=6,6/6 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,6/6 points match,6
+s2,s2-wgi-radar,Liberia scores,series n=6,6/6 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,6/6 points match,6
+s2,s2-wgi-radar,Nigeria scores,series n=6,6/6 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,6/6 points match,6
+s2,s2-wgi-radar,Sierra Leone scores,series n=6,6/6 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,6/6 points match,6
+s2,s2-wgi-radar,"Sub-Saharan Africa, average of 48 economies scores",series n=6,6/6 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,6/6 points match,6
+s2,s2-wgi-rule-of-law,Senegal RL score,series n=21,21/21 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,21/21 points match,21
+s2,s2-wgi-rule-of-law,Côte d'Ivoire RL score,series n=21,21/21 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,21/21 points match,21
+s2,s2-wgi-rule-of-law,Ghana RL score,series n=21,21/21 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,21/21 points match,21
+s2,s2-wgi-rule-of-law,Mali RL score,series n=21,21/21 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,21/21 points match,21
+s2,s2-wgi-rule-of-law,Benin RL score,series n=21,21/21 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,21/21 points match,21
+s2,s2-wgi-rule-of-law,Burkina Faso RL score,series n=21,21/21 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,21/21 points match,21
+s2,s2-wgi-rule-of-law,Guinea-Bissau RL score,series n=21,21/21 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,21/21 points match,21
+s2,s2-wgi-rule-of-law,Niger RL score,series n=21,21/21 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,21/21 points match,21
+s2,s2-wgi-rule-of-law,Togo RL score,series n=21,21/21 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,21/21 points match,21
+s2,s2-wgi-rule-of-law,Cabo Verde RL score,series n=21,21/21 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,21/21 points match,21
+s2,s2-wgi-rule-of-law,The Gambia RL score,series n=21,21/21 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,21/21 points match,21
+s2,s2-wgi-rule-of-law,Guinea RL score,series n=21,21/21 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,21/21 points match,21
+s2,s2-wgi-rule-of-law,Liberia RL score,series n=21,21/21 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,21/21 points match,21
+s2,s2-wgi-rule-of-law,Nigeria RL score,series n=21,21/21 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,21/21 points match,21
+s2,s2-wgi-rule-of-law,Sierra Leone RL score,series n=21,21/21 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,21/21 points match,21
+s2,s2-wgi-rule-of-law,"Sub-Saharan Africa, unweighted average RL score",series n=21,21/21 equal,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,21/21 points match,21
+s2,s2-wgi-rule-of-law takeaway / s2.md,Best RL regional rank year = 2005 (7 of 47),"2005, 7 of 47","[2005] (7, 47)",data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks takeaway / s2.md,"Regional rank improved since 2005 on 4 dims (VA, PV, GE, CC)","VA, PV, GE, CC","Voice and Accountability, Political Stability, Government Effectiveness, Control of Corruption",data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-radar takeaway / home / s2.md,Dimensions above SSA average,6,6,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-radar takeaway / s2.md,Above all three peers on GE and CC,yes,True,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-cpi-ranks 2012,SEN score,36.0,36.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2012,CI low,33.0,33.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2012,CI high,39.0,39.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2012,SSA avg,33.0,33.297872,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2012,global rank,94 of 176,94 of 176,data/raw/ti_cpi/CPI2025_Results.xlsx,match,"Historical/CPI2025 sheet, all countries scored that year",1
+s2,s2-cpi-ranks 2012,SSA rank,16 of 47,16 of 47,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2012,TI published rank (Historical sheet),94,94.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2012,sources,9.0,9.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2013,SEN score,41.0,41.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2013,CI low,39.0,39.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2013,CI high,43.0,43.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2013,SSA avg,32.0,32.041667,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2013,global rank,77 of 177,77 of 177,data/raw/ti_cpi/CPI2025_Results.xlsx,match,"Historical/CPI2025 sheet, all countries scored that year",1
+s2,s2-cpi-ranks 2013,SSA rank,11 of 48,11 of 48,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2013,TI published rank (Historical sheet),77,77.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2013,sources,9.0,9.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2014,SEN score,43.0,43.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2014,CI low,39.0,39.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2014,CI high,47.0,47.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2014,SSA avg,33.0,32.702128,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2014,global rank,69 of 175,69 of 175,data/raw/ti_cpi/CPI2025_Results.xlsx,match,"Historical/CPI2025 sheet, all countries scored that year",1
+s2,s2-cpi-ranks 2014,SSA rank,10 of 47,10 of 47,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2014,TI published rank (Historical sheet),69,69.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2014,sources,8.0,8.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2015,SEN score,44.0,44.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2015,CI low,40.0,40.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2015,CI high,48.0,48.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2015,SSA avg,32.0,32.26087,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2015,global rank,61 of 168,61 of 168,data/raw/ti_cpi/CPI2025_Results.xlsx,match,"Historical/CPI2025 sheet, all countries scored that year",1
+s2,s2-cpi-ranks 2015,SSA rank,8 of 46,8 of 46,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2015,TI published rank (Historical sheet),61,61.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2015,sources,8.0,8.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2016,SEN score,45.0,45.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2016,CI low,40.0,40.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2016,CI high,49.0,49.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2016,SSA avg,31.0,31.488889,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2016,global rank,64 of 176,64 of 176,data/raw/ti_cpi/CPI2025_Results.xlsx,match,"Historical/CPI2025 sheet, all countries scored that year",1
+s2,s2-cpi-ranks 2016,SSA rank,7 of 45,7 of 45,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2016,TI published rank (Historical sheet),64,64.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2016,sources,8.0,8.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2017,SEN score,45.0,45.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2017,CI low,41.0,41.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2017,CI high,49.0,49.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2017,SSA avg,32.0,32.041667,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2017,global rank,66 of 180,66 of 180,data/raw/ti_cpi/CPI2025_Results.xlsx,match,"Historical/CPI2025 sheet, all countries scored that year",1
+s2,s2-cpi-ranks 2017,SSA rank,8 of 48,8 of 48,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2017,TI published rank (Historical sheet),66,66.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2017,sources,9.0,9.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2017,TI published rank,66,66.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2018,SEN score,45.0,45.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2018,CI low,41.0,41.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2018,CI high,49.0,49.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2018,SSA avg,32.0,32.270833,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2018,global rank,67 of 180,67 of 180,data/raw/ti_cpi/CPI2025_Results.xlsx,match,"Historical/CPI2025 sheet, all countries scored that year",1
+s2,s2-cpi-ranks 2018,SSA rank,8 of 48,8 of 48,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2018,TI published rank (Historical sheet),67,67.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2018,sources,9.0,9.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2018,TI published rank,67,67.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2019,SEN score,45.0,45.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2019,CI low,42.0,41.61644,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2019,CI high,48.0,48.38356,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2019,SSA avg,32.0,32.291667,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2019,global rank,66 of 180,66 of 180,data/raw/ti_cpi/CPI2025_Results.xlsx,match,"Historical/CPI2025 sheet, all countries scored that year",1
+s2,s2-cpi-ranks 2019,SSA rank,8 of 48,8 of 48,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2019,TI published rank (Historical sheet),66,66.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2019,sources,9.0,9.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2019,TI published rank,66,66.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2020,SEN score,45.0,45.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2020,CI low,43.0,42.82047,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2020,CI high,47.0,47.17953,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2020,SSA avg,32.0,32.416667,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2020,global rank,67 of 180,67 of 180,data/raw/ti_cpi/CPI2025_Results.xlsx,match,"Historical/CPI2025 sheet, all countries scored that year",1
+s2,s2-cpi-ranks 2020,SSA rank,8 of 48,8 of 48,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2020,TI published rank (Historical sheet),67,67.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2020,sources,9.0,9.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2020,TI published rank,67,67.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2021,SEN score,43.0,43.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2021,CI low,41.0,40.77586,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2021,CI high,45.0,45.22414,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2021,SSA avg,33.0,32.5625,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2021,global rank,73 of 180,73 of 180,data/raw/ti_cpi/CPI2025_Results.xlsx,match,"Historical/CPI2025 sheet, all countries scored that year",1
+s2,s2-cpi-ranks 2021,SSA rank,9 of 48,9 of 48,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2021,TI published rank (Historical sheet),73,73.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2021,sources,9.0,9.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2021,TI published rank,73,73.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2022,SEN score,43.0,43.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2022,CI low,41.0,40.71161,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2022,CI high,45.0,45.28839,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2022,SSA avg,32.0,32.4375,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2022,global rank,72 of 180,72 of 180,data/raw/ti_cpi/CPI2025_Results.xlsx,match,"Historical/CPI2025 sheet, all countries scored that year",1
+s2,s2-cpi-ranks 2022,SSA rank,8 of 48,8 of 48,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2022,TI published rank (Historical sheet),72,72.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2022,sources,9.0,9.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2022,TI published rank,72,72.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2023,SEN score,43.0,43.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2023,CI low,41.0,40.79152,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2023,CI high,45.0,45.20848,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2023,SSA avg,33.0,32.875,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2023,global rank,70 of 180,70 of 180,data/raw/ti_cpi/CPI2025_Results.xlsx,match,"Historical/CPI2025 sheet, all countries scored that year",1
+s2,s2-cpi-ranks 2023,SSA rank,8 of 48,8 of 48,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2023,TI published rank (Historical sheet),70,70.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2023,sources,9.0,9.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2023,TI published rank,70,70.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2024,SEN score,45.0,45.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2024,CI low,43.0,42.68452,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2024,CI high,47.0,47.31548,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2024,SSA avg,33.0,32.541667,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2024,global rank,69 of 180,69 of 180,data/raw/ti_cpi/CPI2025_Results.xlsx,match,"Historical/CPI2025 sheet, all countries scored that year",1
+s2,s2-cpi-ranks 2024,SSA rank,7 of 48,7 of 48,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2024,TI published rank (Historical sheet),69,69.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2024,sources,9.0,9.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2024,TI published rank,69,69.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2025,SEN score,46.0,46.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2025,CI low,44.0,44.07494,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2025,CI high,48.0,47.92506,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2025,SSA avg,32.0,32.104167,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2025,global rank,65 of 182,65 of 182,data/raw/ti_cpi/CPI2025_Results.xlsx,match,"Historical/CPI2025 sheet, all countries scored that year",1
+s2,s2-cpi-ranks 2025,SSA rank,6 of 48,6 of 48,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2025,sources,9.0,9.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-ranks 2025,TI published rank,65,65.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-trend,Senegal CPI,series n=14,14/14 equal,data/raw/ti_cpi/CPI2025_Results.xlsx,match,14/14 points match,14
+s2,s2-cpi-trend,Côte d'Ivoire CPI,series n=14,14/14 equal,data/raw/ti_cpi/CPI2025_Results.xlsx,match,14/14 points match,14
+s2,s2-cpi-trend,Ghana CPI,series n=14,14/14 equal,data/raw/ti_cpi/CPI2025_Results.xlsx,match,14/14 points match,14
+s2,s2-cpi-trend,Mali CPI,series n=14,14/14 equal,data/raw/ti_cpi/CPI2025_Results.xlsx,match,14/14 points match,14
+s2,s2-cpi-trend,Benin CPI,series n=14,14/14 equal,data/raw/ti_cpi/CPI2025_Results.xlsx,match,14/14 points match,14
+s2,s2-cpi-trend,Burkina Faso CPI,series n=14,14/14 equal,data/raw/ti_cpi/CPI2025_Results.xlsx,match,14/14 points match,14
+s2,s2-cpi-trend,Guinea-Bissau CPI,series n=14,14/14 equal,data/raw/ti_cpi/CPI2025_Results.xlsx,match,14/14 points match,14
+s2,s2-cpi-trend,Niger CPI,series n=14,14/14 equal,data/raw/ti_cpi/CPI2025_Results.xlsx,match,14/14 points match,14
+s2,s2-cpi-trend,Togo CPI,series n=14,14/14 equal,data/raw/ti_cpi/CPI2025_Results.xlsx,match,14/14 points match,14
+s2,s2-cpi-trend,Cabo Verde CPI,series n=14,14/14 equal,data/raw/ti_cpi/CPI2025_Results.xlsx,match,14/14 points match,14
+s2,s2-cpi-trend,The Gambia CPI,series n=14,14/14 equal,data/raw/ti_cpi/CPI2025_Results.xlsx,match,14/14 points match,14
+s2,s2-cpi-trend,Guinea CPI,series n=14,14/14 equal,data/raw/ti_cpi/CPI2025_Results.xlsx,match,14/14 points match,14
+s2,s2-cpi-trend,Liberia CPI,series n=14,14/14 equal,data/raw/ti_cpi/CPI2025_Results.xlsx,match,14/14 points match,14
+s2,s2-cpi-trend,Nigeria CPI,series n=14,14/14 equal,data/raw/ti_cpi/CPI2025_Results.xlsx,match,14/14 points match,14
+s2,s2-cpi-trend,Sierra Leone CPI,series n=14,14/14 equal,data/raw/ti_cpi/CPI2025_Results.xlsx,match,14/14 points match,14
+s2,s2-cpi-trend,"Sub-Saharan Africa, unweighted average CPI",series n=14,14/14 equal,data/raw/ti_cpi/CPI2025_Results.xlsx,match,14/14 points match,14
+s2,s2-cpi-trend note / s2.md,Countries scored range 2012-2025,168 to 182,168 to 182,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-trend note,SEN 2025 CI low (1 dp),44.1,44.07494,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-cpi-trend note,SEN 2025 CI high (1 dp),47.9,47.92506,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2.md / takeaways,CIV CPI 2025,43,43.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2.md / takeaways,CIV CPI SSA rank 2025,10 of 48,10 of 48,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2.md / takeaways,GHA CPI 2025,43,43.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2.md / takeaways,GHA CPI SSA rank 2025,10 of 48,10 of 48,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2.md / takeaways,MLI CPI 2025,28,28.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2.md / takeaways,MLI CPI SSA rank 2025,27 of 48,27 of 48,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2.md,Score reached 44 by 2015 and stayed 43 to 46 since,44; 43-46,44.0; 43.0-46.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-lpi-components,Senegal LPI 2018,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-components,Côte d'Ivoire LPI 2018,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-components,Ghana LPI 2018,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-components,Mali LPI 2018,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-components,Benin LPI 2018,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-components,Burkina Faso LPI 2018,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-components,Guinea-Bissau LPI 2018,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-components,Niger LPI 2018,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-components,Togo LPI 2018,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-components,The Gambia LPI 2018,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-components,Guinea LPI 2018,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-components,Liberia LPI 2018,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-components,Nigeria LPI 2018,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-components,Sierra Leone LPI 2018,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-components,"Sub-Saharan Africa, average of 39 economies LPI 2018",series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-ranks Overall LPI,SEN score,2.25,2.252378,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Overall LPI,SSA avg,2.45,2.448976,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,n=39,1
+s2,s2-lpi-ranks Overall LPI,global,141 of 160,141 of 160,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Overall LPI,SSA,28 of 39,28 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Overall LPI,CIV SSA,2 of 39,2 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Overall LPI,GHA SSA,13 of 39,13 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Overall LPI,MLI SSA,10 of 39,10 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Customs,SEN score,2.17,2.169242,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Customs,SSA avg,2.27,2.265486,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,n=39,1
+s2,s2-lpi-ranks Customs,global,130 of 160,130 of 160,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Customs,SSA,23 of 39,23 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Customs,CIV SSA,2 of 39,2 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Customs,GHA SSA,11 of 39,11 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Customs,MLI SSA,24 of 39,24 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Infrastructure,SEN score,2.22,2.224286,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Infrastructure,SSA avg,2.2,2.203006,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,n=39,1
+s2,s2-lpi-ranks Infrastructure,global,118 of 160,118 of 160,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Infrastructure,SSA,18 of 39,18 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Infrastructure,CIV SSA,2 of 39,2 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Infrastructure,GHA SSA,9 of 39,9 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Infrastructure,MLI SSA,14 of 39,14 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks International shipments,SEN score,2.36,2.363394,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks International shipments,SSA avg,2.52,2.521521,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,n=39,1
+s2,s2-lpi-ranks International shipments,global,128 of 160,128 of 160,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks International shipments,SSA,25 of 39,25 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks International shipments,CIV SSA,3 of 39,3 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks International shipments,GHA SSA,18 of 39,18 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks International shipments,MLI SSA,12 of 39,12 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Logistics competence,SEN score,2.11,2.106639,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Logistics competence,SSA avg,2.39,2.389739,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,n=39,1
+s2,s2-lpi-ranks Logistics competence,global,149 of 160,149 of 160,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Logistics competence,SSA,32 of 39,32 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Logistics competence,CIV SSA,1 of 39,1 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Logistics competence,GHA SSA,10 of 39,10 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Logistics competence,MLI SSA,17 of 39,17 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Tracking and tracing,SEN score,2.11,2.106639,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Tracking and tracing,SSA avg,2.5,2.504103,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,n=39,1
+s2,s2-lpi-ranks Tracking and tracing,global,150 of 160,150 of 160,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Tracking and tracing,SSA,33 of 39,33 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Tracking and tracing,CIV SSA,2 of 39,2 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Tracking and tracing,GHA SSA,16 of 39,16 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Tracking and tracing,MLI SSA,3 of 39,3 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Timeliness,SEN score,2.52,2.518404,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Timeliness,SSA avg,2.77,2.772084,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,n=39,1
+s2,s2-lpi-ranks Timeliness,global,145 of 160,145 of 160,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Timeliness,SSA,31 of 39,31 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Timeliness,CIV SSA,5 of 39,5 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Timeliness,GHA SSA,16 of 39,16 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-ranks Timeliness,MLI SSA,18 of 39,18 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-trend,Senegal LPI overall,series n=6,6/6 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,6/6 points match,6
+s2,s2-lpi-trend,Côte d'Ivoire LPI overall,series n=6,6/6 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,6/6 points match,6
+s2,s2-lpi-trend,Ghana LPI overall,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-trend,Mali LPI overall,series n=6,6/6 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,6/6 points match,6
+s2,s2-lpi-trend,Benin LPI overall,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-trend,Burkina Faso LPI overall,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-trend,Guinea-Bissau LPI overall,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-trend,Niger LPI overall,series n=6,6/6 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,6/6 points match,6
+s2,s2-lpi-trend,Togo LPI overall,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-trend,The Gambia LPI overall,series n=6,6/6 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,6/6 points match,6
+s2,s2-lpi-trend,Guinea LPI overall,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-trend,Liberia LPI overall,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-trend,Nigeria LPI overall,series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-trend,Sierra Leone LPI overall,series n=5,5/5 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,5/5 points match,5
+s2,s2-lpi-trend,"Sub-Saharan Africa, unweighted average LPI overall",series n=7,7/7 equal,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,7/7 points match,7
+s2,s2-lpi-trend note / s2.md,LPI global rank 2007,101 of 150,101 of 150,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-trend note,LPI SSA rank 2007,16 of 39,16 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-trend note / s2.md,LPI global rank 2010,58 of 155,58 of 155,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-trend note,LPI SSA rank 2010,2 of 36,2 of 36,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-trend note / s2.md,LPI global rank 2012,110 of 155,110 of 155,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-trend note,LPI SSA rank 2012,17 of 38,17 of 38,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-trend note / s2.md,LPI global rank 2014,101 of 160,101 of 160,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-trend note,LPI SSA rank 2014,11 of 42,11 of 42,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-trend note / s2.md,LPI global rank 2016,132 of 160,132 of 160,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-trend note,LPI SSA rank 2016,26 of 40,26 of 40,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-trend note / s2.md,LPI global rank 2018,141 of 160,141 of 160,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-trend note,LPI SSA rank 2018,28 of 39,28 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-trend note,LPI 2023 economies,139,139,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-trend note,LPI 2023 SSA economies,26,26,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-trend / s2.md,Peak score 2010,2.86,2.863148,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-lpi-components note / s2.md,Rank lower bound 2018,115,115.0,data/raw/lpi/LP.LPI.OVRL.RK.LB csv,match,,1
+s2,s2-lpi-components note / s2.md,Rank upper bound 2018,159,159.0,data/raw/lpi/LP.LPI.OVRL.RK.UB csv,match,,1
+s2,s2-lpi-ranks note,Official overall rank 2018 (LP.LPI.OVRL.RK),141,141.0,data/raw/lpi/LP.LPI.OVRL.RK csv,match,,1
+s2,s2-lpi-ranks takeaway / s2.md,Components below SSA avg,5,5,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-index-ranks,WGI Voice and Accountability place,in the top quarter,in the top quarter,derived from the ranks above,match,,1
+s2,s2-index-ranks,WGI Political Stability place,in the upper half,in the upper half,derived from the ranks above,match,,1
+s2,s2-index-ranks,WGI Government Effectiveness place,in the top quarter,in the top quarter,derived from the ranks above,match,,1
+s2,s2-index-ranks,WGI Regulatory Quality place,in the top quarter,in the top quarter,derived from the ranks above,match,,1
+s2,s2-index-ranks,WGI Rule of Law place,in the top quarter,in the top quarter,derived from the ranks above,match,,1
+s2,s2-index-ranks,WGI Control of Corruption place,in the top quarter,in the top quarter,derived from the ranks above,match,,1
+s2,s2-index-ranks,Corruption Perceptions Index place,in the top quarter,in the top quarter,derived from the ranks above,match,,1
+s2,s2-index-ranks,Logistics Performance Index (not in the 2023 edition) place,in the lower half,in the lower half,derived from the ranks above,match,,1
+s2,s2-index-ranks,B-READY Regulatory Framework (pillar) place,in the top quarter,in the top quarter,derived from the ranks above,match,,1
+s2,s2-index-ranks,B-READY Public Services (pillar) place,in the upper half,in the upper half,derived from the ranks above,match,,1
+s2,s2-index-ranks,B-READY Operational Efficiency (pillar) place,in the upper half,in the upper half,derived from the ranks above,match,,1
+s2,s2-index-ranks,B-READY International Trade (topic) place,in the upper half,in the upper half,derived from the ranks above,match,,1
+s2,s2-index-ranks,"Doing Business 2020, ease of doing business (discontinued) place",in the upper half,in the upper half,derived from the ranks above,match,,1
+s2,s2-index-ranks,"Doing Business 2020, trading across borders (discontinued) place",in the upper half,in the upper half,derived from the ranks above,match,,1
+s2,s2-index-ranks takeaway / home / s2.md,Top quarter of SSA (of 12 current measures),7,7,derived,match,,1
+s2,s2-index-ranks takeaway / s2.md,Top quarter among 7 governance measures,6,6,derived,match,,1
+s2,s2.md / takeaways,World: measures in middle two quarters (of 12),11,11,derived,match,,1
+s2,s2.md / takeaways,World bottom quarter = LPI,LPI,Logistics Performance Index (not in the 2023 edition),derived,match,,1
+s2,s2-index-ranks WGI Voice and Accountability,score,60.7,60.671425,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks WGI Voice and Accountability,global,95 of 208,95 of 208,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks WGI Voice and Accountability,SSA,9 of 48,9 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks WGI Political Stability,score,62.7,62.691713,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks WGI Political Stability,global,137 of 215,137 of 215,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks WGI Political Stability,SSA,16 of 48,16 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks WGI Government Effectiveness,score,57.5,57.473121,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks WGI Government Effectiveness,global,89 of 213,89 of 213,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks WGI Government Effectiveness,SSA,6 of 48,6 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks WGI Regulatory Quality,score,51.0,50.967389,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks WGI Regulatory Quality,global,124 of 213,124 of 213,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks WGI Regulatory Quality,SSA,10 of 48,10 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks WGI Rule of Law,score,55.5,55.456196,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks WGI Rule of Law,global,119 of 215,119 of 215,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks WGI Rule of Law,SSA,10 of 48,10 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks WGI Control of Corruption,score,51.1,51.070625,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks WGI Control of Corruption,global,88 of 215,88 of 215,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks WGI Control of Corruption,SSA,6 of 48,6 of 48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-index-ranks Corruption Perceptions Index,score,46.0,46.0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-index-ranks Corruption Perceptions Index,global,65 of 182,65 of 182,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-index-ranks Corruption Perceptions Index,SSA,6 of 48,6 of 48,data/raw/ti_cpi/CPI2025_Results.xlsx,match,,1
+s2,s2-index-ranks Logistics Performance Index (not in the 2023 edition),score,2.25,2.252378,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-index-ranks Logistics Performance Index (not in the 2023 edition),global,141 of 160,141 of 160,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-index-ranks Logistics Performance Index (not in the 2023 edition),SSA,28 of 39,28 of 39,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2-index-ranks B-READY Regulatory Framework (pillar),score,67.4,67.422805,data/raw/wdi/IC.BRE.P1.RF/API_IC.BRE.P1.RF_DS2_en_csv_v2_22412.csv,match,,1
+s2,s2-index-ranks B-READY Regulatory Framework (pillar),global,48 of 100,48 of 100,data/raw/wdi/IC.BRE.P1.RF/API_IC.BRE.P1.RF_DS2_en_csv_v2_22412.csv,match,,1
+s2,s2-index-ranks B-READY Regulatory Framework (pillar),SSA,5 of 27,5 of 27,data/raw/wdi/IC.BRE.P1.RF/API_IC.BRE.P1.RF_DS2_en_csv_v2_22412.csv,match,,1
+s2,s2-index-ranks B-READY Public Services (pillar),score,44.0,44.000776,data/raw/wdi/IC.BRE.P2.PS/API_IC.BRE.P2.PS_DS2_en_csv_v2_60019.csv,match,,1
+s2,s2-index-ranks B-READY Public Services (pillar),global,70 of 100,70 of 100,data/raw/wdi/IC.BRE.P2.PS/API_IC.BRE.P2.PS_DS2_en_csv_v2_60019.csv,match,,1
+s2,s2-index-ranks B-READY Public Services (pillar),SSA,10 of 27,10 of 27,data/raw/wdi/IC.BRE.P2.PS/API_IC.BRE.P2.PS_DS2_en_csv_v2_60019.csv,match,,1
+s2,s2-index-ranks B-READY Operational Efficiency (pillar),score,56.7,56.735819,data/raw/wdi/IC.BRE.P3.OE/API_IC.BRE.P3.OE_DS2_en_csv_v2_57495.csv,match,,1
+s2,s2-index-ranks B-READY Operational Efficiency (pillar),global,61 of 100,61 of 100,data/raw/wdi/IC.BRE.P3.OE/API_IC.BRE.P3.OE_DS2_en_csv_v2_57495.csv,match,,1
+s2,s2-index-ranks B-READY Operational Efficiency (pillar),SSA,7 of 27,7 of 27,data/raw/wdi/IC.BRE.P3.OE/API_IC.BRE.P3.OE_DS2_en_csv_v2_57495.csv,match,,1
+s2,s2-index-ranks B-READY International Trade (topic),score,55.3,55.306615,data/raw/wdi/IC.BRE.IT.OS/API_IC.BRE.IT.OS_DS2_en_csv_v2_3679.csv,match,,1
+s2,s2-index-ranks B-READY International Trade (topic),global,59 of 100,59 of 100,data/raw/wdi/IC.BRE.IT.OS/API_IC.BRE.IT.OS_DS2_en_csv_v2_3679.csv,match,,1
+s2,s2-index-ranks B-READY International Trade (topic),SSA,7 of 27,7 of 27,data/raw/wdi/IC.BRE.IT.OS/API_IC.BRE.IT.OS_DS2_en_csv_v2_3679.csv,match,,1
+s2,"s2-index-ranks Doing Business 2020, ease of doing business (discontinued)",score,59.3,59.275,DB score json,match,,1
+s2,"s2-index-ranks Doing Business 2020, ease of doing business (discontinued)",global (official),123 of 190,123 of 190,DB rank json,match,,1
+s2,"s2-index-ranks Doing Business 2020, ease of doing business (discontinued)",SSA,16 of 48,16 of 48,DB rank json,match,,1
+s2,"s2-index-ranks Doing Business 2020, trading across borders (discontinued)",score,60.9,60.85167,DB TAB score json,match,,1
+s2,"s2-index-ranks Doing Business 2020, trading across borders (discontinued)",global (official),142 of 190,142 of 190,DB TAB rank json,match,,1
+s2,"s2-index-ranks Doing Business 2020, trading across borders (discontinued)",SSA,22 of 48,22 of 48,DB TAB rank json,match,,1
+s2,s2.md 2.4 peers,"Ghana ranks above SEN on VA, PV, RQ, RL (not GE, CC)",yes,True,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2.md 2.4 peers,CIV above SEN only on Regulatory Quality (8 of 48),"Regulatory Quality, 8","Regulatory Quality, 8",data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2.md 2.4 peers,Mali Political Stability SSA rank (48 of 48),48,48,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2.md 2.4 over time,Slipped since 2005 on RQ and RL,"Regulatory Quality, Rule of Law","Regulatory Quality, Rule of Law",data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,,1
+s2,s2-wgi-ranks note / takeaways,"Rank on score vs rank on estimate, all economies x 6 dims (differences)",0,0,data/raw/wgi/wgidataset_with_sourcedata-2026.xlsx,match,1279 economy-dimension pairs,1
+s2,s2-cpi-trend note / takeaways,"Our CPI rank vs TI published rank, all countries 2012-2025 (differences)",0,0,data/raw/ti_cpi/CPI2025_Results.xlsx,match,2494 country-years,1
+s2,s2-doing-business note,TAB re-rank vs official (differences),0,0,DB TAB jsons,match,,1
+s2,takeaways (data-quality) LPI,"Overall rank vs official, editions 2007-2018 (differences)",0,0,data/raw/lpi/LP.LPI.OVRL.RK + XQ json,match,940 economy-editions compared,1
+s2,s2-lpi-ranks note / takeaways,Economies whose 2018 component rank differs from official,4,4,data/raw/lpi/LP.LPI.*.RK,match,"COM,PER,TCD,ZWE",1
+s2,s2-lpi-ranks note,Senegal not among them,not among,True,data/raw/lpi/LP.LPI.*.RK,match,,1
+s2,s2-lpi-trend takeaway,2.25 in 2018 is the lowest of 6 editions,lowest of 6,"6 editions, min year 2018",data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2.md 2.6,Infrastructure the only component above the SSA average,Infrastructure,Infrastructure,data/raw/lpi/LP.LPI.*.XQ_source66.json,match,,1
+s2,s2 poverty notes / s2.md,SEN 2001 survey,ESAM-II,ESAM-II,data/raw/wdi/footnotes_SI.POV.DDAY_focus4.json,match,,1
+s2,s2 poverty notes / s2.md,SEN 2005 survey,ESPS-I,ESPS-I,data/raw/wdi/footnotes_SI.POV.DDAY_focus4.json,match,,1
+s2,s2 poverty notes / s2.md,SEN 2011 survey,ESPS-II,ESPS-II,data/raw/wdi/footnotes_SI.POV.DDAY_focus4.json,match,,1
+s2,s2 poverty notes / s2.md,SEN 2018 survey,EHCVM,EHCVM,data/raw/wdi/footnotes_SI.POV.DDAY_focus4.json,match,,1
+s2,s2 poverty notes / s2.md,SEN 2021 survey,EHCVM,EHCVM,data/raw/wdi/footnotes_SI.POV.DDAY_focus4.json,match,,1
+s2,s2 poverty notes / s2.md,CIV 2015 survey,ENV,ENV,data/raw/wdi/footnotes_SI.POV.DDAY_focus4.json,match,,1
+s2,s2 poverty notes / s2.md,CIV 2018 survey,EHCVM,EHCVM,data/raw/wdi/footnotes_SI.POV.DDAY_focus4.json,match,,1
+s2,s2 poverty notes / s2.md,MLI 2018 survey,EHCVM,EHCVM,data/raw/wdi/footnotes_SI.POV.DDAY_focus4.json,match,,1
+s2,s2 poverty notes,Mali survey before 2018 is ELIM,ELIM,2009: ELIM,data/raw/wdi/footnotes_SI.POV.DDAY_focus4.json,match,,1
+s2,s2.md / s2-gini,Gini 2021,36.2,36.2,data/raw/wdi/SI.POV.GINI/API_SI.POV.GINI_DS2_en_csv_v2_1424.csv,match,,1
+s2,s2-poverty-215 (label evidence),SEN 2018 in SI.POV.DDAY_v202207_focus4.json ($1.90 2011 PPP),7.55-7.65,7.6,data/raw/wdi_archive/SI.POV.DDAY_v202207_focus4.json,match,,1
+s2,s2-poverty-215 (label evidence),SEN 2018 in SI.POV.DDAY_v202504_focus4.json ($2.15 2017 PPP),9.15-9.35,9.2,data/raw/wdi_archive/SI.POV.DDAY_v202504_focus4.json,match,,1
+s2,s2-poverty-215 (label evidence),SEN 2018 in SI.POV.DDAY_v202506_focus4.json ($3.00 2021 PPP),19.05-19.15,19.1,data/raw/wdi_archive/SI.POV.DDAY_v202506_focus4.json,match,,1
+s2,s2-poverty-300 (PIP raw cross-check),SEN $3.00 2011 headcount x100,53.3,53.287521,data/raw/pip/pip_SEN_all_years_povline3_ppp2021.csv,match,,1
+s2,s2-poverty-300 (PIP raw cross-check),SEN $3.00 2018 headcount x100,19.1,19.149699,data/raw/pip/pip_SEN_all_years_povline3_ppp2021.csv,match,,1
+s2,s2-poverty-300 (PIP raw cross-check),SEN $3.00 2021 headcount x100,17.9,17.887472,data/raw/pip/pip_SEN_all_years_povline3_ppp2021.csv,match,,1
+s2,s2.md / s2-doing-business note,Quote in saved statement (case-insensitive: source opens the sentence with 'After'),found,True,data/raw/doing_business/wb_statement_2021-09-16/...html,match,,1
+s2,s2.md / s2-doing-business note,Statement date 16 September 2021,found,True,same,match,,1
