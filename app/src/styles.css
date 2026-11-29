@@ -1621,6 +1621,173 @@ code {
 
 /* ---------- Home ---------- */
 
+/* The story strip: the five finding headings, numbered, linked to each finding. */
+.story-strip {
+  max-width: 820px;
+  margin: -8px 0 24px;
+  padding: 18px 20px 16px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.story-title {
+  margin: 0 0 10px;
+  font-size: 21px;
+}
+.story-list {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+/* A thin line joins the numbers, so the findings read as one story. */
+.story-list::before {
+  content: '';
+  position: absolute;
+  top: 18px;
+  bottom: 18px;
+  left: 15px;
+  width: 2px;
+  background: var(--rule);
+}
+.story-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 44px;
+  padding: 6px 10px 6px 0;
+  border-radius: 8px;
+  color: var(--ink);
+  text-decoration: none;
+  line-height: 1.4;
+}
+.story-item:hover .story-text {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.story-num {
+  position: relative;
+  z-index: 1;
+  display: inline-grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  background: var(--surface);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.story-text {
+  font-size: 16px;
+}
+.story-list .is-destination .story-item {
+  margin-top: 4px;
+  padding-right: 12px;
+  background: var(--accent-wash);
+}
+.story-list .is-destination .story-num {
+  background: var(--accent);
+  color: #fff;
+}
+.story-list .is-destination .story-text {
+  font-weight: 700;
+}
+.story-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 14px 0 0;
+}
+.story-actions .btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 16px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.btn.btn-primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
+.btn.btn-primary:hover {
+  background: #00552a;
+}
+/* The page's opening note, shown small under the strip. */
+.home-note {
+  font-size: 15px;
+  color: var(--ink-2);
+}
+
+/* "Senegal at a glance": three tables as tabs. */
+.glance-tabs {
+  max-width: 900px;
+  margin: 8px 0 28px;
+}
+.glance-tablist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: -1px;
+}
+.glance-tab {
+  position: relative;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--rule);
+  border-radius: 8px 8px 0 0;
+  background: var(--tint);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ink-2);
+  text-align: left;
+  cursor: pointer;
+}
+.glance-tab:hover {
+  color: var(--ink);
+}
+.glance-tab[aria-selected='true'] {
+  z-index: 1;
+  border-bottom-color: var(--surface);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: inset 0 3px 0 var(--flag-green);
+}
+.glance-panel {
+  padding: 16px 18px 6px;
+  border: 1px solid var(--rule);
+  border-radius: 0 8px 8px 8px;
+  background: var(--surface);
+}
+.glance-panel:focus-visible {
+  outline-offset: -3px;
+}
+/* hidden="until-found" hides only the contents (search can still reach them), so the box itself folds to nothing. */
+.glance-panel[hidden] {
+  padding: 0;
+  border: 0;
+}
+/* The tab names the panel, so the panel's own heading is kept for screen readers and search only. */
+.glance-panel .prose > h3:first-child {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
 .section-cards h2 {
   margin-top: 44px;
 }
@@ -2038,6 +2205,21 @@ code {
   .chart-more::details-content {
     content-visibility: visible;
     display: contents;
+  }
+  /* Every home tab prints, one after the other. */
+  .glance-tablist {
+    display: none !important;
+  }
+  .glance-panel[hidden] {
+    display: block !important;
+    content-visibility: visible !important;
+  }
+  .glance-panel .prose > h3:first-child {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0 0 8px;
+    clip: auto;
   }
   .site-body {
     display: block;

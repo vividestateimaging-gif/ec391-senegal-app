@@ -80,9 +80,12 @@ function TextBox({ title, depth, text, offset }: { title: string; depth: number;
   )
 }
 
-function renderParts(parts: Part[], offset: number, keyPrefix: string) {
+/** Page text parts in order: Markdown, boxes and placed charts. `idUpTo` is the deepest heading level with an anchor id. */
+export function renderParts(parts: Part[], offset: number, keyPrefix: string, idUpTo = 2) {
   return parts.map((p, i) => {
-    if (p.kind === 'md') return <Markdown key={`${keyPrefix}-md-${i}`} text={p.text} headingOffset={offset} pageText />
+    if (p.kind === 'md') {
+      return <Markdown key={`${keyPrefix}-md-${i}`} text={p.text} headingOffset={offset} pageText idUpTo={idUpTo} />
+    }
     if (p.kind === 'box') {
       return <TextBox key={`${keyPrefix}-box-${i}`} title={p.title} depth={p.depth} text={p.text} offset={offset} />
     }

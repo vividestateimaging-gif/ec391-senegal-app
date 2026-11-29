@@ -201,6 +201,56 @@ export function liftFirstHeading(raw: string): LiftedHeading {
   return { heading: null, before: '', after: raw }
 }
 
+export interface HomeText {
+  /** The text before the first "# " heading: the page's opening note. */
+  note: string
+  /** The first "# " block's heading text ("Senegal at a glance"). */
+  glanceTitle: string
+  /** The first "# " block from its heading line up to its first "## " heading. */
+  glanceIntro: string
+  /** The first "# " block's "## " parts, each with its heading line (shown as tabs). */
+  tabs: { title: string; text: string }[]
+  /** Everything from the second "# " heading on (the findings and their placed charts). */
+  rest: string
+  /** The "## " headings of the last "# " block, with their anchor ids (the story strip). */
+  findings: PageHeading[]
+}
+
+/**
+ * The home page text (content/home.md) in the parts the home page lays out:
+ * an opening note, "Senegal at a glance" with its parts as tabs, and the
+ * findings. Nothing is dropped or reordered: the parts join back into the
+ * text. Returns null when the text does not have that shape (fewer than two
+ * "# " headings, or fewer than two "## " parts in the first), and the home
+ * page then shows the text as one block, as before.
+ */
+export function splitHomeText(raw: string): HomeText | null {
+  const lines = raw.replace(/\r\n?/g, '\n').split('\n')
+  const h1: number[] = []
+  const h2: number[] = []
+  let fence = false
+  lines.forEach((line, i) => {
+    if (/^\s*(```|~~~)/.test(line)) fence = !fence
+    if (fence) return
+    if (/^#\s+\S/.test(line)) h1.push(i)
+    else if (H2.test(line)) h2.push(i)
+  })
+  if (h1.length < 2) return null
+  const parts = h2.filter((i) => i > h1[0] && i < h1[1])
+  if (parts.length < 2) return null
+  const join = (a: number, b: number) => lines.slice(a, b).join('\n')
+  const headingText = (i: number) => withoutInternalId(plainHeading(lines[i].replace(/^#+\s+/, '').replace(/\s+#+\s*$/, '')))
+  const last = h1[h1.length - 1]
+  return {
+    note: join(0, h1[0]),
+    glanceTitle: headingText(h1[0]),
+    glanceIntro: join(h1[0], parts[0]),
+    tabs: parts.map((start, k) => ({ title: headingText(start), text: join(start, k + 1 < parts.length ? parts[k + 1] : h1[1]) })),
+    rest: join(h1[1], lines.length),
+    findings: h2.filter((i) => i > last).map((i) => ({ id: slugify(headingText(i)), text: headingText(i) })),
+  }
+}
+
 /**
  * Splits text before its first heading ("# " or "## "), so the From class box
  * can sit between a page's opening paragraphs and its first question.
