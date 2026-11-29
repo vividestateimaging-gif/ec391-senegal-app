@@ -277,14 +277,50 @@
 .log-part-intro {
   color: var(--ink-2);
 }
+/* Each day is a fold: its heading gives the date and the number of entries. */
+.log-day {
+  margin: 6px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.log-day-summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  cursor: pointer;
+  list-style: none;
+}
+.log-day-summary::-webkit-details-marker {
+  display: none;
+}
+.log-day-summary::before {
+  content: '';
+  flex: 0 0 auto;
+  width: 7px;
+  height: 7px;
+  margin-left: 2px;
+  border-right: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+  transform: rotate(-45deg);
+  transition: transform 0.15s ease;
+}
+.log-day[open] > .log-day-summary::before {
+  transform: rotate(45deg);
+}
+.log-day[open] > .log-list {
+  margin-bottom: 12px;
+}
 .log-day-title {
-  margin: 20px 0 8px;
+  margin: 0;
   font-family: var(--sans);
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--ink-3);
+}
+.log-show-all {
+  margin-left: 4px;
 }
 .log-day-count {
   margin-left: 6px;
