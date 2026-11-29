@@ -415,6 +415,22 @@ def src_first_oil() -> dict:
     )
 
 
+def src_lpi(code: str, label: str) -> dict:
+    """Manifest row for a Logistics Performance Index indicator, as section 2 cites it (analysis/s2/common.py).
+
+    Scores come from the World Bank API source 66 JSON (the file the clean step uses). Official ranks have no JSON,
+    only the CSV folder. The WDI copy of the scores is in the manifest too but marked not used, so the JSON is tried
+    first and the folder only when no JSON row exists.
+    """
+    json_path = f"data/raw/lpi/{code}_source66.json"
+    folder = f"data/raw/lpi/{code}/"
+    rows = _manifest_rows()
+    hit = next((r for r in rows if r["file"] == json_path), None) or next((r for r in rows if r["file"].startswith(folder)), None)
+    if hit is None:
+        raise KeyError(f"no LPI manifest row for {code}")
+    return {"name": f"World Bank Logistics Performance Index, {code} ({label})", "url": hit["url"], "retrieved": hit["retrieved"]}
+
+
 # ----------------------------------------------------------------------------
 # Ranks: 1 = best (highest value unless higher_is_better=False), always "of N"
 # ----------------------------------------------------------------------------

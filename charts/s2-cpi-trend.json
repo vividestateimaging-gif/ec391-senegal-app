@@ -592,6 +592,11 @@
    "retrieved": "2026-11-07"
   },
   {
+   "name": "Transparency International, The ABCs of the CPI: How the Corruption Perceptions Index is calculated (11 Feb 2025)",
+   "url": "https://www.transparency.org/en/news/how-cpi-scores-are-calculated",
+   "retrieved": "2026-11-26"
+  },
+  {
    "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
    "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
    "retrieved": "2026-11-07"

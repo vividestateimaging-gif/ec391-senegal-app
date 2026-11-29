@@ -4,6 +4,10 @@ Inputs: data/clean/macro_poverty.csv (WDI and the April 2025 WDI archive), data/
 config/peers.json. Survey names come from data/raw/wdi/footnotes_SI.POV.DDAY_focus4.json (listed in
 data/MANIFEST.csv), because no clean file carries them yet (requested from data-puller). Only text
 labels are read from it. Every year and value comes from the clean file.
+Two saved provider pages back the notes and are cited in the sources (each has its own manifest row):
+the World Bank's June 2025 factsheet that set $3.00 in place of $2.15 (s2-poverty-300) and the World
+Bank Microdata Library page of Senegal's EHCVM survey (all three charts). The build stops if either
+page stops saying what the notes say.
 Writes: charts/s2-poverty-300.json, s2-poverty-215.json, s2-gini.json, analysis/s2/facts/poverty.json
 Run: .venv/bin/python analysis/s2/poverty.py
 """
@@ -57,6 +61,16 @@ for _key, _v in FOOTNOTES.items():
     _iso, _, _yr = _key.split("~")
     if int(_yr.replace("YR", "")) >= int(W[POV300].columns.min()) and "consumption data" not in _v["footnote"]:
         raise ValueError(f"{_key} is not consumption-based: {_v['footnote']}")
+
+# The notes say $3.00 replaced $2.15 (2017 PPP) and call EHCVM the harmonized household survey of the WAEMU
+# countries. Check both against the saved provider pages, using the line values from the clean labels.
+_d300, _d215 = (LINE[k].split(" ")[0] for k in (POV300, POV215))
+_ppp215 = re.search(r"\((\d{4}) PPP\)", LINE[POV215]).group(1)
+c.page_says(c.POVERTY_LINE_PAGE, f"new international poverty line of {_d300} per person per day",
+            f"which replaces the previous {_d215} poverty line based on {_ppp215} PPPs")
+c.page_says(c.EHCVM_PAGE, f"Senegal {HARMONIZED}", "(WAEMU) Household Survey harmonization Project",
+            "harmonized, regional standards")
+SRC_LINE_PAGE, SRC_SURVEY_PAGE = c.page_source(c.POVERTY_LINE_PAGE), c.page_source(c.EHCVM_PAGE)
 
 
 def survey_years(code: str, iso: str) -> list[int]:
@@ -179,8 +193,9 @@ def poverty_chart(code: str, chart_id: str, main: bool) -> None:
         "y_label": f"Population below {LINE[code]}, %",
         "units": "percent of population",
         "data": {"series": series},
-        "sources": ([c.wdi_source(POV300, f"poverty headcount at {LINE[POV300]}")] if main else [c.poverty_archive_source()])
-                   + [c.poverty_footnotes_source(), c.regions_source()],
+        "sources": ([c.wdi_source(POV300, f"poverty headcount at {LINE[POV300]}"), SRC_LINE_PAGE] if main
+                    else [c.poverty_archive_source()])
+                   + [c.poverty_footnotes_source(), SRC_SURVEY_PAGE, c.regions_source()],
         "note": (f"{lead} Points are household survey years, so the gaps between them are long. " + caveat() +
                  f" {NAMES[SSF]} is the World Bank regional estimate, which fills the years between surveys. "
                  f"Ranks (1 = least poor) use each economy's latest survey from {RECENT_FROM} on, World Bank aggregates excluded. "
@@ -230,7 +245,7 @@ c.write_chart({
     "y_label": "Gini index, 0 (equal) to 100 (unequal)",
     "units": UNIT[GINI],
     "data": {"series": [s for s in (survey_series(GINI, i) for i in FOCUS4) if s]},
-    "sources": [c.wdi_source(GINI, "Gini index"), c.poverty_footnotes_source(), c.regions_source()],
+    "sources": [c.wdi_source(GINI, "Gini index"), c.poverty_footnotes_source(), SRC_SURVEY_PAGE, c.regions_source()],
     "note": ("Gini index of household consumption per person from the same surveys as the poverty figures. "
              "0 means everyone has the same, 100 means one person has everything. The World Bank publishes no regional Gini, "
              f"so the regional comparison is the median of the {len(ssa_recent)} Sub-Saharan economies with a survey from {RECENT_FROM} on. "

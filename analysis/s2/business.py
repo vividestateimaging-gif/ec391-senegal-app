@@ -7,6 +7,9 @@ old context, with the note that the World Bank discontinued the report in 2021 a
 
 Inputs: data/clean/gov_bready.csv, data/clean/gov_doing_business.csv, data/clean/regions.csv,
 config/peers.json, data/raw/doing_business/README.md (statement URL, date and quote, via common.db_statement).
+The statement itself is saved under data/raw/doing_business/ with its own manifest row, which gives the chart
+source (name, URL, retrieved date), and common.db_statement stops the build unless the saved page shows the
+date, the quote and the decision to discontinue.
 Writes: charts/s2-bready-pillars.json, charts/s2-bready-topics.json, charts/s2-doing-business.json,
 analysis/s2/facts/business.json
 Run: .venv/bin/python analysis/s2/business.py

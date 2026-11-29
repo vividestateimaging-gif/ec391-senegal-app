@@ -9,6 +9,11 @@ WGI ranks are computed from the estimate (the percentile rank was retired in the
 The radar and trend show the 0-100 governance score, a linear rescaling of the estimate.
 There is no Sub-Saharan aggregate for WGI or CPI, so the regional average is the unweighted mean
 of the Sub-Saharan economies with a value, computed here.
+The method sentences in the notes rest on saved provider pages, cited in the sources (each has its
+own manifest row): the WDI July 2026 release note, the WGI documentation page and the WGI 2025
+methodology paper (s2-wgi-radar, and the documentation page on s2-wgi-rule-of-law too), and
+Transparency International's CPI methodology explainer (s2-cpi-trend). The build stops if an HTML
+page stops saying what the note says.
 """
 from __future__ import annotations
 
@@ -39,6 +44,14 @@ Y = int(max(EST[d].loc[F].dropna().index.max() for d in DIMS))
 Y0 = Y - WINDOW
 SWITCH = [i for i in c.switcher_isos() if all(i in SC[d].index for d in DIMS)]
 src_wgi, src_reg = c.wgi_source(), c.regions_source()
+# Provider pages behind "The World Bank no longer publishes percentile ranks" and "a linear rescaling of the WGI
+# estimate between fixed best and worst benchmarks". The paper is the primary document (its Annex 1 compares the old
+# and new outputs) and is cited only, because its text cannot be searched here.
+c.page_says(c.WGI_RELEASE_NOTE_PAGE, "replacing previous percentile ranks")
+c.page_says(c.WGI_DOCUMENTATION_PAGE, "as an absolute score, ranging from 0 to 100",
+            "mapped linearly between these two benchmarks")
+src_wgi_note, src_wgi_doc = c.page_source(c.WGI_RELEASE_NOTE_PAGE), c.page_source(c.WGI_DOCUMENTATION_PAGE)
+src_wgi_paper = c.page_source(c.WGI_METHODOLOGY_PAPER)
 
 ranks = {}          # ranks[d][iso] in year Y
 ranks0 = {}         # ranks in Y0
@@ -96,7 +109,7 @@ c.write_chart({
     "type": "radar",
     "units": "governance score, 0 (worst) to 100 (best)",
     "data": {"axes": [DIM_NAME[d] for d in DIMS], "series": radar_series},
-    "sources": [src_wgi, src_reg],
+    "sources": [src_wgi, src_wgi_note, src_wgi_doc, src_wgi_paper, src_reg],
     "note": ("The 0 to 100 governance score is a linear rescaling of the WGI estimate between fixed best and worst benchmarks. "
              "It is not a percentile. The World Bank no longer publishes percentile ranks, so our ranks come from the estimate, "
              "with 1 = best. "
@@ -171,7 +184,7 @@ c.write_chart({
     "y_label": f"{DIM_NAME[TREND_DIM]} score, 0 (worst) to 100 (best)",
     "units": "governance score, 0 to 100",
     "data": {"series": trend},
-    "sources": [src_wgi, src_reg],
+    "sources": [src_wgi, src_wgi_doc, src_reg],
     "note": (f"{DIM_NAME[TREND_DIM]} measures confidence in the rules of society: contract enforcement, property rights, the police and the courts. "
              "Score = linear rescaling of the WGI estimate, not a percentile. Regional ranks come from the estimate, with 1 = best. "
              "The Sub-Saharan line is the unweighted mean of the Sub-Saharan economies with a score each year, our calculation. "
@@ -199,6 +212,12 @@ CY = sorted(int(y) for y in SCORE.columns)
 C0, C1 = CY[0], CY[-1]
 CSWITCH = [i for i in c.switcher_isos() if i in SCORE.index]
 src_cpi = c.cpi_source()
+# TI's methodology explainer backs three sentences of the trend note: what the CPI measures, that ranks move with the
+# number of countries, and that scores are comparable only from the first year shown on.
+c.page_says(c.CPI_METHOD_PAGE, "according to experts and businesspeople",
+            "Ranks can change merely if the number of countries included in the index changes",
+            f"only CPI results from {C0} onwards can be compared")
+src_cpi_method = c.page_source(c.CPI_METHOD_PAGE)
 
 cpi_rank = {}
 ti_mismatch = 0
@@ -235,7 +254,7 @@ c.write_chart({
     "y_label": "CPI score, 0 (highly corrupt) to 100 (very clean)",
     "units": "CPI score, 0 to 100",
     "data": {"series": trend},
-    "sources": [src_cpi, src_reg],
+    "sources": [src_cpi, src_cpi_method, src_reg],
     "note": (f"Transparency International scores perceived public-sector corruption from expert and business surveys. "
              f"Scores are comparable only from {C0} on, so earlier editions are left out. TI warns that ranks move when the number of "
              f"countries changes ({min(gn.values())} to {max(gn.values())} over these years), so the score leads. Senegal's {C1} score has a "

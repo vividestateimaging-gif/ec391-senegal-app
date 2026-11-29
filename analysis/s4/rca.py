@@ -653,7 +653,9 @@ def main() -> None:
         label = names.get(c, c) if c != "SSF" else f"Sub-Saharan Africa ({n_ssa_baci} BACI exporters combined)"
         ser_f.append(series(label, c, years, [r1(100 * v) if pd.notna(v) else None for v in d]))
     w = fuel_sen["w_share"].reindex(years)
-    ser_f.append(series("World", "WLD", years, [r1(100 * v) for v in w]))
+    # The world line is HS 27 over all BACI exporters' combined exports, an aggregate. The endowment table's World cell
+    # for the fuel share is a median across economies, so both labels say which they are (grade report, smaller items).
+    ser_f.append(series("World (all BACI exporters combined)", "WLD", years, [r1(100 * v) for v in w]))
     # Points where a switcher country exported goods but no fuels: drawn as 0, listed in the results for the record.
     zero_pts = fuel[fuel["iso3"].isin(codes + ["SSF"]) & (fuel["share"] == 0)].sort_values(["iso3", "year"])
     results["fuel"]["zero_fuel_points"] = [[str(r.iso3), int(r.year)] for r in zero_pts.itertuples()]
@@ -675,7 +677,9 @@ def main() -> None:
                 f"WDI resource rents stop in {rents_last_year()}, so this share is the trade-based resource indicator for later years. "
                 f"Shares are rounded to one decimal, so 0 means fuels were absent or under 0.05% of the economy's exports that year "
                 f"({len(zero_pts)} points among the countries in the switcher had no fuel exports at all). "
-                f"A gap means the economy has no exports in BACI that year. {NOTE_LATEST}"
+                f"A gap means the economy has no exports in BACI that year. "
+                f"The World line is an aggregate, HS 27 over the combined exports of every BACI exporter, not a median across economies "
+                f"(the endowment scorecard's World cell for the fuel share is the median, so the two differ). {NOTE_LATEST}"
             ),
             "takeaway": (
                 f"Fuels went from {fuel_sen.loc[LATEST_COMPLETE, 'share'] * 100:.0f}% of Senegal's exports in {LATEST_COMPLETE} to {fuel_sen.loc[LATEST, 'share'] * 100:.0f}% in {LATEST}, "

@@ -342,22 +342,31 @@ def main() -> None:
     results["literacy"] = {c: {"value": r1(lit_latest.loc[c, "value"]), "year": int(lit_latest.loc[c, "year"])} for c in default + ["SSF", "WLD"] if c in lit_latest.index}
     results["literacy_rank"] = {**lit_rank, "window_from": RENTS_YEAR - 5}
 
-    def lit_cell(c: str) -> str | None:
+    def lit_cell(c: str, tag: str = "") -> str | None:
         if c not in lit_latest.index:
             return None
-        return f"{lit_latest.loc[c, 'value']:.0f} ({int(lit_latest.loc[c, 'year'])})"
+        return f"{lit_latest.loc[c, 'value']:.0f} ({int(lit_latest.loc[c, 'year'])}{', ' + tag if tag else ''})"
+
+    def tagged(v, fmt: str, tag: str) -> str | None:
+        """Region and world cells say what they are: a median across economies, a WDI aggregate, or the region treated
+        as one economy (grade report, smaller items: the fuel-share chart's World is an aggregate, this table's a median)."""
+        if v is None or pd.isna(v):
+            return None
+        return f"{float(v):{fmt}} ({tag})"
+
+    MEDIAN, AGG, ONE = "median", "WDI aggregate", "region as one economy"
 
     # ------------------------------------------------------------------ endowment scorecard (table)
-    cols = ["Endowment measure", names[FOCUS], names["CIV"], names["GHA"], names["MLI"], "Sub-Saharan Africa", "World", f"{names[FOCUS]} rank, world", f"{names[FOCUS]} rank, Sub-Saharan Africa"]
+    cols = ["Endowment measure", names[FOCUS], names["CIV"], names["GHA"], names["MLI"], "Sub-Saharan Africa (what the cell is)", "World (what the cell is)", f"{names[FOCUS]} rank, world", f"{names[FOCUS]} rank, Sub-Saharan Africa"]
     rows = [
-        [f"Capital per worker, {PWT_YEAR} (2021 US$, PPP)", *[r0(kl.get(c)) for c in default], r0(medians["kl_ssa_median"]), r0(medians["kl_world_median"]), rank_text(kl_rank, "global"), rank_text(kl_rank, "regional")],
-        [f"Human capital index, {PWT_YEAR} (PWT hc)", *[r2(hc.get(c)) for c in default], r2(medians["hc_ssa_median"]), r2(medians["hc_world_median"]), rank_text(hc_rank, "global"), rank_text(hc_rank, "regional")],
-        [f"Labour abundance ratio, {PWT_YEAR}", *[ratios[c][factors[0][0]] for c in default], ratios["SSF"][factors[0][0]], 1.0, None, None],
-        [f"Capital abundance ratio, {PWT_YEAR}", *[ratios[c][factors[1][0]] for c in default], ratios["SSF"][factors[1][0]], 1.0, None, None],
-        [f"Human capital abundance ratio, {PWT_YEAR}", *[ratios[c][factors[2][0]] for c in default], ratios["SSF"][factors[2][0]], 1.0, None, None],
-        [f"Natural resource rents, {RENTS_YEAR} (% of GDP)", *[r1(r21.get(c)) for c in default], r1(r21.get("SSF")), r1(r21.get("WLD")), rank_text(rents_rank, "global"), rank_text(rents_rank, "regional")],
-        [f"Fuel (HS 27) share of goods exports, {TRADE_YEAR} (%)", *[r1(fuel_share.get(c)) for c in default], results["fuel_share_pct"]["SSA_median"], results["fuel_share_pct"]["World_median"], rank_text(fuel_rank, "global"), rank_text(fuel_rank, "regional")],
-        ["Adult literacy, % (latest year)", *[lit_cell(c) for c in default], lit_cell("SSF"), lit_cell("WLD"), rank_text(lit_rank, "global"), rank_text(lit_rank, "regional")],
+        [f"Capital per worker, {PWT_YEAR} (2021 US$, PPP)", *[r0(kl.get(c)) for c in default], tagged(medians["kl_ssa_median"], ",.0f", MEDIAN), tagged(medians["kl_world_median"], ",.0f", MEDIAN), rank_text(kl_rank, "global"), rank_text(kl_rank, "regional")],
+        [f"Human capital index, {PWT_YEAR} (PWT hc)", *[r2(hc.get(c)) for c in default], tagged(medians["hc_ssa_median"], ".2f", MEDIAN), tagged(medians["hc_world_median"], ".2f", MEDIAN), rank_text(hc_rank, "global"), rank_text(hc_rank, "regional")],
+        [f"Labour abundance ratio, {PWT_YEAR}", *[ratios[c][factors[0][0]] for c in default], tagged(ratios["SSF"][factors[0][0]], ".2f", ONE), "1 (by construction)", None, None],
+        [f"Capital abundance ratio, {PWT_YEAR}", *[ratios[c][factors[1][0]] for c in default], tagged(ratios["SSF"][factors[1][0]], ".2f", ONE), "1 (by construction)", None, None],
+        [f"Human capital abundance ratio, {PWT_YEAR}", *[ratios[c][factors[2][0]] for c in default], tagged(ratios["SSF"][factors[2][0]], ".2f", ONE), "1 (by construction)", None, None],
+        [f"Natural resource rents, {RENTS_YEAR} (% of GDP)", *[r1(r21.get(c)) for c in default], tagged(r21.get("SSF"), ".1f", AGG), tagged(r21.get("WLD"), ".1f", AGG), rank_text(rents_rank, "global"), rank_text(rents_rank, "regional")],
+        [f"Fuel (HS 27) share of goods exports, {TRADE_YEAR} (%)", *[r1(fuel_share.get(c)) for c in default], tagged(results["fuel_share_pct"]["SSA_median"], ".1f", MEDIAN), tagged(results["fuel_share_pct"]["World_median"], ".1f", MEDIAN), rank_text(fuel_rank, "global"), rank_text(fuel_rank, "regional")],
+        ["Adult literacy, % (latest year)", *[lit_cell(c) for c in default], lit_cell("SSF", AGG), lit_cell("WLD", AGG), rank_text(lit_rank, "global"), rank_text(lit_rank, "regional")],
     ]
     write_chart(
         {
@@ -376,7 +385,9 @@ def main() -> None:
             ],
             "note": (
                 "Abundance ratios = country share of the world supply of the factor divided by its share of world GDP (her second measure), computed over the World Bank economies with PWT data, "
-                "so the World column is 1 by construction and the Sub-Saharan Africa column treats the region as one economy. Medians (capital per worker, human capital, fuel share) and WDI aggregates (rents, literacy) fill the other region and world cells. "
+                "so the World cell is 1 by construction and the Sub-Saharan Africa cell treats the region as one economy. Every other region and world cell says what it is: "
+                "(median) is the median across World Bank economies with data, (WDI aggregate) is the World Bank's own regional or world figure. "
+                "So the fuel-share World cell here is a median across economies, not the world's own fuel share, which the fuels chart draws as an aggregate line. "
                 f"Fuel share ranks are among the {fuel_rank['global_n']} World Bank economies exporting in {TRADE_YEAR}. Literacy ranks use each economy's latest value from {RENTS_YEAR - 5} on "
                 f"({lit_rank['global_n']} economies). {NOTE_LATEST}"
             ),

@@ -1,0 +1,184 @@
+{
+ "start": 2005,
+ "end": 2025,
+ "window": 20,
+ "levels": {
+  "usd_end_bn": 37.0065,
+  "usd_start_bn": 11.009,
+  "usd_multiple": 3.3615,
+  "ppp_end_bn": 103.4295,
+  "ppp_to_usd_ratio": 2.7949,
+  "dollar_dips": [
+   {
+    "year": 2009,
+    "usd_change_pct": -4.2015,
+    "real_growth": 2.7521,
+    "fx_change_pct": 5.4469
+   },
+   {
+    "year": 2010,
+    "usd_change_pct": -0.1521,
+    "real_growth": 3.3909,
+    "fx_change_pct": 5.2097
+   },
+   {
+    "year": 2012,
+    "usd_change_pct": -0.8612,
+    "real_growth": 4.003,
+    "fx_change_pct": 8.3412
+   },
+   {
+    "year": 2015,
+    "usd_change_pct": -10.216,
+    "real_growth": 6.367,
+    "fx_change_pct": 19.7373
+   }
+  ],
+  "dip_years_with_cfa_weaker": [
+   2009,
+   2010,
+   2012,
+   2015
+  ]
+ },
+ "size": {
+  "rank_year": 2024,
+  "rank": {
+   "global": 109,
+   "global_n": 200,
+   "regional": 14,
+   "regional_n": 46,
+   "value": 32169996051.8502
+  },
+  "sen_pct_of_peer_end": {
+   "CIV": 37.0905,
+   "GHA": 32.4022,
+   "MLI": 123.0714
+  },
+  "n_end": 186,
+  "n_rank_year": 200
+ },
+ "pc_usd": {
+  "end": 1954.7117,
+  "ssf_end": 1673.0708,
+  "rank_year": 2024,
+  "rank": {
+   "global": 168,
+   "global_n": 200,
+   "regional": 20,
+   "regional_n": 46,
+   "value": 1738.7322
+  },
+  "years_above_ssf": [
+   2023,
+   2024,
+   2025
+  ],
+  "income_group": "Lower middle income",
+  "peers_end": {
+   "CIV": 3050.102,
+   "GHA": 3257.1589,
+   "MLI": 1193.276
+  }
+ },
+ "pc_ppp": {
+  "end": 5463.2183,
+  "ssf_end": 5785.9949,
+  "pct_of_ssf": 94.4214,
+  "rank_year": 2024,
+  "rank": {
+   "global": 160,
+   "global_n": 195,
+   "regional": 20,
+   "regional_n": 46,
+   "value": 5097.2432
+  },
+  "n_end": 185,
+  "missing_latest": {
+   "n": 10,
+   "n_above_sen": 9
+  },
+  "peers_end": {
+   "CIV": 8208.909,
+   "GHA": 8610.2797,
+   "MLI": 3502.7613
+  }
+ },
+ "growth": {
+  "cagr": 4.4363,
+  "cagr_ssf": 3.5364,
+  "cagr_pc": 1.7469,
+  "cagr_pc_ssf": 0.8372,
+  "implied_pop_growth": 2.6432,
+  "first_half": {
+   "from": 2005,
+   "to": 2015,
+   "cagr": 3.5229
+  },
+  "second_half": {
+   "from": 2015,
+   "to": 2025,
+   "cagr": 5.3579
+  },
+  "min_year": 2011,
+  "min": 1.3341,
+  "max_year": 2017,
+  "max": 7.4075,
+  "end_growth": 6.6823,
+  "rank_cagr": {
+   "global": 45,
+   "global_n": 183,
+   "regional": 17,
+   "regional_n": 46,
+   "value": 4.4363
+  },
+  "rank_cagr_pc": {
+   "global": 89,
+   "global_n": 183,
+   "regional": 21,
+   "regional_n": 46,
+   "value": 1.7469
+  },
+  "peers_cagr": {
+   "CIV": 5.3496,
+   "GHA": 5.8,
+   "MLI": 3.9924
+  },
+  "peers_cagr_pc": {
+   "CIV": 2.8072,
+   "GHA": 3.4672,
+   "MLI": 0.8118
+  },
+  "years_faster_than_ssf": [
+   2012,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2023,
+   2024,
+   2025
+  ]
+ },
+ "ranks_table": {
+  "ppp_rank": {
+   "global": 102,
+   "global_n": 195,
+   "regional": 14,
+   "regional_n": 46,
+   "value": 94309111914.9175
+  },
+  "end_growth_rank": {
+   "global": 20,
+   "global_n": 186,
+   "regional": 7,
+   "regional_n": 46,
+   "value": 6.6823
+  },
+  "rank_year_ppp": 2024
+ }
+}

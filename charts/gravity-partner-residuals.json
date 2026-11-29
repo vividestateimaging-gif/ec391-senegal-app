@@ -255,6 +255,11 @@
    "retrieved": "2026-11-07"
   },
   {
+   "name": "WTO Trade Policy Review WT/TPR/S/362, WAEMU members, common report (Sept 2017), list of ECOWAS members",
+   "url": "https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
    "name": "WTO RTA database, full RTA list export (RTA 36 ECOWAS, RTA 97 WAEMU)",
    "url": "https://rtais.wto.org/UI/ExportAllRTAList.aspx",
    "retrieved": "2026-11-07"
@@ -270,7 +275,7 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "Ratio = exp(mean of log observed minus log predicted) over 2020-2024, from the pooled OLS models. Partners ranked by total exports over the window, top 20 shown, each with at least three years of positive exports. The size-and-distance model has no dummies, so neighbours and bloc partners show up as large positive gaps. The full model gives the border, France, ECOWAS and WAEMU dummies credit for part of those gaps. Sample: Senegal's goods exports to every country that appears as an importer in BACI, 2003 to 2024 (201 partners, 4362 partner-years, of which 907 or 21% record zero exports). OLS uses the 3455 positive flows, PPML uses all 4362. Partners without World Bank coordinates or WDI GDP are dropped (0.19% of Senegal's exports). Distance is the great-circle distance between Dakar and the partner capital from World Bank coordinates, a fallback used pending the professor's approval of the CEPII Gravity dataset. Known coordinate issues: Mali's World Bank point sits 115 km from Bamako, and Cote d'Ivoire's point is labelled Yamoussoukro but sits at Abidjan. BACI values are mirror-reconciled from both partners' customs reports. Against WDI's balance-of-payments goods series (BX.GSR.MRCH.CD and BM.GSR.MRCH.CD, 2003 to 2023), they run close for Senegal's exports (median gap plus 6%), unlike imports, which are 31% to 56% above WDI and are not used here. 2003 is the first complete BACI year for Senegal. 2024 is the least complete BACI year and the year crude oil exports took off (HS 2709, 919 million US$, against at most 34 million a year in 2003-2023).",
+ "note": "Ratio = exp(mean of log observed minus log predicted) over 2020-2024, from the pooled OLS models. Partners ranked by total exports over the window, top 20 shown, each with at least three years of positive exports. The size-and-distance model has no dummies, so neighbours and bloc partners show up as large positive gaps. The full model gives the border, France, ECOWAS and WAEMU dummies credit for part of those gaps. Sample and distance caveats: see the coefficients table.",
  "takeaway": "Relative to size and distance alone, the biggest gaps are Australia (403 times, 98% of it HS 71, Precious stones and metals (mostly gold)), India (185 times, 76% of it HS 28, Inorganic and organic chemicals), United Arab Emirates (93 times, 96% of it HS 71, Precious stones and metals (mostly gold)), single commodities sold to a few distant buyers that no gravity variable captures. For the West African markets the border and bloc dummies close most of the gap: Mali from 86.0 to 1.5 times, Côte d'Ivoire from 17.6 to 1.5 times, Burkina Faso from 14.3 to 1.3 times.",
  "rubric_rows": [
   "3.7",

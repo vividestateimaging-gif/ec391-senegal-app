@@ -34,6 +34,7 @@ import numpy as np
 import pandas as pd
 import statsmodels.api as sm
 import statsmodels.formula.api as smf
+from scipy import stats
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 CLEAN = ROOT / "data" / "clean"
@@ -221,6 +222,26 @@ BLOC_CHECK = {
     "ecowas_used_not_in_desta": sorted(ECOWAS - desta_ecowas),
     "ecowas_exits_after_sample": ECOWAS_EXITS,
 }
+# The WTO's own list of ECOWAS members (Trade Policy Review of the WAEMU members, 2017, footnote 14, quoted in
+# dummies.json) must equal the membership used for 2003 to 2024. That check is what lets the dummy note say Mauritania
+# is not an ECOWAS member: the WTO list omits it, although DESTA's dyads file pairs it with the ECOWAS treaty and carries
+# no withdrawal flag. No saved source gives a withdrawal date, so the note states none (reviews/ai-checks/F-20261126-5.md).
+WTO_ECOWAS = set(D["blocs"]["ecowas_members_wto_tpr_2017_fn14"])
+assert WTO_ECOWAS == ECOWAS_ALL, f"ECOWAS membership used differs from the WTO list: {sorted(WTO_ECOWAS ^ ECOWAS_ALL)}"
+NAME_OF = dy.drop_duplicates("partner_iso3").set_index("partner_iso3")["partner_name"].to_dict()
+
+
+def country_name(iso: str) -> str:
+    return NAME_OF.get(iso) or PEERS_CFG["countries"][iso]["name"]
+
+
+DESTA_ONLY = BLOC_CHECK["ecowas_in_desta_not_used"]      # in DESTA's ECOWAS dyads but not in the WTO list
+DESTA_MISSING = BLOC_CHECK["ecowas_used_not_in_desta"]   # in the WTO list but missing from DESTA's ECOWAS dyads
+assert len(DESTA_ONLY) == 1 and len(DESTA_MISSING) == 1, "the dummy note names one partner on each side of the DESTA check"
+DESTA_ONLY_NAME, DESTA_MISSING_NAME = country_name(DESTA_ONLY[0]), country_name(DESTA_MISSING[0])
+_desta_years = sorted(dy.loc[dy["base_treaty"] == "367", "year_signed"].unique())
+assert len(_desta_years) == 1, f"DESTA's ECOWAS dyads carry more than one signing year: {_desta_years}"
+DESTA_ECOWAS_YEAR = _desta_years[0]
 
 
 # --------------------------------------------------------------------------- panel
@@ -331,15 +352,33 @@ def stars(p: float) -> str:
     return next((s for level, s in STAR_LEVELS if p < level), "")
 
 
+def p_from_z(res, k: str) -> float:
+    """Two-sided p-value recomputed from coefficient / SE with the distribution statsmodels used (normal unless use_t)."""
+    z = abs(float(res.params[k]) / float(res.bse[k]))
+    if res.use_t:
+        return float(2 * stats.t.sf(z, getattr(res, "df_resid_inference", res.df_resid)))
+    return float(2 * stats.norm.sf(z))
+
+
+def cov_settings(res) -> dict:
+    """Covariance type and the small-sample settings behind the standard errors, for the rounding check in results.md."""
+    kwds = {k: v for k, v in getattr(res, "cov_kwds", {}).items() if isinstance(v, (bool, int, float, str))}
+    return {"cov_type": str(res.cov_type), "use_t": bool(res.use_t), **kwds}
+
+
 def coef_table(res, res_hc1) -> dict:
     out = {}
     for k, _ in VARS:
         if k not in res.params.index:
             continue
-        b, se, p, se_type = float(res.params[k]), float(res.bse[k]), float(res.pvalues[k]), "clustered by partner"
+        r, se_type = res, "clustered by partner"
         if k == "colony_fra":  # one partner = one cluster, the clustered SE is degenerate
-            se, p, se_type = float(res_hc1.bse[k]), float(res_hc1.pvalues[k]), "HC1 robust (single-partner dummy)"
-        out[k] = {"coef": b, "se": se, "p": p, "ci_low": b - 1.96 * se, "ci_high": b + 1.96 * se, "se_type": se_type}
+            r, se_type = res_hc1, "HC1 robust (single-partner dummy)"
+        b, se, p = float(r.params[k]), float(r.bse[k]), float(r.pvalues[k])
+        p_check = p_from_z(r, k)  # the p-value the text quotes, recomputed from z, must be the same number
+        assert abs(p - p_check) < 1e-9, f"{k}: statsmodels p {p} differs from the recomputed {p_check}"
+        out[k] = {"coef": b, "se": se, "p": p, "z": b / se, "p_recomputed": p_check,
+                  "ci_low": b - 1.96 * se, "ci_high": b + 1.96 * se, "se_type": se_type}
     return out
 
 
@@ -475,6 +514,16 @@ for m in MODELS.values():
     for var, c in m["coef"].items():
         c["plain_english"] = plain(var, c, m["coef"])
 
+# Arithmetic behind the percent effects and the p-values the text quotes, printed in results.md so a reader can
+# re-derive them. The text uses the unrounded coefficients, so the same formula on the rounded ones can differ by 0.1.
+PCT_ROWS = [{"model": key, "var": var, "coef": MODELS[key]["coef"][var]["coef"],
+             "exact_pct": pct_step(MODELS[key]["coef"][var]["coef"]),
+             "exact_pct_from_rounded_coef": pct_step(round(MODELS[key]["coef"][var]["coef"], 2)),
+             "linear_approx_pct": MODELS[key]["coef"][var]["coef"] * STEP_PCT}
+            for key in ("ols_core", "ols_full", "ppml_full") for var in ("ln_gdp", "ln_dist")]
+COV_SETTINGS = {"ols_clustered": cov_settings(ols_full), "ols_hc1_france_row": cov_settings(ols_full_hc1),
+                "ppml_clustered": cov_settings(ppml_full), "ppml_hc1_france_row": cov_settings(ppml_full_hc1)}
+
 
 def benchmark_phrase(b: float) -> str:
     lo, hi = min(B_Y0, B_Y1), max(B_Y0, B_Y1)
@@ -497,7 +546,9 @@ def rnd(x, nd=3):
 
 
 def fmt_coef(c: dict) -> str:
-    return f"{c['coef']:.2f} ({c['se']:.2f}){stars(c['p'])}"
+    """'coefficient (SE)' with significance stars, or with the p-value when the coefficient earns no star."""
+    s = stars(c["p"])
+    return f"{c['coef']:.2f} ({c['se']:.2f}){s}" if s else f"{c['coef']:.2f} ({c['se']:.2f}), p = {c['p']:.2f}"
 
 
 def write_chart(cid: str, **fields) -> None:
@@ -581,16 +632,29 @@ DATA_NOTE = (
 DUMMY_NOTE = (
     "Dummies: land border (Mauritania, Mali, Guinea, Guinea-Bissau, The Gambia, from the World Bank country overview and "
     "WTO TPR 2003), France as former colonial power (World Bank CPF FY20-24 and IEG 2006), ECOWAS and WAEMU membership "
-    "from the WTO RTA database and BCEAO via config/peers.json, cross-checked with DESTA v2.3. ECOWAS membership is as it "
-    f"stood in {Y0} to {Y1}: {and_list(EXIT_NAMES)} left only on {EXIT_TEXT}, Guinea is a member although DESTA omits "
-    f"it, and Mauritania had withdrawn before {Y0}. Every WAEMU partner uses the CFA franc and no other partner does, so "
+    "from the WTO RTA database and BCEAO via config/peers.json, cross-checked with DESTA v2.3 and with the WTO's list of "
+    f"the {len(ECOWAS_ALL)} ECOWAS members (WTO Trade Policy Review of the WAEMU members, 2017, footnote 14). ECOWAS "
+    f"membership is as it stood in {Y0} to {Y1}: {and_list(EXIT_NAMES)} left only on {EXIT_TEXT}, {DESTA_MISSING_NAME} is a "
+    f"member although DESTA omits it, and {DESTA_ONLY_NAME} is not an ECOWAS member in the WTO list although DESTA's dyads "
+    f"pair it with the {DESTA_ECOWAS_YEAR} ECOWAS treaty (no saved source gives its withdrawal, so no date is stated). "
+    "Every WAEMU partner uses the CFA franc and no other partner does, so "
     "WAEMU membership and common currency are one dummy. A French-language dummy is not coded because no approved file "
     "carries official languages. It waits for the CEPII Gravity dataset, pending the professor's approval. Senegal's own "
     "GDP is absorbed by the year effects."
 )
 SE_NOTE = (f"Standard errors in parentheses are clustered by partner (each partner appears up to {MAX_T} times). France is "
            "a single partner, so its row uses heteroskedasticity-robust (HC1) standard errors instead. "
-           + ", ".join(f"{s} p below {level:g}" for level, s in STAR_LEVELS) + ".")
+           + ", ".join(f"{s} p below {level:g}" for level, s in STAR_LEVELS) + ". Cells without a star show the p-value.")
+# The percent effects in the text use one exact formula for GDP and distance alike, on the unrounded coefficients.
+_g, _d = full["ln_gdp"]["coef"], full["ln_dist"]["coef"]
+PCT_NOTE = (f"Percent effects for a {STEP_PCT}% step use the exact formula, {1 + STEP_PCT / 100:g} to the power of the "
+            f"unrounded coefficient minus 1, for GDP and distance alike: {_g:.4f} gives {pct_step(_g):.1f}% and {_d:.4f} gives "
+            f"{pct_step(_d):.1f}%.")
+if f"{pct_step(round(_g, 2)):.1f}" != f"{pct_step(_g):.1f}":
+    PCT_NOTE += (f" From the rounded {_g:.2f} the same formula gives {pct_step(round(_g, 2)):.1f}%, so the figure in the text "
+                 f"comes from the unrounded coefficient.")
+# The sample and distance paragraph (DATA_NOTE) appears once, under the coefficients table. The other charts point to it.
+CAVEAT_POINTER = "Sample and distance caveats: see the coefficients table."
 
 # ---- Chart 1: coefficient table
 rows = []
@@ -627,7 +691,7 @@ write_chart(
           "rows": rows},
     sources=SOURCES_ALL,
     note=f"log(exports) = a + b1 log(GDP partner) + b2 log(distance) + c1 border + c2 France + c3 ECOWAS + c4 WAEMU + year effects. "
-         f"No importer fixed effects: with one exporter they would absorb distance and every partner-level variable. {SE_NOTE} "
+         f"No importer fixed effects: with one exporter they would absorb distance and every partner-level variable. {SE_NOTE} {PCT_NOTE} "
          f"{DATA_NOTE} {DUMMY_NOTE} {BENCH_TEXT}",
     takeaway=takeaway_table,
 )
@@ -668,7 +732,7 @@ write_chart(
     note=f"Her Problem Set 1 method plots predicted against observed trade. Our prediction uses partner GDP, distance, the {word(len(DUMMIES))} "
          f"dummies and the {LATEST} year effect from the pooled OLS (positive flows, {Y0}-{Y1}). The problem set swaps GDPs for "
          f"exporter and importer dummies at this step, which is not possible with one exporter. Squared correlation between "
-         f"predicted and observed log exports in {LATEST}: {fit_r2_latest:.2f}. {DATA_NOTE}",
+         f"predicted and observed log exports in {LATEST}: {fit_r2_latest:.2f}. {CAVEAT_POINTER}",
     takeaway=(f"The gravity model explains {fit_r2_latest:.0%} of the variation in Senegal's log exports across {len(d)} partners in "
               f"{LATEST}, with {far_above} partners more than {word(FAR_RATIO)} times above their prediction and {far_below} more "
               f"than {word(FAR_RATIO)} times below. "
@@ -708,7 +772,7 @@ write_chart(
     note=f"Bubble size is proportional to the square root of partner GDP (current US$), so bubble area scales with GDP. The fitted line "
          f"is a simple regression of log exports on log distance for {LATEST} alone, without GDP or dummies, slope {biv.params['ln_dist']:.2f} "
          f"(HC1 standard error {biv.bse['ln_dist']:.2f}). The full model's distance elasticity, which holds GDP and the dummies fixed, "
-         f"is {dist_b:.2f}. Sub-Saharan Africa follows the World Bank region list. {DATA_NOTE}",
+         f"is {dist_b:.2f}. Sub-Saharan Africa follows the World Bank region list. {CAVEAT_POINTER}",
     takeaway=(f"Distance alone explains {biv.rsquared:.0%} of the spread in Senegal's {LATEST} exports across {len(d)} partners, and "
               f"the {word(N_NEAR)} nearest partners ({', '.join(near['partner_name'])}) are all West African. ECOWAS partners hold "
               f"{ecow_gdp_share:.1f}% of the GDP of Senegal's export markets but take {ecow_x_share:.0f}% of its exports, "
@@ -740,7 +804,7 @@ write_chart(
          f"log distance only, the same regressors as the class slide (which also has exporter GDP, absorbed here because Senegal is the "
          f"only exporter). Pooled {Y0}-{Y1} estimates with year effects: core {core['ln_dist']['coef']:.2f}, full {dist_b:.2f}, "
          f"PPML full {pp['ln_dist']['coef']:.2f}. {BENCH_TEXT} The class estimates are not our data and are shown only for comparison. "
-         f"{DATA_NOTE}",
+         f"{CAVEAT_POINTER}",
     takeaway=(f"With size and distance only, Senegal's distance elasticity ranges from {yd['core_dist'].min():.2f} to "
               f"{yd['core_dist'].max():.2f} across years (pooled {core['ln_dist']['coef']:.2f}), which is "
               f"{benchmark_phrase(core['ln_dist']['coef'])}. Adding the border and bloc dummies moves the yearly average from "
@@ -779,7 +843,7 @@ write_chart(
     note=f"Ratio = exp(mean of log observed minus log predicted) over {WINDOW[0]}-{WINDOW[-1]}, from the pooled OLS models. Partners "
          f"ranked by total exports over the window, top {N_RESID_PARTNERS} shown, each with at least {word(MIN_RESID_YEARS)} years of positive exports. "
          f"The size-and-distance model has no dummies, so neighbours and bloc partners show up as large positive gaps. The full model "
-         f"gives the border, France, ECOWAS and WAEMU dummies credit for part of those gaps. {DATA_NOTE}",
+         f"gives the border, France, ECOWAS and WAEMU dummies credit for part of those gaps. {CAVEAT_POINTER}",
     takeaway=(f"Relative to size and distance alone, the biggest gaps are "
               + ", ".join(f"{r.partner_name} ({r.ratio_core:.0f} times, {r.main_product_share_pct:.0f}% of it {r.main_product})"
                           for r in over.itertuples())
@@ -822,7 +886,7 @@ write_chart(
          f"{Y0}-{Y1} with year effects, positive flows, standard errors clustered by partner. Partner universe is every BACI importer "
          f"with World Bank coordinates and WDI GDP. The 95% confidence intervals are in each bar's label. Coordinate caveats: "
          f"Cote d'Ivoire's World Bank point {CIV_AT}, and Mali's point {MLI_AT}. "
-         f"These coordinates are a fallback pending the professor's approval of the CEPII Gravity dataset. {BENCH_TEXT} " + " ".join(
+         f"These coordinates are a fallback pending the professor's approval of the CEPII Gravity dataset. {CAVEAT_POINTER} {BENCH_TEXT} " + " ".join(
              f"{p['name']}: {p['dist']:.2f} (SE {p['dist_se']:.2f}), GDP elasticity {p['gdp']:.2f}, R squared {p['r2']:.2f}, N {p['n']}." for p in PEERS),
     takeaway=(f"Senegal's distance elasticity of {sen_pr['dist']:.2f} compares with "
               + ", ".join(f"{p['name']} {p['dist']:.2f}" for p in others)
@@ -849,6 +913,11 @@ RESULTS = {
         "wb_point_vs_natural_earth_capital_km": {"MLI": MLI_KM, "CIV": CIV_KM},
         "max_years_per_partner": MAX_T,
         "ecowas_exit": {"date": EXIT_DATES[0], "countries": EXIT_NAMES},
+        "ecowas_wto_tpr_2017_fn14_list_equals_membership_used": WTO_ECOWAS == ECOWAS_ALL,
+        "ecowas_desta_differences": {"in_desta_not_in_wto_list": DESTA_ONLY, "in_wto_list_not_in_desta": DESTA_MISSING,
+                                     "desta_treaty_year_signed": DESTA_ECOWAS_YEAR},
+        "percent_effects_for_step": {"step_pct": STEP_PCT, "rows": PCT_ROWS},
+        "covariance_settings": COV_SETTINGS,
     },
     "charts": sorted(p.name for p in CHARTS.glob("gravity-*.json")),
 }
@@ -894,6 +963,19 @@ lines.append(pd.DataFrame(PEERS).round(3).to_string(index=False))
 lines += ["", f"## Latest year {LATEST}: pred-vs-obs R2 {fit_r2_latest:.3f}, bivariate distance slope {biv.params['ln_dist']:.3f} (R2 {biv.rsquared:.3f})",
           "", f"Benchmark phrase (full OLS): {benchmark_phrase(dist_b)}", f"Benchmark phrase (core OLS): {benchmark_phrase(core['ln_dist']['coef'])}", ""]
 lines += ["## Partner residual ratios (window)", "", agg.round(3).to_string(index=False), ""]
+lines += [f"## Percent effects for a {STEP_PCT}% step (exact formula: {1 + STEP_PCT / 100:g} to the power of the coefficient, minus 1)", ""]
+for r in PCT_ROWS:
+    lines.append(f"- {r['model']} {r['var']}: coefficient {r['coef']:.4f}, exact {r['exact_pct']:.3f}% (shown {r['exact_pct']:.1f}%), "
+                 f"same formula on the rounded {r['coef']:.2f}: {r['exact_pct_from_rounded_coef']:.3f}%, "
+                 f"linear approximation {r['linear_approx_pct']:.3f}%.")
+lines += ["", "## p-values quoted at two decimals (rounding check)", "",
+          "Covariance settings read from the fitted results: " + json.dumps(COV_SETTINGS), ""]
+for key in ("ols_full", "ppml_full"):
+    for var, _ in VARS:
+        c = MODELS[key]["coef"][var]
+        lines.append(f"- {key} {var}: p = {c['p']:.4f} (z = {c['z']:.3f}, {c['se_type']}), recomputed from z: "
+                     f"{c['p_recomputed']:.4f}, shown as {c['p']:.2f}.")
+lines.append("")
 GM = GAP["merchandise"]
 lines += ["## Data checks quoted in the chart notes", "",
           f"- BACI vs WDI balance-of-payments goods ({GB['series']['exports']}, {GB['series']['imports']}), Senegal, "

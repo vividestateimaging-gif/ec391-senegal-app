@@ -1,0 +1,371 @@
+{
+ "id": "s2-lpi-trend",
+ "title": "Logistics Performance Index overall score, 2007-2023 editions",
+ "type": "line",
+ "x_label": "LPI edition (year)",
+ "y_label": "LPI overall score, 1 (low) to 5 (high)",
+ "units": "LPI score, 1 to 5",
+ "data": {
+  "series": [
+   {
+    "name": "Senegal",
+    "iso3": "SEN",
+    "x": [
+     2007,
+     2010,
+     2012,
+     2014,
+     2016,
+     2018,
+     2023
+    ],
+    "y": [
+     2.3665,
+     2.8631,
+     2.4919,
+     2.6222,
+     2.3277,
+     2.2524,
+     null
+    ]
+   },
+   {
+    "name": "Côte d'Ivoire",
+    "iso3": "CIV",
+    "x": [
+     2007,
+     2010,
+     2012,
+     2014,
+     2016,
+     2018,
+     2023
+    ],
+    "y": [
+     2.3613,
+     2.5335,
+     2.7315,
+     2.762,
+     2.6026,
+     3.0823,
+     null
+    ]
+   },
+   {
+    "name": "Ghana",
+    "iso3": "GHA",
+    "x": [
+     2007,
+     2010,
+     2012,
+     2014,
+     2016,
+     2018,
+     2023
+    ],
+    "y": [
+     2.1622,
+     2.4729,
+     2.5077,
+     2.6269,
+     2.6609,
+     2.5653,
+     2.5
+    ]
+   },
+   {
+    "name": "Mali",
+    "iso3": "MLI",
+    "x": [
+     2007,
+     2010,
+     2012,
+     2014,
+     2016,
+     2018,
+     2023
+    ],
+    "y": [
+     2.294,
+     2.2681,
+     null,
+     2.4952,
+     2.5031,
+     2.5903,
+     2.6
+    ]
+   },
+   {
+    "name": "Benin",
+    "iso3": "BEN",
+    "x": [
+     2007,
+     2010,
+     2012,
+     2014,
+     2016,
+     2018,
+     2023
+    ],
+    "y": [
+     2.4456,
+     2.7875,
+     2.8526,
+     2.5608,
+     2.4281,
+     2.7499,
+     2.9
+    ]
+   },
+   {
+    "name": "Burkina Faso",
+    "iso3": "BFA",
+    "x": [
+     2007,
+     2010,
+     2012,
+     2014,
+     2016,
+     2018,
+     2023
+    ],
+    "y": [
+     2.2419,
+     2.2256,
+     2.3226,
+     2.6383,
+     2.7308,
+     2.6215,
+     2.3
+    ]
+   },
+   {
+    "name": "Guinea-Bissau",
+    "iso3": "GNB",
+    "x": [
+     2007,
+     2010,
+     2012,
+     2014,
+     2016,
+     2018,
+     2023
+    ],
+    "y": [
+     2.2776,
+     2.1014,
+     2.5958,
+     2.4265,
+     2.3707,
+     2.3871,
+     2.6
+    ]
+   },
+   {
+    "name": "Niger",
+    "iso3": "NER",
+    "x": [
+     2007,
+     2010,
+     2012,
+     2014,
+     2016,
+     2018,
+     2023
+    ],
+    "y": [
+     1.9719,
+     2.5394,
+     2.6922,
+     2.3934,
+     2.562,
+     2.0699,
+     null
+    ]
+   },
+   {
+    "name": "Togo",
+    "iso3": "TGO",
+    "x": [
+     2007,
+     2010,
+     2012,
+     2014,
+     2016,
+     2018,
+     2023
+    ],
+    "y": [
+     2.2458,
+     2.5994,
+     2.5792,
+     2.3185,
+     2.6178,
+     2.4475,
+     2.5
+    ]
+   },
+   {
+    "name": "The Gambia",
+    "iso3": "GMB",
+    "x": [
+     2007,
+     2010,
+     2012,
+     2014,
+     2016,
+     2018,
+     2023
+    ],
+    "y": [
+     2.518,
+     2.4934,
+     2.4631,
+     2.2491,
+     null,
+     2.4012,
+     2.3
+    ]
+   },
+   {
+    "name": "Guinea",
+    "iso3": "GIN",
+    "x": [
+     2007,
+     2010,
+     2012,
+     2014,
+     2016,
+     2018,
+     2023
+    ],
+    "y": [
+     2.7148,
+     2.596,
+     2.4813,
+     2.4642,
+     2.359,
+     2.2009,
+     2.5
+    ]
+   },
+   {
+    "name": "Liberia",
+    "iso3": "LBR",
+    "x": [
+     2007,
+     2010,
+     2012,
+     2014,
+     2016,
+     2018,
+     2023
+    ],
+    "y": [
+     2.3142,
+     2.382,
+     2.4483,
+     2.62,
+     2.2039,
+     2.2292,
+     2.4
+    ]
+   },
+   {
+    "name": "Nigeria",
+    "iso3": "NGA",
+    "x": [
+     2007,
+     2010,
+     2012,
+     2014,
+     2016,
+     2018,
+     2023
+    ],
+    "y": [
+     2.3963,
+     2.5876,
+     2.4467,
+     2.8088,
+     2.6281,
+     2.5321,
+     2.6
+    ]
+   },
+   {
+    "name": "Sierra Leone",
+    "iso3": "SLE",
+    "x": [
+     2007,
+     2010,
+     2012,
+     2014,
+     2016,
+     2018,
+     2023
+    ],
+    "y": [
+     1.9544,
+     1.9704,
+     2.0791,
+     null,
+     2.0254,
+     2.078,
+     null
+    ]
+   },
+   {
+    "name": "Sub-Saharan Africa, unweighted average",
+    "iso3": "SSF",
+    "x": [
+     2007,
+     2010,
+     2012,
+     2014,
+     2016,
+     2018,
+     2023
+    ],
+    "y": [
+     2.3478,
+     2.4214,
+     2.4597,
+     2.4612,
+     2.47,
+     2.449,
+     2.5346
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.OVRL.XQ (Overall LPI score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.OVRL.XQ?source=66&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "The LPI is published in survey editions, not every year. Senegal's global rank by edition (1 = best): 101 of 150 (2007), 58 of 155 (2010), 110 of 155 (2012), 101 of 160 (2014), 132 of 160 (2016), 141 of 160 (2018). Its Sub-Saharan rank: 16 of 39 (2007), 2 of 36 (2010), 17 of 38 (2012), 11 of 42 (2014), 26 of 40 (2016), 28 of 39 (2018). Senegal, Côte d'Ivoire and other economies are not covered by LPI 2023 (139 economies, 26 of them Sub-Saharan), so their lines stop in 2018. The Sub-Saharan line is the unweighted mean of the Sub-Saharan economies scored in each edition, and that group changes from edition to edition, our calculation. LPI 2023 scores are published to one decimal, so many economies tie. Survey respondents change between editions, so read small moves with care.",
+ "takeaway": "Senegal's LPI score peaked at 2.86 in 2010 (58 of 155 worldwide) and fell to 2.25 in 2018 (141 of 160), its lowest score in 6 editions. It is not in LPI 2023, so 2018 is its latest score.",
+ "rubric_rows": [
+  "2.6",
+  "2.7"
+ ],
+ "script": "analysis/s2/lpi.py",
+ "peer_switcher": true,
+ "rank": {
+  "global": 141,
+  "global_n": 160,
+  "regional": 28,
+  "regional_n": 39,
+  "year": 2018,
+  "index": "Logistics Performance Index"
+ },
+ "section": "2"
+}

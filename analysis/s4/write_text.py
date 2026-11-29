@@ -35,6 +35,7 @@ def fmt_list(items: list[str]) -> str:
 def main() -> None:
     R = load("rca")
     E = load("endowments")
+    L = load("labour_test")  # the Heckscher-Ohlin labour test (s4-labour-rca-lpi)
     names = country_names(load_peers())
     civ, gha, mli = names["CIV"], names["GHA"], names["MLI"]
 
@@ -126,6 +127,40 @@ def main() -> None:
     peer_anchors = fmt_list([f"{names[c]} by {top5_peers[c][0]['label']} and {top5_peers[c][1]['label']}" for c in ("CIV", "GHA", "MLI")])
     direction_word = "toward minerals and fuels and away from fish and farm goods" if ("Fuels and mining" in R["trend_direction"]["rising"] and "Fish" in R["trend_direction"]["falling"]) else "see the trend chart"
 
+    # Labour test numbers (all from results/labour_test.json). RCA values print as stored (no trailing zeros).
+    lab_by = {r["iso3"]: r for r in L["countries"]}
+    lab_sen = lab_by["SEN"]
+    lab_cmp = [lab_by[c] for c in L["comparators"] if c in lab_by]
+    lab_lo, lab_hi = L["labour_ratio_range"]
+    lab_ed = L["lpi_edition"]
+    lab_n = num_word(len(L["countries"]))
+
+    def g(v: float) -> str:
+        return f"{v:g}"
+
+    def lpi_of(r: dict) -> str:
+        return f"{r['lpi']['global']} of {r['lpi']['global_n']}" if r.get("lpi") else f"not in LPI {lab_ed}"
+
+    lab_cmp_txt = fmt_list([f"{r['name']} {g(r['combined'])} (LPI {lpi_of(r)})" for r in lab_cmp]) if lab_cmp else "no benchmark exporter (missing from the clean BACI file)"
+    lab_six_txt = fmt_list([f"{r['name']} {g(r['combined'])} (LPI {lpi_of(r)})" for r in L["countries"]])
+    lab_worst = lab_by[L["worst_lpi"]]
+    lab_lpi_txt = (
+        f"Senegal also has the worst LPI rank of the {lab_n} ({lpi_of(lab_sen)} in {lab_ed}, 1 = best)"
+        if L["worst_lpi"] == "SEN"
+        else f"Senegal ranks {lpi_of(lab_sen)} on the LPI {lab_ed} (1 = best, {lab_worst['name']} is the worst of the {lab_n} at {lab_worst['lpi']['global']})"
+    )
+    lab_counter = L["counterexample"]
+    lab_counter_txt = (
+        f", and {lab_by[lab_counter['below_1']]['name']} ranks {lpi_of(lab_by[lab_counter['below_1']])} with an RCA of {g(lab_by[lab_counter['below_1']]['combined'])}, so logistics cannot be the whole story"
+        if lab_counter
+        else ""
+    )
+    lab_abundant_txt = (
+        f"all {lab_n} countries compared are labour-abundant by her measure (labour ratio {lab_lo:.1f} to {lab_hi:.1f})"
+        if L["all_labour_abundant"]
+        else "the countries compared differ in labour abundance (see the chart note)"
+    )
+
     # ------------------------------------------------------------------ takeaways.md
     tk = f"""# Section 4 takeaways: specialization and comparative advantage
 
@@ -136,14 +171,14 @@ Written by `analysis/s4/write_text.py` from the numbers in `analysis/s4/results/
 | 4.1 RCA by sector vs peers | In {yc} Senegal has a revealed comparative advantage in fish (RCA {sen_bg['Fish']:.1f}), fuels and mining ({sen_bg['Fuels and mining']:.1f}), agriculture and food ({sen_bg['Agriculture and food']:.1f}) and chemicals ({sen_bg['Chemicals']:.2f}, where phosphoric acid is {chem['phosphoric_acid_share_of_chemicals_pct']:.0f}% of chemical exports), and none in manufacturing ({sen_bg['Manufacturing']:.2f}), a wider base than {civ} and {gha} (cocoa) or {mli} (gold). Its largest top-five chapter in {yl}, {biggest['label']}, ranks {rk(biggest, 'global')} economies worldwide and {rk(biggest, 'regional')} in Sub-Saharan Africa on {yl} RCA. | s4-rca-heatmap, s4-rca-broad-groups, s4-top5-rca, s4-top5-peers, s4-chapter-detail |
 | 4.2 Shift over the decade | Yes, {direction_word}: between {yd} and {yc} fuels and mining rose from RCA {sen_bg_old['Fuels and mining']:.1f} to {sen_bg['Fuels and mining']:.1f} and chemicals from {sen_bg_old['Chemicals']:.2f} to {sen_bg['Chemicals']:.2f}, while fish fell from {sen_bg_old['Fish']:.1f} to {sen_bg['Fish']:.1f} and agriculture and food from {sen_bg_old['Agriculture and food']:.1f} to {sen_bg['Agriculture and food']:.1f}. First oil in {yl} took fuels to {fuel['sen_share_pct'][str(yl)]:.0f}% of exports and mechanically cut every non-fuel RCA by {fuel['nonfuel_rca_cut_pct_latest']:.0f}% through the denominator (against {fuel['nonfuel_rca_cut_pct_latest_complete']:.0f}% in {yc}). | s4-rca-senegal-trend, s4-rca-shift-table, s4-rca-fuels-effect, s4-fuel-share |
 | 4.3 Labour-, capital- or resource-abundant | Labour-abundant and capital-scarce: capital per worker is {kl['SEN']:,.0f} US$ ({ypwt}), {E['kl_ratio_to_world_median']:.2f} times the world median, and {rank_pair(klr)}, while Senegal's share of the world's workers is {ab[lab_key]:.1f} times its share of world GDP against {ab[cap_key]:.2f} for capital. Only mildly resource-rich before oil: rents were {rents['SEN']:.1f}% of GDP in {yrent} ({rank_pair(rr)}, 1 = highest), but fuels reached {fs['SEN']:.0f}% of goods exports in {yl} ({rank_pair(fsr)}). | s4-capital-per-worker, s4-capital-per-worker-trend, s4-abundance-ratios, s4-resource-rents, s4-fuel-share, s4-endowments-table |
-| 4.4 Does RCA match Heckscher-Ohlin | Partly: with natural resources counted as factors the fit is good, since Senegal exports what uses its coast, phosphate rock, limestone, farmland and now oil intensively. The capital-versus-labour prediction fails, because a labour-abundant country should export labour-intensive manufactures, yet Senegal's RCA in apparel and footwear (HS 61, 62, 64) is {fmt_list([f"{v:.2f}" for v in lab_rca.values()])} and manufacturing as a whole is {sen_bg['Manufacturing']:.2f} (human capital ranks {rk(hcr, 'global')} worldwide). | s4-abundance-ratios, s4-endowments-table, s4-rca-broad-groups, s4-chapter-detail |
+| 4.4 Does RCA match Heckscher-Ohlin | Partly: with natural resources counted as factors the fit is good, since Senegal exports what uses its coast, phosphate rock, limestone, farmland and now oil intensively. The labour half fails, and we tested it instead of asserting it: {lab_abundant_txt}, yet in {yc} Senegal's RCA in apparel and footwear (HS 61, 62 and 64 together) was {g(lab_sen['combined'])}, rank {rk(lab_sen['combined_rank'], 'global')} worldwide and {rk(lab_sen['combined_rank'], 'regional')} in Sub-Saharan Africa (1 = highest), against {lab_cmp_txt}. {lab_lpi_txt}, which is consistent with trade costs holding back labour-intensive exports but does not prove it{lab_counter_txt}. | s4-labour-rca-lpi, s4-abundance-ratios, s4-endowments-table, s4-rca-broad-groups, s4-chapter-detail |
 | 4.5 What exporters look like (optional) | No data: `data/clean/` has no firm-level or exporter-level file (number of exporters, size, survival), so this row is not answered. A data-puller request is listed in `reviews/wave2/T2.5.md`. | none |
 
 ## Supporting numbers
 - 4.1: Senegal's biggest chapters with RCA above 1 in {yc} are {fmt_list([f"{b['label']} (RCA {b['rca']:.1f}, {b['share_pct']:.0f}% of exports)" for b in big])}. Peers' top chapters by RCA (at least 1% of exports): {peer_tops}. Problem Set 1 top five for {yl}: {top5_labels} (s4-top5-rca). Inside the chapters: {fmt_list([f"{d['lead_name']} is {d['lead_share_of_chapter_pct']:.0f}% of {d['label']}" for d in R['chapter_detail'][:5]])} (s4-chapter-detail).
 - 4.2: new advantages since {yd}: {fmt_list(new_adv)}. Lost: {fmt_list(lost_adv)}. Chapters above 1: {above1[str(yd)]['chapters']} in {yd}, {above1[str(yc)]['chapters']} in {yc}, {above1[str(yl)]['chapters']} in {yl}, covering {above1[str(yd)]['export_share_pct']:.0f}%, {above1[str(yc)]['export_share_pct']:.0f}% and {above1[str(yl)]['export_share_pct']:.0f}% of exports (s4-rca-shift-table). Manufacturing RCA {sen_bg_old['Manufacturing']:.2f} in {yd}, {sen_bg['Manufacturing']:.2f} in {yc}.
 - 4.3: human capital (PWT hc {hc['SEN']:.2f}) {rank_pair(hcr)}. Education-weighted labour ratio {ab[hum_key]:.1f} (above 1 only because workers are many, not well schooled). World rents {rents['WLD']:.1f}%, Sub-Saharan Africa {rents['SSF']:.1f}%, {gha} {rents['GHA']:.1f}%, {mli} {rents['MLI']:.1f}%. Capital per worker {grew(growth['SEN'])} over {y0} to {ypwt}.
-- 4.4: apparel and footwear are {R['sen_labour_intensive_share_pct']:.1f}% of Senegal's exports. Peers' manufacturing RCA: {civ} {peers['CIV']['manufacturing_rca']:.2f}, {gha} {peers['GHA']['manufacturing_rca']:.2f}, {mli} {peers['MLI']['manufacturing_rca']:.2f}. Our check is suggestive, not a formal test ({lec_ho_test} lecture).
+- 4.4: apparel and footwear are {R['sen_labour_intensive_share_pct']:.1f}% of Senegal's exports, with chapter RCAs of {fmt_list([f"{v:.2f}" for v in lab_rca.values()])} (HS 61, 62, 64) and manufacturing as a whole at {sen_bg['Manufacturing']:.2f}. Peers' manufacturing RCA: {civ} {peers['CIV']['manufacturing_rca']:.2f}, {gha} {peers['GHA']['manufacturing_rca']:.2f}, {mli} {peers['MLI']['manufacturing_rca']:.2f}. Labour test (s4-labour-rca-lpi), {yc} RCA for HS 61, 62 and 64 together with the LPI {lab_ed} rank (1 = best): {lab_six_txt}. LPI {lab_ed} is used for all {lab_n} because it is Senegal's latest edition. Our check is a comparison across {lab_n} countries, not a formal test ({lec_ho_test} lecture).
 
 ## Ranks used (1 = best, "of N" = World Bank economies with data)
 - Capital per worker, {ypwt} (PWT cn/emp): {rk(klr, 'global')} worldwide, {rk(klr, 'regional')} in Sub-Saharan Africa (1 = most capital per worker).
@@ -152,6 +187,8 @@ Written by `analysis/s4/write_text.py` from the numbers in `analysis/s4/results/
 - Fuel share of goods exports, {yl} (BACI HS 27): {rk(fsr, 'global')} worldwide, {rk(fsr, 'regional')} in Sub-Saharan Africa (1 = highest share).
 - RCA of Senegal's top-five chapters, {yl}, among economies exporting that year: {", ".join(f"{t['label']} {rk(t, 'global')} worldwide and {rk(t, 'regional')} in the region" for t in top5)}.
 - Adult literacy (latest year from {litr['window_from']}): {rk(litr, 'global')} worldwide, {rk(litr, 'regional')} in Sub-Saharan Africa.
+- RCA in apparel and footwear (HS 61, 62 and 64 together), {yc}, among economies exporting that year: {rk(lab_sen['combined_rank'], 'global')} worldwide, {rk(lab_sen['combined_rank'], 'regional')} in Sub-Saharan Africa (1 = highest, s4-labour-rca-lpi).
+- Logistics Performance Index {lab_ed} (Senegal's latest edition): {lpi_of(lab_sen)} worldwide, {lab_sen['lpi']['regional']} of {lab_sen['lpi']['regional_n']} in Sub-Saharan Africa (1 = best, s4-labour-rca-lpi, same as section 2).
 
 ## Caveats carried on the charts
 - BACI is used for shares and RCA, WDI for trade levels. BACI's Senegal imports run far above WDI, exports are closer (s3-baci-vs-wdi).
@@ -232,7 +269,11 @@ The WDI rents series ends in {yrent}, before production started, so for later ye
 
 Partly. Heckscher-Ohlin says a country exports the goods that use its abundant factors intensively. Taking natural resources as factors, as the {lec_abundance} lecture did, the fit is good: Senegal's fish, phosphates and phosphoric acid, cement and salt, groundnuts and now crude oil all use its coast, phosphate rock, limestone, farmland and oil fields intensively (s4-top5-rca, s4-endowments-table). The {yl} move toward oil is the textbook case of a new endowment tilting production and exports toward the good that uses it.
 
-The two-factor version, capital against labour, fits poorly. By both of her measures Senegal is labour-abundant and capital-scarce, so the model predicts exports of labour-intensive manufactures such as clothing and footwear. Senegal's RCA in apparel and footwear (HS 61, 62 and 64) is {fmt_list([f"{v:.2f}" for v in lab_rca.values()])}, and those chapters are {R['sen_labour_intensive_share_pct']:.1f}% of its exports (s4-rca-broad-groups). Its peers show the same gap. This is the familiar Sub-Saharan puzzle rather than a Senegalese one: labour is plentiful but its human capital is low (rank {rk(hcr, 'global')}, s4-endowments-table), the logistics and institutional weaknesses documented in section 2 raise the cost of exporting manufactures, and the domestic market is small, so the labour advantage does not turn into manufactured exports. Our check is suggestive, not a formal test, in the spirit of the {lec_ho_test} lecture on testing H-O.
+The two-factor version, capital against labour, fits poorly. By both of her measures Senegal is labour-abundant and capital-scarce, so the model predicts exports of labour-intensive manufactures such as clothing and footwear. Senegal's RCA in apparel and footwear (HS 61, 62 and 64) is {fmt_list([f"{v:.2f}" for v in lab_rca.values()])}, and those chapters are {R['sen_labour_intensive_share_pct']:.1f}% of its exports (s4-rca-broad-groups). Its peers show the same gap. This is the familiar Sub-Saharan puzzle rather than a Senegalese one: labour is plentiful but its human capital is low (rank {rk(hcr, 'global')}, s4-endowments-table), the logistics and institutional weaknesses documented in section 2 raise the cost of exporting manufactures, and the domestic market is small, so the labour advantage does not turn into manufactured exports.
+
+[[chart:s4-labour-rca-lpi]]
+
+We test that reading instead of asserting it. {L['takeaway']} Senegal's combined RCA ranks {rk(lab_sen['combined_rank'], 'global')} economies worldwide and {rk(lab_sen['combined_rank'], 'regional')} in Sub-Saharan Africa, where 1 is the highest (s4-labour-rca-lpi). LPI {lab_ed} is used for all {lab_n} countries because it is Senegal's latest edition. A comparison across {lab_n} countries is suggestive, not a formal test, in the spirit of the {lec_ho_test} lecture on testing H-O.
 
 ## What Senegal's exporters look like
 

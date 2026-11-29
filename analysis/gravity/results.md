@@ -95,6 +95,32 @@ partner_iso3         partner_name   x_musd  resid_core  resid_full  years  ratio
          MRT           Mauritania  464.732       0.268       1.603      5       1.308       4.968                 HS 72, Base metals and articles                  20.273
          GMB               Gambia  957.350      -0.009      -0.125      5       0.991       0.882    HS 25, Salt, stone, sulphur, lime and cement                  20.625
 
+## Percent effects for a 10% step (exact formula: 1.1 to the power of the coefficient, minus 1)
+
+- ols_core ln_gdp: coefficient 0.7716, exact 7.631% (shown 7.6%), same formula on the rounded 0.77: 7.615%, linear approximation 7.716%.
+- ols_core ln_dist: coefficient -2.3743, exact -20.252% (shown -20.3%), same formula on the rounded -2.37: -20.219%, linear approximation -23.743%.
+- ols_full ln_gdp: coefficient 0.8222, exact 8.151% (shown 8.2%), same formula on the rounded 0.82: 8.129%, linear approximation 8.222%.
+- ols_full ln_dist: coefficient -1.1659, exact -10.517% (shown -10.5%), same formula on the rounded -1.17: -10.552%, linear approximation -11.659%.
+- ppml_full ln_gdp: coefficient 0.7161, exact 7.063% (shown 7.1%), same formula on the rounded 0.72: 7.103%, linear approximation 7.161%.
+- ppml_full ln_dist: coefficient -0.6114, exact -5.661% (shown -5.7%), same formula on the rounded -0.61: -5.648%, linear approximation -6.114%.
+
+## p-values quoted at two decimals (rounding check)
+
+Covariance settings read from the fitted results: {"ols_clustered": {"cov_type": "cluster", "use_t": false, "adjust_df": true, "use_correction": true, "description": "Standard Errors are robust to cluster correlation (cluster)"}, "ols_hc1_france_row": {"cov_type": "HC1", "use_t": false, "adjust_df": false, "description": "Standard Errors are heteroscedasticity robust (HC1)"}, "ppml_clustered": {"cov_type": "cluster", "use_t": false, "adjust_df": true, "use_correction": true, "description": "Standard Errors are robust to cluster correlation (cluster)"}, "ppml_hc1_france_row": {"cov_type": "HC1", "use_t": false, "adjust_df": false, "description": "Standard Errors are heteroscedasticity robust (HC1)"}}
+
+- ols_full ln_gdp: p = 0.0000 (z = 11.701, clustered by partner), recomputed from z: 0.0000, shown as 0.00.
+- ols_full ln_dist: p = 0.0007 (z = -3.380, clustered by partner), recomputed from z: 0.0007, shown as 0.00.
+- ols_full border: p = 0.0020 (z = 3.092, clustered by partner), recomputed from z: 0.0020, shown as 0.00.
+- ols_full colony_fra: p = 0.0000 (z = 16.926, HC1 robust (single-partner dummy)), recomputed from z: 0.0000, shown as 0.00.
+- ols_full ecowas: p = 0.0002 (z = 3.728, clustered by partner), recomputed from z: 0.0002, shown as 0.00.
+- ols_full waemu: p = 0.0000 (z = 4.064, clustered by partner), recomputed from z: 0.0000, shown as 0.00.
+- ppml_full ln_gdp: p = 0.0000 (z = 9.462, clustered by partner), recomputed from z: 0.0000, shown as 0.00.
+- ppml_full ln_dist: p = 0.0591 (z = -1.887, clustered by partner), recomputed from z: 0.0591, shown as 0.06.
+- ppml_full border: p = 0.0000 (z = 5.716, clustered by partner), recomputed from z: 0.0000, shown as 0.00.
+- ppml_full colony_fra: p = 0.0039 (z = 2.890, HC1 robust (single-partner dummy)), recomputed from z: 0.0039, shown as 0.00.
+- ppml_full ecowas: p = 0.1354 (z = 1.493, clustered by partner), recomputed from z: 0.1354, shown as 0.14.
+- ppml_full waemu: p = 0.0000 (z = 5.073, clustered by partner), recomputed from z: 0.0000, shown as 0.00.
+
 ## Data checks quoted in the chart notes
 
 - BACI vs WDI balance-of-payments goods (BX.GSR.MRCH.CD, BM.GSR.MRCH.CD), Senegal, 2003-2023: export gap median 6.2%, import gap 30.8% to 56.1%. These are the figures in the notes.

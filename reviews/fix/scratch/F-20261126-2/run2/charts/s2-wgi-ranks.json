@@ -1,0 +1,123 @@
+{
+ "id": "s2-wgi-ranks",
+ "title": "Senegal's WGI ranks worldwide and in Sub-Saharan Africa, 2025",
+ "type": "table",
+ "units": "estimate (about -2.5 to 2.5), score (0 to 100), ranks with 1 = best governance",
+ "data": {
+  "columns": [
+   "Dimension",
+   "Senegal estimate",
+   "Senegal score (0-100)",
+   "Sub-Saharan average score",
+   "Global rank (of N)",
+   "Sub-Saharan Africa rank (of N)",
+   "Sub-Saharan rank in 2005 (of N)",
+   "Côte d'Ivoire, Sub-Saharan rank (of N)",
+   "Ghana, Sub-Saharan rank (of N)",
+   "Mali, Sub-Saharan rank (of N)"
+  ],
+  "rows": [
+   [
+    "Voice and Accountability",
+    "0.16",
+    "60.7",
+    "44.4",
+    "95 of 208",
+    "9 of 48",
+    "12 of 47",
+    "18 of 48",
+    "7 of 48",
+    "35 of 48"
+   ],
+   [
+    "Political Stability",
+    "-0.17",
+    "62.7",
+    "54.2",
+    "137 of 215",
+    "16 of 48",
+    "19 of 47",
+    "29 of 48",
+    "9 of 48",
+    "48 of 48"
+   ],
+   [
+    "Government Effectiveness",
+    "0.25",
+    "57.5",
+    "38.1",
+    "89 of 213",
+    "6 of 48",
+    "10 of 47",
+    "12 of 48",
+    "7 of 48",
+    "41 of 48"
+   ],
+   [
+    "Regulatory Quality",
+    "-0.26",
+    "51.0",
+    "43.2",
+    "124 of 213",
+    "10 of 48",
+    "8 of 47",
+    "8 of 48",
+    "9 of 48",
+    "30 of 48"
+   ],
+   [
+    "Rule of Law",
+    "-0.19",
+    "55.5",
+    "45.5",
+    "119 of 215",
+    "10 of 48",
+    "7 of 47",
+    "17 of 48",
+    "8 of 48",
+    "34 of 48"
+   ],
+   [
+    "Control of Corruption",
+    "0.15",
+    "51.1",
+    "34.1",
+    "88 of 215",
+    "6 of 48",
+    "8 of 47",
+    "13 of 48",
+    "9 of 48",
+    "28 of 48"
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank Worldwide Governance Indicators, 2026 update (data to 2025), estimate and 0-100 score",
+   "url": "https://www.worldbank.org/content/dam/sites/govindicators/doc/wgidataset_with_sourcedata-2026.xlsx",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Ranks are computed from the WGI estimate, 1 = best, ties share the better rank. N = economies with an estimate that year. The global N counts every economy WGI covers, including a few that are not World Bank economies, such as Taiwan, China. Sub-Saharan Africa = the 48 World Bank Sub-Saharan economies. Ranking on the 0 to 100 score gives the same ranks (0 differences). The Sub-Saharan average score is an unweighted mean, our calculation.",
+ "takeaway": "Senegal ranks 10 of 48 in Sub-Saharan Africa on Rule of Law and 119 of 215 worldwide in 2025. Its regional rank improved since 2005 on 4 of 6 dimensions.",
+ "rubric_rows": [
+  "2.4",
+  "2.7",
+  "G2"
+ ],
+ "script": "analysis/s2/governance.py",
+ "rank": {
+  "global": 119,
+  "global_n": 215,
+  "regional": 10,
+  "regional_n": 48,
+  "year": 2025,
+  "index": "WGI Rule of Law"
+ },
+ "section": "2"
+}

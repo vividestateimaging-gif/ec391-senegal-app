@@ -12,7 +12,7 @@ sys.path.insert(0, str(HERE))
 
 
 def snapshot() -> dict:
-    files = sorted(ROOT.glob("charts/s4-*.json")) + [ROOT / "content" / "s4.md", HERE / "takeaways.md"]
+    files = sorted(ROOT.glob("charts/s4-*.json")) + sorted(HERE.glob("results/*.json")) + [ROOT / "content" / "s4.md", HERE / "takeaways.md", HERE / "page_draft.md"]
     return {str(f.relative_to(ROOT)): hashlib.sha256(f.read_bytes()).hexdigest() for f in files if f.exists()}
 
 

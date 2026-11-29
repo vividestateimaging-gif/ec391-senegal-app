@@ -1,11 +1,8 @@
-# Queue status (2026-11-26 09:50)
+# Queue status (2026-11-28 22:04)
 
-Done: 53 of 79
+Done: 56 of 79
 
 ## Ready to run
-- F-20261126-2: Section 2: cite the saved provider pages on six charts
-- F-20261126-5: Gravity: Mauritania wording, one sample paragraph, exact GDP effect
-- F-20261126-6: Section 4: test the Heckscher-Ohlin labour gap, label World aggregate vs median
 - F-20261126-7: Section 5: Eora export coverage rounded twice (68.3 should be 68.4)
 - F-20261126-8: Section 7: DESTA file URLs, weighted tariff year label
 - F-20261126-9: Section 9: verdict first, crude buyers wording, Dutch disease citation, non-oil definition
@@ -33,4 +30,7 @@ Done: 53 of 79
 - T7: Build the submission bundle (needs T6.5)
 - T7-UPLOAD: Upload to Blackboard (needs T7)
 - F-20261125-11: After the blocs builder rerun: s7 and s9 rebuild, MANIFEST row (needs F-20261125-10)
+
+## Unprocessed inbox notes
+- design-track.md: will be processed next round
 

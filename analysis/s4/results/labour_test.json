@@ -1,0 +1,246 @@
+{
+  "chart": "s4-labour-rca-lpi",
+  "year": 2023,
+  "chapters": [
+    "61",
+    "62",
+    "64"
+  ],
+  "chapter_labels": [
+    "HS 61 Knitted apparel",
+    "HS 62 Woven apparel",
+    "HS 64 Footwear",
+    "HS 61, 62 and 64 together"
+  ],
+  "comparators": [
+    "BGD",
+    "VNM"
+  ],
+  "comparators_missing": [],
+  "pwt_year": 2023,
+  "n_pwt": 173,
+  "all_labour_abundant": true,
+  "labour_ratio_range": [
+    1.9,
+    5.38
+  ],
+  "lpi_edition": 2018,
+  "lpi_newest_edition": 2023,
+  "n_rca_rank": 208,
+  "countries": [
+    {
+      "iso3": "SEN",
+      "name": "Senegal",
+      "rca": {
+        "61": 0.0581,
+        "62": 0.0594,
+        "64": 0.19
+      },
+      "combined": 0.0924,
+      "combined_rank": {
+        "global": 121,
+        "global_n": 208,
+        "regional": 16,
+        "regional_n": 48
+      },
+      "labour_ratio": 4.52,
+      "lpi": {
+        "edition": 2018,
+        "score": 2.252378,
+        "global": 141,
+        "global_n": 160,
+        "regional": 28,
+        "regional_n": 39,
+        "official": 141
+      },
+      "lpi_newest": null
+    },
+    {
+      "iso3": "CIV",
+      "name": "Côte d'Ivoire",
+      "rca": {
+        "61": 0.00742,
+        "62": 0.00987,
+        "64": 0.41
+      },
+      "combined": 0.11,
+      "combined_rank": {
+        "global": 114,
+        "global_n": 208,
+        "regional": 13,
+        "regional_n": 48
+      },
+      "labour_ratio": 2.84,
+      "lpi": {
+        "edition": 2018,
+        "score": 3.082253,
+        "global": 50,
+        "global_n": 160,
+        "regional": 2,
+        "regional_n": 39,
+        "official": 50
+      },
+      "lpi_newest": null
+    },
+    {
+      "iso3": "GHA",
+      "name": "Ghana",
+      "rca": {
+        "61": 0.14,
+        "62": 0.0107,
+        "64": 0.0189
+      },
+      "combined": 0.0642,
+      "combined_rank": {
+        "global": 131,
+        "global_n": 208,
+        "regional": 19,
+        "regional_n": 48
+      },
+      "labour_ratio": 2.73,
+      "lpi": {
+        "edition": 2018,
+        "score": 2.565348,
+        "global": 106,
+        "global_n": 160,
+        "regional": 13,
+        "regional_n": 39,
+        "official": 106
+      },
+      "lpi_newest": {
+        "edition": 2023,
+        "score": 2.5,
+        "global": 97,
+        "global_n": 139,
+        "regional": 10,
+        "regional_n": 26,
+        "official": 97
+      }
+    },
+    {
+      "iso3": "MLI",
+      "name": "Mali",
+      "rca": {
+        "61": 0.0124,
+        "62": 0.00328,
+        "64": 0.00766
+      },
+      "combined": 0.00793,
+      "combined_rank": {
+        "global": 182,
+        "global_n": 208,
+        "regional": 35,
+        "regional_n": 48
+      },
+      "labour_ratio": 5.38,
+      "lpi": {
+        "edition": 2018,
+        "score": 2.590265,
+        "global": 96,
+        "global_n": 160,
+        "regional": 10,
+        "regional_n": 39,
+        "official": 96
+      },
+      "lpi_newest": {
+        "edition": 2023,
+        "score": 2.6,
+        "global": 88,
+        "global_n": 139,
+        "regional": 6,
+        "regional_n": 26,
+        "official": 88
+      }
+    },
+    {
+      "iso3": "BGD",
+      "name": "Bangladesh",
+      "rca": {
+        "61": 44.02,
+        "62": 40.2,
+        "64": 3.66
+      },
+      "combined": 32.51,
+      "combined_rank": {
+        "global": 1,
+        "global_n": 208,
+        "regional": null,
+        "regional_n": 48
+      },
+      "labour_ratio": 2.46,
+      "lpi": {
+        "edition": 2018,
+        "score": 2.576581,
+        "global": 100,
+        "global_n": 160,
+        "regional": null,
+        "regional_n": 39,
+        "official": 100
+      },
+      "lpi_newest": {
+        "edition": 2023,
+        "score": 2.6,
+        "global": 88,
+        "global_n": 139,
+        "regional": null,
+        "regional_n": 26,
+        "official": 88
+      }
+    },
+    {
+      "iso3": "VNM",
+      "name": "Viet Nam",
+      "rca": {
+        "61": 3.87,
+        "62": 4.34,
+        "64": 10.02
+      },
+      "combined": 5.58,
+      "combined_rank": {
+        "global": 15,
+        "global_n": 208,
+        "regional": null,
+        "regional_n": 48
+      },
+      "labour_ratio": 1.9,
+      "lpi": {
+        "edition": 2018,
+        "score": 3.27398,
+        "global": 39,
+        "global_n": 160,
+        "regional": null,
+        "regional_n": 39,
+        "official": 39
+      },
+      "lpi_newest": {
+        "edition": 2023,
+        "score": 3.3,
+        "global": 43,
+        "global_n": 139,
+        "regional": null,
+        "regional_n": 26,
+        "official": 43
+      }
+    }
+  ],
+  "above_1": [
+    "BGD",
+    "VNM"
+  ],
+  "below_1": [
+    "SEN",
+    "CIV",
+    "GHA",
+    "MLI"
+  ],
+  "lowest": "MLI",
+  "highest": "BGD",
+  "worst_lpi": "SEN",
+  "best_lpi": "VNM",
+  "counterexample": {
+    "below_1": "CIV",
+    "above_1": "BGD"
+  },
+  "lecture": "Oct 15 2026",
+  "takeaway": "All six are labour-abundant by her measure (labour ratio 1.9 to 5.4), yet combined RCA in apparel and footwear in 2023 runs from 0.00793 (Mali) to 32.51 (Bangladesh), with Senegal at 0.0924. Senegal also has the worst LPI rank of the six (141 of 160, 1 = best), which is consistent with trade costs holding back labour-intensive exports, but Côte d'Ivoire ranks 50 of 160 with an RCA of 0.11, so logistics cannot be the whole story and this chart does not prove the link."
+}

@@ -1,0 +1,224 @@
+{
+ "id": "s2-index-ranks",
+ "title": "Senegal on every governance, business and logistics index: global and Sub-Saharan Africa ranks",
+ "type": "table",
+ "units": "each index on its own scale, ranks with 1 = best",
+ "data": {
+  "columns": [
+   "Index",
+   "Year",
+   "Senegal",
+   "Global rank (of N)",
+   "Sub-Saharan Africa rank (of N)",
+   "Place in Sub-Saharan Africa",
+   "What it means for trade and investment"
+  ],
+  "rows": [
+   [
+    "WGI Voice and Accountability",
+    "2025",
+    "60.7 of 100",
+    "95 of 208",
+    "9 of 48",
+    "in the top quarter",
+    "Accountable government makes policy more predictable, which long-term investors value."
+   ],
+   [
+    "WGI Political Stability",
+    "2025",
+    "62.7 of 100",
+    "137 of 215",
+    "16 of 48",
+    "in the upper half",
+    "Political risk raises the return investors demand on long-lived projects such as oil, gas and ports."
+   ],
+   [
+    "WGI Government Effectiveness",
+    "2025",
+    "57.5 of 100",
+    "89 of 213",
+    "6 of 48",
+    "in the top quarter",
+    "Effective public services, such as customs and permits, cut the fixed cost of exporting and of opening a foreign-owned plant."
+   ],
+   [
+    "WGI Regulatory Quality",
+    "2025",
+    "51.0 of 100",
+    "124 of 213",
+    "10 of 48",
+    "in the top quarter",
+    "Rules that let private firms enter and compete make it easier for foreign investors and exporters to operate."
+   ],
+   [
+    "WGI Rule of Law",
+    "2025",
+    "55.5 of 100",
+    "119 of 215",
+    "10 of 48",
+    "in the top quarter",
+    "Contract enforcement matters most for goods made with relationship-specific inputs, so it shapes which industries can export (Nunn 2007, used in Problem Set 1)."
+   ],
+   [
+    "WGI Control of Corruption",
+    "2025",
+    "51.1 of 100",
+    "88 of 215",
+    "6 of 48",
+    "in the top quarter",
+    "Corruption works like a hidden tax on importers, exporters and investors, for example at customs."
+   ],
+   [
+    "Corruption Perceptions Index",
+    "2025",
+    "46 of 100",
+    "65 of 182",
+    "6 of 48",
+    "in the top quarter",
+    "Lower perceived corruption lowers the hidden cost of clearing goods and getting permits, and the risk investors price in."
+   ],
+   [
+    "Logistics Performance Index (not in the 2023 edition)",
+    "2018",
+    "2.25 of 5",
+    "141 of 160",
+    "28 of 39",
+    "in the lower half",
+    "Poor logistics is a trade barrier beyond distance. Slow, unpredictable shipping raises the cost of every export and import, most of all for time-sensitive goods."
+   ],
+   [
+    "B-READY Regulatory Framework (pillar)",
+    "2025",
+    "67.4 of 100",
+    "48 of 100",
+    "5 of 27",
+    "in the top quarter",
+    "Clear rules for entry, trade, tax and disputes lower the legal risk for new and foreign firms."
+   ],
+   [
+    "B-READY Public Services (pillar)",
+    "2025",
+    "44.0 of 100",
+    "70 of 100",
+    "10 of 27",
+    "in the upper half",
+    "Public services such as digital customs and one-stop shops are what turn rules into practice. It is Senegal's weakest pillar, so firms face more friction than its rules suggest."
+   ],
+   [
+    "B-READY Operational Efficiency (pillar)",
+    "2025",
+    "56.7 of 100",
+    "61 of 100",
+    "7 of 27",
+    "in the upper half",
+    "The time and cost firms actually face is what investors compare across locations."
+   ],
+   [
+    "B-READY International Trade (topic)",
+    "2025",
+    "55.3 of 100",
+    "59 of 100",
+    "7 of 27",
+    "in the upper half",
+    "Measures trade directly: the rules, the border services and the time and cost of moving goods in and out."
+   ],
+   [
+    "Doing Business 2020, ease of doing business (discontinued)",
+    "2019",
+    "59.3 of 100",
+    "123 of 190",
+    "16 of 48",
+    "in the upper half",
+    "Old context only. The World Bank discontinued the report after data irregularities, so do not compare it with B-READY."
+   ],
+   [
+    "Doing Business 2020, trading across borders (discontinued)",
+    "2019",
+    "60.9 of 100",
+    "142 of 190",
+    "22 of 48",
+    "in the upper half",
+    "Old context only. It measured the time and cost of exporting and importing a standard shipment."
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank Worldwide Governance Indicators, 2026 update (data to 2025), estimate and 0-100 score",
+   "url": "https://www.worldbank.org/content/dam/sites/govindicators/doc/wgidataset_with_sourcedata-2026.xlsx",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "Transparency International, Corruption Perceptions Index 2025, results and trends 2012-2025 (CC BY-ND 4.0)",
+   "url": "https://images.transparencycdn.org/images/CPI2025_Results.xlsx",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.OVRL.XQ (Overall LPI score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.OVRL.XQ?source=66&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.P1.RF (Regulatory Framework)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.P1.RF?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.P2.PS (Public Services)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.P2.PS?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.P3.OE (Operational Efficiency)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.P3.OE?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.IT.OS (International Trade)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.IT.OS?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Doing Business (legacy), IC.BUS.EASE.XQ (ease of doing business rank)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/IC.BUS.EASE.XQ?source=1&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Doing Business (legacy), IC.BUS.EASE.DFRN.XQ.DB1719 (ease of doing business score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/IC.BUS.EASE.DFRN.XQ.DB1719?source=1&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Doing Business (legacy), TRD.ACRS.BRDR.RK.DB19 (trading across borders rank)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/TRD.ACRS.BRDR.RK.DB19?source=1&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Doing Business (legacy), TRD.ACRS.BRDR.DB1619.DFRN (trading across borders score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/TRD.ACRS.BRDR.DB1619.DFRN?source=1&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank statement (16 Sep 2021), World Bank Group to Discontinue Doing Business Report",
+   "url": "https://www.worldbank.org/en/news/statement/2021/09/16/world-bank-group-to-discontinue-doing-business-report",
+   "retrieved": "2026-11-26"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Ranks: 1 = best, ties share the better rank, N = economies the index covers that year. Sub-Saharan Africa = World Bank Sub-Saharan economies the index covers. WGI and CPI cover all of them, the LPI and B-READY only some, so their N is smaller. Place in the region splits each regional ranking into quarters by rank / N, the rank divided by the number of economies ranked: top quarter at 0.25 or less, upper half above 0.25 up to 0.5, lower half above 0.5 up to 0.75, and bottom quarter above 0.75. All ranks are our calculation from the scores, except Doing Business, which uses the official global rank. B-READY has no overall rank, so its three pillars and its International Trade topic are shown. Doing Business is old context and is left out of the counts in the takeaway. Detail: s2-wgi-ranks, s2-cpi-ranks, s2-lpi-ranks, s2-bready-topics, s2-doing-business.",
+ "takeaway": "Senegal is in the top quarter of Sub-Saharan Africa (rank / N of 0.25 or less) on 7 of 12 current index measures, including 6 of 7 governance measures, but in the lower half on the Logistics Performance Index (28 of 39, 2018). For trade and investment, institutions are a regional strength and moving goods is the weak link.",
+ "rubric_rows": [
+  "2.7",
+  "G2",
+  "2.3",
+  "2.4",
+  "2.5",
+  "2.6"
+ ],
+ "script": "analysis/s2/summary.py",
+ "section": "2"
+}

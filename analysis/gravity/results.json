@@ -161,6 +161,8 @@
      "coef": 0.7716,
      "se": 0.0733,
      "p": 0.0,
+     "z": 10.5282,
+     "p_recomputed": 0.0,
      "ci_low": 0.628,
      "ci_high": 0.9152,
      "se_type": "clustered by partner",
@@ -170,6 +172,8 @@
      "coef": -2.3743,
      "se": 0.2091,
      "p": 0.0,
+     "z": -11.3573,
+     "p_recomputed": 0.0,
      "ci_low": -2.7841,
      "ci_high": -1.9646,
      "se_type": "clustered by partner",
@@ -189,6 +193,8 @@
      "coef": 0.8222,
      "se": 0.0703,
      "p": 0.0,
+     "z": 11.7012,
+     "p_recomputed": 0.0,
      "ci_low": 0.6845,
      "ci_high": 0.9599,
      "se_type": "clustered by partner",
@@ -198,6 +204,8 @@
      "coef": -1.1659,
      "se": 0.3449,
      "p": 0.0007,
+     "z": -3.3801,
+     "p_recomputed": 0.0007,
      "ci_low": -1.842,
      "ci_high": -0.4899,
      "se_type": "clustered by partner",
@@ -207,6 +215,8 @@
      "coef": 2.2479,
      "se": 0.727,
      "p": 0.002,
+     "z": 3.092,
+     "p_recomputed": 0.002,
      "ci_low": 0.823,
      "ci_high": 3.6728,
      "se_type": "clustered by partner",
@@ -216,6 +226,8 @@
      "coef": 2.3028,
      "se": 0.1361,
      "p": 0.0,
+     "z": 16.9261,
+     "p_recomputed": 0.0,
      "ci_low": 2.0362,
      "ci_high": 2.5695,
      "se_type": "HC1 robust (single-partner dummy)",
@@ -225,6 +237,8 @@
      "coef": 2.6183,
      "se": 0.7023,
      "p": 0.0002,
+     "z": 3.7283,
+     "p_recomputed": 0.0002,
      "ci_low": 1.2418,
      "ci_high": 3.9947,
      "se_type": "clustered by partner",
@@ -234,6 +248,8 @@
      "coef": 1.5967,
      "se": 0.3929,
      "p": 0.0,
+     "z": 4.0641,
+     "p_recomputed": 0.0,
      "ci_low": 0.8266,
      "ci_high": 2.3667,
      "se_type": "clustered by partner",
@@ -253,6 +269,8 @@
      "coef": 0.5937,
      "se": 0.0653,
      "p": 0.0,
+     "z": 9.0878,
+     "p_recomputed": 0.0,
      "ci_low": 0.4656,
      "ci_high": 0.7217,
      "se_type": "clustered by partner",
@@ -262,6 +280,8 @@
      "coef": -1.6138,
      "se": 0.1753,
      "p": 0.0,
+     "z": -9.2073,
+     "p_recomputed": 0.0,
      "ci_low": -1.9573,
      "ci_high": -1.2702,
      "se_type": "clustered by partner",
@@ -281,6 +301,8 @@
      "coef": 0.7161,
      "se": 0.0757,
      "p": 0.0,
+     "z": 9.462,
+     "p_recomputed": 0.0,
      "ci_low": 0.5677,
      "ci_high": 0.8644,
      "se_type": "clustered by partner",
@@ -290,6 +312,8 @@
      "coef": -0.6114,
      "se": 0.3239,
      "p": 0.0591,
+     "z": -1.8874,
+     "p_recomputed": 0.0591,
      "ci_low": -1.2463,
      "ci_high": 0.0235,
      "se_type": "clustered by partner",
@@ -299,6 +323,8 @@
      "coef": 2.4781,
      "se": 0.4335,
      "p": 0.0,
+     "z": 5.716,
+     "p_recomputed": 0.0,
      "ci_low": 1.6283,
      "ci_high": 3.3278,
      "se_type": "clustered by partner",
@@ -308,6 +334,8 @@
      "coef": 0.4119,
      "se": 0.1425,
      "p": 0.0039,
+     "z": 2.8895,
+     "p_recomputed": 0.0039,
      "ci_low": 0.1325,
      "ci_high": 0.6912,
      "se_type": "HC1 robust (single-partner dummy)",
@@ -317,6 +345,8 @@
      "coef": 0.7167,
      "se": 0.4799,
      "p": 0.1354,
+     "z": 1.4933,
+     "p_recomputed": 0.1354,
      "ci_low": -0.224,
      "ci_high": 1.6574,
      "se_type": "clustered by partner",
@@ -326,6 +356,8 @@
      "coef": 1.6084,
      "se": 0.317,
      "p": 0.0,
+     "z": 5.0733,
+     "p_recomputed": 0.0,
      "ci_low": 0.987,
      "ci_high": 2.2298,
      "se_type": "clustered by partner",
@@ -721,6 +753,97 @@
     "Mali",
     "Niger"
    ]
+  },
+  "ecowas_wto_tpr_2017_fn14_list_equals_membership_used": true,
+  "ecowas_desta_differences": {
+   "in_desta_not_in_wto_list": [
+    "MRT"
+   ],
+   "in_wto_list_not_in_desta": [
+    "GIN"
+   ],
+   "desta_treaty_year_signed": "1993"
+  },
+  "percent_effects_for_step": {
+   "step_pct": 10,
+   "rows": [
+    {
+     "model": "ols_core",
+     "var": "ln_gdp",
+     "coef": 0.7716,
+     "exact_pct": 7.6313,
+     "exact_pct_from_rounded_coef": 7.6149,
+     "linear_approx_pct": 7.716
+    },
+    {
+     "model": "ols_core",
+     "var": "ln_dist",
+     "coef": -2.3743,
+     "exact_pct": -20.2518,
+     "exact_pct_from_rounded_coef": -20.219,
+     "linear_approx_pct": -23.7431
+    },
+    {
+     "model": "ols_full",
+     "var": "ln_gdp",
+     "coef": 0.8222,
+     "exact_pct": 8.1513,
+     "exact_pct_from_rounded_coef": 8.129,
+     "linear_approx_pct": 8.2217
+    },
+    {
+     "model": "ols_full",
+     "var": "ln_dist",
+     "coef": -1.1659,
+     "exact_pct": -10.5175,
+     "exact_pct_from_rounded_coef": -10.552,
+     "linear_approx_pct": -11.6595
+    },
+    {
+     "model": "ppml_full",
+     "var": "ln_gdp",
+     "coef": 0.7161,
+     "exact_pct": 7.063,
+     "exact_pct_from_rounded_coef": 7.1033,
+     "linear_approx_pct": 7.1605
+    },
+    {
+     "model": "ppml_full",
+     "var": "ln_dist",
+     "coef": -0.6114,
+     "exact_pct": -5.6606,
+     "exact_pct_from_rounded_coef": -5.6481,
+     "linear_approx_pct": -6.1139
+    }
+   ]
+  },
+  "covariance_settings": {
+   "ols_clustered": {
+    "cov_type": "cluster",
+    "use_t": false,
+    "adjust_df": true,
+    "use_correction": true,
+    "description": "Standard Errors are robust to cluster correlation (cluster)"
+   },
+   "ols_hc1_france_row": {
+    "cov_type": "HC1",
+    "use_t": false,
+    "adjust_df": false,
+    "description": "Standard Errors are heteroscedasticity robust (HC1)"
+   },
+   "ppml_clustered": {
+    "cov_type": "cluster",
+    "use_t": false,
+    "adjust_df": true,
+    "use_correction": true,
+    "description": "Standard Errors are robust to cluster correlation (cluster)"
+   },
+   "ppml_hc1_france_row": {
+    "cov_type": "HC1",
+    "use_t": false,
+    "adjust_df": false,
+    "description": "Standard Errors are heteroscedasticity robust (HC1)"
+   }
   }
  },
  "charts": [

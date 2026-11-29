@@ -148,9 +148,19 @@
    "retrieved": "2026-11-07"
   },
   {
+   "name": "World Bank factsheet (5 Jun 2025), June 2025 Update to Global Poverty Lines",
+   "url": "https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines",
+   "retrieved": "2026-11-26"
+  },
+  {
    "name": "World Bank WDI footnotes for SI.POV.DDAY (household survey behind each year)",
    "url": "https://api.worldbank.org/v2/sources/2/footnote/<ISO3>~SI.POV.DDAY~YR<year>/metadata?format=json",
    "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Microdata Library, Senegal EHCVM 2018-2019 study description",
+   "url": "https://microdata.worldbank.org/catalog/4297",
+   "retrieved": "2026-11-26"
   },
   {
    "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",

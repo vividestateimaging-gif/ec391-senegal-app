@@ -1,0 +1,190 @@
+{
+ "items": [
+  {
+   "key": "VA",
+   "name": "WGI Voice and Accountability",
+   "year": "2025",
+   "value": "60.7 of 100",
+   "global": 95,
+   "global_n": 208,
+   "regional": 9,
+   "regional_n": 48,
+   "regional_standing": "in the top quarter",
+   "global_standing": "in the upper half"
+  },
+  {
+   "key": "PV",
+   "name": "WGI Political Stability",
+   "year": "2025",
+   "value": "62.7 of 100",
+   "global": 137,
+   "global_n": 215,
+   "regional": 16,
+   "regional_n": 48,
+   "regional_standing": "in the upper half",
+   "global_standing": "in the lower half"
+  },
+  {
+   "key": "GE",
+   "name": "WGI Government Effectiveness",
+   "year": "2025",
+   "value": "57.5 of 100",
+   "global": 89,
+   "global_n": 213,
+   "regional": 6,
+   "regional_n": 48,
+   "regional_standing": "in the top quarter",
+   "global_standing": "in the upper half"
+  },
+  {
+   "key": "RQ",
+   "name": "WGI Regulatory Quality",
+   "year": "2025",
+   "value": "51.0 of 100",
+   "global": 124,
+   "global_n": 213,
+   "regional": 10,
+   "regional_n": 48,
+   "regional_standing": "in the top quarter",
+   "global_standing": "in the lower half"
+  },
+  {
+   "key": "RL",
+   "name": "WGI Rule of Law",
+   "year": "2025",
+   "value": "55.5 of 100",
+   "global": 119,
+   "global_n": 215,
+   "regional": 10,
+   "regional_n": 48,
+   "regional_standing": "in the top quarter",
+   "global_standing": "in the lower half"
+  },
+  {
+   "key": "CC",
+   "name": "WGI Control of Corruption",
+   "year": "2025",
+   "value": "51.1 of 100",
+   "global": 88,
+   "global_n": 215,
+   "regional": 6,
+   "regional_n": 48,
+   "regional_standing": "in the top quarter",
+   "global_standing": "in the upper half"
+  },
+  {
+   "key": "CPI",
+   "name": "Corruption Perceptions Index",
+   "year": "2025",
+   "value": "46 of 100",
+   "global": 65,
+   "global_n": 182,
+   "regional": 6,
+   "regional_n": 48,
+   "regional_standing": "in the top quarter",
+   "global_standing": "in the upper half"
+  },
+  {
+   "key": "LPI",
+   "name": "Logistics Performance Index (not in the 2023 edition)",
+   "year": "2018",
+   "value": "2.25 of 5",
+   "global": 141,
+   "global_n": 160,
+   "regional": 28,
+   "regional_n": 39,
+   "regional_standing": "in the lower half",
+   "global_standing": "in the bottom quarter"
+  },
+  {
+   "key": "IC.BRE.P1.RF",
+   "name": "B-READY Regulatory Framework (pillar)",
+   "year": "2025",
+   "value": "67.4 of 100",
+   "global": 48,
+   "global_n": 100,
+   "regional": 5,
+   "regional_n": 27,
+   "regional_standing": "in the top quarter",
+   "global_standing": "in the upper half"
+  },
+  {
+   "key": "IC.BRE.P2.PS",
+   "name": "B-READY Public Services (pillar)",
+   "year": "2025",
+   "value": "44.0 of 100",
+   "global": 70,
+   "global_n": 100,
+   "regional": 10,
+   "regional_n": 27,
+   "regional_standing": "in the upper half",
+   "global_standing": "in the lower half"
+  },
+  {
+   "key": "IC.BRE.P3.OE",
+   "name": "B-READY Operational Efficiency (pillar)",
+   "year": "2025",
+   "value": "56.7 of 100",
+   "global": 61,
+   "global_n": 100,
+   "regional": 7,
+   "regional_n": 27,
+   "regional_standing": "in the upper half",
+   "global_standing": "in the lower half"
+  },
+  {
+   "key": "IC.BRE.IT.OS",
+   "name": "B-READY International Trade (topic)",
+   "year": "2025",
+   "value": "55.3 of 100",
+   "global": 59,
+   "global_n": 100,
+   "regional": 7,
+   "regional_n": 27,
+   "regional_standing": "in the upper half",
+   "global_standing": "in the lower half"
+  },
+  {
+   "key": "DB",
+   "name": "Doing Business 2020, ease of doing business (discontinued)",
+   "year": "2019",
+   "value": "59.3 of 100",
+   "global": 123,
+   "global_n": 190,
+   "regional": 16,
+   "regional_n": 48,
+   "regional_standing": "in the upper half",
+   "global_standing": "in the lower half"
+  },
+  {
+   "key": "TAB",
+   "name": "Doing Business 2020, trading across borders (discontinued)",
+   "year": "2019",
+   "value": "60.9 of 100",
+   "global": 142,
+   "global_n": 190,
+   "regional": 22,
+   "regional_n": 48,
+   "regional_standing": "in the upper half",
+   "global_standing": "in the lower half"
+  }
+ ],
+ "n_current": 12,
+ "n_top_quarter_region": 7,
+ "top_quarter_keys": [
+  "VA",
+  "GE",
+  "RQ",
+  "RL",
+  "CC",
+  "CPI",
+  "IC.BRE.P1.RF"
+ ],
+ "top_quarter_cut": "0.25",
+ "worst_keys": [
+  "LPI"
+ ],
+ "governance_n": 7,
+ "governance_top_quarter_region": 6,
+ "governance_global_top_half": 4
+}

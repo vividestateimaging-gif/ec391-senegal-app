@@ -6142,3 +6142,505 @@ Another agent (F-20261126-1) may append rows to `data/MANIFEST.csv` at the same 
 
 Finish with a short report: what changed, the check results, and AI-check candidates.
 ```
+
+### 2026-11-26 09:51 | Cayden Khullar | human prompt | session 22c53337-b2c0-450b-b6e1-8034a1c52123
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-27 19:35 | Cayden Khullar | human prompt | session bd7550b0-a6c1-4c55-a3e0-9f6fb26aecdf
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-27 20:02 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261126-2 s2 provider pages | session bd7550b0-a6c1-4c55-a3e0-9f6fb26aecdf
+
+```text
+You are running queue task F-20261126-2 (attempt 1) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Fri Nov 27 2026.
+
+## Task: Section 2: cite the saved provider pages on six charts
+Workflow ref: reviews/verify-report.md (s2 untraceable link) and reviews/claims-report.md (failed item 3). Read both items there first.
+
+Done when: s2-doing-business, s2-index-ranks, s2-poverty-300, s2-poverty-215, s2-gini, s2-wgi-radar and s2-cpi-trend each list, set in analysis/s2, the saved provider page that backs its methodology statement (source name, the manifest URL and retrieved date). Any statement whose page F-20261126-1 could not save is reworded to what the cited data show, or dropped. No number changes. analysis/s2/run_all.py byte-identical twice, `python3 scripts/check_content.py s2` and `python3 scripts/check_cited_numbers.py s2` pass, `python3 scripts/find_internal_ids.py` clean, `python3 scripts/validate_charts.py` passes.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2). Read reviews/fix/F-20261126-1.md first for the saved files and manifest rows. From F-20261126-1: s2-doing-business and s2-index-ranks already cite the 2021 World Bank statement with retrieved 2026-11-07, but its new manifest row says 2026-11-26, so use the manifest date. The survey names were already backed by data/raw/wdi/footnotes_SI.POV.DDAY_focus4.json. Only the EHCVM description needed the new Microdata Library page. Source names in plain words, no file paths, no task ids (D11). Edit only analysis/s2/, charts/s2-*.json (through the scripts) and reviews/.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English chart text, short sentences, no em dashes or semicolons.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 2.2 Population below $2.15/day, Gini (s2-poverty-215 and s2-poverty-300, pending G1.6, both lines shown, s2-gini)
+- 2.3 B-READY / Doing Business rank and score vs region (s2-bready-pillars, s2-bready-topics, s2-doing-business, s2-index-ranks)
+- 2.4 WGI six dimensions (s2-wgi-radar, s2-wgi-ranks, s2-wgi-rule-of-law, s2-index-ranks)
+- 2.5 CPI rank and trend (s2-cpi-trend, s2-cpi-ranks, s2-index-ranks)
+- 2.7 Global AND regional rank on each index, plus what it implies
+
+## DECISIONS.md items that apply
+- G1.6 Poverty: show both lines, $3.00 (current World Bank) as main and $2.15 (her guideline, from the April 2025 WDI archive), clearly labeled, never in one chart. Pending Ramondo. Caveat the 2011 to 2018 survey change (ESPS-II to EHCVM). Keep pending_clearance G1.6 on the poverty charts.
+- G1.7 Business climate: B-READY 2025 is the main measure, Doing Business 2020 (rank 123 of 190) as old context plus the note that the World Bank discontinued it in 2021 after data irregularities.
+- Also settled: WGI ranks are computed from the estimate (the percentile was retired). Every rank says "of N" and uses 1 as best.
+- D10 "Top quarter" means rank / N of 0.25 or less.
+- D11 No internal ids (G1.x, T1.x) in chart text. Plain words instead.
+
+## Wave 1 source report
+reviews/wave1/T1.1.md (macro and governance data).
+
+Keep a progress file at reviews/fix/F-20261126-2.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-2.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-27 20:02 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261126-5 gravity wording | session bd7550b0-a6c1-4c55-a3e0-9f6fb26aecdf
+
+```text
+You are running queue task F-20261126-5 (attempt 1) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Fri Nov 27 2026.
+
+## Task: Gravity: Mauritania wording, one sample paragraph, exact GDP effect
+Workflow ref: reviews/claims-report.md (failed item 1), reviews/grade-report.md section 2 item 2(c), reviews/verify-report.md (minor). Read those items first.
+
+Done when:
+(a) 'Mauritania is out because it withdrew before 2003' in content/gravity.md and the gravity-coefficients note becomes a sourced statement, for example 'Mauritania is not an ECOWAS member in the WTO list (WTO Trade Policy Review 2017, WAEMU report, footnote 14)', with no withdrawal date unless an approved saved source gives it.
+(b) The 10-line sample paragraph appears once, in gravity-coefficients, and the other five gravity charts say 'Sample and distance caveats: see the coefficients table'.
+(c) The GDP effect for 10% more GDP uses the exact formula (1.1^b minus 1), the same as the distance line beside it, in the page text, takeaways and any chart.
+(d) The p-value shown as 0.14 is recomputed and printed so it rounds the same from the regression output.
+No coefficient changes. analysis/gravity run_all byte-identical twice, `python3 scripts/check_content.py gravity` and `python3 scripts/check_cited_numbers.py gravity` pass, `python3 scripts/find_internal_ids.py` clean, `python3 scripts/validate_charts.py` passes.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2). T5.2: no approved source in the project gives Mauritania's withdrawal or its date, an AI-known fact (log it as an AI-CHECK candidate). The coding (non-member 2003 to 2024) is right. T5.1: '+8.2%' uses the rough b x 10% approximation (exact +8.1%), and one p-value shown as 0.14 came out 0.134 to 0.137. Edit only analysis/gravity/, charts/gravity-*.json (through the scripts), content/gravity.md and reviews/.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 3.7 Does trade follow gravity? (our regression): gravity-coefficients, gravity-predicted-vs-observed, gravity-distance-scatter, gravity-distance-elasticity-by-year, gravity-peer-distance-elasticity, gravity-partner-residuals, analysis/gravity/takeaways.md. Pending G1.8 (distances use the fallback).
+- X1 Gravity regression (OLS + PPML) with plain-English results. Pending G1.8.
+
+## DECISIONS.md items that apply
+- G1.8 Gravity distances: CEPII pending Ramondo. Fallback: great-circle distance between capitals from World Bank coordinates, dropping the 14 partners without coordinates (0.15% of trade). Flag CIV's point (labeled Yamoussoukro, sits at Abidjan).
+- G1.9 Official texts (ECOWAS, AU, AfCFTA Secretariat, USTR, Federal Register, Journal officiel via FAOLEX) for dates and legal status only, pending Ramondo. Facts resting on them carry pending_clearance. The WTO is an approved source.
+- D11 No internal ids in chart or page text.
+- D12 Gravity headline is OLS (her Problem Set 1 template), PPML as the robustness check.
+- D14 14 partners without coordinates (0.15% of trade).
+- Also settled: Burkina Faso, Mali and Niger left ECOWAS on 29 Jan 2025 (BCEAO) and stay in WAEMU.
+
+## Wave 1 source report
+reviews/wave1/T1.2.md (trade flow data). Policy dyads: reviews/wave1/T1.5.md.
+
+Keep a progress file at reviews/fix/F-20261126-5.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-5.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-27 21:30 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261126-5 gravity wording (relaunch) | session bd7550b0-a6c1-4c55-a3e0-9f6fb26aecdf
+
+```text
+You are running queue task F-20261126-5 (attempt 1, relaunched after the first launch died at the start when the Mac slept) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Fri Nov 27 2026.
+
+## Task: Gravity: Mauritania wording, one sample paragraph, exact GDP effect
+Workflow ref: reviews/claims-report.md (failed item 1), reviews/grade-report.md section 2 item 2(c), reviews/verify-report.md (minor). Read those items first.
+
+Done when:
+(a) 'Mauritania is out because it withdrew before 2003' in content/gravity.md and the gravity-coefficients note becomes a sourced statement, for example 'Mauritania is not an ECOWAS member in the WTO list (WTO Trade Policy Review 2017, WAEMU report, footnote 14)', with no withdrawal date unless an approved saved source gives it.
+(b) The 10-line sample paragraph appears once, in gravity-coefficients, and the other five gravity charts say 'Sample and distance caveats: see the coefficients table'.
+(c) The GDP effect for 10% more GDP uses the exact formula (1.1^b minus 1), the same as the distance line beside it, in the page text, takeaways and any chart.
+(d) The p-value shown as 0.14 is recomputed and printed so it rounds the same from the regression output.
+No coefficient changes. analysis/gravity run_all byte-identical twice, `python3 scripts/check_content.py gravity` and `python3 scripts/check_cited_numbers.py gravity` pass, `python3 scripts/find_internal_ids.py` clean, `python3 scripts/validate_charts.py` passes.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2). T5.2: no approved source in the project gives Mauritania's withdrawal or its date, an AI-known fact (log it as an AI-CHECK candidate). The coding (non-member 2003 to 2024) is right. T5.1: '+8.2%' uses the rough b x 10% approximation (exact +8.1%), and one p-value shown as 0.14 came out 0.134 to 0.137. Edit only analysis/gravity/, charts/gravity-*.json (through the scripts), content/gravity.md and reviews/. Another agent is editing analysis/s2 and another analysis/s4 at the same time, so stay in your paths.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 3.7 Does trade follow gravity? (our regression): gravity-coefficients, gravity-predicted-vs-observed, gravity-distance-scatter, gravity-distance-elasticity-by-year, gravity-peer-distance-elasticity, gravity-partner-residuals, analysis/gravity/takeaways.md. Pending G1.8 (distances use the fallback).
+- X1 Gravity regression (OLS + PPML) with plain-English results. Pending G1.8.
+
+## DECISIONS.md items that apply
+- G1.8 Gravity distances: CEPII pending Ramondo. Fallback: great-circle distance between capitals from World Bank coordinates, dropping the 14 partners without coordinates (0.15% of trade). Flag CIV's point (labeled Yamoussoukro, sits at Abidjan).
+- G1.9 Official texts (ECOWAS, AU, AfCFTA Secretariat, USTR, Federal Register, Journal officiel via FAOLEX) for dates and legal status only, pending Ramondo. Facts resting on them carry pending_clearance. The WTO is an approved source.
+- D11 No internal ids in chart or page text.
+- D12 Gravity headline is OLS (her Problem Set 1 template), PPML as the robustness check.
+- D14 14 partners without coordinates (0.15% of trade).
+- Also settled: Burkina Faso, Mali and Niger left ECOWAS on 29 Jan 2025 (BCEAO) and stay in WAEMU.
+
+## Wave 1 source report
+reviews/wave1/T1.2.md (trade flow data). Policy dyads: reviews/wave1/T1.5.md.
+
+Keep a progress file at reviews/fix/F-20261126-5.md. If it already exists, resume from it. Create it early and update it after each step so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-5.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-27 21:30 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261126-6 s4 H-O labour test | session bd7550b0-a6c1-4c55-a3e0-9f6fb26aecdf
+
+```text
+You are running queue task F-20261126-6 (attempt 1) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Fri Nov 27 2026.
+
+## Task: Section 4: test the Heckscher-Ohlin labour gap, label World aggregate vs median
+Workflow ref: reviews/grade-report.md section 2 item 5 and "Smaller items". Read those first.
+
+Done when:
+(a) One new chart, built in analysis/s4 from data/clean/trade_world_hs2.parquet (and the LPI data section 2 already uses), shows RCA in the labour-intensive chapters HS 61, 62 and 64 for Senegal, Cote d'Ivoire, Ghana, Mali and two labour-abundant exporters that industrialized (Bangladesh and Viet Nam), beside each country's LPI rank (of N, 1 = best). Section 4.4 in content/s4.md and analysis/s4/takeaways.md say what the chart shows, in plain words, with no claim beyond the data (trade costs stay 'consistent with', not proven). The chart cites her Oct 15 lecture on tests of comparative advantage only if config/class_links.json already links it.
+(b) The 'World' line in s4-fuel-share says it is the world aggregate and the 'World' cell in s4-endowments-table says it is the median.
+analysis/s4/run_all.py byte-identical twice, analysis/s4/verify_outputs.py passes, `python3 scripts/check_content.py s4` and `python3 scripts/check_cited_numbers.py s4` pass, `python3 scripts/find_internal_ids.py` clean, `python3 scripts/validate_charts.py` passes, `npm --prefix app run build` passes.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2). Grader: 'The Heckscher-Ohlin labour half fails is asserted, not tested' (+1 depth). Use the same RCA formula and year as the rest of section 4. If Bangladesh or Viet Nam is missing from the clean file, say so and use the peers only. Register the new chart wherever section 4's other charts are listed for the app (check how earlier s4 charts were added, do not edit app/src). Edit only analysis/s4/, charts/s4-*.json (through the scripts), content/s4.md, and reviews/. Another agent is editing analysis/s2 and another analysis/gravity at the same time, so stay in your paths. A later task (F-20261126-12) will switch s4's HS4 names to data/clean/hs_names.csv, so leave the HS4_NAMES dictionary alone.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+
+## Section brief (WORKFLOW.md T2.5)
+Balassa RCA = (Senegal's exports of k / Senegal's total exports) / (world exports of k / world total exports). Show the formula on the chart. Compute with and without fuels (HS 27) where relevant. H-O verdict in plain English.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 4.3 Labor-abundant, capital-abundant or resource-rich? Evidence (K/L ratio, resource rents % GDP): s4-endowments-table, s4-capital-per-worker, s4-capital-per-worker-trend, s4-abundance-ratios, s4-resource-rents, s4-fuel-share
+- 4.4 Does RCA match the Heckscher-Ohlin prediction? s4-abundance-ratios, s4-endowments-table, s4-chapter-detail (plus your new chart)
+- 4.2 (s4-fuel-share is also used here)
+
+## DECISIONS.md items that apply
+- G1.5 BACI for product mix, partners, RCA and gravity. Senegal series start in 2003.
+- Also settled: Senegal's latest LPI is 2018 (rank 141 of 160). It is not in LPI 2023. So state the LPI year for every country and do not mix years without saying so.
+- D11 No internal ids in chart or page text.
+- D13 Keep wigs (HS 67) in the top five RCA products.
+- D15 Keep Mali as a peer, with the caveat on its 2003 and 2024 BACI figures.
+
+## Wave 1 source reports
+reviews/wave1/T1.2.md (trade flow data) and reviews/wave1/T1.1.md (macro, governance and LPI data).
+
+Keep a progress file at reviews/fix/F-20261126-6.md. If it already exists, resume from it. Create it early and update it after each step so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-6.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-28 14:23 | Cayden Khullar | human prompt | session 87331701-fadc-4803-bab4-9a7cf2f4f62c
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-28 14:41 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261126-2 s2 provider pages | session 87331701-fadc-4803-bab4-9a7cf2f4f62c
+
+```text
+You are running queue task F-20261126-2 (attempt 2, resuming) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sat Nov 28 2026.
+
+## Resume first
+Attempt 1 (Nov 27) was cut off by the usage limit with only the plan written (no step ticked, no files outside reviews/ changed). Your progress file reviews/fix/F-20261126-2.md already exists: read it, keep its plan, and continue from step 1. Tick each step and log findings in it as you go so a cut-off run can resume.
+
+## Task: Section 2: cite the saved provider pages on six charts
+Workflow ref: reviews/verify-report.md (s2 untraceable link) and reviews/claims-report.md (failed item 3). Read both items there first.
+
+Done when: s2-doing-business, s2-index-ranks, s2-poverty-300, s2-poverty-215, s2-gini, s2-wgi-radar and s2-cpi-trend each list, set in analysis/s2, the saved provider page that backs its methodology statement (source name, the manifest URL and retrieved date). Any statement whose page F-20261126-1 could not save is reworded to what the cited data show, or dropped. No number changes. analysis/s2/run_all.py byte-identical twice, `python3 scripts/check_content.py s2` and `python3 scripts/check_cited_numbers.py s2` pass, `python3 scripts/find_internal_ids.py` clean, `python3 scripts/validate_charts.py` passes.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2). Read reviews/fix/F-20261126-1.md first for the saved files and manifest rows. From F-20261126-1: s2-doing-business and s2-index-ranks already cite the 2021 World Bank statement with retrieved 2026-11-07, but its new manifest row says 2026-11-26, so use the manifest date. The survey names were already backed by data/raw/wdi/footnotes_SI.POV.DDAY_focus4.json. Only the EHCVM description needed the new Microdata Library page. Source names in plain words, no file paths, no task ids (D11). Edit only analysis/s2/, charts/s2-*.json (through the scripts) and reviews/. Another agent is editing analysis/gravity and another analysis/s4 at the same time, so stay in your paths.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English chart text, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Use simple standalone commands (no shell variables, no loops, no `cd ... &&` chains, no writing to /tmp). Keep scratch files under reviews/fix/scratch/F-20261126-2/.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 2.2 Population below $2.15/day, Gini (s2-poverty-215 and s2-poverty-300, pending G1.6, both lines shown, s2-gini)
+- 2.3 B-READY / Doing Business rank and score vs region (s2-bready-pillars, s2-bready-topics, s2-doing-business, s2-index-ranks)
+- 2.4 WGI six dimensions (s2-wgi-radar, s2-wgi-ranks, s2-wgi-rule-of-law, s2-index-ranks)
+- 2.5 CPI rank and trend (s2-cpi-trend, s2-cpi-ranks, s2-index-ranks)
+- 2.7 Global AND regional rank on each index, plus what it implies
+
+## DECISIONS.md items that apply
+- G1.6 Poverty: show both lines, $3.00 (current World Bank) as main and $2.15 (her guideline, from the April 2025 WDI archive), clearly labeled, never in one chart. Pending Ramondo. Caveat the 2011 to 2018 survey change (ESPS-II to EHCVM). Keep pending_clearance G1.6 on the poverty charts.
+- G1.7 Business climate: B-READY 2025 is the main measure, Doing Business 2020 (rank 123 of 190) as old context plus the note that the World Bank discontinued it in 2021 after data irregularities.
+- Also settled: WGI ranks are computed from the estimate (the percentile was retired). Every rank says "of N" and uses 1 as best.
+- D10 "Top quarter" means rank / N of 0.25 or less.
+- D11 No internal ids (G1.x, T1.x) in chart text. Plain words instead.
+
+## Wave 1 source report
+reviews/wave1/T1.1.md (macro and governance data).
+
+Keep a progress file at reviews/fix/F-20261126-2.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-2.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-28 14:41 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261126-5 gravity wording | session 87331701-fadc-4803-bab4-9a7cf2f4f62c
+
+```text
+You are running queue task F-20261126-5 (attempt 2, resuming) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sat Nov 28 2026.
+
+## Resume first
+Attempt 1 (Nov 27) was cut off by the usage limit with only the plan written (no step ticked, no files outside reviews/ changed). Your progress file reviews/fix/F-20261126-5.md already exists: read it, keep its plan, and continue from step 1. Tick each step and log findings in it as you go so a cut-off run can resume.
+
+## Task: Gravity: Mauritania wording, one sample paragraph, exact GDP effect
+Workflow ref: reviews/claims-report.md (failed item 1), reviews/grade-report.md section 2 item 2(c), reviews/verify-report.md (minor). Read those items first.
+
+Done when:
+(a) 'Mauritania is out because it withdrew before 2003' in content/gravity.md and the gravity-coefficients note becomes a sourced statement, for example 'Mauritania is not an ECOWAS member in the WTO list (WTO Trade Policy Review 2017, WAEMU report, footnote 14)', with no withdrawal date unless an approved saved source gives it.
+(b) The 10-line sample paragraph appears once, in gravity-coefficients, and the other five gravity charts say 'Sample and distance caveats: see the coefficients table'.
+(c) The GDP effect for 10% more GDP uses the exact formula (1.1^b minus 1), the same as the distance line beside it, in the page text, takeaways and any chart.
+(d) The p-value shown as 0.14 is recomputed and printed so it rounds the same from the regression output.
+No coefficient changes. analysis/gravity run_all byte-identical twice, `python3 scripts/check_content.py gravity` and `python3 scripts/check_cited_numbers.py gravity` pass, `python3 scripts/find_internal_ids.py` clean, `python3 scripts/validate_charts.py` passes.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2). T5.2: no approved source in the project gives Mauritania's withdrawal or its date, an AI-known fact (log it as an AI-CHECK candidate). The coding (non-member 2003 to 2024) is right. T5.1: '+8.2%' uses the rough b x 10% approximation (exact +8.1%), and one p-value shown as 0.14 came out 0.134 to 0.137. Edit only analysis/gravity/, charts/gravity-*.json (through the scripts), content/gravity.md and reviews/. Another agent is editing analysis/s2 and another analysis/s4 at the same time, so stay in your paths.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Use simple standalone commands (no shell variables, no loops, no `cd ... &&` chains, no writing to /tmp). Keep scratch files under reviews/fix/scratch/F-20261126-5/.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 3.7 Does trade follow gravity? (our regression): gravity-coefficients, gravity-predicted-vs-observed, gravity-distance-scatter, gravity-distance-elasticity-by-year, gravity-peer-distance-elasticity, gravity-partner-residuals, analysis/gravity/takeaways.md. Pending G1.8 (distances use the fallback).
+- X1 Gravity regression (OLS + PPML) with plain-English results. Pending G1.8.
+
+## DECISIONS.md items that apply
+- G1.8 Gravity distances: CEPII pending Ramondo. Fallback: great-circle distance between capitals from World Bank coordinates, dropping the 14 partners without coordinates (0.15% of trade). Flag CIV's point (labeled Yamoussoukro, sits at Abidjan).
+- G1.9 Official texts (ECOWAS, AU, AfCFTA Secretariat, USTR, Federal Register, Journal officiel via FAOLEX) for dates and legal status only, pending Ramondo. Facts resting on them carry pending_clearance. The WTO is an approved source.
+- D11 No internal ids in chart or page text.
+- D12 Gravity headline is OLS (her Problem Set 1 template), PPML as the robustness check.
+- D14 14 partners without coordinates (0.15% of trade).
+- Also settled: Burkina Faso, Mali and Niger left ECOWAS on 29 Jan 2025 (BCEAO) and stay in WAEMU.
+
+## Wave 1 source report
+reviews/wave1/T1.2.md (trade flow data). Policy dyads: reviews/wave1/T1.5.md.
+
+Keep a progress file at reviews/fix/F-20261126-5.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-5.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-28 14:41 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261126-6 s4 H-O labour test | session 87331701-fadc-4803-bab4-9a7cf2f4f62c
+
+```text
+You are running queue task F-20261126-6 (attempt 2, resuming) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sat Nov 28 2026.
+
+## Resume first
+Attempt 1 (Nov 27) was cut off by the usage limit after steps 1 to 3 of its plan (reading, data checks, chart design). Your progress file reviews/fix/F-20261126-6.md already exists and logs those findings and decisions (chart id s4-labour-rca-lpi, log y-axis, LPI 2018 for all six, the tie check built into rca.py). Read it and continue from step 4. Do not redo steps 1 to 3 beyond what you need to write code. Tick each step and log findings in it as you go so a cut-off run can resume.
+
+## Task: Section 4: test the Heckscher-Ohlin labour gap, label World aggregate vs median
+Workflow ref: reviews/grade-report.md section 2 item 5 and "Smaller items".
+
+Done when:
+(a) One new chart, built in analysis/s4 from data/clean/trade_world_hs2.parquet (and the LPI data section 2 already uses), shows RCA in the labour-intensive chapters HS 61, 62 and 64 for Senegal, Cote d'Ivoire, Ghana, Mali and two labour-abundant exporters that industrialized (Bangladesh and Viet Nam), beside each country's LPI rank (of N, 1 = best). Section 4.4 in content/s4.md and analysis/s4/takeaways.md say what the chart shows, in plain words, with no claim beyond the data (trade costs stay 'consistent with', not proven). The chart cites her Oct 15 lecture on tests of comparative advantage only if config/class_links.json already links it.
+(b) The 'World' line in s4-fuel-share says it is the world aggregate and the 'World' cell in s4-endowments-table says it is the median.
+analysis/s4/run_all.py byte-identical twice, analysis/s4/verify_outputs.py passes, `python3 scripts/check_content.py s4` and `python3 scripts/check_cited_numbers.py s4` pass, `python3 scripts/find_internal_ids.py` clean, `python3 scripts/validate_charts.py` passes, `npm --prefix app run build` passes.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2). Grader: 'The Heckscher-Ohlin labour half fails is asserted, not tested' (+1 depth). Use the same RCA formula and year as the rest of section 4. If Bangladesh or Viet Nam is missing from the clean file, say so and use the peers only. Register the new chart wherever section 4's other charts are listed for the app (your step 2 found the app picks up every charts/*.json at build time, so no registration is needed, do not edit app/src). Edit only analysis/s4/, charts/s4-*.json (through the scripts), content/s4.md, and reviews/. Another agent is editing analysis/s2 and another analysis/gravity at the same time, so stay in your paths. A later task (F-20261126-12) will switch s4's HS4 names to data/clean/hs_names.csv, so leave the HS4_NAMES dictionary alone.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Use simple standalone commands (no shell variables, no loops, no `cd ... &&` chains, no writing to /tmp). Keep scratch files under reviews/fix/scratch/F-20261126-6/.
+
+## Section brief (WORKFLOW.md T2.5)
+Balassa RCA = (Senegal's exports of k / Senegal's total exports) / (world exports of k / world total exports). Show the formula on the chart. Compute with and without fuels (HS 27) where relevant. H-O verdict in plain English.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 4.3 Labor-abundant, capital-abundant or resource-rich? Evidence (K/L ratio, resource rents % GDP): s4-endowments-table, s4-capital-per-worker, s4-capital-per-worker-trend, s4-abundance-ratios, s4-resource-rents, s4-fuel-share
+- 4.4 Does RCA match the Heckscher-Ohlin prediction? s4-abundance-ratios, s4-endowments-table, s4-chapter-detail (plus your new chart)
+- 4.2 (s4-fuel-share is also used here)
+
+## DECISIONS.md items that apply
+- G1.5 BACI for product mix, partners, RCA and gravity. Senegal series start in 2003.
+- Also settled: Senegal's latest LPI is 2018 (rank 141 of 160). It is not in LPI 2023. So state the LPI year for every country and do not mix years without saying so.
+- D11 No internal ids in chart or page text.
+- D13 Keep wigs (HS 67) in the top five RCA products.
+- D15 Keep Mali as a peer, with the caveat on its 2003 and 2024 BACI figures.
+
+## Wave 1 source reports
+reviews/wave1/T1.2.md (trade flow data) and reviews/wave1/T1.1.md (macro, governance and LPI data).
+
+Keep a progress file at reviews/fix/F-20261126-6.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-6.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-28 21:44 | Cayden Khullar | human prompt | session 8db841d4-4419-40bf-baff-ad7f1ff94312
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-28 21:45 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261126-2 s2 provider pages | session 8db841d4-4419-40bf-baff-ad7f1ff94312
+
+```text
+You are running queue task F-20261126-2 (attempt 3, resuming) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sat Nov 28 2026.
+
+## Resume first
+Attempts 1 and 2 were both cut off by the usage limit with only the plan written (no step ticked, no files outside reviews/ changed). Your progress file reviews/fix/F-20261126-2.md already exists: read it, keep its plan, and continue from step 1. Tick each step and log findings in it AS YOU GO (after every step, not at the end) so a cut-off run can resume. Work efficiently: read only what you need.
+
+## Task: Section 2: cite the saved provider pages on six charts
+Workflow ref: reviews/verify-report.md (s2 untraceable link) and reviews/claims-report.md (failed item 3). Read both items there first.
+
+Done when: s2-doing-business, s2-index-ranks, s2-poverty-300, s2-poverty-215, s2-gini, s2-wgi-radar and s2-cpi-trend each list, set in analysis/s2, the saved provider page that backs its methodology statement (source name, the manifest URL and retrieved date). Any statement whose page F-20261126-1 could not save is reworded to what the cited data show, or dropped. No number changes. analysis/s2/run_all.py byte-identical twice, `python3 scripts/check_content.py s2` and `python3 scripts/check_cited_numbers.py s2` pass, `python3 scripts/find_internal_ids.py` clean, `python3 scripts/validate_charts.py` passes.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2). Read reviews/fix/F-20261126-1.md first for the saved files and manifest rows. From F-20261126-1: s2-doing-business and s2-index-ranks already cite the 2021 World Bank statement with retrieved 2026-11-07, but its new manifest row says 2026-11-26, so use the manifest date. The survey names were already backed by data/raw/wdi/footnotes_SI.POV.DDAY_focus4.json. Only the EHCVM description needed the new Microdata Library page. Source names in plain words, no file paths, no task ids (D11). Edit only analysis/s2/, charts/s2-*.json (through the scripts) and reviews/. Another agent is editing analysis/gravity and another analysis/s4 at the same time, so stay in your paths.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English chart text, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Use simple standalone commands (no shell variables, no loops, no `for`, no `cd ... &&` chains, no writing to /tmp, no `$` in commands). Use the Read tool to read files instead of cat. Keep scratch files under reviews/fix/scratch/F-20261126-2/.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 2.2 Population below $2.15/day, Gini (s2-poverty-215 and s2-poverty-300, pending G1.6, both lines shown, s2-gini)
+- 2.3 B-READY / Doing Business rank and score vs region (s2-bready-pillars, s2-bready-topics, s2-doing-business, s2-index-ranks)
+- 2.4 WGI six dimensions (s2-wgi-radar, s2-wgi-ranks, s2-wgi-rule-of-law, s2-index-ranks)
+- 2.5 CPI rank and trend (s2-cpi-trend, s2-cpi-ranks, s2-index-ranks)
+- 2.7 Global AND regional rank on each index, plus what it implies
+
+## DECISIONS.md items that apply
+- G1.6 Poverty: show both lines, $3.00 (current World Bank) as main and $2.15 (her guideline, from the April 2025 WDI archive), clearly labeled, never in one chart. Pending Ramondo. Caveat the 2011 to 2018 survey change (ESPS-II to EHCVM). Keep pending_clearance G1.6 on the poverty charts.
+- G1.7 Business climate: B-READY 2025 is the main measure, Doing Business 2020 (rank 123 of 190) as old context plus the note that the World Bank discontinued it in 2021 after data irregularities.
+- Also settled: WGI ranks are computed from the estimate (the percentile was retired). Every rank says "of N" and uses 1 as best.
+- D10 "Top quarter" means rank / N of 0.25 or less.
+- D11 No internal ids (G1.x, T1.x) in chart text. Plain words instead.
+
+## Wave 1 source report
+reviews/wave1/T1.1.md (macro and governance data).
+
+Keep a progress file at reviews/fix/F-20261126-2.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-2.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-28 21:45 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261126-5 gravity wording | session 8db841d4-4419-40bf-baff-ad7f1ff94312
+
+```text
+You are running queue task F-20261126-5 (attempt 3, resuming) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sat Nov 28 2026.
+
+## Resume first
+Attempts 1 and 2 were both cut off by the usage limit with only the plan written (no step ticked, no files outside reviews/ changed). Your progress file reviews/fix/F-20261126-5.md already exists: read it, keep its plan, and continue from step 1. Tick each step and log findings in it AS YOU GO (after every step, not at the end) so a cut-off run can resume. Work efficiently: read only what you need.
+
+## Task: Gravity: Mauritania wording, one sample paragraph, exact GDP effect
+Workflow ref: reviews/claims-report.md (failed item 1), reviews/grade-report.md section 2 item 2(c), reviews/verify-report.md (minor). Read those items first.
+
+Done when:
+(a) 'Mauritania is out because it withdrew before 2003' in content/gravity.md and the gravity-coefficients note becomes a sourced statement, for example 'Mauritania is not an ECOWAS member in the WTO list (WTO Trade Policy Review 2017, WAEMU report, footnote 14)', with no withdrawal date unless an approved saved source gives it.
+(b) The 10-line sample paragraph appears once, in gravity-coefficients, and the other five gravity charts say 'Sample and distance caveats: see the coefficients table'.
+(c) The GDP effect for 10% more GDP uses the exact formula (1.1^b minus 1), the same as the distance line beside it, in the page text, takeaways and any chart.
+(d) The p-value shown as 0.14 is recomputed and printed so it rounds the same from the regression output.
+No coefficient changes. analysis/gravity run_all byte-identical twice, `python3 scripts/check_content.py gravity` and `python3 scripts/check_cited_numbers.py gravity` pass, `python3 scripts/find_internal_ids.py` clean, `python3 scripts/validate_charts.py` passes.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2). T5.2: no approved source in the project gives Mauritania's withdrawal or its date, an AI-known fact (log it as an AI-CHECK candidate). The coding (non-member 2003 to 2024) is right. T5.1: '+8.2%' uses the rough b x 10% approximation (exact +8.1%), and one p-value shown as 0.14 came out 0.134 to 0.137. Edit only analysis/gravity/, charts/gravity-*.json (through the scripts), content/gravity.md and reviews/. Another agent is editing analysis/s2 and another analysis/s4 at the same time, so stay in your paths.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Use simple standalone commands (no shell variables, no loops, no `for`, no `cd ... &&` chains, no writing to /tmp, no `$` in commands). Use the Read tool to read files instead of cat. Keep scratch files under reviews/fix/scratch/F-20261126-5/.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 3.7 Does trade follow gravity? (our regression): gravity-coefficients, gravity-predicted-vs-observed, gravity-distance-scatter, gravity-distance-elasticity-by-year, gravity-peer-distance-elasticity, gravity-partner-residuals, analysis/gravity/takeaways.md. Pending G1.8 (distances use the fallback).
+- X1 Gravity regression (OLS + PPML) with plain-English results. Pending G1.8.
+
+## DECISIONS.md items that apply
+- G1.8 Gravity distances: CEPII pending Ramondo. Fallback: great-circle distance between capitals from World Bank coordinates, dropping the 14 partners without coordinates (0.15% of trade). Flag CIV's point (labeled Yamoussoukro, sits at Abidjan).
+- G1.9 Official texts (ECOWAS, AU, AfCFTA Secretariat, USTR, Federal Register, Journal officiel via FAOLEX) for dates and legal status only, pending Ramondo. Facts resting on them carry pending_clearance. The WTO is an approved source.
+- D11 No internal ids in chart or page text.
+- D12 Gravity headline is OLS (her Problem Set 1 template), PPML as the robustness check.
+- D14 14 partners without coordinates (0.15% of trade).
+- Also settled: Burkina Faso, Mali and Niger left ECOWAS on 29 Jan 2025 (BCEAO) and stay in WAEMU.
+
+## Wave 1 source report
+reviews/wave1/T1.2.md (trade flow data). Policy dyads: reviews/wave1/T1.5.md.
+
+Keep a progress file at reviews/fix/F-20261126-5.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-5.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-28 21:46 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261126-6 s4 H-O labour test | session 8db841d4-4419-40bf-baff-ad7f1ff94312
+
+```text
+You are running queue task F-20261126-6 (attempt 3, resuming) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sat Nov 28 2026.
+
+## Resume first
+Attempt 1 (Nov 27) was cut off by the usage limit after steps 1 to 3 of its plan (reading, data checks, chart design). Attempt 2 was also cut off before ticking anything new. No files outside reviews/ have changed. Your progress file reviews/fix/F-20261126-6.md already exists and logs those findings and decisions (chart id s4-labour-rca-lpi, log y-axis, LPI 2018 for all six, the tie check built into rca.py). Read it and continue from step 4. Do not redo steps 1 to 3 beyond what you need to write code. Tick each step and log findings in it AS YOU GO (after every step) so a cut-off run can resume. Work efficiently.
+
+## Task: Section 4: test the Heckscher-Ohlin labour gap, label World aggregate vs median
+Workflow ref: reviews/grade-report.md section 2 item 5 and "Smaller items".
+
+Done when:
+(a) One new chart, built in analysis/s4 from data/clean/trade_world_hs2.parquet (and the LPI data section 2 already uses), shows RCA in the labour-intensive chapters HS 61, 62 and 64 for Senegal, Cote d'Ivoire, Ghana, Mali and two labour-abundant exporters that industrialized (Bangladesh and Viet Nam), beside each country's LPI rank (of N, 1 = best). Section 4.4 in content/s4.md and analysis/s4/takeaways.md say what the chart shows, in plain words, with no claim beyond the data (trade costs stay 'consistent with', not proven). The chart cites her Oct 15 lecture on tests of comparative advantage only if config/class_links.json already links it.
+(b) The 'World' line in s4-fuel-share says it is the world aggregate and the 'World' cell in s4-endowments-table says it is the median.
+analysis/s4/run_all.py byte-identical twice, analysis/s4/verify_outputs.py passes, `python3 scripts/check_content.py s4` and `python3 scripts/check_cited_numbers.py s4` pass, `python3 scripts/find_internal_ids.py` clean, `python3 scripts/validate_charts.py` passes, `npm --prefix app run build` passes.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2). Grader: 'The Heckscher-Ohlin labour half fails is asserted, not tested' (+1 depth). Use the same RCA formula and year as the rest of section 4. If Bangladesh or Viet Nam is missing from the clean file, say so and use the peers only. Register the new chart wherever section 4's other charts are listed for the app (your step 2 found the app picks up every charts/*.json at build time, so no registration is needed, do not edit app/src). Edit only analysis/s4/, charts/s4-*.json (through the scripts), content/s4.md, and reviews/. Another agent is editing analysis/s2 and another analysis/gravity at the same time, so stay in your paths. A later task (F-20261126-12) will switch s4's HS4 names to data/clean/hs_names.csv, so leave the HS4_NAMES dictionary alone.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Use simple standalone commands (no shell variables, no loops, no `for`, no `cd ... &&` chains, no writing to /tmp, no `$` in commands). Use the Read tool to read files instead of cat. Keep scratch files under reviews/fix/scratch/F-20261126-6/.
+
+## Section brief (WORKFLOW.md T2.5)
+Balassa RCA = (Senegal's exports of k / Senegal's total exports) / (world exports of k / world total exports). Show the formula on the chart. Compute with and without fuels (HS 27) where relevant. H-O verdict in plain English.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 4.3 Labor-abundant, capital-abundant or resource-rich? Evidence (K/L ratio, resource rents % GDP): s4-endowments-table, s4-capital-per-worker, s4-capital-per-worker-trend, s4-abundance-ratios, s4-resource-rents, s4-fuel-share
+- 4.4 Does RCA match the Heckscher-Ohlin prediction? s4-abundance-ratios, s4-endowments-table, s4-chapter-detail (plus your new chart)
+- 4.2 (s4-fuel-share is also used here)
+
+## DECISIONS.md items that apply
+- G1.5 BACI for product mix, partners, RCA and gravity. Senegal series start in 2003.
+- Also settled: Senegal's latest LPI is 2018 (rank 141 of 160). It is not in LPI 2023. So state the LPI year for every country and do not mix years without saying so.
+- D11 No internal ids in chart or page text.
+- D13 Keep wigs (HS 67) in the top five RCA products.
+- D15 Keep Mali as a peer, with the caveat on its 2003 and 2024 BACI figures.
+
+## Wave 1 source reports
+reviews/wave1/T1.2.md (trade flow data) and reviews/wave1/T1.1.md (macro, governance and LPI data).
+
+Keep a progress file at reviews/fix/F-20261126-6.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-6.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```

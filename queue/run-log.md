@@ -826,3 +826,47 @@
   - New fix task F-20261126-12 (section-analyst, fable): s4 reads HS4 names from hs_names.csv instead of a typed dictionary (found by F-20261126-4). Added to T5.1 to T5.3 dependencies. 9 AI-check candidates this round (3 per task).
   - Blocked by the permission guard (no approval surface): a git diff after cd, inline Python editing queue.json, and Python run by full path. Used the Edit tool and simpler commands. Nothing lost. The prompt-log hook reported no errors.
   - Next round: F-20261126-2, -5, -6.
+    - **F-20261126-4:** The section 3 top product tables now show real product names, taken from the UN Comtrade code list. They are saved in a new `data/clean/hs_names.csv`. Each partner note is now one sentence. Ghana's incomplete 2024 data is flagged the way Mali's is.
+    
+    **My checks:** all 143 chart files pass the validator, no internal ids turn up, and the app builds. Each agent changed only the files its task allowed.
+    
+    **New task:** F-20261126-4 found that section 4 still names products from a list an AI typed into its code. That breaks the rule that everything traces to a raw file, and section 3 and section 4 could name the same product differently. I queued F-20261126-12 to switch section 4 to the same names file. The three checkers now wait on it too.
+    
+    **Next round:** F-20261126-2, -5 and -6.
+    
+    **Needs you** (`queue/NEEDS-YOU.md` is rewritten):
+    1. **Write "Our take" on the AI-check candidates.** At about +2 it is still the biggest gain left. This round added 9, and the new note points to the clearest ones.
+    2. **Redeploy once fix round 2 is done** with `vercel deploy --prod --yes`.
+    3. **Do the poppler step for F-20261125-10.**
+    4. **Pending decisions:** the 2024 change of government, widening D2, file paths in chart text, and a new one: whether the Ghana 2024 flag should also cover its exports or only its imports.
+    
+    The permission guard blocked three of my commands because nobody can approve prompts during a round. One was a `git diff` after changing folders, one was inline Python editing the queue file, and one ran Python by its full path. I made the queue changes with the Edit tool and used simpler commands for the rest, so nothing was lost. The prompt-log hook reported no errors.
+- 09:51 round 10 started
+    You've hit your session limit · resets 1pm (America/Los_Angeles)
+- 09:52 usage limit, sleeping 190 min
+- 19:35 round 10 started
+    API Error: Your computer went to sleep mid-response. The response above may be incomplete.
+    
+    All three fix agents are now running: section 2 provider pages (F-20261126-2), gravity wording (F-20261126-5, relaunched) and the section 4 labour test (F-20261126-6). No main task is ready this round. I'll check each result against its done_when when the agents report back.
+    
+    One thing was blocked: the permission guard refused to let me save a `git status` snapshot to `/tmp`, because that's outside the project folder and nobody can approve prompts during a round. I printed the status inline instead (only the queue files and the prompt log had changed), so nothing was lost.
+    
+    You've hit your session limit · resets 12:30am (America/Los_Angeles)
+- 23:16 usage limit, sleeping 76 min
+- 14:23 round 10 started
+    The three agents are still running. I'll check each one against its `done_when` when it finishes.
+    
+    You've hit your session limit · resets 7:20pm (America/Los_Angeles)
+- 16:44 usage limit, sleeping 158 min
+
+## Run started 2026-11-28 21:44
+- 21:44 round 1 started
+- 22:05 round 1 (orchestrator log). Inbox empty at start. Recovered F-20261126-2, -5, -6 (left running, attempt 2 cut off with no step ticked) and relaunched them as attempt 3 of 4.
+  - F-20261126-2: done. Seven s2 charts (plus s2-wgi-rule-of-law) cite the saved provider pages from manifest rows. Doing Business date fixed at its cause (db_statement read the Doing Business data row, not the statement row). New phrase check against the saved pages. No number or note text changed. Agent: run_all byte-identical, check_content s2 clean, check_cited_numbers s2 483/0.
+  - F-20261126-5: done. Mauritania sentence sourced to WTO TPR 2017 fn 14, no date (a second memory date, "withdrew in 2000" in dummies.json, removed). Sample paragraph once. Exact GDP formula stated (8.2% from 0.8222). PPML ECOWAS p = 0.1354. No coefficient changed. Agent: byte-identical, check_content and check_cited_numbers gravity 167/0.
+  - F-20261126-6: done. New chart s4-labour-rca-lpi (labour_test.py). World aggregate vs median labels fixed. Agent: determinism 21/21 twice, verify_outputs passes, check_cited_numbers s4 350/0.
+  - Orchestrator checks: validator 144/144, find_internal_ids clean, npm run build passes, changes only in each task's allowed paths.
+  - No new fix tasks. 7 AI-check candidates this round. Open points for Cayden added to NEEDS-YOU (Doing Business quote placement, legend length on phone). content/home.md repeats 8.2% (still correct).
+  - inbox/design-track.md arrived mid-round (21:52). It asks to be added at the start of the next round, so it stays in inbox/.
+  - Blocked by the permission guard: one shell loop reading three progress files (used Read instead). Agents saw absolute .venv/bin/python paths denied and used relative paths. Nothing lost. Prompt-log hook reported no errors.
+  - Next round: process design-track.md, then F-20261126-7, -8, -9.

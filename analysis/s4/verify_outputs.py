@@ -39,6 +39,12 @@ START_YEAR = 2003  # G1.5: Senegal's BACI series start in 2003
 GAP_SENTENCE = "A gap means the economy has no exports in BACI that year."
 ZERO_COUNT = re.compile(r"\((\d+) points among the countries in the switcher had no fuel exports at all\)")
 
+# s4-labour-rca-lpi number check (the Heckscher-Ohlin labour test)
+LABOUR_CHART = "s4-labour-rca-lpi"
+LABOUR_NAME = re.compile(r"^(.+) \(LPI (\d{4}) rank (\d+) of (\d+)\)$")
+LPI_SCORE_CODE = "LP.LPI.OVRL.XQ"
+LPI_RANK_CODE = "LP.LPI.OVRL.RK"
+
 problems = []
 infos = []
 ids = []
@@ -187,6 +193,79 @@ def fuel_share_problems(chart, results):
         n_econ = sum(1 for (c, y) in share_d if y == latest and c in economies)
         notes.append(f"{FUEL_CHART}: in {latest}, {len(zero_econ)} of the {n_econ} World Bank economies with exports had no HS 27 exports {zero_econ} (ranked with a 0% share)")
     notes.append(f"{FUEL_CHART}: {n_points} points re-derived from data/clean, {len(zero_pts)} zero-fuel points {zero_pts}, {len(gaps)} gaps {gaps}")
+    return probs, notes
+
+
+def labour_problems(chart, results):
+    """Second-way check of s4-labour-rca-lpi. Returns (problems, infos).
+
+    Every RCA bar is re-derived straight from data/clean/trade_world_hs2.parquet (country share of the chapter over
+    the world row's share, the three chapters summed for the last group), rounded with the same rule as
+    common.rca_round written out here, with no code shared with labour_test.py. The LPI rank in each series name
+    must equal the official LPI rank (LP.LPI.OVRL.RK) for that edition in data/clean/gov_lpi.csv, and "of N" must be
+    the number of economies scored in that edition. The axis must be log and no drawn bar may be 0 or negative.
+    """
+    probs, notes = [], []
+    try:
+        import pandas as pd
+    except ImportError:
+        return [f"{LABOUR_CHART}: pandas is not available, so the number check did not run (use .venv/bin/python)"], notes
+    if chart.get("y_scale") != "log":
+        probs.append(f"{LABOUR_CHART}: y_scale is {chart.get('y_scale')!r}, not 'log' (values span several orders of magnitude)")
+    year = int(results["year"])
+    chapters = [str(c).zfill(2) for c in results["chapters"]]
+
+    h2 = pd.read_parquet(os.path.join(ROOT, "data", "clean", "trade_world_hs2.parquet"))
+    h2 = h2[h2["year"] == year].copy()
+    h2["hs2"] = h2["hs2"].astype(str).str.zfill(2)
+    world = h2[h2["is_world_total"]].groupby("hs2")["export_value_kusd"].sum()
+    w_tot = float(world.sum())
+    ctry = h2[~h2["is_world_total"]]
+    tot = ctry.groupby("exporter_iso3")["export_value_kusd"].sum()
+
+    def rca_of(code, chs):
+        x = float(ctry[(ctry["exporter_iso3"] == code) & ctry["hs2"].isin(chs)]["export_value_kusd"].sum())
+        w = float(world.reindex(chs).fillna(0.0).sum())
+        return (x / float(tot[code])) / (w / w_tot)
+
+    def rounded(v):
+        if v <= 0:
+            return None  # a log axis cannot draw 0, so the bar is left out
+        return float(f"{v:.3g}") if abs(v) < 0.1 else float(round(v, 2))
+
+    lpi = pd.read_csv(os.path.join(ROOT, "data", "clean", "gov_lpi.csv"), keep_default_na=False, na_values=[""])
+    scores = lpi[(lpi["indicator_code"] == LPI_SCORE_CODE) & lpi["value"].notna()]
+    official = lpi[(lpi["indicator_code"] == LPI_RANK_CODE) & lpi["value"].notna()]
+
+    n_points = 0
+    for s in chart.get("data", {}).get("series", []):
+        code, name, ys = s.get("iso3"), s.get("name") or "", s.get("y", [])
+        if not code or code not in tot.index:
+            probs.append(f"{LABOUR_CHART}: series {name!r} has no iso3 or the economy has no {year} exports in data/clean")
+            continue
+        m = LABOUR_NAME.match(name)
+        if not m:
+            if "not in LPI" not in name:
+                probs.append(f"{LABOUR_CHART}: series name {name!r} carries no LPI rank 'of N'")
+        else:
+            ed, rank, n = int(m.group(2)), int(m.group(3)), int(m.group(4))
+            off = official[(official["iso3"] == code) & (official["year"] == ed)]["value"]
+            if off.empty or int(off.iloc[0]) != rank:
+                probs.append(f"{LABOUR_CHART}: {code} LPI {ed} rank in the name is {rank}, official rank in data/clean is {None if off.empty else int(off.iloc[0])}")
+            n_scored = int((scores["year"] == ed).sum())
+            if n_scored != n:
+                probs.append(f"{LABOUR_CHART}: {code} LPI {ed} 'of {n}' but {n_scored} economies are scored in data/clean")
+        if len(ys) != len(chapters) + 1:
+            probs.append(f"{LABOUR_CHART}: {code} has {len(ys)} bars, expected {len(chapters) + 1}")
+            continue
+        expected = [rounded(rca_of(code, [k])) for k in chapters] + [rounded(rca_of(code, chapters))]
+        for lab, v, e in zip(s.get("x", []), ys, expected):
+            n_points += 1
+            if v != e:
+                probs.append(f"{LABOUR_CHART}: {code} {lab!r} is {v!r}, re-derived from data/clean {e!r}")
+            if v is not None and v <= 0:
+                probs.append(f"{LABOUR_CHART}: {code} {lab!r} is {v!r}, which a log axis cannot draw")
+    notes.append(f"{LABOUR_CHART}: {n_points} RCA bars re-derived from data/clean, LPI ranks checked against the official ranks in gov_lpi.csv")
     return probs, notes
 
 
@@ -343,6 +422,23 @@ def main():
             info(msg)
         print(f"{FUEL_CHART} zero and gap check:", "passed" if not fp else f"{len(fp)} problem(s)")
 
+    # s4-labour-rca-lpi number check: RCA bars and LPI ranks re-derived from data/clean
+    labour_path = os.path.join(ROOT, "charts", f"{LABOUR_CHART}.json")
+    labour_results = os.path.join(ROOT, "analysis", "s4", "results", "labour_test.json")
+    if not os.path.exists(labour_path) or not os.path.exists(labour_results):
+        flag(f"{LABOUR_CHART}: chart file or analysis/s4/results/labour_test.json is missing, number check did not run")
+    else:
+        with open(labour_path, encoding="utf-8") as f:
+            labour_chart = json.load(f)
+        with open(labour_results, encoding="utf-8") as f:
+            labour_res = json.load(f)
+        lp, li = labour_problems(labour_chart, labour_res)
+        for msg in lp:
+            flag(msg)
+        for msg in li:
+            info(msg)
+        print(f"{LABOUR_CHART} number check:", "passed" if not lp else f"{len(lp)} problem(s)")
+
     print("=" * 78)
     if infos:
         print("INFO (%d):" % len(infos))
@@ -353,7 +449,7 @@ def main():
         for p in problems:
             print(" -", p)
         return 1
-    print("All structural checks passed for", len(ids), "chart files, and the s4-fuel-share zero and gap check passed.")
+    print("All structural checks passed for", len(ids), "chart files, and the s4-fuel-share and s4-labour-rca-lpi number checks passed.")
     return 0
 
 

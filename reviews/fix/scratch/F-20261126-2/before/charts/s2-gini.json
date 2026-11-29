@@ -1,0 +1,120 @@
+{
+ "id": "s2-gini",
+ "title": "Inequality: Gini index, survey years",
+ "type": "line",
+ "x_label": "Survey year",
+ "y_label": "Gini index, 0 (equal) to 100 (unequal)",
+ "units": "Gini index (0 = perfect equality, 100 = perfect inequality)",
+ "data": {
+  "series": [
+   {
+    "name": "Senegal",
+    "iso3": "SEN",
+    "x": [
+     2001,
+     2005,
+     2011,
+     2017,
+     2018,
+     2021
+    ],
+    "y": [
+     41.2,
+     39.2,
+     40.3,
+     null,
+     38.3,
+     36.2
+    ]
+   },
+   {
+    "name": "Côte d'Ivoire",
+    "iso3": "CIV",
+    "x": [
+     2002,
+     2008,
+     2015,
+     2017,
+     2018,
+     2021
+    ],
+    "y": [
+     41.3,
+     43.2,
+     41.5,
+     null,
+     37.2,
+     35.3
+    ]
+   },
+   {
+    "name": "Ghana",
+    "iso3": "GHA",
+    "x": [
+     2005,
+     2012,
+     2016
+    ],
+    "y": [
+     42.8,
+     42.4,
+     43.5
+    ]
+   },
+   {
+    "name": "Mali",
+    "iso3": "MLI",
+    "x": [
+     2001,
+     2006,
+     2009,
+     2017,
+     2018,
+     2021
+    ],
+    "y": [
+     39.9,
+     38.9,
+     33.0,
+     null,
+     36.0,
+     35.7
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank WDI, SI.POV.GINI (Gini index)",
+   "url": "https://api.worldbank.org/v2/en/indicator/SI.POV.GINI?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI footnotes for SI.POV.DDAY (household survey behind each year)",
+   "url": "https://api.worldbank.org/v2/sources/2/footnote/<ISO3>~SI.POV.DDAY~YR<year>/metadata?format=json",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Gini index of household consumption per person from the same surveys as the poverty figures. 0 means everyone has the same, 100 means one person has everything. The World Bank publishes no regional Gini, so the regional comparison is the median of the 44 Sub-Saharan economies with a survey from 2015 on. Survey change: Senegal's 2011 figure comes from ESPS-II and its 2018 and 2021 figures from EHCVM, the harmonized household survey of the WAEMU countries, so the change between 2011 and 2018 mixes real change with a change of survey. The line is broken there. Côte d'Ivoire (ENV to EHCVM) and Mali (ELIM to EHCVM) switch in 2018 too. Senegal's earlier points also come from other surveys: ESAM-II (2001), ESPS-I (2005). Ranks (1 = most equal) use each economy's latest survey from 2015 on. They mix consumption surveys, used here, with the income surveys of many richer economies, which are not directly comparable.",
+ "takeaway": "Senegal's Gini index was 36.2 in 2021, below the Sub-Saharan median of 38.4. It ranks 90 of 151 worldwide and 14 of 44 in Sub-Saharan Africa (1 = most equal, latest survey from 2015 on).",
+ "rubric_rows": [
+  "2.2",
+  "2.7"
+ ],
+ "script": "analysis/s2/poverty.py",
+ "peer_switcher": true,
+ "rank": {
+  "global": 90,
+  "global_n": 151,
+  "regional": 14,
+  "regional_n": 44,
+  "year": 2021,
+  "index": "Gini index"
+ },
+ "section": "2"
+}

@@ -6,6 +6,7 @@ always come with "of N".
 """
 from __future__ import annotations
 
+import calendar
 import json
 import math
 import pathlib
@@ -145,20 +146,68 @@ def regions_source() -> dict:
                   "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)")
 
 
-def db_statement() -> dict:
-    """The World Bank statement that discontinued Doing Business, as quoted in the raw README.
+# ----------------------------------------------------------------------------
+# Saved provider pages behind the methodology statements in the chart notes
+# ----------------------------------------------------------------------------
+# Each page is saved untouched under data/raw/ with its own data/MANIFEST.csv row. page_source() reads the source
+# name, URL and retrieved date from that row, so none is typed. page_says() stops the build unless the saved page
+# still says, word for word, the provider sentence a note rests on.
+DB_STATEMENT_PAGE = ("data/raw/doing_business/wb_statement_2021-09-16/"
+                     "world-bank-group-to-discontinue-doing-business-report.html")
+POVERTY_LINE_PAGE = "data/raw/wdi/poverty_line_2025/june-2025-update-to-global-poverty-lines.html"
+EHCVM_PAGE = "data/raw/pip/microdata_catalog/microdata_catalog_4297_SEN_2018_EHCVM.html"
+WGI_RELEASE_NOTE_PAGE = "data/raw/wgi/methodology_2025/wdi-release-note-jul-2026.html"
+WGI_DOCUMENTATION_PAGE = "data/raw/wgi/methodology_2025/worldwide-governance-indicators-documentation.html"
+WGI_METHODOLOGY_PAPER = "data/raw/wgi/methodology_2025/The_Worldwide_Governance_Indicators_2025_Methodology_Revision.pdf"
+CPI_METHOD_PAGE = "data/raw/ti_cpi/methodology/how-cpi-scores-are-calculated.html"
 
-    Returns the URL, the statement date (from the URL path) and the quote, all read from
-    data/raw/doing_business/README.md (written when the data were pulled), so none is typed.
+
+def _page_row(file: str) -> pd.Series:
+    """The one manifest row whose file is exactly this path (a substring match could pick a neighbour)."""
+    m = manifest()
+    hit = m[m["file"] == file]
+    if len(hit) != 1:
+        raise KeyError(f"expected one manifest row for {file!r}, found {len(hit)}")
+    return hit.iloc[0]
+
+
+def page_source(file: str) -> dict:
+    """A saved provider page as a chart source: the source name, URL and retrieved date of its own manifest row."""
+    r = _page_row(file)
+    return {"name": r["source"], "url": r["url"], "retrieved": r["retrieved"]}
+
+
+def page_says(file: str, *phrases: str) -> None:
+    """Stop the build unless the saved page contains every phrase word for word.
+
+    Runs of whitespace become one space on both sides first, because the pages put non-breaking
+    spaces between some words. For HTML pages only (the PDF's text is compressed).
+    """
+    text = re.sub(r"\s+", " ", (ROOT / _page_row(file)["file"]).read_text(encoding="utf-8"))
+    for p in phrases:
+        if re.sub(r"\s+", " ", p) not in text:
+            raise ValueError(f"{file}: the saved page does not say {p!r}, so the chart note that cites it is unsupported")
+
+
+def db_statement() -> dict:
+    """The World Bank statement that discontinued Doing Business.
+
+    The URL and the quote are read from data/raw/doing_business/README.md (written when the data were
+    pulled) and the date from the URL path, so none is typed. The chart source is the saved statement
+    page's own manifest row. The build stops unless that row has the same URL and the saved page shows
+    the date, the quote and the decision to discontinue the report.
     """
     text = (RAW / "doing_business" / "README.md").read_text(encoding="utf-8")
     url = re.search(r"https://www\.worldbank\.org/en/news/statement/[^\s)]+", text).group(0)
     quote = re.search(r'"(after data irregularities[^"]+)"', text).group(1)
     y, m, d = re.search(r"/statement/(\d{4})/(\d{2})/(\d{2})/", url).groups()
-    retrieved = _row("data/raw/doing_business/IC.BUS.EASE.XQ.json")["retrieved"]
-    return {"url": url, "quote": quote, "date": f"{y}-{m}-{d}", "year": int(y),
-            "source": {"name": "World Bank statement: World Bank Group to Discontinue Doing Business Report",
-                       "url": url, "retrieved": retrieved}}
+    src = page_source(DB_STATEMENT_PAGE)
+    if src["url"] != url:
+        raise ValueError(f"statement URL {url} differs from the saved page's manifest URL {src['url']}")
+    # On the page the quote opens a sentence ("After data irregularities ..."), so compare it with a capital first letter.
+    page_says(DB_STATEMENT_PAGE, f"{calendar.month_name[int(m)]} {int(d)}, {y}", quote[0].upper() + quote[1:],
+              "decision to discontinue the Doing Business report")
+    return {"url": url, "quote": quote, "date": f"{y}-{m}-{d}", "year": int(y), "source": src}
 
 
 # ----------------------------------------------------------------------------

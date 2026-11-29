@@ -53,9 +53,17 @@
   },
 
   "blocs": {
-    "description": "WAEMU and ECOWAS membership for 2003 to 2024 is built in the script from config/peers.json (bloc_facts members plus the ecowas_exit flags, which restore Burkina Faso, Mali and Niger for years before their 29 Jan 2025 exit) and cross-checked against data/clean/policy_agreements_dyads_sen.csv (DESTA v2.3, treaties 688 and 688+1 for WAEMU, 367 for ECOWAS). Guinea is added to ECOWAS (DESTA omits it, the WTO RTA database lists it). Mauritania is not an ECOWAS member in the sample years (it withdrew in 2000, recorded in DESTA's withdrawal file but not flagged in the clean dyads file).",
+    "description": "WAEMU and ECOWAS membership for 2003 to 2024 is built in the script from config/peers.json (bloc_facts members plus the ecowas_exit flags, which restore Burkina Faso, Mali and Niger for years before their 29 Jan 2025 exit), cross-checked against data/clean/policy_agreements_dyads_sen.csv (DESTA v2.3, treaties 688 and 688+1 for WAEMU, 367 for ECOWAS) and against the WTO's list of the 15 ECOWAS members in footnote 14 of the 2017 Trade Policy Review of the WAEMU members (ecowas_members_wto_tpr_2017_fn14 below, which the script asserts equals the membership it uses). Guinea is added to ECOWAS (DESTA omits it, the WTO RTA database and footnote 14 list it). Mauritania is coded 0: it is not in the WTO list, although DESTA's dyads file pairs it with the 1993 ECOWAS treaty and carries no withdrawal flag. No approved saved source gives Mauritania's withdrawal or its date, so none is stated. An earlier version of this file gave a withdrawal year from memory, see reviews/ai-checks/F-20261126-5.md.",
+    "ecowas_members_wto_tpr_2017_fn14": ["BEN", "BFA", "CPV", "CIV", "GMB", "GHA", "GIN", "GNB", "LBR", "MLI", "NER", "NGA", "SEN", "SLE", "TGO"],
     "common_currency": "Every WAEMU partner uses the CFA franc issued by the BCEAO and no other partner does, so 'common currency' and 'same WAEMU membership' are the same column for Senegal. The script uses one WAEMU dummy and labels it as both.",
     "sources": [
+      {
+        "code": "WTO-TPR17",
+        "name": "WTO Trade Policy Review WT/TPR/S/362, WAEMU members, common report (Sept 2017), list of ECOWAS members",
+        "url": "https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf",
+        "where": "Footnote 14: 'The ECOWAS members are: Benin, Burkina Faso, Cabo Verde, Cote d'Ivoire, Gambia, Ghana, Guinea, Guinea-Bissau, Liberia, Mali, Niger, Nigeria, Senegal, Sierra Leone and Togo.' Mauritania is absent. Para 2.20 places it outside ECOWAS: the 'West Africa' group, 'which includes ECOWAS and Mauritania'. Coded as ecowas_members_wto_tpr_2017_fn14.",
+        "raw_file": "data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf"
+      },
       {
         "code": "WTO-RTA",
         "name": "WTO RTA database, full RTA list export (RTA 36 ECOWAS, RTA 97 WAEMU)",

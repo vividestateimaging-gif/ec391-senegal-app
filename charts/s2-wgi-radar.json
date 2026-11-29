@@ -214,6 +214,21 @@
    "retrieved": "2026-11-07"
   },
   {
+   "name": "World Bank WDI release note, WDI Quarterly Update: July 2026",
+   "url": "https://datatopics.worldbank.org/world-development-indicators/release-note/jul-2026.html",
+   "retrieved": "2026-11-26"
+  },
+  {
+   "name": "World Bank Worldwide Governance Indicators, Documentation page",
+   "url": "https://www.worldbank.org/en/publication/worldwide-governance-indicators/documentation",
+   "retrieved": "2026-11-26"
+  },
+  {
+   "name": "World Bank Worldwide Governance Indicators, 2025 methodology paper (December 2025)",
+   "url": "https://www.worldbank.org/content/dam/sites/govindicators/doc/The%20Worldwide%20Governance%20Indicators%202025%20Methodology%20Revision.pdf",
+   "retrieved": "2026-11-26"
+  },
+  {
    "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
    "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
    "retrieved": "2026-11-07"

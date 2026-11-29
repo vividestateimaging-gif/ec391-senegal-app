@@ -1,0 +1,412 @@
+{
+ "id": "s2-lpi-components",
+ "title": "Logistics Performance Index 2018: overall score and its six components",
+ "type": "bar",
+ "x_label": "LPI component",
+ "y_label": "LPI score, 1 (low) to 5 (high)",
+ "units": "LPI score, 1 to 5",
+ "data": {
+  "series": [
+   {
+    "name": "Senegal",
+    "iso3": "SEN",
+    "x": [
+     "Overall LPI",
+     "Customs",
+     "Infrastructure",
+     "International shipments",
+     "Logistics competence",
+     "Tracking and tracing",
+     "Timeliness"
+    ],
+    "y": [
+     2.2524,
+     2.1692,
+     2.2243,
+     2.3634,
+     2.1066,
+     2.1066,
+     2.5184
+    ]
+   },
+   {
+    "name": "Côte d'Ivoire",
+    "iso3": "CIV",
+    "x": [
+     "Overall LPI",
+     "Customs",
+     "Infrastructure",
+     "International shipments",
+     "Logistics competence",
+     "Tracking and tracing",
+     "Timeliness"
+    ],
+    "y": [
+     3.0823,
+     2.7792,
+     2.8868,
+     3.2073,
+     3.2271,
+     3.1362,
+     3.2271
+    ]
+   },
+   {
+    "name": "Ghana",
+    "iso3": "GHA",
+    "x": [
+     "Overall LPI",
+     "Customs",
+     "Infrastructure",
+     "International shipments",
+     "Logistics competence",
+     "Tracking and tracing",
+     "Timeliness"
+    ],
+    "y": [
+     2.5653,
+     2.4522,
+     2.4429,
+     2.5338,
+     2.5066,
+     2.5709,
+     2.8709
+    ]
+   },
+   {
+    "name": "Mali",
+    "iso3": "MLI",
+    "x": [
+     "Overall LPI",
+     "Customs",
+     "Infrastructure",
+     "International shipments",
+     "Logistics competence",
+     "Tracking and tracing",
+     "Timeliness"
+    ],
+    "y": [
+     2.5903,
+     2.1538,
+     2.3025,
+     2.7025,
+     2.4505,
+     3.077,
+     2.827
+    ]
+   },
+   {
+    "name": "Benin",
+    "iso3": "BEN",
+    "x": [
+     "Overall LPI",
+     "Customs",
+     "Infrastructure",
+     "International shipments",
+     "Logistics competence",
+     "Tracking and tracing",
+     "Timeliness"
+    ],
+    "y": [
+     2.7499,
+     2.5625,
+     2.497,
+     2.7339,
+     2.5023,
+     2.7484,
+     3.4157
+    ]
+   },
+   {
+    "name": "Burkina Faso",
+    "iso3": "BFA",
+    "x": [
+     "Overall LPI",
+     "Customs",
+     "Infrastructure",
+     "International shipments",
+     "Logistics competence",
+     "Tracking and tracing",
+     "Timeliness"
+    ],
+    "y": [
+     2.6215,
+     2.4129,
+     2.4307,
+     2.9177,
+     2.46,
+     2.4015,
+     3.0379
+    ]
+   },
+   {
+    "name": "Guinea-Bissau",
+    "iso3": "GNB",
+    "x": [
+     "Overall LPI",
+     "Customs",
+     "Infrastructure",
+     "International shipments",
+     "Logistics competence",
+     "Tracking and tracing",
+     "Timeliness"
+    ],
+    "y": [
+     2.3871,
+     2.008,
+     1.7797,
+     2.5341,
+     2.2841,
+     2.7841,
+     2.8563
+    ]
+   },
+   {
+    "name": "Niger",
+    "iso3": "NER",
+    "x": [
+     "Overall LPI",
+     "Customs",
+     "Infrastructure",
+     "International shipments",
+     "Logistics competence",
+     "Tracking and tracing",
+     "Timeliness"
+    ],
+    "y": [
+     2.0699,
+     1.7655,
+     2.0011,
+     2.0011,
+     2.1,
+     2.2233,
+     2.3344
+    ]
+   },
+   {
+    "name": "Togo",
+    "iso3": "TGO",
+    "x": [
+     "Overall LPI",
+     "Customs",
+     "Infrastructure",
+     "International shipments",
+     "Logistics competence",
+     "Tracking and tracing",
+     "Timeliness"
+    ],
+    "y": [
+     2.4475,
+     2.3144,
+     2.2325,
+     2.5189,
+     2.2497,
+     2.4496,
+     2.8789
+    ]
+   },
+   {
+    "name": "The Gambia",
+    "iso3": "GMB",
+    "x": [
+     "Overall LPI",
+     "Customs",
+     "Infrastructure",
+     "International shipments",
+     "Logistics competence",
+     "Tracking and tracing",
+     "Timeliness"
+    ],
+    "y": [
+     2.4012,
+     2.0769,
+     1.8189,
+     2.7053,
+     2.2053,
+     2.8053,
+     2.7053
+    ]
+   },
+   {
+    "name": "Guinea",
+    "iso3": "GIN",
+    "x": [
+     "Overall LPI",
+     "Customs",
+     "Infrastructure",
+     "International shipments",
+     "Logistics competence",
+     "Tracking and tracing",
+     "Timeliness"
+    ],
+    "y": [
+     2.2009,
+     2.447,
+     1.5556,
+     2.322,
+     2.072,
+     2.697,
+     2.0369
+    ]
+   },
+   {
+    "name": "Liberia",
+    "iso3": "LBR",
+    "x": [
+     "Overall LPI",
+     "Customs",
+     "Infrastructure",
+     "International shipments",
+     "Logistics competence",
+     "Tracking and tracing",
+     "Timeliness"
+    ],
+    "y": [
+     2.2292,
+     1.9056,
+     1.9144,
+     2.082,
+     2.1391,
+     2.0482,
+     3.2463
+    ]
+   },
+   {
+    "name": "Nigeria",
+    "iso3": "NGA",
+    "x": [
+     "Overall LPI",
+     "Customs",
+     "Infrastructure",
+     "International shipments",
+     "Logistics competence",
+     "Tracking and tracing",
+     "Timeliness"
+    ],
+    "y": [
+     2.5321,
+     1.9667,
+     2.5597,
+     2.5222,
+     2.3986,
+     2.6847,
+     3.0683
+    ]
+   },
+   {
+    "name": "Sierra Leone",
+    "iso3": "SLE",
+    "x": [
+     "Overall LPI",
+     "Customs",
+     "Infrastructure",
+     "International shipments",
+     "Logistics competence",
+     "Tracking and tracing",
+     "Timeliness"
+    ],
+    "y": [
+     2.078,
+     1.8182,
+     1.8182,
+     2.1843,
+     2.0,
+     2.2727,
+     2.3383
+    ]
+   },
+   {
+    "name": "Sub-Saharan Africa, average of 39 economies",
+    "iso3": "SSF",
+    "x": [
+     "Overall LPI",
+     "Customs",
+     "Infrastructure",
+     "International shipments",
+     "Logistics competence",
+     "Tracking and tracing",
+     "Timeliness"
+    ],
+    "y": [
+     2.449,
+     2.2655,
+     2.203,
+     2.5215,
+     2.3897,
+     2.5041,
+     2.7721
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.OVRL.XQ (Overall LPI score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.OVRL.XQ?source=66&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.CUST.XQ (Customs score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.CUST.XQ?source=66&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.INFR.XQ (Infrastructure score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.INFR.XQ?source=66&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.ITRN.XQ (International shipments score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.ITRN.XQ?source=66&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.LOGS.XQ (Logistics competence score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.LOGS.XQ?source=66&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.TRAC.XQ (Tracking and tracing score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.TRAC.XQ?source=66&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.TIME.XQ (Timeliness score)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.TIME.XQ?source=66&format=json&per_page=20000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.OVRL.RK.LB (overall rank, lower bound)",
+   "url": "https://api.worldbank.org/v2/en/indicator/LP.LPI.OVRL.RK.LB?downloadformat=csv&source=66",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Logistics Performance Index, LP.LPI.OVRL.RK.UB (overall rank, upper bound)",
+   "url": "https://api.worldbank.org/v2/en/indicator/LP.LPI.OVRL.RK.UB?downloadformat=csv&source=66",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "The LPI rates how well a country moves goods across its borders, from 1 (low) to 5 (high), based on a survey of logistics professionals. Customs: efficiency of the clearance process. Infrastructure: quality of trade- and transport-related infrastructure. International shipments: ease of arranging competitively priced international shipments. Logistics competence: competence and quality of logistics services. Tracking and tracing: ability to track and trace consignments. Timeliness: frequency with which shipments reach consignee within scheduled or expected time. 2018 is Senegal's latest edition, because Senegal is not covered by LPI 2023. The Sub-Saharan average is the unweighted mean of the 39 Sub-Saharan economies scored in 2018, our calculation. Ranks use 1 = best logistics. The LPI publishes a range for each rank: Senegal's 2018 rank lies between 115 and 159 of 160, so even the best case is in the lower half. Use the country menu to add other WAEMU or ECOWAS members.",
+ "takeaway": "In 2018 Senegal's LPI score was 2.25 out of 5, below the Sub-Saharan average of 2.45, ranking 141 of 160 worldwide and 28 of 39 in Sub-Saharan Africa. Its weakest components were tracking and tracing (150 of 160) and logistics competence (149 of 160).",
+ "rubric_rows": [
+  "2.6",
+  "2.7",
+  "G2"
+ ],
+ "script": "analysis/s2/lpi.py",
+ "peer_switcher": true,
+ "rank": {
+  "global": 141,
+  "global_n": 160,
+  "regional": 28,
+  "regional_n": 39,
+  "year": 2018,
+  "index": "Logistics Performance Index"
+ },
+ "section": "2"
+}

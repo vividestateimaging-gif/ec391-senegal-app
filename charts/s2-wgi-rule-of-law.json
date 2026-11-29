@@ -816,6 +816,11 @@
    "retrieved": "2026-11-07"
   },
   {
+   "name": "World Bank Worldwide Governance Indicators, Documentation page",
+   "url": "https://www.worldbank.org/en/publication/worldwide-governance-indicators/documentation",
+   "retrieved": "2026-11-26"
+  },
+  {
    "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
    "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
    "retrieved": "2026-11-07"
