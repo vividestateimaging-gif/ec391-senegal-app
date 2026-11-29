@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
 import { formatDate } from '../lib/format'
-import { ALL_CHARTS_PATH, METHODS_PATH, PROMPT_LOG_PATH, SECTION_PAGES } from '../lib/pages'
+import { ALL_CHARTS_PATH, ANSWERS_PATH, METHODS_PATH, PROMPT_LOG_PATH, SECTION_PAGES } from '../lib/pages'
 import { useSiteData } from '../lib/useSiteData'
 import { NavSections, SectionBar, useActiveSection, useSectionLinks } from './SectionNav'
 
@@ -105,6 +105,13 @@ export function Layout({ children }: { children: ReactNode }) {
                 Home
               </NavLink>
             </li>
+            <li>
+              <NavLink to={ANSWERS_PATH} className="nav-page">
+                <span className="nav-num" aria-hidden="true" />
+                Answers by question
+              </NavLink>
+              {pathname === ANSWERS_PATH && sections.length > 0 && <NavSections items={sections} active={activeSection} />}
+            </li>
             {SECTION_PAGES.map((p) => (
               <li key={p.key}>
                 <NavLink to={p.path} className="nav-page">
@@ -148,8 +155,10 @@ export function Layout({ children }: { children: ReactNode }) {
             </p>
             <p>
               Every chart on this site is drawn from a chart file that our code built from raw data.{' '}
-              <Link to={METHODS_PATH}>Methods</Link> lists every source. <Link to={PROMPT_LOG_PATH}>Prompt Log</Link>{' '}
-              shows how we used AI. <Link to={ALL_CHARTS_PATH}>All charts</Link> lists every chart file.
+              <Link to={ANSWERS_PATH}>Answers by question</Link> shows where each question from the course guidelines
+              is answered. <Link to={METHODS_PATH}>Methods</Link> lists every source.{' '}
+              <Link to={PROMPT_LOG_PATH}>Prompt Log</Link> shows how we used AI. <Link to={ALL_CHARTS_PATH}>All charts</Link>{' '}
+              lists every chart file.
             </p>
             {import.meta.env.VITE_REPO_URL && (
               <p>

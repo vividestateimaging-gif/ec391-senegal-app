@@ -1691,6 +1691,79 @@ async function realHome(browser) {
 /** Section cards on home: one per page in lib/pages.ts SECTION_PAGES (sections 1 to 7 and the case study). */
 const SECTION_CARDS = 8
 
+/** Anchor id of a heading, the same rule as slugify() in src/lib/pageText.ts. */
+function slugify(text) {
+  const slug = text
+    .toLowerCase()
+    .normalize('NFKD')
+    .replace(/[̀-ͯ]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+  if (slug.length <= 60) return slug || 'section'
+  const cut = slug.slice(0, 60)
+  return cut.slice(0, cut.lastIndexOf('-') > 20 ? cut.lastIndexOf('-') : 60)
+}
+
+/**
+ * "Answers by question" (design track, item 2): every numbered question of
+ * RUBRIC-CHECKLIST.md in order, each linked to its own heading on its page
+ * (worked out here from the page text), chart links that point to the pages
+ * that show the charts, takeaways that are a chart file's own words in full,
+ * and the question with no chart saying where its answer is.
+ */
+async function realAnswers(browser) {
+  const { context, page, errors } = await openPage(browser)
+  const checklist = fs.readFileSync(path.join(ROOT, 'RUBRIC-CHECKLIST.md'), 'utf8')
+  const questions = [...checklist.matchAll(/^\|\s*(\d+\.\d+)\s*\|/gm)].map((m) => m[1])
+  const real = readCharts()
+  const byId = new Map(real.map((c) => [c.id, c]))
+  const want = new Map()
+  const qOf = (h) => /^(\d+\.\d+)(?=\s|$)/.exec(h)?.[1] ?? null
+  for (const p of REAL_PAGES) {
+    p.blocks.forEach((b, i) => {
+      const h2 = headingsOf(readText(b.content), '##')
+      if (i === 0) {
+        for (const h of h2) if (qOf(h)) want.set(qOf(h), { href: `${p.path}#${slugify(h)}`, text: h })
+      } else if (b.lift && h2[0] && qOf(h2[0])) {
+        want.set(qOf(h2[0]), { href: `${p.path}#${b.id}`, text: h2[0] })
+      }
+    })
+  }
+  await page.goto(`${BASE}/answers`)
+  await page.waitForSelector('.answer-row')
+  await page.waitForFunction(() => !document.querySelector('.page-answers .loading-text'))
+  const got = await page.evaluate(() =>
+    [...document.querySelectorAll('.answer-row')].map((r) => ({
+      q: r.dataset.question,
+      text: r.querySelector('.answer-q a')?.textContent ?? null,
+      href: r.querySelector('.answer-q a')?.getAttribute('href') ?? null,
+      takeaway: r.querySelector('.answer-takeaway')?.textContent?.replace(/\s+/g, ' ').trim() ?? null,
+      charts: [...r.querySelectorAll('.answer-chart-list a')].map((a) => a.getAttribute('href')),
+      none: !!r.querySelector('.answer-none a'),
+    })),
+  )
+  check(`answers: every numbered question of the checklist, in order (${questions.length})`, questions.length > 0 && JSON.stringify(got.map((g) => g.q)) === JSON.stringify(questions), got.map((g) => g.q).join(' '))
+  const bad = got.filter((g) => want.get(g.q)?.href !== g.href || want.get(g.q)?.text !== g.text)
+  check('answers: each question links to its own heading on its page', bad.length === 0, bad.map((g) => `${g.q} ${g.href} "${g.text}"`).join(' | '))
+  const wrong = got.flatMap((g) =>
+    g.charts.filter((h) => {
+      const id = String(h).split('#chart-')[1]
+      const c = byId.get(id)
+      return c && h !== `${SECTION_PATH[String(c.section)]}#chart-${id}`
+    }),
+  )
+  check('answers: every chart link points to the page that shows the chart', wrong.length === 0, wrong.join(', '))
+  const takeaways = new Set(real.map((c) => `Takeaway. ${c.takeaway}`.replace(/\s+/g, ' ').trim()))
+  const notFull = got.filter((g) => g.takeaway && !takeaways.has(g.takeaway))
+  check("answers: each takeaway is a chart file's own takeaway, in full", got.some((g) => g.takeaway) && notFull.length === 0, notFull.map((g) => g.q).join(', '))
+  const noAnswer = got.filter((g) => !g.charts.length && !g.none)
+  check('answers: a question with no chart links to the text that answers it', noAnswer.length === 0, noAnswer.map((g) => g.q).join(', '))
+  const appText = await page.evaluate(() => [...document.querySelectorAll('.page-header, .answers-group-title, .answer-q, .answer-none, .answers-more, .toc')].map((e) => e.textContent).join(' | '))
+  check('answers: the page prints no internal ids', !INTERNAL_ID.test(appText), (appText.match(INTERNAL_ID) ?? []).join(', '))
+  check('answers: no console errors', errors.length === 0, errors.join(' || '))
+  await context.close()
+}
+
 // ---------- Phones: axis titles and tick labels inside the chart (F-20261125-19) ----------
 
 /** Every chart file the test build can show (real, mock and fixture), by id. Broken fixtures that are not JSON are left out. */
@@ -1830,6 +1903,7 @@ async function main() {
     await controlFixtures(browser)
     await realPages(browser)
     await realHome(browser)
+    await realAnswers(browser)
     await realControls(browser)
     await intercepted(browser)
     await mobile(browser)

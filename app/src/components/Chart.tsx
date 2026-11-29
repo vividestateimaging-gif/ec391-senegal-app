@@ -13,7 +13,8 @@ import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react'
 import { useLocation } from 'react-router'
 import { loadJson } from '../lib/data'
 import { buildFigure, sortedFrameKeys, startFrame, type EventKeyItem } from '../lib/figure'
-import { formatDate, listValues, ordinal } from '../lib/format'
+import { formatDate, listValues } from '../lib/format'
+import { NO_WORLD_RANK, rankWords } from '../lib/rank'
 import { useAsync, useMediaQuery } from '../lib/hooks'
 import { pendingNotes } from '../lib/pending'
 import { assignStyles, focusName, regionName, seriesKey, type StyleInput } from '../lib/peers'
@@ -354,22 +355,12 @@ function ChartKey({
 }
 
 function RankLine({ rank, region }: { rank: Rank; region: string }) {
-  const parts: string[] = []
-  const worldwide = typeof rank.global === 'number'
-  if (typeof rank.global === 'number') {
-    parts.push(`${ordinal(rank.global)}${rank.global_n ? ` of ${rank.global_n}` : ''} worldwide`)
-  }
-  if (typeof rank.regional === 'number') {
-    parts.push(`${ordinal(rank.regional)}${rank.regional_n ? ` of ${rank.regional_n}` : ''} in ${region}`)
-  }
-  if (!parts.length) return null
-  // "in 2025", but "for 2005-2025" when the rank covers a period.
-  const year = rank.year ? `${/[-\s]/.test(String(rank.year)) ? ' for' : ' in'} ${rank.year}` : ''
-  const label = `Rank${year}${rank.index ? ` on ${rank.index}` : ''}:`
+  const words = rankWords(rank, region)
+  if (!words) return null
   return (
     <p className="chart-rank">
-      <span className="chart-label">{label}</span> {parts.join(' and ')}.
-      {!worldwide && ' No worldwide rank is available for this measure.'}
+      <span className="chart-label">{words.label}</span> {words.places}
+      {words.regionalOnly && ` ${NO_WORLD_RANK}`}
     </p>
   )
 }

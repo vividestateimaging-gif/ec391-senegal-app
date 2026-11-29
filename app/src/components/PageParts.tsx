@@ -26,10 +26,12 @@ export function Placeholder({ children }: { children: ReactNode }) {
 
 /**
  * The "On this page" list: the page's h2 sections. Shown when there are at
- * least two. On a phone it starts folded to one line ("On this page, 8
- * parts"), so the first question is near the top of the first screen.
+ * least two. Beside a question sits the rank line of the chart that leads its
+ * answer (lib/answers.ts), outside the link, in the card's own words. On a
+ * phone it starts folded to one line ("On this page, 8 parts"), so the first
+ * question is near the top of the first screen.
  */
-export function PageToc({ items }: { items: PageHeading[] }) {
+export function PageToc({ items, ranks }: { items: PageHeading[]; ranks?: Map<string, string> }) {
   const phone = useMediaQuery('(max-width: 640px)')
   if (items.length < 2) return null
   const list = (
@@ -37,6 +39,7 @@ export function PageToc({ items }: { items: PageHeading[] }) {
       {items.map((h) => (
         <li key={h.id}>
           <a href={`#${h.id}`}>{h.text}</a>
+          {ranks?.get(h.id) && <span className="toc-rank">{ranks.get(h.id)}</span>}
         </li>
       ))}
     </ol>

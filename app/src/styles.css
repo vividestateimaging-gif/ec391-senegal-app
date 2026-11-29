@@ -460,6 +460,15 @@ code {
 .page-toc a:hover {
   text-decoration: underline;
 }
+/* The lead chart's rank beside a question (lib/answers.ts), outside the link. */
+.toc-rank {
+  display: block;
+  margin-top: 1px;
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--ink-3);
+}
+
 /* Phones: "On this page" folds to one line. */
 .page-toc:has(> .page-toc-fold) {
   padding: 0 14px;
@@ -1659,6 +1668,84 @@ code {
   font-size: 14px;
   line-height: 1.45;
   color: var(--ink-2);
+}
+
+/* ---------- Answers by question (pages/AnswersPage.tsx) ---------- */
+
+.answers-group {
+  margin-top: 36px;
+}
+.answers-group-title {
+  margin: 0 0 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 24px;
+}
+.answers-group-title a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.answers-group-title a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+.answer-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.answer-row {
+  max-width: 78ch;
+  padding: 14px 0 16px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 15px;
+  line-height: 1.5;
+}
+.answer-row:last-child {
+  border-bottom: 0;
+}
+.answer-q {
+  margin: 0 0 6px;
+  font-size: 19px;
+}
+.answer-q a {
+  text-decoration: none;
+}
+.answer-q a:hover {
+  text-decoration: underline;
+}
+.answer-rank,
+.answer-takeaway,
+.answer-none {
+  margin: 6px 0 0;
+}
+.answer-takeaway {
+  padding: 8px 12px;
+  border-left: 3px solid var(--flag-green);
+  border-radius: 0 8px 8px 0;
+  background: var(--accent-wash);
+}
+.answer-charts {
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.answer-chart-list {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.answer-chart-list li {
+  display: inline;
+}
+.answer-chart-list li + li::before {
+  content: ' \00b7  ';
+  color: var(--ink-3);
+}
+.answers-more ul {
+  margin: 0;
+  padding-left: 1.2em;
 }
 
 /* ---------- Prompt Log, All charts ---------- */

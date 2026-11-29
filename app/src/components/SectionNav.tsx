@@ -8,15 +8,25 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { usePageOutline } from '../lib/pageOutline'
-import { SECTION_PAGES, type PageBlock } from '../lib/pages'
+import { ANSWERS_PATH, answersGroupId, SECTION_PAGES, type PageBlock } from '../lib/pages'
 import type { PageHeading } from '../lib/pageText'
 
 const NO_BLOCKS: PageBlock[] = []
 
-/** The parts of the section page at this address ("On this page"), or an empty list on other pages. */
+/**
+ * The groups of "Answers by question": one per section page, named "Section 3
+ * questions" so they never read like the page links under them.
+ */
+const ANSWER_GROUPS: PageHeading[] = SECTION_PAGES.map((p) => ({ id: answersGroupId(p), text: `${p.kicker} questions` }))
+
+/**
+ * The parts of the page at this address: a section page's "On this page"
+ * list, or the section groups of "Answers by question". Empty on other pages.
+ */
 export function useSectionLinks(pathname: string): PageHeading[] {
   const page = SECTION_PAGES.find((p) => p.path === pathname)
   const outline = usePageOutline(page ? page.blocks : NO_BLOCKS)
+  if (pathname === ANSWERS_PATH) return ANSWER_GROUPS
   return page && outline.toc.length >= 2 ? outline.toc : []
 }
 

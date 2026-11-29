@@ -140,6 +140,13 @@ export const SECTION_PAGES: PageDef[] = [
 export const METHODS_PATH = '/methods'
 export const PROMPT_LOG_PATH = '/prompt-log'
 export const ALL_CHARTS_PATH = '/charts'
+/** "Answers by question": every numbered question of the course guidelines and where the site answers it. */
+export const ANSWERS_PATH = '/answers'
+
+/** The anchor of a section page's group on the answers page ("answers-s3"). */
+export const answersGroupId = (page: PageDef) => `answers-${page.key}`
+/** The label of a section page in short lists ("3 Openness and trade", "Case study"). */
+export const shortPageLabel = (page: PageDef) => (page.num ? `${page.num} ${page.navLabel}` : page.navLabel)
 
 /** Reading order used for the previous and next links at the bottom of pages. */
 export const READING_ORDER: { path: string; label: string }[] = [
