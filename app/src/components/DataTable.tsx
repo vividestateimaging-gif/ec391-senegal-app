@@ -20,7 +20,13 @@ interface Props {
 /**
  * Accessible table. The first column is the row header. When it is wider than
  * its column on a wide screen it first tries to fit (components/TableScroll.tsx).
- * Otherwise, and always on a phone, it scrolls sideways with a hint.
+ * Otherwise it scrolls sideways with a hint, and its first column stays in view.
+ *
+ * Text tables (table charts with five columns or fewer and a long text column,
+ * or with two or more long text columns) show each row as a block on a phone:
+ * the row's first cell in bold, then one "Column: value" line per cell
+ * (styles.css, "Stacked tables"). The cells and their words do not change, so
+ * the table reads the same and a screen reader still gets a table.
  */
 export function DataTable({ columns, rows, caption, showCaption = false, linkChartRefs = false, fit = 'columns' }: Props) {
   const id = useId()
@@ -33,35 +39,48 @@ export function DataTable({ columns, rows, caption, showCaption = false, linkCha
   // Long text columns get a minimum width, so they wrap into readable lines
   // instead of a narrow column of single words.
   const wide = columns.map((_, j) => rows.some((r) => typeof r[j] === 'string' && (r[j] as string).length > 60))
+  const wideCount = wide.filter(Boolean).length
+  // Only table charts stack (page text tables, the data dictionary and the chart index keep their columns).
+  const stack = linkChartRefs && columns.length >= 2 && ((columns.length <= 5 && wideCount > 0) || wideCount >= 2)
   const show = (v: Cell, j: number) => {
     const text = formatCell(v, columns[j])
     return linkChartRefs && typeof v === 'string' ? <ChartRefText text={text} /> : text
   }
+  // Explicit roles keep the table semantics when a stacked table is laid out as blocks.
+  const role = (r: string) => (stack ? r : undefined)
+  const classes = ['data-table']
+  if (columns.length >= 7) classes.push('is-dense')
+  if (stack) classes.push('is-stackable')
   return (
     <TableScroll labelledBy={id} fit={fit}>
-      <table className={`data-table${columns.length >= 7 ? ' is-dense' : ''}`}>
+      <table className={classes.join(' ')} role={role('table')}>
         <caption id={id} className={showCaption ? 'table-caption' : 'sr-only'}>
           {caption}
         </caption>
-        <thead>
-          <tr>
+        <thead role={role('rowgroup')}>
+          <tr role={role('row')}>
             {columns.map((c, i) => (
-              <th key={i} scope="col" className={numeric[i] ? 'num' : wide[i] ? 'wide' : undefined}>
+              <th key={i} scope="col" role={role('columnheader')} className={numeric[i] ? 'num' : wide[i] ? 'wide' : undefined}>
                 {c}
               </th>
             ))}
           </tr>
         </thead>
-        <tbody>
+        <tbody role={role('rowgroup')}>
           {rows.map((r, i) => (
-            <tr key={i}>
+            <tr key={i} role={role('row')}>
               {r.map((v, j) =>
                 j === 0 ? (
-                  <th key={j} scope="row" className={wide[j] ? 'wide' : undefined}>
+                  <th key={j} scope="row" role={role('rowheader')} className={wide[j] ? 'wide' : undefined}>
                     {show(v, j)}
                   </th>
                 ) : (
-                  <td key={j} className={typeof v === 'number' ? 'num' : wide[j] ? 'wide' : undefined}>
+                  <td
+                    key={j}
+                    role={role('cell')}
+                    data-label={stack && columns[j].trim() ? columns[j] : undefined}
+                    className={typeof v === 'number' ? 'num' : wide[j] ? 'wide' : undefined}
+                  >
                     {show(v, j)}
                   </td>
                 ),

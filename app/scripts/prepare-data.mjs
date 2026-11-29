@@ -79,6 +79,7 @@ function addChart(file, kind) {
   if (seen.has(id)) fail(`two chart files share the id '${id}': ${seen.get(id)} and ${rel(file)}`)
   seen.set(id, rel(file))
   fs.copyFileSync(file, path.join(OUT, 'charts', `${id}.json`))
+  const strings = (v) => (Array.isArray(v) ? v.filter((x) => typeof x === 'string' && x.trim()) : [])
   charts.push({
     id,
     file: `charts/${id}.json`,
@@ -88,6 +89,11 @@ function addChart(file, kind) {
     type: typeof c?.type === 'string' ? c.type : null,
     peer_switcher: c?.peer_switcher === true,
     year_slider: c?.year_slider === true,
+    // Copied as written, so a page can name what waits for approval (its banner),
+    // which questions a chart answers and its rank line before the chart file loads.
+    pending: strings(c?.pending_clearance),
+    rubric_rows: strings(c?.rubric_rows),
+    rank: c?.rank && typeof c.rank === 'object' && !Array.isArray(c.rank) ? c.rank : null,
     mock: kind !== 'real',
     fixture: kind === 'fixture',
   })

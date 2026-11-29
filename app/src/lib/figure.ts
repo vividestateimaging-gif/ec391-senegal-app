@@ -1429,13 +1429,14 @@ function buildHeatmap(chart: HeatmapChart, opts: FigureOptions): Part {
   }
   // Numbers go in the cells in a size that fits the longest one in any year,
   // so a long value such as 0.0000345 is never cut to a different-looking
-  // number at the edge. Below 8px they are left out (the tooltips and the
-  // table view always have them).
+  // number at the edge. Below 8px (10px on a phone, where smaller numbers
+  // cannot be read) they are left out. The colors, the tooltips and the table
+  // view always have them.
   const plotWidth = (narrow ? 344 : 720) - labelChars * charWidth - 42
   const cellWidth = plotWidth / Math.max(1, d.x.length)
   const longest = Math.max(1, ...every.map((v) => formatNumber(v).length))
   const cellFont = Math.min(narrow ? 10 : 12, Math.floor((cellWidth - 4) / (longest * 0.56)))
-  const cellText = cells <= 150 && cellFont >= 8
+  const cellText = cells <= 150 && cellFont >= (narrow ? 10 : 8)
   // On phones the color bar lies flat above the cells, so its title wraps to their width.
   const scaleTitle = narrow ? wrapLabel(rawScaleTitle, Math.max(20, Math.floor(plotWidth / 6.2))) : escapePlotly(rawScaleTitle)
 

@@ -22,7 +22,7 @@ import { SERIES_TYPES, type ChartIndexEntry, type ChartSpec, type Rank } from '.
 import { isObj, validateChart } from '../lib/validate'
 import { ChartError } from './ChartError'
 import { ChartLegend } from './ChartLegend'
-import { ChartRefText } from './ChartRef'
+import { ChartRefText, PendingText } from './ChartRef'
 import { DataTable, TableView } from './DataTable'
 import { usePeerSelection } from '../lib/peerSelection'
 import { PeerSwitcher } from './PeerSwitcher'
@@ -234,7 +234,7 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
       )}
 
       <p className="chart-takeaway">
-        <span className="chart-label">Takeaway.</span> {chart.takeaway}
+        <span className="chart-label">Takeaway.</span> <PendingText text={chart.takeaway} />
       </p>
       {chart.rank && <RankLine rank={chart.rank} region={regionName(peers)} />}
 

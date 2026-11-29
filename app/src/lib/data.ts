@@ -1,6 +1,6 @@
 // Fetches the files that scripts/prepare-data.mjs copied into public/data.
 
-import type { ChartIndexEntry, SiteIndex } from './types'
+import type { ChartIndexEntry, Rank, SiteIndex } from './types'
 import { isObj } from './validate'
 
 const BASE = `${import.meta.env.BASE_URL}data/`
@@ -55,6 +55,21 @@ export function loadText(path: string): Promise<string | null> {
 const str = (v: unknown): string | null => (typeof v === 'string' ? v : null)
 const strList = (v: unknown): string[] => (Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : [])
 
+/** A rank object as the chart file has it, or null when it is not one. Numbers and text only. */
+function toRank(v: unknown): Rank | null {
+  if (!isObj(v)) return null
+  const num = (x: unknown) => (typeof x === 'number' && Number.isFinite(x) ? x : x === null ? null : undefined)
+  const rank: Rank = {
+    global: num(v.global),
+    global_n: num(v.global_n),
+    regional: num(v.regional),
+    regional_n: num(v.regional_n),
+    year: typeof v.year === 'number' || typeof v.year === 'string' ? v.year : undefined,
+    index: typeof v.index === 'string' ? v.index : undefined,
+  }
+  return typeof rank.global === 'number' || typeof rank.regional === 'number' ? rank : null
+}
+
 function toEntry(v: unknown): ChartIndexEntry | null {
   if (!isObj(v) || typeof v.id !== 'string' || typeof v.file !== 'string') return null
   return {
@@ -66,6 +81,9 @@ function toEntry(v: unknown): ChartIndexEntry | null {
     type: str(v.type),
     peer_switcher: v.peer_switcher === true,
     year_slider: v.year_slider === true,
+    pending: strList(v.pending),
+    rubric_rows: strList(v.rubric_rows),
+    rank: toRank(v.rank),
     mock: v.mock === true,
     fixture: v.fixture === true,
   }

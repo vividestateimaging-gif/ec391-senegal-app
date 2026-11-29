@@ -2,7 +2,7 @@ import { createElement, useMemo, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { chartsFor, loadText } from '../lib/data'
 import { splitBoxes, splitEmbeds, type Part } from '../lib/embeds'
-import { useAsync } from '../lib/hooks'
+import { useAsync, useMediaQuery } from '../lib/hooks'
 import { liftFirstHeading, parsePageText, slugify, splitIntro, type PageHeading } from '../lib/pageText'
 import { READING_ORDER, type PageBlock } from '../lib/pages'
 import { useSiteData } from '../lib/useSiteData'
@@ -24,21 +24,43 @@ export function Placeholder({ children }: { children: ReactNode }) {
   return <p className="placeholder">{children}</p>
 }
 
-/** The "On this page" list: the page's h2 sections. Shown when there are at least two. */
+/**
+ * The "On this page" list: the page's h2 sections. Shown when there are at
+ * least two. On a phone it starts folded to one line ("On this page, 8
+ * parts"), so the first question is near the top of the first screen.
+ */
 export function PageToc({ items }: { items: PageHeading[] }) {
+  const phone = useMediaQuery('(max-width: 640px)')
   if (items.length < 2) return null
+  const list = (
+    <ol>
+      {items.map((h) => (
+        <li key={h.id}>
+          <a href={`#${h.id}`}>{h.text}</a>
+        </li>
+      ))}
+    </ol>
+  )
   return (
     <nav className="page-toc" aria-labelledby="page-toc-title">
-      <p className="page-toc-title" id="page-toc-title">
-        On this page
-      </p>
-      <ol>
-        {items.map((h) => (
-          <li key={h.id}>
-            <a href={`#${h.id}`}>{h.text}</a>
-          </li>
-        ))}
-      </ol>
+      {phone ? (
+        <details className="page-toc-fold">
+          <summary>
+            <span className="page-toc-title" id="page-toc-title">
+              On this page
+            </span>
+            <span className="page-toc-count">{items.length} parts</span>
+          </summary>
+          {list}
+        </details>
+      ) : (
+        <>
+          <p className="page-toc-title" id="page-toc-title">
+            On this page
+          </p>
+          {list}
+        </>
+      )}
     </nav>
   )
 }

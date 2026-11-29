@@ -1,7 +1,9 @@
 // Page text and chart notes cite charts by id, for example "(s9-debt)". Ids
 // of charts that exist in the site become links to the chart, on the same
-// page or on the page that shows it. The text itself is never changed.
-// The link components are in components/ChartRef.tsx.
+// page or on the page that shows it. The text itself is never changed: the
+// id stays the visible text (the pages say "the chart id in parentheses links
+// to the figure"), styled as a quiet reference, with the chart's title in the
+// tooltip. The link components are in components/ChartRef.tsx.
 
 import { useMemo } from 'react'
 import { pageForSection } from './pages'
@@ -20,6 +22,11 @@ export function chartHref(id: string, index: SiteIndex | null): string | null {
   if (!entry) return null
   const page = pageForSection(entry.section)
   return page ? `${page.path}#chart-${id}` : null
+}
+
+/** Every chart id a text cites, in order (whether or not the chart exists). */
+export function citedChartIds(text: string): string[] {
+  return [...text.matchAll(REF)].map((m) => m[2])
 }
 
 /** Splits text into plain pieces and links for the chart ids that resolve. */
@@ -51,6 +58,22 @@ export function useChartHref(): (id: string) => string | null {
   }, [index])
 }
 
+/** Chart titles by id, for the tooltip of a chart id link. */
+export function useChartTitle(): (id: string) => string | null {
+  const { index } = useSiteData()
+  return useMemo(() => {
+    const titles = new Map<string, string>()
+    for (const c of index?.charts ?? []) if (c.title) titles.set(c.id, c.title)
+    return (id: string) => titles.get(id) ?? null
+  }, [index])
+}
+
+/** The tooltip of a chart id link: "Go to the chart: <title>". */
+export function chartRefTooltip(title: string | null, samePage: boolean): string {
+  const lead = samePage ? 'Go to the chart' : 'Go to the chart on its page'
+  return title ? `${lead}: ${title}` : lead
+}
+
 /* ---------- Markdown (remark) plugin ---------- */
 
 interface MdNode {
@@ -63,8 +86,15 @@ interface MdNode {
 
 const SKIP = new Set(['link', 'linkReference', 'heading', 'inlineCode', 'code', 'definition'])
 
-/** remark plugin: chart ids in text become links (not inside links, headings or code). */
-export function remarkChartRefs(resolve: (id: string) => string | null) {
+/**
+ * remark plugin: chart ids in text become links (not inside links, headings
+ * or code). `titleOf` and `pathname` give each link its tooltip.
+ */
+export function remarkChartRefs(
+  resolve: (id: string) => string | null,
+  titleOf: (id: string) => string | null = () => null,
+  pathname = '',
+) {
   return function chartRefsPlugin() {
     return (tree: MdNode) => {
       const walk = (node: MdNode) => {
@@ -74,11 +104,12 @@ export function remarkChartRefs(resolve: (id: string) => string | null) {
           if (child.type === 'text' && typeof child.value === 'string') {
             for (const p of splitChartRefs(child.value, resolve)) {
               if ('id' in p) {
+                const samePage = !!pathname && p.href.startsWith(`${pathname}#`)
                 out.push({
                   type: 'link',
                   url: p.href,
                   children: [{ type: 'text', value: p.id }],
-                  data: { hProperties: { className: ['chart-ref'] } },
+                  data: { hProperties: { className: ['chart-ref'], title: chartRefTooltip(titleOf(p.id), samePage) } },
                 })
               } else {
                 out.push({ type: 'text', value: p.text })

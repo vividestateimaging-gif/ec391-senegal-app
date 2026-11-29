@@ -3,6 +3,8 @@
 // page's h1 (so the title is not printed twice), the "## " headings become
 // h2 sections, and the "On this page" list links to them.
 
+import { PENDING_PHRASE, splitPendingMarks } from './pending'
+
 export interface PageHeading {
   id: string
   text: string
@@ -112,6 +114,56 @@ export function remarkReaderText() {
       }
       if (node.type === 'text' && typeof node.value === 'string') node.value = withoutClassFile(node.value)
       node.children?.forEach(walk)
+    }
+    walk(tree)
+  }
+}
+
+interface MarkNode {
+  type: string
+  value?: string
+  children?: MarkNode[]
+  data?: Record<string, unknown>
+}
+
+const MARK_SKIP = new Set(['link', 'linkReference', 'inlineCode', 'code', 'definition', 'heading'])
+
+/** A <span class="..."> node for the Markdown tree (mdast-util-to-hast reads data.hName). */
+function span(className: string, children: MarkNode[]): MarkNode {
+  return { type: 'pendingSpan', data: { hName: 'span', hProperties: { className: [className] } }, children }
+}
+
+/**
+ * remark plugin for page text: the exact words "(pending clearance)" show as
+ * a small badge (DECISIONS.md G1.6, G1.8, G1.9 ask for the label on every such
+ * fact). The words do not change: the brackets stay in the text, hidden on
+ * screen where the badge shape stands in for them. Not inside links, code or
+ * headings.
+ */
+export function remarkPendingMarks() {
+  return (tree: MarkNode) => {
+    const walk = (node: MarkNode) => {
+      if (!node.children || MARK_SKIP.has(node.type)) return
+      const out: MarkNode[] = []
+      for (const child of node.children) {
+        if (child.type === 'text' && typeof child.value === 'string' && child.value.includes(PENDING_PHRASE)) {
+          for (const p of splitPendingMarks(child.value)) {
+            if (typeof p === 'string') out.push({ type: 'text', value: p })
+            else
+              out.push(
+                span('pending-mark', [
+                  span('pending-paren', [{ type: 'text', value: '(' }]),
+                  { type: 'text', value: 'pending clearance' },
+                  span('pending-paren', [{ type: 'text', value: ')' }]),
+                ]),
+              )
+          }
+        } else {
+          walk(child)
+          out.push(child)
+        }
+      }
+      node.children = out
     }
     walk(tree)
   }

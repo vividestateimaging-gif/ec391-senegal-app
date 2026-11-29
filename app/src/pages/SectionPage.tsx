@@ -1,4 +1,5 @@
 import { PageBlockView, PageHeader, PageToc, PrevNext } from '../components/PageParts'
+import { PendingBanner, usePagePending } from '../components/PendingBanner'
 import { usePageTitle } from '../lib/hooks'
 import { usePageOutline } from '../lib/pageOutline'
 import type { PageDef } from '../lib/pages'
@@ -15,6 +16,7 @@ import { useSiteData } from '../lib/useSiteData'
 export function SectionPage({ page }: { page: PageDef }) {
   const { status } = useSiteData()
   const outline = usePageOutline(page.blocks)
+  const pending = usePagePending(page.blocks, outline)
   const title = outline.title ?? page.title
   usePageTitle(page.num ? `${page.num}. ${title}` : title)
   useAnchorScroll(status === 'ready')
@@ -22,6 +24,7 @@ export function SectionPage({ page }: { page: PageDef }) {
     <article className="page" data-page={page.key}>
       <PageHeader kicker={page.kicker} title={title} lead={page.lead} />
       {status === 'loading' && <p className="loading-text">Loading…</p>}
+      {status === 'ready' && <PendingBanner ids={pending} />}
       {status === 'ready' && <PageToc items={outline.toc} />}
       {status === 'ready' &&
         page.blocks.map((b, i) => <PageBlockView key={b.id} block={b} titleFromText={i === 0} />)}

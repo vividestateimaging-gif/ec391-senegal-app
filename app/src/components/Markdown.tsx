@@ -10,10 +10,10 @@
 
 import { useMemo, type ComponentPropsWithoutRef } from 'react'
 import ReactMarkdown, { type Components, type ExtraProps } from 'react-markdown'
-import { Link } from 'react-router'
+import { Link, useLocation } from 'react-router'
 import remarkGfm from 'remark-gfm'
-import { remarkChartRefs, useChartHref } from '../lib/chartRefs'
-import { remarkReaderText, slugify } from '../lib/pageText'
+import { remarkChartRefs, useChartHref, useChartTitle } from '../lib/chartRefs'
+import { remarkPendingMarks, remarkReaderText, slugify } from '../lib/pageText'
 import { rehypeTableColumns } from '../lib/tableColumns'
 import { TableScroll } from './TableScroll'
 
@@ -53,9 +53,14 @@ interface Props {
 
 export function Markdown({ text, headingOffset = 1, className, pageText = false }: Props) {
   const resolve = useChartHref()
+  const titleOf = useChartTitle()
+  const { pathname } = useLocation()
   const plugins = useMemo(
-    () => (pageText ? [remarkGfm, remarkReaderText, remarkChartRefs(resolve)] : [remarkGfm]),
-    [pageText, resolve],
+    () =>
+      pageText
+        ? [remarkGfm, remarkReaderText, remarkChartRefs(resolve, titleOf, pathname), remarkPendingMarks]
+        : [remarkGfm],
+    [pageText, resolve, titleOf, pathname],
   )
   const components = useMemo<Components>(
     () => ({

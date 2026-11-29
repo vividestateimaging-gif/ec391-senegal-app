@@ -1,12 +1,16 @@
 import { Link } from 'react-router'
 import { PageBlockView } from '../components/PageParts'
+import { PendingBanner, usePagePending } from '../components/PendingBanner'
 import { usePageTitle } from '../lib/hooks'
+import { usePageOutline } from '../lib/pageOutline'
 import { HOME_PAGE, SECTION_PAGES } from '../lib/pages'
 import { useSiteData } from '../lib/useSiteData'
 
 export function HomePage() {
   usePageTitle('')
   const { status } = useSiteData()
+  const outline = usePageOutline(HOME_PAGE.blocks)
+  const pending = usePagePending(HOME_PAGE.blocks, outline)
   return (
     <article className="page page-home">
       <header className="page-header home-hero">
@@ -14,6 +18,7 @@ export function HomePage() {
         <h1 className="page-title">{HOME_PAGE.title}</h1>
         <p className="page-lead">{HOME_PAGE.lead}</p>
       </header>
+      {status === 'ready' && <PendingBanner ids={pending} />}
 
       {status === 'ready' &&
         HOME_PAGE.blocks.map((b) => (

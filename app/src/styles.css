@@ -396,10 +396,113 @@ code {
 .page-toc a:hover {
   text-decoration: underline;
 }
+/* Phones: "On this page" folds to one line. */
+.page-toc:has(> .page-toc-fold) {
+  padding: 0 14px;
+}
+.page-toc-fold > summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  cursor: pointer;
+  list-style: none;
+}
+.page-toc-fold > summary::-webkit-details-marker {
+  display: none;
+}
+.page-toc-fold > summary::before {
+  content: '';
+  flex: 0 0 auto;
+  width: 7px;
+  height: 7px;
+  margin-left: 2px;
+  border-right: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+  transform: rotate(-45deg);
+  transition: transform 0.15s ease;
+}
+.page-toc-fold[open] > summary::before {
+  transform: rotate(45deg);
+}
+.page-toc-fold .page-toc-title {
+  margin: 0;
+}
+.page-toc-count {
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.page-toc-fold ol {
+  padding-bottom: 10px;
+}
 
-/* A chart id cited in text, such as (s9-debt), links to its chart. */
+/*
+  A chart id cited in text, such as (s9-debt), links to its chart. It reads as
+  a quiet reference: a little smaller, muted (--ink-3 keeps 6:1 contrast on
+  the page), with a light dotted underline so it still reads as a link
+  without color, and the chart's title in the tooltip. Hover or focus shows
+  the usual link color.
+*/
 .chart-ref {
   white-space: nowrap;
+  font-size: 0.85em;
+  color: var(--ink-3);
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: #a8a79f;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.chart-ref:hover,
+.chart-ref:focus-visible {
+  color: var(--accent);
+  text-decoration-style: solid;
+  text-decoration-color: currentColor;
+}
+
+/* "(pending clearance)" in text: the same words, shown as a small badge. */
+.pending-mark {
+  display: inline-block;
+  padding: 0 6px;
+  border: 1px solid var(--warn-rule);
+  border-radius: 999px;
+  background: var(--warn-bg);
+  color: var(--warn-ink);
+  font-size: 0.78em;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  vertical-align: 0.08em;
+}
+.pending-paren {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* One banner at the top of a page with items that wait for approval. */
+.pending-banner {
+  max-width: 70ch;
+  margin: -12px 0 24px;
+  padding: 10px 14px;
+  border: 1px solid var(--class-rule);
+  border-radius: 8px;
+  background: #fffdf3;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+.pending-banner p {
+  margin: 0;
+}
+.pending-banner .pending-badge {
+  margin-right: 6px;
 }
 
 .loading-text {
@@ -815,12 +918,36 @@ code {
 .peer-switcher summary {
   cursor: pointer;
 }
-.table-view summary {
-  display: inline-block;
-  min-height: 32px;
+.table-view > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 36px;
   padding: 4px 0;
   font-weight: 600;
   color: var(--accent);
+  list-style: none;
+}
+/* The same arrow on every small fold: right when closed, down when open. */
+.table-view > summary::-webkit-details-marker,
+.from-class-more > summary::-webkit-details-marker {
+  display: none;
+}
+.table-view > summary::before,
+.from-class-more > summary::before {
+  content: '';
+  flex: 0 0 auto;
+  width: 7px;
+  height: 7px;
+  margin-left: 2px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 0.15s ease;
+}
+.table-view[open] > summary::before,
+.from-class-more[open] > summary::before {
+  transform: rotate(45deg);
 }
 .table-view .btn {
   margin-top: 4px;
@@ -897,9 +1024,13 @@ code {
   background: var(--surface);
   container-type: inline-size;
 }
+/* Separate borders (every rule is a cell's bottom border, so the look is the
+   same as collapsed borders), because a frozen first column keeps its rule
+   only with separate borders. */
 .data-table {
   width: 100%;
-  border-collapse: collapse;
+  border-collapse: separate;
+  border-spacing: 0;
   font-size: 14px;
   line-height: 1.45;
 }
@@ -1001,6 +1132,93 @@ code {
   color: var(--ink-2);
 }
 
+/*
+  A table that scrolls sideways keeps its first column (the row names) in
+  view. The left edge fade would cover that column, so it gives way to a
+  shadow on the column's edge once the reader has scrolled.
+*/
+.table-frame.is-wide .data-table tr > :first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--surface);
+}
+.table-frame.is-wide .data-table thead tr > :first-child {
+  background: var(--tint);
+}
+.table-frame.is-wide::before {
+  display: none;
+}
+.table-frame.is-wide.more-left .data-table tr > :first-child {
+  box-shadow: 6px 0 6px -6px rgb(0 0 0 / 0.35);
+}
+/* On a phone a frozen column of long names wraps into a narrower column, so the numbers keep most of the screen. */
+@media (max-width: 640px) {
+  .table-frame.is-wide .data-table tr > .wide:first-child {
+    width: 8.5em;
+    min-width: 8.5em;
+  }
+}
+
+/*
+  Stacked tables (components/DataTable.tsx): on a phone each row of a text
+  table is a block, the first cell in bold and then one "Column: value" line
+  per cell, so nothing scrolls sideways. The column names stay in the page
+  for screen readers.
+*/
+@media (max-width: 640px) {
+  .data-table.is-stackable,
+  .data-table.is-stackable tbody,
+  .data-table.is-stackable tr,
+  .data-table.is-stackable th,
+  .data-table.is-stackable td {
+    display: block;
+    width: auto;
+  }
+  .data-table.is-stackable caption {
+    display: block;
+  }
+  .data-table.is-stackable thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .data-table.is-stackable tbody tr {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .data-table.is-stackable tbody tr:last-child {
+    border-bottom: 0;
+  }
+  .chart-type-table .data-table.is-stackable th,
+  .chart-type-table .data-table.is-stackable td,
+  .data-table.is-stackable th,
+  .data-table.is-stackable td {
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    text-align: left;
+    white-space: normal;
+  }
+  .data-table.is-stackable tbody th {
+    margin-bottom: 4px;
+    font-size: 15px;
+    color: var(--ink);
+  }
+  .data-table.is-stackable td + td {
+    margin-top: 3px;
+  }
+  .data-table.is-stackable td[data-label]::before {
+    content: attr(data-label) ': ';
+    content: attr(data-label) ': ' / '';
+    font-weight: 600;
+    color: var(--ink);
+  }
+}
+
 /* ---------- Controls ---------- */
 
 .btn {
@@ -1061,7 +1279,7 @@ code {
 .peer-group-label {
   display: block;
   margin-bottom: 6px;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -1229,13 +1447,18 @@ code {
   color: var(--ink-2);
 }
 .from-class-more {
-  margin-top: 10px;
+  margin-top: 8px;
 }
-.from-class-more summary {
+.from-class-more > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 32px;
   cursor: pointer;
   font-size: 14px;
   font-weight: 600;
   color: var(--accent);
+  list-style: none;
 }
 .from-class-more ul {
   margin-top: 10px;
@@ -1444,7 +1667,7 @@ code {
   text-align: right;
 }
 .pn-dir {
-  font-size: 12px;
+  font-size: 13px;
   letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--ink-3);
@@ -1537,6 +1760,22 @@ code {
   }
   .pn {
     max-width: 50%;
+  }
+}
+
+/* Touch screens: every toggle, chip and button is at least 44 px tall. */
+@media (pointer: coarse) {
+  .btn,
+  .btn.btn-small,
+  .chip,
+  .table-view > summary,
+  .from-class-more > summary,
+  .peer-switcher summary,
+  .page-toc-fold > summary {
+    min-height: 44px;
+  }
+  .peer-switcher summary {
+    align-items: center;
   }
 }
 
