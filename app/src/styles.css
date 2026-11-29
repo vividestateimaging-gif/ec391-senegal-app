@@ -556,6 +556,15 @@ code {
 .chart-head {
   margin-bottom: 12px;
 }
+/* "Answers question 3.1" above the title: which rubric question the card answers. */
+.chart-questions {
+  margin: 0 0 4px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
 .chart-title {
   margin: 0;
   font-size: 21px;
@@ -624,7 +633,7 @@ code {
   font-size: 15px;
 }
 .chart-foot {
-  margin-top: 12px;
+  margin-top: 10px;
   font-size: 14px;
   line-height: 1.5;
   color: var(--ink-2);
@@ -632,20 +641,90 @@ code {
 .chart-foot p {
   margin: 6px 0;
 }
-.chart-sources a {
+.chart-sources a,
+.chart-source-short a {
   overflow-wrap: anywhere;
 }
 .chart-meta {
   font-size: 13px;
   color: var(--ink-3);
 }
+/* Pending clearance on a card: one compact row, always visible, never folded. */
 .chart-foot p.chart-pending {
   margin: 8px 0;
-  padding: 6px 10px;
-  border-left: 3px solid var(--warn-rule);
-  border-radius: 0 6px 6px 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--warn-ink);
+}
+.pending-badge {
+  display: inline-block;
+  margin-right: 2px;
+  padding: 0 7px;
+  border: 1px solid var(--warn-rule);
+  border-radius: 999px;
   background: var(--warn-bg);
   color: var(--warn-ink);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+/* The one visible line under the takeaway: units and the first source. */
+.chart-foot p.chart-brief {
+  margin: 10px 0 0;
+}
+/* One toggle for the note, every source, the numbers and the chart file. */
+.chart-more {
+  margin-top: 6px;
+  border-top: 1px solid var(--rule);
+}
+.chart-more > summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 4px 0;
+  font-weight: 600;
+  color: var(--accent);
+  cursor: pointer;
+  list-style: none;
+}
+.chart-more > summary::-webkit-details-marker {
+  display: none;
+}
+.chart-more > summary::before {
+  content: '';
+  flex: 0 0 auto;
+  width: 7px;
+  height: 7px;
+  margin-left: 2px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 0.15s ease;
+}
+.chart-more[open] > summary::before {
+  transform: rotate(45deg);
+}
+.chart-more > summary:hover .chart-more-label {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.chart-more-body {
+  padding: 0 0 4px;
+}
+.chart-more-body > :first-child {
+  margin-top: 0;
+}
+.chart-foot p.chart-sources-head {
+  margin: 10px 0 2px;
+}
+.chart-source-list {
+  margin: 0;
+  padding-left: 1.2em;
+}
+.chart-source-list li + li {
+  margin-top: 2px;
 }
 
 /* Key under a chart: preliminary marks and numbered events. */
@@ -1471,8 +1550,14 @@ code {
   .table-view,
   .table-hint,
   .table-frame::before,
-  .table-frame::after {
+  .table-frame::after,
+  .chart-more > summary {
     display: none !important;
+  }
+  /* Folded notes and sources print in full (components/Layout.tsx also opens them before printing). */
+  .chart-more::details-content {
+    content-visibility: visible;
+    display: contents;
   }
   .site-body {
     display: block;

@@ -4,6 +4,33 @@ import { formatDate } from '../lib/format'
 import { ALL_CHARTS_PATH, METHODS_PATH, PROMPT_LOG_PATH, SECTION_PAGES } from '../lib/pages'
 import { useSiteData } from '../lib/useSiteData'
 
+/** Folds that hold page or chart text: opened before printing and closed again after, so a printout has every note and source. */
+const PRINT_FOLDS = 'details.chart-more, details.from-class-more, details.page-toc-fold'
+
+function usePrintOpensFolds() {
+  useEffect(() => {
+    let opened: HTMLDetailsElement[] = []
+    const before = () => {
+      opened = [...document.querySelectorAll<HTMLDetailsElement>(PRINT_FOLDS)].filter((d) => !d.open)
+      opened.forEach((d) => {
+        d.open = true
+      })
+    }
+    const after = () => {
+      opened.forEach((d) => {
+        d.open = false
+      })
+      opened = []
+    }
+    window.addEventListener('beforeprint', before)
+    window.addEventListener('afterprint', after)
+    return () => {
+      window.removeEventListener('beforeprint', before)
+      window.removeEventListener('afterprint', after)
+    }
+  }, [])
+}
+
 export function Layout({ children }: { children: ReactNode }) {
   const { index, status, error } = useSiteData()
   const [menu, setMenu] = useState({ open: false, path: '' })
@@ -24,6 +51,8 @@ export function Layout({ children }: { children: ReactNode }) {
     if (!window.location.hash) window.scrollTo(0, 0)
     mainRef.current?.focus({ preventScroll: true })
   }, [pathname])
+
+  usePrintOpensFolds()
 
   return (
     <div className="site">

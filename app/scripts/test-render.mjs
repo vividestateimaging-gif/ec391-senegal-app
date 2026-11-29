@@ -650,6 +650,8 @@ async function inspectFields(page, id) {
       rank: txt('.chart-rank'),
       pending: txt('.chart-pending'),
       meta: txt('.chart-meta'),
+      // "Answers question 9.2" sits above the chart title (design track, item 1).
+      questions: txt('.chart-questions'),
       eventsTableRows: tables[1] ? tables[1].querySelectorAll('tbody tr').length : 0,
     }
   }, id)
@@ -681,7 +683,11 @@ async function fieldFixtures(browser) {
   check('fields: events table in the table view', f.eventsTableRows === 1, f.eventsTableRows)
   check('fields: rank with no worldwide rank says so', f.rank?.includes('3rd of 9 in Sub-Saharan Africa') && f.rank.includes('No worldwide rank is available') && !f.rank.includes('worldwide and'), f.rank)
   check('fields: pending clearance in plain words, no id', f.pending?.includes('CEPII') && !INTERNAL_ID.test(f.pending), f.pending)
-  check('fields: question numbers only, no checklist ids', f.meta?.includes('Answers question 9.2.') && !INTERNAL_ID.test(f.meta), f.meta)
+  check(
+    'fields: question numbers only, no checklist ids (above the title)',
+    f.questions === 'Answers question 9.2' && !INTERNAL_ID.test(f.questions) && !INTERNAL_ID.test(f.meta ?? ''),
+    `${f.questions} / ${f.meta}`,
+  )
 
   // preliminary_x without forecast series: every series is marked, and the
   // "preliminary" continuation series keeps Senegal's color.
@@ -1505,7 +1511,7 @@ async function realPages(browser) {
         textBoxes: [...document.querySelectorAll('.text-box')].map((b) => ({ title: txt(b.querySelector('.text-box-title')), body: txt(b.querySelector('.prose')) })),
         figures: Object.fromEntries([...document.querySelectorAll('figure.chart')].map((f) => [f.id.replace(/^chart-/, ''), f.dataset.state])),
         errorBoxes: [...document.querySelectorAll('.chart-error')].map((e) => e.closest('figure')?.id ?? '?').filter((id) => !id.startsWith('chart-fixture-')),
-        appText: [...document.querySelectorAll('.chart-pending, .chart-meta, .chart-rank, .chart-key')].map((e) => e.textContent).join(' | '),
+        appText: [...document.querySelectorAll('.chart-pending, .chart-meta, .chart-rank, .chart-key, .chart-questions, .chart-more > summary')].map((e) => e.textContent).join(' | '),
         refs: [...document.querySelectorAll('.prose a.chart-ref')].map((a) => [a.textContent, a.getAttribute('href')]),
         sameRefsResolve: sameRefs.every((a) => !!document.getElementById(a.getAttribute('href').split('#')[1])),
         sameRefs: sameRefs.length,
