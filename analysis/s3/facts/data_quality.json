@@ -3,26 +3,26 @@
   2003,
   2023
  ],
- "imports_gap_bop_min": 30.78,
- "imports_gap_bop_max": 56.08,
- "imports_gap_bop_median": 39.78,
+ "imports_gap_bop_min": 30.783154276034928,
+ "imports_gap_bop_max": 56.08371424829572,
+ "imports_gap_bop_median": 39.78316729503184,
  "imports_gap_bop_years_within_10": 0,
- "exports_gap_bop_min": -16.86,
- "exports_gap_bop_max": 26.77,
- "exports_gap_bop_median": 6.16,
+ "exports_gap_bop_min": -16.856064083928544,
+ "exports_gap_bop_max": 26.76727815397375,
+ "exports_gap_bop_median": 6.159094305687596,
  "exports_gap_bop_years_within_10": 11,
  "n_bop_years": 21,
- "imports_gap_wto_median": 23.35,
- "imports_gap_wto_latest": 24.38,
+ "imports_gap_wto_median": 23.347244420081537,
+ "imports_gap_wto_latest": 24.380274650979004,
  "imports_gap_comtrade": {
-  "2022": 17.16,
-  "2023": 23.24,
-  "2024": 24.38
+  "2022": 17.157593961153616,
+  "2023": 23.24114282365226,
+  "2024": 24.379736628337547
  },
  "exports_gap_comtrade": {
-  "2022": 22.6,
-  "2023": 12.57,
-  "2024": 8.2
+  "2022": 22.603512534590564,
+  "2023": 12.571451352929364,
+  "2024": 8.195225134064831
  },
  "latest_baci_year": 2024,
  "baci_imports_latest_bn": 14.16566948,
@@ -36,16 +36,36 @@
  "wto_imports_comtrade_year_bn": 11.947,
  "peers_median_gaps": {
   "CIV": {
-   "imports_vs_bop_median": 22.225,
-   "exports_vs_bop_median": 14.22
+   "imports_vs_bop_median": 22.654862883358852,
+   "exports_vs_bop_median": 13.060545296005287,
+   "imports_years": [
+    2005,
+    2023
+   ],
+   "n_imports_years": 19
   },
   "GHA": {
-   "imports_vs_bop_median": 11.175,
-   "exports_vs_bop_median": 32.385
+   "imports_vs_bop_median": 10.605931867806916,
+   "exports_vs_bop_median": 34.387081269523875,
+   "imports_years": [
+    2003,
+    2023
+   ],
+   "n_imports_years": 21
   },
   "MLI": {
-   "imports_vs_bop_median": 34.235,
-   "exports_vs_bop_median": 8.67
+   "imports_vs_bop_median": 35.05844381131913,
+   "exports_vs_bop_median": 9.189471477448507,
+   "imports_years": [
+    2003,
+    2023
+   ],
+   "n_imports_years": 21
   }
- }
+ },
+ "peers_gap_window": [
+  2003,
+  2023
+ ],
+ "peers_gap_text": "Cote d'Ivoire 22.7% (from 2005), Ghana 10.6%, Mali 35.1%"
 }

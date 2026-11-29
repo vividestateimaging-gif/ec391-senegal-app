@@ -989,3 +989,26 @@
   - New fix task F-20261129-4 (section-analyst opus): content/s7.md says "trades under 3 agreements in force" but then "does not yet trade under AfCFTA preferences". From the D-AUDIT AI-check candidate. T5.1 to T5.3 now also wait on it. Still fix round 3.
   - 5 AI-check candidates (D-AUDIT 2, F-20261129-1 2, F-20261129-2 1). Blocked by the permission guard: one git status after a cd chain (used git -C instead), one Python script run by absolute path (reran from the repo folder). Prompt-log hook logged all four prompts, no errors.
   - Next round: D-BUILD, F-20261129-3, F-20261129-4. Then T5.1 to T5.3.
+      - The 10% fund share stays. Its IMF quote is now shown on the page.
+      - The page explains why section 2 ranks 2025 growth 20 of 186 and section 9 ranks it 21 of 194.
+    - **Design audit:** the ranked top 10 is in `reviews/design/audit.md`. The biggest wins are folding each chart's note and sources behind one toggle, an "Answers by question" page, and giving gravity its own page. Together with folding the extra cross-check charts, these would make the trade page (44,939 px tall today) about 45% shorter.
+    
+    **My checks:** all 144 charts pass, the app builds, and the section 7 and 9 checks pass. Every change stayed within its task's allowed files. One data file in section 9 changed, but only because the section's own script rewrote one source note in it. No numbers moved.
+    
+    **New fix task F-20261129-4:** the audit found that section 7 says Senegal "trades under 3 agreements in force", then says it does not yet trade under the AfCFTA. The fix only rewords that sentence. The final re-check now waits on it too.
+    
+    **Your builder rerun (F-20261125-10) has changed:** it now also saves the two new BCEAO quotes, so one more data file will change than before. I updated the steps in `queue/NEEDS-YOU.md`, including an extra check for page 125.
+    
+    **Blocked:** the permission guard stopped two of my commands: a `git status` run after changing folder, and a Python script run by its full path. I reran both a different way and nothing was lost. The prompt-log hook recorded all four prompts with no errors.
+    
+    **Next round:** the design build (on a separate branch, with a preview link for you), F-20261129-3 and F-20261129-4. Then the three checkers re-check one last time.
+    
+    **New decision for you:** giving gravity its own page and using figure numbers both need page text changed. The design build only edits the app, so it will skip both unless you say "do the text changes too". Your other open items are in `queue/NEEDS-YOU.md`. The most valuable is still writing "Our take" on the AI-check candidates, worth about +1.5.
+- 13:05 usage limit, sleeping 30 min
+- 13:35 round 1 started
+- 14:45 round (orchestrator log). Inbox empty, nothing left running. Ran D-BUILD (app-builder opus), F-20261129-3 (section-analyst fable), F-20261129-4 (section-analyst opus), attempt 1 each. Orchestrator added .worktrees/ to .gitignore and /.worktrees to .vercelignore before launch. Queue updates from reviews/fix/scratch/orchestrator/round_20261129_1335_start.py and _end.py.
+  - F-20261129-3: done. s3 peer import-gap medians now over Senegal's 2003 to 2023 window, from data (CIV 22.7 over 19 years, GHA 10.6, MLI 35.1, matching T5.1-r3). Gap columns recomputed from levels (the 2-decimal clean columns gave CIV 22.6). 3.6 sentence on the UNCTAD pair (40.6 to 20.4, home) vs HS sector groups (41.1 to 22.3). 4 outputs changed, run_all identical runs 2 and 3. 3 AI-check candidates.
+  - F-20261129-4: done. s7 7.2 says "is a party to 3 agreements in force", trades under WAEMU and ECOWAS, not yet under the AfCFTA (pending clearance). s7-agreements takeaway and takeaways.md 7.2 rebuilt through agreements.py. check_numbers.py had required the old wording, fixed. run_all 73/73 identical, check_numbers 0 failed. Home has no matching wording. 1 AI-check candidate.
+  - D-BUILD: needs_human. Built on branch design (head ba3436c) in .worktrees/design: audit items 1, 2 with 2b, 4, 5, 6, 7 restyle, 8, 9, 10 fold. Item 3 and figure numbers left out (page text not approved). Build, validator 144/144, render test 514/514, check_content clean. /trade 44,939 to 34,029 px at 1440. Preview deploy failed with "fetch failed" (agent: whoami x3, deploy x1, sandbox off too. Orchestrator: deploy x1 with --cwd). Not retried per vercel-fix note. Cayden to deploy the preview. 2 AI-check candidates.
+  - Orchestrator checks: validator 144/144, npm run build passes (no tracked app/ changes), check_content s3 s7 clean, check_cited_numbers s3 375/0 and s7 357/1 (old "2.8" lead), find_internal_ids clean, s7 check_numbers 0 failed, no em dashes or semicolons added to s3 or s7 text. Blocked by the permission guard: my chained rerun of s3 and s7 run_all with hashes. Relied on the agents' identical-run results. Prompt-log hook logged all four prompts, no errors.
+  - Fix round 3 complete. No new fix tasks. Next round: T5.1, T5.2, T5.3 (checkers only, final re-check), then T5.4 writes reviews/gate3-questions.md.

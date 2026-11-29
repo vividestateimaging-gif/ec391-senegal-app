@@ -20,3 +20,4 @@
 /app/public/data
 /app/test-output
 **/__pycache__
+/.worktrees

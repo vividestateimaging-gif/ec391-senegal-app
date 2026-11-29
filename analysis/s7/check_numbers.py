@@ -87,7 +87,13 @@ def part_a() -> None:
     base = ag[ag["entry_type"] == "base_treaty"]
     in_force = base[base["wto_status"] == "In Force"]["agreement"].tolist()
     check("18 DESTA base treaties include Senegal", len(base) == 18, str(len(base)))
-    check("3 agreements in force (WTO status)", len(in_force) == 3 and chart("s7-agreements")["takeaway"].startswith("Senegal trades under 3 agreements"), str(in_force))
+    tk72 = chart("s7-agreements")["takeaway"]
+    check("3 agreements in force (WTO status)", len(in_force) == 3 and tk72.startswith("Senegal is a party to 3 agreements in force"), str(in_force))
+    # Design audit, 29 Nov 2026: Senegal is a party to all 3 (WTO) but does not yet trade under the AfCFTA (official
+    # texts, pending clearance). The takeaway must never say it trades under all of them.
+    check("takeaway keeps party and trading apart (AfCFTA not yet)",
+          not re.search(r"trades? under (?:3|three|all)\b", tk72) and ("trades under" not in tk72 or "not yet under the AfCFTA" in tk72),
+          tk72[:160])
 
     # --- 7.3 ECOWAS members now: WTO party list (blocs file) minus former members
     bl = read("policy_blocs.csv", dtype=str)

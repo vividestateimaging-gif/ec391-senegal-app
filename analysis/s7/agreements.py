@@ -304,6 +304,17 @@ depth = {no: float(base.set_index("desta_number").loc[no, "depth_index"]) for no
 # The note calls AfCFTA's depth our own calculation. Stop if the clean file ever carries an official DESTA value.
 _afc_depth_src = str(base.set_index("desta_number").loc["988", "depth_index_source"])
 assert _afc_depth_src.startswith("DERIVED"), f"AfCFTA depth is no longer marked as derived: {_afc_depth_src}"
+# Party versus trading (design audit, 29 Nov 2026). The WTO RTA database, an approved source, lists Senegal as a party
+# to these agreements in force, so the takeaway says "is a party to", not "trades under". Being a party is not trading
+# under it: the AU and the AfCFTA Secretariat (official texts) say Senegal does not yet trade under the AfCFTA. So the
+# sentence on which ones it trades under so far goes through c.official() with the AfCFTA status cell's key: tagged while
+# pending, plain once cleared, dropped if rejected (then the party count stands alone). The count must be the WTO's.
+_wto_in_force = sorted(base.loc[base["wto_status"] == "In Force", "desta_number"])
+assert _wto_in_force == sorted(depth) and len(in_force_ptas) == len(_wto_in_force), \
+    f"the WTO lists {_wto_in_force} in force, the takeaway counts {in_force_ptas}"
+west_in_force = [no for no in depth if no != "988"]  # WAEMU and ECOWAS
+trading_now = c.official(f"So far it trades under the {c.word(len(west_in_force))} West African ones, but not yet under "
+                         "the AfCFTA", "afcfta_senegal_stage", CID, SRC_AFCFTA_SEC)
 sources = [SRC_DESTA["list"], SRC_DESTA["indices"], SRC_DESTA["coding"], SRC_DESTA["notes"], SRC_RTA, SRC_CHRONO,
            SRC_UMOA, SRC_UNCTAD, BS["W3"], BS["W5"], BS["W6"]]
 sources += [s for s in (SRC_AFCFTA_SEC, SRC_AU, SRC_AGOA_LAW, SRC_USTR) if c.G19_STATUS != "rejected"]
@@ -329,11 +340,12 @@ c.write_chart({
              f"ECOWAS are current members, others are the largest member list DESTA records. The African Economic "
              f"Community treaty is a framework treaty, so it is listed but not counted among the agreements in force. "
              f"Status as of {c.iso_date(STATUS_ASOF)}."),
-    "takeaway": (f"Senegal trades under {len(in_force_ptas)} agreements in force: WAEMU and ECOWAS, both customs "
+    "takeaway": (f"Senegal is a party to {len(in_force_ptas)} agreements in force: WAEMU and ECOWAS, both customs "
                  f"unions covering goods, and the AfCFTA, the only one whose text also covers services and investment "
                  f"(DESTA depth {c.fmt(depth['988'], 0)} of {N_DEPTH}, against {c.fmt(depth['688'], 0)} for WAEMU and "
-                 f"{c.fmt(depth['367'], 0)} for ECOWAS). It has no reciprocal deal with the EU or the US and relies on "
-                 f"one-way preferences instead, because the West Africa EPA is not in force."),
+                 f"{c.fmt(depth['367'], 0)} for ECOWAS). " + (f"{trading_now}. " if trading_now else "")
+                 + "It has no reciprocal deal with the EU or the US and relies on one-way preferences instead, because "
+                 "the West Africa EPA is not in force."),
     "rubric_rows": ["7.2"],
     "script": SCRIPT,
 })

@@ -1,0 +1,133 @@
+{
+ "id": "s3-top-exports",
+ "title": "Senegal's top 10 export products (HS4), 2024, with their shares in 2003, 2013, 2024",
+ "type": "table",
+ "units": "million current USD and percent of goods exports",
+ "data": {
+  "columns": [
+   "HS4 code",
+   "Product (official HS 2002 heading name, shortened as the note explains)",
+   "Broad group",
+   "2024 exports, million USD",
+   "Share of exports 2003, %",
+   "Share of exports 2013, %",
+   "Share of exports 2024, %"
+  ],
+  "rows": [
+   [
+    "2710",
+    "Petroleum oils and oils obtained from bituminous minerals, other than crude",
+    "Fuels and mining",
+    1175.7,
+    5.98,
+    6.41,
+    17.22
+   ],
+   [
+    "2709",
+    "Petroleum oils and oils obtained from bituminous minerals, crude",
+    "Fuels and mining",
+    918.6,
+    1.83,
+    0.0,
+    13.45
+   ],
+   [
+    "7108",
+    "Gold unwrought or in semi-manufactured forms, or in powder form",
+    "Fuels and mining",
+    822.7,
+    0.06,
+    15.2,
+    12.05
+   ],
+   [
+    "2809",
+    "Phosphoric acid",
+    "Chemicals",
+    452.6,
+    11.01,
+    3.53,
+    6.63
+   ],
+   [
+    "1202",
+    "Ground-nuts, not roasted or otherwise cooked",
+    "Agriculture and food",
+    310.9,
+    0.01,
+    0.95,
+    4.55
+   ],
+   [
+    "0303",
+    "Fish, frozen",
+    "Fish",
+    235.6,
+    4.14,
+    8.78,
+    3.45
+   ],
+   [
+    "2523",
+    "Portland cement, aluminous cement, slag cement, supersulphate cement and similar hydraulic cements",
+    "Fuels and mining",
+    176.0,
+    1.12,
+    5.81,
+    2.58
+   ],
+   [
+    "2510",
+    "Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk",
+    "Fuels and mining",
+    168.5,
+    1.28,
+    1.49,
+    2.47
+   ],
+   [
+    "2614",
+    "Titanium ores and concentrates",
+    "Fuels and mining",
+    167.7,
+    0.0,
+    0.0,
+    2.46
+   ],
+   [
+    "2104",
+    "Soups and broths and preparations therefor",
+    "Agriculture and food",
+    148.7,
+    1.32,
+    3.94,
+    2.18
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB",
+   "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UN Comtrade HS 2002 classification reference (official chapter, heading and subheading names)",
+   "url": "https://comtradeapi.un.org/files/v1/app/reference/H2.json",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WITS product metadata, HS sector groups (basis of config/product_groups.csv)",
+   "url": "https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSector.xlsx",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. Series start in 2003 because 2002 is incomplete for Senegal. 2024 is the least complete BACI year (world exports 7% below WDI), so its shares can move when CEPII revises. Groups follow config/product_groups.csv: Agriculture and food (HS 01-24 except 03), Fish (03), Fuels and mining (25-27 and 71, gold counted as a primary commodity as in UNCTAD), Chemicals (28-38), Manufacturing (39-96 except 71), Other (97). Product rows are HS 2002 four-digit headings, named with the official heading names from UN Comtrade's HS 2002 classification list and shortened mechanically: text in parentheses and the qualifiers that follow 'whether or not', 'excluding', 'including', 'not containing' or 'not elsewhere specified' are dropped, and where a heading name has several parts separated by semicolons the part covering the heading's largest six-digit line in Senegal's 2024 exports is kept. The earlier-year columns show these same headings' shares then. The single largest heading of all in 2003 was HS 2809 (Phosphoric acid) at 11.0% of exports, and in 2013 HS 7108 (Gold unwrought or in semi-manufactured forms, or in powder form) at 15.2%.",
+ "takeaway": "The top 10 HS4 headings made up 67.0% of goods exports in 2024. The largest, HS 2710 (Petroleum oils and oils obtained from bituminous minerals, other than crude), was 17.2% of exports in 2024 against 6.0% in 2003. HS 2709 (Petroleum oils and oils obtained from bituminous minerals, crude) was second at 13.5% and HS 7108 (Gold unwrought or in semi-manufactured forms, or in powder form) third at 12.0%.",
+ "rubric_rows": [
+  "3.3"
+ ],
+ "script": "analysis/s3/structure.py",
+ "section": "3"
+}

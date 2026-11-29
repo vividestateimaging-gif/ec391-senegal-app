@@ -236,8 +236,9 @@ def takeaways(F: dict) -> str:
         f"{f(dq['imports_gap_bop_min'])}% to {f(dq['imports_gap_bop_max'])}% above the WDI balance-of-payments figure (median {f(dq['imports_gap_bop_median'])}%, "
         f"within 10% in {dq['imports_gap_bop_years_within_10']} of {dq['n_bop_years']} years). Exports ranged {f(dq['exports_gap_bop_min'])}% to "
         f"{f(dq['exports_gap_bop_max'])}% (median {f(dq['exports_gap_bop_median'])}%, within 10% in {dq['exports_gap_bop_years_within_10']} years). "
-        f"Against Senegal's own customs totals, BACI imports are {f(dq['imports_gap_wto_latest'])}% higher in {dq['latest_baci_year']}. So WDI is used for "
-        f"levels and BACI only for shares (chart s3-baci-vs-wdi).",
+        f"Against Senegal's own customs totals, BACI imports are {f(dq['imports_gap_wto_latest'])}% higher in {dq['latest_baci_year']}. "
+        f"Over the same {dq['peers_gap_window'][0]} to {dq['peers_gap_window'][1]} window the peers' median import gaps are {dq['peers_gap_text']}. "
+        f"So WDI is used for levels and BACI only for shares (chart s3-baci-vs-wdi).",
         f"- In {ov['year']}, the year BACI and Senegal's Comtrade report both cover, the largest difference in broad-group export shares is "
         f"{f(ov['max_abs_points'])} points ({ov['max_group']}).",
         f"- Senegal's {p['comtrade_year']} report books {f(p['bunkers_share_comtrade_exports'])}% of exports as bunkers (fuel sold to foreign ships and planes), "

@@ -1,0 +1,169 @@
+{
+ "id": "s3-fuel-export-share",
+ "title": "Fuels in Senegal's exports: BACI 2003 to 2024 and Senegal's own report to 2025",
+ "type": "line",
+ "x_label": "Year",
+ "y_label": "Share of total goods exports, %",
+ "units": "percent of goods exports",
+ "data": {
+  "series": [
+   {
+    "name": "All fuels (HS 27), BACI",
+    "iso3": "SEN",
+    "x": [
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "y": [
+     8.15,
+     10.071,
+     9.524,
+     13.667,
+     13.139,
+     22.695,
+     9.861,
+     18.186,
+     13.884,
+     12.659,
+     6.723,
+     8.864,
+     13.812,
+     15.666,
+     15.489,
+     18.082,
+     18.477,
+     16.141,
+     13.89,
+     17.99,
+     18.709,
+     31.036
+    ]
+   },
+   {
+    "name": "Crude oil (HS 2709), BACI",
+    "iso3": "SEN",
+    "x": [
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "y": [
+     1.833,
+     1.635,
+     2.094,
+     1.837,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.005,
+     0.002,
+     0.004,
+     0.004,
+     0.137,
+     0.211,
+     0.21,
+     0.517,
+     0.688,
+     0.156,
+     0.311,
+     0.381,
+     0.293,
+     13.454
+    ]
+   },
+   {
+    "name": "All fuels (HS 27), Comtrade, Senegal's own report",
+    "iso3": "SEN",
+    "x": [
+     2024,
+     2025
+    ],
+    "y": [
+     32.711,
+     43.23
+    ],
+    "dash": "dash"
+   },
+   {
+    "name": "Crude oil (HS 2709), Comtrade, Senegal's own report",
+    "iso3": "SEN",
+    "x": [
+     2023,
+     2024,
+     2025
+    ],
+    "y": [
+     0.495,
+     12.105,
+     26.374
+    ],
+    "dash": "dash"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB",
+   "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UN Comtrade public preview, Senegal as reporter (HS 2709, 2710, 2711 exports 2025)",
+   "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UN Comtrade public preview, Senegal as reporter (totals 2025)",
+   "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=TOTAL&includeDesc=true",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "BACI (solid) is CEPII's reconciliation of partner reports, FOB, HS 2002. The Comtrade lines (dashed) are Senegal's own customs report in HS 2022, exports FOB, from the keyless public preview, and are not in BACI yet. The two sources overlap in 2023 and 2024 and differ by a few points. In 2023, refined products (HS 2710) were 96.9% of Senegal's fuel exports. Crude (HS 2709) jumps in 2024.",
+ "takeaway": "Fuels were 8.2% of Senegal's goods exports in 2003 and 18.7% in 2023, then 31.0% in 2024 as crude exports began (0.92 billion USD, 13.5% of exports). In Senegal's own 2025 report fuels reached 43.2% of exports and crude alone 26.4%.",
+ "rubric_rows": [
+  "3.6",
+  "3.3"
+ ],
+ "script": "analysis/s3/structure.py",
+ "section": "3"
+}

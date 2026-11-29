@@ -7573,3 +7573,169 @@ reviews/wave1/T1.8.md (case study scoping) and reviews/wave1/T1.5.md (policy and
 
 Keep a progress file at reviews/fix/F-20261129-2.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-2.md. When finished, reply with a short summary: what changed for (a) to (d), the quote and page found for the 10% (or that it was dropped), the check results, and anything you could not do.
 ```
+
+### 2026-11-29 13:35 | Cayden Khullar | human prompt | session 093ff2cd-9da8-4d4b-91ac-ce3925680558
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-29 13:37 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | D-BUILD design build | session 093ff2cd-9da8-4d4b-91ac-ce3925680558
+
+```text
+You are running queue task D-BUILD (attempt 1) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sun Nov 29 2026.
+
+## Task: Design build on the design branch, preview deploy
+Workflow ref: inbox/processed/design-track.md task 2 (Cayden's note). Read it first. Its text for this task:
+"D-BUILD (agent app-builder, model opus). depends_on: D-AUDIT. Work on a git branch named `design` in a worktree inside the repo at .worktrees/design (add .worktrees/ to .gitignore and .vercelignore first, so it never ships or gets committed on main). Do not switch branches in the main checkout, because other agents and checkers use it. Edit only app/ (layout, components, styles). Never edit content/, charts/, analysis/, data/ or config/. Implement the audit's top items. Ideas Cayden wants considered: a Rubric map page, a short Key findings box per section built only from existing takeaways text, collapsible chart notes and sources, sticky section navigation with a progress indicator, takeaway-first chart cards with one consistent layout, a home page that tells the story (oil boom, debt, case study), smoother flow and interactivity including a scroll-story feel on the case study if it fits, better phone layout, tap targets and table handling. Guardrails: npm run build passes, the chart validator passes, the render test passes for every chart, every rubric answer still renders (check_content clean), no em dashes or semicolons added to reader-facing text, no heavy new dependencies. Then deploy a PREVIEW from the worktree with `vercel deploy --yes` (never --prod) and put the preview URL at the top of NEEDS-YOU with a short list of what changed."
+Goal: make the site read better, feel more intuitive and interactive, and flow better, without changing any fact, number or rubric answer. The grader marked us down for readability and page length.
+
+Done when:
+The audit's top items are built on branch `design` in the worktree .worktrees/design (with .worktrees/ in .gitignore and .vercelignore), editing only app/. npm run build, the chart validator, the render test for every chart and check_content all pass. No em dashes or semicolons added to reader-facing text. No heavy new dependencies. A preview deploy from the worktree (vercel deploy --yes, never --prod) and its URL is at the top of queue/NEEDS-YOU.md with a short list of what changed.
+
+## Your plan: reviews/design/audit.md
+Read the whole audit first. It is your spec: the top 10, the "ideas I would not do" (takeaway-first cards, scroll-story, Key findings boxes from takeaways.md, folding long table rows, reordering home text: do NOT build these), and "Checks D-BUILD must keep green". Follow its suggested build order: item 1 (chart card fold), then 8, 7 (restyle only), 9 (banner and badges, app side only), then 4, then 2 with 2b, then 5, then 10, then 6.
+- Item 3 (gravity on its own page) and the item 7 figure-number upgrade need page text changes. Cayden has NOT answered "do the text changes too", so: do NOT ship item 3 as live. You may build it behind a switch in app/src/lib/pages.ts that is OFF by default, if time allows, and say so. Keep chart ids as the visible citation text (item 7 restyle only).
+- Item 10: AI-CHECKS.md still has no entries, so ship the folded log with repeats hidden by default, and keep the section order as it is.
+- If you run short on time, a working subset in build order beats a broken full set. Commit on the `design` branch after each item that passes the build and render test, so a cut-off run keeps its work.
+
+## Setup (the orchestrator already did part of it)
+- The orchestrator already added `.worktrees/` to .gitignore and `/.worktrees` to .vercelignore in the main checkout (uncommitted, it commits them at the end of the round). Do not edit them again.
+- Create the worktree from the main checkout: `git worktree add -b design .worktrees/design main` (one command, run from the repo root). Do all edits, installs, builds, tests and commits inside .worktrees/design. Never run `git checkout`, `git switch`, `git reset`, `git stash` or `git commit` in the main checkout.
+- In the worktree run `npm ci` in app/ (use `npm --prefix .worktrees/design/app ci` or set the Bash working directory carefully). Do not symlink the main checkout's node_modules.
+- Your branch starts at main's last commit. Two other agents are editing content/s3.md, content/s7.md, analysis/s3, analysis/s7 and s3/s7 charts in the MAIN checkout right now. That does not affect you: your worktree has its own copies. Never touch the main checkout's app/, content/, charts/ or analysis/ files.
+- The render test and build: see app/package.json and app/scripts/test-render.mjs. check_content: find it under scripts/ (for example scripts/check_content.py) and run it with the main checkout's `.venv/bin/python` against the worktree's files. The chart validator is scripts/validate_charts.py.
+- Commits on the design branch: the repo's git user.email is ckhullar@bu.edu, which Vercel needs (its free plan deploys only commits authored by a team member). Keep that author. End each commit message with the line: Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+- Preview deploy: the Vercel project link is in the main checkout at .vercel/project.json (git-ignored, so the worktree lacks it). Copy that file to .worktrees/design/.vercel/project.json, then run `vercel deploy --yes` from .worktrees/design (the repo root vercel.json builds app/). NEVER use --prod. Never sign in or enter credentials. If the deploy fails or asks for login, log the exact error in your progress file and in NEEDS-YOU, and do not retry more than once.
+- When done, run the audit's height script (reviews/design/scratch/shoot_audit.mjs, with --force and the DIST path pointed at the worktree build) and record before and after page heights in your progress file. Stop any server you start. If you cannot stop it, write its port and PID in the progress file.
+
+## NEEDS-YOU
+Add a short block at the very top of queue/NEEDS-YOU.md in the main checkout (the only main-checkout file outside reviews/ you may edit): the preview URL, a 4 to 8 line plain list of what changed, what was left out and why, and "Reply 'approve design' or a list of changes in inbox/". Plain English, no em dashes or semicolons. The orchestrator will rewrite the rest of the file.
+
+## Rules
+- Read CLAUDE.md and DECISIONS.md first. D11: no internal ids (G1.x, T1.x, D-numbers, checklist ids like G2) in reader-facing text.
+- Edit only app/ in the worktree. Never edit content/, charts/, analysis/, data/ or config/ anywhere.
+- No fact, number or rubric answer may change. Every rubric answer in RUBRIC-CHECKLIST.md must still render. New app text (page intros, toggle labels, banner text) is limited to plain labels and short sentences with no claims or numbers.
+- Pending clearance notes (G1.6, G1.8, G1.9) must stay visible on every card that has one. Never fold the pending clearance line.
+- No em dashes or semicolons in any new reader-facing text. No heavy new dependencies (no UI frameworks or animation libraries). Respect prefers-reduced-motion.
+- This session is unattended and cannot answer permission prompts. Prefer simple standalone commands: no `&&` or `;` chains, no heredocs, no shell variables, no loops, no brace expansion, no writing to /tmp. Use `git -C .worktrees/design ...` for git in the worktree, and `npm --prefix .worktrees/design/app run <script>` for npm. Use the Read tool to read files instead of cat. Put multi-step logic in scripts under reviews/design/scratch/D-BUILD/ (in the main checkout) or inside the worktree's app/scripts if it belongs to the app.
+
+## Your RUBRIC-CHECKLIST.md rows
+All rows, read-only: the build must not drop or hide any rubric answer. The target is the Data quality weight (quality of visuals) and the grader's readability and page-length points (reviews/grade-report.md).
+
+## DECISIONS.md items that apply
+- D11 No internal ids in chart or page text.
+- G1.6, G1.8, G1.9: pending_clearance notes stay visible (a badge row is fine, folding them is not).
+- G1.10 and D9: no new election facts (the app adds no facts at all).
+
+## Wave 1 source reports
+reviews/wave1/T1.10.md (app scaffold). Also reviews/design/D-AUDIT.md (the audit's progress log) and app/README.md.
+
+Task notes (from the queue): Added Nov 28 22:40 from inbox/design-track.md (Cayden). Never switch branches in the main checkout. Never edit content/, charts/, analysis/, data/ or config/.
+
+Keep a progress file at reviews/design/D-BUILD.md (in the main checkout). If it already exists, resume from it. Tick each item and log what you built, the commit hash and check results AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS (for example, a render-test assumption that turned out wrong, or an audit estimate that did not hold) in reviews/ai-checks/D-BUILD.md. When finished, reply with a short summary: the items built (one line each), items skipped and why, the check results, the preview URL, page heights before and after for the five longest pages, and anything you could not do.
+```
+
+### 2026-11-29 13:37 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261129-3 section 3 fix | session 093ff2cd-9da8-4d4b-91ac-ce3925680558
+
+```text
+You are running queue task F-20261129-3 (attempt 1) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sun Nov 29 2026.
+
+## Task: Section 3: import-gap year window, two manufactures definitions
+Workflow ref: reviews/verify-report.md (summary item 4, the s3 import-gap years, and full-table rows for s3-baci-vs-wdi around lines 1653 to 1664) and reviews/ai-checks/T5.3-r3.md (first entry). Also reviews/ai-checks/T5.1-r3.md (the import-gap candidate). Read those first.
+
+Summary of the findings:
+- T5.1-r3: the peer median BACI-vs-BoP import gaps (Côte d'Ivoire 22.2%, Ghana 11.2%, Mali 34.2%) cover 2003 to 2024, while Senegal's 39.8% covers 2003 to 2023, and the page does not state the peer window. 2024 is the BACI year the page calls incomplete for Ghana and Mali. Over 2003 to 2023 the peer medians would be 22.7%, 10.6% and 35.1%. Every number is right on its own window. Only the comparison is uneven.
+- T5.3-r3: the page gives two manufactures shares for the same years (40.6% to 20.4% in s3-commodity-shift, 41.1% to 22.3% in s3-composition-shift-table) with no sentence on why they differ.
+
+Done when:
+(a) The sentence comparing Senegal's BACI vs WDI import gap (39.8%, 2003 to 2023) with the peer medians says which years each covers, or computes the peers over the same 2003 to 2023 window (22.7%, 10.6%, 35.1% per T5.1-r3) through analysis/s3, with the chart and page agreeing. (b) Section 3.6 of content/s3.md has one sentence saying the 40.6% to 20.4% manufactures pair (s3-commodity-shift) uses UNCTAD's commodity-versus-manufacture rule and the 41.1% to 22.3% pair (s3-composition-shift-table) uses the site's HS sector groups, and that the home page uses the first. analysis/s3/run_all.py byte-identical twice (or every change explained), check_content.py s3 and check_cited_numbers.py s3 pass, find_internal_ids.py clean, validator passes.
+
+Guidance on (a): the same 2003 to 2023 window for everyone is the cleaner fix (one like-for-like comparison, and it drops the 2024 year the page itself calls incomplete for Ghana and Mali). If you choose it, compute the window in analysis/s3 code from data/clean, never type 22.7, 10.6 or 35.1. Re-derive them and confirm they match T5.1-r3. Find every place the old peer medians appear (content/s3.md, the s3-baci-vs-wdi note and takeaway, analysis/s3/takeaways.md, and content/home.md or other pages). Fix what is in your scope. If home.md or another page outside your scope carries them, do NOT edit it: list the exact file, line and wording in your progress file for the orchestrator. Check before you start what the home page says about manufactures (for the "home page uses the first" clause in (b)) and confirm it really uses the 40.6% to 20.4% pair. If it uses the other pair, say what it uses instead.
+
+Before editing, save hashes or a snapshot of every charts/s3-*.json under reviews/fix/scratch/F-20261129-3/ so you can show afterwards that only the intended numbers and text moved.
+
+Task notes (from the queue): Added Nov 29 by the orchestrator (T5.4 fix round 3, the last round). Both numbers are right on their own definitions. Edit only content/s3.md, analysis/s3/, charts/s3-* (through scripts) and reviews/. Do not edit content/home.md. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Change chart text only through the section's scripts. At the same time, another analyst is editing section 7 (content/s7.md, analysis/s7/, charts/s7-*) and a design builder is working in a separate git worktree under .worktrees/design. Do not touch those, app/, content/home.md, or the gravity files. Do not run git commands that change state (no checkout, reset, stash or commit).
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables, loops, brace expansion like `{a,b}`, `cd ... &&` chains, `$` in commands, or writing to /tmp). Run Python as `.venv/bin/python <repo-relative script>`, not by absolute path. Use the Read tool to read files instead of cat. Put multi-step logic in a script under reviews/fix/scratch/F-20261129-3/.
+
+## Section brief (WORKFLOW.md, T2.3 Openness and trade patterns)
+Inputs: macro_trade.csv, trade_sen_hs6.parquet, trade_sen_partner_year.csv, trade_peers_totals.csv, config/product_groups.csv, trade_sen_baci_vs_wdi.csv, trade_sen_comtrade_preview.csv, trade_sen_fuels_hs27.csv. Outputs: charts/s3-*, analysis/s3/. Openness vs peers and SSA from WDI (G1.5). Goods and services balances separately. Export and import structure by broad group (BACI). Top partners and HHI vs peers. Footnote the BACI vs WDI import gap as a data-quality point.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 3.3 Export and import structure by product: s3-export-structure, s3-import-structure, s3-top-exports, s3-top-imports, s3-fuel-export-share, s3-structure-2025-comtrade, s3-composition-shift-table, s3-baci-vs-wdi
+- 3.4 Major trading partners: s3-export-partners, s3-import-partners, s3-partner-shares, s3-export-destinations-blocs, s3-baci-vs-wdi
+- 3.6 20-year evolution: toward/away from manufacturing, services, commodities?: s3-composition-shift-table, s3-commodity-shift, s3-services-share, s3-fuel-export-share, s3-fuel-exports-comtrade, s3-structure-2025-comtrade
+
+## DECISIONS.md items that apply
+- G1.5 Trade totals: WDI for openness and the trade balance. BACI for product mix, partners, RCA and gravity. Senegal series start in 2003. Footnote the BACI vs WDI import gap (31-56%, mostly partner over-reporting) as a data-quality point.
+- D15 Keep Mali as a peer, with the caveat on its 2003 and 2024 BACI figures.
+- D11 No internal ids in chart or page text.
+
+## Wave 1 source reports
+reviews/wave1/T1.3.md and reviews/wave1/T1.4.md if they exist (trade data pulls, BACI and WDI). Use `ls reviews/wave1` to find the trade data report if the names differ.
+
+Keep a progress file at reviews/fix/F-20261129-3.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-3.md. When finished, reply with a short summary: which option you chose for (a) and the re-derived numbers, the sentence added for (b), what the home page uses, every file changed, the check results, and anything outside your scope the orchestrator must handle.
+```
+
+### 2026-11-29 13:38 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261129-4 section 7 fix | session 093ff2cd-9da8-4d4b-91ac-ce3925680558
+
+```text
+You are running queue task F-20261129-4 (attempt 1) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sun Nov 29 2026.
+
+## Task: Section 7: '3 agreements in force' vs not yet trading under the AfCFTA
+Workflow ref: reviews/ai-checks/D-AUDIT.md (first entry) and reviews/design/audit.md, the part headed "Content issues found while auditing" (first bullet). Read those first.
+
+Summary: content/s7.md (around line 35, section 7.2) says "Senegal trades under 3 agreements in force", counting the AfCFTA as the third. A few lines later (around line 43) it says Senegal "does not yet trade under AfCFTA preferences (pending clearance)", and 7.3 says the same. A claim checker would read this as a contradiction. The approved fallback (the WTO lists Senegal as a party) supports "is a party to 3 agreements in force". The 7.2 row of analysis/s7/takeaways.md has the same loose sentence.
+
+Done when:
+content/s7.md 7.2 no longer says Senegal 'trades under 3 agreements in force' while 7.2 and 7.3 say it does not yet trade under AfCFTA preferences. It says Senegal is party to 3 agreements in force and trades under the preferences of the two West African ones so far (or equivalent plain wording that matches the pending-clearance AfCFTA status). Any chart takeaway or note, takeaways.md row or home page reference built by analysis/s7 with the same 'trades under' count is fixed through the s7 scripts. analysis/s7/run_all.py byte-identical twice, analysis/s7/check_numbers.py 0 failed, check_content.py s7 and check_cited_numbers.py s7 show no new flags, find_internal_ids.py clean, validator passes.
+
+How to work:
+1. Before editing, save hashes or a snapshot of every charts/s7-*.json and analysis/s7/takeaways.md under reviews/fix/scratch/F-20261129-4/.
+2. Search the whole repo text (content/, analysis/s7/, charts/s7-*, analysis/*/takeaways.md, app/src/lib/pages.ts) for "trades under", "3 agreements", "three agreements" and similar wording. Find which lines are written by an analysis/s7 script (for example write_text.py or agreements.py) and which are hand-written in content/s7.md. Fix script-built text through the script, then rerun.
+3. Check the wording against the source facts: the "2 West African ones" must really be WAEMU and ECOWAS as listed in s7-agreements, and the AfCFTA status must keep its G1.9 pending clearance note. Keep the number 3. Do not invent a date or status. If "trades under the preferences" of WAEMU and ECOWAS is not what the sources say (for example if ETLS preferences are described differently on the page), use the page's own wording for those two.
+4. Confirm against the snapshot that only text moved, never a number.
+
+Task notes (from the queue): Added Nov 29 12:33 by the orchestrator (T5.4 fix round 3, the last round). Wording only, no number changes (the 3 stays). Edit only content/s7.md, analysis/s7/, charts/s7-* (through scripts) and reviews/. Do not edit content/home.md: if home (or any page outside section 7) has the same wording, report the exact file, line and wording in the progress file for the orchestrator. Keep G1.9 pending clearance notes. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. At the same time, another analyst is editing section 3 (content/s3.md, analysis/s3/, charts/s3-*) and a design builder is working in a separate git worktree under .worktrees/design. Do not touch those, app/, or the gravity files. Do not run git commands that change state (no checkout, reset, stash or commit).
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables, loops, brace expansion like `{a,b}`, `cd ... &&` chains, `$` in commands, or writing to /tmp). Run Python as `.venv/bin/python <repo-relative script>`, not by absolute path. Use the Read tool to read files instead of cat. Put multi-step logic in a script under reviews/fix/scratch/F-20261129-4/.
+
+## Section brief (WORKFLOW.md, T2.8 Trade policy)
+Trade policy tables: WTO membership and tariffs, PTAs with partner, year in force and scope, regional bloc and stage of integration, NTMs, BITs, SEZ regime, recent restrictions. Inputs include policy_agreements.csv, policy_blocs.csv, research/policy-brief.md and research/policy-sources.md. Official texts are for dates and legal status only and pending clearance (G1.9), with the BCEAO chronology as the approved fallback for the ECOWAS exits.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 7.2 PTAs: partner, year in force, scope (goods / services / investment): s7-agreements (pending G1.9), s7-market-access
+- 7.3 Regional bloc and stage of integration (FTA, CU, common market): s7-integration-stages and s7-bloc-members (pending G1.9), s7-cet-bands
+
+## DECISIONS.md items that apply
+- G1.9 Official texts (ECOWAS, AU and AfCFTA Secretariat, USTR and the Federal Register, Senegal's Journal officiel via FAOLEX) for dates and legal status only, pending Ramondo. Until cleared, every fact from these carries pending_clearance and has an approved fallback where one exists.
+- D11 No internal ids in chart or page text.
+- D17(c) Leave Guinea-Bissau's suspension off the section 7 page until Ramondo answers G1.9. D17(d) "of these 15" in the AfCFTA sentence stays.
+- CLAUDE.md: any date or fact about bloc membership changes or agreements must be verified from an approved source before use.
+
+## Wave 1 source reports
+reviews/wave1/T1.5.md (policy and national data) and reviews/wave1/T1.7.md (trade policy research brief). Also reviews/fix/F-20261129-1.md (the last s7 fix, finished today, for context on how run_all.py and the checks are run).
+
+Keep a progress file at reviews/fix/F-20261129-4.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-4.md. When finished, reply with a short summary: the old and new wording, every file changed, the check results, and any matching wording outside your scope the orchestrator must handle.
+```

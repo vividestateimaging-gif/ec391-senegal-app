@@ -25,4 +25,7 @@ app/dist/
 .DS_Store
 
 prompt-log/hook-errors.log
+
+# Design track worktree (D-BUILD). Never committed on main, never shipped.
+.worktrees/
 .vercel
