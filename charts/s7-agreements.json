@@ -219,8 +219,23 @@
  },
  "sources": [
   {
-   "name": "DESTA, Design of Trade Agreements database, v2.3 (Sept 2025) (treaty list and content coding)",
-   "url": "https://www.designoftradeagreements.org/downloads/",
+   "name": "DESTA, Design of Trade Agreements database, v2.3 (Sept 2025), list of treaties",
+   "url": "https://www.designoftradeagreements.org/media/filer_public/5e/11/5e11943b-8871-4e8b-bcb2-8188aa83969c/desta_list_of_treaties_02_03.csv",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "DESTA, Design of Trade Agreements database, v2.3 (Sept 2025), depth indices",
+   "url": "https://www.designoftradeagreements.org/media/filer_public/0c/64/0c64ec71-5728-409f-91d8-64c324bf4400/desta_indices_version_02_03.csv",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "DESTA, Design of Trade Agreements database, v2.3 (Sept 2025), content coding",
+   "url": "https://www.designoftradeagreements.org/media/filer_public/53/af/53af422c-29b0-48f9-bf1c-3537f5c028d4/desta_version_02_03.csv",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "DESTA, Design of Trade Agreements database, v2.3 (Sept 2025), explanatory notes on the indices",
+   "url": "https://www.designoftradeagreements.org/media/filer_public/bd/45/bd45e689-0b6b-451c-bfc4-064305541d1e/explanatory_notes_indices_final.pdf",
    "retrieved": "2026-11-07"
   },
   {

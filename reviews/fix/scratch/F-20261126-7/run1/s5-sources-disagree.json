@@ -1,0 +1,117 @@
+{
+  "id": "s5-sources-disagree",
+  "section": "5",
+  "title": "The sources disagree on Senegal's position: four readings in 2015 and the latest OECD-based readings",
+  "type": "table",
+  "units": "percent of gross exports, index from -1 to 1",
+  "data": {
+    "columns": [
+      "Source (method)",
+      "Input-output table",
+      "Year",
+      "Backward or pure backward, % of exports",
+      "Forward or pure forward, % of exports",
+      "Total participation or GVC-related trade, % of exports",
+      "Forwardness (-1 to 1)",
+      "Verdict",
+      "Source exports as % of WDI exports"
+    ],
+    "rows": [
+      [
+        "OECD TiVA 2025 (FVA and DVX shares)",
+        "OECD ICIO",
+        2015,
+        20.0,
+        16.5,
+        36.5,
+        "-",
+        "backward above forward: leans downstream",
+        80.2
+      ],
+      [
+        "UNCTAD-Eora (FVA and DVX shares)",
+        "Eora26",
+        2015,
+        11.8,
+        32.0,
+        43.8,
+        "-",
+        "forward above backward: leans upstream",
+        50.4
+      ],
+      [
+        "World Bank GVC (Borin-Mancini)",
+        "OECD ICIO",
+        2015,
+        15.4,
+        11.9,
+        29.8,
+        -0.12,
+        "forwardness below 0: leans downstream",
+        76.0
+      ],
+      [
+        "World Bank GVC (Borin-Mancini)",
+        "Eora26",
+        2015,
+        7.6,
+        22.8,
+        32.8,
+        0.46,
+        "forwardness above 0: leans upstream",
+        65.1
+      ],
+      [
+        "OECD TiVA 2025 (FVA and DVX shares)",
+        "OECD ICIO",
+        2022,
+        27.0,
+        18.5,
+        45.5,
+        "-",
+        "backward above forward: leans downstream",
+        88.9
+      ],
+      [
+        "World Bank GVC (Borin-Mancini)",
+        "OECD ICIO",
+        2022,
+        19.6,
+        13.9,
+        37.2,
+        -0.15,
+        "forwardness below 0: leans downstream",
+        84.1
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "OECD TiVA 2025 edition, principal indicators (shares): EXGR_FVA backward and FEXGR_DVA forward shares, total economy",
+      "url": "https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/EXGR_DVA+EXGR_FVA+FEXGR_DVA.._T.W..A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "UNCTAD-Eora GVC database (2018 update): DVA, FVA, DVX and GVC participation by country, 1990-2018",
+      "url": "https://worldmrio.com/unctadgvc/Database_GVC_2018update_rev0323.csv",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "World Bank GVC database on WITS (Borin, Mancini and Taglioni, WDR 2020 method): GVC-related trade by exporter, sector, year and source table",
+      "url": "https://wits.worldbank.org/data/public/gvc_trade.zip",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "World Bank WDI, NE.EXP.GNFS.CD (exports of goods and services, current US$), used to test each source's export totals",
+      "url": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;NGA;CMR;COD;AGO;STP;ZAF/indicator/NE.EXP.GNFS.CD?format=json&date=1990:2024&per_page=1000",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "2015 is the last year covered by all four readings (Eora's table estimates stop there). Backward/forward (TiVA, Eora) and pure backward/pure forward (World Bank) are different formulas, so compare rows within one method. The FVA/DVX family (TiVA, UNCTAD-Eora) and the World Bank's Borin-Mancini family (pure backward, pure forward, two-sided) use different formulas, so values are compared only within one family. World Bank forwardness = (pure forward minus pure backward) / GVC-related trade, from -1 to 1. Above 0 leans upstream (the country sells inputs that others process and re-export), below 0 leans downstream (the country assembles or processes imported inputs). The world value is 0 by construction. 'Source exports as % of WDI' = the source's gross exports over WDI exports of goods and services: a low value means the source misses much of the country's trade. The World Bank's OECD-table export total for Senegal is 94.6% of TiVA's own in 2022 (94.8% in 2015), a second small gap to keep in mind. The OECD-based readings are the main ones on this site, and Senegal is never called upstream from Eora alone.",
+  "takeaway": "Total participation differs by 7.3 points across sources (36.5% in TiVA, 43.8% in Eora, 2015), but the split flips: the OECD-based readings put backward above forward (20.0% vs 16.5%, forwardness -0.12), so Senegal leans downstream, while the Eora-based readings put forward above backward (11.8% vs 32.0%, forwardness 0.46), which would say upstream. Eora covers only 50.4% of Senegal's WDI exports against 80.2% for TiVA, so we trust the OECD reading.",
+  "rubric_rows": [
+    "5.3",
+    "G6"
+  ],
+  "script": "analysis/s5/sources.py"
+}

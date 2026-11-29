@@ -197,7 +197,30 @@
    "GBR",
    "FRA"
   ],
-  "china_volume_pct_bceao": 65.0
+  "china_volume_pct_bceao": 65.0,
+  "bceao_volume_shares": [
+   [
+    "CHN",
+    65.0
+   ],
+   [
+    "ITA",
+    16.2
+   ],
+   [
+    "NLD",
+    9.0
+   ],
+   [
+    "ESP",
+    8.3
+   ]
+  ],
+  "second_by_volume": {
+   "iso3": "ITA",
+   "volume_pct_bceao": 16.2,
+   "value_pct_baci": 3.525
+  }
  },
  "fish_dest": {
   "top": [

@@ -13,6 +13,8 @@ Writes:
 The World Bank (WITS) GVC files are built by wits_gvc_trade_aggregate.py.
 
 Units: values in current USD million. Shares in percent (0 to 100).
+Every float column in the four files is written with 4 decimals, so a value shown
+with 1 or 2 decimals on the site is rounded once, from the clean value, at the display step.
 """
 from pathlib import Path
 import json
@@ -313,7 +315,10 @@ def main():
     print(f"wrote gvc_tiva_forward_by_foreign_industry.csv: {len(fw)} rows")
 
     xc = build_crosscheck(cy)
-    xc.to_csv(CLEAN / "gvc_export_crosscheck.csv", index=False, float_format="%.2f")
+    # Four decimals, like the three files above, so the analysis rounds once at the display step.
+    # The Wave 1 setting of two decimals made the analysis round twice: Senegal's 2001 Eora ratio
+    # of 68.354 was stored as 68.35 and shown as 68.3 (changed 2026-11-28).
+    xc.to_csv(CLEAN / "gvc_export_crosscheck.csv", index=False, float_format="%.4f")
     print(f"wrote gvc_export_crosscheck.csv: {len(xc)} rows")
 
 

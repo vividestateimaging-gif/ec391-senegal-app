@@ -870,3 +870,27 @@
   - inbox/design-track.md arrived mid-round (21:52). It asks to be added at the start of the next round, so it stays in inbox/.
   - Blocked by the permission guard: one shell loop reading three progress files (used Read instead). Agents saw absolute .venv/bin/python paths denied and used relative paths. Nothing lost. Prompt-log hook reported no errors.
   - Next round: process design-track.md, then F-20261126-7, -8, -9.
+    - **F-20261126-5 (gravity):** The Mauritania sentence now cites the WTO's 2017 list and gives no withdrawal date. A second date typed from memory, "withdrew in 2000", turned up in a data file and is gone too. The long sample paragraph now appears once. The 8.2% GDP effect is now stated with the exact formula. The p-value is printed as 0.1354. No coefficient changed.
+    - **F-20261126-6 (section 4):** A new chart tests the Heckscher-Ohlin labour gap. It compares clothing and footwear RCA against 2018 logistics ranks for Senegal, its peers, Bangladesh and Viet Nam. Senegal ranks 121 of 208. Côte d'Ivoire has good logistics but still no RCA, so the page says trade costs are "consistent with" the gap, not proof. The "World" labels now say whether they mean the aggregate or the median.
+    
+    **My checks:** all 144 chart files pass the validator, no internal ids turn up, and the app builds. Each agent changed only the files its task allowed. I added no new fix tasks. The agents logged 7 new AI-check candidates.
+    
+    **Your design note:** `inbox/design-track.md` arrived during the round. It asks to be added at the start of the next round, so I left it in `inbox/`. The next round adds it, then runs F-20261126-7, -8 and -9.
+    
+    **Needs you** (`queue/NEEDS-YOU.md` is rewritten):
+    1. **Write "Our take" on the AI-check candidates.** At about +2, it's still the biggest gain left.
+    2. **Redeploy** with `vercel deploy --prod --yes` once fix round 2 is done.
+    3. **Do the poppler step** for F-20261125-10.
+    4. **Decide on the Doing Business quote (new).** The quote is exact, but on the World Bank page it opens the sentence about pausing the report, not the one about stopping it. Say "reword the quote" or "leave it".
+    5. **Check the new section 4 chart on a phone** once it's deployed. Its legend names are long and may get cut off.
+    
+    The permission guard blocked one of my commands, a shell loop that read three files, so I used the Read tool instead. The agents had `.venv/bin/python` blocked when run by its full path and used the short path instead. Nothing was lost, and the prompt-log hook reported no errors.
+- 22:05 usage limit, sleeping 30 min
+- 22:35 round 1 started
+- 22:55 round (orchestrator log). Inbox: design-track.md (Cayden, Nov 28 21:52) applied. Added D-AUDIT (app-builder, opus, after every F-20261126-* task), D-BUILD (app-builder, opus, after D-AUDIT, design branch in .worktrees/design, preview deploy only) and D-MERGE (human, after D-BUILD). Note moved to inbox/processed/. No running tasks to recover. Launched F-20261126-7, -8, -9 (attempt 1 each).
+  - F-20261126-7: done. Cause in the cleaner: build_gvc.py wrote gvc_export_crosscheck.csv at 2 decimals, sources.py rounded again. Now 4 decimals, clean file rebuilt, MANIFEST row by hand. Peak 68.4. 5 of 160 points fixed, 0 now differ from raw. Agent: byte-identical twice, check_content s5 clean, check_cited_numbers s5 205/0.
+  - F-20261126-8: done. DESTA file URLs read from MANIFEST. Tariff label "2025 tariffs weighted by 2024 imports" in 4 places. No number changed. One sentence past scope (peer years now "(2024 imports)"), put to Cayden. Agent: byte-identical twice, check_content s7 clean, check_cited_numbers s7 has 1 old flag (para 2.8 in a citation).
+  - F-20261126-9: done. Verdict first with limits. BACI value vs BCEAO volume buyers kept apart, BCEAO quote checked against the PDF via a new s9_case_timeline.csv row. Dutch disease naming sentence dropped (no approved source). Non-oil defined. Agent: byte-identical twice, check_content s9 clean, check_cited_numbers s9 545/0.
+  - Orchestrator checks: validator 144/144, find_internal_ids clean, npm run build passes (prebuild syncs app chart copies), no em dashes or semicolons added, changes only in each task's allowed paths plus pipeline-written data rows.
+  - No new fix tasks. 7 AI-check candidates this round (1 from -7, 2 from -8, 4 from -9). Blocked by the permission guard: one inline Python heredoc (queue update), re-run from reviews/fix/scratch/orchestrator/. Prompt-log hook reported no errors.
+  - Next round: F-20261126-10, -11, -12. Then T5.1 to T5.3 and D-AUDIT become ready.

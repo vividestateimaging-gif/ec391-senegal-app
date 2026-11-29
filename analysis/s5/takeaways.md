@@ -27,7 +27,7 @@ Rendered by `analysis/s5/write_text.py` from `analysis/s5/results/*.json`. Every
 
 ## Caveats carried on the charts
 - The sources disagree (the box on the page, s5-sources-disagree): OECD-based tables say downstream, Eora-based tables say upstream. Total participation differs by 7.3 points (36.5% vs 43.8% in 2015) but the split flips. We follow the OECD reading and never call Senegal upstream from Eora alone.
-- Eora warning: its export base is 43.5 to 68.3% of WDI exports for Senegal, 26.8 to 48.1% for Ghana and 15.6 to 27.6% for Mali (1990 to 2015), against 78.2 to 90.1% for Senegal in TiVA. Eora's 2016 to 2017 values are provisional and 2018 is a nowcast, so they are not charted.
+- Eora warning: its export base is 43.5 to 68.4% of WDI exports for Senegal, 26.8 to 48.1% for Ghana and 15.6 to 27.6% for Mali (1990 to 2015), against 78.2 to 90.1% for Senegal in TiVA. Eora's 2016 to 2017 values are provisional and 2018 is a nowcast, so they are not charted.
 - No GVC source reaches the oil and gas years: TiVA ends in 2022, Eora's table estimates end in 2015, and first oil from Sangomar came in June 2024. Nothing here shows the effect of oil on Senegal's value-chain position.
 - TiVA's forward measure by industry is split by the foreign exporting industry, not Senegal's own, so sector upstreamness comes from the World Bank file only. The FVA/DVX family and the World Bank's Borin-Mancini family are never mixed in one chart without saying so.
 - The World Bank's OECD-table export total for Senegal is 94.6% of TiVA's own in 2022. BACI is used only for product-mix cross-checks, with trade totals from WDI.

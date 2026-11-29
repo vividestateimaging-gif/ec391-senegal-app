@@ -189,16 +189,18 @@
    "lower_is_better": true,
    "scope": "all",
    "measure": "mfn_applied_trade_weighted_avg",
-   "sen_year": 2024,
-   "years": {
-    "2023": 10,
-    "2024": 101
-   },
+   "sen_year": 2025,
    "peers": {
     "SEN": 9.2,
     "CIV": 8.3,
     "GHA": 10.0,
     "MLI": 10.4
+   },
+   "import_year": 2024,
+   "year_label": "2025 tariffs weighted by 2024 imports",
+   "import_years": {
+    "2023": 10,
+    "2024": 101
    }
   },
   "peaks": {
@@ -313,11 +315,23 @@
    "tw": 10.4
   }
  },
- "tw_years": {
+ "tw_tariff_years": {
+  "SEN": 2025,
+  "CIV": 2025,
+  "GHA": 2025,
+  "MLI": 2025
+ },
+ "tw_import_years": {
   "SEN": 2024,
   "CIV": 2024,
   "GHA": 2023,
   "MLI": 2023
+ },
+ "tw_labels": {
+  "SEN": "2025 tariffs weighted by 2024 imports",
+  "CIV": "2025 tariffs weighted by 2024 imports",
+  "GHA": "2025 tariffs weighted by 2023 imports",
+  "MLI": "2025 tariffs weighted by 2023 imports"
  },
  "ssa_median": {
   "all": 12.0,

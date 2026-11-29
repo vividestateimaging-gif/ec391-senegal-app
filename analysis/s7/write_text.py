@@ -81,7 +81,8 @@ row71 = (f"**Senegal has been a WTO member since {c.iso_date(T['wto']['member_si
          f"Senegal binds every line at no more than {pct(bd['max'], 0)}, so the common tariff's top band breaks its WTO "
          f"ceiling on {pct(ab['ag'])} of agricultural and {pct(ab['nonag'])} of non-agricultural subheadings "
          f"({BF['bound_range']['values']['lines']} tariff lines in the WTO's last review). Weighted by what it imports, "
-         f"the tariff is {pct(rtw['value'])} ({ranks(rtw)}). Detail: {tk('s7-tariff-peers')} {tk('s7-bound-applied')}")
+         f"the tariff is {pct(rtw['value'])} ({rtw['year_label']}), which ranks {ranks(rtw)}. "
+         f"Detail: {tk('s7-tariff-peers')} {tk('s7-bound-applied')}")
 charts71 = "s7-tariff-ranks, s7-tariff-peers, s7-bound-applied, s7-cet-bands"
 
 # ---------------------------------------------------------------- 7.2
@@ -165,7 +166,7 @@ rank_lines = []
 for key, d in T["ranks"].items():
     tie = ("No other economy has exactly this value." if d["global_tie"] == 1 else
            f"{d['global_tie']} economies share this exact value worldwide, {d['regional_tie']} in the region.")
-    rank_lines.append(f"- {d['label']}, {d['sen_year'] or 'WTO schedule'}: Senegal {pct(d['value'])}. "
+    rank_lines.append(f"- {d['label']}, {d.get('year_label') or d['sen_year'] or 'WTO schedule'}: Senegal {pct(d['value'])}. "
                       f"{d['global']} of {d['global_n']} worldwide, {d['regional']} of {d['regional_n']} in Sub-Saharan "
                       f"Africa (1 = {d['meaning']}). {tie}")
 

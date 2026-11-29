@@ -1,0 +1,261 @@
+{
+  "id": "s5-wb-sectors-table",
+  "section": "5",
+  "title": "Most GVC-integrated sectors of Senegal, 2022 (World Bank GVC database, OECD tables)",
+  "type": "table",
+  "units": "USD million (current), percent of sector exports, index from -1 to 1",
+  "data": {
+    "columns": [
+      "Sector (World Bank, OECD tables, 2022)",
+      "Share of Senegal's exports, %",
+      "GVC-related trade, USD million",
+      "GVC-related trade, % of sector exports",
+      "Pure backward, %",
+      "Pure forward, %",
+      "Two-sided, %",
+      "Forwardness (-1 to 1)",
+      "Leans"
+    ],
+    "rows": [
+      [
+        "Manufacture of coke and refined petroleum products",
+        11.0,
+        430.0,
+        62.7,
+        50.8,
+        5.0,
+        6.8,
+        -0.73,
+        "downstream"
+      ],
+      [
+        "Manufacture of chemicals and chemical products",
+        14.9,
+        366.0,
+        39.4,
+        17.3,
+        17.1,
+        4.9,
+        0.0,
+        "in the middle"
+      ],
+      [
+        "Manufacture of food products, beverages and tobacco products",
+        17.1,
+        266.0,
+        24.9,
+        18.8,
+        4.9,
+        1.2,
+        -0.56,
+        "downstream"
+      ],
+      [
+        "Mining of metal ores",
+        5.9,
+        253.0,
+        68.4,
+        4.3,
+        56.4,
+        7.6,
+        0.76,
+        "upstream"
+      ],
+      [
+        "Professional, scientific and technical activities",
+        8.4,
+        203.0,
+        38.6,
+        16.6,
+        17.3,
+        4.7,
+        0.02,
+        "upstream"
+      ],
+      [
+        "Wholesale and retail trade",
+        9.8,
+        140.0,
+        22.8,
+        10.4,
+        11.0,
+        1.5,
+        0.03,
+        "upstream"
+      ],
+      [
+        "Agriculture and hunting",
+        4.1,
+        62.0,
+        24.3,
+        5.5,
+        17.5,
+        1.3,
+        0.5,
+        "upstream"
+      ],
+      [
+        "Land transport and transport via pipelines",
+        2.1,
+        58.0,
+        43.9,
+        22.6,
+        15.2,
+        6.1,
+        -0.17,
+        "downstream"
+      ],
+      [
+        "Manufacture of other non-metallic mineral products",
+        2.2,
+        55.0,
+        40.7,
+        36.7,
+        2.5,
+        1.5,
+        -0.84,
+        "downstream"
+      ],
+      [
+        "Telecommunications",
+        1.8,
+        54.0,
+        47.0,
+        32.0,
+        9.3,
+        5.6,
+        -0.48,
+        "downstream"
+      ],
+      [
+        "Manufacture of basic iron and steel",
+        2.8,
+        52.0,
+        29.9,
+        10.9,
+        16.5,
+        2.6,
+        0.19,
+        "upstream"
+      ],
+      [
+        "Warehousing and support activities for transportation",
+        1.6,
+        48.0,
+        48.4,
+        18.3,
+        22.3,
+        7.9,
+        0.08,
+        "upstream"
+      ],
+      [
+        "Manufacture of basic precious and other non-ferrous metals",
+        1.3,
+        46.0,
+        54.3,
+        11.3,
+        34.5,
+        8.5,
+        0.43,
+        "upstream"
+      ],
+      [
+        "Other mining and quarrying",
+        1.8,
+        36.0,
+        31.8,
+        7.6,
+        21.8,
+        2.4,
+        0.45,
+        "upstream"
+      ],
+      [
+        "Manufacture of textiles, wearing apparel, leather and related products",
+        2.8,
+        31.0,
+        17.9,
+        13.3,
+        3.9,
+        0.6,
+        -0.52,
+        "downstream"
+      ],
+      [
+        "Accommodation and food service activities",
+        2.1,
+        25.0,
+        19.0,
+        18.8,
+        0.2,
+        0.1,
+        -0.97,
+        "downstream"
+      ],
+      [
+        "Manufacture of furniture",
+        1.3,
+        24.0,
+        29.7,
+        12.8,
+        14.3,
+        2.6,
+        0.05,
+        "upstream"
+      ],
+      [
+        "Administrative and support service activities",
+        1.2,
+        21.0,
+        27.7,
+        11.1,
+        14.4,
+        2.2,
+        0.12,
+        "upstream"
+      ],
+      [
+        "Financial and insurance activities",
+        1.1,
+        21.0,
+        30.0,
+        14.1,
+        13.2,
+        2.7,
+        -0.03,
+        "downstream"
+      ],
+      [
+        "Whole economy",
+        100.0,
+        2321.0,
+        37.2,
+        19.6,
+        13.9,
+        3.6,
+        -0.15,
+        "downstream"
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "World Bank GVC database on WITS (Borin, Mancini and Taglioni, WDR 2020 method): GVC-related trade by exporter, sector, year and source table",
+      "url": "https://wits.worldbank.org/data/public/gvc_trade.zip",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "World Bank GVC database user guide (definitions of pure backward, pure forward, two-sided and forwardness)",
+      "url": "https://wits.worldbank.org/docs/gvc-data-usage-guide.pdf",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "GVC-related trade = exports that cross at least two borders (Borin and Mancini method, WDR 2020). Pure backward = made with imported inputs and sold to the final buyer. Pure forward = purely domestic value added that the buyer processes and exports again. Two-sided = made with imported inputs and re-exported by the buyer. World Bank forwardness = (pure forward minus pure backward) / GVC-related trade, from -1 to 1. Above 0 leans upstream (the country sells inputs that others process and re-export), below 0 leans downstream (the country assembles or processes imported inputs). The world value is 0 by construction. 'Leans' reads the index at two decimals: above 0 upstream, below 0 downstream, and 0.00 in the middle. Sectors with at least 1.0% of Senegal's exports, ordered by GVC-related trade in USD. The World Bank's export total for Senegal on these tables runs below TiVA's own (see s5-sources-disagree). The FVA/DVX family (TiVA, UNCTAD-Eora) and the World Bank's Borin-Mancini family (pure backward, pure forward, two-sided) use different formulas, so values are compared only within one family.",
+  "takeaway": "By value, Senegal's most GVC-integrated sectors in 2022 are manufacture of coke and refined petroleum products (USD 430 million of GVC-related trade, 62.7% of its exports), manufacture of chemicals and chemical products (USD 366 million, 39.4%) and manufacture of food products, beverages and tobacco products (USD 266 million, 24.9%), together 45.8% of Senegal's GVC-related trade. As a share of the sector's own exports the most integrated are mining of metal ores (68.4%) and manufacture of coke and refined petroleum products (62.7%). Economy-wide, 37.2% of exports are GVC-related.",
+  "rubric_rows": [
+    "5.4",
+    "5.3"
+  ],
+  "script": "analysis/s5/sectors.py"
+}

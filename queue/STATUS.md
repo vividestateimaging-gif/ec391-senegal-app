@@ -1,11 +1,8 @@
-# Queue status (2026-11-28 22:04)
+# Queue status (2026-11-28 22:54)
 
-Done: 56 of 79
+Done: 59 of 82
 
 ## Ready to run
-- F-20261126-7: Section 5: Eora export coverage rounded twice (68.3 should be 68.4)
-- F-20261126-8: Section 7: DESTA file URLs, weighted tariff year label
-- F-20261126-9: Section 9: verdict first, crude buyers wording, Dutch disease citation, non-oil definition
 - F-20261126-10: Section 6: open the FDI page with inflows, not the 26-row exclusion list
 - F-20261126-11: App: wide tables clipped at 1440 px
 - F-20261126-12: Section 4: read HS4 names from data/clean/hs_names.csv, not a typed dictionary
@@ -30,7 +27,7 @@ Done: 56 of 79
 - T7: Build the submission bundle (needs T6.5)
 - T7-UPLOAD: Upload to Blackboard (needs T7)
 - F-20261125-11: After the blocs builder rerun: s7 and s9 rebuild, MANIFEST row (needs F-20261125-10)
-
-## Unprocessed inbox notes
-- design-track.md: will be processed next round
+- D-AUDIT: Design audit: top 10 changes ranked by reader and grade impact (needs F-20261126-1, F-20261126-2, F-20261126-3, F-20261126-4, F-20261126-5, F-20261126-6, F-20261126-7, F-20261126-8, F-20261126-9, F-20261126-10, F-20261126-11, F-20261126-12)
+- D-BUILD: Design build on the design branch, preview deploy (needs D-AUDIT)
+- D-MERGE: Cayden approves the design (then merge design into main) (needs D-BUILD)
 

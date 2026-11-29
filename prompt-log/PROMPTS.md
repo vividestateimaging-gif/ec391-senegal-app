@@ -6644,3 +6644,165 @@ reviews/wave1/T1.2.md (trade flow data) and reviews/wave1/T1.1.md (macro, govern
 
 Keep a progress file at reviews/fix/F-20261126-6.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-6.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
 ```
+
+### 2026-11-28 22:35 | Cayden Khullar | human prompt | session a31033d3-5b20-4462-80ce-c1a198d45de7
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-28 22:36 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261126-7 s5 rounding | session a31033d3-5b20-4462-80ce-c1a198d45de7
+
+```text
+You are running queue task F-20261126-7 (attempt 1) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sat Nov 28 2026.
+
+## Task: Section 5: Eora export coverage rounded twice (68.3 should be 68.4)
+Workflow ref: reviews/verify-report.md (mismatch, section 5). Read that item first.
+
+Done when:
+Every s5 value is rounded once, from the unrounded value, at the display step: Senegal's Eora export coverage peak reads 68.4 (raw 68.354) in content/s5.md, analysis/s5/takeaways.md and s5-export-coverage, and the 5 of 160 s5-export-coverage points that moved by 0.1 now match the raw values. Any other s5 chart that rounds a pre-rounded clean value is fixed the same way. analysis/s5/run_all.py byte-identical twice, `python3 scripts/check_content.py s5` and `python3 scripts/check_cited_numbers.py s5` pass, `python3 scripts/find_internal_ids.py` clean, `python3 scripts/validate_charts.py` passes.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2). T5.1: the clean file keeps 2 decimals, then the chart rounds again. Fix in the analysis step (read more precision or recompute from raw), not by typing the value. If the clean file must change, its cleaner changes too and its manifest row is updated (edit only that row by hand, never run a whole-manifest writer). Edit only analysis/s5/, charts/s5-*.json (through the scripts), content/s5.md (only the changed number), the s5 cleaner and its data/clean file and manifest row if needed, and reviews/. Another agent is editing analysis/s7 and another analysis/s9 at the same time, so stay in your paths.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Use simple standalone commands (no shell variables, no loops, no `for`, no `cd ... &&` chains, no writing to /tmp, no `$` in commands, no inline heredocs). Run Python as `.venv/bin/python <repo-relative script>`, not by absolute path. Use the Read tool to read files instead of cat. Keep scratch files and one-off scripts under reviews/fix/scratch/F-20261126-7/.
+
+## Section brief (WORKFLOW.md T2.6)
+- TiVA 2025 as main for SEN and CIV (G1.2): backward vs forward participation 1995-2022.
+- Participation vs the 8 TiVA Sub-Saharan economies ("of 8").
+- Top sectors by export share and foreign content.
+- World Bank sector "forwardness".
+- Eora for GHA and MLI with a warning.
+- The "sources disagree" box.
+- State that no GVC data reaches the oil years.
+
+## Your RUBRIC-CHECKLIST.md rows
+- 5.1 Value-added vs gross exports: size of foreign content: s5-value-added-vs-gross, s5-foreign-content-share, s5-sectors-foreign-content, s5-sectors-table, s5-rank-table, analysis/s5/takeaways.md
+- 5.2 GVC participation: backward + forward: s5-participation-sen-civ, s5-ssa-participation, s5-rank-table, s5-eora-peers, s5-eora-peers-split, s5-eora-gap-check, s5-export-coverage
+- 5.3 Upstream or downstream? s5-forwardness-country, s5-forwardness-sectors, s5-forward-foreign-industries, s5-participation-sen-civ, s5-sources-disagree, s5-wb-sectors-table
+- 5.4 Most GVC-integrated sectors: s5-sectors-table, s5-sectors-foreign-content, s5-forwardness-sectors, s5-wb-sectors-table
+
+## DECISIONS.md items that apply
+- G1.2 Value chains: OECD TiVA 2025 is the main source for SEN and CIV (1995-2022). UNCTAD-Eora for GHA, MLI and the 1990s, always with a warning. Keep the "sources disagree" box. Never call Senegal "upstream" from Eora alone. Regional ranks in TiVA are "of 8 Sub-Saharan economies".
+- D11 No internal ids in chart or page text.
+- D16 Manifest rows exist for the six data/clean/gvc_* files.
+
+## Wave 1 source report
+reviews/wave1/T1.3.md (global value chain data).
+
+Keep a progress file at reviews/fix/F-20261126-7.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-7.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-28 22:37 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261126-8 s7 DESTA URLs, tariff year | session a31033d3-5b20-4462-80ce-c1a198d45de7
+
+```text
+You are running queue task F-20261126-8 (attempt 1) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sat Nov 28 2026.
+
+## Task: Section 7: DESTA file URLs, weighted tariff year label
+Workflow ref: reviews/verify-report.md (s7 link) and reviews/claims-report.md (caveat 4). Read those items first.
+
+Done when:
+(a) s7-agreements and s7-integration-stages cite the DESTA file URLs held in data/MANIFEST.csv, not the downloads landing page.
+(b) The trade-weighted tariff of 9.2% is labelled so it matches the WTO tariff profile, either '2025' or '2025 tariffs weighted by 2024 imports', the same way in content/s7.md 7.1, analysis/s7/takeaways.md, s7-tariff-ranks and s7-tariff-peers.
+No number changes. analysis/s7/run_all.py byte-identical twice, `python3 scripts/check_content.py s7` and `python3 scripts/check_cited_numbers.py s7` pass, `python3 scripts/find_internal_ids.py` clean, `python3 scripts/validate_charts.py` passes.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2). WTO profile row: 'Trade weighted average 2025 9.2 12.7 8.3', import row 'Imports in billion US$ 2024 10.6'. Confirm both rows against the saved WTO file in data/raw before labelling. D17(c) still applies: no Guinea-Bissau suspension. F-20261125-11 (waiting on Cayden) also rebuilds s7 later, so leave data/clean/policy_case_facts.csv alone. Edit only analysis/s7/, charts/s7-*.json (through the scripts), content/s7.md (only the tariff year sentence) and reviews/. Another agent is editing analysis/s5 and another analysis/s9 at the same time, so stay in your paths.
+
+## Rules for every analyst
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files. Never type a number.
+- Write code in analysis/<section>/, chart files in charts/, and answers in analysis/<section>/takeaways.md.
+- Ranks are global AND Sub-Saharan Africa (from regions.csv, read with keep_default_na=False), always "of N", 1 = best.
+- Every country series carries iso3.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/<task>.md.
+- The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Use simple standalone commands (no shell variables, no loops, no `for`, no `cd ... &&` chains, no writing to /tmp, no `$` in commands, no inline heredocs). Run Python as `.venv/bin/python <repo-relative script>`, not by absolute path. Use the Read tool to read files instead of cat. Keep scratch files and one-off scripts under reviews/fix/scratch/F-20261126-8/.
+
+## Section brief (WORKFLOW.md T2.8)
+- MFN applied average 12.0% vs peers (common ECOWAS tariff), bound vs applied, peaks above the 30% binding.
+- Agreements table with year in force and scope.
+- Integration stage of each bloc: WAEMU customs union plus monetary union, ECOWAS customs union (common tariff since 2015), AfCFTA free trade area.
+- NTMs (2012, flagged old). Investment treaties from data/clean/policy_bits.csv. SEZs (2017 law). Restrictions and controversies.
+- Official-text facts carry pending_clearance (G1.9).
+
+## Your RUBRIC-CHECKLIST.md rows
+- 7.1 WTO membership, average MFN applied tariff, peak tariffs: s7-tariff-peers, s7-tariff-ranks, s7-bound-applied, s7-cet-bands, s7-market-access, analysis/s7/takeaways.md
+- 7.2 PTAs: partner, year in force, scope: s7-agreements (pending G1.9), s7-market-access
+- 7.3 Regional bloc and stage of integration: s7-integration-stages and s7-bloc-members (pending G1.9), s7-cet-bands
+- (7.4 to 7.7 are not touched by this task.)
+
+## DECISIONS.md items that apply
+- G1.9 Official texts (ECOWAS, AU, AfCFTA Secretariat, USTR, Federal Register, Journal officiel via FAOLEX) for dates and legal status only, pending Ramondo. Facts resting on them carry pending_clearance. The WTO is an approved source.
+- D11 No internal ids in chart or page text.
+- D17(c) Leave Guinea-Bissau's suspension off the section 7 page until Ramondo answers G1.9. D17(d) "of these 15" in the AfCFTA sentence stays.
+- Also settled: Burkina Faso, Mali and Niger left ECOWAS on 29 Jan 2025 (BCEAO) and stay in WAEMU.
+
+## Wave 1 source reports
+reviews/wave1/T1.5.md (policy and national data) and reviews/wave1/T1.7.md (trade policy research brief).
+
+Keep a progress file at reviews/fix/F-20261126-8.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-8.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```
+
+### 2026-11-28 22:37 | Claude (directed by Cayden Khullar) -> subagent `case-study-lead` (fable) | F-20261126-9 s9 verdict first | session a31033d3-5b20-4462-80ce-c1a198d45de7
+
+```text
+You are running queue task F-20261126-9 (attempt 1) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Today is Sat Nov 28 2026.
+
+## Task: Section 9: verdict first, crude buyers wording, Dutch disease citation, non-oil definition
+Workflow ref: reviews/grade-report.md (generalities and "Smaller items"), reviews/claims-report.md (failed item 2, caveat 5), reviews/verify-report.md (minor, non-oil). Read those items first.
+
+Done when:
+(a) The case study verdict (no Dutch disease visible yet, the live risk is fiscal, D5) is stated in the first paragraph of content/s9.md, with its data limits.
+(b) In 9.1 "Where the first crude went" the Netherlands and Spain shares are marked as BACI by value, and BCEAO's by-volume order is given correctly (China 65.0%, Italy 16.2%), each traced to its file.
+(c) The sentence on how Dutch disease got its name cites an approved source saved in data/raw, or is dropped.
+(d) "Non-oil exports" (total minus HS 2709 to 2711) is defined in the page text where first used.
+No other number changes. analysis/s9/run_all.py byte-identical twice, `python3 scripts/check_content.py s9` and `python3 scripts/check_cited_numbers.py s9` pass, `python3 scripts/find_internal_ids.py` clean, `python3 scripts/validate_charts.py` passes.
+
+Task notes (from the queue): Added Nov 26 by the orchestrator (T5.4 fix round 2). Grader: the verdict "arrives 25,000 pixels down the page" (-1 with the 19-month caveat). G1.1, D2 and D5 apply. D2 currently names only debt and current account ratios on IMF, World Bank or BCEAO GDP. Do not widen it, that is Cayden's call (NEEDS-YOU). Confirm China 65.0% and Italy 16.2% from the saved BCEAO file before writing them (never type a number from this prompt). Edit only analysis/s9/, charts/s9-*.json (through the scripts), content/s9.md and reviews/. Another agent is editing analysis/s5 and another analysis/s7 at the same time, so stay in your paths.
+
+## Rules
+- Read CLAUDE.md, DECISIONS.md, charts/SCHEMA.md, your rows in RUBRIC-CHECKLIST.md, and the Wave 1 report for your data.
+- Use only data/clean/ files (and saved data/raw files for quotes). Never type a number.
+- Code in analysis/s9/, chart files in charts/, answers in analysis/s9/takeaways.md.
+- Anything resting on a pending clearance gets "pending_clearance": ["G1.x"] in the chart file.
+- Candidate AI-CHECKS go to reviews/ai-checks/F-20261126-9.md. The validator must pass.
+- Run Python with .venv/bin/python (system python3 has no pandas). Plain-English text, short sentences, no em dashes or semicolons.
+- This session is unattended and cannot answer permission prompts. Use simple standalone commands (no shell variables, no loops, no `for`, no `cd ... &&` chains, no writing to /tmp, no `$` in commands, no inline heredocs). Run Python as `.venv/bin/python <repo-relative script>`, not by absolute path. Use the Read tool to read files instead of cat. Keep scratch files and one-off scripts under reviews/fix/scratch/F-20261126-9/.
+- Approved sources only (SOURCES.md). If the Dutch disease naming sentence has no approved saved source, drop it rather than add a new source.
+
+## Section brief (WORKFLOW.md T2.9)
+- Oil arrival (exports by product 2019-2025, destinations, and a month-by-month ramp-up from ANSD).
+- Real exchange rate vs inflation gap with the euro area (the peg twist).
+- Non-oil vs headline growth. Debt and fiscal context. Current account swing. What to watch.
+- Frame: "early evidence and the risks to watch" (G1.1).
+
+## Your RUBRIC-CHECKLIST.md rows
+- 9.1 One policy, shock or episode distinctive to Senegal: s9-timeline, s9-export-mix, s9-oil-destinations, s9-monthly-ramp, s9-debt, s9-current-account, analysis/s9/takeaways.md
+- 9.2 Argued with our own data, limits stated: 13 s9 charts (s9-export-mix, s9-monthly-ramp, s9-monthly-tonnes, s9-rer-under-peg, s9-inflation-gap, s9-waemu-inflation, s9-growth-split, s9-sector-shares, s9-debt, s9-fiscal-balance, s9-current-account, s9-oil-destinations, s9-what-to-watch). 10 limits stated in analysis/s9/takeaways.md
+
+## DECISIONS.md items that apply
+- G1.1 Case study = oil and gas under the CFA peg, "Senegal's oil arrived into a peg and a debt crisis: early evidence and the risks to watch." Limits: 19 months of production in the annual data (June 2024 to December 2025) and 28 months in ANSD's monthly data to September 2026, as computed.
+- D2 Section 9 debt and current account ratios keep the IMF, World Bank or BCEAO GDP, an exception to G1.3, footnoted on every chart. Do not widen.
+- D3 Keep both the World Bank "already at capacity" quote and ANSD's 2026 crude tonnes, side by side.
+- D4 Production months are the computed counts (19 annual, 28 monthly).
+- D5 Verdict accepted as written: no Dutch disease visible yet, the live risk is fiscal.
+- D6 ANSD late-2025 totals: the June 2026 re-posting.
+- D11 No internal ids in chart or page text.
+- G1.5 BACI for product mix and partners.
+
+## Wave 1 source reports
+reviews/wave1/T1.8.md (case study scoping) and reviews/wave1/T1.5.md (policy and national data, BCEAO).
+
+Keep a progress file at reviews/fix/F-20261126-9.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-9.md. When finished, reply with a short summary: what changed, the check results, and anything you could not do.
+```

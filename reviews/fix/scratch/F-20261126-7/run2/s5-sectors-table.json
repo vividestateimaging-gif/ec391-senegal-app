@@ -1,0 +1,131 @@
+{
+  "id": "s5-sectors-table",
+  "section": "5",
+  "title": "Senegal's top 10 export industries and their foreign content, 2022 (OECD TiVA)",
+  "type": "table",
+  "units": "percent of gross exports and USD million (current)",
+  "data": {
+    "columns": [
+      "Industry (TiVA code)",
+      "Share of Senegal's exports 2022, %",
+      "Share in 1995, %",
+      "Foreign content of the industry's exports 2022, %",
+      "Exports 2022, USD million",
+      "Domestic value added 2022, USD million"
+    ],
+    "rows": [
+      [
+        "Food, beverages and tobacco (C10T12)",
+        19.1,
+        12.8,
+        25.3,
+        1260.0,
+        941.0
+      ],
+      [
+        "Chemicals (C20)",
+        13.6,
+        8.2,
+        25.9,
+        895.0,
+        663.0
+      ],
+      [
+        "Wholesale and retail trade (G)",
+        9.4,
+        10.2,
+        16.6,
+        617.0,
+        514.0
+      ],
+      [
+        "Coke and refined petroleum (C19)",
+        9.3,
+        9.2,
+        68.2,
+        616.0,
+        196.0
+      ],
+      [
+        "Professional, scientific and technical services (M)",
+        7.6,
+        7.9,
+        23.7,
+        499.0,
+        381.0
+      ],
+      [
+        "Mining of metal ores (B07)",
+        6.0,
+        3.8,
+        14.2,
+        393.0,
+        337.0
+      ],
+      [
+        "Crop and animal production (A01)",
+        4.9,
+        5.1,
+        8.2,
+        322.0,
+        296.0
+      ],
+      [
+        "Textiles, apparel and leather (C13T15)",
+        2.9,
+        3.2,
+        16.1,
+        192.0,
+        161.0
+      ],
+      [
+        "Basic iron and steel (C241_2431)",
+        2.8,
+        1.0,
+        17.3,
+        184.0,
+        153.0
+      ],
+      [
+        "Telecommunications (J61)",
+        2.8,
+        8.8,
+        25.6,
+        181.0,
+        135.0
+      ],
+      [
+        "All industries (_T)",
+        100.0,
+        100.0,
+        27.0,
+        6593.0,
+        4813.0
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "OECD TiVA 2025 edition, principal indicators (levels) by industry, Sub-Saharan economies",
+      "url": "https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/EXGR+EXGR_DVA+EXGR_FVA.SEN+CIV+NGA+CMR+COD+AGO+STP+ZAF+F..W.USD.A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "OECD TiVA 2025 edition, principal indicators (shares) by industry, Sub-Saharan economies",
+      "url": "https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/EXGR_DVA+EXGR_FVA+FEXGR_DVA.SEN+CIV+NGA+CMR+COD+AGO+STP+ZAF+F..W..A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), goods exports by exporter, HS chapter and year",
+      "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "TiVA's 50 base industries, exporting industry of Senegal, partner World. Share of exports = the industry's gross exports over Senegal's total gross exports. Foreign content = the industry's foreign value added over its own gross exports (EXGR_FVA share). The top 10 industries cover 78.2% of exports. Cross-check of one surprise we found when reviewing the TiVA data: TiVA puts basic iron and steel at 2.8% of Senegal's exports, while CEPII BACI shows HS 72-73 iron and steel at 2.9% of goods exports in 2022, so the industry is real and the two sources agree in size (TiVA USD 184 million vs BACI USD 204 million). The FVA/DVX family (TiVA, UNCTAD-Eora) and the World Bank's Borin-Mancini family (pure backward, pure forward, two-sided) use different formulas, so values are compared only within one family.",
+  "takeaway": "Senegal's three largest export industries in 2022 are food, beverages and tobacco (19.1% of exports, 25.3% foreign content), chemicals (13.6%, 25.9% foreign) and wholesale and retail trade (9.4%, 16.6% foreign). Among industries with at least 1.0% of exports, foreign content is highest in coke and refined petroleum (68.2%) and lowest in crop and animal production (8.2%), against 27.0% for the whole economy.",
+  "rubric_rows": [
+    "5.4",
+    "5.1"
+  ],
+  "script": "analysis/s5/sectors.py"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "s5-sectors-foreign-content",
+  "section": "5",
+  "title": "Export share and foreign content of Senegal's top 10 export industries, 2022 (OECD TiVA)",
+  "type": "bar",
+  "x_label": "Exporting industry (TiVA)",
+  "y_label": "Percent",
+  "units": "percent (of Senegal's exports, and of the industry's own exports)",
+  "data": {
+    "series": [
+      {
+        "name": "Share of Senegal's gross exports, %",
+        "x": [
+          "Food, beverages and tobacco",
+          "Chemicals",
+          "Wholesale and retail trade",
+          "Coke and refined petroleum",
+          "Professional, scientific and technical services",
+          "Mining of metal ores",
+          "Crop and animal production",
+          "Textiles, apparel and leather",
+          "Basic iron and steel",
+          "Telecommunications"
+        ],
+        "y": [
+          19.1,
+          13.6,
+          9.4,
+          9.3,
+          7.6,
+          6.0,
+          4.9,
+          2.9,
+          2.8,
+          2.8
+        ],
+        "iso3": "SEN"
+      },
+      {
+        "name": "Foreign value added, % of the industry's exports",
+        "x": [
+          "Food, beverages and tobacco",
+          "Chemicals",
+          "Wholesale and retail trade",
+          "Coke and refined petroleum",
+          "Professional, scientific and technical services",
+          "Mining of metal ores",
+          "Crop and animal production",
+          "Textiles, apparel and leather",
+          "Basic iron and steel",
+          "Telecommunications"
+        ],
+        "y": [
+          25.3,
+          25.9,
+          16.6,
+          68.2,
+          23.7,
+          14.2,
+          8.2,
+          16.1,
+          17.3,
+          25.6
+        ],
+        "iso3": "SEN"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "OECD TiVA 2025 edition, principal indicators (levels) by industry, Sub-Saharan economies",
+      "url": "https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/EXGR+EXGR_DVA+EXGR_FVA.SEN+CIV+NGA+CMR+COD+AGO+STP+ZAF+F..W.USD.A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "OECD TiVA 2025 edition, principal indicators (shares) by industry, Sub-Saharan economies",
+      "url": "https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/EXGR_DVA+EXGR_FVA+FEXGR_DVA.SEN+CIV+NGA+CMR+COD+AGO+STP+ZAF+F..W..A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Industries ordered by their share of Senegal's gross exports in 2022. The two bars have different denominators: the first is the industry's share of all Senegalese exports, the second is the foreign share inside that industry's own exports. Economy-wide foreign content is 27.0%. A refinery that imports crude and exports fuel shows high foreign content, a mine that digs and ships ore shows low foreign content.",
+  "takeaway": "Foreign content varies widely across Senegal's big export industries: 68.2% in coke and refined petroleum but 8.2% in crop and animal production. The largest industry, food, beverages and tobacco, has 25.3% foreign content, close to the economy-wide 27.0%.",
+  "rubric_rows": [
+    "5.4",
+    "5.1"
+  ],
+  "script": "analysis/s5/sectors.py"
+}

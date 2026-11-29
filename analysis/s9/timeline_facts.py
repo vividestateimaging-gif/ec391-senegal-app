@@ -91,6 +91,15 @@ FACTS = [
      "data/raw/bceao/t18_BCEAO_BdP_PEG_Senegal_2024.pdf", 25,
      "les projets Sangomar et GTA ont généré près de 864 milliards de francs CFA",
      "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Box 3 (printed p.8)"),
+    # Crude destinations by volume (fix round 2, claims-report caveat 5: the page mixed BACI shares by value with BCEAO's
+    # China share by volume, and BCEAO's own order puts Italy second). Printed p.13 (PDF page 30), the sentence between
+    # Graphique 13 and Graphique 14. The event text names no figure: oil_arrival.py parses the four shares from this quote
+    # and checks China's against T1.5's row crude_exports_2024_china_share, so no share is typed anywhere.
+    ("crude_2024_volume_shares", "2024", "BCEAO gives the destinations of 2024 crude exports by volume: China first, then Italy, Netherlands and Spain", "", "",
+     "data/raw/bceao/t18_BCEAO_BdP_PEG_Senegal_2024.pdf", 30,
+     "les exportations de pétrole brut sont majoritairement destinées à la Chine, qui absorbe 65,0% du volume exporté, "
+     "suivie de l'Italie (16,2%), des Pays-Bas (9,0%) et de l'Espagne (8,3%)",
+     "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (printed p.13, the text above Graphique 14)"),
     ("law_2022_revenue", "2022", "Hydrocarbon revenue law: a fiscal rule excluding resource revenue, a stabilization fund and an intergenerational fund", "", "",
      "data/raw/imf/country-reports/CR23-250_2023-07_senegal_program-request.pdf", 54,
      "In 2022, the law on the management of hydrocarbons created a new fiscal framework",
@@ -231,7 +240,8 @@ def append_manifest(n_rows: int) -> None:
               "derived by analysis/s9/timeline_facts.py from IMF, BCEAO and World Bank raw files already listed in this manifest",
               "(local)", RETRIEVED, str(n_rows),
               "T2.9. Dated facts for the case study timeline (discoveries, owners and partners, laws, IMF program, first oil, audit, "
-              "debt revision, World Bank outlook), each with a quote that the script checks against the saved raw file before writing.",
+              "debt revision, crude export destinations by volume, World Bank outlook), each with a quote that the script checks "
+              "against the saved raw file before writing.",
               "T2.9"]
     line = ",".join('"' + f.replace('"', '""') + '"' if ("," in f or '"' in f) else f for f in fields)
     mpath = c.ROOT / "data" / "MANIFEST.csv"

@@ -5,6 +5,7 @@ Run: .venv/bin/python analysis/s9/oil_arrival.py
 """
 from __future__ import annotations
 
+import re
 import sys
 import pathlib
 
@@ -14,6 +15,29 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import common as c  # noqa: E402
 
 SCRIPT = "analysis/s9/oil_arrival.py"
+
+# BCEAO's sentence on 2024 crude destinations names the buyers in French. Mapped to ISO3 so the display names come from the
+# same list as the BACI bars (common.names()). The order is the order BCEAO lists them, checked below.
+BCEAO_FR = {"Chine": "CHN", "Italie": "ITA", "Pays-Bas": "NLD", "Espagne": "ESP"}
+SHARE_IN_QUOTE = re.compile(r"(Chine|Italie|Pays-Bas|Espagne)\D*?(\d{1,2},\d)%")
+
+
+def bceao_volume_shares() -> tuple[list[tuple[str, float]], str]:
+    """BCEAO's 2024 crude export shares by volume, in BCEAO's order, parsed from the quote that timeline_facts.py checked
+    against the saved report (event crude_2024_volume_shares, printed p.13). Nothing is typed here: the quote gives the
+    figures, they must fall in descending order, and China's must equal T1.5's row crude_exports_2024_china_share
+    (fix round 2, claims-report caveat 5)."""
+    q = c.timeline_field("crude_2024_volume_shares", "quote")
+    found = SHARE_IN_QUOTE.findall(q)
+    if [n for n, _ in found] != list(BCEAO_FR):
+        raise ValueError(f"the BCEAO quote names {found}, expected {list(BCEAO_FR)} in that order")
+    shares = [(BCEAO_FR[n], float(v.replace(",", "."))) for n, v in found]
+    if any(a[1] < b[1] for a, b in zip(shares, shares[1:])):
+        raise ValueError(f"BCEAO's volume shares are not in descending order: {shares}")
+    china = float(c.case_fact("crude_exports_2024_china_share")["value"])
+    if shares[0][1] != china:
+        raise ValueError(f"China's volume share differs between the quote ({shares[0][1]}) and policy_case_facts.csv ({china})")
+    return shares, q
 BACI_YEARS = list(range(2019, 2025))
 CT_YEAR = 2025
 G_CRUDE, G_GAS, G_REF, G_OTHF, G_FISH, G_GOLD, G_REST = (
@@ -143,8 +167,9 @@ def main() -> None:
     takeaway = (f"Crude oil and gas were {f(baci_shares[pre]['crude_gas_pct'])}% of Senegal's exports in {pre} and "
                 f"{f(baci_shares[oil]['crude_gas_pct'])}% in {oil} on BACI, and {f(ct_shares[full]['crude_gas_pct'])}% in "
                 f"{full} on Senegal's own report, when total exports reached {f(ct_shares[full]['total_bn'], 1)} billion US dollars. "
-                f"Non-oil exports did not shrink: on Senegal's report they were {f(ct_shares[pre]['nonoil_bn'], 1)} billion in "
-                f"{pre}, {f(ct_shares[oil]['nonoil_bn'], 1)} billion in {oil} and {f(ct_shares[full]['nonoil_bn'], 1)} billion in {full}.")
+                f"Non-oil exports, meaning total exports minus HS 2709, 2710 and 2711, did not shrink: on Senegal's report they were "
+                f"{f(ct_shares[pre]['nonoil_bn'], 1)} billion in {pre}, {f(ct_shares[oil]['nonoil_bn'], 1)} billion in {oil} and "
+                f"{f(ct_shares[full]['nonoil_bn'], 1)} billion in {full}.")
     c.write_chart({
         "id": "s9-export-mix",
         "title": f"Oil arrives in the export mix: Senegal's goods exports by product, {BACI_YEARS[0]}-{CT_YEAR}",
@@ -196,20 +221,30 @@ def main() -> None:
     x_fi = [names.get(i, i) for i, _, _ in fish_top] + ["All others"]
     y_fi = [v for _, v, _ in fish_top] + [fish_total - sum(v for _, v, _ in fish_top)]
 
-    china_vol = c.case_fact("crude_exports_2024_china_share")
+    # BCEAO counts volume, BACI counts value, and their orders differ (BCEAO puts Italy second). The note and takeaway keep
+    # the two apart and give BCEAO's full order, with the second buyer by volume looked up in BACI by value.
+    vol, vol_quote = bceao_volume_shares()
+    vol_named = [(names.get(i, i), s) for i, s in vol]
+    second_iso = vol[1][0]
+    if second_iso not in set(cr["iso3"]):
+        raise ValueError(f"{second_iso} is second by volume in BCEAO's report but not a BACI crude partner, rewrite the note")
+    second_value_pct = float(cr.loc[cr["iso3"] == second_iso, "share"].sum())
     top3 = [(names.get(i, i), s) for i, s in zip(cr["iso3"].head(3), cr["share"].head(3))]
     note_d = (f"Both panels are CEPII BACI {c.OIL_YEAR} exports from Senegal in million current US dollars, FOB, partner-reconciled. "
               f"Crude oil is HS 2709, fish is HS chapter 03. Partners below 0.5% of crude are grouped in All others. "
               f"BACI's crude total for {c.OIL_YEAR} is {f(crude_total, 0)} million US dollars across {crude_shares['n_partners']} partners. "
               f"By value, {f(crude_shares['china_pct'])}% went to China, {f(crude_shares['europe_pct'])}% to Europe "
               f"({c.names_list([names.get(i, i) for i in crude_shares['europe_partners'][:6]])}) and {f(crude_shares['usa_pct'])}% to the United States. "
-              f"BCEAO's balance of payments report gives China {f(float(china_vol['value']))}% of {c.OIL_YEAR} crude by volume (quote: "
-              f"'{china_vol['quote']}'). Fish went mostly to Sub-Saharan Africa ({f(fish_ssa_pct)}% of {f(fish_total, 0)} million) "
+              f"BCEAO's balance of payments report counts volume, not value, and gives a different order for {c.OIL_YEAR} crude: "
+              f"{c.names_list([f'{n} {f(s)}%' for n, s in vol_named])} (quote: '{vol_quote}'). {names.get(second_iso, second_iso)}, "
+              f"second by volume in BCEAO's report, is {f(second_value_pct)}% of crude by value in BACI, so the two sources do not agree "
+              f"on the partner detail and both are shown. Fish went mostly to Sub-Saharan Africa ({f(fish_ssa_pct)}% of {f(fish_total, 0)} million) "
               f"and Europe ({f(fish_eu_pct)}%). No partner detail exists yet for 2025 crude in the approved files (the keyless "
               f"Comtrade preview gives totals only, and BACI 2025 arrives in 2027).")
     take_d = (f"Senegal's first crude went far: {f(crude_shares['china_pct'])}% to China, {f(crude_shares['europe_pct'])}% to Europe and "
-              f"{f(crude_shares['ssa_pct'])}% to Sub-Saharan Africa in {c.OIL_YEAR}. After China the largest buyers were "
-              f"{c.names_list([f'{n} ({f(s)}%)' for n, s in top3[1:]])}. Fish, the largest non-oil export, splits between Europe "
+              f"{f(crude_shares['ssa_pct'])}% to Sub-Saharan Africa in {c.OIL_YEAR}, by value on BACI. On BACI by value, after China the "
+              f"largest buyers were {c.names_list([f'{n} ({f(s)}%)' for n, s in top3[1:]])}. BCEAO counts volume and gives a different "
+              f"order: {c.names_list([f'{n} {f(s)}%' for n, s in vol_named])}. Fish, the largest non-oil export, splits between Europe "
               f"({f(fish_eu_pct)}%) and Sub-Saharan Africa ({f(fish_ssa_pct)}%), and its single largest buyer is next door, "
               f"{names.get(fish_top[0][0], fish_top[0][0])} ({f(fish_top[0][2])}%). A homogeneous good shipped by tanker goes where the "
               f"price is, so distance matters less for crude than for the goods in our gravity section.")
@@ -226,8 +261,9 @@ def main() -> None:
             {"name": f"Fish (HS 03), {c.OIL_YEAR}", "iso3": c.FOCUS, "x": x_fi, "y": y_fi},
         ]},
         "sources": [c.src_baci(), c.src_regions(),
-                    c.src_from_rows(c.case_facts()[c.case_facts()["fact_id"] == "crude_exports_2024_china_share"],
-                                    "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (crude export volume shares, printed p.13)")],
+                    c.source("data/raw/bceao/t18_BCEAO_BdP_PEG_Senegal_2024.pdf",
+                             "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (crude export shares by volume, "
+                             "printed p.13, PDF page 30, quote checked by script against the saved file)")],
         "note": note_d,
         "takeaway": take_d,
         "rubric_rows": ["9.1", "9.2"],
@@ -237,7 +273,9 @@ def main() -> None:
     c.write_facts("oil_arrival", {
         "baci_years": BACI_YEARS, "ct_year": CT_YEAR, "baci": baci_shares, "comtrade": ct_shares, "gas_hs6": gas6_info,
         "crude_dest": {"top": [(str(i), float(v), float(s)) for i, v, s in zip(cr["iso3"], cr["m_usd"], cr["share"])][:8],
-                       **crude_shares, "china_volume_pct_bceao": float(china_vol["value"])},
+                       **crude_shares, "china_volume_pct_bceao": float(vol[0][1]),
+                       "bceao_volume_shares": [(str(i), float(s)) for i, s in vol],
+                       "second_by_volume": {"iso3": second_iso, "volume_pct_bceao": float(vol[1][1]), "value_pct_baci": second_value_pct}},
         "fish_dest": {"top": fish_top, "ssa_pct": fish_ssa_pct, "europe_pct": fish_eu_pct, "total_m_usd": fish_total},
     })
     print("s9-export-mix, s9-oil-destinations written")

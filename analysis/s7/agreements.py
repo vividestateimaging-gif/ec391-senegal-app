@@ -11,6 +11,7 @@ Run: .venv/bin/python analysis/s7/agreements.py   (after brief_facts.py and tari
 from __future__ import annotations
 
 import re
+from urllib.parse import urlparse
 
 import pandas as pd
 
@@ -35,8 +36,21 @@ bits = c.load("policy_bits.csv", dtype=str)
 desta_url, wto_url = [u.strip() for u in ag["source_url"].iloc[0].split(";")]
 ag_date = ag["retrieved"].iloc[0]
 DESTA_V = re.search(r"DESTA (v[\d.]+ \([^)]+\))", ag["source"].iloc[0]).group(1)
-SRC_DESTA = {"name": f"DESTA, Design of Trade Agreements database, {DESTA_V} (treaty list and content coding)",
-             "url": desta_url, "retrieved": ag_date}
+# The clean file's DESTA URL is the downloads page of the DESTA site, not a file (reviews/verify-report.md, SRC-2). So the
+# charts cite the file URLs in data/MANIFEST.csv, one source per DESTA file behind policy_agreements.csv
+# (scripts/t15_policy/clean_agreements.py): the list of treaties (members and years), the depth indices (depth and its
+# flags), the content coding (agreement type and the derived AfCFTA depth) and the explanatory notes (the depth rule the
+# s7-agreements note describes). Each must be on the clean file's host, with its retrieved date.
+DESTA_FILES = {"list": ("data/raw/desta/desta_list_of_treaties_02_03.csv", "list of treaties"),
+               "indices": ("data/raw/desta/desta_indices_version_02_03.csv", "depth indices"),
+               "coding": ("data/raw/desta/desta_version_02_03.csv", "content coding"),
+               "notes": ("data/raw/desta/explanatory_notes_indices_final.pdf", "explanatory notes on the indices")}
+SRC_DESTA = {k: c.manifest_source(path, f"DESTA, Design of Trade Agreements database, {DESTA_V}, {what}")
+             for k, (path, what) in DESTA_FILES.items()}
+for _k, _s in SRC_DESTA.items():
+    assert urlparse(_s["url"]).netloc == urlparse(desta_url).netloc, f"DESTA {_k}: manifest URL on another host {_s['url']}"
+    assert _s["url"].rstrip("/") != desta_url.rstrip("/"), f"DESTA {_k}: manifest URL is the downloads page, not a file"
+    assert _s["retrieved"] == ag_date, f"DESTA {_k}: manifest date {_s['retrieved']} differs from the clean file's {ag_date}"
 DEPTH_COLS = ["full_fta", "services", "investments", "standards", "procurement", "competition", "iprs"]
 N_DEPTH = len(DEPTH_COLS)
 SRC_RTA = {"name": "WTO Regional Trade Agreements database, full export", "url": wto_url, "retrieved": ag_date}
@@ -281,7 +295,8 @@ depth = {no: float(base.set_index("desta_number").loc[no, "depth_index"]) for no
 # The note calls AfCFTA's depth our own calculation. Stop if the clean file ever carries an official DESTA value.
 _afc_depth_src = str(base.set_index("desta_number").loc["988", "depth_index_source"])
 assert _afc_depth_src.startswith("DERIVED"), f"AfCFTA depth is no longer marked as derived: {_afc_depth_src}"
-sources = [SRC_DESTA, SRC_RTA, SRC_CHRONO, SRC_UMOA, SRC_UNCTAD, BS["W3"], BS["W5"], BS["W6"]]
+sources = [SRC_DESTA["list"], SRC_DESTA["indices"], SRC_DESTA["coding"], SRC_DESTA["notes"], SRC_RTA, SRC_CHRONO,
+           SRC_UMOA, SRC_UNCTAD, BS["W3"], BS["W5"], BS["W6"]]
 sources += [s for s in (SRC_AFCFTA_SEC, SRC_AU, SRC_AGOA_LAW, SRC_USTR) if c.G19_STATUS != "rejected"]
 c.write_chart({
     "id": CID,
@@ -352,7 +367,8 @@ stage_rows = [
      f"Being phased in. In force since {afc_in_force} (WTO)", "No, each member keeps its own external tariff",
      "No", "No", "Free trade area", "Party (WTO)" + (f". {afc_sen}" if afc_sen else "")],
 ]
-src_stage = [SRC_CHRONO, SRC_UMOA, SRC_ORIGIN, SRC_RTA, SRC_DESTA, SRC_UNCTAD, BS["W3"], BS["B1"]]
+# DESTA's only input here is the AfCFTA signatory count, from its list of treaties
+src_stage = [SRC_CHRONO, SRC_UMOA, SRC_ORIGIN, SRC_RTA, SRC_DESTA["list"], SRC_UNCTAD, BS["W3"], BS["B1"]]
 src_stage += [s for s in (SRC_AFCFTA_SEC, SRC_ECOWAS_CHAIR) if c.G19_STATUS != "rejected"]
 c.write_chart({
     "id": CID,

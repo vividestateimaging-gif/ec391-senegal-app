@@ -1319,9 +1319,9 @@
    "not_before": null,
    "workflow_ref": "reviews/verify-report.md (mismatch, section 5)",
    "done_when": "every s5 value is rounded once, from the unrounded value, at the display step: Senegal's Eora export coverage peak reads 68.4 (raw 68.354) in content/s5.md, analysis/s5/takeaways.md and s5-export-coverage, and the 5 of 160 s5-export-coverage points that moved by 0.1 now match the raw values. Any other s5 chart that rounds a pre-rounded clean value is fixed the same way. analysis/s5/run_all.py byte-identical twice, check_content.py s5 and check_cited_numbers.py s5 pass, find_internal_ids.py clean, validator passes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 26 by the orchestrator (T5.4 fix round 2). T5.1: the clean file keeps 2 decimals, then the chart rounds again. Fix in the analysis step (read more precision or recompute from raw), not by typing the value. If the clean file must change, its cleaner changes too and its manifest row is updated. Edit only analysis/s5/, charts/s5-*.json (through the scripts), content/s5.md (only the changed number), the s5 cleaner and its data/clean file and manifest row if needed, and reviews/. Keep a progress file at reviews/fix/F-20261126-7.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-7.md."
+   "status": "done",
+   "attempts": 1,
+   "notes": "DONE Nov 28 (attempt 1). Cause: scripts/t13_gvc/build_gvc.py wrote gvc_export_crosscheck.csv at 2 decimals, then sources.py rounded again. Cleaner now writes 4 decimals like its siblings, clean file rebuilt (514 rows), its MANIFEST row updated by hand. Senegal Eora peak now 68.4 in content/s5.md, takeaways and s5-export-coverage. The 5 of 160 points now match raw (0 of 160 differ). Other 15 s5 charts byte-identical. Agent: run_all byte-identical twice, check_content s5 clean, check_cited_numbers s5 205/0. Orchestrator: validator 144/144, find_internal_ids clean, app build passes (prebuild syncs the app copy). Nov 28 22:40 round: launched attempt 1. Added Nov 26 by the orchestrator (T5.4 fix round 2). T5.1: the clean file keeps 2 decimals, then the chart rounds again. Fix in the analysis step (read more precision or recompute from raw), not by typing the value. If the clean file must change, its cleaner changes too and its manifest row is updated. Edit only analysis/s5/, charts/s5-*.json (through the scripts), content/s5.md (only the changed number), the s5 cleaner and its data/clean file and manifest row if needed, and reviews/. Keep a progress file at reviews/fix/F-20261126-7.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-7.md."
   },
   {
    "id": "F-20261126-8",
@@ -1334,9 +1334,9 @@
    "not_before": null,
    "workflow_ref": "reviews/verify-report.md (s7 link) and reviews/claims-report.md (caveat 4)",
    "done_when": "(a) s7-agreements and s7-integration-stages cite the DESTA file URLs held in data/MANIFEST.csv, not the downloads landing page. (b) The trade-weighted tariff of 9.2% is labelled so it matches the WTO tariff profile, either '2025' or '2025 tariffs weighted by 2024 imports', the same way in content/s7.md 7.1, analysis/s7/takeaways.md, s7-tariff-ranks and s7-tariff-peers. No number changes. analysis/s7/run_all.py byte-identical twice, check_content.py s7 and check_cited_numbers.py s7 pass, find_internal_ids.py clean, validator passes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 26 by the orchestrator (T5.4 fix round 2). WTO profile row: 'Trade weighted average 2025 9.2 12.7 8.3', import row 'Imports in billion US$ 2024 10.6'. D17(c) still applies: no Guinea-Bissau suspension. F-20261125-11 (waiting on Cayden) also rebuilds s7 later, so leave policy_case_facts.csv alone. Edit only analysis/s7/, charts/s7-*.json (through the scripts), content/s7.md (only the tariff year sentence) and reviews/. Keep a progress file at reviews/fix/F-20261126-8.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-8.md."
+   "status": "done",
+   "attempts": 1,
+   "notes": "DONE Nov 28 (attempt 1). (a) agreements.py reads each DESTA file URL from data/MANIFEST.csv (build stops on the landing page). s7-agreements cites the treaty list, depth and coding files plus the DESTA notes PDF. s7-integration-stages cites the treaty list. (b) '2025 tariffs weighted by 2024 imports' in content/s7.md 7.1, takeaways, s7-tariff-ranks and s7-tariff-peers, checked against the saved WTO profiles. No number changed. Went one sentence past scope: peer years now read '(2024 imports)' etc. Clean DESTA files still hold the landing URL (no chart uses it). Agent: byte-identical twice, check_content s7 clean, check_cited_numbers s7 1 flag (pre-existing 'para 2.8' in a citation). Orchestrator: validator 144/144, find_internal_ids clean, app build passes. Nov 28 22:40 round: launched attempt 1. Added Nov 26 by the orchestrator (T5.4 fix round 2). WTO profile row: 'Trade weighted average 2025 9.2 12.7 8.3', import row 'Imports in billion US$ 2024 10.6'. D17(c) still applies: no Guinea-Bissau suspension. F-20261125-11 (waiting on Cayden) also rebuilds s7 later, so leave policy_case_facts.csv alone. Edit only analysis/s7/, charts/s7-*.json (through the scripts), content/s7.md (only the tariff year sentence) and reviews/. Keep a progress file at reviews/fix/F-20261126-8.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-8.md."
   },
   {
    "id": "F-20261126-9",
@@ -1349,9 +1349,9 @@
    "not_before": null,
    "workflow_ref": "reviews/grade-report.md (generalities and Smaller items), reviews/claims-report.md (failed item 2, caveat 5), reviews/verify-report.md (minor, non-oil)",
    "done_when": "(a) the case study verdict (no Dutch disease visible yet, the live risk is fiscal, D5) is stated in the first paragraph of content/s9.md, with its data limits. (b) In 9.1 'Where the first crude went' the Netherlands and Spain shares are marked as BACI by value, and BCEAO's by-volume order is given correctly (China 65.0%, Italy 16.2%), each traced to its file. (c) The sentence on how Dutch disease got its name cites an approved source saved in data/raw, or is dropped. (d) 'Non-oil exports' (total minus HS 2709 to 2711) is defined in the page text where first used. No other number changes. analysis/s9/run_all.py byte-identical twice, check_content.py s9 and check_cited_numbers.py s9 pass, find_internal_ids.py clean, validator passes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 26 by the orchestrator (T5.4 fix round 2). Grader: the verdict 'arrives 25,000 pixels down the page' (-1 with the 19-month caveat). G1.1, D2 and D5 apply. D2 currently names only debt and current account ratios on IMF, World Bank or BCEAO GDP. Do not widen it, that is Cayden's call (NEEDS-YOU). Edit only analysis/s9/, charts/s9-*.json (through the scripts), content/s9.md and reviews/. Keep a progress file at reviews/fix/F-20261126-9.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-9.md."
+   "status": "done",
+   "attempts": 1,
+   "notes": "DONE Nov 28 (attempt 1). (a) content/s9.md opens with the verdict (no Dutch disease visible after 19 months, the risk is fiscal) and its limits. (b) 9.1 keeps BACI by value (China 63.5%, Netherlands 9.4%, Spain 8.3%) apart from BCEAO by volume (China 65.0%, Italy 16.2%, Netherlands 9.0%, Spain 8.3%), quote verified against the BCEAO 2024 PDF p.30 via a new row in s9_case_timeline.csv (pipeline rewrites its MANIFEST row). (c) No approved saved source tells the naming story, so the sentence is dropped. (d) Non-oil exports defined at first use. Series untouched. Agent: byte-identical twice, check_content s9 clean, check_cited_numbers s9 545/0. Orchestrator: validator 144/144, find_internal_ids clean, app build passes. research/case-study-options.md 3.4 still has the uncited story (research file, left alone). Nov 28 22:40 round: launched attempt 1. Added Nov 26 by the orchestrator (T5.4 fix round 2). Grader: the verdict 'arrives 25,000 pixels down the page' (-1 with the 19-month caveat). G1.1, D2 and D5 apply. D2 currently names only debt and current account ratios on IMF, World Bank or BCEAO GDP. Do not widen it, that is Cayden's call (NEEDS-YOU). Edit only analysis/s9/, charts/s9-*.json (through the scripts), content/s9.md and reviews/. Keep a progress file at reviews/fix/F-20261126-9.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-9.md."
   },
   {
    "id": "F-20261126-10",
@@ -1397,6 +1397,68 @@
    "status": "todo",
    "attempts": 0,
    "notes": "Added Nov 26 by the orchestrator (T5.4 fix round 2), from F-20261126-4: s4-chapter-detail names its lead HS4 headings from a dictionary typed into analysis/s4/common.py, so s3 and s4 can name the same heading differently, and the names were never traced to a raw file. If F-20261126-6 (also s4) has not run yet, do not touch its new chart. Edit only analysis/s4/, charts/s4-*.json (through the scripts), content/s4.md (only sentences whose product names change) and reviews/. Do not edit analysis/s3/ or data/clean/hs_names.csv. Keep a progress file at reviews/fix/F-20261126-12.md. Log candidate AI-CHECKS in reviews/ai-checks/F-20261126-12.md."
+  },
+  {
+   "id": "D-AUDIT",
+   "title": "Design audit: top 10 changes ranked by reader and grade impact",
+   "wave": "design",
+   "kind": "agent",
+   "agent": "app-builder",
+   "model": "opus",
+   "depends_on": [
+    "F-20261126-1",
+    "F-20261126-2",
+    "F-20261126-3",
+    "F-20261126-4",
+    "F-20261126-5",
+    "F-20261126-6",
+    "F-20261126-7",
+    "F-20261126-8",
+    "F-20261126-9",
+    "F-20261126-10",
+    "F-20261126-11",
+    "F-20261126-12"
+   ],
+   "not_before": null,
+   "workflow_ref": "inbox/processed/design-track.md task 1",
+   "done_when": "reviews/design/audit.md lists the top 10 design changes ranked by reader impact and grade impact, each with what to change, which files and the risk, based on screenshots of every page at 1440x900 and 390x844 saved under reviews/design/. No file changes outside reviews/design/",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 28 22:40 from inbox/design-track.md (Cayden). Read-only audit. Goal: the site reads better, feels more intuitive and interactive and flows better, without changing any facts, numbers or rubric answers. The grader marked us down for readability and page length (sections 3, 7 and 9 could lose about a quarter). Starts only after fix round 2 (all F-20261126-* tasks) is done. Consider Cayden's ideas listed under D-BUILD in inbox/processed/design-track.md. Keep a progress file at reviews/design/D-AUDIT.md."
+  },
+  {
+   "id": "D-BUILD",
+   "title": "Design build on the design branch, preview deploy",
+   "wave": "design",
+   "kind": "agent",
+   "agent": "app-builder",
+   "model": "opus",
+   "depends_on": [
+    "D-AUDIT"
+   ],
+   "not_before": null,
+   "workflow_ref": "inbox/processed/design-track.md task 2",
+   "done_when": "The audit's top items are built on branch `design` in the worktree .worktrees/design (with .worktrees/ in .gitignore and .vercelignore), editing only app/. npm run build, the chart validator, the render test for every chart and check_content all pass. No em dashes or semicolons added to reader-facing text. No heavy new dependencies. A preview deploy from the worktree (vercel deploy --yes, never --prod) and its URL is at the top of queue/NEEDS-YOU.md with a short list of what changed",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 28 22:40 from inbox/design-track.md (Cayden). Never switch branches in the main checkout. Never edit content/, charts/, analysis/, data/ or config/. Ideas to consider: a Rubric map page linking each of Ramondo's numbered questions to where it is answered, a Key findings box per section built only from existing takeaways text, collapsible chart notes and sources, sticky section navigation with progress, takeaway-first chart cards, a home page that tells the story (oil boom, debt, case study), scroll-story feel on the case study if it fits, better phone layout, tap targets and tables. Keep a progress file at reviews/design/D-BUILD.md."
+  },
+  {
+   "id": "D-MERGE",
+   "title": "Cayden approves the design (then merge design into main)",
+   "wave": "design",
+   "kind": "human",
+   "agent": "cayden",
+   "model": "",
+   "depends_on": [
+    "D-BUILD"
+   ],
+   "not_before": null,
+   "workflow_ref": "inbox/processed/design-track.md task 3",
+   "done_when": "Cayden writes 'approve design' (or a list of changes) in inbox/. On approval the orchestrator merges `design` into main, runs all checks, and deploys to production at the next deploy",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 28 22:40 from inbox/design-track.md. P2-BUILD does not wait for the design track. If approved before T6.3 starts, merge first so the full recheck grades the new design. If no decision when T6.3 is ready, T6.3 runs without waiting."
   }
  ]
 }

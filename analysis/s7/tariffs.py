@@ -71,6 +71,25 @@ def year_of(iso: str, scope: str, measure: str) -> int:
     return int(one_per_economy(scope, measure).loc[iso, "year"])
 
 
+# The WTO's summary trade table has one year column, its "Trade year", so the clean file dates the trade-weighted
+# average by the year of its import weights. The country profiles print the same figure with the tariff year, on the
+# "Trade weighted average" line, and the import year on the "Imports in billion US$" line. Checked on 28 Nov 2026
+# against the saved profiles of Senegal, Cote d'Ivoire, Ghana and Mali (data/raw/wto_tariff_profiles/): the tariff year
+# printed is the simple average's year. So the label names both years, as the page's claim check asked.
+def tw_years_of(iso: str) -> tuple[int, int]:
+    """(tariff year, import-weight year) of one economy's trade-weighted MFN applied average."""
+    imp = year_of(iso, "all", "mfn_applied_trade_weighted_avg")
+    if imp != year_of(iso, "all", "imports_bn_usd"):
+        raise ValueError(f"{iso}: the trade-weighted average is no longer dated by its import year")
+    return year_of(iso, "all", "mfn_applied_simple_avg"), imp
+
+
+def tw_label(iso: str) -> str:
+    """Year label of the trade-weighted average, '<tariff year> tariffs weighted by <import year> imports'."""
+    tar, imp = tw_years_of(iso)
+    return f"{tar} tariffs weighted by {imp} imports"
+
+
 # ------------------------------------------------------------------ sources
 src_summary = c.clean_source(t[t["source"].str.contains("summary tariff tables")],
                              f"WTO, ITC and UNCTAD, {WTP}, summary tariff tables (all WTO members)")
@@ -129,6 +148,11 @@ for key, scope, measure, label, lower, meaning in RANKED:
         info["no_binding_isos"] = sorted(set(d.index) - set(bound.index))
         info["n_no_binding"] = len(info["no_binding_isos"])
         info["missing_ssa"] = sorted(c.ssa_isos() - set(d.index))
+    if key == "applied_tw":
+        # dated as the WTO profile dates it (the tariff year), with the import-weight year beside it (tw_years_of)
+        info["sen_year"], info["import_year"] = tw_years_of(c.FOCUS)
+        info["year_label"] = tw_label(c.FOCUS)
+        info["import_years"] = info.pop("years")
     ranks[key] = info
 
 ra = ranks["applied_all"]
@@ -159,8 +183,16 @@ for s, m, _ in cats:
     ssa_n.append(int(len(d)))
 series.append({"name": "Sub-Saharan Africa, median (our calculation)", "iso3": c.SSA_CODE,
                "x": [x for _, _, x in cats], "y": ssa_med})
-tw_years = {iso: year_of(iso, "all", "mfn_applied_trade_weighted_avg") for iso in PEERS}
 ap_year = year_of(c.FOCUS, "all", "mfn_applied_simple_avg")
+tw_tariff_years = {iso: tw_years_of(iso)[0] for iso in PEERS}
+tw_import_years = {iso: tw_years_of(iso)[1] for iso in PEERS}
+assert set(tw_tariff_years.values()) == {ap_year}, f"peers' weighted-average tariff years {tw_tariff_years} are not {ap_year}"
+_by_imp: dict[int, list[str]] = {}
+for iso in PEERS:  # Senegal first, so its group leads and its label reads as on the other charts and pages
+    _by_imp.setdefault(tw_import_years[iso], []).append(NAMES[iso])
+_imp_groups = list(_by_imp.items())
+tw_years_txt = (f"{tw_label(c.FOCUS)} for {c.names_list(_imp_groups[0][1])}"
+                + "".join(f", and by {y} imports for {c.names_list(n)}" for y, n in _imp_groups[1:]))
 tw = {iso: peer_vals[iso][3] for iso in PEERS}
 same_simple = all(peer_vals[i][:3] == peer_vals[c.FOCUS][:3] for i in PEERS)
 assert same_simple, "peers no longer share the same applied simple averages"
@@ -177,7 +209,8 @@ c.write_chart({
     "sources": [src_summary, src_trade, src_regions],
     "note": (f"MFN applied duties from the WTO {WTP}. Simple average = unweighted mean over HS "
              f"six-digit subheadings, {ap_year}. Trade-weighted average = HS six-digit averages weighted by import "
-             f"values, for {c.names_list([f'{NAMES[i]} {tw_years[i]}' for i in PEERS])}. Agricultural products follow "
+             f"values: {tw_years_txt}. The WTO's country profiles date it by the tariff year and give the import year "
+             f"on a separate line. Agricultural products follow "
              f"the WTO Agreement on Agriculture definition. Sub-Saharan Africa = median of the World Bank's Sub-Saharan "
              f"economies with a value ({ssa_n[0]} for simple averages, {ssa_n[3]} for the trade-weighted average), our "
              f"calculation, because the WTO publishes no regional figure. Rank: 1 = lowest simple average. Economies "
@@ -330,7 +363,7 @@ CID = "s7-tariff-ranks"
 rk_rows = []
 for key, *_ in RANKED:
     r = ranks[key]
-    yr = r["sen_year"] if r["sen_year"] else "WTO schedule (no year)"
+    yr = r.get("year_label") or (r["sen_year"] if r["sen_year"] else "WTO schedule (no year)")
     rk_rows.append([r["label"], str(yr), c.pct(r["value"]), c.of(r["global"], r["global_n"]),
                     c.of(r["regional"], r["regional_n"]),
                     f"{r['global_tie']} worldwide, {r['regional_tie']} in the region",
@@ -430,7 +463,8 @@ facts = {
     "off_cet_values": {i: float(appl.loc[i, "value"]) for i in off_cet},
     "off_cet_years": {i: int(appl.loc[i, "year"]) for i in off_cet},
     "peers": {iso: dict(zip(["all", "ag", "nonag", "tw"], peer_vals[iso])) for iso in PEERS},
-    "tw_years": tw_years,
+    "tw_tariff_years": tw_tariff_years, "tw_import_years": tw_import_years,
+    "tw_labels": {iso: tw_label(iso) for iso in PEERS},
     "ssa_median": dict(zip(["all", "ag", "nonag", "tw"], ssa_med)), "ssa_median_n": dict(zip(["all", "ag", "nonag", "tw"], ssa_n)),
     "bound": {"coverage": sen_cov, "max": sen_bound_max, "avg": val(c.FOCUS, "all", "bound_simple_avg"),
               "applied_max": sen_applied_max, "gap_avg": val(c.FOCUS, "all", "bound_simple_avg") - ra["value"]},
