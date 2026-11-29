@@ -402,7 +402,8 @@ async function desktop(browser) {
   check('link to #chart-<id> scrolls to the chart', top >= 0 && top < 200, top)
 
   await page.goto(`${BASE}/trade`)
-  await page.locator('.site-nav a', { hasText: 'FDI' }).click()
+  // Page links only: the active page also lists its parts in the navigation (design track, item 4).
+  await page.locator('.site-nav a.nav-page', { hasText: 'FDI' }).click()
   await page.waitForURL(`${BASE}/fdi`)
   await waitCharts(page, ['fixture-bar'])
   check('side navigation works without a reload', (await page.locator('h1').textContent()) === 'Foreign direct investment')
@@ -576,13 +577,23 @@ async function mobile(browser) {
   )
   await shot(page,{ path: path.join(SHOTS, 'phone-trade.png'), fullPage: true })
 
+  // The bar under the header names the part on screen and lists every part of the page (design track, item 4).
+  const tocCount = await page.locator('.page-toc a').count()
+  const barToggle = page.locator('.section-bar-toggle')
+  check('phone: the parts bar shows under the header on a section page', await barToggle.isVisible())
+  check('phone: the parts list starts closed', !(await page.locator('#section-bar-list').isVisible()))
+  await barToggle.click()
+  const barLinks = await page.locator('#section-bar-list a').count()
+  check('phone: the parts bar opens a list of every part of the page', (await page.locator('#section-bar-list').isVisible()) && barLinks === tocCount && barLinks > 1, `${barLinks} of ${tocCount}`)
+  await page.keyboard.press('Escape')
+  check('phone: Escape closes the parts list', !(await page.locator('#section-bar-list').isVisible()))
   const nav = page.locator('#site-nav')
   check('phone: menu is hidden until opened', !(await nav.isVisible()))
   await page.locator('.menu-toggle').click()
   check('phone: menu opens', await nav.isVisible())
   check('phone: menu button reports its state', (await page.locator('.menu-toggle').getAttribute('aria-expanded')) === 'true')
   await shot(page,{ path: path.join(SHOTS, 'phone-menu-open.png') })
-  await nav.locator('a', { hasText: 'Comparative advantage' }).click()
+  await nav.locator('a.nav-page', { hasText: 'Comparative advantage' }).click()
   await page.waitForURL(`${BASE}/comparative-advantage`)
   await waitCharts(page, ['mock-heatmap'])
   check('phone: menu closes after choosing a page', !(await nav.isVisible()))
@@ -1609,6 +1620,8 @@ async function realPages(browser) {
     await page.waitForTimeout(1500)
     const top = await page.evaluate(() => document.getElementById('limits')?.getBoundingClientRect().top ?? null)
     check('direct link to a section (/case-study#limits) scrolls to its heading', top !== null && top >= 0 && top < 200, top)
+    const current = await page.evaluate(() => document.querySelector('.nav-sections a[aria-current="location"]')?.textContent ?? null)
+    check('section navigation marks the part the page jumped to ("Limits")', current === 'Limits', current)
     check('direct link to a section: no console errors', errors.length === 0, errors.join(' || '))
     await context.close()
   }
