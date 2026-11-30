@@ -356,7 +356,19 @@ origin_pct = c.fmt(ORIGIN_2017["values"]["pct"], 0)
 origin_pct_treaty = c.fmt(ORIGIN_TREATY["values"]["pct"], 0)
 treaty_year = c.iso_date(str(pd.Timestamp(ORIGIN_TREATY["values"]["treaty_signed"]).date()))[-4:]
 origin_para = f"para {ORIGIN_2017['para']}"
-cu_date = c.iso_date(cf.loc["waemu_customs_union", "date_or_period"])
+# WAEMU's customs union date is credited to the WTO RTA database (Gate 3 fixes, reviews/verify-report.md F3): its entry
+# into force for RTA 97, which the WTO records as a customs union, read from the WTO columns of policy_agreements.csv so
+# the value comes from the source the note names. The BCEAO chronology gives the same date, in its 2000 row (PDF page 86,
+# printed page 83, checked in reviews/fix/F-20261129-9.md), and so do the clean fact row and config/peers.json. The
+# chronology's 1996 row gives the start first planned, 1 January 1998. Stop if any of the three dates differs.
+_waemu_rta = ag[ag["desta_number"] == "688"]
+assert len(_waemu_rta) == 1 and (_waemu_rta.iloc[0]["wto_rta_id"], _waemu_rta.iloc[0]["wto_type"]) == (97, "CU"), \
+    f"WAEMU is not RTA 97, a customs union, in policy_agreements.csv: {_waemu_rta[['wto_rta_id', 'wto_type']].values.tolist()}"
+cu_iso = str(_waemu_rta.iloc[0]["wto_in_force_goods"])
+assert cu_iso == cf.loc["waemu_customs_union", "date_or_period"] == bf["WAEMU"]["customs_union_in_force"], \
+    (f"WAEMU customs union date: WTO RTA database {cu_iso}, clean fact row (BCEAO chronology) "
+     f"{cf.loc['waemu_customs_union', 'date_or_period']}, config/peers.json {bf['WAEMU']['customs_union_in_force']}")
+cu_date = c.iso_date(cu_iso)
 peg = BF["peg"]["values"]
 cet_start = BF["cet_start"]["values"]["date"]
 free_mvt = bits[bits["short_title"].str.startswith("ECOWAS Protocol on Movement of Persons")].iloc[0]
@@ -373,7 +385,7 @@ stage_rows = [
      f"Yes, for goods that meet its rules of origin. Industrial goods made with inputs from outside the bloc must "
      f"change their four-digit tariff heading or have regional value added of at least {origin_pct}% of the "
      f"ex-factory price ({BS['W3']['year']} WTO review)",
-     f"Yes. Customs union since {cu_date}. Applies the ECOWAS common tariff since {cet_start}",
+     f"Yes. Customs union since {cu_date} (WTO). Applies the ECOWAS common tariff since {cet_start}",
      "Not yet. Goods still do not move freely, with informal taxes and road checkpoints (WTO review)",
      f"Yes. One currency, the CFA franc, fixed to the euro since {peg['date']}, and one central bank, the BCEAO",
      "Customs union plus monetary union", "Member"],
@@ -403,8 +415,9 @@ c.write_chart({
     "sources": src_stage,
     "note": ("The ladder runs from free trade area (no tariffs inside) to customs union (plus one external tariff), "
              "common market (plus free movement of workers and capital), economic union and monetary union (one "
-             "currency). WAEMU's customs union date and member list are from the BCEAO, the euro peg from the BCEAO's "
-             "history of the CFA franc. WAEMU's origin rule, the common tariff date and the single-market and "
+             "currency). WAEMU's customs union date is its entry into force in the WTO RTA database. Its member list "
+             "is from the BCEAO, and the euro peg from the BCEAO's history of the CFA franc. WAEMU's origin rule, the "
+             "common tariff date and the single-market and "
              f"single-currency points are from the {BS['W3']['short']} "
              f"({c.names_list([origin_para] + [c.para(BF[k]['cites'][0]) for k in ('cet_start', 'no_single_market', 'eco_planned')])}), "
              f"so they describe {BS['W3']['year']}. The WTO's factual presentation of the WAEMU treaty, signed in "

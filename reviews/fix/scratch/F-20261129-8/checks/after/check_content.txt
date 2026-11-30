@@ -1,0 +1,2 @@
+content/s6.md: no errors, 0 warnings
+content/home.md: no errors, 0 warnings

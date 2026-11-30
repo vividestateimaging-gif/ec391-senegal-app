@@ -56,12 +56,12 @@ def ratio_chart(measure: str) -> dict:
     pub = c.unctad_pct_published(measure)
     ssa = c.ssa_ratio(measure)
     sen = pct.loc[c.FOCUS]
-    # every economy and the regional aggregate: final years, then a separate preliminary 2025 series (G1.4)
-    series = c.split_prelim(NAMES[c.FOCUS], c.FOCUS, sen, YEARS)
+    # every economy and the regional aggregate: one series each to the preliminary year, marked by preliminary_x (G1.4)
+    series = [c.econ_series(NAMES[c.FOCUS], c.FOCUS, sen, YEARS)]
     for iso in [i for i in c.switcher_isos() if i != c.FOCUS]:
         if iso in pct.index:
-            series += c.split_prelim(NAMES.get(iso, iso), iso, pct.loc[iso], YEARS)
-    series += c.split_prelim(f"{NAMES[c.SSA_CODE]} (sum of economies)", c.SSA_CODE, ssa, YEARS)
+            series.append(c.econ_series(NAMES.get(iso, iso), iso, pct.loc[iso], YEARS))
+    series.append(c.econ_series(f"{NAMES[c.SSA_CODE]} (sum of economies)", c.SSA_CODE, ssa, YEARS))
     r_last = c.both_ranks(pct[c.LAST_FINAL], c.FOCUS, c.LAST_FINAL)
     full = pct[c.AVG_FINAL]
     avg = full[full.notna().sum(axis=1) == len(c.AVG_FINAL)].mean(axis=1)
@@ -154,8 +154,7 @@ def main() -> None:
         "sources": [c.src_unctad(), c.src_gdp(), c.src_dip(), c.src_pop(), c.src_regions()],
         "note": (f"UNCTAD outward FDI stock (what Senegalese firms own abroad, at book value), current US dollars, over WDI GDP. "
                  f"For the end of {off_last} UNCTAD has {f(su[off_last])} million US dollars and Senegal's own report to the IMF "
-                 f"{f(o['total'])} million. {c.differs_text(stock['differs'])} {c.PRELIM_YEAR} is preliminary for every "
-                 f"economy, so each economy's {c.PRELIM_YEAR} segment is a separate, lighter series. "
+                 f"{f(o['total'])} million. {c.differs_text(stock['differs'])} {c.prelim_text()} "
                  f"{c.rule_text()}"),
         "takeaway": (f"Senegal does invest abroad, but little: its outward FDI stock was {f(ss[c.LAST_FINAL])}% of GDP at the "
                      f"end of {c.LAST_FINAL} ({f(su[c.LAST_FINAL])} million US dollars), against an inward stock of "
@@ -183,8 +182,7 @@ def main() -> None:
         "note": (f"UNCTAD outward FDI flows (new investment abroad by Senegalese firms, net of disinvestment), current US dollars, "
                  f"over WDI GDP. Yearly outflows are small and swing, so the rank uses the {c.AVG_FINAL[0]}-{c.AVG_FINAL[-1]} "
                  f"average (economies with all {c.num_word(len(c.AVG_FINAL))} years). In {c.LAST_FINAL} alone Senegal ranked "
-                 f"{c.rank_text(rf['rule'])}. {c.differs_text(flow['differs'])} {c.PRELIM_YEAR} is preliminary for every "
-                 f"economy, so each economy's {c.PRELIM_YEAR} segment is a separate, lighter series. "
+                 f"{c.rank_text(rf['rule'])}. {c.differs_text(flow['differs'])} {c.prelim_text()} "
                  f"{c.rule_text()}"),
         "takeaway": (f"Senegal's FDI outflows averaged {f(flow['avg'][c.FOCUS], 2)}% of GDP over {c.AVG_FINAL[0]}-{c.AVG_FINAL[-1]}, "
                      f"against {f(facts['flow_ssa_avg_final'], 2)}% for Sub-Saharan Africa, and were {f(fu[c.LAST_FINAL])} million "

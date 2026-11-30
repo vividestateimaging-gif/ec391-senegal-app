@@ -1,0 +1,139 @@
+{
+ "n_bits": 29,
+ "n_in_force": 21,
+ "n_signed_only": 8,
+ "n_partners": 28,
+ "multi": {
+  "Morocco": 2
+ },
+ "n_tips": 15,
+ "tip_status": {
+  "In force": 10,
+  "Signed (not in force)": 4,
+  "Terminated": 1
+ },
+ "in_force_partners": [
+  "Switzerland",
+  "Germany",
+  "Sweden",
+  "Netherlands",
+  "United Kingdom",
+  "Romania",
+  "Tunisia",
+  "Korea, Rep.",
+  "United States",
+  "Taiwan, China",
+  "Malaysia",
+  "Italy",
+  "Qatar",
+  "Mauritius",
+  "India",
+  "Argentina",
+  "France",
+  "South Africa",
+  "Spain",
+  "Turkiye",
+  "Canada"
+ ],
+ "signed_only_partners": [
+  "Syrian Arab Republic",
+  "Egypt, Arab Rep.",
+  "Morocco",
+  "Mali",
+  "Morocco",
+  "Kuwait",
+  "Portugal",
+  "United Arab Emirates"
+ ],
+ "in_force_list": "Switzerland, Germany, Sweden, Netherlands, United Kingdom, Romania, Tunisia, Republic of Korea, United States, Taiwan (China), Malaysia, Italy, Qatar, Mauritius, India, Argentina, France, South Africa, Spain, Türkiye and Canada",
+ "signed_only_list": "Syrian Arab Republic, Egypt, Morocco (2 treaties), Mali, Kuwait, Portugal and United Arab Emirates",
+ "by_region_in_force": {
+  "Europe & Central Asia": 10,
+  "North America": 2,
+  "Sub-Saharan Africa": 2,
+  "East Asia & Pacific": 2,
+  "Middle East, North Africa, Afghanistan & Pakistan": 2,
+  "South Asia": 1,
+  "No World Bank region": 1,
+  "Latin America & Caribbean": 1
+ },
+ "median_signed_in_force": 1997,
+ "n_signed_by_median": 11,
+ "top_region": "Europe and Central Asia",
+ "top_region_n": 10,
+ "n_tips_regional_in_force": 7,
+ "n_tips_via_bloc_in_force": 8,
+ "tips_via_bloc_with_outside_partner": [
+  "United States - WAEMU TIFA (2002)"
+ ],
+ "tips_via_bloc_outside_text": "WAEMU's 2002 trade and investment framework agreement with the United States",
+ "tips_other_in_force": [
+  "OIC Investment Agreement (1981)",
+  "Cotonou Agreement (2000)"
+ ],
+ "last_signed": {
+  "partner": "United Arab Emirates",
+  "year": 2015
+ },
+ "last_in_force": {
+  "partner": "Canada",
+  "year": 2016
+ },
+ "median_lag_years": 2.8446,
+ "busiest_decade": 2000,
+ "busiest_n": 9,
+ "wto_2017": {
+  "asof": "2017",
+  "signed": "28",
+  "in_force": "16"
+ },
+ "in_force_by_2016_now": 21,
+ "afcfta": {
+  "in_force_with_parties": [
+   "Mauritius",
+   "South Africa",
+   "Tunisia"
+  ],
+  "all_with_parties": [
+   "Morocco",
+   "Mali",
+   "Mauritius",
+   "Morocco",
+   "South Africa",
+   "Egypt, Arab Rep.",
+   "Tunisia"
+  ],
+  "phase_out_years": 5,
+  "protocol_signed": "2023-02-19",
+  "protocol_status": "Signed (not in force)"
+ },
+ "fdi": {
+  "year": 2022,
+  "world_musd": 12074.4129,
+  "top_n": 10,
+  "n_covered": 6,
+  "share_covered": 51.4751,
+  "share_top": 72.3434,
+  "no_bit": [
+   "Australia",
+   "China",
+   "Indonesia"
+  ],
+  "unspecified_share": 17.3589,
+  "second": "Australia",
+  "second_share": 17.1884
+ },
+ "manifest": {
+  "real_task": "A3-cayden-browser",
+  "real_retrieved": "2026-11-08",
+  "stale_rows": 1,
+  "stale_task": "T1.5"
+ },
+ "isds": {
+  "year": "2025",
+  "n_ldcs": 7,
+  "cite": [
+   "UNCTAD World Investment Report 2026, PDF p.111"
+  ]
+ }
+}

@@ -30,10 +30,28 @@ def bceao(fc: pd.DataFrame, measure: str) -> pd.DataFrame:
     return d.pivot_table(index="year", columns="instrument", values="value")
 
 
-def iip_share(fc: pd.DataFrame, iso: str) -> pd.Series:
+def iip_positions(fc: pd.DataFrame, iso: str) -> pd.DataFrame:
+    """IMF IIP inward direct investment position: years in rows, equity_total and debt_instruments in columns."""
     d = fc[fc["source"].str.startswith("IMF IIP") & (fc["measure"] == "iip_di_inward_position") & (fc["iso3"] == iso)]
-    p = d.pivot_table(index="year", columns="instrument", values="value").dropna()
+    return d.pivot_table(index="year", columns="instrument", values="value").dropna()
+
+
+def iip_share(fc: pd.DataFrame, iso: str) -> pd.Series:
+    p = iip_positions(fc, iso)
     return p["debt_instruments"] / (p["debt_instruments"] + p["equity_total"]) * 100
+
+
+RESCALE_TOL = 1e-6  # equity and debt grew by the same factor (relative difference), so the year repeats the share
+
+
+def rescaled_copy(p: pd.DataFrame, year: int) -> dict:
+    """Is `year` the year before it with equity and debt both multiplied by one factor? Then its debt share repeats the
+    earlier share and the year adds no new figure (Ghana's 2025 IIP positions are its 2024 ones times 1.41)."""
+    prev = max(y for y in p.index if y < year)
+    r_eq = float(p.at[year, "equity_total"] / p.at[prev, "equity_total"])
+    r_debt = float(p.at[year, "debt_instruments"] / p.at[prev, "debt_instruments"])
+    return {"year": int(year), "previous": int(prev), "factor_equity": r_eq, "factor_debt": r_debt,
+            "rescaled": abs(r_eq - r_debt) <= RESCALE_TOL * max(abs(r_eq), abs(r_debt))}
 
 
 def dip_share(year: int) -> tuple[float, float, float]:
@@ -189,25 +207,41 @@ def main() -> None:
     })
 
     # ------------------------------------------------------------ chart: debt share of the inward stock vs peers
+    # Every series stays inside Senegal's years, so the title's window is what is plotted and each peer's "latest" figure
+    # is its latest inside the window. A peer year after Senegal's last one is left out, and the note says whether it is
+    # new data. Ghana's 2025 IIP positions are its 2024 ones times one factor, so its 2025 share only repeats 2024's
+    # (Gate 3 decision G3.9: cite Ghana's 2024 value).
+    w0, sl = stock_years[0], stock_years[-1]
     s_series = [{"name": NAMES[c.FOCUS], "iso3": c.FOCUS, "x": stock_years, "y": [stock[y] for y in stock_years]}]
-    yrs_all = sorted(set(stock_years) | {y for d in peer_stock.values() for y in d})
+    yrs_in = sorted(y for y in set(stock_years) | {y for d in peer_stock.values() for y in d} if w0 <= y <= sl)
     for iso in peers:
         d = peer_stock[iso]
-        s_series.append({"name": NAMES[iso], "iso3": iso, "x": yrs_all, "y": [d.get(y) for y in yrs_all]})
+        s_series.append({"name": NAMES[iso], "iso3": iso, "x": yrs_in, "y": [d.get(y) for y in yrs_in]})
     s0 = c.AVG_FINAL[0]
-    sl = stock_years[-1]
-    peer_latest = {iso: max(d) for iso, d in peer_stock.items() if d}
+    peer_latest = {iso: max(y for y in d if y <= sl) for iso, d in peer_stock.items() if any(y <= sl for y in d)}
+    beyond = {iso: [rescaled_copy(iip_positions(fc, iso), y) for y in sorted(d) if y > sl]
+              for iso, d in peer_stock.items() if any(y > sl for y in d)}
     above_all = all(stock[sl] > peer_stock[iso][peer_latest[iso]] for iso in peer_latest)
     peer_txt = ", ".join(f"{NAMES[iso]} {f(peer_stock[iso][peer_latest[iso]])}% in {peer_latest[iso]}"
                          for iso in peers if iso in peer_latest)
     compare = "above every peer's latest figure" if above_all else "compared with the peers' latest figures"
+    beyond_txt = []
+    for iso in peers:
+        for b in beyond.get(iso, []):
+            if b["rescaled"]:
+                beyond_txt.append(f"{NAMES[iso]}'s {b['year']} IMF positions are its {b['previous']} equity and debt both "
+                                  f"multiplied by {f(b['factor_equity'], 2)}, which only repeats the {b['previous']} share.")
+            else:
+                beyond_txt.append(f"{NAMES[iso]}'s {b['year']} figure is left out.")
     facts_stock = {"start_year": s0, "start": stock[s0], "last_year": sl, "last": stock[sl], "above_all_peers": above_all,
-                   "peer_latest": {iso: {"year": peer_latest[iso], "share": peer_stock[iso][peer_latest[iso]]} for iso in peer_latest}}
+                   "window": [w0, sl],
+                   "peer_latest": {iso: {"year": peer_latest[iso], "share": peer_stock[iso][peer_latest[iso]]} for iso in peer_latest},
+                   "peer_beyond_window": beyond}
     facts["stock_summary"] = facts_stock
     c.write_facts("instruments", facts)
     c.write_chart({
         "id": "s6-debt-share-stock",
-        "title": f"Debt share of the inward FDI stock, {stock_years[0]}-{sl}",
+        "title": f"Debt share of the inward FDI stock, {w0}-{sl}",
         "subtitle": "Intercompany debt as a share of equity plus debt in the inward direct investment position",
         "type": "line",
         "x_label": "Year (end of year)",
@@ -222,7 +256,8 @@ def main() -> None:
                  f"{f(dip_check_s)}% against the IIP's {f(float(sen_iip[iip_last]))}%), BCEAO's annex for "
                  f"{c.names_list([str(y) for y in facts['stock_sources']['bceao_years']])}. BCEAO's position totals are larger than "
                  f"equity plus debt by up to {f(max(gap_bceao.values()) / 1000)} billion CFA francs, a gap BCEAO does not "
-                 f"explain, so the share uses equity plus debt. Peers: IMF IIP, years as reported."),
+                 f"explain, so the share uses equity plus debt. Peers: IMF IIP, years as reported up to {sl}, Senegal's last "
+                 f"year." + "".join(" " + t for t in beyond_txt)),
         "takeaway": (f"Intercompany debt rose from {f(stock[s0])}% of Senegal's inward FDI stock at the end of {s0} to "
                      f"{f(stock[sl])}% at the end of {sl}, {compare} ({peer_txt}). Most of the foreign stake in Senegal is now "
                      f"loans to be repaid, so inflows fall once projects start producing, as BCEAO reports for {sl}."),

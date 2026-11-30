@@ -1,0 +1,187 @@
+PASS Namibia kept as NA in regions.csv
+PASS SEN inflow % WDI GDP 2023  [15.6045 vs 15.6045]
+PASS SEN inflow % WDI GDP 2024  [10.3160 vs 10.316]
+PASS SEN inflow % WDI GDP 2025  [0.0988 vs 0.0988]
+PASS chart s6-inflows-gdp: Senegal is one series running to the preliminary year, which preliminary_x marks
+PASS chart value 2024 equals recomputation
+PASS chart value 2025 equals recomputation
+PASS inflow rank 2024 rule = 8 of 144, 4 of 40  [{'global': 8, 'global_n': 144, 'regional': 4, 'regional_n': 40, 'value': 10.316}]
+PASS inflow rank 2024 all = 20 of 192, 4 of 45  [{'global': 20, 'global_n': 192, 'regional': 4, 'regional_n': 45, 'value': 10.316}]
+PASS inflow rank 2023 rule = 3 of 145, 2 of 41  [{'global': 3, 'global_n': 145, 'regional': 2, 'regional_n': 41, 'value': 15.6045}]
+PASS inflow rank 2023 all = 9 of 193, 2 of 46  [{'global': 9, 'global_n': 193, 'regional': 2, 'regional_n': 46, 'value': 15.6045}]
+PASS inflow rank 2025 rule = 127 of 142, 36 of 40  [{'global': 127, 'global_n': 142, 'regional': 36, 'regional_n': 40, 'value': 0.0988}]
+PASS inflow rank 2025 all = 163 of 182, 41 of 45  [{'global': 163, 'global_n': 182, 'regional': 41, 'regional_n': 45, 'value': 0.0988}]
+PASS SEN 2015-2024 average  [6.9199]
+PASS avg rank rule 8 of 143, 3 of 40
+PASS SSA 2024 sum-over-sum  [2.2263]
+PASS clean file: every UNCTAD code 736 row ('Sudan (...2011)') carries iso3 SDN and row_type economy  [176 rows]
+PASS clean file: one Sudan inflow row per year (codes 736 and 729 never share a year)
+PASS clean file: one Sudan inward_stock row per year (codes 736 and 729 never share a year)
+PASS s6-inflows-gdp: the Sub-Saharan line in 2003 includes Sudan and equals the sum over sum  [2.5389 vs 2.5389]
+PASS s6-inflows-gdp: the Sub-Saharan line in 2006 includes Sudan and equals the sum over sum  [1.4847 vs 1.4847]
+PASS s6-inflows-gdp: the Sub-Saharan line in 2011 includes Sudan and equals the sum over sum  [2.5473 vs 2.5473]
+PASS s6-inflows-gdp: the note says UNCTAD's 'Sudan (...2011)' counts as Sudan
+PASS s6-inward-stock-gdp: the Sub-Saharan line in 2003 includes Sudan and equals the sum over sum  [27.7598 vs 27.7598]
+PASS s6-inward-stock-gdp: the Sub-Saharan line in 2006 includes Sudan and equals the sum over sum  [23.5343 vs 23.5343]
+PASS s6-inward-stock-gdp: the Sub-Saharan line in 2011 includes Sudan and equals the sum over sum  [28.2941 vs 28.2941]
+PASS s6-inward-stock-gdp: the note says UNCTAD's 'Sudan (...2011)' counts as Sudan
+PASS SSA 2015-2024 average inflow (the page's headline) equals the facts and rounds the same  [1.8877, shown as 1.9%]
+info WDI's own SSF FDI % GDP 2024 = 2.192 vs our UNCTAD sum-over-sum 2.226
+PASS WDI's own SEN FDI % GDP matches ours 2012-2025  [max gap 0.0001]
+PASS debt share 2023 (IMF)  [88.18]
+PASS debt share 2024 (BCEAO, in CFA francs)  [84.21]
+PASS debt more than half since  [2019]
+PASS stock debt share 2015  [11.56]
+PASS s6-debt-share-stock: the title says 2003-2024 and nothing outside it is plotted  [plotted 2003-2024]
+PASS s6-debt-share-stock: the takeaway cites Ghana's 2024 value (Ghana 20.6% in 2024)
+PASS Ghana 2025: equity and debt are 2024's times one factor (1.406699 and 1.406699), as the note says
+PASS official 2022 total  [12074.4]
+PASS UK share 2022 official
+PASS derived 2024 France share
+PASS UK confidential in derived 2024
+PASS Australia NOT confidential in derived 2024 (it reports a value)  [[0.6217]]
+PASS France's own OECD report matches the IMF derived figure (2024)  [3119.7 vs 3119.3]
+PASS clean file: every Senegal IMF 0.0 carries the 'reported zero' flag, and the flag sits on nothing else
+PASS facts: zeros_kept is true, as the clean file's flag says
+info trend: reported zeros drawn as 0 {'AUS': [2011, 2012], 'NLD': [2012]}, gaps for partners not listed [('NLD', 2016), ('NLD', 2017), ('NLD', 2018), ('NLD', 2019), ('MUS', 2016), ('MUS', 2017), ('MUS', 2018), ('MUS', 2019)]
+PASS trend: every point matches the clean file (0 for a reported zero, a gap where the partner has no row)  [[]]
+PASS trend: facts trend_zero_points are the clean file's reported zeros  [{'AUS': [2011, 2012], 'NLD': [2012]} vs {'AUS': [2011, 2012], 'NLD': [2012]}]
+PASS trend note: a gap means not listed (never 'or reported as zero'), and it names each zero point  [ (Australia in 2011-2012 and the Netherlands in 2012)]
+PASS by-source: every bar matches the clean file (0 for a reported zero, none where no row or confidential)  [[]]
+PASS by-source: top economies recomputed, no reported zero among them
+info by-source: zero bars ['IDN'], note says 'Indonesia reports zero for the end of 2024.'
+PASS by-source note: a missing bar means not listed or confidential, a zero shows as '0' at the axis, and it names each zero bar  [ Indonesia reports zero for the end of 2024.]
+info mirror: partners reporting zero ['Indonesia']
+PASS mirror: partner column matches the clean file (0.0 for a reported zero, 'not reported' where no row)  [[]]
+PASS mirror note: names each partner that reports zero  [, not a small figure rounded down: Indonesia reports zero for the end of 2022]
+PASS GBR: years reported as zero [2015] kept apart from years published [2017]  [{'confidential_years': [2009, 2010, 2011, 2012, 2013, 2014, 2016, 2018, 2019, 2020, 2021, 2022, 2023, 2024], 'value_years': [2017], 'zero_years': [2015]}]
+PASS AUS: years reported as zero [2010, 2011] kept apart from years published [2024]  [{'confidential_years': [2009, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023], 'value_years': [2024], 'zero_years': [2010, 2011]}]
+PASS FRA: years reported as zero [] kept apart from years published [2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]  [{'confidential_years': [], 'value_years': [2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024], 'zero_years': []}]
+PASS outward: bars match the clean file, and no reported zero is among the largest destinations  [[]]
+PASS 8 sectors add up to the debt-inflow total  [1694.6 vs 1694.6]
+PASS debt-inflow total equals BCEAO's annex debt line  [1694.6 vs 1694.6]
+PASS resource-seeking share of debt inflows  [41.57]
+PASS sector chart: one bar per sector, summing to 100  [8 bars, 100.0001]
+PASS sector chart is labeled as debt inflows, not net FDI
+PASS fishing and services shown as not assigned to a motive  [[['Not assigned to a motive', 'Fishing, services', '7.6', "These two sectors appear only in BCEAO's chart, not in the report's text, which our grouping follows, so we leave them unassigned."]]]
+PASS WAEMU chart years are the years not flagged as a carry-over  [x [2021, 2022, 2023], left out [2024]]
+PASS WAEMU end-2021 shares sum to 100  [100.00]
+PASS WAEMU end-2022 shares sum to 100  [100.00]
+PASS WAEMU end-2023 shares sum to 100  [100.00]
+PASS WAEMU extractive shares match the clean file
+PASS WAEMU chart is labeled as the bloc, not Senegal
+PASS WAEMU sector series carry the bloc code, the computed remainder none
+PASS s6-inflows-gdp: preliminary_x is [2025] and no series is a forecast, so every 2025 point is drawn lighter
+PASS s6-inflows-gdp: one series per economy (16 series), so one legend entry each, none of them preliminary  [[]]
+PASS s6-inflows-gdp: Senegal's 2025 value sits in its own series
+PASS s6-inflows-gdp: the regional aggregate runs to 2025 too, so its 2025 point is drawn lighter
+PASS s6-inflows-usd: preliminary_x is [2025] and no series is a forecast, so every 2025 point is drawn lighter
+PASS s6-inflows-usd: one series per economy (1 series), so one legend entry each, none of them preliminary  [[]]
+PASS s6-inflows-usd: Senegal's 2025 value sits in its own series
+PASS s6-inward-stock-gdp: preliminary_x is [2025] and no series is a forecast, so every 2025 point is drawn lighter
+PASS s6-inward-stock-gdp: one series per economy (16 series), so one legend entry each, none of them preliminary  [[]]
+PASS s6-inward-stock-gdp: Senegal's 2025 value sits in its own series
+PASS s6-inward-stock-gdp: the regional aggregate runs to 2025 too, so its 2025 point is drawn lighter
+PASS s6-outflows-gdp: preliminary_x is [2025] and no series is a forecast, so every 2025 point is drawn lighter
+PASS s6-outflows-gdp: one series per economy (16 series), so one legend entry each, none of them preliminary  [[]]
+PASS s6-outflows-gdp: Senegal's 2025 value sits in its own series
+PASS s6-outflows-gdp: the regional aggregate runs to 2025 too, so its 2025 point is drawn lighter
+PASS s6-outward-stock-gdp: preliminary_x is [2025] and no series is a forecast, so every 2025 point is drawn lighter
+PASS s6-outward-stock-gdp: one series per economy (15 series), so one legend entry each, none of them preliminary  [[]]
+PASS s6-outward-stock-gdp: Senegal's 2025 value sits in its own series
+PASS s6-outward-stock-gdp: the regional aggregate runs to 2025 too, so its 2025 point is drawn lighter
+PASS greenfield projects 2016-2025
+PASS greenfield value 2016-2025
+PASS net M&A deals 2016-2025
+PASS greenfield % of GDP
+PASS outward stock % GDP 2024  [3.4532]
+PASS outward stock rank rule 86 of 129, 12 of 32
+PASS outward 2022 share in SSA  [79.85]
+PASS outward: FRA missing from Senegal's own report, as the takeaway says
+PASS outward: MLI listed in Senegal's own report, as the takeaway says
+PASS outward: GIN listed in Senegal's own report, as the takeaway says
+info outward 2022: economies listed sum to 739.1 of 925.5, not specified 186.4
+PASS rank rule table: every economy's source cell is its report and PDF page, and that report is a listed source  [[]]
+PASS rank rule table: the United Kingdom row cites the full WIR 2026 report at PDF p.30 (printed page 18)  [UNCTAD World Investment Report 2026, chapter I, PDF p.30]
+PASS rank rule table: every WIR page is a full-report page (no chapter file among the files or sources)
+PASS s6-debt-share-stock: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-debt-share-stock: no em dash, en dash or semicolon
+PASS s6-debt-share-stock: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 604, takeaway 354]
+PASS s6-debt-share-stock: country series carry iso3  [[]]
+PASS s6-fdi-motives: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-fdi-motives: no em dash, en dash or semicolon
+PASS s6-fdi-motives: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 606, takeaway 375]
+PASS s6-flows-by-sector: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-flows-by-sector: no em dash, en dash or semicolon
+PASS s6-flows-by-sector: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 1472, takeaway 305]
+PASS s6-flows-by-sector: country series carry iso3  [[]]
+PASS s6-greenfield-ma-peers: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-greenfield-ma-peers: no em dash, en dash or semicolon
+PASS s6-greenfield-ma-peers: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 676, takeaway 262]
+PASS s6-greenfield-ma: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-greenfield-ma: no em dash, en dash or semicolon
+PASS s6-greenfield-ma: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 613, takeaway 242]
+PASS s6-greenfield-ma: country series carry iso3  [[]]
+PASS s6-inflows-by-instrument: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-inflows-by-instrument: no em dash, en dash or semicolon
+PASS s6-inflows-by-instrument: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 1112, takeaway 354]
+PASS s6-inflows-by-instrument: country series carry iso3  [[]]
+PASS s6-inflows-gdp: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-inflows-gdp: no em dash, en dash or semicolon
+PASS s6-inflows-gdp: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 1455, takeaway 283]
+PASS s6-inflows-gdp: country series carry iso3  [[]]
+PASS s6-inflows-usd: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-inflows-usd: no em dash, en dash or semicolon
+PASS s6-inflows-usd: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 582, takeaway 227]
+PASS s6-inflows-usd: country series carry iso3  [[]]
+PASS s6-inward-stock-gdp: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-inward-stock-gdp: no em dash, en dash or semicolon
+PASS s6-inward-stock-gdp: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 1032, takeaway 211]
+PASS s6-inward-stock-gdp: country series carry iso3  [[]]
+PASS s6-outflows-gdp: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-outflows-gdp: no em dash, en dash or semicolon
+PASS s6-outflows-gdp: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 787, takeaway 257]
+PASS s6-outflows-gdp: country series carry iso3  [[]]
+PASS s6-outward-destinations: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-outward-destinations: no em dash, en dash or semicolon
+PASS s6-outward-destinations: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 1192, takeaway 357]
+PASS s6-outward-destinations: country series carry iso3  [[]]
+PASS s6-outward-stock-gdp: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-outward-stock-gdp: no em dash, en dash or semicolon
+PASS s6-outward-stock-gdp: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 695, takeaway 225]
+PASS s6-outward-stock-gdp: country series carry iso3  [[]]
+PASS s6-rank-exclusions: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-rank-exclusions: no em dash, en dash or semicolon
+PASS s6-rank-exclusions: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 588, takeaway 360]
+PASS s6-rank-table: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-rank-table: no em dash, en dash or semicolon
+PASS s6-rank-table: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 673, takeaway 293]
+PASS s6-stock-by-source: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-stock-by-source: no em dash, en dash or semicolon
+PASS s6-stock-by-source: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 1035, takeaway 365]
+PASS s6-stock-by-source: country series carry iso3  [[]]
+PASS s6-stock-source-mirror: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-stock-source-mirror: no em dash, en dash or semicolon
+PASS s6-stock-source-mirror: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 522, takeaway 376]
+PASS s6-stock-source-trend: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-stock-source-trend: no em dash, en dash or semicolon
+PASS s6-stock-source-trend: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 429, takeaway 389]
+PASS s6-stock-source-trend: country series carry iso3  [[]]
+PASS s6-waemu-stock-by-sector: every source URL is in data/MANIFEST.csv  [[]]
+PASS s6-waemu-stock-by-sector: no em dash, en dash or semicolon
+PASS s6-waemu-stock-by-sector: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)  [note 895, takeaway 335]
+PASS s6-waemu-stock-by-sector: country series carry iso3  [[]]
+PASS takeaways.md: no em dash, en dash or semicolon
+PASS takeaways.md answers row 6.1
+PASS takeaways.md answers row 6.2
+PASS takeaways.md answers row 6.3
+PASS takeaways.md answers row 6.4
+PASS takeaways.md answers row 6.5
+PASS takeaways.md answers row 6.6
+PASS takeaways.md answers row 6.7
+PASS takeaways.md: the mirror-data line keeps reported zeros apart from published figures  [2 economies with zero years]
+PASS content/s6.md and takeaways.md cite Ghana's debt share for 2024, the last year in the chart's window (Ghana 20.6% in 2024), and no later year
+PASS content/s6.md: a gap means not listed, never 'or reported as zero', and the line names the trend's zeros  [- **Gaps in Senegal's reports.** Senegal's own investment position reports cover]
+PASS no section 6 chart text, takeaways.md or content/s6.md says a zero shows no bar  [[]]
+
+0 check(s) failed

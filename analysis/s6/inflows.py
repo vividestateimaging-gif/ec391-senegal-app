@@ -1,9 +1,10 @@
 """Section 6, row 6.1: FDI inflows relative to GDP, 2003-2025, with 2025 marked preliminary.
 
 Every "% of GDP" is UNCTAD's US dollar inflow divided by World Bank WDI GDP (G1.3). The 2025 values are
-preliminary (G1.4): each economy's 2025 segment, the regional aggregate's included, is its own series
-(common.split_prelim) so the app draws it apart from the final data, and every 2025 figure that enters a rank or
-an average is reported next to a version without it.
+preliminary (G1.4): each economy, the regional aggregate included, is one series running to 2025
+(common.econ_series), and the chart's preliminary_x makes the app draw every 2025 point lighter inside the economy's
+own legend entry (one entry per economy, G3.18). Every 2025 figure that enters a rank or an average is reported next
+to a version without it. The Sub-Saharan line includes Sudan in 2003-2011 through UNCTAD's 'Sudan (...2011)' (G3.8).
 
 Writes charts/s6-inflows-gdp.json, charts/s6-inflows-usd.json and analysis/s6/facts/inflows.json.
 Run: .venv/bin/python analysis/s6/inflows.py
@@ -112,28 +113,33 @@ def main() -> None:
         "wdi_usd_max_gap_year": int(gap[diff_years].idxmax()) if diff_years else None,
         "imf_net_fdi_pct": {str(y): imf[y] for y in (peak_year, LAST_FINAL, c.PRELIM_YEAR) if y in imf},
         "ranks": ranks,
+        # Sudan up to 2011 is UNCTAD's 'Sudan (...2011)', mapped to SDN by the cleaner. South Sudan's own series starts
+        # later, so it enters the regional line only from its first UNCTAD year.
+        "former_codes": c.former_codes("inflow", YEARS),
+        "ssd_first_year": c.first_value_year("inflow", "SSD"),
+        "ssa_coverage_first": c.ssa_coverage("inflow", YEARS[0]),
     }
     c.write_facts("inflows", facts)
 
     # ------------------------------------------------------------ chart: inflows % of GDP
     f = c.fmt
     r_last, r_peak, r_pre = ranks[str(LAST_FINAL)], ranks[str(peak_year)], ranks[str(c.PRELIM_YEAR)]
-    # every economy and the regional aggregate: final years, then a separate preliminary 2025 series (G1.4)
-    series = c.split_prelim(NAMES[c.FOCUS], c.FOCUS, sen, YEARS)
+    # every economy and the regional aggregate: one series each to the preliminary year, marked by preliminary_x (G1.4)
+    series = [c.econ_series(NAMES[c.FOCUS], c.FOCUS, sen, YEARS)]
     for iso in [i for i in c.switcher_isos() if i != c.FOCUS]:
         if iso in pct.index:
-            series += c.split_prelim(NAMES.get(iso, iso), iso, pct.loc[iso], YEARS)
-    series += c.split_prelim(f"{NAMES[c.SSA_CODE]} (sum of economies)", c.SSA_CODE, ssa, YEARS)
+            series.append(c.econ_series(NAMES.get(iso, iso), iso, pct.loc[iso], YEARS))
+    series.append(c.econ_series(f"{NAMES[c.SSA_CODE]} (sum of economies)", c.SSA_CODE, ssa, YEARS))
 
     mx = facts["unctad_max_diff"]
+    former = c.former_text("inflow", YEARS)
     note = (
         f"FDI inflows are UNCTAD's directional inward FDI flows in current US dollars (new equity, reinvested earnings and "
         f"intercompany loans, net of repayments), divided by World Bank WDI GDP in current US dollars. Every share of GDP in "
         f"this section uses WDI GDP. Sub-Saharan Africa is the sum of inflows over the sum of GDP of the World Bank's Sub-Saharan "
         f"economies with both figures ({facts['ssa_coverage_last_final']['n']} of {facts['ssa_coverage_last_final']['n_region']} "
-        f"in {LAST_FINAL}, {facts['ssa_coverage_prelim']['n']} in {c.PRELIM_YEAR}). "
-        f"{c.PRELIM_YEAR} values are preliminary for every economy, so each economy's {c.PRELIM_YEAR} segment is a separate, "
-        f"lighter series. Senegal's {c.PRELIM_YEAR} value, {f(sen_usd[c.PRELIM_YEAR])} million US dollars or "
+        f"in {LAST_FINAL}, {facts['ssa_coverage_prelim']['n']} in {c.PRELIM_YEAR}). {former + ' ' if former else ''}"
+        f"{c.prelim_text()} Senegal's {c.PRELIM_YEAR} value, {f(sen_usd[c.PRELIM_YEAR])} million US dollars or "
         f"{f(sen[c.PRELIM_YEAR], 2)}% of GDP, is also unexplained: UNCTAD and WDI agree on it, but the IMF's Regional Economic "
         f"Outlook puts Senegal's {c.PRELIM_YEAR} net FDI at {f(imf.get(c.PRELIM_YEAR))}% of GDP. "
         f"UNCTAD publishes its own % of GDP with a different GDP. {c.differs_text(differs)} The gap is largest in "
@@ -170,25 +176,21 @@ def main() -> None:
     })
 
     # ------------------------------------------------------------ chart: Senegal's inflows in US dollars
-    xf, yf = c.xy(sen_usd, [yy for yy in YEARS if yy <= LAST_FINAL])
-    xp, yp = c.xy(sen_usd, [c.PRELIM_YEAR])
+    # one series, so one bar per year and no legend. preliminary_x makes the app draw the 2025 bar lighter and hatched.
     fall = (sen_usd[peak_year] - sen_usd[LAST_FINAL]) / sen_usd[peak_year] * 100
     c.write_chart({
         "id": "s6-inflows-usd",
         "title": f"FDI inflows into Senegal, {YEARS[0]}-{YEARS[-1]}, million US dollars",
         "subtitle": f"{c.PRELIM_YEAR} is preliminary and unexplained",
-        "type": "stacked_bar",
+        "type": "bar",
         "x_label": "Year",
         "y_label": "FDI inflows, million current US dollars",
         "units": "million current US dollars",
         "preliminary_x": [c.PRELIM_YEAR],
-        "data": {"series": [
-            {"name": "Senegal, final data", "iso3": c.FOCUS, "x": xf, "y": yf},
-            {"name": f"Senegal, {c.PRELIM_YEAR} preliminary", "iso3": c.FOCUS, "x": xp, "y": yp, "preliminary": True},
-        ]},
+        "data": {"series": [c.econ_series(NAMES[c.FOCUS], c.FOCUS, sen_usd, YEARS)]},
         "sources": [c.src_unctad(), c.src_imf_bfd()],
-        "note": (f"UNCTAD inward FDI flows, current US dollars. The two series never overlap, so the bars are not stacked "
-                 f"on each other. Each year is one bar. {c.PRELIM_YEAR} is preliminary. UNCTAD and WDI both show "
+        "note": (f"UNCTAD inward FDI flows, current US dollars. {c.PRELIM_YEAR} is preliminary, so its bar is drawn lighter. "
+                 f"UNCTAD and WDI both show "
                  f"{f(sen_usd[c.PRELIM_YEAR])} million US dollars for {c.PRELIM_YEAR}, while the IMF's Regional Economic "
                  f"Outlook has net FDI of {f(imf.get(c.PRELIM_YEAR))}% of GDP. BCEAO's balance of payments report for "
                  f"{c.PRELIM_YEAR} was not on its site when we downloaded its {LAST_FINAL} report "

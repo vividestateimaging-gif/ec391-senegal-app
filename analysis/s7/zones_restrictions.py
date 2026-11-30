@@ -193,11 +193,13 @@ if non_target_share <= 50:
 # the rows above. It stops if a zone-linked one is not a minimum requirement.
 _zl = ZC["zone_linked"]
 _nzl = len(_zl)
+_zl_list = c.names_list([z["text"] for z in _zl])
 zone_numbers_txt = (
-    "none of them concerns a zone" if _nzl == 0 else
-    f"only {c.word(_nzl)} concern{'s' if _nzl == 1 else ''} a zone, and "
-    + ("it is a minimum requirement" if _nzl == 1 else f"{'both' if _nzl == 2 else 'all'} are minimum requirements")
-    + f" for firms ({c.names_list([z['text'] for z in _zl])})")
+    "It ties none of its firm, job, export or CFAF numbers to a zone." if _nzl == 0 else
+    f"The only firm, job, export or CFAF number it ties to a zone is a minimum requirement for firms ({_zl_list})."
+    if _nzl == 1 else
+    f"The only firm, job, export or CFAF numbers it ties to a zone are {c.word(_nzl)} minimum requirements for firms "
+    f"({_zl_list}).")
 
 
 def sh(sector: str) -> str:
@@ -206,14 +208,33 @@ def sh(sector: str) -> str:
 
 
 # Fishing and services against the law's own list: an official text, so it carries the pending tag (G1.9).
-law_targets = c.official(f"According to the zone law itself (Law {LAW_ZONES}), services in general are a target as "
-                         f"well, and the law names agribusiness without defining it, so it does not settle whether "
-                         f"fishing counts", "sez_law_targets", CID, SRC_SEZ_LAW)
-_official = ("The law's own target list, the domestic-sales tax, the export-threshold rule and the AfCFTA rule come "
-             "from official texts")
-official_close = {"pending": f" {_official}, which are pending the professor's clearance of official sources.",
+law_targets = c.official(f"The zone law itself (Law {LAW_ZONES}) says services in general are a target as well, and "
+                         f"names agribusiness without defining it, so it does not settle whether fishing counts",
+                         "sez_law_targets", CID, SRC_SEZ_LAW)
+_official = ("The law's target list, the domestic-sales tax, the export-threshold rule and the AfCFTA rule come from "
+             "official texts")
+official_close = {"pending": f" {_official} pending the professor's clearance.",
                   "cleared": f" {_official}, which the professor cleared as sources.",
                   "rejected": ""}[c.G19_STATUS]
+# Gate 3 asks for notes under 1,500 characters. The note was shortened on 30 Nov 2026 with every fact kept
+# (reviews/fix/F-20261129-9.md). Stop if it grows past the limit again. test_g19_modes.py builds the other two modes,
+# so the check runs on all three wordings.
+NOTE_MAX = 1500
+sez_note = (f"Most terms are from the {BS['W2']['short']}, so they describe the rules in {BS['W2']['year']}. It gives "
+            f"no count of zone firms, jobs, exports or investment. {zone_numbers_txt} Its table of tax exemptions "
+            f"({EXM['table']}, {EX['first_year']} to {EX['last_year']}) has no line for the zones. No approved source "
+            f"we hold measures FDI in the zones, in {BS['W2']['year']} or since. The only sector split of FDI into "
+            f"Senegal, charted in section 6, is the BCEAO's split of its {sy} FDI debt inflows into "
+            f"{c.word(len(s24))} sectors. These are all {c.fmt(tot)} billion CFA francs of intercompany loans from "
+            f"foreign parent companies and other group firms to their Senegalese affiliates. Equity, the rest of FDI, "
+            f"is not split. We count {c.names_list([k.lower() for k in non_target])} ({c.pct(non_target_share)} "
+            f"together) as off the zone law's target list. We do not count telecoms "
+            f"({sh('Telecommunications services')}) and industry ({sh('Industry')}), which match its "
+            f"{TARGET['Telecommunications services']} and {TARGET['Industry']}, or fishing ({sh('Fishing')}) and "
+            f"services ({sh('Services')}), which its agribusiness and medical services may partly cover."
+            + (f" {law_targets}." if law_targets else "") + official_close)
+if len(sez_note) >= NOTE_MAX:
+    raise ValueError(f"the s7-sez-regime note is {len(sez_note)} characters, keep it under {NOTE_MAX}")
 c.write_chart({
     "id": CID,
     "title": (f"Senegal's special economic zones and investment incentives, from export zones to the "
@@ -224,21 +245,7 @@ c.write_chart({
              "rows": sez_rows},
     "sources": [BS["U2"], BS["W2"], BS["U1"], SRC_BCEAO_SECTORS]
                + ([SRC_SEZ_LAW, SRC_SEZ_TAX, SRC_AFC_SEZ] if c.G19_STATUS != "rejected" else []),
-    "note": (f"Most terms are from the {BS['W2']['short']}, so they describe the rules in {BS['W2']['year']}. "
-             f"That review gives the zones' terms but no count of zone firms, jobs, exports or investment. Of the "
-             f"numbers of firms, jobs or exports and the CFAF amounts in its Senegal annex, {zone_numbers_txt}. Its "
-             f"table of tax exemptions ({EXM['table']}, {EX['first_year']} to {EX['last_year']}) has no line for the "
-             f"zones. No approved source we hold measures FDI in the zones, in {BS['W2']['year']} or since. The only "
-             f"sector split of FDI into Senegal, charted in section 6, is the BCEAO's {sy} FDI debt inflows, the "
-             f"intercompany loans from foreign parent companies and other group firms to their Senegalese affiliates. "
-             f"The BCEAO splits all {c.fmt(tot)} billion CFA francs of these loans across {c.word(len(s24))} sectors, "
-             f"but not equity, the rest of FDI. We count {c.names_list([k.lower() for k in non_target])} "
-             f"({c.pct(non_target_share)} together) as off the zone law's target list. Telecoms "
-             f"({sh('Telecommunications services')}) and industry ({sh('Industry')}) are not in that group, because "
-             f"the list names {TARGET['Telecommunications services']} and {TARGET['Industry']}. Nor are fishing "
-             f"({sh('Fishing')}) and services ({sh('Services')}), because the list names agribusiness and medical "
-             f"services, which may cover part of them."
-             + (f" {law_targets}." if law_targets else "") + official_close),
+    "note": sez_note,
     "takeaway": (f"Senegal has offered export zones since the {v('zones_1970s', 'decade')}s and replaced its "
                  f"one-zone {v('zesi', 'year')} scheme with a broader zone law in {law_month} (a "
                  f"{v('sez_incentives', 'cit')}% corporate tax and duty-free inputs for up to "
@@ -268,8 +275,12 @@ R.append((int(v("isds_2025", "year")), [
 exit_row = (f"{AGR['ecowas']['exits'] and c.names_list([NAMES[i] for i in AGR['ecowas']['exits']])} left ECOWAS. "
             f"Mali was Senegal's top non-agricultural export market ({c.fmt(mali['bilateral_imports_musd'], 0)} million "
             f"US$ in {int(mali['year'])}, all duty-free) and stays in WAEMU with Senegal")
-etls = c.official("ECOWAS says their goods keep ECOWAS free-trade treatment until further notice",
-                  "ecowas_etls_aes", CID, SRC_ECOWAS_EXIT)
+# The ECOWAS statement of 29 Jan 2025 asks authorities to "continue to treat goods and services coming from the three
+# countries in accordance with the ECOWAS Trade Liberalization Scheme (ETLS)", and says these arrangements hold "until
+# the full determination of the modalities of our future engagement with the three countries" by the ECOWAS Authority.
+# Its "until further notice" is about passports and visa-free movement, not goods (claims check of 29 Nov 2026, Gate 3).
+etls = c.official("ECOWAS says their goods keep ECOWAS free-trade treatment until ECOWAS settles the terms of its "
+                  "future relationship with them", "ecowas_etls_aes", CID, SRC_ECOWAS_EXIT)
 if etls:
     exit_row += ". " + etls
 R.append((pd.Timestamp(exit_date).year, [f"{c.names_list([NAMES[i] for i in AGR['ecowas']['exits']])} leave ECOWAS",

@@ -227,13 +227,14 @@ def main() -> None:
     c.write_facts("sources", facts)
 
     # ------------------------------------------------------------ chart: inward stock % of GDP
-    # every economy and the regional aggregate: final years, then a separate preliminary 2025 series (G1.4)
-    series = c.split_prelim(NAMES[c.FOCUS], c.FOCUS, sen, years)
+    # every economy and the regional aggregate: one series each to the preliminary year, marked by preliminary_x (G1.4)
+    series = [c.econ_series(NAMES[c.FOCUS], c.FOCUS, sen, years)]
     for iso in [i for i in c.switcher_isos() if i != c.FOCUS]:
         if iso in pct.index:
-            series += c.split_prelim(NAMES.get(iso, iso), iso, pct.loc[iso], years)
-    series += c.split_prelim(f"{NAMES[c.SSA_CODE]} (sum of economies)", c.SSA_CODE, ssa, years)
+            series.append(c.econ_series(NAMES.get(iso, iso), iso, pct.loc[iso], years))
+    series.append(c.econ_series(f"{NAMES[c.SSA_CODE]} (sum of economies)", c.SSA_CODE, ssa, years))
     uv = un_vs_dip[str(off_last)]
+    former = c.former_text("inward_stock", years)
     c.write_chart({
         "id": "s6-inward-stock-gdp",
         "title": f"Inward FDI stock relative to GDP, {years[0]}-{years[-1]} ({c.PRELIM_YEAR} preliminary)",
@@ -248,10 +249,10 @@ def main() -> None:
         "sources": [c.src_unctad(), c.src_gdp(), c.src_dip(), c.src_pop(), c.src_regions()],
         "note": (f"UNCTAD inward FDI stock (positions at the end of the year, at book value), current US dollars, over WDI GDP. "
                  f"Sub-Saharan Africa is the sum over the sum for the World Bank's Sub-Saharan economies with both figures. "
+                 f"{former + ' ' if former else ''}"
                  f"Stocks from different publishers differ: for the end of {off_last} UNCTAD has {f(uv['unctad'])} million US "
                  f"dollars for Senegal, Senegal's own report to the IMF {f(uv['dip_official'])} million. "
-                 f"{c.differs_text(differs)} {c.PRELIM_YEAR} is "
-                 f"preliminary for every economy, so each economy's {c.PRELIM_YEAR} segment is a separate, lighter series. "
+                 f"{c.differs_text(differs)} {c.prelim_text()} "
                  f"Book value misses know-how, brands and technology, so the stock understates what foreign firms "
                  f"bring. {c.rule_text()}"),
         "takeaway": (f"The stock of foreign direct investment in Senegal reached {f(sen[c.LAST_FINAL])}% of GDP at the end of "

@@ -1,0 +1,176 @@
+{
+ "id": "s2-poverty-215",
+ "title": "Share of people living on less than $2.15 a day (2017 PPP), survey years",
+ "type": "line",
+ "x_label": "Survey year",
+ "y_label": "Population below $2.15 a day (2017 PPP), %",
+ "units": "percent of population",
+ "data": {
+  "series": [
+   {
+    "name": "Senegal",
+    "iso3": "SEN",
+    "x": [
+     2001,
+     2005,
+     2011,
+     2017,
+     2018,
+     2021
+    ],
+    "y": [
+     52.4,
+     41.1,
+     41.0,
+     null,
+     9.2,
+     9.9
+    ]
+   },
+   {
+    "name": "Côte d'Ivoire",
+    "iso3": "CIV",
+    "x": [
+     2002,
+     2008,
+     2015,
+     2017,
+     2018,
+     2021
+    ],
+    "y": [
+     29.1,
+     34.4,
+     33.4,
+     null,
+     11.5,
+     9.7
+    ]
+   },
+   {
+    "name": "Ghana",
+    "iso3": "GHA",
+    "x": [
+     2005,
+     2012,
+     2016
+    ],
+    "y": [
+     42.5,
+     25.7,
+     25.2
+    ]
+   },
+   {
+    "name": "Mali",
+    "iso3": "MLI",
+    "x": [
+     2001,
+     2006,
+     2009,
+     2017,
+     2018,
+     2021
+    ],
+    "y": [
+     57.2,
+     49.7,
+     48.2,
+     null,
+     15.2,
+     20.8
+    ]
+   },
+   {
+    "name": "Sub-Saharan Africa (World Bank regional estimate)",
+    "iso3": "SSF",
+    "x": [
+     2000,
+     2001,
+     2002,
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019
+    ],
+    "y": [
+     56.0,
+     55.0,
+     54.4,
+     53.2,
+     50.4,
+     48.7,
+     47.2,
+     46.0,
+     44.5,
+     43.9,
+     42.1,
+     41.0,
+     39.8,
+     38.9,
+     38.1,
+     38.2,
+     38.0,
+     37.5,
+     36.9,
+     36.7
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank WDI Database Archives, version 202504, SI.POV.DDAY ($2.15 a day, 2017 PPP)",
+   "url": "https://api.worldbank.org/v2/sources/57/country/all/series/SI.POV.DDAY/version/202504/time/all?format=json&per_page=30000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI footnotes for SI.POV.DDAY (household survey behind each year)",
+   "url": "https://api.worldbank.org/v2/sources/2/footnote/<ISO3>~SI.POV.DDAY~YR<year>/metadata?format=json",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank Microdata Library, Senegal EHCVM 2018-2019 study description",
+   "url": "https://microdata.worldbank.org/catalog/4297",
+   "retrieved": "2026-11-26"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "This is the line in the course guidelines. It is the line WDI used Sep 2022 to May 2025, so these values come from the April 2025 WDI archive and will not be revised. Points are household survey years, so the gaps between them are long. Survey change: Senegal's 2011 figure comes from ESPS-II and its 2018 and 2021 figures from EHCVM, the harmonized household survey of the WAEMU countries, so the change between 2011 and 2018 mixes real change with a change of survey. The line is broken there. Côte d'Ivoire (ENV to EHCVM) and Mali (ELIM to EHCVM) switch in 2018 too. Senegal's earlier points also come from other surveys: ESAM-II (2001), ESPS-I (2005). Sub-Saharan Africa is the World Bank regional estimate, which fills the years between surveys. Ranks (1 = least poor) use each economy's latest survey from 2015 on, World Bank aggregates excluded. The $3.00 a day (2021 PPP) line has its own chart. Which line leads is pending the professor's guidance on which poverty line she prefers.",
+ "takeaway": "At $2.15 a day (2017 PPP), 9.9% of Senegal's population was poor in 2021 (rank 102 of 140 worldwide and 7 of 40 in Sub-Saharan Africa, 1 = least poor), against 36.7% for Sub-Saharan Africa in 2019, the latest regional estimate in this series. The fall from 41.0% in 2011 to 9.2% in 2018 spans a change of survey, while on the same survey the rate went from 9.2% in 2018 to 9.9% in 2021.",
+ "rubric_rows": [
+  "2.2",
+  "2.7"
+ ],
+ "script": "analysis/s2/poverty.py",
+ "peer_switcher": true,
+ "pending_clearance": [
+  "G1.6"
+ ],
+ "rank": {
+  "global": 102,
+  "global_n": 140,
+  "regional": 7,
+  "regional_n": 40,
+  "year": 2021,
+  "index": "Poverty headcount at $2.15 a day (2017 PPP)"
+ },
+ "section": "2"
+}

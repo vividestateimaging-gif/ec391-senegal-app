@@ -236,8 +236,9 @@ def src_wir2019(what: str) -> dict:
     return source(ex.WIR2019, f"UNCTAD World Investment Report 2019: {what}")
 
 
-def src_wir2026_ch1(what: str) -> dict:
-    return source(ex.WIR2026_CH1, f"UNCTAD World Investment Report 2026, chapter I: {what}")
+def src_wir2026(what: str) -> dict:
+    """The full WIR 2026 report, the file section 7 also cites. Pages are its own PDF pages, as for WIR 2019."""
+    return source(ex.WIR2026, f"UNCTAD World Investment Report 2026: {what}")
 
 
 def src_xr() -> dict:
@@ -323,6 +324,39 @@ def ssa_ratio(measure: str) -> pd.Series:
         if both:
             out[int(y)] = float(usd.loc[both, y].sum() * 1e6 / g.loc[both, y].sum() * 100)
     return pd.Series(out)
+
+
+def former_codes(measure: str, years: list[int]) -> list[dict]:
+    """Economies whose figures in some of `years` come from an older UNCTAD economy that the cleaner maps to today's
+    code. Today only Sudan: UNCTAD files it up to 2011 as 'Sudan (...2011)' (code 736) and from 2012 as 'Sudan' (729).
+    The cleaner maps both to SDN (Gate 3 decision G3.8), so the Sub-Saharan lines include Sudan in 2003-2011.
+    One dict per older label: iso3, UNCTAD's label and the first and last year it covers inside `years`."""
+    f = unctad()
+    f = f[(f["row_type"] == "economy") & (f["measure"] == measure) & (f["unit"] == USD_M) & f["year"].isin(years)]
+    f = f.dropna(subset=["iso3", "value"])
+    out = []
+    for iso, g in f.groupby("iso3"):
+        if g["unctad_code"].nunique() < 2:
+            continue
+        span = g.groupby("economy")["year"].agg(["min", "max"]).sort_values("max")
+        for label, r in span.iloc[:-1].iterrows():  # every label but the latest one
+            out.append({"iso3": iso, "label": str(label), "years": [int(r["min"]), int(r["max"])]})
+    return out
+
+
+def former_text(measure: str, years: list[int]) -> str:
+    """The note sentence for former_codes, or an empty string."""
+    return " ".join(f"UNCTAD lists {nm(d['iso3'])} up to {d['years'][1]} as '{d['label']}', counted here as "
+                    f"{nm(d['iso3'])}." for d in former_codes(measure, years))
+
+
+def first_value_year(measure: str, iso3: str) -> int | None:
+    """First year with a UNCTAD US dollar value for one economy."""
+    u = unctad_usd(measure)
+    if iso3 not in u.index:
+        return None
+    s = u.loc[iso3].dropna()
+    return int(s.index.min()) if len(s) else None
 
 
 def ssa_coverage(measure: str, year: int) -> dict:
@@ -584,22 +618,22 @@ def xy(values: pd.Series, years: list[int]) -> tuple[list, list]:
     return list(years), ys
 
 
-def prelim_name(name: str) -> str:
-    return f"{name}, {PRELIM_YEAR} preliminary"
+def econ_series(name: str, iso3: str, values: pd.Series, years: list[int]) -> dict:
+    """One economy's line over every year, the preliminary year included (G1.4). Charts that use it set
+    "preliminary_x": [PRELIM_YEAR], so the app draws that year's point lighter (a pale dotted segment and an open
+    marker, "(preliminary)" in the tooltip, a key line under the chart) inside the economy's own legend entry. Every
+    economy and the regional aggregate get the same treatment, so no 2025 point looks final.
+
+    Until 2026-11-30 each economy had a second series for its 2025 segment, which gave the legend a second
+    "<name>, 2025 preliminary" entry per economy (nine entries on s6-inflows-gdp). Gate 3 decision G3.18 asked for one
+    legend entry per country (F-20261129-8)."""
+    x, y = xy(values, years)
+    return {"name": name, "iso3": iso3, "x": x, "y": y}
 
 
-def split_prelim(name: str, iso3: str, values: pd.Series, years: list[int]) -> list[dict]:
-    """One economy's line as two series (G1.4): the final years, then a separate preliminary series that runs from the
-    last final year to the preliminary year, flagged "preliminary" and dotted. The app draws it in the economy's color
-    and lighter. Every economy and the regional aggregate get the same treatment, so no 2025 point looks final.
-    The final series comes first, because the app names an aggregate after its first series."""
-    x, y = xy(values, [yy for yy in years if yy <= LAST_FINAL])
-    out = [{"name": name, "iso3": iso3, "x": x, "y": y}]
-    if PRELIM_YEAR in years:
-        xp, yp = xy(values, [LAST_FINAL, PRELIM_YEAR])
-        if yp[-1] is not None:
-            out.append({"name": prelim_name(name), "iso3": iso3, "x": xp, "y": yp, "preliminary": True, "dash": "dot"})
-    return out
+def prelim_text() -> str:
+    """The sentence every chart with preliminary_x uses for the preliminary year."""
+    return f"{PRELIM_YEAR} values are preliminary for every economy, so each line's {PRELIM_YEAR} segment is drawn lighter."
 
 
 def cite(key: str) -> str:

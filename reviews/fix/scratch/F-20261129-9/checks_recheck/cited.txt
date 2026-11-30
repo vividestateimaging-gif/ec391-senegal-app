@@ -1,0 +1,18 @@
+exit 0
+content/gravity.md: 171 numbers checked, 0 not found in a cited chart, 0 sentences rest on a named source
+content/home.md: 374 numbers checked, 0 not found in a cited chart, 0 sentences rest on a named source
+content/s1.md: 277 numbers checked, 0 not found in a cited chart, 0 sentences rest on a named source
+content/s2.md: 483 numbers checked, 0 not found in a cited chart, 0 sentences rest on a named source
+content/s3.md: 375 numbers checked, 0 not found in a cited chart, 0 sentences rest on a named source
+content/s4.md: 447 numbers checked, 0 not found in a cited chart, 0 sentences rest on a named source
+content/s5.md: 208 numbers checked, 0 not found in a cited chart, 0 sentences rest on a named source
+content/s6.md: 346 numbers checked, 0 not found in a cited chart, 0 sentences rest on a named source
+content/s7.md: 357 numbers checked, 1 not found in a cited chart, 6 sentences rest on a named source
+  line 168: 2.8 (not in s7-agreements, s7-integration-stages, s7-ntm-coverage): The BCEAO and the WTO's agreements database date the WAEMU Treaty to 10 January 1994, and 
+  named source, not checked, line 53: Everything But Arms is for least developed countries, and the US can declare a country ine
+  named source, not checked, line 93: The WTO's 2017 review adds detail on licensing.
+  named source, not checked, line 93: Senegal has notified the WTO that it does not have an import licensing regime ([WTO Trade 
+  named source, not checked, line 93: But some products still need approval to import, such as food, medicines, gold and arms ([
+  named source, not checked, line 140: The WTO's 2017 review calls the free zone regime and, since 2017, the special economic zon
+  named source, not checked, line 140: The same review says APIX, Senegal's Agency for Investment Promotion and Major Works, issu
+content/s9.md: 571 numbers checked, 0 not found in a cited chart, 0 sentences rest on a named source

@@ -1,0 +1,843 @@
+{
+ "_source": "research/policy-brief.md (T1.7), regex extraction by analysis/s7/brief_facts.py",
+ "facts": {
+  "ldc": {
+   "values": {
+    "n_ldc": "37"
+   },
+   "quote": "Senegal is one of the 37 LDCs that are WTO members. | [W6]",
+   "cites": [
+    "W6"
+   ],
+   "tags": [
+    "W6"
+   ],
+   "cite_text": [
+    "WTO list of least developed countries"
+   ]
+  },
+  "cet_bands_block": {
+   "values": {
+    "bands": [
+     {
+      "rate": 0,
+      "goods": "essential social goods"
+     },
+     {
+      "rate": 5,
+      "goods": "raw materials and capital goods"
+     },
+     {
+      "rate": 10,
+      "goods": "intermediate goods"
+     },
+     {
+      "rate": 20,
+      "goods": "final consumer goods"
+     },
+     {
+      "rate": 35,
+      "goods": "goods specifically for economic development"
+     }
+    ]
+   },
+   "quote": "That tariff has five bands [W3 ¶3.43]:\n  - 0% for essential social goods\n  - 5% for raw materials and capital goods\n  - 10% for intermediate goods\n  - 20% for final consumer goods\n  - 35% for \"goods specifically for economic development\"",
+   "cites": [
+    "W3 para 3.43"
+   ],
+   "tags": [
+    "W3"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), WAEMU report, para 3.43"
+   ]
+  },
+  "intl_peak_def": {
+   "values": {
+    "peak": "15"
+   },
+   "quote": "The WTO counts an \"international peak\" as any rate above 15% [W3 Table 3.7 notes]",
+   "cites": [
+    "W3 Table 3.7 notes"
+   ],
+   "tags": [
+    "W3"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), WAEMU report, Table 3.7 notes"
+   ]
+  },
+  "bound_range": {
+   "values": {
+    "lo": "15",
+    "hi": "30",
+    "top": "35",
+    "lines": "115"
+   },
+   "quote": "Senegal bound all its tariff lines at 15% to 30%. The top CET band is 35%. So on 115 tariff lines Senegal charges more than its WTO ceiling [W2 ¶3.19]",
+   "cites": [
+    "W2 para 3.19"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.19"
+   ]
+  },
+  "renegotiation": {
+   "values": {
+    "year": "2015",
+    "asof": "2017"
+   },
+   "quote": "In 2015 Senegal told the WTO it reserved the right to renegotiate its tariff schedule. As of 2017 that work had not started [W2 ¶3.19]",
+   "cites": [
+    "W2 para 3.19"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.19"
+   ]
+  },
+  "stacking": {
+   "values": {
+    "cap": "70",
+    "share": "3"
+   },
+   "quote": "Total protection may not go above 70%, and only on up to 3% of tariff lines [W3 ¶3.42]",
+   "cites": [
+    "W3 para 3.42"
+   ],
+   "tags": [
+    "W3"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), WAEMU report, para 3.42"
+   ]
+  },
+  "cet_start": {
+   "values": {
+    "date": "1 January 2015"
+   },
+   "quote": "Its common external tariff took effect on 1 January 2015 [W3 ¶3.40]",
+   "cites": [
+    "W3 para 3.40"
+   ],
+   "tags": [
+    "W3"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), WAEMU report, para 3.40"
+   ]
+  },
+  "waemu_cu_more_advanced": {
+   "values": {},
+   "quote": "The WTO calls WAEMU's customs union \"considerably more advanced\" than ECOWAS. Unlike ECOWAS, it already has a common currency [W3 ¶2.6]",
+   "cites": [
+    "W3 para 2.6"
+   ],
+   "tags": [
+    "W3"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), WAEMU report, para 2.6"
+   ]
+  },
+  "peg": {
+   "values": {
+    "date": "1 January 1999",
+    "rate": "655.957"
+   },
+   "quote": "Since 1 January 1999 it has been fixed to the euro at 655.957 CFA francs per euro [B1]",
+   "cites": [
+    "B1"
+   ],
+   "tags": [
+    "B1"
+   ],
+   "cite_text": [
+    "BCEAO, history of the CFA franc"
+   ]
+  },
+  "no_single_market": {
+   "values": {},
+   "quote": "The WTO says there is no real single market. Goods do not move freely, which leads to many informal taxes and checkpoints on roads between member countries [W3 ¶2.11 to 2.12]",
+   "cites": [
+    "W3 para 2.11 to 2.12"
+   ],
+   "tags": [
+    "W3"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), WAEMU report, para 2.11 to 2.12"
+   ]
+  },
+  "ecowas_origin_practice": {
+   "values": {},
+   "quote": "In practice, rules of origin and paperwork limit this a lot [W3 ¶3.48]",
+   "cites": [
+    "W3 para 3.48"
+   ],
+   "tags": [
+    "W3"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), WAEMU report, para 3.48"
+   ]
+  },
+  "eco_planned": {
+   "values": {
+    "first": "2020"
+   },
+   "quote": "Single currency.** Planned, not done. It was first targeted for 2020 [W3 ¶2.16]",
+   "cites": [
+    "W3 para 2.16"
+   ],
+   "tags": [
+    "W3"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), WAEMU report, para 2.16"
+   ]
+  },
+  "cotonou_end": {
+   "values": {
+    "date": "31 December 2007"
+   },
+   "quote": "The one-way EU preferences under Cotonou ended on 31 December 2007 [W3 ¶2.19 to 2.20]",
+   "cites": [
+    "W3 para 2.19 to 2.20"
+   ],
+   "tags": [
+    "W3"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), WAEMU report, para 2.19 to 2.20"
+   ]
+  },
+  "waemu_date_w3": {
+   "values": {
+    "date": "11 January 1994"
+   },
+   "quote": "The 2017 WTO review gives 11 January 1994 as the signing date instead [W3 ¶2.8]",
+   "cites": [
+    "W3 para 2.8"
+   ],
+   "tags": [
+    "W3"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), WAEMU report, para 2.8"
+   ]
+  },
+  "eba": {
+   "values": {},
+   "quote": "Senegal is an LDC [W6], so it qualifies for EBA [W3 ¶2.21]",
+   "cites": [
+    "W6",
+    "W3 para 2.21"
+   ],
+   "tags": [
+    "W3",
+    "W6"
+   ],
+   "cite_text": [
+    "WTO list of least developed countries",
+    "WTO Trade Policy Review (2017), WAEMU report, para 2.21"
+   ]
+  },
+  "eba_small_gain": {
+   "values": {},
+   "quote": "Much of what LDCs sell the EU already enters duty-free at normal MFN rates [W3 ¶2.21]",
+   "cites": [
+    "W3 para 2.21"
+   ],
+   "tags": [
+    "W3"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), WAEMU report, para 2.21"
+   ]
+  },
+  "pref_schemes": {
+   "values": {
+    "n": "25",
+    "n_noend": "22"
+   },
+   "quote": "The WTO preference database lists Senegal as a beneficiary in 25 scheme entries, 22 of them with no end date shown [W5]",
+   "cites": [
+    "W5"
+   ],
+   "tags": [
+    "W5"
+   ],
+   "cite_text": [
+    "WTO Preferential Trade Arrangements database"
+   ]
+  },
+  "agoa_wto": {
+   "values": {
+    "asof": "November 2026"
+   },
+   "quote": "The WTO still lists Senegal as an AGOA beneficiary in November 2026 [W5]",
+   "cites": [
+    "W5"
+   ],
+   "tags": [
+    "W5"
+   ],
+   "cite_text": [
+    "WTO Preferential Trade Arrangements database"
+   ]
+  },
+  "agoa_since": {
+   "values": {
+    "date": "18 May 2000"
+   },
+   "quote": "AGOA has been in force since 18 May 2000 in the WTO record [W5]",
+   "cites": [
+    "W5"
+   ],
+   "tags": [
+    "W5"
+   ],
+   "cite_text": [
+    "WTO Preferential Trade Arrangements database"
+   ]
+  },
+  "epa_civ_gha": {
+   "values": {
+    "civ": "3 September 2016",
+    "gha": "15 December 2016"
+   },
+   "quote": "Côte d'Ivoire's own interim EPA with the EU has been in force since 3 September 2016, and Ghana's since 15 December 2016 [W4]",
+   "cites": [
+    "W4"
+   ],
+   "tags": [
+    "W4"
+   ],
+   "cite_text": [
+    "WTO Regional Trade Agreements database"
+   ]
+  },
+  "afcfta_notified": {
+   "values": {
+    "date": "18 June 2025"
+   },
+   "quote": "Notified to the WTO on 18 June 2025 [W4]",
+   "cites": [
+    "W4"
+   ],
+   "tags": [
+    "W4"
+   ],
+   "cite_text": [
+    "WTO Regional Trade Agreements database"
+   ]
+  },
+  "not_gstp": {
+   "values": {},
+   "quote": "Senegal is **not** a member of the Global System of Trade Preferences among developing countries (GSTP) [W4]",
+   "cites": [
+    "W4"
+   ],
+   "tags": [
+    "W4"
+   ],
+   "cite_text": [
+    "WTO Regional Trade Agreements database"
+   ]
+  },
+  "no_licensing": {
+   "values": {},
+   "quote": "Senegal told the WTO it has no import licensing regime [W2 ¶3.26]",
+   "cites": [
+    "W2 para 3.26"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.26"
+   ]
+  },
+  "freezes": {
+   "values": {
+    "on_from": "January",
+    "on_to": "August",
+    "po_from": "January",
+    "po_to": "June",
+    "sugar": "2013"
+   },
+   "quote": "Onion imports are usually frozen from January to August and potato imports from January to June. Carrots can be frozen too. Sugar imports were restricted in 2013 [W2 ¶3.27]",
+   "cites": [
+    "W2 para 3.27"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.27"
+   ]
+  },
+  "poultry_ban": {
+   "values": {
+    "year": "2005"
+   },
+   "quote": "Imports of live poultry, poultry meat and poultry products have been banned since 2005 under Senegal's SPS rules [W2 ¶3.59]",
+   "cites": [
+    "W2 para 3.59"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.59"
+   ]
+  },
+  "sps_not_notified": {
+   "values": {
+    "asof": "2017"
+   },
+   "quote": "Most of Senegal's SPS measures had not been notified to the WTO as of 2017 [W2 ¶3.59]",
+   "cites": [
+    "W2 para 3.59"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.59"
+   ]
+  },
+  "tci": {
+   "values": {},
+   "quote": "A special import tax (TCI) applies to some foods, such as milk, fruit juices, sugar, tomatoes and wheat flour, when the import price falls below a set level. The WTO said this \"could be problematic\" under its safeguard rules [W2 ¶3.31]",
+   "cites": [
+    "W2 para 3.31"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.31"
+   ]
+  },
+  "bits_2017": {
+   "values": {
+    "asof": "2017",
+    "signed": "28",
+    "in_force": "16"
+   },
+   "quote": "As of 2017, Senegal had signed 28 BITs and 16 were in force. The WTO took these counts from UNCTAD [W2 ¶2.28]",
+   "cites": [
+    "W2 para 2.28"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 2.28"
+   ]
+  },
+  "miga_icsid": {
+   "values": {},
+   "quote": "Senegal belongs to the World Bank's investment guarantee agency (MIGA) and has signed the ICSID Convention [W3 ¶2.24]",
+   "cites": [
+    "W3 para 2.24"
+   ],
+   "tags": [
+    "W3"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), WAEMU report, para 2.24"
+   ]
+  },
+  "isds_2025": {
+   "values": {
+    "n_words": "seven",
+    "year": "2025",
+    "n": 7
+   },
+   "quote": "UNCTAD reports that Senegal was one of seven LDCs facing new ISDS cases in 2025 [U1 PDF p.111]",
+   "cites": [
+    "U1 PDF p.111"
+   ],
+   "tags": [
+    "U1"
+   ],
+   "cite_text": [
+    "UNCTAD World Investment Report 2026, PDF p.111"
+   ]
+  },
+  "afcfta_protocol_bits": {
+   "values": {
+    "years_words": "five",
+    "years": 5
+   },
+   "quote": "The AfCFTA Investment Protocol says existing BITs between its parties are to be ended within five years of the Protocol entering into force. The Protocol then takes over [U1 PDF p.171]",
+   "cites": [
+    "U1 PDF p.171"
+   ],
+   "tags": [
+    "U1"
+   ],
+   "cite_text": [
+    "UNCTAD World Investment Report 2026, PDF p.171"
+   ]
+  },
+  "zones_1970s": {
+   "values": {
+    "decade": "1970"
+   },
+   "quote": "Senegal was among the early African countries with export zones, starting in the 1970s [U2 PDF p.164]",
+   "cites": [
+    "U2 PDF p.164"
+   ],
+   "tags": [
+    "U2"
+   ],
+   "cite_text": [
+    "UNCTAD World Investment Report 2019, PDF p.164"
+   ]
+  },
+  "efe": {
+   "values": {
+    "year": "1995",
+    "cit": "15",
+    "cit_normal": "30",
+    "expired": "December 2016"
+   },
+   "quote": "A 1995 law created a \"free export enterprise\" (EFE) status with tax breaks for exporters [W2 ¶2.30 and footnote 20]. Firms with this status paid a reduced 15% corporate tax rate, against 30% normally [W2 ¶2.25]. This free zone regime expired in December 2016 [W2 ¶2.33]",
+   "cites": [
+    "W2 para 2.30 and footnote 20",
+    "W2 para 2.25",
+    "W2 para 2.33"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 2.30 and footnote 20",
+    "WTO Trade Policy Review (2017), Senegal annex, para 2.25",
+    "WTO Trade Policy Review (2017), Senegal annex, para 2.33"
+   ]
+  },
+  "zesi": {
+   "values": {
+    "year": "2007"
+   },
+   "quote": "In 2007 Senegal created a Special Integrated Economic Zone (ZESI) near the new Blaise Diagne airport, to be linked to Dakar by a toll highway [W2 ¶2.33]. Weak governance and being limited to one zone held it back [W2 ¶2.34]",
+   "cites": [
+    "W2 para 2.33",
+    "W2 para 2.34"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 2.33",
+    "WTO Trade Policy Review (2017), Senegal annex, para 2.34"
+   ]
+  },
+  "sez_law": {
+   "values": {
+    "month": "January 2017",
+    "law": "2017-06",
+    "sectors": "agribusiness, information technology, tourism, medical services and manufacturing"
+   },
+   "quote": "A new SEZ law in January 2017 (Law 2017-06) replaced it. It widened the target sectors to agribusiness, information technology, tourism, medical services and manufacturing [W2 ¶2.34]",
+   "cites": [
+    "W2 para 2.34"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 2.34"
+   ]
+  },
+  "sez_incentives": {
+   "values": {
+    "years": "25",
+    "cit": "15"
+   },
+   "quote": "Approved firms can get tax and customs breaks for up to 25 years. These include duty-free imports of goods, raw materials and equipment, a 15% corporate tax rate, and exemption from some other taxes, such as the business tax and property taxes [W2 ¶2.34]",
+   "cites": [
+    "W2 para 2.34"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 2.34"
+   ]
+  },
+  "diass": {
+   "values": {
+    "month": "May 2017",
+    "invest": "100",
+    "jobs": "150",
+    "export": "60"
+   },
+   "quote": "In May 2017 a zone was created at Diass. Firms there must invest at least CFAF 100 million, create at least 150 direct jobs in their first year, and earn at least 60% of their turnover from exports [W2 ¶2.35]",
+   "cites": [
+    "W2 para 2.35"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 2.35"
+   ]
+  },
+  "zones_main_tool": {
+   "values": {},
+   "quote": "The WTO calls the free zone and SEZ regimes Senegal's main tools for promoting exports [W2 ¶3.42]",
+   "cites": [
+    "W2 para 3.42"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.42"
+   ]
+  },
+  "unctad_broader": {
+   "values": {},
+   "quote": "UNCTAD says most zones in Sub-Saharan Africa target low-skill, labour-intensive work such as garments, while Senegal's newer SEZ regime aims at a broader range of higher-value activities [U2 PDF p.164]. Mauritian public bodies helped develop Senegal's first industrial park [U2 PDF p.165]",
+   "cites": [
+    "U2 PDF p.164",
+    "U2 PDF p.165"
+   ],
+   "tags": [
+    "U2"
+   ],
+   "cite_text": [
+    "UNCTAD World Investment Report 2019, PDF p.164",
+    "UNCTAD World Investment Report 2019, PDF p.165"
+   ]
+  },
+  "code_2025": {
+   "values": {
+    "year": "2025"
+   },
+   "quote": "A new Investment Code came in 2025. It keeps standard incentives, with their length depending on location. It adds two targeted regimes. A \"Strategic Investment Regime\" favours projects outside Dakar, in strategic sectors, or that export or replace imports. In return firms take on duties on local skills, local inputs, quality, reporting and technology transfer. A \"Socially Responsible Investment\" regime ties incentives to commitments with local authorities and to local development [U1 PDF p.191]",
+   "cites": [
+    "U1 PDF p.191"
+   ],
+   "tags": [
+    "U1"
+   ],
+   "cite_text": [
+    "UNCTAD World Investment Report 2026, PDF p.191"
+   ]
+  },
+  "apix": {
+   "values": {},
+   "quote": "APIX is Senegal's agency for investment promotion and major works [W2 ¶2.23, 2.30]",
+   "cites": [
+    "W2 para 2.23, 2.30"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 2.23, 2.30"
+   ]
+  },
+  "apix_days": {
+   "values": {
+    "code_days": "10",
+    "efe_days": "21"
+   },
+   "quote": "It grants approval under the Investment Code (target: 10 days) and for free export enterprise status (21 days). It also approved firms in the ZESI [W2 ¶2.30, 2.33]",
+   "cites": [
+    "W2 para 2.30, 2.33"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 2.30, 2.33"
+   ]
+  },
+  "digital_platform": {
+   "values": {},
+   "quote": "UNCTAD also notes that Senegal set up a digital investment platform to make investing easier [U1 PDF p.92]",
+   "cites": [
+    "U1 PDF p.92"
+   ],
+   "tags": [
+    "U1"
+   ],
+   "cite_text": [
+    "UNCTAD World Investment Report 2026, PDF p.92"
+   ]
+  },
+  "groundnut_duty": {
+   "values": {
+    "since": "January 2017",
+    "shell": "15",
+    "shelled": "40"
+   },
+   "quote": "Since January 2017 Senegal has charged an export duty on groundnuts: CFAF 15 per kg in the shell and CFAF 40 per kg shelled. The aim is to keep raw nuts for local oil mills and stop subsidized inputs from leaking abroad [W2 ¶3.38]",
+   "cites": [
+    "W2 para 3.38"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.38"
+   ]
+  },
+  "scrap_ban": {
+   "values": {
+    "since": "May 2013"
+   },
+   "quote": "Exports of scrap metal have been banned since May 2013, to keep supply for local industry [W2 ¶3.39]",
+   "cites": [
+    "W2 para 3.39"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.39"
+   ]
+  },
+  "phosphate": {
+   "values": {
+    "code": "2016",
+    "raw": "5",
+    "acid": "1.5",
+    "ref_year": "2024"
+   },
+   "quote": "The 2016 Mining Code charges a 5% royalty on raw phosphate rock but only 1.5% on processed phosphoric acid, to reward processing at home [U1 PDF p.138] [W2 Table 4.8]. UNCTAD links this to a shift toward exporting phosphoric acid. In 2024 Senegal began charging phosphate rock royalties on the higher of an index-linked reference price or the declared sale price [U1 PDF p.138]",
+   "cites": [
+    "U1 PDF p.138",
+    "W2 Table 4.8",
+    "U1 PDF p.138"
+   ],
+   "tags": [
+    "U1",
+    "W2"
+   ],
+   "cite_text": [
+    "UNCTAD World Investment Report 2026, PDF p.138",
+    "WTO Trade Policy Review (2017), Senegal annex, Table 4.8",
+    "UNCTAD World Investment Report 2026, PDF p.138"
+   ]
+  },
+  "petroleum_code": {
+   "values": {
+    "month": "January 2019"
+   },
+   "quote": "In January 2019 Senegal changed its petroleum code to \"reinforce the preservation of national interests and local content\" [U2 PDF p.101]",
+   "cites": [
+    "U2 PDF p.101"
+   ],
+   "tags": [
+    "U2"
+   ],
+   "cite_text": [
+    "UNCTAD World Investment Report 2019, PDF p.101"
+   ]
+  },
+  "fisheries_code": {
+   "values": {
+    "year": "2015"
+   },
+   "quote": "The 2015 Maritime Fisheries Code requires a licence for industrial fishing, puts a government observer on every foreign industrial vessel, and bans monofilament nets [W2 ¶4.23, 4.27]",
+   "cites": [
+    "W2 para 4.23, 4.27"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 4.23, 4.27"
+   ]
+  },
+  "mining_state_share": {
+   "values": {
+    "code": "2016",
+    "free": "10",
+    "more": "25"
+   },
+   "quote": "Under the 2016 Mining Code the state gets a free 10% stake in every mining company and can negotiate up to 25% more, paid for [W2 ¶4.31]",
+   "cites": [
+    "W2 para 4.31"
+   ],
+   "tags": [
+    "W2"
+   ],
+   "cite_text": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 4.31"
+   ]
+  }
+ },
+ "sources": {
+  "B1": {
+   "short": "BCEAO, history of the CFA franc",
+   "year": null,
+   "name": "BCEAO, \"Histoire du franc CFA\"",
+   "url": "https://www.bceao.int/fr/content/histoire-du-franc-cfa",
+   "retrieved": "2026-11-07"
+  },
+  "U1": {
+   "short": "UNCTAD World Investment Report 2026",
+   "year": "2026",
+   "name": "UNCTAD, World Investment Report 2026",
+   "url": "https://unctad.org/system/files/official-document/wir2026_en.pdf",
+   "retrieved": "2026-11-07"
+  },
+  "U2": {
+   "short": "UNCTAD World Investment Report 2019",
+   "year": "2019",
+   "name": "UNCTAD, World Investment Report 2019 (special economic zones)",
+   "url": "https://unctad.org/system/files/official-document/wir2019_en.pdf",
+   "retrieved": "2026-11-07"
+  },
+  "W2": {
+   "short": "WTO Trade Policy Review (2017), Senegal annex",
+   "year": "2017",
+   "name": "WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, Annex 7: Senegal",
+   "url": "https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf",
+   "retrieved": "2026-11-07"
+  },
+  "W3": {
+   "short": "WTO Trade Policy Review (2017), WAEMU report",
+   "year": "2017",
+   "name": "WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members",
+   "url": "https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf",
+   "retrieved": "2026-11-07"
+  },
+  "W4": {
+   "short": "WTO Regional Trade Agreements database",
+   "year": null,
+   "name": "WTO Regional Trade Agreements database, full export",
+   "url": "https://rtais.wto.org/UI/ExportAllRTAList.aspx",
+   "retrieved": "2026-11-07"
+  },
+  "W5": {
+   "short": "WTO Preferential Trade Arrangements database",
+   "year": null,
+   "name": "WTO Preferential Trade Arrangements database, Senegal as beneficiary",
+   "url": "https://ptadb.wto.org/Country.aspx?code=686",
+   "retrieved": "2026-11-07"
+  },
+  "W6": {
+   "short": "WTO list of least developed countries",
+   "year": null,
+   "name": "WTO, least-developed countries page",
+   "url": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/org7_e.htm",
+   "retrieved": "2026-11-07"
+  }
+ }
+}

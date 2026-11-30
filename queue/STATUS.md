@@ -1,10 +1,10 @@
-# Queue status (2026-11-30 02:03)
+# Queue status (2026-11-30 06:58)
 
-Done: 79 of 95
+Done: 81 of 95
 
 ## Ready to run
-- F-20261129-8: Gate 3 (s6): Sudan code 736, Ghana 2024 value, UK row page label, shorter note, one legend entry per country
-- F-20261129-9: Gate 3 (s2 and s7): B-READY topic sources, WTO credit for WAEMU's date, 7.7 wording, shorter SEZ note
+- F-20261129-10: Gate 3 (home): years on the ECOWAS and abundance figures, oil and gas start wording
+- F-20261129-11: Gate 3 (app): heatmap true values, radar label, footnote first line, fold data notes, Methods host list, FDI legend
 
 ## Waiting on Cayden
 - P2-SEND: Send Packet 2 to the group (Nov 29 23:29: Cayden approved Packet 2 (inbox/processed/done.md, 23:18). The PDF was rebuilt the same night with the new Packet 3 dates (Thu Dec 3, reply by Fri Dec 4). Not sent yet. P2-BUILD done Nov 29. Send Mon Nov 30 in the group chat: attach approvals/Packet-2-Senegal-App-Review.pdf and paste the message in approvals/APPROVALS.md A5. Then drop inbox/done.md saying "sent Packet 2" with the date, and paste replies into inbox/group-packet2.md.)
@@ -19,8 +19,6 @@ Done: 79 of 95
 - T7: Build the submission bundle (needs T6.5)
 - T7-UPLOAD: Upload to Blackboard (needs T7)
 - F-20261125-11: After the blocs builder rerun: s7 and s9 rebuild, MANIFEST row (needs F-20261125-10)
-- F-20261129-10: Gate 3 (home): years on the ECOWAS and abundance figures, oil and gas start wording (needs F-20261129-5, F-20261129-7, F-20261129-8)
-- F-20261129-11: Gate 3 (app): heatmap true values, radar label, footnote first line, fold data notes, Methods host list, FDI legend (needs F-20261129-7, F-20261129-8)
 - F-20261129-12: Clearances final (G3.13): remove pending-clearance tags and lines from content and charts (needs F-20261129-5, F-20261129-6, F-20261129-7, F-20261129-8, F-20261129-9, F-20261129-10, F-20261129-11)
 - F-20261129-13: Clearances final (G3.13): remove the pending banner and the Methods 'waiting for the professor' block (needs F-20261129-12)
 

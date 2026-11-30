@@ -104,8 +104,11 @@ def main() -> None:
                    f"World Bank WDI population in the rank year. In {lf}, {len(by_pop)} economies with inflow and GDP data "
                    f"fall under the cut",
                    "World Bank WDI, SP.POP.TOTL"])
+    # pages of the full WIR 2026 report, read from the table's own entries (conduit flows, then the United Kingdom)
+    p26 = sorted({e["pdf_page"] for e in ex.entries() if e["file"] == ex.WIR2026})
     srcs = [c.src_wir2019("annex table 1 note a, regional investment hubs, conduits"),
-            c.src_wir2026_ch1("conduit flows through major European financial centres, the United Kingdom as a hub"),
+            c.src_wir2026("chapter I, conduit flows through major European financial centres and the United Kingdom as "
+                          f"a hub (PDF p.{' and p.'.join(str(p) for p in p26)})"),
             c.src_pop(), c.src_regions()]
     dropped = R[lf]["dropped_above_names"]
     c.write_chart({

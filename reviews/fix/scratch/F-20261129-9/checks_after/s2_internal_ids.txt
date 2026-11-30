@@ -1,0 +1,22 @@
+exit 0
+PASS guard passes all 21 s2 charts  [stopped on []]
+PASS X1 allowed inside rubric_rows, G1.6 allowed in pending_clearance
+PASS X1 stopped in a note
+PASS D10 stopped in a series name
+PASS G1.7 stopped in a rank label
+PASS T1.1 stopped in a source name
+PASS G1.6 stopped in rubric_rows
+PASS check_text passes all 57 lines of analysis/s2/takeaways.md  [stopped on lines []]
+PASS check_text stops on 'as decided in D10'
+PASS check_text stops on 'fixed in F-20261118-2'
+PASS check_text stops on 'see the orchestrator'
+PASS check_text stops on 'per DECISIONS.md'
+PASS check_text stops on 'gate 2 review'
+PASS check_text stops on 'Wave 1 pull'
+PASS check_text stops on 'task T4.1a'
+PASS the old stale class-links sentence is gone
+PASS finder pattern found in scripts/find_internal_ids.py
+PASS guard pattern catches every finder sample  [missed []]
+PASS guard pattern leaves plain tokens alone  [hit []]
+
+0 failure(s)

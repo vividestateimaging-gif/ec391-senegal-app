@@ -430,19 +430,34 @@
   "last_year": 2024,
   "last": 73.731,
   "above_all_peers": true,
+  "window": [
+   2003,
+   2024
+  ],
   "peer_latest": {
    "CIV": {
     "year": 2024,
     "share": 43.7768
    },
    "GHA": {
-    "year": 2025,
+    "year": 2024,
     "share": 20.5664
    },
    "MLI": {
     "year": 2023,
     "share": 42.2638
    }
+  },
+  "peer_beyond_window": {
+   "GHA": [
+    {
+     "year": 2025,
+     "previous": 2024,
+     "factor_equity": 1.4067,
+     "factor_debt": 1.4067,
+     "rescaled": true
+    }
+   ]
   }
  }
 }

@@ -13,18 +13,25 @@ by the same script.
 
 Kept in: the United Kingdom. UNCTAD says it "saw strong inflows and active M&A and greenfield investment,
 with pronounced financial centre effects, reflecting its dual role as a large market and an investment hub"
-(WIR 2026 ch. I, PDF p.18, re-read Nov 21 2026 with grep_pdf.py). We keep it because it is a large market, not
+(WIR 2026, chapter I, PDF p.30 of the full report, printed page 18). We keep it because it is a large market, not
 only a hub, so dropping it would also drop real investment. The rule with the UK kept in was approved at Gate 2
 (DECISIONS.md, D7). Ids like that belong in code comments only: the table says the reason in plain words (D11).
 The list covers only the economies UNCTAD names in the files on disk. Other places often described as
 financial centres stay in the ranks unless an approved source on disk names them.
+
+Pages are PDF pages of the full report, for WIR 2019 and WIR 2026 alike. Until 2026-11-30 the WIR 2026 rows cited the
+separate chapter I file (wir2026_ch01_en.pdf), whose PDF p.5 and p.18 are the full report's PDF p.17 and p.30, so
+the table mixed two page systems. The claim check of Nov 29 read "chapter I, PDF p.18" as a full-report page, and
+Gate 3 decision G3.12 asked for the UK row to say PDF p.30 (F-20261129-8 re-read both files with
+reviews/fix/scratch/F-20261129-8/s5_find_uk_page.py: the sentence is on chapter-file p.18 and full-report p.30, the
+conduit sentence on chapter-file p.5 and full-report p.17). verify_exclusions.py checks each name on its page.
 """
 from __future__ import annotations
 
 POP_MIN = 1_000_000  # people, WDI SP.POP.TOTL in the rank year
 
 WIR2019 = "data/raw/unctad_wir/t17_unctad_wir2019_en.pdf"
-WIR2026_CH1 = "data/raw/unctad_wir/wir2026_ch01_en.pdf"
+WIR2026 = "data/raw/unctad_wir/t17_unctad_wir2026_en.pdf"  # full report, the file section 7 also cites
 
 _CARIB = ("UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals",
           WIR2019, 230, "World Investment Report 2019, annex table 1, note a")
@@ -35,7 +42,7 @@ _HUB_MUS = ("UNCTAD says it plays the regional hub role in Africa, on a smaller 
 _CONDUIT = ("UNCTAD names it as an important conduit for FDI from third countries",
             WIR2019, 73, "World Investment Report 2019, chapter II")
 _EUROPE = ("UNCTAD names it when it strips conduit flows through major European financial centres",
-           WIR2026_CH1, 5, "World Investment Report 2026, chapter I")
+           WIR2026, 17, "World Investment Report 2026, chapter I")
 
 # iso3, the name exactly as UNCTAD prints it on the cited page (checked by verify_exclusions.py), reason tuple
 FINANCIAL_CENTRES: list[tuple[str, str, tuple]] = [
@@ -69,7 +76,7 @@ KEPT_IN: list[tuple[str, str, tuple]] = [
     ("GBR", "United Kingdom",
      ("UNCTAD calls it both a large market and an investment hub. Kept in the ranks because it is a large market, "
       "not only a hub",
-      WIR2026_CH1, 18, "World Investment Report 2026, chapter I")),
+      WIR2026, 30, "World Investment Report 2026, chapter I")),
 ]
 
 

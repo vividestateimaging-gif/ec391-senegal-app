@@ -8215,3 +8215,177 @@ Edit only content/s4.md, analysis/s4/, charts/s4-*, charts/SCHEMA.md and scripts
 
 When finished, set Status: done in the progress file with a final report, and reply with a short summary: each done_when item met or not, checks run and their results, files changed, the exact heatmap true-value field names, any home-page sentence that needs changing, and AI-check candidates.
 ```
+
+### 2026-11-30 02:34 | Cayden Khullar | human prompt | session 01d7aadd-03f4-4dda-b40b-774838c17cc9
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-30 02:35 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261129-8 s6 Gate 3 fixes | session 01d7aadd-03f4-4dda-b40b-774838c17cc9
+
+```text
+You are running queue task F-20261129-8 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read CLAUDE.md and DECISIONS.md first.
+
+Keep a progress file at `reviews/fix/F-20261129-8.md`. If it already exists, resume from it.
+
+## Task: Gate 3 (s6): Sudan code 736, Ghana 2024 value, UK row page label, shorter note, one legend entry per country
+
+Task text (workflow_ref): `reviews/gate3-questions.md` items 8, 9, 12 (UK row), 18 (s6); `reviews/verify-report.md` F5, F6; `reviews/claims-report.md` section 3; `reviews/grade-report.md` "Small fixes". Read those passages.
+
+**Done when:** (1) The UNCTAD FDI cleaner maps economy code 736 "Sudan (...2011)" to SDN, the affected data/clean file and its MANIFEST row (sha, rows) are updated, and the Sub-Saharan line on s6-inflows-gdp includes Sudan for 2003 to 2011. Any ratio quoted in text that moves is updated, and the 2015 to 2024 headline (1.9%) is confirmed. (2) s6-debt-share-stock cites Ghana's 2024 value, not 2025, and its title window matches what is plotted. (3) The s6-rank-exclusions UK row page label says PDF p.30. (4) The s6-flows-by-sector note is under 1,500 characters, no fact lost. (5) The FDI inflow charts show one legend entry per country (the 2025 preliminary point adds no second entry), done in the chart files if the schema allows it, otherwise the progress file says exactly what the app must do. analysis/s6 run_all byte-identical twice, check_numbers 0 failed, validator passes.
+
+## Decisions that apply (DECISIONS.md)
+- G3.8 Map UNCTAD code 736 to SDN so the Sub-Saharan FDI line includes Sudan for 2003 to 2011.
+- G3.9 s6-debt-share-stock cites Ghana's 2024 value (its 2025 point is a rescaled copy of 2024).
+- G3.12 (your part) The s6-rank-exclusions UK row label says PDF p.30.
+- G3.18 Shorten notes over 1,500 characters. One legend entry per country on the FDI charts.
+- G3.4 D2 widened: the IMF's 2025 net FDI of 3.3% of GDP on home and section 6 stays as it is, labelled as the IMF's ratio.
+- G1.3 WDI GDP for every "% of GDP" (UNCTAD USD flows over WDI GDP). G1.4 2025 FDI shown, labelled preliminary, lighter style.
+- D7 FDI rank rule (leave out economies under 1 million people and UNCTAD's 24 financial centres, UK kept, with all-economy ranks alongside). D8 FDI motive grouping.
+- G3.13 (context) Keep every existing pending-clearance tag. They come off later in F-20261129-12.
+
+## Rubric rows (RUBRIC-CHECKLIST.md, section 6)
+- 6.1 FDI inflows % GDP, 15-20 year series (s6-inflows-gdp, s6-inflows-usd, s6-inflows-by-instrument, s6-rank-table, s6-rank-exclusions)
+- 6.2 FDI stock by source country
+- 6.3 FDI stock by sector (partly answered, s6-flows-by-sector stands in, limit stated)
+- 6.4 Greenfield vs M&A
+- 6.5 What does the sector pattern say foreign firms are looking for? (s6-debt-share-stock among others)
+- 6.6 Does Senegal invest abroad? 6.7 Outward FDI relative to GDP
+
+## Wave 1 source reports
+`reviews/wave1/` (the UNCTAD FDI and BCEAO reports) if you need background on the FDI files and the economy-code mapping.
+
+## Notes from the queue
+Added Nov 29 23:29 from Cayden's Gate 3 answers. Edit only content/s6.md, analysis/s6/, charts/s6-*, the UNCTAD FDI cleaner under scripts/, the data/clean file it writes and its MANIFEST row (edit the row, never run write_manifest.py), and reviews/. Do not edit content/home.md or app/ (report any home number that moves in the progress file). Another agent is working at the same time on s2 and s7 files and config/peers.json: do not touch those. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Run Python with `.venv/bin/python <script>` using the relative path from the repo root (absolute paths to the venv Python were refused by the permission guard last round). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/F-20261129-8/. Rebuild charts only through the section scripts. Section run_all twice byte-identical, check_numbers.py 0 failed, check_content.py, check_cited_numbers.py and find_internal_ids.py show no new flags, `.venv/bin/python scripts/validate_charts.py` passes. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-8.md. Never sign in anywhere.
+
+When finished, set Status: done in the progress file with a final report, and reply with a short summary: each done_when item met or not, checks run and their results, files changed, any home-page number that moves, what the app must do for the legend (if anything), and AI-check candidates.
+```
+
+### 2026-11-30 02:35 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261129-9 s2/s7 Gate 3 fixes | session 01d7aadd-03f4-4dda-b40b-774838c17cc9
+
+```text
+You are running queue task F-20261129-9 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read CLAUDE.md and DECISIONS.md first.
+
+Keep a progress file at `reviews/fix/F-20261129-9.md`. If it already exists, resume from it.
+
+## Task: Gate 3 (s2 and s7): B-READY topic sources, WTO credit for WAEMU's date, 7.7 wording, shorter SEZ note
+
+Task text (workflow_ref): `reviews/gate3-questions.md` items 6, 7, 12 (s7 7.7), 18 (s7-sez-regime); `reviews/verify-report.md` F3, F4; `reviews/claims-report.md` section 3 and row 97. Read those passages.
+
+**Done when:** (1) s2-bready-topics lists sources for all nine IC.BRE.* topic series it shows. (2) s7-integration-stages credits WAEMU's customs-union date (1 Jan 2000) to the WTO RTA database, and the BCEAO is cited only for the member list (the BCEAO chronology's planned 1 Jan 1998 start may be added as history). Building the bloc dates from data/clean is skipped. (3) content/s7.md 7.7 and s7-restrictions say goods from the three countries keep ECOWAS free-trade treatment until ECOWAS settles the terms of its future relationship with them (or equivalent), not "until further notice". (4) The s7-sez-regime note is under 1,500 characters, no fact lost. analysis/s2 and analysis/s7 run_all byte-identical twice, check_numbers 0 failed, validator passes.
+
+## Decisions that apply (DECISIONS.md)
+- G3.6 Credit the WTO RTA database for WAEMU's customs-union date (1 Jan 2000) on s7-integration-stages. Building the bloc dates from data/clean instead of config/peers.json is skipped for now.
+- G3.7 Add the nine missing B-READY topic sources to s2-bready-topics.
+- G3.12 (your part) s7 7.7 says "until ECOWAS settles the terms of its future relationship with them".
+- G3.18 Shorten notes over 1,500 characters (s7-sez-regime is yours).
+- G1.7 B-READY 2025 is the main business-climate measure, pillar scores vs peers, Doing Business 2020 as old context.
+- G1.9 Official texts (ECOWAS, AU/AfCFTA, USTR, FAOLEX) for dates and legal status only, pending Ramondo, with approved fallbacks (BCEAO for the ECOWAS exits). Burkina Faso, Mali and Niger left ECOWAS on 29 Jan 2025 (BCEAO) and stay in WAEMU.
+- D10, D11, D17 from Gate 2 (top-quarter rule, no internal ids in chart text, D17c Guinea-Bissau's suspension stays off s7, D17d "of these 15" in the AfCFTA sentence).
+- G3.13 (context) Keep every existing pending-clearance tag. They come off later in F-20261129-12.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- 2.3 B-READY / Doing Business rank and score vs region (s2-bready-pillars, s2-bready-topics, s2-doing-business, s2-index-ranks)
+- 2.7 Global AND regional rank on each index, plus what it implies for trade and investment
+- 7.3 Regional bloc and stage of integration (s7-integration-stages and s7-bloc-members, pending G1.9)
+- 7.6 SEZs / export processing zones and their role in FDI (s7-sez-regime, pending G1.9)
+- 7.7 Recent restrictions or controversies (s7-restrictions, pending G1.9)
+
+## Wave 1 source reports
+`reviews/wave1/` (the B-READY, WTO and bloc membership reports, and T1.5 for config/peers.json) if you need background.
+
+## Notes from the queue
+Added Nov 29 23:29 from Cayden's Gate 3 answers. Edit only content/s2.md, content/s7.md, analysis/s2/, analysis/s7/, charts/s2-*, charts/s7-*, config/peers.json (source wording only) and reviews/. Do not edit content/home.md or app/. Another agent is working at the same time on s6 files, the UNCTAD FDI cleaner and data/MANIFEST.csv: do not touch those. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Run Python with `.venv/bin/python <script>` using the relative path from the repo root (absolute paths to the venv Python were refused by the permission guard last round). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/F-20261129-9/. Rebuild charts only through the section scripts. Section run_all twice byte-identical, check_numbers.py 0 failed, check_content.py, check_cited_numbers.py and find_internal_ids.py show no new flags, `.venv/bin/python scripts/validate_charts.py` passes. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-9.md. Never sign in anywhere.
+
+When finished, set Status: done in the progress file with a final report, and reply with a short summary: each done_when item met or not, checks run and their results, files changed, any home-page sentence that needs changing, and AI-check candidates.
+```
+
+### 2026-11-30 06:33 | Cayden Khullar | human prompt | session 49a73dec-ffe6-4731-bcf6-cd8c9c6df67a
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-30 06:33 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261129-8 s6 Gate 3 fixes | session 49a73dec-ffe6-4731-bcf6-cd8c9c6df67a
+
+```text
+You are running queue task F-20261129-8 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read CLAUDE.md and DECISIONS.md first.
+
+RESUME: this is attempt 2. Attempt 1 was cut off by the usage limit after reading and taking a baseline. Your progress file `reviews/fix/F-20261129-8.md` exists and scratch scripts are in `reviews/fix/scratch/F-20261129-8/` (including hashes/before.json, the pre-change baseline, and inspection scripts for Sudan, WDI, note lengths, the Ghana IIP and the UK page). No repo files outside reviews/ were changed. Read the progress file and those scratch scripts and continue from there. Do not start over. Log what you do in the progress file as you go.
+
+Keep a progress file at `reviews/fix/F-20261129-8.md`. If it already exists, resume from it.
+
+## Task: Gate 3 (s6): Sudan code 736, Ghana 2024 value, UK row page label, shorter note, one legend entry per country
+
+Task text (workflow_ref): `reviews/gate3-questions.md` items 8, 9, 12 (UK row), 18 (s6); `reviews/verify-report.md` F5, F6; `reviews/claims-report.md` section 3; `reviews/grade-report.md` "Small fixes". Read those passages.
+
+**Done when:** (1) The UNCTAD FDI cleaner maps economy code 736 "Sudan (...2011)" to SDN, the affected data/clean file and its MANIFEST row (sha, rows) are updated, and the Sub-Saharan line on s6-inflows-gdp includes Sudan for 2003 to 2011. Any ratio quoted in text that moves is updated, and the 2015 to 2024 headline (1.9%) is confirmed. (2) s6-debt-share-stock cites Ghana's 2024 value, not 2025, and its title window matches what is plotted. (3) The s6-rank-exclusions UK row page label says PDF p.30. (4) The s6-flows-by-sector note is under 1,500 characters, no fact lost. (5) The FDI inflow charts show one legend entry per country (the 2025 preliminary point adds no second entry), done in the chart files if the schema allows it, otherwise the progress file says exactly what the app must do. analysis/s6 run_all byte-identical twice, check_numbers 0 failed, validator passes.
+
+## Decisions that apply (DECISIONS.md)
+- G3.8 Map UNCTAD code 736 to SDN so the Sub-Saharan FDI line includes Sudan for 2003 to 2011.
+- G3.9 s6-debt-share-stock cites Ghana's 2024 value (its 2025 point is a rescaled copy of 2024).
+- G3.12 (your part) The s6-rank-exclusions UK row label says PDF p.30.
+- G3.18 Shorten notes over 1,500 characters. One legend entry per country on the FDI charts.
+- G3.4 D2 widened: the IMF's 2025 net FDI of 3.3% of GDP on home and section 6 stays as it is, labelled as the IMF's ratio.
+- G1.3 WDI GDP for every "% of GDP" (UNCTAD USD flows over WDI GDP). G1.4 2025 FDI shown, labelled preliminary, lighter style.
+- D7 FDI rank rule (leave out economies under 1 million people and UNCTAD's 24 financial centres, UK kept, with all-economy ranks alongside). D8 FDI motive grouping.
+- G3.13 (context) Keep every existing pending-clearance tag. They come off later in F-20261129-12.
+
+## Rubric rows (RUBRIC-CHECKLIST.md, section 6)
+- 6.1 FDI inflows % GDP, 15-20 year series (s6-inflows-gdp, s6-inflows-usd, s6-inflows-by-instrument, s6-rank-table, s6-rank-exclusions)
+- 6.2 FDI stock by source country
+- 6.3 FDI stock by sector (partly answered, s6-flows-by-sector stands in, limit stated)
+- 6.4 Greenfield vs M&A
+- 6.5 What does the sector pattern say foreign firms are looking for? (s6-debt-share-stock among others)
+- 6.6 Does Senegal invest abroad? 6.7 Outward FDI relative to GDP
+
+## Wave 1 source reports
+`reviews/wave1/` (the UNCTAD FDI and BCEAO reports) if you need background on the FDI files and the economy-code mapping.
+
+## Notes from the queue
+Added Nov 29 23:29 from Cayden's Gate 3 answers. Edit only content/s6.md, analysis/s6/, charts/s6-*, the UNCTAD FDI cleaner under scripts/, the data/clean file it writes and its MANIFEST row (edit the row, never run write_manifest.py), and reviews/. Do not edit content/home.md or app/ (report any home number that moves in the progress file). Another agent is working at the same time on s2 and s7 files and config/peers.json: do not touch those. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Run Python with `.venv/bin/python <script>` using the relative path from the repo root (absolute paths to the venv Python were refused by the permission guard). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/F-20261129-8/. Rebuild charts only through the section scripts. Section run_all twice byte-identical, check_numbers.py 0 failed, check_content.py, check_cited_numbers.py and find_internal_ids.py show no new flags, `.venv/bin/python scripts/validate_charts.py` passes. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-8.md. Never sign in anywhere.
+
+When finished, set Status: done in the progress file with a final report, and reply with a short summary: each done_when item met or not, checks run and their results, files changed, any home-page number that moves, what the app must do for the legend (if anything), and AI-check candidates.
+```
+
+### 2026-11-30 06:33 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261129-9 s2/s7 Gate 3 fixes | session 49a73dec-ffe6-4731-bcf6-cd8c9c6df67a
+
+```text
+You are running queue task F-20261129-9 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read CLAUDE.md and DECISIONS.md first.
+
+RESUME: this is attempt 2. Attempt 1 was cut off by the usage limit after reading and taking a baseline. Your progress file `reviews/fix/F-20261129-9.md` exists and scratch files are in `reviews/fix/scratch/F-20261129-9/` (hashes_before.json and snapshot_before.json are the pre-change baseline, plus snapshot.py, check_f3_sources.py and chrono_p86_layout.py). No repo files outside reviews/ were changed. Read the progress file and those scratch files and continue from there. Do not start over. Log what you do in the progress file as you go.
+
+Keep a progress file at `reviews/fix/F-20261129-9.md`. If it already exists, resume from it.
+
+## Task: Gate 3 (s2 and s7): B-READY topic sources, WTO credit for WAEMU's date, 7.7 wording, shorter SEZ note
+
+Task text (workflow_ref): `reviews/gate3-questions.md` items 6, 7, 12 (s7 7.7), 18 (s7-sez-regime); `reviews/verify-report.md` F3, F4; `reviews/claims-report.md` section 3 and row 97. Read those passages.
+
+**Done when:** (1) s2-bready-topics lists sources for all nine IC.BRE.* topic series it shows. (2) s7-integration-stages credits WAEMU's customs-union date (1 Jan 2000) to the WTO RTA database, and the BCEAO is cited only for the member list (the BCEAO chronology's planned 1 Jan 1998 start may be added as history). Building the bloc dates from data/clean is skipped. (3) content/s7.md 7.7 and s7-restrictions say goods from the three countries keep ECOWAS free-trade treatment until ECOWAS settles the terms of its future relationship with them (or equivalent), not "until further notice". (4) The s7-sez-regime note is under 1,500 characters, no fact lost. analysis/s2 and analysis/s7 run_all byte-identical twice, check_numbers 0 failed, validator passes.
+
+## Decisions that apply (DECISIONS.md)
+- G3.6 Credit the WTO RTA database for WAEMU's customs-union date (1 Jan 2000) on s7-integration-stages. Building the bloc dates from data/clean instead of config/peers.json is skipped for now.
+- G3.7 Add the nine missing B-READY topic sources to s2-bready-topics.
+- G3.12 (your part) s7 7.7 says "until ECOWAS settles the terms of its future relationship with them".
+- G3.18 Shorten notes over 1,500 characters (s7-sez-regime is yours).
+- G1.7 B-READY 2025 is the main business-climate measure, pillar scores vs peers, Doing Business 2020 as old context.
+- G1.9 Official texts (ECOWAS, AU/AfCFTA, USTR, FAOLEX) for dates and legal status only, pending Ramondo, with approved fallbacks (BCEAO for the ECOWAS exits). Burkina Faso, Mali and Niger left ECOWAS on 29 Jan 2025 (BCEAO) and stay in WAEMU.
+- D10, D11, D17 from Gate 2 (top-quarter rule, no internal ids in chart text, D17c Guinea-Bissau's suspension stays off s7, D17d "of these 15" in the AfCFTA sentence).
+- G3.13 (context) Keep every existing pending-clearance tag. They come off later in F-20261129-12.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- 2.3 B-READY / Doing Business rank and score vs region (s2-bready-pillars, s2-bready-topics, s2-doing-business, s2-index-ranks)
+- 2.7 Global AND regional rank on each index, plus what it implies for trade and investment
+- 7.3 Regional bloc and stage of integration (s7-integration-stages and s7-bloc-members, pending G1.9)
+- 7.6 SEZs / export processing zones and their role in FDI (s7-sez-regime, pending G1.9)
+- 7.7 Recent restrictions or controversies (s7-restrictions, pending G1.9)
+
+## Wave 1 source reports
+`reviews/wave1/` (the B-READY, WTO and bloc membership reports, and T1.5 for config/peers.json) if you need background.
+
+## Notes from the queue
+Added Nov 29 23:29 from Cayden's Gate 3 answers. Edit only content/s2.md, content/s7.md, analysis/s2/, analysis/s7/, charts/s2-*, charts/s7-*, config/peers.json (source wording only) and reviews/. Do not edit content/home.md or app/. Another agent is working at the same time on s6 files, the UNCTAD FDI cleaner and data/MANIFEST.csv: do not touch those. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Run Python with `.venv/bin/python <script>` using the relative path from the repo root (absolute paths to the venv Python were refused by the permission guard). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/F-20261129-9/. Rebuild charts only through the section scripts. Section run_all twice byte-identical, check_numbers.py 0 failed, check_content.py, check_cited_numbers.py and find_internal_ids.py show no new flags, `.venv/bin/python scripts/validate_charts.py` passes. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-9.md. Never sign in anywhere.
+
+When finished, set Status: done in the progress file with a final report, and reply with a short summary: each done_when item met or not, checks run and their results, files changed, any home-page sentence that needs changing, and AI-check candidates.
+```

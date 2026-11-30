@@ -1,17 +1,24 @@
-# Needs you (updated Mon Nov 30, 02:05)
+# Needs you (updated Mon Nov 30, 06:58)
 
-**Live site: https://ec391-senegal-app.vercel.app**. This round finished three Gate 3 fix tasks: section 9 and the 2025 first-LNG-shipment row of the section 1 timeline, gravity and section 5, and section 4. They are in the repo but not on the live site yet, because the deploy comes later in the fix chain. The chart check passes 146 of 146. Next round runs the section 6 fixes and the section 2 and 7 fixes. The home and app fixes follow, then the clearance cleanup from Thu Dec 3.
+**Live site: https://ec391-senegal-app.vercel.app**. This round finished two more Gate 3 fix tasks: section 6 (FDI) and sections 2 and 7. They are in the repo but not on the live site yet. The chart check passes 146 of 146. Next round runs the home page fixes and the app fixes. The clearance cleanup follows from Thu Dec 3.
 
 ## Today and tomorrow
 
 1. **Send Packet 2 to the group today, Mon Nov 30 (task P2-SEND).** Attach `approvals/Packet-2-Senegal-App-Review.pdf` in the group chat and paste the message in `approvals/APPROVALS.md` section A5. Replies are due Wed Dec 2, 11:59pm. Then drop `inbox/done.md` saying "sent Packet 2" with the date, and paste replies with names into `inbox/group-packet2.md`.
-2. **Email Ramondo today and go to office hours Tue Dec 1.** Your correction is applied: A1 is marked never sent in `approvals/APPROVALS.md`, and `SOURCES.md`, `BUILD-MAP.md` and `DECISIONS.md` no longer say she was asked Nov 8. The questions are in `reviews/office-hours.md`. Put her answers in `inbox/ramondo-reply.md`. If there is no answer by Wed Dec 2 at 6pm, the fallbacks become final (G3.13).
+2. **Email Ramondo today and go to office hours Tue Dec 1.** The questions are in `reviews/office-hours.md`. Put her answers in `inbox/ramondo-reply.md`. If there is no answer by Wed Dec 2 at 6pm, the fallbacks become final (G3.13).
 
 ## New this round: decide or write
 
-3. **Your Gate 3 item 1 rested on a checker error.** The fix agent found that the BCEAO March 2026 report does say LNG shipments started (PDF page 44, paragraph 112). The claim checker missed it. The sentence is deleted as you asked, and no fact is lost, because ANSD now backs the LNG date. To restore it, write "restore the BCEAO LNG sentence" in an inbox note. Otherwise do nothing.
-4. **"Our take" on the new AI-check candidates.** They are in `reviews/ai-checks/F-20261129-5.md`, `F-20261129-6.md` and `F-20261129-7.md`. The best ones are the checker missing the BCEAO LNG quote and the checker claiming that no DESTA withdrawal file was saved (two were). Also, the `AI-CHECKS.md` entry dated 2026-11-28 still says no DESTA withdrawal file exists. It needs an update line in your words. Put everything in `inbox/ai-checks-our-take-2.md`. The 11 round-4 candidates (`reviews/ai-checks/T5.1-r4.md`, `T5.2-r4.md`, `T5.3-r4.md`) also still have no take.
-5. **Optional data request for section 4.** The new HS 4 tables rank Senegal only among the 15 West African economies. World and Sub-Saharan ranks at HS 4 would need the full BACI file re-downloaded (it is large and not on the Mac). Write "pull BACI HS 4" or "skip".
+3. **The checker was partly wrong about WAEMU's customs-union date.** The site now credits the WTO for 1 January 2000, as you decided. The fix agent found that the BCEAO chronology also gives 1 January 2000 (PDF page 86), so the checker's claim that the BCEAO gives a different date was wrong. Write "add BCEAO as a second source" or "WTO only". If you say nothing, it stays WTO only.
+4. **One Gate 3 instruction could not be applied word for word.** The UK row in the FDI exclusions table cited a different PDF from the one the checker read. Writing "p.30" against the old file would have been wrong. So the agent switched those rows to the full World Investment Report 2026, where the UK really is on p.30. Nothing to do unless you object.
+5. **"Our take" on the AI-check candidates.** New this round: `reviews/ai-checks/F-20261129-8.md` (4 candidates) and `F-20261129-9.md` (2). The best ones:
+   - The verifier's script treated missing values as zero, so its estimate of Sudan's effect was off.
+   - The checker missed the BCEAO's 1 January 2000 entry. The round-4 candidate about this ("credited to BCEAO, which gives a different date") should not go into `AI-CHECKS.md` as written.
+   - "Until further notice" came from the AI-written Wave 1 research notes. In the ECOWAS statement it is about passports and free movement, not goods.
+
+   Still without a take: `F-20261129-5.md`, `-6.md` and `-7.md` (the BCEAO LNG quote the checker missed, and the DESTA file it said was missing), and the 11 round-4 candidates in `T5.1-r4.md`, `T5.2-r4.md` and `T5.3-r4.md`. The `AI-CHECKS.md` entry dated 2026-11-28 still says no DESTA withdrawal file exists, so it needs an update line in your words. Put everything in `inbox/ai-checks-our-take-2.md`.
+6. **The BCEAO LNG sentence (from last round).** It was deleted on the strength of a checker error. ANSD backs the LNG date, so no fact is lost. To put it back, write "restore the BCEAO LNG sentence". Otherwise do nothing.
+7. **Optional data request for section 4.** The HS 4 tables rank Senegal only among 15 West African economies. World and Sub-Saharan ranks would need the full BACI file re-downloaded. Write "pull BACI HS 4" or "skip".
 
 ## Still waiting on you
 
@@ -38,7 +45,7 @@
 
 ## Queue note
 
-Fix agents could run Python only when the command used the relative form `.venv/bin/python <script>`. Absolute paths were refused, because nobody can answer a permission prompt during a round. Two agents lost time to this before the gravity agent found the form that works. Adding `Bash(.venv/bin/python:*)` to the allow list in `.claude/settings.json` would prevent it. Nothing was skipped.
+This round both agents ran Python with the relative form `.venv/bin/python <script>` and were not blocked. Adding `Bash(.venv/bin/python:*)` to the allow list in `.claude/settings.json` would still guard against the earlier refusals.
 
 ## When replies arrive
 

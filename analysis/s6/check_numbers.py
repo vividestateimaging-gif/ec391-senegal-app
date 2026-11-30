@@ -96,10 +96,11 @@ def main() -> int:
         r = ratio("inflow", y)
         check(f"SEN inflow % WDI GDP {y}", close(r["SEN"], inf["sen"][str(y)], 0.001), f"{r['SEN']:.4f} vs {inf['sen'][str(y)]}")
     s = series("s6-inflows-gdp", "Senegal")
-    check("chart s6-inflows-gdp Senegal ends at the last final year", s["x"][-1] == inf["last_final"])
-    check("chart value 2024 equals recomputation", close(s["y"][-1], ratio("inflow", 2024)["SEN"], 0.001))
-    p = series("s6-inflows-gdp", "Senegal, 2025 preliminary")
-    check("preliminary segment is 2024-2025", p["x"] == [2024, 2025])
+    pr, lf = inf["prelim_year"], inf["last_final"]
+    check("chart s6-inflows-gdp: Senegal is one series running to the preliminary year, which preliminary_x marks",
+          s["x"][-1] == pr and chart("s6-inflows-gdp").get("preliminary_x") == [pr])
+    for y in (lf, pr):
+        check(f"chart value {y} equals recomputation", close(s["y"][s["x"].index(y)], ratio("inflow", y)["SEN"], 0.001))
     for y, key in ((2024, "2024"), (2023, "2023"), (2025, "2025")):
         for rule in (True, False):
             g, gn, rr, rn = ranks(ratio("inflow", y), y, rule)
@@ -120,6 +121,38 @@ def main() -> int:
     both = [i for i in d.index if pd.notna(gdp.get((i, y)))]
     ssa_r = d[both].sum() * 1e6 / sum(gdp[(i, y)] for i in both) * 100
     check("SSA 2024 sum-over-sum", close(ssa_r, inf["ssa"]["2024"], 0.001), f"{ssa_r:.4f}")
+
+    # Sudan: UNCTAD files it up to 2011 as 'Sudan (...2011)' (code 736). The cleaner maps that code to SDN, so the
+    # regional lines include Sudan in 2003-2011. Without it the inflow line was 0.10 to 0.15 points too low in 2003-2006.
+    s736 = fs[fs["unctad_code"] == "736"]
+    check("clean file: every UNCTAD code 736 row ('Sudan (...2011)') carries iso3 SDN and row_type economy",
+          len(s736) > 0 and bool((s736["iso3"] == "SDN").all()) and bool((s736["row_type"] == "economy").all()),
+          f"{len(s736)} rows")
+    for measure in ("inflow", "inward_stock"):
+        sdn = eco[(eco["iso3"] == "SDN") & (eco["measure"] == measure)]
+        check(f"clean file: one Sudan {measure} row per year (codes 736 and 729 never share a year)",
+              not sdn["year"].duplicated().any())
+
+    def ssa_line(measure: str, yy: int) -> tuple[float, list]:
+        dd = eco[(eco["measure"] == measure) & (eco["year"] == yy) & eco["iso3"].isin(ssa)].set_index("iso3")["value"]
+        dd = dd.dropna()
+        bb = [i for i in dd.index if pd.notna(gdp.get((i, yy)))]
+        return dd[bb].sum() * 1e6 / sum(gdp[(i, yy)] for i in bb) * 100, bb
+
+    for cid, measure in (("s6-inflows-gdp", "inflow"), ("s6-inward-stock-gdp", "inward_stock")):
+        agg = next(t for t in chart(cid)["data"]["series"] if t["iso3"] == "SSF")
+        line = dict(zip(agg["x"], agg["y"]))
+        for yy in (2003, 2006, 2011):
+            v, bb = ssa_line(measure, yy)
+            check(f"{cid}: the Sub-Saharan line in {yy} includes Sudan and equals the sum over sum",
+                  "SDN" in bb and close(v, line[yy], 0.0005), f"{v:.4f} vs {line[yy]}")
+        check(f"{cid}: the note says UNCTAD's 'Sudan (...2011)' counts as Sudan",
+              "as 'Sudan (...2011)', counted here as Sudan" in chart(cid)["note"])
+    a0, a1 = inf["avg_final_years"]
+    avg_ssa = sum(ssa_line("inflow", yy)[0] for yy in range(a0, a1 + 1)) / (a1 - a0 + 1)
+    check(f"SSA {a0}-{a1} average inflow (the page's headline) equals the facts and rounds the same",
+          close(avg_ssa, inf["ssa_avg_final"], 0.0001) and f"{avg_ssa:.1f}" == f"{inf['ssa_avg_final']:.1f}",
+          f"{avg_ssa:.4f}, shown as {avg_ssa:.1f}%")
     wf = rd("macro_fdi.csv")
     wssf = wf[(wf["iso3"] == "SSF") & (wf["indicator_code"] == "BX.KLT.DINV.WD.GD.ZS")].set_index("year")["value"]
     print(f"info WDI's own SSF FDI % GDP 2024 = {wssf.get(2024):.3f} vs our UNCTAD sum-over-sum {ssa_r:.3f}")
@@ -144,6 +177,25 @@ def main() -> int:
     iip = iip.pivot_table(index="year", columns="instrument", values="value")
     s15 = iip.at[2015, "debt_instruments"] / (iip.at[2015, "debt_instruments"] + iip.at[2015, "equity_total"]) * 100
     check("stock debt share 2015", close(s15, ins["stock_debt_share"]["2015"], 0.001), f"{s15:.2f}")
+    # every series of the debt-share chart stays inside Senegal's years, so the title window is what is plotted, and
+    # Ghana's latest figure comes from inside it (its 2025 IMF positions are its 2024 ones times one factor)
+    dsc = chart("s6-debt-share-stock")
+    w0, w1 = dsc["data"]["series"][0]["x"][0], dsc["data"]["series"][0]["x"][-1]
+    plotted = sorted({x for t in dsc["data"]["series"] for x, v in zip(t["x"], t["y"]) if v is not None})
+    check(f"s6-debt-share-stock: the title says {w0}-{w1} and nothing outside it is plotted",
+          f"{w0}-{w1}" in dsc["title"] and plotted[0] >= w0 and plotted[-1] <= w1, f"plotted {plotted[0]}-{plotted[-1]}")
+    gha = fc[(fc["iso3"] == "GHA") & fc["source"].str.startswith("IMF IIP") & (fc["measure"] == "iip_di_inward_position")]
+    gha = gha.pivot_table(index="year", columns="instrument", values="value").dropna()
+    gl = max(y for y in gha.index if y <= w1)
+    gshare = gha.at[gl, "debt_instruments"] / (gha.at[gl, "debt_instruments"] + gha.at[gl, "equity_total"]) * 100
+    ghana_txt = f"Ghana {gshare:.1f}% in {gl}"
+    check(f"s6-debt-share-stock: the takeaway cites Ghana's {gl} value ({ghana_txt})", ghana_txt in dsc["takeaway"])
+    later = [y for y in gha.index if y > w1]
+    for y in later:
+        prev = max(z for z in gha.index if z < y)
+        r_eq, r_debt = gha.at[y, "equity_total"] / gha.at[prev, "equity_total"], gha.at[y, "debt_instruments"] / gha.at[prev, "debt_instruments"]
+        check(f"Ghana {y}: equity and debt are {prev}'s times one factor ({r_eq:.6f} and {r_debt:.6f}), as the note says",
+              abs(r_eq - r_debt) < 1e-6 * r_eq and f"multiplied by {r_eq:.2f}" in dsc["note"])
 
     # --- 6.2 sources
     fb = rd("fdi_by_source.csv")
@@ -329,20 +381,25 @@ def main() -> int:
     check("WAEMU sector series carry the bloc code, the computed remainder none",
           all((s.get("iso3") == "WAEMU") != s["name"].startswith("Other sectors") for s in wc["data"]["series"]))
 
-    # --- 2025 is preliminary for every economy: its own dotted series, never inside a final series
-    pr, lf = inf["prelim_year"], inf["last_final"]
-    for cid in ("s6-inflows-gdp", "s6-inward-stock-gdp", "s6-outflows-gdp", "s6-outward-stock-gdp"):
-        ss = chart(cid)["data"]["series"]
-        final_pr = [s["name"] for s in ss if not s.get("preliminary") and pr in s["x"]]
-        pre = [s for s in ss if s.get("preliminary")]
-        odd = [s["name"] for s in pre if s["x"] != [lf, pr] or s.get("dash") != "dot"
-               or not s["name"].endswith(f"{pr} preliminary") or s["y"][-1] is None]
-        order = [s["name"] for s in pre if not any(t["iso3"] == s["iso3"] and not t.get("preliminary")
-                                                   for t in ss[:ss.index(s)])]
-        check(f"{cid}: no {pr} point inside a final series", not final_pr, str(final_pr[:3]))
-        check(f"{cid}: {len(pre)} preliminary series, each {lf}-{pr}, dotted, after its own final series",
-              not odd and not order and len({s["iso3"] for s in pre}) == len(pre), str(odd[:3] + order[:3]))
-        check(f"{cid}: the regional aggregate's {pr} point is preliminary too", any(s["iso3"] == "SSF" for s in pre))
+    # --- 2025 is preliminary for every economy. Each economy is one series running to 2025, so the legend has one entry
+    # per economy, and the chart's preliminary_x makes the app draw every 2025 point lighter (a forecast series would
+    # limit the marking to forecast series, so there must be none)
+    for cid in ("s6-inflows-gdp", "s6-inflows-usd", "s6-inward-stock-gdp", "s6-outflows-gdp", "s6-outward-stock-gdp"):
+        cj = chart(cid)
+        ss = cj["data"]["series"]
+        isos = [t["iso3"] for t in ss]
+        check(f"{cid}: preliminary_x is [{pr}] and no series is a forecast, so every {pr} point is drawn lighter",
+              cj.get("preliminary_x") == [pr] and not any(t.get("forecast") for t in ss))
+        check(f"{cid}: one series per economy ({len(ss)} series), so one legend entry each, none of them preliminary",
+              len(isos) == len(set(isos)) and not any("preliminary" in t or "preliminary" in t["name"] for t in ss),
+              str([t["name"] for t in ss if "preliminary" in t["name"]][:3]))
+        sen_t = next(t for t in ss if t["iso3"] == "SEN")
+        check(f"{cid}: Senegal's {pr} value sits in its own series",
+              pr in sen_t["x"] and sen_t["y"][sen_t["x"].index(pr)] is not None)
+        if cid != "s6-inflows-usd":
+            agg = next((t for t in ss if t["iso3"] == "SSF"), None)
+            check(f"{cid}: the regional aggregate runs to {pr} too, so its {pr} point is drawn lighter",
+                  agg is not None and agg["x"][-1] == pr and agg["y"][-1] is not None)
 
     # --- 6.4 greenfield and M&A
     gm = rd("fdi_greenfield_ma.csv")
@@ -378,6 +435,21 @@ def main() -> int:
     # --- every s6 chart: sources in the manifest, text rules, iso3 on series
     man = pd.read_csv(ROOT / "data" / "MANIFEST.csv", dtype=str, keep_default_na=False)
     urls = set(man["url"])
+
+    # --- the rank rule table: each row's source cell is its entry's report and PDF page, each report is a listed
+    # source, and every WIR page is a page of the full report (the UK row: full WIR 2026 report, PDF p.30)
+    rx = chart("s6-rank-exclusions")
+    cells = {r[1]: r[4] for r in rx["data"]["rows"] if r[1]}
+    src_urls = {s["url"] for s in rx["sources"]}
+    bad = [e["iso3"] for e in ex.entries() if cells.get(e["iso3"]) != f"UNCTAD {e['document']}, PDF p.{e['pdf_page']}"
+           or man.loc[man["file"] == e["file"], "url"].iloc[0] not in src_urls]
+    check("rank rule table: every economy's source cell is its report and PDF page, and that report is a listed source",
+          not bad, str(bad))
+    uk = next(e for e in ex.entries() if e["iso3"] == "GBR")
+    check("rank rule table: the United Kingdom row cites the full WIR 2026 report at PDF p.30 (printed page 18)",
+          uk["file"] == ex.WIR2026 and uk["pdf_page"] == 30 and cells["GBR"].endswith("PDF p.30"), cells["GBR"])
+    check("rank rule table: every WIR page is a full-report page (no chapter file among the files or sources)",
+          all("_ch0" not in e["file"] for e in ex.entries()) and all("_ch0" not in u for u in src_urls))
     for p in sorted(CHARTS.glob("s6-*.json")):
         cj = json.loads(p.read_text(encoding="utf-8"))
         bad = [s["url"] for s in cj["sources"] if s["url"] not in urls]
@@ -386,6 +458,8 @@ def main() -> int:
         if cj["type"] == "table":
             text += " ".join(str(x) for row in cj["data"]["rows"] for x in row)
         check(f"{p.stem}: no em dash, en dash or semicolon", not any(ch in text for ch in ("—", "–", ";")))
+        check(f"{p.stem}: note under 1,500 characters and takeaway at most 600 (notes are footnotes, not essays)",
+              len(cj["note"]) < 1500 and len(cj["takeaway"]) <= 600, f"note {len(cj['note'])}, takeaway {len(cj['takeaway'])}")
         if cj["type"] != "table":
             # residual categories ("Not specified", the computed "Other sectors") are not countries
             miss = [s["name"] for s in cj["data"]["series"]
@@ -401,6 +475,9 @@ def main() -> int:
     check("takeaways.md: the mirror-data line keeps reported zeros apart from published figures",
           mline.count("reported as zero in") == len(zk), f"{len(zk)} economies with zero years")
     page = (ROOT / "content" / "s6.md").read_text(encoding="utf-8")
+    check(f"content/s6.md and takeaways.md cite Ghana's debt share for {gl}, the last year in the chart's window "
+          f"({ghana_txt}), and no later year", ghana_txt in page and ghana_txt in tx
+          and not any(f"Ghana {gshare:.1f}% in {y}" in page + tx for y in later))
     gap_line = next((ln for ln in page.splitlines() if "an investor with no point was not listed separately" in ln), "")
     # tz: the trend's reported zeros, re-derived from the clean file above
     tz_names = [s["name"] for s in chart("s6-stock-source-trend")["data"]["series"] if s.get("iso3") in tz]

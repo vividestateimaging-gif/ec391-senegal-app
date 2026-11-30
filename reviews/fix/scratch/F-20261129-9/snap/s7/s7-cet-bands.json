@@ -1,0 +1,112 @@
+{
+ "id": "s7-cet-bands",
+ "title": "Senegal's tariff by ECOWAS common external tariff band, 2025",
+ "subtitle": "The top band (35%) is above Senegal's 30% WTO ceiling",
+ "type": "bar",
+ "x_label": "Common external tariff band (duty rate and the goods it covers)",
+ "y_label": "Share, % of subheadings or of import value",
+ "units": "percent",
+ "data": {
+  "series": [
+   {
+    "name": "Agricultural subheadings, 2025 (% of subheadings)",
+    "iso3": "SEN",
+    "x": [
+     "0% (essential social goods)",
+     "5% (raw materials and capital goods)",
+     "10% (intermediate goods)",
+     "20% (final consumer goods)",
+     "35% (goods specifically for economic development)"
+    ],
+    "y": [
+     0.0,
+     26.6,
+     18.9,
+     43.8,
+     10.8
+    ]
+   },
+   {
+    "name": "Non-agricultural subheadings, 2025 (% of subheadings)",
+    "iso3": "SEN",
+    "x": [
+     "0% (essential social goods)",
+     "5% (raw materials and capital goods)",
+     "10% (intermediate goods)",
+     "20% (final consumer goods)",
+     "35% (goods specifically for economic development)"
+    ],
+    "y": [
+     2.0,
+     40.5,
+     21.4,
+     35.5,
+     0.5
+    ]
+   },
+   {
+    "name": "Agricultural imports, 2024 (% of import value)",
+    "iso3": "SEN",
+    "x": [
+     "0% (essential social goods)",
+     "5% (raw materials and capital goods)",
+     "10% (intermediate goods)",
+     "20% (final consumer goods)",
+     "35% (goods specifically for economic development)"
+    ],
+    "y": [
+     0.0,
+     37.9,
+     36.0,
+     15.8,
+     10.3
+    ]
+   },
+   {
+    "name": "Non-agricultural imports, 2024 (% of import value)",
+    "iso3": "SEN",
+    "x": [
+     "0% (essential social goods)",
+     "5% (raw materials and capital goods)",
+     "10% (intermediate goods)",
+     "20% (final consumer goods)",
+     "35% (goods specifically for economic development)"
+    ],
+    "y": [
+     15.7,
+     36.7,
+     29.8,
+     17.5,
+     0.3
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Senegal",
+   "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SN_e.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "short": "WTO Trade Policy Review (2017), WAEMU report",
+   "year": "2017",
+   "name": "WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members",
+   "url": "https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables (all WTO members)",
+   "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "The ECOWAS common external tariff took effect on 1 January 2015 with 5 bands (0%, 5%, 10%, 20% and 35%) (WTO Trade Policy Review (2017), WAEMU report, para 3.43, and WTO Trade Policy Review (2017), WAEMU report, para 3.40 for the start date). The WTO profile reports shares by duty range (duty-free, 0 to 5%, 5 to 10%, 15 to 25% and 25 to 50%). Senegal has exactly 5 distinct applied rates and a maximum of 35%, and the ranges between bands are empty, so each range holds one band and we label it with that band. Shares of subheadings are pro rata shares of HS six-digit subheadings (2025). Import shares use 2024 import values. Every subheading is bound at no more than 30%, so all of the 35% band is above the binding.",
+ "takeaway": "The largest group of agricultural subheadings (43.8%) is in the 20% band. The 35% top band, which breaks Senegal's 30% WTO ceiling, covers 10.8% of agricultural subheadings and 10.3% of agricultural import value, but only 0.5% of non-agricultural subheadings.",
+ "rubric_rows": [
+  "7.1",
+  "7.3"
+ ],
+ "script": "analysis/s7/tariffs.py",
+ "section": "7"
+}

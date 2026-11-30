@@ -1,0 +1,126 @@
+{
+ "id": "s7-tariff-peers",
+ "title": "Average MFN applied tariff, Senegal and peers, 2025",
+ "subtitle": "Simple averages are identical because all four apply the ECOWAS common external tariff",
+ "type": "bar",
+ "x_label": "Tariff measure",
+ "y_label": "MFN applied tariff, % (average over tariff subheadings)",
+ "units": "percent",
+ "data": {
+  "series": [
+   {
+    "name": "Senegal",
+    "iso3": "SEN",
+    "x": [
+     "Simple average, all products",
+     "Simple average, agricultural products",
+     "Simple average, non-agricultural products",
+     "Trade-weighted average, all products"
+    ],
+    "y": [
+     12.0,
+     15.7,
+     11.5,
+     9.2
+    ]
+   },
+   {
+    "name": "Côte d'Ivoire",
+    "iso3": "CIV",
+    "x": [
+     "Simple average, all products",
+     "Simple average, agricultural products",
+     "Simple average, non-agricultural products",
+     "Trade-weighted average, all products"
+    ],
+    "y": [
+     12.0,
+     15.7,
+     11.5,
+     8.3
+    ]
+   },
+   {
+    "name": "Ghana",
+    "iso3": "GHA",
+    "x": [
+     "Simple average, all products",
+     "Simple average, agricultural products",
+     "Simple average, non-agricultural products",
+     "Trade-weighted average, all products"
+    ],
+    "y": [
+     12.0,
+     15.7,
+     11.5,
+     10.0
+    ]
+   },
+   {
+    "name": "Mali",
+    "iso3": "MLI",
+    "x": [
+     "Simple average, all products",
+     "Simple average, agricultural products",
+     "Simple average, non-agricultural products",
+     "Trade-weighted average, all products"
+    ],
+    "y": [
+     12.0,
+     15.7,
+     11.5,
+     10.4
+    ]
+   },
+   {
+    "name": "Sub-Saharan Africa, median (our calculation)",
+    "iso3": "SSF",
+    "x": [
+     "Simple average, all products",
+     "Simple average, agricultural products",
+     "Simple average, non-agricultural products",
+     "Trade-weighted average, all products"
+    ],
+    "y": [
+     12.0,
+     15.7,
+     11.5,
+     10.2
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables (all WTO members)",
+   "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary trade tables",
+   "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TradeSummary_E.zip",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank country metadata via data/clean/regions.csv (Sub-Saharan Africa list)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "MFN applied duties from the WTO World Tariff Profiles 2026. Simple average = unweighted mean over HS six-digit subheadings, 2025. Trade-weighted average = HS six-digit averages weighted by import values: 2025 tariffs weighted by 2024 imports for Senegal and Côte d'Ivoire, and by 2023 imports for Ghana and Mali. The WTO's country profiles date it by the tariff year and give the import year on a separate line. Agricultural products follow the WTO Agreement on Agriculture definition. Sub-Saharan Africa = median of the World Bank's Sub-Saharan economies with a value (36 for simple averages, 30 for the trade-weighted average), our calculation, because the WTO publishes no regional figure. Rank: 1 = lowest simple average. Economies with the same average share the best rank of their group. N = 132 economies with an applied average in the World Tariff Profiles 2026, the European Union counted once as the WTO does.",
+ "takeaway": "Senegal, Côte d'Ivoire, Ghana and Mali all charge the same 12.0% average MFN tariff because they apply one common ECOWAS tariff. Only the trade-weighted averages differ (Senegal 9.2%, Côte d'Ivoire 8.3%, Ghana 10.0% and Mali 10.4%), because each country imports a different mix of goods.",
+ "rubric_rows": [
+  "7.1"
+ ],
+ "script": "analysis/s7/tariffs.py",
+ "peer_switcher": false,
+ "rank": {
+  "global": 95,
+  "global_n": 132,
+  "regional": 10,
+  "regional_n": 36,
+  "year": 2025,
+  "index": "MFN applied simple average tariff, all products (1 = lowest)"
+ },
+ "section": "7"
+}

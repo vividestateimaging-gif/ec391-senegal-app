@@ -28,6 +28,7 @@ import re
 
 import pandas as pd
 
+import citations as ci
 import common as c
 
 SCRIPT = "analysis/s6/sectors.py"
@@ -273,6 +274,9 @@ def main() -> None:
     chart_no = " and ".join(str(n) for n in s["chart_numbers"])
     usd = tot * 1000 / s["rate"]
     missing = srch["senegal_years_missing"]
+    # the second cite names only its page when it is in the same report as the first
+    same_report = ci.CITES["bceao2024_extractive"][0] == ci.CITES["bceao2024_sectors"][0]
+    ext_cite = f"PDF p.{c.cpage('bceao2024_extractive')}" if same_report else c.cite("bceao2024_extractive")
     c.write_chart({
         "id": "s6-flows-by-sector",
         "title": f"Where FDI debt inflows went in {year}: intercompany loans by sector",
@@ -288,22 +292,24 @@ def main() -> None:
                                       f"and chart {chart_no} ({pages_text(s['picture_pages'])}), and the annex table of "
                                       f"direct investment flows ({c.bceao_annex_pages('bop_di_inflow')})"),
                     c.src_xr()],
-        "note": (f"FDI debt inflows are loans from foreign parent companies and other firms in the same group to their "
-                 f"Senegalese affiliates, net of repayments. BCEAO splits the {year} total across {c.num_word(len(sec))} sectors, in "
-                 f"billions of CFA francs: {', '.join(f'{r.sector_en.lower()} {f(r.value)}' for r in sec.itertuples())}. "
-                 f"They add up to {f(tot)} billion ({f(usd)} million US dollars at WDI's {year} rate), the same as the "
-                 f"debt line of BCEAO's annex, which was {f(s['debt_share'])}% of gross FDI inflows ({f(s['gross'])} "
-                 f"billion). Equity, the rest of FDI, is not split by sector. BCEAO's text ({c.cite('bceao2024_sectors')}) "
-                 f"calls the {c.num_word(len(s['text_sectors']))} largest net FDI flows, but with {pic_names} they add up "
-                 f"to the debt total, not to net FDI ({f(s['net'])} billion), so the shares here are of debt inflows. "
-                 f"The {pic_names} figures appear only in BCEAO's chart {chart_no} "
-                 f"({pages_text(s['picture_pages'])}), a picture read by eye and checked against the total."
-                 + (" BCEAO's chart calls industry 'industry and others'." if s["industry_and_others"] else "")
-                 + f" This is one year of flows, not the stock. No source publishes Senegal's FDI stock by sector, inward "
+        # Under 1,500 characters (Gate 3 decision G3.18): the same facts as the 1,606-character note of Nov 29, in fewer
+        # words. Both cited passages are in the same BCEAO report, so the second cite gives only its page.
+        "note": (f"FDI debt inflows are loans from foreign parents and other group firms to their Senegalese affiliates, net "
+                 f"of repayments. BCEAO's {c.num_word(len(sec))} sectors for {year}, in billion CFA "
+                 f"francs: {', '.join(f'{r.sector_en.lower()} {f(r.value)}' for r in sec.itertuples())}. "
+                 f"They sum to {f(tot)} billion ({f(usd)} million US dollars at WDI's {year} rate), equal to the "
+                 f"debt line of BCEAO's annex and {f(s['debt_share'])}% of gross FDI inflows ({f(s['gross'])} "
+                 f"billion). Equity, the rest of FDI, has no sector split. BCEAO's text ({c.cite('bceao2024_sectors')}) "
+                 f"calls the {c.num_word(len(s['text_sectors']))} largest net FDI flows, but with {pic_names} they sum "
+                 f"to the debt total, not net FDI ({f(s['net'])} billion), so shares are of debt inflows. "
+                 f"{pic_names[:1].upper() + pic_names[1:]} appear only in BCEAO's chart {chart_no} "
+                 f"({pages_text(s['picture_pages'])}), a picture read by eye, checked against the total."
+                 + (" The chart calls industry 'industry and others'." if s["industry_and_others"] else "")
+                 + f" This is one year of flows. No source publishes Senegal's FDI stock by sector, inward "
                  f"or outward. We searched {srch['text']}"
                  + (f" (BCEAO's {c.years_text(missing)} report for Senegal could not be downloaded)." if missing else ".")
-                 + f" BCEAO links the extractive flows to the Boto mine and the Grand Tortue Ahmeyim field and the telecoms "
-                 f"flows to the national digital strategy ({c.cite('bceao2024_extractive')})."),
+                 + f" BCEAO links extractive flows to the Boto mine and the Grand Tortue Ahmeyim field, and telecoms "
+                 f"flows to the national digital strategy ({ext_cite})."),
         "takeaway": (f"In {year}, {SHORT.get(top1, top1.lower())} ({f(shares[top1])}%) and "
                      f"{SHORT.get(top2, top2.lower())} ({f(shares[top2])}%) took the largest shares of FDI debt inflows, the "
                      f"loans foreign parent companies made to their Senegalese affiliates. Extractives "

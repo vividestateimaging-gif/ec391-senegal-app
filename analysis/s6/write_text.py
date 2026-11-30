@@ -221,6 +221,17 @@ dq = [
     f"financial centres are the {len(ex.FINANCIAL_CENTRES)} that UNCTAD names in WIR 2019 and WIR 2026, each checked on its "
     f"page by analysis/s6/verify_exclusions.py. The United Kingdom, which UNCTAD calls a large market and a hub, stays in.",
 ]
+# Sudan in the regional lines (UNCTAD's older code, mapped to SDN by the cleaner)
+dq += [f"- Sub-Saharan Africa: UNCTAD lists {c.nm(d['iso3'])} up to {d['years'][1]} as '{d['label']}'. The section counts "
+       f"it as {c.nm(d['iso3'])}, so the regional lines include {c.nm(d['iso3'])} in {d['years'][0]}-{d['years'][1]}. "
+       f"South Sudan has UNCTAD inflows only from {inf['ssd_first_year']}."
+       for d in inf["former_codes"]]
+# a peer's year after Senegal's last one that only repeats the year before (Ghana's 2025 IMF positions)
+dq += [f"- Peers' investment positions: {NAMES[iso]}'s {b['year']} IMF figures are its {b['previous']} equity and debt "
+       f"both multiplied by {f(b['factor_equity'], 2)}, so its {b['year']} debt share only repeats {b['previous']}'s. "
+       f"The debt-share chart stops at {ins['stock_summary']['window'][1]} and cites {NAMES[iso]}'s {b['previous']} value "
+       f"(s6-debt-share-stock)."
+       for iso, bs in ins["stock_summary"]["peer_beyond_window"].items() for b in bs if b["rescaled"]]
 
 # ---------------------------------------------------------------- class links
 with open(c.CONFIG / "class_links.json", encoding="utf-8") as fh:
@@ -244,7 +255,7 @@ lines = [
     "positions by economy, Regional Economic Outlook), the OECD, BCEAO's balance of payments reports for Senegal and for "
     "WAEMU, and World Bank WDI (GDP, population, exchange rate). Every share of GDP divides by WDI GDP, even where UNCTAD "
     "publishes its "
-    f"own % of GDP. {PR} values are preliminary and shown apart. Ranks use 1 = the highest value relative to GDP and "
+    f"own % of GDP. {PR} values are preliminary and drawn lighter. Ranks use 1 = the highest value relative to GDP and "
     "always say 'of N'. 'Our rule' "
     f"leaves out economies under {c.pop_min_text()} people and the financial centres UNCTAD names (s6-rank-exclusions). "
     "Sub-Saharan Africa means the World Bank's Sub-Saharan economies. No chart rests on a source pending clearance. Rebuild "

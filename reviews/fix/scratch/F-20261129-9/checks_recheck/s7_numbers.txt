@@ -1,0 +1,69 @@
+exit 0
+info SEN applied 12.0: 95 of 132 (tie 15), SSA 10 of 36 (tie 14)
+PASS tariff rank field matches  [{'global': 95, 'global_n': 132, 'regional': 10, 'regional_n': 36, 'year': 2025, 'index': 'MFN applied simple average tariff, all products (1 = lowest)'}]
+PASS rank table first row  [['MFN applied tariff, simple average, all products', '2025', '12.0%', '95 of 132', '10 of 36', '15 worldwide, 14 in the region', '1 = lowest average tariff', '7.7%', '12.0%']]
+PASS EU counted once (EUN in N, no EU member states)
+PASS same position counted from the top is Wave 1's 24 of 132  [24 of 132]
+PASS 35% band = 25 to 50% range, agriculture  [10.8 vs 10.8]
+PASS 35% band = 25 to 50% range, non-agriculture  [0.5]
+PASS no bound subheading above 50%
+PASS highest bound duty is 30  [30.0]
+PASS market access weighted MFN and after-preference duty  [6.58, 0.13 vs ['All 10 market and product pairs', "Weighted by Senegal's exports", '', '4,612', '6.6', '6.5', '0.1', '97.4']]
+PASS 18 DESTA base treaties include Senegal  [18]
+PASS 3 agreements in force (WTO status)  [['Economic Community Of West African States (ECOWAS)', 'West African Economic and Monetary Union', 'African Continental Free Trade Area (AfCFTA)']]
+PASS takeaway keeps party and trading apart (AfCFTA not yet)  [Senegal is a party to 3 agreements in force: WAEMU and ECOWAS, both customs unions covering goods, and the AfCFTA, the only one whose text also covers services ]
+PASS ECOWAS members now = 12, three left  [12, 3, cell 12]
+PASS WAEMU has 8 members  [8]
+PASS SPS share of Senegal's NTM records  [49.94 of 2575.0]
+PASS import coverage ratio in takeaway  [48.3]
+PASS 29 BITs, 21 in force, 15 TIPs (DECISIONS.md)  [29, 21, 15, TIPs in force 10]
+PASS BIT table rows and title
+PASS TIP table rows
+PASS timeline ends at 29 signed and 21 in force
+PASS TIPs in force through ECOWAS, WAEMU or the AU, TIFA included  [8 via a bloc of 10, TIFA rows ['United States - WAEMU TIFA (2002)']]
+PASS Guinea-Bissau ECOWAS cell is 'Member', as Guinea's  [['Guinea-Bissau', 'GNB', 'Member', 'Member', 'No', '12.0 (2025)', 'Ratified, schedule not yet in national law']]
+PASS hand ISO list has 21 partners
+PASS top-10 FDI sources with a BIT in force  [6, 51.48]
+PASS eight sectors add up to the debt total  [8 sectors, 1694.6 vs 1694.6]
+PASS off-list sectors' share of FDI debt inflows and industry's in the takeaway  [58.40, 13.11]
+PASS note names the debt total and every sector's share  [total 1,694.6]
+PASS fishing and services are not in the off-list group
+PASS no net FDI wording left in the zone chart
+PASS zone chart cites the sector file's own source  [[{'name': 'BCEAO, balance of payments and international investment position of Senegal, 2024: FDI debt inflows by sector (PDF p.44 and p.45)', 'url': 'https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf', 'retrieved': '2026-11-07'}]]
+PASS s7-agreements: pending flag consistent  [text True, flag True]
+PASS s7-bits-fdi-sources: pending flag consistent  [text False, flag False]
+PASS s7-bits-table: pending flag consistent  [text False, flag False]
+PASS s7-bits-timeline: pending flag consistent  [text False, flag False]
+PASS s7-bloc-members: pending flag consistent  [text True, flag True]
+PASS s7-bound-applied: pending flag consistent  [text False, flag False]
+PASS s7-cet-bands: pending flag consistent  [text False, flag False]
+PASS s7-integration-stages: pending flag consistent  [text True, flag True]
+PASS s7-investment-provisions: pending flag consistent  [text False, flag False]
+PASS s7-market-access: pending flag consistent  [text False, flag False]
+PASS s7-ntm-chapters: pending flag consistent  [text False, flag False]
+PASS s7-ntm-coverage: pending flag consistent  [text False, flag False]
+PASS s7-ntm-sectors: pending flag consistent  [text False, flag False]
+PASS s7-restrictions: pending flag consistent  [text True, flag True]
+PASS s7-sez-regime: pending flag consistent  [text True, flag True]
+PASS s7-tariff-peers: pending flag consistent  [text False, flag False]
+PASS s7-tariff-ranks: pending flag consistent  [text False, flag False]
+PASS W2: 115 tariff lines above the bindings  [115 tariff lines]
+PASS W2: bindings between 15 and 30  [15 % to 30]
+PASS W2: 28 BITs signed, 16 in force  [28 bilateral investment treaties (BITs) of which 16]
+PASS W2: groundnut duty CFAF 15 and 40 per kg  [CFAF 15/kg has been imposed on exports of groundnuts in the shell and CFAF 40]
+PASS W2: scrap metal export ban since May 2013  [scrap metal and ferrous by -products has been banned since May 2013]
+PASS W2: poultry ban since 2005  [poultry, edible poultry meat and offal, poultry products, used poultry -breeding equipment]
+PASS W2: Diass, CFAF 100 million, 150 jobs, 60% exports  [Diass under the ZES regime. 24 The zone is dedicated to enterprises with a minimum investm]
+PASS W2: SEZ corporate tax 15% and up to 25 years  [25 years]
+PASS W3: CET bands 0, 5, 10, 20 and 35  [five bands (zero, 5 %, 10%, 20% and 35%)]
+PASS W3: CET in force 1 January 2015  [1 January 2015]
+PASS W3 para 3.35 origin rule on the integration ladder  [30 vs Yes, for goods that meet its rules of origin. Industrial goods made with inputs from outside the bloc must change their ]
+PASS factual presentation's older rule kept in the note  [40]
+PASS W2 para 3.4 free export enterprises' 80% export duty in the zone table  [80]
+PASS W2 Table 3.3 exemptions in the zone table  [['64.7', '87.8', '107.6', '122.1', '64.0'], ['18.2', '60.1', '82.9', '102.0', '41.0'], 4.8]
+PASS Law 2017-06 statement of reasons lists services in general among the zones' targets  [de l’agrobusiness, des technologies de l’information et de la communication, du tourisme, de l’offre de services médicaux, d’industries manufacturières et de services ]
+PASS Law 2017-06 Article 12 names services among the sectors the zones should attract  [notamment dans les secteurs industriels, commerciaux, logistiques, des services, du tourisme et de l’aménagement résidentiel ]
+PASS neither zone law mentions fishing, and agribusiness is named but never defined  [definitions found True]
+PASS zone chart note says what the law says on fishing and services
+
+0 check(s) failed

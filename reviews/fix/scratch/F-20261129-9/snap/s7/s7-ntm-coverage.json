@@ -1,0 +1,85 @@
+{
+ "id": "s7-ntm-coverage",
+ "title": "How much trade non-tariff measures touch, Senegal and peers (latest UNCTAD inventory)",
+ "subtitle": "Old data: Senegal 2012",
+ "type": "bar",
+ "x_label": "Trade flow and measure",
+ "y_label": "Share covered by at least one NTM, %",
+ "units": "percent",
+ "data": {
+  "series": [
+   {
+    "name": "Senegal (2012)",
+    "iso3": "SEN",
+    "x": [
+     "Imports: share of import value covered",
+     "Imports: share of products covered",
+     "Exports: share of export value covered",
+     "Exports: share of products covered"
+    ],
+    "y": [
+     48.3,
+     28.77,
+     32.94,
+     10.49
+    ]
+   },
+   {
+    "name": "Côte d'Ivoire (2012)",
+    "iso3": "CIV",
+    "x": [
+     "Imports: share of import value covered",
+     "Imports: share of products covered",
+     "Exports: share of export value covered",
+     "Exports: share of products covered"
+    ],
+    "y": [
+     21.87,
+     18.71,
+     38.39,
+     3.38
+    ]
+   },
+   {
+    "name": "Ghana (2014)",
+    "iso3": "GHA",
+    "x": [
+     "Imports: share of import value covered",
+     "Imports: share of products covered",
+     "Exports: share of export value covered",
+     "Exports: share of products covered"
+    ],
+    "y": [
+     51.34,
+     41.27,
+     93.3,
+     24.14
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "UNCTAD TRAINS non-tariff measures via World Bank WITS, country page for Senegal",
+   "url": "https://wits.worldbank.org/tariff/non-tariff-measures/en/country/SEN",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UNCTAD TRAINS non-tariff measures via World Bank WITS, country page for Côte d'Ivoire",
+   "url": "https://wits.worldbank.org/tariff/non-tariff-measures/en/country/CIV",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UNCTAD TRAINS non-tariff measures via World Bank WITS, country page for Ghana",
+   "url": "https://wits.worldbank.org/tariff/non-tariff-measures/en/country/GHA",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Coverage ratio = share of the value of trade in products that face at least one non-tariff measure. Frequency ratio = share of products (HS six-digit lines) that face at least one. Both as published on the WITS country NTM pages, from UNCTAD TRAINS. Each country's ratios use its own inventory year, and inventories are coded with different detail across countries. These are the latest inventories WITS shows: Senegal (2012), Côte d'Ivoire (2012) and Ghana (2014). Senegal's was 14 years old when we pulled it in 2026, so it shows the kind of rules Senegal uses, not today's list. WITS has no NTM data for Mali.",
+ "takeaway": "In 2012, 48% of Senegal's import value and 29% of its imported products faced at least one non-tariff measure, more than Côte d'Ivoire (22%, 2012) but less than Ghana (51%, 2014). Measures touch value more than product count because they target big import lines such as food and fuel (see s7-ntm-sectors).",
+ "rubric_rows": [
+  "7.4"
+ ],
+ "script": "analysis/s7/ntm.py",
+ "section": "7"
+}

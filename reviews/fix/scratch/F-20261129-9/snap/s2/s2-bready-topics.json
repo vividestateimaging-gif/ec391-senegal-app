@@ -1,0 +1,301 @@
+{
+ "id": "s2-bready-topics",
+ "title": "B-READY 2025: Senegal's scores and ranks on every pillar and topic",
+ "type": "table",
+ "units": "B-READY score 0 to 100 (100 = best), ranks with 1 = best",
+ "data": {
+  "columns": [
+   "B-READY measure",
+   "Senegal score",
+   "Sub-Saharan average (27 economies)",
+   "Average of all 100 economies",
+   "Global rank (of N)",
+   "Sub-Saharan Africa rank (of N)",
+   "Côte d'Ivoire score",
+   "Ghana score",
+   "Mali score"
+  ],
+  "rows": [
+   [
+    "Pillar 1: Regulatory Framework",
+    "67.4",
+    "60.4",
+    "66.3",
+    "48 of 100",
+    "5 of 27",
+    "68.5",
+    "68.9",
+    "66.0"
+   ],
+   [
+    "Pillar 2: Public Services",
+    "44.0",
+    "38.9",
+    "53.8",
+    "70 of 100",
+    "10 of 27",
+    "46.9",
+    "50.0",
+    "35.4"
+   ],
+   [
+    "Pillar 3: Operational Efficiency",
+    "56.7",
+    "51.7",
+    "59.9",
+    "61 of 100",
+    "7 of 27",
+    "47.9",
+    "51.7",
+    "47.5"
+   ],
+   [
+    "Topic: Business Entry",
+    "58.6",
+    "60.9",
+    "71.8",
+    "77 of 100",
+    "14 of 27",
+    "69.7",
+    "69.2",
+    "41.5"
+   ],
+   [
+    "Topic: Business Location",
+    "49.1",
+    "48.7",
+    "59.6",
+    "74 of 100",
+    "11 of 27",
+    "45.2",
+    "58.7",
+    "48.6"
+   ],
+   [
+    "Topic: Utility Services",
+    "64.3",
+    "56.6",
+    "70.5",
+    "67 of 100",
+    "8 of 27",
+    "65.7",
+    "65.2",
+    "62.4"
+   ],
+   [
+    "Topic: Labor",
+    "70.9",
+    "61.5",
+    "65.2",
+    "22 of 100",
+    "4 of 27",
+    "70.8",
+    "71.5",
+    "57.0"
+   ],
+   [
+    "Topic: Financial Services",
+    "65.8",
+    "58.5",
+    "69.0",
+    "69 of 100",
+    "9 of 27",
+    "56.2",
+    "72.0",
+    "60.1"
+   ],
+   [
+    "Topic: International Trade",
+    "55.3",
+    "47.2",
+    "59.0",
+    "59 of 100",
+    "7 of 27",
+    "41.0",
+    "53.5",
+    "54.0"
+   ],
+   [
+    "Topic: Taxation",
+    "54.2",
+    "48.3",
+    "54.0",
+    "54 of 100",
+    "9 of 27",
+    "52.0",
+    "50.4",
+    "54.1"
+   ],
+   [
+    "Topic: Dispute Resolution",
+    "45.6",
+    "43.3",
+    "52.6",
+    "66 of 100",
+    "8 of 27",
+    "50.4",
+    "47.9",
+    "37.3"
+   ],
+   [
+    "Topic: Market Competition",
+    "43.9",
+    "38.7",
+    "50.0",
+    "64 of 100",
+    "7 of 27",
+    "43.2",
+    "34.3",
+    "39.1"
+   ],
+   [
+    "Topic: Business Insolvency",
+    "52.9",
+    "39.8",
+    "48.2",
+    "42 of 100",
+    "6 of 27",
+    "50.2",
+    "45.9",
+    "42.3"
+   ],
+   [
+    "International Trade, pillar 1: regulations",
+    "50.2",
+    "50.3",
+    "63.4",
+    "79 of 100",
+    "14 of 27",
+    "48.7",
+    "56.2",
+    "67.8"
+   ],
+   [
+    "International Trade, pillar 2: public services",
+    "56.7",
+    "42.7",
+    "54.0",
+    "45 of 100",
+    "5 of 27",
+    "50.4",
+    "64.7",
+    "38.0"
+   ],
+   [
+    "International Trade, pillar 3: efficiency of importing and exporting",
+    "59.0",
+    "48.5",
+    "59.6",
+    "55 of 100",
+    "9 of 27",
+    "23.8",
+    "39.5",
+    "56.4"
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.IT.OS (International Trade: Overall Score)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.IT.OS?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.IT.P1 (International Trade Pillar 1: Quality of Regulations for International Trade)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.IT.P1?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.IT.P2 (International Trade Pillar 2: Quality of Public Services for the Facilitation of International Trade)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.IT.P2?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.IT.P3 (International Trade Pillar 3: Efficiency of Importing Goods, Exporting Goods, and Engaging in Digital Trade)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.IT.P3?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.P1.RF (Pillar 1: Regulatory Framework)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.P1.RF?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.P2.PS (Pillar 2: Public Services)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.P2.PS?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.P3.OE (Pillar 3: Operational Efficiency)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.P3.OE?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.BE.OS (Business Entry: Overall Score)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.BE.OS?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.BL.OS (Business Location: Overall Score)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.BL.OS?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.US.OS (Utility Services: Overall Score)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.US.OS?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.LB.OS (Labor: Overall Score)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.LB.OS?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.FS.OS (Financial Services: Overall Score)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.FS.OS?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.TX.OS (Taxation: Overall Score)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.TX.OS?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.DR.OS (Dispute Resolution: Overall Score)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.DR.OS?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.MC.OS (Market Competition: Overall Score)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.MC.OS?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank B-READY 2025 via WDI, IC.BRE.BI.OS (Business Insolvency: Overall Score)",
+   "url": "https://api.worldbank.org/v2/en/indicator/IC.BRE.BI.OS?downloadformat=csv&source=2",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank API country metadata (regions used for Sub-Saharan Africa ranks)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Ranks are ours, computed from each score among the 100 economies B-READY 2025 covers (global) and the 27 Sub-Saharan economies among them (regional), 1 = best, ties share the better rank. The World Bank gives no overall score or rank. The ten topics follow a firm from entry to insolvency. International Trade is the topic closest to this course, so its three pillars are shown too. Averages are unweighted means, our calculation. B-READY is new, so there is no trend yet.",
+ "takeaway": "Of the ten topics, Senegal ranks best in Sub-Saharan Africa on Labor (4 of 27) and worst on Business Entry (14 of 27). On International Trade it ranks 59 of 100 worldwide and 7 of 27 in the region.",
+ "rubric_rows": [
+  "2.3",
+  "2.7",
+  "G2"
+ ],
+ "script": "analysis/s2/business.py",
+ "rank": {
+  "global": 59,
+  "global_n": 100,
+  "regional": 7,
+  "regional_n": 27,
+  "year": 2025,
+  "index": "B-READY International Trade"
+ },
+ "section": "2"
+}

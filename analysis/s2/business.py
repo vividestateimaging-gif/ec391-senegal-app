@@ -179,6 +179,12 @@ for code in ALL:
     rows.append([table_label(code), f(s["sen"]), f(s["ssa_avg"]), f(s["all_avg"]),
                  c.of(s["global"], s["global_n"]), c.of(s["regional"], s["regional_n"])]
                 + [f(s["peers"][p]["score"]) for p in PEERS])
+# One source per B-READY series the table shows (one row each). International Trade comes first because the rank badge
+# uses it, then its three pillars and the three main pillars as before, then the other nine topics in table order. The
+# nine were missing until the Gate 3 fixes (reviews/verify-report.md F4). Stop if a row's series has no source entry.
+TOPIC_SRC = [TRADE_TOPIC] + TRADE + PILLARS + [t for t in TOPICS if t != TRADE_TOPIC]
+if sorted(TOPIC_SRC) != sorted(ALL):
+    raise ValueError(f"s2-bready-topics must cite every B-READY series it shows, once: {sorted(set(ALL) ^ set(TOPIC_SRC))}")
 c.write_chart({
     "id": "s2-bready-topics",
     "title": f"B-READY {BY}: Senegal's scores and ranks on every pillar and topic",
@@ -188,7 +194,7 @@ c.write_chart({
                          f"Average of all {N_ALL} economies", "Global rank (of N)", "Sub-Saharan Africa rank (of N)"]
              + [f"{NAMES[p]} score" for p in PEERS],
              "rows": rows},
-    "sources": [c.bready_source(code, FULL[code].replace("B-READY: ", "")) for code in [TRADE_TOPIC] + TRADE] + src_b + [src_reg],
+    "sources": [c.bready_source(code, FULL[code].replace("B-READY: ", "")) for code in TOPIC_SRC] + [src_reg],
     "note": (f"Ranks are ours, computed from each score among the {N_ALL} economies B-READY {BY} covers (global) and the {N_SSA} "
              f"Sub-Saharan economies among them (regional), 1 = best, ties share the better rank. The World Bank gives no overall "
              f"score or rank. The ten topics follow a firm from entry to insolvency. International Trade is the topic closest to this "

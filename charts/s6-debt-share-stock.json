@@ -86,8 +86,7 @@
      2021,
      2022,
      2023,
-     2024,
-     2025
+     2024
     ],
     "y": [
      null,
@@ -111,8 +110,7 @@
      33.2455,
      35.4056,
      40.2213,
-     43.7768,
-     null
+     43.7768
     ]
    },
    {
@@ -140,8 +138,7 @@
      2021,
      2022,
      2023,
-     2024,
-     2025
+     2024
     ],
     "y": [
      null,
@@ -165,7 +162,6 @@
      46.5781,
      29.41,
      21.1567,
-     20.5664,
      20.5664
     ]
    },
@@ -194,8 +190,7 @@
      2021,
      2022,
      2023,
-     2024,
-     2025
+     2024
     ],
     "y": [
      19.2239,
@@ -219,7 +214,6 @@
      32.1586,
      34.4211,
      42.2638,
-     null,
      null
     ]
    }
@@ -242,8 +236,8 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "Debt share = intercompany debt / (equity + intercompany debt) in the inward direct investment position, end of year. Senegal: IMF IIP to 2021, IMF DIP official totals for 2022 (in 2021 the DIP gives 55.7% against the IIP's 55.7%), BCEAO's annex for 2023 and 2024. BCEAO's position totals are larger than equity plus debt by up to 207.3 billion CFA francs, a gap BCEAO does not explain, so the share uses equity plus debt. Peers: IMF IIP, years as reported.",
- "takeaway": "Intercompany debt rose from 11.6% of Senegal's inward FDI stock at the end of 2015 to 73.7% at the end of 2024, above every peer's latest figure (Côte d'Ivoire 43.8% in 2024, Ghana 20.6% in 2025, Mali 42.3% in 2023). Most of the foreign stake in Senegal is now loans to be repaid, so inflows fall once projects start producing, as BCEAO reports for 2024.",
+ "note": "Debt share = intercompany debt / (equity + intercompany debt) in the inward direct investment position, end of year. Senegal: IMF IIP to 2021, IMF DIP official totals for 2022 (in 2021 the DIP gives 55.7% against the IIP's 55.7%), BCEAO's annex for 2023 and 2024. BCEAO's position totals are larger than equity plus debt by up to 207.3 billion CFA francs, a gap BCEAO does not explain, so the share uses equity plus debt. Peers: IMF IIP, years as reported up to 2024, Senegal's last year. Ghana's 2025 IMF positions are its 2024 equity and debt both multiplied by 1.41, which only repeats the 2024 share.",
+ "takeaway": "Intercompany debt rose from 11.6% of Senegal's inward FDI stock at the end of 2015 to 73.7% at the end of 2024, above every peer's latest figure (Côte d'Ivoire 43.8% in 2024, Ghana 20.6% in 2024, Mali 42.3% in 2023). Most of the foreign stake in Senegal is now loans to be repaid, so inflows fall once projects start producing, as BCEAO reports for 2024.",
  "rubric_rows": [
   "6.5"
  ],

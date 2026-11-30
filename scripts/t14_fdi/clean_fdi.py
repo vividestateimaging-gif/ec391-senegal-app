@@ -21,6 +21,12 @@ Every value is copied or unit-converted from a raw file. Nothing is typed in by 
 
 2026-11-25 changes (fix round after the Wave 5 verification): IMF DIP zeros kept and flagged, fdi_by_sector.csv
 relabeled as debt inflows (same columns, measure ids and values), pypdf fallback for machines without poppler.
+
+2026-11-30 change (F-20261129-8, Gate 3 decision G3.8): UNCTADstat code 736 "Sudan (...2011)" maps to SDN with row_type
+"economy" (SUCCESSOR_M49), so Sudan's 1990-2011 inflows and inward stock count as Sudan's. Only fdi_flows_stocks.csv
+changes: the same 141,064 rows, of which the 176 code-736 rows now carry iso3 SDN and row_type "economy". That fix
+rebuilt this one file by calling build_flows_stocks() alone (reviews/fix/scratch/F-20261129-8/s7_rebuild_flows.py),
+because main() also rewrites the other four clean files and data/manifest/T1.4.csv.
 """
 import csv
 import datetime as dt
@@ -50,12 +56,21 @@ def rel(p):
 
 
 # ---------------------------------------------------------------- code lookups
-HISTORIC_M49 = {"200", "230", "960", "530", "891", "736", "810", "890"}  # former economies in UNCTADstat
+HISTORIC_M49 = {"200", "230", "960", "530", "891", "810", "890"}  # former economies in UNCTADstat, kept apart
+# A former economy that is one of today's economies under an older code. UNCTADstat files Sudan up to 2011 under 736
+# "Sudan (...2011)" and from 2012 under 729 "Sudan" (South Sudan, 728, starts in 2012). The two codes never have a
+# value in the same year, so 736 is Sudan's own series before 2012 and maps to SDN like 729 (Gate 3 decision G3.8,
+# 2026-11-29). Without it the Sub-Saharan FDI line left Sudan out in 2003-2011. build_flows_stocks() checks that the
+# mapping creates no duplicate iso3-year-measure-unit row. The economy label and unctad_code columns keep UNCTAD's own
+# label and code, so the row still says where it came from.
+SUCCESSOR_M49 = {"736": "SDN"}
 
 
 def m49_to_iso3(code):
     if code == "412":
         return "XKX"  # Kosovo has no ISO code, World Bank uses XKX
+    if code in SUCCESSOR_M49:
+        return SUCCESSOR_M49[code]
     if code in HISTORIC_M49:
         return ""
     c = pycountry.countries.get(numeric=code)
@@ -156,6 +171,11 @@ def build_flows_stocks():
         keep = p["value"].notna() | (p["miss"].notna() & (p["miss"] != "Not applicable"))
         parts.append(p[keep])
     out = pd.concat(parts, ignore_index=True)
+    # A code mapped to a successor must not give its iso3 two rows for one year, measure and unit.
+    succ = out[out["iso3"].isin(set(SUCCESSOR_M49.values()))]
+    dup = succ.duplicated(["iso3", "year", "measure", "unit"], keep=False)
+    if dup.any():
+        sys.exit("Successor mapping gives duplicate rows:\n" + succ[dup].to_string())
     out["source"] = "UNCTADstat US.FdiFlowsStock"
     out = out[["iso3", "year", "measure", "value", "unit", "source", "economy", "unctad_code", "row_type", "flag"]]
     out = out.sort_values(["row_type", "economy", "measure", "unit", "year"])

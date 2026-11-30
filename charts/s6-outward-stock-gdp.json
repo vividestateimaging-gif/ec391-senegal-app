@@ -37,7 +37,8 @@
      2021,
      2022,
      2023,
-     2024
+     2024,
+     2025
     ],
     "y": [
      0.8611,
@@ -61,22 +62,9 @@
      3.5488,
      3.5664,
      3.5796,
-     3.4532
-    ]
-   },
-   {
-    "name": "Senegal, 2025 preliminary",
-    "iso3": "SEN",
-    "x": [
-     2024,
-     2025
-    ],
-    "y": [
      3.4532,
      3.3668
-    ],
-    "preliminary": true,
-    "dash": "dot"
+    ]
    },
    {
     "name": "Côte d'Ivoire",
@@ -103,7 +91,8 @@
      2021,
      2022,
      2023,
-     2024
+     2024,
+     2025
     ],
     "y": [
      0.1057,
@@ -127,22 +116,9 @@
      1.7995,
      1.9789,
      2.4098,
-     2.3969
-    ]
-   },
-   {
-    "name": "Côte d'Ivoire, 2025 preliminary",
-    "iso3": "CIV",
-    "x": [
-     2024,
-     2025
-    ],
-    "y": [
      2.3969,
      2.7454
-    ],
-    "preliminary": true,
-    "dash": "dot"
+    ]
    },
    {
     "name": "Ghana",
@@ -169,7 +145,8 @@
      2021,
      2022,
      2023,
-     2024
+     2024,
+     2025
     ],
     "y": [
      null,
@@ -193,22 +170,9 @@
      2.2538,
      2.3647,
      2.1838,
-     2.1183
-    ]
-   },
-   {
-    "name": "Ghana, 2025 preliminary",
-    "iso3": "GHA",
-    "x": [
-     2024,
-     2025
-    ],
-    "y": [
      2.1183,
      1.5788
-    ],
-    "preliminary": true,
-    "dash": "dot"
+    ]
    },
    {
     "name": "Mali",
@@ -235,7 +199,8 @@
      2021,
      2022,
      2023,
-     2024
+     2024,
+     2025
     ],
     "y": [
      0.1179,
@@ -259,22 +224,9 @@
      1.2592,
      1.4064,
      1.4477,
-     1.5404
-    ]
-   },
-   {
-    "name": "Mali, 2025 preliminary",
-    "iso3": "MLI",
-    "x": [
-     2024,
-     2025
-    ],
-    "y": [
      1.5404,
      1.7529
-    ],
-    "preliminary": true,
-    "dash": "dot"
+    ]
    },
    {
     "name": "Benin",
@@ -301,7 +253,8 @@
      2021,
      2022,
      2023,
-     2024
+     2024,
+     2025
     ],
     "y": [
      0.3686,
@@ -325,22 +278,9 @@
      1.9756,
      2.1591,
      2.0488,
-     1.8255
-    ]
-   },
-   {
-    "name": "Benin, 2025 preliminary",
-    "iso3": "BEN",
-    "x": [
-     2024,
-     2025
-    ],
-    "y": [
      1.8255,
      2.0312
-    ],
-    "preliminary": true,
-    "dash": "dot"
+    ]
    },
    {
     "name": "Burkina Faso",
@@ -367,7 +307,8 @@
      2021,
      2022,
      2023,
-     2024
+     2024,
+     2025
     ],
     "y": [
      0.0709,
@@ -391,22 +332,9 @@
      1.9063,
      2.0271,
      2.1742,
-     2.0132
-    ]
-   },
-   {
-    "name": "Burkina Faso, 2025 preliminary",
-    "iso3": "BFA",
-    "x": [
-     2024,
-     2025
-    ],
-    "y": [
      2.0132,
      2.0213
-    ],
-    "preliminary": true,
-    "dash": "dot"
+    ]
    },
    {
     "name": "Guinea-Bissau",
@@ -433,7 +361,8 @@
      2021,
      2022,
      2023,
-     2024
+     2024,
+     2025
     ],
     "y": [
      null,
@@ -457,22 +386,9 @@
      0.5938,
      0.6039,
      0.5739,
-     0.5269
-    ]
-   },
-   {
-    "name": "Guinea-Bissau, 2025 preliminary",
-    "iso3": "GNB",
-    "x": [
-     2024,
-     2025
-    ],
-    "y": [
      0.5269,
      0.5453
-    ],
-    "preliminary": true,
-    "dash": "dot"
+    ]
    },
    {
     "name": "Niger",
@@ -499,7 +415,8 @@
      2021,
      2022,
      2023,
-     2024
+     2024,
+     2025
     ],
     "y": [
      null,
@@ -523,22 +440,9 @@
      2.7171,
      2.5176,
      2.4404,
-     2.072
-    ]
-   },
-   {
-    "name": "Niger, 2025 preliminary",
-    "iso3": "NER",
-    "x": [
-     2024,
-     2025
-    ],
-    "y": [
      2.072,
      2.1673
-    ],
-    "preliminary": true,
-    "dash": "dot"
+    ]
    },
    {
     "name": "Togo",
@@ -565,7 +469,8 @@
      2021,
      2022,
      2023,
-     2024
+     2024,
+     2025
     ],
     "y": [
      0.093,
@@ -589,22 +494,9 @@
      25.1278,
      22.7402,
      19.909,
-     17.7758
-    ]
-   },
-   {
-    "name": "Togo, 2025 preliminary",
-    "iso3": "TGO",
-    "x": [
-     2024,
-     2025
-    ],
-    "y": [
      17.7758,
      19.6563
-    ],
-    "preliminary": true,
-    "dash": "dot"
+    ]
    },
    {
     "name": "Cabo Verde",
@@ -631,7 +523,8 @@
      2021,
      2022,
      2023,
-     2024
+     2024,
+     2025
     ],
     "y": [
      null,
@@ -655,22 +548,9 @@
      3.9295,
      4.2148,
      4.2119,
-     4.4291
-    ]
-   },
-   {
-    "name": "Cabo Verde, 2025 preliminary",
-    "iso3": "CPV",
-    "x": [
-     2024,
-     2025
-    ],
-    "y": [
      4.4291,
      5.2408
-    ],
-    "preliminary": true,
-    "dash": "dot"
+    ]
    },
    {
     "name": "The Gambia",
@@ -697,7 +577,8 @@
      2021,
      2022,
      2023,
-     2024
+     2024,
+     2025
     ],
     "y": [
      null,
@@ -721,22 +602,9 @@
      1.8251,
      2.1514,
      1.9655,
-     1.9193
-    ]
-   },
-   {
-    "name": "The Gambia, 2025 preliminary",
-    "iso3": "GMB",
-    "x": [
-     2024,
-     2025
-    ],
-    "y": [
      1.9193,
      1.746
-    ],
-    "preliminary": true,
-    "dash": "dot"
+    ]
    },
    {
     "name": "Guinea",
@@ -763,7 +631,8 @@
      2021,
      2022,
      2023,
-     2024
+     2024,
+     2025
     ],
     "y": [
      0.348,
@@ -787,22 +656,9 @@
      0.027,
      0.0648,
      0.0836,
-     0.075
-    ]
-   },
-   {
-    "name": "Guinea, 2025 preliminary",
-    "iso3": "GIN",
-    "x": [
-     2024,
-     2025
-    ],
-    "y": [
      0.075,
      0.0712
-    ],
-    "preliminary": true,
-    "dash": "dot"
+    ]
    },
    {
     "name": "Liberia",
@@ -829,7 +685,8 @@
      2021,
      2022,
      2023,
-     2024
+     2024,
+     2025
     ],
     "y": [
      264.6432,
@@ -853,22 +710,9 @@
      137.3241,
      122.9307,
      114.0605,
-     106.3368
-    ]
-   },
-   {
-    "name": "Liberia, 2025 preliminary",
-    "iso3": "LBR",
-    "x": [
-     2024,
-     2025
-    ],
-    "y": [
      106.3368,
      98.5166
-    ],
-    "preliminary": true,
-    "dash": "dot"
+    ]
    },
    {
     "name": "Nigeria",
@@ -895,7 +739,8 @@
      2021,
      2022,
      2023,
-     2024
+     2024,
+     2025
     ],
     "y": [
      4.3701,
@@ -919,22 +764,9 @@
      2.5563,
      2.8282,
      3.4596,
-     6.9631
-    ]
-   },
-   {
-    "name": "Nigeria, 2025 preliminary",
-    "iso3": "NGA",
-    "x": [
-     2024,
-     2025
-    ],
-    "y": [
      6.9631,
      6.3721
-    ],
-    "preliminary": true,
-    "dash": "dot"
+    ]
    },
    {
     "name": "Sub-Saharan Africa (sum of economies)",
@@ -961,7 +793,8 @@
      2021,
      2022,
      2023,
-     2024
+     2024,
+     2025
     ],
     "y": [
      7.4166,
@@ -985,22 +818,9 @@
      14.5021,
      13.1144,
      11.141,
-     12.5278
-    ]
-   },
-   {
-    "name": "Sub-Saharan Africa (sum of economies), 2025 preliminary",
-    "iso3": "SSF",
-    "x": [
-     2024,
-     2025
-    ],
-    "y": [
      12.5278,
      12.9768
-    ],
-    "preliminary": true,
-    "dash": "dot"
+    ]
    }
   ]
  },
@@ -1039,7 +859,7 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "UNCTAD outward FDI stock (what Senegalese firms own abroad, at book value), current US dollars, over WDI GDP. For the end of 2022 UNCTAD has 990.9 million US dollars and Senegal's own report to the IMF 925.5 million. UNCTAD's published % of GDP differs from ours by 0.05 points or more in 2019-2025. 2025 is preliminary for every economy, so each economy's 2025 segment is a separate, lighter series. Ranks: 1 = the highest value relative to GDP. Economies with fewer than 1 million people (WDI population) and the 24 financial centres and investment hubs that UNCTAD names in its World Investment Report are left out (listed with sources in the rank rule table). World Bank aggregates are never ranked.",
+ "note": "UNCTAD outward FDI stock (what Senegalese firms own abroad, at book value), current US dollars, over WDI GDP. For the end of 2022 UNCTAD has 990.9 million US dollars and Senegal's own report to the IMF 925.5 million. UNCTAD's published % of GDP differs from ours by 0.05 points or more in 2019-2025. 2025 values are preliminary for every economy, so each line's 2025 segment is drawn lighter. Ranks: 1 = the highest value relative to GDP. Economies with fewer than 1 million people (WDI population) and the 24 financial centres and investment hubs that UNCTAD names in its World Investment Report are left out (listed with sources in the rank rule table). World Bank aggregates are never ranked.",
  "takeaway": "Senegal does invest abroad, but little: its outward FDI stock was 3.5% of GDP at the end of 2024 (1,110.9 million US dollars), against an inward stock of 64.1%. It ranks 86 of 129 worldwide and 12 of 32 in Sub-Saharan Africa.",
  "rubric_rows": [
   "6.7",

@@ -2,7 +2,7 @@
  "id": "s6-inflows-usd",
  "title": "FDI inflows into Senegal, 2003-2025, million US dollars",
  "subtitle": "2025 is preliminary and unexplained",
- "type": "stacked_bar",
+ "type": "bar",
  "x_label": "Year",
  "y_label": "FDI inflows, million current US dollars",
  "units": "million current US dollars",
@@ -12,7 +12,7 @@
  "data": {
   "series": [
    {
-    "name": "Senegal, final data",
+    "name": "Senegal",
     "iso3": "SEN",
     "x": [
      2003,
@@ -36,7 +36,8 @@
      2021,
      2022,
      2023,
-     2024
+     2024,
+     2025
     ],
     "y": [
      52.495,
@@ -60,19 +61,9 @@
      2588.125,
      2928.676,
      4789.997,
-     3318.671
-    ]
-   },
-   {
-    "name": "Senegal, 2025 preliminary",
-    "iso3": "SEN",
-    "x": [
-     2025
-    ],
-    "y": [
+     3318.671,
      36.577
-    ],
-    "preliminary": true
+    ]
    }
   ]
  },
@@ -88,7 +79,7 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "UNCTAD inward FDI flows, current US dollars. The two series never overlap, so the bars are not stacked on each other. Each year is one bar. 2025 is preliminary. UNCTAD and WDI both show 36.6 million US dollars for 2025, while the IMF's Regional Economic Outlook has net FDI of 3.3% of GDP. BCEAO's balance of payments report for 2025 was not on its site when we downloaded its 2024 report (2026-11-07). BCEAO says repayment of the debt that financed the Sangomar oil project began in 2024 (BCEAO 2024 report, PDF p.44). Repayments to parent companies count as negative FDI, which could explain a low 2025 figure, but no approved source says so yet.",
+ "note": "UNCTAD inward FDI flows, current US dollars. 2025 is preliminary, so its bar is drawn lighter. UNCTAD and WDI both show 36.6 million US dollars for 2025, while the IMF's Regional Economic Outlook has net FDI of 3.3% of GDP. BCEAO's balance of payments report for 2025 was not on its site when we downloaded its 2024 report (2026-11-07). BCEAO says repayment of the debt that financed the Sangomar oil project began in 2024 (BCEAO 2024 report, PDF p.44). Repayments to parent companies count as negative FDI, which could explain a low 2025 figure, but no approved source says so yet.",
  "takeaway": "Inflows grew from 52.5 million US dollars in 2003 to 4,790.0 million in 2023, then fell 31% to 3,318.7 million in 2024. The preliminary 2025 figure is only 36.6 million and should not be read as a trend until BCEAO confirms it.",
  "rubric_rows": [
   "6.1"
