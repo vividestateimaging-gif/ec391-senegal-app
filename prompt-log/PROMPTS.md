@@ -8489,3 +8489,38 @@ Added Nov 29 23:29 from Cayden's Gate 3 answers. Do not deploy: Cayden redeploys
 
 When finished, set Status: done in the progress file with a final report, and reply with a short summary: each done_when item (a) to (g) met or not, checks run and their results, files changed, anything needed outside app/, and AI-check candidates.
 ```
+
+### 2026-11-30 08:06 | Cayden Khullar | human prompt | session 0d592a98-499c-4898-90cf-81255627882c
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-30 08:06 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261130-2 s3 lead-in move | session 0d592a98-499c-4898-90cf-81255627882c
+
+```text
+You are running queue task F-20261130-2 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read CLAUDE.md and DECISIONS.md first.
+
+Task: "s3: move the gravity lead-in paragraph above 'A note on the data' so it does not fold away"
+
+Why: DECISIONS.md G3.17 (Gate 3, approved by Cayden Nov 29): "Fold each 'A note on the data' block." The app (F-20261129-11) now folds everything under each "## A note on the data" heading. In content/s3.md that heading is at line 115, and its block holds [[chart:s3-baci-vs-wdi]] plus a closing bridge paragraph to the gravity part ("The last part of this page asks whether these partner patterns follow the gravity equation..."). That bridge now hides inside the closed fold. See reviews/fix/F-20261129-11.md line 119.
+
+done_when: The closing paragraph of content/s3.md that leads into the gravity section sits above the "A note on the data" heading (or is otherwise outside the fold), with no wording or number changed. check_content.py, check_cited_numbers.py and find_internal_ids.py on s3 show no new flags, the validator passes, and npm run build passes.
+
+Rubric rows: s3 answers RUBRIC-CHECKLIST.md rows 3.1 to 3.6 (openness, trade balance, export and import mix, partners, concentration, twenty-year shift). Do not change any of those answers. This task only moves one paragraph. Wave 1 source reports for s3 are in reviews/wave1/ if you need them, but you should not.
+
+Steps:
+1. Record a "before" run of: .venv/bin/python scripts/check_content.py s3, .venv/bin/python scripts/check_cited_numbers.py s3, and .venv/bin/python scripts/find_internal_ids.py (note its s3 lines). Save the outputs in your progress file.
+2. Move the bridge paragraph (exact text, byte for byte) so it sits just above "## A note on the data", as the last paragraph of section 3.6 or as its own short lead-in there. Pick whichever reads best. Change no words or numbers. If the paragraph cites a chart that only appears inside the note block, keep the citation as is and say so in your progress file.
+3. Re-run the three checks and confirm no new flags. Run python3 scripts/validate_charts.py (or .venv/bin/python scripts/validate_charts.py). Run npm run build inside app/ (use: npm --prefix app run build).
+4. Confirm with git diff that only content/s3.md changed (plus your files under reviews/), and that the diff is a pure move (same lines removed and added).
+
+Rules:
+- Edit only content/s3.md and files under reviews/. Do not touch analysis/, charts/, app/ or anything else.
+- Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), because the permission guard refuses compound commands.
+- No em dashes or semicolons in site text.
+- If you find any AI mistake (yours or an earlier agent's), add a candidate to reviews/ai-checks/F-20261130-2.md. Do not edit AI-CHECKS.md.
+- Keep a progress file at reviews/fix/F-20261130-2.md. If it already exists, resume from it.
+
+When done, reply with: what moved and where, the before and after check outputs (counts), validator and build results, and the git diff stat.
+```

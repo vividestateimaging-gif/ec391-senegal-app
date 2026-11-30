@@ -21,10 +21,15 @@ TYPES = {"line", "bar", "stacked_bar", "scatter", "heatmap", "radar", "table", "
 SECTIONS = {"1", "2", "3", "4", "5", "6", "7", "9", "gravity", "home"}
 
 # Domains of the Approved sources in SOURCES.md. Add a domain here only after
-# the source is approved there.
+# the source is approved there. Only UN Comtrade is approved at the United
+# Nations, so its two hosts are listed instead of all of un.org
+# (comtradeapi.un.org is its data service). Penn World Tables is on rug.nl and
+# dataverse.nl, so upenn.edu is not listed. app/src/pages/methods/manifest.ts
+# keeps the same lists (its APPROVED and PENDING).
 APPROVED_DOMAINS = [
     "worldbank.org", "imf.org", "oecd.org", "unctad.org", "wto.org",
-    "un.org", "cepii.fr", "oec.world", "upenn.edu", "rug.nl", "wiod.org",
+    "comtrade.un.org", "comtradeapi.un.org", "cepii.fr", "oec.world",
+    "rug.nl", "wiod.org",
     "worldmrio.com", "designoftradeagreements.org", "transparency.org",
     "undp.org", "fdimarkets.com", "ansd.sn", "bceao.int",
     "dataverse.nl", "transparencycdn.org",

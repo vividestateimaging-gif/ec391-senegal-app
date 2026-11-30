@@ -1158,3 +1158,26 @@
   - Orchestrator checks: validator 146/146, npm run build passes, every changed file inside each task's allowed scope (content/home.md, app/, reviews/).
   - New fix tasks: F-20261130-1 (main: narrow validator APPROVED_DOMAINS and the SOURCES.md Comtrade row to the UN Comtrade hosts, drop upenn.edu) and F-20261130-2 (section-analyst, fable: move the s3 gravity lead-in above the folded data note). Both added to T6.3 deps, and -2 to F-20261129-12 deps.
   - Blocked this round: my compound status command and the absolute venv Python path were refused by the permission guard. The relative form worked. Prompt-log hook recorded both agent prompts (07:30), no errors.
+    The app builds and its 532 render tests pass. The chart check passes 146 of 146, and both agents stayed inside the files they were allowed to edit.
+    
+    **Two new fix tasks, ready next round:**
+    - **F-20261130-1:** the chart validator still approves all of un.org and upenn.edu. This narrows it to the UN Comtrade addresses, and adds Comtrade's API address to `SOURCES.md`.
+    - **F-20261130-2:** now that the data notes fold, the s3 paragraph leading into gravity hides inside the closed fold. This moves it above the fold.
+    
+    **Blocked this round:**
+    - My own Python run with the full path to the venv was refused, and so was one combined status command. I switched to the short form, which worked. Adding `Bash(.venv/bin/python:*)` to the allow list in `.claude/settings.json` would stop this.
+    - The app agent left two preview servers running on ports 4191 and 4192 because stopping them was refused. They end on their own, or you can kill them.
+    
+    **What needs you today** (full list in `queue/NEEDS-YOU.md`):
+    - Redeploy with `vercel deploy --prod --yes` so the group sees the fixes in Packet 2.
+    - Send Packet 2.
+    - Email Ramondo, then go to office hours Tuesday.
+    - Write "Our take" for 6 new AI-check candidates. The best one: the checker's scan for numbers without a year skipped any paragraph that had a year anywhere in it.
+- 08:06 round 2 started
+- 08:12 round (orchestrator log). Inbox empty. Nothing left running. Ran F-20261130-2 (section-analyst, fable) as the only agent, and F-20261130-1 (main) myself, attempt 1 each. Queue updates from reviews/fix/scratch/orchestrator/round_20261130_0806_start.py and _end.py.
+  - F-20261130-1 (validator hosts): done. APPROVED_DOMAINS now has comtrade.un.org and comtradeapi.un.org instead of un.org, and no upenn.edu. SOURCES.md UN Comtrade row names comtradeapi.un.org as its API. Validator approved hosts equal manifest.ts APPROVED, its six pending hosts equal manifest.ts PENDING (parsed by script). All 20 un.org chart sources are comtradeapi.un.org.
+  - F-20261130-2 (s3 bridge): done. The gravity lead-in paragraph moved byte for byte above "## A note on the data" (pure move, checked by diff). check_content s3 0 warnings, check_cited_numbers s3 375 numbers 0 not found, find_internal_ids 0, same before and after.
+  - Orchestrator checks: validator 146/146, npm run build passes, only content/s3.md, SOURCES.md, scripts/validate_charts.py and reviews/ changed.
+  - New fix tasks: none. Optional wording idea for Cayden in NEEDS-YOU item 4. No AI-check candidates. Prompt-log hook recorded the agent prompt, no errors.
+  - Blocked this round: my combined log, commit and push command was refused by the permission guard (shell operators). Re-ran as single commands.
+  - Next: no agent task is ready until Thu Dec 3 (F-20261129-12, T6.3, P3-BUILD). Waiting on Cayden for P2-SEND, F-20261125-10 and the redeploy.

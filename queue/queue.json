@@ -1666,9 +1666,9 @@
    "not_before": null,
    "workflow_ref": "reviews/fix/F-20261129-11.md (needed outside app/); DECISIONS.md G3.12; SOURCES.md",
    "done_when": "scripts/validate_charts.py APPROVED_DOMAINS lists comtrade.un.org and comtradeapi.un.org instead of un.org and drops upenn.edu (Penn World Tables is on rug.nl and dataverse.nl). The SOURCES.md UN Comtrade row names comtradeapi.un.org as the API address of the same approved source. It matches app/src/pages/methods/manifest.ts. validator still passes 146/146 and npm run build passes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 30 from F-20261129-11. The app's Methods host list was narrowed to SOURCES.md, but the validator still approves all of un.org and upenn.edu. All 20 un.org chart sources use UN Comtrade's address and none use upenn.edu, so no chart should fail. comtradeapi.un.org is UN Comtrade's own API host, not a new source."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Done Mon Nov 30 (attempt 1, orchestrator). scripts/validate_charts.py APPROVED_DOMAINS now lists comtrade.un.org and comtradeapi.un.org instead of un.org, and drops upenn.edu (Penn World Tables stays on rug.nl and dataverse.nl). SOURCES.md UN Comtrade row names comtradeapi.un.org as the same source's API. Parsed check: validator approved hosts equal manifest.ts APPROVED, and its six pending hosts equal manifest.ts PENDING. Only validate_charts.py reads the list. All 20 un.org chart sources are comtradeapi.un.org. Validator 146/146, npm run build passes. Progress in reviews/fix/F-20261130-1.md. No new AI-check candidate (already F-20261129-11 candidate 4). EARLIER NOTES: Added Nov 30 from F-20261129-11. The app's Methods host list was narrowed to SOURCES.md, but the validator still approves all of un.org and upenn.edu. All 20 un.org chart sources use UN Comtrade's address and none use upenn.edu, so no chart should fail. comtradeapi.un.org is UN Comtrade's own API host, not a new source."
   },
   {
    "id": "F-20261130-2",
@@ -1681,9 +1681,9 @@
    "not_before": null,
    "workflow_ref": "reviews/fix/F-20261129-11.md (needed outside app/, content/s3.md); DECISIONS.md G3.17",
    "done_when": "The closing paragraph of content/s3.md that leads into the gravity section sits above the 'A note on the data' heading (or is otherwise outside the fold), with no wording or number changed. check_content.py, check_cited_numbers.py and find_internal_ids.py on s3 show no new flags, validator passes, npm run build passes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 30 from F-20261129-11: since G3.17 folds every 'A note on the data' block, the s3 lead-in to gravity now hides inside the closed fold. Edit only content/s3.md and reviews/. Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Keep a progress file at reviews/fix/F-20261130-2.md. If it already exists, resume from it."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Done Mon Nov 30 (attempt 1). The gravity bridge paragraph in content/s3.md moved byte for byte from the end of 'A note on the data' to just above that heading, after the last 3.6 chart. Orchestrator diff check: pure move, only content/s3.md changed (plus reviews/). check_content s3 0 errors 0 warnings, check_cited_numbers s3 375 numbers 0 not found, find_internal_ids 0, before and after identical. Validator 146/146, npm run build passes (agent and orchestrator). Optional wording idea for Cayden: 'these partner patterns' could become 'the partner patterns of 3.4 and 3.5'. No AI-check candidates. EARLIER NOTES: Added Nov 30 from F-20261129-11: since G3.17 folds every 'A note on the data' block, the s3 lead-in to gravity now hides inside the closed fold. Edit only content/s3.md and reviews/. Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Keep a progress file at reviews/fix/F-20261130-2.md. If it already exists, resume from it."
   },
   {
    "id": "F-20261129-12",

@@ -22,7 +22,7 @@ Agents may only pull from the **Approved** list. Anything else goes under **Need
 | UNCTAD TRAINS / WITS NTMs | wits.worldbank.org | Non-tariff measures |
 | WTO Data Portal, tariff database, IDB | data.wto.org | Tariffs, MFN, peaks |
 | DESTA (Design of Trade Agreements) | designoftradeagreements.org | PTAs and their scope |
-| UN Comtrade / WITS | comtrade.un.org, wits.worldbank.org | Bilateral trade at HS6 |
+| UN Comtrade / WITS | comtrade.un.org (API: comtradeapi.un.org, the same source's data service), wits.worldbank.org | Bilateral trade at HS6 |
 | CEPII BACI | cepii.fr | Clean bilateral trade at HS6 for RCA and gravity |
 | Observatory of Economic Complexity | oec.world | Cross-check RCA and ECI only. Never copy its charts |
 | Penn World Tables | rug.nl/ggdc, file hosted on dataverse.nl | Long-run real GDP, capital stock (K/L). Cite Feenstra, Inklaar and Timmer (2015) |
