@@ -1,0 +1,24 @@
+charts: 144  source entries: 621
+by class: Counter({'approved': 607, 'pending': 14})
+not in manifest: 0
+
+## NOT-APPROVED domains
+
+## pending-domain sources WITHOUT a pending_clearance flag on the chart
+
+## charts WITH a pending_clearance flag (and their pending-domain sources)
+- gravity-coefficients: no pending-domain source in sources list
+- gravity-distance-elasticity-by-year: no pending-domain source in sources list
+- gravity-distance-scatter: no pending-domain source in sources list
+- gravity-partner-residuals: no pending-domain source in sources list
+- gravity-peer-distance-elasticity: no pending-domain source in sources list
+- gravity-predicted-vs-observed: no pending-domain source in sources list
+- s2-poverty-215: no pending-domain source in sources list
+- s2-poverty-300: no pending-domain source in sources list
+- s7-agreements: ['au-afcfta.org', 'au.int', 'www.govinfo.gov']
+- s7-bloc-members: ['au-afcfta.org', 'au.int']
+- s7-integration-stages: ['au-afcfta.org', 'www.ecowas.int']
+- s7-restrictions: ['www.ecowas.int', 'www.govinfo.gov']
+- s7-sez-regime: ['au-afcfta.org', 'faolex.fao.org']
+
+## sources not found in data/MANIFEST.csv (exact url)

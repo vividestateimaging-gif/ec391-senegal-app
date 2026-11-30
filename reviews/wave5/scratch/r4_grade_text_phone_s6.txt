@@ -1,0 +1,862 @@
+SECTION 6
+
+Foreign direct investment
+
+How much foreign investment Senegal attracts, where it comes from, which sectors it goes to, and whether Senegal invests abroad.
+
+This page asks how much foreign direct investment (FDI) Senegal attracts, who owns it, which sectors it goes to, how foreign firms enter, what they are looking for, and whether Senegal invests abroad. FDI means a stake of 10% or more in a firm, a lasting interest, and our data use the same line (class, Sep 10). Flows, stocks, greenfield projects and acquisitions come from UNCTAD, investor countries from the IMF's direct investment data, and sectors and loan details from the BCEAO, the regional central bank (s6-inflows-gdp, s6-stock-by-source, s6-flows-by-sector). Every share of GDP divides by World Bank GDP, the basis used across this site (s6-inflows-gdp). 2025 values are preliminary for every economy and are drawn apart from the rest (s6-inflows-gdp). The chart id in parentheses after a claim points to the figure that shows it.
+
+Our rank rule leaves out economies with fewer than 1 million people and the 24 financial centres and investment hubs that UNCTAD names, but keeps the United Kingdom, which UNCTAD calls both a large market and an investment hub (s6-rank-exclusions). Every rank is also given for all economies, and 1 is always the highest value relative to GDP (s6-rank-table). The rank rule table near the end of the page shows who is left out, and why (s6-rank-exclusions).
+
+FROM CLASS
+
+FDI vs portfolio investment: the 10% threshold
+
+FDI means owning 10% or more of a foreign firm, a lasting stake. Smaller, easily sold stakes are portfolio investment. Our FDI data use the same line.
+
+Lecture: September 10, 2026
+
+Show 4 more from class
+
+Forms of FDI: greenfield, M&A, joint ventures
+
+FDI can be a new plant (greenfield), a purchase of an existing firm (M&A) or a joint venture. We split Senegal's FDI into greenfield and M&A where data allow.
+
+Lecture: September 10, 2026
+
+Horizontal vs vertical multinationals
+
+Horizontal multinationals, like Nestle, produce abroad to sell there. Vertical ones, like Intel, move one production stage abroad. We read Senegal's FDI by sector against these two motives.
+
+Lecture: October 22, 2026
+
+Costa Rica and Intel: what attracts FDI
+
+Costa Rica won an Intel plant by offering clean government, educated workers and closeness to the US, and the skills stayed after Intel left. We ask what Senegal offers investors.
+
+Lecture: October 29, 2026
+
+Dark matter: FDI is recorded at cost
+
+Dark matter showed FDI is booked at cost, missing know-how such as brands and technology. We treat Senegal's recorded FDI stocks as a partial measure of what foreign firms bring.
+
+Lecture: September 10, 2026. Reading: Hausmann and Sturzenegger (2005), The U.S. and Global Imbalances: Can Dark Matter Prevent a Big Bang?
+
+6.1 FDI inflows relative to GDP, over 20 years
+
+Small until 2014, then among the world's highest during the oil and gas build-up. Inflows averaged 1.6% of GDP a year in 2003 to 2014, peaked at 15.6% in 2023 and were 10.3% in 2024, against 1.9% for Sub-Saharan Africa over 2015 to 2024 (s6-inflows-gdp). In 2024 Senegal ranked 8 of 144 worldwide and 4 of 40 in Sub-Saharan Africa under our rule, and 20 of 192 and 4 of 45 among all economies (s6-rank-table).
+
+ANSWERS QUESTION 6.1
+
+FDI inflows relative to GDP, 2003-2025 (2025 preliminary)
+
+UNCTAD inflows over World Bank GDP, Senegal against peers and Sub-Saharan Africa
+
+Compare Senegal with:
+Côte d'Ivoire, Ghana, Mali and Sub-Saharan Africa
+Add or remove countries
+Senegal
+Senegal, 2025 preliminary
+Côte d'Ivoire
+Côte d'Ivoire, 2025 preliminary
+Ghana
+Ghana, 2025 preliminary
+Mali
+Mali, 2025 preliminary
+Sub-Saharan Africa (sum of economies)
+Sub-Saharan Africa (sum of economies), 2025 preliminary
+2005
+2010
+2015
+2020
+2025
+0
+5
+10
+15
+Year
+FDI inflows, % of GDP
+
+Lighter dotted lines with open markers are preliminary values (2025).
+
+Takeaway. FDI inflows into Senegal averaged 1.6% of GDP in 2003-2014, then rose to a peak of 15.6% in 2023 and fell to 10.3% in 2024. Over 2015-2024 they averaged 6.9% of GDP, against 1.9% for Sub-Saharan Africa, and in 2024 Senegal ranked 8 of 144 worldwide and 4 of 40 in Sub-Saharan Africa.
+
+Rank in 2024 on FDI inflows, % of GDP (1 = highest): 8th of 144 worldwide and 4th of 40 in Sub-Saharan Africa.
+
+Units: percent of GDP. Sources: UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars and 5 more.
+
+Note, all 6 sources and the numbers
+
+The peak. In 2023 Senegal ranked 3 of 145 worldwide and 2 of 41 in Sub-Saharan Africa under our rule, and 9 of 193 and 2 of 46 among all economies (s6-rank-table). In US dollars, inflows grew from 52.5 million in 2003 to 4,790.0 million in 2023, then fell 31% to 3,318.7 million in 2024 (s6-inflows-usd).
+
+The decade. Over 2015 to 2024 inflows averaged 6.9% of GDP, ranking 8 of 143 worldwide and 3 of 40 in Sub-Saharan Africa under our rule, and 24 of 189 and 5 of 45 among all economies (s6-rank-table). The peers averaged 1.7% for Côte d'Ivoire, 4.0% for Ghana and 2.8% for Mali (s6-inflows-gdp).
+
+Most of the rise was loans from parent companies. Intercompany debt was 3.8% of Senegal's FDI inflows over 2003 to 2014, but more than half in every year since 2019, peaking at 88.2% in 2023 and still 84.2% in 2024 (s6-inflows-by-instrument). From 2019 to 2023 parent companies lent 11.1 billion US dollars to their Senegalese affiliates, against 1.6 billion of new equity, and BCEAO says the loans went mostly to oil and gas projects (s6-inflows-by-instrument).
+
+2025, preliminary. UNCTAD and the World Bank both show only 36.6 million US dollars of inflows in 2025, 0.10% of GDP, which would rank 127 of 142 worldwide and 36 of 40 in Sub-Saharan Africa under our rule (163 of 182 and 41 of 45 among all economies) (s6-rank-table). The IMF's Regional Economic Outlook puts 2025 net FDI at 3.3% of GDP instead, and BCEAO's 2025 report was not yet on its site when we downloaded the data (s6-inflows-usd). BCEAO says repayment of the debt that financed the Sangomar oil project began in 2024, and repayments to parent companies count as negative FDI. That could explain a low 2025 figure, but no approved source says so yet, so it is a hypothesis, not a finding (s6-inflows-usd). Including 2025, the 2016 to 2025 average is 6.7% of GDP, ranking 11 of 141 worldwide and 5 of 40 in Sub-Saharan Africa under our rule (25 of 180 and 7 of 45 among all economies) (s6-rank-table).
+
+ANSWERS QUESTION 6.1
+
+FDI inflows into Senegal, 2003-2025, million US dollars
+
+2025 is preliminary and unexplained
+
+Senegal, final data
+Senegal, 2025 preliminary
+2005
+2010
+2015
+2020
+2025
+0
+1,000
+2,000
+3,000
+4,000
+5,000
+Year
+FDI inflows, millioncurrent US dollars
+
+Lighter, hatched bars are preliminary (2025).
+
+Takeaway. Inflows grew from 52.5 million US dollars in 2003 to 4,790.0 million in 2023, then fell 31% to 3,318.7 million in 2024. The preliminary 2025 figure is only 36.6 million and should not be read as a trend until BCEAO confirms it.
+
+Units: million current US dollars. Sources: UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars and 1 more.
+
+Note, all 2 sources and the numbers
+
+ANSWERS QUESTIONS 6.1 AND 6.5
+
+Senegal's FDI inflows by instrument, 2003-2024
+
+New equity, reinvested earnings and intercompany debt, million US dollars
+
+New equity
+Reinvested earnings
+Intercompany debt
+2005
+2010
+2015
+2020
+0
+1,000
+2,000
+3,000
+4,000
+5,000
+Year
+FDI inflows, millioncurrent US dollars
+
+Takeaway. Intercompany debt was 3.8% of Senegal's FDI inflows over 2003-2014, but more than half in every year since 2019, peaking at 88.2% in 2023 and still 84.2% in 2024. From 2019 to 2023 parent companies lent 11.1 billion US dollars to their Senegalese affiliates against 1.6 billion of new equity, and BCEAO says the loans went mostly to oil and gas projects.
+
+Units: million current US dollars. Sources: IMF Balance of Payments statistics, direct investment flows by instrument (api.imf.org, BOP 21.0.0) and 7 more.
+
+Note, all 8 sources and the numbers
+6.2 Who owns the FDI in Senegal?
+
+The United Kingdom, Australia and France, on Senegal's own latest report. In 2022 the United Kingdom held 19.9%, Australia 17.2%, France 15.1% and the Netherlands 9.7% of the FDI stock in Senegal, and 17.4% was not attributed to any economy (s6-stock-by-source). Partners' own reports for 2024 put France (55.2%) and Mauritius (19.5%) first, but the United Kingdom keeps its figure confidential and Australia reports only 0.6 million US dollars (s6-stock-by-source).
+
+The stock is large for Senegal's size. The inward FDI stock reached 64.1% of GDP at the end of 2024, up from 19.3% in 2015, against 37.9% for Sub-Saharan Africa (s6-inward-stock-gdp). It ranks 35 of 144 worldwide and 10 of 41 in Sub-Saharan Africa under our rule, and 66 of 191 and 13 of 46 among all economies (s6-rank-table).
+
+How the owners changed. France's holdings grew from 546 million US dollars in 2011 to 1,818 million in 2022, but its share fell from 44.5% to 15.1% (s6-stock-source-trend). During the debt-financed oil and gas build-up from 2019 to 2022, the United Kingdom's holdings rose from 769 to 2,405 million and Australia's from 60 to 2,075 million, and the Netherlands and Mauritius, not listed separately in 2019, reached 1,171 and 541 million (s6-stock-source-trend).
+
+Immediate investors, not ultimate owners. Both views record the company that holds the shares, not the firm that ultimately owns it (s6-stock-by-source). UNCTAD names the Netherlands, Luxembourg, Hong Kong (China), Singapore and Mauritius as investment hubs, and they hold 15.6% of the stock in Senegal's 2022 report, so part of it belongs to firms based elsewhere (s6-stock-by-source). No approved source in our data gives the home countries of the firms behind the oil project, so we do not tie Australia's figure to any firm (s6-stock-by-source).
+
+The two sides do not match. For the end of 2022 Senegal records 12,074.4 million US dollars of FDI, but its partners report only 4,540.2 million (s6-stock-source-mirror). Of the three largest investors in Senegal's report, the United Kingdom and Australia keep their figures confidential, and the Netherlands reports 18.1 million against Senegal's 1,171.0 million, a gap that fits UNCTAD's description of it as an investment hub (s6-stock-source-mirror). In 2024 Australia reports 0.6 million against 2,075.4 million in Senegal's 2022 report, so the gap is not only confidentiality (s6-stock-by-source). Senegal's reports skip 2013 and 2015 and stop at 2022, so no official split exists for later years (s6-stock-source-trend).
+
+ANSWERS QUESTION 6.2
+
+Inward FDI stock relative to GDP, 2003-2025 (2025 preliminary)
+
+UNCTAD inward stock over World Bank GDP, end of year
+
+Compare Senegal with:
+Côte d'Ivoire, Ghana, Mali and Sub-Saharan Africa
+Add or remove countries
+Senegal
+Senegal, 2025 preliminary
+Côte d'Ivoire
+Côte d'Ivoire, 2025 preliminary
+Ghana
+Ghana, 2025 preliminary
+Mali
+Mali, 2025 preliminary
+Sub-Saharan Africa (sum of economies)
+Sub-Saharan Africa (sum of economies), 2025 preliminary
+2005
+2010
+2015
+2020
+2025
+0
+10
+20
+30
+40
+50
+60
+70
+Year (end of year)
+Inward FDI stock, % of GDP
+
+Lighter dotted lines with open markers are preliminary values (2025).
+
+Takeaway. The stock of foreign direct investment in Senegal reached 64.1% of GDP at the end of 2024, up from 19.3% in 2015, and ranks 35 of 144 worldwide and 10 of 41 in Sub-Saharan Africa. Sub-Saharan Africa's was 37.9%.
+
+Rank in 2024 on Inward FDI stock, % of GDP (1 = highest): 35th of 144 worldwide and 10th of 41 in Sub-Saharan Africa.
+
+Units: percent of GDP. Sources: UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars and 4 more.
+
+Note, all 5 sources and the numbers
+
+ANSWERS QUESTION 6.2
+
+Who holds FDI in Senegal: Senegal's report (end-2022) and partners' reports (end-2024)
+
+Inward direct investment position by immediate investor economy, million US dollars
+
+Senegal's own report, end-2022
+Partners' reports (derived), end-2024
+0
+0
+1,000
+2,000
+3,000
+United Kingdom
+Australia
+France
+Netherlands
+Mauritius
+China
+Indonesia
+United States
+Morocco
+Spain
+Portugal
+Nigeria
+Algeria
+Not specified,incl. confidential
+Inward FDI position,million current US dollars
+Investor economy(immediate investor)
+
+Takeaway. In Senegal's own report for 2022, the United Kingdom (19.9%), Australia (17.2%), France (15.1%) and the Netherlands (9.7%) held the most FDI, and 17.4% was not attributed to any economy. Partners' reports for 2024 put France (55.2%) and Mauritius (19.5%) first, but the United Kingdom keeps its figure confidential and Australia reports only 0.6 million US dollars.
+
+Units: million current US dollars. Sources: IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1) and 2 more.
+
+Note, all 3 sources and the numbers
+
+ANSWERS QUESTIONS 6.2 AND 6.5
+
+Senegal's inward FDI stock by investor economy, 2011-2022
+
+Senegal's own reports to the IMF, the 5 largest investors at the end of 2022
+
+United Kingdom
+Australia
+France
+Netherlands
+Mauritius
+Not specified, incl. confidential
+2015
+2020
+0
+500
+1,000
+1,500
+2,000
+2,500
+Year (end of year)
+Inward FDI position,million current US dollars
+
+Takeaway. France's holdings grew from 546 million US dollars in 2011 to 1,818 million in 2022, but its share fell from 44.5% to 15.1%. During the debt-financed oil and gas build-up from 2019 to 2022, the United Kingdom's holdings rose from 769 to 2,405 million and Australia's from 60 to 2,075 million, and the Netherlands and Mauritius, not listed separately in 2019, reached 1,171 and 541 million.
+
+Units: million current US dollars. Source: IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1).
+
+Note, source details and the numbers
+More detail:
+The same stock seen from both sides, end-2022
+
+ANSWERS QUESTION 6.2
+
+The same stock seen from both sides, end-2022
+
+Senegal's report against each investor economy's own report, million US dollars
+
+↔ Scroll sideways to see the whole table.
+
+The same stock seen from both sides, end-2022. Values in million current US dollars.
+Investor economy	Senegal's report, end-2022	Investor economy's report, end-2022	Senegal's figure relative to the partner's
+United Kingdom	2,405.0	confidential	n/a
+Australia	2,075.4	confidential	n/a
+France	1,818.2	2,141.5	0.8 times
+Netherlands (UNCTAD-named hub)	1,171.0	18.1	64.6 times
+Mauritius (UNCTAD-named hub)	540.6	1,011.0	0.5 times
+China	183.0	176.8	1.0 times
+Indonesia	144.2	0.0	n/a
+United States	142.1	37.0	3.8 times
+Côte d'Ivoire	108.0	184.5	0.6 times
+Nigeria	75.7	175.1	0.4 times
+Spain	33.6	171.7	0.2 times
+Canada	not listed	162.5	n/a
+Morocco	117.2	154.4	0.8 times
+Total, all economies	12,074.4	4,540.2	2.7 times
+
+Takeaway. For the end of 2022, Senegal records 12,074.4 million US dollars of FDI but its partners report only 4,540.2 million. Of the three largest investors in Senegal's report, the United Kingdom and Australia keep their figures confidential, and the Netherlands reports 18.1 million against Senegal's 1,171.0 million, a gap that fits UNCTAD's description of it as an investment hub.
+
+Units: million current US dollars. Sources: IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1) and 2 more.
+
+Note and all 3 sources
+6.3 FDI by sector
+
+No source publishes Senegal's FDI stock by sector. We searched BCEAO's balance of payments reports for Senegal (2019 to 2022 and 2024) and for the WAEMU bloc (2021 to 2024), the OECD's FDI statistics by industry, the IMF's direct investment positions and UNCTADstat (s6-flows-by-sector). Two partial answers exist, both from BCEAO, the regional central bank: Senegal's FDI debt inflows by sector in 2024, and the inward FDI stock by sector for the WAEMU bloc as a whole (s6-flows-by-sector, s6-waemu-stock-by-sector).
+
+Senegal: where the 2024 loans went. Most FDI into Senegal now comes as loans from foreign parent companies to their Senegalese affiliates, and BCEAO splits these debt inflows by sector (s6-flows-by-sector). In 2024 they were 1,694.6 billion CFA francs, 84.2% of gross FDI inflows. Hydrocarbons took 24.0%, telecommunications services 20.9%, mining 17.6%, industry 13.1%, construction 9.4%, energy 7.4%, fishing 5.6% and services 2.0% (s6-flows-by-sector). Equity, the rest of FDI, is not split by sector (s6-flows-by-sector).
+
+Debt inflows, not net FDI. BCEAO's text calls the six largest "net FDI flows". But with fishing and services, which appear only in a chart in the same report, all eight add up to the 1,694.6 billion of debt inflows, not to the 1,963.1 billion of net FDI (s6-flows-by-sector). So the shares on this page are of debt inflows. BCEAO links the extractive flows to the Boto mine and the Grand Tortue Ahmeyim gas field, and the telecoms flows to the national digital strategy (s6-flows-by-sector).
+
+The WAEMU stock, not Senegal's. BCEAO splits the inward FDI stock by sector only for the eight WAEMU members together (s6-waemu-stock-by-sector). Extractive industries rose from 35.7% of that stock at the end of 2021 to 52.6% at the end of 2023, ahead of finance and insurance at 16.9% and manufacturing at 8.6% (s6-waemu-stock-by-sector). Senegal received 50.2% of the bloc's gross FDI inflows in 2021 and 48.1% in 2022, so the bloc's mix leans on Senegal's, but it is not the same thing (s6-waemu-stock-by-sector). BCEAO's 2024 edition repeats every end-2023 share, so the chart stops at the end of 2023 (s6-waemu-stock-by-sector).
+
+Earlier years, in words only. BCEAO's yearly reports for Senegal describe where the FDI went, without numbers: subsidiaries in gold and oil exploration and production in 2019, oil and gas projects in 2020 and 2021, and hydrocarbon projects with some investment in banks, hotels and mining in 2022 (s6-inflows-by-instrument). One year of loans by sector and a regional stock are still a partial picture (s6-flows-by-sector).
+
+ANSWERS QUESTIONS 6.3 AND 6.5
+
+Where FDI debt inflows went in 2024: intercompany loans by sector
+
+Share of the 1,694.6 billion CFA francs of FDI debt inflows, 84.2% of gross FDI inflows. The only sector split for Senegal
+
+0
+10
+20
+Hydrocarbons
+Telecommunicationsservices
+Mining
+Industry
+Construction
+Energy
+Fishing
+Services
+Share of 2024 FDIdebt inflows, %
+Sector (BCEAO's names)
+
+Takeaway. In 2024, hydrocarbons (24.0%) and telecoms (20.9%) took the largest shares of FDI debt inflows, the loans foreign parent companies made to their Senegalese affiliates. Extractives (hydrocarbons and mining) took 41.6% and sectors that sell to Senegal's own market (telecoms, construction and energy) 37.8%.
+
+Units: percent of FDI debt inflows in 2024. Sources: BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: FDI debt inflows by sector, financial account text (PDF p.44) and chart 22 (PDF p.45), and the annex table of direct investment flows (PDF p.56-57) and 1 more.
+
+Note, all 2 sources and the numbers
+
+ANSWERS QUESTIONS 6.3 AND 6.5
+
+WAEMU's inward FDI stock by sector, end-2021 to end-2023: the bloc, not Senegal
+
+Share of the inward FDI stock of the eight WAEMU members together. BCEAO does not split it by member, and no source gives Senegal's own stock by sector
+
+Extractive industries
+Financial intermediation, insurance and pensions
+Manufacturing
+Trade (commerce)
+Transport
+Communication
+Construction
+Other sectors (not named by BCEAO)
+2021
+2022
+2023
+0
+20
+40
+60
+80
+100
+End of year
+Share of WAEMU'sinward FDI stock, %
+
+Takeaway. Across the WAEMU bloc, extractive industries rose from 35.7% of the inward FDI stock at the end of 2021 to 52.6% at the end of 2023, ahead of financial intermediation, insurance and pensions (16.9%) and manufacturing (8.6%). This is the bloc, not Senegal, which received 50.2% of the bloc's gross FDI inflows in 2021 and 48.1% in 2022.
+
+Units: percent of the WAEMU inward FDI stock. Sources: BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2021: section 2.3.1, inward FDI stock by sector and by instrument, and Senegal's share of the bloc's gross FDI inflows (PDF p.28) and 3 more.
+
+Note, all 4 sources and the numbers
+6.4 Greenfield or acquisitions?
+
+Greenfield dominates. Over 2016 to 2025, 134 announced greenfield projects worth 9.5 billion US dollars chose Senegal, against 17 net cross-border acquisitions worth 0.6 billion (s6-greenfield-ma). Announced greenfield value was 3.6% of GDP, which ranks 37 of 142 worldwide and 16 of 41 in Sub-Saharan Africa under our rule, and 47 of 178 and 18 of 46 among all economies (s6-greenfield-ma-peers, s6-rank-table).
+
+What the two measures are. A greenfield project is a new plant, and an acquisition is the purchase of an existing firm (class, Sep 10). Greenfield values are announced plans that may be delayed, scaled down or cancelled, while acquisition values are completed deals net of sales by foreign owners, so the two are compared, never added (s6-greenfield-ma). The largest greenfield year was 2019, with 2,112 million US dollars (s6-greenfield-ma). Net acquisitions were positive in only five of the 23 years (s6-greenfield-ma).
+
+Against the peers. Over the same years Côte d'Ivoire had 270 greenfield projects and 24 net deals, Ghana 333 and 13, and Mali 21 and 9 (s6-greenfield-ma-peers). Relative to GDP, Senegal's announced greenfield value of 3.6% is the second highest of the four, behind Ghana's 4.1% and ahead of Côte d'Ivoire's 1.7% and Mali's 1.0% (s6-greenfield-ma-peers). Each peer also had more greenfield projects than net acquisitions (s6-greenfield-ma-peers).
+
+ANSWERS QUESTION 6.4
+
+Greenfield projects and cross-border acquisitions in Senegal, 2003-2025
+
+Announced greenfield project value and net cross-border M&A sales, million US dollars
+
+Announced greenfield projects (value)
+Net cross-border M&A sales (value)
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+2005
+2010
+2015
+2020
+2025
+−500
+0
+500
+1,000
+1,500
+2,000
+Year
+Value, millioncurrent US dollars
+
+Takeaway. Foreign firms enter Senegal mainly by building new operations: over 2016-2025, 134 announced greenfield projects worth 9.5 billion US dollars against 17 net acquisitions worth 0.6 billion. The largest greenfield year was 2019 (2,112 million).
+
+Units: million current US dollars. Sources: UNCTAD World Investment Report 2026, annex table 14: value of announced greenfield FDI projects by destination and 3 more.
+
+Note, all 4 sources and the numbers
+
+ANSWERS QUESTION 6.4
+
+Greenfield against M&A, Senegal and peers, 2016-2025
+
+Totals over ten years: announced greenfield projects and net cross-border M&A sales
+
+↔ Scroll sideways to see the whole table.
+
+Greenfield against M&A, Senegal and peers, 2016-2025. Values in number of projects or deals, million current US dollars, percent of GDP.
+Economy	Greenfield projects (number)	Greenfield value, million US$	Greenfield value, % of GDP	Net M&A deals (number)	Net M&A value, million US$	Greenfield projects per net M&A deal
+Senegal	134	9,519	3.6	17	596	7.9
+Côte d'Ivoire	270	11,640	1.7	24	-44	11.2
+Ghana	333	30,719	4.1	13	-95	25.6
+Mali	21	2,199	1.0	9	-12	2.3
+Sub-Saharan Africa (48 economies)	5,328	537,328	n/a	806	27,466	6.6
+
+Takeaway. Over 2016-2025 announced greenfield projects in Senegal were worth 3.6% of GDP, the second highest of the four countries shown, which ranks 37 of 142 worldwide and 16 of 41 in Sub-Saharan Africa. Each peer also had more greenfield projects than net acquisitions.
+
+Rank for 2016-2025 on Announced greenfield value, % of GDP (1 = highest): 37th of 142 worldwide and 16th of 41 in Sub-Saharan Africa.
+
+Units: number of projects or deals, million current US dollars, percent of GDP. Sources: UNCTAD World Investment Report 2026, annex table 14: value of announced greenfield FDI projects by destination and 6 more.
+
+Note and all 7 sources
+6.5 What are foreign firms looking for?
+
+Mainly resources, with a second leg in Senegal's own market. Extractives took 41.6% of 2024 FDI debt inflows and the oil and gas build-up was financed by parent-company loans, while telecoms, construction and energy, which sell to Senegal's own market, took 37.8% (s6-fdi-motives). Nothing in the data shows the export-platform FDI of the Costa Rica and Intel case (s6-fdi-motives).
+
+Our grouping. The motive attached to each sector is our grouping of BCEAO's sector names, not BCEAO's own classification (s6-fdi-motives). Resource-seeking firms go where the oil, gas or ore is, so we put hydrocarbons and mining there. Market-seeking firms produce in Senegal to sell there, like the horizontal multinationals in class, such as Nestle, so we put telecoms, construction and energy there. Efficiency-seeking firms move one stage of production abroad to cut costs and export, like the vertical multinationals, such as Intel (s6-fdi-motives, and class, Oct 22). Industry, at 13.1%, is left unassigned because BCEAO does not say whether those plants sell at home or export (s6-fdi-motives). Fishing (5.6%) and services (2.0%) appear only in BCEAO's chart, not in the text our grouping follows, so they are not assigned to a motive (s6-fdi-motives).
+
+The resource leg. Intercompany debt rose from 11.6% of Senegal's inward FDI stock at the end of 2015 to 73.7% at the end of 2024, above every peer's latest figure: Côte d'Ivoire 43.8% in 2024, Ghana 20.6% in 2025 and Mali 42.3% in 2023 (s6-debt-share-stock). So most of the foreign stake in Senegal is now loans to be repaid, and inflows fall once projects start producing, as BCEAO reports for 2024 (s6-debt-share-stock). The investors that grew fastest during the build-up were the United Kingdom and Australia (s6-stock-source-trend). The WAEMU bloc points the same way: extractive industries rose from 35.7% of its inward FDI stock at the end of 2021 to 52.6% at the end of 2023, and intercompany debt from 38.1% to 49.9% of it (s6-waemu-stock-by-sector).
+
+The market leg. Telecoms took 20.9% of 2024 FDI debt inflows, and BCEAO links it to the national digital strategy (s6-flows-by-sector).
+
+No export platform. In class, Costa Rica won an Intel plant by offering clean government, educated workers and closeness to the United States (class, Oct 29). No sector in BCEAO's list points to foreign firms using Senegal as a low-cost base to export (s6-fdi-motives). In class terms, this is resource-seeking and horizontal FDI, not vertical FDI. One year of sector flows is a thin base, so the loan and investor-country evidence carries much of this argument (s6-fdi-motives).
+
+ANSWERS QUESTIONS 6.3 AND 6.5
+
+What foreign firms are looking for in Senegal
+
+Our reading of BCEAO's 2024 sector split and the 2019-2023 build-up
+
+What foreign firms are looking for in Senegal. Values in percent of 2024 FDI debt inflows.
+Motive (class concept)
+Sectors in BCEAO's 2024 split
+Share of 2024 FDI debt inflows, %
+Evidence
+Resource-seeking (oil, gas and minerals)
+Hydrocarbons, mining
+41.6
+Intercompany debt was more than half of FDI inflows every year since 2019, and BCEAO says the loans went mostly to oil and gas projects (BCEAO 2021 report, PDF p.17). BCEAO links 2024 extractive flows to the Boto mine and the Grand Tortue Ahmeyim field. In Senegal's own reports, holdings recorded under the United Kingdom and Australia rose fastest from 2019 to 2022, and the Netherlands and Mauritius, not listed separately in 2019, held large stakes by 2022. Across the WAEMU bloc, extractive industries rose from 35.7% of the inward FDI stock at the end of 2021 to 52.6% at the end of 2023.
+Market-seeking (horizontal FDI, selling in Senegal)
+Telecommunications services, construction, energy
+37.8
+These sectors mostly sell to buyers in Senegal. BCEAO links telecoms to the national digital strategy (BCEAO 2024 report, PDF p.44) and also names banks and hotels (BCEAO 2022 report, PDF p.41).
+Unclear
+Industry
+13.1
+BCEAO does not say whether these plants sell at home or export, and its chart calls the sector industry and others, so we do not assign a motive.
+Efficiency-seeking (vertical FDI, an export platform as with Intel in Costa Rica)
+None named
+not identified
+No sector in BCEAO's list points to foreign firms using Senegal as a low-cost base to export.
+Not assigned to a motive
+Fishing, services
+7.6
+These two sectors appear only in BCEAO's chart, not in the report's text, which our grouping follows, so we leave them unassigned.
+
+Takeaway. Foreign firms in Senegal are mainly resource-seeking, with a market-seeking second leg: extractives took 41.6% of 2024 FDI debt inflows and the oil and gas build-up was financed by parent-company loans, while telecoms, construction and energy, which sell to Senegal's own market, took 37.8%. Nothing in the data shows the export-platform FDI of the Costa Rica and Intel case.
+
+Units: percent of 2024 FDI debt inflows. Sources: BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: FDI debt inflows by sector, financial account text (PDF p.44) and chart 22 (PDF p.45) and 8 more.
+
+Note and all 9 sources
+
+ANSWERS QUESTION 6.5
+
+Debt share of the inward FDI stock, 2003-2024
+
+Intercompany debt as a share of equity plus debt in the inward direct investment position
+
+Compare Senegal with:
+Côte d'Ivoire, Ghana and Mali
+Change
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+2005
+2010
+2015
+2020
+2025
+20
+40
+60
+80
+Year (end of year)
+Intercompany debt, %of inward FDI position
+
+Takeaway. Intercompany debt rose from 11.6% of Senegal's inward FDI stock at the end of 2015 to 73.7% at the end of 2024, above every peer's latest figure (Côte d'Ivoire 43.8% in 2024, Ghana 20.6% in 2025, Mali 42.3% in 2023). Most of the foreign stake in Senegal is now loans to be repaid, so inflows fall once projects start producing, as BCEAO reports for 2024.
+
+Units: percent of the inward direct investment position. Sources: IMF International Investment Position, direct investment positions by instrument (api.imf.org, IIP 13.0.0) and 2 more.
+
+Note, all 3 sources and the numbers
+6.6 Does Senegal invest abroad? Where, and in which sectors?
+
+Yes, but little, and mostly in its own region. Senegal's outward FDI stock was 1,110.9 million US dollars at the end of 2024 (s6-outward-stock-gdp). In Senegal's own 2022 report, 80% of it is in Sub-Saharan Africa and 61% in WAEMU or ECOWAS countries, led by Burkina Faso, the Seychelles and Cabo Verde (s6-outward-destinations). No source says which sectors it goes to (s6-outward-destinations).
+
+Two views. Senegal's own report gives 925.5 million US dollars abroad at the end of 2022, and what destination economies report gives 1,157.9 million at the end of 2024 (s6-outward-destinations). The partners' reports put France, Mali and Guinea first, and of these only France is missing from Senegal's own report (s6-outward-destinations). The partners' view misses destinations that keep their figures confidential (s6-outward-destinations). Over 2016 to 2025 Senegalese firms announced 12 greenfield projects abroad worth 75.0 million US dollars and made 4 net cross-border acquisitions worth 43.3 million (s6-outward-destinations).
+
+Which sectors: no data. No source splits Senegal's outward FDI by sector. We searched the same sources as for the inward stock: BCEAO's reports for Senegal and for the WAEMU bloc, the OECD's FDI statistics by industry, the IMF's direct investment positions and UNCTADstat (s6-outward-destinations). The greenfield and acquisition tables give no sector by country either (s6-outward-destinations).
+
+ANSWERS QUESTION 6.6
+
+Where Senegal invests abroad: Senegal's report (end-2022) and partners' reports (end-2024)
+
+Outward direct investment position by destination economy, million US dollars
+
+Senegal's own report, end-2022
+Partners' reports (derived), end-2024
+0
+100
+200
+300
+Burkina Faso
+Seychelles
+Cabo Verde
+Côte d'Ivoire
+Mali
+Guinea
+Ghana
+Mauritania
+France
+Niger
+Portugal
+Zambia
+Mauritius
+Not specified,incl. confidential
+Outward FDI position,million current US dollars
+Destination economy(immediate)
+
+Takeaway. Senegal's outward FDI is mostly regional: in its own 2022 report, 80% is in Sub-Saharan Africa and 61% in WAEMU or ECOWAS countries, led by Burkina Faso, the Seychelles and Cabo Verde. Partners' reports for 2024 put France, Mali and Guinea first, and of these only France is missing from Senegal's own report. No source says which sectors the money goes to.
+
+Units: million current US dollars. Sources: IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1) and 4 more.
+
+Note, all 5 sources and the numbers
+6.7 Outward FDI relative to GDP
+
+Small. The outward stock was 3.5% of GDP at the end of 2024, ranking 86 of 129 worldwide and 12 of 32 in Sub-Saharan Africa under our rule, and 116 of 168 and 14 of 35 among all economies (s6-outward-stock-gdp, s6-rank-table). Outflows averaged 0.36% of GDP over 2015 to 2024, ranking 71 of 124 worldwide and 11 of 31 in Sub-Saharan Africa under our rule, and 91 of 161 and 12 of 35 among all economies (s6-outflows-gdp, s6-rank-table).
+
+Host far more than owner. The inward stock was 64.1% of GDP, so Senegal hosts far more FDI than it owns abroad (s6-outward-stock-gdp). Outflows averaged 0.36% of GDP against 0.32% for Sub-Saharan Africa, and were 81.0 million US dollars in 2024, only 2.4% of that year's inflows (s6-outflows-gdp). Yearly outflows are small and swing, so the rank uses the ten-year average. In 2024 alone Senegal ranked 81 of 131 worldwide and 17 of 35 in Sub-Saharan Africa (s6-outflows-gdp).
+
+ANSWERS QUESTIONS 6.6 AND 6.7
+
+Senegal's outward FDI stock relative to GDP, 2003-2025 (2025 preliminary)
+
+UNCTAD outward stock over World Bank GDP, end of year
+
+Compare Senegal with:
+Côte d'Ivoire, Ghana, Mali and Sub-Saharan Africa
+Add or remove countries
+Senegal
+Senegal, 2025 preliminary
+Côte d'Ivoire
+Côte d'Ivoire, 2025 preliminary
+Ghana
+Ghana, 2025 preliminary
+Mali
+Mali, 2025 preliminary
+Sub-Saharan Africa (sum of economies)
+Sub-Saharan Africa (sum of economies), 2025 preliminary
+2005
+2010
+2015
+2020
+2025
+0
+5
+10
+15
+20
+Year (end of year)
+Outward FDI stock, % of GDP
+
+Lighter dotted lines with open markers are preliminary values (2025).
+
+Takeaway. Senegal does invest abroad, but little: its outward FDI stock was 3.5% of GDP at the end of 2024 (1,110.9 million US dollars), against an inward stock of 64.1%. It ranks 86 of 129 worldwide and 12 of 32 in Sub-Saharan Africa.
+
+Rank in 2024 on Outward FDI stock, % of GDP (1 = highest): 86th of 129 worldwide and 12th of 32 in Sub-Saharan Africa.
+
+Units: percent of GDP. Sources: UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars and 4 more.
+
+Note, all 5 sources and the numbers
+
+ANSWERS QUESTION 6.7
+
+Senegal's FDI outflows relative to GDP, 2003-2025 (2025 preliminary)
+
+UNCTAD outflows over World Bank GDP
+
+Compare Senegal with:
+Côte d'Ivoire, Ghana, Mali and Sub-Saharan Africa
+Add or remove countries
+Senegal
+Senegal, 2025 preliminary
+Côte d'Ivoire
+Côte d'Ivoire, 2025 preliminary
+Ghana
+Ghana, 2025 preliminary
+Mali
+Mali, 2025 preliminary
+Sub-Saharan Africa (sum of economies)
+Sub-Saharan Africa (sum of economies), 2025 preliminary
+2005
+2010
+2015
+2020
+2025
+0
+0.5
+1
+Year
+FDI outflows, % of GDP
+
+Lighter dotted lines with open markers are preliminary values (2025).
+
+Takeaway. Senegal's FDI outflows averaged 0.36% of GDP over 2015-2024, against 0.32% for Sub-Saharan Africa, and were 81.0 million US dollars in 2024, only 2.4% of that year's inflows. The ten-year average ranks 71 of 124 worldwide and 11 of 31 in Sub-Saharan Africa.
+
+Rank for 2015-2024 on FDI outflows, % of GDP, ten-year average (1 = highest): 71st of 124 worldwide and 11th of 31 in Sub-Saharan Africa.
+
+Units: percent of GDP. Sources: UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars and 3 more.
+
+Note, all 4 sources and the numbers
+How we rank FDI
+
+FDI into financial centres and tiny economies is mostly money passing through holding companies, or one project that swamps a small GDP, so ranking Senegal against them says little (s6-rank-exclusions). Our rule leaves out economies with fewer than 1 million people and the 24 financial centres and investment hubs that UNCTAD itself names in its World Investment Report, each checked on the cited page (s6-rank-exclusions). The United Kingdom, which UNCTAD calls both a large market and an investment hub, stays in (s6-rank-exclusions). In 2024 the rule removes 48 of the 192 economies with data, 41 for population and 7 more as named financial centres (s6-rank-table).
+
+Every rank on this page is shown both ways, under our rule and for all economies, so the effect of the rule is visible (s6-rank-table). It matters for Senegal's world rank. In 2024 it moves Senegal on FDI inflows from 20 of 192 to 8 of 144 worldwide, because 12 economies above it, such as the Cayman Islands, Guyana, Hong Kong (China) and Luxembourg, are small or named financial centres (s6-rank-exclusions). Its Sub-Saharan place does not change: 4 of 45 for all economies and 4 of 40 under the rule (s6-rank-exclusions). In every rank, 1 is the highest value relative to GDP (s6-rank-table).
+
+ANSWERS QUESTIONS 6.1, 6.2, 6.4 AND 6.7
+
+Senegal's FDI ranks, worldwide and in Sub-Saharan Africa
+
+1 = the highest value relative to GDP, always of N economies with data
+
+↔ Scroll sideways to see the whole table.
+
+Senegal's FDI ranks, worldwide and in Sub-Saharan Africa. Values in rank of N (1 = highest), value in percent of GDP.
+Measure (1 = highest)	Year or period	Senegal, % of GDP	Rank worldwide, our rule	Rank in Sub-Saharan Africa, our rule	Rank worldwide, all economies	Rank in Sub-Saharan Africa, all economies
+FDI inflows, % of GDP	2024	10.3	8 of 144	4 of 40	20 of 192	4 of 45
+FDI inflows, % of GDP (peak year)	2023	15.6	3 of 145	2 of 41	9 of 193	2 of 46
+FDI inflows, % of GDP (2025 preliminary)	2025	0.10	127 of 142	36 of 40	163 of 182	41 of 45
+FDI inflows, % of GDP, average without the preliminary year	2015-2024	6.9	8 of 143	3 of 40	24 of 189	5 of 45
+FDI inflows, % of GDP, average including preliminary 2025	2016-2025	6.7	11 of 141	5 of 40	25 of 180	7 of 45
+Inward FDI stock, % of GDP	2024	64.1	35 of 144	10 of 41	66 of 191	13 of 46
+Announced greenfield value, % of GDP	2016-2025	3.6	37 of 142	16 of 41	47 of 178	18 of 46
+Outward FDI stock, % of GDP	2024	3.5	86 of 129	12 of 32	116 of 168	14 of 35
+FDI outflows, % of GDP, average	2015-2024	0.36	71 of 124	11 of 31	91 of 161	12 of 35
+
+Takeaway. Relative to GDP, Senegal is in the top ten of FDI destinations worldwide under our rule: 3 of 145 in 2023 (2 of 41 in Sub-Saharan Africa) and 8 of 144 in 2024 (4 of 40). As an investor abroad it is in the lower half, 86 of 129 worldwide and 12 of 32 in Sub-Saharan Africa on its outward stock.
+
+Rank in 2024 on FDI inflows, % of GDP (1 = highest): 8th of 144 worldwide and 4th of 40 in Sub-Saharan Africa.
+
+Units: rank of N (1 = highest), value in percent of GDP. Sources: UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars and 4 more.
+
+Note and all 5 sources
+More detail:
+The rank rule: who is left out of the FDI ranks, and why
+
+ANSWERS QUESTION 6.1
+
+The rank rule: who is left out of the FDI ranks, and why
+
+Financial centres and investment hubs named by UNCTAD, and economies under the population cut
+
+The rank rule: who is left out of the FDI ranks, and why. Values in list of economies.
+Economy
+ISO3
+In our ranks?
+Reason
+Source
+Anguilla
+AIA
+left out
+UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals
+UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230
+Antigua and Barbuda
+ATG
+left out
+UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals
+UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230
+Aruba
+ABW
+left out
+UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals
+UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230
+The Bahamas
+BHS
+left out
+UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals
+UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230
+Barbados
+BRB
+left out
+UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals
+UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230
+British Virgin Islands
+VGB
+left out
+UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals
+UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230
+Cayman Islands
+CYM
+left out
+UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals
+UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230
+Curacao
+CUW
+left out
+UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals
+UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230
+Dominica
+DMA
+left out
+UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals
+UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230
+Grenada
+GRD
+left out
+UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals
+UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230
+Montserrat
+MSR
+left out
+UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals
+UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230
+St. Kitts and Nevis
+KNA
+left out
+UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals
+UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230
+St. Lucia
+LCA
+left out
+UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals
+UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230
+St. Vincent and the Grenadines
+VCT
+left out
+UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals
+UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230
+Sint Maarten
+SXM
+left out
+UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals
+UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230
+Turks and Caicos Islands
+TCA
+left out
+UNCTAD names it as a financial centre in the Caribbean, excluded from UNCTAD's own regional totals
+UNCTAD World Investment Report 2019, annex table 1, note a, PDF p.230
+Netherlands
+NLD
+left out
+UNCTAD names it as a regional investment hub, a gateway for other countries' investment
+UNCTAD World Investment Report 2019, chapter I, PDF p.44
+Luxembourg
+LUX
+left out
+UNCTAD names it as a regional investment hub, a gateway for other countries' investment
+UNCTAD World Investment Report 2019, chapter I, PDF p.44
+Hong Kong (China)
+HKG
+left out
+UNCTAD names it as a regional investment hub, a gateway for other countries' investment
+UNCTAD World Investment Report 2019, chapter I, PDF p.44
+Singapore
+SGP
+left out
+UNCTAD names it as a regional investment hub, a gateway for other countries' investment
+UNCTAD World Investment Report 2019, chapter I, PDF p.44
+Mauritius
+MUS
+left out
+UNCTAD says it plays the regional hub role in Africa, on a smaller scale
+UNCTAD World Investment Report 2019, chapter I, PDF p.45
+Cyprus
+CYP
+left out
+UNCTAD names it as an important conduit for FDI from third countries
+UNCTAD World Investment Report 2019, chapter II, PDF p.73
+Switzerland
+CHE
+left out
+UNCTAD names it when it strips conduit flows through major European financial centres
+UNCTAD World Investment Report 2026, chapter I, PDF p.5
+Ireland
+IRL
+left out
+UNCTAD names it when it strips conduit flows through major European financial centres
+UNCTAD World Investment Report 2026, chapter I, PDF p.5
+United Kingdom
+GBR
+kept in
+UNCTAD calls it both a large market and an investment hub. Kept in the ranks because it is a large market, not only a hub
+UNCTAD World Investment Report 2026, chapter I, PDF p.18
+Every economy with fewer than 1 million people
+n/a
+left out
+World Bank WDI population in the rank year. In 2024, 41 economies with inflow and GDP data fall under the cut
+World Bank WDI, SP.POP.TOTL
+
+Takeaway. The rule matters for Senegal's world rank: in 2024 it moves Senegal on FDI inflows from 20 of 192 to 8 of 144 worldwide, because 12 economies above it, such as the Cayman Islands, Guyana, Hong Kong (China) and Luxembourg, are small or named financial centres. In Sub-Saharan Africa its place does not change (4 of 45 for all economies, 4 of 40 under the rule).
+
+Units: list of economies. Sources: UNCTAD World Investment Report 2019: annex table 1 note a, regional investment hubs, conduits and 3 more.
+
+Note and all 4 sources
+A note on the data
+GDP basis. Every share of GDP uses World Bank GDP. UNCTAD's own published share differs by 0.05 points or more in 2019 to 2024, most in 2023, at 15.6% on World Bank GDP against 13.7% in UNCTAD (s6-inflows-gdp).
+Publishers differ. UNCTAD's US dollar inflows differ from the IMF and World Bank balance of payments figures in 2003 to 2011, by up to 123.4 million in 2005, and agree within 0.1% in 2012 to 2025 (s6-inflows-usd). For the end of 2022, UNCTAD puts the inward stock at 13,184.3 million US dollars and Senegal's own report to the IMF at 12,074.4 million (s6-inward-stock-gdp). Each chart names its source.
+Gaps in Senegal's reports. Senegal's own investment position reports cover 2011 to 2012, 2014 and 2016 to 2022 only (s6-stock-source-trend). In the years Senegal reported, an investor with no point was not listed separately, and a point at zero is a figure Senegal reported as zero, as for Australia in 2011 and 2012 and the Netherlands in 2012 (s6-stock-source-trend). BCEAO's position totals exceed equity plus debt by up to 207.3 billion CFA francs, a gap BCEAO does not explain, so the debt share uses equity plus debt (s6-debt-share-stock).
+Sector data. BCEAO's text calls its 2024 sector figures net FDI flows, but they add up to the debt-inflow total, so this page shows them as shares of debt inflows (s6-flows-by-sector). Fishing and services are read from a chart picture in the same report and checked against the total, and BCEAO's 2023 report for Senegal could not be downloaded (s6-flows-by-sector). The WAEMU stock by sector stops at the end of 2023 because the 2024 edition repeats it (s6-waemu-stock-by-sector).
+Book value. Stocks are recorded at book value, which misses know-how, brands and technology, so they understate what foreign firms bring (s6-inward-stock-gdp). In class, the dark matter debate made the same point about FDI recorded at cost (class, Sep 10).
+Announced, not spent. Greenfield values are announced plans. UNCTAD sometimes counts acquisitions with no value recorded (s6-greenfield-ma).
+PREVIOUS
+5 Value chains
+NEXT
+7 Trade policy
+
+Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.
+
+Every chart on this site is drawn from a chart file that our code built from raw data. Answers by question shows where each question from the course guidelines is answered. Methods lists every source. Prompt Log shows how we used AI. All charts lists every chart file.
+
+Data files last copied into the site on November 29, 2026.

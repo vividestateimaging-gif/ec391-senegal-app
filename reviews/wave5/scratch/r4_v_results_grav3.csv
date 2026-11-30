@@ -1,0 +1,9 @@
+section,where,item,shown,derived,raw,status,note
+grav3,gravity charts/text (class benchmark),slide 8 distance 2000,-1.12,-1.12,class folder: .../7. Geography .../lecture notes gravity/51 CAS_EC_391_gravity.pdf p.8,match,read from the deck text
+grav3,gravity charts/text (class benchmark),slide 8 distance 2024,-1.46,-1.46,class folder: .../7. Geography .../lecture notes gravity/51 CAS_EC_391_gravity.pdf p.8,match,read from the deck text
+grav3,gravity charts/text (class benchmark),slide 8 importer GDP 2000,0.98,0.98,class folder: .../7. Geography .../lecture notes gravity/51 CAS_EC_391_gravity.pdf p.8,match,read from the deck text
+grav3,gravity charts/text (class benchmark),slide 8 importer GDP 2024,1.00,1.00,class folder: .../7. Geography .../lecture notes gravity/51 CAS_EC_391_gravity.pdf p.8,match,read from the deck text
+grav3,gravity charts/text (class benchmark),slide 8 R2 2000,0.77,0.77,class folder: .../7. Geography .../lecture notes gravity/51 CAS_EC_391_gravity.pdf p.8,match,read from the deck text
+grav3,gravity charts/text (class benchmark),slide 8 R2 2024,0.63,0.63,class folder: .../7. Geography .../lecture notes gravity/51 CAS_EC_391_gravity.pdf p.8,match,read from the deck text
+grav3,gravity charts/text (class benchmark),slide 27 Feyrer sea distance,-0.46,-0.46,class folder: .../7. Geography .../lecture notes gravity/51 CAS_EC_391_gravity.pdf p.27,match,read from the deck text
+grav3,gravity takeaways,"largest dropped partners (grav2 row was a comma in 'Other Asia, nes')","Other Asia nes 0.11, Gibraltar 0.05","Other Asia, nes 0.11, Gibraltar 0.05",trade_bilateral_totals.parquet,match,cosmetic name difference only

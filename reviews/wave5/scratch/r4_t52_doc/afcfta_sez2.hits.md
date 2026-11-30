@@ -1,0 +1,6 @@
+# afcfta_sez2: data/raw/sez_official/AfCFTA_Ministerial_Regulation_on_SEZ_Feb2023_EN.ocr-p2.txt
+chars: 2322
+
+## SEZ goods get preferences only if rules of origin met  (pattern: rules of origin|preferential|special economic)  matches: 3
+- ...conomic transformation of the continent through continental industrialization programmes; Recognising the sovereign powers of State Parties to provide such fiscal and other economic incentives as they may deem necessary for the establishment and operation of Special Economic Arrangements or Zones to promote and accelerate development in their territories; Determined to ensure the uniform application of AfCFTA rules of origin, particularly in the promotion of regional and continental value chains; Recalling the powers of the Cou...
+- ...t products benefitting from Special Economic Arrangements or Zones to any Regulations that shall be developed by the Council of Ministers; and Determined to implement Regulations setting out the principles applicable to the free movement of products from the Special Economic Arrangements or Zones of States Parties within the territory of the African Continental Free Trade Area: 2 ...

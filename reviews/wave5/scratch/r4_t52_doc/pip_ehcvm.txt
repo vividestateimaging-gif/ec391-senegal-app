@@ -1,0 +1,794 @@
+ 
+ 
+
+ 
+     
+ 
+ 
+
+ Senegal - Enquête Harmonisée sur le Conditions de Vie des Ménages 2018-2019 
+ 
+
+    
+     
+     
+    
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+     
+     
+     
+
+ 
+
+
+ 
+  
+ 
+ 
+
+ 
+
+     
+     
+ 
+    
+        
+
+     
+
+         
+             
+                 
+
+                                                             
+                         
+                             
+                         
+                          Microdata Library  
+                        
+                     
+                    
+
+                                                            
+
+                     
+                          
+                     
+
+                     
+                     
+ 
+         
+         
+	 
+		Data Catalog	 
+ 
+ 
+	 
+		About	 
+ 
+ 
+	 
+		Collections	 
+ 
+ 
+	 
+		Citations	 
+ 
+ 
+	 
+		Terms of use	 
+ 
+        
+ 
+                 
+                  Login             
+             
+                 Login 
+             
+     
+ 
+     
+
+ 
+ 
+                     
+
+                 
+             
+
+         
+         
+
+     
+
+ 
+     
+     
+
+         
+
+             
+             
+                                                     
+                        	     
+            
+                		          Home  /
+                        
+        
+                   
+                		          Central Data Catalog  /
+                        
+        
+                   
+                		          LSMS  /
+                        
+        
+                   
+        	         	          SEN_2018_EHCVM_V03_M 
+                        
+        
+                
+                     
+                             
+             
+
+             
+
+
+ 
+	  
+
+ 
+ 
+
+
+ 
+ 
+					 
+			 
+				 
+				 
+				 
+			 		
+		 
+	
+	 
+		
+		 
+		     
+                 Enquête Harmonisée sur le Conditions de Vie des Ménages 2018-2019 
+                             
+             
+		          Senegal ,  2018 - 2019  
+                                 					
+                      
+                    Get Microdata                 
+                                
+             
+		 
+
+		 
+		
+             
+
+                 
+                     
+                        Reference ID                     
+                     
+                         
+                            SEN_2018_EHCVM_v03_M                            
+                         
+                     
+                 
+
+                                 
+                     
+                        DOI                     
+                     
+                         
+                                                             https://doi.org/10.48529/jgm9-ck77 
+                                                     
+                     
+                 
+                		
+                                 
+                     
+                        Producer(s)                     
+                     
+                         
+                            Agence National de la Statistique et de la Démographie (ANSD)                         
+                     
+                 
+                                
+                
+                 
+                 
+                     
+                        Collection(s)                     
+                     
+                                    
+                                                             
+                                     
+                                         Living Standards Measurement Study (LSMS) 
+                                                                         
+                                 
+                                                     
+                     
+                 
+                
+                
+                 
+                     
+                        Metadata                     
+                     
+                         
+                             
+                             
+                                                                                            
+                                                                     
+                                          DDI/XML 
+                                     
+                                
+                                 
+                                     JSON 
+                                 
+                             	
+                             
+                         
+                     
+                 
+
+                
+                	     
+	
+	 
+
+	 
+
+     
+		 
+		 
+				 
+					 Created on  
+					 Feb 15, 2022 
+				 
+
+				 
+					 Last modified  
+					 Nov 18, 2026 
+				 
+				
+									 
+						 Page views  
+						 253812 
+					 
+				
+									 
+						 Downloads  
+						 6013 
+					 				
+						 		
+		 
+	 
+
+ 
+
+
+
+
+ 
+ 
+								 
+				 Study Description 
+			 
+										 
+				 Data Description 
+			 
+										 
+				 Documentation 
+			 
+										 
+				 
+					   Get Microdata				 
+			                             
+									 
+ 
+ 
+ 
+
+
+
+ 
+
+
+ 
+ 	
+  
+   
+  	
+          
+     
+         
+             
+             
+                                                 
+                     Identification 
+                 
+                                                 
+                     Version 
+                 
+                                                 
+                     Scope 
+                 
+                                                 
+                     Coverage 
+                 
+                                                 
+                     Producers and sponsors 
+                 
+                                                 
+                     Sampling 
+                 
+                                                 
+                     Survey instrument 
+                 
+                                                 
+                     Data collection 
+                 
+                                                 
+                     Access policy 
+                 
+                                                 
+                     Disclaimer and copyrights 
+                 
+                                                 
+                     Contacts 
+                 
+                                                 
+                     Metadata production 
+                 
+                                                 
+                     Citation 
+                 
+                         
+             
+         
+         
+               Identification   Survey ID number   SEN_2018_EHCVM_v03_M     Title   Enquête Harmonisée sur le Conditions de Vie des Ménages 2018-2019     Abbreviation or Acronym   EHCVM 2018-19     Translated Title   Harmonized Survey on Households Living Standards 2018-2019    
+	 Country/Economy 
+ 
+ 
+		 
+					 Name 
+					 Country code 
+			 
+			 
+				 
+							 Senegal 					 
+				 
+							 SEN 					 
+			 
+	 
+ 
+ 
+  Study type   Living Standards Measurement Study [hh/lsms]     Series Information   The Senegal EHCVM 2018/19 is the first edition of a nationally representative household survey conducted within the West Africa Economic Monetary Union (WAEMU) Household Survey harmonization Project (P153702) a joint program by the World Bank and the WAEMU Commision that aims at producing household survey data in member countries (Benin, Burkina Faso, Chad, Cote d’Ivoire, Guinea Bissau, Mali, Niger, Senegal and Togo). The survey covers all regions and includes approximately 7,100 households.     Abstract   The Senegal EHCVM 2018/19 is implemented by the National Agency of Statistics and Demography (ANSD) with support from the World Bank and the WAEMU Commission. The objective of the program is to strengthen the capacity of its member countries (Benin, Burkina Faso, Cote d’Ivoire, Guinee Bissau, Mali, Niger, Senegal, and Togo) to conduct living conditions surveys that meet harmonized, regional standards and to make the collected micro-data publicly accessible. The EHCVM is a nationally representative survey of 7,100 households, which are also representative of the geopolitical zones (at both the urban and rural level). 
+ 
+The survey uses two main survey instruments: a household/individual questionnaire, and a community-level questionnaire. The surveys took place in two waves with each wave covering half of the sample. The first wave was fielded between September 2018 and December 2018, while the second wave occurred between April 2019 and July 2019. The two-wave approach was chosen to account for seasonality of consumption.     Kind of Data   Sample survey data [ssd]     Unit of Analysis   - Household 
+- Individual 
+- Community      Version   Version Description   Version 03: Edited and anonymous data for public distribution.     Version Notes   Version 01: Additional data includes: 
+ 
+ ehcvm_ponderations_SEN2018 
+ ehcvm_individu_SEN2018 
+ ehcvm_menage_SEN2018 
+ ehcvm_welfare_SEN2018 
+ 
+ Version 02: One dataset has been added: 
+ 
+ grappe_gps_sen2018 
+ 
+ Version 03: Dataset updates 
+ 
+ s01_me_sen2018.dta 
+ s06_me_sen2018.dta 
+ s10_2_me_sen2018.dta 
+ s16a_me_sen2018.dta 
+ s16c_me_sen2018.dta 
+ s02_co_sen2018.dta 
+ s04_co_sen2018.dta 
+      Scope   Notes   The EHCVM 2018-2019 covered the following topics: 
+ HOUSEHOLD  
+ 
+ Household identification including geographic area identification information 
+ Household roster 
+ Education (all individuals 3 years old and older) 
+ Health (past 30 days / three months recall / twelve months recall) 
+ Employment 
+ Non-employment income 
+ Saving and credits 
+ Food consumption (past 7 days / 30 days recall) 
+ Food security 
+ Nonfood consumption (past 7 days / 30 days / 3 months recall / 6 months recall) 
+ Nonagricultural enterprises 
+ Housing 
+ Household’s assets 
+ Transfers 
+ Shocks and survival strategies 
+ Safety nets 
+ Agriculture 
+ Livestock 
+ Fishing 
+ Agricultural equipment 
+ Relative poverty 
+ 
+ COMMUNITY 
+ 
+ Community identification 
+ Respondent characteristics 
+ Community existence and accessibility of social services 
+ Community agriculture 
+ Community participation 
+ Community food prices 
+      Coverage   Geographic Coverage   National coverage     Universe   The survey covered all de jure households excluding prisons, hospitals, military barracks, and school dormitories.      Producers and sponsors  
+	 Primary investigators 
+ 
+ 
+		 
+					 Name 
+					 Affiliation 
+			 
+			 
+				 
+							 Agence National de la Statistique et de la Démographie (ANSD) 					 
+				 
+							 Gouvernement du Senegal 					 
+			 
+	 
+ 
+ 
+ 
+	 Producers 
+ 
+ 
+		 
+					 Name 
+					 Role 
+			 
+			 
+				 
+							 WAEMU Commission 					 
+				 
+							 Collaborated in design, implementation and analysis 					 
+			 
+		 
+				 
+							 World Bank Group 					 
+				 
+							 Collaborated in design, implementation and analysis 					 
+			 
+	 
+ 
+ 
+ 
+	 Funding Agency/Sponsor 
+ 
+ 
+		 
+					 Name 
+					 Abbreviation 
+					 Role 
+			 
+			 
+				 
+							 World Bank Group 					 
+				 
+							 WBG 					 
+				 
+							 Funded the study 					 
+			 
+	 
+ 
+ 
+   Sampling   Sampling Procedure   The Senegal EHCVM 2018/19 sample covers all regions with urban and rural areas surveyed in all regions. 
+ Upon deciding on the sample size and repartition, the survey design team implemented a 2-stage sampling methodology. At the first stage, 598 enumeration areas (EAs) were selected from the sample frame. In the second stage, 12 households were selected in each enumeration area randomly. 
+ The total survey sample size is 7156 households - 3941 from urban areas and 3215 from rural areas. After that, the survey design randomly divided each enumeration area into two equal groups. The survey team interrogated the first group in wave 1 and the other in wave 2. Finally, for various reasons, including availability and quality monitoring, the final sample size comprises slightly more households (twenty) in round 2 than in round 1. In wave one, the survey teams interviewed 3568 households (1961 in urban areas and 1607 in rural areas. In wave two, the teams interviewed 3588 households (1980 in urban areas and 1608 in rural areas).      Survey instrument   Questionnaires   The Senegal ECHVM 2018/19 consists of two questionnaires for each of the two visits. The Household Questionnaires was administered to all households in the sample. The Community Questionnaire was administered to the community to collect information on the socio-economic indicators of the enumeration areas where the sample households reside. 
+ EHCVM 2018/19 Household Questionnaire: The Households Questionnaire provides information on demographics; education; health; employment (including activity-related information, primary and secondary employments); nonjob revenues; saving and credit (including information for payments due for 15 years old members of the household); food consumption; food security; nonfood consumption; nonagricultural enterprises; housing; household’s assets; transfers (received and sent); shocks and survival strategies; safety nets; agriculture (including information on plots, costs of inputs, and crops); livestock; fishing; agricultural equipment; and a module that provides indicators to helps users situate the household on the poverty spectrum based on subjective considerations and comparative indicators. 
+ EHCVM 2018/19 Community Questionnaire: The Community Questionnaire solicits information on general community’s characteristics; community access to infrastructure and to social services; community agricultural activity; community participation; and local retail price information.      Data collection  
+	 Dates of Data Collection 
+ 
+ 
+		 
+					 Start 
+					 End 
+					 Cycle 
+			 
+			 
+				 
+							 2018-09 					 
+				 
+							 2018-12 					 
+				 
+							 First visit 					 
+			 
+		 
+				 
+							 2019-04 					 
+				 
+							 2019-07 					 
+				 
+							 Second visit 					 
+			 
+	 
+ 
+ 
+ 
+             Data Collection Mode 
+                                 
+         
+                     Computer Assisted Personal Interview [capi] 
+                         
+     
+ 
+
+ 
+	 Data Collectors 
+ 
+ 
+		 
+					 Name 
+					 Affiliation 
+					 Abbreviation 
+			 
+			 
+				 
+							 Agence National de la Statistique et de la Démographie 					 
+				 
+							 Gouvernement du Senegal 					 
+				 
+							 ANSD 					 
+			 
+	 
+ 
+ 
+   Access policy  
+	 Confidentiality 
+ 
+ 
+		 
+					 Is signing of a confidentiality declaration required? 
+					 Confidentiality declaration text 
+			 
+			 
+				 
+							 yes 					 
+				 
+							 Before being granted access to the dataset, all users have to formally agree: 
+ 
+ To make no copies of any files or portions of files to which s/he is granted access except those authorized by the data depositor. 
+ Not to use any technique in an attempt to learn the identity of any person, establishment, or sampling unit not identified on public use data files. 
+ To hold in strictest confidence the identification of any establishment or individual that may be inadvertently revealed in any documents or discussion, or analysis. Such inadvertent identification revealed in her/his analysis will be immediately brought to the attention of the data depositor. 
+ 					 
+			 
+	 
+ 
+ 
+  Access conditions   Public use files, accessible to all     Citation requirements   Use of the dataset must be acknowledged using a citation which would include: 
+ 
+ the Identification of the Primary Investigator 
+ the title of the survey (including country, acronym and year of implementation) 
+ the survey reference number 
+ the source and date of download 
+ 
+ WAEMU Commission, Harmonized Survey on Households Living Standards, Senegal 2018-2019. Ref.  SEN_2018_EHCVM_v03_M. Dataset downloaded from www.microdata.worldbank.org on [date].      Disclaimer and copyrights   Disclaimer   The user of the data acknowledges that the original collector of the data, the authorized distributor of the data, and the relevant funding agency bear no responsibility for use of the data or for interpretations or inferences based upon such uses.      Contacts  
+	 Contacts 
+ 
+ 
+		 
+					 Name 
+					 Affiliation 
+					 Email 
+					 URL 
+			 
+			 
+				 
+							 Agence National de la Statistique et de la Démographie (ANSD) 					 
+				 
+							 Gouvernement du Senegal 					 
+				 
+							 statsenegal@ansd.sn 					 
+				 
+							      					 
+			 
+	 
+ 
+ 
+     Metadata production   DDI Document ID   DDI_SEN_2018_EHCVM_v03_M_WB    
+	 Producers 
+ 
+ 
+		 
+					 Name 
+					 Abbreviation 
+					 Affiliation 
+					 Role 
+			 
+			 
+				 
+							 Development Data Group 					 
+				 
+							 DECDG 					 
+				 
+							 World Bank Group 					 
+				 
+							 Documentation of the DDI 					 
+			 
+	 
+ 
+ 
+  Date of Metadata Production   2026-11-18     Metadata version   DDI Document version   Version 03 (November 2026). Dataset updates.        Citation 
+ 
+     Citation 
+
+         loading, please wait...  
+
+     
+         Citation format    
+     
+    
+     
+        
+         
+                                 
+             
+                 Format 
+                 
+                     APA 
+                     MLA 
+                     Harvard 
+                     Chicago 
+                 
+             
+                 
+     
+
+     
+        Export citation:
+                                                                            
+         RIS  |  BibTeX  |  Plain text 
+          
+     
+
+ 
+
+ 
+          
+     
+ 
+
+ 
+ 
+    
+	                 
+                Back to Catalog 
+         
+   
+ 
+     
+     
+ 
+
+
+ 
+          
+     
+
+     
+     
+     
+         
+      
+           Help / Feedback 
+     
+     
+
+     
+     
+         
+             
+                 
+
+                     
+                     
+
+                         
+                             
+                                 
+                             
+                         
+
+                     
+                     
+                         
+                             
+                                 IBRD 
+                                 IDA 
+                                 IFC 
+                                 MIGA 
+                                 ICSID 
+                             
+
+                         
+                     
+                     
+
+                     
+                     
+                         
+                             
+
+                                 
+
+                                     
+                                        ©
+                                          The World Bank Group, All Rights Reserved.
+                                     
+
+                                 
+
+                             
+
+                         
+                     
+                     
+
+                 
+             
+         
+     
+ 
+
+ 
+
+
+ 
+
+ 
+        This site uses cookies to optimize functionality and give you the best possible experience. If you continue to navigate this website beyond this page, cookies will be placed on your browser. To learn more about cookies,  click here .         
+         
+             × 
+         
+ 
+
+ 
+
+
+     
+	 
+	
+
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+ 
+
+ 

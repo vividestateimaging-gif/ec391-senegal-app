@@ -1,0 +1,344 @@
+ 
+ 
+   
+     World Bank Group to Discontinue Doing Business Report 
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+   
+   
+      
+     
+       
+         
+           
+              
+           
+           
+             
+               
+               Home 
+                https://www.worldbank.org/ext/en/home  
+               
+               News 
+                https://www.worldbank.org/ext/en/news  
+               
+               Statements 
+                https://www.worldbank.org/en/news/all?displayconttype_exact=Statement&lang_exact=English  
+               
+               World Bank Group to Discontinue Doing Business Report 
+                https://www.worldbank.org/en/news/statement/2021/09/16/world-bank-group-to-discontinue-doing-business-report  
+               
+             
+           
+         
+         
+           
+             col-xs-12 
+           
+           
+             col-sm-12 
+           
+           
+             col-md-1 
+           
+           
+             col-lg-1 
+           
+           
+              
+           
+         
+         
+           
+             col-xs-12 
+           
+           
+             col-sm-12 
+           
+           
+             col-md-10 
+           
+           
+             col-lg-10 
+           
+           
+              
+           
+         
+         
+           
+             jcrtitle 
+             
+               World Bank Group to Discontinue Doing Business Report 
+             
+           
+           
+             jcrpagetitle 
+             World Bank Group to Discontinue Doing Business Report 
+           
+           
+             jcrnavtitle 
+             World Bank Group to Discontinue Doing Business Report 
+           
+           
+             jcrdescription 
+             World Bank Group statement on decision to discontinue Doing Business report. 
+           
+           
+             jcrimage 
+              https://delivery-p136806-e1377785.adobeaemcloud.com/adobe/assets/urn:aaid:aem:67f40dc0-c7b4-4e50-80f3-de3fe6c6f8f2/as/Doing-Business-Twitter-Card.jpg  
+           
+           
+             content-type 
+             Statement 
+           
+           
+             writer 
+             000512825 
+           
+           
+             first-appeared-in 
+             2021-09-16 
+           
+           
+             expert-id 
+             000512825 
+           
+           
+             keyframe-img 
+              https://delivery-p136806-e1377785.adobeaemcloud.com/adobe/assets/urn:aaid:aem:bcd7e4d4-a970-415f-87df-a7ba7800ee4a/as/WBG-Logo.jpg  
+           
+           
+             result 
+             false 
+           
+           
+             content-date 
+             September 16, 2021 
+           
+         
+         
+           
+             col-xs-12 
+           
+           
+             col-sm-12 
+           
+           
+             col-md-2 
+           
+           
+             col-lg-2 
+           
+           
+              
+           
+         
+         
+           
+             sec-spacing-bottom 
+             section-xlarge 
+           
+         
+       
+       
+         
+           
+             col-xs-12 
+           
+           
+             col-sm-12 
+           
+           
+             col-md-3 
+           
+           
+             col-lg-3 
+           
+           
+              
+           
+         
+         
+           
+              
+           
+         
+         
+           
+             col-xs-12 
+           
+           
+             col-sm-12 
+           
+           
+             col-md-7 
+           
+           
+             col-lg-7 
+           
+           
+             
+               
+                 add-style 
+                 lp-body-content 
+               
+             
+           
+         
+         
+           
+              
+           
+           
+             
+                WASHINGTON, September 16, 2021— The World Bank Group today issued the following statement on the Doing Business report: 
+               “Trust in the research of the World Bank Group is vital. World Bank Group research informs the actions of policymakers, helps countries make better-informed decisions, and allows stakeholders to measure economic and social improvements more accurately. Such research has also been a valuable tool for the private sector, civil society, academia, journalists, and others, broadening understanding of global issues. 
+               After data irregularities on Doing Business 2018 and 2020 were reported internally in June 2020, World Bank management  paused  the next Doing Business report and  initiated  a series of  reviews  and  audits  of the report and its methodology. In addition, because the internal reports raised ethical matters, including the conduct of former Board officials as well as current and/or former Bank staff, management reported the allegations to the Bank’s appropriate internal accountability mechanisms. 
+               After reviewing all the information available to date on Doing Business, including the findings of past reviews, audits, and the  report  the Bank released today on behalf of the Board of Executive Directors, World Bank Group management has taken the decision to discontinue the Doing Business report. The World Bank Group remains firmly committed to advancing the role of the private sector in development and providing support to governments to design the regulatory environment that supports this. Going forward, we will be working on a new approach to assessing the business and investment climate. We are deeply grateful to the efforts of the many staff members who have worked diligently to advance the business climate agenda, and we look forward to harnessing their energies and abilities in new ways.” 
+                Related:   Statement on Release of Investigation into Data Irregularities in Doing Business 2018 and 2020  
+             
+           
+         
+         
+           
+             Contacts 
+           
+           
+             
+                David Theis:  
+             
+              
+              
+             dtheis@worldbank.org 
+             Tel: (202) 458-8626 
+              
+           
+         
+         
+           
+             col-xs-12 
+           
+           
+             col-sm-12 
+           
+           
+             col-md-2 
+           
+           
+             col-lg-2 
+           
+           
+              
+           
+         
+         
+           
+             sec-spacing 
+             section-none 
+           
+           
+             sec-spacing-bottom 
+             section-padding-between 
+           
+           
+             style 
+             default, border-radius-medium, image-16by9 
+           
+         
+       
+       
+         
+           
+             everything 
+           
+           
+              https://webapi.worldbank.org/aemsite/everything/search  
+           
+           
+             true 
+           
+           
+             {"facets":[],"orderby":"contentDate desc","select":"*","searchFields":"*","search":"*","filter":"contentType eq 'Statement'","top":20,"skip":0} 
+           
+           
+             3 
+           
+           
+              
+           
+           
+              
+           
+           
+              
+           
+           
+              
+           
+           
+              
+           
+           
+             no 
+           
+           
+             yes 
+           
+           
+             no 
+           
+           
+             whats_news 
+           
+         
+         
+           
+             sec-spacing 
+             section-none 
+           
+           
+             sec-spacing-bottom 
+             section-padding-between 
+           
+           
+             style 
+             default, bg-neutrals-15-gradient, remove-border 
+           
+         
+       
+     
+      
+   
+ 

@@ -1,0 +1,450 @@
+SECTION 1
+
+Country profile
+
+Where Senegal is, who lives there, how its economy developed, and how it does on human development compared with the region.
+
+ON THIS PAGE
+
+1.1 Where is Senegal, who lives there and how is it governed?
+1.2 How did the economy get here? Phases and structural breaks
+1.3 How healthy and educated are Senegalese compared with the region?
+Rank in 2023 on HDI: 169th of 193 worldwide and 27th of 48 in Sub-Saharan Africa.
+
+This page answers three questions. Where is Senegal, who lives there and how is it run? How did its economy develop after independence in 1960? And how do its people fare on health and schooling compared with the rest of Sub-Saharan Africa? Numbers come from the World Bank's World Development Indicators (WDI) and UNDP's Human Development Report 2025. Facts about geography, government and dated events come only from World Bank, WTO and BCEAO documents, each checked against a saved copy of the source (s1-facts-table, s1-timeline-events). Every rank says "of N" and which way is best. Sub-Saharan Africa means the World Bank's 48 Sub-Saharan economies.
+
+FROM CLASS
+
+Why the world is not flat: geography and borders shape trade
+
+Distance, borders and policy still shape trade, so the world is not flat. We start with Senegal's location and neighbors, which the gravity results build on.
+
+Lecture: September 3, 2026
+
+What GDP leaves out: health and other welfare
+
+National accounts leave out welfare items such as health. We add the Human Development Index, life expectancy and literacy to show what GDP alone misses for Senegal.
+
+Lecture: September 8, 2026
+
+Skilled labor is measured by education (Heckscher-Ohlin)
+
+In Heckscher-Ohlin, a country's skilled labor is measured by its education. Our literacy and schooling figures feed the factor endowment check in section 4.
+
+Lecture: September 29, 2026
+
+1.1 Where is Senegal, who lives there and how is it governed?
+
+Senegal is a republic of 18.9 million people (2025) on 196,710 km2 at Africa's westernmost point, on the Atlantic. Its capital is Dakar, its official language is French and its president is Bassirou Diomaye Faye (s1-facts-table).
+
+Location. Senegal sits on the Atlantic Ocean at the westernmost point of Africa and of the Sahel. It has land borders with Mauritania, Mali, Guinea, Guinea-Bissau and The Gambia. The Gambia forms an enclave along the Gambia River. Senegal also shares a sea border with Cabo Verde. Its coastline runs 700 km along the Atlantic, with an exclusive economic zone of 180,000 km2. Of its 196,710 km2, 192,530 km2 is land (2024). The climate is tropical and dry (s1-facts-table).
+
+Why the location matters for trade. The World Bank describes Senegal as close to European and North American markets and as a gateway for landlocked countries in West Africa (s1-facts-table). The Dakar to Bamako corridor links it to Mali (World Bank, Senegal Country Partnership Framework FY20-FY24), and Mali was the largest buyer of Senegal's goods exports in 2024, with 19.2% (s3-export-partners). Distance, borders and policy still shape trade, so the world is not flat (class, Sep 3). The gravity page tests how much distance matters for Senegal.
+
+People. The population of 18.9 million (2025) is 5.7 times the 3.3 million of 1960. Senegal ranks 22 of 48 in Sub-Saharan Africa and 68 of 217 worldwide by population (1 = largest). There are 96 people per km2 of land (2024). More than half of Senegalese, 55.8%, live in towns and cities (2025), up from 22.6% in 1960. Nearly a quarter live in the Dakar region, which covers only 0.3% of the territory (s1-facts-table).
+
+These population figures are WDI estimates. The World Bank's country page gives 18,032,473 people without a year, and Senegal's latest census is not in our data, so the site uses WDI throughout (s1-facts-table).
+
+Languages. French is the official language, used by the state and the school system. Wolof is the language most people speak day to day (s1-facts-table).
+
+Political system. Senegal is a republic under the constitution of January 2001. Executive power lies with the President and a government led by a Prime Minister (s1-facts-table, from the WTO's Trade Policy Review of 2017). The president is Bassirou Diomaye Faye (World Bank country overview). The World Bank noted in 2020 that Senegal has never had a military coup and has had multi-party democracy since 1976 (s1-facts-table).
+
+Money and regional blocs. The currency is the CFA franc, fixed at 655.957 francs per euro since 1 January 1999. Monetary and exchange rate policy is set by the regional central bank, the BCEAO, which is based in Dakar. Senegal belongs to WAEMU, a customs union and monetary union of 8 countries, and to ECOWAS (s1-facts-table). So Senegal cannot move its exchange rate on its own, a constraint the oil case study in section 9 comes back to.
+
+Income group and trade rules. The World Bank classes Senegal as lower middle income, in its Sub-Saharan Africa region. Senegal has been a WTO member since 1 January 1995, and of the GATT since 27 September 1963 (s1-facts-table). It is on the WTO's list of least developed countries (WTO, least-developed countries page), which qualifies its goods for the EU's Everything But Arms scheme, duty-free for all but arms (s7-agreements). Section 7 covers its trade agreements.
+
+ANSWERS QUESTION 1.1
+
+Senegal at a glance
+Senegal at a glance. Values in as stated in each row.
+Item	Fact	Source
+Capital	Dakar	World Bank country metadata
+Location	On the Atlantic Ocean at the westernmost point of Africa and of the Sahel. Its position puts it close to European and North American markets and makes it a gateway for landlocked countries in West Africa. The climate is tropical and dry.	World Bank Country Partnership Framework (2020), World Bank country overview
+Borders	Land borders with Mauritania, Mali, Guinea, Guinea-Bissau and The Gambia. The Gambia forms an enclave along the Gambia River. Senegal also shares a sea border with Cabo Verde.	World Bank country overview, WTO Trade Policy Review (2003), World Bank Country Partnership Framework (2020)
+Coast	700 km of Atlantic coastline and an exclusive economic zone of 180,000 km2.	WTO Trade Policy Review (2003)
+Area	196,710 km2 in total, of which 192,530 km2 is land (2024).	World Bank WDI (AG.SRF.TOTL.K2, AG.LND.TOTL.K2)
+Population	18.9 million (2025), 5.7 times the 3.3 million of 1960. By population it ranks 22 of 48 in Sub-Saharan Africa and 68 of 217 worldwide (2025, 1 = largest).	World Bank WDI (SP.POP.TOTL)
+Population density	96 people per km2 of land (2024).	World Bank WDI (SP.POP.TOTL, AG.LND.TOTL.K2), computed
+Where people live	55.8% live in towns and cities (2025), up from 22.6% in 1960. Nearly a quarter of the population lives in the Dakar region, which covers only 0.3% of the territory.	World Bank WDI (SP.URB.TOTL.IN.ZS), World Bank country overview
+Official language	French, used by the state and the school system. Wolof is the language most people speak day to day.	World Bank Country Partnership Framework (2020)
+Political system	A republic under the constitution of January 2001. Executive power lies with the President and a government led by a Prime Minister. The World Bank noted in 2020 that Senegal has never had a military coup and has had multi-party democracy since 1976.	WTO Trade Policy Review (2017), World Bank Country Partnership Framework (2020)
+President	Bassirou Diomaye Faye	World Bank country overview
+Currency	CFA franc, fixed at 655.957 francs per euro since 1 January 1999. Monetary and exchange rate policy is set by the regional central bank, the BCEAO, which is based in Dakar.	BCEAO history of the CFA franc, WTO Trade Policy Review (2017)
+Regional blocs	WAEMU, a customs union and monetary union of 8 countries, and ECOWAS.	WTO Trade Policy Review (2017), BCEAO history of the CFA franc
+Income group	Lower middle income (current World Bank classification), in the World Bank's Sub-Saharan Africa region.	World Bank country metadata
+WTO membership	Member since 1 January 1995, and of the GATT since 27 September 1963.	WTO member page
+
+Takeaway. Senegal is a republic of 18.9 million people (2025) on the Atlantic at Africa's westernmost point, with Dakar as its capital and French as its official language. Its population is 5.7 times its 1960 size, and more than half of its people now live in towns and cities.
+
+Units: as stated in each row. Sources: World Bank WDI, SP.POP.TOTL (Population, total), Senegal and 12 more.
+
+Note and all 13 sources
+1.2 How did the economy get here? Phases and structural breaks
+
+Slowly, and only lately. Real income per person in 2025 was only 37% above its 1960 level. It slid to a low in 1994, the year of the CFA franc devaluation, first got back above the 1960 level in 2010 and has stayed above it only since 2014 (s1-income-timeline). In constant 2015 US dollars it went from 1,151 in 1960 down to 935 in 1994, 19% below 1960, and up to 1,582 in 2025 (s1-income-timeline).
+
+ANSWERS QUESTION 1.2
+
+Senegal's real income per person, 1960-2025, with key events
+
+Real GDP per person in constant 2015 US dollars, with 11 dated events
+
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+1,000
+1,200
+1,400
+1,600
+Year
+Real GDP per person, constant 2015 US$
+1960 level
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+
+Events marked on the chart
+
+1
+Independence (1960)
+2
+First structural adjustment loan (18 Dec 1980)
+3
+CFA franc devalued 50% and WAEMU treaty signed (12 Jan 1994)
+4
+Joins the WTO (1 Jan 1995)
+5
+CFA franc pegged to the euro (1 Jan 1999)
+6
+HIPC debt relief completed (Apr 2004)
+7
+Plan Senegal Emergent and big oil find (2014)
+8
+COVID-19 shock (2020)
+9
+First oil from Sangomar (11 Jun 2024)
+10
+Audit reveals hidden debt (12 Feb 2025)
+11
+First LNG exports (2025)
+
+Takeaway. Real income per person in 2025 was only 37% above its 1960 level. It slid to a low in 1994, the year of the CFA franc devaluation, first got back above the 1960 level in 2010 and has stayed above it only since 2014.
+
+Units: constant 2015 US dollars per person. Sources: World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$), Senegal and 23 more.
+
+Note, all 24 sources and the numbers
+
+Why income per person barely grew. Between 1960 and 2025 the economy grew 7.8 times in real terms, but the population grew 5.7 times, from 3.3 million to 18.9 million. So income per person rose only 0.5% a year on average (s1-growth-decomposition).
+
+ANSWERS QUESTION 1.2
+
+Why income per person barely grew: GDP vs population, 1960-2025
+Real GDP
+Population
+Real GDP per person
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+100
+200
+300
+400
+500
+600
+700
+800
+Real GDP
+Population
+Real GDP per person
+Year
+Index, 1960 = 100
+
+Takeaway. Between 1960 and 2025 the economy grew 7.8 times in real terms, but the population grew 5.7 times, from 3.3 million to 18.9 million. That is why income per person rose only 37%.
+
+Units: index, 1960 = 100. Sources: World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$), Senegal and 2 more.
+
+Note, all 3 sources and the numbers
+
+Five phases, each opened by a dated break (s1-phases-table, s1-timeline-events):
+
+Independence and the groundnut economy, 1960 to 1979. Senegal became independent from France in 1960. The population grew 2.9% a year and real GDP only 2.1%, so income per person fell 0.7% a year.
+Crisis and structural adjustment, 1980 to 1993. After bad harvests and the 1979 oil price rise, the World Bank approved Senegal's first structural adjustment loan on 18 December 1980, the first support of this kind for a West African country. The population again outgrew the economy (2.8% a year against 2.5%), and income per person fell 0.3% a year.
+Devaluation, recovery and debt relief, 1994 to 2013. On 12 January 1994 the CFA franc was devalued from 50 to 100 per French franc, two days after the WAEMU treaty was signed in Dakar. Senegal joined the WTO in 1995 and the CFA franc was tied to the euro in 1999. HIPC debt relief was completed in 2004 and multilateral debt relief followed in 2005. External debt fell from 35% of GNI in 2005 to 17% in 2006. Income per person grew again, by 0.9% a year.
+Plan Senegal Emergent, 2014 to 2023. The government adopted the Plan Senegal Emergent, a development plan aiming at upper-middle-income status by 2035. The same year, offshore exploration found about 473 million barrels of oil. Income per person grew 2.4% a year, even though growth fell to 1.3% in 2020 as COVID-19 hit.
+Oil, gas and a debt reckoning, 2024 to 2025. Two breaks came close together: first oil from the offshore Sangomar field on 11 June 2024 and the Court of Auditors' audit of public finances, published on 12 February 2025. The audit put end-2023 debt at 99.7% of GDP and the 2023 deficit at 12.3% of GDP, far above what had been reported (s1-timeline-events), and later revisions put the debt higher still (s9-debt). Senegal shipped its first liquefied natural gas in 2025. Income per person grew 4.1% a year, but this phase has only 2 years of data.
+
+Why 1994 was the break. Before the devaluation, the fixed parity with the French franc no longer fit the CFA zone's steadily worsening terms of trade, and the French franc appreciated sharply, taking the CFA franc with it. Senegal could not devalue on its own, so the burden of adjustment fell heavily on spending cuts (World Bank IEG, Senegal Country Assistance Evaluation (2006)). The exchange rate is set for the whole zone by the BCEAO (s1-facts-table), and the break came when the CFA franc itself was devalued in January 1994 (s1-timeline-events).
+
+The recovery came before oil. Income per person has risen in every phase since the 1994 devaluation (s1-phases-table). It climbed back above the 1960 level for good in 2014, 10 years before first oil in 2024, so the recovery did not come from oil (s1-timeline-events). Oil then arrived into a debt crisis, the starting point of the case study in section 9 (s9-debt).
+
+ANSWERS QUESTION 1.2
+
+Five development phases, 1960-2025
+Five development phases, 1960-2025. Values in percent a year, constant 2015 US dollars and percent.
+Phase	Years	The break that opens it	Real GDP growth, % a year	Population growth, % a year	Real GDP per person growth, % a year	Real GDP per person at the end (constant 2015 US$)	Change in real GDP per person over the phase, %
+1. Independence and the groundnut economy	1960 to 1979	Independence	2.1	2.9	-0.7	998	-13.3
+2. Crisis and structural adjustment	1980 to 1993	First structural adjustment loan	2.5	2.8	-0.3	961	-3.7
+3. Devaluation, recovery and debt relief	1994 to 2013	CFA franc devalued 50% and WAEMU treaty signed	3.4	2.5	0.9	1,147	19.5
+4. Plan Senegal Emergent	2014 to 2023	Plan Senegal Emergent and big oil find	5.3	2.8	2.4	1,459	27.2
+5. Oil, gas and a debt reckoning	2024 to 2025	First oil from Sangomar, audit reveals hidden debt	6.6	2.3	4.1	1,582	8.5
+
+Takeaway. From 1960 to 1993 population grew faster than the economy, so income per person fell. It has risen in every phase since the 1994 devaluation, fastest in the oil years (4.1% a year, 2024 to 2025) after 2.4% a year under the Plan Senegal Emergent.
+
+Units: percent a year, constant 2015 US dollars and percent. Sources: World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$), Senegal and 1 more.
+
+Note and all 2 sources
+
+ANSWERS QUESTION 1.2
+
+11 dates that shaped Senegal's economy, 1960-2025
+11 dates that shaped Senegal's economy, 1960-2025. Values in constant 2015 US dollars per person and percent.
+Date	Event	What happened	Phase	Real GDP per person that year (constant 2015 US$)	Real GDP per person vs 1960, %	Sources
+1960	Independence	Senegal becomes independent from France in 1960, first inside the Mali Federation (20 June) and on its own after the federation breaks up (20 August). It keeps 4 April as its independence day.	1. Independence and the groundnut economy	1151	0	BCEAO chronology, World Bank Country Partnership Framework
+18 Dec 1980	First structural adjustment loan	After bad harvests and the 1979 oil price rise, the World Bank approves Senegal's first structural adjustment loan and credit. It is the first support of this kind for a West African country.	2. Crisis and structural adjustment	1012	-12.1	World Bank news release, World Bank OED evaluation, World Bank projects database
+12 Jan 1994	CFA franc devalued 50% and WAEMU treaty signed	On 12 January 1994 the CFA franc is devalued from 50 to 100 per French franc. Two days earlier the WAEMU treaty is signed in Dakar. Reforms to support private business follow.	3. Devaluation, recovery and debt relief	935	-18.8	BCEAO history of the CFA franc, BCEAO chronology, World Bank IEG evaluation, World Bank WDI
+1 Jan 1995	Joins the WTO	Senegal joins the WTO on 1 January 1995. It had been a GATT member since 1963.	3. Devaluation, recovery and debt relief	961	-16.5	WTO member page
+1 Jan 1999	CFA franc pegged to the euro	The CFA franc is tied to the euro at a fixed rate of 655.957 per euro.	3. Devaluation, recovery and debt relief	1034	-10.2	BCEAO history of the CFA franc
+Apr 2004	HIPC debt relief completed	Senegal reaches the completion point of the enhanced HIPC debt relief initiative in 2004, after qualifying in June 2000. Multilateral debt relief (MDRI) follows in 2005. External debt falls from 35% of GNI in 2005 to 17% in 2006.	3. Devaluation, recovery and debt relief	1098	-4.6	IMF press release, World Bank IEG evaluation, IMF and IDA HIPC completion point document, World Bank public expenditure review, World Bank WDI
+2014	Plan Senegal Emergent and big oil find	The government adopts the Plan Senegal Emergent (PSE), a development plan aiming at upper-middle-income status by 2035. The same year, exploration finds large oil deposits offshore (about 473 million barrels).	4. Plan Senegal Emergent	1181	2.6	WTO Trade Policy Review, World Bank Country Partnership Framework
+2020	COVID-19 shock	Real GDP growth falls to 1.3% in 2020 as the COVID-19 pandemic hits.	4. Plan Senegal Emergent	1362	18.3	World Bank Macro Poverty Outlook, World Bank WDI
+11 Jun 2024	First oil from Sangomar	Oil production starts on 11 June 2024 at the offshore Sangomar field. Senegal had produced no oil before this.	5. Oil, gas and a debt reckoning	1518	31.9	BCEAO balance of payments report, BCEAO monetary policy report, WTO Trade Policy Review, World Bank Macro Poverty Outlook
+12 Feb 2025	Audit reveals hidden debt	The Court of Auditors publishes its audit of 2019 to 2023 public finances. It puts end-2023 debt at 99.7% of GDP and the 2023 deficit at 12.3% of GDP, far above what had been reported.	5. Oil, gas and a debt reckoning	1582	37.5	World Bank program information document, World Bank Macro Poverty Outlook
+2025	First LNG exports	The first well of the offshore GTA gas field opens on 31 December 2024 and Senegal ships its first liquefied natural gas in 2025. GTA straddles the sea border with Mauritania.	5. Oil, gas and a debt reckoning	1582	37.5	BCEAO balance of payments report, BCEAO monetary policy report, World Bank Senegal Economic Update, World Bank Country Partnership Framework
+
+Takeaway. Income per person bottomed out in 1994, the year of the CFA franc devaluation, at 935 dollars, 19% below 1960. It climbed back above the 1960 level for good in 2014, 10 years before first oil, so the recovery did not come from oil.
+
+Units: constant 2015 US dollars per person and percent. Sources: World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$), Senegal and 23 more.
+
+Note and all 24 sources
+
+Against the region and the peers. Senegal's stagnation is the region's story too. Its real income per person was 99% of the Sub-Saharan level in 1960 and 98% in 2025, as the region gained 39% against Senegal's 37%. The peers did better: Côte d'Ivoire gained 67%, Ghana 105% and Mali 82% (since 1967). Of the 9 other West African economies with data back to 1960, 6 gained more than Senegal (s1-income-peers).
+
+ANSWERS QUESTION 1.2
+
+Real income per person: Senegal vs West African peers, 1960-2025
+Compare Senegal with:
+Côte d'Ivoire, Mali, Ghana and Sub-Saharan Africa
+Add or remove countries
+1960
+1970
+1980
+1990
+2000
+2010
+2020
+500
+1,000
+1,500
+2,000
+2,500
+3,000
+Senegal
+Côte d'Ivoire
+Mali
+Ghana
+Sub-Saharan Africa
+Year
+Real GDP per person, constant 2015 US$
+
+Takeaway. Senegal's stagnation is the region's story too: its real income per person was 99% of the Sub-Saharan level in 1960 and 98% in 2025, as the region gained only 39% against Senegal's 37%. Peers did better: Côte d'Ivoire +67%, Ghana +105%, Mali +82% (since 1967).
+
+Units: constant 2015 US dollars per person. Sources: World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$) and 1 more.
+
+Note, all 2 sources and the numbers
+1.3 How healthy and educated are Senegalese compared with the region?
+
+Healthier than the region but far less schooled, and schooling is what holds the HDI down. Senegal's Human Development Index (HDI) was 0.530 in 2023, below the Sub-Saharan average of 0.568. It ranks 169 of 193 worldwide and 27 of 48 in Sub-Saharan Africa (1 = highest) (s1-hdi-trend). Life expectancy is 68.9 years against 62.8 for the region (6 of 48), but adult literacy is 50% against 68% and mean years of schooling 2.9 against 6.2 (s1-human-development-table).
+
+GDP leaves out welfare such as health, which is why this page adds the HDI, life expectancy and literacy (class, Sep 8). The HDI is UNDP's 0 to 1 summary of life expectancy, schooling and income (s1-hdi-trend).
+
+The HDI over time. Senegal's HDI rose from 0.377 in 1990 to 0.530 in 2023 (+0.153), a little less than the region (+0.163), so the gap widened from 0.028 to 0.038. Its Sub-Saharan rank was 20 of 31 in 1990, 27 of 40 in 2000, 29 of 47 in 2010 and 27 of 48 in 2023, as UNDP's coverage grew. Our HDI ranks match UNDP's published ranks for all 193 economies (s1-hdi-trend).
+
+ANSWERS QUESTION 1.3
+
+Human Development Index, 1990-2023
+Compare Senegal with:
+Côte d'Ivoire, Mali, Ghana and Sub-Saharan Africa
+Add or remove countries
+1990
+1995
+2000
+2005
+2010
+2015
+2020
+0.3
+0.4
+0.5
+0.6
+Senegal
+Côte d'Ivoire
+Mali
+Ghana
+Sub-Saharan Africa (UNDP)
+Year
+HDI, 0 to 1 (higher is better)
+
+Takeaway. Senegal's HDI was 0.530 in 2023, below the Sub-Saharan average of 0.568. It ranks 169 of 193 worldwide and 27 of 48 in Sub-Saharan Africa (1 = highest).
+
+Rank in 2023 on HDI: 169th of 193 worldwide and 27th of 48 in Sub-Saharan Africa.
+
+Units: index, 0 to 1. Sources: UNDP Human Development Report 2025, composite indices time series 1990-2023 and 1 more.
+
+Note, all 2 sources and the numbers
+
+Why the HDI lags income. Senegal ranks 157 of 193 on income per person but 169 of 193 on the HDI, so its income rank minus its HDI rank is -12. A negative number means the HDI rank is worse than the income rank (peers: Côte d'Ivoire -21, Ghana -8, Mali -10). Schooling explains the gap. Senegal ranks 177 of 195 worldwide on expected years of schooling (34 of 48 in the region) and 185 of 193 on mean years of schooling (41 of 48), against 138 of 195 on UNDP's life expectancy (6 of 48) (s1-human-development-table).
+
+The gap is larger for adults than for children. Mean years of schooling counts the schooling adults already have, and Senegal's is 48% of the regional figure. Expected years of schooling counts what a child starting school today can expect, and Senegal's 9.1 years is 88% of the regional 10.3 (s1-human-development-table).
+
+ANSWERS QUESTION 1.3
+
+Human development scorecard: Senegal vs Sub-Saharan Africa
+Human development scorecard: Senegal vs Sub-Saharan Africa. Values in units as named in each row.
+Indicator	Year	Senegal	Sub-Saharan Africa	Senegal minus Sub-Saharan Africa	Senegal's global rank (of N)	Senegal's Sub-Saharan rank (of N)	Source
+Human Development Index (0 to 1)	2023	0.53	0.568	-0.038	169 of 193	27 of 48	UNDP HDR 2025 (UNDP aggregate for Sub-Saharan Africa)
+Life expectancy at birth, years	2024	68.9	62.8	6.1	161 of 217	6 of 48	World Bank WDI (World Bank aggregate for Sub-Saharan Africa)
+Expected years of schooling	2023	9.1	10.3	-1.2	177 of 195	34 of 48	UNDP HDR 2025 (UNDP aggregate for Sub-Saharan Africa)
+Mean years of schooling	2023	2.9	6.2	-3.2	185 of 193	41 of 48	UNDP HDR 2025 (UNDP aggregate for Sub-Saharan Africa)
+Adult literacy rate, % of people 15 and older	2023	50.4	68.4	-18.1	101 of 108	29 of 35	World Bank WDI (World Bank aggregate for Sub-Saharan Africa)
+Gross enrollment, primary school, %	2024	85.3	97.1	-11.8	173 of 191	34 of 41	World Bank WDI (World Bank aggregate for Sub-Saharan Africa)
+Gross enrollment, secondary school, %	2023	44.1	45.7	-1.6	160 of 175	21 of 34	World Bank WDI (World Bank aggregate for Sub-Saharan Africa)
+Gross enrollment, tertiary education, %	2021	14.7	9.3	5.4	129 of 153	11 of 27	World Bank WDI (World Bank aggregate for Sub-Saharan Africa)
+GNI per person, 2021 PPP dollars	2023	4,202	4,352	-150	157 of 193	19 of 48	UNDP HDR 2025 (UNDP aggregate for Sub-Saharan Africa)
+
+Takeaway. Senegal ranks 157 of 193 on income per person but 169 of 193 on the HDI, and schooling explains the gap: mean years of schooling is 2.9 against 6.2 in the region (41 of 48 in Sub-Saharan Africa). Health is the strength, with life expectancy 6 of 48 in the region.
+
+Rank in 2023 on HDI: 169th of 193 worldwide and 27th of 48 in Sub-Saharan Africa.
+
+Units: units as named in each row. Sources: UNDP Human Development Report 2025, composite indices time series 1990-2023 and 6 more.
+
+Note and all 7 sources
+
+Life expectancy. A Senegalese baby born in 2024 could expect to live 68.9 years, 6.1 years longer than the Sub-Saharan average of 62.8. Senegal ranks 161 of 217 worldwide and 6 of 48 in Sub-Saharan Africa (1 = longest). The lead over the region was 6.0 years in 2000 and 6.1 in 2024 (s1-life-expectancy). UNDP's separate estimate for 2023, used inside the HDI, is 68.7 years. This page shows the World Bank's figure (s1-human-development-table).
+
+ANSWERS QUESTION 1.3
+
+Life expectancy at birth, 2000-2024
+Compare Senegal with:
+Côte d'Ivoire, Mali, Ghana and Sub-Saharan Africa
+Add or remove countries
+2000
+2005
+2010
+2015
+2020
+2025
+50
+55
+60
+65
+70
+Senegal
+Côte d'Ivoire
+Mali
+Ghana
+Sub-Saharan Africa
+Year
+Life expectancy at birth, years
+
+Takeaway. A Senegalese baby born in 2024 could expect to live 68.9 years, 6.1 years longer than the Sub-Saharan average of 62.8. Senegal ranks 161 of 217 worldwide and 6 of 48 in Sub-Saharan Africa.
+
+Rank in 2024 on Life expectancy at birth: 161st of 217 worldwide and 6th of 48 in Sub-Saharan Africa.
+
+Units: years. Sources: World Bank WDI, SP.DYN.LE00.IN (Life expectancy at birth, years) and 1 more.
+
+Note, all 2 sources and the numbers
+
+Literacy. Only 50% of Senegalese adults could read and write in 2023, against 68% across Sub-Saharan Africa, a gap of 18 points. Senegal ranks 101 of 108 worldwide and 29 of 35 in the region (1 = highest) (s1-literacy). Côte d'Ivoire is at about the same level (50% in 2021) and Ghana well above (76% in 2021), while Mali has no value in the ranking window (s1-literacy).
+
+Read the literacy trend loosely. Literacy is measured only in survey years, and Senegal's figure jumps between surveys, from 51.8% in 2011 to 43.5% in 2013. The global rank also compares mostly developing economies, because only 16 of the 108 are high income (s1-literacy).
+
+ANSWERS QUESTION 1.3
+
+Adult literacy rate, 2000-2024
+2000
+2005
+2010
+2015
+2020
+2025
+20
+30
+40
+50
+60
+70
+80
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Sub-Saharan Africa
+Year
+Adult literacy rate, %of people 15 and older
+
+Takeaway. Only 50% of Senegalese adults could read and write in 2023, against 68% across Sub-Saharan Africa, a gap of 18 points. Senegal ranks 101 of 108 worldwide and 29 of 35 in Sub-Saharan Africa.
+
+Rank in 2023 on Adult literacy rate: 101st of 108 worldwide and 29th of 35 in Sub-Saharan Africa.
+
+Units: percent of people aged 15 and older. Sources: World Bank WDI, SE.ADT.LITR.ZS (Literacy rate, adult total, % of people ages 15 and above) and 1 more.
+
+Note, all 2 sources and the numbers
+
+Access to education. Gross enrollment counts pupils at a level, of any age, as a share of the official age group, so it can pass 100%. Senegal enrolls fewer children than the regional average in primary school (85.3% against 97.1% in 2024, 173 of 191 worldwide and 34 of 41 in Sub-Saharan Africa) and about the same share in secondary (44.1% against 45.7% in 2023, 160 of 175 and 21 of 34). It enrolls a larger share in tertiary education (14.7% against 9.3% in 2021, 129 of 153 and 11 of 27) (s1-enrollment, s1-human-development-table).
+
+Senegal has no primary data for 2016 to 2018 and no secondary data for 2003, 2007, 2009 and 2016 to 2018. Across the latest gap, secondary enrollment goes from 50.5% in 2015 to 44.5% in 2019, and the data cannot show whether enrollment changed or the series was revised, so compare levels across the gap with care (s1-enrollment).
+
+ANSWERS QUESTION 1.3
+
+Gross school enrollment by level, latest year
+0
+20
+40
+60
+80
+100
+Tertiary (2021)
+Secondary (2023)
+Primary (2024)
+Senegal
+Côte d'Ivoire
+Ghana
+Mali
+Sub-Saharan Africa
+Gross enrollment ratio, %
+Level of education (year compared)
+
+Takeaway. Senegal enrolls fewer children than the regional average in primary school (85% against 97%) and about the same share in secondary (44% against 46%), but a larger share of the age group in tertiary education (15% against 9%).
+
+Units: percent of the official age group. Sources: World Bank WDI, SE.PRM.ENRR (School enrollment, primary, % gross) and 2 more.
+
+Note, all 3 sources and the numbers
+
+What it means for trade and investment. In the Heckscher-Ohlin model, a country's skilled labor is measured by its education (class, Sep 29). By that measure Senegal is short of skilled labor even within its region, at 41 of 48 on mean years of schooling, so the model points its comparative advantage toward goods that use little skilled labor. Section 4 tests that prediction (s4-endowments-table). For foreign investors, a healthy workforce is an asset, but few years of schooling limit the skill-intensive work they can bring. In class, Fort found that better communication technology boosts offshoring to high-skill countries, not low-skill ones (class, Oct 22).
+
+PREVIOUS
+Home
+NEXT
+2 Macro and governance
+
+Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.
+
+Every chart on this site is drawn from a chart file that our code built from raw data. Answers by question shows where each question from the course guidelines is answered. Methods lists every source. Prompt Log shows how we used AI. All charts lists every chart file.
+
+Data files last copied into the site on November 29, 2026.

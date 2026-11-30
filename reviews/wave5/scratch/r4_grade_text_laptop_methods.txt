@@ -1,0 +1,685 @@
+METHODS
+
+Methods and data
+
+How we built every chart on this site: where the data come from, how each measure is computed, how ranks are counted, and how we used AI.
+
+How the numbers are built
+Formulas
+Ranks
+Choices we made
+Data sources
+Data dictionary
+Code
+How we used AI
+How the numbers are built
+
+Every number on this site comes from one chain of files, and none is typed in from memory.
+
+Download. Each raw file is saved unchanged in a data/raw folder and logged in data/MANIFEST.csv with its source, web address, download date and row count. The data dictionary below is built from that file.
+Clean. Scripts turn the raw files into tidy tables in data/clean, with one row per country and year, or per country, partner, product and year.
+Analyze. For each section, Python scripts in analysis/ compute every number from the clean tables and write one chart file per chart in charts/. A chart file holds the numbers, axis labels with units, the sources with their links and download dates, a footnote and a takeaway. A few dated facts, such as the year an agreement came into force, are quoted from saved source documents with the page cited.
+Check. Before every build, a validator (scripts/validate_charts.py) stops the site from building if a chart file misses a required field or cites a website outside our approved list. Sections 5, 6, 7 and the case study also have a check script that works out the headline numbers a second way and fails if any of them differs.
+Publish. This website draws every chart from those chart files and never changes their numbers.
+
+Page text cites its evidence. A chart id in parentheses after a claim, such as (s3-openness), names the chart that shows the number. Under each chart you will find its sources with links and download dates, the chart file and the script that made it, so any figure can be traced back to a raw file. Every analysis script can be run again from the clean data and gives the same chart files.
+
+Formulas
+
+Each measure in plain words, then in math. Under each formula: what the symbols mean, the page that shows the measure and the script that computes it.
+
+Trade openness
+
+Exports plus imports of goods and services, divided by GDP. A higher ratio means trade is larger relative to the economy. We use the ratio the World Bank publishes in the World Development Indicators (series NE.TRD.GNFS.ZS, current prices) and compute the ranks ourselves.
+
+Openness
+𝑐
+,
+𝑡
+=
+𝑋
+𝑐
+,
+𝑡
++
+𝑀
+𝑐
+,
+𝑡
+GDP
+𝑐
+,
+𝑡
+×
+100
+
+𝑋
+𝑐
+,
+𝑡
+ and 
+𝑀
+𝑐
+,
+𝑡
+ are country 
+𝑐
+'s exports and imports of goods and services in year 
+𝑡
+.
+
+Shown on the Openness and trade page. Computed by analysis/s3/openness.py.
+
+Revealed comparative advantage (Balassa RCA)
+
+A product's share in a country's exports, divided by that product's share in world exports. Above 1, the country exports relatively more of the product than the world does, which reveals a comparative advantage. Below 1, it exports relatively less.
+
+RCA
+𝑐
+,
+𝑘
+,
+𝑡
+=
+(
+𝑥
+𝑐
+,
+𝑘
+,
+𝑡
+𝑥
+𝑐
+,
+𝑡
+)
+(
+𝑥
+𝑊
+,
+𝑘
+,
+𝑡
+𝑥
+𝑊
+,
+𝑡
+)
+
+𝑥
+𝑐
+,
+𝑘
+,
+𝑡
+ is country 
+𝑐
+'s exports of product 
+𝑘
+ in year 
+𝑡
+, 
+𝑥
+𝑐
+,
+𝑡
+ its exports of all products, and 
+𝑊
+ the world, meaning every exporter in CEPII BACI. Products are HS 2002 chapters and our broad product groups. A second version leaves fuels (HS chapter 27) out of all four terms, to show how first oil in 2024 moves every other ratio through the denominator.
+
+Shown on the Comparative advantage page. Computed by analysis/s4/rca.py.
+
+Partner concentration (Herfindahl-Hirschman index)
+
+The HHI adds up the squared share of each partner in a country's exports, or in its imports. It is close to 0 when trade is spread over many partners and equals 1 when all trade goes to one partner. One divided by the HHI is the number of equal-sized partners that would give the same concentration.
+
+HHI
+𝑐
+,
+𝑡
+=
+∑
+𝑝
+𝑠
+𝑐
+,
+𝑝
+,
+𝑡
+2
+with
+𝑠
+𝑐
+,
+𝑝
+,
+𝑡
+=
+𝑥
+𝑐
+,
+𝑝
+,
+𝑡
+∑
+𝑞
+𝑥
+𝑐
+,
+𝑞
+,
+𝑡
+
+𝑠
+𝑐
+,
+𝑝
+,
+𝑡
+ is partner 
+𝑝
+'s share of country 
+𝑐
+'s exports (or imports) in year 
+𝑡
+, from the CEPII BACI bilateral totals. The effective number of partners is 
+1
+HHI
+𝑐
+,
+𝑡
+. Ranks put 1 for the most diversified economy, the one with the lowest HHI.
+
+Shown on the Openness and trade page. Computed by analysis/s3/partners.py.
+
+Value chains: backward and forward participation
+
+A country's gross exports split into value added at home and foreign value added, which came in as imported inputs. Backward participation is the foreign share of the country's exports. Forward participation is the country's own value added that other countries use as inputs in their exports, as a share of the country's gross exports. GVC participation is the sum of the two. When backward is above forward, the country leans downstream: it processes imported inputs. When forward is above backward, it leans upstream: it sells inputs that others process and export again.
+
+EXGR
+𝑐
+,
+𝑡
+=
+DVA
+𝑐
+,
+𝑡
++
+FVA
+𝑐
+,
+𝑡
+Backward
+𝑐
+,
+𝑡
+=
+FVA
+𝑐
+,
+𝑡
+EXGR
+𝑐
+,
+𝑡
+×
+100
+Forward
+𝑐
+,
+𝑡
+=
+DVX
+𝑐
+,
+𝑡
+EXGR
+𝑐
+,
+𝑡
+×
+100
+Participation
+𝑐
+,
+𝑡
+=
+Backward
+𝑐
+,
+𝑡
++
+Forward
+𝑐
+,
+𝑡
+
+EXGR is gross exports, DVA the domestic value added in them, FVA the foreign value added in them, and DVX the country's value added carried inside other countries' exports. OECD TiVA 2025 publishes both shares directly and is our main source for Senegal and Côte d'Ivoire. UNCTAD-Eora is used only for Ghana and Mali, which TiVA does not cover, and always with a warning.
+
+The World Bank's forwardness index gives a second reading of upstream or downstream from its own split of trade. It runs from -1 to 1, and a value above 0 leans upstream.
+
+Forwardness
+𝑐
+,
+𝑡
+=
+pure forward
+−
+pure backward
+GVC-related trade
+
+The two families of measures use different formulas, so we compare values only within one family.
+
+Shown on the Value chains page. Computed by analysis/s5/tiva.py and analysis/s5/sources.py.
+
+The gravity equation
+
+We test whether Senegal sells more to bigger and closer partners, following Professor Ramondo's Problem Set 1 template. The data are Senegal's goods exports to every partner in CEPII BACI from 2003 to 2024, with partner GDP from the World Bank. Both estimators use the same right-hand side:
+
+𝑍
+𝑗
+,
+𝑡
+=
+𝛼
+𝑡
++
+𝛽
+1
+ln
+⁡
+GDP
+𝑗
+,
+𝑡
++
+𝛽
+2
+ln
+⁡
+Dist
+𝑗
++
+𝛾
+1
+Border
+𝑗
++
+𝛾
+2
+France
+𝑗
++
+𝛾
+3
+ECOWAS
+𝑗
++
+𝛾
+4
+WAEMU
+𝑗
+
+OLS, the headline result: the log of exports on that right-hand side, for partner-years with positive exports.
+
+ln
+⁡
+𝑋
+𝑗
+,
+𝑡
+=
+𝑍
+𝑗
+,
+𝑡
++
+𝜀
+𝑗
+,
+𝑡
+
+PPML, the robustness check: Poisson pseudo-maximum likelihood on exports in levels, which keeps the partner-years with zero exports and gives large flows more weight.
+
+𝑋
+𝑗
+,
+𝑡
+=
+exp
+⁡
+(
+𝑍
+𝑗
+,
+𝑡
+)
+·
+𝜂
+𝑗
+,
+𝑡
+
+𝑋
+𝑗
+,
+𝑡
+ is Senegal's exports to partner 
+𝑗
+ in year 
+𝑡
+, 
+GDP
+𝑗
+,
+𝑡
+ the partner's GDP in current US dollars, and 
+Dist
+𝑗
+ the distance from Dakar to the partner's capital in km. Border, France, ECOWAS and WAEMU equal 1 for a partner that shares a land border with Senegal, for France as the former colonial power, and for members of ECOWAS and of WAEMU. Every WAEMU partner also uses the CFA franc, so one dummy carries both. 
+𝛼
+𝑡
+ is a year effect, which absorbs Senegal's own GDP and shocks common to all partners.
+
+OLS drops the zeros, because the log of zero is undefined. Standard errors are clustered by partner. France is a single partner, so its row uses heteroskedasticity-robust errors instead.
+There are no importer fixed effects. With Senegal as the only exporter, they would absorb distance and every other partner-level variable.
+Reading the coefficients. For a variable in logs, a partner with 10% more of it buys 
+(
+1.1
+𝛽
+−
+1
+)
+×
+100
+ percent more. For a dummy, the partner buys 
+𝑒
+𝛾
+ times what its size and distance predict. How far a partner sits from the model is e raised to its residual, the ratio of actual to predicted exports.
+
+Distance. The great-circle distance between Dakar (D) and each partner's capital, from World Bank coordinates. φ is latitude, λ is longitude, h is a helper term (the haversine of the angle between the two cities) and R = 6,371 km is the mean radius of the Earth:
+
+Dist
+𝑗
+=
+2
+𝑅
+arcsin
+⁡
+(
+ℎ
+𝑗
+)
+ℎ
+𝑗
+=
+sin
+2
+(
+𝜑
+𝑗
+−
+𝜑
+𝐷
+2
+)
++
+cos
+⁡
+𝜑
+𝐷
+cos
+⁡
+𝜑
+𝑗
+sin
+2
+(
+𝜆
+𝑗
+−
+𝜆
+𝐷
+2
+)
+
+These distances are our fallback until the professor clears the CEPII Gravity dataset, which would also add a shared-language dummy.
+
+Shown on the Openness and trade page. Computed by analysis/gravity/gravity.py.
+
+FDI relative to GDP
+
+FDI flows and stocks come from UNCTAD in US dollars. We divide them by the World Bank's GDP in current US dollars, so every share of GDP on the site uses the same GDP. For Sub-Saharan Africa we add up the region's FDI and divide by the region's GDP, using the same economies in both sums.
+
+FDI share
+𝑐
+,
+𝑡
+=
+FDI
+𝑐
+,
+𝑡
+GDP
+𝑐
+,
+𝑡
+WDI
+×
+100
+FDI share
+SSA
+,
+𝑡
+=
+∑
+𝑐
+∈
+SSA
+FDI
+𝑐
+,
+𝑡
+∑
+𝑐
+∈
+SSA
+GDP
+𝑐
+,
+𝑡
+WDI
+×
+100
+
+The same rule applies to inflows, outflows, inward and outward stocks and announced greenfield projects. Where UNCTAD's own published share of GDP differs from ours, the chart footnote says so.
+
+Shown on the FDI page. Computed by analysis/s6/common.py and analysis/s6/inflows.py.
+
+How ranks are counted
+
+The course asks where Senegal stands in the world and in its region, so most measures come with two ranks. They all follow the same rules.
+
+1 is the best, in the direction each chart states: 1 = most open, 1 = most diversified, 1 = lowest tariff, and so on. Where a measure has no better or worse direction, such as foreign content in exports, 1 is simply the highest, and the chart says so.
+Every rank says “of N”. N is the number of economies with a value that year. World Bank aggregates, such as Sub-Saharan Africa or the world, are never ranked.
+Two ranks: one among all economies and one among the World Bank's Sub-Saharan Africa group. The regional N counts only the Sub-Saharan economies with a value.
+Ties share the better rank. Two economies tied for 3rd are both 3rd, and the next one is 5th. The trade policy page also gives the size of each tie, because every country on the ECOWAS common external tariff has the same average tariff.
+We compute the ranks ourselves from the published values. The one exception is the old Doing Business rank, which is the World Bank's own. Governance ranks come from the WGI estimate, because the World Bank no longer publishes percentile ranks.
+Value chains: OECD TiVA covers only eight Sub-Saharan economies, so regional ranks there are out of 8.
+Tariffs: the European Union counts once, as it does in the WTO's tariff profiles.
+
+In math, an economy's rank is 1 plus the number of economies with a strictly better value, which is why tied economies share the better rank.
+
+rank
+𝑐
+=
+1
++
+number of economies ahead of c
+Top quarter
+
+Senegal is in the top quarter of a ranking when its rank divided by N is 0.25 or less.
+
+rank
+𝑐
+𝑁
+≤
+0.25
+The FDI rank rule
+
+FDI ranks leave out economies with fewer than 1 million people and the 24 financial centres and investment hubs that UNCTAD names in its World Investment Report. One project can swing a tiny economy's ratio, and FDI in a hub is mostly money passing through holding companies. The United Kingdom, which UNCTAD calls both a large market and a hub, stays in. Every FDI rank is also shown for all economies with no exclusions, and the excluded economies are listed with their sources (s6-rank-exclusions).
+
+Choices that change what you see
+
+Some data questions have more than one reasonable answer. These are the choices we made.
+
+One GDP for every share of GDP. Every “% of GDP” uses the World Bank's GDP, including FDI, where we divide UNCTAD's dollar figures by World Bank GDP. The one exception is the case study's debt and current account ratios, which keep the GDP of the IMF, World Bank or BCEAO source they come from, with a footnote on each chart.
+Trade totals from the World Bank, trade detail from BACI. Openness and the trade balance use World Bank figures. Products, partners, RCA and the gravity regression use CEPII BACI, which starts in 2003 for Senegal. BACI's imports for Senegal run well above the World Bank's (s3-baci-vs-wdi), so we use BACI for shares and the World Bank for totals.
+2025 FDI is preliminary. The 2025 FDI value is drawn apart and marked preliminary until the central bank confirms it (s6-inflows-gdp).
+Value chains: OECD TiVA first. TiVA 2025 is the main source for Senegal and Côte d'Ivoire. UNCTAD-Eora fills in Ghana and Mali, always with a warning, because its export totals for West Africa are far below the World Bank's. The two sources disagree on whether Senegal sits upstream or downstream, so we show both and never call Senegal upstream from Eora alone (s5-sources-disagree).
+Two poverty lines. Poverty is shown at the World Bank's current line of $3.00 a day and at the $2.15 line in the course guidelines, in separate charts, until the professor says which she prefers. The fall from 2011 to 2018 spans a change of household survey, so it is not a clean trend (s2-poverty-215, s2-poverty-300).
+Business climate. The World Bank's B-READY 2025 is the main measure. It has no overall rank, so we show its pillar scores. Doing Business 2020 appears only as old context, because the World Bank stopped it in 2021 after data irregularities (s2-doing-business).
+Logistics. Senegal is not in the 2023 Logistics Performance Index, so its latest LPI is from 2018 (s2-lpi-trend).
+Election details left out. Vote shares, seats and party names appear only in news reports, which we do not use as sources, so the country profile leaves them out and names the president from a World Bank source.
+Mali stays a comparison country, with a caveat on its 2003 and 2024 BACI trade figures where charts use them.
+Gravity distances. Distances come from World Bank capital coordinates until the professor clears the CEPII Gravity dataset. The few partners without coordinates are left out (gravity-coefficients).
+
+The top quarter rule and the FDI rank rule are under How ranks are counted.
+
+Data sources
+
+We use only sources that Professor Ramondo approved in class or that we clear with her first. The approved sources we use are the World Bank (World Development Indicators, Worldwide Governance Indicators, B-READY and the old Doing Business, the Logistics Performance Index and WITS), the IMF, the OECD (including TiVA), UNCTAD (UNCTADstat, the World Investment Report, the investment treaty navigator and TRAINS), the WTO, UN Comtrade, CEPII BACI, DESTA, the Penn World Table, UNDP, Transparency International, UNCTAD-Eora, and two national sources: ANSD, Senegal's statistics agency, and BCEAO, the central bank of the West African Economic and Monetary Union. The full list is in SOURCES.md.
+
+Waiting for the professor
+
+Three questions wait for Professor Ramondo's answer. Until she replies, the site uses an approved fallback and marks the facts and charts that depend on them as pending clearance.
+
+Which poverty line she prefers, the $2.15 line in the course guidelines or the World Bank's current $3.00 line. Until then both are shown.
+The CEPII Gravity dataset for distances and a shared-language dummy. Until then distances come from World Bank capital coordinates, and the language dummy is not estimated.
+Official texts, used only for dates and legal status: the ECOWAS Commission, the African Union and AfCFTA Secretariat, the US Trade Representative and the Federal Register, and Senegal's Journal officiel through FAOLEX. Until then their facts carry a pending clearance note, with an approved fallback where one exists, such as the BCEAO for the date three countries left ECOWAS and the WTO for AGOA.
+Not used
+
+Two early downloads were dropped: the World Customs Organization's HS table (we use the WITS section names instead) and Natural Earth (it was only a check on capital coordinates). We never cite news reports or Wikipedia, and we never use a number an AI states without a raw file behind it.
+
+Data dictionary
+
+This list is built from data/MANIFEST.csv every time the site is built, so it always matches the repository. Raw downloads are grouped by who published them, with their download dates and each source's approval status. The last group lists the tidy tables our scripts made from the downloads, which the analysis code reads. The notes are copied from the manifest as written, so some of them name the internal build step that made a file.
+
+668 files from 23 websites and our own code. 598 came from the web and are grouped below by who published them. 70 are tidy tables our scripts made from those downloads.
+
+Find a file, source or note
+ANSD (Senegal's national statistics agency)
+Approved
+54 files, downloaded November 9, 2026
+ANSD (Agence nationale de la statistique et de la demographie), web page · ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), January 2023 · ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), February 2023 and 46 more
+BCEAO (Central Bank of West African States)
+Approved
+35 files, downloaded November 7, 2026 to November 25, 2026
+BCEAO, Balance des paiements et position exterieure globale du Senegal · BCEAO (bceao.int) · BCEAO BOP 2024 Senegal (OCR of image tables) and 14 more
+CEPII (BACI trade data)
+Approved
+5 files, downloaded November 7, 2026
+CEPII BACI HS02 version 202601 (released 2026-01-22) · CEPII BACI HS02 V202601 (file inside the zip) · CEPII BACI web page
+Design of Trade Agreements (DESTA)
+Approved
+11 files, downloaded November 7, 2026
+DESTA v2.3 (Sept 2025), designoftradeagreements.org · DESTA
+International Monetary Fund (IMF)
+Approved
+42 files, downloaded November 7, 2026 to November 25, 2026
+IMF BOP, api.imf.org SDMX 3.0 · IMF DIP (formerly CDIS), api.imf.org SDMX 3.0 · IMF DIP codelist and 15 more
+OECD
+Approved
+11 files, downloaded November 7, 2026 to November 25, 2026
+OECD TiVA 2025 edition (Principal Indicators, levels), OECD SDMX API · OECD TiVA 2025 edition (Principal Indicators, shares), OECD SDMX API · OECD TiVA 2025 edition, OECD SDMX API (availability) and 4 more
+Penn World Table
+Approved
+1 file, downloaded November 7, 2026
+Penn World Table 11.0 (GGDC, University of Groningen)
+Transparency International
+Approved
+2 files, downloaded November 7, 2026 to November 26, 2026
+Transparency International Corruption Perceptions Index 2025 · Transparency International, The ABCs of the CPI: How the Corruption Perceptions Index is calculated (11 Feb 2025)
+UN Comtrade
+Approved
+32 files, downloaded November 7, 2026
+UN Comtrade keyless public preview endpoint · UN Comtrade HS 2002 classification reference · UN Comtrade reference list, partner areas and 2 more
+UNCTAD
+Approved
+30 files, downloaded November 7, 2026 to November 8, 2026
+UNCTADstat: UNCTAD product groups and composition (SITC Rev. 3) · UNCTAD Bilateral FDI Statistics (2014 release) · UNCTAD World Investment Report 2026 and 5 more
+UNCTAD-Eora (Eora global supply chain database)
+Approved
+3 files, downloaded November 7, 2026
+UNCTAD-Eora GVC database · UNCTAD-Eora GVC database (web page snapshot)
+UNDP Human Development Report Office
+Approved
+2 files, downloaded November 7, 2026
+UNDP Human Development Report 2025
+World Bank
+Approved
+234 files, downloaded November 7, 2026 to November 26, 2026
+World Bank WDI (API source 2) · World Bank Worldwide Governance Indicators (API source 3 and bulk file) · World Bank Logistics Performance Index (API source 66) and 37 more
+World Bank WITS (World Integrated Trade Solution)
+Approved
+21 files, downloaded November 7, 2026
+WITS product metadata: HS 1988/92 Sector groups · WITS product metadata: SITC Rev. 2 groups · WITS Product Metadata page and 5 more
+World Trade Organization (WTO)
+Approved
+36 files, downloaded November 7, 2026
+WTO, ITC and UNCTAD, World Tariff Profiles 2026 · WTO RTA database (RTA-IS) · WTO member information page and 8 more
+African Union and AfCFTA Secretariat
+Waiting for clearance
+21 files, downloaded November 7, 2026
+African Union Commission, treaty records · AfCFTA Secretariat (au-afcfta.org) · Official legal texts: Journal officiel du Senegal (via FAOLEX) and AfCFTA Council of Ministers (not on approved list)
+ECOWAS Commission
+Waiting for clearance
+45 files, downloaded November 7, 2026
+ECOWAS Commission (ecowas.int)
+FAOLEX (Senegal's Journal officiel)
+Waiting for clearance
+2 files, downloaded November 7, 2026
+Official legal texts: Journal officiel du Senegal (via FAOLEX) and AfCFTA Council of Ministers (not on approved list)
+US Trade Representative and Federal Register
+Waiting for clearance
+9 files, downloaded November 7, 2026
+USTR / Federal Register (US government, official, not on approved list)
+Natural Earth
+Dropped, not used
+1 file, downloaded November 7, 2026
+Natural Earth 1:10m Populated Places (simple), v5.1.2, public domain
+World Customs Organization
+Dropped, not used
+1 file, downloaded November 7, 2026
+World Customs Organization: HS Nomenclature 2002 edition table
+Made by our code
+70 files, made November 7, 2026 to November 26, 2026
+Tidy tables our scripts made from the downloads, which the analysis code reads.
+Code
+
+The code, the chart files, the clean data and the manifest of raw files are in our project repository: github.com/vividestateimaging-gif/ec391-senegal-app.
+
+The analysis scripts are in analysis/, one folder per section, and each section has a takeaways.md that answers the course questions in plain words.
+To rebuild a section's charts, run its scripts from the repository root, for example .venv/bin/python analysis/s3/run_all.py, or .venv/bin/python analysis/gravity/gravity.py for the gravity regression. Then python3 scripts/validate_charts.py checks every chart file, and npm run build in the app folder builds this site.
+The largest raw downloads, such as the CEPII BACI trade archive, are too big to keep in the repository. The manifest still lists their web addresses, so they can be downloaded again.
+How we used AI
+
+AI agents did the production work on this project under Cayden's direction. They downloaded and cleaned the data, wrote the analysis code, drafted the page text and built this website. Cayden approved the key decisions at review gates, and the group reviews the site in three rounds. The first data pull ran in a Claude.ai session and everything since in Claude Code, on Anthropic's Claude models: Opus 5.5 for most tasks and Fable 5.1 for the deepest analysis.
+
+Every prompt is logged. A hook appends every prompt typed into Claude Code, and every prompt Claude sends to a helper agent, to prompt-log/PROMPTS.md with the time and the author. A work queue script starts each round of agents with the same one-line prompt, so that line appears many times. Prompts used in other AI tools are pasted into prompt-log/OTHER-TOOLS.md by hand.
+Written rules for every agent. Every number must trace to a raw file, only approved sources may be used, every chart must pass the validator, and agents never sign in anywhere.
+Checks on AI output. The validator and the check scripts test the work as it is built, and independent checker agents test it again before we submit. AI mistakes we catch are written up, and after Cayden's review they go into AI-CHECKS.md with our own take on each one.
+
+Both files are on the Prompt Log page, which also explains how we check AI output. You can read our AI checks there and download every file.
+
+PREVIOUS
+Case study
+NEXT
+Prompt Log
+
+Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.
+
+Every chart on this site is drawn from a chart file that our code built from raw data. Answers by question shows where each question from the course guidelines is answered. Methods lists every source. Prompt Log shows how we used AI. All charts lists every chart file.
+
+Data files last copied into the site on November 29, 2026.

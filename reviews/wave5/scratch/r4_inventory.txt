@@ -1,0 +1,40 @@
+repo chart json: 144; dist chart entries: 144
+in repo not dist: []
+in dist not repo: []
+json differs repo vs dist: []
+dist content: gravity.md 822ba7ef1652
+dist content: home.md d9543a436e5c
+dist content: s1.md 95f469172101
+dist content: s2.md 939249f4abf1
+dist content: s3.md f5c946f4710c
+dist content: s4.md ebe2a4dbe425
+dist content: s5.md 2afb1e5143ec
+dist content: s6.md a15f59687083
+dist content: s7.md c154a1a77fb8
+dist content: s9.md 218b4bc803ee
+repo content: README.md b978e7953dcb
+repo content: gravity.md 822ba7ef1652
+repo content: home.md d9543a436e5c
+repo content: s1.md 95f469172101
+repo content: s2.md 939249f4abf1
+repo content: s3.md f5c946f4710c
+repo content: s4.md ebe2a4dbe425
+repo content: s5.md 2afb1e5143ec
+repo content: s6.md a15f59687083
+repo content: s7.md c154a1a77fb8
+repo content: s9.md 218b4bc803ee
+repo takeaways: analysis/gravity/takeaways.md da99fdb884de
+repo takeaways: analysis/s1/takeaways.md e9085dcc9c35
+repo takeaways: analysis/s2/takeaways.md 5b7449f695aa
+repo takeaways: analysis/s3/takeaways.md 06d6f3ad41fd
+repo takeaways: analysis/s4/takeaways.md 5fb128705e47
+repo takeaways: analysis/s5/takeaways.md bbacf7704bf0
+repo takeaways: analysis/s6/takeaways.md 3befe6067206
+repo takeaways: analysis/s7/takeaways.md e31bd7f06411
+repo takeaways: analysis/s9/takeaways.md 24df8b8d28d7
+dist docs: AI-CHECKS.md 3af6de08ccd7
+dist docs: MANIFEST.csv 58b9a70285d6
+dist docs: OTHER-TOOLS.md 540e1d63c5d5
+dist docs: PROMPTS.md a196f08ba689
+dist config: class_links.json
+dist config: peers.json

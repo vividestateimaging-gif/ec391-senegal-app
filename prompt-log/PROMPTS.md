@@ -7739,3 +7739,180 @@ reviews/wave1/T1.5.md (policy and national data) and reviews/wave1/T1.7.md (trad
 
 Keep a progress file at reviews/fix/F-20261129-4.md. If it already exists, resume from it. Tick each step and log findings in it AS YOU GO so a cut-off run can resume. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-4.md. When finished, reply with a short summary: the old and new wording, every file changed, the check results, and any matching wording outside your scope the orchestrator must handle.
 ```
+
+### 2026-11-29 14:41 | Cayden Khullar | human prompt | session c6112c7f-9f5b-4e75-bc06-5d1060cccce1
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-29 14:42 | Claude (directed by Cayden Khullar) -> subagent `number-verifier` (opus) | T5.1 number verifier re-check | session c6112c7f-9f5b-4e75-bc06-5d1060cccce1
+
+```text
+Task T5.1, Number verifier (EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+Task text (WORKFLOW.md, Wave 5): "Re-derive every number and check headline numbers against the original sites." Output: `reviews/verify-report.md` (overwrite it). Done when that report is written.
+
+Where the site is: the local build in `app/dist/` (rebuilt today from the current repo; its `data/charts` and `data/content` match `charts/` and `content/`). Do NOT judge the live URL, it is older than the current build. The site's numbers live in `content/*.md`, `analysis/*/takeaways.md` and `charts/*.json`. Raw files are in `data/raw/`, listed with URL and download date in `data/MANIFEST.csv`. Rules for the project are in `CLAUDE.md`, allowed sources in `SOURCES.md`, approved decisions in `DECISIONS.md`.
+
+What to do:
+- Re-derive every number shown on the site from `data/raw` (independently, your own code), and report match / mismatch / untraceable for each, with the file and value.
+- Check that every chart's source URL and download date matches `data/MANIFEST.csv`.
+- Check headline numbers against the original public sites.
+- Flag any number whose year, window or unit is not stated where it appears.
+- Run Python with `.venv/bin/python` (system python3 has no pandas). Run it from the repo root with a relative script path (for example `.venv/bin/python reviews/wave5/scratch/r4_x.py`). Calling Python by its full absolute path is blocked by the permission guard.
+
+Rules:
+- Write ONLY under `reviews/`. Scratch files go in `reviews/wave5/scratch/` with an `r4_` prefix. Do not edit content, charts, analysis, data, app or queue files.
+- If you find AI output that was wrong, add candidate entries to `reviews/ai-checks/T5.1-r4.md` (do not edit AI-CHECKS.md).
+- Shell commands run with no one to approve prompts: keep each Bash call to one simple command (no `&&`, `;`, `cd` before git, pipes into loops, heredocs or brace expansion). Put multi-step logic in a script file under `reviews/wave5/scratch/` and run it with `.venv/bin/python` or `node`. Use the Read/Grep/Glob tools for reading files.
+- Keep a progress file at `reviews/wave5/T5.1-r4.md`. If it already exists, resume from it. Update it after each section so a cut-off run can resume. Write `reviews/verify-report.md` early and update it as you go, so a cut-off does not lose the work.
+
+Finish with a short summary: counts of match / mismatch / untraceable / not re-derived, citation check result, and the list of mismatches.
+```
+
+### 2026-11-29 14:42 | Claude (directed by Cayden Khullar) -> subagent `claim-checker` (fable) | T5.2 claim checker re-check | session c6112c7f-9f5b-4e75-bc06-5d1060cccce1
+
+```text
+Task T5.2, Claim checker (EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+Task text (WORKFLOW.md, Wave 5): "Check every claim, date and ranking." Output: `reviews/claims-report.md` (overwrite it). Done when that report is written.
+
+Where the site is: the local build in `app/dist/` (rebuilt today from the current repo; its `data/charts` and `data/content` match `charts/` and `content/`). Do NOT judge the live URL, it is older than the current build. Site text is in `content/*.md`, `analysis/*/takeaways.md`, the text fields of `charts/*.json` and any page text in `app/src`. Allowed sources are in `SOURCES.md` (Approved list, plus items pending clearance). Approved decisions are in `DECISIONS.md`, project rules in `CLAUDE.md`, raw files in `data/raw/` with `data/MANIFEST.csv`.
+
+What to do:
+- Check every written fact, date, agreement and ranking on the site against approved sources. For each claim report supported / wrong / unsupported, with the source and where it appears.
+- Flag any claim that rests on a source not on the Approved list, or that contradicts a decision in `DECISIONS.md`.
+- Facts resting on a source still pending clearance should carry a pending-clearance note. Flag any that do not.
+- Flag statements on different pages that contradict each other.
+
+Rules:
+- Write ONLY under `reviews/`. Scratch files go in `reviews/wave5/scratch/` with an `r4_` prefix. Do not edit content, charts, analysis, data, app or queue files.
+- If you find AI output that was wrong, add candidate entries to `reviews/ai-checks/T5.2-r4.md` (do not edit AI-CHECKS.md).
+- Run Python with `.venv/bin/python` from the repo root with a relative script path (calling it by full absolute path is blocked by the permission guard). Shell commands run with no one to approve prompts: keep each Bash call to one simple command (no `&&`, `;`, `cd` before git, heredocs or brace expansion). Put multi-step logic in a script file under `reviews/wave5/scratch/`. Use the Read/Grep/Glob tools for reading files.
+- Keep a progress file at `reviews/wave5/T5.2-r4.md`. If it already exists, resume from it. Update it after each page so a cut-off run can resume. Write `reviews/claims-report.md` early and update it as you go, so a cut-off does not lose the work.
+
+Finish with a short summary: counts of supported / wrong / unsupported / caveats, and the list of wrong and unsupported claims.
+```
+
+### 2026-11-29 14:42 | Claude (directed by Cayden Khullar) -> subagent `ramondo-grader` (fable) | T5.3 Ramondo grader re-check | session c6112c7f-9f5b-4e75-bc06-5d1060cccce1
+
+```text
+Task T5.3, Grade as Ramondo (EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+Task text (WORKFLOW.md, Wave 5): "Grade as Ramondo." Output: `reviews/grade-report.md` (overwrite it). Done when that report is written.
+
+Where the site is: the local build in `app/dist/` (rebuilt today from the current repo). Serve it locally to look at and screenshot pages if you can. Do NOT judge the live URL, it is older than the current build. Site text is in `content/*.md` and charts in `charts/*.json`. The requirements are in `RUBRIC-CHECKLIST.md` (grade every row). Her guidelines PDF is read-only at `~/Library/Mobile Documents/com~apple~CloudDocs/School (Jun sem 1) working icloud/EC391 - International Trade/materials/Guidelines Country Team App (UPDATED)/` (never write there). Approved decisions: `DECISIONS.md`. Project rules: `CLAUDE.md`.
+
+What to do:
+- Grade the site the way Professor Ramondo would, using her rubric weights, on the 80% you can see (data quality 25, depth of trade and FDI analysis 35, case study and country generalities 20). The group 20% is not yours to grade.
+- Give a score per rubric part and a total out of 100 on the visible 80%.
+- List the highest-value fixes, ranked by points gained, each with what to change and where. Mark which ones only Cayden can do.
+
+Rules:
+- Write ONLY under `reviews/`. Screenshots go in `reviews/wave5/screens/` and scratch in `reviews/wave5/scratch/`, both with an `r4_` prefix. Do not edit content, charts, analysis, data, app or queue files. If you start a local server, stop it when you finish.
+- If you find AI output that was wrong, add candidate entries to `reviews/ai-checks/T5.3-r4.md` (do not edit AI-CHECKS.md).
+- Run Python with `.venv/bin/python` from the repo root with a relative script path (calling it by full absolute path is blocked by the permission guard). Shell commands run with no one to approve prompts: keep each Bash call to one simple command (no `&&`, `;`, `cd` before git, heredocs or brace expansion). Put multi-step logic in a script file under `reviews/wave5/scratch/`. Use the Read/Grep/Glob tools for reading files.
+- Keep a progress file at `reviews/wave5/T5.3-r4.md`. If it already exists, resume from it. Update it after each step so a cut-off run can resume. Write `reviews/grade-report.md` early and update it as you go, so a cut-off does not lose the work.
+
+Finish with a short summary: the score by part and total, and the top 5 fixes with points.
+```
+
+### 2026-11-29 15:26 | Cayden Khullar | human prompt | session d3afa4e7-a8bb-4ecb-9a91-e8facc47a8cc
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-29 15:30 | Claude (directed by Cayden Khullar) -> subagent `number-verifier` (opus) | T5.1 number verifier re-check | session d3afa4e7-a8bb-4ecb-9a91-e8facc47a8cc
+
+```text
+Task T5.1, Number verifier (EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+Task text (WORKFLOW.md, Wave 5): "Re-derive every number and check headline numbers against the original sites." Output: `reviews/verify-report.md` (overwrite it). Done when that report is written.
+
+Where the site is: the live site https://ec391-senegal-app.vercel.app, deployed today at 15:30 from the current repo, and the identical local build in `app/dist/`. The site's numbers live in `content/*.md`, `analysis/*/takeaways.md` and `charts/*.json`. Raw files are in `data/raw/`, listed with URL and download date in `data/MANIFEST.csv`. Rules for the project are in `CLAUDE.md`, allowed sources in `SOURCES.md`, approved decisions in `DECISIONS.md`.
+
+What to do:
+- Re-derive every number shown on the site from `data/raw` (independently, your own code), and report match / mismatch / untraceable for each, with the file and value.
+- Check that every chart's source URL and download date matches `data/MANIFEST.csv`.
+- Check headline numbers against the original public sites.
+- Flag any number whose year, window or unit is not stated where it appears.
+- Run Python with `.venv/bin/python` (system python3 has no pandas). Run it from the repo root with a relative script path (for example `.venv/bin/python reviews/wave5/scratch/r4_x.py`). Calling Python by its full absolute path is blocked by the permission guard.
+
+Rules:
+- Write ONLY under `reviews/`. Scratch files go in `reviews/wave5/scratch/` with an `r4_` prefix. Do not edit content, charts, analysis, data, app or queue files.
+- If you find AI output that was wrong, add candidate entries to `reviews/ai-checks/T5.1-r4.md` (do not edit AI-CHECKS.md).
+- Shell commands run with no one to approve prompts: keep each Bash call to one simple command (no `&&`, `;`, `|`, `cd` before git, pipes into loops, heredocs or brace expansion). Put multi-step logic in a script file under `reviews/wave5/scratch/` and run it with `.venv/bin/python` or `node`. Use the Read/Grep/Glob tools for reading files.
+- Keep a progress file at `reviews/wave5/T5.1-r4.md`. It already exists from a run cut off at 14:45 today: resume from it, do not start over. Update it after each section so a cut-off run can resume. Write `reviews/verify-report.md` early and update it as you go, so a cut-off does not lose the work.
+
+Finish with a short summary: counts of match / mismatch / untraceable / not re-derived, citation check result, and the list of mismatches.
+```
+
+### 2026-11-29 15:31 | Claude (directed by Cayden Khullar) -> subagent `claim-checker` (fable) | T5.2 claim checker re-check | session d3afa4e7-a8bb-4ecb-9a91-e8facc47a8cc
+
+```text
+Task T5.2, Claim checker (EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+Task text (WORKFLOW.md, Wave 5): "Check every claim, date and ranking." Output: `reviews/claims-report.md` (overwrite it). Done when that report is written.
+
+Where the site is: the live site https://ec391-senegal-app.vercel.app, deployed today at 15:30 from the current repo, and the identical local build in `app/dist/`. Site text is in `content/*.md`, `analysis/*/takeaways.md`, the text fields of `charts/*.json` and any page text in `app/src`. Allowed sources are in `SOURCES.md` (Approved list, plus items pending clearance). Approved decisions are in `DECISIONS.md`, project rules in `CLAUDE.md`, raw files in `data/raw/` with `data/MANIFEST.csv`.
+
+What to do:
+- Check every written fact, date, agreement and ranking on the site against approved sources. For each claim report supported / wrong / unsupported, with the source and where it appears.
+- Flag any claim that rests on a source not on the Approved list, or that contradicts a decision in `DECISIONS.md`.
+- Facts resting on a source still pending clearance should carry a pending-clearance note. Flag any that do not.
+- Flag statements on different pages that contradict each other.
+
+Rules:
+- Write ONLY under `reviews/`. Scratch files go in `reviews/wave5/scratch/` with an `r4_` prefix. Do not edit content, charts, analysis, data, app or queue files.
+- If you find AI output that was wrong, add candidate entries to `reviews/ai-checks/T5.2-r4.md` (do not edit AI-CHECKS.md).
+- Run Python with `.venv/bin/python` from the repo root with a relative script path (calling it by full absolute path is blocked by the permission guard). Shell commands run with no one to approve prompts: keep each Bash call to one simple command (no `&&`, `;`, `|`, `cd` before git, heredocs or brace expansion). Put multi-step logic in a script file under `reviews/wave5/scratch/`. Use the Read/Grep/Glob tools for reading files.
+- Keep a progress file at `reviews/wave5/T5.2-r4.md`. It already exists from a run cut off at 14:45 today: resume from it, do not start over. The page text in `app/src` changed at 15:30 today, so re-check any `app/src` page text even if your progress file ticks it. Update the progress file after each page so a cut-off run can resume. Write `reviews/claims-report.md` early and update it as you go, so a cut-off does not lose the work.
+
+Finish with a short summary: counts of supported / wrong / unsupported / caveats, and the list of wrong and unsupported claims.
+```
+
+### 2026-11-29 15:31 | Claude (directed by Cayden Khullar) -> subagent `ramondo-grader` (fable) | T5.3 Ramondo grader re-check | session d3afa4e7-a8bb-4ecb-9a91-e8facc47a8cc
+
+```text
+Task T5.3, Grade as Ramondo (EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+Task text (WORKFLOW.md, Wave 5): "Grade as Ramondo." Output: `reviews/grade-report.md` (overwrite it). Done when that report is written.
+
+Where the site is: the live site https://ec391-senegal-app.vercel.app, deployed today at 15:30 from the current repo, and the identical local build in `app/dist/` (serve it locally to screenshot pages if that is easier). Find the routes from the site's own navigation, since the page list in your progress file may be incomplete. Site text is in `content/*.md` and charts in `charts/*.json`. The requirements are in `RUBRIC-CHECKLIST.md` (grade every row). Her guidelines PDF is read-only at `~/Library/Mobile Documents/com~apple~CloudDocs/School (Jun sem 1) working icloud/EC391 - International Trade/materials/Guidelines Country Team App (UPDATED)/` (never write there). Approved decisions: `DECISIONS.md`. Project rules: `CLAUDE.md`.
+
+What to do:
+- Grade the site the way Professor Ramondo would, using her rubric weights, on the 80% you can see (data quality 25, depth of trade and FDI analysis 35, case study and country generalities 20). The group 20% is not yours to grade.
+- Give a score per rubric part and a total out of 100 on the visible 80%.
+- List the highest-value fixes, ranked by points gained, each with what to change and where. Mark which ones only Cayden can do.
+
+Rules:
+- Write ONLY under `reviews/`. Screenshots go in `reviews/wave5/screens/` and scratch in `reviews/wave5/scratch/`, both with an `r4_` prefix. Do not edit content, charts, analysis, data, app or queue files. If you start a local server, stop it when you finish.
+- If you find AI output that was wrong, add candidate entries to `reviews/ai-checks/T5.3-r4.md` (do not edit AI-CHECKS.md).
+- Run Python with `.venv/bin/python` from the repo root with a relative script path (calling it by full absolute path is blocked by the permission guard). Shell commands run with no one to approve prompts: keep each Bash call to one simple command (no `&&`, `;`, `|`, `cd` before git, heredocs or brace expansion). Put multi-step logic in a script file under `reviews/wave5/scratch/`. Use the Read/Grep/Glob tools for reading files.
+- Keep a progress file at `reviews/wave5/T5.3-r4.md`. It already exists from a run cut off at 14:45 today: resume from it, do not start over (screenshots were not yet taken). Update it after each step so a cut-off run can resume. Write `reviews/grade-report.md` early and update it as you go, so a cut-off does not lose the work.
+
+Finish with a short summary: the score by part and total, and the top 5 fixes with points.
+```
+
+### 2026-11-29 20:32 | Cayden Khullar | human prompt | session 85687272-d5d3-4d0d-8fec-827c8c2c77d9
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-29 20:34 | Claude (directed by Cayden Khullar) -> subagent `number-verifier` (opus) | T5.1 number verifier resume | session 85687272-d5d3-4d0d-8fec-827c8c2c77d9
+
+```text
+Task T5.1: Number verifier for the EC391 Senegal Country App (repo root /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+Task text (WORKFLOW.md, Wave 5, T5.1): Re-derive every number and check headline numbers against the original sites. Writes `reviews/verify-report.md`.
+Done when: `reviews/verify-report.md` is written (overwrite the stub that is there now). Report every number as match, mismatch or untraceable, check each chart's sources against `data/MANIFEST.csv` (URL and retrieved date), check headline numbers against the original public sites, and flag numbers whose year, window or unit is not stated. Put AI-check candidates in `reviews/ai-checks/T5.1-r4.md` using the template in `AI-CHECKS.md`.
+
+Where the site is: live at https://ec391-senegal-app.vercel.app (matches the repo as of Nov 29 15:30), or the local build in `app/dist`. Page text is in `content/*.md`, section answers in `analysis/*/takeaways.md`, charts in `charts/*.json`, data in `data/raw` and `data/clean`, rules in `DECISIONS.md`, `SOURCES.md` and `charts/SCHEMA.md`.
+
+Keep a progress file at `reviews/wave5/T5.1-r4.md`. It already exists: resume from it, do not start over. A previous session of yours was cut off by a usage limit after finishing setup, the citation check, and sections s1 to s5. Still to do per that file: home page, s6, s7, gravity, s9, the headline-number checks against the original public sites, then the final report and AI-check candidates. Reuse your own scratch scripts under `reviews/wave5/scratch/r4_*`.
+
+Rules: you are an independent checker. Write only under `reviews/`. Do not read other wave reports, other ai-checks files, `prompt-log/`, `queue/` or `inbox/`. Run Python with `.venv/bin/python`. Never sign in anywhere. Tick each step in the progress file as you finish it so a later session can resume, and set "Status: done" at the end.
+```

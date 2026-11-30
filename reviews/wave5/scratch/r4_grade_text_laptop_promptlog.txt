@@ -1,0 +1,103 @@
+AI USE
+
+Prompt Log
+
+Our prompts and our critical review of AI output. These are the same Markdown files we submit with the site link.
+
+Prompt log
+Prompts in other AI tools
+AI checks
+How we check AI output
+Prompt log
+
+From prompt-log/PROMPTS.md Download the Markdown file
+This copy is from the last site build, on November 29, 2026.
+
+Prompt Log: EC391 Senegal Country App (Group 1)
+
+Required by Professor Ramondo: "keep track of your prompts in markdown files."
+
+This file is written automatically. Every prompt a team member types into Claude Code in this project, and every prompt Claude sends to a helper agent, is appended below with the time and who wrote it (hook: .claude/hooks/log_prompt.py). Prompts used in other AI tools (ChatGPT, Lovable, Claude.ai chats) go in prompt-log/OTHER-TOOLS.md, pasted by hand with the date and your name.
+
+For our critical review of what the AI got wrong, see AI-CHECKS.md.
+
+287 entries from November 7, 2026 to November 29, 2026. Of these, 142 are logged as human prompts and 145 as prompts Claude sent to a helper agent. The most repeated prompt appears 133 times: “Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.”
+
+Show
+All entries (287)
+Human prompts (142)
+Prompts to helper agents (145)
+Search the prompts
+Hide word-for-word repeats of an earlier prompt (132)
+
+Showing 155 entries of 287. Open a day, then an entry, to read the full prompt. Show all 287 entries
+
+Cloud session run (Claude.ai, Nov 7 2026)
+
+Prompts below were logged by hand because this session ran outside Claude Code, where the automatic hook lives.
+
+NOVEMBER 7, 2026 12 entries
+Claude Code on Cayden's Mac (from Nov 8 2026)
+
+Entries below are appended automatically by .claude/hooks/log_prompt.py. The first two were typed during setup, before the hook existed, and were copied in by hand from the session transcript.
+
+NOVEMBER 8, 2026 19 entries
+NOVEMBER 9, 2026 18 entries
+NOVEMBER 18, 2026 9 entries
+NOVEMBER 19, 2026 6 entries
+NOVEMBER 20, 2026 5 entries
+NOVEMBER 24, 2026 8 entries
+NOVEMBER 25, 2026 34 entries
+NOVEMBER 26, 2026 7 entries
+NOVEMBER 27, 2026 4 entries
+NOVEMBER 28, 2026 12 entries
+NOVEMBER 29, 2026 21 entries
+Prompts in other AI tools
+
+From prompt-log/OTHER-TOOLS.md Download the Markdown file
+
+Prompts used outside Claude Code
+
+Paste any prompt you used in another AI tool for this project (ChatGPT, Claude.ai, Lovable, Gemini...).
+
+No entries yet
+
+No prompts from other AI tools are logged yet. Team members paste any prompt they used in another AI tool here by hand, with the date and their name.
+
+The template each entry follows
+AI checks
+
+From AI-CHECKS.md Download the Markdown file
+
+AI Checks: where we caught AI output being wrong
+
+Ramondo requires us to "analyze AI output critically." This file is our record of it, submitted alongside the prompt log. Add an entry every time an AI output turns out to be wrong, misleading, unsupported, or not from an approved source. Never delete entries. Newest at the bottom.
+
+Who can add: anyone on the team, and the checker agents. Cayden reviews every entry and adds "Our take" in his own words.
+
+No entries yet
+
+Each entry needs our own take on what went wrong, written by Cayden after he reviews it, so entries are added only after that review. Until then, the candidate entries that our agents and checkers wrote wait in the reviews/ai-checks folder of our repository.
+
+How we check AI output explains where the candidates come from.
+
+The template each entry follows
+How we check AI output
+
+AI agents did most of the work on this site, so we check their output in four ways.
+
+The chart validator. The site will not build if a chart file misses its axis labels, units, sources with links and download dates, footnote or takeaway, or if it cites a website outside our approved list (scripts/validate_charts.py).
+Check scripts. Sections 5, 6, 7 and the case study each have a script that works out the headline numbers a second way, straight from the clean data, and fails if any number differs from the chart files (check_numbers.py in analysis/).
+Independent checker agents. Before we submit, three agents that start fresh, with no memory of how the site was built, check it. One works out every number again from the raw files, one checks every written claim against approved sources, and one grades the site against the course rubric. Our rule is that a checker never runs on the same model as the agent whose work it checks.
+People. Cayden reads every section's takeaways at the review gates, and the group reviews the pages in three rounds. When an agent finds an AI mistake, it writes a candidate entry, and the entry goes into the AI checks once Cayden adds our own take.
+
+The Methods page explains how every number is built from raw data.
+
+PREVIOUS
+Methods
+
+Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.
+
+Every chart on this site is drawn from a chart file that our code built from raw data. Answers by question shows where each question from the course guidelines is answered. Methods lists every source. Prompt Log shows how we used AI. All charts lists every chart file.
+
+Data files last copied into the site on November 29, 2026.

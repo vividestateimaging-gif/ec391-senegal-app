@@ -1012,3 +1012,41 @@
   - D-BUILD: needs_human. Built on branch design (head ba3436c) in .worktrees/design: audit items 1, 2 with 2b, 4, 5, 6, 7 restyle, 8, 9, 10 fold. Item 3 and figure numbers left out (page text not approved). Build, validator 144/144, render test 514/514, check_content clean. /trade 44,939 to 34,029 px at 1440. Preview deploy failed with "fetch failed" (agent: whoami x3, deploy x1, sandbox off too. Orchestrator: deploy x1 with --cwd). Not retried per vercel-fix note. Cayden to deploy the preview. 2 AI-check candidates.
   - Orchestrator checks: validator 144/144, npm run build passes (no tracked app/ changes), check_content s3 s7 clean, check_cited_numbers s3 375/0 and s7 357/1 (old "2.8" lead), find_internal_ids clean, s7 check_numbers 0 failed, no em dashes or semicolons added to s3 or s7 text. Blocked by the permission guard: my chained rerun of s3 and s7 run_all with hashes. Relied on the agents' identical-run results. Prompt-log hook logged all four prompts, no errors.
   - Fix round 3 complete. No new fix tasks. Next round: T5.1, T5.2, T5.3 (checkers only, final re-check), then T5.4 writes reviews/gate3-questions.md.
+    Fix round 3 is finished and its two fixes pass my checks. The design build is done too, but it has no preview link yet, because the Vercel tool failed with "fetch failed". The round is committed (`ef4c7a7`) and pushed.
+    
+    **This round's tasks:**
+    - **F-20261129-3 (section 3): done.** The import-gap comparison now uses the same years for Senegal and its peers, 2003 to 2023. The peer medians are Côte d'Ivoire 22.7%, Ghana 10.6% and Mali 35.1%, and they match what the number checker found. A new sentence in 3.6 explains why the page shows two manufactures shares. The agent also fixed a value rounded twice, which had given 22.6% instead of 22.7%.
+    - **F-20261129-4 (section 7): done.** 7.2 now says Senegal "is a party to 3 agreements in force", trades under WAEMU and ECOWAS, and does not yet trade under the AfCFTA (pending clearance). No number changed. The section's own number check had required the old loose wording, so it was fixed too.
+    - **D-BUILD (design): built, but marked as needing you.** Every audit item except gravity on its own page is on the `design` branch, in `.worktrees/design`, and only app files changed. The build passes, all 144 charts pass the validator and the render test passes 514 of 514. The trade page goes from 44,939 to 34,029 px tall on a laptop. The preview deploy failed with "fetch failed" twice for the agent and once for me. An earlier Vercel note says not to keep retrying a failed deploy, so I stopped.
+    
+    **My checks:** all 144 charts pass, the app builds, and the section 3 and 7 checks are clean. The one remaining flag is the old "2.8" inside a WTO link. The permission guard blocked my chained rerun of the s3 and s7 scripts. So whether those scripts give the same output every time rests on the agents' own runs, not mine. The prompt-log hook recorded all four prompts with no errors.
+    
+    **What you need to do**, in order (all of it is in `queue/NEEDS-YOU.md`):
+    1. From `.worktrees/design`, run `vercel deploy --yes` to get the preview link. Then reply "approve design" or a list of changes.
+    2. Write "Our take" on the AI-check candidates in `reviews/ai-checks/`. There are 6 new ones from this round.
+    3. Redeploy the live site, which is still the Nov 28 build. If you approve the design first, I merge it and you only deploy once.
+    
+    **Next round:** the three checkers run their final re-check (T5.1 to T5.3). Then T5.4 writes the Gate 3 questions.
+- 14:41 round 2 started
+    The three checkers are still running. I'll pick up Step 5 (checking results and the T5.4 fix-loop decision) when they report back.
+    
+    You've hit your session limit · resets 5:30pm (America/Los_Angeles)
+- 14:45 usage limit, sleeping 167 min
+
+## Run started 2026-11-29 15:26
+- 15:26 round 1 started
+    I've got the current list. Waiting for the three checkers to report back before Step 5 (results and the T5.4 decision).
+    
+    The grader is done and scores the site at 90.0 of 100 on the 80% it can see. Still waiting on the number verifier and the claim checker.
+    
+    You've hit your session limit · resets 8:10pm (America/Los_Angeles)
+- 16:06 usage limit, sleeping 246 min
+
+## Run started 2026-11-29 20:32
+- 20:32 round 1 started
+- 21:26 round (orchestrator log). Inbox empty. Recovered the 15:26 round: T5.2 and T5.3 had finished before the 16:06 limit (reports written, progress files Status: done), so marked done without relaunch. T5.1 reset and relaunched as attempt 3 (number-verifier opus, resume from reviews/wave5/T5.1-r4.md). Queue updates from reviews/fix/scratch/orchestrator/round_20261129_2032_start.py and _end.py.
+  - T5.1: done. 3,591 numbers, 3,591 match, 0 mismatch, 0 untraceable. 621 of 621 citations match the manifest. 15 of 15 headline numbers match live sites. Findings F1 to F8 (D2 reach question, "matching" 13.7 vs 13.4, WAEMU CU date credited to BCEAO, s2-bready-topics sources, Sudan code 736 in SSA FDI, Ghana 2025 carry-forward, years missing in text, IMF SSA series label). 7 AI-check candidates. No changes outside reviews/ (git status before and after compared).
+  - T5.2: done. 130 claims, 127 supported, 2 wrong, 1 unsupported (LNG start credited to BCEAO RPM Mar 2026 and WB SEU Jun 2024, Mauritania ECOWAS withdrawal is in DESTA). 2 AI-check candidates.
+  - T5.3: done. 90.0 of 100 on the visible 80% (22 + 32 + 18 = 72 of 80). 2 AI-check candidates.
+  - T5.4: done. Fix round 3 of 3 used, claims target not met, so the loop stops: reviews/gate3-questions.md written (18 items), leftovers in queue/NEEDS-YOU.md. No new fix tasks until Cayden answers Gate 3.
+  - Validator 144/144. Next ready: G3-REVIEW, P2-BUILD, T6.1.

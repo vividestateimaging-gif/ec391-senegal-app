@@ -1,0 +1,9 @@
+# rta_waemu: data/raw/wto_docs/WTO_RTA_factual_presentation_WAEMU.pdf
+chars: 6411
+
+## 40% value added, Council of Ministers may change  (pattern: 40 per cent|40%|Council of Ministers)  matches: 3
+- ...F or industrial products manufactured in the Union from imported inputs, the originating status is acquired if the value of the imported product is less than 60% of the total raw material used in the production process and when the value added is at least 40% of the ex -factory price of the industrial product . T hese percentages may be modified by the Council of Ministers. The originating status is proved by a "certificate of or igin" issued by the competent authorities of the exporting country. Standards-... (pdf page 2)
+- .... 84 . W ithin international organizations, Member States of the Union are represented by the Commission. Institutional provisions Title II The Union comprises the following bodies : The Conference of Heads of State and Government (paragraph 1) ; t he Council of Ministers (paragraph 2) ; t he Commission (paragraph 3) ; a nd the Court of Justice and Court of Auditors (Section III) . A n Inter -Parliamentary Committee has also been established to foster dialogue and integration among Member States. Trade and tariff dat... (pdf page 3)
+
+## dates 10 Jan 1994, 1 Aug 1994, 1 Jan 2000  (pattern: 10 January 1994|1 August 1994|1 January 2000)  matches: 2
+- ...d Monetary Union (WAEMU) (Goods) Summary Fact Sheet Table 1: Background information Parties Republic of Benin, Burkina Faso, Republic of Côte d'Ivoire, Republic of Mali, Republic of Niger, Republic of Senegal and Togolese Republic Date of signature 10 January 1994 Date of entry into force 1 January 2000 Transition period for full implementation Not available Date of full implementation Not available Website addresses or points of contact WAEMU's official website: http://www.uemoa.int/index.htm List of related... (pdf page 1)

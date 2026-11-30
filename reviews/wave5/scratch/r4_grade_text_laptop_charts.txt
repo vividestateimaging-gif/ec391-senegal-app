@@ -1,0 +1,172 @@
+INDEX
+
+All charts
+
+Every chart file on the site, grouped by page. Each file passes the schema check before the site is built.
+
+1. Country profile
+Chart	Type	File
+Gross school enrollment by level, latest year	Bar	charts/s1-enrollment.json
+Senegal at a glance	Table	charts/s1-facts-table.json
+Why income per person barely grew: GDP vs population, 1960-2025	Line	charts/s1-growth-decomposition.json
+Human Development Index, 1990-2023	Line	charts/s1-hdi-trend.json
+Human development scorecard: Senegal vs Sub-Saharan Africa	Table	charts/s1-human-development-table.json
+Real income per person: Senegal vs West African peers, 1960-2025	Line	charts/s1-income-peers.json
+Senegal's real income per person, 1960-2025, with key events	Line	charts/s1-income-timeline.json
+Life expectancy at birth, 2000-2024	Line	charts/s1-life-expectancy.json
+Adult literacy rate, 2000-2024	Scatter	charts/s1-literacy.json
+Five development phases, 1960-2025	Table	charts/s1-phases-table.json
+11 dates that shaped Senegal's economy, 1960-2025	Table	charts/s1-timeline-events.json
+2. Macroeconomy, business climate and governance
+Chart	Type	File
+B-READY 2025: the three pillars of the business environment	Bar	charts/s2-bready-pillars.json
+B-READY 2025: Senegal's scores and ranks on every pillar and topic	Table	charts/s2-bready-topics.json
+Senegal's Corruption Perceptions Index score and ranks, 2012-2025	Table	charts/s2-cpi-ranks.json
+Corruption Perceptions Index score, 2012-2025	Line	charts/s2-cpi-trend.json
+Old context: Doing Business 2020 ranks and scores (data year 2019)	Table	charts/s2-doing-business.json
+Senegal's GDP in current US dollars and at purchasing power parity, 2005-2025	Line	charts/s2-gdp-levels.json
+GDP in current US dollars, Senegal and peers, 2005-2025	Line	charts/s2-gdp-peers.json
+GDP per person at purchasing power parity, 2005-2025	Line	charts/s2-gdp-per-capita-ppp.json
+GDP per person in current US dollars, 2005-2025	Line	charts/s2-gdp-per-capita-usd.json
+Inequality: Gini index, survey years	Line	charts/s2-gini.json
+Senegal on every governance, business and logistics index: global and Sub-Saharan Africa ranks	Table	charts/s2-index-ranks.json
+Logistics Performance Index 2018: overall score and its six components	Bar	charts/s2-lpi-components.json
+Senegal's Logistics Performance Index ranks, 2018	Table	charts/s2-lpi-ranks.json
+Logistics Performance Index overall score, 2007-2023 editions	Line	charts/s2-lpi-trend.json
+Senegal's size, income and growth: global and Sub-Saharan Africa ranks	Table	charts/s2-macro-ranks.json
+Share of people living on less than $2.15 a day (2017 PPP), survey years	Line	charts/s2-poverty-215.json
+Share of people living on less than $3.00 a day (2021 PPP), survey years	Line	charts/s2-poverty-300.json
+Real GDP growth, 2005-2025	Line	charts/s2-real-growth.json
+Worldwide Governance Indicators, six dimensions, 2025	Radar	charts/s2-wgi-radar.json
+Senegal's WGI ranks worldwide and in Sub-Saharan Africa, 2025	Table	charts/s2-wgi-ranks.json
+WGI Rule of Law score, 2005-2025	Line	charts/s2-wgi-rule-of-law.json
+3. Openness and trade patterns
+Chart	Type	File
+Gravity regression for Senegal's exports, 2003-2024	Table	charts/gravity-coefficients.json
+Distance elasticity of Senegal's exports, year by year, against the class benchmarks	Line	charts/gravity-distance-elasticity-by-year.json
+Senegal's exports fall with distance, 2024	Scatter	charts/gravity-distance-scatter.json
+Who buys more than gravity predicts? Senegal's 20 largest markets, 2020-2024	Bar	charts/gravity-partner-residuals.json
+How hard does distance bite? Senegal vs peers, 2003-2024	Bar	charts/gravity-peer-distance-elasticity.json
+Predicted vs observed exports by partner, 2024	Scatter	charts/gravity-predicted-vs-observed.json
+Three measures of Senegal's goods trade: BACI vs WDI, 2003 to 2024	Line	charts/s3-baci-vs-wdi.json
+Manufactures as a share of goods exports, Senegal vs peers, 2003 to 2024	Line	charts/s3-commodity-shift.json
+Twenty-year shift in Senegal's goods trade mix, 2003, 2013 and 2024	Table	charts/s3-composition-shift-table.json
+Does Senegal depend on one or two partners? Concentration measures, 2024	Table	charts/s3-concentration-table.json
+Current account balance, % of GDP, 2003 to 2023	Line	charts/s3-current-account.json
+Senegal's goods exports by destination bloc, 2003 to 2024	Stacked bar	charts/s3-export-destinations-blocs.json
+Where Senegal's exports go: top 10 destinations in 2024, share of goods exports	Bar	charts/s3-export-partners.json
+What Senegal exports: goods export shares by broad product group, 2003 to 2024	Stacked bar	charts/s3-export-structure.json
+Exports and imports of goods and services, % of GDP, 2003 to 2025	Line	charts/s3-exports-imports-gdp.json
+Fuels in Senegal's exports: BACI 2003 to 2024 and Senegal's own report to 2025	Line	charts/s3-fuel-export-share.json
+Senegal's reported fuel exports by product, 2023 to 2025 (Senegal's own Comtrade report)	Stacked bar	charts/s3-fuel-exports-comtrade.json
+Goods trade balance, % of GDP, Senegal vs peers, 2003 onward	Line	charts/s3-goods-balance-peers.json
+Senegal's goods trade: exports, imports and balance, 2003 to 2023	Line	charts/s3-goods-balance.json
+Where Senegal's imports come from: top 10 sources in 2024, share of goods imports	Bar	charts/s3-import-partners.json
+What Senegal imports: goods import shares by broad product group, 2003 to 2024	Stacked bar	charts/s3-import-structure.json
+Openness rank, 2024 (1 = most open)	Table	charts/s3-openness-rank.json
+Trade openness, (exports + imports) / GDP, 2003 to 2025	Line	charts/s3-openness.json
+Export partner concentration (HHI), Senegal vs peers, 2003 to 2024	Line	charts/s3-partner-hhi-exports.json
+Import partner concentration (HHI), Senegal vs peers, 2003 to 2024	Line	charts/s3-partner-hhi-imports.json
+Share of Senegal's goods exports going to its top 6 destinations of 2024, 2003 to 2024	Line	charts/s3-partner-shares.json
+Services trade balance, % of GDP, Senegal vs peers, 2003 onward	Line	charts/s3-services-balance-peers.json
+Senegal's services trade: exports, imports and balance, 2003 to 2023	Line	charts/s3-services-balance.json
+Services as a share of total exports of goods and services, 2003 onward	Line	charts/s3-services-share.json
+Export shares by broad group: BACI 2024 vs Senegal's own Comtrade report, 2024 and 2025	Bar	charts/s3-structure-2025-comtrade.json
+Senegal's top 10 export products (HS4), 2024, with their shares in 2003, 2013, 2024	Table	charts/s3-top-exports.json
+Senegal's top 10 import products (HS4), 2024, with their shares in 2003, 2013, 2024	Table	charts/s3-top-imports.json
+4. Specialization and comparative advantage
+Chart	Type	File
+Factor abundance, 2023: share of world factor supply over share of world GDP	Bar	charts/s4-abundance-ratios.json
+Capital deepening: capital per worker, index 2003 = 100	Line	charts/s4-capital-per-worker-trend.json
+Capital per worker, 2023: Senegal, peers, region and world	Bar	charts/s4-capital-per-worker.json
+What is inside Senegal's main RCA chapters, 2023	Table	charts/s4-chapter-detail.json
+Endowment scorecard: is Senegal labour-abundant, capital-abundant or resource-rich?	Table	charts/s4-endowments-table.json
+Fuels (HS 27) as a share of goods exports, 2003 to 2024	Line	charts/s4-fuel-share.json
+Testing the labour prediction: RCA in apparel and footwear beside each country's LPI rank, 2023	Bar	charts/s4-labour-rca-lpi.json
+RCA by broad product group, 2023	Bar	charts/s4-rca-broad-groups.json
+Oil in the denominator: Senegal's non-fuel RCA with and without HS 27, 2024	Bar	charts/s4-rca-fuels-effect.json
+Revealed comparative advantage by HS chapter, Senegal and peers	Heatmap	charts/s4-rca-heatmap.json
+Senegal's RCA by broad product group, 2003 to 2024	Line	charts/s4-rca-senegal-trend.json
+Where Senegal's comparative advantage moved, 2013 to 2023 (and 2024)	Table	charts/s4-rca-shift-table.json
+Natural resource rents, % of GDP, 2003 to 2021	Line	charts/s4-resource-rents.json
+Top five industries by RCA, Senegal and peers, 2023	Table	charts/s4-top5-peers.json
+Senegal's top five industries by RCA, 2024 (Problem Set 1 method)	Table	charts/s4-top5-rca.json
+5. Position in global value chains
+Chart	Type	File
+Is gold the export Eora misses? Eora export totals vs WDI and BACI gold exports, 2015	Table	charts/s5-eora-gap-check.json
+Backward vs forward participation, Senegal and peers, 2015 (UNCTAD-Eora)	Bar	charts/s5-eora-peers-split.json
+GVC participation of Senegal and its peers, 1990-2015 (UNCTAD-Eora, the only source with Ghana and Mali)	Line	charts/s5-eora-peers.json
+Data quality check: each GVC source's gross exports as a share of WDI exports of goods and services	Line	charts/s5-export-coverage.json
+Foreign value added as a share of gross exports, 1995-2022 (OECD TiVA)	Line	charts/s5-foreign-content-share.json
+Where Senegal's forward participation goes: foreign exporting industries that carry Senegalese value added, 2022 (OECD TiVA)	Table	charts/s5-forward-foreign-industries.json
+Upstream or downstream? World Bank forwardness index for Senegal and Côte d'Ivoire on two input-output tables	Line	charts/s5-forwardness-country.json
+Upstream or downstream by sector: World Bank forwardness index, Senegal, 2022 (OECD tables)	Bar	charts/s5-forwardness-sectors.json
+GVC participation, backward vs forward, Senegal and Côte d'Ivoire, 1995-2022 (OECD TiVA)	Line	charts/s5-participation-sen-civ.json
+GVC participation ranks, 2022 (OECD TiVA, 1 = highest)	Table	charts/s5-rank-table.json
+Export share and foreign content of Senegal's top 10 export industries, 2022 (OECD TiVA)	Bar	charts/s5-sectors-foreign-content.json
+Senegal's top 10 export industries and their foreign content, 2022 (OECD TiVA)	Table	charts/s5-sectors-table.json
+The sources disagree on Senegal's position: four readings in 2015 and the latest OECD-based readings	Table	charts/s5-sources-disagree.json
+GVC participation of the 8 Sub-Saharan economies in TiVA, 2022	Bar	charts/s5-ssa-participation.json
+Senegal's gross exports split into domestic and foreign value added, 1995-2022 (OECD TiVA)	Stacked bar	charts/s5-value-added-vs-gross.json
+Most GVC-integrated sectors of Senegal, 2022 (World Bank GVC database, OECD tables)	Table	charts/s5-wb-sectors-table.json
+6. Foreign direct investment
+Chart	Type	File
+Debt share of the inward FDI stock, 2003-2024	Line	charts/s6-debt-share-stock.json
+What foreign firms are looking for in Senegal	Table	charts/s6-fdi-motives.json
+Where FDI debt inflows went in 2024: intercompany loans by sector	Bar	charts/s6-flows-by-sector.json
+Greenfield against M&A, Senegal and peers, 2016-2025	Table	charts/s6-greenfield-ma-peers.json
+Greenfield projects and cross-border acquisitions in Senegal, 2003-2025	Bar	charts/s6-greenfield-ma.json
+Senegal's FDI inflows by instrument, 2003-2024	Stacked bar	charts/s6-inflows-by-instrument.json
+FDI inflows relative to GDP, 2003-2025 (2025 preliminary)	Line	charts/s6-inflows-gdp.json
+FDI inflows into Senegal, 2003-2025, million US dollars	Stacked bar	charts/s6-inflows-usd.json
+Inward FDI stock relative to GDP, 2003-2025 (2025 preliminary)	Line	charts/s6-inward-stock-gdp.json
+Senegal's FDI outflows relative to GDP, 2003-2025 (2025 preliminary)	Line	charts/s6-outflows-gdp.json
+Where Senegal invests abroad: Senegal's report (end-2022) and partners' reports (end-2024)	Bar	charts/s6-outward-destinations.json
+Senegal's outward FDI stock relative to GDP, 2003-2025 (2025 preliminary)	Line	charts/s6-outward-stock-gdp.json
+The rank rule: who is left out of the FDI ranks, and why	Table	charts/s6-rank-exclusions.json
+Senegal's FDI ranks, worldwide and in Sub-Saharan Africa	Table	charts/s6-rank-table.json
+Who holds FDI in Senegal: Senegal's report (end-2022) and partners' reports (end-2024)	Bar	charts/s6-stock-by-source.json
+The same stock seen from both sides, end-2022	Table	charts/s6-stock-source-mirror.json
+Senegal's inward FDI stock by investor economy, 2011-2022	Line	charts/s6-stock-source-trend.json
+WAEMU's inward FDI stock by sector, end-2021 to end-2023: the bloc, not Senegal	Stacked bar	charts/s6-waemu-stock-by-sector.json
+7. Trade policy and major agreements
+Chart	Type	File
+Senegal's trade agreements: partners, dates and scope	Table	charts/s7-agreements.json
+Do Senegal's biggest investors have a BIT? Top 10 sources of FDI stock, 2022	Table	charts/s7-bits-fdi-sources.json
+Senegal's bilateral investment treaties: 29 signed, 21 in force	Table	charts/s7-bits-table.json
+Bilateral investment treaties signed and in force, 1962 to 2026	Line	charts/s7-bits-timeline.json
+West African bloc membership and the common tariff, November 2026	Table	charts/s7-bloc-members.json
+Bound versus applied tariffs, Senegal and peers	Table	charts/s7-bound-applied.json
+Senegal's tariff by ECOWAS common external tariff band, 2025	Bar	charts/s7-cet-bands.json
+How far each bloc has integrated: the integration ladder	Table	charts/s7-integration-stages.json
+Other treaties with investment provisions: 15 listed by UNCTAD	Table	charts/s7-investment-provisions.json
+Duties Senegal's exports face in its top 5 markets for each product group	Table	charts/s7-market-access.json
+Non-tariff measures by type, Senegal and peers (latest UNCTAD inventory)	Bar	charts/s7-ntm-chapters.json
+How much trade non-tariff measures touch, Senegal and peers (latest UNCTAD inventory)	Bar	charts/s7-ntm-coverage.json
+Where Senegal's non-tariff measures bite: imports by sector, 2012	Bar	charts/s7-ntm-sectors.json
+Trade and investment restrictions and controversies, newest first	Table	charts/s7-restrictions.json
+Senegal's special economic zones and investment incentives, from export zones to the 2025 code	Table	charts/s7-sez-regime.json
+Average MFN applied tariff, Senegal and peers, 2025	Bar	charts/s7-tariff-peers.json
+Senegal's tariff ranks, worldwide and in Sub-Saharan Africa	Table	charts/s7-tariff-ranks.json
+Case study
+Chart	Type	File
+The current account swing: Senegal, 2010-2025, three sources and the World Bank's forecast to 2028	Line	charts/s9-current-account.json
+Oil arrived into a debt crisis: general government gross debt, 2010-2025, with the World Bank's line to 2028	Line	charts/s9-debt.json
+Oil arrives in the export mix: Senegal's goods exports by product, 2019-2025	Stacked bar	charts/s9-export-mix.json
+No windfall in the budget yet: revenue and the overall balance, Senegal, 2010-2025, World Bank line to 2028	Line	charts/s9-fiscal-balance.json
+Growth with and without oil: Senegal's real GDP growth, 2010-2025, and the World Bank's outlook to 2028	Line	charts/s9-growth-split.json
+The Dutch disease price channel: inflation gap with the euro area, 2010-2025	Bar	charts/s9-inflation-gap.json
+The ramp-up month by month: Senegal's oil and gas exports, Jan 2023 to Sep 2026 (ANSD)	Stacked bar	charts/s9-monthly-ramp.json
+Volumes, not just values: crude and LNG exports and crude imports by month, Jan 2023 to Sep 2026 (ANSD)	Line	charts/s9-monthly-tonnes.json
+Where the first crude went, 2024: crude oil and fish exports by destination (BACI)	Bar	charts/s9-oil-destinations.json
+The peg twist: Senegal's effective and bilateral real exchange rates, 2010-2025	Line	charts/s9-rer-under-peg.json
+Is anything moving out of farms and factories? Value added shares of GDP, Senegal, 2010-2025	Line	charts/s9-sector-shares.json
+From discovery to first oil and a debt crisis: the dated events behind the case study	Table	charts/s9-timeline.json
+Inflation across the CFA franc zone: WAEMU countries, 2023-2025 averages and September 2026	Bar	charts/s9-waemu-inflation.json
+What to watch: the indicators that would show Dutch disease, and where they stand	Table	charts/s9-what-to-watch.json
+
+Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.
+
+Every chart on this site is drawn from a chart file that our code built from raw data. Answers by question shows where each question from the course guidelines is answered. Methods lists every source. Prompt Log shows how we used AI. All charts lists every chart file.
+
+Data files last copied into the site on November 29, 2026.

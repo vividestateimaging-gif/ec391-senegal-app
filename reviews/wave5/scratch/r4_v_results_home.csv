@@ -1,0 +1,11 @@
+section,where,item,shown,derived,raw,status,note
+home,home s1-income-timeline,year of lowest real income per person,1994,1994,data/raw/wdi/NY.GDP.PCAP.KD/API_NY.GDP.PCAP.KD_DS2_en_csv_v2_4863.csv,match,
+home,home s1-income-timeline,2025 vs 1960 % above,37,37.4679,data/raw/wdi/NY.GDP.PCAP.KD/API_NY.GDP.PCAP.KD_DS2_en_csv_v2_4863.csv,match,
+home,home s1-income-timeline,first year of the unbroken run above 1960,2014,2014,data/raw/wdi/NY.GDP.PCAP.KD/API_NY.GDP.PCAP.KD_DS2_en_csv_v2_4863.csv,match,
+home,home country table,income group,Lower middle income,Lower middle income,data/raw/wdi/country_metadata.json,match,
+home,home country table,capital,Dakar,Dakar,data/raw/wdi/country_metadata.json,match,
+home,home country table,President Bassirou Diomaye Faye (World Bank overview),in source,not found,wb_senegal_country_overview.html,untraceable,
+home,home country table,westernmost point of Africa (World Bank),in source,found,wb_senegal_country_overview.html,match,"m section-xxlarge style default About about about horizontal About col-xs-12 col-sm-12 col-md-5 col-lg-5 Located in the westernmost part of the African continent, Senegal is bordered by Mauritania, Mali, Guinea, The Gambia, and Guinea-Bissau. With a t"
+home,home country table,constitution of January 2001 (WTO TPR 2017),in source,found,t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf,match,"ded by the authorities. [[page 12]] WT/TPR/S/362 • Senegal - 421 - 2 TRADE AND INVESTMENT REGIMES 2.1 Overview 2.1. The Constitution of the Republic of Senegal was adopted in January 2001, and a mended three times during the review period: in 2009, in 2012 and"
+home,home country table,President and a government led by a Prime Minister (WTO TPR 2017),in source,found,t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf,match,"sidential term of office. 2.2. Executive power is vested in the President of the Republic, and the Government, led by a Prime Minister. 2 The President of the Republic is elected by direct universal suffrage and by an absolute majority of votes cast. As "
+home,home country table,"French official, Wolof most spoken (World Bank)",in source,not found,wb_senegal_country_overview.html,untraceable,

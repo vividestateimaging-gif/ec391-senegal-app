@@ -1,0 +1,282 @@
+RUBRIC MAP
+
+Answers by question
+
+Every numbered question from the course guidelines, with the place on the site that answers it. Each row gives the lead chart's rank and takeaway and links to the charts for that question.
+
+1 Country profile
+2 Macro and governance
+3 Openness and trade
+4 Comparative advantage
+5 Value chains
+6 FDI
+7 Trade policy
+Case study
+1 Country profile
+1.1 Where is Senegal, who lives there and how is it governed?
+
+Takeaway. Senegal is a republic of 18.9 million people (2025) on the Atlantic at Africa's westernmost point, with Dakar as its capital and French as its official language. Its population is 5.7 times its 1960 size, and more than half of its people now live in towns and cities.
+
+Chart: Senegal at a glance
+1.2 How did the economy get here? Phases and structural breaks
+
+Takeaway. Real income per person in 2025 was only 37% above its 1960 level. It slid to a low in 1994, the year of the CFA franc devaluation, first got back above the 1960 level in 2010 and has stayed above it only since 2014.
+
+Charts: Senegal's real income per person, 1960-2025, with key eventsWhy income per person barely grew: GDP vs population, 1960-2025Five development phases, 1960-202511 dates that shaped Senegal's economy, 1960-2025Real income per person: Senegal vs West African peers, 1960-2025
+1.3 How healthy and educated are Senegalese compared with the region?
+
+Rank in 2023 on HDI: 169th of 193 worldwide and 27th of 48 in Sub-Saharan Africa.
+
+Takeaway. Senegal's HDI was 0.530 in 2023, below the Sub-Saharan average of 0.568. It ranks 169 of 193 worldwide and 27 of 48 in Sub-Saharan Africa (1 = highest).
+
+Charts: Human Development Index, 1990-2023Human development scorecard: Senegal vs Sub-Saharan AfricaLife expectancy at birth, 2000-2024Adult literacy rate, 2000-2024Gross school enrollment by level, latest year
+2 Macro and governance
+2.1 How big is the economy, how rich, and how fast does it grow?
+
+Takeaway. Senegal's GDP reached 37.0 billion US dollars in 2025, 3.4 times its 2005 level in current dollars. At purchasing power parity it was 103.4 billion international dollars, 2.8 times the dollar figure, because prices in Senegal are lower than in the United States.
+
+Charts: Senegal's GDP in current US dollars and at purchasing power parity, 2005-2025GDP in current US dollars, Senegal and peers, 2005-2025GDP per person in current US dollars, 2005-2025GDP per person at purchasing power parity, 2005-2025Real GDP growth, 2005-2025 and 1 more on the page
+2.2 How many people are poor, and how unequal is Senegal?
+
+Rank in 2021 on Poverty headcount at $3.00 a day (2021 PPP): 114th of 151 worldwide and 11th of 44 in Sub-Saharan Africa.
+
+Takeaway. At $3.00 a day (2021 PPP), 17.9% of Senegal's population was poor in 2021 (rank 114 of 151 worldwide and 11 of 44 in Sub-Saharan Africa, 1 = least poor), against 46.2% for Sub-Saharan Africa that year. The fall from 53.3% in 2011 to 19.1% in 2018 spans a change of survey, while on the same survey the rate went from 19.1% in 2018 to 17.9% in 2021.
+
+Charts: Share of people living on less than $3.00 a day (2021 PPP), survey yearsShare of people living on less than $2.15 a day (2017 PPP), survey yearsInequality: Gini index, survey years
+2.3 How good is the business climate?
+
+Takeaway. Senegal scores 67.4 on Regulatory Framework, 44.0 on Public Services and 56.7 on Operational Efficiency, above the Sub-Saharan average on all three. In Sub-Saharan Africa it ranks 5 of 27 on Regulatory Framework but 10 of 27 on Public Services, the pillar where it falls furthest below the average of all 100 economies.
+
+Charts: B-READY 2025: the three pillars of the business environmentB-READY 2025: Senegal's scores and ranks on every pillar and topicOld context: Doing Business 2020 ranks and scores (data year 2019)Senegal on every governance, business and logistics index: global and Sub-Saharan Africa ranks
+2.4 How well governed is Senegal? The six WGI dimensions
+
+Rank in 2025 on WGI Rule of Law: 119th of 215 worldwide and 10th of 48 in Sub-Saharan Africa.
+
+Takeaway. Senegal scores above the Sub-Saharan average on 6 of 6 dimensions in 2025, and above all three peers on Government Effectiveness and Control of Corruption. Its strongest regional ranks are Government Effectiveness and Control of Corruption (both 6 of 48) and its weakest is Political Stability (16 of 48).
+
+Charts: Worldwide Governance Indicators, six dimensions, 2025Senegal's WGI ranks worldwide and in Sub-Saharan Africa, 2025WGI Rule of Law score, 2005-2025Senegal on every governance, business and logistics index: global and Sub-Saharan Africa ranks
+2.5 How corrupt is Senegal perceived to be?
+
+Rank in 2025 on CPI: 65th of 182 worldwide and 6th of 48 in Sub-Saharan Africa.
+
+Takeaway. Senegal's CPI score rose from 36 in 2012 to 46 in 2025, above the Sub-Saharan average of 32. In 2025 it ranks 65 of 182 worldwide and 6 of 48 in Sub-Saharan Africa.
+
+Charts: Corruption Perceptions Index score, 2012-2025Senegal's Corruption Perceptions Index score and ranks, 2012-2025Senegal on every governance, business and logistics index: global and Sub-Saharan Africa ranks
+2.6 How good is Senegal's logistics?
+
+Rank in 2018 on Logistics Performance Index: 141st of 160 worldwide and 28th of 39 in Sub-Saharan Africa.
+
+Takeaway. In 2018 Senegal's LPI score was 2.25 out of 5, below the Sub-Saharan average of 2.45, ranking 141 of 160 worldwide and 28 of 39 in Sub-Saharan Africa. Its weakest components were tracking and tracing (150 of 160) and logistics competence (149 of 160).
+
+Charts: Logistics Performance Index 2018: overall score and its six componentsSenegal's Logistics Performance Index ranks, 2018Logistics Performance Index overall score, 2007-2023 editionsSenegal on every governance, business and logistics index: global and Sub-Saharan Africa ranks
+2.7 Every index at a glance: ranks and what they mean for trade and investment
+
+Takeaway. Senegal is in the top quarter of Sub-Saharan Africa (rank / N of 0.25 or less) on 7 of 12 current index measures, including 6 of 7 governance measures, but in the lower half on the Logistics Performance Index (28 of 39, 2018). For trade and investment, institutions are a regional strength and moving goods is the weak link.
+
+Charts: GDP per person in current US dollars, 2005-2025GDP per person at purchasing power parity, 2005-2025Senegal's size, income and growth: global and Sub-Saharan Africa ranksShare of people living on less than $3.00 a day (2021 PPP), survey yearsShare of people living on less than $2.15 a day (2017 PPP), survey years and 13 more on the page
+3 Openness and trade
+3.1 How open is Senegal?
+
+Rank in 2024 on Trade openness (X+M)/GDP, 1 = most open: 107th of 172 worldwide and 18th of 42 in Sub-Saharan Africa.
+
+Takeaway. Senegal's openness was 71.1% of GDP in 2025, up from 50.8% in 2003, and averaged 63.1% over 2011 to 2024, above the Sub-Saharan aggregate's 57.8%. Senegal ranks 107 of 172 economies worldwide and 18 of 42 in Sub-Saharan Africa on openness in 2024 (1 = most open).
+
+Charts: Trade openness, (exports + imports) / GDP, 2003 to 2025Openness rank, 2024 (1 = most open)Exports and imports of goods and services, % of GDP, 2003 to 2025
+3.2 Trade balance: goods and services, charted separately
+
+Takeaway. Senegal has run a goods deficit in every one of the 21 years shown. In 2023 goods exports were 5.5 billion dollars against imports of 10.8 billion, a gap of 5.3 billion or 17.3% of GDP. Exports grew 4.4 times since 2003 and imports 5.3 times.
+
+Charts: Exports and imports of goods and services, % of GDP, 2003 to 2025Senegal's goods trade: exports, imports and balance, 2003 to 2023Senegal's services trade: exports, imports and balance, 2003 to 2023Goods trade balance, % of GDP, Senegal vs peers, 2003 onwardServices trade balance, % of GDP, Senegal vs peers, 2003 onward and 2 more on the page
+3.3 What Senegal exports and imports
+
+Takeaway. Fuels and mining rose from 13.0% of goods exports in 2003 to 53.6% in 2024, with fuels alone (HS 27) going from 8.2% to 31.0%. Chemicals (led by inorganic and organic chemicals) fell from 21.4% to 9.4%, and fish from 25.8% to 6.2%.
+
+Charts: What Senegal exports: goods export shares by broad product group, 2003 to 2024Senegal's top 10 export products (HS4), 2024, with their shares in 2003, 2013, 2024What Senegal imports: goods import shares by broad product group, 2003 to 2024Senegal's top 10 import products (HS4), 2024, with their shares in 2003, 2013, 2024Twenty-year shift in Senegal's goods trade mix, 2003, 2013 and 2024 and 3 more on the page
+3.4 Who Senegal trades with
+
+Takeaway. The top 10 destinations took 73.3% of Senegal's goods exports in 2024. Mali led with 19.2% (vs 15.0% in 2013), then China with 15.0% (vs 1.4%).
+
+Charts: Where Senegal's exports go: top 10 destinations in 2024, share of goods exportsWhere Senegal's imports come from: top 10 sources in 2024, share of goods importsShare of Senegal's goods exports going to its top 6 destinations of 2024, 2003 to 2024Senegal's goods exports by destination bloc, 2003 to 2024Three measures of Senegal's goods trade: BACI vs WDI, 2003 to 2024
+3.5 Does Senegal depend on one or two partners?
+
+Rank in 2024 on Export partner HHI, 1 = most diversified: 62nd of 208 worldwide and 8th of 48 in Sub-Saharan Africa.
+
+Takeaway. Senegal's export HHI was 0.087 in 2024, equal to about 11.5 equal-sized partners, with the top destination at 19.2% and the top two at 34.2%. Senegal's export concentration ranks 62 of 208 economies worldwide and 8 of 48 in Sub-Saharan Africa (1 = most diversified).
+
+Charts: Share of Senegal's goods exports going to its top 6 destinations of 2024, 2003 to 2024Export partner concentration (HHI), Senegal vs peers, 2003 to 2024Import partner concentration (HHI), Senegal vs peers, 2003 to 2024Does Senegal depend on one or two partners? Concentration measures, 2024
+3.6 Twenty years: toward commodities, manufacturing or services?
+
+Takeaway. Exports moved toward commodities: fuels plus other mining went from 13.0% of goods exports in 2003 to 53.6% in 2024, while Chemicals plus Manufacturing went from 41.1% to 22.3%. The import mix barely changed.
+
+Charts: What Senegal exports: goods export shares by broad product group, 2003 to 2024Twenty-year shift in Senegal's goods trade mix, 2003, 2013 and 2024Manufactures as a share of goods exports, Senegal vs peers, 2003 to 2024Services as a share of total exports of goods and services, 2003 onwardFuels in Senegal's exports: BACI 2003 to 2024 and Senegal's own report to 2025 and 2 more on the page
+3.7 Does Senegal's trade follow gravity?
+
+Takeaway. Senegal's exports follow gravity: a partner with 10% more GDP buys 8.2% more and a partner 10% farther away buys 10.5% less (distance elasticity -1.17 in the full OLS, -0.61 in PPML, which keeps the zero flows and weights big flows more). The OLS distance effect is between Ramondo's two world-sample estimates (-1.12 for 2000 and -1.46 for 2024, class slide 8) and about 2.5 times Feyrer's Suez sea-distance estimate of -0.46 (slide 27), and sharing a border or WAEMU membership raises exports several times over in both estimators (9 and 5 times in OLS, 12 and 5 times in PPML).
+
+Charts: Gravity regression for Senegal's exports, 2003-2024Predicted vs observed exports by partner, 2024Senegal's exports fall with distance, 2024Distance elasticity of Senegal's exports, year by year, against the class benchmarksWho buys more than gravity predicts? Senegal's 20 largest markets, 2020-2024 and 1 more on the page
+4 Comparative advantage
+4.1 Where does Senegal have a comparative advantage, compared with its peers?
+
+Takeaway. Senegal's biggest export chapters with RCA above 1 in 2023 are HS 27 Mineral fuels and oils (RCA 1.3, 19% of exports), HS 71 Gold, precious stones (RCA 4.3, 18% of exports), HS 03 Fish and seafood (RCA 14.9, 9% of exports), HS 28 Inorganic chemicals (phosphoric acid) (RCA 9.8, 8% of exports). Its peers are far more concentrated: Côte d'Ivoire in HS 18 Cocoa (RCA 109, 29% of exports), Ghana in HS 18 Cocoa (RCA 28, 8% of exports), Mali in HS 71 Gold, precious stones (RCA 21, 87% of exports). None of the four has an advantage in machinery, electrical equipment or vehicles (HS 84, 85, 87).
+
+Charts: Revealed comparative advantage by HS chapter, Senegal and peersRCA by broad product group, 2023Senegal's top five industries by RCA, 2024 (Problem Set 1 method)What is inside Senegal's main RCA chapters, 2023Top five industries by RCA, Senegal and peers, 2023 and 1 more on the page
+4.2 Has comparative advantage shifted over the past decade?
+
+Takeaway. Between 2013 and 2023 Senegal's advantage rose in Fuels and mining, Chemicals and fell in Agriculture and food, Fish, Manufacturing. Manufacturing stayed far below 1 throughout (RCA 0.23 in 2023).
+
+Charts: Revealed comparative advantage by HS chapter, Senegal and peersSenegal's top five industries by RCA, 2024 (Problem Set 1 method)Senegal's RCA by broad product group, 2003 to 2024Where Senegal's comparative advantage moved, 2013 to 2023 (and 2024)Oil in the denominator: Senegal's non-fuel RCA with and without HS 27, 2024 and 2 more on the page
+4.3 Labour-abundant, capital-abundant or resource-rich?
+
+Rank in 2023 on capital per worker (PWT 11.0, 1 = most capital per worker): 145th of 173 worldwide and 21st of 45 in Sub-Saharan Africa.
+
+Takeaway. Senegal's 39,760 US$ of capital per worker is 0.20 times the world median and 1.13 times the Sub-Saharan median. It ranks 145 of 173 economies worldwide and 21 of 45 in Sub-Saharan Africa, close to Côte d'Ivoire and below Ghana, well above Mali.
+
+Charts: Capital per worker, 2023: Senegal, peers, region and worldCapital deepening: capital per worker, index 2003 = 100Factor abundance, 2023: share of world factor supply over share of world GDPNatural resource rents, % of GDP, 2003 to 2021Fuels (HS 27) as a share of goods exports, 2003 to 2024 and 1 more on the page
+4.4 Does Senegal's RCA match the Heckscher-Ohlin prediction?
+
+Rank in 2023 on RCA in apparel and footwear, HS 61, 62 and 64 combined (1 = highest): 121st of 208 worldwide and 16th of 48 in Sub-Saharan Africa.
+
+Takeaway. All six are labour-abundant by her measure (labour ratio 1.9 to 5.4), yet combined RCA in apparel and footwear in 2023 runs from 0.00793 (Mali) to 32.51 (Bangladesh), with Senegal at 0.0924. Senegal also has the worst LPI rank of the six (141 of 160, 1 = best), which is consistent with trade costs holding back labour-intensive exports, but Côte d'Ivoire ranks 50 of 160 with an RCA of 0.11, so logistics cannot be the whole story and this chart does not prove the link.
+
+Charts: What is inside Senegal's main RCA chapters, 2023Factor abundance, 2023: share of world factor supply over share of world GDPEndowment scorecard: is Senegal labour-abundant, capital-abundant or resource-rich?Testing the labour prediction: RCA in apparel and footwear beside each country's LPI rank, 2023
+4.5 What do Senegal's exporters look like?
+
+No chart for this question. The answer is in the page text.
+
+5 Value chains
+5.1 How much of Senegal's exports is foreign value added?
+
+Takeaway. In 2022 Senegal exported USD 6,593 million gross, but only USD 4,813 million (73.0%) was value created in Senegal. The other 27.0% (USD 1,780 million) was foreign value added, imported inputs re-exported inside Senegal's products. Gross exports grew 6.4 times since 1995 and the foreign share moved from 23.4% to 27.0%.
+
+Charts: Senegal's gross exports split into domestic and foreign value added, 1995-2022 (OECD TiVA)Foreign value added as a share of gross exports, 1995-2022 (OECD TiVA)Export share and foreign content of Senegal's top 10 export industries, 2022 (OECD TiVA)GVC participation ranks, 2022 (OECD TiVA, 1 = highest)Senegal's top 10 export industries and their foreign content, 2022 (OECD TiVA)
+5.2 How much does Senegal take part in global value chains?
+
+Takeaway. In 2022 Senegal's backward participation was 27.0% of gross exports and its forward participation 18.5%, so total GVC participation was 45.5% (from 36.0% in 1995). Backward exceeds forward in 28 of 28 years, which points downstream in the OECD data, while Côte d'Ivoire has backward above forward in 14 of 28 years.
+
+Charts: GVC participation, backward vs forward, Senegal and Côte d'Ivoire, 1995-2022 (OECD TiVA)GVC participation ranks, 2022 (OECD TiVA, 1 = highest)GVC participation of the 8 Sub-Saharan economies in TiVA, 2022GVC participation of Senegal and its peers, 1990-2015 (UNCTAD-Eora, the only source with Ghana and Mali)Backward vs forward participation, Senegal and peers, 2015 (UNCTAD-Eora) and 2 more on the page
+5.3 Is Senegal upstream or downstream?
+
+Rank in 2022 on World Bank forwardness, OECD tables (1 = most upstream): 47th of 80 worldwide and 8th of 8 in Sub-Saharan Africa.
+
+Takeaway. On the OECD tables Senegal's forwardness is negative in 28 of 28 years (-0.15 in 2022), so it leans downstream, processing imported inputs. On the Eora tables it is positive in 26 of 26 years (0.46 in 2015), which would say upstream. In the overlap year 2015 the two readings are -0.12 and 0.46. We follow the OECD reading, our main source: downstream-leaning, ranked 47 of 80 economies worldwide and 8 of 8 Sub-Saharan economies on forwardness in 2022 (1 = most upstream). Côte d'Ivoire is at 0.22 on the OECD tables.
+
+Charts: GVC participation, backward vs forward, Senegal and Côte d'Ivoire, 1995-2022 (OECD TiVA)Upstream or downstream? World Bank forwardness index for Senegal and Côte d'Ivoire on two input-output tablesThe sources disagree on Senegal's position: four readings in 2015 and the latest OECD-based readingsWhere Senegal's forward participation goes: foreign exporting industries that carry Senegalese value added, 2022 (OECD TiVA)Most GVC-integrated sectors of Senegal, 2022 (World Bank GVC database, OECD tables) and 1 more on the page
+5.4 Which sectors are most tied into value chains?
+
+Takeaway. By value, Senegal's most GVC-integrated sectors in 2022 are manufacture of coke and refined petroleum products (USD 430 million of GVC-related trade, 62.7% of its exports), manufacture of chemicals and chemical products (USD 366 million, 39.4%) and manufacture of food products, beverages and tobacco products (USD 266 million, 24.9%), together 45.8% of Senegal's GVC-related trade. As a share of the sector's own exports the most integrated are mining of metal ores (68.4%) and manufacture of coke and refined petroleum products (62.7%). Economy-wide, 37.2% of exports are GVC-related.
+
+Charts: Export share and foreign content of Senegal's top 10 export industries, 2022 (OECD TiVA)Most GVC-integrated sectors of Senegal, 2022 (World Bank GVC database, OECD tables)Upstream or downstream by sector: World Bank forwardness index, Senegal, 2022 (OECD tables)Senegal's top 10 export industries and their foreign content, 2022 (OECD TiVA)
+6 FDI
+6.1 FDI inflows relative to GDP, over 20 years
+
+Rank in 2024 on FDI inflows, % of GDP (1 = highest): 8th of 144 worldwide and 4th of 40 in Sub-Saharan Africa.
+
+Takeaway. FDI inflows into Senegal averaged 1.6% of GDP in 2003-2014, then rose to a peak of 15.6% in 2023 and fell to 10.3% in 2024. Over 2015-2024 they averaged 6.9% of GDP, against 1.9% for Sub-Saharan Africa, and in 2024 Senegal ranked 8 of 144 worldwide and 4 of 40 in Sub-Saharan Africa.
+
+Charts: FDI inflows relative to GDP, 2003-2025 (2025 preliminary)FDI inflows into Senegal, 2003-2025, million US dollarsSenegal's FDI inflows by instrument, 2003-2024Senegal's FDI ranks, worldwide and in Sub-Saharan AfricaThe rank rule: who is left out of the FDI ranks, and why
+6.2 Who owns the FDI in Senegal?
+
+Rank in 2024 on Inward FDI stock, % of GDP (1 = highest): 35th of 144 worldwide and 10th of 41 in Sub-Saharan Africa.
+
+Takeaway. The stock of foreign direct investment in Senegal reached 64.1% of GDP at the end of 2024, up from 19.3% in 2015, and ranks 35 of 144 worldwide and 10 of 41 in Sub-Saharan Africa. Sub-Saharan Africa's was 37.9%.
+
+Charts: Inward FDI stock relative to GDP, 2003-2025 (2025 preliminary)Who holds FDI in Senegal: Senegal's report (end-2022) and partners' reports (end-2024)Senegal's inward FDI stock by investor economy, 2011-2022The same stock seen from both sides, end-2022Senegal's FDI ranks, worldwide and in Sub-Saharan Africa
+6.3 FDI by sector
+
+Takeaway. In 2024, hydrocarbons (24.0%) and telecoms (20.9%) took the largest shares of FDI debt inflows, the loans foreign parent companies made to their Senegalese affiliates. Extractives (hydrocarbons and mining) took 41.6% and sectors that sell to Senegal's own market (telecoms, construction and energy) 37.8%.
+
+Charts: Where FDI debt inflows went in 2024: intercompany loans by sectorWAEMU's inward FDI stock by sector, end-2021 to end-2023: the bloc, not SenegalWhat foreign firms are looking for in Senegal
+6.4 Greenfield or acquisitions?
+
+Takeaway. Foreign firms enter Senegal mainly by building new operations: over 2016-2025, 134 announced greenfield projects worth 9.5 billion US dollars against 17 net acquisitions worth 0.6 billion. The largest greenfield year was 2019 (2,112 million).
+
+Charts: Greenfield projects and cross-border acquisitions in Senegal, 2003-2025Greenfield against M&A, Senegal and peers, 2016-2025Senegal's FDI ranks, worldwide and in Sub-Saharan Africa
+6.5 What are foreign firms looking for?
+
+Takeaway. Foreign firms in Senegal are mainly resource-seeking, with a market-seeking second leg: extractives took 41.6% of 2024 FDI debt inflows and the oil and gas build-up was financed by parent-company loans, while telecoms, construction and energy, which sell to Senegal's own market, took 37.8%. Nothing in the data shows the export-platform FDI of the Costa Rica and Intel case.
+
+Charts: Senegal's FDI inflows by instrument, 2003-2024Senegal's inward FDI stock by investor economy, 2011-2022Where FDI debt inflows went in 2024: intercompany loans by sectorWAEMU's inward FDI stock by sector, end-2021 to end-2023: the bloc, not SenegalWhat foreign firms are looking for in Senegal and 1 more on the page
+6.6 Does Senegal invest abroad? Where, and in which sectors?
+
+Takeaway. Senegal's outward FDI is mostly regional: in its own 2022 report, 80% is in Sub-Saharan Africa and 61% in WAEMU or ECOWAS countries, led by Burkina Faso, the Seychelles and Cabo Verde. Partners' reports for 2024 put France, Mali and Guinea first, and of these only France is missing from Senegal's own report. No source says which sectors the money goes to.
+
+Charts: Where Senegal invests abroad: Senegal's report (end-2022) and partners' reports (end-2024)Senegal's outward FDI stock relative to GDP, 2003-2025 (2025 preliminary)
+6.7 Outward FDI relative to GDP
+
+Rank in 2024 on Outward FDI stock, % of GDP (1 = highest): 86th of 129 worldwide and 12th of 32 in Sub-Saharan Africa.
+
+Takeaway. Senegal does invest abroad, but little: its outward FDI stock was 3.5% of GDP at the end of 2024 (1,110.9 million US dollars), against an inward stock of 64.1%. It ranks 86 of 129 worldwide and 12 of 32 in Sub-Saharan Africa.
+
+Charts: Senegal's outward FDI stock relative to GDP, 2003-2025 (2025 preliminary)Senegal's FDI outflows relative to GDP, 2003-2025 (2025 preliminary)Senegal's FDI ranks, worldwide and in Sub-Saharan Africa
+7 Trade policy
+7.1 Is Senegal in the WTO, and how high are its tariffs?
+
+Rank in 2025 on MFN applied simple average tariff, all products (1 = lowest): 95th of 132 worldwide and 10th of 36 in Sub-Saharan Africa.
+
+Takeaway. Senegal's 12.0% average tariff ranks 95 of 132 worldwide and 10 of 36 in Sub-Saharan Africa (1 = lowest), a rank it shares with 14 other economies that apply the same rate. It is above the global median of 7.7% and equal to the Sub-Saharan median. Weighted by what it imports, its tariff is 9.2%, below the regional median of 10.2% (11 of 30 in the region).
+
+Charts: Senegal's tariff ranks, worldwide and in Sub-Saharan AfricaSenegal's tariff by ECOWAS common external tariff band, 2025Bound versus applied tariffs, Senegal and peersAverage MFN applied tariff, Senegal and peers, 2025Duties Senegal's exports face in its top 5 markets for each product group
+7.2 Which trade agreements does Senegal have?
+
+Takeaway. Senegal is a party to 3 agreements in force: WAEMU and ECOWAS, both customs unions covering goods, and the AfCFTA, the only one whose text also covers services and investment (DESTA depth 5 of 7, against 3 for WAEMU and 2 for ECOWAS). So far it trades under the two West African ones, but not yet under the AfCFTA 
+(
+pending clearance
+)
+. It has no reciprocal deal with the EU or the US and relies on one-way preferences instead, because the West Africa EPA is not in force.
+
+Charts: Senegal's trade agreements: partners, dates and scopeDuties Senegal's exports face in its top 5 markets for each product group
+7.3 Which regional blocs, and how far have they integrated?
+
+Takeaway. WAEMU is Senegal's deepest bloc. Its 8 members have been a customs union since 1 January 2000 and share one currency, the CFA franc, fixed to the euro since 1 January 1999. So Senegal sets neither its own tariff nor its own exchange rate. ECOWAS, with 12 members since 29 January 2025, is a customs union with the same tariff but no common currency. The AfCFTA, in force since 30 May 2019 with 54 signatories, is only a free trade area, which Senegal has ratified but does not yet trade under 
+(
+pending clearance
+)
+.
+
+Charts: Senegal's tariff by ECOWAS common external tariff band, 2025How far each bloc has integrated: the integration ladderWest African bloc membership and the common tariff, November 2026
+7.4 What non-tariff measures does Senegal use?
+
+Takeaway. In 2012 the largest group of Senegal's recorded non-tariff measures was food-safety (SPS) rules, 50% of 2,575 records, against 4% for product standards (TBT) and only 21 records (0.8%) of licences, quotas or bans. The data are old, so they show the type of measure Senegal relies on, not today's count.
+
+Charts: Non-tariff measures by type, Senegal and peers (latest UNCTAD inventory)How much trade non-tariff measures touch, Senegal and peers (latest UNCTAD inventory)Where Senegal's non-tariff measures bite: imports by sector, 2012
+7.5 How many investment treaties does Senegal have, and with whom?
+
+Takeaway. Senegal has 21 BITs in force out of 29 signed. 10 of the 21 in force are with countries in the World Bank's Europe and Central Asia region, 11 were signed in 1997 or earlier, and Senegal has not signed a new BIT since 2015 (United Arab Emirates, not in force).
+
+Charts: Senegal's bilateral investment treaties: 29 signed, 21 in forceBilateral investment treaties signed and in force, 1962 to 2026Do Senegal's biggest investors have a BIT? Top 10 sources of FDI stock, 2022Other treaties with investment provisions: 15 listed by UNCTAD
+7.6 Do special economic zones draw foreign investment?
+
+Takeaway. Senegal has offered export zones since the 1970s and replaced its one-zone 2007 scheme with a broader zone law in January 2017 (a 15% corporate tax and duty-free inputs for up to 25 years). No approved source counts the firms in the zones or measures their FDI. In 2024, hydrocarbons, mining, construction and energy, none of them on the zone law's target list, took 58.4% of FDI debt inflows (intercompany loans) and industry 13.1%, so the zones cannot have taken most of these loans.
+
+Charts: Do Senegal's biggest investors have a BIT? Top 10 sources of FDI stock, 2022Senegal's special economic zones and investment incentives, from export zones to the 2025 code
+7.7 What are the recent restrictions and controversies?
+
+Takeaway. A common thread is keeping raw materials at home for local processing: a groundnut export duty since January 2017 and a seed export restriction in Q4 2024, a scrap metal export ban since May 2013, and phosphate royalties that favour processed acid. The newest controversies are a 2025 investor-state case and the exit of Mali, its biggest regional market, from ECOWAS. On imports, the oldest sore points are tariffs above Senegal's WTO ceiling and a poultry ban that the US now calls unjustified 
+(
+pending clearance
+)
+.
+
+Chart: Trade and investment restrictions and controversies, newest first
+Case study
+9.1 The episode: a new oil exporter with a fixed exchange rate, in the middle of a debt crisis
+
+Takeaway. Ten years passed between the 2014 discovery and first oil on 11 June 2024, and the money arrived into a hidden-debt crisis that surfaced in 2025. The policy response to the Dutch disease risk was written before production: a local content law in 2019 and a revenue law with a stabilization fund and an intergenerational fund in 2022.
+
+Charts: From discovery to first oil and a debt crisis: the dated events behind the case studyOil arrives in the export mix: Senegal's goods exports by product, 2019-2025Where the first crude went, 2024: crude oil and fish exports by destination (BACI)The ramp-up month by month: Senegal's oil and gas exports, Jan 2023 to Sep 2026 (ANSD)Oil arrived into a debt crisis: general government gross debt, 2010-2025, with the World Bank's line to 2028 and 1 more on the page
+9.2 What our data show, argued with our own numbers
+
+Rank in 2025 on Real effective exchange rate change 2022-2025, IMF Africa REO (1 = smallest real appreciation, Sub-Saharan Africa only): 25th of 42 in Sub-Saharan Africa. No worldwide rank is available for this measure.
+
+Takeaway. A real appreciation did happen: the IMF real effective rate rose 8.2% from 2022 to 2025. But the nominal effective rate rose more (13.3%), and against the euro area, where the peg shuts the nominal channel, Senegal got slightly cheaper (-2.4%). The appreciation came through the euro and partner currencies, not through Senegalese prices.
+
+Charts: Oil arrives in the export mix: Senegal's goods exports by product, 2019-2025Where the first crude went, 2024: crude oil and fish exports by destination (BACI)The ramp-up month by month: Senegal's oil and gas exports, Jan 2023 to Sep 2026 (ANSD)Volumes, not just values: crude and LNG exports and crude imports by month, Jan 2023 to Sep 2026 (ANSD)The peg twist: Senegal's effective and bilateral real exchange rates, 2010-2025 and 8 more on the page
+Also on this site
+Methods: every source, every formula and how ranks are counted.
+Prompt Log: our prompts and how we checked AI output.
+
+Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.
+
+Every chart on this site is drawn from a chart file that our code built from raw data. Answers by question shows where each question from the course guidelines is answered. Methods lists every source. Prompt Log shows how we used AI. All charts lists every chart file.
+
+Data files last copied into the site on November 29, 2026.

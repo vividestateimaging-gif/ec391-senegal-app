@@ -1,0 +1,17 @@
+section,where,item,shown,derived,raw,status,note
+web,home/s1,population 2025 (SP.POP.TOTL) [web 2026-11-29],18.9 m,"18,931,966","api.worldbank.org (lastupdated 2026-11-11, after our 2026-11-07 download)",match,
+web,home/s2,"GDP 2025 / 2024, current US$ (NY.GDP.MKTP.CD) [web 2026-11-29]",37.0 / 32.2 bn,37.0065 / 32.1700 bn,"api.worldbank.org (lastupdated 2026-11-11, after our 2026-11-07 download)",match,
+web,home/s2,GDP per person 2025 (NY.GDP.PCAP.CD) [web 2026-11-29],"1,955","1,954.71","api.worldbank.org (lastupdated 2026-11-11, after our 2026-11-07 download)",match,
+web,home/s2,GDP per person PPP 2025 / 2024 (NY.GDP.PCAP.PP.CD) [web 2026-11-29],"5,463 / 5,097","5,463.22 / 5,097.24","api.worldbank.org (lastupdated 2026-11-11, after our 2026-11-07 download)",match,
+web,home/s3,trade openness 2025 (NE.TRD.GNFS.ZS) [web 2026-11-29],71.1,71.07,"api.worldbank.org (lastupdated 2026-11-11, after our 2026-11-07 download)",match,
+web,home/s6,"FDI net inflows 2023 / 2024 / 2025, US$ m (BX.KLT.DINV.CD.WD) [web 2026-11-29]","4,790.0 / 3,318.7 / 36.6","4,790.0 / 3,318.7 / 36.6","api.worldbank.org (lastupdated 2026-11-11, after our 2026-11-07 download)",match,
+web,home/s2,"LPI overall 2018, latest for Senegal (LP.LPI.OVRL.XQ) [web 2026-11-29]","2.25, no later value","2.25, no value 2019-2024","api.worldbank.org (lastupdated 2026-11-11, after our 2026-11-07 download)",match,
+web,home/s9,IMF WEO general government debt 2019 / 2023 / 2024 / 2025 [web 2026-11-29],79.5 / 120.6 / 136.1 / 127.7,79.5 / 120.6 / 136.1 / 127.7,imf.org/external/datamapper/api/v1 (WEO Oct 2026),match,
+web,home/s9,IMF WEO current account 2023 / 2024 / 2025 [web 2026-11-29],-19.8 / -11.5 / -1.2,-19.8 / -11.5 / -1.2,imf.org/external/datamapper/api/v1 (WEO Oct 2026),match,
+web,home/s9,IMF WEO inflation 2024 / 2025 [web 2026-11-29],0.8 / 1.4,0.8 / 1.4,imf.org/external/datamapper/api/v1 (WEO Oct 2026),match,
+web,s9,"IMF WEO real GDP growth 2024 / 2025, nothing after 2025 [web 2026-11-29]",6.5 / 6.7,"6.5 / 6.7, series ends 2025",imf.org/external/datamapper/api/v1 (WEO Oct 2026),match,
+web,s9-debt,IMF code SSA = 'Sub-Saharan Africa' (groups); SSQ = 'Sub-Saharan Africa (Region)' (regions) [web 2026-11-29],IMF aggregate,SSA is an IMF analytical group,imf.org datamapper api v1/groups and v1/regions,match,
+web,home/s2,TI CPI 2025 score and rank [web 2026-11-29],"46, 65 of 182","46, 65 of 182",transparency.org/en/countries/senegal,match,
+web,home/s7,WTO tariff profile of Senegal (SN_e.pdf) unchanged since download [web 2026-11-29],same file,SHA-256 0a35c066... identical,wto.org tariff_profiles/SN_e.pdf,match,
+web,s9-waemu-inflation,BCEAO bulletin September 2026 unchanged since download [web 2026-11-29],same file,SHA-256 fa936919... identical,bceao.int bulletin Sept 2026,match,
+web,s9-monthly-ramp/tonnes,ANSD BMSCE September 2026 [web 2026-11-29],same file,not checked: TLS certificate error on ansd.sn,ansd.sn,untraceable,Could not verify online; raw file checked internally (150/150 sampled values)

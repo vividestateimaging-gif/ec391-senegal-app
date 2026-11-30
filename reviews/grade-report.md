@@ -1,194 +1,139 @@
-# Grade report: EC391 Senegal Country App, graded as Professor Ramondo would
+# Grade report: the Senegal Country App graded as Professor Ramondo would (T5.3, round 4)
 
-Task T5.3, round 3 (r3). Written 29 November 2026 by the ramondo-grader checker, which started fresh with no build history.
+Written Nov 29 2026, 16:15, from a fresh start. What was graded: the local build in `app/dist/`, identical to the live site deployed at 15:30 today (all 144 chart files and all ten content files hash-match the repo). Her rubric and guidelines: `GUIDELINES_country_app_F26_v2.pdf` (Oct 15), read in full. Weights: data quality 25, depth of trade and FDI analysis 35, case study and country generalities 20. Group management (20) is a confidential survey and is not graded here.
 
-**What was graded.** The local build in `app/dist/` (built 29 November 2026 11:36 UTC), served on 127.0.0.1:4199 by `reviews/wave5/scratch/r3_shots.mjs` and its resumable twin `r3_shots2.mjs` (the first job was cut off by a usage limit after the All charts page, so the second job re-ran all 12 routes and saved the DOM report after every page) and opened in Google Chrome through `playwright-core` at laptop (1440 x 900) and phone (390 x 844) sizes. Screenshots: `reviews/wave5/screens/r3_*.png` (the Prompt Log sections she will read, AI checks, other tools and how we check AI output, were shot separately by `r3_shot_aichecks.mjs`). Every one of the 144 chart files was audited by `reviews/wave5/scratch/r3_chart_audit.mjs` (output `r3_chart_audit.md`), and every page text in `content/*.md` was read against those files. Her guidelines PDF (`GUIDELINES_country_app_F26_v2.pdf`) was read through a text extraction (`r3_guidelines_text.txt`), and every requirement in it matches a row of `RUBRIC-CHECKLIST.md`. The live Vercel URL was not judged, as instructed.
-
-**Rendering check** (DOM report `reviews/wave5/scratch/r3_dom_report.json`, summary `r3_dom_summary.md`, 24 passes: 12 routes at two sizes). All 12 routes load at both sizes. 149 chart cards across the nine content pages (144 chart files, the home page repeats five), every one in the ready state, 0 in an error state at either size, and every rendered card carries its takeaway, units line, footnote and at least one source link. Every section page has a From class box with 3 to 7 items (the trade page has two, one for the gravity block). Home, Methods, Prompt Log and All charts have none, which is right. The All charts route is an index table of all 144 files grouped by page, with type and file name, readable on the phone. Em dashes and semicolons: 0 on every route. Internal task ids: none in page or chart text. They appear only inside the verbatim prompts on the Prompt Log page (T1.1, T2.3 and so on), which a raw log cannot avoid. Two things a reader will notice: the WGI radar (`s2-wgi-radar`) shows no axis titles on screen because it is a polar chart (dimension names around the rim, a 0 to 100 scale, and the units line under it), and the phrase "pending clearance" appears 36 times in the body of the trade policy page and 10 times on the trade page. One browser console warning (series labels on `gravity-peer-distance-elasticity`, a bar chart) is not visible to her.
-
----
+How it was graded: every page opened in Google Chrome at laptop (1440x900) and phone (390x844) size, screenshots in `reviews/wave5/screens/r4_grade_*`, the rendered text of every chart card dumped and checked (`reviews/wave5/scratch/r4_grade_dom_check.md`), every chart file audited against her figure rules (`reviews/wave5/scratch/r4_grade_chart_audit.md`), and all page text read in full.
 
 ## 1. Score on the visible 80%
 
-| Criterion | Weight | Score | Why |
+| Criterion | Weight | Score | One line |
 |---|---|---|---|
-| Data quality (sources used, quality of visuals) | 25 | **22.5** | Every chart is built by project code from a raw file in the manifest, and every chart card shows axis labels with units, a takeaway, units, a footnote, and each source with a link and download date. Only approved sources, with 13 charts on five not-yet-cleared official sources marked as pending. Visuals are clean and consistent on laptop and phone. Deductions: pages are very heavy (the trade page is 32 charts and 45,000 px tall, chart notes run to 1,000 to 3,300 characters), the AI-checks file shown on the Prompt Log page has no entries, and section 7's agreements, bloc, integration, restrictions and SEZ tables rest partly on sources she has not cleared. |
-| Depth of trade and FDI analysis (RCA, GVC, ...) | 35 | **31.5** | RCA at chapter and broad-group level against three peers with world and regional ranks, a ten-year shift table, the oil-in-the-denominator effect, a Heckscher-Ohlin test with Bangladesh and Viet Nam as the benchmark, PWT endowments, TiVA plus Eora plus World Bank GVC measures with a "sources disagree" box and sector detail, FDI by instrument, source (official and mirror), greenfield versus M&A, motives and outward FDI with a stated rank rule, a gravity regression (OLS as in her problem set, PPML as the check, residuals, peers, class benchmarks), and a full policy section (bound versus applied, CET bands, market access, DESTA scope, NTMs, BITs, SEZ regime, restrictions). Deductions: FDI stock by sector is a proxy (2024 debt inflows plus the WAEMU bloc stock), outward FDI has no sector split, the SEZ role in FDI cannot be measured, the gravity model has no multilateral-resistance or remoteness control, and the OEC ECI cross-check her data tip names is not used. |
-| Appropriateness of case study and country generalities | 20 | **18.0** | The case study (oil arriving under the CFA peg into a hidden-debt crisis) is distinctive to Senegal, argued from ANSD monthly data, Senegal's own Comtrade report, BCEAO, IMF and World Bank files, with the peg's effect on the Dutch disease test spelled out, ten stated limits and a what-to-watch table. The profile and macro pages answer every generalities row with a global and regional rank. Deductions: the verdict rests on 19 months of production and no comparison case is used, although Ghana, a peer on every other page, started oil in 2011 with a floating currency and would show what the shut nominal channel looks like when it is open. |
-| Group management (confidential survey) | 20 | not graded here | |
+| Data quality (sources used, quality of visuals) | 25 | 22 | Approved sources only, 668 raw files logged with dates, every one of the 144 figures carries axis labels, units, a footnote, dated source links and a takeaway, and the cards look professional at both screen sizes. Deductions: the site opens with a "Pending clearance" banner and 13 cards wait "for our professor's approval", the RCA heatmap prints "5" where the value is 14.9 or 109, the footnote on every card is behind a click, and the AI-checks page she is pointed to is an empty template. |
+| Depth of trade and FDI analysis (RCA, GVC, ...) | 35 | 32 | Every row of sections 3 to 7 is answered with our own numbers, and the site goes past the brief: gravity in OLS and PPML with her class benchmarks, HHI with world and regional ranks, an H-O test against Bangladesh and Viet Nam, TiVA against Eora with the disagreement shown, a market-access table, BITs matched to FDI sources. Deductions: FDI stock by sector rests on one year of BCEAO loan flows and a WAEMU-wide stock, outward FDI by sector is not answered, RCA stays at the HS 2-digit chapter level, the NTM inventory is from 2012. |
+| Appropriateness of case study and country generalities | 20 | 18 | The case study (oil arriving into a euro peg and a hidden-debt crisis) is distinctive, argued with own data, tied to three lectures and honest about 19 months of evidence. Sections 1 and 2 answer every row with global and regional ranks and say what each rank means for trade and investment. Deductions: the pages are very long (section 3 is 43 laptop screens, 68 on a phone), and the verdict is by construction "nothing yet", with the watch table at the end instead of the centre. |
+| Visible total | 80 | 72 | |
 
-**Arithmetic.** 22.5 + 31.5 + 18.0 = 72.0 of 80 visible points. **72.0 / 80 = 90.0 out of 100 on the visible 80%.**
-
-Downside if nothing changes: if she rejects the five pending official sources and reads the empty AI-checks section as "no critical review", data quality drops to about 20.5 and the visible score to about 87.5.
-
----
+Arithmetic: 22 + 32 + 18 = 72 of 80. On a 100 scale: 72 / 80 x 100 = 90.0. (If the group-management survey came in at a typical 18 of 20, the course grade would also land near 90.)
 
 ## 2. The five changes that would raise the score most
 
-Ranked by points gained on the visible 80%. "Only Cayden" marks what an agent cannot do.
-
 | Rank | Points | Change | Where |
 |---|---|---|---|
-| 1 | +1.5 (data quality) | **Fill `AI-CHECKS.md`.** The Prompt Log page shows "AI checks" with no entries and a note that candidates wait in the repository. She grades whether AI output was analyzed critically, and an empty file reads as "it was not". Add "Our take" to at least the 10 to 15 strongest candidates in `reviews/ai-checks/` and rebuild. **Only Cayden** can write the takes. | `AI-CHECKS.md` (rendered on `/prompt-log`) |
-| 2 | +1.0 (data quality, readability) | **Lighten the pages.** Move secondary or cross-check charts behind a collapsed "More detail" block or to the All charts page, and shorten chart notes to about 400 characters with a "Read the full note" toggle. First targets: on the trade page `s3-baci-vs-wdi`, `s3-structure-2025-comtrade`, `s3-fuel-exports-comtrade`, `s3-services-balance-peers`, `gravity-distance-elasticity-by-year`, `gravity-peer-distance-elasticity`; on the FDI page `s6-stock-source-mirror`, `s6-rank-exclusions`; on the GVC page `s5-eora-gap-check`, `s5-export-coverage`. | `app/src/components/Chart.tsx` (note toggle), `app/src/lib/pages.ts` or `content/s3.md`, `s5.md`, `s6.md` (placement) |
-| 3 | +1.0 (case study) | **Add a comparison case to the Dutch disease test.** Ghana's first oil (Jubilee, December 2010) under a floating cedi: plot Ghana's IMF real effective exchange rate, inflation gap and manufacturing share of GDP for 2008 to 2016 beside Senegal's 2022 to 2025, from the same IMF Africa REO and WDI files already in `data/clean/`. It shows the nominal channel the peg shuts, which is the whole point of the "peg twist". One chart, one paragraph. | new chart in `analysis/s9/peg.py` (e.g. `s9-ghana-comparison`), text in `content/s9.md` under "What Dutch disease is" |
-| 4 | +0.5 (depth) | **Two cheap depth adds she named in class or in the guidelines.** (a) An OEC Economic Complexity Index rank for Senegal, global and Sub-Saharan, as a one-line cross-check in section 4 (OEC is approved for cross-checks only, so cite the number, never copy a chart). (b) A remoteness control (GDP-weighted average distance of each partner to all other economies) as one more column in `gravity-coefficients`, so the distance elasticity has a multilateral-resistance check. | `analysis/s4/` (new small script, `content/s4.md` 4.1), `analysis/gravity/gravity.py` and `charts/gravity-coefficients.json` |
-| 5 | +0.5 (data quality) | **Fix the three visible inconsistencies** listed in `reviews/ai-checks/T5.3-r3.md`: the two "manufactures" shares on the trade page (40.6 to 20.4 versus 41.1 to 22.3, two definitions, no sentence linking them), the 2025 growth rank given as 20 of 186 on the macro page and 21 of 194 on the case study page, and the one takeaway with no number (`s7-integration-stages`). | `content/s3.md` 3.6, `content/s2.md` 2.1 or `content/s9.md`, `analysis/s7/agreements.py` |
+| 1 | +1.5 (data quality) | Close every "pending clearance" before she opens the site. Either get her answer on CEPII distances, the ECOWAS, AU and AfCFTA, USTR and Federal Register and FAOLEX texts, and the poverty line (the message drafts are in `approvals/`), or fall back to the approved sources already named on each card and delete every "(pending clearance)" phrase, the yellow banners and the "Waiting for the professor" block on Methods. A grader should never read "waiting for our professor's approval" on a submitted project, least of all in the first box on the home page. **Only Cayden can do this** (he sends the message and reads her answer, then an agent can do the edits). | content/home.md (banner and two sentences), content/s2.md 2.2, content/s3.md, content/gravity.md, content/s7.md (eleven sentences), the 13 chart files with `pending_clearance`, app/src/components/PendingBanner.tsx, the Methods page text |
+| 2 | +1.0 (data quality) | Fill AI-CHECKS.md and rebuild. The Prompt Log page says "our critical review of AI output" and then shows "No entries yet". The candidate entries in `reviews/ai-checks/` (including the two from this pass) need Cayden's "Our take", then a copy into AI-CHECKS.md and a rebuild so the site shows them. **Only Cayden can write the takes.** | AI-CHECKS.md, then `npm run build` in app/ |
+| 3 | +1.0 (data quality) | Fix the three visible chart defects. (a) The RCA heatmap prints the colour cap, "5", inside every cell above 5, so fish reads 5 while the takeaway says 14.9 and cocoa reads 5 while the text says 109: print the true RCA in the cell and keep the cap for colour only. (b) The radar's bottom axis label ("Regulatory Quality") is clipped at laptop width: give the polar domain more bottom room. (c) Show the first sentence of each footnote under the takeaway without a click (the whole note stays in the fold): her rule is footnotes on the figure, and the fold label "Note, source details and the numbers" hides them. | app/src/lib/figure.ts (heatmap cell text, radar domain), app/src/components/Chart.tsx (chart-foot), charts/s4-rca-heatmap.json |
+| 4 | +0.5 (depth) | Take RCA one level down. Compute the Problem Set 1 top five and the 2013-to-2023 shift at HS 4 (BACI HS6 is already in data/clean), so the "industries" are phosphoric acid, frozen fish, cement and groundnuts rather than chapters, and the wigs chapter stops leading the list. Keep the chapter heatmap for the peer comparison. | analysis/s4/rca.py, new charts s4-top5-rca-hs4 and s4-rca-shift-hs4, content/s4.md 4.1 and 4.2 |
+| 5 | +0.5 (case study and generalities) | Cut the reading load without cutting evidence. Move each page's "A note on the data" block and the second-tier paragraphs (BACI vs WDI, the Mali and Ghana 2024 cautions, the WAEMU rule-of-origin dispute, the three IMF versus World Bank perimeters, the two poverty-line paragraphs) into a fold under the question they belong to, and put the case study's watch table right after the verdict paragraph. | content/s3.md, s2.md, s6.md, s7.md, s9.md and app/src/components/PageParts.tsx |
 
-Also worth +0.5 but **only Cayden** can do it: get Professor Ramondo's answers on the three pending items (poverty line, CEPII distances, official texts). A yes removes the "pending clearance" label from 13 charts; a no means the fallbacks in `DECISIONS.md` must be switched in before she grades.
+Stretch item, not costed because it depends on a source: 6.3 would be stronger with a second sector source. If an approved file gives Senegal's announced greenfield projects by industry (UNCTAD WIR annex) or an investor-by-industry position (OECD FDI by partner and industry), add it next to s6-flows-by-sector. If none exists, say in one sentence on the card that the three obvious sources were searched (the page already does this in the text).
 
----
+Small fixes that cost nothing: shorten the seven notes over 1,500 characters (gravity-coefficients 3,305, s9-fiscal-balance, s4-labour-rca-lpi, s7-sez-regime, s6-flows-by-sector, s9-rer-under-peg, s9-growth-split) and the two takeaways over 600 characters (s4-chapter-detail, s9-oil-destinations); give the FDI inflow charts one legend entry per country instead of a second "2025 preliminary" entry each (nine legend items on s6-inflows-gdp); remove the "95% confidence intervals are in each bar's label" sentence from gravity-peer-distance-elasticity, since bar charts never draw labels (it is the one console warning on the site); and consider turning the inline chart-id tokens, which appear after almost every sentence, into a smaller superscript or a link on the number itself.
 
-## 3. Every rubric row: answered, partly answered or missing
+## 3. Rubric rows: answered, partly answered or missing
 
-Status: **answered** (fully, with the required ranks where an index is involved), **partly** (answered with a stated gap), **weak** (answered but on thin or old data), **missing**.
+Answered = her question is answered with our own figure or table and a plain sentence. Partly = answered with a stated data limit or with less than she asked. Missing = not on the site.
 
-### Guiding principles
-| Row | Requirement | Status | Where on the site |
+| Row | Her requirement | Status | Where on the site |
 |---|---|---|---|
-| G1 | Own figures from raw data, no copied charts | answered | Every chart card ends with "Chart file charts/x.json, made by analysis/y.py". Methods page, "How the numbers are built". |
-| G2 | Rankings, global and regional | answered | 42 charts carry a rank line (global and Sub-Saharan, "of N", direction stated). Rank tables: `s2-index-ranks`, `s2-macro-ranks`, `s3-openness-rank`, `s3-concentration-table`, `s4-top5-rca`, `s5-rank-table`, `s6-rank-table`, `s7-tariff-ranks`, case study "Ranks used on this page". |
-| G3 | Approved sources only | partly | All 144 charts cite approved hosts, except 5 section-7 charts that also cite ECOWAS, AU/AfCFTA, USTR/Federal Register and FAOLEX (pending her clearance, labelled). Methods page lists the three pending questions. |
-| G4 | Markdown file submitted with the link | partly | `PROMPTS.md`, `OTHER-TOOLS.md` and `AI-CHECKS.md` are on the Prompt Log page with download links. Not yet submitted (due 10 December). |
-| G5 | Label axes, units, footnotes, source on every figure/table | answered | Checked on all 144 files and on the rendered cards: axis titles with units on every non-table chart, units line, note, sources with retrieval dates. |
-| G6 | Analyze AI output critically, keep prompts | **weak** | Prompt log is on the site (826 KB). `AI-CHECKS.md` has zero entries; the page says candidates wait in the repository. `OTHER-TOOLS.md` is an empty template. |
+| G1 | Own figures from raw data, no copied charts | Answered | 144 chart files built by analysis/ scripts, each card names its file and script, Methods shows the chain raw to clean to chart |
+| G2 | Rankings, global and regional | Answered, generously | 42 charts carry a rank line under the takeaway, 17 more rank in the text, every index on /macro has both ranks. The only regional-only rank is the IMF Africa REER (Africa-only series, stated on the card) |
+| G3 | Approved sources only | Partly | Every chart source host is on her list or a national source (ANSD, BCEAO). 13 charts and about 14 sentences rest on ECOWAS, AU and AfCFTA, USTR, Federal Register and FAOLEX texts marked "pending clearance" (fix 1) |
+| G4 | Markdown file submitted with the link | Due with the link | /prompt-log shows prompt-log/PROMPTS.md (287 entries) and AI-CHECKS.md with a download for each |
+| G5 | Axis labels, units, footnotes, source on every figure | Answered | All 98 drawn charts have an x and y label with units, all 144 have units, a note, and sources with URL and date. Footnote folded (fix 3c) |
+| G6 | Analyze AI output critically | Missing on the site | AI-CHECKS.md has the template and no entries (fix 2) |
+| 1.1 | Geography, population, languages, political system, capital | Answered | /profile 1.1 and s1-facts-table (15 rows, each with its source) |
+| 1.2 | Historical trajectory, phases, structural breaks | Answered | /profile 1.2, s1-income-timeline (11 dated events), s1-phases-table, s1-timeline-events, s1-income-peers |
+| 1.3 | HDI, life expectancy, literacy, education vs regional average | Answered | /profile 1.3, s1-hdi-trend, s1-human-development-table, s1-life-expectancy, s1-literacy, s1-enrollment |
+| 2.1 | GDP current and PPP, per capita, real growth, 20-year series | Answered | /macro 2.1, five line charts 2005 to 2025 plus s2-macro-ranks |
+| 2.2 | Poverty $2.15 and Gini | Answered | /macro 2.2, s2-poverty-215 (her line), s2-poverty-300 (current line), s2-gini |
+| 2.3 | Doing Business / B-READY rank and score vs region | Answered | /macro 2.3, s2-bready-pillars, s2-bready-topics, s2-doing-business |
+| 2.4 | WGI six dimensions, radar or table | Answered | /macro 2.4, s2-wgi-radar and s2-wgi-ranks |
+| 2.5 | CPI rank and trend | Answered | /macro 2.5, s2-cpi-trend, s2-cpi-ranks |
+| 2.6 | LPI | Answered (2018 data, stated) | /macro 2.6, s2-lpi-components, s2-lpi-ranks, s2-lpi-trend |
+| 2.7 | Global and regional rank on each index and what it implies | Answered | /macro 2.7, s2-index-ranks (14 rows, both ranks, one implication each) |
+| 3.1 | Openness over time vs peers | Answered | /trade 3.1, s3-openness, s3-openness-rank |
+| 3.2 | Trade balance, goods and services separately | Answered | /trade 3.2, s3-goods-balance, s3-services-balance, peer versions, s3-current-account |
+| 3.3 | Export and import structure by product | Answered | /trade 3.3, s3-export-structure, s3-import-structure, two top-10 HS4 tables |
+| 3.4 | Major trading partners | Answered | /trade 3.4, s3-export-partners, s3-import-partners, s3-partner-shares, s3-export-destinations-blocs |
+| 3.5 | Geographic concentration | Answered | /trade 3.5, HHI for exports and imports with world and regional ranks, s3-concentration-table |
+| 3.6 | 20-year evolution toward manufacturing, services, commodities | Answered | /trade 3.6, s3-composition-shift-table, s3-commodity-shift, s3-services-share, s3-fuel-export-share |
+| 3.7 | Does trade follow gravity? | Answered, with own regression | /trade gravity block, gravity-coefficients (OLS and PPML with her benchmarks), five more charts |
+| 4.1 | RCA by sector vs 2 to 3 peers | Answered (chapter level) | /comparative-advantage 4.1, s4-rca-heatmap with slider, s4-rca-broad-groups, s4-top5-rca, s4-top5-peers |
+| 4.2 | Shift in comparative advantage over the decade | Answered | 4.2, s4-rca-senegal-trend, s4-rca-shift-table, s4-rca-fuels-effect |
+| 4.3 | Labor, capital or resource abundant, with K/L and rents | Answered | 4.3, s4-capital-per-worker, s4-abundance-ratios, s4-resource-rents, s4-endowments-table |
+| 4.4 | Does RCA match H-O? | Answered | 4.4, s4-labour-rca-lpi plus s4-chapter-detail |
+| 4.5 | What exporters look like (optional) | Missing, declared | 4.5 says no approved firm-level source exists. Acceptable, it is optional |
+| 5.1 | Value-added vs gross exports, foreign content | Answered | /value-chains 5.1, s5-value-added-vs-gross, s5-foreign-content-share, s5-sectors-foreign-content |
+| 5.2 | GVC participation, backward and forward | Answered | 5.2, s5-participation-sen-civ, s5-rank-table, s5-ssa-participation, Eora peers with warnings |
+| 5.3 | Upstream or downstream | Answered, disagreement shown | 5.3, s5-forwardness-country, s5-sources-disagree, s5-forward-foreign-industries |
+| 5.4 | Most GVC-integrated sectors | Answered | 5.4, s5-wb-sectors-table, s5-forwardness-sectors, s5-sectors-table |
+| 6.1 | FDI inflows % GDP, 15 to 20 years | Answered | /fdi 6.1, s6-inflows-gdp 2003 to 2025, s6-inflows-usd, s6-inflows-by-instrument, s6-rank-table |
+| 6.2 | FDI stock by source country | Answered | 6.2, s6-stock-by-source, s6-stock-source-trend, s6-stock-source-mirror (folded) |
+| 6.3 | FDI stock by sector | Partly | 6.3: no source publishes it. 2024 FDI debt inflows by sector (BCEAO) and the WAEMU-wide stock stand in, limit stated on the page and the cards |
+| 6.4 | Greenfield vs M&A | Answered | 6.4, s6-greenfield-ma, s6-greenfield-ma-peers |
+| 6.5 | What the sector pattern says foreign firms want | Answered, on a thin base | 6.5, s6-fdi-motives (our grouping, stated), s6-debt-share-stock |
+| 6.6 | Does Senegal invest abroad, where, which sectors | Partly | 6.6: where yes (s6-outward-destinations), sectors no, stated |
+| 6.7 | Outward FDI relative to GDP | Answered | 6.7, s6-outward-stock-gdp, s6-outflows-gdp, s6-rank-table |
+| 7.1 | WTO membership, average MFN, peaks | Answered | /trade-policy 7.1, s7-tariff-ranks, s7-cet-bands, s7-bound-applied, s7-tariff-peers |
+| 7.2 | PTAs with partner, year, scope | Answered | 7.2, s7-agreements (DESTA scope, 23 rows), s7-market-access |
+| 7.3 | Regional bloc and stage | Answered | 7.3, s7-integration-stages, s7-bloc-members |
+| 7.4 | NTMs from TRAINS | Partly (2012 inventory, stated) | 7.4, s7-ntm-chapters, s7-ntm-coverage, s7-ntm-sectors |
+| 7.5 | BITs in force, how many, with whom | Answered | 7.5, s7-bits-table, s7-bits-timeline, s7-bits-fdi-sources, s7-investment-provisions |
+| 7.6 | SEZs and their role in FDI | Partly | 7.6 describes the regimes (s7-sez-regime) and says the FDI role cannot be measured from approved sources |
+| 7.7 | Recent restrictions or controversies | Answered | 7.7, s7-restrictions |
+| 9.1 | One distinctive policy, shock or episode | Answered | /case-study 9.1, s9-timeline, s9-export-mix, s9-oil-destinations, s9-monthly-ramp, s9-monthly-tonnes |
+| 9.2 | Argued with our own data, limits stated | Answered | 9.2, thirteen charts, ten numbered limits, s9-what-to-watch |
 
-### 1. Country profile
-| Row | Status | Where |
-|---|---|---|
-| 1.1 Geography, population, language, political system, capital | answered | `s1-facts-table` (15 rows, sourced), text 1.1. Election details deliberately left out (D9). |
-| 1.2 Historical trajectory, phases, structural breaks | answered | `s1-income-timeline`, `s1-growth-decomposition`, `s1-phases-table`, `s1-timeline-events` (11 dated, quoted events), `s1-income-peers`. |
-| 1.3 HDI, life expectancy, literacy, education vs region | answered | `s1-hdi-trend` (169 of 193, 27 of 48), `s1-human-development-table`, `s1-life-expectancy` (6 of 48), `s1-literacy` (101 of 108, 29 of 35), `s1-enrollment`. |
+Rows she would mark down: 6.3, 6.6, 7.6 (data limits, all stated), G3 and G6 (the two only Cayden can close).
 
-### 2. Macro, business climate, governance
-| Row | Status | Where |
-|---|---|---|
-| 2.1 GDP USD and PPP, per capita, real growth, 20-year series | answered | `s2-gdp-levels`, `s2-gdp-peers`, `s2-gdp-per-capita-usd`, `s2-gdp-per-capita-ppp`, `s2-real-growth` (2005 to 2025), `s2-macro-ranks`. |
-| 2.2 Population below $2.15/day, Gini | answered, pending her preference | `s2-poverty-215` (her line, 9.9% in 2021, 102 of 140, 7 of 40) and `s2-poverty-300` (World Bank's current line) in separate charts, $3.00 shown first. `s2-gini` (36.2, 90 of 151, 14 of 44). |
-| 2.3 B-READY / Doing Business rank and score vs region | answered | `s2-bready-pillars`, `s2-bready-topics` (ranks of 100 and of 27 for every pillar and topic), `s2-doing-business` as old context with the discontinuation stated. |
-| 2.4 WGI six dimensions, radar or table | answered | `s2-wgi-radar`, `s2-wgi-ranks` (all six, global and regional, 2005 comparison, peers), `s2-wgi-rule-of-law`. |
-| 2.5 CPI rank and trend | answered | `s2-cpi-trend` (2012 to 2025), `s2-cpi-ranks` (65 of 182, 6 of 48, with confidence intervals). |
-| 2.6 LPI | weak (data) | `s2-lpi-components`, `s2-lpi-ranks` (141 of 160, 28 of 39, 2018), `s2-lpi-trend`. Senegal is not in LPI 2023, stated. |
-| 2.7 Global and regional rank on each index plus implications | answered | `s2-index-ranks` (14 rows, each with a "what it means for trade and investment" cell), the top-quarter rule stated on the page and the Methods page. |
+## 4. Charts and pages missing a label, unit, source, takeaway or rank
 
-### 3. Openness and trade patterns
-| Row | Status | Where |
-|---|---|---|
-| 3.1 Openness over time vs peers | answered | `s3-openness` (71.1%, 107 of 172, 18 of 42), `s3-openness-rank`, `s3-exports-imports-gdp`. |
-| 3.2 Trade balance, goods and services separately | answered | `s3-goods-balance`, `s3-services-balance`, peer versions, `s3-current-account`. |
-| 3.3 Export and import structure by product | answered | `s3-export-structure`, `s3-import-structure`, `s3-top-exports`, `s3-top-imports` (official HS names), `s3-composition-shift-table`, `s3-structure-2025-comtrade`. |
-| 3.4 Major trading partners | answered | `s3-export-partners`, `s3-import-partners` (BACI vs Senegal's own report), `s3-partner-shares`, `s3-export-destinations-blocs`. |
-| 3.5 Geographic concentration | answered | `s3-partner-hhi-exports` (62 of 208, 8 of 48), `s3-partner-hhi-imports` (19 of 208, 1 of 48), `s3-concentration-table`. |
-| 3.6 20-year evolution: manufacturing, services, commodities | answered, one wording gap | `s3-composition-shift-table`, `s3-commodity-shift`, `s3-services-share`, `s3-fuel-export-share`, `s3-fuel-exports-comtrade`. Two "manufactures" definitions on the page (see section 5 of this report). |
-| 3.7 Does trade follow gravity | answered, distances pending | `gravity-coefficients` (OLS and PPML), `gravity-predicted-vs-observed`, `gravity-distance-scatter`, `gravity-distance-elasticity-by-year`, `gravity-partner-residuals`, `gravity-peer-distance-elasticity`. Capital-to-capital distances are the fallback until CEPII is cleared. |
+Checked in all 144 chart files and in the rendered cards (160 cards drawn at laptop size, 160 at phone size, none failed, every drawn chart has both axis titles in the SVG).
 
-### 4. Specialization and comparative advantage
-| Row | Status | Where |
-|---|---|---|
-| 4.1 RCA by sector vs 2-3 peers | answered | `s4-rca-heatmap` (slider 2003 to 2024), `s4-rca-broad-groups`, `s4-top5-rca` (world and regional rank per chapter), `s4-top5-peers`, `s4-chapter-detail`. |
-| 4.2 Has comparative advantage shifted, which direction | answered | `s4-rca-shift-table` (27 chapters, new and lost advantages), `s4-rca-senegal-trend`, `s4-rca-fuels-effect`. |
-| 4.3 Labor, capital or resource abundant, with K/L and rents | answered | `s4-capital-per-worker` (145 of 173, 21 of 45), `s4-capital-per-worker-trend`, `s4-abundance-ratios`, `s4-resource-rents` (73 of 197, 33 of 46), `s4-fuel-share`, `s4-endowments-table`. |
-| 4.4 Does RCA match H-O | answered | Text 4.4 plus `s4-labour-rca-lpi` (Bangladesh and Viet Nam benchmark, LPI beside RCA). Honest "partly" verdict. |
-| 4.5 What exporters look like (optional) | missing (no data, stated) | Text 4.5 says no approved firm-level source exists. |
+- Missing axis label: none. The 46 tables and the radar need none. Two x labels are a bare category word, "Factor" (s4-abundance-ratios) and "Period" (s9-waemu-inflation), acceptable for a category axis.
+- Missing unit: none in a y label or a `units` field.
+- Missing footnote: none in the files. Presentation: the footnote is inside the fold on every card (fix 3c), and seven notes are essays over 1,500 characters (listed above).
+- Missing source, URL or date: none. Every card shows "Source: <name>" with a link in view and every source with its retrieval date in the fold.
+- Missing takeaway: none. Two over 600 characters (s4-chapter-detail, s9-oil-destinations).
+- Index without a global and a regional rank: none. HDI, the six WGI dimensions, CPI, LPI, B-READY pillars and trade topic, Doing Business, openness, both HHIs, capital per worker, resource rents, GVC participation and forwardness, every FDI ratio, every tariff measure, debt, inflation and the current account carry both. The IMF REER change is regional only, with the reason on the card.
+- Misleading figure text: s4-rca-heatmap prints the colour cap "5" in every cell above 5 (fix 3a). Clipped text: s2-wgi-radar bottom axis label at laptop width (fix 3b).
+- Charts hidden behind a "More detail" fold and drawn only on click: s3-baci-vs-wdi, s3-structure-2025-comtrade, s3-fuel-exports-comtrade, s3-services-balance-peers, gravity-distance-elasticity-by-year, gravity-peer-distance-elasticity, s6-stock-source-mirror, s6-rank-exclusions, s5-eora-gap-check, s5-export-coverage. The page text cites all ten as if visible.
+- Charts with a "pending clearance" badge: 13 (the six gravity charts on distances, s2-poverty-215 and s2-poverty-300 on the line, s7-agreements, s7-bloc-members, s7-integration-stages, s7-sez-regime, s7-restrictions on official texts). Pages with a yellow pending banner under the lead: Home, Macro, Openness and trade, Trade policy.
+- Pages without a "From class" box: Home, Answers by question, Methods, Prompt Log, All charts. Every section page has one (/trade has two, one for trade and one for gravity), each with the lecture date and, where there is one, the reading. No section page is missing it.
 
-### 5. Global value chains
-| Row | Status | Where |
-|---|---|---|
-| 5.1 Value added vs gross exports, foreign content | answered | `s5-value-added-vs-gross`, `s5-foreign-content-share` (27.0%, 42 of 80, 1 of 8), `s5-sectors-foreign-content`, `s5-sectors-table`. |
-| 5.2 GVC participation, backward and forward | answered | `s5-participation-sen-civ`, `s5-rank-table` (54 of 80, 4 of 8), `s5-ssa-participation`, `s5-eora-peers`, `s5-eora-peers-split`, `s5-export-coverage`, `s5-eora-gap-check`. |
-| 5.3 Upstream or downstream | answered | `s5-forwardness-country` (-0.15, 47 of 80, 8 of 8), `s5-sources-disagree` box, `s5-forward-foreign-industries`. |
-| 5.4 Most GVC-integrated sectors | answered | `s5-wb-sectors-table` (19 sectors), `s5-forwardness-sectors`, `s5-sectors-table`. |
+## 5. What she would question, in her voice
 
-### 6. Foreign direct investment
-| Row | Status | Where |
-|---|---|---|
-| 6.1 FDI inflows % GDP, 15-20 years | answered | `s6-inflows-gdp` (2003 to 2025, 2025 preliminary and drawn apart), `s6-inflows-usd`, `s6-inflows-by-instrument`, `s6-rank-table`, `s6-rank-exclusions`. |
-| 6.2 FDI stock by source country | answered | `s6-stock-by-source` (official 2022 and mirror 2024), `s6-stock-source-trend`, `s6-stock-source-mirror`, `s6-inward-stock-gdp` (64.1%, 35 of 144, 10 of 41). |
-| 6.3 FDI stock by sector | **partly** | No source publishes Senegal's stock by sector (search listed). Proxies: `s6-flows-by-sector` (2024 intercompany-loan inflows by sector) and `s6-waemu-stock-by-sector` (the bloc). |
-| 6.4 Greenfield vs M&A | answered | `s6-greenfield-ma`, `s6-greenfield-ma-peers` (3.6% of GDP, 37 of 142, 16 of 41). |
-| 6.5 What foreign firms are looking for | answered | `s6-fdi-motives` (own grouping, stated), `s6-debt-share-stock`. Resource-seeking first, market-seeking second, no export platform. |
-| 6.6 Does Senegal invest abroad, where, which sectors | **partly** | `s6-outward-destinations` answers where (80% in Sub-Saharan Africa). No sector split exists, stated. |
-| 6.7 Outward FDI relative to GDP, significant income? | answered | `s6-outward-stock-gdp` (3.5%, 86 of 129, 12 of 32), `s6-outflows-gdp`. Answer: small, host far more than owner. |
+1. "The first box on your home page tells me you are waiting for my approval of CEPII, ECOWAS and the poverty line. Did you ask me? Decide, state your choice in a footnote, and move on. 'Pending the professor' on a submitted project reads as unfinished." (fix 1)
+2. "Your heatmap says fish has an RCA of 5 and the takeaway under it says 14.9. Cocoa for Côte d'Ivoire reads 5 and the text says 109. Which is it? If you cap for colour, print the number." (fix 3a)
+3. "One exporter, no importer fixed effects, and then you quote -1.17 against my -1.12 and -1.46 as if they were the same object. Mine come from a world sample with both sets of effects. Say the comparison is loose, and say what multilateral resistance does to a single-exporter elasticity."
+4. "The ECOWAS dummy is 13.7 times in OLS and nothing in PPML, and your border and WAEMU dummies cover most of the same 14 partners. You are splitting a handful of countries three ways. Show me one specification with a single West Africa dummy next to the full one."
+5. "Why is a wig chapter your top comparative advantage? You explain the arithmetic, fine, but Problem Set 1 asked for industries. HS 67 at 1.2% of exports is a curiosity. Lead with the HS 4 headings you clearly have, and keep the wigs in a footnote." (fix 4)
+6. "FDI by sector: you say no source publishes the stock. One year of BCEAO loan data is thin for a conclusion about what foreign firms are looking for, and your motive table is your own grouping. Say more clearly that this is the weakest answer on the site."
+7. "Your 2023 inflow ratio is 15.6% of GDP and UNCTAD's own is 13.7%. You footnote that you divide UNCTAD dollars by World Bank GDP. Good. Now tell me why your denominator is the right one when UNCTAD and the IMF use theirs."
+8. "2025 FDI is 0.1% of GDP on your chart and 3.3% on the IMF's. Repayment of the Sangomar loans is negative FDI, you say so yourself. Check the instrument split before you publish a chart that ends in a cliff and call it unexplained."
+9. "You rank everything, including inflation, the HHI and the current account. I asked for ranks on the indices. A rank on a current account balance where 1 is the largest surplus tells me little. Keep the ranks where they mean something."
+10. "TiVA has eight Sub-Saharan economies, so '1 of 8' on foreign content is a weak regional rank, and you choose OECD over Eora because of export coverage. Reasonable, but put the '8' caveat on the rank line, not only in the note."
+11. "No Dutch disease after 19 months. Of course not. What would you expect to see first, and when? Your watch table is the right answer, so make it the centre of the page, not the last chart." (fix 5)
+12. "The non-oil slowdown overlaps with a fiscal crisis and you cannot separate them. Then 'the live risk is fiscal' is a framing, not a finding. Write 'the fiscal risk has materialized, the Dutch disease risk has not yet'."
+13. "Your trade-agreements table lists Yaoundé I from 1963 and two bilateral deals from 1962 and 1963 with status unclear. I asked for the major ones. Three rows and the two one-way preferences would do, with the history in a fold."
+14. "The AI checks page is empty. You used AI for every chart. Where did it go wrong, and how did you catch it?" (fix 2)
+15. "Every sentence ends with a chart id in parentheses. I see why, but it makes the prose hard to read. A number should link, the sentence should not."
+16. "Section 3 is 43 screens long on my laptop. I will not read all of it. Your 'Answers by question' page and the 'Answers question 3.1' label on each card are what will save you. Make the long tails collapsible." (fix 5)
 
-### 7. Trade policy and agreements
-| Row | Status | Where |
-|---|---|---|
-| 7.1 WTO membership, MFN average, peaks | answered | `s7-tariff-ranks` (12.0%, 95 of 132, 10 of 36, peaks 38.6%), `s7-tariff-peers`, `s7-bound-applied`, `s7-cet-bands`, `s7-market-access`. |
-| 7.2 PTAs: partner, year, scope | answered, part pending | `s7-agreements` (20 rows, DESTA scope and depth, WTO dates). AfCFTA trading status and AGOA extension rest on pending sources. |
-| 7.3 Regional bloc and stage of integration | answered, part pending | `s7-integration-stages`, `s7-bloc-members`, `s7-cet-bands`. |
-| 7.4 NTMs: SPS, TBT, licensing | **weak (2012 data)** | `s7-ntm-chapters`, `s7-ntm-coverage`, `s7-ntm-sectors`, plus the 2017 WTO review on licensing. The inventory is 14 years old, stated. |
-| 7.5 BITs in force: how many, which partners | answered | `s7-bits-table` (29 signed, 21 in force, every partner), `s7-bits-timeline`, `s7-bits-fdi-sources`, `s7-investment-provisions`. |
-| 7.6 SEZs and their role in FDI | **partly** | `s7-sez-regime` gives the regimes and terms. No source measures zone FDI, stated. Indirect evidence from the 2024 sector split. |
-| 7.7 Recent restrictions or controversies | answered, part pending | `s7-restrictions` (14 rows, newest first). |
+## 6. Visual check (laptop 1440x900 and phone 390x844, Google Chrome)
 
-### 9. Case study
-| Row | Status | Where |
-|---|---|---|
-| 9.1 One policy, shock or episode distinctive to Senegal | answered | Oil and gas under the CFA peg into a hidden-debt crisis. `s9-timeline`, `s9-export-mix`, `s9-oil-destinations`, `s9-monthly-ramp`, `s9-monthly-tonnes`. |
-| 9.2 Argued with own data, limits stated | answered | `s9-rer-under-peg`, `s9-inflation-gap`, `s9-waemu-inflation`, `s9-growth-split`, `s9-sector-shares`, `s9-debt`, `s9-fiscal-balance`, `s9-current-account`, `s9-what-to-watch`. Ten limits listed, a ranks table for every rank used. |
+What she sees. A white header with the flag stripe, a left navigation that opens the current page's parts, a title and one-line lead, on four pages a yellow "Pending clearance" banner, then an "On this page" box that already lists the lead rank for each question, a yellow "From class" box (three lectures shown, the rest behind "Show more"), and the text with chart cards in place. Every card reads the same way: "Answers question 3.1", title, subtitle, a "Compare Senegal with" line where there is a peer switcher, the legend, the plot with labelled axes and units, a green takeaway, a bold rank line, one line with units and the first source as a link, and a fold "Note, all N sources and the numbers" that opens to the footnote, every source with its retrieval date, the numbers as a table with a CSV download, and the chart file and script. Methods renders its formulas as real math (MathML), lists every raw file by publisher with its approval status, and explains the rank rules. Answers by question is a clean rubric map with a takeaway, rank and chart links per row.
 
-**Rows that are weak or partly answered, in one list:** G3 (five charts on pending sources), G4 (not yet submitted), G6 (empty AI checks), 2.2 (her $2.15 line shown second), 2.6 (2018 data), 3.7 (fallback distances), 4.5 (optional, no data), 6.3 (proxy), 6.6 (no sectors), 7.2, 7.3, 7.7 (part pending), 7.4 (2012 inventory), 7.6 (no FDI measure).
+On the phone: a Menu button, a parts bar under the header that names the current question, cards that stack, legends moved above the plot as HTML, wide tables that scroll sideways with a hint and keep the first column, the heatmap drops its cell numbers and keeps colour, and the radar keeps all six labels. No page overflows sideways at either size. No chart failed to draw. One console warning (gravity-peer-distance-elasticity has `label` fields that bar charts ignore).
 
----
+Page length in screens (laptop, then phone): Home 12 and 19, Answers 13 and 23, Profile 19 and 30, Macro 31 and 47, Openness and trade 43 and 68, Comparative advantage 25 and 42, Value chains 23 and 35, FDI 29 and 48, Trade policy 37 and 66, Case study 30 and 51, Methods 13 and 22.
 
-## 4. Charts and pages missing a label, unit, footnote, source, takeaway or rank
+Defects seen: the heatmap's capped cell numbers (s4-rca-heatmap), the clipped "Regulatory Quality" label on the radar at laptop width, nine legend entries on s6-inflows-gdp because each 2025 preliminary segment is its own entry, the pending banner as the first box on Home, folded footnotes, ten folded charts, a 23-row agreements table that runs back to 1959, and inline chart-id tokens after most sentences. The flag stripe cutting through some card images in `reviews/wave5/screens/` is my screenshot tool catching the sticky header, not a site defect.
 
-**Missing axis label, unit, footnote, source or takeaway: none.** All 144 chart files have x and y labels (categorical axes carry the category name, which is right), a units line, a footnote of at least 195 characters, a takeaway, and at least one approved source with a retrieval date. The rendered cards show all of them (checked on the screenshots of every section page and on the DOM of every chart card).
+## 7. AI-check candidates
 
-Things that fall just short of the site's own standard:
-- `s7-integration-stages`: the only takeaway of 144 with no number in it.
-- `s9-rer-under-peg`: global rank is null (the IMF series covers Africa only). The card says so. Regional rank 25 of 42 is given.
-- `s9-growth-split` non-oil growth: regional rank only (34 of 43), no global series exists. Stated.
-- `s9-waemu-inflation`: rank of 8 WAEMU countries only, by design.
-- `s7-ntm-chapters`, `s7-ntm-coverage`, `s7-ntm-sectors`: no rank at all, with the reason stated (inventories are not comparable across countries).
-- `s2-wgi-radar`: no axis titles on screen (a polar chart: the six dimension names sit around the rim, the 0 to 100 scale on the radial axis, and the units line under the chart gives the scale), and the rank line under it shows only Rule of Law; the other five ranks are in `s2-wgi-ranks` just below. Fine, but a reader of the radar alone sees one rank.
-- `s5-foreign-content-share` and `s5-participation-sen-civ`: no rank line on their own cards (no rank object in the file). The ranks are stated in the foreign-content takeaway (42 of 80, 1 of 8) and in `s5-rank-table` directly below (backward 42 of 80 and 1 of 8, forward 51 of 80 and 7 of 8, total 54 of 80 and 4 of 8), so the page answers G2, but a rank object on the two line charts would put the rank where the card shows it.
-- "pending clearance" is written 36 times in the body of the trade policy page and 10 times on the trade page. Honest, but it reads as a page that is not finished. One banner per section ("the dated facts in this section rest on official texts awaiting clearance") would say the same thing once.
-- `s2-bready-pillars`: no overall rank because the World Bank publishes none; pillar ranks are in `s2-bready-topics`.
-- `gravity-*` charts: every one lists the same 11 sources, including documents used only for a dummy variable. Correct but noisy.
-- `s1-income-timeline` and `s1-timeline-events` list 24 sources each. Correct but heavy.
-- Very heavy pages: trade 32 charts (44,939 px at laptop width, 71,709 px on a phone), trade policy 17 charts (35,901 px, 58,267 px on a phone), macro 21 charts (31,292 px, 50,096 px), FDI 18 charts (30,304 px, 49,452 px), case study 14 charts (30,898 px, 50,993 px). On a phone the tallest single cards are all tables: `gravity-coefficients` 4,430 px, `s7-agreements` 4,295 px, `s6-rank-exclusions` 3,981 px, `s1-timeline-events` 3,663 px, `s9-timeline` 3,641 px, `s7-restrictions` 3,548 px, `s2-index-ranks` 3,495 px, `s7-sez-regime` 3,486 px, `s9-what-to-watch` 3,471 px, `s1-facts-table` 3,372 px.
+Two, written to `reviews/ai-checks/T5.3-r4.md`: the heatmap that prints the colour cap as if it were the value (s4-rca-heatmap), and the footnote that promises confidence intervals "in each bar's label" on a bar chart that never draws labels (gravity-peer-distance-elasticity). No wrong number was found in the text read against the chart files, which is the number checker's job in any case.
 
-**Every index without a global and regional rank:** none among the indices she names (HDI, B-READY, WGI, CPI, LPI, openness, HHI, RCA, GVC participation, forwardness, FDI ratios, tariffs, debt, current account, inflation all have both). The only measures with one rank are the Africa-only IMF series above, with the reason given.
+## Method and files
 
-**Pages without a "From class" box:** Home, Methods, Prompt Log and All charts, which are not course sections. Every section page (1 to 7 and the case study) has one, and the gravity block on page 3 has its own.
-
----
-
-## 5. What she would question (in her voice)
-
-1. "I asked for the $2.15 line. You show it second, under the World Bank's new $3.00 line. Which one is your poverty number?" (Both are on the page; the choice is pending her reply. Until she answers, the $2.15 chart should at least sit first on the macro page.)
-2. "Your distance elasticity is -1.17 with OLS and -0.61 with PPML. That is a factor of two. Which do you believe, and why is there no control for multilateral resistance? With one exporter you could still add remoteness." (The page explains why importer fixed effects are impossible, but offers no remoteness column.)
-3. "Why capital-to-capital great-circle distances? You know CEPII exists, you asked me, and you built everything on the fallback. What changes if I say yes?" (The answer should be one sentence on the gravity page: which coefficients move and by how much, once CEPII is in hand.)
-4. "You call Senegal downstream from the OECD tables and upstream from Eora, and pick OECD because its export base is bigger. TiVA's Senegal tables are estimates too. What in Senegal's actual trade, crude in, refined out, phosphate out, supports your pick?" (The sector tables do support it; the sources-disagree box could say so in one line.)
-5. "FDI stock by sector: you show the WAEMU bloc's stock and one year of parent-company loans. That is not Senegal's stock by sector. Say plainly that the question cannot be answered with public data, and say what the loans tell you anyway." (The page does both, but the heading '6.3 FDI by sector' promises more than it delivers. The limit should be in the heading.)
-6. "Your world FDI rank leaves out 48 economies by a rule you wrote yourselves. I see you also show the rank for all economies. Good. Lead with the all-economy rank and give yours as the refinement, not the other way round."
-7. "UNCTAD says 36.6 million dollars of FDI in 2025, the IMF says 3.3% of GDP. You chart the first and footnote the second. Why not the reverse, given the BCEAO's own explanation about loan repayments?" (The page offers the repayment hypothesis and labels it as such. Fine, but the chart's visual drop to zero is what a reader remembers.)
-8. "Nineteen months of production and the headline says 'no Dutch disease visible'. What would you expect to see after nineteen months if it were happening? If the answer is 'nothing yet', the headline is not a finding." (The page's own verdict section says this. The home page headline is firmer than the evidence.)
-9. "Ghana is your peer on every other page and it started producing oil in 2010 with a floating cedi. Why is Ghana not your comparison for what the peg shuts off?" (This is the clearest missing piece of the case study.)
-10. "Your NTM evidence is a 2012 inventory. The WTO's I-TIP and the SPS and TBT notification databases are approved and current. Did you look?" (The page uses the 2017 TPR for licensing but nothing after 2017.)
-11. "RCA at the chapter level puts wigs first. You explain the arithmetic, and you keep it because the problem set ranks on RCA alone. Fine. But your 'top five' table should also show the top five by export value with an RCA above 1, so the reader sees both lists." (`s4-chapter-detail` does part of this.)
-12. "Your section 7 cites the ECOWAS Commission, the AU, USTR and FAOLEX. I did not clear those. Every sentence that uses them says 'pending clearance', which is honest, but if I say no, what is left?" (`DECISIONS.md` G1.9 has the fallbacks; the page should state the fallback fact next to each pending one, which it mostly does.)
-13. "Where is your critical review of AI output? The Prompt Log page says you have none yet. Your 'How we check AI output' section describes four layers, a validator, check scripts, three fresh checker agents and the group, and the file that should hold what they caught shows 'No entries yet'. Either the checks caught nothing, which I do not believe, or the record is not on the site. The same page shows 'No entries yet' under 'Prompts in other AI tools': if none were used, say so in one sentence instead of leaving a template. And of your 263 logged prompts, 127 are the same line, 'Run one round of the EC391 work queue'. What did the humans actually ask for?" (Fix 1 above. Only Cayden can write the takes. The prompt log browser does let her filter to the 136 human prompts, and the kickoff prompts are substantive, but the first screen she sees is the repeated queue line. Screenshots: `reviews/wave5/screens/r3_prompt-log_laptop_aichecks.png`, `r3_prompt-log_laptop_othertools.png`, `r3_prompt-log_laptop_howwecheck.png`.)
-14. "BACI imports run 31 to 56 percent above the World Bank's for Senegal and you say partners over-report. Have you checked whether goods in transit to Mali explain it? Your own gravity residuals put Mali at 86 times its prediction before the dummies." (The data note lists transit as a possibility, not a finding. A one-line check with Mali's import partners in BACI would settle it.)
-15. "Twenty-one rank tables and a hundred and forty-four charts. If I want the one number for each question, where do I look?" (The home page's five findings and the "Answers question x.y" line on each card do this. A one-screen summary table of every rubric row with its number and chart link, on the home page or Methods page, would make the grading path explicit.)
-
----
-
-## 6. Candidate AI-check entries
-
-Three candidates written to `reviews/ai-checks/T5.3-r3.md` (two cross-page inconsistencies and one takeaway below the site's own standard). No number quoted in the page text was found to differ from its chart file.
-
-## 7. Things only Cayden can do
-
-1. Write "Our take" on the AI-check candidates so `AI-CHECKS.md` has entries before the build that is submitted.
-2. Get Professor Ramondo's answers on the poverty line, CEPII distances and the official texts (ECOWAS, AU/AfCFTA, USTR, FAOLEX), or switch to the fallbacks in `DECISIONS.md` before submission.
-3. Paste any prompts used in other AI tools into `prompt-log/OTHER-TOOLS.md` (it is an empty template on the site) or state on the Prompt Log page that none were used.
-4. Submit the Markdown files with the link on 10 December and show the draft at office hours (rubric extras X6, X7).
-
-## Files written by this round
-- `reviews/grade-report.md` (this report)
-- `reviews/ai-checks/T5.3-r3.md`
-- `reviews/wave5/T5.3-r3.md` (progress file)
-- `reviews/wave5/scratch/r3_chart_audit.mjs`, `r3_chart_audit.md`, `r3_shots.mjs`, `r3_shots2.mjs` (resumable re-run of all 12 routes), `r3_shot_aichecks.mjs`, `r3_promptlog_sections.json`, `r3_wait.mjs`, `r3_dom_report.json`, `r3_dom_summary.mjs`, `r3_dom_summary.md`, `r3_pdf_text.mjs`, `r3_guidelines_text.txt`
-- `reviews/wave5/screens/r3_*.png`
+Read her guidelines (text in `reviews/wave5/scratch/r4_guidelines.txt`), RUBRIC-CHECKLIST.md, SOURCES.md, DECISIONS.md and all ten content files. Audited all 144 chart files with `reviews/wave5/scratch/r4_grade_chart_audit.py` (output `r4_grade_chart_audit.md` and `.csv`). Served `app/dist` on a local port from `reviews/wave5/scratch/r4_grade_shots.mjs`, which opened the 13 routes in Google Chrome at both sizes, saved `reviews/wave5/screens/r4_grade_*` (page tops, full pages, laptop slices, every chart card at laptop size and 22 at phone size) and dumped the rendered text of every card to `reviews/wave5/scratch/r4_grade_dom.json`, summarized by `r4_grade_dom_check.py`. The server closed itself when the run ended. Did not read other tasks' reports, the wave reports, the queue or the inbox.

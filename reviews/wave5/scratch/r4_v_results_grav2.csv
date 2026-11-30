@@ -1,0 +1,14 @@
+section,where,item,shown,derived,raw,status,note
+grav2,gravity-coefficients note,"BACI vs WDI BoP exports, median gap % 2003-2023",6,6.15909,data/clean/trade_bilateral_totals.parquet / data/raw/wdi/BX.GSR.MRCH.CD/API_BX.GSR.MRCH.CD_DS2_en_csv_v2_11742.csv,match,
+grav2,gravity-coefficients note,"BACI vs WDI BoP imports, gap range % 2003-2023",31/56,31/56,data/clean/trade_bilateral_totals.parquet / data/raw/wdi/BM.GSR.MRCH.CD/API_BM.GSR.MRCH.CD_DS2_en_csv_v2_1504.csv,match,
+grav2,gravity takeaways note,"BACI vs WDI merchandise exports, median gap % 2003-2024",8,8.24314,data/clean/trade_bilateral_totals.parquet / data/raw/wdi/TX.VAL.MRCH.CD.WT/API_TX.VAL.MRCH.CD.WT_DS2_en_csv_v2_338.csv,match,
+grav2,gravity takeaways note,"BACI vs WDI merchandise imports, gap range % 2003-2024",13/39,13/39,data/clean/trade_bilateral_totals.parquet / data/raw/wdi/TM.VAL.MRCH.CD.WT/API_TM.VAL.MRCH.CD.WT_DS2_en_csv_v2_518.csv,match,
+grav2,gravity-coefficients note,crude (HS 2709) exports 2024 USD m,919,918.611,data/clean/trade_sen_hs6.parquet,match,
+grav2,gravity-coefficients note,crude max 2003-2023 USD m,34,33.5815,data/clean/trade_sen_hs6.parquet,match,
+grav2,gravity takeaways note,years 2003-2023 with crude exports,19 of 21,19 of 21,data/clean/trade_sen_hs6.parquet,match,
+grav2,gravity-coefficients note,SEN partners without WB coordinates,14,14,trade_sen_partner_year.csv + WB metadata,match,"ANT,COK,CUW,FLK,GIB,IOT,MYT,NIU,PSE,S19,SCG,SHN,SPM,TKL"
+grav2,gravity-coefficients note,their share of SEN 2002-2024 trade %,0.15,0.14804,trade_sen_partner_year.csv + WB metadata,match,
+grav2,gravity takeaways,"HKG, ISR, MAC have coordinates though capital blank",True,True,WB metadata,match,
+grav2,gravity takeaways,largest dropped partners and shares,"Other Asia nes 0.11, Gibraltar 0.05","Other Asia, nes 0.11, Gibraltar 0.05",data/clean/trade_bilateral_totals.parquet,mismatch,
+grav2,gravity-coefficients note,"Mali WB point to Natural Earth Bamako, km",115,115.313,WB metadata + trade_partner_capitals.csv (Natural Earth),match,
+grav2,gravity-coefficients note,CIV WB point labelled Yamoussoukro sits at Abidjan (km to NE Abidjan-like point),Abidjan,Abidjan,WB metadata,match,"NE capital Abidjan 5.321943,-4.041994"

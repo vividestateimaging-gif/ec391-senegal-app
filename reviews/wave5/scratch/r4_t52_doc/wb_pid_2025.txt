@@ -1,0 +1,393 @@
+
+[[page 1]]
+ 
+The World Bank  
+Public Financial and Debt Management and Digitalization Program(P510613) 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+@#&OPS~Doctype~OPS^blank@pidconpfrcoverpage#doctemplate 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Program Information Document (PID) 
+ 
+ 
+Concept Stage | Date Prepared/Updated: 23-Apr-2025 | Report No: PIDPC00182 
+ Public Disclosure Authorized
+Public Disclosure Authorized
+Public Disclosure Authorized
+Public Disclosure Authorized
+
+[[page 2]]
+ 
+The World Bank  
+Public Financial and Debt Management and Digitalization Program(P510613) 
+ 
+ 
+ 
+ Page 1  
+ 
+ 
+ 
+@#&OPS~Doctype~OPS^dynamics@pidpfrbasicinformation#doctemplate 
+BASIC INFORMATION 
+ 
+A. Basic Program Data 
+Project Beneficiary(ies) Region Operation ID Operation Name 
+Senegal WESTERN AND CENTRAL AFRICA P510613 Public Financial and Debt Management and Digitalization Program 
+Financing Instrument Estimated Appraisal Date Estimated Approval Date Practice Area (Lead) 
+Program-for-Results 
+Financing (PforR) 19-May-2025 26-Jun-2025 Governance 
+Borrower(s) Implementing Agency   
+Republic of Senegal Ministry of Budget and Finance   
+ 
+Proposed Program Development Objective(s)  
+To enhance the efficiency, transparency, and accountability of domestic resource mobilization and public expenditure 
+and debt management. 
+ 
+ 
+@#&OPS~Doctype~OPS^dynamics@pidpfrprojectfinancing#doctemplate 
+COST & FINANCING (US$, Millions) 
+ 
+Maximizing Finance for Development 
+Is this an MFD-Enabling Project (MFD-EP)? No 
+Is this project Private Capital Enabling (PCE)? No 
+ 
+SUMMARY 
+Government program Cost 200.00  
+Total Operation Cost 100.00  
+Total Program Cost 90.00 
+IPF Component 10.00 
+Total Financing 100.00  
+Financing Gap 0.00  
+ 
+ 
+FINANCING 
+[[page 3]]
+ 
+The World Bank  
+Public Financial and Debt Management and Digitalization Program(P510613) 
+ 
+ 
+ 
+ Page 2  
+ 
+ 
+ 
+Total World Bank Group Financing 100.00  
+World Bank Lending 100.00 
+  
+ 
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
+@#&OPS~Doctype~OPS^dynamics@pidpfrconceptdecision#doctemplate 
+Concept Review Decision 
+The review did authorize the preparation to continue 
+ 
+ 
+ 
+Introduction and Context 
+ 
+This concept note  documents the context, rationale, and objectives of the World Bank’s (WB) support to the 
+Government of Senegal (GoS) in enhancing the efficiency, transparency, and accountability of domestic resources 
+mobilization (DRM) and public expenditure , and debt management. The GoS vision detailed in the Senegal 2050: 
+National Development Strategy (“Senegal 2050”) and further operationalized in the ten-year Masterplan (2025-2034), 
+and the Senegal National Development Strategy (SNDS, 2025-2029), places strong emphasis on economic sovereignty, 
+effective management of public resources, and good governance. These elements place DRM and public expenditure, 
+and debt management at the heart of reform initiatives. Following the GoS request on April 3, 2025,  the proposed 
+International Development Association (IDA) operation (US$100 million, Program-For-Results (PforR)) will support the 
+Ministry of Finance and Budget (MoFB) in implementing the government program. 
+ 
+Country Context 
+ 
+Senegal is recognized for its political stability within Africa.  In March 2024, Bassirou D. Faye was elected as the fifth 
+president of Senegal, becoming one of Africa’s youngest leaders. Concurrently, Ousmane Sonko (party head) became 
+Prime Minister. The government, led by Prime Minister Sonko , has committed to a platfo rm of significant change, 
+emphasizing economic sovereignty, efficient stewardship of public resources, and good governance. This mandate was 
+bolstered by a parliamentary majority in the November 2024 legislative elections. With these political foundations,  
+Senegal is poised to purse its Vision 2050, aiming to transition to an upper-middle income country by 2050. 
+Senegal emerged as one of the fastest-growing economies in the region over the past decade but faces key constraints 
+to sustain growth. The start of hydrocarbon production, if strategically leveraged could help Senegal boost growth and 
+reach its ambitious development objectives.  Senegal’s economic growth averaged six percent over 2014 -19 before 
+declining to four percent over 2020 -23 in a context of overlapping global shocks and heightened regional and global 
+instability. Key constraints to sustained growth still prevail in the areas of total factor productivity, human capital 
+accumulation, and informality. The start of hydrocarbon production is expected to boost real growth from 4.3 percent in 
+2023 to 6.1  percent in 2024 and 9.7  percent in 2025, before stabilizing. Strong governance and well -structured and 
+transparent management of the hydrocarbon sector and revenues will be crucial to unleashing the sector’s potential while 
+creating the space for the rest of the economy to grow. 
+Sectoral (or multi-sectoral) and Institutional Context of the Program 
+ 
+The proposed Public Financial and Debt Management and Digitalization (PFDD) Program is intended to urgently respond 
+to the findings of the audit report by the Supreme Audit Institution (Cour des Comptes - CdC) made public on February 
+[[page 4]]
+ 
+The World Bank  
+Public Financial and Debt Management and Digitalization Program(P510613) 
+ 
+ 
+ 
+ Page 3  
+ 
+ 
+ 
+12, 2025. The report, requested by the new Government, revealed severe fiscal misreporting during the period 2019 -
+2023. The audit report assessed the end-2023 fiscal deficit at 12.3 percent and debt to GDP at 99.7 percent, 7.40 an d 20 
+percentage points higher, respectively, than previously reported official figures. Key under-reporting sources relate to: (i) 
+undisclosed expenditures financed by project loans; (ii) extra -budgetary expenditure; and (iii) goods and services 
+expenditure financed by domestic bank credit lines not included as debt in the fiscal framework and non -regularized 
+Treasury advances. Ratings agencies and investors reacted negatively to the misreporting and the deterioration of the 
+fiscal position. 
+The findings of the audit report are a byproduct of broader systemic public financial management (PFM) issues that the 
+PFDD will help to address, incrementally, as a second order priority . The 2019 Public Expenditure and Financial 
+Accountability (PEFA) assessment and the 2024 WB PFM Assessment identified (amongst others) systemic weaknesses in 
+the areas of public accounting and financial reporting , treasury management, and public procurement. Public debt 
+management also faces broader challenges that the PFDD will contribu te towards addressing. The findings of the audit 
+report are also a legacy of a historical environment characterized by a lack of integrity and by corruption, combined with 
+a strong resistance to change among the ‘street -level’ bureaucrat. The PFDD will the refore seek to leverage the strong 
+political and popular support that followed publication of the audit report, and the overall reform commitment of the new 
+authorities, by introducing a change management orientation and human resource (HR) monitoring to anchor its proposed 
+interventions. 
+It will address the following challenges: (a) public financial management and expenditure efficiency though improving 
+public accounting and financial reporting; treasury management, public procurement; b) enhanced and transparent debt 
+management; c) enhanced and transparent domestic resource mobilization; and d) digitalization of the PFM systems.  
+Relationship to CAS/CPF 
+The proposed PFDD is closely aligned with the upcoming Country Partnership Framework (CPF) for FY25-FY33 and the 
+FY20-FY24 Performance Learning Review (PLR Report No. 186385-SN). The Program objective is to “enhance efficiency, 
+transparency, and accountability in DRM and p ublic expenditure and debt management ”. The upcoming CPF is fully 
+aligned with “Senegal 2050,” the 25 -year development vision unveiled by the GoS in October 2024 and setting out their 
+policy priorities. The Program’s Results Areas correspond directly to Go S “Senegal 2050” priorities on good governance 
+and to CPF Outcome 1 on improved management of public expenditures and revenues. The CPF emphasizes the necessity 
+for increased efficiency, transparency and accountability in managing public expenditures and revenues.  
+The PLR for Senegal’s CPF 2020 –2024 aligns with the objectives of this PforR by reinforcing the country’s governance 
+agenda. This alignment is reflected in Objective 3.3, focused on enhancing the government’s effectiveness, efficiency, and 
+transparency in managing public finances. It includes targeted interventions to strengthen fiscal accountability at both the 
+national and local levels, with key reforms aimed at strengthening macro -fiscal management. These reforms include 
+improving debt management, increa sing DRM, and enhancing the credibility and transparency of central government 
+finances. The PLR highlights the efforts to digitalize the revenue authorities and refine the targeting of VAT exemptions—
+measures proposed to be supported by the PFDD and desig ned to boost DRM while ensuring more efficient and 
+transparent public expenditure management.  The Streamlined Systematic Country Diagnostic (SCD) for Senegal also 
+closely aligns with the PFDD. It highlights governance as a key pillar, stressing the importa nce of fiscal consolidation to 
+maintain macroeconomic stability, which requires strengthening revenue mobilization and ensuring that public funds are 
+spent effectively. Additionally, it underscores the critical role of public-private partnerships in infrastructure development, 
+advocating for competitive and transparent contract awards.  
+Rationale for Bank Engagement and Choice of Financing Instrument 
+ 
+The WB engagement has been requested by the GoS to operationalize critical recommendations from the October 2024 
+WB Senegal PFM Assessment undertaken under the Strategic Governance Analytics Programmatic ASA (P500566). The 
+[[page 5]]
+ 
+The World Bank  
+Public Financial and Debt Management and Digitalization Program(P510613) 
+ 
+ 
+ 
+ Page 4  
+ 
+ 
+ 
+GoS’s need for WB support has been accelerated and heightened by the findings of the audit report by the CdC. For the 
+WB, engagement represents timely operationalization of advisory and analytical underpinnings, but also continuity and 
+complementarity, in line with the WB’s technical and financial comparative advantage. The proposed PFDD builds on the 
+now closed Public Financial Management Strengthening Technical Assistance Project (P122476), which supported 
+implementation of the original SIGIF, and the ongoing Senegal Digital Economy Acceleration Project (P172524), which 
+supports improved adoption of online government services by financing hardware, software, and technical assistance (TA) 
+activities to strengthen technical foundations of a secure e -government and improve access to and quality of citizen -
+centric digital public services. The PFDD also complements planned WBG operations, including the upcoming Development 
+Policy Financing (DPF), planned to support legal and policy reforms anchoring the GoS efforts t o: (i) boost revenue 
+collection and transparency; (ii) foster sustained private sector-led growth; and (iii) enhance climate resilience.  
+The PforR financing instrument is particularly suited for this type of governance operation, providing visibility and 
+results orientation for targeted public finance, debt management, and DRM improvements . Unlike with input -based 
+investment project financing (IPF), this approach aligns well with to the systemic changes and institutional capacity 
+building being sought by the GoS. The PforR, through linking results to disbursements, will also be key to supporting quick 
+remedy of urgent mitigation measures identified in the CdC audit report, providing an incentive structure for stakeholders 
+to ensure compliance measures such as those related to the recording of financial transactions and their regular auditing, 
+centralization of debt reporting, prohibiting the contracting of pub lic debt outside legal and regulatory procedures, 
+ensuring loan proceeds are deposited into Treasury accounts, and that state -guaranteed debt is transparently disclosed. 
+Additionally, the PforR has proven more effective in optimizing uptake of digital systems such as SIGIF (IFMIS), which the 
+previous IPF operation failed to do. Compared to a DPF, the PforR is better placed to provide a structured and measurable 
+framework for achieving such accountability and performance improvement outcomes.  
+An IPF component is envisaged within the PforR to provide technical assistance (TA) in a targeted and strategic manner. 
+The IPF component would enable direct procurement and financing of TA, capacity building, and other “soft” activities 
+foundational to achieving and consolidating PforR results. It will also support TA for scaling up IT systems, including SIGIF, 
+the implementation of M&E (Monitoring and Evaluation ) systems, audit reports, and data collection for the PforR. 
+Importantly, the IPF component will be further u tilized to ensure a change management orientation and targeted 
+communication to build a coalition for reform. 
+ 
+C. Program Development Objective(s) (PDO) and PDO Level Results Indicators 
+  
+Program Development Objective(s) 
+ 
+  
+To enhance the efficiency, transparency, and accountability of domestic resource mobilization and public expenditure 
+and debt management. 
+ 
+PDO Level Results Indicators 
+ 
+The following PDO-level results indicators are proposed to monitor the achievement of the PDO: 
+Results Area 1: Enhanced Public Financial Management Transparency and Expenditure Efficiency 
+• Improved transparency and accountability and decision making on expenditure (including climate) [PDO 1] 
+• Reduced procurement processing times to contract award for competitive procurements [PDO 2] 
+Results Area 2: Enhanced and Transparent Debt Management 
+[[page 6]]
+ 
+The World Bank  
+Public Financial and Debt Management and Digitalization Program(P510613) 
+ 
+ 
+ 
+ Page 5  
+ 
+ 
+ 
+• Domestic arrears as of end year reported in an online publicly accessible database, with a verification process in 
+place and an arrears clearance framework established [PDO 3/DLI] 
+• Enhanced information on contracted external loans included in the debt bulletin [PDO 4] 
+Results Area 3: Enhanced and Transparent DRM 
+• Percentage increase in tax to GDP [PDO 5] 
+• Percentage reduction in tax expenditures [PDO 6] 
+ 
+D. Program Description 
+ 
+PforR Program Boundary 
+ 
+The PFDD will be aligned with and build on the Senegal Vision 2050, the ten -year Masterplan (2025-2034), the SNDS 
+(2024-2029), and the findings of the recently published CdC audit report. The objective pursued by Vision 2050 is "a 
+Sovereign, Just and Prosperous Senegal", through the four axes further elaborated in the masterplan and SNDS, including: 
+(i) competitive economy; (ii) high -quality human capital and greater social equity; (iii) regional planning and sustainable 
+development; and (iv) good governance and Af rican engagement. Program boundaries will be further detailed during 
+preparation, but are currently proposed as follows: 
+Table 1. Tentative PforR Program Boundary  
+Government Program  PforR Program Boundary  
+Comprehensive PFM, debt management, and DRM 
+reforms as outlined in Vision 2050 and PND 2024-
+2029  
+Focused interventions in RA1 (PFM transparency and expenditure 
+efficiency), RA2 (Enhanced and Transparent Debt Management),  and RA3 
+(Enhanced and Transparent DRM).  
+Full Implementation of upcoming Medium Term 
+Revenue Strategy (MTRS) 2025-2030  
+Support for key elements of MTRS implementation, particularly tax policy 
+reforms and revenue administration modernization.  
+Broad-based digitalization of government services 
+and connectivity infrastructure 
+Targeted digitalization efforts in PFM systems, particularly SIGIF 
+deployment and integration and revamping of the obsolete SIGTAS system.  
+Extensive public sector reforms  Specific reforms in debt management, public procurement.,  
+Comprehensive fiscal transparency initiatives  Targeted improvements in fiscal information accessibility.  
+Wide-ranging capacity building, communication, 
+change management across government based on 
+national priorities 
+Focused capacity building for PFM, debt management, and DRM-related 
+institutions, along with communication and change management. 
+ 
+E. Initial Environmental and Social Screening 
+ 
+Under the IPF TA activities, the Program may result in low direct and downstream environmental risks and impacts. An 
+Environmental and Social Commitment Plan (ESCP) and a Stakeholder Engagement Plan (SEP) will be prepared by appraisal 
+for the IPF activities. Activities will be implemented by qualified staff with environmental and social framework ( ESF) 
+experience to support management of Environmental, Social, Health, and Safety (ESHS) impacts. 
+Since DLIs and Program institutional and implementation arrangements are yet to be finalized, the exclusion list will be 
+established during Program preparation. A draft Environment and Social Systems Assessment (ESSA) will be prepared, 
+disclosed and consulted with PforR stakeholders before appraisal begins. It will assess the regulatory authority and 
+organizational capacity to achieve environmental and social (E&S ) objectives and manage risks against the range of E&S 
+impacts that may be associated with the proposed Program. This assessment will be undertaken against a set of core 
+principles set out in the Operational Policy on Program-For-Results Financing (OP/BP 9.00). The ESSA report will highlight 
+[[page 7]]
+ 
+The World Bank  
+Public Financial and Debt Management and Digitalization Program(P510613) 
+ 
+ 
+ 
+ Page 6  
+ 
+ 
+ 
+the areas where the existing management system lacks the regulatory authority or organizational capacity to effectively 
+manage E&S effects and will propose relevant national system actions for inclusion in the PAP to en hance E&S capacity 
+and management, increase sustainability and impact, and mitigate specific E&S risks. The final ESSA Report including all 
+recommended actions will be disclosed following appraisal.  
+ 
+ 
+@#&OPS~Doctype~OPS^dynamics@legalpolicyandscreeningrisk#doctemplate 
+Legal Operational Policies 
+Policies Triggered? 
+Projects on International Waterways OP 7.50 No 
+Projects in Disputed Area OP 7.60 No 
+ 
+ 
+Summary of Screening of Environmental and Social Risks and Impacts of the IPF Component 
+ 
+ 
+ 
+The overall environmental and social risk classification for the Program is considered Low. The IPF component will ensure 
+a good adoption of digitalized public services, build capacity, and collect data for the PforR, etc. Potential ES risks include 
+IT fraud, security breaches, cybersecurity risks, as well as data privacy risks). road safety risks, occupational health and 
+safety of workers, generation of noise, waste, the consumption of energy and the generation and disposal of e-waste from 
+the procurement of IT equipment. These potential environmental and social risks and impacts are predictable, expected 
+to be temporary, low in magnitude, and site specific. Preparation and disc losure of ESCP and SEP will be required by 
+Appraisal. Given its low -risk nature, no other standalone ESF instruments will be required by Appraisal. Gap filling 
+measures listed under the ESCP will be incorporated into the POM. The ESCP and the POM will reflect all necessary actions 
+and measures to address any Program -related environmental and social risks, particularly related to ESS1, ESS2, ESS3, 
+ESS4, and ESS10. 
+ 
+ 
+ 
+@#&OPS~Doctype~OPS^dynamics@contactpoint#doctemplate 
+CONTACT POINT 
+ 
+World Bank 
+[[page 8]]
+ 
+The World Bank  
+Public Financial and Debt Management and Digitalization Program(P510613) 
+ 
+ 
+ 
+ Page 7  
+ 
+ 
+ 
+Juljana Dhimitri 
+Senior Public Sector Specialist 
+Emeline Bredy 
+Senior Financial Management Specialist 
+Daria Lavrentieva 
+Senior Digital Specialist 
+ 
+Borrower/Client/Recipient 
+Republic of Senegal 
+ 
+Implementing Agencies 
+Ministry of Budget and Finance 
+Diafara Seye 
+Technical Advisor 
+dseye@minfinances.sn 
+ 
+ 
+FOR MORE INFORMATION CONTACT 
+ 
+The World Bank 
+1818 H Street, NW 
+Washington, D.C. 20433 
+Telephone: (202) 473-1000 
+Web: http://www.worldbank.org/projects  
+ 
+ 
+ 
+ 
+ 

@@ -1,0 +1,6 @@
+# bceao_umoa: data/raw/bceao/t17_bceao_presentation-de-lumoa_2026-11-07.html
+chars: 16680
+
+## 8 member states list  (pattern: huit|8 [EÉ]tats|Bénin|Togo)  matches: 4
+- ... L’Union Monétaire Ouest Africaine (UMOA) se caractérise par la reconnaissance d’une même unité monétaire, le Franc de la Communauté Financière Africaine (F.CFA), dont l’émission est confiée à la BCEAO. L’UMOA comprend actuellement : le Bénin, le Burkina, la Côte-d’Ivoire, la Guinée Bissau, le Mali, le Niger, le Sénégal et le Togo. La Conférence des Chefs d’Etat La Conférence des Chefs d’Etat constitue l’autorité suprême de l’Union. Elle décide de l’adhésion de nouveaux membres, et pre...
+- ...nts extérieurs des Etats de l’Union Etats membres Bénin Burkina Côte d’Ivoire Guinée-Bissau Mali Niger Sénégal Togo Interventions du...

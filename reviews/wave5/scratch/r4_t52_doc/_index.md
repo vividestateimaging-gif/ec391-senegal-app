@@ -1,0 +1,109 @@
+# docsearch index: source | claim | matches
+
+- tpr_sen | constitution of January 2001 / PM | 6
+- tpr_sen | CFA 655.957 / BCEAO Dakar | 1
+- tpr_sen | ECOWAS CET since 1 Jan 2015 | 1
+- tpr_sen | no import licensing regime (3.26) / approval list (3.28) | 4
+- tpr_sen | onion and potato freezes | 7
+- tpr_sen | poultry ban 2005 | 15
+- tpr_sen | free export enterprise 15% vs 30%, 80% exports, expired Dec 2016 | 45
+- tpr_sen | Diass zone May 2017, CFAF 100 million, 150 jobs, 60% | 8
+- tpr_sen | Law 2017-06 January 2017, 25 years, 15% | 9
+- tpr_sen | 2007 special integrated zone, Blaise Diagne, toll | 15
+- tpr_sen | tax exemptions 122.1 / 64.0 / 4.8% / 41.0 Mining Code | 7
+- tpr_sen | APIX approvals (2.30) / main tools for promoting exports (3.42) | 6
+- tpr_sen | groundnut export duty Jan 2017 CFAF 15 / 40 per kg | 30
+- tpr_sen | scrap metal export ban May 2013 | 7
+- tpr_sen | 2016 Mining Code royalty 5% / 1.5%, free 10% stake, up to 25% | 17
+- tpr_sen | Petroleum Code Jan 2019 (should not be in a 2017 review) | 8
+- tpr_sen | 115 tariff lines above binding / 30% ceiling / renegotiate 2015 | 2
+- tpr_sen | 2015 Maritime Fisheries Code, observer, monofilament | 6
+- tpr_sen | price-trigger import tax milk sugar wheat flour / safeguard | 13
+- tpr_sen | area 196,712 km2 | 1
+- tpr_sen | most SPS measures not notified to WTO | 23
+- tpr_sen | 28 BITs signed 16 in force | 2
+- tpr_waemu | footnote 14 list of 15 ECOWAS members / Mauritania | 21
+- tpr_waemu | AGOA and EBA conditions (2.21-2.22) | 11
+- tpr_waemu | WAEMU Treaty dated 11 January 1994 (2.8) | 1
+- tpr_waemu | rules of origin 30% / four-digit heading (3.35) | 15
+- tpr_waemu | goods do not move freely, informal taxes, checkpoints | 2
+- tpr_waemu | customs union 1 Jan 2000, CET since 1 Jan 2015 | 1
+- tpr_waemu | ECOWAS free movement protocol 8 April 1980 / single currency 2020 | 10
+- tpr_waemu | ECOWAS revised treaty 24 July 1993 / 23 August 1995 | 1
+- tpr_waemu | West Africa EPA initialled 30 June 2014 / Cotonou end 2007 | 14
+- rta_waemu | 40% value added, Council of Ministers may change | 3
+- rta_waemu | dates 10 Jan 1994, 1 Aug 1994, 1 Jan 2000 | 2
+- bceao_bop24 | First oil 11 June 2024 Sangomar | 18
+- bceao_bop24 | first GTA well 31 Dec 2024 | 8
+- bceao_bop24 | Woodside MODEC Subsea7 775 bn | 7
+- bceao_bop24 | Box 3 local spending 864 bn, local content law 2019 | 8
+- bceao_bop24 | crude by volume China 65.0 Italy 16.2 Netherlands 9.0 Spain 8.3 | 15
+- bceao_bop24 | Boto mine, GTA, national digital strategy | 4
+- bceao_bop24 | repayment of Sangomar debt began 2024 | 4
+- bceao_bop24 | debt inflows 1,694.6 vs net FDI 1,963.1 | 0
+- bceao_bop24 | sector shares hydrocarbons 24.0 telecoms 20.9 mining 17.6 industry 13.1 construction 9.4 energy 7.4 | 36
+- bceao_bop24 | primary income balance -3.7 / -5.5 % of GDP | 5
+- bceao_bop24 | groundnut seed export restriction Q4 2024, shift to crude oil | 6
+- bceao_chrono | WAEMU treaty signed 10 Jan 1994 Dakar | 0
+- bceao_chrono | devaluation 12 Jan 1994 50% | 7
+- bceao_chrono | euro peg 1 Jan 1999 655.957 | 0
+- bceao_chrono | exit of BFA MLI NER 29 Jan 2025 | 7
+- bceao_chrono | customs union 1 Jan 2000 / treaty in force 1 Aug 1994 | 2
+- bceao_chrono | AES created 16 Sep 2023 / Guinea-Bissau joined WAEMU 2 May 1997 | 0
+- bceao_hist | 655.957 since 1 Jan 1999 / 1994 devaluation | 3
+- bceao_umoa | 8 member states list | 4
+- bceao_rpm_2026_03 | first LNG shipment 2025 | 1
+- imf_cr1928 | SNE discovered 2014, GTA 2016 shared with Mauritania | 56
+- imf_cr1928 | production expected 2022 | 22
+- imf_cr1928 | owners: Cairn 40 Woodside 35 FAR 15 Petrosen 10, Kosmos 30 BP 60 | 33
+- imf_cr1928 | revenue 0.5% 2022, 0.9% 2023, 1.5% avg 25 years, 3% peak 2030, 1.6% 2024-2040 | 23
+- imf_cr23250 | intergenerational fund at least 10 percent | 14
+- imf_pr25282 | 74.4 to 111.0, 118.8 end-2024, reconciliation audit firm | 9
+- imf_pr26282 | non-hydrocarbon growth 4.7 percent Q1 2026 | 4
+- imf_pr0478 | HIPC completion point April 2004 | 5
+- wb_cpf | location westernmost, Sahel, gateway, close to markets | 28
+- wb_cpf | French official, Wolof | 3
+- wb_cpf | never a military coup, multi-party since 1976 | 1
+- wb_cpf | Plan Senegal Emergent 2014, upper-middle-income by 2035 | 14
+- wb_cpf | 473 million barrels | 3
+- wb_cpf | Dakar-Bamako corridor | 20
+- wb_cpf | independence from France 1960 | 2
+- wb_cpf | quarter of population in Dakar region, 0.3% of territory | 12
+- wb_cpf | borders list, Gambia enclave, Cabo Verde | 11
+- wb_cpf | page 9 independence quote | 1
+- wb_ieg2006 | 1994 devaluation causes: terms of trade, French franc appreciation, could not devalue alone | 20
+- wb_ieg2006 | independence 1960 (p.15) | 1
+- wb_sal1980 | SAL approved 18 Dec 1980, first West African | 5
+- wb_hipc2004 | HIPC completion point 2004 | 81
+- wb_oed1989 | first structural adjustment loan 1980 | 202
+- wb_mpo_apr2026 | already at capacity / eases from 2025 peak / 2.2% 2026 / CA 6.2% 2026 | 8
+- wb_mpo_apr2026 | debt 111.0 / 122.7 / 118.9, CA -12.5 / -5.5, Court of Auditors 99.7 / 12.3 | 12
+- wb_overview | President Faye | 3
+- wb_overview | Dakar region quarter of population 0.3% of territory | 5
+- wb_overview | borders / westernmost / population 18,032,473 | 11
+- wb_db_statement | 16 Sept 2021 discontinue, quote on irregularities | 10
+- wto_member | WTO member 1 Jan 1995, GATT 27 Sep 1963 | 1
+- wto_ldc | Senegal on LDC list | 1
+- wto_pta_sen | AGOA 18 May 2000, EBA no end date, Senegal beneficiary | 5
+- wto_tpr2003 | 700 km coast, EEZ 180,000 km2, borders | 9
+- fr_19191 | AGOA extended to 31 Dec 2028 by Public Law 119-103, Senegal designated 2026 | 20
+- fr_08347 | USTR April 2026 poultry quote | 4
+- ecowas_press | goods keep ECOWAS treatment until further notice | 0
+- ecowas_69_key | Senegal's president chairs ECOWAS since 19 July 2026 | 5
+- ecowas_69_final | bilateral trade deals risk undermining customs union | 0
+- afcfta_status | Senegal ratified 12 March 2019, schedule adopted, not in national law, not trading; Ghana and Nigeria trading | 15
+- au_afcfta | signed 21 March 2018, in force 30 May 2019, 54 signatories, Senegal ratification 12/03/2019 | 0
+- au_invest | Investment Protocol adopted/signed 19 Feb 2023, BITs terminated within 5 years | 1
+- afcfta_sez1 | SEZ goods get preferences only if rules of origin met | 0
+- afcfta_sez2 | SEZ goods get preferences only if rules of origin met | 3
+- faolex_06 | Law 2017-06: targets agribusiness, services, IT, tourism, medical, manufacturing, 25 years | 28
+- faolex_07 | Law 2017-07: 3% tax on domestic turnover, approval withdrawn | 8
+- wir2026 | Senegal among 7 LDCs with new ISDS cases 2025 | 13
+- wir2026 | 2025 Investment Code, Strategic Investment Regime, Socially Responsible | 9
+- wir2026 | financial centres and investment hubs list, UK both | 43
+- wir2019 | Senegal early export zones 1970s | 10
+- sn_tariff | 12.0 simple avg, 100% bound, 30 max bound, 38.6 peaks, 15.7 agri, 11.5 non-agri, 9.2 weighted, 35 max applied | 82
+- wgi_method | percentile ranks retired | 4
+- cpi_method | scores comparable from 2012, ranks move with country count | 10
+- pip_ehcvm | EHCVM harmonized WAEMU survey 2018 | 64
+- bceao_bulletin_sep26 | WAEMU inflation 2025 average 0.0, Senegal 1.4, Sept 2026 1.0 vs 1.9 | 80
