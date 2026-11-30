@@ -6,7 +6,7 @@ import { useSiteData } from '../lib/useSiteData'
 import { NavSections, SectionBar, useActiveSection, useSectionLinks } from './SectionNav'
 
 /** Folds that hold page or chart text: opened before printing and closed again after, so a printout has every note and source. */
-const PRINT_FOLDS = 'details.chart-more, details.from-class-more, details.page-toc-fold'
+const PRINT_FOLDS = 'details.chart-more, details.from-class-more, details.page-toc-fold, details.text-fold'
 
 function usePrintOpensFolds() {
   useEffect(() => {

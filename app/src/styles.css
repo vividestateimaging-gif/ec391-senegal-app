@@ -424,6 +424,65 @@ code {
   margin-bottom: 0;
 }
 
+/* A page section folded under its heading ("A note on the data",
+   FOLDED_SECTION in lib/pages.ts), closed at first. */
+.text-fold {
+  max-width: 70ch;
+  margin: 36px 0 12px;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+.text-fold > summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 10px 2px;
+  cursor: pointer;
+  list-style: none;
+}
+.text-fold > summary::-webkit-details-marker {
+  display: none;
+}
+.text-fold > summary::before {
+  content: '';
+  flex: 0 0 auto;
+  width: 9px;
+  height: 9px;
+  margin: 0 2px 0 4px;
+  border-right: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+  transform: rotate(-45deg);
+  transition: transform 0.15s ease;
+}
+.text-fold[open] > summary::before {
+  transform: rotate(45deg);
+}
+.text-fold-title {
+  flex: 1 1 auto;
+  margin: 0;
+  font-size: 26px;
+}
+h3.text-fold-title {
+  font-size: 21px;
+}
+.text-fold-hint {
+  flex: 0 0 auto;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.text-fold > summary:hover .text-fold-hint {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.text-fold-body {
+  padding: 4px 0 12px;
+}
+.text-fold-body > .prose:first-child > :first-child {
+  margin-top: 0;
+}
+
 /* "On this page": the h2 sections of a long page. */
 .page-toc {
   max-width: 70ch;
@@ -849,9 +908,16 @@ code {
   line-height: 1.6;
   white-space: nowrap;
 }
+/* The footnote's first sentence, never folded (Chart.tsx, lib/noteLead.ts). */
+.chart-foot p.chart-note-lead {
+  margin: 10px 0 0;
+}
 /* The one visible line under the takeaway: units and the first source. */
 .chart-foot p.chart-brief {
   margin: 10px 0 0;
+}
+.chart-foot p.chart-note-lead + p.chart-brief {
+  margin-top: 4px;
 }
 /* One toggle for the note, every source, the numbers and the chart file. */
 .chart-more {
@@ -2260,11 +2326,14 @@ code {
   .table-hint,
   .table-frame::before,
   .table-frame::after,
-  .chart-more > summary {
+  .chart-more > summary,
+  .text-fold-hint,
+  .text-fold > summary::before {
     display: none !important;
   }
   /* Folded notes and sources print in full (components/Layout.tsx also opens them before printing). */
-  .chart-more::details-content {
+  .chart-more::details-content,
+  .text-fold::details-content {
     content-visibility: visible;
     display: contents;
   }

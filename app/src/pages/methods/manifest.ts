@@ -1,9 +1,10 @@
 // Reads data/MANIFEST.csv for the data dictionary on the Methods page and
 // groups its rows by who published each file.
 //
-// The approval lists below mirror APPROVED_DOMAINS in scripts/validate_charts.py
-// and the lists in SOURCES.md. When Professor Ramondo answers on a pending
-// source, update all three together.
+// The approval lists below mirror the hosts in SOURCES.md (DECISIONS.md
+// G3.12): its Approved table, its Needs clearance table and its Not used
+// list. When Professor Ramondo answers on a pending source, update SOURCES.md,
+// these lists and APPROVED_DOMAINS in scripts/validate_charts.py together.
 
 export interface ManifestRow {
   file: string
@@ -25,27 +26,40 @@ export interface ManifestGroup {
 
 export const CODE_GROUP = 'Made by our code'
 
+/**
+ * The Approved table of SOURCES.md, one entry per publisher. A host counts
+ * with its subdomains (data.worldbank.org is worldbank.org). Only UN Comtrade
+ * is approved at the United Nations, so its two hosts are listed instead of
+ * all of un.org (comtradeapi.un.org is UN Comtrade's own data service).
+ */
 const APPROVED = [
+  // World Bank: WDI, WGI, B-READY and Doing Business, LPI, WITS, GVC indicators
   'worldbank.org',
+  'transparency.org',
+  'transparencycdn.org',
+  // UNDP Human Development Index
+  'undp.org',
   'imf.org',
   'oecd.org',
+  // UNCTADstat, the IIA Navigator, the World Investment Report
   'unctad.org',
+  // WTO RTA database, documents, Data Portal
   'wto.org',
-  'un.org',
+  'designoftradeagreements.org',
+  'comtrade.un.org',
+  'comtradeapi.un.org',
   'cepii.fr',
   'oec.world',
-  'upenn.edu',
+  // Penn World Table
   'rug.nl',
+  'dataverse.nl',
+  // WIOD, Eora and UNCTAD-Eora
   'wiod.org',
   'worldmrio.com',
-  'designoftradeagreements.org',
-  'transparency.org',
-  'undp.org',
   'fdimarkets.com',
+  // National sources
   'ansd.sn',
   'bceao.int',
-  'dataverse.nl',
-  'transparencycdn.org',
 ]
 /** Official texts and the CEPII distances wait for the professor's clearance. */
 const PENDING = ['ecowas.int', 'au.int', 'au-afcfta.org', 'ustr.gov', 'govinfo.gov', 'faolex.fao.org']

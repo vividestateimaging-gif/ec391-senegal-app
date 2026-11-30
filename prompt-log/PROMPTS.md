@@ -8389,3 +8389,103 @@ Added Nov 29 23:29 from Cayden's Gate 3 answers. Edit only content/s2.md, conten
 
 When finished, set Status: done in the progress file with a final report, and reply with a short summary: each done_when item met or not, checks run and their results, files changed, any home-page sentence that needs changing, and AI-check candidates.
 ```
+
+### 2026-11-30 07:29 | Cayden Khullar | human prompt | session aaed1c0c-e6c3-4e7d-8d11-e6aa06a6553a
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-30 07:30 | Claude (directed by Cayden Khullar) -> subagent `research-writer` (opus) | F-20261129-10 home Gate 3 fixes | session aaed1c0c-e6c3-4e7d-8d11-e6aa06a6553a
+
+```text
+You are running queue task F-20261129-10 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read CLAUDE.md and DECISIONS.md first.
+
+Keep a progress file at `reviews/fix/F-20261129-10.md`. If it already exists, resume from it.
+
+## Task: Gate 3 (home): years on the ECOWAS and abundance figures, oil and gas start wording
+
+Task text (workflow_ref): `reviews/gate3-questions.md` items 10 (home) and 12 (home caveat); `reviews/verify-report.md` F7; `reviews/claims-report.md` section 3 and row 31. Read those passages.
+
+**Done when:** content/home.md says the ECOWAS 0.5% of partner GDP and 33% of exports are 2024 figures and the abundance ratios 4.5 and 0.84 are 2023, and "began producing oil and gas in 2024" becomes "first oil in June 2024, first gas at the very end of 2024 and LNG exports from 2025" (or equivalent with the same facts). Every home number still matches its cited chart after F-20261129-5, -7 and -8 (read their progress files `reviews/fix/F-20261129-5.md`, `-7.md`, `-8.md` for anything they flagged for home). check_content.py and check_cited_numbers.py on home show no new flags, validator passes.
+
+Flags already raised for home by the earlier fixes:
+- F-20261129-5 (s9): nothing on home needs to change.
+- F-20261129-7 (s4): content/home.md line 74 gives the abundance ratios 4.5 and 0.84 without the year 2023. Optional: home could cite s4-top5-rca-hs4 for "phosphoric acid, RCA 242 at the heading level" next to the chapter rank it already gives. Take this only if it is a clean, verifiable addition.
+- F-20261129-8 (s6): no home number moves. check_cited_numbers found all 374 home numbers.
+Verify every date you write (June 2024 first oil, end of 2024 first gas, LNG exports from 2025) against the cited chart or data/clean file and an approved source. Do not take them from memory or from this prompt. If the data say something different, write what the data say and log it.
+
+## Decisions that apply (DECISIONS.md)
+- G3.10 Add the year wherever page text gives a number without one (home is yours).
+- G3.12 (your part) Home oil and gas wording caveat.
+- G3.1 and G3.2 The BCEAO March 2026 report is no longer cited for the first LNG shipment. E12 rests on ANSD and BCEAO's 2024 report. The World Bank June 2024 update is cited only for the expectation, if at all.
+- G1.1 and D4 Case study framing, 19 months of production in the annual data and 28 in ANSD's monthly data.
+- G3.4 Section 9 ratios may use IMF, World Bank or BCEAO GDP. The IMF's 2025 net FDI of 3.3% of GDP on home is labelled as the IMF's ratio.
+- G1.2 Never call Senegal "upstream" from Eora alone.
+- G1.10 and D9 No election details.
+- D11 No internal ids (G1.x, T1.x) in page text.
+- G3.13 (context) Keep the pending-clearance banner and lines. F-20261129-12 removes them later.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+Home summarizes all sections. The rows its changed sentences touch:
+- 4.4 Does RCA match the Heckscher-Ohlin prediction? (s4-abundance-ratios, s4-endowments-table, s4-chapter-detail)
+- 7.2 PTAs: partner, year in force, scope. 7.3 Regional bloc and stage of integration.
+- 9.1 One policy, shock or episode distinctive to Senegal (s9-timeline, s9-export-mix, s9-monthly-ramp)
+- G2 Rankings with "of N". G5 Every number labelled with units and year.
+
+## Wave 1 source reports
+`reviews/wave1/` (case study options, oil and gas timeline, ANSD) only if you need background.
+
+## Notes from the queue
+Added Nov 29 23:29 from Cayden's Gate 3 answers (DECISIONS.md G3.10, G3.12). Runs after the s4, s6 and s9 fixes so home picks up their changes. Edit only content/home.md and reviews/. Another agent is working at the same time on app/: do not touch app/, charts/, analysis/ or data/. Keep the pending-clearance banner and lines (G3.13 removes them later). Plain text: short sentences, no em dashes or semicolons, no internal ids. Run Python with `.venv/bin/python <script>` using the relative path from the repo root (absolute paths to the venv Python were refused by the permission guard). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put any multi-step logic in a script under reviews/fix/scratch/F-20261129-10/. Run check_content.py, check_cited_numbers.py and find_internal_ids.py on home (find them under scripts/ or analysis/) before and after, and `.venv/bin/python scripts/validate_charts.py`. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-10.md. Never sign in anywhere.
+
+When finished, set Status: done in the progress file with a final report, and reply with a short summary: each done_when item met or not, checks run and their results (before and after), the exact sentences changed, and AI-check candidates.
+```
+
+### 2026-11-30 07:30 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | F-20261129-11 app Gate 3 fixes | session aaed1c0c-e6c3-4e7d-8d11-e6aa06a6553a
+
+```text
+You are running queue task F-20261129-11 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read CLAUDE.md and DECISIONS.md first.
+
+Keep a progress file at `reviews/fix/F-20261129-11.md`. If it already exists, resume from it.
+
+## Task: Gate 3 (app): heatmap true values, radar label, footnote first line, fold data notes, Methods host list, FDI legend
+
+Task text (workflow_ref): `reviews/gate3-questions.md` items 15, 17 (fold), 12 (Methods host list), 18 (FDI legend if the chart files could not do it), 14 (Prompt Log shows AI-CHECKS.md); `reviews/grade-report.md` fixes 2, 3 and 5; `reviews/claims-report.md` row 140. Read those passages.
+
+**Done when:**
+(a) The RCA heatmap prints the true RCA in each cell (from the field F-20261129-7 added, see `reviews/fix/F-20261129-7.md`) and keeps the capped z for colour, on laptop and in the phone layout as now.
+(b) The WGI radar's bottom axis label is not clipped at laptop width (1280 and 1440 px).
+(c) The first sentence of each chart note shows under the takeaway without a click, and the full note stays in the fold.
+(d) Each page's "A note on the data" block is folded (closed by default, clearly labelled, keyboard accessible).
+(e) The Methods data-dictionary host list in app/src/pages/methods/manifest.ts mirrors SOURCES.md's approved hosts (not all of un.org, no upenn.edu).
+(f) If `reviews/fix/F-20261129-8.md` says the FDI legend needs an app change, the FDI inflow charts show one legend entry per country.
+(g) The Prompt Log page shows the AI-CHECKS.md entries (no "No entries yet").
+npm run build passes, the render tests pass, no new console warnings, validator passes. A render check of the heatmap, the radar and one folded note is recorded in `reviews/fix/F-20261129-11.md`.
+
+## Decisions that apply (DECISIONS.md)
+- G3.15 Fix the three chart defects: the RCA heatmap prints the true value (the cap is for colour only), the radar's bottom label is not clipped at laptop width, and each footnote's first sentence shows without a click.
+- G3.17 Fold each "A note on the data" block. (The s9 watch table move was done in F-20261129-5.)
+- G3.12 (your part) The Methods host list mirrors SOURCES.md.
+- G3.14 Cayden's "Our take" for 14 candidates is in AI-CHECKS.md, so the Prompt Log page must show those entries.
+- G3.18 One legend entry per country on the FDI charts.
+- G3.13 (context) Keep the pending-clearance banner and the Methods "waiting for the professor" block. F-20261129-13 removes them later.
+- D11 No internal ids in page text.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- 4.1 RCA by sector, compared with 2-3 regional peers (s4-rca-heatmap)
+- 2.4 / 2.7 WGI governance indicators with ranks (the WGI radar)
+- G5 Label axes, units, footnotes, source on every figure/table (the footnote first line)
+- G6 Analyze AI output critically, keep prompts in Markdown (the Prompt Log page showing AI-CHECKS.md)
+- X5 Methods page with formulas and data dictionary
+
+## Wave 1 source reports
+Not needed for this task. SOURCES.md is the reference for the host list.
+
+## Notes from the queue
+Nov 30 06:33 from F-20261129-8: item (f) needs no app change, the FDI legend is fixed in the chart files (one series per country, preliminary_x [2025] drawn lighter and dotted). Check it renders that way in the render check. Also change "drawn apart" to "drawn lighter" in app/src/pages/MethodsPage.tsx line 187 (the 2025 FDI value).
+Heatmap true values (from F-20261129-7): data.text (opening year 2023), data.text_frames (same keys as data.frames), data.z_cap = 5. Until this lands, the heatmap note says each cell prints the true RCA but the app still prints the capped z.
+Added Nov 29 23:29 from Cayden's Gate 3 answers. Do not deploy: Cayden redeploys with `vercel deploy --prod --yes`. Edit only app/ and reviews/. Another agent is editing content/home.md at the same time: do not edit content/, charts/ or analysis/ (report anything needed there in the progress file). Run Python with `.venv/bin/python <script>` using the relative path from the repo root (absolute paths to the venv Python were refused by the permission guard). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under reviews/fix/scratch/F-20261129-11/. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-11.md. Never sign in anywhere.
+
+When finished, set Status: done in the progress file with a final report, and reply with a short summary: each done_when item (a) to (g) met or not, checks run and their results, files changed, anything needed outside app/, and AI-check candidates.
+```

@@ -1135,3 +1135,26 @@
   - Orchestrator checks: validator 146/146 (system python3 and venv), s6 and s7 check_numbers 0 failed, note lengths and the s6 debt chart window measured directly, changed files all inside each task's allowed scope, MANIFEST diff is one row. No app changes, so no app build.
   - F-20261129-11 notes updated: legend needs no app change, plus change "drawn apart" to "drawn lighter" in app/src/pages/MethodsPage.tsx line 187.
   - No new fix tasks. Prompt-log hook recorded both agent prompts (06:33), no errors. Next: F-20261129-10 (home) and F-20261129-11 (app) are ready.
+    
+    **Sections 2 and 7: all four items done.**
+    - **Business climate:** the topics chart has a source for all 16 series it shows (9 were missing).
+    - **WAEMU date:** the customs-union date (1 January 2000) is credited to the WTO, and the BCEAO only for the member list.
+    - **Section 7.7:** the wording now says "until ECOWAS settles the terms of its future relationship with them".
+    - **Economic zones note:** cut to 1,447 characters with no fact lost.
+    
+    **Checks:** all 146 charts pass the validator, the section 6 and section 7 number checks show 0 failures, and every changed file is inside each task's allowed scope. I didn't run the app build because no app files changed.
+    
+    **Needs you** (full list in `queue/NEEDS-YOU.md`):
+    - Send Packet 2 and email Ramondo today, then go to office hours Tuesday.
+    - **WAEMU date source:** the checker was partly wrong. The BCEAO chronology also gives 1 January 2000 (page 86). Write "add BCEAO as a second source" or "WTO only". If you say nothing, it stays WTO only.
+    - Write "Our take" for the 6 new AI-check candidates. The best one: "until further notice" came from the AI-written Wave 1 research notes, where it's about free movement of people, not goods. The older candidates still need a take too.
+    
+    **Next round:** the home page fixes and the app fixes are ready. I added two notes to the app task: the legend needs no app change, and one Methods page phrase should change from "drawn apart" to "drawn lighter".
+- 06:59 usage limit, sleeping 30 min
+- 07:29 round 1 started
+- 08:05 round (orchestrator log). Inbox empty. Nothing left running. Ran F-20261129-10 (research-writer, opus) and F-20261129-11 (app-builder, opus) in parallel, attempt 1 each. Queue updates from reviews/fix/scratch/orchestrator/round_20261130_0729_start.py and _end.py.
+  - F-20261129-10 (home): done. ECOWAS 0.5% and 33% labelled 2024, abundance 4.5 and 0.84 labelled 2023. Oil and gas start split into first oil June 2024 and first gas well 31 Dec 2024 (BCEAO 2024 BoP report, Box 3) and LNG exports from May 2025 (ANSD monthly). Years added to other home numbers under G3.10, plus the optional phosphoric acid HS 4 RCA sentence. check_cited_numbers 393 numbers 0 not found, check_content 0 warnings, find_internal_ids 0. 2 AI-check candidates.
+  - F-20261129-11 (app): done. (a) to (g) met: heatmap prints true RCA (also table view, CSV, tooltips), radar label not clipped at 1280 and 1440 px (plus a 320 px clip fixed), note first sentence shown under each takeaway, data notes folded, Methods hosts mirror SOURCES.md, FDI legend fine from the chart files, Prompt Log shows 14 AI-CHECKS entries. test:render 532/532, 0 console warnings. Not deployed. 4 AI-check candidates. It left two vite preview servers on ports 4191 and 4192 (stopping was refused).
+  - Orchestrator checks: validator 146/146, npm run build passes, every changed file inside each task's allowed scope (content/home.md, app/, reviews/).
+  - New fix tasks: F-20261130-1 (main: narrow validator APPROVED_DOMAINS and the SOURCES.md Comtrade row to the UN Comtrade hosts, drop upenn.edu) and F-20261130-2 (section-analyst, fable: move the s3 gravity lead-in above the folded data note). Both added to T6.3 deps, and -2 to F-20261129-12 deps.
+  - Blocked this round: my compound status command and the absolute venv Python path were refused by the permission guard. The relative form worked. Prompt-log hook recorded both agent prompts (07:30), no errors.

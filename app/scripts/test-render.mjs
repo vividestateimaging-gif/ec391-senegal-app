@@ -79,11 +79,11 @@ function prepare(...flags) {
   if (r.status !== 0) throw new Error(`prepare-data ${flags.join(' ')} failed`)
 }
 
-async function openPage(browser, { mobile = false, width = 390 } = {}) {
+async function openPage(browser, { mobile = false, width = 390, desktopWidth = 1280 } = {}) {
   const context = await browser.newContext(
     mobile
       ? { viewport: { width, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true }
-      : { viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 },
+      : { viewport: { width: desktopWidth, height: 900 }, deviceScaleFactor: 1 },
   )
   // Generous limits for clicks and screenshots: on a busy machine (other
   // agents building at the same time) a long page can take more than
@@ -147,6 +147,11 @@ async function inspect(page, id) {
       yTitle: plot ? [...plot.querySelectorAll('.g-ytitle text, .g-ytitle')].map((n) => n.textContent).join(' ') : null,
       units: txt('.chart-units'),
       note: txt('.chart-note'),
+      // The footnote's first sentence on the card (never inside a fold) and the whole note in the fold (G3.15).
+      noteLead: txt('.chart-note-lead'),
+      // Only a fold inside the card counts ("More detail" charts sit in a fold of their own by design).
+      noteLeadFolded: !!q('.chart-note-lead')?.closest('figure.chart details'),
+      noteFull: txt('.chart-note-full'),
       sources: txt('.chart-sources'),
       sourceLinks: [...fig.querySelectorAll('.chart-sources a')].map((a) => a.getAttribute('href')),
       takeaway: txt('.chart-takeaway'),
@@ -383,6 +388,15 @@ async function desktop(browser) {
   await page.waitForSelector('#ai-checks .doc-body')
   check('prompt log: PROMPTS.md rendered', (await page.locator('#prompts .doc-body h3').first().textContent()).includes('Prompt Log'))
   check('prompt log: AI-CHECKS.md rendered', (await page.locator('#ai-checks .doc-body h3').first().textContent()).includes('AI Checks'))
+  // G6 and DECISIONS.md G3.14: every entry under "## Entries" in AI-CHECKS.md shows, and "No entries yet" only when there are none.
+  const aiEntries = ((fs.readFileSync(path.join(ROOT, 'AI-CHECKS.md'), 'utf8').split(/^## Entries[ \t]*$/m)[1] ?? '').split(/^## /m)[0].match(/^### /gm) ?? []).length
+  const aiShown = await page.locator('#ai-checks .record-entry').count()
+  const aiEmpty = await page.locator('#ai-checks .record-empty').count()
+  check(
+    `prompt log: all ${aiEntries} AI check entries of AI-CHECKS.md shown${aiEntries ? ', no "No entries yet"' : ''}`,
+    aiShown === aiEntries && (aiEntries === 0 ? aiEmpty === 1 : aiEmpty === 0),
+    `${aiShown} shown, empty note ${aiEmpty}`,
+  )
   check('prompt log: download link for the Markdown file', (await page.locator('#prompts a[download]').getAttribute('href')).endsWith('/data/docs/PROMPTS.md'))
   await shot(page,{ path: path.join(SHOTS, 'desktop-prompt-log.png') })
 
@@ -983,8 +997,52 @@ async function sliderState(page, id) {
       ticktext: plot?.layout?.yaxis?.ticktext ?? null,
       texttemplate: t?.texttemplate ?? null,
       cellFont: t?.textfont?.size ?? null,
+      // What the cells, tooltips and table print, and the color bar labels Plotly drew (with "inside the svg").
+      text: t?.text ?? null,
+      tableCells: [...(fig?.querySelectorAll('.table-view tbody tr') ?? [])].map((tr) => [...tr.querySelectorAll('th, td')].map((c) => c.textContent.trim())),
+      barLabels: (() => {
+        const svg = plot?.querySelector('.main-svg')?.getBoundingClientRect()
+        if (!svg) return []
+        return [...plot.querySelectorAll('.colorbar .cbaxis text')]
+          .filter((n) => n.textContent)
+          .map((n) => {
+            const b = n.getBoundingClientRect()
+            // Plotly tilts crowded labels with a rotate() in their transform.
+            const turn = /rotate\(\s*(-?[\d.]+)/.exec(n.getAttribute('transform') ?? '')
+            return {
+              text: n.textContent,
+              inside: b.left >= svg.left - 0.5 && b.right <= svg.right + 0.5 && b.top >= svg.top - 0.5 && b.bottom <= svg.bottom + 0.5,
+              level: !turn || Math.abs(Number(turn[1])) < 0.5,
+            }
+          })
+      })(),
     }
   }, id)
+}
+
+/**
+ * A printed heatmap number ("109.3", "0.0000345", "1,234") is the file's
+ * value rounded for display: 1 decimal from 100, 2 from 1, 3 significant
+ * digits below 1. Checked by reading the number back, not by the app's rule.
+ */
+function printsValue(printed, value) {
+  if (value === null || value === undefined) return printed === 'n/a'
+  const p = Number(String(printed).replace(/,/g, ''))
+  if (!Number.isFinite(p)) return false
+  const a = Math.abs(value)
+  const tol = a >= 1000 ? 0.5 : a >= 100 ? 0.05 : a >= 1 ? 0.005 : a * 0.005
+  return Math.abs(p - value) <= tol + 1e-12
+}
+
+/** The first cell where a printed matrix does not show the file's values, or null. */
+function printedMismatch(printed, values) {
+  if (!Array.isArray(printed) || printed.length !== values.length) return `has ${Array.isArray(printed) ? printed.length : 0} rows, the file ${values.length}`
+  for (let i = 0; i < values.length; i++) {
+    for (let j = 0; j < values[i].length; j++) {
+      if (!printsValue(printed[i]?.[j], values[i][j])) return `row ${i + 1}, column ${j + 1} prints ${printed[i]?.[j]}, the file has ${values[i][j]}`
+    }
+  }
+  return null
 }
 
 async function controlFixtures(browser) {
@@ -1244,6 +1302,20 @@ async function realControls(browser) {
           const y = keys[k]
           if (st.value !== y) problems.push(`${c.id}: step ${k} shows ${st.value}, expected ${y}`)
           if (st.z !== JSON.stringify(c.data.frames[y])) problems.push(`${c.id}: cells for ${y} are not the ${y} frame`)
+          // A capped color scale (charts/SCHEMA.md): the cells and the table print the true values, never the cap (G3.15).
+          const truth = c.data.text_frames?.[y]
+          if (truth) {
+            const cells = printedMismatch(st.text, truth)
+            if (cells) problems.push(`${c.id}: ${y} cell ${cells}`)
+            const table = printedMismatch(st.tableCells.map((r) => r.slice(1)), truth)
+            if (table) problems.push(`${c.id}: ${y} table ${table}`)
+          }
+          if (typeof c.data.z_cap === 'number') {
+            const labels = st.barLabels.map((l) => l.text)
+            if (labels[labels.length - 1] !== `${c.data.z_cap} or more` || !st.barLabels.every((l) => l.inside && l.level)) {
+              problems.push(`${c.id}: color bar labels in ${y} are ${JSON.stringify(st.barLabels)}, the top should read "${c.data.z_cap} or more", level and inside the chart`)
+            }
+          }
           if (JSON.stringify(st.zrange) !== range0) problems.push(`${c.id}: color range changed in ${y}`)
           if (!st.caption.includes(`Showing ${y}`)) problems.push(`${c.id}: table caption does not say ${y}`)
           if (!String(st.scaleTitle).includes(y)) problems.push(`${c.id}: color bar title does not say ${y}`)
@@ -1335,6 +1407,52 @@ async function realControls(browser) {
   }
 }
 
+/**
+ * Laptop widths (1280 and 1440px): every radar axis name sits inside its
+ * chart. On a laptop the circle fills its box's height, and "Regulatory
+ * Quality" at the bottom of the WGI radar was cut (DECISIONS.md G3.15).
+ */
+async function radarFit(browser) {
+  const byPage = new Map()
+  for (const c of readCharts().filter((x) => x.type === 'radar')) {
+    const p = SECTION_PATH[String(c.section)]
+    if (p) byPage.set(p, [...(byPage.get(p) ?? []), c.id])
+  }
+  for (const desktopWidth of [1280, 1440]) {
+    for (const [pagePath, ids] of byPage) {
+      const { context, page, errors } = await openPage(browser, { desktopWidth })
+      await page.goto(`${BASE}${pagePath}`)
+      await waitAllCharts(page)
+      await openFolds(page)
+      const drawn = await page.evaluate(
+        (list) =>
+          list.map((id) => {
+            const plot = document.querySelector(`#chart-${id} .js-plotly-plot`)
+            const svg = plot?.querySelector('.main-svg')?.getBoundingClientRect()
+            const names = [...(plot?.querySelectorAll('g.angularaxistick text') ?? [])].map((t) => {
+              const b = t.getBoundingClientRect()
+              return { text: t.textContent, past: svg ? Math.max(svg.left - b.left, b.right - svg.right, svg.top - b.top, b.bottom - svg.bottom) : null }
+            })
+            return { id, names }
+          }),
+        ids,
+      )
+      const problems = drawn.flatMap((c) =>
+        c.names.length
+          ? c.names.filter((n) => n.past === null || n.past > 0.5).map((n) => `${c.id}: "${n.text}" runs ${n.past?.toFixed(1)}px past the chart's edge`)
+          : [`${c.id}: no axis names drawn`],
+      )
+      check(
+        `${desktopWidth}px ${pagePath}: every radar axis name sits inside its chart (${drawn.map((c) => `${c.id} ${c.names.length}`).join(', ')})`,
+        problems.length === 0,
+        problems.join(' | '),
+      )
+      check(`${desktopWidth}px ${pagePath} radars: no console errors`, errors.length === 0, errors.join(' || '))
+      await context.close()
+    }
+  }
+}
+
 /** Phone: the folded picker opens without sideways scrolling, and the heatmap fits its numbers. */
 async function realControlsPhone(browser) {
   {
@@ -1360,6 +1478,15 @@ async function realControlsPhone(browser) {
       Array.isArray(st.ticktext) && st.ticktext.some((t) => t.includes('<br>')) && String(st.scaleTitle).includes('<br>') && (st.texttemplate === null || st.cellFont >= 8),
       JSON.stringify({ tick: st.ticktext?.[0], title: st.scaleTitle, font: st.cellFont, tt: st.texttemplate }),
     )
+    // The flat color bar labels its cap "5+": "5 or more" ran past the chart's edge, or crowded the labels until Plotly tilted them.
+    const heat = readCharts().find((c) => c.id === 's4-rca-heatmap')
+    if (typeof heat?.data?.z_cap === 'number') {
+      check(
+        `phone heatmap: the color bar draws its top label "${heat.data.z_cap}+", level, and every label fits inside the chart`,
+        st.barLabels.length > 1 && st.barLabels[st.barLabels.length - 1].text === `${heat.data.z_cap}+` && st.barLabels.every((l) => l.inside && l.level),
+        JSON.stringify(st.barLabels),
+      )
+    }
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
     check('phone /comparative-advantage: no sideways scrolling', overflow <= 1, overflow)
     await shot(page.locator('#chart-s4-rca-heatmap'), { path: path.join(SHOTS, 'phone-rca-heatmap.png') })
@@ -1394,6 +1521,9 @@ const REAL_PAGES = [
 
 /** Home: its title is the site title (not from the text), no "On this page", no From class box (not a section). */
 const HOME = { path: '/', content: 'home' }
+
+/** "## " sections shown folded under their heading, the same rule as FOLDED_SECTION in src/lib/pages.ts (G3.17). */
+const FOLDED_SECTION = /^A note on\b/i
 
 const readText = (name) => fs.readFileSync(path.join(ROOT, 'content', `${name}.md`), 'utf8')
 const readCharts = () =>
@@ -1446,6 +1576,25 @@ function expected(p) {
   return { title, toc, blocks, placed, charts, shown, byId, citesClass: blocks.some((b) => b.text.includes('(class, ')) }
 }
 
+const flat = (s) => String(s ?? '').replace(/\s+/g, ' ').trim()
+
+/**
+ * G5 and DECISIONS.md G3.15: the footnote's first sentence shows on the card
+ * without a click, in the file's own words (it starts the note and ends a
+ * sentence), and the fold holds the whole note. Worked out from the chart
+ * file, not from the app's sentence rule.
+ */
+function noteLeadProblem(i, c) {
+  const note = flat(c.note)
+  if (!i.noteLead?.startsWith('Note: ')) return 'no footnote line on the card'
+  if (i.noteLeadFolded) return 'the footnote line is inside a fold'
+  const lead = i.noteLead.slice('Note: '.length)
+  if (!note.startsWith(lead)) return `the footnote line "${lead.slice(0, 60)}" is not the start of the note`
+  if (!/[.!?…]["'”’)\]]*$/.test(lead)) return `the footnote line "...${lead.slice(-40)}" does not end a sentence`
+  if (lead !== note && i.noteFull !== `Full note: ${note}`) return 'the fold does not hold the whole note'
+  return null
+}
+
 /** G5 and G2: every chart shows its axis titles (if it has axes), units, note, linked and dated sources, takeaway, and rank line. */
 async function labelProblems(page, charts) {
   const problems = []
@@ -1459,6 +1608,8 @@ async function labelProblems(page, charts) {
     if (!axes) problems.push(`${c.id}: axis title missing`)
     if (!i.units?.startsWith('Units:')) problems.push(`${c.id}: no units line`)
     if (!i.note?.startsWith('Note:')) problems.push(`${c.id}: no note`)
+    const lead = noteLeadProblem(i, c)
+    if (lead) problems.push(`${c.id}: ${lead}`)
     const dated = /^Sources?:/.test(i.sources ?? '') && (i.sources.match(/retrieved /g) ?? []).length === c.sources.length
     if (!dated || i.sourceLinks.length !== c.sources.length || !i.sourceLinks.every((h) => /^https?:\/\//.test(h))) problems.push(`${c.id}: sources not all linked and dated`)
     if (!i.takeaway?.startsWith('Takeaway.')) problems.push(`${c.id}: no takeaway`)
@@ -1507,14 +1658,21 @@ const MORE_DETAIL = [
 ]
 
 async function openFolds(page) {
-  const n = await page.evaluate(() => {
+  const { n, sections } = await page.evaluate(() => {
+    // Folded page sections ("A note on the data") first, so a chart fold inside one gets a visible box.
+    const textFolds = [...document.querySelectorAll('details.text-fold')]
+    textFolds.forEach((d) => {
+      d.open = true
+    })
     const folds = [...document.querySelectorAll('details.chart-fold')]
     folds.forEach((d) => {
       d.open = true
     })
-    return folds.length
+    return { n: folds.length, sections: textFolds.length }
   })
-  if (!n) return 0
+  if (!n && !sections) return 0
+  // A chart placed in a folded section is drawn once the section opens.
+  if (sections) await page.waitForTimeout(150)
   await page.waitForFunction(() => [...document.querySelectorAll('details.chart-fold')].every((d) => d.querySelector('figure.chart')), null, { timeout: 90000 })
   await waitAllCharts(page)
   return n
@@ -1536,6 +1694,27 @@ async function realPages(browser) {
       `${p.path}: the cross-check charts start folded and undrawn (${folded.length})`,
       JSON.stringify(foldState.map((f) => f.id).sort()) === JSON.stringify([...folded].sort()) && foldState.every((f) => !f.open && !f.drawn),
       JSON.stringify(foldState),
+    )
+    // "A note on ..." sections start folded to their heading line (DECISIONS.md G3.17), read from the text.
+    const wantSections = want.blocks.flatMap((b) => b.h2.filter((h) => FOLDED_SECTION.test(h)))
+    const sectionState = await page.evaluate(() =>
+      [...document.querySelectorAll('details.text-fold')].map((d) => {
+        const h = d.querySelector(':scope > summary > .text-fold-title')
+        return {
+          title: h?.textContent ?? null,
+          id: h?.id ?? null,
+          tag: h?.tagName ?? null,
+          open: d.open,
+          height: Math.round(d.getBoundingClientRect().height),
+          summary: Math.round(d.querySelector(':scope > summary').getBoundingClientRect().height),
+        }
+      }),
+    )
+    check(
+      `${p.path}: every "A note on ..." section starts folded to its heading line, with its anchor id (${wantSections.length})`,
+      JSON.stringify(sectionState.map((s) => s.title)) === JSON.stringify(wantSections) &&
+        sectionState.every((s) => !s.open && s.tag === 'H2' && s.id === slugify(s.title ?? '') && s.height <= s.summary + 2),
+      JSON.stringify(sectionState),
     )
     await openFolds(page)
     const got = await page.evaluate((blockIds) => {
@@ -1561,7 +1740,7 @@ async function realPages(browser) {
             boxAfterIntro: follows(firstProse, box) && (firstH2 ? follows(box, firstH2) : !!box?.nextElementSibling?.matches('.prose')),
           }
         }),
-        headings: [...document.querySelectorAll('.prose h2, .prose h3, .prose h4, .block-heading, .text-box-title')].map(txt),
+        headings: [...document.querySelectorAll('.prose h2, .prose h3, .prose h4, .block-heading, .text-box-title, .text-fold-title')].map(txt),
         proseText: [...document.querySelectorAll('.prose')].map((e) => e.textContent).join(' '),
         textBoxes: [...document.querySelectorAll('.text-box')].map((b) => ({ title: txt(b.querySelector('.text-box-title')), body: txt(b.querySelector('.prose')) })),
         figures: Object.fromEntries([...document.querySelectorAll('figure.chart')].map((f) => [f.id.replace(/^chart-/, ''), f.dataset.state])),
@@ -1692,7 +1871,42 @@ async function realPages(browser) {
       top: document.getElementById('chart-s3-baci-vs-wdi')?.getBoundingClientRect().top ?? null,
     }))
     check('a link to a folded chart (/trade#chart-s3-baci-vs-wdi) opens its fold, draws it and scrolls to it', r.open === true && r.top !== null && r.top >= 0 && r.top < 200, JSON.stringify(r))
+    const inNote = await page.evaluate(() => document.getElementById('chart-s3-baci-vs-wdi')?.closest('details.text-fold')?.open ?? null)
+    check('the chart sits in the folded "A note on the data" section, and the link opened that fold too', inNote === true, String(inNote))
     check('link to a folded chart: no console errors', errors.length === 0, errors.join(' || '))
+    await context.close()
+  }
+  // A link to a folded section's heading opens it and lands on it. Its line works with the keyboard.
+  {
+    const { context, page, errors } = await openPage(browser)
+    await page.goto(`${BASE}/comparative-advantage#a-note-on-the-data`)
+    await waitAllCharts(page)
+    await page.waitForTimeout(1500)
+    const r = await page.evaluate(() => ({
+      open: document.getElementById('a-note-on-the-data')?.closest('details.text-fold')?.open ?? null,
+      top: document.getElementById('a-note-on-the-data')?.getBoundingClientRect().top ?? null,
+    }))
+    check('a link to a folded section (/comparative-advantage#a-note-on-the-data) opens it and lands on its heading', r.open === true && r.top !== null && r.top >= 0 && r.top < 200, JSON.stringify(r))
+    await page.goto(`${BASE}/trade-policy`)
+    await waitAllCharts(page)
+    const summary = page.locator('details.text-fold > summary').first()
+    await summary.focus()
+    const focused = await page.evaluate(() => document.activeElement?.matches('details.text-fold > summary') ?? false)
+    const isOpen = () => page.evaluate(() => document.querySelector('details.text-fold').open)
+    const closedAtFirst = (await isOpen()) === false
+    await page.keyboard.press('Enter')
+    await page.waitForTimeout(150)
+    const opened = await isOpen()
+    const hint = await page.evaluate(() => document.querySelector('details.text-fold .text-fold-hint')?.textContent ?? null)
+    await page.keyboard.press('Space')
+    await page.waitForTimeout(150)
+    const closed = (await isOpen()) === false
+    check(
+      'a folded section takes keyboard focus, Enter opens it ("Hide") and Space closes it',
+      focused && closedAtFirst && opened && hint === 'Hide' && closed,
+      JSON.stringify({ focused, closedAtFirst, opened, hint, closed }),
+    )
+    check('folded section links and keys: no console errors', errors.length === 0, errors.join(' || '))
     await context.close()
   }
 }
@@ -1877,7 +2091,8 @@ async function measureFit(page, files) {
       const titles = [...plot.querySelectorAll('.infolayer g[class^="g-"][class$="title"]:not(.g-gtitle) text')]
         .filter((t) => t.textContent)
         .map((t) => ({ text: t.textContent, past: past(t) }))
-      const ticks = [...plot.querySelectorAll('g.xtick text, g.ytick text')]
+      // Radar axis names (g.angularaxistick) count as tick labels too.
+      const ticks = [...plot.querySelectorAll('g.xtick text, g.ytick text, g.angularaxistick text')]
         .filter((t) => t.textContent && t.getBoundingClientRect().width > 0)
         .map((t) => ({ text: t.textContent, past: past(t) }))
       return [{ id: f.id.replace(/^chart-/, ''), titles, ticks }]
@@ -1966,6 +2181,7 @@ async function main() {
     await realHome(browser)
     await realAnswers(browser)
     await realControls(browser)
+    await radarFit(browser)
     await intercepted(browser)
     await mobile(browser)
     await realPagesPhone(browser)

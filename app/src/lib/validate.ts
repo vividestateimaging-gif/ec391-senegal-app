@@ -202,6 +202,59 @@ function checkMatrix(z: unknown, nRows: number, nCols: number, label: string, er
   })
 }
 
+/**
+ * A capped heatmap (charts/SCHEMA.md): data.z_cap is where the color stops,
+ * data.text and data.text_frames hold the true values that the cells, the
+ * tooltips and the table print. A text matrix of the wrong shape, or a year
+ * without its text, would print wrong numbers, so those are errors. A cell
+ * whose color value is not its true value capped at z_cap is a warning.
+ */
+function checkHeatmapText(d: Obj, nRows: number, nCols: number, errors: string[], warnings: string[]) {
+  const cap = d.z_cap
+  if (cap !== undefined && (typeof cap !== 'number' || !Number.isFinite(cap))) {
+    errors.push(`data.z_cap must be a number`)
+    return
+  }
+  const before = errors.length
+  if (d.text !== undefined) checkMatrix(d.text, nRows, nCols, 'data.text', errors)
+  if (d.text_frames !== undefined) {
+    if (!isObj(d.text_frames)) {
+      errors.push(`data.text_frames must be an object such as {"2013": [[...]], "2023": [[...]]}`)
+    } else if (!isObj(d.frames)) {
+      warnings.push(`data.text_frames is only used with data.frames`)
+    } else {
+      const want = Object.keys(d.frames).sort()
+      const got = Object.keys(d.text_frames).sort()
+      if (JSON.stringify(want) !== JSON.stringify(got)) {
+        errors.push(`data.text_frames must have the same years as data.frames (${want.join(', ')}), not ${got.join(', ')}`)
+      }
+      for (const [k, m] of Object.entries(d.text_frames)) checkMatrix(m, nRows, nCols, `data.text_frames["${k}"]`, errors)
+    }
+  }
+  if (errors.length > before) return
+  const capped = (v: number) => (typeof cap === 'number' ? Math.min(v, cap) : v)
+  const agrees = (z: unknown, text: unknown, label: string) => {
+    if (!Array.isArray(z) || !Array.isArray(text)) return
+    for (let i = 0; i < z.length; i++) {
+      for (let j = 0; j < (z[i] as unknown[]).length; j++) {
+        const zv = (z[i] as unknown[])[j]
+        const tv = (text[i] as unknown[])[j]
+        const same =
+          (zv === null && tv === null) ||
+          (typeof zv === 'number' && typeof tv === 'number' && Math.abs(zv - capped(tv)) <= 1e-6 * Math.max(1, Math.abs(zv)))
+        if (!same) {
+          warnings.push(`${label} row ${i + 1}, column ${j + 1}: the color value ${String(zv)} is not the printed value ${String(tv)}${typeof cap === 'number' ? ` capped at ${cap}` : ''}`)
+          return
+        }
+      }
+    }
+  }
+  if (d.text !== undefined) agrees(d.z, d.text, 'data.z')
+  if (isObj(d.frames) && isObj(d.text_frames)) {
+    for (const [k, m] of Object.entries(d.frames)) agrees(m, d.text_frames[k], `data.frames["${k}"]`)
+  }
+}
+
 function checkData(type: ChartType, d: Obj, c: Obj, errors: string[], warnings: string[]) {
   if (SERIES_TYPES.includes(type)) {
     if (!Array.isArray(d.series) || d.series.length === 0) {
@@ -275,6 +328,7 @@ function checkData(type: ChartType, d: Obj, c: Obj, errors: string[], warnings: 
     if (d.zmid !== undefined && (typeof d.zmid !== 'number' || !Number.isFinite(d.zmid))) {
       errors.push(`data.zmid must be a number`)
     }
+    checkHeatmapText(d, nRows, nCols, errors, warnings)
     if (c.year_slider === true && d.frames === undefined) warnings.push(`year_slider is true but data.frames is missing`)
     return
   }

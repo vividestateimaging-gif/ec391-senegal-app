@@ -1,0 +1,442 @@
+146 notes, 0 are one sentence
+lead length min 60, median 122, p90 210, max 281
+flagged 0:
+
+gravity-coefficients [120/1494] 
+  LEAD: log(exports) = a + b1 log(GDP partner) + b2 log(distance) + c1 border + c2 France + c3 ECOWAS + c4 WAEMU + year effects.
+  NEXT: No importer fixed effects (one exporter). Standard errors (in parentheses) are clustered b
+gravity-distance-elasticity-by-year [92/728] 
+  LEAD: Each point is a separate OLS on that year's positive export flows, with HC1 standard errors.
+  NEXT: The core line uses log GDP and log distance only, the same regressors as the class slide (
+gravity-distance-scatter [108/456] 
+  LEAD: Bubble size is proportional to the square root of partner GDP (current US$), so bubble area scales with GDP.
+  NEXT: The fitted line is a simple regression of log exports on log distance for 2024 alone, with
+gravity-partner-residuals [97/475] 
+  LEAD: Ratio = exp(mean of log observed minus log predicted) over 2020-2024, from the pooled OLS models.
+  NEXT: Partners ranked by total exports over the window, top 20 shown, each with at least three y
+gravity-peer-distance-elasticity [205/1265] 
+  LEAD: Same specification for every exporter: log exports on log partner GDP and log distance from the exporter's capital, pooled 2003-2024 with year effects, positive flows, standard errors clustered by partner.
+  NEXT: Partner universe is every BACI importer with World Bank coordinates and WDI GDP. Coordinat
+gravity-predicted-vs-observed [64/449] 
+  LEAD: Her Problem Set 1 method plots predicted against observed trade.
+  NEXT: Our prediction uses partner GDP, distance, the four dummies and the 2024 year effect from 
+s1-enrollment [132/546] 
+  LEAD: Gross enrollment ratio: pupils at a level, of any age, as a % of the official age group (WDI SE.PRM.ENRR, SE.SEC.ENRR, SE.TER.ENRR).
+  NEXT: It can pass 100 when older or repeating pupils enroll. Each level uses the latest year in 
+s1-facts-table [266/1019] 
+  LEAD: Text facts come only from approved sources cited in research/profile-brief.md. analysis/s1/profile.py checks each one against its quote in t16_brief_evidence.csv, and the profile data script (scripts/t16_profile_data.py) matched every quote to the saved source file.
+  NEXT: Numbers are computed from WDI or read out of those quotes. Capital, region and income grou
+s1-growth-decomposition [121/350] 
+  LEAD: Index, 1960 = 100. Real GDP = WDI real GDP per person (NY.GDP.PCAP.KD, constant 2015 US$) times population (SP.POP.TOTL).
+  NEXT: Average yearly growth 1960 to 2025: real GDP 3.2%, population 2.7%, real GDP per person 0.
+s1-hdi-trend [99/521] 
+  LEAD: Human Development Index (UNDP HDR 2025), a 0 to 1 summary of life expectancy, schooling and income.
+  NEXT: Ranks are ours, computed from the 2023 HDI values of the 193 economies that have one. They
+s1-human-development-table [129/909] 
+  LEAD: Ranks: 1 = highest value, World Bank economies only, Sub-Saharan Africa = the 48 World Bank Sub-Saharan economies in regions.csv.
+  NEXT: UNDP rows rank every economy in the HDR 2025 file with a value that year (193 to 195 econo
+s1-income-peers [69/587] 
+  LEAD: Real GDP per person in constant 2015 US dollars (WDI NY.GDP.PCAP.KD).
+  NEXT: Sub-Saharan Africa is the World Bank aggregate (SSF). Default view: Senegal, Côte d'Ivoire
+s1-income-timeline [92/670] 
+  LEAD: Real GDP per person in constant 2015 US dollars (WDI NY.GDP.PCAP.KD), Senegal, 1960 to 2025.
+  NEXT: The 1960 level was 1,151 dollars and the 2025 level 1,582. The low point was 935 dollars i
+s1-life-expectancy [109/355] 
+  LEAD: Life expectancy at birth in years (WDI SP.DYN.LE00.IN). Sub-Saharan Africa is the World Bank aggregate (SSF).
+  NEXT: Rank 1 = longest life expectancy, among the 217 economies with a 2024 value, aggregates dr
+s1-literacy [72/594] 
+  LEAD: Adult literacy rate, % of people aged 15 and older (WDI SE.ADT.LITR.ZS).
+  NEXT: Points are survey or census years only. Senegal has 11 values from 2002 to 2023, and they 
+s1-phases-table [253/525] 
+  LEAD: Growth rates are compound yearly rates between the last year of the previous phase and the last year of the phase (phase 1 starts from 1960), so the three growth columns fit together: (1 + GDP growth) = (1 + population growth) x (1 + per-person growth).
+  NEXT: Real GDP is WDI real GDP per person (NY.GDP.PCAP.KD, constant 2015 US$) times population (
+s1-timeline-events [116/527] 
+  LEAD: 11 dated events from t16_timeline_events.csv, the timeline file of our profile research (research/profile-brief.md).
+  NEXT: Each one is backed by quotes that the profile data script (scripts/t16_profile_data.py) ch
+s2-bready-pillars [281/609] 
+  LEAD: B-READY 2025 scores 100 economies on three pillars: the rules firms must follow (Regulatory Framework), the services and institutions the government provides to support them (Public Services), and how easily firms comply and use those services in practice (Operational Efficiency).
+  NEXT: The World Bank publishes no overall B-READY score or rank, so we rank each pillar on its o
+s2-bready-topics [187/472] 
+  LEAD: Ranks are ours, computed from each score among the 100 economies B-READY 2025 covers (global) and the 27 Sub-Saharan economies among them (regional), 1 = best, ties share the better rank.
+  NEXT: The World Bank gives no overall score or rank. The ten topics follow a firm from entry to 
+s2-cpi-ranks [113/357] 
+  LEAD: Ranks are computed from the score, 1 = least corrupt, ties share the better rank, and equal TI's published ranks.
+  NEXT: N = countries scored that year. Sub-Saharan Africa = World Bank Sub-Saharan economies scor
+s2-cpi-trend [102/578] 
+  LEAD: Transparency International scores perceived public-sector corruption from expert and business surveys.
+  NEXT: Scores are comparable only from 2012 on, so earlier editions are left out. TI warns that r
+s2-doing-business [224/751] 
+  LEAD: Doing Business 2020 was the last edition. The World Bank discontinued the report on 16 September 2021, "after data irregularities on Doing Business 2018 and 2020 were reported internally in June 2020" (World Bank statement).
+  NEXT: It is shown only as old context, and B-READY 2025 is the current measure. Global ranks are
+s2-gdp-levels [187/687] 
+  LEAD: Current US$ converts GDP at market exchange rates. PPP converts it at purchasing power parity, which prices the same goods the same way in every country, in current international dollars.
+  NEXT: The PPP figure divided by the dollar figure is about 1 over Senegal's price level relative
+s2-gdp-peers [130/353] 
+  LEAD: GDP at market exchange rates. The Sub-Saharan Africa total is not drawn because a regional sum is not comparable with one economy.
+  NEXT: Size ranks (1 = largest) use 2024, the latest year with near-complete coverage (200 econom
+s2-gdp-per-capita-ppp [114/502] 
+  LEAD: PPP values output at the same prices in every country, so it is the better measure for comparing living standards.
+  NEXT: It is in current international dollars, so the rise over time includes inflation. Sub-Saha
+s2-gdp-per-capita-usd [60/384] 
+  LEAD: GDP divided by midyear population, at market exchange rates.
+  NEXT: Sub-Saharan Africa is the World Bank aggregate. Ranks (1 = richest) use 2024, the latest y
+s2-gini [92/919] 
+  LEAD: Gini index of household consumption per person from the same surveys as the poverty figures.
+  NEXT: 0 means everyone has the same, 100 means one person has everything. The World Bank publish
+s2-index-ranks [86/863] 
+  LEAD: Ranks: 1 = best, ties share the better rank, N = economies the index covers that year.
+  NEXT: Sub-Saharan Africa = World Bank Sub-Saharan economies the index covers. WGI and CPI cover 
+s2-lpi-components [136/985] 
+  LEAD: The LPI rates how well a country moves goods across its borders, from 1 (low) to 5 (high), based on a survey of logistics professionals.
+  NEXT: Customs: efficiency of the clearance process. Infrastructure: quality of trade- and transp
+s2-lpi-ranks [72/542] 
+  LEAD: Ranks are computed from the score, 1 = best, ties share the better rank.
+  NEXT: N = economies scored in 2018, World Bank aggregates excluded. Our ranks equal the official
+s2-lpi-trend [214/784] 
+  LEAD: The LPI is published in survey editions, not every year. Senegal's global rank by edition (1 = best): 101 of 150 (2007), 58 of 155 (2010), 110 of 155 (2012), 101 of 160 (2014), 132 of 160 (2016), 141 of 160 (2018).
+  NEXT: Its Sub-Saharan rank: 16 of 39 (2007), 2 of 36 (2010), 17 of 38 (2012), 11 of 42 (2014), 2
+s2-macro-ranks [122/324] 
+  LEAD: N = economies with a value, World Bank aggregates excluded. Sub-Saharan Africa membership from the World Bank region list.
+  NEXT: Levels are ranked in the latest year with near-complete coverage, because many economies h
+s2-poverty-215 [166/991] 
+  LEAD: This is the line in the course guidelines. It is the line WDI used Sep 2022 to May 2025, so these values come from the April 2025 WDI archive and will not be revised.
+  NEXT: Points are household survey years, so the gaps between them are long. Survey change: Seneg
+s2-poverty-300 [102/927] 
+  LEAD: This is the current World Bank line, which replaced $2.15 a day (2017 PPP), shown as the main measure.
+  NEXT: Points are household survey years, so the gaps between them are long. Survey change: Seneg
+s2-real-growth [118/292] 
+  LEAD: Annual change in GDP at constant prices. Average growth is compound growth of constant 2015 US$ GDP from 2005 to 2025.
+  NEXT: Sub-Saharan Africa is the World Bank aggregate. Ranks of average growth (1 = fastest) cove
+s2-wgi-radar [112/539] 
+  LEAD: The 0 to 100 governance score is a linear rescaling of the WGI estimate between fixed best and worst benchmarks.
+  NEXT: It is not a percentile. The World Bank no longer publishes percentile ranks, so our ranks 
+s2-wgi-ranks [79/441] 
+  LEAD: Ranks are computed from the WGI estimate, 1 = best, ties share the better rank.
+  NEXT: N = economies with an estimate that year. The global N counts every economy WGI covers, in
+s2-wgi-rule-of-law [122/443] 
+  LEAD: Rule of Law measures confidence in the rules of society: contract enforcement, property rights, the police and the courts.
+  NEXT: Score = linear rescaling of the WGI estimate, not a percentile. Regional ranks come from t
+s3-baci-vs-wdi [199/814] 
+  LEAD: Gap = BACI / WDI minus 1. Over 2003 to 2023, BACI's Senegal imports were 30.8% to 56.1% above the WDI balance-of-payments figure (median 39.8%), and exports ranged from -16.9% to 26.8% (median 6.2%).
+  NEXT: BACI removes shipping and insurance from import values, so valuation alone would make BACI
+s3-commodity-shift [241/1199] 
+  LEAD: Manufactures = HS chapters 28 to 46, 48 to 70, 72 to 73 and 82 to 97, the chapters that config/product_groups.csv (column commodity_or_manufacture) maps to UNCTAD's 'Manufactured goods (SITC 5 to 8 less 667 and 68)' at the HS2 chapter level.
+  NEXT: Primary commodities = the other chapters, HS 01 to 27, 47, 71, 74 to 76 and 78 to 81: food
+s3-composition-shift-table [85/687] 
+  LEAD: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB.
+  NEXT: Series start in 2003 because 2002 is incomplete for Senegal. 2024 is the least complete BA
+s3-concentration-table [85/1039] 
+  LEAD: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB.
+  NEXT: 2024 is the least complete BACI year. HHI = sum of squared partner shares. Ranks: 1 = lowe
+s3-current-account [154/415] 
+  LEAD: Current account = net exports of goods and services + net primary income + net secondary income (transfers, including migrant remittances) (class, Sep 8).
+  NEXT: WDI BN.CAB.XOKA.GD.ZS. The goods and services balance quoted in the takeaway is WDI BN.GSR
+s3-export-destinations-blocs [85/458] 
+  LEAD: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB.
+  NEXT: 2024 is the least complete BACI year. WAEMU = the seven other members of the West African 
+s3-export-partners [85/676] 
+  LEAD: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB.
+  NEXT: 2024 is the least complete BACI year. The third series is Senegal's own customs report to 
+s3-export-structure [85/551] 
+  LEAD: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB.
+  NEXT: Series start in 2003 because 2002 is incomplete for Senegal. 2024 is the least complete BA
+s3-exports-imports-gdp [125/217] 
+  LEAD: National-accounts exports and imports of goods and services over GDP, current prices (WDI NE.EXP.GNFS.ZS and NE.IMP.GNFS.ZS).
+  NEXT: The gap between the two lines is the trade deficit in goods and services as a share of GDP
+s3-fuel-export-share [72/390] 
+  LEAD: BACI (solid) is CEPII's reconciliation of partner reports, FOB, HS 2002.
+  NEXT: The Comtrade lines (dashed) are Senegal's own customs report in HS 2022, exports FOB, from
+s3-fuel-exports-comtrade [78/584] 
+  LEAD: Senegal as reporter, UN Comtrade keyless public preview, HS 2022, exports FOB.
+  NEXT: This is the only source with 2025 so far and it is Senegal's own customs report, not the p
+s3-goods-balance-peers [164/238] 
+  LEAD: Net trade in goods (BoP, WDI BN.GSR.MRCH.CD) divided by GDP in current US dollars (WDI NY.GDP.MKTP.CD, the World Bank GDP used for every share of GDP on this site).
+  NEXT: Senegal's series ends in 2023. Cote d'Ivoire's BoP series starts in 2005.
+s3-goods-balance [95/450] 
+  LEAD: Balance-of-payments basis, both flows FOB (WDI BX.GSR.MRCH.CD, BM.GSR.MRCH.CD, BN.GSR.MRCH.CD).
+  NEXT: Senegal's BoP series end in 2023. Goods trade is recorded at customs and measured well (cl
+s3-import-partners [85/746] 
+  LEAD: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB.
+  NEXT: 2024 is the least complete BACI year. BACI import values come mostly from partners' export
+s3-import-structure [85/740] 
+  LEAD: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB.
+  NEXT: Series start in 2003 because 2002 is incomplete for Senegal. 2024 is the least complete BA
+s3-openness-rank [113/285] 
+  LEAD: Rank 1 = highest (exports + imports) / GDP. N = economies with a value that year, World Bank aggregates excluded.
+  NEXT: Sub-Saharan Africa membership from the World Bank region list. Openness is a size-sensitiv
+s3-openness [121/610] 
+  LEAD: Openness = (exports + imports of goods and services) / GDP, national-accounts basis, current prices (WDI NE.TRD.GNFS.ZS).
+  NEXT: Sub-Saharan Africa and World are World Bank aggregates. Ranks are computed across all Worl
+s3-partner-hhi-exports [85/1202] 
+  LEAD: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB.
+  NEXT: 2024 is the least complete BACI year. HHI = sum over partners of (partner share of exports
+s3-partner-hhi-imports [85/1110] 
+  LEAD: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB.
+  NEXT: 2024 is the least complete BACI year. HHI = sum over partners of (partner share of imports
+s3-partner-shares [85/458] 
+  LEAD: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB.
+  NEXT: 2024 is the least complete BACI year. Series are partner countries of Senegal (iso3 = the 
+s3-services-balance-peers [204/294] 
+  LEAD: Services exports minus services imports (BoP, WDI BX.GSR.NFSV.CD and BM.GSR.NFSV.CD) divided by GDP in current US dollars (WDI NY.GDP.MKTP.CD, the World Bank GDP used for every share of GDP on this site).
+  NEXT: Senegal's series ends in 2023. Services are measured less well than goods (class, Sep 8).
+s3-services-balance [66/329] 
+  LEAD: Balance-of-payments basis (WDI BX.GSR.NFSV.CD and BM.GSR.NFSV.CD).
+  NEXT: The balance is computed as exports minus imports. Senegal's series end in 2023. Services (
+s3-services-share [113/195] 
+  LEAD: Share = BoP services exports / (BoP goods exports + BoP services exports), WDI BX.GSR.NFSV.CD and BX.GSR.MRCH.CD.
+  NEXT: Senegal's series ends in 2023. Answers the 'toward services?' part of rubric 3.6.
+s3-structure-2025-comtrade [108/419] 
+  LEAD: The Comtrade series is Senegal's own customs report (HS 2022 chapters, exports FOB, keyless public preview).
+  NEXT: The BACI series is CEPII's reconciliation of both partners' reports (HS 2002). HS2 chapter
+s3-top-exports [85/1221] 
+  LEAD: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB.
+  NEXT: Series start in 2003 because 2002 is incomplete for Senegal. 2024 is the least complete BA
+s3-top-imports [85/1184] 
+  LEAD: CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB.
+  NEXT: Series start in 2003 because 2002 is incomplete for Senegal. 2024 is the least complete BA
+s4-abundance-ratios [177/476] 
+  LEAD: Her second abundance measure (lecture of Sep 29 2026): a country is abundant in a factor when its share of the world supply of that factor is larger than its share of world GDP.
+  NEXT: World = the 173 World Bank economies with PWT 2023 employment, capital and output data (14
+s4-capital-per-worker-trend [167/386] 
+  LEAD: Built from PWT capital stock at constant 2021 national prices per person engaged (PWT.rnna_per_emp), the variable PWT recommends for change over time within a country.
+  NEXT: Each line is indexed to its own 2003 value, so the chart compares growth rates, not levels
+s4-capital-per-worker [279/529] 
+  LEAD: Her first abundance measure: a factor per worker. Capital per worker = PWT capital stock at current PPPs (cn) divided by persons engaged (emp), the ratio saved in our clean data as PWT.cn_per_emp, which is the PWT variable meant for comparing levels across countries in one year.
+  NEXT: Medians are over the 173 World Bank economies with 2023 data (45 in Sub-Saharan Africa). P
+s4-chapter-detail [186/1009] 
+  LEAD: For each chapter in Senegal's top five by RCA or by export weight, the four-digit HS 2002 heading with the largest export value and its weight inside the chapter, from the BACI HS4 file.
+  NEXT: Headings are named with the official heading names from UN Comtrade's HS 2002 classificati
+s4-endowments-table [281/893] 
+  LEAD: Abundance ratios = country share of the world supply of the factor divided by its share of world GDP (her second measure), computed over the World Bank economies with PWT data, so the World cell is 1 by construction and the Sub-Saharan Africa cell treats the region as one economy.
+  NEXT: Every other region and world cell says what it is: (median) is the median across World Ban
+s4-fuel-share [146/917] 
+  LEAD: Before 2024 Senegal's fuel exports were refined products from the Dakar refinery (HS 2710), made from imported crude, plus small amounts of crude.
+  NEXT: In 2024 crude oil (HS 2709) reached 919 million US$ from 18 million in 2023. WDI resource 
+s4-labour-rca-lpi [123/1478] 
+  LEAD: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports).
+  NEXT: RCA above 1 means revealed comparative advantage. HS 61 and 62 are knitted and woven appar
+s4-rca-broad-groups [123/735] 
+  LEAD: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports).
+  NEXT: RCA above 1 means revealed comparative advantage. Groups from config/product_groups.csv: A
+s4-rca-fuels-effect [123/778] 
+  LEAD: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports).
+  NEXT: RCA above 1 means revealed comparative advantage. Removing fuels drops HS 27 from Senegal'
+s4-rca-heatmap [123/858] 
+  LEAD: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports).
+  NEXT: RCA above 1 means revealed comparative advantage. Chapters shown: every chapter where Sene
+s4-rca-senegal-trend [123/491] 
+  LEAD: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports).
+  NEXT: RCA above 1 means revealed comparative advantage. Same groups as the bar chart. The Fuels 
+s4-rca-shift-hs4 [123/1195] 
+  LEAD: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports).
+  NEXT: RCA above 1 means revealed comparative advantage. Lists every four-digit heading with RCA 
+s4-rca-shift-table [123/635] 
+  LEAD: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports).
+  NEXT: RCA above 1 means revealed comparative advantage. Lists every chapter with RCA above 1 in 
+s4-resource-rents [143/445] 
+  LEAD: Rents = the value of extracted oil, gas, coal, minerals and forest products minus their production cost, as a share of GDP (World Bank method).
+  NEXT: The WDI series stops in 2021, before Senegal's first oil in 2024 (BCEAO) and gas, so later
+s4-top5-peers [123/353] 
+  LEAD: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports).
+  NEXT: RCA above 1 means revealed comparative advantage. Same Problem Set 1 method applied to eac
+s4-top5-rca-hs4 [123/1413] 
+  LEAD: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports).
+  NEXT: RCA above 1 means revealed comparative advantage. The chapter table's method one level dow
+s4-top5-rca [123/818] 
+  LEAD: Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports).
+  NEXT: RCA above 1 means revealed comparative advantage. Ranked as in Problem Set 1, Q1: compute 
+s5-eora-gap-check [107/687] 
+  LEAD: Our review of the value chain data asked whether gold explains Eora's low export totals for Ghana and Mali.
+  NEXT: BACI records exports by product, so HS 71 (gold, precious stones and metals) can be compar
+s5-eora-peers-split [146/672] 
+  LEAD: Warning: UNCTAD-Eora's export totals for West Africa are far below WDI exports of goods and services, so its shares rest on incomplete trade data.
+  NEXT: Ghana and Mali appear in no other GVC source. Only 1990-2015 are Eora table estimates (201
+s5-eora-peers [146/761] 
+  LEAD: Warning: UNCTAD-Eora's export totals for West Africa are far below WDI exports of goods and services, so its shares rest on incomplete trade data.
+  NEXT: Ghana and Mali appear in no other GVC source. Only 1990-2015 are Eora table estimates (201
+s5-export-coverage [177/622] 
+  LEAD: A GVC share is only as good as the export total under it. This chart divides each source's gross exports by WDI exports of goods and services (NE.EXP.GNFS.CD) for the same year.
+  NEXT: TiVA covers 78.2-90.1% of Senegal's WDI exports over 1995-2022. Eora covers 43.5-68.4% for
+s5-foreign-content-share [166/692] 
+  LEAD: Backward participation = foreign value added in a country's own exports, as a percent of its gross exports (imported inputs that are re-exported inside its products).
+  NEXT: The same number is the backward participation share. Medians are computed each year across
+s5-forward-foreign-industries [242/519] 
+  LEAD: TiVA's FEXGR_DVA by industry splits Senegal's forward participation by the industry of the FOREIGN exporter that embodies Senegalese value added, not by Senegal's own industry (OECD coverage workbook: 'VA source country, exporting industry').
+  NEXT: So this table says inside which foreign industries' exports Senegal's value added travels.
+s5-forwardness-country [94/1126] 
+  LEAD: World Bank forwardness = (pure forward minus pure backward) / GVC-related trade, from -1 to 1.
+  NEXT: Above 0 leans upstream (the country sells inputs that others process and re-export), below
+s5-forwardness-sectors [94/950] 
+  LEAD: World Bank forwardness = (pure forward minus pure backward) / GVC-related trade, from -1 to 1.
+  NEXT: Above 0 leans upstream (the country sells inputs that others process and re-export), below
+s5-participation-sen-civ [166/787] 
+  LEAD: Backward participation = foreign value added in a country's own exports, as a percent of its gross exports (imported inputs that are re-exported inside its products).
+  NEXT: Forward participation = the country's domestic value added that other countries use as inp
+s5-rank-table [97/574] 
+  LEAD: Rank 1 = highest value among the 80 TiVA economies, or among the 8 Sub-Saharan economies in TiVA.
+  NEXT: A high rank on backward participation means more foreign content, which is not better or w
+s5-sectors-foreign-content [69/412] 
+  LEAD: Industries ordered by their share of Senegal's gross exports in 2022.
+  NEXT: The two bars have different denominators: the first is the industry's share of all Senegal
+s5-sectors-table [72/808] 
+  LEAD: TiVA's 50 base industries, exporting industry of Senegal, partner World.
+  NEXT: Share of exports = the industry's gross exports over Senegal's total gross exports. Foreig
+s5-sources-disagree [87/1120] 
+  LEAD: 2015 is the last year covered by all four readings (Eora's table estimates stop there).
+  NEXT: Backward/forward (TiVA, Eora) and pure backward/pure forward (World Bank) are different fo
+s5-ssa-participation [166/799] 
+  LEAD: Backward participation = foreign value added in a country's own exports, as a percent of its gross exports (imported inputs that are re-exported inside its products).
+  NEXT: Forward participation = the country's domestic value added that other countries use as inp
+s5-value-added-vs-gross [111/624] 
+  LEAD: Gross exports = domestic value added (EXGR_DVA) + foreign value added (EXGR_FVA), total economy, partner World.
+  NEXT: Gross exports count imported inputs again each time they cross a border, so domestic value
+s5-wb-sectors-table [97/1109] 
+  LEAD: GVC-related trade = exports that cross at least two borders (Borin and Mancini method, WDR 2020).
+  NEXT: Pure backward = made with imported inputs and sold to the final buyer. Pure forward = pure
+s6-debt-share-stock [116/604] 
+  LEAD: Debt share = intercompany debt / (equity + intercompany debt) in the inward direct investment position, end of year.
+  NEXT: Senegal: IMF IIP to 2021, IMF DIP official totals for 2022 (in 2021 the DIP gives 55.7% ag
+s6-fdi-motives [80/606] 
+  LEAD: The motive for each sector is our grouping of BCEAO's sector names, not BCEAO's.
+  NEXT: Resource-seeking firms go where the oil, gas or ore is. Market-seeking firms (horizontal m
+s6-flows-by-sector [120/1472] 
+  LEAD: FDI debt inflows are loans from foreign parents and other group firms to their Senegalese affiliates, net of repayments.
+  NEXT: BCEAO's eight sectors for 2024, in billion CFA francs: hydrocarbons 406.3, telecommunicati
+s6-greenfield-ma-peers [162/676] 
+  LEAD: Sums over 2016-2025. Greenfield value % of GDP = announced greenfield value over the sum of WDI GDP for the same years, only for economies with GDP in every year.
+  NEXT: Net M&A can be negative when foreign owners sell more than foreign buyers buy. Sub-Saharan
+s6-greenfield-ma [106/613] 
+  LEAD: Greenfield: capital spending announced for new foreign projects in Senegal (UNCTAD, based on fDi Markets).
+  NEXT: Announcements may be delayed, scaled down or cancelled. M&A: completed purchases of Senega
+s6-inflows-by-instrument [74/1112] 
+  LEAD: Direct investment liabilities (inflows) by instrument, million US dollars.
+  NEXT: 2003-2023: IMF balance of payments. 2024: BCEAO's 2024 report annex (PDF p.56-57), convert
+s6-inflows-gdp [205/1455] 
+  LEAD: FDI inflows are UNCTAD's directional inward FDI flows in current US dollars (new equity, reinvested earnings and intercompany loans, net of repayments), divided by World Bank WDI GDP in current US dollars.
+  NEXT: Every share of GDP in this section uses WDI GDP. Sub-Saharan Africa is the sum of inflows 
+s6-inflows-usd [94/582] 
+  LEAD: UNCTAD inward FDI flows, current US dollars. 2025 is preliminary, so its bar is drawn lighter.
+  NEXT: UNCTAD and WDI both show 36.6 million US dollars for 2025, while the IMF's Regional Econom
+s6-inward-stock-gdp [108/1032] 
+  LEAD: UNCTAD inward FDI stock (positions at the end of the year, at book value), current US dollars, over WDI GDP.
+  NEXT: Sub-Saharan Africa is the sum over the sum for the World Bank's Sub-Saharan economies with
+s6-outflows-gdp [125/787] 
+  LEAD: UNCTAD outward FDI flows (new investment abroad by Senegalese firms, net of disinvestment), current US dollars, over WDI GDP.
+  NEXT: Yearly outflows are small and swing, so the rank uses the 2015-2024 average (economies wit
+s6-outward-destinations [122/1192] 
+  LEAD: IMF DIP outward positions by destination. Official: Senegal's own report, latest end-2022, total 925.5 million US dollars.
+  NEXT: Derived: what each destination economy reports as investment from Senegal, end-2024, total
+s6-outward-stock-gdp [109/695] 
+  LEAD: UNCTAD outward FDI stock (what Senegalese firms own abroad, at book value), current US dollars, over WDI GDP.
+  NEXT: For the end of 2022 UNCTAD has 990.9 million US dollars and Senegal's own report to the IM
+s6-rank-exclusions [181/588] 
+  LEAD: FDI into financial centres and tiny economies is mostly money passing through holding companies, or one project that swamps a small GDP, so ranking Senegal against them says little.
+  NEXT: We use only centres that UNCTAD itself names in the World Investment Report files we downl
+s6-rank-table [112/673] 
+  LEAD: Every value is UNCTAD's US dollar figure (greenfield: UNCTAD's announced project value) over World Bank WDI GDP.
+  NEXT: 'Our rule' leaves out economies with fewer than 1 million people in the rank year and the 
+s6-stock-by-source [94/1035] 
+  LEAD: Official data are what Senegal's central bank reports about foreign money invested in Senegal.
+  NEXT: Derived (mirror) data flip the view: the IMF adds up what every other country says its own
+s6-stock-source-mirror [116/522] 
+  LEAD: Both columns are IMF DIP for the end of 2022: official (reported by Senegal) and derived (reported by each partner).
+  NEXT: 'Confidential' means the partner reports a figure but does not publish it. 'Not reported' 
+s6-stock-source-trend [66/429] 
+  LEAD: IMF DIP, official data reported by Senegal, by immediate investor.
+  NEXT: Senegal did not report for 2013 and 2015, so the lines break there. In the years it report
+s6-waemu-stock-by-sector [152/895] 
+  LEAD: BCEAO's regional balance of payments reports give the inward FDI stock of the eight WAEMU members together by sector, as shares at the end of each year.
+  NEXT: They do not split it by member, so this is the bloc, not Senegal. Senegal received 50.2% o
+s7-agreements [169/1233] 
+  LEAD: Every DESTA v2.3 (Sept 2025) base treaty that includes Senegal (18 treaties), plus two one-way preference schemes, which are not PTAs because Senegal gives nothing back.
+  NEXT: Dates: WTO RTA database where it has the agreement, otherwise DESTA's year. Scope uses DES
+s7-bits-fdi-sources [155/543] 
+  LEAD: FDI stock by source economy as reported by Senegal itself to the IMF (official data, end 2022), from data/clean/fdi_by_source.csv, the file section 6 uses.
+  NEXT: Shares are of the total of 12,074 million US dollars, our calculation. 17% of the stock ha
+s7-bits-table [109/507] 
+  LEAD: Every bilateral investment treaty (BIT) the UNCTAD IIA Navigator lists for Senegal, saved on 8 November 2026.
+  NEXT: Morocco has 2 treaties, so the 29 BITs cover 28 partners. None has been terminated. Taiwan
+s7-bits-timeline [129/344] 
+  LEAD: Counts of BITs by year of signature and by year of entry into force, from the UNCTAD IIA Navigator list saved on 8 November 2026.
+  NEXT: No BIT has been terminated, so in-force counts never fall. The gap between the lines is tr
+s7-bloc-members [160/461] 
+  LEAD: WAEMU members from the BCEAO's member list, ECOWAS from the WTO RTA database less the three exits, which take effect on 29 January 2025 in the BCEAO chronology.
+  NEXT: AES = Alliance of Sahel States (BCEAO chronology). Tariffs are WTO tariff profile simple a
+s7-bound-applied [88/753] 
+  LEAD: Bound duty = the ceiling a country promised in the WTO. Applied = what it charges today.
+  NEXT: Bound averages cover bound subheadings only, so they compare poorly across countries with 
+s7-cet-bands [242/720] 
+  LEAD: The ECOWAS common external tariff took effect on 1 January 2015 with 5 bands (0%, 5%, 10%, 20% and 35%) (WTO Trade Policy Review (2017), WAEMU report, para 3.43, and WTO Trade Policy Review (2017), WAEMU report, para 3.40 for the start date).
+  NEXT: The WTO profile reports shares by duty range (duty-free, 0 to 5%, 5 to 10%, 15 to 25% and 
+s7-integration-stages [210/1096] 
+  LEAD: The ladder runs from free trade area (no tariffs inside) to customs union (plus one external tariff), common market (plus free movement of workers and capital), economic union and monetary union (one currency).
+  NEXT: WAEMU's customs union date is its entry into force in the WTO RTA database. Its member lis
+s7-investment-provisions [151/774] 
+  LEAD: Treaties with investment provisions (TIPs) are trade or economic treaties that also contain rules on investment, as listed by the UNCTAD IIA Navigator.
+  NEXT: We count a treaty in force as coming through ECOWAS, WAEMU or the African Union when one o
+s7-market-access [127/630] 
+  LEAD: WTO World Tariff Profiles 2026, part B (exports to major markets, as reported by each importing market, latest year available).
+  NEXT: MFN duty = the market's normal duty on these goods, weighted by Senegal's exports. Prefere
+s7-ntm-chapters [174/769] 
+  LEAD: Counts as listed on the WITS NTM data availability page. A record is one measure applied to one HS six-digit product, so one rule that covers many products counts many times.
+  NEXT: Countries code their inventories differently, so compare the mix within a country more tha
+s7-ntm-coverage [99/612] 
+  LEAD: Coverage ratio = share of the value of trade in products that face at least one non-tariff measure.
+  NEXT: Frequency ratio = share of products (HS six-digit lines) that face at least one. Both as p
+s7-ntm-sectors [137/454] 
+  LEAD: Sectors as grouped on the WITS country NTM page. Coverage ratio = share of the sector's import value in products facing at least one NTM.
+  NEXT: Frequency ratio = share of the sector's products facing at least one. These are the latest
+s7-restrictions [161/510] 
+  LEAD: Measures dated only 'in place in 2017' come from the WTO Trade Policy Review (2017), Senegal annex, the newest WTO review of Senegal, and may have changed since.
+  NEXT: Leads that rest only on news reports or on sources we may not use (a groundnut seed export
+s7-sez-regime [106/1447] 
+  LEAD: Most terms are from the WTO Trade Policy Review (2017), Senegal annex, so they describe the rules in 2017.
+  NEXT: It gives no count of zone firms, jobs, exports or investment. The only firm, job, export o
+s7-tariff-peers [129/919] 
+  LEAD: MFN applied duties from the WTO World Tariff Profiles 2026. Simple average = unweighted mean over HS six-digit subheadings, 2025.
+  NEXT: Trade-weighted average = HS six-digit averages weighted by import values: 2025 tariffs wei
+s7-tariff-ranks [76/657] 
+  LEAD: Ranks over every economy in the WTO World Tariff Profiles 2026 with a value.
+  NEXT: For the simple average that is 132 economies, with the latest year 120 in 2025 and 12 in 2
+s9-current-account [106/1433] 
+  LEAD: Current account balance in percent of GDP. The main line is the IMF World Economic Outlook (October 2026).
+  NEXT: Two other approved sources disagree for the oil years: BCEAO's balance of payments report 
+s9-debt [247/1444] 
+  LEAD: General government gross debt in percent of GDP from the IMF World Economic Outlook (October 2026) for Senegal, Côte d'Ivoire, Ghana and Mali and the IMF's Sub-Saharan Africa analytical group (DataMapper group code SSA, not the WEO region series).
+  NEXT: The dotted line is the World Bank's April 2026 Macro Poverty Outlook debt series for Seneg
+s9-export-mix [88/1252] 
+  LEAD: Stacked bars are Senegal's goods exports by product group in billion current US dollars.
+  NEXT: 2019 to 2024 come from CEPII BACI (HS 2002, partner-reconciled, FOB). The 2025 bar is Sene
+s9-fiscal-balance [172/1348] 
+  LEAD: Government revenue excluding grants (IMF Africa Regional Economic Outlook) and the general government overall balance (IMF World Economic Outlook), percent of GDP, Senegal.
+  NEXT: The dotted line is the World Bank's April 2026 fiscal balance (2023 to 2024 actual, 2025 e
+s9-growth-split [165/1429] 
+  LEAD: Real GDP growth (IMF World Economic Outlook) and real non-oil GDP growth (IMF Africa Regional Economic Outlook), both October 2026 editions, Senegal, percent a year.
+  NEXT: The dotted World Bank line is the April 2026 Macro Poverty Outlook (2025 estimate, 2026 to
+s9-inflation-gap [161/864] 
+  LEAD: Bars and lines are the consumer price inflation rate of each CFA franc country minus the euro area's, in percentage points, from World Bank WDI (FP.CPI.TOTL.ZG).
+  NEXT: With the nominal rate fixed to the euro, a positive gap is the only way the real exchange 
+s9-monthly-ramp [236/1360] 
+  LEAD: Monthly exports of crude oil, liquefied natural gas and other petroleum products from ANSD's monthly foreign trade bulletins (BMSCE), January 2023 to September 2026, in billion CFA francs, FOB, most recently posted value for each month.
+  NEXT: Crude is not printed as a separate line before June 2023, so those months are blank. ANSD 
+s9-monthly-tonnes [143/915] 
+  LEAD: Monthly net weight in thousand tonnes from ANSD's BMSCE bulletins: crude oil exports, LNG exports and crude oil imports for the Dakar refinery.
+  NEXT: Crude exports in 2025 totalled 5.12 million tonnes (1,528 billion FCFA). January to Septem
+s9-oil-destinations [108/1168] 
+  LEAD: Both panels are CEPII BACI 2024 exports from Senegal in million current US dollars, FOB, partner-reconciled.
+  NEXT: Crude oil is HS 2709, fish is HS chapter 03. Partners below 0.5% of crude are grouped in A
+s9-rer-under-peg [122/1410] 
+  LEAD: Index numbers, 2010 = 100. A rise means Senegal got more expensive relative to its trading partners (a real appreciation).
+  NEXT: The IMF real and nominal effective rates are from its Africa Regional Economic Outlook dat
+s9-sector-shares [138/778] 
+  LEAD: Value added of manufacturing, of agriculture, forestry and fishing, and of services as a share of GDP, World Bank WDI, Senegal, 2010-2025.
+  NEXT: The resource movement effect of Dutch disease would pull labour and capital out of farming
+s9-timeline [256/691] 
+  LEAD: 19 dated events. Every row rests on a quote from a saved file of an approved source (IMF country reports and press releases, BCEAO reports and web pages, the World Bank's Macro Poverty Outlook, ANSD bulletins), checked by script before it was written here.
+  NEXT: Dates about the oil and gas start-up come from BCEAO's 2024 balance of payments report onl
+s9-waemu-inflation [230/832] 
+  LEAD: Consumer price inflation in the eight WAEMU countries, which all use the CFA franc, from BCEAO's monthly statistical bulletin of September 2026: annual averages for 2023, 2024 and 2025 and the year-on-year rate for September 2026.
+  NEXT: Within a monetary union the nominal rate between members is fixed, so a country whose pric
+s9-what-to-watch [113/760] 
+  LEAD: Each row names an indicator, its latest reading from our charts, and what a Dutch disease signal would look like.
+  NEXT: Readings are from the IMF (WEO and Africa REO, October 2026), World Bank WDI and the April

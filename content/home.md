@@ -2,7 +2,7 @@ This page shows Senegal at a glance, then our five headline findings. Each findi
 
 # Senegal at a glance
 
-Senegal is a lower middle income republic of 18.9 million people on the Atlantic, at the westernmost point of Africa. It shares the CFA franc, fixed to the euro, with the other WAEMU members, and it began producing oil and gas in 2024 (s1-facts-table, s9-timeline).
+Senegal is a lower middle income republic of 18.9 million people (2025) on the Atlantic, at the westernmost point of Africa. It shares the CFA franc, fixed to the euro, with the other WAEMU members (s1-facts-table). Its first oil came in June 2024, the first gas well opened at the very end of 2024, on 31 December, and its exports of liquefied natural gas (LNG) began in 2025 (s9-timeline).
 
 ## The country
 
@@ -10,7 +10,7 @@ Senegal is a lower middle income republic of 18.9 million people on the Atlantic
 |---|---|---|
 | Capital | Dakar | World Bank (s1-facts-table) |
 | Location | On the Atlantic Ocean at the westernmost point of Africa. Its land neighbours are Mauritania, Mali, Guinea, Guinea-Bissau and The Gambia | World Bank, WTO (s1-facts-table) |
-| Area | 196,710 km2 | World Bank WDI (s1-facts-table) |
+| Area | 196,710 km2 (2024) | World Bank WDI (s1-facts-table) |
 | Population | 18.9 million in 2025. It ranks 22 of 48 in Sub-Saharan Africa and 68 of 217 worldwide (1 = largest) | World Bank WDI (s1-facts-table) |
 | Official language | French. Wolof is the language most people speak day to day | World Bank (s1-facts-table) |
 | Political system | A republic under the constitution of January 2001. Executive power lies with the President and a government led by a Prime Minister | WTO Trade Policy Review, 2017 (s1-facts-table) |
@@ -29,20 +29,20 @@ Senegal is a lower middle income republic of 18.9 million people on the Atlantic
 | GDP per person | 1,955 US dollars in 2025, or 5,463 international dollars at purchasing power parity (PPP). At PPP it ranks 160 of 195 worldwide and 20 of 46 in Sub-Saharan Africa (2024, 1 = richest) | World Bank WDI (s2-gdp-per-capita-usd, s2-gdp-per-capita-ppp) |
 | Real GDP growth | 4.4% a year from 2005 to 2025, against 3.5% for Sub-Saharan Africa. It ranks 45 of 183 worldwide and 17 of 46 in the region (1 = fastest). Per person, growth was only 1.7% a year | World Bank WDI (s2-real-growth) |
 | Human development | A Human Development Index of 0.530 in 2023, below the Sub-Saharan average of 0.568. It ranks 169 of 193 worldwide and 27 of 48 in the region (1 = highest). Health is a strength and schooling the weak spot | UNDP (s1-hdi-trend, s1-human-development-table) |
-| Poverty at $3.00 a day (2021 PPP), the World Bank's current line | 17.9% of people in 2021, against 46.2% for Sub-Saharan Africa. It ranks 114 of 151 worldwide and 11 of 44 in the region (1 = least poor) | World Bank WDI (s2-poverty-300) |
-| Poverty at $2.15 a day (2017 PPP), the line in the course guidelines | 9.9% of people in 2021, against 36.7% for Sub-Saharan Africa in 2019. It ranks 102 of 140 worldwide and 7 of 40 in the region (1 = least poor) | World Bank WDI archive (s2-poverty-215) |
-| Inequality | A Gini index of 36.2 in 2021, below the Sub-Saharan median of 38.4. It ranks 90 of 151 worldwide and 14 of 44 in the region (1 = most equal) | World Bank WDI (s2-gini) |
+| Poverty at $3.00 a day (2021 PPP), the World Bank's current line | 17.9% of people in 2021, against 46.2% for Sub-Saharan Africa that year. It ranks 114 of 151 worldwide and 11 of 44 in the region (each economy's latest survey from 2015 on, 1 = least poor) | World Bank WDI (s2-poverty-300) |
+| Poverty at $2.15 a day (2017 PPP), the line in the course guidelines | 9.9% of people in 2021, against 36.7% for Sub-Saharan Africa in 2019. It ranks 102 of 140 worldwide and 7 of 40 in the region (each economy's latest survey from 2015 on, 1 = least poor) | World Bank WDI archive (s2-poverty-215) |
+| Inequality | A Gini index of 36.2 in 2021, below the Sub-Saharan median of 38.4. It ranks 90 of 151 worldwide and 14 of 44 in the region (1 = most equal). The median and the ranks use each economy's latest survey from 2015 on | World Bank WDI (s2-gini) |
 | Trade openness | Exports plus imports were 71.1% of GDP in 2025. It ranks 107 of 172 worldwide and 18 of 42 in Sub-Saharan Africa (2024, 1 = most open) | World Bank WDI (s3-openness) |
 | Trade balance | A deficit in goods and in services in every year from 2003 to 2023. In 2023 the goods deficit was 17.3% of GDP and the services deficit 8.5% | World Bank WDI (s3-goods-balance, s3-services-balance) |
 | Main exports and buyers | In 2024 refined petroleum was 17.2% of goods exports, crude oil 13.5% and gold 12.0%. Mali bought 19.2%, China 15.0% and India 9.9% | CEPII BACI (s3-top-exports, s3-export-partners) |
 | Average import tariff | 12.0% in 2025. This is the ECOWAS common external tariff, so Senegal does not set it on its own. It ranks 95 of 132 worldwide and 10 of 36 in Sub-Saharan Africa (1 = lowest) | WTO tariff profiles (s7-tariff-ranks) |
-| Oil and gas | First oil from the offshore Sangomar field on 11 June 2024. The first gas well at Grand Tortue Ahmeyim opened on 31 December 2024 | BCEAO (s9-timeline) |
+| Oil and gas | First oil from the offshore Sangomar field on 11 June 2024. The first gas well at Grand Tortue Ahmeyim opened on 31 December 2024. Senegal's statistics office (ANSD) first records liquefied natural gas exports in its monthly trade bulletin in May 2025 | BCEAO, ANSD (s9-timeline) |
 
 The two poverty rows use different lines and price years, so each rate is compared only with the Sub-Saharan rate on the same line. The $3.00 line comes first because it is the World Bank's current line. We show both because which one to lead with is still pending our professor's guidance (pending clearance) (s2-poverty-300, s2-poverty-215).
 
 ## How Senegal ranks on governance, business climate and logistics
 
-Ranks count the economies each index covers, with 1 = best. WGI is the World Bank's Worldwide Governance Indicators. B-READY is the World Bank's current business climate measure. It publishes no overall score or rank, so its three pillars and its trade topic are shown, and it covers 27 of the 48 Sub-Saharan economies (s2-index-ranks, s2-bready-pillars).
+Ranks count the economies each index covers, with 1 = best. WGI is the World Bank's Worldwide Governance Indicators. B-READY is the World Bank's current business climate measure. It publishes no overall score or rank, so its three pillars and its trade topic are shown, and its 2025 edition covers 27 of the 48 Sub-Saharan economies (s2-index-ranks, s2-bready-pillars).
 
 | Index (year) | Score | Worldwide | Sub-Saharan Africa | What it means for trade and investment (s2-index-ranks) |
 |---|---|---|---|---|
@@ -59,7 +59,7 @@ Ranks count the economies each index covers, with 1 = best. WGI is the World Ban
 | B-READY International Trade topic (2025) | 55.3 out of 100 | 59 of 100 | 7 of 27 | Measures trade directly: rules, border services, time and cost |
 | Logistics Performance Index (2018, the latest for Senegal) | 2.25 out of 5 | 141 of 160 | 28 of 39 | Slow, unpredictable shipping raises the cost of all trade |
 
-Institutions are a regional strength. Senegal scores above the Sub-Saharan average on all six WGI dimensions, and it ranks 6 of 48 in the region on Government Effectiveness, Control of Corruption and the Corruption Perceptions Index (s2-wgi-radar, s2-cpi-ranks). Worldwide most of these ranks sit near the middle. Moving goods is the weak link, with logistics near the bottom worldwide and in the lower half of the region on the latest data (s2-lpi-ranks). So governance helps Senegal compete for investment within West Africa, while weak logistics raise the cost of every export and import (s2-index-ranks).
+Institutions are a regional strength. In 2025 Senegal scored above the Sub-Saharan average on all six WGI dimensions, and it ranked 6 of 48 in the region on Government Effectiveness, Control of Corruption and the Corruption Perceptions Index (s2-wgi-radar, s2-cpi-ranks). Worldwide most of these ranks sit near the middle. Moving goods is the weak link, with logistics near the bottom worldwide and in the lower half of the region on the latest data, from 2018 (s2-lpi-ranks). So governance helps Senegal compete for investment within West Africa, while weak logistics raise the cost of every export and import (s2-index-ranks).
 
 # Five headline findings
 
@@ -69,9 +69,9 @@ Each one answers a question from the course guidelines.
 
 Senegal's exports have moved toward commodities and away from manufacturing. Fuels, gold and other mining rose from 13.0% of goods exports in 2003 to 53.6% in 2024, while manufactures fell from 40.6% to 20.4% (s3-export-structure, s3-commodity-shift). Oil speeds the shift up. Fuels reached 43.2% of goods exports in 2025 on Senegal's own report to UN Comtrade (s3-fuel-export-share).
 
-Revealed comparative advantage (RCA) tells the same story. It divides a product's share of Senegal's exports by its share of world exports, so a value above 1 means an advantage. In 2023 Senegal's RCA was 14.9 in fish, 2.3 in fuels and mining, 2.2 in farm goods and 1.11 in chemicals, but only 0.23 in manufacturing (s4-rca-broad-groups). The chemicals advantage rests on phosphoric acid (s4-chapter-detail). In 2024 the inorganic chemicals chapter that holds it ranked 8 of 208 economies worldwide and 3 of 48 in Sub-Saharan Africa on RCA, where 1 is the highest (s4-top5-rca).
+Revealed comparative advantage (RCA) tells the same story. It divides a product's share of Senegal's exports by its share of world exports, so a value above 1 means an advantage. In 2023 Senegal's RCA was 14.9 in fish, 2.3 in fuels and mining, 2.2 in farm goods and 1.11 in chemicals, but only 0.23 in manufacturing (s4-rca-broad-groups). The chemicals advantage rests on phosphoric acid (s4-chapter-detail). In 2024 the inorganic chemicals chapter that holds it ranked 8 of 208 economies worldwide and 3 of 48 in Sub-Saharan Africa on RCA, where 1 is the highest (s4-top5-rca). Measured as a single industry, phosphoric acid had an RCA of 242 in 2024, meaning its share of Senegal's exports, 6.6%, was 242 times its share of world exports (s4-top5-rca-hs4).
 
-Does this fit the Heckscher-Ohlin model? Partly. Counting natural resources as factors, Senegal exports what its coast, phosphate rock, farmland and now oil fields provide (s4-chapter-detail, s4-top5-rca). But Senegal is also labour-abundant and capital-scarce. Its share of the world's workers is 4.5 times its share of world GDP, against 0.84 for capital, and its capital per worker ranks 145 of 173 worldwide and 21 of 45 in Sub-Saharan Africa, where 1 is the most (s4-abundance-ratios, s4-capital-per-worker). The model then predicts exports of labour-intensive goods such as clothing, yet Senegal's RCA in apparel and footwear was 0.06, 0.06 and 0.19 in 2023 (s4-rca-broad-groups). Côte d'Ivoire, Ghana, Mali and the region as a whole show the same gap, so it is a regional pattern, not a Senegalese one (s4-rca-broad-groups).
+Does this fit the Heckscher-Ohlin model? Partly. Counting natural resources as factors, Senegal exports what its coast, phosphate rock, farmland and now oil fields provide (s4-chapter-detail, s4-top5-rca). But Senegal is also labour-abundant and capital-scarce. In 2023 its share of the world's workers was 4.5 times its share of world GDP, against 0.84 for capital, and its capital per worker ranked 145 of 173 worldwide and 21 of 45 in Sub-Saharan Africa, where 1 is the most (s4-abundance-ratios, s4-capital-per-worker). The model then predicts exports of labour-intensive goods such as clothing, yet Senegal's RCA in apparel and footwear was 0.06, 0.06 and 0.19 in 2023 (s4-rca-broad-groups). Côte d'Ivoire, Ghana, Mali and the region as a whole show the same gap, so it is a regional pattern, not a Senegalese one (s4-rca-broad-groups).
 
 [[chart:s3-export-structure]]
 
@@ -79,7 +79,7 @@ Does this fit the Heckscher-Ohlin model? Partly. Counting natural resources as f
 
 Senegal's exports follow the gravity equation. We tested it with Professor Ramondo's Problem Set 1 regression, an ordinary least squares (OLS) fit of Senegal's exports to every partner from 2003 to 2024. A partner with 10% more GDP buys about 8.2% more, and a partner 10% farther from Dakar buys about 10.5% less (gravity-coefficients). That distance elasticity, -1.17, sits between her two world-sample estimates, -1.12 for 2000 and -1.46 for 2024 (gravity-coefficients).
 
-Neighbours and blocs add a lot on top. A land neighbour buys about 9.5 times what its size, distance and bloc membership predict. A WAEMU partner, which also uses the CFA franc, buys about 4.9 times more on top of the ECOWAS effect (gravity-coefficients). ECOWAS partners hold 0.5% of the GDP of Senegal's export markets but take 33% of its exports (gravity-distance-scatter). The largest exceptions are single commodities sold to distant buyers, such as gold to Australia, the United Arab Emirates and Switzerland and chemicals to India (gravity-partner-residuals).
+Neighbours and blocs add a lot on top. A land neighbour buys about 9.5 times what its size, distance and bloc membership predict. A WAEMU partner, which also uses the CFA franc, buys about 4.9 times more on top of the ECOWAS effect (gravity-coefficients). In 2024 ECOWAS partners held 0.5% of the GDP of Senegal's export markets but took 33% of its exports (gravity-distance-scatter). The largest exceptions are single commodities sold to distant buyers, such as gold to Australia, the United Arab Emirates and Switzerland and chemicals to India (gravity-partner-residuals).
 
 Our headline is the OLS estimate, as in the problem set. A Poisson estimate (PPML) that keeps the partner-years with zero exports gives the same signs and similar border and WAEMU effects, with a flatter distance effect of -0.61 (gravity-coefficients). Distances run between capitals, from World Bank coordinates. That is our fallback while the professor's approval of the CEPII distances is pending (pending clearance) (gravity-coefficients).
 
@@ -89,7 +89,7 @@ Our headline is the OLS estimate, as in the problem set. A Poisson estimate (PPM
 
 On our main source, the OECD's Trade in Value Added data (TiVA), Senegal leans downstream. In 2022, 27.0% of the value of its gross exports was foreign: imported inputs that Senegal re-exports inside its own products. That ranks 42 of 80 economies worldwide and 1 of 8 Sub-Saharan economies in TiVA, where 1 is the highest (s5-foreign-content-share). A high rank here is not a grade. It means more imported inputs (s5-rank-table).
 
-This backward participation has been larger than forward participation, Senegal's value used in other countries' exports, in all 28 years from 1995 to 2022. In 2022 the two were 27.0% and 18.5%, for total participation of 45.5%, which ranks 54 of 80 economies worldwide and 4 of 8 Sub-Saharan economies (s5-participation-sen-civ, s5-rank-table). The World Bank's forwardness index was -0.15 in 2022, which ranks 47 of 80 worldwide and 8 of 8 Sub-Saharan economies, where 1 is the most upstream (s5-forwardness-country). The refinery is the clearest case. Coke and refined petroleum, which processes imported crude, has 68.2% foreign content (s5-sectors-foreign-content, s5-forwardness-sectors).
+This backward participation has been larger than forward participation, Senegal's value used in other countries' exports, in all 28 years from 1995 to 2022. In 2022 the two were 27.0% and 18.5%, for total participation of 45.5%, which ranks 54 of 80 economies worldwide and 4 of 8 Sub-Saharan economies (s5-participation-sen-civ, s5-rank-table). The World Bank's forwardness index was -0.15 in 2022, which ranks 47 of 80 worldwide and 8 of 8 Sub-Saharan economies, where 1 is the most upstream (s5-forwardness-country). The refinery is the clearest case. Coke and refined petroleum, which processes imported crude, had 68.2% foreign content in 2022 (s5-sectors-foreign-content, s5-forwardness-sectors).
 
 The sources disagree, so we do not call Senegal upstream. Data built on the Eora tables put forward participation above backward. We follow the OECD reading because its export base covers 80.2% of Senegal's exports in 2015, against 50.4% for Eora (s5-sources-disagree). No value chain source reaches the oil years yet. TiVA, the newest, ends in 2022 (s5-value-added-vs-gross).
 

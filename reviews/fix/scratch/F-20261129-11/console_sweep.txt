@@ -1,0 +1,14 @@
+/: 5 charts drawn, 0 error boxes, opened 0 folded sections and 0 chart folds, 0 console warnings or errors
+/answers: 0 charts drawn, 0 error boxes, opened 0 folded sections and 0 chart folds, 0 console warnings or errors
+/profile: 11 charts drawn, 0 error boxes, opened 0 folded sections and 0 chart folds, 0 console warnings or errors
+/macro: 21 charts drawn, 0 error boxes, opened 0 folded sections and 0 chart folds, 0 console warnings or errors
+/trade: 32 charts drawn, 0 error boxes, opened 1 folded sections and 6 chart folds, 0 console warnings or errors
+/comparative-advantage: 17 charts drawn, 0 error boxes, opened 1 folded sections and 0 chart folds, 0 console warnings or errors
+/value-chains: 16 charts drawn, 0 error boxes, opened 1 folded sections and 2 chart folds, 0 console warnings or errors
+/fdi: 18 charts drawn, 0 error boxes, opened 1 folded sections and 2 chart folds, 0 console warnings or errors
+/trade-policy: 17 charts drawn, 0 error boxes, opened 1 folded sections and 0 chart folds, 0 console warnings or errors
+/case-study: 14 charts drawn, 0 error boxes, opened 1 folded sections and 0 chart folds, 0 console warnings or errors
+/methods: 0 charts drawn, 0 error boxes, opened 0 folded sections and 0 chart folds, 0 console warnings or errors
+/prompt-log: 0 charts drawn, 0 error boxes, opened 0 folded sections and 0 chart folds, 0 console warnings or errors
+/charts: 0 charts drawn, 0 error boxes, opened 0 folded sections and 0 chart folds, 0 console warnings or errors
+0 console warnings or errors in total

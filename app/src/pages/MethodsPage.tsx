@@ -173,8 +173,8 @@ function Choices() {
           <li>
             <strong>One GDP for every share of GDP.</strong> Every “% of GDP” uses the World Bank&apos;s GDP,
             including FDI, where we divide UNCTAD&apos;s dollar figures by World Bank GDP. The one exception is the
-            case study&apos;s debt and current account ratios, which keep the GDP of the IMF, World Bank or BCEAO
-            source they come from, with a footnote on each chart.
+            case study, where every ratio is the IMF&apos;s, the World Bank&apos;s or BCEAO&apos;s own, on the GDP
+            of the source it comes from, with a footnote on each chart.
           </li>
           <li>
             <strong>Trade totals from the World Bank, trade detail from BACI.</strong> Openness and the trade balance
@@ -184,7 +184,7 @@ function Choices() {
             ), so we use BACI for shares and the World Bank for totals.
           </li>
           <li>
-            <strong>2025 FDI is preliminary.</strong> The 2025 FDI value is drawn apart and marked preliminary until
+            <strong>2025 FDI is preliminary.</strong> The 2025 FDI value is drawn lighter and marked preliminary until
             the central bank confirms it (<ChartIdLink id="s6-inflows-gdp" />).
           </li>
           <li>

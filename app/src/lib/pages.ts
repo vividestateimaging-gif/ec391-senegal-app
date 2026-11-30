@@ -163,6 +163,16 @@ export const MORE_DETAIL_CHARTS: ReadonlySet<string> = new Set([
   's5-export-coverage',
 ])
 
+/**
+ * Page sections shown folded, closed at first: a "## " heading that starts
+ * with "A note on" ("A note on the data" on pages 3 to 7, "A note on sources"
+ * on the case study). The heading stays in view, in "On this page" and in
+ * the side navigation, and a link to it, or to a chart inside it, opens the
+ * fold (DECISIONS.md G3.17, components/PageParts.tsx TextFold).
+ */
+export const FOLDED_SECTION = /^A note on\b/i
+export const isFoldedSection = (title: string) => FOLDED_SECTION.test(title.trim())
+
 /** The anchor of a section page's group on the answers page ("answers-s3"). */
 export const answersGroupId = (page: PageDef) => `answers-${page.key}`
 /** The label of a section page in short lists ("3 Openness and trade", "Case study"). */

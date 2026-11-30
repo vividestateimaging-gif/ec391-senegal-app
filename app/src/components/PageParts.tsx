@@ -1,10 +1,10 @@
-import { createElement, useMemo, type ReactNode } from 'react'
-import { Link } from 'react-router'
+import { createElement, useMemo, useState, type ReactNode } from 'react'
+import { Link, useLocation } from 'react-router'
 import { chartsFor, loadText } from '../lib/data'
-import { splitBoxes, splitEmbeds, type Part } from '../lib/embeds'
+import { chartIdsIn, splitBoxes, splitEmbeds, splitFolds, type Part } from '../lib/embeds'
 import { useAsync, useMediaQuery } from '../lib/hooks'
 import { liftFirstHeading, parsePageText, slugify, splitIntro, type PageHeading } from '../lib/pageText'
-import { MORE_DETAIL_CHARTS, READING_ORDER, type PageBlock } from '../lib/pages'
+import { isFoldedSection, MORE_DETAIL_CHARTS, READING_ORDER, type PageBlock } from '../lib/pages'
 import { useSiteData } from '../lib/useSiteData'
 import { ChartById, ChartLoader } from './Chart'
 import { ChartFold } from './ChartFold'
@@ -81,8 +81,13 @@ function TextBox({ title, depth, text, offset }: { title: string; depth: number;
   )
 }
 
-/** Page text parts in order: Markdown, boxes and placed charts. `idUpTo` is the deepest heading level with an anchor id. */
-export function renderParts(parts: Part[], offset: number, keyPrefix: string, idUpTo = 2) {
+/**
+ * Page text parts in order: Markdown, boxes, folded sections and placed
+ * charts. `idUpTo` is the deepest heading level with an anchor id. With
+ * `drawCharts` false (inside a fold that has never been opened) placed charts
+ * wait, except "More detail" charts, which have their own fold.
+ */
+export function renderParts(parts: Part[], offset: number, keyPrefix: string, idUpTo = 2, drawCharts = true): ReactNode[] {
   return parts.map((p, i) => {
     if (p.kind === 'md') {
       return <Markdown key={`${keyPrefix}-md-${i}`} text={p.text} headingOffset={offset} pageText idUpTo={idUpTo} />
@@ -90,8 +95,86 @@ export function renderParts(parts: Part[], offset: number, keyPrefix: string, id
     if (p.kind === 'box') {
       return <TextBox key={`${keyPrefix}-box-${i}`} title={p.title} depth={p.depth} text={p.text} offset={offset} />
     }
+    if (p.kind === 'fold') {
+      return (
+        <TextFold key={`${keyPrefix}-fold-${i}`} title={p.title} depth={p.depth} parts={p.parts} offset={offset} keyPrefix={`${keyPrefix}-fold-${i}`} />
+      )
+    }
+    if (!drawCharts && !MORE_DETAIL_CHARTS.has(p.id)) return null
     return <PlacedChart key={`${keyPrefix}-chart-${i}-${p.id}`} id={p.id} />
   })
+}
+
+/** The element id an address points to ("#chart-s3-openness" gives "chart-s3-openness"), or null. */
+function hashTarget(hash: string): string | null {
+  if (hash.length < 2) return null
+  try {
+    return decodeURIComponent(hash.slice(1))
+  } catch {
+    return hash.slice(1)
+  }
+}
+
+/**
+ * A page section folded under its heading ("A note on the data",
+ * lib/pages.ts FOLDED_SECTION), closed at first (DECISIONS.md G3.17). It is a
+ * native details element, so the heading line works with the keyboard (Tab,
+ * then Enter or Space) and tells screen readers whether it is open. The
+ * heading keeps its anchor id, so "On this page" and the side navigation
+ * still find it, and the text stays in the page for the browser's find. A
+ * link to the heading or to a chart inside opens the fold. Charts inside are
+ * drawn once it has been opened, because Plotly needs a visible box.
+ */
+function TextFold({
+  title,
+  depth,
+  parts,
+  offset,
+  keyPrefix,
+}: {
+  title: string
+  depth: number
+  parts: Part[]
+  offset: number
+  keyPrefix: string
+}) {
+  const id = slugify(title)
+  const target = hashTarget(useLocation().hash)
+  const charts = useMemo(() => chartIdsIn(parts), [parts])
+  const linked = !!target && (target === id || charts.some((c) => target === `chart-${c}` || target === `fold-${c}`))
+  const [open, setOpen] = useState(linked)
+  const [drawn, setDrawn] = useState(linked)
+  // A new link to the heading or a chart inside opens the fold. The state
+  // follows the address during render, as React advises, not in an effect.
+  const [seenTarget, setSeenTarget] = useState(target)
+  if (target !== seenTarget) {
+    setSeenTarget(target)
+    if (linked) {
+      setOpen(true)
+      setDrawn(true)
+    }
+  }
+
+  const tag = `h${Math.min(6, Math.max(2, depth + offset))}`
+  return (
+    <details
+      className="text-fold"
+      open={open}
+      onToggle={(e) => {
+        const isOpen = e.currentTarget.open
+        setOpen(isOpen)
+        if (isOpen) setDrawn(true)
+      }}
+    >
+      <summary>
+        {createElement(tag, { className: 'text-fold-title', id }, title)}
+        <span className="text-fold-hint" aria-hidden="true">
+          {open ? 'Hide' : 'Show'}
+        </span>
+      </summary>
+      <div className="text-fold-body">{renderParts(parts, offset, keyPrefix, 2, drawn)}</div>
+    </details>
+  )
 }
 
 /** A chart placed in the text: drawn in place, or behind a "More detail" line for a cross-check chart. */
@@ -144,10 +227,12 @@ export function PageBlockView({
     if (!body) return { introParts: [] as Part[], restParts: [] as Part[], liftedHeading: null }
     const lifted = block.headingFromText ? liftFirstHeading(body) : null
     const { intro, rest } = lifted?.heading ? { intro: lifted.before, rest: lifted.after } : splitIntro(body)
-    const parts = (md: string) => (md.trim() ? splitBoxes(splitEmbeds(md), block.boxes) : [])
+    const inner = (md: string) => splitBoxes(splitEmbeds(md), block.boxes)
+    // "## A note on ..." sections are folded under their heading.
+    const parts = (md: string) => (md.trim() ? splitFolds(md, isFoldedSection, inner) : [])
     return { introParts: parts(intro), restParts: parts(rest), liftedHeading: lifted?.heading ?? null }
   }, [body, block.headingFromText, block.boxes])
-  const placed = new Set([...introParts, ...restParts].flatMap((p) => (p.kind === 'chart' ? [p.id] : [])))
+  const placed = new Set(chartIdsIn([...introParts, ...restParts]))
   const rest = charts.filter((c) => !placed.has(c.id))
   const headingId = `${block.id}-heading`
   const empty = !hasText && charts.length === 0

@@ -1371,11 +1371,62 @@ export function centeredScale(scale: [number, string][], m: number): [number, st
   return scale.map(([p, c]) => [p <= 0.5 ? p * 2 * m : m + (p - 0.5) * 2 * (1 - m), c])
 }
 
+/**
+ * The values a heatmap prints for the frame shown (or for data.z without a
+ * slider): data.text_frames or data.text when the file gives them, else the
+ * color values. With a capped color scale (data.z_cap, charts/SCHEMA.md) z
+ * holds min(value, cap) for color only, and these are the true values the
+ * cells, the tooltips and the table show (DECISIONS.md G3.15).
+ */
+export function printedValues(chart: HeatmapChart, frameKey: string | null): Num[][] {
+  const d = chart.data
+  const frame = frameKey ? d.frames?.[frameKey] : undefined
+  if (!frame) return d.text ?? d.z
+  const text = d.text_frames?.[frameKey as string]
+  if (text) return text
+  // Only data.text: it belongs to the frame equal to data.z.
+  if (d.text && JSON.stringify(frame) === JSON.stringify(d.z)) return d.text
+  return frame
+}
+
+/** A round step (1, 2 or 5 times a power of ten) near `raw`. */
+function niceStep(raw: number): number {
+  if (!(raw > 0) || !Number.isFinite(raw)) return 1
+  const p = 10 ** Math.floor(Math.log10(raw))
+  const f = raw / p
+  return (f < 1.5 ? 1 : f < 3.5 ? 2 : f < 7.5 ? 5 : 10) * p
+}
+
+/**
+ * Color bar ticks for a capped scale: round numbers up to the cap, and the
+ * cap itself labeled "5 or more", since every cell at or above it gets the
+ * same deepest shade while the cell prints its true value. On phones the bar
+ * lies flat and is only 100 to 220px wide, with its right end at the chart's
+ * edge: "5 or more" ran past the edge (Plotly dropped it) or, kept inside,
+ * crowded the other labels until Plotly tilted them all. So the flat bar
+ * says "5+", which fits like a plain number.
+ */
+function capTicks(zmin: number, cap: number, flat: boolean): PlotObj {
+  const step = niceStep((cap - zmin) / 5)
+  const vals: number[] = []
+  for (let v = Math.ceil(zmin / step - 1e-9) * step; v < cap - step / 2; v += step) vals.push(Number(v.toPrecision(12)))
+  vals.push(cap)
+  const top = flat ? `${formatNumber(cap)}+` : `${formatNumber(cap)} or more`
+  return {
+    tickmode: 'array',
+    tickvals: vals,
+    ticktext: vals.map((v) => (v === cap ? top : formatNumber(v))),
+  }
+}
+
 function buildHeatmap(chart: HeatmapChart, opts: FigureOptions): Part {
   const { narrow } = opts
   const d = chart.data
   const frames = d.frames ?? {}
-  const z = opts.frameKey && frames[opts.frameKey] ? frames[opts.frameKey] : d.z
+  const shownFrame = opts.frameKey && frames[opts.frameKey] ? opts.frameKey : null
+  const z = shownFrame ? frames[shownFrame] : d.z
+  // What the cells, tooltips and table print: the true values when the color is capped.
+  const values = printedValues(chart, shownFrame)
   // One color range for every frame, so colors mean the same thing in every year.
   const every = finite([d.z, ...Object.values(frames)].flat(2))
   let zmin = every.length ? Math.min(...every) : 0
@@ -1395,11 +1446,11 @@ function buildHeatmap(chart: HeatmapChart, opts: FigureOptions): Part {
     }
     colorscale = centeredScale(DIVERGING_SCALE, (mid - zmin) / (zmax - zmin))
   }
-  const text = z.map((row) => row.map(formatNumber))
+  const text = values.map((row) => row.map(formatNumber))
   const cells = d.x.length * d.y.length
   // With the year slider, the year shown is part of the figure itself (color
   // bar title and tooltips), so a saved image or a tooltip always says it.
-  const shownYear = opts.frameKey && frames[opts.frameKey] ? opts.frameKey : null
+  const shownYear = shownFrame
   const rawScaleTitle = shownYear ? `${chart.units}, ${shownYear}` : chart.units
   const layout = baseLayout(narrow)
   layout.hovermode = 'closest'
@@ -1434,7 +1485,9 @@ function buildHeatmap(chart: HeatmapChart, opts: FigureOptions): Part {
   // view always have them.
   const plotWidth = (narrow ? 344 : 720) - labelChars * charWidth - 42
   const cellWidth = plotWidth / Math.max(1, d.x.length)
-  const longest = Math.max(1, ...every.map((v) => formatNumber(v).length))
+  // Sized by the longest number printed in any year (the true values when the color is capped).
+  const printed = finite([printedValues(chart, null), ...Object.keys(frames).map((k) => printedValues(chart, k))].flat(2))
+  const longest = Math.max(1, ...printed.map((v) => formatNumber(v).length))
   const cellFont = Math.min(narrow ? 10 : 12, Math.floor((cellWidth - 4) / (longest * 0.56)))
   const cellText = cells <= 150 && cellFont >= (narrow ? 10 : 8)
   // On phones the color bar lies flat above the cells, so its title wraps to their width.
@@ -1460,6 +1513,8 @@ function buildHeatmap(chart: HeatmapChart, opts: FigureOptions): Part {
         title: { text: scaleTitle, side: 'right', font: { size: 12, color: INK.secondary } },
         tickfont: { size: 11, color: INK.muted },
       }
+  // A capped scale that some cell reaches labels its top "5 or more" ("5+" on a phone's flat bar).
+  if (typeof d.z_cap === 'number' && zmax >= d.z_cap && d.z_cap > zmin) Object.assign(colorbar, capTicks(zmin, d.z_cap, narrow))
 
   const data: PlotObj[] = [
     {
@@ -1487,9 +1542,18 @@ function buildHeatmap(chart: HeatmapChart, opts: FigureOptions): Part {
   const height =
     Math.min(narrow ? 1100 : 760, Math.max(narrow ? 300 : 320, d.y.length * rowHeight + 150)) + titleLines * TITLE_LINE_PX
   const columns = [chart.y_label ?? '', ...d.x.map(String)]
-  const rows: Cell[][] = d.y.map((y, i) => [String(y), ...(z[i] ?? [])])
+  // The table and its CSV hold the true values, never the capped color values.
+  const rows: Cell[][] = d.y.map((y, i) => [String(y), ...(values[i] ?? [])])
   const when = opts.frameKey ? ` Showing ${opts.frameKey}.` : ''
-  return { data, layout, height, table: { columns, rows, caption: `Data behind the chart. Values in ${chart.units}.${when}` } }
+  const capNote =
+    // "Colours", as the chart text on the same card spells it.
+    typeof d.z_cap === 'number' && zmax >= d.z_cap ? ` Colours stop at ${formatNumber(d.z_cap)}, but every number here is the true value.` : ''
+  return {
+    data,
+    layout,
+    height,
+    table: { columns, rows, caption: `Data behind the chart. Values in ${chart.units}.${when}${capNote}` },
+  }
 }
 
 function buildRadar(chart: RadarChart, opts: FigureOptions): Part {
@@ -1503,11 +1567,18 @@ function buildRadar(chart: RadarChart, opts: FigureOptions): Part {
   layout.hovermode = 'closest'
   layout.margin = { l: 8, r: 8, t: 8, b: 8, pad: 0 }
   // Axis names sit outside the circle, so the circle gets a smaller box than
-  // the plot (room at the sides for wrapped names, room on top for the legend).
+  // the plot (room at the sides for wrapped names, room on top for the
+  // legend, and room below for the bottom name). On a laptop the circle fills
+  // the box's height, so the bottom name needs about 30px under the box:
+  // with less, "Regulatory Quality" on the WGI radar was cut at 1280 and
+  // 1440px (DECISIONS.md G3.15). On a phone the circle fills the box's width,
+  // and under 360px "Effectiveness" needs a slightly narrower box.
   const theta = axes.map((a) => wrapLabel(a, narrow ? 11 : 20))
   layout.polar = {
     bgcolor: INK.surface,
-    domain: narrow ? { x: [0.2, 0.8], y: [0.05, 0.86] } : { x: [0.1, 0.9], y: [0.03, 0.89] },
+    domain: narrow
+      ? { x: opts.small ? [0.23, 0.77] : [0.2, 0.8], y: [0.05, 0.86] }
+      : { x: [0.1, 0.9], y: [0.08, 0.89] },
     radialaxis: {
       visible: true,
       rangemode: allVals.every((v) => v >= 0) ? 'tozero' : 'normal',

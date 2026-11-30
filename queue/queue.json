@@ -670,7 +670,9 @@
     "F-20261129-10",
     "F-20261129-11",
     "F-20261129-12",
-    "F-20261129-13"
+    "F-20261129-13",
+    "F-20261130-1",
+    "F-20261130-2"
    ],
    "not_before": "2026-12-03",
    "workflow_ref": "WORKFLOW.md T6.3",
@@ -1631,9 +1633,9 @@
    "not_before": null,
    "workflow_ref": "reviews/gate3-questions.md items 10 (home), 12 (home caveat); reviews/verify-report.md F7; reviews/claims-report.md section 3 and row 31",
    "done_when": "content/home.md says the ECOWAS 0.5% of partner GDP and 33% of exports are 2024 figures and the abundance ratios 4.5 and 0.84 are 2023, and 'began producing oil and gas in 2024' becomes 'first oil in June 2024, first gas at the very end of 2024 and LNG exports from 2025' (or equivalent with the same facts). Every home number still matches its cited chart after F-20261129-5, -7 and -8 (read their progress files for anything they flagged for home). check_content.py and check_cited_numbers.py on home show no new flags, validator passes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Nov 29 23:29 from Cayden's Gate 3 answers (DECISIONS.md G3.10, G3.12). Runs after the s4, s6 and s9 fixes so home picks up their changes. Edit only content/home.md and reviews/. Keep the pending-clearance banner and lines (G3.13 removes them later). Plain text, no em dashes or semicolons, no internal ids. Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Keep a progress file at reviews/fix/F-20261129-10.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-10.md."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Nov 30 done (attempt 1): ECOWAS 0.5% and 33% labelled 2024, abundance 4.5 and 0.84 labelled 2023, oil and gas start split into first oil June 2024 (BCEAO 2024 BoP report), first gas well 31 Dec 2024 (same, Box 3) and LNG exports from May 2025 (ANSD monthly). Years added to other home numbers under G3.10, plus the optional phosphoric acid HS 4 RCA sentence. check_cited_numbers 393 numbers 0 not found, check_content 0 warnings, find_internal_ids 0, validator 146/146. 2 AI-check candidates. Added Nov 29 23:29 from Cayden's Gate 3 answers (DECISIONS.md G3.10, G3.12). Runs after the s4, s6 and s9 fixes so home picks up their changes. Edit only content/home.md and reviews/. Keep the pending-clearance banner and lines (G3.13 removes them later). Plain text, no em dashes or semicolons, no internal ids. Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Keep a progress file at reviews/fix/F-20261129-10.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-10.md."
   },
   {
    "id": "F-20261129-11",
@@ -1649,9 +1651,39 @@
    "not_before": null,
    "workflow_ref": "reviews/gate3-questions.md items 15, 17 (fold), 12 (Methods host list), 18 (FDI legend if the chart files could not do it), 14 (Prompt Log shows AI-CHECKS.md); reviews/grade-report.md fixes 2, 3 and 5; reviews/claims-report.md row 140",
    "done_when": "(a) The RCA heatmap prints the true RCA in each cell (from the field F-20261129-7 added, see reviews/fix/F-20261129-7.md) and keeps the capped z for colour, on laptop and in the phone layout as now. (b) The WGI radar's bottom axis label is not clipped at laptop width (1280 and 1440 px). (c) The first sentence of each chart note shows under the takeaway without a click, and the full note stays in the fold. (d) Each page's 'A note on the data' block is folded (closed by default, clearly labelled, keyboard accessible). (e) The Methods data-dictionary host list in app/src/pages/methods/manifest.ts mirrors SOURCES.md's approved hosts (not all of un.org, no upenn.edu). (f) If reviews/fix/F-20261129-8.md says the FDI legend needs an app change, the FDI inflow charts show one legend entry per country. (g) The Prompt Log page shows the AI-CHECKS.md entries (no 'No entries yet'). npm run build passes, the render tests pass, no new console warnings, validator passes. A render check of the heatmap, the radar and one folded note is recorded in reviews/fix/F-20261129-11.md",
+   "status": "done",
+   "attempts": 1,
+   "notes": "Nov 30 done (attempt 1): (a) to (g) met. npm run build passes, test:render 532/532, 0 console warnings on 13 pages, validator 146/146. Not deployed (Cayden redeploys). Follow-ups outside app/ became F-20261130-1 (validator and SOURCES.md hosts) and F-20261130-2 (s3 lead-in paragraph now folds with the data note). 4 AI-check candidates. Nov 30 06:33 from F-20261129-8: item (f) needs no app change, the FDI legend is fixed in the chart files (one series per country, preliminary_x [2025] drawn lighter and dotted). Check it renders that way in the render check. Also change 'drawn apart' to 'drawn lighter' in app/src/pages/MethodsPage.tsx line 187 (the 2025 FDI value). Added Nov 29 23:29 from Cayden's Gate 3 answers (DECISIONS.md G3.12, G3.14, G3.15, G3.17, G3.18). Do not deploy: Cayden redeploys with vercel deploy --prod --yes. Edit only app/ and reviews/. Do not edit content/, charts/ or analysis/ (report anything needed there in the progress file). Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Keep a progress file at reviews/fix/F-20261129-11.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-11.md. Heatmap true values (from F-20261129-7): data.text (opening year 2023), data.text_frames (same keys as data.frames), data.z_cap = 5. Until this lands, the heatmap note says each cell prints the true RCA but the app still prints the capped z."
+  },
+  {
+   "id": "F-20261130-1",
+   "title": "Narrow the validator's approved hosts to SOURCES.md (UN Comtrade addresses, no upenn.edu)",
+   "wave": "fix",
+   "kind": "main",
+   "agent": "main",
+   "model": "opus",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "reviews/fix/F-20261129-11.md (needed outside app/); DECISIONS.md G3.12; SOURCES.md",
+   "done_when": "scripts/validate_charts.py APPROVED_DOMAINS lists comtrade.un.org and comtradeapi.un.org instead of un.org and drops upenn.edu (Penn World Tables is on rug.nl and dataverse.nl). The SOURCES.md UN Comtrade row names comtradeapi.un.org as the API address of the same approved source. It matches app/src/pages/methods/manifest.ts. validator still passes 146/146 and npm run build passes",
    "status": "todo",
    "attempts": 0,
-   "notes": "Nov 30 06:33 from F-20261129-8: item (f) needs no app change, the FDI legend is fixed in the chart files (one series per country, preliminary_x [2025] drawn lighter and dotted). Check it renders that way in the render check. Also change 'drawn apart' to 'drawn lighter' in app/src/pages/MethodsPage.tsx line 187 (the 2025 FDI value). Added Nov 29 23:29 from Cayden's Gate 3 answers (DECISIONS.md G3.12, G3.14, G3.15, G3.17, G3.18). Do not deploy: Cayden redeploys with vercel deploy --prod --yes. Edit only app/ and reviews/. Do not edit content/, charts/ or analysis/ (report anything needed there in the progress file). Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Keep a progress file at reviews/fix/F-20261129-11.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-11.md. Heatmap true values (from F-20261129-7): data.text (opening year 2023), data.text_frames (same keys as data.frames), data.z_cap = 5. Until this lands, the heatmap note says each cell prints the true RCA but the app still prints the capped z."
+   "notes": "Added Nov 30 from F-20261129-11. The app's Methods host list was narrowed to SOURCES.md, but the validator still approves all of un.org and upenn.edu. All 20 un.org chart sources use UN Comtrade's address and none use upenn.edu, so no chart should fail. comtradeapi.un.org is UN Comtrade's own API host, not a new source."
+  },
+  {
+   "id": "F-20261130-2",
+   "title": "s3: move the gravity lead-in paragraph above 'A note on the data' so it does not fold away",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "fable",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "reviews/fix/F-20261129-11.md (needed outside app/, content/s3.md); DECISIONS.md G3.17",
+   "done_when": "The closing paragraph of content/s3.md that leads into the gravity section sits above the 'A note on the data' heading (or is otherwise outside the fold), with no wording or number changed. check_content.py, check_cited_numbers.py and find_internal_ids.py on s3 show no new flags, validator passes, npm run build passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Nov 30 from F-20261129-11: since G3.17 folds every 'A note on the data' block, the s3 lead-in to gravity now hides inside the closed fold. Edit only content/s3.md and reviews/. Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Keep a progress file at reviews/fix/F-20261130-2.md. If it already exists, resume from it."
   },
   {
    "id": "F-20261129-12",
@@ -1667,7 +1699,8 @@
     "F-20261129-8",
     "F-20261129-9",
     "F-20261129-10",
-    "F-20261129-11"
+    "F-20261129-11",
+    "F-20261130-2"
    ],
    "not_before": "2026-12-03",
    "workflow_ref": "DECISIONS.md G3.13; reviews/grade-report.md fix 1 (the list of files); SOURCES.md fallbacks; DECISIONS.md G1.6, G1.8, G1.9",

@@ -111,6 +111,15 @@ export interface HeatmapData {
   frames?: Record<string, Num[][]>
   /** Optional app extension: center a diverging color scale on this value (e.g. 1 for RCA). */
   zmid?: number
+  /**
+   * Optional, with a capped color scale: where the color stops. z and frames
+   * then hold the capped values, for color only.
+   */
+  z_cap?: number
+  /** Optional: the true value of every cell of z, printed in the cell, the tooltip and the table. */
+  text?: Num[][]
+  /** Optional: the true values of every frame, same keys as frames. */
+  text_frames?: Record<string, Num[][]>
 }
 
 export interface RadarSeries {
