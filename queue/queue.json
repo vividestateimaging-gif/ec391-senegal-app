@@ -582,9 +582,9 @@
    "not_before": null,
    "workflow_ref": "WORKFLOW.md GATE 3",
    "done_when": "reviews/gate3-review.md with the live link, what changed, and reviews/gate3-questions.md; NEEDS-YOU.md updated",
-   "status": "todo",
-   "attempts": 0,
-   "notes": ""
+   "status": "done",
+   "attempts": 1,
+   "notes": "Done Nov 29 22:20 by the orchestrator. reviews/gate3-review.md: live link, click list for all 13 pages (laptop and phone), what changed since Gate 2, pointer to reviews/gate3-questions.md (18 items). NEEDS-YOU.md updated."
   },
   {
    "id": "P2-BUILD",
@@ -599,9 +599,9 @@
    "not_before": null,
    "workflow_ref": "WORKFLOW.md Phase 6 P2",
    "done_when": "approvals/Packet-2 message + one-page PDF, reply-by date Tue Nov 24",
-   "status": "todo",
-   "attempts": 0,
-   "notes": ""
+   "status": "done",
+   "attempts": 1,
+   "notes": "Done Nov 29 22:14 (attempt 1). approvals/Packet-2-Senegal-App-Review.pdf (one page), message in approvals/APPROVALS.md A5, questions in approvals/Packet-2-questions.md, builder approvals/src/build-packet-2.mjs. 22 questions over 5 areas, 28 live links checked. Reply-by moved from Tue Nov 24 (passed) to Wed Dec 2 11:59pm, send Mon Nov 30. No reviewer names (no Packet 1 replies in inbox). Progress file reviews/wave6/P2-BUILD.md."
   },
   {
    "id": "P2-SEND",
@@ -616,9 +616,9 @@
    "not_before": null,
    "workflow_ref": "approvals/",
    "done_when": "Cayden sends it and drops replies in inbox/",
-   "status": "todo",
+   "status": "needs_human",
    "attempts": 0,
-   "notes": ""
+   "notes": "P2-BUILD done Nov 29. Send Mon Nov 30 in the group chat: attach approvals/Packet-2-Senegal-App-Review.pdf and paste the message in approvals/APPROVALS.md A5. Then drop inbox/done.md saying \"sent Packet 2\" with the date, and paste replies into inbox/group-packet2.md."
   },
   {
    "id": "T6.1",
@@ -633,9 +633,9 @@
    "not_before": null,
    "workflow_ref": "WORKFLOW.md T6.1",
    "done_when": "reviews/office-hours.md written",
-   "status": "todo",
-   "attempts": 0,
-   "notes": ""
+   "status": "done",
+   "attempts": 1,
+   "notes": "Done Nov 29 22:20 by the orchestrator. reviews/office-hours.md: one-page site summary, 3 questions for Ramondo (clearances, case study depth, D2 GDP basis), quick yes or no items (group of six, presentations, G1.10)."
   },
   {
    "id": "T6.0",

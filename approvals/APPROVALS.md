@@ -2,12 +2,15 @@
 
 Everything that needs someone's OK before or during the build. **The build does not wait on any of it.** Each item has a fallback in `DECISIONS.md`, and agents switch to the approved version when the answer comes in.
 
+Updated Sun Nov 29 2026: **A5, Packet 2 to the group, is built and waiting for Cayden to send** (section A5 below).
+
 | # | Who approves | What | Send | Answer needed by | Unlocks |
 |---|---|---|---|---|---|
 | A1 | Ramondo | 5 questions (email below) | Today | Before Gate 2 (Fri Nov 13) ideally | CEPII distances, official-text citations, poverty line, case study framing, group of 6 |
 | A2 | The group | Packet 1: plan, case study topic, review areas (message + PDF below) | Today | Wed Nov 11 | Case study analysis (T2.9) proceeds on Option A unless someone objects |
 | A3 | Cayden | Investment treaty page | **Done Nov 8** | | 29 BITs saved to `data/clean/policy_bits.csv`. ANSD loads from the Mac, so queue task D-ANSD downloads its bulletins. IMF press releases skipped (approved backups exist) |
 | A4 | Cayden | Office hours booking | When she replies to A1 | Week of Nov 23 or Dec 1 | Her feedback on the draft |
+| A5 | The group | Packet 2: each reviewer checks their pages on the live draft (message + PDF below). **Built Nov 29, waiting for Cayden to send** | Mon Nov 30 (planned Fri Nov 20) | Wed Dec 2, 11:59pm (planned Tue Nov 24) | Each area's sign-off. Fix requests from the replies go into T6.2 before Packet 3 (Fri Dec 4) |
 
 When answers come in, save them as a `.md` file in `inbox/` (for example `inbox/ramondo-reply.md`). The work queue applies them on its next round.
 
@@ -59,6 +62,8 @@ Attach `approvals/Packet-1-Senegal-App-Plan.pdf` and paste this in the group cha
 
 When people reply, paste their replies into `inbox/group-packet1.md`. The queue logs them in `reviews/group-feedback-1.md` and `CONTRIBUTIONS.md` and fills in the reviewers in `TEAM.md`.
 
+**Status (Sun Nov 29):** no Packet 1 replies were ever saved to `inbox/`, so `TEAM.md` still shows every reviewer as "___" and nothing from the group is in `CONTRIBUTIONS.md`. If anyone replied in the group chat (claimed an area, approved or objected), paste those replies into `inbox/group-packet1.md` before sending Packet 2, so they are on the record. Packet 2 asks anyone who hasn't claimed an area to claim one.
+
 ---
 
 ## A3. Browser saves (done Nov 8)
@@ -72,3 +77,57 @@ When people reply, paste their replies into `inbox/group-packet1.md`. The queue 
 ## A4. Office hours
 
 Book through the Blackboard office hours sign-up link once she replies. Aim for the week of Nov 23 (draft site is live Nov 16) or Tue Dec 1 at the latest. Bring `reviews/office-hours.md` (Claude Code writes it, task T6.1).
+
+---
+
+## A5. Packet 2 to the group (built Sun Nov 29, waiting for Cayden to send)
+
+**Status:** built Sun Nov 29 by the packet-builder (task P2-BUILD, progress file `reviews/wave6/P2-BUILD.md`). Nothing has been sent. Cayden sends it.
+
+**The dates moved.** The plan (`TEAM.md`, `WORKFLOW.md` row P2) said send Fri Nov 20, reply by Tue Nov 24. The build ran late, so the packet now says: send **Mon Nov 30**, reply by **Wed Dec 2, 11:59pm**, and no reply by Wed Dec 2 counts as approval. That leaves Thu Dec 3 for fixes and the full recheck before Packet 3 goes out Fri Dec 4 (reply by Mon Dec 7). To use other dates, change `REPLY_BY` and `REPLY_BY_DAY` at the top of `approvals/src/build-packet-2.mjs`, run `node approvals/src/build-packet-2.mjs` from the repo root, and change the two dates in the message below. `TEAM.md`'s rounds table still shows Nov 20 and Nov 24.
+
+**Send to:** the group chat, the same one Packet 1 went to (Oumou, Jae, Ethan, Xuanyi Jiang and Ayush, the names in `TEAM.md`).
+
+**Steps for Cayden:**
+1. If anyone answered Packet 1 in the chat, paste those replies into `inbox/group-packet1.md` first (see A2 status).
+2. Attach `approvals/Packet-2-Senegal-App-Review.pdf` and paste the message below.
+3. Drop `inbox/done.md` saying "sent Packet 2 on <date>".
+4. As replies come in, paste them word for word, with each person's name and the date, into `inbox/group-packet2.md`. The queue saves them to `reviews/group-feedback-2.md`, adds a line per person to `CONTRIBUTIONS.md`, fills in the reviewer in `TEAM.md` when someone claims an area, and lists one fix per concrete request (page, what to change, who asked).
+
+**Files:**
+- `approvals/Packet-2-Senegal-App-Review.pdf`: the one-page PDF to attach. Checked: it opens, it is one page, and all 28 of its links load on the live site and land on the right part of the page.
+- `approvals/Packet-2-questions.md`: the same areas and questions as plain text, for the record. If the PDF won't attach, paste it as a second message.
+- `approvals/src/build-packet-2.mjs` and `approvals/src/Packet-2-Senegal-App-Review.html`: the script that holds the packet text and the HTML it prints to PDF with Google Chrome.
+
+**What each area is asked** (questions in full on the PDF and in `approvals/Packet-2-questions.md`, each drawn from that area's rows in `RUBRIC-CHECKLIST.md`):
+
+| Review area | Pages | Questions | Reviewer |
+|---|---|---|---|
+| 1. Country profile and governance | /profile, /macro | 4: 1.2, 2.2, 2.3 and 2.7, laptop and phone | ___ |
+| 2. Openness, trade patterns and gravity | /trade, /trade#gravity | 4: 3.2, 3.3 to 3.5, 3.7, laptop and phone | ___ |
+| 3. Comparative advantage and value chains | /comparative-advantage, /value-chains | 4: 4.1, 4.3 and 4.4, 5.2 and 5.3, laptop and phone | ___ |
+| 4. FDI and trade policy | /fdi, /trade-policy | 5: 6.1, 6.3 and 6.5, 7.1 to 7.3, 7.5 to 7.7, laptop and phone | ___ |
+| 5. Case study and home page | /case-study, / | 5: 9.1, the Dutch disease test and verdict, what to watch, home, laptop and phone | ___ |
+
+**What the questions leave alone.** They ask whether pages make sense, answer her questions and look right on a laptop and a phone. They don't reopen settled decisions: wigs stay in the RCA top five (D13), gravity leads with OLS (D12), and the case study topic (G1.1) and its verdict (D5) stand. Nothing asks for election details (G1.10, D9). Sources still pending the professor (G1.6, G1.8, G1.9) show as "pending clearance" on the site, and reviewers are told to skip them. Nothing from the open Gate 3 list (`reviews/gate3-questions.md`) is presented as decided.
+
+Attach `approvals/Packet-2-Senegal-App-Review.pdf` and paste this in the group chat:
+
+> Hey everyone, the draft site is live and it's time for Packet 2, the review round: https://ec391-senegal-app.vercel.app
+>
+> It took longer than planned, so this is later than the Nov 20 date in Packet 1.
+>
+> Each of you takes one review area. If you haven't claimed one yet, claim it here, first come, first served:
+> 1. Country profile and governance: https://ec391-senegal-app.vercel.app/profile and https://ec391-senegal-app.vercel.app/macro
+> 2. Openness, trade patterns and gravity: https://ec391-senegal-app.vercel.app/trade (gravity is at the bottom)
+> 3. Comparative advantage and value chains: https://ec391-senegal-app.vercel.app/comparative-advantage and https://ec391-senegal-app.vercel.app/value-chains
+> 4. FDI and trade policy: https://ec391-senegal-app.vercel.app/fdi and https://ec391-senegal-app.vercel.app/trade-policy
+> 5. Case study and home page: https://ec391-senegal-app.vercel.app/case-study and the home page
+>
+> The attached one-pager has 4 or 5 questions for each area. Open your pages on your laptop and your phone, then reply here with your area, a short answer to each question, and "approve" or the fixes you want (page and question number, like "Trade 3.4"). It should take 30 to 45 minutes.
+>
+> Please reply by Wed Dec 2, 11:59pm. No reply by Wed Dec 2 counts as approval. Your claim and your reply are our record for the peer survey, so they protect all of us.
+>
+> A few sources are still waiting on the professor's OK. They're marked "pending clearance" on the site, and you don't need to do anything about them.
+>
+> Last round: Packet 3, the final sign-off, comes Fri Dec 4.

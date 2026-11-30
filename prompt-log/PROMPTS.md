@@ -7916,3 +7916,50 @@ Keep a progress file at `reviews/wave5/T5.1-r4.md`. It already exists: resume fr
 
 Rules: you are an independent checker. Write only under `reviews/`. Do not read other wave reports, other ai-checks files, `prompt-log/`, `queue/` or `inbox/`. Run Python with `.venv/bin/python`. Never sign in anywhere. Tick each step in the progress file as you finish it so a later session can resume, and set "Status: done" at the end.
 ```
+
+### 2026-11-29 21:58 | Cayden Khullar | human prompt | session 33f38ed4-9c8f-48da-a584-0fe4c8c85d60
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-29 21:59 | Claude (directed by Cayden Khullar) -> subagent `packet-builder` (opus) | P2-BUILD: Packet 2 for group | session 33f38ed4-9c8f-48da-a584-0fe4c8c85d60
+
+```text
+Task P2-BUILD: Build Packet 2 for the group (EC391 Senegal Country App, Group 1). You build it. Cayden sends it. Never send anything to anyone.
+
+## Task text (WORKFLOW.md section 3, Phase 6, row P2)
+"P2 | Packet 2 to the group: live link, each reviewer's pages, 3-5 questions each | Send Fri Nov 20, reply by Tue Nov 24 | packet-builder, Cayden sends"
+done_when (queue): "approvals/Packet-2 message + one-page PDF, reply-by date Tue Nov 24"
+
+## Notes from the orchestrator (read carefully, these override the stale dates)
+- Today is Sun Nov 29 2026. The planned dates (send Fri Nov 20, reply by Tue Nov 24) have passed because the build ran late. Use: **Cayden sends Mon Nov 30, reply by Wed Dec 2, 11:59pm.** That leaves time for fixes and the full recheck before Packet 3 goes out Fri Dec 4 (reply by Mon Dec 7). Say "No reply by Wed Dec 2 counts as approval." State in your final report and in approvals/APPROVALS.md that the reply-by date moved from Nov 24 to Dec 2 so Cayden can change it if he wants.
+- No Packet 1 replies were ever dropped in inbox/ (there is no inbox/processed/group-packet1.md and every reviewer in TEAM.md is still "___"). So nobody has claimed a review area. Do not invent names. The message should list the five review areas from TEAM.md with their pages and questions, and ask each person to claim one in the group chat (first come, first served) if they have not already, and reply with their area's answers. Also tell Cayden in the final report that if anyone did claim an area in the group chat, he should paste those replies into inbox/group-packet1.md.
+- Live link: https://ec391-senegal-app.vercel.app (check it matches the top of README.md; if README differs, use README and flag it). You may fetch the live site with curl or playwright-core to confirm page routes and section names so each reviewer gets the exact URLs for their pages.
+- The site is still open to change: Gate 3 questions (reviews/gate3-questions.md) are waiting on Cayden. Do not quote anything from them as settled. Questions to teammates should be about whether their pages make sense, answer Ramondo's questions (RUBRIC-CHECKLIST.md rows for their sections), and look right on laptop and phone. 3 to 5 specific questions per review area, answerable in 30 to 45 minutes.
+- Group management is 20% of the grade via the peer survey, so the packet must leave a clear record: who reviews what, what they were asked, by when.
+
+## Rubric rows
+Read RUBRIC-CHECKLIST.md in full. Each review area maps to sections: profile and governance (sections 1 and 2), openness, trade patterns and gravity (section 3 + gravity), comparative advantage and value chains (sections 4 and 5), FDI and trade policy (sections 6 and 7), case study and home (section 9 + home). Draw each area's questions from that area's rubric rows.
+
+## DECISIONS.md items that apply
+- G1.1: the case study is oil and gas under the CFA peg, "Senegal's oil arrived into a peg and a debt crisis: early evidence and the risks to watch." The group already had a chance to object in Packet 1.
+- G1.6, G1.8, G1.9: still pending Ramondo (poverty line both shown, capital-to-capital distance fallback instead of CEPII, official texts pending). Teammates do not need to decide these. You may mention that a few sources are still pending the professor's OK.
+- G1.10 and D9: no election details on the site. Do not ask reviewers to add them.
+- D12: gravity headline is OLS, PPML as the robustness check.
+- D13: wigs (HS 67) stay in the top five RCA products.
+Read the rest of DECISIONS.md yourself.
+
+## Wave 1 source reports
+Not needed for a packet. reviews/wave1-report.md has background if you want it. Useful context: reviews/grade-report.md (latest grade, 90.0 of 100 on the visible 80%) and approvals/APPROVALS.md (how Packet 1 was written, match its tone).
+
+## Output
+- Group-chat message and one-page PDF in approvals/ (for example approvals/Packet-2-Senegal-App-Review.pdf, plus the message text in approvals/APPROVALS.md under a new A5 section, or a separate approvals/Packet-2-message.md, your choice, but link it from APPROVALS.md). Make the PDF from HTML with playwright-core in app/node_modules. Check it opens and fits on one page.
+- Update approvals/APPROVALS.md with Packet 2 and its status: built, waiting for Cayden to send.
+- Plain English. Short sentences. No em dashes, no semicolons.
+- Do not commit or push. Do not edit queue/ files. Do not touch TEAM.md reviewer names.
+
+Keep a progress file at `reviews/wave6/P2-BUILD.md`. If it already exists, resume from it.
+
+Finish with a final report: files written, the message text ready to paste, and exactly what Cayden needs to send and to whom.
+```

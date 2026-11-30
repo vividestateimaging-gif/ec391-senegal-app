@@ -1,0 +1,1750 @@
+{
+  "base": "https://ec391-senegal-app.vercel.app",
+  "checked_at": "2026-11-30T06:01:18.641Z",
+  "pages": [
+    {
+      "route": "/",
+      "url": "https://ec391-senegal-app.vercel.app/",
+      "status": 200,
+      "title": "Senegal Country App",
+      "h1": "Senegal: trade and foreign direct investment",
+      "heads": [
+        {
+          "tag": "h2",
+          "text": "The story in 5 findings",
+          "id": "story-title",
+          "nearest_id": "story-title"
+        },
+        {
+          "tag": "h2",
+          "text": "Senegal at a glance",
+          "id": "senegal-at-a-glance",
+          "nearest_id": "senegal-at-a-glance"
+        },
+        {
+          "tag": "h3",
+          "text": "The country",
+          "id": "the-country",
+          "nearest_id": "the-country"
+        },
+        {
+          "tag": "h3",
+          "text": "The economy and society",
+          "id": "the-economy-and-society",
+          "nearest_id": "the-economy-and-society"
+        },
+        {
+          "tag": "h3",
+          "text": "How Senegal ranks on governance, business climate and logistics",
+          "id": "how-senegal-ranks-on-governance-business-climate-and",
+          "nearest_id": "how-senegal-ranks-on-governance-business-climate-and"
+        },
+        {
+          "tag": "h2",
+          "text": "Five headline findings",
+          "id": "five-headline-findings",
+          "nearest_id": "five-headline-findings"
+        },
+        {
+          "tag": "h3",
+          "text": "1. Exports moved toward commodities, and comparative advantage rests on natural resources",
+          "id": "1-exports-moved-toward-commodities-and-comparative",
+          "nearest_id": "1-exports-moved-toward-commodities-and-comparative"
+        },
+        {
+          "tag": "h3",
+          "text": "What Senegal exports: goods export shares by broad product group, 2003 to 2024",
+          "id": "_r_4_",
+          "nearest_id": "_r_4_"
+        },
+        {
+          "tag": "h3",
+          "text": "2. Exports follow gravity, and West African neighbours buy far more than their size predicts",
+          "id": "2-exports-follow-gravity-and-west-african-neighbours-buy",
+          "nearest_id": "2-exports-follow-gravity-and-west-african-neighbours-buy"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's exports fall with distance, 2024",
+          "id": "_r_7_",
+          "nearest_id": "_r_7_"
+        },
+        {
+          "tag": "h3",
+          "text": "3. In value chains, Senegal mostly processes imported inputs",
+          "id": "3-in-value-chains-senegal-mostly-processes-imported-inputs",
+          "nearest_id": "3-in-value-chains-senegal-mostly-processes-imported-inputs"
+        },
+        {
+          "tag": "h3",
+          "text": "GVC participation, backward vs forward, Senegal and Côte d'Ivoire, 1995-2022 (OECD TiVA)",
+          "id": "_r_a_",
+          "nearest_id": "_r_a_"
+        },
+        {
+          "tag": "h3",
+          "text": "4. The oil and gas build-up made Senegal a top FDI destination for its size, mostly through loans from parent companies",
+          "id": "4-the-oil-and-gas-build-up-made-senegal-a-top-fdi",
+          "nearest_id": "4-the-oil-and-gas-build-up-made-senegal-a-top-fdi"
+        },
+        {
+          "tag": "h3",
+          "text": "FDI inflows relative to GDP, 2003-2025 (2025 preliminary)",
+          "id": "_r_d_",
+          "nearest_id": "_r_d_"
+        },
+        {
+          "tag": "h3",
+          "text": "5. Case study: Senegal's oil arrived into a peg and a debt crisis",
+          "id": "5-case-study-senegal-s-oil-arrived-into-a-peg-and-a-debt",
+          "nearest_id": "5-case-study-senegal-s-oil-arrived-into-a-peg-and-a-debt"
+        },
+        {
+          "tag": "h3",
+          "text": "Oil arrived into a debt crisis: general government gross debt, 2010-2025, with the World Bank's line to 2028",
+          "id": "_r_i_",
+          "nearest_id": "_r_i_"
+        },
+        {
+          "tag": "h2",
+          "text": "Sections",
+          "id": "sections-heading",
+          "nearest_id": "sections-heading"
+        }
+      ],
+      "cards": 0
+    },
+    {
+      "route": "/profile",
+      "url": "https://ec391-senegal-app.vercel.app/profile",
+      "status": 200,
+      "title": "1. Country profile | Senegal Country App",
+      "h1": "Country profile",
+      "heads": [
+        {
+          "tag": "h2",
+          "text": "From class",
+          "id": "_r_11_",
+          "nearest_id": "_r_11_"
+        },
+        {
+          "tag": "h2",
+          "text": "1.1 Where is Senegal, who lives there and how is it governed?",
+          "id": "1-1-where-is-senegal-who-lives-there-and-how-is-it-governed",
+          "nearest_id": "1-1-where-is-senegal-who-lives-there-and-how-is-it-governed"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal at a glance",
+          "id": "_r_12_",
+          "nearest_id": "_r_12_"
+        },
+        {
+          "tag": "h2",
+          "text": "1.2 How did the economy get here? Phases and structural breaks",
+          "id": "1-2-how-did-the-economy-get-here-phases-and-structural",
+          "nearest_id": "1-2-how-did-the-economy-get-here-phases-and-structural"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's real income per person, 1960-2025, with key events",
+          "id": "_r_15_",
+          "nearest_id": "_r_15_"
+        },
+        {
+          "tag": "h3",
+          "text": "Why income per person barely grew: GDP vs population, 1960-2025",
+          "id": "_r_1a_",
+          "nearest_id": "_r_1a_"
+        },
+        {
+          "tag": "h3",
+          "text": "Five development phases, 1960-2025",
+          "id": "_r_1d_",
+          "nearest_id": "_r_1d_"
+        },
+        {
+          "tag": "h3",
+          "text": "11 dates that shaped Senegal's economy, 1960-2025",
+          "id": "_r_1g_",
+          "nearest_id": "_r_1g_"
+        },
+        {
+          "tag": "h3",
+          "text": "Real income per person: Senegal vs West African peers, 1960-2025",
+          "id": "_r_1j_",
+          "nearest_id": "_r_1j_"
+        },
+        {
+          "tag": "h2",
+          "text": "1.3 How healthy and educated are Senegalese compared with the region?",
+          "id": "1-3-how-healthy-and-educated-are-senegalese-compared-with",
+          "nearest_id": "1-3-how-healthy-and-educated-are-senegalese-compared-with"
+        },
+        {
+          "tag": "h3",
+          "text": "Human Development Index, 1990-2023",
+          "id": "_r_1o_",
+          "nearest_id": "_r_1o_"
+        },
+        {
+          "tag": "h3",
+          "text": "Human development scorecard: Senegal vs Sub-Saharan Africa",
+          "id": "_r_1t_",
+          "nearest_id": "_r_1t_"
+        },
+        {
+          "tag": "h3",
+          "text": "Life expectancy at birth, 2000-2024",
+          "id": "_r_20_",
+          "nearest_id": "_r_20_"
+        },
+        {
+          "tag": "h3",
+          "text": "Adult literacy rate, 2000-2024",
+          "id": "_r_25_",
+          "nearest_id": "_r_25_"
+        },
+        {
+          "tag": "h3",
+          "text": "Gross school enrollment by level, latest year",
+          "id": "_r_28_",
+          "nearest_id": "_r_28_"
+        }
+      ],
+      "cards": 0
+    },
+    {
+      "route": "/macro",
+      "url": "https://ec391-senegal-app.vercel.app/macro",
+      "status": 200,
+      "title": "2. Macroeconomy, business climate and governance | Senegal Country App",
+      "h1": "Macroeconomy, business climate and governance",
+      "heads": [
+        {
+          "tag": "h2",
+          "text": "From class",
+          "id": "_r_a_",
+          "nearest_id": "_r_a_"
+        },
+        {
+          "tag": "h2",
+          "text": "2.1 How big is the economy, how rich, and how fast does it grow?",
+          "id": "2-1-how-big-is-the-economy-how-rich-and-how-fast-does-it",
+          "nearest_id": "2-1-how-big-is-the-economy-how-rich-and-how-fast-does-it"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's GDP in current US dollars and at purchasing power parity, 2005-2025",
+          "id": "_r_b_",
+          "nearest_id": "_r_b_"
+        },
+        {
+          "tag": "h3",
+          "text": "GDP in current US dollars, Senegal and peers, 2005-2025",
+          "id": "_r_e_",
+          "nearest_id": "_r_e_"
+        },
+        {
+          "tag": "h3",
+          "text": "GDP per person in current US dollars, 2005-2025",
+          "id": "_r_j_",
+          "nearest_id": "_r_j_"
+        },
+        {
+          "tag": "h3",
+          "text": "GDP per person at purchasing power parity, 2005-2025",
+          "id": "_r_o_",
+          "nearest_id": "_r_o_"
+        },
+        {
+          "tag": "h3",
+          "text": "Real GDP growth, 2005-2025",
+          "id": "_r_t_",
+          "nearest_id": "_r_t_"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's size, income and growth: global and Sub-Saharan Africa ranks",
+          "id": "_r_12_",
+          "nearest_id": "_r_12_"
+        },
+        {
+          "tag": "h2",
+          "text": "2.2 How many people are poor, and how unequal is Senegal?",
+          "id": "2-2-how-many-people-are-poor-and-how-unequal-is-senegal",
+          "nearest_id": "2-2-how-many-people-are-poor-and-how-unequal-is-senegal"
+        },
+        {
+          "tag": "h3",
+          "text": "Share of people living on less than $3.00 a day (2021 PPP), survey years",
+          "id": "_r_15_",
+          "nearest_id": "_r_15_"
+        },
+        {
+          "tag": "h3",
+          "text": "Share of people living on less than $2.15 a day (2017 PPP), survey years",
+          "id": "_r_1a_",
+          "nearest_id": "_r_1a_"
+        },
+        {
+          "tag": "h3",
+          "text": "Inequality: Gini index, survey years",
+          "id": "_r_1f_",
+          "nearest_id": "_r_1f_"
+        },
+        {
+          "tag": "h2",
+          "text": "2.3 How good is the business climate?",
+          "id": "2-3-how-good-is-the-business-climate",
+          "nearest_id": "2-3-how-good-is-the-business-climate"
+        },
+        {
+          "tag": "h3",
+          "text": "B-READY 2025: the three pillars of the business environment",
+          "id": "_r_2n_",
+          "nearest_id": "_r_2n_"
+        },
+        {
+          "tag": "h3",
+          "text": "B-READY 2025: Senegal's scores and ranks on every pillar and topic",
+          "id": "_r_1k_",
+          "nearest_id": "_r_1k_"
+        },
+        {
+          "tag": "h3",
+          "text": "Old context: Doing Business 2020 ranks and scores (data year 2019)",
+          "id": "_r_1n_",
+          "nearest_id": "_r_1n_"
+        },
+        {
+          "tag": "h2",
+          "text": "2.4 How well governed is Senegal? The six WGI dimensions",
+          "id": "2-4-how-well-governed-is-senegal-the-six-wgi-dimensions",
+          "nearest_id": "2-4-how-well-governed-is-senegal-the-six-wgi-dimensions"
+        },
+        {
+          "tag": "h3",
+          "text": "Worldwide Governance Indicators, six dimensions, 2025",
+          "id": "_r_1q_",
+          "nearest_id": "_r_1q_"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's WGI ranks worldwide and in Sub-Saharan Africa, 2025",
+          "id": "_r_1v_",
+          "nearest_id": "_r_1v_"
+        },
+        {
+          "tag": "h3",
+          "text": "WGI Rule of Law score, 2005-2025",
+          "id": "_r_2v_",
+          "nearest_id": "_r_2v_"
+        },
+        {
+          "tag": "h2",
+          "text": "2.5 How corrupt is Senegal perceived to be?",
+          "id": "2-5-how-corrupt-is-senegal-perceived-to-be",
+          "nearest_id": "2-5-how-corrupt-is-senegal-perceived-to-be"
+        },
+        {
+          "tag": "h3",
+          "text": "Corruption Perceptions Index score, 2012-2025",
+          "id": "_r_22_",
+          "nearest_id": "_r_22_"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's Corruption Perceptions Index score and ranks, 2012-2025",
+          "id": "_r_2s_",
+          "nearest_id": "_r_2s_"
+        },
+        {
+          "tag": "h2",
+          "text": "2.6 How good is Senegal's logistics?",
+          "id": "2-6-how-good-is-senegal-s-logistics",
+          "nearest_id": "2-6-how-good-is-senegal-s-logistics"
+        },
+        {
+          "tag": "h3",
+          "text": "Logistics Performance Index 2018: overall score and its six components",
+          "id": "_r_27_",
+          "nearest_id": "_r_27_"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's Logistics Performance Index ranks, 2018",
+          "id": "_r_2c_",
+          "nearest_id": "_r_2c_"
+        },
+        {
+          "tag": "h3",
+          "text": "Logistics Performance Index overall score, 2007-2023 editions",
+          "id": "_r_2f_",
+          "nearest_id": "_r_2f_"
+        },
+        {
+          "tag": "h2",
+          "text": "2.7 Every index at a glance: ranks and what they mean for trade and investment",
+          "id": "2-7-every-index-at-a-glance-ranks-and-what-they-mean-for",
+          "nearest_id": "2-7-every-index-at-a-glance-ranks-and-what-they-mean-for"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal on every governance, business and logistics index: global and Sub-Saharan Africa ranks",
+          "id": "_r_2k_",
+          "nearest_id": "_r_2k_"
+        }
+      ],
+      "cards": 0
+    },
+    {
+      "route": "/trade",
+      "url": "https://ec391-senegal-app.vercel.app/trade",
+      "status": 200,
+      "title": "3. Openness and trade patterns | Senegal Country App",
+      "h1": "Openness and trade patterns",
+      "heads": [
+        {
+          "tag": "h2",
+          "text": "From class",
+          "id": "_r_1d_",
+          "nearest_id": "_r_1d_"
+        },
+        {
+          "tag": "h2",
+          "text": "3.1 How open is Senegal?",
+          "id": "3-1-how-open-is-senegal",
+          "nearest_id": "3-1-how-open-is-senegal"
+        },
+        {
+          "tag": "h3",
+          "text": "Trade openness, (exports + imports) / GDP, 2003 to 2025",
+          "id": "_r_1n_",
+          "nearest_id": "_r_1n_"
+        },
+        {
+          "tag": "h3",
+          "text": "Openness rank, 2024 (1 = most open)",
+          "id": "_r_1s_",
+          "nearest_id": "_r_1s_"
+        },
+        {
+          "tag": "h3",
+          "text": "Exports and imports of goods and services, % of GDP, 2003 to 2025",
+          "id": "_r_1v_",
+          "nearest_id": "_r_1v_"
+        },
+        {
+          "tag": "h2",
+          "text": "3.2 Trade balance: goods and services, charted separately",
+          "id": "3-2-trade-balance-goods-and-services-charted-separately",
+          "nearest_id": "3-2-trade-balance-goods-and-services-charted-separately"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's goods trade: exports, imports and balance, 2003 to 2023",
+          "id": "_r_22_",
+          "nearest_id": "_r_22_"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's services trade: exports, imports and balance, 2003 to 2023",
+          "id": "_r_25_",
+          "nearest_id": "_r_25_"
+        },
+        {
+          "tag": "h3",
+          "text": "Goods trade balance, % of GDP, Senegal vs peers, 2003 onward",
+          "id": "_r_28_",
+          "nearest_id": "_r_28_"
+        },
+        {
+          "tag": "h3",
+          "text": "Current account balance, % of GDP, 2003 to 2023",
+          "id": "_r_2d_",
+          "nearest_id": "_r_2d_"
+        },
+        {
+          "tag": "h2",
+          "text": "3.3 What Senegal exports and imports",
+          "id": "3-3-what-senegal-exports-and-imports",
+          "nearest_id": "3-3-what-senegal-exports-and-imports"
+        },
+        {
+          "tag": "h3",
+          "text": "What Senegal exports: goods export shares by broad product group, 2003 to 2024",
+          "id": "_r_2i_",
+          "nearest_id": "_r_2i_"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's top 10 export products (HS4), 2024, with their shares in 2003, 2013, 2024",
+          "id": "_r_2l_",
+          "nearest_id": "_r_2l_"
+        },
+        {
+          "tag": "h3",
+          "text": "What Senegal imports: goods import shares by broad product group, 2003 to 2024",
+          "id": "_r_2o_",
+          "nearest_id": "_r_2o_"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's top 10 import products (HS4), 2024, with their shares in 2003, 2013, 2024",
+          "id": "_r_2r_",
+          "nearest_id": "_r_2r_"
+        },
+        {
+          "tag": "h2",
+          "text": "3.4 Who Senegal trades with",
+          "id": "3-4-who-senegal-trades-with",
+          "nearest_id": "3-4-who-senegal-trades-with"
+        },
+        {
+          "tag": "h3",
+          "text": "Where Senegal's exports go: top 10 destinations in 2024, share of goods exports",
+          "id": "_r_2u_",
+          "nearest_id": "_r_2u_"
+        },
+        {
+          "tag": "h3",
+          "text": "Where Senegal's imports come from: top 10 sources in 2024, share of goods imports",
+          "id": "_r_31_",
+          "nearest_id": "_r_31_"
+        },
+        {
+          "tag": "h3",
+          "text": "Share of Senegal's goods exports going to its top 6 destinations of 2024, 2003 to 2024",
+          "id": "_r_34_",
+          "nearest_id": "_r_34_"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's goods exports by destination bloc, 2003 to 2024",
+          "id": "_r_37_",
+          "nearest_id": "_r_37_"
+        },
+        {
+          "tag": "h2",
+          "text": "3.5 Does Senegal depend on one or two partners?",
+          "id": "3-5-does-senegal-depend-on-one-or-two-partners",
+          "nearest_id": "3-5-does-senegal-depend-on-one-or-two-partners"
+        },
+        {
+          "tag": "h3",
+          "text": "Export partner concentration (HHI), Senegal vs peers, 2003 to 2024",
+          "id": "_r_3a_",
+          "nearest_id": "_r_3a_"
+        },
+        {
+          "tag": "h3",
+          "text": "Import partner concentration (HHI), Senegal vs peers, 2003 to 2024",
+          "id": "_r_3f_",
+          "nearest_id": "_r_3f_"
+        },
+        {
+          "tag": "h3",
+          "text": "Does Senegal depend on one or two partners? Concentration measures, 2024",
+          "id": "_r_3k_",
+          "nearest_id": "_r_3k_"
+        },
+        {
+          "tag": "h2",
+          "text": "3.6 Twenty years: toward commodities, manufacturing or services?",
+          "id": "3-6-twenty-years-toward-commodities-manufacturing-or",
+          "nearest_id": "3-6-twenty-years-toward-commodities-manufacturing-or"
+        },
+        {
+          "tag": "h3",
+          "text": "Twenty-year shift in Senegal's goods trade mix, 2003, 2013 and 2024",
+          "id": "_r_3n_",
+          "nearest_id": "_r_3n_"
+        },
+        {
+          "tag": "h3",
+          "text": "Manufactures as a share of goods exports, Senegal vs peers, 2003 to 2024",
+          "id": "_r_3q_",
+          "nearest_id": "_r_3q_"
+        },
+        {
+          "tag": "h3",
+          "text": "Services as a share of total exports of goods and services, 2003 onward",
+          "id": "_r_3v_",
+          "nearest_id": "_r_3v_"
+        },
+        {
+          "tag": "h3",
+          "text": "Fuels in Senegal's exports: BACI 2003 to 2024 and Senegal's own report to 2025",
+          "id": "_r_44_",
+          "nearest_id": "_r_44_"
+        },
+        {
+          "tag": "h2",
+          "text": "A note on the data",
+          "id": "a-note-on-the-data",
+          "nearest_id": "a-note-on-the-data"
+        },
+        {
+          "tag": "h2",
+          "text": "3.7 Does Senegal's trade follow gravity?",
+          "id": "gravity-heading",
+          "nearest_id": "gravity-heading"
+        },
+        {
+          "tag": "h3",
+          "text": "From class",
+          "id": "_r_47_",
+          "nearest_id": "_r_47_"
+        },
+        {
+          "tag": "h3",
+          "text": "Gravity regression for Senegal's exports, 2003-2024",
+          "id": "_r_48_",
+          "nearest_id": "_r_48_"
+        },
+        {
+          "tag": "h3",
+          "text": "Predicted vs observed exports by partner, 2024",
+          "id": "_r_4b_",
+          "nearest_id": "_r_4b_"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's exports fall with distance, 2024",
+          "id": "_r_4e_",
+          "nearest_id": "_r_4e_"
+        },
+        {
+          "tag": "h3",
+          "text": "Our regression in plain English: OLS first, PPML as the check",
+          "id": null,
+          "nearest_id": "gravity"
+        },
+        {
+          "tag": "h3",
+          "text": "Year by year, and against the class benchmarks",
+          "id": null,
+          "nearest_id": "gravity"
+        },
+        {
+          "tag": "h3",
+          "text": "Who buys more than gravity predicts?",
+          "id": null,
+          "nearest_id": "gravity"
+        },
+        {
+          "tag": "h3",
+          "text": "Who buys more than gravity predicts? Senegal's 20 largest markets, 2020-2024",
+          "id": "_r_4h_",
+          "nearest_id": "_r_4h_"
+        },
+        {
+          "tag": "h3",
+          "text": "Distance bites harder for West African exporters",
+          "id": null,
+          "nearest_id": "gravity"
+        },
+        {
+          "tag": "h3",
+          "text": "Data and limits",
+          "id": null,
+          "nearest_id": "gravity"
+        }
+      ],
+      "cards": 0
+    },
+    {
+      "route": "/comparative-advantage",
+      "url": "https://ec391-senegal-app.vercel.app/comparative-advantage",
+      "status": 200,
+      "title": "4. Specialization and comparative advantage | Senegal Country App",
+      "h1": "Specialization and comparative advantage",
+      "heads": [
+        {
+          "tag": "h2",
+          "text": "From class",
+          "id": "_r_t_",
+          "nearest_id": "_r_t_"
+        },
+        {
+          "tag": "h2",
+          "text": "4.1 Where does Senegal have a comparative advantage, compared with its peers?",
+          "id": "4-1-where-does-senegal-have-a-comparative-advantage",
+          "nearest_id": "4-1-where-does-senegal-have-a-comparative-advantage"
+        },
+        {
+          "tag": "h3",
+          "text": "Revealed comparative advantage by HS chapter, Senegal and peers",
+          "id": "_r_u_",
+          "nearest_id": "_r_u_"
+        },
+        {
+          "tag": "h3",
+          "text": "RCA by broad product group, 2023",
+          "id": "_r_12_",
+          "nearest_id": "_r_12_"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's top five industries by RCA, 2024 (Problem Set 1 method)",
+          "id": "_r_17_",
+          "nearest_id": "_r_17_"
+        },
+        {
+          "tag": "h3",
+          "text": "What is inside Senegal's main RCA chapters, 2023",
+          "id": "_r_1a_",
+          "nearest_id": "_r_1a_"
+        },
+        {
+          "tag": "h3",
+          "text": "Top five industries by RCA, Senegal and peers, 2023",
+          "id": "_r_1d_",
+          "nearest_id": "_r_1d_"
+        },
+        {
+          "tag": "h2",
+          "text": "4.2 Has comparative advantage shifted over the past decade?",
+          "id": "4-2-has-comparative-advantage-shifted-over-the-past-decade",
+          "nearest_id": "4-2-has-comparative-advantage-shifted-over-the-past-decade"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's RCA by broad product group, 2003 to 2024",
+          "id": "_r_1g_",
+          "nearest_id": "_r_1g_"
+        },
+        {
+          "tag": "h3",
+          "text": "Where Senegal's comparative advantage moved, 2013 to 2023 (and 2024)",
+          "id": "_r_1j_",
+          "nearest_id": "_r_1j_"
+        },
+        {
+          "tag": "h3",
+          "text": "Oil in the denominator: Senegal's non-fuel RCA with and without HS 27, 2024",
+          "id": "_r_1m_",
+          "nearest_id": "_r_1m_"
+        },
+        {
+          "tag": "h2",
+          "text": "4.3 Labour-abundant, capital-abundant or resource-rich?",
+          "id": "4-3-labour-abundant-capital-abundant-or-resource-rich",
+          "nearest_id": "4-3-labour-abundant-capital-abundant-or-resource-rich"
+        },
+        {
+          "tag": "h3",
+          "text": "Capital per worker, 2023: Senegal, peers, region and world",
+          "id": "_r_2g_",
+          "nearest_id": "_r_2g_"
+        },
+        {
+          "tag": "h3",
+          "text": "Capital deepening: capital per worker, index 2003 = 100",
+          "id": "_r_1p_",
+          "nearest_id": "_r_1p_"
+        },
+        {
+          "tag": "h3",
+          "text": "Factor abundance, 2023: share of world factor supply over share of world GDP",
+          "id": "_r_1u_",
+          "nearest_id": "_r_1u_"
+        },
+        {
+          "tag": "h3",
+          "text": "Natural resource rents, % of GDP, 2003 to 2021",
+          "id": "_r_23_",
+          "nearest_id": "_r_23_"
+        },
+        {
+          "tag": "h3",
+          "text": "Fuels (HS 27) as a share of goods exports, 2003 to 2024",
+          "id": "_r_28_",
+          "nearest_id": "_r_28_"
+        },
+        {
+          "tag": "h3",
+          "text": "Endowment scorecard: is Senegal labour-abundant, capital-abundant or resource-rich?",
+          "id": "_r_2d_",
+          "nearest_id": "_r_2d_"
+        },
+        {
+          "tag": "h2",
+          "text": "4.4 Does Senegal's RCA match the Heckscher-Ohlin prediction?",
+          "id": "4-4-does-senegal-s-rca-match-the-heckscher-ohlin-prediction",
+          "nearest_id": "4-4-does-senegal-s-rca-match-the-heckscher-ohlin-prediction"
+        },
+        {
+          "tag": "h3",
+          "text": "Testing the labour prediction: RCA in apparel and footwear beside each country's LPI rank, 2023",
+          "id": "_r_2l_",
+          "nearest_id": "_r_2l_"
+        },
+        {
+          "tag": "h2",
+          "text": "4.5 What do Senegal's exporters look like?",
+          "id": "4-5-what-do-senegal-s-exporters-look-like",
+          "nearest_id": "4-5-what-do-senegal-s-exporters-look-like"
+        },
+        {
+          "tag": "h2",
+          "text": "A note on the data",
+          "id": "a-note-on-the-data",
+          "nearest_id": "a-note-on-the-data"
+        }
+      ],
+      "cards": 0
+    },
+    {
+      "route": "/value-chains",
+      "url": "https://ec391-senegal-app.vercel.app/value-chains",
+      "status": 200,
+      "title": "5. Position in global value chains | Senegal Country App",
+      "h1": "Position in global value chains",
+      "heads": [
+        {
+          "tag": "h2",
+          "text": "From class",
+          "id": "_r_b_",
+          "nearest_id": "_r_b_"
+        },
+        {
+          "tag": "h2",
+          "text": "5.1 How much of Senegal's exports is foreign value added?",
+          "id": "5-1-how-much-of-senegal-s-exports-is-foreign-value-added",
+          "nearest_id": "5-1-how-much-of-senegal-s-exports-is-foreign-value-added"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's gross exports split into domestic and foreign value added, 1995-2022 (OECD TiVA)",
+          "id": "_r_1b_",
+          "nearest_id": "_r_1b_"
+        },
+        {
+          "tag": "h3",
+          "text": "Foreign value added as a share of gross exports, 1995-2022 (OECD TiVA)",
+          "id": "_r_c_",
+          "nearest_id": "_r_c_"
+        },
+        {
+          "tag": "h3",
+          "text": "Export share and foreign content of Senegal's top 10 export industries, 2022 (OECD TiVA)",
+          "id": "_r_f_",
+          "nearest_id": "_r_f_"
+        },
+        {
+          "tag": "h2",
+          "text": "5.2 How much does Senegal take part in global value chains?",
+          "id": "5-2-how-much-does-senegal-take-part-in-global-value-chains",
+          "nearest_id": "5-2-how-much-does-senegal-take-part-in-global-value-chains"
+        },
+        {
+          "tag": "h3",
+          "text": "GVC participation, backward vs forward, Senegal and Côte d'Ivoire, 1995-2022 (OECD TiVA)",
+          "id": "_r_i_",
+          "nearest_id": "_r_i_"
+        },
+        {
+          "tag": "h3",
+          "text": "GVC participation ranks, 2022 (OECD TiVA, 1 = highest)",
+          "id": "_r_l_",
+          "nearest_id": "_r_l_"
+        },
+        {
+          "tag": "h3",
+          "text": "GVC participation of the 8 Sub-Saharan economies in TiVA, 2022",
+          "id": "_r_1e_",
+          "nearest_id": "_r_1e_"
+        },
+        {
+          "tag": "h3",
+          "text": "GVC participation of Senegal and its peers, 1990-2015 (UNCTAD-Eora, the only source with Ghana and Mali)",
+          "id": "_r_o_",
+          "nearest_id": "_r_o_"
+        },
+        {
+          "tag": "h3",
+          "text": "Backward vs forward participation, Senegal and peers, 2015 (UNCTAD-Eora)",
+          "id": "_r_t_",
+          "nearest_id": "_r_t_"
+        },
+        {
+          "tag": "h2",
+          "text": "5.3 Is Senegal upstream or downstream?",
+          "id": "5-3-is-senegal-upstream-or-downstream",
+          "nearest_id": "5-3-is-senegal-upstream-or-downstream"
+        },
+        {
+          "tag": "h3",
+          "text": "The sources disagree",
+          "id": "the-sources-disagree-title",
+          "nearest_id": "the-sources-disagree-title"
+        },
+        {
+          "tag": "h3",
+          "text": "Upstream or downstream? World Bank forwardness index for Senegal and Côte d'Ivoire on two input-output tables",
+          "id": "_r_1h_",
+          "nearest_id": "_r_1h_"
+        },
+        {
+          "tag": "h3",
+          "text": "The sources disagree on Senegal's position: four readings in 2015 and the latest OECD-based readings",
+          "id": "_r_12_",
+          "nearest_id": "_r_12_"
+        },
+        {
+          "tag": "h3",
+          "text": "Where Senegal's forward participation goes: foreign exporting industries that carry Senegalese value added, 2022 (OECD TiVA)",
+          "id": "_r_15_",
+          "nearest_id": "_r_15_"
+        },
+        {
+          "tag": "h2",
+          "text": "5.4 Which sectors are most tied into value chains?",
+          "id": "5-4-which-sectors-are-most-tied-into-value-chains",
+          "nearest_id": "5-4-which-sectors-are-most-tied-into-value-chains"
+        },
+        {
+          "tag": "h3",
+          "text": "Most GVC-integrated sectors of Senegal, 2022 (World Bank GVC database, OECD tables)",
+          "id": "_r_18_",
+          "nearest_id": "_r_18_"
+        },
+        {
+          "tag": "h3",
+          "text": "Upstream or downstream by sector: World Bank forwardness index, Senegal, 2022 (OECD tables)",
+          "id": "_r_1k_",
+          "nearest_id": "_r_1k_"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's top 10 export industries and their foreign content, 2022 (OECD TiVA)",
+          "id": "_r_1n_",
+          "nearest_id": "_r_1n_"
+        },
+        {
+          "tag": "h2",
+          "text": "A note on the data",
+          "id": "a-note-on-the-data",
+          "nearest_id": "a-note-on-the-data"
+        }
+      ],
+      "cards": 0
+    },
+    {
+      "route": "/fdi",
+      "url": "https://ec391-senegal-app.vercel.app/fdi",
+      "status": 200,
+      "title": "6. Foreign direct investment | Senegal Country App",
+      "h1": "Foreign direct investment",
+      "heads": [
+        {
+          "tag": "h2",
+          "text": "From class",
+          "id": "_r_11_",
+          "nearest_id": "_r_11_"
+        },
+        {
+          "tag": "h2",
+          "text": "6.1 FDI inflows relative to GDP, over 20 years",
+          "id": "6-1-fdi-inflows-relative-to-gdp-over-20-years",
+          "nearest_id": "6-1-fdi-inflows-relative-to-gdp-over-20-years"
+        },
+        {
+          "tag": "h3",
+          "text": "FDI inflows relative to GDP, 2003-2025 (2025 preliminary)",
+          "id": "_r_12_",
+          "nearest_id": "_r_12_"
+        },
+        {
+          "tag": "h3",
+          "text": "FDI inflows into Senegal, 2003-2025, million US dollars",
+          "id": "_r_17_",
+          "nearest_id": "_r_17_"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's FDI inflows by instrument, 2003-2024",
+          "id": "_r_1a_",
+          "nearest_id": "_r_1a_"
+        },
+        {
+          "tag": "h2",
+          "text": "6.2 Who owns the FDI in Senegal?",
+          "id": "6-2-who-owns-the-fdi-in-senegal",
+          "nearest_id": "6-2-who-owns-the-fdi-in-senegal"
+        },
+        {
+          "tag": "h3",
+          "text": "Inward FDI stock relative to GDP, 2003-2025 (2025 preliminary)",
+          "id": "_r_1d_",
+          "nearest_id": "_r_1d_"
+        },
+        {
+          "tag": "h3",
+          "text": "Who holds FDI in Senegal: Senegal's report (end-2022) and partners' reports (end-2024)",
+          "id": "_r_1i_",
+          "nearest_id": "_r_1i_"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's inward FDI stock by investor economy, 2011-2022",
+          "id": "_r_1l_",
+          "nearest_id": "_r_1l_"
+        },
+        {
+          "tag": "h2",
+          "text": "6.3 FDI by sector",
+          "id": "6-3-fdi-by-sector",
+          "nearest_id": "6-3-fdi-by-sector"
+        },
+        {
+          "tag": "h3",
+          "text": "Where FDI debt inflows went in 2024: intercompany loans by sector",
+          "id": "_r_1o_",
+          "nearest_id": "_r_1o_"
+        },
+        {
+          "tag": "h3",
+          "text": "WAEMU's inward FDI stock by sector, end-2021 to end-2023: the bloc, not Senegal",
+          "id": "_r_1r_",
+          "nearest_id": "_r_1r_"
+        },
+        {
+          "tag": "h2",
+          "text": "6.4 Greenfield or acquisitions?",
+          "id": "6-4-greenfield-or-acquisitions",
+          "nearest_id": "6-4-greenfield-or-acquisitions"
+        },
+        {
+          "tag": "h3",
+          "text": "Greenfield projects and cross-border acquisitions in Senegal, 2003-2025",
+          "id": "_r_1u_",
+          "nearest_id": "_r_1u_"
+        },
+        {
+          "tag": "h3",
+          "text": "Greenfield against M&A, Senegal and peers, 2016-2025",
+          "id": "_r_21_",
+          "nearest_id": "_r_21_"
+        },
+        {
+          "tag": "h2",
+          "text": "6.5 What are foreign firms looking for?",
+          "id": "6-5-what-are-foreign-firms-looking-for",
+          "nearest_id": "6-5-what-are-foreign-firms-looking-for"
+        },
+        {
+          "tag": "h3",
+          "text": "What foreign firms are looking for in Senegal",
+          "id": "_r_24_",
+          "nearest_id": "_r_24_"
+        },
+        {
+          "tag": "h3",
+          "text": "Debt share of the inward FDI stock, 2003-2024",
+          "id": "_r_27_",
+          "nearest_id": "_r_27_"
+        },
+        {
+          "tag": "h2",
+          "text": "6.6 Does Senegal invest abroad? Where, and in which sectors?",
+          "id": "6-6-does-senegal-invest-abroad-where-and-in-which-sectors",
+          "nearest_id": "6-6-does-senegal-invest-abroad-where-and-in-which-sectors"
+        },
+        {
+          "tag": "h3",
+          "text": "Where Senegal invests abroad: Senegal's report (end-2022) and partners' reports (end-2024)",
+          "id": "_r_2c_",
+          "nearest_id": "_r_2c_"
+        },
+        {
+          "tag": "h2",
+          "text": "6.7 Outward FDI relative to GDP",
+          "id": "6-7-outward-fdi-relative-to-gdp",
+          "nearest_id": "6-7-outward-fdi-relative-to-gdp"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's outward FDI stock relative to GDP, 2003-2025 (2025 preliminary)",
+          "id": "_r_2f_",
+          "nearest_id": "_r_2f_"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's FDI outflows relative to GDP, 2003-2025 (2025 preliminary)",
+          "id": "_r_2k_",
+          "nearest_id": "_r_2k_"
+        },
+        {
+          "tag": "h2",
+          "text": "How we rank FDI",
+          "id": "how-we-rank-fdi",
+          "nearest_id": "how-we-rank-fdi"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's FDI ranks, worldwide and in Sub-Saharan Africa",
+          "id": "_r_2p_",
+          "nearest_id": "_r_2p_"
+        },
+        {
+          "tag": "h2",
+          "text": "A note on the data",
+          "id": "a-note-on-the-data",
+          "nearest_id": "a-note-on-the-data"
+        }
+      ],
+      "cards": 0
+    },
+    {
+      "route": "/trade-policy",
+      "url": "https://ec391-senegal-app.vercel.app/trade-policy",
+      "status": 200,
+      "title": "7. Trade policy and major agreements | Senegal Country App",
+      "h1": "Trade policy and major agreements",
+      "heads": [
+        {
+          "tag": "h2",
+          "text": "From class",
+          "id": "_r_6_",
+          "nearest_id": "_r_6_"
+        },
+        {
+          "tag": "h2",
+          "text": "7.1 Is Senegal in the WTO, and how high are its tariffs?",
+          "id": "7-1-is-senegal-in-the-wto-and-how-high-are-its-tariffs",
+          "nearest_id": "7-1-is-senegal-in-the-wto-and-how-high-are-its-tariffs"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's tariff ranks, worldwide and in Sub-Saharan Africa",
+          "id": "_r_7_",
+          "nearest_id": "_r_7_"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's tariff by ECOWAS common external tariff band, 2025",
+          "id": "_r_a_",
+          "nearest_id": "_r_a_"
+        },
+        {
+          "tag": "h3",
+          "text": "Bound versus applied tariffs, Senegal and peers",
+          "id": "_r_1n_",
+          "nearest_id": "_r_1n_"
+        },
+        {
+          "tag": "h3",
+          "text": "Average MFN applied tariff, Senegal and peers, 2025",
+          "id": "_r_d_",
+          "nearest_id": "_r_d_"
+        },
+        {
+          "tag": "h2",
+          "text": "7.2 Which trade agreements does Senegal have?",
+          "id": "7-2-which-trade-agreements-does-senegal-have",
+          "nearest_id": "7-2-which-trade-agreements-does-senegal-have"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's trade agreements: partners, dates and scope",
+          "id": "_r_g_",
+          "nearest_id": "_r_g_"
+        },
+        {
+          "tag": "h3",
+          "text": "Duties Senegal's exports face in its top 5 markets for each product group",
+          "id": "_r_j_",
+          "nearest_id": "_r_j_"
+        },
+        {
+          "tag": "h2",
+          "text": "7.3 Which regional blocs, and how far have they integrated?",
+          "id": "7-3-which-regional-blocs-and-how-far-have-they-integrated",
+          "nearest_id": "7-3-which-regional-blocs-and-how-far-have-they-integrated"
+        },
+        {
+          "tag": "h3",
+          "text": "How far each bloc has integrated: the integration ladder",
+          "id": "_r_m_",
+          "nearest_id": "_r_m_"
+        },
+        {
+          "tag": "h3",
+          "text": "West African bloc membership and the common tariff, November 2026",
+          "id": "_r_p_",
+          "nearest_id": "_r_p_"
+        },
+        {
+          "tag": "h2",
+          "text": "7.4 What non-tariff measures does Senegal use?",
+          "id": "7-4-what-non-tariff-measures-does-senegal-use",
+          "nearest_id": "7-4-what-non-tariff-measures-does-senegal-use"
+        },
+        {
+          "tag": "h3",
+          "text": "Non-tariff measures by type, Senegal and peers (latest UNCTAD inventory)",
+          "id": "_r_s_",
+          "nearest_id": "_r_s_"
+        },
+        {
+          "tag": "h3",
+          "text": "How much trade non-tariff measures touch, Senegal and peers (latest UNCTAD inventory)",
+          "id": "_r_v_",
+          "nearest_id": "_r_v_"
+        },
+        {
+          "tag": "h3",
+          "text": "Where Senegal's non-tariff measures bite: imports by sector, 2012",
+          "id": "_r_12_",
+          "nearest_id": "_r_12_"
+        },
+        {
+          "tag": "h2",
+          "text": "7.5 How many investment treaties does Senegal have, and with whom?",
+          "id": "7-5-how-many-investment-treaties-does-senegal-have-and-with",
+          "nearest_id": "7-5-how-many-investment-treaties-does-senegal-have-and-with"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's bilateral investment treaties: 29 signed, 21 in force",
+          "id": "_r_15_",
+          "nearest_id": "_r_15_"
+        },
+        {
+          "tag": "h3",
+          "text": "Bilateral investment treaties signed and in force, 1962 to 2026",
+          "id": "_r_18_",
+          "nearest_id": "_r_18_"
+        },
+        {
+          "tag": "h3",
+          "text": "Do Senegal's biggest investors have a BIT? Top 10 sources of FDI stock, 2022",
+          "id": "_r_1b_",
+          "nearest_id": "_r_1b_"
+        },
+        {
+          "tag": "h3",
+          "text": "Other treaties with investment provisions: 15 listed by UNCTAD",
+          "id": "_r_1e_",
+          "nearest_id": "_r_1e_"
+        },
+        {
+          "tag": "h2",
+          "text": "7.6 Do special economic zones draw foreign investment?",
+          "id": "7-6-do-special-economic-zones-draw-foreign-investment",
+          "nearest_id": "7-6-do-special-economic-zones-draw-foreign-investment"
+        },
+        {
+          "tag": "h3",
+          "text": "Senegal's special economic zones and investment incentives, from export zones to the 2025 code",
+          "id": "_r_1h_",
+          "nearest_id": "_r_1h_"
+        },
+        {
+          "tag": "h2",
+          "text": "7.7 What are the recent restrictions and controversies?",
+          "id": "7-7-what-are-the-recent-restrictions-and-controversies",
+          "nearest_id": "7-7-what-are-the-recent-restrictions-and-controversies"
+        },
+        {
+          "tag": "h3",
+          "text": "Trade and investment restrictions and controversies, newest first",
+          "id": "_r_1k_",
+          "nearest_id": "_r_1k_"
+        },
+        {
+          "tag": "h2",
+          "text": "A note on the data",
+          "id": "a-note-on-the-data",
+          "nearest_id": "a-note-on-the-data"
+        }
+      ],
+      "cards": 0
+    },
+    {
+      "route": "/case-study",
+      "url": "https://ec391-senegal-app.vercel.app/case-study",
+      "status": 200,
+      "title": "Senegal's oil arrived into a peg and a debt crisis: early evidence and the risks to watch | Senegal Country App",
+      "h1": "Senegal's oil arrived into a peg and a debt crisis: early evidence and the risks to watch",
+      "heads": [
+        {
+          "tag": "h2",
+          "text": "From class",
+          "id": "_r_1b_",
+          "nearest_id": "_r_1b_"
+        },
+        {
+          "tag": "h2",
+          "text": "9.1 The episode: a new oil exporter with a fixed exchange rate, in the middle of a debt crisis",
+          "id": "9-1-the-episode-a-new-oil-exporter-with-a-fixed-exchange",
+          "nearest_id": "9-1-the-episode-a-new-oil-exporter-with-a-fixed-exchange"
+        },
+        {
+          "tag": "h3",
+          "text": "From discovery to first oil and a debt crisis: the dated events behind the case study",
+          "id": "_r_1d_",
+          "nearest_id": "_r_1d_"
+        },
+        {
+          "tag": "h3",
+          "text": "Oil arrives in the export mix: Senegal's goods exports by product, 2019-2025",
+          "id": "_r_1g_",
+          "nearest_id": "_r_1g_"
+        },
+        {
+          "tag": "h3",
+          "text": "Where the first crude went, 2024: crude oil and fish exports by destination (BACI)",
+          "id": "_r_1j_",
+          "nearest_id": "_r_1j_"
+        },
+        {
+          "tag": "h3",
+          "text": "The ramp-up month by month: Senegal's oil and gas exports, Jan 2023 to Sep 2026 (ANSD)",
+          "id": "_r_1m_",
+          "nearest_id": "_r_1m_"
+        },
+        {
+          "tag": "h3",
+          "text": "Volumes, not just values: crude and LNG exports and crude imports by month, Jan 2023 to Sep 2026 (ANSD)",
+          "id": "_r_1r_",
+          "nearest_id": "_r_1r_"
+        },
+        {
+          "tag": "h2",
+          "text": "What Dutch disease is, and why the peg changes the test",
+          "id": "what-dutch-disease-is-and-why-the-peg-changes-the-test",
+          "nearest_id": "what-dutch-disease-is-and-why-the-peg-changes-the-test"
+        },
+        {
+          "tag": "h2",
+          "text": "9.2 What our data show, argued with our own numbers",
+          "id": "9-2-what-our-data-show-argued-with-our-own-numbers",
+          "nearest_id": "9-2-what-our-data-show-argued-with-our-own-numbers"
+        },
+        {
+          "tag": "h3",
+          "text": "The price channel has not opened",
+          "id": null,
+          "nearest_id": "case-study"
+        },
+        {
+          "tag": "h3",
+          "text": "The peg twist: Senegal's effective and bilateral real exchange rates, 2010-2025",
+          "id": "_r_20_",
+          "nearest_id": "_r_20_"
+        },
+        {
+          "tag": "h3",
+          "text": "The Dutch disease price channel: inflation gap with the euro area, 2010-2025",
+          "id": "_r_25_",
+          "nearest_id": "_r_25_"
+        },
+        {
+          "tag": "h3",
+          "text": "Inflation across the CFA franc zone: WAEMU countries, 2023-2025 averages and September 2026",
+          "id": "_r_2a_",
+          "nearest_id": "_r_2a_"
+        },
+        {
+          "tag": "h3",
+          "text": "Growth outside oil slowed, and nothing has moved out of farms and factories yet",
+          "id": null,
+          "nearest_id": "case-study"
+        },
+        {
+          "tag": "h3",
+          "text": "Growth with and without oil: Senegal's real GDP growth, 2010-2025, and the World Bank's outlook to 2028",
+          "id": "_r_2d_",
+          "nearest_id": "_r_2d_"
+        },
+        {
+          "tag": "h3",
+          "text": "Is anything moving out of farms and factories? Value added shares of GDP, Senegal, 2010-2025",
+          "id": "_r_2i_",
+          "nearest_id": "_r_2i_"
+        },
+        {
+          "tag": "h3",
+          "text": "No windfall in the budget, a debt crisis, and an external balance that swung first",
+          "id": null,
+          "nearest_id": "case-study"
+        },
+        {
+          "tag": "h3",
+          "text": "Oil arrived into a debt crisis: general government gross debt, 2010-2025, with the World Bank's line to 2028",
+          "id": "_r_2n_",
+          "nearest_id": "_r_2n_"
+        },
+        {
+          "tag": "h3",
+          "text": "No windfall in the budget yet: revenue and the overall balance, Senegal, 2010-2025, World Bank line to 2028",
+          "id": "_r_2u_",
+          "nearest_id": "_r_2u_"
+        },
+        {
+          "tag": "h3",
+          "text": "The current account swing: Senegal, 2010-2025, three sources and the World Bank's forecast to 2028",
+          "id": "_r_33_",
+          "nearest_id": "_r_33_"
+        },
+        {
+          "tag": "h2",
+          "text": "The verdict so far: no Dutch disease visible yet, with the CFA peg twist",
+          "id": "the-verdict-so-far-no-dutch-disease-visible-yet-with-the",
+          "nearest_id": "the-verdict-so-far-no-dutch-disease-visible-yet-with-the"
+        },
+        {
+          "tag": "h2",
+          "text": "What to watch",
+          "id": "what-to-watch",
+          "nearest_id": "what-to-watch"
+        },
+        {
+          "tag": "h3",
+          "text": "What to watch: the indicators that would show Dutch disease, and where they stand",
+          "id": "_r_3a_",
+          "nearest_id": "_r_3a_"
+        },
+        {
+          "tag": "h2",
+          "text": "Limits",
+          "id": "limits",
+          "nearest_id": "limits"
+        },
+        {
+          "tag": "h2",
+          "text": "Ranks used on this page",
+          "id": "ranks-used-on-this-page",
+          "nearest_id": "ranks-used-on-this-page"
+        },
+        {
+          "tag": "h2",
+          "text": "A note on sources",
+          "id": "a-note-on-sources",
+          "nearest_id": "a-note-on-sources"
+        }
+      ],
+      "cards": 0
+    },
+    {
+      "route": "/answers",
+      "url": "https://ec391-senegal-app.vercel.app/answers",
+      "status": 200,
+      "title": "Answers by question | Senegal Country App",
+      "h1": "Answers by question",
+      "heads": [
+        {
+          "tag": "h2",
+          "text": "1 Country profile",
+          "id": "answers-s1-title",
+          "nearest_id": "answers-s1-title"
+        },
+        {
+          "tag": "h3",
+          "text": "1.1 Where is Senegal, who lives there and how is it governed?",
+          "id": null,
+          "nearest_id": "answers-s1"
+        },
+        {
+          "tag": "h3",
+          "text": "1.2 How did the economy get here? Phases and structural breaks",
+          "id": null,
+          "nearest_id": "answers-s1"
+        },
+        {
+          "tag": "h3",
+          "text": "1.3 How healthy and educated are Senegalese compared with the region?",
+          "id": null,
+          "nearest_id": "answers-s1"
+        },
+        {
+          "tag": "h2",
+          "text": "2 Macro and governance",
+          "id": "answers-s2-title",
+          "nearest_id": "answers-s2-title"
+        },
+        {
+          "tag": "h3",
+          "text": "2.1 How big is the economy, how rich, and how fast does it grow?",
+          "id": null,
+          "nearest_id": "answers-s2"
+        },
+        {
+          "tag": "h3",
+          "text": "2.2 How many people are poor, and how unequal is Senegal?",
+          "id": null,
+          "nearest_id": "answers-s2"
+        },
+        {
+          "tag": "h3",
+          "text": "2.3 How good is the business climate?",
+          "id": null,
+          "nearest_id": "answers-s2"
+        },
+        {
+          "tag": "h3",
+          "text": "2.4 How well governed is Senegal? The six WGI dimensions",
+          "id": null,
+          "nearest_id": "answers-s2"
+        },
+        {
+          "tag": "h3",
+          "text": "2.5 How corrupt is Senegal perceived to be?",
+          "id": null,
+          "nearest_id": "answers-s2"
+        },
+        {
+          "tag": "h3",
+          "text": "2.6 How good is Senegal's logistics?",
+          "id": null,
+          "nearest_id": "answers-s2"
+        },
+        {
+          "tag": "h3",
+          "text": "2.7 Every index at a glance: ranks and what they mean for trade and investment",
+          "id": null,
+          "nearest_id": "answers-s2"
+        },
+        {
+          "tag": "h2",
+          "text": "3 Openness and trade",
+          "id": "answers-s3-title",
+          "nearest_id": "answers-s3-title"
+        },
+        {
+          "tag": "h3",
+          "text": "3.1 How open is Senegal?",
+          "id": null,
+          "nearest_id": "answers-s3"
+        },
+        {
+          "tag": "h3",
+          "text": "3.2 Trade balance: goods and services, charted separately",
+          "id": null,
+          "nearest_id": "answers-s3"
+        },
+        {
+          "tag": "h3",
+          "text": "3.3 What Senegal exports and imports",
+          "id": null,
+          "nearest_id": "answers-s3"
+        },
+        {
+          "tag": "h3",
+          "text": "3.4 Who Senegal trades with",
+          "id": null,
+          "nearest_id": "answers-s3"
+        },
+        {
+          "tag": "h3",
+          "text": "3.5 Does Senegal depend on one or two partners?",
+          "id": null,
+          "nearest_id": "answers-s3"
+        },
+        {
+          "tag": "h3",
+          "text": "3.6 Twenty years: toward commodities, manufacturing or services?",
+          "id": null,
+          "nearest_id": "answers-s3"
+        },
+        {
+          "tag": "h3",
+          "text": "3.7 Does Senegal's trade follow gravity?",
+          "id": null,
+          "nearest_id": "answers-s3"
+        },
+        {
+          "tag": "h2",
+          "text": "4 Comparative advantage",
+          "id": "answers-s4-title",
+          "nearest_id": "answers-s4-title"
+        },
+        {
+          "tag": "h3",
+          "text": "4.1 Where does Senegal have a comparative advantage, compared with its peers?",
+          "id": null,
+          "nearest_id": "answers-s4"
+        },
+        {
+          "tag": "h3",
+          "text": "4.2 Has comparative advantage shifted over the past decade?",
+          "id": null,
+          "nearest_id": "answers-s4"
+        },
+        {
+          "tag": "h3",
+          "text": "4.3 Labour-abundant, capital-abundant or resource-rich?",
+          "id": null,
+          "nearest_id": "answers-s4"
+        },
+        {
+          "tag": "h3",
+          "text": "4.4 Does Senegal's RCA match the Heckscher-Ohlin prediction?",
+          "id": null,
+          "nearest_id": "answers-s4"
+        },
+        {
+          "tag": "h3",
+          "text": "4.5 What do Senegal's exporters look like?",
+          "id": null,
+          "nearest_id": "answers-s4"
+        },
+        {
+          "tag": "h2",
+          "text": "5 Value chains",
+          "id": "answers-s5-title",
+          "nearest_id": "answers-s5-title"
+        },
+        {
+          "tag": "h3",
+          "text": "5.1 How much of Senegal's exports is foreign value added?",
+          "id": null,
+          "nearest_id": "answers-s5"
+        },
+        {
+          "tag": "h3",
+          "text": "5.2 How much does Senegal take part in global value chains?",
+          "id": null,
+          "nearest_id": "answers-s5"
+        },
+        {
+          "tag": "h3",
+          "text": "5.3 Is Senegal upstream or downstream?",
+          "id": null,
+          "nearest_id": "answers-s5"
+        },
+        {
+          "tag": "h3",
+          "text": "5.4 Which sectors are most tied into value chains?",
+          "id": null,
+          "nearest_id": "answers-s5"
+        },
+        {
+          "tag": "h2",
+          "text": "6 FDI",
+          "id": "answers-s6-title",
+          "nearest_id": "answers-s6-title"
+        },
+        {
+          "tag": "h3",
+          "text": "6.1 FDI inflows relative to GDP, over 20 years",
+          "id": null,
+          "nearest_id": "answers-s6"
+        },
+        {
+          "tag": "h3",
+          "text": "6.2 Who owns the FDI in Senegal?",
+          "id": null,
+          "nearest_id": "answers-s6"
+        },
+        {
+          "tag": "h3",
+          "text": "6.3 FDI by sector",
+          "id": null,
+          "nearest_id": "answers-s6"
+        },
+        {
+          "tag": "h3",
+          "text": "6.4 Greenfield or acquisitions?",
+          "id": null,
+          "nearest_id": "answers-s6"
+        },
+        {
+          "tag": "h3",
+          "text": "6.5 What are foreign firms looking for?",
+          "id": null,
+          "nearest_id": "answers-s6"
+        },
+        {
+          "tag": "h3",
+          "text": "6.6 Does Senegal invest abroad? Where, and in which sectors?",
+          "id": null,
+          "nearest_id": "answers-s6"
+        },
+        {
+          "tag": "h3",
+          "text": "6.7 Outward FDI relative to GDP",
+          "id": null,
+          "nearest_id": "answers-s6"
+        },
+        {
+          "tag": "h2",
+          "text": "7 Trade policy",
+          "id": "answers-s7-title",
+          "nearest_id": "answers-s7-title"
+        },
+        {
+          "tag": "h3",
+          "text": "7.1 Is Senegal in the WTO, and how high are its tariffs?",
+          "id": null,
+          "nearest_id": "answers-s7"
+        },
+        {
+          "tag": "h3",
+          "text": "7.2 Which trade agreements does Senegal have?",
+          "id": null,
+          "nearest_id": "answers-s7"
+        },
+        {
+          "tag": "h3",
+          "text": "7.3 Which regional blocs, and how far have they integrated?",
+          "id": null,
+          "nearest_id": "answers-s7"
+        },
+        {
+          "tag": "h3",
+          "text": "7.4 What non-tariff measures does Senegal use?",
+          "id": null,
+          "nearest_id": "answers-s7"
+        },
+        {
+          "tag": "h3",
+          "text": "7.5 How many investment treaties does Senegal have, and with whom?",
+          "id": null,
+          "nearest_id": "answers-s7"
+        },
+        {
+          "tag": "h3",
+          "text": "7.6 Do special economic zones draw foreign investment?",
+          "id": null,
+          "nearest_id": "answers-s7"
+        },
+        {
+          "tag": "h3",
+          "text": "7.7 What are the recent restrictions and controversies?",
+          "id": null,
+          "nearest_id": "answers-s7"
+        },
+        {
+          "tag": "h2",
+          "text": "Case study",
+          "id": "answers-s9-title",
+          "nearest_id": "answers-s9-title"
+        },
+        {
+          "tag": "h3",
+          "text": "9.1 The episode: a new oil exporter with a fixed exchange rate, in the middle of a debt crisis",
+          "id": null,
+          "nearest_id": "answers-s9"
+        },
+        {
+          "tag": "h3",
+          "text": "9.2 What our data show, argued with our own numbers",
+          "id": null,
+          "nearest_id": "answers-s9"
+        },
+        {
+          "tag": "h2",
+          "text": "Also on this site",
+          "id": "answers-more-title",
+          "nearest_id": "answers-more-title"
+        }
+      ],
+      "cards": 0
+    }
+  ]
+}

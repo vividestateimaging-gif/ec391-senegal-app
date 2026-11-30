@@ -1050,3 +1050,27 @@
   - T5.3: done. 90.0 of 100 on the visible 80% (22 + 32 + 18 = 72 of 80). 2 AI-check candidates.
   - T5.4: done. Fix round 3 of 3 used, claims target not met, so the loop stops: reviews/gate3-questions.md written (18 items), leftovers in queue/NEEDS-YOU.md. No new fix tasks until Cayden answers Gate 3.
   - Validator 144/144. Next ready: G3-REVIEW, P2-BUILD, T6.1.
+    **How the round went:**
+    - The inbox was empty.
+    - T5.2 and T5.3 had already finished before the last usage limit, so I marked them done without rerunning them.
+    - I relaunched only T5.1. It changed nothing outside `reviews/`.
+    - That was the third and last fix round, so I wrote `reviews/gate3-questions.md` (18 items) and rewrote `queue/NEEDS-YOU.md`. I added no new fix tasks, because they wait on your Gate 3 answers.
+    - The round is committed as `ae2a617` and pushed.
+    
+    **What needs you:**
+    1. **Answer the Gate 3 questions** in an inbox note. Items 1 to 3 fix the failed claims. Item 4 is a rule question: section 9 (and the 3.3% net FDI figure on home and section 6) uses IMF or BCEAO GDP for more ratios than approved decision D2 allows. Say "widen D2" or "switch to WDI GDP".
+    2. **Write "Our take" on the AI-check candidates.** There are 11 new ones this round. This would add about 1 point to the grade.
+    3. **Close the clearance questions with Ramondo**, or tell me to use the fallbacks for good. This would add about 1.5 points.
+    
+    The permission guard blocked two chained shell commands this round, so I ran those steps one at a time. Nothing was skipped. The prompt-log hook recorded the agent's prompt with no errors.
+    
+    Next round can run G3-REVIEW (the Gate 3 review sheet), P2-BUILD (the group's Packet 2) and T6.1 (office hours prep).
+- 21:28 usage limit, sleeping 30 min
+- 21:58 round 1 started
+- 22:20 round (orchestrator log). Inbox empty. Nothing was left running. Ran P2-BUILD (packet-builder, opus) and did G3-REVIEW and T6.1 myself. Queue updates from reviews/fix/scratch/orchestrator/round_20261129_2158_end.py.
+  - P2-BUILD: done. approvals/Packet-2-Senegal-App-Review.pdf (1 page), message in approvals/APPROVALS.md A5, approvals/Packet-2-questions.md (22 questions over 5 areas), builder approvals/src/build-packet-2.mjs. 28 live links checked. Reply-by moved from Tue Nov 24 (passed) to Wed Dec 2, send Mon Nov 30. No reviewer names, since no Packet 1 replies were ever saved. The agent flagged two things: the submit date differs between files (Dec 8 vs Dec 10), and TEAM.md still shows the old Packet 2 dates.
+  - G3-REVIEW: done. reviews/gate3-review.md (live link, 13-page click list for laptop and phone, what changed since Gate 2, pointer to the 18 Gate 3 questions).
+  - T6.1: done. reviews/office-hours.md (site summary, 3 questions for Ramondo, quick yes or no items).
+  - P2-SEND set to needs_human. No new fix tasks. Validator 144/144. No app changes, so no app build.
+  - The guard blocked two commands (a multi-file count with a shell variable, and an inline queue update). I ran both another way. Nothing skipped. Prompt-log hook recorded the agent prompt with no errors.
+  - Next: nothing ready until Cayden replies. T6.3 can start Nov 30.
