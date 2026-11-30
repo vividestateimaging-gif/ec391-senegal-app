@@ -1,0 +1,1 @@
+Packet 2: Cayden approved Packet 2 on Nov 29, 23:18 PT (via Claude chat). Unless a later note says the group already approved it, treat it as approved to SEND: Cayden sends it in the group chat on Mon Nov 30 and will confirm with "sent Packet 2". Replies are due Wed Dec 2, 11:59pm, and get pasted into inbox/group-packet2.md.

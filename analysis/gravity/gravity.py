@@ -17,7 +17,9 @@ likelihood) is the robustness check because it keeps partner-years with zero exp
 Inputs (data/clean/ and config/ only, plus the documented mapping in this folder):
   data/clean/trade_sen_partner_year.csv, trade_bilateral_totals.parquet, macro_gdp.csv,
   regions.csv, trade_partner_capitals.csv, policy_agreements_dyads_sen.csv,
+  policy_agreements.csv (DESTA's ECOWAS withdrawal entry for Mauritania),
   config/peers.json, analysis/gravity/dummies.json, data/MANIFEST.csv (retrieved dates).
+  The saved raw DESTA list of treaties is read only to check that the quoted withdrawal row matches.
 Outputs:
   charts/gravity-*.json, analysis/gravity/results.json, analysis/gravity/results.md,
   analysis/gravity/gravity_panel.csv.
@@ -223,9 +225,9 @@ BLOC_CHECK = {
     "ecowas_exits_after_sample": ECOWAS_EXITS,
 }
 # The WTO's own list of ECOWAS members (Trade Policy Review of the WAEMU members, 2017, footnote 14, quoted in
-# dummies.json) must equal the membership used for 2003 to 2024. That check is what lets the dummy note say Mauritania
-# is not an ECOWAS member: the WTO list omits it, although DESTA's dyads file pairs it with the ECOWAS treaty and carries
-# no withdrawal flag. No saved source gives a withdrawal date, so the note states none (reviews/ai-checks/F-20261126-5.md).
+# dummies.json) must equal the membership used for 2003 to 2024. Mauritania is the one partner DESTA's dyads file pairs
+# with the ECOWAS treaty that the WTO list omits. DESTA's list of treaties records its withdrawal (entry 367_1), read
+# below from data/clean/policy_agreements.csv, and the year must fall before the first sample year (DECISIONS.md G3.3).
 WTO_ECOWAS = set(D["blocs"]["ecowas_members_wto_tpr_2017_fn14"])
 assert WTO_ECOWAS == ECOWAS_ALL, f"ECOWAS membership used differs from the WTO list: {sorted(WTO_ECOWAS ^ ECOWAS_ALL)}"
 NAME_OF = dy.drop_duplicates("partner_iso3").set_index("partner_iso3")["partner_name"].to_dict()
@@ -242,6 +244,32 @@ DESTA_ONLY_NAME, DESTA_MISSING_NAME = country_name(DESTA_ONLY[0]), country_name(
 _desta_years = sorted(dy.loc[dy["base_treaty"] == "367", "year_signed"].unique())
 assert len(_desta_years) == 1, f"DESTA's ECOWAS dyads carry more than one signing year: {_desta_years}"
 DESTA_ECOWAS_YEAR = _desta_years[0]
+
+# DESTA's list of treaties (data/clean/policy_agreements.csv, cleaned from data/raw/desta/desta_list_of_treaties_02_03.csv)
+# carries one ECOWAS withdrawal entry. Its year is read here, never typed, and the notes quote it with the entry number.
+ag = pd.read_csv(CLEAN / "policy_agreements.csv", dtype=str, keep_default_na=False)
+_wd = ag[(ag["base_treaty"] == "367") & (ag["entry_type"] == "withdrawal")]
+assert len(_wd) == 1, f"DESTA's list of treaties carries {len(_wd)} ECOWAS withdrawal entries, the notes describe one"
+_wd = _wd.iloc[0]
+WITHDRAWAL = {"partner_iso3": DESTA_ONLY[0], "partner_name": DESTA_ONLY_NAME, "desta_number": _wd["desta_number"],
+              "entry_name": _wd["agreement"], "year": int(_wd["year_signed"]), "base_treaty_signed": DESTA_ECOWAS_YEAR,
+              "clean_file": "data/clean/policy_agreements.csv",
+              "raw_file": "data/raw/desta/desta_list_of_treaties_02_03.csv"}
+assert WITHDRAWAL["entry_name"].endswith(f"withdrawal {DESTA_ONLY_NAME}"), \
+    f"the ECOWAS withdrawal entry is not {DESTA_ONLY_NAME}'s: {WITHDRAWAL['entry_name']}"
+assert DESTA_ONLY[0] in _wd["members_iso3"].split(";"), "the withdrawal entry does not list the withdrawing partner"
+assert WITHDRAWAL["year"] < Y0, \
+    f"{DESTA_ONLY_NAME} withdrew in {WITHDRAWAL['year']}, inside or after the sample, so the ECOWAS dummy must vary by year"
+# The quoted row in the saved raw list (latin-1, as the manifest notes). A quote check only, skipped if the file is absent.
+_raw_list = ROOT / WITHDRAWAL["raw_file"]
+if _raw_list.exists():
+    _raw = pd.read_csv(_raw_list, dtype=str, keep_default_na=False, encoding="latin-1")
+    _rr = _raw[_raw["number"] == WITHDRAWAL["desta_number"]]
+    assert len(_rr) == 1 and _rr.iloc[0]["entry_type"] == "withdrawal" and int(_rr.iloc[0]["year"]) == WITHDRAWAL["year"] \
+        and _rr.iloc[0]["name"] == WITHDRAWAL["entry_name"], "the clean withdrawal row does not match the saved DESTA list"
+    WITHDRAWAL["raw_row_checked"] = True
+else:
+    WITHDRAWAL["raw_row_checked"] = False
 
 
 # --------------------------------------------------------------------------- panel
@@ -560,6 +588,12 @@ def write_chart(cid: str, **fields) -> None:
     for key in ("note", "takeaway", "title", "subtitle"):
         if key in chart:
             assert ";" not in chart[key] and "—" not in chart[key], f"{cid}: no semicolons or em dashes in {key}"
+    # Gate 3 (DECISIONS.md G3.18): footnotes stay under 1,500 characters and takeaways under 600.
+    assert len(chart["note"]) < 1500, f"{cid}: the note has {len(chart['note'])} characters, keep it under 1,500"
+    assert len(chart["takeaway"]) < 600, f"{cid}: the takeaway has {len(chart['takeaway'])} characters, keep it under 600"
+    for s in chart["data"].get("series", []):
+        # The app uses size and label on scatter charts only and warns about them elsewhere (app/src/lib/validate.ts).
+        assert chart["type"] == "scatter" or not ({"size", "label"} & set(s)), f"{cid}: size and label are for scatter charts"
     (CHARTS / f"{cid}.json").write_text(json.dumps(chart, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print("wrote", f"charts/{cid}.json")
 
@@ -613,7 +647,10 @@ MLI_AT = f"sits {MLI_KM:.0f} km from {COORDS.loc['MLI', 'ne_capital_name']}"
 CIV_AT = f"is labelled {COORDS.loc['CIV', 'capital']} but sits at {COORDS.loc['CIV', 'ne_capital_name']}"
 MAX_T = int(panel.groupby("partner_iso3").size().max())  # most years any partner appears, for the clustering note
 
-DATA_NOTE = (
+# Gate 3 (DECISIONS.md G3.18) capped chart footnotes at 1,500 characters. The coefficients table carries the short notes
+# below. The full versions (the _FULL strings) hold every fact the long footnote used to state and are written to
+# results.md, and the page's "Data and limits" section and takeaways.md repeat them, so no fact is lost.
+DATA_NOTE_FULL = (
     f"Sample: Senegal's goods exports to every country that appears as an importer in BACI, {Y0} to {Y1} "
     f"({META['partners']} partners, {META['partner_years']} partner-years, of which {META['zero_partner_years']} or "
     f"{META['zero_share_pct']:.0f}% record zero exports). OLS uses the {n_pos} positive flows, PPML uses all {n_all}. "
@@ -629,30 +666,58 @@ DATA_NOTE = (
     f"(HS {CRUDE_HS4}, {CRUDE_LATEST:,.0f} million US$, against at most {CRUDE_PRE_MAX:.0f} million a year in "
     f"{Y0}-{Y1 - 1})."
 )
-DUMMY_NOTE = (
+DATA_NOTE = (
+    f"Sample: Senegal's goods exports to every BACI importer, {Y0} to {Y1}: {META['partners']} partners, "
+    f"{META['partner_years']} partner-years, {META['zero_partner_years']} ({META['zero_share_pct']:.0f}%) with zero exports. "
+    f"Partners without World Bank coordinates or WDI GDP are dropped ({META['dropped_export_share_pct']:.2f}% of exports). "
+    f"Distance: great-circle, Dakar to the partner capital (World Bank coordinates), a fallback until the professor clears "
+    f"the CEPII Gravity dataset. BACI exports run close to WDI's balance-of-payments goods series (median gap "
+    f"{plus_minus(GB['exports_median_pct'])}), while BACI imports are {GB['imports_min_pct']:.0f}% to "
+    f"{GB['imports_max_pct']:.0f}% above it and are not used."
+)
+# Mauritania: DESTA's list of treaties records its ECOWAS withdrawal (WITHDRAWAL, read from the clean file above), so it is
+# not an ECOWAS partner in the sample. Gate 3 wording (DECISIONS.md G3.3).
+MRT_SENTENCE = (f"DESTA's list of treaties (entry {WITHDRAWAL['desta_number']}) records {WITHDRAWAL['partner_name']}'s ECOWAS "
+                f"withdrawal in {WITHDRAWAL['year']}, so it is not an ECOWAS partner in our {Y0} to {Y1} sample.")
+DUMMY_NOTE_FULL = (
     "Dummies: land border (Mauritania, Mali, Guinea, Guinea-Bissau, The Gambia, from the World Bank country overview and "
     "WTO TPR 2003), France as former colonial power (World Bank CPF FY20-24 and IEG 2006), ECOWAS and WAEMU membership "
     "from the WTO RTA database and BCEAO via config/peers.json, cross-checked with DESTA v2.3 and with the WTO's list of "
     f"the {len(ECOWAS_ALL)} ECOWAS members (WTO Trade Policy Review of the WAEMU members, 2017, footnote 14). ECOWAS "
     f"membership is as it stood in {Y0} to {Y1}: {and_list(EXIT_NAMES)} left only on {EXIT_TEXT}, {DESTA_MISSING_NAME} is a "
     f"member although DESTA omits it, and {DESTA_ONLY_NAME} is not an ECOWAS member in the WTO list although DESTA's dyads "
-    f"pair it with the {DESTA_ECOWAS_YEAR} ECOWAS treaty (no saved source gives its withdrawal, so no date is stated). "
+    f"pair it with the {DESTA_ECOWAS_YEAR} ECOWAS treaty and carry no withdrawal flag. {MRT_SENTENCE} "
     "Every WAEMU partner uses the CFA franc and no other partner does, so "
     "WAEMU membership and common currency are one dummy. A French-language dummy is not coded because no approved file "
     "carries official languages. It waits for the CEPII Gravity dataset, pending the professor's approval. Senegal's own "
     "GDP is absorbed by the year effects."
 )
-SE_NOTE = (f"Standard errors in parentheses are clustered by partner (each partner appears up to {MAX_T} times). France is "
-           "a single partner, so its row uses heteroskedasticity-robust (HC1) standard errors instead. "
-           + ", ".join(f"{s} p below {level:g}" for level, s in STAR_LEVELS) + ". Cells without a star show the p-value.")
+DUMMY_NOTE = (
+    f"Dummies: land border, France as former colonial power, ECOWAS and WAEMU as they stood in {Y0} to {Y1} "
+    f"({and_list(EXIT_NAMES)} left only on {EXIT_TEXT}). {MRT_SENTENCE} WAEMU membership and the CFA franc are one dummy. "
+    "The French-language dummy is not coded."
+)
+SE_NOTE_FULL = (f"Standard errors in parentheses are clustered by partner (each partner appears up to {MAX_T} times). France is "
+                "a single partner, so its row uses heteroskedasticity-robust (HC1) standard errors instead. "
+                + ", ".join(f"{s} p below {level:g}" for level, s in STAR_LEVELS) + ". Cells without a star show the p-value.")
+# The short version drops "cells without a star show the p-value" because those cells print "p = 0.14" themselves.
+SE_NOTE = (f"Standard errors (in parentheses) are clustered by partner, up to {MAX_T} years each. France is one partner, so "
+           "its row uses heteroskedasticity-robust (HC1) errors. "
+           + ", ".join(f"{s} p below {level:g}" for level, s in STAR_LEVELS) + ".")
 # The percent effects in the text use one exact formula for GDP and distance alike, on the unrounded coefficients.
 _g, _d = full["ln_gdp"]["coef"], full["ln_dist"]["coef"]
-PCT_NOTE = (f"Percent effects for a {STEP_PCT}% step use the exact formula, {1 + STEP_PCT / 100:g} to the power of the "
-            f"unrounded coefficient minus 1, for GDP and distance alike: {_g:.4f} gives {pct_step(_g):.1f}% and {_d:.4f} gives "
-            f"{pct_step(_d):.1f}%.")
+PCT_NOTE = (f"Percent effects: {1 + STEP_PCT / 100:g} to the power of the unrounded coefficient, minus 1 "
+            f"({_g:.4f} gives {pct_step(_g):.1f}%, {_d:.4f} gives {pct_step(_d):.1f}%).")
+PCT_NOTE_FULL = (f"Percent effects for a {STEP_PCT}% step use the exact formula, {1 + STEP_PCT / 100:g} to the power of the "
+                 f"unrounded coefficient minus 1, for GDP and distance alike: {_g:.4f} gives {pct_step(_g):.1f}% and {_d:.4f} gives "
+                 f"{pct_step(_d):.1f}%.")
 if f"{pct_step(round(_g, 2)):.1f}" != f"{pct_step(_g):.1f}":
-    PCT_NOTE += (f" From the rounded {_g:.2f} the same formula gives {pct_step(round(_g, 2)):.1f}%, so the figure in the text "
-                 f"comes from the unrounded coefficient.")
+    PCT_NOTE_FULL += (f" From the rounded {_g:.2f} the same formula gives {pct_step(round(_g, 2)):.1f}%, so the figure in the "
+                      f"text comes from the unrounded coefficient.")
+# Where the detail that left the footnote now lives: the dummy sources are in this chart's source list, the membership and
+# coordinate checks in the page's Data and limits section, and the class benchmarks in this table's R squared row and
+# takeaway and in the year-by-year and peer charts.
+DETAIL_POINTER = "Sources are under the table. Membership checks and coordinate caveats: see Data and limits on this page."
 # The sample and distance paragraph (DATA_NOTE) appears once, under the coefficients table. The other charts point to it.
 CAVEAT_POINTER = "Sample and distance caveats: see the coefficients table."
 
@@ -691,8 +756,7 @@ write_chart(
           "rows": rows},
     sources=SOURCES_ALL,
     note=f"log(exports) = a + b1 log(GDP partner) + b2 log(distance) + c1 border + c2 France + c3 ECOWAS + c4 WAEMU + year effects. "
-         f"No importer fixed effects: with one exporter they would absorb distance and every partner-level variable. {SE_NOTE} {PCT_NOTE} "
-         f"{DATA_NOTE} {DUMMY_NOTE} {BENCH_TEXT}",
+         f"No importer fixed effects (one exporter). {SE_NOTE} {PCT_NOTE} {DATA_NOTE} {DUMMY_NOTE} {DETAIL_POINTER}",
     takeaway=takeaway_table,
 )
 
@@ -853,14 +917,16 @@ write_chart(
 )
 
 # ---- Chart 6: distance elasticity, Senegal vs peers (core specification)
+# Bar charts never draw the label field (the app warns about it, app/src/lib/validate.ts), so the 95% confidence interval of
+# each exporter is stated in the note instead and kept in ci_low and ci_high.
 peer_series = []
+PEER_CI = {}
 for pr in PEERS:
     lo_, hi_ = pr["dist"] - 1.96 * pr["dist_se"], pr["dist"] + 1.96 * pr["dist_se"]
+    PEER_CI[pr["iso3"]] = (float(lo_), float(hi_))
     peer_series.append({"name": pr["name"], "iso3": pr["iso3"], "x": [pr["name"]], "y": [rnd(pr["dist"])],
-                        "label": [f"{pr['dist']:.2f} (95% CI {lo_:.2f} to {hi_:.2f}), GDP elasticity {pr['gdp']:.2f}, N = {pr['n']}"],
                         "ci_low": [rnd(lo_)], "ci_high": [rnd(hi_)]})
-peer_series.append({"name": f"Class benchmark, world sample {BY1} (slide 8)", "x": [f"World, {BY1} (class)"], "y": [B_Y1],
-                    "label": [f"{B_Y1:.2f}, Ramondo's slide 8"]})
+peer_series.append({"name": f"Class benchmark, world sample {BY1} (slide 8)", "x": [f"World, {BY1} (class)"], "y": [B_Y1]})
 sen_pr = next(p for p in PEERS if p["iso3"] == FOCUS)
 others = [p for p in PEERS if p["iso3"] != FOCUS]
 steeper = [p["name"] for p in others if p["dist"] < sen_pr["dist"]]
@@ -884,10 +950,12 @@ write_chart(
     sources=SOURCES_CORE,
     note=f"Same specification for every exporter: log exports on log partner GDP and log distance from the exporter's capital, pooled "
          f"{Y0}-{Y1} with year effects, positive flows, standard errors clustered by partner. Partner universe is every BACI importer "
-         f"with World Bank coordinates and WDI GDP. The 95% confidence intervals are in each bar's label. Coordinate caveats: "
+         f"with World Bank coordinates and WDI GDP. Coordinate caveats: "
          f"Cote d'Ivoire's World Bank point {CIV_AT}, and Mali's point {MLI_AT}. "
-         f"These coordinates are a fallback pending the professor's approval of the CEPII Gravity dataset. {CAVEAT_POINTER} {BENCH_TEXT} " + " ".join(
-             f"{p['name']}: {p['dist']:.2f} (SE {p['dist_se']:.2f}), GDP elasticity {p['gdp']:.2f}, R squared {p['r2']:.2f}, N {p['n']}." for p in PEERS),
+         f"These coordinates are a fallback pending the professor's approval of the CEPII Gravity dataset. {CAVEAT_POINTER} {BENCH_TEXT} "
+         f"Each exporter's estimate, with its 95% confidence interval: " + " ".join(
+             f"{p['name']}: {p['dist']:.2f} (SE {p['dist_se']:.2f}, 95% CI {PEER_CI[p['iso3']][0]:.2f} to {PEER_CI[p['iso3']][1]:.2f}), "
+             f"GDP elasticity {p['gdp']:.2f}, R squared {p['r2']:.2f}, N {p['n']}." for p in PEERS),
     takeaway=(f"Senegal's distance elasticity of {sen_pr['dist']:.2f} compares with "
               + ", ".join(f"{p['name']} {p['dist']:.2f}" for p in others)
               + (f". Distance bites harder for {', '.join(steeper)} than for Senegal" if steeper else f". Distance bites hardest for Senegal among the {n_peers}")
@@ -916,6 +984,9 @@ RESULTS = {
         "ecowas_wto_tpr_2017_fn14_list_equals_membership_used": WTO_ECOWAS == ECOWAS_ALL,
         "ecowas_desta_differences": {"in_desta_not_in_wto_list": DESTA_ONLY, "in_wto_list_not_in_desta": DESTA_MISSING,
                                      "desta_treaty_year_signed": DESTA_ECOWAS_YEAR},
+        "ecowas_withdrawal_desta_list_of_treaties": WITHDRAWAL,
+        "chart_note_characters": {cid: len(json.loads((CHARTS / f"{cid}.json").read_text(encoding="utf-8"))["note"])
+                                  for cid in sorted(p.stem for p in CHARTS.glob("gravity-*.json"))},
         "percent_effects_for_step": {"step_pct": STEP_PCT, "rows": PCT_ROWS},
         "covariance_settings": COV_SETTINGS,
     },
@@ -989,6 +1060,14 @@ lines += ["## Data checks quoted in the chart notes", "",
           f"{len(CRUDE_PRE)} years.",
           f"- World Bank capital point vs the Natural Earth capital: Mali {MLI_KM:.1f} km, Cote d'Ivoire {CIV_KM:.1f} km.",
           f"- Most years any partner appears in the panel: {MAX_T}. Gravity lecture date (config/class_links.json): "
-          f"{LECTURE_DATES[0]}. ECOWAS exit (config/peers.json): {and_list(EXIT_NAMES)}, {EXIT_DATES[0]}.", ""]
+          f"{LECTURE_DATES[0]}. ECOWAS exit (config/peers.json): {and_list(EXIT_NAMES)}, {EXIT_DATES[0]}.",
+          f"- ECOWAS withdrawal in DESTA's list of treaties ({WITHDRAWAL['clean_file']}, desta_number {WITHDRAWAL['desta_number']}): "
+          f"'{WITHDRAWAL['entry_name']}', {WITHDRAWAL['year']}, partner {WITHDRAWAL['partner_iso3']}. Matches the saved raw row "
+          f"in {WITHDRAWAL['raw_file']}: {WITHDRAWAL['raw_row_checked']}.",
+          "- Chart note lengths (characters): " + ", ".join(f"{k} {v}" for k, v in RESULTS["data_checks"]["chart_note_characters"].items())
+          + ".", ""]
+lines += ["## Full footnote text (the coefficients table carries a short version since the Gate 3 cap of 1,500 characters)", "",
+          f"- Standard errors: {SE_NOTE_FULL}", f"- Percent effects: {PCT_NOTE_FULL}", f"- {DATA_NOTE_FULL}", f"- {DUMMY_NOTE_FULL}",
+          f"- {BENCH_TEXT}", ""]
 (HERE / "results.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 print("\n".join(lines))

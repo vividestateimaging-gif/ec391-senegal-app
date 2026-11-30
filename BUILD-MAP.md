@@ -1,6 +1,6 @@
 # EC391 Senegal Country App: Build Map
 
-Group 1, Senegal. Due Fri Dec 11, 11:59pm. **Our target: submit Tue Dec 8.**
+Group 1, Senegal. Due Fri Dec 11, 11:59pm. **Our target: submit Sat Dec 5** (fallback Tue Dec 8).
 
 > **Updated Sun Nov 8 after Wave 1 and Gate 1.** Phase 1 (data) is done and Gate 1 decisions are in `DECISIONS.md`. Dates and task-level detail now live in `WORKFLOW.md` (v2). Where this file and `WORKFLOW.md` or `DECISIONS.md` differ, those two win.
 Goal: 90%+ on her rubric (data quality 25%, depth of trade and FDI 35%, case study and country basics 20%, group management 20%).
@@ -24,7 +24,7 @@ This file explains what we're building and why. `WORKFLOW.md` has every task, wh
              |   GATE: fix list
  Phase 5  Group + professor  group approval packets, office hours with Ramondo (week of Nov 23 or Dec 1)
              |
- Phase 6  Polish + submit .. Tue Dec 8
+ Phase 6  Polish + submit .. Sat Dec 5
 ```
 
 Three ideas make this work:
@@ -89,7 +89,7 @@ Eight `section-analyst` agents in parallel (one per section plus gravity), the `
 Her question is "is the pattern of trade following gravity?" Most groups will eyeball a chart. We'll test it.
 
 - **Data:** Senegal's exports to every partner (BACI), partner GDP (WDI), distance between Dakar and each partner's capital, shared French language, past colonial tie to France, WAEMU and ECOWAS membership.
-- **Distance:** CEPII Gravity is pending Ramondo (asked Nov 8). Until then, distances are computed from World Bank capital coordinates, dropping 17 partners without coordinates (under 1% of trade).
+- **Distance:** CEPII Gravity is pending Ramondo (not yet asked. Cayden asks by email Nov 30 and at office hours Dec 1). Until then, distances are computed from World Bank capital coordinates, dropping 17 partners without coordinates (under 1% of trade).
 - **Method:** her own template from Problem Set 1 Q2. Log exports on log partner GDP and log distance, plus border, language, colony, same-RTA and common-currency dummies. Plain OLS first, PPML as a robustness check (it keeps partners we export zero to). Pool 2003 to 2024 with year effects. No importer fixed effects, because with Senegal as the only exporter they would absorb distance. Compare our distance effect with her benchmarks (-1.12 in 2000, -1.46 in 2024) and Feyrer's Suez estimate (-0.46), and show her predicted-vs-observed plot.
 - **Output:** a coefficient table with a plain-English line under each number ("a partner twice as far away buys about X% less from Senegal"), and a scatter of exports vs distance with bubbles sized by GDP.
 - **Why it scores:** it's in the 35% depth bucket, it ties straight to her Suez Canal lecture, and very few groups will do it.
@@ -162,7 +162,7 @@ The group reviews their assigned pages on the live site the same week (Packet 2,
 
 ## Phase 6: Polish and submit
 
-### Extra 7: submit Tue Dec 8, three days early
+### Extra 7: submit Sat Dec 5, six days early (fallback Tue Dec 8)
 - Final V1 + V2 pass.
 - Export `prompt-log/PROMPTS.md` and `AI-CHECKS.md` as the Markdown files she asked for.
 - Submit the link + Markdown files. Confirm the submission shows on Blackboard.

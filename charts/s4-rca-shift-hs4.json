@@ -1,0 +1,304 @@
+{
+  "id": "s4-rca-shift-hs4",
+  "section": "4",
+  "title": "Where Senegal's comparative advantage moved at the HS 4 heading level, 2013 to 2023 (and 2024)",
+  "type": "table",
+  "units": "RCA index and % of Senegal's goods exports",
+  "data": {
+    "columns": [
+      "HS 4 heading (official HS 2002 name, shortened as the note explains)",
+      "HS chapter",
+      "RCA 2013",
+      "RCA 2023",
+      "RCA 2024",
+      "Export share 2023 (%)",
+      "Direction 2013 to 2023"
+    ],
+    "rows": [
+      [
+        "HS 2809 Phosphoric acid",
+        "HS 28 Inorganic chemicals (phosphoric acid)",
+        149.05,
+        317.27,
+        242.37,
+        8.3,
+        "Rising"
+      ],
+      [
+        "HS 2614 Titanium ores and concentrates",
+        "HS 26 Ores, slag and ash",
+        0.0,
+        183.99,
+        151.46,
+        2.9,
+        "New advantage"
+      ],
+      [
+        "HS 2615 Niobium, tantalum, vanadium or zirconium ores and concentrates",
+        "HS 26 Ores, slag and ash",
+        1.6e-05,
+        167.38,
+        173.88,
+        1.7,
+        "New advantage"
+      ],
+      [
+        "HS 1202 Ground-nuts, not roasted or otherwise cooked",
+        "HS 12 Oil seeds (groundnuts)",
+        65.66,
+        133.6,
+        213.34,
+        2.8,
+        "Rising"
+      ],
+      [
+        "HS 2104 Soups and broths and preparations therefor",
+        "HS 21 Misc. edible preparations",
+        208.56,
+        122.15,
+        105.86,
+        2.4,
+        "Falling"
+      ],
+      [
+        "HS 1508 Ground-nut oil and its fractions",
+        "HS 15 Animal and vegetable oils",
+        765.86,
+        79.83,
+        59.53,
+        0.3,
+        "Falling"
+      ],
+      [
+        "HS 6704 Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair or of textile materials",
+        "HS 67 Feathers, artificial flowers, hair articles",
+        77.19,
+        76.02,
+        70.26,
+        1.2,
+        "Stable"
+      ],
+      [
+        "HS 2510 Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk",
+        "HS 25 Salt, stone, cement, phosphates",
+        57.7,
+        74.7,
+        106.07,
+        1.6,
+        "Rising"
+      ],
+      [
+        "HS 0801 Coconuts, Brazil nuts and cashew nuts, fresh or dried",
+        "HS 08 Fruit and nuts",
+        32.85,
+        59.1,
+        37.64,
+        2.7,
+        "Rising"
+      ],
+      [
+        "HS 0303 Fish, frozen",
+        "HS 03 Fish and seafood",
+        64.6,
+        40.41,
+        29.67,
+        4.8,
+        "Falling"
+      ],
+      [
+        "HS 2523 Portland cement, aluminous cement, slag cement, supersulphate cement and similar hydraulic cements",
+        "HS 25 Salt, stone, cement, phosphates",
+        68.83,
+        39.9,
+        40.64,
+        2.8,
+        "Falling"
+      ],
+      [
+        "HS 0307 Molluscs, whether in shell or not, live, fresh, chilled, frozen, dried, salted or in brine",
+        "HS 03 Fish and seafood",
+        34.62,
+        33.78,
+        17.84,
+        1.8,
+        "Stable"
+      ],
+      [
+        "HS 1604 Prepared or preserved fish",
+        "HS 16 Prepared meat and fish",
+        4.56,
+        20.97,
+        13.88,
+        1.7,
+        "Rising"
+      ],
+      [
+        "HS 7214 Other bars and rods of iron or non-alloy steel, not further worked than forged, hot-rolled, hot-drawn or hot-extruded, but including those twisted after rolling",
+        "HS 72 Iron and steel",
+        4.46,
+        15.67,
+        3.56,
+        1.5,
+        "Rising"
+      ],
+      [
+        "HS 7215 Other bars and rods of iron or non-alloy steel",
+        "HS 72 Iron and steel",
+        67.42,
+        8.29,
+        43.71,
+        0.1,
+        "Falling"
+      ],
+      [
+        "HS 0302 Fish, fresh or chilled",
+        "HS 03 Fish and seafood",
+        18.03,
+        7.69,
+        6.48,
+        0.8,
+        "Falling"
+      ],
+      [
+        "HS 2402 Cigars, cheroots, cigarillos and cigarettes, of tobacco or of tobacco substitutes",
+        "HS 24 Tobacco",
+        13.12,
+        7.28,
+        7.45,
+        0.9,
+        "Falling"
+      ],
+      [
+        "HS 7108 Gold unwrought or in semi-manufactured forms, or in powder form",
+        "HS 71 Gold, precious stones",
+        5.82,
+        7.04,
+        4.96,
+        17.9,
+        "Stable"
+      ],
+      [
+        "HS 0306 Crustaceans, whether in shell or not, live, fresh, chilled, frozen, dried, salted or in brine",
+        "HS 03 Fish and seafood",
+        11.54,
+        5.16,
+        5.38,
+        0.6,
+        "Falling"
+      ],
+      [
+        "HS 2710 Petroleum oils and oils obtained from bituminous minerals, other than crude",
+        "HS 27 Mineral fuels and oils",
+        1.25,
+        4.29,
+        4.56,
+        18.1,
+        "Rising"
+      ],
+      [
+        "HS 1901 Food preparations of flour, groats, meal, starch or malt extract",
+        "HS 19 Cereal and flour preparations",
+        13.34,
+        3.22,
+        2.83,
+        0.4,
+        "Falling"
+      ],
+      [
+        "HS 1006 Rice",
+        "HS 10 Cereals",
+        9.32,
+        2.7,
+        3.72,
+        0.4,
+        "Falling"
+      ],
+      [
+        "HS 7204 Ferrous waste and scrap",
+        "HS 72 Iron and steel",
+        4.22,
+        2.55,
+        2.33,
+        0.5,
+        "Falling"
+      ],
+      [
+        "HS 0304 Fish fillets and other fish meat, fresh, chilled or frozen",
+        "HS 03 Fish and seafood",
+        8.66,
+        2.17,
+        1.8,
+        0.3,
+        "Falling"
+      ],
+      [
+        "HS 0402 Milk and cream, concentrated or containing added sugar or other sweetening matter",
+        "HS 04 Dairy, eggs, honey",
+        9.63,
+        1.25,
+        0.9,
+        0.1,
+        "Falling"
+      ],
+      [
+        "HS 8901 Cruise ships, excursion boats, ferry-boats, cargo ships, barges and similar vessels for the transport of persons or goods",
+        "HS 89 Ships and boats",
+        4.07,
+        0.31,
+        0.0199,
+        0.1,
+        "Advantage lost"
+      ],
+      [
+        "HS 2709 Petroleum oils and oils obtained from bituminous minerals, crude",
+        "HS 27 Mineral fuels and oils",
+        0.000435,
+        0.0498,
+        2.34,
+        0.3,
+        "Rising"
+      ],
+      [
+        "HS 2401 Unmanufactured tobacco",
+        "HS 24 Tobacco",
+        14.14,
+        0.0162,
+        0.0042,
+        0.0,
+        "Advantage lost"
+      ],
+      [
+        "HS 2403 Other manufactured tobacco and manufactured tobacco substitutes",
+        "HS 24 Tobacco",
+        50.21,
+        0.00014,
+        0.0038,
+        0.0,
+        "Advantage lost"
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year",
+      "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "CEPII BACI documentation page",
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "UN Comtrade HS 2002 classification reference (official chapter, heading and subheading names)",
+      "url": "https://comtradeapi.un.org/files/v1/app/reference/H2.json",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. Lists every four-digit heading with RCA above 1 in 2013, 2023 or 2024 that reached at least 1% of Senegal's exports in one of those years (175 smaller headings left out). Senegal had 145 headings above 1 in 2013, 127 in 2023 and 119 in 2024, covering 92%, 93% and 93% of its exports. Direction: Rising if RCA grew by a quarter or more, Falling if it lost a fifth or more, otherwise Stable. New advantage and Advantage lost mark crossings of the 1 line, the same rule as the chapter table. Rows are sorted by the 2023 RCA. Heading names are the official HS 2002 names (UN Comtrade's list), shortened as in section 3's product tables: parentheses and trailing qualifiers dropped, and of several semicolon-separated parts the one covering Senegal's largest six-digit line under the heading that year is kept. Takeaways shorten names over 40 characters to that six-digit line's description. 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.",
+  "takeaway": "At the heading level Senegal had 145 industries above 1 in 2013 and 127 in 2023, covering 93% of its exports. New advantages since 2013: HS 2614 Titanium ores and concentrates and HS 2615 Zirconium ores and concentrates. Lost: HS 8901 Vessels, HS 2401 Unmanufactured tobacco and HS 2403 Tobacco. Of the 29 industries in the table, 8 rose by a quarter or more and 13 fell by a fifth or more.",
+  "rubric_rows": [
+    "4.2"
+  ],
+  "script": "analysis/s4/rca_hs4.py"
+}

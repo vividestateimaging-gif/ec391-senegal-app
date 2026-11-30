@@ -273,6 +273,11 @@
    "name": "DESTA v2.3 dyadic list of treaties (Sept 2025)",
    "url": "https://www.designoftradeagreements.org/media/filer_public/6a/45/6a454835-eef1-44c4-8af2-5557a9552167/desta_list_of_treaties_02_03_dyads.csv",
    "retrieved": "2026-11-07"
+  },
+  {
+   "name": "DESTA v2.3 list of treaties (Sept 2025), ECOWAS withdrawal entry for Mauritania",
+   "url": "https://www.designoftradeagreements.org/media/filer_public/5e/11/5e11943b-8871-4e8b-bcb2-8188aa83969c/desta_list_of_treaties_02_03.csv",
+   "retrieved": "2026-11-07"
   }
  ],
  "note": "Ratio = exp(mean of log observed minus log predicted) over 2020-2024, from the pooled OLS models. Partners ranked by total exports over the window, top 20 shown, each with at least three years of positive exports. The size-and-distance model has no dummies, so neighbours and bloc partners show up as large positive gaps. The full model gives the border, France, ECOWAS and WAEMU dummies credit for part of those gaps. Sample and distance caveats: see the coefficients table.",

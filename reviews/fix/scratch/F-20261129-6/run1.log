@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/Users/caydenkhullar/Projects/ec391-senegal-app/analysis/gravity/gravity.py", line 747, in <module>
+    write_chart(
+  File "/Users/caydenkhullar/Projects/ec391-senegal-app/analysis/gravity/gravity.py", line 592, in write_chart
+    assert len(chart["note"]) < 1500, f"{cid}: the note has {len(chart['note'])} characters, keep it under 1,500"
+AssertionError: gravity-coefficients: the note has 1670 characters, keep it under 1,500

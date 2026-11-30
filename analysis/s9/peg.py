@@ -72,22 +72,24 @@ def main() -> None:
            "sources": ["BCEAO, Balance des paiements et position exterieure globale du Senegal 2024"]}]
 
     # ---- chart 1: the three exchange rate measures ----------------------------------------------------------------
-    note = (f"Every line is an index number with {BASE} = 100, and a rise means Senegal became more expensive relative to its "
-            f"trading partners (a real appreciation). The IMF real and nominal effective exchange rates come from the IMF's Africa "
-            f"Regional Economic Outlook database (annual, trade-weighted, weights not published in the file). Our bilateral real rate "
-            f"against the euro area is the ratio of Senegal's consumer price level to the euro area's, both built by cumulating World "
-            f"Bank WDI inflation rates from {BASE}, because the CFA franc has been fixed at 655.957 per euro since 1999 so the nominal "
-            f"term drops out. Between {REER_FROM} and {L} the real effective rate rose {f(chg['reer_pct'])}% and the nominal "
-            f"effective rate {f(chg['neer_pct'])}%, while the bilateral real rate against the euro area moved {c.signed(chg['bilateral_pct'])}%. "
-            f"Since {c.PRE_OIL_YEAR}, the last year before oil, the real effective rate is {c.signed(chg['reer_oil_pct'])}% and the bilateral rate "
-            f"{c.signed(chg['bilateral_oil_pct'])}%. Senegal's {REER_FROM}-{L} real appreciation ranks {c.of(rk_reer['regional'], rk_reer['regional_n'])} "
-            f"among Sub-Saharan economies in the IMF Africa file (1 = smallest real appreciation). No global rank is possible because the "
-            f"IMF publishes this series for Africa only and WDI has no REER for Senegal. The euro area is Senegal's main supplier but not "
-            f"its only partner, so the bilateral line misses the naira, the cedi, the dollar and the yuan. As a check, the dotted line "
-            f"is the same bilateral rate against France alone, from WDI's published CPI indexes: {f(fra_bilateral[L])} in {L}, "
-            f"{c.signed(chg['bilateral_fra_pct'])}% since {REER_FROM}, so {direction(chg['bilateral_fra_pct'])} against France and "
-            f"{fra_level} its {BASE} level. France's inflation ran below the euro area average in 2022 and 2023, which is why the two "
-            f"bilateral lines differ.")
+    # Kept under 1,500 characters (Gate 3, G3.18) with every figure, rank and source intact. The page gives the cited
+    # version of the euro area's weight in Senegal's imports (s3-import-partners), so the note no longer repeats it.
+    note = (f"Index numbers, {BASE} = 100. A rise means Senegal got more expensive relative to its trading partners (a real "
+            f"appreciation). The IMF real and nominal effective rates are from its Africa Regional Economic Outlook database "
+            f"(annual, trade-weighted, weights not in the file). Our bilateral real rate against the euro area is Senegal's "
+            f"consumer price level divided by the euro area's, both cumulated from World Bank WDI inflation rates from {BASE}. "
+            f"The nominal term drops out because the CFA franc has been fixed at 655.957 per euro since 1999. From {REER_FROM} to "
+            f"{L} the real effective rate rose {f(chg['reer_pct'])}% and the nominal effective rate {f(chg['neer_pct'])}%, while the "
+            f"bilateral real rate against the euro area moved {c.signed(chg['bilateral_pct'])}%. Since {c.PRE_OIL_YEAR}, the last year "
+            f"before oil, the real effective rate is {c.signed(chg['reer_oil_pct'])}% and the bilateral rate "
+            f"{c.signed(chg['bilateral_oil_pct'])}%. Senegal's {REER_FROM}-{L} real appreciation ranks "
+            f"{c.of(rk_reer['regional'], rk_reer['regional_n'])} among Sub-Saharan economies in the IMF Africa file (1 = smallest rise). "
+            f"No global rank is possible: the IMF publishes this series for Africa only and WDI has no REER for Senegal. The bilateral "
+            f"line covers the euro area only, so it misses the naira, cedi, dollar and yuan. The dotted check line is the same "
+            f"bilateral rate against France alone, from WDI's published CPI indexes: {f(fra_bilateral[L])} in {L}, "
+            f"{c.signed(chg['bilateral_fra_pct'])}% since {REER_FROM}, {direction(chg['bilateral_fra_pct'])} against France and "
+            f"{fra_level} its {BASE} level. France's inflation ran below the euro area average in 2022 and 2023, so the two bilateral "
+            f"lines differ.")
     take = (f"A real appreciation did happen: the IMF real effective rate rose {f(chg['reer_pct'])}% from {REER_FROM} to {L}. "
             f"But the nominal effective rate rose more ({f(chg['neer_pct'])}%), and against the euro area, where the peg shuts the "
             f"nominal channel, Senegal got slightly cheaper ({c.signed(chg['bilateral_pct'])}%). The appreciation came through the euro "

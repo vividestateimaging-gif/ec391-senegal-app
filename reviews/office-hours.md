@@ -17,7 +17,7 @@ Group 1, Senegal. Written Sun Nov 29 2026 for queue task T6.1. Aim for Tue Dec 1
 
 ## Our 3 most important questions
 
-1. **Can we use these sources, or should we keep our fallbacks?** (We asked by email on Nov 8. If she already answered, skip this.)
+1. **Can we use these sources, or should we keep our fallbacks?** (First time she sees these: the Nov 8 email was never sent. Cayden emails her Mon Nov 30 and asks in person Tue Dec 1.)
    - CEPII Gravity for distance, language and colonial ties. Our fallback is capital-to-capital distance from World Bank coordinates.
    - Official texts (ECOWAS, African Union and AfCFTA, USTR and the Federal Register, Senegal's Journal officiel) for dates and legal status only. Our fallback is the BCEAO chronology and the WTO databases.
    - Poverty line: we show both the $3.00 line (current World Bank) and the $2.15 line from her guidelines, in separate charts. Is that right, or does she want only one?

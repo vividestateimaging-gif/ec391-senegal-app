@@ -25,10 +25,10 @@ What reviewing means: read your pages, check that they make sense and answer her
 | Round | Sent | Reply by | You approve |
 |---|---|---|---|
 | Packet 1 | Sun Nov 8 | Wed Nov 11 | The plan, the case study topic, your review area |
-| Packet 2 | Fri Nov 20 | Tue Nov 24 | Your pages on the live draft site |
-| Packet 3 | Fri Dec 4 | Mon Dec 7 | Final sign-off |
+| Packet 2 | Mon Nov 30 (planned Fri Nov 20) | Wed Dec 2, 11:59pm | Your pages on the live draft site |
+| Packet 3 | Thu Dec 3 | Fri Dec 4, 11:59pm | Final sign-off |
 
-No reply by the deadline counts as approval. Target submission Tue Dec 8 (deadline Fri Dec 11, 11:59pm).
+No reply by the deadline counts as approval. Target submission Sat Dec 5, fallback Tue Dec 8 (deadline Fri Dec 11, 11:59pm). Dates moved earlier by Cayden on Nov 29.
 
 ---
 

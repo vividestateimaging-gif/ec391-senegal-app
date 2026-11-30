@@ -880,6 +880,11 @@
    "name": "DESTA v2.3 dyadic list of treaties (Sept 2025)",
    "url": "https://www.designoftradeagreements.org/media/filer_public/6a/45/6a454835-eef1-44c4-8af2-5557a9552167/desta_list_of_treaties_02_03_dyads.csv",
    "retrieved": "2026-11-07"
+  },
+  {
+   "name": "DESTA v2.3 list of treaties (Sept 2025), ECOWAS withdrawal entry for Mauritania",
+   "url": "https://www.designoftradeagreements.org/media/filer_public/5e/11/5e11943b-8871-4e8b-bcb2-8188aa83969c/desta_list_of_treaties_02_03.csv",
+   "retrieved": "2026-11-07"
   }
  ],
  "note": "Her Problem Set 1 method plots predicted against observed trade. Our prediction uses partner GDP, distance, the four dummies and the 2024 year effect from the pooled OLS (positive flows, 2003-2024). The problem set swaps GDPs for exporter and importer dummies at this step, which is not possible with one exporter. Squared correlation between predicted and observed log exports in 2024: 0.45. Sample and distance caveats: see the coefficients table.",

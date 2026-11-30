@@ -53,3 +53,30 @@ Context: Part 1 of `reviews/gate2-review.md`. Cayden's note (`inbox/processed/ga
 | D16 | **Two data fixes:** manifest rows for the six `data/clean/gvc_*` files, and "tonnes" not "thousand tonnes" in `t18_case_study_quick_metrics.csv` | F-20261118-6 |
 | D17 | (a) **Name every tied WGI dimension** in section 2 (F-20261118-2). (b) **Keep the Fort and Costa Rica/Intel mentions** on the section 1 and 2 pages. (c) **Leave Guinea-Bissau's suspension off the section 7 page** until Ramondo answers G1.9. (d) **"of these 15" added to the AfCFTA sentence** in the section 7 script (F-20261118-3) | As listed |
 | D18 | Nothing else flagged | None |
+
+
+## Gate 3 (approved by Cayden, Sun Nov 29 2026)
+
+Context: `reviews/gate3-questions.md` (items 1 to 18) and `reviews/gate3-review.md`. Cayden's answers: `inbox/processed/gate3-notes.md`. His "Our take" notes went into `AI-CHECKS.md` the same night. Priority if time is short: items 1 to 3, then 15, then 10 to 12, then the rest. Everything lands before Packet 3 goes out on Thu Dec 3.
+
+| # | Decision | What agents do |
+|---|---|---|
+| G3.1 | **Delete the s9 sentence crediting the BCEAO March 2026 report with the first LNG shipment**, and drop that report from the E12 sources of s1-timeline-events | F-20261129-5 |
+| G3.2 | **E12 keeps ANSD and BCEAO's 2024 report as its sources.** The World Bank June 2024 update is cited only for the expectation, if at all | F-20261129-5 |
+| G3.3 | **Use DESTA's wording for Mauritania:** DESTA's list of treaties records its ECOWAS withdrawal in 2000, so it is not an ECOWAS partner in the 2003 to 2024 sample. No regression change | F-20261129-6 |
+| G3.4 | **D2 widened.** Section 9 may use IMF, World Bank or BCEAO GDP for all its ratios (debt, current account, revenue, fiscal balance, exports, trade balance, net FDI, primary income), footnoted on every chart. The IMF's 2025 net FDI of 3.3% of GDP on home and section 6 is covered too, labelled as the IMF's ratio. Reason: switching to WDI GDP means recomputing sections 9 and 6, and WDI has no 2025 levels | Nothing on the site changes. The s9 line "We reviewed this exception and kept it" is now backed by this row |
+| G3.5 | s9-fiscal-balance says the WEO deficit is **"close to"** the IMF staff figure, not "matching" | F-20261129-5 |
+| G3.6 | **Credit the WTO RTA database** for WAEMU's customs-union date (1 Jan 2000) on s7-integration-stages. Building the bloc dates from `data/clean` instead of `config/peers.json` is skipped for now | F-20261129-9 |
+| G3.7 | Add the nine missing B-READY topic sources to s2-bready-topics | F-20261129-9 |
+| G3.8 | **Map UNCTAD code 736 to SDN** so the Sub-Saharan FDI line includes Sudan for 2003 to 2011 | F-20261129-8 |
+| G3.9 | s6-debt-share-stock **cites Ghana's 2024 value** (its 2025 point is a rescaled copy of 2024) | F-20261129-8 |
+| G3.10 | **Add the year** wherever page text gives a number without one (home, s4, s5) | F-20261129-6 (s5), F-20261129-7 (s4), F-20261129-10 (home) |
+| G3.11 | s9-debt **names the IMF series** (IMF analytical group, not the WEO region) | F-20261129-5 |
+| G3.12 | **All four claim caveats:** home oil and gas wording, s7 7.7 "until ECOWAS settles the terms of its future relationship with them", the s6-rank-exclusions UK row label PDF p.30, and the Methods host list mirrors `SOURCES.md` | F-20261129-10, F-20261129-9, F-20261129-8, F-20261129-11 |
+| G3.13 | **Clearances:** Cayden asks Ramondo at office hours on Tue Dec 1 (A1 was never sent, confirmed by Cayden Nov 29 23:32 in `inbox/processed/ramondo-status.md`. He emails her Mon Nov 30 too, so this is the first time she hears them). **If there is no answer by Wed Dec 2 at 6pm, the fallbacks become final** and every pending-clearance tag, banner and "waiting for the professor" line comes off. If her answer arrives, it is applied as a Ramondo reply instead | F-20261129-12 and F-20261129-13 (from Thu Dec 3) |
+| G3.14 | "Our take" written by Cayden for 14 candidates, copied into `AI-CHECKS.md` Nov 29. The 11 round-4 candidates (`reviews/ai-checks/T5.1-r4.md`, `T5.2-r4.md`, `T5.3-r4.md`) still have no take | None |
+| G3.15 | **Fix the three chart defects:** the RCA heatmap prints the true value (the cap is for colour only), the radar's bottom label is not clipped at laptop width, and each footnote's first sentence shows without a click | F-20261129-7 (heatmap data), F-20261129-11 (app) |
+| G3.16 | **RCA at HS 4** for the top five and the decade shift, keeping the chapter heatmap for peers | F-20261129-7 |
+| G3.17 | **Fold each "A note on the data" block**, and put the case study's watch table right after the verdict | F-20261129-11 (fold), F-20261129-5 (watch table) |
+| G3.18 | **Small fixes:** shorten the seven notes over 1,500 characters (and the two takeaways over 600), one legend entry per country on the FDI charts, drop the confidence-interval sentence from gravity-peer-distance-elasticity | F-20261129-5, -6, -7, -8, -9, -11 |
+| G3.19 | **Schedule moved earlier** (Cayden, Nov 29): Packet 2 out Mon Nov 30 (replies by Wed Dec 2, 11:59pm), office hours Tue Dec 1, T6.3 recheck and Packet 3 Thu Dec 3 (replies by Fri Dec 4, 11:59pm, no reply counts as approval), freeze and submit Sat Dec 5, fallback Tue Dec 8, deadline Fri Dec 11, 11:59pm | Queue dates updated |

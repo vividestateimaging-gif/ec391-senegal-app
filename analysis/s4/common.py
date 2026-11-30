@@ -552,6 +552,10 @@ def rca_round(x) -> float | None:
     return float(round(x, 2))
 
 
+NOTE_MAX_CHARS = 1500  # Gate 3 (G3.18): no chart note over 1,500 characters
+TAKEAWAY_MAX_CHARS = 600  # and no takeaway over 600
+
+
 def write_chart(chart: dict) -> pathlib.Path:
     required = ["id", "section", "title", "type", "units", "data", "sources", "note", "takeaway", "rubric_rows", "script"]
     for k in required:
@@ -569,6 +573,9 @@ def write_chart(chart: dict) -> pathlib.Path:
         txt = chart[k]
         if "—" in txt or ";" in txt:
             raise ValueError(f"chart {chart['id']} {k} contains an em dash or semicolon")
+    for k, limit in (("note", NOTE_MAX_CHARS), ("takeaway", TAKEAWAY_MAX_CHARS)):
+        if len(chart[k]) > limit:
+            raise ValueError(f"chart {chart['id']} {k} is {len(chart[k])} characters, over the {limit} limit")
     path = CHARTS / f"{chart['id']}.json"
     path.write_text(json.dumps(chart, indent=2, ensure_ascii=False, allow_nan=False) + "\n", encoding="utf-8")
     return path

@@ -319,8 +319,7 @@
    "phase": "5. Oil, gas and a debt reckoning",
    "sources": [
     "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (posted Sep 2026)",
-    "BCEAO, Rapport sur la politique monetaire dans l'UMOA, Mars 2026",
-    "World Bank, Senegal Economic Update, June 2024",
+    "ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), May 2026",
     "World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)"
    ]
   }
@@ -444,14 +443,9 @@
    "retrieved": "2026-11-07"
   },
   {
-   "name": "BCEAO, Rapport sur la politique monetaire dans l'UMOA, Mars 2026",
-   "url": "https://www.bceao.int/sites/default/files/2026-03/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-DE-MARS-2026.pdf",
-   "retrieved": "2026-11-07"
-  },
-  {
-   "name": "World Bank, Senegal Economic Update, June 2024",
-   "url": "https://documents.worldbank.org/curated/en/099061024131035071/pdf/P500482184b7e40001a04f1cd9ea436625f.pdf",
-   "retrieved": "2026-11-07"
+   "name": "ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), May 2026",
+   "url": "https://www.ansd.sn/sites/default/files/2026-07/BMSCE_MAI_2026.pdf",
+   "retrieved": "2026-11-09"
   }
  ],
  "note": "Real GDP per person in constant 2015 US dollars (WDI NY.GDP.PCAP.KD), Senegal, 1960 to 2025. The 1960 level was 1,151 dollars and the 2025 level 1,582. The low point was 935 dollars in 1994, 19% below 1960. Income first passed the 1960 level again in 2010, fell back below it in 2011 and 2013, and has stayed above it since 2014. Event markers: 11 dated events (7 core, 4 optional) from t16_timeline_events.csv, each backed by a quote that the profile data script (scripts/t16_profile_data.py) checked against the saved source file. The table s1-timeline-events lists them with their sources. The 2025 value comes from the WDI release of October 2026 and may be revised.",

@@ -214,6 +214,24 @@ def mpo_values(variable: str, edition: str = "2026-04") -> tuple[dict[int, float
             {int(y): str(f) for y, f in zip(d["year"], d["year_flag"])})
 
 
+def flag_spans(flags: dict) -> str:
+    """Year flags as short spans for a note: {2023: 'actual', 2024: 'actual', 2025: 'estimate', 2026: 'forecast',
+    2027: 'forecast'} gives '2023 to 2024 actual, 2025 estimate, 2026 to 2027 forecast'. Consecutive years with the
+    same flag share one span. Nothing is dropped, so a reader still learns the status of every year."""
+    fl = {int(y): str(v) for y, v in flags.items()}
+    years = sorted(fl)
+    parts = []
+    i = 0
+    while i < len(years):
+        j = i
+        while j + 1 < len(years) and years[j + 1] == years[j] + 1 and fl[years[j + 1]] == fl[years[i]]:
+            j += 1
+        span = str(years[i]) if i == j else f"{years[i]} to {years[j]}"
+        parts.append(f"{span} {fl[years[i]]}")
+        i = j + 1
+    return ", ".join(parts)
+
+
 def ansd() -> pd.DataFrame:
     return load("ansd_bmsce_monthly.csv")
 

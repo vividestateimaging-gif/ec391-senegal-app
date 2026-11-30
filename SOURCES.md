@@ -31,7 +31,7 @@ Agents may only pull from the **Approved** list. Anything else goes under **Need
 | fDi Markets | fdimarkets.com | Greenfield (paywalled, likely skip) |
 | Local / national sources | ANSD (Senegal statistics office), BCEAO (central bank of WAEMU) | Recent GDP, trade, FDI not yet in WB/IMF |
 
-## Needs clearance (asked Ramondo Nov 8, use the fallback until she replies)
+## Needs clearance (not yet asked. Cayden emails Ramondo Mon Nov 30 and asks at office hours Tue Dec 1. Use the fallback until she replies, and if no answer by Wed Dec 2, 6pm, the fallbacks become final per G3.13)
 
 | Source | Why we want it | Fallback until cleared |
 |---|---|---|

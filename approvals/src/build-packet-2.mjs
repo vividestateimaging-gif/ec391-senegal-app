@@ -33,8 +33,9 @@ const SITE = 'https://ec391-senegal-app.vercel.app' // top of README.md
 const SITE_SHORT = 'ec391-senegal-app.vercel.app'
 const REPLY_BY = 'Wed Dec 2, 11:59pm'
 const REPLY_BY_DAY = 'Wed Dec 2'
-const P3_SEND = 'Fri Dec 4'
-const P3_REPLY = 'Mon Dec 7'
+// Packet 3 moved earlier by Cayden on Nov 29 (inbox/processed/schedule-earlier.md).
+const P3_SEND = 'Thu Dec 3'
+const P3_REPLY = 'Fri Dec 4'
 const DEADLINE = 'Fri Dec 11'
 const CHART_COUNT = fs.readdirSync(path.join(ROOT, 'charts')).filter((f) => f.endsWith('.json')).length
 

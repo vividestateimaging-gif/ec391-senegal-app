@@ -68,21 +68,22 @@ def main() -> None:
     bceao_g24 = float(c.case_fact("real_gdp_growth_2024")["value"])
     wb_all, _ = c.mpo_values("real_gdp_growth_pct")
     wb_g24 = wb_all.get(c.OIL_YEAR)
-    disagree_24 = (f" Sources differ on {c.OIL_YEAR}: the IMF gives {f(tot[c.OIL_YEAR])}%, BCEAO {f(bceao_g24)}%"
-                   + (f" and the World Bank's Macro Poverty Outlook {f(wb_g24)}%" if wb_g24 is not None else "") + ".")
+    disagree_24 = (f" Sources differ on {c.OIL_YEAR}: IMF {f(tot[c.OIL_YEAR])}%, BCEAO {f(bceao_g24)}%"
+                   + (f", World Bank Macro Poverty Outlook {f(wb_g24)}%" if wb_g24 is not None else "") + ".")
 
-    note = (f"Real GDP growth (IMF World Economic Outlook, October 2026) and real non-oil GDP growth (IMF Africa Regional Economic "
-            f"Outlook, October 2026) for Senegal, percent a year. The dotted World Bank line is the April 2026 Macro Poverty Outlook "
-            f"({', '.join(f'{y} {wb_flag[y]}' for y in wb_years)}), used because the IMF publishes no Senegal projections past {L}. "
+    # Kept under 1,500 characters (Gate 3, G3.18) with every figure, rank and quote intact.
+    note = (f"Real GDP growth (IMF World Economic Outlook) and real non-oil GDP growth (IMF Africa Regional Economic Outlook), both "
+            f"October 2026 editions, Senegal, percent a year. The dotted World Bank line is the April 2026 Macro Poverty Outlook "
+            f"({c.flag_spans({y: wb_flag[y] for y in wb_years})}), used because the IMF publishes no Senegal projections past {L}. "
             f"Headline growth was {f(tot[c.OIL_YEAR])}% in {c.OIL_YEAR} and {f(tot[L])}% in {L}, non-oil growth {f(non[c.OIL_YEAR])}% and "
             f"{f(non[L])}%, so oil added roughly {f(gap[c.OIL_YEAR])} and {f(gap[L])} points.{disagree_24} Non-oil growth averaged {f(mean(non, PRE_WINDOW))}% "
             f"over {PRE_WINDOW[0]}-{PRE_WINDOW[-1]}. Senegal's {L} headline growth ranks {c.rank_text(rk_g)} (1 = fastest), and its non-oil "
             f"growth ranks {c.of(rk_no['regional'], rk_no['regional_n'])} among Sub-Saharan economies in the IMF Africa file (no global "
-            f"non-oil series exists). Section 2 ranks the same {L} growth at {wdi_text} on World Bank WDI data, so the two pages give "
-            f"different ranks for the same growth rate, because the IMF file has a {L} value for {rk_g['global_n']} economies and the WDI "
-            f"file for {wdi['global_n']}. The non-oil slowdown coincides with the hidden-debt crisis, arrears and fiscal tightening, so it cannot "
-            f"be attributed to Dutch disease. The IMF's September 2026 statement adds: '{q1['quote']}'. "
-            f"The World Bank expects growth of {f(wb_g[wb_years[1]])}% in {wb_years[1]} '{wbq['quote']}'.")
+            f"non-oil series exists). Section 2 ranks the same {L} growth at {wdi_text} on World Bank WDI data: the IMF file has a {L} "
+            f"value for {rk_g['global_n']} economies and the WDI file for {wdi['global_n']}, so the ranks differ. The non-oil slowdown "
+            f"coincides with the hidden-debt crisis, arrears and fiscal tightening, so it cannot be attributed to Dutch disease. The IMF's "
+            f"September 2026 statement adds: '{q1['quote']}'. The World Bank expects growth of {f(wb_g[wb_years[1]])}% in {wb_years[1]} "
+            f"'{wbq['quote']}'.")
     take = (f"Headline growth of {f(tot[L])}% in {L} ranks {c.rank_text(rk_g)} on the IMF file (section 2 gives "
             f"{c.of(wdi['global'], wdi['global_n'])} and {c.of(wdi['regional'], wdi['regional_n'])} on World Bank WDI data), but it is an "
             f"oil number: growth outside hydrocarbons slowed to {f(non[c.OIL_YEAR])}% in {c.OIL_YEAR} and {f(non[L])}% in {L}, from an "

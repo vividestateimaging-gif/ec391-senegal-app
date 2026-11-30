@@ -50,6 +50,16 @@ LABOUR_NAME = re.compile(r"^(.+) \(LPI (\d{4}) rank (\d+) of (\d+)\)$")
 LPI_SCORE_CODE = "LP.LPI.OVRL.XQ"
 LPI_RANK_CODE = "LP.LPI.OVRL.RK"
 
+# s4-rca-heatmap true-value check (Gate 3: the cells print the true RCA, the colour scale is capped)
+HEATMAP_CHART = "s4-rca-heatmap"
+HEATMAP_ROW = re.compile(r"^HS (\d{2}) ")
+
+# HS 4 tables (Gate 3: the top five and the decade shift one level below the chapter)
+HS4_TOP5_CHART = "s4-top5-rca-hs4"
+HS4_SHIFT_CHART = "s4-rca-shift-hs4"
+HS4_CELL = re.compile(r"^HS (\d{4}) (.+)$")
+RANK_OF = re.compile(r"^(\d+) of (\d+)$")
+
 problems = []
 infos = []
 ids = []
@@ -201,10 +211,12 @@ def fuel_share_problems(chart, results):
     return probs, notes
 
 
-def heading_name_problems(chart):
-    """Names in s4-chapter-detail must equal section 3's for the same heading (fix F-20261126-12). Returns (problems, infos).
+def heading_name_problems(chart, cid=DETAIL_CHART, col_prefix="Leading 4-digit heading"):
+    """Heading names in a section 4 table must equal section 3's for the same heading (fix F-20261126-12). Returns (problems, infos).
 
-    Every "Leading 4-digit heading" cell reads "HS <code> <name>". The name must be the official HS 2002 heading name
+    `cid` names the chart in messages and `col_prefix` the column whose cells carry the headings ("Leading 4-digit
+    heading" in s4-chapter-detail, "HS 4 heading" in the two HS 4 tables).
+    Every such cell reads "HS <code> <name>". The name must be the official HS 2002 heading name
     from data/clean/hs_names.csv shortened by analysis/s3/common.py short_heading_name, which is also what the s3 product
     tables print in their "Product" column, so the two are compared directly: where s3-top-exports or s3-top-imports has
     a row for the same code, the names must be identical. A code that no s3 table lists is checked against the clean
@@ -215,12 +227,12 @@ def heading_name_problems(chart):
     """
     probs, notes = [], []
     cols = chart.get("data", {}).get("columns", [])
-    idx = next((i for i, c in enumerate(cols) if c.startswith("Leading 4-digit heading")), None)
+    idx = next((i for i, c in enumerate(cols) if c.startswith(col_prefix)), None)
     if idx is None:
-        return [f"{DETAIL_CHART}: no 'Leading 4-digit heading' column"], notes
+        return [f"{cid}: no '{col_prefix}' column"], notes
     s3_names = {}
-    for cid in S3_PRODUCT_TABLES:
-        path = os.path.join(ROOT, "charts", f"{cid}.json")
+    for s3_id in S3_PRODUCT_TABLES:
+        path = os.path.join(ROOT, "charts", f"{s3_id}.json")
         if not os.path.exists(path):
             continue
         with open(path, encoding="utf-8") as f:
@@ -229,37 +241,255 @@ def heading_name_problems(chart):
         code_i = next((i for i, c in enumerate(c3_cols) if c == "HS4 code"), None)
         name_i = next((i for i, c in enumerate(c3_cols) if c.startswith("Product")), None)
         if code_i is None or name_i is None:
-            probs.append(f"{DETAIL_CHART}: {cid} has no 'HS4 code' or 'Product' column to compare names with")
+            probs.append(f"{cid}: {s3_id} has no 'HS4 code' or 'Product' column to compare names with")
             continue
         for r in c3.get("data", {}).get("rows", []):
-            s3_names.setdefault(str(r[code_i]), (cid, str(r[name_i])))
+            s3_names.setdefault(str(r[code_i]), (s3_id, str(r[name_i])))
     official = {}
     with open(os.path.join(ROOT, "data", "clean", "hs_names.csv"), newline="", encoding="utf-8") as f:
         for row in csv.DictReader(f):
             if row["level"] == "4":
                 official[row["code"]] = row["name"]
     if not any("UN Comtrade HS 2002 classification" in (s.get("name") or "") for s in chart.get("sources", [])):
-        probs.append(f"{DETAIL_CHART}: sources do not cite the UN Comtrade HS 2002 classification list the heading names come from")
+        probs.append(f"{cid}: sources do not cite the UN Comtrade HS 2002 classification list the heading names come from")
     n_shared = 0
     for r in chart.get("data", {}).get("rows", []):
         m = HEADING_CELL.match(str(r[idx]))
         if not m:
-            probs.append(f"{DETAIL_CHART}: heading cell {r[idx]!r} is not 'HS <code> <name>'")
+            probs.append(f"{cid}: heading cell {r[idx]!r} is not 'HS <code> <name>'")
             continue
         code, name = m.group(1), m.group(2)
         if code not in official:
-            probs.append(f"{DETAIL_CHART}: HS {code} is not a heading in data/clean/hs_names.csv")
+            probs.append(f"{cid}: HS {code} is not a heading in data/clean/hs_names.csv")
             continue
         if code in s3_names:
             n_shared += 1
-            cid, s3_name = s3_names[code]
+            s3_id, s3_name = s3_names[code]
             if name != s3_name:
-                probs.append(f"{DETAIL_CHART}: HS {code} is named {name!r} here but {s3_name!r} in {cid}")
+                probs.append(f"{cid}: HS {code} is named {name!r} here but {s3_name!r} in {s3_id}")
         parts = [p.strip() for p in official[code].split(";") if p.strip()]
         first_words = {p.split()[0].strip(",;:.()").lower() for p in parts}
         if not any(name.lower().startswith(w) for w in first_words):
-            probs.append(f"{DETAIL_CHART}: HS {code} name {name!r} does not start like any part of the official name {official[code]!r}")
-    notes.append(f"{DETAIL_CHART}: {n_shared} of {len(chart.get('data', {}).get('rows', []))} lead headings also appear in the s3 product tables with the same name, the rest match the official names in data/clean/hs_names.csv")
+            probs.append(f"{cid}: HS {code} name {name!r} does not start like any part of the official name {official[code]!r}")
+    notes.append(f"{cid}: {n_shared} of {len(chart.get('data', {}).get('rows', []))} headings also appear in the s3 product tables with the same name, the rest match the official names in data/clean/hs_names.csv")
+    return probs, notes
+
+
+def rca_rounded(v):
+    """common.rca_round written out (no code shared): 2 decimals, 3 significant digits below 0.1."""
+    v = float(v)
+    return float(f"{v:.3g}") if abs(v) < 0.1 else float(round(v, 2))
+
+
+def direction_of(r_old, r_new):
+    """The direction rule of both shift tables, written out (no code shared with rca.py or rca_hs4.py)."""
+    if r_old < 1 <= r_new:
+        return "New advantage"
+    if r_old >= 1 > r_new:
+        return "Advantage lost"
+    if r_new >= 1.25 * r_old:
+        return "Rising"
+    if r_new <= 0.8 * r_old:
+        return "Falling"
+    return "Stable"
+
+
+def heatmap_problems(chart):
+    """Second-way check of s4-rca-heatmap: the cells print the true RCA, the colour is capped. Returns (problems, infos).
+
+    data.text and data.text_frames must hold the true RCA of every cell, re-derived here from
+    data/clean/trade_world_hs2.parquet (country share of the chapter over the world row's share) with no code shared
+    with rca.py and rounded with the same rule written out. data.z and data.frames must be those values capped at
+    data.z_cap, cell by cell. The opening z and text must be one of the frames, and the note must no longer say that a
+    cell showing the cap means the cap or more.
+    """
+    probs, notes = [], []
+    try:
+        import pandas as pd
+    except ImportError:
+        return [f"{HEATMAP_CHART}: pandas is not available, so the true-value check did not run (use .venv/bin/python)"], notes
+    d = chart.get("data", {})
+    x, y, z, frames = d.get("x", []), d.get("y", []), d.get("z"), d.get("frames", {}) or {}
+    text, text_frames, cap = d.get("text"), d.get("text_frames"), d.get("z_cap")
+    if text is None or text_frames is None or isinstance(cap, bool) or not isinstance(cap, (int, float)):
+        return [f"{HEATMAP_CHART}: data.text, data.text_frames or a numeric data.z_cap is missing, so the cells cannot print the true RCA"], notes
+    if sorted(text_frames) != sorted(frames):
+        probs.append(f"{HEATMAP_CHART}: text_frames keys {sorted(text_frames)} differ from frames keys {sorted(frames)}")
+    opening = [k for k in frames if frames[k] == z and text_frames.get(k) == text]
+    if len(opening) != 1:
+        probs.append(f"{HEATMAP_CHART}: the opening z and text are not one and the same frame ({opening})")
+    else:
+        notes.append(f"{HEATMAP_CHART}: opens on {opening[0]}, colour capped at {cap}")
+    # (a) z is text capped at z_cap, cell by cell
+    for key in sorted(frames):
+        zz, tt = frames[key], text_frames.get(key)
+        if tt is None or len(tt) != len(zz) or any(len(a) != len(b) for a, b in zip(tt, zz)):
+            probs.append(f"{HEATMAP_CHART}: text_frames[{key}] shape differs from frames[{key}]")
+            continue
+        for i, (zr, tr) in enumerate(zip(zz, tt)):
+            for j, (zv, tv) in enumerate(zip(zr, tr)):
+                exp = cap if tv >= cap else tv
+                if zv != exp:
+                    probs.append(f"{HEATMAP_CHART}: {key} {y[i]!r} x {x[j]!r}: z {zv!r} is not text {tv!r} capped at {cap}")
+    # (b) every true value re-derived from data/clean
+    with open(os.path.join(ROOT, "config", "peers.json"), encoding="utf-8") as f:
+        peers = json.load(f)
+    iso_by_name = {v["name"]: c for c, v in peers["countries"].items()}
+    codes = [iso_by_name.get(n) for n in x]
+    if None in codes:
+        return probs + [f"{HEATMAP_CHART}: a column name is not a country in config/peers.json: {x}"], notes
+    chapters = []
+    for lab in y:
+        m = HEATMAP_ROW.match(str(lab))
+        if not m:
+            return probs + [f"{HEATMAP_CHART}: row label {lab!r} does not start with 'HS <chapter> '"], notes
+        chapters.append(m.group(1))
+    h2 = pd.read_parquet(os.path.join(ROOT, "data", "clean", "trade_world_hs2.parquet"))
+    h2 = h2[h2["year"] >= START_YEAR].copy()
+    h2["hs2"] = h2["hs2"].astype(str).str.zfill(2)
+    n_cells = 0
+    for key in sorted(text_frames):
+        yr = int(key)
+        w = h2[h2["is_world_total"] & (h2["year"] == yr)].groupby("hs2")["export_value_kusd"].sum()
+        w_tot = float(w.sum())
+        for j, code in enumerate(codes):
+            cc = h2[(~h2["is_world_total"]) & (h2["exporter_iso3"] == code) & (h2["year"] == yr)].groupby("hs2")["export_value_kusd"].sum()
+            c_tot = float(cc.sum())
+            for i, hs2 in enumerate(chapters):
+                n_cells += 1
+                wk = float(w.get(hs2, 0.0))
+                v = 0.0 if (c_tot == 0 or wk == 0) else (float(cc.get(hs2, 0.0)) / c_tot) / (wk / w_tot)
+                e = rca_rounded(v)
+                got = text_frames[key][i][j]
+                if got != e:
+                    probs.append(f"{HEATMAP_CHART}: {key} {y[i]!r} x {x[j]!r} prints {got!r}, re-derived from data/clean {e!r}")
+    # (c) the note must not call the cap the value
+    note = chart.get("note", "") or ""
+    if re.search(r"means? \d+ or more", note):
+        probs.append(f"{HEATMAP_CHART}: the note still says a cell showing the cap means the cap or more")
+    n_capped = sum(1 for key in text_frames for r in text_frames[key] for v in r if v >= cap)
+    notes.append(f"{HEATMAP_CHART}: {n_cells} cells re-derived from data/clean across {len(text_frames)} frames, {n_capped} of them at or above the colour cap {cap}")
+    return probs, notes
+
+
+def hs4_problems(top5, shift, results):
+    """Second-way check of the two HS 4 tables. Returns (problems, infos).
+
+    Every RCA, share, rank and direction, and the row selection of both tables, are re-derived from
+    data/clean/trade_world_hs4.parquet alone (an exporter's share of the heading over the world row's share), with no
+    code shared with rca_hs4.py. The top five must be the five highest RCAs among headings of at least the floor share
+    stated in results/rca_hs4.json, every heading above the fifth row on RCA alone but under the floor must be named in
+    the note, and the shift table must hold exactly the headings above 1 in one of its three years that reached its
+    floor in one of them, sorted by the reference year's RCA, with the note's counts matching.
+    """
+    probs, notes = [], []
+    try:
+        import pandas as pd
+    except ImportError:
+        return [f"{HS4_TOP5_CHART}: pandas is not available, so the HS 4 number check did not run (use .venv/bin/python)"], notes
+    yrs = results["years"]
+    yl, yc, yd, ydc = int(yrs["latest"]), int(yrs["latest_complete"]), int(yrs["decade_ago"]), int(yrs["decade_ago_complete"])
+    h4 = pd.read_parquet(os.path.join(ROOT, "data", "clean", "trade_world_hs4.parquet"))
+    h4 = h4[h4["year"] >= START_YEAR].copy()
+    h4["hs4"] = h4["hs4"].astype(str).str.zfill(4)
+    world = h4[h4["is_world_total"]]
+    ctry = h4[~h4["is_world_total"]]
+
+    def table(year):
+        w = world[world["year"] == year].groupby("hs4")["export_value_kusd"].sum()
+        w_tot = float(w.sum())
+        c = ctry[ctry["year"] == year].groupby(["exporter_iso3", "hs4"])["export_value_kusd"].sum().reset_index()
+        tot = c.groupby("exporter_iso3")["export_value_kusd"].transform("sum")
+        c["share"] = c["export_value_kusd"] / tot
+        c["rca"] = c["share"] / (c["hs4"].map(w) / w_tot)
+        return c
+
+    tabs = {y: table(y) for y in {yl, yc, yd, ydc}}
+    sen = {y: t[t["exporter_iso3"] == "SEN"].set_index("hs4") for y, t in tabs.items()}
+    exporters = sorted(set(tabs[yl]["exporter_iso3"]))
+
+    def share1(v):
+        return float(round(100 * float(v), 1))
+
+    # ---- top five
+    rows = top5.get("data", {}).get("rows", [])
+    floor = float(results["min_share_top5_pct"]) / 100
+    s = sen[yl].sort_values("rca", ascending=False)
+    expected = list(s[s["share"] >= floor].head(5).index)
+    got = []
+    for r in rows:
+        m = HS4_CELL.match(str(r[1]))
+        if not m:
+            probs.append(f"{HS4_TOP5_CHART}: heading cell {r[1]!r} is not 'HS <code> <name>'")
+            continue
+        got.append(m.group(1))
+    if got != expected:
+        probs.append(f"{HS4_TOP5_CHART}: rows are {got}, the five highest RCAs among headings of at least {100 * floor:g}% of exports are {expected}")
+    for r, code in zip(rows, got):
+        e = [rca_rounded(s.loc[code, "rca"]), rca_rounded(sen[yc]["rca"].get(code, 0.0)), rca_rounded(sen[yd]["rca"].get(code, 0.0)), share1(s.loc[code, "share"])]
+        if [r[3], r[4], r[5], r[6]] != e:
+            probs.append(f"{HS4_TOP5_CHART}: HS {code} values {[r[3], r[4], r[5], r[6]]} differ from re-derived {e}")
+        if not str(r[2]).startswith(f"HS {code[:2]} "):
+            probs.append(f"{HS4_TOP5_CHART}: HS {code} chapter cell {r[2]!r} is not its chapter {code[:2]}")
+        vals = tabs[yl][tabs[yl]["hs4"] == code].set_index("exporter_iso3")["rca"].reindex(exporters).fillna(0.0)
+        rk = int(vals.rank(ascending=False, method="min")["SEN"])
+        m = RANK_OF.match(str(r[7]))
+        if not m or (int(m.group(1)), int(m.group(2))) != (rk, len(exporters)):
+            probs.append(f"{HS4_TOP5_CHART}: HS {code} rank {r[7]!r}, re-derived {rk} of {len(exporters)}")
+    note = top5.get("note", "") or ""
+    skipped = []
+    if expected:
+        cut = list(s.index).index(expected[-1])
+        skipped = [k for k in s.index[:cut] if float(s.loc[k, "share"]) < floor]
+        for k in skipped:
+            if f"HS {k} " not in note:
+                probs.append(f"{HS4_TOP5_CHART}: HS {k} ranks above the five on RCA alone but under the floor and the note does not name it")
+        five_share = f"{100 * float(s.loc[expected, 'share'].sum()):.1f}%"
+        if five_share not in note:
+            probs.append(f"{HS4_TOP5_CHART}: the note does not give the five headings' share {five_share}")
+        if f"the {len(exporters)} " not in note:
+            probs.append(f"{HS4_TOP5_CHART}: the note does not say the ranks are among {len(exporters)} economies")
+    notes.append(f"{HS4_TOP5_CHART}: {len(rows)} rows re-derived from data/clean, ranks among {len(exporters)} exporters, {len(skipped)} heading(s) above the five on RCA alone but under the floor, named in the note")
+
+    # ---- shift table
+    rows_s = shift.get("data", {}).get("rows", [])
+    floor_s = float(results["min_share_shift_pct"]) / 100
+    cands = sorted({k for y in (ydc, yc, yl) for k in sen[y].index[sen[y]["rca"] > 1]})
+    keep = [k for k in cands if max(float(sen[y]["share"].get(k, 0.0)) for y in (ydc, yc, yl)) >= floor_s]
+    exp_order = sorted(keep, key=lambda k: -(rca_rounded(sen[yc]["rca"].get(k, 0.0)) or 0))
+    got_s = []
+    for r in rows_s:
+        m = HS4_CELL.match(str(r[0]))
+        if not m:
+            probs.append(f"{HS4_SHIFT_CHART}: heading cell {r[0]!r} is not 'HS <code> <name>'")
+            continue
+        got_s.append(m.group(1))
+    if got_s != exp_order:
+        probs.append(f"{HS4_SHIFT_CHART}: rows {got_s} are not the headings above 1 in {ydc}, {yc} or {yl} that reached {100 * floor_s:g}% of exports, sorted by {yc} RCA: {exp_order}")
+    for r, k in zip(rows_s, got_s):
+        a, b, c = (float(sen[y]["rca"].get(k, 0.0)) for y in (ydc, yc, yl))
+        e = [rca_rounded(a), rca_rounded(b), rca_rounded(c), share1(sen[yc]["share"].get(k, 0.0)), direction_of(a, b)]
+        if [r[2], r[3], r[4], r[5], r[6]] != e:
+            probs.append(f"{HS4_SHIFT_CHART}: HS {k} values {[r[2], r[3], r[4], r[5], r[6]]} differ from re-derived {e}")
+        if not str(r[1]).startswith(f"HS {k[:2]} "):
+            probs.append(f"{HS4_SHIFT_CHART}: HS {k} chapter cell {r[1]!r} is not its chapter {k[:2]}")
+    note_s = shift.get("note", "") or ""
+    counts = {y: (int((sen[y]["rca"] > 1).sum()), int(round(100 * float(sen[y].loc[sen[y]["rca"] > 1, "share"].sum())))) for y in (ydc, yc, yl)}
+    m = re.search(r"had (\d+) headings above 1 in (\d{4}), (\d+) in (\d{4}) and (\d+) in (\d{4}), covering (\d+)%, (\d+)% and (\d+)%", note_s)
+    if not m:
+        probs.append(f"{HS4_SHIFT_CHART}: the note does not state the counts of headings above 1 and their export shares")
+    else:
+        got_counts = {
+            int(m.group(2)): (int(m.group(1)), int(m.group(7))),
+            int(m.group(4)): (int(m.group(3)), int(m.group(8))),
+            int(m.group(6)): (int(m.group(5)), int(m.group(9))),
+        }
+        if got_counts != counts:
+            probs.append(f"{HS4_SHIFT_CHART}: note counts {got_counts} differ from re-derived {counts}")
+    m = re.search(r"\((\d+) smaller headings left out\)", note_s)
+    if not m or int(m.group(1)) != len(cands) - len(keep):
+        probs.append(f"{HS4_SHIFT_CHART}: the note's count of smaller headings left out is not {len(cands) - len(keep)}")
+    notes.append(f"{HS4_SHIFT_CHART}: {len(rows_s)} rows re-derived from data/clean, {len(cands) - len(keep)} headings under the floor left out, counts in the note checked")
     return probs, notes
 
 
@@ -520,6 +750,44 @@ def main():
             info(msg)
         print(f"{LABOUR_CHART} number check:", "passed" if not lp else f"{len(lp)} problem(s)")
 
+    # s4-rca-heatmap true-value check: every printed cell re-derived from data/clean, colour capped only
+    heat_path = os.path.join(ROOT, "charts", f"{HEATMAP_CHART}.json")
+    if not os.path.exists(heat_path):
+        flag(f"{HEATMAP_CHART}: chart file is missing, true-value check did not run")
+    else:
+        with open(heat_path, encoding="utf-8") as f:
+            heat_chart = json.load(f)
+        hp, hi = heatmap_problems(heat_chart)
+        for msg in hp:
+            flag(msg)
+        for msg in hi:
+            info(msg)
+        print(f"{HEATMAP_CHART} true-value check:", "passed" if not hp else f"{len(hp)} problem(s)")
+
+    # HS 4 tables: numbers re-derived from data/clean, heading names equal section 3's
+    top5_path = os.path.join(ROOT, "charts", f"{HS4_TOP5_CHART}.json")
+    shift_path = os.path.join(ROOT, "charts", f"{HS4_SHIFT_CHART}.json")
+    hs4_results = os.path.join(ROOT, "analysis", "s4", "results", "rca_hs4.json")
+    if not (os.path.exists(top5_path) and os.path.exists(shift_path) and os.path.exists(hs4_results)):
+        flag(f"{HS4_TOP5_CHART}: a chart file or analysis/s4/results/rca_hs4.json is missing, HS 4 check did not run")
+    else:
+        with open(top5_path, encoding="utf-8") as f:
+            top5_chart = json.load(f)
+        with open(shift_path, encoding="utf-8") as f:
+            shift_chart = json.load(f)
+        with open(hs4_results, encoding="utf-8") as f:
+            hs4_res = json.load(f)
+        xp, xi = hs4_problems(top5_chart, shift_chart, hs4_res)
+        for cid, ch in ((HS4_TOP5_CHART, top5_chart), (HS4_SHIFT_CHART, shift_chart)):
+            np_, ni = heading_name_problems(ch, cid=cid, col_prefix="HS 4 heading")
+            xp += np_
+            xi += ni
+        for msg in xp:
+            flag(msg)
+        for msg in xi:
+            info(msg)
+        print("HS 4 tables number and name check:", "passed" if not xp else f"{len(xp)} problem(s)")
+
     print("=" * 78)
     if infos:
         print("INFO (%d):" % len(infos))
@@ -530,7 +798,7 @@ def main():
         for p in problems:
             print(" -", p)
         return 1
-    print("All structural checks passed for", len(ids), "chart files, and the s4-fuel-share and s4-labour-rca-lpi number checks and the s4-chapter-detail heading name check passed.")
+    print("All structural checks passed for", len(ids), "chart files, and the s4-fuel-share, s4-labour-rca-lpi, s4-rca-heatmap and HS 4 table number checks and the heading name checks passed.")
     return 0
 
 

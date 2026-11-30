@@ -36,14 +36,16 @@ RAW = ROOT / "data" / "raw"
 CLEAN = ROOT / "data" / "clean"
 RETRIEVED = "2026-11-07"
 # Sources downloaded after the T1.6 pull, with their own date (also in data/MANIFEST.csv). A timeline event that
-# uses one carries the latest download date among its sources in its `retrieved` column. Only E04 does.
-SOURCE_RETRIEVED = {"IMF-PR0478": "2026-11-25"}
+# uses one carries the latest download date among its sources in its `retrieved` column. E04 (IMF press release)
+# and E12 (ANSD bulletin) do.
+SOURCE_RETRIEVED = {"IMF-PR0478": "2026-11-25", "ANSD-BMSCE2605": "2026-11-09"}
 
 WB = RAW / "worldbank" / "T1.6"
 WDI = RAW / "wdi" / "T1.6"
 WTO = RAW / "wto" / "T1.6"
 BCEAO = RAW / "bceao" / "T1.6"
 UNCTAD = RAW / "unctad" / "T1.6"
+ANSD = RAW / "ansd"
 
 WDI_SERIES = {
     "SP.POP.TOTL": "population",
@@ -361,6 +363,14 @@ SRC = {
     "BCEAO-BDP24": ("BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (posted Sep 2026)",
                     "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
                     BCEAO / "bceao_bdp_peg_senegal_2024.pdf"),
+    # Added 2026-11-30 (fix F-20261129-5, decisions G3.1 and G3.2). ANSD's May 2026 bulletin prints May 2025 as the
+    # comparison month of Tableau 11 (exports by grouped product, million FCFA, PDF page 13), where the LNG line
+    # "GAZ NATUREL LIQUEFIE" reads 9 004. That is the first month with a positive LNG value in any bulletin
+    # (data/clean/ansd_bmsce_monthly.csv, series exports_lng), and it is E12's evidence for the first LNG exports in
+    # 2025. It replaces the BCEAO March 2026 monetary policy report in E12 (the report stays in SRC for brief claim C58).
+    "ANSD-BMSCE2605": ("ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), May 2026 (Tableau 11, PDF page 13: LNG exports of May 2025)",
+                       "https://www.ansd.sn/sites/default/files/2026-07/BMSCE_MAI_2026.pdf",
+                       ANSD / "bmsce_2026_05.pdf"),
     "IMF-PR25282": ("IMF Press Release No. 25/282, 26 Aug 2025 (raw file downloaded by T1.8)",
                     "https://www.imf.org/en/news/articles/2025/08/26/pr25282-senegal-imf-staff-concludes-visit",
                     RAW / "imf" / "press" / "pr25282_2025-08-26_staff-visit-senegal.html"),
@@ -452,12 +462,14 @@ EVENTS = [
      "Real GDP growth falls to 1.3% in 2020 as the COVID-19 pandemic hits.",
      [("WB-MPO2404", "as seen during the COVID-19 pandemic")],
      [("NY.GDP.MKTP.KD.ZG", 2020, 1.3)], []),
+    # E12's evidence for the 2025 LNG exports is ANSD's export line (fix F-20261129-5). The BCEAO March 2026 monetary
+    # policy report was dropped from E12 by decision G3.1 and the World Bank's June 2024 expectation ("poised to
+    # commence production in 2025") by G3.2, which allows citing it "if at all". Both quotes stay in BRIEF_CLAIMS.
     ("E12", "optional", "2025", "year", 2025, "First LNG exports (2025)",
      "The first well of the offshore GTA gas field opens on 31 December 2024 and Senegal ships its first liquefied natural gas in 2025. GTA straddles the sea border with Mauritania.",
      [("BCEAO-BDP24", "l'ouverture du premier puits de Grand Tortue Ahmeyim (GTA, 31 décembre)"),
-      ("BCEAO-RPM2603", "démarrage des expéditions de gaz naturel liquéfié au Sénégal"),
-      ("BCEAO-RPM2603", "Sur l'année 2025, le déficit du compte courant"),
-      ("WB-SEU24", "the GTA field, poised to commence production in 2025"),
+      ("ANSD-BMSCE2605", "GAZ NATUREL LIQUEFIE"),
+      ("ANSD-BMSCE2605", "9 004"),
       ("WB-CPF20", "The Grand Tortue/Ahmeyim (GTA) gas field, straddling the maritime border between Mauritania and Senegal")], [], []),
 ]
 

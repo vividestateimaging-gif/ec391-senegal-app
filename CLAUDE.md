@@ -1,6 +1,6 @@
 # EC391 Senegal Country App: rules for every session and agent
 
-Group 1, Senegal. Professor Natalia Ramondo, EC391 International Trade, BU. Due Fri Dec 11, 11:59pm. We submit Thu Dec 10.
+Group 1, Senegal. Professor Natalia Ramondo, EC391 International Trade, BU. Due Fri Dec 11, 11:59pm. Target submit Sat Dec 5, fallback Tue Dec 8.
 Cayden directs the build and approves at gates. AI agents do the production work. The group reviews and approves in three rounds.
 What and why: `BUILD-MAP.md`. Who, when and what depends on what: `WORKFLOW.md`. **Approved decisions: `DECISIONS.md` (always read it).** Requirements: `RUBRIC-CHECKLIST.md`. Allowed data: `SOURCES.md`. Waiting on approval: `approvals/APPROVALS.md`.
 

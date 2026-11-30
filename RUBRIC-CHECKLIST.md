@@ -107,4 +107,4 @@ Statuses last updated at the T2.10 Wave 2 merge (Mon Nov 9 2026). `draft` = answ
 | X4 | Peer switcher + year slider | todo | Not yet: T4.2 (Wave 4) |
 | X5 | Methods page with formulas and data dictionary | todo | Not yet: T4.3 (Wave 4) |
 | X6 | Draft shown to Ramondo at office hours | todo | Not yet: T6.1 prepares it. reviews/ramondo-feedback.md |
-| X7 | Submitted Thu Dec 10 | todo | Not yet: T7, then Cayden uploads |
+| X7 | Submitted Sat Dec 5 (fallback Tue Dec 8, deadline Fri Dec 11) | todo | Not yet: T7, then Cayden uploads |

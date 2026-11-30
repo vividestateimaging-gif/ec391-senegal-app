@@ -111,7 +111,7 @@
     "5. Oil, gas and a debt reckoning",
     1582.0,
     37.5,
-    "BCEAO balance of payments report, BCEAO monetary policy report, World Bank Senegal Economic Update, World Bank Country Partnership Framework"
+    "BCEAO balance of payments report, ANSD monthly trade bulletin, World Bank Country Partnership Framework"
    ]
   ]
  },
@@ -227,14 +227,9 @@
    "retrieved": "2026-11-07"
   },
   {
-   "name": "BCEAO, Rapport sur la politique monetaire dans l'UMOA, Mars 2026",
-   "url": "https://www.bceao.int/sites/default/files/2026-03/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-DE-MARS-2026.pdf",
-   "retrieved": "2026-11-07"
-  },
-  {
-   "name": "World Bank, Senegal Economic Update, June 2024",
-   "url": "https://documents.worldbank.org/curated/en/099061024131035071/pdf/P500482184b7e40001a04f1cd9ea436625f.pdf",
-   "retrieved": "2026-11-07"
+   "name": "ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), May 2026",
+   "url": "https://www.ansd.sn/sites/default/files/2026-07/BMSCE_MAI_2026.pdf",
+   "retrieved": "2026-11-09"
   }
  ],
  "note": "11 dated events from t16_timeline_events.csv, the timeline file of our profile research (research/profile-brief.md). Each one is backed by quotes that the profile data script (scripts/t16_profile_data.py) checked against the saved source file. Real GDP per person is WDI NY.GDP.PCAP.KD in constant 2015 US dollars for the event's year. 'vs 1960' = income that year divided by the 1960 level, minus one. Phases follow research/profile-brief.md, section 6. Full source titles, links and download dates are listed under the chart.",

@@ -1,0 +1,96 @@
+{
+  "id": "s4-top5-rca-hs4",
+  "section": "4",
+  "title": "Senegal's top five industries by RCA at the HS 4 heading level, 2024",
+  "subtitle": "The Problem Set 1 method one level below the chapter: each row is one industry, not a bundle of goods.",
+  "type": "table",
+  "units": "RCA index, % of exports, and rank (1 = highest RCA)",
+  "data": {
+    "columns": [
+      "Rank",
+      "HS 4 heading (official HS 2002 name, shortened as the note explains)",
+      "HS chapter",
+      "RCA 2024",
+      "RCA 2023",
+      "RCA 2014",
+      "Share of exports 2024 (%)",
+      "Rank among 15 West African exporters 2024"
+    ],
+    "rows": [
+      [
+        1,
+        "HS 2809 Phosphoric acid",
+        "HS 28 Inorganic chemicals (phosphoric acid)",
+        242.37,
+        317.27,
+        263.68,
+        6.6,
+        "1 of 15"
+      ],
+      [
+        2,
+        "HS 1202 Ground-nuts, not roasted or otherwise cooked",
+        "HS 12 Oil seeds (groundnuts)",
+        213.34,
+        133.6,
+        24.62,
+        4.6,
+        "2 of 15"
+      ],
+      [
+        3,
+        "HS 2615 Niobium, tantalum, vanadium or zirconium ores and concentrates",
+        "HS 26 Ores, slag and ash",
+        173.88,
+        167.38,
+        26.58,
+        1.7,
+        "3 of 15"
+      ],
+      [
+        4,
+        "HS 2614 Titanium ores and concentrates",
+        "HS 26 Ores, slag and ash",
+        151.46,
+        183.99,
+        29.16,
+        2.5,
+        "2 of 15"
+      ],
+      [
+        5,
+        "HS 2510 Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk",
+        "HS 25 Salt, stone, cement, phosphates",
+        106.07,
+        74.7,
+        92.03,
+        2.5,
+        "2 of 15"
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year",
+      "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "CEPII BACI documentation page",
+      "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "UN Comtrade HS 2002 classification reference (official chapter, heading and subheading names)",
+      "url": "https://comtradeapi.un.org/files/v1/app/reference/H2.json",
+      "retrieved": "2026-11-07"
+    }
+  ],
+  "note": "Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. The chapter table's method one level down: RCA for every HS 2002 four-digit heading, keeping the five highest among headings of at least 1% of Senegal's 2024 exports, so every row is an industry, not a single tariff line. On RCA alone HS 5506 Synthetic staple fibres, carded, combed or otherwise processed for spinning (RCA 392.1, 0.6% of exports) ranks above them but is under the floor. Together the five are 17.8% of 2024 exports. Ranks compare Senegal's RCA with the 15 West African economies in the clean HS 4 file (the ECOWAS members of 2024), RCA 0 where an economy does not export the heading. World and Sub-Saharan ranks need HS 4 exports for every BACI exporter, which the clean data hold only by chapter (see the chapter table). Heading names are the official HS 2002 names (UN Comtrade's list), shortened as in section 3's product tables: parentheses and trailing qualifiers dropped, and of several semicolon-separated parts the one covering Senegal's largest six-digit line under the heading that year is kept. Takeaways shorten names over 40 characters to that six-digit line's description. 2024 is the newest and least complete BACI year (world exports 7.0% below WDI's WTO-based total), so treat 2024 values as provisional.",
+  "takeaway": "At the heading level Senegal's five strongest industries in 2024 are HS 2809 Phosphoric acid (RCA 242), HS 1202 Ground-nuts (RCA 213), HS 2615 Zirconium ores and concentrates (RCA 174), HS 2614 Titanium ores and concentrates (RCA 151) and HS 2510 Natural calcium phosphates (RCA 106), together 18% of its exports. All five rest on natural resources or farmland. The wigs heading HS 6704, which leads the chapter table through HS 67 Feathers, artificial flowers, hair articles, is only 8th on RCA alone at HS 4 (RCA 70.26, 1.2% of exports).",
+  "rubric_rows": [
+    "4.1",
+    "4.2"
+  ],
+  "script": "analysis/s4/rca_hs4.py"
+}

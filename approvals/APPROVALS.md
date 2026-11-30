@@ -2,21 +2,23 @@
 
 Everything that needs someone's OK before or during the build. **The build does not wait on any of it.** Each item has a fallback in `DECISIONS.md`, and agents switch to the approved version when the answer comes in.
 
-Updated Sun Nov 29 2026: **A5, Packet 2 to the group, is built and waiting for Cayden to send** (section A5 below).
+Updated Sun Nov 29 2026: **A5, Packet 2 to the group, is built and approved by Cayden (Nov 29, 23:18). He sends it Mon Nov 30** (section A5 below). Packet 3 moved to Thu Dec 3 (reply by Fri Dec 4, 11:59pm). **A1 was never sent** (Cayden confirmed Nov 29, 23:32). The group has never met Ramondo or had any source approved. She only knows we are doing Senegal. A1 is replaced by Cayden's email on Mon Nov 30 and his visit to her office hours on Tue Dec 1, where he asks the source questions. Her answers go in `inbox/ramondo-reply.md`.
 
 | # | Who approves | What | Send | Answer needed by | Unlocks |
 |---|---|---|---|---|---|
-| A1 | Ramondo | 5 questions (email below) | Today | Before Gate 2 (Fri Nov 13) ideally | CEPII distances, official-text citations, poverty line, case study framing, group of 6 |
+| A1 | Ramondo | 5 questions (email below). **Not sent. Replaced by Cayden's email Mon Nov 30 and office hours Tue Dec 1** | Mon Nov 30 (planned Sun Nov 8) | Wed Dec 2, 6pm, or the fallbacks become final (G3.13) | CEPII distances, official-text citations, poverty line, case study framing, group of 6 |
 | A2 | The group | Packet 1: plan, case study topic, review areas (message + PDF below) | Today | Wed Nov 11 | Case study analysis (T2.9) proceeds on Option A unless someone objects |
 | A3 | Cayden | Investment treaty page | **Done Nov 8** | | 29 BITs saved to `data/clean/policy_bits.csv`. ANSD loads from the Mac, so queue task D-ANSD downloads its bulletins. IMF press releases skipped (approved backups exist) |
-| A4 | Cayden | Office hours booking | When she replies to A1 | Week of Nov 23 or Dec 1 | Her feedback on the draft |
-| A5 | The group | Packet 2: each reviewer checks their pages on the live draft (message + PDF below). **Built Nov 29, waiting for Cayden to send** | Mon Nov 30 (planned Fri Nov 20) | Wed Dec 2, 11:59pm (planned Tue Nov 24) | Each area's sign-off. Fix requests from the replies go into T6.2 before Packet 3 (Fri Dec 4) |
+| A4 | Cayden | Office hours visit | Tue Dec 1 | Tue Dec 1 | Her feedback on the draft |
+| A5 | The group | Packet 2: each reviewer checks their pages on the live draft (message + PDF below). **Built Nov 29, approved by Cayden Nov 29, he sends it Mon Nov 30** | Mon Nov 30 (planned Fri Nov 20) | Wed Dec 2, 11:59pm (planned Tue Nov 24) | Each area's sign-off. Fix requests from the replies go in before Packet 3 (Thu Dec 3) |
 
 When answers come in, save them as a `.md` file in `inbox/` (for example `inbox/ramondo-reply.md`). The work queue applies them on its next round.
 
 ---
 
 ## A1. Email to Ramondo
+
+**Status: never sent.** Kept as the source of the questions Cayden asks by email on Mon Nov 30 and at office hours on Tue Dec 1.
 
 **To:** Natalia Ramondo (BU email)
 **Subject:** EC391 Country App, Group 1 (Senegal): roster and a few source questions
@@ -130,4 +132,4 @@ Attach `approvals/Packet-2-Senegal-App-Review.pdf` and paste this in the group c
 >
 > A few sources are still waiting on the professor's OK. They're marked "pending clearance" on the site, and you don't need to do anything about them.
 >
-> Last round: Packet 3, the final sign-off, comes Fri Dec 4.
+> Last round: Packet 3, the final sign-off, comes Thu Dec 3, with replies by Fri Dec 4.

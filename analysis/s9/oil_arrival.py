@@ -241,13 +241,14 @@ def main() -> None:
               f"on the partner detail and both are shown. Fish went mostly to Sub-Saharan Africa ({f(fish_ssa_pct)}% of {f(fish_total, 0)} million) "
               f"and Europe ({f(fish_eu_pct)}%). No partner detail exists yet for 2025 crude in the approved files (the keyless "
               f"Comtrade preview gives totals only, and BACI 2025 arrives in 2027).")
+    # Kept under 600 characters (Gate 3, G3.18) with every share intact.
     take_d = (f"Senegal's first crude went far: {f(crude_shares['china_pct'])}% to China, {f(crude_shares['europe_pct'])}% to Europe and "
-              f"{f(crude_shares['ssa_pct'])}% to Sub-Saharan Africa in {c.OIL_YEAR}, by value on BACI. On BACI by value, after China the "
-              f"largest buyers were {c.names_list([f'{n} ({f(s)}%)' for n, s in top3[1:]])}. BCEAO counts volume and gives a different "
-              f"order: {c.names_list([f'{n} {f(s)}%' for n, s in vol_named])}. Fish, the largest non-oil export, splits between Europe "
-              f"({f(fish_eu_pct)}%) and Sub-Saharan Africa ({f(fish_ssa_pct)}%), and its single largest buyer is next door, "
+              f"{f(crude_shares['ssa_pct'])}% to Sub-Saharan Africa in {c.OIL_YEAR}, by value on BACI. Next after China on BACI were "
+              f"{c.names_list([f'{n} ({f(s)}%)' for n, s in top3[1:]])}. By volume, BCEAO's order is "
+              f"{c.names_list([f'{n} {f(s)}%' for n, s in vol_named])}. Fish, the largest non-oil export, splits between Europe "
+              f"({f(fish_eu_pct)}%) and Sub-Saharan Africa ({f(fish_ssa_pct)}%), and its largest buyer is next door, "
               f"{names.get(fish_top[0][0], fish_top[0][0])} ({f(fish_top[0][2])}%). A homogeneous good shipped by tanker goes where the "
-              f"price is, so distance matters less for crude than for the goods in our gravity section.")
+              f"price is, so distance matters less for crude than on our gravity page.")
     c.write_chart({
         "id": "s9-oil-destinations",
         "title": f"Where the first crude went, {c.OIL_YEAR}: crude oil and fish exports by destination (BACI)",

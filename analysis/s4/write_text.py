@@ -36,6 +36,7 @@ def main() -> None:
     R = load("rca")
     E = load("endowments")
     L = load("labour_test")  # the Heckscher-Ohlin labour test (s4-labour-rca-lpi)
+    H = load("rca_hs4")  # RCA one level down, at the HS 4 heading (s4-top5-rca-hs4, s4-rca-shift-hs4)
     names = country_names(load_peers())
     civ, gha, mli = names["CIV"], names["GHA"], names["MLI"]
 
@@ -167,6 +168,42 @@ def main() -> None:
         else "the countries compared differ in labour abundance (see the chart note)"
     )
 
+    # HS 4 numbers (all from results/rca_hs4.json, written by rca_hs4.py)
+    h5 = H["top5"]
+    h_n_file = H["n_file_exporters"]
+    h_floor = H["min_share_top5_pct"]
+    # Rubric rows use the short takeaway names (the lead six-digit line's description where the official name is long, as
+    # the chart notes explain), the supporting numbers the full shortened official names.
+    h5_txt = fmt_list([f"HS {t['hs4']} {t['takeaway_name']} (RCA {t['rca_latest']:g}, {t['share_pct']}% of exports)" for t in h5])
+    h5_ranks_txt = ", ".join(f"HS {t['hs4']} {t['name']} {t['file_rank']} of {t['file_rank_n']}" for t in h5)
+    h_primary_txt = "all five" if H["top5_primary_count"] == len(h5) else f"{num_word(H['top5_primary_count'])} of the five"
+    h_strict_txt = fmt_list([f"HS {t['hs4']} {t['name']} (RCA {t['rca']:g}, {t['share_pct']}% of exports)" for t in H["strict_top5"]])
+    h_skip = H["skipped_above_floor"]
+    h_skip_names = fmt_list([f"HS {t['hs4']} {t['name']} (RCA {t['rca']:g}, {t['share_pct']}% of exports)" for t in h_skip])
+    h_skip_verb = "ranks" if len(h_skip) == 1 else "rank"
+    h_skip_txt = (
+        f" {h_skip_names} {h_skip_verb} above the table's five on RCA alone but under the {h_floor:.0f}% floor."
+        if h_skip
+        else f" No heading under the {h_floor:.0f}% floor ranks above the table's five on RCA alone."
+    )
+    h_wigs = H.get("chapter_niche_heading")
+
+    def ordinal(n: int) -> str:
+        suffix = "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
+        return f"{n}{suffix}"
+
+    h_wigs_txt = (
+        f" The wigs heading HS {h_wigs['hs4']} ({h_wigs['name']}), which leads the chapter table through {h_wigs['chapter_label']}, is {ordinal(h_wigs['position_on_rca_alone'])} on RCA alone at HS 4 (RCA {h_wigs['rca']:g}, {h_wigs['share_pct']}% of exports)."
+        if h_wigs and h_wigs.get("position_on_rca_alone")
+        else ""
+    )
+    h_above = H["rca_above_1"]
+    h_shift = H["shift_table"]
+    h_new = [f"HS {r['hs4']} {r['takeaway_name']}" for r in h_shift if r["direction"] == "New advantage"]
+    h_lost = [f"HS {r['hs4']} {r['takeaway_name']}" for r in h_shift if r["direction"] == "Advantage lost"]
+    h_rising = [f"HS {r['hs4']} {r['name']}" for r in h_shift if r["direction"] == "Rising"]
+    h_falling = [f"HS {r['hs4']} {r['name']}" for r in h_shift if r["direction"] == "Falling"]
+
     # ------------------------------------------------------------------ takeaways.md
     tk = f"""# Section 4 takeaways: specialization and comparative advantage
 
@@ -174,15 +211,15 @@ Written by `analysis/s4/write_text.py` from the numbers in `analysis/s4/results/
 
 | Row | Answer | Charts |
 |---|---|---|
-| 4.1 RCA by sector vs peers | In {yc} Senegal has a revealed comparative advantage in fish (RCA {sen_bg['Fish']:.1f}), fuels and mining ({sen_bg['Fuels and mining']:.1f}), agriculture and food ({sen_bg['Agriculture and food']:.1f}) and chemicals ({sen_bg['Chemicals']:.2f}, where phosphoric acid is {chem['phosphoric_acid_share_of_chemicals_pct']:.0f}% of chemical exports), and none in manufacturing ({sen_bg['Manufacturing']:.2f}), a wider base than {civ} and {gha} (cocoa) or {mli} (gold). Its largest top-five chapter in {yl}, {biggest['label']}, ranks {rk(biggest, 'global')} economies worldwide and {rk(biggest, 'regional')} in Sub-Saharan Africa on {yl} RCA. | s4-rca-heatmap, s4-rca-broad-groups, s4-top5-rca, s4-top5-peers, s4-chapter-detail |
-| 4.2 Shift over the decade | Yes, {direction_word}: between {yd} and {yc} fuels and mining rose from RCA {sen_bg_old['Fuels and mining']:.1f} to {sen_bg['Fuels and mining']:.1f} and chemicals from {sen_bg_old['Chemicals']:.2f} to {sen_bg['Chemicals']:.2f}, while fish fell from {sen_bg_old['Fish']:.1f} to {sen_bg['Fish']:.1f} and agriculture and food from {sen_bg_old['Agriculture and food']:.1f} to {sen_bg['Agriculture and food']:.1f}. First oil in {yl} took fuels to {fuel['sen_share_pct'][str(yl)]:.0f}% of exports and mechanically cut every non-fuel RCA by {fuel['nonfuel_rca_cut_pct_latest']:.0f}% through the denominator (against {fuel['nonfuel_rca_cut_pct_latest_complete']:.0f}% in {yc}). | s4-rca-senegal-trend, s4-rca-shift-table, s4-rca-fuels-effect, s4-fuel-share |
+| 4.1 RCA by sector vs peers | In {yc} Senegal has a revealed comparative advantage in fish (RCA {sen_bg['Fish']:.1f}), fuels and mining ({sen_bg['Fuels and mining']:.1f}), agriculture and food ({sen_bg['Agriculture and food']:.1f}) and chemicals ({sen_bg['Chemicals']:.2f}, where phosphoric acid is {chem['phosphoric_acid_share_of_chemicals_pct']:.0f}% of chemical exports), and none in manufacturing ({sen_bg['Manufacturing']:.2f}), a wider base than {civ} and {gha} (cocoa) or {mli} (gold). Its largest top-five chapter in {yl}, {biggest['label']}, ranks {rk(biggest, 'global')} economies worldwide and {rk(biggest, 'regional')} in Sub-Saharan Africa on {yl} RCA. One level down, at the HS 4 heading, its five strongest industries in {yl} (among headings of at least {h_floor:.0f}% of exports) are {h5_txt}, together {H['top5_share_pct']:.0f}% of exports, {h_primary_txt} resting on natural resources or farmland. | s4-rca-heatmap, s4-rca-broad-groups, s4-top5-rca, s4-top5-rca-hs4, s4-top5-peers, s4-chapter-detail |
+| 4.2 Shift over the decade | Yes, {direction_word}: between {yd} and {yc} fuels and mining rose from RCA {sen_bg_old['Fuels and mining']:.1f} to {sen_bg['Fuels and mining']:.1f} and chemicals from {sen_bg_old['Chemicals']:.2f} to {sen_bg['Chemicals']:.2f}, while fish fell from {sen_bg_old['Fish']:.1f} to {sen_bg['Fish']:.1f} and agriculture and food from {sen_bg_old['Agriculture and food']:.1f} to {sen_bg['Agriculture and food']:.1f}. First oil in {yl} took fuels to {fuel['sen_share_pct'][str(yl)]:.0f}% of exports and mechanically cut every non-fuel RCA by {fuel['nonfuel_rca_cut_pct_latest']:.0f}% through the denominator (against {fuel['nonfuel_rca_cut_pct_latest_complete']:.0f}% in {yc}). At the HS 4 heading, {h_above[str(yd)]['headings']} industries were above 1 in {yd} and {h_above[str(yc)]['headings']} in {yc}, covering {h_above[str(yc)]['export_share_pct']:.0f}% of exports. New since {yd}: {fmt_list(h_new)}. Lost: {fmt_list(h_lost)}. | s4-rca-senegal-trend, s4-rca-shift-table, s4-rca-shift-hs4, s4-rca-fuels-effect, s4-fuel-share |
 | 4.3 Labour-, capital- or resource-abundant | Labour-abundant and capital-scarce: capital per worker is {kl['SEN']:,.0f} US$ ({ypwt}), {E['kl_ratio_to_world_median']:.2f} times the world median, and {rank_pair(klr)}, while Senegal's share of the world's workers is {ab[lab_key]:.1f} times its share of world GDP against {ab[cap_key]:.2f} for capital. Only mildly resource-rich before oil: rents were {rents['SEN']:.1f}% of GDP in {yrent} ({rank_pair(rr)}, 1 = highest), but fuels reached {fs['SEN']:.0f}% of goods exports in {yl} ({rank_pair(fsr)}). | s4-capital-per-worker, s4-capital-per-worker-trend, s4-abundance-ratios, s4-resource-rents, s4-fuel-share, s4-endowments-table |
 | 4.4 Does RCA match Heckscher-Ohlin | Partly: with natural resources counted as factors the fit is good, since Senegal exports what uses its coast, phosphate rock, limestone, farmland and now oil intensively. The labour half fails, and we tested it instead of asserting it: {lab_abundant_txt}, yet in {yc} Senegal's RCA in apparel and footwear (HS 61, 62 and 64 together) was {g(lab_sen['combined'])}, rank {rk(lab_sen['combined_rank'], 'global')} worldwide and {rk(lab_sen['combined_rank'], 'regional')} in Sub-Saharan Africa (1 = highest), against {lab_cmp_txt}. {lab_lpi_txt}, which is consistent with trade costs holding back labour-intensive exports but does not prove it{lab_counter_txt}. | s4-labour-rca-lpi, s4-abundance-ratios, s4-endowments-table, s4-rca-broad-groups, s4-chapter-detail |
 | 4.5 What exporters look like (optional) | No data: `data/clean/` has no firm-level or exporter-level file (number of exporters, size, survival), so this row is not answered. A data-puller request is listed in `reviews/wave2/T2.5.md`. | none |
 
 ## Supporting numbers
-- 4.1: Senegal's biggest chapters with RCA above 1 in {yc} are {fmt_list([f"{b['label']} (RCA {b['rca']:.1f}, {b['share_pct']:.0f}% of exports)" for b in big])}. Peers' top chapters by RCA (at least 1% of exports): {peer_tops}. Problem Set 1 top five for {yl}: {top5_labels} (s4-top5-rca). Inside the chapters: {inside_list} (s4-chapter-detail).
-- 4.2: new advantages since {yd}: {fmt_list(new_adv)}. Lost: {fmt_list(lost_adv)}. Chapters above 1: {above1[str(yd)]['chapters']} in {yd}, {above1[str(yc)]['chapters']} in {yc}, {above1[str(yl)]['chapters']} in {yl}, covering {above1[str(yd)]['export_share_pct']:.0f}%, {above1[str(yc)]['export_share_pct']:.0f}% and {above1[str(yl)]['export_share_pct']:.0f}% of exports (s4-rca-shift-table). Manufacturing RCA {sen_bg_old['Manufacturing']:.2f} in {yd}, {sen_bg['Manufacturing']:.2f} in {yc}.
+- 4.1: Senegal's biggest chapters with RCA above 1 in {yc} are {fmt_list([f"{b['label']} (RCA {b['rca']:.1f}, {b['share_pct']:.0f}% of exports)" for b in big])}. Peers' top chapters by RCA (at least 1% of exports): {peer_tops}. Problem Set 1 top five for {yl}: {top5_labels} (s4-top5-rca). Inside the chapters: {inside_list} (s4-chapter-detail). At the HS 4 heading (s4-top5-rca-hs4), the first five on RCA alone in {yl} are {h_strict_txt}.{h_skip_txt}{h_wigs_txt} The HS 4 file covers Senegal and the {h_n_file - 1} other West African economies in config/peers.json only, so the HS 4 ranks are among those {h_n_file}.
+- 4.2: new advantages since {yd}: {fmt_list(new_adv)}. Lost: {fmt_list(lost_adv)}. Chapters above 1: {above1[str(yd)]['chapters']} in {yd}, {above1[str(yc)]['chapters']} in {yc}, {above1[str(yl)]['chapters']} in {yl}, covering {above1[str(yd)]['export_share_pct']:.0f}%, {above1[str(yc)]['export_share_pct']:.0f}% and {above1[str(yl)]['export_share_pct']:.0f}% of exports (s4-rca-shift-table). Manufacturing RCA {sen_bg_old['Manufacturing']:.2f} in {yd}, {sen_bg['Manufacturing']:.2f} in {yc}. At the HS 4 heading (s4-rca-shift-hs4): headings above 1 were {h_above[str(yd)]['headings']} in {yd}, {h_above[str(yc)]['headings']} in {yc} and {h_above[str(yl)]['headings']} in {yl}, covering {h_above[str(yd)]['export_share_pct']:.0f}%, {h_above[str(yc)]['export_share_pct']:.0f}% and {h_above[str(yl)]['export_share_pct']:.0f}% of exports. Rising: {fmt_list(h_rising)}. Falling: {fmt_list(h_falling)}. The table keeps headings that reached {H['min_share_shift_pct']:.0f}% of exports in one of the three years ({H['n_small_left_out']} smaller ones left out).
 - 4.3: human capital (PWT hc {hc['SEN']:.2f}) {rank_pair(hcr)}. Education-weighted labour ratio {ab[hum_key]:.1f} (above 1 only because workers are many, not well schooled). World rents {rents['WLD']:.1f}%, Sub-Saharan Africa {rents['SSF']:.1f}%, {gha} {rents['GHA']:.1f}%, {mli} {rents['MLI']:.1f}%. Capital per worker {grew(growth['SEN'])} over {y0} to {ypwt}.
 - 4.4: apparel and footwear are {R['sen_labour_intensive_share_pct']:.1f}% of Senegal's exports, with chapter RCAs of {fmt_list([f"{v:.2f}" for v in lab_rca.values()])} (HS 61, 62, 64) and manufacturing as a whole at {sen_bg['Manufacturing']:.2f}. Peers' manufacturing RCA: {civ} {peers['CIV']['manufacturing_rca']:.2f}, {gha} {peers['GHA']['manufacturing_rca']:.2f}, {mli} {peers['MLI']['manufacturing_rca']:.2f}. Labour test (s4-labour-rca-lpi), {yc} RCA for HS 61, 62 and 64 together with the LPI {lab_ed} rank (1 = best): {lab_six_txt}. LPI {lab_ed} is used for all {lab_n} because it is Senegal's latest edition. Our check is a comparison across {lab_n} countries, not a formal test ({lec_ho_test} lecture).
 
@@ -192,6 +229,7 @@ Written by `analysis/s4/write_text.py` from the numbers in `analysis/s4/results/
 - Natural resource rents, {yrent} (% of GDP): {rk(rr, 'global')} worldwide, {rk(rr, 'regional')} in Sub-Saharan Africa (1 = highest share).
 - Fuel share of goods exports, {yl} (BACI HS 27): {rk(fsr, 'global')} worldwide, {rk(fsr, 'regional')} in Sub-Saharan Africa (1 = highest share).
 - RCA of Senegal's top-five chapters, {yl}, among economies exporting that year: {", ".join(f"{t['label']} {rk(t, 'global')} worldwide and {rk(t, 'regional')} in the region" for t in top5)}.
+- RCA of Senegal's top-five HS 4 headings, {yl}, among the {h_n_file} West African economies in the clean HS 4 file (the ECOWAS members of {yl}, 1 = highest, s4-top5-rca-hs4): {h5_ranks_txt}. World and Sub-Saharan ranks at the HS 4 level would need BACI HS 4 exports for every exporter, which data/clean holds at the chapter level only (listed as a data request).
 - Adult literacy (latest year from {litr['window_from']}): {rk(litr, 'global')} worldwide, {rk(litr, 'regional')} in Sub-Saharan Africa.
 - RCA in apparel and footwear (HS 61, 62 and 64 together), {yc}, among economies exporting that year: {rk(lab_sen['combined_rank'], 'global')} worldwide, {rk(lab_sen['combined_rank'], 'regional')} in Sub-Saharan Africa (1 = highest, s4-labour-rca-lpi).
 - Logistics Performance Index {lab_ed} (Senegal's latest edition): {lpi_of(lab_sen)} worldwide, {lab_sen['lpi']['regional']} of {lab_sen['lpi']['regional_n']} in Sub-Saharan Africa (1 = best, s4-labour-rca-lpi, same as section 2).

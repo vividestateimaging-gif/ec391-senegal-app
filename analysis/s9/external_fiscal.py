@@ -15,7 +15,7 @@ import common as c  # noqa: E402
 SCRIPT = "analysis/s9/external_fiscal.py"
 YEARS = list(range(c.START_YEAR, c.LAST_YEAR + 1))
 L = c.LAST_YEAR
-IMF_SSA = "SSA"     # IMF WEO aggregate code for Sub-Saharan Africa
+IMF_SSA = "SSA"     # IMF DataMapper analytical group "Sub-Saharan Africa" (not the WEO region series, which differs)
 # Shared GDP-basis footnote. Other pages divide by World Bank WDI GDP. The debt and current account charts keep each
 # source's own ratio (an exception our second review kept), and the fiscal chart carries the same footnote because its
 # IMF and World Bank series also come only as shares of GDP (fix round 1, number-verifier section 3 item 1).
@@ -101,10 +101,13 @@ def main() -> None:
                    "y": [wb_debt[y] for y in wb_years], "dash": "dot", "forecast": True})
     for p in peers:
         series.append({"name": names[p], "iso3": p, "x": YEARS, "y": series_for(debt, p, YEARS)})
-    series.append({"name": "Sub-Saharan Africa (IMF aggregate)", "iso3": c.SSA_CODE, "x": YEARS, "y": series_for(debt, IMF_SSA, YEARS)})
+    # The line is the IMF's analytical group "Sub-Saharan Africa" (DataMapper group code SSA), not the WEO region series,
+    # and its name and the note say so (Gate 3, G3.11).
+    series.append({"name": "Sub-Saharan Africa (IMF analytical group)", "iso3": c.SSA_CODE, "x": YEARS, "y": series_for(debt, IMF_SSA, YEARS)})
     note = (f"General government gross debt in percent of GDP from the IMF World Economic Outlook (October 2026) for Senegal, "
-            f"{c.names_list([names[p] for p in peers])} and the IMF's Sub-Saharan Africa aggregate. The dotted line is the World Bank's "
-            f"April 2026 Macro Poverty Outlook debt series for Senegal ({', '.join(f'{y} {wb_flag[y]}' for y in wb_years)}). The sources cover "
+            f"{c.names_list([names[p] for p in peers])} and the IMF's Sub-Saharan Africa analytical group (DataMapper group code "
+            f"{IMF_SSA}, not the WEO region series). The dotted line is the World Bank's "
+            f"April 2026 Macro Poverty Outlook debt series for Senegal ({c.flag_spans({y: wb_flag[y] for y in wb_years})}). The sources cover "
             f"different perimeters: the IMF WEO gives {f(sen_debt[c.PRE_OIL_YEAR])}% for {c.PRE_OIL_YEAR}, {f(sen_debt[c.OIL_YEAR])}% for "
             f"{c.OIL_YEAR} and {f(sen_debt[L])}% for {L}, the World Bank {f(wb_debt[2023])}%, {f(wb_debt[2024])}% and {f(wb_debt[2025])}%, "
             f"and the IMF's {revision_month} statement puts central government debt at {rev_after}% at end-2023 (revised from {rev_before}% "
@@ -146,18 +149,19 @@ def main() -> None:
     plan = revenue_plan()
     ten = tl.loc["law_2022_ten_percent"]
     d24, d25 = c.case_fact("fiscal_deficit_2024_imf"), c.case_fact("fiscal_deficit_2025_imf")
+    # Kept under 1,500 characters (Gate 3, G3.18): the 2019 plan uses the one summary phrase that the limits and the watch
+    # table also use, and the three verbatim quotes (paragraph 35, the 2022 law, the IMF staff deficits) moved to
+    # analysis/s9/takeaways.md through the facts written below. "Close to", not "matching" (G3.5): the WEO and the IMF
+    # staff agree for the last year but differ for the first-oil year.
     note_f = (f"Government revenue excluding grants (IMF Africa Regional Economic Outlook) and the general government overall balance "
               f"(IMF World Economic Outlook), percent of GDP, Senegal. The dotted line is the World Bank's April 2026 fiscal balance "
-              f"({', '.join(f'{y} {wb_bflag[y]}' for y in wb_byears)}). Revenue was {f(sen_rev[c.PRE_OIL_YEAR])}% of GDP in {c.PRE_OIL_YEAR}, "
+              f"({c.flag_spans({y: wb_bflag[y] for y in wb_byears})}). Revenue was {f(sen_rev[c.PRE_OIL_YEAR])}% of GDP in {c.PRE_OIL_YEAR}, "
               f"{f(sen_rev[c.OIL_YEAR])}% in {c.OIL_YEAR} and {f(sen_rev[L])}% in {L}, so no oil windfall is visible yet. The IMF's January 2019 "
-              f"plan projected hydrocarbon revenue of {plan['first_years_text']}, the first production years it then expected, and "
-              f"{plan['avg']}% of GDP a year on average over {plan['avg_from']} to {plan['avg_to']} (Country Report 19/28, Table 3). The same "
-              f"report expects oil and gas revenue to reach around {plan['peak_pct']}% of GDP at peak production in {plan['peak_year']} and "
-              f"to average about {plan['avg25_pct']}% of GDP a year over a {plan['avg25_years']}-year period (paragraph 35, quote: "
-              f"'{plan['quote_para35']}'). The 2022 hydrocarbon revenue law sends at least {ten['value']}% of oil and gas revenue to an "
-              f"intergenerational fund each year ({ten['source_name']}, quote: '{ten['quote']}'). Actual oil and gas revenue for {c.OIL_YEAR} and {L} is not yet in "
-              f"a published approved source. The overall deficit was {f(-sen_bal[c.OIL_YEAR])}% of GDP in {c.OIL_YEAR} and {f(-sen_bal[L])}% "
-              f"in {L} on the WEO, matching the IMF staff figures of {d24['value']}% and {d25['value']}% (quote: '{d24['quote']}'). "
+              f"plan projected hydrocarbon revenue of {plan['summary']} (Country Report 19/28, Table 3 and paragraph 35). The 2022 "
+              f"hydrocarbon revenue law sends at least {ten['value']}% of oil and gas revenue to an intergenerational fund each year "
+              f"({ten['source_name']}). Actual oil and gas revenue for {c.OIL_YEAR} and {L} is not yet in a published approved source. "
+              f"The overall deficit was {f(-sen_bal[c.OIL_YEAR])}% of GDP in {c.OIL_YEAR} and {f(-sen_bal[L])}% in {L} on the WEO, close to "
+              f"the IMF staff figures of {d24['value']}% and {d25['value']}% (IMF Press Release 26/216). "
               f"{GDP_BASIS}: each ratio is the IMF's or the World Bank's own, on its own GDP, because the approved IMF and World Bank files "
               f"give these revenue and balance series only as shares of GDP, not as amounts in a currency.")
     take_f = (f"Revenue has barely moved: {f(sen_rev[c.PRE_OIL_YEAR])}% of GDP in {c.PRE_OIL_YEAR} and {f(sen_rev[L])}% in {L}. The IMF's "
@@ -270,7 +274,10 @@ def main() -> None:
         "rank_debt": rk_d, "rank_debt_pre": rk_d_pre,
         "revenue": sen_rev, "balance": sen_bal, "balance_wb": {int(y): wb_bal[y] for y in wb_byears},
         "revenue_plan_2019": plan, "ten_percent_rule": str(ten["value"]),
+        # the verbatim quotes that the fiscal note used to carry, now printed in takeaways.md by write_text.py
+        "ten_percent_quote": str(ten["quote"]), "ten_percent_source": str(ten["source_name"]),
         "imf_deficit_2024": float(d24["value"]), "imf_deficit_2025": float(d25["value"]),
+        "imf_deficit_quote": str(d24["quote"]),
         "ca": sen_ca, "ca_bceao": bceao_ca, "ca_wb": {int(y): wb_ca[y] for y in wb_cyears}, "ca_wb_flags": {int(y): wb_cflag[y] for y in wb_cyears},
         "trade_balance": sen_bt, "exports_gdp": sen_bx, "terms_of_trade": sen_ttt, "net_fdi": sen_bfd,
         "rank_ca": rk_ca, "rank_ca_pre": rk_ca_pre,

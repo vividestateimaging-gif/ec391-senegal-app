@@ -9,7 +9,7 @@ The master plan: every remaining task, its subtasks, who or what does it, what i
 
 **Operating model:** AI agents do the production work in **Claude Code on Cayden's Mac** from here on. Cayden directs and approves at gates. The group reviews in three rounds. Every prompt and every AI catch is logged.
 
-**Target: submit Tue Dec 8.** Official deadline Fri Dec 11, 11:59pm.
+**Target: submit Sat Dec 5** (moved earlier Nov 29), fallback Tue Dec 8. Official deadline Fri Dec 11, 11:59pm.
 
 ---
 
@@ -84,8 +84,8 @@ flowchart TD
   CLR[T6.0 Class links refresh, late Nov] --> F6
   F6 --> RC[T6.3 Full recheck]
   RC --> SL[T6.4 Slides if needed]
-  RC --> P3[["Packet 3: group sign-off, Dec 4-7"]]
-  P3 --> SUB[T7 Submit Tue Dec 8]
+  RC --> P3[["Packet 3: group sign-off, Dec 3-4"]]
+  P3 --> SUB[T7 Submit Sat Dec 5]
 ```
 
 **Critical path:** setup, then T2.5 RCA and T2.4 gravity (the 35% depth bucket), then Gate 2, writing, the site, checks, Packet 2 and office hours, fixes, submit.
@@ -277,10 +277,10 @@ Done when there are zero number mismatches, zero failed claims, and the grader g
 | T6.2 | Apply group, Ramondo and class-link changes | After P2 and OH | routed agents |
 | T6.3 | Full recheck (T5.1-T5.3 again) | After T6.2 | checkers |
 | T6.4 | Slides, only if she confirms presentations | After T6.3 | `slide-builder` |
-| P3 | Packet 3 to the group: final link + what changed | Send Fri Dec 4, sign-off by Mon Dec 7 | `packet-builder`, Cayden sends |
-| T6.5 | Freeze: final checks, tag v1.0 | Mon Dec 7 | main session |
+| P3 | Packet 3 to the group: final link + what changed | Send Thu Dec 3, sign-off by Fri Dec 4, 11:59pm | `packet-builder`, Cayden sends |
+| T6.5 | Freeze: final checks, tag v1.0 | Sat Dec 5 | main session |
 
-### T7. Submit (Tue Dec 8)
+### T7. Submit (Sat Dec 5, fallback Tue Dec 8)
 
 `submission/` with a README holding the live link, plus `prompt-log/PROMPTS.md`, `prompt-log/OTHER-TOOLS.md` and `AI-CHECKS.md`. Cayden uploads to Blackboard and confirms it shows as submitted.
 
@@ -300,12 +300,14 @@ Done when there are zero number mismatches, zero failed claims, and the grader g
 | Fri Nov 20 | Packet 2 built | Send Packet 2 | |
 | Week of Nov 23 | Office hours prep | Office hours (if booked) | Thanksgiving Thu Nov 26 |
 | Late Nov | Class links refresh, fixes | Approve fixes | |
-| Mon Nov 30 to Wed Dec 2 | Fixes + full recheck | Office hours Tue Dec 1 if not earlier | |
-| Thu Dec 3 | | | **EC391 Quiz 3** |
-| Fri Dec 4 | Packet 3 built | Send Packet 3 | |
-| Mon Dec 7 | Freeze | | IR393 final week |
-| **Tue Dec 8** | Submission bundle | **Submit** | |
-| Thu Dec 10 to Fri Dec 11 | | Buffer | Deadline Fri 11:59pm |
+| Mon Nov 30 | Gate 3 fix tasks | Send Packet 2 (reply by Wed Dec 2, 11:59pm) | |
+| Tue Dec 1 | Gate 3 fix tasks | Office hours with Ramondo | |
+| Thu Dec 3 | T6.3 full recheck, then Packet 3 built | Send Packet 3 (reply by Fri Dec 4, 11:59pm) | **EC391 Quiz 3** |
+| **Sat Dec 5** | Freeze (T6.5), submission bundle (T7) | **Submit (target)** | |
+| Tue Dec 8 | | Fallback submit | IR393 final week |
+| Tue Dec 8 to Fri Dec 11 | | Buffer | Deadline Fri 11:59pm |
+
+Schedule moved earlier by Cayden on Nov 29 (`inbox/processed/schedule-earlier.md`).
 
 ---
 
@@ -316,7 +318,7 @@ Done when there are zero number mismatches, zero failed claims, and the grader g
 3. **Gates:** Gate 2 Fri Nov 13 (1 hr), Gate 3 Wed Nov 18 (30 min).
 4. **Vercel login** at T4.4.
 5. **Send Packets 2 and 3**, book and attend office hours.
-6. **Upload the submission** Tue Dec 8.
+6. **Upload the submission** Sat Dec 5 (fallback Tue Dec 8).
 
 ---
 

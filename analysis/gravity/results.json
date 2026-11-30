@@ -764,6 +764,25 @@
    ],
    "desta_treaty_year_signed": "1993"
   },
+  "ecowas_withdrawal_desta_list_of_treaties": {
+   "partner_iso3": "MRT",
+   "partner_name": "Mauritania",
+   "desta_number": "367_1",
+   "entry_name": "Economic Community Of West African States (ECOWAS) withdrawal Mauritania",
+   "year": 2000,
+   "base_treaty_signed": "1993",
+   "clean_file": "data/clean/policy_agreements.csv",
+   "raw_file": "data/raw/desta/desta_list_of_treaties_02_03.csv",
+   "raw_row_checked": true
+  },
+  "chart_note_characters": {
+   "gravity-coefficients": 1494,
+   "gravity-distance-elasticity-by-year": 728,
+   "gravity-distance-scatter": 456,
+   "gravity-partner-residuals": 475,
+   "gravity-peer-distance-elasticity": 1265,
+   "gravity-predicted-vs-observed": 449
+  },
   "percent_effects_for_step": {
    "step_pct": 10,
    "rows": [

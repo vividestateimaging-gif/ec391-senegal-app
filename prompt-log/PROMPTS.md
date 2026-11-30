@@ -7963,3 +7963,255 @@ Keep a progress file at `reviews/wave6/P2-BUILD.md`. If it already exists, resum
 
 Finish with a final report: files written, the message text ready to paste, and exactly what Cayden needs to send and to whom.
 ```
+
+### 2026-11-29 23:29 | Cayden Khullar | human prompt | session 44d6a598-9030-4b39-86da-d7daa647bf01
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-29 23:36 | Claude (directed by Cayden Khullar) -> subagent `case-study-lead` (fable) | F-20261129-5 s9 and E12 fixes | session 44d6a598-9030-4b39-86da-d7daa647bf01
+
+```text
+You are running queue task F-20261129-5 for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Read CLAUDE.md and DECISIONS.md first (especially the new "Gate 3" section at the bottom, rows G3.1, G3.2, G3.4, G3.5, G3.11, G3.17, G3.18, plus D2 and G1.1).
+
+Keep a progress file at reviews/fix/F-20261129-5.md. If it already exists, resume from it.
+
+## Task: Gate 3 (s9 and s1 E12): LNG sources, "close to", IMF series name, watch table, shorter notes
+
+Cayden approved these items at Gate 3 (full text in reviews/gate3-questions.md items 1, 2, 5, 11, 17, 18):
+1. s9 credits the BCEAO March 2026 report with the first LNG shipment in 2025. The report says no such thing. ANSD's monthly bulletin (LNG line from May 2025) does support the fact. Fix: delete the sentence in content/s9.md "A note on sources", and drop the BCEAO March 2026 report from the s1-timeline-events E12 sources. (reviews/claims-report.md failed claim 1)
+2. s1-timeline-events E12 cites the World Bank June 2024 update for the 2025 LNG shipment. That update only expected it. Fix: keep ANSD and BCEAO's 2024 report (first GTA well 31 Dec 2024) as the row's sources, and drop the June 2024 update or cite it only for the expectation. (failed claim 2)
+5. s9-fiscal-balance note says the WEO deficit (13.7% in 2024) is "matching" IMF staff (13.4%). Only 2025 matches. Reword to "close to". (reviews/verify-report.md F2)
+11. s9-debt label: name the IMF series ("IMF analytical group") because the WEO region series runs 1.7 to 4.2 points higher. (verify-report F8)
+17. Put the case study's what-to-watch table right after the verdict paragraph in content/s9.md. (grade-report fix 5. The folding of "A note on the data" blocks is a separate app task, not yours.)
+18. Shorten these to under 1,500 characters with no fact lost: notes on s9-fiscal-balance, s9-rer-under-peg, s9-growth-split. Shorten the s9-oil-destinations takeaway to under 600 characters. Move detail into the page or analysis/s9/takeaways.md if needed.
+
+Also note G3.4: D2 is now widened, so the s9 ratios on IMF/World Bank/BCEAO GDP stay as they are, and the s9 line "We reviewed this exception and kept it" is now backed by a decision. No change needed there, but you may point to it plainly (no internal ids on the page).
+
+## Done when
+(1) content/s9.md no longer credits the BCEAO March 2026 report with the first LNG shipment (the sentence is deleted). (2) s1-timeline-events E12 lists ANSD and BCEAO's 2024 report as sources, the BCEAO March 2026 report is gone from E12, and the World Bank June 2024 update is cited only for the expectation, or dropped. Changed through whichever script builds E12 (scripts/t16_profile_data.py or analysis/s1), with data/clean/t16_timeline_events.csv and its MANIFEST row updated if the clean file changes. (3) The s9-fiscal-balance note says the WEO deficit is "close to" the IMF staff figures, not "matching". (4) s9-debt names the IMF series (IMF analytical group "Sub-Saharan Africa", not the WEO region). (5) In content/s9.md the what-to-watch chart sits right after the verdict paragraph. (6) The notes on s9-fiscal-balance, s9-rer-under-peg and s9-growth-split are under 1,500 characters and the s9-oil-destinations takeaway is under 600, with no fact lost. No number changes. analysis/s9 and analysis/s1 run_all byte-identical twice, both check_numbers.py 0 failed, validator (python3 scripts/validate_charts.py) passes.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- 9.1 One policy, shock or episode distinctive to Senegal (s9-timeline, s9-export-mix, s9-oil-destinations, s9-monthly-ramp, s9-debt, s9-current-account, analysis/s9/takeaways.md)
+- 9.2 Argued with our own data, limits stated (13 s9 charts, 10 limits stated in analysis/s9/takeaways.md)
+- 1.1 Geography, population, language, political system, capital (s1 timeline context)
+
+## Background reports
+Wave 1 source reports: reviews/wave1/ (T1.6 for the profile timeline, the case study scoping report for section 9). Checker reports: reviews/claims-report.md, reviews/verify-report.md, reviews/grade-report.md.
+
+## Rules (from the queue notes)
+- Edit only content/s9.md, analysis/s9/, charts/s9-*, the E12 builder (scripts/t16_profile_data.py or analysis/s1/), data/clean/t16_timeline_events.csv and its MANIFEST row (edit the row, never run write_manifest.py), charts/s1-timeline-events.json and s1-income-timeline (only if E12 sources show there, through scripts), and reviews/. Do not edit content/home.md or app/ (report any home sentence that needs a change in the progress file).
+- Every number traces to a raw file. Never type a number. Approved sources only (SOURCES.md).
+- Keep page text plain: short sentences, no em dashes or semicolons, no internal ids (G1.x, T1.x, F-...).
+- Keep every existing pending-clearance tag (a later task removes them, not this one).
+- Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under reviews/fix/scratch/F-20261129-5/.
+- Rebuild charts only through the section scripts. run_all twice byte-identical, check_numbers.py 0 failed, check_content.py, check_cited_numbers.py and find_internal_ids.py show no new flags, validator passes.
+- Log candidate AI-CHECKS (any AI output you find wrong, including your own) in reviews/ai-checks/F-20261129-5.md using the AI-CHECKS.md template, with "Our take" left for Cayden. Do not edit AI-CHECKS.md.
+- Do not commit. The orchestrator commits.
+
+When done, reply with a short report: what changed per done_when item, check results, anything flagged for home or other sections.
+```
+
+### 2026-11-29 23:37 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261129-6 gravity and s5 fixes | session 44d6a598-9030-4b39-86da-d7daa647bf01
+
+```text
+You are running queue task F-20261129-6 for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Read CLAUDE.md, DECISIONS.md (especially the new "Gate 3" section at the bottom, rows G3.3, G3.10, G3.18, and G1.2, G1.8, D12, D14), and charts/SCHEMA.md first.
+
+Keep a progress file at reviews/fix/F-20261129-6.md. If it already exists, resume from it.
+
+## Task: Gate 3 (gravity and s5): DESTA dates Mauritania's exit, CI sentence, shorter note, years in s5 text
+
+Cayden approved these items at Gate 3 (full text in reviews/gate3-questions.md items 3, 10, 18):
+3. The gravity page says no saved source dates Mauritania's ECOWAS withdrawal. DESTA's list of treaties (saved, in the manifest) records it in 2000. Fix: "DESTA's list of treaties records Mauritania's withdrawal in 2000, so it is not an ECOWAS partner in our 2003 to 2024 sample", in content/gravity.md and the gravity-coefficients note (also analysis/gravity/takeaways.md and dummies.json wording). The regression does not change. Cayden said: "Use the DESTA wording." (reviews/claims-report.md failed claim 1b has the file and row.)
+10 (s5 part). content/s5.md: "Where Senegal's forward value goes" (2.12%, 1.65%, 1.58%) and Côte d'Ivoire's forwardness 0.22 (18 of 80, 5 of 8) are 2022 values, and "Senegal's human capital ranks 134 of 144" gives no year (it is 2023, Penn World Table, on s4-endowments-table). Add the years. (reviews/verify-report.md F7)
+18 (gravity part). Drop the "95% confidence intervals are in each bar's label" sentence from gravity-peer-distance-elasticity, since bar charts never draw labels (it is the site's one console warning: the chart has label fields that bar charts ignore). Shorten the gravity-coefficients note (3,305 characters) to under 1,500 with no fact lost (move detail to the page or takeaways.md).
+
+## Done when
+(1) content/gravity.md, the gravity-coefficients note, analysis/gravity/takeaways.md and dummies.json say DESTA's list of treaties records Mauritania's withdrawal from ECOWAS in 2000, so it is not an ECOWAS partner in the 2003 to 2024 sample, citing the saved DESTA file and row, and no longer say no saved source dates it. No coefficient changes. (2) gravity-peer-distance-elasticity no longer says confidence intervals are in each bar's label (and its unused label fields are gone if they cause the console warning). (3) The gravity-coefficients note is under 1,500 characters with no fact lost. (4) content/s5.md gives the year (2022) for "Where Senegal's forward value goes" (2.12%, 1.65%, 1.58%) and Côte d'Ivoire's forwardness 0.22, and the year (2023, Penn World Table) for "human capital ranks 134 of 144". analysis/gravity and analysis/s5 run_all byte-identical twice, check_numbers 0 failed, validator (python3 scripts/validate_charts.py) passes.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- 3.7 Does trade follow gravity? (our regression): gravity-coefficients, gravity-predicted-vs-observed, gravity-distance-scatter, gravity-distance-elasticity-by-year, gravity-peer-distance-elasticity, gravity-partner-residuals, analysis/gravity/takeaways.md. Distances use the G1.8 fallback (pending).
+- 5.1 Value-added vs gross exports, 5.2 GVC participation backward + forward, 5.3 Upstream or downstream?, 5.4 Most GVC-integrated sectors (s5 charts and analysis/s5/takeaways.md).
+
+## Background reports
+Wave 1 source reports in reviews/wave1/ (T1.3 for value chains, T1.5 for the policy and DESTA files, T1.2 for trade). Earlier gravity fix: reviews/fix/F-20261126-5.md and reviews/ai-checks/F-20261126-5.md (the earlier Mauritania error, now in AI-CHECKS.md with an update line pointing to this task).
+
+## Rules for every analyst
+- Use only data/clean/ files (and saved raw files for quotes). Never type a number.
+- Ranks are global AND Sub-Saharan Africa, always "of N", 1 = best. Every country series carries iso3.
+- Anything resting on a pending clearance keeps its "pending_clearance" field (a later task removes them, not this one).
+- Edit only content/gravity.md, content/s5.md, analysis/gravity/, analysis/s5/, charts/gravity-*, charts/s5-* and reviews/. Do not edit content/home.md or app/.
+- Keep page text plain: short sentences, no em dashes or semicolons, no internal ids (G1.x, T1.x, F-...).
+- Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under reviews/fix/scratch/F-20261129-6/.
+- Rebuild charts only through the section scripts. run_all twice byte-identical, check_numbers.py 0 failed, check_content.py, check_cited_numbers.py and find_internal_ids.py show no new flags, validator passes.
+- Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-6.md using the AI-CHECKS.md template, "Our take" left for Cayden. Do not edit AI-CHECKS.md.
+- Do not commit. The orchestrator commits.
+
+When done, reply with a short report: what changed per done_when item, check results, anything flagged for other sections or home.
+```
+
+### 2026-11-29 23:37 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261129-7 s4 heatmap and HS4 RCA | session 44d6a598-9030-4b39-86da-d7daa647bf01
+
+```text
+You are running queue task F-20261129-7 for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Read CLAUDE.md, DECISIONS.md (especially the new "Gate 3" section at the bottom, rows G3.10, G3.15, G3.16, G3.18, and G1.5, D13), and charts/SCHEMA.md first.
+
+Keep a progress file at reviews/fix/F-20261129-7.md. If it already exists, resume from it.
+
+## Task: Gate 3 (s4): true values in the RCA heatmap, RCA at HS 4, years in s4 text, shorter note and takeaway
+
+Cayden approved these items at Gate 3 (full text in reviews/gate3-questions.md items 10, 15, 16, 18, and reviews/grade-report.md fixes 3a and 4):
+15a. The RCA heatmap (charts/s4-rca-heatmap.json, built by analysis/s4/rca.py) prints the colour cap "5" inside every cell above 5, so fish reads 5 while the takeaway says 14.9 and cocoa reads 5 while the text says 109. The z values (and frames) are stored capped at 5. Your part: store the true RCA for every cell and every year frame in the chart file (for example a data.text matrix plus matching text frames, rounded for display), keep z capped at 5 for colour, and fix the note ("Cells showing 5 mean 5 or more..."). An app task (F-20261129-11) will then make the site print the true values, so write in your progress file exactly which field holds them and its shape. Update charts/SCHEMA.md and scripts/validate_charts.py only if the new optional field needs to be allowed.
+16. RCA at HS 4 (Cayden: "Yes, if it fits before Packet 3"). Compute the Problem Set 1 top five and the 2013-to-2023 shift at HS 4 (BACI HS6 / HS4 is already in data/clean), so the "industries" are headings such as phosphoric acid, frozen fish, cement and groundnuts rather than chapters. New charts s4-top5-rca-hs4 and s4-rca-shift-hs4, names from data/clean/hs_names.csv with the same naming rule section 3 uses (see analysis/s4/common.py, which already loads analysis/s3/common.py). Place them in content/s4.md 4.1 and 4.2 with chart tokens, keep the chapter heatmap for the peer comparison, keep the wigs chapter in the chapter results (D13), and say in one or two plain sentences why HS 4 is the industry level. Update analysis/s4/takeaways.md rows 4.1 and 4.2.
+10 (s4 part). content/s4.md: the factor abundance ratios 4.5 (labour) and 0.84 (capital) are 2023 values. Add the year. (reviews/verify-report.md F7)
+18 (s4 part). Shorten the s4-labour-rca-lpi note to under 1,500 characters and the s4-chapter-detail takeaway to under 600, no fact lost.
+
+## Done when
+(1) charts/s4-rca-heatmap.json carries the true RCA for every cell and every year frame, with z still capped at 5 for colour, SCHEMA/validator updated only if needed, and the note no longer says cells showing 5 mean 5 or more. The progress file names the field. (2) New charts s4-top5-rca-hs4 and s4-rca-shift-hs4 exist, pass the validator, and are placed in content/s4.md 4.1 and 4.2. takeaways.md rows 4.1 and 4.2 updated. (3) content/s4.md gives the year (2023) for the abundance ratios 4.5 and 0.84. (4) The s4-labour-rca-lpi note is under 1,500 characters and the s4-chapter-detail takeaway under 600, no fact lost. analysis/s4 run_all byte-identical twice, check_numbers and verify_outputs 0 failed, validator (python3 scripts/validate_charts.py) passes.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- 4.1 RCA by sector, compared with 2-3 regional peers (s4-rca-heatmap, s4-rca-broad-groups, s4-top5-rca, s4-top5-peers, s4-chapter-detail, s4-rca-fuels-effect)
+- 4.2 Has comparative advantage shifted over the past decade? Which direction? (s4-rca-shift-table, s4-rca-senegal-trend, s4-rca-heatmap, s4-rca-fuels-effect, s4-fuel-share, s4-top5-rca, s4-capital-per-worker-trend)
+- 4.3 Labor-abundant, capital-abundant or resource-rich? 4.4 Does RCA match Heckscher-Ohlin? 4.5 What exporters look like (optional, no data)
+
+## Background reports
+Wave 1 source report reviews/wave1/T1.2.md (BACI, HS levels, the BACI vs WDI gap). Earlier s4 naming fix: reviews/fix/F-20261126-12.md.
+
+## Rules for every analyst
+- Use only data/clean/ files. Never type a number. Balassa RCA = (Senegal's exports of k / Senegal's total exports) / (world exports of k / world total exports). Show the formula on new charts.
+- Ranks are global AND Sub-Saharan Africa, always "of N", 1 = best. Every country series carries iso3.
+- Anything resting on a pending clearance keeps its "pending_clearance" field.
+- Edit only content/s4.md, analysis/s4/, charts/s4-*, charts/SCHEMA.md and scripts/validate_charts.py (only to allow a new optional field) and reviews/. Do not edit app/ or content/home.md (report any home sentence that needs a change in the progress file).
+- Keep page text plain: short sentences, no em dashes or semicolons, no internal ids (G1.x, T1.x, F-...).
+- Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under reviews/fix/scratch/F-20261129-7/.
+- Rebuild charts only through the section scripts. run_all twice byte-identical, check_numbers.py 0 failed, check_content.py, check_cited_numbers.py and find_internal_ids.py show no new flags, validator passes.
+- Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-7.md using the AI-CHECKS.md template, "Our take" left for Cayden. Do not edit AI-CHECKS.md.
+- Do not commit. The orchestrator commits.
+
+When done, reply with a short report: what changed per done_when item, the field name and shape for the heatmap's true values, check results, and anything flagged for home or the app.
+```
+
+### 2026-11-30 00:08 | Cayden Khullar | human prompt | session 44d6a598-9030-4b39-86da-d7daa647bf01
+
+```text
+Fallback check: if the three F-20261129-5/-6/-7 agents have not reported, keep waiting; otherwise finish Step 5-7 of queue/ORCHESTRATOR.md.
+```
+
+### 2026-11-30 01:33 | Cayden Khullar | human prompt | session 9b746200-7ca4-4c6c-bc32-50d5a3e72683
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-11-30 01:34 | Claude (directed by Cayden Khullar) -> subagent `case-study-lead` (fable) | F-20261129-5 s9/E12 fixes (resume) | session 9b746200-7ca4-4c6c-bc32-50d5a3e72683
+
+```text
+You are running queue task F-20261129-5 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read CLAUDE.md and DECISIONS.md first.
+
+**RESUME.** Your previous attempt was cut off by the usage limit. Keep a progress file at `reviews/fix/F-20261129-5.md`. It already exists: read it and continue from where it stops, do not start over. Steps 1 and 2 (reading, locating files) are done and recorded there with findings and decisions. `git status` may show partial edits from the earlier attempt. Check them against the progress file before continuing.
+
+## Task: Gate 3 (s9 and s1 E12): LNG sources, "close to", IMF series name, watch table, shorter notes
+
+Task text (workflow_ref): `reviews/gate3-questions.md` items 1, 2, 5, 11, 17 (watch table), 18 (s9 notes); `reviews/claims-report.md` failed claims 1 and 2; `reviews/verify-report.md` F2, F8; `reviews/grade-report.md` fix 5 and "Small fixes". Read those passages.
+
+**Done when:** (1) content/s9.md no longer credits the BCEAO March 2026 report with the first LNG shipment (the sentence is deleted). (2) s1-timeline-events E12 lists ANSD and BCEAO's 2024 report as sources, the BCEAO March 2026 report is gone from E12, and the World Bank June 2024 update is cited only for the expectation, or dropped. Changed through whichever script builds E12 (scripts/t16_profile_data.py or analysis/s1), with data/clean/t16_timeline_events.csv and its MANIFEST row updated if the clean file changes. (3) The s9-fiscal-balance note says the WEO deficit is "close to" the IMF staff figures, not "matching". (4) s9-debt names the IMF series (IMF analytical group "Sub-Saharan Africa", not the WEO region). (5) In content/s9.md the what-to-watch chart sits right after the verdict paragraph. (6) The notes on s9-fiscal-balance, s9-rer-under-peg and s9-growth-split are under 1,500 characters and the s9-oil-destinations takeaway is under 600, with no fact lost (move detail to the page or takeaways.md if needed). No number changes. analysis/s9 and analysis/s1 run_all byte-identical twice, both check_numbers.py 0 failed, validator passes.
+
+## Decisions that apply (DECISIONS.md, Gate 3, approved by Cayden Nov 29)
+- G3.1 Delete the s9 sentence crediting the BCEAO March 2026 report with the first LNG shipment, and drop that report from the E12 sources of s1-timeline-events.
+- G3.2 E12 keeps ANSD and BCEAO's 2024 report as its sources. The World Bank June 2024 update is cited only for the expectation, if at all.
+- G3.5 s9-fiscal-balance says the WEO deficit is "close to" the IMF staff figure, not "matching".
+- G3.11 s9-debt names the IMF series (IMF analytical group, not the WEO region).
+- G3.17 Put the case study's watch table right after the verdict (the fold of "A note on the data" blocks is the app task F-20261129-11, not yours).
+- G3.18 Shorten notes over 1,500 characters and takeaways over 600.
+- G3.4 (context) D2 widened: section 9 may use IMF, World Bank or BCEAO GDP for its ratios, footnoted on every chart. Nothing changes on the site.
+- G3.13 (context) Keep every existing pending-clearance tag. They come off later in F-20261129-12, not in this task.
+- G1.1 case study framing, D-rows from Gate 2 still apply.
+
+Your progress file already records a finding that the BCEAO March 2026 report does contain the LNG-shipment phrase (PDF p.44, para 112). The approved fix still applies. Keep that finding logged as a candidate AI-check for Cayden.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- 1.2 Historical trajectory: development phases, structural breaks (s1-income-timeline, s1-timeline-events, ...)
+- 9.1 One policy, shock or episode distinctive to Senegal
+- 9.2 Argued with our own data, limits stated (13 s9 charts, 10 limits in analysis/s9/takeaways.md)
+- X2 Dutch disease with the CFA peg twist
+
+## Wave 1 source reports
+`reviews/wave1/` (the case study and profile reports, T1.6 and T1.2-style files) if you need source background. `research/case-study-options.md`.
+
+## Notes from the queue
+Edit only content/s9.md, analysis/s9/, charts/s9-*, the E12 builder (scripts/t16_profile_data.py or analysis/s1/), data/clean/t16_timeline_events.csv and its MANIFEST row (edit the row, never run write_manifest.py), charts/s1-timeline-events.json and s1-income-timeline (only if E12 sources show there, through scripts), and reviews/. Do not edit content/home.md or app/ (report any home sentence that needs a change in the progress file). Other agents are working at the same time on gravity, s5 and s4 files: do not touch those. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/F-20261129-5/. Rebuild charts only through the section scripts. Section run_all twice byte-identical, check_numbers.py 0 failed, check_content.py, check_cited_numbers.py and find_internal_ids.py show no new flags, `.venv/bin/python scripts/validate_charts.py` passes. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-5.md. Never sign in anywhere.
+
+When finished, set Status: done in the progress file with a final report, and reply with a short summary: each done_when item met or not, checks run and their results, files changed, any home-page sentence that needs changing, and AI-check candidates.
+```
+
+### 2026-11-30 01:34 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261129-6 gravity/s5 fixes (resume) | session 9b746200-7ca4-4c6c-bc32-50d5a3e72683
+
+```text
+You are running queue task F-20261129-6 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read CLAUDE.md and DECISIONS.md first.
+
+**RESUME.** Your previous attempt was cut off by the usage limit. Keep a progress file at `reviews/fix/F-20261129-6.md`. It already exists: read it and continue from where it stops, do not start over. Steps 1 to 4 (reading) are done and the findings are recorded there (the DESTA file and row, where the old wording lives, note lengths). `git status` shows `analysis/gravity/gravity.py` and `analysis/gravity/dummies.json` already modified by that attempt. Check those edits against the progress file before continuing.
+
+## Task: Gate 3 (gravity and s5): DESTA dates Mauritania's exit, CI sentence, shorter note, years in s5 text
+
+Task text (workflow_ref): `reviews/gate3-questions.md` items 3, 10 (s5 part), 18 (gravity); `reviews/claims-report.md` failed claim 1b; `reviews/verify-report.md` F7; `reviews/grade-report.md` "Small fixes".
+
+**Done when:** (1) content/gravity.md, the gravity-coefficients note, analysis/gravity/takeaways.md and dummies.json say DESTA's list of treaties records Mauritania's withdrawal from ECOWAS in 2000, so it is not an ECOWAS partner in the 2003 to 2024 sample, citing the saved DESTA file and row, and no longer say no saved source dates it. No coefficient changes. (2) gravity-peer-distance-elasticity no longer says confidence intervals are in each bar's label (and its unused label fields are gone if they cause the console warning). (3) The gravity-coefficients note is under 1,500 characters with no fact lost. (4) content/s5.md gives the year (2022) for "Where Senegal's forward value goes" (2.12%, 1.65%, 1.58%) and Cote d'Ivoire's forwardness 0.22, and the year (2023, Penn World Table) for "human capital ranks 134 of 144". analysis/gravity and analysis/s5 run_all byte-identical twice, check_numbers 0 failed, validator passes.
+
+## Decisions that apply (DECISIONS.md)
+- G3.3 Use DESTA's wording for Mauritania: DESTA's list of treaties records its ECOWAS withdrawal in 2000, so it is not an ECOWAS partner in the 2003 to 2024 sample. No regression change.
+- G3.10 Add the year wherever page text gives a number without one (s5 part is yours).
+- G3.18 Shorten notes over 1,500 characters. Drop the confidence-interval sentence from gravity-peer-distance-elasticity.
+- G1.8 Gravity distances use the World Bank capital-coordinates fallback (pending CEPII clearance). D12 and D14 from Gate 2 (14 partners without coordinates, 0.15% of trade).
+- G1.2 TiVA is the main GVC source for SEN and CIV, regional ranks "of 8 Sub-Saharan economies".
+- G3.13 (context) Keep every existing pending-clearance tag. They come off later in F-20261129-12.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- 3.7 Does trade follow gravity? (our regression). X1 Gravity regression (OLS + PPML) with plain-English results.
+- 5.1 Value-added vs gross exports. 5.2 GVC participation backward + forward. 5.3 Upstream or downstream? 5.4 Most GVC-integrated sectors.
+
+## Wave 1 source reports
+`reviews/wave1/` (the gravity/BACI/DESTA and TiVA reports) if you need background.
+
+## Notes from the queue
+Edit only content/gravity.md, content/s5.md, analysis/gravity/, analysis/s5/, charts/gravity-*, charts/s5-* and reviews/. Do not edit content/home.md or app/. Other agents are working at the same time on s9, s1 and s4 files: do not touch those. The AI-CHECKS.md entry for the earlier Mauritania error already points to this task. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/F-20261129-6/. Rebuild charts only through the section scripts. Section run_all (or gravity.py, the only gravity script) twice byte-identical, check_numbers.py 0 failed, check_content.py, check_cited_numbers.py and find_internal_ids.py show no new flags, `.venv/bin/python scripts/validate_charts.py` passes. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-6.md. Never sign in anywhere.
+
+When finished, set Status: done in the progress file with a final report, and reply with a short summary: each done_when item met or not, checks run and their results, files changed, and AI-check candidates.
+```
+
+### 2026-11-30 01:34 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261129-7 s4 RCA fixes (resume) | session 9b746200-7ca4-4c6c-bc32-50d5a3e72683
+
+```text
+You are running queue task F-20261129-7 for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read CLAUDE.md and DECISIONS.md first.
+
+**RESUME.** Your previous attempt was cut off by the usage limit. Keep a progress file at `reviews/fix/F-20261129-7.md`. It already exists: read it and continue from where it stops, do not start over. Step 1 (reading), the HS 4 exploration and the design decisions are recorded there, with baseline hashes in `reviews/fix/scratch/F-20261129-7/hashes_baseline.txt`. `git status` shows `analysis/s4/common.py`, `labour_test.py`, `rca.py` and `run_all.py` already modified by that attempt. Check those edits against the progress file before continuing.
+
+## Task: Gate 3 (s4): true values in the RCA heatmap, RCA at HS 4, years in s4 text, shorter note and takeaway
+
+Task text (workflow_ref): `reviews/gate3-questions.md` items 15 (heatmap data), 16, 10 (s4 part), 18 (s4); `reviews/grade-report.md` fixes 3a and 4 and "Small fixes"; `reviews/verify-report.md` F7.
+
+**Done when:** (1) charts/s4-rca-heatmap.json carries the true RCA for every cell and every year frame (for example a data.text matrix with matching text frames, rounded for display), with z still capped at 5 for colour, charts/SCHEMA.md and scripts/validate_charts.py updated only if the new field needs it, and the note no longer says cells showing 5 mean 5 or more. The progress file says exactly which field holds the true values, for the app task that follows (fill the "Heatmap true-value field (for F-20261129-11)" section). (2) New charts s4-top5-rca-hs4 and s4-rca-shift-hs4 (the Problem Set 1 top five and the 2013 to 2023 shift at HS 4, from data/clean BACI, names from data/clean/hs_names.csv with the section 3 naming rule), placed in content/s4.md 4.1 and 4.2 with chart tokens. The chapter heatmap stays for the peer comparison, and the page says why HS 4 is the industry level. takeaways.md rows 4.1 and 4.2 updated. (3) content/s4.md gives the year (2023) for the abundance ratios 4.5 (labour) and 0.84 (capital). (4) The s4-labour-rca-lpi note is under 1,500 characters and the s4-chapter-detail takeaway under 600, no fact lost. analysis/s4 run_all byte-identical twice, check_numbers and verify_outputs 0 failed, validator passes.
+
+## Decisions that apply (DECISIONS.md)
+- G3.15 Fix the chart defects: the RCA heatmap prints the true value (the cap is for colour only). The app part is F-20261129-11, yours is the data.
+- G3.16 RCA at HS 4 for the top five and the decade shift, keeping the chapter heatmap for peers.
+- G3.10 Add the year wherever page text gives a number without one (s4 part is yours).
+- G3.18 Shorten notes over 1,500 characters and takeaways over 600.
+- G1.5 BACI for product mix, partners, RCA and gravity. Senegal series start in 2003. Footnote the BACI vs WDI gap.
+- D13 and the other Gate 2 rows on s4 still apply.
+- G3.13 (context) Keep every existing pending-clearance tag.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- 4.1 RCA by sector, compared with 2-3 regional peers
+- 4.2 Has comparative advantage shifted over the past decade? Which direction?
+- 4.3 Labor-abundant, capital-abundant or resource-rich? Evidence (K/L ratio, resource rents % GDP)
+- 4.4 Does RCA match the Heckscher-Ohlin prediction?
+- 4.5 Exporters (optional, no data, stated)
+
+## Wave 1 source reports
+`reviews/wave1/T1.2.md` (BACI and HS names) and the PWT report in `reviews/wave1/`.
+
+## Notes from the queue
+Edit only content/s4.md, analysis/s4/, charts/s4-*, charts/SCHEMA.md and scripts/validate_charts.py (only to allow a new optional field) and reviews/. Do not edit app/ (F-20261129-11 makes the app print the true values) or content/home.md (report any home sentence that needs a change in the progress file). Other agents are working at the same time on s9, s1, gravity and s5 files: do not touch those. Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/F-20261129-7/. Rebuild charts only through the section scripts. Section run_all twice byte-identical, check_numbers.py 0 failed, verify_outputs 0 failed, check_content.py, check_cited_numbers.py and find_internal_ids.py show no new flags, `.venv/bin/python scripts/validate_charts.py` passes. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-7.md. Never sign in anywhere.
+
+When finished, set Status: done in the progress file with a final report, and reply with a short summary: each done_when item met or not, checks run and their results, files changed, the exact heatmap true-value field names, any home-page sentence that needs changing, and AI-check candidates.
+```

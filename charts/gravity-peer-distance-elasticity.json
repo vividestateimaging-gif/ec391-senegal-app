@@ -19,9 +19,6 @@
     "y": [
      -2.374
     ],
-    "label": [
-     "-2.37 (95% CI -2.78 to -1.96), GDP elasticity 0.77, N = 3455"
-    ],
     "ci_low": [
      -2.784
     ],
@@ -37,9 +34,6 @@
     ],
     "y": [
      -2.647
-    ],
-    "label": [
-     "-2.65 (95% CI -3.12 to -2.18), GDP elasticity 1.07, N = 3466"
     ],
     "ci_low": [
      -3.116
@@ -57,9 +51,6 @@
     "y": [
      -2.321
     ],
-    "label": [
-     "-2.32 (95% CI -2.69 to -1.95), GDP elasticity 1.32, N = 3347"
-    ],
     "ci_low": [
      -2.692
     ],
@@ -76,9 +67,6 @@
     "y": [
      -1.562
     ],
-    "label": [
-     "-1.56 (95% CI -2.18 to -0.94), GDP elasticity 0.93, N = 2861"
-    ],
     "ci_low": [
      -2.18
     ],
@@ -93,9 +81,6 @@
     ],
     "y": [
      -1.46
-    ],
-    "label": [
-     "-1.46, Ramondo's slide 8"
     ]
    }
   ]
@@ -117,7 +102,7 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "Same specification for every exporter: log exports on log partner GDP and log distance from the exporter's capital, pooled 2003-2024 with year effects, positive flows, standard errors clustered by partner. Partner universe is every BACI importer with World Bank coordinates and WDI GDP. The 95% confidence intervals are in each bar's label. Coordinate caveats: Cote d'Ivoire's World Bank point is labelled Yamoussoukro but sits at Abidjan, and Mali's point sits 115 km from Bamako. These coordinates are a fallback pending the professor's approval of the CEPII Gravity dataset. Sample and distance caveats: see the coefficients table. Class benchmarks: Ramondo's gravity deck (EC391, Oct 27 2026), slide 8, OLS on a world sample with CEPII and UN Comtrade data, distance elasticity -1.12 in 2000 and -1.46 in 2024. Slide 27, Feyrer's Suez Canal study, sea-distance elasticity -0.46. Senegal: -2.37 (SE 0.21), GDP elasticity 0.77, R squared 0.39, N 3455. Côte d'Ivoire: -2.65 (SE 0.24), GDP elasticity 1.07, R squared 0.50, N 3466. Ghana: -2.32 (SE 0.19), GDP elasticity 1.32, R squared 0.56, N 3347. Mali: -1.56 (SE 0.32), GDP elasticity 0.93, R squared 0.33, N 2861.",
+ "note": "Same specification for every exporter: log exports on log partner GDP and log distance from the exporter's capital, pooled 2003-2024 with year effects, positive flows, standard errors clustered by partner. Partner universe is every BACI importer with World Bank coordinates and WDI GDP. Coordinate caveats: Cote d'Ivoire's World Bank point is labelled Yamoussoukro but sits at Abidjan, and Mali's point sits 115 km from Bamako. These coordinates are a fallback pending the professor's approval of the CEPII Gravity dataset. Sample and distance caveats: see the coefficients table. Class benchmarks: Ramondo's gravity deck (EC391, Oct 27 2026), slide 8, OLS on a world sample with CEPII and UN Comtrade data, distance elasticity -1.12 in 2000 and -1.46 in 2024. Slide 27, Feyrer's Suez Canal study, sea-distance elasticity -0.46. Each exporter's estimate, with its 95% confidence interval: Senegal: -2.37 (SE 0.21, 95% CI -2.78 to -1.96), GDP elasticity 0.77, R squared 0.39, N 3455. Côte d'Ivoire: -2.65 (SE 0.24, 95% CI -3.12 to -2.18), GDP elasticity 1.07, R squared 0.50, N 3466. Ghana: -2.32 (SE 0.19, 95% CI -2.69 to -1.95), GDP elasticity 1.32, R squared 0.56, N 3347. Mali: -1.56 (SE 0.32, 95% CI -2.18 to -0.94), GDP elasticity 0.93, R squared 0.33, N 2861.",
  "takeaway": "Senegal's distance elasticity of -2.37 compares with Côte d'Ivoire -2.65, Ghana -2.32, Mali -1.56. Distance bites harder for Côte d'Ivoire than for Senegal. All four are steeper than the class world-sample estimate of -1.46 for 2024, so for these West African exporters distance matters more than in the world average.",
  "rubric_rows": [
   "3.7",

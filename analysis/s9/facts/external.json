@@ -124,8 +124,11 @@
   "summary": "0.5% of GDP in 2022 and 0.9% in 2023, 1.6% a year on average over 2024 to 2040, about 1.5% over 25 years and around 3% at the 2030 peak"
  },
  "ten_percent_rule": "10",
+ "ten_percent_quote": "at least 10 percent of oil and gas revenues allocated to the intergenerational fund each year",
+ "ten_percent_source": "IMF Country Report 23/250 (July 2023), Annex IV (printed p.50)",
  "imf_deficit_2024": 13.4,
  "imf_deficit_2025": 6.4,
+ "imf_deficit_quote": "from 13.4 percent of GDP in 2024 to 6.4 percent of GDP in 2025",
  "ca": {
   "2010": -3.5,
   "2011": -6.5,

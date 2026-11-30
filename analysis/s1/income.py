@@ -51,6 +51,7 @@ SOURCE_SHORT = {
     "BCEAO-BDP24": "BCEAO balance of payments report",
     "BCEAO-RPM2409": "BCEAO monetary policy report",
     "BCEAO-RPM2603": "BCEAO monetary policy report",
+    "ANSD-BMSCE2605": "ANSD monthly trade bulletin",
     "WB-CPF20": "World Bank Country Partnership Framework",
     "WB-SAL80": "World Bank news release",
     "WB-IEG89": "World Bank OED evaluation",

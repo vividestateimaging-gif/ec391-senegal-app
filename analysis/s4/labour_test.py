@@ -236,41 +236,44 @@ def main() -> None:
         )
     takeaway = f"{abundant_txt}, {rca_txt} {lpi_txt}{link_txt}"
 
-    lpi_ssa_txt = and_list(
-        [f"{r['name']} {r['lpi']['regional']} of {r['lpi']['regional_n']}" for r in rows if r["lpi"] and r["lpi"]["regional"] is not None]
-    )
-    lpi_new_txt = and_list([f"{by[c]['name']} {v['global']} of {v['global_n']}" for c, v in lpi_new.items()])
-    ratios_txt = and_list([f"{r['name']} {r['labour_ratio']:.1f}" for r in rows if r["labour_ratio"] is not None])
-    comb_txt = and_list([f"{r['name']} {fmt_rca(comb[r['iso3']])}" for r in rows])
+    def of_n_list(items: list[tuple[str, int, int]]) -> str:
+        """'(of 39): Senegal 28, Ghana 18' when every rank in the list shares one N, else 'Senegal 28 of 39 and Ghana 18 of 40'."""
+        ns = {n for _, _, n in items}
+        if items and len(ns) == 1:
+            return f"(of {ns.pop()}): " + ", ".join(f"{name} {r}" for name, r, _ in items)
+        return ": " + and_list([f"{name} {r} of {n}" for name, r, n in items])
+
+    lpi_ssa_txt = of_n_list([(r["name"], r["lpi"]["regional"], r["lpi"]["regional_n"]) for r in rows if r["lpi"] and r["lpi"]["regional"] is not None])
+    lpi_new_txt = of_n_list([(by[c]["name"], v["global"], v["global_n"]) for c, v in lpi_new.items()])
+    ratios_txt = ", ".join(f"{r['name']} {r['labour_ratio']:.1f}" for r in rows if r["labour_ratio"] is not None)
     comparators_txt = and_list([names[c] for c in present])
     n_rank = int(len(comb_econ))
-    rank_txt = and_list(
-        [
-            f"{r['name']} {r['combined_rank']['global']}"
-            + (f" ({r['combined_rank']['regional']} of {r['combined_rank']['regional_n']} in Sub-Saharan Africa)" if r["iso3"] == FOCUS else "")
-            for r in rows
-            if r["combined_rank"]["global"] is not None
-        ]
+    rank_txt = ", ".join(
+        f"{r['name']} {r['combined_rank']['global']}"
+        + (f" ({r['combined_rank']['regional']} of {r['combined_rank']['regional_n']} in Sub-Saharan Africa)" if r["iso3"] == FOCUS else "")
+        for r in rows
+        if r["combined_rank"]["global"] is not None
     )
+    # Kept under 1,500 characters (Gate 3, G3.18). Every fact of the longer wording it replaced is still on the chart: the six
+    # combined RCAs are the bars of the last group (the takeaway gives Senegal's and the range), and the note keeps the
+    # chapters, the reference year, the log scale and its range, the benchmark countries, the six labour ratios, the LPI
+    # definition and edition rule, the Sub-Saharan and newest-edition LPI ranks, the combined-RCA ranks and the lecture caveat.
     note = (
-        f"{RCA_FORMULA} HS 61 and 62 are knitted and woven apparel and HS 64 is footwear, the labour-intensive goods a labour-abundant "
-        f"country is expected to export under Heckscher-Ohlin. The last group treats the three chapters as one product: {comb_txt}. "
-        f"{YEAR} is the latest complete BACI year. The bars sit on a log scale so values from {fmt_rca(min(v for s in ser for v in s['y'] if v))} "
-        f"to {fmt_rca(max(v for s in ser for v in s['y'] if v))} fit one chart, and 1 is the line between an advantage and none. "
-        + (
-            f"{comparators_txt} {'is' if len(present) == 1 else 'are'} the benchmark for what the prediction looks like when it holds. "
-            if present
-            else ""
-        )
+        f"{RCA_FORMULA} HS 61 and 62 are knitted and woven apparel and HS 64 footwear, the labour-intensive goods Heckscher-Ohlin "
+        f"expects a labour-abundant country to export"
+        + (f", and {comparators_txt} show{'' if len(present) > 1 else 's'} the prediction holding. " if present else ". ")
+        + f"The last group treats the three chapters as one product. {YEAR} is the latest complete BACI year. "
+        f"Log scale, so values from {fmt_rca(min(v for s in ser for v in s['y'] if v))} to {fmt_rca(max(v for s in ser for v in s['y'] if v))} "
+        f"fit one chart, and 1 separates an advantage from none. "
         + (f"{and_list([names.get(c, c) for c in missing])} {'is' if len(missing) == 1 else 'are'} not in the clean BACI file, so only the peers are shown. " if missing else "")
-        + f"Labour abundance by her second measure, share of the world's workers over share of world GDP (PWT {pwt_year}, {n_pwt} World Bank economies): {ratios_txt}. "
-        + f"LPI = World Bank Logistics Performance Index, overall score, rank 1 = best logistics. Ranks are computed from the {edition} score, "
-        f"ties share the better rank, and equal the official LPI ranks for all {n_word}. {edition} is Senegal's latest edition, because Senegal is not in LPI {newest}. "
-        f"Sub-Saharan Africa LPI ranks in {edition}: {lpi_ssa_txt}. "
-        + (f"LPI {newest} ranks for the countries it covers: {lpi_new_txt}. " if lpi_new else "")
-        + f"Rank on the combined RCA among the {n_rank} World Bank economies exporting in {YEAR} (1 = highest): {rank_txt}. "
+        + f"Labour ratio, her second abundance measure (share of the world's workers over share of world GDP, PWT {pwt_year}, {n_pwt} World Bank economies): {ratios_txt}. "
+        + f"LPI = World Bank Logistics Performance Index overall score, rank 1 = best, from the {edition} score (ties share the better rank) "
+        f"and equal to the official ranks for all {n_word}. {edition} is Senegal's latest edition (it is not in LPI {newest}). "
+        f"Sub-Saharan Africa LPI {edition} ranks {lpi_ssa_txt}. "
+        + (f"LPI {newest} ranks where covered {lpi_new_txt}. " if lpi_new else "")
+        + f"Combined RCA rank of the {n_rank} World Bank economies exporting in {YEAR} (1 = highest): {rank_txt}. "
         + (f"{n_zero} bar{'s' if n_zero != 1 else ''} missing: the country exported nothing in that chapter. " if n_zero else "")
-        + f"A comparison across {n_word} countries is not a formal test of Heckscher-Ohlin (her lecture of {lecture})."
+        + f"{n_word.capitalize()} countries are not a formal test of Heckscher-Ohlin (her lecture of {lecture})."
     )
     write_chart(
         {

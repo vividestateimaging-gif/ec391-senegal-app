@@ -30,7 +30,7 @@ Conventions: every country series carries its `iso3`, so the peer switcher works
 
 ## `data` shapes
 - `line` / `bar` / `stacked_bar` / `scatter`: `{"series": [{"name": "Senegal", "iso3": "SEN", "x": [...], "y": [...]}]}` (scatter may add `"size"` and `"label"` lists)
-- `heatmap`: `{"x": [...], "y": [...], "z": [[...]], "frames": {"2013": [[...]], "2023": [[...]]}}` (`frames` only with the year slider)
+- `heatmap`: `{"x": [...], "y": [...], "z": [[...]], "frames": {"2013": [[...]], "2023": [[...]]}}` (`frames` only with the year slider). Optional, when the colour scale is capped: `"z_cap": 5` (where the colour stops), `"text": [[...]]` (the true value of every cell, same shape as `z`, printed in the cell and the tooltip) and `"text_frames": {"2013": [[...]], ...}` (same keys as `frames`). `z` and `frames` then hold the capped values for colour only.
 - `radar`: `{"axes": [...], "series": [{"name": ..., "iso3": ..., "values": [...]}]}`
 - `table`: `{"columns": [...], "rows": [[...]]}`
 - `treemap`: `{"labels": [...], "parents": [...], "values": [...]}`

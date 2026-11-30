@@ -55,7 +55,8 @@ from common import (
 )
 
 SCRIPT = "analysis/s4/rca.py"
-HEATMAP_CAP = 5.0  # display cap for the heatmap color scale, stated in the note
+HEATMAP_CAP = 5.0  # cap for the heatmap colour scale only (the cells print the true RCA), stated in the note
+TAKEAWAY_NAME_MAX = 40  # longest official heading name spelled out in the s4-chapter-detail takeaway (longer ones stay in the table)
 MIN_SHARE_SHIFT = 0.005  # shift table: keep chapters that reached 0.5% of exports in at least one of the years shown
 PRIMARY_GROUPS = {"Agriculture and food", "Fish", "Fuels and mining"}
 GROUP_ORDER = ["Agriculture and food", "Fish", "Fuels and mining", "Chemicals", "Manufacturing", "Other"]
@@ -258,37 +259,58 @@ def main() -> None:
     rows = sorted(sel, key=lambda k: -float(sen23.get(k, 0.0)))
     row_labels = [short_label(k, pg) for k in rows]
 
-    def frame(year: int) -> list[list[float | None]]:
+    def frame(year: int, cap: float | None) -> list[list[float | None]]:
+        """One matrix (rows x countries) of RCA values for `year`, capped at `cap` for the colour scale or uncapped (None)."""
         z = []
         for k in rows:
             line = []
             for c in default:
-                v = pick(rca_all, c, year)["rca"].get(k, 0.0)
-                line.append(rca_round(min(float(v), HEATMAP_CAP)))
+                v = float(pick(rca_all, c, year)["rca"].get(k, 0.0))
+                line.append(rca_round(min(v, cap) if cap is not None else v))
             z.append(line)
         return z
 
-    frames = {str(y): frame(y) for y in FRAME_YEARS}
+    # Gate 3 (G3.15): the colour scale is capped at HEATMAP_CAP so one deep red does not flatten every other cell, but the
+    # value printed in a cell is the true RCA. data.z and data.frames stay capped (colour), data.text and data.text_frames
+    # carry the true values, same shape and keys, and data.z_cap says where the colour stops. Until this fix the chart file
+    # held only the capped values, so the site printed "5" where the RCA was 14.9 or 109 (reviews/ai-checks/T5.3-r4.md).
+    frames = {str(y): frame(y, HEATMAP_CAP) for y in FRAME_YEARS}
+    true_frames = {str(y): frame(y, None) for y in FRAME_YEARS}
+    # The highest true value on the opening frame, named in the note as the example of a capped cell.
+    open_true = true_frames[str(LATEST_COMPLETE)]
+    i_max, j_max = max(((i, j) for i in range(len(rows)) for j in range(len(default))), key=lambda ij: open_true[ij[0]][ij[1]])
+    cap_example = f"{names[default[j_max]]}'s {row_labels[i_max]} at {open_true[i_max][j_max]:g}"
+    n_capped_open = sum(1 for line in open_true for v in line if v >= HEATMAP_CAP)
     sen_top_label = row_labels[0]
     write_chart(
         {
             "id": "s4-rca-heatmap",
             "section": "4",
             "title": "Revealed comparative advantage by HS chapter, Senegal and peers",
-            "subtitle": f"Balassa RCA, {FRAME_YEARS[0]} to {FRAME_YEARS[-1]} (use the slider). Colour centred on 1.",
+            "subtitle": f"Balassa RCA, {FRAME_YEARS[0]} to {FRAME_YEARS[-1]} (use the slider). Colour centred on 1 and capped at {HEATMAP_CAP:g}, cell numbers are the true values.",
             "type": "heatmap",
             "x_label": "Country",
-            "y_label": "HS 2002 chapter (RCA capped at 5 for colour)",
+            "y_label": f"HS 2002 chapter (colour capped at RCA {HEATMAP_CAP:g}, numbers not capped)",
             "units": "RCA index (1 = same export share as the world)",
             "year_slider": True,
             # The main view is the latest complete year, the year the rows, note and takeaway describe (the app's slider opens on it too).
-            "data": {"x": [names[c] for c in default], "y": row_labels, "z": frames[str(LATEST_COMPLETE)], "frames": frames, "zmid": 1},
+            "data": {
+                "x": [names[c] for c in default],
+                "y": row_labels,
+                "z": frames[str(LATEST_COMPLETE)],
+                "frames": frames,
+                "text": true_frames[str(LATEST_COMPLETE)],
+                "text_frames": true_frames,
+                "z_cap": HEATMAP_CAP,
+                "zmid": 1,
+            },
             "sources": srcs_rca,
             "note": (
                 f"{RCA_FORMULA} Chapters shown: every chapter where {', '.join(names[c] for c in default)} has RCA of 1 or more "
                 f"and at least 1% of its exports in {LATEST_COMPLETE}, plus Senegal's ten largest export chapters in {LATEST_COMPLETE} and {LATEST}. "
                 f"The chart opens on {LATEST_COMPLETE}, the latest complete BACI year. "
-                f"Rows are sorted by Senegal's {LATEST_COMPLETE} RCA. Cells showing {HEATMAP_CAP:.0f} mean {HEATMAP_CAP:.0f} or more, exact values are in the top-5 table. "
+                f"Rows are sorted by Senegal's {LATEST_COMPLETE} RCA. The colour scale stops at {HEATMAP_CAP:g}, so every cell of {HEATMAP_CAP:g} or more gets the same deepest shade "
+                f"({n_capped_open} cells in {LATEST_COMPLETE}), while the number printed in each cell is the true RCA, up to {cap_example} in {LATEST_COMPLETE}. "
                 f"Exports are CEPII BACI mirror-reconciled values. {NOTE_LATEST}"
             ),
             "takeaway": (
@@ -606,6 +628,16 @@ def main() -> None:
     }
     primary_d = [d for d in res_d if grp[d["hs2"]] in PRIMARY_GROUPS or d["hs2"] == "28"][:5]
     manuf_d = [d for d in res_d if grp[d["hs2"]] == "Manufacturing"]
+
+    def heading_ref(d: dict) -> str:
+        """'HS 0303 (Fish, frozen)' when the shortened official name fits the takeaway, else the code alone.
+
+        Takeaways are capped at 600 characters (Gate 3, G3.18). The official names of HS 2523, 2710 and 6704 run to 80 to 107
+        characters each, so names longer than TAKEAWAY_NAME_MAX are left to the table column, which always carries them.
+        """
+        name = d["lead_name"]
+        return f"HS {d['lead_hs4']} ({name})" if len(name) <= TAKEAWAY_NAME_MAX else f"HS {d['lead_hs4']}"
+
     write_chart(
         {
             "id": "s4-chapter-detail",
@@ -637,11 +669,11 @@ def main() -> None:
                 )
             ),
             "takeaway": (
-                "Each chapter-level advantage is really one or two products. "
-                + " ".join(f"HS {d['lead_hs4']} ({d['lead_name']}) is {d['lead_share_of_chapter_pct']:.0f}% of chapter {d['hs2']}." for d in primary_d)
+                "Each chapter-level advantage is really one or two products (the table names every heading). "
+                + " ".join(f"{heading_ref(d)} is {d['lead_share_of_chapter_pct']:.0f}% of {d['label']}." for d in primary_d)
                 + " "
                 + " ".join(
-                    f"The manufacturing entry, chapter {d['hs2']}, is {d['lead_share_of_chapter_pct']:.0f}% HS {d['lead_hs4']} ({d['lead_name']}), a niche at {d['chapter_share_pct']}% of exports."
+                    f"The manufacturing entry, {d['label']}, is {d['lead_share_of_chapter_pct']:.0f}% {heading_ref(d)}, a niche at {d['chapter_share_pct']}% of exports."
                     for d in manuf_d
                 )
             ),

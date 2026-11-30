@@ -153,7 +153,7 @@ Freeze (Mon Dec 7): `Run T6.5: log the Packet 3 replies, run all three checkers 
 
 ---
 
-## T7. Submit (Tue Dec 8)
+## T7. Submit (Sat Dec 5, fallback Tue Dec 8)
 
 ```
 Run T7: build submission/ with a README holding the live link, plus prompt-log/PROMPTS.md, prompt-log/OTHER-TOOLS.md and AI-CHECKS.md. Confirm every RUBRIC-CHECKLIST.md row is verified. Tell me exactly what to upload to Blackboard.
