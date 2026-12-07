@@ -1181,3 +1181,19 @@
   - New fix tasks: none. Optional wording idea for Cayden in NEEDS-YOU item 4. No AI-check candidates. Prompt-log hook recorded the agent prompt, no errors.
   - Blocked this round: my combined log, commit and push command was refused by the permission guard (shell operators). Re-ran as single commands.
   - Next: no agent task is ready until Thu Dec 3 (F-20261129-12, T6.3, P3-BUILD). Waiting on Cayden for P2-SEND, F-20261125-10 and the redeploy.
+    - The checker's list now matches the source list on the Methods page exactly, both approved and pending. All 20 charts that use a UN source were already on `comtradeapi.un.org`, so all 146 charts still pass.
+    
+    **F-20261130-2 (one agent): the section 3 paragraph leading into gravity is visible again.**
+    - It had been hidden inside the folded "A note on the data" block. It now sits just above that heading, word for word the same.
+    - The page checks give the same results before and after: no warnings and no unsourced numbers.
+    
+    The app builds. `queue/NEEDS-YOU.md` is rewritten. One new optional item: the moved paragraph starts "these partner patterns", and "the partner patterns of 3.4 and 3.5" would read more clearly. Write "tighten the s3 bridge" if you want that change.
+    
+    **Blocked:** my combined command to write the log, commit and push was refused because it chained several commands together. I re-ran the steps one at a time and they all worked.
+    
+    **Next:** no agent task can run until Thu Dec 3, when the clearance cleanup and full recheck open. Until then the queue is waiting on you:
+    - Redeploy with `vercel deploy --prod --yes`. The live site doesn't have any Gate 3 fixes yet.
+    - Send Packet 2.
+    - Email Ramondo, then go to office hours Tuesday.
+    - Install poppler and re-run the blocs builder (task F-20261125-10).
+- 08:11 stopped: WAITING

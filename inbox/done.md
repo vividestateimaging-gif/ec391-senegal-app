@@ -1,0 +1,1 @@
+Packet 2: sent, and approved by the group (Cayden confirmed Mon Dec 7, 2:06pm ET, via Claude chat). Mark P2-SEND done. If the group's replies get pasted later, they go in inbox/group-packet2.md for CONTRIBUTIONS.md.

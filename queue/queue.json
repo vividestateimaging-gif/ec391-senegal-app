@@ -616,9 +616,9 @@
    "not_before": null,
    "workflow_ref": "approvals/",
    "done_when": "Cayden sends it and drops replies in inbox/",
-   "status": "needs_human",
+   "status": "done",
    "attempts": 0,
-   "notes": "Nov 29 23:29: Cayden approved Packet 2 (inbox/processed/done.md, 23:18). The PDF was rebuilt the same night with the new Packet 3 dates (Thu Dec 3, reply by Fri Dec 4). Not sent yet. P2-BUILD done Nov 29. Send Mon Nov 30 in the group chat: attach approvals/Packet-2-Senegal-App-Review.pdf and paste the message in approvals/APPROVALS.md A5. Then drop inbox/done.md saying \"sent Packet 2\" with the date, and paste replies into inbox/group-packet2.md."
+   "notes": "DEC 7 SCHEDULE (Cayden): Packet 2 sent and approved by the group (Cayden confirmed Dec 7). Nov 29 23:29: Cayden approved Packet 2 (inbox/processed/done.md, 23:18). The PDF was rebuilt the same night with the new Packet 3 dates (Thu Dec 3, reply by Fri Dec 4). Not sent yet. P2-BUILD done Nov 29. Send Mon Nov 30 in the group chat: attach approvals/Packet-2-Senegal-App-Review.pdf and paste the message in approvals/APPROVALS.md A5. Then drop inbox/done.md saying \"sent Packet 2\" with the date, and paste replies into inbox/group-packet2.md."
   },
   {
    "id": "T6.1",
@@ -674,12 +674,12 @@
     "F-20261130-1",
     "F-20261130-2"
    ],
-   "not_before": "2026-12-03",
+   "not_before": "2026-12-08",
    "workflow_ref": "WORKFLOW.md T6.3",
    "done_when": "All inbox feedback applied, checkers re-run clean",
    "status": "todo",
    "attempts": 0,
-   "notes": "NOV 29 SCHEDULE MOVED EARLIER (Cayden): run on Thu Dec 3, after the Gate 3 fix tasks from inbox/gate3-notes.md are done, after the Packet 2 reply window closes (Wed Dec 2, 11:59pm) and after Ramondo's office hours on Tue Dec 1 (her answers go in inbox/ramondo-reply.md). Also take in any group replies in inbox/group-packet2.md. "
+   "notes": "DEC 7 SCHEDULE (Cayden): Final full recheck runs Tue Dec 8 after the clearance cleanup. NOV 29 SCHEDULE MOVED EARLIER (Cayden): run on Thu Dec 3, after the Gate 3 fix tasks from inbox/gate3-notes.md are done, after the Packet 2 reply window closes (Wed Dec 2, 11:59pm) and after Ramondo's office hours on Tue Dec 1 (her answers go in inbox/ramondo-reply.md). Also take in any group replies in inbox/group-packet2.md. "
   },
   {
    "id": "T6.4",
@@ -694,9 +694,9 @@
    "not_before": null,
    "workflow_ref": "WORKFLOW.md T6.4",
    "done_when": "Slides built, or task marked skipped because presentations are not confirmed",
-   "status": "todo",
+   "status": "skipped",
    "attempts": 0,
-   "notes": ""
+   "notes": "DEC 7 SCHEDULE (Cayden): Skipped: none of Ramondo's messages through Dec 7 announce presentations. Reopen only if Cayden says presentations are on. "
   },
   {
    "id": "P3-BUILD",
@@ -708,12 +708,12 @@
    "depends_on": [
     "T6.3"
    ],
-   "not_before": "2026-12-03",
+   "not_before": "2026-12-08",
    "workflow_ref": "WORKFLOW.md Phase 6 P3",
    "done_when": "approvals/Packet-3 message + PDF, reply-by Mon Dec 7",
    "status": "todo",
    "attempts": 0,
-   "notes": "NOV 29 SCHEDULE MOVED EARLIER (Cayden): Packet 3 goes out Thu Dec 3, reply by Fri Dec 4 11:59pm, no reply counts as approval. Submission target is now Sat Dec 5 (fallback Tue Dec 8, hard deadline Fri Dec 11 11:59pm). "
+   "notes": "DEC 7 SCHEDULE (Cayden): Build Packet 3 Tue Dec 8 after T6.3. Cayden sends it Wed Dec 9, replies by Thu Dec 10, 12pm ET, no reply counts as approval. Submit Thu Dec 10 (hard deadline Fri Dec 11, 11:59pm). NOV 29 SCHEDULE MOVED EARLIER (Cayden): Packet 3 goes out Thu Dec 3, reply by Fri Dec 4 11:59pm, no reply counts as approval. Submission target is now Sat Dec 5 (fallback Tue Dec 8, hard deadline Fri Dec 11 11:59pm). "
   },
   {
    "id": "P3-SEND",
@@ -742,12 +742,12 @@
    "depends_on": [
     "P3-BUILD"
    ],
-   "not_before": "2026-12-05",
+   "not_before": "2026-12-10",
    "workflow_ref": "WORKFLOW.md T6.5",
    "done_when": "Checkers clean, tag v1.0",
    "status": "todo",
    "attempts": 0,
-   "notes": "NOV 29 SCHEDULE MOVED EARLIER (Cayden): freeze Sat Dec 5 once Packet 3's reply window closes, then T7 builds the bundle the same day for upload Sat Dec 5. "
+   "notes": "DEC 7 SCHEDULE (Cayden): Freeze Thu Dec 10 after the Packet 3 reply window closes at 12pm ET, then T7 builds the bundle the same day and Cayden uploads Thu Dec 10. NOV 29 SCHEDULE MOVED EARLIER (Cayden): freeze Sat Dec 5 once Packet 3's reply window closes, then T7 builds the bundle the same day for upload Sat Dec 5. "
   },
   {
    "id": "T7",
@@ -764,7 +764,7 @@
    "done_when": "submission/ ready, every RUBRIC-CHECKLIST row verified",
    "status": "todo",
    "attempts": 0,
-   "notes": ""
+   "notes": "DEC 7 SCHEDULE (Cayden): Build the bundle Thu Dec 10 right after the freeze. "
   },
   {
    "id": "T7-UPLOAD",
@@ -1702,12 +1702,12 @@
     "F-20261129-11",
     "F-20261130-2"
    ],
-   "not_before": "2026-12-03",
+   "not_before": "2026-12-08",
    "workflow_ref": "DECISIONS.md G3.13; reviews/grade-report.md fix 1 (the list of files); SOURCES.md fallbacks; DECISIONS.md G1.6, G1.8, G1.9",
    "done_when": "Only if no Ramondo answer was processed by the time this runs (check inbox/processed/ for a Ramondo reply and DECISIONS.md for a Ramondo section). The orchestrator first marks G1.6, G1.8 and G1.9 final in DECISIONS.md. Then every pending_clearance field is gone from charts/ (through the section scripts), every '(pending clearance)' phrase is gone from content/ and analysis/*/takeaways.md, facts that rest only on an uncleared source use the approved fallback named in DECISIONS.md or are cut (for example the AU sentence in s7 7.2 if the official texts stay uncleared), and each affected page states the final choice in one plain footnote (capital-to-capital distances, both poverty lines, the official texts used for dates only or dropped). Every section's run_all byte-identical twice, check_numbers 0 failed, validator passes",
    "status": "todo",
    "attempts": 0,
-   "notes": "Added Nov 29 23:29 from Cayden's Gate 3 answer 13: he asks Ramondo at office hours on Tue Dec 1. If there is no answer by Wed Dec 2 at 6pm, the fallbacks become final. If her answer arrives first, the orchestrator applies it as a Ramondo reply and rewrites or skips this task. Edit content/, analysis/, charts/ (through scripts), config/ and reviews/. Do not edit app/ (F-20261129-13 removes the banner and the Methods block). Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/F-20261129-12/. Keep a progress file at reviews/fix/F-20261129-12.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-12.md."
+   "notes": "DEC 7 SCHEDULE (Cayden): HOLD until after Ramondo's office hours, Tue Dec 8, 9:30 to 11:30am ET. If inbox/ramondo-reply.md exists, follow her answers. If it doesn't exist yet, run only once Cayden writes 'use the fallbacks' in inbox/, or after Tue Dec 8 at 6pm ET, when the fallbacks become final under G3.13. Never remove a pending-clearance tag before Tue Dec 8 at 12pm ET. Added Nov 29 23:29 from Cayden's Gate 3 answer 13: he asks Ramondo at office hours on Tue Dec 1. If there is no answer by Wed Dec 2 at 6pm, the fallbacks become final. If her answer arrives first, the orchestrator applies it as a Ramondo reply and rewrites or skips this task. Edit content/, analysis/, charts/ (through scripts), config/ and reviews/. Do not edit app/ (F-20261129-13 removes the banner and the Methods block). Keep page text plain: short sentences, no em dashes or semicolons, no internal ids. Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/F-20261129-12/. Keep a progress file at reviews/fix/F-20261129-12.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261129-12.md."
   },
   {
    "id": "F-20261129-13",
@@ -1719,12 +1719,12 @@
    "depends_on": [
     "F-20261129-12"
    ],
-   "not_before": "2026-12-03",
+   "not_before": "2026-12-08",
    "workflow_ref": "DECISIONS.md G3.13; reviews/grade-report.md fix 1",
    "done_when": "No page shows a pending-clearance banner or the 'Waiting for the professor' block (app/src/components/PendingBanner.tsx and the Methods page), and the Methods page states the final source choices in plain words. npm run build passes, render tests pass, validator passes",
    "status": "todo",
    "attempts": 0,
-   "notes": "Added Nov 29 23:29. Runs only after F-20261129-12. Do not deploy: Cayden redeploys. Edit only app/ and reviews/. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Keep a progress file at reviews/fix/F-20261129-13.md. If it already exists, resume from it."
+   "notes": "DEC 7 SCHEDULE (Cayden): HOLD until after Ramondo's office hours, Tue Dec 8, 9:30 to 11:30am ET. If inbox/ramondo-reply.md exists, follow her answers. If it doesn't exist yet, run only once Cayden writes 'use the fallbacks' in inbox/, or after Tue Dec 8 at 6pm ET, when the fallbacks become final under G3.13. Never remove a pending-clearance tag before Tue Dec 8 at 12pm ET. Added Nov 29 23:29. Runs only after F-20261129-12. Do not deploy: Cayden redeploys. Edit only app/ and reviews/. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Keep a progress file at reviews/fix/F-20261129-13.md. If it already exists, resume from it."
   }
  ]
 }
