@@ -24,11 +24,6 @@ export function chartHref(id: string, index: SiteIndex | null): string | null {
   return page ? `${page.path}#chart-${id}` : null
 }
 
-/** Every chart id a text cites, in order (whether or not the chart exists). */
-export function citedChartIds(text: string): string[] {
-  return [...text.matchAll(REF)].map((m) => m[2])
-}
-
 /** Splits text into plain pieces and links for the chart ids that resolve. */
 export function splitChartRefs(text: string, resolve: (id: string) => string | null): RefPart[] {
   const parts: RefPart[] = []

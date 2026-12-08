@@ -203,9 +203,9 @@ function Choices() {
             ).
           </li>
           <li>
-            <strong>Two poverty lines.</strong> Poverty is shown at the World Bank&apos;s current line of $3.00 a day
-            and at the $2.15 line in the course guidelines, in separate charts, until the professor says which she
-            prefers. The fall from 2011 to 2018 spans a change of household survey, so it is not a clean trend (
+            <strong>Two poverty lines.</strong> Poverty is shown at the World Bank&apos;s current line of $3.00 a day,
+            our main measure, and at the $2.15 line in the course guidelines, in separate charts. The fall from 2011 to
+            2018 spans a change of household survey, so it is not a clean trend (
             <ChartIdLink id="s2-poverty-215" />, <ChartIdLink id="s2-poverty-300" />
             ).
           </li>
@@ -228,10 +228,11 @@ function Choices() {
             where charts use them.
           </li>
           <li>
-            <strong>Gravity distances.</strong> Distances come from World Bank capital coordinates until the professor
-            clears the CEPII Gravity dataset. The few partners without coordinates are left out (
+            <strong>Gravity distances.</strong> Distances come from World Bank capital coordinates. The few partners
+            without coordinates are left out (
             <ChartIdLink id="gravity-coefficients" />
-            ).
+            ). We did not use the CEPII Gravity dataset, as <a href="#about-our-sources">About our sources</a>{' '}
+            explains.
           </li>
         </ul>
         <p>
@@ -250,37 +251,63 @@ function Sources({ manifestPath }: { manifestPath: string | null | undefined }) 
       <h2 id="sources-heading">Data sources</h2>
       <div className="prose">
         <p>
-          We use only sources that Professor Ramondo approved in class or that we clear with her first. The approved
-          sources we use are the World Bank (World Development Indicators, Worldwide Governance Indicators, B-READY and
-          the old Doing Business, the Logistics Performance Index and WITS), the IMF, the OECD (including TiVA), UNCTAD
+          We use only sources on Professor Ramondo&apos;s approved list for the course. The approved sources we use are
+          the World Bank (World Development Indicators, Worldwide Governance Indicators, B-READY and the old Doing
+          Business, the Logistics Performance Index and WITS), the IMF, the OECD (including TiVA), UNCTAD
           (UNCTADstat, the World Investment Report, the investment treaty navigator and TRAINS), the WTO, UN Comtrade,
           CEPII BACI, DESTA, the Penn World Table, UNDP, Transparency International, UNCTAD-Eora, and two national
           sources: ANSD, Senegal&apos;s statistics agency, and BCEAO, the central bank of the West African Economic
-          and Monetary Union. The full list, with what we use each source for, is in our{' '}
+          and Monetary Union. The class benchmarks in the gravity section, such as her own distance estimates, come
+          from her lecture slides. The full list, with what we use each source for, is in our{' '}
           <RepoLink file="SOURCES.md">list of sources</RepoLink>.
         </p>
-        <h3 id="pending">Waiting for the professor</h3>
+        <h3 id="about-our-sources">About our sources</h3>
         <p>
-          Three questions wait for Professor Ramondo&apos;s answer. Until she replies, the site uses an approved
-          fallback and marks the facts and charts that depend on them as pending clearance.
+          Every number and chart on this site comes from those sources. We did not get six items cleared with
+          Professor Ramondo: five sources outside her list, and which of two poverty lines to lead with. So the site
+          does not rely on any of those five sources. This is what it uses instead.
         </p>
         <ul>
           <li>
-            <strong>Which poverty line she prefers,</strong> the $2.15 line in the course guidelines or the World
-            Bank&apos;s current $3.00 line. Until then both are shown.
+            <strong>Which poverty line to lead with.</strong> We show both World Bank lines, each in its own chart.
+            The World Bank&apos;s current line of $3.00 a day is the main measure, and the $2.15 line in the course
+            guidelines is shown alongside (<ChartIdLink id="s2-poverty-300" />, <ChartIdLink id="s2-poverty-215" />
+            ).
           </li>
           <li>
-            <strong>The CEPII Gravity dataset</strong> for distances and a shared-language dummy. Until then distances
-            come from World Bank capital coordinates, and the language dummy is not estimated.
+            <strong>The CEPII Gravity dataset,</strong> for the gravity regression. Distances are great-circle
+            distances between capitals, computed from World Bank coordinates. The dummy for France, the former
+            colonial power, is coded from two World Bank reports on Senegal. There is no French-language dummy,
+            because no approved file lists official languages (<ChartIdLink id="gravity-coefficients" />
+            ).
           </li>
           <li>
-            <strong>Official texts, used only for dates and legal status:</strong> the ECOWAS Commission, the African
-            Union and AfCFTA Secretariat, the US Trade Representative and the Federal Register, and Senegal&apos;s
-            Journal officiel through FAOLEX. Until then their facts carry a pending clearance note, with an approved
-            fallback where one exists, such as the BCEAO for the date three countries left ECOWAS and the WTO for
-            AGOA.
+            <strong>ECOWAS Commission texts.</strong> The date Burkina Faso, Mali and Niger left ECOWAS comes from the
+            BCEAO&apos;s chronology (<ChartIdLink id="s7-agreements" />
+            ).
+          </li>
+          <li>
+            <strong>African Union and AfCFTA Secretariat texts.</strong> The WTO&apos;s agreements database shows the
+            African Continental Free Trade Area (AfCFTA) in force, with Senegal as a party (
+            <ChartIdLink id="s7-agreements" />
+            ).
+          </li>
+          <li>
+            <strong>The US Trade Representative and the Federal Register.</strong> The WTO&apos;s preference database
+            lists Senegal as a beneficiary of AGOA, the US African Growth and Opportunity Act (
+            <ChartIdLink id="s7-agreements" />
+            ).
+          </li>
+          <li>
+            <strong>Senegal&apos;s official journal, through FAOLEX.</strong> Our description of the special economic
+            zone law comes from the WTO&apos;s 2017 trade policy review (<ChartIdLink id="s7-sez-regime" />
+            ).
           </li>
         </ul>
+        <p>
+          Facts that rested only on those sources are left out. For example, the site does not say whether Senegal
+          already trades under the AfCFTA.
+        </p>
         <h3 id="not-used">Not used</h3>
         <p>
           Two early downloads were dropped: the World Customs Organization&apos;s HS table (we use the WITS section
@@ -291,7 +318,9 @@ function Sources({ manifestPath }: { manifestPath: string | null | undefined }) 
         <p>
           This list is built from our <RepoLink file="data/MANIFEST.csv">data manifest</RepoLink> every time the site
           is built, so it always matches the repository. Raw downloads are grouped by who published them, with their
-          download dates and each source&apos;s approval status. The last group lists the tidy tables our scripts made
+          download dates and each source&apos;s approval status. Files from the sources we did not get cleared are
+          listed too, marked &ldquo;Not cleared, not used&rdquo;. Nothing on the site comes from them. The last group
+          lists the tidy tables our scripts made
           from the downloads, which the analysis code reads. File names and notes are copied from the manifest word
           for word. Many notes use a short code for the step of our build that saved or changed a file. You can
           ignore those codes.

@@ -1248,3 +1248,32 @@
   - DEPLOY-1207 became ready mid-round. Left for next round so it deploys after F-20261129-13 removes the banner and the Methods block.
   - Blocked: one `cd ... && git diff` call was refused by the permission guard (cd before git). Re-ran the check with Grep instead.
   - Next: F-20261129-13, then DEPLOY-1207, then T6.3 and P3-BUILD.
+    
+      Say in an inbox note if you want any of them back. That would mean relying on an uncleared source.
+    
+    **Methods page in plain words (F-20261207-6)**
+    - The page text has no file paths left (there were 42) and no internal ids. Links still go to the files.
+    
+    **Checks:** all 149 charts pass, all ten pages pass their checks, the app builds, and the render tests pass 532 of 532.
+    
+    **Your disclaimer needs one change.** It said language and colony dummies come from World Bank data. In fact the gravity regression has no language dummy, and the France dummy comes from two World Bank documents. That came from an old line in `SOURCES.md`, which I carried into the new "final" table without checking it. I've corrected it, and the next task has the true list to write your "About our sources" note from.
+    
+    **Not on the live site yet.** The redeploy became ready partway through this round, but I left it for the next one so it runs after the pending banner and the "Waiting for the professor" block come off Methods. Next round: that Methods change, then `vercel deploy --prod`, so be at the Mac in case Vercel asks you to log in. After that come the final recheck and Packet 3, aiming for Wed 12pm ET.
+    
+    Seventeen AI-check candidates are waiting for your "Our take" (optional), 8 of them from this round. They're listed in `queue/NEEDS-YOU.md`.
+    
+    I left the same five untracked files out of the commit as last round (`.codex/`, `AGENTS.md`, `FINISH-RUN.dec1-original.md` and the two queue backups).
+- 15:14 round 3 started
+    You've hit your session limit · resets 5pm (America/New_York)
+- 15:34 usage limit, sleeping 88 min
+
+## Run started 2026-12-08 17:08
+- 17:08 round 1 started
+- 17:08 round (orchestrator log, Dec 8). Inbox empty at start. Step 2: F-20261129-13 was left running by the 15:14 round (usage limit at 15:34, only a plan written), reset to todo with "resume from progress file" and relaunched as attempt 2. Scripts: reviews/fix/scratch/orchestrator/round_20261208_1708_start.py, _mid.py, _end.py.
+  - Agent (1, max effort): F-20261129-13 (app-builder opus). Done. PendingBanner.tsx and lib/pending.ts deleted, badges gone, Methods "Waiting for the professor" block replaced by "About our sources" (six items, true fallbacks from reviews/fix/F-20261129-12.md). manifest.ts labels uncleared hosts "Not cleared, not used". prepare-data.mjs now fails the build on any leftover pending_clearance field. 2 AI-check candidates (Cayden's model disclaimer was off in four places, app/README.md validator description stale since F-20261130-1).
+  - Orchestrator checks: validator 149/149, npm run build passes, test:render 554/554, no em dashes, semicolons or "pending" in MethodsPage.tsx. Changes only under app/ and reviews/.
+  - DEPLOY-1207 (main): vercel deploy --prod --yes, dpl_AdDHq9Z9f1bhGFY3ussGQ6W7BucT, production, Ready. Live: / and /fdi 200, bundle index-BElAwMqP.js matches the local build, "Hairpieces" in s4-top5-peers, "About our sources" in the bundle, 0 "pending clearance" in data/index.json. Done.
+  - New inbox note mid-round: inbox/s7-restore-approved.md (Cayden 5:19pm, restore three s7 facts with a disclaimer, before T6.3). Left for next round. T6.3 got a HOLD note until that fix task is done and redeployed.
+  - Left for later: two stale comments in scripts/validate_charts.py (lines 28 and 36) flagged by the agent. They depend on the s7 restore round.
+  - New fix tasks: none.
+  - Next: process s7-restore-approved.md (fix task, DECISIONS and SOURCES), redeploy, then T6.3 and P3-BUILD.

@@ -81,7 +81,6 @@ function toEntry(v: unknown): ChartIndexEntry | null {
     type: str(v.type),
     peer_switcher: v.peer_switcher === true,
     year_slider: v.year_slider === true,
-    pending: strList(v.pending),
     rubric_rows: strList(v.rubric_rows),
     rank: toRank(v.rank),
     mock: v.mock === true,

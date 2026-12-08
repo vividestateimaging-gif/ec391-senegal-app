@@ -1,8 +1,6 @@
 import { useMemo } from 'react'
-import { citedChartIds } from './chartRefs'
 import { loadText } from './data'
 import { useAsync } from './hooks'
-import { PENDING_PHRASE } from './pending'
 import { liftFirstHeading, parsePageText, plainHeading, slugify, withoutInternalId, type PageHeading } from './pageText'
 import type { PageBlock } from './pages'
 import { useSiteData } from './useSiteData'
@@ -24,11 +22,9 @@ export interface PageOutline {
   sections: OutlineSection[]
   /** Every chart placed in the page's text, in page order. */
   placed: string[]
-  /** Charts cited in a paragraph that carries a "(pending clearance)" mark (the page banner names what waits). */
-  marked: string[]
 }
 
-const EMPTY: PageOutline = { title: null, toc: [], sections: [], placed: [], marked: [] }
+const EMPTY: PageOutline = { title: null, toc: [], sections: [], placed: [] }
 
 /** The heading a later block shows: its text's first "## " heading when it takes one, else its own. */
 export function blockHeading(block: PageBlock, text: string | null): string | null {
@@ -58,14 +54,6 @@ function placedIn(text: string): string[] {
   return ids
 }
 
-/** Chart ids cited in the paragraphs of a text that carry a "(pending clearance)" mark. */
-function markedIn(text: string): string[] {
-  return text
-    .split(/\n\s*\n/)
-    .filter((p) => p.includes(PENDING_PHRASE))
-    .flatMap((p) => citedChartIds(p))
-}
-
 /**
  * The first block's h2 sections, each with the charts placed under it. Charts
  * placed before the first heading belong to no section.
@@ -88,7 +76,7 @@ function sectionsOf(body: string): OutlineSection[] {
   return out
 }
 
-/** The outline of a page from its text files (null for a block without text): title, sections, placed and marked charts. */
+/** The outline of a page from its text files (null for a block without text): title, sections and placed charts. */
 export function outlineOf(blocks: PageBlock[], texts: (string | null)[]): PageOutline {
   const first = texts[0] ? parsePageText(texts[0]) : null
   const sections = first ? sectionsOf(first.body) : []
@@ -103,7 +91,6 @@ export function outlineOf(blocks: PageBlock[], texts: (string | null)[]): PageOu
     toc: sections.map(({ id, text }) => ({ id, text })),
     sections,
     placed: all.flatMap(placedIn),
-    marked: all.flatMap(markedIn),
   }
 }
 

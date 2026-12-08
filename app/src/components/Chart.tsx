@@ -1,10 +1,9 @@
 // Renders any chart file that follows charts/SCHEMA.md: line, bar,
 // stacked_bar, scatter, heatmap (with an optional year slider), radar, table
 // and treemap. Every card has one layout: the question it answers, the title,
-// the plot, the takeaway right under the chart, the rank line, the pending
-// clearance line (never folded), the footnote's first sentence (never
-// folded, DECISIONS.md G3.15) and one short line with the units and the
-// first source. One toggle under it holds the full footnote, every source
+// the plot, the takeaway right under the chart, the rank line, the
+// footnote's first sentence (never folded, DECISIONS.md G3.15) and one short
+// line with the units and the first source. One toggle under it holds the full footnote, every source
 // with its link and retrieval date, the numbers as a table and the chart
 // file. Folded text stays in the page (a native details element), so search
 // and screen readers still find it, and it opens for print. A file that
@@ -18,14 +17,13 @@ import { formatDate, listValues } from '../lib/format'
 import { splitNoteLead } from '../lib/noteLead'
 import { NO_WORLD_RANK, rankWords } from '../lib/rank'
 import { useAsync, useMediaQuery } from '../lib/hooks'
-import { pendingNotes } from '../lib/pending'
 import { assignStyles, focusName, regionName, seriesKey, type StyleInput } from '../lib/peers'
 import { useSiteData } from '../lib/useSiteData'
 import { SERIES_TYPES, type ChartIndexEntry, type ChartSpec, type Rank } from '../lib/types'
 import { isObj, validateChart } from '../lib/validate'
 import { ChartError } from './ChartError'
 import { ChartLegend } from './ChartLegend'
-import { ChartRefText, PendingText } from './ChartRef'
+import { ChartRefText } from './ChartRef'
 import { DataTable, TableView } from './DataTable'
 import { usePeerSelection } from '../lib/peerSelection'
 import { PeerSwitcher } from './PeerSwitcher'
@@ -155,7 +153,6 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
     if (location.hash === `#chart-${chart.id}`) figRef.current?.scrollIntoView({ block: 'start' })
   }, [location.hash, chart.id, state])
 
-  const pending = useMemo(() => pendingNotes(chart.pending_clearance), [chart.pending_clearance])
   // The footnote's first sentence shows on the card, the whole note in the fold.
   const note = useMemo(() => splitNoteLead(chart.note), [chart.note])
   const sourceCount = chart.sources.length
@@ -239,18 +236,11 @@ function ValidChart({ chart, warnings, entry }: { chart: ChartSpec; warnings: st
       )}
 
       <p className="chart-takeaway">
-        <span className="chart-label">Takeaway.</span> <PendingText text={chart.takeaway} />
+        <span className="chart-label">Takeaway.</span> {chart.takeaway}
       </p>
       {chart.rank && <RankLine rank={chart.rank} region={regionName(peers)} />}
 
       <div className="chart-foot">
-        {pending.length > 0 && (
-          // Never folded (DECISIONS.md G1.6, G1.8, G1.9): the reader sees it on every card that has one.
-          <p className="chart-pending">
-            <span className="pending-badge">Pending clearance</span>
-            <span className="sr-only">:</span> {pending.join(' ')}
-          </p>
-        )}
         {/* Her rule is footnotes on the figure: the first sentence is never folded (G3.15). */}
         <p className="chart-note chart-note-lead">
           <span className="chart-label">Note:</span> <ChartRefText text={note.lead} />

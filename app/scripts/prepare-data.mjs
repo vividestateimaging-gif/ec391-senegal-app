@@ -5,7 +5,9 @@
 // 1. Runs python3 ../scripts/validate_charts.py and stops if any chart fails.
 // 2. Copies ../charts/*.json, ../config/*.json, ../content/*.md,
 //    ../prompt-log/PROMPTS.md, ../prompt-log/OTHER-TOOLS.md, ../AI-CHECKS.md
-//    and ../data/MANIFEST.csv into app/public/data/ (wiped first).
+//    and ../data/MANIFEST.csv into app/public/data/ (wiped first). Stops if a
+//    file in ../charts/ is a mock or test chart, or still has the retired
+//    "pending_clearance" field (charts/SCHEMA.md, DECISIONS.md C1 to C4).
 // 3. Writes app/public/data/index.json, the list the pages load charts from.
 //
 // Flags (never used by `npm run build`):
@@ -76,6 +78,16 @@ function addChart(file, kind) {
   if (kind === 'real' && isTest) {
     fail(`${rel(file)} is a mock or test chart. Mock charts live in app/mock/ and must never be in charts/.`)
   }
+  // The fallbacks became final on Tue Dec 8 2026, so the site no longer shows
+  // this field. A chart that still has it may rest on a source that was never
+  // cleared, so the build stops instead of hiding it. Test fixtures keep it on
+  // purpose: the render test checks that it shows nothing.
+  if (kind === 'real' && c && typeof c === 'object' && 'pending_clearance' in c) {
+    fail(
+      `${rel(file)} still has the retired "pending_clearance" field. The fallbacks are final (DECISIONS.md C1 to C4, charts/SCHEMA.md), ` +
+        'so no chart may carry it. Check the chart rests only on approved sources, then rebuild it with its section script.',
+    )
+  }
   if (seen.has(id)) fail(`two chart files share the id '${id}': ${seen.get(id)} and ${rel(file)}`)
   seen.set(id, rel(file))
   fs.copyFileSync(file, path.join(OUT, 'charts', `${id}.json`))
@@ -89,9 +101,8 @@ function addChart(file, kind) {
     type: typeof c?.type === 'string' ? c.type : null,
     peer_switcher: c?.peer_switcher === true,
     year_slider: c?.year_slider === true,
-    // Copied as written, so a page can name what waits for approval (its banner),
-    // which questions a chart answers and its rank line before the chart file loads.
-    pending: strings(c?.pending_clearance),
+    // Copied as written, so a page knows which questions a chart answers and
+    // its rank line before the chart file loads.
     rubric_rows: strings(c?.rubric_rows),
     rank: c?.rank && typeof c.rank === 'object' && !Array.isArray(c.rank) ? c.rank : null,
     mock: kind !== 'real',

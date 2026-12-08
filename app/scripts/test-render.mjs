@@ -17,6 +17,9 @@
 //    note, sources, takeaway and rank stay on screen. On every real page at a
 //    390px and a 320px phone, every axis title and tick label must sit inside
 //    its chart and the titles must be the chart files' own words (F-20261125-19).
+//    The fallbacks are final (F-20261129-13): no page shows a pending-clearance
+//    banner, badge or wording, even beside the two fixtures that keep the
+//    retired field, and Methods shows the "About our sources" note.
 // 3. Saves screenshots in test-output/ and restores the normal public/data.
 //
 // Needs Chrome or Chromium. Set CHROME_PATH if it is not found.
@@ -637,7 +640,7 @@ async function mobile(browser) {
 
 /** Plot details the field checks need: traces, shapes, annotations, keys and notes. */
 async function inspectFields(page, id) {
-  return page.evaluate((cid) => {
+  return page.evaluate(({ cid, pendingUi }) => {
     const fig = document.getElementById(`chart-${cid}`)
     if (!fig) return null
     const plot = fig.querySelector('.js-plotly-plot')
@@ -673,17 +676,29 @@ async function inspectFields(page, id) {
         optional: li.classList.contains('is-optional'),
       })),
       rank: txt('.chart-rank'),
-      pending: txt('.chart-pending'),
+      // The retired pending-clearance field draws nothing on a card (F-20261129-13).
+      pendingUi: fig.querySelectorAll(pendingUi).length,
+      cardText: fig.textContent?.replace(/\s+/g, ' ').trim() ?? '',
       meta: txt('.chart-meta'),
       // "Answers question 9.2" sits above the chart title (design track, item 1).
       questions: txt('.chart-questions'),
       eventsTableRows: tables[1] ? tables[1].querySelectorAll('tbody tr').length : 0,
     }
-  }, id)
+  }, { cid: id, pendingUi: PENDING_UI })
 }
 
 const byName = (info, name) => info.traces.filter((t) => t.name === name)
 const INTERNAL_ID = /\b(G\d+(\.\d+)?|X\d+|T\d+\.\d+[a-z]?|D\d{1,2})\b/
+
+/**
+ * The fallbacks are final (DECISIONS.md C1 to C4, F-20261129-13): no page
+ * shows a pending-clearance banner, badge or card line, or the old "waiting
+ * for the professor" wording, even next to a chart that still has the retired
+ * field (two fixtures keep it on purpose).
+ */
+const PENDING_UI = '.pending-banner, .pending-badge, .pending-mark, .chart-pending, .status-pending'
+const PENDING_WORDS = /pending clearance|waiting for (?:our |the )?(?:professor|clearance)|until (?:the|our) professor|professor(?:'s)? (?:approval|guidance|clearance|clears|says)/i
+const pendingWordsIn = (text) => (text ?? '').replace(/\s+/g, ' ').match(PENDING_WORDS)?.[0] ?? null
 
 async function fieldFixtures(browser) {
   const { context, page, errors } = await openPage(browser)
@@ -707,7 +722,11 @@ async function fieldFixtures(browser) {
   check('fields: one event without a y is a dotted vertical line with a rotated label', f.shapes.some((s) => s.xref === 'x' && s.x0 === 2021 && s.dash === 'dot') && f.annotations.some((a) => a.text === 'Test line event' && a.textangle === -90) && f.keyItems.length === 0, JSON.stringify([f.shapes, f.annotations]))
   check('fields: events table in the table view', f.eventsTableRows === 1, f.eventsTableRows)
   check('fields: rank with no worldwide rank says so', f.rank?.includes('3rd of 9 in Sub-Saharan Africa') && f.rank.includes('No worldwide rank is available') && !f.rank.includes('worldwide and'), f.rank)
-  check('fields: pending clearance in plain words, no id', f.pending?.includes('CEPII') && !INTERNAL_ID.test(f.pending), f.pending)
+  check(
+    'fields: a chart that still has the retired pending-clearance field shows no badge, card line or pending wording',
+    f.pendingUi === 0 && !pendingWordsIn(f.cardText),
+    `${f.pendingUi} pending elements, words: ${pendingWordsIn(f.cardText)}`,
+  )
   check(
     'fields: question numbers only, no checklist ids (above the title)',
     f.questions === 'Answers question 9.2' && !INTERNAL_ID.test(f.questions) && !INTERNAL_ID.test(f.meta ?? ''),
@@ -722,7 +741,17 @@ async function fieldFixtures(browser) {
   const civOpen = byName(p, "Côte d'Ivoire").find((t) => !t.showlegend && t.mode?.startsWith('markers'))
   check('fields: every series is marked when there is no forecast series', JSON.stringify(civOpen?.x) === '[2025]' && civOpen.customdata[0].endsWith('(preliminary)'), JSON.stringify(civOpen))
   check('fields: key line for preliminary values', p.prelimNote === 'Lighter dotted lines with open markers are preliminary values (2025).', p.prelimNote)
-  check('fields: an unknown pending id gets the general sentence, never the id', p.pending?.includes("waiting for our professor's approval") && !p.pending.includes('T9.9'), p.pending)
+  check(
+    'fields: an unknown id in the retired field shows nothing either, never the id',
+    p.pendingUi === 0 && !pendingWordsIn(p.cardText) && !p.cardText.includes('T9.9'),
+    `${p.pendingUi} pending elements, words: ${pendingWordsIn(p.cardText)}, id shown: ${p.cardText.includes('T9.9')}`,
+  )
+  const caseStudy = await page.evaluate((sel) => ({ ui: document.querySelectorAll(sel).length, text: document.getElementById('main')?.textContent ?? '' }), PENDING_UI)
+  check(
+    'fields: no pending banner or wording on a page whose charts still have the retired field (/case-study)',
+    caseStudy.ui === 0 && !pendingWordsIn(caseStudy.text),
+    `${caseStudy.ui} pending elements, words: ${pendingWordsIn(caseStudy.text)}`,
+  )
 
   const b = await inspectFields(page, 'fixture-prelim-bar')
   const bar = byName(b, 'Senegal, 2025 preliminary')[0]
@@ -1717,7 +1746,7 @@ async function realPages(browser) {
       JSON.stringify(sectionState),
     )
     await openFolds(page)
-    const got = await page.evaluate((blockIds) => {
+    const got = await page.evaluate(({ blockIds, pendingUi }) => {
       const follows = (a, b) => !!(a && b && a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING)
       const txt = (e) => e?.textContent?.replace(/\s+/g, ' ').trim() ?? null
       const sameRefs = [...document.querySelectorAll('.prose a.chart-ref')].filter((a) => a.getAttribute('href').startsWith(location.pathname + '#'))
@@ -1745,12 +1774,14 @@ async function realPages(browser) {
         textBoxes: [...document.querySelectorAll('.text-box')].map((b) => ({ title: txt(b.querySelector('.text-box-title')), body: txt(b.querySelector('.prose')) })),
         figures: Object.fromEntries([...document.querySelectorAll('figure.chart')].map((f) => [f.id.replace(/^chart-/, ''), f.dataset.state])),
         errorBoxes: [...document.querySelectorAll('.chart-error')].map((e) => e.closest('figure')?.id ?? '?').filter((id) => !id.startsWith('chart-fixture-')),
-        appText: [...document.querySelectorAll('.chart-pending, .chart-meta, .chart-rank, .chart-key, .chart-questions, .chart-more > summary')].map((e) => e.textContent).join(' | '),
+        appText: [...document.querySelectorAll('.chart-meta, .chart-rank, .chart-key, .chart-questions, .chart-more > summary')].map((e) => e.textContent).join(' | '),
         refs: [...document.querySelectorAll('.prose a.chart-ref')].map((a) => [a.textContent, a.getAttribute('href')]),
         sameRefsResolve: sameRefs.every((a) => !!document.getElementById(a.getAttribute('href').split('#')[1])),
         sameRefs: sameRefs.length,
+        pendingUi: document.querySelectorAll(pendingUi).length,
+        mainText: document.getElementById('main')?.textContent ?? '',
       }
-    }, p.blocks.map((b) => b.id))
+    }, { blockIds: p.blocks.map((b) => b.id), pendingUi: PENDING_UI })
     const label = `${p.path}`
     check(`${label}: the page title is the page text's title`, want.title === null || (got.h1 === want.title && got.h1Count === 1), `${got.h1} vs ${want.title}`)
     check(
@@ -1797,6 +1828,11 @@ async function realPages(browser) {
     check(`${label}: every chart of the section is on the page (${want.charts.length})`, missing.length === 0, missing.join(', '))
     check(`${label}: no error boxes on real charts`, got.errorBoxes.length === 0, got.errorBoxes.join(', '))
     check(`${label}: the app prints no internal ids`, !INTERNAL_ID.test(got.appText), (got.appText.match(INTERNAL_ID) ?? []).join(', '))
+    check(
+      `${label}: no pending-clearance banner, badge or "waiting for the professor" wording`,
+      got.pendingUi === 0 && !pendingWordsIn(got.mainText),
+      `${got.pendingUi} pending elements, words: ${pendingWordsIn(got.mainText)}`,
+    )
     check(`${label}: chart ids in the text link to their charts`, got.refs.length > 0 && got.sameRefsResolve, `${got.refs.length} links, ${got.sameRefs} on this page`)
     const wrong = wrongRefs(got.refs, want.byId)
     check(`${label}: every chart id link points to the page that shows the chart`, wrong.length === 0, wrong.map((r) => r.join(' -> ')).join(', '))
@@ -1816,7 +1852,6 @@ async function realPages(browser) {
       if (events.length && events.every((e) => typeof e.y !== 'number') && info.shapes.filter((s) => s.yref === 'paper').length < events.length) problems.push(`${c.id}: event lines missing`)
       if (Array.isArray(c.preliminary_x) && c.preliminary_x.length && !info.prelimNote) problems.push(`${c.id}: no key line for preliminary_x`)
       if (c.rank && c.rank.global === null && !info.rank?.includes('No worldwide rank')) problems.push(`${c.id}: rank without worldwide rank not explained`)
-      if (Array.isArray(c.pending_clearance) && c.pending_clearance.length && (!info.pending || INTERNAL_ID.test(info.pending))) problems.push(`${c.id}: pending clearance missing or shows an id`)
       const xs = (c.data?.series ?? []).flatMap((s) => s.x ?? [])
       if (xs.length && xs.every((v) => typeof v === 'string' && /^\d{4}-\d{2}$/.test(v)) && info.xtype !== 'date') problems.push(`${c.id}: months not on a date axis`)
       if (Array.isArray(c.reference_lines) && c.reference_lines.length && !info.shapes.some((s) => s.yref === 'y' || s.xref === 'x')) problems.push(`${c.id}: reference line missing`)
@@ -1829,7 +1864,7 @@ async function realPages(browser) {
         if (s.dash && c.type === 'line' && drawnByDefault(s) && !byName(info, s.name).some((t) => t.dash === s.dash)) problems.push(`${c.id}: ${s.name} not ${s.dash}`)
       }
     }
-    check(`${label}: events, preliminary marks, ranks, pending notes, months, guide lines and dashes all drawn`, problems.length === 0, problems.join(' | '))
+    check(`${label}: events, preliminary marks, ranks, months, guide lines and dashes all drawn`, problems.length === 0, problems.join(' | '))
     await shot(page,{ path: path.join(SHOTS, `desktop-real${p.path.replace(/\//g, '-')}-top.png`) })
     check(`${label}: no console errors`, errors.length === 0, errors.join(' || '))
     await context.close()
@@ -1922,10 +1957,12 @@ async function realHome(browser) {
   const placed = placedIn(text)
   await page.goto(`${BASE}${HOME.path}`)
   await waitAllCharts(page)
-  const got = await page.evaluate(() => {
+  const got = await page.evaluate((pendingUi) => {
     const txt = (e) => e?.textContent?.replace(/\s+/g, ' ').trim() ?? null
     const block = document.querySelector('.page-block')
     return {
+      pendingUi: document.querySelectorAll(pendingUi).length,
+      mainText: document.getElementById('main')?.textContent ?? '',
       h1: txt(document.querySelector('h1')),
       h1Count: document.querySelectorAll('h1').length,
       h2: [...(block?.querySelectorAll('.prose h2') ?? [])].map(txt),
@@ -1939,7 +1976,7 @@ async function realHome(browser) {
       errorBoxes: [...document.querySelectorAll('.chart-error')].map((e) => e.closest('figure')?.id ?? '?'),
       refs: [...document.querySelectorAll('.prose a.chart-ref')].map((a) => [a.textContent, a.getAttribute('href')]),
     }
-  })
+  }, PENDING_UI)
   check('home: the site title is the one h1 (the text\'s "# " headings are not the page title)', got.h1Count === 1 && !blockTitles.includes(got.h1), got.h1)
   check(`home: the text's "# " headings are its sections (${blockTitles.join(', ')})`, JSON.stringify(got.h2) === JSON.stringify(blockTitles), got.h2.join(' | '))
   check(`home: the text's "## " headings sit under them (${subheads.length})`, JSON.stringify(got.h3) === JSON.stringify(subheads), got.h3.join(' | '))
@@ -1954,11 +1991,107 @@ async function realHome(browser) {
   const idHeadings = [...got.h2, ...got.h3].filter((h) => INTERNAL_ID.test(h ?? ''))
   check('home: no heading shows an internal id', idHeadings.length === 0, idHeadings.join(' | '))
   check('home: no file paths in the text', !got.proseText.includes('config/'), got.proseText.match(/.{30}config\/.{20}/)?.[0])
+  check(
+    'home: no pending-clearance banner, badge or "waiting for the professor" wording',
+    got.pendingUi === 0 && !pendingWordsIn(got.mainText),
+    `${got.pendingUi} pending elements, words: ${pendingWordsIn(got.mainText)}`,
+  )
   const unlabeled = await labelProblems(page, placed.map((id) => byId.get(id)).filter(Boolean))
   check(`home: every chart shows axis titles, units, note, linked and dated sources, takeaway and rank (${placed.length})`, unlabeled.length === 0, unlabeled.join(' | '))
   await shot(page, { path: path.join(SHOTS, 'desktop-real-home-top.png') })
   check('home: no console errors', errors.length === 0, errors.join(' || '))
   await context.close()
+}
+
+/**
+ * Methods on the real site (F-20261129-13, DECISIONS.md C4). The "About our
+ * sources" note in Data sources replaces the old "Waiting for the professor"
+ * block: it lists the six items we did not get cleared, each with what the
+ * site uses instead (reviews/fix/F-20261129-12.md), and the data dictionary
+ * marks the publishers we did not get cleared "Not cleared, not used".
+ */
+const ABOUT_ITEMS = [
+  // Words each item must hold, in order: what was not cleared, then what the site uses instead.
+  ['poverty line', '$3.00', '$2.15'],
+  ['CEPII Gravity dataset', 'World Bank coordinates', 'two World Bank reports', 'no French-language dummy'],
+  ['ECOWAS Commission', 'BCEAO'],
+  ['AfCFTA Secretariat', "WTO's agreements database"],
+  ['Federal Register', "WTO's preference database"],
+  ['FAOLEX', "WTO's 2017 trade policy review"],
+]
+const ABOUT_CHARTS = ['s2-poverty-300', 's2-poverty-215', 'gravity-coefficients', 's7-agreements', 's7-sez-regime']
+const NOT_CLEARED_GROUPS = [
+  'ECOWAS Commission',
+  'African Union and AfCFTA Secretariat',
+  'US Trade Representative and Federal Register',
+  "FAOLEX (Senegal's Journal officiel)",
+]
+
+async function realMethods(browser) {
+  for (const mobile of [false, true]) {
+    const { context, page, errors } = await openPage(browser, { mobile })
+    const label = mobile ? 'phone /methods' : '/methods'
+    await page.goto(`${BASE}/methods`)
+    await page.waitForSelector('.manifest-group')
+    const got = await page.evaluate((pendingUi) => {
+      const txt = (e) => e?.textContent?.replace(/\s+/g, ' ').trim() ?? ''
+      const about = document.getElementById('about-our-sources')
+      // The note runs from its heading to the next heading.
+      const parts = []
+      for (let el = about?.nextElementSibling; el && !/^H[1-6]$/.test(el.tagName); el = el.nextElementSibling) parts.push(el)
+      const list = parts.find((el) => el.tagName === 'UL')
+      return {
+        heading: txt(about),
+        tag: about?.tagName ?? null,
+        inSources: !!about?.closest('#sources'),
+        items: list ? [...list.children].map(txt) : [],
+        noteText: parts.map(txt).join(' '),
+        chartLinks: parts.flatMap((el) => [...el.querySelectorAll('a.chart-ref')].map((a) => a.textContent)),
+        oldBlock: !!document.getElementById('pending'),
+        pendingUi: document.querySelectorAll(pendingUi).length,
+        mainText: document.getElementById('main')?.textContent ?? '',
+        groups: [...document.querySelectorAll('.manifest-group')].map((g) => ({
+          name: txt(g.querySelector('.manifest-source')),
+          badge: txt(g.querySelector('.status-badge')),
+          notCleared: !!g.querySelector('.status-badge.status-not-cleared'),
+        })),
+        aboutLinks: document.querySelectorAll('#main a[href="#about-our-sources"]').length,
+        anchorsResolve: [...document.querySelectorAll('#main a[href^="#"]')].every((a) => !!document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)))),
+        overflow: document.documentElement.scrollWidth - window.innerWidth,
+      }
+    }, PENDING_UI)
+    check(`${label}: "About our sources" is a heading in Data sources`, got.heading === 'About our sources' && got.tag === 'H3' && got.inSources, `${got.heading} ${got.tag} ${got.inSources}`)
+    check(
+      `${label}: no "Waiting for the professor" block, no pending badge, no pending wording on the page`,
+      !got.oldBlock && got.pendingUi === 0 && !pendingWordsIn(got.mainText),
+      `old block: ${got.oldBlock}, ${got.pendingUi} pending elements, words: ${pendingWordsIn(got.mainText)}`,
+    )
+    if (mobile) {
+      check(`${label}: no sideways scrolling`, got.overflow <= 1, got.overflow)
+    } else {
+      const missing = ABOUT_ITEMS.map((words, i) => words.filter((w) => !(got.items[i] ?? '').includes(w))).map((m, i) => (m.length ? `item ${i + 1}: ${m.join(', ')}` : null)).filter(Boolean)
+      check(`${label}: the note lists the six items we did not get cleared, each with what the site uses instead`, got.items.length === 6 && missing.length === 0, `${got.items.length} items. Missing: ${missing.join(' | ')}`)
+      const unlinked = ABOUT_CHARTS.filter((id) => !got.chartLinks.includes(id))
+      check(`${label}: the note's chart ids link to their charts (${ABOUT_CHARTS.length})`, unlinked.length === 0, unlinked.join(', '))
+      check(
+        `${label}: the note is plain words (no em dash, no semicolon, no internal id)`,
+        got.noteText.length > 0 && !/[—;]/.test(got.noteText) && !INTERNAL_ID.test(got.noteText),
+        got.noteText.match(/.{20}[—;].{20}/)?.[0] ?? (got.noteText.match(INTERNAL_ID) ?? []).join(', '),
+      )
+      const marked = got.groups.filter((g) => g.notCleared)
+      const wrong = NOT_CLEARED_GROUPS.filter((n) => !marked.some((g) => g.name === n && g.badge === 'Not cleared, not used'))
+      check(
+        `${label}: the data dictionary marks the ${NOT_CLEARED_GROUPS.length} publishers we did not get cleared "Not cleared, not used", and no group waits for clearance`,
+        wrong.length === 0 && marked.length === NOT_CLEARED_GROUPS.length && !got.groups.some((g) => /waiting|clearance|pending/i.test(g.badge)),
+        `not marked: ${wrong.join(', ')}. Marked: ${marked.map((g) => g.name).join(', ')}`,
+      )
+      check(`${label}: every same-page link has a target, and the gravity choice links to About our sources`, got.anchorsResolve && got.aboutLinks >= 1, `${got.anchorsResolve} ${got.aboutLinks}`)
+      await page.locator('#about-our-sources').scrollIntoViewIfNeeded()
+      await shot(page, { path: path.join(SHOTS, 'desktop-real-methods-about-sources.png') })
+    }
+    check(`${label}: no console errors`, errors.length === 0, errors.join(' || '))
+    await context.close()
+  }
 }
 
 /** Section cards on home: one per page in lib/pages.ts SECTION_PAGES (sections 1 to 7 and the case study). */
@@ -2179,6 +2312,7 @@ async function main() {
     await controlFixtures(browser)
     await realPages(browser)
     await realHome(browser)
+    await realMethods(browser)
     await realAnswers(browser)
     await realControls(browser)
     await radarFit(browser)

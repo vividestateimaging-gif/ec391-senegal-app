@@ -9,7 +9,10 @@ scatter, table, treemap), three broken files that must show the error box,
 and the optional fields the app draws (T4.1a): forecast series with
 preliminary_x, preliminary continuation series, events with and without a y,
 reference lines, "YYYY-MM" months, long string x labels, a rank with no
-worldwide rank, pending_clearance and checklist ids in rubric_rows. The T4.2
+worldwide rank and checklist ids in rubric_rows. Two of them still carry the
+retired pending_clearance field (one known id, one unknown), so the render
+test can check that it shows nothing now that the fallbacks are final
+(F-20261129-13). Charts in charts/ may not carry it. The T4.2
 fixtures cover the peer switcher and the color rules (several series of one
 country, measure groups, band edges, references, a fixed set, one peer, region
 and world, a country named in the takeaway, preliminary points under the
@@ -130,6 +133,7 @@ def all_fixtures():
                      "sources": ["TEST FIXTURE SOURCE"]}],
             rank={"global": None, "global_n": 0, "regional": 3, "regional_n": 9, "year": 2025,
                   "index": "Test index (1 = best, region only)"},
+            # Retired field, kept so the render test checks that it shows nothing.
             pending_clearance=["G1.8"],
             rubric_rows=["9.2", "X2"],
         ),
@@ -143,6 +147,7 @@ def all_fixtures():
             ]},
             x_label="Year", y_label="Invented share (test units)",
             preliminary_x=[2025],
+            # Retired field with an unknown id: it must show nothing, never the id.
             pending_clearance=["T9.9"],
         ),
         fixture(

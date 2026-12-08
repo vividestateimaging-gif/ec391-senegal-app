@@ -596,51 +596,6 @@ h3.text-fold-title {
   text-decoration-color: currentColor;
 }
 
-/* "(pending clearance)" in text: the same words, shown as a small badge. */
-.pending-mark {
-  display: inline-block;
-  padding: 0 6px;
-  border: 1px solid var(--warn-rule);
-  border-radius: 999px;
-  background: var(--warn-bg);
-  color: var(--warn-ink);
-  font-size: 0.78em;
-  font-weight: 600;
-  line-height: 1.5;
-  white-space: nowrap;
-  vertical-align: 0.08em;
-}
-.pending-paren {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  white-space: nowrap;
-  border: 0;
-}
-
-/* One banner at the top of a page with items that wait for approval. */
-.pending-banner {
-  max-width: 70ch;
-  margin: -12px 0 24px;
-  padding: 10px 14px;
-  border: 1px solid var(--class-rule);
-  border-radius: 8px;
-  background: #fffdf3;
-  font-size: 15px;
-  line-height: 1.5;
-  color: var(--ink-2);
-}
-.pending-banner p {
-  margin: 0;
-}
-.pending-banner .pending-badge {
-  margin-right: 6px;
-}
-
 .loading-text {
   color: var(--ink-3);
 }
@@ -887,26 +842,6 @@ h3.text-fold-title {
 .chart-meta {
   font-size: 13px;
   color: var(--ink-3);
-}
-/* Pending clearance on a card: one compact row, always visible, never folded. */
-.chart-foot p.chart-pending {
-  margin: 8px 0;
-  font-size: 13.5px;
-  line-height: 1.5;
-  color: var(--warn-ink);
-}
-.pending-badge {
-  display: inline-block;
-  margin-right: 2px;
-  padding: 0 7px;
-  border: 1px solid var(--warn-rule);
-  border-radius: 999px;
-  background: var(--warn-bg);
-  color: var(--warn-ink);
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 1.6;
-  white-space: nowrap;
 }
 /* The footnote's first sentence, never folded (Chart.tsx, lib/noteLead.ts). */
 .chart-foot p.chart-note-lead {

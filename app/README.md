@@ -25,9 +25,9 @@ The site reads only files in `public/data/`. Never edit that folder by hand. `sc
 
 1. Runs `python3 ../scripts/validate_charts.py`. If any chart fails, the build stops. Set `PYTHON=/path/to/python3` if `python3` is not on your PATH.
 2. Wipes `public/data/` and copies in `../charts/*.json`, `../config/*.json`, `../content/*.md` (not README.md), `../prompt-log/PROMPTS.md`, `../prompt-log/OTHER-TOOLS.md`, `../AI-CHECKS.md` and `../data/MANIFEST.csv`.
-3. Writes `public/data/index.json`: every chart with its id, section, title and type (plus its `pending_clearance` ids, `rubric_rows` and `rank`, copied as written, for the pending banner, "Answers by question" and the rank lines in "On this page"), and the lists of page text files and config files. Pages load charts by section from this index.
+3. Writes `public/data/index.json`: every chart with its id, section, title and type (plus its `rubric_rows` and `rank`, copied as written, for "Answers by question" and the rank lines in "On this page"), and the lists of page text files and config files. Pages load charts by section from this index.
 
-It refuses to build if a file in `../charts/` is a mock or test chart (`"mock": true` or an id starting with `mock-` or `fixture-`).
+It refuses to build if a file in `../charts/` is a mock or test chart (`"mock": true` or an id starting with `mock-` or `fixture-`), or still has the retired `pending_clearance` field. The fallbacks became final on Tue Dec 8 2026 (DECISIONS.md C1 to C4), so no chart may carry it, and the site no longer shows it.
 
 ## Pages
 
@@ -43,7 +43,7 @@ It refuses to build if a file in `../charts/` is a mock or test chart (`"mock": 
 | `/fdi` | 6 FDI | `6` | `content/s6.md` |
 | `/trade-policy` | 7 Trade policy | `7` | `content/s7.md` |
 | `/case-study` | Case study | `9` | `content/s9.md` |
-| `/methods` | Methods | none | written in `src/pages/MethodsPage.tsx` and `src/pages/methods/` (formulas in MathML, rank rules, choices, sources, code, AI use), plus the data dictionary built from `data/MANIFEST.csv`. Optional extra text from `content/methods.md` |
+| `/methods` | Methods | none | written in `src/pages/MethodsPage.tsx` and `src/pages/methods/` (formulas in MathML, rank rules, choices, sources with the "About our sources" note on the six items we did not get cleared and what the site uses instead, code, AI use), plus the data dictionary built from `data/MANIFEST.csv`. Optional extra text from `content/methods.md` |
 | `/prompt-log` | Prompt Log | none | `PROMPTS.md` as browsable entries (filter, search, hide repeats, download, each day folded, word-for-word repeats hidden at first, "Show all entries" brings them back, a search opens every day with a match, a link to one entry opens its day), then `OTHER-TOOLS.md` and `AI-CHECKS.md` (intro, entries, folded template, a plain "No entries yet" when empty) |
 | `/charts` | All charts (linked from the footer) | every chart | none |
 
@@ -51,7 +51,7 @@ Within a section, charts appear in file-name order. To set the order, number the
 
 Page names, routes and the one-line page intros live in `src/lib/pages.ts`.
 
-The approval badges in the Methods data dictionary mirror the hosts in `SOURCES.md` (the lists at the top of `src/pages/methods/manifest.ts`, DECISIONS.md G3.12). At the United Nations only UN Comtrade is approved, so its hosts (`comtrade.un.org` and its data service `comtradeapi.un.org`) are listed rather than all of `un.org`. `APPROVED_DOMAINS` in `scripts/validate_charts.py` is still wider (all of `un.org`, and `upenn.edu`). Update all three together when Professor Ramondo answers on a pending source.
+The approval badges in the Methods data dictionary mirror the hosts in `SOURCES.md` (the lists at the top of `src/pages/methods/manifest.ts`, DECISIONS.md G3.12): "Approved", "Not cleared, not used" for the official texts in its "Not cleared, fallbacks final" table (the ECOWAS Commission, the African Union and AfCFTA Secretariat, USTR and the Federal Register, FAOLEX), and "Dropped, not used". At the United Nations only UN Comtrade is approved, so its hosts (`comtrade.un.org` and its data service `comtradeapi.un.org`) are listed rather than all of `un.org`, as in `APPROVED_DOMAINS` in `scripts/validate_charts.py`. That validator list still accepts the six not-cleared hosts, under its Gate 1 comment. No chart cites them, and the section 7 build stops if one does. Change `SOURCES.md`, `manifest.ts` and the validator together.
 
 ## The Chart component
 
@@ -63,7 +63,6 @@ The approval badges in the Methods data dictionary mirror the hosts in `SOURCES.
 - a key under the plot when the chart has preliminary points or numbered events (see below)
 - the takeaway right under the chart
 - the rank line when `rank` is given ("Rank in 2023 on LPI: 34th of 139 worldwide and 5th of 41 in Sub-Saharan Africa."). Ranks assume 1 is best. With `"global": null` the line adds "No worldwide rank is available for this measure." The words come from `src/lib/rank.ts`, which "Answers by question" and "On this page" share.
-- a "Pending clearance" badge and a plain sentence when `pending_clearance` is set (never the decision id). Never folded.
 - the footnote's first sentence, "Note: ...", never folded (her rule is footnotes on the figure, DECISIONS.md G3.15). It is the note's own text up to the end of its first sentence, and a first sentence under 60 characters ("19 dated events.") takes the next sentence with it (`src/lib/noteLead.ts`). Chart ids in it link to their charts.
 - one short visible line: "Units: ... Source: <first source, linked> and N more."
 - one toggle, "Full note, all N sources and the numbers" (44 px tall), holding the whole footnote ("Full note:", chart ids in it link to their charts), every source as a list ("name, retrieved date" with the name linked to its URL), the "Show the numbers as a table" view with a CSV download (plus an events table when the chart has events) and the chart file with the script that made it. A note of one sentence is already whole on the card, so the toggle then reads "All N sources and the numbers". It is a native details element, so the text stays in the page for search and screen readers, and every fold opens before printing.
@@ -85,7 +84,7 @@ Other behavior worth knowing:
 - **Frozen first column.** Any table that scrolls sideways keeps its first column (the row names) in view, with a shadow on its edge once scrolled.
 - **"More detail" folds.** The ten cross-check charts listed in `MORE_DETAIL_CHARTS` in `src/lib/pages.ts` show as one line, "More detail: <title>", and are drawn when opened (Plotly needs a visible box). A link to one (`#chart-<id>`) opens its fold and scrolls to it. Take an id out of the list to show the chart in full.
 - **Where am I.** On a section page the left navigation lists the page's parts under its own link and marks the part on screen (an IntersectionObserver, `src/components/SectionNav.tsx`). On phones a slim bar under the header names the part on screen and opens the list. A quiet green line under the header shows how far down the page you are (CSS scroll-driven animation, no script, none in browsers without it). Under each question in "On this page" sits the rank line of the chart that leads its answer, outside the link.
-- **Pending clearance.** A page with items that wait for approval opens with one short banner that names them, built from the pending ids of its charts and of the charts cited next to a mark in its text (`src/components/PendingBanner.tsx`). The exact words "(pending clearance)" in page text, takeaways, notes and table cells show as a small badge. The words do not change.
+- **No pending-clearance marks.** The fallbacks became final on Tue Dec 8 2026 (DECISIONS.md C1 to C4, F-20261129-13), so the page banner, the card line and the "(pending clearance)" badge were removed, with `src/components/PendingBanner.tsx` and `src/lib/pending.ts`. No such words are left in `content/` or `charts/`. The Methods page explains the final source choices in its "About our sources" note.
 - **Chart ids in text** read as quiet references: a little smaller, muted, with a light dotted underline and the chart's title in the tooltip. The id stays the visible text.
 - **Axis titles and long names on phones.** Plotly centers the x-axis title on the plot, and tick labels on the left push the plot to the right, so on a phone a long title would run off the right edge ("Inward FDI position, million current U") and the long names of horizontal bars off the left edge (the 35% tariff band read "5%"). So on phones only, the names of horizontal bars wrap onto even lines of at most 24 characters, 20 under 360px (a row grows when a name takes three lines or more), and the x-axis title of every chart with axes breaks at spaces onto as many even lines as it needs, worked out for a 360px screen (320px on narrower ones). The chart grows by each added title line, so the plot keeps its size. Nothing is cut or reworded: the lines are the file's own `x_label`, `y_label` and names. Wider screens draw exactly as before. The rules and the measured text widths behind them are in `src/lib/figure.ts` (`wrapPhoneCategories`, `fitPhoneXTitle`).
 - Plotly (about 4.8 MB) loads only when a page has a chart.
@@ -109,7 +108,7 @@ The validator ignores extra fields, so they are safe to use. The browser check (
 | `events` | line, bar, stacked_bar, scatter | List of `{x, label, date, description, priority, y, same_year_index}`. With a numeric `y` the event is a numbered diamond on the line (open when `priority` is `"optional"`), stacked by `same_year_index`, with a numbered key under the chart (s1-income-timeline). Without `y` it is a dotted vertical line with a label running up beside it (s9). Lines closer than 16 px get numbers instead. Every event is also listed with its description in the table view. |
 | `reference_lines` | line, bar, scatter | List of `{axis: "y" or "x", value, label}`: a dashed guide line with its label (s1-income-timeline "1960 level"). |
 | `rank.global: null` | `rank` | Only a regional rank exists (set `global_n` to 0). |
-| `pending_clearance` | top level, list of DECISIONS.md ids | Shown as a plain sentence: G1.6, G1.8 and G1.9 have their own wording (`src/lib/pending.ts`), any other id gets a general sentence. The id itself is never shown. |
+| `pending_clearance` | retired | No longer drawn, since the fallbacks are final (DECISIONS.md C1 to C4). `scripts/prepare-data.mjs` stops the build if a chart in `charts/` still has it. Two test fixtures keep it, so the render test checks that it shows nothing. |
 
 String x values work too. Months written `"YYYY-MM"` (s9-monthly-*) get a date axis with "Jan 2024" ticks and "June 2024" in tooltips. Other text categories stay in file order, and long ones such as `"2025 (Senegal's report)"` wrap onto two lines. Series with few points over many years (survey years, index editions) get a dot at every observation. Names at the ends of lines are used only when there are 2 to 6 lines, the names fit (28 characters or fewer) and the ends do not crowd each other. Otherwise the legend names the lines.
 
@@ -162,6 +161,8 @@ Gate 3 (F-20261129-11) added checks for its fixes. On every real page each chart
 
 The design track added checks too: "Answers by question" lists every numbered question of `RUBRIC-CHECKLIST.md` in order, each linked to its own heading (worked out from the page text), with chart links to the right pages and takeaways that are the chart files' own words in full. The ten cross-check charts start folded and undrawn, every page check opens them first (so they are drawn and checked like every other chart), and a link to one opens its fold and lands on it. The side navigation marks the part a link jumped to, and on a phone the parts bar shows, lists every part and closes with Escape. Page links in these checks are found by `.nav-page`, so a part title can never collide with a page name.
 
+Since the fallbacks became final (F-20261129-13), every real section page, home and the case study fixtures are checked for no pending-clearance banner, badge, card line or "waiting for the professor" wording, also beside the two fixtures that keep the retired field. The real Methods page is checked for its "About our sources" note: a heading in Data sources, the six items we did not get cleared each with what the site uses instead and a link to the chart that shows it, plain words, no old block, the four not-cleared publishers marked "Not cleared, not used" in the data dictionary, every same-page link with a target, and no sideways scrolling on a phone.
+
 The zero checks run on the `fixture-zero-*` files at desktop and phone size: every bar of exactly 0 has a "0" at the axis and no other bar has one (a missing value, a tiny 0.01, any other value), stacked bars name their zeros in the key, a line keeps every 0 and every gap as in the file and dots its lone values, a lone 0 is drawn at zero, tables show "0" and "n/a", tooltips list a 0 and leave a missing value out, and charts without a 0 get no labels and no key line.
 
 To look at the built site by eye, run `npm run build`, then `node scripts/shoot-charts.mjs /case-study s9-debt s9-monthly-ramp` (add `--phone` for the phone size, `--top` for the first screen, `--all` for every chart, `--at=#the-sources-disagree` for one screen starting at an element, `--outline` to print the headings and "On this page", `--port=4191` to serve on another port). It prints the page's chart states, error boxes, sideways overflow and console errors, and saves images to `test-output/shots/`.
@@ -181,15 +182,15 @@ app/
     main.tsx, App.tsx, styles.css
     components/              Chart, ChartFold, PlotlyFigure, PeerSwitcher, YearSlider, ChartLegend,
                              DataTable, ChartError, ChartRef, FromClass, Markdown, Layout, PageParts,
-                             PendingBanner, SectionNav
+                             SectionNav
     pages/                   Home, Section (1 to 7 and case study), Answers, Methods, PromptLog, AllCharts, NotFound
       methods/               formulas (MathML), data dictionary
       promptlog/             prompt log and record file parsing and views
     lib/                     schema types, validation, figure building, colors, peers,
                              class links, data loading, page list, page text and outline
                              (pageText, pageOutline, useAnchorScroll), chart id links
-                             (chartRefs), pending clearance wording (pending), rank words
-                             (rank), questions and their charts (answers), the footnote's
+                             (chartRefs), rank words (rank), questions and their charts
+                             (answers), the footnote's
                              first sentence (noteLead), placed charts, boxes and folded
                              sections (embeds)
 ```

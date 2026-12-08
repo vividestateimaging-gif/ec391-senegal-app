@@ -9132,3 +9132,94 @@ Added Dec 7 from Cayden's 12 decisions. Edit only app/ and reviews/. Another age
 
 When finished, reply with: files changed, a short before/after list of reworded phrases, build and render test results, validator result, and where the pending block lives for the next task.
 ```
+
+### 2026-12-08 15:14 | Cayden Khullar | human prompt | session a646f025-a860-4612-9e7b-a0f185012d74
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-12-08 15:15 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | F-20261129-13 Methods disclaimer | session a646f025-a860-4612-9e7b-a0f185012d74
+
+```text
+You are running queue task **F-20261129-13** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read CLAUDE.md and DECISIONS.md first (rows G3.13 and C1 to C5 especially).
+
+## Task
+Title: Clearances final (G3.13): remove the pending banner and the Methods "waiting for the professor" block.
+
+done_when: No page shows a pending-clearance banner or the "Waiting for the professor" block (app/src/components/PendingBanner.tsx and the Methods page), and the Methods page states the final source choices in plain words. `npm run build` passes (in app/), render tests pass (`npm run test:render` in app/), and `python3 scripts/validate_charts.py` passes (run it with `.venv/bin/python scripts/validate_charts.py` from the repo root).
+
+Task text (workflow_ref: DECISIONS.md G3.13 and reviews/grade-report.md fix 1):
+- G3.13 / C1 to C4: Ramondo did not answer the source questions. Cayden said "use the fallbacks" on Tue Dec 8, 2:15pm ET, so every pending-clearance tag, banner and "waiting for the professor" line comes off. G1.6 final: both poverty lines stay ($3.00 main, $2.15 alongside, separate charts). G1.8 final: great-circle distances between capitals from World Bank coordinates, CEPII not used. G1.9 final: the official texts (ECOWAS, AU and AfCFTA Secretariat, USTR and Federal Register, FAOLEX) are not relied on, facts resting only on them were cut or use the approved fallback.
+- C4: The Methods "waiting for the professor" block is REPLACED (not just deleted) by a short plain-words "About our sources" note that lists the six items we did not get cleared and says what the site uses instead, true to what F-20261129-12 actually changed. The site-wide pending banner and badges come off.
+- Grade report fix 1: "A grader should never read 'waiting for our professor's approval' on a submitted project." Delete every "(pending clearance)" phrase, the yellow banners and the "Waiting for the professor" block on Methods.
+
+## Rubric rows that apply (RUBRIC-CHECKLIST.md)
+- G3: Only sources approved in class or pre-cleared with her.
+- X5: Methods page with formulas and data dictionary.
+- G5: footnotes and sources on every figure (do not break how chart notes and sources render).
+
+## Task notes from the queue (follow them)
+- The true fallback for each source is the table "What the site now uses instead of each uncleared source" in `reviews/fix/F-20261129-12.md`. Use it, not Cayden's example, where they differ: there is NO language dummy, the France (former colonial power) dummy comes from two World Bank documents (Senegal Country Partnership Framework FY20-24 and the IEG Country Assistance Evaluation 2006), the zone law comes from the WTO 2017 Trade Policy Review, and the AfCFTA trading status was cut (the site no longer says whether Senegal trades under it). AfCFTA in force and Senegal a party still come from the WTO RTA database. AGOA from the WTO preference database. ECOWAS exit of Burkina Faso, Mali and Niger from the BCEAO chronology.
+- Cayden's model text (in `inbox/processed/ramondo-reply.md`) is: "About our sources: every number and chart on this site comes from sources on Professor Ramondo's approved list, or from Senegal's own statistics office (ANSD) and central bank (BCEAO), which her list allows. We also looked at six sources outside her list: the CEPII Gravity dataset, ECOWAS Commission texts, African Union and AfCFTA texts, USTR and the Federal Register, and Senegal's official journal via FAOLEX, plus the question of which poverty line to use. We did not get her clearance for them, so the site does not rely on any of them. Instead it uses approved sources: gravity distances computed from World Bank capital coordinates, dates and legal status from the BCEAO chronology and WTO databases, and both World Bank poverty lines ($3.00 and $2.15), clearly labeled." Keep his voice and length, but fix it where the F-20261129-12 table differs (add the WTO 2017 review for the zone law, never say language or colony dummies come from WDI metadata or her lecture). Note his list says "six sources" but names five plus the poverty-line question. Word it so the count is right (for example "five sources outside her list ... plus the question of which poverty line to use", or "six items").
+- The Methods block is in `app/src/pages/MethodsPage.tsx`, Sources function, h3 id="pending" (about lines 262 to 283). Other "until the professor" wording: MethodsPage.tsx about lines 207, 231, 253, `app/src/pages/methods/Formulas.tsx` about line 452, `app/src/pages/methods/manifest.ts` about lines 65 and 102 (relabel the pending host list as not cleared and not used, matching SOURCES.md, whose "Needs clearance" table is now "Not cleared, fallbacks final"). If anything links to the old `#pending` anchor, update the link to the new anchor.
+- Remove the site-wide pending banner (`app/src/components/PendingBanner.tsx` and where it is mounted) and the pending badges. Also drop the pending badge code path in Chart.tsx / ChartRef.tsx / lib/pending.ts if nothing uses it any more (no chart JSON carries `pending_clearance` now: `grep -rl pending_clearance charts` should be empty). Keep render tests consistent: update or remove tests that only covered the banner or badges, and say which in your progress file.
+- After your edits, grep app/src (and the built app/dist) for "pending", "professor's approval", "waiting for", "clearance" and check every remaining hit is intended (for example the new "not cleared" wording).
+- Site text rules: plain English, short sentences, no em dashes, no semicolons, no file paths or internal ids (G1.x, T1.x, F-...) in page prose (DF10).
+- Do not deploy: the orchestrator redeploys after you finish. Edit only `app/` and `reviews/`. Do not edit SOURCES.md, DECISIONS.md, charts/ or content/.
+- Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), because the permission guard refuses compound commands. Use `npm --prefix app run build` style or run from the app dir with a single command.
+- If you find an AI mistake (yours, a prior agent's, or a wrong statement in the task notes), write it as a candidate in `reviews/ai-checks/F-20261129-13.md` (do not edit AI-CHECKS.md).
+
+Keep a progress file at `reviews/fix/F-20261129-13.md`. If it already exists, resume from it. End your reply with: what changed (files), the final "About our sources" text verbatim, the build and test results, and anything left over.
+```
+
+### 2026-12-08 17:08 | Cayden Khullar | human prompt | session 96a2b574-c4d3-402f-a9f0-2be5c2de2aa8
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-12-08 17:09 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | F-20261129-13 clearances app cleanup | session 96a2b574-c4d3-402f-a9f0-2be5c2de2aa8
+
+```text
+Work at max effort. You are the app-builder for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read CLAUDE.md first.
+
+## Task F-20261129-13 (attempt 2, RESUME)
+Title: Clearances final (G3.13): remove the pending banner and the Methods "waiting for the professor" block.
+Workflow ref: DECISIONS.md G3.13 and C1 to C5; reviews/grade-report.md fix 1.
+
+**Keep a progress file at `reviews/fix/F-20261129-13.md`. It already exists (attempt 1 wrote a plan, then was cut off by the usage limit before changing any app file). Resume from it: read it, tick items as you go, log what you do. Do not start over.**
+
+### done_when
+No page shows a pending-clearance banner or the "Waiting for the professor" block (app/src/components/PendingBanner.tsx and the Methods page), and the Methods page states the final source choices in plain words. `npm run build` passes, render tests pass (`npm run test:render` in app/), and the chart validator passes (`.venv/bin/python scripts/validate_charts.py`).
+
+### Decisions that apply (DECISIONS.md, "Clearances final", Cayden Tue Dec 8 2:15pm ET)
+- C1: G1.6 final. Both poverty lines stay, $3.00 as main and $2.15 alongside, clearly labeled, never in one chart.
+- C2: G1.8 final. Gravity distances stay great-circle distances between capitals from World Bank coordinates. CEPII is not used.
+- C3: G1.9 final. The official texts (ECOWAS, African Union and AfCFTA Secretariat, USTR and the Federal Register, FAOLEX) are not relied on. Facts resting only on them use the approved fallback in SOURCES.md (BCEAO chronology, WTO RTA and preference databases, WTO 2017 review) or were cut.
+- C4: Methods page disclaimer. The "waiting for the professor" block is REPLACED (not just deleted) by a short plain-words "About our sources" note that lists the six items we did not get cleared and says what the site uses instead, true to what F-20261129-12 actually changed. The site-wide pending banner and badges come off.
+- C5: do not deploy. The orchestrator redeploys after you finish.
+- DF10: plain words everywhere, no file paths or internal ids (G1.x, T1.x, F-...) in page prose.
+
+Cayden's model disclaimer text is in `inbox/processed/ramondo-reply.md`. Use it as a model, but keep the wording true to what the cleanup actually changed. The true fallback for each source is the table "What the site now uses instead" in `reviews/fix/F-20261129-12.md`. Where it differs from Cayden's example, follow the table: there is NO language dummy in the gravity regression, the France (former colonizer) dummy comes from two World Bank documents, the zone law comes from the WTO 2017 review, and the AfCFTA trading status was cut (the site no longer says whether Senegal trades under it). Also read the "Not cleared, fallbacks final" table in SOURCES.md.
+
+### Rubric rows
+- X5: Methods page with formulas and data dictionary.
+- G1, G5: our own figures, every figure labeled and sourced.
+- 2.2 (poverty, both lines), 3.7 and X1 (gravity distances), 7.2, 7.3, 7.6, 7.7 (trade policy facts formerly pending G1.9) now rest on final fallbacks.
+
+### Where things are (from the orchestrator's notes, line numbers approximate)
+- The Methods block: app/src/pages/MethodsPage.tsx, Sources function, h3 id="pending" (about lines 262 to 283). Update any link pointing at the old `#pending` anchor.
+- Other "until the professor" wording: MethodsPage.tsx about lines 207, 231, 253. app/src/pages/methods/Formulas.tsx about line 452. app/src/pages/methods/manifest.ts about lines 65 and 102 (relabel the pending host list as not cleared and not used, matching SOURCES.md).
+- Banner: app/src/components/PendingBanner.tsx and where it is mounted.
+- Badge path: Chart.tsx, ChartRef.tsx, lib/pending.ts. Drop it if nothing uses it (first confirm no chart in charts/ has a pending_clearance field). Update or remove render tests that only covered the banner or badges.
+- Afterwards grep app/src and app/dist for "pending", "professor", "waiting for", "clearance" and check every remaining hit.
+
+### Rules
+- Edit only app/ and reviews/. Do not deploy. Do not touch content/, charts/, analysis/ or data/.
+- Site text: short plain sentences, no em dashes, no semicolons, no internal ids or file paths in prose.
+- Run Python with .venv/bin/python. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Use `npm --prefix app run build` and `npm --prefix app run test:render` rather than cd.
+- Log any AI mistakes you find (yours, another agent's, or wrong wording in the inputs) as candidates in reviews/ai-checks/F-20261129-13.md.
+
+When done, report: files changed, the final "About our sources" text, build/test/validator results, the grep check of remaining hits, and AI-check candidates.
+```

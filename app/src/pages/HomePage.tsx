@@ -12,11 +12,9 @@ import { Link } from 'react-router'
 import { ChartLoader } from '../components/Chart'
 import { Markdown } from '../components/Markdown'
 import { PageBlockView, renderParts } from '../components/PageParts'
-import { PendingBanner, usePagePending } from '../components/PendingBanner'
 import { chartsFor, loadText } from '../lib/data'
 import { splitEmbeds } from '../lib/embeds'
 import { useAsync, usePageTitle } from '../lib/hooks'
-import { usePageOutline } from '../lib/pageOutline'
 import { ANSWERS_PATH, HOME_PAGE, SECTION_PAGES } from '../lib/pages'
 import { splitHomeText, type HomeText, type PageHeading } from '../lib/pageText'
 import { useAnchorScroll } from '../lib/useAnchorScroll'
@@ -163,8 +161,6 @@ function HomeBlock({ home }: { home: HomeText }) {
 export function HomePage() {
   usePageTitle('')
   const { status, index } = useSiteData()
-  const outline = usePageOutline(HOME_PAGE.blocks)
-  const pending = usePagePending(HOME_PAGE.blocks, outline)
   const block = HOME_PAGE.blocks[0]
   const hasText = !!index?.content.includes(block.content)
   const text = useAsync(() => (hasText ? loadText(`content/${block.content}.md`) : Promise.resolve(null)), [hasText, block.content])
@@ -180,7 +176,6 @@ export function HomePage() {
       </header>
       {home && <StoryStrip findings={home.findings} />}
       {home && home.note.trim() && <Markdown text={home.note} pageText className="home-note" />}
-      {status === 'ready' && <PendingBanner ids={pending} />}
 
       {status === 'ready' && text.status === 'loading' && <p className="loading-text">Loading text…</p>}
       {status === 'ready' && text.status !== 'loading' &&

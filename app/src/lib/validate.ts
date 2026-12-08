@@ -141,10 +141,12 @@ export function validateChart(raw: unknown, expectedId?: string): ValidationResu
 }
 
 /**
- * Optional fields the app draws (events, preliminary_x, reference_lines,
- * pending_clearance, log scales). A list of the wrong type is an error, so a
- * preliminary point can never pass as final by accident. A single unusable
- * event or guide line is only a warning and is left off the chart.
+ * Optional fields the app draws (events, preliminary_x, reference_lines, log
+ * scales). A list of the wrong type is an error, so a preliminary point can
+ * never pass as final by accident. A single unusable event or guide line is
+ * only a warning and is left off the chart. The retired pending-clearance
+ * field is not drawn (charts/SCHEMA.md), and prepare-data.mjs stops the build
+ * if a chart in charts/ still has it.
  */
 function checkExtras(c: Obj, errors: string[], warnings: string[]) {
   if (c.events !== undefined) {
@@ -174,11 +176,6 @@ function checkExtras(c: Obj, errors: string[], warnings: string[]) {
           warnings.push(`reference_lines[${i}] needs an axis ("x" or "y") and a value, so it is not drawn`)
         }
       })
-    }
-  }
-  if (c.pending_clearance !== undefined) {
-    if (!Array.isArray(c.pending_clearance) || !c.pending_clearance.every((v) => typeof v === 'string')) {
-      errors.push(`'pending_clearance' must be a list of decision ids, such as ["G1.8"]`)
     }
   }
   for (const k of ['x_scale', 'y_scale']) {

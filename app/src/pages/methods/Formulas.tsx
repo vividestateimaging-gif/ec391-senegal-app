@@ -449,8 +449,9 @@ export function Formulas() {
         ]}
       />
       <Where>
-        These distances are our fallback until the professor clears the CEPII Gravity dataset, which would also add a
-        shared-language dummy.
+        Partners without World Bank coordinates are left out. We did not use the CEPII Gravity dataset, because it is
+        not on the course&apos;s approved list. That is also why the regression has no French-language dummy: no
+        approved file lists official languages.
       </Where>
       <Made k="s3" scripts={[{ path: 'analysis/gravity/gravity.py', name: 'gravity regression script' }]} />
 

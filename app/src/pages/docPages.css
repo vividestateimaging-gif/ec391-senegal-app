@@ -130,11 +130,8 @@
   background: var(--accent-wash);
   color: var(--accent);
 }
-.status-pending {
-  border-color: var(--warn-rule);
-  background: var(--warn-bg);
-  color: var(--warn-ink);
-}
+/* Not cleared and dropped sources look the same: neither is used on the site. */
+.status-not-cleared,
 .status-dropped {
   border-color: var(--rule);
   background: var(--tint);

@@ -176,8 +176,6 @@ interface ChartBase {
   preliminary_x?: (string | number)[]
   /** Optional labeled guide lines. */
   reference_lines?: ReferenceLine[]
-  /** DECISIONS.md ids of sources still waiting for Ramondo. Shown as plain words, never as ids. */
-  pending_clearance?: string[]
 }
 
 export type SeriesChart = ChartBase & { type: 'line' | 'bar' | 'stacked_bar' | 'scatter'; data: SeriesData }
@@ -200,8 +198,6 @@ export interface ChartIndexEntry {
   type: string | null
   peer_switcher: boolean
   year_slider: boolean
-  /** The chart's pending_clearance ids (DECISIONS.md), for the page banner. Never shown as ids. */
-  pending: string[]
   /** The chart's rubric_rows, for "Answers by question" and "Questions on this page". */
   rubric_rows: string[]
   /** The chart's rank, or null. */

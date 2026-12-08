@@ -8,7 +8,6 @@
 
 import { useMemo } from 'react'
 import { Link } from 'react-router'
-import { PendingText } from '../components/ChartRef'
 import { PageHeader } from '../components/PageParts'
 import { answerRows, useAllOutlines, type AnswerGroup, type AnswerRow } from '../lib/answers'
 import { chartHref } from '../lib/chartRefs'
@@ -57,7 +56,7 @@ function Row({ row, index, takeaway, region }: { row: AnswerRow; index: SiteInde
       )}
       {takeaway && (
         <p className="answer-takeaway">
-          <span className="chart-label">Takeaway.</span> <PendingText text={takeaway} />
+          <span className="chart-label">Takeaway.</span> {takeaway}
         </p>
       )}
       {row.charts.length > 0 ? (

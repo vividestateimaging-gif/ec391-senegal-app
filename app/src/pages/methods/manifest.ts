@@ -2,9 +2,11 @@
 // groups its rows by who published each file.
 //
 // The approval lists below mirror the hosts in SOURCES.md (DECISIONS.md
-// G3.12): its Approved table, its Needs clearance table and its Not used
-// list. When Professor Ramondo answers on a pending source, update SOURCES.md,
-// these lists and APPROVED_DOMAINS in scripts/validate_charts.py together.
+// G3.12): its Approved table, its "Not cleared, fallbacks final" table and
+// its Not used list. The fallbacks became final on Tue Dec 8 2026 (DECISIONS.md
+// C1 to C4), so the not-cleared hosts are labeled "Not cleared, not used".
+// Change SOURCES.md, these lists and APPROVED_DOMAINS in
+// scripts/validate_charts.py together.
 
 export interface ManifestRow {
   file: string
@@ -15,7 +17,7 @@ export interface ManifestRow {
   notes: string
 }
 
-export type SourceStatus = 'approved' | 'pending' | 'dropped' | 'unlisted' | 'code'
+export type SourceStatus = 'approved' | 'not-cleared' | 'dropped' | 'unlisted' | 'code'
 
 export interface ManifestGroup {
   key: string
@@ -61,8 +63,13 @@ const APPROVED = [
   'ansd.sn',
   'bceao.int',
 ]
-/** Official texts and the CEPII distances wait for the professor's clearance. */
-const PENDING = ['ecowas.int', 'au.int', 'au-afcfta.org', 'ustr.gov', 'govinfo.gov', 'faolex.fao.org']
+/**
+ * The official texts we did not get cleared (SOURCES.md, "Not cleared,
+ * fallbacks final"). Their downloads stay in the list, but no chart or page
+ * text uses them. The CEPII Gravity dataset, also not cleared, was never
+ * downloaded, and cepii.fr stays approved for BACI.
+ */
+const NOT_CLEARED = ['ecowas.int', 'au.int', 'au-afcfta.org', 'ustr.gov', 'govinfo.gov', 'faolex.fao.org']
 /** Downloaded in the first data pull, then dropped (SOURCES.md, "Not used"). */
 const DROPPED = ['wcoomd.org', 'naciscdn.org']
 
@@ -99,13 +106,13 @@ const PUBLISHERS: [string, string][] = [
 
 export const STATUS_LABEL: Record<SourceStatus, string> = {
   approved: 'Approved',
-  pending: 'Waiting for clearance',
+  'not-cleared': 'Not cleared, not used',
   dropped: 'Dropped, not used',
   unlisted: 'Not on the approved list',
   code: 'Our code',
 }
 
-const STATUS_ORDER: SourceStatus[] = ['approved', 'pending', 'dropped', 'unlisted', 'code']
+const STATUS_ORDER: SourceStatus[] = ['approved', 'not-cleared', 'dropped', 'unlisted', 'code']
 
 export const isWebLink = (url: string) => /^https?:\/\//i.test(url)
 
@@ -122,7 +129,7 @@ const within = (host: string, domain: string) => host === domain || host.endsWit
 
 function statusOf(host: string): SourceStatus {
   if (APPROVED.some((d) => within(host, d))) return 'approved'
-  if (PENDING.some((d) => within(host, d))) return 'pending'
+  if (NOT_CLEARED.some((d) => within(host, d))) return 'not-cleared'
   if (DROPPED.some((d) => within(host, d))) return 'dropped'
   return 'unlisted'
 }
