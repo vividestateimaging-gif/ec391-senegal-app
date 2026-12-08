@@ -224,7 +224,7 @@ if not class_lines:
 # intensity and institutional quality. The page cites it next to Rule of Law, so the link is kept here.
 class_lines.append("- Problem Set 1 also uses Nunn (2007): it asks for RCA and a test of his argument with contract intensity "
                    "and institutional quality, so Rule of Law links to it.")
-lines += ["", "## Class links (for the From class boxes, from config/class_links.json)", ""] + class_lines
+lines += ["", "## Class links (for the From class boxes, from our class links list, `config/class_links.json`)", ""] + class_lines
 text = "\n".join(lines) + "\n"
 for ln in lines:
     c.check_text(ln, "takeaways.md")

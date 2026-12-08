@@ -80,3 +80,22 @@ Context: `reviews/gate3-questions.md` (items 1 to 18) and `reviews/gate3-review.
 | G3.17 | **Fold each "A note on the data" block**, and put the case study's watch table right after the verdict | F-20261129-11 (fold), F-20261129-5 (watch table) |
 | G3.18 | **Small fixes:** shorten the seven notes over 1,500 characters (and the two takeaways over 600), one legend entry per country on the FDI charts, drop the confidence-interval sentence from gravity-peer-distance-elasticity | F-20261129-5, -6, -7, -8, -9, -11 |
 | G3.19 | **Schedule moved earlier** (Cayden, Nov 29): Packet 2 out Mon Nov 30 (replies by Wed Dec 2, 11:59pm), office hours Tue Dec 1, T6.3 recheck and Packet 3 Thu Dec 3 (replies by Fri Dec 4, 11:59pm, no reply counts as approval), freeze and submit Sat Dec 5, fallback Tue Dec 8, deadline Fri Dec 11, 11:59pm | Queue dates updated |
+
+## D-final: the 12 open decisions (Cayden, Tue Dec 1, 5:32pm. Applied Mon Dec 7)
+
+Context: `inbox/processed/decisions-2026-12-01.md`, from the questions in `queue/NEEDS-YOU.md` (Nov 30). Packet 2 was sent and approved by the group (Cayden, Dec 7). New calendar (Dec 7): office hours Tue Dec 8 9:30 to 11:30am ET, clearances final Tue Dec 8 6pm ET if she has not answered (G3.13 cut-off moved), Packet 3 out Wed Dec 9 with replies by Thu Dec 10 12pm ET, freeze, bundle and upload Thu Dec 10, deadline Fri Dec 11 11:59pm.
+
+| # | Decision | What agents do |
+|---|---|---|
+| DF1 | **Tighten the s3 bridge** ("the partner patterns of 3.4 and 3.5") | F-20261207-4 |
+| DF2 | **Add the BCEAO chronology (PDF p.86) as a second source** for WAEMU's 1 Jan 2000 customs union, next to the WTO (widens G3.6) | F-20261207-2 |
+| DF3 | **Restore the BCEAO LNG sentence** in s9 (para 112, PDF p.44 of the March 2026 report). This reverses G3.1, which rested on a checker error. The report also goes back among E12's sources on s1-timeline-events, since G3.1 dropped it for the same reason (orchestrator's reading, Cayden can object) | F-20261207-1 (s9), F-20261207-5 (E12) |
+| DF4 | **Skip** the BACI HS 4 re-download. Section 4 HS 4 ranks stay West African only | None |
+| DF5 | **Add rules of origin to 7.2**, from approved sources only (WAEMU's 30% community value added rule, WTO 2017 review para 3.35). Nothing that rests on a pending-clearance source | F-20261207-2 |
+| DF6 | **Add Ghana as the Dutch disease comparison** in section 9, from data already on approved sources. Skip the complexity rank and remoteness | F-20261207-1 |
+| DF7 | **Keep G1.10 strict** (no change of government in section 1) | None |
+| DF8 | **Say hairpieces**, not wigs, for HS 67 (D13 still keeps it in the top five) | F-20261207-3 |
+| DF9 | **Short names on the page**, official names kept in the chart note | F-20261207-3 |
+| DF10 | **Plain words everywhere:** no file paths or internal ids in chart notes, source names, labels, takeaways or page text, and none on the Methods page prose | F-20261207-1 to -6 |
+| DF11 | Home page years, the three oil and gas dates and the phosphoric acid sentence are **fine as is** | None |
+| DF12 | The World Investment Report 2026 switch for the FDI exclusions table is **fine as is** | None |

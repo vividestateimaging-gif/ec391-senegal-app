@@ -1,6 +1,7 @@
 {
  "id": "s7-market-access",
  "title": "Duties Senegal's exports face in its top 5 markets for each product group",
+ "subtitle": "Best case, as the WTO measures it: each good gets the best preference it can claim",
  "type": "table",
  "units": "US$ million and percent",
  "data": {
@@ -12,7 +13,7 @@
    "Market's MFN duty, trade-weighted (%)",
    "Preference margin (points)",
    "Duty after preferences (%)",
-   "Export value entering duty-free (%)"
+   "Export value that could enter duty-free (%)"
   ],
   "rows": [
    [
@@ -137,10 +138,29 @@
    "name": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary trade tables",
    "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TradeSummary_E.zip",
    "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, technical notes",
+   "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfileTechnicalNotes_E.htm",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "short": "WTO Trade Policy Review (2017), WAEMU report",
+   "year": "2017",
+   "name": "WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members",
+   "url": "https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "short": "WTO Trade Policy Review (2017), Senegal annex",
+   "year": "2017",
+   "name": "WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, Annex 7: Senegal",
+   "url": "https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf",
+   "retrieved": "2026-11-07"
   }
  ],
- "note": "WTO World Tariff Profiles 2026, part B (exports to major markets, as reported by each importing market, latest year available). MFN duty = the market's normal duty on these goods, weighted by Senegal's exports. Preference margin = how much lower the best duty Senegal can use is, for example under ECOWAS, the EU's Everything But Arms scheme or other schemes for least developed countries. Duty after preferences = MFN duty minus the margin, our calculation. The last row weights the 10 market and product pairs by export value, our calculation. The WTO's own figure for the duty faced in the top 5 markets, all products, is 0.1%.",
- "takeaway": "Preferences do most of the work for Senegal's exporters. In its top markets the normal MFN duty would average about 6.6%, but after preferences Senegal pays about 0.1%, and 97% of the value enters duty-free. Mali, the top non-agricultural market, takes everything duty-free under regional free trade.",
+ "note": "WTO World Tariff Profiles 2026, part B, as each market reports it. MFN duty = the market's normal duty, weighted by Senegal's exports. Preference margin = MFN duty minus \"the most advantageous preferential duty\", for example under ECOWAS or Everything But Arms, and the duty-free share \"includes duty-free preferential treatment\" (WTO technical notes). So the table is the best case. Duty after preferences (MFN duty minus margin) and the last row, weighted by export value, are our calculations. The WTO's own figure for the duty faced in the top 5 markets is 0.1%. As of the 2017 WTO review, goods crossing a border inside WAEMU paid the normal duty unless they originated in the bloc, with a few exceptions, and a single entry point, where outside goods pay once and move freely, was still being set up (WAEMU report, para 3.24 and 3.34). An industrial good made with outside inputs originates if it changes its four-digit tariff heading or if at least 30% of its ex-factory price before tax is value added inside the bloc. The firm and each product need approval, and goods made with duty-free inputs, as in free zones, qualify only once those duties are paid (para 3.35 and 3.36). Problems in applying duty-free entry for originating goods \"considerably limit its scope\" (para 3.48). ECOWAS's rules are mostly the same. At the end of 2016, 348 Senegalese firms were approved, with 1,478 products, and Senegal's zone firms can import their inputs duty-free (Senegal annex, para 3.15 and 2.34).",
+ "takeaway": "Preferences do most of the work for Senegal's exporters. In its top markets the normal MFN duty would average about 6.6%. With the best preference each good can claim, the duty falls to about 0.1% and 97% of the value could enter duty-free. All of Senegal's non-agricultural exports to Mali, the top market for them, could enter duty-free under regional free trade, if they meet the rules of origin.",
  "rubric_rows": [
   "7.2",
   "7.1"

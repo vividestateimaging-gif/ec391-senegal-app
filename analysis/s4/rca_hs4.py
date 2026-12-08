@@ -11,9 +11,10 @@ Inputs (data/clean/ and config/ only):
                                      world rows by HS4 (built from the BACI HS6 file by the T1.2 cleaner)
   trade_world_hs4_world_totals.csv   the world rows (cross-check)
   trade_world_hs2.parquet            cross-check: every HS 4 total must equal the HS 2 total rca.py ranks on
-  trade_sen_hs6.parquet, hs_names.csv  heading names through common.HeadingNamer (section 3's shortening rule)
+  trade_sen_hs6.parquet, hs_names.csv  heading names through common.HeadingNamer: the plain short name for the label
+                                     (checked against the data, DF9) and the official name for the next column
   config/peers.json, config/product_groups.csv
-  analysis/s4/results/rca.json       the chapter table's manufacturing niche (the wigs chapter), written by rca.py
+  analysis/s4/results/rca.json       the chapter table's manufacturing niche (the hairpieces chapter), written by rca.py
 
 Outputs: charts/s4-top5-rca-hs4.json, charts/s4-rca-shift-hs4.json, analysis/s4/results/rca_hs4.json.
 
@@ -22,7 +23,6 @@ Run: .venv/bin/python analysis/s4/rca_hs4.py   (after rca.py)
 from __future__ import annotations
 
 import json
-import re
 
 import numpy as np
 import pandas as pd
@@ -32,15 +32,18 @@ from common import (
     BACI_LATEST_COMPLETE,
     CLEAN,
     FOCUS,
+    HAIRPIECES_HS4,
     OUT,
     HeadingNamer,
     NOTE_LATEST,
     RCA_FORMULA,
     START_YEAR,
     country_names,
+    hairpieces_sentence,
     load_peers,
     load_product_groups,
     num_word,
+    plain_label_notes,
     r1,
     rca_round,
     save_results,
@@ -60,7 +63,6 @@ DECADE_AGO_COMPLETE = LATEST_COMPLETE - 10
 MIN_SHARE_TOP5 = 0.01  # top five: headings that are at least 1% of Senegal's exports, so every row is an industry
 MIN_SHARE_SHIFT = 0.01  # shift table: headings that reached 1% of exports in one of the three years shown
 NAME_LIST_MAX = 3  # how many headings a takeaway names before "and k more in the table"
-TAKEAWAY_NAME_MAX = 40  # as in rca.py: longer official names are replaced in takeaways by the lead six-digit line's description
 PHOSPHORIC_ACID_HS2 = "28"  # rca.py counts chapter 28 (phosphoric acid from local phosphate rock) with the primary groups
 
 
@@ -102,26 +104,10 @@ def load_hs4() -> tuple[pd.DataFrame, pd.DataFrame]:
     return ctry, world
 
 
-def first_clause(name: str) -> str:
-    """The text before the first colon or comma of a product description."""
-    return re.split(r"[:,]", name)[0].strip()
-
-
-def takeaway_name(namer: HeadingNamer, code: str, name: str) -> str:
-    """A heading's name for a takeaway (the tables always carry the full shortened official name).
-
-    The shortened official name when it is at most TAKEAWAY_NAME_MAX characters ('Phosphoric acid', 'Titanium ores and
-    concentrates'). Otherwise the self-contained CEPII description of Senegal's largest six-digit line under the heading
-    that year, cut at its first colon or comma: HS 2615 is officially 'Niobium, tantalum, vanadium or zirconium ores and
-    concentrates', and its first clause alone would misname what Senegal ships, while the line Senegal exports reads
-    'Zirconium ores and concentrates'. HS 1202 reads 'Ground-nuts', HS 2510 'Natural calcium phosphates'. A heading with
-    no exports that year (no lead line) falls back to the first clause of the official name.
-    """
-    if len(name) <= TAKEAWAY_NAME_MAX:
-        return name
-    lead, _ = namer.lead_line(code)
-    desc = namer.hs6_description(lead) if lead else ""
-    return first_clause(desc) if desc else first_clause(name)
+# Names on the page, in the labels and in the takeaways are the plain short names of common.HS4_SHORT_NAMES, read
+# through HeadingNamer.plain_name, which checks each against the official name and the lead six-digit line (DF9). The
+# "takeaway name" rule this replaces (fix F-20261129-7) cut the lead line's description at its first colon or comma,
+# which gave "False beards" for HS 6704, "Metals" for gold and "Oils" for crude oil.
 
 
 def and_list(items: list[str]) -> str:
@@ -158,7 +144,7 @@ def main() -> None:
         found = sorted(set(ctry.loc[ctry["year"] == y, "iso3"]))
         assert found == file_countries, f"{y}: the HS 4 file holds {found}, not the {len(file_countries)} economies of config/peers.json"
     n_file = len(file_countries)
-    group_txt = f"the {n_file} West African economies in the clean HS 4 file (the ECOWAS members of {LATEST})"
+    group_txt = f"the {n_file} West African economies in our HS 4 data (the ECOWAS members of {LATEST})"
 
     rca4 = balassa(ctry, world, key="hs4")
     assert rca4["w_k"].notna().all(), "a heading Senegal or a peer exports has no world row"
@@ -182,10 +168,10 @@ def main() -> None:
     s24 = pick(FOCUS, LATEST)
     srcs = [src_baci(), src_baci_page(), src_hs_names()]
     naming_txt = (
-        "Heading names are the official HS 2002 names (UN Comtrade's list), shortened as in section 3's product tables: "
-        "parentheses and trailing qualifiers dropped, and of several semicolon-separated parts the one covering Senegal's "
-        "largest six-digit line under the heading that year is kept."
+        "Short names are ours, checked word by word against the official HS 2002 heading name (UN Comtrade's list, in the "
+        "next column) and Senegal's largest six-digit line under the heading."
     )
+    official_col = "Official HS 2002 name (shortened as in section 3's product tables)"
     results: dict = {
         "years": {"start": START_YEAR, "latest": LATEST, "latest_complete": LATEST_COMPLETE, "decade_ago": DECADE_AGO, "decade_ago_complete": DECADE_AGO_COMPLETE},
         "file_exporters": file_countries,
@@ -213,12 +199,14 @@ def main() -> None:
     rows5 = []
     res5 = []
     for i, (k, row) in enumerate(top5.iterrows(), start=1):
-        name = heading_name(namer24, k, s24)
+        name = heading_name(namer24, k, s24)  # the official name shortened by section 3's rule (official-name column)
+        plain = namer24.plain_name(k)  # the plain short name for the label, checked against the data (DF9)
         rk, rn = file_rank(k, LATEST)
         rows5.append(
             [
                 i,
-                f"HS {k} {name}",
+                f"HS {k} {plain}",
+                name,
                 short_label(k[:2], pg),
                 rca_round(row["rca"]),
                 rca_round(float(s23["rca"].get(k, 0.0))),
@@ -231,6 +219,7 @@ def main() -> None:
             {
                 "rank": i,
                 "hs4": k,
+                "short_name": plain,
                 "name": name,
                 "name_official": namer24.full_name(k),
                 "hs2": k[:2],
@@ -247,21 +236,22 @@ def main() -> None:
         )
     top5_share = float(top5["share"].sum())
     skipped_res = [
-        {"hs4": k, "name": heading_name(namer24, k, s24), "rca": rca_round(strict.loc[k, "rca"]), "share_pct": r1(100 * float(strict.loc[k, "share"])), "position_on_rca_alone": strict_pos[k]}
+        {"hs4": k, "short_name": namer24.plain_name(k), "name": heading_name(namer24, k, s24), "rca": rca_round(strict.loc[k, "rca"]), "share_pct": r1(100 * float(strict.loc[k, "share"])), "position_on_rca_alone": strict_pos[k]}
         for k in skipped
     ]
-    strict5 = [{"hs4": k, "name": heading_name(namer24, k, s24), "rca": rca_round(v["rca"]), "share_pct": r1(100 * float(v["share"]))} for k, v in strict.head(5).iterrows()]
-    # The wigs chapter leads the chapter table (D13). Its heading comes from rca.py's results, never typed here.
+    strict5 = [{"hs4": k, "short_name": namer24.plain_name(k), "name": heading_name(namer24, k, s24), "rca": rca_round(v["rca"]), "share_pct": r1(100 * float(v["share"]))} for k, v in strict.head(5).iterrows()]
+    # The hairpieces chapter leads the chapter table (D13). Its heading comes from rca.py's results, never typed here.
     R = json.loads((OUT / "results" / "rca.json").read_text(encoding="utf-8"))
     niche_hs2 = [n["hs2"] for n in R.get("top5_niche", [])]
-    wigs = None
+    niche = None
     for d in R["chapter_detail"]:
         if d["hs2"] in niche_hs2:
             k = d["lead_hs4"]
-            wigs = {
+            niche = {
                 "hs2": d["hs2"],
                 "chapter_label": d["label"],
                 "hs4": k,
+                "short_name": namer24.plain_name(k),
                 "name": heading_name(namer24, k, s24),
                 "rca": rca_round(float(s24["rca"].get(k, 0.0))),
                 "share_pct": r1(100 * float(s24["share"].get(k, 0.0))),
@@ -272,7 +262,7 @@ def main() -> None:
     results["top5_share_pct"] = r1(100 * top5_share)
     results["strict_top5"] = strict5
     results["skipped_above_floor"] = skipped_res
-    results["chapter_niche_heading"] = wigs
+    results["chapter_niche_heading"] = niche
     n_primary = sum(1 for r in res5 if r["primary"])
     results["top5_primary_count"] = n_primary
 
@@ -280,10 +270,9 @@ def main() -> None:
         suffix = "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
         return f"{n}{suffix}"
 
-    for r in res5:
-        r["takeaway_name"] = takeaway_name(namer24, r["hs4"], r["name"])
-    skipped_txt = and_list([f"HS {s['hs4']} {s['name']} (RCA {s['rca']:g}, {s['share_pct']}% of exports)" for s in skipped_res])
-    top5_names_txt = and_list([f"HS {r['hs4']} {r['takeaway_name']} (RCA {r['rca_latest']:.0f})" for r in res5])
+    # A heading named only in the note (skipped under the floor) gets its official name there, since it has no table row.
+    skipped_txt = and_list([f"HS {s['hs4']} {s['short_name']} (officially '{s['name']}', RCA {s['rca']:g}, {s['share_pct']}% of exports)" for s in skipped_res])
+    top5_names_txt = and_list([f"HS {r['hs4']} {r['short_name']} (RCA {r['rca_latest']:.0f})" for r in res5])
     top5_takeaway = (
         f"At the heading level Senegal's five strongest industries in {LATEST} are {top5_names_txt}, together {100 * top5_share:.0f}% of its exports. "
         + (
@@ -292,12 +281,13 @@ def main() -> None:
             else f"{num_word(n_primary).capitalize()} of the five rest on natural resources or farmland. "
         )
         + (
-            f"The {first_clause(wigs['name']).lower()} heading HS {wigs['hs4']}, which leads the chapter table through {wigs['chapter_label']}, is only {ordinal(wigs['position_on_rca_alone'])} on RCA alone at HS 4 (RCA {wigs['rca']:g}, {wigs['share_pct']}% of exports)."
-            if wigs and wigs["position_on_rca_alone"]
+            f"The {niche['short_name'].lower()} heading HS {niche['hs4']}, which leads the chapter table through HS {niche['hs2']}, is only {ordinal(niche['position_on_rca_alone'])} on RCA alone at HS 4 (RCA {niche['rca']:g}, {niche['share_pct']}% of exports)."
+            if niche and niche["position_on_rca_alone"]
             else ""
         )
     )
-    naming_tk_txt = f"Takeaways shorten names over {TAKEAWAY_NAME_MAX} characters to that six-digit line's description. "
+    # The takeaway names the niche heading, so its official name goes in this note too (DF8).
+    niche_note = " " + hairpieces_sentence(LATEST, level="heading") if niche and niche["hs4"] == HAIRPIECES_HS4 else ""
     write_chart(
         {
             "id": "s4-top5-rca-hs4",
@@ -309,7 +299,8 @@ def main() -> None:
             "data": {
                 "columns": [
                     "Rank",
-                    "HS 4 heading (official HS 2002 name, shortened as the note explains)",
+                    "HS 4 heading (our short name)",
+                    official_col,
                     "HS chapter",
                     f"RCA {LATEST}",
                     f"RCA {LATEST_COMPLETE}",
@@ -321,17 +312,16 @@ def main() -> None:
             },
             "sources": srcs,
             "note": (
-                f"{RCA_FORMULA} The chapter table's method one level down: RCA for every HS 2002 four-digit heading, keeping the five "
-                f"highest among headings of at least {100 * MIN_SHARE_TOP5:.0f}% of Senegal's {LATEST} exports, so every row is an industry, not a single tariff line. "
+                f"{RCA_FORMULA} The chapter table's method one level down: the five highest RCAs among four-digit headings of at least "
+                f"{100 * MIN_SHARE_TOP5:.0f}% of Senegal's {LATEST} exports, so every row is an industry rather than a single tariff line. "
                 + (
                     f"On RCA alone {skipped_txt} {'ranks' if len(skipped_res) == 1 else 'rank'} above them but {'is' if len(skipped_res) == 1 else 'are'} under the floor. "
                     if skipped_res
                     else "No heading under the floor ranks above them on RCA alone. "
                 )
                 + f"Together the five are {100 * top5_share:.1f}% of {LATEST} exports. "
-                f"Ranks compare Senegal's RCA with {group_txt}, RCA 0 where an economy does not export the heading. "
-                f"World and Sub-Saharan ranks need HS 4 exports for every BACI exporter, which the clean data hold only by chapter (see the chapter table). "
-                f"{naming_txt} {naming_tk_txt}{NOTE_LATEST}"
+                f"Ranks are among {group_txt}, RCA 0 where an economy does not export the heading, and world and Sub-Saharan ranks are in the chapter table. "
+                f"{naming_txt} {LATEST} is the newest and least complete BACI year, so treat its values as provisional." + niche_note
             ),
             "takeaway": top5_takeaway,
             "rubric_rows": ["4.1", "4.2"],
@@ -349,13 +339,14 @@ def main() -> None:
         if max(shares) < MIN_SHARE_SHIFT:
             continue  # smaller headings (under 1% of exports in all three years) are left out, see the note
         a, b, c = (float(s["rca"].get(k, 0.0)) for s in (s13, s23, s24))
-        name = heading_name(namer23, k, s23)
-        tbl.append([f"HS {k} {name}", short_label(k[:2], pg), rca_round(a), rca_round(b), rca_round(c), r1(100 * shares[1]), direction(a, b)])
+        name = heading_name(namer23, k, s23)  # the official name shortened by section 3's rule (official-name column)
+        plain = namer23.plain_name(k)  # the plain short name for the label, checked against the data (DF9)
+        tbl.append([f"HS {k} {plain}", name, short_label(k[:2], pg), rca_round(a), rca_round(b), rca_round(c), r1(100 * shares[1]), direction(a, b)])
         res_shift.append(
             {
                 "hs4": k,
+                "short_name": plain,
                 "name": name,
-                "takeaway_name": takeaway_name(namer23, k, name),
                 "hs2": k[:2],
                 "chapter_label": short_label(k[:2], pg),
                 "rca_from": rca_round(a),
@@ -366,7 +357,7 @@ def main() -> None:
                 "direction": direction(a, b),
             }
         )
-    order = sorted(range(len(tbl)), key=lambda i: -(tbl[i][3] or 0))
+    order = sorted(range(len(tbl)), key=lambda i: -(tbl[i][4] or 0))  # column 4 is the RCA of LATEST_COMPLETE
     tbl = [tbl[i] for i in order]
     res_shift = [res_shift[i] for i in order]
     n13, n23, n24 = (int((s["rca"] > 1).sum()) for s in (s13, s23, s24))
@@ -383,7 +374,7 @@ def main() -> None:
     results["by_direction"] = {d: [r["hs4"] for r in rs] for d, rs in by_dir.items()}
 
     def clause_list(rs: list[dict]) -> str:
-        return short_list([f"HS {r['hs4']} {r['takeaway_name']}" for r in rs])
+        return short_list([f"HS {r['hs4']} {r['short_name']}" for r in rs])
 
     write_chart(
         {
@@ -394,7 +385,8 @@ def main() -> None:
             "units": "RCA index and % of Senegal's goods exports",
             "data": {
                 "columns": [
-                    "HS 4 heading (official HS 2002 name, shortened as the note explains)",
+                    "HS 4 heading (our short name)",
+                    official_col,
                     "HS chapter",
                     f"RCA {DECADE_AGO_COMPLETE}",
                     f"RCA {LATEST_COMPLETE}",
@@ -412,7 +404,8 @@ def main() -> None:
                 f"{100 * share13:.0f}%, {100 * share23:.0f}% and {100 * share24:.0f}% of its exports. "
                 f"Direction: Rising if RCA grew by a quarter or more, Falling if it lost a fifth or more, otherwise Stable. "
                 f"New advantage and Advantage lost mark crossings of the 1 line, the same rule as the chapter table. "
-                f"Rows are sorted by the {LATEST_COMPLETE} RCA. {naming_txt} {naming_tk_txt}{NOTE_LATEST}"
+                f"Rows are sorted by the {LATEST_COMPLETE} RCA. {naming_txt} {NOTE_LATEST}"
+                + plain_label_notes([r[0] for r in tbl], LATEST_COMPLETE)
             ),
             "takeaway": (
                 f"At the heading level Senegal had {n13} industries above 1 in {DECADE_AGO_COMPLETE} and {n23} in {LATEST_COMPLETE}, covering {100 * share23:.0f}% of its exports. "
@@ -435,7 +428,7 @@ def main() -> None:
     for r in rows5:
         print("  ", r)
     print("Top 5 share %:", results["top5_share_pct"], "| primary:", n_primary)
-    print("Chapter niche heading at HS 4:", wigs)
+    print("Chapter niche heading at HS 4:", niche)
     print("Headings above 1:", results["rca_above_1"], "| Senegal headings in", LATEST_COMPLETE, ":", len(s23))
     print("Shift table rows:", len(tbl), "| left out:", results["n_small_left_out"])
     for r in tbl:

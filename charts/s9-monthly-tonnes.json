@@ -34,10 +34,11 @@
    "x": "2025-05",
    "date": "2025-05",
    "label": "First LNG export recorded by ANSD",
-   "description": "ANSD's bulletins first print an LNG export line with a positive value in May 2025 (9.0 billion FCFA, 36 thousand tonnes). No approved source gives the cargo date.",
+   "description": "ANSD's bulletins first print an LNG export line with a positive value in May 2025 (9.0 billion FCFA, 36 thousand tonnes). No approved source gives the cargo date. BCEAO's March 2026 monetary policy report also records the start of LNG shipments from Senegal in 2025 (paragraph 112, PDF page 44 of the saved report: 'le démarrage des expéditions de gaz naturel liquéfié au Sénégal').",
    "priority": "core",
    "sources": [
-    "ANSD, BMSCE monthly bulletins"
+    "ANSD, BMSCE monthly bulletins",
+    "BCEAO, Rapport sur la politique monetaire dans l'UMOA, March 2026, paragraph 112"
    ]
   }
  ],

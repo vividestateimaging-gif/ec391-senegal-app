@@ -400,11 +400,11 @@ def chart(facts: dict) -> None:
         f"its people now live in towns and cities."
     )
     note = (
-        "Text facts come only from approved sources cited in research/profile-brief.md. "
-        "analysis/s1/profile.py checks each one against its quote in t16_brief_evidence.csv, and the profile "
-        "data script (scripts/t16_profile_data.py) matched every quote to the saved source file. Numbers are "
+        "Text facts come only from approved sources cited in our country profile research brief. "
+        "The script that builds this table checks each one against its quote in the brief's evidence file, and "
+        "our profile data script matched every quote to the saved source file. Numbers are "
         "computed from WDI or read out of those quotes. Capital, region and income group come from the World "
-        "Bank country metadata in regions.csv, and bloc membership matches config/peers.json, where it was "
+        "Bank's country metadata, and bloc membership matches our member list for each bloc, which was "
         "checked against BCEAO and the WTO's regional trade agreements database. Population "
         f"ranks: 1 = largest, among the {pr['global_n']} World Bank economies with a {pr['year']} value "
         f"(aggregates dropped), and the {pr['regional_n']} Sub-Saharan economies. Density = {w['density_year']} "

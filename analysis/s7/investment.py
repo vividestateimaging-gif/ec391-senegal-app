@@ -103,8 +103,7 @@ c.write_chart({
     "data": {"columns": ["Partner", "ISO3", "World Bank region", "Signed", "In force since", "Status",
                          "Years from signing to entry into force"],
              "rows": rows},
-    "sources": [SRC_IIA, c.manifest_source("data/raw/wdi/country_metadata.json",
-                                           "World Bank country metadata (regions) via data/clean/regions.csv")],
+    "sources": [SRC_IIA, c.manifest_source("data/raw/wdi/country_metadata.json", "World Bank country metadata (regions)")],
     "note": (f"Every bilateral investment treaty (BIT) the UNCTAD IIA Navigator lists for Senegal, saved on "
              f"{c.iso_date(SRC_IIA['retrieved'])}. {c.names_list([f'{k} has {v} treaties' for k, v in multi.items()])}, "
              f"so the {n_bits} BITs cover {n_partners} partners. None has been terminated. Taiwan, China "
@@ -205,8 +204,8 @@ c.write_chart({
                          "Share of Senegal's inward FDI stock (%)", "BIT with Senegal"],
              "rows": rows},
     "sources": [s for s in (SRC_FDI, SRC_IIA) if s],
-    "note": (f"FDI stock by source economy as reported by Senegal itself to the IMF (official data, end {fy}), from "
-             f"data/clean/fdi_by_source.csv, the file section 6 uses. Shares are of the total of "
+    "note": (f"FDI stock by source economy as reported by Senegal itself to the IMF (official data, end {fy}), the "
+             f"same data section 6 uses. Shares are of the total of "
              f"{c.fmt(world, 0)} million US dollars, our calculation. {c.pct(unspec_share, 0)} of the stock has no "
              f"source economy (not specified or confidential). Sources are immediate investors, so a holding company "
              f"in one country can channel money from another. BIT status from the UNCTAD IIA Navigator. Section 6 "

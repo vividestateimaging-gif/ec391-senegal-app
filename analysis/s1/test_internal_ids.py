@@ -9,6 +9,8 @@
 4. s1-facts-table's Source column names its documents in plain words with no claim id, and the link from each row to
    its quotes survives in analysis/s1/facts/profile.json (claims_by_row): every claim id there is a checked quote in
    t16_brief_evidence.csv, and each row's Source cell names the same documents.
+5. _walk_paths() (decision 10 of Dec 1, plain words) passes every charts/s1-*.json, stops on a file path or file name
+   in a note, a table cell or a source name, and leaves the script field, source URLs and public codes alone.
 Run: .venv/bin/python analysis/s1/test_internal_ids.py   (after run_all.py)
 """
 from __future__ import annotations
@@ -110,6 +112,20 @@ check("claims_used is the set of claim ids in claims_by_row", pf["claims_used"] 
 names_differ = [r[0] for r, x in zip(rows, links)
                 if not r[col].endswith(", ".join(s["source"] for s in x["cites"]))]
 check("each Source cell names the documents its claims come from", not names_differ, f"rows {names_differ}")
+
+# 5. no file paths in chart text (decision 10 of Dec 1)
+bad = [f.stem for f in files if stops(c._walk_paths, json.loads(f.read_text(encoding="utf-8")), f.stem)]
+check(f"path guard passes all {len(files)} s1 charts", not bad and len(files) > 0, f"stopped on {bad}")
+plain = {"id": "s1-test", "note": "WDI NY.GDP.PCAP.KD, PWT 11.0, HDR 2025, HDI 0.530, e.g. 1 = best",
+         "script": "analysis/s1/income.py",
+         "sources": [{"name": "BCEAO, Rapport sur la politique monetaire dans l'UMOA, Mars 2026",
+                      "url": "https://www.bceao.int/sites/default/files/2026-03/RAPPORT.pdf", "retrieved": "2026-11-07"}]}
+check("path guard leaves the script field, source URLs and public codes alone", not stops(c._walk_paths, plain, "s1-test"))
+for label, extra in [("a folder path in a note", {"note": "membership matches config/peers.json"}),
+                     ("a clean file name in a note", {"note": "events from t16_timeline_events.csv"}),
+                     ("a script path in a table cell", {"data": {"rows": [["a", "see scripts/t16_profile_data.py"]]}}),
+                     ("a file name in a source name", {"sources": [{"name": "World Bank metadata (regions.csv)"}]})]:
+    check(f"path guard stops on {label}", stops(c._walk_paths, {**plain, **extra}, "s1-test"))
 
 print(f"\n{fails} failure(s)")
 sys.exit(1 if fails else 0)

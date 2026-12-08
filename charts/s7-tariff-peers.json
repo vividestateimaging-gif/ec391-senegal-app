@@ -102,7 +102,7 @@
    "retrieved": "2026-11-07"
   },
   {
-   "name": "World Bank country metadata via data/clean/regions.csv (Sub-Saharan Africa list)",
+   "name": "World Bank country metadata (Sub-Saharan Africa list)",
    "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
    "retrieved": "2026-11-07"
   }

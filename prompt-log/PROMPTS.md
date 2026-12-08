@@ -8709,3 +8709,343 @@ Format the draft so the queue can apply it: for each candidate give an id (file 
   No AI-CHECKS entry is needed. The checker could not get to these sites, but no number turned out wrong. My downloaded copies are in /private/tmp/claude-501/-Users-caydenkhullar-Projects-ec391-senegal-app/09764d0f-2730-46eb-b9d5-577e55f03694/scratchpad/dl/
 </agent-message>
 ```
+
+### 2026-12-07 14:28 | Cayden Khullar | human prompt | session fe283059-f98e-4de4-a1d9-30ba869c28e4
+
+```text
+Read FINISH-RUN.md and run it, starting with the Dec 7 update at the top.
+```
+
+### 2026-12-07 14:41 | Cayden Khullar | human prompt | session 09873d17-18ad-4ede-8671-113c38b365fa
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-12-07 14:44 | Claude (directed by Cayden Khullar) -> subagent `case-study-lead` (fable) | F-20261207-1 s9 LNG + Ghana | session 09873d17-18ad-4ede-8671-113c38b365fa
+
+```text
+You are running queue task **F-20261207-1** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+## Task
+s9: restore the BCEAO LNG sentence and add Ghana as the Dutch disease comparison (Cayden's decisions 3, 6 and 10 from `inbox/processed/decisions-2026-12-01.md`, recorded as DF3, DF6 and DF10 in `DECISIONS.md`).
+
+**Done when:** (a) The s9 sentence crediting BCEAO's March 2026 report with the first LNG shipment is back, quoting paragraph 112, PDF page 44 of the saved file, next to ANSD. (b) Section 9 has a Ghana Dutch disease comparison built only from data/clean files on approved sources (WDI, BACI, IMF, UNCTAD and so on): at least one new or extended s9 chart comparing Senegal with Ghana before and after oil started (for example fuel share of exports, manufacturing or agriculture share of GDP, real exchange rate, or the inflation gap), with Ghana's oil start taken from a saved approved file, never from memory, and a short paragraph in content/s9.md plus a takeaways line saying what Ghana's path suggests for Senegal and the limits. (c) Plain words in all s9 charts and the page. analysis/s9/run_all.py byte-identical twice, s9 checks pass, validator passes, check_content and check_cited_numbers clean for s9.
+
+## Notes from the queue
+- Decision 3 reverses G3.1's sentence deletion: the deletion rested on a checker error (see `reviews/ai-checks/F-20261129-5.md` #1 and `reviews/fix/F-20261129-5.md`). Do NOT touch s1-timeline-events (another task restores E12's source).
+- Decision 6: Ghana is a default peer, so use files already in `data/clean`. If a series you need is not in data/clean, you may pull it only from an Approved source in `SOURCES.md` and add the raw file and a MANIFEST row (edit only your new rows, never run write_manifest.py). Skip complexity rank and remoteness. Frame it the way Ramondo would: Ghana started oil earlier, so its path is a rough guide for what to watch in Senegal, not a forecast. Note the big difference (Ghana has its own currency, the cedi, while Senegal is under the CFA peg), but only state facts you can trace to a saved approved file.
+- Decision 10 (plain words everywhere): in every chart file you build (note, source names, axis labels, takeaway) and every page you edit, replace internal ids and file paths (for example config/product_groups.csv, data/clean/..., G1.9, D7) with plain words. Keep source URLs and the repo links the app already builds.
+- Do not touch s1, home or app/. Do not remove any pending_clearance tag (clearances are not final before Tue Dec 8).
+- Run Python with `.venv/bin/python` (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under `reviews/fix/scratch/F-20261207-1/`. Page and chart text: short plain sentences, no em dashes or semicolons, no internal ids (G1.x, D4, T2.x, F-..., E12) and no file paths in reader-facing text.
+- After editing, run `analysis/s9/run_all.py` twice (byte-identical output), the s9 check_numbers script if it has one, `scripts/check_content.py`, `scripts/check_cited_numbers.py` and `scripts/find_internal_ids.py` for s9, and `python3 scripts/validate_charts.py`. Report each result in the progress file.
+
+## Rules (CLAUDE.md, the five that protect the grade)
+Read `CLAUDE.md`, `DECISIONS.md` (all of it, especially G1.1, D2, D4, D5, G3.1, G3.2, G3.4, G3.5, G3.11, G3.17 and DF1 to DF12), `charts/SCHEMA.md` and `SOURCES.md` first. Every number traces to a raw file through code in `analysis/`. Approved sources only. Every chart is a JSON file in `charts/` passing the validator. Log AI mistakes as candidates in `reviews/ai-checks/F-20261207-1.md`. `analysis/s9/takeaways.md` answers its rubric rows in plain sentences, with global and regional ranks where an index is involved.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- 9.1 One policy, shock or episode distinctive to Senegal
+- 9.2 Argued with our own data, limits stated
+- X2 Dutch disease with the CFA peg twist (our extra)
+
+## Wave 1 source report
+`reviews/wave1/T1.8.md` (case study scoping) and `research/case-study-options.md`.
+
+Keep a progress file at `reviews/fix/F-20261207-1.md`. If it already exists, resume from it. When done, reply with a short summary: what changed, every check result, and any AI-check candidates.
+```
+
+### 2026-12-07 14:45 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261207-2 s7 rules of origin | session 09873d17-18ad-4ede-8671-113c38b365fa
+
+```text
+You are running queue task **F-20261207-2** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+## Task
+s7: rules of origin in 7.2, and BCEAO as a second source for WAEMU's customs-union date (Cayden's decisions 2, 5 and 10 from `inbox/processed/decisions-2026-12-01.md`, recorded as DF2, DF5 and DF10 in `DECISIONS.md`).
+
+**Done when:** (a) 7.2 in `content/s7.md` has a short rules-of-origin paragraph (why they matter in a free trade area versus a customs union, WAEMU's 30% community value added or change of four-digit heading rule from the WTO 2017 review para 3.35, and what that means for Senegal's regional trade), resting only on approved, cleared sources, with the number traced to the saved WTO file. Nothing rests on a pending-clearance source. (b) s7-integration-stages credits the BCEAO chronology (PDF page 86) as a second source for WAEMU's 1 January 2000 customs union, next to the WTO RTA database. (c) Plain words in all s7 charts and the page. analysis/s7/run_all.py byte-identical twice, s7 checks pass, validator passes, check_content and check_cited_numbers clean for s7.
+
+## Notes from the queue
+- The page already gives the 30% rule in 7.3 and the data note. 7.2 should explain rules of origin for the agreements listed there, without repeating 7.3 word for word.
+- `data/clean/policy_case_facts.csv` still says 40% because the blocs builder needs pdftotext and has not been rerun (task F-20261125-10, waiting on Cayden). Do not edit that file by hand and do not run the builder. Trace the 30% the same way s7-integration-stages already does.
+- For the BCEAO date, the year comes from the table row on PDF page 86 (see `reviews/fix/F-20261129-9.md` for the page layout).
+- Decision 10 (plain words everywhere): in every chart file you build (note, source names, axis labels, takeaway) and every page you edit, replace internal ids and file paths (for example config/..., data/clean/..., G1.9, D7) with plain words. Keep source URLs and the repo links the app already builds.
+- Do not touch other sections or app/. Do not remove any pending_clearance tag (clearances are not final before Tue Dec 8).
+- Run Python with `.venv/bin/python` (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under `reviews/fix/scratch/F-20261207-2/`. Page and chart text: short plain sentences, no em dashes or semicolons, no internal ids and no file paths in reader-facing text.
+- After editing, run `analysis/s7/run_all.py` twice (byte-identical output), the s7 check_numbers script if it has one, `scripts/check_content.py`, `scripts/check_cited_numbers.py` and `scripts/find_internal_ids.py` for s7, and `python3 scripts/validate_charts.py`. Report each result in the progress file.
+
+## Rules for every analyst (WORKFLOW.md)
+- Read `CLAUDE.md`, `DECISIONS.md` (especially G1.9, G3.6, G3.12, DF1 to DF12), `charts/SCHEMA.md`, your rubric rows, and the Wave 1 report for your data.
+- Use only `data/clean/` files (and saved raw files traced through code). Never type a number.
+- Write code in `analysis/s7/`, chart files in `charts/`, and answers in `analysis/s7/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/F-20261207-2.md`.
+- The validator must pass.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- 7.2 PTAs: partner, year in force, scope (goods / services / investment)
+- 7.3 Regional bloc and stage of integration (FTA, CU, common market)
+
+## Wave 1 source reports
+`reviews/wave1/T1.5.md` (policy and national data) and `reviews/wave1/T1.7.md` (trade policy brief), plus `research/policy-brief.md` and `research/policy-sources.md`.
+
+Keep a progress file at `reviews/fix/F-20261207-2.md`. If it already exists, resume from it. When done, reply with a short summary: what changed, every check result, and any AI-check candidates.
+```
+
+### 2026-12-07 14:45 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261207-3 s4 hairpieces, short names | session 09873d17-18ad-4ede-8671-113c38b365fa
+
+```text
+You are running queue task **F-20261207-3** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+## Task
+s4: say hairpieces, and short names on the page with official names in chart notes (Cayden's decisions 8, 9 and 10 from `inbox/processed/decisions-2026-12-01.md`, recorded as DF8, DF9 and DF10 in `DECISIONS.md`).
+
+**Done when:** (a) The section 4 page, takeaways and chart labels say hairpieces (not wigs) for HS 67 and its HS 4 heading, with the official HS name kept in the chart note. (b) The page and chart labels use short product names, with each official HS name kept in that chart's note. (c) Plain words in all s4 charts and the page (for example the config/product_groups.csv mentions). analysis/s4/run_all.py byte-identical twice, s4 checks pass, validator passes, check_content and check_cited_numbers clean for s4.
+
+## Notes from the queue
+- Background: the `AI-CHECKS.md` entry dated 2026-11-29 on the heading that is 98% synthetic hairpieces, and D13 (keep HS 67 in the top five RCA products).
+- Short names for HS 4 already come from Senegal's largest six-digit line (see `reviews/fix/F-20261129-7.md`), so check each short name against the data and never cut a name at its first comma (that once turned zirconium ore into "Niobium").
+- Decision 10 (plain words everywhere): in every chart file you build (note, source names, axis labels, takeaway) and every page you edit, replace internal ids and file paths (for example config/product_groups.csv, data/clean/..., G1.9, D7) with plain words. Keep source URLs and the repo links the app already builds.
+- Do not touch other sections, home or app/. Never change a number.
+- Run Python with `.venv/bin/python` (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under `reviews/fix/scratch/F-20261207-3/`. Page and chart text: short plain sentences, no em dashes or semicolons, no internal ids and no file paths in reader-facing text.
+- After editing, run `analysis/s4/run_all.py` twice (byte-identical output), the s4 check_numbers script if it has one, `scripts/check_content.py`, `scripts/check_cited_numbers.py` and `scripts/find_internal_ids.py` for s4, and `python3 scripts/validate_charts.py`. Report each result in the progress file.
+
+## Rules for every analyst (WORKFLOW.md)
+- Read `CLAUDE.md`, `DECISIONS.md` (especially G1.5, D13, G3.10, G3.15, G3.16, DF1 to DF12), `charts/SCHEMA.md`, your rubric rows, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/s4/`, chart files in `charts/`, and answers in `analysis/s4/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/F-20261207-3.md`.
+- The validator must pass.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- 4.1 RCA by sector, compared with 2-3 regional peers
+- 4.2 Has comparative advantage shifted over the past decade? Which direction?
+- 4.3 Labor-abundant, capital-abundant or resource-rich? Evidence (K/L ratio, resource rents % GDP)
+- 4.4 Does RCA match the Heckscher-Ohlin prediction?
+
+## Wave 1 source reports
+`reviews/wave1/T1.2.md` (trade flow data) and `reviews/wave1/T1.1.md` (macro data).
+
+Keep a progress file at `reviews/fix/F-20261207-3.md`. If it already exists, resume from it. When done, reply with a short summary: what changed, every check result, and any AI-check candidates.
+```
+
+### 2026-12-07 19:10 | Cayden Khullar | human prompt | session 4a28df62-959e-4227-8bd3-8113b238901f
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-12-07 19:11 | Claude (directed by Cayden Khullar) -> subagent `case-study-lead` (fable) | F-20261207-1 s9 LNG + Ghana (resume) | session 4a28df62-959e-4227-8bd3-8113b238901f
+
+```text
+You are running queue task **F-20261207-1** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+## RESUME FIRST
+This task was started at 14:44 today and cut off at about 15:11 by the usage limit. Read your progress file `reviews/fix/F-20261207-1.md` first and continue from where it stops. Do not start over. Your earlier uncommitted edits are already in the working tree (for example `analysis/s9/ghana.py`, `analysis/s9/facts/ghana.json`, `charts/s9-ghana-before-after.json`, `charts/s9-ghana-oil-exports.json`, `charts/s9-ghana-real-rate.json`, two World Bank Ghana PDFs in `data/raw/worldbank/docs/`, edits to `analysis/s9/*.py`, `data/MANIFEST.csv`, `data/clean/s9_case_timeline.csv`, and scratch under `reviews/fix/scratch/F-20261207-1/`). Check each against the progress file before building on it, and re-verify anything the progress file does not mark as checked.
+
+## Task
+s9: restore the BCEAO LNG sentence and add Ghana as the Dutch disease comparison (Cayden's decisions 3, 6 and 10 from `inbox/processed/decisions-2026-12-01.md`, recorded as DF3, DF6 and DF10 in `DECISIONS.md`).
+
+**Done when:** (a) The s9 sentence crediting BCEAO's March 2026 report with the first LNG shipment is back, quoting paragraph 112, PDF page 44 of the saved file, next to ANSD. (b) Section 9 has a Ghana Dutch disease comparison built only from data/clean files on approved sources (WDI, BACI, IMF, UNCTAD and so on): at least one new or extended s9 chart comparing Senegal with Ghana before and after oil started (for example fuel share of exports, manufacturing or agriculture share of GDP, real exchange rate, or the inflation gap), with Ghana's oil start taken from a saved approved file, never from memory, and a short paragraph in content/s9.md plus a takeaways line saying what Ghana's path suggests for Senegal and the limits. (c) Plain words in all s9 charts and the page. analysis/s9/run_all.py byte-identical twice, s9 checks pass, validator passes, check_content and check_cited_numbers clean for s9.
+
+## Notes from the queue
+- Decision 3 reverses G3.1's sentence deletion: the deletion rested on a checker error (see `reviews/ai-checks/F-20261129-5.md` #1 and `reviews/fix/F-20261129-5.md`). Do NOT touch s1-timeline-events (another task restores E12's source).
+- Decision 6: Ghana is a default peer, so use files already in `data/clean`. If a series you need is not in data/clean, you may pull it only from an Approved source in `SOURCES.md` and add the raw file and a MANIFEST row (edit only your new rows, never run write_manifest.py). Skip complexity rank and remoteness. Frame it the way Ramondo would: Ghana started oil earlier, so its path is a rough guide for what to watch in Senegal, not a forecast. Note the big difference (Ghana has its own currency, the cedi, while Senegal is under the CFA peg), but only state facts you can trace to a saved approved file.
+- Decision 10 (plain words everywhere): in every chart file you build (note, source names, axis labels, takeaway) and every page you edit, replace internal ids and file paths (for example config/product_groups.csv, data/clean/..., G1.9, D7) with plain words. Keep source URLs and the repo links the app already builds.
+- Do not touch s1, home or app/. Do not remove any pending_clearance tag (clearances are not final before Tue Dec 8).
+- Run Python with `.venv/bin/python` (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under `reviews/fix/scratch/F-20261207-1/`. Page and chart text: short plain sentences, no em dashes or semicolons, no internal ids (G1.x, D4, T2.x, F-..., E12) and no file paths in reader-facing text.
+- After editing, run `analysis/s9/run_all.py` twice (byte-identical output), the s9 check_numbers script if it has one, `scripts/check_content.py`, `scripts/check_cited_numbers.py` and `scripts/find_internal_ids.py` for s9, and `python3 scripts/validate_charts.py`. Report each result in the progress file.
+
+## Rules (CLAUDE.md, the five that protect the grade)
+Read `CLAUDE.md`, `DECISIONS.md` (all of it, especially G1.1, D2, D4, D5, G3.1, G3.2, G3.4, G3.5, G3.11, G3.17 and DF1 to DF12), `charts/SCHEMA.md` and `SOURCES.md` first. Every number traces to a raw file through code in `analysis/`. Approved sources only. Every chart is a JSON file in `charts/` passing the validator. Log AI mistakes as candidates in `reviews/ai-checks/F-20261207-1.md`. `analysis/s9/takeaways.md` answers its rubric rows in plain sentences, with global and regional ranks where an index is involved.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- 9.1 One policy, shock or episode distinctive to Senegal
+- 9.2 Argued with our own data, limits stated
+- X2 Dutch disease with the CFA peg twist (our extra)
+
+## Wave 1 source report
+`reviews/wave1/T1.8.md` (case study scoping) and `research/case-study-options.md`.
+
+Keep a progress file at `reviews/fix/F-20261207-1.md`. If it already exists, resume from it. When done, reply with a short summary: what changed, every check result, and any AI-check candidates.
+```
+
+### 2026-12-07 19:11 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261207-2 s7 rules of origin (resume) | session 4a28df62-959e-4227-8bd3-8113b238901f
+
+```text
+You are running queue task **F-20261207-2** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+## RESUME FIRST
+This task was started at 14:45 today and cut off at about 15:11 by the usage limit. Read your progress file `reviews/fix/F-20261207-2.md` first and continue from where it stops. Do not start over. Your earlier uncommitted edits are already in the working tree (for example `analysis/s7/chrono_facts.py`, `analysis/s7/facts/chrono.json`, edits to `analysis/s7/*.py`, `analysis/s7/facts/*.json`, `analysis/s7/takeaways.md`, `content/s7.md`, the `charts/s7-*.json` files, and scratch under `reviews/fix/scratch/F-20261207-2/`). Check each against the progress file before building on it, and re-verify anything the progress file does not mark as checked.
+
+## Task
+s7: rules of origin in 7.2, and BCEAO as a second source for WAEMU's customs-union date (Cayden's decisions 2, 5 and 10 from `inbox/processed/decisions-2026-12-01.md`, recorded as DF2, DF5 and DF10 in `DECISIONS.md`).
+
+**Done when:** (a) 7.2 in `content/s7.md` has a short rules-of-origin paragraph (why they matter in a free trade area versus a customs union, WAEMU's 30% community value added or change of four-digit heading rule from the WTO 2017 review para 3.35, and what that means for Senegal's regional trade), resting only on approved, cleared sources, with the number traced to the saved WTO file. Nothing rests on a pending-clearance source. (b) s7-integration-stages credits the BCEAO chronology (PDF page 86) as a second source for WAEMU's 1 January 2000 customs union, next to the WTO RTA database. (c) Plain words in all s7 charts and the page. analysis/s7/run_all.py byte-identical twice, s7 checks pass, validator passes, check_content and check_cited_numbers clean for s7.
+
+## Notes from the queue
+- The page already gives the 30% rule in 7.3 and the data note. 7.2 should explain rules of origin for the agreements listed there, without repeating 7.3 word for word.
+- `data/clean/policy_case_facts.csv` still says 40% because the blocs builder needs pdftotext and has not been rerun (task F-20261125-10, waiting on Cayden). Do not edit that file by hand and do not run the builder. Trace the 30% the same way s7-integration-stages already does.
+- For the BCEAO date, the year comes from the table row on PDF page 86 (see `reviews/fix/F-20261129-9.md` for the page layout).
+- Decision 10 (plain words everywhere): in every chart file you build (note, source names, axis labels, takeaway) and every page you edit, replace internal ids and file paths (for example config/..., data/clean/..., G1.9, D7) with plain words. Keep source URLs and the repo links the app already builds.
+- Do not touch other sections or app/. Do not remove any pending_clearance tag (clearances are not final before Tue Dec 8).
+- Run Python with `.venv/bin/python` (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under `reviews/fix/scratch/F-20261207-2/`. Page and chart text: short plain sentences, no em dashes or semicolons, no internal ids and no file paths in reader-facing text.
+- After editing, run `analysis/s7/run_all.py` twice (byte-identical output), the s7 check_numbers script if it has one, `scripts/check_content.py`, `scripts/check_cited_numbers.py` and `scripts/find_internal_ids.py` for s7, and `python3 scripts/validate_charts.py`. Report each result in the progress file.
+
+## Rules for every analyst (WORKFLOW.md)
+- Read `CLAUDE.md`, `DECISIONS.md` (especially G1.9, G3.6, G3.12, DF1 to DF12), `charts/SCHEMA.md`, your rubric rows, and the Wave 1 report for your data.
+- Use only `data/clean/` files (and saved raw files traced through code). Never type a number.
+- Write code in `analysis/s7/`, chart files in `charts/`, and answers in `analysis/s7/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/F-20261207-2.md`.
+- The validator must pass.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- 7.2 PTAs: partner, year in force, scope (goods / services / investment)
+- 7.3 Regional bloc and stage of integration (FTA, CU, common market)
+
+## Wave 1 source reports
+`reviews/wave1/T1.5.md` (policy and national data) and `reviews/wave1/T1.7.md` (trade policy brief), plus `research/policy-brief.md` and `research/policy-sources.md`.
+
+Keep a progress file at `reviews/fix/F-20261207-2.md`. If it already exists, resume from it. When done, reply with a short summary: what changed, every check result, and any AI-check candidates.
+```
+
+### 2026-12-07 19:11 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261207-3 s4 hairpieces (resume) | session 4a28df62-959e-4227-8bd3-8113b238901f
+
+```text
+You are running queue task **F-20261207-3** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app).
+
+## RESUME FIRST
+This task was started at 14:45 today and cut off at about 15:11 by the usage limit. Read your progress file `reviews/fix/F-20261207-3.md` first and continue from where it stops. Do not start over. Your earlier uncommitted edits are already in the working tree (for example edits to `analysis/s4/common.py`, `rca.py`, `rca_hs4.py`, `verify_outputs.py`, `write_text.py`, `content/s4.md`, and scratch under `reviews/fix/scratch/F-20261207-3/`). Check each against the progress file before building on it, and re-verify anything the progress file does not mark as checked.
+
+## Task
+s4: say hairpieces, and short names on the page with official names in chart notes (Cayden's decisions 8, 9 and 10 from `inbox/processed/decisions-2026-12-01.md`, recorded as DF8, DF9 and DF10 in `DECISIONS.md`).
+
+**Done when:** (a) The section 4 page, takeaways and chart labels say hairpieces (not wigs) for HS 67 and its HS 4 heading, with the official HS name kept in the chart note. (b) The page and chart labels use short product names, with each official HS name kept in that chart's note. (c) Plain words in all s4 charts and the page (for example the config/product_groups.csv mentions). analysis/s4/run_all.py byte-identical twice, s4 checks pass, validator passes, check_content and check_cited_numbers clean for s4.
+
+## Notes from the queue
+- Background: the `AI-CHECKS.md` entry dated 2026-11-29 on the heading that is 98% synthetic hairpieces, and D13 (keep HS 67 in the top five RCA products).
+- Short names for HS 4 already come from Senegal's largest six-digit line (see `reviews/fix/F-20261129-7.md`), so check each short name against the data and never cut a name at its first comma (that once turned zirconium ore into "Niobium").
+- Decision 10 (plain words everywhere): in every chart file you build (note, source names, axis labels, takeaway) and every page you edit, replace internal ids and file paths (for example config/product_groups.csv, data/clean/..., G1.9, D7) with plain words. Keep source URLs and the repo links the app already builds.
+- Do not touch other sections, home or app/. Never change a number.
+- Run Python with `.venv/bin/python` (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under `reviews/fix/scratch/F-20261207-3/`. Page and chart text: short plain sentences, no em dashes or semicolons, no internal ids and no file paths in reader-facing text.
+- After editing, run `analysis/s4/run_all.py` twice (byte-identical output), the s4 check_numbers script if it has one, `scripts/check_content.py`, `scripts/check_cited_numbers.py` and `scripts/find_internal_ids.py` for s4, and `python3 scripts/validate_charts.py`. Report each result in the progress file.
+
+## Rules for every analyst (WORKFLOW.md)
+- Read `CLAUDE.md`, `DECISIONS.md` (especially G1.5, D13, G3.10, G3.15, G3.16, DF1 to DF12), `charts/SCHEMA.md`, your rubric rows, and the Wave 1 report for your data.
+- Use only `data/clean/` files. Never type a number.
+- Write code in `analysis/s4/`, chart files in `charts/`, and answers in `analysis/s4/takeaways.md`.
+- Ranks are global AND Sub-Saharan Africa (from `regions.csv`, read with `keep_default_na=False`), always "of N", 1 = best.
+- Every country series carries `iso3`.
+- Anything resting on a pending clearance gets `"pending_clearance": ["G1.x"]` in the chart file.
+- Candidate AI-CHECKS go to `reviews/ai-checks/F-20261207-3.md`.
+- The validator must pass.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- 4.1 RCA by sector, compared with 2-3 regional peers
+- 4.2 Has comparative advantage shifted over the past decade? Which direction?
+- 4.3 Labor-abundant, capital-abundant or resource-rich? Evidence (K/L ratio, resource rents % GDP)
+- 4.4 Does RCA match the Heckscher-Ohlin prediction?
+
+## Wave 1 source reports
+`reviews/wave1/T1.2.md` (trade flow data) and `reviews/wave1/T1.1.md` (macro data).
+
+Keep a progress file at `reviews/fix/F-20261207-3.md`. If it already exists, resume from it. When done, reply with a short summary: what changed, every check result, and any AI-check candidates.
+```
+
+### 2026-12-08 14:13 | Cayden Khullar | human prompt | session 11e79626-5375-463c-a4f1-35db9beab85b
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-12-08 14:15 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261207-2 s7 rules of origin | session 11e79626-5375-463c-a4f1-35db9beab85b
+
+```text
+You are the section-analyst for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read CLAUDE.md and DECISIONS.md first.
+
+TASK F-20261207-2 (fix wave): s7: rules of origin in 7.2, BCEAO as a second source for WAEMU's customs-union date (decisions 2 and 5). This is attempt 3. The first two sessions were cut off by the usage limit. Your work is uncommitted in the working tree.
+
+THIS IS A RESUME. Keep a progress file at reviews/fix/F-20261207-2.md. It already exists: resume from it. Steps 1 to 4 and 6 are done and logged. Step 5 (rules of origin) was drafted, then the second session found four problems in the draft (listed under "Problems found in the step-5 draft on review") and was fixing them when it was cut off. Check which of those four fixes, and the "Added facts" (para 3.48), are actually in the working tree. Finish what is missing. Do not redo finished work. Then run the checks and write the final report with Status: done.
+
+Task text (Cayden's decisions of Dec 1, inbox/processed/decisions-2026-12-01.md):
+- Item 2: add BCEAO as a second source (WAEMU customs union date, BCEAO chronology PDF p.86).
+- Item 5: add rules of origin to 7.2, using only approved sources (the WAEMU 30% community value added rule from the WTO trade policy review). Nothing that rests on a pending-clearance source.
+- Item 10: plain words everywhere.
+DECISIONS.md rows that apply: DF2, DF5, DF10, G3.6, G1.9 (official texts still pending clearance, so nothing new may rest on them), D11, D17(c).
+
+Done when: (a) 7.2 has a short rules-of-origin paragraph (why they matter in a free trade area versus a customs union, WAEMU's 30% community value added or change of four-digit heading rule from the WTO 2017 review para 3.35, and what that means for Senegal's regional trade), resting only on approved, cleared sources, with the number traced to the saved WTO file. Nothing rests on a pending-clearance source. (b) s7-integration-stages credits the BCEAO chronology (PDF page 86) as a second source for WAEMU's 1 January 2000 customs union, next to the WTO RTA database. (c) Plain words in all s7 charts and the page. analysis/s7/run_all.py byte-identical twice, s7 checks pass, validator passes, check_content and check_cited_numbers clean for s7.
+
+Rubric rows (RUBRIC-CHECKLIST.md): 7.2 PTAs: partner, year in force, scope (goods / services / investment), charts s7-agreements (pending G1.9), s7-market-access. 7.3 Regional bloc and stage of integration (FTA, CU, common market), charts s7-integration-stages and s7-bloc-members (pending G1.9), s7-cet-bands. Rows 7.1 and 7.4 to 7.7 must keep their current answers in analysis/s7/takeaways.md.
+
+Wave 1 source reports: reviews/wave1/T1.7.md and T1.9.md cover trade policy and official texts if you need them (read only what you need).
+
+Task notes (follow exactly):
+DEC 8 DEADLINE CHANGE (Cayden): the app must be submitted by Wed Dec 9, 3pm ET. Finish this task in this session, keep scope tight, and do not start optional extras. The page already gives the 30% rule in 7.3 and the data note. 7.2 should explain rules of origin for the agreements listed there, without repeating 7.3 word for word. data/clean/policy_case_facts.csv still says 40% because the blocs builder needs pdftotext and has not been rerun (F-20261125-10). Do not edit that file by hand and do not run the builder. Trace the 30% the same way s7-integration-stages already does. For the BCEAO date, the year comes from the table row on PDF page 86 (see reviews/fix/F-20261129-9.md for the layout). Do not touch other sections or app/. Do not remove any pending_clearance tag. Decision 10 (plain words everywhere): in every chart file you build (note, source names, axis labels, takeaway) and every page you edit, replace internal ids and file paths (for example config/product_groups.csv, data/clean/..., G1.9, D7) with plain words. Keep source URLs and the repo links the app already builds. Run Python with .venv/bin/python (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under reviews/fix/scratch/F-20261207-2/. Page and chart text: short plain sentences, no em dashes or semicolons, no internal ids (G1.x, D4, T2.x, F-..., E12) and no file paths in reader-facing text. After editing, run the section's run_all.py twice (byte-identical output), check_numbers.py for the section if it has one, scripts/check_content.py, scripts/check_cited_numbers.py and scripts/find_internal_ids.py for the pages you touched, and python3 scripts/validate_charts.py. Report each result in the progress file. Log candidate AI-CHECKS in reviews/ai-checks/F-20261207-2.md (including the "best case" preference-margin finding the second session flagged as a candidate, if not already logged).
+
+Other agents are working at the same time on s3 (F-20261207-4) and on s1, s2, s5, s6, gravity and home (F-20261207-5). Do not touch their files. Do not commit: the orchestrator commits.
+
+When finished, reply with a short report: what changed, each check result, anything not done and why.
+```
+
+### 2026-12-08 14:15 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (fable) | F-20261207-4 s3 bridge plain words | session 11e79626-5375-463c-a4f1-35db9beab85b
+
+```text
+You are the section-analyst for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read CLAUDE.md and DECISIONS.md first.
+
+TASK F-20261207-4 (fix wave): s3: tighten the s3 bridge, plain words in s3 (decisions 1 and 10). Attempt 1.
+
+Keep a progress file at reviews/fix/F-20261207-4.md. If it already exists, resume from it.
+
+Task text (Cayden's decisions of Dec 1, inbox/processed/decisions-2026-12-01.md):
+- Item 1: tighten the s3 bridge. Background from the Nov 30 round: the gravity lead-in paragraph in content/s3.md was moved above "## A note on the data" by F-20261130-2 (reviews/fix/F-20261130-2.md). It starts "these partner patterns". It now follows the 3.6 charts, so "the partner patterns of 3.4 and 3.5" would read more clearly.
+- Item 10: plain words everywhere (no file paths or internal ids in chart notes, source names, labels, takeaways or page text).
+DECISIONS.md rows that apply: DF1, DF10, D11.
+
+Done when: The gravity lead-in paragraph in content/s3.md names which partner patterns it means (for example 'the partner patterns of 3.4 and 3.5', checked against the page's real headings) instead of 'these partner patterns'. Plain words in all s3 charts and the page. analysis/s3/run_all.py byte-identical twice, validator passes, check_content and check_cited_numbers clean for s3.
+
+Rubric rows (RUBRIC-CHECKLIST.md) whose answers in analysis/s3/takeaways.md must stay intact: 3.1 openness, 3.2 trade balance (goods and services separately), 3.3 export and import structure, 3.4 major partners, 3.5 geographic concentration, 3.6 20-year evolution, 3.7 does trade follow gravity (gravity section, not yours to edit).
+
+Wave 1 source reports: reviews/wave1/ (read only if you need one, none is required for this task).
+
+Task notes (follow exactly):
+DEC 8 DEADLINE CHANGE (Cayden): the app must be submitted by Wed Dec 9, 3pm ET. Keep scope tight. Change only the bridge paragraph's opening words plus any plain-words fixes. Never change a number. Do not touch other sections or app/. Decision 10 (plain words everywhere): in every chart file you build (note, source names, axis labels, takeaway) and every page you edit, replace internal ids and file paths (for example config/product_groups.csv, data/clean/..., G1.9, D7) with plain words. Keep source URLs and the repo links the app already builds. Class citations of the form "(class, Oct 27, config/class_links.json)" should become "(class, Oct 27)", as sections 4, 7 and 9 did. check_content and check_cited_numbers accept "(class," as a class citation. Inline-code provenance paths inside takeaways.md may stay (find_internal_ids.py leaves inline code out by design and the site does not render takeaways.md). Run Python with .venv/bin/python (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under reviews/fix/scratch/F-20261207-4/. Page and chart text: short plain sentences, no em dashes or semicolons, no internal ids (G1.x, D4, T2.x, F-..., E12) and no file paths in reader-facing text. If a chart is written by a script, fix the script and rebuild, never hand-edit the chart JSON. After editing, run analysis/s3/run_all.py twice (byte-identical output, check with a hash script), check_numbers.py for the section if it has one, scripts/check_content.py s3, scripts/check_cited_numbers.py s3 and scripts/find_internal_ids.py, and python3 scripts/validate_charts.py. Report each result in the progress file. Log candidate AI-CHECKS in reviews/ai-checks/F-20261207-4.md.
+
+Other agents are working at the same time on s7 (F-20261207-2) and on s1, s2, s5, s6, gravity and home (F-20261207-5). Do not touch their files. Do not commit: the orchestrator commits.
+
+When finished, reply with a short report: what changed, each check result, anything not done and why.
+```
+
+### 2026-12-08 14:15 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261207-5 plain words, E12 source | session 11e79626-5375-463c-a4f1-35db9beab85b
+
+```text
+You are the section-analyst for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Read CLAUDE.md and DECISIONS.md first.
+
+TASK F-20261207-5 (fix wave): Plain words in s1, s2, s5, s6, gravity and home, and BCEAO back as an E12 source (decisions 3 and 10). Attempt 1.
+
+Keep a progress file at reviews/fix/F-20261207-5.md. If it already exists, resume from it.
+
+Task text (Cayden's decisions of Dec 1, inbox/processed/decisions-2026-12-01.md):
+- Item 3: restore the BCEAO LNG sentence. DECISIONS.md DF3: this reverses G3.1, which rested on a checker error. The BCEAO March 2026 report (data/raw/bceao/T1.6/bceao_rpm_2026_03.pdf, paragraph 112, PDF page 44, "le démarrage des expéditions de gaz naturel liquéfié au Sénégal") also goes back among E12's sources on s1-timeline-events, since G3.1 dropped it for the same reason. scripts/t16_profile_data.py has checked that quote against the saved file since Wave 1 (event E12, brief claim C58). See reviews/fix/F-20261129-5.md and reviews/ai-checks/F-20261129-5.md #1 for how it was dropped.
+- Item 10: plain words everywhere (no file paths or internal ids in chart notes, source names, labels, takeaways or page text).
+DECISIONS.md rows that apply: DF3, DF10, DF11 (home page years, dates and the phosphoric acid sentence stay as they are), G3.1, G3.2, D11, G1.10 and DF7 (keep strict: no election or change-of-government detail in section 1).
+
+Done when: No chart file for s1, s2, s5, s6 or gravity, and no page among content/s1.md, s2.md, s5.md, s6.md, gravity.md and home.md, names a file path or internal id in reader-facing text (note, source name, axis label, takeaway, page prose). s1-timeline-events lists BCEAO's March 2026 report (para 112, PDF p.44) again among E12's sources, next to ANSD and BCEAO's 2024 report. Every touched section's run_all.py byte-identical twice, check_numbers pass, validator passes, check_content and check_cited_numbers clean, find_internal_ids 0.
+
+Rubric rows (RUBRIC-CHECKLIST.md) whose answers must stay intact in each section's analysis/<section>/takeaways.md: 1.1 to 1.3 (profile), 2.1 to 2.7 (macro and institutions, with global and regional ranks), 5.1 to 5.4 (value chains), 6.1 to 6.7 (FDI), 3.7 (gravity). You change words only, never an answer or a number.
+
+Wave 1 source reports: reviews/wave1/T1.6.md covers the BCEAO and profile sources if you need it.
+
+Task notes (follow exactly):
+DEC 8 DEADLINE CHANGE (Cayden): the app must be submitted by Wed Dec 9, 3pm ET. Keep scope tight and finish in this session. Background: the run-log of Nov 26 found 21 fields in 13 charts naming config/ files. s3, s4, s7 and s9 are handled by other fix tasks, so do not touch them. Change only what the decision needs: never change a number. Do not touch app/. Do not remove any pending_clearance tag (the clearance cleanup is a separate task that runs after 6pm ET today). Class citations of the form "(class, Oct 27, config/class_links.json)" become "(class, Oct 27)", as sections 4, 7 and 9 did. check_content and check_cited_numbers accept "(class," as a class citation. Inline-code provenance paths inside takeaways.md may stay (find_internal_ids.py leaves inline code out by design and the site does not render takeaways.md), but takeaway prose outside inline code should be plain. Decision 10 (plain words everywhere): in every chart file you build (note, source names, axis labels, takeaway) and every page you edit, replace internal ids and file paths (for example config/product_groups.csv, data/clean/..., G1.9, D7) with plain words. Keep source URLs and the repo links the app already builds. If a chart is written by a script, fix the script and rebuild, never hand-edit chart JSON. Run Python with .venv/bin/python (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under reviews/fix/scratch/F-20261207-5/. Page and chart text: short plain sentences, no em dashes or semicolons, no internal ids (G1.x, D4, T2.x, F-..., E12) and no file paths in reader-facing text. After editing, run each touched section's run_all.py twice (byte-identical output, check with a hash script), check_numbers.py for the section if it has one, scripts/check_content.py, scripts/check_cited_numbers.py and scripts/find_internal_ids.py for the pages you touched, and python3 scripts/validate_charts.py. Report each result in the progress file. Log candidate AI-CHECKS in reviews/ai-checks/F-20261207-5.md.
+
+Other agents are working at the same time on s7 (F-20261207-2) and s3 (F-20261207-4). Do not touch their files. Do not commit: the orchestrator commits.
+
+When finished, reply with a short report: what changed, each check result, anything not done and why.
+```

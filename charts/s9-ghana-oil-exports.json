@@ -1,0 +1,123 @@
+{
+ "id": "s9-ghana-oil-exports",
+ "title": "Ghana as a rough guide: mineral fuels as a share of goods exports, years from the first full year of oil",
+ "subtitle": "BACI, HS chapter 27, percent of goods exports. Ghana 2005-2024, Senegal 2019-2025",
+ "type": "line",
+ "x_label": "Years from the first full year of oil (0 = 2011 for Ghana, 2025 for Senegal)",
+ "y_label": "Mineral fuels (HS chapter 27), percent of goods exports",
+ "units": "percent of goods exports",
+ "data": {
+  "series": [
+   {
+    "name": "Ghana (BACI)",
+    "iso3": "GHA",
+    "x": [
+     -6,
+     -5,
+     -4,
+     -3,
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "y": [
+     5.5873,
+     4.8794,
+     3.4675,
+     3.6414,
+     1.9701,
+     1.998,
+     21.8871,
+     18.3787,
+     20.691,
+     24.9961,
+     14.5119,
+     9.2848,
+     17.6081,
+     22.4763,
+     20.6536,
+     23.7721,
+     22.9962,
+     25.048,
+     20.1453,
+     26.5466
+    ]
+   },
+   {
+    "name": "Senegal (BACI to 2024, Senegal's own report for 2025)",
+    "iso3": "SEN",
+    "x": [
+     -6,
+     -5,
+     -4,
+     -3,
+     -2,
+     -1,
+     0
+    ],
+    "y": [
+     18.4772,
+     16.1411,
+     13.8898,
+     17.9904,
+     18.709,
+     31.036,
+     43.2298
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "CEPII BACI HS02 V202601 (2002-2024), Ghana and Senegal as exporters, values FOB in current US dollars",
+   "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UN Comtrade public preview, Senegal's own report for 2025: exports by HS chapter, the first full year of oil",
+   "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, NY.GDP.PETR.RT.ZS (oil rents, % of GDP, the data check of Ghana's first full year)",
+   "url": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NY.GDP.PETR.RT.ZS?format=json&date=2000:2025&per_page=2000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank WDI, TX.VAL.FUEL.ZS.UN (fuel exports, % of merchandise exports, cross-check)",
+   "url": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/TX.VAL.FUEL.ZS.UN?format=json&date=2000:2025&per_page=2000",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank, 3rd Ghana Economic Update (Feb 2018), PDF page 13: 2011 as the year Ghana started oil production in commercial quantities (quote checked by script)",
+   "url": "https://documents1.worldbank.org/curated/en/113921519661644757/pdf/123707-REVISED-Ghana-Economic-Update-3-13-18-web.pdf",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "name": "World Bank, Project Information Document 58200 (Nov 2010), PDF page 2: Jubilee first phase to start in late 2010 (quote checked by script)",
+   "url": "https://documents1.worldbank.org/curated/en/376441468282863368/pdf/582000PID0GH0gas0and0oil0capacity0rev.pdf",
+   "retrieved": "2026-12-07"
+  }
+ ],
+ "note": "Mineral fuels are HS chapter 27 (crude oil, refined products and petroleum gas) as a share of each country's goods exports in CEPII BACI, partner-reconciled, FOB. The x axis counts years from the first full year of oil: 2011 for Ghana, in the World Bank's words 'the same year in which Ghana started oil production in commercial quantities' (3rd Ghana Economic Update, 2018), and 2025 for Senegal, the year the IMF says oil production entered its first full year. Ghana's line runs from 2005 to 2024 and Senegal's from 2019 to 2025, whose last point is Senegal's own 2025 customs report to UN Comtrade, not yet in BACI. The data agree with the World Bank's year: Ghana's share went from 2.0% in 2010 to 21.9% in 2011, and World Bank WDI oil rents from 0.4% to 5.1% of GDP. Senegal's share was 18.7% in 2023, 31.0% in 2024 and 43.2% in 2025. Its pre-oil level is not zero because the Dakar refinery exports refined products. WDI's fuel share, from each country's own report, puts Ghana's 2011 share at 40.4%, above BACI's, so the size of the jump depends on the source, not its timing. Gold (HS 7108, at least 98.2% of chapter 71 in every oil year) stayed Ghana's largest export chapter in 14 of the 14 years from 2011 to 2024, fuels in none of them, and gold plus cocoa were 66.9% to 83.3% of its exports other than fuels, so those exports grew on other commodities, not manufactures: 5.1 billion US dollars a year in 2005-2009 and 14.0 billion in 2012-2015.",
+ "takeaway": "Ghana's first full year of oil, 2011, lifted mineral fuels from 2.0% to 21.9% of its goods exports on BACI, and the share then stayed between 9.3% and 26.5% for 14 years. Gold stayed its largest export in 14 of those years, and its exports other than fuels grew from 5.1 billion US dollars a year before oil to 14.0 billion in 2012-2015, mostly gold and cocoa. Senegal's first full year, 2025, lifted the share to 43.2% from 18.7% before oil. Ghana's path says the oil share settles rather than climbs, so the question for Senegal is what happens to everything else.",
+ "rubric_rows": [
+  "X2",
+  "9.2"
+ ],
+ "script": "analysis/s9/ghana.py",
+ "section": "9"
+}

@@ -2156,7 +2156,7 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "Real GDP per person in constant 2015 US dollars (WDI NY.GDP.PCAP.KD). Sub-Saharan Africa is the World Bank aggregate (SSF). Default view: Senegal, Côte d'Ivoire, Ghana, Mali and the aggregate. The switcher adds the other WAEMU and ECOWAS members. Series start later where WDI has no earlier data: Guinea-Bissau from 1970, Mali from 1967, Cabo Verde from 1980, The Gambia from 1966, Guinea from 1970. Of the 9 other West African economies with data back to 1960, 6 gained more than Senegal by 2025. Senegal's values match a second, separate WDI download (t16_sen_longrun_wdi.csv) exactly.",
+ "note": "Real GDP per person in constant 2015 US dollars (WDI NY.GDP.PCAP.KD). Sub-Saharan Africa is the World Bank aggregate (SSF). Default view: Senegal, Côte d'Ivoire, Ghana, Mali and the aggregate. The switcher adds the other WAEMU and ECOWAS members. Series start later where WDI has no earlier data: Guinea-Bissau from 1970, Mali from 1967, Cabo Verde from 1980, The Gambia from 1966, Guinea from 1970. Of the 9 other West African economies with data back to 1960, 6 gained more than Senegal by 2025. Senegal's values match exactly a second, separate WDI download made for our country profile research.",
  "takeaway": "Senegal's stagnation is the region's story too: its real income per person was 99% of the Sub-Saharan level in 1960 and 98% in 2025, as the region gained only 39% against Senegal's 37%. Peers did better: Côte d'Ivoire +67%, Ghana +105%, Mali +82% (since 1967).",
  "rubric_rows": [
   "1.2"

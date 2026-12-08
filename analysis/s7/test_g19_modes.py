@@ -24,8 +24,8 @@ import common as c  # noqa: E402
 
 validator = runpy.run_path(str(ROOT / "scripts" / "validate_charts.py"))
 OFFICIAL = ("ecowas.int", "au.int", "au-afcfta.org", "ustr.gov", "govinfo.gov", "faolex.fao.org")
-SCRIPTS = ("brief_facts.py", "tpr_facts.py", "tariffs.py", "agreements.py", "ntm.py", "investment.py",
-           "zones_restrictions.py", "write_text.py")
+SCRIPTS = ("brief_facts.py", "tpr_facts.py", "chrono_facts.py", "tariffs.py", "agreements.py", "ntm.py",
+           "investment.py", "zones_restrictions.py", "write_text.py")
 
 
 def build_order(path: pathlib.Path) -> tuple:

@@ -105,7 +105,7 @@ def comtrade_source(fragment: str, label: str) -> dict:
 
 def wits_groups_source() -> dict:
     row = _row_by_file_contains("T1.2_wits_ProductMetadataforSector.xlsx")
-    return {"name": "WITS product metadata, HS sector groups (basis of config/product_groups.csv)",
+    return {"name": "WITS product metadata, HS sector groups (basis of this site's product groups)",
             "url": row["url"], "retrieved": row["retrieved"]}
 
 

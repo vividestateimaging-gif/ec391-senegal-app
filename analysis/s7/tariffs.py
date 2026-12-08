@@ -2,12 +2,18 @@
 
 Inputs: data/clean/policy_tariffs.csv, policy_tariffs_freqdist.csv, policy_tariffs_duties_faced.csv
 (WTO, ITC and UNCTAD World Tariff Profiles 2026), policy_blocs.csv (WTO membership row),
-regions.csv, config/peers.json, analysis/s7/facts/brief.json (CET bands, 2017 WTO review facts).
+regions.csv, config/peers.json, analysis/s7/facts/brief.json (CET bands, 2017 WTO review facts),
+analysis/s7/facts/tpr.json (WAEMU's rules of origin and Senegal's approvals, read from the saved 2017 WTO review PDFs
+by tpr_facts.py, for the note of s7-market-access), and the saved technical notes of the tariff profiles
+(data/raw/wto_tariff_profiles/TariffProfileTechnicalNotes_E.htm, read by regex for how part B measures preferences).
 Charts: s7-tariff-peers, s7-bound-applied, s7-cet-bands, s7-tariff-ranks, s7-market-access.
 Facts: analysis/s7/facts/tariffs.json
 Run: .venv/bin/python analysis/s7/tariffs.py   (after brief_facts.py)
 """
 from __future__ import annotations
+
+import html
+import re
 
 import pandas as pd
 
@@ -18,6 +24,7 @@ NAMES = c.names()
 PEERS = c.peer_isos()  # SEN first
 BRIEF = c.read_facts("brief")
 BF = BRIEF["facts"]
+TF = c.read_facts("tpr")["facts"]
 
 t = c.load("policy_tariffs.csv")
 fq = c.load("policy_tariffs_freqdist.csv")
@@ -90,6 +97,36 @@ def tw_label(iso: str) -> str:
     return f"{tar} tariffs weighted by {imp} imports"
 
 
+TECH_NOTES = "data/raw/wto_tariff_profiles/TariffProfileTechnicalNotes_E.htm"
+
+
+def tech_notes() -> dict[str, str]:
+    """How part B of the profiles measures preferences, in the WTO's words, from the saved technical notes.
+
+    margin     the preference margin is the trade-weighted difference between the MFN duty and "the most
+               advantageous preferential duty"
+    duty_free  the share of export value that is duty-free "includes duty-free preferential treatment"
+    So both columns assume each good gets the best preference on offer: the best case. The file declares its own
+    charset (windows-1252) in a meta tag. Each pattern must match exactly once, or the build stops.
+    """
+    raw = (c.ROOT / TECH_NOTES).read_bytes()
+    charset = re.search(rb"charset=([\w-]+)", raw)
+    text = raw.decode(charset.group(1).decode("ascii") if charset else "utf-8")
+    text = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", text)
+    text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", text)))
+    out = {}
+    for key, pattern in (
+            ("margin", r"Pref\. margin Weighted Trade-weighted average difference between the MFN duty and the "
+                       r"(?P<phrase>most advantageous preferential duty)"),
+            ("duty_free", r"Value in % Share of duty-free trade in per cent of all bilateral trade flows\W{1,4}"
+                          r"(?P<phrase>includes duty-free preferential treatment)")):
+        hits = list(re.finditer(pattern, text))
+        if len(hits) != 1:
+            raise ValueError(f"technical notes: {key} matched {len(hits)} times, expected 1")
+        out[key] = hits[0].group("phrase")
+    return out
+
+
 # ------------------------------------------------------------------ sources
 src_summary = c.clean_source(t[t["source"].str.contains("summary tariff tables")],
                              f"WTO, ITC and UNCTAD, {WTP}, summary tariff tables (all WTO members)")
@@ -101,10 +138,11 @@ for iso in PEERS:
     prof[iso] = c.clean_source(rows, f"WTO, ITC and UNCTAD, {WTP}, country profile of {NAMES[iso]}")
 wto_row = blocs[(blocs["iso3"] == c.FOCUS) & (blocs["bloc"] == "WTO")].iloc[0]
 src_wto_member = c.row_source(wto_row, "WTO, Senegal and the WTO (member page)")
-src_regions = {"name": "World Bank country metadata via data/clean/regions.csv (Sub-Saharan Africa list)",
+src_regions = {"name": "World Bank country metadata (Sub-Saharan Africa list)",
                **{k: v for k, v in c.manifest_source("data/raw/wdi/country_metadata.json", "x").items() if k != "name"}}
 src_w3 = BRIEF["sources"]["W3"]
 src_w2 = BRIEF["sources"]["W2"]
+src_notes = c.manifest_source(TECH_NOTES, f"WTO, ITC and UNCTAD, {WTP}, technical notes")
 
 # ------------------------------------------------------------------ WTO membership
 wto_quote = wto_row["quote"]
@@ -428,27 +466,66 @@ ma_rows.append([f"All {n_pairs} market and product pairs", "Weighted by Senegal'
 faced_top5 = val(c.FOCUS, "all", "tariff_faced_weighted_top5")
 top_nonag = fa[(fa["scope"] == "nonag")].iloc[0]
 top_ag = fa[(fa["scope"] == "ag")].iloc[0]
+# The takeaway says "all" of the top non-agricultural market's imports from Senegal could enter duty-free: stop if the
+# WTO's share is not 100.
+assert float(top_nonag["duty_free_value_pct"]) == 100.0, (top_nonag["market"], top_nonag["duty_free_value_pct"])
+# How part B measures preferences, in the WTO's words (technical notes): against "the most advantageous preferential
+# duty", and the duty-free share "includes duty-free preferential treatment". So the table is the best case, where each
+# good gets the best preference it can claim. For a regional preference that means meeting the rules of origin below,
+# so the text says what could enter duty-free, not what did (fix of 7 Dec 2026, rules of origin in 7.2).
+TN = tech_notes()
+# Rules of origin (Cayden's decision of 1 Dec 2026: rules of origin in 7.2, from approved sources only). Which goods the
+# regional preference covers, as the 2017 WTO review describes it, each fact read from the saved PDFs by tpr_facts.py:
+# the WAEMU report (paras 3.24, 3.34 to 3.36 and 3.48) and the Senegal annex (paras 2.34 and 3.15). Nothing here rests
+# on an official text waiting for clearance, so the page's rules-of-origin paragraph can cite this chart alone for them.
+ro_rule, ro_dual, ro_zones = TF["origin_2017"], TF["origin_dual"], TF["origin_zones"]
+ro_entry, ro_regime = TF["single_entry"], TF["origin_regime"]
+ro_eco, ro_sen = TF["origin_ecowas"], TF["origin_senegal"]
+ro_lim, ro_zin = TF["origin_limits"], TF["zone_inputs"]
+assert ro_dual["para"] == ro_rule["para"] and ro_eco["para"] == ro_sen["para"]
+assert src_w3["year"] == src_w2["year"], (src_w3["year"], src_w2["year"])
+# The zone fact is the one the zone chart takes from the research brief: same paragraph, same number of years.
+assert c.para(BF["sez_incentives"]["cites"][0]) == f"para {ro_zin['para']}", (BF["sez_incentives"]["cites"], ro_zin)
+assert int(BF["sez_incentives"]["values"]["years"]) == ro_zin["values"]["years"], ro_zin["values"]
+lim_words = re.search(r"considerably limit its scope", ro_lim["quote"]).group(0)
+sen_ro = ro_sen["values"]
+roo_note = (f"As of the {src_w3['year']} WTO review, goods crossing a border inside WAEMU paid the normal duty unless they "
+            f"originated in the bloc, with a few exceptions, and a single entry point, where outside goods pay once and "
+            f"move freely, was still being set up (WAEMU report, para {ro_entry['para']} and {ro_regime['para']}). "
+            f"An industrial good made with outside inputs originates if it changes its four-digit tariff heading or if "
+            f"at least {ro_rule['values']['pct']}% of its ex-factory price before tax is value added inside the bloc. "
+            f"The firm and each product need approval, and goods made with duty-free inputs, as in free zones, qualify "
+            f"only once those duties are paid (para {ro_rule['para']} and {ro_zones['para']}). Problems in applying "
+            f"duty-free entry for originating goods \"{lim_words}\" (para {ro_lim['para']}). ECOWAS's rules are mostly "
+            f"the same. At the end of {sen_ro['year']}, {sen_ro['firms']} Senegalese firms were approved, with "
+            f"{c.fmt(sen_ro['products'], 0)} products, and Senegal's zone firms can import their inputs duty-free "
+            f"(Senegal annex, para {ro_sen['para']} and {ro_zin['para']}).")
+ma_note = (f"WTO {WTP}, part B, as each market reports it. MFN duty = the market's normal duty, weighted by Senegal's "
+           f"exports. Preference margin = MFN duty minus \"the {TN['margin']}\", for example under ECOWAS or "
+           f"Everything But Arms, and the duty-free share \"{TN['duty_free']}\" (WTO technical notes). So the table is "
+           f"the best case. Duty after preferences (MFN duty minus margin) and the last row, weighted by export value, "
+           f"are our calculations. The WTO's own figure for the duty faced in the top {n_top} markets is "
+           f"{c.pct(faced_top5)}. {roo_note}")
+assert len(ma_note) < 1500, f"s7-market-access note is {len(ma_note)} characters, keep it under 1,500 (Gate 3)"
+ma_takeaway = (f"Preferences do most of the work for Senegal's exporters. In its top markets the normal MFN duty would "
+               f"average about {c.pct(mfn_w)}. With the best preference each good can claim, the duty falls to about "
+               f"{c.pct(after_w)} and {c.pct(df_w, 0)} of the value could enter duty-free. All of Senegal's "
+               f"non-agricultural exports to {top_nonag['market']}, the top market for them, could enter duty-free "
+               f"under regional free trade, if they meet the rules of origin.")
+assert len(ma_takeaway) < 600, f"s7-market-access takeaway is {len(ma_takeaway)} characters, keep it under 600 (Gate 3)"
 c.write_chart({
     "id": CID,
     "title": f"Duties Senegal's exports face in its top {n_top} markets for each product group",
+    "subtitle": "Best case, as the WTO measures it: each good gets the best preference it can claim",
     "type": "table",
     "units": "US$ million and percent",
     "data": {"columns": ["Market", "Products", "Year", "Senegal's exports to it (US$ million)",
                          "Market's MFN duty, trade-weighted (%)", "Preference margin (points)",
-                         "Duty after preferences (%)", "Export value entering duty-free (%)"],
+                         "Duty after preferences (%)", "Export value that could enter duty-free (%)"],
              "rows": ma_rows},
-    "sources": [prof[c.FOCUS], src_trade],
-    "note": (f"WTO {WTP}, part B (exports to major markets, as reported by each importing market, "
-             "latest year available). MFN duty = the market's normal duty on these goods, weighted by Senegal's "
-             "exports. Preference margin = how much lower the best duty Senegal can use is, for example under ECOWAS, "
-             "the EU's Everything But Arms scheme or other schemes for least developed countries. Duty after preferences "
-             f"= MFN duty minus the margin, our calculation. The last row weights the {n_pairs} market and product "
-             f"pairs by export value, our calculation. The WTO's own figure for the duty faced in the top {n_top} "
-             f"markets, all products, is {c.pct(faced_top5)}."),
-    "takeaway": (f"Preferences do most of the work for Senegal's exporters. In its top markets the normal MFN duty would "
-                 f"average about {c.pct(mfn_w)}, but after preferences Senegal pays about {c.pct(after_w)}, and "
-                 f"{c.pct(df_w, 0)} of the value enters duty-free. {top_nonag['market']}, the top non-agricultural "
-                 f"market, takes everything duty-free under regional free trade."),
+    "sources": [prof[c.FOCUS], src_trade, src_notes, src_w3, src_w2],
+    "note": ma_note,
+    "takeaway": ma_takeaway,
     "rubric_rows": ["7.2", "7.1"],
     "script": SCRIPT,
 })
@@ -481,7 +558,12 @@ facts = {
                       "faced_top5_wto": faced_top5, "top_nonag": top_nonag["market"],
                       "top_nonag_musd": float(top_nonag["bilateral_imports_musd"]), "top_nonag_year": int(top_nonag["year"]),
                       "top_ag": top_ag["market"], "top_ag_musd": float(top_ag["bilateral_imports_musd"]),
-                      "top_ag_mfn": float(top_ag["mfn_avg_weighted"]), "top_ag_df": float(top_ag["duty_free_value_pct"])},
+                      "top_ag_mfn": float(top_ag["mfn_avg_weighted"]), "top_ag_df": float(top_ag["duty_free_value_pct"]),
+                      "method": TN},
+    "rules_of_origin": {"review_year": src_w3["year"], "pct": ro_rule["values"]["pct"], "para_rule": ro_rule["para"],
+                        "para_zones": ro_zones["para"], "para_entry": ro_entry["para"], "para_regime": ro_regime["para"],
+                        "senegal": sen_ro, "para_senegal": ro_sen["para"], "para_limits": ro_lim["para"],
+                        "limit_words": lim_words, "para_zone_inputs": ro_zin["para"]},
 }
 c.write_facts("tariffs", facts)
 c.write_pending("tariffs", SCRIPT)

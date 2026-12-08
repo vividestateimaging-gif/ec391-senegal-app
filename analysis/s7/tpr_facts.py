@@ -5,6 +5,20 @@ PDFs, so no number is typed (fix of 25 Nov 2026, claim check and grade report).
                  four-digit tariff heading or regional ("community") value added of at least N% of the ex-factory price
   origin_treaty  the rule in the annex of the treaty signed in 1994, as the WTO's factual presentation of the treaty
                  summarises it (N% value added), with its warning that the Council of Ministers may change it
+  single_entry   WAEMU was still working toward a single entry point, where goods from outside move freely once the
+                 duty is paid at the first point of entry (common report, para 3.24)
+  origin_regime  the intra-WAEMU origin regime (dating from year N, revised in year M) keeps the MFN duty on trade
+                 between members except in certain cases and for goods of WAEMU origin (common report, para 3.34)
+  origin_dual    the firm and the product must both be approved, "dual approval" (common report, para 3.35)
+  origin_zones   goods made with duty-free inputs (for example in free zones) get origin status only once the MFN
+                 duties are paid (common report, para 3.36)
+  origin_senegal Senegal applies WAEMU's rules, mostly harmonized with ECOWAS's, and at the end of year N, F Senegalese
+                 firms were approved with P products (Senegal annex, para 3.15)
+  origin_limits  goods from the ECOWAS area are duty-free in principle when they originate, but problems in applying
+                 this "considerably limit its scope", with a pointer to the review's section on rules of origin, whose
+                 heading is read and checked (common report, para 3.48)
+  zone_inputs    firms approved under the 2017 special economic zone regime may import goods, raw materials and
+                 equipment free of duties, for up to N years (Senegal annex, para 2.34)
   efe_reexport   the export obligation of the free export enterprise regime (Senegal annex, para 3.4)
   exemptions     tax exemptions under all incentive regimes, 2009 to 2013 (Senegal annex, para 3.44 and Table 3.3),
                  with the table's row labels, so the page can say the table has no line for the zones
@@ -76,6 +90,67 @@ def main() -> dict:
                       r"added of (?P<pct>\d+)\s?% or more of the ex\s?-\s?factory cost price excluding tax")
     F["origin_2017"] = {"values": {"pct": int(m.group("pct"))}, "quote": m.group(0), "tag": "W3", "page": pg,
                         "para": para_of("W3", pg, m.start())}
+
+    # --- how the rules of origin work inside WAEMU (common report paras 3.24 and 3.34 to 3.36) and Senegal's
+    # approvals (Senegal annex para 3.15), for the rules-of-origin paragraph of section 7.2 (decision of 1 Dec 2026).
+    # Each is one sentence of the saved PDF, so the page can say what the WTO says and nothing more.
+    for key, tag, pattern in (
+            ("single_entry", "W3", r"With a view to introducing a single entry point system within WAEMU \(free "
+                                   r"movement\s?\d*\) under which goods can move freely once duties and taxes have been "
+                                   r"paid at the first point of entry into the community market, the Commission is "
+                                   r"working to help member States"),
+            ("origin_regime", "W3", r"Preferential rules of origin governing intra\s?-\s?WAEMU trade still come under a "
+                                    r"regime dating back to (?P<since>\d{4}) and revised in (?P<revised>\d{4})\s?\d*, "
+                                    r"which retains MFN customs duty on intra\s?-\s?community trade except in certain "
+                                    r"cases and for the following products, deemed to be of WAEMU origin"),
+            ("origin_dual", "W3", r"These regulations not only require approval of the firm as producer of the goods in "
+                                  r"question in a member Stat\s?e \(eligibility of the firm\), but also approval of the "
+                                  r"product in terms of the origin criteria \(admissibility of the product\), in other "
+                                  r"words, dual approval"),
+            ("origin_zones", "W3", r"The status of originating industrial product may only be conferred on goods "
+                                   r"processed under the special procedures involving suspension or partial or total "
+                                   r"exemption from entry duty on the inputs \(for example, free zones\), unless the MFN "
+                                   r"duties and taxes due have been pai\s?d"),
+            ("origin_ecowas", "W2", r"Senegal applies WAEMU['’]s rules of origin \([^)]*\)\s?, which for the main "
+                                    r"part have been harmonized with those of ECOWAS"),
+            ("origin_senegal", "W2", r"A\s?t the end of (?P<year>\d{4}), (?P<firms>[\d,]+) Senegalese companies had been "
+                                     r"approved for the community preferential regime with a total of "
+                                     r"(?P<products>[\d,]+) products")):
+        m, pg = one(tag, pattern)
+        # Most of these sentences open their paragraph, right after "3.24. ". para_of() reads the text before the
+        # position it is given and needs the capital that follows the number, so it gets the first letter too.
+        F[key] = {"values": {k: int(v.replace(",", "")) for k, v in m.groupdict().items()}, "quote": m.group(0),
+                  "tag": tag, "page": pg, "para": para_of(tag, pg, m.start() + 1)}
+    # The four WAEMU facts sit in the rules-of-origin and transit paragraphs the review numbers 3.24 and 3.34 to 3.36,
+    # and the Senegal facts in one paragraph. Stop if a different file moves them.
+    assert [F[k]["para"] for k in ("single_entry", "origin_regime", "origin_dual", "origin_zones")] == \
+        ["3.24", "3.34", F["origin_2017"]["para"], "3.36"], {k: F[k]["para"] for k in F}
+    assert F["origin_ecowas"]["para"] == F["origin_senegal"]["para"], (F["origin_ecowas"]["para"], F["origin_senegal"]["para"])
+    assert F["origin_regime"]["values"]["since"] < F["origin_regime"]["values"]["revised"]
+
+    # --- the regional exemption in practice (common report para 3.48): duty-free in principle for originating goods,
+    # but problems in applying it "considerably limit its scope". The paragraph points to a section of the review, so the
+    # section's heading is read too: it must be "Rules of origin" and open the paragraph of the origin regime (3.34).
+    # Then the 7.2 text can say the WTO puts the limit down to the rules of origin, not just to "problems".
+    m, pg = one("W3", r"Within WAEMU/ECOWAS, full exemption from import duties and taxes is in principle given for "
+                      r"products from the ECOWAS area\s?\d* when they are considered as originating, but the "
+                      r"implementation of this provision has encountered pro\s?blems which considerably limit its scope "
+                      r"\(section (?P<section>\d\.\d\.\d)\)")
+    head, hpg = one("W3", rf"{re.escape(m.group('section'))} (?P<title>Rules of origin) "
+                          rf"{re.escape(F['origin_regime']['para'])}\. Preferential rules of origin")
+    F["origin_limits"] = {"values": {}, "quote": m.group(0), "tag": "W3", "page": pg,
+                          "para": para_of("W3", pg, m.start() + 1),
+                          "section": {"number": m.group("section"), "title": head.group("title"), "page": hpg}}
+    assert hpg == F["origin_regime"]["page"], (hpg, F["origin_regime"]["page"])
+
+    # --- firms in Senegal's special economic zones can import their inputs duty-free (Senegal annex para 2.34), the
+    # case the origin rule of para 3.36 is about. Read from the PDF like the facts above, so the 7.2 paragraph can cite
+    # s7-market-access for it instead of the zone chart, which carries facts still waiting for clearance.
+    m, pg = one("W2", r"Enterprises approved under the ZES regime may be granted tax and customs concessions for up to "
+                      r"(?P<years>\d+) ?ye ?ars\.\s?\d*\s?These include: imports of goods, raw materials and equipment "
+                      r"free of all duties and taxes levied at the customs cordon")
+    F["zone_inputs"] = {"values": {"years": int(m.group("years"))}, "quote": m.group(0), "tag": "W2", "page": pg,
+                        "para": para_of("W2", pg, m.start())}
 
     # --- the treaty annex rule, as the WTO factual presentation summarises it
     m, pg = one("FP", r"value added is at least (?P<pct>\d+)\s?% of the ex\s?-\s?factory price of the industrial product")
@@ -158,7 +233,13 @@ def main() -> dict:
 
     c.write_facts("tpr", out)
     o17, o94, ex = F["origin_2017"], F["origin_treaty"], F["exemptions"]["values"]
-    print(f"tpr facts: origin {o17['values']['pct']}% (W3 para {o17['para']}, p{o17['page']}), treaty annex "
+    sen = F["origin_senegal"]
+    print(f"tpr facts: origin {o17['values']['pct']}% (W3 para {o17['para']}, p{o17['page']}), dual approval (para "
+          f"{F['origin_dual']['para']}), free zones (para {F['origin_zones']['para']}), single entry (para "
+          f"{F['single_entry']['para']}), regime {F['origin_regime']['values']} (para {F['origin_regime']['para']}), "
+          f"limits in practice (para {F['origin_limits']['para']}, section {F['origin_limits']['section']}), "
+          f"zone inputs duty-free (W2 para {F['zone_inputs']['para']}, p{F['zone_inputs']['page']}), "
+          f"Senegal {sen['values']} (W2 para {sen['para']}, p{sen['page']}), treaty annex "
           f"{o94['values']['pct']}% (FP p{o94['page']}), free export enterprises {F['efe_reexport']['values']['pct']}% "
           f"(W2 para {F['efe_reexport']['para']}), exemptions {ex['last_year']} {ex['last_total']} bn CFAF "
           f"({ex['last_pct_revenue']}% of revenue, mining {ex['last_mining']}, {ex['mining_share_last']:.1f}%), peak "

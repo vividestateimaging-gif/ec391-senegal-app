@@ -111,7 +111,7 @@
     "5. Oil, gas and a debt reckoning",
     1582.0,
     37.5,
-    "BCEAO balance of payments report, ANSD monthly trade bulletin, World Bank Country Partnership Framework"
+    "BCEAO balance of payments report, ANSD monthly trade bulletin, BCEAO monetary policy report of March 2026 (paragraph 112, PDF page 44), World Bank Country Partnership Framework"
    ]
   ]
  },
@@ -230,9 +230,14 @@
    "name": "ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), May 2026",
    "url": "https://www.ansd.sn/sites/default/files/2026-07/BMSCE_MAI_2026.pdf",
    "retrieved": "2026-11-09"
+  },
+  {
+   "name": "BCEAO, Rapport sur la politique monetaire dans l'UMOA, Mars 2026",
+   "url": "https://www.bceao.int/sites/default/files/2026-03/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-DE-MARS-2026.pdf",
+   "retrieved": "2026-11-07"
   }
  ],
- "note": "11 dated events from t16_timeline_events.csv, the timeline file of our profile research (research/profile-brief.md). Each one is backed by quotes that the profile data script (scripts/t16_profile_data.py) checked against the saved source file. Real GDP per person is WDI NY.GDP.PCAP.KD in constant 2015 US dollars for the event's year. 'vs 1960' = income that year divided by the 1960 level, minus one. Phases follow research/profile-brief.md, section 6. Full source titles, links and download dates are listed under the chart.",
+ "note": "11 dated events from the timeline of our country profile research brief. Each one is backed by quotes that our profile data script checked against the saved source file. A paragraph and PDF page after a source's name show where its quote sits, and the script checked the quote on that page. Real GDP per person is WDI NY.GDP.PCAP.KD in constant 2015 US dollars for the event's year. 'vs 1960' = income that year divided by the 1960 level, minus one. Phases follow section 6 of the research brief. Full source titles, links and download dates are listed under the chart.",
  "takeaway": "Income per person bottomed out in 1994, the year of the CFA franc devaluation, at 935 dollars, 19% below 1960. It climbed back above the 1960 level for good in 2014, 10 years before first oil, so the recovery did not come from oil.",
  "rubric_rows": [
   "1.2"

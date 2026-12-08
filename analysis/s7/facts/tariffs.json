@@ -406,6 +406,27 @@
   "top_ag": "China",
   "top_ag_musd": 302.0,
   "top_ag_mfn": 14.9,
-  "top_ag_df": 99.6
+  "top_ag_df": 99.6,
+  "method": {
+   "margin": "most advantageous preferential duty",
+   "duty_free": "includes duty-free preferential treatment"
+  }
+ },
+ "rules_of_origin": {
+  "review_year": "2017",
+  "pct": 30,
+  "para_rule": "3.35",
+  "para_zones": "3.36",
+  "para_entry": "3.24",
+  "para_regime": "3.34",
+  "senegal": {
+   "year": 2016,
+   "firms": 348,
+   "products": 1478
+  },
+  "para_senegal": "3.15",
+  "para_limits": "3.48",
+  "limit_words": "considerably limit its scope",
+  "para_zone_inputs": "2.34"
  }
 }

@@ -20,11 +20,11 @@ import common as c  # noqa: E402
 
 OUT = c.OUT / "takeaways.md"
 f = c.fmt
-oil, mo, peg, gr, ex, tl, wa = (c.read_facts(n) for n in ("oil_arrival", "monthly", "peg", "growth", "external", "timeline", "watch"))
+oil, mo, peg, gr, ex, tl, wa, gh = (c.read_facts(n) for n in ("oil_arrival", "monthly", "peg", "growth", "external", "timeline", "watch", "ghana"))
 L, PRE, OIL = str(c.LAST_YEAR), str(c.PRE_OIL_YEAR), str(c.OIL_YEAR)
 CHART_IDS = ["s9-timeline", "s9-export-mix", "s9-oil-destinations", "s9-monthly-ramp", "s9-monthly-tonnes", "s9-rer-under-peg",
              "s9-inflation-gap", "s9-waemu-inflation", "s9-growth-split", "s9-sector-shares", "s9-debt", "s9-fiscal-balance",
-             "s9-current-account", "s9-what-to-watch"]
+             "s9-current-account", "s9-ghana-oil-exports", "s9-ghana-real-rate", "s9-ghana-before-after", "s9-what-to-watch"]
 
 
 def tk(cid: str) -> str:
@@ -122,6 +122,18 @@ if mo["two_version_months_exports_value"] != [f"{L}-12"]:
     raise ValueError(f"the limits text says December {L}, but the two-version months are {mo['two_version_months_exports_value']}")
 POSTED_MONTH = c.month_label(mo["two_version_main_posted_month"][f"{L}-12"])
 
+# The Ghana comparison (added at the group's final decisions): Ghana's first full year of oil and the two World Bank documents
+# behind it are read from the timeline file (quotes checked by timeline_facts.py) and from ghana.py's facts, never typed here.
+GHA_FULL = int(gh["gha_full"])
+if GHA_FULL != int(tl_field("ghana_oil_start_2011", "date")):
+    raise ValueError("ghana.py's first full year of oil differs from the World Bank's year in the timeline file")
+GHA_PLAN_MONTH = c.timeline_month("ghana_first_oil_plan_2010")      # "November 2010", when the World Bank expected late-2010 first oil
+GHA_UPDATE_MONTH = c.timeline_month("ghana_dutch_disease_wb_2018")  # "February 2018", the Ghana Economic Update
+GHA_YEARS_APART = int(gh["sen_full"]) - GHA_FULL
+GHA_BREAK = int(gh["break_year_gha_manufacturing"])
+GHA_GC_LO, GHA_GC_HI = gh["gold_cocoa_range_oil_years"]
+GHA_LNG_PARA_PAGE = (tl_field("lng_shipments_2025_bceao", "source_name"), tl_field("lng_shipments_2025_bceao", "pdf_page"))
+
 n_annual = c.months_between(fo["month"], f"{L}-12")
 n_monthly = c.months_between(fo["month"], mo["periods"][1])
 ct, ba = oil["comtrade"], oil["baci"]
@@ -168,6 +180,7 @@ row92 = f"""## 9.2 Argued with our own data, limits stated
 8. The IMF publishes no Senegal projections past {L}. The World Bank's April 2026 outlook (to 2028) is used for forecasts and drawn dotted.
 9. Our bilateral real exchange rate uses euro area prices only. The IMF effective rates weight all partners, but their weights are not in the file. No global REER rank is possible (the IMF series covers Africa only and WDI has no REER for Senegal).
 10. The World Bank says production is already at capacity and eases from its 2025 peak, yet ANSD tonnes for January to September 2026 are {c.signed(mo['jan_sep_change_pct']['crude_mt'])}% on the same months of {L}. We report both and do not pick a side.
+11. The Ghana comparison is two countries {GHA_YEARS_APART} years apart. Ghana's first oil years coincided with two large cedi depreciations and double-digit inflation, its WDI manufacturing series breaks between {GHA_BREAK - 1} and {GHA_BREAK}, gold and cocoa were {f(GHA_GC_LO)}% to {f(GHA_GC_HI)}% of its exports other than fuels, and the IMF ratios are on the IMF's own GDP. Ghana's oil start ({GHA_FULL}) comes from saved World Bank documents (a {GHA_PLAN_MONTH} project document and the {GHA_UPDATE_MONTH} Ghana Economic Update) and is checked against WDI oil rents and BACI fuel exports before use. A rough guide to what to watch, not a forecast.
 """
 
 rowx2 = f"""## {DUTCH_DISEASE_HEADING}: no Dutch disease visible yet, early evidence only
@@ -181,9 +194,10 @@ The twist in one line: the CFA franc has been {PEG_RATE} per euro since {PEG_DAT
 - Resource movement. {tk('s9-sector-shares')} Non-oil exports rose from {f(ct[PRE]['nonoil_bn'])} billion US dollars in {PRE} to {f(ct[L]['nonoil_bn'])} billion in {L} on Senegal's own report. Offshore platforms employ few people, so this channel was expected to be weak.
 - Spending effect. {tk('s9-fiscal-balance')} BCEAO's Box 3 counts about {timeline_csv.loc['local_spending_864', 'value']} billion FCFA of local spending by the two projects, so the spending that did reach the economy came during construction, not from the oil take.
 - Growth. {tk('s9-growth-split')}
+- Ghana as a rough guide. Ghana's first full year of oil was {GHA_FULL} (World Bank, 3rd Ghana Economic Update, the quote checked by script against the saved file) and the data agree: WDI oil rents and BACI fuel exports both jump that year. Ghana has its own currency, the cedi (named in BCEAO's 2024 report), under what the World Bank's 2018 update calls a flexible exchange rate regime, while Senegal is under the CFA peg. {tk('s9-ghana-oil-exports')} {tk('s9-ghana-real-rate')} {tk('s9-ghana-before-after')} What Ghana's path suggests for Senegal: the oil share of exports settles rather than climbs, the exchange rate is not where Dutch disease showed up (the cedi fell instead of rising), and the budget is, with a revenue rise followed by a debt build-up and a non-oil slowdown within five years. Limits: two countries {GHA_YEARS_APART} years apart, two large cedi depreciations and double-digit inflation in Ghana's first oil years, a series break in Ghana's WDI manufacturing share between {GHA_BREAK - 1} and {GHA_BREAK}, exports other than fuels that are {f(GHA_GC_LO)}% to {f(GHA_GC_HI)}% gold and cocoa, and IMF ratios on the IMF's own GDP. A rough guide to what to watch, not a forecast.
 - Verdict for the page. No Dutch disease is visible after {n_annual} months. The classic nominal channel is shut by the peg, the price channel has not opened, the real appreciation was imported, and the sector and export mix show no movement out of other tradables. The risk that has already materialized is fiscal. {tk('s9-debt')} What to watch next. {tk('s9-what-to-watch')}
 
-In class terms (`config/class_links.json`): an oil exporter's current account moves with the oil price (Sep 8), a bigger endowment tilts production toward the good that uses it (Oct 1), Norway borrowed during its boom and ran deficits while it built (Oct 8), and Ireland's GDP exceeds its GNI because foreign firms own the profits (Sep 8). Dutch disease and the CFA peg were not covered in a lecture, so the page must not say they were. The From-class box should use the four lecture concepts above and the plain-English explanation in `research/case-study-options.md` section 3.4.
+In class terms: an oil exporter's current account moves with the oil price (Sep 8), a bigger endowment tilts production toward the good that uses it (Oct 1), Norway borrowed during its boom and ran deficits while it built (Oct 8), and Ireland's GDP exceeds its GNI because foreign firms own the profits (Sep 8). Dutch disease and the CFA peg were not covered in a lecture, so the page must not say they were. The From-class box should use the four lecture concepts above and the plain-English explanation of Dutch disease in the case study research brief (section 3.4).
 """
 
 ranks = f"""## Ranks used in this section (always of N, 1 = best, direction stated)
@@ -204,7 +218,7 @@ ranks = f"""## Ranks used in this section (always of N, 1 = best, direction stat
 
 The growth row uses the IMF file. Section 2 ranks the same {L} growth at {c.of(gr['rank_growth_wdi_s2']['global'], gr['rank_growth_wdi_s2']['global_n'])} worldwide and {c.of(gr['rank_growth_wdi_s2']['regional'], gr['rank_growth_wdi_s2']['regional_n'])} in Sub-Saharan Africa on World Bank WDI data (chart s2-macro-ranks), so the two pages give different ranks for the same year, because the IMF file has a {L} value for {gr['rank_growth']['global_n']} economies and the WDI file for {gr['rank_growth_wdi_s2']['global_n']}.
 
-N counts World Bank economies (regions.csv rows with a World Bank region, aggregates excluded) with a value in the IMF file. The IMF's codes for {c.names_list([c.nm(v) for v in c.IMF_TO_WB.values()])} differ from the World Bank's and are mapped before ranking, so both count. Economies in the IMF file that the World Bank does not list ({c.names_list(c.imf_non_wb_names())}) are left out, which is why N is below the file's economy count. No rank is given for export shares, monthly trade values or sector shares, because a rank on those would compare a brand-new producer with long-standing ones and mean nothing for the question asked here.
+N counts World Bank economies (every economy in our country list that has a World Bank region, aggregates excluded) with a value in the IMF file. The IMF's codes for {c.names_list([c.nm(v) for v in c.IMF_TO_WB.values()])} differ from the World Bank's and are mapped before ranking, so both count. Economies in the IMF file that the World Bank does not list ({c.names_list(c.imf_non_wb_names())}) are left out, which is why N is below the file's economy count. No rank is given for export shares, monthly trade values or sector shares, because a rank on those would compare a brand-new producer with long-standing ones and mean nothing for the question asked here.
 """
 
 disagree = f"""## Source choices and disagreements
@@ -215,6 +229,8 @@ disagree = f"""## Source choices and disagreements
 - Growth: IMF WEO and Africa REO for actuals, World Bank MPO for 2026-2028 forecasts (dotted, `preliminary_x`).
 - FDI: not rebuilt here. The page cites s6-inflows-gdp (WDI basis, 2025 preliminary) and s6-inflows-by-instrument. The IMF net FDI ratios ({f(ex['net_fdi'][PRE])}% of GDP in {PRE}, {f(ex['net_fdi'][L])}% in {L}) appear only in the current account note.
 - Trade: BACI to {OIL}, Senegal's own Comtrade report for {L} (labeled), ANSD for months (CFA francs, never mixed with US dollar series).
+- First LNG shipments: the year is the year ANSD's LNG line first turns positive ({c.month_label(mo['lng_first_month'])}), and BCEAO's March 2026 monetary policy report records the start of LNG shipments from Senegal in {LNG_YEAR} ({GHA_LNG_PARA_PAGE[0]}, quote checked by script). The page credits both, next to each other. No approved source gives the cargo date.
+- Ghana comparison: BACI world tables (HS2 for the export shares, HS4 for the check that chapter 71 is gold), World Bank WDI for oil rents and sector shares, IMF WEO and Africa REO for the macro ratios, the World Bank's {GHA_PLAN_MONTH} project document and {GHA_UPDATE_MONTH} Ghana Economic Update for Ghana's oil start, and BCEAO's 2024 report for the CFA franc against the cedi. Complexity rank and remoteness were left out on purpose.
 - All IMF, World Bank and BCEAO ratios are on their own GDP basis, an exception to the World Bank WDI GDP used for every other ratio on the site. We reviewed the exception and kept it, and the debt, fiscal balance and current account charts footnote it (limit 4 gives the reason).
 - ANSD December {L} total exports have two posted versions, found when the monthly bulletins were pulled. We use the one posted in {POSTED_MONTH}, the most recent. The oil lines agree in both.
 """

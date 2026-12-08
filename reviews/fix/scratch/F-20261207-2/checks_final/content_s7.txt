@@ -1,0 +1,2 @@
+exit 0
+content/s7.md: no errors, 0 warnings

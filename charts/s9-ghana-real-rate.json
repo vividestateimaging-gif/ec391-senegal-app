@@ -1,0 +1,194 @@
+{
+ "id": "s9-ghana-real-rate",
+ "title": "No peg, no real appreciation either: effective exchange rates of Ghana and Senegal, years from the first full year of oil",
+ "subtitle": "IMF real and nominal effective rates, rebased to the first full year of oil = 100 (2011 for Ghana, 2025 for Senegal)",
+ "type": "line",
+ "x_label": "Years from the first full year of oil (0 = 2011 for Ghana, 2025 for Senegal)",
+ "y_label": "Index, first full year of oil = 100 (up = more expensive abroad)",
+ "units": "index, first full year of oil = 100",
+ "data": {
+  "series": [
+   {
+    "name": "Ghana, real effective exchange rate (IMF)",
+    "iso3": "GHA",
+    "x": [
+     -6,
+     -5,
+     -4,
+     -3,
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "y": [
+     110.5478,
+     117.4544,
+     116.7632,
+     111.3604,
+     101.159,
+     106.7616,
+     100.0,
+     90.0368,
+     90.1067,
+     70.7322,
+     69.4391,
+     79.6842,
+     79.1505,
+     79.4707,
+     77.2932,
+     78.5053,
+     78.1378,
+     75.3232,
+     76.0418,
+     72.397,
+     92.0026
+    ]
+   },
+   {
+    "name": "Ghana, nominal effective exchange rate (IMF)",
+    "iso3": "GHA",
+    "dash": "dot",
+    "x": [
+     -6,
+     -5,
+     -4,
+     -3,
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "y": [
+     183.6017,
+     179.8777,
+     166.8163,
+     144.1816,
+     112.0618,
+     110.0638,
+     100.0,
+     86.8211,
+     79.9963,
+     55.7879,
+     47.5707,
+     47.5206,
+     43.0783,
+     40.4363,
+     37.0647,
+     34.9743,
+     32.5958,
+     25.9677,
+     19.3416,
+     15.6009,
+     17.7362
+    ]
+   },
+   {
+    "name": "Senegal, real effective exchange rate (IMF)",
+    "iso3": "SEN",
+    "x": [
+     -6,
+     -5,
+     -4,
+     -3,
+     -2,
+     -1,
+     0
+    ],
+    "y": [
+     89.5995,
+     92.7037,
+     92.8775,
+     92.4066,
+     94.592,
+     97.2688,
+     100.0
+    ]
+   },
+   {
+    "name": "Senegal, nominal effective exchange rate (IMF)",
+    "iso3": "SEN",
+    "dash": "dot",
+    "x": [
+     -6,
+     -5,
+     -4,
+     -3,
+     -2,
+     -1,
+     0
+    ],
+    "y": [
+     86.058,
+     88.8449,
+     90.0067,
+     88.2603,
+     93.8542,
+     96.3806,
+     100.0
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), EREER: real effective exchange rate, 2010 = 100, Ghana and Senegal",
+   "url": "https://www.imf.org/external/datamapper/api/v1/EREER/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF DataMapper, AFR Regional Economic Outlook (October 2026), ENEER: nominal effective exchange rate, 2010 = 100, Ghana and Senegal",
+   "url": "https://www.imf.org/external/datamapper/api/v1/ENEER/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "IMF DataMapper, World Economic Outlook (October 2026), PCPIPCH: inflation, average consumer prices",
+   "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH/SEN/CIV/GHA/MLI/MRT/NGA",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank, 3rd Ghana Economic Update (Feb 2018), PDF page 26: Ghana's flexible exchange rate regime and the cedi's 2014 and 2015 depreciations (quote checked by script)",
+   "url": "https://documents1.worldbank.org/curated/en/113921519661644757/pdf/123707-REVISED-Ghana-Economic-Update-3-13-18-web.pdf",
+   "retrieved": "2026-12-07"
+  },
+  {
+   "name": "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, PDF page 20: the CFA franc against the Ghanaian cedi in 2024 (quote checked by script)",
+   "url": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "IMF real and nominal effective exchange rates (Africa Regional Economic Outlook, annual, trade-weighted), each rebased so that the first full year of oil equals 100: 2011 for Ghana and 2025 for Senegal. A rise means the country got more expensive relative to its partners. In the IMF's own units (2010 = 100) Ghana's real rate was 100.0 in 2010 and 65.0 in 2015 (-35.0%), its nominal rate 100.0 and 43.2 (-56.8%), and its inflation averaged 11.8% a year in 2011-2015 after 13.4% in 2005-2009 (IMF World Economic Outlook). The World Bank wrote in 2018 of 'two large depreciations against the U.S. dollar (34 percent in 2014 and 16 percent in 2015). Pressure on Ghana's flexible exchange rate regime has persisted over the years' (3rd Ghana Economic Update, PDF page 26). The cedi still moves: BCEAO reports the CFA franc up 27.9% against it over 2024, and Ghana's real rate moved +27.1% in 2025. Senegal's real effective rate rose 8.2% from 2022 to 2025 and its nominal rate 13.3%, through the euro and partner currencies, while its bilateral real rate against the euro area is 2.4% below its 2023 level (chart s9-rer-under-peg). The weights behind the IMF indexes are not in the file.",
+ "takeaway": "A flexible exchange rate did not give Ghana the textbook real appreciation. In its first five oil years, 2010 to 2015, the cedi's nominal effective rate fell 56.8% and the real effective rate 35.0%, because the cedi fell by more than Ghana's prices rose relative to its partners' (inflation averaged 11.8% a year). Senegal cannot depreciate, so a real appreciation would have to come through prices. So far it has come only through the euro and partner currencies: its real effective rate is 8.2% above its 2022 level, and its bilateral rate against the euro area is below its pre-oil level.",
+ "rubric_rows": [
+  "X2",
+  "9.2"
+ ],
+ "script": "analysis/s9/ghana.py",
+ "section": "9"
+}

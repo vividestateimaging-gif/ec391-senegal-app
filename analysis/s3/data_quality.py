@@ -117,7 +117,7 @@ def main() -> dict:
                  f"{c.fmt(facts['exports_gap_bop_max'])}% (median {c.fmt(facts['exports_gap_bop_median'])}%). BACI removes shipping and "
                  "insurance from import values, so valuation alone would make BACI smaller than Senegal's CIF customs figure, not larger. "
                  "The gap comes from partners reporting more shipped to Senegal than Senegal's customs record (the partner-by-partner "
-                 "breakdown, computed in partners.py, is in chart s3-import-partners). Goods landing in Dakar for inland neighbours, "
+                 "breakdown is in chart s3-import-partners). Goods landing in Dakar for inland neighbours, "
                  "under-recorded imports and timing differences are "
                  f"possible reasons, not findings. Peers show the same pattern on imports over the same {win[0]} to {win[1]} "
                  f"window: median BACI vs BoP gaps {peers_gap_text}."),

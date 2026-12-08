@@ -205,7 +205,7 @@
   "top_by_country": {
     "SEN": {
       "hs2": "67",
-      "label": "HS 67 Feathers, artificial flowers, hair articles",
+      "label": "HS 67 Hairpieces, feathers, artificial flowers",
       "rca": 31.53,
       "share_pct": 1.2
     },
@@ -435,7 +435,7 @@
   },
   "shift_table": [
     {
-      "chapter": "HS 67 Feathers, artificial flowers, hair articles",
+      "chapter": "HS 67 Hairpieces, feathers, artificial flowers",
       "rca_from": 35.66,
       "rca_to": 31.53,
       "rca_latest": 31.35,
@@ -655,7 +655,7 @@
     {
       "rank": 1,
       "hs2": "67",
-      "label": "HS 67 Feathers, artificial flowers, hair articles",
+      "label": "HS 67 Hairpieces, feathers, artificial flowers",
       "rca_latest": 31.35,
       "rca_latest_complete": 31.53,
       "rca_decade_ago": 40.4,
@@ -722,7 +722,7 @@
   "top5_latest_complete": [
     {
       "hs2": "67",
-      "label": "HS 67 Feathers, artificial flowers, hair articles",
+      "label": "HS 67 Hairpieces, feathers, artificial flowers",
       "rca": 31.53,
       "share_pct": 1.2
     },
@@ -756,7 +756,7 @@
     {
       "rank": 1,
       "hs2": "67",
-      "label": "HS 67 Feathers, artificial flowers, hair articles",
+      "label": "HS 67 Hairpieces, feathers, artificial flowers",
       "rca_latest": 31.35,
       "rca_latest_complete": 31.53,
       "rca_decade_ago": 40.4,
@@ -772,7 +772,7 @@
       {
         "rank": 1,
         "hs2": "67",
-        "label": "HS 67 Feathers, artificial flowers, hair articles",
+        "label": "HS 67 Hairpieces, feathers, artificial flowers",
         "rca": 31.53,
         "share_pct": 1.2
       },
@@ -920,8 +920,9 @@
   "chapter_detail": [
     {
       "hs2": "67",
-      "label": "HS 67 Feathers, artificial flowers, hair articles",
+      "label": "HS 67 Hairpieces, feathers, artificial flowers",
       "lead_hs4": "6704",
+      "lead_short_name": "Hairpieces",
       "lead_name": "Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair or of textile materials",
       "lead_name_official": "Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair or of textile materials; articles of human hair not elsewhere specified or included",
       "lead_hs6": "670419",
@@ -934,6 +935,7 @@
       "hs2": "25",
       "label": "HS 25 Salt, stone, cement, phosphates",
       "lead_hs4": "2523",
+      "lead_short_name": "Cement",
       "lead_name": "Portland cement, aluminous cement, slag cement, supersulphate cement and similar hydraulic cements",
       "lead_name_official": "Portland cement, aluminous cement, slag cement, supersulphate cement and similar hydraulic cements, whether or not coloured or in the form of clinkers",
       "lead_hs6": "252329",
@@ -946,6 +948,7 @@
       "hs2": "03",
       "label": "HS 03 Fish and seafood",
       "lead_hs4": "0303",
+      "lead_short_name": "Frozen fish",
       "lead_name": "Fish, frozen",
       "lead_name_official": "Fish, frozen, excluding fish fillets and other fish meat of heading 03.04",
       "lead_hs6": "030379",
@@ -958,6 +961,7 @@
       "hs2": "16",
       "label": "HS 16 Prepared meat and fish",
       "lead_hs4": "1604",
+      "lead_short_name": "Prepared or preserved fish",
       "lead_name": "Prepared or preserved fish",
       "lead_name_official": "Prepared or preserved fish; caviar and caviar substitutes prepared from fish eggs",
       "lead_hs6": "160414",
@@ -970,6 +974,7 @@
       "hs2": "28",
       "label": "HS 28 Inorganic chemicals (phosphoric acid)",
       "lead_hs4": "2809",
+      "lead_short_name": "Phosphoric acid",
       "lead_name": "Phosphoric acid",
       "lead_name_official": "Diphosphorus pentaoxide; phosphoric acid; polyphosphoric acids, whether or not chemically defined",
       "lead_hs6": "280920",
@@ -982,6 +987,7 @@
       "hs2": "27",
       "label": "HS 27 Mineral fuels and oils",
       "lead_hs4": "2710",
+      "lead_short_name": "Petroleum oils other than crude",
       "lead_name": "Petroleum oils and oils obtained from bituminous minerals, other than crude",
       "lead_name_official": "Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70 % or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations; waste oils",
       "lead_hs6": "271000",
@@ -994,6 +1000,7 @@
       "hs2": "71",
       "label": "HS 71 Gold, precious stones",
       "lead_hs4": "7108",
+      "lead_short_name": "Gold",
       "lead_name": "Gold unwrought or in semi-manufactured forms, or in powder form",
       "lead_name_official": "Gold (including gold plated with platinum) unwrought or in semi-manufactured forms, or in powder form",
       "lead_hs6": "710812",
@@ -1006,6 +1013,7 @@
       "hs2": "12",
       "label": "HS 12 Oil seeds (groundnuts)",
       "lead_hs4": "1202",
+      "lead_short_name": "Groundnuts",
       "lead_name": "Ground-nuts, not roasted or otherwise cooked",
       "lead_name_official": "Ground-nuts, not roasted or otherwise cooked, whether or not shelled or broken",
       "lead_hs6": "120220",
@@ -1018,6 +1026,7 @@
       "hs2": "26",
       "label": "HS 26 Ores, slag and ash",
       "lead_hs4": "2614",
+      "lead_short_name": "Titanium ores",
       "lead_name": "Titanium ores and concentrates",
       "lead_name_official": "Titanium ores and concentrates",
       "lead_hs6": "261400",

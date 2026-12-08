@@ -316,6 +316,36 @@ def check_internal_ids(chart: dict) -> None:
                              f"{s!r}. Say it in plain words.")
 
 
+# Cayden's decision of 1 Dec 2026 (plain words everywhere): readers can't use file paths either, so chart text names a
+# file in plain words ("the same data section 6 uses"), never by its path. The fields that are addresses by design are
+# left out: "script" (the app builds the repo link from it), each source's "url" and "retrieved", and "id",
+# "rubric_rows" and "pending_clearance".
+FILE_PATH = re.compile(r"\b(?:data|config|analysis|research|reviews|scripts|charts|content|app|queue|inbox)/[\w./%-]*"
+                       r"|\b[\w-]+\.(?:csv|json|py|md|parquet|pdf|xlsx|zip|txt)\b")
+PATH_FIELDS_SKIPPED = {"id", "script", "url", "retrieved", "rubric_rows", "pending_clearance"}
+
+
+def _reader_strings(obj, path: str = ""):
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k not in PATH_FIELDS_SKIPPED:
+                yield from _reader_strings(v, f"{path}.{k}")
+    elif isinstance(obj, (list, tuple)):
+        for i, v in enumerate(obj):
+            yield from _reader_strings(v, f"{path}[{i}]")
+    elif isinstance(obj, str):
+        yield path, obj
+
+
+def check_file_paths(chart: dict) -> None:
+    """Stop the build if any reader-facing chart string names a file path or a file name."""
+    for where, s in _reader_strings(chart):
+        hit = FILE_PATH.search(s)
+        if hit:
+            raise ValueError(f"chart {chart.get('id')}{where}: file path {hit.group(0)!r} in {s!r}. Say it in plain "
+                             f"words.")
+
+
 def check_internal_ids_line(line: str, where: str) -> None:
     """Stop the build if a line of takeaways.md names an internal id or a process word.
 
@@ -437,6 +467,7 @@ def write_chart(chart: dict) -> pathlib.Path:
     else:
         chart.pop("pending_clearance", None)
     check_internal_ids(chart)
+    check_file_paths(chart)
     _written[cid] = chart["script"]
     path = CHARTS / f"{cid}.json"
     with open(path, "w", encoding="utf-8") as fh:

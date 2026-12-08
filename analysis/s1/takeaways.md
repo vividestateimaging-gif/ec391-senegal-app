@@ -24,12 +24,12 @@ Rendered by `analysis/s1/write_text.py` from `analysis/s1/facts/*.json`. Every n
 
 ## Data-quality notes (for the Methods page and the AI checks)
 
-- Two separate downloads of WDI real GDP per person (macro_longrun.csv and t16_sen_longrun_wdi.csv) agree exactly for Senegal (largest gap 0.0). Compounding WDI's yearly real GDP growth rates gives the same 1960 to 2025 multiple (7.79 against 7.79).
-- The numbers written inside two event texts were re-checked against WDI: 2020 growth of 1.3% (event E11) and external debt falling from 35% to 17% of GNI (event E04). Both match.
+- Two separate downloads of WDI real GDP per person, our all-economy file and the Senegal file of our country profile research (`macro_longrun.csv` and `t16_sen_longrun_wdi.csv`), agree exactly for Senegal (largest gap 0.0). Compounding WDI's yearly real GDP growth rates gives the same 1960 to 2025 multiple (7.79 against 7.79).
+- The numbers written inside two event texts were re-checked against WDI: 2020 growth of 1.3% (event: COVID-19 shock) and external debt falling from 35% to 17% of GNI (event: HIPC debt relief completed). Both match.
 - The 2025 income and population values are from the latest WDI release and may be revised.
 - Our HDI ranks match UNDP's published ranks for all 193 economies (0 mismatches).
 - Literacy exists only in survey years. Senegal's figure jumps between surveys, from 51.8% in 2011 to 43.5% in 2013. Only 16 of the 108 economies in the literacy ranking are high income, because most rich economies report no literacy rate.
 - The regional aggregate's tertiary enrollment ends in 2021, so tertiary is compared in 2021 although Senegal has data to 2024 (15.3%). Senegal has no primary data for 2016 to 2018 and no secondary data for 2003, 2007, 2009 and 2016 to 2018. Across the latest gap the series go primary from 84.9% in 2015 to 83.3% in 2019 and secondary from 50.5% in 2015 to 44.5% in 2019. The data cannot show whether enrollment changed or the series was revised, so compare levels across the gap with care.
 - UNDP and WDI estimate life expectancy separately: 68.7 years for 2023 (UNDP) and 68.9 for 2024 (WDI). The scorecard shows WDI's figure and gives UNDP's in its note.
 - Population sources differ: the World Bank country page gives 18,032,473 people without a year, against WDI's 18,931,966 for 2025. Area: the WTO's 2017 review gives 196,712 km2, against WDI's 196,710. Senegal's latest census (ANSD) is not in our clean data.
-- The facts table uses 16 claims from research/profile-brief.md. analysis/s1/profile.py checks each phrase against its quote and reads every number out of a quote or WDI. All its sources are World Bank, WTO or BCEAO documents.
+- The facts table uses 16 claims from our country profile research brief (`research/profile-brief.md`). The script that builds it (`analysis/s1/profile.py`) checks each phrase against its quote and reads every number out of a quote or WDI. All its sources are World Bank, WTO or BCEAO documents.

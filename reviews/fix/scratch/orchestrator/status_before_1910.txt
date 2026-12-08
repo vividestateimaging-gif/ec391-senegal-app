@@ -1,0 +1,67 @@
+ M AI-CHECKS.md
+ M DECISIONS.md
+ M analysis/s4/common.py
+ M analysis/s4/rca.py
+ M analysis/s4/rca_hs4.py
+ M analysis/s4/verify_outputs.py
+ M analysis/s4/write_text.py
+ M analysis/s7/agreements.py
+ M analysis/s7/common.py
+ M analysis/s7/facts/agreements.json
+ M analysis/s7/facts/tariffs.json
+ M analysis/s7/facts/tpr.json
+ M analysis/s7/investment.py
+ M analysis/s7/run_all.py
+ M analysis/s7/takeaways.md
+ M analysis/s7/tariffs.py
+ M analysis/s7/test_g19_modes.py
+ M analysis/s7/test_internal_ids.py
+ M analysis/s7/tpr_facts.py
+ M analysis/s7/write_text.py
+ M analysis/s9/check_numbers.py
+ M analysis/s9/monthly.py
+ M analysis/s9/run_all.py
+ M analysis/s9/timeline_facts.py
+ M charts/s7-bits-fdi-sources.json
+ M charts/s7-bits-table.json
+ M charts/s7-integration-stages.json
+ M charts/s7-market-access.json
+ M charts/s7-tariff-peers.json
+ M charts/s7-tariff-ranks.json
+ M charts/s9-monthly-ramp.json
+ M charts/s9-monthly-tonnes.json
+ M content/s4.md
+ M content/s7.md
+ M data/MANIFEST.csv
+ M data/clean/s9_case_timeline.csv
+R  inbox/ai-checks-our-take-2.md -> inbox/processed/ai-checks-our-take-2.md
+R  inbox/blocs-builder.md -> inbox/processed/blocs-builder.md
+R  inbox/decisions-2026-12-01.md -> inbox/processed/decisions-2026-12-01.md
+R  inbox/done.md -> inbox/processed/done-2026-12-07.md
+R  inbox/overnight-2026-12-07.md -> inbox/processed/overnight-2026-12-07.md
+ M prompt-log/PROMPTS.md
+ M queue/STATUS.md
+ M queue/queue.json
+ M queue/run-log.md
+?? .codex/
+?? AGENTS.md
+?? FINISH-RUN.dec1-original.md
+?? analysis/s7/chrono_facts.py
+?? analysis/s7/facts/chrono.json
+?? analysis/s9/facts/ghana.json
+?? analysis/s9/ghana.py
+?? charts/s9-ghana-before-after.json
+?? charts/s9-ghana-oil-exports.json
+?? charts/s9-ghana-real-rate.json
+?? data/raw/worldbank/docs/WB_Ghana_Economic_Update_3_2018.pdf
+?? data/raw/worldbank/docs/WB_PID_Ghana_Gas_Oil_Capacity.pdf
+?? queue/queue.backup-2026-12-07.json
+?? reviews/fix/F-20261207-1.md
+?? reviews/fix/F-20261207-2.md
+?? reviews/fix/F-20261207-3.md
+?? reviews/fix/scratch/F-20261207-1/
+?? reviews/fix/scratch/F-20261207-2/
+?? reviews/fix/scratch/F-20261207-3/
+?? reviews/fix/scratch/orchestrator/round_20261207_1441_start.py
+?? reviews/fix/scratch/orchestrator/round_20261207_1910_start.py
+?? reviews/fix/scratch/orchestrator/status_before_1910.txt

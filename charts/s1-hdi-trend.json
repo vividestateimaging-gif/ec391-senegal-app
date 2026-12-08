@@ -1148,7 +1148,7 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "Human Development Index (UNDP HDR 2025), a 0 to 1 summary of life expectancy, schooling and income. Ranks are ours, computed from the 2023 HDI values of the 193 economies that have one. They match UNDP's published ranks for all 193 economies (Senegal 169 of 193). The Sub-Saharan rank uses the 48 World Bank Sub-Saharan economies in regions.csv. The regional line is UNDP's own Sub-Saharan Africa aggregate. Change 1990 to 2023: Senegal +0.153, Sub-Saharan Africa +0.163. The switcher adds other WAEMU and ECOWAS members.",
+ "note": "Human Development Index (UNDP HDR 2025), a 0 to 1 summary of life expectancy, schooling and income. Ranks are ours, computed from the 2023 HDI values of the 193 economies that have one. They match UNDP's published ranks for all 193 economies (Senegal 169 of 193). The Sub-Saharan rank uses the 48 economies of the World Bank's Sub-Saharan Africa region. The regional line is UNDP's own Sub-Saharan Africa aggregate. Change 1990 to 2023: Senegal +0.153, Sub-Saharan Africa +0.163. The switcher adds other WAEMU and ECOWAS members.",
  "takeaway": "Senegal's HDI was 0.530 in 2023, below the Sub-Saharan average of 0.568. It ranks 169 of 193 worldwide and 27 of 48 in Sub-Saharan Africa (1 = highest).",
  "rubric_rows": [
   "1.3",

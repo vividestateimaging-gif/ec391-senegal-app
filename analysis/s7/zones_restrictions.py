@@ -272,9 +272,12 @@ R.append((int(v("isds_2025", "year")), [
     "New investor-state arbitration case", "Investment dispute", v("isds_2025", "year"),
     f"UNCTAD counts Senegal among {v('isds_2025', 'n')} least developed countries facing new investor-state cases "
     f"in {v('isds_2025', 'year')}. The investor is not named in an approved source we hold", cite("isds_2025")]))
+# "all of which could enter duty-free": the WTO's duty-free share is the best case, with the best preference each good
+# can claim (s7-market-access note), so the text says "could", and "all" needs the share to be 100 (fix of 7 Dec 2026).
+assert float(mali["duty_free_value_pct"]) == 100.0, mali["duty_free_value_pct"]
 exit_row = (f"{AGR['ecowas']['exits'] and c.names_list([NAMES[i] for i in AGR['ecowas']['exits']])} left ECOWAS. "
             f"Mali was Senegal's top non-agricultural export market ({c.fmt(mali['bilateral_imports_musd'], 0)} million "
-            f"US$ in {int(mali['year'])}, all duty-free) and stays in WAEMU with Senegal")
+            f"US$ in {int(mali['year'])}, all of which could enter duty-free) and stays in WAEMU with Senegal")
 # The ECOWAS statement of 29 Jan 2025 asks authorities to "continue to treat goods and services coming from the three
 # countries in accordance with the ECOWAS Trade Liberalization Scheme (ETLS)", and says these arrangements hold "until
 # the full determination of the modalities of our future engagement with the three countries" by the ECOWAS Authority.

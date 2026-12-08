@@ -672,14 +672,22 @@
     "F-20261129-12",
     "F-20261129-13",
     "F-20261130-1",
-    "F-20261130-2"
+    "F-20261130-2",
+    "F-20261207-1",
+    "F-20261207-2",
+    "F-20261207-3",
+    "F-20261207-4",
+    "F-20261207-5",
+    "F-20261207-6",
+    "F-20261207-7",
+    "DEPLOY-1207"
    ],
    "not_before": "2026-12-08",
    "workflow_ref": "WORKFLOW.md T6.3",
    "done_when": "All inbox feedback applied, checkers re-run clean",
    "status": "todo",
    "attempts": 0,
-   "notes": "DEC 7 SCHEDULE (Cayden): Final full recheck runs Tue Dec 8 after the clearance cleanup. NOV 29 SCHEDULE MOVED EARLIER (Cayden): run on Thu Dec 3, after the Gate 3 fix tasks from inbox/gate3-notes.md are done, after the Packet 2 reply window closes (Wed Dec 2, 11:59pm) and after Ramondo's office hours on Tue Dec 1 (her answers go in inbox/ramondo-reply.md). Also take in any group replies in inbox/group-packet2.md. "
+   "notes": "DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. This is the ONLY full recheck. Run it Tue night once every fix and the clearance cleanup are done. Fix only blockers and wrong numbers or claims it finds. Log anything cosmetic in NEEDS-YOU instead of starting a new fix round. DEC 7 SCHEDULE (Cayden): Final full recheck runs Tue Dec 8 after the clearance cleanup. NOV 29 SCHEDULE MOVED EARLIER (Cayden): run on Thu Dec 3, after the Gate 3 fix tasks from inbox/gate3-notes.md are done, after the Packet 2 reply window closes (Wed Dec 2, 11:59pm) and after Ramondo's office hours on Tue Dec 1 (her answers go in inbox/ramondo-reply.md). Also take in any group replies in inbox/group-packet2.md. "
   },
   {
    "id": "T6.4",
@@ -713,7 +721,7 @@
    "done_when": "approvals/Packet-3 message + PDF, reply-by Mon Dec 7",
    "status": "todo",
    "attempts": 0,
-   "notes": "DEC 7 SCHEDULE (Cayden): Build Packet 3 Tue Dec 8 after T6.3. Cayden sends it Wed Dec 9, replies by Thu Dec 10, 12pm ET, no reply counts as approval. Submit Thu Dec 10 (hard deadline Fri Dec 11, 11:59pm). NOV 29 SCHEDULE MOVED EARLIER (Cayden): Packet 3 goes out Thu Dec 3, reply by Fri Dec 4 11:59pm, no reply counts as approval. Submission target is now Sat Dec 5 (fallback Tue Dec 8, hard deadline Fri Dec 11 11:59pm). "
+   "notes": "DEC 8 UPDATE: Packet 3 is the material for the group review Wed Dec 9 around 3pm ET. DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. Build Packet 3 right after T6.3, Tue night. Cayden sends it Wed morning with replies by Wed 12pm ET, no reply counts as approval. DEC 7: start from the P3-DRAFT packet if it exists and update it to the post-T6.3 state. DEC 7 SCHEDULE (Cayden): Build Packet 3 Tue Dec 8 after T6.3. Cayden sends it Wed Dec 9, replies by Thu Dec 10, 12pm ET, no reply counts as approval. Submit Thu Dec 10 (hard deadline Fri Dec 11, 11:59pm). NOV 29 SCHEDULE MOVED EARLIER (Cayden): Packet 3 goes out Thu Dec 3, reply by Fri Dec 4 11:59pm, no reply counts as approval. Submission target is now Sat Dec 5 (fallback Tue Dec 8, hard deadline Fri Dec 11 11:59pm). "
   },
   {
    "id": "P3-SEND",
@@ -740,14 +748,16 @@
    "agent": "main",
    "model": "opus",
    "depends_on": [
-    "P3-BUILD"
+    "P3-BUILD",
+    "T6.3",
+    "P3-SEND"
    ],
-   "not_before": "2026-12-10",
+   "not_before": "2026-12-09",
    "workflow_ref": "WORKFLOW.md T6.5",
    "done_when": "Checkers clean, tag v1.0",
    "status": "todo",
    "attempts": 0,
-   "notes": "DEC 7 SCHEDULE (Cayden): Freeze Thu Dec 10 after the Packet 3 reply window closes at 12pm ET, then T7 builds the bundle the same day and Cayden uploads Thu Dec 10. NOV 29 SCHEDULE MOVED EARLIER (Cayden): freeze Sat Dec 5 once Packet 3's reply window closes, then T7 builds the bundle the same day for upload Sat Dec 5. "
+   "notes": "DEC 8 UPDATE (Cayden, 2:17pm): Wed Dec 9, 3pm ET is a soft deadline for a GROUP REVIEW, not the submission. Have the site final-candidate, redeployed, and Packet 3 built by Wed 12pm ET. Do NOT freeze or build the bundle until the group review is done and Cayden marks P3-SEND done in inbox/. Submission stays Fri Dec 11, 11:59pm ET, and Cayden handles the upload himself. DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. Freeze Wed Dec 9 morning right after T6.3 and P3-BUILD, without waiting for Packet 3 replies (apply any reply that arrives before then). Redeploy production, tag v1.0. DEC 7 SCHEDULE (Cayden): Freeze Thu Dec 10 after the Packet 3 reply window closes at 12pm ET, then T7 builds the bundle the same day and Cayden uploads Thu Dec 10. NOV 29 SCHEDULE MOVED EARLIER (Cayden): freeze Sat Dec 5 once Packet 3's reply window closes, then T7 builds the bundle the same day for upload Sat Dec 5. "
   },
   {
    "id": "T7",
@@ -764,7 +774,7 @@
    "done_when": "submission/ ready, every RUBRIC-CHECKLIST row verified",
    "status": "todo",
    "attempts": 0,
-   "notes": "DEC 7 SCHEDULE (Cayden): Build the bundle Thu Dec 10 right after the freeze. "
+   "notes": "DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. Build the bundle right after the freeze, Wed morning, so Cayden can upload well before 3pm ET. DEC 7 SCHEDULE (Cayden): Build the bundle Thu Dec 10 right after the freeze. "
   },
   {
    "id": "T7-UPLOAD",
@@ -1083,7 +1093,7 @@
    "done_when": "brew install poppler done, scripts/t15_policy/build_blocs_facts.py rerun. Expected changes: in data/clean/policy_case_facts.csv the waemu_rules_of_origin row changes to 30 and two new rows appear (ecowas_aes_exit_bceao and waemu_treaty_in_force, 34 to 36 rows). In data/clean/policy_blocs.csv only the three ECOWAS former-member rows (Burkina Faso, Mali, Niger) change, to quote the BCEAO chronology. Nothing else changes. Cayden says so in inbox/",
    "status": "needs_human",
    "attempts": 0,
-   "notes": "Nov 29 12:33: done_when updated because F-20261129-1 added two BCEAO chronology quotes to the builder (ECOWAS exit, PDF p.125, and WAEMU treaty in force, PDF p.77). If the builder stops on a new quote, run pdftotext -f 125 -l 125 data/raw/bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf - and check the word 'quittent' appears once (steps in reviews/fix/F-20261129-1.md). Split from F-20261125-4 on Nov 25. Agents may not install system tools. The site already shows 30%. Only the clean fact row still says 40%. Steps in reviews/fix/F-20261125-4.md under Only Cayden can do."
+   "notes": "Dec 7 (Cayden): not run because Homebrew is not installed on this Mac, so brew install poppler cannot run. Cayden chose to leave it waiting. To do it: install Homebrew from https://brew.sh in his own Terminal (it asks for his Mac password), then the 7 steps in NEEDS-YOU. The site already shows 30%. Only the clean fact row in data/clean/policy_case_facts.csv still says 40%. Nov 29 12:33: done_when updated because F-20261129-1 added two BCEAO chronology quotes to the builder (ECOWAS exit, PDF p.125, and WAEMU treaty in force, PDF p.77). If the builder stops on a new quote, run pdftotext -f 125 -l 125 data/raw/bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf - and check the word 'quittent' appears once (steps in reviews/fix/F-20261129-1.md). Split from F-20261125-4 on Nov 25. Agents may not install system tools. The site already shows 30%. Only the clean fact row still says 40%. Steps in reviews/fix/F-20261125-4.md under Only Cayden can do."
   },
   {
    "id": "F-20261125-11",
@@ -1725,6 +1735,238 @@
    "status": "todo",
    "attempts": 0,
    "notes": "DEC 7 SCHEDULE (Cayden): HOLD until after Ramondo's office hours, Tue Dec 8, 9:30 to 11:30am ET. If inbox/ramondo-reply.md exists, follow her answers. If it doesn't exist yet, run only once Cayden writes 'use the fallbacks' in inbox/, or after Tue Dec 8 at 6pm ET, when the fallbacks become final under G3.13. Never remove a pending-clearance tag before Tue Dec 8 at 12pm ET. Added Nov 29 23:29. Runs only after F-20261129-12. Do not deploy: Cayden redeploys. Edit only app/ and reviews/. Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Keep a progress file at reviews/fix/F-20261129-13.md. If it already exists, resume from it."
+  },
+  {
+   "id": "F-20261207-1",
+   "title": "s9: restore the BCEAO LNG sentence and add Ghana as the Dutch disease comparison (decisions 3 and 6)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "case-study-lead",
+   "model": "fable",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "inbox/processed/decisions-2026-12-01.md items 3, 6 and 10; DECISIONS.md D-final rows",
+   "done_when": "(a) The s9 sentence crediting BCEAO's March 2026 report with the first LNG shipment is back, quoting paragraph 112, PDF page 44 of the saved file, next to ANSD. (b) Section 9 has a Ghana Dutch disease comparison built only from data/clean files on approved sources (WDI, BACI, IMF, UNCTAD and so on): at least one new or extended s9 chart comparing Senegal with Ghana before and after oil started (for example fuel share of exports, manufacturing or agriculture share of GDP, real exchange rate, or the inflation gap), with Ghana's oil start taken from a saved approved file, never from memory, and a short paragraph in content/s9.md plus a takeaways line saying what Ghana's path suggests for Senegal and the limits. (c) Plain words in all s9 charts and the page. analysis/s9/run_all.py byte-identical twice, s9 checks pass, validator passes, check_content and check_cited_numbers clean for s9",
+   "status": "done",
+   "attempts": 3,
+   "notes": "Dec 8 14:13 round: verified by the orchestrator (run_all byte-identical to the agent's final run D, check_numbers all passed, check_content and check_cited_numbers clean, 642 numbers). Done. DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. Interrupted by the usage limit at 21:07 Dec 7, not running. Its edits are uncommitted in the working tree and its progress file is in reviews/fix/. Resume: verify the work against done_when and the usual checks, finish what is missing, do not redo finished work. Dec 7 19:10: resume from progress file (cut off by the usage limit at 15:11). Added Dec 7 from Cayden's 12 decisions. Decision 3 reverses G3.1's sentence deletion: the deletion rested on a checker error (see reviews/ai-checks/F-20261129-5.md #1 and reviews/fix/F-20261129-5.md). Decision 6: Ghana is a default peer, so use files already in data/clean. If a series you need is not in data/clean, you may pull it only from an Approved source in SOURCES.md and add the raw file and a MANIFEST row (edit only your new rows, never run write_manifest.py). Skip complexity rank and remoteness. Do not touch s1, home or app/. Do not remove any pending_clearance tag. Decision 10 (plain words everywhere): in every chart file you build (note, source names, axis labels, takeaway) and every page you edit, replace internal ids and file paths (for example config/product_groups.csv, data/clean/..., G1.9, D7) with plain words. Keep source URLs and the repo links the app already builds. Run Python with .venv/bin/python (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under reviews/fix/scratch/<task id>/. Page and chart text: short plain sentences, no em dashes or semicolons, no internal ids (G1.x, D4, T2.x, F-..., E12) and no file paths in reader-facing text. After editing, run the section's run_all.py twice (byte-identical output), check_numbers.py for the section if it has one, scripts/check_content.py, scripts/check_cited_numbers.py and scripts/find_internal_ids.py for the pages you touched, and python3 scripts/validate_charts.py. Report each result in the progress file. Keep a progress file at reviews/fix/F-20261207-1.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261207-1.md."
+  },
+  {
+   "id": "F-20261207-2",
+   "title": "s7: rules of origin in 7.2, BCEAO as a second source for WAEMU's customs-union date (decisions 2 and 5)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "opus",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "inbox/processed/decisions-2026-12-01.md items 2, 5 and 10; DECISIONS.md D-final rows",
+   "done_when": "(a) 7.2 has a short rules-of-origin paragraph (why they matter in a free trade area versus a customs union, WAEMU's 30% community value added or change of four-digit heading rule from the WTO 2017 review para 3.35, and what that means for Senegal's regional trade), resting only on approved, cleared sources, with the number traced to the saved WTO file. Nothing rests on a pending-clearance source. (b) s7-integration-stages credits the BCEAO chronology (PDF page 86) as a second source for WAEMU's 1 January 2000 customs union, next to the WTO RTA database. (c) Plain words in all s7 charts and the page. analysis/s7/run_all.py byte-identical twice, s7 checks pass, validator passes, check_content and check_cited_numbers clean for s7",
+   "status": "done",
+   "attempts": 3,
+   "notes": "Dec 8 14:13 round: resumed and finished by the agent (the four draft problems fixed, best-case wording for the WTO preference figures). s7 checks pass, 367 numbers 0 misses. Done. DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. Interrupted by the usage limit at 21:07 Dec 7, not running. Its edits are uncommitted in the working tree and its progress file is in reviews/fix/. Resume: verify the work against done_when and the usual checks, finish what is missing, do not redo finished work. Dec 7 19:10: resume from progress file (cut off by the usage limit at 15:11). Added Dec 7 from Cayden's 12 decisions. The page already gives the 30% rule in 7.3 and the data note. 7.2 should explain rules of origin for the agreements listed there, without repeating 7.3 word for word. data/clean/policy_case_facts.csv still says 40% because the blocs builder needs pdftotext and has not been rerun (F-20261125-10). Do not edit that file by hand and do not run the builder. Trace the 30% the same way s7-integration-stages already does. For the BCEAO date, the year comes from the table row on PDF page 86 (see reviews/fix/F-20261129-9.md for the layout). Do not touch other sections or app/. Do not remove any pending_clearance tag. Decision 10 (plain words everywhere): in every chart file you build (note, source names, axis labels, takeaway) and every page you edit, replace internal ids and file paths (for example config/product_groups.csv, data/clean/..., G1.9, D7) with plain words. Keep source URLs and the repo links the app already builds. Run Python with .venv/bin/python (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under reviews/fix/scratch/<task id>/. Page and chart text: short plain sentences, no em dashes or semicolons, no internal ids (G1.x, D4, T2.x, F-..., E12) and no file paths in reader-facing text. After editing, run the section's run_all.py twice (byte-identical output), check_numbers.py for the section if it has one, scripts/check_content.py, scripts/check_cited_numbers.py and scripts/find_internal_ids.py for the pages you touched, and python3 scripts/validate_charts.py. Report each result in the progress file. Keep a progress file at reviews/fix/F-20261207-2.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261207-2.md."
+  },
+  {
+   "id": "F-20261207-3",
+   "title": "s4: say hairpieces, short names on the page with official names in chart notes (decisions 8 and 9)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "fable",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "inbox/processed/decisions-2026-12-01.md items 8, 9 and 10; DECISIONS.md D-final rows",
+   "done_when": "(a) Section 4 page, takeaways and chart labels say hairpieces (not wigs) for HS 67 and its HS 4 heading, with the official HS name kept in the chart note. (b) The page and chart labels use short product names, with each official HS name kept in that chart's note. (c) Plain words in all s4 charts and the page (for example the config/product_groups.csv mentions). analysis/s4/run_all.py byte-identical twice, s4 checks pass, validator passes, check_content and check_cited_numbers clean for s4",
+   "status": "done",
+   "attempts": 3,
+   "notes": "Dec 8 14:13 round: verified by the orchestrator (run_all byte-identical, verify_outputs all passed, no 'wig' on the page). Done. DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. Interrupted by the usage limit at 21:07 Dec 7, not running. Its edits are uncommitted in the working tree and its progress file is in reviews/fix/. Resume: verify the work against done_when and the usual checks, finish what is missing, do not redo finished work. Dec 7 19:10: resume from progress file (cut off by the usage limit at 15:11). Added Dec 7 from Cayden's 12 decisions. Background: AI-CHECKS entry 2026-11-29 on the heading that is 98% synthetic hairpieces, and D13 (keep HS 67 in the top five). Short names already come from Senegal's largest six-digit line for HS 4 (see reviews/fix/F-20261129-7.md), so check each short name against the data and never cut a name at its first comma. Do not touch other sections, home or app/. Decision 10 (plain words everywhere): in every chart file you build (note, source names, axis labels, takeaway) and every page you edit, replace internal ids and file paths (for example config/product_groups.csv, data/clean/..., G1.9, D7) with plain words. Keep source URLs and the repo links the app already builds. Run Python with .venv/bin/python (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under reviews/fix/scratch/<task id>/. Page and chart text: short plain sentences, no em dashes or semicolons, no internal ids (G1.x, D4, T2.x, F-..., E12) and no file paths in reader-facing text. After editing, run the section's run_all.py twice (byte-identical output), check_numbers.py for the section if it has one, scripts/check_content.py, scripts/check_cited_numbers.py and scripts/find_internal_ids.py for the pages you touched, and python3 scripts/validate_charts.py. Report each result in the progress file. Keep a progress file at reviews/fix/F-20261207-3.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261207-3.md."
+  },
+  {
+   "id": "F-20261207-4",
+   "title": "s3: tighten the s3 bridge, plain words in s3 (decisions 1 and 10)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "fable",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "inbox/processed/decisions-2026-12-01.md items 1 and 10",
+   "done_when": "The gravity lead-in paragraph in content/s3.md names which partner patterns it means (for example 'the partner patterns of 3.4 and 3.5', checked against the page's real headings) instead of 'these partner patterns'. Plain words in all s3 charts and the page. analysis/s3/run_all.py byte-identical twice, validator passes, check_content and check_cited_numbers clean for s3",
+   "status": "done",
+   "attempts": 1,
+   "notes": "Dec 8 14:13 round: done by the agent. Bridge reads 'the partner patterns of 3.4 and 3.5', nine s3 charts reworded, no number changed. Added Dec 7 from Cayden's 12 decisions. The paragraph was moved above the data note by F-20261130-2 (reviews/fix/F-20261130-2.md). Change only its opening words plus any plain-words fixes. Do not touch other sections or app/. Decision 10 (plain words everywhere): in every chart file you build (note, source names, axis labels, takeaway) and every page you edit, replace internal ids and file paths (for example config/product_groups.csv, data/clean/..., G1.9, D7) with plain words. Keep source URLs and the repo links the app already builds. Run Python with .venv/bin/python (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under reviews/fix/scratch/<task id>/. Page and chart text: short plain sentences, no em dashes or semicolons, no internal ids (G1.x, D4, T2.x, F-..., E12) and no file paths in reader-facing text. After editing, run the section's run_all.py twice (byte-identical output), check_numbers.py for the section if it has one, scripts/check_content.py, scripts/check_cited_numbers.py and scripts/find_internal_ids.py for the pages you touched, and python3 scripts/validate_charts.py. Report each result in the progress file. Keep a progress file at reviews/fix/F-20261207-4.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261207-4.md."
+  },
+  {
+   "id": "F-20261207-5",
+   "title": "Plain words in s1, s2, s5, s6, gravity and home, and BCEAO back as an E12 source (decisions 3 and 10)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "opus",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "inbox/processed/decisions-2026-12-01.md items 3 and 10",
+   "done_when": "No chart file for s1, s2, s5, s6 or gravity, and no page among content/s1.md, s2.md, s5.md, s6.md, gravity.md and home.md, names a file path or internal id in reader-facing text (note, source name, axis label, takeaway, page prose). s1-timeline-events lists BCEAO's March 2026 report (para 112, PDF p.44) again among E12's sources, next to ANSD and BCEAO's 2024 report. Every touched section's run_all.py byte-identical twice, check_numbers pass, validator passes, check_content and check_cited_numbers clean, find_internal_ids 0",
+   "status": "done",
+   "attempts": 1,
+   "notes": "Dec 8 14:13 round: done by the agent. E12 lists BCEAO March 2026 (para 112, PDF p.44) again, 8 chart notes and 20 class citations in plain words, no number changed. Added Dec 7 from Cayden's 12 decisions. Background: run-log Nov 26 found 21 fields in 13 charts naming config/ files. s3, s4, s7 and s9 are handled by F-20261207-1 to -4, so do not touch them. The E12 source was dropped by G3.1 on the strength of the same checker error that decision 3 reverses. Change only what the decision needs: never change a number. Do not touch app/. Do not remove any pending_clearance tag. Decision 10 (plain words everywhere): in every chart file you build (note, source names, axis labels, takeaway) and every page you edit, replace internal ids and file paths (for example config/product_groups.csv, data/clean/..., G1.9, D7) with plain words. Keep source URLs and the repo links the app already builds. Run Python with .venv/bin/python (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under reviews/fix/scratch/<task id>/. Page and chart text: short plain sentences, no em dashes or semicolons, no internal ids (G1.x, D4, T2.x, F-..., E12) and no file paths in reader-facing text. After editing, run the section's run_all.py twice (byte-identical output), check_numbers.py for the section if it has one, scripts/check_content.py, scripts/check_cited_numbers.py and scripts/find_internal_ids.py for the pages you touched, and python3 scripts/validate_charts.py. Report each result in the progress file. Keep a progress file at reviews/fix/F-20261207-5.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261207-5.md."
+  },
+  {
+   "id": "F-20261207-6",
+   "title": "Methods page in plain words (decision 10)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "app-builder",
+   "model": "opus",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "inbox/processed/decisions-2026-12-01.md item 10",
+   "done_when": "The Methods page's prose names no internal ids (G1.x, D4, T2.x, F-..., E12) and describes files in plain words, keeping repo links as link targets. A data dictionary column that lists file names may stay, since naming the file is its job. The 'waiting for the professor' block and the pending banner stay as they are (F-20261129-13 removes them after Tue Dec 8). npm run build passes, render tests pass, validator passes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Dec 7 from Cayden's 12 decisions. Edit only app/ and reviews/. Do not deploy: the queue redeploys after all fixes. Do not stop any process you did not start. Run Python with .venv/bin/python (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under reviews/fix/scratch/<task id>/. Page and chart text: short plain sentences, no em dashes or semicolons, no internal ids (G1.x, D4, T2.x, F-..., E12) and no file paths in reader-facing text. Keep a progress file at reviews/fix/F-20261207-6.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261207-6.md."
+  },
+  {
+   "id": "F-20261207-7",
+   "title": "Apply Our take round 2 to AI-CHECKS.md (25 entries and the Nov 28 update line)",
+   "wave": "fix",
+   "kind": "main",
+   "agent": "main",
+   "model": "opus",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "inbox/processed/ai-checks-our-take-2.md",
+   "done_when": "AI-CHECKS.md has the 25 new entries in its template, newest at the bottom, each with Cayden's take word for word, the two wrong round-4 candidates told as 'the checker said X, and that was wrong', and the Dec 7 update line under the 2026-11-28 entry. No earlier entry changed. npm run build passes and the Prompt Log page data includes the new entries",
+   "status": "done",
+   "attempts": 3,
+   "notes": "Dec 8 14:13 round: verified by the orchestrator (check_ai_checks_1207.py 0 problems, 228 lines added and 0 deleted, new entries in app/dist). Done. DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. Interrupted by the usage limit at 21:07 Dec 7, not running. Its edits are uncommitted in the working tree and its progress file is in reviews/fix/. Resume: verify the work against done_when and the usual checks, finish what is missing, do not redo finished work. Dec 7 19:10: resume from progress file (cut off by the usage limit at 15:11). Added Dec 7. Orchestrator does this itself."
+  },
+  {
+   "id": "DEPLOY-1207",
+   "title": "Redeploy the live site after the Dec 7 decision fixes",
+   "wave": "6",
+   "kind": "main",
+   "agent": "main",
+   "model": "opus",
+   "depends_on": [
+    "F-20261207-1",
+    "F-20261207-2",
+    "F-20261207-3",
+    "F-20261207-4",
+    "F-20261207-5",
+    "F-20261207-6",
+    "F-20261207-7"
+   ],
+   "not_before": null,
+   "workflow_ref": "inbox/processed/overnight-2026-12-07.md item 6",
+   "done_when": "vercel deploy --prod --yes succeeded from the repo root, https://ec391-senegal-app.vercel.app answers, and the deployed build includes the Dec 7 fixes (check one changed string from s4 or s9)",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Dec 7. Cayden asked for this in the overnight note. If the Vercel CLI asks for a login, set needs_human and tell Cayden."
+  },
+  {
+   "id": "T6.3-pre-1",
+   "title": "Provisional recheck: number verifier",
+   "wave": "6",
+   "kind": "agent",
+   "agent": "number-verifier",
+   "model": "opus",
+   "depends_on": [
+    "DEPLOY-1207"
+   ],
+   "not_before": null,
+   "workflow_ref": "WORKFLOW.md T5.1",
+   "done_when": "reviews/wave6/T6.3-pre-1.md lists every mismatch, or none",
+   "status": "skipped",
+   "attempts": 0,
+   "notes": "DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. Skipped to save time: T6.3 is the one final recheck, and P3-BUILD and T7 run directly. Added Dec 7 (overnight note item 3). PROVISIONAL full recheck of the current site, called T6.3-pre. Checkers get NO build history: give only the task text from WORKFLOW.md (the matching T5 task) and where the site is (repo root, content/, charts/, app/, and https://ec391-senegal-app.vercel.app). Write only under reviews/. Run only alongside the other two checkers, never with builders. Pending-clearance tags are expected until Tue Dec 8 and are not a defect. Report to reviews/wave6/<task id>.md."
+  },
+  {
+   "id": "T6.3-pre-2",
+   "title": "Provisional recheck: claim checker",
+   "wave": "6",
+   "kind": "agent",
+   "agent": "claim-checker",
+   "model": "fable",
+   "depends_on": [
+    "DEPLOY-1207"
+   ],
+   "not_before": null,
+   "workflow_ref": "WORKFLOW.md T5.2",
+   "done_when": "reviews/wave6/T6.3-pre-2.md lists every failed claim, or none",
+   "status": "skipped",
+   "attempts": 0,
+   "notes": "DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. Skipped to save time: T6.3 is the one final recheck, and P3-BUILD and T7 run directly. Added Dec 7 (overnight note item 3). PROVISIONAL full recheck of the current site, called T6.3-pre. Checkers get NO build history: give only the task text from WORKFLOW.md (the matching T5 task) and where the site is (repo root, content/, charts/, app/, and https://ec391-senegal-app.vercel.app). Write only under reviews/. Run only alongside the other two checkers, never with builders. Pending-clearance tags are expected until Tue Dec 8 and are not a defect. Report to reviews/wave6/<task id>.md."
+  },
+  {
+   "id": "T6.3-pre-3",
+   "title": "Provisional recheck: Ramondo grader",
+   "wave": "6",
+   "kind": "agent",
+   "agent": "ramondo-grader",
+   "model": "fable",
+   "depends_on": [
+    "DEPLOY-1207"
+   ],
+   "not_before": null,
+   "workflow_ref": "WORKFLOW.md T5.3",
+   "done_when": "reviews/wave6/T6.3-pre-3.md gives a grade and the top fixes",
+   "status": "skipped",
+   "attempts": 0,
+   "notes": "DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. Skipped to save time: T6.3 is the one final recheck, and P3-BUILD and T7 run directly. Added Dec 7 (overnight note item 3). PROVISIONAL full recheck of the current site, called T6.3-pre. Checkers get NO build history: give only the task text from WORKFLOW.md (the matching T5 task) and where the site is (repo root, content/, charts/, app/, and https://ec391-senegal-app.vercel.app). Write only under reviews/. Run only alongside the other two checkers, never with builders. Pending-clearance tags are expected until Tue Dec 8 and are not a defect. Report to reviews/wave6/<task id>.md."
+  },
+  {
+   "id": "T6.3-pre-fix",
+   "title": "Provisional recheck: turn findings into fix tasks",
+   "wave": "6",
+   "kind": "main",
+   "agent": "main",
+   "model": "opus",
+   "depends_on": [
+    "T6.3-pre-1",
+    "T6.3-pre-2",
+    "T6.3-pre-3"
+   ],
+   "not_before": null,
+   "workflow_ref": "inbox/processed/overnight-2026-12-07.md item 3; ORCHESTRATOR.md T5.4 rules",
+   "done_when": "Every mismatch, failed claim and grader fix from T6.3-pre-1 to -3 is a fix task (F-YYYYMMDD-n) or is explained in the run log. A redeploy task (main) is added that depends on those fixes, and P3-DRAFT depends on it",
+   "status": "skipped",
+   "attempts": 0,
+   "notes": "DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. Skipped to save time: T6.3 is the one final recheck, and P3-BUILD and T7 run directly. Added Dec 7. One pass only: Tuesday's T6.3 is the real recheck. Copy checker AI-check candidates into reviews/ai-checks/T6.3-pre-n.md."
+  },
+  {
+   "id": "P3-DRAFT",
+   "title": "Draft Packet 3 (final sign-off), marked DRAFT",
+   "wave": "6",
+   "kind": "agent",
+   "agent": "packet-builder",
+   "model": "opus",
+   "depends_on": [
+    "T6.3-pre-fix"
+   ],
+   "not_before": null,
+   "workflow_ref": "WORKFLOW.md Phase 6 P3; inbox/processed/overnight-2026-12-07.md item 5",
+   "done_when": "approvals/Packet-3 message and PDF exist, both marked DRAFT, reply-by Thu Dec 10 12pm ET, built from tonight's state. Nothing sent",
+   "status": "skipped",
+   "attempts": 0,
+   "notes": "DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. Skipped to save time: T6.3 is the one final recheck, and P3-BUILD and T7 run directly. Added Dec 7. Draft only: P3-BUILD rebuilds it after T6.3 on Tue Dec 8. Never send anything. Keep a progress file at reviews/wave6/P3-DRAFT.md. If it already exists, resume from it."
+  },
+  {
+   "id": "T7-DRAFT",
+   "title": "Draft the submission bundle, marked DRAFT",
+   "wave": "7",
+   "kind": "main",
+   "agent": "main",
+   "model": "opus",
+   "depends_on": [
+    "P3-DRAFT"
+   ],
+   "not_before": null,
+   "workflow_ref": "WORKFLOW.md T7; inbox/processed/overnight-2026-12-07.md item 5",
+   "done_when": "submission/ holds a DRAFT bundle from tonight's state with a checklist of every RUBRIC-CHECKLIST row. No freeze, no v1.0 tag, no upload",
+   "status": "skipped",
+   "attempts": 0,
+   "notes": "DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. Skipped to save time: T6.3 is the one final recheck, and P3-BUILD and T7 run directly. Added Dec 7. Draft only: T7 rebuilds it Thu Dec 10 after the freeze."
   }
  ]
 }

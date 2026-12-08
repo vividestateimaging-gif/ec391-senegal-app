@@ -50,7 +50,7 @@ SOURCE_SHORT = {
     "BCEAO-CFA": "BCEAO history of the CFA franc",
     "BCEAO-BDP24": "BCEAO balance of payments report",
     "BCEAO-RPM2409": "BCEAO monetary policy report",
-    "BCEAO-RPM2603": "BCEAO monetary policy report",
+    "BCEAO-RPM2603": "BCEAO monetary policy report of March 2026",
     "ANSD-BMSCE2605": "ANSD monthly trade bulletin",
     "WB-CPF20": "World Bank Country Partnership Framework",
     "WB-SAL80": "World Bank news release",
@@ -70,6 +70,11 @@ SOURCE_SHORT = {
     "WTO-MEM": "WTO member page",
     "WDI": "World Bank WDI",
 }
+
+# A paragraph and PDF page that the profile data script checked on the page itself, printed at the end of a source's
+# name in t16_timeline_events.csv (its PINPOINTS). The Sources cell of that event repeats it after the short name.
+# Since Cayden's decision 3 of Dec 1 (DF3, reversing Gate 3's G3.1) E12 cites BCEAO's March 2026 report this way.
+PINPOINT = re.compile(r" \((paragraph \d+, PDF page \d+)\)$")
 
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
@@ -304,8 +309,8 @@ def chart_timeline(lr: pd.DataFrame, ev: pd.DataFrame, tf: dict, phases: list[di
         f"{tf['low_year']}, {fmt(abs(tf['pc_low_vs_first_pct']), 0)}% below {tf['first_year']}. Income first passed "
         f"the {tf['first_year']} level again in {tf['back_above_first_year']}, fell back below it in {dips_text}, and "
         f"has stayed above it since {tf['above_for_good_from']}. Event markers: {len(events)} dated events "
-        f"({n_core} core, {n_opt} optional) from t16_timeline_events.csv, each backed by a quote that the profile "
-        f"data script (scripts/t16_profile_data.py) checked against the saved source file. The table "
+        f"({n_core} core, {n_opt} optional) from the timeline of our country profile research brief, each backed "
+        f"by a quote that our profile data script checked against the saved source file. The table "
         f"s1-timeline-events lists them with their sources. "
         f"The {tf['last_year']} value comes from the WDI release of {wdi_date} and may be revised."
     )
@@ -334,16 +339,23 @@ def chart_timeline(lr: pd.DataFrame, ev: pd.DataFrame, tf: dict, phases: list[di
 def chart_events_table(lr: pd.DataFrame, ev: pd.DataFrame, tf: dict, phases: list[dict]) -> None:
     pc = lr["gdp_pc_const2015_usd"]
     rows, sources = [], []
+    pinned = 0
     for _, row in ev.iterrows():
         y = int(row["year"])
         codes = [c.strip() for c in str(row["source_codes"]).split("|")]
+        names = [n.strip() for n in str(row["source_names"]).split("|")]
         missing = [c for c in codes if c not in SOURCE_SHORT]
         if missing:
             raise KeyError(f"add a short name for source codes {missing}")
+        if len(names) != len(codes):
+            raise ValueError(f"event {row['event_id']}: {len(codes)} source codes but {len(names)} source names")
         short = []
-        for c in codes:
-            if SOURCE_SHORT[c] not in short:
-                short.append(SOURCE_SHORT[c])
+        for c, n in zip(codes, names):
+            pin = PINPOINT.search(n)
+            label = SOURCE_SHORT[c] + (f" ({pin.group(1)})" if pin else "")
+            if label not in short:
+                short.append(label)
+            pinned += bool(pin)
         sources += event_sources(row)
         rows.append([
             date_text(row["date"], row["date_precision"]),
@@ -368,13 +380,15 @@ def chart_events_table(lr: pd.DataFrame, ev: pd.DataFrame, tf: dict, phases: lis
         f"It climbed back above the {tf['first_year']} level for good in {tf['above_for_good_from']}, "
         f"{gap_years} years before first oil, so the recovery did not come from oil."
     )
+    pin_sentence = (" A paragraph and PDF page after a source's name show where its quote sits, and the script "
+                    "checked the quote on that page." if pinned else "")
     note = (
-        f"{len(rows)} dated events from t16_timeline_events.csv, the timeline file of our profile research "
-        f"(research/profile-brief.md). Each one is backed by quotes that the profile data script "
-        f"(scripts/t16_profile_data.py) checked against the saved source file. Real GDP per person is WDI "
-        f"NY.GDP.PCAP.KD in constant 2015 US dollars for the event's year. 'vs {tf['first_year']}' = income that "
-        f"year divided by the {tf['first_year']} level, minus one. Phases follow research/profile-brief.md, "
-        f"section 6. Full source titles, links and download dates are listed under the chart."
+        f"{len(rows)} dated events from the timeline of our country profile research brief. Each one is backed "
+        f"by quotes that our profile data script checked against the saved source file.{pin_sentence} Real GDP "
+        f"per person is WDI NY.GDP.PCAP.KD in constant 2015 US dollars for the event's year. "
+        f"'vs {tf['first_year']}' = income that year divided by the {tf['first_year']} level, minus one. Phases "
+        f"follow section 6 of the research brief. Full source titles, links and download dates are listed under "
+        f"the chart."
     )
     columns = ["Date", "Event", "What happened", "Phase",
                "Real GDP per person that year (constant 2015 US$)",
@@ -430,7 +444,8 @@ def chart_phases(phases: list[dict], tf: dict) -> None:
         f"the phase (phase 1 starts from {phases[0]['start']}), so the three growth columns fit together: "
         "(1 + GDP growth) = (1 + population growth) x (1 + per-person growth). Real GDP is WDI real GDP per person "
         "(NY.GDP.PCAP.KD, constant 2015 US$) times population (SP.POP.TOTL). Phase years and names follow "
-        "research/profile-brief.md, section 6, and each phase opens on the dated events in s1-timeline-events. "
+        "section 6 of our country profile research brief, and each phase opens on the dated events in "
+        "s1-timeline-events. "
         f"Phase 5 covers only {phases[-1]['years']} years of data."
     )
     columns = ["Phase", "Years", "The break that opens it",
@@ -567,8 +582,8 @@ def peer_facts_and_chart(lr: pd.DataFrame) -> dict:
         f"Bank aggregate ({agg}). Default view: {default_names} and the aggregate. The switcher "
         f"adds the other WAEMU and ECOWAS members. Series start later where WDI has no earlier data: "
         + ", ".join(late) + f". Of the {len(full) - 1} other West African economies with data back to {y0}, "
-        f"{len(beat_sen)} gained more than Senegal by {y1}. Senegal's values match a second, separate WDI "
-        f"download (t16_sen_longrun_wdi.csv) exactly."
+        f"{len(beat_sen)} gained more than Senegal by {y1}. Senegal's values match exactly a second, separate "
+        f"WDI download made for our country profile research."
     )
     write_chart({
         "id": "s1-income-peers",

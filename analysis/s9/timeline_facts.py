@@ -155,6 +155,41 @@ FACTS = [
      "data/raw/worldbank/docs/WB_MPO_Senegal_April2026.pdf", 2,
      "Real GDP growth is forecasted to slow to 2.2 percent in 2026",
      "World Bank Macro Poverty Outlook, Senegal, April 2026"),
+    # BCEAO's March 2026 monetary policy report on 2025 (Cayden's decision 3, which reverses the Gate 3 deletion): paragraph
+    # 112 on PDF page 44 lists the start of LNG shipments from Senegal among the reasons the WAEMU current account improved
+    # in 2025. A checker had said the report held no such statement. It does, and this row checks it on every run.
+    ("lng_shipments_2025_bceao", "2025", "BCEAO's March 2026 monetary policy report records the start of LNG shipments from Senegal in 2025", "", "",
+     "data/raw/bceao/T1.6/bceao_rpm_2026_03.pdf", 44,
+     "le démarrage des expéditions de gaz naturel liquéfié au Sénégal",
+     "BCEAO, Rapport sur la politique monetaire dans l'UMOA, March 2026, paragraph 112 (PDF page 44)"),
+    # Ghana as the Dutch disease comparison (Cayden's decision 6). Ghana's oil start comes from saved World Bank files, never
+    # from memory: a project document written in November 2010 expected first oil in late 2010, and the February 2018 Ghana
+    # Economic Update calls 2011 the year Ghana started oil production in commercial quantities. ghana.py checks that year
+    # against the data (World Bank WDI oil rents and BACI fuel exports both jump in 2011) before using it.
+    ("ghana_first_oil_plan_2010", "2010-11", "World Bank project document expected Ghana's Jubilee field to start producing in late 2010", "", "",
+     "data/raw/worldbank/docs/WB_PID_Ghana_Gas_Oil_Capacity.pdf", 2,
+     "The first phase of development will produce 120,000 barrels per day of oil, starting in late 2010",
+     "World Bank, Project Information Document 58200, Ghana Gas and Oil Capacity Building Project (Nov 2010), PDF page 2"),
+    ("ghana_oil_start_2011", "2011", "Ghana started oil production in commercial quantities, its first full year of oil (World Bank)", "", "",
+     "data/raw/worldbank/docs/WB_Ghana_Economic_Update_3_2018.pdf", 13,
+     "in 2011, the same year in which Ghana started oil production in commercial quantities",
+     "World Bank, 3rd Ghana Economic Update (Feb 2018), PDF page 13"),
+    ("ghana_dutch_disease_wb_2018", "2018-02", "World Bank saw an early sign of Dutch disease in Ghana after 2011, which it could not separate from the fall in public spending on agriculture", "", "",
+     "data/raw/worldbank/docs/WB_Ghana_Economic_Update_3_2018.pdf", 18,
+     "This could be an early sign of Dutch Disease in the economy. However, this could have also been exacerbated by the sharp decline in public spending on the agriculture sector since 2011",
+     "World Bank, 3rd Ghana Economic Update (Feb 2018), PDF page 18"),
+    ("ghana_flexible_rate_wb_2018", "2018-02", "World Bank: Ghana has a flexible exchange rate regime, and the cedi fell against the US dollar by 34% in 2014 and 16% in 2015", "", "",
+     "data/raw/worldbank/docs/WB_Ghana_Economic_Update_3_2018.pdf", 26,
+     "two large depreciations against the U.S. dollar (34 percent in 2014 and 16 percent in 2015). Pressure on Ghana's flexible exchange rate regime has persisted over the years",
+     "World Bank, 3rd Ghana Economic Update (Feb 2018), PDF page 26"),
+    ("ghana_resource_curse_wb_2024", "2024-06", "World Bank, writing on Senegal days before first oil, cites Ghana's fiscal challenges from premature spending and borrowing based on expected oil revenues", "", "",
+     "data/raw/worldbank/T1.6/wb_seu_2024_06.pdf", 21,
+     "countries like Ghana have experienced fiscal challenges, including budget mismanagement and increased debt due to premature spending and borrowing based on expected oil revenues",
+     "World Bank, Senegal Economic Update (June 2024), PDF page 21"),
+    ("cedi_2024_bceao", "2024", "BCEAO: the CFA franc rose 27.9% against the Ghanaian cedi over 2024", "27.9", "percent",
+     "data/raw/bceao/t18_BCEAO_BdP_PEG_Senegal_2024.pdf", 20,
+     "le FCFA s'est apprécié face au naira nigérian (+140,7 %), au cedi ghanéen (+27,9 %)",
+     "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (PDF page 20)"),
 ]
 
 
@@ -244,8 +279,10 @@ def append_manifest(n_rows: int) -> None:
               "(local)", RETRIEVED, str(n_rows),
               "T2.9. Dated facts for the case study timeline (discoveries, owners and partners, laws, IMF program, first oil, audit, "
               "debt revision, crude export destinations by volume, World Bank outlook), each with a quote that the script checks "
-              "against the saved raw file before writing.",
-              "T2.9"]
+              "against the saved raw file before writing. F-20261207-1 added BCEAO's March 2026 statement on the first LNG shipments "
+              "(para. 112, PDF p.44) and the Ghana comparison rows (World Bank 2010 project document, 2018 Ghana Economic Update, "
+              "June 2024 Senegal update, BCEAO 2024 on the cedi).",
+              "T2.9;F-20261207-1"]
     line = ",".join('"' + f.replace('"', '""') + '"' if ("," in f or '"' in f) else f for f in fields)
     mpath = c.ROOT / "data" / "MANIFEST.csv"
     raw = mpath.read_bytes()

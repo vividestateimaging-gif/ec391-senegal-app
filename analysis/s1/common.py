@@ -264,6 +264,28 @@ def _walk_ids(obj, where: str, rubric: bool = False) -> None:
             _walk_ids(v, f"{where}[{i}]", rubric)
 
 
+# Cayden's decision 10 of Dec 1 (DF10, plain words everywhere): no file path in reader-facing chart text either. A
+# path is a repo folder followed by "/" or a file name with a data, code or document extension. The script field and
+# the url and retrieved fields of sources keep theirs, and pending_clearance is skipped as in _walk_ids.
+FILE_PATH = re.compile(r"(?<![\w.:/-])(?:config|data|analysis|scripts|charts|content|reviews|research|app)/"
+                       r"|\b[\w-]+\.(?:csv|json|parquet|py|md|pdf|xlsx?|zip|txt|html?|doc)\b")
+PATH_KEYS_SKIPPED = {"script", "url", "retrieved", "pending_clearance"}
+
+
+def _walk_paths(obj, where: str) -> None:
+    if isinstance(obj, str):
+        hits = sorted({m.group(0) for m in FILE_PATH.finditer(obj)})
+        if hits:
+            raise ValueError(f"{where}: chart text names files {hits}, say it in plain words (decision 10 of Dec 1)")
+    elif isinstance(obj, dict):
+        for k, v in obj.items():
+            if k not in PATH_KEYS_SKIPPED:
+                _walk_paths(v, f"{where}.{k}")
+    elif isinstance(obj, (list, tuple)):
+        for i, v in enumerate(obj):
+            _walk_paths(v, f"{where}[{i}]")
+
+
 def _walk_text(obj, where: str) -> None:
     if isinstance(obj, str):
         check_site_text(obj, where)
@@ -345,6 +367,7 @@ def write_chart(chart: dict) -> pathlib.Path:
     if "events" in chart:
         _walk_text(chart["events"], f"{chart['id']}.events")
     _walk_ids(chart, chart["id"])
+    _walk_paths(chart, chart["id"])
     path = CHARTS / f"{chart['id']}.json"
     CHARTS.mkdir(exist_ok=True)
     with open(path, "w", encoding="utf-8") as fh:

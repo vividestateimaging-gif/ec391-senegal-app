@@ -473,8 +473,8 @@ def main() -> dict:
         "units": "percent of goods exports",
         "data": {"series": bloc_series},
         "sources": [src_baci, src_reg],
-        "note": base_note + ("WAEMU = the seven other members of the West African Economic and Monetary Union (config/peers.json, "
-                             "BCEAO). ECOWAS uses membership as of the data years, so Burkina Faso, Mali and Niger count as "
+        "note": base_note + ("WAEMU = the seven other members of the West African Economic and Monetary Union (membership list "
+                             "from the BCEAO). ECOWAS uses membership as of the data years, so Burkina Faso, Mali and Niger count as "
                              "ECOWAS members through 2024 (they left on 29 January 2025, after the last BACI year). Sub-Saharan "
                              "Africa follows the World Bank region list."),
         "takeaway": (f"In {latest}, {c.fmt(bxl[bloc_order[0]])}% of Senegal's goods exports went to WAEMU partners and "

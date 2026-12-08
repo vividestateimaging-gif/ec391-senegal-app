@@ -16,7 +16,7 @@
       [
         "Senegal",
         1,
-        "HS 67 Feathers, artificial flowers, hair articles",
+        "HS 67 Hairpieces, feathers, artificial flowers",
         31.53,
         1.2
       ],
@@ -167,7 +167,7 @@
       "retrieved": "2026-11-07"
     }
   ],
-  "note": "Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. Same Problem Set 1 method applied to each country in 2023, the latest complete BACI year. A very high RCA on a small share means a niche product, so read the two columns together.",
+  "note": "Balassa RCA = (country exports of product k / country total exports) divided by (world exports of k / world total exports). RCA above 1 means revealed comparative advantage. Same Problem Set 1 method applied to each country in 2023, the latest complete BACI year. A very high RCA on a small share means a niche product, so read the two columns together. Hairpieces is our plain word for HS 67, officially 'Prepared feathers and down and articles made of feathers or of down, artificial flowers, articles of human hair'. In Senegal's 2023 exports, 99% of the chapter is heading 6704, officially 'Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair or of textile materials, articles of human hair not elsewhere specified or included', 98% of the heading is line 670419, of synthetic textile materials, and 0.1% of it is articles of human hair (line 670420).",
   "takeaway": "Senegal's top five in 2023 span 5 broad groups (Agriculture and food, Chemicals, Fish, Fuels and mining, Manufacturing), a wider base than its peers: Côte d'Ivoire tops out in HS 18 Cocoa (RCA 109), Ghana tops out in HS 18 Cocoa (RCA 28), Mali tops out in HS 71 Gold, precious stones (RCA 21).",
   "rubric_rows": [
     "4.1"

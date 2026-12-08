@@ -324,8 +324,8 @@ def main() -> dict:
     fm_last = facts["export_shares_detail"][last_y]
     base_note = (f"CEPII BACI HS02 V202601, Senegal's flows reconciled from both partners' reports, FOB. Series start in "
                  f"{c.START_YEAR} because 2002 is incomplete for Senegal. {latest} is the least complete BACI year "
-                 "(world exports 7% below WDI), so its shares can move when CEPII revises. Groups follow "
-                 "config/product_groups.csv: Agriculture and food (HS 01-24 except 03), Fish (03), Fuels and mining "
+                 "(world exports 7% below WDI), so its shares can move when CEPII revises. Groups are this site's "
+                 "HS sector groups, built from WITS product metadata: Agriculture and food (HS 01-24 except 03), Fish (03), Fuels and mining "
                  "(25-27 and 71, gold counted as a primary commodity as in UNCTAD), Chemicals (28-38), Manufacturing "
                  "(39-96 except 71), Other (97). ")
 
@@ -482,8 +482,8 @@ def main() -> dict:
         "peer_switcher": True,
         "data": {"series": manuf_series},
         "sources": [src_baci, src_unctad, src_wits],
-        "note": (f"Manufactures = HS chapters {c.hs2_ranges(manuf_ch)}, the chapters that config/product_groups.csv (column "
-                 f"commodity_or_manufacture) maps to UNCTAD's '{unctad_manuf}' at the HS2 chapter level. Primary commodities = the other "
+        "note": (f"Manufactures = HS chapters {c.hs2_ranges(manuf_ch)}, the chapters that this site's product grouping maps to "
+                 f"UNCTAD's '{unctad_manuf}' at the HS2 chapter level. Primary commodities = the other "
                  f"chapters, HS {c.hs2_ranges(prim_ch)}: food, fish, agricultural raw materials, fuels, ores and gold. The primary chapters "
                  f"numbered above HS {manuf_ch[0]} follow UNCTAD's groups: {inside_txt}.{example_txt} Exports only, BACI."
                  + "".join(

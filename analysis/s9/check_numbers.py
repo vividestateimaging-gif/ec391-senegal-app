@@ -211,7 +211,7 @@ def main() -> int:
     man = pd.read_csv(ROOT / "data" / "MANIFEST.csv", dtype=str, keep_default_na=False)
     urls = set(man["url"]) | set(rd("policy_national_bceao.csv")["source_url"]) | set(rd("policy_case_facts.csv")["source_url"].dropna())
     files = sorted(CHARTS.glob("s9-*.json"))
-    check("14 section 9 chart files", len(files) == 14, str(len(files)))
+    check("17 section 9 chart files (14 plus the three Ghana comparison charts)", len(files) == 17, str(len(files)))
     bad_text, bad_iso, bad_rows, bad_src, bad_script = [], [], [], [], []
     for p in files:
         ch = json.loads(p.read_text(encoding="utf-8"))
@@ -303,6 +303,49 @@ def main() -> int:
           all(s in dt and s in dn and s in tk for s in ("audit firm", "Court of Auditors")))
     check("no s9 text says 'the 2025 audit' or 'after an audit'",
           not any(s in dt + dn + tk for s in ("the 2025 audit", "after an audit", "audited")))
+
+    # 8c. The BCEAO March 2026 LNG statement (Cayden's decision 3): its row is in the timeline file with a checked quote, and the
+    # monthly ramp chart carries the paragraph and page so the page sentence can cite that chart.
+    tlq2 = tl.set_index("event_id")
+    # pdf_page is read as a float because other rows leave it blank, so compare it as a number, not as the string "44"
+    lng_row = tlq2.loc["lng_shipments_2025_bceao"] if "lng_shipments_2025_bceao" in tlq2.index else None
+    check("timeline file has BCEAO's March 2026 LNG shipment row with a checked quote on PDF page 44",
+          lng_row is not None and str(lng_row["check"]) == "quote present in raw file" and float(lng_row["pdf_page"]) == 44,
+          "no row" if lng_row is None else f"check={lng_row['check']!s}, pdf_page={lng_row['pdf_page']!s}")
+    ramp_text = json.dumps(chart("s9-monthly-ramp"), ensure_ascii=False)
+    check("s9-monthly-ramp names BCEAO's March 2026 report, paragraph 112, PDF page 44, and quotes it",
+          "paragraph 112" in ramp_text and "PDF page 44" in ramp_text and "expéditions de gaz naturel liquéfié" in ramp_text)
+    check("content/s9.md credits BCEAO's March 2026 report with the first LNG shipments, next to ANSD",
+          "March 2026" in page and "paragraph 112" in page and "ANSD" in page)
+
+    # 10. Ghana comparison (Cayden's decision 6), re-derived without common.py. Ghana's first full year of oil is the year the
+    # World Bank names (timeline row, quote checked) and the first year WDI oil rents exceed 1% of GDP, and the BACI fuel share
+    # in that year re-derives from the world HS2 table.
+    gh = facts("ghana")
+    check("Ghana's first full year of oil = the World Bank's year in the timeline file",
+          str(tlq2.loc["ghana_oil_start_2011", "date"]) == str(gh["gha_full"]) and str(tlq2.loc["ghana_oil_start_2011", "check"]) == "quote present in raw file")
+    rents = wdi[(wdi["indicator"] == "NY.GDP.PETR.RT.ZS") & (wdi["iso3"] == "GHA")].dropna(subset=["value"])
+    first_rents = int(rents[rents["value"].astype(float) > 1.0]["year"].min())
+    check("Ghana's first full year of oil = first year WDI oil rents exceed 1% of GDP", first_rents == gh["gha_full"], str(first_rents))
+    hs2 = pd.read_parquet(CLEAN / "trade_world_hs2.parquet", columns=["year", "exporter_iso3", "hs2", "export_value_kusd", "is_world_total"])
+    g11 = hs2[(hs2["exporter_iso3"] == "GHA") & (hs2["year"] == gh["gha_full"]) & (~hs2["is_world_total"].astype(bool))]
+    share11 = float(g11.loc[g11["hs2"] == "27", "export_value_kusd"].sum() / g11["export_value_kusd"].sum() * 100)
+    ghana_line = series("s9-ghana-oil-exports", "Ghana (BACI)")
+    check("s9-ghana-oil-exports: Ghana's fuel share at year 0 = BACI world table", close(ghana_line["y"][ghana_line["x"].index(0)], share11, 0.01), f"{share11:.2f}")
+    sen_line = next(s for s in chart("s9-ghana-oil-exports")["data"]["series"] if s["iso3"] == "SEN")
+    e25f = ct[(ct["flow"] == "export") & (ct["partner"] == "World") & (ct["year"] == 2025)].set_index("cmd_code")["value_usd"]
+    check("s9-ghana-oil-exports: Senegal's year 0 = chapter 27 share in Senegal's own 2025 report",
+          close(sen_line["y"][sen_line["x"].index(0)], e25f["27"] / e25f["TOTAL"] * 100, 0.01))
+    reer_g = next(s for s in chart("s9-ghana-real-rate")["data"]["series"] if s["iso3"] == "GHA" and "real" in s["name"])
+    check("s9-ghana-real-rate: Ghana's real rate = 100 at year 0 (rebased)", close(reer_g["y"][reer_g["x"].index(0)], 100.0, 0.001))
+    rev11 = float(imf[(imf["indicator"] == "GGRXG_GDP") & (imf["iso3"] == "GHA") & (imf["year"] == gh["gha_full"])]["value"].iloc[0])
+    tbl = chart("s9-ghana-before-after")["data"]
+    rev_row = next(r for r in tbl["rows"] if r[0].startswith("Government revenue"))
+    check("s9-ghana-before-after: Ghana's first-full-year revenue cell = IMF file", close(float(rev_row[2]), rev11, 0.05), f"{rev11}")
+    check("Ghana charts carry iso3 GHA and SEN series and rubric rows X2 and 9.2",
+          all({s["iso3"] for s in chart(cid)["data"]["series"]} == {"GHA", "SEN"} for cid in ("s9-ghana-oil-exports", "s9-ghana-real-rate"))
+          and all(set(chart(cid)["rubric_rows"]) == {"X2", "9.2"} for cid in ("s9-ghana-oil-exports", "s9-ghana-real-rate", "s9-ghana-before-after")))
+    check("takeaways.md and content/s9.md carry the Ghana comparison", "Ghana" in tk and "s9-ghana-before-after" in page and "s9-ghana-oil-exports" in page)
 
     # 9. Manifest: the new clean file row exists and CRLF endings survived the append
     raw = (ROOT / "data" / "MANIFEST.csv").read_bytes()

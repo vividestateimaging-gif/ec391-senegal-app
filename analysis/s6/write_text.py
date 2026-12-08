@@ -219,7 +219,8 @@ dq = [
     f"- Rank rule: in {re_['year']} it removes {re_['removed']} of the {re_['n_all']} economies with data "
     f"({re_['by_population']} for population, {re_['by_financial_centre']} more as named financial centres). The "
     f"financial centres are the {len(ex.FINANCIAL_CENTRES)} that UNCTAD names in WIR 2019 and WIR 2026, each checked on its "
-    f"page by analysis/s6/verify_exclusions.py. The United Kingdom, which UNCTAD calls a large market and a hub, stays in.",
+    f"page by a script that re-reads both reports (`analysis/s6/verify_exclusions.py`). The United Kingdom, which UNCTAD "
+    f"calls a large market and a hub, stays in.",
 ]
 # Sudan in the regional lines (UNCTAD's older code, mapped to SDN by the cleaner)
 dq += [f"- Sub-Saharan Africa: UNCTAD lists {c.nm(d['iso3'])} up to {d['years'][1]} as '{d['label']}'. The section counts "
@@ -268,7 +269,7 @@ for label, ans, ch in rows:
     lines.append(f"| {label} | {ans} | {ch} |")
 lines += ["", "## Ranks in this section (1 = highest relative to GDP, always of N)", ""] + rank_lines
 lines += ["", "## Data-quality notes (for the Methods page and the AI checks)", ""] + dq
-lines += ["", "## Class links (for the From class boxes, from config/class_links.json)", ""] + class_lines
+lines += ["", "## Class links (for the From class boxes, from our class links list, `config/class_links.json`)", ""] + class_lines
 text = "\n".join(lines) + "\n"
 for ln in lines:
     c.check_text(ln, "takeaways.md")

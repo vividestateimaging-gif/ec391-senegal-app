@@ -10,6 +10,7 @@ import csv
 import importlib.util
 import json
 import pathlib
+import re
 from typing import Iterable
 
 import pandas as pd
@@ -251,7 +252,7 @@ SHORT_NAMES = {
     "64": "Footwear",
     "65": "Headgear",
     "66": "Umbrellas",
-    "67": "Feathers, artificial flowers, hair articles",
+    "67": "Hairpieces, feathers, artificial flowers",  # DF8: hairpieces, checked against the data in hairpieces_sentence()
     "68": "Stone and cement articles",
     "69": "Ceramics",
     "70": "Glass",
@@ -282,6 +283,76 @@ SHORT_NAMES = {
     "96": "Misc. manufactured articles",
     "97": "Works of art",
 }
+
+
+# ----------------------------------------------------------------------------
+# Plain short names for HS 4 headings (Cayden's decisions DF8 and DF9, Dec 1 2026)
+# ----------------------------------------------------------------------------
+# The page and the chart labels use a short plain name for each heading in section 4's tables, and the official
+# HS 2002 name stays in the chart: in the column next to the label (the shift table has 29 headings, more than a
+# 1,500-character note can hold) and, for chapter 67 and heading 6704, spelled out in the note (hairpieces_sentence).
+# Every short name is checked word by word by check_plain_name() against the official heading name in
+# data/clean/hs_names.csv and the CEPII description of Senegal's largest six-digit line under the heading that year,
+# with hyphens and plurals normalised, so a name the data do not support stops the build (the lesson of fix
+# F-20261126-12, when a typed name said "human hair" for a heading that is 98% synthetic). No name is cut at a comma:
+# the rule this replaces cut the lead line's description at its first comma, which gave "False beards" for HS 6704,
+# "Metals" for gold (HS 7108) and "Oils" for crude oil (HS 2709). The one word in no source is "hairpieces", the
+# group's plain word for heading 6704 (DF8), whose official name lists wigs, false beards, eyebrows, eyelashes and
+# switches.
+HAIRPIECES_HS2 = "67"
+HAIRPIECES_HS4 = "6704"
+PLAIN_WORDS = {HAIRPIECES_HS2: {"hairpieces"}, HAIRPIECES_HS4: {"hairpieces"}}
+FUNCTION_WORDS = {"and", "or", "of", "the", "not", "other", "than", "in", "for", "with", "to"}
+HS4_SHORT_NAMES = {
+    "0302": "Fresh or chilled fish",
+    "0303": "Frozen fish",
+    "0304": "Fish fillets",
+    "0306": "Shrimps and other crustaceans",
+    "0307": "Molluscs",
+    "0402": "Concentrated milk and cream",
+    "0801": "Cashew nuts",
+    "1006": "Rice",
+    "1202": "Groundnuts",
+    "1508": "Groundnut oil",
+    "1604": "Prepared or preserved fish",
+    "1901": "Food preparations of flour",
+    "2104": "Soups and broths",
+    "2401": "Unmanufactured tobacco",
+    "2402": "Cigarettes",
+    "2403": "Smoking tobacco",
+    "2510": "Natural calcium phosphates",
+    "2523": "Cement",
+    "2614": "Titanium ores",
+    "2615": "Zirconium ores",
+    "2709": "Crude petroleum oils",
+    "2710": "Petroleum oils other than crude",
+    "2809": "Phosphoric acid",
+    "5506": "Synthetic staple fibres",
+    "6704": "Hairpieces",
+    "7108": "Gold",
+    "7204": "Ferrous waste and scrap",
+    "7214": "Hot-rolled steel bars and rods",
+    "7215": "Other steel bars and rods",
+    "8901": "Cargo ships and other vessels",
+}
+
+
+def name_tokens(text: str) -> set[str]:
+    """Lower-case words of a product name, hyphens removed ('Ground-nuts' and 'groundnuts' match), punctuation dropped."""
+    return {re.sub(r"[^a-z0-9]", "", w.lower().replace("-", "")) for w in re.split(r"[\s,:;/()]+", str(text or ""))} - {""}
+
+
+def check_plain_name(code: str, name: str, official: str, lead_description: str | None) -> None:
+    """Stop the build unless every word of `name` is in the official HS name or the lead line's description
+    (singular or plural), a function word, or a plain word decided for that code (PLAIN_WORDS)."""
+    pool = name_tokens(official) | name_tokens(lead_description or "")
+    allowed = FUNCTION_WORDS | PLAIN_WORDS.get(str(code), set())
+    bad = [w for w in name_tokens(name) if w not in allowed and not (w in pool or w + "s" in pool or w.rstrip("s") in pool)]
+    if bad:
+        raise ValueError(
+            f"HS {code}: the short name {name!r} uses {bad}, which is neither in the official name {official!r} "
+            f"nor in the lead line's description {lead_description!r}: fix HS4_SHORT_NAMES or SHORT_NAMES in analysis/s4/common.py"
+        )
 
 
 # ----------------------------------------------------------------------------
@@ -367,8 +438,99 @@ class HeadingNamer:
         return self._hs6_desc.get(str(hs6), "") if hs6 else ""
 
     def short_name(self, hs4: str) -> str:
+        """The official name shortened by section 3's rule (what the 'Official HS 2002 name' columns print)."""
         lead, _ = self.lead_line(hs4)
         return short_heading_name(self.full_name(hs4), self.hs6_description(lead) or None)
+
+    def plain_name(self, hs4: str) -> str:
+        """The plain short name for the page and the chart labels (HS4_SHORT_NAMES), checked against this year's data."""
+        name = HS4_SHORT_NAMES.get(str(hs4))
+        if name is None:
+            raise KeyError(f"HS {hs4} has no plain short name in HS4_SHORT_NAMES (analysis/s4/common.py): add one, it is checked against the data")
+        lead, _ = self.lead_line(hs4)
+        check_plain_name(str(hs4), name, self.full_name(hs4), self.hs6_description(lead))
+        return name
+
+    def line_share_of_heading(self, hs4: str, hs6: str) -> float:
+        """One six-digit line's share of the heading in Senegal's exports that year, in percent (0 if absent)."""
+        by6 = self._sen6.loc[self._sen6["hs4"] == str(hs4)].groupby("hs6")["value_kusd"].sum()
+        return 100 * float(by6.get(str(hs6), 0.0)) / float(by6.sum()) if len(by6) else 0.0
+
+    def heading_share_of_chapter(self, hs4: str) -> float:
+        """The heading's share of its chapter in Senegal's exports that year, in percent."""
+        chap = self._sen6.loc[self._sen6["hs2"] == str(hs4)[:2]]
+        return 100 * float(chap.loc[chap["hs4"] == str(hs4), "value_kusd"].sum()) / float(chap["value_kusd"].sum())
+
+    def largest_heading_of_chapter(self, hs2: str) -> str:
+        """The chapter's largest four-digit heading in Senegal's exports that year."""
+        by4 = self._sen6.loc[self._sen6["hs2"] == str(hs2)].groupby("hs4")["value_kusd"].sum()
+        if by4.empty:
+            raise ValueError(f"Senegal has no HS {hs2} exports in {self.year}")
+        return str(by4.idxmax())
+
+
+def chapter_official_name(hs2: str) -> str:
+    """The official HS 2002 chapter name from data/clean/hs_names.csv, its semicolons written as commas (site text
+    carries no semicolons)."""
+    names = hs_names()
+    row = names[(names["level"] == "2") & (names["code"] == str(hs2))]
+    if len(row) != 1:
+        raise KeyError(f"chapter {hs2} has {len(row)} rows in data/clean/hs_names.csv, expected one")
+    return str(row["name"].iloc[0]).strip().rstrip(".").replace("; ", ", ").replace(";", ",")
+
+
+HUMAN_HAIR_HS6 = "670420"  # the one six-digit line of heading 6704 that is of human hair (checked against its description)
+
+
+def hairpieces_sentence(year: int, level: str = "chapter") -> str:
+    """The note sentence behind the label "hairpieces" (DF8): the official names of chapter 67 and heading 6704 and
+    the shares in Senegal's exports that year that make hairpieces the honest plain word.
+
+    level "chapter" quotes both official names (for charts that print the chapter label), "heading" quotes the
+    heading's (for the HS 4 tables). Stops the build if the data no longer back the word: heading 6704 must be the
+    chapter's largest heading, its largest line must be of synthetic textile materials, and the chapter label in
+    SHORT_NAMES must pass check_plain_name against the official chapter name.
+    """
+    namer = HeadingNamer(year)
+    chapter_name = chapter_official_name(HAIRPIECES_HS2)
+    check_plain_name(HAIRPIECES_HS2, SHORT_NAMES[HAIRPIECES_HS2], chapter_name, None)
+    if namer.largest_heading_of_chapter(HAIRPIECES_HS2) != HAIRPIECES_HS4:
+        raise ValueError(f"heading {HAIRPIECES_HS4} is no longer chapter {HAIRPIECES_HS2}'s largest heading in {year}: reword the hairpieces notes")
+    heading_name = namer.full_name(HAIRPIECES_HS4).strip().rstrip(".").replace("; ", ", ").replace(";", ",")
+    lead6, line_share = namer.lead_line(HAIRPIECES_HS4)
+    desc = namer.hs6_description(lead6)
+    if "synthetic" not in desc.lower() or ":" not in desc:
+        raise ValueError(f"line {lead6} ({desc!r}) is not described as synthetic: reword the hairpieces notes")
+    material = desc.split(":")[-1].strip()  # "of synthetic textile materials"
+    human_desc = namer.hs6_description(HUMAN_HAIR_HS6).lower()
+    if "human hair" not in human_desc:
+        raise ValueError(f"line {HUMAN_HAIR_HS6} is not the human hair line ({human_desc!r})")
+    human_share = namer.line_share_of_heading(HAIRPIECES_HS4, HUMAN_HAIR_HS6)
+    heading_share = namer.heading_share_of_chapter(HAIRPIECES_HS4)
+    lines_txt = (
+        f"{line_share:.0f}% of the heading is line {lead6}, {material}, and {human_share:.1f}% of it is articles of human hair "
+        f"(line {HUMAN_HAIR_HS6})."
+    )
+    if level == "heading":
+        return (
+            f"Hairpieces is our plain word for heading {HAIRPIECES_HS4}, officially '{heading_name}'. "
+            f"In Senegal's {year} exports, {lines_txt}"
+        )
+    return (
+        f"Hairpieces is our plain word for HS {HAIRPIECES_HS2}, officially '{chapter_name}'. In Senegal's {year} exports, "
+        f"{heading_share:.0f}% of the chapter is heading {HAIRPIECES_HS4}, officially '{heading_name}', {lines_txt}"
+    )
+
+
+def plain_label_notes(labels: Iterable[str], year: int) -> str:
+    """The note text owed by plain labels (DF8): the hairpieces sentence, with a leading space, when a chapter 67 or
+    heading 6704 label is among `labels`, else an empty string. Heading labels get the heading-level sentence."""
+    labels = [str(x) for x in labels]
+    if any(x.startswith(f"HS {HAIRPIECES_HS4} ") for x in labels):
+        return " " + hairpieces_sentence(year, level="heading")
+    if any(x.startswith(f"HS {HAIRPIECES_HS2} ") for x in labels):
+        return " " + hairpieces_sentence(year, level="chapter")
+    return ""
 
 
 NUM_WORDS = {0: "none", 1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten"}
@@ -438,7 +600,7 @@ def src_baci_page() -> dict:
 def src_wits_groups() -> dict:
     return source_from_manifest(
         "data/raw/wits/T1.2_wits_ProductMetadataforSector.xlsx",
-        "WITS product metadata (HS sector groups), used for config/product_groups.csv",
+        "WITS product metadata (HS sector groups), the basis of our broad product groups",
     )
 
 

@@ -46,7 +46,7 @@ Rendered by `analysis/s2/write_text.py` from `analysis/s2/facts/*.json` and `cha
 - GDP level ranks use 2024, because many economies have no 2025 figure yet (10 economies lack 2025 GDP per person at PPP, 9 of them richer than Senegal).
 - Governance indices have no World Bank Sub-Saharan aggregate, so every regional average for WGI, CPI, LPI and B-READY is an unweighted mean of the Sub-Saharan economies covered, our calculation.
 
-## Class links (for the From class boxes, from config/class_links.json)
+## Class links (for the From class boxes, from our class links list, `config/class_links.json`)
 
 - Measuring institutions: governance indicators and Doing Business (2026-11-10): Class measured institutional quality with the World Bank's governance indicators and Doing Business. We rank Senegal on all six indicators and keep Doing Business, now discontinued, as old context.
 - Contract enforcement as a source of comparative advantage (Nunn) (2026-11-10): Nunn found countries whose courts enforce contracts well export relatively more of goods that need custom-made inputs. We report Senegal's Rule of Law rank, the indicator that covers contract enforcement. Reading: Nunn (2007), Relationship-specificity, incomplete contracts, and the pattern of trade, Quarterly Journal of Economics, through Section IV.B.

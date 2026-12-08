@@ -3,7 +3,8 @@
 Inputs: data/clean/policy_agreements.csv (DESTA v2.3 with WTO RTA cross-reference), policy_blocs.csv and
 policy_case_facts.csv (bloc facts with verbatim quotes), policy_bits.csv (UNCTAD IIA Navigator, for treaty
 dates), policy_tariffs.csv (who applies the common tariff), config/peers.json, analysis/s7/facts/brief.json,
-analysis/s7/facts/tpr.json (the WAEMU origin rule, read from the saved WTO PDFs by tpr_facts.py).
+analysis/s7/facts/tpr.json (the WAEMU origin rule, read from the saved WTO PDFs by tpr_facts.py),
+analysis/s7/facts/chrono.json (WAEMU's customs union row of the saved BCEAO chronology, read by chrono_facts.py).
 Charts: s7-agreements, s7-integration-stages, s7-bloc-members. Facts: analysis/s7/facts/agreements.json
 Official-text facts (AU, AfCFTA Secretariat, ECOWAS, USTR) go through c.official() (G1.9).
 Run: .venv/bin/python analysis/s7/agreements.py   (after brief_facts.py and tariffs.py)
@@ -25,6 +26,7 @@ BS = BRIEF["sources"]
 TAR = c.read_facts("tariffs")
 TPR = c.read_facts("tpr")
 TF = TPR["facts"]
+CHR = c.read_facts("chrono")["waemu_customs_union"]
 PEERS_CFG = c.peers_config()
 
 ag = c.load("policy_agreements.csv", dtype={"desta_number": str, "base_treaty": str})
@@ -358,9 +360,10 @@ treaty_year = c.iso_date(str(pd.Timestamp(ORIGIN_TREATY["values"]["treaty_signed
 origin_para = f"para {ORIGIN_2017['para']}"
 # WAEMU's customs union date is credited to the WTO RTA database (Gate 3 fixes, reviews/verify-report.md F3): its entry
 # into force for RTA 97, which the WTO records as a customs union, read from the WTO columns of policy_agreements.csv so
-# the value comes from the source the note names. The BCEAO chronology gives the same date, in its 2000 row (PDF page 86,
-# printed page 83, checked in reviews/fix/F-20261129-9.md), and so do the clean fact row and config/peers.json. The
-# chronology's 1996 row gives the start first planned, 1 January 1998. Stop if any of the three dates differs.
+# the value comes from the source the note names. The BCEAO chronology gives the same date, in its 2000 row (checked by
+# hand in reviews/fix/F-20261129-9.md, and since 7 Dec 2026 read by chrono_facts.py, so the chart credits it too), and
+# so do the clean fact row and config/peers.json. The chronology's 1996 row gives the start first planned,
+# 1 January 1998. Stop if any of the dates differs.
 _waemu_rta = ag[ag["desta_number"] == "688"]
 assert len(_waemu_rta) == 1 and (_waemu_rta.iloc[0]["wto_rta_id"], _waemu_rta.iloc[0]["wto_type"]) == (97, "CU"), \
     f"WAEMU is not RTA 97, a customs union, in policy_agreements.csv: {_waemu_rta[['wto_rta_id', 'wto_type']].values.tolist()}"
@@ -369,6 +372,13 @@ assert cu_iso == cf.loc["waemu_customs_union", "date_or_period"] == bf["WAEMU"][
     (f"WAEMU customs union date: WTO RTA database {cu_iso}, clean fact row (BCEAO chronology) "
      f"{cf.loc['waemu_customs_union', 'date_or_period']}, config/peers.json {bf['WAEMU']['customs_union_in_force']}")
 cu_date = c.iso_date(cu_iso)
+# Second source for the date (Cayden's decision of 1 Dec 2026, which widens the Gate 3 credit to the WTO): the BCEAO
+# chronology, read from the saved PDF by chrono_facts.py, which takes the year from the table row the entry sits in.
+# It must give the WTO's date, and the BCEAO chronology the chart lists must be the file chrono_facts.py read.
+assert CHR["date"] == cu_iso, \
+    f"BCEAO chronology {CHR['date']} (PDF page {CHR['pdf_page']}) differs from the WTO RTA database {cu_iso}"
+assert (CHR["source"]["url"], CHR["source"]["retrieved"]) == (SRC_CHRONO["url"], SRC_CHRONO["retrieved"]), \
+    f"chrono_facts.py read {CHR['source']}, the chart cites {SRC_CHRONO}"
 peg = BF["peg"]["values"]
 cet_start = BF["cet_start"]["values"]["date"]
 free_mvt = bits[bits["short_title"].str.startswith("ECOWAS Protocol on Movement of Persons")].iloc[0]
@@ -385,7 +395,7 @@ stage_rows = [
      f"Yes, for goods that meet its rules of origin. Industrial goods made with inputs from outside the bloc must "
      f"change their four-digit tariff heading or have regional value added of at least {origin_pct}% of the "
      f"ex-factory price ({BS['W3']['year']} WTO review)",
-     f"Yes. Customs union since {cu_date} (WTO). Applies the ECOWAS common tariff since {cet_start}",
+     f"Yes. Customs union since {cu_date} (WTO and BCEAO). Applies the ECOWAS common tariff since {cet_start}",
      "Not yet. Goods still do not move freely, with informal taxes and road checkpoints (WTO review)",
      f"Yes. One currency, the CFA franc, fixed to the euro since {peg['date']}, and one central bank, the BCEAO",
      "Customs union plus monetary union", "Member"],
@@ -415,7 +425,9 @@ c.write_chart({
     "sources": src_stage,
     "note": ("The ladder runs from free trade area (no tariffs inside) to customs union (plus one external tariff), "
              "common market (plus free movement of workers and capital), economic union and monetary union (one "
-             "currency). WAEMU's customs union date is its entry into force in the WTO RTA database. Its member list "
+             "currency). WAEMU's customs union date is its entry into force in the WTO RTA database, and the BCEAO's "
+             f"chronology gives the same date in its table row for {CHR['year']} (page {CHR['pdf_page']} of the PDF, "
+             f"{CHR['printed_page']} as printed). WAEMU's member list "
              "is from the BCEAO, and the euro peg from the BCEAO's history of the CFA franc. WAEMU's origin rule, the "
              "common tariff date and the single-market and "
              f"single-currency points are from the {BS['W3']['short']} "
@@ -529,7 +541,9 @@ facts = {
     "scope_phrase": {no: (lambda s: s[0].lower() + s[1:])(scope_cell(base.set_index("desta_number").loc[no])
                                                           .replace(". Also ", ", plus "))
                      for no in ("688", "367", "988")},
-    "waemu": {"members": waemu_members, "n": len(waemu_members), "cu_date": cu_date, "origin_pct": origin_pct,
+    "waemu": {"members": waemu_members, "n": len(waemu_members), "cu_date": cu_date,
+              "cu_bceao": {"year": CHR["year"], "pdf_page": CHR["pdf_page"], "printed_page": CHR["printed_page"]},
+              "origin_pct": origin_pct,
               "origin_para": ORIGIN_2017["para"], "origin_pct_treaty_annex": origin_pct_treaty,
               "treaty_year": treaty_year, "origin_clean_row": {"value": _ro["value"], "source_file": _ro["source_file"]},
               "treaty_signed": bf["WAEMU"]["treaty_signed"], "treaty_in_force": bf["WAEMU"]["treaty_in_force"],

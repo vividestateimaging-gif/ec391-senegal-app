@@ -1,0 +1,26 @@
+exit 0
+PASS guard stops on the old takeaways line 3
+PASS guard stops on the old takeaways line 36
+PASS guard stops on the old takeaways line 41
+PASS guard stops on the old takeaways line 43
+PASS guard stops on an id inside inline code
+PASS guard ignores an id-like token inside a URL
+PASS guard ignores the switch name G19_STATUS
+PASS guard passes all 66 lines of analysis/s7/takeaways.md  [stopped on lines []]
+PASS guard passes all 17 s7 charts  [stopped on []]
+PASS X1 allowed inside rubric_rows, G1.9 allowed in pending_clearance
+PASS X1 stopped in a note
+PASS D11 stopped in a takeaway
+PASS G1.9 stopped in rubric_rows
+PASS finder pattern found in scripts/find_internal_ids.py
+PASS guard pattern catches every finder sample  [missed []]
+PASS guard pattern leaves plain tokens alone  [hit []]
+PASS path guard passes all 17 s7 charts  [stopped on []]
+PASS path guard stops on an old path in a note
+PASS path guard stops on an old path in a source name
+PASS path guard stops on an old path in a takeaway
+PASS path guard stops on an old path in a column
+PASS path guard leaves the script field and source URLs alone
+PASS path guard leaves plain text alone
+
+0 failure(s)

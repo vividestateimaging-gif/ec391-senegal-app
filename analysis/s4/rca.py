@@ -26,6 +26,7 @@ from common import (
     FOCUS,
     FRAME_YEARS,
     FUEL_HS2,
+    HAIRPIECES_HS2,
     HeadingNamer,
     NOTE_LATEST,
     RCA_FORMULA,
@@ -38,6 +39,7 @@ from common import (
     load_regions,
     num_word,
     peer_codes,
+    plain_label_notes,
     r1,
     rca_round,
     rents_last_year,
@@ -56,7 +58,6 @@ from common import (
 
 SCRIPT = "analysis/s4/rca.py"
 HEATMAP_CAP = 5.0  # cap for the heatmap colour scale only (the cells print the true RCA), stated in the note
-TAKEAWAY_NAME_MAX = 40  # longest official heading name spelled out in the s4-chapter-detail takeaway (longer ones stay in the table)
 MIN_SHARE_SHIFT = 0.005  # shift table: keep chapters that reached 0.5% of exports in at least one of the years shown
 PRIMARY_GROUPS = {"Agriculture and food", "Fish", "Fuels and mining"}
 GROUP_ORDER = ["Agriculture and food", "Fish", "Fuels and mining", "Chemicals", "Manufacturing", "Other"]
@@ -312,6 +313,7 @@ def main() -> None:
                 f"Rows are sorted by Senegal's {LATEST_COMPLETE} RCA. The colour scale stops at {HEATMAP_CAP:g}, so every cell of {HEATMAP_CAP:g} or more gets the same deepest shade "
                 f"({n_capped_open} cells in {LATEST_COMPLETE}), while the number printed in each cell is the true RCA, up to {cap_example} in {LATEST_COMPLETE}. "
                 f"Exports are CEPII BACI mirror-reconciled values. {NOTE_LATEST}"
+                + plain_label_notes(row_labels, LATEST_COMPLETE)
             ),
             "takeaway": (
                 f"Senegal's biggest export chapters with RCA above 1 in {LATEST_COMPLETE} are {big_adv_txt}. "
@@ -363,7 +365,7 @@ def main() -> None:
             "data": {"series": ser},
             "sources": srcs_grp,
             "note": (
-                f"{RCA_FORMULA} Groups from config/product_groups.csv: {groups_txt}. Gold (HS 71) is counted as a primary commodity after UNCTAD. {LATEST_COMPLETE} is the latest complete BACI year. "
+                f"{RCA_FORMULA} Our broad groups: {groups_txt}. Gold (HS 71) is counted as a primary commodity after UNCTAD. {LATEST_COMPLETE} is the latest complete BACI year. "
                 f"The Sub-Saharan Africa bar treats all {n_ssa_baci} Sub-Saharan exporters in BACI as one economy. "
                 f"Inside manufacturing, Senegal's RCA in the labour-intensive apparel and footwear chapters (HS 61, 62 and 64) "
                 f"was {lab_rca_txt} in {LATEST_COMPLETE}, together {lab_share_txt}% of its exports."
@@ -454,6 +456,7 @@ def main() -> None:
                 f"{100 * MIN_SHARE_SHIFT:.1f}% of Senegal's exports in one of those years ({len(chapters) - len(tbl)} niche chapters left out). "
                 f"Direction: Rising if RCA grew by a quarter or more, Falling if it lost a fifth or more, otherwise Stable. "
                 f"New advantage and Advantage lost mark crossings of the 1 line. {NOTE_LATEST}"
+                + plain_label_notes([r[0] for r in tbl], LATEST_COMPLETE)
             ),
             "takeaway": (
                 f"Senegal had {n13} chapters above 1 in {DECADE_AGO_COMPLETE} and {n23} in {LATEST_COMPLETE}, covering {100 * share23:.0f}% of its exports. "
@@ -523,6 +526,7 @@ def main() -> None:
                 f"The {n_dropped_latest} other BACI exporter codes, territories and unspecified areas that are not World Bank economies, are left out. "
                 f"Sub-Saharan Africa follows the World Bank region list. "
                 f"Together the five chapters are {100 * top5_share:.0f}% of Senegal's {LATEST} exports. {NOTE_LATEST}"
+                + plain_label_notes([r[1] for r in rows5], LATEST)
             ),
             "takeaway": top5_takeaway,
             "rubric_rows": ["4.1", "4.2"],
@@ -552,6 +556,7 @@ def main() -> None:
             "note": (
                 f"{RCA_FORMULA} Same Problem Set 1 method applied to each country in {LATEST_COMPLETE}, the latest complete BACI year. "
                 f"A very high RCA on a small share means a niche product, so read the two columns together."
+                + plain_label_notes([r[2] for r in rows_p], LATEST_COMPLETE)
             ),
             "takeaway": (
                 f"Senegal's top five in {LATEST_COMPLETE} span {len({grp[r['hs2']] for r in res_p[FOCUS]})} broad groups ({', '.join(sorted({grp[r['hs2']] for r in res_p[FOCUS]}))}), "
@@ -589,14 +594,16 @@ def main() -> None:
         hs6_total = namer.heading_total_kusd(code)
         if abs(hs6_total - lead_kusd) > 1e-6 * lead_kusd:
             raise ValueError(f"HS {code} in {LATEST_COMPLETE}: trade_sen_hs6 sums to {hs6_total} kUSD, trade_world_hs4 has {lead_kusd}")
-        name = namer.short_name(code)
+        name = namer.short_name(code)  # the official name shortened by section 3's rule, for the official-name column
+        plain = namer.plain_name(code)  # the plain short name for the label, checked against the data (DF9)
         lead6, lead6_share = namer.lead_line(code)
         rows_d.append(
             [
                 short_label(k, pg),
                 rca_round(float(s23["rca"].get(k, 0.0))),
                 r1(100 * ch_total / sen_total_h4),
-                f"HS {code} {name}",
+                f"HS {code} {plain}",
+                name,
                 r1(100 * lead_kusd / ch_total),
             ]
         )
@@ -605,6 +612,7 @@ def main() -> None:
                 "hs2": k,
                 "label": short_label(k, pg),
                 "lead_hs4": code,
+                "lead_short_name": plain,
                 "lead_name": name,
                 "lead_name_official": namer.full_name(code),
                 "lead_hs6": lead6,
@@ -630,14 +638,10 @@ def main() -> None:
     manuf_d = [d for d in res_d if grp[d["hs2"]] == "Manufacturing"]
 
     def heading_ref(d: dict) -> str:
-        """'HS 0303 (Fish, frozen)' when the shortened official name fits the takeaway, else the code alone.
+        """'HS 0303 (Frozen fish)': the code and the plain short name (the official name is in the table's own column)."""
+        return f"HS {d['lead_hs4']} ({d['lead_short_name']})"
 
-        Takeaways are capped at 600 characters (Gate 3, G3.18). The official names of HS 2523, 2710 and 6704 run to 80 to 107
-        characters each, so names longer than TAKEAWAY_NAME_MAX are left to the table column, which always carries them.
-        """
-        name = d["lead_name"]
-        return f"HS {d['lead_hs4']} ({name})" if len(name) <= TAKEAWAY_NAME_MAX else f"HS {d['lead_hs4']}"
-
+    chapter_labels_d = [r[0] for r in rows_d]
     write_chart(
         {
             "id": "s4-chapter-detail",
@@ -650,7 +654,8 @@ def main() -> None:
                     "HS chapter",
                     f"RCA {LATEST_COMPLETE}",
                     "Chapter share of Senegal's exports (%)",
-                    "Leading 4-digit heading (official HS 2002 name, shortened as the note explains)",
+                    "Leading 4-digit heading (our short name)",
+                    "Official HS 2002 name of the heading (shortened as the note explains)",
                     "Heading's share of the chapter (%)",
                 ],
                 "rows": rows_d,
@@ -658,15 +663,16 @@ def main() -> None:
             "sources": srcs_rca + [src_hs_names()],
             "note": (
                 "For each chapter in Senegal's top five by RCA or by export weight, the four-digit HS 2002 heading with the largest export value and its weight inside the chapter, from the BACI HS4 file. "
-                "Headings are named with the official heading names from UN Comtrade's HS 2002 classification list and shortened mechanically, "
-                "the same way as the product tables in section 3: text in parentheses and the qualifiers that follow 'whether or not', 'excluding', "
-                "'including', 'not containing' or 'not elsewhere specified' are dropped, and where a heading name has several parts separated by "
-                f"semicolons the part covering the heading's largest six-digit line in Senegal's {LATEST_COMPLETE} exports is kept. "
-                "This is what the chapter-level RCA actually stands for: for example chapter 28 is almost entirely phosphoric acid, not a broad chemicals industry. "
-                + " ".join(
-                    f"Within HS {d['lead_hs4']}, the manufacturing niche, Senegal's largest six-digit line in {LATEST_COMPLETE} is HS {d['lead_hs6']} ({d['lead_hs6_description']})."
+                "Heading short names are ours, each checked word by word against the official HS 2002 heading name (UN Comtrade's list) and the description of "
+                f"Senegal's largest six-digit line under the heading in {LATEST_COMPLETE}. The official name is in the next column, shortened as section 3's product tables "
+                "shorten it: of several semicolon-separated parts the one covering that six-digit line, with parentheses and trailing qualifiers dropped. "
+                "This is what the chapter-level RCA actually stands for: chapter 28, for example, is almost entirely phosphoric acid, not a broad chemicals industry."
+                + "".join(
+                    f" Within HS {d['lead_hs4']}, the manufacturing niche, Senegal's largest six-digit line in {LATEST_COMPLETE} is HS {d['lead_hs6']} ({d['lead_hs6_description']})."
                     for d in manuf_d
+                    if d["hs2"] != HAIRPIECES_HS2
                 )
+                + plain_label_notes(chapter_labels_d, LATEST_COMPLETE)
             ),
             "takeaway": (
                 "Each chapter-level advantage is really one or two products (the table names every heading). "

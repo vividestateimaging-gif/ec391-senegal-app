@@ -161,7 +161,7 @@ def chart_hdi(hdi: pd.DataFrame, row: dict, extra: dict) -> None:
         f"Ranks are ours, computed from the {y} HDI values of the {r['global_n']} economies that have one. They "
         f"match UNDP's published ranks for all {extra['official_rank_n']} economies (Senegal "
         f"{extra['official_rank']} of {extra['official_rank_n']}). "
-        f"The Sub-Saharan rank uses the {r['regional_n']} World Bank Sub-Saharan economies in regions.csv. "
+        f"The Sub-Saharan rank uses the {r['regional_n']} economies of the World Bank's Sub-Saharan Africa region. "
         f"The regional line is UNDP's own Sub-Saharan Africa aggregate. Change {extra['first_year']} to {y}: "
         f"Senegal {fmt_signed(extra['sen_change'], 3)}, Sub-Saharan Africa {fmt_signed(extra['ssa_change'], 3)}. "
         f"The switcher adds other WAEMU and ECOWAS members."
@@ -442,7 +442,7 @@ def chart_table(table_rows: list[dict], extra: dict, undp_le: dict) -> None:
     short = lambda r: r["label"].split(",")[0].lower()  # noqa: E731
     note = (
         "Ranks: 1 = highest value, World Bank economies only, Sub-Saharan Africa = the "
-        f"{len(ssa_isos())} World Bank Sub-Saharan economies in regions.csv. UNDP rows rank every economy in the "
+        f"{len(ssa_isos())} economies of the World Bank's Sub-Saharan Africa region. UNDP rows rank every economy in the "
         f"HDR 2025 file with a value that year ({undp_n_text}). WDI rows rank every economy with a value in the "
         f"{WINDOW} years up to the year shown, so N depends on how many economies report: "
         f"{wdi_hi['rank']['global_n']} for {short(wdi_hi)} but only {wdi_lo['rank']['global_n']} for "

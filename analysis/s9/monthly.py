@@ -45,6 +45,12 @@ def main() -> None:
     fo, fg = c.first_oil(), c.first_gas()
     fo_month, fg_month = fo["date_or_period"][:7], fg["date_or_period"][:7]
     lng_first = next(p for p in periods if not pd.isna(lng_v.get(p)) and lng_v.get(p) > 0)
+    # BCEAO's March 2026 monetary policy report (paragraph 112, PDF page 44) also records the start of LNG shipments from
+    # Senegal in 2025. The quote is read from the timeline clean file, where timeline_facts.py has checked it against the
+    # saved report, and its year must be the year ANSD's LNG line first turns positive, or the build stops.
+    lng_bceao_quote = c.timeline_field("lng_shipments_2025_bceao", "quote")
+    if c.timeline_field("lng_shipments_2025_bceao", "date") != lng_first[:4]:
+        raise ValueError("BCEAO's LNG shipment year differs from the year of ANSD's first LNG month")
     crude_share = (crude_v / tot_v * 100)
     first_large = next(p for p in periods if not pd.isna(crude_share.get(p)) and crude_share.get(p) >= LARGE_SHARE)
     first_crude_period = crude_v.dropna().index.min()
@@ -124,8 +130,10 @@ def main() -> None:
          "priority": "core", "sources": ["BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Box 3 p.8"]},
         {"id": "first_lng", "x": lng_first, "date": lng_first, "label": "First LNG export recorded by ANSD",
          "description": f"ANSD's bulletins first print an LNG export line with a positive value in {c.month_label(lng_first)} "
-                        f"({f(facts['lng_first_value_bn'])} billion FCFA, {f(facts['lng_first_kt'], 0)} thousand tonnes). No approved source gives the cargo date.",
-         "priority": "core", "sources": ["ANSD, BMSCE monthly bulletins"]},
+                        f"({f(facts['lng_first_value_bn'])} billion FCFA, {f(facts['lng_first_kt'], 0)} thousand tonnes). No approved source gives the cargo date. "
+                        f"BCEAO's March 2026 monetary policy report also records the start of LNG shipments from Senegal in {lng_first[:4]} "
+                        f"(paragraph 112, PDF page 44 of the saved report: '{lng_bceao_quote}').",
+         "priority": "core", "sources": ["ANSD, BMSCE monthly bulletins", "BCEAO, Rapport sur la politique monetaire dans l'UMOA, March 2026, paragraph 112"]},
     ]
     y25 = years[2025]
     note = (f"Monthly exports of crude oil, liquefied natural gas and other petroleum products from ANSD's monthly foreign trade "
@@ -164,7 +172,10 @@ def main() -> None:
         ]},
         "sources": [c.src_ansd(), c.src_ansd_latest(),
                     c.src_from_rows(c.case_facts()[c.case_facts()["fact_id"].isin(["oil_first_oil_sangomar", "gas_gta_first_well"])],
-                                    "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (first oil and first GTA well dates)")],
+                                    "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (first oil and first GTA well dates)"),
+                    c.source("data/raw/bceao/T1.6/bceao_rpm_2026_03.pdf",
+                             "BCEAO, Rapport sur la politique monetaire dans l'UMOA, March 2026, paragraph 112 (PDF page 44): "
+                             "the start of LNG shipments from Senegal in 2025, quote checked by script against the saved file")],
         "note": note,
         "takeaway": take,
         "rubric_rows": ["9.1", "9.2"],

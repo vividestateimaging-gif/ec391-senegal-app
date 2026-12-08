@@ -60,9 +60,34 @@ HS4_SHIFT_CHART = "s4-rca-shift-hs4"
 HS4_CELL = re.compile(r"^HS (\d{4}) (.+)$")
 RANK_OF = re.compile(r"^(\d+) of (\d+)$")
 
+# Plain short names and plain words (Cayden's decisions DF8, DF9 and DF10 of Dec 1 2026, fix F-20261207-3): every heading
+# label reads "HS <code> <short name>" with the official name in the next column, "hairpieces" (never "wigs") names
+# chapter 67 and heading 6704 with the official names quoted in the note, and no reader-facing text carries a file path
+# or an internal id.
+OFFICIAL_COL = "Official HS 2002 name"
+HAIRPIECES_HS4 = "6704"
+DECIDED_WORDS = {HAIRPIECES_HS4: {"hairpieces"}, "67": {"hairpieces"}}  # the group's plain word, in no source text
+FUNCTION_WORDS = {"and", "or", "of", "the", "not", "other", "than", "in", "for", "with", "to"}
+WIG = re.compile(r"\bwigs?\b", re.I)
+QUOTED = re.compile(r"officially '[^']*'")  # a quoted official HS name (the names carry no apostrophe, "Senegal's" is not a quote)
+OFFICIAL_HEADING_START = "Wigs, false beards"  # how heading 6704's official name begins in data/clean/hs_names.csv
+HAIRPIECES_LABEL = re.compile(r"^HS (?:67|6704) ")
+ROW_CELL = re.compile(r"^data\.rows\[(\d+)\]\[(\d+)\]$")  # a table cell's path as chart_strings() writes it
+HAIRPIECES_HS2 = "67"
+HAIRPIECES_LEAD_HS6 = "670419"  # the synthetic line the hairpieces sentence names (its description in hs_names.csv says synthetic)
+HUMAN_HAIR_HS6 = "670420"
+HAIR_YEAR = re.compile(r"In Senegal's (\d{4}) exports, ")
+HAIR_CHAPTER_SHARE = re.compile(r"(\d+)% of the chapter is heading 6704")
+HAIR_LINE_SHARE = re.compile(r"(\d+)% of the heading is line (\d{6}), ")
+HAIR_HUMAN_SHARE = re.compile(r"([\d.]+)% of it is articles of human hair \(line (\d{6})\)")
+FILE_PATH = re.compile(r"\b(?:config|data|analysis|reviews|scripts|charts|app|queue|research|inbox)/[\w./-]+")
+INTERNAL_ID = re.compile(r"\b(?:G\d\.\d+|T\d\.\d+[a-z]?|D-ANSD|D\d{1,2}|F-\d{8}-\d+|X\d+|Wave \d+|Gate \d+)\b")
+URL = re.compile(r"https?://\S+")
+
 problems = []
 infos = []
 ids = []
+loaded = []  # (chart id, parsed chart) for the plain-word check
 
 
 def flag(msg):
@@ -211,25 +236,55 @@ def fuel_share_problems(chart, results):
     return probs, notes
 
 
-def heading_name_problems(chart, cid=DETAIL_CHART, col_prefix="Leading 4-digit heading"):
-    """Heading names in a section 4 table must equal section 3's for the same heading (fix F-20261126-12). Returns (problems, infos).
+def col_index(cols, prefix):
+    """Index of the first column whose header starts with `prefix`, or None."""
+    return next((i for i, c in enumerate(cols) if str(c).startswith(prefix)), None)
+
+
+def name_words(text):
+    """Lower-case words of a product name, hyphens removed and punctuation dropped (written out, no code shared)."""
+    return {re.sub(r"[^a-z0-9]", "", w.lower().replace("-", "")) for w in re.split(r"[\s,:;/()]+", str(text or ""))} - {""}
+
+
+def lead_line_descriptions(year, hs6_desc):
+    """{hs4: CEPII description of Senegal's largest six-digit export line under the heading in `year`}, read from
+    data/clean/trade_sen_hs6.parquet, or None when pandas is not available."""
+    try:
+        import pandas as pd
+    except ImportError:
+        return None
+    d = pd.read_parquet(os.path.join(ROOT, "data", "clean", "trade_sen_hs6.parquet"))
+    d = d[(d["flow"] == "export") & (d["year"] == int(year))].copy()
+    d["hs4"] = d["hs4"].astype(str).str.zfill(4)
+    d["hs6"] = d["hs6"].astype(str).str.zfill(6)
+    by6 = d.groupby(["hs4", "hs6"])["value_kusd"].sum().reset_index()
+    lead = by6.sort_values("value_kusd", ascending=False).drop_duplicates("hs4")
+    return {str(r.hs4): hs6_desc.get(str(r.hs6), "") for r in lead.itertuples()}
+
+
+def heading_name_problems(chart, year, cid=DETAIL_CHART, col_prefix="Leading 4-digit heading"):
+    """Heading labels and official names in a section 4 table (fixes F-20261126-12 and F-20261207-3). Returns (problems, infos).
 
     `cid` names the chart in messages and `col_prefix` the column whose cells carry the headings ("Leading 4-digit
-    heading" in s4-chapter-detail, "HS 4 heading" in the two HS 4 tables).
-    Every such cell reads "HS <code> <name>". The name must be the official HS 2002 heading name
-    from data/clean/hs_names.csv shortened by analysis/s3/common.py short_heading_name, which is also what the s3 product
-    tables print in their "Product" column, so the two are compared directly: where s3-top-exports or s3-top-imports has
-    a row for the same code, the names must be identical. A code that no s3 table lists is checked against the clean
-    file instead: its name must start with the first word of one of the official name's semicolon-separated parts
-    (the rule keeps one part, the one covering the heading's largest six-digit line, and cuts qualifiers after the
-    product words, so the kept part's first word survives: HS 2809 keeps its second part, "phosphoric acid"), and the
-    chart must cite the UN Comtrade classification list among its sources.
+    heading" in s4-chapter-detail, "HS 4 heading" in the two HS 4 tables). Every such cell reads "HS <code> <short name>".
+    The short name is the group's plain name: each of its words must be in the official HS 2002 heading name
+    (data/clean/hs_names.csv) or in the CEPII description of Senegal's largest six-digit line under the heading in
+    `year`, singular or plural, hyphens aside, except function words and "hairpieces", the plain word decided for
+    HS 6704, which must be labelled hairpieces and never wigs. The "Official HS 2002 name" column must hold the official
+    name shortened by analysis/s3/common.py short_heading_name, which is also what the s3 product tables print in their
+    "Product" column, so the two are compared directly: where s3-top-exports or s3-top-imports has a row for the same
+    code, the names must be identical. A code that no s3 table lists is checked against the clean file instead: the
+    official cell must start with the first word of one of the official name's semicolon-separated parts (the rule keeps
+    one part, the one covering the heading's largest six-digit line, and cuts qualifiers after the product words, so the
+    kept part's first word survives: HS 2809 keeps its second part, "phosphoric acid"). The chart must cite the
+    UN Comtrade classification list among its sources.
     """
     probs, notes = [], []
     cols = chart.get("data", {}).get("columns", [])
-    idx = next((i for i, c in enumerate(cols) if c.startswith(col_prefix)), None)
-    if idx is None:
-        return [f"{cid}: no '{col_prefix}' column"], notes
+    idx = col_index(cols, col_prefix)
+    off = col_index(cols, OFFICIAL_COL)
+    if idx is None or off is None:
+        return [f"{cid}: no '{col_prefix}' column or no '{OFFICIAL_COL}' column"], notes
     s3_names = {}
     for s3_id in S3_PRODUCT_TABLES:
         path = os.path.join(ROOT, "charts", f"{s3_id}.json")
@@ -245,20 +300,27 @@ def heading_name_problems(chart, cid=DETAIL_CHART, col_prefix="Leading 4-digit h
             continue
         for r in c3.get("data", {}).get("rows", []):
             s3_names.setdefault(str(r[code_i]), (s3_id, str(r[name_i])))
-    official = {}
+    official, hs6_desc = {}, {}
     with open(os.path.join(ROOT, "data", "clean", "hs_names.csv"), newline="", encoding="utf-8") as f:
         for row in csv.DictReader(f):
             if row["level"] == "4":
                 official[row["code"]] = row["name"]
+            hs6_desc[row["code"]] = row.get("name_cepii_baci") or ""
+    leads = lead_line_descriptions(year, hs6_desc)
+    if leads is None:
+        probs.append(f"{cid}: pandas is not available, so the short names were not checked against the lead lines (use .venv/bin/python)")
+        leads = {}
     if not any("UN Comtrade HS 2002 classification" in (s.get("name") or "") for s in chart.get("sources", [])):
         probs.append(f"{cid}: sources do not cite the UN Comtrade HS 2002 classification list the heading names come from")
     n_shared = 0
-    for r in chart.get("data", {}).get("rows", []):
+    rows = chart.get("data", {}).get("rows", [])
+    for r in rows:
         m = HEADING_CELL.match(str(r[idx]))
         if not m:
-            probs.append(f"{cid}: heading cell {r[idx]!r} is not 'HS <code> <name>'")
+            probs.append(f"{cid}: heading cell {r[idx]!r} is not 'HS <code> <short name>'")
             continue
-        code, name = m.group(1), m.group(2)
+        code, short = m.group(1), m.group(2)
+        name = str(r[off])
         if code not in official:
             probs.append(f"{cid}: HS {code} is not a heading in data/clean/hs_names.csv")
             continue
@@ -266,12 +328,158 @@ def heading_name_problems(chart, cid=DETAIL_CHART, col_prefix="Leading 4-digit h
             n_shared += 1
             s3_id, s3_name = s3_names[code]
             if name != s3_name:
-                probs.append(f"{cid}: HS {code} is named {name!r} here but {s3_name!r} in {s3_id}")
+                probs.append(f"{cid}: HS {code} official name is {name!r} here but {s3_name!r} in {s3_id}")
         parts = [p.strip() for p in official[code].split(";") if p.strip()]
         first_words = {p.split()[0].strip(",;:.()").lower() for p in parts}
         if not any(name.lower().startswith(w) for w in first_words):
-            probs.append(f"{cid}: HS {code} name {name!r} does not start like any part of the official name {official[code]!r}")
-    notes.append(f"{cid}: {n_shared} of {len(chart.get('data', {}).get('rows', []))} headings also appear in the s3 product tables with the same name, the rest match the official names in data/clean/hs_names.csv")
+            probs.append(f"{cid}: HS {code} official cell {name!r} does not start like any part of the official name {official[code]!r}")
+        pool = name_words(official[code]) | name_words(leads.get(code, ""))
+        bad = [w for w in name_words(short) if w not in FUNCTION_WORDS and w not in DECIDED_WORDS.get(code, set())
+               and not (w in pool or w + "s" in pool or w.rstrip("s") in pool)]
+        if bad:
+            probs.append(f"{cid}: HS {code} short name {short!r} uses {bad}, in neither the official name nor the {year} lead line {leads.get(code, '')!r}")
+        if WIG.search(short):
+            probs.append(f"{cid}: HS {code} short name {short!r} says wig")
+        if code == HAIRPIECES_HS4 and "hairpieces" not in short.lower():
+            probs.append(f"{cid}: HS {code} is labelled {short!r}, not hairpieces")
+    notes.append(f"{cid}: {n_shared} of {len(rows)} official names also appear in the s3 product tables with the same wording, the rest match data/clean/hs_names.csv, and every short name was checked word by word against the official name and the {year} lead line")
+    return probs, notes
+
+
+def chart_strings(obj, path=""):
+    """Every string in a chart file with its path ('data.rows[3][1]', 'sources[0].name')."""
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            yield from chart_strings(v, f"{path}.{k}" if path else k)
+    elif isinstance(obj, list):
+        for i, v in enumerate(obj):
+            yield from chart_strings(v, f"{path}[{i}]")
+    elif isinstance(obj, str):
+        yield path, obj
+
+
+def plain_word_problems(charts):
+    """Plain words in every section 4 chart (DF8 and DF10). Returns (problems, infos).
+
+    No reader-facing string (everything but the script path and the source urls) says "wig" or carries a file path or
+    an internal id. "Wig" is allowed only where the official HS name is kept on purpose (DF9): inside a quoted official
+    name in a note, and in a table's "Official HS 2002 name" column. A chart that labels chapter 67 or heading 6704, or
+    says "hairpieces" anywhere, must quote the official heading name in its note.
+    """
+    probs, notes = [], []
+    n_strings = 0
+    for cid, c in charts:
+        note = c.get("note") or ""
+        off = col_index(c.get("data", {}).get("columns", []) or [], OFFICIAL_COL) if c.get("type") == "table" else None
+        hair = False
+        for path, s in chart_strings(c):
+            top = path.split(".")[0].split("[")[0]
+            if top == "script" or (top == "sources" and path.endswith(".url")):
+                continue
+            n_strings += 1
+            cell = ROW_CELL.match(path)
+            official_cell = cell is not None and off is not None and int(cell.group(2)) == off
+            if top != "note" and not official_cell and WIG.search(s):
+                probs.append(f"{cid}: {path} says wig: {s[:70]!r}")
+            if top != "note" and (HAIRPIECES_LABEL.match(s) or "hairpieces" in s.lower()):
+                hair = True
+                if HAIRPIECES_LABEL.match(s) and "hairpieces" not in s.lower():
+                    probs.append(f"{cid}: {path} labels chapter 67 or heading 6704 without the word hairpieces: {s[:70]!r}")
+            if FILE_PATH.search(s):
+                probs.append(f"{cid}: {path} carries a file path: {FILE_PATH.search(s).group(0)!r}")
+            if top not in ("pending_clearance", "rubric_rows") and INTERNAL_ID.search(s):
+                probs.append(f"{cid}: {path} carries an internal id: {INTERNAL_ID.search(s).group(0)!r}")
+        if WIG.search(QUOTED.sub("", note)):
+            probs.append(f"{cid}: the note says wig outside a quoted official name")
+        if hair and not ("officially '" in note and OFFICIAL_HEADING_START in note):
+            probs.append(f"{cid}: a hairpieces label without the official HS name quoted in the note")
+    notes.append(f"plain words: {n_strings} reader-facing strings in {len(charts)} chart files checked for wig, file paths and internal ids")
+    return probs, notes
+
+
+def text_line_problems(label, i, line):
+    """Plain-word problems of one line of content/s4.md or takeaways.md: wig, a file path, an internal id. Class
+    citations read "(class, <date>)" with no file name (DF10), so no path is allowed on the page either."""
+    out = []
+    text = URL.sub("", line)
+    if WIG.search(text):
+        out.append(f"{label} line {i}: says wig: {line.strip()[:70]!r}")
+    m = FILE_PATH.search(text)
+    if m:
+        out.append(f"{label} line {i}: carries a file path {m.group(0)!r}")
+    m = INTERNAL_ID.search(text)
+    if m:
+        out.append(f"{label} line {i}: carries an internal id {m.group(0)!r}")
+    return out
+
+
+def hairpieces_share_problems(charts):
+    """The shares behind the word hairpieces (DF8), re-derived from data/clean/trade_sen_hs6.parquet. Returns (problems, infos).
+
+    Every note that says "Hairpieces is our plain word" names a year and, for that year, the heading's largest six-digit
+    line with its share of the heading, the share of articles of human hair (line 670420) and, in the chapter-level
+    sentence, heading 6704's share of chapter 67. Each share must equal the re-derived one at the note's rounding, the
+    line named must be the heading's largest that year, and its description in hs_names.csv must say synthetic.
+    """
+    probs, notes = [], []
+    try:
+        import pandas as pd
+    except ImportError:
+        return ["hairpieces shares: pandas is not available, so the shares in the notes were not re-derived (use .venv/bin/python)"], notes
+    hs6_desc = {}
+    with open(os.path.join(ROOT, "data", "clean", "hs_names.csv"), newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            hs6_desc[row["code"]] = row.get("name_cepii_baci") or ""
+    d = pd.read_parquet(os.path.join(ROOT, "data", "clean", "trade_sen_hs6.parquet"))
+    d = d[d["flow"] == "export"].copy()
+    d["hs4"] = d["hs4"].astype(str).str.zfill(4)
+    d["hs6"] = d["hs6"].astype(str).str.zfill(6)
+    n = 0
+    for cid, c in charts:
+        note = c.get("note") or ""
+        if "Hairpieces is our plain word" not in note:
+            continue
+        n += 1
+        m_year = HAIR_YEAR.search(note)
+        if not m_year:
+            probs.append(f"{cid}: the hairpieces sentence names no year")
+            continue
+        year = int(m_year.group(1))
+        dy = d[d["year"] == year]
+        chap = dy[dy["hs4"].str[:2] == HAIRPIECES_HS2]
+        head = dy[dy["hs4"] == HAIRPIECES_HS4]
+        if float(head["value_kusd"].sum()) <= 0:
+            probs.append(f"{cid}: Senegal has no heading {HAIRPIECES_HS4} exports in {year}")
+            continue
+        by6 = head.groupby("hs6")["value_kusd"].sum()
+        lead = str(by6.idxmax())
+        exp_chapter = 100 * float(head["value_kusd"].sum()) / float(chap["value_kusd"].sum())
+        exp_line = 100 * float(by6.max()) / float(by6.sum())
+        exp_human = 100 * float(by6.get(HUMAN_HAIR_HS6, 0.0)) / float(by6.sum())
+        m = HAIR_LINE_SHARE.search(note)
+        if not m:
+            probs.append(f"{cid}: the hairpieces sentence does not give the lead line's share of the heading")
+        else:
+            if m.group(2) != lead:
+                probs.append(f"{cid}: the hairpieces sentence names line {m.group(2)}, the heading's largest line in {year} is {lead}")
+            if m.group(1) != f"{exp_line:.0f}":
+                probs.append(f"{cid}: lead line share {m.group(1)}% in the note, re-derived {exp_line:.0f}% for {year}")
+            if "synthetic" not in hs6_desc.get(m.group(2), "").lower():
+                probs.append(f"{cid}: line {m.group(2)} is not described as synthetic in data/clean/hs_names.csv")
+        m = HAIR_HUMAN_SHARE.search(note)
+        if not m:
+            probs.append(f"{cid}: the hairpieces sentence does not give the human hair share")
+        else:
+            if m.group(2) != HUMAN_HAIR_HS6 or "human hair" not in hs6_desc.get(m.group(2), "").lower():
+                probs.append(f"{cid}: the human hair line is given as {m.group(2)}, expected {HUMAN_HAIR_HS6}")
+            if m.group(1) != f"{exp_human:.1f}":
+                probs.append(f"{cid}: human hair share {m.group(1)}% in the note, re-derived {exp_human:.1f}% for {year}")
+        m = HAIR_CHAPTER_SHARE.search(note)
+        if m and m.group(1) != f"{exp_chapter:.0f}":
+            probs.append(f"{cid}: heading share of the chapter {m.group(1)}% in the note, re-derived {exp_chapter:.0f}% for {year}")
+        if not m and f"for HS {HAIRPIECES_HS2}, officially" in note:
+            probs.append(f"{cid}: the chapter-level hairpieces sentence does not give heading {HAIRPIECES_HS4}'s share of the chapter")
+    notes.append(f"hairpieces shares: {n} notes re-derived from data/clean/trade_sen_hs6.parquet (heading share of chapter 67, lead line and its share, human hair share)")
     return probs, notes
 
 
@@ -411,31 +619,40 @@ def hs4_problems(top5, shift, results):
     def share1(v):
         return float(round(100 * float(v), 1))
 
-    # ---- top five
+    # ---- top five (columns found by header, since the official-name column sits next to the heading label)
+    cols5 = top5.get("data", {}).get("columns", [])
+    i_head, i_chap, i_rank = col_index(cols5, "HS 4 heading"), col_index(cols5, "HS chapter"), col_index(cols5, "Rank among")
+    try:
+        i_rl, i_rc, i_rd = cols5.index(f"RCA {yl}"), cols5.index(f"RCA {yc}"), cols5.index(f"RCA {yd}")
+        i_sh = cols5.index(f"Share of exports {yl} (%)")
+    except ValueError:
+        return [f"{HS4_TOP5_CHART}: the RCA or share columns are not named as expected: {cols5}"], notes
+    if None in (i_head, i_chap, i_rank):
+        return [f"{HS4_TOP5_CHART}: the heading, chapter or rank column is missing: {cols5}"], notes
     rows = top5.get("data", {}).get("rows", [])
     floor = float(results["min_share_top5_pct"]) / 100
     s = sen[yl].sort_values("rca", ascending=False)
     expected = list(s[s["share"] >= floor].head(5).index)
     got = []
     for r in rows:
-        m = HS4_CELL.match(str(r[1]))
+        m = HS4_CELL.match(str(r[i_head]))
         if not m:
-            probs.append(f"{HS4_TOP5_CHART}: heading cell {r[1]!r} is not 'HS <code> <name>'")
+            probs.append(f"{HS4_TOP5_CHART}: heading cell {r[i_head]!r} is not 'HS <code> <name>'")
             continue
         got.append(m.group(1))
     if got != expected:
         probs.append(f"{HS4_TOP5_CHART}: rows are {got}, the five highest RCAs among headings of at least {100 * floor:g}% of exports are {expected}")
     for r, code in zip(rows, got):
         e = [rca_rounded(s.loc[code, "rca"]), rca_rounded(sen[yc]["rca"].get(code, 0.0)), rca_rounded(sen[yd]["rca"].get(code, 0.0)), share1(s.loc[code, "share"])]
-        if [r[3], r[4], r[5], r[6]] != e:
-            probs.append(f"{HS4_TOP5_CHART}: HS {code} values {[r[3], r[4], r[5], r[6]]} differ from re-derived {e}")
-        if not str(r[2]).startswith(f"HS {code[:2]} "):
-            probs.append(f"{HS4_TOP5_CHART}: HS {code} chapter cell {r[2]!r} is not its chapter {code[:2]}")
+        if [r[i_rl], r[i_rc], r[i_rd], r[i_sh]] != e:
+            probs.append(f"{HS4_TOP5_CHART}: HS {code} values {[r[i_rl], r[i_rc], r[i_rd], r[i_sh]]} differ from re-derived {e}")
+        if not str(r[i_chap]).startswith(f"HS {code[:2]} "):
+            probs.append(f"{HS4_TOP5_CHART}: HS {code} chapter cell {r[i_chap]!r} is not its chapter {code[:2]}")
         vals = tabs[yl][tabs[yl]["hs4"] == code].set_index("exporter_iso3")["rca"].reindex(exporters).fillna(0.0)
         rk = int(vals.rank(ascending=False, method="min")["SEN"])
-        m = RANK_OF.match(str(r[7]))
+        m = RANK_OF.match(str(r[i_rank]))
         if not m or (int(m.group(1)), int(m.group(2))) != (rk, len(exporters)):
-            probs.append(f"{HS4_TOP5_CHART}: HS {code} rank {r[7]!r}, re-derived {rk} of {len(exporters)}")
+            probs.append(f"{HS4_TOP5_CHART}: HS {code} rank {r[i_rank]!r}, re-derived {rk} of {len(exporters)}")
     note = top5.get("note", "") or ""
     skipped = []
     if expected:
@@ -451,7 +668,16 @@ def hs4_problems(top5, shift, results):
             probs.append(f"{HS4_TOP5_CHART}: the note does not say the ranks are among {len(exporters)} economies")
     notes.append(f"{HS4_TOP5_CHART}: {len(rows)} rows re-derived from data/clean, ranks among {len(exporters)} exporters, {len(skipped)} heading(s) above the five on RCA alone but under the floor, named in the note")
 
-    # ---- shift table
+    # ---- shift table (columns found by header)
+    cols_s = shift.get("data", {}).get("columns", [])
+    j_head, j_chap, j_dir = col_index(cols_s, "HS 4 heading"), col_index(cols_s, "HS chapter"), col_index(cols_s, "Direction")
+    try:
+        j_a, j_b, j_c = cols_s.index(f"RCA {ydc}"), cols_s.index(f"RCA {yc}"), cols_s.index(f"RCA {yl}")
+        j_sh = cols_s.index(f"Export share {yc} (%)")
+    except ValueError:
+        return probs + [f"{HS4_SHIFT_CHART}: the RCA or share columns are not named as expected: {cols_s}"], notes
+    if None in (j_head, j_chap, j_dir):
+        return probs + [f"{HS4_SHIFT_CHART}: the heading, chapter or direction column is missing: {cols_s}"], notes
     rows_s = shift.get("data", {}).get("rows", [])
     floor_s = float(results["min_share_shift_pct"]) / 100
     cands = sorted({k for y in (ydc, yc, yl) for k in sen[y].index[sen[y]["rca"] > 1]})
@@ -459,9 +685,9 @@ def hs4_problems(top5, shift, results):
     exp_order = sorted(keep, key=lambda k: -(rca_rounded(sen[yc]["rca"].get(k, 0.0)) or 0))
     got_s = []
     for r in rows_s:
-        m = HS4_CELL.match(str(r[0]))
+        m = HS4_CELL.match(str(r[j_head]))
         if not m:
-            probs.append(f"{HS4_SHIFT_CHART}: heading cell {r[0]!r} is not 'HS <code> <name>'")
+            probs.append(f"{HS4_SHIFT_CHART}: heading cell {r[j_head]!r} is not 'HS <code> <name>'")
             continue
         got_s.append(m.group(1))
     if got_s != exp_order:
@@ -469,10 +695,10 @@ def hs4_problems(top5, shift, results):
     for r, k in zip(rows_s, got_s):
         a, b, c = (float(sen[y]["rca"].get(k, 0.0)) for y in (ydc, yc, yl))
         e = [rca_rounded(a), rca_rounded(b), rca_rounded(c), share1(sen[yc]["share"].get(k, 0.0)), direction_of(a, b)]
-        if [r[2], r[3], r[4], r[5], r[6]] != e:
-            probs.append(f"{HS4_SHIFT_CHART}: HS {k} values {[r[2], r[3], r[4], r[5], r[6]]} differ from re-derived {e}")
-        if not str(r[1]).startswith(f"HS {k[:2]} "):
-            probs.append(f"{HS4_SHIFT_CHART}: HS {k} chapter cell {r[1]!r} is not its chapter {k[:2]}")
+        if [r[j_a], r[j_b], r[j_c], r[j_sh], r[j_dir]] != e:
+            probs.append(f"{HS4_SHIFT_CHART}: HS {k} values {[r[j_a], r[j_b], r[j_c], r[j_sh], r[j_dir]]} differ from re-derived {e}")
+        if not str(r[j_chap]).startswith(f"HS {k[:2]} "):
+            probs.append(f"{HS4_SHIFT_CHART}: HS {k} chapter cell {r[j_chap]!r} is not its chapter {k[:2]}")
     note_s = shift.get("note", "") or ""
     counts = {y: (int((sen[y]["rca"] > 1).sum()), int(round(100 * float(sen[y].loc[sen[y]["rca"] > 1, "share"].sum())))) for y in (ydc, yc, yl)}
     m = re.search(r"had (\d+) headings above 1 in (\d{4}), (\d+) in (\d{4}) and (\d+) in (\d{4}), covering (\d+)%, (\d+)% and (\d+)%", note_s)
@@ -572,6 +798,7 @@ def main():
             c = json.load(f)
         cid = os.path.basename(path)[:-5]
         ids.append(cid)
+        loaded.append((cid, c))
         print("=" * 78)
         print(cid, "|", c.get("type"), "|", c.get("title"))
         for k in REQUIRED:
@@ -674,6 +901,8 @@ def main():
         for m in re.finditer(r"\[\[chart:[^\]]+\]\]", line):
             if line.strip() != m.group(0):
                 flag(f"content/s4.md line {i}: placement not on its own line")
+        for msg in text_line_problems("content/s4.md", i, line):
+            flag(msg)
 
     # analysis/s4/takeaways.md
     tk_path = os.path.join(ROOT, "analysis", "s4", "takeaways.md")
@@ -683,6 +912,8 @@ def main():
         for ch, name in BAD_CHARS.items():
             if ch in line:
                 flag(f"takeaways.md line {i}: {name}: {line.strip()[:70]!r}")
+        for msg in text_line_problems("takeaways.md", i, line):
+            flag(msg)
     for cid in sorted(set(re.findall(r"s4-[a-z0-9-]+", tk))):
         if cid not in ids:
             flag(f"takeaways.md cites a chart that does not exist: {cid}")
@@ -705,13 +936,15 @@ def main():
     print("=" * 78)
     fuel_path = os.path.join(ROOT, "charts", f"{FUEL_CHART}.json")
     results_path = os.path.join(ROOT, "analysis", "s4", "results", "rca.json")
-    if not os.path.exists(fuel_path) or not os.path.exists(results_path):
+    rca_results = None
+    if os.path.exists(results_path):
+        with open(results_path, encoding="utf-8") as f:
+            rca_results = json.load(f)
+    if not os.path.exists(fuel_path) or rca_results is None:
         flag(f"{FUEL_CHART}: chart file or analysis/s4/results/rca.json is missing, zero and gap check did not run")
     else:
         with open(fuel_path, encoding="utf-8") as f:
             fuel_chart = json.load(f)
-        with open(results_path, encoding="utf-8") as f:
-            rca_results = json.load(f)
         fp, fi = fuel_share_problems(fuel_chart, rca_results)
         for msg in fp:
             flag(msg)
@@ -719,14 +952,14 @@ def main():
             info(msg)
         print(f"{FUEL_CHART} zero and gap check:", "passed" if not fp else f"{len(fp)} problem(s)")
 
-    # s4-chapter-detail name check: lead heading names equal section 3's for the same heading
+    # s4-chapter-detail name check: short names checked against the data, official names equal section 3's
     detail_path = os.path.join(ROOT, "charts", f"{DETAIL_CHART}.json")
-    if not os.path.exists(detail_path):
-        flag(f"{DETAIL_CHART}: chart file is missing, heading name check did not run")
+    if not os.path.exists(detail_path) or rca_results is None:
+        flag(f"{DETAIL_CHART}: chart file or analysis/s4/results/rca.json is missing, heading name check did not run")
     else:
         with open(detail_path, encoding="utf-8") as f:
             detail_chart = json.load(f)
-        dp, di = heading_name_problems(detail_chart)
+        dp, di = heading_name_problems(detail_chart, int(rca_results["years"]["latest_complete"]))
         for msg in dp:
             flag(msg)
         for msg in di:
@@ -778,8 +1011,10 @@ def main():
         with open(hs4_results, encoding="utf-8") as f:
             hs4_res = json.load(f)
         xp, xi = hs4_problems(top5_chart, shift_chart, hs4_res)
-        for cid, ch in ((HS4_TOP5_CHART, top5_chart), (HS4_SHIFT_CHART, shift_chart)):
-            np_, ni = heading_name_problems(ch, cid=cid, col_prefix="HS 4 heading")
+        # Short names are checked against the lead line of each table's own year: the newest year for the top five,
+        # the reference year for the shift table.
+        for cid, ch, yr in ((HS4_TOP5_CHART, top5_chart, hs4_res["years"]["latest"]), (HS4_SHIFT_CHART, shift_chart, hs4_res["years"]["latest_complete"])):
+            np_, ni = heading_name_problems(ch, int(yr), cid=cid, col_prefix="HS 4 heading")
             xp += np_
             xi += ni
         for msg in xp:
@@ -787,6 +1022,22 @@ def main():
         for msg in xi:
             info(msg)
         print("HS 4 tables number and name check:", "passed" if not xp else f"{len(xp)} problem(s)")
+
+    # Plain words in every chart file: hairpieces not wigs, no file paths, no internal ids (DF8, DF10)
+    pp, pi = plain_word_problems(loaded)
+    for msg in pp:
+        flag(msg)
+    for msg in pi:
+        info(msg)
+    print("plain-word check (wig, file paths, internal ids):", "passed" if not pp else f"{len(pp)} problem(s)")
+
+    # The shares that justify the word hairpieces, re-derived from the clean HS 6 file (DF8)
+    hp, hi = hairpieces_share_problems(loaded)
+    for msg in hp:
+        flag(msg)
+    for msg in hi:
+        info(msg)
+    print("hairpieces share check:", "passed" if not hp else f"{len(hp)} problem(s)")
 
     print("=" * 78)
     if infos:
@@ -798,7 +1049,7 @@ def main():
         for p in problems:
             print(" -", p)
         return 1
-    print("All structural checks passed for", len(ids), "chart files, and the s4-fuel-share, s4-labour-rca-lpi, s4-rca-heatmap and HS 4 table number checks and the heading name checks passed.")
+    print("All structural checks passed for", len(ids), "chart files, and the s4-fuel-share, s4-labour-rca-lpi, s4-rca-heatmap and HS 4 table number checks, the heading name checks, the plain-word check and the hairpieces share check passed.")
     return 0
 
 

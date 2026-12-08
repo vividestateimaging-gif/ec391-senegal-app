@@ -30,6 +30,7 @@
     {
       "rank": 1,
       "hs4": "2809",
+      "short_name": "Phosphoric acid",
       "name": "Phosphoric acid",
       "name_official": "Diphosphorus pentaoxide; phosphoric acid; polyphosphoric acids, whether or not chemically defined",
       "hs2": "28",
@@ -41,12 +42,12 @@
       "position_on_rca_alone": 2,
       "file_rank": 1,
       "file_rank_n": 15,
-      "primary": true,
-      "takeaway_name": "Phosphoric acid"
+      "primary": true
     },
     {
       "rank": 2,
       "hs4": "1202",
+      "short_name": "Groundnuts",
       "name": "Ground-nuts, not roasted or otherwise cooked",
       "name_official": "Ground-nuts, not roasted or otherwise cooked, whether or not shelled or broken",
       "hs2": "12",
@@ -58,12 +59,12 @@
       "position_on_rca_alone": 3,
       "file_rank": 2,
       "file_rank_n": 15,
-      "primary": true,
-      "takeaway_name": "Ground-nuts"
+      "primary": true
     },
     {
       "rank": 3,
       "hs4": "2615",
+      "short_name": "Zirconium ores",
       "name": "Niobium, tantalum, vanadium or zirconium ores and concentrates",
       "name_official": "Niobium, tantalum, vanadium or zirconium ores and concentrates",
       "hs2": "26",
@@ -75,12 +76,12 @@
       "position_on_rca_alone": 4,
       "file_rank": 3,
       "file_rank_n": 15,
-      "primary": true,
-      "takeaway_name": "Zirconium ores and concentrates"
+      "primary": true
     },
     {
       "rank": 4,
       "hs4": "2614",
+      "short_name": "Titanium ores",
       "name": "Titanium ores and concentrates",
       "name_official": "Titanium ores and concentrates",
       "hs2": "26",
@@ -92,12 +93,12 @@
       "position_on_rca_alone": 5,
       "file_rank": 2,
       "file_rank_n": 15,
-      "primary": true,
-      "takeaway_name": "Titanium ores and concentrates"
+      "primary": true
     },
     {
       "rank": 5,
       "hs4": "2510",
+      "short_name": "Natural calcium phosphates",
       "name": "Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk",
       "name_official": "Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk",
       "hs2": "25",
@@ -109,38 +110,42 @@
       "position_on_rca_alone": 6,
       "file_rank": 2,
       "file_rank_n": 15,
-      "primary": true,
-      "takeaway_name": "Natural calcium phosphates"
+      "primary": true
     }
   ],
   "top5_share_pct": 17.8,
   "strict_top5": [
     {
       "hs4": "5506",
+      "short_name": "Synthetic staple fibres",
       "name": "Synthetic staple fibres, carded, combed or otherwise processed for spinning",
       "rca": 392.1,
       "share_pct": 0.6
     },
     {
       "hs4": "2809",
+      "short_name": "Phosphoric acid",
       "name": "Phosphoric acid",
       "rca": 242.37,
       "share_pct": 6.6
     },
     {
       "hs4": "1202",
+      "short_name": "Groundnuts",
       "name": "Ground-nuts, not roasted or otherwise cooked",
       "rca": 213.34,
       "share_pct": 4.6
     },
     {
       "hs4": "2615",
+      "short_name": "Zirconium ores",
       "name": "Niobium, tantalum, vanadium or zirconium ores and concentrates",
       "rca": 173.88,
       "share_pct": 1.7
     },
     {
       "hs4": "2614",
+      "short_name": "Titanium ores",
       "name": "Titanium ores and concentrates",
       "rca": 151.46,
       "share_pct": 2.5
@@ -149,6 +154,7 @@
   "skipped_above_floor": [
     {
       "hs4": "5506",
+      "short_name": "Synthetic staple fibres",
       "name": "Synthetic staple fibres, carded, combed or otherwise processed for spinning",
       "rca": 392.1,
       "share_pct": 0.6,
@@ -157,8 +163,9 @@
   ],
   "chapter_niche_heading": {
     "hs2": "67",
-    "chapter_label": "HS 67 Feathers, artificial flowers, hair articles",
+    "chapter_label": "HS 67 Hairpieces, feathers, artificial flowers",
     "hs4": "6704",
+    "short_name": "Hairpieces",
     "name": "Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair or of textile materials",
     "rca": 70.26,
     "share_pct": 1.2,
@@ -183,8 +190,8 @@
   "shift_table": [
     {
       "hs4": "2809",
+      "short_name": "Phosphoric acid",
       "name": "Phosphoric acid",
-      "takeaway_name": "Phosphoric acid",
       "hs2": "28",
       "chapter_label": "HS 28 Inorganic chemicals (phosphoric acid)",
       "rca_from": 149.05,
@@ -196,8 +203,8 @@
     },
     {
       "hs4": "2614",
+      "short_name": "Titanium ores",
       "name": "Titanium ores and concentrates",
-      "takeaway_name": "Titanium ores and concentrates",
       "hs2": "26",
       "chapter_label": "HS 26 Ores, slag and ash",
       "rca_from": 0.0,
@@ -209,8 +216,8 @@
     },
     {
       "hs4": "2615",
+      "short_name": "Zirconium ores",
       "name": "Niobium, tantalum, vanadium or zirconium ores and concentrates",
-      "takeaway_name": "Zirconium ores and concentrates",
       "hs2": "26",
       "chapter_label": "HS 26 Ores, slag and ash",
       "rca_from": 1.6e-05,
@@ -222,8 +229,8 @@
     },
     {
       "hs4": "1202",
+      "short_name": "Groundnuts",
       "name": "Ground-nuts, not roasted or otherwise cooked",
-      "takeaway_name": "Ground-nuts",
       "hs2": "12",
       "chapter_label": "HS 12 Oil seeds (groundnuts)",
       "rca_from": 65.66,
@@ -235,8 +242,8 @@
     },
     {
       "hs4": "2104",
+      "short_name": "Soups and broths",
       "name": "Soups and broths and preparations therefor",
-      "takeaway_name": "Soups and broths and preparations therefor",
       "hs2": "21",
       "chapter_label": "HS 21 Misc. edible preparations",
       "rca_from": 208.56,
@@ -248,8 +255,8 @@
     },
     {
       "hs4": "1508",
+      "short_name": "Groundnut oil",
       "name": "Ground-nut oil and its fractions",
-      "takeaway_name": "Ground-nut oil and its fractions",
       "hs2": "15",
       "chapter_label": "HS 15 Animal and vegetable oils",
       "rca_from": 765.86,
@@ -261,10 +268,10 @@
     },
     {
       "hs4": "6704",
+      "short_name": "Hairpieces",
       "name": "Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair or of textile materials",
-      "takeaway_name": "False beards",
       "hs2": "67",
-      "chapter_label": "HS 67 Feathers, artificial flowers, hair articles",
+      "chapter_label": "HS 67 Hairpieces, feathers, artificial flowers",
       "rca_from": 77.19,
       "rca_to": 76.02,
       "rca_latest": 70.26,
@@ -274,8 +281,8 @@
     },
     {
       "hs4": "2510",
+      "short_name": "Natural calcium phosphates",
       "name": "Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk",
-      "takeaway_name": "Natural calcium phosphates",
       "hs2": "25",
       "chapter_label": "HS 25 Salt, stone, cement, phosphates",
       "rca_from": 57.7,
@@ -287,8 +294,8 @@
     },
     {
       "hs4": "0801",
+      "short_name": "Cashew nuts",
       "name": "Coconuts, Brazil nuts and cashew nuts, fresh or dried",
-      "takeaway_name": "Nuts",
       "hs2": "08",
       "chapter_label": "HS 08 Fruit and nuts",
       "rca_from": 32.85,
@@ -300,8 +307,8 @@
     },
     {
       "hs4": "0303",
+      "short_name": "Frozen fish",
       "name": "Fish, frozen",
-      "takeaway_name": "Fish, frozen",
       "hs2": "03",
       "chapter_label": "HS 03 Fish and seafood",
       "rca_from": 64.6,
@@ -313,8 +320,8 @@
     },
     {
       "hs4": "2523",
+      "short_name": "Cement",
       "name": "Portland cement, aluminous cement, slag cement, supersulphate cement and similar hydraulic cements",
-      "takeaway_name": "Cement",
       "hs2": "25",
       "chapter_label": "HS 25 Salt, stone, cement, phosphates",
       "rca_from": 68.83,
@@ -326,8 +333,8 @@
     },
     {
       "hs4": "0307",
+      "short_name": "Molluscs",
       "name": "Molluscs, whether in shell or not, live, fresh, chilled, frozen, dried, salted or in brine",
-      "takeaway_name": "Molluscs and other aquatic invertebrates",
       "hs2": "03",
       "chapter_label": "HS 03 Fish and seafood",
       "rca_from": 34.62,
@@ -339,8 +346,8 @@
     },
     {
       "hs4": "1604",
+      "short_name": "Prepared or preserved fish",
       "name": "Prepared or preserved fish",
-      "takeaway_name": "Prepared or preserved fish",
       "hs2": "16",
       "chapter_label": "HS 16 Prepared meat and fish",
       "rca_from": 4.56,
@@ -352,8 +359,8 @@
     },
     {
       "hs4": "7214",
+      "short_name": "Hot-rolled steel bars and rods",
       "name": "Other bars and rods of iron or non-alloy steel, not further worked than forged, hot-rolled, hot-drawn or hot-extruded, but including those twisted after rolling",
-      "takeaway_name": "Iron or non-alloy steel",
       "hs2": "72",
       "chapter_label": "HS 72 Iron and steel",
       "rca_from": 4.46,
@@ -365,8 +372,8 @@
     },
     {
       "hs4": "7215",
+      "short_name": "Other steel bars and rods",
       "name": "Other bars and rods of iron or non-alloy steel",
-      "takeaway_name": "Iron or non-alloy steel",
       "hs2": "72",
       "chapter_label": "HS 72 Iron and steel",
       "rca_from": 67.42,
@@ -378,8 +385,8 @@
     },
     {
       "hs4": "0302",
+      "short_name": "Fresh or chilled fish",
       "name": "Fish, fresh or chilled",
-      "takeaway_name": "Fish, fresh or chilled",
       "hs2": "03",
       "chapter_label": "HS 03 Fish and seafood",
       "rca_from": 18.03,
@@ -391,8 +398,8 @@
     },
     {
       "hs4": "2402",
+      "short_name": "Cigarettes",
       "name": "Cigars, cheroots, cigarillos and cigarettes, of tobacco or of tobacco substitutes",
-      "takeaway_name": "Cigarettes",
       "hs2": "24",
       "chapter_label": "HS 24 Tobacco",
       "rca_from": 13.12,
@@ -404,8 +411,8 @@
     },
     {
       "hs4": "7108",
+      "short_name": "Gold",
       "name": "Gold unwrought or in semi-manufactured forms, or in powder form",
-      "takeaway_name": "Metals",
       "hs2": "71",
       "chapter_label": "HS 71 Gold, precious stones",
       "rca_from": 5.82,
@@ -417,8 +424,8 @@
     },
     {
       "hs4": "0306",
+      "short_name": "Shrimps and other crustaceans",
       "name": "Crustaceans, whether in shell or not, live, fresh, chilled, frozen, dried, salted or in brine",
-      "takeaway_name": "Crustaceans",
       "hs2": "03",
       "chapter_label": "HS 03 Fish and seafood",
       "rca_from": 11.54,
@@ -430,8 +437,8 @@
     },
     {
       "hs4": "2710",
+      "short_name": "Petroleum oils other than crude",
       "name": "Petroleum oils and oils obtained from bituminous minerals, other than crude",
-      "takeaway_name": "Petroleum oils and oils from bituminous minerals",
       "hs2": "27",
       "chapter_label": "HS 27 Mineral fuels and oils",
       "rca_from": 1.25,
@@ -443,8 +450,8 @@
     },
     {
       "hs4": "1901",
+      "short_name": "Food preparations of flour",
       "name": "Food preparations of flour, groats, meal, starch or malt extract",
-      "takeaway_name": "Food preparations",
       "hs2": "19",
       "chapter_label": "HS 19 Cereal and flour preparations",
       "rca_from": 13.34,
@@ -456,8 +463,8 @@
     },
     {
       "hs4": "1006",
+      "short_name": "Rice",
       "name": "Rice",
-      "takeaway_name": "Rice",
       "hs2": "10",
       "chapter_label": "HS 10 Cereals",
       "rca_from": 9.32,
@@ -469,8 +476,8 @@
     },
     {
       "hs4": "7204",
+      "short_name": "Ferrous waste and scrap",
       "name": "Ferrous waste and scrap",
-      "takeaway_name": "Ferrous waste and scrap",
       "hs2": "72",
       "chapter_label": "HS 72 Iron and steel",
       "rca_from": 4.22,
@@ -482,8 +489,8 @@
     },
     {
       "hs4": "0304",
+      "short_name": "Fish fillets",
       "name": "Fish fillets and other fish meat, fresh, chilled or frozen",
-      "takeaway_name": "Fish",
       "hs2": "03",
       "chapter_label": "HS 03 Fish and seafood",
       "rca_from": 8.66,
@@ -495,8 +502,8 @@
     },
     {
       "hs4": "0402",
+      "short_name": "Concentrated milk and cream",
       "name": "Milk and cream, concentrated or containing added sugar or other sweetening matter",
-      "takeaway_name": "Dairy produce",
       "hs2": "04",
       "chapter_label": "HS 04 Dairy, eggs, honey",
       "rca_from": 9.63,
@@ -508,8 +515,8 @@
     },
     {
       "hs4": "8901",
+      "short_name": "Cargo ships and other vessels",
       "name": "Cruise ships, excursion boats, ferry-boats, cargo ships, barges and similar vessels for the transport of persons or goods",
-      "takeaway_name": "Vessels",
       "hs2": "89",
       "chapter_label": "HS 89 Ships and boats",
       "rca_from": 4.07,
@@ -521,8 +528,8 @@
     },
     {
       "hs4": "2709",
+      "short_name": "Crude petroleum oils",
       "name": "Petroleum oils and oils obtained from bituminous minerals, crude",
-      "takeaway_name": "Oils",
       "hs2": "27",
       "chapter_label": "HS 27 Mineral fuels and oils",
       "rca_from": 0.000435,
@@ -534,8 +541,8 @@
     },
     {
       "hs4": "2401",
+      "short_name": "Unmanufactured tobacco",
       "name": "Unmanufactured tobacco",
-      "takeaway_name": "Unmanufactured tobacco",
       "hs2": "24",
       "chapter_label": "HS 24 Tobacco",
       "rca_from": 14.14,
@@ -547,8 +554,8 @@
     },
     {
       "hs4": "2403",
+      "short_name": "Smoking tobacco",
       "name": "Other manufactured tobacco and manufactured tobacco substitutes",
-      "takeaway_name": "Tobacco",
       "hs2": "24",
       "chapter_label": "HS 24 Tobacco",
       "rca_from": 50.21,

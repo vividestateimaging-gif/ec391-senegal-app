@@ -284,7 +284,7 @@
    "retrieved": "2026-11-08"
   },
   {
-   "name": "World Bank country metadata (regions) via data/clean/regions.csv",
+   "name": "World Bank country metadata (regions)",
    "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
    "retrieved": "2026-11-07"
   }

@@ -10,6 +10,76 @@
    "page": 36,
    "para": "3.35"
   },
+  "single_entry": {
+   "values": {},
+   "quote": "With a view to introducing a single entry point system within WAEMU (free movement 10) under which goods can move freely once duties and taxes have been paid at the first point of entry into the community market, the Commission is working to help member States",
+   "tag": "W3",
+   "page": 34,
+   "para": "3.24"
+  },
+  "origin_regime": {
+   "values": {
+    "since": 1996,
+    "revised": 2001
+   },
+   "quote": "Preferential rules of origin governing intra -WAEMU trade still come under a regime dating back to 1996 and revised in 2001 18, which retains MFN customs duty on intra -community trade except in certain cases and for the following products, deemed to be of WAEMU origin",
+   "tag": "W3",
+   "page": 36,
+   "para": "3.34"
+  },
+  "origin_dual": {
+   "values": {},
+   "quote": "These regulations not only require approval of the firm as producer of the goods in question in a member Stat e (eligibility of the firm), but also approval of the product in terms of the origin criteria (admissibility of the product), in other words, dual approval",
+   "tag": "W3",
+   "page": 36,
+   "para": "3.35"
+  },
+  "origin_zones": {
+   "values": {},
+   "quote": "The status of originating industrial product may only be conferred on goods processed under the special procedures involving suspension or partial or total exemption from entry duty on the inputs (for example, free zones), unless the MFN duties and taxes due have been pai d",
+   "tag": "W3",
+   "page": 36,
+   "para": "3.36"
+  },
+  "origin_ecowas": {
+   "values": {},
+   "quote": "Senegal applies WAEMU's rules of origin (common report, section 3.2 ) , which for the main part have been harmonized with those of ECOWAS",
+   "tag": "W2",
+   "page": 21,
+   "para": "3.15"
+  },
+  "origin_senegal": {
+   "values": {
+    "year": 2016,
+    "firms": 348,
+    "products": 1478
+   },
+   "quote": "A t the end of 2016, 348 Senegalese companies had been approved for the community preferential regime with a total of 1,478 products",
+   "tag": "W2",
+   "page": 21,
+   "para": "3.15"
+  },
+  "origin_limits": {
+   "values": {},
+   "quote": "Within WAEMU/ECOWAS, full exemption from import duties and taxes is in principle given for products from the ECOWAS area 29 when they are considered as originating, but the implementation of this provision has encountered pro blems which considerably limit its scope (section 3.1.3)",
+   "tag": "W3",
+   "page": 42,
+   "para": "3.48",
+   "section": {
+    "number": "3.1.3",
+    "title": "Rules of origin",
+    "page": 36
+   }
+  },
+  "zone_inputs": {
+   "values": {
+    "years": 25
+   },
+   "quote": "Enterprises approved under the ZES regime may be granted tax and customs concessions for up to 25 ye ars.23 These include: imports of goods, raw materials and equipment free of all duties and taxes levied at the customs cordon",
+   "tag": "W2",
+   "page": 18,
+   "para": "2.34"
+  },
   "origin_treaty": {
    "values": {
     "pct": 40,

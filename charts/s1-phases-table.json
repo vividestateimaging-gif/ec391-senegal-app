@@ -79,7 +79,7 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "Growth rates are compound yearly rates between the last year of the previous phase and the last year of the phase (phase 1 starts from 1960), so the three growth columns fit together: (1 + GDP growth) = (1 + population growth) x (1 + per-person growth). Real GDP is WDI real GDP per person (NY.GDP.PCAP.KD, constant 2015 US$) times population (SP.POP.TOTL). Phase years and names follow research/profile-brief.md, section 6, and each phase opens on the dated events in s1-timeline-events. Phase 5 covers only 2 years of data.",
+ "note": "Growth rates are compound yearly rates between the last year of the previous phase and the last year of the phase (phase 1 starts from 1960), so the three growth columns fit together: (1 + GDP growth) = (1 + population growth) x (1 + per-person growth). Real GDP is WDI real GDP per person (NY.GDP.PCAP.KD, constant 2015 US$) times population (SP.POP.TOTL). Phase years and names follow section 6 of our country profile research brief, and each phase opens on the dated events in s1-timeline-events. Phase 5 covers only 2 years of data.",
  "takeaway": "From 1960 to 1993 population grew faster than the economy, so income per person fell. It has risen in every phase since the 1994 devaluation, fastest in the oil years (4.1% a year, 2024 to 2025) after 2.4% a year under the Plan Senegal Emergent.",
  "rubric_rows": [
   "1.2"

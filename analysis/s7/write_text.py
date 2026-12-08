@@ -87,6 +87,7 @@ charts71 = "s7-tariff-ranks, s7-tariff-peers, s7-bound-applied, s7-cet-bands"
 
 # ---------------------------------------------------------------- 7.2
 ma = T["market_access"]
+ro = T["rules_of_origin"]
 dep = A["depth"]
 sp = A["scope_phrase"]
 row72 = (f"**{tk('s7-agreements')}** Dates and scope: WAEMU signed {c.iso_date(A['waemu']['treaty_signed'])}, in force "
@@ -94,14 +95,27 @@ row72 = (f"**{tk('s7-agreements')}** Dates and scope: WAEMU signed {c.iso_date(A
          f"({sp['688']}). ECOWAS revised treaty signed {c.iso_date(A['ecowas']['revised_signed'])}, in "
          f"force {c.iso_date(A['ecowas']['in_force_wto'])} ({sp['367']}). AfCFTA in force "
          f"{c.iso_date(A['afcfta']['in_force'])} ({sp['988']}). The preferences matter: in Senegal's top "
-         f"markets the normal MFN duty would average {pct(ma['mfn_weighted'])}, but after preferences it pays "
-         f"{pct(ma['after_pref'])} and {pct(ma['duty_free_value'], 0)} of export value enters duty-free (s7-market-access).")
+         f"markets the normal MFN duty would average {pct(ma['mfn_weighted'])}. With the best preference each good can "
+         f"claim, the duty falls to {pct(ma['after_pref'])} and {pct(ma['duty_free_value'], 0)} of export value could "
+         f"enter duty-free (s7-market-access). That is the best case, because the WTO measures each margin against \"the "
+         f"{ma['method']['margin']}\". Rules of origin decide which goods get the regional preference. As of the "
+         f"{ro['review_year']} WTO review, an industrial good made with inputs from outside WAEMU must change its "
+         f"four-digit tariff heading or have at least {ro['pct']}% of its ex-factory price added inside the bloc (para "
+         f"{ro['para_rule']}), the firm and each product need approval, and ECOWAS's rules are mostly the same. Goods "
+         f"made with duty-free inputs, as in free zones, qualify only once those duties are paid (para "
+         f"{ro['para_zones']}), and problems in applying duty-free entry for originating goods "
+         f"\"{ro['limit_words']}\" (para {ro['para_limits']}). At the end of {ro['senegal']['year']}, "
+         f"{ro['senegal']['firms']} Senegalese firms were approved, with {fmt(ro['senegal']['products'], 0)} products "
+         f"(s7-market-access).")
 charts72 = "s7-agreements, s7-market-access"
 
 # ---------------------------------------------------------------- 7.3
 # The chart takeaway already gives the member counts and the key dates, so the row adds only what it lacks.
 e = A["ecowas"]
-row73 = (f"**{tk('s7-integration-stages')}** The ECOWAS exit date is from the BCEAO. Both blocs have applied the ECOWAS "
+cub = A["waemu"]["cu_bceao"]
+row73 = (f"**{tk('s7-integration-stages')}** WAEMU's customs union date is the WTO's, and the BCEAO chronology gives the "
+         f"same date in its table row for {cub['year']} (page {cub['pdf_page']} of the PDF). The ECOWAS exit date is "
+         f"from the BCEAO. Both blocs have applied the ECOWAS "
          f"common external tariff since {e['cet_start']}, and neither is a full common market yet. "
          f"{tk('s7-bloc-members')}")
 charts73 = "s7-integration-stages, s7-bloc-members, s7-cet-bands"
@@ -211,7 +225,8 @@ dq = [
     f"{c.iso_date(A['afcfta']['in_force'])} in "
     f"the WTO database and the AU status list but {A['afcfta']['au_page_date']} on one AU web page (we use the WTO "
     f"date). The WAEMU Treaty is dated {c.iso_date(A['waemu']['treaty_signed'])} by the BCEAO and the WTO database but "
-    f"{BF['waemu_date_w3']['values']['date']} by the {TPR_YEAR} WTO review (we use the first).",
+    f"{BF['waemu_date_w3']['values']['date']} by the {TPR_YEAR} WTO review ({c.para(BF['waemu_date_w3']['cites'][0])}, "
+    f"we use the first).",
     f"- The {TPR_YEAR} WTO review is the newest WTO review of Senegal, so facts drawn from it are labelled with its "
     f"year on the charts.",
     f"- WAEMU's rule of origin differs by source. The WTO's factual presentation of the treaty signed in "

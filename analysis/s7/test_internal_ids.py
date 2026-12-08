@@ -6,6 +6,8 @@
    on an id anywhere else.
 3. The guard's pattern catches every sample that the finder's own pattern (read from scripts/find_internal_ids.py)
    catches, so a passing build cannot leave a line or chart for the finder to list.
+4. The file-path guard (plain words everywhere, Cayden's decision of 1 Dec 2026) passes every charts/s7-*.json,
+   stops on the four paths that were in s7 charts before 7 Dec 2026, and leaves the script field and source URLs alone.
 Run: .venv/bin/python analysis/s7/test_internal_ids.py   (after run_all.py)
 """
 from __future__ import annotations
@@ -74,6 +76,24 @@ if m:
     clean = ["G19_STATUS", "G20", "HS 67", "CFAF 100 million", "2026-11-08", "s7-agreements", "WAEMU"]
     false_hits = [s for s in clean if c.INTERNAL_ID.search(s)]
     check("guard pattern leaves plain tokens alone", not false_hits, f"hit {false_hits}")
+
+# 4. file paths
+bad = [f.stem for f in files if stops(c.check_file_paths, json.loads(f.read_text(encoding="utf-8")))]
+check(f"path guard passes all {len(files)} s7 charts", not bad and len(files) > 0, f"stopped on {bad}")
+old_paths = {"note": "from data/clean/fdi_by_source.csv, the file section 6 uses",
+             "source name": "World Bank country metadata via data/clean/regions.csv (Sub-Saharan Africa list)",
+             "takeaway": "as listed in config/peers.json", "column": "Partner (policy_bits.csv)"}
+for where, text in old_paths.items():
+    chart = {**base, "sources": [{"name": text, "url": "https://example.org", "retrieved": "2026-11-07"}]} \
+        if where == "source name" else {**base, "data": {"columns": [text], "rows": []}} if where == "column" \
+        else {**base, where: text}
+    check(f"path guard stops on an old path in a {where}", stops(c.check_file_paths, chart))
+addr = {**base, "script": "analysis/s7/agreements.py",
+        "sources": [{"name": "BCEAO, chronology", "url": "https://example.org/data/raw/Chronologie.pdf",
+                     "retrieved": "2026-11-07"}]}
+check("path guard leaves the script field and source URLs alone", not stops(c.check_file_paths, addr))
+plain = {**base, "note": "Metadata/regions, HS 67, Law 2017-06, s7-agreements, 30% value added, e.g. WAEMU."}
+check("path guard leaves plain text alone", not stops(c.check_file_paths, plain))
 
 print(f"\n{fails} failure(s)")
 sys.exit(1 if fails else 0)

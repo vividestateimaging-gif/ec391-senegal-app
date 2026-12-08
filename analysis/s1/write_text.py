@@ -237,6 +237,7 @@ def quality_block(I: dict, H: dict, P: dict) -> list[str]:
     le_u, le = H["undp"]["HDR.le"], H["wdi"]["SP.DYN.LE00.IN"]
     w = P["wdi"]
     need(chk["E04_matches"] and chk["E11_matches"], "the numbers inside the event texts match WDI")
+    event_name = {e["id"]: e["label"] for e in I["events"]}  # readers see the event's name, never its id
     edges = []
     for code, name in [("SE.PRM.ENRR", "primary"), ("SE.SEC.ENRR", "secondary")]:
         e = H["enrollment_gap_edges"].get(code)
@@ -247,13 +248,15 @@ def quality_block(I: dict, H: dict, P: dict) -> list[str]:
         f" Across the latest gap the series go {and_join(edges)}. The data cannot show whether enrollment "
         f"changed or the series was revised, so compare levels across the gap with care." if edges else "")
     return [
-        f"- Two separate downloads of WDI real GDP per person (macro_longrun.csv and t16_sen_longrun_wdi.csv) "
-        f"agree exactly for Senegal (largest gap {f(pe['check_max_gap_vs_t16'], 1)}). Compounding WDI's yearly real "
+        f"- Two separate downloads of WDI real GDP per person, our all-economy file and the Senegal file of our "
+        f"country profile research (`macro_longrun.csv` and `t16_sen_longrun_wdi.csv`), agree exactly for Senegal "
+        f"(largest gap {f(pe['check_max_gap_vs_t16'], 1)}). Compounding WDI's yearly real "
         f"GDP growth rates gives the same {t['first_year']} to {t['last_year']} multiple "
         f"({f(t['check_gdp_multiple_from_growth_rates'], 2)} against {f(t['gdp_multiple'], 2)}).",
         f"- The numbers written inside two event texts were re-checked against WDI: 2020 growth of "
-        f"{f(chk['E11_growth_2020_data'], 1)}% (event E11) and external debt falling from "
-        f"{f(chk['E04_data'][0], 0)}% to {f(chk['E04_data'][1], 0)}% of GNI (event E04). Both match.",
+        f"{f(chk['E11_growth_2020_data'], 1)}% (event: {event_name['E11']}) and external debt falling from "
+        f"{f(chk['E04_data'][0], 0)}% to {f(chk['E04_data'][1], 0)}% of GNI (event: {event_name['E04']}). "
+        f"Both match.",
         f"- The {t['last_year']} income and population values are from the latest WDI release and may be revised.",
         f"- Our HDI ranks match UNDP's published ranks for all {hx['official_rank_n']} economies "
         f"({hx['rank_mismatches_all_economies']} mismatches).",
@@ -271,9 +274,10 @@ def quality_block(I: dict, H: dict, P: dict) -> list[str]:
         f"year, against WDI's {f(w['pop'], 0)} for {w['pop_year']}. Area: the WTO's {P['wto_area_year']} review "
         f"gives {P['wto_area_km2']} km2, against WDI's {f(w['surface_km2'], 0)}. Senegal's latest census (ANSD) is "
         f"not in our clean data.",
-        f"- The facts table uses {len(P['claims_used'])} claims from research/profile-brief.md. "
-        f"analysis/s1/profile.py checks each phrase against its quote and reads every number out of a quote or "
-        f"WDI. All its sources are World Bank, WTO or BCEAO documents.",
+        f"- The facts table uses {len(P['claims_used'])} claims from our country profile research brief "
+        f"(`research/profile-brief.md`). The script that builds it (`analysis/s1/profile.py`) checks each phrase "
+        f"against its quote and reads every number out of a quote or WDI. All its sources are World Bank, WTO or "
+        f"BCEAO documents.",
     ]
 
 

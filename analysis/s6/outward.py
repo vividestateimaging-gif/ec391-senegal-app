@@ -217,7 +217,7 @@ def main() -> None:
                  f"{f(o['total'])} million US dollars. Derived: what each destination economy reports as investment from "
                  f"Senegal, end-{der_last}, total {f(d['total'])} million, missing destinations that keep figures confidential "
                  f"({c.names_list([c.nm(k) for k in d['confidential']])}). WAEMU and ECOWAS membership is for the year shown "
-                 f"(config/peers.json). "
+                 f"(our member list for each bloc, with exit dates). "
                  + (f"Of the {c.num_word(len(d_top))} largest destinations in the partners' reports, Senegal's own report "
                     f"does not list {c.names_list([c.nm(k) for k in d_new])}. " if d_new else "")
                  + f"No source splits Senegal's outward FDI by sector. We searched "

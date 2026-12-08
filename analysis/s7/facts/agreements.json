@@ -34,6 +34,11 @@
   ],
   "n": 8,
   "cu_date": "1 January 2000",
+  "cu_bceao": {
+   "year": 2000,
+   "pdf_page": 86,
+   "printed_page": "83"
+  },
   "origin_pct": "30",
   "origin_para": "3.35",
   "origin_pct_treaty_annex": "40",

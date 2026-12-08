@@ -3,8 +3,9 @@
 
 Builds the clean files behind research/profile-brief.md from the raw files in
 data/raw/*/T1.6/. Nothing here is typed in by hand except the timeline event
-wording and the evidence quotes, and every evidence quote is checked against
-its raw file when the script runs. If a quote is not found, the script stops.
+wording, the evidence quotes and the page and paragraph pinpoints (PINPOINTS),
+and every evidence quote and pinpoint is checked against its raw file when the
+script runs. If a quote or pinpoint is not found, the script stops.
 
 Run from the repo root:
     python3 scripts/t16_profile_data.py
@@ -367,7 +368,8 @@ SRC = {
     # comparison month of Tableau 11 (exports by grouped product, million FCFA, PDF page 13), where the LNG line
     # "GAZ NATUREL LIQUEFIE" reads 9 004. That is the first month with a positive LNG value in any bulletin
     # (data/clean/ansd_bmsce_monthly.csv, series exports_lng), and it is E12's evidence for the first LNG exports in
-    # 2025. It replaces the BCEAO March 2026 monetary policy report in E12 (the report stays in SRC for brief claim C58).
+    # 2025. From 2026-11-30 to 2026-12-08 it replaced the BCEAO March 2026 monetary policy report in E12. Since fix
+    # F-20261207-5 (Cayden's decision 3 of Dec 1, DF3) the two sit side by side (see E12 and PINPOINTS below).
     "ANSD-BMSCE2605": ("ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), May 2026 (Tableau 11, PDF page 13: LNG exports of May 2025)",
                        "https://www.ansd.sn/sites/default/files/2026-07/BMSCE_MAI_2026.pdf",
                        ANSD / "bmsce_2026_05.pdf"),
@@ -462,16 +464,42 @@ EVENTS = [
      "Real GDP growth falls to 1.3% in 2020 as the COVID-19 pandemic hits.",
      [("WB-MPO2404", "as seen during the COVID-19 pandemic")],
      [("NY.GDP.MKTP.KD.ZG", 2020, 1.3)], []),
-    # E12's evidence for the 2025 LNG exports is ANSD's export line (fix F-20261129-5). The BCEAO March 2026 monetary
-    # policy report was dropped from E12 by decision G3.1 and the World Bank's June 2024 expectation ("poised to
-    # commence production in 2025") by G3.2, which allows citing it "if at all". Both quotes stay in BRIEF_CLAIMS.
+    # E12's evidence for the 2025 LNG exports is ANSD's export line (fix F-20261129-5) and, again since fix
+    # F-20261207-5, BCEAO's March 2026 monetary policy report. Decision G3.1 had dropped the report on a checker's
+    # finding that it held no LNG-shipment statement. It does (paragraph 112, PDF page 44), so Cayden's decision 3 of
+    # Dec 1 (DF3) puts it back, with its paragraph and page checked through PINPOINTS below. The World Bank's June
+    # 2024 expectation ("poised to commence production in 2025") stays out (G3.2 allows citing it "if at all"). Both
+    # quotes also stay in BRIEF_CLAIMS.
     ("E12", "optional", "2025", "year", 2025, "First LNG exports (2025)",
      "The first well of the offshore GTA gas field opens on 31 December 2024 and Senegal ships its first liquefied natural gas in 2025. GTA straddles the sea border with Mauritania.",
      [("BCEAO-BDP24", "l'ouverture du premier puits de Grand Tortue Ahmeyim (GTA, 31 décembre)"),
       ("ANSD-BMSCE2605", "GAZ NATUREL LIQUEFIE"),
       ("ANSD-BMSCE2605", "9 004"),
+      ("BCEAO-RPM2603", "démarrage des expéditions de gaz naturel liquéfié au Sénégal"),
       ("WB-CPF20", "The Grand Tortue/Ahmeyim (GTA) gas field, straddling the maritime border between Mauritania and Senegal")], [], []),
 ]
+
+# Pinpoints printed after a source's name in one event's row of t16_timeline_events.csv (source_names column), as
+# "(paragraph N, PDF page M)". Each is checked on its PDF page when the script runs: the paragraph number followed by
+# the paragraph's opening words, then the event's quote later on the same page. Every key must name an event quote.
+# (event id, source code) -> (PDF page, 1-based; paragraph number; opening words of the paragraph; quote)
+# Added 2026-12-08 (fix F-20261207-5, DF3): paragraph 112 of BCEAO's March 2026 report, on 2025, lists the start of
+# LNG shipments from Senegal among the reasons the WAEMU current account deficit narrowed.
+PINPOINTS = {
+    ("E12", "BCEAO-RPM2603"): (44, "112", "Sur l'année 2025, le déficit du compte courant",
+                               "démarrage des expéditions de gaz naturel liquéfié au Sénégal"),
+}
+
+
+def check_pinpoint(path: Path, page: int, para: str, opening: str, quote: str) -> None:
+    """Paragraph number and opening words, then the quote, all on one PDF page (1-based), with norm() matching."""
+    from pypdf import PdfReader
+
+    txt = norm(PdfReader(str(path)).pages[page - 1].extract_text() or "")
+    start = txt.find(norm(f"{para}. {opening}"))
+    if start < 0 or txt.find(norm(quote), start) < 0:
+        sys.exit(f"PINPOINT CHECK FAILED in {path.relative_to(ROOT)}, PDF page {page}: paragraph {para} "
+                 f"({opening!r}) followed by {quote!r}")
 
 
 def build_events(wdi_df):
@@ -503,6 +531,16 @@ def build_events(wdi_df):
                 files += [str((WDI / f"SEN_{w[0]}.json").relative_to(ROOT)) for w in wdi_checks]
             else:
                 files.append(str(SRC[c][2].relative_to(ROOT)))
+        names = []
+        for c in src_codes:
+            name = SRC[c][0]
+            if (eid, c) in PINPOINTS:
+                page, para, opening, quote = PINPOINTS[(eid, c)]
+                if (c, quote) not in quotes:
+                    sys.exit(f"PINPOINT {eid} {c}: {quote!r} is not one of the event's quotes")
+                check_pinpoint(SRC[c][2], page, para, opening, quote)
+                name = f"{name} (paragraph {para}, PDF page {page})"
+            names.append(name)
         rows.append(
             {
                 "event_id": eid,
@@ -513,7 +551,7 @@ def build_events(wdi_df):
                 "label": label,
                 "description": desc,
                 "source_codes": " | ".join(src_codes),
-                "source_names": " | ".join(SRC[c][0] for c in src_codes),
+                "source_names": " | ".join(names),
                 "source_urls": " | ".join(
                     SRC[c][1].format(code=wdi_checks[0][0]) if c == "WDI" else SRC[c][1] for c in src_codes
                 ),
@@ -523,6 +561,10 @@ def build_events(wdi_df):
                 "evidence_checked_by_script": True,
             }
         )
+    used = {(r["event_id"], c) for r in rows for c in r["source_codes"].split(" | ")}
+    unused = sorted(set(PINPOINTS) - used)
+    if unused:
+        sys.exit(f"PINPOINTS name sources that no event uses: {unused}")
     return pd.DataFrame(rows)
 
 

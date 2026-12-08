@@ -86,7 +86,7 @@
    "retrieved": "2026-11-07"
   },
   {
-   "name": "WITS product metadata, HS sector groups (basis of config/product_groups.csv)",
+   "name": "WITS product metadata, HS sector groups (basis of this site's product groups)",
    "url": "https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSector.xlsx",
    "retrieved": "2026-11-07"
   }

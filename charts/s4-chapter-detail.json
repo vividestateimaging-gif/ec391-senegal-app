@@ -9,29 +9,33 @@
       "HS chapter",
       "RCA 2023",
       "Chapter share of Senegal's exports (%)",
-      "Leading 4-digit heading (official HS 2002 name, shortened as the note explains)",
+      "Leading 4-digit heading (our short name)",
+      "Official HS 2002 name of the heading (shortened as the note explains)",
       "Heading's share of the chapter (%)"
     ],
     "rows": [
       [
-        "HS 67 Feathers, artificial flowers, hair articles",
+        "HS 67 Hairpieces, feathers, artificial flowers",
         31.53,
         1.2,
-        "HS 6704 Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair or of textile materials",
+        "HS 6704 Hairpieces",
+        "Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair or of textile materials",
         99.2
       ],
       [
         "HS 25 Salt, stone, cement, phosphates",
         17.02,
         6.0,
-        "HS 2523 Portland cement, aluminous cement, slag cement, supersulphate cement and similar hydraulic cements",
+        "HS 2523 Cement",
+        "Portland cement, aluminous cement, slag cement, supersulphate cement and similar hydraulic cements",
         46.6
       ],
       [
         "HS 03 Fish and seafood",
         14.92,
         8.6,
-        "HS 0303 Fish, frozen",
+        "HS 0303 Frozen fish",
+        "Fish, frozen",
         55.9
       ],
       [
@@ -39,6 +43,7 @@
         9.88,
         2.7,
         "HS 1604 Prepared or preserved fish",
+        "Prepared or preserved fish",
         63.6
       ],
       [
@@ -46,34 +51,39 @@
         9.81,
         8.4,
         "HS 2809 Phosphoric acid",
+        "Phosphoric acid",
         98.7
       ],
       [
         "HS 27 Mineral fuels and oils",
         1.3,
         18.7,
-        "HS 2710 Petroleum oils and oils obtained from bituminous minerals, other than crude",
+        "HS 2710 Petroleum oils other than crude",
+        "Petroleum oils and oils obtained from bituminous minerals, other than crude",
         96.9
       ],
       [
         "HS 71 Gold, precious stones",
         4.31,
         17.9,
-        "HS 7108 Gold unwrought or in semi-manufactured forms, or in powder form",
+        "HS 7108 Gold",
+        "Gold unwrought or in semi-manufactured forms, or in powder form",
         99.7
       ],
       [
         "HS 12 Oil seeds (groundnuts)",
         4.48,
         3.0,
-        "HS 1202 Ground-nuts, not roasted or otherwise cooked",
+        "HS 1202 Groundnuts",
+        "Ground-nuts, not roasted or otherwise cooked",
         92.9
       ],
       [
         "HS 26 Ores, slag and ash",
         3.08,
         4.8,
-        "HS 2614 Titanium ores and concentrates",
+        "HS 2614 Titanium ores",
+        "Titanium ores and concentrates",
         60.8
       ]
     ]
@@ -95,8 +105,8 @@
       "retrieved": "2026-11-07"
     }
   ],
-  "note": "For each chapter in Senegal's top five by RCA or by export weight, the four-digit HS 2002 heading with the largest export value and its weight inside the chapter, from the BACI HS4 file. Headings are named with the official heading names from UN Comtrade's HS 2002 classification list and shortened mechanically, the same way as the product tables in section 3: text in parentheses and the qualifiers that follow 'whether or not', 'excluding', 'including', 'not containing' or 'not elsewhere specified' are dropped, and where a heading name has several parts separated by semicolons the part covering the heading's largest six-digit line in Senegal's 2023 exports is kept. This is what the chapter-level RCA actually stands for: for example chapter 28 is almost entirely phosphoric acid, not a broad chemicals industry. Within HS 6704, the manufacturing niche, Senegal's largest six-digit line in 2023 is HS 670419 (False beards, eyebrows and eyelashes, switches and the like: of synthetic textile materials).",
-  "takeaway": "Each chapter-level advantage is really one or two products (the table names every heading). HS 2523 is 47% of HS 25 Salt, stone, cement, phosphates. HS 0303 (Fish, frozen) is 56% of HS 03 Fish and seafood. HS 1604 (Prepared or preserved fish) is 64% of HS 16 Prepared meat and fish. HS 2809 (Phosphoric acid) is 99% of HS 28 Inorganic chemicals (phosphoric acid). HS 2710 is 97% of HS 27 Mineral fuels and oils. The manufacturing entry, HS 67 Feathers, artificial flowers, hair articles, is 99% HS 6704, a niche at 1.2% of exports.",
+  "note": "For each chapter in Senegal's top five by RCA or by export weight, the four-digit HS 2002 heading with the largest export value and its weight inside the chapter, from the BACI HS4 file. Heading short names are ours, each checked word by word against the official HS 2002 heading name (UN Comtrade's list) and the description of Senegal's largest six-digit line under the heading in 2023. The official name is in the next column, shortened as section 3's product tables shorten it: of several semicolon-separated parts the one covering that six-digit line, with parentheses and trailing qualifiers dropped. This is what the chapter-level RCA actually stands for: chapter 28, for example, is almost entirely phosphoric acid, not a broad chemicals industry. Hairpieces is our plain word for HS 67, officially 'Prepared feathers and down and articles made of feathers or of down, artificial flowers, articles of human hair'. In Senegal's 2023 exports, 99% of the chapter is heading 6704, officially 'Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair or of textile materials, articles of human hair not elsewhere specified or included', 98% of the heading is line 670419, of synthetic textile materials, and 0.1% of it is articles of human hair (line 670420).",
+  "takeaway": "Each chapter-level advantage is really one or two products (the table names every heading). HS 2523 (Cement) is 47% of HS 25 Salt, stone, cement, phosphates. HS 0303 (Frozen fish) is 56% of HS 03 Fish and seafood. HS 1604 (Prepared or preserved fish) is 64% of HS 16 Prepared meat and fish. HS 2809 (Phosphoric acid) is 99% of HS 28 Inorganic chemicals (phosphoric acid). HS 2710 (Petroleum oils other than crude) is 97% of HS 27 Mineral fuels and oils. The manufacturing entry, HS 67 Hairpieces, feathers, artificial flowers, is 99% HS 6704 (Hairpieces), a niche at 1.2% of exports.",
   "rubric_rows": [
     "4.1",
     "4.4"
