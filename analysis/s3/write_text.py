@@ -164,7 +164,7 @@ def takeaways(F: dict) -> str:
         "account, with WDI GDP behind every share of GDP), CEPII BACI HS02 V202601 for product and partner structure (Senegal from "
         "2003), UN Comtrade's HS 2002 classification list for product names, UN Comtrade public preview "
         "for Senegal's own 2024 and 2025 reports. Ranks use 1 = most open or most diversified and always say 'of N'. "
-        "No chart in this section rests on a source pending clearance.",
+        "Every chart in this section uses approved sources only.",
         "",
         "| Row | Answer | Charts |",
         "|---|---|---|",
@@ -473,7 +473,7 @@ def content(F: dict) -> str:
         f"{f(blx[bl_keys[0]] + blx[bl_keys[1]])}% to ECOWAS as it stood in the data years, against {f(blm[bl_keys[0]] + blm[bl_keys[1]])}% of imports "
         "(s3-export-destinations-blocs). Burkina Faso, Mali and Niger left ECOWAS in January 2025, after the last BACI year, so they still count as "
         "members here. The exit date comes from config/peers.json, verified by T1.5 against the BCEAO chronology, an approved source. "
-        "The ECOWAS press statement of 29 January 2025 says the same but is an official text pending clearance (G1.9).",
+        "An ECOWAS press statement says the same, but official texts were not cleared as sources, so it is not used.",
         "",
         f"On the import side the top ten sources supplied {f(p['top10_import_share'])}% of imports in {L}: " + ", ".join(
             f"{t['name']} {f(t['share_latest'])}%" for t in tm[:5]) + " (s3-import-partners). Senegal's own report to UN Comtrade for "

@@ -1,0 +1,70 @@
+--- macro.py
+END 2025 START 2005 rank years 2024 2024 2024
+size {'global': 109, 'global_n': 200, 'regional': 14, 'regional_n': 46, 'value': 32169996051.8502} pc_usd {'global': 168, 'global_n': 200, 'regional': 20, 'regional_n': 46, 'value': 1738.73223822106} pc_ppp {'global': 160, 'global_n': 195, 'regional': 20, 'regional_n': 46, 'value': 5097.24318834766}
+growth {'global': 45, 'global_n': 183, 'regional': 17, 'regional_n': 46, 'value': 4.43633123758056} {'global': 89, 'global_n': 183, 'regional': 21, 'regional_n': 46, 'value': 1.7469471344188081} end growth {'global': 20, 'global_n': 186, 'regional': 7, 'regional_n': 46, 'value': 6.68227744849194}
+dips [{'year': 2009, 'usd_change_pct': -4.201510433174038, 'real_growth': 2.75210448455053, 'fx_change_pct': 5.44694611026646}, {'year': 2010, 'usd_change_pct': -0.15206111329969518, 'real_growth': 3.39088925336209, 'fx_change_pct': 5.209692006210176}, {'year': 2012, 'usd_change_pct': -0.8611810101072814, 'real_growth': 4.00299555090457, 'fx_change_pct': 8.341183526073138}, {'year': 2015, 'usd_change_pct': -10.215996628998203, 'real_growth': 6.36704365066983, 'fx_change_pct': 19.737300534233682}]
+cagr 4.43633123758056 3.5364160863946337 1.7469471344188081 2.643208645472961 3.522866517462142 5.357856184612797
+--- poverty.py
+s2-poverty-300 2021 17.9 {'global': 114, 'global_n': 151, 'regional': 11, 'regional_n': 44, 'value': 17.9}
+s2-poverty-215 2021 9.9 {'global': 102, 'global_n': 140, 'regional': 7, 'regional_n': 40, 'value': 9.9}
+gini 2021 36.2 {'global': 90, 'global_n': 151, 'regional': 14, 'regional_n': 44, 'value': 36.2}
+--- governance.py
+WGI 2025 regional {'VA': 9, 'PV': 16, 'GE': 6, 'RQ': 10, 'RL': 10, 'CC': 6} of {'VA': 48, 'PV': 48, 'GE': 48, 'RQ': 48, 'RL': 48, 'CC': 48} global {'VA': 95, 'PV': 137, 'GE': 89, 'RQ': 124, 'RL': 119, 'CC': 88} of {'VA': 208, 'PV': 215, 'GE': 213, 'RQ': 213, 'RL': 215, 'CC': 215} score mismatches 0
+WGI above SSA avg ['VA', 'PV', 'GE', 'RQ', 'RL', 'CC'] above all peers ['GE', 'CC'] improved ['VA', 'PV', 'GE', 'CC']
+RL by year {2005: (7, 47), 2006: (12, 47), 2007: (11, 47), 2008: (11, 47), 2009: (12, 47), 2010: (12, 47), 2011: (11, 48), 2012: (9, 48), 2013: (9, 48), 2014: (9, 48), 2015: (9, 48), 2016: (8, 48), 2017: (8, 48), 2018: (9, 48), 2019: (8, 48), 2020: (9, 48), 2021: (9, 48), 2022: (9, 48), 2023: (10, 48), 2024: (10, 48), 2025: (10, 48)}
+CPI {2012: (36.0, 94, 176, 16, 47), 2013: (41.0, 77, 177, 11, 48), 2014: (43.0, 69, 175, 10, 47), 2015: (44.0, 61, 168, 8, 46), 2016: (45.0, 64, 176, 7, 45), 2017: (45.0, 66, 180, 8, 48), 2018: (45.0, 67, 180, 8, 48), 2019: (45.0, 66, 180, 8, 48), 2020: (45.0, 67, 180, 8, 48), 2021: (43.0, 73, 180, 9, 48), 2022: (43.0, 72, 180, 8, 48), 2023: (43.0, 70, 180, 8, 48), 2024: (45.0, 69, 180, 7, 48), 2025: (46.0, 65, 182, 6, 48)} TI mismatches 0
+--- business.py
+B-READY 2025 N 100 SSA N 27
+  Regulatory Framework                                         SEN 67.4 SSA avg 60.4 all 66.3 global 48/100 SSA 5/27 CIV 68.5 (4) GHA 68.9 (2) MLI 66.0 (7)
+  Public Services                                              SEN 44.0 SSA avg 38.9 all 53.8 global 70/100 SSA 10/27 CIV 46.9 (7) GHA 50.0 (6) MLI 35.4 (17)
+  Operational Efficiency                                       SEN 56.7 SSA avg 51.7 all 59.9 global 61/100 SSA 7/27 CIV 47.9 (17) GHA 51.7 (13) MLI 47.5 (18)
+  Business Entry                                               SEN 58.6 SSA avg 60.9 all 71.8 global 77/100 SSA 14/27 CIV 69.7 (11) GHA 69.2 (12) MLI 41.5 (23)
+  Business Location                                            SEN 49.1 SSA avg 48.7 all 59.6 global 74/100 SSA 11/27 CIV 45.2 (18) GHA 58.7 (4) MLI 48.6 (13)
+  Utility Services                                             SEN 64.3 SSA avg 56.6 all 70.5 global 67/100 SSA 8/27 CIV 65.7 (6) GHA 65.2 (7) MLI 62.4 (14)
+  Labor                                                        SEN 70.9 SSA avg 61.5 all 65.2 global 22/100 SSA 4/27 CIV 70.8 (5) GHA 71.5 (2) MLI 57.0 (18)
+  Financial Services                                           SEN 65.8 SSA avg 58.5 all 69.0 global 69/100 SSA 9/27 CIV 56.2 (18) GHA 72.0 (2) MLI 60.1 (13)
+  International Trade                                          SEN 55.3 SSA avg 47.2 all 59.0 global 59/100 SSA 7/27 CIV 41.0 (21) GHA 53.5 (10) MLI 54.0 (9)
+  Taxation                                                     SEN 54.2 SSA avg 48.3 all 54.0 global 54/100 SSA 9/27 CIV 52.0 (11) GHA 50.4 (15) MLI 54.1 (10)
+  Dispute Resolution                                           SEN 45.6 SSA avg 43.3 all 52.6 global 66/100 SSA 8/27 CIV 50.4 (5) GHA 47.9 (6) MLI 37.3 (21)
+  Market Competition                                           SEN 43.9 SSA avg 38.7 all 50.0 global 64/100 SSA 7/27 CIV 43.2 (8) GHA 34.3 (19) MLI 39.1 (15)
+  Business Insolvency                                          SEN 52.9 SSA avg 39.8 all 48.2 global 42/100 SSA 6/27 CIV 50.2 (7) GHA 45.9 (8) MLI 42.3 (11)
+  International Trade, pillar 1: regulations                   SEN 50.2 SSA avg 50.3 all 63.4 global 79/100 SSA 14/27 CIV 48.7 (17) GHA 56.2 (7) MLI 67.8 (1)
+  International Trade, pillar 2: public services               SEN 56.7 SSA avg 42.7 all 54.0 global 45/100 SSA 5/27 CIV 50.4 (10) GHA 64.7 (4) MLI 38.0 (18)
+  International Trade, pillar 3: efficiency of importing and e SEN 59.0 SSA avg 48.5 all 59.6 global 55/100 SSA 9/27 CIV 23.8 (25) GHA 39.5 (22) MLI 56.4 (10)
+pillar best/worst ['IC.BRE.P1.RF'] ['IC.BRE.P2.PS'] above ['IC.BRE.P1.RF', 'IC.BRE.P2.PS', 'IC.BRE.P3.OE']
+topic best/worst ['IC.BRE.LB.OS'] ['IC.BRE.BE.OS'] above 9 top quarter ['IC.BRE.LB.OS', 'IC.BRE.BI.OS']
+trade pillar best/worst ['IC.BRE.IT.P2'] ['IC.BRE.IT.P1'] DB Sub-Saharan best: ease ['MUS'] trading ['SWZ']
+DB 2020 ease {'n': 190, 'n_ssa': 48, 'unranked_scored': ['LIE'], 'rerank_mismatches': 0, 'ssa_avg_score': 51.846073749999995, 'ssa_avg_n': 48, 'ssa_best': ['MUS']} {'SEN': {'rank': 123, 'ssa_rank': 16, 'score': 59.275, 'naive_rank_with_unranked': 124}, 'CIV': {'rank': 110, 'ssa_rank': 11, 'score': 60.68796, 'naive_rank_with_unranked': 111}, 'GHA': {'rank': 118, 'ssa_rank': 13, 'score': 59.96017, 'naive_rank_with_unranked': 119}, 'MLI': {'rank': 148, 'ssa_rank': 23, 'score': 52.94472, 'naive_rank_with_unranked': 149}, 'MUS': {'rank': 13, 'ssa_rank': 1, 'score': 81.46811, 'naive_rank_with_unranked': 13}}
+DB TAB {'n': 190, 'n_ssa': 48, 'unranked_scored': ['LIE'], 'rerank_mismatches': 0, 'ssa_avg_score': 53.552201458333336, 'ssa_avg_n': 48, 'ssa_best': ['SWZ']} {'SEN': {'rank': 142, 'ssa_rank': 22, 'score': 60.85167, 'naive_rank_with_unranked': 143}, 'CIV': {'rank': 163, 'ssa_rank': 30, 'score': 52.44345, 'naive_rank_with_unranked': 164}, 'GHA': {'rank': 158, 'ssa_rank': 28, 'score': 54.83928, 'naive_rank_with_unranked': 159}, 'MLI': {'rank': 95, 'ssa_rank': 7, 'score': 73.29979, 'naive_rank_with_unranked': 96}, 'SWZ': {'rank': 35, 'ssa_rank': 1, 'score': 92.91672, 'naive_rank_with_unranked': 36}, 'MUS': {'rank': 73, 'ssa_rank': 4, 'score': 81.00271, 'naive_rank_with_unranked': 74}}
+SEN DB score by data year {2015: 49.55865, 2016: 50.27484, 2017: 54.01704, 2018: 54.37982, 2019: 59.275}
+--- lpi.py
+LPI editions [2007, 2010, 2012, 2014, 2016, 2018, 2023] SEN editions [2007, 2010, 2012, 2014, 2016, 2018] latest SEN 2018
+SEN by edition {2007: (2.36648356113631, 101, 150, 16, 39, None, None), 2010: (2.863148, 58, 155, 2, 36, 39, 112), 2012: (2.491924, 110, 155, 17, 38, 84, 139), 2014: (2.62217, 101, 160, 11, 42, 58, 146), 2016: (2.327711, 132, 160, 26, 40, 98, 153), 2018: (2.252378, 141, 160, 28, 39, 115, 159)}
+  Overall LPI               SEN 2.25 SSA 2.45 global 141/160 SSA 28/39 peers [('CIV', 2), ('GHA', 13), ('MLI', 10)]
+  Customs                   SEN 2.17 SSA 2.27 global 130/160 SSA 23/39 peers [('CIV', 2), ('GHA', 11), ('MLI', 24)]
+  Infrastructure            SEN 2.22 SSA 2.20 global 118/160 SSA 18/39 peers [('CIV', 2), ('GHA', 9), ('MLI', 14)]
+  International shipments   SEN 2.36 SSA 2.52 global 128/160 SSA 25/39 peers [('CIV', 3), ('GHA', 18), ('MLI', 12)]
+  Logistics competence      SEN 2.11 SSA 2.39 global 149/160 SSA 32/39 peers [('CIV', 1), ('GHA', 10), ('MLI', 17)]
+  Tracking and tracing      SEN 2.11 SSA 2.50 global 150/160 SSA 33/39 peers [('CIV', 2), ('GHA', 16), ('MLI', 3)]
+  Timeliness                SEN 2.52 SSA 2.77 global 145/160 SSA 31/39 peers [('CIV', 5), ('GHA', 16), ('MLI', 18)]
+weakest ['TRAC', 'LOGS'] best ['INFR'] below SSA avg ['CUST', 'ITRN', 'LOGS', 'TRAC', 'TIME']
+mismatches {'CUST-2007': 42, 'INFR-2007': 36, 'ITRN-2007': 40, 'LOGS-2007': 42, 'TRAC-2007': 40, 'TIME-2007': 42, 'CUST-2010': 1, 'INFR-2010': 2, 'ITRN-2010': 3, 'LOGS-2010': 1, 'CUST-2012': 12, 'INFR-2012': 2, 'ITRN-2012': 3, 'CUST-2014': 11, 'INFR-2014': 3, 'ITRN-2014': 1, 'LOGS-2014': 2, 'TRAC-2014': 3, 'TIME-2014': 2, 'CUST-2016': 2, 'ITRN-2016': 1, 'CUST-2018': 4, 'OVRL-2023': 8, 'CUST-2023': 11, 'INFR-2023': 15, 'ITRN-2023': 8, 'LOGS-2023': 21, 'TRAC-2023': 4, 'TIME-2023': 39}
+latest coverage {'n': 139, 'n_ssa': 26, 'peers_in': ['GHA', 'MLI'], 'peers_out': ['CIV']} one decimal True
+--- summary.py
+WGI Voice and Accountability                                           2025 60.7 of 100  95/208 9/48 in the top quarter | global in the upper half
+WGI Political Stability                                                2025 62.7 of 100  137/215 16/48 in the upper half | global in the lower half
+WGI Government Effectiveness                                           2025 57.5 of 100  89/213 6/48 in the top quarter | global in the upper half
+WGI Regulatory Quality                                                 2025 51.0 of 100  124/213 10/48 in the top quarter | global in the lower half
+WGI Rule of Law                                                        2025 55.5 of 100  119/215 10/48 in the top quarter | global in the lower half
+WGI Control of Corruption                                              2025 51.1 of 100  88/215 6/48 in the top quarter | global in the upper half
+Corruption Perceptions Index                                           2025 46 of 100    65/182 6/48 in the top quarter | global in the upper half
+Logistics Performance Index (not in the 2023 edition)                  2018 2.25 of 5    141/160 28/39 in the lower half | global in the bottom quarter
+B-READY Regulatory Framework (pillar)                                  2025 67.4 of 100  48/100 5/27 in the top quarter | global in the upper half
+B-READY Public Services (pillar)                                       2025 44.0 of 100  70/100 10/27 in the upper half | global in the lower half
+B-READY Operational Efficiency (pillar)                                2025 56.7 of 100  61/100 7/27 in the upper half | global in the lower half
+B-READY International Trade (topic)                                    2025 55.3 of 100  59/100 7/27 in the upper half | global in the lower half
+Doing Business 2020, ease of doing business (discontinued)             2019 59.3 of 100  123/190 16/48 in the upper half | global in the lower half
+Doing Business 2020, trading across borders (discontinued)             2019 60.9 of 100  142/190 22/48 in the upper half | global in the lower half
+top quarter (rank / N <= 0.25) 7 of 12 ['VA', 'GE', 'RQ', 'RL', 'CC', 'CPI', 'IC.BRE.P1.RF'] worst ['LPI'] gov top quarter 6 of 7 gov global top half 4
+--- write_text.py
+wrote analysis/s2/takeaways.md 15548 characters

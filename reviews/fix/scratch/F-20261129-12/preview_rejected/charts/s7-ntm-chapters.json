@@ -1,0 +1,93 @@
+{
+ "id": "s7-ntm-chapters",
+ "title": "Non-tariff measures by type, Senegal and peers (latest UNCTAD inventory)",
+ "subtitle": "Old data: Senegal's latest inventory is 2012",
+ "type": "bar",
+ "x_label": "Type of measure (UNCTAD chapter)",
+ "y_label": "Number of NTM records (one per product and measure)",
+ "units": "count of records",
+ "data": {
+  "series": [
+   {
+    "name": "Senegal (2012)",
+    "iso3": "SEN",
+    "x": [
+     "Sanitary and phytosanitary measures (A)",
+     "Technical barriers to trade (B)",
+     "Pre-shipment inspection and other formalities (C)",
+     "Price control measures (D)",
+     "Licences, quotas, prohibitions and other quantity control measures (E)",
+     "Charges, taxes and other para-tariff measures (F)",
+     "Export related measures (P)"
+    ],
+    "y": [
+     1286.0,
+     103.0,
+     729.0,
+     0.0,
+     21.0,
+     9.0,
+     427.0
+    ]
+   },
+   {
+    "name": "Côte d'Ivoire (2012)",
+    "iso3": "CIV",
+    "x": [
+     "Sanitary and phytosanitary measures (A)",
+     "Technical barriers to trade (B)",
+     "Pre-shipment inspection and other formalities (C)",
+     "Price control measures (D)",
+     "Licences, quotas, prohibitions and other quantity control measures (E)",
+     "Charges, taxes and other para-tariff measures (F)",
+     "Export related measures (P)"
+    ],
+    "y": [
+     192.0,
+     175.0,
+     547.0,
+     22.0,
+     5.0,
+     2.0,
+     105.0
+    ]
+   },
+   {
+    "name": "Ghana (2014)",
+    "iso3": "GHA",
+    "x": [
+     "Sanitary and phytosanitary measures (A)",
+     "Technical barriers to trade (B)",
+     "Pre-shipment inspection and other formalities (C)",
+     "Price control measures (D)",
+     "Licences, quotas, prohibitions and other quantity control measures (E)",
+     "Charges, taxes and other para-tariff measures (F)",
+     "Export related measures (P)"
+    ],
+    "y": [
+     4348.0,
+     8467.0,
+     162.0,
+     0.0,
+     41.0,
+     12.0,
+     1490.0
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "UNCTAD TRAINS non-tariff measures via World Bank WITS, data availability page (counts by chapter)",
+   "url": "https://wits.worldbank.org/tariff/non-tariff-measures/en/ntm-dataavailability",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Counts as listed on the WITS NTM data availability page. A record is one measure applied to one HS six-digit product, so one rule that covers many products counts many times. Countries code their inventories differently, so compare the mix within a country more than the totals across countries. SPS = sanitary and phytosanitary (food safety, animal and plant health). TBT = technical barriers to trade (standards, labels, testing). Chapter E covers licences, quotas and prohibitions. Chapter P covers measures on exports. These are the latest inventories WITS shows: Senegal (2012), Côte d'Ivoire (2012) and Ghana (2014). Senegal's was 14 years old when we pulled it in 2026, so it shows the kind of rules Senegal uses, not today's list. WITS has no NTM data for Mali.",
+ "takeaway": "In 2012 the largest group of Senegal's recorded non-tariff measures was food-safety (SPS) rules, 50% of 2,575 records, against 4% for product standards (TBT) and only 21 records (0.8%) of licences, quotas or bans. The data are old, so they show the type of measure Senegal relies on, not today's count.",
+ "rubric_rows": [
+  "7.4"
+ ],
+ "script": "analysis/s7/ntm.py",
+ "section": "7"
+}

@@ -1024,8 +1024,5 @@
   "3.7",
   "X1"
  ],
- "script": "analysis/gravity/gravity.py",
- "pending_clearance": [
-  "G1.8"
- ]
+ "script": "analysis/gravity/gravity.py"
 }

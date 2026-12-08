@@ -1,5 +1,5 @@
 {
- "g19_status": "pending",
+ "g19_status": "final",
  "script": "analysis/s7/tariffs.py",
  "items": []
 }

@@ -33,7 +33,7 @@
     "Partly. Free movement of persons protocol signed 29 May 1979, in force 8 April 1980 (UNCTAD)",
     "No. A single currency is planned. It was first targeted for 2020 (WTO review)",
     "Customs union",
-    "Member. Senegal's president has chaired ECOWAS since 19 July 2026 (pending clearance)"
+    "Member"
    ],
    [
     "AfCFTA",
@@ -43,7 +43,7 @@
     "No",
     "No",
     "Free trade area",
-    "Party (WTO). Ratified, tariff schedule adopted but not yet in national law, so not yet trading under it (pending clearance)"
+    "Party (WTO)"
    ]
   ]
  },
@@ -91,26 +91,13 @@
    "name": "BCEAO, \"Histoire du franc CFA\"",
    "url": "https://www.bceao.int/fr/content/histoire-du-franc-cfa",
    "retrieved": "2026-11-07"
-  },
-  {
-   "name": "AfCFTA Secretariat, status of tariff offers (September 2026)",
-   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "retrieved": "2026-11-07"
-  },
-  {
-   "name": "ECOWAS, key decisions of the summit of 19 July 2026",
-   "url": "https://www.ecowas.int/key-decisions-of-the-69th-ecowas-summit-of-heads-of-state-and-government-held-on-19-july-2026-in-freetown-sierra-leone/",
-   "retrieved": "2026-11-07"
   }
  ],
  "note": "The ladder runs from free trade area (no tariffs inside) to customs union (plus one external tariff), common market (plus free movement of workers and capital), economic union and monetary union (one currency). WAEMU's customs union date is its entry into force in the WTO RTA database, and the BCEAO's chronology gives the same date in its table row for 2000 (page 86 of the PDF, 83 as printed). WAEMU's member list is from the BCEAO, and the euro peg from the BCEAO's history of the CFA franc. WAEMU's origin rule, the common tariff date and the single-market and single-currency points are from the WTO Trade Policy Review (2017), WAEMU report (para 3.35, para 3.40, para 2.11 to 2.12 and para 2.16), so they describe 2017. The WTO's factual presentation of the WAEMU treaty, signed in 1994, gives an older rule from the treaty's annex, value added of at least 40% of the ex-factory price, and says the Council of Ministers may change these percentages. ECOWAS membership is the WTO list less Burkina Faso, Mali and Niger, which left on 29 January 2025 (BCEAO chronology). They stay in WAEMU and still apply the common tariff. AfCFTA's in-force date and Senegal's party status are from the WTO RTA database.",
- "takeaway": "WAEMU is Senegal's deepest bloc. Its 8 members have been a customs union since 1 January 2000 and share one currency, the CFA franc, fixed to the euro since 1 January 1999. So Senegal sets neither its own tariff nor its own exchange rate. ECOWAS, with 12 members since 29 January 2025, is a customs union with the same tariff but no common currency. The AfCFTA, in force since 30 May 2019 with 54 signatories, is only a free trade area, which Senegal has ratified but does not yet trade under (pending clearance).",
+ "takeaway": "WAEMU is Senegal's deepest bloc. Its 8 members have been a customs union since 1 January 2000 and share one currency, the CFA franc, fixed to the euro since 1 January 1999. So Senegal sets neither its own tariff nor its own exchange rate. ECOWAS, with 12 members since 29 January 2025, is a customs union with the same tariff but no common currency. The AfCFTA, in force since 30 May 2019 with 54 signatories, is only a free trade area.",
  "rubric_rows": [
   "7.3"
  ],
  "script": "analysis/s7/agreements.py",
- "section": "7",
- "pending_clearance": [
-  "G1.9"
- ]
+ "section": "7"
 }

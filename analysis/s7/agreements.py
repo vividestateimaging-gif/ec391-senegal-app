@@ -6,7 +6,9 @@ dates), policy_tariffs.csv (who applies the common tariff), config/peers.json, a
 analysis/s7/facts/tpr.json (the WAEMU origin rule, read from the saved WTO PDFs by tpr_facts.py),
 analysis/s7/facts/chrono.json (WAEMU's customs union row of the saved BCEAO chronology, read by chrono_facts.py).
 Charts: s7-agreements, s7-integration-stages, s7-bloc-members. Facts: analysis/s7/facts/agreements.json
-Official-text facts (AU, AfCFTA Secretariat, ECOWAS, USTR) go through c.official() (G1.9).
+Official-text facts (AU, AfCFTA Secretariat, ECOWAS, USTR) go through c.official() (G1.9). They were never cleared, so
+in the final mode (DECISIONS.md C3, 8 Dec 2026) they are left out with their sources, and only the approved fallbacks
+stay: the WTO RTA database for the AfCFTA, the WTO preference database for AGOA, the BCEAO for the ECOWAS exits.
 Run: .venv/bin/python analysis/s7/agreements.py   (after brief_facts.py and tariffs.py)
 """
 from __future__ import annotations
@@ -309,8 +311,9 @@ assert _afc_depth_src.startswith("DERIVED"), f"AfCFTA depth is no longer marked 
 # Party versus trading (design audit, 29 Nov 2026). The WTO RTA database, an approved source, lists Senegal as a party
 # to these agreements in force, so the takeaway says "is a party to", not "trades under". Being a party is not trading
 # under it: the AU and the AfCFTA Secretariat (official texts) say Senegal does not yet trade under the AfCFTA. So the
-# sentence on which ones it trades under so far goes through c.official() with the AfCFTA status cell's key: tagged while
-# pending, plain once cleared, dropped if rejected (then the party count stands alone). The count must be the WTO's.
+# sentence on which ones it trades under so far goes through c.official() with the AfCFTA status cell's key: dropped in
+# the final mode (the official texts were not cleared, so the party count stands alone), plain only if cleared. The
+# count must be the WTO's.
 _wto_in_force = sorted(base.loc[base["wto_status"] == "In Force", "desta_number"])
 assert _wto_in_force == sorted(depth) and len(in_force_ptas) == len(_wto_in_force), \
     f"the WTO lists {_wto_in_force} in force, the takeaway counts {in_force_ptas}"
@@ -319,7 +322,7 @@ trading_now = c.official(f"So far it trades under the {c.word(len(west_in_force)
                          "the AfCFTA", "afcfta_senegal_stage", CID, SRC_AFCFTA_SEC)
 sources = [SRC_DESTA["list"], SRC_DESTA["indices"], SRC_DESTA["coding"], SRC_DESTA["notes"], SRC_RTA, SRC_CHRONO,
            SRC_UMOA, SRC_UNCTAD, BS["W3"], BS["W5"], BS["W6"]]
-sources += [s for s in (SRC_AFCFTA_SEC, SRC_AU, SRC_AGOA_LAW, SRC_USTR) if c.G19_STATUS != "rejected"]
+sources += [s for s in (SRC_AFCFTA_SEC, SRC_AU, SRC_AGOA_LAW, SRC_USTR) if c.G19_STATUS == "cleared"]
 c.write_chart({
     "id": CID,
     "title": "Senegal's trade agreements: partners, dates and scope",
@@ -412,7 +415,7 @@ stage_rows = [
 ]
 # DESTA's only input here is the AfCFTA signatory count, from its list of treaties
 src_stage = [SRC_CHRONO, SRC_UMOA, SRC_ORIGIN, SRC_RTA, SRC_DESTA["list"], SRC_UNCTAD, BS["W3"], BS["B1"]]
-src_stage += [s for s in (SRC_AFCFTA_SEC, SRC_ECOWAS_CHAIR) if c.G19_STATUS != "rejected"]
+src_stage += [s for s in (SRC_AFCFTA_SEC, SRC_ECOWAS_CHAIR) if c.G19_STATUS == "cleared"]
 c.write_chart({
     "id": CID,
     "title": "How far each bloc has integrated: the integration ladder",
@@ -445,8 +448,7 @@ c.write_chart({
                  f"sets neither its own tariff nor its own exchange rate. ECOWAS, with {len(ecowas_members)} members "
                  f"since {c.iso_date(exit_date)}, is a customs union with the same tariff but no common currency. The "
                  f"AfCFTA, in force since {afc_in_force} with {afc_n} signatories, is only a free trade area"
-                 + (", which Senegal has ratified but does not yet trade under (pending clearance)." if afc_sen and c.G19_STATUS == "pending"
-                    else (", which Senegal has ratified but does not yet trade under." if afc_sen else "."))),
+                 + (", which Senegal has ratified but does not yet trade under." if afc_sen else ".")),
     "rubric_rows": ["7.3"],
     "script": SCRIPT,
 })
@@ -470,9 +472,10 @@ for iso in west:
     elif iso in ecowas_members:
         e = "Member"
         susp = bloc_row(iso, "ECOWAS")["suspension"]
-        # Gate 2, D17 (c): a suspension rests on an ECOWAS communique, an official text, and stays off the section 7
-        # page until the professor answers on official texts. So it is shown only once they are cleared, and the
-        # cell reads "Member" as Guinea's does. The detail stays in config/peers.json and data/clean/policy_blocs.csv.
+        # Gate 2, D17 (c): a suspension rests on an ECOWAS communique, an official text. The official texts were never
+        # cleared and the fallbacks are final (DECISIONS.md C3), so it stays off the section 7 page and the cell reads
+        # "Member" as Guinea's does. Only the cleared branch would show it. The detail stays in config/peers.json and
+        # data/clean/policy_blocs.csv.
         if c.G19_STATUS == "cleared" and isinstance(susp, str) and susp.startswith("since"):
             suspended.append(iso)
             when = re.search(r"since (\d{4}-\d{2}-\d{2})", susp).group(1)
@@ -489,13 +492,13 @@ for iso in west:
     afc_txt = STAGE[afc_status]
     afc_counts[afc_txt] = afc_counts.get(afc_txt, 0) + 1
     row = [NAMES[iso], iso, w, e, a, rate_txt]
-    shown = c.official(afc_txt, f"afcfta_stage_{iso}", CID, SRC_AFCFTA_SEC, tag=False)
+    shown = c.official(afc_txt, f"afcfta_stage_{iso}", CID, SRC_AFCFTA_SEC)
     if shown is not None:
         row.append(shown)
     mem_rows.append(row)
 cols = ["Country", "ISO3", "WAEMU", "ECOWAS", "AES", "MFN applied tariff, simple average (%, year)"]
-if c.G19_STATUS != "rejected":
-    cols.append(c.pending_header("AfCFTA stage (AU and AfCFTA Secretariat)"))
+if c.G19_STATUS == "cleared":
+    cols.append("AfCFTA stage (AU and AfCFTA Secretariat)")
 on_cet = [i for i in west if i in appl.index and round(float(appl.loc[i, "value"]), 6) == round(TAR["ranks"]["applied_all"]["value"], 6)]
 trading = [i for i in west if STAGE[bloc_row(i, "AfCFTA")["status"]] == "Trading under it"]
 # Gate 2, D17 (d): the AfCFTA finding holds only for the countries in this table, so the sentence carries its own
@@ -506,12 +509,15 @@ assert sum(afc_counts.values()) == n_table == len(west), (afc_counts, n_table, l
 assert trading, "no West African country trades under the AfCFTA any more: rewrite the sentence"
 afc_sentence = (f"Only {c.names_list([NAMES[i] for i in trading])}, of these {n_table} West African countries, "
                 f"{'trades' if len(trading) == 1 else 'trade'} under the AfCFTA so far")
-afc_sentence = {"pending": afc_sentence + c.PENDING_TAG + ".", "cleared": afc_sentence + ".",
-                "rejected": ""}[c.G19_STATUS]
+# The AfCFTA stages rest only on the AU and AfCFTA Secretariat texts, so the final mode leaves the sentence out.
+afc_sentence = afc_sentence + "." if c.G19_STATUS == "cleared" else ""
+# Same for the note's credit line: the stage column it describes exists only in the cleared branch.
+afc_note = (f"AfCFTA stages are from the African Union status list ({AU_ASOF}) and the AfCFTA Secretariat's "
+            f"tariff-offer tracker ({AFC_SEC_ASOF}). " if c.G19_STATUS == "cleared" else "")
 off_cet_txt = c.names_list([f"{NAMES[i]} ({c.pct(TAR['off_cet_values'][i])}, {TAR['off_cet_years'][i]})"
                             for i in TAR["off_cet"]])
 mem_sources = [SRC_UMOA, SRC_RTA, SRC_CHRONO, SRC_WTO_TAR]
-if c.G19_STATUS != "rejected":
+if c.G19_STATUS == "cleared":
     mem_sources += [SRC_AU, SRC_AFCFTA_SEC]
 mem_sources += [c.row_source(bloc_row(i, "ECOWAS"), f"ECOWAS communique on {NAMES[i]} (suspension)") for i in suspended]
 c.write_chart({
@@ -523,8 +529,7 @@ c.write_chart({
     "sources": mem_sources,
     "note": (f"WAEMU members from the BCEAO's member list, ECOWAS from the WTO RTA database less the {c.word(len(exits))} "
              f"exits, which take effect on {c.iso_date(exit_date)} in the BCEAO chronology. AES = Alliance of Sahel States "
-             f"(BCEAO chronology). Tariffs are WTO tariff profile simple averages. AfCFTA stages are from the "
-             f"African Union status list ({AU_ASOF}) and the AfCFTA Secretariat's tariff-offer tracker ({AFC_SEC_ASOF}). "
+             f"(BCEAO chronology). Tariffs are WTO tariff profile simple averages. {afc_note}"
              f"Status checked on {c.iso_date(STATUS_ASOF)}, as recorded in the clean files."),
     "takeaway": (f"{len(on_cet)} of these {len(west)} countries apply the same {c.pct(TAR['ranks']['applied_all']['value'])} "
                  f"average tariff, including {exit_names}, which left ECOWAS but stay in WAEMU. The exception is "

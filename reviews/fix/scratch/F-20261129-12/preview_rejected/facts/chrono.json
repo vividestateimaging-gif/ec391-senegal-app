@@ -1,0 +1,24 @@
+{
+ "_source": "saved BCEAO chronology PDF, read by analysis/s7/chrono_facts.py",
+ "waemu_customs_union": {
+  "date": "2000-01-01",
+  "year": 2000,
+  "day_month": "1 janvier",
+  "quote": "Entrée en vigueur de l'Union Douanière de l'UEMOA",
+  "entry": "1er janvier – Entrée en vigueur de l'Union Douanière de l'UEMOA",
+  "pdf_page": 86,
+  "printed_page": "83",
+  "row": {
+   "top": 185.7,
+   "bottom": 65.4,
+   "year_label_y": 121.9,
+   "entry_y": 161.0
+  },
+  "file": "data/raw/bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf",
+  "sha256": "ed242bdeffebe98dc0b2d832dad7cf6ec63f25c1d4fd4e37dd7858e8b11189c9",
+  "source": {
+   "url": "https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf",
+   "retrieved": "2026-11-07"
+  }
+ }
+}

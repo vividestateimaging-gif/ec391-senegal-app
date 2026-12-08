@@ -49,13 +49,6 @@
    ],
    [
     "January 2017",
-    "Domestic sales and export rule (Loi 2017-07)",
-    "Zone firms also pay a 3% tax on turnover they sell inside Senegal, and can have their approval withdrawn if they miss the export threshold (pending clearance)",
-    "Journal officiel via FAOLEX",
-    "In force"
-   ],
-   [
-    "January 2017",
     "Incentives for approved zone firms",
     "Up to 25 years of tax and customs breaks: duty-free imports of goods, raw materials and equipment, a 15% corporate tax rate, and exemption from some other taxes such as the business tax and property taxes",
     "WTO Trade Policy Review (2017), Senegal annex, para 2.34",
@@ -67,13 +60,6 @@
     "Firms must invest at least CFAF 100 million, create at least 150 direct jobs in their first year and earn at least 60% of turnover from exports",
     "WTO Trade Policy Review (2017), Senegal annex, para 2.35",
     "In force (as of the WTO review)"
-   ],
-   [
-    "February 2023",
-    "AfCFTA rule on zone goods",
-    "Goods made in special economic zones get AfCFTA preferences only if they meet AfCFTA rules of origin (pending clearance)",
-    "AfCFTA Council of Ministers",
-    "Adopted"
    ],
    [
     "2025",
@@ -110,31 +96,13 @@
    "name": "BCEAO, balance of payments and international investment position of Senegal, 2024: FDI debt inflows by sector (PDF p.44 and p.45)",
    "url": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
    "retrieved": "2026-11-07"
-  },
-  {
-   "name": "Senegal, Loi 2017-06 on special economic zones (Journal officiel via FAOLEX)",
-   "url": "https://faolex.fao.org/docs/pdf/sen165640.pdf",
-   "retrieved": "2026-11-07"
-  },
-  {
-   "name": "Senegal, Loi 2017-07 on SEZ incentives (Journal officiel via FAOLEX)",
-   "url": "https://faolex.fao.org/docs/pdf/sen165641.pdf",
-   "retrieved": "2026-11-07"
-  },
-  {
-   "name": "AfCFTA Council of Ministers, regulation on goods from special economic zones",
-   "url": "https://au-afcfta.org/wp-content/uploads/2025/04/EN-FINAL-MINISTERIAL-REGULATION-ON-SEZ-FEB-23.pdf",
-   "retrieved": "2026-11-07"
   }
  ],
- "note": "Most terms are from the WTO Trade Policy Review (2017), Senegal annex, so they describe the rules in 2017. It gives no count of zone firms, jobs, exports or investment. The only firm, job, export or CFAF numbers it ties to a zone are two minimum requirements for firms (CFAF 100 million and 150 direct jobs). Its table of tax exemptions (Table 3.3, 2009 to 2013) has no line for the zones. No approved source we hold measures FDI in the zones, in 2017 or since. The only sector split of FDI into Senegal, charted in section 6, is the BCEAO's split of its 2024 FDI debt inflows into eight sectors. These are all 1,694.6 billion CFA francs of intercompany loans from foreign parent companies and other group firms to their Senegalese affiliates. Equity, the rest of FDI, is not split. We count hydrocarbons, mining, construction and energy (58.4% together) as off the zone law's target list. We do not count telecoms (20.9%) and industry (13.1%), which match its information technology and manufacturing, or fishing (5.6%) and services (2.0%), which its agribusiness and medical services may partly cover. The zone law itself (Law 2017-06) says services in general are a target as well, and names agribusiness without defining it, so it does not settle whether fishing counts (pending clearance). The law's target list, the domestic-sales tax, the export-threshold rule and the AfCFTA rule come from official texts pending the professor's clearance.",
+ "note": "Most terms are from the WTO Trade Policy Review (2017), Senegal annex, so they describe the rules in 2017. It gives no count of zone firms, jobs, exports or investment. The only firm, job, export or CFAF numbers it ties to a zone are two minimum requirements for firms (CFAF 100 million and 150 direct jobs). Its table of tax exemptions (Table 3.3, 2009 to 2013) has no line for the zones. No approved source we hold measures FDI in the zones, in 2017 or since. The only sector split of FDI into Senegal, charted in section 6, is the BCEAO's split of its 2024 FDI debt inflows into eight sectors. These are all 1,694.6 billion CFA francs of intercompany loans from foreign parent companies and other group firms to their Senegalese affiliates. Equity, the rest of FDI, is not split. We count hydrocarbons, mining, construction and energy (58.4% together) as off the zone law's target list. We do not count telecoms (20.9%) and industry (13.1%), which match its information technology and manufacturing, or fishing (5.6%) and services (2.0%), which its agribusiness and medical services may partly cover.",
  "takeaway": "Senegal has offered export zones since the 1970s and replaced its one-zone 2007 scheme with a broader zone law in January 2017 (a 15% corporate tax and duty-free inputs for up to 25 years). No approved source counts the firms in the zones or measures their FDI. In 2024, hydrocarbons, mining, construction and energy, none of them on the zone law's target list, took 58.4% of FDI debt inflows (intercompany loans) and industry 13.1%, so the zones cannot have taken most of these loans.",
  "rubric_rows": [
   "7.6"
  ],
  "script": "analysis/s7/zones_restrictions.py",
- "section": "7",
- "pending_clearance": [
-  "G1.9"
- ]
+ "section": "7"
 }

@@ -282,16 +282,17 @@ def quality_block(I: dict, H: dict, P: dict) -> list[str]:
 
 
 def pending_sentence() -> str:
-    pending = {}
+    """Sources line. The clearance questions are closed (fallbacks final since 8 Dec 2026, DECISIONS.md C1 to C3), so
+    the pending_clearance field is retired: stop if an s1 chart still carries it."""
+    flagged = []
     for p in sorted(CHARTS.glob("s1-*.json")):
         with open(p, encoding="utf-8") as fh:
             c = json.load(fh)
-        if c.get("pending_clearance"):
-            pending[c["id"]] = c["pending_clearance"]
-    if not pending:
-        return "No chart in this section rests on a source pending clearance."
-    return "Charts resting on a source pending clearance: " + ", ".join(
-        f"{k} ({', '.join(v)})" for k, v in pending.items()) + "."
+        if "pending_clearance" in c:
+            flagged.append(c["id"])
+    if flagged:
+        raise ValueError(f"{flagged} still carry pending_clearance, which is retired since the fallbacks became final")
+    return "Every chart in this section uses approved sources only."
 
 
 # ----------------------------------------------------------------------------

@@ -153,10 +153,10 @@ export function DataDictionary({ path }: { path: string | null }) {
   const rows = state.status === 'ready' ? state.value : null
   const groups = useMemo(() => (rows ? groupRows(rows) : []), [rows])
 
-  if (!path) return <Placeholder>The data file list (data/MANIFEST.csv) is not in the site yet.</Placeholder>
+  if (!path) return <Placeholder>The data file list is not in the site yet.</Placeholder>
   if (state.status === 'loading') return <p className="loading-text">Loading the data file list…</p>
   if (state.status === 'error' || !rows) return <Placeholder>The data file list could not be read.</Placeholder>
-  if (rows.length === 0) return <Placeholder>No data files are logged in data/MANIFEST.csv yet.</Placeholder>
+  if (rows.length === 0) return <Placeholder>No data files are logged in the data manifest yet.</Placeholder>
 
   const code = groups.find((g) => g.key === CODE_GROUP)?.rows.length ?? 0
   const raw = rows.length - code
@@ -181,7 +181,7 @@ export function DataDictionary({ path }: { path: string | null }) {
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="for example BACI, WGI or macro_gdp"
+          placeholder="for example BACI, WGI or GDP"
           autoComplete="off"
         />
         <p className="manifest-hits" aria-live="polite">

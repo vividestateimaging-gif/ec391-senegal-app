@@ -1,5 +1,5 @@
 {
-  "_about": "Documented mapping for the gravity dummies and the class benchmarks used by analysis/gravity/gravity.py. Every partner list below is coded from an approved source named next to it (the 'where' field says where in the source). The script looks up each source's retrieved date in data/MANIFEST.csv by URL and stops if the URL is not there. Nothing in this file is coded from memory. See the 'french_language' block for the one dummy that has no approved basis yet.",
+  "_about": "Documented mapping for the gravity dummies and the class benchmarks used by analysis/gravity/gravity.py. Every partner list below is coded from an approved source named next to it (the 'where' field says where in the source). The script looks up each source's retrieved date in data/MANIFEST.csv by URL and stops if the URL is not there. Nothing in this file is coded from memory. See the 'french_language' block for the one dummy that has no approved basis.",
 
   "border": {
     "description": "1 if the partner shares a land border with Senegal. Senegal's land neighbours are Mauritania, Mali, Guinea, Guinea-Bissau and The Gambia (an enclave inside Senegal).",
@@ -48,8 +48,8 @@
   "french_language": {
     "description": "1 if the partner shares French as an official language. NOT CODED in this version.",
     "partners": null,
-    "status": "not coded, waits on CEPII Gravity (comlang_off), decision G1.8 pending Ramondo",
-    "why": "No file in data/clean/ carries official languages. World Bank country metadata (the source of regions.csv) has region, income group, lending type and capital coordinates only. SOURCES.md names 'WDI country metadata and her lecture' as the fallback, but neither lists partner languages, and the rules forbid hand-coding a dummy from memory. The coefficient on common language therefore waits for the CEPII Gravity dataset. The class link one-liner that promises a French-language test should be read as pending."
+    "status": "not coded. CEPII Gravity (comlang_off) was never cleared, and since 8 Dec 2026 the fallback is final (DECISIONS.md C2), so this dummy stays out",
+    "why": "No file in data/clean/ carries official languages. World Bank country metadata (the source of regions.csv) has region, income group, lending type and capital coordinates only. SOURCES.md names 'WDI country metadata and her lecture' as the fallback, but neither lists partner languages, and the rules forbid hand-coding a dummy from memory. So the regression has no common-language coefficient, and the class link one-liner in config/class_links.json says so ('but not language')."
   },
 
   "blocs": {

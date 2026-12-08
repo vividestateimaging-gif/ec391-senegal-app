@@ -59,7 +59,7 @@ row22 = (f"**At $2.15 a day (2017 PPP), {f(p215['sen_last'])}% of Senegal's popu
          f"({brk['last_pre_survey']} to {brk['surveys'][str(brk['first_post'])]}), so it is not a clean trend. On the same survey "
          f"the $2.15 rate went from {f(p215['same_survey']['from'])}% in {p215['same_survey']['from_year']} to "
          f"{f(p215['same_survey']['to'])}% in {p215['same_survey']['to_year']}. Both lines are shown, in separate charts, "
-         f"until the professor says which she prefers (pending clearance). "
+         f"with the World Bank's current line as the main measure and the course guidelines' line alongside. "
          f"Detail: {tk('s2-poverty-215')} {tk('s2-poverty-300')} {tk('s2-gini')}")
 charts22 = "s2-poverty-215, s2-poverty-300, s2-gini"
 
@@ -200,8 +200,8 @@ lines = [
     "computed by the scripts in `analysis/s2/` from `data/clean/` and `config/`. Sources: World Bank WDI (GDP, poverty, Gini, "
     "B-READY), the WDI archive (the $2.15 line), WGI, Transparency International CPI, the World Bank LPI and the legacy "
     "Doing Business database. Ranks use 1 = best as stated and always say 'of N'. Sub-Saharan Africa means the World Bank's "
-    "Sub-Saharan economies. The two poverty charts are marked pending clearance until the professor says which poverty line "
-    "she prefers. Rebuild everything with "
+    "Sub-Saharan economies. Both poverty lines are shown, each in its own chart, with the World Bank's current line as the "
+    "main measure and the course guidelines' line alongside. Rebuild everything with "
     "`.venv/bin/python analysis/s2/run_all.py`.",
     "",
     "| Row | Answer | Charts |",

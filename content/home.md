@@ -38,7 +38,7 @@ Senegal is a lower middle income republic of 18.9 million people (2025) on the A
 | Average import tariff | 12.0% in 2025. This is the ECOWAS common external tariff, so Senegal does not set it on its own. It ranks 95 of 132 worldwide and 10 of 36 in Sub-Saharan Africa (1 = lowest) | WTO tariff profiles (s7-tariff-ranks) |
 | Oil and gas | First oil from the offshore Sangomar field on 11 June 2024. The first gas well at Grand Tortue Ahmeyim opened on 31 December 2024. Senegal's statistics office (ANSD) first records liquefied natural gas exports in its monthly trade bulletin in May 2025 | BCEAO, ANSD (s9-timeline) |
 
-The two poverty rows use different lines and price years, so each rate is compared only with the Sub-Saharan rate on the same line. The $3.00 line comes first because it is the World Bank's current line. We show both because which one to lead with is still pending our professor's guidance (pending clearance) (s2-poverty-300, s2-poverty-215).
+The two poverty rows use different lines and price years, so each rate is compared only with the Sub-Saharan rate on the same line. The $3.00 line comes first because it is the World Bank's current line. We also show $2.15 because the course guidelines use it (s2-poverty-300, s2-poverty-215).
 
 ## How Senegal ranks on governance, business climate and logistics
 
@@ -81,7 +81,7 @@ Senegal's exports follow the gravity equation. We tested it with Professor Ramon
 
 Neighbours and blocs add a lot on top. A land neighbour buys about 9.5 times what its size, distance and bloc membership predict. A WAEMU partner, which also uses the CFA franc, buys about 4.9 times more on top of the ECOWAS effect (gravity-coefficients). In 2024 ECOWAS partners held 0.5% of the GDP of Senegal's export markets but took 33% of its exports (gravity-distance-scatter). The largest exceptions are single commodities sold to distant buyers, such as gold to Australia, the United Arab Emirates and Switzerland and chemicals to India (gravity-partner-residuals).
 
-Our headline is the OLS estimate, as in the problem set. A Poisson estimate (PPML) that keeps the partner-years with zero exports gives the same signs and similar border and WAEMU effects, with a flatter distance effect of -0.61 (gravity-coefficients). Distances run between capitals, from World Bank coordinates. That is our fallback while the professor's approval of the CEPII distances is pending (pending clearance) (gravity-coefficients).
+Our headline is the OLS estimate, as in the problem set. A Poisson estimate (PPML) that keeps the partner-years with zero exports gives the same signs and similar border and WAEMU effects, with a flatter distance effect of -0.61 (gravity-coefficients). Distances run between capitals, from World Bank coordinates (gravity-coefficients).
 
 [[chart:gravity-distance-scatter]]
 

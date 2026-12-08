@@ -1,0 +1,153 @@
+{
+ "id": "s7-restrictions",
+ "title": "Trade and investment restrictions and controversies, newest first",
+ "type": "table",
+ "units": "dates and terms",
+ "data": {
+  "columns": [
+   "Measure",
+   "Type",
+   "Since",
+   "What it does",
+   "Source"
+  ],
+  "rows": [
+   [
+    "New investor-state arbitration case",
+    "Investment dispute",
+    "2025",
+    "UNCTAD counts Senegal among 7 least developed countries facing new investor-state cases in 2025. The investor is not named in an approved source we hold",
+    "UNCTAD World Investment Report 2026, PDF p.111"
+   ],
+   [
+    "Burkina Faso, Mali and Niger leave ECOWAS",
+    "Regional trade",
+    "29 January 2025",
+    "Burkina Faso, Mali and Niger left ECOWAS. Mali was Senegal's top non-agricultural export market (1,315 million US$ in 2023, all of which could enter duty-free) and stays in WAEMU with Senegal",
+    "BCEAO chronology, WTO tariff profile (part B)"
+   ],
+   [
+    "Groundnut seed export restriction",
+    "Export restriction",
+    "Q4 2024",
+    "Export restrictions on groundnut seeds shifted sales toward crude groundnut oil",
+    "BCEAO balance of payments report"
+   ],
+   [
+    "Phosphate royalties that reward local processing",
+    "Mining royalty",
+    "2016 (code), 2024 (reference price)",
+    "The 2016 Mining Code charges a 5% royalty on raw phosphate rock but 1.5% on processed phosphoric acid. Since 2024 the royalty uses the higher of an index-linked reference price and the declared price",
+    "UNCTAD World Investment Report 2026, PDF p.138"
+   ],
+   [
+    "Tighter petroleum code",
+    "Investment rules (oil and gas)",
+    "January 2019",
+    "Changed to reinforce the preservation of national interests and local content",
+    "UNCTAD World Investment Report 2019, PDF p.101"
+   ],
+   [
+    "Groundnut export duty",
+    "Export tax",
+    "January 2017",
+    "CFAF 15 per kg in the shell and CFAF 40 per kg shelled, to keep raw nuts for local oil mills",
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.38"
+   ],
+   [
+    "Seasonal import freezes",
+    "Import restriction",
+    "In place in 2017",
+    "Onion imports frozen from January to August and potato imports from January to June to protect local growers",
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.27"
+   ],
+   [
+    "Price-trigger import tax (TCI)",
+    "Import tax",
+    "In place in 2017",
+    "Extra tax on some foods, such as milk, fruit juices, sugar, tomatoes and wheat flour, when import prices fall below a set level. The WTO said this could be problematic under its safeguard rules",
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.31"
+   ],
+   [
+    "State stake in mining companies",
+    "Investment rules (mining)",
+    "2016",
+    "The state gets a free 10% stake in every mining company and can negotiate up to 25% more",
+    "WTO Trade Policy Review (2017), Senegal annex, para 4.31"
+   ],
+   [
+    "Applied tariffs above Senegal's WTO ceiling",
+    "Import tariff",
+    "1 January 2015 (common tariff)",
+    "The common tariff's top band is above Senegal's 30% binding on 10.8% of agricultural and 0.5% of non-agricultural subheadings (2025). Senegal reserved the right to renegotiate its schedule in 2015, not started as of 2017",
+    "WTO tariff profile, WTO Trade Policy Review (2017), Senegal annex, para 3.19"
+   ],
+   [
+    "Maritime Fisheries Code",
+    "Rules on foreign fishing",
+    "2015",
+    "Licence for industrial fishing, a government observer on every foreign industrial vessel, and a ban on monofilament nets",
+    "WTO Trade Policy Review (2017), Senegal annex, para 4.23, 4.27"
+   ],
+   [
+    "Scrap metal export ban",
+    "Export ban",
+    "May 2013",
+    "Keeps scrap for local industry",
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.39"
+   ],
+   [
+    "Poultry import ban",
+    "Health (SPS) import ban",
+    "2005",
+    "Bans imports of live poultry, poultry meat and poultry products on health grounds. Most such health rules had not been notified to the WTO as of 2017",
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.59"
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "short": "WTO Trade Policy Review (2017), Senegal annex",
+   "year": "2017",
+   "name": "WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, Annex 7: Senegal",
+   "url": "https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "short": "UNCTAD World Investment Report 2026",
+   "year": "2026",
+   "name": "UNCTAD, World Investment Report 2026",
+   "url": "https://unctad.org/system/files/official-document/wir2026_en.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "short": "UNCTAD World Investment Report 2019",
+   "year": "2019",
+   "name": "UNCTAD, World Investment Report 2019 (special economic zones)",
+   "url": "https://unctad.org/system/files/official-document/wir2019_en.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "BCEAO, balance of payments and international investment position of Senegal, 2024",
+   "url": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "BCEAO, chronology of key events of the BCEAO and UMOA",
+   "url": "https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WTO, ITC and UNCTAD, tariff profile of Senegal, part B",
+   "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SN_e.pdf",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Measures dated only 'in place in 2017' come from the WTO Trade Policy Review (2017), Senegal annex, the newest WTO review of Senegal, and may have changed since. Leads that rest only on news reports or on sources we may not use (a groundnut seed export ban by ministry circular, the end of the EU fishing protocol, a mining suspension near the Faleme river, and the name of the arbitration claimant) are left out until an approved source covers them. Public debt and fiscal risks are covered in the case study.",
+ "takeaway": "A common thread is keeping raw materials at home for local processing: a groundnut export duty since January 2017 and a seed export restriction in Q4 2024, a scrap metal export ban since May 2013, and phosphate royalties that favour processed acid. The newest controversies are a 2025 investor-state case and the exit of Mali, its biggest regional market, from ECOWAS. On imports, the oldest sore points are tariffs above Senegal's WTO ceiling and the poultry ban.",
+ "rubric_rows": [
+  "7.7"
+ ],
+ "script": "analysis/s7/zones_restrictions.py",
+ "section": "7"
+}

@@ -1,0 +1,85 @@
+--- income.py
+income.py: wrote 5 charts and facts/income.json
+  per person 1960 1151.0 -> 2025 1582.3 (37.47%), low 1994 934.7, back above 2010, for good from 2014, dips [2011, 2013]
+  GDP x7.79, population x5.67, compounded growth x7.79 (gap -0.000%)
+  phase 1 1960-1979 base 1960: GDP 2.08 pop 2.85 pc -0.75 simple mean 2.19 pc_end 998 change -13.3% other []
+  phase 2 1980-1993 base 1979: GDP 2.52 pop 2.80 pc -0.27 simple mean 2.58 pc_end 961 change -3.7% other []
+  phase 3 1994-2013 base 1993: GDP 3.40 pop 2.48 pc 0.89 simple mean 3.41 pc_end 1147 change 19.5% other ['E04', 'E09', 'E10']
+  phase 4 2014-2023 base 2013: GDP 5.30 pop 2.80 pc 2.43 simple mean 5.32 pc_end 1459 change 27.2% other ['E11']
+  phase 5 2024-2025 base 2023: GDP 6.57 pop 2.34 pc 4.14 simple mean 6.57 pc_end 1582 change 8.5% other ['E12']
+  SEN/SSF 99.4% -> 98.0%, max 100.9 (1961), min 62.9 (1974)
+    SEN 1960-2025 1151 -> 1582 (37.5%)
+    BEN 1960-2025 656 -> 1398 (113.1%)
+    BFA 1960-2025 244 -> 787 (222.3%)
+    CIV 1960-2025 1495 -> 2491 (66.6%)
+    GNB 1970-2025 530 -> 814 (53.5%)
+    MLI 1967-2025 514 -> 934 (81.7%)
+    NER 1960-2025 742 -> 610 (-17.8%)
+    TGO 1960-2025 449 -> 1096 (144.0%)
+    CPV 1980-2025 582 -> 4696 (707.2%)
+    GMB 1966-2025 541 -> 786 (45.3%)
+    GHA 1960-2025 1101 -> 2261 (105.4%)
+    GIN 1970-2025 454 -> 1098 (141.9%)
+    LBR 1960-2025 2444 -> 684 (-72.0%)
+    NGA 1960-2025 1455 -> 2369 (62.8%)
+    SLE 1960-2025 884 -> 1166 (31.9%)
+    SSF 1960-2025 1158 -> 1615 (39.5%)
+  grew more than SEN: ['BEN', 'BFA', 'CIV', 'GHA', 'NGA', 'TGO']
+  checks: {'E11_growth_2020_text': 1.3, 'E11_growth_2020_data': 1.3, 'E11_matches': True, 'E04_text': [35.0, 2005, 17.0, 2006], 'E04_data': [35.0, 17.0], 'E04_matches': True}
+--- human.py
+human.py: wrote 5 charts and facts/human.json
+  HDR.hdi 2023: SEN 0.530 SSA 0.568 gap -0.038 rank 169 of 193 / 27 of 48
+      peers {'SEN': 0.53, 'CIV': 0.582, 'GHA': 0.628, 'MLI': 0.419}
+  HDR.le 2023: SEN 68.683 SSA 62.506 gap +6.177 rank 138 of 195 / 6 of 48
+      peers {'SEN': 68.683, 'CIV': 61.944, 'GHA': 65.498, 'MLI': 60.439}
+  HDR.eys 2023: SEN 9.143 SSA 10.346 gap -1.203 rank 177 of 195 / 34 of 48
+      peers {'SEN': 9.142709732, 'CIV': 11.41112995, 'GHA': 11.41845989, 'MLI': 7.011331533}
+  HDR.mys 2023: SEN 2.935 SSA 6.163 gap -3.229 rank 185 of 193 / 41 of 48
+      peers {'SEN': 2.934554012, 'CIV': 4.869999886, 'GHA': 7.107210159, 'MLI': 1.629999995}
+  HDR.gnipc 2023: SEN 4202.031 SSA 4351.555 gap -149.524 rank 157 of 193 / 19 of 48
+      peers {'SEN': 4202.030729, 'CIV': 6735.416265, 'GHA': 6846.352204, 'MLI': 2341.588118}
+  SP.DYN.LE00.IN 2024: SEN 68.924 SSA 62.804 gap +6.120 rank 161 of 217 / 6 of 48 window [2020, 2024] years used [2024]
+      peers {'SEN': {'value': 68.924, 'year': 2024}, 'CIV': {'value': 62.11, 'year': 2024}, 'GHA': {'value': 65.695, 'year': 2024}, 'MLI': {'value': 60.675, 'year': 2024}}
+  SE.ADT.LITR.ZS 2023: SEN 50.360 SSA 68.440 gap -18.080 rank 101 of 108 / 29 of 35 window [2019, 2023] years used [2019, 2020, 2021, 2022, 2023]
+      peers {'SEN': {'value': 50.3600006103516, 'year': 2023}, 'CIV': {'value': 50.0, 'year': 2021}, 'GHA': {'value': 76.4899978637695, 'year': 2021}, 'MLI': None}
+  SE.PRM.ENRR 2024: SEN 85.328 SSA 97.102 gap -11.774 rank 173 of 191 / 34 of 41 window [2020, 2024] years used [2020, 2021, 2022, 2023, 2024]
+      peers {'SEN': {'value': 85.3279669566335, 'year': 2024}, 'CIV': {'value': 93.2964368826882, 'year': 2024}, 'GHA': {'value': 100.967018127441, 'year': 2024}, 'MLI': {'value': 72.7972336510107, 'year': 2023}}
+  SE.SEC.ENRR 2023: SEN 44.067 SSA 45.708 gap -1.641 rank 160 of 175 / 21 of 34 window [2019, 2023] years used [2019, 2020, 2021, 2022, 2023]
+      peers {'SEN': {'value': 44.0673682244069, 'year': 2023}, 'CIV': {'value': 63.9607557764462, 'year': 2023}, 'GHA': {'value': 77.8168696801948, 'year': 2022}, 'MLI': {'value': 38.9389470920545, 'year': 2023}}
+  SE.TER.ENRR 2021: SEN 14.682 SSA 9.271 gap +5.411 rank 129 of 153 / 11 of 27 window [2017, 2021] years used [2017, 2018, 2019, 2020, 2021]
+      peers {'SEN': {'value': 14.6823561354842, 'year': 2021}, 'CIV': {'value': 10.7725833415282, 'year': 2021}, 'GHA': {'value': 19.2005186528071, 'year': 2021}, 'MLI': None}
+  HDI rank check: mismatches with UNDP over 193 economies = 0
+  HDI 1990: SEN 0.377 SSA 0.405; change SEN +0.153 SSA +0.163; SSA median of 48 0.558
+  SEN SSA rank over time: {1990: (20, 31, 127, 141), 2000: (27, 40, 156, 171), 2010: (29, 47, 170, 191), 2023: (27, 48, 169, 193)}
+  GNI rank 157 of 193, GNI-HDI -12, peers {'SEN': -12, 'CIV': -21, 'GHA': -8, 'MLI': -10}
+  life expectancy gap 2000: 5.97 (57.62 vs 51.64)
+  enrollment years used: {'SEN': [2024, 2023, 2021], 'CIV': [2024, 2023, 2021], 'GHA': [2024, 2022, 2021], 'MLI': [2023, 2023, None], 'SSF': [2024, 2023, 2021]}
+  Senegal literacy by year: {2002: 39.3, 2006: 41.9, 2009: 48.0, 2011: 51.8, 2013: 43.5, 2015: 43.6, 2016: 46.1, 2017: 51.9, 2018: 46.6, 2019: 46.8, 2023: 50.4}
+  SE.PRM.ENRR SEN: {2000: 68.5, 2004: 78.7, 2008: 84.4, 2012: 86.4, 2019: 83.3, 2020: 84.9, 2021: 84.1, 2022: 84.3, 2023: 85.5, 2024: 85.3}
+  SE.PRM.ENRR SSF: {2000: 79.5, 2004: 88.0, 2008: 94.2, 2012: 96.5, 2016: 94.9, 2019: 97.1, 2020: 97.9, 2021: 97.1, 2022: 96.0, 2023: 96.8, 2024: 97.1}
+  SE.SEC.ENRR SEN: {2000: 15.2, 2004: 20.0, 2008: 30.7, 2012: 46.4, 2019: 44.5, 2020: 44.8, 2021: 45.2, 2022: 45.4, 2023: 44.1}
+  SE.SEC.ENRR SSF: {2000: 25.4, 2004: 30.4, 2008: 35.1, 2012: 41.0, 2016: 42.5, 2019: 44.0, 2020: 44.7, 2021: 45.3, 2022: 45.4, 2023: 45.7, 2024: 45.9}
+  SE.TER.ENRR SEN: {2004: 4.8, 2008: 7.8, 2012: 10.3, 2016: 10.9, 2019: 12.6, 2020: 13.3, 2021: 14.7, 2022: 15.6, 2023: 16.1, 2024: 15.3}
+  SE.TER.ENRR SSF: {2000: 4.4, 2004: 5.7, 2008: 6.7, 2012: 8.2, 2016: 8.8, 2019: 9.1, 2020: 9.2, 2021: 9.3}
+--- profile.py
+profile.py: wrote charts/s1-facts-table.json and facts/profile.json
+  area 196710 km2, land 192530 (2024); population 18931966 (2025), x5.67 since 1960; density 96.1; urban 55.8% (2025)
+  population rank 2025: 68 of 217, SSA 22 of 48 (gap vs t16 0.0)
+  claims used: ['C01', 'C02', 'C03', 'C04', 'C05', 'C09', 'C11', 'C15', 'C16', 'C17', 'C21', 'C23', 'C24', 'C27', 'C48', 'C49']
+  Capital: Dakar
+  Location: On the Atlantic Ocean at the westernmost point of Africa and of the Sahel. Its position puts it close to European and North American markets and makes it a gateway for landlocked countries in West Africa. The climate is tropical and dry.
+  Borders: Land borders with Mauritania, Mali, Guinea, Guinea-Bissau and The Gambia. The Gambia forms an enclave along the Gambia River. Senegal also shares a sea border with Cabo Verde.
+  Coast: 700 km of Atlantic coastline and an exclusive economic zone of 180,000 km2.
+  Area: 196,710 km2 in total, of which 192,530 km2 is land (2024).
+  Population: 18.9 million (2025), 5.7 times the 3.3 million of 1960. By population it ranks 22 of 48 in Sub-Saharan Africa and 68 of 217 worldwide (2025, 1 = largest).
+  Population density: 96 people per km2 of land (2024).
+  Where people live: 55.8% live in towns and cities (2025), up from 22.6% in 1960. Nearly a quarter of the population lives in the Dakar region, which covers only 0.3% of the territory.
+  Official language: French, used by the state and the school system. Wolof is the language most people speak day to day.
+  Political system: A republic under the constitution of January 2001. Executive power lies with the President and a government led by a Prime Minister. The World Bank noted in 2020 that Senegal has never had a military coup and has had multi-party democracy since 1976.
+  President: Bassirou Diomaye Faye
+  Currency: CFA franc, fixed at 655.957 francs per euro since 1 January 1999. Monetary and exchange rate policy is set by the regional central bank, the BCEAO, which is based in Dakar.
+  Regional blocs: WAEMU, a customs union and monetary union of 8 countries, and ECOWAS.
+  Income group: Lower middle income (current World Bank classification), in the World Bank's Sub-Saharan Africa region.
+  WTO membership: Member since 1 January 1995, and of the GATT since 27 September 1963.
+--- write_text.py
+write_text.py: wrote analysis/s1/takeaways.md (1837 words)

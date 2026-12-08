@@ -1,0 +1,54 @@
+{
+ "g19_status": "rejected",
+ "script": "analysis/s7/zones_restrictions.py",
+ "items": [
+  {
+   "key": "sez_law_terms",
+   "chart": "s7-sez-regime",
+   "text": "Zone firms also pay a 3% tax on turnover they sell inside Senegal, and can have their approval withdrawn if they miss the export threshold",
+   "source": "Senegal, Loi 2017-07 on SEZ incentives (Journal officiel via FAOLEX)",
+   "url": "https://faolex.fao.org/docs/pdf/sen165641.pdf",
+   "status": "rejected"
+  },
+  {
+   "key": "afcfta_sez_rule",
+   "chart": "s7-sez-regime",
+   "text": "Goods made in special economic zones get AfCFTA preferences only if they meet AfCFTA rules of origin",
+   "source": "AfCFTA Council of Ministers, regulation on goods from special economic zones",
+   "url": "https://au-afcfta.org/wp-content/uploads/2025/04/EN-FINAL-MINISTERIAL-REGULATION-ON-SEZ-FEB-23.pdf",
+   "status": "rejected"
+  },
+  {
+   "key": "sez_law_targets",
+   "chart": "s7-sez-regime",
+   "text": "The zone law itself (Law 2017-06) says services in general are a target as well, and names agribusiness without defining it, so it does not settle whether fishing counts",
+   "source": "Senegal, Loi 2017-06 on special economic zones (Journal officiel via FAOLEX)",
+   "url": "https://faolex.fao.org/docs/pdf/sen165640.pdf",
+   "status": "rejected"
+  },
+  {
+   "key": "ecowas_etls_aes",
+   "chart": "s7-restrictions",
+   "text": "ECOWAS says their goods keep ECOWAS free-trade treatment until ECOWAS settles the terms of its future relationship with them",
+   "source": "ECOWAS Commission press statement on the withdrawals",
+   "url": "https://www.ecowas.int/wp-content/uploads/2025/01/FINAL_Press-Statement-_-ECOWAS-_-Withdrawal-BURKINA_MALI_NIGER.pdf",
+   "status": "rejected"
+  },
+  {
+   "key": "ecowas_bilateral_warning",
+   "chart": "s7-restrictions",
+   "text": "ECOWAS leaders warned that members' own bilateral trade deals risk undermining the ECOWAS customs union",
+   "source": "ECOWAS, final communique of the summit of 19 July 2026",
+   "url": "https://www.ecowas.int/wp-content/uploads/2026/07/Final-Communique_-ENG.pdf",
+   "status": "rejected"
+  },
+  {
+   "key": "ustr_poultry",
+   "chart": "s7-restrictions",
+   "text": "USTR (April 2026) calls it \"an unjustified ban on U.S. exports of uncooked poultry\"",
+   "source": "USTR, Federal Register notice of 29 April 2026 (trade barriers)",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-29/pdf/2026-08347.pdf",
+   "status": "rejected"
+  }
+ ]
+}

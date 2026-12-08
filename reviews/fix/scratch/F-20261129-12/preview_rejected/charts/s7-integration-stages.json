@@ -1,0 +1,103 @@
+{
+ "id": "s7-integration-stages",
+ "title": "How far each bloc has integrated: the integration ladder",
+ "type": "table",
+ "units": "stage reached (yes, partly, no)",
+ "data": {
+  "columns": [
+   "Bloc",
+   "Members now",
+   "Free trade inside the bloc",
+   "Common external tariff (customs union)",
+   "Common market (free movement of people and capital)",
+   "Monetary union",
+   "Stage reached",
+   "Senegal"
+  ],
+  "rows": [
+   [
+    "WAEMU (UEMOA)",
+    "8",
+    "Yes, for goods that meet its rules of origin. Industrial goods made with inputs from outside the bloc must change their four-digit tariff heading or have regional value added of at least 30% of the ex-factory price (2017 WTO review)",
+    "Yes. Customs union since 1 January 2000 (WTO and BCEAO). Applies the ECOWAS common tariff since 1 January 2015",
+    "Not yet. Goods still do not move freely, with informal taxes and road checkpoints (WTO review)",
+    "Yes. One currency, the CFA franc, fixed to the euro since 1 January 1999, and one central bank, the BCEAO",
+    "Customs union plus monetary union",
+    "Member"
+   ],
+   [
+    "ECOWAS (CEDEAO)",
+    "12",
+    "Yes in principle, limited in practice by rules of origin and paperwork (WTO review)",
+    "Yes. Common external tariff since 1 January 2015. The WTO classes ECOWAS as a customs union",
+    "Partly. Free movement of persons protocol signed 29 May 1979, in force 8 April 1980 (UNCTAD)",
+    "No. A single currency is planned. It was first targeted for 2020 (WTO review)",
+    "Customs union",
+    "Member"
+   ],
+   [
+    "AfCFTA",
+    "54 signatories (DESTA)",
+    "Being phased in. In force since 30 May 2019 (WTO)",
+    "No, each member keeps its own external tariff",
+    "No",
+    "No",
+    "Free trade area",
+    "Party (WTO)"
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "BCEAO, chronology of key events of the BCEAO and UMOA",
+   "url": "https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "BCEAO, presentation of the West African Monetary Union (UMOA), member list",
+   "url": "https://www.bceao.int/fr/content/presentation-de-lumoa",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WTO factual presentation of the WAEMU customs union",
+   "url": "https://rtais.wto.org/rtadocs/97/FactualDocs/English/WAEMU.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WTO Regional Trade Agreements database, full export",
+   "url": "https://rtais.wto.org/UI/ExportAllRTAList.aspx",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "DESTA, Design of Trade Agreements database, v2.3 (Sept 2025), list of treaties",
+   "url": "https://www.designoftradeagreements.org/media/filer_public/5e/11/5e11943b-8871-4e8b-bcb2-8188aa83969c/desta_list_of_treaties_02_03.csv",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal",
+   "url": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal",
+   "retrieved": "2026-11-08"
+  },
+  {
+   "short": "WTO Trade Policy Review (2017), WAEMU report",
+   "year": "2017",
+   "name": "WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members",
+   "url": "https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "short": "BCEAO, history of the CFA franc",
+   "year": null,
+   "name": "BCEAO, \"Histoire du franc CFA\"",
+   "url": "https://www.bceao.int/fr/content/histoire-du-franc-cfa",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "The ladder runs from free trade area (no tariffs inside) to customs union (plus one external tariff), common market (plus free movement of workers and capital), economic union and monetary union (one currency). WAEMU's customs union date is its entry into force in the WTO RTA database, and the BCEAO's chronology gives the same date in its table row for 2000 (page 86 of the PDF, 83 as printed). WAEMU's member list is from the BCEAO, and the euro peg from the BCEAO's history of the CFA franc. WAEMU's origin rule, the common tariff date and the single-market and single-currency points are from the WTO Trade Policy Review (2017), WAEMU report (para 3.35, para 3.40, para 2.11 to 2.12 and para 2.16), so they describe 2017. The WTO's factual presentation of the WAEMU treaty, signed in 1994, gives an older rule from the treaty's annex, value added of at least 40% of the ex-factory price, and says the Council of Ministers may change these percentages. ECOWAS membership is the WTO list less Burkina Faso, Mali and Niger, which left on 29 January 2025 (BCEAO chronology). They stay in WAEMU and still apply the common tariff. AfCFTA's in-force date and Senegal's party status are from the WTO RTA database.",
+ "takeaway": "WAEMU is Senegal's deepest bloc. Its 8 members have been a customs union since 1 January 2000 and share one currency, the CFA franc, fixed to the euro since 1 January 1999. So Senegal sets neither its own tariff nor its own exchange rate. ECOWAS, with 12 members since 29 January 2025, is a customs union with the same tariff but no common currency. The AfCFTA, in force since 30 May 2019 with 54 signatories, is only a free trade area.",
+ "rubric_rows": [
+  "7.3"
+ ],
+ "script": "analysis/s7/agreements.py",
+ "section": "7"
+}

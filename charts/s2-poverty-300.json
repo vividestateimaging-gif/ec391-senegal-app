@@ -168,7 +168,7 @@
    "retrieved": "2026-11-07"
   }
  ],
- "note": "This is the current World Bank line, which replaced $2.15 a day (2017 PPP), shown as the main measure. Points are household survey years, so the gaps between them are long. Survey change: Senegal's 2011 figure comes from ESPS-II and its 2018 and 2021 figures from EHCVM, the harmonized household survey of the WAEMU countries, so the change between 2011 and 2018 mixes real change with a change of survey. The line is broken there. Côte d'Ivoire (ENV to EHCVM) and Mali (ELIM to EHCVM) switch in 2018 too. Senegal's earlier points also come from other surveys: ESAM-II (2001), ESPS-I (2005). Sub-Saharan Africa is the World Bank regional estimate, which fills the years between surveys. Ranks (1 = least poor) use each economy's latest survey from 2015 on, World Bank aggregates excluded. The $2.15 a day (2017 PPP) line has its own chart. Which line leads is pending the professor's guidance on which poverty line she prefers.",
+ "note": "This is the current World Bank line, which replaced $2.15 a day (2017 PPP), shown as the main measure. Points are household survey years, so the gaps between them are long. Survey change: Senegal's 2011 figure comes from ESPS-II and its 2018 and 2021 figures from EHCVM, the harmonized household survey of the WAEMU countries, so the change between 2011 and 2018 mixes real change with a change of survey. The line is broken there. Côte d'Ivoire (ENV to EHCVM) and Mali (ELIM to EHCVM) switch in 2018 too. Senegal's earlier points also come from other surveys: ESAM-II (2001), ESPS-I (2005). Sub-Saharan Africa is the World Bank regional estimate, which fills the years between surveys. Ranks (1 = least poor) use each economy's latest survey from 2015 on, World Bank aggregates excluded. The $2.15 a day (2017 PPP) line, the one in the course guidelines, has its own chart.",
  "takeaway": "At $3.00 a day (2021 PPP), 17.9% of Senegal's population was poor in 2021 (rank 114 of 151 worldwide and 11 of 44 in Sub-Saharan Africa, 1 = least poor), against 46.2% for Sub-Saharan Africa that year. The fall from 53.3% in 2011 to 19.1% in 2018 spans a change of survey, while on the same survey the rate went from 19.1% in 2018 to 17.9% in 2021.",
  "rubric_rows": [
   "2.2",
@@ -176,9 +176,6 @@
  ],
  "script": "analysis/s2/poverty.py",
  "peer_switcher": true,
- "pending_clearance": [
-  "G1.6"
- ],
  "rank": {
   "global": 114,
   "global_n": 151,

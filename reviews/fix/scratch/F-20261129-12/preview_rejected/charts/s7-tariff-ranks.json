@@ -1,0 +1,119 @@
+{
+ "id": "s7-tariff-ranks",
+ "title": "Senegal's tariff ranks, worldwide and in Sub-Saharan Africa",
+ "type": "table",
+ "units": "percent and rank (1 = best as stated in each row)",
+ "data": {
+  "columns": [
+   "Measure",
+   "Year",
+   "Senegal",
+   "Global rank (of N)",
+   "Sub-Saharan Africa rank (of N)",
+   "Economies with Senegal's exact value",
+   "Rank 1 means",
+   "Median, all economies",
+   "Median, Sub-Saharan Africa"
+  ],
+  "rows": [
+   [
+    "MFN applied tariff, simple average, all products",
+    "2025",
+    "12.0%",
+    "95 of 132",
+    "10 of 36",
+    "15 worldwide, 14 in the region",
+    "1 = lowest average tariff",
+    "7.7%",
+    "12.0%"
+   ],
+   [
+    "MFN applied tariff, simple average, agricultural products",
+    "2025",
+    "15.7%",
+    "84 of 132",
+    "12 of 36",
+    "14 worldwide, 13 in the region",
+    "1 = lowest average tariff",
+    "12.3%",
+    "15.7%"
+   ],
+   [
+    "MFN applied tariff, simple average, non-agricultural products",
+    "2025",
+    "11.5%",
+    "97 of 132",
+    "11 of 36",
+    "13 worldwide, 13 in the region",
+    "1 = lowest average tariff",
+    "7.0%",
+    "11.5%"
+   ],
+   [
+    "MFN applied tariff, trade-weighted average, all products",
+    "2025 tariffs weighted by 2024 imports",
+    "9.2%",
+    "77 of 111",
+    "11 of 30",
+    "1 worldwide, 1 in the region",
+    "1 = lowest average tariff",
+    "6.6%",
+    "10.2%"
+   ],
+   [
+    "Share of subheadings with an applied duty above 15% (international peaks)",
+    "2025",
+    "38.6%",
+    "106 of 132",
+    "13 of 36",
+    "14 worldwide, 14 in the region",
+    "1 = fewest peaks",
+    "10.8%",
+    "38.6%"
+   ],
+   [
+    "Share of subheadings with a WTO binding",
+    "WTO schedule (no year)",
+    "100.0%",
+    "1 of 138",
+    "1 of 41",
+    "68 worldwide, 11 in the region",
+    "1 = most subheadings bound",
+    "99.9%",
+    "38.9%"
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "name": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables (all WTO members)",
+   "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary trade tables",
+   "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TradeSummary_E.zip",
+   "retrieved": "2026-11-07"
+  },
+  {
+   "name": "World Bank country metadata (Sub-Saharan Africa list)",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "retrieved": "2026-11-07"
+  }
+ ],
+ "note": "Ranks over every economy in the WTO World Tariff Profiles 2026 with a value. For the simple average that is 132 economies, with the latest year 120 in 2025 and 12 in 2024. The European Union is one WTO member, so it counts once and its member states are not listed. 14 of the 132 have no WTO bound schedule in the file. Sub-Saharan Africa = the World Bank's Sub-Saharan economies with a value (36 of 48). Values are published to one decimal. Economies with the same value share the best rank of their group, and the group's size is shown. Every ECOWAS member on the common tariff has the same simple averages, so ties are large. Medians are our calculation.",
+ "takeaway": "Senegal's 12.0% average tariff ranks 95 of 132 worldwide and 10 of 36 in Sub-Saharan Africa (1 = lowest), a rank it shares with 14 other economies that apply the same rate. It is above the global median of 7.7% and equal to the Sub-Saharan median. Weighted by what it imports, its tariff is 9.2%, below the regional median of 10.2% (11 of 30 in the region).",
+ "rubric_rows": [
+  "7.1"
+ ],
+ "script": "analysis/s7/tariffs.py",
+ "rank": {
+  "global": 95,
+  "global_n": 132,
+  "regional": 10,
+  "regional_n": 36,
+  "year": 2025,
+  "index": "MFN applied simple average tariff, all products (1 = lowest)"
+ },
+ "section": "7"
+}

@@ -1,0 +1,126 @@
+Plain-words scan of the built Methods page, label 'final'
+prose lines: 516, code elements outside the dictionary: 0, links: 659
+
+A. Internal ids in the page prose
+  total: 0
+
+B. File paths and file names in the page prose (web addresses left out)
+  total: 0
+
+C. <code> elements outside the data dictionary tables
+  total: 0
+
+D. Links outside the data dictionary whose text looks like a path or file name
+  total: 0
+  (all links outside the dictionary, for review)
+    'How the numbers are built' -> #how-built
+    'Formulas' -> #formulas
+    'Ranks' -> #ranks
+    'Choices we made' -> #choices
+    'Data sources' -> #sources
+    'Data dictionary' -> #data-dictionary
+    'Code' -> #code
+    'How we used AI' -> #ai
+    'raw data folder' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/tree/main/data/raw
+    'data manifest' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/data/MANIFEST.csv
+    'data dictionary' -> #data-dictionary
+    'clean data folder' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/tree/main/data/clean
+    'analysis folder' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/tree/main/analysis
+    'chart folder' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/tree/main/charts
+    'chart validator' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/scripts/validate_charts.py
+    's3-openness' -> /trade#chart-s3-openness
+    'Openness and trade' -> /trade
+    'openness script' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/s3/openness.py
+    'Comparative advantage' -> /comparative-advantage
+    'RCA script' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/s4/rca.py
+    'Openness and trade' -> /trade
+    'trading partners script' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/s3/partners.py
+    'Value chains' -> /value-chains
+    'TiVA script' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/s5/tiva.py
+    'source comparison script' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/s5/sources.py
+    'Openness and trade' -> /trade
+    'gravity regression script' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/gravity/gravity.py
+    'FDI' -> /fdi
+    'shared FDI code' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/s6/common.py
+    'FDI inflows script' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/s6/inflows.py
+    'trade policy page' -> /trade-policy
+    's6-rank-exclusions' -> /fdi#chart-s6-rank-exclusions
+    's3-baci-vs-wdi' -> /trade#chart-s3-baci-vs-wdi
+    's6-inflows-gdp' -> /fdi#chart-s6-inflows-gdp
+    's5-sources-disagree' -> /value-chains#chart-s5-sources-disagree
+    's2-poverty-215' -> /macro#chart-s2-poverty-215
+    's2-poverty-300' -> /macro#chart-s2-poverty-300
+    's2-doing-business' -> /macro#chart-s2-doing-business
+    's2-lpi-trend' -> /macro#chart-s2-lpi-trend
+    'gravity-coefficients' -> /trade#chart-gravity-coefficients
+    'top quarter rule' -> #top-quarter
+    'FDI rank rule' -> #fdi-rank-rule
+    'list of sources' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/SOURCES.md
+    'data manifest' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/data/MANIFEST.csv
+    'github.com/vividestateimaging-gif/ec391-senegal-app' -> https://github.com/vividestateimaging-gif/ec391-senegal-app
+    'analysis folder' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/tree/main/analysis
+    'one for openness and trade' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/s3/run_all.py
+    'gravity regression script' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/gravity/gravity.py
+    'package list' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/requirements.txt
+    'chart validator' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/scripts/validate_charts.py
+    'website guide' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/app/README.md
+    'prompt log' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/prompt-log/PROMPTS.md
+    'separate log' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/prompt-log/OTHER-TOOLS.md
+    'AI checks file' -> https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/AI-CHECKS.md
+    'Prompt Log' -> /prompt-log
+    'how we check AI output' -> /prompt-log#how-we-check
+    'AI checks' -> /prompt-log#ai-checks
+    'PREVIOUS\nCase study' -> /case-study
+    'NEXT\nPrompt Log' -> /prompt-log
+
+E. Chart ids cited in the prose (evidence links, listed for review)
+  ['gravity-coefficients', 's2-doing-business', 's2-lpi-trend', 's2-poverty-215', 's2-poverty-300', 's3-baci-vs-wdi', 's3-openness', 's5-sources-disagree', 's6-inflows-gdp', 's6-rank-exclusions']
+
+F. Internal ids in the data dictionary (file, notes, made-by columns)
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. ANSD home page. Its news ticker lists the BMSCE bulletins up to September 2026 and links them to /node/13514. Saved with curl, no he
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. Redirects to the BMSCE listing, page 1: bulletins Aug 2025 to Sep 2026 and the partners xlsx. Saved with curl, no headers. 91162 byt
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. BMSCE listing page 2: bulletins Apr 2024 to Jul 2025. Saved with curl, no headers. 91419 bytes, sha256 007fe1ecc35d5300117c6212fb5a3
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. BMSCE listing page 3: bulletins Apr 2023 to May 2024, products xlsx to Feb 2024. Saved with curl, no headers. 91749 bytes, sha256 09
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. BMSCE listing page 4: bulletins Jan to Mar 2023, then Oct to Dec 2022 and the 2010 archive, method note. Saved with curl, no headers
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. BMSCE listing page 5: 2010-2011 archive only. Saved to show the listing holds nothing newer past page 4. Saved with curl, no headers
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 58 pages, 2858979 bytes, sha256 5c528066a3ff19da6994bc52b05584e556f7a747236200b4f147e960f4e67b52. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3578028 bytes, sha256 f22e87877ed9a3fc15023c2d03f84d7e4ad146bd419f9d0799dbf2486d64baca. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3560603 bytes, sha256 0fec7dac5f4a010ac09a9774284208e2ec901ccde55cb647a89fff53a42bdbdb. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3642409 bytes, sha256 c4efb3289fc7095065047a2de0d054b59335afc23f45c1ad9c13eb8d27ccd2bf. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3640247 bytes, sha256 8b0308bf6c7ff8b1001fe91b60c5dfba84180dbe6e6045aa3fadc5dab88974b3. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 65 pages, 4011712 bytes, sha256 971d351105391458578cc0b407b79a452fa4d4143dfa7b8a1e6c2f5c46e7faef. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 60 pages, 3799790 bytes, sha256 7557695bc20b92482cf9f29fab0f6da3ffd55fb55d73fcfe461cf45f88b9ac35. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3667931 bytes, sha256 6a0cd0618103b68032492ec2b7ad24c5a6fbb50655c7578bd9c7bedb4d61f7e8. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3654770 bytes, sha256 24dd80d0ab8de9053cf96b4db735a565b5cdb29c44e3d528e50955ad1e03e93d. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3652261 bytes, sha256 f3ab8f3b4490583052938a5485e3826d4afe884cf31d308252ba94ff4893a0c1. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3646394 bytes, sha256 303557660637fc5b8026cdde0f4c0342b028873850de250dfe51f4012f89c872. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3646629 bytes, sha256 33277b68f3ed7d78ec4294180b49c44c058af428586ec4c861ae41838b74bf55. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3030544 bytes, sha256 e73de7f919afcfcbd73ce570bd0341b36641655b78566432ea1b0261a67577de. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3819317 bytes, sha256 8ee14000bcc4f04019b634e1aa8d478eec763a086611c00eb1768c49c16d6d71. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 4018398 bytes, sha256 aa52f90a26449845e4217c6631269c0988b841daebcd38d4259bbeb3523cfbc7. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 60 pages, 4157952 bytes, sha256 9a54ed13daca7808f1f85b69ba809394390a8eba27c83ff538c5e26431e3a894. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3948408 bytes, sha256 78b21692f88d5d398735f7791c7f3f7ff98d621cdcd392e82fd86435c97863ef. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3946005 bytes, sha256 86be681bc9a02a52a22c6eb938f90b0f12e1e8b3aa4e2d20a3912fcc852ae593. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3947806 bytes, sha256 b52d53c6e6a05366f62a0082b7abafdd042a97b4ed97841fc6f18cdb8f0a67fc. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 60 pages, 3949649 bytes, sha256 9c6db6fb9b72bf66f7de6268667cb94bb323856015ddbec191406d2bd70c3776. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3970496 bytes, sha256 2e3990397500dd1d82a68caa125edfb1e5c5a07a08ad00a15b2fc2beeb683f27. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3931097 bytes, sha256 02cffd84d069e96e176f2b6b0fec36f5f10fe5f3aa6ed4e7da3dd9f8e707163d. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3973061 bytes, sha256 f0a0c2ae14db136061ebb4635dc47b97ab843cea94d6cea0a0672263e76585ea. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 3951274 bytes, sha256 27b0f092043527a2c81eaaca59f3ab4606e91e5e62bfb34e061de1929028da22. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 60 pages, 3198078 bytes, sha256 b8646574cc41b05e509eb14c048197912910a80ccf79929fd5a0e2857dd68d33. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 60 pages, 2221413 bytes, sha256 8b003a27cc145f54e0435222003475d1fd5ed8e2370f28f27fdeed87d08c6788. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 60 pages, 3727765 bytes, sha256 26f24d726eaee8419b8574726c2adbb5a6c77b06e52d4ec5de5fe88b2d04233b. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 60 pages, 3731627 bytes, sha256 22007a0b2a8b0e9fbf5bf034a3df24d51417fd374fe2c0972f3d02f9240712c2. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 60 pages, 3733623 bytes, sha256 afa92a3519fda224b7d3bade8cf265478736abd1156e820e008eabef29363060. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 60 pages, 3737925 bytes, sha256 69047a01a28e207c3d1755ce782c12ccf4345a94f8ac49350e57cd5c4cb49d9b. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 60 pages, 3729005 bytes, sha256 14a8f17ec59eb1dcf5ac0888edd68b2c62955c726756ab0fbd7ddb7c5f3d2fe5. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 60 pages, 3833121 bytes, sha256 4e7edab7f25f0d6c615f5fedc0ba035e1bb6dab9465102a78a9cd54b20daceb7. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 60 pages, 3636937 bytes, sha256 d519f2b8870c95081ada92d44c33824eb7979ffdd3fab5778ad3ce468267c596. Linked from https://www.ansd.sn/In
+  [ANSD (Senegal's national statistics agency) | Notes] ['D-ANSD']  <- D-ANSD. 59 pages, 1951048 bytes, sha256 98c946801b8cc0d0cc53d2c53f2d682cbc798146c0967c204120c80b36278da4. Linked from https://www.ansd.sn/In
+  cells with an id: 524 (first 40 shown)
+  summary line: 670 files from 23 websites and our own code. 600 came from the web and are grouped below by who published them. 70 are tidy tables our scripts made from those downloads.
+
+G. Source lines (JSX text and strings) with a path or id outside a link target or code comment
+  total: 0
+
+SUMMARY ids_in_prose=0 paths_in_prose=0 code_outside_dict=0 pathlike_link_text=0 dict_cells_with_ids=524 source_strings=0

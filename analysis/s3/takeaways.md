@@ -1,6 +1,6 @@
 # Section 3 takeaways: openness and trade patterns
 
-Rendered by `analysis/s3/write_text.py` from `analysis/s3/facts/*.json`. Every number below was computed by the scripts in `analysis/s3/` from `data/clean/` and `config/`. Sources: World Bank WDI for levels (openness, balances and the current account, with WDI GDP behind every share of GDP), CEPII BACI HS02 V202601 for product and partner structure (Senegal from 2003), UN Comtrade's HS 2002 classification list for product names, UN Comtrade public preview for Senegal's own 2024 and 2025 reports. Ranks use 1 = most open or most diversified and always say 'of N'. No chart in this section rests on a source pending clearance.
+Rendered by `analysis/s3/write_text.py` from `analysis/s3/facts/*.json`. Every number below was computed by the scripts in `analysis/s3/` from `data/clean/` and `config/`. Sources: World Bank WDI for levels (openness, balances and the current account, with WDI GDP behind every share of GDP), CEPII BACI HS02 V202601 for product and partner structure (Senegal from 2003), UN Comtrade's HS 2002 classification list for product names, UN Comtrade public preview for Senegal's own 2024 and 2025 reports. Ranks use 1 = most open or most diversified and always say 'of N'. Every chart in this section uses approved sources only.
 
 | Row | Answer | Charts |
 |---|---|---|

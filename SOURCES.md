@@ -31,15 +31,17 @@ Agents may only pull from the **Approved** list. Anything else goes under **Need
 | fDi Markets | fdimarkets.com | Greenfield (paywalled, likely skip) |
 | Local / national sources | ANSD (Senegal statistics office), BCEAO (central bank of WAEMU) | Recent GDP, trade, FDI not yet in WB/IMF |
 
-## Needs clearance (not yet asked. Cayden emails Ramondo Mon Nov 30 and asks at office hours Tue Dec 1. Use the fallback until she replies, and if no answer by Wed Dec 2, 6pm, the fallbacks become final per G3.13)
+## Not cleared, fallbacks final (Tue Dec 8, 2026)
 
-| Source | Why we want it | Fallback until cleared |
+Ramondo did not answer these, so the fallbacks are final as of Tue Dec 8 (G3.13, applied by Cayden's note, DECISIONS.md C1 to C3). The site does not rely on the sources in the first column. It uses the fallback in the last column.
+
+| Source | Why we wanted it | Fallback (final) |
 |---|---|---|
-| CEPII Gravity dataset | Distance, common language, colonial ties for the gravity regression | Distances computed from World Bank capital coordinates. Language and colony dummies coded from WDI country metadata and her lecture |
+| CEPII Gravity dataset | Distance, common language, colonial ties for the gravity regression | Distances computed from World Bank capital coordinates (14 partners without coordinates dropped, 0.15% of trade). No language dummy, since no approved file lists official languages. The France colonial dummy comes from two World Bank documents (Country Partnership Framework FY20-24, IEG Country Assistance Evaluation 2006). Corrected Dec 8: this cell used to say "language and colony dummies coded from WDI country metadata and her lecture", which the gravity script never did |
 | ECOWAS Commission (ecowas.int) | Exact dates of the AES exit, Guinea-Bissau suspension, Guinea reintegration | BCEAO chronology for the 29 Jan 2025 exit. Leave the suspensions out |
-| African Union and AfCFTA Secretariat (au.int, au-afcfta.org) | Senegal's AfCFTA ratification date and trading status | WTO RTA database (in force 30 May 2019, Senegal is a party) |
+| African Union and AfCFTA Secretariat (au.int, au-afcfta.org) | Senegal's AfCFTA ratification date and trading status | WTO RTA database (in force 30 May 2019, Senegal is a party). The ratification date and trading status are cut, so the site no longer says whether Senegal trades under the AfCFTA |
 | USTR and Federal Register (ustr.gov, govinfo.gov) | AGOA extension to 2028 and 2026 eligibility | WTO preference database (Senegal is an AGOA beneficiary, no end date) |
-| Senegal's Journal officiel via FAOLEX (faolex.fao.org) | SEZ law terms (2017) | 2017 WTO Trade Policy Review description of the SEZ law |
+| Senegal's Journal officiel via FAOLEX (faolex.fao.org) | SEZ law terms (2017) | 2017 WTO Trade Policy Review description of the SEZ law. The 3% domestic-sales tax from Law 2017-07 is cut |
 | Poverty line choice | Her guideline says $2.15, the World Bank moved to $3.00 in 2025 | Show both, clearly labeled |
 
 ## Not used (dropped at Gate 1)

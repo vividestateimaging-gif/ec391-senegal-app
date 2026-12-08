@@ -1,5 +1,8 @@
 """Section 2.2: poverty at $3.00 and at $2.15 a day (separate charts, G1.6) and the Gini index.
 
+G1.6 is final (DECISIONS.md C1, 8 Dec 2026): both lines stay, $3.00 as the main measure and $2.15 alongside, never in
+one chart. The charts no longer carry pending_clearance, and each note states the choice in plain words.
+
 Inputs: data/clean/macro_poverty.csv (WDI and the April 2025 WDI archive), data/clean/regions.csv,
 config/peers.json. Survey names come from data/raw/wdi/footnotes_SI.POV.DDAY_focus4.json (listed in
 data/MANIFEST.csv), because no clean file carries them yet (requested from data-puller). Only text
@@ -25,7 +28,6 @@ SCRIPT = "analysis/s2/poverty.py"
 POV300, POV215, GINI = "SI.POV.DDAY", "SI.POV.DDAY_ARCHIVE_202504", "SI.POV.GINI"
 HARMONIZED = "EHCVM"   # the harmonized WAEMU household survey (WDI footnotes)
 LOOKBACK = 10          # cross-country ranks use each economy's latest survey in the last 10 years
-G16 = ["G1.6"]         # poverty line choice still pending Ramondo
 
 pov = c.load("macro_poverty.csv")
 NAMES = c.names()
@@ -185,6 +187,9 @@ def poverty_chart(code: str, chart_id: str, main: bool) -> None:
     lead = (f"This is the current World Bank line, which replaced {LINE[POV215]}, shown as the main measure." if main else
             f"This is the line in the course guidelines. It is {ARCHIVE_SPAN}, so these values come from the "
             f"{ARCHIVE_VERSION} WDI archive and will not be revised.")
+    # The final choice (DECISIONS.md C1), stated once per chart in plain words, with the other line's label.
+    other = (f"The {LINE[POV215]} line, the one in the course guidelines, has its own chart." if main else
+             f"The {LINE[POV300]} line, the World Bank's current one, has its own chart and is our main measure.")
     c.write_chart({
         "id": chart_id,
         "title": f"Share of people living on less than {LINE[code]}, survey years",
@@ -199,8 +204,7 @@ def poverty_chart(code: str, chart_id: str, main: bool) -> None:
         "note": (f"{lead} Points are household survey years, so the gaps between them are long. " + caveat() +
                  f" {NAMES[SSF]} is the World Bank regional estimate, which fills the years between surveys. "
                  f"Ranks (1 = least poor) use each economy's latest survey from {RECENT_FROM} on, World Bank aggregates excluded. "
-                 f"The {LINE[POV215 if main else POV300]} line has its own chart. Which line leads is pending the professor's "
-                 f"guidance on which poverty line she prefers."),
+                 f"{other}"),
         "takeaway": (f"At {LINE[code]}, {f(v_last)}% of Senegal's population was poor in {y_last} "
                      f"(rank {c.of(rk['global'], rk['global_n'])} worldwide and {c.of(rk['regional'], rk['regional_n'])} in Sub-Saharan Africa, "
                      f"1 = least poor), {compare}. The fall from {f(v_pre)}% in {b['last_pre']} to {f(v_post)}% in "
@@ -209,7 +213,6 @@ def poverty_chart(code: str, chart_id: str, main: bool) -> None:
         "rubric_rows": ["2.2", "2.7"],
         "script": SCRIPT,
         "peer_switcher": True,
-        "pending_clearance": G16,
         "rank": {**{k: rk[k] for k in ("global", "global_n", "regional", "regional_n")}, "year": y_last,
                  "index": f"Poverty headcount at {LINE[code]}"},
     })

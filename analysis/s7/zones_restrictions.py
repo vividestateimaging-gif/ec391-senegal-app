@@ -3,7 +3,8 @@
 Inputs: analysis/s7/facts/brief.json (2017 WTO review, UNCTAD WIR 2019 and 2026, read from research/policy-brief.md),
 analysis/s7/facts/tpr.json (2017 WTO review facts the brief lacks: the free export enterprises' export obligation,
 the 2009-2013 tax exemptions table and the check that the review counts no zone firms, jobs or exports, read from the
-saved PDF by tpr_facts.py), data/clean/policy_case_facts.csv (BCEAO, and official texts pending G1.9),
+saved PDF by tpr_facts.py), data/clean/policy_case_facts.csv (BCEAO, and official texts that were never cleared: in
+the final mode of G1.9, DECISIONS.md C3, their facts are left out of the charts and only logged),
 policy_tariffs_duties_faced.csv (Mali as an export market), fdi_sector_flows.csv (read only: BCEAO's 2024 FDI debt
 inflows, the intercompany loans, split into eight sectors over their published total, as section 6 reads them. Equity
 is not split by sector. The old fdi_by_sector.csv framed six of these numbers as net FDI and is no longer read),
@@ -161,12 +162,15 @@ sez_rows = sorted(sez_rows, key=lambda r: when_key(r[0]))
 # role in FDI: BCEAO's sector split of the year's FDI debt inflows (intercompany loans), read above. Shares are of the
 # debt total, which the eight sectors add up to. Equity, the rest of FDI, is not split by sector.
 # Each BCEAO sector name is placed against the zone law's target list. The WTO's summary of the law (2017 review, para
-# 2.34) lists agribusiness, information technology, tourism, medical services and manufacturing. For fishing and services
-# we read the law itself (data/raw/sez_official/faolex_sen165640.pdf, Journal officiel via FAOLEX, pending G1.9). Its
-# statement of reasons aims the zones at "l'agrobusiness, des technologies de l'information et de la communication, du
-# tourisme, de l'offre de services médicaux, d'industries manufacturières et de services", and its Article 12 names
-# services again, so services are a target. Neither zone law (2017-06, 2017-07) mentions fishing, and agribusiness is
-# never defined, so the law does not settle whether fishing counts. check_numbers.py part B re-reads both laws for this.
+# 2.34) lists agribusiness, information technology, tourism, medical services and manufacturing. That list alone puts
+# hydrocarbons, mining, construction and energy off it, and leaves fishing and services as sectors its agribusiness and
+# medical services may partly cover, so neither is counted off the list. The law itself
+# (data/raw/sez_official/faolex_sen165640.pdf, Journal officiel via FAOLEX) is an official text that was never cleared,
+# so the final mode (DECISIONS.md C3) no longer quotes it. Its statement of reasons aims the zones at "l'agrobusiness, des
+# technologies de l'information et de la communication, du tourisme, de l'offre de services médicaux, d'industries
+# manufacturières et de services", and its Article 12 names services again. Neither zone law (2017-06, 2017-07) mentions
+# fishing, and agribusiness is never defined. check_numbers.py part C re-reads both laws to confirm that they do not
+# contradict the WTO-based placement.
 OFF_LIST = ("Hydrocarbons", "Mining", "Construction", "Energy")  # no target on either list can cover them
 TARGET = {"Telecommunications services": "information technology", "Industry": "manufacturing",
           "Services": "services (the law's own list)"}
@@ -207,18 +211,16 @@ def sh(sector: str) -> str:
     return c.pct(share[sector])
 
 
-# Fishing and services against the law's own list: an official text, so it carries the pending tag (G1.9).
+# Fishing and services against the law's own list: an official text (G1.9), left out in the final mode.
 law_targets = c.official(f"The zone law itself (Law {LAW_ZONES}) says services in general are a target as well, and "
                          f"names agribusiness without defining it, so it does not settle whether fishing counts",
                          "sez_law_targets", CID, SRC_SEZ_LAW)
 _official = ("The law's target list, the domestic-sales tax, the export-threshold rule and the AfCFTA rule come from "
              "official texts")
-official_close = {"pending": f" {_official} pending the professor's clearance.",
-                  "cleared": f" {_official}, which the professor cleared as sources.",
-                  "rejected": ""}[c.G19_STATUS]
+official_close = f" {_official}, which the professor cleared as sources." if c.G19_STATUS == "cleared" else ""
 # Gate 3 asks for notes under 1,500 characters. The note was shortened on 30 Nov 2026 with every fact kept
-# (reviews/fix/F-20261129-9.md). Stop if it grows past the limit again. test_g19_modes.py builds the other two modes,
-# so the check runs on all three wordings.
+# (reviews/fix/F-20261129-9.md). Stop if it grows past the limit again. test_g19_modes.py builds the cleared mode too,
+# so the check runs on both wordings.
 NOTE_MAX = 1500
 sez_note = (f"Most terms are from the {BS['W2']['short']}, so they describe the rules in {BS['W2']['year']}. It gives "
             f"no count of zone firms, jobs, exports or investment. {zone_numbers_txt} Its table of tax exemptions "
@@ -244,7 +246,7 @@ c.write_chart({
     "data": {"columns": ["When", "Regime or rule", "What it offers or requires", "Source", "Status"],
              "rows": sez_rows},
     "sources": [BS["U2"], BS["W2"], BS["U1"], SRC_BCEAO_SECTORS]
-               + ([SRC_SEZ_LAW, SRC_SEZ_TAX, SRC_AFC_SEZ] if c.G19_STATUS != "rejected" else []),
+               + ([SRC_SEZ_LAW, SRC_SEZ_TAX, SRC_AFC_SEZ] if c.G19_STATUS == "cleared" else []),
     "note": sez_note,
     "takeaway": (f"Senegal has offered export zones since the {v('zones_1970s', 'decade')}s and replaced its "
                  f"one-zone {v('zesi', 'year')} scheme with a broader zone law in {law_month} (a "
@@ -347,13 +349,12 @@ R.sort(key=lambda z: -z[0])
 rows = [r for _, r in R]
 recent = [r for y, r in R if y >= pd.Timestamp(exit_date).year - 1]
 src = [BS["W2"], BS["U1"], BS["U2"], SRC_BCEAO_BOP, SRC_CHRONO, SRC_PROFILE]
-src += [s for s in (SRC_USTR, SRC_ECOWAS_EXIT, SRC_ECOWAS_WARN) if c.G19_STATUS != "rejected"]
-pend_tail = ""
+src += [s for s in (SRC_USTR, SRC_ECOWAS_EXIT, SRC_ECOWAS_WARN) if c.G19_STATUS == "cleared"]
 if ustr:
-    pend_tail = (" On imports, the oldest sore points are tariffs above Senegal's WTO ceiling and a poultry ban that "
-                 "the US now calls unjustified" + (c.PENDING_TAG if c.G19_STATUS == "pending" else "") + ".")
+    imports_tail = (" On imports, the oldest sore points are tariffs above Senegal's WTO ceiling and a poultry ban that "
+                    "the US now calls unjustified.")
 else:
-    pend_tail = " On imports, the oldest sore points are tariffs above Senegal's WTO ceiling and the poultry ban."
+    imports_tail = " On imports, the oldest sore points are tariffs above Senegal's WTO ceiling and the poultry ban."
 c.write_chart({
     "id": CID,
     "title": "Trade and investment restrictions and controversies, newest first",
@@ -370,7 +371,7 @@ c.write_chart({
                  f"since {v('groundnut_duty', 'since')} and a seed export restriction in {gn_txt}, a scrap metal "
                  f"export ban since {v('scrap_ban', 'since')}, and phosphate royalties that favour processed acid. "
                  f"The newest controversies are a {v('isds_2025', 'year')} investor-state case and the exit of Mali, "
-                 f"its biggest regional market, from ECOWAS." + pend_tail),
+                 f"its biggest regional market, from ECOWAS." + imports_tail),
     "rubric_rows": ["7.7"],
     "script": SCRIPT,
 })

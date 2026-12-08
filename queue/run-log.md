@@ -1222,3 +1222,29 @@
   - Blocked: my first s9 run command used $? and was refused by the permission guard. Re-ran as a single command.
   - Arrived mid-round (14:15 and 14:17), left for the next round: inbox/ramondo-reply.md ("use the fallbacks" now, plus a Methods disclaimer for F-20261129-13) and inbox/group-review.md (Wed 3pm is a group review, no freeze before P3-SEND, real deadline Fri Dec 11).
   - Next: F-20261129-12 and F-20261207-6, then F-20261129-13, DEPLOY-1207, T6.3, P3-BUILD.
+    - **Section 4:** the page says "hairpieces" and uses short product names, with the official names in the chart notes.
+    - **Section 3:** the paragraph before gravity now says "the partner patterns of 3.4 and 3.5".
+    - **Plain words:** sections 1, 2, 5 and 6 no longer show file names or internal codes. Gravity's page drops them from its class citations and home had none. Section 1's timeline lists BCEAO's March 2026 report again as a source for the LNG start.
+    - **AI-CHECKS.md:** all 25 "Our take" entries and the Dec 7 update line are in, and no earlier entry changed.
+    
+    No number changed anywhere. All 149 charts pass, all ten pages pass their checks, the app builds, and the render tests pass 532 of 532. Sections 9 and 4 and the AI-CHECKS entries were already finished in the working tree from last night, so I checked those myself instead of rerunning their agents.
+    
+    **Two of your notes arrived after this round read the inbox** (2:15 and 2:17pm): "use the fallbacks" with the Methods disclaimer, and the update that Wed 3pm is the group review. The next round will apply both. It runs the clearance cleanup and the Methods page fix, then removes the banner and adds your disclaimer, redeploys, rechecks and builds Packet 3.
+    
+    **Not committed:** `.codex/`, `AGENTS.md`, `FINISH-RUN.dec1-original.md` and the two queue backups. They were already untracked before this round and the repo is public, so I left them out. I found nothing secret in them. Say if you want them committed.
+    
+    **For you, all in `queue/NEEDS-YOU.md`:**
+    - Be at the Mac when the redeploy runs, in case Vercel asks you to log in.
+    - Nine new AI-check candidates are waiting for "Our take" (optional).
+    - The rules-of-origin class citation has no lecture date. Tell the queue the date if you know it.
+- 14:43 round 2 started
+- 15:14 round (orchestrator log, Dec 8). Inbox: ramondo-reply.md (Cayden: "use the fallbacks" now, plus the Methods disclaimer) and group-review.md (Wed 3pm is a group review, no freeze or bundle before P3-SEND, deadline Fri Dec 11), both moved to processed. DECISIONS.md gets "Clearances final" C1 to C5 (G1.6, G1.8, G1.9 final). SOURCES.md "Needs clearance" table renamed "Not cleared, fallbacks final". Task notes updated on F-20261129-12, -13, T6.3, P3-BUILD, T7, T7-UPLOAD. Scripts: reviews/fix/scratch/orchestrator/round_20261208_1443_start.py and _end.py.
+  - Agents (2, max effort): F-20261129-12 (section-analyst opus) and F-20261207-6 (app-builder opus). Both done.
+  - F-20261129-12: 0 pending_clearance fields, 0 pending phrases in content and takeaways. s7 cut 11 facts that rested only on official texts (AfCFTA status and ratification date, AGOA 2028 extension, USTR poultry quote, ECOWAS chair and AES treatment, Law 2017-07 tax). No number changed, rebuilds byte-identical.
+  - F-20261207-6: Methods prose 0 file paths (was 42) and 0 internal ids, repo links kept as targets.
+  - Orchestrator checks: validator 149/149, find_internal_ids 0, check_content clean on all ten pages, check_cited_numbers 0 not found, s7 check_numbers 0 failed, npm run build passes, test:render 532/532.
+  - Orchestrator fix: SOURCES.md gravity fallback cell said "language and colony dummies coded from WDI metadata and her lecture". The script has no language dummy and takes the France dummy from two World Bank documents. Corrected (flagged by both agents, AI-check candidate in reviews/ai-checks/F-20261129-12.md). The cell predates this round, but this round carried it into the "final" table unchecked. My task note also wrongly said the blocs builder's "(pending clearance)" text is in today's data/clean files. It is only in the builder code (candidate 4 in the same file).
+  - New fix tasks: none. Notes added to F-20261129-13 (true fallbacks, block location) and F-20261125-11 (reword the builder's pending phrases).
+  - DEPLOY-1207 became ready mid-round. Left for next round so it deploys after F-20261129-13 removes the banner and the Methods block.
+  - Blocked: one `cd ... && git diff` call was refused by the permission guard (cd before git). Re-ran the check with Grep instead.
+  - Next: F-20261129-13, then DEPLOY-1207, then T6.3 and P3-BUILD.

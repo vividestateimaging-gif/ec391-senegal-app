@@ -16,7 +16,8 @@ import { useSiteData } from '../lib/useSiteData'
 import { DataDictionary } from './methods/DataDictionary'
 import { Formulas, SectionLink } from './methods/Formulas'
 import { Formula, Frac, O, T, V } from './methods/math'
-import { REPO_URL, repoFile, repoFolder, shortRepo } from './repo'
+import { RepoLink } from './methods/RepoLink'
+import { REPO_URL, shortRepo } from './repo'
 import { useHashScroll } from './useHashScroll'
 import './docPages.css'
 
@@ -39,26 +40,31 @@ function HowBuilt() {
         <p>Every number on this site comes from one chain of files, and none is typed in from memory.</p>
         <ol className="steps">
           <li>
-            <strong>Download.</strong> Each raw file is saved unchanged in a <code>data/raw</code> folder and logged
-            in <code>data/MANIFEST.csv</code> with its source, web address, download date and row count. The{' '}
-            <a href="#data-dictionary">data dictionary</a> below is built from that file.
+            <strong>Download.</strong> Each raw file is saved unchanged in our{' '}
+            <RepoLink folder="data/raw">raw data folder</RepoLink> and logged in our{' '}
+            <RepoLink file="data/MANIFEST.csv">data manifest</RepoLink>, a table of every download with its source,
+            web address, download date and row count. The <a href="#data-dictionary">data dictionary</a> below is
+            built from that table.
           </li>
           <li>
-            <strong>Clean.</strong> Scripts turn the raw files into tidy tables in <code>data/clean</code>, with one
-            row per country and year, or per country, partner, product and year.
+            <strong>Clean.</strong> Scripts turn the raw files into tidy tables in our{' '}
+            <RepoLink folder="data/clean">clean data folder</RepoLink>, with one row per country and year, or per
+            country, partner, product and year.
           </li>
           <li>
-            <strong>Analyze.</strong> For each section, Python scripts in <code>analysis/</code> compute every number
-            from the clean tables and write one chart file per chart in <code>charts/</code>. A chart file holds the
-            numbers, axis labels with units, the sources with their links and download dates, a footnote and a
+            <strong>Analyze.</strong> For each section, Python scripts in our{' '}
+            <RepoLink folder="analysis">analysis folder</RepoLink> compute every number from the clean tables and
+            write one chart file per chart to our <RepoLink folder="charts">chart folder</RepoLink>. A chart file holds
+            the numbers, axis labels with units, the sources with their links and download dates, a footnote and a
             takeaway. A few dated facts, such as the year an agreement came into force, are quoted from saved source
             documents with the page cited.
           </li>
           <li>
-            <strong>Check.</strong> Before every build, a validator (<code>scripts/validate_charts.py</code>) stops
-            the site from building if a chart file misses a required field or cites a website outside our approved
-            list. Sections 5, 6, 7 and the case study also have a check script that works out the headline numbers a
-            second way and fails if any of them differs.
+            <strong>Check.</strong> Before every build, our{' '}
+            <RepoLink file="scripts/validate_charts.py">chart validator</RepoLink> stops the site from building if a
+            chart file misses a required field or cites a website outside our approved list. Sections 5, 6, 7 and the
+            case study also have a check script that works out the headline numbers a second way and fails if any of
+            them differs.
           </li>
           <li>
             <strong>Publish.</strong> This website draws every chart from those chart files and never changes their
@@ -68,9 +74,10 @@ function HowBuilt() {
         <p>
           Page text cites its evidence. A chart id in parentheses after a claim, such as (
           <ChartIdLink id="s3-openness" />
-          ), names the chart that shows the number. Under each chart you will find its sources with links and
-          download dates, the chart file and the script that made it, so any figure can be traced back to a raw file.
-          Every analysis script can be run again from the clean data and gives the same chart files.
+          ), names the chart that shows the number and links to it. Under each chart, a fold lists its sources with
+          their links and download dates, and names the chart file and the script that made it, so any figure can be
+          traced back to a raw file. Every analysis script can be run again from the clean data and gives the same
+          chart files.
         </p>
       </div>
     </section>
@@ -249,11 +256,8 @@ function Sources({ manifestPath }: { manifestPath: string | null | undefined }) 
           (UNCTADstat, the World Investment Report, the investment treaty navigator and TRAINS), the WTO, UN Comtrade,
           CEPII BACI, DESTA, the Penn World Table, UNDP, Transparency International, UNCTAD-Eora, and two national
           sources: ANSD, Senegal&apos;s statistics agency, and BCEAO, the central bank of the West African Economic
-          and Monetary Union. The full list is in{' '}
-          <a href={repoFile('SOURCES.md')} target="_blank" rel="noopener noreferrer">
-            SOURCES.md
-          </a>
-          .
+          and Monetary Union. The full list, with what we use each source for, is in our{' '}
+          <RepoLink file="SOURCES.md">list of sources</RepoLink>.
         </p>
         <h3 id="pending">Waiting for the professor</h3>
         <p>
@@ -285,11 +289,12 @@ function Sources({ manifestPath }: { manifestPath: string | null | undefined }) 
         </p>
         <h3 id="data-dictionary">Data dictionary</h3>
         <p>
-          This list is built from <code>data/MANIFEST.csv</code> every time the site is built, so it always matches
-          the repository. Raw downloads are grouped by who published them, with their download dates and each
-          source&apos;s approval status. The last group lists the tidy tables our scripts made from the downloads,
-          which the analysis code reads. The notes are copied from the manifest as written, so some of them name the
-          internal build step that made a file.
+          This list is built from our <RepoLink file="data/MANIFEST.csv">data manifest</RepoLink> every time the site
+          is built, so it always matches the repository. Raw downloads are grouped by who published them, with their
+          download dates and each source&apos;s approval status. The last group lists the tidy tables our scripts made
+          from the downloads, which the analysis code reads. File names and notes are copied from the manifest word
+          for word. Many notes use a short code for the step of our build that saved or changed a file. You can
+          ignore those codes.
         </p>
       </div>
       {manifestPath === undefined ? (
@@ -315,19 +320,18 @@ function Code() {
         </p>
         <ul>
           <li>
-            The analysis scripts are in{' '}
-            <a href={repoFolder('analysis')} target="_blank" rel="noopener noreferrer">
-              <code>analysis/</code>
-            </a>
-            , one folder per section, and each section has a <code>takeaways.md</code> that answers the course
-            questions in plain words.
+            The analysis scripts are in our <RepoLink folder="analysis">analysis folder</RepoLink>, with one folder
+            per section. Each section folder also has a takeaways file that answers the course questions in plain
+            words.
           </li>
           <li>
-            To rebuild a section&apos;s charts, run its scripts from the repository root, for example{' '}
-            <code>.venv/bin/python analysis/s3/run_all.py</code>, or{' '}
-            <code>.venv/bin/python analysis/gravity/gravity.py</code> for the gravity regression. Then{' '}
-            <code>python3 scripts/validate_charts.py</code> checks every chart file, and <code>npm run build</code> in
-            the <code>app</code> folder builds this site.
+            One script in each section folder rebuilds all of that section&apos;s charts from the clean data, such as
+            the <RepoLink file="analysis/s3/run_all.py">one for openness and trade</RepoLink>. Our{' '}
+            <RepoLink file="analysis/gravity/gravity.py">gravity regression script</RepoLink> rebuilds the gravity
+            charts. Run them with Python from the top folder of the repository. The Python packages they need are in
+            our <RepoLink file="requirements.txt">package list</RepoLink>. Then the{' '}
+            <RepoLink file="scripts/validate_charts.py">chart validator</RepoLink> checks every chart file, and our{' '}
+            <RepoLink file="app/README.md">website guide</RepoLink> explains how to build this site.
           </li>
           <li>
             The largest raw downloads, such as the CEPII BACI trade archive, are too big to keep in the repository.
@@ -353,10 +357,11 @@ function HowWeUsedAI() {
         </p>
         <ul>
           <li>
-            <strong>Every prompt is logged.</strong> A hook appends every prompt typed into Claude Code, and every
-            prompt Claude sends to a helper agent, to <code>prompt-log/PROMPTS.md</code> with the time and the author.
-            A work queue script starts each round of agents with the same one-line prompt, so that line appears many
-            times. Prompts used in other AI tools are pasted into <code>prompt-log/OTHER-TOOLS.md</code> by hand.
+            <strong>Every prompt is logged.</strong> A hook adds every prompt typed into Claude Code, and every prompt
+            Claude sends to a helper agent, to our <RepoLink file="prompt-log/PROMPTS.md">prompt log</RepoLink>, a
+            Markdown file, with the time and the author. A work queue script starts each round of agents with the same
+            one-line prompt, so that line appears many times. Prompts used in other AI tools are pasted by hand into a{' '}
+            <RepoLink file="prompt-log/OTHER-TOOLS.md">separate log</RepoLink>.
           </li>
           <li>
             <strong>Written rules for every agent.</strong> Every number must trace to a raw file, only approved
@@ -365,12 +370,12 @@ function HowWeUsedAI() {
           <li>
             <strong>Checks on AI output.</strong> The validator and the check scripts test the work as it is built,
             and independent checker agents test it again before we submit. AI mistakes we catch are written up, and
-            after Cayden&apos;s review they go into{' '}
-            <code>AI-CHECKS.md</code> with our own take on each one.
+            after Cayden&apos;s review they go into our <RepoLink file="AI-CHECKS.md">AI checks file</RepoLink> with
+            our own take on each one.
           </li>
         </ul>
         <p>
-          Both files are on the <Link to={PROMPT_LOG_PATH}>Prompt Log</Link> page, which also explains{' '}
+          All three files are on the <Link to={PROMPT_LOG_PATH}>Prompt Log</Link> page, which also explains{' '}
           <Link to={`${PROMPT_LOG_PATH}#how-we-check`}>how we check AI output</Link>. You can read our{' '}
           <Link to={`${PROMPT_LOG_PATH}#ai-checks`}>AI checks</Link> there and download every file.
         </p>

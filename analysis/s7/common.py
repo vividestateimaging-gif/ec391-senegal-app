@@ -5,12 +5,17 @@ research/policy-brief.md are read by regex in brief_facts.py, with the verbatim 
 citation tag, so no number is typed. Source URLs and retrieved dates come from the clean files' own
 source columns or from data/MANIFEST.csv. Ranks use 1 = best as stated and always say "of N".
 
-G1.9 switch. Facts that rest on official texts still pending Ramondo's clearance (ECOWAS, African Union and
-AfCFTA Secretariat, USTR and the Federal Register, Senegal's Journal officiel via FAOLEX) go through
-official(). Set G19_STATUS below and re-run `.venv/bin/python analysis/s7/run_all.py`:
-  "pending"  (default) the item is shown with "(pending clearance)" and the chart gets pending_clearance ["G1.9"]
-  "cleared"  the item is shown as a normal fact, no flag
-  "rejected" the item is dropped, only the approved fallback stays
+G1.9 switch. Facts that rest only on official texts (ECOWAS, African Union and AfCFTA Secretariat, USTR and the
+Federal Register, Senegal's Journal officiel via FAOLEX) go through official(). Ramondo never answered on these
+texts, so under G3.13 the fallbacks became final on 8 Dec 2026 (DECISIONS.md C3): the site does not rely on them.
+G19_STATUS below is "final":
+  "final"    (the build) the item is dropped and its source left out, so only the approved fallback stays
+             (BCEAO chronology, WTO RTA and preference databases, WTO 2017 review). write_chart() stops if a chart
+             still cites one of the official-text hosts.
+  "cleared"  kept only so test_g19_modes.py can check that the other branch still builds: the item would be shown
+             as a normal fact. G3.13 made the fallbacks final, so the build does not use it.
+The old "pending" mode (items tagged "(pending clearance)", charts flagged pending_clearance ["G1.9"]) is retired,
+and write_chart() stops if a chart still carries that field.
 """
 from __future__ import annotations
 
@@ -18,6 +23,7 @@ import json
 import math
 import pathlib
 import re
+from urllib.parse import urlparse
 
 import numpy as np
 import pandas as pd
@@ -35,36 +41,38 @@ FOCUS = "SEN"
 SSA_CODE = "SSF"
 
 # ---------------------------------------------------------------------------------------------
-# G1.9: official texts pending Ramondo (DECISIONS.md). Change this one line when she answers.
+# G1.9: official texts not cleared, fallbacks final since 8 Dec 2026 (DECISIONS.md C3).
 # ---------------------------------------------------------------------------------------------
-G19_STATUS = "pending"  # "pending" | "cleared" | "rejected"
-PENDING_TAG = " (pending clearance)"
+G19_STATUS = "final"  # "final" (the build) | "cleared" (test_g19_modes.py only)
+G19_MODES = ("final", "cleared")
+# Hosts of the official texts (SOURCES.md, "Not cleared, fallbacks final"). In final mode no s7 chart may cite them.
+OFFICIAL_HOSTS = ("ecowas.int", "au.int", "au-afcfta.org", "ustr.gov", "govinfo.gov", "faolex.fao.org")
 
-_pending_log: list[dict] = []
+_pending_log: list[dict] = []  # every official-text item met, so takeaways.md can list what was left out
 _written: dict[str, str] = {}  # chart id -> script that wrote it
 
 
-def official(text: str, key: str, chart_id: str, source: dict, tag: bool = True) -> str | None:
-    """Text that rests on a G1.9 official source. Returns the text to show, or None to drop it.
+def official(text: str, key: str, chart_id: str, source: dict) -> str | None:
+    """Text that rests only on an official text (G1.9). Returns the text to show, or None to drop it.
 
-    tag=False leaves the "(pending clearance)" marker off, for table cells whose column header carries it.
+    In final mode every item is dropped. Each call is logged, and write_pending() saves the log, so takeaways.md can
+    list the facts left out and the sources they came from.
     """
-    if G19_STATUS not in ("pending", "cleared", "rejected"):
-        raise ValueError(f"G19_STATUS must be pending, cleared or rejected, not {G19_STATUS!r}")
+    if G19_STATUS not in G19_MODES:
+        raise ValueError(f"G19_STATUS must be one of {G19_MODES}, not {G19_STATUS!r}")
     item = {"key": key, "chart": chart_id, "text": text, "source": source["name"], "url": source["url"],
             "status": G19_STATUS}
     if not any(p["key"] == key and p["chart"] == chart_id for p in _pending_log):
         _pending_log.append(item)
-    if G19_STATUS == "rejected":
+    if G19_STATUS == "final":
         return None
-    if G19_STATUS == "pending" and tag:
-        return text + PENDING_TAG
     return text
 
 
-def pending_header(text: str) -> str:
-    """Column header for a column of G1.9 cells."""
-    return text + (PENDING_TAG if G19_STATUS == "pending" else "")
+def official_host(url: str) -> bool:
+    """True if a URL is on one of the official-text hosts that were not cleared."""
+    host = (urlparse(url).hostname or "").lower()
+    return any(host == d or host.endswith("." + d) for d in OFFICIAL_HOSTS)
 
 
 def para(cite: str) -> str:
@@ -459,13 +467,14 @@ def write_chart(chart: dict) -> pathlib.Path:
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", s["retrieved"]):
             raise ValueError(f"chart {cid} source date {s['retrieved']!r}")
     chart["sources"] = dedupe_sources(chart["sources"])
-    pend = list(chart.get("pending_clearance", []))
-    if G19_STATUS == "pending" and pending_for(cid) and "G1.9" not in pend:
-        pend.append("G1.9")
-    if pend:
-        chart["pending_clearance"] = pend
-    else:
-        chart.pop("pending_clearance", None)
+    # Clearances are final (DECISIONS.md C1 to C3, 8 Dec 2026): the pending_clearance field is retired, and in final
+    # mode a chart may not cite an official text that was not cleared.
+    if "pending_clearance" in chart:
+        raise ValueError(f"chart {cid}: pending_clearance is retired since the fallbacks became final. Drop the field.")
+    if G19_STATUS == "final":
+        bad = [s["url"] for s in chart["sources"] if official_host(s["url"])]
+        if bad:
+            raise ValueError(f"chart {cid} cites official texts that were not cleared: {bad}")
     check_internal_ids(chart)
     check_file_paths(chart)
     _written[cid] = chart["script"]
@@ -491,6 +500,7 @@ def read_facts(name: str) -> dict:
 
 
 def write_pending(name: str, script: str) -> None:
-    """Write the G1.9 items used by the charts of one script to facts/pending_<name>.json."""
+    """Write the G1.9 items met by the charts of one script to facts/pending_<name>.json (the file name is kept from
+    the pending days. In final mode these are the items left out of the charts)."""
     items = [p for p in _pending_log if _written.get(p["chart"]) == script]
     write_facts(f"pending_{name}", {"g19_status": G19_STATUS, "script": script, "items": items})

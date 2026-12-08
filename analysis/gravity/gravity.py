@@ -4,9 +4,10 @@
 Builds a partner-by-year panel of Senegal's goods exports (CEPII BACI HS02 V202601,
 2003 to 2024, mirror-reconciled FOB values in current US dollars), partner GDP
 (World Bank WDI, current US$), the great-circle distance between Dakar and each
-partner's capital (World Bank coordinates, the fallback under DECISIONS.md G1.8) and
-dummies for a shared land border, France as the former colonial power, ECOWAS
-membership and WAEMU membership (which is also the CFA franc common currency).
+partner's capital (World Bank coordinates, the fallback under DECISIONS.md G1.8, final
+since 8 Dec 2026 under C2: CEPII Gravity is not used, so the charts no longer carry
+pending_clearance) and dummies for a shared land border, France as the former colonial
+power, ECOWAS membership and WAEMU membership (which is also the CFA franc common currency).
 
 Follows Ramondo's Problem Set 1 Q2 template: OLS of log exports on log partner GDP,
 log distance and the dummies, pooled 2003 to 2024 with year effects. Importer fixed
@@ -50,7 +51,6 @@ LATEST = Y1                  # cross-section shown in the scatters
 WINDOW = list(range(Y1 - 4, Y1 + 1))  # five-year window for the partner residual chart
 EARTH_RADIUS_KM = 6371.0088  # IUGG mean Earth radius
 FOCUS = "SEN"
-PENDING = ["G1.8"]           # distances rest on the World Bank capital fallback
 RUBRIC = ["3.7", "X1"]
 N_RESID_PARTNERS = 20
 # Method settings stated in the chart text. The text reads them from here so it cannot drift from the code (rule 1).
@@ -584,7 +584,8 @@ def write_chart(cid: str, **fields) -> None:
     chart.update(fields)
     chart.setdefault("rubric_rows", RUBRIC)
     chart["script"] = SCRIPT
-    chart["pending_clearance"] = PENDING
+    # The distance fallback is final (DECISIONS.md C2), so no chart carries pending_clearance any more.
+    assert "pending_clearance" not in chart, f"{cid}: pending_clearance is retired since the fallbacks became final"
     for key in ("note", "takeaway", "title", "subtitle"):
         if key in chart:
             assert ";" not in chart[key] and "—" not in chart[key], f"{cid}: no semicolons or em dashes in {key}"
@@ -655,8 +656,8 @@ DATA_NOTE_FULL = (
     f"({META['partners']} partners, {META['partner_years']} partner-years, of which {META['zero_partner_years']} or "
     f"{META['zero_share_pct']:.0f}% record zero exports). OLS uses the {n_pos} positive flows, PPML uses all {n_all}. "
     f"Partners without World Bank coordinates or WDI GDP are dropped ({META['dropped_export_share_pct']:.2f}% of Senegal's "
-    f"exports). Distance is the great-circle distance between Dakar and the partner capital from World Bank coordinates, "
-    f"a fallback used pending the professor's approval of the CEPII Gravity dataset. Known coordinate issues: "
+    f"exports). Distance is the great-circle distance between Dakar and the partner capital from World Bank coordinates. "
+    f"The CEPII Gravity dataset was not cleared as a source, so it is not used. Known coordinate issues: "
     f"Mali's World Bank point {MLI_AT}, and Cote d'Ivoire's point {CIV_AT}. "
     f"BACI values are mirror-reconciled from both partners' customs reports. Against WDI's balance-of-payments goods "
     f"series ({GB['series']['exports']} and {GB['series']['imports']}, {GB['years'][0]} to {GB['years'][1]}), they run "
@@ -670,8 +671,8 @@ DATA_NOTE = (
     f"Sample: Senegal's goods exports to every BACI importer, {Y0} to {Y1}: {META['partners']} partners, "
     f"{META['partner_years']} partner-years, {META['zero_partner_years']} ({META['zero_share_pct']:.0f}%) with zero exports. "
     f"Partners without World Bank coordinates or WDI GDP are dropped ({META['dropped_export_share_pct']:.2f}% of exports). "
-    f"Distance: great-circle, Dakar to the partner capital (World Bank coordinates), a fallback until the professor clears "
-    f"the CEPII Gravity dataset. BACI exports run close to WDI's balance-of-payments goods series (median gap "
+    f"Distance: great-circle, Dakar to the partner capital (World Bank coordinates). "
+    f"BACI exports run close to WDI's balance-of-payments goods series (median gap "
     f"{plus_minus(GB['exports_median_pct'])}), while BACI imports are {GB['imports_min_pct']:.0f}% to "
     f"{GB['imports_max_pct']:.0f}% above it and are not used."
 )
@@ -689,8 +690,7 @@ DUMMY_NOTE_FULL = (
     f"pair it with the {DESTA_ECOWAS_YEAR} ECOWAS treaty and carry no withdrawal flag. {MRT_SENTENCE} "
     "Every WAEMU partner uses the CFA franc and no other partner does, so "
     "WAEMU membership and common currency are one dummy. A French-language dummy is not coded because no approved file "
-    "carries official languages. It waits for the CEPII Gravity dataset, pending the professor's approval. Senegal's own "
-    "GDP is absorbed by the year effects."
+    "carries official languages. Senegal's own GDP is absorbed by the year effects."
 )
 DUMMY_NOTE = (
     f"Dummies: land border, France as former colonial power, ECOWAS and WAEMU as they stood in {Y0} to {Y1} "
@@ -952,7 +952,7 @@ write_chart(
          f"{Y0}-{Y1} with year effects, positive flows, standard errors clustered by partner. Partner universe is every BACI importer "
          f"with World Bank coordinates and WDI GDP. Coordinate caveats: "
          f"Cote d'Ivoire's World Bank point {CIV_AT}, and Mali's point {MLI_AT}. "
-         f"These coordinates are a fallback pending the professor's approval of the CEPII Gravity dataset. {CAVEAT_POINTER} {BENCH_TEXT} "
+         f"{CAVEAT_POINTER} {BENCH_TEXT} "
          f"Each exporter's estimate, with its 95% confidence interval: " + " ".join(
              f"{p['name']}: {p['dist']:.2f} (SE {p['dist_se']:.2f}, 95% CI {PEER_CI[p['iso3']][0]:.2f} to {PEER_CI[p['iso3']][1]:.2f}), "
              f"GDP elasticity {p['gdp']:.2f}, R squared {p['r2']:.2f}, N {p['n']}." for p in PEERS),

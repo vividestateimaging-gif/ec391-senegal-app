@@ -10,8 +10,7 @@
    "WAEMU",
    "ECOWAS",
    "AES",
-   "MFN applied tariff, simple average (%, year)",
-   "AfCFTA stage (AU and AfCFTA Secretariat) (pending clearance)"
+   "MFN applied tariff, simple average (%, year)"
   ],
   "rows": [
    [
@@ -20,8 +19,7 @@
     "Member",
     "Member",
     "No",
-    "12.0 (2025)",
-    "Ratified, schedule not yet in national law"
+    "12.0 (2025)"
    ],
    [
     "Benin",
@@ -29,8 +27,7 @@
     "Member",
     "Member",
     "No",
-    "12.0 (2025)",
-    "Signed, not ratified"
+    "12.0 (2025)"
    ],
    [
     "Burkina Faso",
@@ -38,8 +35,7 @@
     "Member",
     "Left on 29 January 2025",
     "Member",
-    "12.0 (2025)",
-    "Ratified, schedule not yet in national law"
+    "12.0 (2025)"
    ],
    [
     "Cabo Verde",
@@ -47,8 +43,7 @@
     "No",
     "Member",
     "No",
-    "11.9 (2024)",
-    "Ratified, schedule not yet in national law"
+    "11.9 (2024)"
    ],
    [
     "Côte d'Ivoire",
@@ -56,8 +51,7 @@
     "Member",
     "Member",
     "No",
-    "12.0 (2025)",
-    "Ratified, schedule not yet in national law"
+    "12.0 (2025)"
    ],
    [
     "Ghana",
@@ -65,8 +59,7 @@
     "No",
     "Member",
     "No",
-    "12.0 (2025)",
-    "Trading under it"
+    "12.0 (2025)"
    ],
    [
     "Guinea",
@@ -74,8 +67,7 @@
     "No",
     "Member",
     "No",
-    "12.0 (2025)",
-    "Ratified, schedule not yet in national law"
+    "12.0 (2025)"
    ],
    [
     "Guinea-Bissau",
@@ -83,8 +75,7 @@
     "Member",
     "Member",
     "No",
-    "12.0 (2025)",
-    "Ratified, schedule not yet in national law"
+    "12.0 (2025)"
    ],
    [
     "Liberia",
@@ -92,8 +83,7 @@
     "No",
     "Member",
     "No",
-    "12.0 (2025)",
-    "Ratified, schedule not yet in national law"
+    "12.0 (2025)"
    ],
    [
     "Mali",
@@ -101,8 +91,7 @@
     "Member",
     "Left on 29 January 2025",
     "Member",
-    "12.0 (2025)",
-    "Ratified, schedule not yet in national law"
+    "12.0 (2025)"
    ],
    [
     "Niger",
@@ -110,8 +99,7 @@
     "Member",
     "Left on 29 January 2025",
     "Member",
-    "12.0 (2025)",
-    "Ratified, schedule not yet in national law"
+    "12.0 (2025)"
    ],
    [
     "Nigeria",
@@ -119,8 +107,7 @@
     "No",
     "Member",
     "No",
-    "12.0 (2024)",
-    "Trading under it"
+    "12.0 (2024)"
    ],
    [
     "Sierra Leone",
@@ -128,8 +115,7 @@
     "No",
     "Member",
     "No",
-    "12.0 (2025)",
-    "Ratified, schedule in national law, not yet trading"
+    "12.0 (2025)"
    ],
    [
     "The Gambia",
@@ -137,8 +123,7 @@
     "No",
     "Member",
     "No",
-    "12.0 (2025)",
-    "Ratified, schedule in national law, not yet trading"
+    "12.0 (2025)"
    ],
    [
     "Togo",
@@ -146,8 +131,7 @@
     "Member",
     "Member",
     "No",
-    "12.0 (2025)",
-    "Ratified, schedule not yet in national law"
+    "12.0 (2025)"
    ]
   ]
  },
@@ -171,26 +155,13 @@
    "name": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables",
    "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip",
    "retrieved": "2026-11-07"
-  },
-  {
-   "name": "African Union, AfCFTA status list (signature, ratification, deposit)",
-   "url": "https://au.int/sites/default/files/treaties/36437-sl-AGREEMENT_ESTABLISHING_THE_AFRICAN_CONTINENTAL_FREE_TRADE_AREA_1.pdf",
-   "retrieved": "2026-11-07"
-  },
-  {
-   "name": "AfCFTA Secretariat, status of tariff offers (September 2026)",
-   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "retrieved": "2026-11-07"
   }
  ],
- "note": "WAEMU members from the BCEAO's member list, ECOWAS from the WTO RTA database less the three exits, which take effect on 29 January 2025 in the BCEAO chronology. AES = Alliance of Sahel States (BCEAO chronology). Tariffs are WTO tariff profile simple averages. AfCFTA stages are from the African Union status list (22 May 2026) and the AfCFTA Secretariat's tariff-offer tracker (September 2026). Status checked on 7 November 2026, as recorded in the clean files.",
- "takeaway": "14 of these 15 countries apply the same 12.0% average tariff, including Burkina Faso, Mali and Niger, which left ECOWAS but stay in WAEMU. The exception is Cabo Verde (11.9%, 2024). Only Ghana and Nigeria, of these 15 West African countries, trade under the AfCFTA so far (pending clearance).",
+ "note": "WAEMU members from the BCEAO's member list, ECOWAS from the WTO RTA database less the three exits, which take effect on 29 January 2025 in the BCEAO chronology. AES = Alliance of Sahel States (BCEAO chronology). Tariffs are WTO tariff profile simple averages. Status checked on 7 November 2026, as recorded in the clean files.",
+ "takeaway": "14 of these 15 countries apply the same 12.0% average tariff, including Burkina Faso, Mali and Niger, which left ECOWAS but stay in WAEMU. The exception is Cabo Verde (11.9%, 2024).",
  "rubric_rows": [
   "7.3"
  ],
  "script": "analysis/s7/agreements.py",
- "section": "7",
- "pending_clearance": [
-  "G1.9"
- ]
+ "section": "7"
 }

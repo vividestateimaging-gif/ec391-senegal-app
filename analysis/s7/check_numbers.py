@@ -3,8 +3,9 @@
 Part A re-derives the headline numbers straight from data/clean/ in a second way and compares them with the
 chart files. Part B checks the numbers that research/policy-brief.md (an AI-written Wave 1 brief) took from the
 2017 WTO Trade Policy Review against the text of the saved PDFs in data/raw/wto/ (read only, nothing is written).
-Part C re-reads the two 2017 zone laws in data/raw/sez_official/ (official texts, pending clearance) to confirm where
-BCEAO's fishing and services sectors fall against the zones' target list, as the s7-sez-regime note says.
+Part C re-reads the two 2017 zone laws in data/raw/sez_official/ (official texts that were never cleared, so since the
+fallbacks became final on 8 Dec 2026 the site no longer quotes them) to confirm that the laws do not contradict where
+the s7-sez-regime note places BCEAO's fishing and services sectors, from the WTO's summary of the law alone.
 Prints PASS/FAIL per check. Exit code 1 if any check fails.
 
 Run: .venv/bin/python -I analysis/s7/check_numbers.py   (-I because it reads downloaded PDFs)
@@ -15,6 +16,7 @@ import json
 import pathlib
 import re
 import sys
+from urllib.parse import urlparse
 
 import pandas as pd
 
@@ -90,7 +92,8 @@ def part_a() -> None:
     tk72 = chart("s7-agreements")["takeaway"]
     check("3 agreements in force (WTO status)", len(in_force) == 3 and tk72.startswith("Senegal is a party to 3 agreements in force"), str(in_force))
     # Design audit, 29 Nov 2026: Senegal is a party to all 3 (WTO) but does not yet trade under the AfCFTA (official
-    # texts, pending clearance). The takeaway must never say it trades under all of them.
+    # texts, never cleared, so the final build leaves the trading sentence out). The takeaway must never say it trades
+    # under all of them.
     check("takeaway keeps party and trading apart (AfCFTA not yet)",
           not re.search(r"trades? under (?:3|three|all)\b", tk72) and ("trades under" not in tk72 or "not yet under the AfCFTA" in tk72),
           tk72[:160])
@@ -135,7 +138,7 @@ def part_a() -> None:
           and "trade and investment framework agreement with the United States" in tk,
           f"{len(via)} via a bloc of {nti}, TIFA rows {list(tifa['short_title'])}")
 
-    # --- 7.3 Guinea-Bissau: suspension left off the page while official texts are pending (Gate 2, D17 c)
+    # --- 7.3 Guinea-Bissau: suspension stays off the page, official texts not cleared (Gate 2, D17 c, final under C3)
     bm = chart("s7-bloc-members")
     cols = bm["data"]["columns"]
     gnb = [r for r in bm["data"]["rows"] if r[cols.index("ISO3")] == "GNB"][0]
@@ -184,12 +187,17 @@ def part_a() -> None:
           and (bop[0]["url"], bop[0]["retrieved"]) == tuple(by[["source_url", "retrieved"]].drop_duplicates().iloc[0]),
           str(bop))
 
-    # --- every s7 chart: pending flag present exactly when a cell or text says pending
+    # --- every s7 chart: the fallbacks are final (DECISIONS.md C3, 8 Dec 2026), so no chart carries the retired
+    # pending_clearance field or says "pending clearance" anywhere, and none cites an official text that was not cleared.
+    official = ("ecowas.int", "au.int", "au-afcfta.org", "ustr.gov", "govinfo.gov", "faolex.fao.org")
     for p in sorted(CHARTS.glob("s7-*.json")):
         c = json.loads(p.read_text(encoding="utf-8"))
-        says = "pending clearance" in json.dumps(c["data"]) + c["takeaway"] + c["note"]
-        flag = "G1.9" in c.get("pending_clearance", [])
-        check(f"{p.stem}: pending flag consistent", says == flag, f"text {says}, flag {flag}")
+        says = "pending clearance" in json.dumps(c, ensure_ascii=False).lower()
+        hosts = [s["url"] for s in c["sources"]
+                 if any((urlparse(s["url"]).hostname or "") in (d, "www." + d)
+                        or (urlparse(s["url"]).hostname or "").endswith("." + d) for d in official)]
+        check(f"{p.stem}: no pending tag or field, no official-text source", not says and "pending_clearance" not in c
+              and not hosts, f"text {says}, field {'pending_clearance' in c}, official hosts {hosts}")
 
 
 def pdf_text(path: pathlib.Path) -> str:
@@ -248,8 +256,9 @@ def part_b() -> None:
 
 
 def part_c() -> None:
-    """The zone law's own target list, read from the two 2017 laws (official texts, pending clearance): where BCEAO's
-    fishing and services sectors fall, as zones_restrictions.py places them and the s7-sez-regime note says."""
+    """The zone law's own target list, read from the two 2017 laws (official texts, never cleared, so the site no
+    longer quotes them): the laws must not contradict where zones_restrictions.py places BCEAO's fishing and services
+    sectors from the WTO's summary of the law alone."""
     l6 = ROOT / "data/raw/sez_official/faolex_sen165640.pdf"   # Law 2017-06, the zones
     l7 = ROOT / "data/raw/sez_official/faolex_sen165641.pdf"   # Law 2017-07, the incentives
     if not (l6.exists() and l7.exists()):
@@ -270,9 +279,13 @@ def part_c() -> None:
           not re.search(r"p[êe]che|halieuti|poisson", f"{t6} {t7}", flags=re.I) and "agrobusiness" in t6
           and bool(defs) and "agro" not in defs.group(0).lower() and "agro" not in t7.lower(),
           f"definitions found {bool(defs)}")
+    # The final build no longer quotes the law. The note places fishing and services from the WTO's summary alone (its
+    # agribusiness and medical services may partly cover them), which the three checks above show the law does not
+    # contradict.
     note = chart("s7-sez-regime")["note"]
-    check("zone chart note says what the law says on fishing and services",
-          "services in general are a target as well" in note and "does not settle whether fishing counts" in note)
+    check("zone chart note places fishing and services from the WTO's summary, without quoting the law",
+          "which its agribusiness and medical services may partly cover" in note
+          and "zone law itself" not in note and "services in general are a target" not in note)
 
 
 def main() -> int:

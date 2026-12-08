@@ -1,0 +1,16 @@
+--- inflows.py
+inflows: peak 2023 15.6 last 10.32 rank {'global': 8, 'global_n': 144, 'regional': 4, 'regional_n': 40, 'value': 10.316044163173382} all {'global': 20, 'global_n': 192, 'regional': 4, 'regional_n': 45, 'value': 10.316044163173382}
+--- instruments.py
+instruments: debt share {2019: 61.1, 2020: 82.7, 2021: 84.2, 2022: 85.4, 2023: 88.2, 2024: 84.2} stock {2020: 45.9, 2021: 55.7, 2022: 65.8, 2023: 71.6, 2024: 73.7}
+--- sources.py
+sources: official 2022 12074.4 [('GBR', 19.9), ('AUS', 17.2), ('FRA', 15.1), ('NLD', 9.7), ('MUS', 4.5), ('CHN', 1.5)] derived 2024 5649.2 stock rank {'global': 35, 'global_n': 144, 'regional': 10, 'regional_n': 41, 'value': 64.12996124322952}
+--- sectors.py
+sectors: 2024 debt total 1694.6 {'resource': 41.6, 'market': 37.8, 'unclear': 13.1, 'unassigned': 7.6} | WAEMU years [2021, 2022, 2023] left out [2024] extractives 35.7 -> 52.6
+--- greenfield.py
+greenfield: SEN {'gf_n': 134.0, 'gf_v': 9519.0, 'ma_n': 17.0, 'ma_v': 596.2, 'gf_pct_gdp': 3.6} rank {'global': 37, 'global_n': 142, 'regional': 16, 'regional_n': 41, 'value': 3.5754408480883444} {'global': 47, 'global_n': 178, 'regional': 18, 'regional_n': 46, 'value': 3.5754408480883444}
+--- outward.py
+outward: stock 3.45 rank {'global': 86, 'global_n': 129, 'regional': 12, 'regional_n': 32, 'value': 3.4532487918540107} flows avg 0.36 {'global': 71, 'global_n': 124, 'regional': 11, 'regional_n': 31, 'value': 0.36041946674829506} official ssa share 79.9 bloc 61.2
+--- ranks.py
+ranks: removed 48 pop 41 fc 7 no pop []
+--- write_text.py
+wrote analysis/s6/takeaways.md 18842 characters

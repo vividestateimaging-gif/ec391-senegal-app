@@ -1,0 +1,19 @@
+--- brief_facts.py
+brief facts: 49 read, sources ['B1', 'U1', 'U2', 'W2', 'W3', 'W4', 'W5', 'W6']
+--- tpr_facts.py
+tpr facts: origin 30% (W3 para 3.35, p36), dual approval (para 3.35), free zones (para 3.36), single entry (para 3.24), regime {'since': 1996, 'revised': 2001} (para 3.34), limits in practice (para 3.48, section {'number': '3.1.3', 'title': 'Rules of origin', 'page': 36}), zone inputs duty-free (W2 para 2.34, p18), Senegal {'year': 2016, 'firms': 348, 'products': 1478} (W2 para 3.15, p21), treaty annex 40% (FP p2), free export enterprises 80% (W2 para 3.4), exemptions 2013 64.0 bn CFAF (4.8% of revenue, mining 41.0, 64.1%), peak 2012 122.1, labels ['Total exemptions', 'Mining Code', 'Petroleum Code', 'Exempt transactions', 'Suspension of VAT', 'Total, in % of fiscal revenue']; 95 counts scanned, 2 zone-linked, all minimum requirements: ['CFAF 100 million', '150 direct jobs']
+--- chrono_facts.py
+chrono facts: WAEMU customs union 2000-01-01 (BCEAO chronology, PDF page 86, printed page 83, 2000 row between y=185.7 and y=65.4, entry at y=161.0)
+--- tariffs.py
+tariffs: applied 12.0 rank 95/132 (tie 15), SSA 10/36 (tie 14), off-CET ['CPV']
+--- agreements.py
+agreements: 18 base treaties, in-force year disagreements [('Economic Community Of West African States (ECOWAS)', {'DESTA': 1993, 'WTO': 1995, 'UNCTAD': 1995}), ('West African Economic and Monetary Union', {'DESTA': 1994, 'WTO': 2000, 'UNCTAD': 1994})]
+on CET: 14 of 15, AfCFTA trading in West Africa: ['GHA', 'NGA']
+--- ntm.py
+ntm: ['SEN', 'CIV', 'GHA'] years {'SEN': 2012, 'CIV': 2012, 'GHA': 2014}, SEN total 2575.0, shares A 49.9 B 4.0 E 0.8
+--- investment.py
+investment: 29 BITs, 21 in force, 28 partners, 15 TIPs {'In force': 10, 'Signed (not in force)': 4, 'Terminated': 1}, top-10 FDI with BIT in force 6 (51.5%), AfCFTA BITs in force ['MUS', 'ZAF', 'TUN']
+--- zones_restrictions.py
+zones: 8 SEZ rows, 13 restriction rows, FDI debt inflows 2024 (total 1694.6): off the zone target list 58.4%, resource 41.6%, industry 13.1%
+--- write_text.py
+wrote analysis/s7/takeaways.md 20023 characters, 11 official-text items left out

@@ -259,7 +259,7 @@ lines = [
     f"own % of GDP. {PR} values are preliminary and drawn lighter. Ranks use 1 = the highest value relative to GDP and "
     "always say 'of N'. 'Our rule' "
     f"leaves out economies under {c.pop_min_text()} people and the financial centres UNCTAD names (s6-rank-exclusions). "
-    "Sub-Saharan Africa means the World Bank's Sub-Saharan economies. No chart rests on a source pending clearance. Rebuild "
+    "Sub-Saharan Africa means the World Bank's Sub-Saharan economies. Every chart uses approved sources only. Rebuild "
     "everything with `.venv/bin/python analysis/s6/run_all.py`.",
     "",
     "| Row | Answer | Charts |",

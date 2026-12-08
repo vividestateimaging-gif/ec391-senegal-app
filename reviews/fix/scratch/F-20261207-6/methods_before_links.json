@@ -1,0 +1,3222 @@
+[
+ {
+  "text": "How the numbers are built",
+  "href": "#how-built",
+  "inDictionary": false
+ },
+ {
+  "text": "Formulas",
+  "href": "#formulas",
+  "inDictionary": false
+ },
+ {
+  "text": "Ranks",
+  "href": "#ranks",
+  "inDictionary": false
+ },
+ {
+  "text": "Choices we made",
+  "href": "#choices",
+  "inDictionary": false
+ },
+ {
+  "text": "Data sources",
+  "href": "#sources",
+  "inDictionary": false
+ },
+ {
+  "text": "Data dictionary",
+  "href": "#data-dictionary",
+  "inDictionary": false
+ },
+ {
+  "text": "Code",
+  "href": "#code",
+  "inDictionary": false
+ },
+ {
+  "text": "How we used AI",
+  "href": "#ai",
+  "inDictionary": false
+ },
+ {
+  "text": "data dictionary",
+  "href": "#data-dictionary",
+  "inDictionary": false
+ },
+ {
+  "text": "s3-openness",
+  "href": "/trade#chart-s3-openness",
+  "inDictionary": false
+ },
+ {
+  "text": "Openness and trade",
+  "href": "/trade",
+  "inDictionary": false
+ },
+ {
+  "text": "analysis/s3/openness.py",
+  "href": "https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/s3/openness.py",
+  "inDictionary": false
+ },
+ {
+  "text": "Comparative advantage",
+  "href": "/comparative-advantage",
+  "inDictionary": false
+ },
+ {
+  "text": "analysis/s4/rca.py",
+  "href": "https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/s4/rca.py",
+  "inDictionary": false
+ },
+ {
+  "text": "Openness and trade",
+  "href": "/trade",
+  "inDictionary": false
+ },
+ {
+  "text": "analysis/s3/partners.py",
+  "href": "https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/s3/partners.py",
+  "inDictionary": false
+ },
+ {
+  "text": "Value chains",
+  "href": "/value-chains",
+  "inDictionary": false
+ },
+ {
+  "text": "analysis/s5/tiva.py",
+  "href": "https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/s5/tiva.py",
+  "inDictionary": false
+ },
+ {
+  "text": "analysis/s5/sources.py",
+  "href": "https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/s5/sources.py",
+  "inDictionary": false
+ },
+ {
+  "text": "Openness and trade",
+  "href": "/trade",
+  "inDictionary": false
+ },
+ {
+  "text": "analysis/gravity/gravity.py",
+  "href": "https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/gravity/gravity.py",
+  "inDictionary": false
+ },
+ {
+  "text": "FDI",
+  "href": "/fdi",
+  "inDictionary": false
+ },
+ {
+  "text": "analysis/s6/common.py",
+  "href": "https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/s6/common.py",
+  "inDictionary": false
+ },
+ {
+  "text": "analysis/s6/inflows.py",
+  "href": "https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/analysis/s6/inflows.py",
+  "inDictionary": false
+ },
+ {
+  "text": "trade policy page",
+  "href": "/trade-policy",
+  "inDictionary": false
+ },
+ {
+  "text": "s6-rank-exclusions",
+  "href": "/fdi#chart-s6-rank-exclusions",
+  "inDictionary": false
+ },
+ {
+  "text": "s3-baci-vs-wdi",
+  "href": "/trade#chart-s3-baci-vs-wdi",
+  "inDictionary": false
+ },
+ {
+  "text": "s6-inflows-gdp",
+  "href": "/fdi#chart-s6-inflows-gdp",
+  "inDictionary": false
+ },
+ {
+  "text": "s5-sources-disagree",
+  "href": "/value-chains#chart-s5-sources-disagree",
+  "inDictionary": false
+ },
+ {
+  "text": "s2-poverty-215",
+  "href": "/macro#chart-s2-poverty-215",
+  "inDictionary": false
+ },
+ {
+  "text": "s2-poverty-300",
+  "href": "/macro#chart-s2-poverty-300",
+  "inDictionary": false
+ },
+ {
+  "text": "s2-doing-business",
+  "href": "/macro#chart-s2-doing-business",
+  "inDictionary": false
+ },
+ {
+  "text": "s2-lpi-trend",
+  "href": "/macro#chart-s2-lpi-trend",
+  "inDictionary": false
+ },
+ {
+  "text": "gravity-coefficients",
+  "href": "/trade#chart-gravity-coefficients",
+  "inDictionary": false
+ },
+ {
+  "text": "top quarter rule",
+  "href": "#top-quarter",
+  "inDictionary": false
+ },
+ {
+  "text": "FDI rank rule",
+  "href": "#fdi-rank-rule",
+  "inDictionary": false
+ },
+ {
+  "text": "SOURCES.md",
+  "href": "https://github.com/vividestateimaging-gif/ec391-senegal-app/blob/main/SOURCES.md",
+  "inDictionary": false
+ },
+ {
+  "text": "ansd.sn",
+  "href": "https://www.ansd.sn/",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/13514",
+  "href": "https://www.ansd.sn/node/13514",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/bulletin-mensuel-des-statistiques-du-commerce-e…",
+  "href": "https://www.ansd.sn/Indicateur/bulletin-mensuel-des-statistiques-du-commerce-exterieur?page=0%2C%2C%2C1",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/bulletin-mensuel-des-statistiques-du-commerce-e…",
+  "href": "https://www.ansd.sn/Indicateur/bulletin-mensuel-des-statistiques-du-commerce-exterieur?page=0%2C%2C%2C2",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/bulletin-mensuel-des-statistiques-du-commerce-e…",
+  "href": "https://www.ansd.sn/Indicateur/bulletin-mensuel-des-statistiques-du-commerce-exterieur?page=0%2C%2C%2C3",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/bulletin-mensuel-des-statistiques-du-commerce-e…",
+  "href": "https://www.ansd.sn/Indicateur/bulletin-mensuel-des-statistiques-du-commerce-exterieur?page=0%2C%2C%2C4",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE JANVIER 2023 BEE_1.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2023-03/BMSCE%20JANVIER%202023%20BEE_1.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE FEVRIER 2023 BEE.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2023-04/BMSCE%20FEVRIER%202023%20BEE.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE MARS 2023 BEE VF.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2023-05/BMSCE%20MARS%202023%20BEE%20VF.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE AVRIL 2023 BEE vf_0.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2023-06/BMSCE%20AVRIL%202023%20BEE%20vf_0.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE MAI 2023.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2023-07/BMSCE%20MAI%202023.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_06_2023.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2023-08/BMSCE_06_2023.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_07_23_VF.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2023-09/BMSCE_07_23_VF.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_08_23_VF.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2023-10/BMSCE_08_23_VF.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_09_23.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2023-11/BMSCE_09_23.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_OCT_2023.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2023-12/BMSCE_OCT_2023.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_NOV_2023.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2024-01/BMSCE_NOV_2023.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_DEC_2023.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2024-02/BMSCE_DEC_2023.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_JANV_2024.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2024-03/BMSCE_JANV_2024.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_FEV_2024.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2024-04/BMSCE_FEV_2024.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_MARS_2024 (4).pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2024-05/BMSCE_MARS_2024%20%284%29.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_AVRIL_2024.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2024-07/BMSCE_AVRIL_2024.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_MAI_2024.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2024-07/BMSCE_MAI_2024.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_JUIN_2024maj.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2025-01/BMSCE_JUIN_2024maj.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_JUILLET_2024maj.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2025-01/BMSCE_JUILLET_2024maj.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_AOUT_2024maj.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2025-01/BMSCE_AOUT_2024maj.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_SEPT_2024maj.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2025-01/BMSCE_SEPT_2024maj.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_OCT_2024maj.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2025-01/BMSCE_OCT_2024maj.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_NOV_2024.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2025-01/BMSCE_NOV_2024.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_DEC_2024.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2025-01/BMSCE_DEC_2024.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_25_01.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2025-03/BMSCE_25_01.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_FEV_25.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2025-03/BMSCE_FEV_25.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_MARS_2025.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2025-05/BMSCE_MARS_2025.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_25_AVRIL_BEE_DSC_DSECN.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2025-06/BMSCE_25_AVRIL_BEE_DSC_DSECN.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_25_MAI_BEE_DSC.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2025-07/BMSCE_25_MAI_BEE_DSC.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_25_06_BEE.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2025-08/BMSCE_25_06_BEE.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_JUILLET_2025.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2025-09/BMSCE_JUILLET_2025.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_AOUT_2025Correction.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2025-10/BMSCE_AOUT_2025Correction.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_SEPT_2025.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2025-11/BMSCE_SEPT_2025.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_Oct_2025.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2026-06/BMSCE_Oct_2025.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_Nov_2025.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2026-06/BMSCE_Nov_2025.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_Dec_2025.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2026-06/BMSCE_Dec_2025.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_JANV_2026.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2026-06/BMSCE_JANV_2026.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_FEV_2026_V01.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2026-04/BMSCE_FEV_2026_V01.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_MARS_2026.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2026-05/BMSCE_MARS_2026.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_AVRIL_2026.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2026-06/BMSCE_AVRIL_2026.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_MAI_2026.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2026-07/BMSCE_MAI_2026.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_JUIN_2026.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2026-08/BMSCE_JUIN_2026.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_JUILLET_2026.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2026-09/BMSCE_JUILLET_2026.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_AOUT_2026.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2026-10/BMSCE_AOUT_2026.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/BMSCE_SEPT_2026.pdf",
+  "href": "https://www.ansd.sn/sites/default/files/2026-11/BMSCE_SEPT_2026.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/imports_exports_janv2010-fevr2026_MAJ.xlsx",
+  "href": "https://www.ansd.sn/sites/default/files/2026-04/imports_exports_janv2010-fevr2026_MAJ.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/Exportations des produits (valeur et volume), j…",
+  "href": "https://www.ansd.sn/sites/default/files/2024-04/Exportations%20des%20produits%20%28valeur%20et%20volume%29%2C%20janv2010%20-%20fevr2024.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "ansd.sn/…/methodo_BMSCE.docx",
+  "href": "https://www.ansd.sn/sites/default/files/2022-12/methodo_BMSCE.docx",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/Balance des paiements et position extérieure …",
+  "href": "https://www.bceao.int/sites/default/files/2020-12/Balance%20des%20paiements%20et%20position%20ext%C3%A9rieure%20globale%20du%20S%C3%A9n%C3%A9gal%20-%202019.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/Balance des paiements et position extérieure …",
+  "href": "https://www.bceao.int/sites/default/files/2022-05/Balance%20des%20paiements%20et%20position%20ext%C3%A9rieure%20globale%20du%20S%C3%A9n%C3%A9gal%202020.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/Balance des Paiements et Position Extérieure …",
+  "href": "https://www.bceao.int/sites/default/files/2023-01/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202021%20-%20S%C3%A9n%C3%A9gal.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/BDP SENEGAL-2022.pdf",
+  "href": "https://www.bceao.int/sites/default/files/2024-05/BDP%20SENEGAL-2022.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/Balance des Paiements et Position Extérieure …",
+  "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/Balance des Paiements et Position Extérieure …",
+  "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/Bulletin mensuel des statistiques - Septembre…",
+  "href": "https://www.bceao.int/sites/default/files/2026-11/Bulletin%20mensuel%20des%20statistiques%20-%20Septembre%202026.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/Note de conjoncture économique des pays de l'…",
+  "href": "https://www.bceao.int/sites/default/files/2026-10/Note%20de%20conjoncture%20%C3%A9conomique%20des%20pays%20de%20l%27UEMOA_Septembre%202026.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "cofeb.bceao.int/…/Chronologie_des_évènements_marquants_de…",
+  "href": "https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/presentation-de-lumoa",
+  "href": "https://www.bceao.int/fr/content/presentation-de-lumoa",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/presentation-de-lumoa",
+  "href": "https://www.bceao.int/fr/content/presentation-de-lumoa",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/chronologie-des-evenements-marquants-de-lhist…",
+  "href": "https://www.bceao.int/index.php/fr/publications/chronologie-des-evenements-marquants-de-lhistoire-de-la-bceao-et-de-lumoa",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/chronologie-des-evenements-marquants-de-lhist…",
+  "href": "https://www.bceao.int/index.php/fr/publications/chronologie-des-evenements-marquants-de-lhistoire-de-la-bceao-et-de-lumoa",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/Balance des Paiements et Position Extérieure …",
+  "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/Balance des Paiements et Position Extérieure …",
+  "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/Balance des Paiements et Position Extérieure …",
+  "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/Balance des Paiements et Position Extérieure …",
+  "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/Balance des Paiements et Position Extérieure …",
+  "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/histoire-du-franc-cfa",
+  "href": "https://www.bceao.int/fr/content/histoire-du-franc-cfa",
+  "inDictionary": true
+ },
+ {
+  "text": "cofeb.bceao.int/…/Chronologie_des_évènements_marquants_de…",
+  "href": "https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMO…",
+  "href": "https://www.bceao.int/sites/default/files/2024-09/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-SEPTEMBRE-2024.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMO…",
+  "href": "https://www.bceao.int/sites/default/files/2026-03/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-DE-MARS-2026.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/Balance des Paiements et Position Extérieure …",
+  "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/histoire-du-franc-cfa",
+  "href": "https://www.bceao.int/fr/content/histoire-du-franc-cfa",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/presentation-de-lumoa",
+  "href": "https://www.bceao.int/fr/content/presentation-de-lumoa",
+  "inDictionary": true
+ },
+ {
+  "text": "cofeb.bceao.int/…/Chronologie_des_évènements_marquants_de…",
+  "href": "https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/Balance des Paiements et Position Extérieure …",
+  "href": "https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMO…",
+  "href": "https://www.bceao.int/sites/default/files/2024-09/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-SEPTEMBRE-2024.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "cofeb.bceao.int/…/Rapport_sur_le_commerce_exterieur_de_l-…",
+  "href": "https://cofeb.bceao.int/sites/default/files/2025-10/Rapport_sur_le_commerce_exterieur_de_l-UEMOA-2024.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/histoire-du-franc-cfa",
+  "href": "https://www.bceao.int/fr/content/histoire-du-franc-cfa",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/Rapport annuel de la balance des paiements et…",
+  "href": "https://www.bceao.int/sites/default/files/2023-09/Rapport%20annuel%20de%20la%20balance%20des%20paiements%20et%20de%20la%20position%20ext%C3%A9rieure%20globale%20r%C3%A9gionales%20-%202021.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/Rapport-sur-la-balance-des-paiements-regional…",
+  "href": "https://www.bceao.int/sites/default/files/2024-08/Rapport-sur-la-balance-des-paiements-regionale-2022.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "cofeb.bceao.int/…/Rapport_sur_la_Balance_des_Paiements_Re…",
+  "href": "https://cofeb.bceao.int/sites/default/files/2025-10/Rapport_sur_la_Balance_des_Paiements_Regionale_au_titre_de_l-annee_2023.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/Balance des Paiements et Position Extérieure …",
+  "href": "https://www.bceao.int/sites/default/files/inline-files/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%20R%C3%A9gionales%20-%202024_1.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "bceao.int/…/evolution_des_investissements_directs_etrange…",
+  "href": "https://www.bceao.int/sites/default/files/2017-12/evolution_des_investissements_directs_etrangers_dans_les_pays_de_l_uemoa_au_cours_de_la_periode_2000-2011.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "cepii.fr/…/BACI_HS02_V202601.zip",
+  "href": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+  "inDictionary": true
+ },
+ {
+  "text": "cepii.fr/…/BACI_HS02_V202601.zip",
+  "href": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+  "inDictionary": true
+ },
+ {
+  "text": "cepii.fr/…/BACI_HS02_V202601.zip",
+  "href": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+  "inDictionary": true
+ },
+ {
+  "text": "cepii.fr/…/BACI_HS02_V202601.zip",
+  "href": "https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip",
+  "inDictionary": true
+ },
+ {
+  "text": "cepii.fr/…/bdd_modele_item.asp",
+  "href": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+  "inDictionary": true
+ },
+ {
+  "text": "designoftradeagreements.org/…/desta_list_of_treaties_02_0…",
+  "href": "https://www.designoftradeagreements.org/media/filer_public/5e/11/5e11943b-8871-4e8b-bcb2-8188aa83969c/desta_list_of_treaties_02_03.csv",
+  "inDictionary": true
+ },
+ {
+  "text": "designoftradeagreements.org/…/desta_list_of_treaties_02_0…",
+  "href": "https://www.designoftradeagreements.org/media/filer_public/6a/45/6a454835-eef1-44c4-8af2-5557a9552167/desta_list_of_treaties_02_03_dyads.csv",
+  "inDictionary": true
+ },
+ {
+  "text": "designoftradeagreements.org/…/desta_dyadic_withdrawal_02_…",
+  "href": "https://www.designoftradeagreements.org/media/filer_public/38/c6/38c6e92f-a513-443e-8907-77b570fd2973/desta_dyadic_withdrawal_02_03.csv",
+  "inDictionary": true
+ },
+ {
+  "text": "designoftradeagreements.org/…/desta_version_02_03.csv",
+  "href": "https://www.designoftradeagreements.org/media/filer_public/53/af/53af422c-29b0-48f9-bf1c-3537f5c028d4/desta_version_02_03.csv",
+  "inDictionary": true
+ },
+ {
+  "text": "designoftradeagreements.org/…/desta_indices_version_02_03…",
+  "href": "https://www.designoftradeagreements.org/media/filer_public/0c/64/0c64ec71-5728-409f-91d8-64c324bf4400/desta_indices_version_02_03.csv",
+  "inDictionary": true
+ },
+ {
+  "text": "designoftradeagreements.org/…/explanatory_notes_indices_f…",
+  "href": "https://www.designoftradeagreements.org/media/filer_public/bd/45/bd45e689-0b6b-451c-bfc4-064305541d1e/explanatory_notes_indices_final.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "designoftradeagreements.org/…/desta_codebook_02_00.pdf",
+  "href": "https://www.designoftradeagreements.org/media/filer_public/e2/46/e246b1d6-0992-4bdc-905d-26cb93a9f7fe/desta_codebook_02_00.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "designoftradeagreements.org/…/desta_list_of_treaties_02_0…",
+  "href": "https://www.designoftradeagreements.org/media/filer_public/5e/11/5e11943b-8871-4e8b-bcb2-8188aa83969c/desta_list_of_treaties_02_03.csv",
+  "inDictionary": true
+ },
+ {
+  "text": "designoftradeagreements.org/…/desta_version_02_03.csv",
+  "href": "https://www.designoftradeagreements.org/media/filer_public/53/af/53af422c-29b0-48f9-bf1c-3537f5c028d4/desta_version_02_03.csv",
+  "inDictionary": true
+ },
+ {
+  "text": "designoftradeagreements.org/…/desta_dyadic_withdrawal_02_…",
+  "href": "https://www.designoftradeagreements.org/media/filer_public/38/c6/38c6e92f-a513-443e-8907-77b570fd2973/desta_dyadic_withdrawal_02_03.csv",
+  "inDictionary": true
+ },
+ {
+  "text": "designoftradeagreements.org/…/desta_codebook_02_00.pdf",
+  "href": "https://www.designoftradeagreements.org/media/filer_public/e2/46/e246b1d6-0992-4bdc-905d-26cb93a9f7fe/desta_codebook_02_00.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "api.imf.org/…/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA…",
+  "href": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/BOP/21.0.0/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.A_NFA_T+L_NIL_T+NNAFANIL_T.D_F+D_F5+D_F5A+D_F5B+D_FL.USD.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE",
+  "inDictionary": true
+ },
+ {
+  "text": "api.imf.org/…/SEN.*.*.*.A",
+  "href": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE",
+  "inDictionary": true
+ },
+ {
+  "text": "api.imf.org/…/+",
+  "href": "https://api.imf.org/external/sdmx/3.0/structure/codelist/IMF.STA/CL_DIP_COUNTRY/+",
+  "inDictionary": true
+ },
+ {
+  "text": "api.imf.org/…/BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN…",
+  "href": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.*.INWD_D_NETLA_FALL_ALL+OTWD_D_NETAL_FALL_ALL.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE",
+  "inDictionary": true
+ },
+ {
+  "text": "api.imf.org/…/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA…",
+  "href": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/IIP/13.0.0/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.A_P+L_P.D_F+D_F5+D_FL.USD.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/1senea2023003.pdf",
+  "href": "https://www.imf.org/-/media/files/publications/cr/2023/english/1senea2023003.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/senegal-first-reviews-under-the-extended-fund-f…",
+  "href": "https://www.imf.org/en/publications/cr/issues/2023/12/19/senegal-first-reviews-under-the-extended-fund-facility-the-extended-credit-facility-and-the-542659",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/pr26216-senegal-imf-staff-concludes-visit",
+  "href": "https://www.imf.org/en/news/articles/2026/06/22/pr26216-senegal-imf-staff-concludes-visit",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/pr26216-senegal-imf-staff-concludes-visit",
+  "href": "https://www.imf.org/en/news/articles/2026/06/22/pr26216-senegal-imf-staff-concludes-visit",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/pr26282-senegal-imf-reaches-sla-ecf-arrangement",
+  "href": "https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/pr26282-senegal-imf-reaches-sla-ecf-arrangement",
+  "href": "https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/index.md",
+  "href": "https://www.imf.org/en/countries/sen/senegal-qandas/index.md",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/pr25282-senegal-imf-staff-concludes-visit",
+  "href": "https://www.imf.org/en/news/articles/2025/08/26/pr25282-senegal-imf-staff-concludes-visit",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/pr26282-senegal-imf-reaches-sla-ecf-arrangement",
+  "href": "https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/NGDPXO_RPCH/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/PCPIEPCH/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/NGDPD/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/NGDPDPC/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/EREER/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/ENEER/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/TTT/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/BX_GDP/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/BM_GDP/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/BT_GDP/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/BCA_GDP/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/BFD_GDP/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/GGRXG_GDP/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/BRASS_MI/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/total_theil/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/NGA",
+  "href": "https://www.imf.org/external/datamapper/api/v1/SITC1_total/SEN/CIV/GHA/MLI/MRT/NGA",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/pr24226-senegal-imf-staff-concludes-mission-2nd…",
+  "href": "https://www.imf.org/en/news/articles/2024/06/18/pr24226-senegal-imf-staff-concludes-mission-2nd-reviews-eff-ecf-rsf",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/pr24329-senegal-imf-staff-concludes-visit",
+  "href": "https://www.imf.org/en/news/articles/2024/09/12/pr24329-senegal-imf-staff-concludes-visit",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/cr1928-senegal-si.pdf",
+  "href": "https://www.imf.org/-/media/files/publications/cr/2019/cr1928-senegal-si.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/1senea2022003.pdf",
+  "href": "https://www.imf.org/-/media/files/publications/cr/2022/english/1senea2022003.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/1senea2023002.pdf",
+  "href": "https://www.imf.org/-/media/files/publications/cr/2023/english/1senea2023002.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/1senea2023003.pdf",
+  "href": "https://www.imf.org/-/media/files/publications/cr/2023/english/1senea2023003.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "imf.org/…/pr0478",
+  "href": "https://www.imf.org/en/news/articles/2015/09/14/01/49/pr0478",
+  "inDictionary": true
+ },
+ {
+  "text": "sdmx.oecd.org/…/EXGR+EXGR_DVA+EXGR_FVA.._T.W.USD.A",
+  "href": "https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/EXGR+EXGR_DVA+EXGR_FVA.._T.W.USD.A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+  "inDictionary": true
+ },
+ {
+  "text": "sdmx.oecd.org/…/EXGR_DVA+EXGR_FVA+FEXGR_DVA.._T.W..A",
+  "href": "https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/EXGR_DVA+EXGR_FVA+FEXGR_DVA.._T.W..A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+  "inDictionary": true
+ },
+ {
+  "text": "sdmx.oecd.org/…/EXGR+EXGR_DVA+EXGR_FVA.SEN+CIV+NGA+CMR+CO…",
+  "href": "https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/EXGR+EXGR_DVA+EXGR_FVA.SEN+CIV+NGA+CMR+COD+AGO+STP+ZAF+F..W.USD.A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+  "inDictionary": true
+ },
+ {
+  "text": "sdmx.oecd.org/…/EXGR_DVA+EXGR_FVA+FEXGR_DVA.SEN+CIV+NGA+C…",
+  "href": "https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/EXGR_DVA+EXGR_FVA+FEXGR_DVA.SEN+CIV+NGA+CMR+COD+AGO+STP+ZAF+F..W..A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+  "inDictionary": true
+ },
+ {
+  "text": "sdmx.oecd.org/…/all",
+  "href": "https://sdmx.oecd.org/sti-public/rest/availableconstraint/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/all/all/all",
+  "inDictionary": true
+ },
+ {
+  "text": "sdmx.oecd.org/…/all",
+  "href": "https://sdmx.oecd.org/sti-public/rest/availableconstraint/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/all/all/all",
+  "inDictionary": true
+ },
+ {
+  "text": "stats.oecd.org/…/fileview2.aspx",
+  "href": "https://stats.oecd.org/wbos/fileview2.aspx?IDFile=2ccb4aa3-c265-4477-9630-d29ab8cfdefa",
+  "inDictionary": true
+ },
+ {
+  "text": "sdmx.oecd.org/…/.LE_FA_F+LE_FA_F5+LE_FA_FL+T_FA_F+T_FA_F5…",
+  "href": "https://sdmx.oecd.org/public/rest/data/OECD.DAF.INV,DSD_FDI@DF_FDI_CTRY_IND_SUMM,1.0/.LE_FA_F+LE_FA_F5+LE_FA_FL+T_FA_F+T_FA_F5A+T_FA_F5B+T_FA_FL.USD_EXC......SEN...A.?dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+  "inDictionary": true
+ },
+ {
+  "text": "sdmx.oecd.org/…/OECD.DAF.INV",
+  "href": "https://sdmx.oecd.org/public/rest/dataflow/OECD.DAF.INV",
+  "inDictionary": true
+ },
+ {
+  "text": "sdmx.oecd.org/…/..USD_EXC......SEN...A.",
+  "href": "https://sdmx.oecd.org/public/rest/data/OECD.DAF.INV,DSD_FDI@DF_FDI_CTRY_IND_HIST,1.0/..USD_EXC......SEN...A.?dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+  "inDictionary": true
+ },
+ {
+  "text": "sdmx.oecd.org/…/..USD_EXC......SEN...A.",
+  "href": "https://sdmx.oecd.org/public/rest/data/OECD.DAF.INV,DSD_FDI@DF_FDI_POS_IND,1.0/..USD_EXC......SEN...A.?dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+  "inDictionary": true
+ },
+ {
+  "text": "dataverse.nl/…/554105",
+  "href": "https://dataverse.nl/api/access/datafile/554105",
+  "inDictionary": true
+ },
+ {
+  "text": "images.transparencycdn.org/…/CPI2025_Results.xlsx",
+  "href": "https://images.transparencycdn.org/images/CPI2025_Results.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "transparency.org/…/how-cpi-scores-are-calculated",
+  "href": "https://www.transparency.org/en/news/how-cpi-scores-are-calculated",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2022&partnerCode=0&flowCode=X,M&cmdCode=TOTAL&includeDesc=true",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2023&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2023&partnerCode=0&flowCode=X,M&cmdCode=TOTAL&includeDesc=true",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&partnerCode=0&flowCode=X,M&cmdCode=TOTAL&includeDesc=true",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&flowCode=M&cmdCode=TOTAL&includeDesc=true",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&flowCode=X&cmdCode=TOTAL&includeDesc=true",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=TOTAL&includeDesc=true",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/H2.json",
+  "href": "https://comtradeapi.un.org/files/v1/app/reference/H2.json",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/partnerAreas.json",
+  "href": "https://comtradeapi.un.org/files/v1/app/reference/partnerAreas.json",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/getDA/C/A/HS?reporterCode=686",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/getDA/C/M/HS?reporterCode=686",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&cmdCode=0303&flowCode=X",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&cmdCode=0303&flowCode=X",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&cmdCode=230120&flowCode=X",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&cmdCode=2709&flowCode=X",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&cmdCode=2709&flowCode=X",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&cmdCode=2711&flowCode=X",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2019&cmdCode=2709%2C2710%2C2711%2C230120%2C0303%2C1504%2CTOTAL&flowCode=X&partnerCode=0",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2021&cmdCode=2709%2C2710%2C2711%2C230120%2C0303%2C1504%2CTOTAL&flowCode=X&partnerCode=0",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2022&cmdCode=2709%2C2710%2C2711%2C230120%2C0303%2C1504%2CTOTAL&flowCode=X&partnerCode=0",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2023&cmdCode=2709%2C2710%2C2711%2C230120%2C0303%2C1504%2CTOTAL&flowCode=X&partnerCode=0",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&cmdCode=2709%2C2710%2C2711%2C230120%2C0303%2C1504%2CTOTAL&flowCode=X&partnerCode=0",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&cmdCode=2709%2C2710%2C2711%2C230120%2C0303%2C1504%2CTOTAL&flowCode=X&partnerCode=0",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2019&cmdCode=03%2C16%2C23%2C2301%2C1604%2C0304%2C0306%2C0307&flowCode=X&partnerCode=0",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2022&cmdCode=03%2C16%2C23%2C2301%2C1604%2C0304%2C0306%2C0307&flowCode=X&partnerCode=0",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2023&cmdCode=03%2C16%2C23%2C2301%2C1604%2C0304%2C0306%2C0307&flowCode=X&partnerCode=0",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&cmdCode=03%2C16%2C23%2C2301%2C1604%2C0304%2C0306%2C0307&flowCode=X&partnerCode=0",
+  "inDictionary": true
+ },
+ {
+  "text": "comtradeapi.un.org/…/HS",
+  "href": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&cmdCode=03%2C16%2C23%2C2301%2C1604%2C0304%2C0306%2C0307&flowCode=X&partnerCode=0",
+  "inDictionary": true
+ },
+ {
+  "text": "unctadstat.unctad.org/…/DimSitcRev3Products_DsibSpecialGr…",
+  "href": "https://unctadstat.unctad.org/EN/Classifications/DimSitcRev3Products_DsibSpecialGroupings_Hierarchy.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/webdiaeia2014d3_SEN.xls",
+  "href": "https://unctad.org/system/files/non-official-document/webdiaeia2014d3_SEN.xls",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir2026_ch01_en.pdf",
+  "href": "https://unctad.org/system/files/official-document/wir2026_ch01_en.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir2026_ch02_en.pdf",
+  "href": "https://unctad.org/system/files/official-document/wir2026_ch02_en.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab01.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab01.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab02.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab02.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab03.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab03.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab04.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab04.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab05.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab05.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab06.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab06.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab07.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab07.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab08.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab08.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab09.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab09.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab10.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab10.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab11.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab11.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab12.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab12.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab13.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab13.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab14.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab14.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab15.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab15.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab16.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab16.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab17.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab17.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir26_tab18.xlsx",
+  "href": "https://unctad.org/system/files/non-official-document/wir26_tab18.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "unctadstat-api.unctad.org/…/US_FdiFlowsStock",
+  "href": "https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock",
+  "inDictionary": true
+ },
+ {
+  "text": "unctadstat-api.unctad.org/…/US_FdiFlowsStock",
+  "href": "https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/list",
+  "href": "https://unctad.org/topic/least-developed-countries/list",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir2026_en.pdf",
+  "href": "https://unctad.org/system/files/official-document/wir2026_en.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "unctad.org/…/wir2019_en.pdf",
+  "href": "https://unctad.org/system/files/official-document/wir2019_en.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "investmentpolicy.unctad.org/…/senegal",
+  "href": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal",
+  "inDictionary": true
+ },
+ {
+  "text": "investmentpolicy.unctad.org/…/senegal",
+  "href": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal",
+  "inDictionary": true
+ },
+ {
+  "text": "investmentpolicy.unctad.org/…/senegal",
+  "href": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal",
+  "inDictionary": true
+ },
+ {
+  "text": "worldmrio.com/…/Database_GVC_2018update_rev0323.csv",
+  "href": "https://worldmrio.com/unctadgvc/Database_GVC_2018update_rev0323.csv",
+  "inDictionary": true
+ },
+ {
+  "text": "worldmrio.com/…/share_of_FVA_by_sector.csv",
+  "href": "https://worldmrio.com/ComputationsM/Phase199/Loop082/unctadgvc_results/share_of_FVA_by_sector.csv",
+  "inDictionary": true
+ },
+ {
+  "text": "worldmrio.com/…/unctadgvc",
+  "href": "https://worldmrio.com/unctadgvc/",
+  "inDictionary": true
+ },
+ {
+  "text": "hdr.undp.org/…/HDR25_Composite_indices_complete_time_seri…",
+  "href": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Composite_indices_complete_time_series.csv",
+  "inDictionary": true
+ },
+ {
+  "text": "hdr.undp.org/…/HDR25_Composite_indices_metadata.xlsx",
+  "href": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Composite_indices_metadata.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/BM.GSR.MRCH.CD",
+  "href": "https://api.worldbank.org/v2/en/indicator/BM.GSR.MRCH.CD?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/BM.GSR.NFSV.CD",
+  "href": "https://api.worldbank.org/v2/en/indicator/BM.GSR.NFSV.CD?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/BM.KLT.DINV.CD.WD",
+  "href": "https://api.worldbank.org/v2/en/indicator/BM.KLT.DINV.CD.WD?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/BM.KLT.DINV.WD.GD.ZS",
+  "href": "https://api.worldbank.org/v2/en/indicator/BM.KLT.DINV.WD.GD.ZS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/BN.CAB.XOKA.GD.ZS",
+  "href": "https://api.worldbank.org/v2/en/indicator/BN.CAB.XOKA.GD.ZS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/BN.GSR.GNFS.CD",
+  "href": "https://api.worldbank.org/v2/en/indicator/BN.GSR.GNFS.CD?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/BN.GSR.MRCH.CD",
+  "href": "https://api.worldbank.org/v2/en/indicator/BN.GSR.MRCH.CD?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/BX.GSR.MRCH.CD",
+  "href": "https://api.worldbank.org/v2/en/indicator/BX.GSR.MRCH.CD?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/BX.GSR.NFSV.CD",
+  "href": "https://api.worldbank.org/v2/en/indicator/BX.GSR.NFSV.CD?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/BX.KLT.DINV.CD.WD",
+  "href": "https://api.worldbank.org/v2/en/indicator/BX.KLT.DINV.CD.WD?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/BX.KLT.DINV.WD.GD.ZS",
+  "href": "https://api.worldbank.org/v2/en/indicator/BX.KLT.DINV.WD.GD.ZS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/FP.CPI.TOTL.ZG",
+  "href": "https://api.worldbank.org/v2/en/indicator/FP.CPI.TOTL.ZG?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BRE.BE.OS",
+  "href": "https://api.worldbank.org/v2/en/indicator/IC.BRE.BE.OS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BRE.BI.OS",
+  "href": "https://api.worldbank.org/v2/en/indicator/IC.BRE.BI.OS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BRE.BL.OS",
+  "href": "https://api.worldbank.org/v2/en/indicator/IC.BRE.BL.OS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BRE.DR.OS",
+  "href": "https://api.worldbank.org/v2/en/indicator/IC.BRE.DR.OS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BRE.FS.OS",
+  "href": "https://api.worldbank.org/v2/en/indicator/IC.BRE.FS.OS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BRE.IT.OS",
+  "href": "https://api.worldbank.org/v2/en/indicator/IC.BRE.IT.OS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BRE.IT.P1",
+  "href": "https://api.worldbank.org/v2/en/indicator/IC.BRE.IT.P1?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BRE.IT.P2",
+  "href": "https://api.worldbank.org/v2/en/indicator/IC.BRE.IT.P2?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BRE.IT.P3",
+  "href": "https://api.worldbank.org/v2/en/indicator/IC.BRE.IT.P3?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BRE.LB.OS",
+  "href": "https://api.worldbank.org/v2/en/indicator/IC.BRE.LB.OS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BRE.MC.OS",
+  "href": "https://api.worldbank.org/v2/en/indicator/IC.BRE.MC.OS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BRE.P1.RF",
+  "href": "https://api.worldbank.org/v2/en/indicator/IC.BRE.P1.RF?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BRE.P2.PS",
+  "href": "https://api.worldbank.org/v2/en/indicator/IC.BRE.P2.PS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BRE.P3.OE",
+  "href": "https://api.worldbank.org/v2/en/indicator/IC.BRE.P3.OE?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BRE.TX.OS",
+  "href": "https://api.worldbank.org/v2/en/indicator/IC.BRE.TX.OS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BRE.US.OS",
+  "href": "https://api.worldbank.org/v2/en/indicator/IC.BRE.US.OS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NE.EXP.GNFS.CD",
+  "href": "https://api.worldbank.org/v2/en/indicator/NE.EXP.GNFS.CD?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NE.EXP.GNFS.ZS",
+  "href": "https://api.worldbank.org/v2/en/indicator/NE.EXP.GNFS.ZS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NE.IMP.GNFS.CD",
+  "href": "https://api.worldbank.org/v2/en/indicator/NE.IMP.GNFS.CD?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NE.IMP.GNFS.ZS",
+  "href": "https://api.worldbank.org/v2/en/indicator/NE.IMP.GNFS.ZS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NE.TRD.GNFS.ZS",
+  "href": "https://api.worldbank.org/v2/en/indicator/NE.TRD.GNFS.ZS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.COAL.RT.ZS",
+  "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.COAL.RT.ZS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.FRST.RT.ZS",
+  "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.FRST.RT.ZS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.MINR.RT.ZS",
+  "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MINR.RT.ZS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.MKTP.CD",
+  "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.MKTP.KD.ZG",
+  "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD.ZG?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.MKTP.KD",
+  "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.MKTP.PP.CD",
+  "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.PP.CD?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.NGAS.RT.ZS",
+  "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.NGAS.RT.ZS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.PCAP.CD",
+  "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.CD?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.PCAP.KD.ZG",
+  "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.KD.ZG?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.PCAP.KD",
+  "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.KD?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.PCAP.PP.CD",
+  "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.PP.CD?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.PETR.RT.ZS",
+  "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.PETR.RT.ZS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.TOTL.RT.ZS",
+  "href": "https://api.worldbank.org/v2/en/indicator/NY.GDP.TOTL.RT.ZS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/PA.NUS.FCRF",
+  "href": "https://api.worldbank.org/v2/en/indicator/PA.NUS.FCRF?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/PX.REX.REER",
+  "href": "https://api.worldbank.org/v2/en/indicator/PX.REX.REER?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/SE.ADT.LITR.ZS",
+  "href": "https://api.worldbank.org/v2/en/indicator/SE.ADT.LITR.ZS?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/SE.PRM.ENRR",
+  "href": "https://api.worldbank.org/v2/en/indicator/SE.PRM.ENRR?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/SE.PRM.NENR",
+  "href": "https://api.worldbank.org/v2/en/indicator/SE.PRM.NENR?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/SE.SEC.ENRR",
+  "href": "https://api.worldbank.org/v2/en/indicator/SE.SEC.ENRR?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/SE.TER.ENRR",
+  "href": "https://api.worldbank.org/v2/en/indicator/SE.TER.ENRR?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/SI.POV.DDAY",
+  "href": "https://api.worldbank.org/v2/en/indicator/SI.POV.DDAY?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/SI.POV.GINI",
+  "href": "https://api.worldbank.org/v2/en/indicator/SI.POV.GINI?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/SI.POV.LMIC",
+  "href": "https://api.worldbank.org/v2/en/indicator/SI.POV.LMIC?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/SL.TLF.TOTL.IN",
+  "href": "https://api.worldbank.org/v2/en/indicator/SL.TLF.TOTL.IN?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/SP.DYN.LE00.IN",
+  "href": "https://api.worldbank.org/v2/en/indicator/SP.DYN.LE00.IN?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/SP.POP.TOTL",
+  "href": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.VAL.MRCH.CD.WT",
+  "href": "https://api.worldbank.org/v2/en/indicator/TM.VAL.MRCH.CD.WT?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TX.VAL.MRCH.CD.WT",
+  "href": "https://api.worldbank.org/v2/en/indicator/TX.VAL.MRCH.CD.WT?downloadformat=csv&source=2",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/country",
+  "href": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/metadata",
+  "href": "https://api.worldbank.org/v2/sources/2/footnote/<ISO3>~SI.POV.DDAY~YR<year>/metadata?format=json",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_CC.EST",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_CC.EST?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_CC.SC",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_CC.SC?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_CC.SC_LB",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_CC.SC_LB?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_CC.SC_UB",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_CC.SC_UB?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_CC.SE",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_CC.SE?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_CC.SR",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_CC.SR?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_GE.EST",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_GE.EST?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_GE.SC",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_GE.SC?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_GE.SC_LB",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_GE.SC_LB?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_GE.SC_UB",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_GE.SC_UB?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_GE.SE",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_GE.SE?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_GE.SR",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_GE.SR?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_PV.EST",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_PV.EST?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_PV.SC",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_PV.SC?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_PV.SC_LB",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_PV.SC_LB?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_PV.SC_UB",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_PV.SC_UB?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_PV.SE",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_PV.SE?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_PV.SR",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_PV.SR?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_RL.EST",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_RL.EST?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_RL.SC",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_RL.SC?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_RL.SC_LB",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_RL.SC_LB?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_RL.SC_UB",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_RL.SC_UB?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_RL.SE",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_RL.SE?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_RL.SR",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_RL.SR?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_RQ.EST",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_RQ.EST?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_RQ.SC",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_RQ.SC?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_RQ.SC_LB",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_RQ.SC_LB?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_RQ.SC_UB",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_RQ.SC_UB?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_RQ.SE",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_RQ.SE?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_RQ.SR",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_RQ.SR?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_VA.EST",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_VA.EST?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_VA.SC",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_VA.SC?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_VA.SC_LB",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_VA.SC_LB?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_VA.SC_UB",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_VA.SC_UB?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_VA.SE",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_VA.SE?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GOV_WGI_VA.SR",
+  "href": "https://api.worldbank.org/v2/en/indicator/GOV_WGI_VA.SR?downloadformat=csv&source=3",
+  "inDictionary": true
+ },
+ {
+  "text": "worldbank.org/…/wgidataset_with_sourcedata-2026.xlsx",
+  "href": "https://www.worldbank.org/content/dam/sites/govindicators/doc/wgidataset_with_sourcedata-2026.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.CUST.RK",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.CUST.RK?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.CUST.XQ",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.CUST.XQ?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.CUST.XQ",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.CUST.XQ?source=66&format=json&per_page=20000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.INFR.RK",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.INFR.RK?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.INFR.XQ",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.INFR.XQ?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.INFR.XQ",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.INFR.XQ?source=66&format=json&per_page=20000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.ITRN.RK",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.ITRN.RK?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.ITRN.XQ",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.ITRN.XQ?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.ITRN.XQ",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.ITRN.XQ?source=66&format=json&per_page=20000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.LOGS.RK",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.LOGS.RK?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.LOGS.XQ",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.LOGS.XQ?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.LOGS.XQ",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.LOGS.XQ?source=66&format=json&per_page=20000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.OVRL.RK.LB",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.OVRL.RK.LB?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.OVRL.RK.UB",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.OVRL.RK.UB?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.OVRL.RK.ZS",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.OVRL.RK.ZS?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.OVRL.RK",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.OVRL.RK?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.OVRL.XQ.LB",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.OVRL.XQ.LB?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.OVRL.XQ.UB",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.OVRL.XQ.UB?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.OVRL.XQ",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.OVRL.XQ?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.OVRL.XQ",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.OVRL.XQ?source=66&format=json&per_page=20000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.TIME.RK",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.TIME.RK?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.TIME.XQ",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.TIME.XQ?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.TIME.XQ",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.TIME.XQ?source=66&format=json&per_page=20000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.TRAC.RK",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.TRAC.RK?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.TRAC.XQ",
+  "href": "https://api.worldbank.org/v2/en/indicator/LP.LPI.TRAC.XQ?downloadformat=csv&source=66",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/LP.LPI.TRAC.XQ",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/LP.LPI.TRAC.XQ?source=66&format=json&per_page=20000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BUS.EASE.DFRN.XQ.DB1719",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/IC.BUS.EASE.DFRN.XQ.DB1719?source=1&format=json&per_page=20000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/IC.BUS.EASE.XQ",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/IC.BUS.EASE.XQ?source=1&format=json&per_page=20000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TRD.ACRS.BRDR.DB1619.DFRN",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TRD.ACRS.BRDR.DB1619.DFRN?source=1&format=json&per_page=20000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TRD.ACRS.BRDR.RK.DB19",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TRD.ACRS.BRDR.RK.DB19?source=1&format=json&per_page=20000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/all",
+  "href": "https://api.worldbank.org/v2/sources/57/country/SEN;CIV;GHA;MLI/series/SI.POV.DDAY/version/202207/time/all?format=json&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/all",
+  "href": "https://api.worldbank.org/v2/sources/57/country/all/series/SI.POV.DDAY/version/202504/time/all?format=json&per_page=30000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/all",
+  "href": "https://api.worldbank.org/v2/sources/57/country/SEN;CIV;GHA;MLI/series/SI.POV.DDAY/version/202504/time/all?format=json&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/all",
+  "href": "https://api.worldbank.org/v2/sources/57/country/SEN;CIV;GHA;MLI/series/SI.POV.DDAY/version/202506/time/all?format=json&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/all",
+  "href": "https://api.worldbank.org/v2/sources/57/country/SEN;CIV;GHA;MLI/series/SI.POV.DDAY/version/202607/time/all?format=json&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/BX.GSR.MRCH.CD",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/BX.GSR.MRCH.CD?format=json&per_page=20000&date=2002:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/BM.GSR.MRCH.CD",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/BM.GSR.MRCH.CD?format=json&per_page=20000&date=2002:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TX.VAL.MRCH.CD.WT",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.MRCH.CD.WT?format=json&per_page=20000&date=2002:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.VAL.MRCH.CD.WT",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.VAL.MRCH.CD.WT?format=json&per_page=20000&date=2002:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/country",
+  "href": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NE.EXP.GNFS.CD",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;NGA;CMR;COD;AGO;STP;ZAF/indicator/NE.EXP.GNFS.CD?format=json&date=1990:2024&per_page=1000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GC.TAX.EXPT.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/GC.TAX.EXPT.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GC.TAX.IMPT.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/GC.TAX.IMPT.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GC.TAX.INTT.RV.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/GC.TAX.INTT.RV.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.MANF.BC.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.MANF.BC.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.MANF.BR.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.MANF.BR.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.MANF.SM.AR.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.MANF.SM.AR.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.MANF.SM.FN.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.MANF.SM.FN.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.MANF.WM.AR.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.MANF.WM.AR.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.MANF.WM.FN.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.MANF.WM.FN.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.MRCH.BC.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.MRCH.BC.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.MRCH.BR.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.MRCH.BR.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.MRCH.SM.AR.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.MRCH.SM.AR.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.MRCH.SM.FN.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.MRCH.SM.FN.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.MRCH.WM.AR.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.MRCH.WM.AR.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.MRCH.WM.FN.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.MRCH.WM.FN.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.TCOM.BC.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.TCOM.BC.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.TCOM.BR.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.TCOM.BR.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.TCOM.SM.AR.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.TCOM.SM.AR.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.TCOM.SM.FN.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.TCOM.SM.FN.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.TCOM.WM.AR.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.TCOM.WM.AR.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.TAX.TCOM.WM.FN.ZS",
+  "href": "https://api.worldbank.org/v2/country/all/indicator/TM.TAX.TCOM.WM.FN.ZS?format=json&per_page=20000&date=1988:2025",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/country",
+  "href": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+  "inDictionary": true
+ },
+ {
+  "text": "worldbank.org/…/overview",
+  "href": "https://www.worldbank.org/en/country/senegal/overview",
+  "inDictionary": true
+ },
+ {
+  "text": "worldbank.org/…/mpo_ssa",
+  "href": "https://www.worldbank.org/en/publication/macro-poverty-outlook/mpo_ssa",
+  "inDictionary": true
+ },
+ {
+  "text": "thedocs.worldbank.org/…/mpo-sm24-ssa.pdf",
+  "href": "https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm24-ssa.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "thedocs.worldbank.org/…/mpo-am24-ssa.pdf",
+  "href": "https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-am24-ssa.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "thedocs.worldbank.org/…/mpo-sm25-ssa.pdf",
+  "href": "https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm25-ssa.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "thedocs.worldbank.org/…/mpo-am25-ssa.pdf",
+  "href": "https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-am25-ssa.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "thedocs.worldbank.org/…/mpo-sm26-ssa.pdf",
+  "href": "https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "documents.worldbank.org/…/Senegal-Country-Partnership-Fra…",
+  "href": "https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "documents.worldbank.org/…/The-World-Bank-and-Senegal-1960…",
+  "href": "https://documents.worldbank.org/curated/en/922521533559327885/pdf/The-World-Bank-and-Senegal-1960-87.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "documents.worldbank.org/…/36286.pdf",
+  "href": "https://documents.worldbank.org/curated/en/254461468166495238/pdf/36286.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "documents.worldbank.org/…/Senegal-Enhanced-Heavily-Indebt…",
+  "href": "https://documents.worldbank.org/curated/en/689861583773296443/pdf/Senegal-Enhanced-Heavily-Indebted-Poor-Countries-HIPC-Debt-Initiative.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "documents.worldbank.org/…/AAA820P107289000nal000Juin02012…",
+  "href": "https://documents.worldbank.org/curated/en/258991468113966189/pdf/AAA820P107289000nal000Juin020120pdf.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "documents.worldbank.org/…/P500482184b7e40001a04f1cd9ea436…",
+  "href": "https://documents.worldbank.org/curated/en/099061024131035071/pdf/P500482184b7e40001a04f1cd9ea436625f.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "documents1.worldbank.org/…/P510613-fcae79c4-b620-4afd-974…",
+  "href": "https://documents1.worldbank.org/curated/en/099042325235030909/pdf/P510613-fcae79c4-b620-4afd-9748-dd77bfd9581b.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "documents.worldbank.org/…/Announcement-of-Senegal-to-Rece…",
+  "href": "https://documents.worldbank.org/curated/en/882201603900528809/pdf/Announcement-of-Senegal-to-Receive-Thirty-Million-US-Dollars-Loan-from-the-World-Bank-and-Thirty-Million-US-Dollars-from-IDA-for-Structural-Adjustment-on-December-22-1980.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "search.worldbank.org/…/projects",
+  "href": "https://search.worldbank.org/api/v2/projects?format=json&countrycode_exact=SN&rows=500&fl=id,project_name,boardapprovaldate,closingdate,lendinginstr,totalamt,status,url&os=0",
+  "inDictionary": true
+ },
+ {
+  "text": "datacatalogfiles.worldbank.org/…/OGHIST.xlsx",
+  "href": "https://datacatalogfiles.worldbank.org/ddh-published/0037712/DR0090754/OGHIST.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/SEN",
+  "href": "https://api.worldbank.org/v2/country/SEN?format=json",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/DT.DOD.DECT.GN.ZS",
+  "href": "https://api.worldbank.org/v2/indicator/DT.DOD.DECT.GN.ZS?format=json",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/SP.POP.TOTL",
+  "href": "https://api.worldbank.org/v2/country/SEN/indicator/SP.POP.TOTL?format=json&per_page=200&date=1960:2026",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/SP.URB.TOTL.IN.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=200&date=1960:2026",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/AG.SRF.TOTL.K2",
+  "href": "https://api.worldbank.org/v2/country/SEN/indicator/AG.SRF.TOTL.K2?format=json&per_page=200&date=1960:2026",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/AG.LND.TOTL.K2",
+  "href": "https://api.worldbank.org/v2/country/SEN/indicator/AG.LND.TOTL.K2?format=json&per_page=200&date=1960:2026",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.MKTP.KD.ZG",
+  "href": "https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=200&date=1960:2026",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.PCAP.KD",
+  "href": "https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.PCAP.KD?format=json&per_page=200&date=1960:2026",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GNP.PCAP.CD",
+  "href": "https://api.worldbank.org/v2/country/SEN/indicator/NY.GNP.PCAP.CD?format=json&per_page=200&date=1960:2026",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/PA.NUS.FCRF",
+  "href": "https://api.worldbank.org/v2/country/SEN/indicator/PA.NUS.FCRF?format=json&per_page=200&date=1960:2026",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/DT.DOD.DECT.GN.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN/indicator/DT.DOD.DECT.GN.ZS?format=json&per_page=200&date=1960:2026",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NV.AGR.TOTL.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN/indicator/NV.AGR.TOTL.ZS?format=json&per_page=200&date=1960:2026",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GC.DOD.TOTL.GD.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN/indicator/GC.DOD.TOTL.GD.ZS?format=json&per_page=200&date=1960:2026",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TX.VAL.FUEL.ZS.UN",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/TX.VAL.FUEL.ZS.UN?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.VAL.FUEL.ZS.UN",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/TM.VAL.FUEL.ZS.UN?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.PETR.RT.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NY.GDP.PETR.RT.ZS?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.NGAS.RT.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NY.GDP.NGAS.RT.ZS?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.TOTL.RT.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NY.GDP.TOTL.RT.ZS?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/FP.CPI.TOTL.ZG",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/FP.CPI.TOTL",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/PX.REX.REER",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/PX.REX.REER?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/PA.NUS.FCRF",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/PA.NUS.FCRF?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NE.EXP.GNFS.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NE.EXP.GNFS.ZS?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NE.TRD.GNFS.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NE.TRD.GNFS.ZS?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/BN.CAB.XOKA.GD.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/BX.KLT.DINV.WD.GD.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/BX.KLT.DINV.WD.GD.ZS?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/BX.KLT.DINV.CD.WD",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/BX.KLT.DINV.CD.WD?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.MKTP.KD.ZG",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NY.GDP.MKTP.CD",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NY.GDP.MKTP.CD?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NV.IND.MANF.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.IND.MANF.ZS?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NV.AGR.TOTL.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.AGR.TOTL.ZS?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/NV.SRV.TOTL.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.SRV.TOTL.ZS?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TX.VAL.MRCH.CD.WT",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/TX.VAL.MRCH.CD.WT?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TX.VAL.MANF.ZS.UN",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/TX.VAL.MANF.ZS.UN?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TX.VAL.FOOD.ZS.UN",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/TX.VAL.FOOD.ZS.UN?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/GC.REV.XGRT.GD.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/GC.REV.XGRT.GD.ZS?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/SL.AGR.EMPL.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/SL.AGR.EMPL.ZS?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/ER.FSH.PROD.MT",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/ER.FSH.PROD.MT?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/ER.FSH.CAPT.MT",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/ER.FSH.CAPT.MT?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/ER.FSH.AQUA.MT",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/ER.FSH.AQUA.MT?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/SN.ITK.DEFC.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/SN.ITK.DEFC.ZS?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/SN.ITK.MSFI.ZS",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/SN.ITK.MSFI.ZS?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/TM.VAL.FOOD.ZS.UN",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/TM.VAL.FOOD.ZS.UN?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/AG.PRD.FOOD.XD",
+  "href": "https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/AG.PRD.FOOD.XD?format=json&date=2000:2025&per_page=2000",
+  "inDictionary": true
+ },
+ {
+  "text": "documents.worldbank.org/…/Bulk-912454e4-43cb-4187-b79d-bc…",
+  "href": "https://documents.worldbank.org/curated/en/099816508072670334/pdf/Bulk-912454e4-43cb-4187-b79d-bce49842500a.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "documents.worldbank.org/…/IDU1dfd1e6ab1d09c144e71bba5188d…",
+  "href": "http://documents.worldbank.org/curated/en/099602404052431848/pdf/IDU1dfd1e6ab1d09c144e71bba5188d9ca191638.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "worldbank.org/…/world-bank-group-to-discontinue-doing-bus…",
+  "href": "https://www.worldbank.org/en/news/statement/2021/09/16/world-bank-group-to-discontinue-doing-business-report",
+  "inDictionary": true
+ },
+ {
+  "text": "worldbank.org/…/june-2025-update-to-global-poverty-lines",
+  "href": "https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines",
+  "inDictionary": true
+ },
+ {
+  "text": "api.worldbank.org/…/pip",
+  "href": "https://api.worldbank.org/pip/v1/pip?country=SEN&year=all&povline=3&ppp_version=2021&fill_gaps=false&format=csv",
+  "inDictionary": true
+ },
+ {
+  "text": "microdata.worldbank.org/…/4297",
+  "href": "https://microdata.worldbank.org/catalog/4297",
+  "inDictionary": true
+ },
+ {
+  "text": "datatopics.worldbank.org/…/jul-2026.html",
+  "href": "https://datatopics.worldbank.org/world-development-indicators/release-note/jul-2026.html",
+  "inDictionary": true
+ },
+ {
+  "text": "worldbank.org/…/documentation",
+  "href": "https://www.worldbank.org/en/publication/worldwide-governance-indicators/documentation",
+  "inDictionary": true
+ },
+ {
+  "text": "worldbank.org/…/The Worldwide Governance Indicators 2025 …",
+  "href": "https://www.worldbank.org/content/dam/sites/govindicators/doc/The%20Worldwide%20Governance%20Indicators%202025%20Methodology%20Revision.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "documents1.worldbank.org/…/123707-REVISED-Ghana-Economic-…",
+  "href": "https://documents1.worldbank.org/curated/en/113921519661644757/pdf/123707-REVISED-Ghana-Economic-Update-3-13-18-web.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "documents1.worldbank.org/…/582000PID0GH0gas0and0oil0capac…",
+  "href": "https://documents1.worldbank.org/curated/en/376441468282863368/pdf/582000PID0GH0gas0and0oil0capacity0rev.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/CountryProfile-ProductMetadataforSec…",
+  "href": "https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSector.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/CountryProfile-ProductMetadataforSIT…",
+  "href": "https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSITCRev2.xlsx",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/Product-Metadata.aspx",
+  "href": "https://wits.worldbank.org/Product-Metadata.aspx?lang=en",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/gvc_trade.zip",
+  "href": "https://wits.worldbank.org/data/public/gvc_trade.zip",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/gvc-output.zip",
+  "href": "https://wits.worldbank.org/data/public/gvc-output.zip",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/gvc-countries.csv",
+  "href": "https://wits.worldbank.org/data/public/gvc-countries.csv",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/gvc-sectors.csv",
+  "href": "https://wits.worldbank.org/data/public/gvc-sectors.csv",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/gvc-data-usage-guide.pdf",
+  "href": "https://wits.worldbank.org/docs/gvc-data-usage-guide.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/global-value-chains.html",
+  "href": "https://wits.worldbank.org/gvc/global-value-chains.html",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/gvc-indicators-metadata.html",
+  "href": "https://wits.worldbank.org/gvc/gvc-indicators-metadata.html",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/gvc-data-download.html",
+  "href": "https://wits.worldbank.org/gvc/gvc-data-download.html",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/ntm-about",
+  "href": "https://wits.worldbank.org/tariff/non-tariff-measures/en/ntm-about",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/ntm-dataavailability",
+  "href": "https://wits.worldbank.org/tariff/non-tariff-measures/en/ntm-dataavailability",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/All",
+  "href": "https://wits.worldbank.org/tariff/non-tariff-measures/en/type-count/country/CIV/ntmcode/All",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/All",
+  "href": "https://wits.worldbank.org/tariff/non-tariff-measures/en/type-count/country/GHA/ntmcode/All",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/All",
+  "href": "https://wits.worldbank.org/tariff/non-tariff-measures/en/type-count/country/MLI/ntmcode/All",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/All",
+  "href": "https://wits.worldbank.org/tariff/non-tariff-measures/en/type-count/country/SEN/ntmcode/All",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/CIV",
+  "href": "https://wits.worldbank.org/tariff/non-tariff-measures/en/country/CIV",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/GHA",
+  "href": "https://wits.worldbank.org/tariff/non-tariff-measures/en/country/GHA",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/MLI",
+  "href": "https://wits.worldbank.org/tariff/non-tariff-measures/en/country/MLI",
+  "inDictionary": true
+ },
+ {
+  "text": "wits.worldbank.org/…/SEN",
+  "href": "https://wits.worldbank.org/tariff/non-tariff-measures/en/country/SEN",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/BF_e.pdf",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/BF_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/BJ_e.pdf",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/BJ_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/CI_e.pdf",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/CI_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/CV_e.pdf",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/CV_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/GH_e.pdf",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/GH_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/GM_e.pdf",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/GM_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/GN_e.pdf",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/GN_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/GW_e.pdf",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/GW_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/LR_e.pdf",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/LR_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/ML_e.pdf",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/ML_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/NE_e.pdf",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/NE_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/NG_e.pdf",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/NG_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/SL_e.pdf",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SL_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/SN_e.pdf",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SN_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/TG_e.pdf",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TG_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/TariffProfileTechnicalNotes_E.htm",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfileTechnicalNotes_E.htm",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/TariffProfilesSummary_E.zip",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/TradeSummary_E.zip",
+  "href": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TradeSummary_E.zip",
+  "inDictionary": true
+ },
+ {
+  "text": "rtais.wto.org/…/ExportAllRTAList.aspx",
+  "href": "https://rtais.wto.org/UI/ExportAllRTAList.aspx",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/senegal_e.htm",
+  "href": "https://www.wto.org/english/thewto_e/countries_e/senegal_e.htm",
+  "inDictionary": true
+ },
+ {
+  "text": "rtais.wto.org/…/WAEMU.pdf",
+  "href": "https://rtais.wto.org/rtadocs/97/FactualDocs/English/WAEMU.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/senegal_e.htm",
+  "href": "https://www.wto.org/english/thewto_e/countries_e/senegal_e.htm",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/s362-07_e.pdf",
+  "href": "https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/s119-1_e.doc",
+  "href": "https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/senegal_e.htm",
+  "href": "https://www.wto.org/english/thewto_e/countries_e/senegal_e.htm",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/s362-07_e.pdf",
+  "href": "https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/s362-00_e.pdf",
+  "href": "https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/g362_e.pdf",
+  "href": "https://www.wto.org/english/tratop_e/tpr_e/g362_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "rtais.wto.org/…/ExportAllRTAList.aspx",
+  "href": "https://rtais.wto.org/UI/ExportAllRTAList.aspx",
+  "inDictionary": true
+ },
+ {
+  "text": "ptadb.wto.org/…/Country.aspx",
+  "href": "https://ptadb.wto.org/Country.aspx?code=686",
+  "inDictionary": true
+ },
+ {
+  "text": "ptadb.wto.org/…/ptaList.aspx",
+  "href": "https://ptadb.wto.org/ptaList.aspx",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/org7_e.htm",
+  "href": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/org7_e.htm",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/fish_acceptances_e.htm",
+  "href": "https://www.wto.org/english/tratop_e/rulesneg_e/fish_e/fish_acceptances_e.htm",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/fish_acceptances_e.htm",
+  "href": "https://www.wto.org/english/tratop_e/rulesneg_e/fish_e/fish_acceptances_e.htm",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/news_vars_e.js",
+  "href": "https://www.wto.org/library/news/news_vars_e.js",
+  "inDictionary": true
+ },
+ {
+  "text": "wto.org/…/s362-07_e.pdf",
+  "href": "https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "au.int/…/36437-sl-AGREEMENT_ESTABLISHING_THE_AFRICAN_CONT…",
+  "href": "https://au.int/sites/default/files/treaties/36437-sl-AGREEMENT_ESTABLISHING_THE_AFRICAN_CONTINENTAL_FREE_TRADE_AREA_1.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "au.int/…/agreement-establishing-african-continental-free-…",
+  "href": "https://au.int/en/treaties/agreement-establishing-african-continental-free-trade-area",
+  "inDictionary": true
+ },
+ {
+  "text": "au.int/…/protocol-agreement-establishing-african-continen…",
+  "href": "https://au.int/en/treaties/protocol-agreement-establishing-african-continental-free-trade-area-competition-policy",
+  "inDictionary": true
+ },
+ {
+  "text": "au.int/…/protocol-agreement-establishing-african-continen…",
+  "href": "https://au.int/en/treaties/protocol-agreement-establishing-african-continental-free-trade-area-intellectual-property",
+  "inDictionary": true
+ },
+ {
+  "text": "au.int/…/protocol-agreement-establishing-african-continen…",
+  "href": "https://au.int/en/treaties/protocol-agreement-establishing-african-continental-free-trade-area-investment",
+  "inDictionary": true
+ },
+ {
+  "text": "au-afcfta.org/…/afcfta-secretary-general-meets-senegals-t…",
+  "href": "https://au-afcfta.org/2025/09/afcfta-secretary-general-meets-senegals-trade-ministry-on-afcfta-implementation/",
+  "inDictionary": true
+ },
+ {
+  "text": "au-afcfta.org/…/afcfta-secretary-general-meets-senegals-t…",
+  "href": "https://au-afcfta.org/2025/09/afcfta-secretary-general-meets-senegals-trade-ministry-on-afcfta-implementation/",
+  "inDictionary": true
+ },
+ {
+  "text": "au-afcfta.org/…/afcfta-secretary-general-meets-president-…",
+  "href": "https://au-afcfta.org/2025/10/afcfta-secretary-general-meets-president-bassirou-diomaye-faye-to-strengthen-cooperation-on-afcfta-implementation/",
+  "inDictionary": true
+ },
+ {
+  "text": "au-afcfta.org/…/afcfta-secretary-general-meets-president-…",
+  "href": "https://au-afcfta.org/2025/10/afcfta-secretary-general-meets-president-bassirou-diomaye-faye-to-strengthen-cooperation-on-afcfta-implementation/",
+  "inDictionary": true
+ },
+ {
+  "text": "au-afcfta.org/…/etat-des-lieux-des-offres-tarifaires-sept…",
+  "href": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+  "inDictionary": true
+ },
+ {
+  "text": "au-afcfta.org/…/etat-des-lieux-des-offres-tarifaires-sept…",
+  "href": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+  "inDictionary": true
+ },
+ {
+  "text": "au-afcfta.org/…/guided-trade-initiative",
+  "href": "https://au-afcfta.org/guided-trade-initiative/",
+  "inDictionary": true
+ },
+ {
+  "text": "au-afcfta.org/…/guided-trade-initiative",
+  "href": "https://au-afcfta.org/guided-trade-initiative/",
+  "inDictionary": true
+ },
+ {
+  "text": "au-afcfta.org/…/ministerial-regulation-on-sezs",
+  "href": "https://au-afcfta.org/ministerial-regulation-on-sezs/",
+  "inDictionary": true
+ },
+ {
+  "text": "au-afcfta.org/…/ministerial-regulation-on-sezs",
+  "href": "https://au-afcfta.org/ministerial-regulation-on-sezs/",
+  "inDictionary": true
+ },
+ {
+  "text": "au-afcfta.org/…/status-of-tariff-offers-july-2026",
+  "href": "https://au-afcfta.org/status-of-tariff-offers-july-2026/",
+  "inDictionary": true
+ },
+ {
+  "text": "au-afcfta.org/…/status-of-tariff-offers-july-2026",
+  "href": "https://au-afcfta.org/status-of-tariff-offers-july-2026/",
+  "inDictionary": true
+ },
+ {
+  "text": "au-afcfta.org/…/EN-FINAL-MINISTERIAL-REGULATION-ON-SEZ-FE…",
+  "href": "https://au-afcfta.org/wp-content/uploads/2025/04/EN-FINAL-MINISTERIAL-REGULATION-ON-SEZ-FEB-23.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "au-afcfta.org/…/EN-FINAL-MINISTERIAL-REGULATION-ON-SEZ-FE…",
+  "href": "https://au-afcfta.org/wp-content/uploads/2025/04/EN-FINAL-MINISTERIAL-REGULATION-ON-SEZ-FEB-23.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "au-afcfta.org/…/EN-FINAL-MINISTERIAL-REGULATION-ON-SEZ-FE…",
+  "href": "https://au-afcfta.org/wp-content/uploads/2025/04/EN-FINAL-MINISTERIAL-REGULATION-ON-SEZ-FEB-23.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "au-afcfta.org/…/EN-FINAL-MINISTERIAL-REGULATION-ON-SEZ-FE…",
+  "href": "https://au-afcfta.org/wp-content/uploads/2025/04/EN-FINAL-MINISTERIAL-REGULATION-ON-SEZ-FEB-23.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/ecowas-communique-on-burkina-faso-mali-niger",
+  "href": "https://www.ecowas.int/ecowas-communique-on-burkina-faso-mali-niger/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/ecowas-communique-on-burkina-faso-mali-niger",
+  "href": "https://www.ecowas.int/ecowas-communique-on-burkina-faso-mali-niger/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/communique-de-presse-cedeao-retrait-burkina_…",
+  "href": "https://www.ecowas.int/communique-de-presse-cedeao-retrait-burkina_mali_niger/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/communique-de-presse-cedeao-retrait-burkina_…",
+  "href": "https://www.ecowas.int/communique-de-presse-cedeao-retrait-burkina_mali_niger/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/press-statement-withdrawal-burkina_mali_niger",
+  "href": "https://www.ecowas.int/press-statement-withdrawal-burkina_mali_niger/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/press-statement-withdrawal-burkina_mali_niger",
+  "href": "https://www.ecowas.int/press-statement-withdrawal-burkina_mali_niger/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/burkina-faso-mali-and-nigers-withdrawal-from…",
+  "href": "https://www.ecowas.int/burkina-faso-mali-and-nigers-withdrawal-from-ecowas-is-now-a-reality/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/burkina-faso-mali-and-nigers-withdrawal-from…",
+  "href": "https://www.ecowas.int/burkina-faso-mali-and-nigers-withdrawal-from-ecowas-is-now-a-reality/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/extraordinary-session-of-the-ecowas-council-…",
+  "href": "https://www.ecowas.int/extraordinary-session-of-the-ecowas-council-of-ministers-on-the-contingency-plan-and-modalities-on-the-withdrawal-of-burkina-faso-republics-of-mali-and-niger-from-ecowas-holds-in-accra/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/extraordinary-session-of-the-ecowas-council-…",
+  "href": "https://www.ecowas.int/extraordinary-session-of-the-ecowas-council-of-ministers-on-the-contingency-plan-and-modalities-on-the-withdrawal-of-burkina-faso-republics-of-mali-and-niger-from-ecowas-holds-in-accra/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/final-communique-of-the-67th-ordinary-sessio…",
+  "href": "https://www.ecowas.int/final-communique-of-the-67th-ordinary-session-of-the-authority-of-heads-of-state-and-government/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/final-communique-of-the-67th-ordinary-sessio…",
+  "href": "https://www.ecowas.int/final-communique-of-the-67th-ordinary-session-of-the-authority-of-heads-of-state-and-government/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/final-communique-of-the-extraordinary-virtua…",
+  "href": "https://www.ecowas.int/final-communique-of-the-extraordinary-virtual-summit-of-the-ecowas-heads-of-state-and-government-on-the-situation-in-guinea-bissau-thursday-27-november-2025/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/final-communique-of-the-extraordinary-virtua…",
+  "href": "https://www.ecowas.int/final-communique-of-the-extraordinary-virtual-summit-of-the-ecowas-heads-of-state-and-government-on-the-situation-in-guinea-bissau-thursday-27-november-2025/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/final-communique-sixty-eighth-ordinary-sessi…",
+  "href": "https://www.ecowas.int/final-communique-sixty-eighth-ordinary-session-of-the-ecowas-authority-of-heads-of-state-and-government/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/final-communique-sixty-eighth-ordinary-sessi…",
+  "href": "https://www.ecowas.int/final-communique-sixty-eighth-ordinary-session-of-the-ecowas-authority-of-heads-of-state-and-government/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/ecowas-communique-on-the-republic-of-guinea",
+  "href": "https://www.ecowas.int/ecowas-communique-on-the-republic-of-guinea/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/ecowas-communique-on-the-republic-of-guinea",
+  "href": "https://www.ecowas.int/ecowas-communique-on-the-republic-of-guinea/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/ecowas-communique-on-guinee-bissau_260131",
+  "href": "https://www.ecowas.int/ecowas-communique-on-guinee-bissau_260131/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/ecowas-communique-on-guinee-bissau_260131",
+  "href": "https://www.ecowas.int/ecowas-communique-on-guinee-bissau_260131/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/ecowas-appoints-h-e-dr-lansana-kouyate-as-ch…",
+  "href": "https://www.ecowas.int/ecowas-appoints-h-e-dr-lansana-kouyate-as-chief-negotiator-to-lead-negotiations-with-the-countries-of-the-sahel-states-alliance-aes/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/ecowas-appoints-h-e-dr-lansana-kouyate-as-ch…",
+  "href": "https://www.ecowas.int/ecowas-appoints-h-e-dr-lansana-kouyate-as-chief-negotiator-to-lead-negotiations-with-the-countries-of-the-sahel-states-alliance-aes/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/ecowas-statement-on-guinea-bissau",
+  "href": "https://www.ecowas.int/ecowas-statement-on-guinea-bissau/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/ecowas-statement-on-guinea-bissau",
+  "href": "https://www.ecowas.int/ecowas-statement-on-guinea-bissau/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/key-decisions-of-the-69th-ecowas-summit-of-h…",
+  "href": "https://www.ecowas.int/key-decisions-of-the-69th-ecowas-summit-of-heads-of-state-and-government-held-on-19-july-2026-in-freetown-sierra-leone/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/key-decisions-of-the-69th-ecowas-summit-of-h…",
+  "href": "https://www.ecowas.int/key-decisions-of-the-69th-ecowas-summit-of-heads-of-state-and-government-held-on-19-july-2026-in-freetown-sierra-leone/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/final-communique-of-the-69th-ordinary-sessio…",
+  "href": "https://www.ecowas.int/final-communique-of-the-69th-ordinary-session-of-the-authority-of-heads-of-state-and-government/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/final-communique-of-the-69th-ordinary-sessio…",
+  "href": "https://www.ecowas.int/final-communique-of-the-69th-ordinary-session-of-the-authority-of-heads-of-state-and-government/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/final-communique-first-session-of-the-minist…",
+  "href": "https://www.ecowas.int/final-communique-first-session-of-the-ministerial-meeting-of-the-dialogue-on-cooperation-between-ecowas-and-the-aes-confederation-dakar-senegal-17-october-2026/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/final-communique-first-session-of-the-minist…",
+  "href": "https://www.ecowas.int/final-communique-first-session-of-the-ministerial-meeting-of-the-dialogue-on-cooperation-between-ecowas-and-the-aes-confederation-dakar-senegal-17-october-2026/",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/Communique-on-Guinea_Lifting-of-Sanctions_EN…",
+  "href": "https://www.ecowas.int/wp-content/uploads/2026/01/Communique-on-Guinea_Lifting-of-Sanctions_ENG_Page_1.jpg",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/Communique-on-Guinea_Lifting-of-Sanctions_EN…",
+  "href": "https://www.ecowas.int/wp-content/uploads/2026/01/Communique-on-Guinea_Lifting-of-Sanctions_ENG_Page_1.jpg",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/Communique-on-Guinea_Lifting-of-Sanctions_EN…",
+  "href": "https://www.ecowas.int/wp-content/uploads/2026/01/Communique-on-Guinea_Lifting-of-Sanctions_ENG_Page_2.jpg",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/Communique-on-Guinea_Lifting-of-Sanctions_EN…",
+  "href": "https://www.ecowas.int/wp-content/uploads/2026/01/Communique-on-Guinea_Lifting-of-Sanctions_ENG_Page_2.jpg",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/ECOWAS-COMMUNIQUE-ON-GUINEE-BISSAU_260131.jpg",
+  "href": "https://www.ecowas.int/wp-content/uploads/2026/01/ECOWAS-COMMUNIQUE-ON-GUINEE-BISSAU_260131.jpg",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/ECOWAS-COMMUNIQUE-ON-GUINEE-BISSAU_260131.jpg",
+  "href": "https://www.ecowas.int/wp-content/uploads/2026/01/ECOWAS-COMMUNIQUE-ON-GUINEE-BISSAU_260131.jpg",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/ENG-COMMUNIQUE_1st-JOINT-ECOWAS-AES-MTG_DKR.pdf",
+  "href": "https://www.ecowas.int/wp-content/uploads/2026/10/ENG-COMMUNIQUE_1st-JOINT-ECOWAS-AES-MTG_DKR.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/ENG-COMMUNIQUE_1st-JOINT-ECOWAS-AES-MTG_DKR.pdf",
+  "href": "https://www.ecowas.int/wp-content/uploads/2026/10/ENG-COMMUNIQUE_1st-JOINT-ECOWAS-AES-MTG_DKR.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/ENG-COMMUNIQUE_1st-JOINT-ECOWAS-AES-MTG_DKR.pdf",
+  "href": "https://www.ecowas.int/wp-content/uploads/2026/10/ENG-COMMUNIQUE_1st-JOINT-ECOWAS-AES-MTG_DKR.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/ENG_ECOWAS-STATEMENT-ON-GUINEA-BISSAU_260629…",
+  "href": "https://www.ecowas.int/wp-content/uploads/2026/06/ENG_ECOWAS-STATEMENT-ON-GUINEA-BISSAU_260629_214641.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/FINAL_Press-Statement-_-ECOWAS-_-Withdrawal-…",
+  "href": "https://www.ecowas.int/wp-content/uploads/2025/01/FINAL_Press-Statement-_-ECOWAS-_-Withdrawal-BURKINA_MALI_NIGER.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/Final-Communique-on-Guinea-Bissau_ENG_251127…",
+  "href": "https://www.ecowas.int/wp-content/uploads/2025/11/Final-Communique-on-Guinea-Bissau_ENG_251127_220518.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/Final-Communique_-ENG.pdf",
+  "href": "https://www.ecowas.int/wp-content/uploads/2026/07/Final-Communique_-ENG.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/Final-Communique_ENG-3_251215_145825.pdf",
+  "href": "https://www.ecowas.int/wp-content/uploads/2025/12/Final-Communique_ENG-3_251215_145825.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ecowas.int/…/Final-Communique_Summit_ENG.pdf",
+  "href": "https://www.ecowas.int/wp-content/uploads/2025/06/Final-Communique_Summit_ENG.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "faolex.fao.org/…/sen165640.pdf",
+  "href": "https://faolex.fao.org/docs/pdf/sen165640.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "faolex.fao.org/…/sen165641.pdf",
+  "href": "https://faolex.fao.org/docs/pdf/sen165641.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "govinfo.gov/…/2024-00051.pdf",
+  "href": "https://www.govinfo.gov/content/pkg/FR-2024-01-04/pdf/2024-00051.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "govinfo.gov/…/2025-09795.pdf",
+  "href": "https://www.govinfo.gov/content/pkg/FR-2025-05-30/pdf/2025-09795.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "govinfo.gov/…/2026-08347.pdf",
+  "href": "https://www.govinfo.gov/content/pkg/FR-2026-04-29/pdf/2026-08347.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "govinfo.gov/…/2026-10398.pdf",
+  "href": "https://www.govinfo.gov/content/pkg/FR-2026-05-22/pdf/2026-10398.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "govinfo.gov/…/2026-13177.pdf",
+  "href": "https://www.govinfo.gov/content/pkg/FR-2026-06-30/pdf/2026-13177.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "govinfo.gov/…/2026-19191.pdf",
+  "href": "https://www.govinfo.gov/content/pkg/FR-2026-09-18/pdf/2026-19191.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ustr.gov/…/2024 List of AGOA Eligible and Ineligible Coun…",
+  "href": "https://ustr.gov/sites/default/files/2024%20List%20of%20AGOA%20Eligible%20and%20Ineligible%20Countries%2011162023.pdf",
+  "inDictionary": true
+ },
+ {
+  "text": "ustr.gov/…/african-growth-and-opportunity-act-agoa",
+  "href": "https://ustr.gov/issue-areas/trade-development/preference-programs/african-growth-and-opportunity-act-agoa",
+  "inDictionary": true
+ },
+ {
+  "text": "ustr.gov/…/african-growth-and-opportunity-act-agoa",
+  "href": "https://ustr.gov/issue-areas/trade-development/preference-programs/african-growth-and-opportunity-act-agoa",
+  "inDictionary": true
+ },
+ {
+  "text": "naciscdn.org/…/ne_10m_populated_places_simple.zip",
+  "href": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_populated_places_simple.zip",
+  "inDictionary": true
+ },
+ {
+  "text": "wcoomd.org/…/hs_nomenclature_table_2002.aspx",
+  "href": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs_nomenclature_previous_editions/hs_nomenclature_table_2002.aspx",
+  "inDictionary": true
+ },
+ {
+  "text": "github.com/vividestateimaging-gif/ec391-senegal-app",
+  "href": "https://github.com/vividestateimaging-gif/ec391-senegal-app",
+  "inDictionary": false
+ },
+ {
+  "text": "analysis/",
+  "href": "https://github.com/vividestateimaging-gif/ec391-senegal-app/tree/main/analysis",
+  "inDictionary": false
+ },
+ {
+  "text": "Prompt Log",
+  "href": "/prompt-log",
+  "inDictionary": false
+ },
+ {
+  "text": "how we check AI output",
+  "href": "/prompt-log#how-we-check",
+  "inDictionary": false
+ },
+ {
+  "text": "AI checks",
+  "href": "/prompt-log#ai-checks",
+  "inDictionary": false
+ },
+ {
+  "text": "PREVIOUS\nCase study",
+  "href": "/case-study",
+  "inDictionary": false
+ },
+ {
+  "text": "NEXT\nPrompt Log",
+  "href": "/prompt-log",
+  "inDictionary": false
+ }
+]

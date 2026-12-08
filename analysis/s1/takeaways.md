@@ -1,6 +1,6 @@
 # Section 1 takeaways: country profile
 
-Rendered by `analysis/s1/write_text.py` from `analysis/s1/facts/*.json`. Every number below was computed by the scripts in `analysis/s1/` from `data/clean/` and `config/`. Sources: World Bank WDI (income, population, area, life expectancy, literacy, enrollment), UNDP Human Development Report 2025 (the HDI and its parts), and the approved citations of `research/profile-brief.md` (World Bank, WTO and BCEAO documents) for the facts table and the dated events. Ranks use 1 = highest value unless stated and always say 'of N'. Sub-Saharan Africa means the World Bank region. No chart in this section rests on a source pending clearance.
+Rendered by `analysis/s1/write_text.py` from `analysis/s1/facts/*.json`. Every number below was computed by the scripts in `analysis/s1/` from `data/clean/` and `config/`. Sources: World Bank WDI (income, population, area, life expectancy, literacy, enrollment), UNDP Human Development Report 2025 (the HDI and its parts), and the approved citations of `research/profile-brief.md` (World Bank, WTO and BCEAO documents) for the facts table and the dated events. Ranks use 1 = highest value unless stated and always say 'of N'. Sub-Saharan Africa means the World Bank region. Every chart in this section uses approved sources only.
 
 | Row | Answer | Charts |
 |---|---|---|

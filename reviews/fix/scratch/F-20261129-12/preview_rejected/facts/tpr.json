@@ -1,0 +1,224 @@
+{
+ "_source": "saved WTO PDFs in data/raw/, read by analysis/s7/tpr_facts.py",
+ "facts": {
+  "origin_2017": {
+   "values": {
+    "pct": 30
+   },
+   "quote": "requires either a change in the first four digits of the HS tariff heading or community value added of 30% or more of the ex -factory cost price excluding tax",
+   "tag": "W3",
+   "page": 36,
+   "para": "3.35"
+  },
+  "single_entry": {
+   "values": {},
+   "quote": "With a view to introducing a single entry point system within WAEMU (free movement 10) under which goods can move freely once duties and taxes have been paid at the first point of entry into the community market, the Commission is working to help member States",
+   "tag": "W3",
+   "page": 34,
+   "para": "3.24"
+  },
+  "origin_regime": {
+   "values": {
+    "since": 1996,
+    "revised": 2001
+   },
+   "quote": "Preferential rules of origin governing intra -WAEMU trade still come under a regime dating back to 1996 and revised in 2001 18, which retains MFN customs duty on intra -community trade except in certain cases and for the following products, deemed to be of WAEMU origin",
+   "tag": "W3",
+   "page": 36,
+   "para": "3.34"
+  },
+  "origin_dual": {
+   "values": {},
+   "quote": "These regulations not only require approval of the firm as producer of the goods in question in a member Stat e (eligibility of the firm), but also approval of the product in terms of the origin criteria (admissibility of the product), in other words, dual approval",
+   "tag": "W3",
+   "page": 36,
+   "para": "3.35"
+  },
+  "origin_zones": {
+   "values": {},
+   "quote": "The status of originating industrial product may only be conferred on goods processed under the special procedures involving suspension or partial or total exemption from entry duty on the inputs (for example, free zones), unless the MFN duties and taxes due have been pai d",
+   "tag": "W3",
+   "page": 36,
+   "para": "3.36"
+  },
+  "origin_ecowas": {
+   "values": {},
+   "quote": "Senegal applies WAEMU's rules of origin (common report, section 3.2 ) , which for the main part have been harmonized with those of ECOWAS",
+   "tag": "W2",
+   "page": 21,
+   "para": "3.15"
+  },
+  "origin_senegal": {
+   "values": {
+    "year": 2016,
+    "firms": 348,
+    "products": 1478
+   },
+   "quote": "A t the end of 2016, 348 Senegalese companies had been approved for the community preferential regime with a total of 1,478 products",
+   "tag": "W2",
+   "page": 21,
+   "para": "3.15"
+  },
+  "origin_limits": {
+   "values": {},
+   "quote": "Within WAEMU/ECOWAS, full exemption from import duties and taxes is in principle given for products from the ECOWAS area 29 when they are considered as originating, but the implementation of this provision has encountered pro blems which considerably limit its scope (section 3.1.3)",
+   "tag": "W3",
+   "page": 42,
+   "para": "3.48",
+   "section": {
+    "number": "3.1.3",
+    "title": "Rules of origin",
+    "page": 36
+   }
+  },
+  "zone_inputs": {
+   "values": {
+    "years": 25
+   },
+   "quote": "Enterprises approved under the ZES regime may be granted tax and customs concessions for up to 25 ye ars.23 These include: imports of goods, raw materials and equipment free of all duties and taxes levied at the customs cordon",
+   "tag": "W2",
+   "page": 18,
+   "para": "2.34"
+  },
+  "origin_treaty": {
+   "values": {
+    "pct": 40,
+    "where": "Title III of the Annex",
+    "treaty_signed": "10 January 1994"
+   },
+   "quote": "value added is at least 40% of the ex -factory price of the industrial product",
+   "quote_change": "These percentages may be modified by the Council of Ministers",
+   "tag": "FP",
+   "page": 2
+  },
+  "efe_reexport": {
+   "values": {
+    "pct": 80
+   },
+   "quote": "The free export enterprises regime, with the obligation to re-export 80% of output, has expired",
+   "tag": "W2",
+   "page": 19,
+   "para": "3.4"
+  },
+  "exemptions": {
+   "values": {
+    "years": [
+     2009,
+     2010,
+     2011,
+     2012,
+     2013
+    ],
+    "rows": {
+     "Total exemptions": [
+      64.7,
+      87.8,
+      107.6,
+      122.1,
+      64.0
+     ],
+     "Mining Code": [
+      18.2,
+      60.1,
+      82.9,
+      102.0,
+      41.0
+     ],
+     "Petroleum Code": [
+      0.1,
+      0.1,
+      3.4,
+      1.7,
+      9.0
+     ],
+     "Exempt transactions": [
+      3.6,
+      7.6,
+      8.2,
+      3.2,
+      null
+     ],
+     "Suspension of VAT": [
+      42.8,
+      20.0,
+      13.3,
+      15.2,
+      14.0
+     ],
+     "Total, in % of fiscal revenue": [
+      6.0,
+      7.3,
+      8.4,
+      9.0,
+      4.8
+     ]
+    },
+    "labels": [
+     "Total exemptions",
+     "Mining Code",
+     "Petroleum Code",
+     "Exempt transactions",
+     "Suspension of VAT",
+     "Total, in % of fiscal revenue"
+    ],
+    "peak_year": 2012,
+    "peak_total": 122.1,
+    "last_year": 2013,
+    "last_total": 64.0,
+    "last_mining": 41.0,
+    "last_pct_revenue": 4.8,
+    "mining_share_last": 64.0625,
+    "first_year": 2009
+   },
+   "quote": "After reaching a peak in 2012, the total amount of exemptions fell to CFAF 64 billion in 2013, equivalent to almost 5 % of fiscal revenue (Table 3.3). Exemptions under the Mining Code account for close to two thirds of these exemptions",
+   "tag": "W2",
+   "page": 26,
+   "para": "3.44",
+   "table": "Table 3.3"
+  },
+  "zone_counts": {
+   "values": {
+    "numbers_checked": 95,
+    "zone_linked": 2
+   },
+   "zone_linked": [
+    {
+     "page": 18,
+     "text": "CFAF 100 million",
+     "threshold": true,
+     "sentence": "24 The zone is dedicated to enterprises with a minimum investment of CFAF 100 million and which are able to create at least 150 direct jobs during their first year of operation."
+    },
+    {
+     "page": 18,
+     "text": "150 direct jobs",
+     "threshold": true,
+     "sentence": "24 The zone is dedicated to enterprises with a minimum investment of CFAF 100 million and which are able to create at least 150 direct jobs during their first year of operation."
+    }
+   ],
+   "tag": "W2",
+   "finding": "every zone-linked number is a minimum requirement, none is a count"
+  }
+ },
+ "files": {
+  "W2": "data/raw/wto/t17_wto_tpr_WT-TPR-S-362_annex7_senegal_2017_s362-07_e.pdf",
+  "W3": "data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf",
+  "FP": "data/raw/wto_docs/WTO_RTA_factual_presentation_WAEMU.pdf"
+ },
+ "sources": {
+  "W2": {
+   "name": "WTO Trade Policy Review WT/TPR/S/362 (2017), Annex 7: Senegal",
+   "url": "https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf",
+   "retrieved": "2026-11-07"
+  },
+  "W3": {
+   "name": "WTO Trade Policy Review WT/TPR/S/362 (2017), common report on WAEMU members",
+   "url": "https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf",
+   "retrieved": "2026-11-07"
+  },
+  "FP": {
+   "name": "WTO factual presentation of the WAEMU customs union",
+   "url": "https://rtais.wto.org/rtadocs/97/FactualDocs/English/WAEMU.pdf",
+   "retrieved": "2026-11-07"
+  }
+ }
+}

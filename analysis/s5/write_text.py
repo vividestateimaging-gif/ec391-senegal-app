@@ -148,7 +148,7 @@ def main() -> None:
         f"Rendered by `analysis/s5/write_text.py` from `analysis/s5/results/*.json`. Every number below was computed by the scripts in `analysis/s5/` from `data/clean/` and `config/`. "
         f"Main source: OECD TiVA 2025 for Senegal and {civ} ({y0} to {y1}, {n_econ} economies, {n_ssa} in Sub-Saharan Africa). "
         f"UNCTAD-Eora only for Ghana and Mali ({ey0} to {ey1} table estimates) with a warning. World Bank GVC database (Borin-Mancini, OECD tables) for sector forwardness. "
-        "Ranks say 'of N' with 1 = highest (or most upstream for forwardness). No chart in this section rests on a source pending clearance. "
+        "Ranks say 'of N' with 1 = highest (or most upstream for forwardness). Every chart in this section uses approved sources only. "
         f"{oil}\n\n"
     )
     table = (

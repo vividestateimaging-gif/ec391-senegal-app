@@ -1,0 +1,123 @@
+{
+ "years": {
+  "SEN": 2012,
+  "CIV": 2012,
+  "GHA": 2014
+ },
+ "missing": [
+  "MLI"
+ ],
+ "newest": 2014,
+ "age_sen": 14,
+ "pulled": 2026,
+ "counts": {
+  "SEN": {
+   "A": 1286.0,
+   "B": 103.0,
+   "C": 729.0,
+   "D": 0.0,
+   "E": 21.0,
+   "F": 9.0,
+   "P": 427.0
+  },
+  "CIV": {
+   "A": 192.0,
+   "B": 175.0,
+   "C": 547.0,
+   "D": 22.0,
+   "E": 5.0,
+   "F": 2.0,
+   "P": 105.0
+  },
+  "GHA": {
+   "A": 4348.0,
+   "B": 8467.0,
+   "C": 162.0,
+   "D": 0.0,
+   "E": 41.0,
+   "F": 12.0,
+   "P": 1490.0
+  }
+ },
+ "sen_total": 2575.0,
+ "sen_share": {
+  "A": 49.9417,
+  "B": 4.0,
+  "C": 28.3107,
+  "D": 0.0,
+  "E": 0.8155,
+  "F": 0.3495,
+  "P": 16.5825
+ },
+ "coverage": {
+  "SEN": {
+   "imp_cov": 48.3,
+   "imp_freq": 28.77,
+   "exp_cov": 32.94,
+   "exp_freq": 10.49
+  },
+  "CIV": {
+   "imp_cov": 21.87,
+   "imp_freq": 18.71,
+   "exp_cov": 38.39,
+   "exp_freq": 3.38
+  },
+  "GHA": {
+   "imp_cov": 51.34,
+   "imp_freq": 41.27,
+   "exp_cov": 93.3,
+   "exp_freq": 24.14
+  }
+ },
+ "sectors_full": [
+  "Animal",
+  "Fuels",
+  "Vegetable"
+ ],
+ "sector_coverage": {
+  "Animal": 100.0,
+  "Fuels": 100.0,
+  "Vegetable": 99.94,
+  "Textiles and Clothing": 90.84,
+  "Transportation": 64.17,
+  "Food Products": 23.45,
+  "Hides and Skins": 7.82,
+  "Footwear": 6.52,
+  "Chemicals": 3.28,
+  "Minerals": 2.86,
+  "Mach and Elec": 2.28,
+  "Wood": 1.7,
+  "Stone and Glass": 1.19,
+  "Miscellaneous": 0.64,
+  "Metals": 0.01
+ },
+ "wto_2017": {
+  "no_licensing": "Senegal told the WTO it has no import licensing regime [W2 ¶3.26]",
+  "freezes": {
+   "on_from": "January",
+   "on_to": "August",
+   "po_from": "January",
+   "po_to": "June",
+   "sugar": "2013"
+  },
+  "poultry_since": "2005",
+  "sps_not_notified_asof": "2017",
+  "cites": {
+   "no_licensing": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.26"
+   ],
+   "freezes": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.27"
+   ],
+   "poultry_ban": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.59"
+   ],
+   "sps_not_notified": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.59"
+   ],
+   "tci": [
+    "WTO Trade Policy Review (2017), Senegal annex, para 3.31"
+   ]
+  }
+ }
+}

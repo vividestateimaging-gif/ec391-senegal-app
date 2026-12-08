@@ -13,13 +13,6 @@
   ],
   "rows": [
    [
-    "Warning on bilateral deals",
-    "Regional trade",
-    "July 2026",
-    "ECOWAS leaders warned that members' own bilateral trade deals risk undermining the ECOWAS customs union (pending clearance)",
-    "ECOWAS summit communique"
-   ],
-   [
     "New investor-state arbitration case",
     "Investment dispute",
     "2025",
@@ -30,7 +23,7 @@
     "Burkina Faso, Mali and Niger leave ECOWAS",
     "Regional trade",
     "29 January 2025",
-    "Burkina Faso, Mali and Niger left ECOWAS. Mali was Senegal's top non-agricultural export market (1,315 million US$ in 2023, all of which could enter duty-free) and stays in WAEMU with Senegal. ECOWAS says their goods keep ECOWAS free-trade treatment until ECOWAS settles the terms of its future relationship with them (pending clearance)",
+    "Burkina Faso, Mali and Niger left ECOWAS. Mali was Senegal's top non-agricultural export market (1,315 million US$ in 2023, all of which could enter duty-free) and stays in WAEMU with Senegal",
     "BCEAO chronology, WTO tariff profile (part B)"
    ],
    [
@@ -107,7 +100,7 @@
     "Poultry import ban",
     "Health (SPS) import ban",
     "2005",
-    "Bans imports of live poultry, poultry meat and poultry products on health grounds. Most such health rules had not been notified to the WTO as of 2017. USTR (April 2026) calls it \"an unjustified ban on U.S. exports of uncooked poultry\" (pending clearance)",
+    "Bans imports of live poultry, poultry meat and poultry products on health grounds. Most such health rules had not been notified to the WTO as of 2017",
     "WTO Trade Policy Review (2017), Senegal annex, para 3.59"
    ]
   ]
@@ -148,31 +141,13 @@
    "name": "WTO, ITC and UNCTAD, tariff profile of Senegal, part B",
    "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SN_e.pdf",
    "retrieved": "2026-11-07"
-  },
-  {
-   "name": "USTR, Federal Register notice of 29 April 2026 (trade barriers)",
-   "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-29/pdf/2026-08347.pdf",
-   "retrieved": "2026-11-07"
-  },
-  {
-   "name": "ECOWAS Commission press statement on the withdrawals",
-   "url": "https://www.ecowas.int/wp-content/uploads/2025/01/FINAL_Press-Statement-_-ECOWAS-_-Withdrawal-BURKINA_MALI_NIGER.pdf",
-   "retrieved": "2026-11-07"
-  },
-  {
-   "name": "ECOWAS, final communique of the summit of 19 July 2026",
-   "url": "https://www.ecowas.int/wp-content/uploads/2026/07/Final-Communique_-ENG.pdf",
-   "retrieved": "2026-11-07"
   }
  ],
  "note": "Measures dated only 'in place in 2017' come from the WTO Trade Policy Review (2017), Senegal annex, the newest WTO review of Senegal, and may have changed since. Leads that rest only on news reports or on sources we may not use (a groundnut seed export ban by ministry circular, the end of the EU fishing protocol, a mining suspension near the Faleme river, and the name of the arbitration claimant) are left out until an approved source covers them. Public debt and fiscal risks are covered in the case study.",
- "takeaway": "A common thread is keeping raw materials at home for local processing: a groundnut export duty since January 2017 and a seed export restriction in Q4 2024, a scrap metal export ban since May 2013, and phosphate royalties that favour processed acid. The newest controversies are a 2025 investor-state case and the exit of Mali, its biggest regional market, from ECOWAS. On imports, the oldest sore points are tariffs above Senegal's WTO ceiling and a poultry ban that the US now calls unjustified (pending clearance).",
+ "takeaway": "A common thread is keeping raw materials at home for local processing: a groundnut export duty since January 2017 and a seed export restriction in Q4 2024, a scrap metal export ban since May 2013, and phosphate royalties that favour processed acid. The newest controversies are a 2025 investor-state case and the exit of Mali, its biggest regional market, from ECOWAS. On imports, the oldest sore points are tariffs above Senegal's WTO ceiling and the poultry ban.",
  "rubric_rows": [
   "7.7"
  ],
  "script": "analysis/s7/zones_restrictions.py",
- "section": "7",
- "pending_clearance": [
-  "G1.9"
- ]
+ "section": "7"
 }

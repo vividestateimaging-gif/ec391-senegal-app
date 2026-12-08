@@ -99,3 +99,15 @@ Context: `inbox/processed/decisions-2026-12-01.md`, from the questions in `queue
 | DF10 | **Plain words everywhere:** no file paths or internal ids in chart notes, source names, labels, takeaways or page text, and none on the Methods page prose | F-20261207-1 to -6 |
 | DF11 | Home page years, the three oil and gas dates and the phosphoric acid sentence are **fine as is** | None |
 | DF12 | The World Investment Report 2026 switch for the FDI exclusions table is **fine as is** | None |
+
+## Clearances final (Cayden, Tue Dec 8, 2:15pm ET)
+
+Context: `inbox/processed/ramondo-reply.md`. Ramondo has not answered the source questions. Cayden: "use the fallbacks", now, without waiting for the 6pm cut-off. This applies G3.13. It is not a Ramondo reply, so no source is rejected and nothing leaves the validator's host list by her ruling.
+
+| # | Decision | What agents do |
+|---|---|---|
+| C1 | **G1.6 final: both poverty lines stay**, $3.00 as main and $2.15 alongside, clearly labeled, never in one chart. No longer pending | F-20261129-12 drops the pending tags and states the choice in one plain footnote |
+| C2 | **G1.8 final: gravity distances stay great-circle distances between capitals from World Bank coordinates.** CEPII is not used | F-20261129-12 |
+| C3 | **G1.9 final: the official texts (ECOWAS, African Union and AfCFTA Secretariat, USTR and the Federal Register, FAOLEX) are not relied on.** Facts that rest only on them use the approved fallback in `SOURCES.md` (BCEAO chronology, WTO RTA and preference databases, WTO 2017 review) or are cut | F-20261129-12 |
+| C4 | **Methods page disclaimer.** The "waiting for the professor" block is replaced (not just deleted) by a short plain-words "About our sources" note that lists the six items we did not get cleared and says what the site uses instead, true to what F-20261129-12 actually changed. The site-wide pending banner and badges come off | F-20261129-13 |
+| C5 | **Group review Wed Dec 9, 3pm ET is a soft deadline, not the submission.** Site final-candidate, redeployed and Packet 3 built by Wed 12pm ET. No freeze (T6.5) or bundle (T7) until Cayden marks P3-SEND done. Deadline stays Fri Dec 11, 11:59pm ET, and Cayden uploads himself (`inbox/processed/group-review.md`) | Queue notes updated |

@@ -9049,3 +9049,86 @@ Other agents are working at the same time on s7 (F-20261207-2) and s3 (F-2026120
 
 When finished, reply with a short report: what changed, each check result, anything not done and why.
 ```
+
+### 2026-12-08 14:43 | Cayden Khullar | human prompt | session db435cbc-a984-4860-a56a-009d0d35567d
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-12-08 14:45 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261129-12 clearances final cleanup | session db435cbc-a984-4860-a56a-009d0d35567d
+
+```text
+You are running queue task **F-20261129-12** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Today is Tue Dec 8 2026, about 2:45pm ET.
+
+## Task
+**Title:** Clearances final (G3.13): remove pending-clearance tags and lines from content and charts.
+
+**Why now:** Professor Ramondo never answered the source-clearance questions. Cayden wrote "use the fallbacks" at 2:15pm today (`inbox/processed/ramondo-reply.md`), so under G3.13 the fallbacks are final now. The orchestrator has already recorded this in `DECISIONS.md` (new section "Clearances final", rows C1 to C3, which mark G1.6, G1.8 and G1.9 final) and in `SOURCES.md` (the old "Needs clearance" table is now "Not cleared, fallbacks final", with the final fallback for each source). No Ramondo reply was processed, so the task's condition holds.
+
+**Workflow references (read them):** `DECISIONS.md` G3.13, G1.6, G1.8, G1.9 and C1 to C5, plus D11 and DF10 (plain words, no internal ids). `reviews/grade-report.md` section 2, fix 1 (the list of files: content/home.md banner and two sentences, content/s2.md 2.2, content/s3.md, content/gravity.md, content/s7.md about eleven sentences, the chart files with `pending_clearance`). `SOURCES.md` "Not cleared, fallbacks final" table.
+
+**Done when:** every `pending_clearance` field is gone from `charts/` (removed through the section scripts that write them, never by hand-editing JSON), every "(pending clearance)" phrase (and any similar "pending Ramondo", "waiting for the professor", "until she clears" wording) is gone from `content/` and `analysis/*/takeaways.md`, facts that rest only on an uncleared source use the approved fallback named in DECISIONS.md and SOURCES.md or are cut (for example the AU/AfCFTA sentence in s7 7.2 if it rests only on AU texts, and the Guinea-Bissau suspension stays off), and each affected page states the final choice in one plain footnote (capital-to-capital distances from World Bank coordinates, both poverty lines, the official texts used for nothing or dropped, whichever is true). Every affected section's `run_all` is byte-identical twice, `check_numbers` reports 0 failed where a section has one, and `.venv/bin/python scripts/validate_charts.py` passes. Also run `scripts/check_content.py`, `scripts/check_cited_numbers.py` (if present) and `scripts/find_internal_ids.py` and keep them clean.
+
+Starting point: `grep -rl pending_clearance charts` lists 14 chart files. `grep -rl "pending clearance" content analysis` lists content/gravity.md, s2.md, s7.md, home.md and many analysis files (s1, s2, s3, s5, s6, s7 write_text.py and takeaways, s7 common.py, agreements.py, check_numbers.py, tests). Some of these are code that writes the phrase, some are tests that expect it (for example analysis/s7/test_g19_modes.py). G3.13 says the fallbacks become final, so the code paths should move to the "final" mode. Update tests to match the final behavior, do not delete their checks of numbers.
+
+Rules for the text: plain English, short sentences, no em dashes, no semicolons, no internal ids (G1.x, D4, T2.x, F-..., E12) and no file paths in reader-facing text. Do not change any number. If a number changes, stop and explain why in the progress file.
+
+## Rules for every analyst (WORKFLOW.md)
+- Read `CLAUDE.md`, `DECISIONS.md`, `charts/SCHEMA.md`, your rubric rows, and the Wave 1 reports for the data you touch.
+- Use only `data/clean/` files. Never type a number.
+- Code in `analysis/<section>/`, chart files in `charts/` (through scripts), answers in `analysis/<section>/takeaways.md`.
+- Ranks global AND Sub-Saharan Africa, always "of N", 1 = best.
+- (This task removes the old rule that pending sources get `"pending_clearance"`. That rule no longer applies after G3.13 / C1 to C3.)
+- Candidate AI-CHECKS go to `reviews/ai-checks/F-20261129-12.md`.
+- The validator must pass.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- G3: Only sources approved in class or pre-cleared with her. (Current status text says 13 charts rest on pending sources. Your work closes this. You may update the G3 evidence column to say the fallbacks are final as of Dec 8 and no chart relies on an uncleared source.)
+- G5: Label axes, units, footnotes, source on every figure/table.
+- Also the section rows whose text you change: 2.2 (poverty), 3.x and gravity (distance), 7.x (agreements, AfCFTA, AGOA, SEZ law).
+
+## Wave 1 source reports
+`reviews/wave1/T1.5.md` (peers and bloc dates), and the reports covering policy texts, poverty and gravity distances (check `reviews/wave1/T1.2.md`, `T1.6.md`, `T1.9.md`, `T1.10.md` for the ones that mention CEPII, ECOWAS, AU/AfCFTA, USTR, Federal Register, FAOLEX or the poverty lines). `reviews/wave1-report.md` summarizes them.
+
+## Task notes (from the queue)
+Edit content/, analysis/, charts/ (through scripts), config/ and reviews/. Do NOT edit app/ (task F-20261129-13 removes the app banner and the Methods block right after you, and another agent is editing app/ right now). Do not edit `data/clean/` (the blocs builder `scripts/t15_policy/build_blocs_facts.py` still writes "(pending clearance)" into data/clean/policy_case_facts.csv and policy_blocs.csv, but it cannot be rerun without poppler, which is Cayden's task F-20261125-10. Make sure no such data-file string reaches page text or chart text. If one does, filter or reword it in the section script and note it in the progress file). Keep page text plain. Run Python with `.venv/bin/python` (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables, $? or brace expansion). Put multi-step logic in a script under `reviews/fix/scratch/F-20261129-12/`. Do not stop any process you did not start. Do not commit or deploy, the orchestrator does that.
+
+**Keep a progress file at `reviews/fix/F-20261129-12.md`. If it already exists, resume from it.** In it, record for each source exactly what the site now uses instead (this is what the next task, F-20261129-13, reads to write the Methods page disclaimer, so be precise: for gravity, say whether language and colony dummies came from CEPII or from WDI metadata and her lecture; for each official text, whether the fact was swapped to BCEAO/WTO or cut). Log candidate AI-CHECKS in `reviews/ai-checks/F-20261129-12.md`.
+
+When finished, reply with: files changed, every sentence cut or reworded (before and after, short), check results (validator count, check_numbers, check_content, find_internal_ids, run_all byte-identical), and anything left open.
+```
+
+### 2026-12-08 14:46 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | F-20261207-6 Methods page plain words | session db435cbc-a984-4860-a56a-009d0d35567d
+
+```text
+You are running queue task **F-20261207-6** for the EC391 Senegal Country App (repo: /Users/caydenkhullar/Projects/ec391-senegal-app). Today is Tue Dec 8 2026, about 2:45pm ET.
+
+## Task
+**Title:** Methods page in plain words (decision 10).
+
+**Workflow reference:** `inbox/processed/decisions-2026-12-01.md` item 10, "plain words everywhere", recorded as `DECISIONS.md` DF10: no file paths or internal ids in chart notes, source names, labels, takeaways or page text, and none on the Methods page prose. See also D11 (no internal ids like G1.x, T1.x in chart text, plain words instead).
+
+**Done when:** The Methods page's prose (app/src/pages/MethodsPage.tsx and anything under app/src/pages/methods/) names no internal ids (G1.x, G3.x, D4, DF10, T2.x, F-..., E12, C1 and similar) and describes files in plain words, keeping repo links as link targets (the link text becomes plain words, the href can still point at the file). A data dictionary column that lists file names may stay, since naming the file is its job. `cd app && npm run build` passes, the render tests pass (`npm run test:render` in app/, it was 532/532 last round), and `.venv/bin/python scripts/validate_charts.py` passes.
+
+**Important scope limit:** the "Waiting for the professor" block and the pending-clearance banner stay as they are in this task. Task F-20261129-13 runs right after you and replaces them with a final "About our sources" disclaimer. Do not remove or rewrite that block or `app/src/components/PendingBanner.tsx` / `app/src/lib/pending.ts`. You may make that block's prose free of internal ids if it has any, but keep it present and keep its meaning. Keep your edits away from it where you can so the next task's diff is clean, and note in your progress file exactly where that block lives.
+
+## Rubric rows (RUBRIC-CHECKLIST.md)
+- G4: Submit the Markdown file alongside the website link (the Methods and Prompt Log pages link it).
+- G5: Label axes, units, footnotes, source on every figure/table.
+- G6: Analyze AI output critically, keep prompts in Markdown.
+- Read "Our extras" in RUBRIC-CHECKLIST.md for the Methods page row.
+
+## Decisions that apply
+DF10, D11 (plain words, no internal ids), G3.12 (the Methods host list mirrors SOURCES.md, see app/src/pages/methods/manifest.ts). Note: the orchestrator just renamed SOURCES.md's "Needs clearance" table to "Not cleared, fallbacks final" (DECISIONS.md C1 to C4). Do not change the host lists in manifest.ts in this task, F-20261129-13 handles the clearance wording.
+
+## Wave 1 source reports
+Not data work. `reviews/wave1-report.md` only if you need to describe a source in plain words.
+
+## Task notes (from the queue)
+Added Dec 7 from Cayden's 12 decisions. Edit only app/ and reviews/. Another agent is editing content/, analysis/ and charts/ at the same time, so do not touch those. Do not deploy: the queue redeploys after all fixes. Do not stop any process you did not start. Run Python with `.venv/bin/python` (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables, $? or brace expansion). Put multi-step logic in a script under `reviews/fix/scratch/F-20261207-6/`. Page and chart text: short plain sentences, no em dashes or semicolons, no internal ids (G1.x, D4, T2.x, F-..., E12) and no file paths in reader-facing text. Do not commit, the orchestrator does.
+
+**Keep a progress file at `reviews/fix/F-20261207-6.md`. If it already exists, resume from it.** Log candidate AI-CHECKS in `reviews/ai-checks/F-20261207-6.md` (for example, if a scanner missed something or a first draft was wrong).
+
+When finished, reply with: files changed, a short before/after list of reworded phrases, build and render test results, validator result, and where the pending block lives for the next task.
+```

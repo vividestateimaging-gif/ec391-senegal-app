@@ -1,12 +1,13 @@
 // The formulas on the Methods page, each in plain words first and then in
 // math. Every formula was read from the script named under it, not written
-// from memory. Site text rule: plain English, no em dashes, no semicolons.
+// from memory. Site text rule: plain English, no em dashes, no semicolons,
+// and no file paths in the text: each script is linked under a plain name.
 
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import { SECTION_PAGES } from '../../lib/pages'
-import { repoFile } from '../repo'
 import { Fn, Formula, Frac, Gap, M, O, Paren, Sum, T, V } from './math'
+import { RepoLink } from './RepoLink'
 
 /** Link to a section page by its key in lib/pages.ts ("s3", "s9"), named as in the menu unless children are given. */
 export function SectionLink({ k, children }: { k: string; children?: ReactNode }) {
@@ -15,27 +16,25 @@ export function SectionLink({ k, children }: { k: string; children?: ReactNode }
   return <Link to={page.path}>{children ?? page.navLabel}</Link>
 }
 
-/** A script path linked to the file in the repository. */
-export function Script({ path }: { path: string }) {
-  return (
-    <a href={repoFile(path)} target="_blank" rel="noopener noreferrer">
-      <code>{path}</code>
-    </a>
-  )
-}
-
 function Where({ children }: { children: ReactNode }) {
   return <p className="formula-key">{children}</p>
 }
 
-function Made({ k, scripts }: { k: string; scripts: string[] }) {
+/** A script that computes a measure: its path in the repository (the link target) and its plain name (the link text). */
+interface ScriptRef {
+  path: string
+  name: string
+}
+
+/** "Shown on the X page. Computed by our openness script." Each name links to the script in the repository. */
+function Made({ k, scripts }: { k: string; scripts: ScriptRef[] }) {
   return (
     <p className="formula-script">
-      Shown on the <SectionLink k={k} /> page. Computed by{' '}
+      Shown on the <SectionLink k={k} /> page. Computed by our{' '}
       {scripts.map((s, i) => (
-        <span key={s}>
+        <span key={s.path}>
           {i > 0 && (i === scripts.length - 1 ? ' and ' : ', ')}
-          <Script path={s} />
+          <RepoLink file={s.path}>{s.name}</RepoLink>
         </span>
       ))}
       .
@@ -83,7 +82,7 @@ export function Formulas() {
         </M>{' '}
         are country <M><T t="c" /></M>&apos;s exports and imports of goods and services in year <M><T t="t" /></M>.
       </Where>
-      <Made k="s3" scripts={['analysis/s3/openness.py']} />
+      <Made k="s3" scripts={[{ path: 'analysis/s3/openness.py', name: 'openness script' }]} />
 
       <h3 id="f-rca">Revealed comparative advantage (Balassa RCA)</h3>
       <p>
@@ -125,7 +124,7 @@ export function Formulas() {
         are HS 2002 chapters and our broad product groups. A second version leaves fuels (HS chapter 27) out of all
         four terms, to show how first oil in 2024 moves every other ratio through the denominator.
       </Where>
-      <Made k="s4" scripts={['analysis/s4/rca.py']} />
+      <Made k="s4" scripts={[{ path: 'analysis/s4/rca.py', name: 'RCA script' }]} />
 
       <h3 id="f-hhi">Partner concentration (Herfindahl-Hirschman index)</h3>
       <p>
@@ -169,7 +168,7 @@ export function Formulas() {
         </M>
         . Ranks put 1 for the most diversified economy, the one with the lowest HHI.
       </Where>
-      <Made k="s3" scripts={['analysis/s3/partners.py']} />
+      <Made k="s3" scripts={[{ path: 'analysis/s3/partners.py', name: 'trading partners script' }]} />
 
       <h3 id="f-gvc">Value chains: backward and forward participation</h3>
       <p>
@@ -245,7 +244,13 @@ export function Formulas() {
       <Where>
         The two families of measures use different formulas, so we compare values only within one family.
       </Where>
-      <Made k="s5" scripts={['analysis/s5/tiva.py', 'analysis/s5/sources.py']} />
+      <Made
+        k="s5"
+        scripts={[
+          { path: 'analysis/s5/tiva.py', name: 'TiVA script' },
+          { path: 'analysis/s5/sources.py', name: 'source comparison script' },
+        ]}
+      />
 
       <h3 id="f-gravity">The gravity equation</h3>
       <p>
@@ -447,7 +452,7 @@ export function Formulas() {
         These distances are our fallback until the professor clears the CEPII Gravity dataset, which would also add a
         shared-language dummy.
       </Where>
-      <Made k="s3" scripts={['analysis/gravity/gravity.py']} />
+      <Made k="s3" scripts={[{ path: 'analysis/gravity/gravity.py', name: 'gravity regression script' }]} />
 
       <h3 id="f-fdi">FDI relative to GDP</h3>
       <p>
@@ -505,7 +510,13 @@ export function Formulas() {
         The same rule applies to inflows, outflows, inward and outward stocks and announced greenfield projects. Where
         UNCTAD&apos;s own published share of GDP differs from ours, the chart footnote says so.
       </Where>
-      <Made k="s6" scripts={['analysis/s6/common.py', 'analysis/s6/inflows.py']} />
+      <Made
+        k="s6"
+        scripts={[
+          { path: 'analysis/s6/common.py', name: 'shared FDI code' },
+          { path: 'analysis/s6/inflows.py', name: 'FDI inflows script' },
+        ]}
+      />
     </div>
   )
 }

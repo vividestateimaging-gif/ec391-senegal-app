@@ -37,24 +37,27 @@ def ranks(d: dict) -> str:
             f"Africa")
 
 
-PEND = c.PENDING_TAG if c.G19_STATUS == "pending" else ""
 # Gate 2, D11: these lines feed the Methods page, so the official texts are named in plain words, never by their
 # decision id. Same list as common.py's G1.9 note and the app's Methods page.
 OFFICIAL_TEXTS = ("ECOWAS, the African Union and AfCFTA Secretariat, USTR and the Federal Register, and Senegal's "
                   "Journal officiel via FAOLEX")
-G19_STATE = {"pending": "pending the professor's approval of those texts as sources, so they are marked as pending "
-                        "clearance in the text and flagged in the chart files",
-             "cleared": "shown as normal facts because the professor cleared them",
-             "rejected": "left out, and only the approved fallbacks are shown"}[c.G19_STATUS]
-G19_HEAD = {"pending": "Pending clearance (official texts awaiting the professor's approval)",
-            "cleared": "Cleared (official texts the professor approved)",
-            "rejected": "Not cleared (official texts the professor did not approve)"}[c.G19_STATUS]
-G19_ANSWER = {"pending": "await the professor's approval as sources",
-              "cleared": "were approved by the professor as sources",
-              "rejected": "were not approved by the professor as sources"}[c.G19_STATUS]
-G19_LIST = {"pending": "Items now in the charts, marked as pending:",
-            "cleared": "Items shown as cleared facts:",
-            "rejected": "Items dropped from the charts:"}[c.G19_STATUS]
+# The official texts were never cleared, so the fallbacks are final (DECISIONS.md C3, 8 Dec 2026) and the build runs in
+# the final mode. The cleared wording is kept only for test_g19_modes.py. The fallbacks named here are the sources the
+# charts keep for the same points: the BCEAO chronology (exits), the WTO RTA database (AfCFTA), the WTO preference
+# database (AGOA) and the WTO review's Senegal annex (zone law).
+FALLBACKS = ("the BCEAO chronology for the ECOWAS exits, the WTO's agreements database for the AfCFTA, the WTO's "
+             f"preference database for AGOA and the {BS['W2']['year']} WTO review for the zone law")
+G19_STATE = {"final": "left out, because we did not get those texts cleared as sources. Where an approved source "
+                      "covers the same point, that source is used instead",
+             "cleared": "shown as normal facts because the professor cleared them"}[c.G19_STATUS]
+G19_HEAD = {"final": "Official texts we did not use (not cleared)",
+            "cleared": "Cleared (official texts the professor approved)"}[c.G19_STATUS]
+G19_INTRO = {"final": (f"We did not get the professor's clearance for official texts ({OFFICIAL_TEXTS}), so the site "
+                       "does not rely on them. Each fact below rested only on one of them and is left out of the "
+                       f"charts. Where an approved source covers the same point, it is shown instead: {FALLBACKS}. "
+                       "Items left out:"),
+             "cleared": (f"Official texts ({OFFICIAL_TEXTS}) were approved by the professor as sources for dates and "
+                         "legal status only. Items shown as cleared facts:")}[c.G19_STATUS]
 
 # The manifest's task column holds build-task labels that readers can't decode (Gate 2, D11), so the data-quality
 # note says what each one was (reviews/wave1/T1.5.md, and the raw rows' notes in data/MANIFEST.csv). A label not
@@ -236,11 +239,11 @@ dq = [
     f"{TPR_YEAR} rule and keep the older one in the chart note.",
 ]
 
-# ---------------------------------------------------------------- pending clearance (official texts)
+# ---------------------------------------------------------------- official texts (not cleared, left out)
 items = []
 for p in sorted(glob.glob(str(c.FACTS_DIR / "pending_*.json"))):
     items += json.loads(pathlib.Path(p).read_text(encoding="utf-8"))["items"]
-GROUPED = {"afcfta_stage_": "AfCFTA stage of each West African country (one column, marked in its header)",
+GROUPED = {"afcfta_stage_": "AfCFTA stage of each West African country (a column of the bloc table)",
            "ecowas_suspension_": None}
 groups: dict[tuple, dict] = {}
 for it in items:
@@ -256,10 +259,6 @@ for (ch, g), it in groups.items():
     if g in GROUPED and GROUPED[g]:
         text = f"{text}, {it['n']} cells"
     pend_lines.append(f"- {ch}: {text} (source: {it['source']}, {it['url']})")
-pend_head = (f"Official texts ({OFFICIAL_TEXTS}) {G19_ANSWER} for dates and legal status only. The switch is "
-             f"`G19_STATUS` in `analysis/s7/common.py`, now '{c.G19_STATUS}'. Set it to 'cleared' or 'rejected' and "
-             "run `.venv/bin/python analysis/s7/run_all.py`: 'cleared' removes the flags, 'rejected' drops these "
-             f"items and keeps only the approved fallbacks (WTO, BCEAO, UNCTAD). {G19_LIST}")
 
 # ---------------------------------------------------------------- class links
 links = json.loads((c.CONFIG / "class_links.json").read_text(encoding="utf-8"))
@@ -287,7 +286,7 @@ for label, ans, ch in rows:
     lines.append(f"| {label} | {ans} | {ch} |")
 lines += ["", "## Ranks in this section (1 = best as stated, always of N)", ""] + rank_lines
 lines += ["", "## Data-quality notes (for the Methods page and the AI checks)", ""] + dq
-lines += ["", f"## {G19_HEAD}", "", pend_head, ""] + (pend_lines or ["- none"])
+lines += ["", f"## {G19_HEAD}", "", G19_INTRO, ""] + (pend_lines or ["- none"])
 lines += ["", "## Class links (for the From class boxes, from config/class_links.json)", ""] + cl
 text = "\n".join(lines) + "\n"
 for ln in lines:
@@ -297,4 +296,5 @@ for ln in lines:
 for i, ln in enumerate(text.splitlines(), 1):  # every line as written, the pending list and class links too (D11)
     c.check_internal_ids_line(ln, f"takeaways.md line {i}")
 OUT.write_text(text, encoding="utf-8")
-print("wrote", OUT.relative_to(c.ROOT), len(text), "characters,", len(pend_lines), "pending items")
+print("wrote", OUT.relative_to(c.ROOT), len(text), "characters,", len(pend_lines), "official-text items",
+      "left out" if c.G19_STATUS == "final" else "shown")

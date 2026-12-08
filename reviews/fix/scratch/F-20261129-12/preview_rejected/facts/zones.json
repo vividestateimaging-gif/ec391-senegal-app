@@ -1,0 +1,89 @@
+{
+ "sez": {
+  "zones_decade": "1970",
+  "efe_year": "1995",
+  "efe_expired": "December 2016",
+  "zesi_year": "2007",
+  "law": "2017-06",
+  "law_month": "January 2017",
+  "law_date_official": "6 January 2017",
+  "sectors": "agribusiness, information technology, tourism, medical services and manufacturing",
+  "incentive_years": "25",
+  "cit": "15",
+  "diass": {
+   "month": "May 2017",
+   "invest": "100",
+   "jobs": "150",
+   "export": "60"
+  },
+  "domestic_tax": "3",
+  "efe_reexport": 80,
+  "efe_reexport_para": "3.4",
+  "exemptions": {
+   "first_year": 2009,
+   "last_year": 2013,
+   "last_total": 64.0,
+   "last_pct_revenue": 4.8,
+   "last_mining": 41.0,
+   "mining_share_last": 64.0625,
+   "peak_year": 2012,
+   "peak_total": 122.1
+  },
+  "exemptions_para": "3.44",
+  "exemptions_table": "Table 3.3",
+  "zone_numbers_scanned": 95,
+  "zone_linked_numbers": 2,
+  "code_2025": "2025",
+  "apix_days": {
+   "code_days": "10",
+   "efe_days": "21"
+  },
+  "fdi_sector_year": 2024,
+  "fdi_measure": "FDI debt inflows (intercompany loans), shares of their total",
+  "fdi_total_xof_bn": 1694.6,
+  "fdi_resource_share": 41.5673,
+  "fdi_industry_share": 13.1063,
+  "fdi_non_target": [
+   "Hydrocarbons",
+   "Mining",
+   "Construction",
+   "Energy"
+  ],
+  "fdi_non_target_share": 58.3973,
+  "fdi_target_sectors": {
+   "Telecommunications services": "information technology",
+   "Industry": "manufacturing",
+   "Services": "services (the law's own list)"
+  },
+  "fdi_unsettled_sectors": [
+   "Fishing"
+  ],
+  "fdi_shares": {
+   "Hydrocarbons": 23.9762,
+   "Telecommunications services": 20.9371,
+   "Mining": 17.5912,
+   "Industry": 13.1063,
+   "Construction": 9.4123,
+   "Energy": 7.4177,
+   "Fishing": 5.5706,
+   "Services": 1.9887
+  }
+ },
+ "restrictions": {
+  "n_rows": 13,
+  "groundnut_since": "January 2017",
+  "groundnut_seed": "Q4 2024",
+  "scrap_since": "May 2013",
+  "poultry_since": "2005",
+  "isds_year": "2025",
+  "phosphate": {
+   "code": "2016",
+   "raw": "5",
+   "acid": "1.5",
+   "ref_year": "2024"
+  },
+  "mali_nonag_musd": 1315.0,
+  "mali_year": 2023,
+  "ustr_month": "April 2026"
+ }
+}

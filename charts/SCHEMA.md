@@ -24,7 +24,9 @@ One JSON file per chart or table in `charts/`, named `<section>-<short-name>.jso
 ## Optional fields
 `subtitle`, `peer_switcher` (true if the app should show the country dropdown), `year_slider` (true for the slider), `rank` (`{"global": 34, "global_n": 139, "regional": 5, "regional_n": 41, "year": 2023, "index": "LPI"}`).
 
-Also optional (the app reads these): `data.zmid` (center a heatmap color scale, e.g. 1 for RCA), `x_scale` / `y_scale` set to `"log"` (e.g. the gravity scatter), `mock: true` (test files only, never in `charts/`), and `pending_clearance` (list of `DECISIONS.md` ids, e.g. `["G1.8"]`, when a chart rests on a source Ramondo hasn't cleared yet).
+Also optional (the app reads these): `data.zmid` (center a heatmap color scale, e.g. 1 for RCA), `x_scale` / `y_scale` set to `"log"` (e.g. the gravity scatter) and `mock: true` (test files only, never in `charts/`).
+
+Retired: the pending-clearance field (a list of `DECISIONS.md` ids for a chart that rested on a source Ramondo had not cleared). The fallbacks became final on Tue Dec 8 2026 (`DECISIONS.md` C1 to C3), so no chart carries it and no chart may add it.
 
 Conventions: every country series carries its `iso3`, so the peer switcher works. Ranks use 1 as best and always say "of N". Writers place a chart inside page text with a line `[[chart:<id>]]`.
 

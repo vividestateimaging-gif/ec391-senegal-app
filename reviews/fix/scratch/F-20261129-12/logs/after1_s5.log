@@ -1,0 +1,35 @@
+--- tiva.py
+max |fva/gross_exports - backward_share| across TiVA rows: 0.0035 points
+max |dva + fva - gross_exports|: 11.2190 USD million
+wrote charts/s5-participation-sen-civ.json
+wrote charts/s5-value-added-vs-gross.json
+wrote charts/s5-foreign-content-share.json
+wrote charts/s5-ssa-participation.json
+wrote charts/s5-rank-table.json
+wrote analysis/s5/results/tiva.json
+--- sectors.py
+TiVA base industries in 2022: 49, shares sum to 100.000%
+TiVA base exports sum 6593.35 vs total 6593.35 USD million
+BACI 2022: iron and steel (HS 72-73) 204.0 of 7001.0 USD million goods exports = 2.91%
+TiVA 2022: basic iron and steel 184.5 USD million = 2.80% of all exports, 4.07% of goods industries
+wrote charts/s5-sectors-table.json
+wrote charts/s5-sectors-foreign-content.json
+WB sectors 2022: 50, export shares sum 100.00%, gvc sum 2320.8 vs country 2320.8
+wrote charts/s5-forwardness-sectors.json
+wrote charts/s5-wb-sectors-table.json
+forward by foreign industry 2022: base sum 18.530 vs total 18.530
+wrote charts/s5-forward-foreign-industries.json
+wrote analysis/s5/results/sectors.json
+--- sources.py
+wrote charts/s5-forwardness-country.json
+wrote charts/s5-sources-disagree.json
+wrote charts/s5-eora-peers.json
+wrote charts/s5-eora-peers-split.json
+wrote charts/s5-export-coverage.json
+wrote charts/s5-eora-gap-check.json
+wrote analysis/s5/results/sources.json
+--- write_text.py
+wrote /Users/caydenkhullar/Projects/ec391-senegal-app/analysis/s5/takeaways.md
+--- verify_outputs.py
+checked 16 s5 chart files
+all section 5 checks pass
