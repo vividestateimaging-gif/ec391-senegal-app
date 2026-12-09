@@ -19,7 +19,12 @@
 //    its chart and the titles must be the chart files' own words (F-20261125-19).
 //    The fallbacks are final (F-20261129-13): no page shows a pending-clearance
 //    banner, badge or wording, even beside the two fixtures that keep the
-//    retired field, and Methods shows the "About our sources" note.
+//    retired field, and Methods shows the "About our sources" note. Three
+//    section 7 facts come from official texts outside the approved list
+//    (F-20261208-1 and F-20261208-2): the trade policy page shows each with
+//    its label, the Methods note says so, its data dictionary marks those
+//    publishers from what the chart files cite, and the app's host lists
+//    match the chart validator's.
 // 3. Saves screenshots in test-output/ and restores the normal public/data.
 //
 // Needs Chrome or Chromium. Set CHROME_PATH if it is not found.
@@ -563,6 +568,78 @@ async function intercepted(browser) {
     await shot(page,{ path: path.join(SHOTS, 'desktop-methods-manifest.png'), fullPage: true })
     check('methods: no console errors', errors.length === 0, errors.join(' || '))
     await context.close()
+  }
+
+  // Methods: a publisher we did not get cleared reads "used only for labeled facts" only when index.json
+  // "official_texts" lists one of its files on an official-text host (DECISIONS.md R3), and GovInfo's public laws
+  // and Federal Register notices go to different publishers. Without the list, none reads as used.
+  {
+    const AU = 'https://au.int/sites/default/files/treaties/status-list.pdf'
+    const PLAW = 'https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf'
+    const ECOWAS = 'https://www.ecowas.int/press-statement/'
+    const csv = [
+      'file,source,url,retrieved,rows,notes',
+      `raw/au.pdf,African Union,${AU},2026-11-07,,`,
+      'raw/tracker.html,AfCFTA Secretariat,https://au-afcfta.org/tracker/,2026-11-07,,',
+      `raw/plaw.pdf,US Congress via GovInfo,${PLAW},2026-12-08,,`,
+      'raw/bill.html,US Congress,https://www.congress.gov/bill/119th-congress/house-bill/1,2026-12-08,,',
+      'raw/fr.pdf,Federal Register via GovInfo,https://www.govinfo.gov/content/pkg/FR-2026-05-22/pdf/2026-10398.pdf,2026-11-07,,',
+      'raw/ustr.html,USTR,https://ustr.gov/agoa,2026-11-07,,',
+      `raw/ecowas.html,ECOWAS,${ECOWAS},2026-11-07,,`,
+      'raw/law.pdf,FAOLEX,https://faolex.fao.org/docs/pdf/sen165641.pdf,2026-11-07,,',
+      'raw/wdi.csv,World Bank,https://api.worldbank.org/v2/country/SEN,2026-11-07,10,',
+      'clean/x.csv,analysis/s7/x.py,analysis/s7/x.py,2026-11-07,5,',
+    ].join('\n')
+    const USED = 'Not cleared, used only for labeled facts'
+    const UNUSED = 'Not cleared, not used'
+    const cases = [
+      {
+        name: 'with the African Union list and the public law cited (and an ECOWAS address, which no chart may cite)',
+        texts: [AU, PLAW, ECOWAS],
+        want: [
+          ['World Bank', 'Approved'],
+          ['African Union and AfCFTA Secretariat', USED],
+          ['US Congress', USED],
+          ['ECOWAS Commission', UNUSED],
+          ["FAOLEX (Senegal's Journal officiel)", UNUSED],
+          ['US Trade Representative and Federal Register', UNUSED],
+          ['Made by our code', null],
+        ],
+      },
+      {
+        name: 'without the list in index.json',
+        texts: null,
+        want: [
+          ['World Bank', 'Approved'],
+          ['African Union and AfCFTA Secretariat', UNUSED],
+          ['ECOWAS Commission', UNUSED],
+          ["FAOLEX (Senegal's Journal officiel)", UNUSED],
+          ['US Congress', UNUSED],
+          ['US Trade Representative and Federal Register', UNUSED],
+          ['Made by our code', null],
+        ],
+      },
+    ]
+    for (const c of cases) {
+      const { context, page, errors } = await openPage(browser)
+      await withIndex(page, (j) => {
+        j.docs.manifest = 'docs/MANIFEST.csv'
+        if (c.texts) j.official_texts = c.texts
+        else delete j.official_texts
+      })
+      await page.route('**/data/docs/MANIFEST.csv', (route) => route.fulfill({ status: 200, contentType: 'text/csv', body: csv }))
+      await page.goto(`${BASE}/methods`)
+      await page.waitForSelector('.manifest-group')
+      const groups = await page.evaluate(() =>
+        [...document.querySelectorAll('.manifest-group')].map((g) => [
+          g.querySelector('.manifest-source')?.textContent ?? null,
+          g.querySelector('.status-badge')?.textContent ?? null,
+        ]),
+      )
+      check(`methods: official-text publishers ${c.name}`, JSON.stringify(groups) === JSON.stringify(c.want), JSON.stringify(groups))
+      check(`methods: official-text publishers ${c.name}: no console errors`, errors.length === 0, errors.join(' || '))
+      await context.close()
+    }
   }
 
   // index.json missing: the site says so instead of showing a blank page.
@@ -2004,33 +2081,96 @@ async function realHome(browser) {
 }
 
 /**
- * Methods on the real site (F-20261129-13, DECISIONS.md C4). The "About our
- * sources" note in Data sources replaces the old "Waiting for the professor"
- * block: it lists the six items we did not get cleared, each with what the
- * site uses instead (reviews/fix/F-20261129-12.md), and the data dictionary
- * marks the publishers we did not get cleared "Not cleared, not used".
+ * Methods on the real site (F-20261129-13 and F-20261208-2, DECISIONS.md C4
+ * and R1 to R3). The "About our sources" note in Data sources opens with the
+ * three section 7 facts taken from official texts outside the approved list
+ * (R3), then lists the six items we did not get cleared, each with what the
+ * site does instead (reviews/fix/F-20261129-12.md and F-20261208-1.md). The
+ * data dictionary marks a publisher we did not get cleared "used only for
+ * labeled facts" when a chart file cites one of its files as outside the
+ * approved list (worked out here from the chart files), and "not used"
+ * otherwise. The app's host lists match the chart validator's.
  */
+const OFFICIAL_LABEL = "(official text, outside the course's approved source list)"
+/** R3's sentences, word for word where the decision fixes the words. They open the note. */
+const ABOUT_R3 = [
+  'Three facts in section 7 are dates and legal terms taken from official texts that are not on the approved list',
+  "Senegal's AfCFTA status, AGOA's end date and the zone tax",
+  `Each is labeled “${OFFICIAL_LABEL}” wherever it appears`,
+  'no number or chart value depends on them',
+]
 const ABOUT_ITEMS = [
-  // Words each item must hold, in order: what was not cleared, then what the site uses instead.
+  // Words each item must hold, in order: what was not cleared, then what the site does instead.
   ['poverty line', '$3.00', '$2.15'],
   ['CEPII Gravity dataset', 'World Bank coordinates', 'two World Bank reports', 'no French-language dummy'],
   ['ECOWAS Commission', 'BCEAO'],
-  ['AfCFTA Secretariat', "WTO's agreements database"],
-  ['Federal Register', "WTO's preference database"],
-  ['FAOLEX', "WTO's 2017 trade policy review"],
+  // The IMF paper did not cover Senegal's AfCFTA status (F-20261208-1), so it rests on two official texts.
+  ['AfCFTA Secretariat', "WTO's agreements database", "IMF's 2025 paper", "African Union's status list", "Secretariat's September 2026 tracker", 'labeled'],
+  ['Federal Register', "WTO's preference database", 'cites no text from either', 'Public Law 119-103', 'US Congress', 'labeled'],
+  ['FAOLEX', "WTO's 2017 trade policy review", 'zone tax', 'Law 2017-07', 'labeled'],
 ]
-const ABOUT_CHARTS = ['s2-poverty-300', 's2-poverty-215', 'gravity-coefficients', 's7-agreements', 's7-sez-regime']
-const NOT_CLEARED_GROUPS = [
-  'ECOWAS Commission',
-  'African Union and AfCFTA Secretariat',
-  'US Trade Representative and Federal Register',
-  "FAOLEX (Senegal's Journal officiel)",
-]
+const ABOUT_CHARTS = ['s2-poverty-300', 's2-poverty-215', 'gravity-coefficients', 's7-agreements', 's7-integration-stages', 's7-bloc-members', 's7-sez-regime']
+/** What the note said before the restore, now untrue. */
+const ABOUT_STALE = /does not rely on any of those five sources|does not say whether Senegal already trades|Nothing on the site comes from them/i
+/** The note names the restored facts but never gives their values, so no sentence there needs the label. */
+const FACT_VALUE = /\b\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4}\b|\d%/
+const USED_BADGE = 'Not cleared, used only for labeled facts'
+const UNUSED_BADGE = 'Not cleared, not used'
+/** Publishers of the official texts behind the labeled facts (sorted), then those the site does not cite (SOURCES.md). */
+const OFFICIAL_TEXT_GROUPS = ['African Union and AfCFTA Secretariat', "FAOLEX (Senegal's Journal officiel)", 'US Congress']
+const NOT_CLEARED_GROUPS = ['ECOWAS Commission', 'US Trade Representative and Federal Register']
+
+/** A list of quoted hosts in a source file ("NAME = [...]"), comments dropped, sorted. Null if not found. */
+function hostListIn(src, name, comment, quote) {
+  const m = new RegExp(`^(?:const )?${name} = \\[([\\s\\S]*?)\\]`, 'm').exec(src)
+  if (!m) return null
+  const body = m[1]
+    .split('\n')
+    .map((l) => l.replace(comment, ''))
+    .join('\n')
+  return [...body.matchAll(new RegExp(`${quote}([^${quote}\\n]+)${quote}`, 'g'))].map((x) => x[1]).sort()
+}
+
+/** The app's host lists (src/pages/methods/manifest.ts) mirror scripts/validate_charts.py and SOURCES.md (G3.12, R3). */
+function hostListChecks() {
+  const py = fs.readFileSync(path.join(ROOT, 'scripts', 'validate_charts.py'), 'utf8')
+  const ts = fs.readFileSync(path.join(APP, 'src', 'pages', 'methods', 'manifest.ts'), 'utf8')
+  const sources = fs.readFileSync(path.join(ROOT, 'SOURCES.md'), 'utf8')
+  const v = { approved: hostListIn(py, 'APPROVED_DOMAINS', /#.*$/, '"'), official: hostListIn(py, 'OFFICIAL_TEXT_DOMAINS', /#.*$/, '"') }
+  const a = {
+    approved: hostListIn(ts, 'APPROVED', /\/\/.*$/, "'"),
+    official: hostListIn(ts, 'OFFICIAL_TEXT', /\/\/.*$/, "'"),
+    notCleared: hostListIn(ts, 'NOT_CLEARED', /\/\/.*$/, "'"),
+  }
+  const same = (x, y) => !!x?.length && JSON.stringify(x) === JSON.stringify(y)
+  check(
+    `methods: the app's approved hosts are exactly the validator's APPROVED_DOMAINS (${v.approved?.length ?? 0})`,
+    same(a.approved, v.approved),
+    `app: ${a.approved} | validator: ${v.approved}`,
+  )
+  check(
+    `methods: the app's official-text hosts are exactly the validator's OFFICIAL_TEXT_DOMAINS, congress.gov included (${v.official?.length ?? 0})`,
+    same(a.official, v.official) && a.official.includes('congress.gov'),
+    `app: ${a.official} | validator: ${v.official}`,
+  )
+  const both = [...(v.approved ?? []), ...(v.official ?? [])]
+  const allowed = (a.notCleared ?? []).filter((h) => both.includes(h))
+  check(
+    'methods: the hosts the app marks "Not cleared, not used" are on neither validator list, so no chart can cite them',
+    !!a.notCleared?.length && allowed.length === 0,
+    `${a.notCleared} | on a validator list: ${allowed.join(', ')}`,
+  )
+  const unnamed = [...(a.official ?? []), ...(a.notCleared ?? [])].filter((h) => !sources.includes(h))
+  check('methods: SOURCES.md names every official-text and not-cleared host of the app', unnamed.length === 0, unnamed.join(', '))
+}
 
 async function realMethods(browser) {
-  for (const mobile of [false, true]) {
-    const { context, page, errors } = await openPage(browser, { mobile })
-    const label = mobile ? 'phone /methods' : '/methods'
+  hostListChecks()
+  // Every web address a chart cites on a source marked outside the approved list, read from the chart files (once each).
+  const marked = [...new Set(readCharts().flatMap((c) => (c.sources ?? []).filter((s) => s?.outside_approved_list === true).map((s) => s.url)))]
+  for (const view of [{ mobile: false }, { mobile: true }, { mobile: true, width: 320 }]) {
+    const { context, page, errors } = await openPage(browser, view)
+    const label = view.width ? `phone ${view.width}px /methods` : view.mobile ? 'phone /methods' : '/methods'
     await page.goto(`${BASE}/methods`)
     await page.waitForSelector('.manifest-group')
     const got = await page.evaluate((pendingUi) => {
@@ -2040,21 +2180,30 @@ async function realMethods(browser) {
       const parts = []
       for (let el = about?.nextElementSibling; el && !/^H[1-6]$/.test(el.tagName); el = el.nextElementSibling) parts.push(el)
       const list = parts.find((el) => el.tagName === 'UL')
+      const dict = document.getElementById('data-dictionary')
       return {
         heading: txt(about),
         tag: about?.tagName ?? null,
         inSources: !!about?.closest('#sources'),
+        opening: txt(parts[0]),
         items: list ? [...list.children].map(txt) : [],
         noteText: parts.map(txt).join(' '),
         chartLinks: parts.flatMap((el) => [...el.querySelectorAll('a.chart-ref')].map((a) => a.textContent)),
+        dictText: txt(dict?.nextElementSibling),
         oldBlock: !!document.getElementById('pending'),
         pendingUi: document.querySelectorAll(pendingUi).length,
         mainText: document.getElementById('main')?.textContent ?? '',
         groups: [...document.querySelectorAll('.manifest-group')].map((g) => ({
           name: txt(g.querySelector('.manifest-source')),
           badge: txt(g.querySelector('.status-badge')),
+          used: !!g.querySelector('.status-badge.status-official-text'),
           notCleared: !!g.querySelector('.status-badge.status-not-cleared'),
+          links: [...g.querySelectorAll('a[href]')].map((a) => a.getAttribute('href')),
         })),
+        // A badge sits inside its group's line (the longest wraps on a small phone instead of running off).
+        badgesOut: [...document.querySelectorAll('.manifest-group .status-badge')]
+          .filter((b) => b.getBoundingClientRect().right > b.closest('.manifest-group').getBoundingClientRect().right + 1)
+          .map((b) => b.textContent),
         aboutLinks: document.querySelectorAll('#main a[href="#about-our-sources"]').length,
         anchorsResolve: [...document.querySelectorAll('#main a[href^="#"]')].every((a) => !!document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)))),
         overflow: document.documentElement.scrollWidth - window.innerWidth,
@@ -2066,11 +2215,17 @@ async function realMethods(browser) {
       !got.oldBlock && got.pendingUi === 0 && !pendingWordsIn(got.mainText),
       `old block: ${got.oldBlock}, ${got.pendingUi} pending elements, words: ${pendingWordsIn(got.mainText)}`,
     )
-    if (mobile) {
-      check(`${label}: no sideways scrolling`, got.overflow <= 1, got.overflow)
+    if (view.mobile) {
+      check(`${label}: no sideways scrolling, and every source badge fits its line`, got.overflow <= 1 && got.badgesOut.length === 0, `${got.overflow} px, badges out: ${got.badgesOut.join(' | ')}`)
     } else {
+      const r3Missing = ABOUT_R3.filter((w) => !got.opening.includes(w))
+      check(
+        `${label}: the note opens by saying three section 7 facts come from official texts, labeled, with no number or chart value depending on them`,
+        r3Missing.length === 0,
+        `missing: ${r3Missing.join(' | ')}. Opening: ${got.opening}`,
+      )
       const missing = ABOUT_ITEMS.map((words, i) => words.filter((w) => !(got.items[i] ?? '').includes(w))).map((m, i) => (m.length ? `item ${i + 1}: ${m.join(', ')}` : null)).filter(Boolean)
-      check(`${label}: the note lists the six items we did not get cleared, each with what the site uses instead`, got.items.length === 6 && missing.length === 0, `${got.items.length} items. Missing: ${missing.join(' | ')}`)
+      check(`${label}: the note lists the six items we did not get cleared, each with what the site does instead`, got.items.length === 6 && missing.length === 0, `${got.items.length} items. Missing: ${missing.join(' | ')}`)
       const unlinked = ABOUT_CHARTS.filter((id) => !got.chartLinks.includes(id))
       check(`${label}: the note's chart ids link to their charts (${ABOUT_CHARTS.length})`, unlinked.length === 0, unlinked.join(', '))
       check(
@@ -2078,20 +2233,151 @@ async function realMethods(browser) {
         got.noteText.length > 0 && !/[—;]/.test(got.noteText) && !INTERNAL_ID.test(got.noteText),
         got.noteText.match(/.{20}[—;].{20}/)?.[0] ?? (got.noteText.match(INTERNAL_ID) ?? []).join(', '),
       )
-      const marked = got.groups.filter((g) => g.notCleared)
-      const wrong = NOT_CLEARED_GROUPS.filter((n) => !marked.some((g) => g.name === n && g.badge === 'Not cleared, not used'))
       check(
-        `${label}: the data dictionary marks the ${NOT_CLEARED_GROUPS.length} publishers we did not get cleared "Not cleared, not used", and no group waits for clearance`,
-        wrong.length === 0 && marked.length === NOT_CLEARED_GROUPS.length && !got.groups.some((g) => /waiting|clearance|pending/i.test(g.badge)),
-        `not marked: ${wrong.join(', ')}. Marked: ${marked.map((g) => g.name).join(', ')}`,
+        `${label}: the note keeps none of the sentences the restore made untrue, and gives no restored date or rate (those carry the label on the trade policy page)`,
+        !ABOUT_STALE.test(got.mainText.replace(/\s+/g, ' ')) && !FACT_VALUE.test(got.noteText),
+        got.mainText.replace(/\s+/g, ' ').match(ABOUT_STALE)?.[0] ?? got.noteText.match(FACT_VALUE)?.[0],
       )
-      check(`${label}: every same-page link has a target, and the gravity choice links to About our sources`, got.anchorsResolve && got.aboutLinks >= 1, `${got.anchorsResolve} ${got.aboutLinks}`)
+      const used = got.groups.filter((g) => g.used)
+      const unused = got.groups.filter((g) => g.notCleared)
+      check(
+        `${label}: the data dictionary marks the publishers behind the labeled facts "${USED_BADGE}" (${OFFICIAL_TEXT_GROUPS.length})`,
+        JSON.stringify(used.map((g) => g.name)) === JSON.stringify(OFFICIAL_TEXT_GROUPS) && used.every((g) => g.badge === USED_BADGE),
+        used.map((g) => `${g.name}: ${g.badge}`).join(' | '),
+      )
+      check(
+        `${label}: the data dictionary marks the other publishers we did not get cleared "${UNUSED_BADGE}" (${NOT_CLEARED_GROUPS.length}), and no group waits for clearance`,
+        JSON.stringify(unused.map((g) => g.name)) === JSON.stringify(NOT_CLEARED_GROUPS) &&
+          unused.every((g) => g.badge === UNUSED_BADGE) &&
+          !got.groups.some((g) => /waiting|clearance|pending/i.test(g.badge)),
+        unused.map((g) => `${g.name}: ${g.badge}`).join(' | '),
+      )
+      const notListed = marked.filter((u) => !used.some((g) => g.links.includes(u)))
+      const citedButUnused = unused.flatMap((g) => g.links.filter((u) => marked.includes(u)).map((u) => `${g.name}: ${u}`))
+      check(
+        `${label}: every official text a chart cites (${marked.length}) is listed under a publisher marked as used, and none under one marked "not used"`,
+        marked.length > 0 && notListed.length === 0 && citedButUnused.length === 0,
+        `not listed: ${notListed.join(', ')}. Under "not used": ${citedButUnused.join(', ')}`,
+      )
+      const groupOf = (re) => got.groups.filter((g) => g.links.some((u) => re.test(u))).map((g) => g.name)
+      const laws = groupOf(/govinfo\.gov\/content\/pkg\/PLAW-/)
+      const notices = groupOf(/govinfo\.gov\/content\/pkg\/FR-/)
+      check(
+        `${label}: GovInfo files go to their real publishers: the public law to US Congress, the Federal Register notices to the US Trade Representative and Federal Register`,
+        JSON.stringify(laws) === JSON.stringify(['US Congress']) && JSON.stringify(notices) === JSON.stringify(['US Trade Representative and Federal Register']),
+        `public law: ${laws.join(', ')}. Notices: ${notices.join(', ')}`,
+      )
+      check(
+        `${label}: the data dictionary text names both badges`,
+        got.dictText.includes(`“${USED_BADGE}”`) && got.dictText.includes(`“${UNUSED_BADGE}”`),
+        got.dictText,
+      )
+      check(
+        `${label}: every same-page link has a target, and the gravity choice and the validator step link to About our sources`,
+        got.anchorsResolve && got.aboutLinks >= 2,
+        `${got.anchorsResolve} ${got.aboutLinks}`,
+      )
       await page.locator('#about-our-sources').scrollIntoViewIfNeeded()
       await shot(page, { path: path.join(SHOTS, 'desktop-real-methods-about-sources.png') })
     }
     check(`${label}: no console errors`, errors.length === 0, errors.join(' || '))
     await context.close()
   }
+}
+
+/** Sentences of page text, as the reader sees them, that end with the official-text label (one list item at a time). */
+function labeledSentences(md) {
+  const plain = md
+    .replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/[*_`]+/g, '')
+    .replace(/,\s*config\/class_links\.json/g, '')
+  const items = []
+  for (const block of plain.split(/\n[ \t]*\n/)) {
+    for (const line of block.split('\n')) {
+      const marker = /^[ \t]*(?:[-*+]|\d+\.)[ \t]+/
+      if (marker.test(line) || !items.length) items.push(line.replace(marker, ''))
+      else items[items.length - 1] += ` ${line}`
+    }
+    items.push('')
+  }
+  const out = []
+  for (const item of items.map((s) => s.replace(/\s+/g, ' ').trim()).filter(Boolean)) {
+    for (let at = item.indexOf(OFFICIAL_LABEL); at >= 0; at = item.indexOf(OFFICIAL_LABEL, at + 1)) {
+      const start = item.lastIndexOf('. ', at)
+      out.push(item.slice(start < 0 ? 0 : start + 2, at + OFFICIAL_LABEL.length))
+    }
+  }
+  return out
+}
+
+/** Every string of a chart file outside its sources and note that carries the official-text label. */
+function labeledStrings(obj, key = '') {
+  if (key === 'sources' || key === 'note') return []
+  if (typeof obj === 'string') return obj.includes(OFFICIAL_LABEL) ? [obj] : []
+  if (Array.isArray(obj)) return obj.flatMap((v) => labeledStrings(v))
+  if (obj && typeof obj === 'object') return Object.entries(obj).flatMap(([k, v]) => labeledStrings(v, k))
+  return []
+}
+
+/**
+ * Section 7's restored facts on the real page (F-20261208-1 and F-20261208-2,
+ * DECISIONS.md R1 to R3), read from the repo: every sentence of the page text
+ * that ends with the official-text label shows on /trade-policy word for word,
+ * the page text shows the label as often as content/s7.md has it, and each
+ * chart with a source marked "outside_approved_list" shows the label in its
+ * note and after every restored fact in its table and takeaway, with the
+ * official texts linked among its sources. No other chart shows the label.
+ */
+async function realOfficialLabels(browser) {
+  const text = readText('s7')
+  const sentences = labeledSentences(text)
+  const inText = text.split(OFFICIAL_LABEL).length - 1
+  const charts = readCharts().filter((c) => (c.sources ?? []).some((s) => s?.outside_approved_list === true))
+  const { context, page, errors } = await openPage(browser)
+  await page.goto(`${BASE}/trade-policy`)
+  await waitAllCharts(page)
+  await openFolds(page)
+  const got = await page.evaluate((lbl) => {
+    const flatText = (e) => (e?.textContent ?? '').replace(/\s+/g, ' ')
+    // Page text only: each outermost text block, without any chart drawn inside it.
+    const proseText = (e) => {
+      let t = e.textContent ?? ''
+      for (const f of e.querySelectorAll('figure.chart')) t = t.replace(f.textContent ?? '', ' ')
+      return t.replace(/\s+/g, ' ')
+    }
+    const prose = [...document.querySelectorAll('#main .prose')].filter((e) => !e.parentElement?.closest('.prose'))
+    return {
+      prose: prose.map(proseText).join(' '),
+      figures: [...document.querySelectorAll('figure.chart')].map((f) => ({ id: f.id.replace(/^chart-/, ''), text: flatText(f), labeled: flatText(f).includes(lbl) })),
+    }
+  }, OFFICIAL_LABEL)
+  const missing = sentences.filter((s) => !got.prose.includes(s))
+  check(
+    `/trade-policy: every sentence of the page text that ends with the official-text label shows with it (${sentences.length})`,
+    sentences.length > 0 && missing.length === 0,
+    missing.join(' | '),
+  )
+  const onPage = got.prose.split(OFFICIAL_LABEL).length - 1
+  check(`/trade-policy: the page text shows the label as often as the text file has it (${inText})`, inText > 0 && onPage === inText, `${onPage} on the page`)
+  for (const c of charts) {
+    const i = await inspect(page, c.id)
+    const fig = got.figures.find((f) => f.id === c.id)
+    const note = i?.noteFull ?? i?.noteLead ?? ''
+    const facts = labeledStrings(c)
+    const notShown = facts.filter((s) => !(fig?.text ?? '').includes(s.replace(/\s+/g, ' ')))
+    const official = c.sources.filter((s) => s?.outside_approved_list === true).map((s) => s.url)
+    const unlinked = official.filter((u) => !(i?.sourceLinks ?? []).includes(u))
+    check(
+      `/trade-policy ${c.id}: the note carries the label, each restored fact shows with it (${facts.length}), and the official texts are linked as sources (${official.length})`,
+      i?.state === 'ready' && note.includes(OFFICIAL_LABEL) && facts.length > 0 && notShown.length === 0 && unlinked.length === 0,
+      `state ${i?.state}, label in note: ${note.includes(OFFICIAL_LABEL)}, not shown: ${notShown.join(' | ')}, not linked: ${unlinked.join(', ')}`,
+    )
+  }
+  const stray = got.figures.filter((f) => f.labeled && !charts.some((c) => c.id === f.id)).map((f) => f.id)
+  check(`/trade-policy: only the charts with a source marked outside the approved list (${charts.length}) show the label`, charts.length > 0 && stray.length === 0, stray.join(', '))
+  await shot(page, { path: path.join(SHOTS, 'desktop-real-trade-policy-labels.png') })
+  check('/trade-policy labels: no console errors', errors.length === 0, errors.join(' || '))
+  await context.close()
 }
 
 /** Section cards on home: one per page in lib/pages.ts SECTION_PAGES (sections 1 to 7 and the case study). */
@@ -2313,6 +2599,7 @@ async function main() {
     await realPages(browser)
     await realHome(browser)
     await realMethods(browser)
+    await realOfficialLabels(browser)
     await realAnswers(browser)
     await realControls(browser)
     await radarFit(browser)

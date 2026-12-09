@@ -5,11 +5,15 @@ policy_case_facts.csv (bloc facts with verbatim quotes), policy_bits.csv (UNCTAD
 dates), policy_tariffs.csv (who applies the common tariff), config/peers.json, analysis/s7/facts/brief.json,
 analysis/s7/facts/tpr.json (the WAEMU origin rule, read from the saved WTO PDFs by tpr_facts.py),
 analysis/s7/facts/chrono.json (WAEMU's customs union row of the saved BCEAO chronology, read by chrono_facts.py).
+analysis/s7/facts/official.json (the restored official-text facts, checked in their saved files by official_facts.py).
 Charts: s7-agreements, s7-integration-stages, s7-bloc-members. Facts: analysis/s7/facts/agreements.json
-Official-text facts (AU, AfCFTA Secretariat, ECOWAS, USTR) go through c.official() (G1.9). They were never cleared, so
-in the final mode (DECISIONS.md C3, 8 Dec 2026) they are left out with their sources, and only the approved fallbacks
-stay: the WTO RTA database for the AfCFTA, the WTO preference database for AGOA, the BCEAO for the ECOWAS exits.
-Run: .venv/bin/python analysis/s7/agreements.py   (after brief_facts.py and tariffs.py)
+Official-text facts (AU, AfCFTA Secretariat, ECOWAS, USTR, the AGOA public law) go through c.official() (G1.9). They
+were never cleared (DECISIONS.md C3, 8 Dec 2026), so they are left out with their sources and only the approved
+fallbacks stay: the WTO RTA database for the AfCFTA, the WTO preference database for AGOA, the BCEAO for the ECOWAS
+exits. The exception (R1 to R3, same day): Senegal's AfCFTA ratification date and trading status, the "only Ghana and
+Nigeria" sentence and AGOA's end date come back, each followed by c.LABEL, with their sources marked and the label
+in the chart note. Nothing in them is a computed number or a chart series.
+Run: .venv/bin/python analysis/s7/agreements.py   (after brief_facts.py, official_facts.py and tariffs.py)
 """
 from __future__ import annotations
 
@@ -29,6 +33,7 @@ TAR = c.read_facts("tariffs")
 TPR = c.read_facts("tpr")
 TF = TPR["facts"]
 CHR = c.read_facts("chrono")["waemu_customs_union"]
+OFF = c.read_facts("official")
 PEERS_CFG = c.peers_config()
 
 ag = c.load("policy_agreements.csv", dtype={"desta_number": str, "base_treaty": str})
@@ -84,7 +89,11 @@ assert len(STATUS_ASOF) == 1, STATUS_ASOF
 STATUS_ASOF = STATUS_ASOF[0]
 AGOA_YEAR = re.search(r"designated for (\d{4})", bloc_row("SEN", "AGOA")["status"]).group(1)
 SRC_USTR = c.row_source(bloc_row("SEN", "AGOA"), f"USTR notice in the Federal Register, AGOA designations for {AGOA_YEAR}")
-SRC_AGOA_LAW = fact_source("agoa_extension_2028", "Federal Register notice on the AGOA extension")
+# AGOA's end date is cited to the public law itself (R1), read and checked by official_facts.py. The clean row
+# agoa_extension_2028 (from the Federal Register notice) gives the same law and end date, which official_facts.py checks.
+PL = OFF["agoa_law"]
+SRC_PL = {"name": f"US Congress, Public Law {PL['public_law']}, extension of the African Growth and Opportunity Act, "
+                  f"via GovInfo", "url": PL["source"]["url"], "retrieved": PL["source"]["retrieved"]}
 SRC_ECOWAS_EXIT = fact_source("ecowas_aes_exit", "ECOWAS Commission press statement on the withdrawal of Burkina Faso, Mali and Niger")
 SRC_ECOWAS_CHAIR = fact_source("senegal_chairs_ecowas", "ECOWAS, key decisions of the summit of "
                                + c.iso_date(cf.loc["senegal_chairs_ecowas", "date_or_period"]))
@@ -129,6 +138,8 @@ for _fid, _date in (("ecowas_aes_exit_bceao", exit_date), ("waemu_treaty_in_forc
 # Senegal's AfCFTA ratification date from the AU status list row (DD/MM/YYYY), G1.9
 _rat = re.search(r"ratified (\d{2})/(\d{2})/(\d{4})", bloc_row("SEN", "AfCFTA")["date_joined"])
 sen_ratified = c.iso_date(f"{_rat.group(3)}-{_rat.group(2)}-{_rat.group(1)}")
+assert sen_ratified == c.iso_date(OFF["afcfta_au"]["ratified"]), \
+    f"clean row ratification {sen_ratified} differs from the AU list read by official_facts.py {OFF['afcfta_au']}"
 
 # ------------------------------------------------------------------ UNCTAD treaty dates for cross-checks
 UNCTAD_MATCH = {"3": "AU Treaty (", "688": "WAEMU Treaty (", "367": "Revised ECOWAS Treaty (", "366": "ECOWAS Treaty (",
@@ -184,6 +195,7 @@ def depth_cell(r: pd.Series) -> str:
 
 
 rows, order, checks = [], [], []
+afc_extra = None  # the restored AfCFTA status in the AfCFTA row (R1), or None when left out
 for _, r in base.iterrows():
     no = r["desta_number"]
     n_now = int(latest_n[no])
@@ -233,11 +245,14 @@ for _, r in base.iterrows():
         rank_key = 1
     elif no == "988":
         status = "In force. Senegal is a party (WTO)"
-        extra = c.official(f"Senegal ratified on {sen_ratified} but has not yet put its tariff schedule into national "
-                           "law, so it does not yet trade under AfCFTA preferences (AU, AfCFTA Secretariat)",
-                           "afcfta_senegal_stage", CID, SRC_AFCFTA_SEC)
-        if extra:
-            status += ". " + extra
+        # R1: restored with the label. The WTO (approved) gives party status only, and the IMF's 2025 WAEMU paper says
+        # implementation is unfinished without naming Senegal (reviews/fix/F-20261208-1.md), so the date and the
+        # trading status rest on the AU list and the Secretariat's tracker.
+        afc_extra = c.official(f"It ratified on {sen_ratified} (African Union) but has not yet put its tariff schedule "
+                               "into national law (AfCFTA Secretariat), so it does not yet trade under AfCFTA "
+                               "preferences", "afcfta_senegal_stage", CID, [SRC_AU, SRC_AFCFTA_SEC])
+        if afc_extra:
+            status += ". " + afc_extra
         rank_key = 2
     elif no == "3":
         status = (f"Framework treaty in force since {c.iso_date(u['date_in_force'])} (UNCTAD). Listed, not counted "
@@ -291,10 +306,15 @@ rows.append(["EU Everything But Arms (part of the EU GSP)", "One-way preference 
              "n/a", "No end date listed (WTO preference database)", "Goods, duty-free for all but arms",
              "n/a", "Senegal qualifies as a least developed country (WTO)"])
 agoa_status = f"WTO still lists Senegal as a beneficiary ({BF['agoa_wto']['values']['asof']})"
-extra = c.official(f"USTR designated Senegal for {AGOA_YEAR}, and AGOA was extended to {agoa_end} by Public Law "
-                   f"{agoa_pl}", "agoa_designation_extension", CID, SRC_AGOA_LAW)
-if extra:
-    agoa_status += ". " + extra
+# USTR's designation of Senegal for the year is not among the restored facts (R1), so it stays out (only logged).
+c.official(f"USTR designated Senegal for {AGOA_YEAR}", "agoa_designation", CID, SRC_USTR)
+# R1: AGOA's end date, cited to the public law. The clean row and the law file must agree (official_facts.py checks
+# it too), and the signing date is the law's "Approved" line.
+assert (PL["public_law"], PL["end_text"]) == (agoa_pl, agoa_end), (PL["public_law"], PL["end_text"], agoa_pl, agoa_end)
+agoa_extra = c.official(f"AGOA was extended to {agoa_end} by Public Law {agoa_pl}, signed on {PL['approved_text']}",
+                        "agoa_extension", CID, SRC_PL)
+if agoa_extra:
+    agoa_status += ". " + agoa_extra
 rows.append(["US African Growth and Opportunity Act (AGOA)", "One-way preference (not a PTA)", "United States",
              "n/a", f"{BF['agoa_since']['values']['date']} (WTO record)", "Goods, duty-free for eligible products",
              "n/a", agoa_status])
@@ -311,18 +331,43 @@ assert _afc_depth_src.startswith("DERIVED"), f"AfCFTA depth is no longer marked 
 # Party versus trading (design audit, 29 Nov 2026). The WTO RTA database, an approved source, lists Senegal as a party
 # to these agreements in force, so the takeaway says "is a party to", not "trades under". Being a party is not trading
 # under it: the AU and the AfCFTA Secretariat (official texts) say Senegal does not yet trade under the AfCFTA. So the
-# sentence on which ones it trades under so far goes through c.official() with the AfCFTA status cell's key: dropped in
-# the final mode (the official texts were not cleared, so the party count stands alone), plain only if cleared. The
-# count must be the WTO's.
+# sentence on which ones it trades under so far goes through c.official() with the AfCFTA status cell's key: shown with
+# the label in the restored mode (R1), dropped in the final mode, where the party count stands alone. The count must be
+# the WTO's.
 _wto_in_force = sorted(base.loc[base["wto_status"] == "In Force", "desta_number"])
 assert _wto_in_force == sorted(depth) and len(in_force_ptas) == len(_wto_in_force), \
     f"the WTO lists {_wto_in_force} in force, the takeaway counts {in_force_ptas}"
 west_in_force = [no for no in depth if no != "988"]  # WAEMU and ECOWAS
 trading_now = c.official(f"So far it trades under the {c.word(len(west_in_force))} West African ones, but not yet under "
-                         "the AfCFTA", "afcfta_senegal_stage", CID, SRC_AFCFTA_SEC)
+                         "the AfCFTA", "afcfta_senegal_stage", CID, [SRC_AU, SRC_AFCFTA_SEC])
+assert bool(trading_now) == bool(afc_extra), "the AfCFTA cell and the takeaway sentence must come back together"
 sources = [SRC_DESTA["list"], SRC_DESTA["indices"], SRC_DESTA["coding"], SRC_DESTA["notes"], SRC_RTA, SRC_CHRONO,
            SRC_UMOA, SRC_UNCTAD, BS["W3"], BS["W5"], BS["W6"]]
-sources += [s for s in (SRC_AFCFTA_SEC, SRC_AU, SRC_AGOA_LAW, SRC_USTR) if c.G19_STATUS == "cleared"]
+# R3: the official texts behind the restored facts, marked, and one line in the note that names them with the label.
+if afc_extra:
+    sources += c.marked(SRC_AU, SRC_AFCFTA_SEC)
+if agoa_extra:
+    sources += c.marked(SRC_PL)
+_off = ([f"the AfCFTA ratification and trading status (African Union, AfCFTA Secretariat, {AFC_SEC_ASOF})"]
+        if afc_extra else []) + ([f"AGOA's end date (Public Law {agoa_pl})"] if agoa_extra else [])
+off_note = f" Facts marked {c.LABEL} come from official texts: {c.names_list(_off)}." if _off else ""
+NOTE_MAX = 1500  # Gate 3 asks for notes under 1,500 characters
+agreements_note = (
+    f"Every DESTA {DESTA_V} base treaty that includes Senegal ({n_base} treaties), plus {c.word(n_pref)} one-way "
+    "preference schemes, which are not PTAs because Senegal gives nothing back. Dates: WTO RTA database where "
+    "it has the agreement, otherwise DESTA's year. Scope uses DESTA's depth flags, which count a topic only "
+    "when the text has a substantive provision on it. So 'goods only' for WAEMU and ECOWAS means no "
+    "substantive services or investment chapter, although DESTA's detailed coding finds some services and "
+    f"investment language. Depth adds {N_DEPTH} such flags (full free trade, services, investment, standards, "
+    "public procurement, competition, intellectual property). AfCFTA's depth is our own calculation, applying "
+    "DESTA's published rule to DESTA's coding, so it is not an official DESTA value. The WTO notification of "
+    "AfCFTA covers goods only. DESTA and the WTO list still show Burkina Faso, Mali and Niger in ECOWAS, so "
+    f"membership after {c.iso_date(exit_date)} comes from the BCEAO chronology. Partner counts for WAEMU and "
+    f"ECOWAS are current members, others are the largest member list DESTA records. The African Economic "
+    f"Community treaty is a framework treaty, so it is listed but not counted among the agreements in force. "
+    f"Status as of {c.iso_date(STATUS_ASOF)}." + off_note)
+if len(agreements_note) >= NOTE_MAX:
+    raise ValueError(f"the s7-agreements note is {len(agreements_note)} characters, keep it under {NOTE_MAX}")
 c.write_chart({
     "id": CID,
     "title": "Senegal's trade agreements: partners, dates and scope",
@@ -332,19 +377,7 @@ c.write_chart({
                          f"Depth (DESTA, 0 to {N_DEPTH})", f"Status in {pd.Timestamp(STATUS_ASOF).year}"],
              "rows": rows},
     "sources": sources,
-    "note": (f"Every DESTA {DESTA_V} base treaty that includes Senegal ({n_base} treaties), plus {c.word(n_pref)} one-way "
-             "preference schemes, which are not PTAs because Senegal gives nothing back. Dates: WTO RTA database where "
-             "it has the agreement, otherwise DESTA's year. Scope uses DESTA's depth flags, which count a topic only "
-             "when the text has a substantive provision on it. So 'goods only' for WAEMU and ECOWAS means no "
-             "substantive services or investment chapter, although DESTA's detailed coding finds some services and "
-             f"investment language. Depth adds {N_DEPTH} such flags (full free trade, services, investment, standards, "
-             "public procurement, competition, intellectual property). AfCFTA's depth is our own calculation, applying "
-             "DESTA's published rule to DESTA's coding, so it is not an official DESTA value. The WTO notification of "
-             "AfCFTA covers goods only. DESTA and the WTO list still show Burkina Faso, Mali and Niger in ECOWAS, so "
-             f"membership after {c.iso_date(exit_date)} comes from the BCEAO chronology. Partner counts for WAEMU and "
-             f"ECOWAS are current members, others are the largest member list DESTA records. The African Economic "
-             f"Community treaty is a framework treaty, so it is listed but not counted among the agreements in force. "
-             f"Status as of {c.iso_date(STATUS_ASOF)}."),
+    "note": agreements_note,
     "takeaway": (f"Senegal is a party to {len(in_force_ptas)} agreements in force: WAEMU and ECOWAS, both customs "
                  f"unions covering goods, and the AfCFTA, the only one whose text also covers services and investment "
                  f"(DESTA depth {c.fmt(depth['988'], 0)} of {N_DEPTH}, against {c.fmt(depth['688'], 0)} for WAEMU and "
@@ -391,8 +424,9 @@ afc_n = int(latest_n["988"])
 afc_in_force = c.iso_date(afc["wto_in_force_goods"])
 sen_chair = c.official(f"Senegal's president has chaired ECOWAS since {c.iso_date(cf.loc['senegal_chairs_ecowas', 'date_or_period'])}",
                        "senegal_ecowas_chair", CID, SRC_ECOWAS_CHAIR)
+assert not sen_chair or c.G19_STATUS != "restored", "the ECOWAS chair is not a restored fact (R2)"
 afc_sen = c.official("Ratified, tariff schedule adopted but not yet in national law, so not yet trading under it",
-                     "afcfta_senegal_stage", CID, SRC_AFCFTA_SEC)
+                     "afcfta_senegal_stage", CID, [SRC_AU, SRC_AFCFTA_SEC])
 stage_rows = [
     ["WAEMU (UEMOA)", f"{len(waemu_members)}",
      f"Yes, for goods that meet its rules of origin. Industrial goods made with inputs from outside the bloc must "
@@ -415,7 +449,9 @@ stage_rows = [
 ]
 # DESTA's only input here is the AfCFTA signatory count, from its list of treaties
 src_stage = [SRC_CHRONO, SRC_UMOA, SRC_ORIGIN, SRC_RTA, SRC_DESTA["list"], SRC_UNCTAD, BS["W3"], BS["B1"]]
-src_stage += [s for s in (SRC_AFCFTA_SEC, SRC_ECOWAS_CHAIR) if c.G19_STATUS == "cleared"]
+src_stage += c.marked(SRC_AU, SRC_AFCFTA_SEC) if afc_sen else []
+stage_off_note = (f" Facts marked {c.LABEL} come from official texts: Senegal's AfCFTA status (African Union, AfCFTA "
+                  f"Secretariat, {AFC_SEC_ASOF})." if afc_sen else "")
 c.write_chart({
     "id": CID,
     "title": "How far each bloc has integrated: the integration ladder",
@@ -441,14 +477,14 @@ c.write_chart({
              f"ECOWAS membership is the WTO list less {exit_names}, which left on "
              f"{c.iso_date(exit_date)} "
              "(BCEAO chronology). They stay in WAEMU and still apply the common tariff. AfCFTA's in-force date and "
-             "Senegal's party status are from the WTO RTA database."),
+             "Senegal's party status are from the WTO RTA database." + stage_off_note),
     # Every count and date below is also in the table or the note (round-3 grader: the takeaway must state them).
     "takeaway": (f"WAEMU is Senegal's deepest bloc. Its {len(waemu_members)} members have been a customs union since "
                  f"{cu_date} and share one currency, the CFA franc, fixed to the euro since {peg['date']}. So Senegal "
                  f"sets neither its own tariff nor its own exchange rate. ECOWAS, with {len(ecowas_members)} members "
                  f"since {c.iso_date(exit_date)}, is a customs union with the same tariff but no common currency. The "
                  f"AfCFTA, in force since {afc_in_force} with {afc_n} signatories, is only a free trade area"
-                 + (", which Senegal has ratified but does not yet trade under." if afc_sen else ".")),
+                 + (f", which Senegal has ratified but does not yet trade under {c.LABEL}." if afc_sen else ".")),
     "rubric_rows": ["7.3"],
     "script": SCRIPT,
 })
@@ -473,10 +509,10 @@ for iso in west:
         e = "Member"
         susp = bloc_row(iso, "ECOWAS")["suspension"]
         # Gate 2, D17 (c): a suspension rests on an ECOWAS communique, an official text. The official texts were never
-        # cleared and the fallbacks are final (DECISIONS.md C3), so it stays off the section 7 page and the cell reads
-        # "Member" as Guinea's does. Only the cleared branch would show it. The detail stays in config/peers.json and
-        # data/clean/policy_blocs.csv.
-        if c.G19_STATUS == "cleared" and isinstance(susp, str) and susp.startswith("since"):
+        # cleared and the fallbacks are final (DECISIONS.md C3), and ECOWAS texts are not among the restored facts
+        # (R1, R2), so it stays off the section 7 page and the cell reads "Member" as Guinea's does. The detail stays in
+        # config/peers.json and data/clean/policy_blocs.csv.
+        if c.restored(f"ecowas_suspension_{iso}") and isinstance(susp, str) and susp.startswith("since"):
             suspended.append(iso)
             when = re.search(r"since (\d{4}-\d{2}-\d{2})", susp).group(1)
             t = c.official(f"suspended from decision-making bodies since {c.iso_date(when)}", f"ecowas_suspension_{iso}",
@@ -492,13 +528,11 @@ for iso in west:
     afc_txt = STAGE[afc_status]
     afc_counts[afc_txt] = afc_counts.get(afc_txt, 0) + 1
     row = [NAMES[iso], iso, w, e, a, rate_txt]
+    # The AfCFTA stage column stays out (R2): each cell is only logged as left out.
     shown = c.official(afc_txt, f"afcfta_stage_{iso}", CID, SRC_AFCFTA_SEC)
-    if shown is not None:
-        row.append(shown)
+    assert shown is None, "the AfCFTA stage column is not a restored fact (R2)"
     mem_rows.append(row)
 cols = ["Country", "ISO3", "WAEMU", "ECOWAS", "AES", "MFN applied tariff, simple average (%, year)"]
-if c.G19_STATUS == "cleared":
-    cols.append("AfCFTA stage (AU and AfCFTA Secretariat)")
 on_cet = [i for i in west if i in appl.index and round(float(appl.loc[i, "value"]), 6) == round(TAR["ranks"]["applied_all"]["value"], 6)]
 trading = [i for i in west if STAGE[bloc_row(i, "AfCFTA")["status"]] == "Trading under it"]
 # Gate 2, D17 (d): the AfCFTA finding holds only for the countries in this table, so the sentence carries its own
@@ -507,18 +541,20 @@ trading = [i for i in west if STAGE[bloc_row(i, "AfCFTA")["status"]] == "Trading
 n_table = len(mem_rows)
 assert sum(afc_counts.values()) == n_table == len(west), (afc_counts, n_table, len(west))
 assert trading, "no West African country trades under the AfCFTA any more: rewrite the sentence"
-afc_sentence = (f"Only {c.names_list([NAMES[i] for i in trading])}, of these {n_table} West African countries, "
-                f"{'trades' if len(trading) == 1 else 'trade'} under the AfCFTA so far")
-# The AfCFTA stages rest only on the AU and AfCFTA Secretariat texts, so the final mode leaves the sentence out.
-afc_sentence = afc_sentence + "." if c.G19_STATUS == "cleared" else ""
-# Same for the note's credit line: the stage column it describes exists only in the cleared branch.
-afc_note = (f"AfCFTA stages are from the African Union status list ({AU_ASOF}) and the AfCFTA Secretariat's "
-            f"tariff-offer tracker ({AFC_SEC_ASOF}). " if c.G19_STATUS == "cleared" else "")
+assert trading == OFF["afcfta_secretariat"]["trading_west_africa"], \
+    f"policy_blocs.csv marks {trading} as trading, the Secretariat's saved page {OFF['afcfta_secretariat']}"
+# Who trades under the AfCFTA rests only on the AfCFTA Secretariat's tracker, an official text. R1 lets this one
+# sentence come back with the label, without the stage column (R2), so the note names the tracker with the label too.
+afc_sentence = c.official(f"Only {c.names_list([NAMES[i] for i in trading])}, of these {n_table} West African "
+                          f"countries, {'trades' if len(trading) == 1 else 'trade'} under the AfCFTA so far",
+                          "afcfta_trading_west_africa", CID, SRC_AFCFTA_SEC)
+afc_sentence = afc_sentence + "." if afc_sentence else ""
+afc_note = (f"Facts marked {c.LABEL} come from an official text: which of these countries trade under the AfCFTA, "
+            f"from the AfCFTA Secretariat's tariff-offer tracker ({AFC_SEC_ASOF}). " if afc_sentence else "")
 off_cet_txt = c.names_list([f"{NAMES[i]} ({c.pct(TAR['off_cet_values'][i])}, {TAR['off_cet_years'][i]})"
                             for i in TAR["off_cet"]])
 mem_sources = [SRC_UMOA, SRC_RTA, SRC_CHRONO, SRC_WTO_TAR]
-if c.G19_STATUS == "cleared":
-    mem_sources += [SRC_AU, SRC_AFCFTA_SEC]
+mem_sources += c.marked(SRC_AFCFTA_SEC) if afc_sentence else []
 mem_sources += [c.row_source(bloc_row(i, "ECOWAS"), f"ECOWAS communique on {NAMES[i]} (suspension)") for i in suspended]
 c.write_chart({
     "id": CID,
@@ -560,9 +596,11 @@ facts = {
     "afcfta": {"n_signatories_desta": afc_n, "in_force": afc["wto_in_force_goods"],
                "au_page_date": re.search(r"AU web page shows (\d{1,2} \w+ \d{4})", cf.loc["afcfta_in_force", "fact"]).group(1),
                "notified_wto": BF["afcfta_notified"]["values"]["date"], "trading_west_africa": trading,
-               "stage_counts": afc_counts},
+               "stage_counts": afc_counts, "sen_ratified": sen_ratified,
+               "status_restored": bool(afc_extra), "trading_restored": bool(afc_sentence)},
     "on_cet": on_cet, "n_west": len(west),
-    "agoa": {"end": agoa_end, "public_law": agoa_pl, "since": BF["agoa_since"]["values"]["date"]},
+    "agoa": {"end": agoa_end, "public_law": agoa_pl, "since": BF["agoa_since"]["values"]["date"],
+             "signed": PL["approved_text"], "restored": bool(agoa_extra)},
     "epa_civ_gha": BF["epa_civ_gha"]["values"],
     "date_checks": checks,
 }

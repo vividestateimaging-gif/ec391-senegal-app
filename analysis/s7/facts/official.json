@@ -1,0 +1,77 @@
+{
+ "_source": "saved official texts, read by analysis/s7/official_facts.py. Shown only with the label (official text, outside the course's approved source list)",
+ "afcfta_au": {
+  "signed": "2018-03-21",
+  "ratified": "2019-03-12",
+  "deposited": "2019-04-02",
+  "list_date": "2026-05-22",
+  "pdf_page": 1,
+  "line": "42 Senegal 21/03/2018 12/03/2019 02/04/2019",
+  "file": "data/raw/african_union/36437-sl-AGREEMENT_ESTABLISHING_THE_AFRICAN_CONTINENTAL_FREE_TRADE_AREA_1.pdf",
+  "sha256": "e38d01042f01ec33e7ac188aaf37b24eccfca7b91493d8804205f0d344a2a68b",
+  "source": {
+   "url": "https://au.int/sites/default/files/treaties/36437-sl-AGREEMENT_ESTABLISHING_THE_AFRICAN_CONTINENTAL_FREE_TRADE_AREA_1.pdf",
+   "retrieved": "2026-11-07"
+  }
+ },
+ "afcfta_secretariat": {
+  "senegal_steps": [
+   1,
+   2,
+   5
+  ],
+  "step5_title": "Pays qui ont adopté des LPCT mais qui ne les ont pas encore domestiquées",
+  "step4_title": "Pays ayant notifié le Secrétariat de la ZLECAf de la pratique des échanges commerciaux réalisés dans le cadre de la ZLECAf",
+  "trading_west_africa": [
+   "GHA",
+   "NGA"
+  ],
+  "n_step4": 12,
+  "n_step5": 22,
+  "as_of": "2026-09",
+  "file": "data/raw/afcfta_secretariat/etat_des_lieux_offres_tarifaires_septembre_2026.txt",
+  "sha256": "0105f025b728eaa5eb1eefbf8e8e45be8b1c24ef29325d9e369bfd302ef41e64",
+  "source": {
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "retrieved": "2026-11-07"
+  }
+ },
+ "agoa_law": {
+  "public_law": "119-103",
+  "title": "Continuing Appropriations and Extensions Act, 2027",
+  "approved": "2026-09-02",
+  "approved_text": "2 September 2026",
+  "end": "2028-12-31",
+  "end_text": "31 December 2028",
+  "section": "2008",
+  "pdf_page_section": 15,
+  "stat_page": "140 Stat. 1001",
+  "pdf_page_approved": 24,
+  "approved_quote": "Approved September 2, 2026.",
+  "end_rule": "sections 506B and 112(g): ''2026'' replaced by ''2028''",
+  "end_replaced": "2026-12-31",
+  "apparel_quote": "until December 31, 2028",
+  "file": "data/raw/us_public_law_119_103/PLAW-119publ103.pdf",
+  "sha256": "eea262811e91d7e34affa574074043ac6d87104347b2e414b7bb636b11696df2",
+  "source": {
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf",
+   "retrieved": "2026-12-08"
+  }
+ },
+ "zone_law": {
+  "law": "2017-07",
+  "tax_pct": 3,
+  "tax_quote": "chiffre d'affaires sur le territoire douanier national, il lui est appliqué une taxe supplémentaire de 3% sur cette partie du chiffre d'affaires",
+  "tax_article": 9,
+  "tax_pdf_page": 3,
+  "withdrawal_quote": "L'agrément accordé aux entreprises exonérées peut faire l'objet de retrait pour non-respect des critères d'éligibilité, notamment celui relatif au seuil d'exportation",
+  "withdrawal_article": 3,
+  "withdrawal_pdf_page": 2,
+  "file": "data/raw/sez_official/faolex_sen165641.pdf",
+  "sha256": "44eacbd532356b51732eba162dc9049ef9dedd22ace6fb7616a712544218cd92",
+  "source": {
+   "url": "https://faolex.fao.org/docs/pdf/sen165641.pdf",
+   "retrieved": "2026-11-07"
+  }
+ }
+}

@@ -39,10 +39,14 @@ Ramondo did not answer these, so the fallbacks are final as of Tue Dec 8 (G3.13,
 |---|---|---|
 | CEPII Gravity dataset | Distance, common language, colonial ties for the gravity regression | Distances computed from World Bank capital coordinates (14 partners without coordinates dropped, 0.15% of trade). No language dummy, since no approved file lists official languages. The France colonial dummy comes from two World Bank documents (Country Partnership Framework FY20-24, IEG Country Assistance Evaluation 2006). Corrected Dec 8: this cell used to say "language and colony dummies coded from WDI country metadata and her lecture", which the gravity script never did |
 | ECOWAS Commission (ecowas.int) | Exact dates of the AES exit, Guinea-Bissau suspension, Guinea reintegration | BCEAO chronology for the 29 Jan 2025 exit. Leave the suspensions out |
-| African Union and AfCFTA Secretariat (au.int, au-afcfta.org) | Senegal's AfCFTA ratification date and trading status | WTO RTA database (in force 30 May 2019, Senegal is a party). The ratification date and trading status are cut, so the site no longer says whether Senegal trades under the AfCFTA |
-| USTR and Federal Register (ustr.gov, govinfo.gov) | AGOA extension to 2028 and 2026 eligibility | WTO preference database (Senegal is an AGOA beneficiary, no end date) |
-| Senegal's Journal officiel via FAOLEX (faolex.fao.org) | SEZ law terms (2017) | 2017 WTO Trade Policy Review description of the SEZ law. The 3% domestic-sales tax from Law 2017-07 is cut |
+| African Union and AfCFTA Secretariat (au.int, au-afcfta.org) | Senegal's AfCFTA ratification date and trading status | WTO RTA database (in force 30 May 2019, Senegal is a party). The ratification date and trading status were cut, then restored with a label (see Exception below). The IMF's 2025 WAEMU paper does not cover them |
+| USTR and Federal Register (ustr.gov, govinfo.gov) | AGOA extension to 2028 and 2026 eligibility | WTO preference database (Senegal is an AGOA beneficiary, no end date). AGOA's end date restored from Public Law 119-103 on govinfo.gov, with a label (see Exception below) |
+| Senegal's Journal officiel via FAOLEX (faolex.fao.org) | SEZ law terms (2017) | 2017 WTO Trade Policy Review description of the SEZ law. The 3% domestic-sales tax and approval withdrawal from Law 2017-07 were cut, then restored with a label (see Exception below) |
 | Poverty line choice | Her guideline says $2.15, the World Bank moved to $3.00 in 2025 | Show both, clearly labeled |
+
+### Exception (Cayden, Tue Dec 8, 5:19pm ET, DECISIONS.md R1 to R3)
+
+Three section 7 facts come back from official texts, each labeled "(official text, outside the course's approved source list)" where it appears: Senegal's AfCFTA status (AU and AfCFTA Secretariat, only if no IMF, World Bank or WTO document supports it), AGOA's end date of 31 Dec 2028 (Public Law 119-103, on congress.gov or govinfo.gov), and Law 2017-07's zone tax and approval withdrawal (Journal officiel via FAOLEX). Dates and legal terms only. No number or chart value depends on them. Every other row above stays as its fallback.
 
 ## Not used (dropped at Gate 1)
 - WCO HS 2002 table (use WITS section names instead)

@@ -144,14 +144,17 @@ function Group({ group, rows, forceOpen }: { group: ManifestGroup; rows: Manifes
 /**
  * The data dictionary: every row of data/MANIFEST.csv, grouped by publisher
  * with its approval status, then the tidy tables our scripts made.
+ * officialTexts are the official texts outside the approved list that charts
+ * cite (index.json "official_texts"), so their publishers read "used only for
+ * labeled facts".
  */
-export function DataDictionary({ path }: { path: string | null }) {
+export function DataDictionary({ path, officialTexts }: { path: string | null; officialTexts: readonly string[] }) {
   const state = useAsync(async () => (path ? toRows(parseCsv((await loadText(path)) ?? '')) : null), [path])
   const [query, setQuery] = useState('')
   const q = useDeferredValue(query.trim().toLowerCase())
   const inputId = useId()
   const rows = state.status === 'ready' ? state.value : null
-  const groups = useMemo(() => (rows ? groupRows(rows) : []), [rows])
+  const groups = useMemo(() => (rows ? groupRows(rows, officialTexts) : []), [rows, officialTexts])
 
   if (!path) return <Placeholder>The data file list is not in the site yet.</Placeholder>
   if (state.status === 'loading') return <p className="loading-text">Loading the data file list…</p>

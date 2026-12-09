@@ -1277,3 +1277,34 @@
   - Left for later: two stale comments in scripts/validate_charts.py (lines 28 and 36) flagged by the agent. They depend on the s7 restore round.
   - New fix tasks: none.
   - Next: process s7-restore-approved.md (fix task, DECISIONS and SOURCES), redeploy, then T6.3 and P3-BUILD.
+    **Your disclaimer differs from your example in four places**, so it matches what the site actually does:
+    - It says "six items": five sources outside her list, plus which poverty line to lead with.
+    - It calls BCEAO the central bank of the eight WAEMU countries, not Senegal's own.
+    - It credits the zone law to the WTO's 2017 trade policy review, not a WTO database.
+    - It says facts that relied only on those sources were left out.
+    
+    **Redeploy (DEPLOY-1207).** `vercel deploy --prod --yes` succeeded with no login prompt. On https://ec391-senegal-app.vercel.app, the home page and /fdi load, the live code matches the local build, "Hairpieces" (from the Dec 7 fixes) is there, and "pending clearance" appears nowhere.
+    
+    **Your 5:19pm note arrived while this round was running.** It asks to bring back three section 7 facts (AfCFTA, AGOA and the zone tax) with a disclaimer. Earlier rounds left late notes for the next round, so I did the same. The next round will apply it, which also changes a few sentences in the new Methods note, and then redeploy. I added a hold so the final recheck (T6.3) waits for that.
+    
+    **Committed and pushed** as `d108e59`. As in earlier rounds, I left out `.codex/`, `AGENTS.md`, `FINISH-RUN.dec1-original.md`, the two queue backups, and your new inbox note.
+    
+    **Optional for you:** two new AI-check candidates (19 in total) are waiting for your "Our take". They are listed in `queue/NEEDS-YOU.md`.
+    
+    One command was blocked by the permission guard. It was a `diff` of the file list before and after the agent ran. I checked the file list with `git status` instead, and every change was under `app/` and `reviews/`.
+- 17:38 usage limit, sleeping 30 min
+
+## Run started 2026-12-08 17:48
+- 17:48 round 1 started
+    You've hit your session limit · resets 10pm (America/New_York)
+- 21:44 usage limit, sleeping 18 min
+- 09:05 round 1 started
+- 09:05 round (orchestrator log, Dec 9). Inbox empty. Step 2: F-20261208-1 left running by the Dec 8 17:48 round (usage limit, steps 1 to 6 of 10 done), reset with "resume from progress file" and relaunched as attempt 2. Scripts: reviews/fix/scratch/orchestrator/round_20261209_0905_start.py and _end.py.
+  - F-20261208-1 (section-analyst opus, attempt 2). Done. AfCFTA ratification (AU list) and not-yet-trading (AfCFTA Secretariat Sept 2026) in 7.2 and 7.3, Ghana and Nigeria sentence back, AGOA to 31 Dec 2028 by Public Law 119-103 (govinfo, saved), Law 2017-07 3% tax and approval withdrawal (FAOLEX) with the s7-sez-regime row back. All labeled. IMF SIP/2025/071 (= CR 25/111 ch. 2) does NOT cover Senegal's AfCFTA status (para 15 only general). Validator: official-text hosts only on sources marked outside_approved_list with the label. 3 AI-check candidates.
+  - Orchestrator checks: validator 149/149, s7 check_numbers 0 failed, test_g19_modes 0 failures, no changes outside s7 and reviews. SOURCES.md fallback rows for AfCFTA, AGOA and FAOLEX reworded to point at the Exception (agent's suggestion).
+  - F-20261208-2 (app-builder opus, attempt 1, same round as planned). Done. Methods About note gains the two R3 sentences, three items rewritten, manifest.ts mirrors the validator (new OFFICIAL_TEXT list, badge computed from chart files), render test 580/580. 2 AI-check candidates.
+  - Orchestrator checks: validator 149/149, npm run build passes, changes only under app/ and reviews/.
+  - DEPLOY-1208 (main): dpl_GqLLXwmukbHvKLQJNpkhqxAsNdox, production, READY. Live / 200, bundle index-BrkG8s56.js matches local, label in live s7 text and s7-sez-regime, new About sentence in the bundle. Done.
+  - Permission guard blocked two commands (a compound shell line and an inline python -c queue edit). Both redone as single commands or this script.
+  - New fix tasks: none. Left for Cayden (NEEDS-YOU): AGOA day and month come from a Federal Register proclamation in code, validator accepts any govinfo.gov path on a marked source.
+  - Next: T6.3 (checkers only), then P3-BUILD.

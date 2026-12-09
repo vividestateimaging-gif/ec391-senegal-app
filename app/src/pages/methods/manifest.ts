@@ -1,12 +1,22 @@
 // Reads data/MANIFEST.csv for the data dictionary on the Methods page and
 // groups its rows by who published each file.
 //
-// The approval lists below mirror the hosts in SOURCES.md (DECISIONS.md
-// G3.12): its Approved table, its "Not cleared, fallbacks final" table and
-// its Not used list. The fallbacks became final on Tue Dec 8 2026 (DECISIONS.md
-// C1 to C4), so the not-cleared hosts are labeled "Not cleared, not used".
-// Change SOURCES.md, these lists and APPROVED_DOMAINS in
-// scripts/validate_charts.py together.
+// The host lists below mirror scripts/validate_charts.py and SOURCES.md
+// (DECISIONS.md G3.12, C1 to C4 and R1 to R3):
+// - APPROVED is the validator's APPROVED_DOMAINS (SOURCES.md, Approved).
+// - OFFICIAL_TEXT is its OFFICIAL_TEXT_DOMAINS: official texts that were never
+//   cleared, which a chart may cite only on a source marked
+//   "outside_approved_list", for the three labeled section 7 facts (SOURCES.md,
+//   Exception). A publisher on these hosts is "Not cleared, used only for
+//   labeled facts" when a chart cites one of its files that way (the build lists
+//   those web addresses in index.json "official_texts"), and "Not cleared, not
+//   used" otherwise.
+// - NOT_CLEARED holds the other official-text hosts of SOURCES.md's "Not
+//   cleared, fallbacks final" table. The validator rejects them, so nothing on
+//   the site cites them.
+// - DROPPED is SOURCES.md's Not used list.
+// Change SOURCES.md, these lists and the validator together. The render test
+// checks that APPROVED and OFFICIAL_TEXT match the validator's lists.
 
 export interface ManifestRow {
   file: string
@@ -17,7 +27,7 @@ export interface ManifestRow {
   notes: string
 }
 
-export type SourceStatus = 'approved' | 'not-cleared' | 'dropped' | 'unlisted' | 'code'
+export type SourceStatus = 'approved' | 'official-text' | 'not-cleared' | 'dropped' | 'unlisted' | 'code'
 
 export interface ManifestGroup {
   key: string
@@ -64,16 +74,30 @@ const APPROVED = [
   'bceao.int',
 ]
 /**
- * The official texts we did not get cleared (SOURCES.md, "Not cleared,
- * fallbacks final"). Their downloads stay in the list, but no chart or page
- * text uses them. The CEPII Gravity dataset, also not cleared, was never
- * downloaded, and cepii.fr stays approved for BACI.
+ * Official texts that were never cleared but may back the three labeled facts
+ * in section 7 (OFFICIAL_TEXT_DOMAINS in scripts/validate_charts.py, same
+ * order). congress.gov has no download yet: the public law was saved from
+ * govinfo.gov.
  */
-const NOT_CLEARED = ['ecowas.int', 'au.int', 'au-afcfta.org', 'ustr.gov', 'govinfo.gov', 'faolex.fao.org']
+const OFFICIAL_TEXT = ['congress.gov', 'govinfo.gov', 'au.int', 'au-afcfta.org', 'faolex.fao.org']
+/**
+ * The other official texts we did not get cleared (SOURCES.md, "Not cleared,
+ * fallbacks final"): the ECOWAS Commission and the US Trade Representative.
+ * Their downloads stay in the list, but no chart or page text cites them. The
+ * CEPII Gravity dataset, also not cleared, was never downloaded, and cepii.fr
+ * stays approved for BACI.
+ */
+const NOT_CLEARED = ['ecowas.int', 'ustr.gov']
 /** Downloaded in the first data pull, then dropped (SOURCES.md, "Not used"). */
 const DROPPED = ['wcoomd.org', 'naciscdn.org']
 
-/** Publisher names by web address, most specific first. */
+/**
+ * Publisher names by web address, most specific first. An entry is a host
+ * (with its subdomains) or a host followed by the start of a path. GovInfo
+ * hosts both the Federal Register, where the US Trade Representative's notices
+ * appear, and the public laws passed by Congress, such as the one that
+ * extended AGOA, so its paths decide the publisher.
+ */
 const PUBLISHERS: [string, string][] = [
   ['wits.worldbank.org', 'World Bank WITS (World Integrated Trade Solution)'],
   ['worldbank.org', 'World Bank'],
@@ -97,8 +121,11 @@ const PUBLISHERS: [string, string][] = [
   ['ecowas.int', 'ECOWAS Commission'],
   ['au-afcfta.org', 'African Union and AfCFTA Secretariat'],
   ['au.int', 'African Union and AfCFTA Secretariat'],
+  ['congress.gov', 'US Congress'],
+  ['govinfo.gov/content/pkg/PLAW-', 'US Congress'],
+  ['govinfo.gov/content/pkg/FR-', 'US Trade Representative and Federal Register'],
+  ['govinfo.gov', 'US Government Publishing Office (GovInfo)'],
   ['ustr.gov', 'US Trade Representative and Federal Register'],
-  ['govinfo.gov', 'US Trade Representative and Federal Register'],
   ['faolex.fao.org', "FAOLEX (Senegal's Journal officiel)"],
   ['wcoomd.org', 'World Customs Organization'],
   ['naciscdn.org', 'Natural Earth'],
@@ -106,30 +133,56 @@ const PUBLISHERS: [string, string][] = [
 
 export const STATUS_LABEL: Record<SourceStatus, string> = {
   approved: 'Approved',
+  'official-text': 'Not cleared, used only for labeled facts',
   'not-cleared': 'Not cleared, not used',
   dropped: 'Dropped, not used',
   unlisted: 'Not on the approved list',
   code: 'Our code',
 }
 
-const STATUS_ORDER: SourceStatus[] = ['approved', 'not-cleared', 'dropped', 'unlisted', 'code']
+const STATUS_ORDER: SourceStatus[] = ['approved', 'official-text', 'not-cleared', 'dropped', 'unlisted', 'code']
 
 export const isWebLink = (url: string) => /^https?:\/\//i.test(url)
 
-function hostOf(url: string): string | null {
+function parse(url: string): URL | null {
   if (!isWebLink(url)) return null
   try {
-    return new URL(url).hostname.toLowerCase().replace(/^www\./, '')
+    return new URL(url)
   } catch {
     return null
   }
 }
 
+function hostOf(url: string): string | null {
+  return parse(url)?.hostname.toLowerCase().replace(/^www\./, '') ?? null
+}
+
 const within = (host: string, domain: string) => host === domain || host.endsWith(`.${domain}`)
 
+/** The publisher's name for a web address, or null when PUBLISHERS does not know it. */
+function publisherOf(url: string): string | null {
+  const u = parse(url)
+  if (!u) return null
+  const host = u.hostname.toLowerCase().replace(/^www\./, '')
+  const hit = PUBLISHERS.find(([where]) => {
+    const cut = where.indexOf('/')
+    if (cut < 0) return within(host, where)
+    return within(host, where.slice(0, cut)) && u.pathname.startsWith(where.slice(cut))
+  })
+  return hit ? hit[1] : null
+}
+
+/** The group a downloaded file goes in: its publisher, else its site's main domain. */
+const groupNameOf = (url: string, host: string) => publisherOf(url) ?? siteOf(url) ?? host
+
+/**
+ * A host's status before we know what the site cites. Official-text hosts start
+ * as not cleared and not used. groupRows marks a publisher used when a chart
+ * cites one of its files as outside the approved list.
+ */
 function statusOf(host: string): SourceStatus {
   if (APPROVED.some((d) => within(host, d))) return 'approved'
-  if (NOT_CLEARED.some((d) => within(host, d))) return 'not-cleared'
+  if (OFFICIAL_TEXT.some((d) => within(host, d)) || NOT_CLEARED.some((d) => within(host, d))) return 'not-cleared'
   if (DROPPED.some((d) => within(host, d))) return 'dropped'
   return 'unlisted'
 }
@@ -168,8 +221,19 @@ export function toRows(csv: string[][]): ManifestRow[] {
 /**
  * One group per publisher (raw downloads), then one group for the files our
  * scripts made, whose "url" column holds a script path instead of a web link.
+ *
+ * officialTexts are the web addresses that chart files cite on sources marked
+ * "outside_approved_list" (index.json "official_texts"). A not-cleared
+ * publisher with one of them on an official-text host is "Not cleared, used
+ * only for labeled facts", even if most of its files are not used. With no
+ * list, every not-cleared publisher reads "Not cleared, not used".
  */
-export function groupRows(rows: ManifestRow[]): ManifestGroup[] {
+export function groupRows(rows: ManifestRow[], officialTexts: readonly string[] = []): ManifestGroup[] {
+  const cited = new Set<string>()
+  for (const url of officialTexts) {
+    const host = hostOf(url)
+    if (host && OFFICIAL_TEXT.some((d) => within(host, d))) cited.add(groupNameOf(url, host))
+  }
   const groups = new Map<string, ManifestGroup>()
   for (const r of rows) {
     const host = hostOf(r.url)
@@ -181,8 +245,7 @@ export function groupRows(rows: ManifestRow[]): ManifestGroup[] {
       name = CODE_GROUP
       status = 'code'
     } else {
-      const known = PUBLISHERS.find(([d]) => within(host, d))
-      name = known ? known[1] : (siteOf(r.url) ?? host)
+      name = groupNameOf(r.url, host)
       key = name
       status = statusOf(host)
     }
@@ -194,6 +257,9 @@ export function groupRows(rows: ManifestRow[]): ManifestGroup[] {
     } else {
       groups.set(key, { key, name, status, rows: [r] })
     }
+  }
+  for (const g of groups.values()) {
+    if (g.status === 'not-cleared' && cited.has(g.key)) g.status = 'official-text'
   }
   return [...groups.values()].sort(
     (a, b) => STATUS_ORDER.indexOf(a.status) - STATUS_ORDER.indexOf(b.status) || a.name.localeCompare(b.name),

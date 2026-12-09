@@ -1,6 +1,6 @@
-# Queue status (2026-12-08 17:37)
+# Queue status (2026-12-09 12:12)
 
-Done: 103 of 111
+Done: 106 of 114
 
 ## Ready to run
 - T6.3: Full recheck after group and Ramondo feedback
@@ -15,7 +15,4 @@ Done: 103 of 111
 - T7: Build the submission bundle (needs T6.5)
 - T7-UPLOAD: Upload to Blackboard (needs T7)
 - F-20261125-11: After the blocs builder rerun: s7 and s9 rebuild, MANIFEST row (needs F-20261125-10)
-
-## Unprocessed inbox notes
-- s7-restore-approved.md: will be processed next round
 

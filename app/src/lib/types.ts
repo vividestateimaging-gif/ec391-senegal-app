@@ -214,6 +214,12 @@ export interface SiteIndex {
   content: string[]
   /** Config files available in public/data/config, without ".json" (e.g. "peers", "class_links"). */
   config: string[]
+  /**
+   * Web addresses of the official texts outside the approved list that real
+   * charts cite (sources marked "outside_approved_list", DECISIONS.md R3),
+   * sorted. The Methods data dictionary marks their publishers.
+   */
+  official_texts: string[]
   /** Paths under public/data for the Markdown and CSV documents, or null when missing. */
   docs: {
     prompts: string | null

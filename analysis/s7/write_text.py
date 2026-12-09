@@ -39,25 +39,33 @@ def ranks(d: dict) -> str:
 
 # Gate 2, D11: these lines feed the Methods page, so the official texts are named in plain words, never by their
 # decision id. Same list as common.py's G1.9 note and the app's Methods page.
-OFFICIAL_TEXTS = ("ECOWAS, the African Union and AfCFTA Secretariat, USTR and the Federal Register, and Senegal's "
-                  "Journal officiel via FAOLEX")
-# The official texts were never cleared, so the fallbacks are final (DECISIONS.md C3, 8 Dec 2026) and the build runs in
-# the final mode. The cleared wording is kept only for test_g19_modes.py. The fallbacks named here are the sources the
-# charts keep for the same points: the BCEAO chronology (exits), the WTO RTA database (AfCFTA), the WTO preference
-# database (AGOA) and the WTO review's Senegal annex (zone law).
+OFFICIAL_TEXTS = ("ECOWAS, the African Union and AfCFTA Secretariat, USTR and the Federal Register, the US public law on "
+                  "AGOA, and Senegal's Journal officiel via FAOLEX")
+# The official texts were never cleared, so the fallbacks are final (DECISIONS.md C3, 8 Dec 2026). The same evening
+# Cayden restored three facts with a label (R1 to R3), so the build runs in the restored mode. The final wording is kept
+# for test_g19_modes.py. The fallbacks named here are the sources the charts keep for the other points: the BCEAO
+# chronology (exits), the WTO RTA database (AfCFTA), the WTO preference database (AGOA) and the WTO review's Senegal
+# annex (zone law).
 FALLBACKS = ("the BCEAO chronology for the ECOWAS exits, the WTO's agreements database for the AfCFTA, the WTO's "
              f"preference database for AGOA and the {BS['W2']['year']} WTO review for the zone law")
-G19_STATE = {"final": "left out, because we did not get those texts cleared as sources. Where an approved source "
-                      "covers the same point, that source is used instead",
-             "cleared": "shown as normal facts because the professor cleared them"}[c.G19_STATUS]
-G19_HEAD = {"final": "Official texts we did not use (not cleared)",
-            "cleared": "Cleared (official texts the professor approved)"}[c.G19_STATUS]
-G19_INTRO = {"final": (f"We did not get the professor's clearance for official texts ({OFFICIAL_TEXTS}), so the site "
+G19_STATE = {"restored": "left out, except three facts restored with a label (see the section on official texts "
+                         "below)",
+             "final": "left out, because we did not get those texts cleared as sources. Where an approved source "
+                      "covers the same point, that source is used instead"}[c.G19_STATUS]
+G19_HEAD = {"restored": "Official texts: three facts restored with a label, the rest left out",
+            "final": "Official texts we did not use (not cleared)"}[c.G19_STATUS]
+G19_INTRO = {"restored": (f"We did not get the professor's clearance for official texts ({OFFICIAL_TEXTS}), so the site "
+                          "does not rely on them, with one exception. Three facts in this section come back, each "
+                          f"followed by {c.LABEL} where it appears: Senegal's AfCFTA ratification date and trading "
+                          "status (African Union, AfCFTA Secretariat), AGOA's end date (the US public law that set it) "
+                          "and the zone tax with the export-threshold rule (Senegal's zone incentives law). They are "
+                          "dates and legal terms only, and no computed number, rank or chart series rests on them. "
+                          "Every other fact that rested only on an official text is left out, and where an approved "
+                          f"source covers the same point it is shown instead: {FALLBACKS}."),
+             "final": (f"We did not get the professor's clearance for official texts ({OFFICIAL_TEXTS}), so the site "
                        "does not rely on them. Each fact below rested only on one of them and is left out of the "
                        f"charts. Where an approved source covers the same point, it is shown instead: {FALLBACKS}. "
-                       "Items left out:"),
-             "cleared": (f"Official texts ({OFFICIAL_TEXTS}) were approved by the professor as sources for dates and "
-                         "legal status only. Items shown as cleared facts:")}[c.G19_STATUS]
+                       "Items left out:")}[c.G19_STATUS]
 
 # The manifest's task column holds build-task labels that readers can't decode (Gate 2, D11), so the data-quality
 # note says what each one was (reviews/wave1/T1.5.md, and the raw rows' notes in data/MANIFEST.csv). A label not
@@ -97,7 +105,13 @@ row72 = (f"**{tk('s7-agreements')}** Dates and scope: WAEMU signed {c.iso_date(A
          f"{c.iso_date(A['waemu']['treaty_in_force'])} and a customs union since {A['waemu']['cu_date']} "
          f"({sp['688']}). ECOWAS revised treaty signed {c.iso_date(A['ecowas']['revised_signed'])}, in "
          f"force {c.iso_date(A['ecowas']['in_force_wto'])} ({sp['367']}). AfCFTA in force "
-         f"{c.iso_date(A['afcfta']['in_force'])} ({sp['988']}). The preferences matter: in Senegal's top "
+         f"{c.iso_date(A['afcfta']['in_force'])} ({sp['988']}). "
+         + (f"Senegal ratified it on {A['afcfta']['sen_ratified']} but does not yet trade under AfCFTA preferences, "
+            f"because its tariff schedule is not yet in national law {c.LABEL}. "
+            if A["afcfta"]["status_restored"] else "")
+         + (f"AGOA, the US one-way preference, runs to {A['agoa']['end']} under Public Law {A['agoa']['public_law']}, "
+            f"signed on {A['agoa']['signed']} {c.LABEL}. " if A["agoa"]["restored"] else "")
+         + f"The preferences matter: in Senegal's top "
          f"markets the normal MFN duty would average {pct(ma['mfn_weighted'])}. With the best preference each good can "
          f"claim, the duty falls to {pct(ma['after_pref'])} and {pct(ma['duty_free_value'], 0)} of export value could "
          f"enter duty-free (s7-market-access). That is the best case, because the WTO measures each margin against \"the "
@@ -155,7 +169,11 @@ sz = Z["sez"]
 ex = sz["exemptions"]
 row76 = (f"**{tk('s7-sez-regime')}** The Diass zone (created {sz['diass']['month']}) asks firms to invest at least CFAF "
          f"{sz['diass']['invest']} million, create {sz['diass']['jobs']} jobs and export {sz['diass']['export']}% of "
-         f"turnover, and the old free export enterprises had to export {sz['efe_reexport']}% of output. The WTO calls "
+         f"turnover, and the old free export enterprises had to export {sz['efe_reexport']}% of output. "
+         + (f"Law {sz['law_tax']} on zone incentives adds that approved zone firms pay a {sz['domestic_tax']}% tax on "
+            f"the turnover they make inside Senegal and can have their approval withdrawn if they miss the export "
+            f"threshold {c.LABEL}. " if sz["domestic_tax_restored"] else "")
+         + f"The WTO calls "
          f"the zone regimes Senegal's main export-promotion tools, but its {BS['W2']['year']} review gives no count of "
          f"zone firms, jobs or exports. Its table of tax exemptions under all incentive regimes (CFAF "
          f"{fmt(ex['last_total'])} billion in {ex['last_year']}, {pct(ex['last_pct_revenue'])} of fiscal revenue, "
@@ -237,6 +255,10 @@ dq = [
     f"says the Council of Ministers may change it. The {TPR_YEAR} WTO review gives a change of four-digit tariff "
     f"heading or {A['waemu']['origin_pct']}% regional value added (para {A['waemu']['origin_para']}). We show the "
     f"{TPR_YEAR} rule and keep the older one in the chart note.",
+    "- The IMF's 2025 paper on WAEMU trade integration (a Selected Issues paper, reprinted in its WAEMU country report) "
+    "says all WAEMU members are AfCFTA parties and that implementation \"remains work in progress\" in WAEMU members, "
+    "but it names no country's ratification date or trading status. So Senegal's AfCFTA ratification date and trading "
+    "status rest on the African Union and the AfCFTA Secretariat, labeled as official text.",
 ]
 
 # ---------------------------------------------------------------- official texts (not cleared, left out)
@@ -253,12 +275,18 @@ for it in items:
     if gk not in groups:
         groups[gk] = {**it, "n": 0}
     groups[gk]["n"] += 1
-pend_lines = []
+restored_lines, left_lines = [], []
 for (ch, g), it in groups.items():
     text = GROUPED.get(g) or it["text"]
     if g in GROUPED and GROUPED[g]:
         text = f"{text}, {it['n']} cells"
-    pend_lines.append(f"- {ch}: {text} (source: {it['source']}, {it['url']})")
+    line = f"- {ch}: {text} (source: {it['source']}, {it['url']})"
+    (restored_lines if it["status"] == "restored" else left_lines).append(line)
+if c.G19_STATUS == "restored":
+    g19_block = (["Restored, each followed by the label where it appears:", ""] + (restored_lines or ["- none"])
+                 + ["", "Left out:", ""] + (left_lines or ["- none"]))
+else:
+    g19_block = left_lines or ["- none"]
 
 # ---------------------------------------------------------------- class links
 links = json.loads((c.CONFIG / "class_links.json").read_text(encoding="utf-8"))
@@ -286,7 +314,7 @@ for label, ans, ch in rows:
     lines.append(f"| {label} | {ans} | {ch} |")
 lines += ["", "## Ranks in this section (1 = best as stated, always of N)", ""] + rank_lines
 lines += ["", "## Data-quality notes (for the Methods page and the AI checks)", ""] + dq
-lines += ["", f"## {G19_HEAD}", "", G19_INTRO, ""] + (pend_lines or ["- none"])
+lines += ["", f"## {G19_HEAD}", "", G19_INTRO, ""] + g19_block
 lines += ["", "## Class links (for the From class boxes, from config/class_links.json)", ""] + cl
 text = "\n".join(lines) + "\n"
 for ln in lines:
@@ -296,5 +324,5 @@ for ln in lines:
 for i, ln in enumerate(text.splitlines(), 1):  # every line as written, the pending list and class links too (D11)
     c.check_internal_ids_line(ln, f"takeaways.md line {i}")
 OUT.write_text(text, encoding="utf-8")
-print("wrote", OUT.relative_to(c.ROOT), len(text), "characters,", len(pend_lines), "official-text items",
-      "left out" if c.G19_STATUS == "final" else "shown")
+print("wrote", OUT.relative_to(c.ROOT), len(text), "characters,", len(restored_lines), "official-text items restored,",
+      len(left_lines), "left out")

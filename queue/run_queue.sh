@@ -88,7 +88,9 @@ while [ "$round" -lt "$MAX_ROUNDS" ]; do
   # Any kind of usage cap ("session limit", "usage limit", "weekly limit", "rate limit").
   # A capped round doesn't count toward MAX_ROUNDS, and we wait until the reset
   # time Claude reports (plus 3 minutes), or LIMIT_SLEEP if no time is given.
-  if echo "$out" | grep -qiE "hit your .*limit|session limit|usage limit|weekly limit|rate limit|limit reached|resets [0-9]|resets at|429"; then
+  # Only look at the last 3 lines, where the CLI prints its own limit message.
+  # The round's summary can mention "usage limit" in passing (Dec 8 false positive).
+  if echo "$out" | tail -3 | grep -qiE "you've hit your|hit your .*limit|limit reached|resets [0-9]|resets at|rate_limit_error|API Error: 429"; then
     round=$((round - 1))
     wait_s=$($PY - "$out" "$LIMIT_SLEEP" <<'PYEOF'
 import re, sys, datetime

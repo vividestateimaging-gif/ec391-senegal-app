@@ -6,16 +6,23 @@ citation tag, so no number is typed. Source URLs and retrieved dates come from t
 source columns or from data/MANIFEST.csv. Ranks use 1 = best as stated and always say "of N".
 
 G1.9 switch. Facts that rest only on official texts (ECOWAS, African Union and AfCFTA Secretariat, USTR and the
-Federal Register, Senegal's Journal officiel via FAOLEX) go through official(). Ramondo never answered on these
-texts, so under G3.13 the fallbacks became final on 8 Dec 2026 (DECISIONS.md C3): the site does not rely on them.
-G19_STATUS below is "final":
-  "final"    (the build) the item is dropped and its source left out, so only the approved fallback stays
-             (BCEAO chronology, WTO RTA and preference databases, WTO 2017 review). write_chart() stops if a chart
-             still cites one of the official-text hosts.
-  "cleared"  kept only so test_g19_modes.py can check that the other branch still builds: the item would be shown
-             as a normal fact. G3.13 made the fallbacks final, so the build does not use it.
-The old "pending" mode (items tagged "(pending clearance)", charts flagged pending_clearance ["G1.9"]) is retired,
-and write_chart() stops if a chart still carries that field.
+Federal Register, Senegal's Journal officiel via FAOLEX, the US public law on AGOA) go through official(). Ramondo
+never answered on these texts, so under G3.13 the fallbacks became final on 8 Dec 2026 (DECISIONS.md C3). The same
+evening Cayden made an exception for three facts only (DECISIONS.md R1 to R3): Senegal's AfCFTA status, AGOA's end
+date and the zone tax. They come back, each followed inline by LABEL below, with their chart sources marked
+"outside_approved_list": true and LABEL in the chart note. Everything else C3 cut stays cut (R2).
+G19_STATUS below is "restored":
+  "restored" (the build) the items whose key is in RESTORED are shown with LABEL, and their sources are added marked.
+             Every other item is dropped with its source, so only the approved fallback stays (BCEAO chronology,
+             WTO RTA and preference databases, WTO 2017 review).
+  "final"    kept only so test_g19_modes.py can check that the site still builds without the three facts, as it did
+             before the exception: every item is dropped.
+write_chart() stops if a chart cites an official text without marking it, marks a source on a host the exception
+does not allow, carries a marked source without LABEL in its note or without a labeled fact, or carries LABEL with no
+marked source. scripts/validate_charts.py applies the same host and note rules to every chart.
+Retired: "pending" (items tagged "(pending clearance)", charts flagged pending_clearance ["G1.9"], and write_chart()
+stops if a chart still carries that field), "rejected", and "cleared" (official texts shown as approved sources,
+which the validator now refuses).
 """
 from __future__ import annotations
 
@@ -41,38 +48,69 @@ FOCUS = "SEN"
 SSA_CODE = "SSF"
 
 # ---------------------------------------------------------------------------------------------
-# G1.9: official texts not cleared, fallbacks final since 8 Dec 2026 (DECISIONS.md C3).
+# G1.9: official texts not cleared, fallbacks final since 8 Dec 2026 (DECISIONS.md C3), except three facts restored
+# with a label the same evening (DECISIONS.md R1 to R3).
 # ---------------------------------------------------------------------------------------------
-G19_STATUS = "final"  # "final" (the build) | "cleared" (test_g19_modes.py only)
-G19_MODES = ("final", "cleared")
-# Hosts of the official texts (SOURCES.md, "Not cleared, fallbacks final"). In final mode no s7 chart may cite them.
-OFFICIAL_HOSTS = ("ecowas.int", "au.int", "au-afcfta.org", "ustr.gov", "govinfo.gov", "faolex.fao.org")
+G19_STATUS = "restored"  # "restored" (the build) | "final" (test_g19_modes.py only)
+G19_MODES = ("restored", "final")
+# Hosts of every official text the section has met (SOURCES.md, "Not cleared, fallbacks final", and the public law).
+OFFICIAL_HOSTS = ("ecowas.int", "au.int", "au-afcfta.org", "ustr.gov", "govinfo.gov", "congress.gov", "faolex.fao.org")
+# R3: the hosts a marked source may use (the same list as scripts/validate_charts.py OFFICIAL_TEXT_DOMAINS). ECOWAS
+# and USTR texts stay out (R2).
+RESTORED_HOSTS = ("congress.gov", "govinfo.gov", "au.int", "au-afcfta.org", "faolex.fao.org")
+# R3: the words that follow every restored fact, always the same, and the field that marks its chart sources.
+LABEL = "(official text, outside the course's approved source list)"
+OUTSIDE_FIELD = "outside_approved_list"
+# R1: the only items shown in "restored" mode, by official() key. The "only Ghana and Nigeria" sentence may come back
+# "if it fits in one sentence" (R1), so it is the fourth key. Every other key (the ECOWAS chair, the USTR designation and
+# poultry quote, the ECOWAS exit and summit texts, the AfCFTA zone-goods rule, the AfCFTA stage column, the zone law's
+# own target list, a Guinea-Bissau suspension) is dropped.
+RESTORED = {
+    "afcfta_senegal_stage": "Senegal's AfCFTA ratification date and trading status (African Union, AfCFTA Secretariat)",
+    "afcfta_trading_west_africa": "which West African countries trade under the AfCFTA so far (AfCFTA Secretariat)",
+    "agoa_extension": "AGOA's end date and the public law that set it (Public Law 119-103)",
+    "sez_law_terms": "the zone tax on sales inside Senegal and the export-threshold rule (Law 2017-07)",
+}
 
-_pending_log: list[dict] = []  # every official-text item met, so takeaways.md can list what was left out
+_pending_log: list[dict] = []  # every official-text item met, so takeaways.md can list what was restored or left out
 _written: dict[str, str] = {}  # chart id -> script that wrote it
 
 
-def official(text: str, key: str, chart_id: str, source: dict) -> str | None:
-    """Text that rests only on an official text (G1.9). Returns the text to show, or None to drop it.
-
-    In final mode every item is dropped. Each call is logged, and write_pending() saves the log, so takeaways.md can
-    list the facts left out and the sources they came from.
-    """
+def restored(key: str) -> bool:
+    """True if the item with this key is shown in the current mode (one of the three restored facts)."""
     if G19_STATUS not in G19_MODES:
         raise ValueError(f"G19_STATUS must be one of {G19_MODES}, not {G19_STATUS!r}")
-    item = {"key": key, "chart": chart_id, "text": text, "source": source["name"], "url": source["url"],
-            "status": G19_STATUS}
+    return G19_STATUS == "restored" and key in RESTORED
+
+
+def official(text: str, key: str, chart_id: str, source: dict | list[dict]) -> str | None:
+    """Text that rests only on an official text (G1.9). Returns the text to show, followed by LABEL, or None to drop it.
+
+    Only the restored keys are shown, and only in "restored" mode. Each call is logged with whether it was shown, and
+    write_pending() saves the log, so takeaways.md can list the facts restored and the facts left out with their
+    sources. The caller adds the sources with marked() when the text is shown.
+    """
+    sources = [source] if isinstance(source, dict) else list(source)
+    show = restored(key)
+    item = {"key": key, "chart": chart_id, "text": text, "source": " and ".join(s["name"] for s in sources),
+            "url": " ".join(s["url"] for s in sources), "status": "restored" if show else "left out"}
     if not any(p["key"] == key and p["chart"] == chart_id for p in _pending_log):
         _pending_log.append(item)
-    if G19_STATUS == "final":
-        return None
-    return text
+    return f"{text} {LABEL}" if show else None
 
 
-def official_host(url: str) -> bool:
-    """True if a URL is on one of the official-text hosts that were not cleared."""
+def marked(*sources: dict) -> list[dict]:
+    """Chart sources for a restored fact: copies marked as official text outside the approved list (R3)."""
+    for s in sources:
+        if not any(official_host(s["url"], d) for d in RESTORED_HOSTS):
+            raise ValueError(f"{s['name']}: {s['url']} is not on a host the exception allows {RESTORED_HOSTS}")
+    return [{**s, OUTSIDE_FIELD: True} for s in sources]
+
+
+def official_host(url: str, domain: str | None = None) -> bool:
+    """True if a URL is on one of the official-text hosts (or on the one domain given)."""
     host = (urlparse(url).hostname or "").lower()
-    return any(host == d or host.endswith("." + d) for d in OFFICIAL_HOSTS)
+    return any(host == d or host.endswith("." + d) for d in ((domain,) if domain else OFFICIAL_HOSTS))
 
 
 def para(cite: str) -> str:
@@ -429,6 +467,35 @@ def _clean(obj):
     return obj
 
 
+def check_official(chart: dict) -> None:
+    """R3 in one chart: an official-text source must be marked, a marked source must sit on an allowed host (and only in
+    "restored" mode), a chart with a marked source must carry LABEL in its note and after at least one fact in its
+    text, and LABEL may not appear without a marked source."""
+    cid = chart["id"]
+    marked_src = []
+    for s in chart["sources"]:
+        flag = s.get(OUTSIDE_FIELD)
+        if OUTSIDE_FIELD in s and flag is not True:
+            raise ValueError(f"chart {cid}: {OUTSIDE_FIELD} must be true when present, not {flag!r} ({s['name']})")
+        if flag is True:
+            if G19_STATUS != "restored":
+                raise ValueError(f"chart {cid}: a marked official-text source in {G19_STATUS!r} mode: {s['url']}")
+            if not any(official_host(s["url"], d) for d in RESTORED_HOSTS):
+                raise ValueError(f"chart {cid}: marked source on a host the exception does not allow: {s['url']}")
+            marked_src.append(s)
+        elif official_host(s["url"]):
+            raise ValueError(f"chart {cid} cites an official text without marking it as outside the approved list: "
+                             f"{s['url']}")
+    in_note = LABEL in chart["note"]
+    rest = {k: v for k, v in chart.items() if k not in ("note", "sources")}
+    in_text = any(LABEL in s for _, s in _chart_strings(rest))
+    if marked_src and not (in_note and in_text):
+        raise ValueError(f"chart {cid}: a marked official-text source needs {LABEL!r} after the restored fact and in "
+                         f"the note (in the note: {in_note}, after a fact: {in_text})")
+    if (in_note or in_text) and not marked_src:
+        raise ValueError(f"chart {cid}: carries {LABEL!r} but no source is marked as official text")
+
+
 def write_chart(chart: dict) -> pathlib.Path:
     chart = dict(chart)
     chart.setdefault("section", SECTION)
@@ -467,14 +534,11 @@ def write_chart(chart: dict) -> pathlib.Path:
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", s["retrieved"]):
             raise ValueError(f"chart {cid} source date {s['retrieved']!r}")
     chart["sources"] = dedupe_sources(chart["sources"])
-    # Clearances are final (DECISIONS.md C1 to C3, 8 Dec 2026): the pending_clearance field is retired, and in final
-    # mode a chart may not cite an official text that was not cleared.
+    # Clearances are final (DECISIONS.md C1 to C3, 8 Dec 2026): the pending_clearance field is retired. Official texts
+    # appear only for the three restored facts, marked and labeled (R1 to R3).
     if "pending_clearance" in chart:
         raise ValueError(f"chart {cid}: pending_clearance is retired since the fallbacks became final. Drop the field.")
-    if G19_STATUS == "final":
-        bad = [s["url"] for s in chart["sources"] if official_host(s["url"])]
-        if bad:
-            raise ValueError(f"chart {cid} cites official texts that were not cleared: {bad}")
+    check_official(chart)
     check_internal_ids(chart)
     check_file_paths(chart)
     _written[cid] = chart["script"]
@@ -501,6 +565,6 @@ def read_facts(name: str) -> dict:
 
 def write_pending(name: str, script: str) -> None:
     """Write the G1.9 items met by the charts of one script to facts/pending_<name>.json (the file name is kept from
-    the pending days. In final mode these are the items left out of the charts)."""
+    the pending days). Each item's status says whether it was restored with LABEL or left out."""
     items = [p for p in _pending_log if _written.get(p["chart"]) == script]
     write_facts(f"pending_{name}", {"g19_status": G19_STATUS, "script": script, "items": items})

@@ -3,9 +3,18 @@
 Part A re-derives the headline numbers straight from data/clean/ in a second way and compares them with the
 chart files. Part B checks the numbers that research/policy-brief.md (an AI-written Wave 1 brief) took from the
 2017 WTO Trade Policy Review against the text of the saved PDFs in data/raw/wto/ (read only, nothing is written).
-Part C re-reads the two 2017 zone laws in data/raw/sez_official/ (official texts that were never cleared, so since the
-fallbacks became final on 8 Dec 2026 the site no longer quotes them) to confirm that the laws do not contradict where
-the s7-sez-regime note places BCEAO's fishing and services sectors, from the WTO's summary of the law alone.
+Part C re-reads the two 2017 zone laws in data/raw/sez_official/ (official texts that were never cleared) to confirm
+that the laws do not contradict where the s7-sez-regime note places BCEAO's fishing and services sectors, from the
+WTO's summary of the law alone, and that the zone row restored on 8 Dec 2026 (DECISIONS.md R1 to R3: Law 2017-07's
+tax on sales inside Senegal and its export-threshold rule, labeled as official text) says what the law says.
+Part D re-reads the other restored facts in their saved files (the African Union status list, the AfCFTA Secretariat's
+September 2026 tracker and Public Law 119-103) and checks the chart cells and takeaways that carry them. It also
+checks the page, content/s7.md, which is written by hand: the label after each of its six restored facts (and once
+more where its closing note quotes it), the same dates, law number and tax rate as the saved texts, and nothing from
+the leave-out list.
+Part A also checks the R3 rules on every s7 chart: official-text sources only in the four charts with a restored fact,
+marked, on an allowed host, the label in the note and right after each restored fact, and nothing from the R2
+leave-out list.
 Prints PASS/FAIL per check. Exit code 1 if any check fails.
 
 Run: .venv/bin/python -I analysis/s7/check_numbers.py   (-I because it reads downloaded PDFs)
@@ -13,6 +22,7 @@ Run: .venv/bin/python -I analysis/s7/check_numbers.py   (-I because it reads dow
 from __future__ import annotations
 
 import json
+import logging
 import pathlib
 import re
 import sys
@@ -20,10 +30,29 @@ from urllib.parse import urlparse
 
 import pandas as pd
 
+logging.getLogger("pypdf").setLevel(logging.ERROR)  # font warnings from the government PDFs are noise here
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 CLEAN = ROOT / "data" / "clean"
 CHARTS = ROOT / "charts"
+PAGE = ROOT / "content" / "s7.md"
 fails = 0
+
+# DECISIONS.md R3: the words that follow every restored official-text fact, always the same.
+LABEL = "(official text, outside the course's approved source list)"
+# The words right before each label: the end of each restored fact as the charts word it.
+CHART_FACT_ENDS = ("does not yet trade under AfCFTA preferences", "but not yet under the AfCFTA",
+                   r"signed on \d{1,2} [A-Z][a-z]+ \d{4}", "so not yet trading under it", "but does not yet trade under",
+                   "trade under the AfCFTA so far", "if they miss the export threshold")
+# The same for the page, which is written by hand: the six places a restored fact ends.
+PAGE_FACT_ENDS = (r"ratified it on \d{1,2} [A-Z][a-z]+ \d{4}", "not yet in national law",
+                  r"signed on \d{1,2} [A-Z][a-z]+ \d{4}", "trade under the AfCFTA so far", "if they miss the export threshold")
+# DECISIONS.md R2: official-text facts that stay out of every chart and the page.
+LEFT_OUT = {"the ECOWAS chair": r"chair(?:ed|s)? ECOWAS", "the USTR poultry quote": r"unjustified ban|USTR",
+            "the USTR designation": r"designated Senegal", "the AfCFTA zone-goods rule": r"AfCFTA preferences only if",
+            "the ECOWAS exit-goods statement": r"free-trade treatment", "the bilateral-deals warning":
+            r"bilateral trade deals", "the AfCFTA stage column": r"AfCFTA stage",
+            "the zone law's own target list": r"services in general are a target"}
 
 
 def check(label: str, ok: bool, detail: str = "") -> None:
@@ -188,16 +217,40 @@ def part_a() -> None:
           str(bop))
 
     # --- every s7 chart: the fallbacks are final (DECISIONS.md C3, 8 Dec 2026), so no chart carries the retired
-    # pending_clearance field or says "pending clearance" anywhere, and none cites an official text that was not cleared.
-    official = ("ecowas.int", "au.int", "au-afcfta.org", "ustr.gov", "govinfo.gov", "faolex.fao.org")
+    # pending_clearance field or says "pending clearance" anywhere. Official texts appear only for the three restored
+    # facts (R1 to R3): marked sources on the allowed hosts, in the four charts below and nowhere else, the label in the
+    # note and right after each restored fact. The label must follow one of the restored facts' own wordings.
+    official = ("ecowas.int", "au.int", "au-afcfta.org", "ustr.gov", "govinfo.gov", "congress.gov", "faolex.fao.org")
+    expected_hosts = {"s7-agreements": {"au.int", "au-afcfta.org", "govinfo.gov"},
+                      "s7-integration-stages": {"au.int", "au-afcfta.org"},
+                      "s7-bloc-members": {"au-afcfta.org"}, "s7-sez-regime": {"faolex.fao.org"}}
+    label, fact_ends, left_out = LABEL, CHART_FACT_ENDS, LEFT_OUT
+
+    def host(url: str) -> str:
+        h = (urlparse(url).hostname or "").lower()
+        return next((d for d in official if h == d or h.endswith("." + d)), "")
+
     for p in sorted(CHARTS.glob("s7-*.json")):
         c = json.loads(p.read_text(encoding="utf-8"))
         says = "pending clearance" in json.dumps(c, ensure_ascii=False).lower()
-        hosts = [s["url"] for s in c["sources"]
-                 if any((urlparse(s["url"]).hostname or "") in (d, "www." + d)
-                        or (urlparse(s["url"]).hostname or "").endswith("." + d) for d in official)]
-        check(f"{p.stem}: no pending tag or field, no official-text source", not says and "pending_clearance" not in c
-              and not hosts, f"text {says}, field {'pending_clearance' in c}, official hosts {hosts}")
+        check(f"{p.stem}: no pending tag or field", not says and "pending_clearance" not in c,
+              f"text {says}, field {'pending_clearance' in c}")
+        off = [s for s in c["sources"] if host(s["url"])]
+        got = {host(s["url"]) for s in off}
+        text = json.dumps({k: v for k, v in c.items() if k not in ("sources", "note")}, ensure_ascii=False)
+        n_label = text.count(label)
+        follows = [bool(re.search("(?:" + "|".join(fact_ends) + r")\s*$", text[:m.start()]))
+                   for m in re.finditer(re.escape(label), text)]
+        if p.stem in expected_hosts:
+            check(f"{p.stem}: restored official texts marked, on the allowed hosts, label in the note and after "
+                  f"each restored fact", got == expected_hosts[p.stem]
+                  and all(s.get("outside_approved_list") is True for s in off) and label in c["note"]
+                  and n_label >= 1 and all(follows), f"hosts {sorted(got)}, labels {n_label}, follow a fact {follows}")
+        else:
+            check(f"{p.stem}: no official-text source and no label", not off and label not in json.dumps(c),
+                  f"official hosts {sorted(got)}")
+        hits = sorted(k for k, pat in left_out.items() if re.search(pat, json.dumps(c, ensure_ascii=False)))
+        check(f"{p.stem}: nothing from the leave-out list comes back", not hits, str(hits))
 
 
 def pdf_text(path: pathlib.Path) -> str:
@@ -256,9 +309,10 @@ def part_b() -> None:
 
 
 def part_c() -> None:
-    """The zone law's own target list, read from the two 2017 laws (official texts, never cleared, so the site no
-    longer quotes them): the laws must not contradict where zones_restrictions.py places BCEAO's fishing and services
-    sectors from the WTO's summary of the law alone."""
+    """The zone law's own target list, read from the two 2017 laws (official texts, never cleared, so the site does
+    not quote it): the laws must not contradict where zones_restrictions.py places BCEAO's fishing and services
+    sectors from the WTO's summary of the law alone. Then the zone row restored on 8 Dec 2026 (R1): Law 2017-07's tax
+    on sales inside Senegal and its export-threshold rule must be what the law says, labeled as official text."""
     l6 = ROOT / "data/raw/sez_official/faolex_sen165640.pdf"   # Law 2017-06, the zones
     l7 = ROOT / "data/raw/sez_official/faolex_sen165641.pdf"   # Law 2017-07, the incentives
     if not (l6.exists() and l7.exists()):
@@ -279,19 +333,125 @@ def part_c() -> None:
           not re.search(r"p[êe]che|halieuti|poisson", f"{t6} {t7}", flags=re.I) and "agrobusiness" in t6
           and bool(defs) and "agro" not in defs.group(0).lower() and "agro" not in t7.lower(),
           f"definitions found {bool(defs)}")
-    # The final build no longer quotes the law. The note places fishing and services from the WTO's summary alone (its
+    # The build does not quote the target list. The note places fishing and services from the WTO's summary alone (its
     # agribusiness and medical services may partly cover them), which the three checks above show the law does not
     # contradict.
     note = chart("s7-sez-regime")["note"]
     check("zone chart note places fishing and services from the WTO's summary, without quoting the law",
           "which its agribusiness and medical services may partly cover" in note
           and "zone law itself" not in note and "services in general are a target" not in note)
+    # The restored zone row, read here a second way (dots stand for the law's curly apostrophes and soft hyphens).
+    tax = re.search(r"chiffre d.affaires sur le territoire douanier national, il lui est appliqu. une taxe "
+                    r"suppl.mentaire de (\d+) ?%", t7)
+    wd = re.search(r"L.agr.ment accord. aux entreprises exon.r.es peut faire l.objet de retrait pour non.respect des "
+                   r"crit.res d..ligibilit., notamment celui relatif au seuil d.exportation", t7)
+    rows = [r for r in chart("s7-sez-regime")["data"]["rows"] if r[1].startswith("Domestic sales and export rule")]
+    cell = rows[0][2] if len(rows) == 1 else ""
+    check("restored zone row: Law 2017-07's tax on sales inside Senegal and its withdrawal rule, labeled",
+          bool(tax) and bool(wd) and len(rows) == 1 and "2017-07" in rows[0][1]
+          and f"pay a {tax.group(1)}% tax on the turnover they make inside Senegal" in cell
+          and "can have their approval withdrawn if they miss the export threshold" in cell
+          and cell.endswith("(official text, outside the course's approved source list)"),
+          f"tax {tax.group(1) if tax else None}, withdrawal clause found {bool(wd)}, rows {len(rows)}")
+
+
+def part_d() -> None:
+    """The other restored facts (R1), re-read in their saved files without common.py or the facts files: Senegal's
+    AfCFTA ratification date (African Union status list), its trading status and the West African countries that trade
+    under the AfCFTA (AfCFTA Secretariat, September 2026), and AGOA's end date with the law's number and signing date
+    (Public Law 119-103). The law changes only the year of AGOA's general end date, so the date it replaces is read in
+    the May 2026 proclamation (Federal Register, read to check only, never cited on the site). Then the page."""
+    au = ROOT / "data/raw/african_union/36437-sl-AGREEMENT_ESTABLISHING_THE_AFRICAN_CONTINENTAL_FREE_TRADE_AREA_1.pdf"
+    sec = ROOT / "data/raw/afcfta_secretariat/etat_des_lieux_offres_tarifaires_septembre_2026.txt"
+    pl = ROOT / "data/raw/us_public_law_119_103/PLAW-119publ103.pdf"
+    pr = ROOT / "data/raw/us_gov_agoa/federal_register_2026-10398.pdf"  # the May 2026 proclamation, checked, not cited
+    if not (au.exists() and sec.exists() and pl.exists() and pr.exists()):
+        print("info restored-fact files not on this machine, part D skipped")
+        return
+    ag = chart("s7-agreements")
+    afc_cell = [r for r in ag["data"]["rows"] if r[0].startswith("African Continental Free Trade Area")][0][-1]
+    agoa_cell = [r for r in ag["data"]["rows"] if "(AGOA)" in r[0]][0][-1]
+    m = re.search(r"\d{1,2} Senegal (\d{2})/(\d{2})/(\d{4}) (\d{2})/(\d{2})/(\d{4})", pdf_text(au))
+    rat = pd.Timestamp(f"{m.group(6)}-{m.group(5)}-{m.group(4)}") if m else None
+    check("AU status list: Senegal's ratification date is the one in the agreements table",
+          rat is not None and f"ratified on {rat.day} {rat.strftime('%B')} {rat.year}" in afc_cell,
+          f"{rat.date() if rat is not None else None} vs {afc_cell[:120]}")
+    steps = {int(k): blk.splitlines() for k, blk in re.findall(r"Étape 0(\d)\n(.*?)\n—", sec.read_text(encoding="utf-8"),
+                                                                 flags=re.S)}
+    west = ("Bénin", "Burkina Faso", "Cap-Vert", "Côte d’Ivoire", "Gambie", "Ghana", "Guinée", "Guinée-Bissau", "Libéria",
+            "Mali", "Niger", "Nigeria", "Sénégal", "Sierra Leone", "Togo")
+    sen_steps = sorted(k for k, names in steps.items() if "Sénégal" in names)
+    check("AfCFTA Secretariat: Senegal adopted its schedule but has not put it into national law, so it is not trading",
+          5 in sen_steps and 3 not in sen_steps and 4 not in sen_steps
+          and "has not yet put its tariff schedule into national law" in afc_cell
+          and "does not yet trade under AfCFTA preferences" in afc_cell, f"Senegal in steps {sen_steps}")
+    trading = sorted(n for n in steps.get(4, []) if n in west)
+    check("AfCFTA Secretariat: of the 15 West African countries, only Ghana and Nigeria notified trading",
+          trading == ["Ghana", "Nigeria"] and len(west) == 15
+          and "Only Ghana and Nigeria, of these 15 West African countries, trade under the AfCFTA so far"
+          in chart("s7-bloc-members")["takeaway"], str(trading))
+    txt = pdf_text(pl)
+    num = re.search(r"Public Law (\d+)[–-](\d+) \d+th Congress", txt)
+    ap = re.search(r"Approved ([A-Z][a-z]+) (\d{1,2}), (\d{4})\.", txt)
+    s2008 = re.search(r"SEC\. 2008\. EXTENSION OF AFRICAN GROWTH AND OPPORTUNITY ACT\.(.*?)SEC\. 2009\.", txt)
+    s2008_text = s2008.group(1) if s2008 else ""
+    # AGOA's general end date sits in Trade Act section 506B and AGOA section 112(g). Section 2008 changes only its year
+    # there, so the day and month come from the date it replaces, read in the May 2026 proclamation (Federal Register,
+    # read here to check only, never cited). The one full date in section 2008 belongs to the regional apparel program
+    # and must agree.
+    swaps = [re.search(pat + r" is amended by striking \W{1,2}(\d{4})\W{1,2} and inserting \W{1,2}(\d{4})\W{1,2}",
+                       s2008_text)
+             for pat in (r"Section 506B of the Trade Act of 1974 \(19 U\.S\.C\. 2466b\)",
+                         r"Section 112\(g\) of the African Growth and Opportunity Act \(19 U\.S\.C\. 3721\(g\)\)")]
+    years = {m.groups() for m in swaps if m}
+    before = re.search(r"Trade Act shall remain in effect through ([A-Z][a-z]+) (\d{1,2}), (\d{4})", pdf_text(pr))
+    end = None
+    if all(swaps) and len(years) == 1 and before and next(iter(years))[0] == before.group(3):
+        end = (int(before.group(2)), before.group(1), next(iter(years))[1])
+    until = re.search(r"until ([A-Z][a-z]+) (\d{1,2}), (\d{4})", s2008_text)
+    check("Public Law 119-103: AGOA's end date is the date it replaces with the new year in sections 506B and 112(g), "
+          "and the regional apparel program agrees",
+          end is not None and bool(until) and (int(until.group(2)), until.group(1), until.group(3)) == end,
+          f"years {sorted(years)}, replaced {before.groups() if before else None}, apparel "
+          f"{until.groups() if until else None}")
+    ok = bool(num and ap and end)
+    check("Public Law 119-103: number, signing date and AGOA end date are the ones in the agreements table",
+          ok and f"Public Law {num.group(1)}-{num.group(2)}" in agoa_cell
+          and f"signed on {int(ap.group(2))} {ap.group(1)} {ap.group(3)}" in agoa_cell
+          and f"extended to {end[0]} {end[1]} {end[2]}" in agoa_cell,
+          f"{num.groups() if num else None}, {ap.groups() if ap else None}, {end}")
+    # The page is written by hand, so no build checks it. The label must follow each of its six restored facts and
+    # appear once more only where the closing note quotes it. The facts must carry the dates and law number read above
+    # and the zone chart's tax rate (checked against the law in part C). Nothing from the leave-out list may come back.
+    page = PAGE.read_text(encoding="utf-8")
+    marks = list(re.finditer(re.escape(LABEL), page))
+    after = [m for m in marks if re.search("(?:" + "|".join(PAGE_FACT_ENDS) + r")\s*$", page[:m.start()])]
+    quoted = [m for m in marks if page[m.start() - 1:m.start()] == '"' and page[m.end():m.end() + 1] == '"']
+    check("page: the label follows each of the 6 restored facts and appears once more, quoted in the closing note",
+          len(after) == 6 and len(quoted) == 1 and len(marks) == 7,
+          f"{len(marks)} labels, {len(after)} after a fact, {len(quoted)} quoted")
+    zone = [r for r in chart("s7-sez-regime")["data"]["rows"] if r[1].startswith("Domestic sales and export rule")]
+    rate = re.search(r"pay a (\d+)% tax on the turnover they make inside Senegal", zone[0][2]) if len(zone) == 1 else None
+    want = [f"only {' and '.join(trading)} trade under the AfCFTA so far {LABEL}"]
+    if rat is not None:
+        want.append(f"Senegal ratified it on {rat.day} {rat.strftime('%B')} {rat.year} {LABEL}")
+    if ok:
+        want.append(f"AGOA was extended to {end[0]} {end[1]} {end[2]} by Public Law "
+                    f"{num.group(1)}-{num.group(2)}, signed on {int(ap.group(2))} {ap.group(1)} {ap.group(3)} {LABEL}")
+    if rate:
+        want.append(f"pay a {rate.group(1)}% tax on the turnover they make inside Senegal")
+    missing = [w for w in want if w not in page]
+    check("page: the restored facts carry the saved texts' dates, law number and tax rate",
+          rat is not None and ok and bool(rate) and not missing, f"missing {missing}")
+    hits = sorted(k for k, pat in LEFT_OUT.items() if re.search(pat, page))
+    check("page: nothing from the leave-out list comes back", not hits, str(hits))
 
 
 def main() -> int:
     part_a()
     part_b()
     part_c()
+    part_d()
     print(f"\n{fails} check(s) failed")
     return 1 if fails else 0
 

@@ -8,7 +8,10 @@
 //    and ../data/MANIFEST.csv into app/public/data/ (wiped first). Stops if a
 //    file in ../charts/ is a mock or test chart, or still has the retired
 //    "pending_clearance" field (charts/SCHEMA.md, DECISIONS.md C1 to C4).
-// 3. Writes app/public/data/index.json, the list the pages load charts from.
+// 3. Writes app/public/data/index.json, the list the pages load charts from,
+//    plus "official_texts": the web addresses of the official texts outside the
+//    approved list that real charts cite (sources marked
+//    "outside_approved_list", DECISIONS.md R3), for the Methods data dictionary.
 //
 // Flags (never used by `npm run build`):
 //   --mock      also add the 3 mock charts in app/mock/ (npm run dev:mock)
@@ -70,6 +73,9 @@ function readJson(file) {
 
 const charts = []
 const seen = new Map()
+// Official texts outside the approved list that real charts cite. The validator
+// allows them only on sources marked this way, with the label in the chart.
+const officialTexts = new Set()
 
 function addChart(file, kind) {
   const c = readJson(file)
@@ -91,6 +97,11 @@ function addChart(file, kind) {
   if (seen.has(id)) fail(`two chart files share the id '${id}': ${seen.get(id)} and ${rel(file)}`)
   seen.set(id, rel(file))
   fs.copyFileSync(file, path.join(OUT, 'charts', `${id}.json`))
+  if (kind === 'real' && Array.isArray(c?.sources)) {
+    for (const s of c.sources) {
+      if (s && s.outside_approved_list === true && typeof s.url === 'string') officialTexts.add(s.url)
+    }
+  }
   const strings = (v) => (Array.isArray(v) ? v.filter((x) => typeof x === 'string' && x.trim()) : [])
   charts.push({
     id,
@@ -155,6 +166,7 @@ const index = {
   charts,
   content,
   config,
+  official_texts: [...officialTexts].sort(),
   docs,
 }
 fs.writeFileSync(path.join(OUT, 'index.json'), `${JSON.stringify(index, null, 2)}\n`)
@@ -162,6 +174,7 @@ fs.writeFileSync(path.join(OUT, 'index.json'), `${JSON.stringify(index, null, 2)
 const mockCount = charts.filter((c) => c.mock).length
 log(
   `Wrote public/data/index.json: ${charts.length} chart file(s)${mockCount ? ` (${mockCount} mock or test)` : ''}, ` +
-    `${content.length} page text file(s), config: ${config.join(', ') || 'none'}.`,
+    `${content.length} page text file(s), config: ${config.join(', ') || 'none'}, ` +
+    `${officialTexts.size} official text(s) outside the approved list cited with a label.`,
 )
 if (withMock) log('MOCK MODE: mock charts are included. Do not deploy this output.')

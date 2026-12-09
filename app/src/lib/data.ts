@@ -98,6 +98,7 @@ export async function loadIndex(): Promise<SiteIndex> {
     charts: Array.isArray(raw.charts) ? raw.charts.map(toEntry).filter((e): e is ChartIndexEntry => e !== null) : [],
     content: strList(raw.content),
     config: strList(raw.config),
+    official_texts: strList(raw.official_texts),
     docs: {
       prompts: str(docs.prompts),
       other_tools: str(docs.other_tools),

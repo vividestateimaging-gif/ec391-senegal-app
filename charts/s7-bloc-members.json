@@ -155,10 +155,16 @@
    "name": "WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables",
    "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip",
    "retrieved": "2026-11-07"
+  },
+  {
+   "name": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "retrieved": "2026-11-07",
+   "outside_approved_list": true
   }
  ],
- "note": "WAEMU members from the BCEAO's member list, ECOWAS from the WTO RTA database less the three exits, which take effect on 29 January 2025 in the BCEAO chronology. AES = Alliance of Sahel States (BCEAO chronology). Tariffs are WTO tariff profile simple averages. Status checked on 7 November 2026, as recorded in the clean files.",
- "takeaway": "14 of these 15 countries apply the same 12.0% average tariff, including Burkina Faso, Mali and Niger, which left ECOWAS but stay in WAEMU. The exception is Cabo Verde (11.9%, 2024).",
+ "note": "WAEMU members from the BCEAO's member list, ECOWAS from the WTO RTA database less the three exits, which take effect on 29 January 2025 in the BCEAO chronology. AES = Alliance of Sahel States (BCEAO chronology). Tariffs are WTO tariff profile simple averages. Facts marked (official text, outside the course's approved source list) come from an official text: which of these countries trade under the AfCFTA, from the AfCFTA Secretariat's tariff-offer tracker (September 2026). Status checked on 7 November 2026, as recorded in the clean files.",
+ "takeaway": "14 of these 15 countries apply the same 12.0% average tariff, including Burkina Faso, Mali and Niger, which left ECOWAS but stay in WAEMU. The exception is Cabo Verde (11.9%, 2024). Only Ghana and Nigeria, of these 15 West African countries, trade under the AfCFTA so far (official text, outside the course's approved source list).",
  "rubric_rows": [
   "7.3"
  ],

@@ -127,7 +127,8 @@ function HowWeCheck() {
             <a href={repoFile('scripts/validate_charts.py')} target="_blank" rel="noopener noreferrer">
               <code>scripts/validate_charts.py</code>
             </a>
-            ).
+            ). The one exception is the official texts behind three facts in section 7, which it accepts only when the
+            chart labels them as outside the approved list.
           </li>
           <li>
             <strong>Check scripts.</strong> Sections 5, 6, 7 and the case study each have a script that works out the

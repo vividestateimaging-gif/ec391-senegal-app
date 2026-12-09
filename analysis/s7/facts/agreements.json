@@ -95,7 +95,10 @@
    "Signed, not ratified": 1,
    "Trading under it": 2,
    "Ratified, schedule in national law, not yet trading": 2
-  }
+  },
+  "sen_ratified": "12 March 2019",
+  "status_restored": true,
+  "trading_restored": true
  },
  "on_cet": [
   "SEN",
@@ -117,7 +120,9 @@
  "agoa": {
   "end": "31 December 2028",
   "public_law": "119-103",
-  "since": "18 May 2000"
+  "since": "18 May 2000",
+  "signed": "2 September 2026",
+  "restored": true
  },
  "epa_civ_gha": {
   "civ": "3 September 2016",

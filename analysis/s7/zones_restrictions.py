@@ -3,8 +3,10 @@
 Inputs: analysis/s7/facts/brief.json (2017 WTO review, UNCTAD WIR 2019 and 2026, read from research/policy-brief.md),
 analysis/s7/facts/tpr.json (2017 WTO review facts the brief lacks: the free export enterprises' export obligation,
 the 2009-2013 tax exemptions table and the check that the review counts no zone firms, jobs or exports, read from the
-saved PDF by tpr_facts.py), data/clean/policy_case_facts.csv (BCEAO, and official texts that were never cleared: in
-the final mode of G1.9, DECISIONS.md C3, their facts are left out of the charts and only logged),
+saved PDF by tpr_facts.py), data/clean/policy_case_facts.csv (BCEAO, and official texts that were never cleared: their
+facts are left out of the charts and only logged, DECISIONS.md C3, except Law 2017-07's tax on sales inside Senegal and
+its export-threshold rule, restored with the label c.LABEL under R1 to R3 and checked in the saved law by
+official_facts.py, facts/official.json),
 policy_tariffs_duties_faced.csv (Mali as an export market), fdi_sector_flows.csv (read only: BCEAO's 2024 FDI debt
 inflows, the intercompany loans, split into eight sectors over their published total, as section 6 reads them. Equity
 is not split by sector. The old fdi_by_sector.csv framed six of these numbers as net FDI and is no longer read),
@@ -51,7 +53,11 @@ def v(key: str, field: str) -> str:
 LAW_ZONES = re.search(r"Loi n\S* (\d{4}\S\d{2})", cf.loc["sez_law_2017_06", "fact"]).group(1)
 LAW_TAX = re.search(r"Loi n\S* (\d{4}-\d{2})", cf.loc["sez_cit_rate", "fact"]).group(1)
 assert LAW_ZONES == v("sez_law", "law"), f"zone law number: FAOLEX {LAW_ZONES} vs WTO {v('sez_law', 'law')}"
-SRC_SEZ_TAX = fact_source("sez_domestic_sales_tax", f"Senegal, Loi {LAW_TAX} on SEZ incentives (Journal officiel via FAOLEX)")
+SRC_SEZ_TAX = fact_source("sez_domestic_sales_tax", f"Senegal, Law {LAW_TAX} on incentives in special economic zones "
+                                                    f"(Journal officiel, via FAOLEX)")
+# The restored zone terms (R1) must be the ones official_facts.py found in the saved law: the same law and rate.
+ZL = c.read_facts("official")["zone_law"]
+assert (ZL["law"], ZL["tax_pct"]) == (LAW_TAX, int(float(cf.loc["sez_domestic_sales_tax", "value"]))), ZL
 SRC_SEZ_LAW = fact_source("sez_law_2017_06", f"Senegal, Loi {LAW_ZONES} on special economic zones (Journal officiel via FAOLEX)")
 SRC_AFC_SEZ = fact_source("afcfta_sez_rule", "AfCFTA Council of Ministers, regulation on goods from special economic zones")
 
@@ -133,16 +139,19 @@ sez_rows = [
 # Loi 2017-07, Article 3 (FAOLEX sen165641, PDF page 2 of 5): the approval "peut faire l'objet de retrait" (may be
 # withdrawn) for failing the eligibility criteria, notably the export threshold, with the procedure set by regulation.
 # So the firm can lose it, not "loses" it (fix F-20261129-1, quote in reviews/fix/F-20261129-1.md).
-extra = c.official(f"Zone firms also pay a {tax_dom}% tax on turnover they sell inside Senegal, and can have their "
-                   f"approval withdrawn if they miss the export threshold", "sez_law_terms", CID, SRC_SEZ_TAX)
-if extra:
-    sez_rows.insert(5, [law_month, f"Domestic sales and export rule (Loi {LAW_TAX})", extra,
-                        "Journal officiel via FAOLEX", "In force"])
+# Article 9 (PDF page 3) sets the "taxe supplémentaire de 3%" on the part of turnover made inside the national customs
+# territory. Both are read and checked in the saved law by official_facts.py. R1 restores them with the label, as one
+# row placed right after the incentives row it extends (the WTO review names Law 2017-07 but not these two terms).
+sez_terms = c.official(f"Approved zone firms also pay a {tax_dom}% tax on the turnover they make inside Senegal, and "
+                       f"can have their approval withdrawn if they miss the export threshold", "sez_law_terms", CID,
+                       SRC_SEZ_TAX)
+if sez_terms:
+    sez_rows.insert(6, [law_month, f"Domestic sales and export rule (Law {LAW_TAX})", sez_terms,
+                        f"Law {LAW_TAX} (Senegal's official journal, via FAOLEX)", "In force (as published)"])
 afc_rule_date = c.iso_date(cf.loc["afcfta_sez_rule", "date_or_period"])
 extra = c.official("Goods made in special economic zones get AfCFTA preferences only if they meet AfCFTA rules of "
                    "origin", "afcfta_sez_rule", CID, SRC_AFC_SEZ)
-if extra:
-    sez_rows.append([afc_rule_date, "AfCFTA rule on zone goods", extra, "AfCFTA Council of Ministers", "Adopted"])
+assert extra is None, "the AfCFTA zone-goods rule is not a restored fact (R2)"
 
 
 def when_key(s: str) -> float:
@@ -211,15 +220,18 @@ def sh(sector: str) -> str:
     return c.pct(share[sector])
 
 
-# Fishing and services against the law's own list: an official text (G1.9), left out in the final mode.
+# Fishing and services against the law's own list: an official text (G1.9), not among the restored facts (R1), so it
+# stays out in every mode.
 law_targets = c.official(f"The zone law itself (Law {LAW_ZONES}) says services in general are a target as well, and "
                          f"names agribusiness without defining it, so it does not settle whether fishing counts",
                          "sez_law_targets", CID, SRC_SEZ_LAW)
-_official = ("The law's target list, the domestic-sales tax, the export-threshold rule and the AfCFTA rule come from "
-             "official texts")
-official_close = f" {_official}, which the professor cleared as sources." if c.G19_STATUS == "cleared" else ""
+assert law_targets is None, "the zone law's own target list is not a restored fact"
+# R3: the note names the official text behind the restored row, with the label.
+sez_off_note = (f" Facts marked {c.LABEL} come from an official text: the tax on sales inside Senegal and the "
+                f"export-threshold rule, from Law {LAW_TAX} in Senegal's official journal (via FAOLEX)."
+                if sez_terms else "")
 # Gate 3 asks for notes under 1,500 characters. The note was shortened on 30 Nov 2026 with every fact kept
-# (reviews/fix/F-20261129-9.md). Stop if it grows past the limit again. test_g19_modes.py builds the cleared mode too,
+# (reviews/fix/F-20261129-9.md). Stop if it grows past the limit again. test_g19_modes.py builds the final mode too,
 # so the check runs on both wordings.
 NOTE_MAX = 1500
 sez_note = (f"Most terms are from the {BS['W2']['short']}, so they describe the rules in {BS['W2']['year']}. It gives "
@@ -234,7 +246,7 @@ sez_note = (f"Most terms are from the {BS['W2']['short']}, so they describe the 
             f"({sh('Telecommunications services')}) and industry ({sh('Industry')}), which match its "
             f"{TARGET['Telecommunications services']} and {TARGET['Industry']}, or fishing ({sh('Fishing')}) and "
             f"services ({sh('Services')}), which its agribusiness and medical services may partly cover."
-            + (f" {law_targets}." if law_targets else "") + official_close)
+            + sez_off_note)
 if len(sez_note) >= NOTE_MAX:
     raise ValueError(f"the s7-sez-regime note is {len(sez_note)} characters, keep it under {NOTE_MAX}")
 c.write_chart({
@@ -245,8 +257,7 @@ c.write_chart({
     "units": "dates and terms",
     "data": {"columns": ["When", "Regime or rule", "What it offers or requires", "Source", "Status"],
              "rows": sez_rows},
-    "sources": [BS["U2"], BS["W2"], BS["U1"], SRC_BCEAO_SECTORS]
-               + ([SRC_SEZ_LAW, SRC_SEZ_TAX, SRC_AFC_SEZ] if c.G19_STATUS == "cleared" else []),
+    "sources": [BS["U2"], BS["W2"], BS["U1"], SRC_BCEAO_SECTORS] + (c.marked(SRC_SEZ_TAX) if sez_terms else []),
     "note": sez_note,
     "takeaway": (f"Senegal has offered export zones since the {v('zones_1970s', 'decade')}s and replaced its "
                  f"one-zone {v('zesi', 'year')} scheme with a broader zone law in {law_month} (a "
@@ -349,7 +360,9 @@ R.sort(key=lambda z: -z[0])
 rows = [r for _, r in R]
 recent = [r for y, r in R if y >= pd.Timestamp(exit_date).year - 1]
 src = [BS["W2"], BS["U1"], BS["U2"], SRC_BCEAO_BOP, SRC_CHRONO, SRC_PROFILE]
-src += [s for s in (SRC_USTR, SRC_ECOWAS_EXIT, SRC_ECOWAS_WARN) if c.G19_STATUS == "cleared"]
+# R2: the ECOWAS exit-goods statement, the July 2026 bilateral-deals warning and the USTR poultry quote stay out (the
+# poultry ban itself stays, sourced to the WTO), so their official texts are never cited here.
+assert etls is None and warn is None and ustr is None, "an R2 leave-out item came back in s7-restrictions"
 if ustr:
     imports_tail = (" On imports, the oldest sore points are tariffs above Senegal's WTO ceiling and a poultry ban that "
                     "the US now calls unjustified.")
@@ -382,6 +395,7 @@ facts = {
             "zesi_year": v("zesi", "year"), "law": law, "law_month": law_month, "law_date_official": law_date_official,
             "sectors": v("sez_law", "sectors"), "incentive_years": v("sez_incentives", "years"),
             "cit": v("sez_incentives", "cit"), "diass": BF["diass"]["values"], "domestic_tax": tax_dom,
+            "law_tax": LAW_TAX, "domestic_tax_restored": bool(sez_terms),
             "efe_reexport": EFE["values"]["pct"], "efe_reexport_para": EFE["para"],
             "exemptions": {k: EX[k] for k in ("first_year", "last_year", "last_total", "last_pct_revenue",
                                               "last_mining", "mining_share_last", "peak_year", "peak_total")},

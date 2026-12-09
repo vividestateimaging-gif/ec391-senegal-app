@@ -1,22 +1,30 @@
 {
- "g19_status": "final",
+ "g19_status": "restored",
  "script": "analysis/s7/agreements.py",
  "items": [
   {
    "key": "afcfta_senegal_stage",
    "chart": "s7-agreements",
-   "text": "Senegal ratified on 12 March 2019 but has not yet put its tariff schedule into national law, so it does not yet trade under AfCFTA preferences (AU, AfCFTA Secretariat)",
-   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
-   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "status": "final"
+   "text": "It ratified on 12 March 2019 (African Union) but has not yet put its tariff schedule into national law (AfCFTA Secretariat), so it does not yet trade under AfCFTA preferences",
+   "source": "African Union, AfCFTA status list (signature, ratification, deposit) and AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au.int/sites/default/files/treaties/36437-sl-AGREEMENT_ESTABLISHING_THE_AFRICAN_CONTINENTAL_FREE_TRADE_AREA_1.pdf https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "restored"
   },
   {
-   "key": "agoa_designation_extension",
+   "key": "agoa_designation",
    "chart": "s7-agreements",
-   "text": "USTR designated Senegal for 2026, and AGOA was extended to 31 December 2028 by Public Law 119-103",
-   "source": "Federal Register notice on the AGOA extension",
-   "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-18/pdf/2026-19191.pdf",
-   "status": "final"
+   "text": "USTR designated Senegal for 2026",
+   "source": "USTR notice in the Federal Register, AGOA designations for 2026",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-30/pdf/2026-13177.pdf",
+   "status": "left out"
+  },
+  {
+   "key": "agoa_extension",
+   "chart": "s7-agreements",
+   "text": "AGOA was extended to 31 December 2028 by Public Law 119-103, signed on 2 September 2026",
+   "source": "US Congress, Public Law 119-103, extension of the African Growth and Opportunity Act, via GovInfo",
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf",
+   "status": "restored"
   },
   {
    "key": "senegal_ecowas_chair",
@@ -24,15 +32,15 @@
    "text": "Senegal's president has chaired ECOWAS since 19 July 2026",
    "source": "ECOWAS, key decisions of the summit of 19 July 2026",
    "url": "https://www.ecowas.int/key-decisions-of-the-69th-ecowas-summit-of-heads-of-state-and-government-held-on-19-july-2026-in-freetown-sierra-leone/",
-   "status": "final"
+   "status": "left out"
   },
   {
    "key": "afcfta_senegal_stage",
    "chart": "s7-integration-stages",
    "text": "Ratified, tariff schedule adopted but not yet in national law, so not yet trading under it",
-   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
-   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "status": "final"
+   "source": "African Union, AfCFTA status list (signature, ratification, deposit) and AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au.int/sites/default/files/treaties/36437-sl-AGREEMENT_ESTABLISHING_THE_AFRICAN_CONTINENTAL_FREE_TRADE_AREA_1.pdf https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "restored"
   },
   {
    "key": "afcfta_stage_SEN",
@@ -40,7 +48,7 @@
    "text": "Ratified, schedule not yet in national law",
    "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
    "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "status": "final"
+   "status": "left out"
   },
   {
    "key": "afcfta_stage_BEN",
@@ -48,7 +56,7 @@
    "text": "Signed, not ratified",
    "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
    "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "status": "final"
+   "status": "left out"
   },
   {
    "key": "afcfta_stage_BFA",
@@ -56,7 +64,7 @@
    "text": "Ratified, schedule not yet in national law",
    "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
    "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "status": "final"
+   "status": "left out"
   },
   {
    "key": "afcfta_stage_CPV",
@@ -64,7 +72,7 @@
    "text": "Ratified, schedule not yet in national law",
    "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
    "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "status": "final"
+   "status": "left out"
   },
   {
    "key": "afcfta_stage_CIV",
@@ -72,7 +80,7 @@
    "text": "Ratified, schedule not yet in national law",
    "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
    "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "status": "final"
+   "status": "left out"
   },
   {
    "key": "afcfta_stage_GHA",
@@ -80,7 +88,7 @@
    "text": "Trading under it",
    "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
    "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "status": "final"
+   "status": "left out"
   },
   {
    "key": "afcfta_stage_GIN",
@@ -88,7 +96,7 @@
    "text": "Ratified, schedule not yet in national law",
    "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
    "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "status": "final"
+   "status": "left out"
   },
   {
    "key": "afcfta_stage_GNB",
@@ -96,7 +104,7 @@
    "text": "Ratified, schedule not yet in national law",
    "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
    "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "status": "final"
+   "status": "left out"
   },
   {
    "key": "afcfta_stage_LBR",
@@ -104,7 +112,7 @@
    "text": "Ratified, schedule not yet in national law",
    "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
    "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "status": "final"
+   "status": "left out"
   },
   {
    "key": "afcfta_stage_MLI",
@@ -112,7 +120,7 @@
    "text": "Ratified, schedule not yet in national law",
    "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
    "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "status": "final"
+   "status": "left out"
   },
   {
    "key": "afcfta_stage_NER",
@@ -120,7 +128,7 @@
    "text": "Ratified, schedule not yet in national law",
    "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
    "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "status": "final"
+   "status": "left out"
   },
   {
    "key": "afcfta_stage_NGA",
@@ -128,7 +136,7 @@
    "text": "Trading under it",
    "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
    "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "status": "final"
+   "status": "left out"
   },
   {
    "key": "afcfta_stage_SLE",
@@ -136,7 +144,7 @@
    "text": "Ratified, schedule in national law, not yet trading",
    "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
    "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "status": "final"
+   "status": "left out"
   },
   {
    "key": "afcfta_stage_GMB",
@@ -144,7 +152,7 @@
    "text": "Ratified, schedule in national law, not yet trading",
    "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
    "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "status": "final"
+   "status": "left out"
   },
   {
    "key": "afcfta_stage_TGO",
@@ -152,7 +160,15 @@
    "text": "Ratified, schedule not yet in national law",
    "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
    "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
-   "status": "final"
+   "status": "left out"
+  },
+  {
+   "key": "afcfta_trading_west_africa",
+   "chart": "s7-bloc-members",
+   "text": "Only Ghana and Nigeria, of these 15 West African countries, trade under the AfCFTA so far",
+   "source": "AfCFTA Secretariat, status of tariff offers (September 2026)",
+   "url": "https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/",
+   "status": "restored"
   }
  ]
 }

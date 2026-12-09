@@ -9223,3 +9223,133 @@ Cayden's model disclaimer text is in `inbox/processed/ramondo-reply.md`. Use it 
 
 When done, report: files changed, the final "About our sources" text, build/test/validator results, the grep check of remaining hits, and AI-check candidates.
 ```
+
+### 2026-12-08 17:48 | Cayden Khullar | human prompt | session e47a531c-7dcb-4cef-aadd-4d45fd4d2059
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-12-08 17:50 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261208-1 s7 restore | session e47a531c-7dcb-4cef-aadd-4d45fd4d2059
+
+```text
+You are the section-analyst for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Read CLAUDE.md and DECISIONS.md first (especially G1.9, C3, and the new rows R1 to R3 at the bottom). Today is Tue Dec 8 2026. The group review is Wed Dec 9 at 3pm ET, so finish this task in this run.
+
+## Task F-20261208-1
+s7: restore AfCFTA status, AGOA end date and the zone tax with the official-text disclaimer.
+
+### Full task text (Cayden's note, verbatim, saved at inbox/processed/s7-restore-approved.md)
+Cayden, Tue Dec 8, 5:19pm ET (replaces the 5:15pm version of this note): bring back three of the section 7 facts that F-20261129-12 cut, with a clear disclaimer that they come from outside the approved list. Run this before T6.3, in one round.
+
+RESTORE (useful for her questions 7.2 and 7.6):
+1. AfCFTA: Senegal ratified it (12 March 2019) and does not yet trade under AfCFTA preferences, because its tariff schedule is not yet in national law. First try to source it from an approved organization: the IMF paper "Unleashing the Benefits of Intra-African Trade Integration for the WAEMU" (SIP/2025/071, June 2025), the IMF WAEMU Selected Issues (Country Report 25/111), or a World Bank or WTO document. If one supports it, cite that and no disclaimer is needed. Otherwise cite the AU and AfCFTA Secretariat as before, with the disclaimer. The "only Ghana and Nigeria of the 15 trade under AfCFTA so far" sentence may come back with it if it fits in one sentence.
+2. AGOA: extended to 31 Dec 2028 by Public Law 119-103 (signed 2 Sept 2026). Cite the public law (Congress or govinfo), with the disclaimer.
+3. Zone incentives: Law 2017-07's 3% tax on zone firms' sales inside Senegal, and losing approval for missing the export threshold. Cite the Journal officiel via FAOLEX, with the disclaimer. Restore the s7-sez-regime table row.
+
+LEAVE OUT (not worth it for the assignment): the ECOWAS chair, the USTR poultry quote (the ban stays, sourced to the WTO), the AfCFTA zone-goods rule, the ECOWAS exit-goods statement, the July 2026 bilateral-deals warning, and the AfCFTA stage column.
+
+DISCLAIMER:
+- Inline, right after each restored fact: "(official text, outside the course's approved source list)". Keep it short and the same every time.
+- Charts that use them: add the same line to the chart note. The chart schema and validator must allow these sources again for these rows only, and every number in every chart still has to come from an approved source.
+- Methods "About our sources" note: (NOT YOUR JOB, app-builder does it next, from your progress file.)
+- SOURCES.md and DECISIONS.md: already logged by the orchestrator (DECISIONS.md R1 to R3, SOURCES.md "Exception" block). Do not edit them.
+
+### done_when
+(a) 7.2 (and 7.3 where it fits) says Senegal ratified the AfCFTA on 12 March 2019 and does not yet trade under AfCFTA preferences because its tariff schedule is not yet in national law, sourced to an approved IMF, World Bank or WTO document if one supports it (then no disclaimer), otherwise to the AU and AfCFTA Secretariat files already in data/raw with the disclaimer. The progress file says plainly whether the IMF papers covered it, with page and quote.
+(b) 7.2 says AGOA runs to 31 Dec 2028 under Public Law 119-103 (signed 2 Sept 2026), citing the public law on congress.gov or govinfo.gov, with the disclaimer.
+(c) 7.6 has Law 2017-07's 3% tax on zone firms' sales inside Senegal and the approval withdrawal for missing the export threshold, citing FAOLEX, with the disclaimer, and the s7-sez-regime row is back.
+(d) Every restored fact is followed inline by exactly "(official text, outside the course's approved source list)", and every chart using one carries that line in its note. Nothing in the R2 leave-out list comes back.
+(e) scripts/validate_charts.py and charts/SCHEMA.md no longer approve the six official-text hosts (ecowas.int, au.int, au-afcfta.org, ustr.gov, govinfo.gov, faolex.fao.org) in general. They allow congress.gov, govinfo.gov, au.int, au-afcfta.org and faolex.fao.org only on sources explicitly marked as official text (for example a source field "outside_approved_list": true) and only when the chart note carries the disclaimer line. A chart with an unmarked official-text source, or a marked one without the disclaimer, fails. Fix the stale comments in validate_charts.py (about lines 28 and 36, the "pending Ramondo" line and the manifest.ts "PENDING" mention). Show with a tiny throwaway test (scratch script) that the three failure cases fail and the good case passes.
+(f) No number or chart value depends on an official text: a diff_numbers style check (reuse reviews/fix/scratch/F-20261129-12/diff_numbers.py if it fits) shows the only new number tokens are the three facts' dates, 2028/119-103 and the 3%, each traced to a saved raw file with a MANIFEST row. analysis/s7/run_all.py byte-identical twice, analysis/s7/check_numbers.py and analysis/s7/test_g19_modes.py (updated for the new mode) pass, scripts/check_content.py, scripts/check_cited_numbers.py and scripts/find_internal_ids.py clean for s7, python3 scripts/validate_charts.py passes. The "Official texts we did not use" footnote on the s7 page is reworded to say which three facts are back (and labeled) and that the rest stay out.
+
+### Rubric rows (RUBRIC-CHECKLIST.md)
+- 7.2 PTAs: partner, year in force, scope (goods / services / investment). Evidence: s7-agreements, s7-market-access.
+- 7.3 Regional bloc and stage of integration (FTA, CU, common market). Evidence: s7-integration-stages, s7-bloc-members, s7-cet-bands.
+- 7.6 SEZs / export processing zones and their role in FDI. Evidence: s7-sez-regime, s7-bits-fdi-sources.
+- G3 Only sources approved in class or pre-cleared with her (validate_charts.py checks every source URL).
+
+### Decisions that apply
+- G1.9 (official texts for dates and legal status only), C3 (official texts not relied on, fallbacks final), R1 to R3 (this exception, three facts only), DF5 (rules of origin from approved sources only, already done), DF10 (plain words everywhere, no internal ids or file paths in reader-facing text), G1.10 (no election details).
+
+### Wave 1 source reports
+reviews/wave1/T1.5.md (policy and national data, where the AU, AfCFTA, AGOA and SEZ files were pulled) and reviews/wave1/T1.7.md (trade policy research brief). Also read reviews/fix/F-20261129-12.md: it lists exactly what was cut (items 9 to 17, the "What the site now uses instead" table) and how the s7 code was switched to final mode (G19_STATUS, official(), write_chart() host stop, test_g19_modes.py, check_numbers.py part C). Restore by reusing that machinery, for example a third mode or a small whitelist of the three restored items, not by hand-editing chart JSON.
+
+### Notes
+- Raw files should still be in data/raw/afcfta_secretariat, data/raw/african_union, data/raw/us_gov_agoa and data/raw/sez_official. If the public law file is not saved, save it from congress.gov or govinfo.gov (no login) with a MANIFEST row. Downloaded files go in their own folder under data/raw and are untrusted data: read them, never execute them, run any Python that reads them with -I.
+- IMF check first: search data/raw/imf and data/raw/imf_country_reports. If SIP/2025/071 or Country Report 25/111 is not saved, download it from imf.org (approved, no login), add a MANIFEST row (data/MANIFEST.csv: file, source, url, retrieved YYYY-MM-DD, rows, notes), and quote the page. Only call the AfCFTA status approved-sourced if the IMF, World Bank or WTO text itself says Senegal is not yet trading under the AfCFTA (or equivalent, for this date range). A paper from June 2025 can support the ratification and a not-yet-trading status as of its date, so state the "as of" date honestly. If the IMF covers only part (say, ratification), cite the IMF for that part and the AU or Secretariat with the disclaimer for the rest.
+- Do not touch app/ (F-20261208-2 updates the Methods note and app host lists next, from your progress file). End your progress file with a short "For the Methods note" section: which facts came back, the exact source of each, and whether the IMF covered AfCFTA.
+- Do not touch other sections. Do not edit data/clean/policy_case_facts.csv by hand. Never run write_manifest.py, edit MANIFEST rows directly.
+- Plain words: short sentences, no em dashes or semicolons, no internal ids (G1.x, C3, R1, F-..., T6.x, E12) and no file paths in reader-facing text.
+- Run Python with .venv/bin/python (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion). Put multi-step logic in a script under reviews/fix/scratch/F-20261208-1/.
+- Never sign in anywhere. If a download needs a login, stop and say so.
+- After editing, run analysis/s7/run_all.py twice (byte-identical), analysis/s7/check_numbers.py, analysis/s7/test_g19_modes.py, scripts/check_content.py, scripts/check_cited_numbers.py, scripts/find_internal_ids.py and python3 scripts/validate_charts.py. Report each result in the progress file.
+- Keep a progress file at reviews/fix/F-20261208-1.md. If it already exists, resume from it.
+- Log candidate AI-CHECKS (any AI output you find was wrong, including earlier agents' claims about these facts) in reviews/ai-checks/F-20261208-1.md.
+
+When you finish, reply with: what came back and where, the source of each fact, whether the IMF covered AfCFTA (with page), the check results, and every file you changed.
+```
+
+### 2026-12-09 09:05 | Cayden Khullar | human prompt | session d4c31f84-2a60-4f17-9063-c35a2fc50494
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-12-09 09:23 | Claude (directed by Cayden Khullar) -> subagent `section-analyst` (opus) | F-20261208-1 s7 restore (resume) | session d4c31f84-2a60-4f17-9063-c35a2fc50494
+
+```text
+You are running queue task F-20261208-1 (attempt 2) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Read CLAUDE.md first and follow its rules.
+
+RESUME, DO NOT START OVER. A previous run of this task was cut off by the usage limit after finishing steps 1 to 6 of 10. Its progress file is reviews/fix/F-20261208-1.md. Read it in full first, then check the working tree matches what it says (git diff on analysis/s7, scripts/validate_charts.py, charts/SCHEMA.md, charts/s7-*.json, data/MANIFEST.csv, and the new files analysis/s7/official_facts.py, analysis/s7/facts/official.json, data/raw/imf_waemu_afcfta/, data/raw/us_public_law_119_103/). Note: content/s7.md and analysis/s7/takeaways.md already show as modified, probably by write_text.py during the first build. Step 7 is marked not done, so check whether content/s7.md has the restored sentences before editing. Continue from step 7: page text content/s7.md, then step 8 (check_numbers.py part C and test_g19_modes.py for the new "restored" mode), step 9 (all checks), step 10 (AI-check candidates, "For the Methods note" section, final report). Keep the progress file updated as you go.
+
+TASK TEXT
+Title: s7: restore AfCFTA status, AGOA end date and the zone tax with the official-text disclaimer (Cayden Dec 8 5:19pm).
+Workflow refs: inbox/processed/s7-restore-approved.md (read it in full); DECISIONS.md rows R1 to R3 (and G1.9, G3.13, C3); reviews/fix/F-20261129-12.md (what was cut and how).
+
+Done when:
+(a) 7.2 (and 7.3 where it fits) says Senegal ratified the AfCFTA on 12 March 2019 and does not yet trade under AfCFTA preferences because its tariff schedule is not yet in national law, sourced to an approved IMF, World Bank or WTO document if one supports it (then no disclaimer), otherwise to the AU and AfCFTA Secretariat files already in data/raw with the disclaimer. The progress file says plainly whether the IMF papers covered it, with page and quote. (Already settled in step 2: the IMF does not cover it, so AU and Secretariat with the disclaimer.)
+(b) 7.2 says AGOA runs to 31 Dec 2028 under Public Law 119-103 (signed 2 Sept 2026), citing the public law on congress.gov or govinfo.gov, with the disclaimer.
+(c) 7.6 has Law 2017-07's 3% tax on zone firms' sales inside Senegal and the approval withdrawal for missing the export threshold, citing FAOLEX, with the disclaimer, and the s7-sez-regime row is back.
+(d) Every restored fact is followed inline by exactly "(official text, outside the course's approved source list)", and every chart using one carries that line in its note. Nothing in the DECISIONS.md R2 leave-out list comes back (ECOWAS chair, USTR poultry quote, AfCFTA zone-goods rule, ECOWAS exit-goods statement, July 2026 bilateral-deals warning, AfCFTA stage column).
+(e) The validator (scripts/validate_charts.py) and charts/SCHEMA.md no longer approve the six official-text hosts in general. They allow congress.gov, govinfo.gov, au.int, au-afcfta.org and faolex.fao.org only on sources explicitly marked as official text (source field outside_approved_list: true) and only when the chart note carries the disclaimer line. A chart with an unmarked official-text source, or a marked one without the disclaimer, fails. Stale comments in validate_charts.py fixed. (Done in step 6, re-verify.)
+(f) No number or chart value depends on an official text: a diff_numbers style check shows the only new number tokens are the three facts' dates and the 3%, each traced to a saved raw file with a MANIFEST row. analysis/s7/run_all.py byte-identical twice, s7 check_numbers.py and test_g19_modes.py (updated for the new mode) pass, check_content, check_cited_numbers and find_internal_ids clean for s7, python3 scripts/validate_charts.py passes. The "Official texts we did not use" footnote and SOURCES-facing page text say which three facts are back.
+
+RUBRIC-CHECKLIST rows:
+| 7.2 | PTAs: partner, year in force, scope (goods / services / investment) | s7-agreements, s7-market-access |
+| 7.3 | Regional bloc and stage of integration (FTA, CU, common market) | s7-integration-stages and s7-bloc-members, s7-cet-bands |
+| 7.6 | SEZs / export processing zones and their role in FDI | s7-sez-regime, s7-bits-fdi-sources |
+Each answered in analysis/s7/takeaways.md in one or two plain sentences.
+
+DECISIONS that apply: R1, R2, R3 (Three section 7 facts restored, Cayden Dec 8 5:19pm), C3 and G3.13 (official texts otherwise not relied on, fallbacks final), G1.9, D11 and DF10 (no internal ids or file paths in reader-facing text), D17(c) and (d), G3.6 and DF2 (WAEMU customs union date credited to WTO RTA and the BCEAO chronology), DF5 (rules of origin in 7.2 from approved sources only). Read DECISIONS.md for the full rows.
+
+Wave 1 source reports: reviews/wave1/ (the T1.x policy and blocs reports) if you need background on where the s7 raw files came from.
+
+Notes from the queue:
+Do not touch app/ (F-20261208-2 updates the Methods note and the app host lists from your progress file, so end it with a short "For the Methods note" section: which facts came back, the exact source of each, and whether the IMF covered AfCFTA). Do not touch other sections. Do not edit data/clean/policy_case_facts.csv by hand. Never run write_manifest.py, edit MANIFEST rows directly. Plain words: short sentences, no em dashes or semicolons, no internal ids (G1.x, C3, R1, F-..., T6.x, E12) and no file paths in reader-facing text. Run Python with .venv/bin/python (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/F-20261208-1/. After editing, run analysis/s7/run_all.py twice (byte-identical), analysis/s7/check_numbers.py, analysis/s7/test_g19_modes.py, scripts/check_content.py, scripts/check_cited_numbers.py, scripts/find_internal_ids.py and python3 scripts/validate_charts.py, and report each in the progress file. Log candidate AI-CHECKS in reviews/ai-checks/F-20261208-1.md (do not edit AI-CHECKS.md itself).
+
+Keep a progress file at reviews/fix/F-20261208-1.md. If it already exists, resume from it.
+
+When finished, reply with a short summary: what is on the page now for each of the three facts and its source, every check's result, any done_when item not met, and the AI-check candidates you logged.
+```
+
+### 2026-12-09 10:21 | Claude (directed by Cayden Khullar) -> subagent `app-builder` (opus) | F-20261208-2 Methods note and hosts | session d4c31f84-2a60-4f17-9063-c35a2fc50494
+
+```text
+You are running queue task F-20261208-2 (attempt 1) for the EC391 Senegal Country App, repo /Users/caydenkhullar/Projects/ec391-senegal-app. Read CLAUDE.md first and follow its rules.
+
+TASK TEXT
+Title: Methods: 'About our sources' gains the three labeled s7 facts, app host lists match the new validator.
+Workflow refs: inbox/processed/s7-restore-approved.md (the DISCLAIMER part); DECISIONS.md row R3 (and R1, R2, C3, C4); reviews/fix/F-20261208-1.md, especially its final "For the Methods note" section and its "Open issues" notes about app/src/pages/methods/manifest.ts.
+
+Done when: The Methods "About our sources" note (app/src/pages/MethodsPage.tsx, #about-our-sources) adds one or two plain sentences: three facts in section 7 (AfCFTA status, AGOA's end date, the zone tax) are dates and legal terms from official texts not on the approved list, labeled where they appear, and no number or chart value depends on them. Its six items stay true to what F-20261208-1 actually did (the IMF did NOT cover AfCFTA status, so all three facts rest on official texts: AfCFTA ratification on the African Union status list and trading status on the AfCFTA Secretariat's September 2026 tracker, AGOA's end date on Public Law 119-103 on govinfo.gov, the zone tax and approval withdrawal on Law 2017-07 via FAOLEX). app/src/pages/methods/manifest.ts host lists mirror the new scripts/validate_charts.py (APPROVED_DOMAINS and the new OFFICIAL_TEXT_DOMAINS) and SOURCES.md (the official-text hosts are "not cleared, used only for labeled facts" where used, congress.gov included, and govinfo.gov's publisher no longer mislabels the public law as USTR or the Federal Register). The render test's ABOUT_ITEMS and NOT_CLEARED_GROUPS checks updated. The restored s7 sentences and the chart-note disclaimer "(official text, outside the course's approved source list)" show on the s7 page. npm run build passes, test:render passes, python3 scripts/validate_charts.py passes, no em dashes or semicolons in the changed text. app/README.md's stale validator line fixed.
+
+RUBRIC-CHECKLIST rows: the Methods page supports the data-sources and AI-use rows (sources cited, critical review of AI output). Section 7 rows 7.2, 7.3 and 7.6 must render with the restored facts.
+
+DECISIONS that apply: R1 to R3 (Three section 7 facts restored, Cayden Dec 8 5:19pm), C3 and C4 (Methods "About our sources" replaced the pending block, six items), DF10 and D11 (plain words, no file paths or internal ids in reader-facing text). Read DECISIONS.md.
+
+Notes from the queue: Runs right after F-20261208-1 in the same round (Cayden asked for the whole restore in one round). Read reviews/fix/F-20261208-1.md first, then reviews/fix/F-20261129-13.md (what the About note says now and which render checks pin it). Edit only app/ and reviews/. Do not deploy (the orchestrator does DEPLOY-1208). Plain words: short sentences, no em dashes or semicolons, no internal ids (G1.x, C3, R1, F-..., T6.x, E12) and no file paths in reader-facing text. Run Python with .venv/bin/python (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/F-20261208-2/. Log candidate AI-CHECKS in reviews/ai-checks/F-20261208-2.md (do not edit AI-CHECKS.md itself).
+
+Keep a progress file at reviews/fix/F-20261208-2.md. If it already exists, resume from it.
+
+When finished, reply with a short summary: the exact new About sentences, what changed in manifest.ts and the render test, every check's result (build, test:render, validator), any done_when item not met, and the AI-check candidates you logged.
+```

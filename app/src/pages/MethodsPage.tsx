@@ -15,6 +15,7 @@ import { METHODS_PATH, PROMPT_LOG_PATH } from '../lib/pages'
 import { useSiteData } from '../lib/useSiteData'
 import { DataDictionary } from './methods/DataDictionary'
 import { Formulas, SectionLink } from './methods/Formulas'
+import { STATUS_LABEL } from './methods/manifest'
 import { Formula, Frac, O, T, V } from './methods/math'
 import { RepoLink } from './methods/RepoLink'
 import { REPO_URL, shortRepo } from './repo'
@@ -62,9 +63,10 @@ function HowBuilt() {
           <li>
             <strong>Check.</strong> Before every build, our{' '}
             <RepoLink file="scripts/validate_charts.py">chart validator</RepoLink> stops the site from building if a
-            chart file misses a required field or cites a website outside our approved list. Sections 5, 6, 7 and the
-            case study also have a check script that works out the headline numbers a second way and fails if any of
-            them differs.
+            chart file misses a required field or cites a website outside our approved list. The one exception is the
+            official texts behind three labeled facts in section 7, which it accepts only when the chart carries the
+            label (see <a href="#about-our-sources">About our sources</a>). Sections 5, 6, 7 and the case study also
+            have a check script that works out the headline numbers a second way and fails if any of them differs.
           </li>
           <li>
             <strong>Publish.</strong> This website draws every chart from those chart files and never changes their
@@ -244,14 +246,28 @@ function Choices() {
   )
 }
 
-/** manifestPath is undefined while the site index is still loading. */
-function Sources({ manifestPath }: { manifestPath: string | null | undefined }) {
+/** The official texts cited with the label, before the site index has loaded. */
+const NO_OFFICIAL_TEXTS: readonly string[] = []
+
+/**
+ * manifestPath is undefined while the site index is still loading.
+ * officialTexts are the official texts outside the approved list that charts
+ * cite with the label (index.json "official_texts").
+ */
+function Sources({
+  manifestPath,
+  officialTexts,
+}: {
+  manifestPath: string | null | undefined
+  officialTexts: readonly string[]
+}) {
   return (
     <section className="methods-section" id="sources" aria-labelledby="sources-heading">
       <h2 id="sources-heading">Data sources</h2>
       <div className="prose">
         <p>
-          We use only sources on Professor Ramondo&apos;s approved list for the course. The approved sources we use are
+          We use only sources on Professor Ramondo&apos;s approved list for the course, apart from three labeled facts
+          explained below. The approved sources we use are
           the World Bank (World Development Indicators, Worldwide Governance Indicators, B-READY and the old Doing
           Business, the Logistics Performance Index and WITS), the IMF, the OECD (including TiVA), UNCTAD
           (UNCTADstat, the World Investment Report, the investment treaty navigator and TRAINS), the WTO, UN Comtrade,
@@ -263,9 +279,14 @@ function Sources({ manifestPath }: { manifestPath: string | null | undefined }) 
         </p>
         <h3 id="about-our-sources">About our sources</h3>
         <p>
-          Every number and chart on this site comes from those sources. We did not get six items cleared with
-          Professor Ramondo: five sources outside her list, and which of two poverty lines to lead with. So the site
-          does not rely on any of those five sources. This is what it uses instead.
+          Three facts in section 7 are dates and legal terms taken from official texts that are not on the approved
+          list: Senegal&apos;s AfCFTA status, AGOA&apos;s end date and the zone tax. Each is labeled &ldquo;(official
+          text, outside the course&apos;s approved source list)&rdquo; wherever it appears, and no number or chart
+          value depends on them. Everything else on this site comes from the approved sources above.
+        </p>
+        <p>
+          We did not get six items cleared with Professor Ramondo: five sources outside her list, and which of two
+          poverty lines to lead with. This is what the site does about each.
         </p>
         <ul>
           <li>
@@ -290,24 +311,31 @@ function Sources({ manifestPath }: { manifestPath: string | null | undefined }) 
             <strong>African Union and AfCFTA Secretariat texts.</strong> The WTO&apos;s agreements database shows the
             African Continental Free Trade Area (AfCFTA) in force, with Senegal as a party (
             <ChartIdLink id="s7-agreements" />
+            ). We looked in approved sources first, including the IMF&apos;s 2025 paper on WAEMU trade, but none we
+            hold gives the date Senegal ratified it or says whether Senegal trades under it yet. So the ratification
+            date comes from the African Union&apos;s status list and the trading status from the AfCFTA
+            Secretariat&apos;s September 2026 tracker, both labeled (<ChartIdLink id="s7-integration-stages" />,{' '}
+            <ChartIdLink id="s7-bloc-members" />
             ).
           </li>
           <li>
             <strong>The US Trade Representative and the Federal Register.</strong> The WTO&apos;s preference database
             lists Senegal as a beneficiary of AGOA, the US African Growth and Opportunity Act (
             <ChartIdLink id="s7-agreements" />
+            ). The site cites no text from either. AGOA&apos;s end date comes from the law that extended it, Public
+            Law 119-103, a text of the US Congress, labeled (<ChartIdLink id="s7-agreements" />
             ).
           </li>
           <li>
             <strong>Senegal&apos;s official journal, through FAOLEX.</strong> Our description of the special economic
             zone law comes from the WTO&apos;s 2017 trade policy review (<ChartIdLink id="s7-sez-regime" />
+            ). Only the zone tax and the rule on withdrawing a firm&apos;s approval come from the zone incentives law
+            itself, Law 2017-07, as published in the official journal through FAOLEX, labeled (
+            <ChartIdLink id="s7-sez-regime" />
             ).
           </li>
         </ul>
-        <p>
-          Facts that rested only on those sources are left out. For example, the site does not say whether Senegal
-          already trades under the AfCFTA.
-        </p>
+        <p>Every other fact that rested only on those sources is left out.</p>
         <h3 id="not-used">Not used</h3>
         <p>
           Two early downloads were dropped: the World Customs Organization&apos;s HS table (we use the WITS section
@@ -319,17 +347,18 @@ function Sources({ manifestPath }: { manifestPath: string | null | undefined }) 
           This list is built from our <RepoLink file="data/MANIFEST.csv">data manifest</RepoLink> every time the site
           is built, so it always matches the repository. Raw downloads are grouped by who published them, with their
           download dates and each source&apos;s approval status. Files from the sources we did not get cleared are
-          listed too, marked &ldquo;Not cleared, not used&rdquo;. Nothing on the site comes from them. The last group
-          lists the tidy tables our scripts made
-          from the downloads, which the analysis code reads. File names and notes are copied from the manifest word
-          for word. Many notes use a short code for the step of our build that saved or changed a file. You can
-          ignore those codes.
+          listed too. The publishers whose texts back the three labeled facts in section 7 are marked &ldquo;
+          {STATUS_LABEL['official-text']}&rdquo;. The others are marked &ldquo;{STATUS_LABEL['not-cleared']}&rdquo;,
+          and the site cites none of their files. The last group lists the tidy tables our scripts made from the
+          downloads, which the analysis code reads. File names and notes are copied from the manifest word for word.
+          Many notes use a short code for the step of our build that saved or changed a file. You can ignore those
+          codes.
         </p>
       </div>
       {manifestPath === undefined ? (
         <p className="loading-text">Loading the data file list…</p>
       ) : (
-        <DataDictionary path={manifestPath} />
+        <DataDictionary path={manifestPath} officialTexts={officialTexts} />
       )}
     </section>
   )
@@ -452,7 +481,10 @@ export function MethodsPage() {
       </section>
       <Ranks />
       <Choices />
-      <Sources manifestPath={index ? index.docs.manifest : undefined} />
+      <Sources
+        manifestPath={index ? index.docs.manifest : undefined}
+        officialTexts={index ? index.official_texts : NO_OFFICIAL_TEXTS}
+      />
       <Code />
       <HowWeUsedAI />
 

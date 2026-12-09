@@ -115,20 +115,29 @@
 
 /* ---------- Methods: data dictionary ---------- */
 
+/* A badge breaks onto two lines only when it is wider than the whole line,
+   as "Not cleared, used only for labeled facts" is on a 320px phone. The
+   12px corners look like a pill on one line and stay round on two. */
 .status-badge {
   display: inline-block;
   padding: 1px 9px;
   border: 1px solid var(--rule);
-  border-radius: 999px;
+  border-radius: 12px;
   font-size: 12px;
   font-weight: 700;
   line-height: 1.6;
-  white-space: nowrap;
 }
 .status-approved {
   border-color: #b9dcc4;
   background: var(--accent-wash);
   color: var(--accent);
+}
+/* Official texts that back the three labeled facts in section 7: used, but not
+   cleared, so they take the site's caution colors (text 7.4:1 on its fill). */
+.status-official-text {
+  border-color: var(--warn-rule);
+  background: var(--warn-bg);
+  color: var(--warn-ink);
 }
 /* Not cleared and dropped sources look the same: neither is used on the site. */
 .status-not-cleared,

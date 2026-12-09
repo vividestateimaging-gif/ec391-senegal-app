@@ -653,6 +653,56 @@
    "notes": "Done Tue Nov 24 (attempt 1). config/class_links.json: 43 links (38 before), 5 added (s2 measuring institutions and Nunn on contract enforcement, Nov 10; s7 tariffs in a small country, Nov 17; s7 WTO bindings and MFN, and non-tariff barriers, both Nov 19), the gravity language line cut to the 30-word cap (still says language is not tested), s2 and s7 reordered so the new links show first. No Gate 1 date corrected. The new dates are inferred from her Blackboard messages and slide order because no November class was recorded and the agent could not open the PDF decks (pypdf and textutil denied, Read can't render PDFs here). Cayden to confirm Nov 10, 17 and 19 (Nov 19 could be Nov 24). Left out: CFA peg and real exchange rates (not taught yet), trade agreements and rules of origin (likely after Nov 19), trade and environment. Agent checks: JSON parses, 30-word cap, no em dashes, semicolons or ids, six keys per entry, every lecture date cited on a page still present, npm build passes. Render test not run (headless Chrome timed out at launch). Orchestrator: validator 142/142, npm build passes, diff read (config/class_links.json only). Suggested: one more refresh after Dec 1, and the s2 and s7 pages could cite the new lectures (s2 still says institutions were only previewed Sep 3). 1 AI-CHECK candidate in reviews/ai-checks/T6.0.md (AI study PDFs dated the institutions lecture Nov 5, her message says Nov 10). Progress file reviews/wave6/T6.0.md."
   },
   {
+   "id": "F-20261208-1",
+   "title": "s7: restore AfCFTA status, AGOA end date and the zone tax with the official-text disclaimer (Cayden Dec 8 5:19pm)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "opus",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "inbox/processed/s7-restore-approved.md; DECISIONS.md R1 to R3; reviews/fix/F-20261129-12.md (what was cut and how)",
+   "done_when": "(a) 7.2 (and 7.3 where it fits) says Senegal ratified the AfCFTA on 12 March 2019 and does not yet trade under AfCFTA preferences because its tariff schedule is not yet in national law, sourced to an approved IMF, World Bank or WTO document if one supports it (then no disclaimer), otherwise to the AU and AfCFTA Secretariat files already in data/raw with the disclaimer. The progress file says plainly whether the IMF papers covered it, with page and quote. (b) 7.2 says AGOA runs to 31 Dec 2028 under Public Law 119-103 (signed 2 Sept 2026), citing the public law on congress.gov or govinfo.gov, with the disclaimer. (c) 7.6 has Law 2017-07's 3% tax on zone firms' sales inside Senegal and the approval withdrawal for missing the export threshold, citing FAOLEX, with the disclaimer, and the s7-sez-regime row is back. (d) Every restored fact is followed inline by exactly '(official text, outside the course's approved source list)', and every chart using one carries that line in its note. Nothing in the DECISIONS.md R2 leave-out list comes back. (e) The validator (scripts/validate_charts.py) and charts/SCHEMA.md no longer approve the six official-text hosts in general. They allow congress.gov, govinfo.gov, au.int, au-afcfta.org and faolex.fao.org only on sources explicitly marked as official text (for example a source field outside_approved_list: true) and only when the chart note carries the disclaimer line. A chart with an unmarked official-text source, or a marked one without the disclaimer, fails. Stale comments in validate_charts.py (about lines 28 and 36) fixed. (f) No number or chart value depends on an official text: diff_numbers style check shows the only new number tokens are the three facts' dates and the 3%, each traced to a saved raw file with a MANIFEST row. analysis/s7/run_all.py byte-identical twice, s7 check_numbers.py and test_g19_modes.py (updated for the new mode) pass, check_content, check_cited_numbers and find_internal_ids clean for s7, python3 scripts/validate_charts.py passes. The 'Official texts we did not use' footnote and SOURCES-facing page text say which three facts are back.",
+   "status": "done",
+   "attempts": 2,
+   "notes": "Dec 9 09:05 round: done on attempt 2. Orchestrator re-ran validator 149/149, check_numbers 0 failed, test_g19_modes 0 failures, no files changed outside s7 and reviews. IMF does not cover AfCFTA status, so all three facts carry the label. SOURCES.md fallback rows updated by the orchestrator. resume from progress file (Dec 9 09:05: the Dec 8 17:48 round hit the usage limit with steps 1 to 6 of 10 done). Added Dec 8 17:48 from Cayden's 5:19pm note inbox/processed/s7-restore-approved.md (read it in full). Run before T6.3. The cut items and how F-20261129-12 cut them (G19_STATUS final, official() drops items, write_chart() stops on official-text hosts, test_g19_modes.py) are in reviews/fix/F-20261129-12.md. The raw files should still be in data/raw/afcfta_secretariat, data/raw/african_union, data/raw/us_gov_agoa and data/raw/sez_official. If the public law file is not saved, save it from congress.gov or govinfo.gov with a MANIFEST row. For the IMF check: search data/raw/imf and data/raw/imf_country_reports first. If SIP/2025/071 or Country Report 25/111 is not saved, download it from imf.org (approved, no login), add a MANIFEST row, and quote the page. Only call AfCFTA status approved-sourced if the IMF, World Bank or WTO text itself says Senegal is not yet trading under it (or equivalent). Do not touch app/ (F-20261208-2 updates the Methods note and the app host lists from your progress file, so end it with a short 'For the Methods note' section: which facts came back, the exact source of each, and whether the IMF covered AfCFTA). Do not touch other sections. Do not edit data/clean/policy_case_facts.csv by hand. Never run write_manifest.py, edit MANIFEST rows directly. Plain words: short sentences, no em dashes or semicolons, no internal ids (G1.x, C3, R1, F-..., T6.x, E12) and no file paths in reader-facing text. Run Python with .venv/bin/python (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/<task id>/. After editing, run analysis/s7/run_all.py twice (byte-identical), analysis/s7/check_numbers.py, analysis/s7/test_g19_modes.py, scripts/check_content.py, scripts/check_cited_numbers.py, scripts/find_internal_ids.py and python3 scripts/validate_charts.py, and report each in the progress file. Keep a progress file at reviews/fix/F-20261208-1.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261208-1.md."
+  },
+  {
+   "id": "F-20261208-2",
+   "title": "Methods: 'About our sources' gains the three labeled s7 facts, app host lists match the new validator",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "app-builder",
+   "model": "opus",
+   "depends_on": [
+    "F-20261208-1"
+   ],
+   "not_before": null,
+   "workflow_ref": "inbox/processed/s7-restore-approved.md DISCLAIMER; DECISIONS.md R3; reviews/fix/F-20261208-1.md 'For the Methods note'",
+   "done_when": "The Methods 'About our sources' note (app/src/pages/MethodsPage.tsx, #about-our-sources) adds one or two plain sentences: three facts in section 7 (AfCFTA status, AGOA's end date, the zone tax) are dates and legal terms from official texts not on the approved list, labeled where they appear, and no number or chart value depends on them. Its six items stay true to what F-20261208-1 actually did (if the IMF covered AfCFTA, say so and count only the facts that still rest on official texts). app/src/pages/methods/manifest.ts host lists mirror the new scripts/validate_charts.py and SOURCES.md (the official-text hosts are 'not cleared, used only for labeled facts' where used). The render test's ABOUT_ITEMS and NOT_CLEARED_GROUPS checks updated. The restored s7 sentences and the chart-note disclaimer show on the s7 page. npm run build passes, test:render passes, validator passes, no em dashes or semicolons in the changed text. app/README.md's stale validator line fixed",
+   "status": "done",
+   "attempts": 1,
+   "notes": "Dec 9 round: done on attempt 1. Orchestrator re-ran validator 149/149 and npm run build (passes), changes only under app/ and reviews/. Agent ran test:render 580/580 twice. Added Dec 8 17:48. Runs right after F-20261208-1 in the same round (Cayden asked for the whole restore in one round). Read reviews/fix/F-20261208-1.md first, then reviews/fix/F-20261129-13.md (what the About note says now and which render checks pin it). Edit only app/ and reviews/. Do not deploy (the orchestrator does DEPLOY-1208). Plain words: short sentences, no em dashes or semicolons, no internal ids (G1.x, C3, R1, F-..., T6.x, E12) and no file paths in reader-facing text. Run Python with .venv/bin/python (relative path). Keep each Bash call to one simple command (no &&, ;, heredocs, shell variables or brace expansion), put multi-step logic in a script under reviews/fix/scratch/<task id>/. Keep a progress file at reviews/fix/F-20261208-2.md. If it already exists, resume from it. Log candidate AI-CHECKS in reviews/ai-checks/F-20261208-2.md."
+  },
+  {
+   "id": "DEPLOY-1208",
+   "title": "Redeploy the live site after the s7 restore",
+   "wave": "6",
+   "kind": "main",
+   "agent": "main",
+   "model": "opus",
+   "depends_on": [
+    "F-20261208-1",
+    "F-20261208-2"
+   ],
+   "not_before": null,
+   "workflow_ref": "inbox/processed/s7-restore-approved.md ('run this before T6.3, in one round')",
+   "done_when": "vercel deploy --prod --yes succeeded from the repo root, https://ec391-senegal-app.vercel.app answers, the live bundle matches the local build, and the live s7 data has the restored disclaimer line and Methods has the new About sentences",
+   "status": "done",
+   "attempts": 1,
+   "notes": "Dec 9 round: vercel deploy --prod --yes, dpl_GqLLXwmukbHvKLQJNpkhqxAsNdox, production, READY, aliased to https://ec391-senegal-app.vercel.app. Live / answers 200, bundle index-BrkG8s56.js matches the local build, live content/s7.md has the 5 label lines, live s7-sez-regime has the zone tax row and label, bundle has the new About sentence. Added Dec 8 17:48. If the Vercel CLI asks for a login, set needs_human and tell Cayden."
+  },
+  {
    "id": "T6.3",
    "title": "Full recheck after group and Ramondo feedback",
    "wave": "6",
@@ -680,14 +730,17 @@
     "F-20261207-5",
     "F-20261207-6",
     "F-20261207-7",
-    "DEPLOY-1207"
+    "DEPLOY-1207",
+    "F-20261208-1",
+    "F-20261208-2",
+    "DEPLOY-1208"
    ],
    "not_before": "2026-12-08",
    "workflow_ref": "WORKFLOW.md T6.3",
    "done_when": "All inbox feedback applied, checkers re-run clean",
    "status": "todo",
    "attempts": 0,
-   "notes": "HOLD (Dec 8 17:08): do not run until the fix task from Cayden's 5:19pm note inbox/s7-restore-approved.md (restore three s7 facts with a disclaimer, 'run this before T6.3') is done and redeployed. The next round adds that task and puts it in depends_on. DEC 8 2:17pm (Cayden, inbox/processed/group-review.md): Wed Dec 9 3pm ET is a group review, not the submission. Final-candidate site, redeploy and Packet 3 by Wed 12pm ET. No freeze or bundle until Cayden marks P3-SEND done. Deadline stays Fri Dec 11, 11:59pm ET. Cayden uploads himself. DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. This is the ONLY full recheck. Run it Tue night once every fix and the clearance cleanup are done. Fix only blockers and wrong numbers or claims it finds. Log anything cosmetic in NEEDS-YOU instead of starting a new fix round. DEC 7 SCHEDULE (Cayden): Final full recheck runs Tue Dec 8 after the clearance cleanup. NOV 29 SCHEDULE MOVED EARLIER (Cayden): run on Thu Dec 3, after the Gate 3 fix tasks from inbox/gate3-notes.md are done, after the Packet 2 reply window closes (Wed Dec 2, 11:59pm) and after Ramondo's office hours on Tue Dec 1 (her answers go in inbox/ramondo-reply.md). Also take in any group replies in inbox/group-packet2.md. "
+   "notes": "Dec 9 09:05: every dependency is now done. Runs next round on its own (checkers never share a round with builders). Group review is 3pm ET today, Packet 3 was due 12pm ET. Dec 8 17:48: the HOLD is now a dependency. T6.3 waits for F-20261208-1, F-20261208-2 and DEPLOY-1208 (Cayden's s7 restore, 'run this before T6.3'). DEC 8 2:17pm (Cayden, inbox/processed/group-review.md): Wed Dec 9 3pm ET is a group review, not the submission. Final-candidate site, redeploy and Packet 3 by Wed 12pm ET. No freeze or bundle until Cayden marks P3-SEND done. Deadline stays Fri Dec 11, 11:59pm ET. Cayden uploads himself. DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. This is the ONLY full recheck. Run it Tue night once every fix and the clearance cleanup are done. Fix only blockers and wrong numbers or claims it finds. Log anything cosmetic in NEEDS-YOU instead of starting a new fix round. DEC 7 SCHEDULE (Cayden): Final full recheck runs Tue Dec 8 after the clearance cleanup. NOV 29 SCHEDULE MOVED EARLIER (Cayden): run on Thu Dec 3, after the Gate 3 fix tasks from inbox/gate3-notes.md are done, after the Packet 2 reply window closes (Wed Dec 2, 11:59pm) and after Ramondo's office hours on Tue Dec 1 (her answers go in inbox/ramondo-reply.md). Also take in any group replies in inbox/group-packet2.md. "
   },
   {
    "id": "T6.4",

@@ -17,6 +17,8 @@
    "export": "60"
   },
   "domestic_tax": "3",
+  "law_tax": "2017-07",
+  "domestic_tax_restored": true,
   "efe_reexport": 80,
   "efe_reexport_para": "3.4",
   "exemptions": {
