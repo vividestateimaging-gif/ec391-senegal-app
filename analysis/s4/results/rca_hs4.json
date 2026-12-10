@@ -607,5 +607,57 @@
       "0307",
       "7108"
     ]
+  },
+  "threshold_counts": {
+    "from": 2013,
+    "to": 2023,
+    "rise_factor": 1.25,
+    "fall_factor": 0.8,
+    "rows": 29,
+    "rose_quarter_or_more": [
+      "2809",
+      "2614",
+      "2615",
+      "1202",
+      "2510",
+      "0801",
+      "1604",
+      "7214",
+      "2710",
+      "2709"
+    ],
+    "fell_fifth_or_more": [
+      "2104",
+      "1508",
+      "0303",
+      "2523",
+      "7215",
+      "0302",
+      "2402",
+      "0306",
+      "1901",
+      "1006",
+      "7204",
+      "0304",
+      "0402",
+      "8901",
+      "2401",
+      "2403"
+    ],
+    "stable": [
+      "6704",
+      "0307",
+      "7108"
+    ],
+    "new_advantages_in_rose": [
+      "2614",
+      "2615"
+    ],
+    "lost_advantages_in_fell": [
+      "8901",
+      "2401",
+      "2403"
+    ],
+    "sentence": "Of the 29 industries in the table, 10 rose by a quarter or more between 2013 and 2023, counting the 2 new advantages, and 16 fell by a fifth or more, counting the 3 lost advantages. The other 3 were stable."
   }
 }

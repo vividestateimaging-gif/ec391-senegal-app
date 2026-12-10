@@ -53,7 +53,7 @@ from common import (
     src_hs_names,
     write_chart,
 )
-from rca import PRIMARY_GROUPS, balassa, direction  # one RCA formula and one direction rule for both levels
+from rca import FALL_FACTOR, PRIMARY_GROUPS, RISE_FACTOR, balassa, direction  # one RCA formula and one direction rule for both levels
 
 SCRIPT = "analysis/s4/rca_hs4.py"
 LATEST = BACI_LATEST
@@ -334,11 +334,13 @@ def main() -> None:
     cands = sorted(set(s13[s13["rca"] > 1].index) | set(s23[s23["rca"] > 1].index) | set(s24[s24["rca"] > 1].index))
     tbl = []
     res_shift = []
+    moves: dict[str, tuple[float, float]] = {}  # hs4 -> unrounded RCA in DECADE_AGO_COMPLETE and LATEST_COMPLETE, for the takeaway's counts
     for k in cands:
         shares = [float(s["share"].get(k, 0.0)) for s in (s13, s23, s24)]
         if max(shares) < MIN_SHARE_SHIFT:
             continue  # smaller headings (under 1% of exports in all three years) are left out, see the note
         a, b, c = (float(s["rca"].get(k, 0.0)) for s in (s13, s23, s24))
+        moves[k] = (a, b)
         name = heading_name(namer23, k, s23)  # the official name shortened by section 3's rule (official-name column)
         plain = namer23.plain_name(k)  # the plain short name for the label, checked against the data (DF9)
         tbl.append([f"HS {k} {plain}", name, short_label(k[:2], pg), rca_round(a), rca_round(b), rca_round(c), r1(100 * shares[1]), direction(a, b)])
@@ -373,6 +375,53 @@ def main() -> None:
     by_dir = {d: [r for r in res_shift if r["direction"] == d] for d in ("New advantage", "Advantage lost", "Rising", "Falling", "Stable")}
     results["by_direction"] = {d: [r["hs4"] for r in rs] for d, rs in by_dir.items()}
 
+    # The takeaway's counts are threshold counts over every row of the table, whatever its label. The label rule tests
+    # the crossing of the 1 line first, so a heading that crossed it reads New advantage or Advantage lost and never
+    # Rising or Falling, yet it moved too: the new advantages rose from zero or near it and the lost ones fell to near
+    # zero. Until Dec 10 2026 this script counted the Rising and Falling labels (8 and 13) for a sentence that says
+    # "rose by a quarter or more" and "fell by a fifth or more", which the thresholds put at 10 and 16 (fix F-20261210-1).
+    assert (RISE_FACTOR, FALL_FACTOR) == (1.25, 0.8), "the note and the takeaway say a quarter and a fifth: reword them with the factors"
+    rose = [r["hs4"] for r in res_shift if moves[r["hs4"]][1] >= RISE_FACTOR * moves[r["hs4"]][0]]
+    fell = [r["hs4"] for r in res_shift if moves[r["hs4"]][1] <= FALL_FACTOR * moves[r["hs4"]][0]]
+    assert not set(rose) & set(fell), f"headings both rose by a quarter and fell by a fifth (RCA 0 in both years?): {sorted(set(rose) & set(fell))}"
+    stable = [r["hs4"] for r in res_shift if r["hs4"] not in rose and r["hs4"] not in fell]
+    assert len(rose) + len(fell) + len(stable) == len(tbl), "the three threshold counts do not add up to the table"
+    assert set(results["by_direction"]["Rising"]) <= set(rose) and set(results["by_direction"]["Falling"]) <= set(fell), "a Rising or Falling label disagrees with the thresholds"
+    new_rose = [k for k in results["by_direction"]["New advantage"] if k in rose]
+    lost_fell = [k for k in results["by_direction"]["Advantage lost"] if k in fell]
+
+    def n_of(n: int, word: str) -> str:
+        return f"{n} {word}" if n == 1 else f"{n} {word}s"
+
+    def counting(part: list[str], whole: list[str], word: str) -> str:
+        """', counting the 2 new advantages' when every one of them passed the threshold, ', counting 1 of the 2 new
+        advantages' when some did, and nothing when none did or there are none."""
+        if not part:
+            return ""
+        if len(part) == len(whole):
+            return f", counting the {n_of(len(whole), word)}"
+        return f", counting {len(part)} of the {n_of(len(whole), word)}"
+
+    count_sentence = (
+        f"Of the {len(tbl)} industries in the table, {len(rose)} rose by a quarter or more between {DECADE_AGO_COMPLETE} and {LATEST_COMPLETE}"
+        f"{counting(new_rose, results['by_direction']['New advantage'], 'new advantage')}, and {len(fell)} fell by a fifth or more"
+        f"{counting(lost_fell, results['by_direction']['Advantage lost'], 'lost advantage')}."
+        + (f" The other {len(stable)} {'was' if len(stable) == 1 else 'were'} stable." if stable else "")
+    )
+    results["threshold_counts"] = {
+        "from": DECADE_AGO_COMPLETE,
+        "to": LATEST_COMPLETE,
+        "rise_factor": RISE_FACTOR,
+        "fall_factor": FALL_FACTOR,
+        "rows": len(tbl),
+        "rose_quarter_or_more": rose,
+        "fell_fifth_or_more": fell,
+        "stable": stable,
+        "new_advantages_in_rose": new_rose,
+        "lost_advantages_in_fell": lost_fell,
+        "sentence": count_sentence,
+    }
+
     def clause_list(rs: list[dict]) -> str:
         return short_list([f"HS {r['hs4']} {r['short_name']}" for r in rs])
 
@@ -402,8 +451,8 @@ def main() -> None:
                 f"{100 * MIN_SHARE_SHIFT:.0f}% of Senegal's exports in one of those years ({len(cands) - len(tbl)} smaller headings left out). "
                 f"Senegal had {n13} headings above 1 in {DECADE_AGO_COMPLETE}, {n23} in {LATEST_COMPLETE} and {n24} in {LATEST}, covering "
                 f"{100 * share13:.0f}%, {100 * share23:.0f}% and {100 * share24:.0f}% of its exports. "
-                f"Direction: Rising if RCA grew by a quarter or more, Falling if it lost a fifth or more, otherwise Stable. "
-                f"New advantage and Advantage lost mark crossings of the 1 line, the same rule as the chapter table. "
+                f"Direction: New advantage and Advantage lost mark crossings of the 1 line, the same rule as the chapter table. "
+                f"For the other rows, Rising if RCA grew by a quarter or more, Falling if it lost a fifth or more, otherwise Stable. "
                 f"Rows are sorted by the {LATEST_COMPLETE} RCA. {naming_txt} {NOTE_LATEST}"
                 + plain_label_notes([r[0] for r in tbl], LATEST_COMPLETE)
             ),
@@ -411,7 +460,7 @@ def main() -> None:
                 f"At the heading level Senegal had {n13} industries above 1 in {DECADE_AGO_COMPLETE} and {n23} in {LATEST_COMPLETE}, covering {100 * share23:.0f}% of its exports. "
                 f"New advantages since {DECADE_AGO_COMPLETE}: {clause_list(by_dir['New advantage'])}. "
                 f"Lost: {clause_list(by_dir['Advantage lost'])}. "
-                f"Of the {len(tbl)} industries in the table, {len(by_dir['Rising'])} rose by a quarter or more and {len(by_dir['Falling'])} fell by a fifth or more."
+                + count_sentence
             ),
             "rubric_rows": ["4.2"],
             "script": SCRIPT,
@@ -434,6 +483,7 @@ def main() -> None:
     for r in tbl:
         print("  ", r)
     print("By direction:", {d: len(v) for d, v in results["by_direction"].items()})
+    print("By threshold:", {k: len(v) for k, v in results["threshold_counts"].items() if isinstance(v, list)}, "|", count_sentence)
 
 
 if __name__ == "__main__":

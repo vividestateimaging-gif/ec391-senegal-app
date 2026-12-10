@@ -9,8 +9,10 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import common as c  # noqa: E402
+from external_fiscal import GDP_BASIS  # noqa: E402  one wording of the GDP-basis footnote for every section 9 ratio chart
 
 SCRIPT = "analysis/s9/watch.py"
+NOTE_MAX = 1500   # chart notes stay under 1,500 characters (shortened at our third review)
 
 
 def main() -> None:
@@ -92,16 +94,23 @@ def main() -> None:
     ]
     n_annual = c.months_between(mo["first_oil"]["month"], f"{L}-12")
     n_monthly = c.months_between(mo["first_oil"]["month"], mo["periods"][1])
+    # GDP-basis footnote. The revenue, debt and current account rows repeat IMF and World Bank ratios on each source's own GDP
+    # (the exception our second review kept, widened to every section 9 ratio). It is footnoted here in the same words as on the
+    # source charts (final recheck, number verifier: this table was the one section 9 chart without it).
     note = (f"Each row names an indicator, its latest reading from our charts, and what a Dutch disease signal would look like. "
             f"Readings are from the IMF (WEO and Africa REO, October 2026), World Bank WDI and the April 2026 Macro Poverty Outlook, "
             f"BCEAO's 2024 balance of payments report and {c.month_label(latest)} statistical bulletin, UN Comtrade (Senegal's own reports) "
-            f"and ANSD's monthly bulletins to {c.month_label(mo['periods'][1])}. The primary income balance is BCEAO's figure in billion CFA "
+            f"and ANSD's monthly bulletins to {c.month_label(mo['periods'][1])}. {GDP_BASIS}: the IMF and World Bank ratios in the revenue, "
+            f"debt and current account rows are each source's own, on its own GDP, as on the debt, fiscal and current account charts. The "
+            f"manufacturing share is World Bank WDI's ratio, on WDI GDP. The primary income balance is BCEAO's figure in billion CFA "
             f"francs divided by BCEAO's nominal GDP from the same table. Only {n_annual} months of production sit in the annual data (first oil "
             f"{c.date_label(mo['first_oil']['date'])} to end-{L}) and {n_monthly} months in ANSD's monthly data (to {c.month_label(mo['periods'][1])}). "
             f"Dutch disease is a multi-year process, so none of these readings can confirm or rule it out yet.")
+    if len(note) > NOTE_MAX:
+        raise ValueError(f"s9-what-to-watch note is {len(note)} characters, over the {NOTE_MAX} limit")
     take = (f"As of the latest data none of the price or sector indicators shows Dutch disease: inflation is below the euro area's, the "
             f"bilateral real rate is lower than before oil, non-oil exports grew and manufacturing's slide predates oil. The live risks are "
-            f"fiscal and external: debt near {f(ex['debt'][L], 0)}% of GDP, oil revenue still unpublished, a current account that will move "
+            f"fiscal and external: debt near {f(ex['debt'][L], 0)}% of GDP in {L}, oil revenue still unpublished, a current account that will move "
             f"with the oil price, and a production plateau the World Bank already expects.")
     c.write_chart({
         "id": "s9-what-to-watch",

@@ -59,6 +59,16 @@ HS4_TOP5_CHART = "s4-top5-rca-hs4"
 HS4_SHIFT_CHART = "s4-rca-shift-hs4"
 HS4_CELL = re.compile(r"^HS (\d{4}) (.+)$")
 RANK_OF = re.compile(r"^(\d+) of (\d+)$")
+# The shift table's takeaway counts rows by the thresholds its words state ("rose by a quarter or more", "fell by a fifth
+# or more"), over every row whatever its label (fix F-20261210-1: counting the Rising and Falling labels gave 8 and 13
+# where the thresholds give 10 and 16, because a heading that crossed the 1 line is labelled by the crossing).
+RISE_FACTOR = 1.25
+FALL_FACTOR = 0.8
+COUNT_SENTENCE = re.compile(
+    r"Of the (\d+) industries in the table, (\d+) rose by a quarter or more between (\d{4}) and (\d{4})"
+    r"(?:, counting (?:(\d+) of )?the (\d+) new advantages?)?, and (\d+) fell by a fifth or more"
+    r"(?:, counting (?:(\d+) of )?the (\d+) lost advantages?)?\.(?: The other (\d+) (?:was|were) stable\.)?"
+)
 
 # Plain short names and plain words (Cayden's decisions DF8, DF9 and DF10 of Dec 1 2026, fix F-20261207-3): every heading
 # label reads "HS <code> <short name>" with the official name in the next column, "hairpieces" (never "wigs") names
@@ -580,7 +590,7 @@ def heatmap_problems(chart):
     return probs, notes
 
 
-def hs4_problems(top5, shift, results):
+def hs4_problems(top5, shift, results, page_text="", tk_text=""):
     """Second-way check of the two HS 4 tables. Returns (problems, infos).
 
     Every RCA, share, rank and direction, and the row selection of both tables, are re-derived from
@@ -589,6 +599,12 @@ def hs4_problems(top5, shift, results):
     stated in results/rca_hs4.json, every heading above the fifth row on RCA alone but under the floor must be named in
     the note, and the shift table must hold exactly the headings above 1 in one of its three years that reached its
     floor in one of them, sorted by the reference year's RCA, with the note's counts matching.
+
+    The shift table's takeaway must state how many rows rose by a quarter or more and fell by a fifth or more between
+    its two years, counted by those thresholds over every row (so the new and lost advantages count when they moved
+    that much), never by the Rising and Falling labels, and the rest as stable. The same counts must be in
+    results/rca_hs4.json, and the same sentence, with the chart id cited, in content/s4.md (`page_text`) and in
+    analysis/s4/takeaways.md (`tk_text`) when those texts are passed in.
     """
     probs, notes = [], []
     try:
@@ -716,6 +732,48 @@ def hs4_problems(top5, shift, results):
     if not m or int(m.group(1)) != len(cands) - len(keep):
         probs.append(f"{HS4_SHIFT_CHART}: the note's count of smaller headings left out is not {len(cands) - len(keep)}")
     notes.append(f"{HS4_SHIFT_CHART}: {len(rows_s)} rows re-derived from data/clean, {len(cands) - len(keep)} headings under the floor left out, counts in the note checked")
+
+    # ---- the takeaway's counts: the thresholds over every row of the table, whatever its label
+    def pair(k):
+        return float(sen[ydc]["rca"].get(k, 0.0)), float(sen[yc]["rca"].get(k, 0.0))
+
+    rose = [k for k in got_s if pair(k)[1] >= RISE_FACTOR * pair(k)[0]]
+    fell = [k for k in got_s if pair(k)[1] <= FALL_FACTOR * pair(k)[0] and k not in rose]
+    stable = [k for k in got_s if k not in rose and k not in fell]
+    dirs = {k: direction_of(*pair(k)) for k in got_s}
+    new = [k for k in got_s if dirs[k] == "New advantage"]
+    lost = [k for k in got_s if dirs[k] == "Advantage lost"]
+    n_labels = {d: sum(1 for k in got_s if dirs[k] == d) for d in ("Rising", "Falling", "New advantage", "Advantage lost", "Stable")}
+    m = COUNT_SENTENCE.search(shift.get("takeaway", "") or "")
+    if not m:
+        probs.append(f"{HS4_SHIFT_CHART}: the takeaway does not say how many rows rose by a quarter or more and fell by a fifth or more between {ydc} and {yc}")
+    else:
+        g = m.groups()
+        said = {
+            "rows": int(g[0]), "rose": int(g[1]), "from": int(g[2]), "to": int(g[3]), "fell": int(g[6]),
+            "stable": int(g[9]) if g[9] else 0,
+            "new_all": int(g[5]) if g[5] else 0, "new_in": int(g[4]) if g[4] else (int(g[5]) if g[5] else 0),
+            "lost_all": int(g[8]) if g[8] else 0, "lost_in": int(g[7]) if g[7] else (int(g[8]) if g[8] else 0),
+        }
+        new_in, lost_in = [k for k in new if k in rose], [k for k in lost if k in fell]
+        truth = {
+            "rows": len(got_s), "rose": len(rose), "from": ydc, "to": yc, "fell": len(fell), "stable": len(stable),
+            "new_all": len(new) if new_in else 0, "new_in": len(new_in),
+            "lost_all": len(lost) if lost_in else 0, "lost_in": len(lost_in),
+        }
+        if said != truth:
+            probs.append(f"{HS4_SHIFT_CHART}: the takeaway's counts {said} differ from the thresholds re-derived from data/clean {truth} (labels: {n_labels})")
+        tc = results.get("threshold_counts") or {}
+        if tc.get("sentence") != m.group(0) or tc.get("rose_quarter_or_more") != rose or tc.get("fell_fifth_or_more") != fell or tc.get("stable") != stable:
+            probs.append(f"{HS4_SHIFT_CHART}: results/rca_hs4.json threshold_counts differ from the takeaway or from data/clean")
+        if page_text:
+            for s in re.split(r"(?<=\.) ", m.group(0)):
+                cited = s[:-1] + f" ({HS4_SHIFT_CHART})."
+                if cited not in page_text:
+                    probs.append(f"{HS4_SHIFT_CHART}: content/s4.md does not carry the takeaway's sentence {cited!r}")
+        if tk_text and m.group(0) not in tk_text:
+            probs.append(f"{HS4_SHIFT_CHART}: takeaways.md does not carry the takeaway's count sentence {m.group(0)!r}")
+        notes.append(f"{HS4_SHIFT_CHART}: takeaway counts re-derived by the thresholds over all {len(got_s)} rows: {len(rose)} rose by a quarter or more, {len(fell)} fell by a fifth or more, {len(stable)} stable (labels: {n_labels}), same sentence on the page and in takeaways.md")
     return probs, notes
 
 
@@ -1010,7 +1068,7 @@ def main():
             shift_chart = json.load(f)
         with open(hs4_results, encoding="utf-8") as f:
             hs4_res = json.load(f)
-        xp, xi = hs4_problems(top5_chart, shift_chart, hs4_res)
+        xp, xi = hs4_problems(top5_chart, shift_chart, hs4_res, page_text=text, tk_text=tk)
         # Short names are checked against the lead line of each table's own year: the newest year for the top five,
         # the reference year for the shift table.
         for cid, ch, yr in ((HS4_TOP5_CHART, top5_chart, hs4_res["years"]["latest"]), (HS4_SHIFT_CHART, shift_chart, hs4_res["years"]["latest_complete"])):

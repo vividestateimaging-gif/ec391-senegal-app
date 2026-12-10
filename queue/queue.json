@@ -770,9 +770,9 @@
    "not_before": null,
    "workflow_ref": "reviews/verify-report.md (T6.3 part T5.1, mismatch on s4-rca-shift-hs4) and reviews/ai-checks/T6.3-T5.1.md",
    "done_when": "The s4-rca-shift-hs4 takeaway and the matching sentence in content/s4.md (about line 43) and analysis/s4/takeaways.md are true as written: the counts are computed in analysis/s4 code from the thresholds the sentence states (the number verifier gets 10 rose by a quarter or more and 16 fell by a fifth or more of the 29), not taken from the Rising and Falling labels. If the sentence is meant to count labels instead, it says so in plain words. Same sentence everywhere it appears. analysis/s4/run_all.py byte-identical twice, s4 checks pass, validator passes, check_content and check_cited_numbers clean for s4",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Dec 10 by the orchestrator from the T6.3 recheck (the only wrong number it found). Write only in the files of this section (analysis/<section>/, charts/<section>-*.json, content/<section>.md, analysis/<section>/takeaways.md) and reviews/fix/. Plain words, no em dashes or semicolons, no internal ids in site text (DF10). Keep a progress file at reviews/fix/<task id>.md. If it already exists, resume from it. Log any AI mistake found as a candidate in reviews/ai-checks/<task id>.md."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Done Dec 10 00:38 round (attempt 1): sentence now '10 rose by a quarter or more ... counting the 2 new advantages, and 16 fell by a fifth or more, counting the 3 lost advantages. The other 3 were stable', generated in analysis/s4/rca_hs4.py and checked in verify_outputs.py. run_all deterministic, validator 149/149, check_content and check_cited_numbers clean. Added Dec 10 by the orchestrator from the T6.3 recheck (the only wrong number it found). Write only in the files of this section (analysis/<section>/, charts/<section>-*.json, content/<section>.md, analysis/<section>/takeaways.md) and reviews/fix/. Plain words, no em dashes or semicolons, no internal ids in site text (DF10). Keep a progress file at reviews/fix/<task id>.md. If it already exists, resume from it. Log any AI mistake found as a candidate in reviews/ai-checks/<task id>.md."
   },
   {
    "id": "F-20261210-2",
@@ -785,9 +785,9 @@
    "not_before": null,
    "workflow_ref": "reviews/verify-report.md (T6.3 part T5.1 flags) and DECISIONS.md G3.4 and D2",
    "done_when": "s9-what-to-watch's note says, in the same plain words the other section 9 charts use, that its IMF and World Bank '% of GDP' figures use each source's own GDP (G3.4, footnoted on every s9 chart). No number changes. Every other s9 chart that repeats a '% of GDP' figure already has the footnote (check them all and add it where missing). analysis/s9/run_all.py byte-identical twice, s9 checks pass, validator passes, check_content and check_cited_numbers clean for s9",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Dec 10 by the orchestrator from the T6.3 recheck. Leave the 'debt near 128%' year/unit flag alone unless the fix is one or two words in the same chart (it is logged for Cayden). Write only in the files of this section (analysis/<section>/, charts/<section>-*.json, content/<section>.md, analysis/<section>/takeaways.md) and reviews/fix/. Plain words, no em dashes or semicolons, no internal ids in site text (DF10). Keep a progress file at reviews/fix/<task id>.md. If it already exists, resume from it. Log any AI mistake found as a candidate in reviews/ai-checks/<task id>.md."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Done Dec 10 00:38 round (attempt 1): own-GDP footnote added to s9-what-to-watch from the shared GDP_BASIS constant in analysis/s9/watch.py, 'in 2025' added to the debt reading, limit 4 names all five footnoted charts. run_all byte-identical twice, validator 149/149, checks clean after the orchestrator restored CRLF on four MANIFEST lines (672 to 675, from the Dec 9 round). Added Dec 10 by the orchestrator from the T6.3 recheck. Leave the 'debt near 128%' year/unit flag alone unless the fix is one or two words in the same chart (it is logged for Cayden). Write only in the files of this section (analysis/<section>/, charts/<section>-*.json, content/<section>.md, analysis/<section>/takeaways.md) and reviews/fix/. Plain words, no em dashes or semicolons, no internal ids in site text (DF10). Keep a progress file at reviews/fix/<task id>.md. If it already exists, resume from it. Log any AI mistake found as a candidate in reviews/ai-checks/<task id>.md."
   },
   {
    "id": "DEPLOY-1210",
@@ -803,9 +803,9 @@
    "not_before": null,
    "workflow_ref": "queue/ORCHESTRATOR.md Step 4.4 (the deploy)",
    "done_when": "cd app && npm run build passes, vercel deploy --prod --yes succeeded from the repo root, https://ec391-senegal-app.vercel.app answers, the live bundle matches the local build, and the live s4 and s9 data carry the two fixes",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Added Dec 10 by the orchestrator. If the Vercel CLI asks for a login, set needs_human and tell Cayden."
+   "status": "done",
+   "attempts": 1,
+   "notes": "Done Dec 10 00:38 round: dpl_Aq2uLpDTES4HzVw2fJaRc3sSXAf1, production, Ready. Live / 200, bundle index-BrkG8s56.js matches local, live s4 and s9 data carry both fixes. Added Dec 10 by the orchestrator. If the Vercel CLI asks for a login, set needs_human and tell Cayden."
   },
   {
    "id": "P3-BUILD",

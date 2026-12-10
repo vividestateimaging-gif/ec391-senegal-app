@@ -167,6 +167,14 @@ def main() -> int:
     fn = chart("s9-fiscal-balance")["note"]
     check("s9-fiscal-balance carries the GDP-basis footnote (same wording as s9-debt)",
           "Other pages on this site divide by World Bank WDI GDP. This chart is an exception" in fn and "on its own GDP" in fn)
+    # The two tables that repeat IMF and World Bank ratios carry the same footnote (final recheck: the watch table was the one
+    # section 9 chart without it), and the watch takeaway dates its debt reading.
+    for cid in ("s9-ghana-before-after", "s9-what-to-watch"):
+        wn = chart(cid)["note"]
+        check(f"{cid} carries the GDP-basis footnote (same wording as s9-debt) for the IMF and World Bank ratios it repeats",
+              "Other pages on this site divide by World Bank WDI GDP. This chart is an exception" in wn and "on its own GDP" in wn)
+    check("s9-what-to-watch takeaway gives the year next to its debt reading",
+          re.search(r"debt near \d+% of GDP in 2025", chart("s9-what-to-watch")["takeaway"]) is not None)
     tlq = rd("s9_case_timeline.csv").set_index("event_id")   # section 7 below reloads the same file for its own checks
     p35 = str(tlq.loc["imf_2019_revenue_peak_2030", "quote"])
     mp = re.search(r"around (\d+(?:\.\d+)?) percent of GDP at peak production in (\d{4})", p35)

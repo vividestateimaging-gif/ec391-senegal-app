@@ -130,14 +130,21 @@ def rank_text(r: dict, which: str) -> str:
     return f"{v} of {n}" if v is not None else f"no data (of {n})"
 
 
+RISE_FACTOR = 1.25  # Rising: RCA grew by a quarter or more (the chart notes say "a quarter")
+FALL_FACTOR = 0.8  # Falling: RCA lost a fifth or more (the chart notes say "a fifth")
+
+
 def direction(r_old: float, r_new: float) -> str:
+    """Direction label of both shift tables. A crossing of the 1 line is labelled first, so a heading that crossed it
+    reads New advantage or Advantage lost whatever its growth, never Rising or Falling. A count of headings that "rose
+    by a quarter or more" must therefore test the thresholds over every row, not count the labels (rca_hs4.py does)."""
     if r_old < 1 <= r_new:
         return "New advantage"
     if r_old >= 1 > r_new:
         return "Advantage lost"
-    if r_new >= 1.25 * r_old:
+    if r_new >= RISE_FACTOR * r_old:
         return "Rising"
-    if r_new <= 0.8 * r_old:
+    if r_new <= FALL_FACTOR * r_old:
         return "Falling"
     return "Stable"
 
