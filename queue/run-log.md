@@ -1367,3 +1367,28 @@
   - One combined shell command was blocked by the permission setting. Reran as a script file and a separate command.
   - New fix tasks: none. New AI-check candidates: reviews/ai-checks/F-20261210-1.md, F-20261210-2.md.
   - Next: P3-BUILD (ready, left for the next round since it became ready mid-round).
+    I ran one round. The two problems the final recheck found are fixed and live on the site.
+    
+    **Ran this round** (the inbox was empty and nothing was left mid-run):
+    - **F-20261210-1, the section 4 count.** The sentence now says 10 industries rose by a quarter or more, counting the 2 new advantages, and 16 fell by a fifth or more, counting the 3 lost advantages. The other 3 were stable. The code now computes the counts, and a new check fails if the sentence and the data ever disagree.
+    - **F-20261210-2, the section 9 "what to watch" table.** Its note now says the IMF and World Bank "% of GDP" figures use each source's own GDP, in the same words as the other section 9 charts. "Debt near 128%" now says "in 2025". No numbers changed.
+    - **A fix I made myself:** one section 9 check failed because four lines in `data/MANIFEST.csv` were saved with the wrong line ending in the Dec 9 round. I fixed the line endings only and the content is unchanged. After that every check passed.
+    - **DEPLOY-1210:** the build passed and I redeployed to production. The live site answers, its code bundle matches the local build, and the live section 4 and section 9 files carry both fixes.
+    
+    **Checks:** all 149 chart files pass the validator. The page-text check and the cited-number check (450 numbers in section 4, 643 in section 9) found no problems.
+    
+    **Next round:** Packet 3 (P3-BUILD) became ready partway through this round, so I left it for the next one.
+    
+    **Blocked:** the permission setting blocked two shell commands: a listing of the Wave 1 report titles and the queue update combined with the build. I got the titles with a file search instead and reran the rest as a script plus a separate command. Both completed. The prompt-log hook recorded both agent prompts with no errors.
+    
+    `queue/NEEDS-YOU.md` is rewritten. It covers what's fixed, the three optional checks only you can do by eye, the small flags I didn't fix, and about 30 AI-check entries waiting for your "Our take" (two new tonight). The round is committed as `9899f36` and pushed.
+- 00:55 round 3 started
+    You've hit your session limit · resets 1:30am (America/New_York)
+- 00:59 usage limit, sleeping 33 min
+- 01:32 round 3 started
+- 01:33 to 01:55 (orchestrator log). Inbox empty. P3-BUILD was still running from the 00:55 round (cut off by the usage limit), reset to todo with "resume from progress file", then relaunched.
+  - P3-BUILD (packet-builder opus, attempt 2): done. Resumed at step 5 of reviews/wave6/P3-BUILD.md. Wrote approvals/src/build-packet-3.mjs (REPLY_BY constant, Fri Dec 11 12pm ET, no reply counts as approval), approvals/src/Packet-3-Senegal-App-Final.html, approvals/Packet-3-Senegal-App-Final.pdf (1 page per the agent), approvals/Packet-3-message.md, and the A6 row and Packet 3 section in approvals/APPROVALS.md. Every packet number is read from its repo file by the build script.
+  - Checks: git status shows changes only under approvals/ and reviews/. Validator 149/149. No em dashes or semicolons in the message. Group names come from TEAM.md. No app change, so no npm build.
+  - P3-SEND set to needs_human. T6.5 and T7 wait for it (C5).
+  - Blocked by the permission setting (no approval surface): a combined check command, mdls page count, and a Python page count of the PDF. Reran the checks as separate commands. The PDF page count was not independently verified. NEEDS-YOU asks Cayden to look at it before attaching.
+  - New fix tasks: none.

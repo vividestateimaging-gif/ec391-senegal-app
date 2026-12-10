@@ -9686,3 +9686,103 @@ Keep a progress file at `reviews/fix/F-20261210-2.md`. If it already exists, res
 
 At the end, report: the files you changed, the exact footnote text added to each chart, which s9 charts you checked and which already had it, the results of run_all twice (byte-identical or not), s9 checks, the validator, check_content and check_cited_numbers.
 ```
+
+### 2026-12-10 00:55 | Cayden Khullar | human prompt | session b3960296-94fd-429f-b204-2b8ee03868b8
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-12-10 00:56 | Claude (directed by Cayden Khullar) -> subagent `packet-builder` (opus) | P3-BUILD: build Packet 3 | session b3960296-94fd-429f-b204-2b8ee03868b8
+
+```text
+Task P3-BUILD: Build Packet 3 (final sign-off) for the EC391 Senegal Country App. Repo root: /Users/caydenkhullar/Projects/ec391-senegal-app. Read CLAUDE.md and DECISIONS.md first.
+
+Keep a progress file at `reviews/wave6/P3-BUILD.md`. If it already exists, resume from it.
+
+## Task text (WORKFLOW.md, Phase 6, row P3)
+"P3 | Packet 3 to the group: final link + what changed | `packet-builder`, Cayden sends." Packet 3 is the final group sign-off. Cayden sends it. You never send anything to anyone.
+
+## done_when
+`approvals/` holds the Packet 3 message and PDF (for example `approvals/Packet-3-message.md` or a section in `approvals/APPROVALS.md`, plus `approvals/Packet-3-Senegal-App-Final.pdf`), built the same way Packet 2 was (`approvals/src/build-packet-2.mjs` -> `approvals/src/Packet-2-Senegal-App-Review.html` -> `approvals/Packet-2-Senegal-App-Review.pdf`). Make a `approvals/src/build-packet-3.mjs` modeled on it, with the reply-by date as one constant at the top. Add an A-row for Packet 3 in `approvals/APPROVALS.md` (status: built, waiting for Cayden to send). The stale "reply-by Mon Dec 7" in the old done_when is superseded by the dates below.
+
+## Dates (use these, they supersede every older date in the notes)
+Today is Thu Dec 10, 2026, about 1am ET. The deadline is Fri Dec 11, 11:59pm ET, and Cayden uploads himself. Put the reply-by as **Fri Dec 11, 12pm ET, no reply counts as approval**, so there is time to freeze (T6.5), build the bundle (T7) and upload. Make it trivial for Cayden to change (one constant, plus the message text). Note the Wed Dec 9 3pm ET group review was a soft deadline, not the submission (DECISIONS.md C5). Do not claim anything about whether that review happened.
+
+## What the packet must say
+- The live link: https://ec391-senegal-app.vercel.app (check it answers 200 with curl, do not sign in anywhere).
+- What changed since Packet 2 (sent Mon Nov 30, approved by the group per Cayden, Dec 7). Build this from DECISIONS.md (Gate 3 G3.x fixes applied, D-final DF1 to DF12, Clearances final C1 to C5, s7 restore R1 to R3) and from `queue/run-log.md` and `queue/queue.json` notes. Plain words, grouped by page, short. No internal ids (G1.x, F-..., T6.3) in the group-facing text (DF10 spirit). Where a decision matters to the group, say it in plain words: for example, Ramondo never answered the source questions, so the course-approved fallbacks are final, and three section 7 facts (AfCFTA status, AGOA's end date, the zone tax) come from official texts outside the approved list and are labeled where they appear (R3).
+- What the final full recheck found (T6.3, reports in `reviews/verify-report.md`, `reviews/claims-report.md`, `reviews/grade-report.md`): 1,088 number checks with 1 mismatch (a section 4 count, now fixed: 10 rose and 16 fell), 94 claims with 0 wrong and 0 unsupported, and a self-graded 92/100 on the 80% the grader can see. Two fixes followed and are live (the section 4 count and the section 9 "what to watch" GDP note). Verify these numbers against the reports before you write them. Frame the grade honestly as an AI estimate, not Ramondo's grade.
+- What each person is asked to do: a final look at their own pages (use the reviewer-to-page assignment from Packet 2 and `TEAM.md`), a yes or a short list of blocking problems only, by the reply-by time. Keep it to 1 to 3 short questions each, final-sign-off style. Ask each person to confirm their row in `CONTRIBUTIONS.md` is right if that file has one for them (use `reviews/contributions-DRAFT.md` if CONTRIBUTIONS.md is thin, but do not invent contributions).
+- Remind them what gets submitted with the link: the prompt log and the AI-checks page.
+
+## Rules
+- Every number in the packet must trace to a file in the repo (the reports, takeaways or chart JSON). No number from memory.
+- Plain English, short sentences, no em dashes or semicolons in group-facing text.
+- Never send, email or post anything. Never sign in anywhere. Never write in Cayden's School folder.
+- Change only files under `approvals/` and your progress file under `reviews/wave6/`. Do not touch the site, charts, analysis, queue files or DECISIONS.md.
+- If the PDF build needs a tool that is missing, say exactly what is missing and still deliver the message and the HTML.
+
+## RUBRIC-CHECKLIST.md
+No section rows belong to this task. You may cite the rubric weights in plain words if it helps the group see why their sign-off matters.
+
+## DECISIONS.md items that apply
+G3.19 (schedule history), DF1 to DF12, C1 to C5 (especially C5: no freeze or bundle until Cayden marks P3-SEND done), R1 to R3.
+
+## Task notes (from the queue)
+Packet 3 should say what T6.3 found and what changed. Start from a P3-DRAFT packet if one exists (none was found in approvals/ or reviews/drafts/) and update it to the post-T6.3 state. Packet 3 is the material for the group's final review. Cayden sends it.
+
+When done, finish with a short report: files written, the reply-by time used, whether the PDF built, and anything Cayden must check before sending.
+```
+
+### 2026-12-10 01:33 | Cayden Khullar | human prompt | session 553d324c-2df5-4a45-a7f5-323a979d6f28
+
+```text
+Run one round of the EC391 work queue exactly as queue/ORCHESTRATOR.md says, then stop.
+```
+
+### 2026-12-10 01:33 | Claude (directed by Cayden Khullar) -> subagent `packet-builder` (opus) | P3-BUILD: resume Packet 3 | session 553d324c-2df5-4a45-a7f5-323a979d6f28
+
+```text
+Task P3-BUILD: Build Packet 3 (final sign-off) for the EC391 Senegal Country App. Repo root: /Users/caydenkhullar/Projects/ec391-senegal-app. Read CLAUDE.md and DECISIONS.md first.
+
+Keep a progress file at `reviews/wave6/P3-BUILD.md`. If it already exists, resume from it. IT EXISTS: the previous attempt was cut off by the usage limit after steps 1 to 4 (reading, numbers verified with file and line, live link checked). Resume at step 5. Do not redo steps 1 to 4 unless something in the step log looks wrong.
+
+## Task text (WORKFLOW.md, Phase 6, row P3)
+"P3 | Packet 3 to the group: final link + what changed | `packet-builder`, Cayden sends." Packet 3 is the final group sign-off. Cayden sends it. You never send anything to anyone.
+
+## done_when
+`approvals/` holds the Packet 3 message and PDF (`approvals/Packet-3-message.md`, plus `approvals/Packet-3-Senegal-App-Final.pdf`), built the same way Packet 2 was (`approvals/src/build-packet-2.mjs` -> `approvals/src/Packet-2-Senegal-App-Review.html` -> `approvals/Packet-2-Senegal-App-Review.pdf`). Make `approvals/src/build-packet-3.mjs` modeled on it, with the reply-by date as one constant at the top. Add an A-row for Packet 3 in `approvals/APPROVALS.md` (status: built, waiting for Cayden to send). The stale "reply-by Mon Dec 7" in the old done_when is superseded by the dates below.
+
+## Dates (use these, they supersede every older date in the notes)
+Today is Thu Dec 10, 2026, about 1:30am ET. The deadline is Fri Dec 11, 11:59pm ET, and Cayden uploads himself. Put the reply-by as **Fri Dec 11, 12pm ET, no reply counts as approval**, so there is time to freeze (T6.5), build the bundle (T7) and upload. Make it trivial for Cayden to change (one constant, plus the message text). The Wed Dec 9 3pm ET group review was a soft deadline, not the submission (DECISIONS.md C5). Do not claim anything about whether that review happened.
+
+## What the packet must say
+- The live link: https://ec391-senegal-app.vercel.app (already checked 200 in step 4, do not sign in anywhere).
+- What changed since Packet 2 (approved by the group per Cayden, Dec 7). Build this from DECISIONS.md (Gate 3 fixes, D-final DF1 to DF12, Clearances final C1 to C5, s7 restore R1 to R3) and from `queue/run-log.md` and `queue/queue.json` notes. Plain words, grouped by page, short. No internal ids (G1.x, F-..., T6.3) in the group-facing text (DF10 spirit). Where a decision matters to the group, say it in plain words: for example, Ramondo never answered the source questions, so the course-approved fallbacks are final, and three section 7 facts (AfCFTA status, AGOA's end date, the zone tax) come from official texts outside the approved list and are labeled where they appear (R3).
+- What the final full recheck found (reports in `reviews/verify-report.md`, `reviews/claims-report.md`, `reviews/grade-report.md`, already verified in your step log): 1,088 number checks with 1 mismatch (a section 4 count, now fixed: 10 rose and 16 fell), 94 claims with 0 wrong and 0 unsupported, and a self-graded 92/100 on the 80% the grader can see. Two fixes followed and are live (the section 4 count and the section 9 "what to watch" GDP note). Frame the grade honestly as an AI estimate, not Ramondo's grade, and note it was graded before the two fixes.
+- What each person is asked to do: a final look at their own pages (use the reviewer-to-page assignment from Packet 2 and `TEAM.md`), a yes or a short list of blocking problems only, by the reply-by time. Keep it to 1 to 3 short questions each, final-sign-off style. Your step log found TEAM.md reviewer names blank and no teammate rows in CONTRIBUTIONS.md: do not invent names or contributions. Use the Packet 2 slot labels and ask each person to tell Cayden what they did so their row can be added.
+- Remind them what gets submitted with the link: the prompt log and the AI-checks page.
+
+## Rules
+- Every number in the packet must trace to a file in the repo (the reports, takeaways or chart JSON). No number from memory.
+- Plain English, short sentences, no em dashes or semicolons in group-facing text.
+- Never send, email or post anything. Never sign in anywhere. Never write in Cayden's School folder.
+- Change only files under `approvals/` and your progress file under `reviews/wave6/`. Do not touch the site, charts, analysis, queue files or DECISIONS.md.
+- If the PDF build needs a tool that is missing, say exactly what is missing and still deliver the message and the HTML.
+- Update the progress file after each step so a further cut-off can resume.
+
+## RUBRIC-CHECKLIST.md
+No section rows belong to this task. You may cite the rubric weights in plain words if it helps the group see why their sign-off matters.
+
+## DECISIONS.md items that apply
+G3.19 (schedule history), DF1 to DF12, C1 to C5 (especially C5: no freeze or bundle until Cayden marks P3-SEND done), R1 to R3.
+
+## Wave 1 source reports
+None apply to this task.
+
+## Task notes (from the queue)
+Packet 3 should say what the final recheck found and what changed. No P3-DRAFT exists. Packet 3 is the material for the group's final review. Cayden sends it. Attempt 2, resume from progress file.
+
+When done, finish with a short report: files written, the reply-by time used, whether the PDF built (and its page count), and anything Cayden must check before sending.
+```

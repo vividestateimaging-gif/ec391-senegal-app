@@ -823,9 +823,9 @@
    "not_before": "2026-12-08",
    "workflow_ref": "WORKFLOW.md Phase 6 P3",
    "done_when": "approvals/Packet-3 message + PDF, reply-by Mon Dec 7",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Dec 10: now also waits for F-20261210-1, F-20261210-2 and DEPLOY-1210 (T6.3 fixes). Packet 3 should say what T6.3 found and what changed. DEC 8 2:17pm (Cayden, inbox/processed/group-review.md): Wed Dec 9 3pm ET is a group review, not the submission. Final-candidate site, redeploy and Packet 3 by Wed 12pm ET. No freeze or bundle until Cayden marks P3-SEND done. Deadline stays Fri Dec 11, 11:59pm ET. Cayden uploads himself. DEC 8 UPDATE: Packet 3 is the material for the group review Wed Dec 9 around 3pm ET. DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. Build Packet 3 right after T6.3, Tue night. Cayden sends it Wed morning with replies by Wed 12pm ET, no reply counts as approval. DEC 7: start from the P3-DRAFT packet if it exists and update it to the post-T6.3 state. DEC 7 SCHEDULE (Cayden): Build Packet 3 Tue Dec 8 after T6.3. Cayden sends it Wed Dec 9, replies by Thu Dec 10, 12pm ET, no reply counts as approval. Submit Thu Dec 10 (hard deadline Fri Dec 11, 11:59pm). NOV 29 SCHEDULE MOVED EARLIER (Cayden): Packet 3 goes out Thu Dec 3, reply by Fri Dec 4 11:59pm, no reply counts as approval. Submission target is now Sat Dec 5 (fallback Tue Dec 8, hard deadline Fri Dec 11 11:59pm). "
+   "status": "done",
+   "attempts": 2,
+   "notes": "Dec 10 01:55: done (attempt 2). approvals/Packet-3-message.md, approvals/Packet-3-Senegal-App-Final.pdf (1 page per agent), approvals/src/build-packet-3.mjs (REPLY_BY constant, Fri Dec 11 12pm ET), A6 row in approvals/APPROVALS.md. Agent changed only approvals/ and its progress file. Dec 10 01:33 round: was running when the usage limit hit, resume from progress file (reviews/wave6/P3-BUILD.md, steps 1 to 4 done). Relaunched packet-builder (opus), attempt 2. Dec 10 00:56 round: launched packet-builder (opus), attempt 1. Progress file reviews/wave6/P3-BUILD.md. Dec 10: now also waits for F-20261210-1, F-20261210-2 and DEPLOY-1210 (T6.3 fixes). Packet 3 should say what T6.3 found and what changed. DEC 8 2:17pm (Cayden, inbox/processed/group-review.md): Wed Dec 9 3pm ET is a group review, not the submission. Final-candidate site, redeploy and Packet 3 by Wed 12pm ET. No freeze or bundle until Cayden marks P3-SEND done. Deadline stays Fri Dec 11, 11:59pm ET. Cayden uploads himself. DEC 8 UPDATE: Packet 3 is the material for the group review Wed Dec 9 around 3pm ET. DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. Build Packet 3 right after T6.3, Tue night. Cayden sends it Wed morning with replies by Wed 12pm ET, no reply counts as approval. DEC 7: start from the P3-DRAFT packet if it exists and update it to the post-T6.3 state. DEC 7 SCHEDULE (Cayden): Build Packet 3 Tue Dec 8 after T6.3. Cayden sends it Wed Dec 9, replies by Thu Dec 10, 12pm ET, no reply counts as approval. Submit Thu Dec 10 (hard deadline Fri Dec 11, 11:59pm). NOV 29 SCHEDULE MOVED EARLIER (Cayden): Packet 3 goes out Thu Dec 3, reply by Fri Dec 4 11:59pm, no reply counts as approval. Submission target is now Sat Dec 5 (fallback Tue Dec 8, hard deadline Fri Dec 11 11:59pm). "
   },
   {
    "id": "P3-SEND",
@@ -840,9 +840,9 @@
    "not_before": null,
    "workflow_ref": "approvals/",
    "done_when": "Cayden sends it and drops replies in inbox/",
-   "status": "todo",
+   "status": "needs_human",
    "attempts": 0,
-   "notes": ""
+   "notes": "Dec 10 01:55: Packet 3 built. Cayden sends approvals/Packet-3-Senegal-App-Final.pdf plus the message in approvals/Packet-3-message.md to the group chat, then drops inbox/done.md (\"sent Packet 3 on <date>\"), replies in inbox/group-packet3.md, and a note when the group review is done. "
   },
   {
    "id": "T6.5",
