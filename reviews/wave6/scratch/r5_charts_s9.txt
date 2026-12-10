@@ -1,0 +1,380 @@
+====================================================================================================
+ID: s9-current-account   TYPE: line   RUBRIC: ['9.1', '9.2']
+TITLE: The current account swing: Senegal, 2010-2025, three sources and the World Bank's forecast to 2028
+SUBTITLE: Percent of GDP. IMF WEO (main), BCEAO and World Bank MPO (dotted), IMF trade balance (dashed), peers via the switcher
+X: Year   Y: Balance, percent of GDP   UNITS: percent of GDP
+RANK: {"global": 95, "global_n": 193, "regional": 15, "regional_n": 47, "year": 2025, "index": "Current account balance, % of GDP, IMF WEO (1 = largest surplus)"}
+SOURCES:
+  - IMF DataMapper, World Economic Outlook (October 2026), BCA_NGDPD: current account balance, % of GDP, all economies <https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, AFR Regional Economic Outlook (October 2026), BT_GDP: trade balance, % of GDP <https://www.imf.org/external/datamapper/api/v1/BT_GDP/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, AFR Regional Economic Outlook (October 2026), BX_GDP: exports of goods and services, % of GDP <https://www.imf.org/external/datamapper/api/v1/BX_GDP/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, AFR Regional Economic Outlook (October 2026), TTT: terms of trade, 2010 = 100 <https://www.imf.org/external/datamapper/api/v1/TTT/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, AFR Regional Economic Outlook (October 2026), BFD_GDP: net FDI, % of GDP <https://www.imf.org/external/datamapper/api/v1/BFD_GDP/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Tableau 1 (current account, % of GDP) <https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf> (2026-11-07)
+  - World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028) <https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf> (2026-11-07)
+  - World Bank API country metadata (regions used for the Sub-Saharan Africa ranks) <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+NOTE: Current account balance in percent of GDP. The main line is the IMF World Economic Outlook (October 2026). Two other approved sources disagree for the oil years: BCEAO's balance of payments report gives -11.3% for 2024 and the World Bank's April 2026 outlook -12.5% for 2024 and -5.5% for 2025, against the IMF's -11.5% and -1.2%. The gap for 2025 is large, so the size of the 2025 swing is uncertain even if its direction is not. The dashed line is the IMF Africa REO trade balance in goods and services. Exports of goods and services were 22.8% of GDP in 2023 and 32.4% in 2025, and the terms of trade index (2010 = 100) went from 93 in 2022 to 121 in 2025. Net FDI fell from 15.4% of GDP in 2023 to 3.3% in 2025 on the IMF series as the platforms moved from building to producing (chart s6-inflows-gdp shows the WDI-basis FDI series, where 2025 is preliminary). Senegal's 2025 current account ranks 95 of 193 worldwide and 15 of 47 in Sub-Saharan Africa (1 = largest surplus), from 184 of 193 worldwide and 46 of 47 in Sub-Saharan Africa in 2023. Other pages on this site divide by World Bank WDI GDP. This chart is an exception, with each source's own ratio on its own GDP: WDI's current account series for Senegal stops in 2023 (chart s3-current-account), the IMF and World Bank series here come only as shares of GDP, and BCEAO's amounts in CFA francs stop in 2024, so no approved file gives a 2025 amount to divide by WDI GDP.
+TAKEAWAY: The external side moved first and fastest: the current account deficit went from 19.8% of GDP in 2023, when the platforms were being built with imported equipment and foreign money, to 11.5% in 2024 and 1.2% in 2025 on the IMF's numbers (the World Bank puts the 2025 deficit at 5.5%). Senegal's rank moved from 184 of 193 worldwide and 46 of 47 in Sub-Saharan Africa to 95 of 193 worldwide and 15 of 47 in Sub-Saharan Africa (1 = largest surplus). This is the Norway pattern from class: borrow while you build, then export.
+SERIES: ['Current account (IMF WEO)(SEN)', 'Trade balance, goods and services (IMF Africa REO)(SEN)', 'Current account (BCEAO balance of payments)(SEN)', 'Current account (World Bank MPO April 2026, with forecast)(SEN)', "Côte d'Ivoire current account (IMF WEO)(CIV)", 'Ghana current account (IMF WEO)(GHA)', 'Mali current account (IMF WEO)(MLI)']
+    Current account (IMF WEO): x 2010..2025 n=16 first_y=-3.5 last_y=-1.2
+    Trade balance, goods and services (IMF Africa REO): x 2010..2025 n=16 first_y=-11.9165 last_y=-1.1381
+    Current account (BCEAO balance of payments): x 2019..2024 n=6 first_y=-8.1 last_y=-11.3
+    Current account (World Bank MPO April 2026, with forecast): x 2023..2028 n=6 first_y=-19.8 last_y=-5.1
+    Côte d'Ivoire current account (IMF WEO): x 2010..2025 n=16 first_y=1.4 last_y=-0.6
+    Ghana current account (IMF WEO): x 2010..2025 n=16 first_y=-6.1 last_y=8.1
+    Mali current account (IMF WEO): x 2010..2025 n=16 first_y=-9.2 last_y=0.1
+
+====================================================================================================
+ID: s9-debt   TYPE: line   RUBRIC: ['9.1', '9.2']
+TITLE: Oil arrived into a debt crisis: general government gross debt, 2010-2025, with the World Bank's line to 2028
+SUBTITLE: Percent of GDP, IMF WEO for Senegal and peers, World Bank MPO April 2026 for Senegal (dotted)
+X: Year   Y: Gross government debt, percent of GDP   UNITS: percent of GDP
+RANK: {"global": 182, "global_n": 191, "regional": 45, "regional_n": 46, "year": 2025, "index": "General government gross debt, % of GDP, IMF WEO (1 = lowest)"}
+SOURCES:
+  - IMF DataMapper, World Economic Outlook (October 2026), GGXWDG_NGDP: general government gross debt, % of GDP, all economies <https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028) <https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf> (2026-11-07)
+  - IMF Press Release 25/282 (26 Aug 2025): central government debt revised after an outside audit firm's reconciliation <https://www.imf.org/en/news/articles/2025/08/26/pr25282-senegal-imf-staff-concludes-visit> (2026-11-07)
+  - World Bank API country metadata (regions used for the Sub-Saharan Africa ranks) <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+NOTE: General government gross debt in percent of GDP from the IMF World Economic Outlook (October 2026) for Senegal, Côte d'Ivoire, Ghana and Mali and the IMF's Sub-Saharan Africa analytical group (DataMapper group code SSA, not the WEO region series). The dotted line is the World Bank's April 2026 Macro Poverty Outlook debt series for Senegal (2023 to 2024 actual, 2025 estimate, 2026 to 2028 forecast). The sources cover different perimeters: the IMF WEO gives 120.6% for 2023, 136.1% for 2024 and 127.7% for 2025, the World Bank 111.0%, 122.7% and 118.9%, and the IMF's August 2025 statement puts central government debt at 111.0% at end-2023 (revised from 74.4% after a reconciliation by an outside audit firm, which followed the Court of Auditors' report of February 2025) and 118.8% at end-2024 (quote: 'revise the stock of central government debt from 74.4 percent to 111.0 percent of GDP at end-2023'). Whichever perimeter is used, the ratio rose by about 48 points of GDP between 2019 and 2025 on the IMF series. Senegal's 2025 ratio ranks 182 of 191 worldwide and 45 of 46 in Sub-Saharan Africa (1 = lowest debt), against 180 of 191 worldwide and 43 of 46 in Sub-Saharan Africa in 2023. Other pages on this site divide by World Bank WDI GDP. This chart is an exception: each ratio is the IMF's or the World Bank's own, on its own GDP, because the approved files give these debt series only as shares of GDP, not as amounts in a currency.
+TAKEAWAY: Oil arrived into a debt crisis. Government debt was 128% of GDP in 2025 on the IMF's series, up from 80% in 2019, and ranks 182 of 191 worldwide and 45 of 46 in Sub-Saharan Africa (1 = lowest). After the Court of Auditors' report of February 2025, a reconciliation by an outside audit firm led the authorities to revise the end-2023 central government figure from 74.4% to 111.0% of GDP (IMF press release, August 2025), so the first oil money met a government that had already borrowed against it.
+SERIES: ['Senegal (IMF WEO, general government)(SEN)', 'Senegal (World Bank MPO April 2026, with forecast)(SEN)', "Côte d'Ivoire(CIV)", 'Ghana(GHA)', 'Mali(MLI)', 'Sub-Saharan Africa (IMF analytical group)(SSF)']
+    Senegal (IMF WEO, general government): x 2010..2025 n=16 first_y=34.6 last_y=127.7
+    Senegal (World Bank MPO April 2026, with forecast): x 2023..2028 n=6 first_y=111.0 last_y=118.2
+    Côte d'Ivoire: x 2010..2025 n=16 first_y=45.6 last_y=57.1
+    Ghana: x 2010..2025 n=16 first_y=32.9 last_y=48.8
+    Mali: x 2010..2025 n=16 first_y=21.8 last_y=40.3
+    Sub-Saharan Africa (IMF analytical group): x 2010..2025 n=16 first_y=22.7 last_y=56.8
+
+====================================================================================================
+ID: s9-export-mix   TYPE: stacked_bar   RUBRIC: ['9.1', '9.2']
+TITLE: Oil arrives in the export mix: Senegal's goods exports by product, 2019-2025
+SUBTITLE: BACI to 2024, Senegal's own Comtrade report for 2025, billion current US dollars
+X: Year (2025 = Senegal's own report, not yet in BACI)   Y: Goods exports, billion current US dollars   UNITS: billion current US dollars
+SOURCES:
+  - CEPII BACI HS02 V202601 (2002-2024), Senegal as exporter, values FOB in current US dollars <https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip> (2026-11-07)
+  - UN Comtrade public preview, Senegal's own report for 2025: exports by HS chapter <https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true> (2026-11-07)
+  - UN Comtrade public preview, Senegal's own report for 2025: exports of HS 2709, 2710 and 2711 <https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true> (2026-11-07)
+  - UN Comtrade public preview, Senegal's own report for 2024: exports by HS chapter, used for the overlap note <https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true> (2026-11-07)
+  - UN Comtrade public preview, Senegal's own report for 2024: exports of HS 2709, 2710 and 2711 <https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true> (2026-11-07)
+NOTE: Stacked bars are Senegal's goods exports by product group in billion current US dollars. 2019 to 2024 come from CEPII BACI (HS 2002, partner-reconciled, FOB). The 2025 bar is Senegal's own customs report to UN Comtrade (HS 2022, FOB, keyless public preview), which BACI will only reconcile in 2027, so it is labeled as Senegal's own report. The two sources differ for the same year: for 2024, BACI gives total exports of 6.83 billion and crude of 0.92 billion, while Senegal's report gives 6.31 and 0.76 billion (chart s3-structure-2025-comtrade compares them chapter by chapter). Crude oil and gas in the takeaway means HS 2709 plus HS 2711. Crude alone was 13.5% of exports in 2024 on BACI and 26.4% in 2025 on Senegal's report, the shares in s3-fuel-export-share. From 2019 to 2024 the HS 2711 line is not natural gas: HS 271113 ('Petroleum gases and other gaseous hydrocarbons: liquefied, butanes' in BACI's product list) was at least 98.7% of it every year. Gold and precious metals is all of HS chapter 71. Fish is HS chapter 03 only. Refined petroleum products come from the Dakar refinery, which still imports crude (see s9-monthly-tonnes). Non-oil exports in the takeaway are total exports minus HS 2709, 2710 and 2711 on Senegal's own report.
+TAKEAWAY: Crude oil and gas were 0.4% of Senegal's exports in 2023 and 13.6% in 2024 on BACI, and 28.5% in 2025 on Senegal's own report, when total exports reached 10.0 billion US dollars. Non-oil exports, meaning total exports minus HS 2709, 2710 and 2711, did not shrink: on Senegal's report they were 4.2 billion in 2023, 4.3 billion in 2024 and 5.7 billion in 2025.
+SERIES: ['Crude oil (HS 2709)(SEN)', 'Petroleum gas (HS 2711)(SEN)', 'Refined petroleum products (HS 2710)(SEN)', 'Other fuels (rest of HS 27)(SEN)', 'Fish (HS 03)(SEN)', 'Gold and precious metals (HS 71)(SEN)', 'Everything else(SEN)']
+    Crude oil (HS 2709): x 2019..2025 (Senegal's report) n=7 first_y=0.0336 last_y=2.6306
+    Petroleum gas (HS 2711): x 2019..2025 (Senegal's report) n=7 first_y=0.0057 last_y=0.2086
+    Refined petroleum products (HS 2710): x 2019..2025 (Senegal's report) n=7 first_y=0.8517 last_y=1.4604
+    Other fuels (rest of HS 27): x 2019..2025 (Senegal's report) n=7 first_y=0.0109 last_y=0.0122
+    Fish (HS 03): x 2019..2025 (Senegal's report) n=7 first_y=0.5569 last_y=0.5349
+    Gold and precious metals (HS 71): x 2019..2025 (Senegal's report) n=7 first_y=0.7962 last_y=1.6849
+    Everything else: x 2019..2025 (Senegal's report) n=7 first_y=2.6264 last_y=3.4424
+
+====================================================================================================
+ID: s9-fiscal-balance   TYPE: line   RUBRIC: ['9.2', 'X2']
+TITLE: No windfall in the budget yet: revenue and the overall balance, Senegal, 2010-2025, World Bank line to 2028
+SUBTITLE: Percent of GDP, IMF Africa REO and WEO, World Bank MPO April 2026 (dotted)
+X: Year   Y: Percent of GDP   UNITS: percent of GDP
+SOURCES:
+  - IMF DataMapper, AFR Regional Economic Outlook (October 2026), GGRXG_GDP: government revenue excluding grants, % of GDP <https://www.imf.org/external/datamapper/api/v1/GGRXG_GDP/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, World Economic Outlook (October 2026), GGXCNL_NGDP: general government net lending or borrowing, % of GDP <https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028) <https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf> (2026-11-07)
+  - IMF Country Report 19/28, Selected Issues (Jan 2019), Table 3 and paragraph 35: projected hydrocarbon revenue, the 25-year average and the 2030 peak <https://www.imf.org/-/media/files/publications/cr/2019/cr1928-senegal-si.pdf> (2026-11-07)
+  - IMF Country Report 23/250 (July 2023), Annex IV: the 2022 hydrocarbon revenue law <https://www.imf.org/-/media/files/publications/cr/2023/english/1senea2023002.pdf> (2026-11-07)
+  - IMF Press Release 26/216 (22 June 2026): overall fiscal deficit 2024 and 2025 <https://www.imf.org/en/news/articles/2026/06/22/pr26216-senegal-imf-staff-concludes-visit> (2026-11-07)
+NOTE: Government revenue excluding grants (IMF Africa Regional Economic Outlook) and the general government overall balance (IMF World Economic Outlook), percent of GDP, Senegal. The dotted line is the World Bank's April 2026 fiscal balance (2023 to 2024 actual, 2025 estimate, 2026 to 2028 forecast). Revenue was 19.7% of GDP in 2023, 19.9% in 2024 and 20.3% in 2025, so no oil windfall is visible yet. The IMF's January 2019 plan projected hydrocarbon revenue of 0.5% of GDP in 2022 and 0.9% in 2023, 1.6% a year on average over 2024 to 2040, about 1.5% over 25 years and around 3% at the 2030 peak (Country Report 19/28, Table 3 and paragraph 35). The 2022 hydrocarbon revenue law sends at least 10% of oil and gas revenue to an intergenerational fund each year (IMF Country Report 23/250 (July 2023), Annex IV (printed p.50)). Actual oil and gas revenue for 2024 and 2025 is not yet in a published approved source. The overall deficit was 13.7% of GDP in 2024 and 6.4% in 2025 on the WEO, close to the IMF staff figures of 13.4% and 6.4% (IMF Press Release 26/216). Other pages on this site divide by World Bank WDI GDP. This chart is an exception: each ratio is the IMF's or the World Bank's own, on its own GDP, because the approved IMF and World Bank files give these revenue and balance series only as shares of GDP, not as amounts in a currency.
+TAKEAWAY: Revenue has barely moved: 19.7% of GDP in 2023 and 20.3% in 2025. The IMF's 2019 plan expected the oil take to start small (0.5% of GDP in 2022 and 0.9% in 2023), to average about 1.5% of GDP a year over 25 years and to reach around 3% at the 2030 peak. Part of it is parked by law. So the spending effect that drives Dutch disease was planned to be moderate and to build toward 2030, not to be absent. The deficit fell from 13.7% of GDP in 2024 to 6.4% in 2025 through consolidation, not oil.
+SERIES: ['Revenue excluding grants (IMF Africa REO)(SEN)', 'Overall fiscal balance (IMF WEO)(SEN)', 'Overall fiscal balance (World Bank MPO April 2026, with forecast)(SEN)']
+    Revenue excluding grants (IMF Africa REO): x 2010..2025 n=16 first_y=15.732 last_y=20.3146
+    Overall fiscal balance (IMF WEO): x 2010..2025 n=16 first_y=-3.9 last_y=-6.4
+    Overall fiscal balance (World Bank MPO April 2026, with forecast): x 2023..2028 n=6 first_y=-14.8 last_y=-4.0
+
+====================================================================================================
+ID: s9-ghana-before-after   TYPE: table   RUBRIC: ['X2', '9.2']
+TITLE: Ghana's first oil years next to Senegal's: before oil, the first full year and the next four years
+SUBTITLE: Ghana around 2011, Senegal around 2025. BACI, World Bank WDI, IMF WEO and Africa REO
+X:    Y:    UNITS: mixed, stated in each row
+SOURCES:
+  - CEPII BACI HS02 V202601 (2002-2024), Ghana and Senegal as exporters, values FOB in current US dollars <https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip> (2026-11-07)
+  - UN Comtrade public preview, Senegal's own report for 2025: exports by HS chapter <https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true> (2026-11-07)
+  - World Bank WDI, NY.GDP.PETR.RT.ZS (oil rents, % of GDP) <https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NY.GDP.PETR.RT.ZS?format=json&date=2000:2025&per_page=2000> (2026-11-07)
+  - World Bank WDI, NV.IND.MANF.ZS (manufacturing value added, % of GDP) <https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.IND.MANF.ZS?format=json&date=2000:2025&per_page=2000> (2026-11-07)
+  - World Bank WDI, NV.AGR.TOTL.ZS (agriculture, forestry and fishing value added, % of GDP) <https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.AGR.TOTL.ZS?format=json&date=2000:2025&per_page=2000> (2026-11-07)
+  - IMF DataMapper, AFR Regional Economic Outlook (October 2026), GGRXG_GDP: revenue excluding grants <https://www.imf.org/external/datamapper/api/v1/GGRXG_GDP/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, World Economic Outlook (October 2026), GGXCNL_NGDP: overall fiscal balance <https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, World Economic Outlook (October 2026), GGXWDG_NGDP: general government gross debt <https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, World Economic Outlook (October 2026), BCA_NGDPD: current account balance <https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, World Economic Outlook (October 2026), PCPIPCH: inflation <https://www.imf.org/external/datamapper/api/v1/PCPIPCH/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, AFR Regional Economic Outlook (October 2026), EREER: real effective exchange rate <https://www.imf.org/external/datamapper/api/v1/EREER/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, AFR Regional Economic Outlook (October 2026), ENEER: nominal effective exchange rate <https://www.imf.org/external/datamapper/api/v1/ENEER/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, AFR Regional Economic Outlook (October 2026), NGDPXO_RPCH: real non-oil GDP growth <https://www.imf.org/external/datamapper/api/v1/NGDPXO_RPCH/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - World Bank, 3rd Ghana Economic Update (Feb 2018), PDF pages 13 and 18: the 2011 start and the early sign of Dutch disease (quotes checked by script) <https://documents1.worldbank.org/curated/en/113921519661644757/pdf/123707-REVISED-Ghana-Economic-Update-3-13-18-web.pdf> (2026-12-07)
+  - World Bank, Project Information Document 58200 (Nov 2010), PDF page 2: first oil expected in late 2010 (quote checked by script) <https://documents1.worldbank.org/curated/en/376441468282863368/pdf/582000PID0GH0gas0and0oil0capacity0rev.pdf> (2026-12-07)
+  - World Bank, Senegal Economic Update (June 2024), PDF page 21: Ghana's fiscal challenges from spending and borrowing on expected oil revenues (quote checked by script) <https://documents.worldbank.org/curated/en/099061024131035071/pdf/P500482184b7e40001a04f1cd9ea436625f.pdf> (2026-11-07)
+NOTE: Each cell is the value in that year or the average over the window. Before oil means the five years before the first-oil year (2005-2009 for Ghana, whose first oil the World Bank's November 2010 project document expected in late 2010, and 2019-2023 for Senegal, whose first oil BCEAO dates to June 2024). The first full year is 2011 for Ghana and 2025 for Senegal. Sources are named in each row. Other pages on this site divide by World Bank WDI GDP. This chart is an exception: the IMF ratios are the IMF's own, on its own GDP, as on the debt, fiscal and current account charts. Ghana's manufacturing share in WDI jumps from 5.7% in 2012 to 11.6% in 2013, a change no economy produces in a year (a series break), so its before and after levels are not comparable. The World Bank's 2018 update on Ghana says of the farm sector's weakness after 2011: 'This could be an early sign of Dutch Disease in the economy. However, this could have also been exacerbated by the sharp decline in public spending on the agriculture sector since 2011'. Its June 2024 update on Senegal, written days before first oil, says 'countries like Ghana have experienced fiscal challenges, including budget mismanagement and increased debt due to premature spending and borrowing based on expected oil revenues'. On the WEO series Ghana's debt ratio peaked at 92.7% of GDP in 2022 and was 48.8% in 2025. The file does not say why it fell.
+TAKEAWAY: In Ghana's first full oil year revenue rose 2.4 points of GDP, and debt then climbed from 33% of GDP in 2010 to 54% in 2015, while non-oil growth slowed to 4.8% a year in 2012-2015 from 6.2% before oil, with no lasting real appreciation. Senegal's first full year shows the export and current account swing, revenue of 20.3% of GDP against 18.9% before oil, with oil revenue still unpublished, and debt already at 128%. Ghana's path points to the budget as the thing to watch, which is where Senegal's risk already sits.
+COLUMNS: ['Indicator', 'Ghana 2005-2009 (before oil)', 'Ghana 2011 (first full year)', 'Ghana 2012-2015 (next four years)', 'Senegal 2019-2023 (before oil)', 'Senegal 2025 (first full year)']
+  ROW: ["Mineral fuels (HS 27), % of goods exports. BACI, Senegal's own report for 2025", "3.9", "21.9", "19.6", "17.0", "43.2"]
+  ROW: ["Exports other than mineral fuels, billion US dollars. BACI, Senegal's own report for 2025", "5.1", "11.8", "14.0", "4.6", "5.7"]
+  ROW: ["Oil rents, % of GDP. World Bank WDI, series ends 2021", "0.5", "5.1", "3.3", "0.0 (2019 to 2021 only)", "n/a"]
+  ROW: ["Government revenue excluding grants, % of GDP. IMF Africa Regional Economic Outlook", "9.2", "12.5", "12.6", "18.9", "20.3"]
+  ROW: ["Overall fiscal balance, % of GDP. IMF World Economic Outlook", "-4.1", "-5.5", "-7.3", "-13.6", "-6.4"]
+  ROW: ["General government gross debt, % of GDP. IMF World Economic Outlook", "23.7", "31.2", "45.6", "99.3", "127.7"]
+  ROW: ["Current account balance, % of GDP. IMF World Economic Outlook", "-5.1", "-6.6", "-7.6", "-14.3", "-1.2"]
+  ROW: ["Inflation, average consumer prices, %. IMF World Economic Outlook", "13.4", "7.7", "12.9", "4.3", "1.4"]
+  ROW: ["Real effective exchange rate, 2010 = 100. IMF Africa Regional Economic Outlook", "104.4", "93.7", "75.0", "93.4", "101.1"]
+  ROW: ["Nominal effective exchange rate, 2010 = 100. IMF Africa Regional Economic Outlook", "142.9", "90.9", "61.4", "112.5", "125.8"]
+  ROW: ["Real non-oil GDP growth, % a year. IMF Africa Regional Economic Outlook", "6.2", "9.3", "4.8", "4.1", "2.2"]
+  ROW: ["Manufacturing, % of GDP. World Bank WDI (Ghana's series breaks between 2012 and 2013)", "8.2", "6.4", "9.8", "14.9", "13.2"]
+  ROW: ["Agriculture, forestry and fishing, % of GDP. World Bank WDI", "30.7", "23.7", "20.5", "16.1", "17.1"]
+
+====================================================================================================
+ID: s9-ghana-oil-exports   TYPE: line   RUBRIC: ['X2', '9.2']
+TITLE: Ghana as a rough guide: mineral fuels as a share of goods exports, years from the first full year of oil
+SUBTITLE: BACI, HS chapter 27, percent of goods exports. Ghana 2005-2024, Senegal 2019-2025
+X: Years from the first full year of oil (0 = 2011 for Ghana, 2025 for Senegal)   Y: Mineral fuels (HS chapter 27), percent of goods exports   UNITS: percent of goods exports
+SOURCES:
+  - CEPII BACI HS02 V202601 (2002-2024), Ghana and Senegal as exporters, values FOB in current US dollars <https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip> (2026-11-07)
+  - UN Comtrade public preview, Senegal's own report for 2025: exports by HS chapter, the first full year of oil <https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true> (2026-11-07)
+  - World Bank WDI, NY.GDP.PETR.RT.ZS (oil rents, % of GDP, the data check of Ghana's first full year) <https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NY.GDP.PETR.RT.ZS?format=json&date=2000:2025&per_page=2000> (2026-11-07)
+  - World Bank WDI, TX.VAL.FUEL.ZS.UN (fuel exports, % of merchandise exports, cross-check) <https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/TX.VAL.FUEL.ZS.UN?format=json&date=2000:2025&per_page=2000> (2026-11-07)
+  - World Bank, 3rd Ghana Economic Update (Feb 2018), PDF page 13: 2011 as the year Ghana started oil production in commercial quantities (quote checked by script) <https://documents1.worldbank.org/curated/en/113921519661644757/pdf/123707-REVISED-Ghana-Economic-Update-3-13-18-web.pdf> (2026-12-07)
+  - World Bank, Project Information Document 58200 (Nov 2010), PDF page 2: Jubilee first phase to start in late 2010 (quote checked by script) <https://documents1.worldbank.org/curated/en/376441468282863368/pdf/582000PID0GH0gas0and0oil0capacity0rev.pdf> (2026-12-07)
+NOTE: Mineral fuels are HS chapter 27 (crude oil, refined products and petroleum gas) as a share of each country's goods exports in CEPII BACI, partner-reconciled, FOB. The x axis counts years from the first full year of oil: 2011 for Ghana, in the World Bank's words 'the same year in which Ghana started oil production in commercial quantities' (3rd Ghana Economic Update, 2018), and 2025 for Senegal, the year the IMF says oil production entered its first full year. Ghana's line runs from 2005 to 2024 and Senegal's from 2019 to 2025, whose last point is Senegal's own 2025 customs report to UN Comtrade, not yet in BACI. The data agree with the World Bank's year: Ghana's share went from 2.0% in 2010 to 21.9% in 2011, and World Bank WDI oil rents from 0.4% to 5.1% of GDP. Senegal's share was 18.7% in 2023, 31.0% in 2024 and 43.2% in 2025. Its pre-oil level is not zero because the Dakar refinery exports refined products. WDI's fuel share, from each country's own report, puts Ghana's 2011 share at 40.4%, above BACI's, so the size of the jump depends on the source, not its timing. Gold (HS 7108, at least 98.2% of chapter 71 in every oil year) stayed Ghana's largest export chapter in 14 of the 14 years from 2011 to 2024, fuels in none of them, and gold plus cocoa were 66.9% to 83.3% of its exports other than fuels, so those exports grew on other commodities, not manufactures: 5.1 billion US dollars a year in 2005-2009 and 14.0 billion in 2012-2015.
+TAKEAWAY: Ghana's first full year of oil, 2011, lifted mineral fuels from 2.0% to 21.9% of its goods exports on BACI, and the share then stayed between 9.3% and 26.5% for 14 years. Gold stayed its largest export in 14 of those years, and its exports other than fuels grew from 5.1 billion US dollars a year before oil to 14.0 billion in 2012-2015, mostly gold and cocoa. Senegal's first full year, 2025, lifted the share to 43.2% from 18.7% before oil. Ghana's path says the oil share settles rather than climbs, so the question for Senegal is what happens to everything else.
+SERIES: ['Ghana (BACI)(GHA)', "Senegal (BACI to 2024, Senegal's own report for 2025)(SEN)"]
+    Ghana (BACI): x -6..13 n=20 first_y=5.5873 last_y=26.5466
+    Senegal (BACI to 2024, Senegal's own report for 2025): x -6..0 n=7 first_y=18.4772 last_y=43.2298
+
+====================================================================================================
+ID: s9-ghana-real-rate   TYPE: line   RUBRIC: ['X2', '9.2']
+TITLE: No peg, no real appreciation either: effective exchange rates of Ghana and Senegal, years from the first full year of oil
+SUBTITLE: IMF real and nominal effective rates, rebased to the first full year of oil = 100 (2011 for Ghana, 2025 for Senegal)
+X: Years from the first full year of oil (0 = 2011 for Ghana, 2025 for Senegal)   Y: Index, first full year of oil = 100 (up = more expensive abroad)   UNITS: index, first full year of oil = 100
+SOURCES:
+  - IMF DataMapper, AFR Regional Economic Outlook (October 2026), EREER: real effective exchange rate, 2010 = 100, Ghana and Senegal <https://www.imf.org/external/datamapper/api/v1/EREER/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, AFR Regional Economic Outlook (October 2026), ENEER: nominal effective exchange rate, 2010 = 100, Ghana and Senegal <https://www.imf.org/external/datamapper/api/v1/ENEER/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, World Economic Outlook (October 2026), PCPIPCH: inflation, average consumer prices <https://www.imf.org/external/datamapper/api/v1/PCPIPCH/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - World Bank, 3rd Ghana Economic Update (Feb 2018), PDF page 26: Ghana's flexible exchange rate regime and the cedi's 2014 and 2015 depreciations (quote checked by script) <https://documents1.worldbank.org/curated/en/113921519661644757/pdf/123707-REVISED-Ghana-Economic-Update-3-13-18-web.pdf> (2026-12-07)
+  - BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, PDF page 20: the CFA franc against the Ghanaian cedi in 2024 (quote checked by script) <https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf> (2026-11-07)
+NOTE: IMF real and nominal effective exchange rates (Africa Regional Economic Outlook, annual, trade-weighted), each rebased so that the first full year of oil equals 100: 2011 for Ghana and 2025 for Senegal. A rise means the country got more expensive relative to its partners. In the IMF's own units (2010 = 100) Ghana's real rate was 100.0 in 2010 and 65.0 in 2015 (-35.0%), its nominal rate 100.0 and 43.2 (-56.8%), and its inflation averaged 11.8% a year in 2011-2015 after 13.4% in 2005-2009 (IMF World Economic Outlook). The World Bank wrote in 2018 of 'two large depreciations against the U.S. dollar (34 percent in 2014 and 16 percent in 2015). Pressure on Ghana's flexible exchange rate regime has persisted over the years' (3rd Ghana Economic Update, PDF page 26). The cedi still moves: BCEAO reports the CFA franc up 27.9% against it over 2024, and Ghana's real rate moved +27.1% in 2025. Senegal's real effective rate rose 8.2% from 2022 to 2025 and its nominal rate 13.3%, through the euro and partner currencies, while its bilateral real rate against the euro area is 2.4% below its 2023 level (chart s9-rer-under-peg). The weights behind the IMF indexes are not in the file.
+TAKEAWAY: A flexible exchange rate did not give Ghana the textbook real appreciation. In its first five oil years, 2010 to 2015, the cedi's nominal effective rate fell 56.8% and the real effective rate 35.0%, because the cedi fell by more than Ghana's prices rose relative to its partners' (inflation averaged 11.8% a year). Senegal cannot depreciate, so a real appreciation would have to come through prices. So far it has come only through the euro and partner currencies: its real effective rate is 8.2% above its 2022 level, and its bilateral rate against the euro area is below its pre-oil level.
+SERIES: ['Ghana, real effective exchange rate (IMF)(GHA)', 'Ghana, nominal effective exchange rate (IMF)(GHA)', 'Senegal, real effective exchange rate (IMF)(SEN)', 'Senegal, nominal effective exchange rate (IMF)(SEN)']
+    Ghana, real effective exchange rate (IMF): x -6..14 n=21 first_y=110.5478 last_y=92.0026
+    Ghana, nominal effective exchange rate (IMF): x -6..14 n=21 first_y=183.6017 last_y=17.7362
+    Senegal, real effective exchange rate (IMF): x -6..0 n=7 first_y=89.5995 last_y=100.0
+    Senegal, nominal effective exchange rate (IMF): x -6..0 n=7 first_y=86.058 last_y=100.0
+
+====================================================================================================
+ID: s9-growth-split   TYPE: line   RUBRIC: ['9.2', 'X2']
+TITLE: Growth with and without oil: Senegal's real GDP growth, 2010-2025, and the World Bank's outlook to 2028
+SUBTITLE: IMF headline and non-oil real GDP growth, percent a year, with the World Bank's April 2026 forecast
+X: Year   Y: Real GDP growth, percent a year   UNITS: percent a year
+RANK: {"global": 21, "global_n": 194, "regional": 8, "regional_n": 47, "year": 2025, "index": "Real GDP growth, IMF WEO (1 = fastest)"}
+SOURCES:
+  - IMF DataMapper, World Economic Outlook (October 2026), NGDP_RPCH: real GDP growth, all economies <https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, AFR Regional Economic Outlook (October 2026), NGDPXO_RPCH: real non-oil GDP growth, African economies <https://www.imf.org/external/datamapper/api/v1/NGDPXO_RPCH/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028) <https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf> (2026-11-07)
+  - World Bank Macro Poverty Outlook, Senegal, April 2026 (two-page country note) <https://documents.worldbank.org/curated/en/099816508072670334/pdf/Bulk-912454e4-43cb-4187-b79d-bce49842500a.pdf> (2026-11-07)
+  - IMF Press Release 26/282 (1 Sep 2026): 2025 growth, non-hydrocarbon growth, Q1 2026 rebound <https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement> (2026-11-07)
+  - World Bank API country metadata (regions used for the Sub-Saharan Africa ranks) <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+NOTE: Real GDP growth (IMF World Economic Outlook) and real non-oil GDP growth (IMF Africa Regional Economic Outlook), both October 2026 editions, Senegal, percent a year. The dotted World Bank line is the April 2026 Macro Poverty Outlook (2025 estimate, 2026 to 2028 forecast), used because the IMF publishes no Senegal projections past 2025. Headline growth was 6.5% in 2024 and 6.7% in 2025, non-oil growth 3.0% and 2.2%, so oil added roughly 3.5 and 4.5 points. Sources differ on 2024: IMF 6.5%, BCEAO 6.1%, World Bank Macro Poverty Outlook 6.1%. Non-oil growth averaged 6.2% over 2015-2019. Senegal's 2025 headline growth ranks 21 of 194 worldwide and 8 of 47 in Sub-Saharan Africa (1 = fastest), and its non-oil growth ranks 34 of 43 among Sub-Saharan economies in the IMF Africa file (no global non-oil series exists). Section 2 ranks the same 2025 growth at 20 of 186 worldwide and 7 of 46 in Sub-Saharan Africa on World Bank WDI data: the IMF file has a 2025 value for 194 economies and the WDI file for 186, so the ranks differ. The non-oil slowdown coincides with the hidden-debt crisis, arrears and fiscal tightening, so it cannot be attributed to Dutch disease. The IMF's September 2026 statement adds: 'In the first quarter of 2026, non-hydrocarbon GDP growth rebounded to 4.7 percent year-on-year'. The World Bank expects growth of 2.2% in 2026 'as hydrocarbon production, already at capacity, eases from its 2025 peak'.
+TAKEAWAY: Headline growth of 6.7% in 2025 ranks 21 of 194 worldwide and 8 of 47 in Sub-Saharan Africa on the IMF file (section 2 gives 20 of 186 and 7 of 46 on World Bank WDI data), but it is an oil number: growth outside hydrocarbons slowed to 3.0% in 2024 and 2.2% in 2025, from an average of 6.2% in 2015-2019. That slowdown overlaps with the debt crisis, so it is a warning sign to watch, not proof of Dutch disease.
+SERIES: ['Real GDP growth (IMF)(SEN)', 'Non-oil real GDP growth (IMF)(SEN)', 'World Bank growth forecast (April 2026)(SEN)']
+    Real GDP growth (IMF): x 2010..2025 n=16 first_y=3.4 last_y=6.7
+    Non-oil real GDP growth (IMF): x 2010..2025 n=16 first_y=3.3909 last_y=2.2274
+    World Bank growth forecast (April 2026): x 2025..2028 n=4 first_y=6.7 last_y=3.0
+
+====================================================================================================
+ID: s9-inflation-gap   TYPE: bar   RUBRIC: ['X2', '9.2']
+TITLE: The Dutch disease price channel: inflation gap with the euro area, 2010-2025
+SUBTITLE: Consumer price inflation minus euro area inflation, percentage points, three CFA franc countries
+X: Year   Y: Inflation gap with the euro area, percentage points   UNITS: percentage points
+RANK: {"global": 46, "global_n": 194, "regional": 11, "regional_n": 47, "year": 2025, "index": "Inflation, average consumer prices, IMF WEO (1 = lowest)"}
+SOURCES:
+  - World Bank WDI, FP.CPI.TOTL.ZG (inflation, consumer prices, annual %) <https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2025&per_page=2000> (2026-11-07)
+  - IMF DataMapper, World Economic Outlook (October 2026), PCPIPCH: inflation, average consumer prices, all economies, used for the ranks <https://www.imf.org/external/datamapper/api/v1/PCPIPCH/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - World Bank API country metadata (regions used for the Sub-Saharan Africa ranks) <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+NOTE: Bars and lines are the consumer price inflation rate of each CFA franc country minus the euro area's, in percentage points, from World Bank WDI (FP.CPI.TOTL.ZG). With the nominal rate fixed to the euro, a positive gap is the only way the real exchange rate against the euro area can rise, so this is the Dutch disease price channel. Senegal's gap was 0.0 points in 2023, -1.5 in 2024 and -1.0 in 2025 (Senegal 1.5% against the euro area's 2.5%). Senegal's 2025 inflation of 1.4% in the IMF World Economic Outlook ranks 46 of 194 worldwide and 11 of 47 in Sub-Saharan Africa (1 = lowest inflation), after 16 of 194 worldwide and 2 of 47 in Sub-Saharan Africa in 2024. Food weighs heavily in Senegal's CPI, so single-year swings can come from harvests and import prices rather than oil money, and the 2022-2023 spike was imported inflation shared with the euro area.
+TAKEAWAY: The price channel has not opened. Senegal's inflation ran 1.5 points below the euro area's in 2024 and 1.0 points below in 2025, which ranks it 46 of 194 worldwide and 11 of 47 in Sub-Saharan Africa on 2025 inflation (1 = lowest). Oil money has not yet shown up as faster domestic price rises.
+SERIES: ['Senegal minus euro area(SEN)', "Côte d'Ivoire minus euro area(CIV)", 'Mali minus euro area(MLI)']
+    Senegal minus euro area: x 2010..2025 n=16 first_y=-0.2968 last_y=-1.0071
+    Côte d'Ivoire minus euro area: x 2010..2025 n=16 first_y=-0.2991 last_y=-2.341
+    Mali minus euro area: x 2010..2025 n=16 first_y=-0.4166 last_y=0.8122
+
+====================================================================================================
+ID: s9-monthly-ramp   TYPE: stacked_bar   RUBRIC: ['9.1', '9.2']
+TITLE: The ramp-up month by month: Senegal's oil and gas exports, Jan 2023 to Sep 2026 (ANSD)
+SUBTITLE: Crude oil, LNG and other petroleum products, billion CFA francs, FOB
+X: Month   Y: Exports, billion CFA francs   UNITS: billion CFA francs
+SOURCES:
+  - ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), monthly bulletins January 2023 to September 2026 (listing page) <https://www.ansd.sn/node/13514> (2026-11-09)
+  - ANSD, BMSCE September 2026 (the latest bulletin, which also prints the year-earlier months) <https://www.ansd.sn/sites/default/files/2026-11/BMSCE_SEPT_2026.pdf> (2026-11-09)
+  - BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (first oil and first GTA well dates) <https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf> (2026-11-07)
+  - BCEAO, Rapport sur la politique monetaire dans l'UMOA, March 2026, paragraph 112 (PDF page 44): the start of LNG shipments from Senegal in 2025, quote checked by script against the saved file <https://www.bceao.int/sites/default/files/2026-03/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-DE-MARS-2026.pdf> (2026-11-07)
+NOTE: Monthly exports of crude oil, liquefied natural gas and other petroleum products from ANSD's monthly foreign trade bulletins (BMSCE), January 2023 to September 2026, in billion CFA francs, FOB, most recently posted value for each month. Crude is not printed as a separate line before June 2023, so those months are blank. ANSD prints small crude values before first oil (10.7 billion over Jun 2023 to Dec 2023 and 8.4 billion over Jan to May 2024) that it does not explain. BCEAO dates first oil to 11 June 2024, yet crude exports stayed small in June, July and August 2024 (2.2, 0.2 and 0.5 billion). The first month in which crude passed 10% of exports was September 2024 (117.5 billion, 333 thousand tonnes), consistent with a ramp-up and the first cargoes. The July 2024 spike is other petroleum products (163.5 billion), not crude: its unit value, 549 FCFA per kg, matches refined products in June and August (556 and 553), not crude in Sep 2024 (353). LNG has its own line from January 2025 and is first positive in May 2025. Before May 2025 the other products line includes nothing for LNG. Total exports for December 2025 exist in two posted versions. The chart uses the one ANSD posted in June 2026, the most recent, and the oil lines agree in both. ANSD gives tonnes, not barrels. Values are in CFA francs and are not mixed with the US dollar charts.
+TAKEAWAY: Crude exports were near zero until September 2024, three months after BCEAO's first-oil date, then became lumpy cargo-sized months of 36 to 303 billion FCFA in 2025. Crude and LNG together were 28.3% of 2025 exports, and 34.5% in January to September 2026.
+SERIES: ['Crude oil(SEN)', 'Liquefied natural gas(SEN)', 'Other petroleum products(SEN)']
+    Crude oil: x 2023-01..2026-09 n=45 first_y=None last_y=123.282
+    Liquefied natural gas: x 2023-01..2026-09 n=45 first_y=None last_y=17.296
+    Other petroleum products: x 2023-01..2026-09 n=45 first_y=68.383 last_y=92.556
+
+====================================================================================================
+ID: s9-monthly-tonnes   TYPE: line   RUBRIC: ['9.2', 'X2']
+TITLE: Volumes, not just values: crude and LNG exports and crude imports by month, Jan 2023 to Sep 2026 (ANSD)
+SUBTITLE: Thousand tonnes, net weight
+X: Month   Y: Thousand tonnes   UNITS: thousand tonnes
+SOURCES:
+  - ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), monthly bulletins January 2023 to September 2026 (listing page) <https://www.ansd.sn/node/13514> (2026-11-09)
+  - ANSD, BMSCE September 2026 (the latest bulletin, which also prints the year-earlier months) <https://www.ansd.sn/sites/default/files/2026-11/BMSCE_SEPT_2026.pdf> (2026-11-09)
+  - World Bank Macro Poverty Outlook, Senegal, April 2026 (two-page country note) <https://documents.worldbank.org/curated/en/099816508072670334/pdf/Bulk-912454e4-43cb-4187-b79d-bce49842500a.pdf> (2026-11-07)
+NOTE: Monthly net weight in thousand tonnes from ANSD's BMSCE bulletins: crude oil exports, LNG exports and crude oil imports for the Dakar refinery. Crude exports in 2025 totalled 5.12 million tonnes (1,528 billion FCFA). January to September 2026 shipped 4.29 million tonnes against 3.79 million in January to September 2025 (+13.1%), and the value rose +33.0% because the average value per kg also rose +17.5%. The World Bank's April 2026 outlook says hydrocarbon production is 'already at capacity, eases from its 2025 peak'. Tonnes in 2026 are still running above 2025, so the plateau is not yet visible in shipments, though cargo timing moves monthly tonnes a lot. Senegal kept importing crude for its refinery: 1.32, 1.18 and 1.42 million tonnes in 2023, 2024 and 2025. ANSD gives no barrels, and no approved source in the project gives a barrels-per-tonne factor, so BCEAO's barrel figures are not converted here.
+TAKEAWAY: Senegal shipped 5.1 million tonnes of crude in 2025, its first full year, and 4.3 million in the first nine months of 2026, 13% more than in the same months of 2025. The refinery still imported about 1.4 million tonnes of crude in 2025.
+SERIES: ['Crude oil exports(SEN)', 'LNG exports(SEN)', 'Crude oil imports (refinery)(SEN)']
+    Crude oil exports: x 2023-01..2026-09 n=45 first_y=None last_y=306.783
+    LNG exports: x 2023-01..2026-09 n=45 first_y=None last_y=60.605
+    Crude oil imports (refinery): x 2023-01..2026-09 n=45 first_y=133.527 last_y=127.255
+
+====================================================================================================
+ID: s9-oil-destinations   TYPE: bar   RUBRIC: ['9.1', '9.2']
+TITLE: Where the first crude went, 2024: crude oil and fish exports by destination (BACI)
+SUBTITLE: Million current US dollars, Senegal as exporter. Crude goes to Asia and Europe, fish splits between Europe and the neighbours
+X: Destination   Y: Exports, million current US dollars   UNITS: million current US dollars
+SOURCES:
+  - CEPII BACI HS02 V202601 (2002-2024), Senegal as exporter, values FOB in current US dollars <https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip> (2026-11-07)
+  - World Bank API country metadata (regions used for the Sub-Saharan Africa ranks) <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+  - BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (crude export shares by volume, printed p.13, PDF page 30, quote checked by script against the saved file) <https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf> (2026-11-07)
+NOTE: Both panels are CEPII BACI 2024 exports from Senegal in million current US dollars, FOB, partner-reconciled. Crude oil is HS 2709, fish is HS chapter 03. Partners below 0.5% of crude are grouped in All others. BACI's crude total for 2024 is 919 million US dollars across 13 partners. By value, 63.5% went to China, 27.6% to Europe (Netherlands, Spain, Germany, Italy, Gibraltar and United Kingdom) and 8.2% to the United States. BCEAO's balance of payments report counts volume, not value, and gives a different order for 2024 crude: China 65.0%, Italy 16.2%, Netherlands 9.0% and Spain 8.3% (quote: 'les exportations de pétrole brut sont majoritairement destinées à la Chine, qui absorbe 65,0% du volume exporté, suivie de l'Italie (16,2%), des Pays-Bas (9,0%) et de l'Espagne (8,3%)'). Italy, second by volume in BCEAO's report, is 3.5% of crude by value in BACI, so the two sources do not agree on the partner detail and both are shown. Fish went mostly to Sub-Saharan Africa (38.5% of 422 million) and Europe (40.2%). No partner detail exists yet for 2025 crude in the approved files (the keyless Comtrade preview gives totals only, and BACI 2025 arrives in 2027).
+TAKEAWAY: Senegal's first crude went far: 63.5% to China, 27.6% to Europe and 0.7% to Sub-Saharan Africa in 2024, by value on BACI. Next after China on BACI were Netherlands (9.4%) and Spain (8.3%). By volume, BCEAO's order is China 65.0%, Italy 16.2%, Netherlands 9.0% and Spain 8.3%. Fish, the largest non-oil export, splits between Europe (40.2%) and Sub-Saharan Africa (38.5%), and its largest buyer is next door, Côte d'Ivoire (23.9%). A homogeneous good shipped by tanker goes where the price is, so distance matters less for crude than on our gravity page.
+SERIES: ['Crude oil (HS 2709), 2024(SEN)', 'Fish (HS 03), 2024(SEN)']
+    Crude oil (HS 2709), 2024: x China..All others n=9 first_y=583.2352 last_y=1.8597
+    Fish (HS 03), 2024: x Côte d'Ivoire..All others n=7 first_y=100.855 last_y=146.9828
+
+====================================================================================================
+ID: s9-rer-under-peg   TYPE: line   RUBRIC: ['X2', '9.2']
+TITLE: The peg twist: Senegal's effective and bilateral real exchange rates, 2010-2025
+SUBTITLE: IMF real and nominal effective rates, our bilateral real rate against the euro area, and a France-only check, 2010 = 100
+X: Year   Y: Index, 2010 = 100 (up = Senegal more expensive)   UNITS: index, 2010 = 100
+RANK: {"global": null, "global_n": 0, "regional": 25, "regional_n": 42, "year": 2025, "index": "Real effective exchange rate change 2022-2025, IMF Africa REO (1 = smallest real appreciation, Sub-Saharan Africa only)"}
+SOURCES:
+  - IMF DataMapper, AFR Regional Economic Outlook (October 2026), EREER: real effective exchange rate, 2010 = 100 <https://www.imf.org/external/datamapper/api/v1/EREER/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, AFR Regional Economic Outlook (October 2026), ENEER: nominal effective exchange rate, 2010 = 100 <https://www.imf.org/external/datamapper/api/v1/ENEER/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - World Bank WDI, FP.CPI.TOTL.ZG (inflation, consumer prices, annual %, Senegal and the euro area) <https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2025&per_page=2000> (2026-11-07)
+  - World Bank WDI, FP.CPI.TOTL (consumer price index, 2010 = 100, Senegal and France) <https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL?format=json&date=2000:2025&per_page=2000> (2026-11-07)
+  - World Bank API country metadata (regions used for the Sub-Saharan Africa ranks) <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+NOTE: Index numbers, 2010 = 100. A rise means Senegal got more expensive relative to its trading partners (a real appreciation). The IMF real and nominal effective rates are from its Africa Regional Economic Outlook database (annual, trade-weighted, weights not in the file). Our bilateral real rate against the euro area is Senegal's consumer price level divided by the euro area's, both cumulated from World Bank WDI inflation rates from 2010. The nominal term drops out because the CFA franc has been fixed at 655.957 per euro since 1999. From 2022 to 2025 the real effective rate rose 8.2% and the nominal effective rate 13.3%, while the bilateral real rate against the euro area moved -2.4%. Since 2023, the last year before oil, the real effective rate is +5.7% and the bilateral rate -2.4%. Senegal's 2022-2025 real appreciation ranks 25 of 42 among Sub-Saharan economies in the IMF Africa file (1 = smallest rise). No global rank is possible: the IMF publishes this series for Africa only and WDI has no REER for Senegal. The bilateral line covers the euro area only, so it misses the naira, cedi, dollar and yuan. The dotted check line is the same bilateral rate against France alone, from WDI's published CPI indexes: 106.5 in 2025, +0.3% since 2022, about flat against France and above its 2010 level. France's inflation ran below the euro area average in 2022 and 2023, so the two bilateral lines differ.
+TAKEAWAY: A real appreciation did happen: the IMF real effective rate rose 8.2% from 2022 to 2025. But the nominal effective rate rose more (13.3%), and against the euro area, where the peg shuts the nominal channel, Senegal got slightly cheaper (-2.4%). The appreciation came through the euro and partner currencies, not through Senegalese prices.
+SERIES: ['Real effective exchange rate (IMF)(SEN)', 'Nominal effective exchange rate (IMF)(SEN)', 'Bilateral real rate vs euro area (ours, from WDI CPIs)(SEN)', 'Bilateral real rate vs France (check, WDI CPI indexes)(SEN)']
+    Real effective exchange rate (IMF): x 2010..2025 n=16 first_y=100.0 last_y=101.0905
+    Nominal effective exchange rate (IMF): x 2010..2025 n=16 first_y=100.0 last_y=125.7763
+    Bilateral real rate vs euro area (ours, from WDI CPIs): x 2010..2025 n=16 first_y=100.0 last_y=97.7095
+    Bilateral real rate vs France (check, WDI CPI indexes): x 2010..2025 n=16 first_y=100.0 last_y=106.5483
+
+====================================================================================================
+ID: s9-sector-shares   TYPE: line   RUBRIC: ['X2', '9.2']
+TITLE: Is anything moving out of farms and factories? Value added shares of GDP, Senegal, 2010-2025
+SUBTITLE: World Bank WDI, percent of GDP
+X: Year   Y: Value added, percent of GDP   UNITS: percent of GDP
+SOURCES:
+  - World Bank WDI, NV.IND.MANF.ZS (Manufacturing, value added, % of GDP) <https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.IND.MANF.ZS?format=json&date=2000:2025&per_page=2000> (2026-11-07)
+  - World Bank WDI, NV.AGR.TOTL.ZS (Agriculture, forestry and fishing, value added, % of GDP) <https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.AGR.TOTL.ZS?format=json&date=2000:2025&per_page=2000> (2026-11-07)
+  - World Bank WDI, NV.SRV.TOTL.ZS (Services, value added, % of GDP) <https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.SRV.TOTL.ZS?format=json&date=2000:2025&per_page=2000> (2026-11-07)
+NOTE: Value added of manufacturing, of agriculture, forestry and fishing, and of services as a share of GDP, World Bank WDI, Senegal, 2010-2025. The resource movement effect of Dutch disease would pull labour and capital out of farming, fishing and factories and into oil and non-traded services. Manufacturing fell from 17.0% of GDP in 2015 to 14.5% in 2023, before oil, and to 13.2% in 2025. Services went from 51.4% to 49.6% and 46.3%, agriculture from 14.3% to 17.4% and 17.1%. The shares do not sum to 100 because industry outside manufacturing (construction, mining, utilities and now oil and gas) and net taxes are left out. The 2025 values are the newest WDI release and may be revised. Offshore platforms employ few people, so this channel was expected to be weak in Senegal.
+TAKEAWAY: Manufacturing's share of GDP was already sliding before oil, from 17.0% in 2015 to 14.5% in 2023, and reached 13.2% in 2025. The trend predates oil, and services did not boom (51.4% in 2015, 49.6% in 2023 and 46.3% in 2025), so the data show no resource movement into non-traded sectors yet.
+SERIES: ['Manufacturing(SEN)', 'Agriculture, forestry and fishing(SEN)', 'Services(SEN)']
+    Manufacturing: x 2010..2025 n=16 first_y=15.5729 last_y=13.2025
+    Agriculture, forestry and fishing: x 2010..2025 n=16 first_y=15.9453 last_y=17.0839
+    Services: x 2010..2025 n=16 first_y=52.4271 last_y=46.331
+
+====================================================================================================
+ID: s9-timeline   TYPE: table   RUBRIC: ['9.1']
+TITLE: From discovery to first oil and a debt crisis: the dated events behind the case study
+SUBTITLE: Each event with its approved source and the quote that supports it
+X:    Y:    UNITS: dates
+SOURCES:
+  - IMF Country Report 19/28, Selected Issues (Jan 2019): discoveries, the 2019 production plan and Table 1 (owners and shares in 2019) <https://www.imf.org/-/media/files/publications/cr/2019/cr1928-senegal-si.pdf> (2026-11-07)
+  - IMF Country Report 23/250 (July 2023), Annex IV: the 2022 hydrocarbon revenue law <https://www.imf.org/-/media/files/publications/cr/2023/english/1senea2023002.pdf> (2026-11-07)
+  - IMF Press Release 24/226 (June 2024): program approval date <https://www.imf.org/en/news/articles/2024/06/18/pr24226-senegal-imf-staff-concludes-mission-2nd-reviews-eff-ecf-rsf> (2026-11-07)
+  - IMF Press Release 25/282 (Aug 2025): audit and debt revision <https://www.imf.org/en/news/articles/2025/08/26/pr25282-senegal-imf-staff-concludes-visit> (2026-11-07)
+  - BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: first oil and first GTA well, local content law and the Sangomar partners (Box 3) <https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf> (2026-11-07)
+  - BCEAO, Chronologie des evenements marquants de l'histoire de la BCEAO et de l'UMOA (Oct 2025) <https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf> (2026-11-07)
+  - BCEAO, Histoire du franc CFA: the 1999 euro peg at 655.957 FCFA per euro <https://www.bceao.int/fr/content/histoire-du-franc-cfa> (2026-11-07)
+  - IMF Country Report 23/435 (Dec 2023): production delay <https://www.imf.org/-/media/files/publications/cr/2023/english/1senea2023003.pdf> (2026-11-07)
+  - IMF Press Release 26/282 (1 Sep 2026): staff-level agreement <https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement> (2026-11-07)
+  - World Bank Macro Poverty Outlook, Senegal, April 2026 (two-page country note) <https://documents.worldbank.org/curated/en/099816508072670334/pdf/Bulk-912454e4-43cb-4187-b79d-bce49842500a.pdf> (2026-11-07)
+  - ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), monthly bulletins January 2023 to September 2026 (listing page) <https://www.ansd.sn/node/13514> (2026-11-09)
+NOTE: 19 dated events. Every row rests on a quote from a saved file of an approved source (IMF country reports and press releases, BCEAO reports and web pages, the World Bank's Macro Poverty Outlook, ANSD bulletins), checked by script before it was written here. Dates about the oil and gas start-up come from BCEAO's 2024 balance of payments report only. The owners and their shares are the IMF's table of January 2019, years before first oil, and BCEAO's 2024 report names the Sangomar partners. Not stated because no approved source gives them: the owners' shares at first oil and the first LNG cargo date. The ANSD row is a data observation, the month the LNG export line first turns positive.
+TAKEAWAY: Ten years passed between the 2014 discovery and first oil on 11 June 2024, and the money arrived into a hidden-debt crisis that surfaced in 2025. The policy response to the Dutch disease risk was written before production: a local content law in 2019 and a revenue law with a stabilization fund and an intergenerational fund in 2022.
+COLUMNS: ['When', 'What happened', 'Source', 'Quote checked in the source file']
+  ROW: ["12 January 1994", "CFA franc devalued by 50% against the French franc", "BCEAO chronology of the BCEAO and WAEMU (Oct 2025 edition)", "Le franc CFA est dévalué de 50% par rapport au fran"]
+  ROW: ["1 January 1999", "CFA franc pegged to the euro at 655.957 FCFA per euro", "BCEAO, Histoire du franc CFA (web page)", "Arrimage du FCFA à l'euro 1er janvier 1999 655,957 FCFA = 1 euro"]
+  ROW: ["2014", "Oil found in the SNE field off Dakar, the field now called Sangomar", "IMF Country Report 19/28, Selected Issues (Jan 2019)", "In 2014, substantial oil discoveries off the coast of Senegal south of Dakar were reported in the SNE field"]
+  ROW: ["2016", "Gas found in the Grand Tortue Ahmeyim (GTA) field, an area shared with Mauritania", "IMF Country Report 19/28, Selected Issues (Jan 2019)", "large gas reserves were found in the Greater Tortue deposit, notably in the Grand Tortue/Ahmeyim (GTA) and Terranga fields in 2016. The GTA area is shared between Senegal and Mauritania"]
+  ROW: ["2019", "Local content law for the hydrocarbon sector (Loi n°2019-04)", "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Box 3 (printed p.8)", "Depuis l'adoption de la Loi n°2019-04 sur le contenu local dans le secteur des hydrocarbures"]
+  ROW: ["January 2019", "IMF expected production to start in 2022", "IMF Country Report 19/28, Selected Issues (Jan 2019)", "production is expected to start in 2022"]
+  ROW: ["January 2019", "IMF lists Cairn Energy as Sangomar's operator with 40%, next to Woodside (35%), FAR (15%) and Petrosen (10%)", "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 1", "Sangomar Block Cairn Energy PLC (40%) ● Woodside (35%)● FAR (15%)● Petrosen (10%)"]
+  ROW: ["January 2019", "IMF lists Kosmos as operator of the block that holds GTA with 30%, next to BP (60%) and Petrosen (10%)", "IMF Country Report 19/28, Selected Issues (Jan 2019), Table 1", "Saint Louis off-shore profond Block (Greater Tortue deposit) Kosmos (30%) ● BP (60%)● Petrosen (10%)"]
+  ROW: ["2022", "Hydrocarbon revenue law: a fiscal rule excluding resource revenue, a stabilization fund and an intergenerational fund", "IMF Country Report 23/250 (July 2023), Annex IV (printed p.50)", "In 2022, the law on the management of hydrocarbons created a new fiscal framework"]
+  ROW: ["26 June 2023", "IMF Executive Board approves the EFF/ECF and RSF arrangements", "IMF Press Release 24/226 (June 2024)", "The EFF/ECF and RSF arrangements were approved by the IMF Executive Board on June 26, 2023"]
+  ROW: ["December 2023", "IMF expects oil production to be delayed (to the second half of 2024)", "IMF Country Report 23/435 (Dec 2023)", "Oil production is expected to be delayed in the Sangomar field"]
+  ROW: ["2024", "BCEAO names Woodside, MODEC and Subsea7 as the partners at Sangomar, with more than 775 billion FCFA of local spending", "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Box 3 (printed p.8)", "A Sangomar, les partenaires Woodside, MODEC et Subsea7 totalisent plus de 775 milliards de francs CFA"]
+  ROW: ["11 June 2024", "Sangomar first oil", "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (printed p.6 and Box 3)", "First Oil de Sangomar (11 juin)"]
+  ROW: ["31 December 2024", "First GTA well opened", "BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (Box 3)", "Grand Tortue Ahmeyim (GTA, 31 décembre)"]
+  ROW: ["12 February 2025", "Court of Auditors report on 2019-2023 public finances published", "IMF Press Release 25/282 (Aug 2025)", "Court of Auditors' report published on February 12, 2025"]
+  ROW: ["May 2025", "First LNG export recorded in ANSD's monthly trade bulletin", "ANSD, BMSCE monthly bulletins (data, not a cargo date)", "LNG line first positive: 9.0 billion FCFA, 36 thousand tonnes"]
+  ROW: ["August 2025", "Central government debt revised from 74.4% to 111.0% of GDP at end-2023", "IMF Press Release 25/282 (Aug 2025)", "revise the stock of central government debt from 74.4 percent to 111.0 percent of GDP at end-2023"]
+  ROW: ["April 2026", "World Bank: hydrocarbon production is already at capacity and eases from its 2025 peak", "World Bank Macro Poverty Outlook, Senegal, April 2026", "as hydrocarbon production, already at capacity, eases from its 2025 peak"]
+  ROW: ["1 September 2026", "IMF staff-level agreement on a new 36-month ECF (about 2.2 billion US dollars), subject to Board approval", "IMF Press Release 26/282 (1 Sep 2026)", "Financial envelope: about US$2.2 billion"]
+
+====================================================================================================
+ID: s9-waemu-inflation   TYPE: bar   RUBRIC: ['X2', '9.2']
+TITLE: Inflation across the CFA franc zone: WAEMU countries, 2023-2025 averages and September 2026
+SUBTITLE: BCEAO monthly statistical bulletin, consumer prices, percent
+X: Period   Y: Consumer price inflation, percent   UNITS: percent
+SOURCES:
+  - BCEAO, Bulletin mensuel des statistiques, September 2026, Tableau 2.3.2.1 (inflation by WAEMU member) <https://www.bceao.int/sites/default/files/2026-11/Bulletin%20mensuel%20des%20statistiques%20-%20Septembre%202026.pdf> (2026-11-07)
+NOTE: Consumer price inflation in the eight WAEMU countries, which all use the CFA franc, from BCEAO's monthly statistical bulletin of September 2026: annual averages for 2023, 2024 and 2025 and the year-on-year rate for September 2026. Within a monetary union the nominal rate between members is fixed, so a country whose prices rise faster than its neighbours' loses competitiveness against them, and a spending effect from oil money would show up here first. In 2025 Senegal's inflation (1.4%) was above the WAEMU average of 0.0% and ranked 7 of 8 WAEMU countries (1 = lowest). In September 2026 (1.0%) it was below the average of 1.9% and ranked 2 of 8. Several WAEMU countries had falling prices in 2025, which pulls the zone average down. The bulletin's table gives only these periods, so this is a spot check, not a monthly series.
+TAKEAWAY: Inside the CFA franc zone the picture is mixed. Senegal's 2025 inflation of 1.4% was above the WAEMU average of 0.0% and ranked 7 of 8 (1 = lowest), while in September 2026 it was 1.0% against 1.9% and ranked 2 of 8. One year above the zone average at a very low level is a point to watch, not yet a trend.
+SERIES: ['Benin(BEN)', 'Burkina Faso(BFA)', "Côte d'Ivoire(CIV)", 'Guinea-Bissau(GNB)', 'Mali(MLI)', 'Niger(NER)', 'Senegal(SEN)', 'Togo(TGO)', 'WAEMU (8 countries)(WAEMU)']
+    Benin: x 2023 average..September 2026 (year on year) n=4 first_y=2.7 last_y=1.9
+    Burkina Faso: x 2023 average..September 2026 (year on year) n=4 first_y=0.7 last_y=3.6
+    Côte d'Ivoire: x 2023 average..September 2026 (year on year) n=4 first_y=4.4 last_y=1.6
+    Guinea-Bissau: x 2023 average..September 2026 (year on year) n=4 first_y=7.2 last_y=-0.7
+    Mali: x 2023 average..September 2026 (year on year) n=4 first_y=2.1 last_y=3.4
+    Niger: x 2023 average..September 2026 (year on year) n=4 first_y=3.7 last_y=1.3
+    Senegal: x 2023 average..September 2026 (year on year) n=4 first_y=5.9 last_y=1.0
+    Togo: x 2023 average..September 2026 (year on year) n=4 first_y=5.3 last_y=2.4
+    WAEMU (8 countries): x 2023 average..September 2026 (year on year) n=4 first_y=3.7 last_y=1.9
+
+====================================================================================================
+ID: s9-what-to-watch   TYPE: table   RUBRIC: ['9.2', 'X2']
+TITLE: What to watch: the indicators that would show Dutch disease, and where they stand
+SUBTITLE: Latest readings from the section 9 charts, with the bad sign to look for
+X:    Y:    UNITS: mixed, stated in each row
+SOURCES:
+  - IMF DataMapper, World Economic Outlook (October 2026), PCPIPCH: inflation, all economies <https://www.imf.org/external/datamapper/api/v1/PCPIPCH/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, AFR Regional Economic Outlook (October 2026), EREER: real effective exchange rate <https://www.imf.org/external/datamapper/api/v1/EREER/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, AFR Regional Economic Outlook (October 2026), NGDPXO_RPCH: real non-oil GDP growth <https://www.imf.org/external/datamapper/api/v1/NGDPXO_RPCH/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, World Economic Outlook (October 2026), GGXWDG_NGDP: general government gross debt <https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, World Economic Outlook (October 2026), BCA_NGDPD: current account balance <https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - IMF DataMapper, AFR Regional Economic Outlook (October 2026), GGRXG_GDP: revenue excluding grants <https://www.imf.org/external/datamapper/api/v1/GGRXG_GDP/SEN/CIV/GHA/MLI/MRT/NGA> (2026-11-07)
+  - World Bank WDI, FP.CPI.TOTL.ZG (inflation) <https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2025&per_page=2000> (2026-11-07)
+  - World Bank WDI, NV.IND.MANF.ZS (manufacturing value added, % of GDP) <https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.IND.MANF.ZS?format=json&date=2000:2025&per_page=2000> (2026-11-07)
+  - UN Comtrade public preview, Senegal's own report for 2025: exports by chapter <https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true> (2026-11-07)
+  - ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), monthly bulletins January 2023 to September 2026 (listing page) <https://www.ansd.sn/node/13514> (2026-11-09)
+  - World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028) <https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf> (2026-11-07)
+  - BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Tableau 1 (primary income and nominal GDP) <https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf> (2026-11-07)
+  - BCEAO, Bulletin mensuel des statistiques, September 2026 <https://www.bceao.int/sites/default/files/2026-11/Bulletin%20mensuel%20des%20statistiques%20-%20Septembre%202026.pdf> (2026-11-07)
+NOTE: Each row names an indicator, its latest reading from our charts, and what a Dutch disease signal would look like. Readings are from the IMF (WEO and Africa REO, October 2026), World Bank WDI and the April 2026 Macro Poverty Outlook, BCEAO's 2024 balance of payments report and September 2026 statistical bulletin, UN Comtrade (Senegal's own reports) and ANSD's monthly bulletins to September 2026. The primary income balance is BCEAO's figure in billion CFA francs divided by BCEAO's nominal GDP from the same table. Only 19 months of production sit in the annual data (first oil 11 June 2024 to end-2025) and 28 months in ANSD's monthly data (to September 2026). Dutch disease is a multi-year process, so none of these readings can confirm or rule it out yet.
+TAKEAWAY: As of the latest data none of the price or sector indicators shows Dutch disease: inflation is below the euro area's, the bilateral real rate is lower than before oil, non-oil exports grew and manufacturing's slide predates oil. The live risks are fiscal and external: debt near 128% of GDP, oil revenue still unpublished, a current account that will move with the oil price, and a production plateau the World Bank already expects.
+COLUMNS: ['What to watch', 'Latest reading', 'What would signal Dutch disease', 'Source (chart)']
+  ROW: ["Inflation gap with the euro area (the price channel)", "-1.0 points in 2025, -1.5 in 2024", "Senegal's inflation staying above the euro area's for several years in a row", "World Bank WDI (s9-inflation-gap)"]
+  ROW: ["Inflation against the other CFA franc countries", "2025: 1.4% against a WAEMU average of 0.0%, rank 7 of 8 (1 = lowest). September 2026: 1.0% against 1.9%, rank 2 of 8", "Senegal persistently above the zone average, which it was in 2025 but not in September 2026", "BCEAO monthly bulletin (s9-waemu-inflation)"]
+  ROW: ["Bilateral real exchange rate against the euro area (ours)", "97.7 in 2025 (2010 = 100), -2.4% since 2022", "A rising index, which under the peg can only come from Senegalese prices", "Our calculation from World Bank WDI inflation (s9-rer-under-peg)"]
+  ROW: ["IMF real effective exchange rate", "101.1 in 2025 (2010 = 100), +8.2% since 2022, rank 25 of 42 in Sub-Saharan Africa (1 = smallest rise)", "Further real appreciation that is not explained by the euro or by partner currencies", "IMF Africa Regional Economic Outlook (s9-rer-under-peg)"]
+  ROW: ["Growth outside oil and gas", "2.2% in 2025 and 3.0% in 2024, against 6.2% a year in 2015-2019. IMF staff: 4.7% year on year in Q1 2026", "Non-oil growth staying below its pre-oil average once the debt crisis fades", "IMF Africa REO and press release (s9-growth-split)"]
+  ROW: ["Non-oil exports (total minus HS 2709, 2710 and 2711)", "5.7 billion US dollars in 2025, 4.3 billion in 2024, 4.2 billion in 2023 (Senegal's own report)", "Falling non-oil exports, fish and chemicals in particular, while oil exports rise", "UN Comtrade, Senegal as reporter (s9-export-mix)"]
+  ROW: ["Manufacturing share of GDP (the resource movement channel)", "13.2% in 2025, 14.5% in 2023, 17.0% in 2015", "A faster decline after 2024 than before it, with services rising", "World Bank WDI (s9-sector-shares)"]
+  ROW: ["Government revenue and the oil take", "Revenue excluding grants 20.3% of GDP in 2025, 19.7% in 2023. Actual oil and gas revenue for 2024 and 2025 not yet published by an approved source. IMF 2019 plan: 0.5% of GDP in 2022 and 0.9% in 2023, 1.6% a year on average over 2024 to 2040, about 1.5% over 25 years and around 3% at the 2030 peak", "A revenue jump spent on non-traded goods and wages, rather than saved in the two funds or used to cut debt", "IMF Africa REO and country reports (s9-fiscal-balance)"]
+  ROW: ["Public debt", "127.7% of GDP in 2025 (IMF WEO), rank 182 of 191 worldwide and 45 of 46 in Sub-Saharan Africa (1 = lowest). World Bank: 118.9% in 2025, 118.2% forecast for 2028. New IMF program agreed at staff level on 1 September 2026", "Borrowing against future oil revenue, which is the Norway lesson in reverse", "IMF WEO, World Bank MPO, IMF press release (s9-debt)"]
+  ROW: ["Current account", "-1.2% of GDP in 2025 (IMF), -5.5% (World Bank), from -19.8% in 2023", "The balance swinging with the oil price, as class showed for oil exporters, and widening again if volumes fall", "IMF WEO, World Bank MPO, BCEAO (s9-current-account)"]
+  ROW: ["Profits and interest paid abroad (GDP versus GNI)", "BCEAO primary income balance -5.5% of GDP in 2024, -3.7% in 2023 (negative = net payments abroad)", "A larger primary income deficit as foreign operators repatriate oil profits, so GNI grows less than GDP", "BCEAO balance of payments 2024, Tableau 1"]
+  ROW: ["Crude volumes (the plateau)", "January to September 2026: 4.29 million tonnes, +13.1% on the same months of 2025. World Bank: output already at capacity, easing from its 2025 peak", "Tonnes falling from 2026 on while export values depend on the oil price", "ANSD monthly bulletins, World Bank MPO (s9-monthly-tonnes)"]
+

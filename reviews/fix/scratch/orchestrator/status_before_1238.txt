@@ -1,0 +1,48 @@
+ M prompt-log/PROMPTS.md
+ M queue/STATUS.md
+ M queue/queue.json
+ M queue/run-log.md
+?? .codex/
+?? AGENTS.md
+?? FINISH-RUN.dec1-original.md
+?? queue/queue.backup-2026-12-07.json
+?? queue/queue.backup-2026-12-08.json
+?? reviews/fix/scratch/orchestrator/round_20261209_1212_start.py
+?? reviews/fix/scratch/orchestrator/round_20261209_1238_start.py
+?? reviews/fix/scratch/orchestrator/status_before_1212.txt
+?? reviews/wave6/T6.3-T5.1.md
+?? reviews/wave6/T6.3-T5.2.md
+?? reviews/wave6/T6.3-T5.3.md
+?? reviews/wave6/scratch/r5_chart_audit.json
+?? reviews/wave6/scratch/r5_chart_audit.py
+?? reviews/wave6/scratch/r5_chart_audit.txt
+?? reviews/wave6/scratch/r5_charts_s1.txt
+?? reviews/wave6/scratch/r5_charts_s2.txt
+?? reviews/wave6/scratch/r5_charts_s3.txt
+?? reviews/wave6/scratch/r5_charts_s4.txt
+?? reviews/wave6/scratch/r5_charts_s5.txt
+?? reviews/wave6/scratch/r5_charts_s6.txt
+?? reviews/wave6/scratch/r5_charts_s7.txt
+?? reviews/wave6/scratch/r5_charts_s9.txt
+?? reviews/wave6/scratch/r5_charts_sgravity.txt
+?? reviews/wave6/scratch/r5_citations.py
+?? reviews/wave6/scratch/r5_citations.txt
+?? reviews/wave6/scratch/r5_cpi_peek.py
+?? reviews/wave6/scratch/r5_dump.py
+?? reviews/wave6/scratch/r5_extract.py
+?? reviews/wave6/scratch/r5_guidelines.txt
+?? reviews/wave6/scratch/r5_hosts.txt
+?? reviews/wave6/scratch/r5_inventory.py
+?? reviews/wave6/scratch/r5_inventory.txt
+?? reviews/wave6/scratch/r5_lib.py
+?? reviews/wave6/scratch/r5_live_index.json
+?? reviews/wave6/scratch/r5_live_s7.md
+?? reviews/wave6/scratch/r5_manifest_files.py
+?? reviews/wave6/scratch/r5_out_s2_macro.json
+?? reviews/wave6/scratch/r5_out_s2_poverty.json
+?? reviews/wave6/scratch/r5_pdf_text.py
+?? reviews/wave6/scratch/r5_s2_gov.py
+?? reviews/wave6/scratch/r5_s2_macro.py
+?? reviews/wave6/scratch/r5_s2_poverty.py
+?? reviews/wave6/scratch/r5_shots.mjs
+?? reviews/wave6/scratch/r5_xlsx.py

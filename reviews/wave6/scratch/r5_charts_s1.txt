@@ -1,0 +1,278 @@
+====================================================================================================
+ID: s1-enrollment   TYPE: bar   RUBRIC: ['1.3']
+TITLE: Gross school enrollment by level, latest year
+X: Level of education (year compared)   Y: Gross enrollment ratio, %   UNITS: percent of the official age group
+SOURCES:
+  - World Bank WDI, SE.PRM.ENRR (School enrollment, primary, % gross) <https://api.worldbank.org/v2/en/indicator/SE.PRM.ENRR?downloadformat=csv&source=2> (2026-11-07)
+  - World Bank WDI, SE.SEC.ENRR (School enrollment, secondary, % gross) <https://api.worldbank.org/v2/en/indicator/SE.SEC.ENRR?downloadformat=csv&source=2> (2026-11-07)
+  - World Bank WDI, SE.TER.ENRR (School enrollment, tertiary, % gross) <https://api.worldbank.org/v2/en/indicator/SE.TER.ENRR?downloadformat=csv&source=2> (2026-11-07)
+NOTE: Gross enrollment ratio: pupils at a level, of any age, as a % of the official age group (WDI SE.PRM.ENRR, SE.SEC.ENRR, SE.TER.ENRR). It can pass 100 when older or repeating pupils enroll. Each level uses the latest year in which both Senegal and the Sub-Saharan aggregate (SSF) have data. Peers use their latest value in the 5 years up to that year, with these exceptions: Ghana secondary: 2022, Mali primary: 2023, Mali tertiary: no value. Senegal has no primary data for 2016 to 2018 and no secondary data for 2003, 2007, 2009 and 2016 to 2018.
+TAKEAWAY: Senegal enrolls fewer children than the regional average in primary school (85% against 97%) and about the same share in secondary (44% against 46%), but a larger share of the age group in tertiary education (15% against 9%).
+SERIES: ['Senegal(SEN)', "Côte d'Ivoire(CIV)", 'Ghana(GHA)', 'Mali(MLI)', 'Sub-Saharan Africa(SSF)']
+    Senegal: x Primary (2024)..Tertiary (2021) n=3 first_y=85.3 last_y=14.7
+    Côte d'Ivoire: x Primary (2024)..Tertiary (2021) n=3 first_y=93.3 last_y=10.8
+    Ghana: x Primary (2024)..Tertiary (2021) n=3 first_y=101.0 last_y=19.2
+    Mali: x Primary (2024)..Tertiary (2021) n=3 first_y=72.8 last_y=None
+    Sub-Saharan Africa: x Primary (2024)..Tertiary (2021) n=3 first_y=97.1 last_y=9.3
+
+====================================================================================================
+ID: s1-facts-table   TYPE: table   RUBRIC: ['1.1']
+TITLE: Senegal at a glance
+X:    Y:    UNITS: as stated in each row
+SOURCES:
+  - World Bank WDI, SP.POP.TOTL (Population, total), Senegal <https://api.worldbank.org/v2/country/SEN/indicator/SP.POP.TOTL?format=json&per_page=200&date=1960:2026> (2026-11-07)
+  - World Bank WDI, AG.SRF.TOTL.K2 (Surface area, sq. km), Senegal <https://api.worldbank.org/v2/country/SEN/indicator/AG.SRF.TOTL.K2?format=json&per_page=200&date=1960:2026> (2026-11-07)
+  - World Bank WDI, AG.LND.TOTL.K2 (Land area, sq. km), Senegal <https://api.worldbank.org/v2/country/SEN/indicator/AG.LND.TOTL.K2?format=json&per_page=200&date=1960:2026> (2026-11-07)
+  - World Bank WDI, SP.URB.TOTL.IN.ZS (Urban population, % of total), Senegal <https://api.worldbank.org/v2/country/SEN/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=200&date=1960:2026> (2026-11-07)
+  - World Bank WDI, SP.POP.TOTL (Population, total) <https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2> (2026-11-07)
+  - World Bank API country metadata (regions, aggregates, capital, income group) <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+  - World Bank WDI API (country metadata) <https://api.worldbank.org/v2/country/SEN?format=json> (2026-11-07)
+  - World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020) <https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf> (2026-11-07)
+  - World Bank, Senegal country overview page <https://www.worldbank.org/en/country/senegal/overview> (2026-11-07)
+  - WTO Trade Policy Review WT/TPR/S/119 Senegal (2003), Chapter I <https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc> (2026-11-07)
+  - WTO Trade Policy Review WT/TPR/S/362 Annex 7 Senegal (14 Sep 2017) <https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf> (2026-11-07)
+  - BCEAO, Histoire du franc CFA (web page) <https://www.bceao.int/fr/content/histoire-du-franc-cfa> (2026-11-07)
+  - WTO, Senegal member information page <https://www.wto.org/english/thewto_e/countries_e/senegal_e.htm> (2026-11-07)
+NOTE: Text facts come only from approved sources cited in our country profile research brief. The script that builds this table checks each one against its quote in the brief's evidence file, and our profile data script matched every quote to the saved source file. Numbers are computed from WDI or read out of those quotes. Capital, region and income group come from the World Bank's country metadata, and bloc membership matches our member list for each bloc, which was checked against BCEAO and the WTO's regional trade agreements database. Population ranks: 1 = largest, among the 217 World Bank economies with a 2025 value (aggregates dropped), and the 48 Sub-Saharan economies. Density = 2024 population divided by 2024 land area. Sources differ. The World Bank country page gives 18,032,473 people without a year, against WDI's 18,931,966 for 2025. The WTO's 2017 review gives an area of 196,712 km2, against WDI's 196,710. Senegal's latest census (ANSD) is not in our clean data, so WDI's estimate is used.
+TAKEAWAY: Senegal is a republic of 18.9 million people (2025) on the Atlantic at Africa's westernmost point, with Dakar as its capital and French as its official language. Its population is 5.7 times its 1960 size, and more than half of its people now live in towns and cities.
+COLUMNS: ['Item', 'Fact', 'Source']
+  ROW: ["Capital", "Dakar", "World Bank country metadata"]
+  ROW: ["Location", "On the Atlantic Ocean at the westernmost point of Africa and of the Sahel. Its position puts it close to European and North American markets and makes it a gateway for landlocked countries in West Africa. The climate is tropical and dry.", "World Bank Country Partnership Framework (2020), World Bank country overview"]
+  ROW: ["Borders", "Land borders with Mauritania, Mali, Guinea, Guinea-Bissau and The Gambia. The Gambia forms an enclave along the Gambia River. Senegal also shares a sea border with Cabo Verde.", "World Bank country overview, WTO Trade Policy Review (2003), World Bank Country Partnership Framework (2020)"]
+  ROW: ["Coast", "700 km of Atlantic coastline and an exclusive economic zone of 180,000 km2.", "WTO Trade Policy Review (2003)"]
+  ROW: ["Area", "196,710 km2 in total, of which 192,530 km2 is land (2024).", "World Bank WDI (AG.SRF.TOTL.K2, AG.LND.TOTL.K2)"]
+  ROW: ["Population", "18.9 million (2025), 5.7 times the 3.3 million of 1960. By population it ranks 22 of 48 in Sub-Saharan Africa and 68 of 217 worldwide (2025, 1 = largest).", "World Bank WDI (SP.POP.TOTL)"]
+  ROW: ["Population density", "96 people per km2 of land (2024).", "World Bank WDI (SP.POP.TOTL, AG.LND.TOTL.K2), computed"]
+  ROW: ["Where people live", "55.8% live in towns and cities (2025), up from 22.6% in 1960. Nearly a quarter of the population lives in the Dakar region, which covers only 0.3% of the territory.", "World Bank WDI (SP.URB.TOTL.IN.ZS), World Bank country overview"]
+  ROW: ["Official language", "French, used by the state and the school system. Wolof is the language most people speak day to day.", "World Bank Country Partnership Framework (2020)"]
+  ROW: ["Political system", "A republic under the constitution of January 2001. Executive power lies with the President and a government led by a Prime Minister. The World Bank noted in 2020 that Senegal has never had a military coup and has had multi-party democracy since 1976.", "WTO Trade Policy Review (2017), World Bank Country Partnership Framework (2020)"]
+  ROW: ["President", "Bassirou Diomaye Faye", "World Bank country overview"]
+  ROW: ["Currency", "CFA franc, fixed at 655.957 francs per euro since 1 January 1999. Monetary and exchange rate policy is set by the regional central bank, the BCEAO, which is based in Dakar.", "BCEAO history of the CFA franc, WTO Trade Policy Review (2017)"]
+  ROW: ["Regional blocs", "WAEMU, a customs union and monetary union of 8 countries, and ECOWAS.", "WTO Trade Policy Review (2017), BCEAO history of the CFA franc"]
+  ROW: ["Income group", "Lower middle income (current World Bank classification), in the World Bank's Sub-Saharan Africa region.", "World Bank country metadata"]
+  ROW: ["WTO membership", "Member since 1 January 1995, and of the GATT since 27 September 1963.", "WTO member page"]
+
+====================================================================================================
+ID: s1-growth-decomposition   TYPE: line   RUBRIC: ['1.2']
+TITLE: Why income per person barely grew: GDP vs population, 1960-2025
+X: Year   Y: Index, 1960 = 100   UNITS: index, 1960 = 100
+SOURCES:
+  - World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$), Senegal <https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.PCAP.KD?format=json&per_page=200&date=1960:2026> (2026-11-07)
+  - World Bank WDI, SP.POP.TOTL (Population, total), Senegal <https://api.worldbank.org/v2/country/SEN/indicator/SP.POP.TOTL?format=json&per_page=200&date=1960:2026> (2026-11-07)
+  - World Bank WDI, NY.GDP.MKTP.KD.ZG (GDP growth, annual %), Senegal <https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=200&date=1960:2026> (2026-11-07)
+NOTE: Index, 1960 = 100. Real GDP = WDI real GDP per person (NY.GDP.PCAP.KD, constant 2015 US$) times population (SP.POP.TOTL). Average yearly growth 1960 to 2025: real GDP 3.2%, population 2.7%, real GDP per person 0.5% (compound rates). Check: compounding WDI's yearly real GDP growth rates (NY.GDP.MKTP.KD.ZG) gives the same multiple, 7.79 against 7.79.
+TAKEAWAY: Between 1960 and 2025 the economy grew 7.8 times in real terms, but the population grew 5.7 times, from 3.3 million to 18.9 million. That is why income per person rose only 37%.
+SERIES: ['Real GDP(SEN)', 'Population(SEN)', 'Real GDP per person(SEN)']
+    Real GDP: x 1960..2025 n=66 first_y=100.0 last_y=779.0
+    Population: x 1960..2025 n=66 first_y=100.0 last_y=566.7
+    Real GDP per person: x 1960..2025 n=66 first_y=100.0 last_y=137.5
+
+====================================================================================================
+ID: s1-hdi-trend   TYPE: line   RUBRIC: ['1.3', 'G2']
+TITLE: Human Development Index, 1990-2023
+X: Year   Y: HDI, 0 to 1 (higher is better)   UNITS: index, 0 to 1
+RANK: {"global": 169, "global_n": 193, "regional": 27, "regional_n": 48, "year": 2023, "index": "HDI"}
+SOURCES:
+  - UNDP Human Development Report 2025, composite indices time series 1990-2023 <https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Composite_indices_complete_time_series.csv> (2026-11-07)
+  - World Bank API country metadata (regions, aggregates, capital, income group) <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+NOTE: Human Development Index (UNDP HDR 2025), a 0 to 1 summary of life expectancy, schooling and income. Ranks are ours, computed from the 2023 HDI values of the 193 economies that have one. They match UNDP's published ranks for all 193 economies (Senegal 169 of 193). The Sub-Saharan rank uses the 48 economies of the World Bank's Sub-Saharan Africa region. The regional line is UNDP's own Sub-Saharan Africa aggregate. Change 1990 to 2023: Senegal +0.153, Sub-Saharan Africa +0.163. The switcher adds other WAEMU and ECOWAS members.
+TAKEAWAY: Senegal's HDI was 0.530 in 2023, below the Sub-Saharan average of 0.568. It ranks 169 of 193 worldwide and 27 of 48 in Sub-Saharan Africa (1 = highest).
+SERIES: ['Senegal(SEN)', 'Benin(BEN)', 'Burkina Faso(BFA)', "Côte d'Ivoire(CIV)", 'Guinea-Bissau(GNB)', 'Mali(MLI)', 'Niger(NER)', 'Togo(TGO)', 'Cabo Verde(CPV)', 'The Gambia(GMB)', 'Ghana(GHA)', 'Guinea(GIN)', 'Liberia(LBR)', 'Nigeria(NGA)', 'Sierra Leone(SLE)', 'Sub-Saharan Africa (UNDP)(SSA)']
+    Senegal: x 1990..2023 n=34 first_y=0.377 last_y=0.53
+    Benin: x 1990..2023 n=34 first_y=0.351 last_y=0.515
+    Burkina Faso: x 2005..2023 n=19 first_y=0.333 last_y=0.459
+    Côte d'Ivoire: x 1990..2023 n=34 first_y=0.389 last_y=0.582
+    Guinea-Bissau: x 2005..2023 n=19 first_y=0.412 last_y=0.514
+    Mali: x 1990..2023 n=34 first_y=0.24 last_y=0.419
+    Niger: x 1990..2023 n=34 first_y=0.215 last_y=0.419
+    Togo: x 1990..2023 n=34 first_y=0.412 last_y=0.571
+    Cabo Verde: x 2000..2023 n=24 first_y=0.585 last_y=0.668
+    The Gambia: x 1990..2023 n=34 first_y=0.331 last_y=0.524
+    Ghana: x 1990..2023 n=34 first_y=0.432 last_y=0.628
+    Guinea: x 1990..2023 n=34 first_y=0.282 last_y=0.5
+
+====================================================================================================
+ID: s1-human-development-table   TYPE: table   RUBRIC: ['1.3', 'G2']
+TITLE: Human development scorecard: Senegal vs Sub-Saharan Africa
+X:    Y:    UNITS: units as named in each row
+RANK: {"global": 169, "global_n": 193, "regional": 27, "regional_n": 48, "year": 2023, "index": "HDI"}
+SOURCES:
+  - UNDP Human Development Report 2025, composite indices time series 1990-2023 <https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Composite_indices_complete_time_series.csv> (2026-11-07)
+  - World Bank WDI, SP.DYN.LE00.IN (Life expectancy at birth, years) <https://api.worldbank.org/v2/en/indicator/SP.DYN.LE00.IN?downloadformat=csv&source=2> (2026-11-07)
+  - World Bank WDI, SE.ADT.LITR.ZS (Literacy rate, adult total, % of people ages 15 and above) <https://api.worldbank.org/v2/en/indicator/SE.ADT.LITR.ZS?downloadformat=csv&source=2> (2026-11-07)
+  - World Bank WDI, SE.PRM.ENRR (School enrollment, primary, % gross) <https://api.worldbank.org/v2/en/indicator/SE.PRM.ENRR?downloadformat=csv&source=2> (2026-11-07)
+  - World Bank WDI, SE.SEC.ENRR (School enrollment, secondary, % gross) <https://api.worldbank.org/v2/en/indicator/SE.SEC.ENRR?downloadformat=csv&source=2> (2026-11-07)
+  - World Bank WDI, SE.TER.ENRR (School enrollment, tertiary, % gross) <https://api.worldbank.org/v2/en/indicator/SE.TER.ENRR?downloadformat=csv&source=2> (2026-11-07)
+  - World Bank API country metadata (regions, aggregates, capital, income group) <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+NOTE: Ranks: 1 = highest value, World Bank economies only, Sub-Saharan Africa = the 48 economies of the World Bank's Sub-Saharan Africa region. UNDP rows rank every economy in the HDR 2025 file with a value that year (193 to 195 economies, depending on the indicator). WDI rows rank every economy with a value in the 5 years up to the year shown, so N depends on how many economies report: 217 for life expectancy at birth but only 108 for adult literacy rate. The year shown is the latest year in which both Senegal and the regional aggregate have data. Gap = Senegal minus the Sub-Saharan aggregate. Income vs HDI: Senegal's GNI per person rank minus its HDI rank is -12 (a negative number means a worse HDI rank than income rank). UNDP and WDI estimate life expectancy separately. The table shows WDI's figure. UNDP's 2023 figure, used inside the HDI, is 68.7 years (138 of 195 worldwide, 6 of 48 in Sub-Saharan Africa).
+TAKEAWAY: Senegal ranks 157 of 193 on income per person but 169 of 193 on the HDI, and schooling explains the gap: mean years of schooling is 2.9 against 6.2 in the region (41 of 48 in Sub-Saharan Africa). Health is the strength, with life expectancy 6 of 48 in the region.
+COLUMNS: ['Indicator', 'Year', 'Senegal', 'Sub-Saharan Africa', 'Senegal minus Sub-Saharan Africa', "Senegal's global rank (of N)", "Senegal's Sub-Saharan rank (of N)", 'Source']
+  ROW: ["Human Development Index (0 to 1)", 2023, 0.53, 0.568, -0.038, "169 of 193", "27 of 48", "UNDP HDR 2025 (UNDP aggregate for Sub-Saharan Africa)"]
+  ROW: ["Life expectancy at birth, years", 2024, 68.9, 62.8, 6.1, "161 of 217", "6 of 48", "World Bank WDI (World Bank aggregate for Sub-Saharan Africa)"]
+  ROW: ["Expected years of schooling", 2023, 9.1, 10.3, -1.2, "177 of 195", "34 of 48", "UNDP HDR 2025 (UNDP aggregate for Sub-Saharan Africa)"]
+  ROW: ["Mean years of schooling", 2023, 2.9, 6.2, -3.2, "185 of 193", "41 of 48", "UNDP HDR 2025 (UNDP aggregate for Sub-Saharan Africa)"]
+  ROW: ["Adult literacy rate, % of people 15 and older", 2023, 50.4, 68.4, -18.1, "101 of 108", "29 of 35", "World Bank WDI (World Bank aggregate for Sub-Saharan Africa)"]
+  ROW: ["Gross enrollment, primary school, %", 2024, 85.3, 97.1, -11.8, "173 of 191", "34 of 41", "World Bank WDI (World Bank aggregate for Sub-Saharan Africa)"]
+  ROW: ["Gross enrollment, secondary school, %", 2023, 44.1, 45.7, -1.6, "160 of 175", "21 of 34", "World Bank WDI (World Bank aggregate for Sub-Saharan Africa)"]
+  ROW: ["Gross enrollment, tertiary education, %", 2021, 14.7, 9.3, 5.4, "129 of 153", "11 of 27", "World Bank WDI (World Bank aggregate for Sub-Saharan Africa)"]
+  ROW: ["GNI per person, 2021 PPP dollars", 2023, 4202, 4352, -150, "157 of 193", "19 of 48", "UNDP HDR 2025 (UNDP aggregate for Sub-Saharan Africa)"]
+
+====================================================================================================
+ID: s1-income-peers   TYPE: line   RUBRIC: ['1.2']
+TITLE: Real income per person: Senegal vs West African peers, 1960-2025
+X: Year   Y: Real GDP per person, constant 2015 US$   UNITS: constant 2015 US dollars per person
+SOURCES:
+  - World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$) <https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.KD?downloadformat=csv&source=2> (2026-11-07)
+  - World Bank API country metadata (regions, aggregates, capital, income group) <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+NOTE: Real GDP per person in constant 2015 US dollars (WDI NY.GDP.PCAP.KD). Sub-Saharan Africa is the World Bank aggregate (SSF). Default view: Senegal, Côte d'Ivoire, Ghana, Mali and the aggregate. The switcher adds the other WAEMU and ECOWAS members. Series start later where WDI has no earlier data: Guinea-Bissau from 1970, Mali from 1967, Cabo Verde from 1980, The Gambia from 1966, Guinea from 1970. Of the 9 other West African economies with data back to 1960, 6 gained more than Senegal by 2025. Senegal's values match exactly a second, separate WDI download made for our country profile research.
+TAKEAWAY: Senegal's stagnation is the region's story too: its real income per person was 99% of the Sub-Saharan level in 1960 and 98% in 2025, as the region gained only 39% against Senegal's 37%. Peers did better: Côte d'Ivoire +67%, Ghana +105%, Mali +82% (since 1967).
+SERIES: ['Senegal(SEN)', 'Benin(BEN)', 'Burkina Faso(BFA)', "Côte d'Ivoire(CIV)", 'Guinea-Bissau(GNB)', 'Mali(MLI)', 'Niger(NER)', 'Togo(TGO)', 'Cabo Verde(CPV)', 'The Gambia(GMB)', 'Ghana(GHA)', 'Guinea(GIN)', 'Liberia(LBR)', 'Nigeria(NGA)', 'Sierra Leone(SLE)', 'Sub-Saharan Africa(SSF)']
+    Senegal: x 1960..2025 n=66 first_y=1151.0 last_y=1582.3
+    Benin: x 1960..2025 n=66 first_y=655.9 last_y=1397.8
+    Burkina Faso: x 1960..2025 n=66 first_y=244.2 last_y=787.0
+    Côte d'Ivoire: x 1960..2025 n=66 first_y=1495.2 last_y=2490.7
+    Guinea-Bissau: x 1970..2025 n=56 first_y=530.0 last_y=813.8
+    Mali: x 1967..2025 n=59 first_y=513.9 last_y=933.8
+    Niger: x 1960..2025 n=66 first_y=742.4 last_y=610.4
+    Togo: x 1960..2025 n=66 first_y=449.3 last_y=1096.2
+    Cabo Verde: x 1980..2025 n=46 first_y=581.8 last_y=4696.0
+    The Gambia: x 1966..2025 n=60 first_y=541.1 last_y=786.0
+    Ghana: x 1960..2025 n=66 first_y=1100.8 last_y=2260.6
+    Guinea: x 1970..2025 n=56 first_y=454.0 last_y=1098.1
+
+====================================================================================================
+ID: s1-income-timeline   TYPE: line   RUBRIC: ['1.2']
+TITLE: Senegal's real income per person, 1960-2025, with key events
+SUBTITLE: Real GDP per person in constant 2015 US dollars, with 11 dated events
+X: Year   Y: Real GDP per person, constant 2015 US$   UNITS: constant 2015 US dollars per person
+SOURCES:
+  - World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$), Senegal <https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.PCAP.KD?format=json&per_page=200&date=1960:2026> (2026-11-07)
+  - BCEAO, Chronologie des evenements marquants de l'histoire de la BCEAO et de l'UMOA (Oct 2025 ed.) <https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf> (2026-11-07)
+  - World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020) <https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf> (2026-11-07)
+  - World Bank News Release No. 81/39 (22 Dec 1980) <https://documents.worldbank.org/curated/en/882201603900528809/pdf/Announcement-of-Senegal-to-Receive-Thirty-Million-US-Dollars-Loan-from-the-World-Bank-and-Thirty-Million-US-Dollars-from-IDA-for-Structural-Adjustment-on-December-22-1980.pdf> (2026-11-07)
+  - World Bank OED, The World Bank and Senegal, 1960-87 (1989) <https://documents.worldbank.org/curated/en/922521533559327885/pdf/The-World-Bank-and-Senegal-1960-87.pdf> (2026-11-07)
+  - World Bank Projects API <https://search.worldbank.org/api/v2/projects?format=json&countrycode_exact=SN&rows=500&fl=id,project_name,boardapprovaldate,closingdate,lendinginstr,totalamt,status,url&os=0> (2026-11-07)
+  - BCEAO, Histoire du franc CFA (web page) <https://www.bceao.int/fr/content/histoire-du-franc-cfa> (2026-11-07)
+  - World Bank IEG, Senegal Country Assistance Evaluation (2006) <https://documents.worldbank.org/curated/en/254461468166495238/pdf/36286.pdf> (2026-11-07)
+  - World Bank WDI, PA.NUS.FCRF (Official exchange rate, CFA francs per US$), Senegal <https://api.worldbank.org/v2/country/SEN/indicator/PA.NUS.FCRF?format=json&per_page=200&date=1960:2026> (2026-11-07)
+  - WTO, Senegal member information page <https://www.wto.org/english/thewto_e/countries_e/senegal_e.htm> (2026-11-07)
+  - IMF Press Release No. 04/78 (19 Apr 2004) <https://www.imf.org/en/news/articles/2015/09/14/01/49/pr0478> (2026-11-25)
+  - IMF and IDA, Senegal Enhanced HIPC Initiative Completion Point Document (26 Mar 2004) <https://documents.worldbank.org/curated/en/689861583773296443/pdf/Senegal-Enhanced-Heavily-Indebted-Poor-Countries-HIPC-Debt-Initiative.pdf> (2026-11-07)
+  - World Bank, Senegal Public Expenditure Review (June 2012, French) <https://documents.worldbank.org/curated/en/258991468113966189/pdf/AAA820P107289000nal000Juin020120pdf.pdf> (2026-11-07)
+  - World Bank WDI, DT.DOD.DECT.GN.ZS (External debt stocks, % of GNI), Senegal <https://api.worldbank.org/v2/country/SEN/indicator/DT.DOD.DECT.GN.ZS?format=json&per_page=200&date=1960:2026> (2026-11-07)
+  - WTO Trade Policy Review WT/TPR/S/362 Annex 7 Senegal (14 Sep 2017) <https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf> (2026-11-07)
+  - World Bank Macro Poverty Outlook, April 2024, Sub-Saharan Africa volume <https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm24-ssa.pdf> (2026-11-07)
+  - World Bank WDI, NY.GDP.MKTP.KD.ZG (GDP growth, annual %), Senegal <https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=200&date=1960:2026> (2026-11-07)
+  - BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (posted Sep 2026) <https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf> (2026-11-07)
+  - BCEAO, Rapport sur la politique monetaire dans l'UMOA, Septembre 2024 <https://www.bceao.int/sites/default/files/2024-09/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-SEPTEMBRE-2024.pdf> (2026-11-07)
+  - World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume <https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf> (2026-11-07)
+  - World Bank, Program Information Document P510613 (23 Apr 2025) <https://documents1.worldbank.org/curated/en/099042325235030909/pdf/P510613-fcae79c4-b620-4afd-9748-dd77bfd9581b.pdf> (2026-11-07)
+  - World Bank Macro Poverty Outlook, April 2025, Sub-Saharan Africa volume <https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm25-ssa.pdf> (2026-11-07)
+  - ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), May 2026 <https://www.ansd.sn/sites/default/files/2026-07/BMSCE_MAI_2026.pdf> (2026-11-09)
+  - BCEAO, Rapport sur la politique monetaire dans l'UMOA, Mars 2026 <https://www.bceao.int/sites/default/files/2026-03/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-DE-MARS-2026.pdf> (2026-11-07)
+NOTE: Real GDP per person in constant 2015 US dollars (WDI NY.GDP.PCAP.KD), Senegal, 1960 to 2025. The 1960 level was 1,151 dollars and the 2025 level 1,582. The low point was 935 dollars in 1994, 19% below 1960. Income first passed the 1960 level again in 2010, fell back below it in 2011 and 2013, and has stayed above it since 2014. Event markers: 11 dated events (7 core, 4 optional) from the timeline of our country profile research brief, each backed by a quote that our profile data script checked against the saved source file. The table s1-timeline-events lists them with their sources. The 2025 value comes from the WDI release of October 2026 and may be revised.
+TAKEAWAY: Real income per person in 2025 was only 37% above its 1960 level. It slid to a low in 1994, the year of the CFA franc devaluation, first got back above the 1960 level in 2010 and has stayed above it only since 2014.
+SERIES: ['Senegal(SEN)']
+    Senegal: x 1960..2025 n=66 first_y=1151.0 last_y=1582.3
+
+====================================================================================================
+ID: s1-life-expectancy   TYPE: line   RUBRIC: ['1.3', 'G2']
+TITLE: Life expectancy at birth, 2000-2024
+X: Year   Y: Life expectancy at birth, years   UNITS: years
+RANK: {"global": 161, "global_n": 217, "regional": 6, "regional_n": 48, "year": 2024, "index": "Life expectancy at birth"}
+SOURCES:
+  - World Bank WDI, SP.DYN.LE00.IN (Life expectancy at birth, years) <https://api.worldbank.org/v2/en/indicator/SP.DYN.LE00.IN?downloadformat=csv&source=2> (2026-11-07)
+  - World Bank API country metadata (regions, aggregates, capital, income group) <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+NOTE: Life expectancy at birth in years (WDI SP.DYN.LE00.IN). Sub-Saharan Africa is the World Bank aggregate (SSF). Rank 1 = longest life expectancy, among the 217 economies with a 2024 value, aggregates dropped. Senegal's gap over the region was 6.0 years in 2000 and 6.1 in 2024. UNDP's figure for 2023 is 68.7 years, a different estimate used inside the HDI.
+TAKEAWAY: A Senegalese baby born in 2024 could expect to live 68.9 years, 6.1 years longer than the Sub-Saharan average of 62.8. Senegal ranks 161 of 217 worldwide and 6 of 48 in Sub-Saharan Africa.
+SERIES: ['Senegal(SEN)', 'Benin(BEN)', 'Burkina Faso(BFA)', "Côte d'Ivoire(CIV)", 'Guinea-Bissau(GNB)', 'Mali(MLI)', 'Niger(NER)', 'Togo(TGO)', 'Cabo Verde(CPV)', 'The Gambia(GMB)', 'Ghana(GHA)', 'Guinea(GIN)', 'Liberia(LBR)', 'Nigeria(NGA)', 'Sierra Leone(SLE)', 'Sub-Saharan Africa(SSF)']
+    Senegal: x 2000..2024 n=25 first_y=57.62 last_y=68.92
+    Benin: x 2000..2024 n=25 first_y=56.59 last_y=60.96
+    Burkina Faso: x 2000..2024 n=25 first_y=50.81 last_y=61.29
+    Côte d'Ivoire: x 2000..2024 n=25 first_y=51.39 last_y=62.11
+    Guinea-Bissau: x 2000..2024 n=25 first_y=50.56 last_y=64.25
+    Mali: x 2000..2024 n=25 first_y=50.6 last_y=60.67
+    Niger: x 2000..2024 n=25 first_y=49.17 last_y=61.43
+    Togo: x 2000..2024 n=25 first_y=54.59 last_y=62.94
+    Cabo Verde: x 2000..2024 n=25 first_y=68.12 last_y=76.22
+    The Gambia: x 2000..2024 n=25 first_y=56.9 last_y=66.06
+    Ghana: x 2000..2024 n=25 first_y=58.14 last_y=65.69
+    Guinea: x 2000..2024 n=25 first_y=52.42 last_y=60.9
+
+====================================================================================================
+ID: s1-literacy   TYPE: scatter   RUBRIC: ['1.3', 'G2']
+TITLE: Adult literacy rate, 2000-2024
+X: Year   Y: Adult literacy rate, % of people 15 and older   UNITS: percent of people aged 15 and older
+RANK: {"global": 101, "global_n": 108, "regional": 29, "regional_n": 35, "year": 2023, "index": "Adult literacy rate"}
+SOURCES:
+  - World Bank WDI, SE.ADT.LITR.ZS (Literacy rate, adult total, % of people ages 15 and above) <https://api.worldbank.org/v2/en/indicator/SE.ADT.LITR.ZS?downloadformat=csv&source=2> (2026-11-07)
+  - World Bank API country metadata (regions, aggregates, capital, income group) <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+NOTE: Adult literacy rate, % of people aged 15 and older (WDI SE.ADT.LITR.ZS). Points are survey or census years only. Senegal has 11 values from 2002 to 2023, and they jump between surveys (from 51.8% in 2011 to 43.5% in 2013), so read the trend loosely. Sub-Saharan Africa is the World Bank aggregate (SSF). Ranks compare each economy's latest value from 2019 to 2023 (108 economies worldwide, 35 in Sub-Saharan Africa), 1 = highest literacy. Only 16 of the 108 are high-income economies, because most rich economies report no literacy rate, so the global rank compares mostly developing economies.
+TAKEAWAY: Only 50% of Senegalese adults could read and write in 2023, against 68% across Sub-Saharan Africa, a gap of 18 points. Senegal ranks 101 of 108 worldwide and 29 of 35 in Sub-Saharan Africa.
+SERIES: ['Senegal(SEN)', "Côte d'Ivoire(CIV)", 'Ghana(GHA)', 'Mali(MLI)', 'Sub-Saharan Africa(SSF)']
+    Senegal: x 2002..2023 n=11 first_y=39.3 last_y=50.4
+    Côte d'Ivoire: x 2000..2021 n=5 first_y=48.7 last_y=50.0
+    Ghana: x 2000..2021 n=5 first_y=57.9 last_y=76.5
+    Mali: x 2003..2024 n=7 first_y=24.0 last_y=35.6
+    Sub-Saharan Africa: x 2000..2024 n=25 first_y=56.6 last_y=68.7
+
+====================================================================================================
+ID: s1-phases-table   TYPE: table   RUBRIC: ['1.2']
+TITLE: Five development phases, 1960-2025
+X:    Y:    UNITS: percent a year, constant 2015 US dollars and percent
+SOURCES:
+  - World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$), Senegal <https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.PCAP.KD?format=json&per_page=200&date=1960:2026> (2026-11-07)
+  - World Bank WDI, SP.POP.TOTL (Population, total), Senegal <https://api.worldbank.org/v2/country/SEN/indicator/SP.POP.TOTL?format=json&per_page=200&date=1960:2026> (2026-11-07)
+NOTE: Growth rates are compound yearly rates between the last year of the previous phase and the last year of the phase (phase 1 starts from 1960), so the three growth columns fit together: (1 + GDP growth) = (1 + population growth) x (1 + per-person growth). Real GDP is WDI real GDP per person (NY.GDP.PCAP.KD, constant 2015 US$) times population (SP.POP.TOTL). Phase years and names follow section 6 of our country profile research brief, and each phase opens on the dated events in s1-timeline-events. Phase 5 covers only 2 years of data.
+TAKEAWAY: From 1960 to 1993 population grew faster than the economy, so income per person fell. It has risen in every phase since the 1994 devaluation, fastest in the oil years (4.1% a year, 2024 to 2025) after 2.4% a year under the Plan Senegal Emergent.
+COLUMNS: ['Phase', 'Years', 'The break that opens it', 'Real GDP growth, % a year', 'Population growth, % a year', 'Real GDP per person growth, % a year', 'Real GDP per person at the end (constant 2015 US$)', 'Change in real GDP per person over the phase, %']
+  ROW: ["1. Independence and the groundnut economy", "1960 to 1979", "Independence", 2.1, 2.9, -0.7, 998.0, -13.3]
+  ROW: ["2. Crisis and structural adjustment", "1980 to 1993", "First structural adjustment loan", 2.5, 2.8, -0.3, 961.0, -3.7]
+  ROW: ["3. Devaluation, recovery and debt relief", "1994 to 2013", "CFA franc devalued 50% and WAEMU treaty signed", 3.4, 2.5, 0.9, 1147.0, 19.5]
+  ROW: ["4. Plan Senegal Emergent", "2014 to 2023", "Plan Senegal Emergent and big oil find", 5.3, 2.8, 2.4, 1459.0, 27.2]
+  ROW: ["5. Oil, gas and a debt reckoning", "2024 to 2025", "First oil from Sangomar, audit reveals hidden debt", 6.6, 2.3, 4.1, 1582.0, 8.5]
+
+====================================================================================================
+ID: s1-timeline-events   TYPE: table   RUBRIC: ['1.2']
+TITLE: 11 dates that shaped Senegal's economy, 1960-2025
+X:    Y:    UNITS: constant 2015 US dollars per person and percent
+SOURCES:
+  - World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$), Senegal <https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.PCAP.KD?format=json&per_page=200&date=1960:2026> (2026-11-07)
+  - BCEAO, Chronologie des evenements marquants de l'histoire de la BCEAO et de l'UMOA (Oct 2025 ed.) <https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf> (2026-11-07)
+  - World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020) <https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf> (2026-11-07)
+  - World Bank News Release No. 81/39 (22 Dec 1980) <https://documents.worldbank.org/curated/en/882201603900528809/pdf/Announcement-of-Senegal-to-Receive-Thirty-Million-US-Dollars-Loan-from-the-World-Bank-and-Thirty-Million-US-Dollars-from-IDA-for-Structural-Adjustment-on-December-22-1980.pdf> (2026-11-07)
+  - World Bank OED, The World Bank and Senegal, 1960-87 (1989) <https://documents.worldbank.org/curated/en/922521533559327885/pdf/The-World-Bank-and-Senegal-1960-87.pdf> (2026-11-07)
+  - World Bank Projects API <https://search.worldbank.org/api/v2/projects?format=json&countrycode_exact=SN&rows=500&fl=id,project_name,boardapprovaldate,closingdate,lendinginstr,totalamt,status,url&os=0> (2026-11-07)
+  - BCEAO, Histoire du franc CFA (web page) <https://www.bceao.int/fr/content/histoire-du-franc-cfa> (2026-11-07)
+  - World Bank IEG, Senegal Country Assistance Evaluation (2006) <https://documents.worldbank.org/curated/en/254461468166495238/pdf/36286.pdf> (2026-11-07)
+  - World Bank WDI, PA.NUS.FCRF (Official exchange rate, CFA francs per US$), Senegal <https://api.worldbank.org/v2/country/SEN/indicator/PA.NUS.FCRF?format=json&per_page=200&date=1960:2026> (2026-11-07)
+  - WTO, Senegal member information page <https://www.wto.org/english/thewto_e/countries_e/senegal_e.htm> (2026-11-07)
+  - IMF Press Release No. 04/78 (19 Apr 2004) <https://www.imf.org/en/news/articles/2015/09/14/01/49/pr0478> (2026-11-25)
+  - IMF and IDA, Senegal Enhanced HIPC Initiative Completion Point Document (26 Mar 2004) <https://documents.worldbank.org/curated/en/689861583773296443/pdf/Senegal-Enhanced-Heavily-Indebted-Poor-Countries-HIPC-Debt-Initiative.pdf> (2026-11-07)
+  - World Bank, Senegal Public Expenditure Review (June 2012, French) <https://documents.worldbank.org/curated/en/258991468113966189/pdf/AAA820P107289000nal000Juin020120pdf.pdf> (2026-11-07)
+  - World Bank WDI, DT.DOD.DECT.GN.ZS (External debt stocks, % of GNI), Senegal <https://api.worldbank.org/v2/country/SEN/indicator/DT.DOD.DECT.GN.ZS?format=json&per_page=200&date=1960:2026> (2026-11-07)
+  - WTO Trade Policy Review WT/TPR/S/362 Annex 7 Senegal (14 Sep 2017) <https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf> (2026-11-07)
+  - World Bank Macro Poverty Outlook, April 2024, Sub-Saharan Africa volume <https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm24-ssa.pdf> (2026-11-07)
+  - World Bank WDI, NY.GDP.MKTP.KD.ZG (GDP growth, annual %), Senegal <https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=200&date=1960:2026> (2026-11-07)
+  - BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (posted Sep 2026) <https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf> (2026-11-07)
+  - BCEAO, Rapport sur la politique monetaire dans l'UMOA, Septembre 2024 <https://www.bceao.int/sites/default/files/2024-09/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-SEPTEMBRE-2024.pdf> (2026-11-07)
+  - World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume <https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf> (2026-11-07)
+  - World Bank, Program Information Document P510613 (23 Apr 2025) <https://documents1.worldbank.org/curated/en/099042325235030909/pdf/P510613-fcae79c4-b620-4afd-9748-dd77bfd9581b.pdf> (2026-11-07)
+  - World Bank Macro Poverty Outlook, April 2025, Sub-Saharan Africa volume <https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm25-ssa.pdf> (2026-11-07)
+  - ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), May 2026 <https://www.ansd.sn/sites/default/files/2026-07/BMSCE_MAI_2026.pdf> (2026-11-09)
+  - BCEAO, Rapport sur la politique monetaire dans l'UMOA, Mars 2026 <https://www.bceao.int/sites/default/files/2026-03/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-DE-MARS-2026.pdf> (2026-11-07)
+NOTE: 11 dated events from the timeline of our country profile research brief. Each one is backed by quotes that our profile data script checked against the saved source file. A paragraph and PDF page after a source's name show where its quote sits, and the script checked the quote on that page. Real GDP per person is WDI NY.GDP.PCAP.KD in constant 2015 US dollars for the event's year. 'vs 1960' = income that year divided by the 1960 level, minus one. Phases follow section 6 of the research brief. Full source titles, links and download dates are listed under the chart.
+TAKEAWAY: Income per person bottomed out in 1994, the year of the CFA franc devaluation, at 935 dollars, 19% below 1960. It climbed back above the 1960 level for good in 2014, 10 years before first oil, so the recovery did not come from oil.
+COLUMNS: ['Date', 'Event', 'What happened', 'Phase', 'Real GDP per person that year (constant 2015 US$)', 'Real GDP per person vs 1960, %', 'Sources']
+  ROW: ["1960", "Independence", "Senegal becomes independent from France in 1960, first inside the Mali Federation (20 June) and on its own after the federation breaks up (20 August). It keeps 4 April as its independence day.", "1. Independence and the groundnut economy", 1151.0, 0.0, "BCEAO chronology, World Bank Country Partnership Framework"]
+  ROW: ["18 Dec 1980", "First structural adjustment loan", "After bad harvests and the 1979 oil price rise, the World Bank approves Senegal's first structural adjustment loan and credit. It is the first support of this kind for a West African country.", "2. Crisis and structural adjustment", 1012.0, -12.1, "World Bank news release, World Bank OED evaluation, World Bank projects database"]
+  ROW: ["12 Jan 1994", "CFA franc devalued 50% and WAEMU treaty signed", "On 12 January 1994 the CFA franc is devalued from 50 to 100 per French franc. Two days earlier the WAEMU treaty is signed in Dakar. Reforms to support private business follow.", "3. Devaluation, recovery and debt relief", 935.0, -18.8, "BCEAO history of the CFA franc, BCEAO chronology, World Bank IEG evaluation, World Bank WDI"]
+  ROW: ["1 Jan 1995", "Joins the WTO", "Senegal joins the WTO on 1 January 1995. It had been a GATT member since 1963.", "3. Devaluation, recovery and debt relief", 961.0, -16.5, "WTO member page"]
+  ROW: ["1 Jan 1999", "CFA franc pegged to the euro", "The CFA franc is tied to the euro at a fixed rate of 655.957 per euro.", "3. Devaluation, recovery and debt relief", 1034.0, -10.2, "BCEAO history of the CFA franc"]
+  ROW: ["Apr 2004", "HIPC debt relief completed", "Senegal reaches the completion point of the enhanced HIPC debt relief initiative in 2004, after qualifying in June 2000. Multilateral debt relief (MDRI) follows in 2005. External debt falls from 35% of GNI in 2005 to 17% in 2006.", "3. Devaluation, recovery and debt relief", 1098.0, -4.6, "IMF press release, World Bank IEG evaluation, IMF and IDA HIPC completion point document, World Bank public expenditure review, World Bank WDI"]
+  ROW: ["2014", "Plan Senegal Emergent and big oil find", "The government adopts the Plan Senegal Emergent (PSE), a development plan aiming at upper-middle-income status by 2035. The same year, exploration finds large oil deposits offshore (about 473 million barrels).", "4. Plan Senegal Emergent", 1181.0, 2.6, "WTO Trade Policy Review, World Bank Country Partnership Framework"]
+  ROW: ["2020", "COVID-19 shock", "Real GDP growth falls to 1.3% in 2020 as the COVID-19 pandemic hits.", "4. Plan Senegal Emergent", 1362.0, 18.3, "World Bank Macro Poverty Outlook, World Bank WDI"]
+  ROW: ["11 Jun 2024", "First oil from Sangomar", "Oil production starts on 11 June 2024 at the offshore Sangomar field. Senegal had produced no oil before this.", "5. Oil, gas and a debt reckoning", 1518.0, 31.9, "BCEAO balance of payments report, BCEAO monetary policy report, WTO Trade Policy Review, World Bank Macro Poverty Outlook"]
+  ROW: ["12 Feb 2025", "Audit reveals hidden debt", "The Court of Auditors publishes its audit of 2019 to 2023 public finances. It puts end-2023 debt at 99.7% of GDP and the 2023 deficit at 12.3% of GDP, far above what had been reported.", "5. Oil, gas and a debt reckoning", 1582.0, 37.5, "World Bank program information document, World Bank Macro Poverty Outlook"]
+  ROW: ["2025", "First LNG exports", "The first well of the offshore GTA gas field opens on 31 December 2024 and Senegal ships its first liquefied natural gas in 2025. GTA straddles the sea border with Mauritania.", "5. Oil, gas and a debt reckoning", 1582.0, 37.5, "BCEAO balance of payments report, ANSD monthly trade bulletin, BCEAO monetary policy report of March 2026 (paragraph 112, PDF page 44), World Bank Country Partnership Framework"]
+

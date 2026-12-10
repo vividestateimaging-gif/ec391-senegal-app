@@ -1,0 +1,205 @@
+[
+ {
+  "where": "s2-poverty-300 / Senegal",
+  "shown": "all 5 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SI.POV.DDAY",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-poverty-300 / C\u00f4te d'Ivoire",
+  "shown": "all 5 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SI.POV.DDAY",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-poverty-300 / Ghana",
+  "shown": "all 3 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SI.POV.DDAY",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-poverty-300 / Mali",
+  "shown": "all 5 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SI.POV.DDAY",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-poverty-300 / Sub-Saharan Africa (World Bank regional estimate)",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SI.POV.DDAY",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-poverty-300 rank (latest from 2015)",
+  "shown": "114/151, 11/44",
+  "derived": {
+   "global": 114,
+   "global_n": 151,
+   "regional": 11,
+   "regional_n": 44
+  },
+  "raw": "wdi/SI.POV.DDAY",
+  "status": "match",
+  "note": "SEN year used 2021"
+ },
+ {
+  "where": "s2-poverty-300 / SEN 2011, 2018, 2021; SSA 2021",
+  "shown": "53.3, 19.1, 17.9; 46.2",
+  "derived": [
+   53.3,
+   19.1,
+   17.9,
+   46.2
+  ],
+  "raw": "wdi/SI.POV.DDAY",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-poverty-215 / Senegal",
+  "shown": "all 5 points",
+  "derived": "equal after rounding",
+  "raw": "wdi_archive/SI.POV.DDAY_v202504_all.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-poverty-215 / C\u00f4te d'Ivoire",
+  "shown": "all 5 points",
+  "derived": "equal after rounding",
+  "raw": "wdi_archive/SI.POV.DDAY_v202504_all.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-poverty-215 / Ghana",
+  "shown": "all 3 points",
+  "derived": "equal after rounding",
+  "raw": "wdi_archive/SI.POV.DDAY_v202504_all.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-poverty-215 / Mali",
+  "shown": "all 5 points",
+  "derived": "equal after rounding",
+  "raw": "wdi_archive/SI.POV.DDAY_v202504_all.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-poverty-215 / Sub-Saharan Africa (World Bank regional estimate)",
+  "shown": "all 20 points",
+  "derived": "equal after rounding",
+  "raw": "wdi_archive/SI.POV.DDAY_v202504_all.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-poverty-215 rank (latest from 2015)",
+  "shown": "102/140, 7/40",
+  "derived": {
+   "global": 102,
+   "global_n": 140,
+   "regional": 7,
+   "regional_n": 40
+  },
+  "raw": "wdi_archive/SI.POV.DDAY_v202504_all.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-poverty-215 / SSA latest year and value",
+  "shown": "36.7 in 2019",
+  "derived": "36.7 in 2019",
+  "raw": "wdi_archive",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-poverty-215 / SEN 2011, 2018, 2021",
+  "shown": "41.0, 9.2, 9.9",
+  "derived": [
+   41.0,
+   9.2,
+   9.9
+  ],
+  "raw": "wdi_archive",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gini / Senegal",
+  "shown": "all 5 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SI.POV.GINI",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gini / C\u00f4te d'Ivoire",
+  "shown": "all 5 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SI.POV.GINI",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gini / Ghana",
+  "shown": "all 3 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SI.POV.GINI",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gini / Mali",
+  "shown": "all 5 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SI.POV.GINI",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gini rank (latest from 2015)",
+  "shown": "90/151, 14/44",
+  "derived": {
+   "global": 90,
+   "global_n": 151,
+   "regional": 14,
+   "regional_n": 44
+  },
+  "raw": "wdi/SI.POV.GINI",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gini / SSA median of latest from 2015",
+  "shown": "38.4 (44 economies)",
+  "derived": "38.35 (44)",
+  "raw": "wdi/SI.POV.GINI",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gini / SEN 2018, 2021",
+  "shown": "38.3, 36.2",
+  "derived": [
+   38.3,
+   36.2
+  ],
+  "raw": "wdi/SI.POV.GINI",
+  "status": "match",
+  "note": ""
+ }
+]

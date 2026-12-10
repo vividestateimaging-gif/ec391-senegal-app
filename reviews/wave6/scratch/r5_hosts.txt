@@ -1,0 +1,18 @@
+# Source hosts not on the approved list, exception hosts, and disclaimer status
+s7-agreements.json	EXCEPTION_HOST	au.int	African Union, AfCFTA status list (signature, ratification, deposit)
+s7-agreements.json	EXCEPTION_HOST	au-afcfta.org	AfCFTA Secretariat, status of tariff offers (September 2026)
+s7-agreements.json	EXCEPTION_HOST	www.govinfo.gov	US Congress, Public Law 119-103, extension of the African Growth and Opportunity Act, via GovInfo
+s7-agreements.json	DISCLAIMER_IN_NOTE=True	MARKED_SOURCE=True
+s7-bloc-members.json	EXCEPTION_HOST	au-afcfta.org	AfCFTA Secretariat, status of tariff offers (September 2026)
+s7-bloc-members.json	DISCLAIMER_IN_NOTE=True	MARKED_SOURCE=True
+s7-integration-stages.json	EXCEPTION_HOST	au.int	African Union, AfCFTA status list (signature, ratification, deposit)
+s7-integration-stages.json	EXCEPTION_HOST	au-afcfta.org	AfCFTA Secretariat, status of tariff offers (September 2026)
+s7-integration-stages.json	DISCLAIMER_IN_NOTE=True	MARKED_SOURCE=True
+s7-sez-regime.json	EXCEPTION_HOST	faolex.fao.org	Senegal, Law 2017-07 on incentives in special economic zones (Journal officiel, via FAOLEX)
+s7-sez-regime.json	DISCLAIMER_IN_NOTE=True	MARKED_SOURCE=True
+
+# Punctuation (em/en dash, semicolon) in chart text fields
+
+
+# Pending-clearance leftovers
+

@@ -1,0 +1,1873 @@
+[
+ {
+  "where": "s2-bready-topics / Pillar 1: Regulatory Framework (2025)",
+  "shown": [
+   67.4,
+   60.4,
+   66.3,
+   "48 of 100",
+   "5 of 27",
+   68.5,
+   68.9,
+   66.0
+  ],
+  "derived": [
+   67.4,
+   60.4,
+   66.3,
+   "48 of 100",
+   "5 of 27",
+   68.5,
+   68.9,
+   66.0
+  ],
+  "raw": "wdi/IC.BRE.P1.RF",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-bready-topics / Pillar 2: Public Services (2025)",
+  "shown": [
+   44.0,
+   38.9,
+   53.8,
+   "70 of 100",
+   "10 of 27",
+   46.9,
+   50.0,
+   35.4
+  ],
+  "derived": [
+   44.0,
+   38.9,
+   53.8,
+   "70 of 100",
+   "10 of 27",
+   46.9,
+   50.0,
+   35.4
+  ],
+  "raw": "wdi/IC.BRE.P2.PS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-bready-topics / Pillar 3: Operational Efficiency (2025)",
+  "shown": [
+   56.7,
+   51.7,
+   59.9,
+   "61 of 100",
+   "7 of 27",
+   47.9,
+   51.7,
+   47.5
+  ],
+  "derived": [
+   56.7,
+   51.7,
+   59.9,
+   "61 of 100",
+   "7 of 27",
+   47.9,
+   51.7,
+   47.5
+  ],
+  "raw": "wdi/IC.BRE.P3.OE",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-bready-topics / Topic: Business Entry (2025)",
+  "shown": [
+   58.6,
+   60.9,
+   71.8,
+   "77 of 100",
+   "14 of 27",
+   69.7,
+   69.2,
+   41.5
+  ],
+  "derived": [
+   58.6,
+   60.9,
+   71.8,
+   "77 of 100",
+   "14 of 27",
+   69.7,
+   69.2,
+   41.5
+  ],
+  "raw": "wdi/IC.BRE.BE.OS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-bready-topics / Topic: Business Location (2025)",
+  "shown": [
+   49.1,
+   48.7,
+   59.6,
+   "74 of 100",
+   "11 of 27",
+   45.2,
+   58.7,
+   48.6
+  ],
+  "derived": [
+   49.1,
+   48.7,
+   59.6,
+   "74 of 100",
+   "11 of 27",
+   45.2,
+   58.7,
+   48.6
+  ],
+  "raw": "wdi/IC.BRE.BL.OS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-bready-topics / Topic: Utility Services (2025)",
+  "shown": [
+   64.3,
+   56.6,
+   70.5,
+   "67 of 100",
+   "8 of 27",
+   65.7,
+   65.2,
+   62.4
+  ],
+  "derived": [
+   64.3,
+   56.6,
+   70.5,
+   "67 of 100",
+   "8 of 27",
+   65.7,
+   65.2,
+   62.4
+  ],
+  "raw": "wdi/IC.BRE.US.OS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-bready-topics / Topic: Labor (2025)",
+  "shown": [
+   70.9,
+   61.5,
+   65.2,
+   "22 of 100",
+   "4 of 27",
+   70.8,
+   71.5,
+   57.0
+  ],
+  "derived": [
+   70.9,
+   61.5,
+   65.2,
+   "22 of 100",
+   "4 of 27",
+   70.8,
+   71.5,
+   57.0
+  ],
+  "raw": "wdi/IC.BRE.LB.OS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-bready-topics / Topic: Financial Services (2025)",
+  "shown": [
+   65.8,
+   58.5,
+   69.0,
+   "69 of 100",
+   "9 of 27",
+   56.2,
+   72.0,
+   60.1
+  ],
+  "derived": [
+   65.8,
+   58.5,
+   69.0,
+   "69 of 100",
+   "9 of 27",
+   56.2,
+   72.0,
+   60.1
+  ],
+  "raw": "wdi/IC.BRE.FS.OS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-bready-topics / Topic: International Trade (2025)",
+  "shown": [
+   55.3,
+   47.2,
+   59.0,
+   "59 of 100",
+   "7 of 27",
+   41.0,
+   53.5,
+   54.0
+  ],
+  "derived": [
+   55.3,
+   47.2,
+   59.0,
+   "59 of 100",
+   "7 of 27",
+   41.0,
+   53.5,
+   54.0
+  ],
+  "raw": "wdi/IC.BRE.IT.OS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-bready-topics / Topic: Taxation (2025)",
+  "shown": [
+   54.2,
+   48.3,
+   54.0,
+   "54 of 100",
+   "9 of 27",
+   52.0,
+   50.4,
+   54.1
+  ],
+  "derived": [
+   54.2,
+   48.3,
+   54.0,
+   "54 of 100",
+   "9 of 27",
+   52.0,
+   50.4,
+   54.1
+  ],
+  "raw": "wdi/IC.BRE.TX.OS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-bready-topics / Topic: Dispute Resolution (2025)",
+  "shown": [
+   45.6,
+   43.3,
+   52.6,
+   "66 of 100",
+   "8 of 27",
+   50.4,
+   47.9,
+   37.3
+  ],
+  "derived": [
+   45.6,
+   43.3,
+   52.6,
+   "66 of 100",
+   "8 of 27",
+   50.4,
+   47.9,
+   37.3
+  ],
+  "raw": "wdi/IC.BRE.DR.OS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-bready-topics / Topic: Market Competition (2025)",
+  "shown": [
+   43.9,
+   38.7,
+   50.0,
+   "64 of 100",
+   "7 of 27",
+   43.2,
+   34.3,
+   39.1
+  ],
+  "derived": [
+   43.9,
+   38.7,
+   50.0,
+   "64 of 100",
+   "7 of 27",
+   43.2,
+   34.3,
+   39.1
+  ],
+  "raw": "wdi/IC.BRE.MC.OS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-bready-topics / Topic: Business Insolvency (2025)",
+  "shown": [
+   52.9,
+   39.8,
+   48.2,
+   "42 of 100",
+   "6 of 27",
+   50.2,
+   45.9,
+   42.3
+  ],
+  "derived": [
+   52.9,
+   39.8,
+   48.2,
+   "42 of 100",
+   "6 of 27",
+   50.2,
+   45.9,
+   42.3
+  ],
+  "raw": "wdi/IC.BRE.BI.OS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-bready-topics / International Trade, pillar 1: regulations (2025)",
+  "shown": [
+   50.2,
+   50.3,
+   63.4,
+   "79 of 100",
+   "14 of 27",
+   48.7,
+   56.2,
+   67.8
+  ],
+  "derived": [
+   50.2,
+   50.3,
+   63.4,
+   "79 of 100",
+   "14 of 27",
+   48.7,
+   56.2,
+   67.8
+  ],
+  "raw": "wdi/IC.BRE.IT.P1",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-bready-topics / International Trade, pillar 2: public services (2025)",
+  "shown": [
+   56.7,
+   42.7,
+   54.0,
+   "45 of 100",
+   "5 of 27",
+   50.4,
+   64.7,
+   38.0
+  ],
+  "derived": [
+   56.7,
+   42.7,
+   54.0,
+   "45 of 100",
+   "5 of 27",
+   50.4,
+   64.7,
+   38.0
+  ],
+  "raw": "wdi/IC.BRE.IT.P2",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-bready-topics / International Trade, pillar 3: efficiency of importing and exporting (2025)",
+  "shown": [
+   59.0,
+   48.5,
+   59.6,
+   "55 of 100",
+   "9 of 27",
+   23.8,
+   39.5,
+   56.4
+  ],
+  "derived": [
+   59.0,
+   48.5,
+   59.6,
+   "55 of 100",
+   "9 of 27",
+   23.8,
+   39.5,
+   56.4
+  ],
+  "raw": "wdi/IC.BRE.IT.P3",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-bready-pillars / all bars",
+  "shown": "all points",
+  "derived": "checked against raw (mismatches listed separately if any)",
+  "raw": "wdi/IC.BRE.P*",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-doing-business / Senegal",
+  "shown": [
+   59.3,
+   "123 of 190",
+   "16 of 48",
+   60.9,
+   "142 of 190",
+   "22 of 48"
+  ],
+  "derived": [
+   59.3,
+   "123 of 190",
+   "16 of 48",
+   60.9,
+   "142 of 190",
+   "22 of 48"
+  ],
+  "raw": "doing_business/*.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-doing-business / C\u00f4te d'Ivoire",
+  "shown": [
+   60.7,
+   "110 of 190",
+   "11 of 48",
+   52.4,
+   "163 of 190",
+   "30 of 48"
+  ],
+  "derived": [
+   60.7,
+   "110 of 190",
+   "11 of 48",
+   52.4,
+   "163 of 190",
+   "30 of 48"
+  ],
+  "raw": "doing_business/*.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-doing-business / Ghana",
+  "shown": [
+   60.0,
+   "118 of 190",
+   "13 of 48",
+   54.8,
+   "158 of 190",
+   "28 of 48"
+  ],
+  "derived": [
+   60.0,
+   "118 of 190",
+   "13 of 48",
+   54.8,
+   "158 of 190",
+   "28 of 48"
+  ],
+  "raw": "doing_business/*.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-doing-business / Mali",
+  "shown": [
+   52.9,
+   "148 of 190",
+   "23 of 48",
+   73.3,
+   "95 of 190",
+   "7 of 48"
+  ],
+  "derived": [
+   52.9,
+   "148 of 190",
+   "23 of 48",
+   73.3,
+   "95 of 190",
+   "7 of 48"
+  ],
+  "raw": "doing_business/*.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-doing-business / Mauritius (best in Sub-Saharan Africa)",
+  "shown": [
+   81.5,
+   "13 of 190",
+   "1 of 48",
+   81.0,
+   "73 of 190",
+   "4 of 48"
+  ],
+  "derived": [
+   81.5,
+   "13 of 190",
+   "1 of 48",
+   81.0,
+   "73 of 190",
+   "4 of 48"
+  ],
+  "raw": "doing_business/*.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-doing-business / SSA average",
+  "shown": [
+   "51.8",
+   "53.6"
+  ],
+  "derived": [
+   51.8,
+   53.6,
+   48
+  ],
+  "raw": "doing_business/*.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-doing-business note / re-ranked scores equal official ranks",
+  "shown": "0 differences",
+  "derived": 0,
+  "raw": "doing_business",
+  "status": "match",
+  "note": "ranks of the 190 ranked economies with scores"
+ },
+ {
+  "where": "s2-wgi-ranks / Voice and Accountability",
+  "shown": [
+   0.16,
+   60.7,
+   44.4,
+   "95 of 208",
+   "9 of 48",
+   "12 of 47",
+   "18 of 48",
+   "7 of 48",
+   "35 of 48"
+  ],
+  "derived": [
+   0.16,
+   60.7,
+   44.4,
+   "95 of 208",
+   "9 of 48",
+   "12 of 47",
+   "18 of 48",
+   "7 of 48",
+   "35 of 48"
+  ],
+  "raw": "wgi/GOV_WGI_VA.EST,.SC",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-wgi-ranks / Political Stability",
+  "shown": [
+   -0.17,
+   62.7,
+   54.2,
+   "137 of 215",
+   "16 of 48",
+   "19 of 47",
+   "29 of 48",
+   "9 of 48",
+   "48 of 48"
+  ],
+  "derived": [
+   -0.17,
+   62.7,
+   54.2,
+   "137 of 215",
+   "16 of 48",
+   "19 of 47",
+   "29 of 48",
+   "9 of 48",
+   "48 of 48"
+  ],
+  "raw": "wgi/GOV_WGI_PV.EST,.SC",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-wgi-ranks / Government Effectiveness",
+  "shown": [
+   0.25,
+   57.5,
+   38.1,
+   "89 of 213",
+   "6 of 48",
+   "10 of 47",
+   "12 of 48",
+   "7 of 48",
+   "41 of 48"
+  ],
+  "derived": [
+   0.25,
+   57.5,
+   38.1,
+   "89 of 213",
+   "6 of 48",
+   "10 of 47",
+   "12 of 48",
+   "7 of 48",
+   "41 of 48"
+  ],
+  "raw": "wgi/GOV_WGI_GE.EST,.SC",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-wgi-ranks / Regulatory Quality",
+  "shown": [
+   -0.26,
+   51.0,
+   43.2,
+   "124 of 213",
+   "10 of 48",
+   "8 of 47",
+   "8 of 48",
+   "9 of 48",
+   "30 of 48"
+  ],
+  "derived": [
+   -0.26,
+   51.0,
+   43.2,
+   "124 of 213",
+   "10 of 48",
+   "8 of 47",
+   "8 of 48",
+   "9 of 48",
+   "30 of 48"
+  ],
+  "raw": "wgi/GOV_WGI_RQ.EST,.SC",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-wgi-ranks / Rule of Law",
+  "shown": [
+   -0.19,
+   55.5,
+   45.5,
+   "119 of 215",
+   "10 of 48",
+   "7 of 47",
+   "17 of 48",
+   "8 of 48",
+   "34 of 48"
+  ],
+  "derived": [
+   -0.19,
+   55.5,
+   45.5,
+   "119 of 215",
+   "10 of 48",
+   "7 of 47",
+   "17 of 48",
+   "8 of 48",
+   "34 of 48"
+  ],
+  "raw": "wgi/GOV_WGI_RL.EST,.SC",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-wgi-ranks / Control of Corruption",
+  "shown": [
+   0.15,
+   51.1,
+   34.1,
+   "88 of 215",
+   "6 of 48",
+   "8 of 47",
+   "13 of 48",
+   "9 of 48",
+   "28 of 48"
+  ],
+  "derived": [
+   0.15,
+   51.1,
+   34.1,
+   "88 of 215",
+   "6 of 48",
+   "8 of 47",
+   "13 of 48",
+   "9 of 48",
+   "28 of 48"
+  ],
+  "raw": "wgi/GOV_WGI_CC.EST,.SC",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-wgi-radar / all 96 values",
+  "shown": "16 series x 6 axes",
+  "derived": "0 differ",
+  "raw": "wgi/GOV_WGI_*.SC",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-wgi-rule-of-law / Senegal",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wgi/GOV_WGI_RL.SC",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-wgi-rule-of-law / Sub-Saharan Africa, unweighted average",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wgi/GOV_WGI_RL.SC",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-wgi-rule-of-law / best regional rank year",
+  "shown": "2005 (7 of 47)",
+  "derived": [
+   2005,
+   [
+    7,
+    47
+   ]
+  ],
+  "raw": "wgi/GOV_WGI_RL.EST",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-trend note / our ranks equal TI's published ranks",
+  "shown": "0 differences",
+  "derived": "0 differences over 2494 country-years",
+  "raw": "ti_cpi/CPI2025_Results.xlsx (CPI Historical)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-ranks / 2012",
+  "shown": [
+   36,
+   "33 to 39",
+   33,
+   "94 of 176",
+   "16 of 47",
+   9
+  ],
+  "derived": [
+   36,
+   "33 to 39",
+   33,
+   "94 of 176",
+   "16 of 47",
+   9,
+   "TI rank 94",
+   "TI CI 33.0-39.0"
+  ],
+  "raw": "ti_cpi/CPI2025_Results.xlsx (CPI Historical)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-ranks / 2013",
+  "shown": [
+   41,
+   "39 to 43",
+   32,
+   "77 of 177",
+   "11 of 48",
+   9
+  ],
+  "derived": [
+   41,
+   "39 to 43",
+   32,
+   "77 of 177",
+   "11 of 48",
+   9,
+   "TI rank 77",
+   "TI CI 39.0-43.0"
+  ],
+  "raw": "ti_cpi/CPI2025_Results.xlsx (CPI Historical)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-ranks / 2014",
+  "shown": [
+   43,
+   "39 to 47",
+   33,
+   "69 of 175",
+   "10 of 47",
+   8
+  ],
+  "derived": [
+   43,
+   "39 to 47",
+   33,
+   "69 of 175",
+   "10 of 47",
+   8,
+   "TI rank 69",
+   "TI CI 39.0-47.0"
+  ],
+  "raw": "ti_cpi/CPI2025_Results.xlsx (CPI Historical)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-ranks / 2015",
+  "shown": [
+   44,
+   "40 to 48",
+   32,
+   "61 of 168",
+   "8 of 46",
+   8
+  ],
+  "derived": [
+   44,
+   "40 to 48",
+   32,
+   "61 of 168",
+   "8 of 46",
+   8,
+   "TI rank 61",
+   "TI CI 40.0-48.0"
+  ],
+  "raw": "ti_cpi/CPI2025_Results.xlsx (CPI Historical)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-ranks / 2016",
+  "shown": [
+   45,
+   "40 to 49",
+   31,
+   "64 of 176",
+   "7 of 45",
+   8
+  ],
+  "derived": [
+   45,
+   "40 to 49",
+   31,
+   "64 of 176",
+   "7 of 45",
+   8,
+   "TI rank 64",
+   "TI CI 40.0-49.0"
+  ],
+  "raw": "ti_cpi/CPI2025_Results.xlsx (CPI Historical)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-ranks / 2017",
+  "shown": [
+   45,
+   "41 to 49",
+   32,
+   "66 of 180",
+   "8 of 48",
+   9
+  ],
+  "derived": [
+   45,
+   "41 to 49",
+   32,
+   "66 of 180",
+   "8 of 48",
+   9,
+   "TI rank 66",
+   "TI CI 41.0-49.0"
+  ],
+  "raw": "ti_cpi/CPI2025_Results.xlsx (CPI Historical)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-ranks / 2018",
+  "shown": [
+   45,
+   "41 to 49",
+   32,
+   "67 of 180",
+   "8 of 48",
+   9
+  ],
+  "derived": [
+   45,
+   "41 to 49",
+   32,
+   "67 of 180",
+   "8 of 48",
+   9,
+   "TI rank 67",
+   "TI CI 41.0-49.0"
+  ],
+  "raw": "ti_cpi/CPI2025_Results.xlsx (CPI Historical)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-ranks / 2019",
+  "shown": [
+   45,
+   "42 to 48",
+   32,
+   "66 of 180",
+   "8 of 48",
+   9
+  ],
+  "derived": [
+   45,
+   "42 to 48",
+   32,
+   "66 of 180",
+   "8 of 48",
+   9,
+   "TI rank 66",
+   "TI CI 41.61644-48.38356"
+  ],
+  "raw": "ti_cpi/CPI2025_Results.xlsx (CPI Historical)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-ranks / 2020",
+  "shown": [
+   45,
+   "43 to 47",
+   32,
+   "67 of 180",
+   "8 of 48",
+   9
+  ],
+  "derived": [
+   45,
+   "43 to 47",
+   32,
+   "67 of 180",
+   "8 of 48",
+   9,
+   "TI rank 67",
+   "TI CI 42.82047-47.17953"
+  ],
+  "raw": "ti_cpi/CPI2025_Results.xlsx (CPI Historical)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-ranks / 2021",
+  "shown": [
+   43,
+   "41 to 45",
+   33,
+   "73 of 180",
+   "9 of 48",
+   9
+  ],
+  "derived": [
+   43,
+   "41 to 45",
+   33,
+   "73 of 180",
+   "9 of 48",
+   9,
+   "TI rank 73",
+   "TI CI 40.77586-45.22414"
+  ],
+  "raw": "ti_cpi/CPI2025_Results.xlsx (CPI Historical)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-ranks / 2022",
+  "shown": [
+   43,
+   "41 to 45",
+   32,
+   "72 of 180",
+   "8 of 48",
+   9
+  ],
+  "derived": [
+   43,
+   "41 to 45",
+   32,
+   "72 of 180",
+   "8 of 48",
+   9,
+   "TI rank 72",
+   "TI CI 40.71161-45.28839"
+  ],
+  "raw": "ti_cpi/CPI2025_Results.xlsx (CPI Historical)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-ranks / 2023",
+  "shown": [
+   43,
+   "41 to 45",
+   33,
+   "70 of 180",
+   "8 of 48",
+   9
+  ],
+  "derived": [
+   43,
+   "41 to 45",
+   33,
+   "70 of 180",
+   "8 of 48",
+   9,
+   "TI rank 70",
+   "TI CI 40.79152-45.20848"
+  ],
+  "raw": "ti_cpi/CPI2025_Results.xlsx (CPI Historical)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-ranks / 2024",
+  "shown": [
+   45,
+   "43 to 47",
+   33,
+   "69 of 180",
+   "7 of 48",
+   9
+  ],
+  "derived": [
+   45,
+   "43 to 47",
+   33,
+   "69 of 180",
+   "7 of 48",
+   9,
+   "TI rank 69",
+   "TI CI 42.68452-47.31548"
+  ],
+  "raw": "ti_cpi/CPI2025_Results.xlsx (CPI Historical)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-ranks / 2025",
+  "shown": [
+   46,
+   "44 to 48",
+   32,
+   "65 of 182",
+   "6 of 48",
+   9
+  ],
+  "derived": [
+   46,
+   "44 to 48",
+   32,
+   "65 of 182",
+   "6 of 48",
+   9,
+   "TI rank 65",
+   "TI CI 44.07494-47.92506"
+  ],
+  "raw": "ti_cpi/CPI2025_Results.xlsx (CPI Historical)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-trend / Sub-Saharan Africa, unweighted average",
+  "shown": "all 14 points",
+  "derived": "equal after rounding",
+  "raw": "ti_cpi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-trend / Senegal",
+  "shown": "all 14 points",
+  "derived": "equal after rounding",
+  "raw": "ti_cpi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-trend note / N range",
+  "shown": "168 to 182",
+  "derived": "168 to 182",
+  "raw": "ti_cpi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-trend note / 2025 90% CI",
+  "shown": "44.1 to 47.9",
+  "derived": "44.07 to 47.93",
+  "raw": "ti_cpi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-cpi-trend takeaway / 36 (2012) to 46 (2025), SSA 32, 65 of 182, 6 of 48",
+  "shown": "36, 46, 32, 65/182, 6/48",
+  "derived": "36.0, 46.0, 32.10, (65, 182), (6, 48)",
+  "raw": "ti_cpi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2.md CPI peers 2025 / CIV",
+  "shown": "43 (10 of 48)",
+  "derived": "43 (10 of 48)",
+  "raw": "ti_cpi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2.md CPI peers 2025 / GHA",
+  "shown": "43 (10 of 48)",
+  "derived": "43 (10 of 48)",
+  "raw": "ti_cpi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2.md CPI peers 2025 / MLI",
+  "shown": "28 (27 of 48)",
+  "derived": "28 (27 of 48)",
+  "raw": "ti_cpi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2.md CPI / 44 by 2015, between 43 and 46 since",
+  "shown": "44; 43-46",
+  "derived": "44.0; 43.0-46.0",
+  "raw": "ti_cpi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-ranks / Overall LPI",
+  "shown": [
+   2.25,
+   2.45,
+   "141 of 160",
+   "28 of 39",
+   "2 of 39",
+   "13 of 39",
+   "10 of 39"
+  ],
+  "derived": [
+   2.25,
+   2.45,
+   "141 of 160",
+   "28 of 39",
+   "2 of 39",
+   "13 of 39",
+   "10 of 39",
+   "official 141.0"
+  ],
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json, .RK csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-ranks / Customs",
+  "shown": [
+   2.17,
+   2.27,
+   "130 of 160",
+   "23 of 39",
+   "2 of 39",
+   "11 of 39",
+   "24 of 39"
+  ],
+  "derived": [
+   2.17,
+   2.27,
+   "130 of 160",
+   "23 of 39",
+   "2 of 39",
+   "11 of 39",
+   "24 of 39",
+   "official 130.0"
+  ],
+  "raw": "lpi/LP.LPI.CUST.XQ_source66.json, .RK csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-ranks / Infrastructure",
+  "shown": [
+   2.22,
+   2.2,
+   "118 of 160",
+   "18 of 39",
+   "2 of 39",
+   "9 of 39",
+   "14 of 39"
+  ],
+  "derived": [
+   2.22,
+   2.2,
+   "118 of 160",
+   "18 of 39",
+   "2 of 39",
+   "9 of 39",
+   "14 of 39",
+   "official 118.0"
+  ],
+  "raw": "lpi/LP.LPI.INFR.XQ_source66.json, .RK csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-ranks / International shipments",
+  "shown": [
+   2.36,
+   2.52,
+   "128 of 160",
+   "25 of 39",
+   "3 of 39",
+   "18 of 39",
+   "12 of 39"
+  ],
+  "derived": [
+   2.36,
+   2.52,
+   "128 of 160",
+   "25 of 39",
+   "3 of 39",
+   "18 of 39",
+   "12 of 39",
+   "official 128.0"
+  ],
+  "raw": "lpi/LP.LPI.ITRN.XQ_source66.json, .RK csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-ranks / Logistics competence",
+  "shown": [
+   2.11,
+   2.39,
+   "149 of 160",
+   "32 of 39",
+   "1 of 39",
+   "10 of 39",
+   "17 of 39"
+  ],
+  "derived": [
+   2.11,
+   2.39,
+   "149 of 160",
+   "32 of 39",
+   "1 of 39",
+   "10 of 39",
+   "17 of 39",
+   "official 149.0"
+  ],
+  "raw": "lpi/LP.LPI.LOGS.XQ_source66.json, .RK csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-ranks / Tracking and tracing",
+  "shown": [
+   2.11,
+   2.5,
+   "150 of 160",
+   "33 of 39",
+   "2 of 39",
+   "16 of 39",
+   "3 of 39"
+  ],
+  "derived": [
+   2.11,
+   2.5,
+   "150 of 160",
+   "33 of 39",
+   "2 of 39",
+   "16 of 39",
+   "3 of 39",
+   "official 150.0"
+  ],
+  "raw": "lpi/LP.LPI.TRAC.XQ_source66.json, .RK csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-ranks / Timeliness",
+  "shown": [
+   2.52,
+   2.77,
+   "145 of 160",
+   "31 of 39",
+   "5 of 39",
+   "16 of 39",
+   "18 of 39"
+  ],
+  "derived": [
+   2.52,
+   2.77,
+   "145 of 160",
+   "31 of 39",
+   "5 of 39",
+   "16 of 39",
+   "18 of 39",
+   "official 145.0"
+  ],
+  "raw": "lpi/LP.LPI.TIME.XQ_source66.json, .RK csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-ranks / components below SSA average",
+  "shown": "5 of 6",
+  "derived": 5,
+  "raw": "lpi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-components note / rank range",
+  "shown": "115 to 159",
+  "derived": "115.0 to 159.0",
+  "raw": "lpi/LP.LPI.OVRL.RK.LB,UB",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-components / all bars",
+  "shown": "105 bars",
+  "derived": "0 differ",
+  "raw": "lpi/*_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-components takeaway / tracking 150 of 160, competence 149 of 160",
+  "shown": "150/160, 149/160",
+  "derived": "(150, 160) , (149, 160)",
+  "raw": "lpi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend / Senegal",
+  "shown": "all 6 points",
+  "derived": "equal after rounding",
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend / C\u00f4te d'Ivoire",
+  "shown": "all 6 points",
+  "derived": "equal after rounding",
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend / Ghana",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend / Mali",
+  "shown": "all 6 points",
+  "derived": "equal after rounding",
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend / Benin",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend / Burkina Faso",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend / Guinea-Bissau",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend / Niger",
+  "shown": "all 6 points",
+  "derived": "equal after rounding",
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend / Togo",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend / The Gambia",
+  "shown": "all 6 points",
+  "derived": "equal after rounding",
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend / Guinea",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend / Liberia",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend / Nigeria",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend / Sierra Leone",
+  "shown": "all 5 points",
+  "derived": "equal after rounding",
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend / Sub-Saharan Africa, unweighted average",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend note / ranks by edition",
+  "shown": [
+   [
+    2007,
+    101,
+    150,
+    16,
+    39
+   ],
+   [
+    2010,
+    58,
+    155,
+    2,
+    36
+   ],
+   [
+    2012,
+    110,
+    155,
+    17,
+    38
+   ],
+   [
+    2014,
+    101,
+    160,
+    11,
+    42
+   ],
+   [
+    2016,
+    132,
+    160,
+    26,
+    40
+   ],
+   [
+    2018,
+    141,
+    160,
+    28,
+    39
+   ]
+  ],
+  "derived": [
+   [
+    2007,
+    101,
+    150,
+    16,
+    39
+   ],
+   [
+    2010,
+    58,
+    155,
+    2,
+    36
+   ],
+   [
+    2012,
+    110,
+    155,
+    17,
+    38
+   ],
+   [
+    2014,
+    101,
+    160,
+    11,
+    42
+   ],
+   [
+    2016,
+    132,
+    160,
+    26,
+    40
+   ],
+   [
+    2018,
+    141,
+    160,
+    28,
+    39
+   ]
+  ],
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend note / LPI 2023 coverage",
+  "shown": "139 economies, 26 SSA",
+  "derived": "139, 26",
+  "raw": "lpi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-lpi-trend takeaway / peak 2.86 in 2010, 2.25 in 2018 lowest of 6",
+  "shown": "2.86 (2010), 2.25 (2018)",
+  "derived": {
+   "2007": 2.366,
+   "2010": 2.863,
+   "2012": 2.492,
+   "2014": 2.622,
+   "2016": 2.328,
+   "2018": 2.252
+  },
+  "raw": "lpi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-index-ranks / place labels",
+  "shown": "as shown",
+  "derived": "all consistent",
+  "raw": "computed from the table",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-index-ranks / WGI Voice and Accountability (2025)",
+  "shown": [
+   "60.7 of 100",
+   "95 of 208",
+   "9 of 48"
+  ],
+  "derived": [
+   "60.7 of 100",
+   "95 of 208",
+   "9 of 48"
+  ],
+  "raw": "re-derived from raw (wgi, ti_cpi, lpi source66, wdi IC.BRE, doing_business)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-index-ranks / WGI Political Stability (2025)",
+  "shown": [
+   "62.7 of 100",
+   "137 of 215",
+   "16 of 48"
+  ],
+  "derived": [
+   "62.7 of 100",
+   "137 of 215",
+   "16 of 48"
+  ],
+  "raw": "re-derived from raw (wgi, ti_cpi, lpi source66, wdi IC.BRE, doing_business)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-index-ranks / WGI Government Effectiveness (2025)",
+  "shown": [
+   "57.5 of 100",
+   "89 of 213",
+   "6 of 48"
+  ],
+  "derived": [
+   "57.5 of 100",
+   "89 of 213",
+   "6 of 48"
+  ],
+  "raw": "re-derived from raw (wgi, ti_cpi, lpi source66, wdi IC.BRE, doing_business)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-index-ranks / WGI Regulatory Quality (2025)",
+  "shown": [
+   "51.0 of 100",
+   "124 of 213",
+   "10 of 48"
+  ],
+  "derived": [
+   "51.0 of 100",
+   "124 of 213",
+   "10 of 48"
+  ],
+  "raw": "re-derived from raw (wgi, ti_cpi, lpi source66, wdi IC.BRE, doing_business)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-index-ranks / WGI Rule of Law (2025)",
+  "shown": [
+   "55.5 of 100",
+   "119 of 215",
+   "10 of 48"
+  ],
+  "derived": [
+   "55.5 of 100",
+   "119 of 215",
+   "10 of 48"
+  ],
+  "raw": "re-derived from raw (wgi, ti_cpi, lpi source66, wdi IC.BRE, doing_business)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-index-ranks / WGI Control of Corruption (2025)",
+  "shown": [
+   "51.1 of 100",
+   "88 of 215",
+   "6 of 48"
+  ],
+  "derived": [
+   "51.1 of 100",
+   "88 of 215",
+   "6 of 48"
+  ],
+  "raw": "re-derived from raw (wgi, ti_cpi, lpi source66, wdi IC.BRE, doing_business)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-index-ranks / Corruption Perceptions Index (2025)",
+  "shown": [
+   "46 of 100",
+   "65 of 182",
+   "6 of 48"
+  ],
+  "derived": [
+   "46 of 100",
+   "65 of 182",
+   "6 of 48"
+  ],
+  "raw": "re-derived from raw (wgi, ti_cpi, lpi source66, wdi IC.BRE, doing_business)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-index-ranks / Logistics Performance Index (not in the 2023 edition) (2018)",
+  "shown": [
+   "2.25 of 5",
+   "141 of 160",
+   "28 of 39"
+  ],
+  "derived": [
+   "2.25 of 5",
+   "141 of 160",
+   "28 of 39"
+  ],
+  "raw": "re-derived from raw (wgi, ti_cpi, lpi source66, wdi IC.BRE, doing_business)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-index-ranks / B-READY Regulatory Framework (pillar) (2025)",
+  "shown": [
+   "67.4 of 100",
+   "48 of 100",
+   "5 of 27"
+  ],
+  "derived": [
+   "67.4 of 100",
+   "48 of 100",
+   "5 of 27"
+  ],
+  "raw": "re-derived from raw (wgi, ti_cpi, lpi source66, wdi IC.BRE, doing_business)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-index-ranks / B-READY Public Services (pillar) (2025)",
+  "shown": [
+   "44.0 of 100",
+   "70 of 100",
+   "10 of 27"
+  ],
+  "derived": [
+   "44.0 of 100",
+   "70 of 100",
+   "10 of 27"
+  ],
+  "raw": "re-derived from raw (wgi, ti_cpi, lpi source66, wdi IC.BRE, doing_business)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-index-ranks / B-READY Operational Efficiency (pillar) (2025)",
+  "shown": [
+   "56.7 of 100",
+   "61 of 100",
+   "7 of 27"
+  ],
+  "derived": [
+   "56.7 of 100",
+   "61 of 100",
+   "7 of 27"
+  ],
+  "raw": "re-derived from raw (wgi, ti_cpi, lpi source66, wdi IC.BRE, doing_business)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-index-ranks / B-READY International Trade (topic) (2025)",
+  "shown": [
+   "55.3 of 100",
+   "59 of 100",
+   "7 of 27"
+  ],
+  "derived": [
+   "55.3 of 100",
+   "59 of 100",
+   "7 of 27"
+  ],
+  "raw": "re-derived from raw (wgi, ti_cpi, lpi source66, wdi IC.BRE, doing_business)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-index-ranks / Doing Business 2020, ease of doing business (discontinued) (2019)",
+  "shown": [
+   "59.3 of 100",
+   "123 of 190",
+   "16 of 48"
+  ],
+  "derived": [
+   "59.3 of 100",
+   "123 of 190",
+   "16 of 48"
+  ],
+  "raw": "re-derived from raw (wgi, ti_cpi, lpi source66, wdi IC.BRE, doing_business)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-index-ranks / Doing Business 2020, trading across borders (discontinued) (2019)",
+  "shown": [
+   "60.9 of 100",
+   "142 of 190",
+   "22 of 48"
+  ],
+  "derived": [
+   "60.9 of 100",
+   "142 of 190",
+   "22 of 48"
+  ],
+  "raw": "re-derived from raw (wgi, ti_cpi, lpi source66, wdi IC.BRE, doing_business)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-index-ranks / top quarter regional count",
+  "shown": "7 of 12",
+  "derived": 7,
+  "raw": "table",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2.md / worldwide middle two quarters count; LPI bottom quarter",
+  "shown": "11 of 12; bottom",
+  "derived": "11; in the bottom quarter",
+  "raw": "table",
+  "status": "match",
+  "note": ""
+ }
+]

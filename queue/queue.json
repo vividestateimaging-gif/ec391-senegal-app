@@ -738,9 +738,9 @@
    "not_before": "2026-12-08",
    "workflow_ref": "WORKFLOW.md T6.3",
    "done_when": "All inbox feedback applied, checkers re-run clean",
-   "status": "todo",
-   "attempts": 0,
-   "notes": "Dec 9 09:05: every dependency is now done. Runs next round on its own (checkers never share a round with builders). Group review is 3pm ET today, Packet 3 was due 12pm ET. Dec 8 17:48: the HOLD is now a dependency. T6.3 waits for F-20261208-1, F-20261208-2 and DEPLOY-1208 (Cayden's s7 restore, 'run this before T6.3'). DEC 8 2:17pm (Cayden, inbox/processed/group-review.md): Wed Dec 9 3pm ET is a group review, not the submission. Final-candidate site, redeploy and Packet 3 by Wed 12pm ET. No freeze or bundle until Cayden marks P3-SEND done. Deadline stays Fri Dec 11, 11:59pm ET. Cayden uploads himself. DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. This is the ONLY full recheck. Run it Tue night once every fix and the clearance cleanup are done. Fix only blockers and wrong numbers or claims it finds. Log anything cosmetic in NEEDS-YOU instead of starting a new fix round. DEC 7 SCHEDULE (Cayden): Final full recheck runs Tue Dec 8 after the clearance cleanup. NOV 29 SCHEDULE MOVED EARLIER (Cayden): run on Thu Dec 3, after the Gate 3 fix tasks from inbox/gate3-notes.md are done, after the Packet 2 reply window closes (Wed Dec 2, 11:59pm) and after Ramondo's office hours on Tue Dec 1 (her answers go in inbox/ramondo-reply.md). Also take in any group replies in inbox/group-packet2.md. "
+   "status": "done",
+   "attempts": 3,
+   "notes": "Dec 10 ~01:00 (round started Dec 9 23:41): done. Checkers finished against app/dist (= live bundle index-BrkG8s56.js). T5.1 (reviews/verify-report.md): 1,088 checks, 1,079 match, 1 mismatch (s4-rca-shift-hs4 '8 rose / 13 fell', 10 and 16 by the stated thresholds), 0 untraceable, 1 not re-derived (HDI online check needs a browser), 7 flags, citations 661 of 664 exact (3 template URLs). T5.2 (reviews/claims-report.md): 94 claims, 90 supported, 0 wrong, 0 unsupported, 0 unlabeled exceptions, 0 pending wording, 4 caveats. T5.3 (reviews/grade-report.md, 12:38 run): 92/100 on the visible 80%. Per Cayden's note below (only full recheck, fix only wrong numbers or claims, cosmetic to NEEDS-YOU) the wrong number goes to F-20261210-1 and the G3.4 footnote miss to F-20261210-2, then DEPLOY-1210, all ahead of P3-BUILD. Flags and caveats are in NEEDS-YOU. Guard: no checker change outside reviews/. Dec 9 23:41 round: part T5.3 (grader) finished in the 12:38 run (92/100, reviews/grade-report.md). Relaunched only number-verifier and claim-checker (attempt 3) to resume from reviews/wave6/T6.3-T5.1.md and -T5.2.md. resume from progress file. Dec 9 12:38 round: relaunched the same three checkers (attempt 2) to resume from reviews/wave6/T6.3-T5.1.md, -T5.2.md, -T5.3.md. resume from progress file. Dec 9 12:12 round: launched number-verifier (opus), claim-checker (fable) and ramondo-grader (fable) in parallel, against app/dist (= live bundle index-BrkG8s56.js). Progress files reviews/wave6/T6.3-T5.1.md, -T5.2.md, -T5.3.md. Dec 9 09:05: every dependency is now done. Runs next round on its own (checkers never share a round with builders). Group review is 3pm ET today, Packet 3 was due 12pm ET. Dec 8 17:48: the HOLD is now a dependency. T6.3 waits for F-20261208-1, F-20261208-2 and DEPLOY-1208 (Cayden's s7 restore, 'run this before T6.3'). DEC 8 2:17pm (Cayden, inbox/processed/group-review.md): Wed Dec 9 3pm ET is a group review, not the submission. Final-candidate site, redeploy and Packet 3 by Wed 12pm ET. No freeze or bundle until Cayden marks P3-SEND done. Deadline stays Fri Dec 11, 11:59pm ET. Cayden uploads himself. DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. This is the ONLY full recheck. Run it Tue night once every fix and the clearance cleanup are done. Fix only blockers and wrong numbers or claims it finds. Log anything cosmetic in NEEDS-YOU instead of starting a new fix round. DEC 7 SCHEDULE (Cayden): Final full recheck runs Tue Dec 8 after the clearance cleanup. NOV 29 SCHEDULE MOVED EARLIER (Cayden): run on Thu Dec 3, after the Gate 3 fix tasks from inbox/gate3-notes.md are done, after the Packet 2 reply window closes (Wed Dec 2, 11:59pm) and after Ramondo's office hours on Tue Dec 1 (her answers go in inbox/ramondo-reply.md). Also take in any group replies in inbox/group-packet2.md. "
   },
   {
    "id": "T6.4",
@@ -760,6 +760,54 @@
    "notes": "DEC 7 SCHEDULE (Cayden): Skipped: none of Ramondo's messages through Dec 7 announce presentations. Reopen only if Cayden says presentations are on. "
   },
   {
+   "id": "F-20261210-1",
+   "title": "s4: fix the '8 rose by a quarter, 13 fell by a fifth' counts on s4-rca-shift-hs4 (T6.3 number mismatch)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "section-analyst",
+   "model": "fable",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "reviews/verify-report.md (T6.3 part T5.1, mismatch on s4-rca-shift-hs4) and reviews/ai-checks/T6.3-T5.1.md",
+   "done_when": "The s4-rca-shift-hs4 takeaway and the matching sentence in content/s4.md (about line 43) and analysis/s4/takeaways.md are true as written: the counts are computed in analysis/s4 code from the thresholds the sentence states (the number verifier gets 10 rose by a quarter or more and 16 fell by a fifth or more of the 29), not taken from the Rising and Falling labels. If the sentence is meant to count labels instead, it says so in plain words. Same sentence everywhere it appears. analysis/s4/run_all.py byte-identical twice, s4 checks pass, validator passes, check_content and check_cited_numbers clean for s4",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Dec 10 by the orchestrator from the T6.3 recheck (the only wrong number it found). Write only in the files of this section (analysis/<section>/, charts/<section>-*.json, content/<section>.md, analysis/<section>/takeaways.md) and reviews/fix/. Plain words, no em dashes or semicolons, no internal ids in site text (DF10). Keep a progress file at reviews/fix/<task id>.md. If it already exists, resume from it. Log any AI mistake found as a candidate in reviews/ai-checks/<task id>.md."
+  },
+  {
+   "id": "F-20261210-2",
+   "title": "s9: add the own-GDP footnote to s9-what-to-watch (G3.4, T6.3 flag)",
+   "wave": "fix",
+   "kind": "agent",
+   "agent": "case-study-lead",
+   "model": "fable",
+   "depends_on": [],
+   "not_before": null,
+   "workflow_ref": "reviews/verify-report.md (T6.3 part T5.1 flags) and DECISIONS.md G3.4 and D2",
+   "done_when": "s9-what-to-watch's note says, in the same plain words the other section 9 charts use, that its IMF and World Bank '% of GDP' figures use each source's own GDP (G3.4, footnoted on every s9 chart). No number changes. Every other s9 chart that repeats a '% of GDP' figure already has the footnote (check them all and add it where missing). analysis/s9/run_all.py byte-identical twice, s9 checks pass, validator passes, check_content and check_cited_numbers clean for s9",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Dec 10 by the orchestrator from the T6.3 recheck. Leave the 'debt near 128%' year/unit flag alone unless the fix is one or two words in the same chart (it is logged for Cayden). Write only in the files of this section (analysis/<section>/, charts/<section>-*.json, content/<section>.md, analysis/<section>/takeaways.md) and reviews/fix/. Plain words, no em dashes or semicolons, no internal ids in site text (DF10). Keep a progress file at reviews/fix/<task id>.md. If it already exists, resume from it. Log any AI mistake found as a candidate in reviews/ai-checks/<task id>.md."
+  },
+  {
+   "id": "DEPLOY-1210",
+   "title": "Redeploy the live site after the T6.3 fixes",
+   "wave": "6",
+   "kind": "main",
+   "agent": "main",
+   "model": "opus",
+   "depends_on": [
+    "F-20261210-1",
+    "F-20261210-2"
+   ],
+   "not_before": null,
+   "workflow_ref": "queue/ORCHESTRATOR.md Step 4.4 (the deploy)",
+   "done_when": "cd app && npm run build passes, vercel deploy --prod --yes succeeded from the repo root, https://ec391-senegal-app.vercel.app answers, the live bundle matches the local build, and the live s4 and s9 data carry the two fixes",
+   "status": "todo",
+   "attempts": 0,
+   "notes": "Added Dec 10 by the orchestrator. If the Vercel CLI asks for a login, set needs_human and tell Cayden."
+  },
+  {
    "id": "P3-BUILD",
    "title": "Build Packet 3 (final sign-off)",
    "wave": "6",
@@ -767,14 +815,17 @@
    "agent": "packet-builder",
    "model": "opus",
    "depends_on": [
-    "T6.3"
+    "T6.3",
+    "F-20261210-1",
+    "F-20261210-2",
+    "DEPLOY-1210"
    ],
    "not_before": "2026-12-08",
    "workflow_ref": "WORKFLOW.md Phase 6 P3",
    "done_when": "approvals/Packet-3 message + PDF, reply-by Mon Dec 7",
    "status": "todo",
    "attempts": 0,
-   "notes": "DEC 8 2:17pm (Cayden, inbox/processed/group-review.md): Wed Dec 9 3pm ET is a group review, not the submission. Final-candidate site, redeploy and Packet 3 by Wed 12pm ET. No freeze or bundle until Cayden marks P3-SEND done. Deadline stays Fri Dec 11, 11:59pm ET. Cayden uploads himself. DEC 8 UPDATE: Packet 3 is the material for the group review Wed Dec 9 around 3pm ET. DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. Build Packet 3 right after T6.3, Tue night. Cayden sends it Wed morning with replies by Wed 12pm ET, no reply counts as approval. DEC 7: start from the P3-DRAFT packet if it exists and update it to the post-T6.3 state. DEC 7 SCHEDULE (Cayden): Build Packet 3 Tue Dec 8 after T6.3. Cayden sends it Wed Dec 9, replies by Thu Dec 10, 12pm ET, no reply counts as approval. Submit Thu Dec 10 (hard deadline Fri Dec 11, 11:59pm). NOV 29 SCHEDULE MOVED EARLIER (Cayden): Packet 3 goes out Thu Dec 3, reply by Fri Dec 4 11:59pm, no reply counts as approval. Submission target is now Sat Dec 5 (fallback Tue Dec 8, hard deadline Fri Dec 11 11:59pm). "
+   "notes": "Dec 10: now also waits for F-20261210-1, F-20261210-2 and DEPLOY-1210 (T6.3 fixes). Packet 3 should say what T6.3 found and what changed. DEC 8 2:17pm (Cayden, inbox/processed/group-review.md): Wed Dec 9 3pm ET is a group review, not the submission. Final-candidate site, redeploy and Packet 3 by Wed 12pm ET. No freeze or bundle until Cayden marks P3-SEND done. Deadline stays Fri Dec 11, 11:59pm ET. Cayden uploads himself. DEC 8 UPDATE: Packet 3 is the material for the group review Wed Dec 9 around 3pm ET. DEC 8 DEADLINE CHANGE (Cayden): submit by Wed Dec 9, 3pm ET. Build Packet 3 right after T6.3, Tue night. Cayden sends it Wed morning with replies by Wed 12pm ET, no reply counts as approval. DEC 7: start from the P3-DRAFT packet if it exists and update it to the post-T6.3 state. DEC 7 SCHEDULE (Cayden): Build Packet 3 Tue Dec 8 after T6.3. Cayden sends it Wed Dec 9, replies by Thu Dec 10, 12pm ET, no reply counts as approval. Submit Thu Dec 10 (hard deadline Fri Dec 11, 11:59pm). NOV 29 SCHEDULE MOVED EARLIER (Cayden): Packet 3 goes out Thu Dec 3, reply by Fri Dec 4 11:59pm, no reply counts as approval. Submission target is now Sat Dec 5 (fallback Tue Dec 8, hard deadline Fri Dec 11 11:59pm). "
   },
   {
    "id": "P3-SEND",

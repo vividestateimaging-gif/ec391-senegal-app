@@ -1,0 +1,689 @@
+[
+ {
+  "where": "s3-export-structure / Agriculture and food",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-export-structure / Fish",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-export-structure / Fuels and mining",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-export-structure / Chemicals",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-export-structure / Manufacturing",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-export-structure / Other",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-import-structure / Agriculture and food",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-import-structure / Fish",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-import-structure / Fuels and mining",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-import-structure / Chemicals",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-import-structure / Manufacturing",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-import-structure / Other",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-export-structure takeaway / F&M 13.0 to 53.6; fuels 8.2 to 31.0; chemicals 21.4 to 9.4; fish 25.8 to 6.2; total 2024 6.8 bn",
+  "shown": "13.0, 53.6, 8.2, 31.0, 21.4, 9.4, 25.8, 6.2, 6.8",
+  "derived": "12.95, 53.59, 8.15, 31.04, 21.36, 9.37, 25.77, 6.18, 6.828",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-import-structure takeaway / M+C 52.4 (2024), 53.1 (2003); agri 19.1; F&M 27.7; total 14.2 bn",
+  "shown": "52.4, 53.1, 19.1, 27.7, 14.2",
+  "derived": "52.42, 53.09, 19.11, 27.73, 14.166",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-composition-shift-table / 14 rows x 4 values",
+  "shown": "56 values",
+  "derived": "all equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-composition-shift-table takeaway / C+M 41.1 to 22.3",
+  "shown": "41.1, 22.3",
+  "derived": "41.14, 22.28",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-commodity-shift / Senegal",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_world_hs2.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-commodity-shift / Cote d'Ivoire",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_world_hs2.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-commodity-shift / Ghana",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_world_hs2.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-commodity-shift / Mali",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_world_hs2.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-commodity-shift takeaway+note / SEN 40.6-20.4, CIV 26.1-18.7, GHA 14.9-6.1, MLI 95.3-19.3; MLI 2003 HS52 84.1% of 0.20 bn, HS71 0.7% (2003) vs 55.8% (2024)",
+  "shown": "40.6, 20.4, 26.1, 18.7, 14.9, 6.1, 95.3, 19.3, 84.1, 0.20, 0.7, 55.8",
+  "derived": "40.64, 20.42, 26.06, 18.70, 14.86, 6.07, 95.33, 19.32, 84.08, 0.199, 0.71, 55.80",
+  "raw": "BACI clean trade_world_hs2.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-top-exports / top 10 HS4 2024 (codes, order, values, shares 2003/2013/2024, groups)",
+  "shown": "['2710', '2709', '7108', '2809', '1202', '0303', '2523', '2510', '2614', '2104']",
+  "derived": "same top 10 in same order",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-top-exports takeaway+note / top-10 sum 2024; largest heading in 2003 and 2013",
+  "shown": "exports 67.0; 2809 11.0 (2003), 7108 15.2 (2013)",
+  "derived": "67.04; 2809 11.01 (2003); 7108 15.20 (2013)",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-top-imports / top 10 HS4 2024 (codes, order, values, shares 2003/2013/2024, groups)",
+  "shown": "['2710', '2709', '1006', '8703', '1001', '3004', '8905', '1901', '1701', '8704']",
+  "derived": "same top 10 in same order",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-top-imports takeaway+note / top-10 sum 2024; largest heading in 2003 and 2013",
+  "shown": "imports 40.3; 2709 10.3 (2003)",
+  "derived": "40.32; 2709 10.26 (2003); 2710 14.79 (2013)",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-export-partners / top 10 partners 2024 (BACI 2024, BACI 2013, Comtrade 2024 shares)",
+  "shown": [
+   "Mali",
+   "China",
+   "India",
+   "Switzerland",
+   "Spain",
+   "USA",
+   "Gambia",
+   "Australia",
+   "Guinea",
+   "C\u00f4te d'Ivoire"
+  ],
+  "derived": "same order ['MLI', 'CHN', 'IND', 'CHE', 'ESP', 'USA', 'GMB', 'AUS', 'GIN', 'CIV'], all equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet) + comtrade/T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-export-partners takeaway / top-10 sum",
+  "shown": "73.3",
+  "derived": "73.26",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-export-partners note / bunkers 5.7% of Senegal's own 2024 exports",
+  "shown": "5.7",
+  "derived": "5.655",
+  "raw": "comtrade/T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_X.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-export-partners + s3-partner-shares notes / one-group partners (2024)",
+  "shown": {
+   "MLI 27": 61,
+   "CHN 27": 57,
+   "IND 28+29": 67,
+   "CHE 71": 93,
+   "AUS 71": 98,
+   "CIV 03": 64
+  },
+  "derived": {
+   "MLI 27": 60.52,
+   "CHN 27": 56.77,
+   "IND 28+29": 67.22,
+   "CHE 71": 92.52,
+   "AUS 71": 98.27,
+   "CIV 03": 64.23
+  },
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-import-partners / top 10 partners 2024 (BACI 2024, BACI 2013, Comtrade 2024 shares)",
+  "shown": [
+   "China",
+   "France",
+   "Russian Federation",
+   "India",
+   "Belgium",
+   "United Arab Emirates",
+   "Nigeria",
+   "Spain",
+   "T\u00fcrkiye",
+   "Nicaragua"
+  ],
+  "derived": "same order ['CHN', 'FRA', 'RUS', 'IND', 'BEL', 'ARE', 'NGA', 'ESP', 'TUR', 'NIC'], all equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet) + comtrade/T1.2_comtrade_preview_SEN_2024_TOTAL_by_partner_M.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-import-partners takeaway / top-10 sum",
+  "shown": "59.9",
+  "derived": "59.91",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-import-partners note / one-group sources and China's mix (2024)",
+  "shown": {
+   "RUS 27": 86,
+   "BEL 27": 69,
+   "ARE 27": 65,
+   "NGA 27": 94,
+   "NIC 27": 98,
+   "CHN 84+85": 23,
+   "CHN 50-63": 14
+  },
+  "derived": {
+   "RUS 27": 85.76,
+   "BEL 27": 68.75,
+   "ARE 27": 64.78,
+   "NGA 27": 94.07,
+   "NIC 27": 98.01,
+   "CHN 84+85": 22.6,
+   "CHN 50-63": 14.5
+  },
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-import-partners takeaway / China 17.7 vs 11.8 (2.51 vs 1.35 bn), 1.16 of 2.78 bn gap = 42%",
+  "shown": "2.51, 1.35, 1.16, 2.78, 42",
+  "derived": "2.510, 1.345, 1.165, 2.777, 41.94",
+  "raw": "BACI clean (trade_sen_hs6.parquet) + comtrade 2024 M",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-shares / Mali",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-shares / China",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-shares / India",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-shares / Switzerland",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-shares / Spain",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-shares / USA",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-shares takeaway / Mali top in 20 of 22 years; CHN 1.5->15.0; MLI 10.3->19.2; IND 12.9->9.9",
+  "shown": "20, 1.5, 15.0, 10.3, 19.2, 12.9, 9.9",
+  "derived": "20, 1.51, 15.05, 10.27, 19.19, 12.86, 9.86",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-shares takeaway / biggest rises CHN and MLI, biggest fall IND (among the six)",
+  "shown": "CHN, MLI up most; IND falls most",
+  "derived": {
+   "MLI": 8.93,
+   "CHN": 13.54,
+   "IND": -3.0,
+   "CHE": 7.98,
+   "ESP": -0.84,
+   "USA": 3.19
+  },
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-export-destinations-blocs / WAEMU (customs and monetary union)",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet) + regions.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-export-destinations-blocs / Other ECOWAS members (membership as of the data years)",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet) + regions.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-export-destinations-blocs / Other Sub-Saharan Africa",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet) + regions.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-export-destinations-blocs / Rest of the world",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_sen_hs6.parquet) + regions.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-export-destinations-blocs takeaway / 2024 WAEMU 25.9, ECOWAS 33.3, 2003 ECOWAS 33.7, imports from ECOWAS 5.5",
+  "shown": "25.9, 33.3, 33.7, 5.5",
+  "derived": "25.93, 33.33, 33.70, 5.50",
+  "raw": "BACI clean (trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-hhi-exports / Senegal",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_bilateral_totals.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-hhi-exports / Cote d'Ivoire",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_bilateral_totals.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-hhi-exports / Ghana",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_bilateral_totals.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-hhi-exports / Mali",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_bilateral_totals.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-hhi-exports / 2023 rank and N (1 = lowest HHI)",
+  "shown": "2024: 62/208, 8/48; 2023: 78/208, 13/48",
+  "derived": {
+   "global": 78,
+   "global_n": 208,
+   "regional": 13,
+   "regional_n": 48
+  },
+  "raw": "BACI clean trade_bilateral_totals.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-hhi-exports / 2024 rank and N (1 = lowest HHI)",
+  "shown": "2024: 62/208, 8/48; 2023: 78/208, 13/48",
+  "derived": {
+   "global": 62,
+   "global_n": 208,
+   "regional": 8,
+   "regional_n": 48
+  },
+  "raw": "BACI clean trade_bilateral_totals.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-hhi-exports / median HHI 2024 and effective partners",
+  "shown": "0.126 / 11.5",
+  "derived": "0.1256 / 11.49",
+  "raw": "BACI clean",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-hhi-imports / Senegal",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_bilateral_totals.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-hhi-imports / Cote d'Ivoire",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_bilateral_totals.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-hhi-imports / Ghana",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_bilateral_totals.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-hhi-imports / Mali",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_bilateral_totals.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-hhi-imports / 2023 rank and N (1 = lowest HHI)",
+  "shown": "2024: 19/208, 1/48; 2023: 18/208, 2/48",
+  "derived": {
+   "global": 18,
+   "global_n": 208,
+   "regional": 2,
+   "regional_n": 48
+  },
+  "raw": "BACI clean trade_bilateral_totals.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-hhi-imports / 2024 rank and N (1 = lowest HHI)",
+  "shown": "2024: 19/208, 1/48; 2023: 18/208, 2/48",
+  "derived": {
+   "global": 19,
+   "global_n": 208,
+   "regional": 1,
+   "regional_n": 48
+  },
+  "raw": "BACI clean trade_bilateral_totals.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-hhi-imports / median HHI 2024 and effective partners",
+  "shown": "0.125 / 16.7",
+  "derived": "0.1252 / 16.66",
+  "raw": "BACI clean",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-concentration-table note / SEN export HHI peak 0.105 (2022), low 0.055 (2015), 2023 0.093",
+  "shown": "0.105 2022, 0.055 2015, 0.093",
+  "derived": "0.1054 2022, 0.0547 2015, 0.0925",
+  "raw": "BACI clean",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-concentration-table / 4 economies x 13 columns + medians (2024)",
+  "shown": "as shown",
+  "derived": "all equal (partner names checked by eye: Mali, Switzerland, Uganda, China, Cote d'Ivoire)",
+  "raw": "BACI clean trade_bilateral_totals.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-concentration-table note / GHA exports 58% of 2023, import partners 206->113; MLI 14%, 154->88; flagged 24 exporters, 30 importers",
+  "shown": "58, 206, 113, 14, 154, 88, 24, 30",
+  "derived": "58.3, 206, 113, 14.3, 154, 88, 24, 30",
+  "raw": "BACI clean trade_bilateral_totals.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-partner-hhi-exports note / 18 BACI exporter codes dropped as not World Bank economies (2024)",
+  "shown": "18",
+  "derived": 18,
+  "raw": "BACI clean",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-fuel-export-share / All fuels (HS 27), BACI",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean / comtrade TOTAL, AG2, HS2709-2711 json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-fuel-export-share / Crude oil (HS 2709), BACI",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean / comtrade TOTAL, AG2, HS2709-2711 json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-fuel-export-share / All fuels (HS 27), Comtrade, Senegal's own report",
+  "shown": "all 2 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean / comtrade TOTAL, AG2, HS2709-2711 json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-fuel-export-share / Crude oil (HS 2709), Comtrade, Senegal's own report",
+  "shown": "all 3 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean / comtrade TOTAL, AG2, HS2709-2711 json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-fuel-export-share takeaway+note / 8.2 (2003), 18.7 (2023), 31.0 (2024), crude 0.92 bn 13.5% (2024); 2025 Comtrade 43.2, crude 26.4; 2023 refined 96.9% of fuels",
+  "shown": "8.2, 18.7, 31.0, 0.92, 13.5, 43.2, 26.4, 96.9",
+  "derived": "8.15, 18.71, 31.04, 0.919, 13.45, 43.23, 26.37, 96.93",
+  "raw": "BACI clean + comtrade",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-fuel-exports-comtrade / Crude oil (HS 2709)",
+  "shown": "all 3 points",
+  "derived": "equal after rounding",
+  "raw": "comtrade/T1.2_comtrade_preview_SEN_<year>_HS2709-2711_X.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-fuel-exports-comtrade / Refined petroleum products (HS 2710)",
+  "shown": "all 3 points",
+  "derived": "equal after rounding",
+  "raw": "comtrade/T1.2_comtrade_preview_SEN_<year>_HS2709-2711_X.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-fuel-exports-comtrade / Petroleum gas (HS 2711)",
+  "shown": "all 3 points",
+  "derived": "equal after rounding",
+  "raw": "comtrade/T1.2_comtrade_preview_SEN_<year>_HS2709-2711_X.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-fuel-exports-comtrade note / crude 5.12 million t (2025); HS2711 6.9 m (2023), 11.0 m (2024) USD; BACI 2024 HS271113 = 99.98% of 2711",
+  "shown": "5.12, 6.9, 11.0, 99.98",
+  "derived": "5.120, 6.95, 10.96, 99.976",
+  "raw": "comtrade HS2709-2711 json (netWgt kg) + BACI clean",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-fuel-exports-comtrade takeaway / crude 0.76 (2024) to 2.63 (2025) bn; gas 0.01 to 0.21; refined near 1.46",
+  "shown": "0.76, 2.63, 0.01, 0.21, 1.46",
+  "derived": "0.764, 2.631, 0.011, 0.209, 1.460",
+  "raw": "comtrade",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-structure-2025-comtrade / 18 bars",
+  "shown": "18 bars",
+  "derived": "all equal after rounding",
+  "raw": "BACI clean + comtrade AG2 2024, 2025 / TOTAL",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-structure-2025-comtrade takeaway / F&M 66.1 (2025) from 57.4 (2024); chem 7.3, fish 5.4; largest 2024 gap 3.8 in F&M; total 2025 10.0 bn",
+  "shown": "66.1, 57.4, 7.3, 5.4, 3.8 F&M, 10.0",
+  "derived": "66.13, 57.37, 7.26, 5.36, 3.78 Fuels and mining, 9.974",
+  "raw": "comtrade",
+  "status": "match",
+  "note": ""
+ }
+]

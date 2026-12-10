@@ -1,0 +1,231 @@
+[
+ {
+  "where": "gravity-distance-elasticity-by-year / Senegal, size and distance only (comparable to class slide 8)",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "re-estimated yearly OLS, HC1",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-distance-elasticity-by-year / 95% band, lower",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "re-estimated yearly OLS, HC1",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-distance-elasticity-by-year / 95% band, upper",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "re-estimated yearly OLS, HC1",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-distance-elasticity-by-year / Senegal, full model (border, France, ECOWAS, WAEMU added)",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "re-estimated yearly OLS, HC1",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-distance-elasticity-by-year takeaway / range -2.85 to -1.86; yearly mean core -2.41, full -1.23; 5.2 x Feyrer",
+  "shown": "-2.85, -1.86, -2.41, -1.23, 5.2",
+  "derived": "-2.851, -1.862, -2.405, -1.225, 5.15",
+  "raw": "re-estimated",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-peer-distance-elasticity / bars SEN, CIV, GHA, MLI",
+  "shown": "-2.374, -2.647, -2.321, -1.562",
+  "derived": {
+   "SEN": -2.374,
+   "CIV": -2.647,
+   "GHA": -2.321,
+   "MLI": -1.562
+  },
+  "raw": "re-estimated (each country as exporter, clustered SE)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-peer-distance-elasticity note / SE, 95% CI, GDP elasticity, R2, N per exporter",
+  "shown": {
+   "SEN": [
+    -2.37,
+    0.21,
+    -2.78,
+    -1.96,
+    0.77,
+    0.39,
+    3455
+   ],
+   "CIV": [
+    -2.65,
+    0.24,
+    -3.12,
+    -2.18,
+    1.07,
+    0.5,
+    3466
+   ],
+   "GHA": [
+    -2.32,
+    0.19,
+    -2.69,
+    -1.95,
+    1.32,
+    0.56,
+    3347
+   ],
+   "MLI": [
+    -1.56,
+    0.32,
+    -2.18,
+    -0.94,
+    0.93,
+    0.33,
+    2861
+   ]
+  },
+  "derived": {
+   "SEN": [
+    -2.374,
+    0.21,
+    -2.78,
+    -1.96,
+    0.77,
+    0.39,
+    3455
+   ],
+   "CIV": [
+    -2.647,
+    0.24,
+    -3.12,
+    -2.18,
+    1.07,
+    0.5,
+    3466
+   ],
+   "GHA": [
+    -2.321,
+    0.19,
+    -2.69,
+    -1.95,
+    1.32,
+    0.56,
+    3347
+   ],
+   "MLI": [
+    -1.562,
+    0.32,
+    -2.18,
+    -0.94,
+    0.93,
+    0.33,
+    2861
+   ]
+  },
+  "raw": "re-estimated",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-peer-distance-elasticity note / CIV point labelled Yamoussoukro sits at Abidjan; Mali point 115 km from Bamako",
+  "shown": "Yamoussoukro label at Abidjan coordinates; 115 km",
+  "derived": "CIV capitalCity Yamoussoukro at (5.332, -4.0305), 1 km from Abidjan (5.336, -4.027); MLI (13.5667, -7.50034) is 117 km from Bamako (12.639, -8.003)",
+  "raw": "data/raw/wdi/country_metadata.json (reference city coordinates typed by the checker)",
+  "status": "match",
+  "note": "Abidjan and Bamako reference coordinates are the checker's own, used only for this sanity check"
+ },
+ {
+  "where": "gravity-distance-scatter / 157 points (distance km, exports US$ m, 2024)",
+  "shown": "157 points",
+  "derived": "all equal (largest distance gap 0.07 km, an Earth-radius convention)",
+  "raw": "re-derived panel",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-distance-scatter takeaway+note / R2 11%, slope -1.81 (HC1 0.34), five nearest GMB, GNB, MRT, CPV, GIN; ECOWAS 0.5% of partner GDP, 33% of exports",
+  "shown": "0.11, -1.81, 0.34, [GMB, GNB, MRT, CPV, GIN], 0.5, 33",
+  "derived": "0.109, -1.812, 0.335, ['GMB', 'GNB', 'MRT', 'CPV', 'GIN'], 0.53, 33.42",
+  "raw": "re-derived panel",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-partner-residuals / 20 partners x 2 models (ratio = exp(mean log residual) 2020-2024, top 20 by exports, >=3 positive years)",
+  "shown": "40 bars",
+  "derived": "all equal; same 20 partners: True",
+  "raw": "re-estimated pooled OLS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-partner-residuals / main product shares 2020-2024: AUS 98.2 (HS 71), IND 76.4 ('HS 28, Inorganic and organic chemicals'), ARE 96.1 (HS 71)",
+  "shown": "98.2, 76.4, 96.1",
+  "derived": {
+   "AUS 71": 98.2,
+   "IND 28": 76.4,
+   "IND 28+29": 76.4,
+   "ARE 71": 96.1
+  },
+  "raw": "BACI clean trade_sen_hs6.parquet",
+  "status": "match",
+  "note": "India's 76.4% is HS 28 plus 29 if the HS 28 figure differs; the label reads 'HS 28, Inorganic and organic chemicals'"
+ },
+ {
+  "where": "gravity-partner-residuals title / AUS 403x, IND 185x, ARE 93x; MLI 86.0->1.5, CIV 17.6->1.5, BFA 14.3->1.3",
+  "shown": "403, 185, 93, 86.0/1.5, 17.6/1.5, 14.3/1.3",
+  "derived": {
+   "AUS": [
+    402.9,
+    125.2
+   ],
+   "IND": [
+    184.8,
+    112.4
+   ],
+   "ARE": [
+    93.3,
+    84.8
+   ],
+   "MLI": [
+    86.0,
+    1.5
+   ],
+   "CIV": [
+    17.6,
+    1.5
+   ],
+   "BFA": [
+    14.3,
+    1.3
+   ]
+  },
+  "raw": "re-estimated",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-predicted-vs-observed / 157 points (predicted, observed US$ m)",
+  "shown": "157 points",
+  "derived": "all equal",
+  "raw": "re-estimated pooled full OLS incl. 2024 year effect",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-predicted-vs-observed takeaway / R2 0.45; 34 above 10x, 30 below 10x; MLI 1.6x, CHN 64.0x, IND 119.0x",
+  "shown": "0.45, 34, 30, 1.6, 64.0, 119.0",
+  "derived": "0.455, 34, 30, {'MLI': np.float64(1.6), 'CHN': np.float64(64.0), 'IND': np.float64(119.0)}",
+  "raw": "re-estimated",
+  "status": "match",
+  "note": ""
+ }
+]

@@ -1,0 +1,995 @@
+[
+ {
+  "where": "s1-facts-table / area total and land 2024",
+  "shown": "196,710 and 192,530 km2",
+  "derived": "196,710 and 192,530",
+  "raw": "wdi/T1.6/SEN_AG.SRF.TOTL.K2.json, SEN_AG.LND.TOTL.K2.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-facts-table / population 2025, 1960, multiple",
+  "shown": "18.9 m, 3.3 m, 5.7x",
+  "derived": "18.932, 3.341, 5.667",
+  "raw": "wdi/T1.6/SEN_SP.POP.TOTL.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-facts-table note / WDI 2025 population",
+  "shown": "18,931,966",
+  "derived": "18,931,966 (bulk 18,931,966)",
+  "raw": "wdi/T1.6 + wdi/SP.POP.TOTL bulk",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-facts-table + home / population rank 2025",
+  "shown": "68 of 217, 22 of 48",
+  "derived": {
+   "global": 68,
+   "global_n": 217,
+   "regional": 22,
+   "regional_n": 48
+  },
+  "raw": "wdi/SP.POP.TOTL bulk",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-facts-table / density 2024",
+  "shown": "96 per km2 of land",
+  "derived": 96.1,
+  "raw": "wdi/T1.6 SP.POP.TOTL, AG.LND.TOTL.K2",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-facts-table / urban share 2025 and 1960",
+  "shown": "55.8%, 22.6%",
+  "derived": "55.77, 22.61",
+  "raw": "wdi/T1.6/SEN_SP.URB.TOTL.IN.ZS.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers note / SEN values equal the T1.6 download",
+  "shown": "match exactly",
+  "derived": "66 of 66 years equal",
+  "raw": "wdi bulk vs wdi/T1.6 json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers / Senegal",
+  "shown": "all 66 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers / Benin",
+  "shown": "all 66 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers / Burkina Faso",
+  "shown": "all 66 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers / C\u00f4te d'Ivoire",
+  "shown": "all 66 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers / Guinea-Bissau",
+  "shown": "all 56 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers / Mali",
+  "shown": "all 59 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers / Niger",
+  "shown": "all 66 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers / Togo",
+  "shown": "all 66 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers / Cabo Verde",
+  "shown": "all 46 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers / The Gambia",
+  "shown": "all 60 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers / Ghana",
+  "shown": "all 66 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers / Guinea",
+  "shown": "all 56 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers / Liberia",
+  "shown": "all 66 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers / Nigeria",
+  "shown": "all 66 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers / Sierra Leone",
+  "shown": "all 66 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers / Sub-Saharan Africa",
+  "shown": "all 66 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-timeline / Senegal",
+  "shown": "all 66 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers takeaway / SEN % of SSA 1960 and 2025; SSA gain; SEN gain",
+  "shown": "99%, 98%, 39%, 37%",
+  "derived": "99.41, 97.97, 39.48, 37.47",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers takeaway / CIV +67%, GHA +105%, MLI +82% since 1967",
+  "shown": "67, 105, 82",
+  "derived": "66.59, 105.36, 81.69 (MLI first year 1967)",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers note / late starts",
+  "shown": "{'GNB': 1970, 'MLI': 1967, 'CPV': 1980, 'GMB': 1966, 'GIN': 1970}",
+  "derived": "{'GNB': 1970, 'MLI': 1967, 'CPV': 1980, 'GMB': 1966, 'GIN': 1970}",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-peers note / of 9 West African economies with 1960 data, 6 gained more",
+  "shown": "9, 6",
+  "derived": "9, 6 ['BEN', 'BFA', 'CIV', 'TGO', 'GHA', 'NGA']",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-income-timeline / 1960 1,151; 2025 1,582; low 935 in 1994, 19% below; first above 2010; below in 2011, 2013; above since 2014",
+  "shown": "1151, 1582, 935 (1994), -19%, 2010, [2011, 2013], 2014",
+  "derived": "1151.0, 1582.3, 934.7 (1994), -18.79%, 2010, [2011, 2013], 2014",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "home + s1-income-timeline / income 2025 37% above 1960",
+  "shown": "37%",
+  "derived": "37.47",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-growth-decomposition / Real GDP",
+  "shown": "all 66 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD x SP.POP.TOTL",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-growth-decomposition / Population",
+  "shown": "all 66 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD x SP.POP.TOTL",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-growth-decomposition / Real GDP per person",
+  "shown": "all 66 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.KD x SP.POP.TOTL",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-growth-decomposition / 7.8x GDP, 5.7x pop, 3.2%, 2.7%, 0.5% a year, compounding check 7.79 vs 7.79",
+  "shown": "7.8, 5.7, 3.2, 2.7, 0.5, 7.79/7.79",
+  "derived": "7.790, 5.667, 3.209, 2.705, 0.491, 7.790",
+  "raw": "wdi/NY.GDP.PCAP.KD, SP.POP.TOTL, NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-phases-table / 1. Independence and the groundnut economy (1960 to 1979)",
+  "shown": [
+   2.1,
+   2.9,
+   -0.7,
+   998.0,
+   -13.3
+  ],
+  "derived": [
+   2.1,
+   2.9,
+   -0.7,
+   998,
+   -13.3
+  ],
+  "raw": "wdi/NY.GDP.PCAP.KD, SP.POP.TOTL",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-phases-table / 2. Crisis and structural adjustment (1980 to 1993)",
+  "shown": [
+   2.5,
+   2.8,
+   -0.3,
+   961.0,
+   -3.7
+  ],
+  "derived": [
+   2.5,
+   2.8,
+   -0.3,
+   961,
+   -3.7
+  ],
+  "raw": "wdi/NY.GDP.PCAP.KD, SP.POP.TOTL",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-phases-table / 3. Devaluation, recovery and debt relief (1994 to 2013)",
+  "shown": [
+   3.4,
+   2.5,
+   0.9,
+   1147.0,
+   19.5
+  ],
+  "derived": [
+   3.4,
+   2.5,
+   0.9,
+   1147,
+   19.5
+  ],
+  "raw": "wdi/NY.GDP.PCAP.KD, SP.POP.TOTL",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-phases-table / 4. Plan Senegal Emergent (2014 to 2023)",
+  "shown": [
+   5.3,
+   2.8,
+   2.4,
+   1459.0,
+   27.2
+  ],
+  "derived": [
+   5.3,
+   2.8,
+   2.4,
+   1459,
+   27.2
+  ],
+  "raw": "wdi/NY.GDP.PCAP.KD, SP.POP.TOTL",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-phases-table / 5. Oil, gas and a debt reckoning (2024 to 2025)",
+  "shown": [
+   6.6,
+   2.3,
+   4.1,
+   1582.0,
+   8.5
+  ],
+  "derived": [
+   6.6,
+   2.3,
+   4.1,
+   1582,
+   8.5
+  ],
+  "raw": "wdi/NY.GDP.PCAP.KD, SP.POP.TOTL",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-timeline-events / income and vs-1960 for 11 events",
+  "shown": "11 rows",
+  "derived": "all equal",
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-timeline-events / external debt 35% of GNI (2005) to 17% (2006)",
+  "shown": "35, 17",
+  "derived": "35.36, 16.64",
+  "raw": "wdi/T1.6/SEN_DT.DOD.DECT.GN.ZS.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-timeline-events / growth 1.3% in 2020",
+  "shown": "1.3",
+  "derived": "1.342",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend / Senegal",
+  "shown": "all 34 points",
+  "derived": "equal after rounding",
+  "raw": "undp_hdr/HDR25_Composite_indices_complete_time_series.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend / Benin",
+  "shown": "all 34 points",
+  "derived": "equal after rounding",
+  "raw": "undp_hdr/HDR25_Composite_indices_complete_time_series.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend / Burkina Faso",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "undp_hdr/HDR25_Composite_indices_complete_time_series.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend / C\u00f4te d'Ivoire",
+  "shown": "all 34 points",
+  "derived": "equal after rounding",
+  "raw": "undp_hdr/HDR25_Composite_indices_complete_time_series.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend / Guinea-Bissau",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "undp_hdr/HDR25_Composite_indices_complete_time_series.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend / Mali",
+  "shown": "all 34 points",
+  "derived": "equal after rounding",
+  "raw": "undp_hdr/HDR25_Composite_indices_complete_time_series.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend / Niger",
+  "shown": "all 34 points",
+  "derived": "equal after rounding",
+  "raw": "undp_hdr/HDR25_Composite_indices_complete_time_series.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend / Togo",
+  "shown": "all 34 points",
+  "derived": "equal after rounding",
+  "raw": "undp_hdr/HDR25_Composite_indices_complete_time_series.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend / Cabo Verde",
+  "shown": "all 24 points",
+  "derived": "equal after rounding",
+  "raw": "undp_hdr/HDR25_Composite_indices_complete_time_series.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend / The Gambia",
+  "shown": "all 34 points",
+  "derived": "equal after rounding",
+  "raw": "undp_hdr/HDR25_Composite_indices_complete_time_series.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend / Ghana",
+  "shown": "all 34 points",
+  "derived": "equal after rounding",
+  "raw": "undp_hdr/HDR25_Composite_indices_complete_time_series.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend / Guinea",
+  "shown": "all 34 points",
+  "derived": "equal after rounding",
+  "raw": "undp_hdr/HDR25_Composite_indices_complete_time_series.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend / Liberia",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "undp_hdr/HDR25_Composite_indices_complete_time_series.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend / Nigeria",
+  "shown": "all 34 points",
+  "derived": "equal after rounding",
+  "raw": "undp_hdr/HDR25_Composite_indices_complete_time_series.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend / Sierra Leone",
+  "shown": "all 34 points",
+  "derived": "equal after rounding",
+  "raw": "undp_hdr/HDR25_Composite_indices_complete_time_series.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend / Sub-Saharan Africa (UNDP)",
+  "shown": "all 34 points",
+  "derived": "equal after rounding",
+  "raw": "undp_hdr/HDR25_Composite_indices_complete_time_series.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend / HDI 0.530 vs SSA 0.568, 169 of 193, 27 of 48, ranks equal UNDP's for all 193",
+  "shown": "0.530, 0.568, 169/193, 27/48, 0 diffs",
+  "derived": "0.530, 0.568, (169, 193), (27, 48), 0 diffs",
+  "raw": "undp_hdr",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-hdi-trend note / change 1990-2023 SEN +0.153, SSA +0.163",
+  "shown": "0.153, 0.163",
+  "derived": "0.1530, 0.1630",
+  "raw": "undp_hdr",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-human-development-table / Expected years of schooling (2023)",
+  "shown": [
+   9.1,
+   10.3,
+   -1.2,
+   "177 of 195",
+   "34 of 48"
+  ],
+  "derived": [
+   9.1,
+   10.3,
+   -1.2,
+   "177 of 195",
+   "34 of 48"
+  ],
+  "raw": "undp_hdr",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-human-development-table / Mean years of schooling (2023)",
+  "shown": [
+   2.9,
+   6.2,
+   -3.2,
+   "185 of 193",
+   "41 of 48"
+  ],
+  "derived": [
+   2.9,
+   6.2,
+   -3.2,
+   "185 of 193",
+   "41 of 48"
+  ],
+  "raw": "undp_hdr",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-human-development-table / GNI per person, 2021 PPP dollars (2023)",
+  "shown": [
+   4202,
+   4352,
+   -150,
+   "157 of 193",
+   "19 of 48"
+  ],
+  "derived": [
+   4202.0,
+   4352.0,
+   -150.0,
+   "157 of 193",
+   "19 of 48"
+  ],
+  "raw": "undp_hdr",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-human-development-table / GNI rank minus HDI rank",
+  "shown": "-12",
+  "derived": -12,
+  "raw": "undp_hdr",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-human-development-table note / UNDP LE 2023 68.7, 138 of 195, 6 of 48",
+  "shown": "68.7, 138/195, 6/48",
+  "derived": "68.68, (138, 195), (6, 48)",
+  "raw": "undp_hdr",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-human-development-table / Life expectancy at birth, years (2024)",
+  "shown": [
+   68.9,
+   62.8,
+   6.1,
+   "161 of 217",
+   "6 of 48"
+  ],
+  "derived": [
+   68.9,
+   62.8,
+   6.1,
+   "161 of 217",
+   "6 of 48"
+  ],
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": "rank universe: latest value in the 5 years up to the year shown"
+ },
+ {
+  "where": "s1-human-development-table / Adult literacy rate, % of people 15 and older (2023)",
+  "shown": [
+   50.4,
+   68.4,
+   -18.1,
+   "101 of 108",
+   "29 of 35"
+  ],
+  "derived": [
+   50.4,
+   68.4,
+   -18.1,
+   "101 of 108",
+   "29 of 35"
+  ],
+  "raw": "wdi/SE.ADT.LITR.ZS",
+  "status": "match",
+  "note": "rank universe: latest value in the 5 years up to the year shown"
+ },
+ {
+  "where": "s1-human-development-table / Gross enrollment, primary school, % (2024)",
+  "shown": [
+   85.3,
+   97.1,
+   -11.8,
+   "173 of 191",
+   "34 of 41"
+  ],
+  "derived": [
+   85.3,
+   97.1,
+   -11.8,
+   "173 of 191",
+   "34 of 41"
+  ],
+  "raw": "wdi/SE.PRM.ENRR",
+  "status": "match",
+  "note": "rank universe: latest value in the 5 years up to the year shown"
+ },
+ {
+  "where": "s1-human-development-table / Gross enrollment, secondary school, % (2023)",
+  "shown": [
+   44.1,
+   45.7,
+   -1.6,
+   "160 of 175",
+   "21 of 34"
+  ],
+  "derived": [
+   44.1,
+   45.7,
+   -1.6,
+   "160 of 175",
+   "21 of 34"
+  ],
+  "raw": "wdi/SE.SEC.ENRR",
+  "status": "match",
+  "note": "rank universe: latest value in the 5 years up to the year shown"
+ },
+ {
+  "where": "s1-human-development-table / Gross enrollment, tertiary education, % (2021)",
+  "shown": [
+   14.7,
+   9.3,
+   5.4,
+   "129 of 153",
+   "11 of 27"
+  ],
+  "derived": [
+   14.7,
+   9.3,
+   5.4,
+   "129 of 153",
+   "11 of 27"
+  ],
+  "raw": "wdi/SE.TER.ENRR",
+  "status": "match",
+  "note": "rank universe: latest value in the 5 years up to the year shown"
+ },
+ {
+  "where": "s1-human-development-table / HDI row",
+  "shown": [
+   0.53,
+   0.568,
+   -0.038,
+   "169 of 193",
+   "27 of 48"
+  ],
+  "derived": [
+   0.53,
+   0.568,
+   -0.038,
+   [
+    169,
+    193
+   ],
+   [
+    27,
+    48
+   ]
+  ],
+  "raw": "undp_hdr",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-life-expectancy / Senegal",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-life-expectancy / Benin",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-life-expectancy / Burkina Faso",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-life-expectancy / C\u00f4te d'Ivoire",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-life-expectancy / Guinea-Bissau",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-life-expectancy / Mali",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-life-expectancy / Niger",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-life-expectancy / Togo",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-life-expectancy / Cabo Verde",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-life-expectancy / The Gambia",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-life-expectancy / Ghana",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-life-expectancy / Guinea",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-life-expectancy / Liberia",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-life-expectancy / Nigeria",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-life-expectancy / Sierra Leone",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-life-expectancy / Sub-Saharan Africa",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-life-expectancy / gaps 6.0 (2000), 6.1 (2024); rank 161 of 217, 6 of 48 among 2024 values",
+  "shown": "6.0, 6.1, 161/217, 6/48",
+  "derived": "5.97, 6.12, {'global': 161, 'global_n': 217, 'regional': 6, 'regional_n': 48}",
+  "raw": "wdi/SP.DYN.LE00.IN",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-literacy / Senegal",
+  "shown": "all 11 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SE.ADT.LITR.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-literacy / C\u00f4te d'Ivoire",
+  "shown": "all 5 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SE.ADT.LITR.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-literacy / Ghana",
+  "shown": "all 5 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SE.ADT.LITR.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-literacy / Mali",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SE.ADT.LITR.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-literacy / Sub-Saharan Africa",
+  "shown": "all 25 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/SE.ADT.LITR.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-literacy note / 11 values 2002-2023, 51.8 (2011) to 43.5 (2013), 108 and 35 economies, 16 high-income, 101 of 108, 29 of 35",
+  "shown": "11, 2002-2023, 51.8, 43.5, 108, 35, 16, 101/108, 29/35",
+  "derived": "11, 2002-2023, 51.81, 43.53, 108, 35, 16, 101/108, 29/35",
+  "raw": "wdi/SE.ADT.LITR.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-literacy takeaway / 50% vs 68%, gap 18 points (2023)",
+  "shown": "50, 68, 18",
+  "derived": "50.36, 68.44",
+  "raw": "wdi/SE.ADT.LITR.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-enrollment / all bars (latest year in 5 up to the level's year)",
+  "shown": "15 bars",
+  "derived": "all equal",
+  "raw": "wdi/SE.PRM.ENRR, SE.SEC.ENRR, SE.TER.ENRR",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-enrollment note / exceptions GHA secondary 2022, MLI primary 2023, MLI tertiary none",
+  "shown": "GHA sec 2022, MLI prim 2023, MLI tert none",
+  "derived": {
+   "GHA Secondary": 2022,
+   "MLI Primary": 2023,
+   "MLI Tertiary": null
+  },
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-enrollment / year compared = latest year with both SEN and SSF",
+  "shown": "2024, 2023, 2021",
+  "derived": {
+   "Primary": 2024,
+   "Secondary": 2023,
+   "Tertiary": 2021
+  },
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1-enrollment note / SEN gaps: primary 2016-2018; secondary 2003, 2007, 2009, 2016-2018",
+  "shown": "as stated",
+  "derived": {
+   "Primary": [
+    2016,
+    2017,
+    2018
+   ],
+   "Secondary": [
+    2003,
+    2007,
+    2009,
+    2016,
+    2017,
+    2018
+   ]
+  },
+  "raw": "wdi",
+  "status": "match",
+  "note": "checked from 2000 on"
+ }
+]

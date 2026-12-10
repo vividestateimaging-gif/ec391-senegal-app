@@ -1,0 +1,509 @@
+[
+ {
+  "where": "s3-openness / Senegal",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NE.TRD.GNFS.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-openness / Cote d'Ivoire",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NE.TRD.GNFS.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-openness / Ghana",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NE.TRD.GNFS.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-openness / Mali",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NE.TRD.GNFS.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-openness / Sub-Saharan Africa",
+  "shown": "all 14 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NE.TRD.GNFS.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-openness / World",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NE.TRD.GNFS.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-openness takeaway / 71.1 (2025), 50.8 (2003), mean 2011-2024 SEN 63.1, SSF 57.8",
+  "shown": "71.1, 50.8, 63.1, 57.8",
+  "derived": "71.07, 50.82, 63.10, 57.84",
+  "raw": "wdi/NE.TRD.GNFS.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-openness note / SSF has values only 2011-2024 within 2003-2025",
+  "shown": "2011-2024",
+  "derived": "2011-2024",
+  "raw": "wdi/NE.TRD.GNFS.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-openness note / 2024 = latest year with at least 160 economies",
+  "shown": ">=160 in 2024, <160 in 2025",
+  "derived": {
+   "2023": 176,
+   "2024": 172,
+   "2025": 138
+  },
+  "raw": "wdi/NE.TRD.GNFS.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-openness-rank / Senegal",
+  "shown": [
+   68.2,
+   "107 of 172",
+   "18 of 42"
+  ],
+  "derived": [
+   68.2,
+   "107 of 172",
+   "18 of 42"
+  ],
+  "raw": "wdi/NE.TRD.GNFS.ZS 2024",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-openness-rank / Cote d'Ivoire",
+  "shown": [
+   51.3,
+   "130 of 172",
+   "23 of 42"
+  ],
+  "derived": [
+   51.3,
+   "130 of 172",
+   "23 of 42"
+  ],
+  "raw": "wdi/NE.TRD.GNFS.ZS 2024",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-openness-rank / Ghana",
+  "shown": [
+   69.0,
+   "106 of 172",
+   "17 of 42"
+  ],
+  "derived": [
+   69.0,
+   "106 of 172",
+   "17 of 42"
+  ],
+  "raw": "wdi/NE.TRD.GNFS.ZS 2024",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-openness-rank / Mali",
+  "shown": [
+   49.8,
+   "133 of 172",
+   "25 of 42"
+  ],
+  "derived": [
+   49.8,
+   "133 of 172",
+   "25 of 42"
+  ],
+  "raw": "wdi/NE.TRD.GNFS.ZS 2024",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-openness-rank / SSF aggregate",
+  "shown": 55.7,
+  "derived": 55.68,
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-openness-rank / median of all ranked",
+  "shown": 79.9,
+  "derived": 79.95,
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-openness-rank / median of SSA",
+  "shown": 59.0,
+  "derived": 59.01,
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-exports-imports-gdp / Senegal: exports",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NE.EXP.GNFS.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-exports-imports-gdp / Senegal: imports",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NE.IMP.GNFS.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-exports-imports-gdp / Sub-Saharan Africa: exports",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NE.EXP.GNFS.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-exports-imports-gdp / Sub-Saharan Africa: imports",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NE.IMP.GNFS.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-exports-imports-gdp takeaway / 2025 imports 38.6, exports 32.5, gap 6.1",
+  "shown": "38.6, 32.5, 6.1",
+  "derived": "38.58, 32.49, 6.09",
+  "raw": "wdi/NE.EXP.GNFS.ZS, NE.IMP.GNFS.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-current-account / Senegal",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/BN.CAB.XOKA.GD.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-current-account takeaway / deficit 21 of 21 years, mean -8.6, widest -19.9 (2022), 2023 CA 19.8, G&S deficit 25.8% of WDI GDP",
+  "shown": "21/21, -8.6, -19.9 (2022), 19.8, 25.8",
+  "derived": "21/21, -8.59, -19.95 (2022), 19.78, 25.79; last year 2023; SSF series: 0 values",
+  "raw": "wdi/BN.CAB.XOKA.GD.ZS, BN.GSR.GNFS.CD, NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-goods-balance / Goods exports",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/BX.GSR.MRCH.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-goods-balance / Goods imports",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/BM.GSR.MRCH.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-goods-balance / Goods balance (exports minus imports)",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/BN.GSR.MRCH.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-goods-balance takeaway+note / deficit 21 of 21; 2023 X 5.5, M 10.8, gap 5.3 = 17.3% GDP; X 4.4x, M 5.3x; widest $ 2023, widest % 2008 (20.2)",
+  "shown": "21, 5.5, 10.8, 5.3, 17.3, 4.4, 5.3, 2023, 2008 20.2",
+  "derived": "21, 5.520, 10.841, 5.321, 17.33, 4.39, 5.25, 2023, 2008 20.18; last BoP year 2023",
+  "raw": "wdi/BX.GSR.MRCH.CD, BM.GSR.MRCH.CD, BN.GSR.MRCH.CD, NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-goods-balance-peers / Senegal",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/BN.GSR.MRCH.CD / NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-goods-balance-peers / Cote d'Ivoire",
+  "shown": "all 20 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/BN.GSR.MRCH.CD / NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-goods-balance-peers / Ghana",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/BN.GSR.MRCH.CD / NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-goods-balance-peers / Mali",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/BN.GSR.MRCH.CD / NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-goods-balance-peers takeaway / CIV 6.3 (2024), GHA 12.1 (2025), MLI 0.0 (2024); CIV BoP starts 2005",
+  "shown": "CIV 6.3 2024, GHA 12.1 2025, MLI 0.0 2024",
+  "derived": {
+   "SEN": [
+    2023,
+    -17.33,
+    2003
+   ],
+   "CIV": [
+    2024,
+    6.26,
+    2005
+   ],
+   "GHA": [
+    2025,
+    12.08,
+    2003
+   ],
+   "MLI": [
+    2024,
+    -0.04,
+    2003
+   ]
+  },
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-services-balance / Services exports",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/BX.GSR.NFSV.CD, BM.GSR.NFSV.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-services-balance / Services imports",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/BX.GSR.NFSV.CD, BM.GSR.NFSV.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-services-balance / Services balance (exports minus imports)",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/BX.GSR.NFSV.CD, BM.GSR.NFSV.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-services-balance takeaway / 2023 X 1.5, M 4.1, deficit 2.6 (-8.5% GDP), no surplus in 21 years",
+  "shown": "1.5, 4.1, 2.6, -8.5, 0 surplus years",
+  "derived": "1.480, 4.075, 2.595, -8.45, 0",
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-services-balance-peers / Senegal",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/BX.GSR.NFSV.CD - BM.GSR.NFSV.CD / NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-services-balance-peers / Cote d'Ivoire",
+  "shown": "all 20 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/BX.GSR.NFSV.CD - BM.GSR.NFSV.CD / NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-services-balance-peers / Ghana",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/BX.GSR.NFSV.CD - BM.GSR.NFSV.CD / NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-services-balance-peers / Mali",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/BX.GSR.NFSV.CD - BM.GSR.NFSV.CD / NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-services-balance-peers takeaway / SEN mean -2.2 since 2003; CIV -6.2 (2024), GHA -4.0 (2025), MLI -4.8 (2024)",
+  "shown": "-2.2; -6.2, -4.0, -4.8",
+  "derived": {
+   "SEN": [
+    2023,
+    -8.45,
+    -2.165
+   ],
+   "CIV": [
+    2024,
+    -6.22,
+    -4.902
+   ],
+   "GHA": [
+    2025,
+    -4.01,
+    -3.422
+   ],
+   "MLI": [
+    2024,
+    -4.79,
+    -6.68
+   ]
+  },
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-services-share / Senegal",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/BX.GSR.NFSV.CD, BX.GSR.MRCH.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-services-share takeaway / 21.1 (2023), 31.1 (2003), peak 41.5 (2007)",
+  "shown": "21.1, 31.1, 41.5 (2007)",
+  "derived": "21.15, 31.13, 41.49 (2007)",
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-baci-vs-wdi / Imports: BACI (partner-reconciled, FOB)",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_sen_hs6.parquet / wdi TM.VAL.MRCH.CD.WT, TX.VAL.MRCH.CD.WT, BM/BX.GSR.MRCH.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-baci-vs-wdi / Imports: WDI merchandise, customs basis (CIF)",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_sen_hs6.parquet / wdi TM.VAL.MRCH.CD.WT, TX.VAL.MRCH.CD.WT, BM/BX.GSR.MRCH.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-baci-vs-wdi / Imports: WDI balance of payments (FOB)",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_sen_hs6.parquet / wdi TM.VAL.MRCH.CD.WT, TX.VAL.MRCH.CD.WT, BM/BX.GSR.MRCH.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-baci-vs-wdi / Exports: BACI (partner-reconciled, FOB)",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_sen_hs6.parquet / wdi TM.VAL.MRCH.CD.WT, TX.VAL.MRCH.CD.WT, BM/BX.GSR.MRCH.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-baci-vs-wdi / Exports: WDI merchandise, customs basis (FOB)",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_sen_hs6.parquet / wdi TM.VAL.MRCH.CD.WT, TX.VAL.MRCH.CD.WT, BM/BX.GSR.MRCH.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-baci-vs-wdi / Exports: WDI balance of payments (FOB)",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_sen_hs6.parquet / wdi TM.VAL.MRCH.CD.WT, TX.VAL.MRCH.CD.WT, BM/BX.GSR.MRCH.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-baci-vs-wdi note / 2003-2023 import gap vs BoP 30.8 to 56.1 (median 39.8); export gap -16.9 to 26.8 (median 6.2)",
+  "shown": "30.8-56.1 (39.8); -16.9-26.8 (6.2)",
+  "derived": "30.78-56.08 (39.78); -16.86-26.77 (6.16)",
+  "raw": "BACI clean + wdi BoP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-baci-vs-wdi takeaway / 2024 imports 14.2 vs 11.4 (24.4% higher), exports 6.8 vs 6.3",
+  "shown": "14.2, 11.4, 24.4, 6.8, 6.3",
+  "derived": "14.166, 11.389, 24.38, 6.828, 6.310",
+  "raw": "BACI clean + wdi customs basis",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3-baci-vs-wdi note / peer median import gaps CIV 22.7 (from 2005), GHA 10.6, MLI 35.1",
+  "shown": "22.7 (2005), 10.6, 35.1",
+  "derived": {
+   "CIV": [
+    22.65,
+    2005
+   ],
+   "GHA": [
+    10.61,
+    2003
+   ],
+   "MLI": [
+    35.06,
+    2003
+   ]
+  },
+  "raw": "BACI clean trade_peers_totals.csv + wdi BM.GSR.MRCH.CD",
+  "status": "match",
+  "note": ""
+ }
+]

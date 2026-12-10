@@ -1,0 +1,166 @@
+--- page 1 ---
+EC 391 — Country Team App Project 
+Guidelines 
+Overview & General Purpose 
+The goal of this project is to build a rigorous, data-driven economic portrait of your chosen country, with 
+an emphasis on its trade and foreign direct investment profile. 
+Guiding principles: 
+● Construct your own statistics (figures, tables) as much as possible. Do not copy charts from other 
+sources — pull the raw data and build them yourself. AI tools are permitted and encouraged for this 
+step. 
+● Provide rankings: "My country ranks 4th in Rule of Law in its region according to the World Bank 
+Governance Indicators." 
+● Sources. Use only sources approved in class, or pre-cleared by the instructor. When in doubt, ask. 
+● Submit your Markdown File alongside your website/app link. 
+● Clearly label axes in figures, include units, use footnotes as needed to explain the figure/table and 
+note the source. 
+ 
+Grading Rubric 
+Criterion Weight 
+Data quality (sources used; Quality of visuals) 25% 
+Depth of trade and FDI analysis (RCA, GVC, …) 35% 
+Appropriateness of case study and country generalities 20% 
+Group management (self-assessment)* 20% 
+*The self-assessment survey will be administered through a Google form and it will be confidential and 
+filled by each group member. 
+ 
+Sections 
+1. Country Profile 
+Overview placing the country in context. 
+● Geography, population, official language(s), political system, capital city. 
+● Historical trajectory: major development phases, key structural breaks. 
+● Human Development Index (HDI), life expectancy, literacy, access to education — compare with the 
+regional average. 
+
+--- page 2 ---
+2. Macroeconomic Indicators, Business Clima, Governance and Institutions 
+● GDP (current USD and PPP), GDP per capita, real GDP growth rate — plot a 20-year time series. 
+● Population below $2.15/day (World Bank poverty line); Gini coefficient. 
+📌 Tip: Penn World Tables (PWT) are useful for long-run real GDP series; World Bank WDI for recent 
+indicators. 
+● World Bank Ease of Doing Business (legacy) / Business Ready (B-READY) index: rank and score, 
+compare with region. 
+● World Bank Governance Indicators (WGI): six dimensions — Voice & Accountability, Political 
+Stability, Government Effectiveness, Regulatory Quality, Rule of Law, Control of Corruption. Show a 
+radar chart or table. 
+● Corruption Perceptions Index (Transparency International): rank and trend. 
+● Infrastructure quality and logistics (World Bank Logistics Performance Index — LPI). 
+📌 Rank your country in each index both globally and within its region. Explain what the ranking implies for 
+trade and investment. 
+3. Openness & Trade Patterns 
+● Trade openness ratio: (Exports + Imports) / GDP — plot over time and compare with regional peers. 
+● Trade balance (goods and services separately): chart the deficit or surplus. 
+● Export and import structure by product. 
+● Major trading partners. 
+● Geographic concentration of trade: does it depend on one or two partners? 
+● Evolution over 20 years: has the composition of exports shifted toward or away from 
+manufacturing? Services? Commodities? 
+● Is the pattern of trade following gravity? 
+4. Trade Specialization & Comparative Advantage 
+● Compute RCAs for sectors; compare with two or three regional peers. 
+● Has the pattern of comparative advantage shifted over the past decade? If so, in which direction? 
+📌 Data: WITS / UN Comtrade for raw trade flows; OEC (oec.world) for pre-computed RCA and ECI; BACI 
+(CEPII) for cleaned bilateral trade data at HS6. Observatory of economic complexity 
+● Is the country labor-abundant, capital-abundant, or resource-rich? Show evidence (capital-labor 
+ratio, natural resource rents % of GDP). Does the pattern of comparative advantage match the H-O 
+prediction? 
+● How exporters look like? Are they large firms? Productive firms? [OPTIONAL DEPENDING ON DATA 
+AVAILABILITY] 
+5. Position in Global Value Chains (GVCs) 
+● Value-added exports vs. gross exports: how large is the foreign content in the country's exports? 
+Source: OECD TiVA, WIOD, or Eora. 
+● GVC participation index: backward participation (foreign value added in exports) + forward 
+participation (domestic VA in others' exports). 
+
+--- page 3 ---
+● Is the country positioned upstream (supplier of raw materials / components) or downstream 
+(assembler / final-goods exporter)? 
+● Which sectors are most integrated into GVCs? Show sector-level data where available. 
+📌 Data: OECD TiVA (stats.oecd.org/tiva); Eora MRIO; World Bank GVC indicators; UNCTAD-Eora GVC 
+database. 
+6. Foreign Direct Investment (FDI) 
+● FDI inflows over time (% of GDP): plot a 15–20-year series. 
+● FDI stock by source country: which foreign firms are most present? 
+● FDI stock by sector: manufacturing, services, extractives, finance? 
+● Greenfield vs. M&A breakdown if available. 
+● What does the sectoral pattern of inward FDI tell you about what foreign firms are looking for in this 
+country? 
+● Does the country invest abroad? Where? In which sectors? 
+● Outward FDI relative to GDP: is this a significant source of income? 
+7. Trade Policy & Major Agreements (Use WTO website) 
+● WTO membership and applied tariff rates (average MFN rate; peak tariffs). 
+● Preferential trade agreements (PTAs): list the major ones with partner name, year of entry into 
+force, and scope (goods only vs. goods + services + investment). 
+● Is the country part of any regional integration bloc? What stage of integration (FTA, CU, common 
+market)? 
+● Non-tariff measures (NTMs): use UNCTAD TRAINS data; any significant SPS, TBT, or import licensing 
+measures? 
+● Bilateral Investment Treaties (BITs) in force: how many, with which partners? 
+● Special Economic Zones (SEZs) or export processing zones: role in attracting FDI. 
+● Any recent restrictions or controversies (e.g., nationalization, capital controls)? 
+📌 Data: WTO tariff database; UNCTAD TRAINS; Design of Trade Agreements (DESTA) database; WTO IDB 
+(Integrated Database). 
+📌 Data: UNCTAD World Investment Report; OECD FDI Statistics; IMF Balance of Payments; fDi Markets 
+(greenfield data). 
+9. Case Study: A Policy Specific to This Country 
+Choose one policy, shock, or episode that is distinctive to your country. 
+Examples: 
+● A natural resource boom or curse (e.g., Dutch disease). 
+● An export ban or restriction (e.g., Indonesia's nickel export ban). 
+● A major trade agreement and its measured effects. 
+● A large FDI inflow into a specific sector and its spillovers (e.g. Intel in Costa Rica). 
+● A major trade dispute at the WTO. 
+ 
+
+--- page 4 ---
+Data Sources 
+ 
+Source URL / Access What you can get 
+World Bank WDI data.worldbank.org GDP, poverty, governance, FDI, 
+openness, LPI, 200+ economies 
+IMF WEO & BOP imf.org/en/data Macro forecasts, current account, FX 
+reserves, fiscal balance 
+OECD Statistics stats.oecd.org Trade, FDI, productivity, TiVA (value-
+added in trade) 
+OECD TiVA stats.oecd.org/tiva Value-added exports, GVC participation, 
+80+ economies 
+UNCTAD Stat unctadstat.unctad.org FDI flows & stock, merchandise trade, 
+NTMs, BITs 
+WTO Data Portal data.wto.org Tariffs, NTMs, trade flows, dispute 
+settlement 
+UN Comtrade / WITS comtrade.un.org  wits.worldbank.org Bilateral trade flows at HS6; compute 
+your own RCA 
+Observatory of Econ. 
+Complexity (OEC) 
+oec.world RCA, ECI, PCI, treemap of exports — 
+interactive & downloadable 
+CEPII BACI cepii.fr/CEPII/en/bdd_modele/bdd_modele_it
+em.asp?id=37 
+Harmonized bilateral trade at HS6; high 
+quality for RCA 
+Penn World Tables (PWT) pwt.sas.upenn.edu Long-run real GDP, TFP, capital stock, 
+labor shares 
+WIOD (World I-O) wiod.org World input-output tables; value-added 
+by sector 
+Eora MRIO worldmrio.com GVC participation for 190 countries 
+OECD STAN stats.oecd.org/index.aspx?datasetcode=STAN
+08BIS 
+Industry-level output, employment, 
+value added (OECD members) 
+WB Governance Indicators info.worldbank.org/governance/wgi Six institutional dimensions, 200+ 
+countries, 1996–present 
+UNCTAD TRAINS / WITS NTMs wits.worldbank.org Non-tariff measures by sector and 
+country 
+fDi Markets (Financial Times) fdimarkets.com Greenfield FDI projects by sector and 
+source 
+OECD FDI Statistics stats.oecd.org/index.aspx?datasetcode=FDI_F
+LOW_PARTNER 
+Inward/outward FDI by partner and 
+sector 
+World Integrated Trade 
+Solution 
+wits.worldbank.org Tariffs, NTMs, trade at HS6 — good GUI 
+for beginners 
+Local / National Sources Central bank, statistics office Often most current; use for GDP, trade, 
+FDI if not in WB/IMF 
+ 

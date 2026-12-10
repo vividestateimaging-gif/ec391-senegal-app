@@ -1,0 +1,34 @@
+[
+ {
+  "where": "s5.md L27 + takeaways / participation 1995 rank 35 of 80; low 33.5% in 2016",
+  "shown": "35 of 80; 33.5 (2016)",
+  "derived": "(35, 80); 33.54 (2016)",
+  "raw": "oecd_tiva mainsh",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5 takeaways L13 / TiVA identity: max gap between published FVA share and FVA/gross exports 0.0035 points",
+  "shown": "0.0035",
+  "derived": "0.0035",
+  "raw": "oecd_tiva mainsh vs mainlv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5 takeaways L16 / WB GVC-related trade 2,321 on WB exports 6,240 (94.6% of TiVA's 2022 total)",
+  "shown": "2321, 6240, 94.6",
+  "derived": "2321, 6240, 94.64",
+  "raw": "data/clean/gvc_wb_country_year.csv + oecd_tiva",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5.md L61 / CIV forwardness 0.22 (2022), 18 of 80, 5 of 8 (1 = most upstream)",
+  "shown": "0.22, 18/80, 5/8",
+  "derived": "0.219, (18, 80), (5, 8)",
+  "raw": "data/clean/gvc_wb_country_year.csv (WB GVC, OECD tables)",
+  "status": "match",
+  "note": ""
+ }
+]

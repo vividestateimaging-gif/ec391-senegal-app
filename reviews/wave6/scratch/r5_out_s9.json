@@ -1,0 +1,435 @@
+[
+ {
+  "where": "WB MPO Senegal April 2026 / table rows parsed (CA, fiscal balance, debt, real GDP growth at market prices)",
+  "shown": "4 rows x 6 years",
+  "derived": {
+   "CA": {
+    "2023": -19.8,
+    "2024": -12.5,
+    "2025": -5.5,
+    "2026": -6.2,
+    "2027": -5.1,
+    "2028": -5.1
+   },
+   "FB": {
+    "2023": -14.8,
+    "2024": -13.4,
+    "2025": -8.1,
+    "2026": -6.7,
+    "2027": -4.9,
+    "2028": -4.0
+   },
+   "DEBT": {
+    "2023": 111.0,
+    "2024": 122.7,
+    "2025": 118.9,
+    "2026": 118.7,
+    "2027": 119.3,
+    "2028": 118.2
+   },
+   "G": {
+    "2023": 4.3,
+    "2024": 6.1,
+    "2025": 6.7,
+    "2026": 2.2,
+    "2027": 2.6,
+    "2028": 3.0
+   }
+  },
+  "raw": "worldbank/docs/WB_MPO_Senegal_April2026.pdf p.2",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-current-account / Current account (IMF WEO)",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf_datamapper_BCA_NGDPD.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-current-account / Trade balance, goods and services (IMF Africa REO)",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf_datamapper_BT_GDP.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-current-account / Current account (BCEAO balance of payments)",
+  "shown": "all 6 points",
+  "derived": "equal after rounding",
+  "raw": "BCEAO 2024 report Tableau 1 (PDF p.21, read from the page image)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-current-account / Current account (World Bank MPO April 2026, with forecast)",
+  "shown": "all 6 points",
+  "derived": "equal after rounding",
+  "raw": "WB MPO Senegal April 2026",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-current-account / C\u00f4te d'Ivoire current account (IMF WEO)",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf_datamapper_BCA_NGDPD.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-current-account / Ghana current account (IMF WEO)",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf_datamapper_BCA_NGDPD.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-current-account / Mali current account (IMF WEO)",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf_datamapper_BCA_NGDPD.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-current-account takeaway+note+rank / 19.8 (2023), 11.5 (2024), 1.2 (2025) deficits; WB 2025 5.5; ranks 2025 95/193, 15/47 and 2023 184/193, 46/47 (1 = largest surplus); BCEAO 2024 -11.3; WB 2024 -12.5",
+  "shown": "19.8, 11.5, 1.2, 5.5, 95/193, 15/47, 184/193, 46/47",
+  "derived": "-19.8, -11.5, -1.2, -5.5; 2025 ((95, 193), (15, 47)); 2023 ((184, 193), (46, 47))",
+  "raw": "imf BCA_NGDPD + WB MPO + BCEAO",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-current-account note / exports 22.8% (2023), 32.4% (2025) of GDP; terms of trade 93 (2022) -> 121 (2025); net FDI 15.4% (2023) -> 3.3% (2025) (IMF REO)",
+  "shown": "22.8, 32.4, 93, 121, 15.4, 3.3",
+  "derived": "22.81, 32.45, 93.1, 120.6, 15.37, 3.31",
+  "raw": "imf BX_GDP, TTT, BFD_GDP",
+  "status": "match",
+  "note": "the TTT file's base: check stated '2010 = 100'"
+ },
+ {
+  "where": "s9-current-account note / TTT index is 2010 = 100",
+  "shown": "2010 = 100",
+  "derived": "TTT SEN 2010 = 100",
+  "raw": "imf_datamapper_TTT.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-debt / Senegal (IMF WEO, general government)",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf_datamapper_GGXWDG_NGDP.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-debt / Senegal (World Bank MPO April 2026, with forecast)",
+  "shown": "all 6 points",
+  "derived": "equal after rounding",
+  "raw": "WB MPO Senegal April 2026",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-debt / C\u00f4te d'Ivoire",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf_datamapper_GGXWDG_NGDP.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-debt / Ghana",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf_datamapper_GGXWDG_NGDP.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-debt / Mali",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf_datamapper_GGXWDG_NGDP.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-debt / Sub-Saharan Africa (IMF analytical group)",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf_datamapper_GGXWDG_NGDP.json (group SSA)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-debt takeaway+note+rank / 128% (2025) vs 80% (2019); 120.6, 136.1, 127.7 (2023-25); WB 111.0, 122.7, 118.9; rise about 48 points; ranks 2025 182/191, 45/46; 2023 180/191, 43/46 (1 = lowest)",
+  "shown": "128, 80, 120.6/136.1/127.7, 111.0/122.7/118.9, 48, 182/191, 45/46, 180/191, 43/46",
+  "derived": "127.7, 79.5, 120.6/136.1/127.7, 111.0/122.7/118.9, 48.2; 2025 ((182, 191), (45, 46)); 2023 ((180, 191), (43, 46))",
+  "raw": "imf GGXWDG_NGDP + WB MPO",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-fiscal-balance / Revenue excluding grants (IMF Africa REO)",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf_datamapper_GGRXG_GDP.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-fiscal-balance / Overall fiscal balance (IMF WEO)",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf_datamapper_GGXCNL_NGDP.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-fiscal-balance / Overall fiscal balance (World Bank MPO April 2026, with forecast)",
+  "shown": "all 6 points",
+  "derived": "equal after rounding",
+  "raw": "WB MPO Senegal April 2026",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-fiscal-balance takeaway+note / revenue 19.7 (2023), 19.9 (2024), 20.3 (2025); deficit 13.7 (2024) -> 6.4 (2025) WEO",
+  "shown": "19.7, 19.9, 20.3, 13.7, 6.4",
+  "derived": "19.72, 19.88, 20.31, -13.7, -6.4",
+  "raw": "imf GGRXG_GDP + GGXCNL_NGDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-growth-split / Real GDP growth (IMF)",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf_datamapper_NGDP_RPCH.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-growth-split / Non-oil real GDP growth (IMF)",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf_datamapper_NGDPXO_RPCH.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-growth-split / World Bank growth forecast (April 2026)",
+  "shown": "all 4 points",
+  "derived": "equal after rounding",
+  "raw": "WB MPO Senegal April 2026 (constant market prices)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-growth-split takeaway+note+rank / 6.7 (2025), 6.5 (2024); non-oil 3.0 (2024), 2.2 (2025), avg 6.2 (2015-19); oil added 3.5 and 4.5 points; ranks 21/194, 8/47; non-oil 34 of 43 SSA in REO; WB 2024 6.1",
+  "shown": "6.7, 6.5, 3.0, 2.2, 6.2, 3.5, 4.5, 21/194, 8/47, 34/43, 6.1",
+  "derived": "6.7, 6.5, 3.01, 2.23, 6.19, 3.49, 4.47, ((21, 194), (8, 47)), (34, 43), 6.1",
+  "raw": "imf NGDP_RPCH + NGDPXO_RPCH + WB MPO",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-inflation-gap / Senegal minus euro area",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "worldbank/wdi_FP.CPI.TOTL.ZG_2000-2025.json (country minus EMU)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-inflation-gap / C\u00f4te d'Ivoire minus euro area",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "worldbank/wdi_FP.CPI.TOTL.ZG_2000-2025.json (country minus EMU)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-inflation-gap / Mali minus euro area",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "worldbank/wdi_FP.CPI.TOTL.ZG_2000-2025.json (country minus EMU)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-inflation-gap takeaway+note+rank / gap 0.0 (2023), -1.5 (2024), -1.0 (2025); SEN 1.5% vs euro area 2.5% (2025, WDI); IMF 2025 inflation 1.4%, ranks 46/194, 11/47; 2024 16/194, 2/47 (1 = lowest)",
+  "shown": "0.0, -1.5, -1.0, 1.5, 2.5, 1.4, 46/194, 11/47, 16/194, 2/47",
+  "derived": "-0.007, -1.452, -1.007, 1.46, 2.47, 1.4, ((46, 194), (11, 47)), ((16, 194), (2, 47))",
+  "raw": "wdi JSON + imf PCPIPCH",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-rer-under-peg / Real effective exchange rate (IMF)",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf EREER/ENEER rebased 2010; WDI inflation cumulated; WDI CPI index SEN/FRA",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-rer-under-peg / Nominal effective exchange rate (IMF)",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf EREER/ENEER rebased 2010; WDI inflation cumulated; WDI CPI index SEN/FRA",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-rer-under-peg / Bilateral real rate vs euro area (ours, from WDI CPIs)",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf EREER/ENEER rebased 2010; WDI inflation cumulated; WDI CPI index SEN/FRA",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-rer-under-peg / Bilateral real rate vs France (check, WDI CPI indexes)",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "imf EREER/ENEER rebased 2010; WDI inflation cumulated; WDI CPI index SEN/FRA",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-rer-under-peg takeaway+note+rank / REER +8.2%, NEER +13.3%, bilateral -2.4% (2022-25); since 2023 REER +5.7%, bilateral -2.4%; France check 106.5, +0.3% since 2022; rank 25 of 42 SSA (1 = smallest rise)",
+  "shown": "8.2, 13.3, -2.4, 5.7, -2.4, 106.5, 0.3, 25/42",
+  "derived": "8.22, 13.30, -2.40, 5.72, -2.39, 106.55, 0.34, (25, 42)",
+  "raw": "imf EREER/ENEER + WDI",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-real-rate / Ghana, real effective exchange rate (IMF)",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "imf EREER/ENEER rebased to first full oil year",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-real-rate / Ghana, nominal effective exchange rate (IMF)",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "imf EREER/ENEER rebased to first full oil year",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-real-rate / Senegal, real effective exchange rate (IMF)",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "imf EREER/ENEER rebased to first full oil year",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-real-rate / Senegal, nominal effective exchange rate (IMF)",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "imf EREER/ENEER rebased to first full oil year",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-real-rate takeaway+note / GHA REER 100 -> 65.0 (-35.0%), NEER 100 -> 43.2 (-56.8%) 2010-15; inflation 11.8% (2011-15) after 13.4% (2005-09); GHA REER +27.1% in 2025",
+  "shown": "65.0, -35.0, 43.2, -56.8, 11.8, 13.4, 27.1",
+  "derived": "65.04, -34.96, 43.22, -56.78, 11.84, 13.42, 27.08",
+  "raw": "imf EREER/ENEER/PCPIPCH",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-sector-shares / Manufacturing",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "worldbank/wdi_NV.*.json (SEN)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-sector-shares / Agriculture, forestry and fishing",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "worldbank/wdi_NV.*.json (SEN)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-sector-shares / Services",
+  "shown": "all 16 points",
+  "derived": "equal after rounding",
+  "raw": "worldbank/wdi_NV.*.json (SEN)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-sector-shares takeaway+note / manufacturing 17.0 (2015), 14.5 (2023), 13.2 (2025); services 51.4, 49.6, 46.3; agriculture 14.3, 17.4, 17.1",
+  "shown": "as stated",
+  "derived": "17.04 14.54 13.20; 51.44 49.59 46.33; 14.28 17.41 17.08",
+  "raw": "wdi JSON",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-what-to-watch / BCEAO primary income balance -5.5% of GDP (2024), -3.7% (2023)",
+  "shown": "-5.5, -3.7",
+  "derived": "-5.51, -3.71",
+  "raw": "BCEAO 2024 Tableau 1 (page image)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-before-after / 11 IMF and WDI rows x 5 cells (averages over the stated windows; effective rates rebased 2010 = 100)",
+  "shown": "55 cells",
+  "derived": "all equal",
+  "raw": "imf WEO/REO + wdi JSON",
+  "status": "match",
+  "note": "SEN oil rents window has data for [2019, 2020, 2021]"
+ },
+ {
+  "where": "s9-ghana-before-after takeaway+note / GHA revenue +2.4 points in 2011; debt 33% (2010) -> 54% (2015); non-oil growth 4.8 (2012-15) vs 6.2 before; GHA debt peak 92.7% (2022), 48.8% (2025); manufacturing 5.7% (2012) -> 11.6% (2013)",
+  "shown": "2.4, 33, 54, 4.8, 6.2, 92.7, 48.8, 5.7, 11.6",
+  "derived": "2.37, 32.9, 53.9, 4.78, 6.16, max (2022, 92.7), 48.8, 5.66, 11.59",
+  "raw": "imf + wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-oil-exports note / WDI oil rents GHA 0.4% (2010) -> 5.1% (2011)",
+  "shown": "0.4, 5.1",
+  "derived": "0.39, 5.08",
+  "raw": "worldbank/wdi_NY.GDP.PETR.RT.ZS_2000-2025.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-oil-exports note / WDI fuel share puts Ghana's 2011 share at 40.4%",
+  "shown": "40.4",
+  "derived": "40.42",
+  "raw": "worldbank/wdi_TX.VAL.FUEL.ZS.UN_2000-2025.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-what-to-watch / readings repeat values re-derived above (inflation gap, REER 101.1 and +8.2%, rank 25/42, bilateral 97.7, non-oil growth, manufacturing, revenue, debt 127.7 and ranks, WB 118.9 and 118.2, CA, primary income)",
+  "shown": "13 rows",
+  "derived": "REER 2025 101.09; bilateral 2025 97.71; WB debt 2028 118.2",
+  "raw": "as above",
+  "status": "match",
+  "note": ""
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "where": "s9.md L3, L119, what-to-watch note / 19 months of production in the annual data (Jun 2024 - Dec 2025), 28 months in ANSD's monthly data (to Sep 2026); ten years from the 2014 discovery to first oil; Ghana and Senegal 14 years apart",
+  "shown": "19, 28, 10, 14",
+  "derived": "19, 28, 10, 14",
+  "raw": "arithmetic on BCEAO's first-oil date (11 June 2024) and the data ends",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9.md L15 / CR 19/28 PDF page 5: 2014 SNE discovery",
+  "shown": "page 5",
+  "derived": "1 hits at pages [5]: ... 40 Trillion cubic feet (Tcf) of gas (most of it shared with Mauritania) were discovered. In 2014, substantial oil discoveries off the coast of Senegal south of Dakar were reported in the SNE field. This was followed...",
+  "raw": "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9.md L15 / CR 19/28 PDF page 8: GTA gas 2016",
+  "shown": "page 8",
+  "derived": "1 hits at pages [8]: ...ity). Second, large gas reserves were found in the Greater Tortue deposit, notably in the Grand Tortue/Ahmeyim (GTA) and Terranga fields in 2016. The GTA area is shared between Senegal and Mauritania. Petrosen, the Senegalese national...",
+  "raw": "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9.md L21 / BCEAO crude volume destinations on printed p.13 (PDF p.30; printed = PDF - 17 as on Tableau 1, PDF p.21 = printed 4)",
+  "shown": "page 30",
+  "derived": "1 hits at pages [30]: ..., les exportations de p\u00e9trole brut sont majoritairement destin\u00e9es \u00e0 la Chine, qui absorbe 65,0% du volume export\u00e9, suivie de l\u2019Italie (16,2%), des Pays-Bas (9,0%) et de l\u2019Espagne (8,3%). Graphique 14 : ...",
+  "raw": "data/raw/bceao/bceao_bdp_peg_senegal_2024.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9.md L23, L155 / BCEAO March 2026 monetary policy report, PDF p.44: 'le d\u00e9marrage des exp\u00e9ditions de gaz naturel liqu\u00e9fi\u00e9 au S\u00e9n\u00e9gal'",
+  "shown": "page 44",
+  "derived": "1 hits at pages [44]: ...duite par l\u2019entr\u00e9e en pleine production des unit\u00e9s p\u00e9troli\u00e8res au Niger et au S\u00e9n\u00e9gal, le d\u00e9marrage des exp\u00e9ditions de gaz naturel liqu\u00e9fi\u00e9 au S\u00e9n\u00e9gal ainsi que l\u2019accroissement des capacit\u00e9s des unit\u00e9s d\u00e9j\u00e0 existantes en C\u00f4te d\u2019Ivoire. La b...",
+  "raw": "data/raw/bceao/T1.6/bceao_rpm_2026_03.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9.md L155 / that sentence is in paragraph 112",
+  "shown": "page 44",
+  "derived": "1 hits at pages [44]: ...ds au quatri\u00e8me trimestre 2025, apr\u00e8s un niveau de 3.636,6 milliards not\u00e9 un an plus t\u00f4t. 112. Sur l'ann\u00e9e 2025, le d\u00e9ficit du compte courant en pourcentage du PIB est ressorti \u00e0 2,0%, en baisse de 3,7 pdp par rapport \u00e0 2024. Cette att\u00e9nuation d\u00e9coule essentiellement de l\u2019am\u00e9lioration des termes de l\u2019\u00e9change et de la hausse des volumes d\u2019hydrocarbures induite par l\u2019entr\u00e9e en pleine production des unit\u00e9s p\u00e9troli\u00e8res au Niger et au S\u00e9n\u00e9gal, le d\u00e9marrage des exp\u00e9ditions de gaz naturel liqu\u00e9fi\u00e9 au S\u00e9n\u00e9gal ainsi que l\u2019accroissement des capacit\u00e9s des unit\u00e9s d\u00e9j\u00e0 existantes en C\u00f4te d\u2019I...",
+  "raw": "data/raw/bceao/T1.6/bceao_rpm_2026_03.pdf",
+  "status": "match",
+  "note": "paragraph 112 opens 'Sur l'annee 2025' and contains the LNG phrase"
+ },
+ {
+  "where": "s9.md rank table L138 / IMF WEO 2024 inflation 0.8%",
+  "shown": "0.8",
+  "derived": "0.8",
+  "raw": "imf_datamapper_PCPIPCH.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9.md L93 / project document dated November 2010",
+  "shown": "stated",
+  "derived": "1 hits at pages [1]: ...nvironment Category [ ] A [ ] B [X] C [ ] FI [ ] TBD (to be determined) Date PID Prepared November 22, 2010 Date of Appraisal Authorization September 20, 2010 Provisional date of Board Approval Dec...",
+  "raw": "data/raw/worldbank/docs/WB_PID_Ghana_Gas_Oil_Capacity.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9.md L93 / the Jubilee field expected to produce from late 2010",
+  "shown": "stated",
+  "derived": "6 hits at pages [1, 2]: ...g a major transformation following the discovery of a large oil and associated gas field, Jubilee, in deepwater about 60 km offshore. The Jubilee field Public Disclosure Authorized Public...",
+  "raw": "data/raw/worldbank/docs/WB_PID_Ghana_Gas_Oil_Capacity.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9.md L17 / Court of Auditors: end-2023 debt 99.7% of GDP (same fact as s1-timeline-events)",
+  "shown": "99.7",
+  "derived": "found in data/raw/worldbank/T1.6/wb_pid_p510613_2025_04.pdf p.4 (block s1 manual rows)",
+  "raw": "worldbank PID P510613",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9.md L51 / bilateral real rate 100.1 in 2023 (chart value 100.1007, re-derived in block s9)",
+  "shown": "100.1",
+  "derived": "100.10 (WDI inflation cumulated)",
+  "raw": "wdi JSON",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9.md L77, takeaways L48 / BCEAO Box 3: about 864 billion FCFA of local spending by Sangomar and GTA (printed p.8 = PDF p.25)",
+  "shown": "page 25",
+  "derived": "1 hits at pages [25]: ...a premi\u00e8re mesure pleinement observable. En effet, les projets Sangomar et GTA ont g\u00e9n\u00e9r\u00e9 pr\u00e8s de 864 milliards de francs CFA (\u2248 1,43 milliard de dollars US, 1,32 milliard d\u2019euros) de d\u00e9penses locales, dont plus de ...",
+  "raw": "data/raw/bceao/bceao_bdp_peg_senegal_2024.pdf",
+  "status": "match",
+  "note": ""
+ }
+]

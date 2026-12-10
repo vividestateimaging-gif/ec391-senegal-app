@@ -1,0 +1,682 @@
+[
+ {
+  "where": "s6-rank-exclusions / 24 named centres and hubs left out, United Kingdom kept in",
+  "shown": "24 named + GBR kept",
+  "derived": "24 named; GBR row: ['kept in']",
+  "raw": "chart table (names checked against WIR text below)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-usd / Senegal",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat/US_FdiFlowsStock.csv (Flow, Inward, Senegal 686)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-usd takeaway / 52.5 (2003), 4,790.0 (2023), fell 31% to 3,318.7 (2024), 2025 36.6",
+  "shown": "52.5, 4790.0, 31%, 3318.7, 36.6",
+  "derived": "52.495, 4789.997, 30.72%, 3318.671, 36.577",
+  "raw": "unctadstat",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp / Senegal",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward flows / wdi NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp / C\u00f4te d'Ivoire",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward flows / wdi NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp / Ghana",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward flows / wdi NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp / Mali",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward flows / wdi NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp / Benin",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward flows / wdi NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp / Burkina Faso",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward flows / wdi NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp / Guinea-Bissau",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward flows / wdi NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp / Niger",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward flows / wdi NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp / Togo",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward flows / wdi NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp / Cabo Verde",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward flows / wdi NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp / The Gambia",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward flows / wdi NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp / Guinea",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward flows / wdi NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp / Liberia",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward flows / wdi NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp / Nigeria",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward flows / wdi NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp / Sierra Leone",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward flows / wdi NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp / Sub-Saharan Africa (sum of economies)",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward flows / wdi NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp takeaway / avg 1.6 (2003-2014), peak 15.6 (2023), 10.3 (2024), avg 6.9 (2015-2024) vs SSA 1.9; rank 2024 8 of 144, 4 of 40",
+  "shown": "1.6, 15.6, 10.3, 6.9, 1.9, 8/144, 4/40",
+  "derived": "1.576, 15.604 (max year 2023), 10.316, 6.920, 1.888, (8, 144), (4, 40)",
+  "raw": "unctadstat + wdi GDP + SP.POP.TOTL",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp rank block / global 8 of 144, regional 4 of 40 (2024)",
+  "shown": "8/144, 4/40",
+  "derived": "(8, 144), (4, 40)",
+  "raw": "unctadstat + wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp note / SSA sum covers 45 of 48 economies in 2024, 45 in 2025; SEN 2025 36.6m, 0.10% of GDP",
+  "shown": "45/48, 45, 36.6, 0.10",
+  "derived": "45/48, 45, 36.577, 0.0988",
+  "raw": "unctadstat + wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp note / UNCTAD's published % of GDP differs by 0.05+ points in 2019-2024; largest 2023 (15.6 vs 13.7)",
+  "shown": "2019-2024; 15.6 vs 13.7",
+  "derived": "years with gap >= 0.05: [2019, 2020, 2021, 2022, 2023, 2024]; 2023 ours 15.60 vs UNCTAD 13.67; largest gap year 2023",
+  "raw": "unctadstat 'Percentage of Gross Domestic Product' column",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp note / UNCTAD vs WDI BoP (BX.KLT.DINV.CD.WD): differ in 2003-2011, by up to 123.4m (2005); agree within 0.1% in 2012-2025",
+  "shown": "123.4 (2005), within 0.1%",
+  "derived": "max |diff| 2003-2011 123.36 in 2005; max rel diff 2012-2025 0.0056% over 14 years",
+  "raw": "unctadstat + wdi BX.KLT.DINV.CD.WD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-gdp + s6-inflows-usd notes / IMF Regional Economic Outlook: Senegal 2025 net FDI 3.3% of GDP",
+  "shown": "3.3",
+  "derived": "3.310865047724",
+  "raw": "imf/datamapper/imf_datamapper_BFD_GDP.json",
+  "status": "match",
+  "note": "IMF series is net FDI; the note's wording says so"
+ },
+ {
+  "where": "s6-inward-stock-gdp / Senegal",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp / C\u00f4te d'Ivoire",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp / Ghana",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp / Mali",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp / Benin",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp / Burkina Faso",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp / Guinea-Bissau",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp / Niger",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp / Togo",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp / Cabo Verde",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp / The Gambia",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp / Guinea",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp / Liberia",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp / Nigeria",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp / Sierra Leone",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp / Sub-Saharan Africa (sum of economies)",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat inward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp takeaway+rank / 64.1 (2024), 19.3 (2015), rank 35 of 144, 10 of 41; SSA 37.9",
+  "shown": "64.1, 19.3, 35/144, 10/41, 37.9",
+  "derived": "64.130, 19.303, (35, 144), (10, 41), 37.936",
+  "raw": "unctadstat + wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp note / UNCTAD 2022 stock 13,184.3m; published % differs by 0.05+ in 2019-2025",
+  "shown": "13184.3; 2019-2025",
+  "derived": "13184.347; [2019, 2020, 2021, 2022, 2023, 2024, 2025]",
+  "raw": "unctadstat",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp / Senegal",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward flows / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp / C\u00f4te d'Ivoire",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward flows / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp / Ghana",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward flows / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp / Mali",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward flows / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp / Benin",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward flows / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp / Burkina Faso",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward flows / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp / Guinea-Bissau",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward flows / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp / Niger",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward flows / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp / Togo",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward flows / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp / Cabo Verde",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward flows / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp / The Gambia",
+  "shown": "all 14 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward flows / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp / Guinea",
+  "shown": "all 18 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward flows / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp / Liberia",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward flows / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp / Nigeria",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward flows / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp / Sierra Leone",
+  "shown": "all 1 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward flows / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp / Sub-Saharan Africa (sum of economies)",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward flows / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp takeaway+rank+note / avg 0.36 (2015-2024) vs SSA 0.32; 81.0m in 2024 = 2.4% of inflows; rank 71 of 124, 11 of 31; 2024 alone 81 of 131, 17 of 35",
+  "shown": "0.36, 0.32, 81.0, 2.4, 71/124, 11/31, 81/131, 17/35",
+  "derived": "0.3604, 0.3202, 81.050, 2.442, (71, 124), (11, 31), (81, 131), (17, 35)",
+  "raw": "unctadstat + wdi (avg rank: economies with all 10 years; population rule in 2024)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outflows-gdp note / UNCTAD's published % within 0.05 points of ours in every year",
+  "shown": "< 0.05",
+  "derived": "max gap 0.0327",
+  "raw": "unctadstat",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-stock-gdp / Senegal",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-stock-gdp / C\u00f4te d'Ivoire",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-stock-gdp / Ghana",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-stock-gdp / Mali",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-stock-gdp / Benin",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-stock-gdp / Burkina Faso",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-stock-gdp / Guinea-Bissau",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-stock-gdp / Niger",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-stock-gdp / Togo",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-stock-gdp / Cabo Verde",
+  "shown": "all 17 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-stock-gdp / The Gambia",
+  "shown": "all 6 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-stock-gdp / Guinea",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-stock-gdp / Liberia",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-stock-gdp / Nigeria",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-stock-gdp / Sub-Saharan Africa (sum of economies)",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctadstat outward stock / wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-stock-gdp takeaway+rank+note / 3.5% (2024), 1,110.9m, rank 86 of 129, 12 of 32; UNCTAD 2022 990.9m; published % differs 0.05+ in 2019-2025",
+  "shown": "3.5, 1110.9, 86/129, 12/32, 990.9, 2019-2025",
+  "derived": "3.453, 1110.910, (86, 129), (12, 32), 990.851, [2019, 2020, 2021, 2022, 2023, 2024, 2025]",
+  "raw": "unctadstat + wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-greenfield-ma / Announced greenfield projects (value)",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctad_wir/wir26_tab14.xlsx (Senegal row)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-greenfield-ma / Net cross-border M&A sales (value)",
+  "shown": "all 23 points",
+  "derived": "equal after rounding",
+  "raw": "unctad_wir/wir26_tab05.xlsx (Senegal row)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-greenfield-ma takeaway+note / 2016-2025: 134 projects, 9.5bn; 17 net M&A deals, 0.6bn; top year 2019 (2,112m); M&A positive 2007, 2013, 2020-2021, 2024; negative 2010, 2016; deals without value 2003, 2005, 2008, 2014, 2018-2019, 2022, 2025",
+  "shown": "134, 9.5bn, 17, 0.6bn, 2019 2112",
+  "derived": "134, 9519.0, 17, 596.20, 2019 2112.02; pos [2007, 2013, 2020, 2021, 2024]; neg [2010, 2016]; no value [2003, 2005, 2008, 2014, 2018, 2019, 2022, 2025]",
+  "raw": "wir26 tab14, tab17, tab05, tab07",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-greenfield-ma-peers / 5 rows x 6 values (2016-2025 sums)",
+  "shown": "30 values",
+  "derived": "all equal",
+  "raw": "wir26 tab14, tab17, tab05, tab07 + wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-greenfield-ma-peers rank / greenfield % of GDP 2016-2025: 37 of 142, 16 of 41 (our rule); all economies 47 of 178, 18 of 46 (rank table)",
+  "shown": "37/142, 16/41, 47/178, 18/46",
+  "derived": "rule(pop 2025) (37, 142), (16, 41); rule(pop 2024) (37, 142), (16, 41); all (47, 178), (18, 46)",
+  "raw": "wir26 tab14 + wdi GDP + SP.POP.TOTL",
+  "status": "match",
+  "note": "unmapped WIR rows (aggregates or non-WB names): 34"
+ },
+ {
+  "where": "s6-rank-table / 9 rows x (value + 4 ranks)",
+  "shown": "45 values",
+  "derived": "all equal",
+  "raw": "unctadstat + wir26 tab14 + wdi GDP + SP.POP.TOTL",
+  "status": "match",
+  "note": "our rule: drop population < 1m (WDI, rank year; end year for averages) and the 24 named centres; all economies: every non-aggregate with data"
+ },
+ {
+  "where": "s6-rank-exclusions takeaway+note / 2024 inflows: all 20 of 192 -> rule 8 of 144; 12 economies above Senegal left out (incl. CYM, GUY, HKG, LUX); SSA 4 of 45 -> 4 of 40; rule removes 48 of 192 (41 population, 7 named); 15 of 24 named under the population cut",
+  "shown": "20/192, 8/144, 12, 4/45, 4/40, 48 = 41 + 7, 15 of 24",
+  "derived": "(20, 192), (8, 144), 12 ['ATG', 'CYM', 'GRD', 'GUY', 'HKG', 'LUX', 'MDV', 'MLT', 'PLW', 'SGP', 'SUR', 'VCT'], (4, 45), (4, 40), 48 = 41 + 7, 15 of 24",
+  "raw": "unctadstat + wdi",
+  "status": "match",
+  "note": "Guyana is above Senegal but has 0.83m people, so it falls under the population cut, not the named-centre list"
+ },
+ {
+  "where": "s6-outward-destinations note / 2016-2025: 12 greenfield projects abroad worth 75.0m; 4 net acquisitions worth 43.3m",
+  "shown": "12, 75.0, 4, 43.3",
+  "derived": "12, 75.00, 4, 43.32",
+  "raw": "wir26 tab13, tab16, tab06, tab08",
+  "status": "match",
+  "note": ""
+ }
+]

@@ -1,0 +1,142 @@
+====================================================================================================
+ID: gravity-coefficients   TYPE: table   RUBRIC: ['3.7', 'X1']
+TITLE: Gravity regression for Senegal's exports, 2003-2024
+SUBTITLE: Dependent variable: Senegal's goods exports to each partner. Her Problem Set 1 Q2 template, pooled with year effects
+X:    Y:    UNITS: elasticities for log variables, log points for dummies
+SOURCES:
+  - CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$ <https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip> (2026-11-07)
+  - World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$) <https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2> (2026-11-07)
+  - World Bank API country list (capital city, latitude, longitude), used for great-circle distances <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+  - World Bank, Senegal country overview <https://www.worldbank.org/en/country/senegal/overview> (2026-11-07)
+  - WTO Trade Policy Review WT/TPR/S/119, Senegal (2003), Chapter I <https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc> (2026-11-07)
+  - World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020) <https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf> (2026-11-07)
+  - World Bank IEG, Senegal Country Assistance Evaluation (2006) <https://documents.worldbank.org/curated/en/254461468166495238/pdf/36286.pdf> (2026-11-07)
+  - WTO Trade Policy Review WT/TPR/S/362, WAEMU members, common report (Sept 2017), list of ECOWAS members <https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf> (2026-11-07)
+  - WTO RTA database, full RTA list export (RTA 36 ECOWAS, RTA 97 WAEMU) <https://rtais.wto.org/UI/ExportAllRTAList.aspx> (2026-11-07)
+  - BCEAO, Presentation de l'UMOA (WAEMU members and the CFA franc) <https://www.bceao.int/fr/content/presentation-de-lumoa> (2026-11-07)
+  - DESTA v2.3 dyadic list of treaties (Sept 2025) <https://www.designoftradeagreements.org/media/filer_public/6a/45/6a454835-eef1-44c4-8af2-5557a9552167/desta_list_of_treaties_02_03_dyads.csv> (2026-11-07)
+  - DESTA v2.3 list of treaties (Sept 2025), ECOWAS withdrawal entry for Mauritania <https://www.designoftradeagreements.org/media/filer_public/5e/11/5e11943b-8871-4e8b-bcb2-8188aa83969c/desta_list_of_treaties_02_03.csv> (2026-11-07)
+NOTE: log(exports) = a + b1 log(GDP partner) + b2 log(distance) + c1 border + c2 France + c3 ECOWAS + c4 WAEMU + year effects. No importer fixed effects (one exporter). Standard errors (in parentheses) are clustered by partner, up to 22 years each. France is one partner, so its row uses heteroskedasticity-robust (HC1) errors. *** p below 0.01, ** p below 0.05, * p below 0.1. Percent effects: 1.1 to the power of the unrounded coefficient, minus 1 (0.8222 gives 8.2%, -1.1659 gives -10.5%). Sample: Senegal's goods exports to every BACI importer, 2003 to 2024: 201 partners, 4362 partner-years, 907 (21%) with zero exports. Partners without World Bank coordinates or WDI GDP are dropped (0.19% of exports). Distance: great-circle, Dakar to the partner capital (World Bank coordinates). BACI exports run close to WDI's balance-of-payments goods series (median gap plus 6%), while BACI imports are 31% to 56% above it and are not used. Dummies: land border, France as former colonial power, ECOWAS and WAEMU as they stood in 2003 to 2024 (Burkina Faso, Mali and Niger left only on 29 Jan 2025). DESTA's list of treaties (entry 367_1) records Mauritania's ECOWAS withdrawal in 2000, so it is not an ECOWAS partner in our 2003 to 2024 sample. WAEMU membership and the CFA franc are one dummy. The French-language dummy is not coded. Sources are under the table. Membership checks and coordinate caveats: see Data and limits on this page.
+TAKEAWAY: Senegal's exports follow gravity: a partner with 10% more GDP buys 8.2% more and a partner 10% farther away buys 10.5% less (distance elasticity -1.17 in the full OLS, -0.61 in PPML, which keeps the zero flows and weights big flows more). The OLS distance effect is between Ramondo's two world-sample estimates (-1.12 for 2000 and -1.46 for 2024, class slide 8) and about 2.5 times Feyrer's Suez sea-distance estimate of -0.46 (slide 27), and sharing a border or WAEMU membership raises exports several times over in both estimators (9 and 5 times in OLS, 12 and 5 times in PPML).
+COLUMNS: ['Variable', 'OLS, size and distance', 'OLS, full (her template)', 'PPML, full (keeps zeros)', 'In plain English (full OLS)']
+  ROW: ["log partner GDP (current US$)", "0.77 (0.07)***", "0.82 (0.07)***", "0.72 (0.08)***", "A partner with 10% more GDP buys about 8.2% more from Senegal (elasticity 0.82). Exports scale almost one for one with partner size. Effect is statistically clear (p below 0.01)."]
+  ROW: ["log distance, Dakar to partner capital (km)", "-2.37 (0.21)***", "-1.17 (0.34)***", "-0.61 (0.32)*", "A partner 10% farther from Dakar buys about 10.5% less (elasticity -1.17). Doubling the distance cuts exports by about 55%. Effect is statistically clear (p below 0.01)."]
+  ROW: ["Shares a land border with Senegal (5 partners)", "", "2.25 (0.73)***", "2.48 (0.43)***", "A land neighbour buys about 9.5 times what its GDP, distance and bloc membership predict (exp(2.25) = 9.47). Effect is statistically clear (p below 0.01), with only five neighbours behind it."]
+  ROW: ["France, former colonial power (1 partner)", "", "2.30 (0.14)***", "0.41 (0.14)***", "France buys about 10.0 times what its size and distance predict (exp(2.30) = 10.00). One partner carries this estimate, so it is really a France effect. Effect is statistically clear (p below 0.01)."]
+  ROW: ["ECOWAS member (14 partners in 2003-2024, the 15 members minus Senegal)", "", "2.62 (0.70)***", "0.72 (0.48), p = 0.14", "An ECOWAS partner buys about 13.7 times what its size and distance predict (exp(2.62) = 13.71). Effect is statistically clear (p below 0.01)."]
+  ROW: ["WAEMU member, also CFA franc common currency (7 partners)", "", "1.60 (0.39)***", "1.61 (0.32)***", "A WAEMU partner, which also uses the CFA franc, buys about 4.9 times more on top of the ECOWAS effect (exp(1.60) = 4.94). ECOWAS plus WAEMU together: 67.7 times. The extra WAEMU effect is statistically clear (p below 0.01). Common currency and WAEMU membership are the same partners, so this one number carries both."]
+  ROW: ["Year effects", "yes", "yes", "yes", "One dummy per year, 2003 to 2024. They absorb Senegal's own GDP and world shocks."]
+  ROW: ["Observations (partner-years)", "3455", "3455", "4362", "OLS drops the 907 partner-years with zero exports because log(0) is undefined. PPML keeps them."]
+  ROW: ["Partners", "193", "193", "201", ""]
+  ROW: ["R squared (PPML: squared correlation of fitted and actual exports)", "0.39", "0.45", "0.61", "Ramondo's world-sample OLS fits were 0.77 (2000) and 0.63 (2024), slide 8."]
+
+====================================================================================================
+ID: gravity-distance-elasticity-by-year   TYPE: line   RUBRIC: ['3.7', 'X1']
+TITLE: Distance elasticity of Senegal's exports, year by year, against the class benchmarks
+SUBTITLE: Cross-section OLS for each year. More negative means distance bites harder
+X: Year   Y: Coefficient on log distance (elasticity, unitless)   UNITS: elasticity
+SOURCES:
+  - CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$ <https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip> (2026-11-07)
+  - World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$) <https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2> (2026-11-07)
+  - World Bank API country list (capital city, latitude, longitude), used for great-circle distances <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+  - World Bank, Senegal country overview <https://www.worldbank.org/en/country/senegal/overview> (2026-11-07)
+  - WTO Trade Policy Review WT/TPR/S/119, Senegal (2003), Chapter I <https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc> (2026-11-07)
+  - World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020) <https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf> (2026-11-07)
+  - World Bank IEG, Senegal Country Assistance Evaluation (2006) <https://documents.worldbank.org/curated/en/254461468166495238/pdf/36286.pdf> (2026-11-07)
+  - WTO Trade Policy Review WT/TPR/S/362, WAEMU members, common report (Sept 2017), list of ECOWAS members <https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf> (2026-11-07)
+  - WTO RTA database, full RTA list export (RTA 36 ECOWAS, RTA 97 WAEMU) <https://rtais.wto.org/UI/ExportAllRTAList.aspx> (2026-11-07)
+  - BCEAO, Presentation de l'UMOA (WAEMU members and the CFA franc) <https://www.bceao.int/fr/content/presentation-de-lumoa> (2026-11-07)
+  - DESTA v2.3 dyadic list of treaties (Sept 2025) <https://www.designoftradeagreements.org/media/filer_public/6a/45/6a454835-eef1-44c4-8af2-5557a9552167/desta_list_of_treaties_02_03_dyads.csv> (2026-11-07)
+  - DESTA v2.3 list of treaties (Sept 2025), ECOWAS withdrawal entry for Mauritania <https://www.designoftradeagreements.org/media/filer_public/5e/11/5e11943b-8871-4e8b-bcb2-8188aa83969c/desta_list_of_treaties_02_03.csv> (2026-11-07)
+NOTE: Each point is a separate OLS on that year's positive export flows, with HC1 standard errors. The core line uses log GDP and log distance only, the same regressors as the class slide (which also has exporter GDP, absorbed here because Senegal is the only exporter). Pooled 2003-2024 estimates with year effects: core -2.37, full -1.17, PPML full -0.61. Class benchmarks: Ramondo's gravity deck (EC391, Oct 27 2026), slide 8, OLS on a world sample with CEPII and UN Comtrade data, distance elasticity -1.12 in 2000 and -1.46 in 2024. Slide 27, Feyrer's Suez Canal study, sea-distance elasticity -0.46. The class estimates are not our data and are shown only for comparison. Sample and distance caveats: see the coefficients table.
+TAKEAWAY: With size and distance only, Senegal's distance elasticity ranges from -2.85 to -1.86 across years (pooled -2.37), which is steeper than both of Ramondo's world-sample estimates (-1.12 for 2000 and -1.46 for 2024, class slide 8) and about 5.2 times Feyrer's Suez sea-distance estimate of -0.46 (slide 27). Adding the border and bloc dummies moves the yearly average from -2.41 to -1.23, because part of what looks like distance is really the West African neighbourhood.
+SERIES: ['Senegal, size and distance only (comparable to class slide 8)(SEN)', '95% band, lower(SEN)', '95% band, upper(SEN)', 'Senegal, full model (border, France, ECOWAS, WAEMU added)(SEN)', 'Ramondo, world sample (class slide 8)()', 'Feyrer, Suez sea-distance estimate (class slide 27)()']
+    Senegal, size and distance only (comparable to class slide 8): x 2003..2024 n=22 first_y=-2.549 last_y=-2.744
+    95% band, lower: x 2003..2024 n=22 first_y=-3.206 last_y=-3.347
+    95% band, upper: x 2003..2024 n=22 first_y=-1.893 last_y=-2.142
+    Senegal, full model (border, France, ECOWAS, WAEMU added): x 2003..2024 n=22 first_y=-1.427 last_y=-1.426
+    Ramondo, world sample (class slide 8): x 2000..2024 n=2 first_y=-1.12 last_y=-1.46
+    Feyrer, Suez sea-distance estimate (class slide 27): x 2000..2024 n=2 first_y=-0.46 last_y=-0.46
+
+====================================================================================================
+ID: gravity-distance-scatter   TYPE: scatter   RUBRIC: ['3.7', 'X1']
+TITLE: Senegal's exports fall with distance, 2024
+SUBTITLE: Each bubble is a partner. Bubble area scales with partner GDP
+X: Great-circle distance from Dakar to partner capital, km (log scale)   Y: Senegal's exports to partner, US$ million (log scale), 2024   UNITS: US$ million, current prices, and km
+SOURCES:
+  - CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$ <https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip> (2026-11-07)
+  - World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$) <https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2> (2026-11-07)
+  - World Bank API country list (capital city, latitude, longitude), used for great-circle distances <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+NOTE: Bubble size is proportional to the square root of partner GDP (current US$), so bubble area scales with GDP. The fitted line is a simple regression of log exports on log distance for 2024 alone, without GDP or dummies, slope -1.81 (HC1 standard error 0.34). The full model's distance elasticity, which holds GDP and the dummies fixed, is -1.17. Sub-Saharan Africa follows the World Bank region list. Sample and distance caveats: see the coefficients table.
+TAKEAWAY: Distance alone explains 11% of the spread in Senegal's 2024 exports across 157 partners, and the five nearest partners (Gambia, Guinea-Bissau, Mauritania, Cabo Verde, Guinea) are all West African. ECOWAS partners hold 0.5% of the GDP of Senegal's export markets but take 33% of its exports, which is gravity at work.
+SERIES: ['Sub-Saharan Africa partners(SEN)', 'Other partners(SEN)', 'Fitted line, exports on distance only (slope -1.81)()']
+    Sub-Saharan Africa partners: x 1082.9..6136.1 n=42 first_y=1310.5641 last_y=0.0011
+    Other partners: x 12275.4..8662.4 n=115 first_y=1027.2881 last_y=0.0
+    Fitted line, exports on distance only (slope -1.81): x 170.9..17557.8 n=2 first_y=385.3037 last_y=0.0873
+
+====================================================================================================
+ID: gravity-partner-residuals   TYPE: bar   RUBRIC: ['3.7', 'X1']
+TITLE: Who buys more than gravity predicts? Senegal's 20 largest markets, 2020-2024
+SUBTITLE: Ratio of observed to predicted exports, averaged over five years. 1 = exactly as predicted
+X: Partner (ISO3 code), ranked by the size-and-distance ratio   Y: Observed / predicted exports (ratio, log scale)   UNITS: ratio
+SOURCES:
+  - CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$ <https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip> (2026-11-07)
+  - World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$) <https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2> (2026-11-07)
+  - World Bank API country list (capital city, latitude, longitude), used for great-circle distances <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+  - World Bank, Senegal country overview <https://www.worldbank.org/en/country/senegal/overview> (2026-11-07)
+  - WTO Trade Policy Review WT/TPR/S/119, Senegal (2003), Chapter I <https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc> (2026-11-07)
+  - World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020) <https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf> (2026-11-07)
+  - World Bank IEG, Senegal Country Assistance Evaluation (2006) <https://documents.worldbank.org/curated/en/254461468166495238/pdf/36286.pdf> (2026-11-07)
+  - WTO Trade Policy Review WT/TPR/S/362, WAEMU members, common report (Sept 2017), list of ECOWAS members <https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf> (2026-11-07)
+  - WTO RTA database, full RTA list export (RTA 36 ECOWAS, RTA 97 WAEMU) <https://rtais.wto.org/UI/ExportAllRTAList.aspx> (2026-11-07)
+  - BCEAO, Presentation de l'UMOA (WAEMU members and the CFA franc) <https://www.bceao.int/fr/content/presentation-de-lumoa> (2026-11-07)
+  - DESTA v2.3 dyadic list of treaties (Sept 2025) <https://www.designoftradeagreements.org/media/filer_public/6a/45/6a454835-eef1-44c4-8af2-5557a9552167/desta_list_of_treaties_02_03_dyads.csv> (2026-11-07)
+  - DESTA v2.3 list of treaties (Sept 2025), ECOWAS withdrawal entry for Mauritania <https://www.designoftradeagreements.org/media/filer_public/5e/11/5e11943b-8871-4e8b-bcb2-8188aa83969c/desta_list_of_treaties_02_03.csv> (2026-11-07)
+NOTE: Ratio = exp(mean of log observed minus log predicted) over 2020-2024, from the pooled OLS models. Partners ranked by total exports over the window, top 20 shown, each with at least three years of positive exports. The size-and-distance model has no dummies, so neighbours and bloc partners show up as large positive gaps. The full model gives the border, France, ECOWAS and WAEMU dummies credit for part of those gaps. Sample and distance caveats: see the coefficients table.
+TAKEAWAY: Relative to size and distance alone, the biggest gaps are Australia (403 times, 98% of it HS 71, Precious stones and metals (mostly gold)), India (185 times, 76% of it HS 28, Inorganic and organic chemicals), United Arab Emirates (93 times, 96% of it HS 71, Precious stones and metals (mostly gold)), single commodities sold to a few distant buyers that no gravity variable captures. For the West African markets the border and bloc dummies close most of the gap: Mali from 86.0 to 1.5 times, Côte d'Ivoire from 17.6 to 1.5 times, Burkina Faso from 14.3 to 1.3 times.
+SERIES: ['Size and distance only(SEN)', 'Full model (border, France, ECOWAS, WAEMU added)(SEN)']
+    Size and distance only: x AUS..GMB n=20 first_y=402.885 last_y=0.991
+    Full model (border, France, ECOWAS, WAEMU added): x AUS..GMB n=20 first_y=125.206 last_y=0.882
+
+====================================================================================================
+ID: gravity-peer-distance-elasticity   TYPE: bar   RUBRIC: ['3.7', 'X1']
+TITLE: How hard does distance bite? Senegal vs peers, 2003-2024
+SUBTITLE: Coefficient on log distance from the same size-and-distance OLS run with each country as the exporter
+X: Exporter   Y: Distance elasticity of exports (coefficient on log distance, unitless)   UNITS: elasticity
+SOURCES:
+  - CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$ <https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip> (2026-11-07)
+  - World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$) <https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2> (2026-11-07)
+  - World Bank API country list (capital city, latitude, longitude), used for great-circle distances <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+NOTE: Same specification for every exporter: log exports on log partner GDP and log distance from the exporter's capital, pooled 2003-2024 with year effects, positive flows, standard errors clustered by partner. Partner universe is every BACI importer with World Bank coordinates and WDI GDP. Coordinate caveats: Cote d'Ivoire's World Bank point is labelled Yamoussoukro but sits at Abidjan, and Mali's point sits 115 km from Bamako. Sample and distance caveats: see the coefficients table. Class benchmarks: Ramondo's gravity deck (EC391, Oct 27 2026), slide 8, OLS on a world sample with CEPII and UN Comtrade data, distance elasticity -1.12 in 2000 and -1.46 in 2024. Slide 27, Feyrer's Suez Canal study, sea-distance elasticity -0.46. Each exporter's estimate, with its 95% confidence interval: Senegal: -2.37 (SE 0.21, 95% CI -2.78 to -1.96), GDP elasticity 0.77, R squared 0.39, N 3455. Côte d'Ivoire: -2.65 (SE 0.24, 95% CI -3.12 to -2.18), GDP elasticity 1.07, R squared 0.50, N 3466. Ghana: -2.32 (SE 0.19, 95% CI -2.69 to -1.95), GDP elasticity 1.32, R squared 0.56, N 3347. Mali: -1.56 (SE 0.32, 95% CI -2.18 to -0.94), GDP elasticity 0.93, R squared 0.33, N 2861.
+TAKEAWAY: Senegal's distance elasticity of -2.37 compares with Côte d'Ivoire -2.65, Ghana -2.32, Mali -1.56. Distance bites harder for Côte d'Ivoire than for Senegal. All four are steeper than the class world-sample estimate of -1.46 for 2024, so for these West African exporters distance matters more than in the world average.
+SERIES: ['Senegal(SEN)', "Côte d'Ivoire(CIV)", 'Ghana(GHA)', 'Mali(MLI)', 'Class benchmark, world sample 2024 (slide 8)()']
+    Senegal: x Senegal..Senegal n=1 first_y=-2.374 last_y=-2.374
+    Côte d'Ivoire: x Côte d'Ivoire..Côte d'Ivoire n=1 first_y=-2.647 last_y=-2.647
+    Ghana: x Ghana..Ghana n=1 first_y=-2.321 last_y=-2.321
+    Mali: x Mali..Mali n=1 first_y=-1.562 last_y=-1.562
+    Class benchmark, world sample 2024 (slide 8): x World, 2024 (class)..World, 2024 (class) n=1 first_y=-1.46 last_y=-1.46
+
+====================================================================================================
+ID: gravity-predicted-vs-observed   TYPE: scatter   RUBRIC: ['3.7', 'X1']
+TITLE: Predicted vs observed exports by partner, 2024
+SUBTITLE: Prediction from the pooled full OLS. Points on the 45-degree line are exactly as gravity predicts
+X: Predicted exports from the gravity model, US$ million (log scale)   Y: Observed exports to partner, US$ million (log scale), 2024   UNITS: US$ million, current prices
+SOURCES:
+  - CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$ <https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip> (2026-11-07)
+  - World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$) <https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2> (2026-11-07)
+  - World Bank API country list (capital city, latitude, longitude), used for great-circle distances <https://api.worldbank.org/v2/country?format=json&per_page=400> (2026-11-07)
+  - World Bank, Senegal country overview <https://www.worldbank.org/en/country/senegal/overview> (2026-11-07)
+  - WTO Trade Policy Review WT/TPR/S/119, Senegal (2003), Chapter I <https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc> (2026-11-07)
+  - World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020) <https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf> (2026-11-07)
+  - World Bank IEG, Senegal Country Assistance Evaluation (2006) <https://documents.worldbank.org/curated/en/254461468166495238/pdf/36286.pdf> (2026-11-07)
+  - WTO Trade Policy Review WT/TPR/S/362, WAEMU members, common report (Sept 2017), list of ECOWAS members <https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf> (2026-11-07)
+  - WTO RTA database, full RTA list export (RTA 36 ECOWAS, RTA 97 WAEMU) <https://rtais.wto.org/UI/ExportAllRTAList.aspx> (2026-11-07)
+  - BCEAO, Presentation de l'UMOA (WAEMU members and the CFA franc) <https://www.bceao.int/fr/content/presentation-de-lumoa> (2026-11-07)
+  - DESTA v2.3 dyadic list of treaties (Sept 2025) <https://www.designoftradeagreements.org/media/filer_public/6a/45/6a454835-eef1-44c4-8af2-5557a9552167/desta_list_of_treaties_02_03_dyads.csv> (2026-11-07)
+  - DESTA v2.3 list of treaties (Sept 2025), ECOWAS withdrawal entry for Mauritania <https://www.designoftradeagreements.org/media/filer_public/5e/11/5e11943b-8871-4e8b-bcb2-8188aa83969c/desta_list_of_treaties_02_03.csv> (2026-11-07)
+NOTE: Her Problem Set 1 method plots predicted against observed trade. Our prediction uses partner GDP, distance, the four dummies and the 2024 year effect from the pooled OLS (positive flows, 2003-2024). The problem set swaps GDPs for exporter and importer dummies at this step, which is not possible with one exporter. Squared correlation between predicted and observed log exports in 2024: 0.45. Sample and distance caveats: see the coefficients table.
+TAKEAWAY: The gravity model explains 45% of the variation in Senegal's log exports across 157 partners in 2024, with 34 partners more than ten times above their prediction and 30 more than ten times below. The three largest markets show how single commodities pull a few partners off the line: Mali at 1.6 times its prediction (61% of it HS 27, Mineral fuels and oils), China at 64.0 times its prediction (57% of it HS 27, Mineral fuels and oils), India at 119.0 times its prediction (67% of it HS 28, Inorganic and organic chemicals).
+SERIES: ['Partners, 2024(SEN)', '45-degree line (observed = predicted)()']
+    Partners, 2024: x 799.267..0.7865 n=157 first_y=1310.5641 last_y=0.0
+    45-degree line (observed = predicted): x 0.0..1310.5641 n=2 first_y=0.0 last_y=1310.5641
+

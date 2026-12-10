@@ -1,0 +1,4 @@
+{"exact_url_date": 661, "url_ok_date_differs": 0, "url_in_notes_only": 0, "url_not_in_manifest": 0, "template_url": 3}
+TEMPLATE | s2-gini | https://api.worldbank.org/v2/sources/2/footnote/<ISO3>~SI.POV.DDAY~YR<year>/metadata?format=json | 2026-11-07 | 
+TEMPLATE | s2-poverty-215 | https://api.worldbank.org/v2/sources/2/footnote/<ISO3>~SI.POV.DDAY~YR<year>/metadata?format=json | 2026-11-07 | 
+TEMPLATE | s2-poverty-300 | https://api.worldbank.org/v2/sources/2/footnote/<ISO3>~SI.POV.DDAY~YR<year>/metadata?format=json | 2026-11-07 | 

@@ -1,0 +1,773 @@
+[
+ {
+  "where": "s2-gdp-levels / GDP, current US$",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-levels / GDP, PPP (current international $)",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-levels takeaway / 2025 GDP bn",
+  "shown": "37.0",
+  "derived": 37.0,
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-levels takeaway / 2025 PPP bn",
+  "shown": "103.4",
+  "derived": 103.4,
+  "raw": "wdi/NY.GDP.MKTP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-levels takeaway / 2025 vs 2005 multiple",
+  "shown": "3.4",
+  "derived": 3.36,
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-levels takeaway / PPP over USD",
+  "shown": "2.8",
+  "derived": 2.795,
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-levels note / years USD GDP fell while real grew",
+  "shown": "2009, 2010, 2012, 2015",
+  "derived": "[2009, 2010, 2012, 2015]; CFA weaker in [2009, 2010, 2012, 2015]",
+  "raw": "wdi/NY.GDP.MKTP.CD, KD.ZG, PA.NUS.FCRF",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers / Senegal",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers / C\u00f4te d'Ivoire",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers / Ghana",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers / Mali",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers / Benin",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers / Burkina Faso",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers / Guinea-Bissau",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers / Niger",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers / Togo",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers / Cabo Verde",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers / The Gambia",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers / Guinea",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers / Liberia",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers / Nigeria",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers / Sierra Leone",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers takeaway / % of CIV",
+  "shown": "37%",
+  "derived": 37.09,
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers takeaway / % of GHA",
+  "shown": "32%",
+  "derived": 32.4,
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers takeaway / x Mali",
+  "shown": "1.2",
+  "derived": 1.231,
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers rank 2024",
+  "shown": "109/200, 14/46",
+  "derived": {
+   "global": 109,
+   "global_n": 200,
+   "regional": 14,
+   "regional_n": 46
+  },
+  "raw": "wdi/NY.GDP.MKTP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-peers note / N economies 2025",
+  "shown": "186",
+  "derived": 186,
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / Senegal",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / C\u00f4te d'Ivoire",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / Ghana",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / Mali",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / Benin",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / Burkina Faso",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / Guinea-Bissau",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / Niger",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / Togo",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / Cabo Verde",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / The Gambia",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / Guinea",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / Liberia",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / Nigeria",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / Sierra Leone",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / Sub-Saharan Africa",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / 2025 value",
+  "shown": "5,463",
+  "derived": 5463,
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp / % of SSA",
+  "shown": "94%",
+  "derived": 94.42,
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp rank 2024",
+  "shown": "160/195, 20/46",
+  "derived": {
+   "global": 160,
+   "global_n": 195,
+   "regional": 20,
+   "regional_n": 46
+  },
+  "raw": "wdi/NY.GDP.PCAP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-ppp note / N 2025 and missing richer",
+  "shown": "185 in 2025; 9 of 10 missing richer",
+  "derived": "N25=185, missing=10, richer=9",
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-macro-ranks / GDP PPP rank 2024",
+  "shown": "102/195, 14/46",
+  "derived": {
+   "global": 102,
+   "global_n": 195,
+   "regional": 14,
+   "regional_n": 46
+  },
+  "raw": "wdi/NY.GDP.MKTP.PP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / Senegal",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / C\u00f4te d'Ivoire",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / Ghana",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / Mali",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / Benin",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / Burkina Faso",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / Guinea-Bissau",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / Niger",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / Togo",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / Cabo Verde",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / The Gambia",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / Guinea",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / Liberia",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / Nigeria",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / Sierra Leone",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / Sub-Saharan Africa",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.PCAP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / 2025 SEN and SSA",
+  "shown": "1,955 vs 1,673",
+  "derived": "1954.7 vs 1673.1",
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd / above SSA every year since 2023",
+  "shown": "2023-2025",
+  "derived": [
+   2023,
+   2024,
+   2025
+  ],
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-gdp-per-capita-usd rank 2024",
+  "shown": "168/200, 20/46",
+  "derived": {
+   "global": 168,
+   "global_n": 200,
+   "regional": 20,
+   "regional_n": 46
+  },
+  "raw": "wdi/NY.GDP.PCAP.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / Senegal",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / C\u00f4te d'Ivoire",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / Ghana",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / Mali",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / Benin",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / Burkina Faso",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / Guinea-Bissau",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / Niger",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / Togo",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / Cabo Verde",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / The Gambia",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / Guinea",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / Liberia",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / Nigeria",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / Sierra Leone",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / Sub-Saharan Africa",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / CAGR 2005-2025 SEN, SSA",
+  "shown": "4.4, 3.5",
+  "derived": "4.436, 3.536",
+  "raw": "wdi/NY.GDP.MKTP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / CAGR 2005-15, 2015-25",
+  "shown": "3.5, 5.4",
+  "derived": "3.523, 5.358",
+  "raw": "wdi/NY.GDP.MKTP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth / per person CAGR, SSA per person, pop",
+  "shown": "1.7, 0.8, about 2.6",
+  "derived": "1.747, 0.837, 2.643",
+  "raw": "wdi/NY.GDP.PCAP.KD, SP.POP.TOTL",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-real-growth rank CAGR 2005-2025",
+  "shown": "45/183, 17/46",
+  "derived": {
+   "global": 45,
+   "global_n": 183,
+   "regional": 17,
+   "regional_n": 46
+  },
+  "raw": "wdi/NY.GDP.MKTP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-macro-ranks / per-capita growth rank",
+  "shown": "89/183, 21/46",
+  "derived": {
+   "global": 89,
+   "global_n": 183,
+   "regional": 21,
+   "regional_n": 46
+  },
+  "raw": "wdi/NY.GDP.PCAP.KD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-macro-ranks / 2025 growth and rank",
+  "shown": "6.7 (SSA 4.1), 20/186, 7/46",
+  "derived": "6.682 (4.139), {'global': 20, 'global_n': 186, 'regional': 7, 'regional_n': 46}",
+  "raw": "wdi/NY.GDP.MKTP.KD.ZG",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2-macro-ranks / 2024 levels SEN and SSA (4 rows)",
+  "shown": "32.2/1989.9, 94.3/7127.9, 1739/1543, 5097/5526",
+  "derived": {
+   "GDP": [
+    32.2,
+    1989.9
+   ],
+   "PPP": [
+    94.3,
+    7127.9
+   ],
+   "PCUSD": [
+    1738.7,
+    1542.7
+   ],
+   "PCPPP": [
+    5097.2,
+    5525.8
+   ]
+  },
+  "raw": "wdi",
+  "status": "match",
+  "note": ""
+ }
+]

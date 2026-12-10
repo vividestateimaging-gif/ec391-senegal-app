@@ -1,0 +1,113 @@
+[
+ {
+  "where": "s2.md L3 / all 48 Sub-Saharan economies",
+  "shown": "48",
+  "derived": 48,
+  "raw": "data/clean/regions.csv (World Bank region list)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2.md L92 / above all three peers on GE and CC",
+  "shown": "GE, CC",
+  "derived": [
+   "GE",
+   "CC"
+  ],
+  "raw": "wgi/GOV_WGI_*.EST",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2.md L92 / Ghana above on the other four, CIV above on RQ (8 of 48), Mali 48 of 48 on PV",
+  "shown": "VA, PV, RQ, RL; RQ 8; Mali PV 48",
+  "derived": "Ghana above on ['VA', 'PV', 'RQ', 'RL']; CIV above on ['RQ'] (RQ 8); Mali PV 48",
+  "raw": "wgi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2.md L94 + s2-wgi-ranks takeaway / regional rank improved since 2005 on 4 (VA, PV, GE, CC), slipped on 2 (RQ, RL)",
+  "shown": "4 and 2",
+  "derived": "improved ['VA', 'PV', 'GE', 'CC'], slipped ['RQ', 'RL']",
+  "raw": "wgi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2.md L80 / above the Sub-Saharan average on all six (2025 score)",
+  "shown": "6 of 6",
+  "derived": 6,
+  "raw": "wgi/GOV_WGI_*.SC",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2.md L80 / best regional ranks GE and CC (6 of 48), weakest PV (16 of 48)",
+  "shown": "GE, CC 6; PV 16",
+  "derived": "best 6 on ['GE', 'CC'], worst 16 on ['PV']",
+  "raw": "wgi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2.md L61 / Public Services is the pillar furthest below the 100-economy average (53.8)",
+  "shown": "PS, 53.8",
+  "derived": "PS; gaps {'RF': 1.1, 'PS': -9.8, 'OE': -3.1}; PS mean 53.82",
+  "raw": "wdi/IC.BRE.P*",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2.md L64 / best topic Labor (4 of 27), worst Business Entry (14 of 27)",
+  "shown": "Labor 4, Business Entry 14",
+  "derived": "best ['Labor'] 4, worst ['Business Entry'] 14",
+  "raw": "wdi/IC.BRE.*.OS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2.md L70 / B-READY covers 27 of the 48 Sub-Saharan economies, 100 economies",
+  "shown": "27 of 48, 100",
+  "derived": "27 of 48, 100",
+  "raw": "wdi/IC.BRE.P1.RF",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2 takeaways L40 / DB score file 191 economies, 190 ranked, Liechtenstein scored not ranked, all-score rank 124",
+  "shown": "191, 190, Liechtenstein, 124",
+  "derived": "191, 190, ['Liechtenstein'], 124",
+  "raw": "doing_business/IC.BUS.EASE*.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2.md L74 / DB 2020 ranks CIV 110, GHA 118, MLI 148 of 190",
+  "shown": "110, 118, 148",
+  "derived": [
+   110,
+   118,
+   148
+  ],
+  "raw": "doing_business/IC.BUS.EASE.XQ.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s2 takeaways L43 / LPI overall ranks equal official in every edition Senegal is in",
+  "shown": "0 differences",
+  "derived": "0 differences []",
+  "raw": "lpi source66 scores vs LP.LPI.OVRL.RK csv",
+  "status": "match",
+  "note": "official ranks only for economies with an iso3 in the bulk CSV"
+ },
+ {
+  "where": "s2 takeaways L43 / LPI 2018: 4 component ranks differ (exact ties), Senegal not among them",
+  "shown": "4, not SEN",
+  "derived": "4: [('CUST', 'TCD', 133, 134), ('CUST', 'COM', 71, 72), ('CUST', 'PER', 85, 86), ('CUST', 'ZWE', 145, 146)]",
+  "raw": "lpi",
+  "status": "match",
+  "note": ""
+ }
+]

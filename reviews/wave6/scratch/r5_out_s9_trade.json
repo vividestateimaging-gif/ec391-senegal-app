@@ -1,0 +1,122 @@
+[
+ {
+  "where": "s9-export-mix / Crude oil (HS 2709)",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_sen_hs6 (2019-2024) + comtrade previews SEN 2025 (TOTAL, AG2, HS2709-2711)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-export-mix / Petroleum gas (HS 2711)",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_sen_hs6 (2019-2024) + comtrade previews SEN 2025 (TOTAL, AG2, HS2709-2711)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-export-mix / Refined petroleum products (HS 2710)",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_sen_hs6 (2019-2024) + comtrade previews SEN 2025 (TOTAL, AG2, HS2709-2711)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-export-mix / Other fuels (rest of HS 27)",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_sen_hs6 (2019-2024) + comtrade previews SEN 2025 (TOTAL, AG2, HS2709-2711)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-export-mix / Fish (HS 03)",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_sen_hs6 (2019-2024) + comtrade previews SEN 2025 (TOTAL, AG2, HS2709-2711)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-export-mix / Gold and precious metals (HS 71)",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_sen_hs6 (2019-2024) + comtrade previews SEN 2025 (TOTAL, AG2, HS2709-2711)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-export-mix / Everything else",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_sen_hs6 (2019-2024) + comtrade previews SEN 2025 (TOTAL, AG2, HS2709-2711)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-export-mix takeaway / crude+gas 0.4% (2023), 13.6% (2024) BACI, 28.5% (2025, Senegal's report); total 10.0bn (2025); non-oil 4.2, 4.3, 5.7bn (2023-25, Senegal's report)",
+  "shown": "0.4, 13.6, 28.5, 10.0, 4.2, 4.3, 5.7",
+  "derived": "0.41, 13.62, 28.47, 9.974, 4.182, 4.257, 5.674",
+  "raw": "BACI clean + comtrade previews",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-export-mix note / BACI 2024 total 6.83bn, crude 0.92bn; Senegal's report 6.31, 0.76bn; crude alone 13.5% (2024 BACI), 26.4% (2025 report); HS 271113 >= 98.7% of HS 2711 every year 2019-2024",
+  "shown": "6.83, 0.92, 6.31, 0.76, 13.5, 26.4, 98.7",
+  "derived": "6.828, 0.919, 6.310, 0.764, 13.45, 26.37, min 98.72",
+  "raw": "BACI clean HS6 + comtrade",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-oil-exports / Ghana (BACI)",
+  "shown": "all 20 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_world_hs2 (GHA)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-oil-exports / Senegal (BACI to 2024, Senegal's own report for 2025)",
+  "shown": "all 7 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean trade_world_hs2 (SEN 2019-2024) + comtrade 2025 (AG2 27 / TOTAL)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-oil-exports takeaway+note / GHA 2.0 (2010) -> 21.9 (2011); 9.3-26.5 over 2011-2024; gold top chapter 14 of 14 years, fuels none; non-fuel 5.1bn (2005-09) -> 14.0bn (2012-15); HS 7108 >= 98.2% of ch.71; gold+cocoa 66.9-83.3%; SEN 18.7 (2023), 31.0 (2024), 43.2 (2025)",
+  "shown": "2.0, 21.9, 9.3-26.5, 14/14, 5.1, 14.0, 98.2, 66.9-83.3, 18.7, 31.0, 43.2",
+  "derived": "2.00, 21.89, 9.28-26.55, gold top 14/14 (fuel top 0), 5.077, 13.987, min 7108 share 98.21, 66.90-83.33, 18.71, 31.04, 43.23",
+  "raw": "BACI clean hs2/hs4 + comtrade",
+  "status": "match",
+  "note": "non-fuel values in billion US$"
+ },
+ {
+  "where": "s9-ghana-before-after / rows 1-2 (HS27 share of goods exports; exports other than fuels, bn US$), 10 cells",
+  "shown": "['3.9', '21.9', '19.6', '17.0', '43.2'] / ['5.1', '11.8', '14.0', '4.6', '5.7']",
+  "derived": "[np.float64(3.91), np.float64(21.89), np.float64(19.64), np.float64(17.04), 43.23] / [np.float64(5.08), np.float64(11.83), np.float64(13.99), np.float64(4.63), 5.66]",
+  "raw": "BACI clean + comtrade 2025",
+  "status": "match",
+  "note": "window averages of yearly values"
+ },
+ {
+  "where": "s9-oil-destinations / crude (9 bars) and fish (7 bars) by partner, million US$ (BACI 2024)",
+  "shown": "16 bars",
+  "derived": "all equal",
+  "raw": "BACI clean trade_sen_hs6 (2024, exports)",
+  "status": "match",
+  "note": "crude 'All others' = partners below 0.5% of crude; fish 'All others' = rest of fish total"
+ },
+ {
+  "where": "s9-oil-destinations takeaway+note / crude: total 919m, 13 partners; China 63.5, Europe 27.6, US 8.2, SSA 0.7, NLD 9.4, ESP 8.3, ITA 3.5; fish: total 422m, Europe 40.2, SSA 38.5, CIV 23.9",
+  "shown": "919, 13, 63.5, 27.6, 8.2, 0.7, 9.4, 8.3, 3.5; 422, 40.2, 38.5, 23.9",
+  "derived": "918.6, 13, 63.49, 27.62, 8.18, 0.71, 9.42, 8.32, 3.52; 422.0, 40.17, 38.52, 23.90",
+  "raw": "BACI clean (Europe = World Bank Europe & Central Asia region; SSA = World Bank region)",
+  "status": "match",
+  "note": "'Europe' for fish is the World Bank Europe & Central Asia region (includes Turkey 3.2m and Georgia 0.2m, excludes Malta); a geographic Europe gives 39.4% instead of 40.2%"
+ }
+]

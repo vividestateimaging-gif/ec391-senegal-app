@@ -1,0 +1,94 @@
+[
+ {
+  "where": "G1.3 / every chart whose axis or units are '% of GDP' cites WDI (GDP basis) or states the D2 exception in its note",
+  "shown": "17 charts",
+  "derived": "WDI-based: ['s3-current-account', 's3-exports-imports-gdp', 's3-goods-balance-peers', 's3-openness', 's3-openness-rank', 's3-services-balance-peers', 's4-resource-rents', 's6-greenfield-ma-peers', 's6-inflows-gdp', 's6-inward-stock-gdp', 's6-outflows-gdp', 's6-outward-stock-gdp', 's6-rank-table', 's9-sector-shares']; D2 exception stated: ['s9-current-account', 's9-debt', 's9-fiscal-balance']; neither: []",
+  "raw": "charts/*.json",
+  "status": "match",
+  "note": "s6 shares recomputed on WDI GDP in block s6; s9 exceptions are D2 (IMF/WB/BCEAO own ratios, footnoted)"
+ },
+ {
+  "where": "D2 / s9-current-account footnotes its non-WDI GDP basis",
+  "shown": "footnote",
+  "derived": " This chart is an exception, with each source's own ratio on its own GDP: WDI's current account series for Senegal stops in 2023 (chart s3-current-account), the IMF and World Bank series here come onl",
+  "raw": "charts/s9-current-account.json",
+  "status": "match",
+  "note": "D2 allows the exception for section 9 debt and current account ratios"
+ },
+ {
+  "where": "D2 / s9-debt footnotes its non-WDI GDP basis",
+  "shown": "footnote",
+  "derived": " This chart is an exception: each ratio is the IMF's or the World Bank's own, on its own GDP, because the approved files give these debt series only as shares of GDP, not as amounts in a currency.",
+  "raw": "charts/s9-debt.json",
+  "status": "match",
+  "note": "D2 allows the exception for section 9 debt and current account ratios"
+ },
+ {
+  "where": "D2 / s9-fiscal-balance footnotes its non-WDI GDP basis",
+  "shown": "footnote",
+  "derived": " This chart is an exception: each ratio is the IMF's or the World Bank's own, on its own GDP, because the approved IMF and World Bank files give these revenue and balance series only as shares of GDP,",
+  "raw": "charts/s9-fiscal-balance.json",
+  "status": "match",
+  "note": "D2 allows the exception for section 9 debt and current account ratios"
+ },
+ {
+  "where": "G3.4 (D2 widened) / s9-what-to-watch shows IMF and World Bank % of GDP readings; G3.4 asks for the source-GDP footnote on every section 9 chart",
+  "shown": "4 rows with % of GDP",
+  "derived": "note states the GDP basis: False (only the BCEAO primary-income ratio says its GDP: 'divided by BCEAO's nominal GDP')",
+  "raw": "charts/s9-what-to-watch.json",
+  "status": "flag",
+  "note": "Wording/rule gap, not a wrong number: the debt (127.7%), current account (-1.2%, -5.5%) and revenue (20.3%) readings are IMF/World Bank ratios on their own GDP, as their source charts footnote"
+ },
+ {
+  "where": "G1.4 / s6 FDI flow and stock charts with 2025 points say 'preliminary' and set preliminary_x (lighter 2025 style)",
+  "shown": "5 charts",
+  "derived": {
+   "s6-inflows-gdp": [
+    true,
+    [
+     2025
+    ],
+    true
+   ],
+   "s6-inflows-usd": [
+    true,
+    [
+     2025
+    ],
+    true
+   ],
+   "s6-inward-stock-gdp": [
+    true,
+    [
+     2025
+    ],
+    true
+   ],
+   "s6-outflows-gdp": [
+    true,
+    [
+     2025
+    ],
+    true
+   ],
+   "s6-outward-stock-gdp": [
+    true,
+    [
+     2025
+    ],
+    true
+   ]
+  },
+  "raw": "charts/s6-*.json",
+  "status": "match",
+  "note": "s6-greenfield-ma (announced projects and net M&A deals, not balance of payments FDI) is outside G1.4; s6-rank-table shows the 2025 row only next to final-data rows"
+ },
+ {
+  "where": "Ranks / every chart rank block has N for each rank it gives, and the chart says what 1 means (rank label, takeaway, note or subtitle)",
+  "shown": "42 rank blocks",
+  "derived": "all have N and state the direction",
+  "raw": "charts/*.json",
+  "status": "match",
+  "note": "rank values, N and region re-derived in each section block (SSA from regions.csv with keep_default_na=False, aggregates excluded)"
+ }
+]

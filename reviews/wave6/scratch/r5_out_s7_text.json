@@ -1,0 +1,522 @@
+[
+ {
+  "where": "s7-restrictions / groundnut export duty CFAF 15/kg in shell, 40/kg shelled, from January 2017",
+  "shown": "para 3.38",
+  "derived": "1 hits at paras ['3.38']: ...4 3.2.2 Export taxes, duties and levies 3.38. Since January 2017, exit duty amoun ting to CFAF 15/kg has been imposed on exports of groundnuts in the shell and CFAF 40/kg on shelled groundnuts. 25 This measure is intended to boost local processing, to guara...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-restrictions / onion imports frozen January-August, potato January-June",
+  "shown": "para 3.27",
+  "derived": "1 hits at paras ['3.27']: ...sfactorily. The import freeze generally occurs from January to June for potatoes and from January to August for onions. 3.28. Approval or authorization h as to be obtained to import some products (Table 3.2)....",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-restrictions / price-trigger import tax (TCI) on milk, juices, sugar, tomatoes, wheat flour",
+  "shown": "para 3.31",
+  "derived": "3 hits at paras ['3.17', '3.31']: ...nity duties and taxes (commo n report, sections 3.1.4 and 3.1.5). The special import tax (TCI) is levied on some food products when their import price falls below the trigger price (s...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-restrictions / state gets free 10% stake in mining companies, up to 25% more",
+  "shown": "para 4.31",
+  "derived": "1 hits at paras ['4.31']: ... resources of the soil and subsoil in Senegal belong to the State, which has a right to a free 10% share in the equity capital of any exploitation company for the entire lifetime of the mi...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-bound-applied note + s7-restrictions / 115 tariff lines applied above the binding; right to renegotiate in 2015",
+  "shown": "para 3.19",
+  "derived": "1 hits at paras ['3.19']: ...% to 30%. With a maximum CET at 35%, the rates applied by Senegal exceed bound levels for 115 tariff lines (common report, section 3.1.4.1). Senegal bound \"other duties and taxes\" on imports at 15...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-restrictions / 2015 Maritime Fisheries Code: licence, observer, monofilament ban",
+  "shown": "para ['4.23', '4.27']",
+  "derived": "1 hits at paras ['4.27']: ...ides, among other things, for the consideration of port State measures 9, bans the use of monofilament nets, and obliges foreign vessels engaged in industrial fishing to take on board an obser...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-restrictions / scrap metal export ban since May 2013",
+  "shown": "para 3.39",
+  "derived": "1 hits at paras ['3.39']: ...ommon report, section 3.2.3), and to multilateral agreements it has signed. The export of scrap metal and ferrous by -products has been banned since May 2013.26 This measure is intended to guarantee supplies of scrap metal for domest ic industry. ...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-restrictions / poultry import ban since 2005",
+  "shown": "para 3.59",
+  "derived": "3 hits at paras ['3.59', '3.63', '4.23']: ...der. 3.59. Most of the SPS measures have not been notified to the WTO. The import of live poultry, edible poultry meat and offal, poultry products, used poultry -breeding equipment and appliances has been banned since 2005. 34 The import of one -day-old chicks for breed ing may be authorized upon submission of ...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-bits-table note / WTO 2017 review: 28 BITs signed, 16 in force",
+  "shown": "para 2.28",
+  "derived": "1 hits at paras ['2.28']: ...n), to 14 % on gross income between CFAF 2.4 and CFAF 3 million. 2.28. Senegal has signed 28 bilateral investment treaties (BITs) of which 16 are currently in force.16 During the review period, BITs were concluded with Canada (signed in 2014, in effect s...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-sez-regime / free export enterprise: firms had to export 80% of output",
+  "shown": "para ['2.30', '2.25', '3.4']",
+  "derived": "2 hits at paras ['3.4', '4.65']: ...mpensating products. The free export enterprises regime, with the obligation to re-export 80% of output, has expired (section 2.4.3). 3.5. Customs clearance is handled through the c o...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-sez-regime / EFE corporate tax 15% against 30% normally",
+  "shown": "para ['2.30', '2.25', '3.4']",
+  "derived": "2 hits at paras ['2.25', '3.19']: ...r community provisions (common report sectio n 2). In 2013, it was readjusted from 25% to 30%, with a reduced 15% rate for free export enterprises. The minimum flat rate tax (IMF), which is payable in th...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-sez-regime / ZESI 2007 near Blaise Diagne airport, toll highway, weak governance",
+  "shown": "para 2.33",
+  "derived": "3 hits at paras ['2.33', '4.106', '4.110']: ...ncessions. The ZESI is therefore located close to a new international airport (the future Blaise Diagne International Airport), and will be linked with Dakar by a toll highway. Eligible activit...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-sez-regime / tax exemptions CFAF 64.0 billion in 2013 (4.8% of fiscal revenue)",
+  "shown": "para 3.44",
+  "derived": "2 hits at paras ['3.44', '4.17']: ...less otherwise indicated) 2009 2010 2011 2012 2013 Total exemptions 64.7 87.8 107.6 122.1 64.0 - Mining Code 18.2 60.1 82.9 102.0 41.0 - Petroleum Code 0.1 0.1 3.4 1.7 9.0 - Exempt tra...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-sez-regime / exemptions peaked at 122.1 billion (2012); Mining Code 41.0 billion (Table 3.3)",
+  "shown": "stated",
+  "derived": "1 hits at pages [26]: ...on, unless otherwise indicated) 2009 2010 2011 2012 2013 Total exemptions 64.7 87.8 107.6 122.1 64.0 - Mining Code 18.2 60.1 82.9 102.0 41.0 - Petroleum Code 0.1 0.1 3.4 1.7 9.0 - Exempt transactions 3.6 7.6 8.2 3.2 n.a. - Suspension of VAT 42.8 20.0 13.3 15.2 14.0 Total, in % of fiscal revenue 6.0% 7.3% 8.4% 9.0% 4.8% n.a. Not available. Source: Information provided by the Directorate-General of Taxation and Domains. 3.45. Until 2013, tax incentives involved a dual system that distinguished between the ordinary law applicable to special regimes such as the Investment Code, the ...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-sez-regime / Law 2017-06 (January 2017): several zones, target sectors; up to 25 years, 15% tax",
+  "shown": "para 2.34",
+  "derived": "1 hits at paras ['2.34']: ... Enterprises approved under the ZES regime may be granted tax and customs concessions for up to 25 ye ars.23 These include: imports of goods, raw materials and equipment free of all duties and ta...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-sez-regime / Diass zone May 2017: CFAF 100 million, 150 direct jobs, 60% of turnover exported",
+  "shown": "para 2.35",
+  "derived": "1 hits at paras ['2.35']: ...nder the ZES regime. 24 The zone is dedicated to enterprises with a minimum investment of CFAF 100 million and which are able to create at least 150 direct jobs during their first year of operation. These enterprises undertake to generate at least 60...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-sez-regime / Diass 60% of turnover from exports",
+  "shown": "para 2.35",
+  "derived": "5 hits at paras ['1.3', '2.35', '4.11', '4.24', '4.33']: ...vered. 1.3. The Senegalese economy is largely built on services, which account for around 60 % of GDP, including public administration. The mai n commercial services are commerce, with...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7.md L145 / free zone and SEZ regimes 'the main tools for promoting exports in Senegal'",
+  "shown": "para 3.42",
+  "derived": "1 hits at paras ['3.42']: ...42. The free zone regime and, since 2017, the Special Economic Zone (ZES) regime, are the main tools for promoting exports in Senegal (section 2.4.3). 24 These are (tariff reference in brackets): sugar (1701); do...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7.md L145 / APIX issues approvals under the Investment Code and the EFE regime",
+  "shown": "para 2.30",
+  "derived": "5 hits at paras ['2.23', '2.30', '2.33', '3.67']: ...k for the supervision of businesses comprises the Ag ency for Investment and Major Works (APIX), the Senegalese Export Promotion Agency (section 3.2.2), and the SME Development and Man...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7.md L99 / Senegal notified it has no import licensing regime",
+  "shown": "para 3.26",
+  "derived": "3 hits at paras ['2.2', '3.26']: ...2009 Gaseous fuels - specifications for butane G/TBT/N/SEN/7, 27 August 2009 Agreement on Import Licensing Procedures (3) Notification under Article 7.3 of the Agreement on Import Licensing Proced...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7.md L99 / approval needed to import food, medicines, gold, arms",
+  "shown": "para 3.28",
+  "derived": "1 hits at paras ['3.28']: ...ages Import declaration for food products (DIPA) Directorate of Internal Trade Veterinary medicines Endorsement Validity: 5 years Directorate of Veterinary Services Pharmaceuticals Endorsement Validity: 5 years Directorate of Pharmacies and Medicines Gold Approval: 1 year Ministry of the Economy and Finance Arms and ammunition Authorization Ministry of the Interior Transmitter-receiver apparatus Appr...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-market-access note / end-2016: 348 Senegalese firms approved, 1,478 products",
+  "shown": "para 3.15",
+  "derived": "1 hits at paras ['3.15']: ...egalese Export Promotion Agency for exports going outside this area. A t the end of 2016, 348 Senegalese companies had been approved for the community preferential regime with a total of 1,478 products. 9 Online information from Cotecna, viewed at: http://www.cotecna.com/~/media/Do...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-market-access note / zone firms import inputs duty-free",
+  "shown": "para 2.34",
+  "derived": "1 hits at paras ['2.34']: ...sions for up to 25 ye ars.23 These include: imports of goods, raw materials and equipment free of all duties and taxes levied at the customs cordon (except for community levies); the application of a reduced 15 % corporation tax rate; an...",
+  "raw": "data/raw/wto/T1.6/wto_tpr_s362_annex7_senegal_2017.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-market-access note / goods inside WAEMU pay the normal duty unless they originate",
+  "shown": "para ['3.24', '3.34']",
+  "derived": "74 hits at paras ['1.5', '2.1', '2.12', '2.19', '2.21', '3.101', '3.124', '3.17']: ...........................................................................36 3.1.3 Rules of origin ............................................................................................",
+  "raw": "data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-market-access + s7-integration-stages / rule of origin: change of 4-digit heading or 30% value added",
+  "shown": "para 3.35",
+  "derived": "16 hits at paras ['2.19', '3.137', '3.35', '3.66', '4.19', '4.95', None]: ...s and exemptions made necessary by relatively high corporation tax, amounting to 25 % and 30 % of the profits, as provided in the community provisions. In addition, problems of electri...",
+  "raw": "data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-market-access note / goods with duty-free inputs qualify only once duties paid",
+  "shown": "para 3.36",
+  "derived": "1 hits at paras ['3.36']: ...on or partial or total exemption from entry duty on the inputs (for example, free zones), unless the MFN duties and taxes due have been pai d. At 31 December 2015, 4,491 industrial or manufactured products from 952 WAEMU firms bene...",
+  "raw": "data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-market-access note / 'considerably limit its scope'",
+  "shown": "para 3.48",
+  "derived": "1 hits at paras ['3.48']: ... as originating, but the implementation of this provision has encountered pro blems which considerably limit its scope (section 3.1.3). Tariff preferences are also given under the \"interim\" Economic...",
+  "raw": "data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-cet-bands note / ECOWAS CET has 5 bands (0, 5, 10, 20, 35%)",
+  "shown": "para 3.43",
+  "derived": "11 hits at paras ['1.13', '1.8', '3.41', '3.43', '4.2', '4.29', '4.95', None]: ...here it came into force in October 2016. It comprises five bands (zero, 5 %, 10%, 20% and 35%) and replaced the WAEMU tariff, which had been in force since 2004. For 90 % of tariff li...",
+  "raw": "data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-cet-bands note + s7-integration-stages / CET in effect from 1 January 2015",
+  "shown": "para 3.40",
+  "derived": "3 hits at paras ['3.40', '3.52', '4.43']: ...2000. 27 The ECOWAS CET has been applied by all member States since it came into force on 1 January 2015, with the exception of Guinea-Bissau, which has applied it since 30 September 2016. 20 On...",
+  "raw": "data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-integration-stages / goods still do not move freely: informal taxes, checkpoints",
+  "shown": "para ['2.11', '2.12']",
+  "derived": "2 hits at paras ['2.12', '4.15']: ...OPA) has enabled the Commission to monitor member States' efforts to reduce the number of roadblocks on the main inter -State road corridors, thereby reducing illegal trade levies. The 26 t...",
+  "raw": "data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-integration-stages / single currency first targeted for 2020",
+  "shown": "para 2.16",
+  "derived": "9 hits at paras ['2.16', '2.19', '3.31', '3.54', '4.62', '4.92', None]: ...ber States, if needed, to adjust over a transitional period of five years until 1 January 2020. 11. This supplementary provision comprises an import adjustment tax, which allows tariff...",
+  "raw": "data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7.md L55 / EBA for LDCs; US can declare a country ineligible for AGOA",
+  "shown": "para ['2.21', '2.22']",
+  "derived": "9 hits at paras ['1.20', '2.22', '2.23', '2.26']: ...country 's share in WAEMU exports has not increased despite implementation of the African Growth and Opportunity Act ( AGOA). The Commission explains this by the low supply capacity of local companies, ...",
+  "raw": "data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7.md L173 / WTO 2017 review dates the WAEMU Treaty 11 January 1994",
+  "shown": "para 2.8",
+  "derived": "1 hits at paras ['2.8']: ...ents the West African Monetary Union (WAMU) (section 1.2). The WAEMU Treaty was signed on 11 January 1994 by all member States except the Republic of Guinea -Bissau, which acceded to it on 5 Marc...",
+  "raw": "data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-bound-applied note / applied rates above 15% are international peaks (Table 3.7 notes)",
+  "shown": "page 40",
+  "derived": "1 hits at pages [40]: ... tariff peaks are duties exceeding three times the overall simple average applied rate. b International tariff peaks are duties that exceed 15%. c Nuisance rates are those greater than zero, but less than or equal to 2%. Note: The 2...",
+  "raw": "data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-agreements / Cotonou one-way EU trade preferences ended on 31 December 2007 (WTO review)",
+  "shown": "stated",
+  "derived": "2 hits at pages [26]: ...untries (excluding South Africa) to enter on a duty -free and non -reciprocal basis up to 31 December 2007.19 Development aid is provided by the European Development Fund (EDF), to supplement the ...",
+  "raw": "data/raw/wto/t17_wto_tpr_WT-TPR-S-362_main_waemu_2017_s362-00_e.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-agreements / West Africa EPA initialled on 30 June 2014; WTO lists it as under negotiation",
+  "shown": "30 June 2014",
+  "derived": "The EU would like to inform the WTO Members that on 30 June 2014 it has initialled an Economic Partnership Agreement with 16 West African States (Benin, Burkina Faso, Cape Verde, Ivory Coast, Gambia, ",
+  "raw": "data/raw/wto_rta/WTO_RTA_AllRTAs_export_2026-11-07.xlsx (Remarks)",
+  "status": "match",
+  "note": "the WTO TPR 2017 (WAEMU report, para 2.20) says 'In June 2014, one such EPA was signed'; the site's 'initialled' follows the WTO RTA record"
+ },
+ {
+  "where": "s7-agreements / CEAO signed 1973 (DESTA year, per the note's date rule)",
+  "shown": "1973",
+  "derived": "DESTA year 1973; BCEAO chronology (cited in the same row) dates the CEAO treaty signature to 3 June 1972, in force January 1974 (PDF p.50)",
+  "raw": "desta_list_of_treaties_02_03.csv + BCEAO_Chronologie_UMOA_ed_oct_2025.pdf",
+  "status": "flag",
+  "note": "Traces to DESTA as the note's rule says, but the row's own BCEAO source gives a different signing year. Low stakes (historical row); a footnote or 'DESTA' label would remove the ambiguity"
+ },
+ {
+  "where": "s7-integration-stages note / WTO factual presentation: 40% value added rule; Council of Ministers may change percentages",
+  "shown": "stated",
+  "derived": "1 hits at pages [2]: ...he total raw material used in the production process and when the value added is at least 40% of the ex -factory price of the industrial product . T hese percentages may be modified b...",
+  "raw": "data/raw/wto_docs/WTO_RTA_factual_presentation_WAEMU.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-integration-stages note / Council of Ministers may change these percentages",
+  "shown": "stated",
+  "derived": "2 hits at pages [2, 3]: ...e ex -factory price of the industrial product . T hese percentages may be modified by the Council of Ministers. The originating status is proved by a \"certificate of or igin\" issued by the competent a...",
+  "raw": "data/raw/wto_docs/WTO_RTA_factual_presentation_WAEMU.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-restrictions / Senegal among 7 LDCs with new investor-state cases in 2025",
+  "shown": "page 111",
+  "derived": "12 hits at pages [111, 137, 138, 190, 191, 216, 218, 220]: ...ech projects (Viet Nam). Several countries also enhanced digital investment facilitation: Senegal established a digital investment platform, Mauritania expanded its digital one-stop shop,...",
+  "raw": "data/raw/unctad_wir/t17_unctad_wir2026_en.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-restrictions / 2016 Mining Code: 5% royalty on raw phosphate, 1.5% on phosphoric acid; reference price since 2024",
+  "shown": "page 138",
+  "derived": "10 hits at pages [138]: ...lty structure that varies by mineral and by the degree and location of processing. In the phosphate value chain, the Code applies a 5 per cent royalty to phosphate rock and a 1.5 per cen...",
+  "raw": "data/raw/unctad_wir/t17_unctad_wir2026_en.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-sez-regime / 2025 New Investment Code: Strategic Investment Regime, Socially Responsible Investment regime",
+  "shown": "page 191",
+  "derived": "2 hits at pages [191]: ...fferentiated by location, while two special regimes introduce more selective support. The Strategic Investment Regime targets projects based on criteria such as location outside Dakar, alignment with strateg...",
+  "raw": "data/raw/unctad_wir/t17_unctad_wir2026_en.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-investment-provisions note / AfCFTA Investment Protocol: BITs between parties ended within 5 years",
+  "shown": "page 171",
+  "derived": "15 hits at pages [101, 103, 105, 115, 146, 171, 18, 23]: ... flows to developed economies remained 13 per cent below their average over the previous 15 years. By contrast, flows to developing economies increased by 2 per cent to just above $901 bi...",
+  "raw": "data/raw/unctad_wir/t17_unctad_wir2026_en.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-rank-exclusions / WIR 2026 ch. I: conduit flows through major European financial centres (Switzerland, Ireland)",
+  "shown": "page 17",
+  "derived": "8 hits at pages [15, 17, 179, 28, 30]: ...y 11 per cent in developed economies and by 2 per cent in developing economies. Excluding conduit flows through major European financial centres, global FDI increased 4 per cent after two...",
+  "raw": "data/raw/unctad_wir/t17_unctad_wir2026_en.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-rank-exclusions / WIR 2026 ch. I: United Kingdom a large market and an investment hub",
+  "shown": "page 30",
+  "derived": "32 hits at pages [104, 111, 134, 137, 153, 176, 209, 21]: ... shifts in GVCs. The composition of top recipient economies shifted modestly in 2025. The United Kingdom replaced Egypt, reducing the number of developing economies in the list from 11 to 10. At...",
+  "raw": "data/raw/unctad_wir/t17_unctad_wir2026_en.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-sez-regime / Senegal among early African countries with export zones (1970s)",
+  "shown": "page 164",
+  "derived": "10 hits at pages [101, 164, 165, 172, 228, 230, 232, 234]: ...nds 65   FDI /f_lows, top 5 host economies, 2018 (Value and change) Togo Cambodia Liberia Senegal .. -28.4% +7.9% +55.2% -11.3% Flows, by range Above $2.0 bn $1.0 to $1.9 bn $0.5 to $0.9 ...",
+  "raw": "data/raw/unctad_wir/t17_unctad_wir2019_en.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-restrictions / January 2019 petroleum code: national interests and local content",
+  "shown": "page 101",
+  "derived": "1 hits at pages [101]: ...ndatory joint-venture arrangement, for the supply of goods and services. In January 2019, Senegal changed its petroleum code to reinforce the preservation of national interests and local content. (iii) New regulations on access to land and on other industries Several countries adopte...",
+  "raw": "data/raw/unctad_wir/t17_unctad_wir2019_en.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-rank-exclusions / WIR 2019 annex table 1 note a: Caribbean financial centres",
+  "shown": "page 230",
+  "derived": "4 hits at pages [229, 230, 233, 234]: ...9 584 214 -62 158 Caribbean a 1 567 3 551 3 412 3 416 4 377 2 979 -23 -20 133 296 137 167 Anguilla 42b 73b 79b 60b 54b 56b - -15b 11b -2b -1b -1b Antigua and Barbuda 95 b 46b 107b 81b 113b...",
+  "raw": "data/raw/unctad_wir/t17_unctad_wir2019_en.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-rank-exclusions / WIR 2019 ch. I: Netherlands, Luxembourg, Hong Kong, Singapore as investment hubs",
+  "shown": "page 44",
+  "derived": "36 hits at pages [12, 15, 152, 155, 156, 160, 165, 166]: ... and indirect bilateral FDI relationships shows the important role of regional investment hubs in intraregional FDI and in South\u2013South FDI. Indirect investment also has implications f...",
+  "raw": "data/raw/unctad_wir/t17_unctad_wir2019_en.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-rank-exclusions / WIR 2019 ch. I: Mauritius plays the hub role in Africa",
+  "shown": "page 45",
+  "derived": "25 hits at pages [102, 154, 164, 165, 172, 173, 202, 222]: ...China) and Singapore in Asia, are often gateways for investment in the region. In Africa, Mauritius Table I.11. Top 10 FDI links by ultimate investor, estimated bilateral inward stock, 2017...",
+  "raw": "data/raw/unctad_wir/t17_unctad_wir2019_en.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-rank-exclusions / WIR 2019 ch. II: Cyprus a conduit for FDI from third countries",
+  "shown": "page 73",
+  "derived": "13 hits at pages [169, 227, 23, 231, 235, 69, 70, 71]: ...ch trebled in value to $20 billion in 2018, the highest level since 2011. Karo Resources (Cyprus) announced a Source: UNCTAD, cross-border M&A database (www.unctad.org/fdistatistics) and...",
+  "raw": "data/raw/unctad_wir/t17_unctad_wir2019_en.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-bloc-members etc. / Burkina Faso, Mali and Niger leave ECOWAS on 29 January 2025 (BCEAO chronology)",
+  "shown": "page 125",
+  "derived": "1 hits at pages [125]: ...th\u00e8me \u00ab l'Intelligence Artificielle : Opportunit\u00e9s et d\u00e9fis pour les banques centrales \u00bb. 29 janvier \u2013 Le Burkina Faso, le Mali et le Niger quittent officiellement la Communaut\u00e9 \u00c9conomique des \u00c9tats de l'Afrique de l'Ouest (CEDEAO). 17 ju...",
+  "raw": "data/raw/bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-integration-stages note / WAEMU customs union from 1 January 2000 (chronology, PDF p.86)",
+  "shown": "page 86",
+  "derived": "1 hits at pages [86]: ...vrage en trois tomes sur l\u2019\u00abHistoire de l\u2019Union Mon\u00e9taire Ouest Africaine\u00bb. 1er janvier \u2013 Entr\u00e9e en vigueur de l'Union Douani\u00e8re de l'UEMOA. F\u00e9vrier \u2013 Mise en service du site intranet au si\u00e8ge de la BCEAO. Son acc\u00e8s a \u00e9t\u00e9 \u00e9tendu ...",
+  "raw": "data/raw/bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-agreements / CEAO succeeded UDEAO (BCEAO chronology)",
+  "shown": "stated",
+  "derived": "1 hits at pages [50]: ...ue de l'Ouest (CEAO) qui succ\u00e9dera \u00e0 l'Union Douani\u00e8re des Etats de l'Afrique de l'Ouest (UDEAO). Ce trait\u00e9 entrera en vigueur en janvier 1974. 24 avril \u2013 Entr\u00e9e en vigueur de l'accord ...",
+  "raw": "data/raw/bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-restrictions / Q4 2024 groundnut seed export restrictions shifted sales to crude groundnut oil (BCEAO 2024)",
+  "shown": "page 28",
+  "derived": "1 hits at pages [28]: ...s). Il convient de relever que la mise en \u0153uvre, au dernier trimestre 2024, de mesures de restriction \u00e0 l\u2019exportation des graines d\u2019arachide par les Autorit\u00e9s s\u00e9n\u00e9galaises a conduit \u00e0 une baisse mod\u00e9r\u00e9e des ventes de graines, au p...",
+  "raw": "data/raw/bceao/bceao_bdp_peg_senegal_2024.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-agreements / WTO records AGOA from 18 May 2000; Senegal still a beneficiary",
+  "shown": "stated",
+  "derived": "1 hits at pages [0]: ...-2000 52 285 410 United States of America African Growth and Opportunity Act Other PTAs 1 18-May-2000 37 340 840 See also Regional Trade Agreements (RTAs)  ...",
+  "raw": "data/raw/wto/t17_wto_ptadb_senegal_beneficiary_page_2026-11-07.html",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-agreements / EU GSP (which includes EBA) listed for Senegal with no end date",
+  "shown": "stated",
+  "derived": "1 hits at pages [0]: ...69 223 036 Canada Generalized System of Preferences - Canada GSP 1 01-Jul-1974 62 338 124 European Union Generalized System of Preferences - European Union GSP 2 01-Jul-1971 36 224 899 Japan Generalized System of Preferences - Japan GSP 1 01-Aug-1971 63 347 392 Kaz...",
+  "raw": "data/raw/wto/t17_wto_ptadb_senegal_beneficiary_page_2026-11-07.html",
+  "status": "match",
+  "note": "the row has a start date and no end date (the Russian GSP row, by contrast, shows one); EBA itself is a sub-scheme, not named on the page"
+ },
+ {
+  "where": "s7-agreements / Senegal on the WTO least-developed-country list",
+  "shown": "stated",
+  "derived": "1 hits at pages [0]: ...c Lesotho Liberia Madagascar Malawi Mali Mauritania Mozambique Myanmar Nepal Niger Rwanda Senegal Sierra Leone Solomon Islands Tanzania Timor-Leste Togo Uganda Yemen Zambia Four more leas...",
+  "raw": "data/raw/wto/t17_wto_ldc_members_page_2026-11-07.html",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-agreements (official text) / Senegal ratified AfCFTA on 12 March 2019 (African Union list)",
+  "shown": "stated",
+  "derived": "1 hits at pages [1]: ...1/2019 10/02/2019 41 Sahrawi Arab Democratic Republic 21/03/2018 27/04/2019 30/04/2019 42 Senegal 21/03/2018 12/03/2019 02/04/2019 43 Seychelles 21/03/2018 08/07/2021 15/09/2021 44 Sierra Leone 02/07/2018 19/0...",
+  "raw": "data/raw/african_union/36437-sl-AGREEMENT_ESTABLISHING_THE_AFRICAN_CONTINENTAL_FREE_TRADE_AREA_1.pdf",
+  "status": "match",
+  "note": "official text, outside the approved list, labelled on the site"
+ },
+ {
+  "where": "s7-agreements, s7-integration-stages (official text) / Senegal adopted its tariff schedule but has not put it into national law (AfCFTA Secretariat, Sept 2026)",
+  "shown": "not yet in national law",
+  "derived": "S\u00e9n\u00e9gal in step 05 ('adopt\u00e9 des LPCT mais ... pas encore domestiqu\u00e9es'): True; in step 04 (trading): False",
+  "raw": "data/raw/afcfta_secretariat/etat_des_lieux_offres_tarifaires_septembre_2026.txt",
+  "status": "match",
+  "note": "official text, outside the approved list, labelled on the site"
+ },
+ {
+  "where": "s7-bloc-members, s7.md L73 (official text) / of the 15 West African countries in the bloc table, only Ghana and Nigeria trade under the AfCFTA",
+  "shown": "Ghana, Nigeria",
+  "derived": "bloc countries in step 04: ['Ghana', 'Nigeria']",
+  "raw": "data/raw/afcfta_secretariat/etat_des_lieux_offres_tarifaires_septembre_2026.txt",
+  "status": "match",
+  "note": "official text, labelled"
+ },
+ {
+  "where": "s7-agreements (official text) / AGOA extended to 31 December 2028 by Public Law 119-103",
+  "shown": "stated",
+  "derived": "10 hits at pages [15, 6, 8]: ...xpenses\u2019\u2019 may be apportioned up to the rate for operations nec- essary to prepare for the 2028 Olympic Games, and for risk reduc- tion and modification of National Security Systems. SE...",
+  "raw": "data/raw/us_public_law_119_103/PLAW-119publ103.pdf",
+  "status": "match",
+  "note": "official text, labelled"
+ },
+ {
+  "where": "s7-agreements (official text) / Public Law 119-103 approved 2 September 2026",
+  "shown": "stated",
+  "derived": "1 hits at pages [24]: ... Code, is amended by striking \u2018\u2018September 30, 2026\u2019\u2019 and inserting \u2018\u2018December 11, 2026\u2019\u2019. Approved September 2, 2026. VerDate Sep 11 2014 00:23 Sep 18, 2026 Jkt 069139 PO 00103 Frm 00024 Fmt 6580 Sfmt 6580 ...",
+  "raw": "data/raw/us_public_law_119_103/PLAW-119publ103.pdf",
+  "status": "match",
+  "note": "official text, labelled"
+ },
+ {
+  "where": "s7-sez-regime (official text) / Law 2017-07: 3% tax on turnover inside Senegal",
+  "shown": "stated",
+  "derived": "1 hits at pages [3]: ...aires sur le territoire douanier national, il lui est appliqu\u00e9 une taxe suppl\u00e9mentaire de 3% sur cette partie du chiffre d\u2019affaires r\u00e9alis\u00e9 \u00e0 l\u2019int\u00e9rieur des fronti\u00e8res. Toute entrep...",
+  "raw": "data/raw/sez_official/faolex_sen165641.pdf",
+  "status": "match",
+  "note": "official text, labelled"
+ },
+ {
+  "where": "s7.md L45 / IMF SIP: AfCFTA 'remains work in progress' in WAEMU members (para 15)",
+  "shown": "stated",
+  "derived": "1 hits at pages [0]: ...ain protocols (see Trade Law Centre, 2025 ) . 15. AfCFTA implementation, however, remains work in progress both in WAEMU members and other African countries . Some countries have already implement...",
+  "raw": "data/raw/imf_waemu_afcfta/imf_sip_2025_071_elibrary_fulltext.html",
+  "status": "match",
+  "note": ""
+ }
+]

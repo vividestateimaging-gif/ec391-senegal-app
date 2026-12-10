@@ -1,0 +1,58 @@
+[
+ {
+  "where": "s3.md L9 / openness peak 79.4% in 2022 (2003-2025)",
+  "shown": "79.4 (2022)",
+  "derived": "79.40 (2022)",
+  "raw": "wdi/NE.TRD.GNFS.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3.md L81 + takeaways / 2013 export HHI 0.056, rank 21 of 208",
+  "shown": "0.056, 21 of 208",
+  "derived": "0.0557, 21 of 208",
+  "raw": "BACI clean trade_bilateral_totals.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3.md L93 + takeaways / primary commodities 59.4 (2003) to 79.6 (2024)",
+  "shown": "59.4, 79.6",
+  "derived": "59.36, 79.58",
+  "raw": "BACI clean trade_world_hs2.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3 takeaways L21-22 / GHA exports 16.03 bn = 58% of 27.49; MLI 1.26 = 14% of 8.84",
+  "shown": "16.03, 27.49, 58; 1.26, 8.84, 14",
+  "derived": "16.03, 27.49, 58.3; 1.26, 8.84, 14.3",
+  "raw": "BACI clean trade_peers_totals.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3 takeaways L20 / Nicaragua code 558, Nigeria 566",
+  "shown": "558, 566",
+  "derived": "[558], [566]",
+  "raw": "data/raw/baci/country_codes_V202601.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3 takeaways L17 / within 10%: imports 0 of 21 years, exports 11 years",
+  "shown": "0, 11",
+  "derived": "0, 11",
+  "raw": "BACI clean + wdi BoP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s3 takeaways L24 / WDI net G&S = goods net + services net, max relative gap 0.006%",
+  "shown": "0.006%",
+  "derived": "0.0058%",
+  "raw": "wdi BN.GSR.GNFS.CD, BN.GSR.MRCH.CD, BX/BM.GSR.NFSV.CD",
+  "status": "match",
+  "note": ""
+ }
+]

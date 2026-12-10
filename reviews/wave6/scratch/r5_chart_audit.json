@@ -1,0 +1,2695 @@
+[
+ {
+  "id": "gravity-coefficients",
+  "type": "table",
+  "section": "gravity",
+  "title": "Gravity regression for Senegal's exports, 2003-2024",
+  "note_len": 1429,
+  "takeaway_len": 580,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.7",
+   "X1"
+  ],
+  "placed_on": [
+   "gravity"
+  ]
+ },
+ {
+  "id": "gravity-distance-elasticity-by-year",
+  "type": "line",
+  "section": "gravity",
+  "title": "Distance elasticity of Senegal's exports, year by year, against the class benchmarks",
+  "x_label": "Year",
+  "y_label": "Coefficient on log distance (elasticity, unitless)",
+  "note_len": 728,
+  "takeaway_len": 469,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.7",
+   "X1"
+  ],
+  "placed_on": [
+   "gravity"
+  ]
+ },
+ {
+  "id": "gravity-distance-scatter",
+  "type": "scatter",
+  "section": "gravity",
+  "title": "Senegal's exports fall with distance, 2024",
+  "x_label": "Great-circle distance from Dakar to partner capital, km (log scale)",
+  "y_label": "Senegal's exports to partner, US$ million (log scale), 2024",
+  "note_len": 456,
+  "takeaway_len": 316,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.7",
+   "X1"
+  ],
+  "placed_on": [
+   "gravity",
+   "home"
+  ]
+ },
+ {
+  "id": "gravity-partner-residuals",
+  "type": "bar",
+  "section": "gravity",
+  "title": "Who buys more than gravity predicts? Senegal's 20 largest markets, 2020-2024",
+  "x_label": "Partner (ISO3 code), ranked by the size-and-distance ratio",
+  "y_label": "Observed / predicted exports (ratio, log scale)",
+  "note_len": 475,
+  "takeaway_len": 567,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.7",
+   "X1"
+  ],
+  "placed_on": [
+   "gravity"
+  ]
+ },
+ {
+  "id": "gravity-peer-distance-elasticity",
+  "type": "bar",
+  "section": "gravity",
+  "title": "How hard does distance bite? Senegal vs peers, 2003-2024",
+  "x_label": "Exporter",
+  "y_label": "Distance elasticity of exports (coefficient on log distance, unitless)",
+  "note_len": 1169,
+  "takeaway_len": 318,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.7",
+   "X1"
+  ],
+  "placed_on": [
+   "gravity"
+  ]
+ },
+ {
+  "id": "gravity-predicted-vs-observed",
+  "type": "scatter",
+  "section": "gravity",
+  "title": "Predicted vs observed exports by partner, 2024",
+  "x_label": "Predicted exports from the gravity model, US$ million (log scale)",
+  "y_label": "Observed exports to partner, US$ million (log scale), 2024",
+  "note_len": 449,
+  "takeaway_len": 525,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.7",
+   "X1"
+  ],
+  "placed_on": [
+   "gravity"
+  ]
+ },
+ {
+  "id": "s1-enrollment",
+  "type": "bar",
+  "section": "1",
+  "title": "Gross school enrollment by level, latest year",
+  "x_label": "Level of education (year compared)",
+  "y_label": "Gross enrollment ratio, %",
+  "note_len": 546,
+  "takeaway_len": 225,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "1.3"
+  ],
+  "placed_on": [
+   "s1"
+  ]
+ },
+ {
+  "id": "s1-facts-table",
+  "type": "table",
+  "section": "1",
+  "title": "Senegal at a glance",
+  "note_len": 1008,
+  "takeaway_len": 267,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "1.1"
+  ],
+  "placed_on": [
+   "s1"
+  ]
+ },
+ {
+  "id": "s1-growth-decomposition",
+  "type": "line",
+  "section": "1",
+  "title": "Why income per person barely grew: GDP vs population, 1960-2025",
+  "x_label": "Year",
+  "y_label": "Index, 1960 = 100",
+  "note_len": 350,
+  "takeaway_len": 177,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "1.2"
+  ],
+  "placed_on": [
+   "s1"
+  ]
+ },
+ {
+  "id": "s1-hdi-trend",
+  "type": "line",
+  "section": "1",
+  "title": "Human Development Index, 1990-2023",
+  "x_label": "Year",
+  "y_label": "HDI, 0 to 1 (higher is better)",
+  "note_len": 529,
+  "takeaway_len": 152,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "1.3",
+   "G2"
+  ],
+  "placed_on": [
+   "s1"
+  ]
+ },
+ {
+  "id": "s1-human-development-table",
+  "type": "table",
+  "section": "1",
+  "title": "Human development scorecard: Senegal vs Sub-Saharan Africa",
+  "note_len": 917,
+  "takeaway_len": 263,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "1.3",
+   "G2"
+  ],
+  "placed_on": [
+   "s1"
+  ]
+ },
+ {
+  "id": "s1-income-peers",
+  "type": "line",
+  "section": "1",
+  "title": "Real income per person: Senegal vs West African peers, 1960-2025",
+  "x_label": "Year",
+  "y_label": "Real GDP per person, constant 2015 US$",
+  "note_len": 599,
+  "takeaway_len": 260,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "1.2"
+  ],
+  "placed_on": [
+   "s1"
+  ]
+ },
+ {
+  "id": "s1-income-timeline",
+  "type": "line",
+  "section": "1",
+  "title": "Senegal's real income per person, 1960-2025, with key events",
+  "x_label": "Year",
+  "y_label": "Real GDP per person, constant 2015 US$",
+  "note_len": 667,
+  "takeaway_len": 215,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "1.2"
+  ],
+  "placed_on": [
+   "s1"
+  ]
+ },
+ {
+  "id": "s1-life-expectancy",
+  "type": "line",
+  "section": "1",
+  "title": "Life expectancy at birth, 2000-2024",
+  "x_label": "Year",
+  "y_label": "Life expectancy at birth, years",
+  "note_len": 355,
+  "takeaway_len": 188,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "1.3",
+   "G2"
+  ],
+  "placed_on": [
+   "s1"
+  ]
+ },
+ {
+  "id": "s1-literacy",
+  "type": "scatter",
+  "section": "1",
+  "title": "Adult literacy rate, 2000-2024",
+  "x_label": "Year",
+  "y_label": "Adult literacy rate, % of people 15 and older",
+  "note_len": 594,
+  "takeaway_len": 189,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "1.3",
+   "G2"
+  ],
+  "placed_on": [
+   "s1"
+  ]
+ },
+ {
+  "id": "s1-phases-table",
+  "type": "table",
+  "section": "1",
+  "title": "Five development phases, 1960-2025",
+  "note_len": 536,
+  "takeaway_len": 245,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "1.2"
+  ],
+  "placed_on": [
+   "s1"
+  ]
+ },
+ {
+  "id": "s1-timeline-events",
+  "type": "table",
+  "section": "1",
+  "title": "11 dates that shaped Senegal's economy, 1960-2025",
+  "note_len": 569,
+  "takeaway_len": 231,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "1.2"
+  ],
+  "placed_on": [
+   "s1"
+  ]
+ },
+ {
+  "id": "s2-bready-pillars",
+  "type": "bar",
+  "section": "2",
+  "title": "B-READY 2025: the three pillars of the business environment",
+  "x_label": "B-READY pillar",
+  "y_label": "Pillar score, 0 to 100 (100 = best)",
+  "note_len": 609,
+  "takeaway_len": 319,
+  "rank_field": false,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.3",
+   "2.7",
+   "G2"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-bready-topics",
+  "type": "table",
+  "section": "2",
+  "title": "B-READY 2025: Senegal's scores and ranks on every pillar and topic",
+  "note_len": 472,
+  "takeaway_len": 197,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.3",
+   "2.7",
+   "G2"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-cpi-ranks",
+  "type": "table",
+  "section": "2",
+  "title": "Senegal's Corruption Perceptions Index score and ranks, 2012-2025",
+  "note_len": 357,
+  "takeaway_len": 166,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.5",
+   "2.7",
+   "G2"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-cpi-trend",
+  "type": "line",
+  "section": "2",
+  "title": "Corruption Perceptions Index score, 2012-2025",
+  "x_label": "Year",
+  "y_label": "CPI score, 0 (highly corrupt) to 100 (very clean)",
+  "note_len": 578,
+  "takeaway_len": 164,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.5",
+   "2.7",
+   "G2"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-doing-business",
+  "type": "table",
+  "section": "2",
+  "title": "Old context: Doing Business 2020 ranks and scores (data year 2019)",
+  "note_len": 751,
+  "takeaway_len": 239,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.3",
+   "2.7"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-gdp-levels",
+  "type": "line",
+  "section": "2",
+  "title": "Senegal's GDP in current US dollars and at purchasing power parity, 2005-2025",
+  "x_label": "Year",
+  "y_label": "GDP, billions (current US$ or current international $)",
+  "note_len": 687,
+  "takeaway_len": 262,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "2.1"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-gdp-peers",
+  "type": "line",
+  "section": "2",
+  "title": "GDP in current US dollars, Senegal and peers, 2005-2025",
+  "x_label": "Year",
+  "y_label": "GDP, billions of current US$",
+  "note_len": 353,
+  "takeaway_len": 224,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.1"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-gdp-per-capita-ppp",
+  "type": "line",
+  "section": "2",
+  "title": "GDP per person at purchasing power parity, 2005-2025",
+  "x_label": "Year",
+  "y_label": "GDP per capita, PPP, current international $",
+  "note_len": 502,
+  "takeaway_len": 259,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.1",
+   "2.7"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-gdp-per-capita-usd",
+  "type": "line",
+  "section": "2",
+  "title": "GDP per person in current US dollars, 2005-2025",
+  "x_label": "Year",
+  "y_label": "GDP per capita, current US$",
+  "note_len": 384,
+  "takeaway_len": 285,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.1",
+   "2.7"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-gini",
+  "type": "line",
+  "section": "2",
+  "title": "Inequality: Gini index, survey years",
+  "x_label": "Survey year",
+  "y_label": "Gini index, 0 (equal) to 100 (unequal)",
+  "note_len": 919,
+  "takeaway_len": 186,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.2",
+   "2.7"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-index-ranks",
+  "type": "table",
+  "section": "2",
+  "title": "Senegal on every governance, business and logistics index: global and Sub-Saharan Africa ranks",
+  "note_len": 863,
+  "takeaway_len": 324,
+  "rank_field": false,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.7",
+   "G2",
+   "2.3",
+   "2.4",
+   "2.5",
+   "2.6"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-lpi-components",
+  "type": "bar",
+  "section": "2",
+  "title": "Logistics Performance Index 2018: overall score and its six components",
+  "x_label": "LPI component",
+  "y_label": "LPI score, 1 (low) to 5 (high)",
+  "note_len": 985,
+  "takeaway_len": 251,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.6",
+   "2.7",
+   "G2"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-lpi-ranks",
+  "type": "table",
+  "section": "2",
+  "title": "Senegal's Logistics Performance Index ranks, 2018",
+  "note_len": 542,
+  "takeaway_len": 298,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.6",
+   "2.7",
+   "G2"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-lpi-trend",
+  "type": "line",
+  "section": "2",
+  "title": "Logistics Performance Index overall score, 2007-2023 editions",
+  "x_label": "LPI edition (year)",
+  "y_label": "LPI overall score, 1 (low) to 5 (high)",
+  "note_len": 784,
+  "takeaway_len": 187,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.6",
+   "2.7"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-macro-ranks",
+  "type": "table",
+  "section": "2",
+  "title": "Senegal's size, income and growth: global and Sub-Saharan Africa ranks",
+  "note_len": 324,
+  "takeaway_len": 230,
+  "rank_field": false,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.1",
+   "2.7",
+   "G2"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-poverty-215",
+  "type": "line",
+  "section": "2",
+  "title": "Share of people living on less than $2.15 a day (2017 PPP), survey years",
+  "x_label": "Survey year",
+  "y_label": "Population below $2.15 a day (2017 PPP), %",
+  "note_len": 958,
+  "takeaway_len": 386,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.2",
+   "2.7"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-poverty-300",
+  "type": "line",
+  "section": "2",
+  "title": "Share of people living on less than $3.00 a day (2021 PPP), survey years",
+  "x_label": "Survey year",
+  "y_label": "Population below $3.00 a day (2021 PPP), %",
+  "note_len": 874,
+  "takeaway_len": 348,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.2",
+   "2.7"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-real-growth",
+  "type": "line",
+  "section": "2",
+  "title": "Real GDP growth, 2005-2025",
+  "x_label": "Year",
+  "y_label": "Real GDP growth, % per year",
+  "note_len": 292,
+  "takeaway_len": 260,
+  "rank_field": true,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "2.1"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-wgi-radar",
+  "type": "radar",
+  "section": "2",
+  "title": "Worldwide Governance Indicators, six dimensions, 2025",
+  "note_len": 539,
+  "takeaway_len": 305,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.4",
+   "2.7",
+   "G2"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-wgi-ranks",
+  "type": "table",
+  "section": "2",
+  "title": "Senegal's WGI ranks worldwide and in Sub-Saharan Africa, 2025",
+  "note_len": 441,
+  "takeaway_len": 153,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.4",
+   "2.7",
+   "G2"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s2-wgi-rule-of-law",
+  "type": "line",
+  "section": "2",
+  "title": "WGI Rule of Law score, 2005-2025",
+  "x_label": "Year",
+  "y_label": "Rule of Law score, 0 (worst) to 100 (best)",
+  "note_len": 443,
+  "takeaway_len": 187,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "2.4",
+   "2.7"
+  ],
+  "placed_on": [
+   "s2"
+  ]
+ },
+ {
+  "id": "s3-baci-vs-wdi",
+  "type": "line",
+  "section": "3",
+  "title": "Three measures of Senegal's goods trade: BACI vs WDI, 2003 to 2024",
+  "x_label": "Year",
+  "y_label": "Billion current US dollars",
+  "note_len": 788,
+  "takeaway_len": 310,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.3",
+   "3.4",
+   "G1"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-commodity-shift",
+  "type": "line",
+  "section": "3",
+  "title": "Manufactures as a share of goods exports, Senegal vs peers, 2003 to 2024",
+  "x_label": "Year",
+  "y_label": "Manufactures share of goods exports, %",
+  "note_len": 1168,
+  "takeaway_len": 331,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.6"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-composition-shift-table",
+  "type": "table",
+  "section": "3",
+  "title": "Twenty-year shift in Senegal's goods trade mix, 2003, 2013 and 2024",
+  "note_len": 721,
+  "takeaway_len": 208,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.6",
+   "3.3"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-concentration-table",
+  "type": "table",
+  "section": "3",
+  "title": "Does Senegal depend on one or two partners? Concentration measures, 2024",
+  "note_len": 1039,
+  "takeaway_len": 411,
+  "rank_field": false,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "3.5",
+   "G2"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-current-account",
+  "type": "line",
+  "section": "3",
+  "title": "Current account balance, % of GDP, 2003 to 2023",
+  "x_label": "Year",
+  "y_label": "Current account balance, % of GDP",
+  "note_len": 415,
+  "takeaway_len": 316,
+  "rank_field": false,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "3.2"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-export-destinations-blocs",
+  "type": "stacked_bar",
+  "section": "3",
+  "title": "Senegal's goods exports by destination bloc, 2003 to 2024",
+  "x_label": "Year",
+  "y_label": "Share of Senegal's goods exports, %",
+  "note_len": 464,
+  "takeaway_len": 196,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.4"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-export-partners",
+  "type": "bar",
+  "section": "3",
+  "title": "Where Senegal's exports go: top 10 destinations in 2024, share of goods exports",
+  "x_label": "Partner (ranked by BACI exports in the latest year)",
+  "y_label": "Share of Senegal's goods exports, %",
+  "note_len": 676,
+  "takeaway_len": 143,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.4"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-export-structure",
+  "type": "stacked_bar",
+  "section": "3",
+  "title": "What Senegal exports: goods export shares by broad product group, 2003 to 2024",
+  "x_label": "Year",
+  "y_label": "Share of goods exports, %",
+  "note_len": 585,
+  "takeaway_len": 231,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.3",
+   "3.6"
+  ],
+  "placed_on": [
+   "home",
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-exports-imports-gdp",
+  "type": "line",
+  "section": "3",
+  "title": "Exports and imports of goods and services, % of GDP, 2003 to 2025",
+  "x_label": "Year",
+  "y_label": "% of GDP",
+  "note_len": 217,
+  "takeaway_len": 121,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.1",
+   "3.2"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-fuel-export-share",
+  "type": "line",
+  "section": "3",
+  "title": "Fuels in Senegal's exports: BACI 2003 to 2024 and Senegal's own report to 2025",
+  "x_label": "Year",
+  "y_label": "Share of total goods exports, %",
+  "note_len": 390,
+  "takeaway_len": 232,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.6",
+   "3.3"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-fuel-exports-comtrade",
+  "type": "stacked_bar",
+  "section": "3",
+  "title": "Senegal's reported fuel exports by product, 2023 to 2025 (Senegal's own Comtrade report)",
+  "x_label": "Year",
+  "y_label": "Billion current US dollars, FOB",
+  "note_len": 584,
+  "takeaway_len": 271,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.6"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-goods-balance-peers",
+  "type": "line",
+  "section": "3",
+  "title": "Goods trade balance, % of GDP, Senegal vs peers, 2003 onward",
+  "x_label": "Year",
+  "y_label": "Net trade in goods, % of GDP (negative = deficit)",
+  "note_len": 238,
+  "takeaway_len": 270,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.2"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-goods-balance",
+  "type": "line",
+  "section": "3",
+  "title": "Senegal's goods trade: exports, imports and balance, 2003 to 2023",
+  "x_label": "Year",
+  "y_label": "Billion current US dollars",
+  "note_len": 450,
+  "takeaway_len": 242,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.2"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-import-partners",
+  "type": "bar",
+  "section": "3",
+  "title": "Where Senegal's imports come from: top 10 sources in 2024, share of goods imports",
+  "x_label": "Partner (ranked by BACI imports in the latest year)",
+  "y_label": "Share of Senegal's goods imports, %",
+  "note_len": 746,
+  "takeaway_len": 352,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.4"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-import-structure",
+  "type": "stacked_bar",
+  "section": "3",
+  "title": "What Senegal imports: goods import shares by broad product group, 2003 to 2024",
+  "x_label": "Year",
+  "y_label": "Share of goods imports, %",
+  "note_len": 774,
+  "takeaway_len": 251,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.3"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-openness-rank",
+  "type": "table",
+  "section": "3",
+  "title": "Openness rank, 2024 (1 = most open)",
+  "note_len": 285,
+  "takeaway_len": 206,
+  "rank_field": false,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "3.1",
+   "G2"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-openness",
+  "type": "line",
+  "section": "3",
+  "title": "Trade openness, (exports + imports) / GDP, 2003 to 2025",
+  "x_label": "Year",
+  "y_label": "(Exports + imports of goods and services) / GDP, %",
+  "note_len": 610,
+  "takeaway_len": 263,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "3.1",
+   "G2"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-partner-hhi-exports",
+  "type": "line",
+  "section": "3",
+  "title": "Export partner concentration (HHI), Senegal vs peers, 2003 to 2024",
+  "x_label": "Year",
+  "y_label": "Herfindahl-Hirschman index of export destinations (0 = fully spread, 1 = one partner)",
+  "note_len": 1202,
+  "takeaway_len": 266,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "3.5",
+   "G2"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-partner-hhi-imports",
+  "type": "line",
+  "section": "3",
+  "title": "Import partner concentration (HHI), Senegal vs peers, 2003 to 2024",
+  "x_label": "Year",
+  "y_label": "Herfindahl-Hirschman index of import sources (0 = fully spread, 1 = one partner)",
+  "note_len": 1110,
+  "takeaway_len": 243,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "3.5",
+   "G2"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-partner-shares",
+  "type": "line",
+  "section": "3",
+  "title": "Share of Senegal's goods exports going to its top 6 destinations of 2024, 2003 to 2024",
+  "x_label": "Year",
+  "y_label": "Share of Senegal's goods exports, %",
+  "note_len": 458,
+  "takeaway_len": 256,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.4",
+   "3.5"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-services-balance-peers",
+  "type": "line",
+  "section": "3",
+  "title": "Services trade balance, % of GDP, Senegal vs peers, 2003 onward",
+  "x_label": "Year",
+  "y_label": "Services exports minus imports, % of GDP (negative = deficit)",
+  "note_len": 294,
+  "takeaway_len": 153,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.2"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-services-balance",
+  "type": "line",
+  "section": "3",
+  "title": "Senegal's services trade: exports, imports and balance, 2003 to 2023",
+  "x_label": "Year",
+  "y_label": "Billion current US dollars",
+  "note_len": 329,
+  "takeaway_len": 238,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.2"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-services-share",
+  "type": "line",
+  "section": "3",
+  "title": "Services as a share of total exports of goods and services, 2003 onward",
+  "x_label": "Year",
+  "y_label": "Services exports / (goods + services exports), %",
+  "note_len": 195,
+  "takeaway_len": 182,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.6",
+   "3.2"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-structure-2025-comtrade",
+  "type": "bar",
+  "section": "3",
+  "title": "Export shares by broad group: BACI 2024 vs Senegal's own Comtrade report, 2024 and 2025",
+  "x_label": "Broad product group",
+  "y_label": "Share of goods exports, %",
+  "note_len": 419,
+  "takeaway_len": 268,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.3",
+   "3.6"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-top-exports",
+  "type": "table",
+  "section": "3",
+  "title": "Senegal's top 10 export products (HS4), 2024, with their shares in 2003, 2013, 2024",
+  "note_len": 1255,
+  "takeaway_len": 403,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.3"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s3-top-imports",
+  "type": "table",
+  "section": "3",
+  "title": "Senegal's top 10 import products (HS4), 2024, with their shares in 2003, 2013, 2024",
+  "note_len": 1218,
+  "takeaway_len": 367,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "3.3"
+  ],
+  "placed_on": [
+   "s3"
+  ]
+ },
+ {
+  "id": "s4-abundance-ratios",
+  "type": "bar",
+  "section": "4",
+  "title": "Factor abundance, 2023: share of world factor supply over share of world GDP",
+  "x_label": "Factor",
+  "y_label": "(Country share of world factor) / (country share of world GDP), ratio",
+  "note_len": 476,
+  "takeaway_len": 316,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "4.3",
+   "4.4"
+  ],
+  "placed_on": [
+   "s4"
+  ]
+ },
+ {
+  "id": "s4-capital-per-worker-trend",
+  "type": "line",
+  "section": "4",
+  "title": "Capital deepening: capital per worker, index 2003 = 100",
+  "x_label": "Year",
+  "y_label": "Capital stock per person engaged, index (2003 = 100)",
+  "note_len": 386,
+  "takeaway_len": 230,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "4.3",
+   "4.2"
+  ],
+  "placed_on": [
+   "s4"
+  ]
+ },
+ {
+  "id": "s4-capital-per-worker",
+  "type": "bar",
+  "section": "4",
+  "title": "Capital per worker, 2023: Senegal, peers, region and world",
+  "x_label": "Measure (one bar per economy, pick others with the switcher)",
+  "y_label": "Capital stock per person engaged, 2021 US$ at current PPPs",
+  "note_len": 529,
+  "takeaway_len": 245,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "4.3"
+  ],
+  "placed_on": [
+   "s4"
+  ]
+ },
+ {
+  "id": "s4-chapter-detail",
+  "type": "table",
+  "section": "4",
+  "title": "What is inside Senegal's main RCA chapters, 2023",
+  "note_len": 1296,
+  "takeaway_len": 583,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "4.1",
+   "4.4"
+  ],
+  "placed_on": [
+   "s4"
+  ]
+ },
+ {
+  "id": "s4-endowments-table",
+  "type": "table",
+  "section": "4",
+  "title": "Endowment scorecard: is Senegal labour-abundant, capital-abundant or resource-rich?",
+  "note_len": 893,
+  "takeaway_len": 304,
+  "rank_field": false,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "4.3",
+   "4.4"
+  ],
+  "placed_on": [
+   "s4"
+  ]
+ },
+ {
+  "id": "s4-fuel-share",
+  "type": "line",
+  "section": "4",
+  "title": "Fuels (HS 27) as a share of goods exports, 2003 to 2024",
+  "x_label": "Year",
+  "y_label": "HS 27 exports / total goods exports, %",
+  "note_len": 917,
+  "takeaway_len": 154,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "4.3",
+   "4.2"
+  ],
+  "placed_on": [
+   "s4"
+  ]
+ },
+ {
+  "id": "s4-labour-rca-lpi",
+  "type": "bar",
+  "section": "4",
+  "title": "Testing the labour prediction: RCA in apparel and footwear beside each country's LPI rank, 2023",
+  "x_label": "HS 2002 chapter (labour-intensive goods)",
+  "y_label": "Balassa RCA index, log scale (1 = same share as the world)",
+  "note_len": 1478,
+  "takeaway_len": 471,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "4.4"
+  ],
+  "placed_on": [
+   "s4"
+  ]
+ },
+ {
+  "id": "s4-rca-broad-groups",
+  "type": "bar",
+  "section": "4",
+  "title": "RCA by broad product group, 2023",
+  "x_label": "Broad product group (HS 2002 chapters grouped by sector, listed in the note)",
+  "y_label": "Balassa RCA index (1 = same share as the world)",
+  "note_len": 714,
+  "takeaway_len": 175,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "4.1"
+  ],
+  "placed_on": [
+   "s4"
+  ]
+ },
+ {
+  "id": "s4-rca-fuels-effect",
+  "type": "bar",
+  "section": "4",
+  "title": "Oil in the denominator: Senegal's non-fuel RCA with and without HS 27, 2024",
+  "x_label": "HS 2002 chapter (Senegal's ten largest non-fuel export chapters)",
+  "y_label": "Balassa RCA index (1 = same share as the world)",
+  "note_len": 778,
+  "takeaway_len": 213,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "4.1",
+   "4.2"
+  ],
+  "placed_on": [
+   "s4"
+  ]
+ },
+ {
+  "id": "s4-rca-heatmap",
+  "type": "heatmap",
+  "section": "4",
+  "title": "Revealed comparative advantage by HS chapter, Senegal and peers",
+  "x_label": "Country",
+  "y_label": "HS 2002 chapter (colour capped at RCA 5, numbers not capped)",
+  "note_len": 1399,
+  "takeaway_len": 592,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "4.1",
+   "4.2"
+  ],
+  "placed_on": [
+   "s4"
+  ]
+ },
+ {
+  "id": "s4-rca-senegal-trend",
+  "type": "line",
+  "section": "4",
+  "title": "Senegal's RCA by broad product group, 2003 to 2024",
+  "x_label": "Year",
+  "y_label": "Balassa RCA index (1 = same share as the world)",
+  "note_len": 491,
+  "takeaway_len": 196,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "4.2"
+  ],
+  "placed_on": [
+   "s4"
+  ]
+ },
+ {
+  "id": "s4-rca-shift-hs4",
+  "type": "table",
+  "section": "4",
+  "title": "Where Senegal's comparative advantage moved at the HS 4 heading level, 2013 to 2023 (and 2024)",
+  "note_len": 1398,
+  "takeaway_len": 386,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "4.2"
+  ],
+  "placed_on": [
+   "s4"
+  ]
+ },
+ {
+  "id": "s4-rca-shift-table",
+  "type": "table",
+  "section": "4",
+  "title": "Where Senegal's comparative advantage moved, 2013 to 2023 (and 2024)",
+  "note_len": 1176,
+  "takeaway_len": 278,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "4.2"
+  ],
+  "placed_on": [
+   "s4"
+  ]
+ },
+ {
+  "id": "s4-resource-rents",
+  "type": "line",
+  "section": "4",
+  "title": "Natural resource rents, % of GDP, 2003 to 2021",
+  "x_label": "Year",
+  "y_label": "Total natural resource rents, % of GDP",
+  "note_len": 445,
+  "takeaway_len": 270,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "4.3"
+  ],
+  "placed_on": [
+   "s4"
+  ]
+ },
+ {
+  "id": "s4-top5-peers",
+  "type": "table",
+  "section": "4",
+  "title": "Top five industries by RCA, Senegal and peers, 2023",
+  "note_len": 894,
+  "takeaway_len": 293,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "4.1"
+  ],
+  "placed_on": [
+   "s4"
+  ]
+ },
+ {
+  "id": "s4-top5-rca-hs4",
+  "type": "table",
+  "section": "4",
+  "title": "Senegal's top five industries by RCA at the HS 4 heading level, 2024",
+  "note_len": 1474,
+  "takeaway_len": 466,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "4.1",
+   "4.2"
+  ],
+  "placed_on": [
+   "s4"
+  ]
+ },
+ {
+  "id": "s4-top5-rca",
+  "type": "table",
+  "section": "4",
+  "title": "Senegal's top five industries by RCA, 2024 (Problem Set 1 method)",
+  "note_len": 1359,
+  "takeaway_len": 456,
+  "rank_field": false,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "4.1",
+   "4.2"
+  ],
+  "placed_on": [
+   "s4"
+  ]
+ },
+ {
+  "id": "s5-eora-gap-check",
+  "type": "table",
+  "section": "5",
+  "title": "Is gold the export Eora misses? Eora export totals vs WDI and BACI gold exports, 2015",
+  "note_len": 687,
+  "takeaway_len": 373,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "5.2",
+   "G6"
+  ],
+  "placed_on": [
+   "s5"
+  ]
+ },
+ {
+  "id": "s5-eora-peers-split",
+  "type": "bar",
+  "section": "5",
+  "title": "Backward vs forward participation, Senegal and peers, 2015 (UNCTAD-Eora)",
+  "x_label": "Measure",
+  "y_label": "Percent of gross exports",
+  "note_len": 672,
+  "takeaway_len": 572,
+  "rank_field": false,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "5.2"
+  ],
+  "placed_on": [
+   "s5"
+  ]
+ },
+ {
+  "id": "s5-eora-peers",
+  "type": "line",
+  "section": "5",
+  "title": "GVC participation of Senegal and its peers, 1990-2015 (UNCTAD-Eora, the only source with Ghana and Mali)",
+  "x_label": "Year",
+  "y_label": "GVC participation (backward + forward), % of gross exports",
+  "note_len": 761,
+  "takeaway_len": 567,
+  "rank_field": false,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "5.2",
+   "G2"
+  ],
+  "placed_on": [
+   "s5"
+  ]
+ },
+ {
+  "id": "s5-export-coverage",
+  "type": "line",
+  "section": "5",
+  "title": "Data quality check: each GVC source's gross exports as a share of WDI exports of goods and services",
+  "x_label": "Year",
+  "y_label": "Source gross exports / WDI exports of goods and services, %",
+  "note_len": 622,
+  "takeaway_len": 305,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "5.2",
+   "G6"
+  ],
+  "placed_on": [
+   "s5"
+  ]
+ },
+ {
+  "id": "s5-foreign-content-share",
+  "type": "line",
+  "section": "5",
+  "title": "Foreign value added as a share of gross exports, 1995-2022 (OECD TiVA)",
+  "x_label": "Year",
+  "y_label": "Foreign value added, % of gross exports",
+  "note_len": 692,
+  "takeaway_len": 312,
+  "rank_field": false,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "5.1",
+   "G2"
+  ],
+  "placed_on": [
+   "s5"
+  ]
+ },
+ {
+  "id": "s5-forward-foreign-industries",
+  "type": "table",
+  "section": "5",
+  "title": "Where Senegal's forward participation goes: foreign exporting industries that carry Senegalese value added, 2022 (OECD TiVA)",
+  "note_len": 519,
+  "takeaway_len": 290,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "5.3"
+  ],
+  "placed_on": [
+   "s5"
+  ]
+ },
+ {
+  "id": "s5-forwardness-country",
+  "type": "line",
+  "section": "5",
+  "title": "Upstream or downstream? World Bank forwardness index for Senegal and Côte d'Ivoire on two input-output tables",
+  "x_label": "Year",
+  "y_label": "Forwardness index, -1 (downstream) to 1 (upstream)",
+  "note_len": 1126,
+  "takeaway_len": 518,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "5.3",
+   "G2"
+  ],
+  "placed_on": [
+   "s5"
+  ]
+ },
+ {
+  "id": "s5-forwardness-sectors",
+  "type": "bar",
+  "section": "5",
+  "title": "Upstream or downstream by sector: World Bank forwardness index, Senegal, 2022 (OECD tables)",
+  "x_label": "Exporting sector (sectors with at least 1.0% of Senegal's exports)",
+  "y_label": "Forwardness index, -1 (downstream) to 1 (upstream)",
+  "note_len": 950,
+  "takeaway_len": 517,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "5.3",
+   "5.4"
+  ],
+  "placed_on": [
+   "s5"
+  ]
+ },
+ {
+  "id": "s5-participation-sen-civ",
+  "type": "line",
+  "section": "5",
+  "title": "GVC participation, backward vs forward, Senegal and Côte d'Ivoire, 1995-2022 (OECD TiVA)",
+  "x_label": "Year",
+  "y_label": "Percent of gross exports",
+  "note_len": 787,
+  "takeaway_len": 315,
+  "rank_field": false,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "5.2",
+   "5.3"
+  ],
+  "placed_on": [
+   "home",
+   "s5"
+  ]
+ },
+ {
+  "id": "s5-rank-table",
+  "type": "table",
+  "section": "5",
+  "title": "GVC participation ranks, 2022 (OECD TiVA, 1 = highest)",
+  "note_len": 574,
+  "takeaway_len": 414,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "5.1",
+   "5.2",
+   "G2"
+  ],
+  "placed_on": [
+   "s5"
+  ]
+ },
+ {
+  "id": "s5-sectors-foreign-content",
+  "type": "bar",
+  "section": "5",
+  "title": "Export share and foreign content of Senegal's top 10 export industries, 2022 (OECD TiVA)",
+  "x_label": "Exporting industry (TiVA)",
+  "y_label": "Percent",
+  "note_len": 412,
+  "takeaway_len": 256,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "5.4",
+   "5.1"
+  ],
+  "placed_on": [
+   "s5"
+  ]
+ },
+ {
+  "id": "s5-sectors-table",
+  "type": "table",
+  "section": "5",
+  "title": "Senegal's top 10 export industries and their foreign content, 2022 (OECD TiVA)",
+  "note_len": 808,
+  "takeaway_len": 410,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "5.4",
+   "5.1"
+  ],
+  "placed_on": [
+   "s5"
+  ]
+ },
+ {
+  "id": "s5-sources-disagree",
+  "type": "table",
+  "section": "5",
+  "title": "The sources disagree on Senegal's position: four readings in 2015 and the latest OECD-based readings",
+  "note_len": 1120,
+  "takeaway_len": 453,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "5.3",
+   "G6"
+  ],
+  "placed_on": [
+   "s5"
+  ]
+ },
+ {
+  "id": "s5-ssa-participation",
+  "type": "bar",
+  "section": "5",
+  "title": "GVC participation of the 8 Sub-Saharan economies in TiVA, 2022",
+  "x_label": "Measure",
+  "y_label": "Percent of gross exports",
+  "note_len": 799,
+  "takeaway_len": 291,
+  "rank_field": false,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "5.2",
+   "G2"
+  ],
+  "placed_on": [
+   "s5"
+  ]
+ },
+ {
+  "id": "s5-value-added-vs-gross",
+  "type": "stacked_bar",
+  "section": "5",
+  "title": "Senegal's gross exports split into domestic and foreign value added, 1995-2022 (OECD TiVA)",
+  "x_label": "Year",
+  "y_label": "USD million, current prices",
+  "note_len": 624,
+  "takeaway_len": 319,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "5.1"
+  ],
+  "placed_on": [
+   "s5"
+  ]
+ },
+ {
+  "id": "s5-wb-sectors-table",
+  "type": "table",
+  "section": "5",
+  "title": "Most GVC-integrated sectors of Senegal, 2022 (World Bank GVC database, OECD tables)",
+  "note_len": 1109,
+  "takeaway_len": 586,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "5.4",
+   "5.3"
+  ],
+  "placed_on": [
+   "s5"
+  ]
+ },
+ {
+  "id": "s6-debt-share-stock",
+  "type": "line",
+  "section": "6",
+  "title": "Debt share of the inward FDI stock, 2003-2024",
+  "x_label": "Year (end of year)",
+  "y_label": "Intercompany debt, % of inward FDI position",
+  "note_len": 604,
+  "takeaway_len": 354,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "6.5"
+  ],
+  "placed_on": [
+   "s6"
+  ]
+ },
+ {
+  "id": "s6-fdi-motives",
+  "type": "table",
+  "section": "6",
+  "title": "What foreign firms are looking for in Senegal",
+  "note_len": 606,
+  "takeaway_len": 375,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "6.5",
+   "6.3"
+  ],
+  "placed_on": [
+   "s6"
+  ]
+ },
+ {
+  "id": "s6-flows-by-sector",
+  "type": "bar",
+  "section": "6",
+  "title": "Where FDI debt inflows went in 2024: intercompany loans by sector",
+  "x_label": "Sector (BCEAO's names)",
+  "y_label": "Share of 2024 FDI debt inflows, %",
+  "note_len": 1472,
+  "takeaway_len": 305,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "6.3",
+   "6.5"
+  ],
+  "placed_on": [
+   "s6"
+  ]
+ },
+ {
+  "id": "s6-greenfield-ma-peers",
+  "type": "table",
+  "section": "6",
+  "title": "Greenfield against M&A, Senegal and peers, 2016-2025",
+  "note_len": 676,
+  "takeaway_len": 262,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "6.4"
+  ],
+  "placed_on": [
+   "s6"
+  ]
+ },
+ {
+  "id": "s6-greenfield-ma",
+  "type": "bar",
+  "section": "6",
+  "title": "Greenfield projects and cross-border acquisitions in Senegal, 2003-2025",
+  "x_label": "Year",
+  "y_label": "Value, million current US dollars",
+  "note_len": 613,
+  "takeaway_len": 242,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "6.4"
+  ],
+  "placed_on": [
+   "s6"
+  ]
+ },
+ {
+  "id": "s6-inflows-by-instrument",
+  "type": "stacked_bar",
+  "section": "6",
+  "title": "Senegal's FDI inflows by instrument, 2003-2024",
+  "x_label": "Year",
+  "y_label": "FDI inflows, million current US dollars",
+  "note_len": 1112,
+  "takeaway_len": 354,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "6.1",
+   "6.5"
+  ],
+  "placed_on": [
+   "s6"
+  ]
+ },
+ {
+  "id": "s6-inflows-gdp",
+  "type": "line",
+  "section": "6",
+  "title": "FDI inflows relative to GDP, 2003-2025 (2025 preliminary)",
+  "x_label": "Year",
+  "y_label": "FDI inflows, % of GDP",
+  "note_len": 1455,
+  "takeaway_len": 283,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "6.1"
+  ],
+  "placed_on": [
+   "home",
+   "s6"
+  ]
+ },
+ {
+  "id": "s6-inflows-usd",
+  "type": "bar",
+  "section": "6",
+  "title": "FDI inflows into Senegal, 2003-2025, million US dollars",
+  "x_label": "Year",
+  "y_label": "FDI inflows, million current US dollars",
+  "note_len": 582,
+  "takeaway_len": 227,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "6.1"
+  ],
+  "placed_on": [
+   "s6"
+  ]
+ },
+ {
+  "id": "s6-inward-stock-gdp",
+  "type": "line",
+  "section": "6",
+  "title": "Inward FDI stock relative to GDP, 2003-2025 (2025 preliminary)",
+  "x_label": "Year (end of year)",
+  "y_label": "Inward FDI stock, % of GDP",
+  "note_len": 1032,
+  "takeaway_len": 211,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "6.2"
+  ],
+  "placed_on": [
+   "s6"
+  ]
+ },
+ {
+  "id": "s6-outflows-gdp",
+  "type": "line",
+  "section": "6",
+  "title": "Senegal's FDI outflows relative to GDP, 2003-2025 (2025 preliminary)",
+  "x_label": "Year",
+  "y_label": "FDI outflows, % of GDP",
+  "note_len": 787,
+  "takeaway_len": 257,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "6.7"
+  ],
+  "placed_on": [
+   "s6"
+  ]
+ },
+ {
+  "id": "s6-outward-destinations",
+  "type": "bar",
+  "section": "6",
+  "title": "Where Senegal invests abroad: Senegal's report (end-2022) and partners' reports (end-2024)",
+  "x_label": "Destination economy (immediate)",
+  "y_label": "Outward FDI position, million current US dollars",
+  "note_len": 1221,
+  "takeaway_len": 357,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "6.6"
+  ],
+  "placed_on": [
+   "s6"
+  ]
+ },
+ {
+  "id": "s6-outward-stock-gdp",
+  "type": "line",
+  "section": "6",
+  "title": "Senegal's outward FDI stock relative to GDP, 2003-2025 (2025 preliminary)",
+  "x_label": "Year (end of year)",
+  "y_label": "Outward FDI stock, % of GDP",
+  "note_len": 695,
+  "takeaway_len": 225,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "6.7",
+   "6.6"
+  ],
+  "placed_on": [
+   "s6"
+  ]
+ },
+ {
+  "id": "s6-rank-exclusions",
+  "type": "table",
+  "section": "6",
+  "title": "The rank rule: who is left out of the FDI ranks, and why",
+  "note_len": 588,
+  "takeaway_len": 360,
+  "rank_field": false,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "6.1"
+  ],
+  "placed_on": [
+   "s6"
+  ]
+ },
+ {
+  "id": "s6-rank-table",
+  "type": "table",
+  "section": "6",
+  "title": "Senegal's FDI ranks, worldwide and in Sub-Saharan Africa",
+  "note_len": 673,
+  "takeaway_len": 293,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "6.1",
+   "6.7",
+   "6.2",
+   "6.4"
+  ],
+  "placed_on": [
+   "s6"
+  ]
+ },
+ {
+  "id": "s6-stock-by-source",
+  "type": "bar",
+  "section": "6",
+  "title": "Who holds FDI in Senegal: Senegal's report (end-2022) and partners' reports (end-2024)",
+  "x_label": "Investor economy (immediate investor)",
+  "y_label": "Inward FDI position, million current US dollars",
+  "note_len": 1035,
+  "takeaway_len": 365,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "6.2"
+  ],
+  "placed_on": [
+   "s6"
+  ]
+ },
+ {
+  "id": "s6-stock-source-mirror",
+  "type": "table",
+  "section": "6",
+  "title": "The same stock seen from both sides, end-2022",
+  "note_len": 522,
+  "takeaway_len": 376,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "6.2"
+  ],
+  "placed_on": [
+   "s6"
+  ]
+ },
+ {
+  "id": "s6-stock-source-trend",
+  "type": "line",
+  "section": "6",
+  "title": "Senegal's inward FDI stock by investor economy, 2011-2022",
+  "x_label": "Year (end of year)",
+  "y_label": "Inward FDI position, million current US dollars",
+  "note_len": 429,
+  "takeaway_len": 389,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "6.2",
+   "6.5"
+  ],
+  "placed_on": [
+   "s6"
+  ]
+ },
+ {
+  "id": "s6-waemu-stock-by-sector",
+  "type": "stacked_bar",
+  "section": "6",
+  "title": "WAEMU's inward FDI stock by sector, end-2021 to end-2023: the bloc, not Senegal",
+  "x_label": "End of year",
+  "y_label": "Share of WAEMU's inward FDI stock, %",
+  "note_len": 895,
+  "takeaway_len": 335,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "6.3",
+   "6.5"
+  ],
+  "placed_on": [
+   "s6"
+  ]
+ },
+ {
+  "id": "s7-agreements",
+  "type": "table",
+  "section": "7",
+  "title": "Senegal's trade agreements: partners, dates and scope",
+  "note_len": 1468,
+  "takeaway_len": 509,
+  "rank_field": false,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "7.2"
+  ],
+  "placed_on": [
+   "s7"
+  ]
+ },
+ {
+  "id": "s7-bits-fdi-sources",
+  "type": "table",
+  "section": "7",
+  "title": "Do Senegal's biggest investors have a BIT? Top 10 sources of FDI stock, 2022",
+  "note_len": 513,
+  "takeaway_len": 213,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "7.5",
+   "7.6"
+  ],
+  "placed_on": [
+   "s7"
+  ]
+ },
+ {
+  "id": "s7-bits-table",
+  "type": "table",
+  "section": "7",
+  "title": "Senegal's bilateral investment treaties: 29 signed, 21 in force",
+  "note_len": 507,
+  "takeaway_len": 260,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "7.5"
+  ],
+  "placed_on": [
+   "s7"
+  ]
+ },
+ {
+  "id": "s7-bits-timeline",
+  "type": "line",
+  "section": "7",
+  "title": "Bilateral investment treaties signed and in force, 1962 to 2026",
+  "x_label": "Year",
+  "y_label": "Number of BITs (cumulative)",
+  "note_len": 344,
+  "takeaway_len": 162,
+  "rank_field": false,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "7.5"
+  ],
+  "placed_on": [
+   "s7"
+  ]
+ },
+ {
+  "id": "s7-bloc-members",
+  "type": "table",
+  "section": "7",
+  "title": "West African bloc membership and the common tariff, November 2026",
+  "note_len": 544,
+  "takeaway_len": 331,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "7.3"
+  ],
+  "placed_on": [
+   "s7"
+  ]
+ },
+ {
+  "id": "s7-bound-applied",
+  "type": "table",
+  "section": "7",
+  "title": "Bound versus applied tariffs, Senegal and peers",
+  "note_len": 753,
+  "takeaway_len": 232,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "7.1"
+  ],
+  "placed_on": [
+   "s7"
+  ]
+ },
+ {
+  "id": "s7-cet-bands",
+  "type": "bar",
+  "section": "7",
+  "title": "Senegal's tariff by ECOWAS common external tariff band, 2025",
+  "x_label": "Common external tariff band (duty rate and the goods it covers)",
+  "y_label": "Share, % of subheadings or of import value",
+  "note_len": 720,
+  "takeaway_len": 259,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "7.1",
+   "7.3"
+  ],
+  "placed_on": [
+   "s7"
+  ]
+ },
+ {
+  "id": "s7-integration-stages",
+  "type": "table",
+  "section": "7",
+  "title": "How far each bloc has integrated: the integration ladder",
+  "note_len": 1385,
+  "takeaway_len": 552,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "7.3"
+  ],
+  "placed_on": [
+   "s7"
+  ]
+ },
+ {
+  "id": "s7-investment-provisions",
+  "type": "table",
+  "section": "7",
+  "title": "Other treaties with investment provisions: 15 listed by UNCTAD",
+  "note_len": 774,
+  "takeaway_len": 390,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "7.5"
+  ],
+  "placed_on": [
+   "s7"
+  ]
+ },
+ {
+  "id": "s7-market-access",
+  "type": "table",
+  "section": "7",
+  "title": "Duties Senegal's exports face in its top 5 markets for each product group",
+  "note_len": 1497,
+  "takeaway_len": 399,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "7.2",
+   "7.1"
+  ],
+  "placed_on": [
+   "s7"
+  ]
+ },
+ {
+  "id": "s7-ntm-chapters",
+  "type": "bar",
+  "section": "7",
+  "title": "Non-tariff measures by type, Senegal and peers (latest UNCTAD inventory)",
+  "x_label": "Type of measure (UNCTAD chapter)",
+  "y_label": "Number of NTM records (one per product and measure)",
+  "note_len": 769,
+  "takeaway_len": 302,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "7.4"
+  ],
+  "placed_on": [
+   "s7"
+  ]
+ },
+ {
+  "id": "s7-ntm-coverage",
+  "type": "bar",
+  "section": "7",
+  "title": "How much trade non-tariff measures touch, Senegal and peers (latest UNCTAD inventory)",
+  "x_label": "Trade flow and measure",
+  "y_label": "Share covered by at least one NTM, %",
+  "note_len": 612,
+  "takeaway_len": 305,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "7.4"
+  ],
+  "placed_on": [
+   "s7"
+  ]
+ },
+ {
+  "id": "s7-ntm-sectors",
+  "type": "bar",
+  "section": "7",
+  "title": "Where Senegal's non-tariff measures bite: imports by sector, 2012",
+  "x_label": "Product sector (WITS grouping)",
+  "y_label": "Share of sector imports covered by at least one NTM, %",
+  "note_len": 454,
+  "takeaway_len": 261,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "7.4"
+  ],
+  "placed_on": [
+   "s7"
+  ]
+ },
+ {
+  "id": "s7-restrictions",
+  "type": "table",
+  "section": "7",
+  "title": "Trade and investment restrictions and controversies, newest first",
+  "note_len": 510,
+  "takeaway_len": 464,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "7.7"
+  ],
+  "placed_on": [
+   "s7"
+  ]
+ },
+ {
+  "id": "s7-sez-regime",
+  "type": "table",
+  "section": "7",
+  "title": "Senegal's special economic zones and investment incentives, from export zones to the 2025 code",
+  "note_len": 1327,
+  "takeaway_len": 485,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "7.6"
+  ],
+  "placed_on": [
+   "s7"
+  ]
+ },
+ {
+  "id": "s7-tariff-peers",
+  "type": "bar",
+  "section": "7",
+  "title": "Average MFN applied tariff, Senegal and peers, 2025",
+  "x_label": "Tariff measure",
+  "y_label": "MFN applied tariff, % (average over tariff subheadings)",
+  "note_len": 919,
+  "takeaway_len": 287,
+  "rank_field": true,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "7.1"
+  ],
+  "placed_on": [
+   "s7"
+  ]
+ },
+ {
+  "id": "s7-tariff-ranks",
+  "type": "table",
+  "section": "7",
+  "title": "Senegal's tariff ranks, worldwide and in Sub-Saharan Africa",
+  "note_len": 657,
+  "takeaway_len": 357,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "7.1"
+  ],
+  "placed_on": [
+   "s7"
+  ]
+ },
+ {
+  "id": "s9-current-account",
+  "type": "line",
+  "section": "9",
+  "title": "The current account swing: Senegal, 2010-2025, three sources and the World Bank's forecast to 2028",
+  "x_label": "Year",
+  "y_label": "Balance, percent of GDP",
+  "note_len": 1433,
+  "takeaway_len": 523,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "9.1",
+   "9.2"
+  ],
+  "placed_on": [
+   "s9"
+  ]
+ },
+ {
+  "id": "s9-debt",
+  "type": "line",
+  "section": "9",
+  "title": "Oil arrived into a debt crisis: general government gross debt, 2010-2025, with the World Bank's line to 2028",
+  "x_label": "Year",
+  "y_label": "Gross government debt, percent of GDP",
+  "note_len": 1444,
+  "takeaway_len": 498,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "9.1",
+   "9.2"
+  ],
+  "placed_on": [
+   "home",
+   "s9"
+  ]
+ },
+ {
+  "id": "s9-export-mix",
+  "type": "stacked_bar",
+  "section": "9",
+  "title": "Oil arrives in the export mix: Senegal's goods exports by product, 2019-2025",
+  "x_label": "Year (2025 = Senegal's own report, not yet in BACI)",
+  "y_label": "Goods exports, billion current US dollars",
+  "note_len": 1252,
+  "takeaway_len": 359,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "9.1",
+   "9.2"
+  ],
+  "placed_on": [
+   "s9"
+  ]
+ },
+ {
+  "id": "s9-fiscal-balance",
+  "type": "line",
+  "section": "9",
+  "title": "No windfall in the budget yet: revenue and the overall balance, Senegal, 2010-2025, World Bank line to 2028",
+  "x_label": "Year",
+  "y_label": "Percent of GDP",
+  "note_len": 1348,
+  "takeaway_len": 493,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "9.2",
+   "X2"
+  ],
+  "placed_on": [
+   "s9"
+  ]
+ },
+ {
+  "id": "s9-ghana-before-after",
+  "type": "table",
+  "section": "9",
+  "title": "Ghana's first oil years next to Senegal's: before oil, the first full year and the next four years",
+  "note_len": 1413,
+  "takeaway_len": 520,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "X2",
+   "9.2"
+  ],
+  "placed_on": [
+   "s9"
+  ]
+ },
+ {
+  "id": "s9-ghana-oil-exports",
+  "type": "line",
+  "section": "9",
+  "title": "Ghana as a rough guide: mineral fuels as a share of goods exports, years from the first full year of oil",
+  "x_label": "Years from the first full year of oil (0 = 2011 for Ghana, 2025 for Senegal)",
+  "y_label": "Mineral fuels (HS chapter 27), percent of goods exports",
+  "note_len": 1458,
+  "takeaway_len": 566,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "X2",
+   "9.2"
+  ],
+  "placed_on": [
+   "s9"
+  ]
+ },
+ {
+  "id": "s9-ghana-real-rate",
+  "type": "line",
+  "section": "9",
+  "title": "No peg, no real appreciation either: effective exchange rates of Ghana and Senegal, years from the first full year of oil",
+  "x_label": "Years from the first full year of oil (0 = 2011 for Ghana, 2025 for Senegal)",
+  "y_label": "Index, first full year of oil = 100 (up = more expensive abroad)",
+  "note_len": 1184,
+  "takeaway_len": 591,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "X2",
+   "9.2"
+  ],
+  "placed_on": [
+   "s9"
+  ]
+ },
+ {
+  "id": "s9-growth-split",
+  "type": "line",
+  "section": "9",
+  "title": "Growth with and without oil: Senegal's real GDP growth, 2010-2025, and the World Bank's outlook to 2028",
+  "x_label": "Year",
+  "y_label": "Real GDP growth, percent a year",
+  "note_len": 1429,
+  "takeaway_len": 410,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "9.2",
+   "X2"
+  ],
+  "placed_on": [
+   "s9"
+  ]
+ },
+ {
+  "id": "s9-inflation-gap",
+  "type": "bar",
+  "section": "9",
+  "title": "The Dutch disease price channel: inflation gap with the euro area, 2010-2025",
+  "x_label": "Year",
+  "y_label": "Inflation gap with the euro area, percentage points",
+  "note_len": 864,
+  "takeaway_len": 293,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "X2",
+   "9.2"
+  ],
+  "placed_on": [
+   "s9"
+  ]
+ },
+ {
+  "id": "s9-monthly-ramp",
+  "type": "stacked_bar",
+  "section": "9",
+  "title": "The ramp-up month by month: Senegal's oil and gas exports, Jan 2023 to Sep 2026 (ANSD)",
+  "x_label": "Month",
+  "y_label": "Exports, billion CFA francs",
+  "note_len": 1360,
+  "takeaway_len": 256,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "9.1",
+   "9.2"
+  ],
+  "placed_on": [
+   "s9"
+  ]
+ },
+ {
+  "id": "s9-monthly-tonnes",
+  "type": "line",
+  "section": "9",
+  "title": "Volumes, not just values: crude and LNG exports and crude imports by month, Jan 2023 to Sep 2026 (ANSD)",
+  "x_label": "Month",
+  "y_label": "Thousand tonnes",
+  "note_len": 915,
+  "takeaway_len": 236,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "9.2",
+   "X2"
+  ],
+  "placed_on": [
+   "s9"
+  ]
+ },
+ {
+  "id": "s9-oil-destinations",
+  "type": "bar",
+  "section": "9",
+  "title": "Where the first crude went, 2024: crude oil and fish exports by destination (BACI)",
+  "x_label": "Destination",
+  "y_label": "Exports, million current US dollars",
+  "note_len": 1168,
+  "takeaway_len": 553,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "9.1",
+   "9.2"
+  ],
+  "placed_on": [
+   "s9"
+  ]
+ },
+ {
+  "id": "s9-rer-under-peg",
+  "type": "line",
+  "section": "9",
+  "title": "The peg twist: Senegal's effective and bilateral real exchange rates, 2010-2025",
+  "x_label": "Year",
+  "y_label": "Index, 2010 = 100 (up = Senegal more expensive)",
+  "note_len": 1410,
+  "takeaway_len": 338,
+  "rank_field": true,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "X2",
+   "9.2"
+  ],
+  "placed_on": [
+   "s9"
+  ]
+ },
+ {
+  "id": "s9-sector-shares",
+  "type": "line",
+  "section": "9",
+  "title": "Is anything moving out of farms and factories? Value added shares of GDP, Senegal, 2010-2025",
+  "x_label": "Year",
+  "y_label": "Value added, percent of GDP",
+  "note_len": 778,
+  "takeaway_len": 291,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "X2",
+   "9.2"
+  ],
+  "placed_on": [
+   "s9"
+  ]
+ },
+ {
+  "id": "s9-timeline",
+  "type": "table",
+  "section": "9",
+  "title": "From discovery to first oil and a debt crisis: the dated events behind the case study",
+  "note_len": 691,
+  "takeaway_len": 333,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "9.1"
+  ],
+  "placed_on": [
+   "s9"
+  ]
+ },
+ {
+  "id": "s9-waemu-inflation",
+  "type": "bar",
+  "section": "9",
+  "title": "Inflation across the CFA franc zone: WAEMU countries, 2023-2025 averages and September 2026",
+  "x_label": "Period",
+  "y_label": "Consumer price inflation, percent",
+  "note_len": 832,
+  "takeaway_len": 306,
+  "rank_field": false,
+  "rank_in_text": true,
+  "rubric_rows": [
+   "X2",
+   "9.2"
+  ],
+  "placed_on": [
+   "s9"
+  ]
+ },
+ {
+  "id": "s9-what-to-watch",
+  "type": "table",
+  "section": "9",
+  "title": "What to watch: the indicators that would show Dutch disease, and where they stand",
+  "note_len": 760,
+  "takeaway_len": 432,
+  "rank_field": false,
+  "rank_in_text": false,
+  "rubric_rows": [
+   "9.2",
+   "X2"
+  ],
+  "placed_on": [
+   "s9"
+  ]
+ }
+]

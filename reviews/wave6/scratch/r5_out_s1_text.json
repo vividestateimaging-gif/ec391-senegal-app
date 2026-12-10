@@ -1,0 +1,84 @@
+[
+ {
+  "where": "s1.md L62 / HDI 0.377 (1990), gap 0.028 (1990) to 0.038 (2023)",
+  "shown": "0.377, 0.028, 0.038",
+  "derived": "0.377, 0.0280, 0.0380",
+  "raw": "undp_hdr",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1.md L62 / SSA HDI rank 20 of 31 (1990), 27 of 40 (2000), 29 of 47 (2010), 27 of 48 (2023)",
+  "shown": "20/31, 27/40, 29/47, 27/48",
+  "derived": {
+   "1990": [
+    20,
+    31
+   ],
+   "2000": [
+    27,
+    40
+   ],
+   "2010": [
+    29,
+    47
+   ],
+   "2023": [
+    27,
+    48
+   ]
+  },
+  "raw": "undp_hdr",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1.md L66 / income rank minus HDI rank: CIV -21, GHA -8, MLI -10",
+  "shown": "-21, -8, -10",
+  "derived": {
+   "CIV": -21,
+   "GHA": -8,
+   "MLI": -10
+  },
+  "raw": "undp_hdr",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1.md L68 / mean schooling 48% of region, expected 9.1 = 88% of 10.3",
+  "shown": "48%, 88%",
+  "derived": "47.61, 88.37 (9.14 / 10.35)",
+  "raw": "undp_hdr",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1.md L76 / literacy CIV 50% (2021), GHA 76% (2021), Mali none in 2019-2023",
+  "shown": "50, 76, none",
+  "derived": "50.0, 76.4899978637695, MLI years [1976, 1998, 2003, 2006, 2010, 2011, 2015, 2018, 2024]",
+  "raw": "wdi/SE.ADT.LITR.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1.md L84 + takeaways / secondary 50.5% (2015) to 44.5% (2019); primary 84.9% (2015) to 83.3% (2019)",
+  "shown": "50.5, 44.5, 84.9, 83.3",
+  "derived": [
+   50.54,
+   44.46,
+   84.9,
+   83.26
+  ],
+  "raw": "wdi/SE.SEC.ENRR, SE.PRM.ENRR",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s1 takeaways L32 / SSA tertiary ends 2021, Senegal to 2024 (15.3%)",
+  "shown": "2021, 2024, 15.3",
+  "derived": "2021, 2024, 15.33",
+  "raw": "wdi/SE.TER.ENRR",
+  "status": "match",
+  "note": ""
+ }
+]

@@ -1,0 +1,394 @@
+[
+ {
+  "where": "home.md L5",
+  "shown": "18.9, 31",
+  "derived": "all found in cited charts s1-facts-table, s9-timeline",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "Senegal is a lower middle income republic of 18.9 million people (2025) on the Atlantic, at the westernmost point of Africa. It shares the CFA franc, fixed to t"
+ },
+ {
+  "where": "home.md L13",
+  "shown": "196,710, 2",
+  "derived": "all found in cited charts s1-facts-table",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| Area | 196,710 km2 (2024) | World Bank WDI (s1-facts-table) |"
+ },
+ {
+  "where": "home.md L14",
+  "shown": "18.9, 22, 48, 68, 217",
+  "derived": "all found in cited charts s1-facts-table",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| Population | 18.9 million in 2025. It ranks 22 of 48 in Sub-Saharan Africa and 68 of 217 worldwide (1 = largest) | World Bank WDI (s1-facts-table) |"
+ },
+ {
+  "where": "home.md L18",
+  "shown": "655.957",
+  "derived": "all found in cited charts s1-facts-table",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| Currency | The CFA franc, fixed at 655.957 francs per euro since 1 January 1999. The regional central bank, the BCEAO, sets monetary and exchange rate policy "
+ },
+ {
+  "where": "home.md L19",
+  "shown": "8",
+  "derived": "all found in cited charts s1-facts-table",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| Trade blocs | WAEMU, a customs union and monetary union of 8 countries, and ECOWAS | WTO, BCEAO (s1-facts-table) |"
+ },
+ {
+  "where": "home.md L27",
+  "shown": "37",
+  "derived": "all found in cited charts s1-income-timeline",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| Income since independence | Real income per person in 2025 was only 37% above its 1960 level. It fell to a low in 1994, the year the CFA franc was devalued, a"
+ },
+ {
+  "where": "home.md L28",
+  "shown": "37.0, 109, 200, 14, 46",
+  "derived": "all found in cited charts s2-gdp-levels, s2-gdp-peers",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| GDP | 37.0 billion US dollars in 2025. By size it ranks 109 of 200 worldwide and 14 of 46 in Sub-Saharan Africa (2024, 1 = largest) | World Bank WDI (s2-gdp-l"
+ },
+ {
+  "where": "home.md L29",
+  "shown": "1,955, 5,463, 160, 195, 20, 46",
+  "derived": "all found in cited charts s2-gdp-per-capita-usd, s2-gdp-per-capita-ppp",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| GDP per person | 1,955 US dollars in 2025, or 5,463 international dollars at purchasing power parity (PPP). At PPP it ranks 160 of 195 worldwide and 20 of 46 "
+ },
+ {
+  "where": "home.md L30",
+  "shown": "4.4, 3.5, 45, 183, 17, 46, 1.7",
+  "derived": "all found in cited charts s2-real-growth",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| Real GDP growth | 4.4% a year from 2005 to 2025, against 3.5% for Sub-Saharan Africa. It ranks 45 of 183 worldwide and 17 of 46 in the region (1 = fastest). P"
+ },
+ {
+  "where": "home.md L31",
+  "shown": "0.530, 0.568, 169, 193, 27, 48",
+  "derived": "all found in cited charts s1-hdi-trend, s1-human-development-table",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| Human development | A Human Development Index of 0.530 in 2023, below the Sub-Saharan average of 0.568. It ranks 169 of 193 worldwide and 27 of 48 in the regi"
+ },
+ {
+  "where": "home.md L32",
+  "shown": "3.00, 17.9, 46.2, 114, 151, 11, 44",
+  "derived": "all found in cited charts s2-poverty-300",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| Poverty at $3.00 a day (2021 PPP), the World Bank's current line | 17.9% of people in 2021, against 46.2% for Sub-Saharan Africa that year. It ranks 114 of 15"
+ },
+ {
+  "where": "home.md L33",
+  "shown": "2.15, 9.9, 36.7, 102, 140, 7, 40",
+  "derived": "all found in cited charts s2-poverty-215",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| Poverty at $2.15 a day (2017 PPP), the line in the course guidelines | 9.9% of people in 2021, against 36.7% for Sub-Saharan Africa in 2019. It ranks 102 of 1"
+ },
+ {
+  "where": "home.md L34",
+  "shown": "36.2, 38.4, 90, 151, 14, 44",
+  "derived": "all found in cited charts s2-gini",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| Inequality | A Gini index of 36.2 in 2021, below the Sub-Saharan median of 38.4. It ranks 90 of 151 worldwide and 14 of 44 in the region (1 = most equal). The"
+ },
+ {
+  "where": "home.md L35",
+  "shown": "71.1, 107, 172, 18, 42",
+  "derived": "all found in cited charts s3-openness",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| Trade openness | Exports plus imports were 71.1% of GDP in 2025. It ranks 107 of 172 worldwide and 18 of 42 in Sub-Saharan Africa (2024, 1 = most open) | Worl"
+ },
+ {
+  "where": "home.md L36",
+  "shown": "17.3, 8.5",
+  "derived": "all found in cited charts s3-goods-balance, s3-services-balance",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| Trade balance | A deficit in goods and in services in every year from 2003 to 2023. In 2023 the goods deficit was 17.3% of GDP and the services deficit 8.5% |"
+ },
+ {
+  "where": "home.md L37",
+  "shown": "17.2, 13.5, 12.0, 19.2, 15.0, 9.9",
+  "derived": "all found in cited charts s3-top-exports, s3-export-partners",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| Main exports and buyers | In 2024 refined petroleum was 17.2% of goods exports, crude oil 13.5% and gold 12.0%. Mali bought 19.2%, China 15.0% and India 9.9% "
+ },
+ {
+  "where": "home.md L38",
+  "shown": "12.0, 95, 132, 10, 36",
+  "derived": "all found in cited charts s7-tariff-ranks",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| Average import tariff | 12.0% in 2025. This is the ECOWAS common external tariff, so Senegal does not set it on its own. It ranks 95 of 132 worldwide and 10 o"
+ },
+ {
+  "where": "home.md L39",
+  "shown": "11, 31",
+  "derived": "all found in cited charts s9-timeline",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| Oil and gas | First oil from the offshore Sangomar field on 11 June 2024. The first gas well at Grand Tortue Ahmeyim opened on 31 December 2024. Senegal's sta"
+ },
+ {
+  "where": "home.md L41",
+  "shown": "3.00, 2.15",
+  "derived": "all found in cited charts s2-poverty-300, s2-poverty-215",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "The two poverty rows use different lines and price years, so each rate is compared only with the Sub-Saharan rate on the same line. The $3.00 line comes first b"
+ },
+ {
+  "where": "home.md L45",
+  "shown": "27, 48",
+  "derived": "all found in cited charts s2-index-ranks, s2-bready-pillars",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "Ranks count the economies each index covers, with 1 = best. WGI is the World Bank's Worldwide Governance Indicators. B-READY is the World Bank's current busines"
+ },
+ {
+  "where": "home.md L49",
+  "shown": "60.7, 100, 95, 208, 9, 48",
+  "derived": "all found in cited charts s2-index-ranks, s2-bready-pillars, s2-bready-topics, s2-wgi-ranks, s2-cpi-ranks, s2-lpi-ranks",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| WGI Voice and Accountability (2025) | 60.7 out of 100 | 95 of 208 | 9 of 48 | Accountability makes policy predictable for investors |"
+ },
+ {
+  "where": "home.md L50",
+  "shown": "62.7, 100, 137, 215, 16, 48",
+  "derived": "all found in cited charts s2-index-ranks, s2-bready-pillars, s2-bready-topics, s2-wgi-ranks, s2-cpi-ranks, s2-lpi-ranks",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| WGI Political Stability (2025) | 62.7 out of 100 | 137 of 215 | 16 of 48 | Political risk raises the return oil and gas projects need |"
+ },
+ {
+  "where": "home.md L51",
+  "shown": "57.5, 100, 89, 213, 6, 48",
+  "derived": "all found in cited charts s2-index-ranks, s2-bready-pillars, s2-bready-topics, s2-wgi-ranks, s2-cpi-ranks, s2-lpi-ranks",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| WGI Government Effectiveness (2025) | 57.5 out of 100 | 89 of 213 | 6 of 48 | Good customs and permits cut fixed costs to export or invest |"
+ },
+ {
+  "where": "home.md L52",
+  "shown": "51.0, 100, 124, 213, 10, 48",
+  "derived": "all found in cited charts s2-index-ranks, s2-bready-pillars, s2-bready-topics, s2-wgi-ranks, s2-cpi-ranks, s2-lpi-ranks",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| WGI Regulatory Quality (2025) | 51.0 out of 100 | 124 of 213 | 10 of 48 | Open entry and competition help investors and exporters |"
+ },
+ {
+  "where": "home.md L53",
+  "shown": "55.5, 100, 119, 215, 10, 48",
+  "derived": "all found in cited charts s2-index-ranks, s2-bready-pillars, s2-bready-topics, s2-wgi-ranks, s2-cpi-ranks, s2-lpi-ranks",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| WGI Rule of Law (2025) | 55.5 out of 100 | 119 of 215 | 10 of 48 | Contract enforcement shapes which industries can export |"
+ },
+ {
+  "where": "home.md L54",
+  "shown": "51.1, 100, 88, 215, 6, 48",
+  "derived": "all found in cited charts s2-index-ranks, s2-bready-pillars, s2-bready-topics, s2-wgi-ranks, s2-cpi-ranks, s2-lpi-ranks",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| WGI Control of Corruption (2025) | 51.1 out of 100 | 88 of 215 | 6 of 48 | Corruption works like a hidden tax on traders and investors |"
+ },
+ {
+  "where": "home.md L55",
+  "shown": "46, 100, 65, 182, 6, 48",
+  "derived": "all found in cited charts s2-index-ranks, s2-bready-pillars, s2-bready-topics, s2-wgi-ranks, s2-cpi-ranks, s2-lpi-ranks",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| Corruption Perceptions Index (2025) | 46 out of 100 | 65 of 182 | 6 of 48 | Less corruption cuts the hidden cost of customs and permits |"
+ },
+ {
+  "where": "home.md L56",
+  "shown": "67.4, 100, 48, 100, 5, 27",
+  "derived": "all found in cited charts s2-index-ranks, s2-bready-pillars, s2-bready-topics, s2-wgi-ranks, s2-cpi-ranks, s2-lpi-ranks",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| B-READY Regulatory Framework (2025) | 67.4 out of 100 | 48 of 100 | 5 of 27 | Clear rules lower the legal risk for new and foreign firms |"
+ },
+ {
+  "where": "home.md L57",
+  "shown": "56.7, 100, 61, 100, 7, 27",
+  "derived": "all found in cited charts s2-index-ranks, s2-bready-pillars, s2-bready-topics, s2-wgi-ranks, s2-cpi-ranks, s2-lpi-ranks",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| B-READY Operational Efficiency (2025) | 56.7 out of 100 | 61 of 100 | 7 of 27 | Investors compare locations on the time and cost firms face |"
+ },
+ {
+  "where": "home.md L58",
+  "shown": "44.0, 100, 70, 100, 10, 27",
+  "derived": "all found in cited charts s2-index-ranks, s2-bready-pillars, s2-bready-topics, s2-wgi-ranks, s2-cpi-ranks, s2-lpi-ranks",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| B-READY Public Services (2025) | 44.0 out of 100 | 70 of 100 | 10 of 27 | Weakest pillar: firms face more friction than rules suggest |"
+ },
+ {
+  "where": "home.md L59",
+  "shown": "55.3, 100, 59, 100, 7, 27",
+  "derived": "all found in cited charts s2-index-ranks, s2-bready-pillars, s2-bready-topics, s2-wgi-ranks, s2-cpi-ranks, s2-lpi-ranks",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| B-READY International Trade topic (2025) | 55.3 out of 100 | 59 of 100 | 7 of 27 | Measures trade directly: rules, border services, time and cost |"
+ },
+ {
+  "where": "home.md L60",
+  "shown": "2.25, 5, 141, 160, 28, 39",
+  "derived": "all found in cited charts s2-index-ranks, s2-bready-pillars, s2-bready-topics, s2-wgi-ranks, s2-cpi-ranks, s2-lpi-ranks",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "| Logistics Performance Index (2018, the latest for Senegal) | 2.25 out of 5 | 141 of 160 | 28 of 39 | Slow, unpredictable shipping raises the cost of all trade"
+ },
+ {
+  "where": "home.md L62",
+  "shown": "6, 48",
+  "derived": "all found in cited charts s2-wgi-radar, s2-cpi-ranks, s2-lpi-ranks, s2-index-ranks",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "Institutions are a regional strength. In 2025 Senegal scored above the Sub-Saharan average on all six WGI dimensions, and it ranked 6 of 48 in the region on Gov"
+ },
+ {
+  "where": "home.md L70",
+  "shown": "13.0, 53.6, 40.6, 20.4, 43.2",
+  "derived": "all found in cited charts s3-export-structure, s3-commodity-shift, s3-fuel-export-share",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "Senegal's exports have moved toward commodities and away from manufacturing. Fuels, gold and other mining rose from 13.0% of goods exports in 2003 to 53.6% in 2"
+ },
+ {
+  "where": "home.md L72",
+  "shown": "14.9, 2.3, 2.2, 1.11, 0.23, 8, 208, 3, 48, 242, 6.6, 242",
+  "derived": "all found in cited charts s4-rca-broad-groups, s4-chapter-detail, s4-top5-rca, s4-top5-rca-hs4",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "Revealed comparative advantage (RCA) tells the same story. It divides a product's share of Senegal's exports by its share of world exports, so a value above 1 m"
+ },
+ {
+  "where": "home.md L74",
+  "shown": "4.5, 0.84, 145, 173, 21, 45, 0.06, 0.06, 0.19",
+  "derived": "all found in cited charts s4-chapter-detail, s4-top5-rca, s4-abundance-ratios, s4-capital-per-worker, s4-rca-broad-groups, s4-rca-broad-groups",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "Does this fit the Heckscher-Ohlin model? Partly. Counting natural resources as factors, Senegal exports what its coast, phosphate rock, farmland and now oil fie"
+ },
+ {
+  "where": "home.md L80",
+  "shown": "10, 8.2, 10, 10.5, -1.17, -1.12, -1.46",
+  "derived": "all found in cited charts gravity-coefficients, gravity-coefficients",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "Senegal's exports follow the gravity equation. We tested it with Professor Ramondo's Problem Set 1 regression, an ordinary least squares (OLS) fit of Senegal's "
+ },
+ {
+  "where": "home.md L82",
+  "shown": "9.5, 4.9, 0.5, 33",
+  "derived": "all found in cited charts gravity-coefficients, gravity-distance-scatter, gravity-partner-residuals",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "Neighbours and blocs add a lot on top. A land neighbour buys about 9.5 times what its size, distance and bloc membership predict. A WAEMU partner, which also us"
+ },
+ {
+  "where": "home.md L84",
+  "shown": "-0.61",
+  "derived": "all found in cited charts gravity-coefficients, gravity-coefficients",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "Our headline is the OLS estimate, as in the problem set. A Poisson estimate (PPML) that keeps the partner-years with zero exports gives the same signs and simil"
+ },
+ {
+  "where": "home.md L90",
+  "shown": "27.0, 42, 80, 8",
+  "derived": "all found in cited charts s5-foreign-content-share, s5-rank-table",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "On our main source, the OECD's Trade in Value Added data (TiVA), Senegal leans downstream. In 2022, 27.0% of the value of its gross exports was foreign: importe"
+ },
+ {
+  "where": "home.md L92",
+  "shown": "28, 27.0, 18.5, 45.5, 54, 80, 4, 8, -0.15, 47, 80, 8, 8, 68.2",
+  "derived": "all found in cited charts s5-participation-sen-civ, s5-rank-table, s5-forwardness-country, s5-sectors-foreign-content, s5-forwardness-sectors",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "This backward participation has been larger than forward participation, Senegal's value used in other countries' exports, in all 28 years from 1995 to 2022. In "
+ },
+ {
+  "where": "home.md L94",
+  "shown": "80.2, 50.4",
+  "derived": "all found in cited charts s5-sources-disagree, s5-value-added-vs-gross",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "The sources disagree, so we do not call Senegal upstream. Data built on the Eora tables put forward participation above backward. We follow the OECD reading bec"
+ },
+ {
+  "where": "home.md L100",
+  "shown": "1.6, 6.9, 1.9, 15.6, 10.3, 8, 144, 4, 40, 3, 145, 2, 41, 20, 192, 4, 45",
+  "derived": "all found in cited charts s6-inflows-gdp, s6-rank-table, s6-rank-table",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "Foreign direct investment (FDI) into Senegal averaged 1.6% of GDP a year in 2003 to 2014 and 6.9% in 2015 to 2024, against 1.9% for Sub-Saharan Africa over the "
+ },
+ {
+  "where": "home.md L102",
+  "shown": "88.2, 41.6, 37.8",
+  "derived": "all found in cited charts s6-inflows-by-instrument, s6-fdi-motives",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "Most of the money was loans from foreign parent companies to their Senegalese affiliates. These loans were more than half of inflows in every year since 2019 an"
+ },
+ {
+  "where": "home.md L104",
+  "shown": "73.7, 0.10, 3.3",
+  "derived": "all found in cited charts s6-debt-share-stock, s6-inflows-gdp, s6-inflows-usd",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "Loans must be repaid, so inflows fall once projects start producing, as the BCEAO reports for 2024. Loans were 73.7% of the foreign stake at the end of 2024 (s6"
+ },
+ {
+  "where": "home.md L110",
+  "shown": "11, 0.4, 13.6, 28.5",
+  "derived": "all found in cited charts s9-timeline, s9-export-mix",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "No Dutch disease is visible yet, and the live risk is fiscal. Senegal's first oil came from the offshore Sangomar field on 11 June 2024 (s9-timeline). Crude oil"
+ },
+ {
+  "where": "home.md L112",
+  "shown": "655.957, 1.0, 46, 194, 11, 47, 8.2, 25, 42, 4.2, 5.7",
+  "derived": "all found in cited charts s9-timeline, s9-inflation-gap, s9-rer-under-peg, s9-export-mix",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "Dutch disease is when a resource boom makes a country more expensive, usually through a stronger currency, and squeezes its other exports. Senegal's currency ca"
+ },
+ {
+  "where": "home.md L114",
+  "shown": "128, 182, 191, 45, 46, 74.4, 111.0, 2.2, 6.2",
+  "derived": "all found in cited charts s9-debt, s9-debt, s9-growth-split",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "The risk that has already arrived is fiscal. Government debt was 128% of GDP in 2025 on the IMF's series, which ranks 182 of 191 worldwide and 45 of 46 in Sub-S"
+ },
+ {
+  "where": "home.md L116",
+  "shown": "19, 28",
+  "derived": "all found in cited charts s9-what-to-watch, s9-debt",
+  "raw": "charts cited on the line (each re-derived in its section block)",
+  "status": "match",
+  "note": "These are early results. The annual data hold 19 months of production and the monthly data 28 months, while Dutch disease takes years, so nothing here confirms "
+ }
+]

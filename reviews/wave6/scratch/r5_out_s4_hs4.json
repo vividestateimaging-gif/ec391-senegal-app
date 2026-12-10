@@ -1,0 +1,77 @@
+[
+ {
+  "where": "s4 HS4 / world HS4 totals sum to the world HS2 total (2023)",
+  "shown": "consistent",
+  "derived": "relative gap 2.22e-16",
+  "raw": "BACI clean (trade_world_hs4.parquet, trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-shift-hs4 / 29 rows (RCA 2013, 2023, 2024, share 2023, direction)",
+  "shown": "29 rows",
+  "derived": "all equal",
+  "raw": "BACI clean (trade_world_hs4.parquet, trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-shift-hs4 note / 145, 127, 119 headings >1 covering 92, 93, 93%; 175 smaller left out; listed set",
+  "shown": "145, 127, 119; 92, 93, 93; 175",
+  "derived": "{2013: 145, 2023: 127, 2024: 119}; {2013: np.float64(91.6), 2023: np.float64(93.2), 2024: np.float64(92.9)}; 175 left out; listed set equal: True",
+  "raw": "BACI clean (trade_world_hs4.parquet, trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-shift-hs4 takeaway / 'Of the 29 industries in the table, 8 rose by a quarter or more and 13 fell by a fifth or more'",
+  "shown": "8 and 13",
+  "derived": "labels: Rising 8, New advantage 2, Falling 13, Advantage lost 3, Stable 3. By the stated thresholds 10 rose by a quarter or more (['2809', '2614', '2615', '1202', '2510', '0801', '1604', '7214', '2710', '2709']) and 16 fell by a fifth or more (['2104', '1508', '0303', '2523', '7215', '0302', '2402', '0306', '1901', '1006', '7204', '0304', '0402', '8901', '2401', '2403'])",
+  "raw": "BACI clean (trade_world_hs4.parquet, trade_sen_hs6.parquet)",
+  "status": "mismatch",
+  "note": "The 8 and 13 count only the rows labelled Rising and Falling. The 2 new advantages also rose by far more than a quarter and the 3 lost advantages fell by more than a fifth."
+ },
+ {
+  "where": "s4-top5-rca-hs4 / 5 rows (heading, RCA 2024/2023/2014, share, rank among 15 West African exporters)",
+  "shown": "5 rows",
+  "derived": "all equal; exporters in HS4 file: 15",
+  "raw": "BACI clean (trade_world_hs4.parquet, trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-top5-rca-hs4 note / HS 5506 RCA 392.1 at 0.6% above the floor; five together 17.8%; HS 6704 8th (RCA 70.26, 1.2%)",
+  "shown": "392.1, 0.6, 17.8, 8th, 70.26, 1.2",
+  "derived": "392.1, 0.56, 17.83, 7th among headings >=1% (overall position 8), 70.26, 1.21",
+  "raw": "BACI clean (trade_world_hs4.parquet, trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": "'8th on RCA alone' = position among all headings with no share floor (8th). Among headings of at least 1% of exports it is 7th (behind HS 2104 Soups at 105.86)."
+ },
+ {
+  "where": "s4-chapter-detail / 9 rows (leading heading, its share of the chapter, chapter share)",
+  "shown": "9 rows",
+  "derived": "all equal",
+  "raw": "BACI clean (trade_world_hs4.parquet, trade_sen_hs6.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4 notes / HS 67: 99% is heading 6704; 98% (2023) and 97% (2024) of it is line 670419; 0.1% (2023) and 0.4% (2024) is 670420",
+  "shown": "99, 98, 0.1; 97, 0.4",
+  "derived": {
+   "2023": [
+    99.2,
+    98.0,
+    0.1
+   ],
+   "2024": [
+    99.2,
+    97.5,
+    0.43
+   ]
+  },
+  "raw": "BACI clean trade_sen_hs6.parquet",
+  "status": "match",
+  "note": ""
+ }
+]

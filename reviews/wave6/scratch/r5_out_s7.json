@@ -1,0 +1,210 @@
+[
+ {
+  "where": "s7-tariff-ranks / 6 rows x (value, global rank, SSA rank, ties, 2 medians)",
+  "shown": "36 values",
+  "derived": "all equal",
+  "raw": "wto_tariff_profiles/TariffProfilesSummary_E.zip + TradeSummary_E.zip (M49 codes; SSA via pycountry + regions.csv)",
+  "status": "match",
+  "note": "ranks: 1 + number strictly better (ties share the best rank)"
+ },
+ {
+  "where": "s7-tariff-ranks note / 132 economies (120 with 2025, 12 with 2024); 14 have no bound schedule; SSA 36 of 48",
+  "shown": "132 (120+12), 14, 36/48",
+  "derived": "132 ({2025.0: 120, 2024.0: 12}), 14, 36/48",
+  "raw": "TariffProfilesSummary_E.zip",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-tariff-ranks + s7-tariff-peers rank block / 95 of 132, 10 of 36 (2025, 1 = lowest)",
+  "shown": "95/132, 10/36",
+  "derived": "(95, 132), (10, 36)",
+  "raw": "TariffProfilesSummary_E.zip",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-tariff-peers / 5 series x 4 bars; note: 2025 tariffs, import year 2024 for SEN/CIV, 2023 for GHA/MLI; SSA medians of 36 and 30",
+  "shown": "20 bars",
+  "derived": "all equal; tariff/trade years {'SEN': (2025.0, 2024.0), 'CIV': (2025.0, 2024.0), 'GHA': (2025.0, 2023.0), 'MLI': (2025.0, 2023.0)}; SSA n 36, 30",
+  "raw": "TariffProfilesSummary + TradeSummary",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-bloc-members / 15 applied simple averages with year",
+  "shown": "15 cells",
+  "derived": "all equal",
+  "raw": "TariffProfilesSummary_E.zip",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-bound-applied / 4 rows x 6 values + 'no ceiling' shares (100 - binding coverage)",
+  "shown": "27 values",
+  "derived": "all equal",
+  "raw": "TariffProfilesSummary_E.zip (all products)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-cet-bands / 4 series x 5 bands from the duty-range table (10-15% and 50%+ ranges empty); 5 distinct rates, max 35",
+  "shown": "20 bars",
+  "derived": "all equal; empty ranges [0.0, 0.0, 0.0, 0.0]; distinct rates 5.0, max 35.0",
+  "raw": "wto_tariff_profiles/SN_e.pdf part A.1 + Summ_all",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-cet-bands takeaway, s7-bound-applied, s7-restrictions / 20% band 43.8% of ag; 35% band 10.8% of ag subheadings, 10.3% of ag imports, 0.5% of non-ag",
+  "shown": "43.8, 10.8, 10.3, 0.5",
+  "derived": "43.8, 10.8, 10.3, 0.5",
+  "raw": "SN_e.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-market-access / 10 market rows + export-weighted total row; WTO's own duty faced in top-5 markets 0.1%",
+  "shown": "11 rows",
+  "derived": "rows equal; total row shown ['4,612', '6.6', '6.5', '0.1', '97.4'], derived ['4,612', '6.6', '6.5', '0.1', '97.4']; WTO figure 0.1",
+  "raw": "SN_e.pdf part B + Summ_Trade col 18",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-market-access takeaway / MFN about 6.6%, after preferences about 0.1%, 97% duty-free; Mali non-ag 100% duty-free",
+  "shown": "6.6, 0.1, 97",
+  "derived": "6.58, 0.13, 97.35; Mali non-ag 100.0",
+  "raw": "SN_e.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-restrictions / Mali was Senegal's top non-agricultural export market: 1,315 million US$ in 2023, all could enter duty-free",
+  "shown": "1315, 2023, 100%",
+  "derived": "Mali 2023 1315.0 100.0",
+  "raw": "SN_e.pdf part B",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-ntm-chapters / 3 series x 7 chapters (counts); years SEN 2012, CIV 2012, GHA 2014; Mali absent",
+  "shown": "21 bars",
+  "derived": "all equal; MLI listed: False",
+  "raw": "wits_ntm/wits_ntm_dataavailability.html",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-ntm-chapters takeaway / SPS 50% of 2,575 records, TBT 4%, licences etc. 21 records (0.8%)",
+  "shown": "50, 2575, 4, 21, 0.8",
+  "derived": "49.94, 2575, 4.00, 21, 0.82",
+  "raw": "wits_ntm_dataavailability.html",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-ntm-coverage / 3 series x 4 ratios (WITS summary sentences)",
+  "shown": "12 bars",
+  "derived": "all equal",
+  "raw": "wits_ntm/wits_ntm_summary_{SEN,CIV,GHA}.html",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-ntm-sectors / 15 sectors x 2 ratios (WITS SEN sector table)",
+  "shown": "30 bars",
+  "derived": "all equal",
+  "raw": "wits_ntm/wits_ntm_summary_SEN.html",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-bits-table / 29 rows: signature, entry into force, status, years to entry, WB region",
+  "shown": "29 rows",
+  "derived": "all equal (29 of 29 navigator rows used)",
+  "raw": "unctad_iia/senegal_iia_navigator_bits.csv + data/clean/regions.csv",
+  "status": "match",
+  "note": "years = days/365.25"
+ },
+ {
+  "where": "s7-bits-table takeaway+note / 21 in force of 29; 10 of 21 in Europe & Central Asia; 11 signed 1997 or earlier; no new BIT since 2015 (UAE, not in force); 28 partners; none terminated; all entries into force 2016 or earlier",
+  "shown": "21/29, 10, 11, 2015 UAE, 28, 0, <=2016",
+  "derived": "21/29, 10, 11, last signed 2015-10-22 United Arab Emirates (Signed (not in force)), 28, terminated 0, latest eif 2016-08-05",
+  "raw": "unctad_iia BITs",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-bits-timeline / Signed (cumulative)",
+  "shown": "all 65 points",
+  "derived": "equal after rounding",
+  "raw": "unctad_iia BITs (cumulative by signature year)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-bits-timeline / In force (cumulative, by year of entry into force)",
+  "shown": "all 65 points",
+  "derived": "equal after rounding",
+  "raw": "unctad_iia BITs (cumulative by entry-into-force year)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-bits-timeline takeaway+note / 2000s most signed (9 of 29); none since 2015; last into force Canada 2016; gap 8; median 2.8 years",
+  "shown": "9/29, 2015, Canada 2016, 8, 2.8",
+  "derived": "2000s 9, last sig 2015, last eif Canada 2016, gap 8, median 2.84",
+  "raw": "unctad_iia BITs",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-bits-fdi-sources / top 10 investors (DIP official 2022): value, share, BIT status; takeaway 6 of 10 hold 51%",
+  "shown": "10 rows; 6, 51%",
+  "derived": "all equal; 6 in force, 51.48%; total 12074.4",
+  "raw": "imf DIP official 2022 + unctad_iia BITs",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-investment-provisions / 15 TIPs (dates, status); 10 in force, 8 via ECOWAS/WAEMU/AU; BITs in force with AfCFTA parties: MUS, ZAF, TUN",
+  "shown": "15 rows; 10, 8, 3",
+  "derived": "rows equal; in force 10, regional 8; African BITs in force ['MUS', 'ZAF', 'TUN']",
+  "raw": "unctad_iia/tips/senegal_iia_navigator_tips.csv + BITs",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-agreements / 18 DESTA base treaties: depth (0-7) and partner counts (largest DESTA list; WAEMU 7 and ECOWAS 11 current)",
+  "shown": "18 rows",
+  "derived": "all equal; 18 base treaties with Senegal",
+  "raw": "desta/desta_list_of_treaties_02_03.csv + desta_indices_version_02_03.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-agreements + s7-integration-stages / WTO RTA dates (signed, in force, inactive), EPA status, AfCFTA coverage",
+  "shown": "13 facts",
+  "derived": "all equal",
+  "raw": "wto_rta/WTO_RTA_AllRTAs_export_2026-11-07.xlsx",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-agreements / Senegal is a party to AfCFTA (WTO); MUS, ZAF, TUN also parties (s7-investment-provisions)",
+  "shown": "party",
+  "derived": "Senegal listed: True; MUS/ZAF/TUN: [True, True, True]",
+  "raw": "wto_rta export",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s7-bloc-members, s7-integration-stages / WTO lists 15 ECOWAS and 8 WAEMU members (12 ECOWAS after the 3 exits)",
+  "shown": "15 - 3 = 12; 8",
+  "derived": "15 - 3 = 12; 8",
+  "raw": "wto_rta export",
+  "status": "match",
+  "note": ""
+ }
+]

@@ -1,0 +1,1004 @@
+== gravity-coefficients | type=table | script=analysis/gravity/gravity.py | units=elasticities for log variables, log points for dummies
+   data: table 10x5
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country list (capital city, latitude, longitude), used for great-circle distances
+   src: 2026-11-07 | https://www.worldbank.org/en/country/senegal/overview | World Bank, Senegal country overview
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc | WTO Trade Policy Review WT/TPR/S/119, Senegal (2003), Chapter I
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf | World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/254461468166495238/pdf/36286.pdf | World Bank IEG, Senegal Country Assistance Evaluation (2006)
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf | WTO Trade Policy Review WT/TPR/S/362, WAEMU members, common report (Sept 2017), list of ECOWAS members
+   src: 2026-11-07 | https://rtais.wto.org/UI/ExportAllRTAList.aspx | WTO RTA database, full RTA list export (RTA 36 ECOWAS, RTA 97 WAEMU)
+   src: 2026-11-07 | https://www.bceao.int/fr/content/presentation-de-lumoa | BCEAO, Presentation de l'UMOA (WAEMU members and the CFA franc)
+   src: 2026-11-07 | https://www.designoftradeagreements.org/media/filer_public/6a/45/6a454835-eef1-44c4-8af2-5557a9552167/desta_list_of_treaties_02_03_dyads.csv | DESTA v2.3 dyadic list of treaties (Sept 2025)
+   src: 2026-11-07 | https://www.designoftradeagreements.org/media/filer_public/5e/11/5e11943b-8871-4e8b-bcb2-8188aa83969c/desta_list_of_treaties_02_03.csv | DESTA v2.3 list of treaties (Sept 2025), ECOWAS withdrawal entry for Mauritania
+== gravity-distance-elasticity-by-year | type=line | script=analysis/gravity/gravity.py | units=elasticity
+   data: series:Senegal, size and distance only (comparable to class slide 8)[22],95% band, lower[22],95% band, upper[22],Senegal, full model (border, France, ECOWAS, WAEMU added)[22],Ramondo, world sample (class slide 8)[2],Feyrer, Suez sea-distance estimate (class slide 27)[2]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country list (capital city, latitude, longitude), used for great-circle distances
+   src: 2026-11-07 | https://www.worldbank.org/en/country/senegal/overview | World Bank, Senegal country overview
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc | WTO Trade Policy Review WT/TPR/S/119, Senegal (2003), Chapter I
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf | World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/254461468166495238/pdf/36286.pdf | World Bank IEG, Senegal Country Assistance Evaluation (2006)
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf | WTO Trade Policy Review WT/TPR/S/362, WAEMU members, common report (Sept 2017), list of ECOWAS members
+   src: 2026-11-07 | https://rtais.wto.org/UI/ExportAllRTAList.aspx | WTO RTA database, full RTA list export (RTA 36 ECOWAS, RTA 97 WAEMU)
+   src: 2026-11-07 | https://www.bceao.int/fr/content/presentation-de-lumoa | BCEAO, Presentation de l'UMOA (WAEMU members and the CFA franc)
+   src: 2026-11-07 | https://www.designoftradeagreements.org/media/filer_public/6a/45/6a454835-eef1-44c4-8af2-5557a9552167/desta_list_of_treaties_02_03_dyads.csv | DESTA v2.3 dyadic list of treaties (Sept 2025)
+   src: 2026-11-07 | https://www.designoftradeagreements.org/media/filer_public/5e/11/5e11943b-8871-4e8b-bcb2-8188aa83969c/desta_list_of_treaties_02_03.csv | DESTA v2.3 list of treaties (Sept 2025), ECOWAS withdrawal entry for Mauritania
+== gravity-distance-scatter | type=scatter | script=analysis/gravity/gravity.py | units=US$ million, current prices, and km
+   data: series:Sub-Saharan Africa partners[42],Other partners[115],Fitted line, exports on distance only (slope -1.81)[2]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country list (capital city, latitude, longitude), used for great-circle distances
+== gravity-partner-residuals | type=bar | script=analysis/gravity/gravity.py | units=ratio
+   data: series:Size and distance only[20],Full model (border, France, ECOWAS, WAEMU added)[20]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country list (capital city, latitude, longitude), used for great-circle distances
+   src: 2026-11-07 | https://www.worldbank.org/en/country/senegal/overview | World Bank, Senegal country overview
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc | WTO Trade Policy Review WT/TPR/S/119, Senegal (2003), Chapter I
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf | World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/254461468166495238/pdf/36286.pdf | World Bank IEG, Senegal Country Assistance Evaluation (2006)
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf | WTO Trade Policy Review WT/TPR/S/362, WAEMU members, common report (Sept 2017), list of ECOWAS members
+   src: 2026-11-07 | https://rtais.wto.org/UI/ExportAllRTAList.aspx | WTO RTA database, full RTA list export (RTA 36 ECOWAS, RTA 97 WAEMU)
+   src: 2026-11-07 | https://www.bceao.int/fr/content/presentation-de-lumoa | BCEAO, Presentation de l'UMOA (WAEMU members and the CFA franc)
+   src: 2026-11-07 | https://www.designoftradeagreements.org/media/filer_public/6a/45/6a454835-eef1-44c4-8af2-5557a9552167/desta_list_of_treaties_02_03_dyads.csv | DESTA v2.3 dyadic list of treaties (Sept 2025)
+   src: 2026-11-07 | https://www.designoftradeagreements.org/media/filer_public/5e/11/5e11943b-8871-4e8b-bcb2-8188aa83969c/desta_list_of_treaties_02_03.csv | DESTA v2.3 list of treaties (Sept 2025), ECOWAS withdrawal entry for Mauritania
+== gravity-peer-distance-elasticity | type=bar | script=analysis/gravity/gravity.py | units=elasticity
+   data: series:Senegal[1],Côte d'Ivoire[1],Ghana[1],Mali[1],Class benchmark, world sample 2024 (slide 8)[1]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country list (capital city, latitude, longitude), used for great-circle distances
+== gravity-predicted-vs-observed | type=scatter | script=analysis/gravity/gravity.py | units=US$ million, current prices
+   data: series:Partners, 2024[157],45-degree line (observed = predicted)[2]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), Senegal goods exports by partner, FOB, thousand current US$
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD, GDP (current US$)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country list (capital city, latitude, longitude), used for great-circle distances
+   src: 2026-11-07 | https://www.worldbank.org/en/country/senegal/overview | World Bank, Senegal country overview
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc | WTO Trade Policy Review WT/TPR/S/119, Senegal (2003), Chapter I
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf | World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/254461468166495238/pdf/36286.pdf | World Bank IEG, Senegal Country Assistance Evaluation (2006)
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf | WTO Trade Policy Review WT/TPR/S/362, WAEMU members, common report (Sept 2017), list of ECOWAS members
+   src: 2026-11-07 | https://rtais.wto.org/UI/ExportAllRTAList.aspx | WTO RTA database, full RTA list export (RTA 36 ECOWAS, RTA 97 WAEMU)
+   src: 2026-11-07 | https://www.bceao.int/fr/content/presentation-de-lumoa | BCEAO, Presentation de l'UMOA (WAEMU members and the CFA franc)
+   src: 2026-11-07 | https://www.designoftradeagreements.org/media/filer_public/6a/45/6a454835-eef1-44c4-8af2-5557a9552167/desta_list_of_treaties_02_03_dyads.csv | DESTA v2.3 dyadic list of treaties (Sept 2025)
+   src: 2026-11-07 | https://www.designoftradeagreements.org/media/filer_public/5e/11/5e11943b-8871-4e8b-bcb2-8188aa83969c/desta_list_of_treaties_02_03.csv | DESTA v2.3 list of treaties (Sept 2025), ECOWAS withdrawal entry for Mauritania
+== s1-enrollment | type=bar | script=analysis/s1/human.py | units=percent of the official age group
+   data: series:Senegal[3],Côte d'Ivoire[3],Ghana[3],Mali[3],Sub-Saharan Africa[3]
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SE.PRM.ENRR?downloadformat=csv&source=2 | World Bank WDI, SE.PRM.ENRR (School enrollment, primary, % gross)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SE.SEC.ENRR?downloadformat=csv&source=2 | World Bank WDI, SE.SEC.ENRR (School enrollment, secondary, % gross)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SE.TER.ENRR?downloadformat=csv&source=2 | World Bank WDI, SE.TER.ENRR (School enrollment, tertiary, % gross)
+== s1-facts-table | type=table | script=analysis/s1/profile.py | units=as stated in each row
+   data: table 15x3
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN/indicator/SP.POP.TOTL?format=json&per_page=200&date=1960:2026 | World Bank WDI, SP.POP.TOTL (Population, total), Senegal
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN/indicator/AG.SRF.TOTL.K2?format=json&per_page=200&date=1960:2026 | World Bank WDI, AG.SRF.TOTL.K2 (Surface area, sq. km), Senegal
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN/indicator/AG.LND.TOTL.K2?format=json&per_page=200&date=1960:2026 | World Bank WDI, AG.LND.TOTL.K2 (Land area, sq. km), Senegal
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=200&date=1960:2026 | World Bank WDI, SP.URB.TOTL.IN.ZS (Urban population, % of total), Senegal
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | World Bank WDI, SP.POP.TOTL (Population, total)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions, aggregates, capital, income group)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN?format=json | World Bank WDI API (country metadata)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf | World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)
+   src: 2026-11-07 | https://www.worldbank.org/en/country/senegal/overview | World Bank, Senegal country overview page
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s119-1_e.doc | WTO Trade Policy Review WT/TPR/S/119 Senegal (2003), Chapter I
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf | WTO Trade Policy Review WT/TPR/S/362 Annex 7 Senegal (14 Sep 2017)
+   src: 2026-11-07 | https://www.bceao.int/fr/content/histoire-du-franc-cfa | BCEAO, Histoire du franc CFA (web page)
+   src: 2026-11-07 | https://www.wto.org/english/thewto_e/countries_e/senegal_e.htm | WTO, Senegal member information page
+== s1-growth-decomposition | type=line | script=analysis/s1/income.py | units=index, 1960 = 100
+   data: series:Real GDP[66],Population[66],Real GDP per person[66]
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.PCAP.KD?format=json&per_page=200&date=1960:2026 | World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$), Senegal
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN/indicator/SP.POP.TOTL?format=json&per_page=200&date=1960:2026 | World Bank WDI, SP.POP.TOTL (Population, total), Senegal
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=200&date=1960:2026 | World Bank WDI, NY.GDP.MKTP.KD.ZG (GDP growth, annual %), Senegal
+== s1-hdi-trend | type=line | script=analysis/s1/human.py | units=index, 0 to 1
+   data: series:Senegal[34],Benin[34],Burkina Faso[19],Côte d'Ivoire[34],Guinea-Bissau[19],Mali[34],Niger[34],Togo[34],...(+8)
+   rank: {"global": 169, "global_n": 193, "regional": 27, "regional_n": 48, "year": 2023, "index": "HDI"}
+   src: 2026-11-07 | https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Composite_indices_complete_time_series.csv | UNDP Human Development Report 2025, composite indices time series 1990-2023
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions, aggregates, capital, income group)
+== s1-human-development-table | type=table | script=analysis/s1/human.py | units=units as named in each row
+   data: table 9x8
+   rank: {"global": 169, "global_n": 193, "regional": 27, "regional_n": 48, "year": 2023, "index": "HDI"}
+   src: 2026-11-07 | https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Composite_indices_complete_time_series.csv | UNDP Human Development Report 2025, composite indices time series 1990-2023
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SP.DYN.LE00.IN?downloadformat=csv&source=2 | World Bank WDI, SP.DYN.LE00.IN (Life expectancy at birth, years)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SE.ADT.LITR.ZS?downloadformat=csv&source=2 | World Bank WDI, SE.ADT.LITR.ZS (Literacy rate, adult total, % of people ages 15 and above)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SE.PRM.ENRR?downloadformat=csv&source=2 | World Bank WDI, SE.PRM.ENRR (School enrollment, primary, % gross)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SE.SEC.ENRR?downloadformat=csv&source=2 | World Bank WDI, SE.SEC.ENRR (School enrollment, secondary, % gross)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SE.TER.ENRR?downloadformat=csv&source=2 | World Bank WDI, SE.TER.ENRR (School enrollment, tertiary, % gross)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions, aggregates, capital, income group)
+== s1-income-peers | type=line | script=analysis/s1/income.py | units=constant 2015 US dollars per person
+   data: series:Senegal[66],Benin[66],Burkina Faso[66],Côte d'Ivoire[66],Guinea-Bissau[56],Mali[59],Niger[66],Togo[66],...(+8)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.KD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions, aggregates, capital, income group)
+== s1-income-timeline | type=line | script=analysis/s1/income.py | units=constant 2015 US dollars per person
+   data: series:Senegal[66]
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.PCAP.KD?format=json&per_page=200&date=1960:2026 | World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$), Senegal
+   src: 2026-11-07 | https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf | BCEAO, Chronologie des evenements marquants de l'histoire de la BCEAO et de l'UMOA (Oct 2025 ed.)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf | World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/882201603900528809/pdf/Announcement-of-Senegal-to-Receive-Thirty-Million-US-Dollars-Loan-from-the-World-Bank-and-Thirty-Million-US-Dollars-from-IDA-for-Structural-Adjustment-on-December-22-1980.pdf | World Bank News Release No. 81/39 (22 Dec 1980)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/922521533559327885/pdf/The-World-Bank-and-Senegal-1960-87.pdf | World Bank OED, The World Bank and Senegal, 1960-87 (1989)
+   src: 2026-11-07 | https://search.worldbank.org/api/v2/projects?format=json&countrycode_exact=SN&rows=500&fl=id,project_name,boardapprovaldate,closingdate,lendinginstr,totalamt,status,url&os=0 | World Bank Projects API
+   src: 2026-11-07 | https://www.bceao.int/fr/content/histoire-du-franc-cfa | BCEAO, Histoire du franc CFA (web page)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/254461468166495238/pdf/36286.pdf | World Bank IEG, Senegal Country Assistance Evaluation (2006)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN/indicator/PA.NUS.FCRF?format=json&per_page=200&date=1960:2026 | World Bank WDI, PA.NUS.FCRF (Official exchange rate, CFA francs per US$), Senegal
+   src: 2026-11-07 | https://www.wto.org/english/thewto_e/countries_e/senegal_e.htm | WTO, Senegal member information page
+   src: 2026-11-25 | https://www.imf.org/en/news/articles/2015/09/14/01/49/pr0478 | IMF Press Release No. 04/78 (19 Apr 2004)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/689861583773296443/pdf/Senegal-Enhanced-Heavily-Indebted-Poor-Countries-HIPC-Debt-Initiative.pdf | IMF and IDA, Senegal Enhanced HIPC Initiative Completion Point Document (26 Mar 2004)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/258991468113966189/pdf/AAA820P107289000nal000Juin020120pdf.pdf | World Bank, Senegal Public Expenditure Review (June 2012, French)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN/indicator/DT.DOD.DECT.GN.ZS?format=json&per_page=200&date=1960:2026 | World Bank WDI, DT.DOD.DECT.GN.ZS (External debt stocks, % of GNI), Senegal
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf | WTO Trade Policy Review WT/TPR/S/362 Annex 7 Senegal (14 Sep 2017)
+   src: 2026-11-07 | https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm24-ssa.pdf | World Bank Macro Poverty Outlook, April 2024, Sub-Saharan Africa volume
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=200&date=1960:2026 | World Bank WDI, NY.GDP.MKTP.KD.ZG (GDP growth, annual %), Senegal
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (posted Sep 2026)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2024-09/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-SEPTEMBRE-2024.pdf | BCEAO, Rapport sur la politique monetaire dans l'UMOA, Septembre 2024
+   src: 2026-11-07 | https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf | World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume
+   src: 2026-11-07 | https://documents1.worldbank.org/curated/en/099042325235030909/pdf/P510613-fcae79c4-b620-4afd-9748-dd77bfd9581b.pdf | World Bank, Program Information Document P510613 (23 Apr 2025)
+   src: 2026-11-07 | https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm25-ssa.pdf | World Bank Macro Poverty Outlook, April 2025, Sub-Saharan Africa volume
+   src: 2026-11-09 | https://www.ansd.sn/sites/default/files/2026-07/BMSCE_MAI_2026.pdf | ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), May 2026
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-03/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-DE-MARS-2026.pdf | BCEAO, Rapport sur la politique monetaire dans l'UMOA, Mars 2026
+== s1-life-expectancy | type=line | script=analysis/s1/human.py | units=years
+   data: series:Senegal[25],Benin[25],Burkina Faso[25],Côte d'Ivoire[25],Guinea-Bissau[25],Mali[25],Niger[25],Togo[25],...(+8)
+   rank: {"global": 161, "global_n": 217, "regional": 6, "regional_n": 48, "year": 2024, "index": "Life expectancy at birth"}
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SP.DYN.LE00.IN?downloadformat=csv&source=2 | World Bank WDI, SP.DYN.LE00.IN (Life expectancy at birth, years)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions, aggregates, capital, income group)
+== s1-literacy | type=scatter | script=analysis/s1/human.py | units=percent of people aged 15 and older
+   data: series:Senegal[11],Côte d'Ivoire[5],Ghana[5],Mali[7],Sub-Saharan Africa[25]
+   rank: {"global": 101, "global_n": 108, "regional": 29, "regional_n": 35, "year": 2023, "index": "Adult literacy rate"}
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SE.ADT.LITR.ZS?downloadformat=csv&source=2 | World Bank WDI, SE.ADT.LITR.ZS (Literacy rate, adult total, % of people ages 15 and above)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions, aggregates, capital, income group)
+== s1-phases-table | type=table | script=analysis/s1/income.py | units=percent a year, constant 2015 US dollars and percent
+   data: table 5x8
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.PCAP.KD?format=json&per_page=200&date=1960:2026 | World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$), Senegal
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN/indicator/SP.POP.TOTL?format=json&per_page=200&date=1960:2026 | World Bank WDI, SP.POP.TOTL (Population, total), Senegal
+== s1-timeline-events | type=table | script=analysis/s1/income.py | units=constant 2015 US dollars per person and percent
+   data: table 11x7
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.PCAP.KD?format=json&per_page=200&date=1960:2026 | World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$), Senegal
+   src: 2026-11-07 | https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf | BCEAO, Chronologie des evenements marquants de l'histoire de la BCEAO et de l'UMOA (Oct 2025 ed.)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/608781583719225540/pdf/Senegal-Country-Partnership-Framework-for-the-Period-FY20-FY24.pdf | World Bank, Senegal Country Partnership Framework FY20-FY24 (Feb 2020)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/882201603900528809/pdf/Announcement-of-Senegal-to-Receive-Thirty-Million-US-Dollars-Loan-from-the-World-Bank-and-Thirty-Million-US-Dollars-from-IDA-for-Structural-Adjustment-on-December-22-1980.pdf | World Bank News Release No. 81/39 (22 Dec 1980)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/922521533559327885/pdf/The-World-Bank-and-Senegal-1960-87.pdf | World Bank OED, The World Bank and Senegal, 1960-87 (1989)
+   src: 2026-11-07 | https://search.worldbank.org/api/v2/projects?format=json&countrycode_exact=SN&rows=500&fl=id,project_name,boardapprovaldate,closingdate,lendinginstr,totalamt,status,url&os=0 | World Bank Projects API
+   src: 2026-11-07 | https://www.bceao.int/fr/content/histoire-du-franc-cfa | BCEAO, Histoire du franc CFA (web page)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/254461468166495238/pdf/36286.pdf | World Bank IEG, Senegal Country Assistance Evaluation (2006)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN/indicator/PA.NUS.FCRF?format=json&per_page=200&date=1960:2026 | World Bank WDI, PA.NUS.FCRF (Official exchange rate, CFA francs per US$), Senegal
+   src: 2026-11-07 | https://www.wto.org/english/thewto_e/countries_e/senegal_e.htm | WTO, Senegal member information page
+   src: 2026-11-25 | https://www.imf.org/en/news/articles/2015/09/14/01/49/pr0478 | IMF Press Release No. 04/78 (19 Apr 2004)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/689861583773296443/pdf/Senegal-Enhanced-Heavily-Indebted-Poor-Countries-HIPC-Debt-Initiative.pdf | IMF and IDA, Senegal Enhanced HIPC Initiative Completion Point Document (26 Mar 2004)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/258991468113966189/pdf/AAA820P107289000nal000Juin020120pdf.pdf | World Bank, Senegal Public Expenditure Review (June 2012, French)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN/indicator/DT.DOD.DECT.GN.ZS?format=json&per_page=200&date=1960:2026 | World Bank WDI, DT.DOD.DECT.GN.ZS (External debt stocks, % of GNI), Senegal
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf | WTO Trade Policy Review WT/TPR/S/362 Annex 7 Senegal (14 Sep 2017)
+   src: 2026-11-07 | https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm24-ssa.pdf | World Bank Macro Poverty Outlook, April 2024, Sub-Saharan Africa volume
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=200&date=1960:2026 | World Bank WDI, NY.GDP.MKTP.KD.ZG (GDP growth, annual %), Senegal
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (posted Sep 2026)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2024-09/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-SEPTEMBRE-2024.pdf | BCEAO, Rapport sur la politique monetaire dans l'UMOA, Septembre 2024
+   src: 2026-11-07 | https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf | World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume
+   src: 2026-11-07 | https://documents1.worldbank.org/curated/en/099042325235030909/pdf/P510613-fcae79c4-b620-4afd-9748-dd77bfd9581b.pdf | World Bank, Program Information Document P510613 (23 Apr 2025)
+   src: 2026-11-07 | https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm25-ssa.pdf | World Bank Macro Poverty Outlook, April 2025, Sub-Saharan Africa volume
+   src: 2026-11-09 | https://www.ansd.sn/sites/default/files/2026-07/BMSCE_MAI_2026.pdf | ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), May 2026
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-03/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-DE-MARS-2026.pdf | BCEAO, Rapport sur la politique monetaire dans l'UMOA, Mars 2026
+== s2-bready-pillars | type=bar | script=analysis/s2/business.py | units=B-READY score, 0 to 100
+   data: series:Senegal[3],Côte d'Ivoire[3],Ghana[3],Mali[3],Benin[3],Burkina Faso[3],Togo[3],Cabo Verde[3],...(+3)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.P1.RF?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.P1.RF (Pillar 1: Regulatory Framework)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.P2.PS?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.P2.PS (Pillar 2: Public Services)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.P3.OE?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.P3.OE (Pillar 3: Operational Efficiency)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-bready-topics | type=table | script=analysis/s2/business.py | units=B-READY score 0 to 100 (100 = best), ranks with 1 = best
+   data: table 16x9
+   rank: {"global": 59, "global_n": 100, "regional": 7, "regional_n": 27, "year": 2025, "index": "B-READY International Trade"}
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.IT.OS?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.IT.OS (International Trade: Overall Score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.IT.P1?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.IT.P1 (International Trade Pillar 1: Quality of Regulations for International Trade)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.IT.P2?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.IT.P2 (International Trade Pillar 2: Quality of Public Services for the Facilitation of International Trade)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.IT.P3?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.IT.P3 (International Trade Pillar 3: Efficiency of Importing Goods, Exporting Goods, and Engaging in Digital Trade)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.P1.RF?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.P1.RF (Pillar 1: Regulatory Framework)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.P2.PS?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.P2.PS (Pillar 2: Public Services)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.P3.OE?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.P3.OE (Pillar 3: Operational Efficiency)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.BE.OS?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.BE.OS (Business Entry: Overall Score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.BL.OS?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.BL.OS (Business Location: Overall Score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.US.OS?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.US.OS (Utility Services: Overall Score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.LB.OS?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.LB.OS (Labor: Overall Score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.FS.OS?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.FS.OS (Financial Services: Overall Score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.TX.OS?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.TX.OS (Taxation: Overall Score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.DR.OS?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.DR.OS (Dispute Resolution: Overall Score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.MC.OS?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.MC.OS (Market Competition: Overall Score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.BI.OS?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.BI.OS (Business Insolvency: Overall Score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-cpi-ranks | type=table | script=analysis/s2/governance.py | units=CPI score 0 to 100, ranks with 1 = least corrupt
+   data: table 14x7
+   rank: {"global": 65, "global_n": 182, "regional": 6, "regional_n": 48, "year": 2025, "index": "CPI"}
+   src: 2026-11-07 | https://images.transparencycdn.org/images/CPI2025_Results.xlsx | Transparency International, Corruption Perceptions Index 2025, results and trends 2012-2025 (CC BY-ND 4.0)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-cpi-trend | type=line | script=analysis/s2/governance.py | units=CPI score, 0 to 100
+   data: series:Senegal[14],Côte d'Ivoire[14],Ghana[14],Mali[14],Benin[14],Burkina Faso[14],Guinea-Bissau[14],Niger[14],...(+8)
+   rank: {"global": 65, "global_n": 182, "regional": 6, "regional_n": 48, "year": 2025, "index": "CPI"}
+   src: 2026-11-07 | https://images.transparencycdn.org/images/CPI2025_Results.xlsx | Transparency International, Corruption Perceptions Index 2025, results and trends 2012-2025 (CC BY-ND 4.0)
+   src: 2026-11-26 | https://www.transparency.org/en/news/how-cpi-scores-are-calculated | Transparency International, The ABCs of the CPI: How the Corruption Perceptions Index is calculated (11 Feb 2025)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-doing-business | type=table | script=analysis/s2/business.py | units=score 0 to 100 (100 = best), ranks with 1 = most business-friendly rules
+   data: table 6x7
+   rank: {"global": 123, "global_n": 190, "regional": 16, "regional_n": 48, "year": 2019, "index": "Doing Business 2020 (discontinued)"}
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/IC.BUS.EASE.XQ?source=1&format=json&per_page=20000 | World Bank Doing Business (legacy), IC.BUS.EASE.XQ (ease of doing business rank)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/IC.BUS.EASE.DFRN.XQ.DB1719?source=1&format=json&per_page=20000 | World Bank Doing Business (legacy), IC.BUS.EASE.DFRN.XQ.DB1719 (ease of doing business score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/TRD.ACRS.BRDR.RK.DB19?source=1&format=json&per_page=20000 | World Bank Doing Business (legacy), TRD.ACRS.BRDR.RK.DB19 (trading across borders rank)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/TRD.ACRS.BRDR.DB1619.DFRN?source=1&format=json&per_page=20000 | World Bank Doing Business (legacy), TRD.ACRS.BRDR.DB1619.DFRN (trading across borders score)
+   src: 2026-11-26 | https://www.worldbank.org/en/news/statement/2021/09/16/world-bank-group-to-discontinue-doing-business-report | World Bank statement (16 Sep 2021), World Bank Group to Discontinue Doing Business Report
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-gdp-levels | type=line | script=analysis/s2/macro.py | units=billions of current US dollars (market exchange rates) or current international dollars (PPP)
+   data: series:GDP, current US$[21],GDP, PPP (current international $)[21]
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.PP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.PP.CD (GDP, PPP, current international $)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/PA.NUS.FCRF?downloadformat=csv&source=2 | World Bank WDI, PA.NUS.FCRF (official exchange rate, CFA francs per US$, used for the note only)
+== s2-gdp-peers | type=line | script=analysis/s2/macro.py | units=billions of current US dollars
+   data: series:Senegal[21],Côte d'Ivoire[21],Ghana[21],Mali[21],Benin[21],Burkina Faso[21],Guinea-Bissau[21],Niger[21],...(+7)
+   rank: {"global": 109, "global_n": 200, "regional": 14, "regional_n": 46, "year": 2024, "index": "GDP, current US$"}
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-gdp-per-capita-ppp | type=line | script=analysis/s2/macro.py | units=current international dollars per person (PPP)
+   data: series:Senegal[21],Côte d'Ivoire[21],Ghana[21],Mali[21],Benin[21],Burkina Faso[21],Guinea-Bissau[21],Niger[21],...(+8)
+   rank: {"global": 160, "global_n": 195, "regional": 20, "regional_n": 46, "year": 2024, "index": "GDP per capita, PPP"}
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.PP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.PCAP.PP.CD (GDP per capita, PPP, current international $)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-gdp-per-capita-usd | type=line | script=analysis/s2/macro.py | units=current US dollars per person
+   data: series:Senegal[21],Côte d'Ivoire[21],Ghana[21],Mali[21],Benin[21],Burkina Faso[21],Guinea-Bissau[21],Niger[21],...(+8)
+   rank: {"global": 168, "global_n": 200, "regional": 20, "regional_n": 46, "year": 2024, "index": "GDP per capita, current US$"}
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.PCAP.CD (GDP per capita, current US$)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-gini | type=line | script=analysis/s2/poverty.py | units=Gini index (0 = perfect equality, 100 = perfect inequality)
+   data: series:Senegal[6],Côte d'Ivoire[6],Ghana[3],Mali[6]
+   rank: {"global": 90, "global_n": 151, "regional": 14, "regional_n": 44, "year": 2021, "index": "Gini index"}
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SI.POV.GINI?downloadformat=csv&source=2 | World Bank WDI, SI.POV.GINI (Gini index)
+   src: 2026-11-07 | https://api.worldbank.org/v2/sources/2/footnote/<ISO3>~SI.POV.DDAY~YR<year>/metadata?format=json | World Bank WDI footnotes for SI.POV.DDAY (household survey behind each year)
+   src: 2026-11-26 | https://microdata.worldbank.org/catalog/4297 | World Bank Microdata Library, Senegal EHCVM 2018-2019 study description
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-index-ranks | type=table | script=analysis/s2/summary.py | units=each index on its own scale, ranks with 1 = best
+   data: table 14x7
+   src: 2026-11-07 | https://www.worldbank.org/content/dam/sites/govindicators/doc/wgidataset_with_sourcedata-2026.xlsx | World Bank Worldwide Governance Indicators, 2026 update (data to 2025), estimate and 0-100 score
+   src: 2026-11-07 | https://images.transparencycdn.org/images/CPI2025_Results.xlsx | Transparency International, Corruption Perceptions Index 2025, results and trends 2012-2025 (CC BY-ND 4.0)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.OVRL.XQ?source=66&format=json&per_page=20000 | World Bank Logistics Performance Index, LP.LPI.OVRL.XQ (Overall LPI score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.P1.RF?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.P1.RF (Regulatory Framework)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.P2.PS?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.P2.PS (Public Services)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.P3.OE?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.P3.OE (Operational Efficiency)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/IC.BRE.IT.OS?downloadformat=csv&source=2 | World Bank B-READY 2025 via WDI, IC.BRE.IT.OS (International Trade)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/IC.BUS.EASE.XQ?source=1&format=json&per_page=20000 | World Bank Doing Business (legacy), IC.BUS.EASE.XQ (ease of doing business rank)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/IC.BUS.EASE.DFRN.XQ.DB1719?source=1&format=json&per_page=20000 | World Bank Doing Business (legacy), IC.BUS.EASE.DFRN.XQ.DB1719 (ease of doing business score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/TRD.ACRS.BRDR.RK.DB19?source=1&format=json&per_page=20000 | World Bank Doing Business (legacy), TRD.ACRS.BRDR.RK.DB19 (trading across borders rank)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/TRD.ACRS.BRDR.DB1619.DFRN?source=1&format=json&per_page=20000 | World Bank Doing Business (legacy), TRD.ACRS.BRDR.DB1619.DFRN (trading across borders score)
+   src: 2026-11-26 | https://www.worldbank.org/en/news/statement/2021/09/16/world-bank-group-to-discontinue-doing-business-report | World Bank statement (16 Sep 2021), World Bank Group to Discontinue Doing Business Report
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-lpi-components | type=bar | script=analysis/s2/lpi.py | units=LPI score, 1 to 5
+   data: series:Senegal[7],Côte d'Ivoire[7],Ghana[7],Mali[7],Benin[7],Burkina Faso[7],Guinea-Bissau[7],Niger[7],...(+7)
+   rank: {"global": 141, "global_n": 160, "regional": 28, "regional_n": 39, "year": 2018, "index": "Logistics Performance Index"}
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.OVRL.XQ?source=66&format=json&per_page=20000 | World Bank Logistics Performance Index, LP.LPI.OVRL.XQ (Overall LPI score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.CUST.XQ?source=66&format=json&per_page=20000 | World Bank Logistics Performance Index, LP.LPI.CUST.XQ (Customs score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.INFR.XQ?source=66&format=json&per_page=20000 | World Bank Logistics Performance Index, LP.LPI.INFR.XQ (Infrastructure score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.ITRN.XQ?source=66&format=json&per_page=20000 | World Bank Logistics Performance Index, LP.LPI.ITRN.XQ (International shipments score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.LOGS.XQ?source=66&format=json&per_page=20000 | World Bank Logistics Performance Index, LP.LPI.LOGS.XQ (Logistics competence score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.TRAC.XQ?source=66&format=json&per_page=20000 | World Bank Logistics Performance Index, LP.LPI.TRAC.XQ (Tracking and tracing score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.TIME.XQ?source=66&format=json&per_page=20000 | World Bank Logistics Performance Index, LP.LPI.TIME.XQ (Timeliness score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/LP.LPI.OVRL.RK.LB?downloadformat=csv&source=66 | World Bank Logistics Performance Index, LP.LPI.OVRL.RK.LB (overall rank, lower bound)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/LP.LPI.OVRL.RK.UB?downloadformat=csv&source=66 | World Bank Logistics Performance Index, LP.LPI.OVRL.RK.UB (overall rank, upper bound)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-lpi-ranks | type=table | script=analysis/s2/lpi.py | units=LPI score 1 to 5, ranks with 1 = best logistics
+   data: table 7x8
+   rank: {"global": 141, "global_n": 160, "regional": 28, "regional_n": 39, "year": 2018, "index": "Logistics Performance Index"}
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.OVRL.XQ?source=66&format=json&per_page=20000 | World Bank Logistics Performance Index, LP.LPI.OVRL.XQ (Overall LPI score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.CUST.XQ?source=66&format=json&per_page=20000 | World Bank Logistics Performance Index, LP.LPI.CUST.XQ (Customs score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.INFR.XQ?source=66&format=json&per_page=20000 | World Bank Logistics Performance Index, LP.LPI.INFR.XQ (Infrastructure score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.ITRN.XQ?source=66&format=json&per_page=20000 | World Bank Logistics Performance Index, LP.LPI.ITRN.XQ (International shipments score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.LOGS.XQ?source=66&format=json&per_page=20000 | World Bank Logistics Performance Index, LP.LPI.LOGS.XQ (Logistics competence score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.TRAC.XQ?source=66&format=json&per_page=20000 | World Bank Logistics Performance Index, LP.LPI.TRAC.XQ (Tracking and tracing score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.TIME.XQ?source=66&format=json&per_page=20000 | World Bank Logistics Performance Index, LP.LPI.TIME.XQ (Timeliness score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/LP.LPI.OVRL.RK?downloadformat=csv&source=66 | World Bank Logistics Performance Index, LP.LPI.OVRL.RK (overall rank, used to check our ranks)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-lpi-trend | type=line | script=analysis/s2/lpi.py | units=LPI score, 1 to 5
+   data: series:Senegal[7],Côte d'Ivoire[7],Ghana[7],Mali[7],Benin[7],Burkina Faso[7],Guinea-Bissau[7],Niger[7],...(+7)
+   rank: {"global": 141, "global_n": 160, "regional": 28, "regional_n": 39, "year": 2018, "index": "Logistics Performance Index"}
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.OVRL.XQ?source=66&format=json&per_page=20000 | World Bank Logistics Performance Index, LP.LPI.OVRL.XQ (Overall LPI score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-macro-ranks | type=table | script=analysis/s2/macro.py | units=as stated in each row, ranks with 1 = best as stated
+   data: table 7x7
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.PP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.PP.CD (GDP, PPP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.PCAP.CD (GDP per capita, current US$)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.PP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.PCAP.PP.CD (GDP per capita, PPP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.KD (GDP, constant 2015 US$)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.KD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD.ZG?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.KD.ZG (GDP growth, annual %)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-poverty-215 | type=line | script=analysis/s2/poverty.py | units=percent of population
+   data: series:Senegal[6],Côte d'Ivoire[6],Ghana[3],Mali[6],Sub-Saharan Africa (World Bank regional estimate)[20]
+   rank: {"global": 102, "global_n": 140, "regional": 7, "regional_n": 40, "year": 2021, "index": "Poverty headcount at $2.15 a day (2017 PPP)"}
+   src: 2026-11-07 | https://api.worldbank.org/v2/sources/57/country/all/series/SI.POV.DDAY/version/202504/time/all?format=json&per_page=30000 | World Bank WDI Database Archives, version 202504, SI.POV.DDAY ($2.15 a day, 2017 PPP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/sources/2/footnote/<ISO3>~SI.POV.DDAY~YR<year>/metadata?format=json | World Bank WDI footnotes for SI.POV.DDAY (household survey behind each year)
+   src: 2026-11-26 | https://microdata.worldbank.org/catalog/4297 | World Bank Microdata Library, Senegal EHCVM 2018-2019 study description
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-poverty-300 | type=line | script=analysis/s2/poverty.py | units=percent of population
+   data: series:Senegal[6],Côte d'Ivoire[6],Ghana[3],Mali[6],Sub-Saharan Africa (World Bank regional estimate)[25]
+   rank: {"global": 114, "global_n": 151, "regional": 11, "regional_n": 44, "year": 2021, "index": "Poverty headcount at $3.00 a day (2021 PPP)"}
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SI.POV.DDAY?downloadformat=csv&source=2 | World Bank WDI, SI.POV.DDAY (poverty headcount at $3.00 a day (2021 PPP))
+   src: 2026-11-26 | https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines | World Bank factsheet (5 Jun 2025), June 2025 Update to Global Poverty Lines
+   src: 2026-11-07 | https://api.worldbank.org/v2/sources/2/footnote/<ISO3>~SI.POV.DDAY~YR<year>/metadata?format=json | World Bank WDI footnotes for SI.POV.DDAY (household survey behind each year)
+   src: 2026-11-26 | https://microdata.worldbank.org/catalog/4297 | World Bank Microdata Library, Senegal EHCVM 2018-2019 study description
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-real-growth | type=line | script=analysis/s2/macro.py | units=percent change in GDP at constant prices
+   data: series:Senegal[21],Côte d'Ivoire[21],Ghana[21],Mali[21],Benin[21],Burkina Faso[21],Guinea-Bissau[21],Niger[21],...(+8)
+   rank: {"global": 45, "global_n": 183, "regional": 17, "regional_n": 46, "year": "2005-2025", "index": "Average real GDP growth"}
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD.ZG?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.KD.ZG (GDP growth, annual %)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.KD (GDP, constant 2015 US$, for average growth)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.KD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.PCAP.KD (GDP per capita, constant 2015 US$, for average growth per person)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-wgi-radar | type=radar | script=analysis/s2/governance.py | units=governance score, 0 (worst) to 100 (best)
+   data: series:Senegal[6],Côte d'Ivoire[6],Ghana[6],Mali[6],Benin[6],Burkina Faso[6],Guinea-Bissau[6],Niger[6],...(+8)
+   rank: {"global": 119, "global_n": 215, "regional": 10, "regional_n": 48, "year": 2025, "index": "WGI Rule of Law"}
+   src: 2026-11-07 | https://www.worldbank.org/content/dam/sites/govindicators/doc/wgidataset_with_sourcedata-2026.xlsx | World Bank Worldwide Governance Indicators, 2026 update (data to 2025), estimate and 0-100 score
+   src: 2026-11-26 | https://datatopics.worldbank.org/world-development-indicators/release-note/jul-2026.html | World Bank WDI release note, WDI Quarterly Update: July 2026
+   src: 2026-11-26 | https://www.worldbank.org/en/publication/worldwide-governance-indicators/documentation | World Bank Worldwide Governance Indicators, Documentation page
+   src: 2026-11-26 | https://www.worldbank.org/content/dam/sites/govindicators/doc/The%20Worldwide%20Governance%20Indicators%202025%20Methodology%20Revision.pdf | World Bank Worldwide Governance Indicators, 2025 methodology paper (December 2025)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-wgi-ranks | type=table | script=analysis/s2/governance.py | units=estimate (about -2.5 to 2.5), score (0 to 100), ranks with 1 = best governance
+   data: table 6x10
+   rank: {"global": 119, "global_n": 215, "regional": 10, "regional_n": 48, "year": 2025, "index": "WGI Rule of Law"}
+   src: 2026-11-07 | https://www.worldbank.org/content/dam/sites/govindicators/doc/wgidataset_with_sourcedata-2026.xlsx | World Bank Worldwide Governance Indicators, 2026 update (data to 2025), estimate and 0-100 score
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s2-wgi-rule-of-law | type=line | script=analysis/s2/governance.py | units=governance score, 0 to 100
+   data: series:Senegal[21],Côte d'Ivoire[21],Ghana[21],Mali[21],Benin[21],Burkina Faso[21],Guinea-Bissau[21],Niger[21],...(+8)
+   rank: {"global": 119, "global_n": 215, "regional": 10, "regional_n": 48, "year": 2025, "index": "WGI Rule of Law"}
+   src: 2026-11-07 | https://www.worldbank.org/content/dam/sites/govindicators/doc/wgidataset_with_sourcedata-2026.xlsx | World Bank Worldwide Governance Indicators, 2026 update (data to 2025), estimate and 0-100 score
+   src: 2026-11-26 | https://www.worldbank.org/en/publication/worldwide-governance-indicators/documentation | World Bank Worldwide Governance Indicators, Documentation page
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s3-baci-vs-wdi | type=line | script=analysis/s3/data_quality.py | units=billion current USD
+   data: series:Imports: BACI (partner-reconciled, FOB)[22],Imports: WDI merchandise, customs basis (CIF)[23],Imports: WDI balance of payments (FOB)[21],Exports: BACI (partner-reconciled, FOB)[22],Exports: WDI merchandise, customs basis (FOB)[23],Exports: WDI balance of payments (FOB)[21]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/BM.GSR.MRCH.CD?downloadformat=csv&source=2 | World Bank WDI, BM.GSR.MRCH.CD (Goods imports, BoP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/BX.GSR.MRCH.CD?downloadformat=csv&source=2 | World Bank WDI, BX.GSR.MRCH.CD (Goods exports, BoP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/TM.VAL.MRCH.CD.WT?downloadformat=csv&source=2 | World Bank WDI, TM.VAL.MRCH.CD.WT (Merchandise imports, WTO basis)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/TX.VAL.MRCH.CD.WT?downloadformat=csv&source=2 | World Bank WDI, TX.VAL.MRCH.CD.WT (Merchandise exports, WTO basis)
+   src: 2026-11-07 | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&partnerCode=0&flowCode=X,M&cmdCode=TOTAL&includeDesc=true | UN Comtrade public preview, Senegal as reporter (totals 2024)
+== s3-commodity-shift | type=line | script=analysis/s3/structure.py | units=percent of goods exports
+   data: series:Senegal[22],Cote d'Ivoire[22],Ghana[22],Mali[22]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB
+   src: 2026-11-07 | https://unctadstat.unctad.org/EN/Classifications/DimSitcRev3Products_DsibSpecialGroupings_Hierarchy.pdf | UNCTADstat product groups, SITC Rev. 3 (basis of the commodity vs manufacture split, HS2 approximation)
+   src: 2026-11-07 | https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSector.xlsx | WITS product metadata, HS sector groups (basis of this site's product groups)
+== s3-composition-shift-table | type=table | script=analysis/s3/structure.py | units=percent of goods exports or imports, and percentage-point change
+   data: table 14x6
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB
+   src: 2026-11-07 | https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSector.xlsx | WITS product metadata, HS sector groups (basis of this site's product groups)
+   src: 2026-11-07 | https://unctadstat.unctad.org/EN/Classifications/DimSitcRev3Products_DsibSpecialGroupings_Hierarchy.pdf | UNCTADstat product groups, SITC Rev. 3 (basis of the commodity vs manufacture split, HS2 approximation)
+== s3-concentration-table | type=table | script=analysis/s3/partners.py | units=HHI (0 to 1), percent shares, counts and ranks
+   data: table 5x16
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions, aggregates)
+== s3-current-account | type=line | script=analysis/s3/openness.py | units=percent of GDP
+   data: series:Senegal[21],Cote d'Ivoire[20],Ghana[23],Mali[22]
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/BN.CAB.XOKA.GD.ZS?downloadformat=csv&source=2 | World Bank WDI, BN.CAB.XOKA.GD.ZS (Current account balance, % of GDP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/BN.GSR.GNFS.CD?downloadformat=csv&source=2 | World Bank WDI, BN.GSR.GNFS.CD (Net trade in goods and services, BoP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$)
+== s3-export-destinations-blocs | type=stacked_bar | script=analysis/s3/partners.py | units=percent of goods exports
+   data: series:WAEMU (customs and monetary union)[22],Other ECOWAS members (membership as of the data years)[22],Other Sub-Saharan Africa[22],Rest of the world[22]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions, aggregates)
+== s3-export-partners | type=bar | script=analysis/s3/partners.py | units=percent of goods exports
+   data: series:BACI 2024[10],BACI 2013[10],Senegal's own report 2024 (Comtrade)[10]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB
+   src: 2026-11-07 | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&flowCode=X&cmdCode=TOTAL&includeDesc=true | UN Comtrade public preview, Senegal as reporter (exports by partner 2024)
+== s3-export-structure | type=stacked_bar | script=analysis/s3/structure.py | units=percent of goods exports
+   data: series:Agriculture and food[22],Fish[22],Fuels and mining[22],Chemicals[22],Manufacturing[22],Other[22]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB
+   src: 2026-11-07 | https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSector.xlsx | WITS product metadata, HS sector groups (basis of this site's product groups)
+   src: 2026-11-07 | https://unctadstat.unctad.org/EN/Classifications/DimSitcRev3Products_DsibSpecialGroupings_Hierarchy.pdf | UNCTADstat product groups, SITC Rev. 3 (basis of the commodity vs manufacture split, HS2 approximation)
+== s3-exports-imports-gdp | type=line | script=analysis/s3/openness.py | units=percent of GDP
+   data: series:Senegal: exports[23],Senegal: imports[23],Sub-Saharan Africa: exports[23],Sub-Saharan Africa: imports[23]
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NE.EXP.GNFS.ZS?downloadformat=csv&source=2 | World Bank WDI, NE.EXP.GNFS.ZS (Exports of goods and services, % of GDP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NE.IMP.GNFS.ZS?downloadformat=csv&source=2 | World Bank WDI, NE.IMP.GNFS.ZS (Imports of goods and services, % of GDP)
+== s3-fuel-export-share | type=line | script=analysis/s3/structure.py | units=percent of goods exports
+   data: series:All fuels (HS 27), BACI[22],Crude oil (HS 2709), BACI[22],All fuels (HS 27), Comtrade, Senegal's own report[2],Crude oil (HS 2709), Comtrade, Senegal's own report[3]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB
+   src: 2026-11-07 | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true | UN Comtrade public preview, Senegal as reporter (HS 2709, 2710, 2711 exports 2025)
+   src: 2026-11-07 | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=TOTAL&includeDesc=true | UN Comtrade public preview, Senegal as reporter (totals 2025)
+== s3-fuel-exports-comtrade | type=stacked_bar | script=analysis/s3/structure.py | units=billion current USD
+   data: series:Crude oil (HS 2709)[3],Refined petroleum products (HS 2710)[3],Petroleum gas (HS 2711)[3]
+   src: 2026-11-07 | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true | UN Comtrade public preview, Senegal as reporter (HS 2709, 2710, 2711 exports 2025)
+   src: 2026-11-07 | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true | UN Comtrade public preview, Senegal as reporter (HS 2709, 2710, 2711 exports 2024)
+   src: 2026-11-07 | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2023&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true | UN Comtrade public preview, Senegal as reporter (HS 2709, 2710, 2711 exports 2023)
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB
+   src: 2026-11-09 | https://www.ansd.sn/sites/default/files/2026-07/BMSCE_MAI_2026.pdf | ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), May 2026
+== s3-goods-balance-peers | type=line | script=analysis/s3/balances.py | units=percent of GDP
+   data: series:Senegal[21],Cote d'Ivoire[20],Ghana[23],Mali[22]
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/BN.GSR.MRCH.CD?downloadformat=csv&source=2 | World Bank WDI, BN.GSR.MRCH.CD (Net trade in goods, BoP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$)
+== s3-goods-balance | type=line | script=analysis/s3/balances.py | units=billion current USD
+   data: series:Goods exports[21],Goods imports[21],Goods balance (exports minus imports)[21]
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/BX.GSR.MRCH.CD?downloadformat=csv&source=2 | World Bank WDI, BX.GSR.MRCH.CD (Goods exports, BoP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/BM.GSR.MRCH.CD?downloadformat=csv&source=2 | World Bank WDI, BM.GSR.MRCH.CD (Goods imports, BoP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/BN.GSR.MRCH.CD?downloadformat=csv&source=2 | World Bank WDI, BN.GSR.MRCH.CD (Net trade in goods, BoP)
+== s3-import-partners | type=bar | script=analysis/s3/partners.py | units=percent of goods imports
+   data: series:BACI 2024[10],BACI 2013[10],Senegal's own report 2024 (Comtrade)[10]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB
+   src: 2026-11-07 | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&flowCode=M&cmdCode=TOTAL&includeDesc=true | UN Comtrade public preview, Senegal as reporter (imports by partner 2024)
+== s3-import-structure | type=stacked_bar | script=analysis/s3/structure.py | units=percent of goods imports
+   data: series:Agriculture and food[22],Fish[22],Fuels and mining[22],Chemicals[22],Manufacturing[22],Other[22]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB
+   src: 2026-11-07 | https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSector.xlsx | WITS product metadata, HS sector groups (basis of this site's product groups)
+   src: 2026-11-07 | https://unctadstat.unctad.org/EN/Classifications/DimSitcRev3Products_DsibSpecialGroupings_Hierarchy.pdf | UNCTADstat product groups, SITC Rev. 3 (basis of the commodity vs manufacture split, HS2 approximation)
+== s3-openness-rank | type=table | script=analysis/s3/openness.py | units=percent of GDP and rank
+   data: table 7x6
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NE.TRD.GNFS.ZS?downloadformat=csv&source=2 | World Bank WDI, NE.TRD.GNFS.ZS (Trade, % of GDP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions, aggregates)
+== s3-openness | type=line | script=analysis/s3/openness.py | units=percent of GDP
+   data: series:Senegal[23],Cote d'Ivoire[23],Ghana[22],Mali[23],Sub-Saharan Africa[14],World[23]
+   rank: {"global": 107, "global_n": 172, "regional": 18, "regional_n": 42, "year": 2024, "index": "Trade openness (X+M)/GDP, 1 = most open"}
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NE.TRD.GNFS.ZS?downloadformat=csv&source=2 | World Bank WDI, NE.TRD.GNFS.ZS (Trade, % of GDP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions, aggregates)
+== s3-partner-hhi-exports | type=line | script=analysis/s3/partners.py | units=index, 0 to 1
+   data: series:Senegal[22],Cote d'Ivoire[22],Ghana[22],Mali[22]
+   rank: {"global": 62, "global_n": 208, "regional": 8, "regional_n": 48, "year": 2024, "index": "Export partner HHI, 1 = most diversified"}
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions, aggregates)
+== s3-partner-hhi-imports | type=line | script=analysis/s3/partners.py | units=index, 0 to 1
+   data: series:Senegal[22],Cote d'Ivoire[22],Ghana[22],Mali[22]
+   rank: {"global": 19, "global_n": 208, "regional": 1, "regional_n": 48, "year": 2024, "index": "Import partner HHI, 1 = most diversified"}
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions, aggregates)
+== s3-partner-shares | type=line | script=analysis/s3/partners.py | units=percent of goods exports
+   data: series:Mali[22],China[22],India[22],Switzerland[22],Spain[22],USA[22]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB
+== s3-services-balance-peers | type=line | script=analysis/s3/balances.py | units=percent of GDP
+   data: series:Senegal[21],Cote d'Ivoire[20],Ghana[23],Mali[22]
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/BX.GSR.NFSV.CD?downloadformat=csv&source=2 | World Bank WDI, BX.GSR.NFSV.CD (Service exports, BoP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/BM.GSR.NFSV.CD?downloadformat=csv&source=2 | World Bank WDI, BM.GSR.NFSV.CD (Service imports, BoP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$)
+== s3-services-balance | type=line | script=analysis/s3/balances.py | units=billion current USD
+   data: series:Services exports[21],Services imports[21],Services balance (exports minus imports)[21]
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/BX.GSR.NFSV.CD?downloadformat=csv&source=2 | World Bank WDI, BX.GSR.NFSV.CD (Service exports, BoP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/BM.GSR.NFSV.CD?downloadformat=csv&source=2 | World Bank WDI, BM.GSR.NFSV.CD (Service imports, BoP)
+== s3-services-share | type=line | script=analysis/s3/balances.py | units=percent of total exports
+   data: series:Senegal[21],Cote d'Ivoire[20],Ghana[23],Mali[22]
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/BX.GSR.MRCH.CD?downloadformat=csv&source=2 | World Bank WDI, BX.GSR.MRCH.CD (Goods exports, BoP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/BX.GSR.NFSV.CD?downloadformat=csv&source=2 | World Bank WDI, BX.GSR.NFSV.CD (Service exports, BoP)
+== s3-structure-2025-comtrade | type=bar | script=analysis/s3/structure.py | units=percent of goods exports
+   data: series:BACI 2024 (partner-reconciled)[6],Comtrade 2024 (Senegal's own report)[6],Comtrade 2025 (Senegal's own report)[6]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB
+   src: 2026-11-07 | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true | UN Comtrade public preview, Senegal as reporter (HS2 chapters 2024)
+   src: 2026-11-07 | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true | UN Comtrade public preview, Senegal as reporter (HS2 chapters 2025)
+   src: 2026-11-07 | https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSector.xlsx | WITS product metadata, HS sector groups (basis of this site's product groups)
+== s3-top-exports | type=table | script=analysis/s3/structure.py | units=million current USD and percent of goods exports
+   data: table 10x7
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB
+   src: 2026-11-07 | https://comtradeapi.un.org/files/v1/app/reference/H2.json | UN Comtrade HS 2002 classification reference (official chapter, heading and subheading names)
+   src: 2026-11-07 | https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSector.xlsx | WITS product metadata, HS sector groups (basis of this site's product groups)
+== s3-top-imports | type=table | script=analysis/s3/structure.py | units=million current USD and percent of goods imports
+   data: table 10x7
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), values in current USD, FOB
+   src: 2026-11-07 | https://comtradeapi.un.org/files/v1/app/reference/H2.json | UN Comtrade HS 2002 classification reference (official chapter, heading and subheading names)
+   src: 2026-11-07 | https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSector.xlsx | WITS product metadata, HS sector groups (basis of this site's product groups)
+== s4-abundance-ratios | type=bar | script=analysis/s4/endowments.py | units=ratio (1 = same share of the factor as of world GDP)
+   data: series:Senegal[3],Côte d'Ivoire[3],Ghana[3],Mali[3],Benin[3],Burkina Faso[3],Guinea-Bissau[3],Niger[3],...(+8)
+   src: 2026-11-07 | https://dataverse.nl/api/access/datafile/554105 | Penn World Table 11.0 (Feenstra, Inklaar and Timmer 2015), capital stock, employment, human capital, real GDP
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s4-capital-per-worker-trend | type=line | script=analysis/s4/endowments.py | units=index, 2003 = 100
+   data: series:Senegal[21],Côte d'Ivoire[21],Ghana[21],Mali[21],Benin[21],Burkina Faso[21],Guinea-Bissau[21],Niger[21],...(+7)
+   src: 2026-11-07 | https://dataverse.nl/api/access/datafile/554105 | Penn World Table 11.0 (Feenstra, Inklaar and Timmer 2015), capital stock, employment, human capital, real GDP
+== s4-capital-per-worker | type=bar | script=analysis/s4/endowments.py | units=2021 US$ per worker (PPP)
+   data: series:Senegal[1],Côte d'Ivoire[1],Ghana[1],Mali[1],Benin[1],Burkina Faso[1],Guinea-Bissau[1],Niger[1],...(+9)
+   rank: {"global": 145, "global_n": 173, "regional": 21, "regional_n": 45, "year": 2023, "index": "capital per worker (PWT 11.0, 1 = most capital per worker)"}
+   src: 2026-11-07 | https://dataverse.nl/api/access/datafile/554105 | Penn World Table 11.0 (Feenstra, Inklaar and Timmer 2015), capital stock, employment, human capital, real GDP
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s4-chapter-detail | type=table | script=analysis/s4/rca.py | units=RCA index and % shares
+   data: table 9x6
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year
+   src: 2026-11-07 | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | CEPII BACI documentation page
+   src: 2026-11-07 | https://comtradeapi.un.org/files/v1/app/reference/H2.json | UN Comtrade HS 2002 classification reference (official chapter, heading and subheading names)
+== s4-endowments-table | type=table | script=analysis/s4/endowments.py | units=mixed, stated in each row (ranks: 1 = highest value)
+   data: table 8x9
+   src: 2026-11-07 | https://dataverse.nl/api/access/datafile/554105 | Penn World Table 11.0 (Feenstra, Inklaar and Timmer 2015), capital stock, employment, human capital, real GDP
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.TOTL.RT.ZS?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.TOTL.RT.ZS (total natural resources rents, % of GDP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SE.ADT.LITR.ZS?downloadformat=csv&source=2 | World Bank WDI, SE.ADT.LITR.ZS (adult literacy rate)
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s4-fuel-share | type=line | script=analysis/s4/rca.py | units=percent of goods exports
+   data: series:Senegal[22],Côte d'Ivoire[22],Ghana[22],Mali[22],Benin[22],Burkina Faso[22],Guinea-Bissau[22],Niger[22],...(+9)
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year
+   src: 2026-11-07 | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | CEPII BACI documentation page
+== s4-labour-rca-lpi | type=bar | script=analysis/s4/labour_test.py | units=RCA index
+   data: series:Senegal (LPI 2018 rank 141 of 160)[4],Côte d'Ivoire (LPI 2018 rank 50 of 160)[4],Ghana (LPI 2018 rank 106 of 160)[4],Mali (LPI 2018 rank 96 of 160)[4],Bangladesh (LPI 2018 rank 100 of 160)[4],Viet Nam (LPI 2018 rank 39 of 160)[4]
+   rank: {"global": 121, "global_n": 208, "regional": 16, "regional_n": 48, "year": 2023, "index": "RCA in apparel and footwear, HS 61, 62 and 64 combined (1 = highest)"}
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year
+   src: 2026-11-07 | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | CEPII BACI documentation page
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/all/indicator/LP.LPI.OVRL.XQ?source=66&format=json&per_page=20000 | World Bank Logistics Performance Index, LP.LPI.OVRL.XQ (overall score)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/LP.LPI.OVRL.RK?downloadformat=csv&source=66 | World Bank Logistics Performance Index, LP.LPI.OVRL.RK (overall rank, used to check our ranks)
+   src: 2026-11-07 | https://dataverse.nl/api/access/datafile/554105 | Penn World Table 11.0 (Feenstra, Inklaar and Timmer 2015), capital stock, employment, human capital, real GDP
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s4-rca-broad-groups | type=bar | script=analysis/s4/rca.py | units=RCA index
+   data: series:Senegal[6],Côte d'Ivoire[6],Ghana[6],Mali[6],Benin[6],Burkina Faso[6],Guinea-Bissau[6],Niger[6],...(+8)
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year
+   src: 2026-11-07 | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | CEPII BACI documentation page
+   src: 2026-11-07 | https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSector.xlsx | WITS product metadata (HS sector groups), the basis of our broad product groups
+   src: 2026-11-07 | https://unctadstat.unctad.org/EN/Classifications/DimSitcRev3Products_DsibSpecialGroupings_Hierarchy.pdf | UNCTADstat product groups (SITC Rev. 3), basis of the commodity vs manufacture split
+== s4-rca-fuels-effect | type=bar | script=analysis/s4/rca.py | units=RCA index
+   data: series:All products in the denominator[10],Fuels (HS 27) removed from Senegal's and the world's totals[10]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year
+   src: 2026-11-07 | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | CEPII BACI documentation page
+== s4-rca-heatmap | type=heatmap | script=analysis/s4/rca.py | units=RCA index (1 = same export share as the world)
+   data: heatmap 21x4
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year
+   src: 2026-11-07 | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | CEPII BACI documentation page
+== s4-rca-senegal-trend | type=line | script=analysis/s4/rca.py | units=RCA index
+   data: series:Agriculture and food[22],Fish[22],Fuels and mining[22],Chemicals[22],Manufacturing[22]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year
+   src: 2026-11-07 | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | CEPII BACI documentation page
+   src: 2026-11-07 | https://wits.worldbank.org/data/public/CountryProfile-ProductMetadataforSector.xlsx | WITS product metadata (HS sector groups), the basis of our broad product groups
+   src: 2026-11-07 | https://unctadstat.unctad.org/EN/Classifications/DimSitcRev3Products_DsibSpecialGroupings_Hierarchy.pdf | UNCTADstat product groups (SITC Rev. 3), basis of the commodity vs manufacture split
+== s4-rca-shift-hs4 | type=table | script=analysis/s4/rca_hs4.py | units=RCA index and % of Senegal's goods exports
+   data: table 29x8
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year
+   src: 2026-11-07 | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | CEPII BACI documentation page
+   src: 2026-11-07 | https://comtradeapi.un.org/files/v1/app/reference/H2.json | UN Comtrade HS 2002 classification reference (official chapter, heading and subheading names)
+== s4-rca-shift-table | type=table | script=analysis/s4/rca.py | units=RCA index and % of Senegal's goods exports
+   data: table 27x6
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year
+   src: 2026-11-07 | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | CEPII BACI documentation page
+== s4-resource-rents | type=line | script=analysis/s4/endowments.py | units=percent of GDP
+   data: series:Senegal[19],Côte d'Ivoire[19],Ghana[19],Mali[19],Benin[19],Burkina Faso[19],Guinea-Bissau[19],Niger[19],...(+9)
+   rank: {"global": 73, "global_n": 197, "regional": 33, "regional_n": 46, "year": 2021, "index": "natural resource rents % of GDP (WDI, 1 = highest share)"}
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.TOTL.RT.ZS?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.TOTL.RT.ZS (total natural resources rents, % of GDP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, Balance des paiements et position extérieure globale du Sénégal 2024 (date of first oil at Sangomar)
+== s4-top5-peers | type=table | script=analysis/s4/rca.py | units=RCA index and % of each country's goods exports
+   data: table 20x5
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year
+   src: 2026-11-07 | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | CEPII BACI documentation page
+== s4-top5-rca-hs4 | type=table | script=analysis/s4/rca_hs4.py | units=RCA index, % of exports, and rank (1 = highest RCA)
+   data: table 5x9
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year
+   src: 2026-11-07 | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | CEPII BACI documentation page
+   src: 2026-11-07 | https://comtradeapi.un.org/files/v1/app/reference/H2.json | UN Comtrade HS 2002 classification reference (official chapter, heading and subheading names)
+== s4-top5-rca | type=table | script=analysis/s4/rca.py | units=RCA index, % of exports, and rank (1 = highest RCA)
+   data: table 5x8
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), exports by exporter, HS6 and year
+   src: 2026-11-07 | https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37 | CEPII BACI documentation page
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s5-eora-gap-check | type=table | script=analysis/s5/sources.py | units=USD million (current) and percent
+   data: table 4x10
+   src: 2026-11-07 | https://worldmrio.com/unctadgvc/Database_GVC_2018update_rev0323.csv | UNCTAD-Eora GVC database (2018 update): DVA, FVA, DVX and GVC participation by country, 1990-2018
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;NGA;CMR;COD;AGO;STP;ZAF/indicator/NE.EXP.GNFS.CD?format=json&date=1990:2024&per_page=1000 | World Bank WDI, NE.EXP.GNFS.CD (exports of goods and services, current US$), used to test each source's export totals
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), goods exports by exporter, HS chapter and year
+== s5-eora-peers-split | type=bar | script=analysis/s5/sources.py | units=percent of gross exports
+   data: series:Senegal[3],Côte d'Ivoire[3],Ghana[3],Mali[3]
+   src: 2026-11-07 | https://worldmrio.com/unctadgvc/Database_GVC_2018update_rev0323.csv | UNCTAD-Eora GVC database (2018 update): DVA, FVA, DVX and GVC participation by country, 1990-2018
+   src: 2026-11-07 | https://worldmrio.com/unctadgvc/ | UNCTAD-Eora GVC database web page (definitions, year status, exclusion list)
+== s5-eora-peers | type=line | script=analysis/s5/sources.py | units=percent of gross exports
+   data: series:Senegal[26],Côte d'Ivoire[26],Ghana[26],Mali[26]
+   src: 2026-11-07 | https://worldmrio.com/unctadgvc/Database_GVC_2018update_rev0323.csv | UNCTAD-Eora GVC database (2018 update): DVA, FVA, DVX and GVC participation by country, 1990-2018
+   src: 2026-11-07 | https://worldmrio.com/unctadgvc/ | UNCTAD-Eora GVC database web page (definitions, year status, exclusion list)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;NGA;CMR;COD;AGO;STP;ZAF/indicator/NE.EXP.GNFS.CD?format=json&date=1990:2024&per_page=1000 | World Bank WDI, NE.EXP.GNFS.CD (exports of goods and services, current US$), used to test each source's export totals
+== s5-export-coverage | type=line | script=analysis/s5/sources.py | units=percent of WDI exports
+   data: series:Senegal: TiVA[28],Côte d'Ivoire: TiVA[28],Senegal: Eora[26],Côte d'Ivoire: Eora[26],Ghana: Eora[26],Mali: Eora[26]
+   src: 2026-11-07 | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/EXGR+EXGR_DVA+EXGR_FVA.._T.W.USD.A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD TiVA 2025 edition, principal indicators (levels): gross exports, domestic and foreign value added, total economy
+   src: 2026-11-07 | https://worldmrio.com/unctadgvc/Database_GVC_2018update_rev0323.csv | UNCTAD-Eora GVC database (2018 update): DVA, FVA, DVX and GVC participation by country, 1990-2018
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;NGA;CMR;COD;AGO;STP;ZAF/indicator/NE.EXP.GNFS.CD?format=json&date=1990:2024&per_page=1000 | World Bank WDI, NE.EXP.GNFS.CD (exports of goods and services, current US$), used to test each source's export totals
+== s5-foreign-content-share | type=line | script=analysis/s5/tiva.py | units=percent of gross exports
+   data: series:Senegal: foreign content[28],Côte d'Ivoire: foreign content[28],Median of 80 TiVA economies[28],Median of 8 Sub-Saharan economies in TiVA[28]
+   src: 2026-11-07 | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/EXGR+EXGR_DVA+EXGR_FVA.._T.W.USD.A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD TiVA 2025 edition, principal indicators (levels): gross exports, domestic and foreign value added, total economy
+   src: 2026-11-07 | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/EXGR_DVA+EXGR_FVA+FEXGR_DVA.._T.W..A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD TiVA 2025 edition, principal indicators (shares): EXGR_FVA backward and FEXGR_DVA forward shares, total economy
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s5-forward-foreign-industries | type=table | script=analysis/s5/sectors.py | units=percent of Senegal's gross exports and USD million (current)
+   data: table 9x3
+   src: 2026-11-07 | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/EXGR_DVA+EXGR_FVA+FEXGR_DVA.SEN+CIV+NGA+CMR+COD+AGO+STP+ZAF+F..W..A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD TiVA 2025 edition, principal indicators (shares) by industry, Sub-Saharan economies
+   src: 2026-11-07 | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/EXGR+EXGR_DVA+EXGR_FVA.SEN+CIV+NGA+CMR+COD+AGO+STP+ZAF+F..W.USD.A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD TiVA 2025 edition, principal indicators (levels) by industry, Sub-Saharan economies
+== s5-forwardness-country | type=line | script=analysis/s5/sources.py | units=index from -1 to 1
+   data: series:Senegal: OECD tables (1995-2022)[28],Senegal: Eora tables (1990-2015)[26],Côte d'Ivoire: OECD tables (1995-2022)[28],Côte d'Ivoire: Eora tables (1990-2015)[26]
+   rank: {"global": 47, "global_n": 80, "regional": 8, "regional_n": 8, "year": 2022, "index": "World Bank forwardness, OECD tables (1 = most upstream)"}
+   src: 2026-11-07 | https://wits.worldbank.org/data/public/gvc_trade.zip | World Bank GVC database on WITS (Borin, Mancini and Taglioni, WDR 2020 method): GVC-related trade by exporter, sector, year and source table
+   src: 2026-11-07 | https://wits.worldbank.org/docs/gvc-data-usage-guide.pdf | World Bank GVC database user guide (definitions of pure backward, pure forward, two-sided and forwardness)
+== s5-forwardness-sectors | type=bar | script=analysis/s5/sectors.py | units=index from -1 to 1
+   data: series:Forwardness[19]
+   src: 2026-11-07 | https://wits.worldbank.org/data/public/gvc_trade.zip | World Bank GVC database on WITS (Borin, Mancini and Taglioni, WDR 2020 method): GVC-related trade by exporter, sector, year and source table
+   src: 2026-11-07 | https://wits.worldbank.org/docs/gvc-data-usage-guide.pdf | World Bank GVC database user guide (definitions of pure backward, pure forward, two-sided and forwardness)
+== s5-participation-sen-civ | type=line | script=analysis/s5/tiva.py | units=percent of gross exports
+   data: series:Senegal: backward[28],Senegal: forward[28],Côte d'Ivoire: backward[28],Côte d'Ivoire: forward[28]
+   src: 2026-11-07 | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/EXGR+EXGR_DVA+EXGR_FVA.._T.W.USD.A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD TiVA 2025 edition, principal indicators (levels): gross exports, domestic and foreign value added, total economy
+   src: 2026-11-07 | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/EXGR_DVA+EXGR_FVA+FEXGR_DVA.._T.W..A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD TiVA 2025 edition, principal indicators (shares): EXGR_FVA backward and FEXGR_DVA forward shares, total economy
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (posted Sep 2026)
+== s5-rank-table | type=table | script=analysis/s5/tiva.py | units=percent of gross exports and rank
+   data: table 3x9
+   rank: {"global": 54, "global_n": 80, "regional": 4, "regional_n": 8, "year": 2022, "index": "GVC participation (OECD TiVA)"}
+   src: 2026-11-07 | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/EXGR+EXGR_DVA+EXGR_FVA.._T.W.USD.A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD TiVA 2025 edition, principal indicators (levels): gross exports, domestic and foreign value added, total economy
+   src: 2026-11-07 | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/EXGR_DVA+EXGR_FVA+FEXGR_DVA.._T.W..A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD TiVA 2025 edition, principal indicators (shares): EXGR_FVA backward and FEXGR_DVA forward shares, total economy
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s5-sectors-foreign-content | type=bar | script=analysis/s5/sectors.py | units=percent (of Senegal's exports, and of the industry's own exports)
+   data: series:Share of Senegal's gross exports, %[10],Foreign value added, % of the industry's exports[10]
+   src: 2026-11-07 | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/EXGR+EXGR_DVA+EXGR_FVA.SEN+CIV+NGA+CMR+COD+AGO+STP+ZAF+F..W.USD.A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD TiVA 2025 edition, principal indicators (levels) by industry, Sub-Saharan economies
+   src: 2026-11-07 | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/EXGR_DVA+EXGR_FVA+FEXGR_DVA.SEN+CIV+NGA+CMR+COD+AGO+STP+ZAF+F..W..A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD TiVA 2025 edition, principal indicators (shares) by industry, Sub-Saharan economies
+== s5-sectors-table | type=table | script=analysis/s5/sectors.py | units=percent of gross exports and USD million (current)
+   data: table 11x6
+   src: 2026-11-07 | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/EXGR+EXGR_DVA+EXGR_FVA.SEN+CIV+NGA+CMR+COD+AGO+STP+ZAF+F..W.USD.A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD TiVA 2025 edition, principal indicators (levels) by industry, Sub-Saharan economies
+   src: 2026-11-07 | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/EXGR_DVA+EXGR_FVA+FEXGR_DVA.SEN+CIV+NGA+CMR+COD+AGO+STP+ZAF+F..W..A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD TiVA 2025 edition, principal indicators (shares) by industry, Sub-Saharan economies
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (Gaulier and Zignago 2010), goods exports by exporter, HS chapter and year
+== s5-sources-disagree | type=table | script=analysis/s5/sources.py | units=percent of gross exports, index from -1 to 1
+   data: table 6x9
+   src: 2026-11-07 | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/EXGR_DVA+EXGR_FVA+FEXGR_DVA.._T.W..A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD TiVA 2025 edition, principal indicators (shares): EXGR_FVA backward and FEXGR_DVA forward shares, total economy
+   src: 2026-11-07 | https://worldmrio.com/unctadgvc/Database_GVC_2018update_rev0323.csv | UNCTAD-Eora GVC database (2018 update): DVA, FVA, DVX and GVC participation by country, 1990-2018
+   src: 2026-11-07 | https://wits.worldbank.org/data/public/gvc_trade.zip | World Bank GVC database on WITS (Borin, Mancini and Taglioni, WDR 2020 method): GVC-related trade by exporter, sector, year and source table
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;NGA;CMR;COD;AGO;STP;ZAF/indicator/NE.EXP.GNFS.CD?format=json&date=1990:2024&per_page=1000 | World Bank WDI, NE.EXP.GNFS.CD (exports of goods and services, current US$), used to test each source's export totals
+== s5-ssa-participation | type=bar | script=analysis/s5/tiva.py | units=percent of gross exports
+   data: series:Democratic Republic of the Congo[3],Nigeria[3],South Africa[3],Senegal[3],Cameroon[3],Angola[3],Côte d'Ivoire[3],Sao Tome and Principe[3],...(+1)
+   src: 2026-11-07 | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/EXGR+EXGR_DVA+EXGR_FVA.._T.W.USD.A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD TiVA 2025 edition, principal indicators (levels): gross exports, domestic and foreign value added, total economy
+   src: 2026-11-07 | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,1.1/EXGR_DVA+EXGR_FVA+FEXGR_DVA.._T.W..A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD TiVA 2025 edition, principal indicators (shares): EXGR_FVA backward and FEXGR_DVA forward shares, total economy
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s5-value-added-vs-gross | type=stacked_bar | script=analysis/s5/tiva.py | units=USD million (current)
+   data: series:Domestic value added in exports[28],Foreign value added in exports[28]
+   src: 2026-11-07 | https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/EXGR+EXGR_DVA+EXGR_FVA.._T.W.USD.A?startPeriod=1995&endPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD TiVA 2025 edition, principal indicators (levels): gross exports, domestic and foreign value added, total economy
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (posted Sep 2026)
+== s5-wb-sectors-table | type=table | script=analysis/s5/sectors.py | units=USD million (current), percent of sector exports, index from -1 to 1
+   data: table 20x9
+   src: 2026-11-07 | https://wits.worldbank.org/data/public/gvc_trade.zip | World Bank GVC database on WITS (Borin, Mancini and Taglioni, WDR 2020 method): GVC-related trade by exporter, sector, year and source table
+   src: 2026-11-07 | https://wits.worldbank.org/docs/gvc-data-usage-guide.pdf | World Bank GVC database user guide (definitions of pure backward, pure forward, two-sided and forwardness)
+== s6-debt-share-stock | type=line | script=analysis/s6/instruments.py | units=percent of the inward direct investment position
+   data: series:Senegal[22],Côte d'Ivoire[22],Ghana[22],Mali[22]
+   src: 2026-11-07 | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/IIP/13.0.0/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.A_P+L_P.D_F+D_F5+D_FL.USD.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | IMF International Investment Position, direct investment positions by instrument (api.imf.org, IIP 13.0.0)
+   src: 2026-11-07 | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: international investment position annex (PDF p.64)
+== s6-fdi-motives | type=table | script=analysis/s6/sectors.py | units=percent of 2024 FDI debt inflows
+   data: table 5x4
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: FDI debt inflows by sector, financial account text (PDF p.44) and chart 22 (PDF p.45)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2023-01/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202021%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2021: summary and financial account text (PDF p.17 and p.42)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2024-05/BDP%20SENEGAL-2022.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2022: summary and financial account text (PDF p.16 and p.41)
+   src: 2026-11-07 | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/BOP/21.0.0/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.A_NFA_T+L_NIL_T+NNAFANIL_T.D_F+D_F5+D_F5A+D_F5B+D_FL.USD.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | IMF Balance of Payments statistics, direct investment flows by instrument (api.imf.org, BOP 21.0.0)
+   src: 2026-11-07 | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)
+   src: 2026-11-25 | https://www.bceao.int/sites/default/files/2023-09/Rapport%20annuel%20de%20la%20balance%20des%20paiements%20et%20de%20la%20position%20ext%C3%A9rieure%20globale%20r%C3%A9gionales%20-%202021.pdf | BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2021: section 2.3.1, inward FDI stock by sector and by instrument, and Senegal's share of the bloc's gross FDI inflows (PDF p.28)
+   src: 2026-11-25 | https://www.bceao.int/sites/default/files/2024-08/Rapport-sur-la-balance-des-paiements-regionale-2022.pdf | BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2022: section 2.3.1, inward FDI stock by sector and by instrument, and Senegal's share of the bloc's gross FDI inflows (PDF p.31)
+   src: 2026-11-25 | https://cofeb.bceao.int/sites/default/files/2025-10/Rapport_sur_la_Balance_des_Paiements_Regionale_au_titre_de_l-annee_2023.pdf | BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2023: section 2.3.1, inward FDI stock by sector and by instrument (PDF p.27)
+   src: 2026-11-25 | https://www.bceao.int/sites/default/files/inline-files/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%20R%C3%A9gionales%20-%202024_1.pdf | BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2024: section 2.3.1, the same paragraph, which repeats the end-2023 shares (PDF p.27)
+== s6-flows-by-sector | type=bar | script=analysis/s6/sectors.py | units=percent of FDI debt inflows in 2024
+   data: series:Senegal, 2024 FDI debt inflows[8]
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: FDI debt inflows by sector, financial account text (PDF p.44) and chart 22 (PDF p.45), and the annex table of direct investment flows (PDF p.56-57)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/PA.NUS.FCRF?downloadformat=csv&source=2 | World Bank WDI, PA.NUS.FCRF (official exchange rate, CFA francs per US dollar, period average)
+== s6-greenfield-ma-peers | type=table | script=analysis/s6/greenfield.py | units=number of projects or deals, million current US dollars, percent of GDP
+   data: table 5x7
+   rank: {"global": 37, "global_n": 142, "regional": 16, "regional_n": 41, "year": "2016-2025", "index": "Announced greenfield value, % of GDP (1 = highest)"}
+   src: 2026-11-07 | https://unctad.org/system/files/non-official-document/wir26_tab14.xlsx | UNCTAD World Investment Report 2026, annex table 14: value of announced greenfield FDI projects by destination
+   src: 2026-11-07 | https://unctad.org/system/files/non-official-document/wir26_tab17.xlsx | UNCTAD World Investment Report 2026, annex table 17: number of announced greenfield FDI projects by destination
+   src: 2026-11-07 | https://unctad.org/system/files/non-official-document/wir26_tab05.xlsx | UNCTAD World Investment Report 2026, annex table 05: value of net cross-border M&A sales by economy of seller
+   src: 2026-11-07 | https://unctad.org/system/files/non-official-document/wir26_tab07.xlsx | UNCTAD World Investment Report 2026, annex table 07: number of net cross-border M&A sales by economy of seller
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s6-greenfield-ma | type=bar | script=analysis/s6/greenfield.py | units=million current US dollars
+   data: series:Announced greenfield projects (value)[23],Net cross-border M&A sales (value)[23]
+   src: 2026-11-07 | https://unctad.org/system/files/non-official-document/wir26_tab14.xlsx | UNCTAD World Investment Report 2026, annex table 14: value of announced greenfield FDI projects by destination
+   src: 2026-11-07 | https://unctad.org/system/files/non-official-document/wir26_tab17.xlsx | UNCTAD World Investment Report 2026, annex table 17: number of announced greenfield FDI projects by destination
+   src: 2026-11-07 | https://unctad.org/system/files/non-official-document/wir26_tab05.xlsx | UNCTAD World Investment Report 2026, annex table 05: value of net cross-border M&A sales by economy of seller
+   src: 2026-11-07 | https://unctad.org/system/files/non-official-document/wir26_tab07.xlsx | UNCTAD World Investment Report 2026, annex table 07: number of net cross-border M&A sales by economy of seller
+== s6-inflows-by-instrument | type=stacked_bar | script=analysis/s6/instruments.py | units=million current US dollars
+   data: series:New equity[22],Reinvested earnings[22],Intercompany debt[22]
+   src: 2026-11-07 | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/BOP/21.0.0/SEN+BEN+BFA+CIV+GNB+MLI+NER+TGO+CPV+GMB+GHA+GIN+LBR+NGA+SLE.A_NFA_T+L_NIL_T+NNAFANIL_T.D_F+D_F5+D_F5A+D_F5B+D_FL.USD.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | IMF Balance of Payments statistics, direct investment flows by instrument (api.imf.org, BOP 21.0.0)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: annex tables of direct investment flows (PDF p.56-57) and financial account text (PDF p.44)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/PA.NUS.FCRF?downloadformat=csv&source=2 | World Bank WDI, PA.NUS.FCRF (official exchange rate, CFA francs per US dollar, period average)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2020-12/Balance%20des%20paiements%20et%20position%20ext%C3%A9rieure%20globale%20du%20S%C3%A9n%C3%A9gal%20-%202019.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2019: financial account text (PDF p.38)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2022-05/Balance%20des%20paiements%20et%20position%20ext%C3%A9rieure%20globale%20du%20S%C3%A9n%C3%A9gal%202020.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2020: summary and financial account text (PDF p.16 and p.44)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2023-01/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202021%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2021: summary and financial account text (PDF p.17 and p.42)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2024-05/BDP%20SENEGAL-2022.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2022: summary and financial account text (PDF p.16 and p.41)
+   src: 2026-11-07 | https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock | UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars
+== s6-inflows-gdp | type=line | script=analysis/s6/inflows.py | units=percent of GDP
+   data: series:Senegal[23],Côte d'Ivoire[23],Ghana[23],Mali[23],Benin[23],Burkina Faso[23],Guinea-Bissau[23],Niger[23],...(+8)
+   rank: {"global": 8, "global_n": 144, "regional": 4, "regional_n": 40, "year": 2024, "index": "FDI inflows, % of GDP (1 = highest)"}
+   src: 2026-11-07 | https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock | UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/BFD_GDP/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), BFD_GDP net FDI, % of GDP
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/BX.KLT.DINV.CD.WD?downloadformat=csv&source=2 | World Bank WDI, BX.KLT.DINV.CD.WD (FDI net inflows, BoP, current US$, used only as a cross-check)
+== s6-inflows-usd | type=bar | script=analysis/s6/inflows.py | units=million current US dollars
+   data: series:Senegal[23]
+   src: 2026-11-07 | https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock | UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/BFD_GDP/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), BFD_GDP net FDI, % of GDP
+== s6-inward-stock-gdp | type=line | script=analysis/s6/sources.py | units=percent of GDP
+   data: series:Senegal[23],Côte d'Ivoire[23],Ghana[23],Mali[23],Benin[23],Burkina Faso[23],Guinea-Bissau[23],Niger[23],...(+8)
+   rank: {"global": 35, "global_n": 144, "regional": 10, "regional_n": 41, "year": 2024, "index": "Inward FDI stock, % of GDP (1 = highest)"}
+   src: 2026-11-07 | https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock | UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP)
+   src: 2026-11-07 | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s6-outflows-gdp | type=line | script=analysis/s6/outward.py | units=percent of GDP
+   data: series:Senegal[23],Côte d'Ivoire[23],Ghana[23],Mali[23],Benin[23],Burkina Faso[23],Guinea-Bissau[23],Niger[23],...(+8)
+   rank: {"global": 71, "global_n": 124, "regional": 11, "regional_n": 31, "year": "2015-2024", "index": "FDI outflows, % of GDP, ten-year average (1 = highest)"}
+   src: 2026-11-07 | https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock | UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s6-outward-destinations | type=bar | script=analysis/s6/outward.py | units=million current US dollars
+   data: series:Senegal's own report, end-2022[14],Partners' reports (derived), end-2024[14]
+   src: 2026-11-07 | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)
+   src: 2026-11-07 | https://unctad.org/system/files/non-official-document/wir26_tab13.xlsx | UNCTAD World Investment Report 2026, annex table 13: value of announced greenfield FDI projects by source
+   src: 2026-11-07 | https://unctad.org/system/files/non-official-document/wir26_tab16.xlsx | UNCTAD World Investment Report 2026, annex table 16: number of announced greenfield FDI projects by source
+   src: 2026-11-07 | https://unctad.org/system/files/non-official-document/wir26_tab06.xlsx | UNCTAD World Investment Report 2026, annex table 06: value of net cross-border M&A purchases by economy of purchaser
+   src: 2026-11-07 | https://unctad.org/system/files/non-official-document/wir26_tab08.xlsx | UNCTAD World Investment Report 2026, annex table 08: number of net cross-border M&A purchases by economy of purchaser
+== s6-outward-stock-gdp | type=line | script=analysis/s6/outward.py | units=percent of GDP
+   data: series:Senegal[23],Côte d'Ivoire[23],Ghana[23],Mali[23],Benin[23],Burkina Faso[23],Guinea-Bissau[23],Niger[23],...(+7)
+   rank: {"global": 86, "global_n": 129, "regional": 12, "regional_n": 32, "year": 2024, "index": "Outward FDI stock, % of GDP (1 = highest)"}
+   src: 2026-11-07 | https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock | UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP)
+   src: 2026-11-07 | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s6-rank-exclusions | type=table | script=analysis/s6/ranks.py | units=list of economies
+   data: table 26x5
+   src: 2026-11-07 | https://unctad.org/system/files/official-document/wir2019_en.pdf | UNCTAD World Investment Report 2019: annex table 1 note a, regional investment hubs, conduits
+   src: 2026-11-07 | https://unctad.org/system/files/official-document/wir2026_en.pdf | UNCTAD World Investment Report 2026: chapter I, conduit flows through major European financial centres and the United Kingdom as a hub (PDF p.17 and p.30)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+== s6-rank-table | type=table | script=analysis/s6/ranks.py | units=rank of N (1 = highest), value in percent of GDP
+   data: table 9x7
+   rank: {"global": 8, "global_n": 144, "regional": 4, "regional_n": 40, "year": 2024, "index": "FDI inflows, % of GDP (1 = highest)"}
+   src: 2026-11-07 | https://unctadstat-api.unctad.org/bulkdownload/US.FdiFlowsStock/US_FdiFlowsStock | UNCTADstat, FDI flows and stocks (US.FdiFlowsStock), inflows, outflows and stocks in current US dollars
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv&source=2 | World Bank WDI, NY.GDP.MKTP.CD (GDP, current US$, the denominator of every % of GDP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv&source=2 | World Bank WDI, SP.POP.TOTL (population, used for the 1 million people rank rule)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for Sub-Saharan Africa ranks)
+   src: 2026-11-07 | https://unctad.org/system/files/non-official-document/wir26_tab14.xlsx | UNCTAD World Investment Report 2026, annex table 14: value of announced greenfield FDI projects by destination
+== s6-stock-by-source | type=bar | script=analysis/s6/sources.py | units=million current US dollars
+   data: series:Senegal's own report, end-2022[14],Partners' reports (derived), end-2024[14]
+   src: 2026-11-07 | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)
+   src: 2026-11-07 | https://sdmx.oecd.org/public/rest/data/OECD.DAF.INV,DSD_FDI@DF_FDI_CTRY_IND_SUMM,1.0/.LE_FA_F+LE_FA_F5+LE_FA_FL+T_FA_F+T_FA_F5A+T_FA_F5B+T_FA_FL.USD_EXC......SEN...A.?dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD FDI statistics (BMD4), OECD reporters' positions in Senegal
+   src: 2026-11-07 | https://unctad.org/system/files/official-document/wir2019_en.pdf | UNCTAD World Investment Report 2019: regional investment hubs (PDF p.44-45)
+== s6-stock-source-mirror | type=table | script=analysis/s6/sources.py | units=million current US dollars
+   data: table 14x4
+   src: 2026-11-07 | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)
+   src: 2026-11-07 | https://sdmx.oecd.org/public/rest/data/OECD.DAF.INV,DSD_FDI@DF_FDI_CTRY_IND_SUMM,1.0/.LE_FA_F+LE_FA_F5+LE_FA_FL+T_FA_F+T_FA_F5A+T_FA_F5B+T_FA_FL.USD_EXC......SEN...A.?dimensionAtObservation=AllDimensions&format=csvfilewithlabels | OECD FDI statistics (BMD4), OECD reporters' positions in Senegal
+   src: 2026-11-07 | https://unctad.org/system/files/official-document/wir2019_en.pdf | UNCTAD World Investment Report 2019: regional investment hubs (PDF p.44-45)
+== s6-stock-source-trend | type=line | script=analysis/s6/sources.py | units=million current US dollars
+   data: series:United Kingdom[12],Australia[12],France[12],Netherlands[12],Mauritius[12],Not specified, incl. confidential[12]
+   src: 2026-11-07 | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | IMF Direct Investment Positions (DIP, formerly CDIS), Senegal by counterpart economy (api.imf.org, DIP 12.0.1)
+== s6-waemu-stock-by-sector | type=stacked_bar | script=analysis/s6/sectors.py | units=percent of the WAEMU inward FDI stock
+   data: series:Extractive industries[3],Financial intermediation, insurance and pensions[3],Manufacturing[3],Trade (commerce)[3],Transport[3],Communication[3],Construction[3],Other sectors (not named by BCEAO)[3]
+   src: 2026-11-25 | https://www.bceao.int/sites/default/files/2023-09/Rapport%20annuel%20de%20la%20balance%20des%20paiements%20et%20de%20la%20position%20ext%C3%A9rieure%20globale%20r%C3%A9gionales%20-%202021.pdf | BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2021: section 2.3.1, inward FDI stock by sector and by instrument, and Senegal's share of the bloc's gross FDI inflows (PDF p.28)
+   src: 2026-11-25 | https://www.bceao.int/sites/default/files/2024-08/Rapport-sur-la-balance-des-paiements-regionale-2022.pdf | BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2022: section 2.3.1, inward FDI stock by sector and by instrument, and Senegal's share of the bloc's gross FDI inflows (PDF p.31)
+   src: 2026-11-25 | https://cofeb.bceao.int/sites/default/files/2025-10/Rapport_sur_la_Balance_des_Paiements_Regionale_au_titre_de_l-annee_2023.pdf | BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2023: section 2.3.1, inward FDI stock by sector and by instrument (PDF p.27)
+   src: 2026-11-25 | https://www.bceao.int/sites/default/files/inline-files/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%20R%C3%A9gionales%20-%202024_1.pdf | BCEAO, Balance des paiements et position exterieure globale regionales de l'UEMOA 2024: section 2.3.1, the same paragraph, which repeats the end-2023 shares (PDF p.27)
+== s7-agreements | type=table | script=analysis/s7/agreements.py | units=dates, counts and DESTA flags
+   data: table 20x8
+   src: 2026-11-07 | https://www.designoftradeagreements.org/media/filer_public/5e/11/5e11943b-8871-4e8b-bcb2-8188aa83969c/desta_list_of_treaties_02_03.csv | DESTA, Design of Trade Agreements database, v2.3 (Sept 2025), list of treaties
+   src: 2026-11-07 | https://www.designoftradeagreements.org/media/filer_public/0c/64/0c64ec71-5728-409f-91d8-64c324bf4400/desta_indices_version_02_03.csv | DESTA, Design of Trade Agreements database, v2.3 (Sept 2025), depth indices
+   src: 2026-11-07 | https://www.designoftradeagreements.org/media/filer_public/53/af/53af422c-29b0-48f9-bf1c-3537f5c028d4/desta_version_02_03.csv | DESTA, Design of Trade Agreements database, v2.3 (Sept 2025), content coding
+   src: 2026-11-07 | https://www.designoftradeagreements.org/media/filer_public/bd/45/bd45e689-0b6b-451c-bfc4-064305541d1e/explanatory_notes_indices_final.pdf | DESTA, Design of Trade Agreements database, v2.3 (Sept 2025), explanatory notes on the indices
+   src: 2026-11-07 | https://rtais.wto.org/UI/ExportAllRTAList.aspx | WTO Regional Trade Agreements database, full export
+   src: 2026-11-07 | https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf | BCEAO, chronology of key events of the BCEAO and UMOA
+   src: 2026-11-07 | https://www.bceao.int/fr/content/presentation-de-lumoa | BCEAO, presentation of the West African Monetary Union (UMOA), member list
+   src: 2026-11-08 | https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal | UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf | WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members
+   src: 2026-11-07 | https://ptadb.wto.org/Country.aspx?code=686 | WTO Preferential Trade Arrangements database, Senegal as beneficiary
+   src: 2026-11-07 | https://www.wto.org/english/thewto_e/whatis_e/tif_e/org7_e.htm | WTO, least-developed countries page
+   src: 2026-11-07 | https://au.int/sites/default/files/treaties/36437-sl-AGREEMENT_ESTABLISHING_THE_AFRICAN_CONTINENTAL_FREE_TRADE_AREA_1.pdf | African Union, AfCFTA status list (signature, ratification, deposit)
+   src: 2026-11-07 | https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/ | AfCFTA Secretariat, status of tariff offers (September 2026)
+   src: 2026-12-08 | https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf | US Congress, Public Law 119-103, extension of the African Growth and Opportunity Act, via GovInfo
+== s7-bits-fdi-sources | type=table | script=analysis/s7/investment.py | units=US$ million, percent and treaty status
+   data: table 10x5
+   src: 2026-11-07 | https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/DIP/12.0.1/SEN.*.*.*.A?attributes=STATUS%2CDERIVATION_TYPE%2CSCALE%2CPUBLICATION_DATE%2CUPDATE_DATE | IMF Direct Investment Positions (formerly CDIS), Senegal's inward positions by source economy
+   src: 2026-11-08 | https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal | UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal
+== s7-bits-table | type=table | script=analysis/s7/investment.py | units=dates and years
+   data: table 29x7
+   src: 2026-11-08 | https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal | UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank country metadata (regions)
+== s7-bits-timeline | type=line | script=analysis/s7/investment.py | units=count of treaties
+   data: series:Signed (cumulative)[65],In force (cumulative, by year of entry into force)[65]
+   src: 2026-11-08 | https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal | UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal
+== s7-bloc-members | type=table | script=analysis/s7/agreements.py | units=membership status and percent
+   data: table 15x6
+   src: 2026-11-07 | https://www.bceao.int/fr/content/presentation-de-lumoa | BCEAO, presentation of the West African Monetary Union (UMOA), member list
+   src: 2026-11-07 | https://rtais.wto.org/UI/ExportAllRTAList.aspx | WTO Regional Trade Agreements database, full export
+   src: 2026-11-07 | https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf | BCEAO, chronology of key events of the BCEAO and UMOA
+   src: 2026-11-07 | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip | WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables
+   src: 2026-11-07 | https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/ | AfCFTA Secretariat, status of tariff offers (September 2026)
+== s7-bound-applied | type=table | script=analysis/s7/tariffs.py | units=percent (shares of HS six-digit subheadings, or duty rates)
+   data: table 4x9
+   src: 2026-11-07 | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip | WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables (all WTO members)
+   src: 2026-11-07 | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SN_e.pdf | WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Senegal
+   src: 2026-11-07 | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/CI_e.pdf | WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Côte d'Ivoire
+   src: 2026-11-07 | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/GH_e.pdf | WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Ghana
+   src: 2026-11-07 | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/ML_e.pdf | WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Mali
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf | WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, Annex 7: Senegal
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf | WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members
+== s7-cet-bands | type=bar | script=analysis/s7/tariffs.py | units=percent
+   data: series:Agricultural subheadings, 2025 (% of subheadings)[5],Non-agricultural subheadings, 2025 (% of subheadings)[5],Agricultural imports, 2024 (% of import value)[5],Non-agricultural imports, 2024 (% of import value)[5]
+   src: 2026-11-07 | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SN_e.pdf | WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Senegal
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf | WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members
+   src: 2026-11-07 | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip | WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables (all WTO members)
+== s7-integration-stages | type=table | script=analysis/s7/agreements.py | units=stage reached (yes, partly, no)
+   data: table 3x8
+   src: 2026-11-07 | https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf | BCEAO, chronology of key events of the BCEAO and UMOA
+   src: 2026-11-07 | https://www.bceao.int/fr/content/presentation-de-lumoa | BCEAO, presentation of the West African Monetary Union (UMOA), member list
+   src: 2026-11-07 | https://rtais.wto.org/rtadocs/97/FactualDocs/English/WAEMU.pdf | WTO factual presentation of the WAEMU customs union
+   src: 2026-11-07 | https://rtais.wto.org/UI/ExportAllRTAList.aspx | WTO Regional Trade Agreements database, full export
+   src: 2026-11-07 | https://www.designoftradeagreements.org/media/filer_public/5e/11/5e11943b-8871-4e8b-bcb2-8188aa83969c/desta_list_of_treaties_02_03.csv | DESTA, Design of Trade Agreements database, v2.3 (Sept 2025), list of treaties
+   src: 2026-11-08 | https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal | UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf | WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members
+   src: 2026-11-07 | https://www.bceao.int/fr/content/histoire-du-franc-cfa | BCEAO, "Histoire du franc CFA"
+   src: 2026-11-07 | https://au.int/sites/default/files/treaties/36437-sl-AGREEMENT_ESTABLISHING_THE_AFRICAN_CONTINENTAL_FREE_TRADE_AREA_1.pdf | African Union, AfCFTA status list (signature, ratification, deposit)
+   src: 2026-11-07 | https://au-afcfta.org/etat-des-lieux-des-offres-tarifaires-septembre-2026/ | AfCFTA Secretariat, status of tariff offers (September 2026)
+== s7-investment-provisions | type=table | script=analysis/s7/investment.py | units=dates and status
+   data: table 15x5
+   src: 2026-11-08 | https://investmentpolicy.unctad.org/international-investment-agreements/countries/186/senegal | UNCTAD Investment Policy Hub, International Investment Agreements Navigator, Senegal
+   src: 2026-11-07 | https://unctad.org/system/files/official-document/wir2026_en.pdf | UNCTAD, World Investment Report 2026
+== s7-market-access | type=table | script=analysis/s7/tariffs.py | units=US$ million and percent
+   data: table 11x8
+   src: 2026-11-07 | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SN_e.pdf | WTO, ITC and UNCTAD, World Tariff Profiles 2026, country profile of Senegal
+   src: 2026-11-07 | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TradeSummary_E.zip | WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary trade tables
+   src: 2026-11-07 | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfileTechnicalNotes_E.htm | WTO, ITC and UNCTAD, World Tariff Profiles 2026, technical notes
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s362-00_e.pdf | WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, common report on WAEMU members
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf | WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, Annex 7: Senegal
+== s7-ntm-chapters | type=bar | script=analysis/s7/ntm.py | units=count of records
+   data: series:Senegal (2012)[7],Côte d'Ivoire (2012)[7],Ghana (2014)[7]
+   src: 2026-11-07 | https://wits.worldbank.org/tariff/non-tariff-measures/en/ntm-dataavailability | UNCTAD TRAINS non-tariff measures via World Bank WITS, data availability page (counts by chapter)
+== s7-ntm-coverage | type=bar | script=analysis/s7/ntm.py | units=percent
+   data: series:Senegal (2012)[4],Côte d'Ivoire (2012)[4],Ghana (2014)[4]
+   src: 2026-11-07 | https://wits.worldbank.org/tariff/non-tariff-measures/en/country/SEN | UNCTAD TRAINS non-tariff measures via World Bank WITS, country page for Senegal
+   src: 2026-11-07 | https://wits.worldbank.org/tariff/non-tariff-measures/en/country/CIV | UNCTAD TRAINS non-tariff measures via World Bank WITS, country page for Côte d'Ivoire
+   src: 2026-11-07 | https://wits.worldbank.org/tariff/non-tariff-measures/en/country/GHA | UNCTAD TRAINS non-tariff measures via World Bank WITS, country page for Ghana
+== s7-ntm-sectors | type=bar | script=analysis/s7/ntm.py | units=percent
+   data: series:Share of import value covered (2012)[15],Share of products covered (2012)[15]
+   src: 2026-11-07 | https://wits.worldbank.org/tariff/non-tariff-measures/en/country/SEN | UNCTAD TRAINS non-tariff measures via World Bank WITS, country page for Senegal
+== s7-restrictions | type=table | script=analysis/s7/zones_restrictions.py | units=dates and terms
+   data: table 13x5
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf | WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, Annex 7: Senegal
+   src: 2026-11-07 | https://unctad.org/system/files/official-document/wir2026_en.pdf | UNCTAD, World Investment Report 2026
+   src: 2026-11-07 | https://unctad.org/system/files/official-document/wir2019_en.pdf | UNCTAD, World Investment Report 2019 (special economic zones)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, balance of payments and international investment position of Senegal, 2024
+   src: 2026-11-07 | https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf | BCEAO, chronology of key events of the BCEAO and UMOA
+   src: 2026-11-07 | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/SN_e.pdf | WTO, ITC and UNCTAD, tariff profile of Senegal, part B
+== s7-sez-regime | type=table | script=analysis/s7/zones_restrictions.py | units=dates and terms
+   data: table 9x5
+   src: 2026-11-07 | https://unctad.org/system/files/official-document/wir2019_en.pdf | UNCTAD, World Investment Report 2019 (special economic zones)
+   src: 2026-11-07 | https://www.wto.org/english/tratop_e/tpr_e/s362-07_e.pdf | WTO Trade Policy Review WT/TPR/S/362, 14 Sep 2017, Annex 7: Senegal
+   src: 2026-11-07 | https://unctad.org/system/files/official-document/wir2026_en.pdf | UNCTAD, World Investment Report 2026
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, balance of payments and international investment position of Senegal, 2024: FDI debt inflows by sector (PDF p.44 and p.45)
+   src: 2026-11-07 | https://faolex.fao.org/docs/pdf/sen165641.pdf | Senegal, Law 2017-07 on incentives in special economic zones (Journal officiel, via FAOLEX)
+== s7-tariff-peers | type=bar | script=analysis/s7/tariffs.py | units=percent
+   data: series:Senegal[4],Côte d'Ivoire[4],Ghana[4],Mali[4],Sub-Saharan Africa, median (our calculation)[4]
+   rank: {"global": 95, "global_n": 132, "regional": 10, "regional_n": 36, "year": 2025, "index": "MFN applied simple average tariff, all products (1 = lowest)"}
+   src: 2026-11-07 | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip | WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables (all WTO members)
+   src: 2026-11-07 | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TradeSummary_E.zip | WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary trade tables
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank country metadata (Sub-Saharan Africa list)
+== s7-tariff-ranks | type=table | script=analysis/s7/tariffs.py | units=percent and rank (1 = best as stated in each row)
+   data: table 6x9
+   rank: {"global": 95, "global_n": 132, "regional": 10, "regional_n": 36, "year": 2025, "index": "MFN applied simple average tariff, all products (1 = lowest)"}
+   src: 2026-11-07 | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TariffProfilesSummary_E.zip | WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary tariff tables (all WTO members)
+   src: 2026-11-07 | https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TradeSummary_E.zip | WTO, ITC and UNCTAD, World Tariff Profiles 2026, summary trade tables
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank country metadata (Sub-Saharan Africa list)
+== s9-current-account | type=line | script=analysis/s9/external_fiscal.py | units=percent of GDP
+   data: series:Current account (IMF WEO)[16],Trade balance, goods and services (IMF Africa REO)[16],Current account (BCEAO balance of payments)[6],Current account (World Bank MPO April 2026, with forecast)[6],Côte d'Ivoire current account (IMF WEO)[16],Ghana current account (IMF WEO)[16],Mali current account (IMF WEO)[16]
+   rank: {"global": 95, "global_n": 193, "regional": 15, "regional_n": 47, "year": 2025, "index": "Current account balance, % of GDP, IMF WEO (1 = largest surplus)"}
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, World Economic Outlook (October 2026), BCA_NGDPD: current account balance, % of GDP, all economies
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/BT_GDP/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), BT_GDP: trade balance, % of GDP
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/BX_GDP/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), BX_GDP: exports of goods and services, % of GDP
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/TTT/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), TTT: terms of trade, 2010 = 100
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/BFD_GDP/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), BFD_GDP: net FDI, % of GDP
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Tableau 1 (current account, % of GDP)
+   src: 2026-11-07 | https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf | World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)
+== s9-debt | type=line | script=analysis/s9/external_fiscal.py | units=percent of GDP
+   data: series:Senegal (IMF WEO, general government)[16],Senegal (World Bank MPO April 2026, with forecast)[6],Côte d'Ivoire[16],Ghana[16],Mali[16],Sub-Saharan Africa (IMF analytical group)[16]
+   rank: {"global": 182, "global_n": 191, "regional": 45, "regional_n": 46, "year": 2025, "index": "General government gross debt, % of GDP, IMF WEO (1 = lowest)"}
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, World Economic Outlook (October 2026), GGXWDG_NGDP: general government gross debt, % of GDP, all economies
+   src: 2026-11-07 | https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf | World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028)
+   src: 2026-11-07 | https://www.imf.org/en/news/articles/2025/08/26/pr25282-senegal-imf-staff-concludes-visit | IMF Press Release 25/282 (26 Aug 2025): central government debt revised after an outside audit firm's reconciliation
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)
+== s9-export-mix | type=stacked_bar | script=analysis/s9/oil_arrival.py | units=billion current US dollars
+   data: series:Crude oil (HS 2709)[7],Petroleum gas (HS 2711)[7],Refined petroleum products (HS 2710)[7],Other fuels (rest of HS 27)[7],Fish (HS 03)[7],Gold and precious metals (HS 71)[7],Everything else[7]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (2002-2024), Senegal as exporter, values FOB in current US dollars
+   src: 2026-11-07 | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true | UN Comtrade public preview, Senegal's own report for 2025: exports by HS chapter
+   src: 2026-11-07 | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true | UN Comtrade public preview, Senegal's own report for 2025: exports of HS 2709, 2710 and 2711
+   src: 2026-11-07 | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true | UN Comtrade public preview, Senegal's own report for 2024: exports by HS chapter, used for the overlap note
+   src: 2026-11-07 | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2024&partnerCode=0&flowCode=X&cmdCode=2709,2710,2711&includeDesc=true | UN Comtrade public preview, Senegal's own report for 2024: exports of HS 2709, 2710 and 2711
+== s9-fiscal-balance | type=line | script=analysis/s9/external_fiscal.py | units=percent of GDP
+   data: series:Revenue excluding grants (IMF Africa REO)[16],Overall fiscal balance (IMF WEO)[16],Overall fiscal balance (World Bank MPO April 2026, with forecast)[6]
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/GGRXG_GDP/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), GGRXG_GDP: government revenue excluding grants, % of GDP
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, World Economic Outlook (October 2026), GGXCNL_NGDP: general government net lending or borrowing, % of GDP
+   src: 2026-11-07 | https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf | World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028)
+   src: 2026-11-07 | https://www.imf.org/-/media/files/publications/cr/2019/cr1928-senegal-si.pdf | IMF Country Report 19/28, Selected Issues (Jan 2019), Table 3 and paragraph 35: projected hydrocarbon revenue, the 25-year average and the 2030 peak
+   src: 2026-11-07 | https://www.imf.org/-/media/files/publications/cr/2023/english/1senea2023002.pdf | IMF Country Report 23/250 (July 2023), Annex IV: the 2022 hydrocarbon revenue law
+   src: 2026-11-07 | https://www.imf.org/en/news/articles/2026/06/22/pr26216-senegal-imf-staff-concludes-visit | IMF Press Release 26/216 (22 June 2026): overall fiscal deficit 2024 and 2025
+== s9-ghana-before-after | type=table | script=analysis/s9/ghana.py | units=mixed, stated in each row
+   data: table 13x6
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (2002-2024), Ghana and Senegal as exporters, values FOB in current US dollars
+   src: 2026-11-07 | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true | UN Comtrade public preview, Senegal's own report for 2025: exports by HS chapter
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NY.GDP.PETR.RT.ZS?format=json&date=2000:2025&per_page=2000 | World Bank WDI, NY.GDP.PETR.RT.ZS (oil rents, % of GDP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.IND.MANF.ZS?format=json&date=2000:2025&per_page=2000 | World Bank WDI, NV.IND.MANF.ZS (manufacturing value added, % of GDP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.AGR.TOTL.ZS?format=json&date=2000:2025&per_page=2000 | World Bank WDI, NV.AGR.TOTL.ZS (agriculture, forestry and fishing value added, % of GDP)
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/GGRXG_GDP/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), GGRXG_GDP: revenue excluding grants
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, World Economic Outlook (October 2026), GGXCNL_NGDP: overall fiscal balance
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, World Economic Outlook (October 2026), GGXWDG_NGDP: general government gross debt
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, World Economic Outlook (October 2026), BCA_NGDPD: current account balance
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/PCPIPCH/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, World Economic Outlook (October 2026), PCPIPCH: inflation
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/EREER/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), EREER: real effective exchange rate
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/ENEER/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), ENEER: nominal effective exchange rate
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/NGDPXO_RPCH/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), NGDPXO_RPCH: real non-oil GDP growth
+   src: 2026-12-07 | https://documents1.worldbank.org/curated/en/113921519661644757/pdf/123707-REVISED-Ghana-Economic-Update-3-13-18-web.pdf | World Bank, 3rd Ghana Economic Update (Feb 2018), PDF pages 13 and 18: the 2011 start and the early sign of Dutch disease (quotes checked by script)
+   src: 2026-12-07 | https://documents1.worldbank.org/curated/en/376441468282863368/pdf/582000PID0GH0gas0and0oil0capacity0rev.pdf | World Bank, Project Information Document 58200 (Nov 2010), PDF page 2: first oil expected in late 2010 (quote checked by script)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/099061024131035071/pdf/P500482184b7e40001a04f1cd9ea436625f.pdf | World Bank, Senegal Economic Update (June 2024), PDF page 21: Ghana's fiscal challenges from spending and borrowing on expected oil revenues (quote checked by script)
+== s9-ghana-oil-exports | type=line | script=analysis/s9/ghana.py | units=percent of goods exports
+   data: series:Ghana (BACI)[20],Senegal (BACI to 2024, Senegal's own report for 2025)[7]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (2002-2024), Ghana and Senegal as exporters, values FOB in current US dollars
+   src: 2026-11-07 | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true | UN Comtrade public preview, Senegal's own report for 2025: exports by HS chapter, the first full year of oil
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NY.GDP.PETR.RT.ZS?format=json&date=2000:2025&per_page=2000 | World Bank WDI, NY.GDP.PETR.RT.ZS (oil rents, % of GDP, the data check of Ghana's first full year)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/TX.VAL.FUEL.ZS.UN?format=json&date=2000:2025&per_page=2000 | World Bank WDI, TX.VAL.FUEL.ZS.UN (fuel exports, % of merchandise exports, cross-check)
+   src: 2026-12-07 | https://documents1.worldbank.org/curated/en/113921519661644757/pdf/123707-REVISED-Ghana-Economic-Update-3-13-18-web.pdf | World Bank, 3rd Ghana Economic Update (Feb 2018), PDF page 13: 2011 as the year Ghana started oil production in commercial quantities (quote checked by script)
+   src: 2026-12-07 | https://documents1.worldbank.org/curated/en/376441468282863368/pdf/582000PID0GH0gas0and0oil0capacity0rev.pdf | World Bank, Project Information Document 58200 (Nov 2010), PDF page 2: Jubilee first phase to start in late 2010 (quote checked by script)
+== s9-ghana-real-rate | type=line | script=analysis/s9/ghana.py | units=index, first full year of oil = 100
+   data: series:Ghana, real effective exchange rate (IMF)[21],Ghana, nominal effective exchange rate (IMF)[21],Senegal, real effective exchange rate (IMF)[7],Senegal, nominal effective exchange rate (IMF)[7]
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/EREER/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), EREER: real effective exchange rate, 2010 = 100, Ghana and Senegal
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/ENEER/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), ENEER: nominal effective exchange rate, 2010 = 100, Ghana and Senegal
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/PCPIPCH/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, World Economic Outlook (October 2026), PCPIPCH: inflation, average consumer prices
+   src: 2026-12-07 | https://documents1.worldbank.org/curated/en/113921519661644757/pdf/123707-REVISED-Ghana-Economic-Update-3-13-18-web.pdf | World Bank, 3rd Ghana Economic Update (Feb 2018), PDF page 26: Ghana's flexible exchange rate regime and the cedi's 2014 and 2015 depreciations (quote checked by script)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, PDF page 20: the CFA franc against the Ghanaian cedi in 2024 (quote checked by script)
+== s9-growth-split | type=line | script=analysis/s9/growth_sectors.py | units=percent a year
+   data: series:Real GDP growth (IMF)[16],Non-oil real GDP growth (IMF)[16],World Bank growth forecast (April 2026)[4]
+   rank: {"global": 21, "global_n": 194, "regional": 8, "regional_n": 47, "year": 2025, "index": "Real GDP growth, IMF WEO (1 = fastest)"}
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, World Economic Outlook (October 2026), NGDP_RPCH: real GDP growth, all economies
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/NGDPXO_RPCH/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), NGDPXO_RPCH: real non-oil GDP growth, African economies
+   src: 2026-11-07 | https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf | World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/099816508072670334/pdf/Bulk-912454e4-43cb-4187-b79d-bce49842500a.pdf | World Bank Macro Poverty Outlook, Senegal, April 2026 (two-page country note)
+   src: 2026-11-07 | https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement | IMF Press Release 26/282 (1 Sep 2026): 2025 growth, non-hydrocarbon growth, Q1 2026 rebound
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)
+== s9-inflation-gap | type=bar | script=analysis/s9/peg.py | units=percentage points
+   data: series:Senegal minus euro area[16],Côte d'Ivoire minus euro area[16],Mali minus euro area[16]
+   rank: {"global": 46, "global_n": 194, "regional": 11, "regional_n": 47, "year": 2025, "index": "Inflation, average consumer prices, IMF WEO (1 = lowest)"}
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2025&per_page=2000 | World Bank WDI, FP.CPI.TOTL.ZG (inflation, consumer prices, annual %)
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/PCPIPCH/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, World Economic Outlook (October 2026), PCPIPCH: inflation, average consumer prices, all economies, used for the ranks
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)
+== s9-monthly-ramp | type=stacked_bar | script=analysis/s9/monthly.py | units=billion CFA francs
+   data: series:Crude oil[45],Liquefied natural gas[45],Other petroleum products[45]
+   src: 2026-11-09 | https://www.ansd.sn/node/13514 | ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), monthly bulletins January 2023 to September 2026 (listing page)
+   src: 2026-11-09 | https://www.ansd.sn/sites/default/files/2026-11/BMSCE_SEPT_2026.pdf | ANSD, BMSCE September 2026 (the latest bulletin, which also prints the year-earlier months)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (first oil and first GTA well dates)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-03/RAPPORT-SUR-LA-POLITIQUE-MONETAIRE-DANS-L-UMOA-DE-MARS-2026.pdf | BCEAO, Rapport sur la politique monetaire dans l'UMOA, March 2026, paragraph 112 (PDF page 44): the start of LNG shipments from Senegal in 2025, quote checked by script against the saved file
+== s9-monthly-tonnes | type=line | script=analysis/s9/monthly.py | units=thousand tonnes
+   data: series:Crude oil exports[45],LNG exports[45],Crude oil imports (refinery)[45]
+   src: 2026-11-09 | https://www.ansd.sn/node/13514 | ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), monthly bulletins January 2023 to September 2026 (listing page)
+   src: 2026-11-09 | https://www.ansd.sn/sites/default/files/2026-11/BMSCE_SEPT_2026.pdf | ANSD, BMSCE September 2026 (the latest bulletin, which also prints the year-earlier months)
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/099816508072670334/pdf/Bulk-912454e4-43cb-4187-b79d-bce49842500a.pdf | World Bank Macro Poverty Outlook, Senegal, April 2026 (two-page country note)
+== s9-oil-destinations | type=bar | script=analysis/s9/oil_arrival.py | units=million current US dollars
+   data: series:Crude oil (HS 2709), 2024[9],Fish (HS 03), 2024[7]
+   src: 2026-11-07 | https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS02_V202601.zip | CEPII BACI HS02 V202601 (2002-2024), Senegal as exporter, values FOB in current US dollars
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2024 (crude export shares by volume, printed p.13, PDF page 30, quote checked by script against the saved file)
+== s9-rer-under-peg | type=line | script=analysis/s9/peg.py | units=index, 2010 = 100
+   data: series:Real effective exchange rate (IMF)[16],Nominal effective exchange rate (IMF)[16],Bilateral real rate vs euro area (ours, from WDI CPIs)[16],Bilateral real rate vs France (check, WDI CPI indexes)[16]
+   rank: {"global": null, "global_n": 0, "regional": 25, "regional_n": 42, "year": 2025, "index": "Real effective exchange rate change 2022-2025, IMF Africa REO (1 = smallest real appreciation, Sub-Saharan Africa only)"}
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/EREER/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), EREER: real effective exchange rate, 2010 = 100
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/ENEER/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), ENEER: nominal effective exchange rate, 2010 = 100
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2025&per_page=2000 | World Bank WDI, FP.CPI.TOTL.ZG (inflation, consumer prices, annual %, Senegal and the euro area)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL?format=json&date=2000:2025&per_page=2000 | World Bank WDI, FP.CPI.TOTL (consumer price index, 2010 = 100, Senegal and France)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country?format=json&per_page=400 | World Bank API country metadata (regions used for the Sub-Saharan Africa ranks)
+== s9-sector-shares | type=line | script=analysis/s9/growth_sectors.py | units=percent of GDP
+   data: series:Manufacturing[16],Agriculture, forestry and fishing[16],Services[16]
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.IND.MANF.ZS?format=json&date=2000:2025&per_page=2000 | World Bank WDI, NV.IND.MANF.ZS (Manufacturing, value added, % of GDP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.AGR.TOTL.ZS?format=json&date=2000:2025&per_page=2000 | World Bank WDI, NV.AGR.TOTL.ZS (Agriculture, forestry and fishing, value added, % of GDP)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.SRV.TOTL.ZS?format=json&date=2000:2025&per_page=2000 | World Bank WDI, NV.SRV.TOTL.ZS (Services, value added, % of GDP)
+== s9-timeline | type=table | script=analysis/s9/timeline.py | units=dates
+   data: table 19x4
+   src: 2026-11-07 | https://www.imf.org/-/media/files/publications/cr/2019/cr1928-senegal-si.pdf | IMF Country Report 19/28, Selected Issues (Jan 2019): discoveries, the 2019 production plan and Table 1 (owners and shares in 2019)
+   src: 2026-11-07 | https://www.imf.org/-/media/files/publications/cr/2023/english/1senea2023002.pdf | IMF Country Report 23/250 (July 2023), Annex IV: the 2022 hydrocarbon revenue law
+   src: 2026-11-07 | https://www.imf.org/en/news/articles/2024/06/18/pr24226-senegal-imf-staff-concludes-mission-2nd-reviews-eff-ecf-rsf | IMF Press Release 24/226 (June 2024): program approval date
+   src: 2026-11-07 | https://www.imf.org/en/news/articles/2025/08/26/pr25282-senegal-imf-staff-concludes-visit | IMF Press Release 25/282 (Aug 2025): audit and debt revision
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2024: first oil and first GTA well, local content law and the Sangomar partners (Box 3)
+   src: 2026-11-07 | https://cofeb.bceao.int/sites/default/files/2025-11/Chronologie_des_%C3%A9v%C3%A8nements_marquants_de_l%27histoire_de_la_BCEAO_et_de_l-UMOA_%C3%A9d._oct_2025.pdf | BCEAO, Chronologie des evenements marquants de l'histoire de la BCEAO et de l'UMOA (Oct 2025)
+   src: 2026-11-07 | https://www.bceao.int/fr/content/histoire-du-franc-cfa | BCEAO, Histoire du franc CFA: the 1999 euro peg at 655.957 FCFA per euro
+   src: 2026-11-07 | https://www.imf.org/-/media/files/publications/cr/2023/english/1senea2023003.pdf | IMF Country Report 23/435 (Dec 2023): production delay
+   src: 2026-11-07 | https://www.imf.org/en/news/articles/2026/09/01/pr26282-senegal-imf-reaches-sla-ecf-arrangement | IMF Press Release 26/282 (1 Sep 2026): staff-level agreement
+   src: 2026-11-07 | https://documents.worldbank.org/curated/en/099816508072670334/pdf/Bulk-912454e4-43cb-4187-b79d-bce49842500a.pdf | World Bank Macro Poverty Outlook, Senegal, April 2026 (two-page country note)
+   src: 2026-11-09 | https://www.ansd.sn/node/13514 | ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), monthly bulletins January 2023 to September 2026 (listing page)
+== s9-waemu-inflation | type=bar | script=analysis/s9/peg.py | units=percent
+   data: series:Benin[4],Burkina Faso[4],Côte d'Ivoire[4],Guinea-Bissau[4],Mali[4],Niger[4],Senegal[4],Togo[4],...(+1)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-11/Bulletin%20mensuel%20des%20statistiques%20-%20Septembre%202026.pdf | BCEAO, Bulletin mensuel des statistiques, September 2026, Tableau 2.3.2.1 (inflation by WAEMU member)
+== s9-what-to-watch | type=table | script=analysis/s9/watch.py | units=mixed, stated in each row
+   data: table 12x4
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/PCPIPCH/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, World Economic Outlook (October 2026), PCPIPCH: inflation, all economies
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/EREER/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), EREER: real effective exchange rate
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/NGDPXO_RPCH/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), NGDPXO_RPCH: real non-oil GDP growth
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, World Economic Outlook (October 2026), GGXWDG_NGDP: general government gross debt
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, World Economic Outlook (October 2026), BCA_NGDPD: current account balance
+   src: 2026-11-07 | https://www.imf.org/external/datamapper/api/v1/GGRXG_GDP/SEN/CIV/GHA/MLI/MRT/NGA | IMF DataMapper, AFR Regional Economic Outlook (October 2026), GGRXG_GDP: revenue excluding grants
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2025&per_page=2000 | World Bank WDI, FP.CPI.TOTL.ZG (inflation)
+   src: 2026-11-07 | https://api.worldbank.org/v2/country/SEN;CIV;GHA;MLI;MRT;NGA;SSF;EMU;FRA;WLD/indicator/NV.IND.MANF.ZS?format=json&date=2000:2025&per_page=2000 | World Bank WDI, NV.IND.MANF.ZS (manufacturing value added, % of GDP)
+   src: 2026-11-07 | https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=686&period=2025&partnerCode=0&flowCode=X,M&cmdCode=AG2&includeDesc=true | UN Comtrade public preview, Senegal's own report for 2025: exports by chapter
+   src: 2026-11-09 | https://www.ansd.sn/node/13514 | ANSD, Bulletin mensuel des statistiques du commerce exterieur (BMSCE), monthly bulletins January 2023 to September 2026 (listing page)
+   src: 2026-11-07 | https://thedocs.worldbank.org/en/doc/77351105a334213c64122e44c2efe523-0500072021/related/mpo-sm26-ssa.pdf | World Bank Macro Poverty Outlook, April 2026, Sub-Saharan Africa volume, Senegal table (actuals 2023-2024, estimate 2025, forecasts 2026-2028)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-09/Balance%20des%20Paiements%20et%20Position%20Ext%C3%A9rieure%20Globale%202024%20-%20S%C3%A9n%C3%A9gal.pdf | BCEAO, Balance des paiements et position exterieure globale du Senegal 2024, Tableau 1 (primary income and nominal GDP)
+   src: 2026-11-07 | https://www.bceao.int/sites/default/files/2026-11/Bulletin%20mensuel%20des%20statistiques%20-%20Septembre%202026.pdf | BCEAO, Bulletin mensuel des statistiques, September 2026

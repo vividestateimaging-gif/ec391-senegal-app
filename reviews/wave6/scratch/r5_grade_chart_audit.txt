@@ -1,0 +1,290 @@
+charts: 149  types: {'table': 49, 'line': 56, 'scatter': 3, 'bar': 30, 'radar': 1, 'stacked_bar': 9, 'heatmap': 1}
+peer_switcher: 40  year_slider: 1
+rank field present: 42  rank text present: 61
+index charts: 24
+
+== charts with issues ==
+gravity-peer-distance-elasticity [bar]: x_label has no unit token: 'Exporter'
+s1-enrollment [bar]: INDEX chart without any global/regional rank (no rank field, no 'N of M' in takeaway, note or table)
+s4-abundance-ratios [bar]: x_label has no unit token: 'Factor'
+s9-monthly-ramp [stacked_bar]: x_label has no unit token: 'Month'
+s9-monthly-tonnes [line]: x_label has no unit token: 'Month'
+s9-waemu-inflation [bar]: x_label has no unit token: 'Period'
+(6 charts with at least one flag)
+
+== charts not placed on any page ==
+
+== chart ids cited in page text that do not exist ==
+
+== placements per page ==
+gravity: 6 charts placed
+home: 5 charts placed
+s1: 11 charts placed
+s2: 21 charts placed
+s3: 26 charts placed
+s4: 17 charts placed
+s5: 16 charts placed
+s6: 18 charts placed
+s7: 17 charts placed
+s9: 17 charts placed
+
+== rubric row -> charts ==
+1.1: 1 charts: s1-facts-table
+1.2: 5 charts: s1-growth-decomposition, s1-income-peers, s1-income-timeline, s1-phases-table, s1-timeline-events
+1.3: 5 charts: s1-enrollment, s1-hdi-trend, s1-human-development-table, s1-life-expectancy, s1-literacy
+2.1: 6 charts: s2-gdp-levels, s2-gdp-peers, s2-gdp-per-capita-ppp, s2-gdp-per-capita-usd, s2-macro-ranks, s2-real-growth
+2.2: 3 charts: s2-gini, s2-poverty-215, s2-poverty-300
+2.3: 4 charts: s2-bready-pillars, s2-bready-topics, s2-doing-business, s2-index-ranks
+2.4: 4 charts: s2-index-ranks, s2-wgi-radar, s2-wgi-ranks, s2-wgi-rule-of-law
+2.5: 3 charts: s2-cpi-ranks, s2-cpi-trend, s2-index-ranks
+2.6: 4 charts: s2-index-ranks, s2-lpi-components, s2-lpi-ranks, s2-lpi-trend
+2.7: 18 charts: s2-bready-pillars, s2-bready-topics, s2-cpi-ranks, s2-cpi-trend, s2-doing-business, s2-gdp-per-capita-ppp, s2-gdp-per-capita-usd, s2-gini, s2-index-ranks, s2-lpi-components, s2-lpi-ranks, s2-lpi-trend, s2-macro-ranks, s2-poverty-215, s2-poverty-300, s2-wgi-radar, s2-wgi-ranks, s2-wgi-rule-of-law
+3.1: 3 charts: s3-exports-imports-gdp, s3-openness, s3-openness-rank
+3.2: 7 charts: s3-current-account, s3-exports-imports-gdp, s3-goods-balance, s3-goods-balance-peers, s3-services-balance, s3-services-balance-peers, s3-services-share
+3.3: 8 charts: s3-baci-vs-wdi, s3-composition-shift-table, s3-export-structure, s3-fuel-export-share, s3-import-structure, s3-structure-2025-comtrade, s3-top-exports, s3-top-imports
+3.4: 5 charts: s3-baci-vs-wdi, s3-export-destinations-blocs, s3-export-partners, s3-import-partners, s3-partner-shares
+3.5: 4 charts: s3-concentration-table, s3-partner-hhi-exports, s3-partner-hhi-imports, s3-partner-shares
+3.6: 7 charts: s3-commodity-shift, s3-composition-shift-table, s3-export-structure, s3-fuel-export-share, s3-fuel-exports-comtrade, s3-services-share, s3-structure-2025-comtrade
+3.7: 6 charts: gravity-coefficients, gravity-distance-elasticity-by-year, gravity-distance-scatter, gravity-partner-residuals, gravity-peer-distance-elasticity, gravity-predicted-vs-observed
+4.1: 7 charts: s4-chapter-detail, s4-rca-broad-groups, s4-rca-fuels-effect, s4-rca-heatmap, s4-top5-peers, s4-top5-rca, s4-top5-rca-hs4
+4.2: 9 charts: s4-capital-per-worker-trend, s4-fuel-share, s4-rca-fuels-effect, s4-rca-heatmap, s4-rca-senegal-trend, s4-rca-shift-hs4, s4-rca-shift-table, s4-top5-rca, s4-top5-rca-hs4
+4.3: 6 charts: s4-abundance-ratios, s4-capital-per-worker, s4-capital-per-worker-trend, s4-endowments-table, s4-fuel-share, s4-resource-rents
+4.4: 4 charts: s4-abundance-ratios, s4-chapter-detail, s4-endowments-table, s4-labour-rca-lpi
+5.1: 5 charts: s5-foreign-content-share, s5-rank-table, s5-sectors-foreign-content, s5-sectors-table, s5-value-added-vs-gross
+5.2: 7 charts: s5-eora-gap-check, s5-eora-peers, s5-eora-peers-split, s5-export-coverage, s5-participation-sen-civ, s5-rank-table, s5-ssa-participation
+5.3: 6 charts: s5-forward-foreign-industries, s5-forwardness-country, s5-forwardness-sectors, s5-participation-sen-civ, s5-sources-disagree, s5-wb-sectors-table
+5.4: 4 charts: s5-forwardness-sectors, s5-sectors-foreign-content, s5-sectors-table, s5-wb-sectors-table
+6.1: 5 charts: s6-inflows-by-instrument, s6-inflows-gdp, s6-inflows-usd, s6-rank-exclusions, s6-rank-table
+6.2: 5 charts: s6-inward-stock-gdp, s6-rank-table, s6-stock-by-source, s6-stock-source-mirror, s6-stock-source-trend
+6.3: 3 charts: s6-fdi-motives, s6-flows-by-sector, s6-waemu-stock-by-sector
+6.4: 3 charts: s6-greenfield-ma, s6-greenfield-ma-peers, s6-rank-table
+6.5: 6 charts: s6-debt-share-stock, s6-fdi-motives, s6-flows-by-sector, s6-inflows-by-instrument, s6-stock-source-trend, s6-waemu-stock-by-sector
+6.6: 2 charts: s6-outward-destinations, s6-outward-stock-gdp
+6.7: 3 charts: s6-outflows-gdp, s6-outward-stock-gdp, s6-rank-table
+7.1: 5 charts: s7-bound-applied, s7-cet-bands, s7-market-access, s7-tariff-peers, s7-tariff-ranks
+7.2: 2 charts: s7-agreements, s7-market-access
+7.3: 3 charts: s7-bloc-members, s7-cet-bands, s7-integration-stages
+7.4: 3 charts: s7-ntm-chapters, s7-ntm-coverage, s7-ntm-sectors
+7.5: 4 charts: s7-bits-fdi-sources, s7-bits-table, s7-bits-timeline, s7-investment-provisions
+7.6: 2 charts: s7-bits-fdi-sources, s7-sez-regime
+7.7: 1 charts: s7-restrictions
+9.1: 6 charts: s9-current-account, s9-debt, s9-export-mix, s9-monthly-ramp, s9-oil-destinations, s9-timeline
+9.2: 16 charts: s9-current-account, s9-debt, s9-export-mix, s9-fiscal-balance, s9-ghana-before-after, s9-ghana-oil-exports, s9-ghana-real-rate, s9-growth-split, s9-inflation-gap, s9-monthly-ramp, s9-monthly-tonnes, s9-oil-destinations, s9-rer-under-peg, s9-sector-shares, s9-waemu-inflation, s9-what-to-watch
+G1: 1 charts: s3-baci-vs-wdi
+G2: 24 charts: s1-hdi-trend, s1-human-development-table, s1-life-expectancy, s1-literacy, s2-bready-pillars, s2-bready-topics, s2-cpi-ranks, s2-cpi-trend, s2-index-ranks, s2-lpi-components, s2-lpi-ranks, s2-macro-ranks, s2-wgi-radar, s2-wgi-ranks, s3-concentration-table, s3-openness, s3-openness-rank, s3-partner-hhi-exports, s3-partner-hhi-imports, s5-eora-peers, s5-foreign-content-share, s5-forwardness-country, s5-rank-table, s5-ssa-participation
+G6: 3 charts: s5-eora-gap-check, s5-export-coverage, s5-sources-disagree
+X1: 6 charts: gravity-coefficients, gravity-distance-elasticity-by-year, gravity-distance-scatter, gravity-partner-residuals, gravity-peer-distance-elasticity, gravity-predicted-vs-observed
+X2: 11 charts: s9-fiscal-balance, s9-ghana-before-after, s9-ghana-oil-exports, s9-ghana-real-rate, s9-growth-split, s9-inflation-gap, s9-monthly-tonnes, s9-rer-under-peg, s9-sector-shares, s9-waemu-inflation, s9-what-to-watch
+
+== source hosts used ==
+ 232  api.worldbank.org  [approved]
+  54  www.cepii.fr  [approved]
+  48  www.bceao.int  [approved]
+  45  www.imf.org  [approved]
+  41  www.wto.org  [approved]
+  25  documents.worldbank.org  [approved]
+  22  comtradeapi.un.org  [approved]
+  22  unctad.org  [approved]
+  21  wits.worldbank.org  [approved]
+  19  sdmx.oecd.org  [approved]
+  15  www.worldbank.org  [approved]
+  13  www.designoftradeagreements.org  [approved]
+  12  api.imf.org  [approved]
+  11  thedocs.worldbank.org  [approved]
+   9  cofeb.bceao.int  [approved]
+   9  www.ansd.sn  [approved]
+   8  rtais.wto.org  [approved]
+   7  documents1.worldbank.org  [approved]
+   7  worldmrio.com  [approved]
+   7  unctadstat-api.unctad.org  [approved]
+   6  unctadstat.unctad.org  [approved]
+   6  investmentpolicy.unctad.org  [approved]
+   5  dataverse.nl  [approved]
+   3  images.transparencycdn.org  [approved]
+   3  microdata.worldbank.org  [approved]
+   3  au-afcfta.org  [official, flagged]
+   2  hdr.undp.org  [approved]
+   2  search.worldbank.org  [approved]
+   2  au.int  [official, flagged]
+   1  www.transparency.org  [approved]
+   1  datatopics.worldbank.org  [approved]
+   1  ptadb.wto.org  [approved]
+   1  www.govinfo.gov  [official, flagged]
+   1  faolex.fao.org  [official, flagged]
+
+== index charts: rank evidence ==
+s1-enrollment: rank_field=no rank_text=no
+s1-hdi-trend: rank_field=yes rank_text=yes
+s1-human-development-table: rank_field=yes rank_text=yes
+s1-life-expectancy: rank_field=yes rank_text=yes
+s1-literacy: rank_field=yes rank_text=yes
+s2-bready-pillars: rank_field=no rank_text=yes
+s2-bready-topics: rank_field=yes rank_text=yes
+s2-cpi-ranks: rank_field=yes rank_text=yes
+s2-cpi-trend: rank_field=yes rank_text=yes
+s2-doing-business: rank_field=yes rank_text=yes
+s2-gdp-per-capita-ppp: rank_field=yes rank_text=yes
+s2-gdp-per-capita-usd: rank_field=yes rank_text=yes
+s2-gini: rank_field=yes rank_text=yes
+s2-index-ranks: rank_field=no rank_text=yes
+s2-lpi-components: rank_field=yes rank_text=yes
+s2-lpi-ranks: rank_field=yes rank_text=yes
+s2-lpi-trend: rank_field=yes rank_text=yes
+s2-macro-ranks: rank_field=no rank_text=yes
+s2-poverty-215: rank_field=yes rank_text=yes
+s2-poverty-300: rank_field=yes rank_text=yes
+s2-wgi-radar: rank_field=yes rank_text=yes
+s2-wgi-ranks: rank_field=yes rank_text=yes
+s2-wgi-rule-of-law: rank_field=yes rank_text=yes
+s4-labour-rca-lpi: rank_field=yes rank_text=yes
+
+== all charts: labels and units ==
+gravity-coefficients [table] x='None' y='None' units='elasticities for log variables, log points for dummies' note=1429 take=580 src=12
+gravity-distance-elasticity-by-year [line] x='Year' y='Coefficient on log distance (elasticity, unitless)' units='elasticity' note=728 take=469 src=12
+gravity-distance-scatter [scatter] x='Great-circle distance from Dakar to partner capital, km (log scale)' y='Senegal's exports to partner, US$ million (log scale), 2024' units='US$ million, current prices, and km' note=456 take=316 src=3
+gravity-partner-residuals [bar] x='Partner (ISO3 code), ranked by the size-and-distance ratio' y='Observed / predicted exports (ratio, log scale)' units='ratio' note=475 take=567 src=12
+gravity-peer-distance-elasticity [bar] x='Exporter' y='Distance elasticity of exports (coefficient on log distance, unitless)' units='elasticity' note=1169 take=318 src=3
+gravity-predicted-vs-observed [scatter] x='Predicted exports from the gravity model, US$ million (log scale)' y='Observed exports to partner, US$ million (log scale), 2024' units='US$ million, current prices' note=449 take=525 src=12
+s1-enrollment [bar] x='Level of education (year compared)' y='Gross enrollment ratio, %' units='percent of the official age group' note=546 take=225 src=3
+s1-facts-table [table] x='None' y='None' units='as stated in each row' note=1008 take=267 src=13
+s1-growth-decomposition [line] x='Year' y='Index, 1960 = 100' units='index, 1960 = 100' note=350 take=177 src=3
+s1-hdi-trend [line] x='Year' y='HDI, 0 to 1 (higher is better)' units='index, 0 to 1' note=529 take=152 src=2
+s1-human-development-table [table] x='None' y='None' units='units as named in each row' note=917 take=263 src=7
+s1-income-peers [line] x='Year' y='Real GDP per person, constant 2015 US$' units='constant 2015 US dollars per person' note=599 take=260 src=2
+s1-income-timeline [line] x='Year' y='Real GDP per person, constant 2015 US$' units='constant 2015 US dollars per person' note=667 take=215 src=24
+s1-life-expectancy [line] x='Year' y='Life expectancy at birth, years' units='years' note=355 take=188 src=2
+s1-literacy [scatter] x='Year' y='Adult literacy rate, % of people 15 and older' units='percent of people aged 15 and older' note=594 take=189 src=2
+s1-phases-table [table] x='None' y='None' units='percent a year, constant 2015 US dollars and percent' note=536 take=245 src=2
+s1-timeline-events [table] x='None' y='None' units='constant 2015 US dollars per person and percent' note=569 take=231 src=24
+s2-bready-pillars [bar] x='B-READY pillar' y='Pillar score, 0 to 100 (100 = best)' units='B-READY score, 0 to 100' note=609 take=319 src=4
+s2-bready-topics [table] x='None' y='None' units='B-READY score 0 to 100 (100 = best), ranks with 1 = best' note=472 take=197 src=17
+s2-cpi-ranks [table] x='None' y='None' units='CPI score 0 to 100, ranks with 1 = least corrupt' note=357 take=166 src=2
+s2-cpi-trend [line] x='Year' y='CPI score, 0 (highly corrupt) to 100 (very clean)' units='CPI score, 0 to 100' note=578 take=164 src=3
+s2-doing-business [table] x='None' y='None' units='score 0 to 100 (100 = best), ranks with 1 = most business-friendly rules' note=751 take=239 src=6
+s2-gdp-levels [line] x='Year' y='GDP, billions (current US$ or current international $)' units='billions of current US dollars (market exchange rates) or current international dollars (PPP)' note=687 take=262 src=3
+s2-gdp-peers [line] x='Year' y='GDP, billions of current US$' units='billions of current US dollars' note=353 take=224 src=2
+s2-gdp-per-capita-ppp [line] x='Year' y='GDP per capita, PPP, current international $' units='current international dollars per person (PPP)' note=502 take=259 src=2
+s2-gdp-per-capita-usd [line] x='Year' y='GDP per capita, current US$' units='current US dollars per person' note=384 take=285 src=2
+s2-gini [line] x='Survey year' y='Gini index, 0 (equal) to 100 (unequal)' units='Gini index (0 = perfect equality, 100 = perfect inequality)' note=919 take=186 src=4
+s2-index-ranks [table] x='None' y='None' units='each index on its own scale, ranks with 1 = best' note=863 take=324 src=13
+s2-lpi-components [bar] x='LPI component' y='LPI score, 1 (low) to 5 (high)' units='LPI score, 1 to 5' note=985 take=251 src=10
+s2-lpi-ranks [table] x='None' y='None' units='LPI score 1 to 5, ranks with 1 = best logistics' note=542 take=298 src=9
+s2-lpi-trend [line] x='LPI edition (year)' y='LPI overall score, 1 (low) to 5 (high)' units='LPI score, 1 to 5' note=784 take=187 src=2
+s2-macro-ranks [table] x='None' y='None' units='as stated in each row, ranks with 1 = best as stated' note=324 take=230 src=8
+s2-poverty-215 [line] x='Survey year' y='Population below $2.15 a day (2017 PPP), %' units='percent of population' note=958 take=386 src=4
+s2-poverty-300 [line] x='Survey year' y='Population below $3.00 a day (2021 PPP), %' units='percent of population' note=874 take=348 src=5
+s2-real-growth [line] x='Year' y='Real GDP growth, % per year' units='percent change in GDP at constant prices' note=292 take=260 src=4
+s2-wgi-radar [radar] x='None' y='None' units='governance score, 0 (worst) to 100 (best)' note=539 take=305 src=5
+s2-wgi-ranks [table] x='None' y='None' units='estimate (about -2.5 to 2.5), score (0 to 100), ranks with 1 = best governance' note=441 take=153 src=2
+s2-wgi-rule-of-law [line] x='Year' y='Rule of Law score, 0 (worst) to 100 (best)' units='governance score, 0 to 100' note=443 take=187 src=3
+s3-baci-vs-wdi [line] x='Year' y='Billion current US dollars' units='billion current USD' note=788 take=310 src=6
+s3-commodity-shift [line] x='Year' y='Manufactures share of goods exports, %' units='percent of goods exports' note=1168 take=331 src=3
+s3-composition-shift-table [table] x='None' y='None' units='percent of goods exports or imports, and percentage-point change' note=721 take=208 src=3
+s3-concentration-table [table] x='None' y='None' units='HHI (0 to 1), percent shares, counts and ranks' note=1039 take=411 src=2
+s3-current-account [line] x='Year' y='Current account balance, % of GDP' units='percent of GDP' note=415 take=316 src=3
+s3-export-destinations-blocs [stacked_bar] x='Year' y='Share of Senegal's goods exports, %' units='percent of goods exports' note=464 take=196 src=2
+s3-export-partners [bar] x='Partner (ranked by BACI exports in the latest year)' y='Share of Senegal's goods exports, %' units='percent of goods exports' note=676 take=143 src=2
+s3-export-structure [stacked_bar] x='Year' y='Share of goods exports, %' units='percent of goods exports' note=585 take=231 src=3
+s3-exports-imports-gdp [line] x='Year' y='% of GDP' units='percent of GDP' note=217 take=121 src=2
+s3-fuel-export-share [line] x='Year' y='Share of total goods exports, %' units='percent of goods exports' note=390 take=232 src=3
+s3-fuel-exports-comtrade [stacked_bar] x='Year' y='Billion current US dollars, FOB' units='billion current USD' note=584 take=271 src=5
+s3-goods-balance-peers [line] x='Year' y='Net trade in goods, % of GDP (negative = deficit)' units='percent of GDP' note=238 take=270 src=2
+s3-goods-balance [line] x='Year' y='Billion current US dollars' units='billion current USD' note=450 take=242 src=3
+s3-import-partners [bar] x='Partner (ranked by BACI imports in the latest year)' y='Share of Senegal's goods imports, %' units='percent of goods imports' note=746 take=352 src=2
+s3-import-structure [stacked_bar] x='Year' y='Share of goods imports, %' units='percent of goods imports' note=774 take=251 src=3
+s3-openness-rank [table] x='None' y='None' units='percent of GDP and rank' note=285 take=206 src=2
+s3-openness [line] x='Year' y='(Exports + imports of goods and services) / GDP, %' units='percent of GDP' note=610 take=263 src=2
+s3-partner-hhi-exports [line] x='Year' y='Herfindahl-Hirschman index of export destinations (0 = fully spread, 1 = one partner)' units='index, 0 to 1' note=1202 take=266 src=2
+s3-partner-hhi-imports [line] x='Year' y='Herfindahl-Hirschman index of import sources (0 = fully spread, 1 = one partner)' units='index, 0 to 1' note=1110 take=243 src=2
+s3-partner-shares [line] x='Year' y='Share of Senegal's goods exports, %' units='percent of goods exports' note=458 take=256 src=1
+s3-services-balance-peers [line] x='Year' y='Services exports minus imports, % of GDP (negative = deficit)' units='percent of GDP' note=294 take=153 src=3
+s3-services-balance [line] x='Year' y='Billion current US dollars' units='billion current USD' note=329 take=238 src=2
+s3-services-share [line] x='Year' y='Services exports / (goods + services exports), %' units='percent of total exports' note=195 take=182 src=2
+s3-structure-2025-comtrade [bar] x='Broad product group' y='Share of goods exports, %' units='percent of goods exports' note=419 take=268 src=4
+s3-top-exports [table] x='None' y='None' units='million current USD and percent of goods exports' note=1255 take=403 src=3
+s3-top-imports [table] x='None' y='None' units='million current USD and percent of goods imports' note=1218 take=367 src=3
+s4-abundance-ratios [bar] x='Factor' y='(Country share of world factor) / (country share of world GDP), ratio' units='ratio (1 = same share of the factor as of world GDP)' note=476 take=316 src=2
+s4-capital-per-worker-trend [line] x='Year' y='Capital stock per person engaged, index (2003 = 100)' units='index, 2003 = 100' note=386 take=230 src=1
+s4-capital-per-worker [bar] x='Measure (one bar per economy, pick others with the switcher)' y='Capital stock per person engaged, 2021 US$ at current PPPs' units='2021 US$ per worker (PPP)' note=529 take=245 src=2
+s4-chapter-detail [table] x='None' y='None' units='RCA index and % shares' note=1296 take=583 src=3
+s4-endowments-table [table] x='None' y='None' units='mixed, stated in each row (ranks: 1 = highest value)' note=893 take=304 src=5
+s4-fuel-share [line] x='Year' y='HS 27 exports / total goods exports, %' units='percent of goods exports' note=917 take=154 src=2
+s4-labour-rca-lpi [bar] x='HS 2002 chapter (labour-intensive goods)' y='Balassa RCA index, log scale (1 = same share as the world)' units='RCA index' note=1478 take=471 src=6
+s4-rca-broad-groups [bar] x='Broad product group (HS 2002 chapters grouped by sector, listed in the note)' y='Balassa RCA index (1 = same share as the world)' units='RCA index' note=714 take=175 src=4
+s4-rca-fuels-effect [bar] x='HS 2002 chapter (Senegal's ten largest non-fuel export chapters)' y='Balassa RCA index (1 = same share as the world)' units='RCA index' note=778 take=213 src=2
+s4-rca-heatmap [heatmap] x='Country' y='HS 2002 chapter (colour capped at RCA 5, numbers not capped)' units='RCA index (1 = same export share as the world)' note=1399 take=592 src=2
+s4-rca-senegal-trend [line] x='Year' y='Balassa RCA index (1 = same share as the world)' units='RCA index' note=491 take=196 src=4
+s4-rca-shift-hs4 [table] x='None' y='None' units='RCA index and % of Senegal's goods exports' note=1398 take=386 src=3
+s4-rca-shift-table [table] x='None' y='None' units='RCA index and % of Senegal's goods exports' note=1176 take=278 src=2
+s4-resource-rents [line] x='Year' y='Total natural resource rents, % of GDP' units='percent of GDP' note=445 take=270 src=3
+s4-top5-peers [table] x='None' y='None' units='RCA index and % of each country's goods exports' note=894 take=293 src=2
+s4-top5-rca-hs4 [table] x='None' y='None' units='RCA index, % of exports, and rank (1 = highest RCA)' note=1474 take=466 src=3
+s4-top5-rca [table] x='None' y='None' units='RCA index, % of exports, and rank (1 = highest RCA)' note=1359 take=456 src=3
+s5-eora-gap-check [table] x='None' y='None' units='USD million (current) and percent' note=687 take=373 src=3
+s5-eora-peers-split [bar] x='Measure' y='Percent of gross exports' units='percent of gross exports' note=672 take=572 src=2
+s5-eora-peers [line] x='Year' y='GVC participation (backward + forward), % of gross exports' units='percent of gross exports' note=761 take=567 src=3
+s5-export-coverage [line] x='Year' y='Source gross exports / WDI exports of goods and services, %' units='percent of WDI exports' note=622 take=305 src=3
+s5-foreign-content-share [line] x='Year' y='Foreign value added, % of gross exports' units='percent of gross exports' note=692 take=312 src=3
+s5-forward-foreign-industries [table] x='None' y='None' units='percent of Senegal's gross exports and USD million (current)' note=519 take=290 src=2
+s5-forwardness-country [line] x='Year' y='Forwardness index, -1 (downstream) to 1 (upstream)' units='index from -1 to 1' note=1126 take=518 src=2
+s5-forwardness-sectors [bar] x='Exporting sector (sectors with at least 1.0% of Senegal's exports)' y='Forwardness index, -1 (downstream) to 1 (upstream)' units='index from -1 to 1' note=950 take=517 src=2
+s5-participation-sen-civ [line] x='Year' y='Percent of gross exports' units='percent of gross exports' note=787 take=315 src=3
+s5-rank-table [table] x='None' y='None' units='percent of gross exports and rank' note=574 take=414 src=3
+s5-sectors-foreign-content [bar] x='Exporting industry (TiVA)' y='Percent' units='percent (of Senegal's exports, and of the industry's own exports)' note=412 take=256 src=2
+s5-sectors-table [table] x='None' y='None' units='percent of gross exports and USD million (current)' note=808 take=410 src=3
+s5-sources-disagree [table] x='None' y='None' units='percent of gross exports, index from -1 to 1' note=1120 take=453 src=4
+s5-ssa-participation [bar] x='Measure' y='Percent of gross exports' units='percent of gross exports' note=799 take=291 src=3
+s5-value-added-vs-gross [stacked_bar] x='Year' y='USD million, current prices' units='USD million (current)' note=624 take=319 src=2
+s5-wb-sectors-table [table] x='None' y='None' units='USD million (current), percent of sector exports, index from -1 to 1' note=1109 take=586 src=2
+s6-debt-share-stock [line] x='Year (end of year)' y='Intercompany debt, % of inward FDI position' units='percent of the inward direct investment position' note=604 take=354 src=3
+s6-fdi-motives [table] x='None' y='None' units='percent of 2024 FDI debt inflows' note=606 take=375 src=9
+s6-flows-by-sector [bar] x='Sector (BCEAO's names)' y='Share of 2024 FDI debt inflows, %' units='percent of FDI debt inflows in 2024' note=1472 take=305 src=2
+s6-greenfield-ma-peers [table] x='None' y='None' units='number of projects or deals, million current US dollars, percent of GDP' note=676 take=262 src=7
+s6-greenfield-ma [bar] x='Year' y='Value, million current US dollars' units='million current US dollars' note=613 take=242 src=4
+s6-inflows-by-instrument [stacked_bar] x='Year' y='FDI inflows, million current US dollars' units='million current US dollars' note=1112 take=354 src=8
+s6-inflows-gdp [line] x='Year' y='FDI inflows, % of GDP' units='percent of GDP' note=1455 take=283 src=6
+s6-inflows-usd [bar] x='Year' y='FDI inflows, million current US dollars' units='million current US dollars' note=582 take=227 src=2
+s6-inward-stock-gdp [line] x='Year (end of year)' y='Inward FDI stock, % of GDP' units='percent of GDP' note=1032 take=211 src=5
+s6-outflows-gdp [line] x='Year' y='FDI outflows, % of GDP' units='percent of GDP' note=787 take=257 src=4
+s6-outward-destinations [bar] x='Destination economy (immediate)' y='Outward FDI position, million current US dollars' units='million current US dollars' note=1221 take=357 src=5
+s6-outward-stock-gdp [line] x='Year (end of year)' y='Outward FDI stock, % of GDP' units='percent of GDP' note=695 take=225 src=5
+s6-rank-exclusions [table] x='None' y='None' units='list of economies' note=588 take=360 src=4
+s6-rank-table [table] x='None' y='None' units='rank of N (1 = highest), value in percent of GDP' note=673 take=293 src=5
+s6-stock-by-source [bar] x='Investor economy (immediate investor)' y='Inward FDI position, million current US dollars' units='million current US dollars' note=1035 take=365 src=3
+s6-stock-source-mirror [table] x='None' y='None' units='million current US dollars' note=522 take=376 src=3
+s6-stock-source-trend [line] x='Year (end of year)' y='Inward FDI position, million current US dollars' units='million current US dollars' note=429 take=389 src=1
+s6-waemu-stock-by-sector [stacked_bar] x='End of year' y='Share of WAEMU's inward FDI stock, %' units='percent of the WAEMU inward FDI stock' note=895 take=335 src=4
+s7-agreements [table] x='None' y='None' units='dates, counts and DESTA flags' note=1468 take=509 src=14
+s7-bits-fdi-sources [table] x='None' y='None' units='US$ million, percent and treaty status' note=513 take=213 src=2
+s7-bits-table [table] x='None' y='None' units='dates and years' note=507 take=260 src=2
+s7-bits-timeline [line] x='Year' y='Number of BITs (cumulative)' units='count of treaties' note=344 take=162 src=1
+s7-bloc-members [table] x='None' y='None' units='membership status and percent' note=544 take=331 src=5
+s7-bound-applied [table] x='None' y='None' units='percent (shares of HS six-digit subheadings, or duty rates)' note=753 take=232 src=7
+s7-cet-bands [bar] x='Common external tariff band (duty rate and the goods it covers)' y='Share, % of subheadings or of import value' units='percent' note=720 take=259 src=3
+s7-integration-stages [table] x='None' y='None' units='stage reached (yes, partly, no)' note=1385 take=552 src=10
+s7-investment-provisions [table] x='None' y='None' units='dates and status' note=774 take=390 src=2
+s7-market-access [table] x='None' y='None' units='US$ million and percent' note=1497 take=399 src=5
+s7-ntm-chapters [bar] x='Type of measure (UNCTAD chapter)' y='Number of NTM records (one per product and measure)' units='count of records' note=769 take=302 src=1
+s7-ntm-coverage [bar] x='Trade flow and measure' y='Share covered by at least one NTM, %' units='percent' note=612 take=305 src=3
+s7-ntm-sectors [bar] x='Product sector (WITS grouping)' y='Share of sector imports covered by at least one NTM, %' units='percent' note=454 take=261 src=1
+s7-restrictions [table] x='None' y='None' units='dates and terms' note=510 take=464 src=6
+s7-sez-regime [table] x='None' y='None' units='dates and terms' note=1327 take=485 src=5
+s7-tariff-peers [bar] x='Tariff measure' y='MFN applied tariff, % (average over tariff subheadings)' units='percent' note=919 take=287 src=3
+s7-tariff-ranks [table] x='None' y='None' units='percent and rank (1 = best as stated in each row)' note=657 take=357 src=3
+s9-current-account [line] x='Year' y='Balance, percent of GDP' units='percent of GDP' note=1433 take=523 src=8
+s9-debt [line] x='Year' y='Gross government debt, percent of GDP' units='percent of GDP' note=1444 take=498 src=4
+s9-export-mix [stacked_bar] x='Year (2025 = Senegal's own report, not yet in BACI)' y='Goods exports, billion current US dollars' units='billion current US dollars' note=1252 take=359 src=5
+s9-fiscal-balance [line] x='Year' y='Percent of GDP' units='percent of GDP' note=1348 take=493 src=6
+s9-ghana-before-after [table] x='None' y='None' units='mixed, stated in each row' note=1413 take=520 src=16
+s9-ghana-oil-exports [line] x='Years from the first full year of oil (0 = 2011 for Ghana, 2025 for Senegal)' y='Mineral fuels (HS chapter 27), percent of goods exports' units='percent of goods exports' note=1458 take=566 src=6
+s9-ghana-real-rate [line] x='Years from the first full year of oil (0 = 2011 for Ghana, 2025 for Senegal)' y='Index, first full year of oil = 100 (up = more expensive abroad)' units='index, first full year of oil = 100' note=1184 take=591 src=5
+s9-growth-split [line] x='Year' y='Real GDP growth, percent a year' units='percent a year' note=1429 take=410 src=6
+s9-inflation-gap [bar] x='Year' y='Inflation gap with the euro area, percentage points' units='percentage points' note=864 take=293 src=3
+s9-monthly-ramp [stacked_bar] x='Month' y='Exports, billion CFA francs' units='billion CFA francs' note=1360 take=256 src=4
+s9-monthly-tonnes [line] x='Month' y='Thousand tonnes' units='thousand tonnes' note=915 take=236 src=3
+s9-oil-destinations [bar] x='Destination' y='Exports, million current US dollars' units='million current US dollars' note=1168 take=553 src=3
+s9-rer-under-peg [line] x='Year' y='Index, 2010 = 100 (up = Senegal more expensive)' units='index, 2010 = 100' note=1410 take=338 src=5
+s9-sector-shares [line] x='Year' y='Value added, percent of GDP' units='percent of GDP' note=778 take=291 src=3
+s9-timeline [table] x='None' y='None' units='dates' note=691 take=333 src=11
+s9-waemu-inflation [bar] x='Period' y='Consumer price inflation, percent' units='percent' note=832 take=306 src=1
+s9-what-to-watch [table] x='None' y='None' units='mixed, stated in each row' note=760 take=432 src=13

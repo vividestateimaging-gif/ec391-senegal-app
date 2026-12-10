@@ -1,0 +1,881 @@
+[
+ {
+  "where": "s4 PWT / 173 World Bank economies with 2023 emp, cn, cgdpo; 45 SSA",
+  "shown": "173, 45",
+  "derived": "173, 45",
+  "raw": "pwt/pwt110.xlsx",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker / SEN 39,760; SSA median 35,283; world median 199,425; 0.20x and 1.13x; 145 of 173, 21 of 45",
+  "shown": "39760, 35283, 199425, 0.20, 1.13, 145/173, 21/45",
+  "derived": "39760, 35283, 199425, 0.199, 1.127, {'global': 145, 'global_n': 173, 'regional': 21, 'regional_n': 45}",
+  "raw": "pwt/pwt110.xlsx (cn/emp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker / all bars",
+  "shown": "17 bars",
+  "derived": "all equal",
+  "raw": "pwt",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker-trend / Senegal",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "pwt (rnna/emp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker-trend / C\u00f4te d'Ivoire",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "pwt (rnna/emp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker-trend / Ghana",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "pwt (rnna/emp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker-trend / Mali",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "pwt (rnna/emp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker-trend / Benin",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "pwt (rnna/emp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker-trend / Burkina Faso",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "pwt (rnna/emp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker-trend / Guinea-Bissau",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "pwt (rnna/emp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker-trend / Niger",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "pwt (rnna/emp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker-trend / Togo",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "pwt (rnna/emp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker-trend / Cabo Verde",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "pwt (rnna/emp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker-trend / The Gambia",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "pwt (rnna/emp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker-trend / Guinea",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "pwt (rnna/emp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker-trend / Liberia",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "pwt (rnna/emp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker-trend / Nigeria",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "pwt (rnna/emp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker-trend / Sierra Leone",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "pwt (rnna/emp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-capital-per-worker-trend takeaway / SEN +69, CIV +101, GHA +42, MLI +166",
+  "shown": "69, 101, 42, 166",
+  "derived": {
+   "SEN": 69.07,
+   "CIV": 101.34,
+   "GHA": 42.44,
+   "MLI": 165.56
+  },
+  "raw": "pwt",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-abundance-ratios / all bars (16 series x 3 factors)",
+  "shown": "48 bars",
+  "derived": "all equal",
+  "raw": "pwt (emp, cn, hc, cgdpo; world = 173, 143 for hc)",
+  "status": "match",
+  "note": "N for hc = 143"
+ },
+ {
+  "where": "s4-abundance-ratios takeaway / labour 4.5, capital 0.84, human 2.9",
+  "shown": "4.5, 0.84, 2.9",
+  "derived": "4.517, 0.842, 2.889",
+  "raw": "pwt",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-endowments-table / hc 2023 SEN 1.72, CIV 1.74, GHA 2.66, MLI 1.48; medians SSA 1.91, world 2.86; 134 of 144, 27 of 37",
+  "shown": "as shown",
+  "derived": "1.72, 1.74, 2.66, 1.48, 1.91, 2.86, {'global': 134, 'global_n': 144, 'regional': 27, 'regional_n': 37}",
+  "raw": "pwt",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-labour-rca-lpi note / labour ratios SEN 4.5, CIV 2.8, GHA 2.7, MLI 5.4, BGD 2.5, VNM 1.9",
+  "shown": "4.5, 2.8, 2.7, 5.4, 2.5, 1.9",
+  "derived": {
+   "SEN": 4.52,
+   "CIV": 2.84,
+   "GHA": 2.73,
+   "MLI": 5.38,
+   "BGD": 2.46,
+   "VNM": 1.9
+  },
+  "raw": "pwt",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-endowments-table / capital per worker row",
+  "shown": [
+   39760.0,
+   40246.0,
+   46135.0,
+   13542.0,
+   "35,283 (median)",
+   "199,425 (median)",
+   "145 of 173",
+   "21 of 45"
+  ],
+  "derived": [
+   39760,
+   40246,
+   46135,
+   13542,
+   35283,
+   199425,
+   "145 of 173",
+   "21 of 45"
+  ],
+  "raw": "pwt",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-endowments-table / three abundance rows (4 countries + SSA as one economy)",
+  "shown": "12 values + 3 SSA",
+  "derived": "SSA 4.01, 0.95, 2.95",
+  "raw": "pwt",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / Senegal",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / C\u00f4te d'Ivoire",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / Ghana",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / Mali",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / Benin",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / Burkina Faso",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / Guinea-Bissau",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / Niger",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / Togo",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / Cabo Verde",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / The Gambia",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / Guinea",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / Liberia",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / Nigeria",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / Sierra Leone",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / Sub-Saharan Africa",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / World",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-resource-rents / 2021: SEN 4.4, WLD 3.1, SSF 10.0, GHA 13.3, MLI 18.4, CIV 4.7; 73 of 197, 33 of 46; mineral 2.9, forest 1.5, gas 0.0026, oil 0.0; series stops 2021",
+  "shown": "4.4, 3.1, 10.0, 13.3, 18.4, 4.7, 73/197, 33/46, 2.9, 1.5, 0.0026, 0.0",
+  "derived": "4.40, 3.06, 10.04, 13.35, 18.42, 4.74, {'global': 73, 'global_n': 197, 'regional': 33, 'regional_n': 46}, {'NY.GDP.MINR.RT.ZS': 2.89566328207721, 'NY.GDP.FRST.RT.ZS': 1.50333498944711, 'NY.GDP.NGAS.RT.ZS': 0.002598848530208, 'NY.GDP.PETR.RT.ZS': 0.0}, last year 2021",
+  "raw": "wdi/NY.GDP.TOTL.RT.ZS + components",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-broad-groups / all bars 2023 (SSA = 48 BACI SSA exporters combined)",
+  "shown": "16 series",
+  "derived": "all equal (SSA exporters in BACI: 48)",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-broad-groups note / apparel and footwear HS 61, 62, 64 RCA 0.06, 0.06, 0.19 (2023), together 0.3% of exports",
+  "shown": "0.06, 0.06, 0.19, 0.3%",
+  "derived": "0.058, 0.059, 0.193, 0.25%",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-senegal-trend / Agriculture and food",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-senegal-trend / Fish",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-senegal-trend / Fuels and mining",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-senegal-trend / Chemicals",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-senegal-trend / Manufacturing",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-senegal-trend takeaway / 2013->2023 rose: F&M, Chemicals; fell: Agri, Fish, Manufacturing",
+  "shown": "rose F&M, Chem; fell Agri, Fish, Manuf",
+  "derived": "rose ['Chemicals', 'Fuels and mining']; fell ['Agriculture and food', 'Fish', 'Manufacturing']",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-heatmap / cell values (2023 z and frames)",
+  "shown": "504 cells",
+  "derived": "all equal to 3 significant figures",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-heatmap note / 16 cells of 5 or more in 2023; CIV cocoa 109.27",
+  "shown": "16, 109.27",
+  "derived": "16, 109.27",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-heatmap note / chapters shown = RCA>=1 and >=1% for any of the four in 2023, plus SEN's top 10 in 2023 and 2024",
+  "shown": [
+   "01",
+   "03",
+   "07",
+   "08",
+   "12",
+   "15",
+   "16",
+   "18",
+   "21",
+   "25",
+   "26",
+   "27",
+   "28",
+   "33",
+   "40",
+   "52",
+   "67",
+   "71",
+   "72",
+   "74",
+   "89"
+  ],
+  "derived": "same set",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-heatmap takeaway / RCA and shares (2023), none with RCA>1 in HS 84, 85, 87",
+  "shown": {
+   "SEN 27": [
+    1.3,
+    19
+   ],
+   "SEN 71": [
+    4.3,
+    18
+   ],
+   "SEN 03": [
+    14.9,
+    9
+   ],
+   "SEN 28": [
+    9.8,
+    8
+   ],
+   "CIV 18": [
+    109,
+    29
+   ],
+   "GHA 18": [
+    28,
+    8
+   ],
+   "MLI 71": [
+    21,
+    87
+   ]
+  },
+  "derived": {
+   "SEN 27": [
+    1.3,
+    18.71
+   ],
+   "SEN 71": [
+    4.31,
+    17.92
+   ],
+   "SEN 03": [
+    14.92,
+    8.59
+   ],
+   "SEN 28": [
+    9.81,
+    8.42
+   ],
+   "CIV 18": [
+    109.27,
+    29.44
+   ],
+   "GHA 18": [
+    28.31,
+    7.63
+   ],
+   "MLI 71": [
+    20.88,
+    86.87
+   ],
+   "84/85/87": {
+    "SEN": [
+     0.091,
+     0.054,
+     0.042
+    ],
+    "CIV": [
+     0.05,
+     0.012,
+     0.028
+    ],
+    "GHA": [
+     0.024,
+     0.007,
+     0.021
+    ],
+    "MLI": [
+     0.06,
+     0.03,
+     0.056
+    ]
+   }
+  },
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-shift-table / 27 rows (RCA 2013, 2023, 2024, share, direction)",
+  "shown": "27 rows",
+  "derived": "all equal",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-shift-table takeaway+note / 30 chapters >1 (2013), 27 (2023) covering 91%; listing rule leaves 7 niche chapters out",
+  "shown": "30, 27, 91%, 7 left out",
+  "derived": "30, 27, 91.3%, 7 left out; listed set equal: True",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-top5-rca / 5 rows (chapter, RCA 2024/2023/2014, share, world and SSA ranks among 208 WB exporters)",
+  "shown": "5 rows",
+  "derived": "all equal (N exporters 208)",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-top5-rca note / together 25% of 2024 exports",
+  "shown": "25%",
+  "derived": "25.10",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-top5-peers / 20 rows (top 5 chapters by RCA 2023, RCA, share)",
+  "shown": "20 rows",
+  "derived": "all equal",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share / Senegal",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share / C\u00f4te d'Ivoire",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share / Ghana",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share / Mali",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share / Benin",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share / Burkina Faso",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share / Guinea-Bissau",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share / Niger",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share / Togo",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share / Cabo Verde",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share / The Gambia",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share / Guinea",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share / Liberia",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share / Nigeria",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share / Sierra Leone",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share / Sub-Saharan Africa (48 BACI exporters combined)",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share / World (all BACI exporters combined)",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-fuel-share takeaway+note / SEN 19 (2023) to 31 (2024), world 13 (2024); crude 919 m (2024) from 18 m (2023)",
+  "shown": "19, 31, 13, 919, 18",
+  "derived": "18.71, 31.04, 13.13, 918.6, 17.5",
+  "raw": "BACI clean (trade_world_hs2.parquet) + trade_sen_hs6",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-endowments-table / fuel share 2024 SEN 31.0, CIV 12.3, GHA 26.5, MLI 10.1; medians SSA 4.2, world 5.1; 40 of 208, 10 of 48",
+  "shown": [
+   31.0,
+   12.3,
+   26.5,
+   10.1,
+   "4.2 (median)",
+   "5.1 (median)",
+   "40 of 208",
+   "10 of 48"
+  ],
+  "derived": [
+   31.0,
+   12.3,
+   26.5,
+   10.1,
+   4.18,
+   5.13,
+   "40 of 208",
+   "10 of 48"
+  ],
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-fuels-effect / 10 chapters x 2 bars (top 10 non-fuel chapters 2024)",
+  "shown": "20 bars",
+  "derived": "all equal, same top-10 order",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-rca-fuels-effect / factors 0.79 (2024), 0.95 (2023); about 21% vs 5%; 16% drop; world fuel 13.1%; non-fuel 4,866 m (2023), 4,709 m (2024)",
+  "shown": "0.79, 0.95, 21, 5, 16, 13.1, 4866, 4709",
+  "derived": "0.7938, 0.9492, 20.62, 5.08, 15.54 pts or 16.37% relative, 13.13, 4866, 4709",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-labour-rca-lpi / 24 bars (6 countries x 3 chapters + combined)",
+  "shown": "24 bars",
+  "derived": "all equal to 3 significant figures",
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-labour-rca-lpi note / combined RCA ranks 2023 among 208: SEN 121 (16 of 48), CIV 114, GHA 131, MLI 182, BGD 1, VNM 15",
+  "shown": "121/208 (16/48), 114, 131, 182, 1, 15",
+  "derived": {
+   "SEN": [
+    121,
+    208,
+    16
+   ],
+   "CIV": [
+    114,
+    208,
+    13
+   ],
+   "GHA": [
+    131,
+    208,
+    19
+   ],
+   "MLI": [
+    182,
+    208,
+    35
+   ],
+   "BGD": [
+    1,
+    208,
+    null
+   ],
+   "VNM": [
+    15,
+    208,
+    null
+   ]
+  },
+  "raw": "BACI clean (trade_world_hs2.parquet)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-labour-rca-lpi / LPI 2018 ranks of 160: SEN 141, CIV 50, GHA 106, MLI 96, BGD 100, VNM 39; 2023 of 139: GHA 97, MLI 88, BGD 88, VNM 43",
+  "shown": "141, 50, 106, 96, 100, 39; 97, 88, 88, 43",
+  "derived": "{'SEN': 141, 'CIV': 50, 'GHA': 106, 'MLI': 96, 'BGD': 100, 'VNM': 39}; {'GHA': (97, 139), 'MLI': (88, 139), 'BGD': (88, 139), 'VNM': (43, 139)}",
+  "raw": "lpi/LP.LPI.OVRL.XQ_source66.json",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4-endowments-table / literacy row (latest from 2016 on, 119 economies)",
+  "shown": [
+   "50 (2023)",
+   "50 (2021)",
+   "76 (2021)",
+   "36 (2024)",
+   "69 (2024, WDI aggregate)",
+   "88 (2024, WDI aggregate)",
+   "110 of 119",
+   "31 of 39"
+  ],
+  "derived": [
+   "50 (2023)",
+   "50 (2021)",
+   "76 (2021)",
+   "36 (2024)",
+   "69 (2024, WDI aggregate)",
+   "88 (2024, WDI aggregate)",
+   "110 of 119",
+   "31 of 39"
+  ],
+  "raw": "wdi/SE.ADT.LITR.ZS",
+  "status": "match",
+  "note": ""
+ }
+]

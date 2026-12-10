@@ -1,0 +1,126 @@
+[
+ {
+  "where": "s6.md L15, takeaways 6.1 / peers' 2015-2024 average inflows: CIV 1.7%, GHA 4.0%, MLI 2.8% of GDP",
+  "shown": "1.7, 4.0, 2.8",
+  "derived": {
+   "CIV": 1.667,
+   "GHA": 3.973,
+   "MLI": 2.762
+  },
+  "raw": "unctadstat + wdi GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6.md L33, takeaways 6.2 / UNCTAD-named hubs (NLD, LUX, HKG, SGP, MUS) hold 15.6% of the stock in Senegal's 2022 report",
+  "shown": "15.6",
+  "derived": "15.57 ({'NLD': np.float64(1171.0), 'LUX': np.float64(69.7), 'HKG': np.float64(7.6), 'SGP': np.float64(91.1), 'MUS': np.float64(540.6)})",
+  "raw": "imf DIP official 2022",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6.md L79, takeaways 6.5 / UK and Australia were the investors that grew fastest 2019-2022 (Senegal's own reports)",
+  "shown": "GBR, AUS",
+  "derived": "largest increases: [('AUS', np.float64(2015.4)), ('GBR', np.float64(1635.9)), ('NLD', np.float64(1171.0)), ('MUS', np.float64(540.6))]",
+  "raw": "imf DIP official",
+  "status": "match",
+  "note": "fastest = largest increase in million US$; also the largest growth ratios among big holders"
+ },
+ {
+  "where": "takeaways L34 / UK's own figure confidential 2009-2014, 2016, 2018-2024; zero 2015; published 2017. Australia confidential 2009, 2012-2023; zero 2010-2011; published 2024",
+  "shown": "as stated",
+  "derived": "GBR {2009: 'C', 2010: 'C', 2011: 'C', 2012: 'C', 2013: 'C', 2014: 'C', 2015: 0.0, 2016: 'C', 2017: 112.1454, 2018: 'C', 2019: 'C', 2020: 'C', 2021: 'C', 2022: 'C', 2023: 'C', 2024: 'C'}; AUS {2009: 'C', 2010: 0.0, 2011: 0.0, 2012: 'C', 2013: 'C', 2014: 'C', 2015: 'C', 2016: 'C', 2017: 'C', 2018: 'C', 2019: 'C', 2020: 'C', 2021: 'C', 2022: 'C', 2023: 'C', 2024: 0.6217}",
+  "raw": "imf DIP derived (SCC)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "takeaways L36 / IMF IIP for Senegal ends in 2021, IMF BOP in 2023",
+  "shown": "2021, 2023",
+  "derived": "2021, 2023",
+  "raw": "imf IIP + BOP raw",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6.md L122, takeaways L30 / UNCTAD vs IMF BOP: differ 2003-2011 by up to 123.4m (2005); agree within 0.1% from 2012",
+  "shown": "123.4 (2005), 0.1%",
+  "derived": "vs IMF D_F: max |diff| 123.36 in 2005; max rel 2012-2023 0.0056%",
+  "raw": "unctadstat + imf BOP",
+  "status": "match",
+  "note": "vs WDI the 2005 gap is 123.4 (block s6); vs IMF it is 123.3, inside rounding of the 'up to' wording"
+ },
+ {
+  "where": "takeaways L40 / South Sudan has UNCTAD inflows only from 2012",
+  "shown": "2012",
+  "derived": "first year 2012",
+  "raw": "unctadstat",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6 text + chart notes / BCEAO 2019 report PDF p.38: subsidiaries in gold and oil exploration and production",
+  "shown": "p.38",
+  "derived": "pattern found on PDF pages [38]",
+  "raw": "bceao/bceao_bdp_peg_senegal_2019.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6 text + chart notes / BCEAO 2020 report PDF p.16: oil and gas projects",
+  "shown": "p.16",
+  "derived": "pattern found on PDF pages [16, 22, 23, 24, 25, 38, 39, 44, 49]",
+  "raw": "bceao/bceao_bdp_peg_senegal_2020.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6 text + chart notes / BCEAO 2021 report PDF p.17: mostly oil and gas projects",
+  "shown": "p.17",
+  "derived": "pattern found on PDF pages [16, 17, 21, 23, 36, 37, 42]",
+  "raw": "bceao/bceao_bdp_peg_senegal_2021.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6 text + chart notes / BCEAO 2022 report PDF p.16: hydrocarbon projects",
+  "shown": "p.16",
+  "derived": "pattern found on PDF pages [16, 36, 41, 45]",
+  "raw": "bceao/bceao_bdp_peg_senegal_2022.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6 text + chart notes / BCEAO 2022 report PDF p.41: banks, hotels and mining",
+  "shown": "p.41",
+  "derived": "pattern found on PDF pages [41]",
+  "raw": "bceao/bceao_bdp_peg_senegal_2022.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6 text + chart notes / BCEAO 2024 report PDF p.44: Sangomar debt repayment, Boto, GTA, digital strategy",
+  "shown": "p.44",
+  "derived": "pattern found on PDF pages [11, 17, 21, 23, 24, 25, 26, 30, 33, 39, 44, 49]",
+  "raw": "bceao/bceao_bdp_peg_senegal_2024.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6 text + chart notes / BCEAO 2024 report PDF p.25: Woodside, MODEC and Subsea7",
+  "shown": "p.25",
+  "derived": "pattern found on PDF pages [25]",
+  "raw": "bceao/bceao_bdp_peg_senegal_2024.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6 text / BCEAO links telecoms flows to the national digital strategy (2024 report, PDF p.44)",
+  "shown": "p.44",
+  "derived": "found on p.44: True",
+  "raw": "bceao/bceao_bdp_peg_senegal_2024.pdf",
+  "status": "match",
+  "note": ""
+ }
+]

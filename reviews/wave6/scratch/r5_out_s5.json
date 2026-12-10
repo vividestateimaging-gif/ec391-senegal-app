@@ -1,0 +1,420 @@
+[
+ {
+  "where": "s5 TiVA / 80 economies, 8 Sub-Saharan (AGO, CIV, CMR, COD, NGA, SEN, STP, ZAF)",
+  "shown": "80, 8",
+  "derived": "80, 8 ['AGO', 'CIV', 'CMR', 'COD', 'NGA', 'SEN', 'STP', 'ZAF']",
+  "raw": "oecd_tiva/tiva2025_*_total_allareas.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-foreign-content-share / Senegal: foreign content",
+  "shown": "all 28 points",
+  "derived": "equal after rounding",
+  "raw": "oecd_tiva/tiva2025_mainsh_total_allareas.csv (EXGR_FVA share)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-foreign-content-share / C\u00f4te d'Ivoire: foreign content",
+  "shown": "all 28 points",
+  "derived": "equal after rounding",
+  "raw": "oecd_tiva/tiva2025_mainsh_total_allareas.csv (EXGR_FVA share)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-foreign-content-share / Median of 80 TiVA economies",
+  "shown": "all 28 points",
+  "derived": "equal after rounding",
+  "raw": "oecd_tiva/tiva2025_mainsh_total_allareas.csv (EXGR_FVA share)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-foreign-content-share / Median of 8 Sub-Saharan economies in TiVA",
+  "shown": "all 28 points",
+  "derived": "equal after rounding",
+  "raw": "oecd_tiva/tiva2025_mainsh_total_allareas.csv (EXGR_FVA share)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-participation-sen-civ / Senegal: backward",
+  "shown": "all 28 points",
+  "derived": "equal after rounding",
+  "raw": "oecd_tiva mainsh (EXGR_FVA, FEXGR_DVA)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-participation-sen-civ / Senegal: forward",
+  "shown": "all 28 points",
+  "derived": "equal after rounding",
+  "raw": "oecd_tiva mainsh (EXGR_FVA, FEXGR_DVA)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-participation-sen-civ / C\u00f4te d'Ivoire: backward",
+  "shown": "all 28 points",
+  "derived": "equal after rounding",
+  "raw": "oecd_tiva mainsh (EXGR_FVA, FEXGR_DVA)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-participation-sen-civ / C\u00f4te d'Ivoire: forward",
+  "shown": "all 28 points",
+  "derived": "equal after rounding",
+  "raw": "oecd_tiva mainsh (EXGR_FVA, FEXGR_DVA)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-participation-sen-civ takeaway / 2022: 27.0, 18.5, 45.5 (36.0 in 1995); SEN backward > forward 28 of 28; CIV 14 of 28",
+  "shown": "27.0, 18.5, 45.5, 36.0, 28, 14",
+  "derived": "27.00, 18.53, 45.53, 35.99, 28, 14",
+  "raw": "oecd_tiva",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-rank-table / 3 rows x 8 values (2022)",
+  "shown": "24 values",
+  "derived": "all equal",
+  "raw": "oecd_tiva",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-ssa-participation / 9 series x 3 bars, ordered by participation",
+  "shown": "27 bars",
+  "derived": "all equal; order equal: True",
+  "raw": "oecd_tiva",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-ssa-participation takeaway+note / COD leads 61.3; median of 80 50.1; highest forward NGA 47.8, COD 42.1",
+  "shown": "61.3, 50.1, 47.8, 42.1",
+  "derived": "COD 61.26, 50.14, [(np.float64(47.77), 'NGA'), (np.float64(42.1), 'COD')]",
+  "raw": "oecd_tiva",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-foreign-content-share takeaway / SEN 27.0 vs median 27.4 (80) and 13.4 (8), 42 of 80, 1 of 8; CIV 16.2",
+  "shown": "27.0, 27.4, 13.4, 42/80, 1/8, 16.2",
+  "derived": "27.00, 27.41, 13.36, (42, 80), (1, 8), 16.21",
+  "raw": "oecd_tiva",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-value-added-vs-gross / Domestic value added in exports",
+  "shown": "all 28 points",
+  "derived": "equal after rounding",
+  "raw": "oecd_tiva/tiva2025_mainlv_total_allareas.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-value-added-vs-gross / Foreign value added in exports",
+  "shown": "all 28 points",
+  "derived": "equal after rounding",
+  "raw": "oecd_tiva/tiva2025_mainlv_total_allareas.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-value-added-vs-gross takeaway / 2022 gross 6,593, DVA 4,813 (73.0%), FVA 1,780 (27.0%); 6.4x since 1995; FVA share 23.4 -> 27.0",
+  "shown": "6593, 4813, 73.0, 1780, 27.0, 6.4, 23.4",
+  "derived": "6593, 4813, 73.00, 1780, 27.00, 6.42, 23.41",
+  "raw": "oecd_tiva levels",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5 Eora / raw rows with 2015 data map one-to-one to the clean file's iso3 (value match)",
+  "shown": "all mapped",
+  "derived": "174 rows, unmapped []",
+  "raw": "unctad_eora_gvc raw vs data/clean/gvc_country_year.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-eora-peers / Senegal",
+  "shown": "all 26 points",
+  "derived": "equal after rounding",
+  "raw": "unctad_eora_gvc/Database_GVC_2018update_rev0323.csv (GVC / VA_exp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-eora-peers / C\u00f4te d'Ivoire",
+  "shown": "all 26 points",
+  "derived": "equal after rounding",
+  "raw": "unctad_eora_gvc/Database_GVC_2018update_rev0323.csv (GVC / VA_exp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-eora-peers / Ghana",
+  "shown": "all 26 points",
+  "derived": "equal after rounding",
+  "raw": "unctad_eora_gvc/Database_GVC_2018update_rev0323.csv (GVC / VA_exp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-eora-peers / Mali",
+  "shown": "all 26 points",
+  "derived": "equal after rounding",
+  "raw": "unctad_eora_gvc/Database_GVC_2018update_rev0323.csv (GVC / VA_exp)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-eora-peers / 2015 participation GHA 51.6, SEN 43.8, CIV 42.1, MLI 35.2; GHA forward 43.0; ranks of 174: 109, 122, 76, 155; SSA of 37: 25, 30, 14, 36",
+  "shown": "51.6, 43.8, 42.1, 35.2, 43.0; 109, 122, 76, 155 /174; 25, 30, 14, 36 /37",
+  "derived": "{'GHA': np.float64(51.59), 'SEN': np.float64(43.81), 'CIV': np.float64(42.07), 'MLI': np.float64(35.18)}, GHA fwd 43.01; {'SEN': ((109, 174), (25, 37)), 'CIV': ((122, 174), (30, 37)), 'GHA': ((76, 174), (14, 37)), 'MLI': ((155, 174), (36, 37))}",
+  "raw": "unctad_eora_gvc raw",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-eora-peers-split / 12 bars; backward ranks SEN 133, GHA 155, MLI 137; forward SEN 46, GHA 10, MLI 111 (of 174)",
+  "shown": "bars; 133, 155, 137; 46, 10, 111",
+  "derived": "bars equal; {'SEN': 133, 'GHA': 155, 'MLI': 137}; {'SEN': 46, 'GHA': 10, 'MLI': 111}",
+  "raw": "unctad_eora_gvc raw",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-eora-peers note / Eora's exclusion list (0 placeholders) includes Benin, Burkina Faso, Guinea",
+  "shown": "Benin, Burkina Faso, Guinea",
+  "derived": [
+   "Benin",
+   "Burkina Faso",
+   "Guinea"
+  ],
+  "raw": "unctad_eora_gvc raw",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-export-coverage / Senegal: TiVA",
+  "shown": "all 28 points",
+  "derived": "equal after rounding",
+  "raw": "TiVA EXGR or Eora VA_exp / wdi NE.EXP.GNFS.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-export-coverage / C\u00f4te d'Ivoire: TiVA",
+  "shown": "all 28 points",
+  "derived": "equal after rounding",
+  "raw": "TiVA EXGR or Eora VA_exp / wdi NE.EXP.GNFS.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-export-coverage / Senegal: Eora",
+  "shown": "all 26 points",
+  "derived": "equal after rounding",
+  "raw": "TiVA EXGR or Eora VA_exp / wdi NE.EXP.GNFS.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-export-coverage / C\u00f4te d'Ivoire: Eora",
+  "shown": "all 26 points",
+  "derived": "equal after rounding",
+  "raw": "TiVA EXGR or Eora VA_exp / wdi NE.EXP.GNFS.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-export-coverage / Ghana: Eora",
+  "shown": "all 26 points",
+  "derived": "equal after rounding",
+  "raw": "TiVA EXGR or Eora VA_exp / wdi NE.EXP.GNFS.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-export-coverage / Mali: Eora",
+  "shown": "all 26 points",
+  "derived": "equal after rounding",
+  "raw": "TiVA EXGR or Eora VA_exp / wdi NE.EXP.GNFS.CD",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-export-coverage takeaway+note / TiVA 88.9 (2022), mean 81.7, range 78.2-90.1; Eora 50.4 (2015), mean 57.3, range 43.5-68.4; GHA mean 38.5 (26.8-48.1); MLI mean 19.9 (15.6-27.6)",
+  "shown": "88.9, 81.7, 78.2-90.1; 50.4, 57.3, 43.5-68.4; 38.5, 26.8-48.1; 19.9, 15.6-27.6",
+  "derived": "88.88, 81.75, 78.22-90.13; 50.39, 57.30, 43.53-68.35; 38.48, 26.81-48.10; 19.85, 15.61-27.61",
+  "raw": "oecd_tiva + eora + wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-eora-gap-check / 4 rows (Eora total, WDI, coverage, BACI total, gold, gold share, verdict)",
+  "shown": "28 values",
+  "derived": "all equal",
+  "raw": "eora raw + wdi NE.EXP.GNFS.CD + BACI clean",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-sources-disagree / 6 rows (TiVA and Eora from raw, World Bank rows from data/clean/gvc_wb_country_year.csv)",
+  "shown": "6 rows",
+  "derived": "all equal",
+  "raw": "oecd_tiva + eora raw + WB GVC clean + wdi",
+  "status": "match",
+  "note": "World Bank GVC raw zip (gvc_trade.zip) is not on disk; its manifest row exists"
+ },
+ {
+  "where": "s5-sources-disagree note / WB OECD-table export total = 94.6% of TiVA's (2022), 94.8% (2015); takeaway gap 7.3 points; TiVA covers 80.2% vs Eora 50.4% (2015)",
+  "shown": "94.6, 94.8, 7.3, 80.2, 50.4",
+  "derived": "94.64, 94.76, 7.35, 80.18, 50.39",
+  "raw": "WB GVC clean + oecd_tiva + eora + wdi",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-forwardness-country / Senegal: OECD tables (1995-2022)",
+  "shown": "all 28 points",
+  "derived": "equal after rounding",
+  "raw": "data/clean/gvc_wb_country_year.csv (WB GVC, WITS)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-forwardness-country / Senegal: Eora tables (1990-2015)",
+  "shown": "all 26 points",
+  "derived": "equal after rounding",
+  "raw": "data/clean/gvc_wb_country_year.csv (WB GVC, WITS)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-forwardness-country / C\u00f4te d'Ivoire: OECD tables (1995-2022)",
+  "shown": "all 28 points",
+  "derived": "equal after rounding",
+  "raw": "data/clean/gvc_wb_country_year.csv (WB GVC, WITS)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-forwardness-country / C\u00f4te d'Ivoire: Eora tables (1990-2015)",
+  "shown": "all 26 points",
+  "derived": "equal after rounding",
+  "raw": "data/clean/gvc_wb_country_year.csv (WB GVC, WITS)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-forwardness-country / OECD negative 28/28 (-0.15 in 2022), Eora positive 26/26 (0.46 in 2015), OECD 2015 -0.12; 2022 rank 47 of 80, 8 of 8; CIV 0.22",
+  "shown": "28/28, -0.15, 26/26, 0.46, -0.12, 47/80, 8/8, 0.22",
+  "derived": "28/28, -0.152, 26/26, 0.464, -0.118, (47, 80), (8, 8), 0.219",
+  "raw": "WB GVC clean",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-wb-sectors-table / 19 sector rows (>=1% of exports, by GVC-related trade)",
+  "shown": "19 rows",
+  "derived": "all equal (19 sectors in data)",
+  "raw": "data/clean/gvc_wb_sector.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-wb-sectors-table takeaway / top 3 = 45.8% of GVC-related trade; economy-wide 37.2%",
+  "shown": "45.8, 37.2",
+  "derived": "45.76, 37.19",
+  "raw": "WB GVC clean",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-forwardness-sectors / 19 bars sorted; 10 upstream, 8 downstream, 1 middle; metal ores 0.76, accommodation -0.97, refined -0.73, food -0.56",
+  "shown": "19, 10, 8, 1",
+  "derived": "bars equal: True; 10, 8, 1",
+  "raw": "WB GVC clean",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-sectors-table / 11 rows (shares 2022 and 1995, foreign content, exports, DVA)",
+  "shown": "11 rows",
+  "derived": "all equal",
+  "raw": "oecd_tiva/tiva2025_mainlv_industry_ssa.csv",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-sectors-table / the 10 rows are the top 10 of the 50 base industries by 2022 exports",
+  "shown": [
+   "C10T12",
+   "C20",
+   "G",
+   "C19",
+   "M",
+   "B07",
+   "A01",
+   "C13T15",
+   "C241_2431",
+   "J61"
+  ],
+  "derived": [
+   "C10T12",
+   "C20",
+   "G",
+   "C19",
+   "M",
+   "B07",
+   "A01",
+   "C13T15",
+   "C241_2431",
+   "J61"
+  ],
+  "raw": "oecd_tiva industry (base codes from data/clean/gvc_sector.csv)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-sectors-table note / top 10 industries cover 78.2%; iron and steel TiVA 2.8% (184 m) vs BACI HS 72-73 2.9% (204 m) 2022",
+  "shown": "78.2, 184, 2.9, 204",
+  "derived": "78.25, 184, 2.91, 204",
+  "raw": "oecd_tiva industry + BACI clean",
+  "status": "match",
+  "note": "78.2 is the unrounded sum (the 10 rounded shares shown add to 78.4)"
+ },
+ {
+  "where": "s5-sectors-foreign-content / 20 bars",
+  "shown": "20 bars",
+  "derived": "all equal",
+  "raw": "oecd_tiva industry",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s5-forward-foreign-industries / 9 rows (FEXGR_DVA share by foreign exporting base industry; USD = share x gross exports); rows = top 8 base industries",
+  "shown": "9 rows",
+  "derived": "all equal; top 8 base industries ['C242_2432', 'C10T12', 'C20', 'C19', 'C13T15', 'C26', 'G', 'C241_2431']",
+  "raw": "oecd_tiva/tiva2025_mainsh_industry_ssa.csv (FEXGR_DVA by ACTIVITY)",
+  "status": "match",
+  "note": "row names mapped to TiVA base-industry codes by the checker"
+ },
+ {
+  "where": "s5-forward-foreign-industries takeaway / eight industries carry 50.1% of 18.5%",
+  "shown": "50.1",
+  "derived": "50.08",
+  "raw": "oecd_tiva",
+  "status": "match",
+  "note": ""
+ }
+]

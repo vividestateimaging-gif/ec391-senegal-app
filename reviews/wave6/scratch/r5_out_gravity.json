@@ -1,0 +1,122 @@
+[
+ {
+  "where": "gravity-coefficients note / sample: 201 partners, 4362 partner-years, 907 (21%) zeros, 0.19% of exports dropped",
+  "shown": "201, 4362, 907 (21%), 0.19%",
+  "derived": "201, 4362, 907 (20.8%), 0.19%",
+  "raw": "BACI clean bilateral totals + wdi GDP + WB API coordinates",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-coefficients / log partner GDP (current US$)",
+  "shown": [
+   "0.77 (0.07)***",
+   "0.82 (0.07)***",
+   "0.72 (0.08)***"
+  ],
+  "derived": [
+   "0.77 (0.07)***",
+   "0.82 (0.07)***",
+   "0.72 (0.08)***"
+  ],
+  "raw": "re-estimated (statsmodels OLS clustered by partner, PPML GLM Poisson clustered; France row HC1)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-coefficients / log distance, Dakar to partner capital (km)",
+  "shown": [
+   "-2.37 (0.21)***",
+   "-1.17 (0.34)***",
+   "-0.61 (0.32)*"
+  ],
+  "derived": [
+   "-2.37 (0.21)***",
+   "-1.17 (0.34)***",
+   "-0.61 (0.32)*"
+  ],
+  "raw": "re-estimated (statsmodels OLS clustered by partner, PPML GLM Poisson clustered; France row HC1)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-coefficients / Shares a land border with Senegal (5 partners)",
+  "shown": [
+   "",
+   "2.25 (0.73)***",
+   "2.48 (0.43)***"
+  ],
+  "derived": [
+   "",
+   "2.25 (0.73)***",
+   "2.48 (0.43)***"
+  ],
+  "raw": "re-estimated (statsmodels OLS clustered by partner, PPML GLM Poisson clustered; France row HC1)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-coefficients / France, former colonial power (1 partner)",
+  "shown": [
+   "",
+   "2.30 (0.14)***",
+   "0.41 (0.14)***"
+  ],
+  "derived": [
+   "",
+   "2.30 (0.14)***",
+   "0.41 (0.14)***"
+  ],
+  "raw": "re-estimated (statsmodels OLS clustered by partner, PPML GLM Poisson clustered; France row HC1)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-coefficients / ECOWAS member (14 partners in 2003-2024, the 15 members minu",
+  "shown": [
+   "",
+   "2.62 (0.70)***",
+   "0.72 (0.48), p = 0.14"
+  ],
+  "derived": [
+   "",
+   "2.62 (0.70)***",
+   "0.72 (0.48), p = 0.14"
+  ],
+  "raw": "re-estimated (statsmodels OLS clustered by partner, PPML GLM Poisson clustered; France row HC1)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-coefficients / WAEMU member, also CFA franc common currency (7 partners)",
+  "shown": [
+   "",
+   "1.60 (0.39)***",
+   "1.61 (0.32)***"
+  ],
+  "derived": [
+   "",
+   "1.60 (0.39)***",
+   "1.61 (0.32)***"
+  ],
+  "raw": "re-estimated (statsmodels OLS clustered by partner, PPML GLM Poisson clustered; France row HC1)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-coefficients / observations, partners, R squared",
+  "shown": "3455/3455/4362; 193/193/201; 0.39/0.45/0.61",
+  "derived": "3455/3455/4362; 193/193/201; 0.39/0.45/0.61",
+  "raw": "re-estimated",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity-coefficients takeaway / 8.2%, -10.5%, doubling -55%, exp: 9.47, 10.00, 13.71, 4.94, 67.7; PPML border ~12x, WAEMU ~5x; 2.5 x Feyrer's -0.46",
+  "shown": "8.2, -10.5, -55, 9.47, 10.00, 13.71, 4.94, 67.7, 12, 5, 2.5",
+  "derived": "8.15, -10.52, -55.4, 9.47, 10.00, 13.71, 4.94, 67.7, 11.9, 5.0, 2.53",
+  "raw": "re-estimated",
+  "status": "match",
+  "note": "-1.12, -1.46 (class slide 8) and Feyrer -0.46 (slide 27) are class figures, not data, not re-derived"
+ }
+]

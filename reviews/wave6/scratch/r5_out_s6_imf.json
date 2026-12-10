@@ -1,0 +1,266 @@
+[
+ {
+  "where": "BCEAO 2024 annex parse / DI liabilities 2023 and 2024, net 2024, debt 2024 (million CFA)",
+  "shown": "2,905,467.1; 2,012,260.8; -1,963,116.8; 1,694,593.4",
+  "derived": "2905467.1, 2012260.8, -1963116.8, 1694593.4 (position-table flows: equity 317667.4, new equity 259953.7, debt 1694593.4)",
+  "raw": "bceao/bceao_bdp_peg_senegal_2024.pdf p.56-57, p.64",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-by-instrument / New equity",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "imf/imf_bop_di_flows.csv (L_NIL_T D_F5A, D_F5B, D_FL) 2003-2023; BCEAO 2024 annex / WDI PA.NUS.FCRF 2024",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-by-instrument / Reinvested earnings",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "imf/imf_bop_di_flows.csv (L_NIL_T D_F5A, D_F5B, D_FL) 2003-2023; BCEAO 2024 annex / WDI PA.NUS.FCRF 2024",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-by-instrument / Intercompany debt",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "imf/imf_bop_di_flows.csv (L_NIL_T D_F5A, D_F5B, D_FL) 2003-2023; BCEAO 2024 annex / WDI PA.NUS.FCRF 2024",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-by-instrument takeaway / debt 3.8% of inflows 2003-2014; >50% every year since 2019; peak 88.2% (2023); 84.2% (2024); 2019-2023 debt 11.1bn vs new equity 1.6bn",
+  "shown": "3.8, >50 since 2019, 88.2 (2023), 84.2, 11.1, 1.6",
+  "derived": "3.76, min 2019-2024 61.1, max 88.18 in 2023, 84.21, 11.081, 1.593",
+  "raw": "imf BOP + BCEAO",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inflows-by-instrument note / WDI rate 606.35 (2024); BCEAO 2023 total converts to 4,790.0m vs IMF 4,790.0m",
+  "shown": "606.35, 4790.0, 4790.0",
+  "derived": "606.3453, 4790.00 (rate 606.570), 4790.00",
+  "raw": "wdi PA.NUS.FCRF + BCEAO + imf BOP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-flows-by-sector / 8 bars = BCEAO sector debt inflows / total; values in note (406.3, 354.8, 298.1, 222.1, 159.5, 125.7 from p.44 text; 94.4, 33.7 from chart 22 labels)",
+  "shown": "8 bars",
+  "derived": "text values {'Hydrocarbons': 406.3, 'Telecommunications services': 354.8, 'Mining': 298.1, 'Industry': 222.1, 'Construction': 159.5, 'Energy': 125.7}; bars equal: True",
+  "raw": "BCEAO 2024 report p.44 text + p.45 chart 22 (labels read from the rendered page)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-flows-by-sector note+subtitle / sum 1,694.6bn = debt line; 2,794.8m US$ at WDI 2024 rate; 84.2% of gross FDI inflows (2,012.3bn); net FDI 1,963.1bn",
+  "shown": "1694.6, 2794.8, 84.2, 2012.3, 1963.1",
+  "derived": "1694.6 (debt line 1694.6), 2794.78, 84.21, 2012.3, 1963.1",
+  "raw": "BCEAO 2024 annex + WDI PA.NUS.FCRF",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-flows-by-sector takeaway + s6-fdi-motives rows / hydrocarbons 24.0, telecoms 20.9; extractives 41.6; market-seeking 37.8; industry 13.1; fishing+services 7.6",
+  "shown": "24.0, 20.9, ['41.6', '37.8', '13.1', 'not identified', '7.6']",
+  "derived": "23.98, 20.94, 41.57, 37.77, 13.11, 7.56",
+  "raw": "BCEAO 2024",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-debt-share-stock / Senegal",
+  "shown": "all 22 points",
+  "derived": "equal after rounding",
+  "raw": "imf IIP L_P D_FL/(D_F5+D_FL) 2003-2021; DIP official 2022; BCEAO 2024 annex positions 2023-2024",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-debt-share-stock / C\u00f4te d'Ivoire",
+  "shown": "all 8 points",
+  "derived": "equal after rounding",
+  "raw": "imf/imf_iip_di_positions.csv (L_P)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-debt-share-stock / Ghana",
+  "shown": "all 19 points",
+  "derived": "equal after rounding",
+  "raw": "imf/imf_iip_di_positions.csv (L_P)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-debt-share-stock / Mali",
+  "shown": "all 21 points",
+  "derived": "equal after rounding",
+  "raw": "imf/imf_iip_di_positions.csv (L_P)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-debt-share-stock takeaway+note / 11.6 (2015) -> 73.7 (2024); CIV 43.8 (2024), GHA 20.6 (2024), MLI 42.3 (2023); 2021 DIP 55.7 vs IIP 55.7; BCEAO total exceeds equity+debt by up to 207.3bn; Ghana 2025 = 2024 x 1.41",
+  "shown": "11.6, 73.7, 43.8, 20.6, 42.3, 55.7/55.7, 207.3, 1.41",
+  "derived": "11.56, 73.73, 43.78, 20.57, 42.26 (MLI 2024: None), 55.67/55.67, gaps 207.3 and 207.3bn, GHA ratios 1.4067, 1.4067",
+  "raw": "imf IIP + DIP + BCEAO",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-stock-by-source / Senegal's own report, end-2022",
+  "shown": "14 bars",
+  "derived": "all equal (missing bars = not listed or confidential)",
+  "raw": "imf/imf_dip_SEN_all_indicators.csv (O, INWD_D_NETLA_FALL_ALL, 2022)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-stock-by-source / Partners' reports (derived), end-2024",
+  "shown": "14 bars",
+  "derived": "all equal (missing bars = not listed or confidential)",
+  "raw": "imf/imf_dip_SEN_all_indicators.csv (SCC, INWD_D_NETLA_FALL_ALL, 2024)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-stock-by-source takeaway+note / 2022 shares UK 19.9, AUS 17.2, FRA 15.1, NLD 9.7, not attributed 17.4; 2024 derived FRA 55.2, MUS 19.5; AUS 0.6m; IDN 0 (2024); confidential 2024: AUT, BEL, CHE, EST, GBR, HKG, JPN, SWE; top 8 of each view shown",
+  "shown": "19.9, 17.2, 15.1, 9.7, 17.4, 55.2, 19.5, 0.6",
+  "derived": "{'GBR': 19.92, 'AUS': 17.19, 'FRA': 15.06, 'NLD': 9.7, 'TX983': 17.36}, FRA 55.22, MUS 19.52, AUS 0.6217, IDN 0.0; conf ['AUT', 'BEL', 'CHE', 'EST', 'GBR', 'HKG', 'JPN', 'SWE']; top8 O ['GBR', 'AUS', 'FRA', 'NLD', 'MUS', 'CHN', 'IDN', 'USA']; top8 SCC ['FRA', 'MUS', 'MAR', 'CHN', 'ESP', 'PRT', 'NGA', 'DZA']",
+  "raw": "imf DIP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-stock-source-mirror / 14 rows (official vs derived, end-2022) incl. totals 12,074.4 vs 4,540.2 (2.7 times)",
+  "shown": "14 rows",
+  "derived": "all equal; totals 12074.4 vs 4540.2",
+  "raw": "imf DIP (O and SCC, 2022)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-stock-source-mirror takeaway / NLD reports 18.1m vs Senegal's 1,171.0m",
+  "shown": "18.1, 1171.0",
+  "derived": "18.13, 1171.04",
+  "raw": "imf DIP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-stock-source-trend / United Kingdom",
+  "shown": "all 10 points",
+  "derived": "equal after rounding",
+  "raw": "imf DIP official (O, INWD_D_NETLA_FALL_ALL)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-stock-source-trend / Australia",
+  "shown": "all 10 points",
+  "derived": "equal after rounding",
+  "raw": "imf DIP official (O, INWD_D_NETLA_FALL_ALL)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-stock-source-trend / France",
+  "shown": "all 10 points",
+  "derived": "equal after rounding",
+  "raw": "imf DIP official (O, INWD_D_NETLA_FALL_ALL)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-stock-source-trend / Netherlands",
+  "shown": "all 6 points",
+  "derived": "equal after rounding",
+  "raw": "imf DIP official (O, INWD_D_NETLA_FALL_ALL)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-stock-source-trend / Mauritius",
+  "shown": "all 6 points",
+  "derived": "equal after rounding",
+  "raw": "imf DIP official (O, INWD_D_NETLA_FALL_ALL)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-stock-source-trend / Not specified, incl. confidential",
+  "shown": "all 10 points",
+  "derived": "equal after rounding",
+  "raw": "imf DIP official (O, INWD_D_NETLA_FALL_ALL)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-stock-source-trend takeaway+note / FRA 546 -> 1,818m, share 44.5% -> 15.1%; UK 769 -> 2,405, AUS 60 -> 2,075 (2019-2022); NLD 1,171, MUS 541; totals 1,227.4 (2011), 12,074.4 (2022); no report 2013, 2015",
+  "shown": "546, 1818, 44.5, 15.1, 769, 2405, 60, 2075, 1171, 541, 1227.4, 12074.4",
+  "derived": "546.5, 1818.2, 44.52, 15.06, 769.1, 60.0, 1227.4, 12074.4; years reported [2011, 2012, 2014, 2016, 2017, 2018, 2019, 2020, 2021, 2022]",
+  "raw": "imf DIP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-destinations / Senegal's own report, end-2022",
+  "shown": "14 bars",
+  "derived": "all equal",
+  "raw": "imf DIP (O, OTWD_D_NETAL_FALL_ALL, 2022)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-destinations / Partners' reports (derived), end-2024",
+  "shown": "14 bars",
+  "derived": "all equal",
+  "raw": "imf DIP (SCC, OTWD_D_NETAL_FALL_ALL, 2024)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-outward-destinations takeaway+note / totals 925.5 (2022 official), 1,157.9 (2024 derived); 80% SSA, 61% WAEMU or ECOWAS; 2024 top: France, Mali, Guinea; confidential: ARG, AUS, BEL, CHE, CZE, HKG, HUN, LTU, ROU, SGP, SWE, UGA, USA; top-8 derived not in official: FRA, NER, PRT, ZMB, MUS",
+  "shown": "925.5, 1157.9, 80, 61",
+  "derived": "925.52, 1157.88, SSA 79.85 (IMF U202 group 79.8548823906106), ECOWAS-2022 61.25; top3 ['FRA', 'MLI', 'GIN']; conf ['ARG', 'AUS', 'BEL', 'CHE', 'CZE', 'HKG', 'HUN', 'LTU', 'ROU', 'SGP', 'SWE', 'UGA', 'USA']; top8 ['FRA', 'MLI', 'GIN', 'NER', 'BFA', 'PRT', 'ZMB', 'MUS']; not in official ['FRA', 'NER', 'PRT', 'ZMB', 'MUS']",
+  "raw": "imf DIP outward",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-inward-stock-gdp note + s6-outward-stock-gdp note / Senegal's IMF report end-2022: inward 12,074.4m, outward 925.5m",
+  "shown": "12074.4, 925.5",
+  "derived": "12074.41, 925.52",
+  "raw": "imf DIP official",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-waemu-stock-by-sector / 8 series x 3 years (end-2021..2023 shares; other = 100 minus named)",
+  "shown": "24 cells",
+  "derived": "all equal",
+  "raw": "bceao/fdi_sector/bceao_bdp_peg_regionales_uemoa_{2021,2022,2023}.pdf (FDI stock paragraph)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-waemu-stock-by-sector note / 2024 edition repeats every end-2023 share (sectors and equity/debt split); debt 38.1% (2021) -> 49.9% (2023)",
+  "shown": "repeats; 38.1, 49.9",
+  "derived": "2024 == 2023 for all: True; debt 38.1, 49.9",
+  "raw": "BCEAO regional 2021, 2023, 2024",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s6-waemu-stock-by-sector takeaway+note, s6-fdi-motives / Senegal received 50.2% (2021) and 48.1% (2022) of the bloc's gross FDI inflows; extractives 35.7 -> 52.6",
+  "shown": "50.2, 48.1, 35.7, 52.6",
+  "derived": "50,2, 48,1, 35.7, 52.6",
+  "raw": "BCEAO regional 2021, 2022, 2023",
+  "status": "match",
+  "note": ""
+ }
+]

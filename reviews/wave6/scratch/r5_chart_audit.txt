@@ -1,0 +1,73 @@
+charts: 149
+types: {'table': 49, 'line': 56, 'scatter': 3, 'bar': 30, 'radar': 1, 'stacked_bar': 9, 'heatmap': 1}
+sections: {'1': 11, '2': 21, '3': 26, '4': 17, '5': 16, '6': 18, '7': 17, '9': 17, 'gravity': 6}
+retrieved months: {'2026-11': 658, '2026-12': 6}
+source hosts: {'api.worldbank.org': 232, 'www.cepii.fr': 54, 'www.bceao.int': 48, 'www.imf.org': 45, 'www.wto.org': 41, 'documents.worldbank.org': 25, 'comtradeapi.un.org': 22, 'unctad.org': 22, 'wits.worldbank.org': 21, 'sdmx.oecd.org': 19, 'www.worldbank.org': 15, 'www.designoftradeagreements.org': 13, 'api.imf.org': 12, 'thedocs.worldbank.org': 11, 'cofeb.bceao.int': 9, 'www.ansd.sn': 9, 'rtais.wto.org': 8, 'documents1.worldbank.org': 7, 'worldmrio.com': 7, 'unctadstat-api.unctad.org': 7, 'unctadstat.unctad.org': 6, 'investmentpolicy.unctad.org': 6, 'dataverse.nl': 5, 'images.transparencycdn.org': 3, 'microdata.worldbank.org': 3, 'au-afcfta.org': 3, 'hdr.undp.org': 2, 'search.worldbank.org': 2, 'au.int': 2, 'www.transparency.org': 1, 'datatopics.worldbank.org': 1, 'ptadb.wto.org': 1, 'www.govinfo.gov': 1, 'faolex.fao.org': 1}
+charts with 'N of M' rank wording in takeaway/note: 57
+
+== index chart with no rank in field/takeaway/note (1) ==
+  s1-enrollment
+
+== null y values (non-line) (12) ==
+  s1-enrollment: Mali
+  s4-abundance-ratios: Guinea-Bissau
+  s4-abundance-ratios: Cabo Verde
+  s4-abundance-ratios: Guinea
+  s6-outward-destinations: Senegal's own report, end-2022
+  s6-outward-destinations: Partners' reports (derived), end-2024
+  s6-stock-by-source: Senegal's own report, end-2022
+  s6-stock-by-source: Partners' reports (derived), end-2024
+  s6-waemu-stock-by-sector: Transport
+  s6-waemu-stock-by-sector: Construction
+  s9-monthly-ramp: Crude oil
+  s9-monthly-ramp: Liquefied natural gas
+
+== official text outside approved list (labelled) (7) ==
+  s7-agreements: African Union, AfCFTA status list (signature, ratification, deposit)
+  s7-agreements: AfCFTA Secretariat, status of tariff offers (September 2026)
+  s7-agreements: US Congress, Public Law 119-103, extension of the African Growth and Opportunity Act, via GovInfo
+  s7-bloc-members: AfCFTA Secretariat, status of tariff offers (September 2026)
+  s7-integration-stages: African Union, AfCFTA status list (signature, ratification, deposit)
+  s7-integration-stages: AfCFTA Secretariat, status of tariff offers (September 2026)
+  s7-sez-regime: Senegal, Law 2017-07 on incentives in special economic zones (Journal officiel, via FAOLEX)
+
+== series without iso3 (10) ==
+  gravity-distance-elasticity-by-year: Ramondo, world sample (class slide 8)
+  gravity-distance-scatter: Fitted line, exports on distance only (slope -1.81)
+  gravity-peer-distance-elasticity: Class benchmark, world sample 2024 (slide 8)
+  gravity-predicted-vs-observed: 45-degree line (observed = predicted)
+  s4-rca-fuels-effect: All products in the denominator
+  s4-rca-senegal-trend: Agriculture and food
+  s5-foreign-content-share: Median of 80 TiVA economies
+  s5-ssa-participation: Median of 80 TiVA economies
+  s6-stock-source-trend: Not specified, incl. confidential
+  s6-waemu-stock-by-sector: Other sectors (not named by BCEAO)
+
+== suspicious token 'null,' (16) ==
+  s2-gini
+  s2-lpi-trend
+  s2-poverty-215
+  s2-poverty-300
+  s3-concentration-table
+  s4-endowments-table
+  s6-debt-share-stock
+  s6-inflows-gdp
+  s6-outflows-gdp
+  s6-outward-destinations
+  s6-outward-stock-gdp
+  s6-stock-by-source
+  s6-stock-source-trend
+  s6-waemu-stock-by-sector
+  s9-monthly-ramp
+  s9-monthly-tonnes
+
+== suspicious token 'undefined' (1) ==
+  gravity-coefficients
+
+== x_label without unit words (3) ==
+  s4-abundance-ratios: 'Factor'
+  s9-oil-destinations: 'Destination'
+  s9-waemu-inflation: 'Period'
+
+== placement (charts per page) ==
+{'gravity': 6, 'home': 5, 's3': 26, 's5': 16, 's6': 18, 's9': 17, 's1': 11, 's2': 21, 's7': 17, 's4': 17}

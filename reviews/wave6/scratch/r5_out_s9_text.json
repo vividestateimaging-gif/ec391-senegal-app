@@ -1,0 +1,306 @@
+[
+ {
+  "where": "s9-timeline / 12 January 1994: CFA franc devalued 50%",
+  "shown": "stated",
+  "derived": "1 hits at pages [77]: ...(UEMOA). 12 janvier \u2013 Changement de parit\u00e9 du franc CFA par rapport au franc fran\u00e7ais. Le franc CFA est d\u00e9valu\u00e9 de 50% par rapport au franc fran\u00e7ais. La d\u00e9cision a \u00e9t\u00e9 annonc\u00e9e dans la nuit du 11 janvier 1994...",
+  "raw": "data/raw/bceao/BCEAO_Chronologie_UMOA_ed_oct_2025.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-timeline / 1 January 1999: euro peg 655.957",
+  "shown": "stated",
+  "derived": "1 hits at pages [0]: ...ation du FCFA 12 janvier 1994 1 FCFA = 0,01 FF Arrimage du FCFA \u00e0 l\u2019euro 1er janvier 1999 655,957 FCFA = 1 euro Convertibilit\u00e9 garantie en franc fran\u00e7ais par le Tr\u00e9sor Fran\u00e7ais ; possible...",
+  "raw": "data/raw/bceao/T1.6/bceao_histoire_du_franc_cfa.html",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-timeline / 2014 oil discovery in the SNE field",
+  "shown": "stated",
+  "derived": "1 hits at pages [5]: ... 40 Trillion cubic feet (Tcf) of gas (most of it shared with Mauritania) were discovered. In 2014, substantial oil discoveries off the coast of Senegal south of Dakar were reported in the SNE field. This was followed by gas discoveries in 2016 and 2017 in the waters near the Senegal-Mau...",
+  "raw": "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-timeline / 2016 GTA gas, shared with Mauritania",
+  "shown": "stated",
+  "derived": "1 hits at pages [8]: ...ity). Second, large gas reserves were found in the Greater Tortue deposit, notably in the Grand Tortue/Ahmeyim (GTA) and Terranga fields in 2016. The GTA area is shared between Senegal and Mauritania. Petrosen, the Senegalese national...",
+  "raw": "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-timeline / 2019 local content law (Loi n.2019-04), BCEAO Box 3 printed p.8",
+  "shown": "stated",
+  "derived": "1 hits at pages [25]: ...role, un vecteur de souverainet\u00e9 et de transformation \u00e9conomique\u201d Depuis l\u2019adoption de la Loi n\u00b02019-04 sur le contenu local dans le secteur des hydrocarbures, le S\u00e9n\u00e9gal a m\u00e9thodiquement install\u00e9 un dispositif pou...",
+  "raw": "data/raw/bceao/bceao_bdp_peg_senegal_2024.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-timeline / January 2019: production expected to start in 2022",
+  "shown": "stated",
+  "derived": "1 hits at pages [5]: ...troduction 1. Substantial oil and gas discoveries have recently been made in Senegal, and production is expected to start in 2022. Between 2014 and 2017, oil and gas reserves worth about 1 billion barrels of oil and 40 ...",
+  "raw": "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-timeline / IMF Table 1: Cairn 40%, Woodside 35%, FAR 15%, Petrosen 10%",
+  "shown": "stated",
+  "derived": "1 hits at pages [8]: ...es Block Operator Partners Well / field Estimated reserves1 Expected FID 2 Sangomar Block Cairn Energy PLC (40%) \u25cf Woodside (35%)\u25cf FAR (15%)\u25cf Petrosen (10%) SNE-1 well Oil : 530 mio barrels Gas: 1.3 Tcf 2019H1 FAN-1 well Oil: 330 mio barrels N/A ...",
+  "raw": "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-timeline / IMF Table 1: Kosmos 30%, BP 60%, Petrosen 10%",
+  "shown": "stated",
+  "derived": "2 hits at pages [8]: ...ell Oil: 330 mio barrels N/A Saint Louis off-shore profond Block (Greater Tortue deposit) Kosmos (30%) \u25cf BP (60%)\u25cf Petrosen (10%) Grand Tortue / Ahmeyim (GTA) Gas: 15 Tcf Dec-18 Marsouin Gas: 5 Tcf N/A Teranga Gas: 5 Tc...",
+  "raw": "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-timeline / 2022 hydrocarbon revenue law (CR 23/250 Annex IV)",
+  "shown": "stated",
+  "derived": "1 hits at pages [54]: ...e gradually bringing down public debt below the regional ceiling of 70 percent of GDP. 1. In 2022, the law on the management of hydrocarbons created a new fiscal framework to ensure debt sustainability, intergenerational wealth sharing, and macroeconomic stabil...",
+  "raw": "data/raw/imf/country-reports/CR23-250_2023-07_senegal_program-request.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-timeline / 26 June 2023 board approval (PR 24/226)",
+  "shown": "stated",
+  "derived": "1 hits at pages [0]: ...(RSF) of SDR 242.70 million (about US$320 million). The EFF/ECF and RSF arrangements were approved by the IMF Executive Board on June 26, 2023. End-of-mission statement summarizes preliminary findings; staff will prepare a report fo...",
+  "raw": "data/raw/imf/press/pr24226_2024-06-18_2nd-reviews-mission-senegal.html",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-timeline / Dec 2023: oil production delayed in Sangomar (CR 23/435)",
+  "shown": "stated",
+  "derived": "1 hits at pages [12]: ...gure 4. Implications of the Revised Hydrocarbon Production Profile on the Macro Framework Oil production is expected to be delayed in the Sangomar field\u2026. \u2026as well as in the GTA field\u2026. \u2026reducing oil revenue in 2024-25\u2026 \u2026and lowering oil and ...",
+  "raw": "data/raw/imf/country-reports/CR23-435_2023-12_senegal_first-reviews.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-timeline / Woodside, MODEC, Subsea7: more than 775 bn FCFA local spending (BCEAO 2024)",
+  "shown": "stated",
+  "derived": "1 hits at pages [25]: ... croissante des revenus r\u00e9inject\u00e9s dans l\u2019\u00e9conomie nationale. A Sangomar, les partenaires Woodside, MODEC et Subsea7 totalisent plus de 775 milliards de francs CFA (\u2248 1,28 milliard de dollars US, 1,18 milliards d\u2019euros) de d\u00e9penses locales...",
+  "raw": "data/raw/bceao/bceao_bdp_peg_senegal_2024.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-timeline / first oil 11 June 2024 (BCEAO 2024)",
+  "shown": "stated",
+  "derived": "1 hits at pages [25]: ...p\u00e9troli\u00e8re et gazi\u00e8re. 1. Un impact macro\u00e9conomique tangible L\u2019ann\u00e9e 2024, marqu\u00e9e par le First Oil de Sangomar (11 juin) et l\u2019ouverture du premier puits de Grand Tortue Ahmeyim (GTA, 31 d\u00e9cembre), en fournit la...",
+  "raw": "data/raw/bceao/bceao_bdp_peg_senegal_2024.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-timeline / first GTA well 31 December 2024 (BCEAO 2024)",
+  "shown": "stated",
+  "derived": "1 hits at pages [25]: ...e 2024, marqu\u00e9e par le First Oil de Sangomar (11 juin) et l\u2019ouverture du premier puits de Grand Tortue Ahmeyim (GTA, 31 d\u00e9cembre), en fournit la premi\u00e8re mesure pleinement observable. En effet, les projets Sangomar et G...",
+  "raw": "data/raw/bceao/bceao_bdp_peg_senegal_2024.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-timeline / Court of Auditors report published 12 February 2025 (PR 25/282)",
+  "shown": "stated",
+  "derived": "1 hits at pages [0]: ...ugust 19-26, 2025, to discuss corrective measures following the Court of Auditors' report published on February 12, 2025. The mission engaged with the authorities on actions needed to address the misreporting c...",
+  "raw": "data/raw/imf/press/pr25282_2025-08-26_staff-visit-senegal.html",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-timeline + s9-debt / central government debt revised 74.4 -> 111.0% of GDP at end-2023 (PR 25/282)",
+  "shown": "stated",
+  "derived": "1 hits at pages [0]: ...iliation exercise that led the authorities to revise the stock of central government debt from 74.4 percent to 111.0 percent of GDP at end-2023. At end-2024, the revised debt statistics show central government debt reached 118.8 perc...",
+  "raw": "data/raw/imf/press/pr25282_2025-08-26_staff-visit-senegal.html",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-debt note / 118.8% at end-2024 (PR 25/282)",
+  "shown": "stated",
+  "derived": "1 hits at pages [0]: ...t end-2023. At end-2024, the revised debt statistics show central government debt reached 118.8 percent of GDP. The Court of Auditors\u2019 report confirmed significant data misreporting for...",
+  "raw": "data/raw/imf/press/pr25282_2025-08-26_staff-visit-senegal.html",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-timeline + s9-growth-split + s9-monthly-tonnes / WB: 'as hydrocarbon production, already at capacity, eases from its 2025 peak'",
+  "shown": "stated",
+  "derived": "1 hits at pages [2]: ...owth is forecasted to slow to 2.2 percent in 2026 and average 2.8 percent over 2027\u20132028, as hydrocarbon production, already at capacity, eases from its 2025 peak and fiscal consolida- tion weighs on domestic activity. Inflation is expected to average ...",
+  "raw": "data/raw/worldbank/docs/WB_MPO_Senegal_April2026.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-timeline / 1 Sep 2026 SLA: financial envelope about US$2.2 billion (PR 26/282)",
+  "shown": "stated",
+  "derived": "1 hits at pages [0]: ...ials Proposed arrangement: 36-month arrangement under The Extended Credit Facility (ECF). Financial envelope: about US$2.2 billion (SDR 1,537.1 million, or 475 percent of quota). Program period: 2026\u201329. The IMF-supporte...",
+  "raw": "data/raw/imf_country_reports/imf_pr26282_senegal_sla_ecf_2026-09-01.txt",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-growth-split note / 'In the first quarter of 2026, non-hydrocarbon GDP growth rebounded to 4.7 percent year-on-year' (PR 26/282)",
+  "shown": "stated",
+  "derived": "1 hits at pages [0]: ...ion entered its first full year. Non-hydrocarbon GDP growth eased to 2.2 percent in 2025. In the first quarter of 2026, non-hydrocarbon GDP growth rebounded to 4.7 percent year-on-year, supported by strong private consumption. Inflation: Inflation remained within the target...",
+  "raw": "data/raw/imf_country_reports/imf_pr26282_senegal_sla_ecf_2026-09-01.txt",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-growth-split note / BCEAO 2024 growth 6.1%",
+  "shown": "stated",
+  "derived": "6 hits at pages [16, 18, 23, 34, 49]: ...onomie. 7. Au S\u00e9n\u00e9gal , la croissance du Produit Int\u00e9rieur Brut (PIB) r\u00e9el a progress\u00e9 de 6,1% contre 4,3% en 2023, tir\u00e9e par le dynamisme du secteur secondaire (+18,7%), en liaison av...",
+  "raw": "data/raw/bceao/bceao_bdp_peg_senegal_2024.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-fiscal-balance note / IMF staff deficit 13.4% (2024) and 6.4% (2025) (PR 26/216)",
+  "shown": "stated",
+  "derived": "1 hits at pages [0]: ...n by oil exports and import compression. The overall fiscal deficit narrowed sharply from 13.4 percent of GDP in 2024 to 6.4 percent of GDP in 2025. Fiscal and debt vulnerabilities remain elevated. Risks and extern...",
+  "raw": "data/raw/imf_country_reports/imf_pr26216_senegal_staff_visit_2026-06-22.txt",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-fiscal-balance note / CR 19/28: hydrocarbon revenue 0.5% of GDP (2022), 0.9% (2023)",
+  "shown": "stated",
+  "derived": "2 hits at pages [12, 45]: ... Total revenues including grants 19.1% 19.5% 19.6% 20.1% 20.3% of which hydrocarbon - - - 0.5% 0.9% 1.6% Source: IMF Staff calculations. Table 3. Integrating oil and gas in the Macro-frame...",
+  "raw": "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-fiscal-balance note / CR 19/28 para 35: about 1.5% over 25 years, around 3% at the 2030 peak",
+  "shown": "stated",
+  "derived": "2 hits at pages [22, 5]: ...s expected to make up not more than 5 percent of GDP. Fiscal revenues would average about 1.5 percent of GDP over a 25-year period and about 3 percent of GDP when production peaks. Given the relatively small gains in rev...",
+  "raw": "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-fiscal-balance note / CR 19/28: around 3% at the 2030 peak",
+  "shown": "stated",
+  "derived": "2 hits at pages [15, 22]: ...t of Table 3). With production expected to start in 2022 and build-up to full capacity by 2030, fiscal revenues are projected to grow from \u00bd percent of GDP to about 3 percent, and to steadily decline until the end of the production horizon (Figure 5, left panel). ...",
+  "raw": "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-fiscal-balance note / CR 19/28 Table 3: 1.6% a year on average over 2024-2040",
+  "shown": "stated",
+  "derived": "1 hits at pages [12]: ...carbon projects (typically presented in a format as in Table 4). 2019 2020 2021 2022 2023 2024-40 (avg) National Accounts Nominal GDP (FCFA billion) 14,524 15,924 17,268 19,653 21,921 of ...",
+  "raw": "data/raw/imf/country-reports/CR19-28_2019-01_senegal_selected-issues.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-fiscal-balance note / CR 23/250 Annex IV: at least 10% of oil and gas revenue to the intergenerational fund",
+  "shown": "stated",
+  "derived": "1 hits at pages [54]: ...a stabilization fund to shield fiscal policy from volatility in resource revenues, and an intergenerational fund to ensure a fair distribution of resource wealth across generations; (iii) a revenue sharing rule, with at least 10 percent of oil and gas revenues allocated to the intergenerational fund each year, and (iv) a cei...",
+  "raw": "data/raw/imf/country-reports/CR23-250_2023-07_senegal_program-request.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-real-rate note / WB 2018: 'two large depreciations against the U.S. dollar (34 percent in 2014 and 16 percent in 2015)' (PDF p.26)",
+  "shown": "page 26",
+  "derived": "1 hits at pages [26]: ...r the past few years, as is evidenced by two large depreciations against the U.S. dollar (34 percent in 2014 and 16 percent in 2015). Pressure on Ghana\u2019s flexible exchange rate regime has persisted over the years with con...",
+  "raw": "data/raw/worldbank/docs/WB_Ghana_Economic_Update_3_2018.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-real-rate note / BCEAO: CFA franc up 27.9% against the cedi over 2024",
+  "shown": "stated",
+  "derived": "1 hits at pages [20]: ...ur une ann\u00e9e, le FCFA s'est appr\u00e9ci\u00e9 face au naira nig\u00e9rian (+140,7 %), au cedi ghan\u00e9en (+27,9 %), au dalasi gambien (+11,5 %) et au dollar lib\u00e9rien (+9,9 %). En revanche, il s\u2019est d\u00e9pr\u00e9...",
+  "raw": "data/raw/bceao/bceao_bdp_peg_senegal_2024.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-oil-exports note / WB 2018: 'the same year in which Ghana started oil production in commercial quantities'",
+  "shown": "stated",
+  "derived": "1 hits at pages [13]: ...ture sector experienced its lowest growth (0.8 percent) in more than two decades in 2011, the same year in which Ghana started oil production in commercial quantities. In contrast, the industrial sector grew by over 41 percent in the same year. Since then,...",
+  "raw": "data/raw/worldbank/docs/WB_Ghana_Economic_Update_3_2018.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-before-after note / WB PID: first oil expected in late 2010",
+  "shown": "stated",
+  "derived": "1 hits at pages [2]: .... The first phase of development will produce 120,000 barrels per day of oil, starting in late 2010. A second phase of development is being planned that could potentially bring total produc...",
+  "raw": "data/raw/worldbank/docs/WB_PID_Ghana_Gas_Oil_Capacity.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-before-after note / WB 2018: 'This could be an early sign of Dutch Disease in the economy'",
+  "shown": "stated",
+  "derived": "1 hits at pages [18]: ...in its T erms of T rade started in 2011 when Ghana started oil production (Figure 1.1.4). This could be an early sign of Dutch Disease in the economy. However, this could have also been exacerbated by the sharp decline in public spending o...",
+  "raw": "data/raw/worldbank/docs/WB_Ghana_Economic_Update_3_2018.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-before-after note / WB June 2024 SEU: 'countries like Ghana have experienced fiscal challenges'",
+  "shown": "stated",
+  "derived": "1 hits at pages [21]: ...nvestment. This exuberance must be tempered by the reality of the \u2018resource curse,\u2019 where countries like Ghana have experienced fiscal challenges, including budget mismanagement and increased debt due to premature spending and borrowin...",
+  "raw": "data/raw/worldbank/T1.6/wb_seu_2024_06.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-oil-destinations note / BCEAO: crude volume China 65.0%, Italy 16.2%, Netherlands 9.0%, Spain 8.3%",
+  "shown": "stated",
+  "derived": "1 hits at pages [30]: ..., les exportations de p\u00e9trole brut sont majoritairement destin\u00e9es \u00e0 la Chine, qui absorbe 65,0% du volume export\u00e9, suivie de l\u2019Italie (16,2%), des Pays-Bas (9,0%) et de l\u2019Espagne (8,3%). Graphique 14 : Exportations de la production de Sangomar par zone g\u00e9ographique (%) Sour...",
+  "raw": "data/raw/bceao/bceao_bdp_peg_senegal_2024.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-current-account note / BCEAO CA 11.3% (2024) vs 19.8% (2023) of GDP",
+  "shown": "stated",
+  "derived": "1 hits at pages [19]: ...\u00e9rieurs , le S\u00e9n\u00e9gal a enregistr\u00e9 une am\u00e9lioration sensible du d\u00e9ficit du compte courant (11,3% du PIB contre 19,8% en 2023), sous l\u2019effet d\u2019une att\u00e9nuation du d\u00e9ficit de la balance des biens et services e...",
+  "raw": "data/raw/bceao/bceao_bdp_peg_senegal_2024.pdf",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-ghana-oil-exports note / IMF: 2025 is oil production's first full year",
+  "shown": "stated",
+  "derived": "1 hits at pages [0]: ...owth: Senegal\u2019s overall economy grew by 6.7 percent in 2025 as oil production entered its first full year. Non-hydrocarbon GDP growth eased to 2.2 percent in 2025. In the first quarter of 2026, n...",
+  "raw": "data/raw/imf_country_reports/imf_pr26282_senegal_sla_ecf_2026-09-01.txt",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-waemu-inflation / 9 series x 4 periods (2023-2025 averages, Sep 2026 y/y)",
+  "shown": "36 bars",
+  "derived": "all equal",
+  "raw": "bceao/BCEAO_Bulletin_mensuel_statistiques_Septembre_2026.pdf Tableau 2.3.2.1 (PDF p.60)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-waemu-inflation takeaway / 2025: 1.4% vs WAEMU 0.0%, rank 7 of 8; Sep 2026: 1.0% vs 1.9%, rank 2 of 8 (1 = lowest)",
+  "shown": "7/8, 2/8",
+  "derived": "(7, 8), (2, 8)",
+  "raw": "BCEAO bulletin",
+  "status": "match",
+  "note": ""
+ }
+]

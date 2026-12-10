@@ -1,0 +1,3023 @@
+[[page 1]] 
+BALANCE DES PAIEMENTS ET POSITION 
+EXTERIEURE GLOBALE REGIONALES DE 
+L’UEMOA AU TITRE DE L’ANNEE 2023 
+[[page 2]] 
+ 
+ 
+Direction Générale de l'Economie et de la Monnaie 
+Direction des Statistiques 
+Service de la Balance des Paiements 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+RAPPORT SUR LA BALANCE DES PAIEMENTS ET LA POSITION EXTÉRIEURE 
+GLOBALE RÉGIONALES DE L'UEMOA AU TITRE DE L'ANNÉE 2023 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Avenue Abdoulaye FADIGA 
+BP 3108 – Dakar - Sénégal 
+ 
+Tél. (221) 33 839 05 00 / Fax. (221) 33 823 93 35 
+courrier.bceao@bceao.int - www.bceao.int 
+ 
+
+[[page 3]] 
+2 
+ 
+SOMMAIRE 
+TABLE DES ILLUSTRATIONS 3 
+SIGLES ET ABREVIATIONS UTILISES 4 
+AVANT PROPOS 5 
+RESUME 6 
+I- FAITS MARQUANTS DE L'ENVIRONNEMENT ECONOMIQUE EN 2023 8 
+1.1- Environnement international 8 
+1.2- Environnement interne 10 
+II- EVOLUTION DE LA BALANCE DES PAIEMENTS REGIONALE 12 
+2.1- Compte des transactions courantes 13 
+2.1.1 - Balance des biens et services 13 
+2.1.1.1 - Balance commerciale 13 
+2.1.1.1.1- Exportations de biens 13 
+2.1.1.1.2 - Importations de biens 18 
+2.1.1.2 - Balance des services 21 
+2.1.2 - Revenu primaire 21 
+2.1.3 - Revenu secondaire 22 
+2.2- Compte de capital 24 
+2.2.1 - Acquisitions ou cessions d'actifs non financiers non produits 25 
+2.2.2 - Transferts en capital 25 
+2.3 - Compte financier 25 
+2.3.1 - Investissements directs 25 
+2.3.2 - Investissements de portefeuille 26 
+2.3.3 - Dérivés financiers 26 
+2.3.4 - Autres investissements 27 
+III. EVOLUTION DE LA POSITION EXTERIEURE GLOBALE DE L'UEMOA 27 
+3.1 - Evolution de la Position Extérieure Globale Nette (PEGN) 27 
+3.2 - Ventilation géographique du stock d’engagements extérieurs des pays 
+ de l’UEMOA 28 
+IV. EVOLUTION DES ECHANGES INTRA-UEMOA 29 
+4.1 - Commerce intra-UEMOA de biens 29 
+4.2 - Autres transactions courantes intra-communautaires 31 
+4.3 - Flux de capitaux et financiers intra-communautaires 31 
+CONCLUSION 33 
+LISTE DES ANNEXES 35 
+ 
+ 
+ 
+ 
+ 
+[[page 4]] 
+3 
+ 
+TABLE DES ILLUSTRATIONS 
+ 
+GRAPHIQUES Pages 
+Graphique 1- Evolution des indices de production des principaux produits agricoles exportés par l’Union 11 
+Graphique 2- Evolution des indices des productions minières et pétrolières (Base 100=2000) 11 
+Graphique 3- Evolution du déficit courant et de ses composantes (en milliards de francs CFA) 12 
+Graphique 4- Evolution du déficit courant et de ses composantes en % du PIB 13 
+Graphique 5- Evolution de la part des principaux produits exportés (en % des exportations totales) 14 
+Graphique 6- Evolution des exportations d’or des pays de l’UEMOA 17 
+Graphique 7- Evolution du déficit commercial de l’UEMOA avec et sans recettes d'exportations d’or 18 
+Graphique 8- Evolution de la part des principaux produits importés (en %) 18 
+Graphique 9- Evolution de la structure des importations des produits alimentaires (en %) 19 
+Graphique 10- Evolution de la structure des services nets (en milliards de francs CFA) 21 
+Graphique 11- Evolution du revenu primaire et des dividendes versés (en milliards de FCFA) 22 
+Graphique 12- Evolution des transferts de fonds des migrants (TFM) et du déficit courant 24 
+Graphique 13- Evolution des transferts de fonds reçus des migrants dans l'UEMOA (en milliards de FCFA) 24 
+Graphique 14- Evolution comparée du taux d'investissement direct dans l'UEMOA et dans les pays en développement (en % du PIB) 26 
+Graphique 15- Ventilation géographique de la position extérieure de l'Union ( en millions de FCFA) 28 
+Graphique 16- Evolution du commerce intra-régional 29 
+Graphique 17- Evolution des soldes des échanges intra-communautaires (en milliards de francs CFA) 30 
+TABLEAUX Pages 
+Tableau 1- Part des pays membres dans les exportations de l’UEMOA (en %) 16 
+Tableau 2- Parts des importations par pays membres de l’UEMOA 20 
+Tableau 3- Position extérieure globale nette (en millions de francs CFA) 28 
+Tableau 4- Matrice des échanges intra-communautaires des produits pétroliers (en millions de francs CFA ) 30 
+Tableau 5- Matrice des stocks d'Investissement Directe Etranger de fin de période (au 31 décembre 2023) 32 
+ENCADRES Pages 
+Encadré 1- Poids des exportations d’or dans les échanges extérieurs de l'UEMOA 17 
+Encadré 2- Evaluation des transferts de fonds des migrants dans l'UEMOA 23 
+ 
+ 
+ 
+ 
+[[page 5]] 
+4 
+ 
+SIGLES ET ABREVIATIONS UTILISES 
+AEN Avoirs Extérieurs Nets 
+BAD Banque Africaine de Développement 
+BCEAO Banque Centrale des Etats de l'Afrique de l'Ouest 
+BDP Balance des Paiements 
+BTP Bâtiments et Travaux Publics 
+CAF Coût, Assurance, Frêt 
+Cellule 
+sous-régionale 
+Cellule sous-régionale chargée de la réconciliation des échanges intra-UEMOA 
+Covid-19 Maladie à coronavirus déclenchée en 2019 et ayant entraîné une pandémie mondiale 
+DTS Droits de Tirage Spéciaux 
+ECID Enquêtes Coordonnées sur les Investissements Directs 
+FOB Franco on Bord 
+FCFA Franc de la Communauté Financière Africaine 
+FMI Fonds Monétaire International 
+IDE Investissement Direct Etranger 
+INS Instituts Nationaux de la Statistique 
+ISBLSM Institutions Sans But Lucratif au Service des Ménages 
+MBP5 Cinquième édition du Manuel de la Balance des Paiements du FMI, parue en 1993 
+MBP6 Sixième édition du Manuel de la Balance des Paiements et de la Position Extérieure 
+Globale du FMI, parue en 2008 
+OMC Organisation Mondiale du Commerce 
+ONG Organisation Non Gouvernementale 
+PEG Position Extérieure Globale 
+PEGN Position Extérieure Globale Nette 
+PIB Produit Intérieur Brut 
+PPTE Pays Pauvre Très Endetté 
+UE Union Européenne 
+UMOA Union Monétaire Ouest Africaine 
+UEMOA Union Economique et Monétaire Ouest Africaine 
+Union Union Economique et Monétaire Ouest Africaine 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 6]] 
+5 
+ 
+AVANT PROPOS 
+La balance des paiements et la position extérieure globale régionales constituent des outils d'aide à 
+la décision en matière de politiques économique et monétaire, à la disposition des Autorités de 
+l'UEMOA. En particulier, elles permettent de mieux appréhender les performances de l'Union en 
+matière d’échanges extérieurs. La responsabilité de leur élaboration incombe à la Banque Centrale 
+suivant l'article 44 de ses Statuts, qui dispose qu e la « Banque Centrale assure l'établissement de 
+la balance des paiements des Etats membres de l'UMO A ». Par ailleurs, l’article 1 er de l’Annexe III 
+du Règlement n°06/2024/CM/UEMOA du 20 décembre 2024 , relatif aux relations financières 
+extérieures, dispose que l'élaboration des comptes extérieurs des Etats membres ainsi que de la 
+balance des paiements et de la position extérieure globale régionales incombe à la Banque 
+Centrale. 
+Ces comptes sont élaborés conformément à la méthodo logie de la sixième édition du Manuel de la 
+balance des paiements et de la position extérieure globale du FMI, à partir des situations arrêtées 
+dans les pays membres de l’Union et des données por tant sur les transactions des institutions 
+sous-régionales résidentes de l'UEMOA avec le reste du monde. Outre ces informations, 
+l'élaboration des comptes extérieurs s'appuie sur l es travaux de la Cellule sous-régionale chargée 
+de la réconciliation des données sur les échanges i ntra-communautaires. Ces travaux ont permis 
+de procéder à une analyse fine des asymétries relev ées dans les déclarations statistiques 
+bilatérales des Etats, en vue du rapprochement des données du commerce intra-régional au titre de 
+l'année 2023. La correction des asymétries a également porté sur les flux touristiques, les envois de 
+fonds des travailleurs migrants et les investissements directs étrangers (IDE). 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 7]] 
+6 
+ 
+RESUME 
+Les échanges extérieurs de l’Union en 2023 se sont traduits par une atténuation du déficit courant 
+en pourcentage du PIB et une hausse des entrées nettes de capitaux au titre du compte financier. 
+Le solde global de la balance des paiements de l’Un ion est ressorti déficitaire de 3.530,4 milliards 
+en 2023, contre un déficit de 3.343,1 milliards en 2022. Ainsi, le déficit du compte des transactions 
+courantes s’est accentué de 467,5 milliards ou +4,2 % par rapport à l’exercice 2022. Cette évolution 
+est essentiellement liée à la détérioration de la balance des services de 894,5 milliards, couplée à la 
+baisse de l’excédent des revenus nets de 260,4 mill iards, dont les effets ont été atténués par la 
+contraction du déficit commercial de 687,4 milliard s. Rapporté au PIB, le déficit courant se situe à 
+9,4% du PIB en 2023 contre 9,9% en 2022. 
+Le déficit de la balance commerciale des biens s'es t réduit en 2023 pour ressortir à 4.453,1 
+milliards, contre 5.140,5 milliards en 2022. Cette évolution est en lien avec la baisse des 
+importations (-2,5%) plus importante que celle des exportations (-0,2%) par rapport à leurs niveaux 
+de 2022. Le repli des importations s’explique essent iellement par l'allègement des factures 
+alimentaire (-23,7%) et pétrolière (-4,9%), consécu tif à la détente des prix à l’international (-11,1% 
+pour les prix des produits alimentaires importés et -18,8% pour le baril de pétrole) et au repli du 
+volume des produits alimentaires importés. En effet , avec l’augmentation de la production de 
+céréales enregistrée dans l’UEMOA (+16,9%) lors de la campagne agricole 2022/2023, le volume 
+des produits alimentaires importés s’est réduit de 7,2%. S’agissant des exportations, leur 
+fléchissement s’explique, notamment par la réductio n des expéditions de coton (-33,6%) et de 
+pétrole (-8,6%), partiellement compensée par l’augmentation des ventes de noix de cajou (+22,0%), 
+de cacao (+9,4%) et d’or (+4,5%). 
+Le solde structurellement déficitaire de la balance des services s'est aggravé de 14,0% pour 
+ressortir à 7.306,3 milliards en 2023, en relation notamment avec la hausse des importations de 
+services spécialisés dans le cadre de la poursuite des grands projets pétroliers et gaziers en cours 
+dans l’UEMOA. Cette tendance a été partiellement at ténuée par l’orientation favorable des recettes 
+touristiques (+5,6%). 
+Le déficit du compte de revenu primaire s'est accru de 3,6%, ressortant à 3.557,2 milliards en 2023, 
+en ligne avec la hausse des paiements d'intérêts au titre de la dette publique (+47,8%), dont les 
+effets ont été modérés par la réduction du déficit des autres revenus primaires nets (-16,4%). 
+L’excédent du revenu secondaire a baissé de 3,4% po ur se situer à 3.828,1 milliards en 2023, suite 
+à une contraction des appuis budgétaires en faveur de l'Administration Publique (-13,4%), atténuée 
+par la hausse des entrées au titre des transferts de fonds reçus des travailleurs migrants (+3,9%). 
+L'excédent du compte de capital, quant à lui, s’élè ve à 1.285,9 milliards en 2023, soit un recul de 
+87,3 milliards ou 6,4% par rapport à son niveau de 2022. Ce repli du solde du compte capital est lié 
+à la baisse des entrées au titre des dons-projets reçus dans l’Union. 
+En tenant compte des flux au titre du compte de capi tal, ressortis en hausse de 2,7%, le besoin de 
+financement s’est établi à 10.078,6 milliards en 202 3, en augmentation de 430,7 milliards par 
+rapport à 2022. Ce besoin n’a été couvert qu’à haut eur de 65,1% par des entrées nettes des 
+capitaux au titre du compte financier, évaluées à 7 .017,4 milliards en 2023 contre 6.864,9 milliards 
+en 2022, soit une augmentation de 2,2%. 
+Les flux nets d'investissements directs étrangers ( IDE) ont progressé de 30,4% pour s'établir à 
+5.256,0 milliards en 2023, sous l’effet, notamment, de la poursuite des travaux d’explorations 
+pétrolière et gazière en Côte d’Ivoire et au Sénéga l ainsi que de la construction du pipeline pétrolier 
+Niger-Bénin. 
+S’agissant des flux au titre des investissements de portefeuille, ils ont enregistré des sorties nette s 
+de 112,4 milliards en 2023 contre des entrées de 33 ,2 milliards un an plus tôt, en lien 
+principalement avec les remboursements d’euro-oblig ations réalisés par les pays membres de 
+l’Union, notamment la Côte d’Ivoire et le Sénégal. 
+[[page 8]] 
+7 
+ 
+Les entrées nettes, au titre des autres investissem ents, se sont repliées de 38,4%, en liaison avec 
+les sorties nettes de capitaux au titre du secteur privé, conjuguées à un repli des tirages publics 
+nets (-9,4%). 
+La Position Extérieure Globale Nette (PEGN) régiona le s’est détériorée de 6.934,2 milliards pour 
+ressortir à -60.300,8 milliards (-50,1% du PIB) à f in décembre 2023, contre -53.366,6 milliards 
+(-48,0% du PIB) à fin décembre 2022, en lien avec la hausse des engagements (+13,0%), plus 
+importante que celle des créances (+6,1%). 
+Les transactions commerciales intra-communautaires, évaluées sur la base des travaux de la 
+Cellule sous-régionale chargée de la réconciliation des données sur les échanges intra-UEMOA, 
+ont connu une hausse de 5,1% en 2023 pour se situer à 4.149,5 milliards. Cette évolution 
+s’explique, essentiellement, par une augmentation d es ventes des produits pétroliers et 
+alimentaires, qui constituent plus de la moitié du commerce intra-régional. Rapportés aux flux 
+commerciaux totaux de l’Union, les échanges intra-U EMOA se sont situés à 15,6% en 2023, en 
+amélioration par rapport à son niveau de 14,5% de 2022. 
+S'agissant des IDE intra-UEMOA, leur encours est res sorti à 3.006,4 milliards ou 2,5% du PIB à fin 
+2023, après un niveau de 2.779,6 milliards ou 2,5% du PIB à fin 2022. Le stock d'IDE intra-UEMOA 
+à fin 2022 est composé à hauteur de 80,7% de titres de participation et 19,3% d'instruments de 
+dette. 
+Quant aux investissements de portefeuille intra-com munautaires, ils ont progressé de 214,2 
+milliards ou 10,6%, passant de 2.020,9 milliards en 2022 à 2.235,1 milliards en 2023. Cette 
+progression est le reflet de la forte sollicitation du marché financier régional de la dette par les Etats 
+membres de l’Union pour couvrir leurs besoins de financement. 
+Les flux nets au titre des autres investissements s e sont établis à 1.698,2 milliards à fin 2023, en 
+accroissement de 52,8 milliards ou 3,2% par rapport à un an plus tôt, en lien notamment avec la 
+hausse des prêts octroyés par la BOAD aux secteurs public et privé dans les Etats membres de 
+l'UEMOA (+51,6%). 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 9]] 
+8 
+ 
+Le présent rapport analyse l'évolution des paiement s extérieurs de l'Union en 2023. Il est subdivisé 
+en trois parties : 
+● les faits marquants de l'environnement économique en 2023 ; 
+● l'évolution de la balance des paiements et de la po sition extérieure globale régionales en 
+2023 ; 
+● l'évolution des échanges intra-UEMOA en 2023. 
+ 
+I- FAITS MARQUANTS DE L'ENVIRONNEMENT ECONOMIQUE EN 2023 
+1.1- Environnement international 
+ 
+L’environnement économique et financier internationa l a été marqué en 2023 par un 
+ralentissement de la production mondiale, lié au du rcissement des conditions de financement 
+induit par le resserrement des politiques monétaire s pour endiguer l'inflation, aux tensions 
+géopolitiques engendrées par les conflits russo-ukr ainien et au Moyen-Orient, ainsi qu'aux chocs 
+climatiques. Selon les estimations du Fonds Monétai re International (FMI) de juillet 2025, le taux 
+de croissance de l’économie mondiale est ressorti à 3,5% en 2023, après la progression de 3,6% 
+en 2022. 
+Les économies avancées ont enregistré une croissanc e de +1,8% en 2023 contre +2,6% en 2022. 
+Ce ralentissement s’explique par une baisse du pouv oir d’achat des ménages et un resserrement 
+de la politique monétaire. Ainsi, la Zone Euro, le Royaume-Uni et le Canada ont vu leur rythme de 
+croissance chuter en 2023, respectivement de 3,5%, 4,8% et 4,2% en 2022 à 0,5%, 0,4% et 1,5% 
+en 2023. Quant aux Etats-Unis, la croissance économ ique s'est consolidée passant de 2,5% en 
+2022 à 2,9% en 2023. 
+Au niveau des principaux pays émergents et en dével oppement, le taux de croissance est ressorti à 
+4,7% en 2023 contre 4,1% en 2022. En Chine, la croi ssance s'est renforcée, allant de 3,1% en 
+2022 à 5,4% en 2023, malgré le contexte marqué par la crise de l’immobilier persistante. 
+L’économie indienne a enregistré un taux de croissa nce de 9,2% en 2023 contre 7,6% en 2022. Au 
+Brésil, l'activité économique a décéléré en 2023. C e pays a enregistré un taux de croissance de 
+2,9% en 2023 contre 3,0% en 2022. En Russie, l’acti vité économique a enregistré une 
+augmentation de 3,6% en 2023, après une hausse de 1,6% en 2022. 
+En Afrique subsaharienne, la croissance du PIB est ressortie à 3,6% en 2023 après une évolution 
+de 4,0% en 2022. Cette croissance relativement sout enue, traduit la résilience des économies de 
+l’Afrique subsaharienne en dépit des conflits, des effets néfastes du changement climatique et de 
+la persistance de l’incertitude économique mondiale. Le Nigeria a enregistré un ralentissement du 
+rythme de progression de sa production, qui a baiss é de 3,3 % en 2022 à 2,9 % en 2023, en 
+raison notamment des difficultés rencontrées dans s on secteur pétrolier. En Afrique du Sud, 
+l’économie a connu une progression plus faible de s on PIB, avec un taux de croissance de 0,7% 
+en 2023, après un accroissement de 1,9 % en 2022. C ette situation est liée à l’aggravation des 
+pénuries d’électricité et au renforcement des politiques de rigueur pour juguler l’inflation, en sus de 
+la baisse des prix des matières premières sur les marchés mondiaux. 
+Sur les marchés des changes, l’euro s’est apprécié face aux principales devises en 2023, en lien 
+avec la diminution du différentiel de taux d’intérêt à un an avec les Etats-Unis au cours de l’année et 
+une amélioration du commerce extérieur. L’indice du taux de change de la devise de la zone euro, 
+calculé par la BCE, s’est renforcé de 4,8%. Le cour s de l’euro s’est raffermi de 2,6% pour s’établir à 
+1,0816 dollar américain en 2023. La monnaie de la z one euro est également ressortie en hausse 
+par rapport au yen japonais (+10,1%), au dollar aus tralien (+7,3%), au dollar canadien (+6,5%) et à 
+la livre sterling (+2,0%). L’euro a également pris de la valeur face aux devises des pays émergents. 
+Il s’est apprécié de 29,3% vis-à-vis du rouble russ e, de 15,9% par rapport au rand sud affricain, de 
+8,2% face au yuan chinois et de 8,0% à l’égard de la roupie indienne. En revanche, la devise 
+européenne s’est dépréciée face au franc suisse (-3,3%). 
+
+[[page 10]] 
+9 
+ 
+S'agissant de l’évolution des prix internationaux, les cours ont poursuivi leur rebond en lien avec la 
+baisse de l’offre due aux effets néfastes du phénom ène climatique El Nino. L'indice des principaux 
+produits exportés, calculé par les services de la B CEAO, affiche une hausse de 0,9% en 2023, 
+après celle de 11,5% en 2022. 
+Le relèvement des cours mondiaux des principales mat ières premières exportées par l'Union est 
+localisé au niveau des produits non énergétiques, en l'occurrence le cacao (+37,5%), l’uranium 
+(+19,9%), le phosphate (+17,6%), le café (+15,6%), le zinc (+7,9%), et l’or (+7,9%). En revanche, 
+les cours des huiles végétales (-30,0%), du coton ( -23,2%), du caoutchouc (-22,6%), de la noix de 
+cajou (-21,5%) et des produits énergétiques, avec n otamment le gaz (-57,3%) et le pétrole 
+(-15,5%), se sont repliés durant la période sous revue. 
+Les prix des principaux produits alimentaires impor tés ont connu une baisse (-11,1% en 2023, 
+contre +35,8% en 2022). Le recul des prix concerne la plupart des produits de base importés. Les 
+plus forts replis sont notés au niveau du blé (-30,2%), et des huiles végétales (-30,0%). 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 11]] 
+10 
+ 
+1.2- Environnement interne 
+ 
+L’activité économique dans l’UEMOA est demeurée glo balement dynamique en 2023, en dépit du 
+ralentissement de la production à l’échelle mondiale et de la fragilité du climat sociopolitique et 
+sécuritaire dans la sous-région Ouest-africaine. Se lon les récentes estimations disponibles, le PIB 
+de l’Union a augmenté de 5,2% en 2023 après 5,5% en 2022. L’expansion économique a 
+notamment été portée par le secteur tertiaire (3,7 points de pourcentage (pdp)), en lien avec la 
+bonne tenue des activités commerciales et des servi ces. L’apport du secteur secondaire est estimé 
+à 1,3 pdp en 2023 après une réalisation de 0,8 pdp en 2022. Le regain de dynamisme de ce 
+secteur est lié au renforcement de la production de s industries extractives (0,1 pdp) et 
+manufacturières (0,7 pdp) ainsi que de l’activité da ns le sous-secteur des «Bâtiments et Travaux 
+Publics » (0,3 pdp). La contribution du secteur pri maire est limitée à 0,2 pdp, après une réalisation 
+de 1,0 pdb en 2022, sous l’effet du fort ralentissement de la production agricole durant la campagne 
+2023/2024(+2,3% après +17,0% en 2022). 
+La campagne agricole 2023/2024 a été caractérisée pa r des conditions climatiques favorables qui 
+ont conduit à une hausse de la production. Dans ce contexte, sur la base des estimations 
+effectuées par les services nationaux, la production vivrière de l’UEMOA, est ressortie à 78.665.729 
+tonnes au titre de la campagne 2023/2024, en hausse de 2,3% par rapport à la campagne 
+précédente. Cette évolution est imputable à l’augmentation de la production des céréales (+648.278 
+tonnes, soit +2,0%) et de tubercules (+1.343.570 tonnes, soit +5,0%). Par rapport à la moyenne des 
+cinq années précédentes, les récoltes de la campagne agricole 2023/2024 sont en augmentation de 
+11,5 %. 
+Au niveau des produits d’exportation, les récoltes ont connu des évolutions contrastées au cours de 
+la campagne agricole 2023/2024. Les productions de cacao, de café et de coton ont baissé, alors 
+que celles d’arachide, de noix de cajou et de caoutchouc ont augmenté. 
+La production de cacao a subi une baisse notable de 22,5%, atteignant 1.839.794 tonnes. Cette 
+diminution est principalement imputable à un recul de la production en Côte d’Ivoire (-9,1%), due à 
+une pluviométrie excessive et aux mesures prises par les autorités ivoiriennes pour réguler l’offre de 
+fèves, évitant ainsi une chute importante des cour s mondiaux. La Côte d’Ivoire, premier producteur 
+de cacao au sein de l’Union, a enregistré une produ ction estimée à 1.822.320 tonnes lors de la 
+campagne 2023/2024 contre 2.358.800 tonnes durant la campagne précédente (-22,7%). 
+S’agissant de la production de café, elle a diminué de 38,6% par rapport à la campagne 
+précédente, s’établissant à 73.045 tonnes. Cette ré duction est imputable aux conditions 
+météorologiques défavorables en Côte d’Ivoire, où l a production a chuté de 50,6%. Au Togo, les 
+récoltes de café enregistrent une hausse de 8,8%. 
+L’offre de coton-graine est estimée à 1.916.779 tonnes, enregistrant une baisse de 0,6% par rapport 
+à la campagne précédente (2022/2023), en raison not amment de la chute de 49,9% de l’offre de la 
+Côte d’Ivoire, du fait des attaques persistantes de jassides, ravageurs de la culture cotonnière et de 
+la faible performance de la filière au Burkina Faso où la production n’a augmenté que de 0,7%. Ces 
+résultats peu satisfaisants n’ont pas pu être compe nsés par le regain de dynamisme dans la filière 
+au Mali. 
+La quantité d’arachide récoltée au titre de la camp agne 2023/2024 s’est établie à 4.103.573 tonnes, 
+en hausse de 9,1% par rapport à l’année précédente, reflétant la croissance de la production dans 
+l’ensemble des Etats membres de l’Union, à l’exception du Niger où elle a reculé de 9,9%. 
+Le volume de noix de cajou récolté est ressorti à 1. 762.296 tonnes au cours de la campagne 
+2023/2024, en progression de 14,5% par rapport à la campagne précédente. Cette évolution est 
+imputable à la hausse des récoltes notée dans l’ens emble des pays producteurs de l’Union, 
+notamment la Côte d’Ivoire (+19,2%), en Guinée-Bissau (+4,2%) et au Bénin (+5,3%). 
+La production de caoutchouc s’est établie à 1.624.8 24 tonnes au cours de la campagne 2023/2024, 
+soit un accroissement de 21,9% par rapport à la pré cédente saison agricole, principalement en 
+raison de l’augmentation du nombre d’arbres arrivés à maturité. 
+ 
+ 
+[[page 12]] 
+11 
+ 
+Graphique 1 : Evolution des indices de production des principaux produits agricoles exportés par 
+l’Union (Base 100= 1999-2000) 
+ 
+Source : BCEAO 
+Les statistiques sur les activités extractives au c ours de l’année 2023 indiquent une hausse de la 
+production du pétrole, tandis que celle de l’or, des phosphates et de l’uranium est en baisse. 
+La quantité d’or extraite dans l’Union en 2023 est estimée à 210.616,1 kg, soit une légère baisse de 
+0,1%. Cette évolution est consécutive à la diminuti on de la production de 0,5% au Burkina (67.860 
+kg), de 7,1% au Sénégal (17.286 kg) et de 27,7% au Niger (2.424 Kg), atténuée par la hausse de la 
+production de 4,4% en Côte d’Ivoire (50.453 kg). Le niveau de la production au Mali, premier 
+producteur de l'UEMOA, est ressorti en hausse de 0,5% avec une production estimée à 72.593 Kg. 
+Les extractions de pétrole brut se sont élevées à 17 .107,5 milliers de barils en 2023, en hausse de 
+9,4% par rapport à 2022, sous l’effet essentiellemen t de l’augmentation de 15,6% de la production 
+en Côte d’Ivoire. 
+ 
+La production d’uranium exclusivement réalisée au Ni ger a enregistré une baisse de 44,1% en 
+2023, en ressortant à 1.130 tonnes. 
+La production des phosphates serait en repli de 2,5 %, ressortant à 3.358.699 tonnes en 2023. Ce 
+recul résulte de la baisse simultanée de l’offre en provenance des deux principaux pays producteurs 
+de l’Union, à savoir le Togo et le Sénégal. 
+Graphique 2 : Evolution des indices des productions minières et pétrolières (Base 100=2000) 
+ 
+ 
+Source : BCEAO 
+Par ailleurs, le taux d’inflation en moyenne annuell e dans l’Union s'est établi à 3,7% en 2023 contre 
+une réalisation de 7,4% en 2022. La décélération du niveau des prix en 2023 s’explique 
+essentiellement par la baisse des tensions sur les tarifs des produits alimentaires et, dans une 
+
+[[page 13]] 
+12 
+ 
+moindre mesure, un léger repli observé au niveau de la fonction « Logement » (+4,7 % contre +4,8 
+%). Quant à la composante « Transport », une accélér ation a été notée (+6,7 % contre +5,6 %). La 
+baisse des prix au niveau de la composante alimenta ire résulte essentiellement de la bonne 
+performance de la campagne agricole 2022/2023, avec une hausse de 17,0% de la production 
+céréalière. En conséquence, les coûts des produits céréaliers dans l’Union ont fortement décéléré 
+avec une progression de 1,4% en un an contre 19,4% en 2022. A ces facteurs, s’ajoute la baisse 
+des cours internationaux des principaux produits im portés par les pays de l’UEMOA, dont l’indice a 
+enregistré un recul de 9,8% au cours de l’année 202 3, après une hausse de 35,7 % un an plus tôt, 
+ce qui a conduit à la diminution de la contribution des produits importés à l’évolution de l’IHPC 
+(4,6% en 2023 contre 5,5% en 2022). 
+L’exécution budgétaire dans les Etats membres de l’ UEMOA, au cours de l’année 2023, s’est 
+traduite par une amélioration du déficit budgétaire , en raison d’une augmentation plus rapide des 
+recettes budgétaires et dons comparativement aux dé penses publiques. Dans ces conditions, le 
+déficit global, base engagements, dons compris, s’e st atténué de 1.404,8 milliards pour s’établir à 
+6.228,1 milliards à fin décembre 2023, soit 5,2% du PIB contre 7.632,9 milliards correspondant à 
+6,9% du PIB en 2022. 
+L’encours global de la dette extérieure des Etats m embres de l’Union s’est accru de 11,1% pour 
+s’établir à 4.386,2 milliards à fin décembre 2023, après une progression de 15,2% l’année 
+précédente. En pourcentage du PIB, la dette extérie ure représente 36,6% en 2023 contre 35,7% un 
+an plus tôt. 
+II- EVOLUTION DE LA BALANCE DES PAIEMENTS REGIONALE 
+ 
+ 
+Les transactions de l'UEMOA avec le reste du monde se sont soldées, au cours de l'année 2023, 
+par un déficit global de 3.530,4 milliards après cel ui de 3.343,1 milliards en 2022. Cette évolution 1
+résulte, essentiellement, de l'aggravation du défic it courant. Elle a conduit à un besoin de 
+financement de 10.078,6 milliards, partiellement co uverts par les flux nets de capitaux au titre du 
+compte financier (65,1%). 2
+Graphique 3 : Evolution du déficit courant et de ses composantes ( en milliards de francs CFA) 
+ 
+Source : BCEAO 
+2 Avec la méthodologie de la sixième édition, la convention de signe des rubriques du compte financier a changé. Les signes (-) correspondent à des accroissements 
+d'engagements et/ou des diminutions de créances. Quant aux signes (+), ils traduisent une réduction d'engagements et/ou augmentation des créances. 
+ 
+1 Les montants indiqués dans ce rapport sont en franc CFA, sauf indication contraire. 
+
+[[page 14]] 
+13 
+ 
+2.1- Compte des transactions courantes 
+ 
+Les transactions courantes, en 2023, se sont caract érisées par un accroissement du solde 
+déficitaire de 467,5 milliards pour s'établir à 11.488,5 milliards, après un niveau de 11.021,1 
+milliards en 2022. Rapporté au PIB, ce déficit du c ompte courant est ressorti à 9,4% en 2023, en 
+amélioration par rapport au niveau de 9,9% du PIB de 2022. 
+Graphique 4 : Evolution du déficit courant et de ses composantes en % du PIB 
+ 
+Source : BCEAO 
+L’augmentation du déficit du compte courant est ess entiellement imputable à la dégradation du 
+solde déficitaire des services ainsi que de celui d u compte de revenu primaire (revenus nets des 
+facteurs), conjuguée au repli de l'excédent du compt e de revenu secondaire (transferts courants 
+nets). 
+2.1.1 - Balance des biens et services 
+ 
+La balance des biens et services, structurellement déficitaire, s'est dégradée de 207,1 milliards, 
+dégageant un déficit de 11.759,4 milliards en 2023, en ligne notamment avec la détérioration du 
+solde des services de -7.306,3 milliards, atténuée par la réduction du déficit commercial de 687,4 
+milliards. 
+2.1.1.1 - Balance commerciale 
+Le déficit commercial s’est, en 2023, réduit de 687,4 milliards, pour s’établir à 4.453,1 
+milliards, en raison d’une baisse des importations de biens (-3,7%) plus importante que celle 
+des exportations (-1,2%). 
+2.1.1.1.1- Exportations de biens 
+Les exportations de biens ont diminué en 2023, en r apport notamment avec la réduction des 
+expéditions de coton (-33,5%) et de pétrole (-8,6%) , compensée par l’augmentation des ventes de 
+noix de cajou (+22,0%), de cacao (+9,4%), d’or (+4, 5%) et de caoutchouc (+3,1%). Les 
+exportations de coton ont été affaiblies par la chu te de l’offre, notamment au Bénin et au Burkina 
+Faso. Quant au repli des expéditions du pétrole, il est imputable essentiellement à la baisse des 
+ventes réalisées par la Côte d’Ivoire, en lien avec la tendance descendante des cours 
+internationaux. L’augmentation des expéditions de n oix de cajou est imputable à la l’accroissement 
+des ventes réalisées par la Côte d’Ivoire et le Bén in. S’agissant des exportations de Cacao, leur 
+augmentation résulte de l’accroissement des quantit és vendues par la Côte d’Ivoire, couplée à la 
+bonne orientation des cours. Quant à l’évolution de l’or, il est imputable à la bonne dynamique des 
+ventes au Burkina et au Mali, en raison de la hauss e des cours internationaux. Les exportations 
+totales de biens en valeur des pays de l'UEMOA se s ont établies à 20.378,1 milliards en 2023, en 
+baisse de 1,2% par rapport au niveau de 20.634,7 milliards de 2022. 
+
+[[page 15]] 
+14 
+ 
+Graphique 5 : Evolution de la part des principaux produits exportés (en % des exportations totales) 
+ 
+Sources : BCEAO, INS 
+ 
+● Les exportations d'or ont poursuivi leur tendance ascendante, entamée dep uis 2013, 
+ressortant à 7.192,8 milliards en 2023, soit une au gmentation de 5,0% par rapport à 2022. 
+Cette évolution s'explique essentiellement par la ha usse des cours de l’or en dépit de la 
+contraction des volumes expédiés. Les ventes à l’ex térieur d'or de l'Union ont été destinées 
+principalement à la Suisse (64,2%), à l'Afrique du Sud (22,6%) et aux Emirats Arabes Unis 
+(5,7%). L’or et les métaux précieux occupent la pre mière place des exportations de l’Union 
+avec une part de 29,3% en 2023, après 28,4% en 2022 . Les principaux exportateurs d’or 
+dans l’Union sont le Burkina, le Mali et la Côte d’Ivoire. 
+● Les expéditions des produits de cacao de l'Union ont connu une augmentation de 9,4% 
+en 2023, ressortant à 3.383,6 milliards, contre 3.0 94,5 milliards un an plus tôt. Cette 
+évolution reflète la hausse des cours de ce produit (+12,7%), couplée au renforcement des 
+volumes expédiés par la Côte d’Ivoire (+11,2%), du fait des repports des stocks de la 
+production de 2022. Les produits du cacao sont majo ritairement destinés à l'Union 
+Européenne (67% des ventes), en particulier, les Pa ys-Bas (24,7%), l’Allemagne (9,3%), la 
+France (8,3%) et la Belgique (7,5%). Le continent a méricain constitue la deuxième 
+destination des produits de cacao de l'Union (16,9% ), dont 10,7% pour les Etats-Unis. Le 
+cacao et ses dérivés occupent le deuxième rang des produits exportés par l'Union, avec 
+une part de 13,8% du total des ventes à l’extérieur en 2023 contre 12,6% en 2022. La Côte 
+d’Ivoire demeure le principal exportateur de ce produit dans l’Union. 
+● Les ventes des produits pétroliers ont baissé de 29,8% en 2023, pour s'établir à 671,8 
+milliards. Cette évolution s'explique essentielleme nt par l’orientation défavorable des cours 
+de l'or noir observés sur les marchés internationau x (-18,8%). L’Afrique constitue la 
+première destination des produits pétroliers de l'U nion, avec 64,0%, suivie du continent 
+européen (15,8%). Les produits pétroliers ont représ enté 9,6% des ventes totales de 
+l’UEMOA à l'extérieur de l'Union en 2023, en baisse de 0,9 point de pourcentage par 
+rapport à l’année 2022. Les principaux pays exportat eurs de produits pétroliers sont la Côte 
+d’Ivoire, le Sénégal et le Niger. 
+● Les exportations de coton, avec une part de 3,4% du t otal des exportations de 
+l’Union, ont connu une baisse de 34,6% pour ressortir à 80 2,8 milliards en 2023. Cette 
+baisse est imputable essentiellement au repli des c ours de cette spéculation, couplée à une 
+diminution des volumes expédiés dans pratiquement l ’ensemble des pays de l’Union, à 
+l’exception du Mali, du fait de la baisse de la pro duction notamment au Bénin et au Burkina 
+Faso. Les principaux pays de l'Union exportateurs d e ce produit sont le Bénin (44,5%), le 
+Burkina (22,2%), la Côte d'Ivoire (15,9%) et le Mal i (13,8%). Les exportations de coton sont 
+orientées principalement vers l'Asie (69,0%) et l'A frique (21,9%). La part de l'Europe dans 
+les ventes extérieures de coton est ressortie à 6,9%. 
+ 
+
+[[page 16]] 
+15 
+ 
+● Les exportations de caoutchouc , ressorties à 1.144,7 milliards en 2023, se sont ac crues 
+de 36,1% par rapport à leur niveau de 2022. L’essor des expéditions du caoutchouc est en 
+phase avec l’augmentation de la production, notamme nt en Côte d’Ivoire, du fait de 
+l'amélioration des rendements et des pratiques agri coles. La baisse des cours de cette 
+spéculation sur les marchés internationaux a exercé un effet modérateur ainsi que le 
+vieillissement des plantations, l'urbanisation et l a pénurie de main-d'œuvre, qui ont pesé 
+des risques sur la production. Le poids des ventes de caoutchouc dans le total des ventes à 
+l’extérieur est établi à 4,9% en 2023, après 4,7% e n 2022. Les ventes extérieures de 
+caoutchouc sont destinées essentiellement à l'Asie (66,1%) et à l'Europe (22,7%). 
+● Les ventes à l'extérieur de noix de cajou ont progressé de 21,0% en 2023 pour 
+ressortir à 878,1 milliards, représentant 3,7% des ventes totales de l’Union. Cette évolution 
+s'explique principalement par la hausse des volumes expédiés, du fait de la bonne tenue de 
+la production, en particulier, en Côte d’Ivoire (+2 3,7%) et au Bénin (+12,3%). La baisse des 
+cours internationaux de ce produit a affaibli la dy namique des exportations. Les expéditions 
+à l'extérieur de ce produit sont orientées principa lement vers l'Asie (85,7%). Ce produit est 
+principalement exporté dans l’Union par la Côte d’I voire (70,0%), la Guinée Bissau (14,3%), 
+le Burkina (8,1%) et le Bénin (7,6%). 
+● Les exportations de produits chimiques, composées ess entiellement d'acide 
+phosphorique, d'engrais, de produits pharmaceutiques et cosmétiques, se sont 
+établies à 264,7 milliards en 2023, en contraction de 43,9% par rapport à leur niveau de 
+2022. Cette évolution est le reflet de la diminution des prix internationaux des fertilisants, en 
+particulier, de l’acide phosphorique (-24,7%), et de s quantités exportées au profit de la 
+production locale d’engrais. La part des ventes ext érieures de produits chimiques dans les 
+exportations de l'Union s'est établie à 1,1% en 2023 , en baisse par rapport à leur poids de 
+2022 (1,9%). Une proportion prépondérante des expor tations de produits chimiques est 
+destinée à l’Afrique (65,3%), suivie du continent asiatique (30,0%). 
+● Les ventes d'uranium, provenant exclusivement du Niger, ont augmenté de 2 5,1% en 
+2023, pour s'établir à 123,9 milliards, rompant ain si de sa baisse amorcée depuis 2021. 
+Cette dynamique résulte d'une augmentation du prix du kilogramme d'uranium, en dépit de 
+la diminution du volume exporté par le Niger (-19,1 %). La part des expéditions d'uranium 
+dans les exportations de l'Union est ressortie à 0, 5% en 2023, contre 0,4% en 2022, soit 
+une baisse de 0,1 point de pourcentage. Les exporta tions d'uranium ont été orientées 
+exclusivement vers la France (100,0%) pour l'année 2023. 
+● Les autres produits d'exportation se sont repliés de 2,8% en 2023. Ils sont constitu és 
+essentiellement de produits du café, de l'arachide, des produits de la pêche, de l'huile de 
+palme, de l'amande de karité, du bois et des ouvrag es en bois. Ils concernent aussi la 
+banane, l'ananas, les phosphates, les cigarettes et l'oignon. Cette rubrique recouvre 
+également les réexportations , dont la part dans les ventes extérieures de l'Union s'est 3
+établie à 6,4% en 2023 contre 6,2% en 2022. 
+La répartition géographique des exportations de l'Union montre que celles-ci sont destinées 
+principalement à l'Europe (41,7%), à l'Afrique (25,8%), à l'Asie (20,8%) et à l'Amérique (4,9%). 
+Les ventes extérieures de biens de l'Union vers l'Europ e ont diminué de 3,2% pour s'établir à 
+8.493,7 milliards en 2023, contre 8.770,4 milliards en 2022. Cette évolution est imputable 
+essentiellement à la baisse des expéditions d'or et de cacao vers cette destination. La part de 
+l'Europe dans le total des exportations de l'UEMOA se répartit entre l'Union Européenne pour 
+20,2% et les autres pays européens, pour 21,5%. La Suisse, les Pays-Bas et la France demeurent 
+les principaux clients de l'Union, en accueillant r espectivement 19,9%, 6,0% et 3,6% des 
+exportations au cours de la période sous revue. 
+La part des ventes extérieures à destination du contin ent africain s'est établie à 29,3% en 
+2023, contre 27,2% en 2022, soit une augmentation de 2,1 points de pourcentage. Les 
+expéditions de l'Union vers les autres pays d’Afriqu e sont dominées par les produits pétroliers 
+3 Les produits de réexportation sont principalement constitués de produits alimentaires, de véhicules 
+d'occasion et de cigarettes. 
+[[page 17]] 
+16 
+ 
+(25,8%), notamment en direction du Ghana (21,7%) et du Nigeria (18,5%), l'or (21,7%) destiné à 
+l'Afrique du Sud (99,9%) et les produits chimiques (8,7%) à destination principalement du Ghana 
+(31,0%), du Nigéria (16,9%) et de la Guinée (12,1%) . En particulier, les produits de l'Union exportés 
+vers les autres Etats de la CEDEAO hors UEMOA sont principalement orientés vers le Nigeria 
+(83,2%) et le Ghana (7,6%). 
+La part des exportations de marchandises de l'Union en direction de l'Asie est ressortie 
+quasi-stable, passant de 20,4% en 2022 à 20,3% en 2 023. Par pays, les ventes sont 
+principalement destinées à l'Inde et à la Chine, don t les poids relatifs dans les exportations à 
+destination de l’Asie sont respectivement de 24,0% et 16,7% en 2023. Les exportations à 
+destination du continent asiatique sont constituées principalement de l'anacarde (23,4%), du 
+caoutchouc (19,7%), du coton (11,3%, de l'or (9,8%) , du cacao (8,6%), de produits chimiques 
+(6,6%), ainsi que du phosphate (3,7%). L'or est pri ncipalement exporté aux Emirats Arabes Unis 
+(88,1%). Les produits chimiques et l’anacarde sont principalement expédiés en Inde, avec des 
+parts respectives de 98,8% et 29,8% des ventes extér ieures totales de ces produits. Le coton est 
+vendu dans ce continent principalement au Pakistan (19,3%). 
+La part de l'Amérique dans les ventes extérieures de l' Union s'est établie à 4,9% en 2023, en 
+diminution de 0,8 point par rapport à 2022. Les proportions des exportations en direction des 
+Etats-Unis et du Canada sont ressorties respectivem ent à 3,2% et 0,8% en 2023 contre 3,8% et 
+0,8% en 2022. Les exportations de l'Union à destina tion du continent américain sont composées de 
+cacao (59,7%), de caoutchouc (11,8%), et de produits de la pêche (3,8%). 
+L'analyse des parts des exportations par pays fait ress ortir la prédominance de la Côte 
+d'Ivoire, qui représente 42,3% des ventes extérieures de l' Union en 2023, tout comme en 2022, 
+suivi du Sénégal (13,8% contre 15,2%), du Mali (13, 8% contre 13,6%) et du Burkina (13,1% contre 
+13,5%). Les parts du Bénin et du Togo ressortent re spectivement à 10,0% et 3,9% en 2023 contre 
+9,4% et 3,7% en 2022. La part du Niger est retombée à 2,5% en 2023 (-0,2 pdp). La part de la 
+Guinée-Bissau est restée stable à 0,6%. 
+ 
+Tableau 1 : Part des pays membres dans les exportations de l’UEMOA (en %) 
+ 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 
+Bénin 7,7 9,5 7,1 7,5 8,5 11,4 10,1 9,4 9,6 9,4 10 
+Burkina 10,4 10,2 10 12 12,4 13,5 13 15,2 15,0 13,5 13,1 
+Côte 
+d'Ivoire 46,9 48,1 49,6 46,2 45,5 40,7 41,9 39,2 40,4 41,4 42,3 
+Guinée-
+Bissau 0,6 0,6 1,1 1,2 1,3 1,2 0,8 0,7 0,8 0,6 0,6 
+Mali 11,2 10,3 11,5 12 11,1 12,2 12,2 15 12,9 13,5 13,8 
+Niger 6,2 5,4 4,6 4,4 4,6 4,1 3,7 3,5 3,2 2,7 2,5 
+Sénégal 11,1 11 11,8 12,3 12,7 13,2 14,8 13,1 14,5 15,2 13,8 
+Togo 5,9 4,9 4,3 4,4 3,9 3,7 3,5 3,8 3,4 3,7 3,9 
+Total 100 100 100 100 100 100 100 100 100 100 100 
+Source : BCEAO 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 18]] 
+17 
+ 
+Encadré 1 - Poids des exportations d’or dans les échanges extérieurs de l'UEMOA 
+La production d'or est réalisée dans la plupart des pays de l'UEMOA, notamment au Burkina, en 
+Côte d'Ivoire, au Mali, au Niger et au Sénégal. Des activités marginales sont observées au Bénin, 
+en Guinée-Bissau et au Togo. Avec la forte progress ion des cours internationaux (+15,7% entre 
+2020 et 2023), en raison de la dynamique de la deman de des pays émergents, les exportations du 
+métal jaune ont connu une hausse considérable, fais ant de cette spéculation la première source de 
+recettes d'exportation de la zone au cours des cinq dernières années. 
+ Graphique 6- Evolution des exportations d’or des pays de l’UEMOA 
+ 
+ Sources : BCEAO, Statistiques douanières 
+Depuis 2014, le rythme de progression des exportati ons d’or est essentiellement imputable aux 
+regains des activités aurifères, avec l'entrée en pr oduction de plusieurs mines, notamment au 
+Burkina, en Côte d'Ivoire, au Mali et au Sénégal. L eur part dans le total des exportations de l’Union 
+a également suivi cette tendance, particulièrement en 2020 où avec la crise sanitaire de la 
+Covid-19, la part des recettes d’exportations du mé tal jaune s’est établie à 32,2%, confirmant ainsi 
+le statut de cette spéculation comme “valeur refuge”, notamment en période de crise. 
+ 
+En effet, le cours de l’or a progressé de l’ordre d e 24,5% au durant l'année 2020, dans un contexte 
+marqué par une récession mondiale, en raison de la pandémie de la Covid-19. De même, les cours 
+de l’or s’étaient envolés à la suite de la crise fi nancière de 2008 et des dettes publiques au sein de 
+la zone Euro. 
+En 2023, l’or a représenté 29,7% du total des vente s de l’Union à l’extérieur avec une croissance 
+de 4,5% par rapport à 2022. Les recettes d’or constituent donc une importante source 
+d’atténuation du déficit commercial, avec un effet é valué à près de 5,5 points de 
+pourcentage du PIB de l’Union au cours des cinq derniè res années, et un pic à 6,4 points en 
+2020. En effet, hors recettes d'exportations d'or, le déf icit commercial serait en moyenne de 8,2% 
+du PIB sur la période 2019-2023. La prise en compte des recettes aurifères sur cette période 
+ramène le déficit de la balance de biens à 2,3% du PIB, soit un gain de 5,9 points de pourcentage 
+du PIB. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[[page 19]] 
+18 
+ 
+ 
+Graphique 7- Evolution du déficit commercial de l’UEMOA avec et sans recettes d’exportations d’or 
+ 
+ Sources : BCEAO, Statistiques douanières 
+ 
+2.1.1.1.2 - Importations de biens 
+Les importations de biens en valeur FOB de l'Union en 2023 se sont repliées par rapport au 
+niveau enregistré en 2022, en liaison avec l'allègement des factures alimentai res (-22,5%) et 
+pétrolières (-6,7%), consécutif à la détente des pr ix à l’international. Les importations de biens en 
+valeur FOB de l'Union sont ressorties à 24.831,3 mil liards en 2023, après un niveau de 25.775,2 
+milliards en 2022, soit une baisse de 3,7%. 
+Graphique 8: Evolution de la part des principaux produits importés (en %) 
+ 
+Sources : BCEAO, INS 
+● Les importations de produits alimentaires et autres biens de consommation courante 
+ont diminué de 14,4% en 2023 par rapport à leur niv eau de 2022, notamment en raison de 
+la baisse des cours internationaux des produits ali mentaires importés de 11,1% en 2023. A 
+cela s’ajoute l’augmentation de la production de c éréales enregistrée dans l’UEMOA 
+(+16,9%) lors de la campagne agricole 2022/2023, ay ant induit un repli du volume des 
+produits alimentaires importés de 3,3%. La part des achats extérieurs de biens de 
+consommation est ressortie à 29,5% en 2023 contre 33 ,1% en 2022. Ce niveau élevé des 
+importations de biens de consommation reflète la dép endance des Etats de l'UEMOA vis -à 
+-vis de l'extérieur. Les achats à l’extérieur de pr oduits alimentaires ont baissé de 23,7% par 
+rapport à leur niveau de l'année précédente. L'orien tation baissière des importations de 
+produits alimentaires est imputable principalement à la réduction des achats à l'extérieur en 
+riz (-32,1%), en produits de laiterie (-30,8%) et en blé (-30,5%). Les importations de blé 
+proviennent essentiellement de l’Europe (96,2%) not amment la France (48,1%), la Russie 
+(14,2%) et l’Ukraine (4,2%). Le continent asiatique, avec une part relative de 95,7%, est la 
+
+[[page 20]] 
+19 
+ 
+principale zone de provenance du riz importé dans l ’Union. Celles-ci proviennent en 
+particulier de l’Inde (60,1%) et de la Thaïlande (9 ,3%). Les produits de laiterie sont fournis 
+principalement par l'Europe (59,0%) et l'Afrique (12,2%). 
+ 
+Graphique 9 : Evolution de la structure des importations des produits alimentaires 
+ 
+ 
+Sources : BCEAO, INS 
+● Les importations de produits pétroliers de l'Union se s ont contractées de 6,7% par 
+rapport à leur niveau de 2022 pour ressortir à 6.93 4,2 milliards en 2023, dans un contexte 
+de régression des cours du pétrole sur le marché int ernational (-18,8%). Comparés aux 
+acquisitions totales, les produits énergétiques imp ortés ont représenté 24,0%, en repli de 
+0,6 point de pourcentage par rapport à leur poids de 2022. La facture énergétique occupe le 
+premier rang des importations de biens de l'Union. 
+● Les importations de biens d’équipement , composées principalement de machines et 
+appareils mécaniques, de machines et appareils élec triques ainsi que de matériels de 
+transport ont progressé, en 2023, de 15,7% pour s'é tablir à 6.606,1 milliards, après un 
+niveau de 5.710,9 milliards en 2022. Cette évolutio n est imputable à la poursuite des 
+activités d’exploration pétrolières et gazières, no tamment au Sénégal, et les travaux de 
+construction de pipeline Niger-Bénin. Les achats de biens d’équipement occupent le 
+deuxième rang des acquisitions de biens de l'Union, avec une part estimée à 22,8% contre 
+18,9% un an auparavant. Les biens d'équipement prov iennent principalement du continent 
+asiatique (51,1%) notamment de la Chine (33,3%). L' importance des achats extérieurs 
+effectués en Chine reflète les efforts de ce pays e n matière de développement 
+technologique et d'élargissement de son tissu indus triel. La part des acquisitions de biens 
+d'équipement effectuées en Europe s'est fixée à 33, 5%, notamment des pays de la zone 
+euro (24,7%). Le poids des acquisitions de biens d' équipement en provenance du continent 
+américain s'est, pour sa part, établi à 6,8% dont 4, 9% représentent celui des importations 
+venant des Etats-Unis. 
+● Les achats de biens intermédiaires , composés en grande partie de matériaux de 
+construction et de produits chimiques, ont fléchi d e 5,8% en 2023 pour s'établir à 5.141,1 
+milliards contre 5.457,0 milliards en 2022. Leur pa rt dans les acquisitions totales est 
+estimée à 17,8% au cours de la période sous revue c ontre 18,1% en 2022, soit une 
+diminution de 0,7 point. Les achats à l'extérieur de biens intermédiaires occupent le 
+troisième rang des achats à l’extérieur de l’Union et sont effectués essentiellement en Asie 
+(39,6%), notamment en Chine (26,0%), en Afrique (28,9%) et en Europe (25,2%). 
+ 
+ 
+
+[[page 21]] 
+20 
+ 
+L'origine géographique des importations de l'Union con firme la perte du poids de l'Europe, 
+qui est passée au second rang des fournisseurs de l 'Union derrière l’Asie, avec une part estimée à 
+35,1% en 2023, contre 36,2% en 2022, soit une baiss e de 1,1 point de pourcentage. Les achats de 
+l'Union sur ce continent sont effectués notamment d ans les pays de la Zone euro (23,5%), 
+principalement la France qui concentre environ 9,9% du total des importations de l’Union. Les 
+achats extérieurs effectués auprès de l'Europe au c ours de l'année 2023 sont composés pour 
+l'essentiel de produits pétroliers raffinés (26,6%) , de biens d'équipement (23,9%), de biens 
+intermédiaires (12,3%) ainsi que de produits alimentaires (14,9%), notamment les céréales (5,3%). 
+ 
+La part des achats à l’extérieur de l'Union en provenance du continent asiatique s'est établie 
+à 35,4% en 2023, en recul de 1,3 point par rapport au poids enregistré en 2022. Les 
+approvisionnements de l'Union en provenance de ce c ontinent proviennent essentiellement de la 
+Chine (16,2%) qui est devenue, depuis 2016, le premier fournisseur de l'Union. 
+La part des importations de l'Union en provenance du co ntinent africain est ressortie à 
+19,7% en 2023 contre 17,1% un an auparavant, soit un e progression de 2,6 points de 
+pourcentage. Le Nigeria demeure le premier fourniss eur africain de l'Union avec une part de 8,8% 
+du total des importations de la zone. La part des importations de l'Union en provenance des autres 
+pays africains s'est établie à 8,6% en 2023 contre 7,5% en 2022. 
+En ce qui concerne les autres pays de la CEDEAO, leur poids dans les importations totales 
+s’est accru en 2023, s'établissant à 11,0% contre 9 ,5% en 2022. Les marchandises achetées à 
+partir des autres pays de cette zone portent notamm ent sur les produits énergétiques (80,4%), les 
+biens intermédiaires (8,1%) et les produits aliment aires (3,2%). La Côte d'Ivoire et le Sénégal sont 
+les premières destinations des produits en provenan ce des autres pays de la CEDEAO en 2023. 
+Les principaux pays fournisseurs sont le Nigeria et le Ghana, avec des parts respectives estimées 
+à 80,1% et 18,4% en 2023 contre 77,0% et 14,4% en 2 022. Les achats extérieurs des pays de 
+l'Union en provenance de ces deux pays sont composé s essentiellement de produits 
+énergétiques, de matières plastiques et d'appareils mécaniques. 
+Les acquisitions de biens en provenance du continent américain ont reculé de 0,6 point de 
+pourcentage en 2023 par rapport à 2022. En effet, la part des achats extérieurs de l'Union 
+effectués en Amérique est ressortie à 7,8% en 2023 contre 8,4% un an auparavant. Les 
+importations en provenance de ce continent sont com posées principalement de produits 
+alimentaires (28,4%) notamment le bétail, la viande et poissons (38,8%), le sucre (26,3%) 
+particulièrement en provenance du Brésil (96,6%), e t les céréales (22,4%), mais également de 
+biens d'équipement et intermédiaires (32,2%) ainsi que de produits pétroliers raffinés (25,6%). 
+L'analyse des parts des pays dans les importations fait ressortir une prédominance de la Côte 
+d'Ivoire, qui concentre 32,4% des achats à l'extéri eur de l'Union en 2023, contre 32,0% en 2022, 
+suivi du Sénégal (21,5% contre 21,8%), du Mali (12, 5% contre 12,8%) et du Burkina (11,6% contre 
+11,4%). 
+Tableau 2 : Parts des importations par pays membres de l’UEMOA 
+ 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 
+Bénin 8,8 11,2 8,5 9,7 10,6 11,5 10,4 9,5 9,7 8,8 9,4 
+Burkina 12,8 10,5 10,2 11,3 11,8 11,5 11,2 10,4 10,1 11,4 11,6 
+Côte d'Ivoire 31,4 31,3 33,3 30,9 30 29,3 29,1 29,7 31,3 32 32,4 
+Guinée-Bissau 0,6 0,8 0,8 0,9 1,1 0,9 1 1,0 0,9 0,8 0,8 
+Mali 11,2 11,5 12,6 13,7 13 12,4 13,5 13,6 13,6 12,8 12,5 
+Niger 7,5 8,1 8,2 7,3 7,5 7,6 7,7 8,3 7,7 7 5,9 
+Sénégal 19,6 19,2 18,7 18,4 20,4 21,3 21,6 21,6 21,0 21,8 21,5 
+Togo 8,1 7,4 7,7 7,7 5,7 5,6 5,5 6 5,8 5,4 5,8 
+TOTAL UEMOA 100,0 100,0 100,0 100,0 100,0 100,0 100,0 100,0 100,0 100,0 100,0 
+Source : BCEAO 
+ 
+[[page 22]] 
+21 
+ 
+2.1.1.2 - Balance des services 
+Le déficit du compte des services s'est détérioré, en raison de la hausse de la facture du fret 
+et de la dynamique des importations induite par la po ursuite des grands projets 
+d’investissement dans l’Union. 
+Le déficit de la balance des services de l'Union s' est creusé pour ressortir à 7.306,3 milliards en 
+2023 (+14,0%). Cette évolution est atténuée par l’a ugmentation des recettes touristiques (+5,6%), 
+en lien avec la poursuite des grands projets d’inve stissement à fort contenu en importation des 
+services d'ingénierie. 
+Graphique 12 : Evolution de la structure des services nets (en milliards de FCFA) 
+ 
+Source : BCEAO 
+Structurellement, les principales recettes au titre des services proviennent du tourisme et des 
+prestations fournies aux représentations diplomatiq ues ou ambassades. Quant aux dépenses de 
+services, elles sont constituées des frets, de l’assurance et des autres services aux entreprises. 
+Le solde déficitaire des services de transport est ressorti à 5.611,4 milliards en 2023 contre 4.968,4 
+milliards une année plus tôt, soit une hausse de 12 ,9%, en liaison essentiellement avec 
+l'accroissement des autres services aux entreprises (+16,5%) et des dépenses liées au fret 
+(+7,2%). 
+Le solde de la rubrique « Voyages », retraçant les recettes nettes du tourisme s’est accru de 7,9% 
+en 2023 pour s’établir à 168,2 milliards contre 155 ,9 milliards en 2022. Cette situation reflète 
+notamment le dynamisme de l’activité touristique de l’Union qui poursuit son redressement depuis 
+la crise sanitaire de la Covid-19. 
+Le déficit des autres services est ressorti à 1.863 ,1 milliards en 2023 contre 1.599,3 milliards 
+enregistrés un an plus tôt. Cette évolution s'expli que par l’augmentation des dépenses au titre des 
+services spécialisés sollicités auprès des non-rési dents par les entreprises des secteurs des 
+industries extractives et des B.T.P, en lien avec la réalisation des grands projets pétroliers et miniers 
+dans l’Union, conjuguée à la consolidation de l’act ivité économique après la crise sanitaire de la 
+Covid-19. 
+2.1.2 - Revenu primaire 
+ 
+Le revenu primaire représente les flux financiers qui revi ennent aux unités institutionnelles, 
+en contrepartie de leur contribution à la production ou à la suite de la fourniture d'actifs 
+financiers et de la location de ressources naturelles à d'autres unités institutionnelles. 
+Le solde déficitaire du compte du revenu primaire e st ressorti à 3.557,2 milliards en 2023, contre 
+3.432,3 milliards une année plus tôt. Cette dégrada tion s’explique essentiellement par 
+l'accroissement des paiements d'intérêts au titre d e la dette publique, atténué par la baisse des 
+autres revenus primaires, notamment les versements de dividendes. 
+
+[[page 23]] 
+22 
+ 
+Graphique 11 : Evolution du revenu primaire et des dividendes versés (en milliards de FCFA) 
+ 
+Source : BCEAO 
+Les intérêts versés sur la dette extérieure se sont établis à 1.583,4 milliards en 2023, après 1.071,0 
+milliards en 2022. Le ratio des paiements d'intérêt de la dette extérieure sur les sorties nettes des 
+revenus primaires ressort à 44,5% contre 31,2% en 2 022, soit une hausse de 13,3 points de 
+pourcentage. Cette tendance s'explique essentiellem ent par le niveau soutenu du service de la 
+dette des Etats de l'Union, reflétant le recours des pays à des emprunts extérieurs pour financer les 
+projets d'investissement public. 
+La rémunération des salariés, qui englobe notamment les salaires versés aux travailleurs 
+saisonniers à l'extérieur et au personnel local des entités extra-territoriales (Ambassades et 
+Organismes internationaux) est ressortie excédentaire de 44,6 milliards en 2023 contre un déficit de 
+56,6 milliards en 2022. 
+2.1.3 - Revenu secondaire 
+ 
+Le compte du revenu secondaire présente les transferts c ourants entre résidents et 
+non-résidents. Le solde excédentaire du compte de reven u secondaire s'est réduit, en lien 
+essentiellement avec la baisse des appuis budgétaire s reçus par l'Administration Publique, 
+atténuée par l’augmentation des transferts nets en faveur du secteur privé. 
+ 
+Le solde créditeur du compte du revenu secondaire s 'est replié de 135,5 milliards pour se situer à 
+3.828,1 milliards en 2023, en lien essentiellement avec la diminution des appuis budgétaires nets 
+en faveur de l'Administration Publique (-30,0%), at ténuée par les entrées au titre des transferts de 
+fonds reçus des travailleurs migrants (+3,9%). 
+Le recul des transferts en faveur du secteur public s'explique par la baisse des appuis, au titre de la 
+coopération internationale, reçus par les pays de l'Union. Ces appuis sont ressortis à 763,6 milliards 
+en 2023 contre 1.090,5 milliards une année plus tôt .Les transferts nets en faveur du secteur privé 
+se sont établis à 3.064,5 milliards en 2023 contre 2.873,1 milliards en 2022, soit une hausse de 
+6,7%. Cette évolution s'explique notamment par l’ac croissement des autres transferts courants et la 
+bonne tenue des transferts nets de fonds des travailleurs migrants. 
+ 
+ 
+ 
+
+[[page 24]] 
+23 
+ 
+Encadré 2- Evaluation des transferts de fonds des migrants dans l'UEMOA 
+La BCEAO procède au suivi des transferts de fonds d es travailleurs migrants, dans le cadre de 
+l'élaboration de la balance des paiements. En effet , ces flux sont intégrés dans l'évaluation du 
+compte de revenu secondaire . Les données collectées montrent que les transferts de fonds des 4
+travailleurs migrants sont en augmentation régulièr e depuis plusieurs années, à l'exception de 
+2009, où ils ont chuté de 6,6% en ligne avec la cri se financière de 2008, qui a engendré la 
+récession économique dans les pays développés et les pertes d'emplois qui s'en sont suivies. 
+ 
+Ces fonds sont estimés sur la base des transferts ba ncaires et des flux recensés auprès des 
+sociétés de transfert rapide d'argent. Toutefois, c ompte tenu de l'origine et de la nature de ces 
+transactions, des proportions plus ou moins importa ntes, selon les pays, échappent à ces circuits 
+formels. Pour pallier ces insuffisances, la BCEAO a organisé des enquêtes sur les envois de 
+fonds des travailleurs migrants auprès des ménages dans les huit (8) pays membres de l'Union 
+entre 2011 et 2012. 
+ 
+L'objectif était de collecter des informations pouv ant permettre d'améliorer la connaissance des 
+flux des transferts de fonds des travailleurs migra nts, en vue d'une meilleure prise en compte de 
+ces flux dans le cadre de l'élaboration des statist iques de la balance des paiements et la 
+formulation des politiques économiques des pays mem bres de l'UEMOA. Il ressort de ces 
+enquêtes, qu'en moyenne, plus de 17% des transferts de fonds des migrants reçus dans les pays 
+de l'UEMOA transitent par des circuits informels, à travers notamment le système dit fax, les 
+voyageurs et autres. 
+ 
+En plus des améliorations de l'évaluation globale d es flux consécutives à la réalisation des 
+enquêtes, d’autres cadres de mesure de ces transfer ts ont été définis pour le suivi des échanges 
+intra-communautaires. En effet, les travaux de la C ellule sous-régionale chargée de la 
+réconciliation des échanges intra-UEMOA permettent chaque année d'établir une matrice des 
+flux des envois de fonds des travailleurs migrants intra-régionaux. 
+ 
+Les envois de fonds des travailleurs migrants const ituent une source importante de financement 
+extérieur des économies de l'Union, en termes notam ment de lissage de la consommation des 
+ménages. En effet, les enquêtes menées dans les pay s de l'UEMOA révèlent que plus de la 
+moitié des envois reçus est consacrée à des dépense s de consommation. En effet, selon les 
+résultats des enquêtes, plus de la moitié des fonds reçus sont affectés aux dépenses de 
+consommation (54,6%), suivie des investissements im mobiliers (15,8%), des autres 
+investissements (5,5%), ainsi que des dépenses d'éd ucation (6,4%) et de santé (3,4%). Les 
+événements familiaux et religieux mobilisent 8,7% d es réceptions de fonds des travailleurs 
+migrants. 
+ 
+Par ailleurs, avec un niveau annuel moyen d'environ 4% du PIB au cours des dix dernières 
+années, ces flux financiers contribuent à l'atténuat ion du déficit des transactions courantes 
+comme le montre le graphique ci-après. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4 Ce poste de la balance des paiements recense les aides budgétaires, les aides alimentaires en nature et en espèces, les transferts de fonds des travailleurs 
+migrants, les transferts courants reçus par les ONG, etc. 
+ 
+[[page 25]] 
+24 
+ 
+Graphique 12 : Evolution des transferts de fonds des migrants (TFM) et du déficit courant 
+Source : BCEAO 
+Le Sénégal a reçu, en moyenne, près de la moitié (46,8%) des flux communautaires de transferts 
+de fonds des migrants sur la période 2014-2023. Ce pays est suivi du Mali (21,2%), du Togo 
+(9,6%) et du Burkina (8,1%). L'importance de la pop ulation de migrants ressortissants de ces 
+Etats explique notamment leurs positions dans l'Union. 
+ 
+Graphique 13 : Evolution des transferts de fonds reçus des migrants dans l'UEMOA (en milliards de FCFA) 
+ 
+Source : BCEAO 
+Les ressources proviennent en majorité de l'Europe (65,4%), principalement de la zone euro 
+(56,8%) . Le continent africain constitue la deuxième source des transferts de fonds des migrants 5
+pour les pays de l'Union, avec 20,3% de l'ensemble des flux reçus, dont 3,5% des autres pays de 
+la CEDEAO-hors UEMOA et 6,1% en provenance de la zone CEMAC. 
+ 
+2.2- Compte de capital 
+ 
+Le compte de capital retrace les flux relatifs aux remi ses de dettes, aux dons-projets 
+destinés au financement des investissements et aux acquisitions et cessions d'actifs non 
+financiers non produits (terres, ressources du sous-sol, brevets, licences d'exploitation, 
+droits d'auteurs, marques commerciales, etc.). 
+L'excédent du compte de capital est ressorti à 1.40 9,9 milliards, en hausse de 2,7% par rapport à 
+2022, en raison essentiellement d’une hausse des transferts en capital au secteur privé, atténué par 
+la baisse des dons-projets reçus par les Etats membres de l’UEMOA. 
+5 La France et l’Italie fournissent respectivement 26 ,3% et 24,1%, soit environ la moitié des fonds 
+reçus. 
+
+[[page 26]] 
+25 
+ 
+2.2.1 - Acquisitions ou cessions d'actifs non financiers non produits 
+ 
+Le déficit du solde des transactions au titre des ac quisitions ou cessions d'actifs non financiers non 
+produits, traditionnellement faible, est ressorti à 46,2 milliards en 2023, contre 9,4 milliards l’anné e 
+précédente. 
+2.2.2 - Transferts en capital 
+Les transferts en capital ont augmenté de 5,3% d'un e année à l'autre, passant de 1.382,5 milliards 
+en 2022 à 1.456,1 milliards en 2023, en liaison pri ncipalement avec la hausse des transferts en 
+capital au secteur privé (+35,0%), atténuée par le repli (-6,9%) des dons-projets reçus par les Etats 
+membres de l’UEMOA. 
+Les dons-projets reçus proviennent de plusieurs par tenaires, notamment le Fonds Européen de 
+Développement, l'Agence Française de Développement, le Fonds Africain de Développement, la 
+Banque Mondiale, les Pays-Bas, l'Allemagne, la Banq ue Islamique de Développement, du 
+Danemark, la Chine, la Coopération Suisse, la Belgiq ue et les divers autres partenaires bilatéraux 
+et multilatéraux. Ces appuis financiers sont essent iellement destinés aux secteurs de l'agriculture, 
+des infrastructures, des télécommunications et de l a sécurité. Ils sont passés de 963,2 milliards en 
+2022 à 897,2 milliards en 2023. 
+Les transferts en faveur des autres secteurs, notam ment les Organisations Non Gouvernementales 
+(ONG) et les ménages, ont progressé pour ressortir à 553,7 milliards en 2023 contre 410,1 milliards 
+une année plus tôt. Les appuis à ces Organisations sont essentiellement orientés vers les activités 
+de lutte contre la pauvreté ainsi que la constructi on d'infrastructures d’éducation dans certains pays 
+de l'Union. 
+Le besoin de financement appréhendé par le cumul des soldes des transactions courantes et de 
+capital est ressorti à 10.078,6 milliards en 2023, contre 9.647,9 milliards en 2022, soit une hausse 
+de 4,5%. Il a été couvert à hauteur de 65,1% par le s entrées nettes de capitaux au titre du compte 
+financier, évaluées à 7.017,4 milliards en 2023, contre 6.864,9 milliards en 2022. 
+2.3 - Compte financier 
+ 
+Le compte financier, présenté selon l'optique analyt ique, englobe les acquisitions nettes 
+d'actifs financiers et les accroissements nets de pass ifs vis-à-vis des non-résidents. Il 
+retrace les comportements d’investissement et de finan cement des résidents. Ce compte 
+décrit comment le besoin (capacité) de financement de l'économie a été couvert (utilisé). 
+Il est composé des investissements directs, des inve stissements de portefeuille, des dérivés 
+financiers et des autres investissements. 
+Les transactions du compte financier en 2023 se son t traduites par une hausse des engagements 
+au titre des investissements directs étrangers et de s « autres investissements », atténuée par une 
+forte baisse des investissements de portefeuille, e n lien avec l'absence d’émission d’eurobond par 
+les pays membres de l’Union. 
+2.3.1 - Investissements directs 
+ 
+Les investissements directs sont constitués de nouve lles prises de participation dans le 
+capital des sociétés résidentes, des bénéfices réinve stis ainsi que des dettes et créances 
+entre entreprises apparentées. 
+Les flux nets d’IDE se sont établis à 5.526,0 milli ards en 2023, contre 4.238,2 milliards un an plus 
+tôt, soit une augmentation de 30,4%, en lien notamm ent avec la poursuite de l'exécution de grands 
+projets dans l’Union, notamment la construction du pipeline Niger-Bénin, le projet pétrolier 
+Sangomar et le projet gazier GTA (Grand Tortue Ahme yim) au Sénégal et les travaux d’extension 
+du champ pétrolier baleine en Côte d’Ivoire. Cette évolution traduit principalement la hausse des 
+entrées nettes au titre d'instruments de dette (+1. 025,5 milliards), conjuguée avec l’augmentation 
+des entrées nettes sous forme de titres de participation (+262,3 milliards). 
+Rapportés au PIB, les flux nets d'investissements d irects étrangers en direction des pays de 
+
+[[page 27]] 
+26 
+ 
+l'UEMOA sont ressortis à 4,5% en 2023, en progressi on de 0,7 point de pourcentage par rapport à 
+2022. Ces flux financiers ont représenté respective ment 1,9% et 1,1% du PIB en 2023 pour le 
+continent africain et pour l'ensemble des pays en développement. 
+Graphique 14 : Evolution comparée du taux d'investissement direct dans l'UEMOA et dans les pays en 
+développement (en % du PIB) 
+ 
+Source : BCEAO à partir des données de la CNUCED 
+L’encours des IDE reçus dans l’Union à fin 2023 est constitué de 50,1% de titres de participation et 
+de 49,9% d'instruments de dettes. Une grande partie de ce stock de capitaux est destinée au 
+secteur des industries extractives (52,6%), suivi de celui de l'intermédiation financière, des 
+assurances et retraite (16,9%), des industries manuf acturières (8,6%), du commerce (5,4%), du 
+transport (4,7%), de la communication (3,6%) et de la construction (3,4%). 
+Les capitaux d’investissement direct proviennent es sentiellement de la France (17,0%), du Canada 
+(15,3%), des Pays-Bas (5,2%), de l’Afrique du Sud ( 4,9%), du Maroc (4,4%), des Îles Vierges 
+Britanniques (3,1%), de la Chine (2,9%), du Royaume -Uni (2,8%), de l'Australie (2,6%) et de la 
+Turquie (2,1%). 
+2.3.2 - Investissements de portefeuille 
+ 
+Les principales opérations composant les investisseme nts de portefeuille concernent les 
+transactions sur titres de participation, représentant mo ins de 10,0% du capital social de la 
+société concernée et celles relatives aux titres de créa nces à court et à long termes, 
+notamment les bons de trésor, les obligations et les billets de trésorerie. 
+Les transactions au titre des investissements de po rtefeuille se sont traduites par des sorties nettes 
+de 112,4 milliards en 2023, après les entrées nette s de 33,2 milliards en 2022. Cette évolution est 
+principalement attribuable aux remboursements des engagements antérieurs (185,6 milliards) 
+et à l’absence d’émissions d’euro-obligations par les Etats de l’Union. 
+2.3.3 - Dérivés financiers 
+ 
+Un dérivé financier, aussi appelé contrat dérivé, est un instrument financier dont le prix 
+dépend de la valeur d’un ou de plusieurs actifs sous- jacents (matières premières, devises, 
+actions et obligations, par exemple). Les transactions sur les dérivés financiers se sont soldées 
+par des entrées nettes de 3,1 milliards en 2023, ap rès des sorties nettes de 5,7 milliards 
+enregistrées en 2022. 
+ 
+ 
+
+[[page 28]] 
+27 
+ 
+2.3.4 - Autres investissements 
+ 
+Les autres investissements portent principalement sur l es crédits commerciaux, les 
+numéraires et dépôts, les prêts autres que ceux relevant des IDE et des investissements de 
+portefeuille, particulièrement les opérations liées à l 'endettement public et les autres 
+comptes à payer et/ou à recevoir. 
+Les entrées nettes de capitaux au titre des « autres investissements » sont passées de 2.599,2 
+milliards en 2022 à 1.600,2 milliards en 2023, soit une baisse de 38,4%. Cette évolution traduit pour 
+l’essentiel la progression des sorties nettes de capitaux au titre du secteur privé, conjuguées à 
+un repli des tirages publics nets (-9,4%). 
+Dans ces conditions, le solde global de la balance des paiements est ressorti déficitaire à 3.530,4 
+milliards en 2023, après un déficit de 3.343,1 milliards en 2022. 
+ 
+III. EVOLUTION DE LA POSITION EXTERIEURE GLOBALE DE L'UEMOA 
+ 
+La position extérieure globale (PEG) fournit la valeur et la composition du stock des 
+créances d'une économie sur le reste du monde, ainsi q ue la valeur et la composition du 
+stock de ses engagements envers le reste du monde. 
+Les variations des postes de la position extérieure gl obale entre l'année (n) et (n+1) sont 
+expliquées par les flux de transactions enregistrées au cours de l'année (n) aux rubriques 
+correspondantes du compte financier de la balance des paiements et par les « autres flux », 
+relatifs notamment aux réévaluations et reclassements d'actifs. Ces flux concernent 
+notamment des variations dues aux prix, celles liées aux taux de change, à la 
+monétisation/démonétisation de l'or, ainsi qu'aux re classements d'investissements de 
+portefeuille en investissements directs. 
+ 
+ 
+3.1 - Evolution de la Position Extérieure Globale Nette (PEGN) 
+ 
+La position extérieure globale nette de l'Union est ressortie débitrice à -59.638,9 milliards (-53,6% 
+du PIB) à fin décembre 2023, contre -50.074,9 milli ards (-49,7% du PIB) à fin décembre 2022, soit 
+une aggravation de 9.564,0 milliards (8,6% du PIB). Cette évolution est notamment en ligne avec la 
+hausse du stock des engagements (+11,2%), plus impo rtante que celle du stock des créances 
+(+0,4%). Les engagements publics sont à l’origine de cette détérioration, avec l'encours de la dette 
+publique extérieure, rapporté au PIB, qui est passé de 35,7% en 2021 à 36,6% en 2023. 
+Les créances se sont établies à 36.355,6 milliards à fin 2023 (29,6% du PIB), en augmentation de 
+0,3% par rapport aux réalisations de 2022. Quant au stock d'engagements, il s'est établi à 95.944,4 
+milliards à fin 2023 (78,1% du PIB), en progression de 9.689,9 milliards ou 11,2% (soit 7,9% du PIB) 
+par rapport aux réalisations notées l’année précéde nte. La croissance des engagements nets 
+résulte principalement de hausse des investissements directs étrangers reçus de l’extérieur. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+[[page 29]] 
+28 
+ 
+Tableau 3 : Position extérieure globale nette (en millions de FCFA) 
+ Poste Début de période Autres flux Fin de période 
+A Stock d'actifs financiers 36 229 714,5 -55 634,1 36 355 589,1 
+1 Investissements directs 4 048 676,5 -230 607,6 4 461 843,5 
+2 Investissements de portefeuille 2 014 336,9 -4 413,6 2 274 958,9 
+3 Dérivés financiers 88 053,0 0,0 89 100,2 
+4 Autres 30 078 648,1 179 387,1 29 529 686,5 
+B Stocks de passifs financiers 86 304 567,1 -809 302,4 95 994 441,6 
+1 Investissements directs 35 761 782,8 -333 393,2 40 982 790,8 
+2 Investissements de portefeuille 10 298 773,3 -320 818,5 9 975 103,5 
+3 Dérivés financiers 742,0 0,0 5 987,2 
+4 Autres 40 243 269,0 -155 090,6 45 030 560,2 
+C Position extérieure globale nette (A) - (B) -50 074 852,6 753 668,3 -59 638 852,5 
+Source : BCEAO 
+3.2 - Ventilation géographique du stock d’engagements extérieurs des pays 
+ de l’UEMOA 
+L'analyse de la structure géographique de la positi on extérieure globale nette de l'UEMOA à fin 
+2023 fait ressortir une situation débitrice aussi bi en avec la Zone euro (-10.264,7 milliards ou -8,4% 
+du PIB), son principal partenaire, qu'avec les autr es régions du monde (-49.374,1 milliards ou 
+-40,2% du PIB). 
+Le déficit avec la Zone euro ressort contenu, en ra ison notamment des créances de l'Union 
+détenues sous forme de dépôts des banques auprès de s correspondants étrangers, pour la plupart 
+des résidents de la Zone euro. Avec 16,4% des expor tations de l’Union à destination de la Zone 
+euro, les crédits commerciaux accordés par les expor tateurs contribuent à la maîtrise du déficit de 
+la PEG avec cette région géographique. 
+Quant aux engagements vis-à-vis des autres pays (71 .151,2 milliards ou 57,9% du PIB), ils sont 
+constitués essentiellement des investissements dire cts étrangers, des tirages au titre des prêts 
+auprès des institutions multilatérales et bilatéral es, des prêts contractés auprès de créanciers 
+privés, des investissements de portefeuille, notamm ent les emprunts obligataires ainsi que des 
+crédits commerciaux. 
+Graphique 19: Ventilation géographique de la position extérieure de l'Union (en millions de FCFA) 
+Stock d'actifs Stock de passifs Position extérieure globale nette 
+ 
+Source : BCEAO 
+
+[[page 30]] 
+29 
+ 
+IV. EVOLUTION DES ECHANGES INTRA-UEMOA 
+ 
+Les transactions intra-communautaires en valeur ont, en 2023, progressé , en liaison avec la 
+dynamique de croissance de l’activité économique dans l’Union. 
+Les transactions intra-communautaires sur les biens , les services, les revenus primaire et 
+secondaire, le compte capital, les flux d'investiss ements directs étrangers, les investissements de 
+portefeuille et les autres investissements ont été caractérisées par un regain de dynamisme en 
+2023, renforçant la reprise amorcée depuis la pandémie de la COVID-19. 
+4.1 - Commerce intra-UEMOA de biens 
+Les transactions commerciales intra-communautaires, évaluées sur la base des travaux de la 
+Cellule sous-régionale chargée de la réconciliation des données sur les échanges intra-UEMOA, 
+ont connu une hausse de 5,1% en 2023 pour se situer à 4.149,5 milliards ou 15,5% des échanges 
+globaux, soit 1 pdp de plus qu’en 2022 (14,5%). Cet te évolution s’explique essentiellement par une 
+augmentation des produits pétroliers (+3,7%) et ali mentaires (+5,4%), qui constituent plus de la 
+moitié du commerce intra-régional. 
+La Côte d'Ivoire et le Sénégal demeurent les princi paux fournisseurs intra-régionaux, avec 
+respectivement 42,6% et 26,7% du total des exportat ions en 2023. L'année précédente, leurs parts 
+respectives étaient de 43,9% et 25,9%. Le Mali et l e Burkina continuent d'occuper les deux 
+premières places d’importateurs intra-communautaire s, avec respectivement 52,7% et 17,7% des 
+approvisionnements, contre 51,2% et 18,8% enregistrés un an plus tôt. 
+Les produits pétroliers demeurent en tête, avec 42, 5% du total des échanges commerciaux 
+intra-UEMOA, contre une part de 43,2% en 2022. Les autres produits échangés sont principalement 
+constitués de préparations alimentaires et des produ its du cru, de biens intermédiaires tels que les 
+matières plastiques, le ciment ainsi que les huiles et graisses. 
+Bien que le poids des échanges intra-régionaux rappo rtés aux échanges totaux de l'UEMOA 
+(15,6%) soit supérieur à celui de la CEMAC (3%), du Marché Commun de l’Afrique de l’Est et de 
+l’Afrique Australe (9%) et de l’Afrique subsaharien ne (14%), il demeure inférieur à ceux des zones 
+d'intégration économique comme la Communauté de l’Afrique de l’Est (20%). 
+Graphique 20 : Evolution du commerce intra-régional 
+ 
+Source : BCEAO 
+ 
+Les échanges de produits pétroliers raffinés entre les pays de l'UEMOA sont ressortis à 1.673,6 
+milliards en 2023, contre 1.614,5 milliards en 2022, soit une hausse de 3,7%. 
+
+[[page 31]] 
+30 
+ 
+Tableau 4 : Matrice des échanges intra-communautaires des produits pétroliers (en millions de FCFA) 
+ Importateurs 
+ Bénin 
+Burkina 
+Faso 
+Côte 
+d'Ivoire 
+Guinée-Bi
+ssau Mali Niger Sénégal Togo UEMOA 
+Exporta- 
+teurs 
+Bénin 491,6 16 548,9 404,1 181,2 17 625,8 
+Burkina 487,3 105,4 203,7 361,7 1 158,1 
+Côte 
+d'Ivoire 2 672,3 204 649,7 742 298,3 1 963,5 3 636,4 754,4 955 974,6 
+Guinée-Bi
+ssau 0,0 0,0 0,0 0,0 0,0 0,0 
+Mali 88,0 470,2 899,2 210,4 23,2 1 818,4 3 509,4 
+Niger 32 587,7 35 587,9 68 175,6 
+Sénégal 414,4 9 529,1 3 886,5 9 517,6 553 354,1 2 019,9 6 170,2 584 891,9 
+Togo 4 913,0 2 401,9 977,7 41,0 27 724,9 556,5 5 658,9 42 273,9 
+UEMOA 8 087,8 250 130,2 6 250,7 9 558,6 1 375 619,5 5 358,1 9 680,2 8 924,2 1 673 609,4 
+Sources : BCEAO, Cellule sous-régionale 
+La configuration des échanges intra-communautaires entre les pays de l'Union est restée similaire à 
+celle notée les années précédentes. La balance comm erciale intra-UEMOA est ressortie 
+excédentaire en Côte d'Ivoire, au Sénégal et au Tog o. En revanche, elle est restée déficitaire dans 
+les pays enclavés (Burkina, Mali et Niger), ainsi q u’au Bénin et en Guinée-Bissau. La plupart des 
+pays (Bénin, Burkina, Guinée-Bissau et Niger), dont la situation est déficitaire, leurs échanges 
+intra-UEMOA sont marqués par la baisse des ventes avec les autres pays de l’Union. 
+ 
+Graphique 21 : Evolution des soldes des échanges intra-communautaires en 2022 et 2023 (en milliards 
+de FCFA ) 
+ 
+Sources : BCEAO, Cellule sous-régionale 
+ 
+ 
+ 
+
+[[page 32]] 
+31 
+ 
+4.2 - Autres transactions courantes intra-communautaires 
+ 
+Les transactions relevant des autres rubriques du c ompte courant ont pour la plupart enregistré une 
+évolution haussière ou une accélération de leur progression en 2023. 
+Les échanges de services se sont inscrits en hausse de 9,6% pour ressortir à 1.651,0 milliards, 
+contre 1.506,4 milliards relevés un an plus tôt, en relation avec la normalisation de l’activité 
+économique subséquemment à l’annulation des effets de la pandémie de la Covid-19. En 
+particulier, les flux touristiques intra-UEMOA au t itre de l'année 2023 ont été évalués à 306,0 
+milliards contre 305,2 milliards en 2022, soit une hausse de 0,3%. Globalement, le tourisme 
+intra-régional a représenté 28,1% des recettes tota les de voyages de l'Union contre 30,3% un an 
+plus tôt. 
+Les flux de revenu primaire entre les pays de l'Uni on sont ressortis à 535,0 milliards, en progrès de 
+2,3%, du fait essentiellement des revenus tirés des investissements directs. Ceux-ci ont, en effet, 
+crû de 17,2 milliards, en liaison essentiellement a vec l'augmentation des bénéfices distribués dans 
+le secteur des mines et des télécommunications de l a Guinée-Bissau, du Niger et du Mali. Ces 
+revenus ont principalement été versés à la Côte d'I voire (95,7 milliards) et au Sénégal (170,9 
+milliards). 
+Le solde du compte du revenu secondaire intra-commun autaire, pour sa part, est évalué à 992,5 
+milliards contre 955,5 milliards en 2022. Cette évo lution reflète principalement la croissance des 
+transferts privés. En effet, selon les résultats de s travaux de la Cellule de réconciliation, les envo is 
+de fonds intra-régionaux, imputables aux travailleu rs migrants, se sont situés à 851,3 milliards en 
+2023, après 663,7 milliards en 2022, soit une augme ntation de 28,3%. Le regain de dynamisme de 
+ces flux financiers au niveau intra-communautaire s ’explique également par la poursuite de la 
+bonne dynamique de l’activité économique en 2023. L a Côte d'Ivoire, avec 47,9% des flux émis en 
+2023 contre 42,3% en 2022, demeure la principale so urce des envois de fonds des migrants dans 
+l'Union, en raison d'une forte présence de ressorti ssants de la sous-région, notamment dans les 
+plantations agricoles et les unités industrielles. Le Mali et le Sénégal sont les principaux 
+bénéficiaires de ces flux avec respectivement 23,6% et 20,3% des parts contre 22,1% et 16,3% en 
+2022, confirmant ainsi leur situation historique de pays à fort taux d'émigrés. Les envois de fonds 
+des travailleurs migrants intra-régionaux représent ent 18,7% des fonds totaux reçus en 2023 contre 
+15,1% en 2022. 
+ 
+ 4.3 - Flux de capitaux et financiers intra-communautaires 
+Les transactions intra-communautaires au titre du compt e de capital se sont accrues en 
+2023, en relation avec l'évolution favorable des transferts en capital. 
+Les flux intra-régionaux recensés au niveau du compt e de capital sont passés de 320,7 milliards en 
+2022 à 324,4 milliards en 2023, en liaison notamment avec la hausse des appuis reçus par les 
+ONG de leurs sièges régionaux pour des financements de projets. 
+Le solde du compte financier s'est amélioré en 2023, en relation essentiellement avec la 
+hausse des engagements nets au titre de toutes ses composantes 
+Les opérations d'investissements directs étrangers intra-UEMOA ont représenté 4,9% du stock total 
+des capitaux reçus, contre 4,8% une année plutôt. L 'encours des IDE intra-communautaires est 
+ressorti à 2.562,6 milliards (2,1% du PIB) à fin 20 23, contre 2.545,2 milliards (2,3% du PIB) à fin 
+2022. Le stock d'IDE à fin 2023 est constitué à 79, 0% de titres de participation et 21,0% 
+d'instruments de dette. 
+ 
+ 
+ 
+ 
+ 
+[[page 33]] 
+32 
+ 
+Tableau 5 : Matrice des stocks d’IDE de fin de période (au 31 décembre 2023) 
+ Créances IDE par pays 
+ Bénin Burkina 
+Côte 
+d'Ivoire 
+Guinée-Bi
+ssau Mali Niger Sénégal Togo UEMOA 
+Engage
+ments 
+IDE par 
+pays 
+Bénin 41 512,7 160 830,0 0,0 1 676,0 26 697,5 147 744,3 91 042,9 469 503,2 
+Burkina 1 438,7 233 055,7 0,0 175 692,6 1 369,0 19 754,4 72 556,5 503 866,9 
+Côte 
+d'Ivoire 99 979,2 65 864,9 4 216,0 50 808,9 46 815,1 83 304,0 242 356,8 593 344,9 
+Guinée-B
+issau 0,0 450,7 7 657,3 17 264,2 0,0 43 098,1 17 920,4 86 390,7 
+Mali 15 937,9 33 560,5 164 670,7 0,0 828,9 156 767,8 47 310,5 419 076,3 
+Niger 35 783,7 8 385,2 110 131,6 0,0 3 777,5 76 122,6 15 295,5 249 496,0 
+Sénégal 2 603,9 8 182,0 105 318,3 0,0 0,0 5 016,5 18 916,1 140 036,8 
+Togo 34 611,1 43 007,3 117 115,5 0,0 1 908,0 5 172,0 20 786,5 222 600,5 
+UEMOA 190 354,5 200 963,3 898 779,1 4 216,0 251 127,2 85 899,0 547 577,7 505 398,6 2 684 315,4 
+Sources : BCEAO, Cellule sous-régionale 
+Les investissements de portefeuille entre les pays de l'Union ont progressé de 2,4%, passant de 
+2.235,1 milliards en 2022 à 2.287,8 milliards en 202 3. Cette évolution est en lien avec la forte 
+sollicitation du marché financier régional de la de tte par les Etats membres de l’Union pour couvrir 
+leurs besoins de financement. 
+Les flux nets au titre des autres investissements s e sont établis à 1.698,2 milliards à fin 2023 contre 
+1.645,4 milliards un an plus tôt, en lien notamment avec la hausse des prêts octroyés par la BOAD 
+aux secteurs public et privé dans les Etats membres de l'UEMOA (51,6%). 
+[[page 34]] 
+33 
+ 
+ CONCLUSION 
+Les échanges extérieurs se sont traduits par une dé gradation du solde global de la balance des 
+paiements en rapport avec l’aggravation du déficit courant, conjuguée au repli des entrées nettes 
+de capitaux au titre du compte financier. Dans ce c ontexte, le solde global de la balance des 
+paiements de l’Union est ressorti déficitaire de 3. 530,4 milliards en 2023, contre un déficit de 
+3.343,1 milliards en 2022. 
+Le déficit du compte des transactions courantes est ressorti à 9,4% du PIB en 2023, contre 9,9% 
+l’année précédente. Cette évolution est essentiellem ent liée à la détérioration du déficit de la 
+balance des services (-0,7 points de PIB), couplée à la baisse de l’excédent des revenus nets (-0,2 
+point de PIB) dont les effets ont été atténués par la contraction du déficit commercial (+0,7 point de 
+PIB). Ainsi, le besoin de financement est ressorti à 10.078,6 milliards en 2023, en augmentation de 
+430,7 milliards par rapport à 2022. Ce besoin a été couvert à hauteur de 65,1% par les entrées 
+nettes de capitaux au titre du compte financier. 
+La position extérieure globale nette de l'Union est ressortie débitrice à -59.638,9 milliards (-53,6% 
+du PIB) à fin décembre 2023, contre -50.074,9 milli ards (-49,7% du PIB) à fin décembre 2022, soit 
+une aggravation de 9.564,0 milliards ou 8,6% du PIB . Cette situation traduit le recours des pays de 
+l'Union aux ressources extérieures pour le financem ent des différents programmes et projets 
+d'appui à la croissance. 
+Le dynamisme des échanges intra-communautaires s’es t consolidé en 2023, traduisant la bonne 
+trajectoire prise par l’activité économique après la crise sanitaire mondiale de la Covid-19. 
+Au total, l'analyse des transactions de l'Union ave c l’extérieur fait apparaître des déficits structurels 
+persistants au niveau du compte des transactions cou rantes, une position extérieure nette débitrice 
+élevée ainsi qu’une dynamique relativement faible des échanges intra-communautaires.
+[[page 35]] 
+34 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ANNEXES 
+[[page 36]] 
+35 
+ 
+LISTE DES ANNEXES 
+ANNEXE I : TABLEAUX STATISTIQUES 
+一 Tableau A1.1 : Balance des paiements régionale 2023 
+ 
+一 Tableau A1.2 : Evolution de la balance des paiements régionale entre 2019 et 2023 
+一 Tableau A1.3 : Principaux produits exportés par l’UEMOA 
+ 
+一 Tableau A1.4 : Position Extérieure Globale de l'UEMOA en 2023 
+ 
+一 Tableau A1.5 : Structure géographique de la Position Extérieure Globale de l'UEMOA en 
+2023 
+ 
+一 Tableau A1.6 : Matrice totale du commerce intra-communautaire en 2023 
+一 Tableau A1.7 : Matrice totale du commerce intra-communautaire en 2022 
+ 
+一 Tableau A1.8 : Matrice des flux touristiques intra-communautaires en 2023 
+ 
+一 Tableau A1.9 : Matrice des flux touristiques intra-communautaires en 2022 
+ 
+一 Tableau A1.10: Matrice des flux relatifs aux envois de fonds des travailleurs migrants 
+intra-communautaires en 2023 
+ 
+一 Tableau A1.11 : Matrice des flux relatifs aux envois de fonds des travailleurs migrants 
+intra-communautaires en 2022 
+ 
+一 Tableau A1.12 : Matrice des flux nets relatifs aux investissements directs étrangers totaux 
+intra-communautaires en 2023 
+一 Tableau A1.13 : Matrice des flux nets relatifs aux investissements directs étrangers 
+intra-communautaires en 2022 
+ 
+一 Tableau A1.14 : Matrice des stocks totaux d'investissements directs étrangers 
+intra-communautaires au 31 décembre 2023 
+ 
+一 Tableau A1.15 : Matrice des stocks totaux d'investissements directs étrangers 
+intra-communautaires au 31 décembre 2022 
+ 
+一 Tableau A1.16 : Matrice des flux nets d'IDE intra-communautaires au titre des fonds propres 
+en 2023 
+ 
+一 Tableau A1.17 : Matrice des flux nets d'IDE intra-communautaires au titre des fonds propres 
+en 2022 
+ 
+一 Tableau A1.18 : Matrice des stocks d'IDE intra-communautaires au titre des fonds 
+propres au 31 décembre 2023 
+ 
+一 Tableau A1.19 : Matrice des stocks d'IDE intra-communautaires au titre des fonds 
+propres au 31 décembre 2022 
+一 Tableau A1.20 : Matrice des flux nets totaux d'IDE intra-communautaires au titre des 
+instruments de dettes en 2023 
+ 
+一 Tableau A1.21 : Matrice des flux nets totaux d'IDE intra-communautaires au titre des 
+instruments de dettes en 2022 
+一 Tableau A1.22 : Matrice des stocks d'IDE intra-communautaires au titre des 
+instruments de dettes au 31 décembre 2023 
+[[page 37]] 
+36 
+ 
+ 
+一 Tableau A1.23 : Matrice des stocks d'IDE intra-communautaires au titre des 
+instruments de dettes au 31 décembre 2022 
+ 
+一 Tableau A1.24 : Principaux produits échangés dans le commerce intra-UEMOA en 2023 
+ 
+一 Tableau A1.25 : Part des principaux produits dans les exportations intra-UEMOA en 2022 
+ 
+一 Tableau A1.26 : Evolution du poids du commerce intra-UEMOA entre 2013 et 2023 
+ANNEXE II : PRINCIPALES MODIFICATIONS APPORTÉES AU DISPOSITIF D'ÉLABORATION DE LA 
+BALANCE DES PAIEMENTS ET DE LA POSITION EXTÉRIEURE GLOBALE AU SEIN DE L'UEMOA 
+ANNEXE III : MÉTHODOLOGIE DE RÉCONCILIATION DES DONNÉES SUR LES ÉCHANGES 
+INTRA-UEMOA 
+[[page 38]] 
+37 
+ 
+ANNEXE I : TABLEAUX STATISTIQUES 
+TABLEAU A1.1 : BALANCE DES PAIEMENTS RÉGIONALE 2023 (millions de francs CFA) 
+ 
+Nom du poste Crédit / Acquisitions 
+nettes d'actifs (*) 
+Débit / 
+Accroissements 
+nets de passifs 
+(*) 
+Solde (**) 
+Compte des transactions courantes 29 642 851,0 41 131 363,1 -11 488 512,1 
+Biens et services 23 714 619,3 35 474 002,9 -11 759 383,6 
+Biens 20 378 142,5 24 831 255,1 -4 453 112,6 
+Marchandises générales. base balance des paiements 13 095 190,2 24 830 469,2 -11 735 279,1 
+Dont : Réexportations 1 575 976,9 0,0 1 575 976,9 
+Exportations nettes de biens dans le cadre du négoce international 4 840,0 0,0 4 840,0 
+Or non monétaire 7 282 952,3 785,8 7 282 166,5 
+Services 3 336 476,9 10 642 747,8 -7 306 271,0 
+Transport 610 538,9 6 221 926,2 -5 611 387,3 
+Dont fret 291 854,8 4 157 762,6 -3 865 907,8 
+V oyages 759 068,8 590 852,1 168 216,7 
+Autres services 1 966 869,2 3 829 969,6 -1 863 100,4 
+Revenu primaire 1 301 643,5 4 858 891,9 -3 557 248,3 
+Rémunération des salariés 320 302,4 275 656,7 44 645,7 
+Revenus des investissements 854 025,8 4 504 684,9 -3 650 659,1 
+Autre revenu primaire 127 315,4 78 550,3 48 765,1 
+Revenu secondaire 4 626 588,1 798 468,3 3 828 119,8 
+Administrations publiques 895 137,4 131 513,0 763 624,4 
+Coopération internationale courante 684 406,4 80 700,6 603 705,8 
+Sociétés financières. sociétés non financières. ménages et ISBLSM 3 731 450,8 666 955,4 3 064 495,4 
+Transferts personnels (transferts courants entre ménages résidents et non 
+résidents) 3 706 238,1 637 328,4 3 068 909,7 
+Envois de fonds des travailleurs 3 706 238,1 637 328,4 3 068 909,7 
+Autres transferts courants 768 362,7 377 956,4 390 406,3 
+Compte de capital 1 564 989,4 155 100,7 1 409 888,7 
+Acquisitions (DR*) / cessions (CR*) d'actifs non financiers non 
+produits 9 384,4 55 607,1 -46 222,7 
+Transferts de capital 1 555 605,0 99 493,6 1 456 111,4 
+Administration publique 902 427,4 0,0 902 427,4 
+Remises de dette 5 192,0 0,0 5 192,0 
+Autres transferts de capital 897 235,4 0,0 897 235,4 
+Sociétés financières. sociétés non financières. ménages et ISBLSM 653 177,6 99 493,6 553 684,0 
+Remises de dette 0,0 0,0 0,0 
+Autres transferts de capital 653 177,6 99 493,6 553 684,0 
+Capacité (+) / besoin (-) de financement (solde des comptes des 
+transactions courantes et de capital) 31 207 840,4 41 286 463,9 -10 078 623,4 
+Compte financier 3 522 287,0 10 539 659,2 -7 017 372,3 
+[[page 39]] 
+38 
+ 
+Capacité (+) / besoin (-) de financement (Compte financier) 3 522 287,0 10 539 659,2 -7 017 372,3 
+Investissement direct 404 451,8 5 930 473,0 -5 526 021,2 
+Titres de participation et parts de fonds de placement 83 336,8 1 208 960,1 -1 125 623,3 
+Instruments de dette 321 115,0 4 721 512,9 -4 400 397,9 
+Investissements de portefeuille 653 150,6 540 762,4 112 388,2 
+Titres de participation et parts de fonds de placement 287 732,9 350 918,2 -63 185,2 
+Administrations publiques 0,0 0,0 0,0 
+Autres secteurs 287 732,9 350 918,2 -63 185,2 
+Autres sociétés financières 57 328,3 9 203,7 48 124,6 
+Sociétés non financières. ménages et ISBLSM 230 404,7 341 714,5 -111 309,8 
+Titres de créance 365 417,7 189 844,2 175 573,5 
+Administrations publiques 201 391,0 15 141,3 186 249,7 
+Autres secteurs 164 026,7 174 702,9 -10 676,2 
+Autres sociétés financières 10 396,5 20 344,4 -9 947,9 
+Sociétés non financières. ménages et ISBLSM 153 630,2 154 358,6 -728,3 
+Dérivés financiers (autres que réserves) et options sur titres des 
+employés 1 047,2 4 145,2 -3 098,0 
+Administrations publiques 0,0 0,0 0,0 
+Autres secteurs 1 047,2 4 145,2 -3 098,0 
+Autres sociétés financières 1 047,2 4 145,2 -3 098,0 
+Sociétés non financières. ménages et ISBLSM 0,0 0,0 0,0 
+Autres investissements 2 463 637,3 4 064 278,6 -1 600 641,3 
+Autres titres de participation 0,0 0,0 0,0 
+Autres titres de créances 2 463 637,3 4 064 278,6 -1 600 641,3 
+Administrations publiques 5 774,0 3 715 532,7 -3 709 758,7 
+Autres secteurs 2 457 863,3 348 745,9 2 109 117,4 
+Autres sociétés financières 2 100 757,0 49 550,7 2 051 206,3 
+Sociétés non financières. ménages et ISBLSM 357 106,2 299 195,2 57 911,0 
+Erreurs et omissions nettes -2 414,4 16 321,7 -18 736,1 
+Solde global 27 683 139,0 30 763 126,3 -3 079 987,3 
+Ajustements d'écart (Non répartis. asymétries. autres) -29 653 133,3 -29 202 734,7 -450 398,6 
+Solde global Union (Après ajustement) -1 969 994,3 1 560 391,6 -3 530 385,9 
+Réévaluation 167 290,2 -54 272,9 221 563,0 
+Avoirs et engagements extérieurs des institutions de dépôts 1 802 704,1 -1 506 118,7 3 308 822,8 
+Banque Centrale 1 879 775,1 -854 068,7 2 733 843,8 
+Établissements de dépôts autres que la banque centrale -77 071,0 -652 050,0 574 979,0 
+* : Crédit et débit pour les transactions courantes et le compte de capital ; Acquisitions nettes d'actifs affectées de signes (+) 
+et accroissements nets de passifs (-) 
+** :Solde = Crédit – Débit ou Acquisitions nettes d'actifs affectées de signes - accroissements nets de passifs 
+(1) : Cet ajustement permet la prise en compte des opérat ions non réparties et du biais liés aux asymétries sur les 
+transactions intra-UEMOA 
+Source : BCEAO 
+ 
+ 
+[[page 40]] 
+39 
+ 
+TABLEAU A1.2 : EVOLUTION BALANCE DES PAIEMENTS RÉGIONALE 2019 et 2023 (milliards de francs 
+CFA) 
+ 
+Nom du poste 2 019 2 020 2 021 2 022 2 023 
+Compte des transactions courantes -4 373,8 -3 967,4 -5 973,6 -11 021,1 -11 488,5 
+Biens et services -5 059,8 -4 794,1 -6 449,8 -11 552,3 -11 759,4 
+Biens -1 459,4 -334,2 -1 111,4 -5 140,5 -4 453,1 
+Marchandises générales, base balance des paiements -5 780,2 -6 276,7 -7 238,9 -12 110,6 -11 735,3 
+Dont : Réexportations 1 102,2 909,0 1 102,5 1 523,8 1 576,0 
+Exportations nettes de biens dans le cadre du négoce international 1,12 49,1 242,7 1,4 4,84 
+Or non monétaire 4 308,0 5 893,4 6 127,5 6 970,1 7 282,2 
+Services -3 600,3 -4 459,9 -5 338,4 -6 411,8 -7 306,3 
+Transport -2 889,5 -3 335,8 -4 092,1 -4 968,4 -5 611,4 
+Dont fret -2 798,3 -2 665,1 -3 421,4 -4 165,9 -3 865,9 
+Voyages 368,8 95,9 159,3 155,9 168,2 
+Autres services -1 079,6 -1 220,1 -1 405,6 -1 599,3 -1 863,1 
+Revenu primaire -2 219,2 -2 299,1 -2 873,3 -3 432,3 -3 557,2 
+Rémunération des salariés 396,8 422,5 465,7 553,4 44,6 
+Revenus des investissements -2 620,0 -2 746,7 -3 366,8 -4 018,7 -3 650,7 
+dont intérêts dette publique -721,3 -817,6 -901,3 -1 071,0 -1 583,4 
+Autre revenu primaire 3,9541 25,1803 27,7598 33,0 48,8 
+Revenu secondaire 2 905,1 3 125,8 3 349,5 3 963,6 3 828,1 
+Administrations publiques 1 032,1 1 067,3 770,5 1 090,5 763,6 
+Coopération internationale courante 978,2 691,9 499,5 612,2 603,7 
+dont aides budgétaires 654,6 790,1 407,7 397,9 344,7 
+Sociétés financières, sociétés non financières, mén ages et 
+ISBLSM 1 873,0 2 058,5 2 279,0 2 873,1 3 064,5 
+Transferts personnels (transferts courants entre mén ages résidents et 
+non résidents) 1 523,4 2 107,7 2 027,1 2 993,6 3 068,9 
+Envois de fonds des travailleurs 1 523,4 2 107,7 2 027,1 2 993,6 3 068,9 
+Autres transferts courants 349,7 483,2 252,0 382,4 390,4 
+Compte de capital 1 247,1 1 317,9 1 482,7 1 373,2 1 409,9 
+Acquisitions / cessions d'actifs non financiers non produits -7,5 -5,2 -9,3 -9,4 -46,2 
+Transferts de capital 1 254,5 1 323,1 1 492,1 1 382,5 1 456,1 
+Administration publique 964,5 1 002,3 1 131,6 972,5 902,4 
+Remises de dette 17,601 20,0 1,8 1,9 5,192 
+Autres transferts de capital 946,9 982,3 1 122,8 963,2 897,2 
+Sociétés financières, sociétés non financières, mén ages et 
+ISBLSM 290,1 320,8 360,4 410,1 553,7 
+Remises de dette 0,0 0,0 0,0 0,0 0,0 
+Autres transferts de capital 290,1 320,8 360,4 410,1 553,7 
+Capacité (+) / besoin (-) de financement (solde des comptes des 
+transactions courantes et de capital) -3 126,8 -2 649,5 -4 490,8 -9 647,9 -10 078,6 
+Compte financier -5 218,8 -3 188,1 -5 317,5 -6 864,9 -7 017,4 
+Investissement direct -2 378,0 -1 999,4 -2 773,8 -4 238,2 -5 526,0 
+Titres de participation et parts de fonds de placement -1 726,9 -1 350,8 -1 874,0 -1 374,9 -1 125,6 
+Instruments de dette -651,1 -648,6 -899,8 -2 863,3 -4 400,4 
+Investissements de portefeuille -830,3 278,3 -1 688,2 -33,2 112,4 
+Titres de participation et parts de fonds de placement 73,9 71,4 69,1 66,8 -63,2 
+[[page 41]] 
+40 
+ 
+Administrations publiques 0,0 0,0 0,0 0,0 0,0 
+Autres secteurs 73,9 71,4 69,1 66,8 -63,2 
+Titres de créance -904,2 206,8 -1 757,3 -100,0 175,6 
+Administrations publiques -359,4 210,2 -841,2 -42,7 186,2 
+Autres secteurs -544,7 -3,4 -916,0 -57,3 -10,7 
+Dérivés financiers (autres que réserves) et options sur titres des 
+employés 1,7 0,0 1,5 1,5 -3,098 
+Administrations publiques 0,0 0,0 0,0 0,0 0,0 
+Autres secteurs 1,7 0,0 132,7 1,5 -3,098 
+Autres investissements -2 017,7 -1 467,1 -988,2 -2 599,2 -1 600,6 
+Administrations publiques -2 269,5 -2 160,7 -1 382,1 -3 242,3 -3 709,8 
+Autres secteurs 251,8 693,6 393,9 643,1 2 109,1 
+Erreurs et omissions nettes -9,3 -11,6 1,5 -7,6 -18,7 
+Solde global (1) 2 082,8 527,0 831,7 -2 790,5 -3 080,0 
+Ajustements d'écart (Non répartis, asymétries, autres) (2) -447,7 -511,3 -356,1 -552,6 -450,4 
+Solde global Union (Après ajustement) (3) 1 635,1 15,7523 475,7 -3 343,1 -3 530,4 
+Réévaluation et autres flux non transactionnels (4) 171,8 182,3 133,5 54,5 221,6 
+Avoirs et engagements extérieurs des institutions de dépôts -1 806,9 -198,0 -609,2 3 288,7 3 308,8 
+Banque Centrale -1578,9 -150,8 -806,7 3064,1 2733,8 
+Établissements de dépôts autres que la banque centrale -227,9 -47,2 197,5 224,6 575,0 
+Taux de couverture : Export b&s/Import b&s (%) 53,7 79,9 77,5 67,3 0,0 
+Degré d'ouverture:(Export b&s+Import b&s)/(2*PIB) (%) 19,4 23,1 25,3 26,5 14,4 
+Déficit courant y compris dons/PIB (%) -4,9 -4,3 -5,9 -9,9 -9,4 
+Déficit courant hors dons/PIB (%) -5,7 -5,2 -6,3 -10,2 -9,6 
+Investissement direct Etranger/PIB (%) 1,2 1,2 1,2 1,3 4,5 
+PIB 88582,7 92805,3 100976,8 111182,3 122861,1 
+Solde global rapporté au PIB (%) 1,1 0,0 0,4 -3,0 -2,9 
+Réserves de change (AEB) 10357,0 11731,2 14039,9 11371,5 9491,9 
+Importations de biens et services 22318,3 23800,1 28665,9 35308,7 35474,0 
+ 
+Source : BCEAO 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 42]] 
+41 
+ 
+ 
+ 
+ A1.3 : Principaux produits exportés par l’UEMOA (données douanières en milliards de FCFA) 
+Tableau A.4 : Principaux produits exportés par l’UEMOA (en milliards de FCFA) 
+PRODUITS 
+ 
+2019 2020 2021 2022 2023 
+ALIMENTATION 5 509,4 5 317,2 5 981,4 6 277,6 6 729,1 
+ 
+Bétail-Viande-Poissons 657,4 570,1 647,8 727,6 761,7 
+Dont Bétail 216,9 165,7 276,7 210,9 281,9 
+Viande 24,7 0,6 0,5 0,4 0,6 
+Poissons 415,7 403,8 370,5 516,4 479,1 
+Produits laitiers 19,4 24,4 27,5 29,1 38,8 
+Légumes & Fruits 979,9 930,3 1 148,8 1 211,7 1 560,7 
+Dont Oignon 100,7 100,0 110,6 114,0 113,3 
+Haricot vert 0,2 0,2 0,2 23,7 17,9 
+Niébé sec 40,4 38,8 44,5 43,6 2,4 
+.Thé-Café-Épices 90,3 48,0 22,7 56,7 41,9 
+.Céréales & Farines 58,2 63,2 60,0 66,5 52,7 
+.Souchet 3,2 1,4 1,9 6,5 2,5 
+.Sésame 183,6 140,9 126,1 151,6 161,5 
+.Graisses & Huiles 261,5 210,6 289,7 397,9 297,8 
+.Sucres & Sucreries 20,5 20,2 22,4 32,9 25,4 
+.Préparations et Conserves 121,4 109,9 74,8 143,3 135,9 
+-Viandes & Poissons 86,9 77,6 48,6 109,6 97,0 
+-Fruits & Légumes 34,5 32,2 26,2 33,8 38,8 
+.Chocolats & Cacao 2 917,4 2 984,4 3 326,3 3 102,7 3 393,7 
+.Autres 196,5 213,8 233,3 351,0 256,8 
+ 
+BOISSONS 31,6 56,1 62,2 54,5 59,3 
+ 
+TABACS 106,0 99,0 124,1 102,1 96,0 
+ 
+URANIUM 128,5 145,5 105,0 99,0 123,9 
+ 
+OR 4 311,0 5 903,0 6 164,3 6 987,1 7 195,7 
+.Or non monétaire 4 309,0 5 899,4 6 160,2 6 982,7 7 191,8 
+.Or monétaire 0,0 0,0 0,0 0,0 0,0 
+.Argent 2,1 3,7 4,1 4,4 3,9 
+ 
+PRODUITS PETROLIERS 1 879,5 1 139,6 1 639,5 2 808,2 2 609,4 
+.Hydrocarbures 711,9 341,2 586,4 1 235,3 2 106,6 
+.Energie electrique 67,9 78,0 84,6 72,2 92,8 
+.Bitumes 30,5 27,6 40,2 78,0 40,0 
+.Gaz 459,7 353,5 422,6 513,5 4,8 
+.Pétrole brut 534,9 258,4 321,4 675,2 363,6 
+[[page 43]] 
+42 
+ 
+.Gaz naturel 0,0 0,0 0,0 0,0 0,0 
+.Autres combustibles minéraux 74,6 81,0 184,3 234,0 1,8 
+ 
+AUTRES BIENS DE CONS. 879,7 974,3 1 288,1 1 692,6 1 703,5 
+ 
+.Savons-Pdts organiques 62,6 65,9 77,0 79,3 85,4 
+.Habillement-Linge 80,9 80,9 103,9 175,6 158,8 
+.Produits pharmaceutiques 15,3 15,9 13,1 21,3 17,5 
+.Plastiques 146,8 170,6 179,8 196,0 188,5 
+.Caoutchouc 532,1 598,3 854,1 1 160,7 1 196,5 
+.Ouvrages en cuirs 0,2 0,2 0,3 0,3 1,3 
+.Papier-Cartons-Art. lib. 41,7 42,3 59,9 59,3 55,4 
+ 
+MAT. 1ERES -BIENS INTERM. 1 113,4 1 100,5 1 325,0 1 740,2 1 731,2 
+ 
+.Produits chimiques 625,8 637,1 757,3 1 002,9 856,4 
+.Engrais 47,4 40,4 38,7 66,2 123,6 
+.Poudres & Explosifs 5,6 5,6 5,8 8,2 9,5 
+.Extraits tonnants tinct. 31,4 27,0 44,0 21,2 22,1 
+.Pdts div. ind.chim. 30,7 34,2 32,4 34,5 37,0 
+.Cuirs et peaux 8,7 5,4 3,7 4,5 3,3 
+.Bois 92,1 83,9 127,7 126,4 126,2 
+.gypse 38,1 38,0 73,5 197,4 195,8 
+.ciment 177,8 169,1 165,6 181,2 240,0 
+.Pierres céramiques-Verr. 2,4 9,9 13,8 12,9 18,8 
+.Fers & Aciers 24,7 29,4 35,8 41,2 48,5 
+.Autres métaux 28,5 20,5 26,6 43,5 50,1 
+ 
+TISSUS & FILS 754,5 573,7 773,4 1 201,2 958,4 
+ 
+BIENS D'EQUIPEMENT 243,9 298,2 339,7 403,6 574,6 
+ 
+.Ouvrages divers en métaux 4,0 6,2 6,6 16,5 10,5 
+.Machines & Appareils 123,7 166,4 175,1 230,3 292,6 
+-Mécaniques 91,0 107,2 110,5 131,4 210,5 
+-Electriques 32,7 59,1 64,3 98,9 82,3 
+.Mat.trans.terrestre 70,3 90,1 117,1 112,0 208,4 
+.Mat.trans.aérien 24,2 16,1 18,3 15,8 12,3 
+.Matériels de précision 9,8 7,2 11,4 16,0 18,4 
+.Biens meubles 11,7 12,3 11,4 12,9 32,4 
+ 1 134,7 908,9 1 102,5 1 523,7 1 525,2 
+AUTRES 1 567,9 1 819,7 2 056,4 1 694,6 1 214,5 
+ 
+TOTAL PRODUITS EXPORTÉS 17 660,0 18 335,6 20 961,7 24 584,4 24 520,8 
+Sources : Statistiques douanières, BCEAO 
+[[page 44]] 
+43 
+ 
+TABLEAU A1.4 : POSITION EXTÉRIEURE GLOBALE DE L'UEMOA EN 2023 (en millions de FCFA) 
+ Poste Début de période Autres flux Fin de période 
+A Stock d'actifs financiers 36 229 714,5 -55 634,1 36 355 589,1 
+1 Investissements directs 4 048 676,5 -230 607,6 4 461 843,5 
+2 Investissements de portefeuille 2 014 336,9 -4 413,6 2 274 958,9 
+3 Dérivés financiers 88 053,0 0,0 89 100,2 
+4 Autres 30 078 648,1 179 387,1 29 529 686,5 
+B Stocks de passifs financiers 86 304 567,1 -809 302,4 95 994 441,6 
+1 Investissements directs 35 761 782,8 -333 393,2 40 982 790,8 
+2 Investissements de portefeuille 10 298 773,3 -320 818,5 9 975 103,5 
+3 Dérivés financiers 742,0 0,0 5 987,2 
+4 Autres 40 243 269,0 -155 090,6 45 030 560,2 
+C Position extérieure globale nette (A) - (B) -50 074 852,6 753 668,3 -59 638 852,5 
+Source : BCEAO 
+TAB LEAU A1.5 : STRUCTURE GÉOGRAPHIQUE DE LA POSITION EXTÉRIEURE 
+GLOBALE DE L'UEMOA EN 2023 (en million de FCFA) 
+ 
+ Zone Euro Autres Pays Total 
+Stock d'actifs financiers 14 578 486,9 21 777 102,5 36 355 589,4 
+Investissements directs 847 750,3 3 614 093,3 4 461 843,6 
+Investissements de portefeuille 454 991,8 1 819 967,1 2 274 958,9 
+Dérivés financiers 89 100,2 0,0 89 100,2 
+Autres 13 186 644,6 16 343 042,1 29 529 686,7 
+Stocks de passifs financiers 24 843 218,3 71 151 223,3 95 994 441,6 
+Investissements directs 10 655 525,6 30 327 265,1 40 982 790,7 
+Investissements de portefeuille 3 391 535,2 6 583 568,3 9 975 103,5 
+Dérivés financiers 5 987,2 0,0 5 987,2 
+Autres 10 790 170,3 34 240 389,9 45 030 560,2 
+Position extérieure globale nette (A) - (B) -10 264 731,4 -49 374 120,8 -59 638 852,2 
+Source : BCEAO 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 45]] 
+44 
+ 
+Tableau A1.6 : Matrice totale des échanges intra-communautaires en 2023 (en millions FCFA) 
+ 
+ Importateurs 
+ Bénin 
+Burkina 
+Faso 
+Côte 
+d'Ivoire 
+Guinée-B
+issau Mali Niger Sénégal Togo UEMOA 
+Export
+ateurs 
+Bénin 0,0 6 878,7 11 627,1 47,4 21 763,8 24 780,6 3 883,4 45 655,4 114 636,4 
+Burkina 9 437,4 36 846,5 12,1 183 235,5 13 158,6 16 205,4 60 411,7 319 307,2 
+Côte 
+d'Ivoire 43 898,1 490 882,3 1 728,4 977 752,9 35 315,2 158 969,3 60 331,1 1 768 877,4 
+Guinée-Bi
+ssau 11,6 6,3 71,0 95,7 26,8 4 252,2 843,4 5 306,9 
+Mali 11 651,5 63 712,7 51 409,4 332,5 7 867,6 132 605,3 12 680,5 280 259,6 
+Niger 14 140,0 34 689,6 12 468,4 45,9 44 882,9 1 085,6 10 428,5 117 740,8 
+Sénégal 20 792,4 37 732,8 98 092,4 58 608,2 866 271,8 11 683,0 16 864,5 1 110 045,1 
+Togo 98 349,8 100 004,3 64 487,7 379,2 94 840,0 38 421,8 36 819,4 433 302,2 
+UEMOA 198 280,7 733 906,7 275 002,5 61 153,8 2 188 842,7 131 253,6 353 820,6 207 215,1 4 149 475,7 
+Sources : BCEAO, Cellule sous-régionale 
+Tableau A1.7 : Matrice totale des échanges intra-communautaires en 2022 (en millions FCFA) 
+ Importateurs 
+ Bénin 
+Burkina 
+Faso 
+Côte 
+d'Ivoire 
+Guinée-Bi
+ssau Mali Niger Sénégal Togo UEMOA 
+Exportat
+eurs 
+Bénin 8 198,6 10 797,0 58,0 46 369,1 27 098,7 956,4 33 588,2 127 066,0 
+Burkina 10 561,8 40 033,6 17,3 209 166,3 19 008,0 9 612,3 24 903,4 313 302,7 
+Côte 
+d'Ivoire 40 292,7 531 071,7 1 205,9 920 080,3 71 058,9 116 007,7 53 697,4 1 733 414,6 
+Guinée-Bi
+ssau 1,6 12,8 0,0 324,0 0,0 3 270,7 2 111,4 5 720,4 
+Mali 13 454,8 31 974,5 31 929,3 530,0 8 182,5 88 814,0 12 414,7 187 299,8 
+Niger 19 622,1 16 250,1 5 491,5 0,0 57 422,5 9 401,6 8 443,7 116 631,5 
+Sénégal 18 142,0 36 502,0 120 080,9 66 474,6 715 128,5 14 927,6 52 415,8 1 023 671,3 
+Togo 104 230,1 117 690,2 73 209,2 154,6 75 779,3 39 157,9 32 601,8 442 823,2 
+UEMOA 206 305,0 741 699,8 281 541,4 68 440,5 2 024 270,0 179 433,6 260 664,4 187 574,6 3 949 929,4 
+Sources : BCEAO, Cellule sous-régionale 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 46]] 
+45 
+ 
+Tableau A1.8 : Matrice des flux touristiques intra-communautaires en 2022 
+ (en millions FCFA) 
+ 
+ Recettes de tourisme au crédit par pays 
+ Bénin 
+Burkina 
+Faso 
+Côte 
+d'Ivoire 
+Guinée-B
+issau Mali Niger Sénégal Togo UEMOA 
+Dépenses de 
+tourisme au 
+débit par pays 
+Bénin 2 317,5 1 361,6 307,1 882,6 924,1 5 070,6 10 484,0 21 347,4 
+Burkina 19 277,5 8 741,9 196,5 2 253,9 5 101,0 7 523,5 13 050,3 56 144,5 
+Côte 
+d'Ivoire 36 663,2 38 720,0 171,0 4 285,7 5 079,4 3 177,6 17 734,5 105 831,3 
+Guinée-Bi
+ssau 270,8 173,3 150,8 53,1 55,4 6 958,6 182,6 7 844,5 
+Mali 4 511,1 12 977,8 10 540,6 1 817,7 389,6 7 948,7 3 023,4 41 208,9 
+Niger 3 786,0 1 392,1 768,1 115,0 968,8 8 221,3 4 352,0 19 603,2 
+Sénégal 2 031,6 6 728,8 2 842,5 3 891,3 4 902,3 27,0 1 098,8 21 522,2 
+Togo 18 343,5 3 779,4 577,5 207,1 771,2 610,0 8 222,4 32 511,0 
+UEMOA 84 883,7 66 088,8 24 982,8 6 705,6 14 117,4 12 186,5 47 122,6 49 925,6 306 013,0 
+Sources : BCEAO, Cellule sous-régionale 
+Tableau A1.9 : Matrice des flux touristiques intra-communautaires en 2022 
+(en millions FCFA) 
+ Recettes de tourisme au crédit par pays 
+ Bénin 
+Burkina 
+Faso 
+Côte 
+d'Ivoire 
+Guinée-B
+issau Mali Niger Sénégal Togo UEMOA 
+Dépenses 
+de 
+tourisme 
+au débit 
+par pays 
+Bénin 3 669,2 1 228,7 256,9 802,4 4 366,4 5 265,9 8 536,4 24 125,9 
+Burkina 23 054,7 8 666,8 164,3 3 734,8 4 197,5 4 821,1 12 734,9 57 374,1 
+Côte 
+d'Ivoire 33 219,8 36 997,8 143,0 3 726,7 4 939,2 2 950,5 16 027,7 98 004,6 
+Guinée-Bi
+ssau 7,2 19,2 31,5 46,1 37,6 5 813,3 6,7 5 961,8 
+Mali 3 821,2 12 841,2 11 285,6 1 520,4 3 289,2 4 980,6 4 872,9 42 611,1 
+Niger 5 559,8 2 818,1 972,6 52,6 1 502,6 7 112,9 2 721,8 20 740,5 
+Sénégal 2 525,0 6 556,1 2 639,2 1 826,8 3 468,8 1 345,5 1 098,8 19 460,2 
+Togo 23 287,1 2 164,8 592,9 173,2 701,1 2 550,2 7 405,6 36 874,8 
+UEMOA 91 474,9 65 066,4 25 417,3 4 137,2 13 982,4 20 725,7 38 350,0 45 999,2 305 153,0 
+Sources : BCEAO, Cellule sous-régionale 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 47]] 
+46 
+ 
+Tableau A1.10 : Matrice des flux relatifs aux envois de fonds des travailleurs migrants 
+intra-communautaires en 2023 (en millions FCFA) 
+ 
+ Transferts des migrants reçus par pays 
+ Bénin 
+Burkina 
+Faso 
+Côte 
+d'Ivoire 
+Guinée-B
+issau Mali Niger Sénégal Togo UEMOA 
+Transfert
+s des 
+migrants 
+émis par 
+pays 
+Bénin 2 776,9 9 848,0 650,1 2 661,9 8 994,0 7 695,1 4 717,8 37 343,9 
+Burkina 10 586,5 24 721,8 40,5 24 800,0 4 393,5 7 893,7 12 686,6 85 122,7 
+Côte 
+d'Ivoire 83 765,8 54 035,3 645,2 112 262,7 10 833,5 111 082,5 35 004,6 407 629,6 
+Guinée-Bi
+ssau 441,6 174,0 592,8 2 688,2 1 028,0 9 773,2 1 804,4 16 502,1 
+Mali 9 014,0 22 749,3 30 500,1 464,5 7 319,0 24 319,2 7 846,7 102 212,8 
+Niger 14 809,8 1 545,6 947,7 262,6 8 527,1 6 018,1 6 719,6 38 830,5 
+Sénégal 5 116,0 9 705,3 55 383,5 2 311,0 48 254,8 5 381,5 7 022,4 133 174,4 
+Togo 4 055,4 3 632,2 6 246,2 1 333,5 1 539,4 7 524,4 6 118,2 30 449,3 
+UEMOA 127 789,1 94 618,6 128 240,1 5 707,3 200 734,0 45 473,9 172 900,0 75 802,1 851 265,2 
+Sources : BCEAO, Cellule sous-régionale 
+ 
+Tableau A1.11 : Matrice des flux relatifs aux envois de fonds des travailleurs migrants 
+intra-communautaires en 2022 (en millions FCFA) 
+ 
+ Transferts des migrants reçus par pays 
+ Bénin 
+Burkina 
+Faso 
+Côte 
+d'Ivoire 
+Guinée-B
+issau Mali Niger Sénégal Togo UEMOA 
+Transfert
+s des 
+migrants 
+émis par 
+pays 
+Bénin 4 960,7 9 505,7 141,0 1 699,1 10 821,6 6 943,0 5 251,2 39 322,3 
+Burkina 11 614,1 17 206,2 43,6 21 843,5 6 225,8 7 753,0 15 153,9 79 840,1 
+Côte 
+d'Ivoire 40 629,2 60 783,7 619,7 70 896,5 13 804,3 52 295,2 41 776,2 280 805,0 
+Guinée-Bi
+ssau 290,7 114,8 548,2 1 448,8 804,6 8 325,2 941,9 12 474,1 
+Mali 4 032,7 21 994,2 22 323,1 79,6 9 000,6 19 506,9 6 520,3 83 457,5 
+Niger 4 854,4 4 322,6 1 305,3 50,9 16 439,0 7 061,0 6 265,9 40 299,1 
+Sénégal 4 532,3 14 221,7 26 996,2 1 713,8 33 394,1 7 681,9 6 482,4 95 022,4 
+Togo 5 265,0 3 784,8 6 550,1 212,9 1 145,8 8 989,7 6 482,2 32 430,4 
+UEMOA 71 218,4 110 182,4 84 434,8 2 861,6 146 866,8 57 328,5 108 366,5 82 391,8 663 650,9 
+Sources : BCEAO, Cellule sous-régionale 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 48]] 
+47 
+ 
+Tableau A1.12 : Matrice des flux nets d'investissemen ts directs étrangers 
+intra-communautaires totaux en 2022 ( en millions de FCFA) 
+ 
+ Flux net d'IDE au titre des créances 
+ Bénin Burkina 
+Côte 
+d'Ivoire 
+Guinée-Bi
+ssau Mali Niger Sénégal Togo UEMOA 
+Flux net 
+d'IDE au 
+titre des 
+engagem
+ents 
+Bénin 8 539,4 -9 400,1 0,0 309,2 -1 562,9 34 021,1 20 657,5 52 564,2 
+Burkina 31,1 14 447,4 0,0 7 665,8 1 095,0 -308,9 1 098,1 24 028,5 
+Côte 
+d'Ivoire 11 998,6 19 911,8 4 192,8 7 251,8 -53 718,1 5 206,1 13 308,7 8 151,7 
+Guinée-B
+issau 0,0 -20,0 -1 136,4 1 299,9 0,0 4 571,5 2 636,2 7 351,3 
+Mali 3 434,7 4 365,8 10 235,6 0,0 364,7 8 591,9 5 404,8 32 397,6 
+Niger 11 111,0 4 609,4 11 287,4 0,0 -1 190,1 -2 630,7 1 260,5 24 447,5 
+Sénégal 484,6 -100,0 11 632,8 0,0 0,0 -546,0 882,0 12 353,4 
+Togo -13 755,0 5 214,7 5 727,7 -110,0 -1 640,3 20,0 8 794,3 4 251,4 
+UEMOA 13 305,1 42 521,2 42 794,3 4 082,8 13 696,3 -54 347,3 58 245,3 45 247,8 165 545,6 
+Ligne (+) : Augmentation des engagements pour le pays bénéficiaire 
+Ligne (-) : Diminution des engagements pour le pays bénéficiaire 
+Colonne (+) : Augmentation des avoirs pour le pays d'origine des capitaux 
+Colonne (-) : Diminution des avoirs pour le pays d'origine des capitaux 
+Sources : BCEAO, Cellule sous-régionale 
+Tableau A1.13 : Matrice des flux nets d'investissemen ts directs étrangers 
+intra-communautaires totaux en 2021 ( en millions de FCFA) 
+ Flux net d'IDE au titre des créances 
+ Bénin Burkina 
+Côte 
+d'Ivoire 
+Guinée-Bi
+ssau Mali Niger Sénégal Togo UEMOA 
+Flux net 
+d'IDE au 
+titre des 
+engagem
+ents 
+Bénin 8 316,9 -64,0 0,0 -790,3 -3 591,9 16 620,5 1 523,8 22 015,1 
+Burkina 6 470,0 14 057,8 3 505,3 -12 488,1 337,9 -4 444,5 12 619,6 20 058,0 
+Côte 
+d'Ivoire 9 924,6 76 452,4 23,2 7 251,8 2 869,8 5 206,1 1 362,0 103 089,8 
+Guinée-B
+issau 0,0 0,0 -6 893,7 -3 488,6 4 000,0 991,8 59,2 -5 331,3 
+Mali 542,0 4 401,8 2 622,9 0,0 318,7 4 018,5 1 950,9 13 854,8 
+Niger -6 355,0 -630,2 40 921,8 0,0 -1 129,1 -8 999,0 3 284,4 27 092,9 
+Sénégal 114,0 -14 205,0 11 632,8 0,0 0,0 -987,0 647,1 -2 798,1 
+Togo 9 349,5 14 148,6 646,6 110,0 -2 135,7 -3 625,0 2 536,5 21 030,4 
+UEMOA 20 045,1 88 484,5 62 924,1 3 638,5 -12 780,0 -677,5 15 929,9 21 447,0 199 011,4 
+Ligne (+) : Augmentation des engagements pour le pays bénéficiaire 
+Ligne (-) : Diminution des engagements pour le pays bénéficiaire 
+Colonne (+) : Augmentation des avoirs pour le pays d'origine des capitaux 
+Colonne (-) : Diminution des avoirs pour le pays d'origine des capitaux 
+Sources : BCEAO, Cellule sous-régionale 
+ 
+[[page 49]] 
+48 
+ 
+Tableau A1.14 : Matrice des stocks totaux d'investiss ements directs étrangers 
+intra-communautaires au 31 décembre 2022 ( en millions de FCFA) 
+ 
+ Créances IDE par pays 
+ Bénin Burkina 
+Côte 
+d'Ivoire 
+Guinée-
+Bissau Mali Niger Sénégal Togo UEMOA 
+Engage
+ments 
+IDE par 
+pays 
+Bénin 41 512,7 160 830,0 0,0 1 676,0 26 697,5 147 744,3 91 042,9 469 503,2 
+Burkina 1 438,7 233 055,7 0,0 175 692,6 1 369,0 19 754,4 72 556,5 503 866,9 
+Côte 
+d'Ivoire 99 979,2 65 864,9 4 216,0 50 808,9 46 815,1 83 304,0 242 356,8 593 344,9 
+Guinée-B
+issau 0,0 450,7 7 657,3 17 264,2 0,0 43 098,1 17 920,4 86 390,7 
+Mali 15 937,9 33 560,5 164 670,7 0,0 828,9 156 767,8 47 310,5 419 076,3 
+Niger 35 783,7 8 385,2 110 131,6 0,0 3 777,5 76 122,6 15 295,5 249 496,0 
+Sénégal 2 603,9 8 182,0 105 318,3 0,0 0,0 5 016,5 18 916,1 140 036,8 
+Togo 34 611,1 43 007,3 117 115,5 0,0 1 908,0 5 172,0 20 786,5 222 600,5 
+UEMOA 190 354,5 200 963,3 898 779,1 4 216,0 251 127,2 85 899,0 547 577,7 505 398,6 2 684 315,4 
+Sources : BCEAO, Cellule sous-régionale 
+Tableau A1.15 : Matrice des stocks totaux d'investissements directs étrangers 
+intra-communautaires au 31 décembre 2021 (en millions de FCFA) 
+ 
+ Créances IDE par pays 
+ Bénin Burkina 
+Côte 
+d'Ivoire 
+Guinée-Bi
+ssau Mali Niger Sénégal Togo UEMOA 
+Engage
+ments 
+IDE par 
+pays 
+Bénin 33 331,2 170 230,1 0,0 1 366,8 28 260,4 113 723,2 69 722,2 416 633,9 
+Burkina 1 256,7 211 620,1 897,8 169 249,2 1 930,0 16 636,0 67 350,3 468 940,1 
+Côte 
+d'Ivoire 87 980,5 122 457,1 23,2 43 557,2 100 533,2 78 098,0 229 048,1 661 697,2 
+Guinée-B
+issau 0,0 470,6 8 793,7 15 964,3 0,0 38 526,6 16 267,5 80 022,6 
+Mali 12 503,2 25 769,6 111 105,1 0,0 464,2 141 943,5 34 674,0 326 459,7 
+Niger 24 672,7 5 158,8 98 844,2 0,0 4 967,6 78 753,3 18 946,5 231 343,1 
+Sénégal 2 119,3 39 147,0 93 685,5 0,0 0,0 5 562,5 24 586,0 165 100,4 
+Togo 48 366,1 16 906,0 72 483,6 0,0 3 785,0 6 483,0 4 446,9 152 470,5 
+UEMOA 176 898,5 243 240,3 766 762,3 921,0 238 890,0 143 233,3 472 127,4 460 594,6 2 502 667,5 
+Sources : BCEAO, Cellule sous-régionale 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 50]] 
+49 
+ 
+Tableau A1.16 : Matrice des flux net d'IDE intra-comm unautaires au titre des fonds propres 
+en 2022 (en millions FCFA) 
+ 
+ Flux net d'IDE au titre des créances 
+ Bénin Burkina 
+Côte 
+d'Ivoire 
+Guinée-Bi
+ssau Mali Niger Sénégal Togo UEMOA 
+Flux net 
+d'IDE au 
+titre des 
+engagem
+ents 
+Bénin 8 608,4 -10 247,1 0,0 300,2 0,0 15 209,1 5 626,1 19 496,7 
+Burkina 0,0 12 767,8 0,0 7 627,1 0,0 617,5 721,1 21 733,6 
+Côte 
+d'Ivoire 3 504,0 15 129,4 0,0 7 251,8 4 000,0 5 212,1 10 575,7 45 672,9 
+Guinée-B
+issau 0,0 0,0 -1 135,3 621,0 0,0 4 571,5 2 749,2 6 806,4 
+Mali 1 975,8 4 359,8 10 190,6 0,0 0,0 8 638,9 5 689,8 30 855,0 
+Niger 100,0 42,5 10 598,2 0,0 -1 342,8 3 864,1 1 159,5 14 421,5 
+Sénégal 0,0 -100,0 11 685,8 0,0 0,0 -35,0 980,0 12 530,8 
+Togo 1 206,0 5 431,7 9 817,7 0,0 -1 105,3 0,0 9 499,3 24 849,4 
+UEMOA 6 785,8 33 471,8 43 677,7 0,0 13 352,0 3 965,0 47 612,5 27 501,4 176 366,1 
+Ligne (+) : Augmentation des engagements pour le pays bénéficiaire 
+Ligne (-) : Diminution des engagements pour le pays bénéficiaire 
+Colonne (+) : Augmentation des avoirs pour le pays d'origine des capitaux 
+Colonne (-) : Diminution des avoirs pour le pays d'origine des capitaux 
+Sources : BCEAO, Cellule sous-régionale 
+Tableau A1.17 : Matrice des flux net d'IDE intra-communautaires au titre des fonds propres 
+en 2021 (en millions FCFA) 
+ 
+ Flux net d'IDE au titre des créances 
+ Bénin Burkina 
+Côte 
+d'Ivoire 
+Guinée-Bi
+ssau Mali Niger Sénégal Togo UEMOA 
+Flux net 
+d'IDE au 
+titre des 
+engagem
+ents 
+Bénin 8 441,9 0,0 0,0 -795,3 3 965,0 15 709,5 1 494,5 28 815,6 
+Burkina 0,0 12 767,8 0,0 -27 865,6 0,0 39,5 6 415,6 -8 642,7 
+Côte 
+d'Ivoire 1 430,0 15 129,4 0,0 7 251,8 0,0 5 212,1 10 575,7 39 598,8 
+Guinée-B
+issau 0,0 0,0 0,0 832,7 4 000,0 991,8 0,0 5 824,5 
+Mali 60,0 4 773,8 2 577,9 0,0 0,0 4 018,5 1 844,4 13 274,6 
+Niger 500,0 -0,2 16 702,1 0,0 -1 342,8 2 341,8 2 086,4 20 287,3 
+Sénégal 0,0 5 308,0 11 685,8 0,0 0,0 0,0 1 219,0 18 212,8 
+Togo 1 446,0 14 046,8 4 736,6 0,0 -2 435,0 -35,0 2 190,5 19 949,8 
+UEMOA 3 436,0 47 699,6 48 470,1 0,0 -24 354,3 7 930,0 30 503,6 23 635,5 137 320,6 
+Ligne (+) : Augmentation des engagements pour le pays bénéficiaire 
+Ligne (-) : Diminution des engagements pour le pays bénéficiaire 
+Colonne (+) : Augmentation des avoirs pour le pays d'origine des capitaux 
+Colonne (-) : Diminution des avoirs pour le pays d'origine des capitaux 
+Sources : BCEAO, Cellule sous-régionale 
+[[page 51]] 
+50 
+ 
+Tableau A1.18 : Matrice des stocks d'IDE intra-communautaires au titre des fonds propres au 
+31 décembre 2022 (en millions FCFA) 
+ 
+ Flux net d'IDE au titre des créances 
+ Bénin Burkina 
+Côte 
+d'Ivoire 
+Guinée-
+Bissau Mali Niger Sénégal Togo UEMOA 
+Flux net 
+d'IDE au 
+titre des 
+engagem
+ents 
+Bénin 41 456,7 119 920,0 0,0 1 652,0 11 007,0 121 682,3 50 953,1 346 671,0 
+Burkina 1 146,3 214 909,4 0,0 174 804,9 0,0 15 445,9 64 491,5 470 797,9 
+Côte 
+d'Ivoire 14 924,6 55 256,4 0,0 50 799,6 14 001,2 83 262,0 223 826,4 442 070,3 
+Guinée-B
+issau 0,0 0,0 6 524,9 12 264,2 0,0 26 910,1 17 913,7 63 613,0 
+Mali 12 878,7 33 346,5 112 373,7 0,0 0,0 156 767,8 46 705,1 362 071,8 
+Niger 8 720,0 3 501,3 83 575,2 0,0 1 736,5 69 419,2 14 744,5 181 696,8 
+Sénégal 1 097,9 8 182,0 87 324,3 0,0 0,0 5 016,5 16 885,0 118 505,7 
+Togo 25 311,1 42 702,5 84 884,6 0,0 1 894,7 5 000,0 20 312,5 180 105,5 
+UEMOA 64 078,5 
+184 
+445,4 709 512,2 0,0 243 152,0 35 024,7 493 799,8 435 519,3 2 165 531,9 
+Sources : BCEAO, Cellule sous-régionale 
+ 
+Tableau A1.19 : Matrice des stocks d'IDE intra-communautaires au titre des fonds propres au 
+31 décembre 2021 (en millions FCFA) 
+ Flux net d'IDE au titre des créances 
+ Bénin Burkina 
+Côte 
+d'Ivoire 
+Guinée-
+Bissau Mali Niger Sénégal Togo UEMOA 
+Flux net 
+d'IDE au 
+titre des 
+engagem
+ents 
+Bénin 32 848,2 130 167,1 0,0 1 351,8 11 007,0 106 473,2 45 327,0 327 174,3 
+Burkina 1 146,3 202 141,6 0,0 167 177,8 0,0 14 828,3 63 770,3 449 064,3 
+Côte 
+d'Ivoire 11 420,6 40 127,1 0,0 43 547,9 10 001,2 78 050,0 213 250,8 396 397,5 
+Guinée-B
+issau 0,0 0,0 7 660,2 11 643,2 0,0 22 338,6 15 164,5 56 806,5 
+Mali 10 902,9 28 986,7 102 183,1 0,0 0,0 148 128,9 41 015,3 331 216,9 
+Niger 8 620,0 3 458,8 72 977,0 0,0 3 079,4 65 555,1 13 585,0 167 275,3 
+Sénégal 1 097,9 8 282,0 75 638,5 0,0 0,0 5 051,5 15 905,0 105 974,9 
+Togo 24 105,1 37 270,9 75 066,9 0,0 3 000,0 5 000,0 10 813,2 155 256,1 
+UEMOA 57 292,7 
+150 
+973,7 665 834,5 0,0 229 800,0 31 059,7 446 187,3 408 017,9 1 989 165,8 
+Sources : BCEAO, Cellule sous-régionale 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 52]] 
+51 
+ 
+Tableau A1.20 : Matrice des flux net d'IDE intra-comm unautaires au titre des instruments de 
+dettes en 2022 (en millions FCFA) 
+ 
+ Flux net d'IDE au titre des créances 
+ Bénin Burkina 
+Côte 
+d'Ivoire 
+Guinée-Bi
+ssau Mali Niger Sénégal Togo UEMOA 
+Flux net 
+d'IDE au 
+titre des 
+engagem
+ents 
+Bénin -69,0 847,0 0,0 9,0 -1 562,9 18 812,0 15 031,4 33 067,5 
+Burkina 31,1 1 679,6 0,0 38,6 1 095,0 -926,4 377,0 2 294,9 
+Côte 
+d'Ivoire 8 494,6 4 782,5 4 192,8 0,0 -57 718,1 -6,0 2 733,1 -37 521,1 
+Guinée-B
+issau 0,0 -20,0 -1,1 679,0 0,0 0,0 -113,0 544,9 
+Mali 1 458,9 6,0 45,0 0,0 364,7 -47,0 -285,0 1 542,6 
+Niger 11 011,0 4 566,9 689,2 0,0 152,7 -6 494,8 101,0 10 026,0 
+Sénégal 484,6 0,0 -53,0 0,0 0,0 -511,0 -98,0 -177,4 
+Togo -14 961,0 -217,0 -4 090,0 -110,0 -535,0 20,0 -705,0 -20 598,0 
+UEMOA 6 519,3 9 049,4 -883,3 4 082,8 344,3 -58 312,3 10 632,8 17 746,4 -10 820,5 
+Ligne (+) : Augmentation des engagements pour le pays bénéficiaire 
+Ligne (-) : Diminution des engagements pour le pays bénéficiaire 
+Colonne (+) : Augmentation des avoirs pour le pays d'origine des capitaux 
+Colonne (-) : Diminution des avoirs pour le pays d'origine des capitaux 
+Sources : BCEAO, Cellule sous-régionale 
+Tableau A1.21 : Matrice des flux net d'IDE intra-comm unautaires au titre des instruments de 
+dettes en 2021 (en millions FCFA) 
+ Flux net d'IDE au titre des créances 
+ Bénin Burkina 
+Côte 
+d'Ivoire 
+Guinée-Bi
+ssau Mali Niger Sénégal Togo UEMOA 
+Flux net 
+d'IDE au 
+titre des 
+engagem
+ents 
+Bénin -125,0 -64,0 0,0 5,0 -7 556,9 911,0 29,4 -6 800,5 
+Burkina 6 470,0 1 290,0 3 505,3 15 377,5 337,9 -4 484,0 6 204,0 28 700,7 
+Côte 
+d'Ivoire 8 494,6 61 323,1 23,2 0,0 2 869,8 -6,0 -9 213,7 63 490,9 
+Guinée-B
+issau 0,0 0,0 -6 893,7 -4 321,3 0,0 0,0 59,2 -11 155,8 
+Mali 482,0 -372,0 45,0 0,0 318,7 0,0 106,5 580,2 
+Niger -6 855,0 -630,0 24 219,7 0,0 213,7 -11 340,8 1 198,0 6 805,6 
+Sénégal 114,0 -19 513,0 -53,0 0,0 0,0 -987,0 -571,9 
+-21 
+010,9 
+Togo 7 903,5 101,8 -4 090,0 110,0 299,3 -3 590,0 346,0 1 080,6 
+UEMOA 16 609,1 40 784,9 14 454,0 3 638,5 11 574,2 -8 607,5 -14 573,8 -2 188,6 61 690,8 
+Ligne (+) : Augmentation des engagements pour le pays bénéficiaire 
+Ligne (-) : Diminution des engagements pour le pays bénéficiaire 
+Colonne (+) : Augmentation des avoirs pour le pays d'origine des capitaux 
+Colonne (-) : Diminution des avoirs pour le pays d'origine des capitaux 
+Sources : BCEAO, Cellule sous-régionale 
+[[page 53]] 
+52 
+ 
+Tableau A1.22 : Matrice des stocks d'IDE intra-commun autaires au titre des instruments de 
+dettes au 31 décembre 2022 (en millions FCFA) 
+ 
+ Flux net d'IDE au titre des créances 
+ Bénin Burkina 
+Côte 
+d'Ivoire 
+Guinée-
+Bissau Mali Niger Sénégal Togo UEMOA 
+Flux net 
+d'IDE au 
+titre des 
+engagem
+ents 
+Bénin 56,0 40 910,0 0,0 24,0 15 690,5 26 062,0 40 089,8 122 832,3 
+Burkina 292,5 18 146,3 0,0 887,6 1 369,0 4 308,5 8 065,0 33 069,0 
+Côte 
+d'Ivoire 85 054,6 10 608,5 4 216,0 9,3 32 813,9 42,0 18 530,4 151 274,6 
+Guinée-B
+issau 0,0 450,7 1 132,4 5 000,0 0,0 16 188,0 6,7 22 777,7 
+Mali 3 059,2 214,0 52 297,0 0,0 828,9 0,0 605,4 57 004,5 
+Niger 27 063,7 4 883,9 26 556,4 0,0 2 041,0 6 703,3 551,0 67 799,3 
+Sénégal 1 506,0 0,0 17 994,0 0,0 0,0 0,0 2 031,1 21 531,1 
+Togo 9 300,0 304,8 32 230,9 0,0 13,3 172,0 474,0 42 495,0 
+UEMOA 126 276,0 16 517,8 189 267,0 4 216,0 7 975,2 50 874,3 53 777,9 69 879,3 518 783,5 
+Sources : BCEAO, Cellule sous-régionale 
+ 
+Tableau A1.23 : Matrice des stocks d'IDE intra-commun autaires au titre des instruments de 
+dettes au 31 décembre 2021 (en millions FCFA) 
+ 
+ Flux net d'IDE au titre des créances 
+ Bénin Burkina 
+Côte 
+d'Ivoire 
+Guinée-
+Bissau Mali Niger Sénégal Togo UEMOA 
+Flux net 
+d'IDE au 
+titre des 
+engagem
+ents 
+Bénin 125,0 40 063,0 0,0 15,0 17 253,4 7 250,0 25 058,4 89 764,8 
+Burkina 261,4 16 466,7 0,0 849,0 274,0 5 234,9 7 688,0 30 774,1 
+Côte 
+d'Ivoire 76 559,9 5 826,0 23,2 9,3 90 532,0 48,0 15 797,3 188 795,7 
+Guinée-B
+issau 0,0 470,6 1 133,5 4 321,0 0,0 16 188,0 119,7 22 232,8 
+Mali 1 600,3 208,0 52 252,0 0,0 464,2 47,0 890,4 55 461,9 
+Niger 16 052,7 317,0 25 867,2 0,0 1 888,2 13 198,1 450,0 57 773,3 
+Sénégal 1 021,4 0,0 18 047,0 0,0 0,0 511,0 2 129,1 21 708,5 
+Togo 24 261,0 521,8 36 320,9 110,0 548,3 152,0 1 179,0 63 093,0 
+UEMOA 119 756,7 7 468,4 190 150,3 133,2 7 630,9 
+109 
+186,6 43 145,1 52 132,9 529 604,1 
+ Sources : BCEAO, Cellule sous-régionale 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 54]] 
+53 
+ 
+Tableau A1.24 : Principaux produits échangés dans le commerce intra-UEMOA en 2023 
+(en millions FCFA) 
+ Pays exportateurs 
+Produits Bénin 
+Burkina 
+Faso 
+Côte 
+d'ivoire 
+Guinée-
+Bissau Mali Niger Sénégal Togo UEMOA 
+Combustibles minéraux, 
+huiles (produits pétroliers & 
+électricité) 15 562,7 455,9 414 248,2 311,0 19 578,1 154 029,3 314 842,1 35 076,3 954 103,6 
+Sel, soufre, terres et pierres 
+(ciment) 16 441,6 30 091,3 15 679,8 0,0 141,6 0,0 79 099,6 43 938,3 185 392,3 
+Graisses et huiles 0,0 3 061,1 104 408,6 0,0 0,0 0,0 1 730,7 26 558,3 135 758,8 
+Engrais 1 728,8 110,5 21 563,3 0,0 16 956,0 128,1 19 103,4 267,9 59 857,9 
+Matières plastiques et 
+ouvrages en ces matières 1 606,0 863,5 67 351,9 0,0 1 701,8 994,6 10 303,2 54 966,3 137 787,2 
+Fonte, fer et acier 6 133,6 15 638,4 3 140,8 31,8 10 142,0 106,9 39 725,3 8 598,4 83 517,2 
+Huiles essentielles, produits 
+cosmétiques 0,0 151,1 37 971,8 0,0 177,1 0,0 13 161,0 21 880,0 73 341,0 
+Tabacs 0,0 10 310,1 47 133,6 0,0 0,0 0,0 25 214,5 0,0 82 658,3 
+Animaux vivants 0,0 673,4 0,0 0,0 174 399,6 118,1 0,0 0,0 175 191,2 
+Préparations alimentaires 
+diverses 0,0 269,1 59 194,2 0,0 0,0 0,0 63 632,9 1 652,4 124 748,6 
+Céréales 0,0 2 841,3 3 937,4 623,8 4 418,1 0,0 25 493,0 0,0 37 313,6 
+Coton 7 029,3 2 103,4 10 749,1 0,0 272,0 0,0 268,0 12 204,1 32 626,0 
+Autres produits 54 102,0 87 676,3 286 795,9 4 467,7 58 398,3 17 552,1 263 635,0 208 812,1 981 439,4 
+Total exportations 102 604,0 154 245,6 1 072 174,6 5 434,3 286 184,6 172 929,2 856 208,7 413 954,1 3 063 735,0 
+Sources : BCEAO, Cellule sous-régionale 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 55]] 
+54 
+ 
+Tableau A1.25 : Part des principaux produits dans les exportations intra-UEMOA en 2023 (en %) 
+ 
+Produits Bénin 
+Burkina 
+Faso 
+Côte 
+d'ivoire 
+Guinée-Bi
+ssau Mali Niger Sénégal Togo UEMOA 
+Combustibles minéraux, huiles 
+(produits pétroliers & électricité) 15,2 0,3 38,6 5,7 6,8 89,1 36,8 8,5 31,1 
+Sel, soufre, terres et pierres 
+(ciment) 16,0 19,5 1,5 0,0 0,0 0,0 9,2 10,6 6,1 
+Graisses et huiles 0,0 2,0 9,7 0,0 0,0 0,0 0,2 6,4 4,4 
+Engrais 1,7 0,1 2,0 0,0 5,9 0,1 2,2 0,1 2,0 
+Matières plastiques et ouvrages 
+en ces matières 1,6 0,6 6,3 0,0 0,6 0,6 1,2 13,3 4,5 
+Fonte, fer et acier 6,0 10,1 0,3 0,6 3,5 0,1 4,6 2,1 2,7 
+Huiles essentielles, produits 
+cosmétiques 0,0 0,1 3,5 0,0 0,1 0,0 1,5 5,3 2,4 
+Tabacs 0,0 6,7 4,4 0,0 0,0 0,0 2,9 0,0 2,7 
+Animaux vivants 0,0 0,4 0,0 0,0 60,9 0,1 0,0 0,0 5,7 
+Préparations alimentaires 
+diverses 0,0 0,2 5,5 0,0 0,0 0,0 7,4 0,4 4,1 
+Céréales 0,0 1,8 0,4 11,5 1,5 0,0 3,0 0,0 1,2 
+Coton 6,9 1,4 1,0 0,0 0,1 0,0 0,0 2,9 1,1 
+Autres produits 52,7 56,8 26,7 82,2 20,4 10,1 30,8 50,4 32,0 
+Total exportations 100 100 100 100 100 100 100 100 100 
+ 
+Sources : BCEAO, Cellule sous-régionale 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 56]] 
+55 
+ 
+Tableau A1.26 : Evolution du poids du commerce intra-UEMOA entre 2013 et 2023 
+ 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2023 
+BENIN 
+Part dans les exportations (1) 46,2 40,5 22 17,6 12,3 12,3 7,7 8,7 8,0 6,0 5,1 
+Part dans les importations (2) 27,5 28 19,1 12,5 15,7 14 14,2 11,1 9,0 10,8 7,6 
+Part dans les échanges totaux de biens (3) 35,2 33,3 20,4 14,7 14,2 13,3 11,4 10 8,5 8,6 6,5 
+BURKINA 
+Part dans les exportations 5,8 5,2 7,4 7,7 6,7 3,9 3,7 3,7 4,6 4,5 4,9 
+Part dans les importations 31,1 34,3 34 39,4 32,2 30,7 29,6 27,5 22,5 22,6 23,4 
+Part dans les échanges totaux de biens 18,4 19,2 22,2 24,3 20,1 17,3 16,6 15,1 13,9 12,8 13,3 
+COTE D'IVOIRE 
+Part dans les exportations 9,8 12,6 12,4 13 12,3 12,9 12 13,4 12,3 12,4 12,6 
+Part dans les importations 4,7 4 2,2 2,1 1,9 4,9 4,3 3,9 3,6 3,8 3,7 
+Part dans les échanges totaux de biens 8,1 8,9 8 8,5 7,9 9,5 8,8 9,2 8,2 8,3 8,3 
+GUINEE-BISSAU 
+Part dans les exportations 23,1 28,5 36,2 33,3 17,4 2,7 3,3 2,7 4,3 3,4 3,3 
+Part dans les importations 0 51,3 52,7 50,7 43,8 27,4 23,9 32,8 22,8 21,9 21,9 
+Part dans les échanges totaux de biens 11,5 41,8 45,2 43,1 29,3 14 12,8 16,4 15,5 15,0 14,0 
+MALI 
+Part dans les exportations 15,8 11,7 13,9 12,8 10,9 16 11,2 14,1 10,8 8,0 10,6 
+Part dans les importations 45,7 38 46 36,6 31,5 35,6 39,8 40,3 36,9 36,9 38,3 
+Part dans les échanges totaux de biens 31,7 24,6 30,6 25,7 22 26,7 27 27,8 26,0 22,9 26,2 
+NIGER 
+Part dans les exportations 7,1 12,3 15,8 20,2 22,5 15 21 13,9 16,9 23,1 25,7 
+Part dans les importations 12,9 16,7 17,8 16,7 15,5 16,2 15,5 16 12,2 11,6 11,0 
+Part dans les échanges totaux de biens 10,8 14,8 16,9 18,1 18 15,7 17,6 15,3 13,5 14,7 14,8 
+SENEGAL 
+Part dans les exportations 35 27,4 36,8 28,8 25,4 28,5 30,3 27,9 30,9 29,8 28,1 
+Part dans les importations 8,2 6,9 5 5 4,8 6,5 4,5 5,3 4,3 5,1 4,8 
+Part dans les échanges totaux de biens 17,2 13,6 15,5 13,1 12,3 14,7 13,7 13,1 13,6 13,7 13,2 
+TOGO 
+Part dans les exportations 48,8 53,1 47,9 53,4 69,8 60,4 71,7 64,9 60,7 64,7 57,4 
+Part dans les importations 19,3 20,2 18 20,6 20,4 16,7 11,6 13,2 8,8 7,1 6,9 
+Part dans les échanges totaux de biens 30,2 33,8 29,6 32,9 36,7 31,6 34,4 32,2 26,2 27,1 23,4 
+UEMOA 
+Part dans les exportations 15,9 16,8 16,5 16,3 16,7 16 16,1 15,7 15,2 14,7 14,8 
+Part dans les importations 15,4 17,3 15,8 14,7 15,5 14,7 15 14,7 14,3 14,3 14,2 
+Part dans les échanges totaux de biens 15,7 17 16,1 15,5 16,1 15,3 15,5 15,2 14,8 14,5 14,5 
+Part ajustée dans les échanges totaux de biens (4) 18,6 23,4 25,4 25,2 26,7 28,2 29 29,4 19,1 19,4 18,8 
+Sources : BCEAO, Cellule sous-régionale chargée de la réconciliation des données sur les échanges intra-UEMOA 
+(1) : Part des exportations intra-UEMOA sur les exportations totales 
+(2) : Part des importations intra-UEMOA sur les importations totales 
+(3) : Somme des exportations et des importations intra-UEMOA rapportée au total des échanges de biens du pays 
+(4) : Cet ajustement est fait en excluant du total des exportations les transactions sur les produits (café, cacao, coton, anacarde, pétrole brut, or, uranium) q ui concernent exclusivement les 
+échanges extra-UEMOA 
+[[page 57]] 
+56 
+ 
+ANNEXE II : PRINCIPALES MODIFICATIONS APPORTÉES AU DISPOSITIF D'ÉLABORATION 
+DE LA BALANCE DES PAIEMENTS ET DE LA POSITION EXTÉRIEURE GLOBALE AU SEIN DE 
+L'UEMOA 
+La révision du dispositif sous-régional d'élaborati on de la balance des paiements et de la position 
+extérieure globale est motivée par la nécessité de prendre en compte les innovations introduites par 
+la sixième édition du Manuel du FMI et le souci d'a mélioration de la qualité du cadre de collecte, de 
+traitement et d'analyse des données. 
+1.1 - Innovations introduites par la sixième édition du manuel de la balance des paiements et 
+de la position extérieure globale (MBP6) 
+L'élaboration du nouveau Manuel de la balance des pa iements et de la position extérieure globale 
+(MBP6) vise à prendre en compte les questions qui o nt fait leur apparition ou ont pris de 
+l'importance dans le domaine des transactions et positions internationales. 
+La sixième édition du Manuel de la balance des paie ments et de la position extérieure globale 
+procède également au retraitement et à la reclassif ication de certaines opérations, ainsi qu'au 
+renforcement de l'harmonisation avec le Système de Comptabilité Nationale (SCN), révisé la même 
+année, et les autres documents méthodologiques de r éférence parus après le MBP5. Il s'agit 
+notamment du manuel de statistiques monétaires et f inancières (2000), du supplément au MBP5 
+sur les dérivés financiers (2000), du manuel sur les réserves internationales et liquidité 
+internationale : directives de déclaration des donn ées (2001), du manuel des statistiques du 
+commerce international des services (2002) et des S tatistiques de la dette extérieure : Guide pour 
+les statisticiens et les utilisateurs (2003). 
+Par ailleurs, le MBP6 met davantage l'accent sur l' élaboration et l'analyse de la position extérieure 
+globale (PEG). L'importance de la PEG dans la 6e éd ition provient du fait que l'analyse bilantielle 
+joue désormais un rôle prépondérant dans l'apprécia tion de la vulnérabilité des économies aux 
+crises, ainsi que dans l'étude des sources de finan cement des déficits. L'approche bilantielle, qui 
+examine en quoi les faiblesses du bilan financier l iées à l’échéance, à la devise, à la structure 
+financière, à la solvabilité et à la dépendance con tribuent à la vulnérabilité macrofinancière, 
+renforce la qualité de l'analyse de la vulnérabilité et de la viabilité extérieure d'une économie. 
+Ainsi, bien que le cadre de référence soit resté in changé par rapport à la 5e édition (MBP5)1, le 
+nouveau Manuel apporte plus de clarifications et de modifications à certains concepts et définitions, 
+pour tenir compte des développements enregistrés pa r l'économie mondiale, après la parution du 
+MBP5. Ces évolutions concernent notamment : 
+la mondialisation, dont l'une des principales impli cations est l'accroissement rapide des 
+mouvements de capitaux privés et de main d’œuvre ; 
+les innovations financières et technologiques (développement des dérivés financiers, des services à 
+distance via internet, etc.), l'intégration économi que et monétaire, qui en plus des zones existantes 
+(UEMOA, CEMAC, etc.) a été marquée notamment par l' avènement de nouvelles zones, telles que 
+le COMESA, la SADC et, en particulier, la mise en c irculation de l'euro comme monnaie commune 
+des pays membres de l'Union Européenne, qui a fortem ent influé sur l'évolution des échanges 
+mondiaux. 
+La prise en compte de toutes ces innovations impliq ue des changements majeurs à la fois au 
+niveau des concepts, des composantes type et des principes d'élaboration. 
+1.1.1 - Aspects conceptuels 
+Les principes de base, tels que l'enregistrement en partie double, la chronologie, le prix d'évaluation 
+et le changement de propriété demeurent inchangés. Toutefois, le MBP6 apporte des clarifications 
+dans la définition de plusieurs concepts déjà dével oppés dans la 5e édition. Il s'agit notamment des 
+notions de « territoire économique », de « résidenc e », de « transactions » et de « financement 
+exceptionnel ». 
+ 
+ 
+[[page 58]] 
+57 
+ 
+● Territoire économique : Le territoire économique co mprend l'espace aérien, les eaux 
+territoriales et le plateau continental sur lesquels un pays jouit de droits exclusifs ou sur 
+lesquels il a juridiction en ce qui concerne les droits de pêche ou d'exploitation des 
+combustibles ou des minéraux présents dans les sous-sols des mers et des océans, les îles 
+rattachées et les enclaves territoriales à l'étrange r. La définition du territoire économique ne 
+requiert plus que les personnes, les biens et les c apitaux y circulent librement. Les unions 
+économiques et les unions monétaires sont considéré es comme des territoires 
+économiques dans le cadre de l'établissement de la balance des paiements régionale. 
+ 
+● Résidence : La résidence d'une unité institutionnelle est liée au territoire économique sur 
+lequel elle a son « centre d'intérêt économique préd ominant ». Le nouveau Manuel 
+n'apporte pas de changement substantiel à la notion de résidence. L'ajout du terme « 
+prédominant » permet toutefois de reconnaître que c ertaines unités peuvent avoir un intérêt 
+économique dans deux ou plusieurs territoires. Les critères de résidence sont mieux 
+spécifiés pour les individus mobiles, dont la défin ition de la résidence avait été laissée à 
+l'appréciation des pays dans la 5e édition. 
+ 
+● Transactions : Les transactions enregistrées dans l a 6e édition du Manuel de la balance 
+des paiements correspondent à des interactions entr e une unité résidente et une unité 
+non-résidente agissant en accord réciproque impliqu ant un échange de valeurs ou un 
+transfert. La 5e édition du Manuel avait retenu comme définition de la transaction « un flux 
+économique découlant de la transformation, de l'éch ange, du transfert ou de l'extinction 
+d'une valeur économique ». Il résulte de la nouvell e définition que l’accumulation d’arriérés 
+de paiement extérieurs et les transferts des migran ts ne sont plus classés dans les 
+transactions au sens strict du terme. Les variations d'actifs et de passifs financiers résultant 
+du changement de résidence des individus (particuli ers et ménages) sont reclassées dans 
+la position extérieure globale, mais ne sont pas pr ises en compte dans la balance des 
+paiements. 
+1.1.2 - Composantes type du MBP6 
+Tenant compte de ces modifications, la structure de la balance des paiements selon l'optique du 
+MBP6 se présente comme suit. 
+Encadré a.2.1 : Présentation synthétique des composantes de la balance des paiements 
+Compte des transactions courantes 
+Biens et services 
+Biens 
+Services 
+Compte du revenu primaire (anciennement compte « revenu ») 
+Compte du revenu secondaire (anciennement « transferts courants») 
+Compte de capital 
+Acquisition et cession d'actifs non produits 
+Transferts en capital 
+Compte financier (anciennement compte d'opérations financières) 
+Investissements directs 
+Investissements de portefeuille 
+Produits financiers dérivés (traité comme sous-rubrique des investissements de 
+portefeuille dans le MBP5) 
+Autres investissements 
+Avoirs de réserve 
+ 
+[[page 59]] 
+58 
+ 
+De façon générale, l’utilisation de signes dans la présentation du MBP6 s'opère comme suit: 
+● dans les comptes des transactions courantes et de capital, crédits et débits sont enregistrés 
+avec des signes positifs (à l’exception des revenus issus de l’investissement direct et du 
+négoce international, qui peuvent produire des inscriptions négatives) ; 
+● dans le compte financier, les augmentations des actifs et passifs sont enregistrées avec des 
+signes positifs, les diminutions avec des signes négatifs. 
+a) Compte des biens et services 
+Les principaux changements apportés au compte des biens et services se présentent comme suit : 
+● La création d'un poste supplémentaire, pour l'enreg istrement des réexportations, un 
+phénomène observé notamment au Bénin et au Niger, q ui a pris de l'importance et de 
+l'ampleur dans certains pays européens avec l'avènement de la Zone euro ; 
+● Le reclassement des biens achetés dans les ports et les aéroports dans les marchandises 
+générales plutôt que comme un poste séparé ; 
+● Les biens achetés à l'étranger par les voyageurs pou r leur consommation personnelle ou à 
+des fins de cadeaux dépassant les seuils douaniers sont désormais inclus dans les 
+marchandises générales au lieu du service voyage ; 
+● Le négoce international n'est plus traité comme un service, mais classé dans les 
+exportations de biens, ce qui correspond à un retour au principe de la quatrième édition ; 
+● En cas de changement de résidence, les transferts de s effets personnels des migrants ne 
+sont ni inclus dans les biens, ni dans d'autres pos tes des comptes internationaux, puisqu'ils 
+ne font pas l'objet de changement de propriété ; 
+● Les réparations et maintenance sur les marchandises mobiles sont retracées dans les 
+services au lieu des biens. Le MBP5 les classait dans les biens, compte tenu de 
+l'importance du matériel par rapport à la prestation de service proprement dite dans la 
+facturation globale de la transaction ; 
+● Les services de transformation de biens physiques a ppartenant à d'autres territoires 
+économiques sont retracés comme des services dans t ous les cas, alors qu'ils pouvaient 
+être considérés dans certains cas comme un changement de propriété du manufacturier 
+selon le MBP5 ; 
+● La rubrique « services de télécommunications, d’informatique et d’information » regroupe 
+celles des « services de communication » et « services d’informatique et d’information » d u 
+MBP5. Les « services postaux et de messagerie » sont déso rmais inclus dans les « 
+transports », alors qu'ils étaient classés dans la rubrique des « services de 
+communication »2 selon le MBP5 ; 
+● Les dépenses des entreprises de construction non-ré sidentes en biens et services locaux 
+sont incluses dans les Services de bâtiment et trav aux publics, alors qu'elles sont classées 
+dans les « Autres services aux entreprises » dans l e MBP5. En outre, le MBP6 prévoit 
+l'enregistrement des achats de biens et services à une troisième économie par les 
+entreprises de construction, en chantier hors de le ur pays de résidence, dans la balance 
+des paiements de leur économie d'origine ; 
+ 
+[[page 60]] 
+59 
+ 
+● Les résultats de la recherche et développement (tel s que les brevets, les copyrights et les 
+processus industriels) sont traités comme des actif s produits et inclus dans les services de 
+recherche et développement. Ils étaient traités com me des actifs non produits et retracés 
+dans le compte de capital selon le MBP5. 
+b) Compte de revenu primaire 
+Le concept de « compte de revenu » dans le MBP5 est remplacé par celui de « compte de revenu 
+primaire » dans le MBP6, pour assurer la cohérence avec le SCN 2008. Le « compte de revenu 
+primaire » présente des composantes plus détaillées dans le nouveau Manuel, en distinguant les 
+compensations des employés, les revenus des investi ssements et les autres revenus primaires, 
+dont les taxes sur la production. Les principaux changements concernent : 
+● La prise en compte explicite des loyers et des taxes sur les produits et la production ; 
+● La clarification de la relation employeur-salarié, de manière à faire apparaître une 
+distinction entre rémunération des salariés et paiement de services ; 
+● L'enregistrement des dividendes à la date à laquelle l'acquisition d’actions ne donne pas 
+droit au dividende de la période écoulée, au lieu de la date à laquelle ils sont exigibles 
+comme dans le MBP5. La date ex-dividende est habituellement fixée deux jours avant la 
+date de clôture des registres. Cela permet de traiter correctement toutes les 
+transactions boursières effectuées antérieurement po ur que la liste des actionnaires à la 
+date de clôture des registres corresponde bien aux propriétaires de titres actuels ; 
+ 
+● L'ajustement des intérêts, de manière à faire appar aître l'intérêt "pur", c'est-à-dire après 
+déduction de la composante SIFIM, qui est incluse dans les services financiers ; 
+● Le revenu des avoirs de réserve est classé séparéme nt, alors qu'il était inclus dans les 
+revenus des autres investissements dans le MBP5. S' il n'est pas disponible à des fins de 
+publication, le revenu des avoirs de réserve peut être inclus au poste « Autres 
+investissements/intérêts » ; 
+● L'imputation des commissions sur les prêts de titres et d'or est clarifiée et les 
+commissions assimilées à des intérêts si elles revi ennent au propriétaire qui prête ces 
+actifs, avec écriture de contrepartie dans les autres comptes à recevoir/à payer. Le 
+MBP5 ne traite pas explicitement de ces commissions. Toutefois, comme dans le 
+MBP5, les commissions à verser aux dépositaires, etc., pour l es services 
+administratifs associés aux prêts sont enregistrées dans les services financiers. 
+c) Compte de revenu secondaire 
+Le concept de « transferts courants » dans le MBP5 est remplacé par celui de « compte de revenu 
+secondaire » dans le nouveau Manuel, en vue d'assur er la cohérence avec le SCN 2008. Dans le 
+compte de revenu secondaire, l’expression « transfer ts personnels » remplace « envois de fonds 
+des travailleurs ». En outre, il a été opéré une cl assification plus détaillée des types de transferts 
+courants, à savoir « les transferts du Gouvernement général », « les transferts personnels » et « les 
+autres transferts courants ». Ce compte indique la contribution des opérations entre résidents et 
+non-résidents au compte de distribution secondaire du revenu décrit dans le Système de 
+Comptabilité Nationale. 
+[[page 61]] 
+60 
+ 
+La nouvelle dénomination permet de souligner le rôle des transferts dans le processus d'affectation 
+du revenu et son impact sur le revenu disponible et , partant, sur le solde des transactions 
+courantes, contrairement aux transferts en capital. 
+d) Compte de capital 
+Dans le nouveau Manuel du FMI, l'accent n'est plus mis sur la présentation conjointe du compte de 
+capital et d'opérations financières. Les changements majeurs concernent les points ci-après : 
+● Contrairement à leur traitement dans le MBP5, les d roits d'émission et les noms de 
+domaine sur Internet sont considérés comme des actifs économiques possibles ; 
+● Dans le MBP6, les résultats de la recherche et dével oppement (R&D), comme les brevets 
+et les droits d'auteur, ne sont plus considérés com me des actifs non produits. Les achats et 
+ventes directs de ces produits ne sont plus imputés au compte de capital, comme dans le 
+MBP5, mais sont classés parmi les actifs produits, avec enregistrement des transactions 
+dans les services (services de R&D pour brevets et droits d'auteur) ; 
+● Les avoirs des personnes changeant de résidence son t supprimés des transferts en capital 
+pour être classés dans la PEG, au titre des « autres changements de volume » ; 
+● les transferts liés aux héritages, successions et a ux grands cadeaux sont traités comme 
+des transferts en capital, pour assurer l'harmonisa tion avec le Système de Comptabilité 
+Nationale; 
+● Les indemnités d'assurance dans les transferts de c apital sont prises en compte dans les 
+cas exceptionnels de pertes dues à des catastrophes , pour assurer la cohérence avec le 
+SCN. 
+e) Compte financier 
+Les opérations financières sont enregistrées en ter mes de variations nettes d'actifs et de passifs 
+financiers, en lieu et place de l'imputation crédit et débit. La ventilation fonctionnelle est maintenue, 
+mais est plus détaillée pour inclure notamment une rubrique séparée pour le suivi des dérivés 
+financiers. Par ailleurs, la définition des instrum ents de dette a été harmonisée avec celle du 
+manuel des statistiques de la dette extérieure. Les principaux changements se présentent comme 
+suit : 
+● Comme dans le MBP5, les données du compte financier sont présentées par secteur 
+institutionnel. Toutefois, la banque centrale remplace les autorités monétaires en tant que 
+sous-secteur, mais les autorités monétaires restent un concept essentiel à la défini tion des 
+avoirs de réserve. Les autres secteurs sont décompo sés en « Autres sociétés financières » 
+et « Sociétés non financières, ménages et ISBLSM » ; 
+● La classification des actifs et passifs financiers est désormais conforme au SCN2008 et au 
+Manuel de statistiques monétaires et financières de 2000, de par les détails présentés et la 
+terminologie utilisée. Dans les composantes types du MBP5, les instruments sont 
+regroupés et ne sont pas libellés partout de la même manière ; 
+● Les actifs et passifs financiers des entités change ant de lieu de résidence (migrants) ne 
+sont pas enregistrés en balance des paiements mais inclus dans les « Autres changements 
+de volume », qui alimentent la Position Extérieure Globale (PEG) ; 
+[[page 62]] 
+61 
+ 
+● Les IDE sont désormais présentés sur la base des av oirs et engagements, et non en 
+fonction du sens des flux de capitaux (investissemen ts à l'étranger et dans l'économie). En 
+outre, pour tenir compte du développement accru de la libre circulation des capitaux, 
+occasionnant des chaînes de propriété longues et sou vent complexes, il a été élaboré des 
+directives sur l'identification de ces relations. C es directives sont basées sur le cadre pour 
+les relations d'investissement direct (CRID), qui pr évoit des critères permettant de 
+déterminer si une propriété transfrontalière se tra duit par une relation d'investissement 
+direct étranger. Dans les composantes types, les in vestissements directs sont classés en 
+fonction de la relation entre l'investisseur et l'e ntité recevant l'investissement comme 
+ci-après : 
+- investisseur direct dans des entreprises d'investissement direct 
+- investissement direct dans un investisseur direct (investissement à rebours); 
+- et entreprises apparentées. 
+● Toutes les dettes entre certains types de sociétés financi ères apparentées sont exclues 
+des investissements directs, à la différence du MBP 5, où les dettes dites permanentes sont 
+incluses dans les investissements directs. Les soci étés financières auxquelles cela 
+s'applique sont les banques centrales, les institut ions de dépôts autres que la banque 
+centrale, les fonds de placement et les autres intermédiaires financiers, à l'exception 
+des sociétés d'assurance et des fonds de pension ; 
+● Les intitulés du MBP5 « Obligations et autres titres d'emprunt » et « Instruments du marché 
+monétaire » sont remplacés respectivement par « Tit res de créance à long terme » et « 
+Titres de créance à court terme » ; 
+● Les « Autres investissements » passent de quatre (4 ) à six (6) rubriques. Ce changement 
+consacre l'éclatement de la rubrique « Autres avoirs, autres engagements » du MBP6 en : 
+- Autres titres de participation, qui sont des participation s qui ne sont pas incluses 
+dans les investissements directs et qui ne prennent pas la forme de titres ; 
+- Les régimes d'assurance, de pension et de garanties standardisées ; 
+- et les autres comptes à recevoir/à payer. 
+● Les crédits commerciaux n'intègrent plus les imputa tions relatives aux exportations ou 
+réimportations de biens pour transformation ; 
+● des clarifications ont été apportées à la notion d' avoirs de réserve, entraînant des 
+réaménagements dans leur composition. Il s'agit not amment de la prise en compte des 
+actifs gérés en commun, des accords de pension, des fonds à vocation spéciale, des 
+engagements liés aux réserves et des accords monétaires régionaux ; 
+● Les allocations de DTS aux pays membres du FMI sont désormais retracées dans le 
+compte financier, au titre des engagements. Dans le MBP5, elles n'étaient pas considérées 
+comme un engagement, mais figuraient dans la position extérieure globale. 
+1.1.3 - Position extérieure globale (PEG) 
+La position extérieure globale (PEG) est définie co mme étant un état statistique qui décrit, à un 
+moment donné, la valeur des actifs et des passifs f inanciers des résidents d’une économie vis-à-vis 
+des non-résidents. Le nouveau Manuel reflète un int érêt accru pour l'analyse du compte de 
+patrimoine comme outil permettant de comprendre l'év olution de l'économie internationale au plan 
+de la vulnérabilité et de la viabilité. 
+[[page 63]] 
+62 
+ 
+A cet égard, le MBP6 présente des recommandations be aucoup plus détaillées sur la PEG et 
+accorde davantage d'attention sur les réévaluations et autres changements de volume, enregistrés 
+dans le compte des « Autres flux », et à leur incidence sur les stocks d'avoirs et engagements. 
+Les autres variations de volume concernent notammen t les rapatriements de fonds consécutifs aux 
+changements de résidence, les accumulations d'arrié rés de paiement extérieurs (cette décision 
+étant unilatérale), les cessions de devises à la ba nque centrale par des résidents (qui constituent 
+une transaction entre résidents), etc. S'agissant des réévaluations, elles correspondent aux gains et 
+pertes liées aux détentions d'actifs et de passifs, à la suite principalement des variations de prix e t 
+de taux de change. 
+Dans le nouveau Manuel du FMI, les composantes de l a PEG sont en ligne avec celles du compte 
+financier pour assurer l'analyse de l'interdépendance entre les stocks et les flux selon les différentes 
+rubriques, comme indiqué ci-après : 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 64]] 
+63 
+ 
+Tableau a.2.1 : Présentation schématique des relation s entre les composantes de la balance 
+des paiements et de la PEG 
+ 
+ Transactions BDP 
+ Crédit Débit 
+ Compte courant 
+-biens et 
+services 
+- revenu 
+primaire 
+- revenu 
+secondaire 
+Compte de 
+capital 
+-acquisition/cess
+ion - d'actifs non 
+produits 
+- transfert en 
+capital 
+ 
+Ouverture PEG 
+Actifs 
+- investissement 
+direct 
+- investissement de 
+portefeuille 
+- produits financiers 
+dérivés 
+- autres 
+investissements 
+- avoirs de réserve 
+Passifs 
+- investissement 
+direct 
+- investissement de 
+portefeuille 
+- produits financiers 
+dérivés 
+- autres 
+investissements 
+Compte financier 
+Actifs 
+- investissement direct 
+- investissement de portefeuille 
+- produits financiers dérivés 
+- autres investissements 
+- avoirs de réserve 
+Passifs 
+- investissement direct 
+- investissement de portefeuille 
+- produits financiers dérivés 
+- autres investissements 
+Compte des autres 
+flux 
+Clôture PEG 
+Actifs 
+- investissement direct 
+- investissement de 
+portefeuille 
+- produits financiers dérivés 
+- autres investissements 
+- avoirs de réserve 
+Passifs 
+- investissement direct 
+- investissement de 
+portefeuille 
+- produits financiers dérivés 
+- autres investissements 
+Réévalu
+ation 
+Autres 
+changeme
+nts 
+ Erreurs et omissions 
+ 
+[[page 65]] Avenue Abdoulaye Fadiga
+BP 3108 - Dakar - SØnØgal
+www.bceao.int

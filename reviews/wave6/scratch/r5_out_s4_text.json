@@ -1,0 +1,31 @@
+[
+ {
+  "where": "s4.md L41 + takeaways / chapters above 1: 30, 27, 23 covering 83%, 91%, 89% (2013, 2023, 2024)",
+  "shown": "30/83, 27/91, 23/89",
+  "derived": {
+   "2013": [
+    30,
+    83.0
+   ],
+   "2023": [
+    27,
+    91.3
+   ],
+   "2024": [
+    23,
+    89.4
+   ]
+  },
+  "raw": "BACI clean trade_world_hs2.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s4.md L102 + s3/s4 notes / 2024 BACI world exports 7.0% below WDI's WTO-based total",
+  "shown": "7.0% below",
+  "derived": "7.05% below (BACI 22.89 tn vs WDI 24.62 tn)",
+  "raw": "BACI clean world totals + wdi/TX.VAL.MRCH.CD.WT (WLD)",
+  "status": "match",
+  "note": ""
+ }
+]

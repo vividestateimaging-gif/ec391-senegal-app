@@ -1,0 +1,1484 @@
+
+ 
+ Senegal | World Bank Group 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ https://www.worldbank.org/ext/en/home 
+ 
+ Where We Work 
+ https://www.worldbank.org/ext/en/where-we-work 
+ 
+ Senegal 
+ https://www.worldbank.org/ext/en/country/senegal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Senegal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ false 
+ 
+ 
+ 
+ 
+ 
+ lp-heading-top-xxlarge 
+ 
+ 
+ lp-heading-bottom-xlarge 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ World Bank Feature story 
+ 
+ 
+ Feature story 
+ 
+ 
+ From Classroom to the Sound Desk: Nicole and the ISEP Revolution in Senegal 
+ 
+ 
+ https://www.worldbank.org/en/news/feature/2026/02/26/from-classroom-to-sound-desk-nicole-and-the-isep-revolution-in-senegal 
+ 
+ 
+ 
+ Vocational education in Senegal once sat quietly in the shadow of traditional universities. Today, it’s powering the country’s bold push to fight youth unemployment, stimulate job creation, and drive sustainable growth. 
+ Read more 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Publication 
+ 
+ 
+ Africa’s Pulse: Pathways to Job Creation in Africa 
+ 
+ 
+ https://www.worldbank.org/en/publication/africa-pulse 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ World Bank Publication 
+ 
+ 
+ Publication 
+ 
+ 
+ 2025 Africa Country Policy and Institutional Assessment (CPIA) 
+ 
+ 
+ https://www.worldbank.org/en/data/datatopics/cpia 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ style 
+ grid, feature-banner-container 
+ 
+ 
+ sec-spacing 
+ section-none 
+ 
+ 
+ sec-spacing-bottom 
+ section-padding-between 
+ 
+ 
+ col-ctrl 
+ col-1 
+ 
+ 
+ col1-class 
+ col-lg-12 col-md-12 col-sm-12 col-xs-12 
+ 
+ 
+ col1-blocks 
+ news-banner 
+ 
+ 
+ 
+ 
+ 
+ 
+ SEN 
+ 
+ 
+ 
+ BY THE NUMBERS : SENEGAL 
+ 
+ 
+ 
+ Explore More Data 
+ 
+ 
+ https://data360.worldbank.org/en/economy/SEN 
+ 
+ 
+ Senegal 
+ 
+ 
+ Source 
+ 
+ 
+ Dataset 
+ 
+ 
+ Go to Data 360 
+ 
+ 
+ Compare with benchmark region data 
+ 
+ 
+ WB_WDI_SP_DYN_LE00_IN 
+ 
+ Years 
+ line 
+ 
+ 
+ WB_SE4ALL_EG_ACS_ELEC 
+ 
+ Percentage 
+ pie 
+ 
+ 
+ WB_WDI_ER_H2O_FWST_ZS 
+ Level of water stress: freshwater withdrawal as a proportion of available freshwater resources 
+ Percentage of freshwater resources 
+ line 
+ 
+ 
+ WB_WDI_NY_GDP_MKTP_KD_ZG 
+ GDP (annual % growth) 
+ Percentage change per annum 
+ line 
+ 
+ 
+ ITU_DH_INT_USER_PT 
+ Percentage of individuals using the internet (ITU) 
+ Percentage of population 
+ line 
+ 
+ 
+ 
+ 
+ sec-spacing 
+ section-none 
+ 
+ 
+ sec-spacing-bottom 
+ section-padding-between 
+ 
+ 
+ style 
+ default 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OVERVIEW: SENEGAL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ false 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ lp-heading-bottom-default 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ sec-spacing 
+ section-none 
+ 
+ 
+ sec-spacing-bottom 
+ section-xxlarge 
+ 
+ 
+ style 
+ default 
+ 
+ 
+ 
+ 
+ 
+ 
+ About 
+ 
+ 
+ about 
+ 
+ 
+ about 
+ 
+ 
+ horizontal 
+ 
+ 
+ About 
+ 
+ 
+ 
+ 
+ col-xs-12 
+ 
+ 
+ col-sm-12 
+ 
+ 
+ col-md-5 
+ 
+ 
+ col-lg-5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Located in the westernmost part of the African continent, Senegal is bordered by Mauritania, Mali, Guinea, The Gambia, and Guinea-Bissau. With a tropical and dry climate, the country has a population of 18,032,473 people, nearly a quarter of whom live in the Dakar region (which accounts for only 0.3% of the country's territory). 
+ 
+ 
+ 
+ Political Situation 
+ Senegal remains one of the most stable countries in Africa. The country has experienced three peaceful political transitions since gaining independence in 1960. President Bassirou Diomaye Diakhar Faye was elected on March 24, 2024, becoming Senegal’s fifth president. 
+ 
+ 
+ 
+ Read More 
+ 
+ 
+ Read Less 
+ 
+ 
+ 
+ 
+ col-xs-12 
+ 
+ 
+ col-sm-12 
+ 
+ 
+ col-md-1 
+ 
+ 
+ col-lg-1 
+ 
+ 
+ 
+ 
+ col-xs-12 
+ 
+ 
+ col-sm-12 
+ 
+ 
+ col-md-6 
+ 
+ 
+ col-lg-6 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The World Bank in Senegal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Economy 
+ 
+ 
+ economy 
+ 
+ 
+ economy 
+ 
+ 
+ horizontal 
+ 
+ 
+ Economy 
+ 
+ 
+ 
+ 
+ col-xs-12 
+ 
+ 
+ col-sm-12 
+ 
+ 
+ col-md-5 
+ 
+ 
+ col-lg-5 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Senegal's economic growth reached 6.7% in 2025, driven by hydrocarbon production and strong agricultural output, but is slowing to 2.7% in 2026 as oil production plateaus and fiscal consolidation weighs on demand. Agricultural gains have supported rural incomes, helping reduce poverty even as the non-hydrocarbon sector faces headwinds. 
+ 
+ 
+ 
+ Inflation remains subdued, estimated at 1.4% in 2025 and projected at 1.3% in 2026, well below the WAEMU convergence ceiling. The fiscal deficit is estimated at 6.4% of GDP in 2025 and projected to widen to 7.6% in 2026. The current account deficit is expected to narrow from 1.2% of GDP in 2025 to 0.8% in 2026, supported by stronger gold exports and prices. 
+ The fiscal transparency review covering 2019–2023 revealed unreported expenditures and accumulated debt, worsening macro-fiscal prospects and underscoring the urgency of debt treatment and stronger public financial management. Converting hydrocarbon and agricultural gains into broad-based prosperity will require deeper investment climate reforms, expanded human capital programs, and private investment into diversified, climate-resilient productive sectors. 
+ 
+ 
+ 
+ Read More 
+ 
+ 
+ Read Less 
+ 
+ 
+ 
+ 
+ col-xs-12 
+ 
+ 
+ col-sm-12 
+ 
+ 
+ col-md-1 
+ 
+ 
+ col-lg-1 
+ 
+ 
+ 
+ 
+ col-xs-12 
+ 
+ 
+ col-sm-12 
+ 
+ 
+ col-md-6 
+ 
+ 
+ col-lg-6 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The World Bank in Senegal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Development 
+ 
+ 
+ development 
+ 
+ 
+ development 
+ 
+ 
+ horizontal 
+ 
+ 
+ Development 
+ 
+ 
+ 
+ 
+ col-xs-12 
+ 
+ 
+ col-sm-12 
+ 
+ 
+ col-md-10 
+ 
+ 
+ col-lg-10 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Senegal has made measurable progress across key development sectors, supported by World Bank-financed programs. 
+ In education, over 2.1 million students benefited from quality improvement initiatives, including the construction of two excellence high schools with gender parity and the reintegration of 56,869 out-of-school children. Literacy and numeracy proficiency among Grade 4 students rose to 75.4% and 70.3%, respectively. 
+ In transport, the Bus Rapid Transit project reduced travel time between Guediawaye and Dakar from 95 to 45 minutes, while 6,650 jobs were created and 27 km of urban roads paved. 
+ Water and sanitation interventions reached nearly 688,000 people, expanding access to improved water services for over 424,000 and sanitation for more than 83,000. Flood risk mitigation in Dakar protected 128,521 residents and 1,515 hectares of land. In pastoral areas, over 6 million hectares were developed, and 1,414 km of transhumance corridors marked. 
+ Livelihood support reached 32,248 individuals, 87% of whom were women. 
+ These results reflect Senegal’s commitment to inclusive development and resilience, with opportunities to scale impact through continued investment in human capital, infrastructure, and climate adaptation. 
+ 
+ 
+ 
+ 
+ 
+ 
+ Read More 
+ 
+ 
+ Read Less 
+ 
+ 
+ 
+ 
+ Country Partnership 
+ 
+ 
+ country partnership 
+ 
+ 
+ country partnership 
+ 
+ 
+ horizontal 
+ 
+ 
+ Country Partnership 
+ 
+ 
+ 
+ 
+ col-xs-12 
+ 
+ 
+ col-sm-12 
+ 
+ 
+ col-md-10 
+ 
+ 
+ col-lg-10 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The World Bank is preparing its new Country Partnership Framework (CPF) with Senegal. This new phase of a partnership spanning more than 60 years with the country paves the way for promising opportunities for sustainable and inclusive development in line with the new priorities of the Government of Senegal. 
+ The World Bank's portfolio in Senegal includes 20 national projects totaling $ 3.3 billion and 7 regional operations amounting to $848 million, all financed by the International Development Association (IDA). 
+ 
+ 
+ 
+ 
+ 
+ 
+ Read More 
+ 
+ 
+ Read Less 
+ 
+ 
+ 
+ 
+ IFC/MIGA 
+ 
+ 
+ IFC/MIGA 
+ 
+ 
+ IFC/MIGA 
+ 
+ 
+ IFC/MIGA 
+ 
+ 
+ horizontal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ col-xs-12 
+ 
+ 
+ col-sm-12 
+ 
+ 
+ col-md-10 
+ 
+ 
+ col-lg-10 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Since FY20, The International Finance Corporation (IFC) has invested $1.2 billion and mobilized over $1.4 billion in Senegal, amounting to a total of $2.6 billion. As of August 31, 2026, IFC has a total investment commitment exposure of $646.9 million in Senegal, of which $543.3 million is outstanding. The portfolio is concentrated in manufacturing (42.5%), followed by financial markets (23.7%), tourism, retail, construction and real estate (TRP) (11.1%), telecom, media and technology (8.5%), and health, education and life sciences (5.5%). Infrastructure/energy and agribusiness & forestry account for 3.3% and 3.1% of total committed exposure, respectively. 
+ Since FY20, The Multilateral Investment Guarantee Agency (MIGA) has issued credit enhancement and political risk guarantees mobilizing more than US$1 billion of private capital in Senegal. 
+ As of July 31, 2026, the World Bank Group Guarantee Platform’s active exposure in Senegal amounts to $1.1 billion (MIGA – $991 million; IDA $42 million; IFC $37 million), with guarantees in support of projects across the energy sector (wind, solar and thermal); transport (ports and mobility); tourism; trade finance and financial services. 
+ 
+ 
+ 
+ 
+ 
+ 
+ Read More 
+ 
+ 
+ Read Less 
+ 
+ 
+ 
+ 
+ sec-spacing 
+ section-none 
+ 
+ 
+ sec-spacing-bottom 
+ section-xhuge 
+ 
+ 
+ style 
+ default, title-text-button-container 
+ 
+ 
+ 
+ 
+ 
+ 
+ THE LATEST FROM SENEGAL 
+ 
+ 
+ 
+ Discover the latest press releases, feature stories, blog posts, research, publications, and more. 
+ See all Blogs 
+ See all News 
+ See all Feature Stories 
+ See all Research & Publications 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ sec-spacing 
+ section-none 
+ 
+ 
+ sec-spacing-bottom 
+ section-padding-between 
+ 
+ 
+ style 
+ default, data-card-noborder 
+ 
+ 
+ 
+ 
+ 
+ 
+ projects 
+ 
+ 
+ https://search.worldbank.org/api/v3/projects 
+ 
+ 
+ false 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Projects 
+ 
+ 
+ 
+ See All Projects 
+ 
+ 
+ https://projects.worldbank.org/en/projects-operations/projects-list?os=0&countryshortname_exact=Senegal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ results 
+ 
+ 
+ https://webapi.worldbank.org/aemsite/everything/search 
+ 
+ 
+ true 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Results 
+ 
+ 
+ 
+ See All Results 
+ 
+ 
+ https://www.worldbank.org/en/results/all?lang_exact=English&count_exact=Senegal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PROJECTS & RESULTS 
+ Learn about the projects that are shaping the future of the country and the significant results that demonstrate our commitment to sustainable development. 
+ 
+ 
+ 
+ 
+ 
+ style 
+ grid, bg-neutrals-20 
+ 
+ 
+ sec-spacing 
+ section-padding-between 
+ 
+ 
+ sec-spacing-bottom 
+ section-padding-between 
+ 
+ 
+ col-ctrl 
+ col-3 
+ 
+ 
+ col1-class 
+ col-lg-12 col-md-12 col-sm-12 col-xs-12 
+ 
+ 
+ col1-blocks 
+ custom-text 
+ 
+ 
+ col2-class 
+ col-lg-6 col-md-6 col-sm-12 col-xs-12 
+ 
+ 
+ col2-blocks 
+ inline-search 
+ 
+ 
+ col3-class 
+ col-lg-6 col-md-6 col-sm-12 col-xs-12 
+ 
+ 
+ col3-blocks 
+ inline-search 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ RESEARCH & PUBLICATIONS 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ false 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ lp-heading-bottom-xxlarge 
+ 
+ 
+ More Research & Publications 
+ 
+ 
+ https://openknowledge.worldbank.org/search?spc.page=1&f.country=Senegal,equals 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ single-card-view 
+ 
+ 
+ Reports 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ World Bank report 
+ Senegal Economic Updates 
+ The reports monitor recent economic developments in the country. 
+ https://www.worldbank.org/en/country/senegal/publication/afw-senegal-economic-update 
+ Read Full Report 
+ https://www.worldbank.org/en/country/senegal/publication/afw-senegal-economic-update 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ world-bank:content-type/report 
+ 
+ 
+ 2025 Africa Country Policy and Institutional Assessment (CPIA) 
+ 
+ 
+ 
+ https://www.worldbank.org/en/data/datatopics/cpia 
+ default alt 
+ 
+ 
+ mini-card, small-h-img 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ world-bank:content-type/report 
+ 
+ 
+ Africa’s Pulse: Pathways to Job Creation in Africa 
+ 
+ 
+ 
+ https://www.worldbank.org/en/publication/africa-pulse 
+ Default alt 2 
+ 
+ 
+ mini-card, small-h-img 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ world-bank:content-type/report 
+ 
+ 
+ Senegal Country Climate and Development Report 
+ 
+ 
+ 
+ https://www.worldbank.org/en/country/senegal/publication/senegal-country-climate-and-development-report 
+ Cover of the World Bank Group's Country Climate and Development Report. 
+ 
+ 
+ mini-card, small-h-img 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ style 
+ grid, clone-button-bottom 
+ 
+ 
+ sec-spacing 
+ section-padding-between 
+ 
+ 
+ sec-spacing-bottom 
+ section-padding-between 
+ 
+ 
+ col-ctrl 
+ col-3 
+ 
+ 
+ col1-class 
+ col-lg-12 col-md-12 col-sm-12 col-xs-12 
+ 
+ 
+ col1-blocks 
+ lp-heading 
+ 
+ 
+ col2-class 
+ col-lg-6 col-md-6 col-sm-12 col-xs-12 
+ 
+ 
+ col2-blocks 
+ research-publications-cards 
+ 
+ 
+ col3-class 
+ col-lg-6 col-md-6 col-sm-12 col-xs-12 
+ 
+ 
+ col3-blocks 
+ mini-cards 
+ 
+ 
+ col4-class 
+ col-lg-6 col-md-6 col-sm-12 col-xs-12 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CONNECT WITH US 
+ 
+ 
+ 
+ Facebook 
+ lp-fb 
+ https://www.facebook.com/WorldBankAfrica 
+ 
+ 
+ Twitter 
+ lp-x 
+ https://x.com/worldbankafrica 
+ 
+ 
+ YouTube 
+ lp-youtube-solid 
+ https://www.youtube.com/playlist?list=PL59FB6C9C9D741D01&feature=plcp 
+ 
+ 
+ 
+ 
+ Subscribe to our quarterly newsletter 
+ 
+ 
+ Western and Central Africa Update 
+ 
+ 
+ World Bank news, data, publications, job opportunities from Western and Central Africa. 
+ 
+ 
+ 
+ 
+ 
+ Africa West-English|SVC204 
+ 
+ 
+ true 
+ 
+ 
+ I would also like to receive email alerts on country news, projects and research 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Country Leadership 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Djibrilla A. Issa 
+ 
+ 
+ 
+ https://www.worldbank.org/en/about/people/d/djibrilla-a-issa 
+ default alt 
+ Division Director for Senegal 
+ 
+ mini-card 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Pierre Xavier Bonneau 
+ 
+ 
+ 
+ https://www.worldbank.org/en/about/people/p/pierre-xavier-bonneau 
+ default alt 
+ Operations Manager, Senegal 
+ 
+ mini-card 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Country Office 
+ Route de Ngor Almadies x Université Polytechnique de l’Ouest Africain Zone 9, Almadies - BP 3296, Dakar, Senegal sdjigo@worldbankgroup.org 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ For project-related issues and complaints contact senegalalert@worldbank.org 
+ 
+ 
+ 
+ 
+ sec-swoosh 
+ sec-swoosh-type11 
+ 
+ 
+ style 
+ grid, bg-neutrals-20, stay-connected 
+ 
+ 
+ sec-spacing 
+ section-none 
+ 
+ 
+ sec-spacing-bottom 
+ section-padding-between 
+ 
+ 
+ sec-inside-container 
+ true 
+ 
+ 
+ col-ctrl 
+ col-4 
+ 
+ 
+ col1-class 
+ col-lg-12 col-md-12 col-sm-12 col-xs-12 
+ 
+ 
+ col1-blocks 
+ 
+ 
+ stay-connected 
+ signup 
+ 
+ 
+ 
+ 
+ col2-class 
+ col-lg-8 col-md-6 col-sm-6 col-xs-12 
+ 
+ 
+ col2-blocks 
+ mini-cards 
+ 
+ 
+ col3-class 
+ col-lg-4 col-md-6 col-sm-6 col-xs-12 
+ 
+ 
+ col3-blocks 
+ custom-text 
+ 
+ 
+ col4-class 
+ col-lg-12 col-md-12 col-sm-12 col-xs-12 
+ 
+ 
+ col4-blocks 
+ custom-text 
+ 
+ 
+ 
+ 
+ 
+ 
+ col1-blocks 
+ 
+ 
+ stay-connected 
+ signup 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

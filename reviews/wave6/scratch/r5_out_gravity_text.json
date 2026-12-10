@@ -1,0 +1,63 @@
+[
+ {
+  "where": "gravity.md L22-26 / PPML: doubling distance -35%, border 11.9x, WAEMU 5.0x",
+  "shown": "35, 11.9, 5.0",
+  "derived": "34.5, 11.92, 4.99",
+  "raw": "re-estimated PPML (r5_gravity.py)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity takeaways L57 / PPML ECOWAS p 0.1354 (z 1.493); distance p 0.0591 (z -1.887)",
+  "shown": "0.1354, 1.493, 0.0591, -1.887",
+  "derived": "0.1354, 1.493, 0.0591, -1.887",
+  "raw": "re-estimated PPML, cluster by partner (statsmodels default correction)",
+  "status": "match",
+  "note": "p depends on the small-sample correction (the takeaway says so); z and p compared at that precision"
+ },
+ {
+  "where": "gravity.md L54 + takeaways / crude 919 m (2024) vs at most 34 m a year 2003-2023, small crude in 19 of 21 years",
+  "shown": "919, 34, 19 of 21",
+  "derived": "918.6, 33.6, 19 of 21",
+  "raw": "BACI clean trade_sen_hs6.parquet",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity takeaways L49 / vs WDI merchandise 2003-2024: exports +8% (median), imports 13% to 39%",
+  "shown": "+8; 13 to 39",
+  "derived": "exports median 8.2 (range -16.2 to 39.4); imports 12.9 to 38.9",
+  "raw": "BACI clean + wdi TX/TM.VAL.MRCH.CD.WT",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity takeaways L50 / dropped 0.19% of exports; largest Other Asia nes 0.11%, Gibraltar 0.05%",
+  "shown": "0.19, 0.11, 0.05",
+  "derived": "0.188; {'Other Asia, nes': 0.113, 'Gibraltar': 0.046, \"Dem. People's Rep. of Korea\": 0.024}",
+  "raw": "BACI clean + WB coordinates + WDI GDP",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity.md L55 + takeaways / 14 partners without coordinates, 0.15% of 2002-2024 trade (17 and 0.88% if HKG, ISR, MAC are counted)",
+  "shown": "14, 0.15; 17, 0.88",
+  "derived": "14, 0.148; 17, 0.879",
+  "raw": "BACI clean trade_sen_partner_year.csv + WB API coordinates",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "gravity takeaways L53 / DESTA entry 367_1 (ECOWAS withdrawal Mauritania, 2000) at line 603",
+  "shown": "line 603",
+  "derived": [
+   [
+    603,
+    "\"367_1\",367,\"Economic Community Of West African States (ECOWAS) withdrawal Mauritania\",\"withdrawal\",0,2000,,\"English\",7,\"Africa\",0,,204,854,132,384,270,288,624,"
+   ]
+  ],
+  "raw": "data/raw/desta/desta_list_of_treaties_02_03.csv",
+  "status": "match",
+  "note": ""
+ }
+]

@@ -1,0 +1,2939 @@
+[[page 1]] 
+ 
+ 
+ 
+ 
+REPUBLIQUE DU SENEGAL 
+---------- 
+Un Peuple-Un But-Une Foi 
+---------- 
+ 
+ 
+ 
+ 
+ 
+ 
+---*--- 
+Rocade Fann Bel-air Cerf-volant. BP 
+116 Dakar RP -Sénégal 
+ 
+Tél : (221) 33 869 - 21 - 39 
+Fax: (221) 33 824 - 36 - 15 
+ 
+ 
+Site web: www.ansd.sn 
+E-mail: statsenegal@ansd.sn 
+ 
+---*--- 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+N° 08-ANNEE 2024 
+ 
+AOUT 2024 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+STATISTIQUES DU COMMERCE EXTERIEUR 
+ 
+ 
+ 
+ 
+ 
+OCTOBRE 2024 
+A paraître au cours des quarante-cinq jours suivant le mois sous revue 
+ 
+ 
+
+[[page 2]] 2 
+ 
+ 
+ 
+ 
+REPUBLIQUE DU SENEGAL 
+----------- 
+Un Peuple – Un But - Une Foi 
+---------- 
+AGENCE NATIONALE DE LA STATISTIQUE 
+ ET DE LA DEMOGRAPHIE 
+---*--- 
+Rocade Fann Bel-air Cerf-volant. BP 116 Dakar RP -Sénégal 
+ 
+Tél : (221) 33 869 - 21 - 39 
+Fax: (221) 33 824 - 36 - 15 
+ 
+Site web : www.ansd.sn 
+E-mail: statsenegal@ansd.sn 
+---*--- 
+ 
+ 
+ 
+Directeur général Dr Abdou DIOUF 
+Directeur des Statistiques économiques et de la Mamadou Ngalgou KANE 
+Comptabilité nationale 
+Chef de la Division des Statistiques conjoncturelles Dr Amath DIAGO 
+Chef du Bureau des Echanges extérieurs Abdou Aziz DIOUF 
+ 
+Equipe de Rédaction : Abdou Aziz DIOUF / Penda AMAR / Mamadou KONARE / Bassirou DIOUF 
+ 
+Distribution : El Hadji Malick GUEYE / Alain F. DIATTA 
+ 
+Pour toute information, s’adresser au Bureau des Echanges extérieurs 
+Tél : +221 33 869 21 39 
+E-mail : statsenegal@ansd.sn 
+ 
+ 
+ISSN 0850-1483 
+ 
+[[page 3]] 3 
+ 
+Avant-propos 
+Cette édition du Bulletin mensuel du Commerce Extérieur porte sur le mois d’aout 2024. 
+Elle renseigne aussi sur les trois mois précédents et celui d’aout 2023. Les données sont relatives 
+aux statistiques du commerce général1. 
+ 
+Les transactions sur biens sont évaluées à partir des informations collectées sur les 
+déclarations en douane lors des échanges avec les pays tiers. Ces informations proviennent du 
+système informatisé des services douaniers. 
+ 
+Dans la mesure où il reste encore des bureaux douaniers non informatisés, notamment à 
+l’exportation, les statistiques douanières sont régulièrement complétées par des statistiques 
+d’entreprises, en particulier celles portant sur les exportations classiques (produits miniers, 
+produits arachidiers, produits horticoles, etc.). A cet égard, les statistiques infra annuelles sur le 
+commerce extérieur sont susceptibles de modifications visant à les rendre plus exhaustives. 
+ 
+Cependant, il convient de noter que depuis 2004, l’effort d’informatisation des services de 
+la Douane enregistré au cours de ces dernières années a substantiellement amélioré la source 
+douanière des statistiques du commerce extérieur. 
+ 
+Les importations sont évaluées en valeur CAF (Coût Assurance Fret, coût de la marchandise 
+à son point d’entrée au Sénégal, y compris assurance et fret). Les exportations sont exprimées en 
+valeur FAB (Franco A Bord, coût de la marchandise à son point de sortie du Sénégal). 
+ 
+Dans le cadre de l’amélioration de ses procédures informatiques, la Douane sénégalaise a 
+mis en opération, en fin mai 2011, intégralement, la dernière version de son système de 
+dédouanement, GAINDE 2000. Cette opération a rendu nécessaire une réadaptation des procédures 
+d’extraction des données douanières en vue de la compilation des statistiques du commerce 
+international de marchandises. A ce titre, les techniciens de la Douane et de l’ANSD ont consenti 
+d’importants efforts pour identifier et surmonter les difficultés entraînées par le basculement du 
+système informatique de dédouanement. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1Le commerce général comptabilise les marchandises quand elles entrent ou sortent du territoire national. 
+Le commerce spécial enregistre les marchandises lorsqu’elles passent à la douane pour être destinées à la 
+consommation intérieure ou à l’exportation. 
+ 
+[[page 4]] 4 
+ 
+Avertissements 
+ 
+ 
+1. Dans les tableaux de calculs de variations de la valeur douane CAF ou FOB, il est fréquent 
+de voir apparaître la valeur -100. En effet, le passage entre deux mois consécutifs d’une 
+valeur douane non nulle quelconque à une valeur douane nulle (absence de flux) correspond 
+toujours à un taux de variation négatif de -100% ; ce qui traduit bien une diminution totale. 
+ 
+2. En sens inverse, le passage entre deux mois consécutifs d’une valeur douane nulle à une 
+valeur douane non nulle quelconque, correspond à un taux de croissance indéfini. Il en va 
+de même lorsqu’on passe d’une valeur douane nulle à une autre valeur douane nulle. Ces 
+deux cas de figures donnent lieu aux vides observés dans certains tableaux de calculs de 
+variation. 
+ 
+3. Dans les tableaux des valeurs unitaires, la valeur unitaire du cumul est le rapport entre les 
+valeurs cumulées des premiers mois et leurs volumes correspondants cumulés. 
+ 
+4. Le signe conventionnel – est utilisé lorsque le chiffre à inscrire dans le tableau est 
+rigoureusement nul. Le chiffre 0 est conventionnellement inscrit lorsque le résultat non nul 
+est assez voisin de zéro. Lorsque les variations entre deux périodes se traduisent par des 
+chiffres inhabituellement très élevés, ces derniers sont remplacés par un . 
+ 
+5. Dans les nomenclatures agrégées (Groupes d’utilisation, Produits regroupés à l’importation 
+et à l’exportation), les valeurs unitaires peuvent faire l’objet de sensibles fluctuations d’une 
+période à une autre. Ceci tient en général à la structure des prix des produits qui composent 
+ces nomenclatures. 
+ 
+6. Concernant les exportations, trois nouveaux produits ont fait leur entrée dans la 
+nomenclature « produits regroupés à l’exportation » du fait de leur importance nouvelle dans 
+les expéditions du Sénégal. Il s’agit du zirconium, du titane et des préparations pour soupes, 
+potages et bouillons. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 5]] 5 
+ 
+ 
+ 
+Synthèse des résultats 
+En août 2024, les exportations du Sénégal s’établissent à 228,2 milliards de FCFA contre 372,5 milliards de 
+FCFA le mois précédent, marquant ainsi une baisse de 38,7 %. Cette diminution s’explique principalement 
+par la chute des ventes à l’ét ranger de produits pétroliers ( 53,9 milliards de FCFA en août 2024 contre 
+163,5 milliards de FCFA en juillet 2024), d’or non monétaire (14,9 milliards de FCFA contre 50,9 milliards 
+de FCFA), de poissons frais de mer (8,5 milliards de FCFA contre 14,0 milliards de FCFA ), de ciment 
+hydraulique ( 6,4 milli ards de FCFA contre 8,7 milliards de FCFA ) et de produits de préparation pour 
+soupes, potages et bouillons (7,9 milliards de FCFA contre 10,0 milliards de FCFA). Cependant, la hausse 
+des exportations d’acide phosphorique (31,5 milliards de FCFA en août 2024 contre 16,0 milliards de FCFA 
+le mois précédent), de titane (9,5 milliard de FCFA contre 0,5 milliards de FCFA) et de conserves de poissons 
+(8,8 milliards de FCFA contre 2,5 milliards de FCFA ) a atténué l'ampleur de cette baisse. Par rapp ort à 
+août 2023, les exportations ont chuté de 7,3 %. Leur cumul à fin août 2024 s’élève à 2 273, 6 milliards de 
+FCFA contre 2 287,2 milliards de FCFA pour la même période de 2023, soit une baisse de 0,6 %. 
+Les principaux produits exportés en août 2024 sont les produits pétroliers (53,9 milliards de FCFA), l’acide 
+phosphorique (31,5 milliards de FCFA), l’or non monétaire (14,9 milliards de FCFA) et le titane (9,5 
+milliards de FCFA). 
+Les principaux partenaires commerciaux du Sénégal pour cette période sont l e Mali (27,1 %), l’Inde (16,0 
+%), les États-Unis (6,0 %), la Suisse (4,8 %) et la Guinée (4,4 %). 
+En ce qui concerne les importations, elles s’élèvent à 640,0 milliards de FCFA en août 2024 c ontre 580,9 
+milliards de FCFA pour le mois précédent , soit une progression de 10,2 %. Cette hausse est attribuable à 
+l’augmentation des achats à l’étranger d’huiles brutes de pétrole (116,2 milliards de FCFA en août 2024 
+contre 0 milliards de FCFA le mois précédent), de sucres bruts et raffinés (8,3 milliards de FCFA contre 3,4 
+milliards de FCFA le mois précédent ), de matières plastiques artificielles (18,0 milliards de FCFA contre 
+13,1 milliards de FCFA) , de fruits et légumes comestibles (7,7 milliards de FCFA contre 3,2 milliards de 
+FCFA) et de véhicules automobiles (17,4 milliards de FCFA contre 12,8 milliards de FCFA). Cependant, la 
+baisse des importations d’engrais (6,3 milliards de FCFA contre 18,7 milliards de FCFA), de métaux 
+communs (10,7 milliards de FCFA contre 16,8 milliards de FCFA) et de camions et camionn ettes (7,5 
+milliards de FCFA contre 10,8 milliards de FCFA) a limité cette hausse. Comparées à août 2023, les 
+importations ont diminué de 5,7 %. Leur cumul à fin août 2024 s’établit à 4 620,1 milliards de FCFA contre 
+4 666,8 milliards de FCFA pour la même période de 2023, soit un recul de 1,0 %. 
+Les principaux produits importés en août 2024 sont les produits pétroliers (130,2 milliards de FCFA), les 
+huiles brutes de pétrole (116,2 milliards de FCFA), les autres machines et appareils (45,2 milliards de 
+FCFA) et le riz (24,8 milliards de FCFA). 
+Les principaux fournisseurs du Sénégal sont le Nicaragua (19,0 %), la République populaire de Chine (10,6 
+%), la France (10,0 %), la Russie (7,2 %) et la Belgique (5,3 %). 
+Le solde de la balance commerciale s’est détérioré en août 2024, passant à -411,8 milliards de FCFA contre 
+-208,4 milliards de FCFA en juillet. Cette dégradation est principalement due à l’augmentation des déficits 
+commerciaux vis-à-vis de la France ( -61,9 milliards de FCFA en août c ontre -47,5 milliards de FCFA le 
+mois précédent), de l’Arabie Saoudite (-14,5 milliards de FCFA contre -1,3 milliard de FCFA), du Brésil 
+(-14,5 milliards de FCFA contre -6,4 milliards de FCFA) et de la République populaire de Chine ( -62,3 
+milliards de FCFA contre -55,6 milliards de FCFA). En revanche, la réduction des déficits vis-à-vis des 
+Émirats arabes unis ( -10,3 milliards de FCFA contre -44,0 milliards de FCFA), des Pays-Bas ( -10,3 
+milliards de FCFA contre -16,4 milliards de FCFA) et de la Turquie (-12,7 milliards de FCFA contre -16,6 
+[[page 6]] 6 
+ 
+milliards de FCFA) a légèrement atténué cette dégradation. Sur les huit premiers mois de 2024, le solde 
+commercial cumulé s’élève à -2 346,5 milliards de FCFA contre -2 379, 5 milliards de FCFA pour la même 
+période de 2023. 
+ 
+ 
+ 
+[[page 7]] 7 
+ 
+ 
+Introduction 
+ 
+ 
+ 
+Ce bulletin, d’une périodicité 
+mensuelle, paraît au plus tard 
+quarante-cinq jours après le mois 
+sous revue. 
+ 
+ 
+Il s’agit de données brutes 
+détaillées suivant trois 
+nomenclatures différentes de 
+produits, mais liées par un tableau 
+de passage. 
+ 
+ 
+Cette présentation, selon le 
+niveau d’agrégation et de 
+regroupement des produits, est 
+destinée à satisfaire différentes 
+catégories d’utilisateurs. 
+ 
+ 
+Tous les tableaux sont élaborés 
+avec le logiciel Eurotrace, 
+installé à l’Agence nationale de 
+la Statistique et de la 
+Démographie. 
+ 
+ 
+ 
+-I- Evolution des échanges 
+ 
+ 
+ 
+ 
+ 
+ 
+Sommaire 
+ 
+ 
+ 
+ Statistiques mensuelles à l’exportation Page 7 
+ 
+ Statistiques mensuelles à l’importation Page 7 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 8]] 8 
+ 
+TABLEAU 1 : Statistiques mensuelles à l’exportation 
+ 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul 8 Mois 
+2023 2024 Variation (valeur FAB) 2023/ 2024 
+Valeur FAB (FCFA) 246 507 155 846 269 774 709 716 259 089 462 282 372 484 976 754 228 190 199 109 2 287 280 253 387 2 273 575 586 586 -0,60 
+Poids Net (Kg) 637 488 224 754 397 935 572 515 026 820 619 622 579 001 416 5 203 483 860 5 691 441 900 9,38 
+VU (Poids Net) (FCFA/Kg) 387 358 453 454 394 440 399 -9,12 
+Variation (Valeur 
+FAB)/période précédente -10,07 -3,29 -3,96 43,77 -38,74 
+Glissement annuel* -25,17 -10,63 0,90 35,89 -7,43 
+ 
+ 
+ 
+TABLEAU 2 : Statistiques mensuelles à l’importation 
+ 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 Mois 
+2023 2024 Variation (valeur CAF) 2024/ 2023 
+Valeur CAF (FCFA) 679 181 278 356 609 705 060 524 524 733 722 539 580 936 440 640 640 009 247 435 4 666 824 956 304 4 620 143 606 389 -1,00 
+Poids Net (Kg) 1 478 235 884 1 416 533 637 1 351 331 548 1 390 491 693 1 419 804 955 10 206 467 279 10 359 882 554 1,50 
+VU (Poids Net) (FCFA/Kg) 459 430 388 418 451 457 446 -2,47 
+Variation (Valeur 
+CAF)/période précédente 11,43 4,26 -13,94 10,71 10,17 
+Glissement annuel* 8,33 5,16 -13,47 -4,69 -5,77 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+*Variation de la valeur FAB pour les exportations, CAF pour les importations, par rapport à la même période de l’année précédente 
+[[page 9]] 9 
+ 
+ 
+ 
+ 
+La nomenclature par « groupe 
+d’utilisation » classe les produits dans 
+8 à 9 groupes suivant l’utilisation 
+attendue du produit. Cette ventilation 
+est faite de façon à maintenir le même 
+nombre de groupes à l’exportation et à 
+l’importation pour permettre le calcul 
+d’une balance par groupe pour ceux 
+qui le souhaitent. 
+ 
+La nomenclature par « produits 
+regroupés » classe les produits 
+suivant vingt-neuf postes à 
+l’exportation et cinquante-cinq postes 
+à l’importation, en plus d’un poste 
+résiduel appelé ‘Autres produits’. 
+ 
+Cette classification permet de faire 
+ressortir les grands produits échangés 
+à l’exportation et à l’importation. 
+ 
+Les flux sont présentés suivant 
+l’agrégation des produits par chapitre 
+de la nomenclature nationale 
+(actuellement le Système Harmonisé, 
+ou la Nomenclature Tarifaire et 
+Statistique de l’UEMOA) qui identifie 
+et codifie l’ensemble des produits 
+marchands. Ainsi, le chapitre contient 
+les produits élémentaires d’une classe 
+précise. Par exemple le "chapitre 10" 
+contient tous les produits céréaliers. 
+ 
+Les tableaux se suivent avec une 
+présentation en valeurs (millions de 
+FCFA), en poids (en milliers de kg), en 
+valeur unitaire (valeur unitaire en 
+FCFA/kg) et en pourcentage. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+-II- Structure des échanges 
+ 
+ 
+ 
+ 
+Sommaire 
+ 
+ 
+II - 1. Echanges par groupe d’utilisation Pages 9 - 12 
+ 
+ -- A l’exportation Pages 9 - 10 
+ -- A l’importation Pages 11 - 12 
+ 
+ 
+ II - 2. Echanges par produits regroupés Pages 13 - 24 
+ 
+ -- A l’exportation Pages 13 -16 
+ -- A l’importation Pages 17 -24 
+ 
+ 
+ II - 3. Echanges par chapitre Pages 25-40 
+ 
+ -- A l’exportation Pages 25 -32 
+ -- A l’importation Pages 33 -39 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 10]] 10 
+ 
+TABLEAU 3 : Statistiques mensuelles des exportations par groupe d’utilisation : Valeur FAB (millions de FCFA) 
+ 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+ALIMENTATION - BOISSONS - TABACS 63 952 78 046 65 301 65 859 52 439 587 822 541 937 -20,38 -18,00 -7,81 
+ENERGIE ET LUBRIFIANTS 58 316 43 282 66 857 163 740 54 388 484 193 547 877 -66,78 -6,74 13,15 
+MATIERES PREMIERES ANIMALES ET VEGETALES 1 291 4 071 1 598 1 599 3 246 84 287 84 504 103,07 151,43 0,26 
+MATIERES PREMIERES MINERALES 22 064 31 942 27 184 20 590 27 240 173 217 198 132 32,29 23,46 14,38 
+AUTRES DEMI - PRODUITS 40 807 48 162 44 934 51 946 59 952 470 268 437 794 15,41 46,92 -6,91 
+PRODUITS FINIS DESTINES A L'AGRICULTURE 11 5 0 4 0 230 51 -99,76 -99,90 -77,59 
+PRODUITS FINIS DESTINES A L'INDUSTRIE 3 525 6 042 2 840 5 810 4 068 36 780 45 409 -29,99 15,41 23,46 
+PRODUITS FINIS DESTINES A LA CONSOMMATION 13 907 14 314 8 844 12 063 11 927 105 817 100 773 -1,13 -14,24 -4,77 
+OR INDUSTRIEL 42 635 43 911 41 533 50 873 14 931 344 668 317 099 -70,65 -64,98 -8,00 
+TOTAL 246 507 269 775 259 089 372 485 228 190 2 287 280 2 273 576 -38,74 -7,43 -0,60 
+ 
+ 
+TABLEAU 4 : Statistiques mensuelles des exportations par groupe d’utilisation : Poids net (milliers de kg) 
+ 
+ 
+août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+ALIMENTATION - BOISSONS - TABACS 81 683 81 952 74 272 72 011 48 559 673 968 585 871 -32,57 -40,55 -13,07 
+ENERGIE ET LUBRIFIANTS 125 249 67 317 120 921 298 545 98 557 842 533 951 335 -66,99 -21,31 12,91 
+MATIERES PREMIERES ANIMALES ET VEGETALES 1 369 7 199 2 412 1 978 3 203 142 586 148 036 61,92 133,95 3,82 
+MATIERES PREMIERES MINERALES 164 555 280 763 156 630 170 647 177 257 1 294 473 1 582 027 3,87 7,72 22,21 
+AUTRES DEMI - PRODUITS 256 512 309 259 213 041 267 689 243 540 2 171 022 2 358 602 -9,02 -5,06 8,64 
+PRODUITS FINIS DESTINES A L'AGRICULTURE 3 0 0 0 0 52 19 -98,75 -99,84 -63,29 
+PRODUITS FINIS DESTINES A L'INDUSTRIE 1 376 889 460 3 195 1 285 8 889 11 478 -59,76 -6,59 29,13 
+PRODUITS FINIS DESTINES A LA CONSOMMATION 6 739 7 018 4 778 6 553 6 600 69 950 54 065 0,72 -2,05 -22,71 
+OR INDUSTRIEL 1 1 1 1 1 11 9 -58,95 -60,40 -15,03 
+TOTAL 637 488 754 398 572 515 820 620 579 001 5 203 484 5 691 442 -29,44 -9,17 9,38 
+ 
+ 
+[[page 11]] 11 
+ 
+TABLEAU 5 : Statistiques mensuelles des exportations par groupe d’utilisation : Valeur unitaire par poids net (FCFA/kg) 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 
+Valeur moy. 8 prem. mois 
+2023 2024 
+ALIMENTATION - BOISSONS - TABACS 783 952 879 915 1 080 872 925 
+ENERGIE ET LUBRIFIANTS 466 643 553 548 552 575 576 
+MATIERES PREMIERES ANIMALES ET VEGETALES 943 566 663 808 1 014 591 571 
+MATIERES PREMIERES MINERALES 134 114 174 121 154 134 125 
+AUTRES DEMI - PRODUITS 159 156 211 194 246 217 186 
+PRODUITS FINIS DESTINES A L'AGRICULTURE 3 497 16 504 5 129 10 761 2 100 4 391 2 681 
+PRODUITS FINIS DESTINES A L'INDUSTRIE 2 561 6 798 6 169 1 819 3 165 4 138 3 956 
+PRODUITS FINIS DESTINES A LA CONSOMMATION 2 064 2 040 1 851 1 841 1 807 1 513 1 864 
+OR INDUSTRIEL 29 464 634 33 855 498 35 589 312 36 442 166 26 057 103 30 922 984 33 481 027 
+TOTAL 387 358 453 454 394 440 399 
+ 
+ 
+ 
+TABLEAU 6 : Statistiques mensuelles des exportations par groupe d’utilisation : Part de la valeur FAB (%) 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 
+Valeur moy. 8 prem. mois 
+2023 2024 
+ALIMENTATION - BOISSONS - TABACS 25,94 28,93 25,20 17,68 22,98 25,70 23,84 
+ENERGIE ET LUBRIFIANTS 23,66 16,04 25,80 43,96 23,83 21,17 24,10 
+MATIERES PREMIERES ANIMALES ET VEGETALES 0,52 1,51 0,62 0,43 1,42 3,69 3,72 
+MATIERES PREMIERES MINERALES 8,95 11,84 10,49 5,53 11,94 7,57 8,71 
+AUTRES DEMI - PRODUITS 16,55 17,85 17,34 13,95 26,27 20,56 19,26 
+PRODUITS FINIS DESTINES A L'AGRICULTURE 0,00 0,00 0,00 0,00 0,00 0,01 0,00 
+PRODUITS FINIS DESTINES A L'INDUSTRIE 1,43 2,24 1,10 1,56 1,78 1,61 2,00 
+PRODUITS FINIS DESTINES A LA CONSOMMATION 5,64 5,31 3,41 3,24 5,23 4,63 4,43 
+OR INDUSTRIEL 17,30 16,28 16,03 13,66 6,54 15,07 13,95 
+TOTAL 100,00 100,00 100,00 100,00 100,00 100,00 100,00 
+[[page 12]] 12 
+ 
+TABLEAU 7 : Statistiques mensuelles des importations par groupe d’utilisation : Valeur CAF (millions de FCFA) 
+ 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+ALIMENTATION - BOISSONS - TABACS 128 612 108 005 71 904 104 141 110 082 891 026 821 482 5,71 -14,41 -7,80 
+ENERGIE ET LUBRIFIANTS 179 358 191 875 237 183 172 275 253 825 1 367 723 1 501 797 47,34 41,52 9,80 
+MATIERES PREMIERES ANIMALES ET VEGETALES 12 523 10 154 3 995 5 861 7 441 63 770 56 263 26,96 -40,58 -11,77 
+MATIERES PREMIERES MINERALES 13 673 12 334 2 875 8 397 6 929 72 820 64 023 -17,49 -49,32 -12,08 
+AUTRES DEMI - PRODUITS 119 484 122 112 75 085 119 091 94 683 946 940 829 282 -20,50 -20,76 -12,43 
+PRODUITS FINIS DESTINES A L'AGRICULTURE 934 729 723 436 1 445 10 530 8 367 231,78 54,68 -20,54 
+PRODUITS FINIS DESTINES A L'INDUSTRIE 136 059 91 821 76 354 99 299 85 113 791 200 783 477 -14,29 -37,44 -0,98 
+PRODUITS FINIS DESTINES A LA CONSOMMATION 88 224 72 675 56 613 71 436 80 491 521 653 554 848 12,68 -8,77 6,36 
+OR INDUSTRIEL 316 0 - 1 1 1 163 603 -40,00 -99,78 -48,12 
+TOTAL 679 181 609 705 524 734 580 936 640 009 4 666 825 4 620 144 10,17 -5,77 -1,00 
+ 
+ 
+TABLEAU 8 : Statistiques mensuelles des importations par groupe d’utilisation : Poids net (milliers de kg) 
+ 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+ALIMENTATION - BOISSONS - TABACS 442 561 346 073 244 392 385 917 391 605 2 831 880 2 719 393 1,47 -11,51 -3,97 
+ENERGIE ET LUBRIFIANTS 458 201 562 284 883 619 550 150 681 151 3 741 400 4 406 730 23,81 48,66 17,78 
+MATIERES PREMIERES ANIMALES ET VEGETALES 64 603 21 377 5 861 15 910 15 954 208 012 113 872 0,28 -75,30 -45,26 
+MATIERES PREMIERES MINERALES 178 962 119 207 13 503 120 799 66 733 885 876 674 753 -44,76 -62,71 -23,83 
+AUTRES DEMI - PRODUITS 230 146 280 139 131 952 230 652 159 939 1 866 238 1 697 968 -30,66 -30,51 -9,02 
+PRODUITS FINIS DESTINES A L'AGRICULTURE 676 469 436 350 920 4 895 4 714 162,93 36,10 -3,70 
+PRODUITS FINIS DESTINES A L'INDUSTRIE 32 693 26 887 23 918 28 342 28 547 214 207 226 761 0,72 -12,68 5,86 
+PRODUITS FINIS DESTINES A LA CONSOMMATION 70 395 60 098 47 651 58 372 74 956 453 958 515 693 28,41 6,48 13,60 
+OR INDUSTRIEL 0 0 - 0 0 0 0 -50,00 -92,31 -39,60 
+TOTAL 1 478 236 1 416 534 1 351 332 1 390 492 1 419 805 10 206 467 10 359 883 2,11 -3,95 1,50 
+ 
+ 
+[[page 13]] 13 
+ 
+ 
+TABLEAU 9 : Statistiques mensuelles des importations par groupe d’utilisation : Valeur unitaire par poids net (FCFA/kg) 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 
+Valeur moy. 8 prem. mois 
+2023 2024 
+ALIMENTATION - BOISSONS - TABACS 291 312 294 270 281 315 302 
+ENERGIE ET LUBRIFIANTS 391 341 268 313 373 366 341 
+MATIERES PREMIERES ANIMALES ET VEGETALES 194 475 682 368 466 307 494 
+MATIERES PREMIERES MINERALES 76 103 213 70 104 82 95 
+AUTRES DEMI - PRODUITS 519 436 569 516 592 507 488 
+PRODUITS FINIS DESTINES A L'AGRICULTURE 1 383 1 553 1 658 1 245 1 571 2 151 1 775 
+PRODUITS FINIS DESTINES A L'INDUSTRIE 4 162 3 415 3 192 3 504 2 982 3 694 3 455 
+PRODUITS FINIS DESTINES A LA CONSOMMATION 1 253 1 209 1 188 1 224 1 074 1 149 1 076 
+OR INDUSTRIEL 12 136 195 145 000 - 290 000 348 000 11 512 167 9 888 557 
+TOTAL 459 430 388 418 451 457 446 
+ 
+ 
+TABLEAU 10 : Statistiques mensuelles des importations par groupe d’utilisation : Part de la valeur CAF (%) 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 
+Valeur moy. 8 prem. mois 
+2023 2024 
+ALIMENTATION - BOISSONS - TABACS 18,94 17,71 13,70 17,93 17,20 19,09 17,78 
+ENERGIE ET LUBRIFIANTS 26,41 31,47 45,20 29,65 39,66 29,31 32,51 
+MATIERES PREMIERES ANIMALES ET VEGETALES 1,84 1,67 0,76 1,01 1,16 1,37 1,22 
+MATIERES PREMIERES MINERALES 2,01 2,02 0,55 1,45 1,08 1,56 1,39 
+AUTRES DEMI - PRODUITS 17,59 20,03 14,31 20,50 14,79 20,29 17,95 
+PRODUITS FINIS DESTINES A L'AGRICULTURE 0,14 0,12 0,14 0,07 0,23 0,23 0,18 
+PRODUITS FINIS DESTINES A L'INDUSTRIE 20,03 15,06 14,55 17,09 13,30 16,95 16,96 
+PRODUITS FINIS DESTINES A LA CONSOMMATION 12,99 11,92 10,79 12,30 12,58 11,18 12,01 
+OR INDUSTRIEL 0,05 0,00 - 0,00 0,00 0,02 0,01 
+TOTAL 100,00 100,00 100,00 100,00 100,00 100,00 100,00 
+ 
+ 
+[[page 14]] 14 
+ 
+TABLEAU 11 : Statistiques mensuelles des exportations par produits regroupés : Valeur FAB (millions de FCFA) 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+ANIMAUX VIVANTS 11 11 7 26 9 28 101 -65,24 -15,57 264,55 
+POISSON FRAIS DE MER 15 785 22 027 16 517 14 005 8 516 144 877 129 436 -39,19 -46,05 -10,66 
+CRUSTACES MOLLUSQUES COQUILLAGES 7 909 8 821 5 321 7 083 7 117 79 371 58 071 0,48 -10,01 -26,84 
+LEGUMES FRAIS 359 2 265 963 1 418 773 37 695 31 743 -45,51 115,50 -15,79 
+FARINE DE FROMENT - - - - - 98 - -100,00 
+ARACHIDES NON GRILLEES - 2 852 201 15 58 66 108 64 557 292,48 -2,35 
+GOMME ARABIQUE 47 87 110 10 2 906 672 -82,04 -96,31 -25,75 
+HUILE BRUTE D'ARACHIDE - - 141 - 1 979 2 719 4 452 63,77 
+HUILE RAFFINEE D'ARACHIDE - 35 - - - - 75 
+CONSERVES DE POISSON 1 868 4 260 89 2 528 8 784 26 374 48 361 247,44 370,28 83,36 
+PRODUITS SUCRES 219 181 70 81 178 1 774 1 268 119,55 -18,44 -28,51 
+TOURTEAUX D'ARACHIDE - - - - - - - 
+CIGARETTES 3 596 3 954 3 314 2 002 2 452 21 928 23 289 22,47 -31,82 6,21 
+SEL BRUT 978 1 102 962 889 1 051 9 543 8 075 18,14 7,44 -15,39 
+PHOSPHATES 4 112 8 006 - 6 734 4 634 33 667 38 045 -31,19 12,68 13,00 
+CIMENT HYDRAULIQUE 8 909 11 415 6 587 8 704 6 393 71 547 79 179 -26,55 -28,24 10,67 
+HUILES BRUTES DE PETROLE 2 525 190 2 230 199 528 8 330 11 339 165,43 -79,07 36,12 
+PRODUITS PETROLIERS 55 782 43 085 64 624 163 522 53 859 475 755 536 389 -67,06 -3,45 12,74 
+ENGRAIS MINERAUX ET CHIMIQUES 739 2 846 323 974 1 418 37 411 26 079 45,67 91,82 -30,29 
+CUIRS ET PEAUX 18 5 3 - 17 262 47 -7,52 -81,96 
+COTON EN MASSE 661 690 659 539 652 6 428 5 317 21,06 -1,36 -17,28 
+TISSUS EN COTON 0 1 3 1 3 4 16 152,33 2 967,75 322,18 
+CHAUSSURES 437 336 164 401 280 3 622 2 813 -30,20 -35,98 -22,33 
+RECIPIENTS EN TOLE, FER, et ACIER 1 0 - 82 - 7 298 -100,00 -100,00 4 175,61 
+ACIDE PHOSPHORIQUE 16 842 12 609 22 019 16 007 31 518 183 660 175 073 96,91 87,14 -4,68 
+POISSONS SECHES, SALES OU EN SAUMURE 113 63 97 181 46 719 693 -74,53 -59,36 -3,59 
+OR NON MONETAIRE 42 635 43 911 41 533 50 873 14 931 344 668 317 099 -70,65 -64,98 -8,00 
+ZIRCONIUM 4 556 6 698 8 972 5 699 7 273 39 129 49 835 27,62 59,65 27,36 
+TITANE 7 290 10 220 12 187 503 9 511 54 718 58 237 1 792,53 30,46 6,43 
+PREPARATIONS POUR SOUPES, POTAGES, BOUILLONS 7 272 8 411 4 900 10 077 7 996 60 488 58 374 -20,65 9,97 -3,50 
+AUTRES PRODUITS 63 844 75 695 67 093 79 935 58 212 575 444 544 642 -27,18 -8,82 -5,35 
+TOTAL 246 507 269 775 259 089 372 485 228 190 2 287 280 2 273 576 -38,74 -7,43 -0,60 
+ 
+[[page 15]] 15 
+ 
+TABLEAU 12 : Statistiques mensuelles des exportations par produits regroupés : Poids net (milliers de kg) 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+ANIMAUX VIVANTS 1 2 1 3 1 3 11 -79,20 -29,42 330,23 
+POISSON FRAIS DE MER 18 425 27 056 18 062 15 057 9 813 182 792 165 288 -34,83 -46,74 -9,58 
+CRUSTACES MOLLUSQUES COQUILLAGES 2 158 2 159 1 427 1 571 1 861 14 624 13 473 18,43 -13,78 -7,87 
+LEGUMES FRAIS 303 3 348 1 273 2 213 490 38 275 41 032 -77,86 61,63 7,20 
+FARINE DE FROMENT - - - - - 280 - -100,00 
+ARACHIDES NON GRILLEES - 5 529 428 30 120 118 847 120 303 300,00 1,22 
+GOMME ARABIQUE 428 66 46 45 2 3 025 385 -95,82 -99,56 -87,29 
+HUILE BRUTE D'ARACHIDE - - 125 - 1 776 1 825 3 819 109,22 
+HUILE RAFFINEE D'ARACHIDE - 44 - - - - 88 
+CONSERVES DE POISSON 717 1 268 44 954 2 671 7 757 13 883 179,99 272,31 78,97 
+PRODUITS SUCRES 107 77 46 67 81 1 171 736 20,57 -23,80 -37,17 
+TOURTEAUX D'ARACHIDE - - - - - - - 
+CIGARETTES 278 266 234 155 172 1 610 1 699 10,85 -38,02 5,54 
+SEL BRUT 42 158 26 693 23 563 20 946 25 216 256 767 253 651 20,39 -40,19 -1,21 
+PHOSPHATES 49 855 106 741 - 83 208 58 198 379 499 488 737 -30,06 16,73 28,78 
+CIMENT HYDRAULIQUE 178 866 235 435 135 416 177 909 130 578 1 443 889 1 629 707 -26,60 -27,00 12,87 
+HUILES BRUTES DE PETROLE 10 668 433 4 662 416 1 139 32 697 23 966 173,91 -89,32 -26,70 
+PRODUITS PETROLIERS 114 577 66 883 116 259 298 125 97 418 809 782 927 334 -67,32 -14,98 14,52 
+ENGRAIS MINERAUX ET CHIMIQUES 7 439 4 047 5 206 3 683 6 044 129 705 59 456 64,13 -18,75 -54,16 
+CUIRS ET PEAUX 55 25 25 - 23 378 104 -58,48 -72,47 
+COTON EN MASSE 451 553 513 552 510 4 584 4 350 -7,65 12,99 -5,10 
+TISSUS EN COTON 0 1 11 0 2 3 25 563,49 533,33 775,04 
+CHAUSSURES 325 255 190 363 216 3 418 2 591 -40,51 -33,53 -24,20 
+RECIPIENTS EN TOLE, FER, et ACIER 2 0 - 33 - 15 105 -100,00 -100,00 578,73 
+ACIDE PHOSPHORIQUE 37 459 25 019 43 701 31 368 63 624 333 283 342 982 102,83 69,85 2,91 
+POISSONS SECHES, SALES OU EN SAUMURE 75 95 279 181 62 741 903 -65,99 -18,24 21,88 
+OR NON MONETAIRE 1 1 1 1 1 11 9 -58,95 -60,40 -15,03 
+ZIRCONIUM 4 887 8 599 10 500 6 771 8 464 43 750 62 102 25,00 73,19 41,95 
+TITANE 35 861 60 968 70 790 580 56 185 264 416 336 539 9 587,03 56,68 27,28 
+PREPARATIONS POUR SOUPES, POTAGES, BOUILLONS 5 437 6 255 3 574 7 226 5 769 44 427 42 229 -20,16 6,11 -4,95 
+AUTRES PRODUITS 126 954 172 578 136 139 169 162 108 568 1 085 909 1 155 934 -35,82 -14,48 6,45 
+TOTAL 637 488 754 398 572 515 820 620 579 001 5 203 484 5 691 442 -29,44 -9,17 9,38 
+[[page 16]] 16 
+ 
+TABLEAU 13 : Statistiques mensuelles des exportations par produits regroupés : Valeur unitaire par poids net (FCFA/kg) 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 
+Valeur moy. 8 prem. mois 
+2023 2024 
+ANIMAUX VIVANTS 11 250 6 294 13 599 8 053 13 459 10 556 8 944 
+POISSON FRAIS DE MER 857 814 914 930 868 793 783 
+CRUSTACES MOLLUSQUES COQUILLAGES 3 665 4 085 3 729 4 508 3 825 5 427 4 310 
+LEGUMES FRAIS 1 183 677 756 641 1 577 985 774 
+FARINE DE FROMENT - - - - - 350 - 
+ARACHIDES NON GRILLEES - 516 469 488 479 556 537 
+GOMME ARABIQUE 109 1 320 2 414 214 920 299 1 749 
+HUILE BRUTE D'ARACHIDE - - 1 128 - 1 115 1 489 1 166 
+HUILE RAFFINEE D'ARACHIDE - 800 - - - - 848 
+CONSERVES DE POISSON 2 603 3 361 2 006 2 650 3 288 3 400 3 483 
+PRODUITS SUCRES 2 054 2 360 1 504 1 207 2 199 1 515 1 724 
+TOURTEAUX D'ARACHIDE - - - - - - - 
+CIGARETTES 12 947 14 838 14 157 12 891 14 242 13 622 13 709 
+SEL BRUT 23 41 41 42 42 37 32 
+PHOSPHATES 82 75 - 81 80 89 78 
+CIMENT HYDRAULIQUE 50 48 49 49 49 50 49 
+HUILES BRUTES DE PETROLE 237 439 478 479 464 255 473 
+PRODUITS PETROLIERS 487 644 556 549 553 588 578 
+ENGRAIS MINERAUX ET CHIMIQUES 99 703 62 264 235 288 439 
+CUIRS ET PEAUX 335 200 121 - 747 693 454 
+COTON EN MASSE 1 465 1 248 1 285 976 1 279 1 402 1 222 
+TISSUS EN COTON 332 690 232 4 226 1 607 1 320 637 
+CHAUSSURES 1 345 1 318 867 1 104 1 295 1 060 1 086 
+RECIPIENTS EN TOLE, FER, et ACIER 373 500 - 2 482 - 450 2 833 
+ACIDE PHOSPHORIQUE 450 504 504 510 495 551 510 
+POISSONS SECHES, SALES OU EN SAUMURE 1 504 659 349 998 748 971 768 
+OR NON MONETAIRE 29 464 634 33 855 498 35 589 312 36 442 166 26 057 103 30 922 984 33 481 027 
+ZIRCONIUM 932 779 855 842 859 894 802 
+TITANE 203 168 172 866 169 207 173 
+PREPARATIONS POUR SOUPES, POTAGES, BOUILLONS 1 337 1 345 1 371 1 395 1 386 1 362 1 382 
+AUTRES PRODUITS 503 439 493 473 536 530 471 
+TOTAL 387 358 453 454 394 440 399 
+[[page 17]] 17 
+ 
+ 
+TABLEAU 14 : Statistiques mensuelles des exportations par produits regroupés : Part de la valeur FAB (%) 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 
+Valeur moy. 8 prem. mois 
+2023 2024 
+ANIMAUX VIVANTS 0,00 0,00 0,00 0,01 0,00 0,00 0,00 
+POISSON FRAIS DE MER 6,40 8,17 6,37 3,76 3,73 6,33 5,69 
+CRUSTACES MOLLUSQUES COQUILLAGES 3,21 3,27 2,05 1,90 3,12 3,47 2,55 
+LEGUMES FRAIS 0,15 0,84 0,37 0,38 0,34 1,65 1,40 
+FARINE DE FROMENT - - - - - 0,00 - 
+ARACHIDES NON GRILLEES - 1,06 0,08 0,00 0,03 2,89 2,84 
+GOMME ARABIQUE 0,02 0,03 0,04 0,00 0,00 0,04 0,03 
+HUILE BRUTE D'ARACHIDE - - 0,05 - 0,87 0,12 0,20 
+HUILE RAFFINEE D'ARACHIDE - 0,01 - - - - 0,00 
+CONSERVES DE POISSON 0,76 1,58 0,03 0,68 3,85 1,15 2,13 
+PRODUITS SUCRES 0,09 0,07 0,03 0,02 0,08 0,08 0,06 
+TOURTEAUX D'ARACHIDE - - - - - - - 
+CIGARETTES 1,46 1,47 1,28 0,54 1,07 0,96 1,02 
+SEL BRUT 0,40 0,41 0,37 0,24 0,46 0,42 0,36 
+PHOSPHATES 1,67 2,97 - 1,81 2,03 1,47 1,67 
+CIMENT HYDRAULIQUE 3,61 4,23 2,54 2,34 2,80 3,13 3,48 
+HUILES BRUTES DE PETROLE 1,02 0,07 0,86 0,05 0,23 0,36 0,50 
+PRODUITS PETROLIERS 22,63 15,97 24,94 43,90 23,60 20,80 23,59 
+ENGRAIS MINERAUX ET CHIMIQUES 0,30 1,05 0,12 0,26 0,62 1,64 1,15 
+CUIRS ET PEAUX 0,01 0,00 0,00 - 0,01 0,01 0,00 
+COTON EN MASSE 0,27 0,26 0,25 0,14 0,29 0,28 0,23 
+TISSUS EN COTON 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+CHAUSSURES 0,18 0,12 0,06 0,11 0,12 0,16 0,12 
+RECIPIENTS EN TOLE, FER, et ACIER 0,00 0,00 - 0,02 - 0,00 0,01 
+ACIDE PHOSPHORIQUE 6,83 4,67 8,50 4,30 13,81 8,03 7,70 
+POISSONS SECHES, SALES OU EN SAUMURE 0,05 0,02 0,04 0,05 0,02 0,03 0,03 
+OR NON MONETAIRE 17,30 16,28 16,03 13,66 6,54 15,07 13,95 
+ZIRCONIUM 1,85 2,48 3,46 1,53 3,19 1,71 2,19 
+TITANE 2,96 3,79 4,70 0,13 4,17 2,39 2,56 
+PREPARATIONS POUR SOUPES, POTAGES, BOUILLONS 2,95 3,12 1,89 2,71 3,50 2,64 2,57 
+AUTRES PRODUITS 25,90 28,06 25,90 21,46 25,51 25,16 23,96 
+TOTAL 100,00 100,00 100,00 100,00 100,00 100,00 100,00 
+ 
+ 
+ 
+[[page 18]] 18 
+ 
+ 
+ 
+TABLEAU 15 : Statistiques mensuelles des importations par produits regroupés : Valeur CAF (millions de FCFA) 
+ 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+PRODUITSLAITIERS 4 286 4 967 4 041 4 445 4 485 36 844 42 197 0,89 4,65 14,53 
+FRUITS ET LEGUMES COMESTIBLES 8 351 3 668 2 184 3 177 7 702 36 175 40 837 142,39 -7,78 12,89 
+CAFE 157 163 26 174 126 1 309 1 227 -27,61 -19,73 -6,20 
+THE 376 452 201 83 149 2 487 2 624 79,43 -60,40 5,51 
+FROMENT ET METEIL 14 811 18 706 4 940 21 048 13 851 129 790 114 862 -34,19 -6,48 -11,50 
+MAIS 10 159 5 189 9 724 8 095 7 130 61 001 54 204 -11,92 -29,82 -11,14 
+RIZ 31 370 25 113 18 092 25 358 24 836 229 302 192 930 -2,06 -20,83 -15,86 
+MIL ET SORGHO 551 661 379 401 565 4 231 4 533 41,00 2,68 7,14 
+AUTRES CEREALES 1 2 0 14 2 208 46 -82,06 229,17 -78,08 
+HUILES ET GRAISSES ANIMALES ET VEGETALES 13 435 13 775 4 041 8 597 7 040 87 981 71 179 -18,11 -47,60 -19,10 
+CONSERVES DE VIANDE ET DE POISSON 200 305 160 260 211 1 957 2 213 -18,85 5,42 13,05 
+SUCRES BRUTS ET RAFFINNES 8 076 5 615 906 3 434 8 384 47 402 36 065 144,11 3,81 -23,92 
+AUTRES PRODUITS SUCRES 865 1 009 1 106 837 1 653 6 733 9 710 97,65 91,23 44,21 
+CONSERVES DE FRUITS ET LEGUMES 3 752 2 172 2 904 3 130 1 536 21 453 19 594 -50,92 -59,05 -8,66 
+VINS ET VERMOUTHS 196 263 184 209 245 1 872 1 594 17,41 25,13 -14,84 
+AUTRES BOISSONS 2 956 2 493 1 214 1 578 1 590 18 366 14 024 0,74 -46,21 -23,64 
+TABAC BRUT ET FABRIQUE 472 1 016 697 583 276 5 390 7 504 -52,74 -41,55 39,22 
+HUILES BRUTES DE PETROLE 51 916 55 981 58 941 - 116 247 348 116 335 414 123,91 -3,65 
+AUTRES PRODUITS PETROLIERS 125 354 128 972 143 253 162 707 130 226 935 275 1 089 991 -19,96 3,89 16,54 
+PRODUITS CHIMIQUES ORGANIQUES ET INORGANIQUES 9 838 10 907 5 799 10 998 8 152 64 469 69 985 -25,87 -17,13 8,56 
+PRODUITS PHARMACEUTIQUES 21 988 18 335 19 156 18 455 22 719 128 528 138 866 23,10 3,33 8,04 
+ENGRAIS 8 500 4 060 6 263 18 740 6 351 65 975 44 889 -66,11 -25,28 -31,96 
+TEINTURE VERNIS ET PEINTURE 1 007 1 518 1 110 1 317 1 308 10 460 12 561 -0,66 29,99 20,08 
+PARFUMERIE 1 253 1 317 753 1 111 1 330 7 625 9 954 19,78 6,17 30,54 
+PRODUITS DES INDUSTRIES PARACHIMIQUES 10 924 12 263 7 763 11 563 10 546 79 840 81 838 -8,79 -3,46 2,50 
+MATIERES PLASTIQUES ARTIFICIELLES 17 033 15 186 11 128 13 160 18 009 125 239 124 208 36,84 5,73 -0,82 
+PNEUS ET CHAMBRES A AIR 3 587 2 191 2 159 2 085 2 443 19 615 19 391 17,16 -31,91 -1,14 
+[[page 19]] 19 
+ 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+BOIS ET OUVRAGES 6 109 3 448 1 894 2 482 3 266 32 341 21 296 31,55 -46,55 -34,15 
+PAPIERS CARTONS ET APPLICATIONS 8 659 8 334 7 028 8 765 6 774 69 635 65 491 -22,72 -21,77 -5,95 
+FILES ET FILS TEXTIL 385 298 174 234 287 2 840 2 682 22,63 -25,42 -5,54 
+TISSUS ARTIFICIELS SYNTHETIQUES 797 724 516 532 808 4 962 5 651 51,87 1,36 13,91 
+TISSUS DE COTON NON IMPRIMES 487 355 130 471 388 3 484 3 352 -17,54 -20,34 -3,79 
+TISSUS DE COTON IMPRIMES 149 141 73 117 106 908 863 -9,66 -28,81 -4,91 
+AUTRES TISSUS 1 481 1 274 1 048 1 008 1 492 10 099 10 983 47,96 0,74 8,76 
+ARTICLES EN TISSUS 5 560 3 221 2 249 3 718 4 572 25 854 30 463 22,96 -17,76 17,82 
+SACS EMBALLAGE 739 841 538 738 672 5 589 5 216 -8,93 -9,02 -6,66 
+CHAUSSURES 1 120 913 759 860 1 460 8 400 9 410 69,70 30,32 12,03 
+PIERRE CERAMIQUE ET VERRE 7 252 6 949 5 685 7 366 6 549 50 808 57 557 -11,10 -9,70 13,28 
+METAUX COMMUNS 21 449 23 808 10 549 16 841 10 741 174 391 137 046 -36,22 -49,92 -21,41 
+TUBES TUYAUX ET ACCESSOIRES 5 686 4 713 2 956 2 812 4 134 71 364 29 502 47,01 -27,30 -58,66 
+ARTICLES DE MENAGE HYGYENE EN METAL 256 239 211 297 715 2 088 2 935 140,93 179,69 40,55 
+AUTRES OUVRAGES EN METAUX COMMUNS 18 616 21 419 9 339 12 863 13 213 107 904 118 484 2,72 -29,03 9,81 
+OUTILLAGE QUINCAILLERIE 957 938 842 890 1 305 47 295 11 274 46,54 36,25 -76,16 
+MEUBLES ET DIVERS EN METAL 1 087 803 489 1 008 1 140 6 837 6 890 13,17 4,86 0,78 
+MOTEURS ET MACHINES A MOTEURS 4 958 3 952 3 016 14 222 3 571 28 894 49 505 -74,89 -27,98 71,33 
+MACHINES ET APPAREILS POUR AGRICULTURE 1 100 765 777 482 1 454 8 937 7 269 201,67 32,17 -18,67 
+MACHINES ET APPAREILS POUR INDUSTRIES ALIMENTAIRES 1 590 1 138 1 373 1 559 2 716 7 653 13 422 74,25 70,86 75,39 
+MACHINES ET APPAREILS POUR AUTRES INDUSTRIES 23 644 16 990 15 174 18 694 21 307 119 693 136 564 13,98 -9,88 14,10 
+AUTRES MACHINES ET APPAREILS 58 992 52 726 39 002 52 792 45 250 361 125 418 601 -14,29 -23,30 15,92 
+AUTOMOBILES ET CARS 20 696 15 603 9 498 12 836 17 423 104 920 125 434 35,74 -15,81 19,55 
+CAMIONS CAMIONNETTES 16 575 8 880 10 669 10 889 7 508 67 323 66 268 -31,05 -54,70 -1,57 
+PIECES DETACHEES AUTOMOBILES 2 566 2 319 2 274 2 221 2 270 18 723 19 734 2,22 -11,52 5,40 
+AUTRES VEHICULES TERRESTRES 41 845 17 894 9 947 11 834 10 495 188 216 109 505 -11,32 -74,92 -41,82 
+AUTRES MATERIELS DE TRANSPORT 1 128 1 008 3 074 4 502 1 566 66 215 23 404 -65,21 38,80 -64,65 
+OPTIQUE HORLOGERIE MATERIEL SCIENTIFIQUE 5 990 5 897 4 788 6 958 8 644 72 051 55 705 24,23 44,30 -22,69 
+AUTRES PRODUITS 67 896 67 814 73 536 61 385 63 071 520 632 533 197 2,75 -7,11 2,41 
+TOTAL 679 181 609 705 524 734 580 936 640 009 4 666 825 4 620 144 10,17 -5,77 -1,00 
+[[page 20]] 20 
+ 
+ TABLEAU 16 : Statistiques mensuelles des importations par produits regroupés : Poids net (milliers de kg) 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+PRODUITS LAITIERS 2 794 3 009 2 315 2 632 2 639 21 897 22 678 0,24 -5,56 3,57 
+FRUITS ET LEGUMES COMESTIBLES 46 741 13 768 9 208 12 995 31 831 180 735 169 657 144,94 -31,90 -6,13 
+CAFE 85 164 24 83 143 912 878 73,17 68,18 -3,76 
+THE 1 003 975 443 74 313 5 933 5 836 322,23 -68,76 -1,64 
+FROMENT ET METEIL 78 163 102 248 25 890 111 252 75 200 602 032 596 549 -32,41 -3,79 -0,91 
+MAIS 61 972 32 232 65 411 53 258 46 731 301 124 353 625 -12,26 -24,59 17,44 
+RIZ 139 401 105 820 83 091 113 054 104 469 1 005 300 838 445 -7,59 -25,06 -16,60 
+MIL ET SORGHO 2 303 3 019 1 657 2 186 2 805 15 856 20 715 28,35 21,81 30,65 
+AUTRES CEREALES 0 1 0 42 1 1 273 180 -97,08 582,87 -85,90 
+HUILES ET GRAISSES ANIMALES ET VEGETALES 21 933 24 370 6 175 23 819 16 347 151 847 136 520 -31,37 -25,47 -10,09 
+CONSERVES DE VIANDE ET DE POISSON 235 506 197 494 406 2 327 3 788 -17,82 72,70 62,82 
+SUCRES BRUTS ET RAFFINNES 36 349 25 500 3 312 16 279 40 223 188 149 160 640 147,09 10,66 -14,62 
+AUTRES PRODUITS SUCRES 503 1 236 1 357 1 071 1 801 6 336 9 799 68,11 257,78 54,66 
+CONSERVES DE FRUITS ET LEGUMES 5 615 3 499 4 137 4 813 2 578 34 441 30 335 -46,45 -54,09 -11,92 
+VINS ET VERMOUTHS 237 289 334 182 336 1 243 1 784 84,18 41,83 43,58 
+AUTRES BOISSONS 8 908 5 223 2 631 3 383 4 792 47 003 33 134 41,64 -46,21 -29,51 
+TABAC BRUT ET FABRIQUE 134 338 147 136 109 1 452 1 967 -20,35 -19,08 35,43 
+HUILES BRUTES DE PETROLE 133 156 128 118 128 421 - 267 436 795 532 779 903 100,84 -1,96 
+AUTRES PRODUITS PETROLIERS 282 564 325 481 301 250 394 488 289 553 2 065 332 2 481 446 -26,60 2,47 20,15 
+PRODUITS CHIMIQUES ORGANIQUES ET INORGANIQUES 23 851 34 490 14 083 29 225 21 340 141 588 169 142 -26,98 -10,53 19,46 
+PRODUITS PHARMACEUTIQUES 1 982 1 325 1 429 1 623 1 820 11 404 12 003 12,15 -8,16 5,25 
+ENGRAIS 24 343 18 749 20 657 70 774 23 251 167 709 153 287 -67,15 -4,48 -8,60 
+TEINTURE VERNIS ET PEINTURE 2 864 3 222 1 656 2 418 2 953 22 616 23 112 22,12 3,08 2,19 
+PARFUMERIE 2 228 1 795 1 334 2 141 1 948 15 400 17 212 -9,02 -12,57 11,77 
+PRODUITS DES INDUSTRIES PARACHIMIQUES 7 316 7 805 5 340 7 839 9 375 52 925 59 827 19,60 28,14 13,04 
+MATIERES PLASTIQUES ARTIFICIELLES 20 870 24 359 14 810 15 520 21 802 138 785 156 983 40,48 4,47 13,11 
+PNEUS ET CHAMBRES A AIR 4 068 3 082 2 654 3 035 2 860 25 707 26 146 -5,75 -29,69 1,71 
+BOIS ET OUVRAGES 57 759 10 754 6 673 6 845 10 299 185 105 70 081 50,45 -82,17 -62,14 
+PAPIERS CARTONS ET APPLICATIONS 13 454 14 742 12 520 14 806 11 738 106 177 114 189 -20,73 -12,76 7,55 
+[[page 21]] 21 
+ 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+FILES ET FILS TEXTIL 733 574 341 449 606 5 049 4 683 34,80 -17,37 -7,26 
+TISSUS ARTIFICIELS SYNTHETIQUES 3 792 3 120 2 133 2 389 3 209 21 627 23 993 34,35 -15,36 10,94 
+TISSUS DE COTON NON IMPRIMES 973 1 025 521 1 075 1 363 8 031 9 198 26,75 40,02 14,54 
+TISSUS DE COTON IMPRIMES 554 559 225 502 353 3 207 3 147 -29,70 -36,21 -1,86 
+AUTRES TISSUS 2 811 1 787 2 020 1 864 2 677 16 526 19 012 43,61 -4,77 15,04 
+ARTICLES EN TISSUS 11 001 8 899 6 042 7 951 11 236 70 497 75 253 41,31 2,14 6,75 
+SACS EMBALLAGE 457 479 312 451 409 3 354 3 170 -9,28 -10,58 -5,47 
+CHAUSSURES 2 757 2 092 1 865 2 145 2 506 19 222 19 368 16,84 -9,12 0,76 
+PIERRE CERAMIQUE ET VERRE 48 087 42 856 34 616 41 066 37 079 331 303 352 123 -9,71 -22,89 6,28 
+METAUX COMMUNS 48 552 56 559 21 222 38 394 22 852 407 003 308 709 -40,48 -52,93 -24,15 
+TUBES TUYAUX ET ACCESSOIRES 5 638 6 099 2 164 3 155 3 410 52 336 30 212 8,07 -39,52 -42,27 
+ARTICLES DE MENAGE HYGYENE EN METAL 647 499 499 749 992 4 283 5 585 32,52 53,41 30,39 
+AUTRES OUVRAGES EN METAUX COMMUNS 9 931 9 082 6 766 8 695 7 784 71 553 74 664 -10,48 -21,62 4,35 
+OUTILLAGE QUINCAILLERIE 1 843 1 214 1 172 1 232 2 044 16 467 12 943 65,86 10,87 -21,40 
+MEUBLES ET DIVERS EN METAL 567 567 363 498 840 4 270 4 720 68,53 47,94 10,56 
+MOTEURS ET MACHINES A MOTEURS 2 370 2 196 1 957 2 889 2 045 17 172 19 259 -29,23 -13,72 12,15 
+MACHINES ET APPAREILS POUR AGRICULTURE 732 436 397 325 830 4 236 4 117 155,41 13,36 -2,80 
+MACHINES ET APPAREILS POUR INDUSTRIES ALIMENTAIRES 421 367 326 527 845 2 591 3 872 60,53 100,79 49,45 
+MACHINES ET APPAREILS POUR AUTRES INDUSTRIES 6 484 5 995 4 386 5 605 5 999 34 073 42 208 7,03 -7,48 23,88 
+AUTRES MACHINES ET APPAREILS 17 476 14 647 12 219 13 794 17 068 111 270 120 805 23,73 -2,33 8,57 
+AUTOMOBILES ET CARS 5 144 5 451 3 809 4 628 5 079 34 167 39 837 9,74 -1,27 16,59 
+CAMIONS CAMIONNETTES 4 593 2 835 2 763 3 877 2 291 17 149 21 257 -40,91 -50,11 23,96 
+PIECES DETACHEES AUTOMOBILES 3 134 2 365 2 456 2 520 3 249 20 685 24 115 28,91 3,66 16,58 
+AUTRES VEHICULES TERRESTRES 8 414 6 847 5 862 7 692 7 490 53 324 59 217 -2,63 -10,99 11,05 
+AUTRES MATERIELS DE TRANSPORT 168 882 329 628 1 004 8 922 5 304 59,90 499,29 -40,55 
+OPTIQUE HORLOGERIE MATERIEL SCIENTIFIQUE 806 671 859 821 883 7 693 6 744 7,49 9,49 -12,33 
+AUTRES PRODUITS 309 320 342 307 518 554 342 101 280 566 2 564 320 2 616 505 -17,99 -9,30 2,04 
+TOTAL 1 478 236 1 416 534 1 351 332 1 390 492 1 419 805 10 206 467 10 359 883 2,11 -3,95 1,50 
+ 
+ 
+[[page 22]] 22 
+ 
+TABLEAU 17 : Statistiques mensuelles des importations par produits regroupés : Valeur unitaire par poids net (FCFA/kg) 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 
+Valeur moy. 8 prem. mois 
+2023 2024 
+PRODUITS LAITIERS 1 534 1 651 1 746 1 689 1 700 1 683 1 861 
+FRUITS ET LEGUMES COMESTIBLES 179 266 237 245 242 200 241 
+CAFE 1 850 991 1 078 2 112 883 1 434 1 398 
+THE 375 464 454 1 119 476 419 450 
+FROMENT ET METEIL 189 183 191 189 184 216 193 
+MAIS 164 161 149 152 153 203 153 
+RIZ 225 237 218 224 238 228 230 
+MIL ET SORGHO 239 219 229 183 202 267 219 
+AUTRES CEREALES 4 080 1 725 3 389 320 1 967 163 254 
+HUILES ET GRAISSES ANIMALES ET VEGETALES 613 565 654 361 431 579 521 
+CONSERVES DE VIANDE ET DE POISSON 851 602 815 526 520 841 584 
+SUCRES BRUTS ET RAFFINNES 222 220 274 211 208 252 225 
+AUTRES PRODUITS SUCRES 1 718 816 815 781 918 1 063 991 
+CONSERVES DE FRUITS ET LEGUMES 668 621 702 650 596 623 646 
+VINS ET VERMOUTHS 828 909 552 1 145 730 1 507 894 
+AUTRES BOISSONS 332 477 461 467 332 391 423 
+TABAC BRUT ET FABRIQUE 3 517 3 007 4 735 4 281 2 540 3 712 3 815 
+HUILES BRUTES DE PETROLE 390 437 459 - 435 438 430 
+AUTRES PRODUITS PETROLIERS 444 396 476 412 450 453 439 
+PRODUITS CHIMIQUES ORGANIQUES ET INORGANIQUES 412 316 412 376 382 455 414 
+PRODUITS PHARMACEUTIQUES 11 094 13 833 13 409 11 371 12 481 11 270 11 569 
+ENGRAIS 349 217 303 265 273 393 293 
+TEINTURE VERNIS ET PEINTURE 351 471 670 545 443 463 543 
+PARFUMERIE 562 734 565 519 683 495 578 
+PRODUITS DES INDUSTRIES PARACHIMIQUES 1 493 1 571 1 454 1 475 1 125 1 509 1 368 
+MATIERES PLASTIQUES ARTIFICIELLES 816 623 751 848 826 902 791 
+PNEUS ET CHAMBRES A AIR 882 711 814 687 854 763 742 
+BOIS ET OUVRAGES 106 321 284 363 317 175 304 
+[[page 23]] 23 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 
+Valeur moy. 8 prem. mois 
+2023 2024 
+PAPIERS CARTONS ET APPLICATIONS 644 565 561 592 577 656 574 
+FILES ET FILS TEXTIL 525 519 510 521 474 562 573 
+TISSUS ARTIFICIELS SYNTHETIQUES 210 232 242 223 252 229 236 
+TISSUS DE COTON NON IMPRIMES 501 347 249 438 285 434 364 
+TISSUS DE COTON IMPRIMES 268 252 324 233 299 283 274 
+AUTRES TISSUS 527 713 519 541 557 611 578 
+ARTICLES EN TISSUS 505 362 372 468 407 367 405 
+SACS EMBALLAGE 1 615 1 755 1 728 1 637 1 643 1 666 1 645 
+CHAUSSURES 406 436 407 401 583 437 486 
+PIERRE CERAMIQUE ET VERRE 151 162 164 179 177 153 163 
+METAUX COMMUNS 442 421 497 439 470 428 444 
+TUBES TUYAUX ET ACCESSOIRES 1 009 773 1 366 891 1 212 1 364 977 
+ARTICLES DE MENAGE HYGYENE EN METAL 395 479 424 396 721 488 525 
+AUTRES OUVRAGES EN METAUX COMMUNS 1 875 2 358 1 380 1 479 1 697 1 508 1 587 
+OUTILLAGE QUINCAILLERIE 519 773 718 722 638 2 872 871 
+MEUBLES ET DIVERS EN METAL 1 916 1 416 1 345 2 023 1 358 1 601 1 460 
+MOTEURS ET MACHINES A MOTEURS 2 092 1 799 1 541 4 923 1 746 1 683 2 571 
+MACHINES ET APPAREILS POUR AGRICULTURE 1 503 1 756 1 957 1 484 1 752 2 110 1 765 
+MACHINES ET APPAREILS POUR INDUSTRIES ALIMENTAIRES 3 776 3 100 4 216 2 960 3 213 2 954 3 467 
+MACHINES ET APPAREILS POUR AUTRES INDUSTRIES 3 647 2 834 3 460 3 335 3 552 3 513 3 235 
+AUTRES MACHINES ET APPAREILS 3 376 3 600 3 192 3 827 2 651 3 245 3 465 
+AUTOMOBILES ET CARS 4 023 2 862 2 494 2 773 3 430 3 071 3 149 
+CAMIONS CAMIONNETTES 3 609 3 133 3 861 2 809 3 277 3 926 3 117 
+PIECES DETACHEES AUTOMOBILES 819 981 926 881 699 905 818 
+AUTRES VEHICULES TERRESTRES 4 973 2 613 1 697 1 539 1 401 3 530 1 849 
+AUTRES MATERIELS DE TRANSPORT 6 732 1 143 9 358 7 167 1 559 7 421 4 412 
+OPTIQUE HORLOGERIE MATERIEL SCIENTIFIQUE 7 428 8 786 5 574 8 470 9 790 9 366 8 260 
+AUTRES PRODUITS 220 198 142 179 225 203 204 
+TOTAL 459 430 388 418 451 457 446 
+ 
+[[page 24]] 24 
+ 
+ 
+TABLEAU 18 : Statistiques mensuelles des importations par produits regroupés : Part de la valeur CAF (%) 
+ août-23 mai-24 juin-24 juil.-24 août-24 
+Valeur moy. 8 prem. mois 
+2023 2024 
+PRODUITS LAITIERS 0,63 0,81 0,77 0,77 0,70 0,79 0,91 
+FRUITS ET LEGUMES COMESTIBLES 1,23 0,60 0,42 0,55 1,20 0,78 0,88 
+CAFE 0,02 0,03 0,00 0,03 0,02 0,03 0,03 
+THE 0,06 0,07 0,04 0,01 0,02 0,05 0,06 
+FROMENT ET METEIL 2,18 3,07 0,94 3,62 2,16 2,78 2,49 
+MAIS 1,50 0,85 1,85 1,39 1,11 1,31 1,17 
+RIZ 4,62 4,12 3,45 4,37 3,88 4,91 4,18 
+MIL ET SORGHO 0,08 0,11 0,07 0,07 0,09 0,09 0,10 
+AUTRES CEREALES 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+HUILES ET GRAISSES ANIMALES ET VEGETALES 1,98 2,26 0,77 1,48 1,10 1,89 1,54 
+CONSERVES DE VIANDE ET DE POISSON 0,03 0,05 0,03 0,04 0,03 0,04 0,05 
+SUCRES BRUTS ET RAFFINNES 1,19 0,92 0,17 0,59 1,31 1,02 0,78 
+AUTRES PRODUITS SUCRES 0,13 0,17 0,21 0,14 0,26 0,14 0,21 
+CONSERVES DE FRUITS ET LEGUMES 0,55 0,36 0,55 0,54 0,24 0,46 0,42 
+VINS ET VERMOUTHS 0,03 0,04 0,04 0,04 0,04 0,04 0,03 
+AUTRES BOISSONS 0,44 0,41 0,23 0,27 0,25 0,39 0,30 
+TABAC BRUT ET FABRIQUE 0,07 0,17 0,13 0,10 0,04 0,12 0,16 
+HUILES BRUTES DE PETROLE 7,64 9,18 11,23 - 18,16 7,46 7,26 
+AUTRES PRODUITS PETROLIERS 18,46 21,15 27,30 28,01 20,35 20,04 23,59 
+PRODUITS CHIMIQUES ORGANIQUES ET INORGANIQUES 1,45 1,79 1,11 1,89 1,27 1,38 1,51 
+PRODUITS PHARMACEUTIQUES 3,24 3,01 3,65 3,18 3,55 2,75 3,01 
+ENGRAIS 1,25 0,67 1,19 3,23 0,99 1,41 0,97 
+TEINTURE VERNIS ET PEINTURE 0,15 0,25 0,21 0,23 0,20 0,22 0,27 
+PARFUMERIE 0,18 0,22 0,14 0,19 0,21 0,16 0,22 
+PRODUITS DES INDUSTRIES PARACHIMIQUES 1,61 2,01 1,48 1,99 1,65 1,71 1,77 
+MATIERES PLASTIQUES ARTIFICIELLES 2,51 2,49 2,12 2,27 2,81 2,68 2,69 
+PNEUS ET CHAMBRES A AIR 0,53 0,36 0,41 0,36 0,38 0,42 0,42 
+BOIS ET OUVRAGES 0,90 0,57 0,36 0,43 0,51 0,69 0,46 
+[[page 25]] 25 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 
+Valeur moy. 8 prem. mois 
+2023 2024 
+PAPIERS CARTONS ET APPLICATIONS 1,27 1,37 1,34 1,51 1,06 1,49 1,42 
+FILES ET FILS TEXTIL 0,06 0,05 0,03 0,04 0,04 0,06 0,06 
+TISSUS ARTIFICIELS SYNTHETIQUES 0,12 0,12 0,10 0,09 0,13 0,11 0,12 
+TISSUS DE COTON NON IMPRIMES 0,07 0,06 0,02 0,08 0,06 0,07 0,07 
+TISSUS DE COTON IMPRIMES 0,02 0,02 0,01 0,02 0,02 0,02 0,02 
+AUTRES TISSUS 0,22 0,21 0,20 0,17 0,23 0,22 0,24 
+ARTICLES EN TISSUS 0,82 0,53 0,43 0,64 0,71 0,55 0,66 
+SACS EMBALLAGE 0,11 0,14 0,10 0,13 0,11 0,12 0,11 
+CHAUSSURES 0,16 0,15 0,14 0,15 0,23 0,18 0,20 
+PIERRE CERAMIQUE ET VERRE 1,07 1,14 1,08 1,27 1,02 1,09 1,25 
+METAUX COMMUNS 3,16 3,90 2,01 2,90 1,68 3,74 2,97 
+TUBES TUYAUX ET ACCESSOIRES 0,84 0,77 0,56 0,48 0,65 1,53 0,64 
+ARTICLES DE MENAGE HYGYENE EN METAL 0,04 0,04 0,04 0,05 0,11 0,04 0,06 
+AUTRES OUVRAGES EN METAUX COMMUNS 2,74 3,51 1,78 2,21 2,06 2,31 2,56 
+OUTILLAGE QUINCAILLERIE 0,14 0,15 0,16 0,15 0,20 1,01 0,24 
+MEUBLES ET DIVERS EN METAL 0,16 0,13 0,09 0,17 0,18 0,15 0,15 
+MOTEURS ET MACHINES A MOTEURS 0,73 0,65 0,57 2,45 0,56 0,62 1,07 
+MACHINES ET APPAREILS POUR AGRICULTURE 0,16 0,13 0,15 0,08 0,23 0,19 0,16 
+MACHINES ET APPAREILS POUR INDUSTRIES ALIMENTAIRES 0,23 0,19 0,26 0,27 0,42 0,16 0,29 
+MACHINES ET APPAREILS POUR AUTRES INDUSTRIES 3,48 2,79 2,89 3,22 3,33 2,56 2,96 
+AUTRES MACHINES ET APPAREILS 8,69 8,65 7,43 9,09 7,07 7,74 9,06 
+AUTOMOBILES ET CARS 3,05 2,56 1,81 2,21 2,72 2,25 2,71 
+CAMIONS CAMIONNETTES 2,44 1,46 2,03 1,87 1,17 1,44 1,43 
+PIECES DETACHEES AUTOMOBILES 0,38 0,38 0,43 0,38 0,35 0,40 0,43 
+AUTRES VEHICULES TERRESTRES 6,16 2,93 1,90 2,04 1,64 4,03 2,37 
+AUTRES MATERIELS DE TRANSPORT 0,17 0,17 0,59 0,77 0,24 1,42 0,51 
+OPTIQUE HORLOGERIE MATERIEL SCIENTIFIQUE 0,88 0,97 0,91 1,20 1,35 1,54 1,21 
+AUTRES PRODUITS 10,00 11,12 14,01 10,57 9,85 11,16 11,54 
+TOTAL 100,00 100,00 100,00 100,00 100,00 100,00 100,00 
+ 
+[[page 26]] 26 
+ 
+TABLEAU 19 : Statistiques mensuelles des exportations par chapitre : Valeur FAB (millions de FCFA) 
+ 
+ 
+août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+ANIMAUX VIVANTS 11 11 7 26 9 28 101 -65,24 -15,57 264,55 
+VIANDES ET ABATS COMESTIBLES - 20 5 73 3 139 142 -95,83 1,84 
+POISSONS ET CRUSTACES, MOLLUSQUES ET AUTRES INVERTEBRES AQUATIQUES 23 807 30 911 21 935 21 268 15 679 224 968 188 201 -26,28 -34,14 -16,34 
+LAIT ; OEUFS D’OISEAUX ; MIEL ; PRODUITS COMESTIBLES D'ANIMAUX N.D.C.A. 1 387 671 629 1 254 666 15 947 6 950 -46,87 -51,97 -56,42 
+AUTRES PRODUITS D'ORIGINE ANIMALE, NON DENOMMES NI COMPRIS AILLEURS 18 30 45 72 89 419 387 23,84 399,55 -7,70 
+PLANTES VIVANTES ET PRODUITS DE LA FLORICULTURE 103 27 18 70 29 684 307 -58,71 -71,70 -55,21 
+LEGUMES, PLANTES, RACINES ET TUBERCULES ALIMENTAIRES 481 4 733 1 432 2 649 1 003 59 291 53 631 -62,12 108,41 -9,55 
+FRUITS COMESTIBLES ; ECORCES D'AGRUMES OU DE MELONS 16 227 12 116 24 078 12 270 5 721 97 019 72 297 -53,37 -64,74 -25,48 
+CAFE, THE, MATE ET EPICES 42 1 621 65 195 77 499 2 600 -60,60 81,96 421,44 
+CEREALES 2 361 1 298 1 234 3 253 2 751 13 397 17 420 -15,44 16,50 30,03 
+PRODUITS DE LA MINOTERIE ; MALT ; AMIDONS ET FECULES ; INULINE ; GLUTEN DE FROMENT 67 72 34 165 71 628 609 -57,34 5,60 -3,15 
+OLEAGINEUX ; GRAINES, SEMENCES ; PLANTES INDUSTRIELLES, MEDICINALES ; PAILLES 21 3 044 419 169 129 69 498 69 754 -23,66 525,29 0,37 
+GOMMES, RESINES ET AUTRES SUCS ET EXTRAITS VEGETAUX 50 156 154 58 39 1 148 933 -33,65 -22,16 -18,69 
+MATIERES A TRESSER ET AUTRES PRODUITS D'ORIGINE VEGETALE N.D.C.A. - - - - 0 28 10 -63,29 
+GRAISSES, HUILES, CIRES (ANIMALES ET VEGETALES) ; GRAISSES ALIMENTAIRES 811 276 451 1 036 2 703 9 633 10 320 160,88 233,08 7,13 
+PREPARATIONS DE VIANDES, POISSONS, CRUSTACES, MOLLUSQUES 1 868 4 261 92 2 587 8 817 26 406 48 469 240,83 371,92 83,55 
+SUCRES ET SUCRERIES 210 153 68 71 178 1 683 1 201 150,48 -15,31 -28,64 
+CACAO ET SES PREPARATIONS 303 316 248 575 363 2 676 2 999 -36,90 19,57 12,09 
+PREPARATIONS A BASE DE CEREALES ET DERIVES ; PATISSERIES 2 561 2 417 2 108 3 422 2 214 22 639 19 275 -35,30 -13,56 -14,86 
+PREPARATIONS DE LEGUMES, DE FRUITS OU D'AUTRES PARTIES DE PLANTES 338 690 241 672 310 5 470 3 800 -53,88 -8,16 -30,53 
+PREPARATIONS ALIMENTAIRES DIVERSES 8 481 10 136 6 177 11 575 8 922 71 145 70 784 -22,92 5,20 -0,51 
+BOISSONS, LIQUIDES ALCOOLIQUES ET VINAIGRES 714 3 301 2 148 2 003 1 978 10 306 18 607 -1,25 176,85 80,55 
+RESIDUS, DECHETS DES INDUSTRIES ALIMENTAIRES ; ALIMENTS PREPARES POUR ANIMAUX 1 021 1 559 1 642 1 817 1 040 9 263 11 359 -42,74 1,91 22,63 
+TABACS ET SUCCEDANES DE TABACS FABRIQUES 3 600 3 955 3 316 2 016 2 454 22 006 23 361 21,74 -31,83 6,16 
+SEL ; SOUFRE ; TERRES ET PIERRES ; PLATRES, CHAUX ET CIMENTS 16 163 23 204 9 951 19 561 14 189 130 530 146 092 -27,46 -12,21 11,92 
+MINERAIS, SCORIES ET CENDRES 11 846 17 098 21 165 6 213 16 790 94 054 110 056 170,25 41,73 17,01 
+COMBUSTIBLES MINERAUX ; HUILES, CIRES MINERALES ; MATIERES BITUMINEUSES 58 306 43 275 66 854 163 736 54 388 484 088 547 772 -66,78 -6,72 13,16 
+PRODUITS CHIMIQUES INORGANIQUES ; COMPOSES DE METAUX OU RADIOACTIFS 17 272 12 817 22 226 16 182 31 999 186 776 177 182 97,74 85,27 -5,14 
+PRODUITS CHIMIQUES ORGANIQUES 458 515 372 413 305 3 796 3 035 -26,19 -33,37 -20,04 
+PRODUITS PHARMACEUTIQUES 223 114 217 200 109 1 029 1 078 -45,59 -51,35 4,78 
+ENGRAIS 739 2 846 323 974 1 418 37 411 26 067 45,67 91,82 -30,32 
+EXTRAITS TANNANTS OU TINCTORIAUX ; TANINS ; COLORANTS ; VERNIS ; MASTICS ; ENCRES 122 228 843 137 305 2 137 1 805 121,56 150,11 -15,51 
+HUILES ESSENTIELLES ; RESINOIDES ; PRODUITS DE PARFURMERIE ; COSMETIQUES 5 078 3 681 2 330 3 495 2 523 34 777 27 209 -27,82 -50,32 -21,76 
+SAVONS, LUBRIFIANTS, CIRES ARTIFICIELLES, BOUGIES, CIRES DENTAIRES 1 025 1 206 748 876 1 344 9 535 9 237 53,40 31,09 -3,13 
+MATIERES ALBUMINOIDES ; PREPARATIONS A BASE D'AMIDONS OU FECULES ; COLLES 223 128 95 185 151 786 995 -18,29 -32,42 26,70 
+POUDRES, EXPLOSIFS ; ARTICLES DE PYROTECHNIE ; ALLUMETTES ; MATIERES INFLAMMABLES - - - - - 18 - -100,00 
+PRODUITS PHOTOGRAPHIQUES OU CINEMATOGRAPHIQUES - 1 - - - 18 1 -95,90 
+PRODUITS DIVERS DES INDUSTRIES CHIMIQUES 1 051 1 841 1 093 1 478 806 7 176 8 661 -45,44 -23,32 20,69 
+MATIERES PLASTIQUES ET OUVRAGES EN CES MATIERES 1 722 1 552 1 408 1 897 1 783 12 187 11 937 -6,02 3,54 -2,05 
+CAOUTCHOUC ET OUVRAGES EN CAOUTCHOUC 745 374 465 460 185 4 006 3 263 -59,80 -75,17 -18,56 
+PEAUX (AUTRES QUE LES PELLETERIES) ET CUIRS 18 5 3 - 17 262 48 -7,52 -81,77 
+OUVRAGES EN CUIR ; ARTICLES DE BOURRELLERIE, SELLERIE, VOYAGE OU EN BOYAUX 10 18 4 15 5 268 99 -64,07 -47,87 -62,92 
+PELLETERIES ET FOURRURES ; PELLETERIES FACTICES - - - - - - - 
+BOIS, CHARBON DE BOIS ET OUVRAGES EN BOIS 312 65 236 7 393 1 781 1 316 5 502,86 26,02 -26,12 
+LIEGE ET OUVRAGES EN LIEGE - - - - - 0 - -100,00 
+OUVRAGES DE SPARTERIE OU DE VANNERIE 159 271 135 153 221 1 665 1 632 44,13 38,33 -1,99 
+MATIERES CELLULOSIQUES SERVANT A LA FABRICATION DU PAPIER - - - 10 - - 10 -100,00 
+PAPIERS ET CARTONS ; OUVRAGES EN PATE DE CELLULOSE, EN PAPIER OU CARTON 420 630 442 896 1 686 8 684 6 917 88,27 301,50 -20,35 
+PRODUITS D'EDITION, PRESSE, ARTS GRAPHIQUES ; MANUSCRITS, PLANS 84 59 206 182 111 686 892 -38,97 32,63 30,11 
+[[page 27]] 27 
+ 
+ 
+août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+SOIE 12 - - - - 12 - -100,00 -100,00 
+LAINE, POILS FINS OU GROSSIERS ; FILS ET TISSUS DE CRIN - - - - - - - 
+COTON 661 696 662 540 655 6 443 5 339 21,32 -0,96 -17,14 
+AUTRES FIBRES TEXTILES VEGETALES ; FILS DE PAPIER, TISSUS DE FILS DE PAPIER - - - - - - 7 
+FILAMENTS SYNTHETIQUES OU ARTIFICIELS 7 36 21 68 32 93 174 -52,09 346,76 88,02 
+FIBRES SYNTHETIQUES OU ARTIFICIELLES DISCONTINUES 2 335 2 262 1 435 2 466 2 291 16 381 16 094 -7,12 -1,87 -1,75 
+OUATES, FEUTRES, NON TISSES ; FILS SPECIAUX ; FICELLES, CORDES, CORDAGES ; CORDERIE 32 12 24 45 15 277 202 -66,29 -52,57 -27,03 
+TAPIS ET AUTRES REVETEMENTS DE SOL EN MATIERES TEXTILES 0 1 1 1 1 5 13 29,27 5 042,22 162,39 
+TISSUS SPECIAUX ; DENTELLES ; TAPISSERIES ; PASSEMENTERIES ; BRODERIES 1 10 - 2 - 5 13 -100,00 -100,00 158,55 
+TISSUS IMPREGNES, RECOUVERTS, STRATIFIES ; ARTICLES TECHNIQUES EN TEXTILES 0 1 2 21 - 22 28 -100,00 -100,00 22,82 
+ETOFFES DE BONNETERIE - - - - - 1 0 -16,84 
+VETEMENTS ET ACCESSOIRES DU VETEMENT, EN BONNETERIE 73 69 54 27 19 297 302 -30,88 -74,58 1,76 
+VETEMENTS ET ACCESSOIRES DU VETEMENT, AUTRES QU'EN BONNETERIE 46 93 120 85 28 568 755 -67,44 -39,62 32,79 
+AUTRES ARTICLES TEXTILES CONFECTIONNES ; ASSORTIMENTS ; FRIPERIE ET CHIFFONS 141 167 297 131 367 2 247 1 795 180,92 160,49 -20,10 
+CHAUSSURES, GUETRES ET ARTICLES ANALOGUES ; PARTIES DE CES OBJETS 437 336 164 401 280 3 622 2 813 -30,20 -35,98 -22,32 
+COIFFURES ET PARTIES DE COIFFURES 32 5 0 1 2 58 11 61,96 -92,55 -81,27 
+PARAPLUIES, PARASOLS, CANNES, FOUETS, CRAVACHES ET LEURS PARTIES - - 0 - - 0 0 -27,87 
+PLUMES APPRETEES ; FLEURS ARTIFICIELLES ; OUVRAGES EN CHEVEUX 3 636 4 152 2 485 4 260 4 075 25 621 29 489 -4,32 12,10 15,10 
+OUVRAGES EN PIERRES, PLATRE, CIMENT, AMIANTE, MICA OU MATIERES ANALOGUES 170 117 3 0 2 432 375 1 071,87 -98,67 -13,12 
+PRODUITS CERAMIQUES 1 372 2 021 1 443 3 030 2 700 8 594 17 928 -10,89 96,75 108,60 
+VERRE ET OUVRAGES EN VERRE 161 155 14 148 147 1 320 1 420 -0,40 -8,17 7,57 
+PERLES, PIERRES GEMMES, METAUX PRECIEUX ; BIJOUTERIE FANTAISIE ; MONNAIES 42 671 43 961 41 594 50 945 14 953 344 953 317 485 -70,65 -64,96 -7,96 
+FONTE, FER ET ACIER 4 757 7 913 5 570 10 815 6 412 96 798 56 355 -40,71 34,81 -41,78 
+OUVRAGES EN FONTE, FER OU ACIER 976 1 472 1 515 2 416 721 9 011 14 551 -70,17 -26,14 61,47 
+CUIVRE ET OUVRAGES EN CUIVRE 138 443 1 118 1 243 802 5 243 6 113 -35,48 480,08 16,59 
+NICKEL ET OUVRAGES EN NICKEL - 5 - - - 4 5 6,08 
+ALUMINIUM ET OUVRAGES EN ALUMINIUM 973 1 117 767 872 833 5 736 8 636 -4,39 -14,33 50,56 
+PLOMB ET OUVRAGES EN PLOMB 1 177 813 851 757 618 5 569 6 438 -18,28 -47,45 15,61 
+ZINC ET OUVRAGES EN ZINC - 28 23 7 47 67 173 597,66 158,79 
+ETAIN ET OUVRAGES EN ETAIN - - - - - - - 
+AUTRES METAUX COMMUNS ; CERMETS ; OUVRAGES EN CES MATIERES 45 304 117 85 185 468 1 033 117,47 311,52 120,60 
+OUTILS, OUTILLAGE, COUTELLERIE, COUVERTS EN METAUX COMMUNS ET PARTIES 78 108 89 55 130 532 594 137,60 67,25 11,63 
+OUVRAGES DIVERS EN METAUX COMMUNS 42 35 75 56 50 442 509 -10,83 18,09 15,19 
+REACTEURS NUCLEAIRES ; CHAUDIERES, MACHINES, APPAREILS, ENGINS MECANIQUES 2 410 3 297 1 135 3 735 3 614 25 601 20 792 -3,24 49,99 -18,78 
+MACHINES ELECTRIQUES ; APPAREILS D'EMISSION-RECEPTION RADIO/TV 1 674 2 992 1 536 2 406 2 345 14 566 16 385 -2,54 40,08 12,49 
+VEHICULES ET MATERIEL POUR VOIES FERREES ; APPAREILS DE SIGNALISATION 98 393 73 87 18 675 1 367 -79,59 -81,88 102,55 
+VOITURES AUTOMOBILES ET AUTRES VEHICULES TERRESTRES ; PARTIES, ACCESSOIRES 480 1 605 536 1 254 1 333 7 652 16 876 6,24 177,40 120,55 
+NAVIGATION AERIENNE OU SPATIALE 260 206 115 314 189 3 639 3 797 -39,81 -27,35 4,34 
+NAVIGATION MARITIME OU FLUVIALE 3 1 700 0 736 11 41 2 836 -98,46 289,12 6 793,37 
+APPAREILS D'OPTIQUE, DE PRECISION, MEDICO-CHIRURGICAUX ; PARTIES, ACCESSOIRES 404 715 1 147 368 464 3 938 4 105 26,11 14,88 4,24 
+HORLOGERIE 6 17 0 4 0 31 40 -93,97 -95,71 26,79 
+INSTRUMENTS DE MUSIQUE ; PARTIES ET ACCESSOIRES DE CES INSTRUMENTS 0 6 2 4 0 35 49 -91,85 257,40 37,52 
+ARMES, MUNITIONS ET LEURS PARTIES ET ACCESSOIRES - - - - - 2 963 958 -67,66 
+MEUBLES Y.C. MEDICAUX ; APPAREILS D’ECLAIRAGE ; CONSTRUCTIONS PREFABRIQUEES 351 377 122 234 333 2 559 5 263 42,17 -5,15 105,65 
+JOUETS, JEUX, ARTICLES DE DIVERTISSEMENTS OU SPORTS ; PARTIES, ACCESSOIRES 6 7 2 9 2 95 43 -78,69 -65,96 -55,22 
+OUVRAGES DIVERS 350 380 309 467 496 3 709 3 273 6,21 41,72 -11,77 
+OBJETS D'ART, DE COLLECTION OU D'ANTIQUITE 33 45 8 25 45 363 323 82,31 37,83 -11,02 
+TOTAL 246 507 269 775 259 089 372 485 228 190 2 287 280 2 273 576 -38,74 -7,43 -0,60 
+ 
+ 
+ 
+[[page 28]] 28 
+ 
+ 
+TABLEAU 20 : Statistiques mensuelles des exportations par chapitre : Poids net (milliers de kg) 
+ 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+ANIMAUX VIVANTS 1 2 1 3 1 3 11 -79,20 -29,42 330,23 
+VIANDES ET ABATS COMESTIBLES - 5 0 14 0 30 26 -98,76 -15,62 
+POISSONS ET CRUSTACES, MOLLUSQUES ET AUTRES INVERTEBRES AQUATIQUES 20 659 29 310 19 769 16 809 11 735 198 157 179 664 -30,19 -43,20 -9,33 
+LAIT ; OEUFS D’OISEAUX ; MIEL ; PRODUITS COMESTIBLES D'ANIMAUX N.D.C.A. 761 587 407 801 358 4 118 4 444 -55,36 -52,99 7,94 
+AUTRES PRODUITS D'ORIGINE ANIMALE, NON DENOMMES NI COMPRIS AILLEURS 12 45 43 29 51 452 306 71,79 328,98 -32,29 
+PLANTES VIVANTES ET PRODUITS DE LA FLORICULTURE 50 6 5 17 10 302 137 -40,72 -79,98 -54,58 
+LEGUMES, PLANTES, RACINES ET TUBERCULES ALIMENTAIRES 475 6 207 1 866 3 567 747 72 747 65 475 -79,07 57,15 -10,00 
+FRUITS COMESTIBLES ; ECORCES D'AGRUMES OU DE MELONS 37 187 19 834 33 999 19 201 9 672 218 534 131 388 -49,63 -73,99 -39,88 
+CAFE, THE, MATE ET EPICES 21 594 56 131 84 1 920 1 446 -36,12 306,78 -24,71 
+CEREALES 9 146 5 300 5 544 11 762 8 622 46 172 62 150 -26,70 -5,74 34,60 
+PRODUITS DE LA MINOTERIE ; MALT ; AMIDONS ET FECULES ; INULINE ; GLUTEN DE FROMENT 51 56 24 113 64 648 476 -43,44 24,95 -26,58 
+OLEAGINEUX ; GRAINES, SEMENCES ; PLANTES INDUSTRIELLES, MEDICINALES ; PAILLES 22 6 269 1 385 299 285 125 174 134 705 -4,76 1 168,32 7,61 
+GOMMES, RESINES ET AUTRES SUCS ET EXTRAITS VEGETAUX 428 66 46 46 2 3 027 387 -94,68 -99,43 -87,23 
+MATIERES A TRESSER ET AUTRES PRODUITS D'ORIGINE VEGETALE N.D.C.A. - - - - 0 31 1 -98,04 
+GRAISSES, HUILES, CIRES (ANIMALES ET VEGETALES); GRAISSES ALIMENTAIRES 740 228 361 1 214 2 605 8 204 9 615 114,63 251,87 17,19 
+PREPARATIONS DE VIANDES, POISSONS, CRUSTACES, MOLLUSQUES 718 1 268 45 971 2 680 7 766 13 914 176,16 273,52 79,16 
+SUCRES ET SUCRERIES 101 60 44 62 80 1 113 694 29,11 -20,60 -37,69 
+CACAO ET SES PREPARATIONS 212 197 160 395 263 1 891 2 029 -33,30 24,32 7,33 
+PREPARATIONS A BASE DE CEREALES ET DERIVES ; PATISSERIES 1 845 1 535 1 256 2 271 1 496 18 714 12 840 -34,12 -18,90 -31,39 
+PREPARATIONS DE LEGUMES, DE FRUITS OU D'AUTRES PARTIES DE PLANTES 482 1 038 274 926 470 7 149 5 196 -49,30 -2,61 -27,32 
+PREPARATIONS ALIMENTAIRES DIVERSES 6 442 7 564 4 482 8 409 6 514 52 841 51 940 -22,54 1,12 -1,70 
+BOISSONS, LIQUIDES ALCOOLIQUES ET VINAIGRES 1 173 6 277 3 930 3 741 4 048 18 623 36 412 8,19 245,14 95,52 
+RESIDUS, DECHETS DES INDUSTRIES ALIMENTAIRES ; ALIMENTS PREPARES POUR ANIMAUX 1 725 2 485 2 829 3 237 1 860 18 272 19 520 -42,54 7,84 6,83 
+TABACS ET SUCCEDANES DE TABACS FABRIQUES 278 267 234 185 172 1 646 1 756 -7,13 -38,02 6,71 
+SEL ; SOUFRE ; TERRES ET PIERRES ; PLATRES, CHAUX ET CIMENTS 304 338 442 737 209 550 340 737 244 245 2 430 720 2 767 896 -28,32 -19,75 13,87 
+MINERAIS, SCORIES ET CENDRES 40 748 72 864 81 400 7 436 64 733 309 033 449 867 770,57 58,86 45,57 
+COMBUSTIBLES MINERAUX ; HUILES, CIRES MINERALES ; MATIERES BITUMINEUSES 125 245 67 317 120 921 298 544 98 557 842 500 951 313 -66,99 -21,31 12,92 
+PRODUITS CHIMIQUES INORGANIQUES ; COMPOSES DE METAUX OU RADIOACTIFS 38 834 26 954 44 055 32 898 64 517 344 725 349 373 96,11 66,14 1,35 
+PRODUITS CHIMIQUES ORGANIQUES 262 223 164 247 155 2 398 1 695 -37,36 -40,94 -29,34 
+PRODUITS PHARMACEUTIQUES 22 7 47 8 17 161 133 127,45 -22,94 -17,71 
+ENGRAIS 7 439 4 047 5 206 3 683 6 044 129 705 59 436 64,13 -18,75 -54,18 
+EXTRAITS TANNANTS OU TINCTORIAUX ; TANINS ; COLORANTS ; VERNIS ; MASTICS ; ENCRES 52 152 191 75 185 3 444 889 145,99 256,69 -74,20 
+HUILLES ESSENTIELLES, RESINOIDES ; PRODUITS DE PARFURMERIE ; COSMETIQUES 2 408 1 981 1 218 2 090 1 359 16 132 14 768 -34,98 -43,56 -8,45 
+SAVONS, LUBRIFIANTS, CIRES ARTIFICIELLES, BOUGIES, CIRES DENTAIRES 1 271 1 645 989 1 063 1 537 12 025 12 363 44,53 20,90 2,81 
+MATIERES ALBUMINOIDES ; PREPARATIONS A BASE D'AMIDONS OU FECULES ; COLLES 71 43 57 85 81 287 485 -4,70 12,80 68,99 
+POUDRES, EXPLOSIFS ; ARTICLES DE PYROTECHNIE ; ALLUMETTES ; MATIERES INFLAMMABLES - - - - - 19 - -100,00 
+PRODUITS PHOTOGRAPHIQUES OU CINEMATOGRAPHIQUES - 0 - - - 0 0 -93,90 
+PRODUITS DIVERS DES INDUSTRIES CHIMIQUES 429 584 368 471 442 4 438 3 627 -6,24 3,08 -18,28 
+MATIERES PLASTIQUES ET OUVRAGES EN CES MATIERES 1 413 1 852 1 283 2 158 1 872 12 953 13 046 -13,25 32,51 0,72 
+CAOUTCHOUC ET OUVRAGES EN CAOUTCHOUC 162 96 136 110 58 935 850 -47,38 -64,34 -9,11 
+PEAUX (AUTRES QUE LES PELLETERIES) ET CUIRS 55 25 25 - 23 378 104 -58,48 -72,39 
+OUVRAGES EN CUIR ; ARTICLES DE BOURRELLERIE, SELLERIE, VOYAGE OU EN BOYAUX 1 15 4 4 11 21 60 152,87 755,09 186,44 
+PELLETERIES ET FOURRURES ; PELLETERIES FACTICES - - - - - - - 
+BOIS, CHARBON DE BOIS ET OUVRAGES EN BOIS 385 77 357 10 569 2 897 2 014 5 650,74 47,54 -30,49 
+LIEGE ET OUVRAGES EN LIEGE - - - - - 1 - -100,00 
+OUVRAGES DE SPARTERIE OU DE VANNERIE 78 156 87 105 107 994 949 2,43 38,01 -4,47 
+MATIERES CELLULOSIQUES SERVANT A LA FABRICATION DU PAPIER - - - 13 - - 13 -100,00 
+[[page 29]] 29 
+ 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+PAPIERS ET CARTONS ; OUVRAGES EN PATE DE CELLULOSE, EN PAPIER OU CARTON 419 610 507 978 1 874 21 087 7 524 91,50 346,75 -64,32 
+PRODUITS D'EDITION, PRESSE, ARTS GRAPHIQUES ; MANUSCRITS, PLANS 20 19 23 25 19 142 137 -25,28 -7,52 -3,52 
+SOIE 9 - - - - 9 - -100,00 -100,00 
+LAINE, POILS FINS OU GROSSIERS ; FILS ET TISSUS DE CRIN - - - - - - - 
+COTON 451 558 524 552 511 4 595 4 380 -7,39 13,29 -4,68 
+AUTRES FIBRES TEXTILES VEGETALES ; FILS DE PAPIER, TISSUS DE FILS DE PAPIER - - - - - - 11 
+FILAMENTS SYNTHETIQUES OU ARTIFICIELS 1 27 9 21 13 45 78 -40,67 862,05 72,33 
+FIBRES SYNTHETIQUES OU ARTIFICIELLES DISCONTINUES 555 665 412 711 650 3 888 4 619 -8,58 17,03 18,82 
+OUATES, FEUTRES, NON TISSES ; FILS SPECIAUX ; FICELLES, CORDES, CORDAGES ; CORDERIE 34 6 31 23 9 175 165 -60,02 -72,88 -5,84 
+TAPIS ET AUTRES REVETEMENTS DE SOL EN MATIERES TEXTILES 1 2 2 2 23 10 47 1 175,49 2 164,00 346,77 
+TISSUS SPECIAUX ; DENTELLES ; TAPISSERIES ; PASSEMENTERIES ; BRODERIES 0 2 - 0 - 1 2 -100,00 -100,00 197,88 
+TISSUS IMPREGNES, RECOUVERTS, STRATIFIES ; ARTICLES TECHNIQUES EN TEXTILES 0 0 0 4 - 2 8 -100,00 -100,00 357,27 
+ETOFFES DE BONNETERIE - - - - - 0 2 1 328,57 
+VETEMENTS ET ACCESSOIRES DU VETEMENT, EN BONNETERIE 31 30 32 16 9 138 181 -41,49 -70,23 31,23 
+VETEMENTS ET ACCESSOIRES DU VETEMENT, AUTRES QU'EN BONNETERIE 31 54 69 47 37 331 379 -20,56 19,81 14,54 
+AUTRES ARTICLES TEXTILES CONFECTIONNES ; ASSORTIMENTS ; FRIPERIE ET CHIFFONS 62 214 238 183 289 880 2 513 58,18 367,05 185,49 
+CHAUSSURES, GUETRES ET ARTICLES ANALOGUES ; PARTIES DE CES OBJETS 325 255 190 363 216 3 418 2 591 -40,51 -33,53 -24,20 
+COIFFURES ET PARTIES DE COIFFURES 1 8 0 0 2 3 11 796,98 133,04 244,56 
+PARAPLUIES, PARASOLS, CANNES, FOUETS, CRAVACHES ET LEURS PARTIES - - 0 - - 1 0 -96,43 
+PLUMES APPRETEES ; FLEURS ARTIFICIELLES ; OUVRAGES EN CHEVEUX 851 1 054 625 1 102 1 112 6 040 7 272 0,85 30,64 20,40 
+OUVRAGES EN PIERRES, PLATRE, CIMENT, AMIANTE, MICA OU MATIERES ANALOGUES 430 56 13 0 5 1 365 407 9 037,93 -98,77 -70,21 
+PRODUITS CERAMIQUES 10 839 10 981 7 308 15 484 13 726 64 522 95 405 -11,36 26,64 47,86 
+VERRE ET OUVRAGES EN VERRE 146 188 26 159 160 1 230 1 498 0,41 9,78 21,80 
+PERLES, PIERRES GEMMES, METAUX PRECIEUX ; BIJOUTERIE FANTAISIE ; MONNAIES 53 7 4 5 8 132 52 41,16 -85,59 -60,56 
+FONTE, FER ET ACIER 11 463 19 553 14 462 27 852 16 793 117 346 141 683 -39,70 46,50 20,74 
+OUVRAGES EN FONTE, FER OU ACIER 1 365 1 523 1 256 1 770 1 006 10 869 10 463 -43,18 -26,34 -3,73 
+CUIVRE ET OUVRAGES EN CUIVRE 47 153 367 315 181 1 901 1 699 -42,52 282,00 -10,63 
+NICKEL ET OUVRAGES EN NICKEL - 0 - - - 0 0 -60,73 
+ALUMINIUM ET OUVRAGES EN ALUMINIUM 1 401 1 304 677 898 1 110 9 125 10 289 23,57 -20,79 12,76 
+PLOMB ET OUVRAGES EN PLOMB 870 650 650 600 500 4 068 5 110 -16,66 -42,53 25,61 
+ZINC ET OUVRAGES EN ZINC - 138 51 138 130 156 710 -5,63 353,58 
+ETAIN ET OUVRAGES EN ETAIN - - - - - - - 
+AUTRES METAUX COMMUNS ; CERMETS ; OUVRAGES EN CES MATIERES 300 4 493 1 030 946 1 992 12 209 12 077 110,68 564,08 -1,08 
+OUTILS, OUTILLAGE, COUTELLERIE, COUVERTS EN METAUX COMMUNS ET PARTIES 35 43 23 32 40 204 325 26,15 14,23 59,70 
+OUVRAGES DIVERS EN METAUX COMMUNS 9 10 11 9 6 125 100 -39,66 -37,01 -20,62 
+REACTEURS NUCLEAIRES ; CHAUDIERES, MACHINES, APPAREILS, ENGINS MECANIQUES 975 314 199 737 750 6 277 4 100 1,76 -23,07 -34,68 
+MACHINES ELECTRIQUES ; APPAREILS D'EMISSION-RECEPTION RADIO/TV 351 413 377 721 556 3 549 3 672 -22,97 58,40 3,47 
+VEHICULES ET MATERIEL POUR VOIES FERREES ; APPAREILS DE SIGNALISATION 177 174 145 133 26 886 1 050 -80,79 -85,55 18,54 
+VOITURES AUTOMOBILES ET AUTRES VEHICULES TERRESTRES ; PARTIES, ACCESSOIRES 123 311 78 357 509 1 442 3 279 42,51 313,08 127,48 
+NAVIGATION AERIENNE OU SPATIALE 4 2 5 8 4 42 54 -45,68 5,89 29,42 
+NAVIGATION MARITIME OU FLUVIALE 4 100 3 1 906 2 39 2 287 -99,88 -43,22 5 707,63 
+APPAREILS D'OPTIQUE, DE PRECISION, MEDICO-CHIRURGICAUX ; PARTIES, ACCESSOIRES 13 19 28 6 37 2 539 148 489,25 183,70 -94,17 
+HORLOGERIE 0 1 0 0 0 1 1 -90,00 -94,59 81,01 
+INSTRUMENTS DE MUSIQUE ; PARTIES ET ACCESSOIRES DE CES INSTRUMENTS 0 12 5 7 0 55 50 -96,48 150,00 -8,94 
+ARMES, MUNITIONS ET LEURS PARTIES ET ACCESSOIRES - - - - - 10 124 1 155,35 
+MEUBLES Y.C. MEDICAUX ; APPAREILS D’ECLAIRAGE ; CONSTRUCTIONS PREFABRIQUEES 92 193 108 122 69 775 1 185 -43,75 -25,31 52,99 
+JOUETS, JEUX, ARTICLES DE DIVERTISSEMENTS OU SPORTS ; PARTIES, ACCESSOIRES 2 2 0 4 0 7 8 -95,03 -89,61 12,49 
+OUVRAGES DIVERS 219 229 201 417 290 2 349 2 131 -30,42 32,30 -9,28 
+OBJETS D'ART, DE COLLECTION OU D'ANTIQUITE 34 52 9 24 9 196 204 -63,81 -74,36 4,19 
+TOTAL 637 488 754 398 572 515 820 620 579 001 5 203 484 5 691 442 -29,44 -9,17 9,38 
+ 
+[[page 30]] 30 
+ 
+ 
+ 
+TABLEAU 21 : Statistiques mensuelles des exportations par chapitre : Valeur unitaire par poids net (FCFA/kg) 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 2023 2024 
+ANIMAUX VIVANTS 11 250 6 294 13 599 8 053 13 459 10 556 8 944 
+VIANDES ET ABATS COMESTIBLES - 4 363 18 640 5 224 17 589 4 603 5 555 
+POISSONS ET CRUSTACES, MOLLUSQUES ET AUTRES INVERTEBRES AQUATIQUES 1 152 1 055 1 110 1 265 1 336 1 135 1 048 
+LAIT ; OEUFS D’OISEAUX ; MIEL ; PRODUITS COMESTIBLES D'ANIMAUX N.D.C.A. 1 824 1 144 1 545 1 565 1 863 3 873 1 564 
+AUTRES PRODUITS D'ORIGINE ANIMALE, NON DENOMMES NI COMPRIS AILLEURS 1 507 665 1 052 2 435 1 755 928 1 266 
+PLANTES VIVANTES ET PRODUITS DE LA FLORICULTURE 2 060 4 154 3 633 4 181 2 912 2 264 2 233 
+LEGUMES, PLANTES, RACINES ET TUBERCULES ALIMENTAIRES 1 014 763 768 743 1 344 815 819 
+FRUITS COMESTIBLES ; ECORCES D'AGRUMES OU DE MELONS 436 611 708 639 592 444 550 
+CAFE, THE, MATE ET EPICES 2 054 2 731 1 159 1 490 919 260 1 798 
+CEREALES 258 245 223 277 319 290 280 
+PRODUITS DE LA MINOTERIE ; MALT ; AMIDONS ET FECULES ; INULINE ; GLUTEN DE FROMENT 1 301 1 288 1 412 1 458 1 100 970 1 280 
+OLEAGINEUX ; GRAINES, SEMENCES ; PLANTES INDUSTRIELLES, MEDICINALES ; PAILLES 922 485 303 567 455 555 518 
+GOMMES, RESINES ET AUTRES SUCS ET EXTRAITS VEGETAUX 116 2 349 3 363 1 284 16 020 379 2 413 
+MATIERES A TRESSER ET AUTRES PRODUITS D'ORIGINE VEGETALE N.D.C.A. - - - - 3 237 902 16 893 
+GRAISSES, HUILES, CIRES (ANIMALES ET VEGETALES); GRAISSES ALIMENTAIRES 1 096 1 213 1 248 854 1 038 1 174 1 073 
+PREPARATIONS DE VIANDES, POISSONS, CRUSTACES, MOLLUSQUES 2 604 3 361 2 041 2 665 3 289 3 400 3 484 
+SUCRES ET SUCRERIES 2 077 2 534 1 545 1 142 2 216 1 512 1 731 
+CACAO ET SES PREPARATIONS 1 431 1 601 1 552 1 455 1 377 1 415 1 478 
+PREPARATIONS A BASE DE CEREALES ET DERIVES ; PATISSERIES 1 388 1 574 1 678 1 507 1 479 1 210 1 501 
+PREPARATIONS DE LEGUMES, DE FRUITS OU D'AUTRES PARTIES DE PLANTES 700 665 879 726 660 765 731 
+PREPARATIONS ALIMENTAIRES DIVERSES 1 316 1 340 1 378 1 376 1 370 1 346 1 363 
+BOISSONS, LIQUIDES ALCOOLIQUES ET VINAIGRES 609 526 546 535 489 553 511 
+RESIDUS, DECHETS DES INDUSTRIES ALIMENTAIRES ; ALIMENTS PREPARES POUR ANIMAUX 592 627 580 561 559 507 582 
+TABACS ET SUCCEDANES DE TABACS FABRIQUES 12 961 14 839 14 161 10 874 14 255 13 372 13 303 
+SEL ; SOUFRE ; TERRES ET PIERRES ; PLATRES, CHAUX ET CIMENTS 53 52 47 57 58 54 53 
+MINERAIS, SCORIES ET CENDRES 291 235 260 836 259 304 245 
+COMBUSTIBLES MINERAUX ; HUILES, CIRES MINERALES ; MATIERES BITUMINEUSES 466 643 553 548 552 575 576 
+PRODUITS CHIMIQUES INORGANIQUES ; COMPOSES DE METAUX OU RADIOACTIFS 445 476 505 492 496 542 507 
+PRODUITS CHIMIQUES ORGANIQUES 1 748 2 310 2 269 1 674 1 972 1 583 1 791 
+PRODUITS PHARMACEUTIQUES 10 012 17 360 4 601 26 426 6 321 6 375 8 117 
+ENGRAIS 99 703 62 264 235 288 439 
+EXTRAITS TANNANTS OU TINCTORIAUX ; TANINS ; COLORANTS ; VERNIS ; MASTICS ; ENCRES 2 347 1 505 4 418 1 827 1 646 620 2 032 
+HUILLES ESSENTIELLES, RESINOIDES ; PRODUITS DE PARFURMERIE ; COSMETIQUES 2 109 1 858 1 912 1 672 1 856 2 156 1 842 
+SAVONS, LUBRIFIANTS, CIRES ARTIFICIELLES, BOUGIES, CIRES DENTAIRES 806 733 757 824 874 793 747 
+MATIERES ALBUMINOIDES ; PREPARATIONS A BASE D'AMIDONS OU FECULES ; COLLES 3 122 2 949 1 663 2 182 1 870 2 738 2 053 
+POUDRES, EXPLOSIFS ; ARTICLES DE PYROTECHNIE ; ALLUMETTES ; MATIERES INFLAMMABLES - - - - - 943 - 
+PRODUITS PHOTOGRAPHIQUES OU CINEMATOGRAPHIQUES - 24 664 - - - 36 636 24 664 
+PRODUITS DIVERS DES INDUSTRIES CHIMIQUES 2 452 3 152 2 975 3 135 1 824 1 617 2 388 
+MATIERES PLASTIQUES ET OUVRAGES EN CES MATIERES 1 219 838 1 097 879 952 941 915 
+CAOUTCHOUC ET OUVRAGES EN CAOUTCHOUC 4 609 3 911 3 430 4 200 3 208 4 286 3 840 
+PEAUX (AUTRES QUE LES PELLETERIES) ET CUIRS 335 200 121 - 747 693 458 
+OUVRAGES EN CUIR ; ARTICLES DE BOURRELLERIE, SELLERIE, VOYAGE OU EN BOYAUX 7 804 1 168 1 030 3 348 476 12 784 1 655 
+PELLETERIES ET FOURRURES ; PELLETERIES FACTICES - - - - - - - 
+BOIS, CHARBON DE BOIS ET OUVRAGES EN BOIS 809 850 660 709 691 615 654 
+LIEGE ET OUVRAGES EN LIEGE - - - - - 222 - 
+OUVRAGES DE SPARTERIE OU DE VANNERIE 2 048 1 740 1 557 1 459 2 053 1 676 1 719 
+MATIERES CELLULOSIQUES SERVANT A LA FABRICATION DU PAPIER - - - 714 - - 714 
+[[page 31]] 31 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 2023 2024 
+PAPIERS ET CARTONS ; OUVRAGES EN PATE DE CELLULOSE, EN PAPIER OU CARTON 1 001 1 033 873 915 900 412 919 
+PRODUITS D'EDITION, PRESSE, ARTS GRAPHIQUES ; MANUSCRITS, PLANS 4 090 3 080 8 896 7 182 5 866 4 822 6 503 
+SOIE 1 307 - - - - 1 307 - 
+LAINE, POILS FINS OU GROSSIERS ; FILS ET TISSUS DE CRIN - - - - - - - 
+COTON 1 464 1 247 1 262 977 1 280 1 402 1 219 
+AUTRES FIBRES TEXTILES VEGETALES ; FILS DE PAPIER, TISSUS DE FILS DE PAPIER - - - - - - 609 
+FILAMENTS SYNTHETIQUES OU ARTIFICIELS 5 500 1 343 2 209 3 163 2 554 2 041 2 227 
+FIBRES SYNTHETIQUES OU ARTIFICIELLES DISCONTINUES 4 204 3 399 3 483 3 469 3 525 4 213 3 484 
+OUATES, FEUTRES, NON TISSES ; FILS SPECIAUX ; FICELLES, CORDES, CORDAGES ; CORDERIE 928 2 164 782 1 924 1 622 1 579 1 223 
+TAPIS ET AUTRES REVETEMENTS DE SOL EN MATIERES TEXTILES 23 687 479 504 51 481 283 
+TISSUS SPECIAUX ; DENTELLES ; TAPISSERIES ; PASSEMENTERIES ; BRODERIES 4 041 5 979 - 113 950 - 8 860 7 690 
+TISSUS IMPREGNES, RECOUVERTS, STRATIFIES ; ARTICLES TECHNIQUES EN TEXTILES 9 118 23 562 10 495 5 075 - 13 603 3 654 
+ETOFFES DE BONNETERIE - - - - - 3 826 223 
+VETEMENTS ET ACCESSOIRES DU VETEMENT, EN BONNETERIE 2 367 2 308 1 690 1 711 2 021 2 147 1 664 
+VETEMENTS ET ACCESSOIRES DU VETEMENT, AUTRES QU'EN BONNETERIE 1 488 1 699 1 728 1 830 750 1 717 1 991 
+AUTRES ARTICLES TEXTILES CONFECTIONNES ; ASSORTIMENTS ; FRIPERIE ET CHIFFONS 2 276 783 1 246 715 1 269 2 553 714 
+CHAUSSURES, GUETRES ET ARTICLES ANALOGUES ; PARTIES DE CES OBJETS 1 345 1 318 867 1 104 1 295 1 060 1 086 
+COIFFURES ET PARTIES DE COIFFURES 31 690 596 937 5 607 1 012 19 025 1 034 
+PARAPLUIES, PARASOLS, CANNES, FOUETS, CRAVACHES ET LEURS PARTIES - - 11 115 - - 550 11 115 
+PLUMES APPRETEES ; FLEURS ARTIFICIELLES ; OUVRAGES EN CHEVEUX 4 273 3 939 3 978 3 865 3 666 4 242 4 055 
+OUVRAGES EN PIERRES, PLATRE, CIMENT, AMIANTE, MICA OU MATIERES ANALOGUES 394 2 090 203 3 310 425 316 923 
+PRODUITS CERAMIQUES 127 184 197 196 197 133 188 
+VERRE ET OUVRAGES EN VERRE 1 102 825 528 929 922 1 073 947 
+PERLES, PIERRES GEMMES, METAUX PRECIEUX ; BIJOUTERIE FANTAISIE ; MONNAIES 805 107 6 424 290 11 380 013 9 415 085 1 957 771 2 618 995 6 111 717 
+FONTE, FER ET ACIER 415 405 385 388 382 825 398 
+OUVRAGES EN FONTE, FER OU ACIER 715 967 1 206 1 365 717 829 1 391 
+CUIVRE ET OUVRAGES EN CUIVRE 2 913 2 889 3 047 3 942 4 424 2 757 3 597 
+NICKEL ET OUVRAGES EN NICKEL - 64 944 - - - 20 451 55 247 
+ALUMINIUM ET OUVRAGES EN ALUMINIUM 694 857 1 132 971 751 629 839 
+PLOMB ET OUVRAGES EN PLOMB 1 353 1 251 1 309 1 261 1 237 1 369 1 260 
+ZINC ET OUVRAGES EN ZINC - 206 450 49 363 427 243 
+ETAIN ET OUVRAGES EN ETAIN - - - - - - - 
+AUTRES METAUX COMMUNS ; CERMETS ; OUVRAGES EN CES MATIERES 150 68 114 90 93 38 86 
+OUTILS, OUTILLAGE, COUTELLERIE, COUVERTS EN METAUX COMMUNS ET PARTIES 2 212 2 499 3 952 1 720 3 239 2 612 1 826 
+OUVRAGES DIVERS EN METAUX COMMUNS 4 746 3 600 6 925 6 022 8 899 3 525 5 116 
+REACTEURS NUCLEAIRES ; CHAUDIERES, MACHINES, APPAREILS, ENGINS MECANIQUES 2 470 10 491 5 711 5 065 4 816 4 079 5 071 
+MACHINES ELECTRIQUES ; APPAREILS D'EMISSION-RECEPTION RADIO/TV 4 772 7 241 4 070 3 335 4 220 4 104 4 462 
+VEHICULES ET MATERIEL POUR VOIES FERREES ; APPAREILS DE SIGNALISATION 556 2 256 504 657 698 762 1 302 
+VOITURES AUTOMOBILES ET AUTRES VEHICULES TERRESTRES ; PARTIES, ACCESSOIRES 3 901 5 163 6 850 3 514 2 620 5 308 5 146 
+NAVIGATION AERIENNE OU SPATIALE 63 345 83 556 23 662 39 222 43 464 87 335 70 411 
+NAVIGATION MARITIME OU FLUVIALE 748 16 948 73 386 5 129 1 045 1 240 
+APPAREILS D'OPTIQUE, DE PRECISION, MEDICO-CHIRURGICAUX ; PARTIES, ACCESSOIRES 31 347 37 257 41 044 59 314 12 694 1 551 27 746 
+HORLOGERIE 80 964 15 146 129 929 106 707 64 299 40 929 28 669 
+INSTRUMENTS DE MUSIQUE ; PARTIES ET ACCESSOIRES DE CES INSTRUMENTS 1 000 457 451 617 1 430 648 978 
+ARMES, MUNITIONS ET LEURS PARTIES ET ACCESSOIRES - - - - - 300 638 7 746 
+MEUBLES Y.C. MEDICAUX ; APPAREILS D’ECLAIRAGE ; CONSTRUCTIONS PREFABRIQUEES 3 820 1 954 1 125 1 919 4 851 3 303 4 440 
+JOUETS, JEUX, ARTICLES DE DIVERTISSEMENTS OU SPORTS ; PARTIES, ACCESSOIRES 3 344 3 662 20 850 2 555 10 953 13 357 5 317 
+OUVRAGES DIVERS 1 595 1 659 1 537 1 120 1 709 1 579 1 536 
+OBJETS D'ART, DE COLLECTION OU D'ANTIQUITE 963 881 943 1 028 5 177 1 855 1 584 
+TOTAL 387 358 453 454 394 440 399 
+ 
+ 
+[[page 32]] 32 
+ 
+ 
+TABLEAU 22 : Statistiques mensuelles des exportations par chapitre : Part de la valeur FAB (%) 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 2023 2024 
+ANIMAUX VIVANTS 0,00 0,00 0,00 0,01 0,00 0,00 0,00 
+VIANDES ET ABATS COMESTIBLES - 0,01 0,00 0,02 0,00 0,01 0,01 
+POISSONS ET CRUSTACES, MOLLUSQUES ET AUTRES INVERTEBRES AQUATIQUES 9,66 11,46 8,47 5,71 6,87 9,84 8,28 
+LAIT ; OEUFS D’OISEAUX ; MIEL ; PRODUITS COMESTIBLES D'ANIMAUX N.D.C.A. 0,56 0,25 0,24 0,34 0,29 0,70 0,31 
+AUTRES PRODUITS D'ORIGINE ANIMALE, NON DENOMMES NI COMPRIS AILLEURS 0,01 0,01 0,02 0,02 0,04 0,02 0,02 
+PLANTES VIVANTES ET PRODUITS DE LA FLORICULTURE 0,04 0,01 0,01 0,02 0,01 0,03 0,01 
+LEGUMES, PLANTES, RACINES ET TUBERCULES ALIMENTAIRES 0,20 1,75 0,55 0,71 0,44 2,59 2,36 
+FRUITS COMESTIBLES ; ECORCES D'AGRUMES OU DE MELONS 6,58 4,49 9,29 3,29 2,51 4,24 3,18 
+CAFE, THE, MATE ET EPICES 0,02 0,60 0,02 0,05 0,03 0,02 0,11 
+CEREALES 0,96 0,48 0,48 0,87 1,21 0,59 0,77 
+PRODUITS DE LA MINOTERIE ; MALT ; AMIDONS ET FECULES ; INULINE ; GLUTEN DE FROMENT 0,03 0,03 0,01 0,04 0,03 0,03 0,03 
+OLEAGINEUX ; GRAINES, SEMENCES ; PLANTES INDUSTRIELLES, MEDICINALES ; PAILLES 0,01 1,13 0,16 0,05 0,06 3,04 3,07 
+GOMMES, RESINES ET AUTRES SUCS ET EXTRAITS VEGETAUX 0,02 0,06 0,06 0,02 0,02 0,05 0,04 
+MATIERES A TRESSER ET AUTRES PRODUITS D'ORIGINE VEGETALE N.D.C.A. - - - - 0,00 0,00 0,00 
+GRAISSES, HUILES, CIRES (ANIMALES ET VEGETALES); GRAISSES ALIMENTAIRES 0,33 0,10 0,17 0,28 1,18 0,42 0,45 
+PREPARATIONS DE VIANDES, POISSONS, CRUSTACES, MOLLUSQUES 0,76 1,58 0,04 0,69 3,86 1,15 2,13 
+SUCRES ET SUCRERIES 0,09 0,06 0,03 0,02 0,08 0,07 0,05 
+CACAO ET SES PREPARATIONS 0,12 0,12 0,10 0,15 0,16 0,12 0,13 
+PREPARATIONS A BASE DE CEREALES ET DERIVES ; PATISSERIES 1,04 0,90 0,81 0,92 0,97 0,99 0,85 
+PREPARATIONS DE LEGUMES, DE FRUITS OU D'AUTRES PARTIES DE PLANTES 0,14 0,26 0,09 0,18 0,14 0,24 0,17 
+PREPARATIONS ALIMENTAIRES DIVERSES 3,44 3,76 2,38 3,11 3,91 3,11 3,11 
+BOISSONS, LIQUIDES ALCOOLIQUES ET VINAIGRES 0,29 1,22 0,83 0,54 0,87 0,45 0,82 
+RESIDUS, DECHETS DES INDUSTRIES ALIMENTAIRES ; ALIMENTS PREPARES POUR ANIMAUX 0,41 0,58 0,63 0,49 0,46 0,40 0,50 
+TABACS ET SUCCEDANES DE TABACS FABRIQUES 1,46 1,47 1,28 0,54 1,08 0,96 1,03 
+SEL ; SOUFRE ; TERRES ET PIERRES ; PLATRES, CHAUX ET CIMENTS 6,56 8,60 3,84 5,25 6,22 5,71 6,43 
+MINERAIS, SCORIES ET CENDRES 4,81 6,34 8,17 1,67 7,36 4,11 4,84 
+COMBUSTIBLES MINERAUX ; HUILES, CIRES MINERALES ; MATIERES BITUMINEUSES 23,65 16,04 25,80 43,96 23,83 21,16 24,09 
+PRODUITS CHIMIQUES INORGANIQUES ; COMPOSES DE METAUX OU RADIOACTIFS 7,01 4,75 8,58 4,34 14,02 8,17 7,79 
+PRODUITS CHIMIQUES ORGANIQUES 0,19 0,19 0,14 0,11 0,13 0,17 0,13 
+PRODUITS PHARMACEUTIQUES 0,09 0,04 0,08 0,05 0,05 0,04 0,05 
+ENGRAIS 0,30 1,05 0,12 0,26 0,62 1,64 1,15 
+EXTRAITS TANNANTS OU TINCTORIAUX ; TANINS ; COLORANTS ; VERNIS ; MASTICS ; ENCRES 0,05 0,08 0,33 0,04 0,13 0,09 0,08 
+HUILLES ESSENTIELLES, RESINOIDES ; PRODUITS DE PARFURMERIE ; COSMETIQUES 2,06 1,36 0,90 0,94 1,11 1,52 1,20 
+SAVONS, LUBRIFIANTS, CIRES ARTIFICIELLES, BOUGIES, CIRES DENTAIRES 0,42 0,45 0,29 0,24 0,59 0,42 0,41 
+MATIERES ALBUMINOIDES ; PREPARATIONS A BASE D'AMIDONS OU FECULES ; COLLES 0,09 0,05 0,04 0,05 0,07 0,03 0,04 
+POUDRES, EXPLOSIFS ; ARTICLES DE PYROTECHNIE ; ALLUMETTES ; MATIERES INFLAMMABLES - - - - - 0,00 - 
+PRODUITS PHOTOGRAPHIQUES OU CINEMATOGRAPHIQUES - 0,00 - - - 0,00 0,00 
+PRODUITS DIVERS DES INDUSTRIES CHIMIQUES 0,43 0,68 0,42 0,40 0,35 0,31 0,38 
+MATIERES PLASTIQUES ET OUVRAGES EN CES MATIERES 0,70 0,58 0,54 0,51 0,78 0,53 0,53 
+CAOUTCHOUC ET OUVRAGES EN CAOUTCHOUC 0,30 0,14 0,18 0,12 0,08 0,18 0,14 
+PEAUX (AUTRES QUE LES PELLETERIES) ET CUIRS 0,01 0,00 0,00 - 0,01 0,01 0,00 
+OUVRAGES EN CUIR ; ARTICLES DE BOURRELLERIE, SELLERIE, VOYAGE OU EN BOYAUX 0,00 0,01 0,00 0,00 0,00 0,01 0,00 
+PELLETERIES ET FOURRURES ; PELLETERIES FACTICES - - - - - - - 
+BOIS, CHARBON DE BOIS ET OUVRAGES EN BOIS 0,13 0,02 0,09 0,00 0,17 0,08 0,06 
+LIEGE ET OUVRAGES EN LIEGE - - - - - 0,00 - 
+OUVRAGES DE SPARTERIE OU DE VANNERIE 0,06 0,10 0,05 0,04 0,10 0,07 0,07 
+MATIERES CELLULOSIQUES SERVANT A LA FABRICATION DU PAPIER - - - 0,00 - - 0,00 
+[[page 33]] 33 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 2023 2024 
+PAPIERS ET CARTONS ; OUVRAGES EN PATE DE CELLULOSE, EN PAPIER OU CARTON 0,17 0,23 0,17 0,24 0,74 0,38 0,30 
+PRODUITS D'EDITION, PRESSE, ARTS GRAPHIQUES ; MANUSCRITS, PLANS 0,03 0,02 0,08 0,05 0,05 0,03 0,04 
+SOIE 0,00 - - - - 0,00 - 
+LAINE, POILS FINS OU GROSSIERS ; FILS ET TISSUS DE CRIN - - - - - - - 
+COTON 0,27 0,26 0,26 0,14 0,29 0,28 0,23 
+AUTRES FIBRES TEXTILES VEGETALES ; FILS DE PAPIER, TISSUS DE FILS DE PAPIER - - - - - - 0,00 
+FILAMENTS SYNTHETIQUES OU ARTIFICIELS 0,00 0,01 0,01 0,02 0,01 0,00 0,01 
+FIBRES SYNTHETIQUES OU ARTIFICIELLES DISCONTINUES 0,95 0,84 0,55 0,66 1,00 0,72 0,71 
+OUATES, FEUTRES, NON TISSES ; FILS SPECIAUX ; FICELLES, CORDES, CORDAGES ; CORDERIE 0,01 0,00 0,01 0,01 0,01 0,01 0,01 
+TAPIS ET AUTRES REVETEMENTS DE SOL EN MATIERES TEXTILES 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+TISSUS SPECIAUX ; DENTELLES ; TAPISSERIES ; PASSEMENTERIES ; BRODERIES 0,00 0,00 - 0,00 - 0,00 0,00 
+TISSUS IMPREGNES, RECOUVERTS, STRATIFIES ; ARTICLES TECHNIQUES EN TEXTILES 0,00 0,00 0,00 0,01 - 0,00 0,00 
+ETOFFES DE BONNETERIE - - - - - 0,00 0,00 
+VETEMENTS ET ACCESSOIRES DU VETEMENT, EN BONNETERIE 0,03 0,03 0,02 0,01 0,01 0,01 0,01 
+VETEMENTS ET ACCESSOIRES DU VETEMENT, AUTRES QU'EN BONNETERIE 0,02 0,03 0,05 0,02 0,01 0,02 0,03 
+AUTRES ARTICLES TEXTILES CONFECTIONNES ; ASSORTIMENTS ; FRIPERIE ET CHIFFONS 0,06 0,06 0,11 0,04 0,16 0,10 0,08 
+CHAUSSURES, GUETRES ET ARTICLES ANALOGUES ; PARTIES DE CES OBJETS 0,18 0,12 0,06 0,11 0,12 0,16 0,12 
+COIFFURES ET PARTIES DE COIFFURES 0,01 0,00 0,00 0,00 0,00 0,00 0,00 
+PARAPLUIES, PARASOLS, CANNES, FOUETS, CRAVACHES ET LEURS PARTIES - - 0,00 - - 0,00 0,00 
+PLUMES APPRETEES ; FLEURS ARTIFICIELLES ; OUVRAGES EN CHEVEUX 1,47 1,54 0,96 1,14 1,79 1,12 1,30 
+OUVRAGES EN PIERRES, PLATRE, CIMENT, AMIANTE, MICA OU MATIERES ANALOGUES 0,07 0,04 0,00 0,00 0,00 0,02 0,02 
+PRODUITS CERAMIQUES 0,56 0,75 0,56 0,81 1,18 0,38 0,79 
+VERRE ET OUVRAGES EN VERRE 0,07 0,06 0,01 0,04 0,06 0,06 0,06 
+PERLES, PIERRES GEMMES, METAUX PRECIEUX ; BIJOUTERIE FANTAISIE ; MONNAIES 17,31 16,30 16,05 13,68 6,55 15,08 13,96 
+FONTE, FER ET ACIER 1,93 2,93 2,15 2,90 2,81 4,23 2,48 
+OUVRAGES EN FONTE, FER OU ACIER 0,40 0,55 0,58 0,65 0,32 0,39 0,64 
+CUIVRE ET OUVRAGES EN CUIVRE 0,06 0,16 0,43 0,33 0,35 0,23 0,27 
+NICKEL ET OUVRAGES EN NICKEL - 0,00 - - - 0,00 0,00 
+ALUMINIUM ET OUVRAGES EN ALUMINIUM 0,39 0,41 0,30 0,23 0,37 0,25 0,38 
+PLOMB ET OUVRAGES EN PLOMB 0,48 0,30 0,33 0,20 0,27 0,24 0,28 
+ZINC ET OUVRAGES EN ZINC - 0,01 0,01 0,00 0,02 0,00 0,01 
+ETAIN ET OUVRAGES EN ETAIN - - - - - - - 
+AUTRES METAUX COMMUNS ; CERMETS ; OUVRAGES EN CES MATIERES 0,02 0,11 0,05 0,02 0,08 0,02 0,05 
+OUTILS, OUTILLAGE, COUTELLERIE, COUVERTS EN METAUX COMMUNS ET PARTIES 0,03 0,04 0,03 0,01 0,06 0,02 0,03 
+OUVRAGES DIVERS EN METAUX COMMUNS 0,02 0,01 0,03 0,01 0,02 0,02 0,02 
+REACTEURS NUCLEAIRES ; CHAUDIERES, MACHINES, APPAREILS, ENGINS MECANIQUES 0,98 1,22 0,44 1,00 1,58 1,12 0,91 
+MACHINES ELECTRIQUES ; APPAREILS D'EMISSION-RECEPTION RADIO/TV 0,68 1,11 0,59 0,65 1,03 0,64 0,72 
+VEHICULES ET MATERIEL POUR VOIES FERREES ; APPAREILS DE SIGNALISATION 0,04 0,15 0,03 0,02 0,01 0,03 0,06 
+VOITURES AUTOMOBILES ET AUTRES VEHICULES TERRESTRES ; PARTIES, ACCESSOIRES 0,19 0,60 0,21 0,34 0,58 0,33 0,74 
+NAVIGATION AERIENNE OU SPATIALE 0,11 0,08 0,04 0,08 0,08 0,16 0,17 
+NAVIGATION MARITIME OU FLUVIALE 0,00 0,63 0,00 0,20 0,00 0,00 0,12 
+APPAREILS D'OPTIQUE, DE PRECISION, MEDICO-CHIRURGICAUX ; PARTIES, ACCESSOIRES 0,16 0,26 0,44 0,10 0,20 0,17 0,18 
+HORLOGERIE 0,00 0,01 0,00 0,00 0,00 0,00 0,00 
+INSTRUMENTS DE MUSIQUE ; PARTIES ET ACCESSOIRES DE CES INSTRUMENTS 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+ARMES, MUNITIONS ET LEURS PARTIES ET ACCESSOIRES - - - - - 0,13 0,04 
+MEUBLES Y.C. MEDICAUX ; APPAREILS D’ECLAIRAGE ; CONSTRUCTIONS PREFABRIQUEES 0,14 0,14 0,05 0,06 0,15 0,11 0,23 
+JOUETS, JEUX, ARTICLES DE DIVERTISSEMENTS OU SPORTS ; PARTIES, ACCESSOIRES 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+OUVRAGES DIVERS 0,14 0,14 0,12 0,13 0,22 0,16 0,14 
+OBJETS D'ART, DE COLLECTION OU D'ANTIQUITE 0,01 0,02 0,00 0,01 0,02 0,02 0,01 
+TOTAL 100,00 100,00 100,00 100,00 100,00 100,00 100,00 
+[[page 34]] 34 
+ 
+ 
+TABLEAU 23 : Statistiques mensuelles des importations par chapitre : Valeur CAF (millions de FCFA) 
+ 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+ANIMAUX VIVANTS 731 2 610 123 15 209 3 699 3 554 1 316,86 -71,42 -3,93 
+VIANDES ET ABATS COMESTIBLES 1 524 1 398 1 498 1 552 1 929 11 013 13 450 24,34 26,56 22,12 
+POISSONS ET CRUSTACES, MOLLUSQUES ET AUTRES INVERTEBRES AQUATIQUES 4 107 3 597 1 846 2 266 3 024 25 687 21 134 33,45 -26,38 -17,73 
+LAIT ; OEUFS D’OISEAUX ; MIEL ; PRODUITS COMESTIBLES D'ANIMAUX N.D.C.A. 4 286 4 967 4 041 4 445 4 485 36 844 42 197 0,89 4,65 14,53 
+AUTRES PRODUITS D'ORIGINE ANIMALE, NON DENOMMES NI COMPRIS AILLEURS 0 20 3 16 1 44 68 -94,50 302,84 55,18 
+PLANTES VIVANTES ET PRODUITS DE LA FLORICULTURE 31 36 42 31 40 463 467 27,56 27,97 0,87 
+LEGUMES, PLANTES, RACINES ET TUBERCULES ALIMENTAIRES 5 779 1 354 961 1 284 4 208 21 128 18 994 227,76 -27,19 -10,10 
+FRUITS COMESTIBLES ; ECORCES D'AGRUMES OU DE MELONS 2 572 2 314 1 223 1 908 3 494 16 095 22 288 83,15 35,82 38,48 
+CAFE, THE, MATE ET EPICES 821 1 284 926 620 670 6 268 7 741 8,06 -18,41 23,50 
+CEREALES 56 413 49 111 32 770 54 527 45 820 421 466 362 916 -15,97 -18,78 -13,89 
+PRODUITS DE LA MINOTERIE ; MALT ; AMIDONS ET FECULES ; INULINE ; GLUTEN DE FROMENT 793 1 217 699 842 658 7 651 7 095 -21,75 -16,95 -7,27 
+OLEAGINEUX ; GRAINES, SEMENCES ; PLANTES INDUSTRIELLES, MEDICINALES ; PAILLES 1 665 1 345 1 943 1 343 2 389 9 766 11 374 77,88 43,46 16,46 
+GOMMES, RESINES ET AUTRES SUCS ET EXTRAITS VEGETAUX 3 90 59 108 87 680 964 -19,42 2 753,15 41,73 
+MATIERES A TRESSER ET AUTRES PRODUITS D'ORIGINE VEGETALE N.D.C.A. 53 - 4 - 0 57 14 -99,98 -75,99 
+GRAISSES, HUILES, CIRES (ANIMALES ET VEGETALES) ; GRAISSES ALIMENTAIRES 13 273 13 474 3 844 8 564 7 008 85 508 69 486 -18,17 -47,20 -18,74 
+PREPARATIONS DE VIANDES, POISSONS, CRUSTACES, MOLLUSQUES 200 305 160 260 211 1 957 2 213 -18,85 5,42 13,05 
+SUCRES ET SUCRERIES 8 873 6 581 1 950 4 241 10 020 53 533 45 352 136,23 12,92 -15,28 
+CACAO ET SES PREPARATIONS 285 866 800 291 272 4 075 5 472 -6,32 -4,54 34,28 
+PREPARATIONS A BASE DE CEREALES ET DERIVES ; PATISSERIES 15 083 9 675 8 729 10 587 16 341 100 888 100 815 54,36 8,35 -0,07 
+PREPARATIONS DE LEGUMES, DE FRUITS OU D'AUTRES PARTIES DE PLANTES 4 006 2 153 2 961 3 063 1 766 22 312 19 816 -42,36 -55,92 -11,19 
+PREPARATIONS ALIMENTAIRES DIVERSES 5 012 7 048 3 676 5 074 3 569 34 209 40 478 -29,67 -28,80 18,33 
+BOISSONS, LIQUIDES ALCOOLIQUES ET VINAIGRES 2 710 2 370 1 223 1 643 1 838 18 400 14 110 11,85 -32,16 -23,32 
+RESIDUS, DECHETS DES INDUSTRIES ALIMENTAIRES ; ALIMENTS PREPARES POUR ANIMAUX 7 403 3 269 4 264 5 168 6 849 45 875 42 265 32,54 -7,47 -7,87 
+TABACS ET SUCCEDANES DE TABACS FABRIQUES 832 1 641 888 884 454 7 433 10 843 -48,69 -45,47 45,88 
+SEL ; SOUFRE ; TERRES ET PIERRES ; PLATRES, CHAUX ET CIMENTS 10 932 9 512 1 021 5 607 4 205 64 237 43 690 -25,00 -61,53 -31,99 
+MINERAIS, SCORIES ET CENDRES 18 17 5 104 80 725 2 906 -22,91 336,98 300,71 
+COMBUSTIBLES MINERAUX ; HUILES, CIRES MINERALES ; MATIERES BITUMINEUSES 179 149 191 682 236 976 172 058 253 521 1 365 768 1 500 155 47,35 41,51 9,84 
+PRODUITS CHIMIQUES INORGANIQUES ; COMPOSES DE METAUX OU RADIOACTIFS 4 758 6 962 2 254 6 229 2 837 27 485 34 631 -54,45 -40,36 26,00 
+PRODUITS CHIMIQUES ORGANIQUES 4 744 3 519 3 310 4 263 4 997 34 413 32 510 17,22 5,34 -5,53 
+PRODUITS PHARMACEUTIQUES 21 969 18 257 19 106 18 388 22 652 127 969 138 479 23,19 3,11 8,21 
+ENGRAIS 8 491 4 060 6 263 18 740 6 351 65 740 44 823 -66,11 -25,20 -31,82 
+EXTRAITS TANNANTS OU TINCTORIAUX ; TANINS ; COLORANTS ; VERNIS ; MASTICS ; ENCRES 1 279 2 147 1 415 1 794 1 623 13 984 15 081 -9,55 26,90 7,84 
+HUILLES ESSENTIELLES, RESINOIDES ; PRODUITS DE PARFURMERIE ; COSMETIQUES 3 734 4 479 1 736 4 004 3 223 24 556 28 398 -19,50 -13,68 15,64 
+SAVONS, LUBRIFIANTS, CIRES ARTIFICIELLES, BOUGIES, CIRES DENTAIRES 881 1 227 782 1 215 2 158 8 232 10 518 77,69 145,02 27,77 
+MATIERES ALBUMINOIDES ; PREPARATIONS A BASE D'AMIDONS OU FECULES ; COLLES 1 066 1 153 794 1 128 1 222 8 663 9 168 8,35 14,65 5,83 
+POUDRES, EXPLOSIFS ; ARTICLES DE PYROTECHNIE ; ALLUMETTES ; MATIERES INFLAMMABLES 648 259 455 394 56 2 983 2 314 -85,77 -91,35 -22,42 
+PRODUITS PHOTOGRAPHIQUES OU CINEMATOGRAPHIQUES 34 353 116 100 43 728 895 -57,43 26,53 22,89 
+PRODUITS DIVERS DES INDUSTRIES CHIMIQUES 5 865 6 680 4 425 5 786 5 059 47 858 44 539 -12,56 -13,74 -6,93 
+MATIERES PLASTIQUES ET OUVRAGES EN CES MATIERES 17 153 14 787 11 216 13 553 18 212 122 297 122 621 34,38 6,17 0,26 
+CAOUTCHOUC ET OUVRAGES EN CAOUTCHOUC 5 256 3 715 3 374 3 193 4 991 30 332 31 548 56,33 -5,05 4,01 
+PEAUX (AUTRES QUE LES PELLETERIES) ET CUIRS 11 19 7 3 5 71 50 94,13 -54,99 -29,21 
+OUVRAGES EN CUIR ; ARTICLES DE BOURRELLERIE, SELLERIE, VOYAGE OU EN BOYAUX 691 417 406 548 878 4 252 4 710 60,17 27,09 10,78 
+PELLETERIES ET FOURRURES ; PELLETERIES FACTICES - - 0 1 0 3 8 -62,37 218,16 
+BOIS, CHARBON DE BOIS ET OUVRAGES EN BOIS 6 742 3 652 2 361 2 387 3 283 34 443 25 066 37,54 -51,30 -27,22 
+LIEGE ET OUVRAGES EN LIEGE 7 15 1 1 1 42 55 63,63 -86,95 30,75 
+OUVRAGES DE SPARTERIE OU DE VANNERIE 7 9 3 2 7 28 37 221,04 12,39 29,47 
+MATIERES CELLULOSIQUES SERVANT A LA FABRICATION DU PAPIER 630 209 180 435 211 3 954 3 522 -51,49 -66,55 -10,91 
+PAPIERS ET CARTONS ; OUVRAGES EN PATE DE CELLULOSE, EN PAPIER OU CARTON 7 221 7 594 6 405 7 391 5 670 59 996 56 609 -23,28 -21,48 -5,65 
+[[page 35]] 35 
+ 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+PRODUITS D'EDITION, PRESSE, ARTS GRAPHIQUES ; MANUSCRITS, PLANS 558 335 344 650 623 4 309 3 530 -4,12 11,56 -18,08 
+SOIE 76 20 32 27 86 343 358 222,26 13,29 4,17 
+LAINE, POILS FINS OU GROSSIERS ; FILS ET TISSUS DE CRIN 33 10 26 34 16 313 181 -54,22 -53,00 -42,15 
+COTON 706 537 244 650 541 4 886 4 748 -16,89 -23,41 -2,83 
+AUTRES FIBRES TEXTILES VEGETALES ; FILS DE PAPIER, TISSUS DE FILS DE PAPIER 180 60 13 101 62 500 504 -38,60 -65,60 0,87 
+FILAMENTS SYNTHETIQUES OU ARTIFICIELS 688 625 373 444 690 4 097 4 779 55,30 0,26 16,64 
+FIBRES SYNTHETIQUES OU ARTIFICIELLES DISCONTINUES 2 410 4 463 1 640 2 638 2 685 19 549 24 359 1,79 11,40 24,61 
+OUATES, FEUTRES, NON TISSES ; FILS SPECIAUX ; FICELLES, CORDES, CORDAGES ; CORDERIE 993 751 398 731 722 6 206 7 894 -1,26 -27,31 27,21 
+TAPIS ET AUTRES REVETEMENTS DE SOL EN MATIERES TEXTILES 152 268 197 201 440 1 775 1 936 118,59 188,97 9,10 
+TISSUS SPECIAUX ; DENTELLES ; TAPISSERIES ; PASSEMENTERIES ; BRODERIES 265 272 198 224 322 2 100 2 363 43,95 21,56 12,50 
+TISSUS IMPREGNES, RECOUVERTS, STRATIFIES ; ARTICLES TECHNIQUES EN TEXTILES 139 189 106 194 158 1 121 1 296 -18,81 13,48 15,63 
+ETOFFES DE BONNETERIE 2 22 13 8 13 63 80 54,37 610,23 27,10 
+VETEMENTS ET ACCESSOIRES DU VETEMENT, EN BONNETERIE 616 613 440 553 988 3 798 5 296 78,66 60,37 39,43 
+VETEMENTS ET ACCESSOIRES DU VETEMENT, AUTRES QU'EN BONNETERIE 2 075 639 415 1 257 1 120 6 907 7 213 -10,88 -46,01 4,42 
+AUTRES ARTICLES TEXTILES CONFECTIONNES ; ASSORTIMENTS ; FRIPERIE ET CHIFFONS 3 850 2 829 2 250 2 693 3 149 21 881 24 255 16,96 -18,20 10,85 
+CHAUSSURES, GUETRES ET ARTICLES ANALOGUES ; PARTIES DE CES OBJETS 1 102 887 787 850 1 597 8 287 9 589 87,79 44,93 15,72 
+COIFFURES ET PARTIES DE COIFFURES 308 85 80 65 577 957 1 272 790,35 87,13 32,97 
+PARAPLUIES, PARASOLS, CANNES, FOUETS, CRAVACHES ET LEURS PARTIES 18 8 15 16 29 131 127 76,32 57,75 -2,97 
+PLUMES APPRETEES ; FLEURS ARTIFICIELLES ; OUVRAGES EN CHEVEUX 56 22 21 27 38 263 235 43,74 -31,86 -10,50 
+OUVRAGES EN PIERRES, PLATRE, CIMENT, AMIANTE, MICA OU MATIERES ANALOGUES 1 773 882 628 1 682 780 8 022 6 466 -53,62 -55,99 -19,40 
+PRODUITS CERAMIQUES 3 647 3 917 3 448 3 499 3 673 29 038 34 498 4,98 0,72 18,80 
+VERRE ET OUVRAGES EN VERRE 1 587 1 636 1 490 1 397 1 629 12 554 13 329 16,64 2,70 6,18 
+PERLES, PIERRES GEMMES, METAUX PRECIEUX ; BIJOUTERIE FANTAISIE ; MONNAIES 536 123 83 141 200 2 538 2 230 41,36 -62,67 -12,12 
+FONTE, FER ET ACIER 16 557 19 427 6 678 13 585 7 044 142 336 104 157 -48,15 -57,46 -26,82 
+OUVRAGES EN FONTE, FER OU ACIER 21 896 23 910 10 083 13 210 15 778 166 664 130 272 19,44 -27,94 -21,84 
+CUIVRE ET OUVRAGES EN CUIVRE 2 067 3 233 2 012 3 066 2 306 23 386 22 165 -24,80 11,55 -5,22 
+NICKEL ET OUVRAGES EN NICKEL 269 16 9 29 1 470 542 -97,69 -99,75 15,21 
+ALUMINIUM ET OUVRAGES EN ALUMINIUM 5 190 3 935 4 209 3 235 3 576 22 262 30 778 10,53 -31,11 38,25 
+PLOMB ET OUVRAGES EN PLOMB 2 1 39 0 1 44 503 23,50 -79,24 1 043,80 
+ZINC ET OUVRAGES EN ZINC 96 51 152 321 71 691 1 082 -78,01 -26,56 56,65 
+ETAIN ET OUVRAGES EN ETAIN 4 0 1 0 0 7 13 -57,03 -98,83 74,29 
+AUTRES METAUX COMMUNS ; CERMETS ; OUVRAGES EN CES MATIERES 1 40 - 16 42 309 275 157,56 3 491,33 -10,95 
+OUTILS, OUTILLAGE, COUTELLERIE, COUVERTS EN METAUX COMMUNS ET PARTIES 781 951 640 895 1 113 6 218 8 672 24,43 42,63 39,47 
+OUVRAGES DIVERS EN METAUX COMMUNS 1 440 850 836 1 178 1 266 48 050 10 152 7,46 -12,12 -78,87 
+REACTEURS NUCLEAIRES ; CHAUDIERES, MACHINES, APPAREILS, ENGINS MECANIQUES 60 703 47 930 43 627 58 546 52 239 337 445 418 433 -10,77 -13,94 24,00 
+MACHINES ELECTRIQUES ; APPAREILS D'EMISSION-RECEPTION RADIO/TV 40 305 39 320 25 061 42 776 31 127 273 271 286 329 -27,23 -22,77 4,78 
+VEHICULES ET MATERIEL POUR VOIES FERREES ; APPAREILS DE SIGNALISATION 26 323 1 009 210 388 503 107 653 4 650 29,50 -98,09 -95,68 
+VOITURES AUTOMOBILES ET AUTRES VEHICULES TERRESTRES ; PARTIES, ACCESSOIRES 52 417 40 894 29 237 34 811 33 967 249 952 291 465 -2,42 -35,20 16,61 
+NAVIGATION AERIENNE OU SPATIALE 38 21 61 102 75 13 462 513 -26,44 96,96 -96,19 
+NAVIGATION MARITIME OU FLUVIALE 351 297 2 234 3 734 165 47 746 17 047 -95,57 -52,91 -64,30 
+APPAREILS D'OPTIQUE, DE PRECISION, MEDICO-CHIRURGICAUX ; PARTIES, ACCESSOIRES 4 993 5 063 4 244 5 584 7 328 58 029 46 908 31,23 46,77 -19,16 
+HORLOGERIE 62 50 37 52 56 248 319 8,47 -9,83 28,72 
+INSTRUMENTS DE MUSIQUE ; PARTIES ET ACCESSOIRES DE CES INSTRUMENTS 4 3 4 6 4 63 37 -28,89 13,06 -42,47 
+ARMES, MUNITIONS ET LEURS PARTIES ET ACCESSOIRES 334 964 225 4 370 2 297 27 315 9 886,03 10,76 1 088,98 
+MEUBLES Y.C. MEDICAUX ; APPAREILS D’ECLAIRAGE ; CONSTRUCTIONS PREFABRIQUEES 4 349 4 040 3 951 3 923 4 408 33 119 35 599 12,38 1,37 7,49 
+JOUETS, JEUX, ARTICLES DE DIVERTISSEMENTS OU SPORTS ; PARTIES, ACCESSOIRES 490 388 176 390 459 3 560 3 790 17,52 -6,44 6,47 
+OUVRAGES DIVERS 981 653 515 937 1 330 6 002 7 080 41,89 35,48 17,96 
+OBJETS D'ART, DE COLLECTION OU D'ANTIQUITE 16 13 7 13 13 90 71 -0,21 -18,17 -20,93 
+TOTAL 679 181 609 705 524 734 580 936 640 009 4 666 825 4 620 144 10,17 -5,77 -1,00 
+ 
+ 
+[[page 36]] 36 
+ 
+ 
+ 
+TABLEAU 24 : Statistiques mensuelles des importations par chapitre : Poids net (milliers de kg) 
+ 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+ANIMAUX VIVANTS 171 534 2 5 21 892 679 291,27 -88,03 -23,88 
+VIANDES ET ABATS COMESTIBLES 2 740 2 070 2 518 2 468 3 093 17 626 19 120 25,32 12,89 8,48 
+POISSONS ET CRUSTACES, MOLLUSQUES ET AUTRES INVERTEBRES AQUATIQUES 6 921 6 782 5 492 8 145 9 190 48 026 54 007 12,83 32,78 12,46 
+LAIT ; OEUFS D’OISEAUX ; MIEL ; PRODUITS COMESTIBLES D'ANIMAUX N.D.C.A. 2 794 3 009 2 315 2 632 2 639 21 897 22 678 0,24 -5,56 3,57 
+AUTRES PRODUITS D'ORIGINE ANIMALE, NON DENOMMES NI COMPRIS AILLEURS 1 1 1 1 4 3 25 177,02 541,79 638,93 
+PLANTES VIVANTES ET PRODUITS DE LA FLORICULTURE 2 18 2 2 13 158 329 418,28 417,64 108,29 
+LEGUMES, PLANTES, RACINES ET TUBERCULES ALIMENTAIRES 39 117 6 856 5 491 7 008 22 047 134 027 101 865 214,62 -43,64 -24,00 
+FRUITS COMESTIBLES ; ECORCES D'AGRUMES OU DE MELONS 7 625 6 913 3 717 6 008 9 784 49 138 68 803 62,85 28,32 40,02 
+CAFE, THE, MATE ET EPICES 1 785 2 123 1 492 878 1 166 11 216 13 841 32,89 -34,65 23,40 
+CEREALES 279 946 240 926 174 398 277 612 226 401 1 913 686 1 792 785 -18,45 -19,13 -6,32 
+PRODUITS DE LA MINOTERIE ; MALT ; AMIDONS ET FECULES ; INULINE ; GLUTEN DE FROMENT 2 592 4 148 2 398 2 582 2 496 20 870 24 621 -3,32 -3,70 17,97 
+OLEAGINEUX ; GRAINES, SEMENCES ; PLANTES INDUSTRIELLES, MEDICINALES ; PAILLES 598 726 746 652 476 3 940 4 629 -26,97 -20,33 17,49 
+GOMMES, RESINES ET AUTRES SUCS ET EXTRAITS VEGETAUX 0 64 42 89 64 285 534 -27,61 53 370,83 87,26 
+MATIERES A TRESSER ET AUTRES PRODUITS D'ORIGINE VEGETALE N.D.C.A. 100 - 1 - 0 103 30 -100,00 -70,88 
+GRAISSES, HUILES, CIRES (ANIMALES ET VEGETALES) ; GRAISSES ALIMENTAIRES 21 575 23 948 5 844 23 670 16 313 146 937 133 596 -31,08 -24,39 -9,08 
+PREPARATIONS DE VIANDES, POISSONS, CRUSTACES, MOLLUSQUES 235 506 197 494 406 2 327 3 788 -17,82 72,70 62,82 
+SUCRES ET SUCRERIES 36 806 26 635 4 575 17 292 42 010 193 968 169 871 142,94 14,14 -12,42 
+CACAO ET SES PREPARATIONS 199 770 509 351 331 2 927 5 161 -5,80 66,18 76,31 
+PREPARATIONS A BASE DE CEREALES ET DERIVES ; PATISSERIES 13 628 10 598 8 427 10 512 14 418 97 202 98 658 37,16 5,80 1,50 
+PREPARATIONS DE LEGUMES, DE FRUITS OU D'AUTRES PARTIES DE PLANTES 5 998 3 501 4 233 4 743 2 922 34 253 30 701 -38,39 -51,29 -10,37 
+PREPARATIONS ALIMENTAIRES DIVERSES 3 242 4 063 2 498 2 955 2 240 21 313 24 730 -24,20 -30,90 16,03 
+BOISSONS, LIQUIDES ALCOOLIQUES ET VINAIGRES 9 212 5 454 3 098 3 833 5 448 49 465 36 342 42,14 -40,86 -26,53 
+RESIDUS, DECHETS DES INDUSTRIES ALIMENTAIRES ; ALIMENTS PREPARES POUR ANIMAUX 21 313 12 522 18 643 25 614 39 976 136 024 183 608 56,07 87,57 34,98 
+TABACS ET SUCCEDANES DE TABACS FABRIQUES 239 497 219 250 159 2 024 2 813 -36,41 -33,64 38,98 
+SEL ; SOUFRE ; TERRES ET PIERRES ; PLATRES, CHAUX ET CIMENTS 200 146 178 754 13 542 120 764 66 268 1 239 330 856 915 -45,13 -66,89 -30,86 
+MINERAIS, SCORIES ET CENDRES 69 130 16 601 411 3 712 86 738 -31,67 495,50 2 236,38 
+COMBUSTIBLES MINERAUX ; HUILES, CIRES MINERALES ; MATIERES BITUMINEUSES 458 020 562 226 883 554 549 588 680 732 3 738 327 4 403 957 23,86 48,62 17,81 
+PRODUITS CHIMIQUES INORGANIQUES ; COMPOSES DE METAUX OU RADIOACTIFS 19 211 30 523 10 145 24 944 15 006 104 623 132 768 -39,84 -21,89 26,90 
+PRODUITS CHIMIQUES ORGANIQUES 4 467 3 754 3 724 4 072 5 600 34 333 34 123 37,52 25,36 -0,61 
+PRODUITS PHARMACEUTIQUES 1 973 1 284 1 418 1 570 1 802 10 941 11 815 14,82 -8,63 7,99 
+ENGRAIS 24 294 18 749 20 657 70 774 23 251 167 462 153 060 -67,15 -4,29 -8,60 
+EXTRAITS TANNANTS OU TINCTORIAUX ; TANINS ; COLORANTS ; VERNIS ; MASTICS ; ENCRES 3 174 3 739 2 052 2 781 3 284 25 277 25 480 18,11 3,48 0,80 
+HUILLES ESSENTIELLES, RESINOIDES ; PRODUITS DE PARFURMERIE ; COSMETIQUES 2 653 2 826 1 785 2 914 2 643 20 847 23 764 -9,30 -0,37 13,99 
+SAVONS, LUBRIFIANTS, CIRES ARTIFICIELLES, BOUGIES, CIRES DENTAIRES 927 1 637 700 1 594 2 864 8 790 13 592 79,71 208,82 54,63 
+MATIERES ALBUMINOIDES ; PREPARATIONS A BASE D'AMIDONS OU FECULES ; COLLES 1 207 943 757 772 1 382 7 552 7 388 78,94 14,46 -2,17 
+POUDRES, EXPLOSIFS ; ARTICLES DE PYROTECHNIE ; ALLUMETTES ; MATIERES INFLAMMABLES 161 69 114 193 63 869 879 -67,29 -60,87 1,23 
+PRODUITS PHOTOGRAPHIQUES OU CINEMATOGRAPHIQUES 12 40 34 65 18 175 204 -73,21 43,95 17,08 
+PRODUITS DIVERS DES INDUSTRIES CHIMIQUES 4 297 12 372 3 205 4 016 4 322 32 054 39 799 7,62 0,57 24,16 
+MATIERES PLASTIQUES ET OUVRAGES EN CES MATIERES 21 197 16 124 14 986 15 914 22 227 139 858 151 050 39,67 4,86 8,00 
+CAOUTCHOUC ET OUVRAGES EN CAOUTCHOUC 5 283 4 015 3 518 3 941 4 137 35 288 35 286 4,96 -21,70 -0,01 
+PEAUX (AUTRES QUE LES PELLETERIES) ET CUIRS 49 49 13 8 20 301 140 162,74 -58,22 -53,48 
+OUVRAGES EN CUIR ; ARTICLES DE BOURRELLERIE, SELLERIE, VOYAGE OU EN BOYAUX 2 485 1 244 1 033 1 465 2 907 13 398 14 336 98,40 16,99 7,00 
+PELLETERIES ET FOURRURES ; PELLETERIES FACTICES - - 0 5 2 7 25 -67,62 271,14 
+BOIS, CHARBON DE BOIS ET OUVRAGES EN BOIS 60 639 14 014 8 811 10 109 14 128 203 447 94 030 39,77 -76,70 -53,78 
+LIEGE ET OUVRAGES EN LIEGE 1 4 1 0 1 11 16 505,32 -61,84 48,78 
+OUVRAGES DE SPARTERIE OU DE VANNERIE 16 11 3 10 14 54 69 40,57 -11,19 29,72 
+MATIERES CELLULOSIQUES SERVANT A LA FABRICATION DU PAPIER 1 330 1 028 856 775 588 8 211 11 032 -24,12 -55,79 34,36 
+[[page 37]] 37 
+ 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+PAPIERS ET CARTONS ; OUVRAGES EN PATE DE CELLULOSE, EN PAPIER OU CARTON 10 962 12 593 10 976 12 449 9 751 89 825 93 552 -21,68 -11,05 4,15 
+PRODUITS D'EDITION, PRESSE, ARTS GRAPHIQUES ; MANUSCRITS, PLANS 299 171 324 428 378 1 945 2 770 -11,75 26,18 42,40 
+SOIE 496 79 153 136 416 1 880 1 770 204,70 -16,28 -5,84 
+LAINE, POILS FINS OU GROSSIERS ; FILS ET TISSUS DE CRIN 158 55 142 180 51 1 289 828 -71,84 -67,89 -35,75 
+COTON 1 763 1 754 904 1 802 1 900 13 049 13 998 5,48 7,79 7,28 
+AUTRES FIBRES TEXTILES VEGETALES ; FILS DE PAPIER, TISSUS DE FILS DE PAPIER 491 292 49 185 261 1 712 1 709 40,56 -46,91 -0,17 
+FILAMENTS SYNTHETIQUES OU ARTIFICIELS 2 904 2 412 1 544 1 877 2 571 16 033 18 751 36,97 -11,45 16,96 
+FIBRES SYNTHETIQUES OU ARTIFICIELLES DISCONTINUES 1 648 2 176 1 057 1 525 1 828 11 860 14 103 19,92 10,94 18,91 
+OUATES, FEUTRES, NON TISSES ; FILS SPECIAUX ; FICELLES, CORDES, CORDAGES ; CORDERIE 804 601 342 585 710 5 035 5 500 21,29 -11,71 9,23 
+TAPIS ET AUTRES REVETEMENTS DE SOL EN MATIERES TEXTILES 556 495 714 665 825 4 236 5 781 24,12 48,37 36,48 
+TISSUS SPECIAUX ; DENTELLES ; TAPISSERIES ; PASSEMENTERIES ; BRODERIES 1 315 1 034 801 866 1 380 9 079 9 462 59,28 4,94 4,22 
+TISSUS IMPREGNES, RECOUVERTS, STRATIFIES ; ARTICLES TECHNIQUES EN TEXTILES 247 192 115 146 237 1 049 1 403 62,73 -4,21 33,78 
+ETOFFES DE BONNETERIE 7 66 45 21 62 220 282 192,73 830,49 28,19 
+VETEMENTS ET ACCESSOIRES DU VETEMENT, EN BONNETERIE 953 1 357 565 975 1 527 6 899 8 854 56,65 60,26 28,33 
+VETEMENTS ET ACCESSOIRES DU VETEMENT, AUTRES QU'EN BONNETERIE 2 013 1 876 989 1 115 2 317 13 371 14 946 107,75 15,13 11,78 
+AUTRES ARTICLES TEXTILES CONFECTIONNES ; ASSORTIMENTS ; FRIPERIE ET CHIFFONS 8 343 5 878 4 947 6 207 7 259 51 405 52 962 16,94 -13,00 3,03 
+CHAUSSURES, GUETRES ET ARTICLES ANALOGUES ; PARTIES DE CES OBJETS 2 507 1 830 1 798 1 909 2 479 17 647 18 072 29,82 -1,13 2,41 
+COIFFURES ET PARTIES DE COIFFURES 182 112 142 102 264 954 1 320 157,35 45,06 38,37 
+PARAPLUIES, PARASOLS, CANNES, FOUETS, CRAVACHES ET LEURS PARTIES 73 23 44 61 73 351 289 19,32 -0,61 -17,62 
+PLUMES APPRETEES ; FLEURS ARTIFICIELLES ; OUVRAGES EN CHEVEUX 137 62 65 66 139 749 715 110,21 1,52 -4,53 
+OUVRAGES EN PIERRES, PLATRE, CIMENT, AMIANTE, MICA OU MATIERES ANALOGUES 7 630 4 417 2 017 9 669 3 018 32 405 28 240 -68,79 -60,45 -12,85 
+PRODUITS CERAMIQUES 35 645 29 190 25 552 23 891 27 034 255 279 261 674 13,15 -24,16 2,51 
+VERRE ET OUVRAGES EN VERRE 4 601 7 369 6 699 5 537 6 534 42 211 53 765 18,00 42,01 27,37 
+PERLES, PIERRES GEMMES, METAUX PRECIEUX ; BIJOUTERIE FANTAISIE ; MONNAIES 347 302 183 311 464 2 298 2 646 49,47 33,92 15,13 
+FONTE, FER ET ACIER 45 522 56 460 19 763 38 453 20 826 391 002 296 664 -45,84 -54,25 -24,13 
+OUVRAGES EN FONTE, FER OU ACIER 14 674 14 695 8 283 11 230 10 934 120 077 99 468 -2,63 -25,49 -17,16 
+CUIVRE ET OUVRAGES EN CUIVRE 441 588 397 537 522 4 688 4 457 -2,79 18,24 -4,93 
+NICKEL ET OUVRAGES EN NICKEL 7 0 0 0 2 67 35 378,26 -77,22 -48,01 
+ALUMINIUM ET OUVRAGES EN ALUMINIUM 3 356 1 925 2 027 1 776 2 248 15 962 18 423 26,61 -33,01 15,42 
+PLOMB ET OUVRAGES EN PLOMB 7 0 23 1 0 38 121 -78,57 -98,39 218,32 
+ZINC ET OUVRAGES EN ZINC 669 290 326 349 477 3 208 4 322 36,68 -28,70 34,72 
+ETAIN ET OUVRAGES EN ETAIN 1 0 1 1 0 7 24 -85,73 -82,24 229,66 
+AUTRES METAUX COMMUNS ; CERMETS ; OUVRAGES EN CES MATIERES 1 28 - 1 30 156 207 5 830,91 5 438,42 32,63 
+OUTILS, OUTILLAGE, COUTELLERIE, COUVERTS EN METAUX COMMUNS ET PARTIES 1 288 840 778 1 019 1 353 8 534 8 794 32,76 5,05 3,05 
+OUVRAGES DIVERS EN METAUX COMMUNS 1 889 1 025 1 130 1 346 1 777 15 803 12 275 32,04 -5,96 -22,33 
+REACTEURS NUCLEAIRES ; CHAUDIERES, MACHINES, APPAREILS, ENGINS MECANIQUES 20 357 17 298 14 506 16 494 19 406 118 822 134 783 17,65 -4,67 13,43 
+MACHINES ELECTRIQUES ; APPAREILS D'EMISSION-RECEPTION RADIO/TV 7 957 8 410 5 623 7 569 8 691 56 501 64 742 14,83 9,23 14,59 
+VEHICULES ET MATERIEL POUR VOIES FERREES ; APPAREILS DE SIGNALISATION 847 395 121 204 498 6 254 2 474 143,89 -41,21 -60,44 
+VOITURES AUTOMOBILES ET AUTRES VEHICULES TERRESTRES ; PARTIES, ACCESSOIRES 18 838 15 680 12 969 16 736 15 384 108 973 127 427 -8,08 -18,34 16,93 
+NAVIGATION AERIENNE OU SPATIALE 1 0 1 1 0 53 7 -77,76 -85,73 -86,15 
+NAVIGATION MARITIME OU FLUVIALE 91 817 215 564 862 8 243 4 646 52,79 851,79 -43,64 
+APPAREILS D'OPTIQUE, DE PRECISION, MEDICO-CHIRURGICAUX ; PARTIES, ACCESSOIRES 595 397 722 532 603 5 352 4 814 13,23 1,38 -10,05 
+HORLOGERIE 79 160 83 122 153 395 908 25,95 92,79 129,98 
+INSTRUMENTS DE MUSIQUE ; PARTIES ET ACCESSOIRES DE CES INSTRUMENTS 12 7 2 8 10 38 48 30,99 -16,35 25,14 
+ARMES, MUNITIONS ET LEURS PARTIES ET ACCESSOIRES 5 15 9 9 57 208 297 535,95 1 010,40 42,66 
+MEUBLES Y.C. MEDICAUX ; APPAREILS D’ECLAIRAGE ; CONSTRUCTIONS PREFABRIQUEES 6 036 5 182 4 958 5 923 7 169 39 194 49 844 21,02 18,76 27,17 
+JOUETS, JEUX, ARTICLES DE DIVERTISSEMENTS OU SPORTS ; PARTIES, ACCESSOIRES 915 527 349 696 1 024 5 343 6 000 47,14 11,91 12,29 
+OUVRAGES DIVERS 2 098 1 232 1 082 1 523 2 987 13 467 15 853 96,09 42,35 17,72 
+OBJETS D'ART, DE COLLECTION OU D'ANTIQUITE 20 27 13 21 34 126 176 63,03 72,19 39,20 
+TOTAL 1 478 236 1 416 534 1 351 332 1 390 492 1 419 805 10 206 467 10 359 883 2,11 -3,95 1,50 
+ 
+[[page 38]] 38 
+ 
+ 
+ 
+ 
+TABLEAU 25 : Statistiques mensuelles des importations par chapitre : Valeur unitaire par poids net (FCFA/kg) 
+ 
+ 
+août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 
+2023 2024 
+ANIMAUX VIVANTS 4 267 4 885 70 129 2 813 10 187 4 149 5 236 
+VIANDES ET ABATS COMESTIBLES 556 676 595 629 624 625 703 
+POISSONS ET CRUSTACES, MOLLUSQUES ET AUTRES INVERTEBRES AQUATIQUES 593 530 336 278 329 535 391 
+LAIT ; OEUFS D’OISEAUX ; MIEL ; PRODUITS COMESTIBLES D'ANIMAUX N.D.C.A. 1 534 1 651 1 746 1 689 1 700 1 683 1 861 
+AUTRES PRODUITS D'ORIGINE ANIMALE, NON DENOMMES NI COMPRIS AILLEURS 359 18 937 3 711 11 338 225 13 123 2 756 
+PLANTES VIVANTES ET PRODUITS DE LA FLORICULTURE 12 758 2 022 22 961 12 815 3 154 2 929 1 418 
+LEGUMES, PLANTES, RACINES ET TUBERCULES ALIMENTAIRES 148 197 175 183 191 158 186 
+FRUITS COMESTIBLES ; ECORCES D'AGRUMES OU DE MELONS 337 335 329 318 357 328 324 
+CAFE, THE, MATE ET EPICES 460 605 620 706 574 559 559 
+CEREALES 202 204 188 196 202 220 202 
+PRODUITS DE LA MINOTERIE ; MALT ; AMIDONS ET FECULES ; INULINE ; GLUTEN DE FROMENT 306 293 292 326 264 367 288 
+OLEAGINEUX ; GRAINES, SEMENCES ; PLANTES INDUSTRIELLES, MEDICINALES ; PAILLES 2 786 1 853 2 604 2 059 5 016 2 479 2 457 
+GOMMES, RESINES ET AUTRES SUCS ET EXTRAITS VEGETAUX 25 527 1 417 1 399 1 224 1 362 2 384 1 804 
+MATIERES A TRESSER ET AUTRES PRODUITS D'ORIGINE VEGETALE N.D.C.A. 534 - 3 185 - 8 541 555 458 
+GRAISSES, HUILES, CIRES (ANIMALES ET VEGETALES); GRAISSES ALIMENTAIRES 615 563 658 362 430 582 520 
+PREPARATIONS DE VIANDES, POISSONS, CRUSTACES, MOLLUSQUES 851 602 815 526 520 841 584 
+SUCRES ET SUCRERIES 241 247 426 245 239 276 267 
+CACAO ET SES PREPARATIONS 1 433 1 125 1 571 828 823 1 392 1 060 
+PREPARATIONS A BASE DE CEREALES ET DERIVES ; PATISSERIES 1 107 913 1 036 1 007 1 133 1 038 1 022 
+PREPARATIONS DE LEGUMES, DE FRUITS OU D'AUTRES PARTIES DE PLANTES 668 615 700 646 604 651 645 
+PREPARATIONS ALIMENTAIRES DIVERSES 1 546 1 735 1 472 1 717 1 593 1 605 1 637 
+BOISSONS, LIQUIDES ALCOOLIQUES ET VINAIGRES 294 435 395 429 337 372 388 
+RESIDUS, DECHETS DES INDUSTRIES ALIMENTAIRES ; ALIMENTS PREPARES POUR ANIMAUX 347 261 229 202 171 337 230 
+TABACS ET SUCCEDANES DE TABACS FABRIQUES 3 477 3 301 4 057 3 540 2 857 3 672 3 855 
+SEL ; SOUFRE ; TERRES ET PIERRES ; PLATRES, CHAUX ET CIMENTS 55 53 75 46 63 52 51 
+MINERAIS, SCORIES ET CENDRES 265 134 305 172 195 195 34 
+COMBUSTIBLES MINERAUX ; HUILES, CIRES MINERALES ; MATIERES BITUMINEUSES 391 341 268 313 372 365 341 
+PRODUITS CHIMIQUES INORGANIQUES ; COMPOSES DE METAUX OU RADIOACTIFS 248 228 222 250 189 263 261 
+PRODUITS CHIMIQUES ORGANIQUES 1 062 937 889 1 047 892 1 002 953 
+PRODUITS PHARMACEUTIQUES 11 137 14 217 13 470 11 714 12 568 11 696 11 721 
+ENGRAIS 350 217 303 265 273 393 293 
+EXTRAITS TANNANTS OU TINCTORIAUX ; TANINS ; COLORANTS ; VERNIS ; MASTICS ; ENCRES 403 574 689 645 494 553 592 
+HUILLES ESSENTIELLES, RESINOIDES ; PRODUITS DE PARFURMERIE ; COSMETIQUES 1 408 1 585 972 1 374 1 220 1 178 1 195 
+SAVONS, LUBRIFIANTS, CIRES ARTIFICIELLES, BOUGIES, CIRES DENTAIRES 950 750 1 118 762 754 936 774 
+MATIERES ALBUMINOIDES ; PREPARATIONS A BASE D'AMIDONS OU FECULES ; COLLES 883 1 223 1 050 1 461 885 1 147 1 241 
+POUDRES, EXPLOSIFS ; ARTICLES DE PYROTECHNIE ; ALLUMETTES ; MATIERES INFLAMMABLES 4 024 3 754 4 003 2 045 890 3 434 2 632 
+PRODUITS PHOTOGRAPHIQUES OU CINEMATOGRAPHIQUES 2 771 8 890 3 434 1 533 2 436 4 171 4 378 
+PRODUITS DIVERS DES INDUSTRIES CHIMIQUES 1 365 540 1 380 1 441 1 171 1 493 1 119 
+MATIERES PLASTIQUES ET OUVRAGES EN CES MATIERES 809 917 748 852 819 874 812 
+CAOUTCHOUC ET OUVRAGES EN CAOUTCHOUC 995 925 959 810 1 206 860 894 
+PEAUX (AUTRES QUE LES PELLETERIES) ET CUIRS 224 380 562 327 242 235 357 
+OUVRAGES EN CUIR ; ARTICLES DE BOURRELLERIE, SELLERIE, VOYAGE OU EN BOYAUX 278 335 393 374 302 317 329 
+PELLETERIES ET FOURRURES ; PELLETERIES FACTICES - - 348 205 239 382 327 
+BOIS, CHARBON DE BOIS ET OUVRAGES EN BOIS 111 261 268 236 232 169 267 
+LIEGE ET OUVRAGES EN LIEGE 4 828 4 044 489 6 107 1 651 3 880 3 410 
+OUVRAGES DE SPARTERIE OU DE VANNERIE 428 845 910 237 541 530 529 
+[[page 39]] 39 
+ 
+ 
+août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 
+2023 2024 
+MATIERES CELLULOSIQUES SERVANT A LA FABRICATION DU PAPIER 474 204 210 561 359 481 319 
+PAPIERS ET CARTONS ; OUVRAGES EN PATE DE CELLULOSE, EN PAPIER OU CARTON 659 603 584 594 582 668 605 
+PRODUITS D'EDITION, PRESSE, ARTS GRAPHIQUES ; MANUSCRITS, PLANS 1 865 1 955 1 061 1 518 1 649 2 215 1 275 
+SOIE 153 254 210 196 207 183 202 
+LAINE, POILS FINS OU GROSSIERS ; FILS ET TISSUS DE CRIN 210 178 184 189 308 243 219 
+COTON 400 306 270 361 284 374 339 
+AUTRES FIBRES TEXTILES VEGETALES ; FILS DE PAPIER, TISSUS DE FILS DE PAPIER 366 204 260 544 237 292 295 
+FILAMENTS SYNTHETIQUES OU ARTIFICIELS 237 259 241 237 268 256 255 
+FIBRES SYNTHETIQUES OU ARTIFICIELLES DISCONTINUES 1 463 2 051 1 551 1 730 1 469 1 648 1 727 
+OUATES, FEUTRES, NON TISSES ; FILS SPECIAUX ; FICELLES, CORDES, CORDAGES ; CORDERIE 1 236 1 250 1 164 1 250 1 017 1 233 1 435 
+TAPIS ET AUTRES REVETEMENTS DE SOL EN MATIERES TEXTILES 274 541 276 303 533 419 335 
+TISSUS SPECIAUX ; DENTELLES ; TAPISSERIES ; PASSEMENTERIES ; BRODERIES 201 263 248 258 233 231 250 
+TISSUS IMPREGNES, RECOUVERTS, STRATIFIES ; ARTICLES TECHNIQUES EN TEXTILES 562 989 925 1 333 665 1 069 924 
+ETOFFES DE BONNETERIE 273 331 287 396 209 287 284 
+VETEMENTS ET ACCESSOIRES DU VETEMENT, EN BONNETERIE 647 452 780 567 647 551 598 
+VETEMENTS ET ACCESSOIRES DU VETEMENT, AUTRES QU'EN BONNETERIE 1 031 341 420 1 127 483 517 483 
+AUTRES ARTICLES TEXTILES CONFECTIONNES ; ASSORTIMENTS ; FRIPERIE ET CHIFFONS 461 481 455 434 434 426 458 
+CHAUSSURES, GUETRES ET ARTICLES ANALOGUES ; PARTIES DE CES OBJETS 440 485 438 445 644 470 531 
+COIFFURES ET PARTIES DE COIFFURES 1 698 760 563 633 2 190 1 002 963 
+PARAPLUIES, PARASOLS, CANNES, FOUETS, CRAVACHES ET LEURS PARTIES 253 337 350 271 401 373 440 
+PLUMES APPRETEES ; FLEURS ARTIFICIELLES ; OUVRAGES EN CHEVEUX 409 362 327 401 274 351 329 
+OUVRAGES EN PIERRES, PLATRE, CIMENT, AMIANTE, MICA OU MATIERES ANALOGUES 232 200 311 174 259 248 229 
+PRODUITS CERAMIQUES 102 134 135 146 136 114 132 
+VERRE ET OUVRAGES EN VERRE 345 222 222 252 249 297 248 
+PERLES, PIERRES GEMMES, METAUX PRECIEUX ; BIJOUTERIE FANTAISIE ; MONNAIES 1 545 407 452 455 431 1 104 843 
+FONTE, FER ET ACIER 364 344 338 353 338 364 351 
+OUVRAGES EN FONTE, FER OU ACIER 1 492 1 627 1 217 1 176 1 443 1 388 1 310 
+CUIVRE ET OUVRAGES EN CUIVRE 4 686 5 494 5 072 5 715 4 421 4 988 4 973 
+NICKEL ET OUVRAGES EN NICKEL 37 208 5 421 854 112 920 83 489 404 7 064 15 654 
+ALUMINIUM ET OUVRAGES EN ALUMINIUM 1 546 2 044 2 077 1 822 1 590 1 395 1 671 
+PLOMB ET OUVRAGES EN PLOMB 372 5 850 1 729 833 4 803 1 153 4 143 
+ZINC ET OUVRAGES EN ZINC 144 177 465 920 148 215 250 
+ETAIN ET OUVRAGES EN ETAIN 6 364 2 495 1 101 139 418 1 028 543 
+AUTRES METAUX COMMUNS ; CERMETS ; OUVRAGES EN CES MATIERES 2 152 1 418 - 32 125 1 395 1 980 1 330 
+OUTILS, OUTILLAGE, COUTELLERIE, COUVERTS EN METAUX COMMUNS ET PARTIES 606 1 132 822 878 823 729 986 
+OUVRAGES DIVERS EN METAUX COMMUNS 762 829 740 875 712 3 041 827 
+REACTEURS NUCLEAIRES ; CHAUDIERES, MACHINES, APPAREILS, ENGINS MECANIQUES 2 982 2 771 3 007 3 549 2 692 2 840 3 104 
+MACHINES ELECTRIQUES ; APPAREILS D'EMISSION-RECEPTION RADIO/TV 5 066 4 675 4 457 5 652 3 582 4 837 4 423 
+VEHICULES ET MATERIEL POUR VOIES FERREES ; APPAREILS DE SIGNALISATION 31 092 2 558 1 742 1 903 1 011 17 215 1 880 
+VOITURES AUTOMOBILES ET AUTRES VEHICULES TERRESTRES ; PARTIES, ACCESSOIRES 2 782 2 608 2 254 2 080 2 208 2 294 2 287 
+NAVIGATION AERIENNE OU SPATIALE 30 858 71 693 83 053 128 711 425 786 254 411 70 038 
+NAVIGATION MARITIME OU FLUVIALE 3 881 363 10 376 6 620 192 5 792 3 669 
+APPAREILS D'OPTIQUE, DE PRECISION, MEDICO-CHIRURGICAUX ; PARTIES, ACCESSOIRES 8 396 12 744 5 877 10 488 12 156 10 843 9 744 
+HORLOGERIE 786 313 446 427 368 628 351 
+INSTRUMENTS DE MUSIQUE ; PARTIES ET ACCESSOIRES DE CES INSTRUMENTS 315 400 2 474 785 426 1 668 767 
+ARMES, MUNITIONS ET LEURS PARTIES ET ACCESSOIRES 65 265 64 929 23 844 415 6 510 11 022 91 859 
+MEUBLES Y.C. MEDICAUX ; APPAREILS D’ECLAIRAGE ; CONSTRUCTIONS PREFABRIQUEES 720 780 797 662 615 845 714 
+JOUETS, JEUX, ARTICLES DE DIVERTISSEMENTS OU SPORTS ; PARTIES, ACCESSOIRES 536 735 504 561 448 666 632 
+OUVRAGES DIVERS 468 529 476 615 445 446 447 
+OBJETS D'ART, DE COLLECTION OU D'ANTIQUITE 787 478 521 611 374 715 406 
+TOTAL 459 430 388 418 451 457 446 
+ 
+[[page 40]] 40 
+ 
+TABLEAU 26 : Statistiques mensuelles des importations par chapitre : Part de la valeur CAF (%) 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 2023 2024 
+ANIMAUX VIVANTS 0,11 0,43 0,02 0,00 0,03 0,08 0,08 
+VIANDES ET ABATS COMESTIBLES 0,22 0,23 0,29 0,27 0,30 0,24 0,29 
+POISSONS ET CRUSTACES, MOLLUSQUES ET AUTRES INVERTEBRES AQUATIQUES 0,60 0,59 0,35 0,39 0,47 0,55 0,46 
+LAIT ; OEUFS D’OISEAUX ; MIEL ; PRODUITS COMESTIBLES D'ANIMAUX N.D.C.A. 0,63 0,81 0,77 0,77 0,70 0,79 0,91 
+AUTRES PRODUITS D'ORIGINE ANIMALE, NON DENOMMES NI COMPRIS AILLEURS 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+PLANTES VIVANTES ET PRODUITS DE LA FLORICULTURE 0,00 0,01 0,01 0,01 0,01 0,01 0,01 
+LEGUMES, PLANTES, RACINES ET TUBERCULES ALIMENTAIRES 0,85 0,22 0,18 0,22 0,66 0,45 0,41 
+FRUITS COMESTIBLES ; ECORCES D'AGRUMES OU DE MELONS 0,38 0,38 0,23 0,33 0,55 0,34 0,48 
+CAFE, THE, MATE ET EPICES 0,12 0,21 0,18 0,11 0,10 0,13 0,17 
+CEREALES 8,31 8,05 6,25 9,39 7,16 9,03 7,86 
+PRODUITS DE LA MINOTERIE ; MALT ; AMIDONS ET FECULES ; INULINE ; GLUTEN DE FROMENT 0,12 0,20 0,13 0,14 0,10 0,16 0,15 
+OLEAGINEUX ; GRAINES, SEMENCES ; PLANTES INDUSTRIELLES, MEDICINALES ; PAILLES 0,25 0,22 0,37 0,23 0,37 0,21 0,25 
+GOMMES, RESINES ET AUTRES SUCS ET EXTRAITS VEGETAUX 0,00 0,01 0,01 0,02 0,01 0,01 0,02 
+MATIERES A TRESSER ET AUTRES PRODUITS D'ORIGINE VEGETALE N.D.C.A. 0,01 - 0,00 - 0,00 0,00 0,00 
+GRAISSES, HUILES, CIRES (ANIMALES ET VEGETALES); GRAISSES ALIMENTAIRES 1,95 2,21 0,73 1,47 1,09 1,83 1,50 
+PREPARATIONS DE VIANDES, POISSONS, CRUSTACES, MOLLUSQUES 0,03 0,05 0,03 0,04 0,03 0,04 0,05 
+SUCRES ET SUCRERIES 1,31 1,08 0,37 0,73 1,57 1,15 0,98 
+CACAO ET SES PREPARATIONS 0,04 0,14 0,15 0,05 0,04 0,09 0,12 
+PREPARATIONS A BASE DE CEREALES ET DERIVES ; PATISSERIES 2,22 1,59 1,66 1,82 2,55 2,16 2,18 
+PREPARATIONS DE LEGUMES, DE FRUITS OU D'AUTRES PARTIES DE PLANTES 0,59 0,35 0,56 0,53 0,28 0,48 0,43 
+PREPARATIONS ALIMENTAIRES DIVERSES 0,74 1,16 0,70 0,87 0,56 0,73 0,88 
+BOISSONS, LIQUIDES ALCOOLIQUES ET VINAIGRES 0,40 0,39 0,23 0,28 0,29 0,39 0,31 
+RESIDUS, DECHETS DES INDUSTRIES ALIMENTAIRES ; ALIMENTS PREPARES POUR ANIMAUX 1,09 0,54 0,81 0,89 1,07 0,98 0,91 
+TABACS ET SUCCEDANES DE TABACS FABRIQUES 0,12 0,27 0,17 0,15 0,07 0,16 0,23 
+SEL ; SOUFRE ; TERRES ET PIERRES ; PLATRES, CHAUX ET CIMENTS 1,61 1,56 0,19 0,97 0,66 1,38 0,95 
+MINERAIS, SCORIES ET CENDRES 0,00 0,00 0,00 0,02 0,01 0,02 0,06 
+COMBUSTIBLES MINERAUX ; HUILES, CIRES MINERALES ; MATIERES BITUMINEUSES 26,38 31,44 45,16 29,62 39,61 29,27 32,47 
+PRODUITS CHIMIQUES INORGANIQUES ; COMPOSES DE METAUX OU RADIOACTIFS 0,70 1,14 0,43 1,07 0,44 0,59 0,75 
+PRODUITS CHIMIQUES ORGANIQUES 0,70 0,58 0,63 0,73 0,78 0,74 0,70 
+PRODUITS PHARMACEUTIQUES 3,23 2,99 3,64 3,17 3,54 2,74 3,00 
+ENGRAIS 1,25 0,67 1,19 3,23 0,99 1,41 0,97 
+EXTRAITS TANNANTS OU TINCTORIAUX ; TANINS ; COLORANTS ; VERNIS ; MASTICS ; ENCRES 0,19 0,35 0,27 0,31 0,25 0,30 0,33 
+HUILLES ESSENTIELLES, RESINOIDES ; PRODUITS DE PARFURMERIE ; COSMETIQUES 0,55 0,73 0,33 0,69 0,50 0,53 0,61 
+SAVONS, LUBRIFIANTS, CIRES ARTIFICIELLES, BOUGIES, CIRES DENTAIRES 0,13 0,20 0,15 0,21 0,34 0,18 0,23 
+MATIERES ALBUMINOIDES ; PREPARATIONS A BASE D'AMIDONS OU FECULES ; COLLES 0,16 0,19 0,15 0,19 0,19 0,19 0,20 
+POUDRES, EXPLOSIFS ; ARTICLES DE PYROTECHNIE ; ALLUMETTES ; MATIERES INFLAMMABLES 0,10 0,04 0,09 0,07 0,01 0,06 0,05 
+PRODUITS PHOTOGRAPHIQUES OU CINEMATOGRAPHIQUES 0,00 0,06 0,02 0,02 0,01 0,02 0,02 
+PRODUITS DIVERS DES INDUSTRIES CHIMIQUES 0,86 1,10 0,84 1,00 0,79 1,03 0,96 
+MATIERES PLASTIQUES ET OUVRAGES EN CES MATIERES 2,53 2,43 2,14 2,33 2,85 2,62 2,65 
+CAOUTCHOUC ET OUVRAGES EN CAOUTCHOUC 0,77 0,61 0,64 0,55 0,78 0,65 0,68 
+PEAUX (AUTRES QUE LES PELLETERIES) ET CUIRS 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+OUVRAGES EN CUIR ; ARTICLES DE BOURRELLERIE, SELLERIE, VOYAGE OU EN BOYAUX 0,10 0,07 0,08 0,09 0,14 0,09 0,10 
+PELLETERIES ET FOURRURES ; PELLETERIES FACTICES - - 0,00 0,00 0,00 0,00 0,00 
+BOIS, CHARBON DE BOIS ET OUVRAGES EN BOIS 0,99 0,60 0,45 0,41 0,51 0,74 0,54 
+LIEGE ET OUVRAGES EN LIEGE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+OUVRAGES DE SPARTERIE OU DE VANNERIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+MATIERES CELLULOSIQUES SERVANT A LA FABRICATION DU PAPIER 0,09 0,03 0,03 0,07 0,03 0,08 0,08 
+PAPIERS ET CARTONS ; OUVRAGES EN PATE DE CELLULOSE, EN PAPIER OU CARTON 1,06 1,25 1,22 1,27 0,89 1,29 1,23 
+PRODUITS D'EDITION, PRESSE, ARTS GRAPHIQUES ; MANUSCRITS, PLANS 0,08 0,05 0,07 0,11 0,10 0,09 0,08 
+[[page 41]] 41 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 2023 2024 
+SOIE 0,01 0,00 0,01 0,00 0,01 0,01 0,01 
+LAINE, POILS FINS OU GROSSIERS ; FILS ET TISSUS DE CRIN 0,00 0,00 0,00 0,01 0,00 0,01 0,00 
+COTON 0,10 0,09 0,05 0,11 0,08 0,10 0,10 
+AUTRES FIBRES TEXTILES VEGETALES ; FILS DE PAPIER, TISSUS DE FILS DE PAPIER 0,03 0,01 0,00 0,02 0,01 0,01 0,01 
+FILAMENTS SYNTHETIQUES OU ARTIFICIELS 0,10 0,10 0,07 0,08 0,11 0,09 0,10 
+FIBRES SYNTHETIQUES OU ARTIFICIELLES DISCONTINUES 0,35 0,73 0,31 0,45 0,42 0,42 0,53 
+OUATES, FEUTRES, NON TISSES ; FILS SPECIAUX ; FICELLES, CORDES, CORDAGES ; CORDERIE 0,15 0,12 0,08 0,13 0,11 0,13 0,17 
+TAPIS ET AUTRES REVETEMENTS DE SOL EN MATIERES TEXTILES 0,02 0,04 0,04 0,03 0,07 0,04 0,04 
+TISSUS SPECIAUX ; DENTELLES ; TAPISSERIES ; PASSEMENTERIES ; BRODERIES 0,04 0,04 0,04 0,04 0,05 0,04 0,05 
+TISSUS IMPREGNES, RECOUVERTS, STRATIFIES ; ARTICLES TECHNIQUES EN TEXTILES 0,02 0,03 0,02 0,03 0,02 0,02 0,03 
+ETOFFES DE BONNETERIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+VETEMENTS ET ACCESSOIRES DU VETEMENT, EN BONNETERIE 0,09 0,10 0,08 0,10 0,15 0,08 0,11 
+VETEMENTS ET ACCESSOIRES DU VETEMENT, AUTRES QU'EN BONNETERIE 0,31 0,10 0,08 0,22 0,18 0,15 0,16 
+AUTRES ARTICLES TEXTILES CONFECTIONNES ; ASSORTIMENTS ; FRIPERIE ET CHIFFONS 0,57 0,46 0,43 0,46 0,49 0,47 0,52 
+CHAUSSURES, GUETRES ET ARTICLES ANALOGUES ; PARTIES DE CES OBJETS 0,16 0,15 0,15 0,15 0,25 0,18 0,21 
+COIFFURES ET PARTIES DE COIFFURES 0,05 0,01 0,02 0,01 0,09 0,02 0,03 
+PARAPLUIES, PARASOLS, CANNES, FOUETS, CRAVACHES ET LEURS PARTIES 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+PLUMES APPRETEES ; FLEURS ARTIFICIELLES ; OUVRAGES EN CHEVEUX 0,01 0,00 0,00 0,00 0,01 0,01 0,01 
+OUVRAGES EN PIERRES, PLATRE, CIMENT, AMIANTE, MICA OU MATIERES ANALOGUES 0,26 0,14 0,12 0,29 0,12 0,17 0,14 
+PRODUITS CERAMIQUES 0,54 0,64 0,66 0,60 0,57 0,62 0,75 
+VERRE ET OUVRAGES EN VERRE 0,23 0,27 0,28 0,24 0,25 0,27 0,29 
+PERLES, PIERRES GEMMES, METAUX PRECIEUX ; BIJOUTERIE FANTAISIE ; MONNAIES 0,08 0,02 0,02 0,02 0,03 0,05 0,05 
+FONTE, FER ET ACIER 2,44 3,19 1,27 2,34 1,10 3,05 2,25 
+OUVRAGES EN FONTE, FER OU ACIER 3,22 3,92 1,92 2,27 2,47 3,57 2,82 
+CUIVRE ET OUVRAGES EN CUIVRE 0,30 0,53 0,38 0,53 0,36 0,50 0,48 
+NICKEL ET OUVRAGES EN NICKEL 0,04 0,00 0,00 0,00 0,00 0,01 0,01 
+ALUMINIUM ET OUVRAGES EN ALUMINIUM 0,76 0,65 0,80 0,56 0,56 0,48 0,67 
+PLOMB ET OUVRAGES EN PLOMB 0,00 0,00 0,01 0,00 0,00 0,00 0,01 
+ZINC ET OUVRAGES EN ZINC 0,01 0,01 0,03 0,06 0,01 0,01 0,02 
+ETAIN ET OUVRAGES EN ETAIN 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+AUTRES METAUX COMMUNS ; CERMETS ; OUVRAGES EN CES MATIERES 0,00 0,01 - 0,00 0,01 0,01 0,01 
+OUTILS, OUTILLAGE, COUTELLERIE, COUVERTS EN METAUX COMMUNS ET PARTIES 0,11 0,16 0,12 0,15 0,17 0,13 0,19 
+OUVRAGES DIVERS EN METAUX COMMUNS 0,21 0,14 0,16 0,20 0,20 1,03 0,22 
+REACTEURS NUCLEAIRES ; CHAUDIERES, MACHINES, APPAREILS, ENGINS MECANIQUES 8,94 7,86 8,31 10,08 8,16 7,23 9,06 
+MACHINES ELECTRIQUES ; APPAREILS D'EMISSION-RECEPTION RADIO/TV 5,93 6,45 4,78 7,36 4,86 5,86 6,20 
+VEHICULES ET MATERIEL POUR VOIES FERREES ; APPAREILS DE SIGNALISATION 3,88 0,17 0,04 0,07 0,08 2,31 0,10 
+VOITURES AUTOMOBILES ET AUTRES VEHICULES TERRESTRES ; PARTIES, ACCESSOIRES 7,72 6,71 5,57 5,99 5,31 5,36 6,31 
+NAVIGATION AERIENNE OU SPATIALE 0,01 0,00 0,01 0,02 0,01 0,29 0,01 
+NAVIGATION MARITIME OU FLUVIALE 0,05 0,05 0,43 0,64 0,03 1,02 0,37 
+APPAREILS D'OPTIQUE, DE PRECISION, MEDICO-CHIRURGICAUX ; PARTIES, ACCESSOIRES 0,74 0,83 0,81 0,96 1,14 1,24 1,02 
+HORLOGERIE 0,01 0,01 0,01 0,01 0,01 0,01 0,01 
+INSTRUMENTS DE MUSIQUE ; PARTIES ET ACCESSOIRES DE CES INSTRUMENTS 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+ARMES, MUNITIONS ET LEURS PARTIES ET ACCESSOIRES 0,05 0,16 0,04 0,00 0,06 0,05 0,59 
+MEUBLES Y.C. MEDICAUX ; APPAREILS D’ECLAIRAGE ; CONSTRUCTIONS PREFABRIQUEES 0,64 0,66 0,75 0,68 0,69 0,71 0,77 
+JOUETS, JEUX, ARTICLES DE DIVERTISSEMENTS OU SPORTS ; PARTIES, ACCESSOIRES 0,07 0,06 0,03 0,07 0,07 0,08 0,08 
+OUVRAGES DIVERS 0,14 0,11 0,10 0,16 0,21 0,13 0,15 
+OBJETS D'ART, DE COLLECTION OU D'ANTIQUITE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+TOTAL 100,00 100,00 100,00 100,00 100,00 100,00 100,00 
+[[page 42]] 42 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+L’orientation géographique est faite 
+suivant la ventilation des flux par 
+regroupement régional ou par 
+organisation de coopération 
+économique. 
+ 
+Cette classification met en évidence 
+la part des différents regroupements 
+dans la configuration géographique 
+des échanges. 
+ 
+Les tableaux sont présentés selon la 
+répartition des échanges en valeurs 
+FAB (Franco A Bord) à l’exportation, 
+en CAF (Coût Assurances et Frets) à 
+l’importation, ou en parts de marchés 
+(pourcentages) dans les échanges. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+-III- Orientation des échanges 
+ 
+ 
+ 
+ 
+ 
+ 
+Sommaire 
+ 
+ 
+ III – 1. Pays clients du Sénégal Pages 42-47 
+ 
+ 
+ III – 2. Pays fournisseurs du Sénégal Pages 48-51 
+ 
+ 
+ III – 3. Balance commerciale Pages 52-59 
+ 
+ 
+ 
+ 
+ 
+ 
+[[page 43]] 43 
+ 
+TABLEAU 27 : Statistiques mensuelles des exportations par pays : Valeur FAB (millions de FCFA) 
+ 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+ 2 023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+LES PAYS MEMBRES DE LA COMMUNAUTE EUROPEENE 25 272 29 898 20 121 29 477 24 856 263 206 247 858 -15,67 -1,64 -5,83 
+FRANCE 3 353 7 290 5 059 3 644 2 076 39 354 36 305 -7,75 
+BELGIQUE 3 259 658 624 827 633 13 432 6 824 -23,43 -80,57 -49,20 
+PAYS BAS 3 521 1 955 2 065 1 339 2 538 29 987 37 053 89,51 -27,93 23,56 
+ALLEMAGNE 172 27 87 4 096 4 639 3 046 9 611 13,25 2 599,13 215,50 
+ITALIE 2 910 3 676 2 223 2 854 2 677 32 817 30 417 -6,20 -8,02 -7,31 
+ROYAUME UNI 1 783 5 248 2 373 5 330 3 273 42 880 41 208 -38,59 83,55 -3,90 
+IRLANDE - - - 6 - 22 6 -100,00 -73,23 
+DANEMARK 178 54 105 62 8 780 606 -86,95 -95,47 -22,23 
+GRECE 786 926 803 1 222 783 6 626 6 359 -35,95 -0,36 -4,04 
+LUXEMBOURG - - 4 - 37 125 41 0,00 0,00 0,00 
+SUEDE 80 2 - 2 - 82 8 -100,00 -100,00 -89,93 
+FINLANDE - - - 3 - 3 14 -100,00 445,91 
+AUTRICHE - - - 82 407 63 522 397,33 735,59 
+PORTUGAL 340 902 326 1 153 419 6 718 5 816 -63,69 23,27 -13,43 
+ESPAGNE 8 698 8 592 6 429 8 047 7 065 79 294 70 439 -12,21 -18,78 -11,17 
+MALTE 0 17 0 497 10 536 823 -98,05 3 295,54 53,49 
+POLOGNE 0 6 0 20 0 3 866 85 -98,96 -53,89 -97,81 
+REPUBLIQUE DE SLOVAQUIE - - - 60 - 2 60 -100,00 2 869,05 
+REPUBLIQUE TCHEQUE 0 7 - - - 13 19 -100,00 44,87 
+REPUBLIQUE DE LETTONIE - - - - - - - 
+HONGRIE - - - - - 75 - -100,00 
+REPUBLIQUE DE LITUANIE - - - - - 2 661 - -100,00 
+ROUMANIE 2 - - 58 17 30 102 -70,75 722,64 235,00 
+REPUBLIQUE D'ESTONIE - - - - - - - 
+BULGARIE 54 502 - 135 137 217 1 111 1,96 156,51 413,01 
+CROATIE - - - - - 17 39 134,38 
+SLOVENIE - - - - - 32 - -100,00 
+CHYPRE 136 37 21 39 138 527 388 249,95 1,51 -26,27 
+LES AUTRES PAYS DE L'EUROPE 34 546 50 244 44 529 48 980 17 016 273 930 350 361 -65,26 -50,74 27,90 
+ISLANDE 108 159 140 260 132 1 672 1 212 -49,41 22,42 -27,51 
+NORVEGE 6 474 4 960 5 400 108 5 330 20 784 34 236 4 827,26 -17,68 64,72 
+SUISSE 26 349 43 909 38 261 47 754 11 040 242 479 303 086 -76,88 -58,10 24,99 
+ANDORRE - - - - - - - 
+MONTENEGRO - - - - - 179 - -100,00 
+TURQUIE 1 077 1 208 580 659 434 6 309 5 937 -34,09 -59,71 -5,88 
+RUSSIE - - - - 7 15 7 -55,29 
+REPUBLIQUE D'UKRAINE 455 7 - 11 - 1 642 601 -100,00 -100,00 -63,40 
+REPUBLIQUE DE BIELORUSSIE - 1 112 - - 13 113 758,87 
+REPUBLIQUE D'AZERBADJAN - - - - - 2 - -100,00 
+ALBANIE 82 - 35 148 73 621 453 -50,34 -10,73 -27,13 
+REPUBLIQUE DE KAZAKSTAN - - - - - 4 - -100,00 
+ARMENIE - - 1 - - 0 1 3 542,63 
+REPUBLIQUE DE GEORGIE - - - 41 - 185 240 -100,00 29,65 
+BOSNIE-HERZEGOVINE - - - - - 24 - -100,00 
+LES PAYS DE L'AFRIQUE CENTRALE 3 857 4 389 2 837 4 218 17 016 41 339 43 159 303,42 341,15 4,40 
+TCHAD 276 113 353 413 159 2 809 1 680 -61,53 -42,49 -40,20 
+CAMEROUN 1 452 2 604 1 471 1 229 778 15 095 12 803 -36,72 -46,41 -15,19 
+CENTRE AFRIQUE - 131 7 76 0 3 084 224 -99,64 -92,74 
+GUINEE EQUATORIALE 359 0 168 77 45 1 741 833 -41,05 -87,40 -52,16 
+SAINT THOMAS ILE DU PRINCE - - - - - 50 56 11,62 
+[[page 44]] 44 
+ 
+ 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+ 2 023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+GABON 540 131 149 959 476 7 621 3 744 -50,31 -11,79 -50,87 
+CONGO 854 1 318 396 1 186 1 314 7 995 7 721 10,78 53,92 -3,42 
+CONGO DEMOCRATIQUE 304 83 292 271 35 2 631 1 816 -87,08 -88,46 -30,98 
+RWANDA 71 9 - - - 121 9 -100,00 -92,40 
+BURUNDI 1 1 2 6 1 192 66 -86,41 -35,78 -65,82 
+LES PAYS DE L'AFRIQUE DU NORD 4 535 2 064 1 270 4 855 2 055 14 420 26 589 -57,68 -54,70 84,39 
+MAROC 3 419 1 633 955 4 162 1 759 12 189 15 166 -57,75 -48,55 24,42 
+ALGERIE 89 159 - 1 147 476 541 19 538,84 64,85 13,63 
+TUNISIE 738 222 274 43 142 1 002 1 024 231,59 -80,80 2,27 
+EGYPTE 128 14 40 649 7 396 9 598 -98,93 -94,57 2 322,30 
+SOUDAN 161 37 - - - 357 259 -100,00 -27,46 
+LES PAYS DE L'AFRIQUE DE L'OUEST 97 514 106 790 97 184 214 364 102 739 939 900 925 818 -52,07 5,36 -1,50 
+MAURITANIE 2 974 4 781 4 234 4 574 3 836 30 924 33 625 -16,14 28,95 8,73 
+MALI 58 037 59 039 63 523 163 478 61 806 511 686 557 905 -62,19 6,49 9,03 
+BURKINA FASO 2 893 2 860 2 236 3 377 3 003 24 922 23 589 -11,09 3,82 -5,35 
+NIGER 114 819 376 529 348 8 968 4 879 -34,20 205,90 -45,60 
+ILES DU CAP VERT 447 410 103 299 300 1 431 3 916 0,09 -33,00 173,61 
+GAMBIE 7 989 8 698 5 494 11 222 6 629 80 082 74 173 -40,93 -17,03 -7,38 
+GUINEE BISSAU 3 523 5 316 4 183 6 418 6 297 80 169 37 069 -1,88 78,73 -53,76 
+GUINEE REPUBLIQUE 7 412 10 565 6 409 12 646 10 060 64 506 80 214 -20,45 35,73 24,35 
+SIERRA LEONE 350 207 355 309 181 4 656 2 217 -41,58 -48,41 -52,39 
+LIBERIA 218 23 193 80 42 1 412 1 062 -47,56 -80,70 -24,74 
+COTE D'IVOIRE 8 718 11 164 7 648 7 394 4 975 78 993 72 313 -32,72 -42,93 -8,46 
+GHANA 1 420 374 478 1 188 1 772 8 211 6 880 49,19 24,77 -16,22 
+TOGO 2 057 1 596 859 1 275 1 211 10 665 14 707 -5,03 -41,14 37,89 
+BENIN 489 794 863 1 297 1 706 13 803 9 725 31,52 248,94 -29,54 
+NIGERIA 871 145 231 276 575 19 473 3 544 108,21 -34,04 -81,80 
+LES PAYS DE L'AFRIQUE ORIENTALE ET DU SUD 393 345 302 303 462 4 680 3 100 52,35 17,36 -33,77 
+ANGOLA 60 30 - 2 117 1 405 424 5 092,83 92,71 -69,79 
+ETHIOPIE - - - - 6 107 6 -94,56 
+DJIBOUTI - - 0 - 0 3 1 -78,95 
+KENYA 0 0 61 74 2 2 138 -97,10 508,63 9 010,77 
+OUGANDA - 42 113 212 142 732 761 -33,17 4,06 
+TANZANIE 89 - - 0 89 486 381 44 459,35 0,37 -21,59 
+SEYCHELLES - - - - - - - 
+MOZAMBIQUE 10 0 - - 90 571 174 804,24 -69,50 
+MADAGASCAR 0 3 5 7 - 136 198 -100,00 -100,00 45,58 
+ILES MAURICE 0 158 - - - 0 170 -100,00 170 151,46 
+COMORES ILE - 6 0 - 1 7 23 242,12 
+ZAMBIE 197 0 3 1 3 730 327 292,92 -98,52 -55,16 
+ZIMBABWE - - 4 - - - 4 
+MALAWI - - - - - - - 
+AFRIQUE DU SUD 37 51 107 0 0 97 261 -45,92 -99,91 169,60 
+BOTSWANA - - - - - 74 - -100,00 
+NAMIBIE - 54 1 6 11 327 119 87,77 -63,63 
+SWAZILAND - - - - - 5 - -100,00 
+LES PAYS DE L'AMERIQUE CENTRALE ET DU SUD 1 264 553 760 365 4 163 17 895 12 107 1 039,82 229,49 -32,34 
+MEXIQUE 140 39 - - 3 497 12 539 8 878 2 406,07 -29,20 
+COSTA RICA - - - - - - - 
+PANAMA 416 3 - 1 - 1 026 4 -100,00 -100,00 -99,58 
+HAITI 485 476 562 241 500 2 049 2 036 107,35 3,17 -0,63 
+SAINT DOMINGUE - - - - - - - 
+[[page 45]] 45 
+ 
+ 
+ août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+ 2 023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+ILES VIERGES DES USA - - - - - 556 - -100,00 
+GUADELOUPE - - 1 - 1 - 1 
+MARTINIQUE 3 - - - 1 4 3 -79,05 -30,68 
+ANTIGUA-BARBUDA - - 10 46 - 100 56 -100,00 -43,43 
+COLOMBIE 8 1 6 7 18 200 39 156,66 119,29 -80,27 
+VENEZUELA - - 32 0 - 127 85 -100,00 -32,90 
+EQUATEUR 5 - - - 21 13 34 311,74 150,63 
+BRESIL 139 2 67 47 118 816 563 148,18 -15,20 -31,00 
+CHILI 68 - - 22 - 343 198 -100,00 -100,00 -42,29 
+LES PAYS DE L'AMERIQUE DU NORD 4 704 9 107 4 492 6 154 13 861 58 890 100 082 125,22 194,69 69,95 
+ETATS UNIS D'AMERIQUE 4 543 9 028 4 419 6 094 13 747 57 024 98 403 125,60 202,63 72,56 
+CANADA 161 80 72 61 114 1 866 1 678 87,33 -29,32 -10,07 
+LES PAYS DE L'ASIE OCCIDENTALE 5 557 6 077 4 409 5 232 13 861 39 661 48 235 164,93 149,43 21,62 
+LIBAN 19 37 14 20 192 783 320 858,04 911,08 -59,14 
+IRAK 6 - 8 - 4 148 27 -37,79 -81,92 
+IRAN - 21 19 81 45 - 176 -44,35 
+ISRAEL 38 49 62 116 57 1 147 580 -50,71 51,01 -49,44 
+JORDANIE - 11 9 1 17 6 49 1 094,26 669,42 
+ARABIE SEOUDITE 32 20 4 25 105 268 272 312,80 228,21 1,74 
+KOWEIT - 2 2 - 5 7 183 2 460,43 
+BAHREIN - - - - - - - 
+QATAR 0 5 8 4 3 2 23 -22,81 1 881,10 1 121,66 
+EMIRATS ARABES UNIS 5 462 5 927 4 282 4 984 4 328 37 103 37 273 -13,15 -20,76 0,46 
+OMAN 0 5 - - - 198 227 -100,00 14,81 
+LES AUTRES PAYS DE L'ASIE 41 430 41 164 64 049 37 288 46 228 427 102 389 812 23,97 11,58 -8,73 
+AFGANISTAN - - - - - - - 
+PAKISTAN - 698 - - - - 824 
+INDE 25 844 27 618 37 367 27 017 36 579 237 397 243 143 35,40 41,54 2,42 
+BENGLADESH 435 - - 524 652 5 122 3 789 24,52 49,99 -26,03 
+THAILANDE 42 11 10 26 70 223 343 168,51 65,34 53,73 
+LAOS - - 16 38 - 0 54 -100,00 22 440,66 
+VIETNAM 9 058 964 7 330 2 922 1 361 36 652 15 200 -53,43 -84,98 -58,53 
+INDONESIE 38 - 10 50 55 142 219 9,00 43,57 54,36 
+MALAISIE 90 168 75 182 196 1 392 1 107 7,56 116,27 -20,46 
+BRUNEI 94 95 - 47 79 403 817 67,08 -16,44 103,04 
+SINGAPOUR 224 1 438 2 810 1 216 235 1 544 5 960 -80,67 4,94 285,92 
+REPUBLIQUE POPULAIRE DE CHINE 3 377 5 577 13 249 2 946 5 275 104 758 95 253 79,06 56,22 -9,07 
+COREE DU NORD - 0 - - - 16 0 -99,43 
+COREE DU SUD 1 387 2 906 2 423 1 258 496 29 187 11 534 -60,57 -64,24 -60,48 
+JAPON 663 1 398 381 682 961 8 307 6 714 40,93 44,92 -19,17 
+TAIWAN 82 110 132 146 237 1 239 1 390 62,51 190,11 12,17 
+HONG-KONG 96 163 247 235 33 590 1 267 -85,82 -65,08 114,66 
+LES PAYS DU CONTINENT AUSTRALIEN 11 555 603 207 1 078 9 035 85 917 12 698 737,86 -21,81 -85,22 
+AUSTRALIE 11 555 220 205 815 210 81 115 2 539 -74,23 -98,18 -96,87 
+NOUVELLE GUINEE ET PAPOUASIE - - - - - - - 
+NAURU - - - - - 3 639 - -100,00 
+SAMOA OCCIDENTAL - - 2 - - 607 49 -92,00 
+DIVERS (PBE,PBF,OM,nda..) 15 881 18 539 18 929 20 170 9 035 120 339 150 372 -55,21 -43,11 24,96 
+PROVISIONS DE BORD E 15 550 13 814 18 530 19 944 8 640 117 124 140 526 -56,68 -44,44 19,98 
+DIVERS NON DETERMINES AILLEURS 330 4 726 399 226 395 3 215 9 846 74,71 19,55 206,21 
+TOTAL 246 507 269 775 259 089 372 485 228 190 2 287 280 2 273 576 -38,74 -7,43 -0,60 
+ 
+[[page 46]] 46 
+ 
+TABLEAU 28 : Statistiques mensuelles des exportations par pays : Part de la valeur FAB (%) 
+ août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 2023 2024 
+LES PAYS MEMBRES DE LA COMMUNAUTE EUROPEENE 10,25 11,08 7,77 7,91 10,89 11,51 10,90 
+FRANCE 1,36 2,70 1,95 0,98 0,91 1,60 1,60 
+BELGIQUE 1,32 0,24 0,24 0,22 0,28 0,30 0,30 
+PAYS BAS 1,43 0,72 0,80 0,36 1,11 1,63 1,63 
+ALLEMAGNE 0,07 0,01 0,03 1,10 2,03 0,42 0,42 
+ITALIE 1,18 1,36 0,86 0,77 1,17 1,34 1,34 
+ROYAUME UNI 0,72 1,95 0,92 1,43 1,43 1,81 1,81 
+IRLANDE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+DANEMARK 0,07 0,02 0,04 0,02 0,00 0,03 0,03 
+GRECE 0,32 0,34 0,31 0,33 0,34 0,28 0,28 
+LUXEMBOURG 0,00 0,00 0,00 0,00 0,02 0,00 0,00 
+SUEDE 0,03 0,00 0,00 0,00 0,00 0,00 0,00 
+FINLANDE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+AUTRICHE 0,00 0,00 0,00 0,02 0,18 0,02 0,02 
+PORTUGAL 0,14 0,33 0,13 0,31 0,18 0,26 0,26 
+ESPAGNE 3,53 3,18 2,48 2,16 3,10 3,10 3,10 
+MALTE 0,00 0,01 0,00 0,13 0,00 0,04 0,04 
+POLOGNE 0,00 0,00 0,00 0,01 0,00 0,00 0,00 
+REPUBLIQUE DE SLOVAQUIE 0,00 0,00 0,00 0,02 0,00 0,00 0,00 
+REPUBLIQUE TCHEQUE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+REPUBLIQUE DE LETTONIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+HONGRIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+REPUBLIQUE DE LITUANIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+ROUMANIE 0,00 0,00 0,00 0,02 0,01 0,00 0,00 
+REPUBLIQUE D'ESTONIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+BULGARIE 0,02 0,19 0,00 0,04 0,06 0,05 0,05 
+CROATIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+SLOVENIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+CHYPRE 0,06 0,01 0,01 0,01 0,06 0,02 0,02 
+LES AUTRES PAYS DE L'EUROPE 14,01 18,62 17,19 13,15 7,46 15,41 15,41 
+ISLANDE 0,04 0,06 0,05 0,07 0,06 0,05 0,05 
+NORVEGE 2,63 1,84 2,08 0,03 2,34 1,51 1,51 
+SUISSE 10,69 16,28 14,77 12,82 4,84 13,33 13,33 
+ANDORRE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+MONTENEGRO 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+TURQUIE 0,44 0,45 0,22 0,18 0,19 0,26 0,26 
+RUSSIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+REPUBLIQUE D'UKRAINE 0,18 0,00 0,00 0,00 0,00 0,03 0,03 
+REPUBLIQUE DE BIELORUSSIE 0,00 0,00 0,04 0,00 0,00 0,00 0,00 
+REPUBLIQUE D'AZERBADJAN 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+ALBANIE 0,03 0,00 0,01 0,04 0,03 0,02 0,02 
+REPUBLIQUE DE KAZAKSTAN 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+ARMENIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+REPUBLIQUE DE GEORGIE 0,00 0,00 0,00 0,01 0,00 0,01 0,01 
+BOSNIE-HERZEGOVINE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+LES PAYS DE L'AFRIQUE CENTRALE 1,56 1,63 1,10 1,13 7,46 1,90 1,90 
+TCHAD 0,11 0,04 0,14 0,11 0,07 0,07 0,07 
+CAMEROUN 0,59 0,97 0,57 0,33 0,34 0,56 0,56 
+CENTRE AFRIQUE 0,00 0,05 0,00 0,02 0,00 0,01 0,01 
+GUINEE EQUATORIALE 0,15 0,00 0,06 0,02 0,02 0,04 0,04 
+SAINT THOMAS ILE DU PRINCE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+GABON 0,22 0,05 0,06 0,26 0,21 0,16 0,16 
+[[page 47]] 47 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 2023 2024 
+CONGO 0,35 0,49 0,15 0,32 0,58 0,34 0,34 
+CONGO DEMOCRATIQUE 0,12 0,03 0,11 0,07 0,02 0,08 0,08 
+RWANDA 0,03 0,00 0,00 0,00 0,00 0,00 0,00 
+BURUNDI 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+LES PAYS DE L'AFRIQUE DU NORD 1,84 0,77 0,49 1,30 0,90 1,17 1,17 
+MAROC 1,39 0,61 0,37 1,12 0,77 0,67 0,67 
+ALGERIE 0,04 0,06 0,00 0,00 0,06 0,02 0,02 
+TUNISIE 0,30 0,08 0,11 0,01 0,06 0,05 0,05 
+EGYPTE 0,05 0,01 0,02 0,17 0,00 0,42 0,42 
+SOUDAN 0,07 0,01 0,00 0,00 0,00 0,01 0,01 
+LES PAYS DE L'AFRIQUE DE L'OUEST 39,56 39,59 37,51 57,55 45,02 40,72 40,72 
+MAURITANIE 1,21 1,77 1,63 1,23 1,68 1,48 1,48 
+MALI 23,54 21,88 24,52 43,89 27,09 24,54 24,54 
+BURKINA FASO 1,17 1,06 0,86 0,91 1,32 1,04 1,04 
+NIGER 0,05 0,30 0,15 0,14 0,15 0,21 0,21 
+ILES DU CAP VERT 0,18 0,15 0,04 0,08 0,13 0,17 0,17 
+GAMBIE 3,24 3,22 2,12 3,01 2,90 3,26 3,26 
+GUINEE BISSAU 1,43 1,97 1,61 1,72 2,76 1,63 1,63 
+GUINEE REPUBLIQUE 3,01 3,92 2,47 3,40 4,41 3,53 3,53 
+SIERRA LEONE 0,14 0,08 0,14 0,08 0,08 0,10 0,10 
+LIBERIA 0,09 0,01 0,07 0,02 0,02 0,05 0,05 
+COTE D'IVOIRE 3,54 4,14 2,95 1,99 2,18 3,18 3,18 
+GHANA 0,58 0,14 0,18 0,32 0,78 0,30 0,30 
+TOGO 0,83 0,59 0,33 0,34 0,53 0,65 0,65 
+BENIN 0,20 0,29 0,33 0,35 0,75 0,43 0,43 
+NIGERIA 0,35 0,05 0,09 0,07 0,25 0,16 0,16 
+LES PAYS DE L'AFRIQUE ORIENTALE ET DU SUD 0,16 0,13 0,12 0,08 0,20 0,14 0,14 
+ANGOLA 0,02 0,01 0,00 0,00 0,05 0,02 0,02 
+ETHIOPIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+DJIBOUTI 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+KENYA 0,00 0,00 0,02 0,02 0,00 0,01 0,01 
+OUGANDA 0,00 0,02 0,04 0,06 0,06 0,03 0,03 
+TANZANIE 0,04 0,00 0,00 0,00 0,04 0,02 0,02 
+SEYCHELLES 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+MOZAMBIQUE 0,00 0,00 0,00 0,00 0,04 0,01 0,01 
+MADAGASCAR 0,00 0,00 0,00 0,00 0,00 0,01 0,01 
+ILES MAURICE 0,00 0,06 0,00 0,00 0,00 0,01 0,01 
+COMORES ILE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+ZAMBIE 0,08 0,00 0,00 0,00 0,00 0,01 0,01 
+ZIMBABWE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+MALAWI 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+AFRIQUE DU SUD 0,01 0,02 0,04 0,00 0,00 0,01 0,01 
+BOTSWANA 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+NAMIBIE 0,00 0,02 0,00 0,00 0,00 0,01 0,01 
+SWAZILAND 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+LES PAYS DE L'AMERIQUE CENTRALE ET DU SUD 0,51 0,20 0,29 0,10 1,82 0,53 0,53 
+MEXIQUE 0,06 0,01 0,00 0,00 1,53 0,39 0,39 
+COSTA RICA 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+PANAMA 0,17 0,00 0,00 0,00 0,00 0,00 0,00 
+CUBA 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+HAITI 0,20 0,18 0,22 0,06 0,22 0,09 0,09 
+SAINT DOMINGUE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+ILES VIERGES DES USA 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+[[page 48]] 48 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 2023 2024 
+GUADELOUPE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+ANTIGUA-BARBUDA 0,00 0,00 0,00 0,01 0,00 0,00 0,00 
+COLOMBIE 0,00 0,00 0,00 0,00 0,01 0,00 0,00 
+VENEZUELA 0,00 0,00 0,01 0,00 0,00 0,00 0,00 
+GUYANA 0,00 0,01 0,03 0,00 0,00 0,00 0,00 
+EQUATEUR 0,00 0,00 0,00 0,00 0,01 0,00 0,00 
+BRESIL 0,06 0,00 0,03 0,01 0,05 0,02 0,02 
+CHILI 0,03 0,00 0,00 0,01 0,00 0,01 0,01 
+LES PAYS DE L'AMERIQUE DU NORD 1,91 3,38 1,73 1,65 6,07 4,40 4,40 
+ETATS UNIS D'AMERIQUE 1,84 3,35 1,71 1,64 6,02 4,33 4,33 
+CANADA 0,07 0,03 0,03 0,02 0,05 0,07 0,07 
+LES PAYS DE L'ASIE OCCIDENTALE 2,25 2,25 1,70 1,40 6,07 2,12 2,12 
+LIBAN 0,01 0,01 0,01 0,01 0,08 0,01 0,01 
+IRAK 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+IRAN 0,00 0,01 0,01 0,02 0,02 0,01 0,01 
+ISRAEL 0,02 0,02 0,02 0,03 0,03 0,03 0,03 
+JORDANIE 0,00 0,00 0,00 0,00 0,01 0,00 0,00 
+ARABIE SEOUDITE 0,01 0,01 0,00 0,01 0,05 0,01 0,01 
+KOWEIT 0,00 0,00 0,00 0,00 0,00 0,01 0,01 
+BAHREIN 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+QATAR 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+EMIRATS ARABES UNIS 2,22 2,20 1,65 1,34 1,90 1,64 1,64 
+OMAN 0,00 0,00 0,00 0,00 0,00 0,01 0,01 
+LES AUTRES PAYS DE L'ASIE 16,81 15,26 24,72 10,01 20,26 17,15 17,15 
+AFGANISTAN 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+PAKISTAN 0,00 0,26 0,00 0,00 0,00 0,04 0,04 
+INDE 10,48 10,24 14,42 7,25 16,03 10,69 10,69 
+BENGLADESH 0,18 0,00 0,00 0,14 0,29 0,17 0,17 
+THAILANDE 0,02 0,00 0,00 0,01 0,03 0,02 0,02 
+LAOS 0,00 0,00 0,01 0,01 0,00 0,00 0,00 
+VIETNAM 3,67 0,36 2,83 0,78 0,60 0,67 0,67 
+INDONESIE 0,02 0,00 0,00 0,01 0,02 0,01 0,01 
+MALAISIE 0,04 0,06 0,03 0,05 0,09 0,05 0,05 
+BRUNEI 0,04 0,04 0,00 0,01 0,03 0,04 0,04 
+SINGAPOUR 0,09 0,53 1,08 0,33 0,10 0,26 0,26 
+PHILIPPINE 0,00 0,00 0,00 0,00 0,00 0,09 0,09 
+REPUBLIQUE POPULAIRE DE CHINE 1,37 2,07 5,11 0,79 2,31 4,19 4,19 
+COREE DU NORD 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+COREE DU SUD 0,56 1,08 0,94 0,34 0,22 0,51 0,51 
+JAPON 0,27 0,52 0,15 0,18 0,42 0,30 0,30 
+TAIWAN 0,03 0,04 0,05 0,04 0,10 0,06 0,06 
+HONG-KONG 0,04 0,06 0,10 0,06 0,01 0,06 0,06 
+MACAO 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+LES PAYS DU CONTINENT AUSTRALIEN 4,69 0,22 0,08 0,29 3,96 0,56 0,56 
+AUSTRALIE 4,69 0,08 0,08 0,22 0,09 0,11 0,11 
+NOUVELLE GUINEE ET PAPOUASIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+NAURU 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+NOUVELLE ZELANDE 0,00 0,14 0,00 0,07 0,00 0,06 0,06 
+SAMOA OCCIDENTAL 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+DIVERS (PBE,PBF,OM,nda..) 6,44 6,87 7,31 5,42 3,96 6,61 6,61 
+PROVISIONS DE BORD E 6,31 5,12 7,15 5,35 3,79 6,18 6,18 
+DIVERS NON DETERMINES AILLEURS 0,13 1,75 0,15 0,06 0,17 0,43 0,43 
+TOTAL 100,00 100,00 100,00 100,00 100,00 100,00 100,00 
+[[page 49]] 49 
+ 
+TABLEAU 29 : Statistiques mensuelles des importations par pays : Valeur CAF (millions de FCFA) 
+ 
+août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+ 2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+LES PAYS MEMBRES DE LA COMMUNAUTE EUROPEENE 204 644 159 765 129 277 209 700 180 258 1 576 724 1 374 035 -14,04 -11,92 -12,86 
+FRANCE 105 673 60 087 38 442 51 211 63 986 600 962 440 223 24,95 -39,45 -26,75 
+BELGIQUE 23 931 31 362 27 310 67 770 34 010 249 333 291 130 -49,82 42,12 16,76 
+PAYS BAS 14 738 9 378 11 374 17 979 12 840 140 912 102 944 -28,59 -12,88 -26,94 
+ALLEMAGNE 10 253 14 962 10 412 12 550 7 168 105 717 85 596 -42,88 -30,09 -19,03 
+ITALIE 8 432 7 896 10 143 6 578 11 739 69 552 87 127 78,48 39,23 25,27 
+ROYAUME UNI 8 382 3 729 3 519 3 148 4 140 44 339 40 470 31,52 -50,61 -8,73 
+IRLANDE 1 047 1 243 1 673 2 399 2 256 7 199 14 351 -5,98 115,41 99,34 
+DANEMARK 1 777 656 322 3 566 608 46 166 10 665 -82,96 -65,80 -76,90 
+GRECE 197 5 843 166 594 118 4 740 18 223 -80,19 -40,12 284,48 
+LUXEMBOURG 288 432 199 16 188 960 1 469 0,00 0,00 0,00 
+SUEDE 1 327 757 886 2 995 1 444 17 278 12 511 -51,79 8,81 -27,59 
+FINLANDE 807 252 812 1 573 907 20 454 7 260 -42,35 12,42 -64,51 
+AUTRICHE 235 380 147 381 229 2 857 2 901 -39,98 -2,77 1,54 
+PORTUGAL 2 403 1 355 3 432 3 401 1 635 13 939 21 550 -51,94 -31,96 54,60 
+ESPAGNE 11 479 12 419 10 784 16 384 11 825 127 457 107 157 -27,82 3,02 -15,93 
+MALTE 15 9 262 5 256 1 503 1 722 5458,44 1633,59 14,59 
+POLOGNE 11 378 7 457 5 712 7 490 6 162 53 454 58 048 -17,72 -45,84 8,60 
+REPUBLIQUE DE SLOVAQUIE 539 449 145 494 305 2 221 3 080 -38,17 -43,38 38,63 
+REPUBLIQUE TCHEQUE 424 311 239 307 1 767 7 970 9 403 476,32 316,53 17,98 
+REPUBLIQUE DE LETTONIE 1 - 4 10 8 4 735 28 -19,36 673,89 -99,40 
+HONGRIE 210 97 42 151 110 2 235 820 -27,34 -47,73 -63,31 
+REPUBLIQUE DE LITUANIE 26 49 190 17 7 444 21 701 13 332 44562,31 28551,39 -38,56 
+ROUMANIE 449 217 436 157 40 2 682 2 981 -74,29 -91,01 11,17 
+REPUBLIQUE D'ESTONIE 10 - 72 50 1 53 127 -98,99 -94,80 137,56 
+BULGARIE 399 217 2 442 10 207 9 341 26 761 37 826 -8,48 2242,73 41,35 
+CROATIE 80 97 36 199 1 711 758 2 342 760,44 2029,20 208,88 
+SLOVENIE 145 109 78 70 14 736 699 -79,56 -90,13 -5,06 
+CHYPRE - - - - 6 51 50 -2,37 
+LES AUTRES PAYS DE L'EUROPE 97 195 113 247 86 043 93 124 65 331 566 363 646 879 -29,84 -32,78 14,22 
+ISLANDE 322 223 63 3 554 124 7 661 4 690 -96,51 -61,54 -38,79 
+NORVEGE 253 250 4 254 176 44 404 16 761 -30,72 -30,56 -62,25 
+SUISSE 2 395 5 680 1 384 4 375 4 391 21 745 32 168 0,36 83,31 47,93 
+ANDORRE - 3 - - - - 3 
+GIBRALTAR 3 - 6 2 - 3 15 -100,00 -100,00 459,90 
+CITE DU VATICAN - 5 - - - 43 5 -87,66 
+EX-YOUGOSLAVIE - - - - 35 47 79 68,64 
+MONTENEGRO 2 - - 63 7 17 116 -88,64 221,96 597,12 
+TURQUIE 8 026 44 327 14 701 17 271 13 207 113 127 168 519 -23,53 64,55 48,96 
+RUSSIE 76 038 60 474 53 661 65 074 46 246 348 626 385 840 -28,93 -39,18 10,67 
+REPUBLIQUE D'UKRAINE 2 052 1 540 316 540 431 9 281 7 625 -20,27 -79,01 -17,84 
+REPUBLIQUE DE BIELORUSSIE 23 - 35 7 38 92 104 465,50 64,60 12,87 
+REPUBLIQUE D'AZERBADJAN 11 155 1 444 73 300 1 251 -83,56 552,17 317,45 
+ALBANIE 1 652 522 648 1 251 472 7 026 7 401 -62,24 -71,41 5,34 
+REPUBLIQUE DE KAZAKSTAN 6 286 - 15 101 80 - 13 371 19 457 -100,00 -100,00 45,51 
+TRIESTE 14 - - - - 33 23 -100,00 -30,83 
+ARMENIE - - - 52 22 22 129 -58,34 486,41 
+HELGOLAND 30 17 108 3 1 118 193 -47,93 -95,66 63,34 
+REPUBLIQUE DE GEORGIE 86 51 16 155 109 441 779 -29,34 26,54 76,65 
+[[page 50]] 50 
+ 
+ 
+août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+ 2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+BOSNIE-HERZEGOVINE 0 1 - 0 - 7 17 -100,00 -100,00 135,49 
+LES PAYS DE L'AFRIQUE CENTRALE 1 468 1 952 3 282 1 127 1 266 13 867 13 715 12,33 -13,76 -1,10 
+TCHAD - - 3 - - - 3 
+CAMEROUN 1 252 1 609 1 234 833 1 130 9 921 8 961 35,70 -9,74 -9,68 
+CENTRE AFRIQUE - - - - 0 6 0 -94,90 
+GUINEE EQUATORIALE 3 - 1 354 - - 26 1 354 -100,00 5125,70 
+SAINT THOMAS ILE DU PRINCE - - - - - - - 
+GABON 146 266 690 171 20 3 249 2 931 -88,12 -86,05 -9,78 
+CONGO 67 67 - - - 611 142 -100,00 -76,76 
+CONGO DEMOCRATIQUE - 11 - 115 115 37 297 0,15 698,84 
+RWANDA - - - - - 4 - -100,00 
+BURUNDI - - - 8 - 13 25 -100,00 91,02 
+LES PAYS DE L'AFRIQUE DU NORD 24 844 18 904 17 094 29 488 18 156 188 422 167 089 -38,43 -26,92 -11,32 
+MAROC 13 311 9 351 13 133 19 854 8 864 74 103 96 573 -55,36 -33,41 30,32 
+ALGERIE 4 227 1 382 32 132 172 31 903 6 679 30,68 -95,92 -79,07 
+TUNISIE 1 204 1 305 1 110 1 778 2 199 29 964 14 983 23,66 82,64 -50,00 
+EGYPTE 6 095 6 865 2 812 7 722 6 921 52 279 48 841 -10,37 13,56 -6,58 
+SOUDAN 7 1 7 2 - 154 14 -100,00 -100,00 -91,09 
+LES PAYS DE L'AFRIQUE DE L'OUEST 59 509 81 047 72 116 10 311 19 618 453 255 339 140 90,25 -67,03 -25,18 
+MAURITANIE 169 1 584 884 970 1 395 12 526 12 160 43,87 725,91 -2,92 
+MALI 267 267 471 15 27 1 927 3 733 80,25 -89,96 93,78 
+BURKINA FASO 208 122 4 177 - 309 392 -100,00 -100,00 26,65 
+NIGER 7 22 75 - 4 310 342 -35,74 10,56 
+ILES DU CAP VERT 1 10 - - 3 3 20 308,96 586,89 
+GAMBIE 200 175 144 77 44 3 848 846 -42,14 -77,78 -78,02 
+GUINEE BISSAU - - - - 10 25 33 34,28 
+GUINEE REPUBLIQUE 613 497 12 83 44 4 902 1 070 -47,14 -92,83 -78,16 
+SIERRA LEONE 541 186 300 198 178 1 420 2 207 -10,00 -67,11 55,45 
+LIBERIA 3 - - - - 160 - -100,00 -100,00 
+COTE D'IVOIRE 3 773 10 042 4 238 4 718 5 013 34 543 45 076 6,26 32,88 30,49 
+GHANA 288 7 260 903 2 079 2 431 15 803 21 339 16,89 743,54 35,04 
+TOGO 314 597 235 1 190 931 6 937 5 475 -21,82 195,92 -21,07 
+BENIN 134 178 6 4 207 1 137 953 5753,90 54,16 -16,16 
+NIGERIA 52 992 60 107 64 844 801 9 331 369 405 245 492 1065,29 -82,39 -33,54 
+LES PAYS DE L'AFRIQUE ORIENTALE ET DU SUD 14 893 9 630 30 823 9 384 19 499 101 961 103 774 107,78 30,93 1,78 
+ILE STE HELENE 821 0 - - - 1 826 0 -100,00 -99,98 
+ANGOLA - 4 - 14 - 879 18 -100,00 -97,93 
+ETHIOPIE - - 3 - - 9 6 -27,90 
+DJIBOUTI - - - 6 - 8 6 -100,00 -17,56 
+REPUBLIQUE DE SOMALIE 143 82 68 74 82 1 051 778 10,52 -43,04 -25,99 
+KENYA 15 13 24 70 32 232 258 -53,76 117,89 11,08 
+OUGANDA - 8 16 117 - 61 197 -100,00 221,47 
+TANZANIE 3 104 59 60 55 109 361 -8,24 1501,70 230,83 
+SEYCHELLES - - 6 3 - 479 9 -100,00 -98,15 
+MOZAMBIQUE 2 294 3 806 50 67 3 442 17 548 11 283 5008,04 50,05 -35,70 
+MADAGASCAR - - - 4 3 21 18 -25,00 -15,76 
+REUNION - 7 - - - 3 13 342,92 
+ILES MAURICE 1 223 663 2 370 1 775 615 1 998 10 128 -65,37 -49,76 407,01 
+ZAMBIE - 28 - - - 8 96 1119,82 
+ZIMBABWE - - - - - 0 10 82250,33 
+MALAWI - 64 - 7 - 251 121 -100,00 -51,85 
+AFRIQUE DU SUD 10 375 4 592 21 626 7 155 15 105 75 339 72 977 111,12 45,60 -3,13 
+[[page 51]] 51 
+ 
+ 
+août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+ 2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+NAMIBIE - - - - - 0 41 11233,77 
+SWAZILAND 19 259 6 602 33 165 2 139 7 453 408,36 785,87 248,39 
+LES PAYS DE L'AMERIQUE CENTRALE ET DU SUD 36 486 32 323 21 165 19 266 149 883 177 871 325 755 677,98 310,80 83,14 
+MEXIQUE 312 88 819 345 168 2 339 3 131 -51,20 -46,01 33,82 
+GUATEMALA 0 - - - - 3 5 -100,00 91,25 
+HONDURAS BRITANIQUE 489 344 29 147 465 1 239 2 459 217,44 -4,96 98,42 
+HONDURAS 2 6 - 27 0 13 66 -99,91 -98,91 419,52 
+NICARAGUA - 4 - - 121 625 2 209 122 591 5450,78 
+COSTA RICA 94 301 46 24 336 743 1 140 1299,71 259,24 53,42 
+PANAMA 20 11 - - 109 131 173 441,15 31,76 
+CUBA - 11 - - - 6 11 80,02 
+HAITI - - - - - 9 - -100,00 
+ILES BRAHAMAS 422 - - 18 - 422 18 -100,00 -100,00 -95,62 
+ILES CALQUES 10 - - - 21 68 21 113,35 -69,73 
+SAINT DOMINGUE 2 11 1 54 12 27 264 -77,28 393,71 862,14 
+ILES VIERGES DES USA 14 84 - - 0 388 105 -97,88 -73,08 
+ANTIGUA-BARBUDA 22 51 543 41 3 3 251 784 -93,14 -87,48 -75,89 
+TRINIDAD ET TOBAGO - - - - - 1 341 - -100,00 
+COLOMBIE 2 393 654 5 864 342 - 6 951 8 126 -100,00 -100,00 16,91 
+VENEZUELA - 3 036 0 - 28 60 3 071 5039,63 
+SURINAM 81 8 - - - 350 19 -100,00 -94,45 
+EQUATEUR - 0 - - - 15 116 661,95 
+PEROU 24 - - - 2 51 17 -93,52 -67,34 
+BRESIL 16 263 13 368 2 000 6 504 14 642 75 781 90 790 125,11 -9,96 19,80 
+CHILI 271 86 233 123 113 738 638 -8,62 -58,33 -13,48 
+BOLIVIE - - - - - 2 5 130,77 
+PARAGUAY - 28 - 447 0 325 569 -99,92 74,95 
+URUGUAY 67 - - 735 263 2 412 3 234 -64,29 293,23 34,09 
+ARGENTINE 15 936 14 128 11 580 10 408 11 982 77 765 88 084 15,13 -24,81 13,27 
+ILES FALKLAND (ILES MALVINAS) 65 98 50 50 114 1 231 313 127,59 75,66 -74,58 
+LES PAYS DE L'AMERIQUE DU NORD 19 590 22 883 16 542 15 766 11 893 144 793 141 174 -24,56 -39,29 -2,50 
+ETATS UNIS D'AMERIQUE 15 153 20 335 14 416 13 398 9 610 126 252 123 139 -28,27 -36,58 -2,47 
+CANADA 4 437 2 547 2 126 2 368 2 283 18 532 18 035 -3,58 -48,55 -2,68 
+GROENLAND - - - - - 9 - -100,00 
+LES PAYS DE L'ASIE OCCIDENTALE 32 277 36 595 41 791 60 540 33 349 253 667 386 095 -44,91 3,32 52,21 
+LIBAN 223 181 410 1 172 430 7 863 4 022 -63,30 93,06 -48,85 
+SYRIE 8 27 9 5 2 98 79 -59,23 -73,85 -19,54 
+IRAK - - - 1 057 - 49 1 154 -100,00 2255,73 
+IRAN 1 326 202 1 175 5 437 1 742 6 103 13 493 -67,97 31,31 121,09 
+ISRAEL 126 278 - 221 204 14 252 5 809 -7,88 61,67 -59,24 
+JORDANIE 218 41 12 86 52 5 321 998 -39,88 -76,33 -81,25 
+ARABIE SEOUDITE 3 409 4 738 18 140 1 358 14 670 18 318 47 867 980,21 330,32 161,31 
+KOWEIT 154 6 268 96 82 861 970 -14,71 -46,92 12,67 
+BAHREIN 75 586 832 114 741 418 3 749 550,56 886,08 797,54 
+QATAR 534 1 612 521 772 633 5 749 5 721 -18,03 18,64 -0,49 
+EMIRATS ARABES UNIS 25 814 28 648 20 262 49 083 14 659 191 273 299 734 -70,13 -43,21 56,70 
+OMAN 389 275 161 1 137 134 3 247 2 499 -88,21 -65,57 -23,04 
+YEMEN - - - - - 115 - -100,00 
+LES AUTRES PAYS DE L'ASIE 175 847 126 582 100 611 125 716 133 704 1 122 459 1 073 346 6,35 -23,97 -4,38 
+AFGANISTAN - - - - - - - 
+PAKISTAN 318 8 121 4 026 2 236 2 450 12 454 49 642 9,60 671,20 298,62 
+INDE 55 178 19 787 33 879 32 969 27 203 318 836 203 029 -17,49 -50,70 -36,32 
+[[page 52]] 52 
+ 
+ 
+août-23 mai-24 juin-24 juil-24 août-24 
+Cumul des 8 mois Variation en % 
+ 2023 2024 août.24/ juil.24 août.24/ août.23 cum24/ cum23 
+BENGLADESH 214 6 3 14 41 392 398 184,71 -80,80 1,60 
+SRI-LANKA 60 - 27 79 6 127 488 -92,10 -89,65 285,14 
+THAILANDE 4 997 6 173 4 441 10 971 11 726 51 864 77 150 6,88 134,67 48,76 
+LAOS - - - - - - - 
+VIETNAM 482 269 381 420 139 4 842 2 086 -66,83 -71,04 -56,93 
+CAMBODGE 13 11 7 20 21 46 101 3,94 61,73 118,51 
+INDONESIE 3 692 2 666 1 651 1 642 2 910 62 112 28 008 77,22 -21,16 -54,91 
+MALAISIE 9 991 6 317 2 579 5 101 6 171 55 487 53 186 20,96 -38,24 -4,15 
+BRUNEI 361 0 - 3 - 362 8 -100,00 -100,00 -97,77 
+TIMOR PORTUGAIS 21 88 - - - 85 224 -100,00 165,09 
+SINGAPOUR 1 134 662 356 772 496 11 979 6 377 -35,73 -56,27 -46,77 
+PHILIPPINE 14 29 33 135 92 152 499 -31,84 548,92 229,09 
+MONGOLIE - - - - 10 - 19 
+REPUBLIQUE POPULAIRE DE CHINE 82 590 66 705 45 141 58 572 67 598 481 072 540 794 15,41 -18,15 12,41 
+COREE DU NORD 227 8 40 49 27 6 043 341 -44,32 -87,99 -94,36 
+COREE DU SUD 3 136 3 721 2 940 5 430 3 290 36 736 35 931 -39,41 4,91 -2,19 
+JAPON 8 868 9 930 3 631 5 642 9 711 54 547 58 901 72,11 9,50 7,98 
+TAIWAN 342 639 337 184 519 2 023 2 886 182,81 51,93 42,67 
+HONG-KONG 1 903 1 411 1 084 1 356 1 270 20 490 12 642 -6,34 -33,25 -38,30 
+MACAO 13 39 52 42 16 141 376 -61,89 28,92 167,85 
+LES PAYS DU CONTINENT AUSTRALIEN 3 226 2 068 1 489 1 177 988 17 737 15 473 -16,04 -69,38 -12,77 
+AUSTRALIE 2 594 662 1 406 912 395 15 339 12 400 -56,67 -84,76 -19,16 
+NOUVELLE GUINEE ET PAPOUASIE - 59 9 28 - 27 174 -100,00 545,77 
+NAURU 0 - - - 26 1 26 11173,14 2335,36 
+NOUVELLE ZELANDE 604 253 74 73 567 2 150 1 358 680,82 -6,17 -36,83 
+NOUVELLE CALEDONIE - - - - - 0 - -100,00 
+TONGA - - - - - - - 
+SAMOA OCCIDENTAL 27 1 094 - 161 - 215 1 504 -100,00 -100,00 599,50 
+DIVERS (PBE,PBF,OM,nda..) 9 202 4 711 4 500 5 337 6 063 49 708 35 373 13,60 -34,11 -28,84 
+DIVERS NON DETERMINES AILLEURS 9 197 4 711 4 500 5 337 6 062 49 659 35 323 13,58 -34,09 -28,87 
+ORIGINES MELANGEES (PP) 5 - - - 1 49 50 -73,76 2,05 
+TOTAL 679 181 609 705 524 734 580 936 640 009 4 666 825 4 620 144 10,17 -5,77 -1,00 
+ 
+ 
+[[page 53]] 53 
+ 
+TABLEAU 30 : Statistiques mensuelles des importations par pays : Part de la valeur CAF (%) 
+ août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 2023 2024 
+LES PAYS MEMBRES DE LA COMMUNAUTE EUROPEENE 30,13 26,20 24,64 36,10 28,16 33,79 29,74 
+FRANCE 15,56 9,86 7,33 8,82 10,00 12,88 9,53 
+BELGIQUE 3,52 5,14 5,20 11,67 5,31 5,34 6,30 
+PAYS BAS 2,17 1,54 2,17 3,09 2,01 3,02 2,23 
+ALLEMAGNE 1,51 2,45 1,98 2,16 1,12 2,27 1,85 
+ITALIE 1,24 1,30 1,93 1,13 1,83 1,49 1,89 
+ROYAUME UNI 1,23 0,61 0,67 0,54 0,65 0,95 0,88 
+IRLANDE 0,15 0,20 0,32 0,41 0,35 0,15 0,31 
+DANEMARK 0,26 0,11 0,06 0,61 0,09 0,99 0,23 
+GRECE 0,03 0,96 0,03 0,10 0,02 0,10 0,39 
+LUXEMBOURG 0,04 0,07 0,04 0,00 0,03 0,02 0,03 
+SUEDE 0,20 0,12 0,17 0,52 0,23 0,37 0,27 
+FINLANDE 0,12 0,04 0,15 0,27 0,14 0,44 0,16 
+AUTRICHE 0,03 0,06 0,03 0,07 0,04 0,06 0,06 
+PORTUGAL 0,35 0,22 0,65 0,59 0,26 0,30 0,47 
+ESPAGNE 1,69 2,04 2,06 2,82 1,85 2,73 2,32 
+MALTE 0,00 0,00 0,05 0,00 0,04 0,03 0,04 
+POLOGNE 1,68 1,22 1,09 1,29 0,96 1,15 1,26 
+REPUBLIQUE DE SLOVAQUIE 0,08 0,07 0,03 0,09 0,05 0,05 0,07 
+REPUBLIQUE TCHEQUE 0,06 0,05 0,05 0,05 0,28 0,17 0,20 
+REPUBLIQUE DE LETTONIE 0,00 0,00 0,00 0,00 0,00 0,10 0,00 
+HONGRIE 0,03 0,02 0,01 0,03 0,02 0,05 0,02 
+REPUBLIQUE DE LITUANIE 0,00 0,01 0,04 0,00 1,16 0,46 0,29 
+ROUMANIE 0,07 0,04 0,08 0,03 0,01 0,06 0,06 
+REPUBLIQUE D'ESTONIE 0,00 0,00 0,01 0,01 0,00 0,00 0,00 
+BULGARIE 0,06 0,04 0,47 1,76 1,46 0,57 0,82 
+CROATIE 0,01 0,02 0,01 0,03 0,27 0,02 0,05 
+SLOVENIE 0,02 0,02 0,01 0,01 0,00 0,02 0,02 
+CHYPRE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+LES AUTRES PAYS DE L'EUROPE 14,31 18,57 16,40 16,03 10,21 12,14 14,00 
+ISLANDE 0,05 0,04 0,01 0,61 0,02 0,16 0,10 
+NORVEGE 0,04 0,04 0,00 0,04 0,03 0,95 0,36 
+SUISSE 0,35 0,93 0,26 0,75 0,69 0,47 0,70 
+ANDORRE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+GIBRALTAR 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+CITE DU VATICAN 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+EX-YOUGOSLAVIE 0,00 0,00 0,00 0,00 0,01 0,00 0,00 
+MONTENEGRO 0,00 0,00 0,00 0,01 0,00 0,00 0,00 
+TURQUIE 1,18 7,27 2,80 2,97 2,06 2,42 3,65 
+RUSSIE 11,20 9,92 10,23 11,20 7,23 7,47 8,35 
+REPUBLIQUE D'UKRAINE 0,30 0,25 0,06 0,09 0,07 0,20 0,17 
+REPUBLIQUE DE BIELORUSSIE 0,00 0,00 0,01 0,00 0,01 0,00 0,00 
+REPUBLIQUE D'AZERBADJAN 0,00 0,03 0,00 0,08 0,01 0,01 0,03 
+ALBANIE 0,24 0,09 0,12 0,22 0,07 0,15 0,16 
+REPUBLIQUE DE KAZAKSTAN 0,93 0,00 2,88 0,01 0,00 0,29 0,42 
+TRIESTE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+ARMENIE 0,00 0,00 0,00 0,01 0,00 0,00 0,00 
+HELGOLAND 0,00 0,00 0,02 0,00 0,00 0,00 0,00 
+REPUBLIQUE DE GEORGIE 0,01 0,01 0,00 0,03 0,02 0,01 0,02 
+[[page 54]] 54 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 2023 2024 
+BOSNIE-HERZEGOVINE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+LES PAYS DE L'AFRIQUE CENTRALE 0,22 0,32 0,63 0,19 0,20 0,30 0,30 
+TCHAD 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+CAMEROUN 0,18 0,26 0,24 0,14 0,18 0,21 0,19 
+CENTRE AFRIQUE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+GUINEE EQUATORIALE 0,00 0,00 0,26 0,00 0,00 0,00 0,03 
+SAINT THOMAS ILE DU PRINCE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+GABON 0,02 0,04 0,13 0,03 0,00 0,07 0,06 
+CONGO 0,01 0,01 0,00 0,00 0,00 0,01 0,00 
+CONGO DEMOCRATIQUE 0,00 0,00 0,00 0,02 0,02 0,00 0,01 
+RWANDA 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+BURUNDI 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+LES PAYS DE L'AFRIQUE DU NORD 3,66 3,10 3,26 5,08 2,84 4,04 3,62 
+MAROC 1,96 1,53 2,50 3,42 1,38 1,59 2,09 
+ALGERIE 0,62 0,23 0,01 0,02 0,03 0,68 0,14 
+TUNISIE 0,18 0,21 0,21 0,31 0,34 0,64 0,32 
+LIBYE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+EGYPTE 0,90 1,13 0,54 1,33 1,08 1,12 1,06 
+SOUDAN 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+LES PAYS DE L'AFRIQUE DE L'OUEST 8,76 13,29 13,74 1,77 3,07 9,71 7,34 
+MAURITANIE 0,02 0,26 0,17 0,17 0,22 0,27 0,26 
+MALI 0,04 0,04 0,09 0,00 0,00 0,04 0,08 
+BURKINA FASO 0,03 0,02 0,00 0,03 0,00 0,01 0,01 
+NIGER 0,00 0,00 0,01 0,00 0,00 0,01 0,01 
+ILES DU CAP VERT 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+GAMBIE 0,03 0,03 0,03 0,01 0,01 0,08 0,02 
+GUINEE BISSAU 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+GUINEE REPUBLIQUE 0,09 0,08 0,00 0,01 0,01 0,11 0,02 
+SIERRA LEONE 0,08 0,03 0,06 0,03 0,03 0,03 0,05 
+LIBERIA 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+COTE D'IVOIRE 0,56 1,65 0,81 0,81 0,78 0,74 0,98 
+GHANA 0,04 1,19 0,17 0,36 0,38 0,34 0,46 
+TOGO 0,05 0,10 0,04 0,20 0,15 0,15 0,12 
+BENIN 0,02 0,03 0,00 0,00 0,03 0,02 0,02 
+NIGERIA 7,80 9,86 12,36 0,14 1,46 7,92 5,31 
+LES PAYS DE L'AFRIQUE ORIENTALE ET DU SUD 2,19 1,58 5,87 1,62 3,05 2,18 2,25 
+ILE STE HELENE 0,12 0,00 0,00 0,00 0,00 0,04 0,00 
+ANGOLA 0,00 0,00 0,00 0,00 0,00 0,02 0,00 
+ETHIOPIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+DJIBOUTI 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+REPUBLIQUE DE SOMALIE 0,02 0,01 0,01 0,01 0,01 0,02 0,02 
+KENYA 0,00 0,00 0,00 0,01 0,01 0,00 0,01 
+OUGANDA 0,00 0,00 0,00 0,02 0,00 0,00 0,00 
+TANZANIE 0,00 0,02 0,01 0,01 0,01 0,00 0,01 
+SEYCHELLES 0,00 0,00 0,00 0,00 0,00 0,01 0,00 
+MOZAMBIQUE 0,34 0,62 0,01 0,01 0,54 0,38 0,24 
+MADAGASCAR 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+REUNION 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+ILES MAURICE 0,18 0,11 0,45 0,31 0,10 0,04 0,22 
+ZAMBIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+ZIMBABWE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+[[page 55]] 55 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 2023 2024 
+MALAWI 0,00 0,01 0,00 0,00 0,00 0,01 0,00 
+AFRIQUE DU SUD 1,53 0,75 4,12 1,23 2,36 1,61 1,58 
+BOTSWANA 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+NAMIBIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+SWAZILAND 0,00 0,04 1,26 0,01 0,03 0,05 0,16 
+LES PAYS DE L'AMERIQUE CENTRALE ET DU SUD 5,37 5,30 4,03 3,32 23,42 3,81 7,05 
+MEXIQUE 0,05 0,01 0,16 0,06 0,03 0,05 0,07 
+GUATEMALA 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+HONDURAS BRITANIQUE 0,07 0,06 0,01 0,03 0,07 0,03 0,05 
+HONDURAS 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+NICARAGUA 0,00 0,00 0,00 0,00 19,00 0,05 2,65 
+COSTA RICA 0,01 0,05 0,01 0,00 0,05 0,02 0,02 
+PANAMA 0,00 0,00 0,00 0,00 0,02 0,00 0,00 
+CUBA 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+HAITI 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+ILES BRAHAMAS 0,06 0,00 0,00 0,00 0,00 0,01 0,00 
+ILES CALQUES 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+SAINT DOMINGUE 0,00 0,00 0,00 0,01 0,00 0,00 0,01 
+ILES VIERGES DES USA 0,00 0,01 0,00 0,00 0,00 0,01 0,00 
+ANTIGUA-BARBUDA 0,00 0,01 0,10 0,01 0,00 0,07 0,02 
+TRINIDAD ET TOBAGO 0,00 0,00 0,00 0,00 0,00 0,03 0,00 
+COLOMBIE 0,35 0,11 1,12 0,06 0,00 0,15 0,18 
+VENEZUELA 0,00 0,50 0,00 0,00 0,00 0,00 0,07 
+SURINAM 0,01 0,00 0,00 0,00 0,00 0,01 0,00 
+EQUATEUR 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+PEROU 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+BRESIL 2,39 2,19 0,38 1,12 2,29 1,62 1,97 
+CHILI 0,04 0,01 0,04 0,02 0,02 0,02 0,01 
+BOLIVIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+PARAGUAY 0,00 0,00 0,00 0,08 0,00 0,01 0,01 
+URUGUAY 0,01 0,00 0,00 0,13 0,04 0,05 0,07 
+ARGENTINE 2,35 2,32 2,21 1,79 1,87 1,67 1,91 
+ILES FALKLAND (ILES MALVINAS) 0,01 0,02 0,01 0,01 0,02 0,03 0,01 
+LES PAYS DE L'AMERIQUE DU NORD 2,88 3,75 3,15 2,71 1,86 3,10 3,06 
+ETATS UNIS D'AMERIQUE 2,23 3,34 2,75 2,31 1,50 2,71 2,67 
+CANADA 0,65 0,42 0,41 0,41 0,36 0,40 0,39 
+GROENLAND 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+LES PAYS DE L'ASIE OCCIDENTALE 4,75 6,00 7,96 10,42 5,21 5,44 8,36 
+LIBAN 0,03 0,03 0,08 0,20 0,07 0,17 0,09 
+SYRIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+IRAK 0,00 0,00 0,00 0,18 0,00 0,00 0,02 
+IRAN 0,20 0,03 0,22 0,94 0,27 0,13 0,29 
+ISRAEL 0,02 0,05 0,00 0,04 0,03 0,31 0,13 
+JORDANIE 0,03 0,01 0,00 0,01 0,01 0,11 0,02 
+ARABIE SEOUDITE 0,50 0,78 3,46 0,23 2,29 0,39 1,04 
+KOWEIT 0,02 0,00 0,05 0,02 0,01 0,02 0,02 
+BAHREIN 0,01 0,10 0,16 0,02 0,12 0,01 0,08 
+QATAR 0,08 0,26 0,10 0,13 0,10 0,12 0,12 
+EMIRATS ARABES UNIS 3,80 4,70 3,86 8,45 2,29 4,10 6,49 
+OMAN 0,06 0,05 0,03 0,20 0,02 0,07 0,05 
+YEMEN 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+[[page 56]] 56 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 2023 2024 
+LES AUTRES PAYS DE L'ASIE 25,89 20,76 19,17 21,64 20,89 24,05 23,23 
+AFGANISTAN 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+PAKISTAN 0,05 1,33 0,77 0,38 0,38 0,27 1,07 
+INDE 8,12 3,25 6,46 5,68 4,25 6,83 4,39 
+BENGLADESH 0,03 0,00 0,00 0,00 0,01 0,01 0,01 
+SRI-LANKA 0,01 0,00 0,01 0,01 0,00 0,00 0,01 
+THAILANDE 0,74 1,01 0,85 1,89 1,83 1,11 1,67 
+LAOS 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+VIETNAM 0,07 0,04 0,07 0,07 0,02 0,10 0,05 
+CAMBODGE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+INDONESIE 0,54 0,44 0,31 0,28 0,45 1,33 0,61 
+MALAISIE 1,47 1,04 0,49 0,88 0,96 1,19 1,15 
+BRUNEI 0,05 0,00 0,00 0,00 0,00 0,01 0,00 
+TIMOR PORTUGAIS 0,00 0,01 0,00 0,00 0,00 0,00 0,00 
+SINGAPOUR 0,17 0,11 0,07 0,13 0,08 0,26 0,14 
+PHILIPPINE 0,00 0,00 0,01 0,02 0,01 0,00 0,01 
+MONGOLIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+REPUBLIQUE POPULAIRE DE CHINE 12,16 10,94 8,60 10,08 10,56 10,31 11,71 
+COREE DU NORD 0,03 0,00 0,01 0,01 0,00 0,13 0,01 
+COREE DU SUD 0,46 0,61 0,56 0,93 0,51 0,79 0,78 
+JAPON 1,31 1,63 0,69 0,97 1,52 1,17 1,27 
+TAIWAN 0,05 0,10 0,06 0,03 0,08 0,04 0,06 
+HONG-KONG 0,28 0,23 0,21 0,23 0,20 0,44 0,27 
+MACAO 0,00 0,01 0,01 0,01 0,00 0,00 0,01 
+LES PAYS DU CONTINENT AUSTRALIEN 0,47 0,34 0,28 0,20 0,15 0,38 0,33 
+AUSTRALIE 0,38 0,11 0,27 0,16 0,06 0,33 0,27 
+NOUVELLE GUINEE ET PAPOUASIE 0,00 0,01 0,00 0,00 0,00 0,00 0,00 
+NAURU 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+NOUVELLE ZELANDE 0,09 0,04 0,01 0,01 0,09 0,05 0,03 
+NOUVELLE CALEDONIE 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+TONGA 0,00 0,00 0,00 0,00 0,00 0,00 0,00 
+SAMOA OCCIDENTAL 0,00 0,18 0,00 0,03 0,00 0,00 0,03 
+DIVERS (PBE,PBF,OM,nda..) 1,35 0,77 0,86 0,92 #REF! 1,07 0,77 
+DIVERS NON DETERMINES AILLEURS 1,35 0,77 0,86 0,92 0,00 1,06 0,76 
+ORIGINES MELANGEES (PP) 0,00 0,00 0,00 0,00 - 0,00 0,00 
+TOTAL 100,00 100,00 100,00 100,00 100,00 100,00 100,00 
+[[page 57]] 57 
+ 
+TABLEAU 31 : Balance commerciale par pays partenaire et par mois : (Millions de FCFA) 
+ août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 2023 2024 
+LES PAYS MEMBRES DE LA COMMUNAUTE EUROPEENE -179 372 -129 866 -109 156 -180 224 -155 402 -1 313 518 -1 126 177 
+FRANCE -102 320 -52 798 -33 383 -47 566 -61 910 -561 607 -403 917 
+BELGIQUE -20 672 -30 704 -26 686 -66 943 -33 377 -235 900 -284 306 
+PAYS BAS -11 217 -7 423 -9 310 -16 640 -10 302 -110 925 -65 891 
+ALLEMAGNE -10 081 -14 934 -10 325 -8 454 -2 530 -102 671 -75 985 
+ITALIE -5 522 -4 220 -7 919 -3 724 -9 063 -36 735 -56 710 
+ROYAUME UNI -6 599 1 519 -1 146 2 182 -867 -1 459 738 
+IRLANDE -1 047 -1 243 -1 673 -2 393 -2 256 -7 177 -14 345 
+DANEMARK -1 599 -603 -217 -3 504 -600 -45 386 -10 058 
+GRECE 589 -4 917 637 628 665 1 887 -11 864 
+LUXEMBOURG -288 -432 -195 -16 -151 -835 -1 428 
+SUEDE -1 247 -755 -886 -2 993 -1 444 -17 196 -12 503 
+FINLANDE -807 -252 -812 -1 570 -907 -20 451 -7 246 
+AUTRICHE -235 -380 -147 -299 178 -2 795 -2 379 
+PORTUGAL -2 063 -452 -3 106 -2 248 -1 216 -7 221 -15 734 
+ESPAGNE -2 781 -3 827 -4 355 -8 336 -4 760 -48 163 -36 718 
+MALTE -14 8 -261 493 -246 -967 -899 
+POLOGNE -11 378 -7 451 -5 712 -7 470 -6 162 -49 588 -57 964 
+REPUBLIQUE DE SLOVAQUIE -539 -449 -145 -434 -305 -2 219 -3 019 
+REPUBLIQUE TCHEQUE -424 -304 -239 -307 -1 767 -7 957 -9 385 
+REPUBLIQUE DE LETTONIE -1 0 -4 -10 -8 -4 735 -28 
+HONGRIE -210 -97 -42 -151 -110 -2 160 -820 
+REPUBLIQUE DE LITUANIE -26 -49 -190 -17 -7 444 -19 039 -13 332 
+ROUMANIE -447 -217 -436 -99 -23 -2 651 -2 879 
+REPUBLIQUE D'ESTONIE -10 0 -72 -50 -1 -53 -127 
+BULGARIE -345 285 -2 442 -10 072 -9 203 -26 544 -36 715 
+CROATIE -80 -97 -36 -199 -1 711 -741 -2 302 
+SLOVENIE -145 -109 -78 -70 -14 -704 -699 
+CHYPRE 136 37 21 39 132 476 339 
+LES AUTRES PAYS DE L'EUROPE -62 649 -63 003 -41 514 -44 144 -48 315 -292 433 -296 519 
+ISLANDE -215 -63 77 -3 293 8 -5 989 -3 477 
+NORVEGE 6 221 4 710 5 396 -146 5 154 -23 620 17 474 
+SUISSE 23 954 38 229 36 877 43 379 6 650 220 734 270 918 
+ANDORRE 0 -3 0 0 0 0 -3 
+GIBRALTAR -3 0 -6 -2 0 -3 -15 
+CITE DU VATICAN 0 -5 0 0 0 -43 -5 
+EX-YOUGOSLAVIE 0 0 0 0 -35 -47 -79 
+MONTENEGRO -2 0 0 -63 -7 162 -116 
+TURQUIE -6 949 -43 119 -14 121 -16 612 -12 773 -106 818 -162 581 
+RUSSIE -76 038 -60 474 -53 661 -65 074 -46 239 -348 611 -385 833 
+REPUBLIQUE D'UKRAINE -1 597 -1 533 -316 -530 -431 -7 639 -7 025 
+REPUBLIQUE DE BIELORUSSIE -23 1 77 -7 -38 -79 9 
+REPUBLIQUE D'AZERBADJAN -11 -155 -1 -444 -73 -297 -1 251 
+ALBANIE -1 570 -522 -614 -1 103 -399 -6 405 -6 948 
+REPUBLIQUE DE KAZAKSTAN -6 286 0 -15 101 -80 0 -13 367 -19 457 
+TRIESTE -14 0 0 0 0 -33 -23 
+ARMENIE 0 0 1 -52 -22 -22 -128 
+HELGOLAND -30 -17 -108 -3 -1 -118 -193 
+REPUBLIQUE DE GEORGIE -86 -51 -16 -114 -109 -255 -538 
+[[page 58]] 58 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 2023 2024 
+BOSNIE-HERZEGOVINE 0 -1 0 0 0 17 -17 
+LES PAYS DE L'AFRIQUE CENTRALE 2 389 2 437 -445 3 091 -48 315 27 471 -34 621 
+TCHAD 276 113 350 413 159 2 809 1 676 
+CAMEROUN 200 995 237 397 -352 5 174 3 842 
+CENTRE AFRIQUE 0 131 7 76 0 3 078 224 
+GUINEE EQUATORIALE 356 0 -1 186 77 45 1 715 -522 
+SAINT THOMAS ILE DU PRINCE 0 0 0 0 0 50 56 
+GABON 394 -135 -541 788 456 4 371 812 
+CONGO 787 1 251 396 1 186 1 314 7 384 7 579 
+CONGO DEMOCRATIQUE 304 73 292 156 -80 2 594 1 519 
+RWANDA 71 9 0 0 0 117 9 
+BURUNDI 1 1 2 -2 1 179 40 
+LES PAYS DE L'AFRIQUE DU NORD -20 309 -16 839 -15 824 -24 633 -16 102 -174 002 -140 500 
+MAROC -9 892 -7 718 -12 178 -15 691 -7 105 -61 914 -81 406 
+ALGERIE -4 138 -1 223 -32 -131 -25 -31 426 -6 137 
+TUNISIE -466 -1 083 -836 -1 736 -2 057 -28 962 -13 958 
+LIBYE 0 0 0 0 0 -19 0 
+EGYPTE -5 967 -6 851 -2 772 -7 073 -6 914 -51 882 -39 243 
+SOUDAN 154 36 -7 -2 0 203 245 
+LES PAYS DE L'AFRIQUE DE L'OUEST 38 004 25 744 25 068 204 053 83 122 486 646 586 678 
+MAURITANIE 2 806 3 197 3 350 3 604 2 440 18 398 21 465 
+MALI 57 770 58 772 63 052 163 463 61 779 509 759 554 172 
+BURKINA FASO 2 685 2 737 2 231 3 200 3 003 24 613 23 198 
+NIGER 107 798 301 529 344 8 658 4 536 
+ILES DU CAP VERT 447 401 103 299 297 1 428 3 896 
+GAMBIE 7 790 8 523 5 350 11 145 6 584 76 234 73 327 
+GUINEE BISSAU 3 523 5 316 4 183 6 418 6 288 80 144 37 035 
+GUINEE REPUBLIQUE 6 799 10 068 6 397 12 563 10 016 59 603 79 144 
+SIERRA LEONE -191 21 55 112 3 3 236 10 
+LIBERIA 215 23 193 80 42 1 252 1 062 
+COTE D'IVOIRE 4 945 1 122 3 410 2 676 -39 44 450 27 237 
+GHANA 1 132 -6 887 -425 -892 -659 -7 591 -14 459 
+TOGO 1 742 999 625 84 280 3 728 9 231 
+BENIN 355 616 857 1 294 1 500 12 666 8 772 
+NIGERIA -52 121 -59 962 -64 614 -525 -8 756 -349 932 -241 947 
+LES PAYS DE L'AFRIQUE ORIENTALE ET DU SUD -14 500 -9 285 -30 521 -9 081 -19 038 -97 280 -100 675 
+ILE STE HELENE -821 0 0 0 0 -1 826 7 
+ANGOLA 60 26 0 -12 117 527 406 
+ETHIOPIE 0 0 -3 0 6 98 -1 
+DJIBOUTI 0 0 0 -6 0 -4 -6 
+REPUBLIQUE DE SOMALIE -143 -82 -59 -74 -82 -1 051 -674 
+KENYA -14 -13 37 4 -30 -231 -119 
+OUGANDA 0 35 97 95 142 670 564 
+TANZANIE 85 -104 -59 -60 34 377 20 
+SEYCHELLES 0 0 -6 -3 0 -479 -9 
+MOZAMBIQUE -2 284 -3 806 -50 -67 -3 351 -16 978 -11 109 
+MADAGASCAR 0 3 5 3 -3 115 180 
+REUNION 0 -7 0 0 0 -3 -13 
+ILES MAURICE -1 223 -505 -2 370 -1 775 -615 -1 997 -9 958 
+COMORES ILE 0 6 0 0 1 7 23 
+ZAMBIE 197 -27 3 1 3 722 232 
+[[page 59]] 59 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 2023 2024 
+ZIMBABWE 0 0 4 0 0 0 -6 
+MALAWI 0 -64 0 -7 0 -251 -121 
+AFRIQUE DU SUD -10 338 -4 540 -21 519 -7 155 -15 105 -75 242 -72 716 
+BOTSWANA 0 0 0 0 0 74 0 
+NAMIBIE 0 54 1 6 11 327 78 
+SWAZILAND -19 -259 -6 602 -33 -165 -2 135 -7 453 
+LES PAYS DE L'AMERIQUE CENTRALE ET DU SUD -35 223 -31 770 -20 405 -18 900 -145 720 -159 977 -313 648 
+MEXIQUE -172 -49 -819 -345 3 329 10 200 5 747 
+GUATEMALA 0 0 0 0 0 -3 -5 
+HONDURAS BRITANIQUE -489 -344 -29 -147 -465 -1 239 -2 459 
+HONDURAS -2 -6 0 -27 0 18 -66 
+NICARAGUA 0 5 0 0 -121 618 -2 209 -122 573 
+COSTA RICA -94 -301 -46 -24 -336 -743 -1 140 
+PANAMA 396 -8 0 1 -109 894 -169 
+CUBA 0 -7 0 0 0 -6 -7 
+HAITI 485 476 562 241 500 2 040 2 036 
+ILES BRAHAMAS -422 0 0 -18 0 -422 -18 
+ILES CALQUES -10 0 0 0 -21 -68 -21 
+SAINT DOMINGUE -2 -11 -1 -54 -12 -27 -264 
+ILES VIERGES DES USA -14 -84 0 0 0 167 -105 
+GUADELOUPE 0 0 1 0 1 0 1 
+MARTINIQUE 3 0 0 0 1 4 3 
+ANTIGUA-BARBUDA -22 -51 -533 6 -3 -3 151 -727 
+TRINIDAD ET TOBAGO 0 0 0 0 0 -1 341 22 
+COLOMBIE -2 385 -653 -5 857 -335 18 -6 751 -8 087 
+VENEZUELA 0 -3 036 32 0 -28 67 -2 986 
+GUYANA 0 18 82 0 0 90 100 
+SURINAM -81 -8 0 0 0 -350 22 
+EQUATEUR 5 0 0 0 21 -2 -83 
+PEROU -24 0 0 0 -2 -51 -17 
+BRESIL -16 124 -13 366 -1 933 -6 457 -14 524 -74 965 -90 226 
+CHILI -203 -86 -233 -102 -113 -395 -440 
+BOLIVIE 0 0 0 0 0 -2 -4 
+PARAGUAY 0 -28 0 -447 0 -325 -569 
+URUGUAY -67 0 0 -735 -263 -2 412 -3 234 
+ARGENTINE -15 936 -14 128 -11 580 -10 408 -11 982 -77 765 -88 083 
+ILES FALKLAND (ILES MALVINAS) -65 -98 -50 -50 -114 -1 231 -313 
+LES PAYS DE L'AMERIQUE DU NORD -14 887 -13 775 -12 050 -9 612 1 968 -85 902 -41 092 
+ETATS UNIS D'AMERIQUE -10 611 -11 308 -9 997 -7 305 4 137 -69 228 -24 736 
+CANADA -4 276 -2 467 -2 053 -2 307 -2 169 -16 666 -16 357 
+GROENLAND 0 0 0 0 0 -9 0 
+SAINT PIERRE ET MIQUELON 0 0 0 0 0 0 0 
+LES PAYS DE L'ASIE OCCIDENTALE -26 720 -30 518 -37 383 -55 308 1 968 -214 005 -316 405 
+LIBAN -204 -144 -397 -1 152 -239 -7 080 -3 702 
+SYRIE -8 -27 -9 -5 -2 -98 -79 
+IRAK 6 0 8 -1 057 4 99 -1 128 
+IRAN -1 326 -181 -1 156 -5 356 -1 696 -6 103 -13 317 
+ISRAEL -88 -229 62 -105 -146 -13 105 -5 229 
+JORDANIE -218 -30 -4 -85 -35 -5 315 -949 
+ARABIE SEOUDITE -3 377 -4 718 -18 136 -1 333 -14 565 -18 050 -47 594 
+KOWEIT -154 -4 -265 -96 -76 -854 -787 
+[[page 60]] 60 
+ 
+ août-23 mai-24 juin-24 juil.-24 août-24 Valeur moy. 8 prem. mois 2023 2024 
+BAHREIN -75 -586 -832 -114 -741 -418 -3 749 
+QATAR -534 -1 607 -513 -769 -630 -5 747 -5 698 
+EMIRATS ARABES UNIS -20 352 -22 722 -15 980 -44 099 -10 331 -154 171 -262 461 
+OMAN -389 -270 -161 -1 137 -134 -3 049 -2 271 
+YEMEN 0 0 0 0 0 -115 0 
+LES AUTRES PAYS DE L'ASIE -134 417 -85 418 -36 562 -88 428 -87 476 -695 357 -683 535 
+AFGANISTAN 0 0 0 0 0 0 0 
+PAKISTAN -318 -7 423 -4 026 -2 236 -2 450 -12 454 -48 818 
+INDE -29 334 7 831 3 487 -5 952 9 376 -81 439 40 114 
+BENGLADESH 221 -6 -3 509 611 4 731 3 391 
+SRI-LANKA -60 0 -27 -79 -6 -127 -488 
+THAILANDE -4 955 -6 162 -4 431 -10 945 -11 656 -51 641 -76 807 
+LAOS 0 0 16 38 0 0 54 
+VIETNAM 8 577 696 6 949 2 502 1 221 31 810 13 114 
+CAMBODGE -13 8 -7 -20 -21 -46 -82 
+INDONESIE -3 653 -2 666 -1 641 -1 592 -2 855 -61 970 -27 789 
+MALAISIE -9 901 -6 149 -2 505 -4 920 -5 975 -54 095 -52 078 
+BRUNEI -267 94 0 44 79 40 809 
+TIMOR PORTUGAIS -21 -88 0 0 0 -85 -221 
+SINGAPOUR -910 777 2 454 444 -261 -10 435 -417 
+PHILIPPINE -14 -29 -33 -135 -92 -152 1 656 
+MONGOLIE 0 0 0 0 -10 2 -19 
+REPUBLIQUE POPULAIRE DE CHINE -79 213 -61 128 -31 891 -55 626 -62 323 -376 314 -445 540 
+COREE DU NORD -227 -8 -40 -49 -27 -6 027 -341 
+COREE DU SUD -1 749 -815 -517 -4 172 -2 794 -7 549 -24 397 
+JAPON -8 205 -8 533 -3 250 -4 960 -8 750 -46 240 -52 187 
+TAIWAN -260 -529 -205 -38 -282 -784 -1 497 
+HONG-KONG -1 808 -1 248 -837 -1 121 -1 237 -19 900 -11 376 
+MACAO -13 -39 -52 -42 -16 -141 -357 
+LES PAYS DU CONTINENT AUSTRALIEN 8 330 -1 465 -1 282 -98 2 972 68 180 -7 850 
+AUSTRALIE 8 961 -442 -1 201 -97 -185 65 776 -9 862 
+NOUVELLE GUINEE ET PAPOUASIE 0 -59 -9 -28 0 -27 -174 
+NAURU 0 0 0 0 -26 3 638 -26 
+NOUVELLE ZELANDE -604 131 -74 191 -567 -1 597 -88 
+TONGA 1 0 0 0 0 3 15 
+SAMOA OCCIDENTAL -27 -1 094 2 -161 0 392 -1 456 
+DIVERS (PBE,PBF,OM,nda..) 6 678 13 829 14 429 14 833 2 972 70 631 114 999 
+PROVISIONS DE BORD E 15 550 13 814 18 530 19 944 8 640 117 124 140 526 
+DIVERS NON DETERMINES AILLEURS -8 867 15 -4 101 -5 111 -5 667 -46 444 -25 477 
+ORIGINES MELANGEES (PP) -5 0 0 0 -1 -49 -50 
+TOTAL -432 674 -339 930 -265 644 -208 451 -411 819 -2 379 545 -2 346 568 
+ 
+ 

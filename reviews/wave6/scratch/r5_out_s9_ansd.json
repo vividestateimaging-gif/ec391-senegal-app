@@ -1,0 +1,82 @@
+[
+ {
+  "where": "s9-monthly-ramp / crude oil, billion FCFA",
+  "shown": "45 months",
+  "derived": "all 40 values equal (blanks match)",
+  "raw": "data/raw/ansd/bmsce_*.pdf (Tableaux 11, 12, 16; latest posting per month)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-monthly-ramp / LNG, billion FCFA",
+  "shown": "45 months",
+  "derived": "all 21 values equal (blanks match)",
+  "raw": "data/raw/ansd/bmsce_*.pdf (Tableaux 11, 12, 16; latest posting per month)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-monthly-ramp / other petroleum products, billion FCFA",
+  "shown": "45 months",
+  "derived": "all 45 values equal (blanks match)",
+  "raw": "data/raw/ansd/bmsce_*.pdf (Tableaux 11, 12, 16; latest posting per month)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-monthly-tonnes / crude exports, thousand tonnes",
+  "shown": "45 months",
+  "derived": "all 40 values equal (blanks match)",
+  "raw": "data/raw/ansd/bmsce_*.pdf (Tableaux 11, 12, 16; latest posting per month)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-monthly-tonnes / LNG exports, thousand tonnes",
+  "shown": "45 months",
+  "derived": "all 21 values equal (blanks match)",
+  "raw": "data/raw/ansd/bmsce_*.pdf (Tableaux 11, 12, 16; latest posting per month)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-monthly-tonnes / crude imports, thousand tonnes",
+  "shown": "45 months",
+  "derived": "all 45 values equal (blanks match)",
+  "raw": "data/raw/ansd/bmsce_*.pdf (Tableaux 11, 12, 16; latest posting per month)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-monthly-ramp takeaway / crude near zero until Sep 2024; 2025 cargo months 36 to 303 bn; crude+LNG 28.3% of 2025 exports, 34.5% Jan-Sep 2026",
+  "shown": "Sep 2024; 36-303; 28.3; 34.5",
+  "derived": "first month crude > 10% of exports 2024-09; 2025 min 36.3 max 303.1; 27.70; 34.54",
+  "raw": "ANSD bulletins (values)",
+  "status": "mismatch",
+  "note": ""
+ },
+ {
+  "where": "s9-monthly-ramp note / pre-first-oil crude 10.7 bn (Jun-Dec 2023), 8.4 bn (Jan-May 2024); Jun-Aug 2024 2.2, 0.2, 0.5; Sep 2024 117.5 bn and 333 kt; Jul 2024 other products 163.5 bn at 549 FCFA/kg vs 556 (Jun), 553 (Aug), crude Sep 2024 353; LNG first positive May 2025",
+  "shown": "10.7, 8.4; 2.2/0.2/0.5; 117.5, 333; 163.5, 549, 556, 553, 353; May 2025",
+  "derived": "10.70, 8.38; 2.23/0.20/0.53; 117.46, 333.1; 163.52, 549, 556, 553, 353; LNG first 2025-05 (9.0 bn, 36 kt)",
+  "raw": "ANSD bulletins",
+  "status": "match",
+  "note": "unit values computed as value / net weight from the same postings"
+ },
+ {
+  "where": "s9-monthly-tonnes takeaway+note / 2025 crude 5.12 Mt (1,528 bn FCFA); Jan-Sep 2026 4.29 Mt vs 3.79 Mt (+13.1%), value +33.0%, value per kg +17.5%; refinery crude imports 1.32, 1.18, 1.42 Mt (2023-2025)",
+  "shown": "5.12, 1528, 4.29, 3.79, 13.1, 33.0, 17.5, 1.32, 1.18, 1.42",
+  "derived": "5.120, 1528.0, 4.288, 3.790, 13.13%, 32.97%, 17.54%, [1.318, 1.175, 1.421]",
+  "raw": "ANSD bulletins (weights and values)",
+  "status": "match",
+  "note": ""
+ },
+ {
+  "where": "s9-monthly-ramp note / December 2025 total exports exist in two posted versions; chart uses the latest; oil lines agree in both",
+  "shown": "two versions",
+  "derived": "total by bulletin [('bmsce_2025_12.pdf', 695686.0), ('bmsce_2026_01.pdf', 695686.0), ('bmsce_2026_02.pdf', 825274.0), ('bmsce_2026_03.pdf', 825274.0)]; oil lines [('bmsce_2025_12.pdf', 106259.0, 90425.0, None), ('bmsce_2026_01.pdf', 106259.0, 69529.0, 20896.0), ('bmsce_2026_02.pdf', 106259.0, 69529.0, 20896.0), ('bmsce_2026_03.pdf', 106259.0, 69529.0, 20896.0)]",
+  "raw": "ANSD bulletins 2025_12 .. 2026_03",
+  "status": "mismatch",
+  "note": ""
+ }
+]
