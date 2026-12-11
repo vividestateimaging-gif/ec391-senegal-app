@@ -151,7 +151,8 @@ export function Layout({ children }: { children: ReactNode }) {
           {children}
           <footer className="site-footer">
             <p>
-              Group 1, Senegal. EC391 International Trade, Professor Natalia Ramondo, Boston University, Fall 2026.
+              Group 1, Senegal (Cayden, Jae, Ayush, Xuanyi Jiang, Oumou). EC391 International Trade, Professor Natalia
+              Ramondo, Boston University, Fall 2026.
             </p>
             <p>
               Every chart on this site is drawn from a chart file that our code built from raw data.{' '}

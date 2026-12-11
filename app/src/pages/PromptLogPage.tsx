@@ -146,9 +146,11 @@ function HowWeCheck() {
             Our rule is that a checker never runs on the same model as the agent whose work it checks.
           </li>
           <li>
-            <strong>People.</strong> Cayden reads every section&apos;s takeaways at the review gates, and the group
-            reviews the pages in three rounds. When an agent finds an AI mistake, it writes a candidate entry, and the
-            entry goes into the AI checks once Cayden adds our own take.
+            <strong>People.</strong> Cayden reads every section&apos;s takeaways at the review gates and integrates
+            revisions, while Jae (Sections 1 to 2), Ayush (Sections 3 to 4), Xuanyi Jiang (Sections 5 to 6), and Oumou
+            (Sections 7 and 9) verify their assigned sections against raw sources, calculations, charts, and citations,
+            with Oumou reviewing overall rubric coverage. When an agent finds an AI mistake, it writes a candidate
+            entry, and the entry goes into the AI checks once Cayden adds our own take.
           </li>
         </ul>
         <p>

@@ -30,6 +30,7 @@ const ON_THIS_PAGE = [
   { id: 'sources', label: 'Data sources' },
   { id: 'data-dictionary', label: 'Data dictionary' },
   { id: 'code', label: 'Code' },
+  { id: 'team', label: 'Team and division of work' },
   { id: 'ai', label: 'How we used AI' },
 ]
 
@@ -401,17 +402,105 @@ function Code() {
   )
 }
 
+const DIVISION_PHASES = [
+  {
+    phase: '1. Planning',
+    cayden: 'Designed the app structure, data workflow, and deployment approach.',
+    jae: 'Planned the country profile, macro, and institutions analysis.',
+    ayush: 'Planned the trade patterns and comparative advantage analysis.',
+    xuanyi: 'Planned the GVC and FDI analysis.',
+    oumou: 'Planned the trade policy and Senegal case study analysis.',
+  },
+  {
+    phase: '2. Source collection',
+    cayden: 'Set up shared data formats and chart requirements.',
+    jae: 'Gathered approved sources for Sections 1 to 2 and regional/global comparisons.',
+    ayush: 'Gathered trade-flow, RCA, and factor-endowment sources for Sections 3 to 4.',
+    xuanyi: 'Gathered value-added trade, GVC, and FDI sources for Sections 5 to 6.',
+    oumou: 'Gathered WTO/UNCTAD policy sources and case study evidence for Sections 7 and 9.',
+  },
+  {
+    phase: '3. Data work',
+    cayden: 'Built the Python pipeline that turns supplied data into original charts and tables.',
+    jae: 'Prepared the HDI, GDP, poverty, governance, CPI, and LPI series and rankings.',
+    ayush: 'Calculated openness, trade balances, partner/product patterns, and peer RCAs.',
+    xuanyi: 'Prepared backward/forward GVC measures, value-added trade figures, and FDI trends and breakdowns.',
+    oumou: 'Prepared tariff, agreement, NTM, BIT, and SEZ data and case study evidence.',
+  },
+  {
+    phase: '4. Analysis and writing',
+    cayden: 'Built the React interface and placed the team’s analysis and figures into the app.',
+    jae: 'Wrote the country context and explained what development and institutional measures imply for trade and investment.',
+    ayush: 'Wrote the gravity, trade evolution, RCA, and H-O interpretations.',
+    xuanyi: 'Wrote the GVC positioning and inward/outward FDI interpretations.',
+    oumou: 'Wrote the trade policy analysis and connected the Senegal case study to course concepts.',
+  },
+  {
+    phase: '5. Review and release',
+    cayden: 'Integrated revisions, fixed app and chart issues, compiled the Markdown prompt log, tested, and deployed the final site.',
+    jae: 'Checked Sections 1 to 2 against sources, calculations, charts, and citations.',
+    ayush: 'Checked Sections 3 to 4 against sources, calculations, charts, and citations.',
+    xuanyi: 'Checked Sections 5 to 6 against sources, calculations, charts, and citations.',
+    oumou: 'Checked Sections 7 and 9 against sources, calculations, charts, and citations, and reviewed rubric coverage.',
+  },
+]
+
+function TeamWork() {
+  return (
+    <section className="methods-section" id="team" aria-labelledby="team-heading">
+      <h2 id="team-heading">Team and division of work</h2>
+      <div className="prose">
+        <p>
+          Group 1 has five members: Cayden, Jae, Ayush, Xuanyi Jiang, and Oumou. Cayden led the technical build, AI
+          workflow, Python chart pipeline, React interface, and deployment. Jae, Ayush, Xuanyi Jiang, and Oumou each
+          owned a block of sections across planning, source collection, data work, economic interpretation, and final
+          verification. Full contribution records are in{' '}
+          <RepoLink file="TEAM.md">TEAM.md</RepoLink> and{' '}
+          <RepoLink file="CONTRIBUTIONS.md">CONTRIBUTIONS.md</RepoLink>.
+        </p>
+      </div>
+      <div className="table-wrap">
+        <table className="data-table">
+          <thead>
+            <tr>
+              <th scope="col">Phase</th>
+              <th scope="col">Cayden</th>
+              <th scope="col">Jae</th>
+              <th scope="col">Ayush</th>
+              <th scope="col">Xuanyi Jiang</th>
+              <th scope="col">Oumou</th>
+            </tr>
+          </thead>
+          <tbody>
+            {DIVISION_PHASES.map((row) => (
+              <tr key={row.phase}>
+                <th scope="row">{row.phase}</th>
+                <td>{row.cayden}</td>
+                <td>{row.jae}</td>
+                <td>{row.ayush}</td>
+                <td>{row.xuanyi}</td>
+                <td>{row.oumou}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )
+}
+
 function HowWeUsedAI() {
   return (
     <section className="methods-section" id="ai" aria-labelledby="ai-heading">
       <h2 id="ai-heading">How we used AI</h2>
       <div className="prose">
         <p>
-          AI agents did the production work on this project under Cayden&apos;s direction. They downloaded and cleaned
-          the data, wrote the analysis code, drafted the page text and built this website. Cayden approved the key
-          decisions at review gates, and the group reviews the site in three rounds. The first data pull ran in a
-          Claude.ai session and everything since in Claude Code, on Anthropic&apos;s Claude models: Opus 5.5 for most
-          tasks and Fable 5.1 for the deepest analysis.
+          AI agents supported the data pipeline, analysis scripts, drafting, and website build under Cayden&apos;s
+          direction. Cayden approved key technical decisions at review gates and integrated revisions, while Jae
+          (Sections 1 to 2), Ayush (Sections 3 to 4), Xuanyi Jiang (Sections 5 to 6), and Oumou (Sections 7 and 9)
+          owned section-level source verification, data and interpretation checks, and final sign-off. The first data
+          pull ran in a Claude.ai session and subsequent engineering builds ran in Claude Code, on Anthropic&apos;s
+          Claude models: Opus 5.5 for most tasks and Fable 5.1 for the deepest analysis.
         </p>
         <ul>
           <li>
@@ -486,6 +575,7 @@ export function MethodsPage() {
         officialTexts={index ? index.official_texts : NO_OFFICIAL_TEXTS}
       />
       <Code />
+      <TeamWork />
       <HowWeUsedAI />
 
       <PrevNext path={METHODS_PATH} />
